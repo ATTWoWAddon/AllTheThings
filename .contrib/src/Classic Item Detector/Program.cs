@@ -350,7 +350,7 @@ namespace Classic_Item_Detector
 			// Convert the data into a more meaningful format structure.
 			var keys = rawClassicData.Keys.ToList();
 			keys.Sort();
-			File.WriteAllText("classicItemIDs.json", ToolJson.Data.Serialize(keys));
+			ATT.TextFile.WriteAllText("classicItemIDs.json", ToolJson.Data.Serialize(keys), ATT.TextFile.Lf, ATT.TextFile.Utf8NoBom);
 			Console.WriteLine("Done exporting the data.");
 			var itemData = new Dictionary<int, Dictionary<string, object>>();
 			foreach (var itemID in keys)
@@ -545,7 +545,7 @@ namespace Classic_Item_Detector
 					if (retailData.TryGetValue("spellID", out r)) data["spellID"] = r;
 				}
 			}
-			File.WriteAllText("classicItemDB.json", ToolJson.Data.Serialize(new Dictionary<string, object> { { "items", itemData.Values.ToList() } }));
+			ATT.TextFile.WriteAllText("classicItemDB.json", ToolJson.Data.Serialize(new Dictionary<string, object> { { "items", itemData.Values.ToList() } }), ATT.TextFile.Lf, ATT.TextFile.Utf8NoBom);
 		}
 	}
 }

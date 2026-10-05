@@ -145,8 +145,8 @@ namespace ATT
 						string missFile = fileName.Replace(DBSuffix, MissSuffix + DBSuffix);
 						List<Dictionary<string, object>> diffObjs = ConvertDBtoList(diffMiss.Item1, objectKey);
 						List<Dictionary<string, object>> missObjs = ConvertDBtoList(diffMiss.Item2, objectKey);
-						File.WriteAllText(diffFile, ToolJson.Data.Serialize(new Dictionary<string, object>() { { compareType, diffObjs } }));
-						File.WriteAllText(missFile, ToolJson.Data.Serialize(new Dictionary<string, object>() { { compareType, missObjs } }));
+						ATT.TextFile.WriteAllText(diffFile, ToolJson.Data.Serialize(new Dictionary<string, object>() { { compareType, diffObjs } }), ATT.TextFile.Lf, ATT.TextFile.Utf8NoBom);
+						ATT.TextFile.WriteAllText(missFile, ToolJson.Data.Serialize(new Dictionary<string, object>() { { compareType, missObjs } }), ATT.TextFile.Lf, ATT.TextFile.Utf8NoBom);
 					}
 					catch (Exception ex)
 					{
@@ -158,7 +158,7 @@ namespace ATT
 
 			// save the cumulative set of things
 			List<Dictionary<string, object>> fullObjs = ConvertDBtoList(source, objectKey);
-			File.WriteAllText(dbFilter + FullSuffix + DBSuffix, ToolJson.Data.Serialize(new Dictionary<string, object>() { { compareType, fullObjs } }));
+			ATT.TextFile.WriteAllText(dbFilter + FullSuffix + DBSuffix, ToolJson.Data.Serialize(new Dictionary<string, object>() { { compareType, fullObjs } }), ATT.TextFile.Lf, ATT.TextFile.Utf8NoBom);
 
 			// report all the per-ID/per-DB differences
 			Console.WriteLine();
