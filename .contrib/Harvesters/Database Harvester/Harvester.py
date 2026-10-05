@@ -1,5 +1,6 @@
-# Tool Harvesters and Generating Missing with name
 # mypy: ignore-errors
+"""Harvest build data and generate Missing reports from the local Raw files."""
+
 import csv
 import re
 import requests
@@ -10,6 +11,7 @@ from packaging.version import Version
 from typing import Optional
 from collections.abc import Iterable
 from QuestNames import get_quest_names
+from TextOutput import text_output
 from ThingTypes import (
     DATAS_FOLDER,
     FOREVER_FOLDER,
@@ -230,9 +232,9 @@ def get_difference(patch_data: dict[str, list[dict[str, Optional[str]]]], raw_id
 
 
 def extract_nth_column(path: Path, n: int) -> list[str]:
-    """Read one column from a Harvester text file."""
+    """Read a report column without treating a legacy BOM as part of the first ID."""
     values: list[str] = []
-    with open(path, encoding="utf-8") as source:
+    with open(path, encoding=RAW_CACHE_READ_ENCODING) as source:
         for line in source:
             try:
                 element: str = line.split(DELIMITER)[n].strip() + "\n"
@@ -289,7 +291,7 @@ def build_profession_dict(flavor: str) -> dict[str, list[str]]:
 
 
 def read_file_in_order(file_path: str) -> list[str]:
-    with open(file_path, 'r') as file:
+    with open(file_path, 'r', encoding="utf-8-sig") as file:
         return [line.strip() for line in file.readlines()]
 
 
@@ -312,7 +314,7 @@ def check_build_difference() -> None:
     in_builds_not_in_dropdown = [item for item in builds_options if item not in dropdown_options]
 
     # Write the results to a new file
-    with open(output_file_path, 'w') as output_file:
+    with text_output(output_file_path) as output_file:
         output_file.write("Items in dropdown-options.txt but not in Builds.txt:\n")
         for item in in_dropdown_not_in_builds:
             output_file.write(f"{item}\n")
@@ -414,7 +416,7 @@ def get_itemdb_difference(profession: str, flavor: str) -> list[str]:
             f"{profession}.lua",
         )
     try:
-        with open(itemdb_path) as itemdb_file:
+        with open(itemdb_path, encoding="utf-8-sig") as itemdb_file:
             for line in itemdb_file:
                 try:
                     line = line.split(";")[0].split(",")[1]
@@ -777,7 +779,7 @@ def add_latest_data(build: str) -> None:
         with open(raw_path, "w", encoding="utf-8", newline="\n") as raw_file:
             raw_file.writelines(before_list)
         if difference and thing == Items:
-            with open("FastItem.txt", "w", encoding="utf-8") as item_file:
+            with text_output("FastItem.txt") as item_file:
                 for index, name_line in enumerate(difference):
                     id: str = re.sub("[^\\d^.]", "", name_line.split(DELIMITER)[0].strip())
                     try:
@@ -801,16 +803,23 @@ def create_missing_files(flavor: str) -> None:
         post_process(thing, flavor)
 
 
-"""How to add latest data from a new Build"""
-"""Step 1: Run add_latest_data(build: str) (You have to uncomment) with the build as a string ex. add_latest_data("10.2.5.53441"). """
-# add_latest_data("")
-"""Step 2a: If new SkillLines have been added they need to be sorted manually. Ex. Language:Furbolg is not a real profession so it has to be added into Exclusion/SkillLines.txt. If its an interesting SkillLine it can be added to Exclusion/SkillLineOther.txt. If its a new profession just let it be"""
-"""Step 3a: Run sort_raw_file_recipes(flavor: str) Choose between Retail or Forever (you have to uncomment it) this will sort raw recipes into respective profession."""
-# sort_raw_file_recipes("")
-"""Step 2b: If new items have been detected. They will be in FastItem.txt please add them to unsorted."""
+def main() -> None:
+    """Uncomment the steps you need and run this script from Database Harvester."""
+    # Supply a build such as "10.2.5.53441". Move new items from FastItem.txt
+    # to Unsorted after harvesting.
+    # add_latest_data("")
 
-"""How to generate Missing Files"""
-"""Step 1: Delete questDB.json in DATAS/00 - Item DB folder"""
-"""Step 2: Parse Retail with Debug Mode. Change parser config to a PTR patch if you want to account for PTR things."""
-"""Step 3: Run create_missing_files(flavor) and (you have to uncomment it) Choose between Classic, SoM, SoD, Forever, TBC, WotLK, Cata, MoP, Retail"""
-# create_missing_files("Classic")
+    # Review new skill lines before sorting recipes by profession. Leave new
+    # professions alone. Add non-professions such as Language: Furbolg to
+    # Exclusion/SkillLines.txt or use Exclusion/SkillLineOther.txt for lines
+    # of interest. Choose "Retail" or "Forever" for the sort.
+    # sort_raw_file_recipes("")
+
+    # For Missing reports, delete questDB.json in DATAS/00 - Item DB and parse
+    # Retail in debug mode. Select a PTR patch in the Parser config for PTR data.
+    # Choose Classic, SoM, SoD, Forever, TBC, WotLK, Cata, MoP or Retail.
+    # create_missing_files("Classic")
+
+
+if __name__ == "__main__":
+    main()

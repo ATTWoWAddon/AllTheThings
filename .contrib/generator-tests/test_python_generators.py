@@ -5,15 +5,19 @@ Run from the repository root with Python 3.11 or newer:
     python -m pip install -r .contrib/generator-tests/requirements.txt
     python -m unittest discover -s .contrib/generator-tests -p test_python_generators.py -v
 
-Block network access during imports and tests.
+Block network access during imports and tests. Exercise the scripts' manual
+commands in temporary copies so local build selections stay untouched.
 """
 
 import asyncio
 import importlib.util
 import multiprocessing
 import os
+import shutil
+import subprocess
 import sys
 import tempfile
+import types
 import unittest
 from concurrent.futures import ProcessPoolExecutor
 from contextlib import ExitStack, contextmanager, redirect_stdout
@@ -25,6 +29,8 @@ sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parents[2]
 LOCALIZATION = ROOT / ".contrib/.tools/Localization/object_localization.py"
 HARVESTERS = ROOT / ".contrib/Harvesters/Database Harvester"
+EXPLORATION = ROOT / ".contrib/Harvesters/Exploration Mapping/ExplorationMapping.py"
+CONDUITS = ROOT / ".contrib/.db/standard/00 - Item DB/Conduits"
 sys.path.insert(0, str(HARVESTERS))
 
 
@@ -54,6 +60,19 @@ def load_generator(name, path):
 
 localization = load_generator("fixture_localization", LOCALIZATION)
 output = load_generator("TextOutput", HARVESTERS / "TextOutput.py")
+harvester = load_generator("fixture_harvester", HARVESTERS / "Harvester.py")
+quests = sys.modules["QuestNames"]
+exploration = load_generator("fixture_exploration", EXPLORATION)
+
+
+@contextmanager
+def working_directory(path):
+    previous = Path.cwd()
+    os.chdir(path)
+    try:
+        yield
+    finally:
+        os.chdir(previous)
 
 
 class GeneratorTestCase(unittest.TestCase):
@@ -378,6 +397,305 @@ class TextOutputTests(GeneratorTestCase):
         ) as file:
             file.write("created")
         self.assert_canonical(new_path, "created\n")
+
+
+class LoaderTests(GeneratorTestCase):
+    def test_loader_blocks_requests_before_test_setup(self):
+        """Imports run before setUp, so the loader needs its own network guard."""
+        source = self.directory / "driver.py"
+        source.write_text(
+            "import requests\nrequests.get('https://example.invalid/')\n",
+            encoding="utf-8",
+        )
+        # Replace the fixture guard with a harmless fallback to isolate the loader.
+        with patch("requests.get") as fallback, patch.dict(sys.modules):
+            with self.assertRaisesRegex(AssertionError, "Network is disabled"):
+                load_generator("fixture_unexpected_request", source)
+            fallback.assert_not_called()
+
+    def check_manual_commands(self, path, *commands):
+        """Enable the documented calls in a copy without changing local arguments."""
+        source = path.read_text(encoding="utf-8")
+        for name in commands:
+            source = source.replace(f"# {name}(", f"{name}(")
+        script = self.directory / path.name
+        script.write_text(source, encoding="utf-8")
+        report = self.directory / "ExplorationMapping.txt"
+        report.write_bytes(b"Existing report\n")
+
+        with working_directory(self.directory), patch.dict(sys.modules):
+            loaded = load_generator("fixture_manual", script)
+            self.assertEqual(report.read_bytes(), b"Existing report\n")
+            self.assertEqual(set(self.directory.iterdir()), {script, report})
+
+            # DEFAULT gives each command its own mock to check what main() calls.
+            with patch.multiple(
+                loaded, **dict.fromkeys(commands, unittest.mock.DEFAULT)
+            ) as calls:
+                loaded.main()
+                for command in calls.values():
+                    command.assert_called_once()
+
+    def test_harvester_import_skips_enabled_commands(self):
+        """Importing the Harvester must not require build, recipe or report inputs."""
+        self.check_manual_commands(
+            HARVESTERS / "Harvester.py",
+            "add_latest_data",
+            "sort_raw_file_recipes",
+            "create_missing_files",
+        )
+
+    def test_exploration_import_skips_enabled_command(self):
+        """Importing the mapping script must not fetch CSVs or overwrite a report."""
+        self.check_manual_commands(EXPLORATION, "exploration_mapping")
+
+
+class HarvesterTests(GeneratorTestCase):
+    def legacy_functions(self):
+        """Load the legacy entry points with their normal Harvester dependencies."""
+        namespace = harvester.__dict__.copy()
+        source = HARVESTERS / "Deprecated Functions.py"
+        exec(compile(source.read_bytes(), str(source), "exec"), namespace)
+        return namespace
+
+    def test_raw_update_preserves_mixed_newlines(self):
+        """The real r+ caller must leave the old bytes intact on append and retry."""
+        legacy = self.legacy_functions()
+        legacy["get_thing_data"] = lambda thing, build: ["456@@@New\n"]
+        with working_directory(self.directory):
+            Path("Builds").mkdir()
+            Path("Builds/Achievements.txt").write_bytes(b"1.0.0.2\r\n")
+            Path("Raw").mkdir()
+            raw = Path("Raw/Achievements.txt")
+            original = b"\xef\xbb\xbf1.0.0.1\r\n123@@@Old\n"
+            raw.write_bytes(original)
+            for _ in range(2):
+                legacy["create_raw_file"](harvester.Achievements)
+                self.assertEqual(raw.read_bytes(), original + b"1.0.0.2\r\n456@@@New\r\n")
+
+    def test_raw_update_preserves_a_concurrent_build(self):
+        """A concurrent save must not acquire a duplicate header that hides its rows."""
+        legacy = self.legacy_functions()
+        legacy["get_thing_data"] = lambda thing, build: ["456@@@New\n"]
+        with working_directory(self.directory):
+            Path("Builds").mkdir()
+            Path("Builds/Achievements.txt").write_bytes(b"1.0.0.2\n")
+            Path("Raw").mkdir()
+            raw = Path("Raw/Achievements.txt")
+            raw.write_bytes(b"1.0.0.1\n123@@@Old\n")
+            saved = raw.read_bytes() + b"1.0.0.2\n789@@@Manual\n"
+            replacement = Path("saved.txt")
+            replacement.write_bytes(saved)
+
+            def save_before_sort(rows, **kwargs):
+                """Replace the file after the caller reads it, before it appends."""
+                replacement.replace(raw)
+                return sorted(rows, **kwargs)
+
+            legacy["sorted"] = save_before_sort
+            with self.assertRaisesRegex(RuntimeError, "retry"):
+                legacy["create_raw_file"](harvester.Achievements)
+            self.assertEqual(raw.read_bytes(), saved)
+            blocks = harvester.create_patch_dict_from_raw(harvester.Achievements, "Retail")
+            self.assertEqual([row["id"] for row in blocks["1.0.0.2"]], ["789"])
+
+    def test_legacy_reports_do_not_copy_raw_bom(self):
+        """The BOM must not be part of the first build or either generated report."""
+        legacy = self.legacy_functions()
+        legacy["DATAS_FOLDER"] = self.directory
+        with working_directory(self.directory), patch.object(
+            harvester, "DEBUGGING_FOLDER", self.directory
+        ):
+            for folder in ("Raw", "Named", "Exclusion", "00 - Missing DB"):
+                Path(folder).mkdir()
+            raw = Path("Raw/Achievements.txt")
+            raw.write_bytes(b"\xef\xbb\xbf1.0.0.1\r\n123@@@Name\r\n")
+            # An empty debug database and no exclusions keep ID 123 in both reports.
+            Path("achID_DebugDB.json").write_bytes(b"{}\n")
+            Path("Exclusion/Achievements.txt").write_bytes(b"")
+            self.assertEqual(harvester.extract_nth_column(raw, 0), ["1.0.0.1\n", "123\n"])
+            legacy["create_named_file"](harvester.Achievements)
+            legacy["create_missing_file"](harvester.Achievements)
+            self.assert_canonical(Path("Named/Achievements.txt"), "1.0.0.1\n123@@@Name\n")
+            self.assert_canonical(
+                Path("00 - Missing DB/MissingAchievements.txt"), "1.0.0.1\n123\n"
+            )
+
+    def test_report_has_final_newline_and_repeat_is_byte_identical(self):
+        path = self.directory / "MissingAchievements.txt"
+        data = {"12.0.1.12345": [{"id": "123", "name": "中文"}]}
+        for _ in range(2):
+            harvester.write_missing_file(
+                "Achievements",
+                data,
+                harvester.Achievements,
+                {"123"},
+                [],
+                [],
+                ["123"],
+                path,
+                "Achievements.lua",
+            )
+            actual = self.assert_canonical(
+                path,
+                "12.0.1.12345\n123@@@中文\n\n\nNothing is Missing in Achievements.lua! Good Work!\n",
+            )
+            if _ == 0:
+                before = actual
+            else:
+                self.assertEqual(actual, before)
+
+    def test_builds_and_recipe_outputs_use_canonical_format(self):
+        with working_directory(self.directory):
+            builds = Path("Builds.txt")
+            builds.write_bytes(b"1.0.0.1\r\n1.0.0.3")
+            harvester.add_latest_build("1.0.0.2")
+            self.assert_canonical(builds, "1.0.0.1\n1.0.0.2\n1.0.0.3\n")
+            recipes = Path("Raw/Recipes.txt")
+            recipes.parent.mkdir()
+            recipes.write_bytes(b"1.0.0.1\r\n123@@@99\r\n")
+            profession = Path("Raw/Professions/Fixture.txt")
+            profession.parent.mkdir()
+            profession.write_bytes(b"")
+            with patch.object(
+                harvester, "build_profession_dict", return_value={"Fixture": ["99"]}
+            ):
+                harvester.sort_raw_file_recipes("Retail")
+            self.assert_canonical(profession, "1.0.0.1\n123\n")
+            before = profession.read_bytes()
+            with patch.object(
+                harvester, "build_profession_dict", return_value={"Fixture": ["99"]}
+            ):
+                harvester.sort_raw_file_recipes("Retail")
+            self.assertEqual(profession.read_bytes(), before)
+
+    def test_quest_name_append_and_report_are_offline_and_stable(self):
+        with working_directory(self.directory):
+            raw_directory = Path("Raw/QuestNames")
+            raw_directory.mkdir(parents=True)
+            for expansion in (
+                "Retail",
+                "CLASSIC",
+                "TBC",
+                "WOTLK",
+                "CATA",
+                "MOP",
+                "PTR",
+                "PTR2",
+                "BETA",
+            ):
+                (raw_directory / f"{expansion}.txt").write_bytes(b"")
+            retail = raw_directory / "Retail.txt"
+            retail.write_bytes(b"9@@@Existing")
+            report = self.directory / "00 - Missing DB/99 - Midnight/MissingQuests.txt"
+            report.parent.mkdir(parents=True)
+            with patch.object(quests, "STANDARD_FOLDER", self.directory), patch.object(
+                quests, "get_available_expansions", return_value={"Retail": ""}
+            ), patch.object(quests, "get_name", return_value="新任務  ") as download:
+                report.write_bytes(b"12.0.1.12345\r\n123")
+                quests.get_quest_names("Retail")
+                self.assertEqual(download.call_count, 1)
+                before = self.assert_canonical(
+                    retail, "9@@@Existing\n123@@@新任務  \n"
+                )
+                report_before = self.assert_canonical(
+                    report, "12.0.1.12345\nq(123),\t-- 新任務\n"
+                )
+                report.write_bytes(b"12.0.1.12345\r\n123")
+                quests.get_quest_names("Retail")
+                self.assertEqual(download.call_count, 1)
+                self.assertEqual(retail.read_bytes(), before)
+                self.assertEqual(report.read_bytes(), report_before)
+
+    def test_deprecated_report_also_gets_final_newline(self):
+        namespace = self.legacy_functions()
+        fixture_thing = types.SimpleNamespace(
+            __name__="Fixture",
+            real_collectible=True,
+            db_path=Path("Existing.lua"),
+            extract_existing_info=lambda line: "123",
+        )
+        with working_directory(self.directory):
+            Path("Existing.lua").write_bytes(b"123\r\n")
+            Path("00 - Missing DB").mkdir()
+            namespace.update(
+                {
+                    "DATAS_FOLDER": self.directory,
+                    "extract_nth_column": lambda path, n: ["123\n"]
+                    if path.parts[0] == "Raw"
+                    else [],
+                    "get_existing_ids": lambda thing: [],
+                    # Legacy reports predate the current nonempty-only build filter.
+                    "remove_empty_builds": lambda lines: lines,
+                }
+            )
+            namespace["create_missing_file"](fixture_thing)
+            self.assert_canonical(
+                Path("00 - Missing DB/MissingFixture.txt"),
+                "123\n\n\nNothing is Missing in Existing.lua! Good Work!\n",
+            )
+
+
+class ExplorationAndConduitTests(GeneratorTestCase):
+    def test_exploration_outputs_empty_table_and_unicode_fixtures(self):
+        tables = {
+            "AreaTable": ["ID,ParentAreaID,ContinentID,AreaName_lang", "10,0,1,區域  "],
+            "Map": ["ID,MapName_lang,ExpansionID,InstanceType", "1,Étoile,10,0"],
+        }
+        with working_directory(self.directory):
+            with patch.object(
+                exploration,
+                "download_csv",
+                side_effect=lambda table, build: tables[table],
+            ):
+                exploration.exploration_mapping("12.0.1.12345")
+                path = Path("ExplorationMapping.txt")
+                before = self.assert_canonical(path)
+                self.assertIn("-- 區域  \n", before.decode("utf-8"))
+                exploration.exploration_mapping("12.0.1.12345")
+                self.assertEqual(path.read_bytes(), before)
+            with patch.object(
+                exploration,
+                "download_csv",
+                side_effect=lambda table, build: tables[table][:1],
+            ):
+                exploration.exploration_mapping("12.0.1.12345")
+                contents = self.assert_canonical(path)
+                self.assertTrue(contents.endswith(b"Total explorations: 0\n\n"))
+
+    def test_conduit_outputs_are_repeatable_and_empty_input_stays_empty(self):
+        # Both scripts resolve CSVs beside __file__. Copy them together so the
+        # test exercises the real class lookup without rewriting tracked output.
+        directory = self.directory / "Conduits"
+        directory.mkdir()
+        for name in ("class_info.py", "conduits.py"):
+            shutil.copyfile(CONDUITS / name, directory / name)
+        fixtures = {
+            "soulbindconduititem.csv": "ID,ItemID,ConduitID\r\n1,100,10\r\n",
+            "soulbindconduit.csv": "ID,Unused,CovenantID,SpecSetID,Unused2\r\n10,0,1,99,0\r\n",
+            "chrspecialization.csv": "A,B,C,SpecID,ClassID\r\n0,0,0,1000,3\r\n0,0,0,2000,1\r\n",
+            "specsetmember.csv": "ID,SpecID,SetID\r\n1,1000,99\r\n2,2000,99\r\n",
+        }
+        for name, contents in fixtures.items():
+            (directory / name).write_bytes(contents.encode("utf-8"))
+
+        def run_conduits():
+            subprocess.run(
+                [sys.executable, str(directory / "conduits.py")],
+                cwd=self.directory,
+                check=True,
+            )
+
+        path = directory / "conduits_info.txt"
+        run_conduits()
+        before = self.assert_canonical(path, '{10,100,{1,3},"SL_COV_KYR"},\n')
+        run_conduits()
+        self.assertEqual(path.read_bytes(), before)
+        for name in ("soulbindconduititem.csv", "soulbindconduit.csv"):
+            header = fixtures[name].split("\r\n")[0]
+            (directory / name).write_bytes((header + "\r\n").encode("utf-8"))
+        run_conduits()
+        self.assertEqual(path.read_bytes(), b"")
 
 
 if __name__ == "__main__":
