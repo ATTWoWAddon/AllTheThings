@@ -1575,9 +1575,9 @@ namespace ATT
 			}
 
 			if (ProcessObjects[ObjType.item])
-				File.WriteAllText(".\\DBs\\" + "itemDB-" + DateStamp + ".json", ToolJson.Data.Serialize(new Dictionary<string, object> { { "items", dataItems.Values.ToList() } }));
+				ATT.TextFile.WriteAllText(".\\DBs\\" + "itemDB-" + DateStamp + ".json", ToolJson.Data.Serialize(new Dictionary<string, object> { { "items", dataItems.Values.ToList() } }), ATT.TextFile.Lf, ATT.TextFile.Utf8NoBom);
 			if (ProcessObjects[ObjType.quest])
-				File.WriteAllText(".\\DBs\\" + "questDB-" + DateStamp + ".json", ToolJson.Data.Serialize(new Dictionary<string, object> { { "quests", dataQuests.Values.ToList() } }));
+				ATT.TextFile.WriteAllText(".\\DBs\\" + "questDB-" + DateStamp + ".json", ToolJson.Data.Serialize(new Dictionary<string, object> { { "quests", dataQuests.Values.ToList() } }), ATT.TextFile.Lf, ATT.TextFile.Utf8NoBom);
 
 			Console.WriteLine("Done exporting the data.");
 			WaitForParsingData = false;

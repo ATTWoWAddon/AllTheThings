@@ -130,9 +130,9 @@ try {
 
 	if ($Tool -eq 'AssetDB Builder') {
 		$pathToLua = Join-Path $fixture '.db/standard/00 - DB/AssetDB/ids.lua'
-		$expectedLua = @('-- #if ids', '_.AssetDB = {', '[3]=1,', '[20]=1,', '};', '-- #endif', '') -join [Environment]::NewLine
-		$utf8 = [Text.UTF8Encoding]::new($true)
-		$expectedBytes = [byte[]]($utf8.GetPreamble() + $utf8.GetBytes($expectedLua))
+		# ids.lua uses LF on Windows too. The empty last element adds the final LF.
+		$expectedLua = @('-- #if ids', '_.AssetDB = {', '[3]=1,', '[20]=1,', '};', '-- #endif', '') -join "`n"
+		$expectedBytes = [Text.UTF8Encoding]::new($false).GetBytes($expectedLua)
 		$actualBytes = [IO.File]::ReadAllBytes($pathToLua)
 		if ([Convert]::ToBase64String($actualBytes) -cne [Convert]::ToBase64String($expectedBytes)) {
 			throw 'AssetDB output Lua did not match the expected file bytes.'
