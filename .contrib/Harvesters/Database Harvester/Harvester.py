@@ -10,6 +10,7 @@ from packaging.version import Version
 from typing import Optional
 from collections.abc import Iterable
 from QuestNames import get_quest_names
+from TextOutput import text_output
 from ThingTypes import (
     DATAS_FOLDER,
     FOREVER_FOLDER,
@@ -289,7 +290,7 @@ def build_profession_dict(flavor: str) -> dict[str, list[str]]:
 
 
 def read_file_in_order(file_path: str) -> list[str]:
-    with open(file_path, 'r') as file:
+    with open(file_path, 'r', encoding="utf-8-sig") as file:
         return [line.strip() for line in file.readlines()]
 
 
@@ -312,7 +313,7 @@ def check_build_difference() -> None:
     in_builds_not_in_dropdown = [item for item in builds_options if item not in dropdown_options]
 
     # Write the results to a new file
-    with open(output_file_path, 'w') as output_file:
+    with text_output(output_file_path) as output_file:
         output_file.write("Items in dropdown-options.txt but not in Builds.txt:\n")
         for item in in_dropdown_not_in_builds:
             output_file.write(f"{item}\n")
@@ -414,7 +415,7 @@ def get_itemdb_difference(profession: str, flavor: str) -> list[str]:
             f"{profession}.lua",
         )
     try:
-        with open(itemdb_path) as itemdb_file:
+        with open(itemdb_path, encoding="utf-8-sig") as itemdb_file:
             for line in itemdb_file:
                 try:
                     line = line.split(";")[0].split(",")[1]
@@ -777,7 +778,7 @@ def add_latest_data(build: str) -> None:
         with open(raw_path, "w", encoding="utf-8", newline="\n") as raw_file:
             raw_file.writelines(before_list)
         if difference and thing == Items:
-            with open("FastItem.txt", "w", encoding="utf-8") as item_file:
+            with text_output("FastItem.txt") as item_file:
                 for index, name_line in enumerate(difference):
                     id: str = re.sub("[^\\d^.]", "", name_line.split(DELIMITER)[0].strip())
                     try:
