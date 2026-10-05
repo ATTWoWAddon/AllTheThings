@@ -251,3 +251,6 @@ MiniJSON.cs text eol=crlf
 /.contrib/Harvesters/classicItemIDs.json text eol=lf
 /.contrib/.tools/*.deps.json text eol=lf
 /.contrib/.tools/*.runtimeconfig.json text eol=lf
+
+/.contrib/generator-tests/*.py text eol=lf
+/.contrib/generator-tests/requirements.txt text eol=lf
