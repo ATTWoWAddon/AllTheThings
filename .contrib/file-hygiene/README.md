@@ -56,5 +56,6 @@ in `$RUNNER_TEMP/parser/`. They run it from `.contrib/.tools` so relative
 configuration paths resolve correctly. Full Parser generation still
 requires Windows and its native Lua dependency.
 
-The `audit-before.txt` file is a historical baseline snapshot. It describes the
-original checkout and does not report the current policy.
+The historical Windows tests cover only the original implementation and commit.
+See [windows-validation.md](windows-validation.md) for the test date and results.
+The `audit-before.txt` snapshot records the policy at that time.
