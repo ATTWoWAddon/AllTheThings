@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Авто Открывать Модуль Аукциона",	-- TODO: verify it.
 		ko = "경매 모듈 자동 열기",	-- TODO: verify it.
 		cn = "自动打开拍卖模块",
-		-- TODO: tw = "",
+		tw = "自動開啟拍賣模組",
 	},
 })

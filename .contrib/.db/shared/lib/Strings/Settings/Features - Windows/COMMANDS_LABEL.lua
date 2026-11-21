@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Команды:",	-- TODO: verify it.
 		ko = "명령어:",	-- TODO: verify it.
 		cn = "命令：",
-		-- TODO: tw = "",
+		tw = "指令：",
 	},
 })

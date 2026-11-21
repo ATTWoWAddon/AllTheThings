@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Включите данную опцию, если Вы хотите автоматически открывать Список Аукциона при открытии аукциона.\n\nБыстрая Команда: /attauctions",	-- TODO: verify it.
 		ko = "경매장을 열 때 경매 목록을 자동으로 열려면 이 옵션을 활성화하세요.\n\n단축 명령어: /attauctions",	-- TODO: verify it.
 		cn = "如果你希望打开拍卖行时自动打开拍卖列表，请启用此选项。\n\n快捷命令：/attauctions",
-		-- TODO: tw = "",
+		tw = "啟用此選項後，開啟拍賣場時會自動顯示拍賣清單。\n\n快捷指令：/attauctions",
 	},
 })

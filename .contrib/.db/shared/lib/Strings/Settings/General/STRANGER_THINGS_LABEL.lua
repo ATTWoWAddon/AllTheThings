@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Очень Странные Штучки",
 		ko = "기묘한 항목",	-- TODO: verify it.
 		cn = "陌生事物",
-		tw = "Stranger Things",	-- TODO: verify it.
+		tw = "怪奇物語",
 	},
 })
