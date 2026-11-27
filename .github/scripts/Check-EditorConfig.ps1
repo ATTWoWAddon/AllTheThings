@@ -284,14 +284,16 @@ $groups = @{
 	'parser-config' = @{
 		Pathspecs = @(
 			':(glob).contrib/.db/*.config',
-			':(glob).contrib/.db/**/*.config'
+			':(glob).contrib/.db/**/*.config',
+			'.contrib/.db/shared/objects/ObjectDB/manifest.json'
 		)
 		Required = @(
 			'.contrib/.db/shared/.config/root.config',
 			'.contrib/.db/shared/.config/debug.config',
-			'.contrib/.db/standard/.config/retail/retail.config'
+			'.contrib/.db/standard/.config/retail/retail.config',
+			'.contrib/.db/shared/objects/ObjectDB/manifest.json'
 		)
-		Minimum = 23
+		Minimum = 24
 	}
 
 }
