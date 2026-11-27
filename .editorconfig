@@ -116,7 +116,7 @@ trim_trailing_whitespace = true
 insert_final_newline = true
 
 # Markdown documentation
-[/{AGENTS.md,CLAUDE.md,README.md,docs/deprecated-wow-api-audit.md}]
+[/{AGENTS.md,CLAUDE.md,README.md,docs/deprecated-wow-api-audit.md,docs/objectdb.md}]
 charset = utf-8
 end_of_line = lf
 indent_style = space

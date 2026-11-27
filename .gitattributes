@@ -145,6 +145,7 @@ docs export-ignore
 
 # Documentation
 /docs/deprecated-wow-api-audit.md text eol=lf
+/docs/objectdb.md text eol=lf
 
 # VS Code workspace configuration
 /.vscode/*.json text eol=lf
