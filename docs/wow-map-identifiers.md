@@ -28,18 +28,25 @@ For example, the Classic 1.15.9.70576 data contains these three assignments.
 All three views share parent **UiMap 1415**. Their physical **Map 0** is a
 valid database ID. ATT's Parser follows these relationships when building
 data. For example, it looks up a map object's UiMap assignments and their
-areas to find a wild battle pet level. It uses the UiMap record's
-`ContentTuningID` to look up level tuning. [Classic UI maps][uimap-csv] ·
-[Classic areas][area-csv] · [Parser map export][map-export]
+areas to find a wild battle pet level. If the map has no explicit `lvl`, the
+Parser follows `UiMap.ContentTuningID` and uses the tuning record's
+`MinLevelSquish` when that value exceeds 1. [Classic UI maps][uimap-csv] ·
+[Classic areas][area-csv] · [Parser map export][map-export] · [Level tuning][tuning-export]
 
 ## Instance identity, names, and lockouts
 
 The first argument to `inst(...)` is ATT's `instanceID`. It usually identifies
-a `JournalInstance` entry. ATT also assigns keys to instances with no journal
-entry, including Season of Discovery content. The Parser's flavour-specific
-InstanceDB maps those keys to `Map.ID` and supplies `savedInstanceID`. For
-example, SoD explicitly maps Scarlet Enclave's ATT key 2856 to physical map
-2856. Its area is 16236. [SoD instance mappings][sod-inst] ·
+a `JournalInstance` entry. A journal row can reference a physical map through
+`MapID` and a named area through `AreaID`. When the client's interface
+version is at least 50000 and `EJ_GetInstanceInfo` is available, ATT calls it
+with the journal ID and caches the name, lore, icon, and link it returns.
+[Journal schema][journal-schema] · [Encounter Journal lookup][journal-lookup]
+
+ATT also assigns keys to instances with no journal entry, including Season
+of Discovery content. The Parser's flavour-specific InstanceDB maps instance
+keys to `Map.ID` and supplies `savedInstanceID`. For example, SoD explicitly
+maps Scarlet Enclave's ATT key 2856 to physical map 2856. Its area is 16236.
+[SoD instance mappings][sod-inst] ·
 [Scarlet Enclave area record][scarlet-area]
 
 The number **230** illustrates why the field matters. Physical map 230 is
@@ -84,6 +91,16 @@ Here **0** means ATT could not resolve the location. The Mini List looks up the 
 in ATT's `mapID` index to find its content. [Map resolution][resolve] ·
 [Mini List lookup][mini] · [Local List lookup][local-list] · [Blizzard map API][map-api]
 
+`UiMapXMapArt` associates a UI map with a `UiMapArt` record and carries a
+`PhaseID`, so a single view can have different artwork as the world changes.
+ATT asks `C_Map.GetMapArtID(uiMapID)` which art is active. A group lists the
+art IDs that select its content on that view in `zoneTextArtIDs`.
+For example, art **962** on the Silithus map selects **Silithus (The Wound)**
+in the Mini List. ATT checks that art match before checking zone names.
+[Map art schema][art-schema] · [Map art association][art-association] ·
+[Blizzard map art API][art-api] · [Silithus data][silithus-art] ·
+[Art registration][art-registration] · [Art matching][art-match]
+
 A group's `zoneTextAreaID` or `zoneTextAreaIDs` serves two purposes. ATT
 uses `C_Map.GetAreaInfo` on the first area to supply a localized map label.
 It also registers **every** listed area as a way to recognize the group
@@ -103,6 +120,27 @@ displays an exploration's name with `C_Map.GetAreaInfo(explorationID)`.
 [Exploration class][explore-class] · [Player exploration update][explore-player] ·
 [Blizzard exploration API][explore-api]
 
+An exploration achievement criterion (type 43) uses a `WorldMapOverlay` ID as
+its asset. In the Classic data, an overlay references a `UiMapArt` and up to
+four `AreaTable` IDs. The Parser uses the first area to link the criterion to
+an existing ATT exploration entry. For referenced overlays it exports the
+populated area IDs in `L.WORLD_MAP_OVERLAY_DATA`, keyed by overlay ID. ATT
+counts the criterion as complete when the character has explored any listed
+area. [Classic overlay data][overlay-csv] · [Parser criteria linking][overlay-link] ·
+[Overlay export][overlay-export] · [Exploration criterion progress][overlay-progress]
+
+## Related tables
+
+These client tables describe relationships beyond the ATT Parser inputs
+used above.
+
+| Table | Relationship |
+| --- | --- |
+| [`UiMapGroupMember`][group-schema] | Places a `UiMapID` in a `UiMapGroupID` with a `FloorIndex` and `RelativeHeightIndex`. |
+| [`UiMapLink`][link-schema] | Connects a `ParentUiMapID` and a `ChildUiMapID` with UI bounds (`UiMin`, `UiMax`). |
+| [`WMOAreaTable`][wmo-schema] | Associates a world model and group (`WMOID`, `WMOGroupID`) with an `AreaTableID`. |
+| [`MapDifficulty`][difficulty-schema] | Associates a physical `MapID` with a `DifficultyID` and records settings such as `MaxPlayers`. |
+
 [map-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/Map.dbd#L1-L23
 [ui-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/UiMap.dbd#L1-L16
 [area-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/AreaTable.dbd#L1-L14
@@ -111,6 +149,9 @@ displays an exploration's name with `C_Map.GetAreaInfo(explorationID)`.
 [uimap-csv]: ../.contrib/.db/standard/.config/.wago/01%20-%20Classic/UiMap.1.15.9.70576.csv#L21
 [area-csv]: ../.contrib/.db/standard/.config/.wago/01%20-%20Classic/AreaTable.1.15.9.70576.csv#L10
 [map-export]: ../.contrib/src/Parser/Export/Object%20Data/MapData.cs#L81
+[tuning-export]: ../.contrib/src/Parser/Export/Object%20Data/MapData.cs#L99
+[journal-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/JournalInstance.dbd#L1-L10
+[journal-lookup]: ../src/Classes/Maps.lua#L1176
 [sod-inst]: ../.contrib/.db/season%20of%20discovery/00%20-%20DB/InstanceDB.lua#L12
 [sod-ids]: ../.contrib/.db/season%20of%20discovery/00%20-%20DB/InstanceDB.lua#L47
 [wing-ids]: ../.contrib/.db/season%20of%20discovery/00%20-%20DB/InstanceDB.lua#L213
@@ -131,7 +172,21 @@ displays an exploration's name with `C_Map.GetAreaInfo(explorationID)`.
 [mini]: ../src/UI/Windows/Mini%20List.lua#L118
 [local-list]: ../src/UI/Windows/Local%20List.lua#L105
 [map-api]: https://github.com/Gethe/wow-ui-source/blob/4192ac60067fc55566182291bc67c85dd9b6794d/Interface/AddOns/Blizzard_APIDocumentationGenerated/MapDocumentation.lua#L25-L37
+[art-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/UiMapArt.dbd#L1-L5
+[art-association]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/UiMapXMapArt.dbd#L1-L5
+[art-api]: https://github.com/Gethe/wow-ui-source/blob/4192ac60067fc55566182291bc67c85dd9b6794d/Interface/AddOns/Blizzard_APIDocumentationGenerated/MapDocumentation.lua#L91-L103
+[silithus-art]: ../.contrib/.db/standard/02%20-%20Outdoor%20Zones/01%20Kalimdor/Silithus%20%28The%20Wound%29.lua#L17
+[art-registration]: ../src/Cache.lua#L506
+[art-match]: ../src/Classes/Maps.lua#L102
 [remap]: ../src/Cache.lua#L523
 [explore-class]: ../src/Classes/Maps.lua#L386
 [explore-player]: ../src/Classes/Maps.lua#L759
 [explore-api]: https://github.com/Gethe/wow-ui-source/blob/4192ac60067fc55566182291bc67c85dd9b6794d/Interface/AddOns/Blizzard_APIDocumentationGenerated/MapExplorationDocumentation.lua#L11-L23
+[overlay-csv]: ../.contrib/.db/standard/.config/.wago/01%20-%20Classic/WorldMapOverlay.1.15.9.70576.csv#L1
+[overlay-link]: ../.contrib/src/Parser/Framework/Framework.Processing.cs#L2966
+[overlay-export]: ../.contrib/src/Parser/Framework/Framework.cs#L3458
+[overlay-progress]: ../src/Classes/Achievement%20Data.lua#L407
+[group-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/UiMapGroupMember.dbd#L1-L7
+[link-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/UiMapLink.dbd#L1-L10
+[wmo-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/WMOAreaTable.dbd#L1-L13
+[difficulty-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/MapDifficulty.dbd#L1-L9
