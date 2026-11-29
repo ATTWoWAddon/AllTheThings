@@ -1902,6 +1902,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 					return t;
 				end]],
 				groups = {
+					recipe(33388, {	-- Apprentice Riding
+						cost = 1000000,
+						lvl = 40,
+					}),
+					recipe(33391, {	-- Journeyman Riding
+						cost = 10000000,
+						lvl = 60,
+					}),
 					recipe(824, {	-- Horse Riding
 						cost = 200000,
 						lvl = 40,

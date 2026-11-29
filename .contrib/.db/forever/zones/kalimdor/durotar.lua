@@ -1819,6 +1819,14 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 					return t;
 				end]],
 				groups = {
+					recipe(33388, {	-- Apprentice Riding
+						cost = 1000000,
+						lvl = 40,
+					}),
+					recipe(33391, {	-- Journeyman Riding
+						cost = 10000000,
+						lvl = 60,
+					}),
 					recipe(10861, {	-- Raptor Riding
 						cost = 200000,
 						lvl = 40,
