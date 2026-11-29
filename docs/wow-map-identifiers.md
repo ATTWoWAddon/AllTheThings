@@ -33,6 +33,110 @@ Parser follows `UiMap.ContentTuningID` and uses the tuning record's
 `MinLevelSquish` when that value exceeds 1. [Classic UI maps][uimap-csv] ·
 [Classic areas][area-csv] · [Parser map export][map-export] · [Level tuning][tuning-export]
 
+## Tables by flavour and build
+
+The six live client families below use the builds in ATT's November 2026
+[client inventory][client-inventory]. Classic Era and Season of Discovery
+share client tables. ATT selects its `Vanilla` or `VanillaSOD` dataset by
+active season. Retail PTR 12.1.7.71087 is a test client. Wrath Classic
+3.4.5.63697 and Cataclysm Classic 4.4.2.60895 are historical comparisons.
+"Unavailable" below means Wago returned no table for the requested build.
+Client UI and API availability are covered under
+[Dungeon Journal availability by client](#dungeon-journal-availability-by-client).
+[Era configuration][era-config] · [SoD configuration][sod-config]
+
+### Outdoor zones and world bosses
+
+All six snapshots contain `Map`, `AreaTable`, `UiMap`, and `UiMapAssignment`.
+To locate **Elwynn Forest**, select assignments with `MapID = 0` (Eastern
+Kingdoms) and `AreaID = 12`, then read each view's `UiMap.ParentUiMapID`.
+Retail returns two distinct views.
+
+| Client | Exact build | Elwynn UiMap → parent UiMap | Assignment records |
+| --- | --- | --- | --- |
+| Classic Era / SoD | 1.15.9.70576 | 1429 → 1415 | [46739][assign-csv] |
+| TBC Anniversary | 2.5.6.70577 | 1429 → 1415 | [64400][elwynn-tbc] |
+| Titan Reforged | 3.80.2.70522 | 1429 → 1415 | [64400][elwynn-titan] |
+| Forever | 1.60.1.71139 | 1429 → 1415 | [46739][elwynn-forever] |
+| Mists Classic | 5.5.4.71089 | 37 → 13 | [64400][elwynn-mists] |
+| Retail | 12.1.5.70961 | 37 → 13 and 1256 → 1208 | [39462][elwynn-retail] and [45826][elwynn-retail-second] |
+
+ATT's checked-in CSVs also contain `WorldMapOverlay` (exploration),
+`ContentTuning` (levels), and `TaxiNodes` (flight points) for all six. Wago
+exports `UiMapXMapArt` and `UiMapArt` (artwork), `WMOAreaTable` (world model
+areas), and `AreaPOI` (points of interest) for all six. Of these builds,
+`UiMapLink` has published rows for TBC, Titan, Mists and Retail, and
+`UiMapGroupMember` for Mists and Retail. [Classic Parser inputs][classic-inputs] ·
+[Map art associations][outdoor-art] · [World model areas][outdoor-wmo] ·
+[Points of interest][outdoor-poi] · [UI links][outdoor-links] · [UI map groups][outdoor-groups]
+
+**Sha of Anger** shows why an outdoor boss can have a `DungeonEncounter` row.
+In Mists, battle **1564** is on physical map **870** (Pandaria). On that map,
+area **5841** is assigned to UiMap **379** (Kun-Lai Summit). Journal encounter
+**691** uses that view, but its `DungeonEncounterID` is **0**. Its parent,
+journal instance **322** (Pandaria), lists map **996**. ATT places `e(691)`
+at a Kun-Lai Summit coordinate and supplies NPC **60491**.
+[Battle rows][mists-battles] · [Zone assignment][sha-assignment] ·
+[Journal encounters][mists-journal] · [Journal instances][mists-instances] ·
+[ATT world boss data][sha-att]
+
+### Dungeons and raids
+
+All six builds have public rows for the physical `Map`, the fights on it
+(`DungeonEncounter`), and its supported modes (`MapDifficulty` joined to
+`Difficulty`). The following examples use the IDs in those exports. The
+journal column counts all `JournalEncounter` rows, including entries whose
+battle reference is zero. [Mists maps][mists-physical] · [Map difficulties][mists-map-diff] ·
+[Difficulty IDs][mists-diff]
+
+| Client | Physical map → battle | Journal encounter export |
+| --- | --- | --- |
+| Classic Era / SoD | Deadmines **36** → Edwin VanCleef **2747**. The same client tables include SoD's Scarlet Enclave **2856** → Balnazzar **3185**. [Encounters][era-battles] | Unavailable |
+| TBC Anniversary | Hellfire Ramparts **543** → Omor the Unscarred **1891**. The map supports Normal **1** and Heroic **2**. [Encounters][tbc-battles] · [Map difficulties][tbc-map-diff] | Unavailable |
+| Titan Reforged | Icecrown Citadel **631** → The Lich King **856**. The map includes 25-player Titan-Reforged difficulty **244**. [Encounters][titan-battles] · [Map difficulties][titan-map-diff] | Unavailable |
+| Forever | City of Dalaran **2959** → Arcane Anomaly **3298**. [Encounters][forever-battles] | Unavailable |
+| Mists Classic | Heart of Fear **1009** → Garalon **1463**. [Encounters][mists-battles] | [430 rows][mists-journal] |
+| Retail | Voidscar Arena **2923** → Taz'Rah **3285**. Journal entry **2791** points to that battle. [Encounters][retail-battles] | [1,161 rows][retail-journal] |
+
+Mists and Retail have public rows for `JournalInstance`, `JournalEncounter`,
+`JournalEncounterCreature`, `JournalEncounterSection`, `JournalEncounterItem`,
+`JournalEncounterXDifficulty`, and `JournalItemXDifficulty`. Those seven
+exports were unavailable for the other four live client families. Historical
+Cataclysm Classic exported the first six tables in this list. Its
+`JournalItemXDifficulty` export was unavailable. All six live families
+have `LFGDungeons` and `GroupFinderActivity` rows. Of the six, only Mists
+and Retail have published `MapChallengeMode` rows. These tables describe
+guide content, queue entries, activities, and challenge modes independently
+of the physical fight. [Mists journal loot][mists-loot] ·
+[Item difficulties][mists-loot-diffs] · [Era Dungeon Finder entries][era-lfg] ·
+[Era group activities][era-activities] · [Mists challenge modes][mists-challenge]
+
+### Which Mists encounters link in both directions?
+
+In **5.5.4.71089**, **99 of 430** journal encounter rows have a nonzero
+`DungeonEncounterID`, and all 99 targets exist. These are exactly the same
+(journal ID, battle ID) pairs as in Cataclysm Classic **4.4.2.60895**. They
+cover every encounter in journal instances **63–78** and **184–187**,
+including Deadmines, Firelands, Zul'Gurub, End Time, and Dragon Soul. The
+remaining **331** entries span **62** other journal instances with encounter
+rows, including Heart of Fear, Dire Maul, and the Pandaria world bosses.
+All 331 store **0** in that field. [Mists journal encounters][mists-journal] ·
+[Mists journal instances][mists-instances] · [Mists battles][mists-battles] ·
+[Historical Cataclysm journal encounters][cata-journal]
+
+| Mists lookup | Result in this build |
+| --- | --- |
+| **Unique in both directions** | The 99 links reach 94 distinct battles. **91** of those battles resolve to exactly one journal row. For example, Deadmines journal entry **89** → Glubtok battle **1064**, and filtering journal rows by **1064** returns only **89**. |
+| **Several journal entries for one battle** | Battle **788** returns journal entries **177–180** (Cache of Madness). In End Time, **1268** (Second Echo) returns **283, 285**, and **1269** (First Echo) returns **323, 340**. Each journal row has one direct target. |
+| **No direct link** | Garalon's journal entry **713** stores **0**, although battle **1463** exists on map **1009**. Sha of Anger's **691** likewise stores **0**. In Retail **12.1.5.70961**, Garalon's **713** explicitly points to **1463**. [Retail journal encounters][retail-journal] |
+
+A direct link establishes the stored relationship. In Mists the four Cache
+of Madness entries reference battle **788** on map **309**, while their
+journal instance **76** is on map **859**. There is also a separate battle
+**1188** named *Cache of Madness* on **859**. Verifying which ID the game
+reports during that fight requires an encounter event from the relevant
+client. [Mists battles][mists-battles] · [Mists journal instances][mists-instances]
+
 ## Instance identity, names, and lockouts
 
 The first argument to `inst(...)` is ATT's `instanceID`. It usually identifies
@@ -92,8 +196,8 @@ when loot closes. It records boss names and kill flags returned by
 
 A `JournalEncounter` row describes a boss encounter in the guide.
 `JournalInstanceID` identifies its guide entry for the dungeon or raid,
-`DungeonEncounterID` links to the game encounter, and `UiMapID` can identify
-the map view. The `DungeonEncounter` row in turn carries `MapID` and
+a populated `DungeonEncounterID` links to the game encounter, and
+`UiMapID` can identify the map view. The `DungeonEncounter` row in turn carries `MapID` and
 `DifficultyID`. ATT's `e(...)` takes the journal encounter key. When ATT uses
 the journal, it calls `EJ_GetEncounterInfo` for the name, description, and
 link, and `EJ_GetCreatureInfo` for creature display IDs. On its fallback
@@ -410,3 +514,40 @@ used above.
 [zg-maps]: ../.contrib/.db/standard/00%20-%20DB/InstanceDB.lua#L35
 [madness-dungeon-loot]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/04%20-%20Cataclysm/2%20-%20Dungeons/Zul%27Gurub.lua#L771
 [madness-raid-loot]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/1.7%20Zul%27Gurub.lua#L1216
+[client-inventory]: deprecated-wow-api-audit.md#L21
+[era-config]: ../.contrib/.db/standard/.config/classic/01%20-%20Classic%20Era.config#L10
+[sod-config]: ../.contrib/.db/season%20of%20discovery/.config/season%20of%20discovery.config#L8
+[classic-inputs]: ../.contrib/.db/standard/.config/.wago/01%20-%20Classic
+[sha-att]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/05%20-%20Mists%20of%20Pandaria/1%20-%20World%20Bosses.lua#L776
+[sha-assignment]: ../.contrib/.db/standard/.config/.wago/05%20-%20Mists%20of%20Pandaria/UiMapAssignment.5.5.4.71089.csv#L2763
+[elwynn-tbc]: ../.contrib/.db/standard/.config/.wago/02%20-%20The%20Burning%20Crusade/UiMapAssignment.2.5.6.70577.csv#L1237
+[elwynn-titan]: ../.contrib/.db/Titanforged/.config/.wago/CN-%20Titanforged/UiMapAssignment.3.80.2.70522.csv#L1844
+[elwynn-forever]: ../.contrib/.db/forever/.config/.wago/UiMapAssignment.1.60.1.71139.csv#L20
+[elwynn-mists]: ../.contrib/.db/standard/.config/.wago/05%20-%20Mists%20of%20Pandaria/UiMapAssignment.5.5.4.71089.csv#L3534
+[elwynn-retail]: ../.contrib/.db/standard/.config/.wago/12%20-%20Midnight/UiMapAssignment.12.1.5.70961.csv#L218
+[elwynn-retail-second]: ../.contrib/.db/standard/.config/.wago/12%20-%20Midnight/UiMapAssignment.12.1.5.70961.csv#L6121
+[outdoor-art]: https://wago.tools/db2/UiMapXMapArt/csv?build=1.15.9.70576
+[outdoor-wmo]: https://wago.tools/db2/WMOAreaTable/csv?build=1.15.9.70576
+[outdoor-poi]: https://wago.tools/db2/AreaPOI/csv?build=1.15.9.70576
+[outdoor-links]: https://wago.tools/db2/UiMapLink/csv?build=2.5.6.70577
+[outdoor-groups]: https://wago.tools/db2/UiMapGroupMember/csv?build=5.5.4.71089
+[mists-battles]: https://wago.tools/db2/DungeonEncounter/csv?build=5.5.4.71089
+[mists-journal]: https://wago.tools/db2/JournalEncounter/csv?build=5.5.4.71089
+[mists-instances]: https://wago.tools/db2/JournalInstance/csv?build=5.5.4.71089
+[era-battles]: https://wago.tools/db2/DungeonEncounter/csv?build=1.15.9.70576
+[tbc-battles]: https://wago.tools/db2/DungeonEncounter/csv?build=2.5.6.70577
+[titan-battles]: https://wago.tools/db2/DungeonEncounter/csv?build=3.80.2.70522
+[forever-battles]: https://wago.tools/db2/DungeonEncounter/csv?build=1.60.1.71139
+[retail-battles]: https://wago.tools/db2/DungeonEncounter/csv?build=12.1.5.70961
+[retail-journal]: https://wago.tools/db2/JournalEncounter/csv?build=12.1.5.70961
+[mists-loot]: https://wago.tools/db2/JournalEncounterItem/csv?build=5.5.4.71089
+[mists-loot-diffs]: https://wago.tools/db2/JournalItemXDifficulty/csv?build=5.5.4.71089
+[era-lfg]: https://wago.tools/db2/LFGDungeons/csv?build=1.15.9.70576
+[era-activities]: https://wago.tools/db2/GroupFinderActivity/csv?build=1.15.9.70576
+[mists-challenge]: https://wago.tools/db2/MapChallengeMode/csv?build=5.5.4.71089
+[cata-journal]: https://wago.tools/db2/JournalEncounter/csv?build=4.4.2.60895
+[mists-physical]: https://wago.tools/db2/Map/csv?build=5.5.4.71089
+[mists-map-diff]: https://wago.tools/db2/MapDifficulty/csv?build=5.5.4.71089
+[mists-diff]: https://wago.tools/db2/Difficulty/csv?build=5.5.4.71089
+[tbc-map-diff]: https://wago.tools/db2/MapDifficulty/csv?build=2.5.6.70577
+[titan-map-diff]: https://wago.tools/db2/MapDifficulty/csv?build=3.80.2.70522
