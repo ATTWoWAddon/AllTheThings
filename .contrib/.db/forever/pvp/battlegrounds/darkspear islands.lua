@@ -31,7 +31,7 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				coords = HORDE_WARBRINGER_COORDS,
 				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = HORDE_ONLY,
-				-- TODO: Wowhead lists two level 30 versions of this quest (98887 and 98888).
+				-- TODO: One of 98887/98888 is likely repeatable, like 98895/98896; confirm in game which one.
 				lvl = { 30, 39 },
 			}),
 			q(98888, {	-- Conflict at Darkspear Islands [Level 30]
@@ -46,6 +46,14 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				coords = HORDE_WARBRINGER_COORDS,
 				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = HORDE_ONLY,
+				-- TODO: One of 98889/98890 is likely repeatable, like 98895/98896; confirm in game which one.
+				lvl = { 40, 49 },
+			}),
+			q(98890, {	-- Conflict at Darkspear Islands [Level 40]
+				qg = 15350,	-- Horde Warbringer
+				coords = HORDE_WARBRINGER_COORDS,
+				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
+				races = HORDE_ONLY,
 				lvl = { 40, 49 },
 			}),
 			q(98891, {	-- Conflict at Darkspear Islands [Level 50]
@@ -53,9 +61,25 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				coords = HORDE_WARBRINGER_COORDS,
 				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = HORDE_ONLY,
+				-- TODO: One of 98891/98892 is likely repeatable, like 98895/98896; confirm in game which one.
+				lvl = { 50, 59 },
+			}),
+			q(98892, {	-- Conflict at Darkspear Islands [Level 50]
+				qg = 15350,	-- Horde Warbringer
+				coords = HORDE_WARBRINGER_COORDS,
+				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
+				races = HORDE_ONLY,
 				lvl = { 50, 59 },
 			}),
 			q(98893, {	-- Conflict at Darkspear Islands [Level 60]
+				qg = 15350,	-- Horde Warbringer
+				coords = HORDE_WARBRINGER_COORDS,
+				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
+				races = HORDE_ONLY,
+				-- TODO: One of 98893/98894 is likely repeatable, like 98895/98896; confirm in game which one.
+				lvl = { 60, 69 },
+			}),
+			q(98894, {	-- Conflict at Darkspear Islands [Level 60]
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
 				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
@@ -79,11 +103,20 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 			q(98896, {	-- Darkspear Islands Clash [Level 30]
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
+				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = ALLIANCE_ONLY,
-				-- TODO: Wowhead lists two level 30 versions of this quest (98895 and 98896) and doesn't show this one's objectives yet.
+				repeatable = true,
 				lvl = { 30, 39 },
 			}),
 			q(98897, {	-- Darkspear Islands Clash [Level 40]
+				qg = 15351,	-- Alliance Brigadier General
+				coords = ALLIANCE_BRIGADIER_COORDS,
+				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
+				races = ALLIANCE_ONLY,
+				-- TODO: One of 98897/98898 is likely repeatable, like 98895/98896; confirm in game which one.
+				lvl = { 40, 49 },
+			}),
+			q(98898, {	-- Darkspear Islands Clash [Level 40]
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
 				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
@@ -95,9 +128,25 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				coords = ALLIANCE_BRIGADIER_COORDS,
 				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = ALLIANCE_ONLY,
+				-- TODO: One of 98899/98900 is likely repeatable, like 98895/98896; confirm in game which one.
+				lvl = { 50, 59 },
+			}),
+			q(98900, {	-- Darkspear Islands Clash [Level 50]
+				qg = 15351,	-- Alliance Brigadier General
+				coords = ALLIANCE_BRIGADIER_COORDS,
+				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
+				races = ALLIANCE_ONLY,
 				lvl = { 50, 59 },
 			}),
 			q(98901, {	-- Darkspear Islands Clash [Level 60]
+				qg = 15351,	-- Alliance Brigadier General
+				coords = ALLIANCE_BRIGADIER_COORDS,
+				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
+				races = ALLIANCE_ONLY,
+				-- TODO: One of 98901/98902 is likely repeatable, like 98895/98896; confirm in game which one.
+				lvl = { 60, 69 },
+			}),
+			q(98902, {	-- Darkspear Islands Clash [Level 60]
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
 				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
