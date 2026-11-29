@@ -999,6 +999,20 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 					i(4973),	-- Plains Hunter Wristguards
 				},
 			}),
+			q(98476, {	-- More Unstable Magic
+				sourceQuest = 98477,	-- Unstable Magic
+				qg = 272633,	-- Nuara Tremorhoof
+				coord = { 33.4, 22.6, MAP.MULGORE },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = HORDE_ONLY,
+				repeatable = true,
+				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/5 Mote of Unstable Magic
+						provider = { "i", 274964 },	-- Mote of Unstable Magic
+					}),
+				},
+			}),
 			q(99101, {	-- Our Ancient Enemy
 				sourceQuests = {
 					99081,	-- Grim Tidings
