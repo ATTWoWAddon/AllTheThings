@@ -48,6 +48,8 @@ link_beta_files() {
 		rsync -a --link-dest="$PWD/db/.beta/Categories/" "$PWD/db/.beta/Categories/" "$1/db/Standard/Categories"
 		rsync -a "$PWD/db/.beta/Database.xml" "$1/db/Standard/Database.xml"
 		rsync -a "$PWD/db/.beta/LocalizationDB.lua" "$1/db/Standard/LocalizationDB.lua"
+		rsync -a "$PWD/db/.beta/NameDB.lua" "$1/db/Standard/NameDB.lua"
+		rsync -a --link-dest="$PWD/db/.beta/Locales/" "$PWD/db/.beta/Locales/" "$1/db/Standard/Locales"
 		rsync -a "$PWD/db/.beta/ReferenceDB.lua" "$1/db/Standard/ReferenceDB.lua"
 
 		rsync -a --link-dest="$PWD/assets/" "$PWD/assets/" "$1/assets"
@@ -78,6 +80,8 @@ link_ptr_files() {
 		rsync -a --link-dest="$PWD/db/.ptr/Categories/" "$PWD/db/.ptr/Categories/" "$1/db/Standard/Categories"
 		rsync -a "$PWD/db/.ptr/Database.xml" "$1/db/Standard/Database.xml"
 		rsync -a "$PWD/db/.ptr/LocalizationDB.lua" "$1/db/Standard/LocalizationDB.lua"
+		rsync -a "$PWD/db/.ptr/NameDB.lua" "$1/db/Standard/NameDB.lua"
+		rsync -a --link-dest="$PWD/db/.ptr/Locales/" "$PWD/db/.ptr/Locales/" "$1/db/Standard/Locales"
 		rsync -a "$PWD/db/.ptr/ReferenceDB.lua" "$1/db/Standard/ReferenceDB.lua"
 
 		rsync -a --link-dest="$PWD/assets/" "$PWD/assets/" "$1/assets"

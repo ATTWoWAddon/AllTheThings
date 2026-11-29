@@ -1295,6 +1295,7 @@ namespace ATT
 				var AllContainerClones = new SortedDictionary<string, List<object>>(AllContainers, StringComparer.InvariantCulture);
 				var builder = new StringBuilder("<Ui xmlns=\"http://www.blizzard.com/wow/ui/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.blizzard.com/wow/ui/..\\FrameXML\\UI.xsd\">");
 				builder.AppendLine().Append("\t<Script file=\"LocalizationDB.lua\"/>");
+				builder.AppendLine().Append("\t<Script file=\"NameDB.lua\"/>");
 				var categoryFolder = Path.Combine(directory, "Categories");
 				if (Directory.Exists(categoryFolder)) Directory.Delete(categoryFolder, true);
 				Directory.CreateDirectory(categoryFolder);
