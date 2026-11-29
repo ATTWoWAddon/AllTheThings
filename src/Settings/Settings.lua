@@ -880,35 +880,46 @@ settings.ApplySettingsMetatable = function(self, container, meta)
 		RawSettings[container] = settingscontainer
 	end
 end
+-- The parts of a mode are arranged by the format of the locale, since their order differs between languages
+local function Trim(text)
+	return text and text:match("^%s*(.-)%s*$") or "";
+end
+local function FormatMode(who, kind, extra)
+	local parts = { WHO = Trim(who), TYPE = Trim(kind), EXTRA = Trim(table.concat(extra, " ")), MODE = Trim(L.MODE) };
+	local text = L.MODE_FORMAT:gsub("{(%u+)}", function(key) return parts[key] or ""; end);
+	return Trim((text:gsub("%s+", " ")));
+end
 settings.GetModeString = function(self)
-	local mode = L.MODE;
+	-- who: the character, the account or debug; kind: how appearances are collected; extra: what is tracked
+	local who, kind, extra, suffix = "", "", {}, "";
 	if settings:Get("Thing:Transmog") or app.MODE_DEBUG then
 		if self:Get("Completionist") then
-			mode = L.TITLE_COMPLETIONIST .. mode
+			kind = L.TITLE_COMPLETIONIST;
 		else
-			mode = L.TITLE_UNIQUE_APPEARANCE .. mode
+			kind = L.TITLE_UNIQUE_APPEARANCE;
 		end
 	end
 	if app.MODE_DEBUG then
-		mode = L.TITLE_DEBUG .. mode;
+		who = L.TITLE_DEBUG;
 	else
 		if app.MODE_ACCOUNT then
 			if self:Get("FactionMode") then
 				local englishFaction = UnitFactionGroup("player")
 				if englishFaction == "Alliance" then
-					mode = L.TITLE_ALLIANCE .. " " .. mode
+					who = L.TITLE_ALLIANCE;
 				elseif englishFaction == "Horde" then
-					mode = L.TITLE_HORDE .. " " .. mode
+					who = L.TITLE_HORDE;
 				else
-					mode = L.TITLE_NEUTRAL .. " " .. mode
+					who = L.TITLE_NEUTRAL;
 				end
 			else
-				mode = L.TITLE_ACCOUNT .. mode
+				who = L.TITLE_ACCOUNT;
 			end
 		elseif self:Get("MainOnly") and not self:Get("Completionist") then
-			mode = app.ClassName .. " " .. mode .. L.TITLE_MAIN_ONLY
+			who = app.ClassName;
+			suffix = L.TITLE_MAIN_ONLY;
 		else
-			mode = app.ClassName .. " " .. mode
+			who = app.ClassName;
 		end
 
 		local solo = not app.MODE_DEBUG_OR_ACCOUNT
@@ -981,39 +992,40 @@ settings.GetModeString = function(self)
 			end
 		end
 		if thingCount == 0 then
-			mode = L.TITLE_NONE_THINGS .. mode;
+			extra[#extra + 1] = L.TITLE_NONE_THINGS;
 		elseif thingCount == 1 then
-			mode = things[1] .. L.TITLE_ONLY .. mode;
+			extra[#extra + 1] = things[1] .. L.TITLE_ONLY;
 		elseif thingCount == 2 then
-			mode = things[1] .. " + " .. things[2] .. L.TITLE_ONLY .. mode;
+			extra[#extra + 1] = things[1] .. " + " .. things[2] .. L.TITLE_ONLY;
 		elseif insaneCount == insaneTotalCount and hasAllInsaneFilters then
 			-- only Insane if not hiding anything!
 			if settings:NonMode() then
 				-- don't add Insane :)
 			else
-				mode = L.TITLE_INSANE .. mode
+				extra[#extra + 1] = L.TITLE_INSANE;
 			end
 		elseif rankedCount == rankedTotalCount then
 			-- only Ranked if not hiding anything!
 			if settings:NonMode() then
 				-- don't add Ranked :)
 			else
-				mode = L.TITLE_RANKED .. mode
+				extra[#extra + 1] = L.TITLE_RANKED;
 			end
 		elseif coreCount == coreTotalCount then
 			-- only Core if not hiding anything!
 			if settings:NonMode() then
 				-- don't add Core :)
 			else
-				mode = L.TITLE_CORE .. mode
+				extra[#extra + 1] = L.TITLE_CORE;
 			end
 		elseif not settings:Get("Thing:Transmog") and self.RequiredForInsaneMode.Transmog then
-			mode = L.TITLE_SOME_THINGS .. mode
+			extra[#extra + 1] = L.TITLE_SOME_THINGS;
 		end
 		if solo then
-			mode = L.TITLE_SOLO .. mode
+			table.insert(extra, 1, L.TITLE_SOLO);
 		end
 	end
+	local mode = FormatMode(who, kind, extra) .. suffix;
 	if self:Get("Filter:ByLevel") then
 		mode = L.TITLE_LEVEL .. app.Level .. " " .. mode;
 	end
