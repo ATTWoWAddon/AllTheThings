@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle Collected Things",
+	readable = "Collected Things",
 	constant = "TOGGLE_COLLECTEDTHINGS",
 	export = true,
 	text = {
-		en = "Toggle Collected Things",
+		en = "Collected Things",
 		de = "Gesammelte Dinge ein/aus",
 		es = "Activar Cosas Coleccionadas",
 		mx = "Activar Cosas Coleccionadas",

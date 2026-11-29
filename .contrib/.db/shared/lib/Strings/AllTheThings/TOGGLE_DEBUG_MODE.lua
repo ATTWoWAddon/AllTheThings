@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle Debug Mode",
+	readable = "Debug Mode",
 	constant = "TOGGLE_DEBUG_MODE",
 	export = true,
 	text = {
-		en = "Toggle Debug Mode",
+		en = "Debug Mode",
 		de = "Debug Modus ein/aus",
 		es = "Activar Modo Depuración",
 		mx = "Activar Modo Debug",

@@ -40,6 +40,9 @@ end
 local previousSplit = string.split
 string.split = split
 local pageSource = read("src/Settings/Pages/Interface - Information.lua")
+-- The layout's sizes, so the checks follow when the page changes them
+local ROW_HEIGHT, HEADER_HEIGHT = pageSource:match("local ROW_HEIGHT, HEADER_HEIGHT, SECTION_GAP = (%d+), (%d+), %d+;")
+ROW_HEIGHT, HEADER_HEIGHT = assert(tonumber(ROW_HEIGHT), "ROW_HEIGHT not found in the Information page"), assert(tonumber(HEADER_HEIGHT), "HEADER_HEIGHT not found in the Information page")
 local settingsSource = read("src/Settings/Settings.lua")
 local defaultsSource = assert(settingsSource:match("local TooltipSettingsBase = (%b{})"))
 local getterSource = assert(settingsSource:match("(settings%.GetTooltipSetting = function%(self, setting%).-\nend)"))
@@ -179,6 +182,13 @@ local function makeFixture(build, debugging)
 		end
 	end
 	function settings:CreateOptionsPage() return page end
+	-- The settings search asks the page for its options through these providers
+	fixture.optionProviders = {}
+	function settings.AddOptionProvider(provider) fixture.optionProviders[#fixture.optionProviders + 1] = provider end
+	-- Only shows the scrollbar while the content is taller than its frame, which the fixture doesn't lay out
+	function settings.HideUnneededScrollBar() end
+	-- Only the settings search asks this, which these checks don't use
+	function settings.IsTooltipSettingChanged() return false end
 	function settings:Refresh()
 		if not fixture.ready then return end
 		page:OnRefresh()
@@ -318,7 +328,7 @@ local function verifyLayout(fixture)
 				local point = box.points[1]
 				equal(point[2], fixture.content, "Checkbox is anchored to the scroll content")
 				equal(point[4], 20 + math.floor((index - 1) / rows) * 190, "Column offset for " .. id)
-				equal(point[5], anchor[5] - 24 - ((index - 1) % rows) * 20, "Row offset for " .. id)
+				equal(point[5], anchor[5] - HEADER_HEIGHT - ((index - 1) % rows) * ROW_HEIGHT, "Row offset for " .. id)
 			end
 		end
 	end

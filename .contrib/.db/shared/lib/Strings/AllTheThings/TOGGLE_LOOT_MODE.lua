@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle Loot Mode",
+	readable = "Loot Mode",
 	constant = "TOGGLE_LOOT_MODE",
 	export = true,
 	text = {
-		en = "Toggle Loot Mode",
+		en = "Loot Mode",
 		-- TODO: de = "",
 		es = "Activar Modo despojo",
 		mx = "Activar Modo botín",

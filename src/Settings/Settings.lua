@@ -334,7 +334,12 @@ local GeneralSettingsBase = {
 		["Window:BackgroundColor"] = { r = 0, g = 0, b = 0, a = 1 },
 		["Window:BorderColor"] = { r = 1, g = 1, b = 1, a = 1 },
 		["Window:UseClassForBorder"] = false,
+		["Window:TitleColor"] = { r = 0, g = 0, b = 0, a = 0 },
+		["Window:HighlightColor"] = { r = 1, g = 1, b = 1, a = 1 },
 		["PresetRestore"] = {},
+		["AppearanceRestore"] = {},
+		["Progress:LowColor"] = { r = 1, g = 0, b = 0 },
+		["Progress:HighColor"] = { r = 0, g = 1, b = 0 },
 		-- Expansion Filters (disabled by default)
 		["ExpansionFilter:Enabled"] = false,
 		["ExpansionFilter:Classic"] = true,
@@ -357,10 +362,12 @@ local FilterSettingsBase = {
 };
 local TooltipSettingsBase = {
 	__index = {
+		["Settings:Advanced"] = true,
 		["Adjust:RowIndents"] = true,
 		["Auto:AuctionList"] = true,
 		["Auto:ProfessionList"] = true,
 		["Show:AuctionTab"] = true,
+		["Show:ProfessionTab"] = true,
 		["Celebrate"] = true,
 		["Channel"] = "Master",
 		["Cost"] = true,
@@ -380,6 +387,13 @@ local TooltipSettingsBase = {
 		["UsefulFor"] = true,
 		["Locations"] = 5,
 		["InactiveWindowAlpha"] = 1,
+		["Window:BorderStyle"] = "rounded",
+		["Window:BorderSize"] = 1,
+		["Window:ShowScrollBar"] = true,
+		["Row:Font"] = "",
+		["Row:FontOutline"] = "",
+		["Row:FontScale"] = 1,
+		["Row:Spacing"] = 4,
 		["MainListScale"] = 1,
 		["MiniListScale"] = 1,
 		["IncludeOriginalSource"] = true,
@@ -417,6 +431,7 @@ local TooltipSettingsBase = {
 		["Warn:Removed"] = true,
 		["Currencies"] = true,
 		["QuestChain:Nested"] = true,
+		["Popout:AvailableFrom"] = true,
 		["WorldQuestsList:Currencies"] = true,
 		["SocialProgress"] = true,
 
@@ -650,7 +665,300 @@ settings.DeleteProfile = function(self, key)
 				AllTheThingsProfiles.Assignments[char] = nil
 			end
 		end
+		if AllTheThingsProfiles.SkipNext then AllTheThingsProfiles.SkipNext[key] = nil end
+		settings.RenameAutomaticProfile(key, nil)
 		return true
+	end
+end
+local function IsDefaultProfile(key)
+	return key == "Default" or key == DEFAULT
+end
+-- Returns the keys of all Profiles in the order chosen by the player, followed by any others alphabetically
+settings.GetProfileOrder = function(self)
+	local keys = {}
+	if not AllTheThingsProfiles then return keys end
+	local profiles, added = AllTheThingsProfiles.Profiles, {}
+	if AllTheThingsProfiles.Order then
+		for _,key in ipairs(AllTheThingsProfiles.Order) do
+			if profiles[key] and not added[key] then
+				keys[#keys + 1] = key
+				added[key] = true
+			end
+		end
+	end
+	local others = {}
+	for key in pairs(profiles) do
+		if not added[key] then others[#others + 1] = key end
+	end
+	app.Sort(others, app.SortDefaults.Strings)
+	for _,key in ipairs(others) do keys[#keys + 1] = key end
+	return keys
+end
+-- Moves a Profile up (-1) or down (1) in the order
+settings.MoveProfile = function(self, key, offset)
+	local keys = settings:GetProfileOrder()
+	local index = app.indexOf(keys, key)
+	local target = index and index + offset
+	if not target or target < 1 or target > #keys then return end
+	keys[index], keys[target] = keys[target], keys[index]
+	AllTheThingsProfiles.Order = keys
+	return true
+end
+-- Gives a Profile a new name, keeping its settings, the characters which use it and its place in the order
+settings.RenameProfile = function(self, key, newKey)
+	if not AllTheThingsProfiles or not key or IsDefaultProfile(key) then return end
+	newKey = newKey and newKey:match("^%s*(.-)%s*$")
+	if not newKey or newKey == "" or IsDefaultProfile(newKey) or AllTheThingsProfiles.Profiles[newKey] then return end
+	local profiles = AllTheThingsProfiles.Profiles
+	if not profiles[key] then return end
+	local keys = settings:GetProfileOrder()
+	profiles[newKey] = profiles[key]
+	profiles[key] = nil
+	for char,profKey in pairs(AllTheThingsProfiles.Assignments) do
+		if profKey == key then
+			AllTheThingsProfiles.Assignments[char] = newKey
+		end
+	end
+	keys[app.indexOf(keys, key)] = newKey
+	AllTheThingsProfiles.Order = keys
+	local skipped = AllTheThingsProfiles.SkipNext
+	if skipped and skipped[key] then
+		skipped[key] = nil
+		skipped[newKey] = true
+	end
+	settings.RenameAutomaticProfile(key, newKey)
+	return true
+end
+-- Automatic Profiles: a Profile which is used while the character is in a situation, which is a kind of instance
+-- (for the account: dungeon, raid, pvp) or a specialization (for each character: spec1, spec2, ...).
+-- Leaving the situation brings back the Profile from before, unless the player switched Profiles in the meantime.
+local function GetInstanceSituation()
+	local inInstance, instanceType = IsInInstance()
+	if not inInstance then return end
+	if instanceType == "party" then return "dungeon" end
+	if instanceType == "raid" then return "raid" end
+	if instanceType == "pvp" or instanceType == "arena" then return "pvp" end
+end
+local function GetAutomaticRules(situation, create)
+	if not AllTheThingsProfiles then return end
+	if situation:sub(1, 4) == "spec" then
+		local bySpec = AllTheThingsProfiles.AutoSpec
+		if not bySpec then
+			if not create then return end
+			bySpec = {}
+			AllTheThingsProfiles.AutoSpec = bySpec
+		end
+		local rules = bySpec[app.GUID]
+		if not rules and create then
+			rules = {}
+			bySpec[app.GUID] = rules
+		end
+		return rules
+	end
+	if not AllTheThingsProfiles.Auto and create then AllTheThingsProfiles.Auto = {} end
+	return AllTheThingsProfiles.Auto
+end
+settings.GetAutomaticProfile = function(self, situation)
+	local rules = GetAutomaticRules(situation)
+	local key = rules and rules[situation]
+	return key and AllTheThingsProfiles.Profiles[key] and key or nil
+end
+settings.SetAutomaticProfile = function(self, situation, key)
+	local rules = GetAutomaticRules(situation, true)
+	if rules then rules[situation] = key end
+	settings:UpdateAutomaticProfile()
+end
+-- Keeps the automatic Profiles when a Profile is renamed, or forgets them when it's deleted (newKey nil)
+settings.RenameAutomaticProfile = function(key, newKey)
+	if not AllTheThingsProfiles then return end
+	local function Rename(rules)
+		for situation,profile in pairs(rules) do
+			if profile == key then rules[situation] = newKey end
+		end
+	end
+	if AllTheThingsProfiles.Auto then Rename(AllTheThingsProfiles.Auto) end
+	for _,rules in pairs(AllTheThingsProfiles.AutoSpec or app.EmptyTable) do Rename(rules) end
+	for _,state in pairs(AllTheThingsProfiles.AutoReturn or app.EmptyTable) do
+		if state.base == key then state.base = newKey or "Default" end
+		if state.auto == key then state.auto = newKey end
+	end
+end
+settings.UpdateAutomaticProfile = function(self)
+	if not AllTheThingsProfiles or not app.GUID then return end
+	-- an instance comes before the specialization
+	local wanted = GetInstanceSituation()
+	wanted = wanted and self:GetAutomaticProfile(wanted)
+	if not wanted and GetSpecialization then
+		local spec = GetSpecialization()
+		wanted = spec and self:GetAutomaticProfile("spec" .. spec)
+	end
+	local returns = AllTheThingsProfiles.AutoReturn
+	local state = returns and returns[app.GUID]
+	local current, target = self:GetProfile(), nil
+	if wanted then
+		if not state then
+			returns = returns or {}
+			AllTheThingsProfiles.AutoReturn = returns
+			state = { base = current }
+			returns[app.GUID] = state
+		end
+		-- only when the situation asks for another profile, so switching by hand in between sticks
+		if state.auto ~= wanted then
+			state.auto = wanted
+			target = wanted
+		end
+	elseif state then
+		returns[app.GUID] = nil
+		-- a profile which the player chose by hand in the meantime stays
+		if current == state.auto then
+			target = AllTheThingsProfiles.Profiles[state.base] and state.base or "Default"
+		end
+	end
+	if target and target ~= current then
+		local announceProfile = settings:Get("Profile:ShowProfileLoadedMessage")
+		settings:Set("Profile:ShowProfileLoadedMessage", true)
+		settings:SetProfile(target)
+		settings:ApplyProfile()
+		settings:UpdateMode(1)
+		settings:Set("Profile:ShowProfileLoadedMessage", announceProfile)
+	end
+end
+do
+	local frame = CreateFrame("Frame")
+	frame:SetScript("OnEvent", function() settings:UpdateAutomaticProfile() end)
+	app.AddEventHandler("OnReady", function()
+		for _,event in ipairs({ "PLAYER_ENTERING_WORLD", "ZONE_CHANGED_NEW_AREA", "PLAYER_SPECIALIZATION_CHANGED" }) do
+			-- not every version of the game has every event
+			pcall(frame.RegisterEvent, frame, event)
+		end
+		settings:UpdateAutomaticProfile()
+	end)
+end
+-- Sharing Profiles as text. The format is read by a parser of its own, so a pasted text can never run code.
+-- Values: t / f (booleans), n<number>, s<text>, {<key>=<value>;...} with keys n<number> or s<text>.
+-- Backslashes escape the characters \ { } = ; inside texts.
+local PROFILE_TEXT_PREFIX, PROFILE_TEXT_DEPTH = "!ATT1!", 4
+local ProfileSections = { General = true, Tooltips = true, Seasonal = true, Unobtainable = true, Filters = true, Fillers = true }
+local function EscapeProfileText(text)
+	return (text:gsub("[\\{}=;]", "\\%0"))
+end
+local function SerializeProfileValue(value, depth)
+	local valueType = type(value)
+	if valueType == "boolean" then
+		return value and "t" or "f"
+	elseif valueType == "number" then
+		return "n" .. ("%.17g"):format(value)
+	elseif valueType == "string" then
+		return "s" .. EscapeProfileText(value)
+	elseif valueType == "table" and depth < PROFILE_TEXT_DEPTH then
+		local parts = {}
+		for key,inner in pairs(value) do
+			local keyText = type(key) == "string" and ("s" .. EscapeProfileText(key))
+				or type(key) == "number" and ("n" .. ("%.17g"):format(key))
+			local valueText = keyText and SerializeProfileValue(inner, depth + 1)
+			if valueText then parts[#parts + 1] = keyText .. "=" .. valueText end
+		end
+		-- the same settings always give the same text
+		table.sort(parts)
+		return "{" .. table.concat(parts, ";") .. "}"
+	end
+end
+local function ParseProfileText(text)
+	local position, length = 1, #text
+	local function ReadText()
+		local characters = {}
+		while position <= length do
+			local character = text:sub(position, position)
+			if character == "\\" then
+				characters[#characters + 1] = text:sub(position + 1, position + 1)
+				position = position + 2
+			elseif character == "=" or character == ";" or character == "{" or character == "}" then
+				break
+			else
+				characters[#characters + 1] = character
+				position = position + 1
+			end
+		end
+		return table.concat(characters)
+	end
+	local function ReadValue(depth)
+		local kind = text:sub(position, position)
+		position = position + 1
+		if kind == "t" then return true
+		elseif kind == "f" then return false
+		elseif kind == "n" then return tonumber(ReadText())
+		elseif kind == "s" then return ReadText()
+		elseif kind == "{" and depth < PROFILE_TEXT_DEPTH then
+			local result = {}
+			if text:sub(position, position) == "}" then
+				position = position + 1
+				return result
+			end
+			while true do
+				-- keys are texts or numbers
+				local keyKind = text:sub(position, position)
+				if keyKind ~= "s" and keyKind ~= "n" then return end
+				local key = ReadValue(depth + 1)
+				if key == nil or text:sub(position, position) ~= "=" then return end
+				position = position + 1
+				local value = ReadValue(depth + 1)
+				if value == nil then return end
+				result[key] = value
+				local separator = text:sub(position, position)
+				position = position + 1
+				if separator == "}" then return result end
+				if separator ~= ";" then return end
+			end
+		end
+	end
+	local value = ReadValue(0)
+	if position <= length then return end
+	return value
+end
+-- Returns a text which holds all the settings of a Profile
+settings.ExportProfile = function(self, key)
+	local profile = AllTheThingsProfiles and AllTheThingsProfiles.Profiles[key]
+	if not profile then return end
+	local sections = {}
+	for section in pairs(ProfileSections) do
+		if type(profile[section]) == "table" then sections[section] = profile[section] end
+	end
+	return PROFILE_TEXT_PREFIX .. SerializeProfileValue({ name = key, settings = sections }, 0)
+end
+-- Creates a new Profile from an exported text, named 'name' or else as it was exported, and returns its name
+settings.ImportProfile = function(self, text, name)
+	if not AllTheThingsProfiles or type(text) ~= "string" then return end
+	text = text:gsub("[\r\n]", ""):match("^%s*(.-)%s*$")
+	if text:sub(1, #PROFILE_TEXT_PREFIX) ~= PROFILE_TEXT_PREFIX then return end
+	local data = ParseProfileText(text:sub(#PROFILE_TEXT_PREFIX + 1))
+	if type(data) ~= "table" or type(data.settings) ~= "table" then return end
+	name = name and name:match("^%s*(.-)%s*$") or ""
+	if name == "" then name = type(data.name) == "string" and data.name:match("^%s*(.-)%s*$") or "" end
+	if name == "" or IsDefaultProfile(name) then name = L.PROFILE_IMPORTED_NAME end
+	-- don't replace an existing profile
+	local profiles, newName, number = AllTheThingsProfiles.Profiles, name, 1
+	while profiles[newName] do
+		number = number + 1
+		newName = name .. " (" .. number .. ")"
+	end
+	local raw = settings:NewProfile(newName)
+	if not raw then return end
+	for section,values in pairs(data.settings) do
+		if ProfileSections[section] and type(values) == "table" then raw[section] = values end
+	end
+	return newName
+end
+-- Whether the Next Profile keybind passes over a Profile
+settings.IsProfileSkipped = function(self, key)
+	return AllTheThingsProfiles and AllTheThingsProfiles.SkipNext and AllTheThingsProfiles.SkipNext[key] or false
+end
+settings.SetProfileSkipped = function(self, key, skipped)
+	if not AllTheThingsProfiles or not key then return end
+	if skipped then
+		AllTheThingsProfiles.SkipNext = AllTheThingsProfiles.SkipNext or {}
+		AllTheThingsProfiles.SkipNext[key] = true
+	elseif AllTheThingsProfiles.SkipNext then
+		AllTheThingsProfiles.SkipNext[key] = nil
 	end
 end
 -- Gets the Profile for the current character
@@ -866,140 +1174,164 @@ settings.ApplySettingsMetatable = function(self, container, meta)
 		RawSettings[container] = settingscontainer
 	end
 end
+-- The parts of a mode are arranged by the format of the locale, since their order differs between languages
+local function Trim(text)
+	return text and text:match("^%s*(.-)%s*$") or "";
+end
+local function FormatMode(who, kind, extra)
+	local parts = { WHO = Trim(who), TYPE = Trim(kind), EXTRA = Trim(table.concat(extra, " ")), MODE = Trim(L.MODE) };
+	local text = L.MODE_FORMAT:gsub("{(%u+)}", function(key) return parts[key] or ""; end);
+	return Trim((text:gsub("%s+", " ")));
+end
+-- What is tracked, as the mode's name and the Start page's cards see it:
+-- tracking is "none", "only" (one or two Things), "insane", "ranked", "core", "some" (no appearances) or nil
+local function GetTrackingInfo(self)
+	local solo = not app.MODE_DEBUG_OR_ACCOUNT
+	local keyPrefix, thingName, thingActive
+	local insaneTotalCount, insaneCount = 0, 0;
+	local rankedTotalCount, rankedCount = 0, 0;
+	local coreTotalCount, coreCount = 0, 0;
+	local totalThingCount, thingCount, things = 0, 0, {};
+	for key,_ in pairs(GeneralSettingsBase.__index) do
+		keyPrefix, thingName = (":"):split(key)
+		if keyPrefix == "Thing" or keyPrefix == "ExpansionFilter" then
+			totalThingCount = totalThingCount + 1
+			thingActive = settings:Get(key);
+			if thingActive then
+				-- Heirloom Upgrades only count when Heirlooms are enabled
+				-- This prevents the heirloom upgrades and quests locked from being displayed as a mode.
+				-- Only 'Things' in General settings count towards the mode string
+				if (key ~= "Thing:HeirloomUpgrades" or settings:Get("Thing:Heirlooms"))
+					and keyPrefix == "Thing"
+				then
+					thingCount = thingCount + 1
+					things[#things + 1] = thingName
+				end
+				if self.RequiredForInsaneMode[thingName] then
+					insaneTotalCount = insaneTotalCount + 1;
+					insaneCount = insaneCount + 1;
+				end
+				if self.RequiredForRankedMode[thingName] then
+					rankedTotalCount = rankedTotalCount + 1;
+					rankedCount = rankedCount + 1;
+				end
+				if self.RequiredForCoreMode[thingName] then
+					coreTotalCount = coreTotalCount + 1;
+					coreCount = coreCount + 1;
+				end
+			else
+				if self.RequiredForInsaneMode[thingName] then
+					insaneTotalCount = insaneTotalCount + 1;
+				end
+				if self.RequiredForRankedMode[thingName] then
+					rankedTotalCount = rankedTotalCount + 1;
+				end
+				if self.RequiredForCoreMode[thingName] then
+					coreTotalCount = coreTotalCount + 1;
+				end
+			end
+		elseif solo and keyPrefix == "AccountWide"
+			and not settings.ForceAccountWide[thingName]
+			and settings:Get(key)
+			and settings:Get("Thing:"..thingName) then
+			solo = false
+		end
+	end
+	local hasAllInsaneFilters = true
+	if not settings:Get("Profile:DefaultFilters") then
+		if settings:Get("AccountMode") then
+			for filterID, v in pairs(app.EquipmentFilters) do
+				if not settings:GetFilter(filterID) then
+					hasAllInsaneFilters = false
+					break
+				end
+			end
+		else
+			for filterID in pairs(app.Presets[app.Class]) do
+				if not settings:GetFilter(filterID) then
+					hasAllInsaneFilters = false
+					break
+				end
+			end
+		end
+	end
+	local tracking
+	if thingCount == 0 then
+		tracking = "none"
+	elseif thingCount <= 2 then
+		tracking = "only"
+	elseif insaneCount == insaneTotalCount and hasAllInsaneFilters then
+		-- only Insane if not hiding anything!
+		if not settings:NonMode() then tracking = "insane" end
+	elseif rankedCount == rankedTotalCount then
+		-- only Ranked if not hiding anything!
+		if not settings:NonMode() then tracking = "ranked" end
+	elseif coreCount == coreTotalCount then
+		-- only Core if not hiding anything!
+		if not settings:NonMode() then tracking = "core" end
+	elseif not settings:Get("Thing:Transmog") and self.RequiredForInsaneMode.Transmog then
+		tracking = "some"
+	end
+	return tracking, things, solo
+end
+-- The kind of tracking whose card is active on the Start page (none, core, ranked or insane), or nil for Custom
+settings.GetTrackingMode = function(self)
+	if app.MODE_DEBUG then return end
+	local tracking = GetTrackingInfo(self)
+	if tracking == "none" or tracking == "core" or tracking == "ranked" or tracking == "insane" then return tracking end
+end
 settings.GetModeString = function(self)
-	local mode = L.MODE;
+	-- who: the character, the account or debug; kind: how appearances are collected; extra: what is tracked
+	local who, kind, extra, suffix = "", "", {}, "";
 	if settings:Get("Thing:Transmog") or app.MODE_DEBUG then
 		if self:Get("Completionist") then
-			mode = L.TITLE_COMPLETIONIST .. mode
+			kind = L.TITLE_COMPLETIONIST;
 		else
-			mode = L.TITLE_UNIQUE_APPEARANCE .. mode
+			kind = L.TITLE_UNIQUE_APPEARANCE;
 		end
 	end
 	if app.MODE_DEBUG then
-		mode = L.TITLE_DEBUG .. mode;
+		who = L.TITLE_DEBUG;
 	else
 		if app.MODE_ACCOUNT then
 			if self:Get("FactionMode") then
 				local englishFaction = UnitFactionGroup("player")
 				if englishFaction == "Alliance" then
-					mode = L.TITLE_ALLIANCE .. " " .. mode
+					who = L.TITLE_ALLIANCE;
 				elseif englishFaction == "Horde" then
-					mode = L.TITLE_HORDE .. " " .. mode
+					who = L.TITLE_HORDE;
 				else
-					mode = L.TITLE_NEUTRAL .. " " .. mode
+					who = L.TITLE_NEUTRAL;
 				end
 			else
-				mode = L.TITLE_ACCOUNT .. mode
+				who = L.TITLE_ACCOUNT;
 			end
 		elseif self:Get("MainOnly") and not self:Get("Completionist") then
-			mode = app.ClassName .. " " .. mode .. L.TITLE_MAIN_ONLY
+			who = app.ClassName;
+			suffix = L.TITLE_MAIN_ONLY;
 		else
-			mode = app.ClassName .. " " .. mode
+			who = app.ClassName;
 		end
 
-		local solo = not app.MODE_DEBUG_OR_ACCOUNT
-		local keyPrefix, thingName, thingActive
-		local insaneTotalCount, insaneCount = 0, 0;
-		local rankedTotalCount, rankedCount = 0, 0;
-		local coreTotalCount, coreCount = 0, 0;
-		local totalThingCount, thingCount, things = 0, 0, {};
-		for key,_ in pairs(GeneralSettingsBase.__index) do
-			keyPrefix, thingName = (":"):split(key)
-			if keyPrefix == "Thing" or keyPrefix == "ExpansionFilter" then
-				totalThingCount = totalThingCount + 1
-				thingActive = settings:Get(key);
-				if thingActive then
-					-- Heirloom Upgrades only count when Heirlooms are enabled
-					-- This prevents the heirloom upgrades and quests locked from being displayed as a mode.
-					-- Only 'Things' in General settings count towards the mode string
-					if (key ~= "Thing:HeirloomUpgrades" or settings:Get("Thing:Heirlooms"))
-						and keyPrefix == "Thing"
-					then
-						thingCount = thingCount + 1
-						things[#things + 1] = thingName
-					end
-					if self.RequiredForInsaneMode[thingName] then
-						insaneTotalCount = insaneTotalCount + 1;
-						insaneCount = insaneCount + 1;
-					end
-					if self.RequiredForRankedMode[thingName] then
-						rankedTotalCount = rankedTotalCount + 1;
-						rankedCount = rankedCount + 1;
-					end
-					if self.RequiredForCoreMode[thingName] then
-						coreTotalCount = coreTotalCount + 1;
-						coreCount = coreCount + 1;
-					end
-				else
-					if self.RequiredForInsaneMode[thingName] then
-						insaneTotalCount = insaneTotalCount + 1;
-					end
-					if self.RequiredForRankedMode[thingName] then
-						rankedTotalCount = rankedTotalCount + 1;
-					end
-					if self.RequiredForCoreMode[thingName] then
-						coreTotalCount = coreTotalCount + 1;
-					end
-				end
-			elseif solo and keyPrefix == "AccountWide"
-				and not settings.ForceAccountWide[thingName]
-				and settings:Get(key)
-				and settings:Get("Thing:"..thingName) then
-				solo = false
-			end
-		end
-		local hasAllInsaneFilters = true
-		if not settings:Get("Profile:DefaultFilters") then
-			if settings:Get("AccountMode") then
-				for filterID, v in pairs(app.EquipmentFilters) do
-					if not settings:GetFilter(filterID) then
-						hasAllInsaneFilters = false
-						break
-					end
-				end
-			else
-				for filterID in pairs(app.Presets[app.Class]) do
-					if not settings:GetFilter(filterID) then
-						hasAllInsaneFilters = false
-						break
-					end
-				end
-			end
-		end
-		if thingCount == 0 then
-			mode = L.TITLE_NONE_THINGS .. mode;
-		elseif thingCount == 1 then
-			mode = things[1] .. L.TITLE_ONLY .. mode;
-		elseif thingCount == 2 then
-			mode = things[1] .. " + " .. things[2] .. L.TITLE_ONLY .. mode;
-		elseif insaneCount == insaneTotalCount and hasAllInsaneFilters then
-			-- only Insane if not hiding anything!
-			if settings:NonMode() then
-				-- don't add Insane :)
-			else
-				mode = L.TITLE_INSANE .. mode
-			end
-		elseif rankedCount == rankedTotalCount then
-			-- only Ranked if not hiding anything!
-			if settings:NonMode() then
-				-- don't add Ranked :)
-			else
-				mode = L.TITLE_RANKED .. mode
-			end
-		elseif coreCount == coreTotalCount then
-			-- only Core if not hiding anything!
-			if settings:NonMode() then
-				-- don't add Core :)
-			else
-				mode = L.TITLE_CORE .. mode
-			end
-		elseif not settings:Get("Thing:Transmog") and self.RequiredForInsaneMode.Transmog then
-			mode = L.TITLE_SOME_THINGS .. mode
+		local tracking, things, solo = GetTrackingInfo(self)
+		if tracking == "none" then
+			extra[#extra + 1] = L.TITLE_NONE_THINGS;
+		elseif tracking == "only" then
+			extra[#extra + 1] = (things[2] and (things[1] .. " + " .. things[2]) or things[1]) .. L.TITLE_ONLY;
+		elseif tracking == "insane" then
+			extra[#extra + 1] = L.TITLE_INSANE;
+		elseif tracking == "ranked" then
+			extra[#extra + 1] = L.TITLE_RANKED;
+		elseif tracking == "core" then
+			extra[#extra + 1] = L.TITLE_CORE;
+		elseif tracking == "some" then
+			extra[#extra + 1] = L.TITLE_SOME_THINGS;
 		end
 		if solo then
-			mode = L.TITLE_SOLO .. mode
+			table.insert(extra, 1, L.TITLE_SOLO);
 		end
 	end
+	local mode = FormatMode(who, kind, extra) .. suffix;
 	if self:Get("Filter:ByLevel") then
 		mode = L.TITLE_LEVEL .. app.Level .. " " .. mode;
 	end
@@ -1135,6 +1467,19 @@ end
 settings.GetTooltipSetting = function(self, setting)
 	return RawSettings.Tooltips[setting];
 end
+-- Whether a setting differs from ATT's default. Unset and disabled are the same.
+settings.IsTooltipSettingChanged = function(setting)
+	return (RawSettings.Tooltips[setting] or false) ~= (TooltipSettingsBase.__index[setting] or false);
+end
+settings.GetTooltipSettingDefault = function(setting)
+	return TooltipSettingsBase.__index[setting];
+end
+settings.GetSettingDefault = function(setting)
+	return GeneralSettingsBase.__index[setting];
+end
+settings.IsSettingChanged = function(setting)
+	return (RawSettings.General[setting] or false) ~= (GeneralSettingsBase.__index[setting] or false);
+end
 local ModifierFuncs = {
 	["Shift"] = IsShiftKeyDown,
 	["Ctrl"] = IsControlKeyDown,
@@ -1174,7 +1519,8 @@ settings.SetValue = function(self, container, setting, value)
 end
 settings.SetTooltipSetting = function(self, setting, value)
 	RawSettings.Tooltips[setting] = value;
-	app.HandleEvent("Settings.OnSet","Tooltips",setting,value)
+	-- Clearing a setting (nil) makes its default apply again
+	app.HandleEvent("Settings.OnSet","Tooltips",setting,RawSettings.Tooltips[setting])
 	-- app.HandleEvent("Settings.OnSet.Tooltips."..setting,value)
 	app.WipeSearchCache();
 	self:Refresh();
@@ -1349,6 +1695,9 @@ ATTSettingsPanelMixin = {
 		cb.Text:SetWordWrap(false)
 		cb:SetHitRectInsets(0,0 - cb.Text:GetUnboundedStringWidth(),0,0);
 		cb:SetScale(0.8);
+		-- Pages can add more to this, e.g. IsChanged
+		cb.SettingsOption = { frame = cb, text = text };
+		settings.RegisterOption(cb.SettingsOption);
 		return cb
 	end,
 	CreateTextbox = function(self, opts, functions)
@@ -1538,12 +1887,24 @@ ATTSettingsPanelMixin = {
 		slider.__OnValueChanged = setup.OnValueChanged
 		settings.Helpers.Slider.SetScript_OnValueChanged(slider)
 		slider.OnRefresh = settings.Helpers.Slider.OnRefresh
+		slider.SettingsOption = {
+			frame = slider,
+			text = setup.TEXT or setup.SEARCH,
+			tooltip = setup.TOOLTIP,
+			IsChanged = function() return settings.IsTooltipSettingChanged(setup.SETTING) end,
+		};
+		settings.RegisterOption(slider.SettingsOption);
 		return slider
 	end,
 };
 -- All Object mixins apply to the Panels as well
 Mixin(ATTSettingsPanelMixin, ATTSettingsObjectMixin);
 Mixin(settings, ATTSettingsPanelMixin);
+-- Lets a frame which isn't a page have settings objects
+settings.MakePanel = function(frame, parent)
+	Mixin(frame, ATTSettingsPanelMixin);
+	(parent or settings):RegisterObject(frame);
+end
 
 -- Some common helpers for instantiation of Settings objects
 settings.Helpers = {
@@ -1575,41 +1936,17 @@ settings.Helpers = {
 	},
 }
 
-local OptionsPages, AddOnCategoryID, RootCategoryID = {}, appName, nil;
-local openToCategory = Settings and Settings.OpenToCategory or InterfaceOptionsFrame_OpenToCategory;
-settings.Open = function(self)
-	if InCombatLockdown() then return end
-	openToCategory(RootCategoryID or AddOnCategoryID)
-end
 settings.CreateOptionsPage = function(self, text, parentCategory, isRootCategory)
-	--- Settings page frame registered as an options category or subcategory.
+	--- Settings page frame shown in the ATT settings window.
 	---@class ATTSubCategoryFrame: Frame
 	---@field CreateCheckBox fun(self: any, locale: string, OnRefresh: function, OnClick: function) # Creates a labeled settings checkbox with refresh and click handlers.
 	---@field CreateHeaderLabel fun(self: any, locale: string) # Creates and registers a left-aligned settings section heading.
-	local subcategory = CreateFrame("Frame", settings:GetName() .. "-" .. text, InterfaceOptionsFramePanelContainer);
+	local subcategory = CreateFrame("Frame", settings:GetName() .. "-" .. text, settings.PageHost);
 	Mixin(subcategory, ATTSettingsPanelMixin);
 	self:RegisterObject(subcategory);
 	subcategory:SetAllPoints();
 
-	if Settings and Settings.RegisterCanvasLayoutCategory then
-		local category;
-		if text == appName then
-			category = Settings.RegisterCanvasLayoutCategory(subcategory, text)
-			Settings.RegisterAddOnCategory(category);
-			AddOnCategoryID = category.ID;
-		else
-			parentCategory = OptionsPages[parentCategory or appName];
-			category = Settings.RegisterCanvasLayoutSubcategory(parentCategory.category, subcategory, text)
-			if isRootCategory then RootCategoryID = category.ID; end
-		end
-		subcategory:Hide();
-		subcategory.category = category;
-	else
-		subcategory.name = text;
-		if text ~= appName then subcategory.parent = parentCategory or appName; end
-		InterfaceOptions_AddCategory(subcategory);
-	end
-	OptionsPages[text] = subcategory;
+	settings.RegisterPage(subcategory, text, parentCategory, isRootCategory);
 
 	-- Common Header
 	local logo = subcategory:CreateTexture(nil, "ARTWORK");
@@ -1618,13 +1955,9 @@ settings.CreateOptionsPage = function(self, text, parentCategory, isRootCategory
 	logo:SetSize(36, 36);
 	logo:Show();
 
-	local title = subcategory:CreateHeaderLabel(L.TITLE);
+	local title = subcategory:CreateHeaderLabel(text == appName and L.SETTINGS_ABOUT or text);
 	title:SetPoint("TOPLEFT", logo, "TOPRIGHT", 4, -4);
 	title:SetScale(1.5);
-
-	local version = subcategory:CreateHeaderLabel(app.Version);
-	version:SetPoint("TOPRIGHT", subcategory, "TOPRIGHT", -4, 0);
-	version:SetJustifyH("RIGHT");
 
 	local separator = subcategory:CreateTexture(nil, "ARTWORK");
 	separator:SetPoint("LEFT", subcategory, "LEFT", 4, 0);
@@ -1634,20 +1967,6 @@ settings.CreateOptionsPage = function(self, text, parentCategory, isRootCategory
 	separator:SetHeight(2);
 	subcategory.separator = separator;
 
-	local checkboxSkipAutoRefresh = subcategory:CreateCheckBox(L.SKIP_AUTO_REFRESH,
-	function(self)
-		self:SetChecked(settings:Get("Skip:AutoRefresh"))
-	end,
-	function(self)
-		local skipRefresh = self:GetChecked();
-		settings:Set("Skip:AutoRefresh", skipRefresh)
-		if not skipRefresh and settings.NeedsRefresh then settings:UpdateMode("FORCE"); end
-	end)
-	checkboxSkipAutoRefresh:SetATTTooltip(L.SKIP_AUTO_REFRESH_TOOLTIP);
-	checkboxSkipAutoRefresh.Text:ClearAllPoints()
-	checkboxSkipAutoRefresh.Text:SetPoint("BOTTOMRIGHT", separator, "TOPRIGHT", 0, 8)
-	checkboxSkipAutoRefresh:ClearAllPoints()
-	checkboxSkipAutoRefresh:SetPoint("RIGHT", checkboxSkipAutoRefresh.Text, "LEFT", 0, 0)
 	return subcategory;
 end
 
@@ -1675,20 +1994,28 @@ settings.ToggleFilters = function(self)
 		app.print(L.FILTERS_DEFAULT .. " " .. L.FILTERS_PAGE .. " " .. L.ENABLED)
 	end
 end
-settings.ActivateNextProfile = function(self)
+-- Switches to the next (1) or previous (-1) Profile
+local function ActivateProfileInDirection(self, direction)
 	if AllTheThingsProfiles and AllTheThingsProfiles.Profiles then
-		local profileKeys = {}
+		-- The profiles follow the order of the Profiles page, without the ones which are skipped
+		local profileKeys = self:GetProfileOrder()
 		local ActiveProfile = self:GetProfile()
-		for key in pairs(AllTheThingsProfiles.Profiles) do
-			profileKeys[#profileKeys + 1] = key
+		local currentProfile = ActiveProfile and app.indexOf(profileKeys, ActiveProfile)
+		if not currentProfile and IsDefaultProfile(ActiveProfile) then
+			currentProfile = app.indexOf(profileKeys, "Default") or app.indexOf(profileKeys, DEFAULT)
 		end
-		if #profileKeys >= 2 and ActiveProfile then
-			app.Sort(profileKeys, app.SortDefaults.Strings)
-			local currentProfile = app.indexOf(profileKeys, ActiveProfile)
-			local nextProfile = currentProfile % #profileKeys + 1
+		local nextKey
+		for i=1,#profileKeys - 1 do
+			local key = profileKeys[((currentProfile or (direction > 0 and 0 or 1)) + i * direction - 1) % #profileKeys + 1]
+			if not self:IsProfileSkipped(key) then
+				nextKey = key
+				break
+			end
+		end
+		if nextKey then
 			local announceProfile = settings:Get("Profile:ShowProfileLoadedMessage")
 			settings:Set("Profile:ShowProfileLoadedMessage", true)
-			settings:SetProfile(profileKeys[nextProfile])
+			settings:SetProfile(nextKey)
 			settings:ApplyProfile()
 			settings:UpdateMode(1)
 			settings:Set("Profile:ShowProfileLoadedMessage", announceProfile)
@@ -1698,6 +2025,12 @@ settings.ActivateNextProfile = function(self)
 	else
 		app.print(L.SWITCH_NO_NEXT_PROFILE)
 	end
+end
+settings.ActivateNextProfile = function(self)
+	ActivateProfileInDirection(self, 1)
+end
+settings.ActivatePreviousProfile = function(self)
+	ActivateProfileInDirection(self, -1)
 end
 settings.SetCompletionistMode = function(self, completionistMode)
 	self:Set("Completionist", completionistMode)

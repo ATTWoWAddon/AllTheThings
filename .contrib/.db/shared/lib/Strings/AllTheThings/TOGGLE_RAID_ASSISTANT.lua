@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle ATT Raid Assistant",
+	readable = "Raid Assistant",
 	constant = "TOGGLE_RAID_ASSISTANT",
 	export = true,
 	text = {
-		en = "Toggle ATT Raid Assistant",
+		en = "Raid Assistant",
 		de = "ATT Raid Assistent ein/aus",
 		es = "Activar Asistente de Banda ATT",
 		mx = "Activar Asistente de Banda ATT",

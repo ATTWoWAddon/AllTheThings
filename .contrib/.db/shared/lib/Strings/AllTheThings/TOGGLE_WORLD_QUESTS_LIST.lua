@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle ATT World Quests",
+	readable = "World Quests",
 	constant = "TOGGLE_WORLD_QUESTS_LIST",
 	export = true,
 	text = {
-		en = "Toggle ATT World Quests",
+		en = "World Quests",
 		de = "ATT Weltquests ein/aus",
 		es = "Activar Misiones de Mundo ATT",
 		mx = "Activar ATT Misiones de Mundo",

@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle ATT Mini List",
+	readable = "Mini List",
 	constant = "TOGGLE_MINILIST",
 	export = true,
 	text = {
-		en = "Toggle ATT Mini List",
+		en = "Mini List",
 		de = "ATT Mini Liste ein/aus",
 		es = "Activar Mini Lista ATT",
 		mx = "Activar Mini Lista ATT",

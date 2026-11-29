@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle Account Mode",
+	readable = "Account Mode",
 	constant = "TOGGLE_ACCOUNT_MODE",
 	export = true,
 	text = {
-		en = "Toggle Account Mode",
+		en = "Account Mode",
 		de = "Account Modus ein/aus",
 		es = "Activar Modo Cuenta",
 		mx = "Activar Modo Cuenta",

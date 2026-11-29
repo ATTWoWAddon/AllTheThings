@@ -307,6 +307,7 @@ app:CreateWindow("Tradeskills", {
 			HarvestRecipes()
 			return true
 		end, {
+			Category = "Maintenance",
 			"Usage : /att harvest-reagents",
 			L.TRADESKILLS_HARVEST_REAGENTS_DESC,
 		})
@@ -541,88 +542,94 @@ app:CreateWindow("Tradeskills", {
 				self.CloseButton:Disable()	-- Hiding would be better, but it reasserts itself too often for that
 				self:Hide()
 
-				if not ProfessionsFrameTabSideBar then	-- This runs in other addons as well, to create the shared parent frame
-					ProfessionsFrameTabSideBar = CreateFrame("Frame", nil, ProfessionsFrame, "")
-					ProfessionsFrameTabSideBar:SetWidth(1)
-					ProfessionsFrameTabSideBar:SetPoint("TOPLEFT", ProfessionsFrame, "TOPRIGHT")
-					ProfessionsFrameTabSideBar:SetPoint("BOTTOMLEFT", ProfessionsFrame, "BOTTOMRIGHT")
-					ProfessionsFrameTabSideBar.Tabs = {}
-					ProfessionsFrameTabSideBar.selTab = 0
-				end
-
-				if not app.TradeskillTab then
-					app.TradeskillTab = CreateFrame("Frame", nil, ProfessionsFrameTabSideBar, "AllTheThings_Tab")
-
-					if app.IsForever then
-						local foreverTabs = { "Overview", 1, 2, 3, 4, 5, 6, 7 }
-						for _, tab in ipairs(foreverTabs) do
-							local frame = ProfessionsFrame["Professions" .. tab .. "Tab"]
-							local frameLeft, frameTop = frame:GetLeft(), frame:GetTop()
-							local sidebarLeft, sidebarTop = ProfessionsFrameTabSideBar:GetLeft(), ProfessionsFrameTabSideBar:GetTop()
-							local x = frameLeft - sidebarLeft
-							local y = frameTop - sidebarTop
-
-							frame:ClearAllPoints()
-							frame:SetPoint("TOPLEFT", ProfessionsFrameTabSideBar, x, y)
-							frame:SetParent(ProfessionsFrameTabSideBar)
-						end
-
-						for _, tab in ipairs(foreverTabs) do
-							local frame = ProfessionsFrame["Professions" .. tab .. "Tab"]
-							if not frame:IsShown() then
-								app.TradeskillTab:ClearAllPoints()
-								app.TradeskillTab:SetPoint("TOPLEFT", frame)
-								break
-							end
-						end
-					else
-						app.TradeskillTab:SetPoint("TOPLEFT", ProfessionsFrameTabSideBar, "TOPRIGHT", -2, -52)
-					end
-					ProfessionsFrameTabSideBar.Tabs[1] = app.TradeskillTab
-				end
-
-				local function toggleProfTab()
-					local newState = not self:IsShown()
-					app.TradeskillTab:SetChecked(newState)
-					app.TradeskillTab.Icon:SetTexture("Interface\\Addons\\AllTheThings\\assets\\logo_32x32")
-					app.TradeskillTab.Icon:SetSize(24, 24)
-
-					ProfessionsFrameTabSideBar:ClearAllPoints()
-					if newState then
-						for i = 1, #ProfessionsFrameTabSideBar.Tabs do
-							if ProfessionsFrameTabSideBar.selTab == i and i ~= 1 then
-								ProfessionsFrameTabSideBar.Tabs[i]:GetScript("OnMouseUp")(ProfessionsFrameTabSideBar.Tabs[i])
-							end
-						end
-						ProfessionsFrameTabSideBar.selTab = 1
-						self:SetVisible(true)
-
-						ProfessionsFrameTabSideBar:SetPoint("TOPLEFT", self, "TOPRIGHT")
-						ProfessionsFrameTabSideBar:SetPoint("BOTTOMLEFT", self, "BOTTOMRIGHT")
-					else
-						ProfessionsFrameTabSideBar.selTab = 0
-						self:SetVisible(false)
-
+				-- The tab can be turned off when it covers other addons' tabs (it also moves Blizzard's tabs on Forever)
+				if app.Settings:GetTooltipSetting("Show:ProfessionTab") then
+					if not ProfessionsFrameTabSideBar then	-- This runs in other addons as well, to create the shared parent frame
+						ProfessionsFrameTabSideBar = CreateFrame("Frame", nil, ProfessionsFrame, "")
+						ProfessionsFrameTabSideBar:SetWidth(1)
 						ProfessionsFrameTabSideBar:SetPoint("TOPLEFT", ProfessionsFrame, "TOPRIGHT")
 						ProfessionsFrameTabSideBar:SetPoint("BOTTOMLEFT", ProfessionsFrame, "BOTTOMRIGHT")
-					end
-				end
-				app.TradeskillTab:SetCustomOnMouseUpHandler(toggleProfTab)
-				app.TradeskillTab:SetChecked(false)
-				app.TradeskillTab.Icon:SetTexture("Interface\\Addons\\AllTheThings\\assets\\logo_32x32")
-				app.TradeskillTab.Icon:SetSize(24, 24)
-
-				if not app.CreatedTabTradeskill then
-					local function hide(self)
+						ProfessionsFrameTabSideBar.Tabs = {}
 						ProfessionsFrameTabSideBar.selTab = 0
-						app.TradeskillTab:SetChecked(false)
+					end
+
+					if not app.TradeskillTab then
+						app.TradeskillTab = CreateFrame("Frame", nil, ProfessionsFrameTabSideBar, "AllTheThings_Tab")
+
+						if app.IsForever then
+							local foreverTabs = { "Overview", 1, 2, 3, 4, 5, 6, 7 }
+							for _, tab in ipairs(foreverTabs) do
+								local frame = ProfessionsFrame["Professions" .. tab .. "Tab"]
+								local frameLeft, frameTop = frame:GetLeft(), frame:GetTop()
+								local sidebarLeft, sidebarTop = ProfessionsFrameTabSideBar:GetLeft(), ProfessionsFrameTabSideBar:GetTop()
+								local x = frameLeft - sidebarLeft
+								local y = frameTop - sidebarTop
+
+								frame:ClearAllPoints()
+								frame:SetPoint("TOPLEFT", ProfessionsFrameTabSideBar, x, y)
+								frame:SetParent(ProfessionsFrameTabSideBar)
+							end
+
+							for _, tab in ipairs(foreverTabs) do
+								local frame = ProfessionsFrame["Professions" .. tab .. "Tab"]
+								if not frame:IsShown() then
+									app.TradeskillTab:ClearAllPoints()
+									app.TradeskillTab:SetPoint("TOPLEFT", frame)
+									break
+								end
+							end
+						else
+							app.TradeskillTab:SetPoint("TOPLEFT", ProfessionsFrameTabSideBar, "TOPRIGHT", -2, -52)
+						end
+						ProfessionsFrameTabSideBar.Tabs[1] = app.TradeskillTab
+					end
+
+					local function toggleProfTab()
+						local newState = not self:IsShown()
+						app.TradeskillTab:SetChecked(newState)
 						app.TradeskillTab.Icon:SetTexture("Interface\\Addons\\AllTheThings\\assets\\logo_32x32")
 						app.TradeskillTab.Icon:SetSize(24, 24)
 
-						-- Restore the sidebar to the default Professions frame position
 						ProfessionsFrameTabSideBar:ClearAllPoints()
-						ProfessionsFrameTabSideBar:SetPoint("TOPLEFT", ProfessionsFrame, "TOPRIGHT")
-						ProfessionsFrameTabSideBar:SetPoint("BOTTOMLEFT", ProfessionsFrame, "BOTTOMRIGHT")
+						if newState then
+							for i = 1, #ProfessionsFrameTabSideBar.Tabs do
+								if ProfessionsFrameTabSideBar.selTab == i and i ~= 1 then
+									ProfessionsFrameTabSideBar.Tabs[i]:GetScript("OnMouseUp")(ProfessionsFrameTabSideBar.Tabs[i])
+								end
+							end
+							ProfessionsFrameTabSideBar.selTab = 1
+							self:SetVisible(true)
+
+							ProfessionsFrameTabSideBar:SetPoint("TOPLEFT", self, "TOPRIGHT")
+							ProfessionsFrameTabSideBar:SetPoint("BOTTOMLEFT", self, "BOTTOMRIGHT")
+						else
+							ProfessionsFrameTabSideBar.selTab = 0
+							self:SetVisible(false)
+
+							ProfessionsFrameTabSideBar:SetPoint("TOPLEFT", ProfessionsFrame, "TOPRIGHT")
+							ProfessionsFrameTabSideBar:SetPoint("BOTTOMLEFT", ProfessionsFrame, "BOTTOMRIGHT")
+						end
+					end
+					app.TradeskillTab:SetCustomOnMouseUpHandler(toggleProfTab)
+					app.TradeskillTab:SetChecked(false)
+					app.TradeskillTab.Icon:SetTexture("Interface\\Addons\\AllTheThings\\assets\\logo_32x32")
+					app.TradeskillTab.Icon:SetSize(24, 24)
+				end
+
+				if not app.CreatedTabTradeskill then
+					local function hide(self)
+						-- Without the tab (see Show:ProfessionTab) there's no tab or sidebar to reset
+						if app.TradeskillTab then
+							ProfessionsFrameTabSideBar.selTab = 0
+							app.TradeskillTab:SetChecked(false)
+							app.TradeskillTab.Icon:SetTexture("Interface\\Addons\\AllTheThings\\assets\\logo_32x32")
+							app.TradeskillTab.Icon:SetSize(24, 24)
+
+							-- Restore the sidebar to the default Professions frame position
+							ProfessionsFrameTabSideBar:ClearAllPoints()
+							ProfessionsFrameTabSideBar:SetPoint("TOPLEFT", ProfessionsFrame, "TOPRIGHT")
+							ProfessionsFrameTabSideBar:SetPoint("BOTTOMLEFT", ProfessionsFrame, "BOTTOMRIGHT")
+						end
 
 						self:Hide()
 					end

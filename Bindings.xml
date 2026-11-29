@@ -1,62 +1,99 @@
 <Bindings>
-	<Binding name="ALLTHETHINGS_TOGGLEACCOUNTMODE" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings.Settings:ToggleAccountMode();
+	<Binding name="ALLTHETHINGS_OPENSETTINGS" category="BINDING_HEADER_ALLTHETHINGS">
+		AllTheThings.Settings:Open();
 	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLEFILTERS" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings.Settings:ToggleFilters();
-	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLECOMPLETIONISTMODE" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings.Settings:ToggleCompletionistMode();
-	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLEDEBUGMODE" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings.Settings:ToggleDebugMode();
-	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLEFACTIONMODE" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings.Settings:ToggleFactionMode();
-	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLELOOTMODE" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings.Settings:ToggleLootMode();
-	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLECOMPLETEDTHINGS" header="ALLTHETHINGS_PREFERENCES" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings.Settings:ToggleCompletedThings();
-	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLECOMPLETEDGROUPS" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings.Settings:ToggleCompletedGroups();
-	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLECOLLECTEDTHINGS" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings.Settings:ToggleCollectedThings();
-	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLEBOEITEMS" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings.Settings:ToggleBOEItems();
-	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLESOURCETEXT" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings.Settings:SetTooltipSetting("SourceLocations",
-		not AllTheThings.Settings:GetTooltipSetting("SourceLocations"));
-	</Binding>
-	<Binding name="ALLTHETHINGS_ACTIVATENEXTPROFILE" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings.Settings:ActivateNextProfile();
-	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLEMAINLIST" header="ALLTHETHINGS_MODULES" category="BINDING_HEADER_ALLTHETHINGS">
+	<Binding name="ALLTHETHINGS_TOGGLEMAINLIST" category="BINDING_HEADER_ALLTHETHINGS">
 		AllTheThings.ToggleMainList();
 	</Binding>
 	<Binding name="ALLTHETHINGS_TOGGLEMINILIST" category="BINDING_HEADER_ALLTHETHINGS">
 		AllTheThings.ToggleMiniListForCurrentZone();
 	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLE_PROFESSION_LIST" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings:GetWindow("Tradeskills"):Toggle();
+	<Binding name="ALLTHETHINGS_FINDTARGET" category="BINDING_HEADER_ALLTHETHINGS">
+		AllTheThings.Keybindings.FindTarget();
 	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLE_RAID_ASSISTANT" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings:GetWindow("RaidAssistant"):Toggle();
+	<Binding name="ALLTHETHINGS_TARGETMINILIST" category="BINDING_HEADER_ALLTHETHINGS">
+		AllTheThings.Keybindings.MiniListForTarget();
 	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLE_WORLD_QUESTS_LIST" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings:GetWindow("WorldQuests"):Toggle();
+	<Binding name="ALLTHETHINGS_REFRESHCOLLECTIONS" category="BINDING_HEADER_ALLTHETHINGS">
+		AllTheThings.RefreshCollections();
 	</Binding>
-	<Binding name="ALLTHETHINGS_TOGGLERANDOM" category="BINDING_HEADER_ALLTHETHINGS">
-		AllTheThings:GetWindow("Random"):Toggle();
+	<Binding name="ALLTHETHINGS_ACTIVATENEXTPROFILE" category="BINDING_HEADER_ALLTHETHINGS">
+		AllTheThings.Settings:ActivateNextProfile();
 	</Binding>
-	<Binding name="ALLTHETHINGS_REROLL_RANDOM" category="BINDING_HEADER_ALLTHETHINGS">
-		local window = AllTheThings:GetWindow("Random");
-		window:SetVisible(true);
-		window:Reroll();
+	<Binding name="ALLTHETHINGS_ACTIVATEPREVIOUSPROFILE" category="BINDING_HEADER_ALLTHETHINGS">
+		AllTheThings.Settings:ActivatePreviousProfile();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLEACCOUNTMODE" category="BINDING_HEADER_ALLTHETHINGS_MODES">
+		AllTheThings.Settings:ToggleAccountMode();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLECOMPLETIONISTMODE" category="BINDING_HEADER_ALLTHETHINGS_MODES">
+		AllTheThings.Settings:ToggleCompletionistMode();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLEDEBUGMODE" category="BINDING_HEADER_ALLTHETHINGS_MODES">
+		AllTheThings.Settings:ToggleDebugMode();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLEFACTIONMODE" category="BINDING_HEADER_ALLTHETHINGS_MODES">
+		AllTheThings.Settings:ToggleFactionMode();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLELOOTMODE" category="BINDING_HEADER_ALLTHETHINGS_MODES">
+		AllTheThings.Settings:ToggleLootMode();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLEMAINONLYMODE" category="BINDING_HEADER_ALLTHETHINGS_MODES">
+		AllTheThings.Settings:ToggleMainOnlyMode();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLEFILTERS" category="BINDING_HEADER_ALLTHETHINGS_MODES">
+		AllTheThings.Settings:ToggleFilters();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLETOOLTIPS" category="BINDING_HEADER_ALLTHETHINGS_PREFERENCES">
+		AllTheThings.Keybindings.ToggleTooltips();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLECOMPLETEDTHINGS" category="BINDING_HEADER_ALLTHETHINGS_PREFERENCES">
+		AllTheThings.Settings:ToggleCompletedThings();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLECOMPLETEDGROUPS" category="BINDING_HEADER_ALLTHETHINGS_PREFERENCES">
+		AllTheThings.Settings:ToggleCompletedGroups();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLECOLLECTEDTHINGS" category="BINDING_HEADER_ALLTHETHINGS_PREFERENCES">
+		AllTheThings.Settings:ToggleCollectedThings();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLEBOEITEMS" category="BINDING_HEADER_ALLTHETHINGS_PREFERENCES">
+		AllTheThings.Settings:ToggleBOEItems();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLESOURCETEXT" category="BINDING_HEADER_ALLTHETHINGS_PREFERENCES">
+		AllTheThings.Settings:SetTooltipSetting("SourceLocations",
+		not AllTheThings.Settings:GetTooltipSetting("SourceLocations"));
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLE_PROFESSION_LIST" category="BINDING_HEADER_ALLTHETHINGS_MODULES">
+		AllTheThings.Keybindings.ToggleWindow("Tradeskills");
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLE_RAID_ASSISTANT" category="BINDING_HEADER_ALLTHETHINGS_MODULES">
+		AllTheThings.Keybindings.ToggleWindow("RaidAssistant");
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLE_WORLD_QUESTS_LIST" category="BINDING_HEADER_ALLTHETHINGS_MODULES">
+		AllTheThings.Keybindings.ToggleWindow("WorldQuests");
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLERANDOM" category="BINDING_HEADER_ALLTHETHINGS_MODULES">
+		AllTheThings.Keybindings.ToggleWindow("Random");
+	</Binding>
+	<Binding name="ALLTHETHINGS_REROLL_RANDOM" category="BINDING_HEADER_ALLTHETHINGS_MODULES">
+		AllTheThings.Keybindings.RerollRandom();
+	</Binding>
+	<Binding name="ALLTHETHINGS_WINDOW_1" category="BINDING_HEADER_ALLTHETHINGS_MODULES">
+		AllTheThings.Keybindings.ToggleSlot(1);
+	</Binding>
+	<Binding name="ALLTHETHINGS_WINDOW_2" category="BINDING_HEADER_ALLTHETHINGS_MODULES">
+		AllTheThings.Keybindings.ToggleSlot(2);
+	</Binding>
+	<Binding name="ALLTHETHINGS_WINDOW_3" category="BINDING_HEADER_ALLTHETHINGS_MODULES">
+		AllTheThings.Keybindings.ToggleSlot(3);
+	</Binding>
+	<Binding name="ALLTHETHINGS_WINDOW_4" category="BINDING_HEADER_ALLTHETHINGS_MODULES">
+		AllTheThings.Keybindings.ToggleSlot(4);
+	</Binding>
+	<Binding name="ALLTHETHINGS_WINDOW_5" category="BINDING_HEADER_ALLTHETHINGS_MODULES">
+		AllTheThings.Keybindings.ToggleSlot(5);
+	</Binding>
+	<Binding name="ALLTHETHINGS_WINDOW_6" category="BINDING_HEADER_ALLTHETHINGS_MODULES">
+		AllTheThings.Keybindings.ToggleSlot(6);
 	</Binding>
 </Bindings>

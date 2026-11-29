@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle ATT Main List",
+	readable = "Main List",
 	constant = "TOGGLE_MAINLIST",
 	export = true,
 	text = {
-		en = "Toggle ATT Main List",
+		en = "Main List",
 		de = "ATT Hauptliste ein/aus",
 		es = "Activar Lista Principal ATT",
 		mx = "Activar Lista Principal ATT",

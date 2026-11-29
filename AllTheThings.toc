@@ -97,6 +97,44 @@ src\Modules\Contributor.lua
 db\[Game]\Database.xml [ExcludeLoadGameType wowhack]
 db\Standard\Database.xml [AllowLoadGameType wowhack]
 
+# Translations: only the file for the client's language loads (each file checks it too)
+
+# Every game type except wowhack
+db\[Game]\Locales\deDE.lua [AllowLoadTextLocale deDE][ExcludeLoadGameType wowhack]
+db\[Game]\Locales\frFR.lua [AllowLoadTextLocale frFR][ExcludeLoadGameType wowhack]
+db\[Game]\Locales\itIT.lua [AllowLoadTextLocale itIT][ExcludeLoadGameType wowhack]
+db\[Game]\Locales\ptBR.lua [AllowLoadTextLocale ptBR, ptPT][ExcludeLoadGameType wowhack]
+db\[Game]\Locales\ruRU.lua [AllowLoadTextLocale ruRU][ExcludeLoadGameType wowhack]
+db\[Game]\Locales\koKR.lua [AllowLoadTextLocale koKR][ExcludeLoadGameType wowhack]
+db\[Game]\Locales\esES.lua [AllowLoadTextLocale esES, esMX][ExcludeLoadGameType wowhack]
+db\[Game]\Locales\esMX.lua [AllowLoadTextLocale esMX][ExcludeLoadGameType wowhack]
+db\[Game]\Locales\zhCN.lua [AllowLoadTextLocale zhCN, zhTW][ExcludeLoadGameType wowhack]
+db\[Game]\Locales\zhTW.lua [AllowLoadTextLocale zhTW][ExcludeLoadGameType wowhack]
+
+# wowhack uses the Standard database
+db\Standard\Locales\deDE.lua [AllowLoadTextLocale deDE][AllowLoadGameType wowhack]
+db\Standard\Locales\frFR.lua [AllowLoadTextLocale frFR][AllowLoadGameType wowhack]
+db\Standard\Locales\itIT.lua [AllowLoadTextLocale itIT][AllowLoadGameType wowhack]
+db\Standard\Locales\ptBR.lua [AllowLoadTextLocale ptBR, ptPT][AllowLoadGameType wowhack]
+db\Standard\Locales\ruRU.lua [AllowLoadTextLocale ruRU][AllowLoadGameType wowhack]
+db\Standard\Locales\koKR.lua [AllowLoadTextLocale koKR][AllowLoadGameType wowhack]
+db\Standard\Locales\esES.lua [AllowLoadTextLocale esES, esMX][AllowLoadGameType wowhack]
+db\Standard\Locales\esMX.lua [AllowLoadTextLocale esMX][AllowLoadGameType wowhack]
+db\Standard\Locales\zhCN.lua [AllowLoadTextLocale zhCN, zhTW][AllowLoadGameType wowhack]
+db\Standard\Locales\zhTW.lua [AllowLoadTextLocale zhTW][AllowLoadGameType wowhack]
+
+# Season of Discovery: Classic Era loads its database too (see db\Vanilla\Database.xml)
+db\VanillaSOD\Locales\deDE.lua [AllowLoadTextLocale deDE][AllowLoadGameType vanilla]
+db\VanillaSOD\Locales\frFR.lua [AllowLoadTextLocale frFR][AllowLoadGameType vanilla]
+db\VanillaSOD\Locales\itIT.lua [AllowLoadTextLocale itIT][AllowLoadGameType vanilla]
+db\VanillaSOD\Locales\ptBR.lua [AllowLoadTextLocale ptBR, ptPT][AllowLoadGameType vanilla]
+db\VanillaSOD\Locales\ruRU.lua [AllowLoadTextLocale ruRU][AllowLoadGameType vanilla]
+db\VanillaSOD\Locales\koKR.lua [AllowLoadTextLocale koKR][AllowLoadGameType vanilla]
+db\VanillaSOD\Locales\esES.lua [AllowLoadTextLocale esES, esMX][AllowLoadGameType vanilla]
+db\VanillaSOD\Locales\esMX.lua [AllowLoadTextLocale esMX][AllowLoadGameType vanilla]
+db\VanillaSOD\Locales\zhCN.lua [AllowLoadTextLocale zhCN, zhTW][AllowLoadGameType vanilla]
+db\VanillaSOD\Locales\zhTW.lua [AllowLoadTextLocale zhTW][AllowLoadGameType vanilla]
+
 # Load object class templates
 src\Classes\base.lua
 src\Classes\Achievement Categories.lua

@@ -50,6 +50,11 @@ function AllTheThings_MinimapButtonOnEnter(self, button)
 	else
 		GameTooltip:AddDoubleLine(L["TITLE"], L["MAIN_LIST_REQUIRES_REFRESH"], 1, 1, 1);
 	end
+	-- The profile, once there's more than one to switch between
+	local profiles = AllTheThingsProfiles and AllTheThingsProfiles.Profiles;
+	if profiles and next(profiles, next(profiles)) then
+		GameTooltip:AddDoubleLine(L.MINIMAP_PROFILE, app.Settings:GetProfile(true), 1, 0.82, 0, 1, 1, 1);
+	end
 	GameTooltip:AddLine(L["MINIMAP_MOUSEOVER_TEXT"], 1, 1, 1);
 	GameTooltip:Show();
 end

@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle BoE/BoA Items",
+	readable = "BoE/BoA Items",
 	constant = "TOGGLE_BOEITEMS",
 	export = true,
 	text = {
-		en = "Toggle BoE/BoA Items",
+		en = "BoE/BoA Items",
 		de = "BoE/BoA Gegenstände ein/aus",
 		es = "Activar objetos LaE/LaC (Ligados al equipar/cuenta)",
 		mx = "Activar objetos LaE/LaC (Ligados al equipar/cuenta)",

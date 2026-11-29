@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Reroll the Random Selection",
+	readable = "Reroll Random",
 	constant = "REROLL_RANDOM",
 	export = true,
 	text = {
-		en = "Reroll the Random Selection",
+		en = "Reroll Random",
 		de = "Zufallsauswahl erneut würfeln",
 		es = "Repetir tirada de dados de la selección aleatoria",
 		mx = "Repetir lanzamiento de dados de la selección aleatoria",

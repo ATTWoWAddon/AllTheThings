@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle ATT Random",
+	readable = "Random",
 	constant = "TOGGLE_RANDOM",
 	export = true,
 	text = {
-		en = "Toggle ATT Random",
+		en = "Random",
 		de = "ATT Zufall ein/aus",
 		es = "Activar ATT Aleatorio",
 		mx = "Activar ATT Aleatorio",

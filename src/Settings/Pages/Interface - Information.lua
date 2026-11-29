@@ -1965,7 +1965,7 @@ local TypeTooltips = {
 	visualID = L.INFORMATION_VISUAL_ID_TOOLTIP,
 };
 
-local ROW_HEIGHT, HEADER_HEIGHT, SECTION_GAP = 20, 24, 6;
+local ROW_HEIGHT, HEADER_HEIGHT, SECTION_GAP = 20, 21, 6;
 local COLUMNS, COLUMN_X, COLUMN_WIDTH, CONTENT_WIDTH = 3, 20, 190, 596;
 local RefreshInformationCheckBoxes;
 
@@ -1973,12 +1973,32 @@ local RefreshInformationCheckBoxes;
 local SearchText = "";
 local searchBox = child:CreateTextbox({ name = "InformationSearch", template = "SearchBoxTemplate", width = 220 });
 searchBox:SetTextInsets(16, 20, 0, 0);
+-- It only filters this page, unlike the search of the settings window
+if searchBox.Instructions then searchBox.Instructions:SetText(FILTER or "Filter"); end
 searchBox:SetPoint("TOPLEFT", child.separator, "BOTTOMLEFT", 10, -8);
 searchBox:HookScript("OnTextChanged", function(self)
 	local text = (self:GetText() or ""):lower():match("^%s*(.-)%s*$");
 	if text ~= SearchText then
 		SearchText = text;
 		RefreshInformationCheckBoxes();
+	end
+end);
+
+-- Let the settings search find the Information Types
+settings.AddOptionProvider(function(add)
+	for _,informationType in ipairs(SortedInformationTypesByName) do
+		local key = informationType.informationTypeID;
+		add({
+			page = child,
+			text = informationType.text,
+			tooltip = TypeTooltips[key],
+			IsChanged = function() return settings.IsTooltipSettingChanged(key); end,
+			GetChange = function()
+				local on = settings:GetTooltipSetting(key) and true or false;
+				return on and L.SETTINGS_VALUE_OFF or L.SETTINGS_VALUE_ON, on and L.SETTINGS_VALUE_ON or L.SETTINGS_VALUE_OFF;
+			end,
+			Open = function() searchBox:SetText(informationType.text); end,
+		});
 	end
 end);
 
@@ -2001,6 +2021,7 @@ if scrollBar then
 	scrollBar:ClearAllPoints();
 	scrollBar:SetPoint("TOPRIGHT", scroller, "TOPRIGHT", -10, -18);
 	scrollBar:SetPoint("BOTTOMRIGHT", scroller, "BOTTOMRIGHT", -10, 18);
+	settings.HideUnneededScrollBar(scroller, scrollBar);
 end
 local noMatches = content:CreateFontString(nil, "ARTWORK", "GameFontDisable");
 noMatches:SetPoint("TOPLEFT", content, "TOPLEFT", 8, -8);
@@ -2091,7 +2112,7 @@ local function GetHeader(group)
 	icon:SetPoint("LEFT", header, "LEFT", 0, 0);
 	header.Icon = icon;
 
-	local title = header:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge");
+	local title = header:CreateFontString(nil, "ARTWORK", "GameFontNormal");
 	title:SetPoint("LEFT", icon, "RIGHT", 4, 0);
 	title:SetText(group.title);
 	header.Title = title;

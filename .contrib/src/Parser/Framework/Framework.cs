@@ -2105,16 +2105,25 @@ namespace ATT
 					}
 				}
 
-				// Prepare a Localization Database file.
-				StringBuilder localizationDatabase = new StringBuilder().AppendLine("---@diagnostic disable: deprecated");
-				if (!string.IsNullOrEmpty(DATA_REQUIREMENTS)) localizationDatabase.Append("if not (").Append(DATA_REQUIREMENTS).AppendLine(") then return end");
-				localizationDatabase
-					.AppendLine("-----------------------------------------------------------------")
-					.AppendLine("--   L O C A L I Z A T I O N   D A T A B A S E   M O D U L E   --")
-					.AppendLine("-----------------------------------------------------------------")
-					.AppendLine("local localize = function(t, data) for k,v in pairs(data) do t[k] = v end end")
-					.AppendLine("local appName, _, a = ...")
-					.AppendLine("local L = _.L").AppendLine();
+				// The localization is split into files which share a header, so each one can be loaded on its own:
+				// LocalizationDB.lua has the English UI strings, NameDB.lua the English names of the data (headers,
+				// objects, flight paths, ...) and Locales/<locale>.lua the translations of both for one language.
+				StringBuilder NewLocalizationFile(string title)
+				{
+					var file = new StringBuilder().AppendLine("---@diagnostic disable: deprecated");
+					if (!string.IsNullOrEmpty(DATA_REQUIREMENTS)) file.Append("if not (").Append(DATA_REQUIREMENTS).AppendLine(") then return end");
+					return file
+						.AppendLine("-----------------------------------------------------------------")
+						.AppendLine(title)
+						.AppendLine("-----------------------------------------------------------------")
+						.AppendLine("local localize = function(t, data) for k,v in pairs(data) do t[k] = v end end")
+						.AppendLine("local appName, _, a = ...")
+						.AppendLine("local L = _.L").AppendLine();
+				}
+				StringBuilder localizationDatabase = NewLocalizationFile("--   L O C A L I Z A T I O N   D A T A B A S E   M O D U L E   --");
+				// Locals of NameDB.lua which the translations add to, shared with the language files through _.LocalizationTables
+				var sharedLocalizationTables = new List<string> { "ObjectNames", "phases", "achievements", "achievementCategories", "achievementCriterias" };
+				StringBuilder nameDatabase = NewLocalizationFile("--           N A M E   D A T A B A S E   M O D U L E           --");
 				Dictionary<string, StringBuilder> localizationByLocale = new Dictionary<string, StringBuilder>();
 				foreach (var language in SUPPORTED_LOCALES.Except(l => l == "en"))
 				{
@@ -2254,7 +2263,7 @@ namespace ATT
 					builder.AppendLine("}");
 
 					// Append the file content to our localization database.
-					localizationDatabase.AppendLine(builder.ToString());
+					nameDatabase.AppendLine(builder.ToString());
 				}
 
 				// Export the Custom Headers file.
@@ -2543,7 +2552,7 @@ namespace ATT
 					}
 
 					// Append the file content to our localization database.
-					localizationDatabase.AppendLine(builder.ToString());
+					nameDatabase.AppendLine(builder.ToString());
 				}
 
 				// Export the Filter DB file.
@@ -2642,7 +2651,7 @@ namespace ATT
 					}
 
 					// Append the file content to our localization database.
-					localizationDatabase.AppendLine(builder.ToString());
+					nameDatabase.AppendLine(builder.ToString());
 				}
 
 				// Export the Flight Paths DB file.
@@ -2709,7 +2718,7 @@ namespace ATT
 					}
 
 					// Append the file content to our localization database.
-					localizationDatabase.AppendLine(builder.ToString());
+					nameDatabase.AppendLine(builder.ToString());
 				}
 
 				// Export the Glyph DB file.
@@ -2731,7 +2740,7 @@ namespace ATT
 					builder.AppendLine("}");
 
 					// Append the file content to our localization database.
-					localizationDatabase.AppendLine(builder.ToString());
+					nameDatabase.AppendLine(builder.ToString());
 				}
 
 				// Export the Object DB file.
@@ -2919,7 +2928,11 @@ namespace ATT
 						builder.AppendLine().AppendLine("-- Consolidated Object Data");
 						foreach (var tuple in tupledConsolidatedKeys)
 						{
-							if (tuple.Item2.Any()) builder.Append("local ").Append(tuple.Item1).Append(" = { ").Append(string.Join(",", tuple.Item2)).AppendLine(" }");
+							if (tuple.Item2.Any())
+							{
+								builder.Append("local ").Append(tuple.Item1).Append(" = { ").Append(string.Join(",", tuple.Item2)).AppendLine(" }");
+								if (!sharedLocalizationTables.Contains(tuple.Item1)) sharedLocalizationTables.Add(tuple.Item1);
+							}
 						}
 						foreach (var tuple in tupledConsolidatedKeys)
 						{
@@ -2947,7 +2960,7 @@ namespace ATT
 					}
 
 					// Append the file content to our localization database.
-					localizationDatabase.AppendLine(builder.ToString());
+					nameDatabase.AppendLine(builder.ToString());
 				}
 
 				// Export the Phases file.
@@ -3111,7 +3124,7 @@ namespace ATT
 					}
 
 					// Append the file content to our localization database.
-					localizationDatabase.AppendLine(builder.ToString());
+					nameDatabase.AppendLine(builder.ToString());
 				}
 
 				// Export the Achievement Data and Criteria DB file.
@@ -3255,7 +3268,7 @@ namespace ATT
 						}
 
 						// Append the file content to our localization database.
-						localizationDatabase.AppendLine(builder.ToString());
+						nameDatabase.AppendLine(builder.ToString());
 
 
 						// Achievement Categories
@@ -3353,7 +3366,7 @@ namespace ATT
 						}
 
 						// Append the file content to our localization database.
-						localizationDatabase.AppendLine(builder.ToString());
+						nameDatabase.AppendLine(builder.ToString());
 
 						// Achievement Criteria
 						builder.Clear();
@@ -3488,7 +3501,7 @@ namespace ATT
 						}
 
 						// Append the file content to our localization database.
-						localizationDatabase.AppendLine(builder.ToString());
+						nameDatabase.AppendLine(builder.ToString());
 					}
 				}
 
@@ -3525,60 +3538,50 @@ namespace ATT
 						if (hasRequirements) builder.AppendLine("end");
 
 						// Append the file content to our localization database.
-						localizationDatabase.AppendLine(builder.ToString());
+						nameDatabase.AppendLine(builder.ToString());
 					}
 				}
 
-				// Now write the localization for each locale to the localization database builder.
-				var localeKeys = localizationByLocale.Keys.ToList();
-				SortSupportedLocales(localeKeys);
-				localizationDatabase.AppendLine("-- Supported Locales")
-					.AppendLine("local simplifiedLocale = GetLocale():sub(1,2)");
-				bool containsES = localizationByLocale.TryGetValue("es", out StringBuilder esBuilder) && esBuilder.Length > 0;
-				bool containsMX = localizationByLocale.TryGetValue("mx", out StringBuilder mxBuilder) && mxBuilder.Length > 0;
-				localeKeys.Remove("es"); localeKeys.Remove("mx");
-				bool containsCN = localizationByLocale.TryGetValue("cn", out StringBuilder cnBuilder) && cnBuilder.Length > 0;
-				bool containsTW = localizationByLocale.TryGetValue("tw", out StringBuilder twBuilder) && twBuilder.Length > 0;
-				localeKeys.Remove("cn"); localeKeys.Remove("tw");
-				foreach (var localeKey in localeKeys)
+				// Write each language to a file of its own. The TOC only loads the one for the client's language,
+				// and each file also checks the language itself, for clients which load all of them.
+				// Every language gets a file, even without translations, since the TOC lists all of them.
+				var localesFolder = Path.Combine(addonRootFolder, $"db/{dbRootFolder}Locales");
+				Directory.CreateDirectory(localesFolder);
+				var writtenLocaleFiles = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+				foreach (var locale in new[]
 				{
-					if (localizationByLocale.TryGetValue(localeKey, out StringBuilder builder) && builder.Length > 0)
-					{
-						localizationDatabase.Append("if simplifiedLocale == \"").Append(localeKey).AppendLine("\" then");
-						localizationDatabase.Append(builder.ToString());
-						localizationDatabase.AppendLine("end");
-					}
+					// key, file, condition under which the file isn't for this client
+					new[] { "de", "deDE", "GetLocale():sub(1,2) ~= \"de\"" },
+					new[] { "fr", "frFR", "GetLocale():sub(1,2) ~= \"fr\"" },
+					new[] { "it", "itIT", "GetLocale():sub(1,2) ~= \"it\"" },
+					new[] { "pt", "ptBR", "GetLocale():sub(1,2) ~= \"pt\"" },
+					new[] { "ru", "ruRU", "GetLocale():sub(1,2) ~= \"ru\"" },
+					new[] { "ko", "koKR", "GetLocale():sub(1,2) ~= \"ko\"" },
+					// Mexican Spanish loads after Spanish and only overrides what differs, like Taiwanese after Chinese.
+					new[] { "es", "esES", "GetLocale():sub(1,2) ~= \"es\"" },
+					new[] { "mx", "esMX", "GetLocale() ~= \"esMX\"" },
+					new[] { "cn", "zhCN", "GetLocale():sub(1,2) ~= \"zh\"" },
+					new[] { "tw", "zhTW", "GetLocale() ~= \"zhTW\"" },
+				})
+				{
+					var localeFile = NewLocalizationFile($"--   L O C A L I Z A T I O N :   {locale[1]}");
+					localeFile.Append("if ").Append(locale[2]).AppendLine(" then return end");
+					localeFile.Append("local shared = _.LocalizationTables or {}").AppendLine()
+						.Append("local ").Append(string.Join(", ", sharedLocalizationTables))
+						.Append(" = ").Append(string.Join(", ", sharedLocalizationTables.Select(name => "shared." + name))).AppendLine().AppendLine();
+					if (localizationByLocale.TryGetValue(locale[0], out StringBuilder localeBuilder)) localeFile.Append(localeBuilder.ToString());
+					var localeFilename = $"{locale[1]}.lua";
+					writtenLocaleFiles.Add(localeFilename);
+					WriteIfDifferent(Path.Combine(localesFolder, localeFilename), localeFile.ToString());
 				}
-				if (containsES || containsMX)
+				// Languages which aren't supported anymore
+				foreach (var file in Directory.GetFiles(localesFolder, "*.lua"))
 				{
-					// If both are supported, we need to export it nested so that MX inherits the values from ES, but can still override the exported localization data.
-					localizationDatabase.AppendLine("if simplifiedLocale == \"es\" then");
-					if (containsES) localizationDatabase.Append(esBuilder.ToString());
-					if (containsMX)
-					{
-						localizationDatabase.AppendLine("if GetLocale():sub(3,4):lower() == \"mx\" then");
-						localizationDatabase.Append(mxBuilder.ToString());
-						localizationDatabase.AppendLine("end");
-					}
-					localizationDatabase.AppendLine("end");
-				}
-				if (containsCN || containsTW)
-				{
-					// If both are supported, we need to export it nested so that TW inherits the values from CN, but can still override the exported localization data.
-					localizationDatabase.AppendLine("if simplifiedLocale == \"zh\" then");
-					if (containsCN) localizationDatabase.Append(cnBuilder.ToString());
-					if (containsTW)
-					{
-						localizationDatabase.AppendLine("if GetLocale():sub(3,4):lower() == \"tw\" then");
-						localizationDatabase.Append(twBuilder.ToString());
-						localizationDatabase.AppendLine("end");
-					}
-					localizationDatabase.AppendLine("end");
+					if (!writtenLocaleFiles.Contains(Path.GetFileName(file))) File.Delete(file);
 				}
 
 				// Localization header constant debugger
-				localizationDatabase.AppendLine((
-					"\r\n" +
+				nameDatabase.AppendLine((
 					"\r\n" +
 					"-- Add a Header & Filter debugger\r\n" +
 					"setmetatable(_.FilterConstants, {\r\n" +
@@ -3598,6 +3601,12 @@ namespace ATT
 					"    end\r\n" +
 					"})"
 				));
+				// The language files are separate chunks, so they find the tables of this file through _
+				nameDatabase.AppendLine().AppendLine("-- Tables which the language files (Locales) add their translations to")
+					.Append("_.LocalizationTables = { ")
+					.Append(string.Join(", ", sharedLocalizationTables.Select(name => name + " = " + name)))
+					.AppendLine(" }");
+				WriteIfDifferent(Path.Combine(addonRootFolder, $"db/{dbRootFolder}NameDB.lua"), nameDatabase.ToString());
 
 				// Check to make sure the content is different since Diff tools are dumb as hell.
 				var filename = Path.Combine(addonRootFolder, $"db/{dbRootFolder}LocalizationDB.lua");

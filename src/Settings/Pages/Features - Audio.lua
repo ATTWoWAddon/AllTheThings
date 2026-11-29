@@ -1,185 +1,123 @@
 local _, app = ...;
 local L, settings = app.L, app.Settings;
 
--- Settings: Features Page
+-- Settings: Audio Page
 local child = settings:CreateOptionsPage(L.AUDIO_PAGE, L.FEATURES_PAGE)
 
--- Column 1
-local headerCelebrations = child:CreateHeaderLabel(L.CELEBRATIONS_LABEL)
-if child.separator then
-	headerCelebrations:SetPoint("TOPLEFT", child.separator, "BOTTOMLEFT", 8, -8);
-else
-	headerCelebrations:SetPoint("TOPLEFT", child, "TOPLEFT", 8, -8);
+local soundpackDropdown;
+local function GetSoundpacks()
+	local choices = {};
+	for _,soundPack in pairs(app.Audio:GetAllSoundPacks()) do
+		choices[#choices + 1] = { value = soundPack.name, text = soundPack.name };
+	end
+	table.sort(choices, function(a, b) return a.text < b.text; end);
+	return choices;
 end
 
-local textSoundChannel = child:CreateTextLabel("|cffFFFFFF"..L.AUDIO_CHANNEL)
-textSoundChannel:SetPoint("TOPLEFT", headerCelebrations, "BOTTOMLEFT", 0, -8)
-textSoundChannel:SetWidth(textSoundChannel:GetUnboundedStringWidth())
-
-local checkboxMasterChannel = child:CreateCheckBox(L.CHANNEL_MASTER,
-function(self)
-	-- Only check self if the setting is set to this option
-	self:SetChecked(settings:GetTooltipSetting("Channel") == "Master")
-end,
-function(self)
-	-- Don't uncheck self if checked again
-	if settings:GetTooltipSetting("Channel") == "Master" then
-		self:SetChecked(true)
-		return
+-- Each type of sound can be turned off, and has a button which plays its sounds one after another
+local TEST_X, TEST_WIDTH = 190, 90;
+local SoundRows = {};
+local function UpdateTestText(row, soundType)
+	local sounds, sources = app.Audio:GetActiveSounds(soundType);
+	-- Start over with other soundpacks
+	local key = "";
+	for i,soundPack in ipairs(sources) do key = key .. soundPack.name .. tostring(sounds[i]); end
+	if row.testKey ~= key then
+		row.testKey = key;
+		row.testIndex = 0;
 	end
-	-- Set the setting to this option if checked
-	if self:GetChecked() then
-		settings:SetTooltipSetting("Channel", "Master")
+	row.TestButton:SetShown(#sounds > 0);
+	row.TestText:ClearAllPoints();
+	if #sounds == 0 then
+		row.TestText:SetPoint("LEFT", row, "LEFT", TEST_X + 4, 0);
+		row.TestText:SetText(NONE);
+		return;
 	end
-end)
-checkboxMasterChannel:SetPoint("BOTTOMLEFT", textSoundChannel, "BOTTOMRIGHT", 2, -8)
-
-local checkboxMusicChannel = child:CreateCheckBox(L.CHANNEL_MUSIC,
-function(self)
-	-- Only check self if the setting is set to this option
-	self:SetChecked(settings:GetTooltipSetting("Channel") == "Music")
-end,
-function(self)
-	-- Don't uncheck self if checked again
-	if settings:GetTooltipSetting("Channel") == "Music" then
-		self:SetChecked(true)
-		return
+	row.TestText:SetPoint("LEFT", row.TestButton, "RIGHT", 8, 0);
+	local index = row.testIndex;
+	local text = index .. " / " .. #sounds;
+	if index > 0 then
+		-- Only the name of a file is of interest
+		text = text .. "   |cffFFFFFF" .. tostring(sounds[index]):match("[^/\\]+$") .. "|r   " .. sources[index].name;
 	end
-	-- Set the setting to this option if checked
-	if self:GetChecked() then
-		settings:SetTooltipSetting("Channel", "Music")
+	row.TestText:SetText(text);
+end
+local function RefreshTests(row, soundType)
+	if not row.TestButton then
+		local button = CreateFrame("Button", nil, row:GetParent(), "UIPanelButtonTemplate");
+		button:SetSize(TEST_WIDTH, 19);
+		button:SetPoint("LEFT", row, "LEFT", TEST_X, 0);
+		button:SetText(L.AUDIO_PLAY_NEXT);
+		button:SetScript("OnClick", function()
+			local sounds = app.Audio:GetActiveSounds(soundType);
+			if #sounds == 0 then return; end
+			row.testIndex = row.testIndex % #sounds + 1;
+			app.Audio:TestSound(sounds[row.testIndex]);
+			UpdateTestText(row, soundType);
+		end);
+		row.TestButton = button;
+		row.TestText = row:GetParent():CreateFontString(nil, "ARTWORK", "GameFontDisableSmall");
 	end
-end)
-checkboxMusicChannel:AlignAfter(checkboxMasterChannel)
-
-local checkboxEffectsChannel = child:CreateCheckBox(L.CHANNEL_SFX,
-function(self)
-	-- Only check self if the setting is set to this option
-	self:SetChecked(settings:GetTooltipSetting("Channel") == "SFX")
-end,
-function(self)
-	-- Don't uncheck self if checked again
-	if settings:GetTooltipSetting("Channel") == "SFX" then
-		self:SetChecked(true)
-		return
+	UpdateTestText(row, soundType);
+end
+local function CreateSoundOption(soundType, text)
+	local function SetEnabled(enabled)
+		app.Audio:SetSoundTypeMuted(soundType, not enabled);
+		settings:Refresh();
 	end
-	-- Set the setting to this option if checked
-	if self:GetChecked() then
-		settings:SetTooltipSetting("Channel", "SFX")
-	end
-end)
-checkboxEffectsChannel:SetPoint("TOPLEFT", textSoundChannel, "BOTTOMLEFT", 6, -3)
-
-local checkboxAmbienceChannel = child:CreateCheckBox(L.CHANNEL_AMBIENCE,
-function(self)
-	-- Only check self if the setting is set to this option
-	self:SetChecked(settings:GetTooltipSetting("Channel") == "Ambience")
-end,
-function(self)
-	-- Don't uncheck self if checked again
-	if settings:GetTooltipSetting("Channel") == "Ambience" then
-		self:SetChecked(true)
-		return
-	end
-	-- Set the setting to this option if checked
-	if self:GetChecked() then
-		settings:SetTooltipSetting("Channel", "Ambience")
-	end
-end)
-checkboxAmbienceChannel:AlignAfter(checkboxEffectsChannel)
-
-local checkboxDialogChannel = child:CreateCheckBox(L.CHANNEL_DIALOG,
-function(self)
-	-- Only check self if the setting is set to this option
-	self:SetChecked(settings:GetTooltipSetting("Channel") == "Dialog")
-end,
-function(self)
-	-- Don't uncheck self if checked again
-	if settings:GetTooltipSetting("Channel") == "Dialog" then
-		self:SetChecked(true)
-		return
-	end
-	-- Set the setting to this option if checked
-	if self:GetChecked() then
-		settings:SetTooltipSetting("Channel", "Dialog")
-	end
-end)
-checkboxDialogChannel:AlignAfter(checkboxAmbienceChannel)
-
-local checkboxCelebrateCollectedThings = child:CreateCheckBox(L.CELEBRATE_COLLECTED_CHECKBOX,
-function(self)
-	self:SetChecked(settings:GetTooltipSetting("Celebrate"))
-end,
-function(self)
-	settings:SetTooltipSetting("Celebrate", self:GetChecked())
-end)
-checkboxCelebrateCollectedThings:SetATTTooltip(L.CELEBRATE_COLLECTED_CHECKBOX_TOOLTIP)
-checkboxCelebrateCollectedThings:AlignBelow(checkboxEffectsChannel, -1)
-checkboxCelebrateCollectedThings:SetPoint("TOP", checkboxEffectsChannel, "BOTTOM", 0, -8)
-
-local checkboxScreenshotCollectedThings = child:CreateCheckBox(L.SCREENSHOT_COLLECTED_CHECKBOX,
-	function(self)
-		self:SetChecked(settings:GetTooltipSetting("Screenshot"))
-	end,
-	function(self)
-		settings:SetTooltipSetting("Screenshot", self:GetChecked())
-	end)
-checkboxScreenshotCollectedThings:SetATTTooltip(L.SCREENSHOT_COLLECTED_CHECKBOX_TOOLTIP .. (app.IsClassic and "\n\nNOTE: Classic has little to NO support for this feature at this time!" or ""))
-checkboxScreenshotCollectedThings:AlignBelow(checkboxCelebrateCollectedThings)
-
-local checkboxWarnRemovedThings = child:CreateCheckBox(L.WARN_REMOVED_CHECKBOX,
-function(self)
-	self:SetChecked(settings:GetTooltipSetting("Warn:Removed"))
-end,
-function(self)
-	settings:SetTooltipSetting("Warn:Removed", self:GetChecked())
-end)
-checkboxWarnRemovedThings:SetATTTooltip(L.WARN_REMOVED_CHECKBOX_TOOLTIP)
-checkboxWarnRemovedThings:AlignBelow(checkboxScreenshotCollectedThings)
-
-local checkboxPlayDeathSound = child:CreateCheckBox(L.PLAY_DEATH_SOUND_CHECKBOX,
-function(self)
-	self:SetChecked(settings:GetTooltipSetting("PlayDeathSound"))
-end,
-function(self)
-	settings:SetTooltipSetting("PlayDeathSound", self:GetChecked())
-end)
-checkboxPlayDeathSound:SetATTTooltip(L.PLAY_DEATH_SOUND_CHECKBOX_TOOLTIP)
-checkboxPlayDeathSound:AlignBelow(checkboxWarnRemovedThings)
-
-local textSoundpack = child:CreateTextLabel("|cffFFFFFF"..L.SOUNDPACK)
-textSoundpack:SetPoint("LEFT", headerCelebrations, 0, 0)
-textSoundpack:SetPoint("TOP", checkboxPlayDeathSound, "BOTTOM", 0, -8)
-
-local dropdownSoundpack = CreateFrame("Frame", "dropdownSoundpack", child, "UIDropDownMenuTemplate")
-dropdownSoundpack:SetPoint("TOPLEFT", textSoundpack, "BOTTOMLEFT", -15, 0)
-UIDropDownMenu_SetWidth(dropdownSoundpack, 270) -- Use in place of dropDown:SetWidth
-
--- Set the dropdown's current text to the active soundpack
-app.Audio:RegisterForSoundPackEvents(function(event, soundPack)
-	UIDropDownMenu_SetText(dropdownSoundpack, app.Audio:GetActiveSoundPack().name)
-end)
-
--- Change the active soundpack based on user selection
-local function WPDropDownDemo_OnClick(self, arg1)
-	app.Audio:ActivateSoundPack(arg1)
-	UIDropDownMenu_SetText(dropdownSoundpack, app.Audio:GetActiveSoundPack().name)
-	app.Audio:PlayFanfare()
+	return { type = "check", text = text, tooltip = L.AUDIO_SOUND_TOOLTIP,
+		get = function() return not app.Audio:IsSoundTypeMuted(soundType); end,
+		set = SetEnabled,
+		isChanged = function() return app.Audio:IsSoundTypeMuted(soundType); end,
+		reset = function() SetEnabled(true); end,
+		OnRefresh = function(self)
+			SoundRows[soundType] = self;
+			RefreshTests(self, soundType);
+		end,
+	};
+end
+local function GetSoundpackText()
+	local soundPacks = app.Audio:GetEnabledSoundPacks();
+	return #soundPacks == 1 and soundPacks[1].name or L.AUDIO_SOUNDPACK_COUNT:format(#soundPacks);
 end
 
--- Populate the dropdown menu with all existing soundpacks
-function WPDropDownDemo_Menu(frame, level, menuList)
-	local soundPacks = {};
-	for i, soundPack in pairs(app.Audio:GetAllSoundPacks()) do
-		soundPacks[#soundPacks+1] = soundPack.name
-	end
-	table.sort(soundPacks);
+settings.CreateOptionSections(child, {
+	{ title = L.CELEBRATIONS_LABEL, options = {
+		{ type = "dropdown", key = "Channel", text = L.AUDIO_CHANNEL, width = 200, labelWidth = 110, choices = {
+			{ value = "Master", text = L.CHANNEL_MASTER },
+			{ value = "Music", text = L.CHANNEL_MUSIC },
+			{ value = "SFX", text = L.CHANNEL_SFX },
+			{ value = "Ambience", text = L.CHANNEL_AMBIENCE },
+			{ value = "Dialog", text = L.CHANNEL_DIALOG },
+		} },
+		{ type = "dropdown", key = "Soundpack", text = L.SOUNDPACK, tooltip = L.AUDIO_SOUNDPACK_TOOLTIP, width = 200, labelWidth = 110, choices = GetSoundpacks,
+			multi = true,
+			isSelected = function(name) return app.Audio:IsSoundPackEnabled(name); end,
+			toggle = function(name)
+				app.Audio:SetSoundPackEnabled(name, not app.Audio:IsSoundPackEnabled(name));
+			end,
+			get = GetSoundpackText,
+			getText = GetSoundpackText,
+			OnRefresh = function(self) soundpackDropdown = self; end,
+		},
+		{ type = "check", key = "Celebrate", text = L.CELEBRATE_COLLECTED_CHECKBOX, tooltip = L.CELEBRATE_COLLECTED_CHECKBOX_TOOLTIP },
+		{ type = "check", key = "Screenshot", text = L.SCREENSHOT_COLLECTED_CHECKBOX, tooltip = L.SCREENSHOT_COLLECTED_CHECKBOX_TOOLTIP .. (app.IsClassic and "\n\nNOTE: Classic has little to NO support for this feature at this time!" or "") },
+		{ type = "check", key = "Warn:Removed", advanced = true, text = L.WARN_REMOVED_CHECKBOX, tooltip = L.WARN_REMOVED_CHECKBOX_TOOLTIP },
+		{ type = "check", key = "PlayDeathSound", text = L.PLAY_DEATH_SOUND_CHECKBOX, tooltip = L.PLAY_DEATH_SOUND_CHECKBOX_TOOLTIP },
+	} },
+	{ title = L.AUDIO_TEST_LABEL, options = {
+		CreateSoundOption("COMPLETE", L.AUDIO_SOUND_COMPLETE),
+		CreateSoundOption("FANFARE", L.AUDIO_SOUND_FANFARE),
+		CreateSoundOption("MOUNTFANFARE", L.AUDIO_SOUND_MOUNTFANFARE),
+		CreateSoundOption("REMOVE", L.AUDIO_SOUND_REMOVE),
+		CreateSoundOption("RAREFIND", L.AUDIO_SOUND_RAREFIND),
+		CreateSoundOption("REPORT", L.AUDIO_SOUND_REPORT),
+		CreateSoundOption("DEATH", L.AUDIO_SOUND_DEATH),
+	} },
+});
 
-	local info = UIDropDownMenu_CreateInfo()
-	info.func = WPDropDownDemo_OnClick
-	for i, name in ipairs(soundPacks) do
-		info.text, info.arg1 = name, name
-		UIDropDownMenu_AddButton(info)
-	end
-end
-UIDropDownMenu_Initialize(dropdownSoundpack, WPDropDownDemo_Menu)
+-- Sound packs can be registered or activated by other addons at any time
+app.Audio:RegisterForSoundPackEvents(function()
+	if soundpackDropdown then soundpackDropdown:OnRefresh(); end
+	for soundType,row in pairs(SoundRows) do RefreshTests(row, soundType); end
+end)
