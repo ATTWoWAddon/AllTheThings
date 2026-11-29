@@ -2121,6 +2121,8 @@ namespace ATT
 						.AppendLine("local L = _.L").AppendLine();
 				}
 				StringBuilder localizationDatabase = NewLocalizationFile("--   L O C A L I Z A T I O N   D A T A B A S E   M O D U L E   --");
+				// Locals of NameDB.lua which the translations add to, shared with the language files through _.LocalizationTables
+				var sharedLocalizationTables = new List<string> { "ObjectNames", "phases", "achievements", "achievementCategories", "achievementCriterias" };
 				StringBuilder nameDatabase = NewLocalizationFile("--           N A M E   D A T A B A S E   M O D U L E           --");
 				Dictionary<string, StringBuilder> localizationByLocale = new Dictionary<string, StringBuilder>();
 				foreach (var language in SUPPORTED_LOCALES.Except(l => l == "en"))
@@ -2926,7 +2928,11 @@ namespace ATT
 						builder.AppendLine().AppendLine("-- Consolidated Object Data");
 						foreach (var tuple in tupledConsolidatedKeys)
 						{
-							if (tuple.Item2.Any()) builder.Append("local ").Append(tuple.Item1).Append(" = { ").Append(string.Join(",", tuple.Item2)).AppendLine(" }");
+							if (tuple.Item2.Any())
+							{
+								builder.Append("local ").Append(tuple.Item1).Append(" = { ").Append(string.Join(",", tuple.Item2)).AppendLine(" }");
+								if (!sharedLocalizationTables.Contains(tuple.Item1)) sharedLocalizationTables.Add(tuple.Item1);
+							}
 						}
 						foreach (var tuple in tupledConsolidatedKeys)
 						{
@@ -3559,7 +3565,10 @@ namespace ATT
 				})
 				{
 					var localeFile = NewLocalizationFile($"--   L O C A L I Z A T I O N :   {locale[1]}");
-					localeFile.Append("if ").Append(locale[2]).AppendLine(" then return end").AppendLine();
+					localeFile.Append("if ").Append(locale[2]).AppendLine(" then return end");
+					localeFile.Append("local shared = _.LocalizationTables or {}").AppendLine()
+						.Append("local ").Append(string.Join(", ", sharedLocalizationTables))
+						.Append(" = ").Append(string.Join(", ", sharedLocalizationTables.Select(name => "shared." + name))).AppendLine().AppendLine();
 					if (localizationByLocale.TryGetValue(locale[0], out StringBuilder localeBuilder)) localeFile.Append(localeBuilder.ToString());
 					var localeFilename = $"{locale[1]}.lua";
 					writtenLocaleFiles.Add(localeFilename);
@@ -3592,6 +3601,11 @@ namespace ATT
 					"    end\r\n" +
 					"})"
 				));
+				// The language files are separate chunks, so they find the tables of this file through _
+				nameDatabase.AppendLine().AppendLine("-- Tables which the language files (Locales) add their translations to")
+					.Append("_.LocalizationTables = { ")
+					.Append(string.Join(", ", sharedLocalizationTables.Select(name => name + " = " + name)))
+					.AppendLine(" }");
 				WriteIfDifferent(Path.Combine(addonRootFolder, $"db/{dbRootFolder}NameDB.lua"), nameDatabase.ToString());
 
 				// Check to make sure the content is different since Diff tools are dumb as hell.
