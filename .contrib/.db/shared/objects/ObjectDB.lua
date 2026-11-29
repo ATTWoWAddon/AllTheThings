@@ -310998,6 +310998,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[417353] = {
 		readable = "Extinguished Campfire",
+		model = 219237,
 		text = {
 			en = "Extinguished Campfire",
 			es = "Hoguera apagada",
