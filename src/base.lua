@@ -781,21 +781,7 @@ function app:ShowPopupDialogWithMultiLineEditBox(text, onclick, label)
 		sf:SetPoint("LEFT", 16, 0)
 		sf:SetPoint("RIGHT", -32, 0)
 		f.ScrollFrame = sf;
-
-		-- Label (conditionally create)
-		if label then
-			local l = f:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge");
-			l:SetPoint("TOP", f, "TOP", 0, -3);
-			l:SetJustifyH("CENTER");
-			l:SetText(label or "");
-			l:SetWordWrap(true)
-			l:SetPoint("LEFT", f, "LEFT", 10, -10)
-			l:SetPoint("RIGHT", f, "RIGHT", -10, -10)
-			f.Label = l;
-			sf:SetPoint("TOP", l, "BOTTOM", 0, -5)
-		else
-			sf:SetPoint("TOP", 0, -16);
-		end
+		sf:SetPoint("TOP", 0, -16);
 
 		-- EditBox
 		--- Multiline text input whose contents are passed to the popup's submit callback.
@@ -846,13 +832,21 @@ function app:ShowPopupDialogWithMultiLineEditBox(text, onclick, label)
 		end)
 		f:Show()
 	end
+	-- Label (created the first time one is given, since the popup is reused)
+	if label and not f.Label then
+		local l = f:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge");
+		l:SetPoint("TOP", f, "TOP", 0, -3);
+		l:SetJustifyH("CENTER");
+		l:SetWordWrap(true)
+		l:SetPoint("LEFT", f, "LEFT", 10, -10)
+		l:SetPoint("RIGHT", f, "RIGHT", -10, -10)
+		f.Label = l;
+		f.ScrollFrame:SetPoint("TOP", l, "BOTTOM", 0, -5)
+	end
+	if f.Label then f.Label:SetText(label or ""); end
 	f.OnClick = onclick;
 	f:Show()
 	if text then
-		if label then
-			local l = f.Label;
-			if l then l:SetText(label); end
-		end
 		f.EditBox:SetText(text)
 		f.EditBox:HighlightText();
 		f.EditBox:SetFocus();

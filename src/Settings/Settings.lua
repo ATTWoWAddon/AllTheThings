@@ -726,6 +726,120 @@ settings.RenameProfile = function(self, key, newKey)
 	end
 	return true
 end
+-- Sharing Profiles as text. The format is read by a parser of its own, so a pasted text can never run code.
+-- Values: t / f (booleans), n<number>, s<text>, {<key>=<value>;...} with keys n<number> or s<text>.
+-- Backslashes escape the characters \ { } = ; inside texts.
+local PROFILE_TEXT_PREFIX, PROFILE_TEXT_DEPTH = "!ATT1!", 4
+local ProfileSections = { General = true, Tooltips = true, Seasonal = true, Unobtainable = true, Filters = true, Fillers = true }
+local function EscapeProfileText(text)
+	return (text:gsub("[\\{}=;]", "\\%0"))
+end
+local function SerializeProfileValue(value, depth)
+	local valueType = type(value)
+	if valueType == "boolean" then
+		return value and "t" or "f"
+	elseif valueType == "number" then
+		return "n" .. ("%.17g"):format(value)
+	elseif valueType == "string" then
+		return "s" .. EscapeProfileText(value)
+	elseif valueType == "table" and depth < PROFILE_TEXT_DEPTH then
+		local parts = {}
+		for key,inner in pairs(value) do
+			local keyText = type(key) == "string" and ("s" .. EscapeProfileText(key))
+				or type(key) == "number" and ("n" .. ("%.17g"):format(key))
+			local valueText = keyText and SerializeProfileValue(inner, depth + 1)
+			if valueText then parts[#parts + 1] = keyText .. "=" .. valueText end
+		end
+		-- the same settings always give the same text
+		table.sort(parts)
+		return "{" .. table.concat(parts, ";") .. "}"
+	end
+end
+local function ParseProfileText(text)
+	local position, length = 1, #text
+	local function ReadText()
+		local characters = {}
+		while position <= length do
+			local character = text:sub(position, position)
+			if character == "\\" then
+				characters[#characters + 1] = text:sub(position + 1, position + 1)
+				position = position + 2
+			elseif character == "=" or character == ";" or character == "{" or character == "}" then
+				break
+			else
+				characters[#characters + 1] = character
+				position = position + 1
+			end
+		end
+		return table.concat(characters)
+	end
+	local function ReadValue(depth)
+		local kind = text:sub(position, position)
+		position = position + 1
+		if kind == "t" then return true
+		elseif kind == "f" then return false
+		elseif kind == "n" then return tonumber(ReadText())
+		elseif kind == "s" then return ReadText()
+		elseif kind == "{" and depth < PROFILE_TEXT_DEPTH then
+			local result = {}
+			if text:sub(position, position) == "}" then
+				position = position + 1
+				return result
+			end
+			while true do
+				-- keys are texts or numbers
+				local keyKind = text:sub(position, position)
+				if keyKind ~= "s" and keyKind ~= "n" then return end
+				local key = ReadValue(depth + 1)
+				if key == nil or text:sub(position, position) ~= "=" then return end
+				position = position + 1
+				local value = ReadValue(depth + 1)
+				if value == nil then return end
+				result[key] = value
+				local separator = text:sub(position, position)
+				position = position + 1
+				if separator == "}" then return result end
+				if separator ~= ";" then return end
+			end
+		end
+	end
+	local value = ReadValue(0)
+	if position <= length then return end
+	return value
+end
+-- Returns a text which holds all the settings of a Profile
+settings.ExportProfile = function(self, key)
+	local profile = AllTheThingsProfiles and AllTheThingsProfiles.Profiles[key]
+	if not profile then return end
+	local sections = {}
+	for section in pairs(ProfileSections) do
+		if type(profile[section]) == "table" then sections[section] = profile[section] end
+	end
+	return PROFILE_TEXT_PREFIX .. SerializeProfileValue({ name = key, settings = sections }, 0)
+end
+-- Creates a new Profile from an exported text, named 'name' or else as it was exported, and returns its name
+settings.ImportProfile = function(self, text, name)
+	if not AllTheThingsProfiles or type(text) ~= "string" then return end
+	text = text:gsub("[\r\n]", ""):match("^%s*(.-)%s*$")
+	if text:sub(1, #PROFILE_TEXT_PREFIX) ~= PROFILE_TEXT_PREFIX then return end
+	local data = ParseProfileText(text:sub(#PROFILE_TEXT_PREFIX + 1))
+	if type(data) ~= "table" or type(data.settings) ~= "table" then return end
+	name = name and name:match("^%s*(.-)%s*$") or ""
+	if name == "" then name = type(data.name) == "string" and data.name:match("^%s*(.-)%s*$") or "" end
+	if name == "" or IsDefaultProfile(name) then name = L.PROFILE_IMPORTED_NAME end
+	-- don't replace an existing profile
+	local profiles, newName, number = AllTheThingsProfiles.Profiles, name, 1
+	while profiles[newName] do
+		number = number + 1
+		newName = name .. " (" .. number .. ")"
+	end
+	local raw = settings:NewProfile(newName)
+	if not raw then return end
+	for section,values in pairs(data.settings) do
+		if ProfileSections[section] and type(values) == "table" then raw[section] = values end
+	end
+	return newName
+end
 -- Whether the Next Profile keybind passes over a Profile
 settings.IsProfileSkipped = function(self, key)
 	return AllTheThingsProfiles and AllTheThingsProfiles.SkipNext and AllTheThingsProfiles.SkipNext[key] or false

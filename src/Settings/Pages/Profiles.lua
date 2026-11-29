@@ -75,6 +75,23 @@ local buttonCreateProfile = child:CreateButton(
 { text = CREATE_COMPACT_UNIT_FRAME_PROFILE, tooltip = CREATE_NEW_COMPACT_UNIT_FRAME_PROFILE, },
 { OnClick = CreateProfile })
 buttonCreateProfile:SetPoint("LEFT", textboxNewProfile, "RIGHT", 6, 0)
+-- Import creates a profile from a text which was exported, named like the New Profile box or else as it was exported
+local buttonImportProfile = child:CreateButton(
+{ text = L.PROFILE_IMPORT, tooltip = L.PROFILE_IMPORT_TOOLTIP, },
+{ OnClick = function()
+	app:ShowPopupDialogWithMultiLineEditBox("", function(text)
+		local name = settings:ImportProfile(text, textboxNewProfile:GetText())
+		if name then
+			SelectedProfile = name
+			textboxNewProfile:SetText("")
+			RefreshProfiles()
+			app.print(L.PROFILE_IMPORT_DONE:format(name))
+		else
+			app.print(L.PROFILE_IMPORT_FAILED)
+		end
+	end, L.PROFILE_IMPORT_LABEL)
+end })
+buttonImportProfile:SetPoint("LEFT", buttonCreateProfile, "RIGHT", 6, 0)
 
 -- List of profiles
 local content = settings.CreatePageColumn(child, 4, 4 + LIST_WIDTH, 92)
@@ -172,6 +189,12 @@ local Actions = {
 			RefreshProfiles()
 		end)
 	end),
+	CreateAction(L.PROFILE_EXPORT, L.PROFILE_EXPORT_TOOLTIP, function() return true end, function(profile)
+		local text = settings:ExportProfile(profile)
+		if text then
+			app:ShowPopupDialogWithMultiLineEditBox(text, nil, L.PROFILE_EXPORT_LABEL:format(GetProfileName(profile)))
+		end
+	end),
 	CreateAction(L.PROFILE_RENAME, L.PROFILE_RENAME_TOOLTIP, CanRename, function(profile)
 		if settings:RenameProfile(profile, GetNewName()) then
 			SelectedProfile = GetNewName()
@@ -248,6 +271,7 @@ RefreshProfiles = function()
 	buttonInitializeProfiles:SetShown(not AllTheThingsProfiles)
 	textboxNewProfile:SetShown(AllTheThingsProfiles and true or false)
 	buttonCreateProfile:SetShown(AllTheThingsProfiles and true or false)
+	buttonImportProfile:SetShown(AllTheThingsProfiles and true or false)
 
 	for i,profile in ipairs(profiles) do
 		local row = GetRow(i)
