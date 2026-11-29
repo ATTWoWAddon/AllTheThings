@@ -367,6 +367,7 @@ local TooltipSettingsBase = {
 		["Auto:AuctionList"] = true,
 		["Auto:ProfessionList"] = true,
 		["Show:AuctionTab"] = true,
+		["Show:ProfessionTab"] = true,
 		["Celebrate"] = true,
 		["Channel"] = "Master",
 		["Cost"] = true,

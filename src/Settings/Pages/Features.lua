@@ -92,6 +92,12 @@ settings.CreateOptionSections(child, {
 				if window and window.UpdatePosition then window:UpdatePosition(); end
 			end,
 		},
+		-- Retail and Forever show the Profession List as a tab beside the profession window, which can cover other addons' tabs
+		not app.IsClassic and { type = "check", key = "Show:ProfessionTab", text = L.PROFESSION_TAB_CHECKBOX, tooltip = L.PROFESSION_TAB_CHECKBOX_TOOLTIP,
+			OnChanged = function()
+				if app.TradeskillTab then app.TradeskillTab:SetShown(settings:GetTooltipSetting("Show:ProfessionTab") and true or false); end
+			end,
+		},
 	} },
 }, {
 	notes = {
