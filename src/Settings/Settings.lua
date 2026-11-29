@@ -665,6 +665,7 @@ settings.DeleteProfile = function(self, key)
 			end
 		end
 		if AllTheThingsProfiles.SkipNext then AllTheThingsProfiles.SkipNext[key] = nil end
+		settings.RenameAutomaticProfile(key, nil)
 		return true
 	end
 end
@@ -724,7 +725,113 @@ settings.RenameProfile = function(self, key, newKey)
 		skipped[key] = nil
 		skipped[newKey] = true
 	end
+	settings.RenameAutomaticProfile(key, newKey)
 	return true
+end
+-- Automatic Profiles: a Profile which is used while the character is in a situation, which is a kind of instance
+-- (for the account: dungeon, raid, pvp) or a specialization (for each character: spec1, spec2, ...).
+-- Leaving the situation brings back the Profile from before, unless the player switched Profiles in the meantime.
+local function GetInstanceSituation()
+	local inInstance, instanceType = IsInInstance()
+	if not inInstance then return end
+	if instanceType == "party" then return "dungeon" end
+	if instanceType == "raid" then return "raid" end
+	if instanceType == "pvp" or instanceType == "arena" then return "pvp" end
+end
+local function GetAutomaticRules(situation, create)
+	if not AllTheThingsProfiles then return end
+	if situation:sub(1, 4) == "spec" then
+		local bySpec = AllTheThingsProfiles.AutoSpec
+		if not bySpec then
+			if not create then return end
+			bySpec = {}
+			AllTheThingsProfiles.AutoSpec = bySpec
+		end
+		local rules = bySpec[app.GUID]
+		if not rules and create then
+			rules = {}
+			bySpec[app.GUID] = rules
+		end
+		return rules
+	end
+	if not AllTheThingsProfiles.Auto and create then AllTheThingsProfiles.Auto = {} end
+	return AllTheThingsProfiles.Auto
+end
+settings.GetAutomaticProfile = function(self, situation)
+	local rules = GetAutomaticRules(situation)
+	local key = rules and rules[situation]
+	return key and AllTheThingsProfiles.Profiles[key] and key or nil
+end
+settings.SetAutomaticProfile = function(self, situation, key)
+	local rules = GetAutomaticRules(situation, true)
+	if rules then rules[situation] = key end
+	settings:UpdateAutomaticProfile()
+end
+-- Keeps the automatic Profiles when a Profile is renamed, or forgets them when it's deleted (newKey nil)
+settings.RenameAutomaticProfile = function(key, newKey)
+	if not AllTheThingsProfiles then return end
+	local function Rename(rules)
+		for situation,profile in pairs(rules) do
+			if profile == key then rules[situation] = newKey end
+		end
+	end
+	if AllTheThingsProfiles.Auto then Rename(AllTheThingsProfiles.Auto) end
+	for _,rules in pairs(AllTheThingsProfiles.AutoSpec or app.EmptyTable) do Rename(rules) end
+	for _,state in pairs(AllTheThingsProfiles.AutoReturn or app.EmptyTable) do
+		if state.base == key then state.base = newKey or "Default" end
+		if state.auto == key then state.auto = newKey end
+	end
+end
+settings.UpdateAutomaticProfile = function(self)
+	if not AllTheThingsProfiles or not app.GUID then return end
+	-- an instance comes before the specialization
+	local wanted = GetInstanceSituation()
+	wanted = wanted and self:GetAutomaticProfile(wanted)
+	if not wanted and GetSpecialization then
+		local spec = GetSpecialization()
+		wanted = spec and self:GetAutomaticProfile("spec" .. spec)
+	end
+	local returns = AllTheThingsProfiles.AutoReturn
+	local state = returns and returns[app.GUID]
+	local current, target = self:GetProfile(), nil
+	if wanted then
+		if not state then
+			returns = returns or {}
+			AllTheThingsProfiles.AutoReturn = returns
+			state = { base = current }
+			returns[app.GUID] = state
+		end
+		-- only when the situation asks for another profile, so switching by hand in between sticks
+		if state.auto ~= wanted then
+			state.auto = wanted
+			target = wanted
+		end
+	elseif state then
+		returns[app.GUID] = nil
+		-- a profile which the player chose by hand in the meantime stays
+		if current == state.auto then
+			target = AllTheThingsProfiles.Profiles[state.base] and state.base or "Default"
+		end
+	end
+	if target and target ~= current then
+		local announceProfile = settings:Get("Profile:ShowProfileLoadedMessage")
+		settings:Set("Profile:ShowProfileLoadedMessage", true)
+		settings:SetProfile(target)
+		settings:ApplyProfile()
+		settings:UpdateMode(1)
+		settings:Set("Profile:ShowProfileLoadedMessage", announceProfile)
+	end
+end
+do
+	local frame = CreateFrame("Frame")
+	frame:SetScript("OnEvent", function() settings:UpdateAutomaticProfile() end)
+	app.AddEventHandler("OnReady", function()
+		for _,event in ipairs({ "PLAYER_ENTERING_WORLD", "ZONE_CHANGED_NEW_AREA", "PLAYER_SPECIALIZATION_CHANGED" }) do
+			-- not every version of the game has every event
+			pcall(frame.RegisterEvent, frame, event)
+		end
+		settings:UpdateAutomaticProfile()
+	end)
 end
 -- Sharing Profiles as text. The format is read by a parser of its own, so a pasted text can never run code.
 -- Values: t / f (booleans), n<number>, s<text>, {<key>=<value>;...} with keys n<number> or s<text>.

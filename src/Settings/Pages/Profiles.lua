@@ -243,6 +243,44 @@ settings.StyleCheckBox(checkboxSkipNext, 200)
 checkboxSkipNext:SetATTTooltip(L.PROFILE_SKIP_NEXT_TOOLTIP)
 checkboxSkipNext:SetPoint("TOPLEFT", buttonMoveUp, "BOTTOMLEFT", -4, -8)
 
+-- Profiles which are used automatically in instances, and for each specialization of this character
+local AutomaticSituations = {
+	{ "dungeon", L.PROFILE_AUTO_DUNGEON },
+	{ "raid", L.PROFILE_AUTO_RAID },
+	{ "pvp", L.PROFILE_AUTO_PVP },
+}
+if GetSpecialization and GetNumSpecializationsForClassID and GetSpecializationInfoForClassID then
+	local classID = select(3, UnitClass("player"))
+	for i=1,(classID and GetNumSpecializationsForClassID(classID) or 0) do
+		local name = select(2, GetSpecializationInfoForClassID(classID, i))
+		if name then AutomaticSituations[#AutomaticSituations + 1] = { "spec" .. i, name } end
+	end
+end
+local function GetAutomaticChoices()
+	local choices = { { value = "", text = NONE } }
+	for _,profile in ipairs(settings:GetProfileOrder()) do
+		choices[#choices + 1] = { value = profile, text = GetProfileName(profile) }
+	end
+	return choices
+end
+local automaticOptions = {}
+for _,situation in ipairs(AutomaticSituations) do
+	local key = situation[1]
+	automaticOptions[#automaticOptions + 1] = { type = "dropdown", key = "AutoProfile:" .. key, text = situation[2], tooltip = L.PROFILE_AUTO_TOOLTIP,
+		width = 130, labelWidth = 80, choices = GetAutomaticChoices,
+		get = function() return settings:GetAutomaticProfile(key) or "" end,
+		set = function(value)
+			settings:SetAutomaticProfile(key, value ~= "" and value or nil)
+			RefreshProfiles()
+		end,
+		isChanged = function() return settings:GetAutomaticProfile(key) ~= nil end,
+		reset = function() settings:SetAutomaticProfile(key, nil) end,
+	}
+end
+settings.CreateOptionSections(child, {
+	{ title = L.PROFILE_AUTO_SECTION, options = automaticOptions },
+}, nil, { left = LIST_WIDTH + 16, right = 656, top = 318, bottom = 34 })
+
 -- Checkbox to show profile loaded message
 local checkboxShowProfileLoaded = child:CreateCheckBox(L.SHOW_PROFILE_LOADED,
 function(self)
