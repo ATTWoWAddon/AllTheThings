@@ -127,6 +127,13 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 							hqt(83998, name(HEADERS.NPC, 10440)),	-- Baron Rivendare
 						}),
 					}),
+					inst(3001, {	-- The Shaper's Terrace
+						groups = sharedData({
+							isDaily = true,
+						},{
+							hqt(96198, name(HEADERS.NPC, 253201)),	-- Titanosaur
+						}),
+					}),
 					inst(237, {	-- The Temple of Atal'hakkar
 						mapID = MAP.SUNKEN_TEMPLE,
 						groups = sharedData({

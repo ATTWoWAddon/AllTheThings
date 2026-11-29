@@ -1510,6 +1510,8 @@ hqt(83995,{an="n:10438",isDaily=1}),
 hqt(83996,{an="n:10436",isDaily=1}),
 hqt(83997,{an="n:10439",isDaily=1}),
 hqt(83998,{an="n:10440",isDaily=1})}}),
+inst(3001,{
+hqt(96198,{an="n:253201",isDaily=1})}),
 inst(237,{mapID=220,g={
 hqt(96185,{an="n:8580",isDaily=1}),
 hqt(96186,{an="n:5710",isDaily=1}),
