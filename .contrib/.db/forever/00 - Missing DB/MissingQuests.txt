@@ -759,10 +759,6 @@ q(81744),	-- CLASSIC:Duskwood Mission XV: Defeat Amokarok	 TBC:	 WOTLK:	 CATA:	 
 q(81745),	-- CLASSIC:Duskwood Mission XVI: Rescue Kroll Mountainshade	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(81746),	-- CLASSIC:Duskwood Mission XVII: Rescue Alara Grovemender	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(81747),	-- CLASSIC:Duskwood Mission XVIII: Rescue Elenora Marshwalker	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(81762),	-- 	 CLASSIC:Some Good News	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(81764),	-- 	 CLASSIC:The Mysterious Merchant	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(81765),	-- 	 CLASSIC:Elrick, Paladin of the Silver Hand	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(81766),	-- 	 CLASSIC:The Bloody Missive	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(81768),	-- CLASSIC:Ashenvale Mission I: Defeat Satyrs	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(81769),	-- CLASSIC:Ashenvale Mission II: Defeat Treants	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(81770),	-- CLASSIC:Ashenvale Mission III: Defeat Dragonkin	 TBC:	 WOTLK:	 CATA:	 MOP:

@@ -253,6 +253,21 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					}),
 				},
 			}),
+			q(81765, {	-- Elrick, Paladin of the Silver Hand
+				sourceQuest = 81764,	-- The Mysterious Merchant
+				qg = 221575,	-- Elrick
+				coord = { 66.4, 45.4, MAP.DUSTWALLOW_MARSH },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { PALADIN },
+				races = ALLIANCE_PALADINS,
+				lvl = 45,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Elrick and learn more
+						provider = { "n", 221575 },	-- Elrick
+						coord = { 66.4, 45.4, MAP.DUSTWALLOW_MARSH },
+					}),
+				},
+			}),
 			q(1271, {	-- Feast at the Blue Recluse
 				description = "Don't forget to loot all the food and drinks off the tables.",
 				sourceQuests = {
@@ -843,6 +858,16 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				races = HORDE_ONLY,
 				lvl = 30,
 			}),
+			q(81766, {	-- The Bloody Missive
+				sourceQuest = 81764,	-- The Mysterious Merchant
+				qs = 219930,	-- Bloody Missive (QS!)
+				qi = 219929,	-- Bloody Missive (PQI!)
+				maps = { MAP.STORMWIND_CITY },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { PALADIN },
+				races = ALLIANCE_PALADINS,
+				lvl = 45,
+			}),
 			q(1170, {	-- The Brood of Onyxia (1/3)
 				sourceQuest = 1169,	-- Identifying the Brood
 				qg = 4501,	-- Draz'Zilb
@@ -966,6 +991,21 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				lvl = 28,
 				groups = {
 					i(6757),	-- Jaina's Signet Ring
+				},
+			}),
+			q(81764, {	-- The Mysterious Merchant
+				sourceQuest = 81762,	-- Some Good News
+				qg = 5492,	-- Katherine the Pure
+				coord = { 37.4, 32.0, MAP.STORMWIND_CITY },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { PALADIN },
+				races = ALLIANCE_PALADINS,
+				lvl = 45,
+				groups = {
+					objective(1, {	-- 0/1 Travel to Theramore and find the mysterious merchant.
+						provider = { "n", 221575 },	-- Elrick
+						coord = { 66.4, 45.4, MAP.DUSTWALLOW_MARSH },
+					}),
 				},
 			}),
 			q(1219, {	-- The Orc Report
@@ -1372,6 +1412,12 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 			}),
 		}),
 		n(ZONE_DROPS, {
+			i(219930, {	-- Bloody Missive (QS!)
+				cr = 221575,	-- Elrick
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { PALADIN },
+				races = ALLIANCE_PALADINS,
+			}),
 			i(10822, {	-- Dark Whelpling (PET!)
 				crs = {
 					4324,	-- Searing Whelp

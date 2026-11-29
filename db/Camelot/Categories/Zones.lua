@@ -3388,6 +3388,10 @@ q(98215,{awp=16001,coords={
 [1445]={{41,75.8}}},lvl=39,qgs={270723},g={
 qo(1,{coords={
 [1445]={{40.3,71.7},{41.7,75.5}}},crs={4323,4324,4329,4331},providers={{"i",279934},{"o",671148}}})}}),
+q(81765,{awp=16001,c={2},coords={
+[1445]={{66.4,45.4}}},lvl=45,qgs={221575},races={1,3},sourceQuests={81764},g={
+qo(1,{coords={
+[1445]={{66.4,45.4}}},providers={{"n",221575}}})}}),
 q(1271,{coords={
 [1453]={{51.8,93.7}}},description="Don't forget to loot all the food and drinks off the tables.",lvl=30,qgs={1141},r=2,sourceQuests={1222,1258},g={
 i(5951,{b=1,f=55,spellID=7108})}}),
@@ -3538,6 +3542,7 @@ q(1323,{coords={
 [1445]={{36.4,30.8}}},lvl=30,qgs={5087},r=1,sourceQuests={1322}}),
 q(1276,{coords={
 [1445]={{36.4,31.8}}},lvl=30,maps={1456},qgs={4926},qis={5919},r=1,sourceQuests={1273}}),
+q(81766,{awp=16001,c={2},lvl=45,maps={1453},qis={219929},qss={219930},races={1,3},sourceQuests={81764}}),
 q(1170,{coords={
 [1445]={{37,33}}},lvl=38,qgs={4501},r=1,sourceQuests={1169}}),
 q(1171,{coords={
@@ -3573,6 +3578,10 @@ qo(1,{providers={{"n",4966}}})}}),
 q(1267,{coords={
 [1445]={{45.2,24.2}}},lvl=28,qgs={4968},r=2,sourceQuests={1324},g={
 i(6757,{b=1,f=52})}}),
+q(81764,{awp=16001,c={2},coords={
+[1453]={{37.4,32}}},lvl=45,qgs={5492},races={1,3},sourceQuests={81762},g={
+qo(1,{coords={
+[1445]={{66.4,45.4}}},providers={{"n",221575}}})}}),
 q(1219,{coords={
 [1445]={{55.4,26}}},lvl=30,providers={{"o",20985}},qis={5917},r=2}),
 q(1239,{coords={
@@ -3691,6 +3700,7 @@ n(4884,{coords={
 s(160465,12251,{f=28,isLimited=1,lvl=32}),
 s(160464,12250,{f=22,isLimited=1,lvl=29})}})}),
 h(-63,{
+i(219930,{awp=16001,b=1,c={2},crs={221575},lvl=44,races={1,3}}),
 p(56,{crs={4324},itemID=10822,npcID=7543,spellID=10695}),
 i(4639,{crs={4363},spellID=4945}),
 r(1248510,{awp=16001,b=1,crs={4329},itemID=249511,learnedAt=210,requireSkill=333,skillID=2940}),
@@ -10849,7 +10859,7 @@ q(399,{coords={
 qo(1,{coords={
 [1436]={{36.3,54.6}}},providers={{"i",2998},{"o",1166}}})}}),
 q(96476,{awp=16001,c={2},coords={
-[1453]={{37.4,32}}},lvl=45,qgs={5492},races={1,3},g={
+[1453]={{37.4,32}}},lvl=45,qgs={5492},races={1,3},sourceQuests={81766},g={
 qo(1),
 qo(2)}}),
 q(2759,{coords={
@@ -10949,6 +10959,8 @@ q(2206,{c={4},coords={
 qo(1,{coords={
 [1429]={{48.2,87.6}}},crs={6846},providers={{"i",7675}}}),
 s(158814,7298,{b=1,c={4},f=20})}}),
+q(81762,{awp=16001,c={2},coords={
+[1453]={{37.6,31.6}}},lvl=45,qgs={218160},races={1,3},sourceQuests={79970}}),
 q(343,{coords={
 [1453]={{55,54.2}}},lvl=20,qgs={1444},r=2}),
 q(353,{coords={

@@ -6812,8 +6812,6 @@ i(219925),	-- Intelligence Report: Satyrnaar
 i(219926),	-- Intelligence Report: Warsong Lumber Camp
 i(219927),	-- Emerald Chip
 i(219928),	-- Intelligence Report: Agol'watha
-i(219929),	-- Bloody Missive
-i(219930),	-- Bloody Missive
 i(219935),	-- Kajind's Blade
 i(219937),	-- Intelligence Report: Shaol'watha
 i(219938),	-- Intelligence Report: Skulk Rock
