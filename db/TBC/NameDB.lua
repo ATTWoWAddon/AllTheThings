@@ -16259,3 +16259,5 @@ setmetatable(_.HeaderConstants, {
         return -9999999999;
     end
 })
+-- Tables which the language files (Locales) add their translations to
+_.LocalizationTables = { ObjectNames = ObjectNames, phases = phases, achievements = achievements, achievementCategories = achievementCategories, achievementCriterias = achievementCriterias, ALLIANCE_BONFIRES = ALLIANCE_BONFIRES, CANDY_BUCKETS = CANDY_BUCKETS, HORDE_BONFIRES = HORDE_BONFIRES }

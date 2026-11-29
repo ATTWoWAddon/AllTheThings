@@ -6,6 +6,8 @@ local localize = function(t, data) for k,v in pairs(data) do t[k] = v end end
 local appName, _, a = ...
 local L = _.L
 if GetLocale():sub(1,2) ~= "it" then return end
+local shared = _.LocalizationTables or {}
+local ObjectNames, phases, achievements, achievementCategories, achievementCriterias, ALLIANCE_BONFIRES, CANDY_BUCKETS, HORDE_BONFIRES = shared.ObjectNames, shared.phases, shared.achievements, shared.achievementCategories, shared.achievementCriterias, shared.ALLIANCE_BONFIRES, shared.CANDY_BUCKETS, shared.HORDE_BONFIRES
 L.APPEARANCES_CHECKBOX = "Aspetto"
 L.AZERITE_ESSENCES_CHECKBOX = "|T" .. _.asset("Expansion_BFA") .. ":0|t Essenze del Cuore di Azeroth"
 L.BATTLE_PETS_CHECKBOX = "Mascotte da combattimento"

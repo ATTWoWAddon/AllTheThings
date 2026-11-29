@@ -6,6 +6,8 @@ local localize = function(t, data) for k,v in pairs(data) do t[k] = v end end
 local appName, _, a = ...
 local L = _.L
 if GetLocale():sub(1,2) ~= "ko" then return end
+local shared = _.LocalizationTables or {}
+local ObjectNames, phases, achievements, achievementCategories, achievementCriterias = shared.ObjectNames, shared.phases, shared.achievements, shared.achievementCategories, shared.achievementCriterias
 L.APPEARANCES_CHECKBOX = "형상"
 L.AZERITE_ESSENCES_CHECKBOX = "|T" .. _.asset("Expansion_BFA") .. ":0|t 아제로스의 심장 정수"
 L.BATTLE_PETS_CHECKBOX = "전투 애완동물"

@@ -6,6 +6,8 @@ local localize = function(t, data) for k,v in pairs(data) do t[k] = v end end
 local appName, _, a = ...
 local L = _.L
 if GetLocale():sub(1,2) ~= "de" then return end
+local shared = _.LocalizationTables or {}
+local ObjectNames, phases, achievements, achievementCategories, achievementCriterias = shared.ObjectNames, shared.phases, shared.achievements, shared.achievementCategories, shared.achievementCriterias
 L.ACCOUNT_MANAGEMENT = "Accountverwaltung"
 L.ACCOUNT_MANAGEMENT_TOOLTIP = "Diese Liste zeigt alle Funktionen, die mit der Synchronisierung von Accounts zusammenhängen."
 L.ACCOUNT_MODE = "|c" .. _.DefaultColors.Account .. "Account Modus|r"

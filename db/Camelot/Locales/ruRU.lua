@@ -6,6 +6,8 @@ local localize = function(t, data) for k,v in pairs(data) do t[k] = v end end
 local appName, _, a = ...
 local L = _.L
 if GetLocale():sub(1,2) ~= "ru" then return end
+local shared = _.LocalizationTables or {}
+local ObjectNames, phases, achievements, achievementCategories, achievementCriterias = shared.ObjectNames, shared.phases, shared.achievements, shared.achievementCategories, shared.achievementCriterias
 L._BETA_LABEL = "|cff4AA7FF [Бета]|r"
 L.ABOUT_BOTTOM = "Активные Участники: |CFFFFFFFF(в алфавитном порядке)\n%s!\n|rЗал Славы: |CFFFFFFFF(в алфавитном порядке)\n%s\n\nОсобая Благодарность AmiYuy (CanIMogIt) и Caerdon (Caerdon Wardrobe). Вы просто обязаны загрузить их аддоны для иконок коллекций в Ваших сумках! %s %s %s\n\nДля онлайн-сравнения коллекций посетите DataForAzeroth.com от Shoogen и WoWthing.org от Freddie!|r"
 L.ABOUT_TOP = "|cFFFFFFFF - модификация для отслеживания коллекции, которая показывает Вам где и как получить всё в игре! У нас большое сообщество в Discord (ссылка внизу), где Вы можете спрашивать, оставлять предложения, а также сообщать об ошибках и пропавших предметах. Если Вы нашли предмет или задание, которые не задокументированы, Вы можете сказать нам в Discord, для более технически подкованных у нас Git, в котором Вы можете участвовать.\n\nПока мы стремимся к выполнению, есть множество вещей, что добавляются в игру с каждым патчем, и если что-то отсутствует, пожалуйста, поймите, у нас небольшая команда, пытающаяся держать темп с изменениями, в то же время собирая Штучки. :D\n\nНе стесняйтесь спрашивать меня во время трансляций, даже если вопрос не связан напрямую с ATT (стандартное программирование аддонов WoW тоже).\nПримечание переводчика: на английском языке.\n\n- |r|cffff8000Crieve|r"

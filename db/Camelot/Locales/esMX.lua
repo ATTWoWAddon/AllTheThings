@@ -6,6 +6,8 @@ local localize = function(t, data) for k,v in pairs(data) do t[k] = v end end
 local appName, _, a = ...
 local L = _.L
 if GetLocale() ~= "esMX" then return end
+local shared = _.LocalizationTables or {}
+local ObjectNames, phases, achievements, achievementCategories, achievementCriterias = shared.ObjectNames, shared.phases, shared.achievements, shared.achievementCategories, shared.achievementCriterias
 L.ABOUT_TOP = "|cFFFFFFFF  es un addon de rastreo de colecciones que te muestra dónde y cómo conseguirlo todo en el juego! Tenemos una gran comunidad de usuarios en nuestro Discord (enlace abajo) donde puedes preguntar, enviar sugerencias y también reportar errores o objetos que falten. Si encuentras algún coleccionable que no está documentado, puedes decirnos en el Discord, o para los que tengan más conocimiento técnico, tenemos un Git donde puedes contribuir directamente.\n\nSi bien nos esforzamos mucho por el completado, hay muchas cosas que se añaden al juego en cada parche, así que si nos dejamos algo, por favor entiende que somos un equipo pequeño intentando seguir el ritmo de cambios e intentando coleccionar cosas nosotros también. :D\n\nPuedes preguntarme dudas cuando esté haciendo directos e intentaré responderte lo mejor que pueda, incluso si no está relacionado directamente con ATT (programación de addons del WoW también).\n\n- |r|cffff8000Crieve|r"
 L.ACCOUNT_WIDE_SOULBINDCONDUITS_TOOLTIP = "Activa esto para considerar los conductos de anima como coleccionados en todos los personajes si almenos uno de ellos los ha aprendido."
 L.ACHIEVEMENT_CATEGORY_ID = "ID de Categoría de logros"

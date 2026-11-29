@@ -6,6 +6,8 @@ local localize = function(t, data) for k,v in pairs(data) do t[k] = v end end
 local appName, _, a = ...
 local L = _.L
 if GetLocale():sub(1,2) ~= "pt" then return end
+local shared = _.LocalizationTables or {}
+local ObjectNames, phases, achievements, achievementCategories, achievementCriterias = shared.ObjectNames, shared.phases, shared.achievements, shared.achievementCategories, shared.achievementCriterias
 L.ADDITIONAL_LABEL = "Informações Adicionais"
 L.APPEARANCES_CHECKBOX = "Aparências"
 L.ARTIFACT_INTRO_REWARD = "Concedida por completar a missão introdutória para este Artefato."
