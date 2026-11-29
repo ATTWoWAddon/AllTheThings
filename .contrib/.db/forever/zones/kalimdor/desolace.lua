@@ -2,6 +2,38 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+ExportDB.OnTooltipDB.ForDesolaceCentaurs = [[~function(t, tooltipInfo)
+	local reputation = t.reputation;
+	if reputation < ]] .. EXALTED .. [[ then
+		local addRepInfo = _.Modules.FactionData.AddReputationTooltipInfo;
+		if reputation < ]] .. NEUTRAL .. [[ then
+			addRepInfo(tooltipInfo, reputation, "Kill the other clan's Centaurs to Neutral.", 20, ]] .. NEUTRAL .. [[);
+			reputation = ]] .. NEUTRAL .. [[;
+		end
+		if not t.friendship then
+			local alliance = UnitFactionGroup("player") == "Alliance";
+			local questID;
+			if t.factionID == ]] .. FACTION_GELKIS_CLAN_CENTAUR .. [[ then
+				questID = alliance and 93227 or 94873;
+			else
+				questID = alliance and 93226 or 94872;
+			end
+			local f = _.SearchForField("questID", questID);
+			if f and #f > 0 then t.friendship = f[1]; end
+		end
+		if t.friendship and not t.friendship.saved then
+			_.Modules.FactionData.AddQuestTooltip(tooltipInfo, "Complete %s (+3000, unlocks the turn-ins)", t.friendship);
+			reputation = reputation + 3000;
+		end
+		local repPer, remainingTurnIns = addRepInfo(tooltipInfo, reputation, "Turn in Carved Centaur Totems (x5)", 750, ]] .. EXALTED .. [[);
+		local remaining = (remainingTurnIns * 5) - ]] .. WOWAPI_GetItemCount(254432) .. [[;
+		if remaining > 0 then
+			tooltipInfo[#tooltipInfo+1] = { left = "You need " .. remaining .. " more Carved Centaur Totems for Exalted.", r = 1, g = 1, b = 0 };
+		end
+		tooltipInfo[#tooltipInfo+1] = { left = " * PROTIP: Reputation with one clan lowers your reputation with the other.", r = 1, g = 0.5, b = 0.5 };
+	end
+end]];
+
 maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 	lore =
 		"Centaur control this rugged wilderness. Desolace is a land of craggy rock faces and stormy skies, and the rampaging centaur let no other race survive. Five centaur tribes strike from individual strongholds, but the great fortress of Maraudon occasionally plays host to them all.",
@@ -33,13 +65,13 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				icon = 134151,
 				minReputation = { FACTION_GELKIS_CLAN_CENTAUR, HONORED },	-- Gelkis Clan Centaur, must be Honored.
 				maxReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },	-- Magram Clan Centaur, must be lower than Honored.
-				OnTooltip = [[_.OnTooltipDB.DesolaceCentaurs]],
+				OnTooltip = [[_.OnTooltipDB.ForDesolaceCentaurs]],
 			}),
 			faction(FACTION_MAGRAM_CLAN_CENTAUR, {	-- Magram Clan Centaur
 				icon = 134151,
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },	-- Magram Clan Centaur, must be Honored.
 				maxReputation = { FACTION_GELKIS_CLAN_CENTAUR, HONORED },	-- Gelkis Clan Centaur, must be lower than Honored.
-				OnTooltip = [[_.OnTooltipDB.DesolaceCentaurs]],
+				OnTooltip = [[_.OnTooltipDB.ForDesolaceCentaurs]],
 			}),
 		}),
 		n(FLIGHT_PATHS, {
