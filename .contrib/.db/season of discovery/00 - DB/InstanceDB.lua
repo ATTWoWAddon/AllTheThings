@@ -15,6 +15,7 @@ inst(2791, 2791);	-- Storm Cliffs
 inst(2784, 2784);	-- Demon Fall Canyon
 inst(2804, 2804);	-- The Crystal Vale
 inst(2832, 2832);	-- Nightmare Grove
+inst(2856, 2856);	-- Scarlet Enclave
 inst(2875, 2875);	-- Karazhan Crypts
 
 

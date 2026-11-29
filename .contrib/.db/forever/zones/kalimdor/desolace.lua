@@ -72,6 +72,11 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },	-- Magram Clan Centaur, must be Honored.
 				maxReputation = { FACTION_GELKIS_CLAN_CENTAUR, HONORED },	-- Gelkis Clan Centaur, must be lower than Honored.
 				OnTooltip = [[_.OnTooltipDB.ForDesolaceCentaurs]],
+				groups = {
+					title(1, {	-- %s of the Magram
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 		}),
 		n(FLIGHT_PATHS, {
@@ -584,6 +589,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				coord = { 66.2, 79.4, MAP.DESOLACE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/5 Carved Centaur Totem
 						provider = { "i", 254432 },	-- Carved Centaur Totem

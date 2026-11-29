@@ -1094,6 +1094,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				},
 			}),
 			q(96476, {	-- In Search of Aeonas
+				sourceQuest = 81766,	-- The Bloody Missive
 				qg = 5492,	-- Katherine the Pure
 				coord = { 37.4, 32.0, MAP.STORMWIND_CITY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1521,6 +1522,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 					}),
 					i(7298),	-- Blade of Cunning
 				},
+			}),
+			q(81762, {	-- Some Good News
+				sourceQuest = 79970,	-- Aeonas the Vindicated
+				qg = 218160,	-- Aeonas the Vindicated <Former Paladin of the Silver Hand>
+				coord = { 37.6, 31.6, MAP.STORMWIND_CITY },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { PALADIN },
+				races = ALLIANCE_PALADINS,
+				lvl = 45,
 			}),
 			q(343, {	-- Speaking of Fortitude
 				qg = 1444,	-- Brother Kristoff

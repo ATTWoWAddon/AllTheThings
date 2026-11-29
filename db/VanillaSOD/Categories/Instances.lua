@@ -6065,7 +6065,7 @@ mnt(1220565,{b=1,itemID=236662,lvl=60,q=4}),
 mnt(1220566,{b=1,itemID=236663,lvl=60,q=4}),
 mnt(1220567,{b=1,itemID=236664,lvl=60,q=4}),
 mnt(1220568,{b=1,itemID=236665,lvl=60,q=4})})}})}})}}),
-inst(2856,{awp=11507,isRaid=1,lvl=60,phase=1612,zoneTextAreaID=16236,g={
+inst(2856,{awp=11507,isRaid=1,lvl=60,phase=1612,savedInstanceID=2856,zoneTextAreaID=16236,g={
 d(201,{
 ah(239301,{c={1,2,3},isRaid=1,type="i",g={
 ah(239196,{type="i",g={
