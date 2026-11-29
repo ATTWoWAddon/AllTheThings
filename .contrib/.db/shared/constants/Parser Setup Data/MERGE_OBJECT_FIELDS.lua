@@ -10,6 +10,10 @@ MERGE_OBJECT_FIELDS = {
 	-- Some Recipes are specifically marked with certain Phase values and this should apply to all versions of that Recipe
 		"u",
 	-- #ENDIF
+	-- #IF FOREVER
+	-- Class quest spells which are Character Unlocks rather than Recipes (forever/00 - Item DB/CharacterSpellDB.lua)
+		"type","spellID",
+	-- #ENDIF
 	},
 	speciesID = { "pb","crs","itemID" },
 	instanceID = { "isRaid" },
