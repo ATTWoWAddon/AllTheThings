@@ -101,6 +101,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 							hqt(83952, name(HEADERS.NPC, 10268)),	-- Gizrul the Slavener
 							hqt(83953, name(HEADERS.NPC, 10220)),	-- Halycon
 							hqt(83954, name(HEADERS.NPC, 9568)),	-- Overlord Wyrmthalak
+							hqt(83955, name(HEADERS.NPC, 9816)),	-- Pyroguard Emberseer
 						}),
 					}),
 					inst(236, {	-- Stratholme
