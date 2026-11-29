@@ -9353,8 +9353,6 @@ i(274800),	-- Fishing Trip
 i(274917),	-- Brittle Trap
 i(274947),	-- Scroll of Imbue Lesser Flame
 i(274949),	-- Scrap of Horde Heraldry
-i(274956),	-- Wild Chicken Egg
-i(274958),	-- Especially Delicious Berries
 i(274964),	-- Mote of Unstable Magic
 i(274966),	-- Silvermoon Shimmerwine
 i(274968),	-- Premier Senior Sergeant's Insignia

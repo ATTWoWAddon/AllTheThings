@@ -5031,6 +5031,11 @@ q(92017,{awp=16001,coords={
 [2482]={{68.4,46.6}}},lvl=56,qgs={264795},g={
 qo(1,{providers={{"i",274287}}}),
 qo(2,{providers={{"i",274288}}})}}),
+q(96601,{awp=16001,coords={
+[2482]={{12.4,49.2},{12.8,51.4},{12.8,51.8},{12.8,52.8},{15.2,46.4},{15.4,45}}},description="Target a Wild Chicken in Elderwild and spam |cFFFFD700/chicken|r at it until it turns friendly and offers this quest. Pick the berries from the bush by the tree, then |cFFFFD700/cheer|r at the chicken before handing them over, or you won't get the egg.",lvl=54,qgs={265796},g={
+qo(1,{coords={
+[2482]={{13.5,44.3}}},providers={{"i",274958},{"o",654509}}}),
+p(5069,{b=1,itemID=274956,npcID=265797,spellID=1295738})}}),
 q(93383,{awp=16001,coords={
 [2482]={{25.4,74.4}}},lvl=54,qgs={254644},r=2,sourceQuests={96559},g={
 qo(1),
