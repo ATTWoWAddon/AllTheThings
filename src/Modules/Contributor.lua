@@ -4266,8 +4266,10 @@ app.ChatCommands.Add("contribute", function(args)
 	Contribute(not app.Contributor and 1)
 	return true
 end, {
-	Category = "Maintenance",
-	"Usage : /att contribute"
+	-- Usability, so every player sees it: these reports help the most
+	Category = "Usability",
+	"Usage : /att contribute",
+	"Turns on extra, lightweight reports which help improve ATT's data: quests, quest givers and lootable objects with missing or wrong coordinates, maps or sources. Copy a report and paste it in ATT's Discord. Use it again to turn them off.",
 })
 -- Allows a user to use /att debug-contrib to see more prints for contribute situations
 app.ChatCommands.Add("contribute-debug", function(args)
