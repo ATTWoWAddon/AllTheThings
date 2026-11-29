@@ -939,6 +939,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 						cost = { { "i", 259357, 1 } },	-- Burning Keystone
 						groups = {
 							objective(1, {	-- 0/1 Gimashi's Findings
+								questID = 93465,	-- Notes on Draenethyst
 								provider = { "i", 258774 },	-- Gimashi's Findings
 								cr = 255003,	-- Gimashi
 								coord = { 80.8, 76.6, MAP.DESOLACE },
