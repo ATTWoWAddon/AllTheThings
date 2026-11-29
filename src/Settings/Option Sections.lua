@@ -12,7 +12,7 @@ local ipairs, pairs, type, math_ceil, math_floor, math_max, math_min
 --	{ type = "dropdown", key = "", text = "", choices = { { value = "", text = "" }, ... }, width = 90, labelWidth = nil }
 --		or with several choices: multi = true, isSelected = function(value) end, toggle = function(value) end, getText = function() end
 --	{ type = "color", text = "", tooltip = "", get = function() return r, g, b, a end, OnClick = function() end }
---	{ type = "buttons", buttons = { { text = "", tooltip = "", OnClick = function() end, isActive = nil or function() end, usable = nil or function() end }, ... } }
+--	{ type = "buttons", buttons = { { text = "", tooltip = "", OnClick = function() end, isActive = nil or function() end, usable = nil or function() end }, ... }, perRow = 3 }
 -- Options can also have:
 --	indent: number of indentation steps
 --	requires: tooltip settings which must all be enabled for the option to be usable
@@ -268,10 +268,11 @@ local Builders = {
 		return 22;
 	end,
 	buttons = function(content, option, x, y)
-		local width = (content.SectionWidth - x) / BUTTONS_PER_ROW;
+		local perRow = option.perRow or BUTTONS_PER_ROW;
+		local width = (content.SectionWidth - x) / perRow;
 		for i,info in ipairs(option.buttons) do
 			local button = content:CreateButton({ text = info.text, tooltip = info.tooltip, width = width - 4 }, { OnClick = info.OnClick });
-			button:SetPoint("TOPLEFT", content, "TOPLEFT", x + ((i - 1) % BUTTONS_PER_ROW) * width, y - math_floor((i - 1) / BUTTONS_PER_ROW) * 26);
+			button:SetPoint("TOPLEFT", content, "TOPLEFT", x + ((i - 1) % perRow) * width, y - math_floor((i - 1) / perRow) * 26);
 			button:SetMotionScriptsWhileDisabled(true);
 			button.OnRefresh = function(self)
 				self:SetEnabled(not info.usable or info.usable() and true or false);
@@ -282,7 +283,7 @@ local Builders = {
 				end
 			end
 		end
-		return math_ceil(#option.buttons / BUTTONS_PER_ROW) * 26;
+		return math_ceil(#option.buttons / perRow) * 26;
 	end,
 	dropdown = function(content, option, x, y)
 		local label = content:CreateTextLabel(option.text);

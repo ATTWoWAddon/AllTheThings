@@ -142,7 +142,7 @@ settings.CreateOptionSections(child, {
 	{ title = L.KEYBINDINGS, options = {
 		{ type = "buttons", buttons = {
 			{ text = L.KEYBIND_OPEN, tooltip = L.KEYBIND_OPEN_TOOLTIP, OnClick = OpenKeybindings },
-		} },
+		}, perRow = 2 },
 	} },
 	{ title = L.KEYBIND_WINDOWS_SECTION, options = slotOptions },
 }, { notes = {
