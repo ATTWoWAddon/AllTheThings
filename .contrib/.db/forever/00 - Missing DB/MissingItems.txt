@@ -9796,7 +9796,6 @@ i(281628),	-- Blade of Bandarion
 i(281629),	-- Patrol Orders
 i(281630),	-- Scarlet Keyring
 i(281631),	-- Collector's Edition Tabard
-i(281657),	-- Corrupted Riverglades Pendant
 i(281675),	-- Lakeshire Firefighter's Headband
 i(281680),	-- Customer Service Care Package
 i(281685),	-- Restored Cloth Helm

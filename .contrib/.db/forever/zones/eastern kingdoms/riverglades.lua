@@ -2161,6 +2161,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 					i(281648),	-- Gul'gash's Greathammer
 				},
 			}),
+			n(257034, {	-- Mad Marrius
+				coords = {
+					{ 45.4, 56.0, MAP.RIVERGLADES },
+					{ 45.6, 55.8, MAP.RIVERGLADES },
+				},
+				groups = {
+					i(281657),	-- Corrupted Riverglades Pendant
+				},
+			}),
 			n(259801, {	-- Mosh'gra
 				coord = { 62.5, 36.0, MAP.RIVERGLADES },
 				groups = {
