@@ -102,6 +102,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 							hqt(83953, name(HEADERS.NPC, 10220)),	-- Halycon
 							hqt(83954, name(HEADERS.NPC, 9568)),	-- Overlord Wyrmthalak
 							hqt(83955, name(HEADERS.NPC, 9816)),	-- Pyroguard Emberseer
+							hqt(83956, name(HEADERS.NPC, 10429)),	-- Warchief Rend Blackhand
 						}),
 					}),
 					inst(236, {	-- Stratholme

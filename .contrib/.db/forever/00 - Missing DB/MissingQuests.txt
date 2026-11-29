@@ -926,7 +926,6 @@ q(83936),	-- 	 CLASSIC:Dalton's Quest	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(83937),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(83938),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(83939),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(83956),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(83957),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(83958),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(83959),	-- TBC:	 WOTLK:	 CATA:	 MOP:
