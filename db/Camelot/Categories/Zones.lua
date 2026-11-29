@@ -11744,6 +11744,11 @@ q(523,{coords={
 [1424]={{48.2,59.4}}},lvl=30,qgs={2276},r=2,sourceQuests={522},g={
 qo(1,{coords={
 [1416]={{56,26.2}}},crs={2306},providers={{"i",3626}}})}}),
+q(80453,{awp=16001,c={4},coords={
+[1416]={{84.4,80.3}}},lvl=45,qgs={6707},qis={217609},sourceQuests={80411}}),
+q(80455,{awp=16001,c={4},coords={
+[1421]={{47.1,71.1}}},lvl=45,providers={{"o",410369}},sourceQuests={80454},g={
+s(218282,219343,{b=1,f=3,lvl=50,spellID=443632})}}),
 q(506,{coords={
 [1416]={{59.96,43.74}}},lvl=29,qgs={2316},r=1,sourceQuests={503}}),
 q(94912,{awp=16001,c={11},coords={
@@ -11781,6 +11786,8 @@ q(8235,{c={4},coords={
 qo(1,{crs={8766},providers={{"i",20023}}})}}),
 q(511,{coords={
 [1416]={{58.3,68}}},lvl=30,maps={1424},providers={{"o",1738},{"o",1739},{"o",1740}},qis={3521},r=2}),
+q(80526,{awp=16001,c={4},coords={
+[1416]={{84.4,80.3}}},lvl=45,qgs={6707}}),
 q(510,{coords={
 [1416]={{58.3,68}}},lvl=26,maps={1424},providers={{"o",1738},{"o",1739},{"o",1740}},qis={3718},r=2}),
 q(525,{coords={
@@ -11805,6 +11812,8 @@ q(98471,{lvl=30,qis={281330},races={95},u=1}),
 q(512,{coords={
 [1424]={{48.2,59.4}}},lvl=26,qgs={2276},r=2,sourceQuests={510},g={
 qo(1,{crs={2242,2243,2245,2246,2247,2319,14221},providers={{"i",3505}}})}}),
+q(80454,{awp=16001,c={4},coords={
+[1416]={{86,80}}},lvl=45,maps={1421},qgs={6777},qis={217737},sourceQuests={80453}}),
 q(96800,{awp=16001,coords={
 [1416]={{9.4,62.6}}},lvl=30,maps={435},qgs={264265},r=2,g={
 qo(1,{providers={{"i",273169},{"o",650929}}}),
@@ -11868,6 +11877,9 @@ q(1713,{c={1},coords={
 [1416]={{80.4,66.8}}},lvl=30,qgs={6176},sourceQuests={1712},g={
 qo(1,{coords={
 [1416]={{80.6,62.6}}},crs={6239},providers={{"i",6894}}})}}),
+q(80411,{awp=16001,c={4},coords={
+[1416]={{84.4,80.3}}},description="You'll need to find 2 Vile Concoctions and the Hollow Emblem.\n\n- The Hollow Emblem is on the second from the left upper hut on the right wall if you're facing the pyramid. You can climb the hill to the right of the pyramid to get there.\n\n- 1 Vile Concoction is inside the hut closest to the pyramid and the other is inside a hut on the corner of the left path after the first fork of the dungeon(that left path that no group ever takes).\n\n- Use one Vile Concoction on the cauldron of Witch Doctor Zum'rah (it doesn't break stealth) to kill him and loot the satchel beside him to loot a trinket. Equip the trinket to see which grave contains the Offering of Blood.\n\n- Use the other Vile Concoction on the cauldron of Antu'sul and loot the Offering of Bone beside him.\n\n- Combine both offerings, then use the Hollow Emblem to make the Emblem of Blood Magic. This is the key to open the chest on the top of the pyramid to finally get the Talisman for the quest.",lvl=45,maps={219},qgs={6707},sourceQuests={80526},g={
+qo(1,{providers={{"i",217609},{"o",433596}}})}}),
 q(96603,{awp=16001,coords={
 [1416]={{14.2,60}}},lvl=48,qgs={252085},qis={275730},r=2,g={
 qo(1,{providers={{"i",274964}}})}}),

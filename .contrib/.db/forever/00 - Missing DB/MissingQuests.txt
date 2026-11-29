@@ -737,11 +737,6 @@ q(80324),	-- 	 CLASSIC:The Mad King	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(80325),	-- 	 CLASSIC:The Mad King	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(80393),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(80410),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(80411),	-- 	 CLASSIC:The Talisman of Kazdor	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(80453),	-- 	 CLASSIC:Best Laid Plans	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(80454),	-- 	 CLASSIC:One Last Drop	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(80455),	-- 	 CLASSIC:Biding Our Time	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(80526),	-- 	 CLASSIC:Fool Me Twice	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(81570),	-- 	 CLASSIC:Jarl Needs a Blade	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(81573),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(81682),	-- 	 CLASSIC:The Old Champ	 TBC:	 WOTLK:	 CATA:	 MOP:
