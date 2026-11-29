@@ -463,6 +463,22 @@ do	-- Map Remapping / Zone Text Parsing
 local C_Map_GetAreaInfo, C_Map_GetMapInfo, tremove, nextCustomMapID, L
 	= C_Map.GetAreaInfo, C_Map.GetMapInfo, tremove, -2, app.L
 local MapRemapping = setmetatable({}, app.MetaTable.AutoTableOfTables);
+local GetRealZoneText = app.IsClassic and app.GameBuildVersion < 20000 and GetRealZoneText;
+local NativeInstanceNames = {};
+local function GetNativeInstanceName(group)
+	if not GetRealZoneText or not group.instanceID then return end
+	local savedInstanceID = group.savedInstanceID;
+	if type(savedInstanceID) ~= "number" or not (savedInstanceID > 0) then return end
+
+	local name = NativeInstanceNames[savedInstanceID];
+	if name then return name end
+	name = GetRealZoneText(savedInstanceID);
+	if type(name) == "string" and name ~= "" then
+		NativeInstanceNames[savedInstanceID] = name;
+		return name;
+	end
+end
+app.GetNativeInstanceName = GetNativeInstanceName;
 local function zoneArtIDRunner(group, value)
 	-- If this group uses a normal map, we want to rip out the cache for it.
 	-- Doing it after the cache is finished allows us to still prevent the coordinates
@@ -599,8 +615,13 @@ local function zoneTextNamesRunner(group, value)
 	end
 end
 local function zoneTextHeaderIDRunner(group, value)
-	value = L.HEADER_NAMES[value]
-	if value then zoneTextNamesRunner(group, { value }); end
+	local headerName = L.HEADER_NAMES[value];
+	local name = GetNativeInstanceName(group);
+	if name then
+		zoneTextNamesRunner(group, { name, headerName });
+	elseif headerName then
+		zoneTextNamesRunner(group, { headerName });
+	end
 end
 app.MapRemapping = MapRemapping;
 

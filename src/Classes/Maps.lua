@@ -58,18 +58,27 @@ local function GetCurrentInstanceMapID()
 		return group.mapID or (group.maps and group.maps[#group.maps]);
 	end
 
-	-- ATT keys instances by journal ID, which often differs from the game's instance ID (Dire Maul: 230 vs 429) or
-	-- belongs to another instance (the game's 230 is Blackrock Depths), so match the name first.
-	local instances = instanceName and app.GetRawFieldContainer("instanceID");
+	-- GetInstanceInfo returns the game instance ID, which can overlap with an unrelated journal ID.
+	local savedInstanceID = app.IsClassic and app.GameBuildVersion < 20000 and instanceID;
+	local instances = (instanceName or savedInstanceID) and app.GetRawFieldContainer("instanceID");
 	if instances then
+		local savedInstanceMapID, ambiguous;
 		for _,groups in pairs(instances) do
 			for _,group in ipairs(groups) do
-				if group.name == instanceName then
+				if instanceName and group.name == instanceName then
 					local mapID = GetMapIDForGroup(group);
 					if mapID then return mapID; end
+				elseif savedInstanceID and not ambiguous and group.savedInstanceID == savedInstanceID then
+					local mapID = GetMapIDForGroup(group);
+					if mapID then
+						ambiguous = savedInstanceMapID and savedInstanceMapID ~= mapID;
+						savedInstanceMapID = mapID;
+					end
 				end
 			end
 		end
+		-- A dungeon's wings may share an instance ID but use different maps.
+		if savedInstanceMapID and not ambiguous then return savedInstanceMapID; end
 	end
 	if instanceID then
 		for _,group in ipairs(app.SearchForField("instanceID", instanceID) or app.EmptyTable) do
@@ -1121,6 +1130,7 @@ end, {
 
 
 -- Instance Class
+local GetNativeInstanceName = app.GetNativeInstanceName;
 local instanceFields = {
 	name = function(t)
 		return GetMapName(t.mapID);
@@ -1185,10 +1195,14 @@ if EJ_GetInstanceInfo and app.GameBuildVersion >= 50000 then
 	instanceFields.lore = function(t) return cache.GetCachedField(t, "lore", CacheInfo); end;
 	instanceFields.silentLink = function(t) return cache.GetCachedField(t, "link", CacheInfo); end;
 end
+local GetDefaultInstanceName = instanceFields.name;
+instanceFields.name = function(t)
+	return GetNativeInstanceName(t) or GetDefaultInstanceName(t);
+end
 app.CreateInstance = app.CreateClass("Instance", "instanceID", instanceFields,
 "WithHeader", {
 	["name"] = function(t)
-		return L.HEADER_NAMES[t.headerID] or instanceFields.name(t);
+		return GetNativeInstanceName(t) or L.HEADER_NAMES[t.headerID] or GetDefaultInstanceName(t);
 	end,
 	["icon"] = function(t)
 		return L.HEADER_ICONS[t.headerID] or app.asset("Category_Zones");
