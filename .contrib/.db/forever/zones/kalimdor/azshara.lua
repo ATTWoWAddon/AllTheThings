@@ -1496,7 +1496,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 	},
 });
 root(ROOTS.HiddenQuestTriggers, {
-	q(90817, {	-- Completed together with Pay Dirt! [A] (90813)
+	q(90817, {	-- Completed together with Pay Dirt! [A] (90813) and Pay Dirt! [H] (91607)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
 });
