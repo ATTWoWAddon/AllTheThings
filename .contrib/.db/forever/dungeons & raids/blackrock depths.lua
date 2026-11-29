@@ -577,6 +577,9 @@ instanceroot(228, {	-- Blackrock Depths
 					i(270120, {	-- Boots of Requite
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
+					i(270121, {	-- Private Rocknot's Spare Bracers
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			q(4004, {	-- The Princess Saved?
