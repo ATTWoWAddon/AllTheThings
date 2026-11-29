@@ -1544,9 +1544,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					84150,	-- An Earnest Proposition [PALADIN]
 					84151,	-- An Earnest Proposition [PRIEST]
 					84152,	-- An Earnest Proposition [ROGUE]
-					-- #if AFTER TBC
 					97447,	-- An Earnest Proposition [SHAMAN]
-					-- #endif
 					84153,	-- An Earnest Proposition [WARLOCK]
 					84154,	-- An Earnest Proposition [WARRIOR]
 				},
@@ -1559,9 +1557,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					84155,	-- An Earnest Proposition [DRUID]
 					84156,	-- An Earnest Proposition [HUNTER]
 					84157,	-- An Earnest Proposition [MAGE]
-					-- #if AFTER TBC
 					97411,	-- An Earnest Proposition [PALADIN]
-					-- #endif
 					84158,	-- An Earnest Proposition [PRIEST]
 					84159,	-- An Earnest Proposition [ROGUE]
 					84160,	-- An Earnest Proposition [SHAMAN]
@@ -1623,9 +1619,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					84184,	-- Anthion's Parting Words [ALLIANCE]
 					84185,	-- Anthion's Parting Words [ALLIANCE]
 					84186,	-- Anthion's Parting Words [ALLIANCE]
-					-- #if AFTER TBC
 					97449,	-- Anthion's Parting Words [ALLIANCE]
-					-- #endif
 				},
 				qg = 16013,	-- Deliana
 				coord = { 43.53, 52.64, MAP.IRONFORGE },
@@ -1640,9 +1634,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					84192,	-- Anthion's Parting Words [HORDE]
 					84193,	-- Anthion's Parting Words [HORDE]
 					84194,	-- Anthion's Parting Words [HORDE]
-					-- #if AFTER TBC
 					97413,	-- Anthion's Parting Words [HORDE]
-					-- #endif
 				},
 				qg = 16012,	-- Mokvar
 				coord = { 34.95, 38.29, MAP.ORGRIMMAR },
@@ -1856,9 +1848,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					84168,	-- Just Compensation [ALLIANCE]
 					84169,	-- Just Compensation [ALLIANCE]
 					84170,	-- Just Compensation [ALLIANCE]
-					-- #if AFTER TBC
 					97448,	-- Just Compensation [ALLIANCE]
-					-- #endif
 				},
 				qg = 16013,	-- Deliana
 				coord = { 43.53, 52.64, MAP.IRONFORGE },
@@ -1873,9 +1863,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					84176,	-- Just Compensation [HORDE]
 					84177,	-- Just Compensation [HORDE]
 					84178,	-- Just Compensation [HORDE]
-					-- #if AFTER TBC
 					97412,	-- Just Compensation [HORDE]
-					-- #endif
 				},
 				qg = 16012,	-- Mokvar
 				coord = { 34.95, 38.29, MAP.ORGRIMMAR },
