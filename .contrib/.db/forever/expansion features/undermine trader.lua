@@ -104,6 +104,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 							hqt(83955, name(HEADERS.NPC, 9816)),	-- Pyroguard Emberseer
 							hqt(83956, name(HEADERS.NPC, 10429)),	-- Warchief Rend Blackhand
 							hqt(83957, name(HEADERS.NPC, 10430)),	-- The Beast
+							hqt(83958, name(HEADERS.NPC, 10363)),	-- General Drakkisath
 						}),
 					}),
 					inst(236, {	-- Stratholme
