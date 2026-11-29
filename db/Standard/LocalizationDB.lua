@@ -767,6 +767,7 @@ L.MISSION_ID = "Mission ID"
 L.MOD_ID = "Mod ID"
 L.MODE = "Mode"
 L.MODE_EXPLAIN_LABEL = "|cffFFFFFFWhat you collect is summarized as a specific Mode. Enable all |c" .. _.DefaultColors.Insane .. "colored options|r to unlock |c" .. _.DefaultColors.Insane .. "Insane Mode|r.|r"
+L.MODE_FORMAT = "{EXTRA} {WHO} {TYPE} {MODE}"
 L.MODULES = "Modules"
 L.MODULES_LABEL = "Modules & Mini Lists"
 L.MOP_REMIX_BRONZE_DESC = "Bronze must be viewed in a Popout window to see all of the normal 'Contains' content.\n(Type '/att ' in chat then " .. SHIFT_KEY_TEXT .. " click to link the currency)\n\n|cFFfe040fAfter purchasing and using an ensemble, relogging & a forced ATT refresh (in this order)\nmay be required to register all the items correctly.|r"
@@ -3208,7 +3209,6 @@ _.Modules.Events.SetEventInformation(242, {
 	_.Modules.Events.CreateSchedule({hour=10,minute=0,month=11,monthDay=16,weekday=3,year=2027},{hour=10,minute=0,month=12,monthDay=7,weekday=3,year=2027})
 })
 _.Modules.Events.SetEventInformation(133900, {
-	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=22,weekday=1,year=2026},{hour=23,month=11,monthDay=22,weekday=1,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=29,weekday=1,year=2026},{hour=23,month=11,monthDay=29,weekday=1,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=6,weekday=1,year=2026},{hour=23,month=12,monthDay=6,weekday=1,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=13,weekday=1,year=2026},{hour=23,month=12,monthDay=13,weekday=1,year=2026}),
@@ -3260,7 +3260,8 @@ _.Modules.Events.SetEventInformation(133900, {
 	_.Modules.Events.CreateSchedule({hour=21,month=10,monthDay=31,weekday=1,year=2027},{hour=23,month=10,monthDay=31,weekday=1,year=2027}),
 	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=7,weekday=1,year=2027},{hour=23,month=11,monthDay=7,weekday=1,year=2027}),
 	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=14,weekday=1,year=2027},{hour=23,month=11,monthDay=14,weekday=1,year=2027}),
-	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=21,weekday=1,year=2027},{hour=23,month=11,monthDay=21,weekday=1,year=2027})
+	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=21,weekday=1,year=2027},{hour=23,month=11,monthDay=21,weekday=1,year=2027}),
+	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=28,weekday=1,year=2027},{hour=23,month=11,monthDay=28,weekday=1,year=2027})
 })
 _.Modules.Events.SetEventInformation(133899, {
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=9,monthDay=23,weekday=3,year=2025},{hour=23,minute=59,month=3,monthDay=19,weekday=5,year=2026}),
@@ -78656,7 +78657,8 @@ L.MINIMAP_SLIDER_TOOLTIP = "Usa esto para personalizar el tamaño del botón del
 L.MINUMUM_STANDING_WITH_FACTION = "Requiere un nivel mínimo de %s con %s."
 L.MISSION_ID = "Misión ID"
 L.MODE = "Modo"
-L.MODE_EXPLAIN_LABEL = "|cffFFFFFFLo que coleccionas se resume en un modo específico. Activa todas las opciones |c" .. _.DefaultColors.Insane .. "coloreadas|r para desbloquear el |c" .. _.DefaultColors.Insane .. "Modo Enfermo|r.|r"
+L.MODE_EXPLAIN_LABEL = "|cffFFFFFFLo que coleccionas se resume en un modo específico. Activa todas las opciones |c" .. _.DefaultColors.Insane .. "coloreadas|r para desbloquear el |c" .. _.DefaultColors.Insane .. "Modo Demente|r.|r"
+L.MODE_FORMAT = "{WHO} {MODE} {EXTRA} {TYPE}"
 L.MODULES = "Módulos"
 L.MODULES_LABEL = "Módulos y Mini Listas"
 L.MOP_REMIX_BRONZE_DESC = "El bronce debe visualizarse en una ventana emergente para ver todo el contenido normal de \"Contiene\".\n(Escribe '/att ' en el chat entonces " .. SHIFT_KEY_TEXT .. " clic para vincular la moneda)\n\n|cFFfe040fDespués de comprar y usar un conjunto, volver a iniciar sesión y realizar una actualización forzada de ATT (en este orden)\npuede ser necesario para registrar todos los artículos correctamente.|r"
@@ -87794,6 +87796,7 @@ L.MINIMAP_SLIDER = "Tamaño del botón del mini mapa"
 L.MINIMAP_SLIDER_TOOLTIP = "Usa esto para personalizar el tamaño del botón del Mini mapa.\n\nPredeterminado: 36"
 L.MISSION_ID = "ID de Misión"
 L.MOD_ID = "ID de Mod"
+L.MODE_EXPLAIN_LABEL = "|cffFFFFFFLo que coleccionas se resume en un modo específico. Activa todas las opciones |c" .. _.DefaultColors.Insane .. "coloreadas|r para desbloquear el |c" .. _.DefaultColors.Insane .. "Modo Enfermo|r.|r"
 L.MOP_REMIX_BRONZE_DESC = "El bronce debe visualizarse en una ventana emergente para ver todo el contenido normal de \"Contiene\".\n(Escribe '/att ' en el chat entonces " .. SHIFT_KEY_TEXT .. " click para linkear la moneda)\n\n|cFFfe040fDespués de comprar y usar un conjunto, vuelve a iniciar sesión y realizar una actualización forzada de ATT (en este orden)\npuede ser necesario para registrar todos los artículos correctamente.|r"
 L.MOUNT_DESC = "Haz click en este botón para seleccionar una montura aleatoria basado en lo que te falta."
 L.MOUNT_ID = "ID de Montura"
