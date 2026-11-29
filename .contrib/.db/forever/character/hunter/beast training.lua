@@ -30,6 +30,14 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 17253,	-- Bite [Rank 1]
 			rank = 1,
 			lvl = 10,
+			maps = {
+				DUN_MOROGH,
+				DUROTAR,
+				ELWYNN_FOREST,
+				MULGORE,
+				TELDRASSIL,
+				TIRISFAL_GLADES,
+			},
 			crs = {
 				1509,	-- Ragged Scavenger (Wolf, 2-3, Tirisfal Glades)
 				1505,	-- Night Web Spider (Spider, 3-4, Tirisfal Glades)
@@ -49,6 +57,18 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 17255,	-- Bite [Rank 2]
 			rank = 2,
 			lvl = 10,
+			maps = {
+				DUN_MOROGH,
+				ELWYNN_FOREST,
+				LOCH_MODAN,
+				MULGORE,
+				REDRIDGE_MOUNTAINS,
+				SILVERPINE_FOREST,
+				TELDRASSIL,
+				THE_BARRENS,
+				TIRISFAL_GLADES,
+				WESTFALL,
+			},
 			crs = {
 				1133,	-- Starving Winter Wolf (Wolf, 8-9, Dun Morogh)
 				2000,	-- Webwood Silkspinner (Spider, 8-9, Teldrassil)
@@ -71,6 +91,17 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 17256,	-- Bite [Rank 3]
 			rank = 3,
 			lvl = 16,
+			maps = {
+				ASHENVALE,
+				BLACKFATHOM_DEEPS,
+				DUSKWOOD,
+				HILLSBRAD_FOOTHILLS,
+				LOCH_MODAN,
+				REDRIDGE_MOUNTAINS,
+				SILVERPINE_FOREST,
+				STONETALON_MOUNTAINS,
+				WAILING_CAVERNS,
+			},
 			crs = {
 				1923,	-- Bloodsnout Worg (Wolf, 16-17, Silverpine Forest)
 				4005,	-- Deepmoss Creeper (Spider, 16-17, Stonetalon Mountains)
@@ -95,6 +126,14 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 17257,	-- Bite [Rank 4]
 			rank = 4,
 			lvl = 24,
+			maps = {
+				ALTERAC_MOUNTAINS,
+				ASHENVALE,
+				BLACKFATHOM_DEEPS,
+				DUSKWOOD,
+				HILLSBRAD_FOOTHILLS,
+				WETLANDS,
+			},
 			crs = {
 				628,	-- Black Ravager (Wolf, 24-25, Duskwood)
 				1112,	-- Leech Widow (Spider, 24, Wetlands)
@@ -115,6 +154,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 17258,	-- Bite [Rank 5]
 			rank = 5,
 			lvl = 32,
+			maps = { ARATHI_HIGHLANDS, BADLANDS, DUSTWALLOW_MARSH, THOUSAND_NEEDLES },
 			crs = {
 				2563,	-- Plains Creeper (Spider, 32-33, Arathi Highlands)
 				4143,	-- Sparkleshell Snapper (Turtle, 34-35, Thousand Needles)
@@ -132,6 +172,15 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 17259,	-- Bite [Rank 6]
 			rank = 6,
 			lvl = 38,
+			maps = {
+				AZSHARA,
+				BADLANDS,
+				DUSTWALLOW_MARSH,
+				FELWOOD,
+				FERALAS,
+				SWAMP_OF_SORROWS,
+				THE_HINTERLANDS,
+			},
 			crs = {
 				2753,	-- Barnabus (Wolf, 38, Badlands)
 				14233,	-- Ripscale (Crocolisk, 39, Dustwallow Marsh)
@@ -152,6 +201,14 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 17260,	-- Bite [Rank 7]
 			rank = 7,
 			lvl = 48,
+			maps = {
+				BLACKROCK_DEPTHS,
+				FELWOOD,
+				SEARING_GORGE,
+				THE_HINTERLANDS,
+				UNGORO_CRATER,
+				WESTERN_PLAGUELANDS,
+			},
 			crs = {
 				8277,	-- Rekk'tilac (Spider, 48, Searing Gorge)
 				2505,	-- Saltwater Snapjaw (Turtle, 49-50, The Hinterlands)
@@ -167,6 +224,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 17261,	-- Bite [Rank 8]
 			rank = 8,
 			lvl = 56,
+			maps = { BLACKROCK_SPIRE, MOUNT_HYJAL },
 			crs = {
 				9696,	-- Bloodaxe Worg (Wolf, 56-57, Blackrock Spire)
 				249225,	-- Ghostfang Alpha (Wolf, 56-57, Mount Hyjal)
@@ -177,6 +235,14 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 7371,	-- Charge [Rank 1]
 			rank = 1,
 			lvl = 10,
+			maps = {
+				DUN_MOROGH,
+				DUROTAR,
+				ELWYNN_FOREST,
+				LOCH_MODAN,
+				MULGORE,
+				TELDRASSIL,
+			},
 			crs = {
 				1984,	-- Young Thistle Boar (Boar, 1-2, Teldrassil)
 				3098,	-- Mottled Boar (Boar, 1-2, Durotar)
@@ -203,6 +269,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 26177,	-- Charge [Rank 2]
 			rank = 2,
 			lvl = 12,
+			maps = { LOCH_MODAN, REDRIDGE_MOUNTAINS, WESTFALL },
 			crs = {
 				454,	-- Young Goretusk (Boar, 12-13, Westfall)
 				157,	-- Goretusk (Boar, 14-15, Westfall)
@@ -215,6 +282,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 26178,	-- Charge [Rank 3]
 			rank = 3,
 			lvl = 24,
+			maps = { RAZORFEN_KRAUL, REDRIDGE_MOUNTAINS },
 			crs = {
 				345,	-- Bellygrub (Boar, 24, Redridge Mountains)
 				4511,	-- Agam'ar (Boar, 24-25, Razorfen Kraul)
@@ -232,6 +300,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 26201,	-- Charge [Rank 5]
 			rank = 5,
 			lvl = 48,
+			maps = { BLASTED_LANDS },
 			crs = {
 				5992,	-- Ashmane Boar (Boar, 48-49, Blasted Lands)
 				8303,	-- Grunter (Boar, 50, Blasted Lands)
@@ -241,6 +310,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 27685,	-- Charge [Rank 6]
 			rank = 6,
 			lvl = 60,
+			maps = { EASTERN_PLAGUELANDS },
 			crs = {
 				16117,	-- Plagued Swine (Boar, 60, Eastern Plaguelands)
 			},
@@ -250,6 +320,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 16827,	-- Claw [Rank 1]
 			rank = 1,
 			lvl = 10,
+			maps = { DUN_MOROGH, DUROTAR, TELDRASSIL },
 			crs = {
 				3124,	-- Scorpid Worker (Scorpid, 3, Durotar)
 				3281,	-- Sarkoth (Scorpid, 4, Durotar)
@@ -262,6 +333,14 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 16828,	-- Claw [Rank 2]
 			rank = 2,
 			lvl = 10,
+			maps = {
+				DARKSHORE,
+				DUN_MOROGH,
+				DUROTAR,
+				ELWYNN_FOREST,
+				SILVERPINE_FOREST,
+				TELDRASSIL,
+			},
 			crs = {
 				822,	-- Young Forest Bear (Bear, 8-9, Elwynn Forest)
 				1997,	-- Strigid Hunter (Owl, 8-9, Teldrassil)
@@ -279,6 +358,14 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 16829,	-- Claw [Rank 3]
 			rank = 3,
 			lvl = 16,
+			maps = {
+				ASHENVALE,
+				BLACKFATHOM_DEEPS,
+				DARKSHORE,
+				HILLSBRAD_FOOTHILLS,
+				LOCH_MODAN,
+				WESTFALL,
+			},
 			crs = {
 				1189,	-- Black Bear Patriarch (Bear, 16-17, Loch Modan)
 				1216,	-- Shore Crawler (Crab, 17-18, Westfall)
@@ -296,6 +383,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 16830,	-- Claw [Rank 4]
 			rank = 4,
 			lvl = 25,
+			maps = { ASHENVALE, BLACKFATHOM_DEEPS, DESOLACE, THOUSAND_NEEDLES },
 			crs = {
 				3810,	-- Elder Ashenvale Bear (Bear, 25-26, Ashenvale)
 				4823,	-- Barbed Crustacean (Crab, 25-26, Blackfathom Deeps)
@@ -307,6 +395,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 16831,	-- Claw [Rank 5]
 			rank = 5,
 			lvl = 34,
+			maps = { DESOLACE, THOUSAND_NEEDLES, ULDAMAN },
 			crs = {
 				4697,	-- Scorpashi Lasher (Scorpid, 34-35, Desolace)
 				5937,	-- Vile Sting (Scorpid, 35, Thousand Needles)
@@ -317,6 +406,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 16832,	-- Claw [Rank 6]
 			rank = 6,
 			lvl = 40,
+			maps = { FERALAS, STRANGLETHORN_VALE, SWAMP_OF_SORROWS, TANARIS },
 			crs = {
 				5422,	-- Scorpid Hunter (Scorpid, 40-41, Tanaris)
 				922,	-- Silt Crawler (Crab, 40-41, Swamp of Sorrows)
@@ -330,6 +420,14 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 3010,	-- Claw [Rank 7]
 			rank = 7,
 			lvl = 48,
+			maps = {
+				BLASTED_LANDS,
+				BURNING_STEPPES,
+				FELWOOD,
+				FERALAS,
+				WESTERN_PLAGUELANDS,
+				WINTERSPRING,
+			},
 			crs = {
 				5274,	-- Ironfur Patriarch (Bear, 48-49, Feralas)
 				8958,	-- Angerclaw Mauler (Bear, 49-50, Felwood)
@@ -347,6 +445,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 3009,	-- Claw [Rank 8]
 			rank = 8,
 			lvl = 57,
+			maps = { WINTERSPRING },
 			crs = {
 				7456,	-- Winterspring Screecher (Owl, 57-59, Winterspring)
 				7445,	-- Elder Shardtooth (Bear, 57-58, Winterspring)
@@ -357,6 +456,15 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 1742,	-- Cower [Rank 1]
 			rank = 1,
 			lvl = 10,
+			maps = {
+				DARKSHORE,
+				DUN_MOROGH,
+				DUROTAR,
+				MULGORE,
+				TELDRASSIL,
+				THE_BARRENS,
+				TIRISFAL_GLADES,
+			},
 			crs = {
 				1199,	-- Juvenile Snow Leopard (Cat, 5-6, Dun Morogh)
 				2042,	-- Nightsaber (Cat, 5-6, Teldrassil)
@@ -374,6 +482,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 1753,	-- Cower [Rank 2]
 			rank = 2,
 			lvl = 15,
+			maps = { DARKSHORE, HILLSBRAD_FOOTHILLS, STONETALON_MOUNTAINS, THE_BARRENS },
 			crs = {
 				3241,	-- Savannah Patriarch (Cat, 15-16, The Barrens)
 				3245,	-- Ornery Plainstrider (Tallstrider, 16-17, The Barrens)
@@ -387,6 +496,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 1754,	-- Cower [Rank 3]
 			rank = 3,
 			lvl = 25,
+			maps = { HILLSBRAD_FOOTHILLS, RAZORFEN_KRAUL, STRANGLETHORN_VALE, THOUSAND_NEEDLES },
 			crs = {
 				4126,	-- Crag Stalker (Cat, 25-26, Thousand Needles)
 				2385,	-- Feral Mountain Lion (Cat, 27-28, Hillsbrad Foothills)
@@ -401,6 +511,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 1755,	-- Cower [Rank 4]
 			rank = 4,
 			lvl = 36,
+			maps = { BADLANDS, ULDAMAN },
 			crs = {
 				2731,	-- Ridge Stalker (Cat, 36-37, Badlands)
 				4861,	-- Shrike Bat (Bat, 38-39, Uldaman)
@@ -411,6 +522,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 1756,	-- Cower [Rank 5]
 			rank = 5,
 			lvl = 50,
+			maps = { EASTERN_PLAGUELANDS, STRANGLETHORN_VALE },
 			crs = {
 				2522,	-- Jaguero Stalker (Cat, 50, Stranglethorn Vale)
 				8600,	-- Plaguebat (Bat, 53-55, Eastern Plaguelands)
@@ -421,6 +533,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 16697,	-- Cower [Rank 6]
 			rank = 6,
 			lvl = 55,
+			maps = { EASTERN_PLAGUELANDS, WINTERSPRING },
 			crs = {
 				7430,	-- Frostsaber Cub (Cat, 55-56, Winterspring)
 				8602,	-- Monstrous Plaguebat (Bat, 56-58, Eastern Plaguelands)
@@ -431,6 +544,14 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 23099,	-- Dash [Rank 1]
 			rank = 1,
 			lvl = 32,
+			maps = {
+				BADLANDS,
+				DESOLACE,
+				DUSTWALLOW_MARSH,
+				SCARLET_MONASTERY,
+				STRANGLETHORN_VALE,
+				SWAMP_OF_SORROWS,
+			},
 			crs = {
 				976,	-- Kurzen War Tiger (Cat, 32-33, Stranglethorn Vale)
 				682,	-- Stranglethorn Tiger (Cat, 32-33, Stranglethorn Vale)
@@ -450,6 +571,13 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 23109,	-- Dash [Rank 2]
 			rank = 2,
 			lvl = 40,
+			maps = {
+				BADLANDS,
+				FERALAS,
+				STRANGLETHORN_VALE,
+				TANARIS,
+				THE_HINTERLANDS,
+			},
 			crs = {
 				5286,	-- Longtooth Runner (Wolf, 40-41, Feralas)
 				2734,	-- Ridge Stalker Patriarch (Cat, 40-41, Badlands)
@@ -468,6 +596,14 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 23110,	-- Dash [Rank 3]
 			rank = 3,
 			lvl = 50,
+			maps = {
+				BLACKROCK_SPIRE,
+				BLASTED_LANDS,
+				BURNING_STEPPES,
+				THE_HINTERLANDS,
+				WINTERSPRING,
+				ZULGURUB,
+			},
 			crs = {
 				2681,	-- Vilebranch Raiding Wolf (Wolf, 50-51, The Hinterlands)
 				8303,	-- Grunter (Boar, 50, Blasted Lands)
@@ -487,6 +623,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 1,
 			lvl = 12,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { LOCH_MODAN, WETLANDS },
 			crs = {
 				1693,	-- Loch Crocolisk (Crocolisk, 14-15, Loch Modan)
 				270693,	-- Daggerfang (Crocolisk, 15, Loch Modan)
@@ -499,6 +636,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 2,
 			lvl = 24,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { STRANGLETHORN_VALE, SWAMP_OF_SORROWS },
 			crs = {
 				1150,	-- River Crocolisk (Crocolisk, 30-31, Stranglethorn Vale)
 				1151,	-- Saltwater Crocolisk (Crocolisk, 35-36, Stranglethorn Vale)
@@ -510,6 +648,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 3,
 			lvl = 36,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { DUSTWALLOW_MARSH, RIVERGLADES },
 			crs = {
 				4342,	-- Drywallow Vicejaw (Crocolisk, 36-37, Dustwallow Marsh)
 				259046,	-- Freshwater Crocolisk (Crocolisk, 38-39, Riverglades)
@@ -532,6 +671,13 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 23145,	-- Dive [Rank 1]
 			rank = 1,
 			lvl = 30,
+			maps = {
+				ARATHI_HIGHLANDS,
+				BADLANDS,
+				DESOLACE,
+				RAZORFEN_KRAUL,
+				ULDAMAN,
+			},
 			crs = {
 				4538,	-- Kraul Bat (Bat, 30-31, Razorfen Kraul)
 				2578,	-- Young Mesa Buzzard (Carrion Bird, 31-32, Arathi Highlands)
@@ -546,6 +692,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 23147,	-- Dive [Rank 2]
 			rank = 2,
 			lvl = 41,
+			maps = { FELWOOD, FERALAS, TANARIS },
 			crs = {
 				5307,	-- Vale Screecher (Wind Serpent, 41-43, Feralas)
 				5428,	-- Roc (Carrion Bird, 42-43, Tanaris)
@@ -561,6 +708,16 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 23148,	-- Dive [Rank 3]
 			rank = 3,
 			lvl = 50,
+			maps = {
+				BADLANDS,
+				BLACKROCK_DEPTHS,
+				BLASTED_LANDS,
+				EASTERN_PLAGUELANDS,
+				FELWOOD,
+				SUNKEN_TEMPLE,
+				WESTERN_PLAGUELANDS,
+				WINTERSPRING,
+			},
 			crs = {
 				8927,	-- Dark Screecher (Bat, 50-52, Blackrock Depths)
 				1809,	-- Carrion Vulture (Carrion Bird, 50-52, Western Plaguelands)
@@ -581,6 +738,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 1,
 			lvl = 12,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { DARKSHORE, THE_BARRENS },
 			crs = {
 				3246,	-- Fleeting Plainstrider (Tallstrider, 12-13, The Barrens)
 				2322,	-- Foreststrider (Tallstrider, 14-16, Darkshore)
@@ -592,6 +750,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 2,
 			lvl = 24,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { DESOLACE },
 			crs = {
 				4724,	-- Sandstrider (Tallstrider, 30-31, Desolace)
 			},
@@ -601,6 +760,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 3,
 			lvl = 36,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { DESOLACE, RIVERGLADES },
 			crs = {
 				263348,	-- Roving Tallstrider (Tallstrider, 37-38, Riverglades)
 				4725,	-- Crazed Sandstrider (Tallstrider, 37-39, Desolace)
@@ -617,6 +777,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 5,
 			lvl = 60,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MOONGLADE },
 			crs = {
 				272392,	-- Giant Moonstrider (Tallstrider, 60, Moonglade)
 			},
@@ -668,6 +829,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24604,	-- Furious Howl [Rank 1]
 			rank = 1,
 			lvl = 10,
+			maps = { ASHENVALE, MULGORE, SILVERPINE_FOREST, WESTFALL },
 			crs = {
 				2960,	-- Prairie Wolf Alpha (Wolf, 9-10, Mulgore)
 				1765,	-- Worg (Wolf, 10-11, Silverpine Forest)
@@ -679,6 +841,13 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24605,	-- Furious Howl [Rank 2]
 			rank = 2,
 			lvl = 25,
+			maps = {
+				ASHENVALE,
+				BADLANDS,
+				DUSKWOOD,
+				FERALAS,
+				THE_HINTERLANDS,
+			},
 			crs = {
 				1258,	-- Black Ravager Mastiff (Wolf, 25-26, Duskwood)
 				3825,	-- Ghostpaw Alpha (Wolf, 27-28, Ashenvale)
@@ -691,6 +860,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24603,	-- Furious Howl [Rank 3]
 			rank = 3,
 			lvl = 40,
+			maps = { FELWOOD, FERALAS, THE_HINTERLANDS },
 			crs = {
 				5286,	-- Longtooth Runner (Wolf, 40-41, Feralas)
 				5356,	-- Snarler (Wolf, 42, Feralas)
@@ -703,6 +873,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24597,	-- Furious Howl [Rank 4]
 			rank = 4,
 			lvl = 56,
+			maps = { BLACKROCK_SPIRE, MOUNT_HYJAL },
 			crs = {
 				9696,	-- Bloodaxe Worg (Wolf, 56-57, Blackrock Spire)
 				249225,	-- Ghostfang Alpha (Wolf, 56-57, Mount Hyjal)
@@ -806,6 +977,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 25008,	-- Lightning Breath [Rank 2]
 			rank = 2,
 			lvl = 15,
+			maps = { THE_BARRENS, WAILING_CAVERNS },
 			crs = {
 				3630,	-- Deviate Coiler (Wind Serpent, 15-16, The Wailing Caverns)
 				3631,	-- Deviate Stinglash (Wind Serpent, 16-17, The Wailing Caverns)
@@ -820,6 +992,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 25009,	-- Lightning Breath [Rank 3]
 			rank = 3,
 			lvl = 25,
+			maps = { THE_BARRENS, THOUSAND_NEEDLES },
 			crs = {
 				4117,	-- Cloud Serpent (Wind Serpent, 25-26, Thousand Needles)
 				3472,	-- Washte Pawne (Wind Serpent, 25, The Barrens)
@@ -831,6 +1004,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 25010,	-- Lightning Breath [Rank 4]
 			rank = 4,
 			lvl = 41,
+			maps = { FERALAS },
 			crs = {
 				5307,	-- Vale Screecher (Wind Serpent, 41-43, Feralas)
 				5308,	-- Rogue Vale Screecher (Wind Serpent, 44-46, Feralas)
@@ -840,6 +1014,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 25011,	-- Lightning Breath [Rank 5]
 			rank = 5,
 			lvl = 49,
+			maps = { FERALAS, SUNKEN_TEMPLE },
 			crs = {
 				8336,	-- Hakkari Sapper (Wind Serpent, 49-50, The Temple of Atal'Hakkar)
 				5291,	-- Hakkari Frostwing (Wind Serpent, 49-50, The Temple of Atal'Hakkar)
@@ -851,6 +1026,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 25012,	-- Lightning Breath [Rank 6]
 			rank = 6,
 			lvl = 60,
+			maps = { ZULGURUB },
 			crs = {
 				11357,	-- Son of Hakkar (Wind Serpent, 60, Zul'Gurub)
 			},
@@ -861,6 +1037,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 1,
 			lvl = 10,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { DARKSHORE, TELDRASSIL },
 			crs = {
 				276101,	-- Nightscreech (Owl, 10, Teldrassil)
 				270298,	-- Child of Jai'vhanel (Owl, 10-12, Darkshore)
@@ -878,6 +1055,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 3,
 			lvl = 30,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { ALTERAC_MOUNTAINS },
 			crs = {
 				272389,	-- Marsh Owl (Owl, 34-36, Alterac Mountains)
 			},
@@ -887,6 +1065,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 4,
 			lvl = 40,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { FELWOOD, WINTERSPRING },
 			crs = {
 				7097,	-- Ironbeak Owl (Owl, 48-49, Felwood)
 				7455,	-- Winterspring Owl (Owl, 54-56, Winterspring)
@@ -897,6 +1076,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 5,
 			lvl = 50,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { WINTERSPRING },
 			crs = {
 				7456,	-- Winterspring Screecher (Owl, 57-60, Winterspring)
 			},
@@ -980,6 +1160,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 1,
 			lvl = 12,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { DARKSHORE, WESTFALL },
 			crs = {
 				2232,	-- Tide Crawler (Crab, 12-14, Darkshore)
 				830,		-- Sand Crawler (Crab, 13-14, Westfall)
@@ -993,6 +1174,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 2,
 			lvl = 24,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { DESOLACE },
 			crs = {
 				12347,	-- Enraged Reef Crawler (Crab, 30-32, Desolace)
 			},
@@ -1002,6 +1184,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 3,
 			lvl = 36,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { RIVERGLADES, SWAMP_OF_SORROWS },
 			crs = {
 				255901,	-- Sand Crawler (Crab, 36-37, Riverglades)
 				922,		-- Silt Crawler (Crab, 40-41, Swamp of Sorrows)
@@ -1012,6 +1195,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 4,
 			lvl = 48,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { RIVERGLADES },
 			crs = {
 				256807,	-- Shore Crawler (Crab, 39-40, Riverglades)
 			},
@@ -1027,6 +1211,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24450,	-- Prowl [Rank 1]
 			rank = 1,
 			lvl = 32,
+			maps = { ALTERAC_MOUNTAINS, BADLANDS, STRANGLETHORN_VALE, SWAMP_OF_SORROWS },
 			crs = {
 				2406,	-- Mountain Lion (Cat, 32-33, Alterac Mountains)
 				2731,	-- Ridge Stalker (Cat, 36-37, Badlands)
@@ -1038,6 +1223,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24452,	-- Prowl [Rank 2]
 			rank = 2,
 			lvl = 40,
+			maps = { BADLANDS, STRANGLETHORN_VALE },
 			crs = {
 				2734,	-- Ridge Stalker Patriarch (Cat, 40-41, Badlands)
 				1713,	-- Elder Shadowmaw Panther (Cat, 42-43, Stranglethorn Vale)
@@ -1047,6 +1233,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24453,	-- Prowl [Rank 3]
 			rank = 3,
 			lvl = 50,
+			maps = { STRANGLETHORN_VALE, WINTERSPRING },
 			crs = {
 				2522,	-- Jaguero Stalker (Cat, 50, Stranglethorn Vale)
 				7432,	-- Frostsaber Stalker (Cat, 59-60, Winterspring)
@@ -1058,6 +1245,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 1,
 			lvl = 12,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { THE_BARRENS },
 			crs = {
 				3255,	-- Sunscale Screecher (Raptor, 13-15, The Barrens)
 			},
@@ -1067,6 +1255,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 2,
 			lvl = 24,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { STRANGLETHORN_VALE, WETLANDS },
 			crs = {
 				1015,	-- Highland Raptor (Raptor, 23-24, Wetlands)
 				1016,	-- Highland Lashtail (Raptor, 24-25, Wetlands)
@@ -1086,6 +1275,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 3,
 			lvl = 36,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { ARATHI_HIGHLANDS, DUSTWALLOW_MARSH, STRANGLETHORN_VALE },
 			crs = {
 				2561,	-- Highland Fleshstalker (Raptor, 36-37, Arathi Highlands)
 				4355,	-- Bloodfen Scytheclaw (Raptor, 37-38, Dustwallow Marsh)
@@ -1103,6 +1293,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 5,
 			lvl = 60,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { UNGORO_CRATER },
 			crs = {
 				6508,	-- Venomhide Ravasaur (Raptor, 50-51, Un'Goro Crater)
 			},
@@ -1112,6 +1303,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24640,	-- Scorpid Poison [Rank 1]
 			rank = 1,
 			lvl = 10,
+			maps = { DUROTAR, THE_BARRENS },
 			crs = {
 				3127,	-- Venomtail Scorpid (Scorpid, 9-10, Durotar)
 				3226,	-- Corrupted Scorpid (Scorpid, 10-11, Durotar)
@@ -1124,6 +1316,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24583,	-- Scorpid Poison [Rank 2]
 			rank = 2,
 			lvl = 30,
+			maps = { DESOLACE, THOUSAND_NEEDLES, ULDAMAN },
 			crs = {
 				4696,	-- Scorpashi Snapper (Scorpid, 30-31, Desolace)
 				4140,	-- Scorpid Reaver (Scorpid, 31-32, Thousand Needles)
@@ -1137,6 +1330,13 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24586,	-- Scorpid Poison [Rank 3]
 			rank = 3,
 			lvl = 40,
+			maps = {
+				BLACKROCK_DEPTHS,
+				BURNING_STEPPES,
+				SILITHUS,
+				TANARIS,
+				ULDAMAN,
+			},
 			crs = {
 				5422,	-- Scorpid Hunter (Scorpid, 40-41, Tanaris)
 				7405,	-- Deadly Cleft Scorpid (Scorpid, 42-43, Uldaman)
@@ -1153,6 +1353,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24587,	-- Scorpid Poison [Rank 4]
 			rank = 4,
 			lvl = 56,
+			maps = { BURNING_STEPPES, SILITHUS },
 			crs = {
 				14476,	-- Krellack (Scorpid, 56, Silithus)
 				11736,	-- Stonelash Pincer (Scorpid, 56-57, Silithus)
@@ -1165,6 +1366,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24423,	-- Screech [Rank 1]
 			rank = 1,
 			lvl = 16,
+			maps = { WESTFALL },
 			crs = {
 				154,	-- Greater Fleshripper (Carrion Bird, 16-17, Westfall)
 			},
@@ -1173,6 +1375,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24577,	-- Screech [Rank 2]
 			rank = 2,
 			lvl = 32,
+			maps = { DESOLACE, THOUSAND_NEEDLES, ULDAMAN },
 			crs = {
 				4158,	-- Salt Flats Vulture (Carrion Bird, 32-34, Thousand Needles)
 				4861,	-- Shrike Bat (Bat, 38-39, Uldaman)
@@ -1183,6 +1386,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24578,	-- Screech [Rank 3]
 			rank = 3,
 			lvl = 48,
+			maps = { BLACKROCK_DEPTHS, FELWOOD, WESTERN_PLAGUELANDS },
 			crs = {
 				7097,	-- Ironbeak Owl (Owl, 48-49, Felwood)
 				1809,	-- Carrion Vulture (Carrion Bird, 50-52, Western Plaguelands)
@@ -1193,6 +1397,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 24579,	-- Screech [Rank 4]
 			rank = 4,
 			lvl = 56,
+			maps = { EASTERN_PLAGUELANDS, WINTERSPRING },
 			crs = {
 				8602,	-- Monstrous Plaguebat (Bat, 56-58, Eastern Plaguelands)
 				7456,	-- Winterspring Screecher (Owl, 57-59, Winterspring)
@@ -1224,6 +1429,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 26064,	-- Shell Shield [Rank 1]
 			rank = 1,
 			lvl = 20,
+			maps = { BLACKFATHOM_DEEPS, HILLSBRAD_FOOTHILLS, WAILING_CAVERNS },
 			crs = {
 				3653,	-- Kresh (Turtle, 20, The Wailing Caverns)
 				4824,	-- Aku'mai Fisher (Turtle, 23-24, Blackfathom Deeps)
@@ -1238,6 +1444,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 1,
 			lvl = 12,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { SILVERPINE_FOREST, TIRISFAL_GLADES, UNDERCITY },
 			crs = {
 				10357,	-- Ressan the Needler (Bat, 11-12, Tirisfal Glades)
 				277882,	-- Foothills Duskbat (Bat, 12-13, Silverpine Forest / Undercity / Tirisfal Glades)
@@ -1248,6 +1455,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 2,
 			lvl = 24,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { HILLSBRAD_FOOTHILLS },
 			crs = {
 				277881,	-- Bloodwing Bat (Bat, 24-26, Hillsbrad Foothills)
 			},
@@ -1263,6 +1471,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 4,
 			lvl = 48,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { EASTERN_PLAGUELANDS, SHENDRALAS },
 			crs = {
 				255174,	-- Blind Screecher (Bat, 41-42, Shen'dralas)
 				8600,	-- Plaguebat (Bat, 53-55, Eastern Plaguelands)
@@ -1280,6 +1489,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 1,
 			lvl = 12,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { LOCH_MODAN, SILVERPINE_FOREST, ZEPHRAS_ISLE },
 			crs = {
 				1797,	-- Giant Grizzled Bear (Bear, 12-13, Silverpine Forest)
 				259388,	-- Mystmane (Bear, 13, Zephras Isle)
@@ -1292,6 +1502,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 2,
 			lvl = 24,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { ALTERAC_MOUNTAINS, ARATHI_HIGHLANDS, HILLSBRAD_FOOTHILLS, WETLANDS },
 			crs = {
 				2356,	-- Elder Gray Bear (Bear, 25-26, Hillsbrad Foothills / Alterac Mountains / Arathi Highlands)
 				271334,	-- Maddened Rotclaw (Bear, 25-26, Wetlands)
@@ -1303,6 +1514,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 3,
 			lvl = 36,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { FERALAS },
 			crs = {
 				5268,	-- Ironfur Bear (Bear, 41-42, Feralas)
 			},
@@ -1312,6 +1524,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 4,
 			lvl = 48,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { FELWOOD },
 			crs = {
 				8958,	-- Angerclaw Mauler (Bear, 49-50, Felwood)
 			},
@@ -1321,6 +1534,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 5,
 			lvl = 60,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MOUNT_HYJAL, WINTERSPRING },
 			crs = {
 				10806,	-- Ursius (Bear, 56, Winterspring)
 				251199,	-- Head Scratcher (Bear, 60, Mount Hyjal)
@@ -1332,6 +1546,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 1,
 			lvl = 12,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { THE_BARRENS },
 			crs = {
 				4127,	-- Hecklefang Hyena (Hyena, 15-16, The Barrens)
 			},
@@ -1341,6 +1556,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 2,
 			lvl = 24,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { DESOLACE, FERALAS, THOUSAND_NEEDLES },
 			crs = {
 				4250,	-- Galak Packhound (Hyena, 24, Thousand Needles)
 				4248,	-- Pesterhide Hyena (Hyena, 26-27, Thousand Needles)
@@ -1353,6 +1569,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 3,
 			lvl = 36,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { TANARIS },
 			crs = {
 				5426,	-- Blisterpaw Hyena (Hyena, 44-45, Tanaris)
 			},
@@ -1374,6 +1591,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 26090,	-- Thunderstomp [Rank 1]
 			rank = 1,
 			lvl = 32,
+			maps = { STRANGLETHORN_VALE },
 			crs = {
 				1108,	-- Mistvale Gorilla (Gorilla, 32-33, Stranglethorn Vale)
 				1114,	-- Jungle Thunderer (Gorilla, 37-38, Stranglethorn Vale)
@@ -1383,6 +1601,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 26187,	-- Thunderstomp [Rank 2]
 			rank = 2,
 			lvl = 40,
+			maps = { FERALAS, STRANGLETHORN_VALE },
 			crs = {
 				1557,	-- Elder Mistvale Gorilla (Gorilla, 40-41, Stranglethorn Vale)
 				5262,	-- Groddoc Thunderer (Gorilla, 49-50, Feralas)
@@ -1392,6 +1611,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 26188,	-- Thunderstomp [Rank 3]
 			rank = 3,
 			lvl = 52,
+			maps = { UNGORO_CRATER },
 			crs = {
 				6516,	-- Un'Goro Thunderer (Gorilla, 52-53, Un'Goro Crater)
 				9622,	-- U'cha (Gorilla, 55, Un'Goro Crater)
@@ -1403,6 +1623,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 1,
 			lvl = 20,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { DUSKWOOD, MOUNT_HYJAL },
 			crs = {
 				277645,	-- Gray Fox (Fox, 22-23, Duskwood)
 				249474,	-- Rustleaf Fox (Fox, 56-57, Mount Hyjal)
@@ -1414,6 +1635,16 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 1,
 			lvl = 12,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				ASHENVALE,
+				DUSKWOOD,
+				ELWYNN_FOREST,
+				LOCH_MODAN,
+				SILVERPINE_FOREST,
+				STONETALON_MOUNTAINS,
+				WESTFALL,
+				WETLANDS,
+			},
 			crs = {
 				1780,	-- Moss Stalker (Spider, 12-13, Silverpine Forest)
 				1184,	-- Cliff Lurker (Spider, 13-14, Loch Modan)
@@ -1429,6 +1660,13 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 2,
 			lvl = 24,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				ALTERAC_MOUNTAINS,
+				ASHENVALE,
+				DUSKWOOD,
+				HILLSBRAD_FOOTHILLS,
+				SILVERPINE_FOREST,
+			},
 			crs = {
 				930,		-- Black Widow Hatchling (Spider, 20-25, Duskwood)
 				2349,	-- Giant Moss Creeper (Spider, 24-25, Hillsbrad Foothills / Alterac Mountains / Silverpine Forest)
@@ -1441,6 +1679,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 3,
 			lvl = 36,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { BLASTED_LANDS, DUSTWALLOW_MARSH, SWAMP_OF_SORROWS },
 			crs = {
 				858,		-- Sorrow Spinner (Spider, 36-37, Swamp of Sorrows / Blasted Lands)
 				4414,	-- Darkfang Venomspitter (Spider, 37-38, Dustwallow Marsh)
@@ -1451,6 +1690,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			rank = 4,
 			lvl = 48,
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { SEARING_GORGE, SILITHUS, TIRISFAL_GLADES, WESTERN_PLAGUELANDS },
 			crs = {
 				5858,	-- Searing Lava Spider (Spider, 47-49, Searing Gorge)
 				1822,	-- Venom Mist Lurker (Spider, 50-51, Western Plaguelands / Tirisfal Glades)
