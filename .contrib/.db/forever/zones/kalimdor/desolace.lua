@@ -1259,7 +1259,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				},
 			}),
 			q(1480, {	-- The Corrupter (1/5)
-				qi = 20310,	-- Flayed Demon Skin
+				qs = 20310,	-- Flayed Demon Skin (QS!)
 				races = HORDE_ONLY,
 				crs = {
 					4665,	-- Burning Blade Adept
