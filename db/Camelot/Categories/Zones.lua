@@ -6090,7 +6090,7 @@ qo(1,{coords={
 [2652]={{43.8,34.4}}},crs={252711},providers={{"i",286647}}})}}),
 q(93062,{coords={
 [1443]={{58.4,88.6}},
-[2652]={{20.8,22.6}}},lvl=35,minReputation={92,9000},qgs={253177},g={
+[2652]={{20.8,22.6}}},lvl=35,minReputation={92,9000},qgs={253177},sourceQuests={93045},g={
 qo(1,{coords={
 [2652]={{38.6,29.8}}},crs={253446},providers={{"i",258661}}})}}),
 q(92894,{coords={
@@ -6196,7 +6196,7 @@ qo(1,{coords={
 q(93188,{awp=16001,coords={
 [2652]={{59.2,54}}},lvl=35,minReputation={93,9000},qgs={253851},sourceQuests={93072,93129}}),
 q(93058,{coords={
-[2652]={{20.8,22.3}}},lvl=35,minReputation={92,9000},qgs={253177},g={
+[2652]={{20.8,22.3}}},lvl=35,minReputation={92,9000},qgs={253177},sourceQuests={93045},g={
 qo(1,{providers={{"n",254825}}})}}),
 q(93546,{coords={
 [2652]={{42,78.8}}},lvl=35,qgs={254717},qis={259229},sourceQuests={93450,93451},sqreq=1,g={

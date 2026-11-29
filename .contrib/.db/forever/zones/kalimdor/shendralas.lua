@@ -57,6 +57,7 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				},
 			}),
 			q(93062, {	-- Bone Burying
+				sourceQuest = 93045,	-- Test Your Theory
 				qg = 253177,	-- Nerlokh
 				coords = {
 					{ 58.4, 88.6, MAP.DESOLACE },
@@ -438,6 +439,7 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 			}),
 			q(93058, {	-- Saving Our Own
+				sourceQuest = 93045,	-- Test Your Theory
 				qg = 253177,	-- Nerlokh
 				coord = { 20.8, 22.3, MAP.SHENDRALAS },
 				minReputation = { FACTION_GELKIS_CLAN_CENTAUR, HONORED },
