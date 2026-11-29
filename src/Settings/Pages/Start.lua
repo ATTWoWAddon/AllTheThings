@@ -319,3 +319,14 @@ for _,mode in ipairs(settings.Modes) do
 	end
 	previousMode = cb;
 end
+
+-- Where the settings are now, for players who know the older settings
+local guideHeader = child:CreateHeaderLabel(L.SETTINGS_GUIDE_HEADER);
+guideHeader:SetFontObject(GameFontNormal);
+guideHeader:SetPoint("TOPLEFT", child.separator, "BOTTOMLEFT", 8, modesY - 34);
+local guideText = child:CreateTextLabel(L.SETTINGS_GUIDE_TEXT);
+guideText:SetFontObject(GameFontHighlightSmall);
+guideText:SetPoint("TOPLEFT", guideHeader, "BOTTOMLEFT", 0, -6);
+guideText:SetWidth(640);
+guideText:SetSpacing(3);
+guideText:SetWordWrap(true);
