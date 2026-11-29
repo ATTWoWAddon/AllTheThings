@@ -961,69 +961,6 @@ q(84136),	-- CLASSIC:The Beast Master of Moonglade	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84137),	-- CLASSIC:Mechanical Romance	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84138),	-- CLASSIC:Frosty Favors	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84146),	-- CLASSIC:Red Bag Blues	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84147),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84148),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84149),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84150),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84151),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84152),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84153),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84154),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84155),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84156),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84157),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84158),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84159),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84160),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84161),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84162),	-- CLASSIC:An Earnest Proposition	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84163),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84164),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84165),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84166),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84167),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84168),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84169),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84170),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84171),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84172),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84173),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84174),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84175),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84176),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84177),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84178),	-- CLASSIC:Just Compensation	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84179),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84180),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84181),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84182),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84183),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84184),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84185),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84186),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84187),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84188),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84189),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84190),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84191),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84192),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84193),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84194),	-- CLASSIC:Anthion's Parting Words	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84196),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84197),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84198),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84199),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84200),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84201),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84202),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84203),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84204),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84205),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84206),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84207),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84208),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84209),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84210),	-- CLASSIC:Saving the Best for Last	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84211),	-- CLASSIC:Poacher's Den	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84212),	-- CLASSIC:Bookin' it Back	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84213),	-- CLASSIC:Rift Away	 TBC:	 WOTLK:	 CATA:	 MOP:

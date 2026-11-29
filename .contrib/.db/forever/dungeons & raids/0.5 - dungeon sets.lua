@@ -5,33 +5,33 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 	n(ACHIEVEMENTS, {
 		ach(62054, {	-- Lord Valthalak Laid to Rest
 			sourceQuests = {
-				8999,	-- Saving the Best for Last [A] (Druid)
-				9007,	-- Saving the Best for Last [H] (Druid)
-				9000,	-- Saving the Best for Last [A] (Hunter)
-				9008,	-- Saving the Best for Last [H] (Hunter)
-				9001,	-- Saving the Best for Last [A] (Mage)
-				9014,	-- Saving the Best for Last [H] (Mage)
-				9002,	-- Saving the Best for Last [A] (Paladin)
+				84195,	-- Saving the Best for Last [A] (Druid)
+				84203,	-- Saving the Best for Last [H] (Druid)
+				84196,	-- Saving the Best for Last [A] (Hunter)
+				84204,	-- Saving the Best for Last [H] (Hunter)
+				84197,	-- Saving the Best for Last [A] (Mage)
+				84205,	-- Saving the Best for Last [H] (Mage)
+				84198,	-- Saving the Best for Last [A] (Paladin)
 				97414,	-- Saving the Best for Last [H] (Paladin)
-				9003,	-- Saving the Best for Last [A] (Priest)
-				9009,	-- Saving the Best for Last [H] (Priest)
-				9004,	-- Saving the Best for Last [A] (Rogue)
-				9010,	-- Saving the Best for Last [H] (Rogue)
+				84199,	-- Saving the Best for Last [A] (Priest)
+				84206,	-- Saving the Best for Last [H] (Priest)
+				84200,	-- Saving the Best for Last [A] (Rogue)
+				84207,	-- Saving the Best for Last [H] (Rogue)
 				97450,	-- Saving the Best for Last [A] (Shaman)
-				9011,	-- Saving the Best for Last [H] (Shaman)
-				9005,	-- Saving the Best for Last [A] (Warlock)
-				9012,	-- Saving the Best for Last [H] (Warlock)
-				9006,	-- Saving the Best for Last [A] (Warrior)
-				9013,	-- Saving the Best for Last [H] (Warrior)
+				84208,	-- Saving the Best for Last [H] (Shaman)
+				84201,	-- Saving the Best for Last [A] (Warlock)
+				84209,	-- Saving the Best for Last [H] (Warlock)
+				84202,	-- Saving the Best for Last [A] (Warrior)
+				84210,	-- Saving the Best for Last [H] (Warrior)
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 		}),
 	}),
 	cl(DRUID, {
 		{	-- An Earnest Proposition
-			allianceQuestData = q(8905, {	-- An Earnest Proposition [A]
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+			allianceQuestData = q(84147, {	-- An Earnest Proposition [A]
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 				maps = { MAP.WINTERSPRING, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
@@ -39,9 +39,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					}),
 				},
 			}),
-			hordeQuestData = q(8913, {	-- An Earnest Proposition [H]
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+			hordeQuestData = q(84155, {	-- An Earnest Proposition [H]
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 				maps = { MAP.SILITHUS, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				groups = {
 					objective(1, {	-- 0/15 Silithus Venom Sample
@@ -56,24 +56,32 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					}),
 				},
 			}),
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { DRUID },
 			cost = {
 				{ "i", 16714, 1 },	-- Wildheart Bracers
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
-			groups = { i(22108) },	-- Feralheart Bracers
+			groups = {
+				i(226796),	-- Feralheart Wristguards
+				i(226788),	-- Feralheart Bands
+				i(226782),	-- Feralheart Bindings
+				i(226775),	-- Feralheart Wraps
+			},
 		},
 		{	-- Anthion's Parting Words
-			allianceQuestData = q(8951),	-- Anthion's Parting Words [A]
-			hordeQuestData = q(9016),	-- Anthion's Parting Words [H]
+			allianceQuestData = q(84179),	-- Anthion's Parting Words [A]
+			hordeQuestData = q(84187),	-- Anthion's Parting Words [H]
 			qg = 16016,	-- Anthion Harmon
+			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
 			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
 			maps = {
 				MAP.STRATHOLME,
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { DRUID },
 			cost = {
 				{ "i", 16715, 1 },	-- Wildheart Boots
@@ -82,27 +90,48 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22107),	-- Feralheart Boots
-				i(22111),	-- Feralheart Kilt
-				i(22112),	-- Feralheart Spaulders
+				i(227359, {	-- Feline Boots, Legs, and Shoulders Set
+					i(226794),	-- Feralheart Walkers
+					i(226791),	-- Feralheart Trousers
+					i(226790),	-- Feralheart Epaulets
+				}),
+				i(227360, {	-- Astral Boots, Legs, and Shoulders Set
+					-- Balance
+					i(226774),	-- Feralheart Galoshes
+					i(226779),	-- Feralheart Kilt
+					i(226778),	-- Feralheart Spaulders
+				}),
+				i(227361, {	-- Guardian's Boots, Legs, and Shoulders Set
+					-- Feral Tank
+					i(226803),	-- Feralheart Treads
+					i(226799),	-- Feralheart Legguards
+					i(226798),	-- Feralheart Pauldrons
+				}),
+				i(227365, {	-- Mender's Boots, Legs, and Shoulders Set
+					-- Restoration
+					i(226781),	-- Feralheart Sandals
+					i(226787),	-- Feralheart Pants
+					i(226785),	-- Feralheart Mantle
+				}),
 			},
 		},
 		{	-- Just Compensation
-			allianceQuestData = q(8926, {	-- Just Compensation [A]
+			allianceQuestData = q(84163, {	-- Just Compensation [A]
 				sourceQuest = 8977,	-- Return to Deliana
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 			}),
-			hordeQuestData = q(8927, {	-- Just Compensation [H]
+			hordeQuestData = q(84171, {	-- Just Compensation [H]
 				sourceQuest = 8978,	-- Return to Mokvar
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			}),
 			maps = {
 				MAP.SCHOLOMANCE,
 				MAP.STRATHOLME,
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { DRUID },
 			cost = {
 				{ "i", 16716, 1 },	-- Wildheart Belt
@@ -110,25 +139,44 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22106),	-- Feralheart Belt
-				i(22110),	-- Feralheart Gloves
+				i(227337, {	-- Feline Gloves and Belt Set
+					-- Feral DPS
+					i(226793),	-- Feralheart Fists
+					i(226789),	-- Feralheart Girdle
+				}),
+				i(227338, {	-- Astral Gloves and Belt Set
+					-- Balance
+					i(226777),	-- Feralheart Hands
+					i(226772),	-- Feralheart Sash
+				}),
+				i(227339, {	-- Guardian's Gloves and Belt Set
+					-- Feral Tank
+					i(226802),	-- Feralheart Grips
+					i(226797),	-- Feralheart Waistguard
+				}),
+				i(227340, {	-- Mender's Gloves and Belt Set
+					-- Restoration
+					i(226784),	-- Feralheart Gauntlets
+					i(226780),	-- Feralheart Cord
+				}),
 			},
 		},
 		{	-- Saving the Best for Last
-			allianceQuestData = q(8999, {	-- Saving the Best for Last [A]
+			allianceQuestData = q(84195, {	-- Saving the Best for Last [A]
 				sourceQuest = 8997,	-- Back to the Beginning [ALLIANCE]
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 			}),
-			hordeQuestData = q(9007, {	-- Saving the Best for Last [H]
+			hordeQuestData = q(84203, {	-- Saving the Best for Last [H]
 				sourceQuest = 8998,	-- Back to the Beginning [HORDE]
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			}),
 			maps = {
 				MAP.SCHOLOMANCE,
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { DRUID },
 			cost = {
 				{ "i", 16720, 1 },	-- Wildheart Cowl
@@ -136,16 +184,34 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22109),	-- Feralheart Cowl
-				i(22113),	-- Feralheart Vest
+				i(227383, {	-- Feline Helm and Chestpiece Set
+					-- Feral DPS
+					i(226792),	-- Feralheart Cap
+					i(226795),	-- Feralheart Tunic
+				}),
+				i(227384, {	-- Astral Helm and Chestpiece Set
+					-- Balance
+					i(226773),	-- Feralheart Cowl
+					i(226776),	-- Feralheart Vest
+				}),
+				i(227385, {	-- Guardian's Helm and Chestpiece Set
+					-- Feral Tank
+					i(226801),	-- Feralheart Faceguard
+					i(226804),	-- Feralheart Armor
+				}),
+				i(227387, {	-- Mender's Helm and Chestpiece Set
+					-- Restoration
+					i(226786),	-- Feralheart Headdress
+					i(226783),	-- Feralheart Embrace
+				}),
 			},
 		},
 	}),
 	cl(HUNTER, {
 		{	-- An Earnest Proposition
-			allianceQuestData = q(8906, {	-- An Earnest Proposition [A]
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+			allianceQuestData = q(84148, {	-- An Earnest Proposition [A]
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 				maps = { MAP.WINTERSPRING, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
@@ -153,9 +219,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					}),
 				},
 			}),
-			hordeQuestData = q(8914, {	-- An Earnest Proposition [H]
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+			hordeQuestData = q(84156, {	-- An Earnest Proposition [H]
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 				maps = { MAP.SILITHUS, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				groups = {
 					objective(1, {	-- 0/15 Silithus Venom Sample
@@ -170,24 +236,29 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					}),
 				},
 			}),
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { HUNTER },
 			cost = {
 				{ "i", 16681, 1 },	-- Beaststalker's Bindings
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
-			groups = { i(22011) },	-- Beastmaster's Bindings
+			groups = {
+				i(226885),	-- Beastmaster's Bindings
+			},
 		},
 		{	-- Anthion's Parting Words
-			allianceQuestData = q(8952),	-- Anthion's Parting Words [A]
-			hordeQuestData = q(9017),	-- Anthion's Parting Words [H]
+			allianceQuestData = q(84180),	-- Anthion's Parting Words [A]
+			hordeQuestData = q(84188),	-- Anthion's Parting Words [H]
 			qg = 16016,	-- Anthion Harmon
+			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
 			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
 			maps = {
 				MAP.STRATHOLME,
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { HUNTER },
 			cost = {
 				{ "i", 16675, 1 },	-- Beaststalker's Boots
@@ -196,25 +267,29 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22061),	-- Beastmaster's Boots
-				i(22017),	-- Beastmaster's Pants
-				i(22016),	-- Beastmaster's Mantle
+				i(227366, {	-- Pursuer's Boots, Legs, and Shoulders Set
+					-- Ranged DPS
+					i(226881),	-- Beastmaster's Treads
+					i(226882),	-- Beastmaster's Pants
+					i(226884),	-- Beastmaster's Mantle
+				}),
 			},
 		},
 		{	-- Just Compensation
-			allianceQuestData = q(8931, {	-- Just Compensation [A]
+			allianceQuestData = q(84164, {	-- Just Compensation [A]
 				sourceQuest = 8977,	-- Return to Deliana
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 			}),
-			hordeQuestData = q(8938, {	-- Just Compensation [H]
+			hordeQuestData = q(84172, {	-- Just Compensation [H]
 				sourceQuest = 8978,	-- Return to Mokvar
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			}),
 			maps = {
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { HUNTER },
 			cost = {
 				{ "i", 16680, 1 },	-- Beaststalker's Belt
@@ -222,25 +297,29 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22010),	-- Beastmaster's Belt
-				i(22015),	-- Beastmaster's Gloves
+				i(227341, {	-- Pursuer's Gloves and Belt Set
+					-- Ranged DPS
+					i(226883),	-- Beastmaster's Gauntlets
+					i(226888),	-- Beastmaster's Belt
+				}),
 			},
 		},
 		{	-- Saving the Best for Last
-			allianceQuestData = q(9000, {	-- Saving the Best for Last [A]
+			allianceQuestData = q(84196, {	-- Saving the Best for Last [A]
 				sourceQuest = 8997,	-- Back to the Beginning [ALLIANCE]
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 			}),
-			hordeQuestData = q(9008, {	-- Saving the Best for Last [H]
+			hordeQuestData = q(84204, {	-- Saving the Best for Last [H]
 				sourceQuest = 8998,	-- Back to the Beginning [HORDE]
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			}),
 			maps = {
 				MAP.SCHOLOMANCE,
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { HUNTER },
 			cost = {
 				{ "i", 16677, 1 },	-- Beaststalker's Cap
@@ -248,16 +327,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22013),	-- Beastmaster's Cap
-				i(22060),	-- Beastmaster's Tunic
+				i(227388, {	-- Pursuer's Helm and Chestpiece Set
+					-- Ranged DPS
+					i(226887),	-- Beastmaster's Cap
+					i(226886),	-- Beastmaster's Tunic
+				}),
 			},
 		},
 	}),
 	cl(MAGE, {
 		{	-- An Earnest Proposition
-			allianceQuestData = q(8907, {	-- An Earnest Proposition [A]
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+			allianceQuestData = q(84149, {	-- An Earnest Proposition [A]
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 				maps = { MAP.WINTERSPRING, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
@@ -265,9 +347,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					}),
 				},
 			}),
-			hordeQuestData = q(8915, {	-- An Earnest Proposition [H]
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+			hordeQuestData = q(84157, {	-- An Earnest Proposition [H]
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 				maps = { MAP.SILITHUS, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				groups = {
 					objective(1, {	-- 0/15 Silithus Venom Sample
@@ -282,21 +364,29 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					}),
 				},
 			}),
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { MAGE },
 			cost = {
 				{ "i", 16683, 1 },	-- Magister's Bindings
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
-			groups = { i(22063) },	-- Sorcerer's Bindings
+			groups = {
+				i(226929),	-- Sorcerer's Bindings
+			},
 		},
 		{	-- Anthion's Parting Words
-			allianceQuestData = q(8953),	-- Anthion's Parting Words [A]
-			hordeQuestData = q(9018),	-- Anthion's Parting Words [H]
+			allianceQuestData = q(84181, {	-- Anthion's Parting Words [A]
+				qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
+			}),
+			hordeQuestData = q(84189, {	-- Anthion's Parting Words [H]
+				qi = 21986,	-- Banner of Provocation (PQI!)
+			}),
 			qg = 16016,	-- Anthion Harmon
 			sourceQuest = 9015,	-- The Challenge
 			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { MAGE },
 			cost = {
 				{ "i", 16682, 1 },	-- Magister's Boots
@@ -305,27 +395,28 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22064),	-- Sorcerer's Boots
-				i(22067),	-- Sorcerer's Leggings
-				i(22068),	-- Sorcerer's Mantle
+				i(226931),	-- Sorcerer's Sandals
+				i(226933),	-- Sorcerer's Leggings
+				i(226936),	-- Sorcerer's Mantle
 			},
 		},
 		{	-- Just Compensation
-			allianceQuestData = q(8932, {	-- Just Compensation [A]
+			allianceQuestData = q(84165, {	-- Just Compensation [A]
 				sourceQuest = 8977,	-- Return to Deliana
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 			}),
-			hordeQuestData = q(8939, {	-- Just Compensation [H]
+			hordeQuestData = q(84173, {	-- Just Compensation [H]
 				sourceQuest = 8978,	-- Return to Mokvar
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			}),
 			maps = {
 				MAP.SCHOLOMANCE,
 				MAP.STRATHOLME,
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { MAGE },
 			cost = {
 				{ "i", 16685, 1 },	-- Magister's Belt
@@ -333,25 +424,26 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22062),	-- Sorcerer's Belt
-				i(22066),	-- Sorcerer's Gloves
+				i(226934),	-- Sorcerer's Belt
+				i(226930),	-- Sorcerer's Gauntlets
 			},
 		},
 		{	-- Saving the Best for Last
-			allianceQuestData = q(9001, {	-- Saving the Best for Last [A]
+			allianceQuestData = q(84197, {	-- Saving the Best for Last [A]
 				sourceQuest = 8997,	-- Back to the Beginning [ALLIANCE]
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 			}),
-			hordeQuestData = q(9014, {	-- Saving the Best for Last [H]
+			hordeQuestData = q(84205, {	-- Saving the Best for Last [H]
 				sourceQuest = 8998,	-- Back to the Beginning [HORDE]
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			}),
 			maps = {
 				MAP.SCHOLOMANCE,
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { MAGE },
 			cost = {
 				{ "i", 16686, 1 },	-- Magister's Crown
@@ -359,15 +451,16 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22065),	-- Sorcerer's Crown
-				i(22069),	-- Sorcerer's Robes
+				i(226935),	-- Sorcerer's Crown
+				i(226932),	-- Sorcerer's Robes
 			},
 		},
 	}),
 	cl(PALADIN, {
-		q(8908, {	-- An Earnest Proposition [A]
-			qg = 16013,	-- Deliana
-			coord = { 43.5, 52.6, MAP.IRONFORGE },
+		q(84150, {	-- An Earnest Proposition [A]
+			qg = 230319,	-- Deliana
+			coord = { 43.5, 52.5, MAP.IRONFORGE },
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = { MAP.WINTERSPRING, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			classes = { PALADIN },
 			races = ALLIANCE_ONLY,
@@ -380,7 +473,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				objective(1, {	-- 0/15 Winterspring Blood Sample
 					provider = { "i", 21928 },	-- Winterspring Blood Sample
 				}),
-				i(22088),	-- Soulforge Bracers
+				i(226985),	-- Soulforge Wristguards
+				i(226977),	-- Soulforge Bindings
+				i(226970),	-- Soulforge Bracers
 			},
 		}),
 		q(97411, {	-- An Earnest Proposition [H]
@@ -402,10 +497,12 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				i(226970),	-- Soulforge Bracers
 			},
 		}),
-		q(8954, {	-- Anthion's Parting Words [A]
+		q(84182, {	-- Anthion's Parting Words [A]
 			qg = 16016,	-- Anthion Harmon
+			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
 			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = {
 				MAP.STRATHOLME,
 				MAP.BLACKROCK_SPIRE,
@@ -419,9 +516,24 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22087),	-- Soulforge Boots
-				i(22092),	-- Soulforge Legplates
-				i(22093),	-- Soulforge Spaulders
+				i(227368, {	-- Merciful Boots, Legs, and Shoulders Set
+					-- Holy
+					i(226983),	-- Soulforge Treads
+					i(226980),	-- Soulforge Leggings
+					i(226979),	-- Soulforge Epaulets
+				}),
+				i(227369, {	-- Radiant Boots, Legs, and Shoulders Set
+					-- Retribution
+					i(226974),	-- Soulforge Warboots
+					i(226972),	-- Soulforge Legplates
+					i(226969),	-- Soulforge Spaulders
+				}),
+				i(227370, {	-- Divine Will Boots, Legs, and Shoulders Set
+					-- Protection
+					i(226991),	-- Soulforge Sabatons
+					i(226988),	-- Soulforge Legguards
+					i(226987),	-- Soulforge Pauldrons
+				}),
 			},
 		}),
 		q(97413, {	-- Anthion's Parting Words [H]
@@ -465,10 +577,11 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 			},
 		}),
-		q(8933, {	-- Just Compensation [A]
+		q(84166, {	-- Just Compensation [A]
 			sourceQuest = 8977,	-- Return to Deliana
-			qg = 16013,	-- Deliana
-			coord = { 43.5, 52.6, MAP.IRONFORGE },
+			qg = 230319,	-- Deliana
+			coord = { 43.5, 52.5, MAP.IRONFORGE },
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = { MAP.BLACKROCK_DEPTHS, MAP.STRATHOLME },
 			classes = { PALADIN },
 			races = ALLIANCE_ONLY,
@@ -478,8 +591,21 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22086),	-- Soulforge Belt
-				i(22090),	-- Soulforge Gauntlets
+				i(227343, {	-- Merciful Gloves and Belt Set
+					-- Holy
+					i(226982),	-- Soulforge Fists
+					i(226978),	-- Soulforge Cord
+				}),
+				i(227344, {	-- Radiant Gloves and Belt Set
+					-- Retribution
+					i(226975),	-- Soulforge Gauntlets
+					i(226971),	-- Soulforge Belt
+				}),
+				i(227345, {	-- Divine Will Gloves and Belt Set
+					-- Protection
+					i(226990),	-- Soulforge Handguards
+					i(226986),	-- Soulforge Waistguard
+				}),
 			},
 		}),
 		q(97412, {	-- Just Compensation [H]
@@ -513,10 +639,11 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 			},
 		}),
-		q(9002, {	-- Saving the Best for Last [A]
+		q(84198, {	-- Saving the Best for Last [A]
 			sourceQuest = 8997,	-- Back to the Beginning [ALLIANCE]
-			qg = 16013,	-- Deliana
-			coord = { 43.5, 52.6, MAP.IRONFORGE },
+			qg = 230319,	-- Deliana
+			coord = { 43.5, 52.5, MAP.IRONFORGE },
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = {
 				MAP.SCHOLOMANCE,
 				MAP.BLACKROCK_SPIRE,
@@ -529,8 +656,21 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22091),	-- Soulforge Helm
-				i(22089),	-- Soulforge Breastplate
+				i(227390, {	-- Merciful Helm and Chestpiece Set
+					-- Holy
+					i(226981),	-- Soulforge Crown
+					i(226984),	-- Soulforge Embrace
+				}),
+				i(227391, {	-- Radiant Helm and Chestpiece Set
+					-- Retribution
+					i(226976),	-- Soulforge Greathelm
+					i(226973),	-- Soulforge Breastplate
+				}),
+				i(227392, {	-- Divine Will Helm and Chestpiece Set
+					-- Protection
+					i(226989),	-- Soulforge Faceguard
+					i(226992),	-- Soulforge Chestguards
+				}),
 			},
 		}),
 		q(97414, {	-- Saving the Best for Last [H]
@@ -570,9 +710,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 	}),
 	cl(PRIEST, {
 		{	-- An Earnest Proposition
-			allianceQuestData = q(8909, {	-- An Earnest Proposition [A]
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+			allianceQuestData = q(84151, {	-- An Earnest Proposition [A]
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 				maps = { MAP.WINTERSPRING, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
@@ -580,9 +720,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					}),
 				},
 			}),
-			hordeQuestData = q(8916, {	-- An Earnest Proposition [H]
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+			hordeQuestData = q(84158, {	-- An Earnest Proposition [H]
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 				maps = { MAP.SILITHUS, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				groups = {
 					objective(1, {	-- 0/15 Silithus Venom Sample
@@ -597,18 +737,23 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					}),
 				},
 			}),
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { PRIEST },
 			cost = {
 				{ "i", 16697, 1 },	-- Devout Bracers
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
-			groups = { i(22079) },	-- Virtuous Bracers
+			groups = {
+				i(226953),	-- Virtuous Wraps
+				i(226949),	-- Virtuous Bracers
+			},
 		},
 		{	-- Anthion's Parting Words
-			allianceQuestData = q(8955),	-- Anthion's Parting Words [A]
-			hordeQuestData = q(9019),	-- Anthion's Parting Words [H]
+			allianceQuestData = q(84183),	-- Anthion's Parting Words [A]
+			hordeQuestData = q(84190),	-- Anthion's Parting Words [H]
 			qg = 16016,	-- Anthion Harmon
+			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
 			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
 			maps = {
@@ -616,6 +761,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.STRATHOLME,
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { PRIEST },
 			cost = {
 				{ "i", 16691, 1 },	-- Devout Sandals
@@ -624,26 +770,36 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22084),	-- Virtuous Sandals
-				i(22085),	-- Virtuous Skirt
-				i(22082),	-- Virtuous Mantle
+				i(227371, {	-- Dawn Boots, Legs, and Shoulders Set
+					-- Healer
+					i(226952),	-- Virtuous Sandals
+					i(226946),	-- Virtuous Skirt
+					i(226951),	-- Virtuous Mantle
+				}),
+				i(227372, {	-- Twilight Boots, Legs, and Shoulders Set
+					-- Shadow
+					i(226959),	-- Virtuous Slippers
+					i(226956),	-- Virtuous Leggings
+					i(226955),	-- Virtuous Epaulets
+				}),
 			},
 		},
 		{	-- Just Compensation
-			allianceQuestData = q(8934, {	-- Just Compensation [A]
+			allianceQuestData = q(84167, {	-- Just Compensation [A]
 				sourceQuest = 8977,	-- Return to Deliana
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 			}),
-			hordeQuestData = q(8940, {	-- Just Compensation [H]
+			hordeQuestData = q(84174, {	-- Just Compensation [H]
 				sourceQuest = 8978,	-- Return to Mokvar
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			}),
 			maps = {
 				MAP.STRATHOLME,
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { PRIEST },
 			cost = {
 				{ "i", 16696, 1 },	-- Devout Belt
@@ -651,25 +807,34 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22078),	-- Virtuous Belt
-				i(22081),	-- Virtuous Gloves
+				i(227346, {	-- Dawn Gloves and Belt Set
+					-- Healer
+					i(226950),	-- Virtuous Mitts
+					i(226948),	-- Virtuous Belt
+				}),
+				i(227347, {	-- Twilight Gloves and Belt Set
+					-- Shadow
+					i(226958),	-- Virtuous Hands
+					i(226954),	-- Virtuous Cord
+				}),
 			},
 		},
 		{	-- Saving the Best for Last
-			allianceQuestData = q(9003, {	-- Saving the Best for Last [A]
+			allianceQuestData = q(84199, {	-- Saving the Best for Last [A]
 				sourceQuest = 8997,	-- Back to the Beginning [ALLIANCE]
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 			}),
-			hordeQuestData = q(9009, {	-- Saving the Best for Last [H]
+			hordeQuestData = q(84206, {	-- Saving the Best for Last [H]
 				sourceQuest = 8998,	-- Back to the Beginning [HORDE]
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			}),
 			maps = {
 				MAP.SCHOLOMANCE,
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { PRIEST },
 			cost = {
 				{ "i", 16693, 1 },	-- Devout Crown
@@ -677,16 +842,24 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22080),	-- Virtuous Crown
-				i(22083),	-- Virtuous Robe
+				i(227393, {	-- Dawn Helm and Chestpiece Set
+					-- Healer
+					i(226947),	-- Virtuous Crown
+					i(226945),	-- Virtuous Robe
+				}),
+				i(227394, {	-- Twilight Helm and Chestpiece Set
+					-- Shadow
+					i(226957),	-- Virtuous Cowl
+					i(226960),	-- Virtuous Gown
+				}),
 			},
 		},
 	}),
 	cl(ROGUE, {
 		{	-- An Earnest Proposition
-			allianceQuestData = q(8910, {	-- An Earnest Proposition [A]
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+			allianceQuestData = q(84152, {	-- An Earnest Proposition [A]
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 				maps = { MAP.WINTERSPRING, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
@@ -694,9 +867,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					}),
 				},
 			}),
-			hordeQuestData = q(8917, {	-- An Earnest Proposition [H]
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+			hordeQuestData = q(84159, {	-- An Earnest Proposition [H]
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 				maps = { MAP.SILITHUS, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				groups = {
 					objective(1, {	-- 0/15 Silithus Venom Sample
@@ -711,21 +884,26 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					}),
 				},
 			}),
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { ROGUE },
 			cost = {
 				{ "i", 16710, 1 },	-- Shadowcraft Bracers
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
-			groups = { i(22004) },	-- Darkmantle Bracers
+			groups = {
+				i(226830),	-- Darkmantle Bracers
+			},
 		},
 		{	-- Anthion's Parting Words
-			allianceQuestData = q(8956),	-- Anthion's Parting Words [A]
-			hordeQuestData = q(9020),	-- Anthion's Parting Words [H]
+			allianceQuestData = q(84184),	-- Anthion's Parting Words [A]
+			hordeQuestData = q(84191),	-- Anthion's Parting Words [H]
 			qg = 16016,	-- Anthion Harmon
+			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
 			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { ROGUE },
 			cost = {
 				{ "i", 16711, 1 },	-- Shadowcraft Boots
@@ -734,25 +912,29 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22003),	-- Darkmantle Boots
-				i(22007),	-- Darkmantle Pants
-				i(22008),	-- Darkmantle Spaulders
+				i(227373, {	-- Thrill's Boots, Legs, and Shoulders Set
+					-- Melee DPS
+					i(226831),	-- Darkmantle Footpads
+					i(226827),	-- Darkmantle Pants
+					i(226826),	-- Darkmantle Spaulders
+				}),
 			},
 		},
 		{	-- Just Compensation
-			allianceQuestData = q(8935, {	-- Just Compensation [A]
+			allianceQuestData = q(84168, {	-- Just Compensation [A]
 				sourceQuest = 8977,	-- Return to Deliana
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 			}),
-			hordeQuestData = q(8941, {	-- Just Compensation [H]
+			hordeQuestData = q(84175, {	-- Just Compensation [H]
 				sourceQuest = 8978,	-- Return to Mokvar
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			}),
 			maps = {
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { ROGUE },
 			cost = {
 				{ "i", 16713, 1 },	-- Shadowcraft Belt
@@ -760,25 +942,29 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22006),	-- Darkmantle Gloves
-				i(22002),	-- Darkmantle Belt
+				i(227348, {	-- Thrill's Gloves and Belt Set
+					-- Melee DPS
+					i(226828),	-- Darkmantle Grips
+					i(226832),	-- Darkmantle Belt
+				}),
 			},
 		},
 		{	-- Saving the Best for Last
-			allianceQuestData = q(9004, {	-- Saving the Best for Last [A]
+			allianceQuestData = q(84200, {	-- Saving the Best for Last [A]
 				sourceQuest = 8997,	-- Back to the Beginning [ALLIANCE]
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 			}),
-			hordeQuestData = q(9010, {	-- Saving the Best for Last [H]
+			hordeQuestData = q(84207, {	-- Saving the Best for Last [H]
 				sourceQuest = 8998,	-- Back to the Beginning [HORDE]
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			}),
 			maps = {
 				MAP.SCHOLOMANCE,
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { ROGUE },
 			cost = {
 				{ "i", 16707, 1 },	-- Shadowcraft Cap
@@ -786,8 +972,11 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22005),	-- Darkmantle Cap
-				i(22009),	-- Darkmantle Tunic
+				i(227395, {	-- Thrill's Helm and Chestpiece Set
+					-- Melee DPS
+					i(226829),	-- Darkmantle Cap
+					i(226825),	-- Darkmantle Tunic
+				}),
 			},
 		},
 	}),
@@ -811,9 +1000,10 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				i(227017),	-- Bands of The Five Thunders
 			},
 		}),
-		q(8918, {	-- An Earnest Proposition [H]
-			qg = 16012,	-- Mokvar
-			coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+		q(84160, {	-- An Earnest Proposition [H]
+			qg = 230317,	-- Mokvar
+			coord = { 35.0, 38.0, MAP.ORGRIMMAR },
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = { MAP.SILITHUS, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			classes = { SHAMAN },
 			races = HORDE_ONLY,
@@ -833,7 +1023,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 						11735,	-- Stonelash Scorpid
 					},
 				}),
-				i(22095),	-- Bindings of The Five Thunders
+				i(227001),	-- Bindings of The Five Thunders
+				i(227009),	-- Bracers of The Five Thunders
+				i(227017),	-- Bands of The Five Thunders
 			},
 		}),
 		q(97449, {	-- Anthion's Parting Words [A]
@@ -877,10 +1069,12 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 			},
 		}),
-		q(8957, {	-- Anthion's Parting Words [H]
+		q(84192, {	-- Anthion's Parting Words [H]
 			qg = 16016,	-- Anthion Harmon
+			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
 			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = {
 				MAP.STRATHOLME,
 				MAP.BLACKROCK_SPIRE,
@@ -894,9 +1088,24 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22096),	-- Boots of The Five Thunders
-				i(22100),	-- Kilt of The Five Thunders
-				i(22101),	-- Pauldrons of The Five Thunders
+				i(227375, {	-- Relief's Boots, Legs, and Shoulders Set
+					-- Restoration
+					i(227015),	-- Greaves of The Five Thunders
+					i(227012),	-- Leggings of The Five Thunders
+					i(227011),	-- Mantle of The Five Thunders
+				}),
+				i(227376, {	-- Eruption's Boots, Legs, and Shoulders Set
+					-- Elemental
+					i(227007),	-- Slippers of The Five Thunders
+					i(227005),	-- Kilt of The Five Thunders
+					i(227003),	-- Pauldrons of The Five Thunders
+				}),
+				i(227377, {	-- Impact's Boots, Legs, and Shoulders Set
+					-- Enhancement DPS
+					i(227023),	-- Treads of The Five Thunders
+					i(227020),	-- Legplates of The Five Thunders
+					i(227019),	-- Spaulders of The Five Thunders
+				}),
 			},
 		}),
 		q(97448, {	-- Just Compensation [A]
@@ -930,10 +1139,11 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 			},
 		}),
-		q(8942, {	-- Just Compensation [H]
+		q(84176, {	-- Just Compensation [H]
 			sourceQuest = 8978,	-- Return to Mokvar
-			qg = 16012,	-- Mokvar
-			coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+			qg = 230317,	-- Mokvar
+			coord = { 35.0, 38.0, MAP.ORGRIMMAR },
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = {
 				MAP.BLACKROCK_SPIRE,
 			},
@@ -945,8 +1155,21 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22098),	-- Cord of The Five Thunders
-				i(22099),	-- Gauntlets of The Five Thunders
+				i(227350, {	-- Relief's Gloves and Belt Set
+					-- Restoration
+					i(227014),	-- Grasp of The Five Thunders
+					i(227010),	-- Sash of The Five Thunders
+				}),
+				i(227351, {	-- Eruption's Gloves and Belt Set
+					-- Elemental
+					i(227006),	-- Gauntlets of The Five Thunders
+					i(227008),	-- Cord of The Five Thunders
+				}),
+				i(227352, {	-- Impact's Gloves and Belt Set
+					-- Enhancement DPS
+					i(227022),	-- Fists of The Five Thunders
+					i(227018),	-- Girdle of The Five Thunders
+				}),
 			},
 		}),
 		q(97450, {	-- Saving the Best for Last [A]
@@ -983,10 +1206,11 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 			},
 		}),
-		q(9011, {	-- Saving the Best for Last [H]
+		q(84208, {	-- Saving the Best for Last [H]
 			sourceQuest = 8998,	-- Back to the Beginning [HORDE]
-			qg = 16012,	-- Mokvar
-			coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+			qg = 230317,	-- Mokvar
+			coord = { 35.0, 38.0, MAP.ORGRIMMAR },
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = {
 				MAP.SCHOLOMANCE,
 				MAP.BLACKROCK_SPIRE,
@@ -999,16 +1223,29 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22097),	-- Coif of The Five Thunders
-				i(22102),	-- Vest of The Five Thunders
+				i(227397, {	-- Relief's Helm and Chestpiece Set
+					-- Restoration
+					i(227013),	-- Crown of The Five Thunders
+					i(227016),	-- Tunic of The Five Thunders
+				}),
+				i(227398, {	-- Eruption's Helm and Chestpiece Set
+					-- Elemental
+					i(227002),	-- Coif of The Five Thunders
+					i(227004),	-- Vest of The Five Thunders
+				}),
+				i(227399, {	-- Impact's Helm and Chestpiece Set
+					-- Enhancement DPS
+					i(227021),	-- Face of The Five Thunders
+					i(227024),	-- Chain of The Five Thunders
+				}),
 			},
 		}),
 	}),
 	cl(WARLOCK, {
 		{	-- An Earnest Proposition
-			allianceQuestData = q(8911, {	-- An Earnest Proposition [A]
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+			allianceQuestData = q(84153, {	-- An Earnest Proposition [A]
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 				maps = { MAP.WINTERSPRING, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
@@ -1016,9 +1253,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					}),
 				},
 			}),
-			hordeQuestData = q(8919, {	-- An Earnest Proposition [H]
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+			hordeQuestData = q(84161, {	-- An Earnest Proposition [H]
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 				maps = { MAP.SILITHUS, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				groups = {
 					objective(1, {	-- 0/15 Silithus Venom Sample
@@ -1033,21 +1270,26 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					}),
 				},
 			}),
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARLOCK },
 			cost = {
 				{ "i", 16703, 1 },	-- Dreadmist Bracers
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
-			groups = { i(22071) },	-- Deathmist Bracers
+			groups = {
+				i(226907),	-- Deathmist Bracers
+			},
 		},
 		{	-- Anthion's Parting Words
-			allianceQuestData = q(8958),	-- Anthion's Parting Words [A]
-			hordeQuestData = q(9021),	-- Anthion's Parting Words [H]
+			allianceQuestData = q(84185),	-- Anthion's Parting Words [A]
+			hordeQuestData = q(84193),	-- Anthion's Parting Words [H]
 			qg = 16016,	-- Anthion Harmon
+			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
 			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARLOCK },
 			cost = {
 				{ "i", 16704, 1 },	-- Dreadmist Sandals
@@ -1056,23 +1298,27 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22076),	-- Deathmist Sandals
-				i(22072),	-- Deathmist Leggings
-				i(22073),	-- Deathmist Mantle
+				i(227379, {	-- Corrupted Boots, Legs, and Shoulders Set
+					-- Ranged DPS
+					i(226908),	-- Deathmist Sandals
+					i(226910),	-- Deathmist Leggings
+					i(226912),	-- Deathmist Mantle
+				}),
 			},
 		},
 		{	-- Just Compensation
-			allianceQuestData = q(8936, {	-- Just Compensation [A]
+			allianceQuestData = q(84169, {	-- Just Compensation [A]
 				sourceQuest = 8977,	-- Return to Deliana
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 			}),
-			hordeQuestData = q(8943, {	-- Just Compensation [H]
+			hordeQuestData = q(84177, {	-- Just Compensation [H]
 				sourceQuest = 8978,	-- Return to Mokvar
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			}),
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARLOCK },
 			cost = {
 				{ "i", 16702, 1 },	-- Dreadmist Belt
@@ -1080,25 +1326,30 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22070),	-- Deathmist Belt
-				i(22077),	-- Deathmist Wraps
+				i(227354, {	-- Corrupted Gloves and Belt Set
+					-- Ranged DPS
+					i(226918),	-- Deathmist Wraps
+					i(226905),	-- Deathmist Belt
+				}),
+				i(226911),	-- Deathmist Wraps
 			},
 		},
 		{	-- Saving the Best for Last
-			allianceQuestData = q(9005, {	-- Saving the Best for Last [A]
+			allianceQuestData = q(84201, {	-- Saving the Best for Last [A]
 				sourceQuest = 8997,	-- Back to the Beginning [ALLIANCE]
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 			}),
-			hordeQuestData = q(9012, {	-- Saving the Best for Last [H]
+			hordeQuestData = q(84209, {	-- Saving the Best for Last [H]
 				sourceQuest = 8998,	-- Back to the Beginning [HORDE]
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			}),
 			maps = {
 				MAP.SCHOLOMANCE,
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARLOCK },
 			cost = {
 				{ "i", 16698, 1 },	-- Dreadmist Mask
@@ -1106,16 +1357,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(22074),	-- Deathmist Mask
-				i(22075),	-- Deathmist Robe
+				i(227401, {	-- Corrupted Helm and Chestpiece Set
+					-- Ranged DPS
+					i(226909),	-- Deathmist Mask
+					i(226906),	-- Deathmist Robe
+				}),
 			},
 		},
 	}),
 	cl(WARRIOR, {
 		{	-- An Earnest Proposition
-			allianceQuestData = q(8912, {	-- An Earnest Proposition [A]
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+			allianceQuestData = q(84154, {	-- An Earnest Proposition [A]
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 				maps = { MAP.WINTERSPRING, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
@@ -1123,9 +1377,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					}),
 				},
 			}),
-			hordeQuestData = q(8920, {	-- An Earnest Proposition [H]
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+			hordeQuestData = q(84162, {	-- An Earnest Proposition [H]
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 				maps = { MAP.SILITHUS, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				groups = {
 					objective(1, {	-- 0/15 Silithus Venom Sample
@@ -1140,18 +1394,23 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					}),
 				},
 			}),
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARRIOR },
 			cost = {
 				{ "i", 16735, 1 },	-- Bracers of Valor
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
-			groups = { i(21996) },	-- Bracers of Heroism
+			groups = {
+				i(226865),	-- Wristguards of Heroism
+				i(226863),	-- Bracers of Heroism
+			},
 		},
 		{	-- Anthion's Parting Words
-			allianceQuestData = q(8959),	-- Anthion's Parting Words [A]
-			hordeQuestData = q(9022),	-- Anthion's Parting Words [H]
+			allianceQuestData = q(84186),	-- Anthion's Parting Words [A]
+			hordeQuestData = q(84194),	-- Anthion's Parting Words [H]
 			qg = 16016,	-- Anthion Harmon
+			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
 			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
 			maps = {
@@ -1159,6 +1418,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.STRATHOLME,
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARRIOR },
 			cost = {
 				{ "i", 16734, 1 },	-- Boots of Valor
@@ -1167,26 +1427,36 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(21995),	-- Boots of Heroism
-				i(22000),	-- Legplates of Heroism
-				i(22001),	-- Spaulders of Heroism
+				i(227381, {	-- Immoveable Boots, Legs, and Shoulders Set
+					-- Tank
+					i(226871),	-- Sabatons of Heroism
+					i(226868),	-- Legguards of Heroism
+					i(226867),	-- Pauldrons of Heroism
+				}),
+				i(227382, {	-- Unstoppable Boots, Legs, and Shoulders Set
+					-- Melee DPS
+					i(226857),	-- Battleboots of Heroism
+					i(226859),	-- Legplates of Heroism
+					i(226858),	-- Spaulders of Heroism
+				}),
 			},
 		},
 		{	-- Just Compensation
-			allianceQuestData = q(8937, {	-- Just Compensation [A]
+			allianceQuestData = q(84170, {	-- Just Compensation [A]
 				sourceQuest = 8977,	-- Return to Deliana
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 			}),
-			hordeQuestData = q(8944, {	-- Just Compensation [H]
+			hordeQuestData = q(84178, {	-- Just Compensation [H]
 				sourceQuest = 8978,	-- Return to Mokvar
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			}),
 			maps = {
 				MAP.STRATHOLME,
 				MAP.BLACKROCK_SPIRE,
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARRIOR },
 			cost = {
 				{ "i", 16736, 1 },	-- Belt of Valor
@@ -1194,20 +1464,28 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			lvl = 58,
 			groups = {
-				i(21994),	-- Belt of Heroism
-				i(21998),	-- Gauntlets of Heroism
+				i(227356, {	-- Immoveable Gloves and Belt Set
+					-- Protection
+					i(226870),	-- Handguards of Heroism
+					i(226866),	-- Waistguard of Heroism
+				}),
+				i(227357, {	-- Unstoppable Gloves and Belt Set
+					-- Melee DPS
+					i(226861),	-- Gauntlets of Heroism
+					i(226864),	-- Belt of Heroism
+				}),
 			},
 		},
 		{	-- Saving the Best for Last
-			allianceQuestData = q(9006, {	-- Saving the Best for Last [A]
+			allianceQuestData = q(84202, {	-- Saving the Best for Last [A]
 				sourceQuest = 8997,	-- Back to the Beginning [ALLIANCE]
-				qg = 16013,	-- Deliana
-				coord = { 43.5, 52.6, MAP.IRONFORGE },
+				qg = 230319,	-- Deliana
+				coord = { 43.5, 52.5, MAP.IRONFORGE },
 			}),
-			hordeQuestData = q(9013, {	-- Saving the Best for Last [H]
+			hordeQuestData = q(84210, {	-- Saving the Best for Last [H]
 				sourceQuest = 8998,	-- Back to the Beginning [HORDE]
-				qg = 16012,	-- Mokvar
-				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
+				qg = 230317,	-- Mokvar
+				coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			}),
 			maps = {
 				MAP.SCHOLOMANCE,
@@ -1217,11 +1495,20 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				{ "i", 16731, 1 },	-- Helm of Valor
 				{ "i", 16730, 1 },	-- Breastplate of Valor
 			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARRIOR },
 			lvl = 58,
 			groups = {
-				i(21999),	-- Helm of Heroism
-				i(21997),	-- Breastplate of Heroism
+				i(227403, {	-- Immoveable Helm and Chestpiece Set
+					-- Protection
+					i(226869),	-- Faceguard of Heroism
+					i(226872),	-- Chestguard of Heroism
+				}),
+				i(227404, {	-- Unstoppable Helm and Chestpiece Set
+					-- Melee DPS
+					i(226860),	-- Crown of Heroism
+					i(226862),	-- Breastplate of Heroism
+				}),
 			},
 		},
 	}),
@@ -1251,17 +1538,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 		{	-- A Supernatural Device
 			allianceQuestData = q(8922, {	-- A Supernatural Device [A]
 				sourceQuests = {
-					8905,	-- An Earnest Proposition [DRUID]
-					8906,	-- An Earnest Proposition [HUNTER]
-					8907,	-- An Earnest Proposition [MAGE]
-					8908,	-- An Earnest Proposition [PALADIN]
-					8909,	-- An Earnest Proposition [PRIEST]
-					8910,	-- An Earnest Proposition [ROGUE]
+					84147,	-- An Earnest Proposition [DRUID]
+					84148,	-- An Earnest Proposition [HUNTER]
+					84149,	-- An Earnest Proposition [MAGE]
+					84150,	-- An Earnest Proposition [PALADIN]
+					84151,	-- An Earnest Proposition [PRIEST]
+					84152,	-- An Earnest Proposition [ROGUE]
 					-- #if AFTER TBC
 					97447,	-- An Earnest Proposition [SHAMAN]
 					-- #endif
-					8911,	-- An Earnest Proposition [WARLOCK]
-					8912,	-- An Earnest Proposition [WARRIOR]
+					84153,	-- An Earnest Proposition [WARLOCK]
+					84154,	-- An Earnest Proposition [WARRIOR]
 				},
 				qg = 16013,	-- Deliana
 				qi = 21985,	-- Sealed Blood Container
@@ -1269,17 +1556,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			}),
 			hordeQuestData = q(8923, {	-- A Supernatural Device [H]
 				sourceQuests = {
-					8913,	-- An Earnest Proposition [DRUID]
-					8914,	-- An Earnest Proposition [HUNTER]
-					8915,	-- An Earnest Proposition [MAGE]
+					84155,	-- An Earnest Proposition [DRUID]
+					84156,	-- An Earnest Proposition [HUNTER]
+					84157,	-- An Earnest Proposition [MAGE]
 					-- #if AFTER TBC
 					97411,	-- An Earnest Proposition [PALADIN]
 					-- #endif
-					8916,	-- An Earnest Proposition [PRIEST]
-					8917,	-- An Earnest Proposition [ROGUE]
-					8918,	-- An Earnest Proposition [SHAMAN]
-					8919,	-- An Earnest Proposition [WARLOCK]
-					8920,	-- An Earnest Proposition [WARRIOR]
+					84158,	-- An Earnest Proposition [PRIEST]
+					84159,	-- An Earnest Proposition [ROGUE]
+					84160,	-- An Earnest Proposition [SHAMAN]
+					84161,	-- An Earnest Proposition [WARLOCK]
+					84162,	-- An Earnest Proposition [WARRIOR]
 				},
 				qg = 16012,	-- Mokvar
 				qi = 22382,	-- Sealed Venom Container
@@ -1328,14 +1615,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 		{	-- Bodley's Unfortunate Fate
 			allianceQuestData = q(8960, {	-- Bodley's Unfortunate Fate [A]
 				sourceQuests = {
-					8951,	-- Anthion's Parting Words [ALLIANCE]
-					8952,	-- Anthion's Parting Words [ALLIANCE]
-					8953,	-- Anthion's Parting Words [ALLIANCE]
-					8954,	-- Anthion's Parting Words [ALLIANCE]
-					8955,	-- Anthion's Parting Words [ALLIANCE]
-					8956,	-- Anthion's Parting Words [ALLIANCE]
-					8958,	-- Anthion's Parting Words [ALLIANCE]
-					8959,	-- Anthion's Parting Words [ALLIANCE]
+					84179,	-- Anthion's Parting Words [ALLIANCE]
+					84180,	-- Anthion's Parting Words [ALLIANCE]
+					84181,	-- Anthion's Parting Words [ALLIANCE]
+					84182,	-- Anthion's Parting Words [ALLIANCE]
+					84183,	-- Anthion's Parting Words [ALLIANCE]
+					84184,	-- Anthion's Parting Words [ALLIANCE]
+					84185,	-- Anthion's Parting Words [ALLIANCE]
+					84186,	-- Anthion's Parting Words [ALLIANCE]
 					-- #if AFTER TBC
 					97449,	-- Anthion's Parting Words [ALLIANCE]
 					-- #endif
@@ -1345,14 +1632,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			}),
 			hordeQuestData = q(9032, {	-- Bodley's Unfortunate Fate [H]
 				sourceQuests = {
-					9016,	-- Anthion's Parting Words [HORDE]
-					9017,	-- Anthion's Parting Words [HORDE]
-					9018,	-- Anthion's Parting Words [HORDE]
-					9019,	-- Anthion's Parting Words [HORDE]
-					9020,	-- Anthion's Parting Words [HORDE]
-					8957,	-- Anthion's Parting Words [HORDE]
-					9021,	-- Anthion's Parting Words [HORDE]
-					9022,	-- Anthion's Parting Words [HORDE]
+					84187,	-- Anthion's Parting Words [HORDE]
+					84188,	-- Anthion's Parting Words [HORDE]
+					84189,	-- Anthion's Parting Words [HORDE]
+					84190,	-- Anthion's Parting Words [HORDE]
+					84191,	-- Anthion's Parting Words [HORDE]
+					84192,	-- Anthion's Parting Words [HORDE]
+					84193,	-- Anthion's Parting Words [HORDE]
+					84194,	-- Anthion's Parting Words [HORDE]
 					-- #if AFTER TBC
 					97413,	-- Anthion's Parting Words [HORDE]
 					-- #endif
@@ -1561,14 +1848,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 		{	-- In Search of Anthion
 			allianceQuestData = q(8929, {	-- In Search of Anthion [A]
 				sourceQuests = {
-					8926,	-- Just Compensation [ALLIANCE]
-					8931,	-- Just Compensation [ALLIANCE]
-					8932,	-- Just Compensation [ALLIANCE]
-					8933,	-- Just Compensation [ALLIANCE]
-					8934,	-- Just Compensation [ALLIANCE]
-					8935,	-- Just Compensation [ALLIANCE]
-					8936,	-- Just Compensation [ALLIANCE]
-					8937,	-- Just Compensation [ALLIANCE]
+					84163,	-- Just Compensation [ALLIANCE]
+					84164,	-- Just Compensation [ALLIANCE]
+					84165,	-- Just Compensation [ALLIANCE]
+					84166,	-- Just Compensation [ALLIANCE]
+					84167,	-- Just Compensation [ALLIANCE]
+					84168,	-- Just Compensation [ALLIANCE]
+					84169,	-- Just Compensation [ALLIANCE]
+					84170,	-- Just Compensation [ALLIANCE]
 					-- #if AFTER TBC
 					97448,	-- Just Compensation [ALLIANCE]
 					-- #endif
@@ -1578,14 +1865,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			}),
 			hordeQuestData = q(8930, {	-- In Search of Anthion [H]
 				sourceQuests = {
-					8927,	-- Just Compensation [HORDE]
-					8938,	-- Just Compensation [HORDE]
-					8939,	-- Just Compensation [HORDE]
-					8940,	-- Just Compensation [HORDE]
-					8941,	-- Just Compensation [HORDE]
-					8942,	-- Just Compensation [HORDE]
-					8943,	-- Just Compensation [HORDE]
-					8944,	-- Just Compensation [HORDE]
+					84171,	-- Just Compensation [HORDE]
+					84172,	-- Just Compensation [HORDE]
+					84173,	-- Just Compensation [HORDE]
+					84174,	-- Just Compensation [HORDE]
+					84175,	-- Just Compensation [HORDE]
+					84176,	-- Just Compensation [HORDE]
+					84177,	-- Just Compensation [HORDE]
+					84178,	-- Just Compensation [HORDE]
 					-- #if AFTER TBC
 					97412,	-- Just Compensation [HORDE]
 					-- #endif
