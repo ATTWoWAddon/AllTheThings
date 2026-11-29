@@ -6,10 +6,9 @@ local L = app.L
 -- Encapsulates the functionality for handling and checking Cost information
 
 -- Global locals
-local rawget, pairs, type,math_min,wipe
-	= rawget, pairs, type,math.min,wipe
-local PlayerHasToy
-	= PlayerHasToy
+---@type function,function,function,function,function,function
+local rawget,pairs,type,math_min,wipe,PlayerHasToy
+	= rawget,pairs,type,math.min,wipe,PlayerHasToy
 
 -- WoW API Cache
 ---@type function
@@ -71,6 +70,7 @@ local function PrintDebug(id, ...)
 	end
 end
 
+local GroupFilledWithMissingCollectibles = {}
 -- Function which returns if a Thing has a cost based on a given 'ref' Thing, which has been previously determined as a
 -- possible collectible. The return value indicates the collectibility
 -- nil - Already collected or not available to obtain
@@ -123,15 +123,36 @@ local function CheckCollectible(ref, costid)
 	end
 	-- NPC/Sym are Filler checks
 	if not ref.__FillGroups then
-		local clone = CreateObject(ref, true)
-		FillGroups(clone, CostLinkedFillOptions)
-		if clone.g then
-			-- PrintDebug(costid, "Check filled cost",RefSearch)
-			return CheckCollectible(clone, costid)
+		local hasFilledCollectibles = rawget(GroupFilledWithMissingCollectibles, ref.hash)
+		-- app.PrintDebug("need fill check",ref.hash,hasFilledCollectibles)
+		if hasFilledCollectibles ~= nil then
+			-- app.PrintDebug("skipped duplicate fill",hasFilledCollectibles,ref.hash,app.UniqueCounter.DupeCostFill)
+			return hasFilledCollectibles
+		else
+			return GroupFilledWithMissingCollectibles[ref]
 		end
 	end
 end
 app.CheckCollectible = CheckCollectible;
+-- hook a metatable on the group filled cache to determine the results for a given group
+-- we will wipe this table on every start/end of the Cost filler
+setmetatable(GroupFilledWithMissingCollectibles, { __index = function(t,ref)
+	-- app.PrintDebug("fill check",ref.hash)
+	local hash = ref.hash
+	t[hash] = false
+	local hasFilledCollectibles
+	local clone = CreateObject(ref, true)
+	FillGroups(clone, CostLinkedFillOptions)
+	if clone.g then
+		hasFilledCollectibles = CheckCollectible(clone)
+		-- app.PrintDebug("fill.g",ref.hash,hasFilledCollectibles)
+	end
+	if hasFilledCollectibles then
+		-- app.PrintDebug("GroupFilledWithMissingCollectibles",ref.hash,hasFilledCollectibles)
+		t[hash] = hasFilledCollectibles
+	end
+	return hasFilledCollectibles
+end})
 local ItemUnboundSetting, Filters_ItemUnbound
 -- Contains the functions to return if the CheckCollectible return value is acceptable under the current conditions
 -- 1 - Available to collect based on current Filtering
@@ -481,6 +502,7 @@ local function CostCalcStart()
 	if app.Debugging then
 		app.print("Cost Updates Starting...")
 	end
+	wipe(GroupFilledWithMissingCollectibles)
 end
 local function CostCalcComplete()
 	if app.Debugging then
@@ -492,6 +514,8 @@ local function CostCalcComplete()
 			app.UpdateRunner.Run(window.Update, window, true)
 		end
 	end
+	wipe(GroupFilledWithMissingCollectibles)
+	app.HandleEvent("OnCostCalcComplete")
 end
 
 local function UpdateCosts()
