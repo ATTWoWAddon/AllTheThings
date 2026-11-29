@@ -165,6 +165,74 @@ IDs against the character's saves. [MapDifficulty schema][difficulty-schema] ·
 | [`GroupFinderActivity`][activity-schema] | A premade group activity, which can refer to an area, map, difficulty, or challenge mode. | The Raid Assistant checks the player's active listing and can remove it through `C_LFGList`. It needs only the listing state for that action. [Raid Assistant][lfg-list] |
 | [`MapChallengeMode`][challenge-schema] | A challenge-mode entry with its own ID and a physical `MapID`. | ATT's unit tooltip checks whether a challenge is active via `C_ChallengeMode.IsChallengeModeActive()` or difficulty 8. [Challenge check][challenge-active] |
 
+## Proposed encounter keys and loot placement
+
+Under this proposal, `DungeonEncounter.ID` would identify the fight,
+`Map.ID` its physical location, and `JournalEncounter.ID` an optional
+guide entry. Existing `e(713)` records and `journal:1` links would keep
+their journal-ID meaning. On clients without a working Dungeon Journal,
+ATT could still show the fight, its NPC or object, and its loot using
+`dungeonEncounterID`. Opening the guide would require a usable journal link.
+[Current encounter shortcut][encounter-shortcut] · [Journal link lookup][journal-link] ·
+[Encounter fallback][encounter-fallback]
+
+The Parser would import the two tables from the **same WoW flavour and
+exact client build**. Together these identify a snapshot. Each row ID is
+keyed within that snapshot. The current Wago loader reads table and locale
+from the filename and keeps rows by ID, so the two inputs would need to be
+selected before that cache combines files. [Wago input selection][wago-input] ·
+[Wago row cache][wago-row]
+
+| Snapshot table | Row key | Fields used for the lookup |
+| --- | --- | --- |
+| `DungeonEncounter` | `ID` | `MapID`, `DifficultyID` |
+| `JournalEncounter` | `ID` | `JournalInstanceID`, `DungeonEncounterID` where available |
+
+Where the field exists, the direct foreign key is
+`JournalEncounter.DungeonEncounterID → DungeonEncounter.ID`. The Parser
+would check that the target row exists, then index the journal rows by
+battle ID. That reverse index must permit multiple entries.
+[JournalEncounter schema][journal-encounter] · [Early Burning Crusade Classic layout][journal-old-layout]
+
+| Journal rows for a fight | Proposed ATT behaviour |
+| --- | --- |
+| None, or the build lacks the field | Keep the fight and its loot available with the journal link unset. |
+| One | Use the link when the entry applies to the instance and difficulty of this ATT node. Check an explicit author-supplied link against the same snapshot and report conflicts. |
+| Several | Keep the candidates. Link a variant when its source or verified difficulty identifies one entry. Leave the parent fight's link unset while the choice is ambiguous. |
+
+ATT's existing instance and difficulty nodes would place each fight in the
+loot tree. The same battle ID could appear at several difficulties. Within
+each difficulty, shared drops would appear once, and exclusive items would
+stay under the relevant NPC or other variant. Journal loot rows could help
+check these authored sources. A missing `JournalItemXDifficulty` row leaves
+the item's difficulty coverage undetermined by that lookup.
+
+For **Garalon**, a third-party export of Retail **10.1.7.51187** shows
+journal entry **713** pointing to battle **1463** on map **1009**. The same
+export assigns item **86830** to difficulty **7** and item **86963** to
+difficulties **5** and **6** for that journal entry. ATT would keep each
+item under its applicable difficulty even though the battle ID is shared.
+[Garalon journal row][garalon-journal-row] · [Battle row][garalon-battle-row] ·
+[Journal loot rows][garalon-loot-rows] · [Loot difficulties][garalon-loot-difficulties]
+
+For **Cache of Madness**, the same export has four journal entries
+(**177–180**) pointing to battle **788**. The battle row has `MapID = 309`,
+while the journal entries' parent, `JournalInstance 76`, has `MapID = 859`.
+The import would retain the direct links and both map values, and flag
+the mismatch before assigning a fight to an ATT location. Confirming which
+ID a client reports during the encounter on map **859** requires an in-game
+event capture. [Four journal rows][madness-journal-rows] ·
+[Battle row][madness-battle-row] · [Parent journal instance][madness-instance-row]
+
+ATT already separates the original raid on map **309** from the revamped
+dungeon on map **859**. In the dungeon, the common drops group contains
+item **69630** once for all four bosses. Item **69635** belongs under
+Gri'lek (NPC **52258**, journal entry **177**). In the original raid,
+Gri'lek is NPC **15082** and drops
+item **19939**. The proposed battle key would leave those items at their
+existing instance, difficulty, and variant nodes. [Instance mappings][zg-maps] ·
+[Shared and variant dungeon drops][madness-dungeon-loot] · [Raid drops][madness-raid-loot]
+
 ## UI maps, area names, and the Mini List
 
 A coordinate's map identifies the UI view in which its X and Y values make
@@ -327,3 +395,18 @@ used above.
 [journal-origin]: https://worldofwarcraft.blizzard.com/en-us/news/2943357/42-dungeon-journal-preview
 [cata-guide]: https://worldofwarcraft.blizzard.com/en-us/news/24095666
 [forever-interview]: https://www.mmorpg.com/interviews/blizzcon-2026-interview-chatting-wow-forevers-campsites-horizontal-progression-and-more-with-blizzard-2000138932-30
+[encounter-shortcut]: ../.contrib/.db/shared/functions/Shortcuts.lua#L2116
+[journal-link]: ../src/Modules/Search.lua#L73
+[wago-input]: ../.contrib/src/Parser/DB/WagoData.cs#L160
+[wago-row]: ../.contrib/src/Parser/DB/WagoData.cs#L1225
+[journal-old-layout]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/JournalEncounter.dbd#L17-L35
+[garalon-journal-row]: https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51187/csv/journalencounter.csv#L391
+[garalon-battle-row]: https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51187/csv/dungeonencounter.csv#L427
+[garalon-loot-rows]: https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51187/csv/journalencounteritem.csv#L3241-L3246
+[garalon-loot-difficulties]: https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51187/csv/journalitemxdifficulty.csv#L6003-L6009
+[madness-journal-rows]: https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51187/csv/journalencounter.csv#L61-L64
+[madness-battle-row]: https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51187/csv/dungeonencounter.csv#L221
+[madness-instance-row]: https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51187/csv/journalinstance.csv#L17
+[zg-maps]: ../.contrib/.db/standard/00%20-%20DB/InstanceDB.lua#L35
+[madness-dungeon-loot]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/04%20-%20Cataclysm/2%20-%20Dungeons/Zul%27Gurub.lua#L771
+[madness-raid-loot]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/1.7%20Zul%27Gurub.lua#L1216
