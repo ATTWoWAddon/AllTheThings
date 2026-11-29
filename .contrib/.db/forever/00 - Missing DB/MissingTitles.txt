@@ -1,6 +1,5 @@
 1.60.1.69876
 title(0),	-- %s the Blacksmith
-title(1),	-- %s of the Magram
 title(2),	-- %s of the Gelkis
 title(3),	-- %s the Alchemist
 title(4),	-- %s the Enchanter

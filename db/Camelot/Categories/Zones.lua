@@ -2308,7 +2308,8 @@ exp(607,{
 crit(1376,{achID=848,id=1})})}),
 h(-31,{
 faction(92,{icon=134151,maxReputation={93,9000},minReputation={92,9000},OnTooltip=_.OnTooltipDB.ForDesolaceCentaurs}),
-faction(93,{icon=134151,maxReputation={92,9000},minReputation={93,9000},OnTooltip=_.OnTooltipDB.ForDesolaceCentaurs})}),
+faction(93,{icon=134151,maxReputation={92,9000},minReputation={93,9000},OnTooltip=_.OnTooltipDB.ForDesolaceCentaurs,g={
+title(1,{awp=16001})}})}),
 h(-32,{
 fp(37,{coords={
 [1443]={{64.7,10.5}}},crs={6706},r=2}),
@@ -2445,7 +2446,7 @@ q(92812,{awp=16001,coords={
 [1443]={{35.6,92}}},qgs={253140},repeatable=1,g={
 qo(1,{providers={{"i",254432}}})}}),
 q(92811,{awp=16001,coords={
-[1443]={{66.2,79.4}}},qgs={253139},r=2,g={
+[1443]={{66.2,79.4}}},qgs={253139},r=2,repeatable=1,g={
 qo(1,{providers={{"i",254432}}})}}),
 q(5421,{coords={
 [1443]={{22.4,73}}},cost={{"i",13545,5}},description="You must be on the quest 'Catch of the Day' to accept this quest. It becomes unavailable after you turn in that quest as well.\n\nConsideration: You can make 55s for every 5 Shellfish you turn in and sell the fish on the AH. Up to you if your time is worth more or not. On densely populated servers, probably not a good idea.",lvl=25,qgs={11317},r=1,repeatable=1,g={
