@@ -72,13 +72,9 @@ areas), and `AreaPOI` (points of interest) for all six. Of these builds,
 
 **Sha of Anger** shows why an outdoor boss can have a `DungeonEncounter` row.
 In Mists, battle **1564** is on physical map **870** (Pandaria). On that map,
-area **5841** is assigned to UiMap **379** (Kun-Lai Summit). Journal encounter
-**691** uses that view, but its `DungeonEncounterID` is **0**. Its parent,
-journal instance **322** (Pandaria), lists map **996**. ATT places `e(691)`
-at a Kun-Lai Summit coordinate and supplies NPC **60491**.
-[Battle rows][mists-battles] · [Zone assignment][sha-assignment] ·
-[Journal encounters][mists-journal] · [Journal instances][mists-instances] ·
-[ATT world boss data][sha-att]
+area **5841** is assigned to UiMap **379** (Kun-Lai Summit). ATT places
+`e(691)` at a coordinate on that view and supplies NPC **60491**.
+[Battle rows][mists-battles] · [Zone assignment][sha-assignment] · [ATT world boss data][sha-att]
 
 ### Dungeons and raids
 
@@ -128,7 +124,7 @@ All 331 store **0** in that field. [Mists journal encounters][mists-journal] ·
 | --- | --- |
 | **Unique in both directions** | The 99 links reach 94 distinct battles. **91** of those battles resolve to exactly one journal row. For example, Deadmines journal entry **89** → Glubtok battle **1064**, and filtering journal rows by **1064** returns only **89**. |
 | **Several journal entries for one battle** | Battle **788** returns journal entries **177–180** (Cache of Madness). In End Time, **1268** (Second Echo) returns **283, 285**, and **1269** (First Echo) returns **323, 340**. Each journal row has one direct target. |
-| **No direct link** | Garalon's journal entry **713** stores **0**, although battle **1463** exists on map **1009**. Sha of Anger's **691** likewise stores **0**. In Retail **12.1.5.70961**, Garalon's **713** explicitly points to **1463**. [Retail journal encounters][retail-journal] |
+| **No direct link** | Garalon's journal entry **713** stores **0**, although battle **1463** exists on map **1009**. Sha of Anger's **691** likewise stores **0**. |
 
 A direct link establishes the stored relationship. In Mists the four Cache
 of Madness entries reference battle **788** on map **309**, while their
@@ -136,6 +132,66 @@ journal instance **76** is on map **859**. There is also a separate battle
 **1188** named *Cache of Madness* on **859**. Verifying which ID the game
 reports during that fight requires an encounter event from the relevant
 client. [Mists battles][mists-battles] · [Mists journal instances][mists-instances]
+
+#### Following map records when the Mists link is zero
+
+A map can narrow the search for a fight. In **5.5.4.71089**, take the
+physical maps from the journal encounter's parent `JournalInstance.MapID`
+and from the `UiMapAssignment` rows for its `UiMapID`. Keep battles on any
+of those maps whose English `Name_lang` exactly matches the journal name.
+To check the reverse direction, apply the same rule to all **430** journal
+rows and collect the ones that select the battle. The result is a set of
+inferred candidates. [Journal encounters][mists-journal] ·
+[Journal instances][mists-instances] · [Journal map locations][mists-map-locations] ·
+[Map assignments][mists-assignments] · [Battles][mists-battles]
+
+| Journal entry | What the map records establish | What the exact name selects |
+| --- | --- | --- |
+| **713 Garalon** | Parent journal instance **330** gives map **1009**. `JournalEncounterXMapLoc` row **1797** places the encounter on UiMap **475**, whose seven assignments all give **1009**. This map contains six battle rows and leads back to six journal rows. | **1463** forward, **713** in reverse. Garalon is also third when each group of six is sorted by its own `OrderIndex`. [Seven assignments][garalon-assignments] |
+| **691 Sha of Anger** | Map location row **1825** gives UiMap **379**. Assignment **42228** gives map **870**, with four battle rows and eight journal rows that reach it through a UI view. The parent journal instance **322** adds four battles on map **996**. | **1564** forward, **691** in reverse. Only the UI map reaches the outdoor fight. [Zone assignment][sha-assignment] |
+
+The creature records identify the actor for Sha of Anger. Journal creature
+row **1316** gives display **41448**, which NPC **60491** uses. This build's
+`DungeonEncounter` has no NPC or display ID column to join on. All journal
+sections for both bosses also have `SpellID = 0`. [Journal creatures][mists-journal-creatures] ·
+[Creatures][mists-creatures] · [Journal sections][mists-sections] · [Battle columns][mists-battles]
+
+Of the **331** journal rows with a zero battle reference, **302** have one
+candidate in each direction under the name and map rule. **4** have one
+forward candidate that several journal rows share, **2** have multiple
+forward candidates, and **23** have none. Applying the rule to the **99**
+rows with a known direct link gives **79** pairs unique in both directions.
+Of these, **75** agree with the stored link and **4** conflict. The other
+**20** yield no candidate. For example, journal entry **118** (Lockmaw)
+stores **1053**. The exact name on map **755** selects battle **1054**.
+Keep inferred candidates separate from direct links, even when the candidate
+is unique in both directions. Record disagreements for verification.
+[Mists journal encounters][mists-journal] · [Mists battles][mists-battles]
+
+### Retail coverage in both directions
+
+In Retail **12.1.5.70961**, the forward lookup reads a journal row's
+`DungeonEncounterID`. The reverse lookup collects *all* journal rows whose
+field matches a given battle ID. [Retail journal encounters][retail-journal] ·
+[Retail battles][retail-battles]
+
+| Direction | Rows with a direct match | Remaining rows |
+| --- | --- | --- |
+| Journal → battle | **1,103 of 1,161 (95.0%)** have a nonzero reference, and every target exists. | **58** store zero. |
+| Battle → journal | **1,086 of 1,358 (80.0%)** have at least one reference. **1,074** resolve to one journal row and **12** to several. | **272** have no journal reference. |
+
+The **1,358** battle rows include outdoor maps and scenarios. Restricting
+the count to dungeons and raids (`Map.InstanceType` **1** or **2**) leaves
+**1,148** battle rows, of which **80** have no journal reference. [Retail maps][retail-maps] ·
+[Retail battles][retail-battles]
+
+Garalon **713 ↔ 1463** is a unique direct match in Retail. Sha of Anger's
+journal entry **691** still stores **0**, and battle **1564** has no journal
+reference. Cache of Madness battle **788** on map **309** returns journal
+entries **177–180**, whose parent instance **76** is on map **859**. Battle
+**1188** on **859** has no journal reference. An encounter event on that
+map would establish which ID the client reports at runtime. [Retail journal encounters][retail-journal] ·
+[Retail journal instances][retail-instances] · [Retail battles][retail-battles]
 
 ## Instance identity, names, and lockouts
 
@@ -551,3 +607,11 @@ used above.
 [mists-diff]: https://wago.tools/db2/Difficulty/csv?build=5.5.4.71089
 [tbc-map-diff]: https://wago.tools/db2/MapDifficulty/csv?build=2.5.6.70577
 [titan-map-diff]: https://wago.tools/db2/MapDifficulty/csv?build=3.80.2.70522
+[garalon-assignments]: ../.contrib/.db/standard/.config/.wago/05%20-%20Mists%20of%20Pandaria/UiMapAssignment.5.5.4.71089.csv#L3137-L3143
+[mists-assignments]: https://wago.tools/db2/UiMapAssignment/csv?build=5.5.4.71089
+[mists-map-locations]: https://wago.tools/db2/JournalEncounterXMapLoc/csv?build=5.5.4.71089
+[mists-journal-creatures]: https://wago.tools/db2/JournalEncounterCreature/csv?build=5.5.4.71089
+[mists-creatures]: https://wago.tools/db2/Creature/csv?build=5.5.4.71089
+[mists-sections]: https://wago.tools/db2/JournalEncounterSection/csv?build=5.5.4.71089
+[retail-maps]: https://wago.tools/db2/Map/csv?build=12.1.5.70961
+[retail-instances]: https://wago.tools/db2/JournalInstance/csv?build=12.1.5.70961
