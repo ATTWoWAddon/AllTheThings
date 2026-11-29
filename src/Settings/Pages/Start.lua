@@ -25,7 +25,7 @@ local StoredSettings = {
 };
 local MAX_FILTER_ID = 113;	-- 113 = Bags, highest filterID in our Settings
 local Presets = {
-	{ title = L.TITLE_NONE_THINGS, text = L.PRESET_NONE, filters = "all",
+	{ title = L.TITLE_NONE_THINGS, text = L.PRESET_NONE, tracking = "none", filters = "all",
 		on = {
 			"Hide:BoEs", "Filter:ByLevel", "Show:OnlyActiveEvents", "Hide:PvP", "Hide:ChallengeMaster",
 		},
@@ -40,7 +40,7 @@ local Presets = {
 			"CC:SL_COV_VEN",
 		},
 	},
-	{ title = L.TITLE_CORE, text = L.PRESET_CORE, filters = "all",
+	{ title = L.TITLE_CORE, text = L.PRESET_CORE, tracking = "core", filters = "all",
 		on = {
 			"Thing:Transmog", "Thing:Heirlooms", "Thing:Illusions", "Thing:Mounts", "Thing:BattlePets", "Thing:Toys",
 			"Thing:Campsites", "Thing:Decor", "Filter:BoEs", "Show:UnavailablePersonalLoot", "Show:PetBattles",
@@ -54,7 +54,7 @@ local Presets = {
 			"Thing:AzeriteEssences", "Thing:Conduits", "Thing:RuneforgeLegendaries", "Thing:MountMods",
 		},
 	},
-	{ title = L.TITLE_RANKED, text = L.PRESET_RANKED, filters = "all",
+	{ title = L.TITLE_RANKED, text = L.PRESET_RANKED, tracking = "ranked", filters = "all",
 		on = {
 			"Thing:Transmog", "Completionist", "Thing:Heirlooms", "Thing:HeirloomUpgrades", "Thing:Illusions",
 			"Thing:Mounts", "Thing:BattlePets", "Thing:Toys", "Thing:Decor", "Thing:Achievements", "Thing:Quests",
@@ -68,7 +68,7 @@ local Presets = {
 			"Thing:AzeriteEssences", "Thing:Conduits", "Thing:RuneforgeLegendaries", "Thing:MountMods",
 		},
 	},
-	{ title = L.TITLE_INSANE, text = L.PRESET_INSANE, filters = "all",
+	{ title = L.TITLE_INSANE, text = L.PRESET_INSANE, tracking = "insane", filters = "all",
 		on = {
 			"Thing:Transmog", "Thing:Heirlooms", "Thing:HeirloomUpgrades", "Thing:Illusions", "Thing:Mounts",
 			"Thing:BattlePets", "Thing:Toys", "Thing:Campsites", "Thing:Decor", "Thing:Achievements",
@@ -167,13 +167,9 @@ end
 -- Whether everything a preset decides is currently set that way (not counting the item filters)
 local IsPresetActive;
 IsPresetActive = function(preset)
-	if preset.isCustom then
-		-- The presets before it decide what's tracked, the ones after it can be combined with them
-		for _,other in ipairs(Presets) do
-			if other == preset then return true; end
-			if IsPresetActive(other) then return false; end
-		end
-	end
+	-- What's tracked is decided like the mode's name does (Insane, Ranked, ...), so tracking more doesn't matter
+	if preset.tracking then return settings:GetTrackingMode() == preset.tracking; end
+	if preset.isCustom then return not settings:GetTrackingMode(); end
 	if preset.accountMode ~= nil and (settings:Get("AccountMode") or false) ~= preset.accountMode then return false; end
 	if preset.on then
 		for _,key in ipairs(preset.on) do

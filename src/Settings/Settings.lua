@@ -1182,6 +1182,103 @@ local function FormatMode(who, kind, extra)
 	local text = L.MODE_FORMAT:gsub("{(%u+)}", function(key) return parts[key] or ""; end);
 	return Trim((text:gsub("%s+", " ")));
 end
+-- What is tracked, as the mode's name and the Start page's cards see it:
+-- tracking is "none", "only" (one or two Things), "insane", "ranked", "core", "some" (no appearances) or nil
+local function GetTrackingInfo(self)
+	local solo = not app.MODE_DEBUG_OR_ACCOUNT
+	local keyPrefix, thingName, thingActive
+	local insaneTotalCount, insaneCount = 0, 0;
+	local rankedTotalCount, rankedCount = 0, 0;
+	local coreTotalCount, coreCount = 0, 0;
+	local totalThingCount, thingCount, things = 0, 0, {};
+	for key,_ in pairs(GeneralSettingsBase.__index) do
+		keyPrefix, thingName = (":"):split(key)
+		if keyPrefix == "Thing" or keyPrefix == "ExpansionFilter" then
+			totalThingCount = totalThingCount + 1
+			thingActive = settings:Get(key);
+			if thingActive then
+				-- Heirloom Upgrades only count when Heirlooms are enabled
+				-- This prevents the heirloom upgrades and quests locked from being displayed as a mode.
+				-- Only 'Things' in General settings count towards the mode string
+				if (key ~= "Thing:HeirloomUpgrades" or settings:Get("Thing:Heirlooms"))
+					and keyPrefix == "Thing"
+				then
+					thingCount = thingCount + 1
+					things[#things + 1] = thingName
+				end
+				if self.RequiredForInsaneMode[thingName] then
+					insaneTotalCount = insaneTotalCount + 1;
+					insaneCount = insaneCount + 1;
+				end
+				if self.RequiredForRankedMode[thingName] then
+					rankedTotalCount = rankedTotalCount + 1;
+					rankedCount = rankedCount + 1;
+				end
+				if self.RequiredForCoreMode[thingName] then
+					coreTotalCount = coreTotalCount + 1;
+					coreCount = coreCount + 1;
+				end
+			else
+				if self.RequiredForInsaneMode[thingName] then
+					insaneTotalCount = insaneTotalCount + 1;
+				end
+				if self.RequiredForRankedMode[thingName] then
+					rankedTotalCount = rankedTotalCount + 1;
+				end
+				if self.RequiredForCoreMode[thingName] then
+					coreTotalCount = coreTotalCount + 1;
+				end
+			end
+		elseif solo and keyPrefix == "AccountWide"
+			and not settings.ForceAccountWide[thingName]
+			and settings:Get(key)
+			and settings:Get("Thing:"..thingName) then
+			solo = false
+		end
+	end
+	local hasAllInsaneFilters = true
+	if not settings:Get("Profile:DefaultFilters") then
+		if settings:Get("AccountMode") then
+			for filterID, v in pairs(app.EquipmentFilters) do
+				if not settings:GetFilter(filterID) then
+					hasAllInsaneFilters = false
+					break
+				end
+			end
+		else
+			for filterID in pairs(app.Presets[app.Class]) do
+				if not settings:GetFilter(filterID) then
+					hasAllInsaneFilters = false
+					break
+				end
+			end
+		end
+	end
+	local tracking
+	if thingCount == 0 then
+		tracking = "none"
+	elseif thingCount <= 2 then
+		tracking = "only"
+	elseif insaneCount == insaneTotalCount and hasAllInsaneFilters then
+		-- only Insane if not hiding anything!
+		if not settings:NonMode() then tracking = "insane" end
+	elseif rankedCount == rankedTotalCount then
+		-- only Ranked if not hiding anything!
+		if not settings:NonMode() then tracking = "ranked" end
+	elseif coreCount == coreTotalCount then
+		-- only Core if not hiding anything!
+		if not settings:NonMode() then tracking = "core" end
+	elseif not settings:Get("Thing:Transmog") and self.RequiredForInsaneMode.Transmog then
+		tracking = "some"
+	end
+	return tracking, things, solo
+end
+-- The kind of tracking whose card is active on the Start page (none, core, ranked or insane), or nil for Custom
+settings.GetTrackingMode = function(self)
+	if app.MODE_DEBUG then return end
+	local tracking = GetTrackingInfo(self)
+	if tracking == "none" or tracking == "core" or tracking == "ranked" or tracking == "insane" then return tracking end
+end
 settings.GetModeString = function(self)
 	-- who: the character, the account or debug; kind: how appearances are collected; extra: what is tracked
 	local who, kind, extra, suffix = "", "", {}, "";
@@ -1215,103 +1312,18 @@ settings.GetModeString = function(self)
 			who = app.ClassName;
 		end
 
-		local solo = not app.MODE_DEBUG_OR_ACCOUNT
-		local keyPrefix, thingName, thingActive
-		local insaneTotalCount, insaneCount = 0, 0;
-		local rankedTotalCount, rankedCount = 0, 0;
-		local coreTotalCount, coreCount = 0, 0;
-		local totalThingCount, thingCount, things = 0, 0, {};
-		for key,_ in pairs(GeneralSettingsBase.__index) do
-			keyPrefix, thingName = (":"):split(key)
-			if keyPrefix == "Thing" or keyPrefix == "ExpansionFilter" then
-				totalThingCount = totalThingCount + 1
-				thingActive = settings:Get(key);
-				if thingActive then
-					-- Heirloom Upgrades only count when Heirlooms are enabled
-					-- This prevents the heirloom upgrades and quests locked from being displayed as a mode.
-					-- Only 'Things' in General settings count towards the mode string
-					if (key ~= "Thing:HeirloomUpgrades" or settings:Get("Thing:Heirlooms"))
-						and keyPrefix == "Thing"
-					then
-						thingCount = thingCount + 1
-						things[#things + 1] = thingName
-					end
-					if self.RequiredForInsaneMode[thingName] then
-						insaneTotalCount = insaneTotalCount + 1;
-						insaneCount = insaneCount + 1;
-					end
-					if self.RequiredForRankedMode[thingName] then
-						rankedTotalCount = rankedTotalCount + 1;
-						rankedCount = rankedCount + 1;
-					end
-					if self.RequiredForCoreMode[thingName] then
-						coreTotalCount = coreTotalCount + 1;
-						coreCount = coreCount + 1;
-					end
-				else
-					if self.RequiredForInsaneMode[thingName] then
-						insaneTotalCount = insaneTotalCount + 1;
-					end
-					if self.RequiredForRankedMode[thingName] then
-						rankedTotalCount = rankedTotalCount + 1;
-					end
-					if self.RequiredForCoreMode[thingName] then
-						coreTotalCount = coreTotalCount + 1;
-					end
-				end
-			elseif solo and keyPrefix == "AccountWide"
-				and not settings.ForceAccountWide[thingName]
-				and settings:Get(key)
-				and settings:Get("Thing:"..thingName) then
-				solo = false
-			end
-		end
-		local hasAllInsaneFilters = true
-		if not settings:Get("Profile:DefaultFilters") then
-			if settings:Get("AccountMode") then
-				for filterID, v in pairs(app.EquipmentFilters) do
-					if not settings:GetFilter(filterID) then
-						hasAllInsaneFilters = false
-						break
-					end
-				end
-			else
-				for filterID in pairs(app.Presets[app.Class]) do
-					if not settings:GetFilter(filterID) then
-						hasAllInsaneFilters = false
-						break
-					end
-				end
-			end
-		end
-		if thingCount == 0 then
+		local tracking, things, solo = GetTrackingInfo(self)
+		if tracking == "none" then
 			extra[#extra + 1] = L.TITLE_NONE_THINGS;
-		elseif thingCount == 1 then
-			extra[#extra + 1] = things[1] .. L.TITLE_ONLY;
-		elseif thingCount == 2 then
-			extra[#extra + 1] = things[1] .. " + " .. things[2] .. L.TITLE_ONLY;
-		elseif insaneCount == insaneTotalCount and hasAllInsaneFilters then
-			-- only Insane if not hiding anything!
-			if settings:NonMode() then
-				-- don't add Insane :)
-			else
-				extra[#extra + 1] = L.TITLE_INSANE;
-			end
-		elseif rankedCount == rankedTotalCount then
-			-- only Ranked if not hiding anything!
-			if settings:NonMode() then
-				-- don't add Ranked :)
-			else
-				extra[#extra + 1] = L.TITLE_RANKED;
-			end
-		elseif coreCount == coreTotalCount then
-			-- only Core if not hiding anything!
-			if settings:NonMode() then
-				-- don't add Core :)
-			else
-				extra[#extra + 1] = L.TITLE_CORE;
-			end
-		elseif not settings:Get("Thing:Transmog") and self.RequiredForInsaneMode.Transmog then
+		elseif tracking == "only" then
+			extra[#extra + 1] = (things[2] and (things[1] .. " + " .. things[2]) or things[1]) .. L.TITLE_ONLY;
+		elseif tracking == "insane" then
+			extra[#extra + 1] = L.TITLE_INSANE;
+		elseif tracking == "ranked" then
+			extra[#extra + 1] = L.TITLE_RANKED;
+		elseif tracking == "core" then
+			extra[#extra + 1] = L.TITLE_CORE;
+		elseif tracking == "some" then
 			extra[#extra + 1] = L.TITLE_SOME_THINGS;
 		end
 		if solo then
