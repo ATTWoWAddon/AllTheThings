@@ -136,6 +136,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 							hqt(96200, name(HEADERS.NPC, 261813)),	-- Venomridge
 							hqt(96201, name(HEADERS.NPC, 261812)),	-- Thunderhoof
 							hqt(96202, name(HEADERS.NPC, 262127)),	-- Direhorn Matriarch
+							hqt(96203, name(HEADERS.NPC, 261809)),	-- Nanaya
 						}),
 					}),
 					inst(237, {	-- The Temple of Atal'hakkar
