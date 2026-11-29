@@ -62,7 +62,7 @@ settings.CreateCheckList = function(page, list)
 			description:SetJustifyH("LEFT");
 			description:SetJustifyV("TOP");
 			description:SetWordWrap(true);
-			description:SetMaxLines(2);	-- the tooltip has the rest
+			-- All of the first paragraph; the row grows to fit it (the tooltip has the rest)
 			description:SetWidth(width - DESCRIPTION_X - 16);
 			description:SetText((item.description:gsub("\n.*", "")));
 			description:SetPoint("TOPLEFT", cb, "TOPLEFT", DESCRIPTION_X - indent, -5);
@@ -181,7 +181,7 @@ settings.CreateCheckList = function(page, list)
 					item.frame:ClearAllPoints();
 					item.frame:SetPoint("TOPLEFT", content, "TOPLEFT", 12 + column * columnWidth + item.indentation, y - rowY);
 					item.frame:SetShown(expanded);
-					-- A description can take a second line
+					-- A description takes as many lines as it needs
 					rowY = rowY + (item.descriptionText and math_max(ROW_HEIGHT, item.descriptionText:GetStringHeight() + 8) or ROW_HEIGHT);
 					height = math_max(height, rowY);
 				end
