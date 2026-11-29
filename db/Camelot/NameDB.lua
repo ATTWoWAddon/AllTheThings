@@ -1511,6 +1511,7 @@ local ObjectNames = {
 	[613238] = "Zephyrseed Cone",
 	[613286] = "Raw Windstone",
 	[613836] = "Burning Keystone",
+	[613843] = "Wall of Fire",
 	[614679] = "Crest of Lordaeron",
 	[616907] = "Windstone",
 	[617674] = "Arvensus Shadowsong",

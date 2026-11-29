@@ -342564,6 +342564,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			en = "Burning Keystone",
 		},
 	},
+	[613843] = {
+		readable = "Wall of Fire",
+		text = {
+			en = "Wall of Fire",
+		},
+	},
 	[613847] = {
 		readable = "Mirveda's Notes",
 		model = 6025932,

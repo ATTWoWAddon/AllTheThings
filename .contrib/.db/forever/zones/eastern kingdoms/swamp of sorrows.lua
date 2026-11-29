@@ -540,7 +540,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 				coord = { 26.0, 31.4, MAP.SWAMP_OF_SORROWS },
 				maps = { MAP.DESOLACE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = HORDE_ONLY,
 				lvl = 30,
 			}),
 			q(93585, {	-- This Light of Mine

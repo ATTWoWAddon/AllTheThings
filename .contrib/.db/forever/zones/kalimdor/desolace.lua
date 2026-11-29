@@ -932,13 +932,18 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				qg = 11863,	-- Azore Aldamort <The Argent Dawn>
 				coord = { 38.8, 27.2, MAP.DESOLACE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = HORDE_ONLY,
 				lvl = 30,
 				groups = {
-					objective(1, {	-- 0/1 Gimashi's Findings
-						provider = { "i", 258774 },	-- Gimashi's Findings
-						cr = 255003,	-- Gimashi
-						coord = { 80.8, 76.6, MAP.DESOLACE },
+					o(613843, {	-- Wall of Fire
+						coord = { 80.6, 77.0, MAP.DESOLACE },
+						cost = { { "i", 259357, 1 } },	-- Burning Keystone
+						groups = {
+							objective(1, {	-- 0/1 Gimashi's Findings
+								provider = { "i", 258774 },	-- Gimashi's Findings
+								cr = 255003,	-- Gimashi
+								coord = { 80.8, 76.6, MAP.DESOLACE },
+							}),
+						},
 					}),
 				},
 			}),
