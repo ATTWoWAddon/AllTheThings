@@ -1676,6 +1676,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			}),
 			n(8878, {	-- Muuran <Superior Macecrafter>
 				coord = { 55.6, 56.6, MAP.DESOLACE },
+				races = HORDE_ONLY,
 				sym = {{ "select", "itemID",
 					2527,	-- Battle Staff
 					2532,	-- Morning Star
