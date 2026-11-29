@@ -158,23 +158,19 @@ function api:GetEnabledSoundPacks()
 	return soundPacks;
 end
 -- Returns the sounds of a type from all enabled Sound Packs, and the Sound Pack of each of them.
--- The default ones are used when none of the Sound Packs has the type.
+-- A Sound Pack without the type adds the default ones instead (only once), so e.g. "Default (With Report Sounds)"
+-- plus "April Fools Sounds" plays the default and the April Fools fanfares.
 function api:GetActiveSounds(soundType)
-	local sounds, sources, found = {}, {}, false;
+	local sounds, sources, addedDefault = {}, {}, false;
 	for _,soundPack in ipairs(api:GetEnabledSoundPacks()) do
-		local packSounds = soundPack[soundType];
-		if packSounds then
-			found = true;
-			for _,sound in ipairs(packSounds) do
-				sounds[#sounds + 1] = sound;
-				sources[#sources + 1] = soundPack;
-			end
+		local packSounds, source = soundPack[soundType], soundPack;
+		if not packSounds or soundPack == DefaultSoundPack then
+			packSounds, source = not addedDefault and DefaultSoundPack[soundType], DefaultSoundPack;
+			addedDefault = true;
 		end
-	end
-	if not found then
-		for _,sound in ipairs(DefaultSoundPack[soundType] or app.EmptyTable) do
+		for _,sound in ipairs(packSounds or app.EmptyTable) do
 			sounds[#sounds + 1] = sound;
-			sources[#sources + 1] = DefaultSoundPack;
+			sources[#sources + 1] = source;
 		end
 	end
 	return sounds, sources;
