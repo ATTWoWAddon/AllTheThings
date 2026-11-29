@@ -783,6 +783,9 @@ instanceroot(230, {	-- Dire Maul
 						i(18316, {	-- Obsidian Bauble
 							timeline = { TIMELINE.ADDED_1_60_1 },
 						}),
+						i(18304, {	-- Greenroot Mail
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
 						i(18255),	-- Runn Tum Tuber
 					},
 				}),

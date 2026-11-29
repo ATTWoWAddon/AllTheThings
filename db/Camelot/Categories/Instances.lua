@@ -2025,6 +2025,7 @@ r(22761,{b=1,itemID=18267,learnedAt=275,requireSkill=185,skillID=2939}),
 i(18261),
 s(163466,18320,{awp=16001,f=6,loc=41}),
 s(163463,18316,{awp=16001,f=1}),
+s(163453,18304,{awp=16001,f=6,loc=42}),
 i(18255,{f=55,lvl=45,spellID=1129})}}),
 n(14349,{
 i(18354,{c={9},f=53,spellID=22855})}),
@@ -2292,9 +2293,11 @@ i(270865,{b=1}),
 i(270866,{b=1}),
 crit(116054,{achID=62031,awp=16001,id=6})}}),
 h(-63,{
+s(317804,286986,{crs={260796,260797,260799,260800,260801,260803,260804,260809,260810},f=4,loc=46,lvl=26}),
 s(317806,286983,{crs={260798,260799,260800,260801,260803,260804},f=22,lvl=28}),
 s(317803,287068,{crs={260799,260800,260801,260802,260803,260810},f=36,lvl=28}),
-s(317805,286985,{crs={260800,260803},f=5,loc=43,lvl=26})})}}),
+s(317805,286985,{crs={260800,260803},f=5,loc=43,lvl=26}),
+s(317807,286982,{crs={260796,260797,260798,260799,260800,260801,260802,260803,260804,260809,274715},f=8,lvl=27,spellID=1324686})})}}),
 inst(231,{coords={
 [1426]={{18.4,38.6}}},icon=136336,lore="Located in Dun Morogh, the technological wonder known as Gnomeregan has been the gnomes' capital city for generations. Recently, a hostile race of mutant troggs infested several regions of Dun Morogh - including the great gnome city. In a desperate attempt to destroy the invading troggs, High Tinker Mekkatorque ordered the emergency venting of the city's radioactive waste tanks. Several gnomes sought shelter from the airborne pollutants as they waited for the troggs to die or flee. Unfortunately, though the troggs became irradiated from the toxic assault - their siege continued, unabated. Those gnomes who were not killed by noxious seepage were forced to flee, seeking refuge in the nearby dwarven city of Ironforge. There, High Tinker Mekkatorque set out to enlist brave souls to help his people reclaim their beloved city.\n\nIt is rumored that Mekkatorque's once-trusted advisor, Mekgineer Thermaplug, betrayed his people by allowing the invasion to happen. Now, his sanity shattered, Thermaplug remains in Gnomeregan - furthering his dark schemes and acting as the city's new techno-overlord.",lvl=19,mapID=226,zoneTextAreaID=133,g={
 h(-63,{
@@ -4083,7 +4086,8 @@ r(1262978,{awp=16001,itemID=273102,learnedAt=140,requireSkill=185,skillID=2939})
 inst(2970,{awp=16001,coords={
 [1434]={{21.5,27.8}}},icon=409547,lvl=35,zoneTextAreaID=16550,g={
 h(-63,{
-s(317817,286997,{f=4,loc=46,lvl=35})}),
+s(317817,286997,{f=4,loc=46,lvl=35}),
+s(317822,287002,{crs={258792},f=6,loc=46,lvl=35})}),
 h(-45,{
 q(96078,{coords={
 [1434]={{32.2,27.8}}},lvl=30,maps={1411},qgs={2519},r=1,sourceQuests={95775},g={
@@ -4138,6 +4142,8 @@ q(95798,{coords={
 [1424]={{50.6,57.1}}},lvl=30,qgs={2277},qis={270339},r=2,g={
 s(311505,279878,{b=1,f=4,loc=46}),
 s(311515,279879,{b=1,f=5,loc=41})}})}),
+h(-19,{crs={258905,258924,260042,260202,260243,260468,263886,264172,264177},g={
+s(307652,271718,{b=1,f=6,loc=47,lvl=33,spellID=1289404})}}),
 e(3474,{npcID=258905,g={
 s(308906,274600,{b=1,f=6,loc=43,lvl=34}),
 s(308904,274598,{b=1,f=21,lvl=34}),
@@ -4162,6 +4168,9 @@ n(260202,{
 s(308912,274606,{b=1,f=28,lvl=36}),
 i(274614,{b=1,f=52,lvl=36}),
 s(308913,274607,{b=1,f=6,loc=41,lvl=36})}),
+n(264177,{description="This is a rare spawn that is not always present.",g={
+i(286646,{b=1,f=53,lvl=35,spellID=11789}),
+s(317387,286649,{b=1,f=20,lvl=35})}}),
 n(264172,{description="This is a rare spawn that is not always present.",g={
 s(317390,286662,{b=1,f=4,loc=44,lvl=35}),
 s(317389,286658,{b=1,f=6,loc=45,lvl=35})}})}}),
@@ -4209,6 +4218,7 @@ s(311451,279908,{b=1,f=21}),
 s(311449,279910,{b=1,f=29}),
 s(311453,279912,{b=1,f=1})}})}),
 h(-63,{
+r(1250152,{b=1,crs={253214,253215,261898,261934,262689,262696},itemID=250183,learnedAt=275,requireSkill=185,skillID=2939}),
 s(317879,287038,{crs={253214,261786,261898},f=4,loc=47,lvl=54}),
 s(317872,287041,{crs={253214,261786,262684,262685},f=6,loc=43,lvl=55}),
 i(287043,{crs={253214,262689},f=52,lvl=55,spellID=1308520}),

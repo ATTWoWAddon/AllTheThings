@@ -23,7 +23,6 @@ r(1250147),	-- Bear Bruscitti
 r(1250148),	-- Steaming Stag Steak
 r(1250149),	-- Swiftstrike Steak
 r(1250150),	-- Raging Raptor Ribs
-r(1250152),	-- Prehistoric Pulled Raptor
 r(1250155),	-- Giant Scrambled Eggs
 r(1250158),	-- Clam Linguine
 r(1255241),	-- Cleansing Stew
