@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "not in this version",
+	readable = "N/A",
 	constant = "KEYBIND_UNAVAILABLE",
 	export = true,
 	text = {
-		en = "not in this version",
+		en = "N/A",
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
