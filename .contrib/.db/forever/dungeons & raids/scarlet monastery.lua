@@ -409,6 +409,9 @@ instanceroot(316, {	-- Scarlet Monastery
 			lvl = 35,
 			groups = {
 				n(3975, {	-- Herod
+					i(274295, {	-- Band of Crimson Light
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 					i(7717),	-- Ravager
 					i(7719),	-- Raging Berserker's Helm
 					i(7718),	-- Herod's Shoulder
