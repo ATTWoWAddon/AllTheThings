@@ -546,7 +546,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96601, {	-- CLUCK! CLUCK!
-				description = "Target a Wild Chicken in Elderwild and spam |cFFFFD700/chicken|r at it until it turns friendly and offers this quest. Pick the berries from the bush by the tree, then |cFFFFD700/cheer|r at the chicken before handing them over, or you won't get the egg.",
+				description = "Target a Wild Chicken in Elderwild and spam |cFFFFD700/chicken|r at it until it turns friendly and offers this quest. Pick the berries from the bush by the tree, then |cFFFFD700/cheer|r at the chicken before handing them over, or you won't get the egg. If you forget, you can do the quest again.",
 				qg = 265796,	-- Wild Chicken
 				coords = {
 					{ 12.4, 49.2, MAP.MOUNT_HYJAL },
@@ -558,6 +558,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Especially Delicious Berries
 						providers = {
