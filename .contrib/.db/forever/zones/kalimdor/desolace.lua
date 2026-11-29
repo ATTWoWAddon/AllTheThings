@@ -694,20 +694,20 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				races = HORDE_ONLY,
 				lvl = 28,
 				groups = {
-					objective(1, {	-- 0/2 Hatefury Rogue slain
-						provider = { "n", 4670 },	-- Hatefury Rogue
-					}),
-					objective(2, {	-- 0/2 Hatefury Trickster slain
+					objective(1, {	-- 0/2 Hatefury Trickster slain
 						provider = { "n", 4671 },	-- Hatefury Trickster
 					}),
-					objective(3, {	-- 0/2 Hatefury Felsworn slain
-						provider = { "n", 4672 },	-- Hatefury Felsworn
+					objective(2, {	-- 0/2 Hatefury Hellcaller slain
+						provider = { "n", 4675 },	-- Hatefury Hellcaller
 					}),
-					objective(4, {	-- 0/2 Hatefury Shadowstalker slain
+					objective(3, {	-- 0/2 Hatefury Shadowstalker slain
 						provider = { "n", 4674 },	-- Hatefury Shadowstalker
 					}),
-					objective(5, {	-- 0/2 Hatefury Hellcaller slain
-						provider = { "n", 4675 },	-- Hatefury Hellcaller
+					objective(4, {	-- 0/2 Hatefury Felsworn slain
+						provider = { "n", 4672 },	-- Hatefury Felsworn
+					}),
+					objective(5, {	-- 0/2 Hatefury Rogue slain
+						provider = { "n", 4670 },	-- Hatefury Rogue
 					}),
 					i(277514),	-- Aka'rai's Tattered Vestments
 					i(277515),	-- Dagger of Deals
