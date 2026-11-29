@@ -2751,7 +2751,7 @@ r(3854,{b=1,isLimited=1,itemID=7114,learnedAt=120,requireSkill=197,skillID=2948}
 r(15863,{b=1,itemID=12232,learnedAt=175,requireSkill=185,skillID=2939}),
 r(15910,{b=1,itemID=12240,learnedAt=200,requireSkill=185,skillID=2939})}}),
 n(8878,{coords={
-[1443]={{55.6,56.6}}},r=1,g={
+[1443]={{55.6,56.6}}},sym={{"select","itemID",2527,2532,2524,2525,2533,2535}},g={
 r(3494,{b=1,isLimited=1,itemID=10858,learnedAt=130,requireSkill=164,skillID=2938})}}),
 n(12246,{coords={
 [1443]={{40.6,79.2}}},sym={{"select","itemID",11284,4498,3137,15326,4497,2519,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={

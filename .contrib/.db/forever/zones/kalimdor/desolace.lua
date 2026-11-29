@@ -1676,7 +1676,14 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			}),
 			n(8878, {	-- Muuran <Superior Macecrafter>
 				coord = { 55.6, 56.6, MAP.DESOLACE },
-				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2527,	-- Battle Staff
+					2532,	-- Morning Star
+					2524,	-- Truncheon
+					2525,	-- War Hammer
+					2533,	-- War Maul
+					2535,	-- War Staff
+				}},
 				groups = {
 					i(10858, {	-- Plans: Solid Iron Maul (RECIPE!)
 						isLimited = true,
