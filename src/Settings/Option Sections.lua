@@ -10,6 +10,7 @@ local ipairs, pairs, type, math_ceil, math_floor, math_max, math_min
 --	{ type = "check", key = "", text = "", tooltip = "" }
 --	{ type = "slider", key = "", text = nil or "", tooltip = "", min = 0, max = 1, step = 1, format = "%.0f" }
 --	{ type = "dropdown", key = "", text = "", choices = { { value = "", text = "" }, ... }, width = 90, labelWidth = nil }
+--	{ type = "text", text = "" } for an explanation inside a section (not found by the settings search)
 --		or with several choices: multi = true, isSelected = function(value) end, toggle = function(value) end, getText = function() end
 --	{ type = "color", text = "", tooltip = "", get = function() return r, g, b, a end, OnClick = function() end }
 --	{ type = "buttons", buttons = { { text = "", tooltip = "", OnClick = function() end, isActive = nil or function() end, usable = nil or function() end }, ... }, perRow = 3 }
@@ -271,6 +272,16 @@ local Builders = {
 		content:RegisterObject(button);
 		settings.RegisterOption({ frame = button, text = option.text, advanced = option.advanced, tooltip = option.tooltip, IsChanged = function() return IsChanged(option); end });
 		return 22;
+	end,
+	text = function(content, option, x, y)
+		local label = content:CreateTextLabel(option.text);
+		label:SetFontObject(GameFontHighlightSmall);
+		label:SetJustifyH("LEFT");
+		label:SetWordWrap(true);
+		label:SetSpacing(2);
+		label:SetWidth(content.SectionWidth - x - 8);
+		label:SetPoint("TOPLEFT", content, "TOPLEFT", x + 4, y - 4);
+		return math_ceil(label:GetStringHeight()) + 10;
 	end,
 	buttons = function(content, option, x, y)
 		local perRow = option.perRow or BUTTONS_PER_ROW;

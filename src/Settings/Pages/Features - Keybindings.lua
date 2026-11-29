@@ -167,14 +167,14 @@ end
 local child = settings:CreateOptionsPage(L.KEYBINDINGS, L.FEATURES_PAGE);
 local slotOptions = {};
 for i=1,SLOT_COUNT do slotOptions[i] = CreateSlotOption(i); end
+-- Each section explains itself, so the page needs no notes beside it
+table.insert(slotOptions, 1, { type = "text", text = L.KEYBIND_WINDOWS_TEXT });
 settings.CreateOptionSections(child, {
 	{ title = L.KEYBINDINGS, options = {
+		{ type = "text", text = L.KEYBINDINGS_TEXT },
 		{ type = "buttons", buttons = {
 			{ text = L.KEYBIND_OPEN, tooltip = L.KEYBIND_OPEN_TOOLTIP, OnClick = OpenKeybindings },
-		}, perRow = 2 },
+		}, perRow = 3 },
 	} },
 	{ title = L.KEYBIND_WINDOWS_SECTION, options = slotOptions },
-}, { notes = {
-	{ title = L.KEYBINDINGS, text = app.Modules.Color.Colorize(L.KEYBINDINGS_TEXT, app.Colors.White) },
-	{ title = L.KEYBIND_WINDOWS_SECTION, text = app.Modules.Color.Colorize(L.KEYBIND_WINDOWS_TEXT, app.Colors.White) },
-} });
+});
