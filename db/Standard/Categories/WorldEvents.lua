@@ -1822,7 +1822,7 @@ q(86938,{coords={
 [241]={{40.6,46.6}}},isWorldQuest=1,u=2}),
 q(91776,{coords={
 [241]={{20.3,57.8}}},isWorldQuest=1,u=2})}})}})}}),
-h(-790,{awp=120105,description="As Kith'ix stirred, Aqir swarms that had slumbered beneath Quel'Thalas for millennia following the defeat of Azj'Aqir in the Aqir and Troll War awakened and began to swarm the surface, attacking both the Kingdom of Quel'Thalas and the Amani Empire.",maps={2395,2437},rwp=120107,g={
+h(-790,{awp=120105,description="As Kith'ix stirred, Aqir swarms that had slumbered beneath Quel'Thalas for millennia following the defeat of Azj'Aqir in the Aqir and Troll War awakened and began to swarm the surface, attacking both the Kingdom of Quel'Thalas and the Amani Empire.",maps={2393,2395,2437},rwp=120107,g={
 h(-12,{
 ach(63659,{
 title(793)}),

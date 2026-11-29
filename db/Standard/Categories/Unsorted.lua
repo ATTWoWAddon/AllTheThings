@@ -1,7 +1,7 @@
 ﻿---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
-local de,flt,h,i,mnt,p,prof,q,s,toy,x=_.CreateDecor,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateMount,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateItemSource,_.CreateToy,_.CreateExpansion;
+local de,flt,h,i,mnt,p,q,s,toy,x=_.CreateDecor,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateMount,_.CreateSpecies,_.CreateQuest,_.CreateItemSource,_.CreateToy,_.CreateExpansion;
 categories.Unsorted={
 x(12,{awp=120001,g={
 x(12.0105,{awp=120105,g={
@@ -355,11 +355,7 @@ i(280102),
 i(281021),
 i(274765,{f=55,spellID=1295015}),
 i(274677),
-i(274678),
-h(-44,{
-prof(165,{
-i(273068),
-i(273069)})})}}),
+i(274678)}}),
 x(12.0007,{awp=120007,g={
 h(-88,{
 i(274780,{f=55,spellID=1295335})}),

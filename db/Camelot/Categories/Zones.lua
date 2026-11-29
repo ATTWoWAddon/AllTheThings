@@ -2133,6 +2133,8 @@ q(4813,{coords={
 s(162241,15335,{b=1,f=25}),
 s(162302,15396,{b=1,f=20}),
 s(162303,15397,{b=1,f=28})}}),
+q(6072,{c={3},coords={
+[1439]={{39.2,43.4}}},isBreadcrumb=1,lvl=10,nextQuests={6063},qgs={3693},races={4}}),
 q(944,{coords={
 [1439]={{43.5,76.3}}},lvl=12,providers={{"o",10076}},qgs={3616},qis={5251},r=2,sourceQuests={948}}),
 q(968,{lvl=10,maps={1455},qss={5352},r=2}),
@@ -2704,7 +2706,7 @@ n(253139,{awp=16001,coords={
 [1443]={{66.2,79.4}}},g={
 r(1248460,{b=1,cost={{"i",254432,60}},itemID=249486,learnedAt=140,requireSkill=333,skillID=2940}),
 r(1248498,{b=1,cost={{"i",254432,60}},itemID=249489,learnedAt=205,requireSkill=333,skillID=2940}),
-r(1294289,{b=1,cost={{"i",254432,60}},itemID=274491,learnedAt=165,requireSkill=165}),
+r(1294289,{b=1,cost={{"i",254432,60}},itemID=274491,learnedAt=165,requireSkill=165,skillID=2945}),
 r(1255074,{b=1,cost={{"i",254432,60}},itemID=252833,learnedAt=185,requireSkill=165,skillID=2945}),
 r(1257412,{b=1,cost={{"i",254432,60}},itemID=253974,learnedAt=125,requireSkill=197,skillID=2948}),
 r(12063,{b=1,cost={{"i",254432,60}},itemID=254682,learnedAt=185,requireSkill=197,skillID=2948}),
@@ -2720,7 +2722,7 @@ n(253140,{awp=16001,coords={
 [1443]={{35.6,92}}},g={
 r(1248460,{b=1,cost={{"i",254432,15}},itemID=249486,learnedAt=140,requireSkill=333,skillID=2940}),
 r(1248498,{b=1,cost={{"i",254432,15}},itemID=249489,learnedAt=205,requireSkill=333,skillID=2940}),
-r(1294289,{b=1,cost={{"i",254432,15}},itemID=274491,learnedAt=165,requireSkill=165}),
+r(1294289,{b=1,cost={{"i",254432,15}},itemID=274491,learnedAt=165,requireSkill=165,skillID=2945}),
 r(1255074,{b=1,cost={{"i",254432,15}},itemID=252833,learnedAt=185,requireSkill=165,skillID=2945}),
 r(1257412,{b=1,cost={{"i",254432,15}},itemID=253974,learnedAt=125,requireSkill=197,skillID=2948}),
 r(12063,{b=1,cost={{"i",254432,15}},itemID=254682,learnedAt=185,requireSkill=197,skillID=2948}),
@@ -2961,8 +2963,7 @@ q(96873,{awp=16001,coords={
 qo(1,{cost={{"i",275724,3}},providers={{"i",247884}},requireSkill=333})}}),
 q(2161,{coords={
 [1411]={{52,68.2}}},qgs={6786},qis={7629},r=1}),
-q(97281,{awp=16001,coords={
-[1411]={{51.5,21.6}}},crs={3118,276194},lvl=7,qss={277661},r=1}),
+q(97281,{awp=16001,lvl=7,qss={277661}}),
 q(818,{coords={
 [1411]={{55.8,74.4}}},lvl=5,qgs={3304},r=1,g={
 qo(1,{crs={3103,3104,3105,3141},providers={{"i",4887}}}),
@@ -2981,8 +2982,7 @@ qo(1,{providers={{"i",4890},{"o",3240}}})}}),
 q(1843,{c={1},coords={
 [1411]={{56.2,74.4}}},lvl=20,qgs={6408},r=1,sourceQuests={1842},g={
 s(158790,7129,{b=1,c={1},f=6,loc=44})}}),
-q(832,{coords={
-[1411]={{51.78,9.56}}},crs={3204},lvl=4,maps={1454},qss={4903},r=1}),
+q(832,{lvl=4,maps={1454},qss={4903},r=1}),
 q(97899,{altQuests={96045,97915,97927,97938,97951,97963},awp=16001,coords={
 [1411]={{52,47.4}}},lc={1,"spellID",1230564},lvl=4,maps={1454},qgs={265809},r=1,requireSkill=171,sourceQuests={96604},g={
 r(1230564,{learnedAt=20,requireSkill=171,skillID=2937})}}),
@@ -3128,7 +3128,7 @@ q(1883,{altQuests={1881},c={8},coords={
 [1454]={{39,86}},
 [1456]={{25,20.6}}},isBreadcrumb=1,lvl=10,nextQuests={1882,1884},qgs={3049,7311},races={5,8}}),
 q(97282,{awp=16001,coords={
-[1411]={{46.4,23}}},lvl=7,qgs={3293},r=1,sourceQuests={97281},g={
+[1411]={{46.4,23}}},lvl=7,qgs={3293},sourceQuests={97281},g={
 qo(1,{crs={3130,3131},providers={{"i",277665}}}),
 s(311864,281274,{b=1,f=28}),
 s(317952,287060,{b=1,f=36})}}),
@@ -3287,10 +3287,14 @@ mnt(10799,{itemID=8592,lvl=40})}}))}),
 h(-63,{
 i(4882,{coords={
 [1411]={{59.6,58.2}}},crs={3192},spellID=6529}),
-i(275722,{awp=16001,b=1,coords={
-[1411]={{49.5,56.4}}},crs={266851},lvl=5}),
+i(277661,{awp=16001,b=1,coords={
+[1411]={{51.5,21.6}}},crs={3118,276194},lvl=7}),
+i(4903,{b=1,coords={
+[1411]={{51.78,9.56}}},crs={3204},lvl=4}),
 i(275724,{awp=16001,crs={3206,3207},description="You can continue to Disenchant these to level your enchanting well beyond skill level 40."}),
-i(5466,{crs={3125,3126,3127,3226,5823},description="Only drops from scorpids in Durotar, excluding Echo Isles and Valley of Trials.",maps={1411}})})}}),
+i(5466,{crs={3125,3126,3127,3226,5823},description="Only drops from scorpids in Durotar, excluding Echo Isles and Valley of Trials.",maps={1411}}),
+i(275722,{awp=16001,b=1,coords={
+[1411]={{49.5,56.4}}},crs={266851},lvl=5})})}}),
 m(1445,{icon=236758,lore="A hot, fetid swampland, underground springs feed Dustwallow Marsh and keep it eternally wet and muddy. Mosquitoes buzz in the air. Trees dip fronds into the waters. The climate is home to a variety of predators, including alligators and murlocs.\n\nBlack dragons dwell in the southern end of the swamp, and the creatures lair in such profusion that the area garners the name \"Wyrmbog.\" Dustwallow Marsh abuts the ocean on its east side, and the mixing of the waters makes a wide swath brackish. Off the coast is a rocky island, on which is perched the Alliance stronghold-city of Theramore.",g={
 h(-61,{isRaid=1,lvl=60,g={
 n(15552,{coords={
@@ -7998,8 +8002,6 @@ q(6722,{c={3},coords={
 [1426]={{45.8,53}}},isBreadcrumb=1,lvl=10,nextQuests={6063},qgs={1231},races={4}}),
 q(6721,{c={3},coords={
 [1455]={{69.8,83.6}}},isBreadcrumb=1,lvl=10,nextQuests={6063},qgs={5117},races={4}}),
-q(6072,{c={3},coords={
-[1438]={{58.66,40.45}}},isBreadcrumb=1,lvl=10,nextQuests={6063},qgs={3596},races={4}}),
 q(99046,{awp=16001,coords={
 [1438]={{56,59.4}}},isBreadcrumb=1,lvl=4,nextQuests={99047},qgs={2081},r=2}),
 q(927,{coords={
@@ -9243,10 +9245,10 @@ q(4904,{coords={
 [1441]={{38,26.6}}},lvl=25,qgs={10646},r=1,g={
 s(162356,15469,{b=1,f=5,loc=45}),
 s(162355,15468,{b=1,f=3})}}),
-q(1120,{altQuests={1121},coords={
-[1441]={{77.8,77.2}}},lvl=35,qgs={4452},qis={5806},sourceQuests={1119}}),
-q(1121,{altQuests={1120},coords={
-[1441]={{77.8,77.2}}},lvl=35,qgs={4452},qis={5806},sourceQuests={1119}}),
+q(1120,{coords={
+[1441]={{77.8,77.2}}},lc={1,"questID",1121},lvl=35,qgs={4452},qis={5806},sourceQuests={1119}}),
+q(1121,{coords={
+[1441]={{77.8,77.2}}},lc={1,"questID",1120},lvl=35,qgs={4452},qis={5806},sourceQuests={1119}}),
 q(1950,{c={8},coords={
 [1441]={{78.2,75.8}}},lvl=30,qgs={6548},sourceQuests={1949},g={
 qo(1,{coords={
@@ -12359,11 +12361,11 @@ n(2603,{coords={
 s(158084,5256,{f=23})}}),
 n(2604,{coords={
 [1417]={{54.6,79}}}}),
-n(2606,{coords={
-[1417]={{62.4,73.4},{63.2,66.2},{64.8,74.6},{66,60.2},{66.4,64.8},{72.8,64.8}}},g={
 n(217836,{awp=16001,coords={
 [1417]={{67.4,67.6},{67.6,65.6},{68,63.4},{69.2,64.6}}},g={
 s(313517,282703,{f=20,lvl=32})}}),
+n(2606,{coords={
+[1417]={{62.4,73.4},{63.2,66.2},{64.8,74.6},{66,60.2},{66.4,64.8},{72.8,64.8}}},g={
 s(158085,5257,{f=3}),
 r(13698,{itemID=11166,learnedAt=200,requireSkill=333,skillID=2940}),
 s(156927,2622,{f=4,loc=40})}}),

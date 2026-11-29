@@ -11512,6 +11512,7 @@ i(44844,{b=1,f=55,spellID=62012})}}),
 q(14023,{coords={
 [37]={{34,51.4}}},cost={{"i",44835,5},{"i",30816,5}},e=101,isYearly=1,qgs={34675},qis={44837},r=2}),
 q(14037,{coords={
+[18]={{61.4,67.4}},
 [90]={{64.2,10.3}}},cost={{"i",44835,5},{"i",30816,5}},e=101,isYearly=1,qgs={34677},qis={44837},r=1}),
 q(14030,{coords={
 [37]={{33.9,50.8}}},cost={{"i",44836,5},{"i",44837,5}},e=101,isYearly=1,qgs={34744},r=2,sourceQuests={14028}}),
@@ -16838,7 +16839,7 @@ q(57298,{coords={
 [75]={{53.5,54.7}}},e=242,lvl=30,qgs={157113},rwp=90001,sourceQuests={57249},u=2}),
 q(57300,{awp=110002,coords={
 [71]={{62.3,51.8}}},e=242,isWeekly=1,lvl=10,pvp=1,qgs={223882},g={
-i(233014,{awp=110005,b=1,e=242,f=55,lvl=80,pvp=1,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"},{"exclude","itemID",224278}}})}})}}),
+i(233014,{awp=110005,b=1,e=242,f=55,lvl=80,pvp=1,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"}}})}})}}),
 h(-58,{e=242,g={
 n(158061,{coords={
 [75]={{50.7,41.1}}},e=242,g={
@@ -16887,7 +16888,7 @@ i(171177,{b=1,e=242,u=2})}})}}),
 h(-45,{e=242,g={
 q(60215,{coords={
 [71]={{62.3,51.8}}},e=242,isWeekly=1,lvl=30,qgs={223882},g={
-i(233014,{awp=110005,b=1,e=242,f=55,lvl=80,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"},{"exclude","itemID",224278}}})}})}}),
+i(233014,{awp=110005,b=1,e=242,f=55,lvl=80,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"}}})}})}}),
 h(-58,{e=242,g={
 n(158061,{coords={
 [75]={{50.7,41.1}}},e=242,g={
@@ -17030,8 +17031,8 @@ crit(70581,{achID=40999,e=242,id=12,providers={{"n",232571}}})}})}}),
 h(-45,{e=242,g={
 q(82817,{coords={
 [84]={{56,18.4}},
-[85]={{52.8,82.8}}},e=242,isWeekly=1,lvl=30,qgs={234556},rwp=110007,u=2,g={
-i(232471,{b=1,e=242,lvl=80,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"},{"exclude","itemID",224278}},u=2})}}),
+[85]={{52.8,82.8}}},e=242,isWeekly=1,lvl=30,qgs={234556},qis={224278},rwp=110007,u=2,g={
+i(232471,{b=1,e=242,lvl=80,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"}},u=2})}}),
 q(84735,{coords={
 [71]={{63,49.7}}},e=242,lvl=30,qgs={229494},rwp=110007,u=2}),
 hqt(84743,{coords={
@@ -17140,11 +17141,11 @@ s(229527,231428,{b=1,e=242,f=23,lvl=22,u=2}),
 s(229522,231422,{b=1,e=242,f=5,loc=46,lvl=22,u=2}),
 s(229538,231441,{b=1,e=242,f=5,loc=43,lvl=22,u=2}),
 n(223881,{coords={
-[71]={{63,49.8}}},e=242,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"},{"exclude","itemID",224278}},u=2}),
+[71]={{63,49.8}}},e=242,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"}},u=2}),
 n(233209,{coords={
-[71]={{63,49.8}}},e=242,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"},{"exclude","itemID",224278}},u=2}),
+[71]={{63,49.8}}},e=242,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"}},u=2}),
 n(224322,{coords={
-[71]={{63,49.8}}},e=242,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"},{"exclude","itemID",224278}},u=2})}}),
+[71]={{63,49.8}}},e=242,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"}},u=2})}}),
 d(116,{difficulties={17,14,15},e=242,g={
 h(-63,{e=242,g={
 s(229587,231501,{e=242,f=4,loc=43,lvl=80}),
@@ -17272,7 +17273,6 @@ s(229504,231401,{b=1,e=242,f=5,loc=42,lvl=20}),
 s(229506,231403,{b=1,e=242,f=28,lvl=20}),
 s(229505,231402,{b=1,e=242,f=6,loc=46,lvl=20})}}),
 e(2670,{crs={226305,226314},e=242,g={
-i(224278,{e=242}),
 i(231437,{b=1,e=242,f=52,lvl=22}),
 i(231417,{b=1,e=242,f=53,lvl=22,spellID=469927}),
 s(229536,231439,{b=1,e=242,f=4,loc=44,lvl=22}),
@@ -17811,7 +17811,7 @@ q(82783,{coords={
 [71]={{62.6,50}}},e=242,isWeekly=1,lvl=10,maps={2354},qgs={226368},g={
 ach(40977,{e=242,g={
 crit(70589,{achID=40976,e=242,id=8})}}),
-i(233014,{b=1,e=242,f=55,lvl=80,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"},{"exclude","itemID",224278}}}),
+i(233014,{b=1,e=242,f=55,lvl=80,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"}}}),
 cu(1166,{e=242})}})}}),
 h(-56,{e=242,g={
 o(455795,{coords={

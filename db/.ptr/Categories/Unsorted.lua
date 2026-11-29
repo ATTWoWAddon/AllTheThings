@@ -1,7 +1,7 @@
 ﻿---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
-local de,flt,h,i,mnt,p,prof,q,s,toy,x=_.CreateDecor,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateMount,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateItemSource,_.CreateToy,_.CreateExpansion;
+local de,flt,h,i,mnt,p,q,s,toy,x=_.CreateDecor,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateMount,_.CreateSpecies,_.CreateQuest,_.CreateItemSource,_.CreateToy,_.CreateExpansion;
 categories.Unsorted={
 x(12,{awp=120001,g={
 x(12.0105,{awp=120105,g={
@@ -69,15 +69,6 @@ s(315990,283992,{f=24}),
 s(315991,283993,{f=24}),
 s(315992,283994,{f=24}),
 s(315993,283995,{f=24}),
-s(316002,284008,{f=2,loc=45}),
-s(316003,284009,{f=2,loc=40}),
-s(316004,284010,{f=2,loc=41}),
-s(316005,284011,{f=2,loc=42}),
-s(316006,284012,{f=2,loc=46}),
-s(316007,284013,{f=2,loc=47}),
-s(316008,284014,{f=2,loc=44}),
-s(316009,284015,{f=3}),
-i(284016,{f=55,questID=98728,spellID=1314839,tmogSetID=5949}),
 s(316010,284017,{f=2,loc=45}),
 s(316011,284018,{f=2,loc=40}),
 s(316012,284019,{f=2,loc=41}),
@@ -364,11 +355,7 @@ i(280102),
 i(281021),
 i(274765,{f=55,spellID=1295015}),
 i(274677),
-i(274678),
-h(-44,{
-prof(165,{
-i(273068),
-i(273069)})})}}),
+i(274678)}}),
 x(12.0007,{awp=120007,g={
 h(-88,{
 i(274780,{f=55,spellID=1295335})}),

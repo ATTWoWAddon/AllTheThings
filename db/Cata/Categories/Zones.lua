@@ -9515,8 +9515,7 @@ qo(2,{providers={{"n",39245},{"n",39249}}})}}),
 q(1843,{c={1},coords={
 [1411]={{56.2,74.4}}},lvl=20,qgs={6408},r=1,rwp=40003,sourceQuests={1842},u=2,g={
 s(121775,7129,{b=1,c={1},f=6,loc=44,q=2,u=2})}}),
-q(832,{coords={
-[1411]={{51.78,9.56}}},crs={3204},lvl=4,maps={1454},qss={4903},r=1,rwp=40003,u=2}),
+q(832,{lvl=4,maps={1454},qss={4903},r=1,rwp=40003,u=2}),
 q(791,{coords={
 [1411]={{49.8,40.4}}},lvl=4,qgs={3147},r=1,rwp=40003,u=2,g={
 qo(1,{crs={3119,3120,3128,3129,3192,5808,5809},providers={{"i",4870}},u=2}),
@@ -9842,6 +9841,8 @@ mnt(10799,{b=1,itemID=8592,lvl=20,q=3,r=1}),
 mnt(17450,{b=1,itemID=13317,lvl=40,q=4,r=1,rwp=10400,u=2}),
 mnt(16084,{b=1,itemID=8586,lvl=40,q=4,r=1,rwp=10400,u=2})}}))}),
 h(-63,{
+i(4903,{coords={
+[1411]={{51.78,9.56}}},crs={3204},f=55,rwp=40003,u=2}),
 i(5466,{crs={3125,3126,3127,5823},description="Only drops from scorpids in Durotar, excluding Echo Isles and Valley of Trials.",maps={1411},q=1})})}}),
 m(1445,{icon=236758,lore="A hot, fetid swampland, underground springs feed Dustwallow Marsh and keep it eternally wet and muddy. Mosquitoes buzz in the air. Trees dip fronds into the waters. The climate is home to a variety of predators, including alligators and murlocs.\n\nBlack dragons dwell in the southern end of the swamp, and the creatures lair in such profusion that the area garners the name \"Wyrmbog.\" Dustwallow Marsh abuts the ocean on its east side, and the mixing of the waters makes a wide swath brackish. Off the coast is a rocky island, on which is perched the Alliance stronghold-city of Theramore.",maps={416},g={
 h(-61,{isRaid=1,lvl=60,g={
@@ -17842,10 +17843,10 @@ qo(4,{providers={{"o",206641}}})}}),
 q(25757,{awp=40003,coords={
 [1441]={{88.5,54.8}}},qgs={41184},r=1,sourceQuests={25745},g={
 i(55807,{q=1})}}),
-q(1120,{altQuests={1121},coords={
-[1441]={{78.8,77.3}}},lvl=35,qgs={4452},qis={5806},rwp=40003,sourceQuests={1119},u=2}),
-q(1121,{altQuests={1120},coords={
-[1441]={{78.8,77.3}}},lvl=35,qgs={4452},qis={5806},rwp=40003,sourceQuests={1119},u=2}),
+q(1120,{coords={
+[1441]={{78.8,77.3}}},lc={1,"questID",1121},lvl=35,qgs={4452},qis={5806},rwp=40003,sourceQuests={1119},u=2}),
+q(1121,{coords={
+[1441]={{78.8,77.3}}},lc={1,"questID",1120},lvl=35,qgs={4452},qis={5806},rwp=40003,sourceQuests={1119},u=2}),
 q(1950,{c={8},coords={
 [1441]={{78.2,75.8}}},lvl=30,qgs={6548},rwp=40003,sourceQuests={1949},u=2,g={
 qo(1,{coords={

@@ -10216,8 +10216,7 @@ q(25167,{awp=40003,coords={
 q(1843,{c={1},coords={
 [1]={{56.2,74.4}}},qgs={6408},r=1,rwp=40003,sourceQuests={1842},u=2,g={
 s(2718,7129,{b=1,f=7,loc=44,u=2})}}),
-q(832,{coords={
-[1]={{51.78,9.56}}},crs={3204},maps={85},qss={4903},r=1,rwp=40003,u=2}),
+q(832,{maps={85},qss={4903},r=1,rwp=40003,u=2}),
 q(791,{coords={
 [1]={{49.8,40.4}}},crs={3119,3120,3128,3129,3192,5808,5809},qgs={3147},qis={4870},r=1,rwp=40003,u=2,g={
 i(11845,{b=1,f=113,u=2})}}),
@@ -10577,6 +10576,8 @@ mnt(10799,{b=1,itemID=8592,lvl=10,r=1}),
 mnt(17450,{b=1,itemID=13317,lvl=10,r=1,rwp=10400,u=2}),
 mnt(16084,{b=1,itemID=8586,lvl=10,r=1,rwp=10400,u=2})}}))}),
 h(-63,{
+i(4903,{coords={
+[1]={{51.78,9.56}}},crs={3204},f=55,rwp=40003,u=2}),
 i(5466,{crs={3125,3126,3127,5823},description="Only drops from scorpids in Durotar, excluding Echo Isles and Valley of Trials.",maps={1}})})}}),
 m(70,{icon=236758,lore="A hot, fetid swampland, underground springs feed Dustwallow Marsh and keep it eternally wet and muddy. Mosquitoes buzz in the air. Trees dip fronds into the waters. The climate is home to a variety of predators, including alligators and murlocs.\n\nBlack dragons dwell in the southern end of the swamp, and the creatures lair in such profusion that the area garners the name \"Wyrmbog.\" Dustwallow Marsh abuts the ocean on its east side, and the mixing of the waters makes a wide swath brackish. Off the coast is a rocky island, on which is perched the Alliance stronghold-city of Theramore.",maps={416},petBattleLvl=12,lvl=15,g={
 h(-386,{awp=70100,g={
@@ -19397,10 +19398,10 @@ o(206641)}}),
 q(25757,{awp=40003,coords={
 [64]={{88.5,54.8}}},lvl=15,qgs={41184},r=1,sourceQuests={25745},g={
 i(55807)}}),
-q(1120,{altQuests={1121},coords={
-[64]={{78.8,77.3}}},qgs={4452},qis={5806},rwp=40003,sourceQuests={1119},u=2}),
-q(1121,{altQuests={1120},coords={
-[64]={{78.8,77.3}}},qgs={4452},qis={5806},rwp=40003,sourceQuests={1119},u=2}),
+q(1120,{coords={
+[64]={{78.8,77.3}}},lc={1,"questID",1121},qgs={4452},qis={5806},rwp=40003,sourceQuests={1119},u=2}),
+q(1121,{coords={
+[64]={{78.8,77.3}}},lc={1,"questID",1120},qgs={4452},qis={5806},rwp=40003,sourceQuests={1119},u=2}),
 q(1950,{c={8},coords={
 [64]={{78.2,75.8}}},qgs={6548},rwp=40003,sourceQuests={1949},u=2}),
 q(25756,{awp=40003,coords={
@@ -21843,7 +21844,7 @@ q(3450,{coords={
 q(5677,{altQuests={5676,5678},c={5},coords={
 [87]={{26.4,7.6}}},qgs={11406},races={1},rwp=30002,u=2}),
 q(3449,{coords={
-[87]={{31.2,4.6}}},maps={76},qgs={8507},qis={10445,10563,10564,10565,10566},r=2,rwp=40003,sourceQuests={3448,3451},u=2,g={
+[87]={{31.2,4.6}}},maps={76},qgs={8507},qis={10445,10563,10564,10565,10566},r=2,rwp=40003,sourceQuests={3448},u=2,g={
 q(3451,{coords={
 [87]={{71,94.2}}},qgs={8517},qis={10444},r=2,sourceQuests={3450},u=2}),
 q(3483,{coords={
@@ -111674,7 +111675,7 @@ o(282722,{coords={
 o(282721,{coords={
 [863]={{66.7,50.1},{73.8,48.6},{82.1,48.2}}},isDaily=1,questID=50893,type="AsSubGenericObject"}),
 o(282723,{coords={
-[863]={{25.1,78},{28,81.8}}},isDaily=1,questID=50895,type="AsSubGenericObject"}),
+[863]={{25.1,78},{28,81.8},{46.8,73.9}}},isDaily=1,questID=50895,type="AsSubGenericObject"}),
 o(279325,{coords={
 [863]={{61.4,57.6}}},isDaily=1,questID=49899,type="AsSubGenericObject"}),
 o(279373,{coords={
@@ -124845,11 +124846,11 @@ toy(184447,{b=1,lvl=48})}}),
 o(354853,{type="AsGenericObjectContainer",g={
 p(2949,{b=1,itemID=181173,npcID=171987,spellID=335765}),
 o(354853,{coords={
-[1536]={{40.3,31.7},{45,35.5},{46.8,31.7}}},isDaily=1,questID=61089,type="AsSubGenericObject"}),
+[1536]={{40.4,31.8},{40.9,25.7},{41.6,38.4},{44.4,22.9},{45,35.4},{46.8,31.7},{47.7,36},{47.9,29.5}}},isDaily=1,questID=61089,type="AsSubGenericObject"}),
 o(354852,{coords={
 [1536]={{65.3,49.6},{66.9,43.9},{68.8,47.2},{71,50.7},{73.4,49.8},{73.5,49.7},{75.4,45.6},{75.5,45.4},{75.5,45.6},{76,49.4},{76,49.5}}},isDaily=1,questID=61090,type="AsSubGenericObject"}),
 o(352596,{coords={
-[1536]={{34.8,55},{36.5,49.9},{36.7,42.5},{38.6,47},{39.7,51.9},{40,43.9},{40.9,47.1}}},isDaily=1,questID=60556,type="AsSubGenericObject"})}}),
+[1536]={{34.8,55},{36.4,45.3},{36.4,49.8},{36.7,42.5},{37.4,55.8},{38.7,47},{39.7,51.8},{40,44},{40.8,47.1},{40.8,54.7}}},isDaily=1,questID=60556,type="AsSubGenericObject"})}}),
 o(355872,{coords={
 [1536]={{65.6,50.8}}},description="There are two caves - the treasure is in the lower one.",questID=61451,g={
 i(182618,{b=1}),
@@ -136956,7 +136957,7 @@ crit(55032,{achID=16323,id=8})}})}}),
 ah(76423,{awp=100107,icon=5205847,type="q",g={
 q(76423,{coords={
 [2025]={{59.3,81.5}},
-[2112]={{60.9,40}}},lvl=70,qgs={208035,208086}}),
+[2112]={{60.9,40}}},lvl=70,qgs={206086,208035}}),
 q(77417,{coords={
 [2025]={{65.5,80.2}}},lvl=70,qgs={207106},sourceQuests={76423}}),
 q(76407,{coords={
