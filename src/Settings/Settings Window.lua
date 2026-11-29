@@ -292,7 +292,14 @@ local function GetResultRow(index)
 	row.Text:SetWordWrap(false);
 	row.Page = row:CreateFontString(nil, "ARTWORK", "GameFontDisableSmall");
 	row.Page:SetPoint("RIGHT", row, "RIGHT", -8, 0);
-	row.Text:SetPoint("RIGHT", row.Page, "LEFT", -8, 0);
+	row.Page:SetWidth(110);
+	row.Page:SetJustifyH("RIGHT");
+	-- What a changed option changed from and to
+	row.Value = row:CreateFontString(nil, "ARTWORK", "GameFontHighlightSmall");
+	row.Value:SetPoint("RIGHT", row.Page, "LEFT", -12, 0);
+	row.Value:SetJustifyH("RIGHT");
+	row.Value:SetWordWrap(false);
+	row.Text:SetPoint("RIGHT", row.Value, "LEFT", -8, 0);
 	row:SetATTTooltip(L.SETTINGS_RESULT_TOOLTIP);
 	row:SetScript("OnClick", function(self)
 		if IsShiftKeyDown() then
@@ -305,7 +312,22 @@ local function GetResultRow(index)
 	ResultRows[index] = row;
 	return row;
 end
-local function ShowResults(title, results)
+-- What a changed option changed from and to, as far as it's known: "Off -> On", "18 -> 31", ...
+local function GetChangeText(option)
+	if not option then return ""; end
+	local from, to;
+	if option.GetChange then
+		from, to = option.GetChange();
+	elseif option.frame and option.frame.GetObjectType and option.frame:GetObjectType() == "CheckButton" then
+		-- A changed check can only have been flipped
+		local on = option.frame:GetChecked() and true or false;
+		from, to = on and L.SETTINGS_VALUE_OFF or L.SETTINGS_VALUE_ON, on and L.SETTINGS_VALUE_ON or L.SETTINGS_VALUE_OFF;
+	end
+	if to == nil or to == "" then return ""; end
+	if from == nil or from == "" then return "|cffffffff" .. tostring(to) .. "|r"; end
+	return "|cff999999" .. tostring(from) .. "|r  >  |cffffffff" .. tostring(to) .. "|r";
+end
+local function ShowResults(title, results, showValues)
 	if CurrentPage then CurrentPage:Hide(); end
 	highlight:Hide();
 	resultsTitle:SetText(title .. " (" .. #results .. ")");
@@ -314,6 +336,7 @@ local function ShowResults(title, results)
 		row.result = result;
 		row.Text:SetText(result.text);
 		row.Page:SetText(result.isPage and GetSection(result.page).title or GetPageTitle(result.page));
+		row.Value:SetText(showValues and GetChangeText(result.option) or "");
 		row:Show();
 	end
 	for i=#results+1,#ResultRows do ResultRows[i]:Hide(); end
@@ -335,7 +358,7 @@ RefreshResults = function()
 	if query ~= "" then
 		ShowResults(SEARCH or "Search", Search(query));
 	elseif showChanged then
-		ShowResults(L.SETTINGS_CHANGED, Search(nil, true));
+		ShowResults(L.SETTINGS_CHANGED, Search(nil, true), true);
 	else
 		resultsPage:Hide();
 		if CurrentPage then CurrentPage:Show(); end

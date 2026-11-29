@@ -1993,6 +1993,10 @@ settings.AddOptionProvider(function(add)
 			text = informationType.text,
 			tooltip = TypeTooltips[key],
 			IsChanged = function() return settings.IsTooltipSettingChanged(key); end,
+			GetChange = function()
+				local on = settings:GetTooltipSetting(key) and true or false;
+				return on and L.SETTINGS_VALUE_OFF or L.SETTINGS_VALUE_ON, on and L.SETTINGS_VALUE_ON or L.SETTINGS_VALUE_OFF;
+			end,
 			Open = function() searchBox:SetText(informationType.text); end,
 		});
 	end

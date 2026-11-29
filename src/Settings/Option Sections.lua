@@ -90,6 +90,13 @@ local function SetOption(option, value)
 	if option.OnChanged then option.OnChanged(); end
 end
 
+-- The default of an option, as far as it's known
+local function GetDefault(option)
+	if option.setting then return settings.GetSettingDefault(option.setting); end
+	if option.key and not option.get then return settings.GetTooltipSettingDefault(option.key); end
+	-- Options of their own use "" for nothing chosen, like the Window keybindings
+	if option.get then return ""; end
+end
 local function IsChanged(option)
 	if option.isChanged then return option.isChanged(); end
 	if option.setting then return settings.IsSettingChanged(option.setting); end
@@ -238,6 +245,11 @@ local Builders = {
 			OnValueChanged = option.OnChanged,
 		});
 		slider.SettingsOption.advanced = option.advanced;
+		-- For the Changed Settings list
+		slider.SettingsOption.GetChange = function()
+			local format, default = option.format or "%s", GetDefault(option);
+			return default ~= nil and format:format(default) or nil, format:format(GetOption(option) or 0);
+		end
 		local labelHeight = option.text and SLIDER_LABEL_HEIGHT or 0;
 		slider:SetSize(200, 20);
 		slider:SetPoint("TOPLEFT", content, "TOPLEFT", x + 4, y - labelHeight);
@@ -390,7 +402,17 @@ local Builders = {
 			dropdown:SetATTTooltip(option.tooltip);
 		end
 		content:RegisterObject(dropdown);
-		settings.RegisterOption({ frame = dropdown, text = option.text, advanced = option.advanced, tooltip = option.tooltip, IsChanged = function() return IsChanged(option); end });
+		settings.RegisterOption({ frame = dropdown, text = option.text, advanced = option.advanced, tooltip = option.tooltip, IsChanged = function() return IsChanged(option); end,
+			-- For the Changed Settings list
+			GetChange = not option.multi and function()
+				local function GetChoiceText(value)
+					for _,choice in ipairs(GetChoices()) do
+						if choice.value == value then return choice.text; end
+					end
+				end
+				return GetChoiceText(GetDefault(option)), GetChoiceText(GetOption(option));
+			end or nil,
+		});
 		return DROPDOWN_HEIGHT;
 	end,
 };
@@ -540,16 +562,39 @@ local function CreateSectionHeader(content, title, y)
 end
 settings.CreatePageColumn = CreateColumn;
 settings.CreatePageSectionHeader = CreateSectionHeader;
+-- Lines which start with an icon (like the legends) keep their wrapped text beside the icon
+local NOTE_ICON_WIDTH, NOTE_LINE_GAP = 20, 4;
+local function CreateNoteLines(content, text, y)
+	for line in (text .. "\n"):gmatch("(.-)\n") do
+		local icon, rest = line:match("^(|T.-|t)%s*(.*)$");
+		local label = content:CreateTextLabel(icon and rest or line);
+		label:SetJustifyH("LEFT");
+		label:SetWordWrap(true);
+		label:SetSpacing(2);
+		label:SetWidth(content.SectionWidth - 8 - (icon and NOTE_ICON_WIDTH or 0));
+		label:SetPoint("TOPLEFT", content, "TOPLEFT", 8 + (icon and NOTE_ICON_WIDTH or 0), y);
+		if icon then
+			local iconLabel = content:CreateTextLabel(icon);
+			iconLabel:SetPoint("TOPLEFT", content, "TOPLEFT", 8, y);
+		end
+		y = y - math_max(label:GetStringHeight(), 12) - NOTE_LINE_GAP;
+	end
+	return y;
+end
 local function CreateNotes(page, notes)
 	local content = CreateColumn(page, ASIDE_X - 8, FULL_WIDTH + 16);
 	local y = -4;
 	for _,note in ipairs(notes) do
 		y = y - CreateSectionHeader(content, note.title, y);
-		local text = content:CreateTextLabel(note.text);
-		text:SetWidth(content.SectionWidth - 8);
-		text:SetSpacing(4);
-		text:SetPoint("TOPLEFT", content, "TOPLEFT", 8, y);
-		y = y - text:GetStringHeight() - SECTION_GAP;
+		if note.text:find("^|T") or note.text:find("\n|T") then
+			y = CreateNoteLines(content, note.text, y) + NOTE_LINE_GAP - SECTION_GAP;
+		else
+			local text = content:CreateTextLabel(note.text);
+			text:SetWidth(content.SectionWidth - 8);
+			text:SetSpacing(4);
+			text:SetPoint("TOPLEFT", content, "TOPLEFT", 8, y);
+			y = y - text:GetStringHeight() - SECTION_GAP;
+		end
 	end
 	content:SetHeight(-y);
 end
