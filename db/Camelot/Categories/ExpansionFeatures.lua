@@ -1514,7 +1514,8 @@ inst(3001,{
 hqt(96198,{an="n:253201",isDaily=1}),
 hqt(96199,{an="n:261811",isDaily=1}),
 hqt(96200,{an="n:261813",isDaily=1}),
-hqt(96201,{an="n:261812",isDaily=1})}),
+hqt(96201,{an="n:261812",isDaily=1}),
+hqt(96202,{an="n:262127",isDaily=1})}),
 inst(237,{mapID=220,g={
 hqt(96185,{an="n:8580",isDaily=1}),
 hqt(96186,{an="n:5710",isDaily=1}),
