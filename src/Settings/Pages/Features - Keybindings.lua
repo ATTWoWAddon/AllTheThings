@@ -44,6 +44,34 @@ api.RerollRandom = function()
 	window:SetVisible(true);
 	window:Reroll();
 end
+-- The NPC under the mouse, or else the target
+local function GetUnitNPCID()
+	for _,unit in ipairs({ "mouseover", "target" }) do
+		local guid = UnitGUID(unit);
+		if guid and not app.WOWAPI.issecretvalue(guid) then
+			local unitType, _, _, _, _, npcID = ("-"):split(guid);
+			if (unitType == "Creature" or unitType == "Vehicle") and npcID then return npcID; end
+		end
+	end
+end
+-- Shows the target in the Main List, like /att search
+api.FindTarget = function()
+	local search = app.ChatCommands.search;
+	if search then search({}, {}); end
+end
+api.MiniListForTarget = function()
+	local npcID = GetUnitNPCID();
+	if npcID then
+		app.CreatePopoutForSearch("n:" .. npcID);
+	else
+		app.print(L.KEYBIND_NO_TARGET);
+	end
+end
+api.ToggleTooltips = function()
+	local enabled = not settings:GetTooltipSetting("Enabled");
+	settings:SetTooltipSetting("Enabled", enabled);
+	app.print(L.KEYBIND_TOOLTIPS .. " " .. (enabled and L.ENABLED or L.DISABLED) .. ".");
+end
 api.ToggleSlot = function(index)
 	local slots = GetSlots();
 	local suffix = slots and slots[index];

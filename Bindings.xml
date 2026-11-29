@@ -8,6 +8,12 @@
 	<Binding name="ALLTHETHINGS_TOGGLEMINILIST" category="BINDING_HEADER_ALLTHETHINGS">
 		AllTheThings.ToggleMiniListForCurrentZone();
 	</Binding>
+	<Binding name="ALLTHETHINGS_FINDTARGET" category="BINDING_HEADER_ALLTHETHINGS">
+		AllTheThings.Keybindings.FindTarget();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TARGETMINILIST" category="BINDING_HEADER_ALLTHETHINGS">
+		AllTheThings.Keybindings.MiniListForTarget();
+	</Binding>
 	<Binding name="ALLTHETHINGS_REFRESHCOLLECTIONS" category="BINDING_HEADER_ALLTHETHINGS">
 		AllTheThings.RefreshCollections();
 	</Binding>
@@ -37,6 +43,9 @@
 	</Binding>
 	<Binding name="ALLTHETHINGS_TOGGLEFILTERS" category="BINDING_HEADER_ALLTHETHINGS_MODES">
 		AllTheThings.Settings:ToggleFilters();
+	</Binding>
+	<Binding name="ALLTHETHINGS_TOGGLETOOLTIPS" category="BINDING_HEADER_ALLTHETHINGS_PREFERENCES">
+		AllTheThings.Keybindings.ToggleTooltips();
 	</Binding>
 	<Binding name="ALLTHETHINGS_TOGGLECOMPLETEDTHINGS" category="BINDING_HEADER_ALLTHETHINGS_PREFERENCES">
 		AllTheThings.Settings:ToggleCompletedThings();
