@@ -91,7 +91,8 @@ local function OpenKeybindings()
 	if InCombatLockdown() then return; end
 	if ATTSettingsWindow then ATTSettingsWindow:Hide(); end
 	if Settings and Settings.OpenToCategory and Settings.KEYBINDINGS_CATEGORY_ID then
-		Settings.OpenToCategory(Settings.KEYBINDINGS_CATEGORY_ID);
+		-- The second argument scrolls to an element by its name, if the game knows ATT's section by its name
+		Settings.OpenToCategory(Settings.KEYBINDINGS_CATEGORY_ID, BINDING_HEADER_ALLTHETHINGS);
 	elseif KeyBindingFrame_LoadUI then
 		KeyBindingFrame_LoadUI();
 		ShowUIPanel(KeyBindingFrame);
