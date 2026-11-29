@@ -132,7 +132,9 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 							isDaily = true,
 						},{
 							hqt(96198, name(HEADERS.NPC, 253201)),	-- Titanosaur
+							hqt(96199, name(HEADERS.NPC, 261811)),	-- Tor'Rel (and Izha'Rel)
 							hqt(96200, name(HEADERS.NPC, 261813)),	-- Venomridge
+							hqt(96201, name(HEADERS.NPC, 261812)),	-- Thunderhoof
 						}),
 					}),
 					inst(237, {	-- The Temple of Atal'hakkar
