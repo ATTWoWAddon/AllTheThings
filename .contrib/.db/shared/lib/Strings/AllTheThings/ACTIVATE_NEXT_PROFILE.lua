@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Activate Next Profile",
+	readable = "Next Profile",
 	constant = "ACTIVATE_NEXT_PROFILE",
 	export = true,
 	text = {
-		en = "Activate Next Profile",
+		en = "Next Profile",
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",

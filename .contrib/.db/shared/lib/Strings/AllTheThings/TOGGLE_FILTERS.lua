@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle Filters",
+	readable = "Default Filters",
 	constant = "TOGGLE_FILTERS",
 	export = true,
 	text = {
-		en = "Toggle Filters",
+		en = "Default Filters",
 		-- TODO: de = "",
 		es = "Alternar Filtros",
 		mx = "Switch de Filtros",

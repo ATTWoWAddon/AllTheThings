@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle Source Locations",
+	readable = "Source Locations",
 	constant = "TOGGLE_SOURCETEXT",
 	export = true,
 	text = {
-		en = "Toggle Source Locations",
+		en = "Source Locations",
 		de = "Quellen ein/aus",
 		es = "Activar ubicaciones de fuentes",
 		mx = "Activar ubicaciones de procedencias",

@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle Completed Groups",
+	readable = "Completed Groups",
 	constant = "TOGGLE_COMPLETEDGROUPS",
 	export = true,
 	text = {
-		en = "Toggle Completed Groups",
+		en = "Completed Groups",
 		de = "Abgeschlossene Gruppen ein/aus",
 		es = "Activar Grupos Completados",
 		mx = "Activar Grupos Completados",

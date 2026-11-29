@@ -19,7 +19,7 @@ local Sections = {
 	{ title = L.TOOLTIP_LABEL, pages = { L.TOOLTIP_LABEL, L.INFORMATION_PAGE } },
 	{ title = L.SETTINGS_SECTION_ALERTS, pages = { L.AUDIO_PAGE, L.REPORTING_LABEL } },
 	{ title = L.PROFILES_PAGE, pages = { L.PROFILES_PAGE } },
-	{ title = L.SETTINGS_SECTION_HELP, pages = { L.COMMANDS_PAGE, appName } },
+	{ title = L.SETTINGS_SECTION_HELP, pages = { L.COMMANDS_PAGE, L.KEYBINDINGS, appName } },
 	{ title = OTHER or "Other", pages = {} },
 };
 -- Pages which the sidebar only lists in the Advanced view

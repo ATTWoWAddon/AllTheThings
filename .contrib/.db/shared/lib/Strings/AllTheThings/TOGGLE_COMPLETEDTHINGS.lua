@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle Completed Things (Both)",
+	readable = "Completed Things (Both)",
 	constant = "TOGGLE_COMPLETEDTHINGS",
 	export = true,
 	text = {
-		en = "Toggle Completed Things (Both)",
+		en = "Completed Things (Both)",
 		de = "Erledigte Dinge ein/aus (Beides)",
 		es = "Activar Cosas Completadas (Ambas)",
 		mx = "Activar Cosas Completadas (Ambas)",

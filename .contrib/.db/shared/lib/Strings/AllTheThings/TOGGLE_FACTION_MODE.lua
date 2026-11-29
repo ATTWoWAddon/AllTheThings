@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle Faction Mode",
+	readable = "Faction Mode",
 	constant = "TOGGLE_FACTION_MODE",
 	export = true,
 	text = {
-		en = "Toggle Faction Mode",
+		en = "Faction Mode",
 		de = "Fraktions Modus ein/aus",
 		es = "Activar Modo Facción",
 		mx = "Activar Modo Facción",

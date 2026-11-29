@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle Completionist Mode",
+	readable = "Completionist Mode",
 	constant = "TOGGLE_COMPLETIONIST_MODE",
 	export = true,
 	text = {
-		en = "Toggle Completionist Mode",
+		en = "Completionist Mode",
 		de = "Completionist Modus ein/aus",
 		es = "Activar Modo Completista",
 		mx = "Activar Modo Completista",

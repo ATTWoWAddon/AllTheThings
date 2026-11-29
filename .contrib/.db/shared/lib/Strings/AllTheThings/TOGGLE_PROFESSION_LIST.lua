@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Toggle ATT Profession List",
+	readable = "Profession List",
 	constant = "TOGGLE_PROFESSION_LIST",
 	export = true,
 	text = {
-		en = "Toggle ATT Profession List",
+		en = "Profession List",
 		de = "ATT Berufs Liste ein/aus",
 		es = "Activar Lista de Profesiones ATT",
 		mx = "Activar Lista de Profesiones ATT",

@@ -1760,7 +1760,8 @@ settings.ToggleFilters = function(self)
 		app.print(L.FILTERS_DEFAULT .. " " .. L.FILTERS_PAGE .. " " .. L.ENABLED)
 	end
 end
-settings.ActivateNextProfile = function(self)
+-- Switches to the next (1) or previous (-1) Profile
+local function ActivateProfileInDirection(self, direction)
 	if AllTheThingsProfiles and AllTheThingsProfiles.Profiles then
 		-- The profiles follow the order of the Profiles page, without the ones which are skipped
 		local profileKeys = self:GetProfileOrder()
@@ -1771,7 +1772,7 @@ settings.ActivateNextProfile = function(self)
 		end
 		local nextKey
 		for i=1,#profileKeys - 1 do
-			local key = profileKeys[((currentProfile or 0) + i - 1) % #profileKeys + 1]
+			local key = profileKeys[((currentProfile or (direction > 0 and 0 or 1)) + i * direction - 1) % #profileKeys + 1]
 			if not self:IsProfileSkipped(key) then
 				nextKey = key
 				break
@@ -1790,6 +1791,12 @@ settings.ActivateNextProfile = function(self)
 	else
 		app.print(L.SWITCH_NO_NEXT_PROFILE)
 	end
+end
+settings.ActivateNextProfile = function(self)
+	ActivateProfileInDirection(self, 1)
+end
+settings.ActivatePreviousProfile = function(self)
+	ActivateProfileInDirection(self, -1)
 end
 settings.SetCompletionistMode = function(self, completionistMode)
 	self:Set("Completionist", completionistMode)
