@@ -628,7 +628,6 @@ q(78675),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(78676),	-- CLASSIC:The Eye of Bhossca	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(78680),	-- 	 CLASSIC:Rumors Abound	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(78681),	-- 	 CLASSIC:The Conjuring	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(78682),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(78684),	-- 	 CLASSIC:Mysterious Traveler	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(78702),	-- 	 CLASSIC:Raszel Ander	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(78832),	-- TBC:	 WOTLK:	 CATA:	 MOP:

@@ -3,6 +3,7 @@ local appName, _ = ...
 _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
 local hqt,m,x=_.CreateHQT,_.CreateMap,_.CreateExpansion;
 categories.HiddenQuestTriggers={
+hqt(78682,{awp=16001,c={4}}),
 hqt(98338,{awp=16001}),
 hqt(99582,{awp=16001}),
 hqt(98289,{awp=16001}),

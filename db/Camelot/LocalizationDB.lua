@@ -4117,6 +4117,7 @@ local phases = {
 } L.PHASES = phases
 -- Automatic Types
 L.QUEST_NAMES = {
+	[78682] = "S03 - Rogue 35 Quest Reward",
 	[95600] = "Opened the Old Chest",
 }
 -- Supported Locales
