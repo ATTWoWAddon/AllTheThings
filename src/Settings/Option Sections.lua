@@ -94,6 +94,8 @@ end
 local function ResetOption(option)
 	if option.reset then
 		option.reset();
+		-- Own resets (e.g. the Window keybindings) don't go through a setting, which would refresh the page
+		settings:Refresh();
 		return;
 	end
 	if option.setting then
