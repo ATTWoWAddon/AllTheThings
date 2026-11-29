@@ -935,7 +935,7 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 					{ "pop" },
 					{ "select", "itemID",
 						16059,	-- Common Brown Shirt
-						3428,	-- Common Grey Shirt
+						3428,	-- Common Gray Shirt
 						16060,	-- Common White Shirt
 					},
 				},
@@ -1133,6 +1133,18 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 					i(6377, {	-- Formula: Enchant Boots - Minor Agility (RECIPE!)
 						isLimited = true,
 					}),
+				},
+			}),
+			n(3014, {	-- Nida Winterhoof <Herbalism Supplies>
+				coord = { 49.2, 39.6, THUNDER_BLUFF },
+				races = HORDE_ONLY,
+				groups = {
+					i(3422),	-- Beautiful Wildflowers
+					i(3420),	-- Black Rose
+					i(3424),	-- Bouquet of Black Roses
+					i(3423),	-- Bouquet of White Roses
+					i(3419),	-- Red Rose
+					i(3421),	-- Simple Wildflowers
 				},
 			}),
 			n(8398, {	-- Ohanko <Two Handed Weapon Merchant>

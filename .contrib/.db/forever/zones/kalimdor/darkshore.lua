@@ -700,6 +700,7 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 				coord = { 43.5, 76.3, MAP.DARKSHORE },
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				lockCriteria = { 1, "questID", 949 },	-- The Twilight Camp
 				groups = {
 					i(5251),	-- Phial of Scrying
 				},
@@ -711,6 +712,7 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 				coord = { 43.5, 76.3, MAP.DARKSHORE },
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				lockCriteria = { 1, "questID", 950 },	-- Return to Onu
 				groups = {
 					i(5251),	-- Phial of Scrying
 				},
@@ -908,6 +910,14 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 					i(15396),	-- Curvewood Dagger
 					i(15397),	-- Oakthrush Staff
 				},
+			}),
+			q(6072, {	-- The Hunter's Path [Darkshore]
+				qg = 3693,	-- Terenthis
+				coord = { 39.2, 43.4, MAP.DARKSHORE },
+				races = { NIGHTELF },
+				classes = { HUNTER },
+				isBreadcrumb = true,
+				lvl = 10,
 			}),
 			q(944, {	-- The Master's Glaive
 				sourceQuest = 948,	-- Onu

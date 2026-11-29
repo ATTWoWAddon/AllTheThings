@@ -1282,6 +1282,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			}),
 			q(96028, {	-- Magic Over Might
 				-- TODO: Wowhead doesn't list the quest giver yet. Turned in to Bal'mog in Bolder'ok.
+				timeline = { TIMELINE.CREATED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 38,
 				groups = {
@@ -1307,6 +1308,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			}),
 			q(96027, {	-- Might Over Magic
 				-- TODO: Wowhead doesn't list the quest giver yet. Turned in to Bal'mog in Bolder'ok.
+				timeline = { TIMELINE.CREATED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 38,
 				groups = {
@@ -1955,7 +1957,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			q(95181, {	-- Twilight Scouting Report
 				-- TODO: Wowhead doesn't list the quest giver yet.
 				qi = 268516,	-- Twilight Scouting Report (PQI!)
-				timeline = { TIMELINE.ADDED_1_60_1 },
+				timeline = { TIMELINE.CREATED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 36,
 			}),
@@ -2157,6 +2159,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 				groups = {
 					i(281648),	-- Gul'gash's Greathammer
+				},
+			}),
+			n(257034, {	-- Mad Marrius
+				coords = {
+					{ 45.4, 56.0, MAP.RIVERGLADES },
+					{ 45.6, 55.8, MAP.RIVERGLADES },
+				},
+				groups = {
+					i(281657),	-- Corrupted Riverglades Pendant
 				},
 			}),
 			n(259801, {	-- Mosh'gra

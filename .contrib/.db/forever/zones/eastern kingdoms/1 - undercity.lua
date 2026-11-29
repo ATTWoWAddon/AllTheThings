@@ -394,6 +394,22 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 					}),
 				},
 			}),
+			q(5679, {	-- Dark Sacrifice [Undercity]
+				altQuests = {
+					5646,	-- Dark Sacrifice [Orgrimmar]
+					5644,	-- Dark Sacrifice [Thunder Bluff]
+				},
+				qg = 4606,	-- Aelthalyste
+				coord = { 49.01, 18.32, MAP.UNDERCITY },
+				classes = { PRIEST },
+				races = { UNDEAD },
+				lvl = 20,
+				groups = {
+					{
+						recipeID = 1277324,	-- Dark Sacrifice
+					},
+				},
+			}),
 			q(1507, {	-- Devourer of Souls [Orgrimmar]
 				altQuests = { 1472 },	-- Devourer of Souls [Undercity]
 				qg = 5875,	-- Dan'rul Bloodeye
@@ -410,23 +426,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 				classes = { WARLOCK },
 				isBreadcrumb = true,
 				lvl = 20,
-			}),
-			q(5679, {	-- Devouring Plague [Undercity]
-				altQuests = {
-					5646,	-- Devouring Plague [Orgrimmar]
-					5644,	-- Devouring Plague [Thunder Bluff]
-				},
-				qg = 4606,	-- Aelthalyste
-				coord = { 49.01, 18.32, MAP.UNDERCITY },
-				classes = { PRIEST },
-				races = { UNDEAD },
-				lvl = 20,
-				groups = {
-					{
-						recipeID = 2944,	-- Devouring Plague (Rank 1)
-						rank = 1,
-					},
-				},
 			}),
 			q(1846, {	-- Dragonmaw Shinbones
 				sourceQuest = 1841,	-- Velora Nitely and the Brutal Legguards
@@ -1219,7 +1218,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 					2321,	-- Fine Thread
 					6256,	-- Fishing Pole
 					2605,	-- Green Dye
-					4340,	-- Grey Dye
+					4340,	-- Gray Dye
 					8343,	-- Heavy Silken Thread
 					4400,	-- Heavy Stock
 					2692,	-- Hot Spices
@@ -1382,7 +1381,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 					2131,	-- Shortsword
 					2494,	-- Stiletto
 					2490,	-- Tomahawk
-					2489,	-- Two-Handed Sword
+					2489,	-- Two-handed Sword
 					2495,	-- Walking Stick
 					2493,	-- Wooden Mallet
 				}},

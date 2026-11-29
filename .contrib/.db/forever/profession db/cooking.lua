@@ -112,6 +112,7 @@ i(274415, 1294014);	-- Sweetpaw Jam
 i(249882, 1249960);	-- Triage Tea
 i(286153, 1319313);	-- Plated Armorfish
 i(250184, 1250153);	-- Raptor Rouladen
+i(250183, 1250152);	-- Prehistoric Pulled Raptor
 i(250173, 1250142);	-- Savory Stag Sliders
 i(273115, 1263067);	-- Iron Oven
 i(249883, 1249961);	-- Sunny Tea
@@ -145,8 +146,6 @@ i(250394),	-- TODO: Item name not known yet.
 r(1225760),	-- Sunrise Omelette
 i(238647),	-- Recipe: Sunrise Omelette
 i(250396),	-- TODO: Item name not known yet.
-r(1250152),	-- Prehistoric Pulled Raptor
-i(250183),	-- Recipe: Prehistoric Pulled Raptor
 r(1250143),	-- Soaring Pamplona
 i(250174),	-- Recipe: Soaring Pamplona
 r(1225763),	-- Grand Lobster Banquet

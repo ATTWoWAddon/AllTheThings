@@ -206,6 +206,19 @@ instanceroot(2998, {	-- Excavation Site: Wetlands
 			},
 		}),
 		n(ZONE_DROPS, {
+			i(286986, {	-- Abandoned Leggings
+				crs = {
+					260796,	-- Marsh Crocolisk
+					260797,	-- Elder Crocolisk
+					260799,	-- Young Riptooth
+					260800,	-- Thicket Lurker
+					260801,	-- Thicket Hunter
+					260803,	-- Highland Spider
+					260804,	-- Highland Lurker
+					260809,	-- Highland Tortoise
+					260810,	-- Highland Snapper
+				},
+			}),
 			i(286983, {	-- Ancient Cleaver
 				crs = {
 					260798,	-- Young Crocolisk
@@ -230,6 +243,21 @@ instanceroot(2998, {	-- Excavation Site: Wetlands
 				crs = {
 					260800,	-- Thicket Lurker
 					260803,	-- Highland Spider
+				},
+			}),
+			i(286982, {	-- Unearthed Barrier
+				crs = {
+					260796,	-- Marsh Crocolisk
+					260797,	-- Elder Crocolisk
+					260798,	-- Young Crocolisk
+					260799,	-- Young Riptooth
+					260800,	-- Thicket Lurker
+					260801,	-- Thicket Hunter
+					260802,	-- Thicket Matriarch
+					260803,	-- Highland Spider
+					260804,	-- Highland Lurker
+					260809,	-- Highland Tortoise
+					274715,	-- Marsh Skulker
 				},
 			}),
 		}),

@@ -64,6 +64,19 @@ instanceroot(2974, {	-- Blackmaw Hold
 					}),
 				},
 			}),
+			q(96246, {	-- Blackmaw Pouches (Repeatable)
+				qg = 235903,	-- Ekkal
+				coord = { 42.0, 38.8, MAP.AZSHARA },
+				maxReputation = { FACTION_TIMBERMAW_HOLD, EXALTED },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 55,
+				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/5 Blackmaw Pouch
+						provider = { "i", 273050 },	-- Blackmaw Pouch
+					}),
+				},
+			}),
 			q(92065, {	-- Blackmaw Reclamation
 				sourceQuest = 86814,	-- Blackmaw Counter-Offensive
 				qg = 236573,	-- Gatekeeper Rageroar
@@ -95,6 +108,20 @@ instanceroot(2974, {	-- Blackmaw Hold
 					i(260213),	-- Great Bear Claw
 					i(260214),	-- Staff of Wild Beasts
 					i(260215),	-- Wild Malleus
+				},
+			}),
+			q(92067, {	-- Feeding Time!
+				qg = 249717,	-- Flesh-Eating Lasher
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				repeatable = true,
+				lvl = 45,
+				groups = {
+					objective(1, {	-- 0/1 Fel-Tainted Flesh
+						provider = { "i", 249695 },	-- Fel-Tainted Flesh
+					}),
+					i(249900, {	-- Regurgitated Seed Pod
+						i(249898),	-- Wilted Lashling Bud (PET!)
+					}),
 				},
 			}),
 			q(92344, {	-- Get to the Roots of It
@@ -139,12 +166,31 @@ instanceroot(2974, {	-- Blackmaw Hold
 				},
 			}),
 		}),
+		n(RARES, {
+			n(269104, {	-- Moontouched Wanderer
+				i(280080),	-- Claymore of Two Moons
+				i(280079),	-- Lunarlight Robe
+			}),
+		}),
 		n(ZONE_DROPS, {
+			i(249695),	-- Fel-Tainted Flesh
 			i(252893, {	-- Pattern: Timbermaw Tunic (RECIPE!)
 				cr = 258516,	-- Blackmaw Druid
 			}),
 			i(251453, {	-- Plans: Breastplate of Salvation (RECIPE!)
 				cr = 247248,	-- Legashi Summoner
+			}),
+			i(287036, {	-- Satyr's Touch
+				maps = { MAP.AZSHARA },
+				crs = {
+					247235,	-- Legashi Subjugator
+					247248,	-- Legashi Summoner
+					255247,	-- Swarming Imp
+					255347,	-- Legashi Slayer
+					258668,	-- Legashi Ritualist
+					268864,	-- Legashi Plaguebringer
+					272307,	-- Legashi Satyr
+				},
 			}),
 		}),
 		e(3315, {	-- Withermaw

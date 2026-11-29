@@ -329,7 +329,15 @@ instanceroot(229, {	-- Blackrock Spire
 					i(12529),	-- Smolderweb Hatchling (PET!)
 				},
 			}),
-			q(97883, {	-- End of the Dark Horde
+			q(84377, {	-- End of the Dark Horde (1/2)
+				description = "Turning this quest in will cause the Might of Stormwind world buff to drop for those in Stormwind City.",
+				qs = 227911,	-- Head of Rend Blackhand (QS!)
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = ALLIANCE_ONLY,
+				lvl = 60,
+			}),
+			q(97883, {	-- End of the Dark Horde (2/2)
+				sourceQuest = 84377,	-- End of the Dark Horde (1/2)
 				qg = 332,	-- Master Mathias Shaw <Leader of SI:7>
 				qi = 278836,	-- Head of Rend Blackhand (PQI!)
 				coord = { 78.4, 70.6, MAP.STORMWIND_CITY },
@@ -632,7 +640,7 @@ instanceroot(229, {	-- Blackrock Spire
 				requireSkill = ARMORSMITH,
 				learnedAt = 275,
 				lvl = 55,
-				sym = {{ "select", "itemID", 9224 }},	-- Potion of Demonslaying
+				sym = {{ "select", "itemID", 9224 }},	-- Potion of Demon Slaying
 				groups = {
 					objective(1, {	-- 0/1 Soul Stained Pike
 						provider = { "i", 12847 },	-- Soul Stained Pike
@@ -1247,6 +1255,9 @@ instanceroot(229, {	-- Blackrock Spire
 				}),
 				n(10429, {	-- Warchief Rend Blackhand
 					i(12630),	-- Head of Rend Blackhand
+					i(227911, {	-- Head of Rend Blackhand
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 					i(12583),	-- Blackhand Doomsaw
 					i(12940),	-- Dal'Rend's Sacred Charge
 					i(12939),	-- Dal'Rend's Tribal Guardian

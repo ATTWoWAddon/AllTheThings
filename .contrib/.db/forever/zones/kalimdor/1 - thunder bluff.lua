@@ -313,6 +313,22 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 					}),
 				},
 			}),
+			q(5644, {	-- Dark Sacrifice [Thunder Bluff]
+				altQuests = {
+					5646,	-- Dark Sacrifice [Orgrimmar]
+					5679,	-- Dark Sacrifice [Undercity]
+				},
+				qg = 3044,	-- Miles Welsh <Priest Trainer>
+				coord = { 26.0, 15.8, MAP.THUNDER_BLUFF },
+				classes = { PRIEST },
+				races = { UNDEAD },
+				lvl = 20,
+				groups = {
+					{
+						recipeID = 1277324,	-- Dark Sacrifice
+					},
+				},
+			}),
 			q(1205, {	-- Deadmire
 				qg = 3441,	-- Melor Stonehoof
 				coord = { 61.52, 80.88, MAP.THUNDER_BLUFF },
@@ -325,23 +341,6 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 						coord = { 47.6, 56.6, MAP.DUSTWALLOW_MARSH },
 						cr = 4841,	-- Deadmire
 					}),
-				},
-			}),
-			q(5644, {	-- Devouring Plague [Thunder Bluff]
-				altQuests = {
-					5646,	-- Devouring Plague [Orgrimmar]
-					5679,	-- Devouring Plague [Undercity]
-				},
-				qg = 3044,	-- Miles Welsh <Priest Trainer>
-				coord = { 26.0, 15.8, MAP.THUNDER_BLUFF },
-				classes = { PRIEST },
-				races = { UNDEAD },
-				lvl = 20,
-				groups = {
-					{
-						recipeID = 2944,	-- Devouring Plague (Rank 1)
-						rank = 1,
-					},
 				},
 			}),
 			q(1064, {	-- Forsaken Aid
@@ -809,7 +808,7 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 					{ "pop" },
 					{ "select", "itemID",
 						16059,	-- Common Brown Shirt
-						3428,	-- Common Grey Shirt
+						3428,	-- Common Gray Shirt
 						16060,	-- Common White Shirt
 					},
 				},
@@ -860,7 +859,7 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 					2494,	-- Stiletto
 					1196,	-- Tabar
 					2490,	-- Tomahawk
-					2489,	-- Two-Handed Sword
+					2489,	-- Two-handed Sword
 					2495,	-- Walking Stick
 					2493,	-- Wooden Mallet
 				}},
@@ -1045,15 +1044,21 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 					}),
 				},
 			}),
-			n(3014, {	-- Nida Winterhoof <Herbalism Supplier>
+			n(3014, {	-- Nida Winterhoof <Herbalism Supplies>
 				coord = { 49.2, 39.6, MAP.THUNDER_BLUFF },
 				groups = {
+					i(3422),	-- Beautiful Wildflowers
+					i(3420),	-- Black Rose
+					i(3424),	-- Bouquet of Black Roses
+					i(3423),	-- Bouquet of White Roses
 					i(278079, {	-- Bundle of Herbs
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 					i(281041, {	-- Bundle of Herbs
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
+					i(3419),	-- Red Rose
+					i(3421),	-- Simple Wildflowers
 				},
 			}),
 			n(8398, {	-- Ohanko <Two Handed Weapon Merchant>
@@ -1109,7 +1114,7 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 					2321,	-- Fine Thread
 					6256,	-- Fishing Pole
 					2605,	-- Green Dye
-					4340,	-- Grey Dye
+					4340,	-- Gray Dye
 					8343,	-- Heavy Silken Thread
 					4400,	-- Heavy Stock
 					2692,	-- Hot Spices

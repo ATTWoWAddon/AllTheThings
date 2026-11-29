@@ -831,6 +831,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 					{ 37.8, 44.2, MAP.THE_HINTERLANDS },
 					{ 36.8, 51.2, MAP.THE_HINTERLANDS },
 				},
+				groups = {
+					i(283545, {	-- Moonchaser's Headdress
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8216, {	-- Retherokk the Berserker
 				coords = {

@@ -12,6 +12,9 @@ instanceroot(2970, {	-- The Drowned City
 	groups = {
 		n(ZONE_DROPS, {
 			i(286997),	-- Depth-Risen Leggings
+			i(287002, {	-- Risen Sentry's Links
+				cr = 258792,	-- Risen Sentry
+			}),
 		}),
 		n(QUESTS, {
 			q(96078, {	-- A Tale Spun Around the Fire
@@ -212,6 +215,22 @@ instanceroot(2970, {	-- The Drowned City
 				},
 			}),
 		}),
+		n(COMMON_BOSS_DROPS, {
+			crs = {
+				258905,	-- Zul'Alai
+				258924,	-- Var'Taka
+				260042,	-- Captain Dreadrise
+				260202,	-- Deathless Marrow
+				263886,	-- Primeval Elemental
+				260243,	-- Min'loth the Serpent
+				260468,	-- "Pyromancer" Braxton
+				264172,	-- Umbra
+				264177,	-- Gill
+			},
+			groups = {
+				i(271718),	-- Linken's Boots of Iron
+			},
+		}),
 		e(3474, {	-- Zul'Alai
 			creatureID = 258905,	-- Zul'Alai
 			groups = {
@@ -267,6 +286,13 @@ instanceroot(2970, {	-- The Drowned City
 			i(274606),	-- Bloodspine Staff
 			i(274614),	-- Knucklebone Ring
 			i(274607),	-- Viscera Spaulders
+		}),
+		n(264177, {	-- Gill
+			description = "This is a rare spawn that is not always present.",
+			groups = {
+				i(286646),	-- Gill's Gills
+				i(286649),	-- Tidebound Dagger
+			},
 		}),
 		n(264172, {	-- Umbra
 			description = "This is a rare spawn that is not always present.",

@@ -208,16 +208,16 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 		n(DECOR, sharedDataSelf({timeline = { ADDED_11_2_7 }}, {
 			i(257100),	-- Apothecary's Worktable (DECOR!)
 			i(257041),	-- Stoppered Black Potion (DECOR!)
-			i(262639),	-- Black Dye Pigment
-			i(262643),	-- Blue Dye Pigment
-			i(262642),	-- Brown Dye Pigment
-			i(262647),	-- Green Dye Pigment
-			i(262656),	-- Orange Dye Pigment
-			i(262625),	-- Purple Dye Pigment
-			i(262655),	-- Red Dye Pigment
-			i(262628),	-- Teal Dye Pigment
-			i(260947),	-- White Dye Pigment
-			i(262648),	-- Yellow Dye Pigment
+			i(262639, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Black Dye Pigment
+			i(262643, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Blue Dye Pigment
+			i(262642, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Brown Dye Pigment
+			i(262647, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Green Dye Pigment
+			i(262656, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Orange Dye Pigment
+			i(262625, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Purple Dye Pigment
+			i(262655, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Red Dye Pigment
+			i(262628, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Teal Dye Pigment
+			i(260947, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- White Dye Pigment
+			i(262648, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Yellow Dye Pigment
 		})),
 		filter(REAGENTS, {
 			i(12360),	-- Arcanite Bar
@@ -815,7 +815,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 			i(203810, {timeline = { ADDED_10_0_7 }}),	-- Gurubashi Carver
 			i(203806, {timeline = { ADDED_10_0_7 }}),	-- Gurubashi Crusher
 			i(203809, {timeline = { ADDED_10_0_7 }}),	-- Gurubashi Grinder
-			i(203797, {timeline = { ADDED_10_0_7 }}),	-- Gurubashi HexXxer
+			i(203797, {timeline = { ADDED_10_0_7 }}),	-- Gurubashi Hexxer
 			i(203812, {timeline = { ADDED_10_0_7 }}),	-- Gurubashi Poker
 			i(203801, {timeline = { ADDED_10_0_7 }}),	-- Gurubashi Slicer
 			-- #if AFTER TBC
@@ -4031,16 +4031,16 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 			i(246420),	-- Kharanos Bookcase (DECOR!)
 			i(258289),	-- Thunder Bluff Totem (DECOR!)
 			i(246423),	-- Wooden Ironforge Table (DECOR!)
-			i(262639),	-- Black Dye Pigment
-			i(262643),	-- Blue Dye Pigment
-			i(262642),	-- Brown Dye Pigment
-			i(262647),	-- Green Dye Pigment
-			i(262656),	-- Orange Dye Pigment
-			i(262625),	-- Purple Dye Pigment
-			i(262655),	-- Red Dye Pigment
-			i(262628),	-- Teal Dye Pigment
-			i(260947),	-- White Dye Pigment
-			i(262648),	-- Yellow Dye Pigment
+			i(262639, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Black Dye Pigment
+			i(262643, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Blue Dye Pigment
+			i(262642, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Brown Dye Pigment
+			i(262647, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Green Dye Pigment
+			i(262656, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Orange Dye Pigment
+			i(262625, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Purple Dye Pigment
+			i(262655, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Red Dye Pigment
+			i(262628, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Teal Dye Pigment
+			i(260947, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- White Dye Pigment
+			i(262648, { timeline = { ADDED_11_2_7, REMOVED_12_1_0 } }),	-- Yellow Dye Pigment
 		})),
 		-- Non-reagent crafts:
 		filter(HELD_IN_OFF_HAND, {
@@ -4581,7 +4581,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 			i(29159),	-- Glowing Thorium Band
 			i(20955),	-- Golden Dragon Ring
 			i(29157),	-- Golden Ring of Power
-			i(21932),	-- Heavy Cooper Ring
+			i(21932),	-- Heavy Copper Ring
 			i(30420),	-- Heavy Jade Ring
 			i(20826),	-- Heavy Silver Ring
 			i(20821),	-- Inlaid Malachite Ring
@@ -6549,7 +6549,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 		i(8928),	-- Instant Poison VI
 		i(5237),	-- Mind-Numbing Poison
 		i(6951),	-- Mind-Numbing Poison II
-		i(9186),	-- Mind-Numbing Poison III
+		i(9186),	-- Mind-numbing Poison III
 		i(10918),	-- Wound Poison
 		i(10920),	-- Wound Poison II
 		i(10921),	-- Wound Poison III
@@ -6845,7 +6845,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 			i(10027),	-- Black Mageweave Shoulders
 			i(9998),	-- Black Mageweave Vest
 			i(4336),	-- Black Swashbuckler's Shirt
-			i(203796, {timeline = { ADDED_10_0_7 }}),	-- Bloodlords Embrace
+			i(203796, {timeline = { ADDED_10_0_7 }}),	-- Bloodlord's Embrace
 			applyclassicphase(PHASE_FOUR, i(19684, {timeline = { REMOVED_4_0_3, ADDED_10_0_7 }})),	-- Bloodvine Boots
 			applyclassicphase(PHASE_FOUR, i(19683, {timeline = { REMOVED_4_0_3, ADDED_10_0_7 }})),	-- Bloodvine Leggings
 			applyclassicphase(PHASE_FOUR, i(19682, {timeline = { REMOVED_4_0_3, ADDED_10_0_7 }})),	-- Bloodvine Vest

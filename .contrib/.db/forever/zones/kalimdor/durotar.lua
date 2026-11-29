@@ -580,13 +580,7 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 			}),
 			q(97281, {	-- A Simmering Storm
 				qs = 277661,	-- Dull Storm Orb (QS!)
-				coord = { 51.5, 21.6, MAP.DUROTAR },
-				crs = {
-					3118,	-- Dustwind Storm Witch
-					276194,	-- Dustwind Eggtender
-				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = HORDE_ONLY,
 				lvl = 7,
 			}),
 			q(818, {	-- A Solvent Spirit
@@ -665,10 +659,8 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 			}),
 			q(832, {	-- Burning Shadows
 				qs = 4903,	-- Eye of Burning Shadow (QS!)
-				coord = { 51.78, 9.56, MAP.DUROTAR },
 				maps = { MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
-				cr = 3204,	-- Gazz'uz
 				lvl = 4,
 			}),
 			q(97899, {	-- Camping 101: Alchemy [Durotar]
@@ -1305,7 +1297,6 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 				sourceQuest = 834,	-- Winds in the Desert
 				qg = 3293,	-- Rezlak
 				coord = { 46.4, 23.0, MAP.DUROTAR },
-				--races = ALL_RACES,	-- Crieve: Yes, doable on Alliance.
 				lvl = 7,
 				groups = {
 					objective(1, {	-- 0/12 Dustwind Savage
@@ -1361,7 +1352,6 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 				qg = 3293,	-- Rezlak
 				coord = { 46.4, 23.0, MAP.DUROTAR },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = HORDE_ONLY,
 				lvl = 7,
 				groups = {
 					objective(1, {	-- 0/5 Charged Thunder Lizard Organ
@@ -1688,7 +1678,6 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 			q(834, {	-- Winds in the Desert
 				qg = 3293,	-- Rezlak
 				coord = { 46.4, 23.0, MAP.DUROTAR },
-				--races = ALL_RACES,	-- Crieve: Yes, doable on Alliance.
 				lvl = 7,
 				groups = {
 					objective(1, {	-- 0/5 Sack of Supplies
@@ -1858,6 +1847,16 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 					{ "pop" },
 				},
 			}),
+			n(3165, {	-- Ghrawt <Bowyer>
+				coord = { 52.0, 41.1, MAP.DUROTAR },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2506,	-- Hornwood Recurve Bow
+					2507,	-- Laminated Recurve Bow
+					11362,	-- Medium Quiver
+					5439,	-- Small Quiver
+				}},
+			}),
 			n(3881, {	-- Grimtak
 				coord = { 51.2, 42.6, MAP.DUROTAR },
 				races = HORDE_ONLY,
@@ -1923,7 +1922,7 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 					2491,	-- Large Axe
 					2494,	-- Stiletto
 					2490,	-- Tomahawk
-					2489,	-- Two-Handed Sword
+					2489,	-- Two-handed Sword
 					2495,	-- Walking Stick
 					2493,	-- Wooden Mallet
 				}},
@@ -1937,7 +1936,7 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 					2491,	-- Large Axe
 					2494,	-- Stiletto
 					2490,	-- Tomahawk
-					2489,	-- Two-Handed Sword
+					2489,	-- Two-handed Sword
 					2495,	-- Walking Stick
 					2493,	-- Wooden Mallet
 				}},
@@ -1988,13 +1987,20 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 		}),
 		n(ZONE_DROPS, {
 			i(4882, {	-- Benedict's Key
-				cr = 3192,	-- Lieutenant Benedict
 				coord = { 59.6, 58.2, MAP.DUROTAR },
+				cr = 3192,	-- Lieutenant Benedict
 			}),
-			i(275722, {	-- Ukor's Lost Pack (QS!)
-				coord = { 49.5, 56.4, MAP.DUROTAR },
+			i(277661, {	-- Dull Storm Orb (QS!)
+				coord = { 51.5, 21.6, MAP.DUROTAR },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cr = 266851,	-- Ukorsbane
+				crs = {
+					3118,	-- Dustwind Storm Witch
+					276194,	-- Dustwind Eggtender
+				},
+			}),
+			i(4903, {	-- Eye of Burning Shadow
+				coord = { 51.78, 9.56, MAP.DUROTAR },
+				cr = 3204,	-- Gazz'uz
 			}),
 			i(275724, {	-- Hexed Pendant
 				description = "You can continue to Disenchant these to level your enchanting well beyond skill level 40.",
@@ -2014,6 +2020,11 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 					3127,	-- Venomtail Scorpid
 				},
 				description = "Only drops from scorpids in Durotar, excluding Echo Isles and Valley of Trials.",
+			}),
+			i(275722, {	-- Ukor's Lost Pack (QS!)
+				coord = { 49.5, 56.4, MAP.DUROTAR },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				cr = 266851,	-- Ukorsbane
 			}),
 		}),
 	},

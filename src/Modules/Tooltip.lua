@@ -976,15 +976,31 @@ do
 	local RetryNPCs = {}
 	local IsRetrieving = app.Modules.RetrievingData.IsRetrieving
 	local CandidatesByMapID = {}
+	-- Builds still in progress, per map. Each hover only searches NPCs for BUILD_BUDGET_MS and continues on the next
+	-- hover: the tooltip runs inside Blizzard's tooltip handler, where a full build of a large instance (e.g. right after
+	-- a boss kill refreshed the collection data) runs into the "script ran too long" limit.
+	local BuildsByMapID = {}
+	local BUILD_BUDGET_MS = 10
 	local function BuildCandidates(mapID)
-		local ids, count = {}, { 0 }
-		for _,group in ipairs(SearchForField("mapID", mapID) or app.EmptyTable) do
-			CollectNPCIDs(group, ids, count)
+		local build = BuildsByMapID[mapID]
+		if not build then
+			local ids, count = {}, { 0 }
+			for _,group in ipairs(SearchForField("mapID", mapID) or app.EmptyTable) do
+				CollectNPCIDs(group, ids, count)
+			end
+			local npcIDs = {}
+			for npcID in pairs(ids) do npcIDs[#npcIDs + 1] = npcID end
+			-- NPCs whose text is identical apart from their Creature ID (e.g. several "Mining Monkey" IDs) share one
+			-- candidate, so a shared name shows one block instead of one per ID.
+			build = { npcIDs = npcIDs, index = 1, candidates = {}, byContent = {}, byName = {}, working = false }
+			BuildsByMapID[mapID] = build
 		end
-		-- NPCs whose text is identical apart from their Creature ID (e.g. several "Mining Monkey" IDs) share one
-		-- candidate, so a shared name shows one block instead of one per ID.
-		local candidates, byContent, byName, working = {}, {}, {}, false
-		for npcID in pairs(ids) do
+		local npcIDs, index = build.npcIDs, build.index
+		local candidates, byContent, byName, working = build.candidates, build.byContent, build.byName, build.working
+		local deadline = debugprofilestop() + BUILD_BUDGET_MS
+		while index <= #npcIDs and debugprofilestop() < deadline do
+			local npcID = npcIDs[index]
+			index = index + 1
 			local name = app.NPCNameFromID[npcID]
 			-- Inside instances the client hands out NPC names as secrets too; CompareStrings accepts those, so keep them.
 			if issecretvalue(name) or (name and name ~= "") then
@@ -1068,12 +1084,16 @@ do
 				end
 			end
 		end
-		-- Only keep a finished build; an unfinished one is rebuilt on the next hover
+		build.index, build.working = index, working
+		-- Out of time: show the candidates built so far and continue on the next hover
+		if index <= #npcIDs then return candidates, true end
+		BuildsByMapID[mapID] = nil
+		-- Only keep a finished build; one with text still loading is rebuilt on the next hover
 		if not working then CandidatesByMapID[mapID] = candidates end
 		return candidates, working
 	end
 	-- Rebuild lazily after the map changes or ATT refreshes collection data.
-	local function WipeCandidates() wipe(CandidatesByMapID) end
+	local function WipeCandidates() wipe(CandidatesByMapID) wipe(BuildsByMapID) end
 	app.AddEventHandler("OnCurrentMapIDChanged", WipeCandidates)
 	app.AddEventHandler("OnRefreshComplete", WipeCandidates)
 

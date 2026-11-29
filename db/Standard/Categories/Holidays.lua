@@ -11512,6 +11512,7 @@ i(44844,{b=1,f=55,spellID=62012})}}),
 q(14023,{coords={
 [37]={{34,51.4}}},cost={{"i",44835,5},{"i",30816,5}},e=101,isYearly=1,qgs={34675},qis={44837},r=2}),
 q(14037,{coords={
+[18]={{61.4,67.4}},
 [90]={{64.2,10.3}}},cost={{"i",44835,5},{"i",30816,5}},e=101,isYearly=1,qgs={34677},qis={44837},r=1}),
 q(14030,{coords={
 [37]={{33.9,50.8}}},cost={{"i",44836,5},{"i",44837,5}},e=101,isYearly=1,qgs={34744},r=2,sourceQuests={14028}}),
@@ -11880,6 +11881,8 @@ s(220950,225201,{b=1,cost={{"c",1166,100}},e=1508,f=31}),
 s(220943,225194,{b=1,cost={{"c",1166,35}},e=1508,f=8}),
 s(220947,225198,{b=1,cost={{"c",1166,100}},e=1508,f=28})}})}})}}),
 inst(63,{difficultyID=24,e=1508,savedInstanceID=36,g={
+h(-63,{e=1508,g={
+s(3954,10402,{e=1508,f=5,loc=47,lvl=7,modID=22})}}),
 e(2613,{e=1508,npcID=644,g={
 i(224735,{b=1,e=1508,f=51,lvl=8,modID=22}),
 s(220564,224731,{b=1,e=1508,f=6,loc=45,lvl=12,modID=22}),
@@ -16836,7 +16839,7 @@ q(57298,{coords={
 [75]={{53.5,54.7}}},e=242,lvl=30,qgs={157113},rwp=90001,sourceQuests={57249},u=2}),
 q(57300,{awp=110002,coords={
 [71]={{62.3,51.8}}},e=242,isWeekly=1,lvl=10,pvp=1,qgs={223882},g={
-i(233014,{awp=110005,b=1,e=242,f=55,lvl=80,pvp=1,sym={{"select","symselector",68},{"pop"},{"where","headerID",-58},{"extract","itemID"}}})}})}}),
+i(233014,{awp=110005,b=1,e=242,f=55,lvl=80,pvp=1,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"}}})}})}}),
 h(-58,{e=242,g={
 n(158061,{coords={
 [75]={{50.7,41.1}}},e=242,g={
@@ -16885,7 +16888,7 @@ i(171177,{b=1,e=242,u=2})}})}}),
 h(-45,{e=242,g={
 q(60215,{coords={
 [71]={{62.3,51.8}}},e=242,isWeekly=1,lvl=30,qgs={223882},g={
-i(233014,{awp=110005,b=1,e=242,f=55,lvl=80,sym={{"select","symselector",68},{"pop"},{"where","headerID",-58},{"extract","itemID"}}})}})}}),
+i(233014,{awp=110005,b=1,e=242,f=55,lvl=80,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"}}})}})}}),
 h(-58,{e=242,g={
 n(158061,{coords={
 [75]={{50.7,41.1}}},e=242,g={
@@ -17028,8 +17031,8 @@ crit(70581,{achID=40999,e=242,id=12,providers={{"n",232571}}})}})}}),
 h(-45,{e=242,g={
 q(82817,{coords={
 [84]={{56,18.4}},
-[85]={{52.8,82.8}}},e=242,isWeekly=1,lvl=30,qgs={234556},rwp=110007,u=2,g={
-i(232471,{b=1,e=242,lvl=80,sym={{"select","symselector",68},{"pop"},{"where","headerID",-58},{"extract","itemID"}},u=2})}}),
+[85]={{52.8,82.8}}},e=242,isWeekly=1,lvl=30,qgs={234556},qis={224278},rwp=110007,u=2,g={
+i(232471,{b=1,e=242,lvl=80,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"}},u=2})}}),
 q(84735,{coords={
 [71]={{63,49.7}}},e=242,lvl=30,qgs={229494},rwp=110007,u=2}),
 hqt(84743,{coords={
@@ -17138,11 +17141,11 @@ s(229527,231428,{b=1,e=242,f=23,lvl=22,u=2}),
 s(229522,231422,{b=1,e=242,f=5,loc=46,lvl=22,u=2}),
 s(229538,231441,{b=1,e=242,f=5,loc=43,lvl=22,u=2}),
 n(223881,{coords={
-[71]={{63,49.8}}},e=242,sym={{"select","symselector",68},{"pop"},{"where","headerID",-58},{"extract","itemID"}},u=2}),
+[71]={{63,49.8}}},e=242,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"}},u=2}),
 n(233209,{coords={
-[71]={{63,49.8}}},e=242,sym={{"select","symselector",68},{"pop"},{"where","headerID",-58},{"extract","itemID"}},u=2}),
+[71]={{63,49.8}}},e=242,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"}},u=2}),
 n(224322,{coords={
-[71]={{63,49.8}}},e=242,sym={{"select","symselector",68},{"pop"},{"where","headerID",-58},{"extract","itemID"}},u=2})}}),
+[71]={{63,49.8}}},e=242,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"}},u=2})}}),
 d(116,{difficulties={17,14,15},e=242,g={
 h(-63,{e=242,g={
 s(229587,231501,{e=242,f=4,loc=43,lvl=80}),
@@ -17270,7 +17273,6 @@ s(229504,231401,{b=1,e=242,f=5,loc=42,lvl=20}),
 s(229506,231403,{b=1,e=242,f=28,lvl=20}),
 s(229505,231402,{b=1,e=242,f=6,loc=46,lvl=20})}}),
 e(2670,{crs={226305,226314},e=242,g={
-i(224278,{e=242}),
 i(231437,{b=1,e=242,f=52,lvl=22}),
 i(231417,{b=1,e=242,f=53,lvl=22,spellID=469927}),
 s(229536,231439,{b=1,e=242,f=4,loc=44,lvl=22}),
@@ -17304,7 +17306,7 @@ ach(40870,{e=242,g={
 title(571,{e=242})}})}}),
 h(-45,{e=242,g={
 q(84143,{coords={
-[71]={{63,50.2}}},e=242,lvl=10,qgs={226683}}),
+[71]={{63,50.2}}},e=242,lvl=10,qgs={226683,232405}}),
 q(84144,{coords={
 [71]={{63.2,52.4}}},e=242,lvl=10,qgs={226684},sourceQuests={84143},g={
 o(456767,{coords={
@@ -17522,7 +17524,7 @@ o(469985,{coords={
 [170]={{55.4,10.7}}},description="In the mountains of Hrothgar's Landing in Icecrown, contains the secret ingredient fish and must be visited for quest completion, even if you grab the fish elsewhere.",e=242}),
 crit(70460,{achID=40872,e=242,id=3})}}),
 q(85475,{coords={
-[71]={{63,50.2}}},e=242,lvl=10,qgs={232406,232408,232410},sourceQuests={85195}}),
+[71]={{63,50.2}}},e=242,lvl=10,qgs={232405,232406,232408,232410},sourceQuests={85195}}),
 q(85476,{coords={
 [71]={{63.2,52.4}}},description="Find clues in the Ruins of Uldum, by a rock to the east of Dunemaul Compound, to the left of Zul'Farakk's entrance, then talk to Yennu in the Gadgetzan inn.",e=242,lvl=10,qgs={226684},qis={231808,231819,231820},sourceQuests={85475},g={
 o(476815,{coords={
@@ -17589,7 +17591,7 @@ o(467075,{coords={
 i(229199,{e=242})}}),
 crit(70452,{achID=40871,e=242,id=1})}}),
 q(83832,{coords={
-[71]={{63,50.2}}},e=242,lvl=10,qgs={226683,232404,232407},sourceQuests={83831}}),
+[71]={{63,50.2}}},e=242,lvl=10,qgs={226683,232404,232405,232407},sourceQuests={83831}}),
 q(83825,{coords={
 [71]={{63.1,52}}},e=242,lvl=10,qgs={231433},sourceQuests={83832},g={
 i(226241,{b=1,e=242,questID=83824,spellID=458507}),
@@ -17631,7 +17633,7 @@ i(228755,{e=242})}}),
 p(4614,{b=1,e=242,itemID=228740,npcID=229779,spellID=462942}),
 crit(69853,{achID=40871,e=242,id=3})}}),
 q(84435,{coords={
-[71]={{63,50.2}}},description="Speak to Lashk by the story time stage, locate Nola's Last Wish south of Tortaka Refuge in Vol'Dun, then used it to summon and speak to Scrollsage Nola's spirit at the underwater Tortollan wedding west of Atal'Dazar.",e=242,lvl=10,qgs={226683,232406,232407},qis={228302},sourceQuests={83831},g={
+[71]={{63,50.2}}},description="Speak to Lashk by the story time stage, locate Nola's Last Wish south of Tortaka Refuge in Vol'Dun, then used it to summon and speak to Scrollsage Nola's spirit at the underwater Tortollan wedding west of Atal'Dazar.",e=242,lvl=10,qgs={226683,232405,232406,232407},qis={228302},sourceQuests={83831},g={
 n(229102,{coords={
 [71]={{63.9,53.5}}},description="Near the story time stage.",e=242}),
 o(463104,{coords={
@@ -17641,7 +17643,7 @@ n(229103,{coords={
 [862]={{24.4,44.4}}},description="Use Nola's Last Wish to summon and speak to at the underwater Tortollan wedding west of Atal'Dazar.",e=242}),
 crit(69852,{achID=40871,e=242,id=5})}}),
 q(84932,{coords={
-[71]={{63,50.2}}},e=242,lvl=10,qgs={226683,232406,232408},sourceQuests={83831}}),
+[71]={{63,50.2}}},e=242,lvl=10,qgs={226683,232405,232406,232408},sourceQuests={83831}}),
 q(84933,{coords={
 [15]={{33.1,53}},
 [36]={{61.4,28.7}},
@@ -17650,7 +17652,7 @@ q(84933,{coords={
 [241]={{38.3,49.1}}},description="Summon Voidfire with the provided whistle then talk to him in the following locations:\nNear the Ruins of Thaurissan in the Burning Steppes (61.4, 28.7)\nNear the Scar of the Worldbreaker in the Badlands (33.1, 53.0)\nNear the Twilight Breach north of Victor's Point in the Twilight Highlands (38.3, 49.1)\nIn the Quel'Dormir Gardens by the Ruins of Vash'jir in the Shimmering Expanse (38.8, 66.9)",e=242,lvl=10,qgs={231029},qis={231292},sourceQuests={84932},g={
 crit(70454,{achID=40871,e=242,id=6})}}),
 q(84923,{coords={
-[71]={{63,50.2}}},e=242,lvl=10,qgs={226683,232407,232408},sourceQuests={83831}}),
+[71]={{63,50.2}}},e=242,lvl=10,qgs={226683,232405,232407,232408},sourceQuests={83831}}),
 q(84924,{coords={
 [71]={{64.2,51.3}}},description="Interact with four feathers hidden around Spires of Arak, Shattrath, Nagrand and Frostfire Ridge in Draenor.",e=242,lvl=10,qgs={228273},qis={229958},sourceQuests={84923},g={
 o(469568,{coords={
@@ -17667,7 +17669,7 @@ o(469574,{coords={
 i(229411,{e=242,spellID=462610})}}),
 crit(70455,{achID=40871,e=242,id=7})}}),
 q(84506,{coords={
-[71]={{63,50.2}}},e=242,lvl=10,qgs={226683,232407,232408},sourceQuests={83831}}),
+[71]={{63,50.2}}},e=242,lvl=10,qgs={226683,232405,232407,232408},sourceQuests={83831}}),
 q(84469,{coords={
 [71]={{62.2,49.7}}},description="Interact with the Jumping Spider in the Bamboo Wilds in Jade Forest and the Summit Kid atop Neverest Pinnacl in Kun'Lai Summit.",e=242,lvl=10,qgs={228276},qis={228328},sourceQuests={84506},g={
 o(464213,{coords={
@@ -17676,7 +17678,7 @@ o(464218,{coords={
 [379]={{44.4,52.5}}},description="Atop Neverest Pinnacle in Kun'Lai Summit.",e=242}),
 crit(69851,{achID=40871,e=242,id=8})}}),
 q(85477,{coords={
-[71]={{63,50.2}}},description="Open the Lost & Found box nest to Alyx then return the items to visitors around the anniversary grounds.",e=242,lvl=10,qgs={226683,232408},qis={231810},sourceQuests={83831},g={
+[71]={{63,50.2}}},description="Open the Lost & Found box nest to Alyx then return the items to visitors around the anniversary grounds.",e=242,lvl=10,qgs={226683,232405,232408},qis={231810},sourceQuests={83831},g={
 o(477139,{coords={
 [71]={{63,50.2}}},e=242,g={
 i(231761,{description="Return this to Mankrik, found by Bartender Bob's stall to the right of the Story Time stage.",e=242}),
@@ -17696,7 +17698,7 @@ n(228262,{coords={
 [71]={{63.1,52}}},e=242,providers={{"i",231765}}}),
 crit(70453,{achID=40871,e=242,id=4})}}),
 q(84985,{coords={
-[71]={{63,50.2}}},e=242,lvl=10,qgs={226683,232408,232410},sourceQuests={83831}}),
+[71]={{63,50.2}}},e=242,lvl=10,qgs={226683,232405,232408,232410},sourceQuests={83831}}),
 q(84912,{coords={
 [1565]={{41.5,44.8}}},description="Collect the Mask of the Trickster and the Play Script from on and behind the stage, and the Prop Sword and Conductor's Baton from near the venue entrance.",e=242,lvl=10,qgs={171743},sourceQuests={84985},g={
 i(229387,{e=242,spellID=462610}),
@@ -17809,7 +17811,7 @@ q(82783,{coords={
 [71]={{62.6,50}}},e=242,isWeekly=1,lvl=10,maps={2354},qgs={226368},g={
 ach(40977,{e=242,g={
 crit(70589,{achID=40976,e=242,id=8})}}),
-i(233014,{b=1,e=242,f=55,lvl=80,sym={{"select","symselector",68},{"pop"},{"where","headerID",-58},{"extract","itemID"}}}),
+i(233014,{b=1,e=242,f=55,lvl=80,sym={{"select","symselector",68},{"pop"},{"where","difficultyID",116},{"pop"},{"not","headerID",-63},{"extract","itemID"}}}),
 cu(1166,{e=242})}})}}),
 h(-56,{e=242,g={
 o(455795,{coords={

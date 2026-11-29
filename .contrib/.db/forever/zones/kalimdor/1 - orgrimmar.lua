@@ -354,6 +354,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				qg = 3365,	-- Karolek <Expert Leatherworker>
 				coord = { 62.8, 44.6, MAP.ORGRIMMAR },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = HORDE_ONLY,
 				cost = {
 					{ "i", 4234, 30 },	-- Heavy Leather
 					{ "i", 3860, 12 },	-- Mithril Bar
@@ -502,19 +503,10 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 					}),
 				},
 			}),
-			q(2458, {	-- Deep Cover
-				sourceQuest = 2460,	-- The Shattered Salute
-				qg = 3401,	-- Shenthul
-				qi = 8051,	-- Flare Gun
-				coord = { 43.0, 53.4, MAP.ORGRIMMAR },
-				classes = { ROGUE },
-				races = HORDE_ONLY,
-				lvl = 20,
-			}),
-			q(5646, {	-- Devouring Plague [Orgrimmar]
+			q(5646, {	-- Dark Sacrifice [Orgrimmar]
 				altQuests = {
-					5679,	-- Devouring Plague [Undercity]
-					5644,	-- Devouring Plague [Thunder Bluff]
+					5679,	-- Dark Sacrifice [Undercity]
+					5644,	-- Dark Sacrifice [Thunder Bluff]
 				},
 				qg = 6018,	-- Ur'kyo <Priest Trainer>
 				coord = { 35.6, 87.6, MAP.ORGRIMMAR },
@@ -523,10 +515,18 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				lvl = 20,
 				groups = {
 					{
-						recipeID = 2944,	-- Devouring Plague (Rank 1)
-						rank = 1,
+						recipeID = 1277324,	-- Dark Sacrifice
 					},
 				},
+			}),
+			q(2458, {	-- Deep Cover
+				sourceQuest = 2460,	-- The Shattered Salute
+				qg = 3401,	-- Shenthul
+				qi = 8051,	-- Flare Gun
+				coord = { 43.0, 53.4, MAP.ORGRIMMAR },
+				classes = { ROGUE },
+				races = HORDE_ONLY,
+				lvl = 20,
 			}),
 			q(97249, {	-- Favorite Food
 				sourceQuest = 97246,	-- Meal Appeal
@@ -1208,7 +1208,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 					2321,	-- Fine Thread
 					6256,	-- Fishing Pole
 					2605,	-- Green Dye
-					4340,	-- Grey Dye
+					4340,	-- Gray Dye
 					8343,	-- Heavy Silken Thread
 					4400,	-- Heavy Stock
 					2692,	-- Hot Spices
@@ -1584,7 +1584,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 					2321,	-- Fine Thread
 					6256,	-- Fishing Pole
 					2605,	-- Green Dye
-					4340,	-- Grey Dye
+					4340,	-- Gray Dye
 					8343,	-- Heavy Silken Thread
 					4400,	-- Heavy Stock
 					2692,	-- Hot Spices

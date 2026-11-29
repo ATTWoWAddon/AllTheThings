@@ -161,7 +161,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				coord = { 51.4, 28.7, MAP.TANARIS },
 				cost = {
 					{ "i", 7931, 2 },	-- Mithril Coif
-					{ "i", 7928, 1 },	-- Ornate Mithril Shoulder
+					{ "i", 7928, 1 },	-- Ornate Mithril Shoulders
 				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
@@ -1290,6 +1290,11 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 					{ 49.6, 38.4, MAP.TANARIS },
 					{ 50.8, 39.0, MAP.TANARIS },
 					{ 53.4, 39.4, MAP.TANARIS },
+				},
+				groups = {
+					i(286569, {	-- Firebird Leggings
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(8205, {	-- Haarka the Ravenous

@@ -47,3 +47,6 @@ SavedVariables.lua
 .contrib/.tools/**/*debug.txt
 .contrib/src/Profession Automator/bin/liblua54.so
 .contrib/src/Profession Automator/bin/liblua54.dylib
+
+# Local CodeGraph data.
+/.codegraph/

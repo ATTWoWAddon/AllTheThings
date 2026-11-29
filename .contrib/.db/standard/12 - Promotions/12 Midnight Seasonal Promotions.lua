@@ -232,8 +232,8 @@ root(ROOTS.Promotions, {
 				timeline = { ADDED_12_1_5, "removed 12.1.5.70688" },
 			}),
 			i(252715, {	-- Deep Winter Toque (COSMETIC!)
-				description = "Available with any purchase from the Blizzard Gear Store between Nov. 16, 2026 (12pm ET) and Nov. 23, 2026 (12pm ET). The code will be emailed and can be redeemed on Battle.net or the launcher.",
-				timeline = { ADDED_12_1_5, "removed 12.1.5.99999" },
+				description = "Available with any purchase from the Blizzard Gear Store between Nov. 16, 2026 (12pm ET) and Nov. 23, 2026 (12pm ET). Then separately available from Nov. 27, 2026 (12pm ET) through Dec. 1, 2026 (12pm ET) in the Black Friday promotion. The code will be emailed and can be redeemed on Battle.net or the launcher.",
+				timeline = { ADDED_12_1_5, REMOVED_12_1_7 },
 				u = REAL_MONEY,
 			}),
 			n(DUNGEONS_AND_DRAGONS, sharedDataSelf({
@@ -245,6 +245,10 @@ root(ROOTS.Promotions, {
 				i(285216),	-- Shifty Chest (DECOR!)
 				i(284220),	-- Shifty Chest (TOY!)
 			}));
+			i(263241, {	-- Cuddly Seafoam Grrgle (DECOR!)
+				description = "Obtained through watching Twitch Streamers with Drops enabled for at least 4 hours between December 1st, 10:00 a.m. & December 29th, 10:00 a.m. PST.\n\nYour Twitch account has to be connected with your Battle.net Account & you have to redeem the drop on Twitch before receiving it in your in-game collection as gift.",
+				timeline = { ADDED_12_1_7, "removed 12.1.7.99999" },
+			}),
 			-- Season 3
 
 		--	i(500001, {	-- The PVE/PVP Banner temporary item	-- TEMPLATE

@@ -66,6 +66,8 @@ root(ROOTS.ExpansionFeatures, {
 			]]--
 			filter(TABARDS, {
 				i(23705),	-- Tabard of Flame
+				i(23709),	-- Tabard of Frost
+				i(23710),	-- Upperdeck Tabard #3
 			}),
 			filter(TOYS, {
 				i(23716),	-- Carved Ogre Idol

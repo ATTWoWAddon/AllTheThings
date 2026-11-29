@@ -198,6 +198,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				coord = { 11.6, 57.8, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				cost = {{ "i", 14047, 60 }},	-- Runecloth
+				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
 			q(99192, {	-- A Donation of Silk
@@ -293,6 +294,26 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 						coord = { 56.0, 26.2, MAP.ALTERAC_MOUNTAINS },
 						cr = 2306,	-- Baron Vardus
 					}),
+				},
+			}),
+			q(80453, {	-- Best Laid Plans
+				sourceQuest = 80411,	-- The Talisman of Kazdor
+				qg = 6707,	-- Fahrad <Grand Master Rogue>
+				qi = 217609,	-- Talisman of Kazdor (PQI!)
+				coord = { 84.4, 80.3, MAP.ALTERAC_MOUNTAINS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { ROGUE },
+				lvl = 45,
+			}),
+			q(80455, {	-- Biding Our Time
+				sourceQuest = 80454,	-- One Last Drop
+				provider = { "o", 410369 },	-- Dead Drop
+				coord = { 47.1, 71.1, MAP.SILVERPINE_FOREST },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { ROGUE },
+				lvl = 45,
+				groups = {
+					i(219343),	-- Filcher's Cowl
 				},
 			}),
 			q(506, {	-- Blackmoore's Legacy
@@ -472,6 +493,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				races = ALLIANCE_ONLY,
 				lvl = 30,
 			}),
+			q(80526, {	-- Fool Me Twice
+				qg = 6707,	-- Fahrad <Grand Master Rogue>
+				coord = { 84.4, 80.3, MAP.ALTERAC_MOUNTAINS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { ROGUE },
+				lvl = 45,
+			}),
 			q(510, {	-- Foreboding Plans
 				providers = {
 					{ "o", 1738 },	-- Syndicate Documents
@@ -583,6 +611,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 						},
 					}),
 				},
+			}),
+			q(80454, {	-- One Last Drop
+				sourceQuest = 80453,	-- Best Laid Plans
+				qg = 6777,	-- Zan Shivsproket <Speciality Engineer>
+				qi = 217737,	-- Modified Talisman (PQI!)
+				coord = { 86.0, 80.0, MAP.ALTERAC_MOUNTAINS },
+				maps = { MAP.SILVERPINE_FOREST },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { ROGUE },
+				lvl = 45,
 			}),
 			q(96800, {	-- Past Due
 				qg = 264265,	-- Magus Olvek
@@ -816,6 +854,24 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 						provider = { "i", 6894 },	-- Whirlwind Heart
 						coord = { 80.6, 62.6, MAP.ALTERAC_MOUNTAINS },
 						cr = 6239,	-- Cyclonian
+					}),
+				},
+			}),
+			q(80411, {	-- The Talisman of Kazdor
+				description = "You'll need to find 2 Vile Concoctions and the Hollow Emblem.\n\n- The Hollow Emblem is on the second from the left upper hut on the right wall if you're facing the pyramid. You can climb the hill to the right of the pyramid to get there.\n\n- 1 Vile Concoction is inside the hut closest to the pyramid and the other is inside a hut on the corner of the left path after the first fork of the dungeon(that left path that no group ever takes).\n\n- Use one Vile Concoction on the cauldron of Witch Doctor Zum'rah (it doesn't break stealth) to kill him and loot the satchel beside him to loot a trinket. Equip the trinket to see which grave contains the Offering of Blood.\n\n- Use the other Vile Concoction on the cauldron of Antu'sul and loot the Offering of Bone beside him.\n\n- Combine both offerings, then use the Hollow Emblem to make the Emblem of Blood Magic. This is the key to open the chest on the top of the pyramid to finally get the Talisman for the quest.",
+				sourceQuest = 80526,	-- Fool Me Twice
+				qg = 6707,	-- Fahrad <Grand Master Rogue>
+				coord = { 84.4, 80.3, MAP.ALTERAC_MOUNTAINS },
+				maps = { MAP.ZULFARRAK },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { ROGUE },
+				lvl = 45,
+				groups = {
+					objective(1, {	-- 0/1 Talisman of Kazdor
+						providers = {
+							{ "i", 217609 },	-- Talisman of Kazdor
+							{ "o", 433596 },	-- Spellbound War Chest
+						},
 					}),
 				},
 			}),

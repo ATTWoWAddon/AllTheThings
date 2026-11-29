@@ -6436,7 +6436,6 @@ i(210968),	-- Reliquary Key
 i(210979),	-- Rune of Shadowstep
 i(210980),	-- Rune of Metamorphosis
 i(211205),	-- Rune of Cobra Slayer
-i(211247),	-- Pattern: Phoenix Bindings
 i(211301),	-- Rune of Expose Weakness
 i(211315),	-- Waylaid Supplies: Light Leather
 i(211316),	-- Waylaid Supplies: Peacebloom
@@ -7245,57 +7244,24 @@ i(226856),	-- Guided Buoyancy Accelerant
 i(227041),	-- Scourge Shadow Scalpel
 i(227285),	-- Fantastic Inventions
 i(227286),	-- Warmed Rumsey Rum with Cream
-i(227337),	-- Feline Gloves and Belt Set
-i(227338),	-- Astral Gloves and Belt Set
-i(227339),	-- Guardian's Gloves and Belt Set
-i(227340),	-- Mender's Gloves and Belt Set
-i(227341),	-- Pursuer's Gloves and Belt Set
 i(227343),	-- Merciful Gloves and Belt Set
 i(227344),	-- Radiant Gloves and Belt Set
 i(227345),	-- Divine Will Gloves and Belt Set
-i(227346),	-- Dawn Gloves and Belt Set
-i(227347),	-- Twilight Gloves and Belt Set
-i(227348),	-- Thrill's Gloves and Belt Set
 i(227350),	-- Relief's Gloves and Belt Set
 i(227351),	-- Eruption's Gloves and Belt Set
 i(227352),	-- Impact's Gloves and Belt Set
-i(227354),	-- Corrupted Gloves and Belt Set
-i(227356),	-- Immoveable Gloves and Belt Set
-i(227357),	-- Unstoppable Gloves and Belt Set
-i(227359),	-- Feline Boots, Legs, and Shoulders Set
-i(227360),	-- Astral Boots, Legs, and Shoulders Set
-i(227361),	-- Guardian's Boots, Legs, and Shoulders Set
-i(227365),	-- Mender's Boots, Legs, and Shoulders Set
-i(227366),	-- Pursuer's Boots, Legs, and Shoulders Set
 i(227368),	-- Merciful Boots, Legs, and Shoulders Set
 i(227369),	-- Radiant Boots, Legs, and Shoulders Set
 i(227370),	-- Divine Will Boots, Legs, and Shoulders Set
-i(227371),	-- Dawn Boots, Legs, and Shoulders Set
-i(227372),	-- Twilight Boots, Legs, and Shoulders Set
-i(227373),	-- Thrill's Boots, Legs, and Shoulders Set
 i(227375),	-- Relief's Boots, Legs, and Shoulders Set
 i(227376),	-- Eruption's Boots, Legs, and Shoulders Set
 i(227377),	-- Impact's Boots, Legs, and Shoulders Set
-i(227379),	-- Corrupted Boots, Legs, and Shoulders Set
-i(227381),	-- Immoveable Boots, Legs, and Shoulders Set
-i(227382),	-- Unstoppable Boots, Legs, and Shoulders Set
-i(227383),	-- Feline Helm and Chestpiece Set
-i(227384),	-- Astral Helm and Chestpiece Set
-i(227385),	-- Guardian's Helm and Chestpiece Set
-i(227387),	-- Mender's Helm and Chestpiece Set
-i(227388),	-- Pursuer's Helm and Chestpiece Set
 i(227390),	-- Merciful Helm and Chestpiece Set
 i(227391),	-- Radiant Helm and Chestpiece Set
 i(227392),	-- Divine Will Helm and Chestpiece Set
-i(227393),	-- Dawn Helm and Chestpiece Set
-i(227394),	-- Twilight Helm and Chestpiece Set
-i(227395),	-- Thrill's Helm and Chestpiece Set
 i(227397),	-- Relief's Helm and Chestpiece Set
 i(227398),	-- Eruption's Helm and Chestpiece Set
 i(227399),	-- Impact's Helm and Chestpiece Set
-i(227401),	-- Corrupted Helm and Chestpiece Set
-i(227403),	-- Immoveable Helm and Chestpiece Set
-i(227404),	-- Unstoppable Helm and Chestpiece Set
 i(227444),	-- Idol of the Huntress
 i(227451),	-- Sending Sigil
 i(227456),	-- Rune of the Crimson Tempest
@@ -7338,7 +7304,6 @@ i(227907),	-- Pattern: Masterwork Volcanic Shoulders
 i(227908),	-- Pattern: Masterwork Volcanic Leggings
 i(227909),	-- Plans: Fiery Plate Gauntlets of the Hidden Technique
 i(227910),	-- Pattern: Brilliant Chromatic Cloak
-i(227911),	-- Head of Rend Blackhand
 i(227912),	-- Applied Divinity
 i(227921),	-- Rune of Knives
 i(227922),	-- Rune of the Swashbuckler
@@ -7701,7 +7666,6 @@ i(242363),	-- Who, What, Where, When, and Die! Five Keys to a Good Inquisition
 i(242710),	-- Monster Weapon [DNT]
 i(243065),	-- Broken Wand
 i(243177),	-- Ingenious Toy
-i(243203),	-- Humongous Crystal
 i(243266),	-- Fel-Tainted Giblets
 i(243299),	-- Big Bag o' Gold
 i(245675),	-- Gordok Inner Door Key
@@ -7718,7 +7682,6 @@ i(246770),	-- Sin'dorei Tome of Summoning
 i(246778),	-- Sin'dorei Tome of Summoning
 i(246780),	-- Heart of Vek'zol
 i(246885),	-- Soft Cow Doll
-i(246888),	-- Humongous Crystal
 i(246938),	-- Tear of Mennar
 i(247000),	-- Fel-Tainted Rock
 i(247001),	-- Fel-Tainted Branch
@@ -7770,7 +7733,6 @@ i(249524),	-- Formula: Enchant Bracer - Superior Agility
 i(249692),	-- Head of Varrox Bleakhoof
 i(249693),	-- Totem of Ursol
 i(249694),	-- Totem of Ursoc
-i(249695),	-- Fel-Tainted Flesh
 i(249696),	-- Tusks of the Unbroken
 i(249697),	-- Claws of the Great Bear
 i(249698),	-- Feathered Charm Necklace
@@ -7784,7 +7746,6 @@ i(249802),	-- Grainy Fruit Pulp
 i(249803),	-- Tangy Fruit Pulp
 i(249883),	-- Recipe: Sunny Tea
 i(249884),	-- Recipe: Sage's Tea
-i(249900),	-- Regurgitated Seed Pod
 i(250101),	-- Summit Guardian Polearm
 i(250174),	-- Recipe: Soaring Pamplona
 i(250175),	-- Recipe: Bat Hachee
@@ -7794,7 +7755,6 @@ i(250178),	-- Recipe: Bear Bruscitti
 i(250179),	-- Recipe: Steaming Stag Steak
 i(250180),	-- Recipe: Swiftstrike Steak
 i(250181),	-- Recipe: Raging Raptor Ribs
-i(250183),	-- Recipe: Prehistoric Pulled Raptor
 i(250186),	-- Recipe: Giant Scrambled Eggs
 i(250189),	-- Recipe: Clam Linguine
 i(250217),	-- Purveyor of Light
@@ -9360,8 +9320,6 @@ i(274800),	-- Fishing Trip
 i(274917),	-- Brittle Trap
 i(274947),	-- Scroll of Imbue Lesser Flame
 i(274949),	-- Scrap of Horde Heraldry
-i(274956),	-- Wild Chicken Egg
-i(274958),	-- Especially Delicious Berries
 i(274964),	-- Mote of Unstable Magic
 i(274966),	-- Silvermoon Shimmerwine
 i(274968),	-- Premier Senior Sergeant's Insignia
@@ -9802,7 +9760,6 @@ i(281628),	-- Blade of Bandarion
 i(281629),	-- Patrol Orders
 i(281630),	-- Scarlet Keyring
 i(281631),	-- Collector's Edition Tabard
-i(281657),	-- Corrupted Riverglades Pendant
 i(281675),	-- Lakeshire Firefighter's Headband
 i(281680),	-- Customer Service Care Package
 i(281685),	-- Restored Cloth Helm

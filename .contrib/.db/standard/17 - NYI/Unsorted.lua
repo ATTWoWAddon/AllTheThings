@@ -69,15 +69,6 @@ root(ROOTS.Unsorted, {
 			i(283993),	-- Cherry Lollibop
 			i(283994),	-- Spearmint Lollibop
 			i(283995),	-- Lemon Lollibop
-			i(284008),	-- Ice-Walker's Belt
-			i(284009),	-- Ice-Walker's Helm
-			i(284010),	-- Ice-Walker's Pauldrons
-			i(284011),	-- Ice-Walker's Hauberk
-			i(284012),	-- Ice-Walker's Leggings
-			i(284013),	-- Ice-Walker's Boots
-			i(284014),	-- Ice-Walker's Gloves
-			i(284015),	-- Ice-Walker's Cloak
-			i(284016),	-- Ensemble: Ice-Walker's Guise of the Wight
 			i(284017),	-- Embered Belt
 			i(284018),	-- Embered Helm
 			i(284019),	-- Embered Pauldrons
@@ -120,7 +111,7 @@ root(ROOTS.Unsorted, {
 			i(205801),	-- Handguards of the Onyx Crucible
 			i(238534),	-- Vial of Harandar Oddities
 			i(255702),	-- [PH] Snake Corpse
-			i(260238),	-- Pus-filled Murloc Eye
+			i(260238),	-- Pus-Filled Murloc Eye
 			i(260242),	-- Femur of Ba'tik
 			i(260243),	-- Vileroot
 			i(260426),	-- Bloodied Whetstone
@@ -168,7 +159,7 @@ root(ROOTS.Unsorted, {
 			i(274457),	-- Emperor Crab
 			i(274458),	-- Kun-Lai Runt
 			i(274459),	-- Squirky
-			i(274465),	-- Aggitated Crate of Zandalari Fury
+			i(274465),	-- Agitated Crate of Zandalari Fury
 			i(274467),	-- Crazy Carrot
 			i(274680),	-- Loa-Blessed Orb
 			i(274767),	-- Seaside Lounge Chair
@@ -322,7 +313,7 @@ root(ROOTS.Unsorted, {
 			i(279090),	-- [ph] Ensemble: SpiceWitch Hallow Attire
 			i(279137),	-- [ph] SpiceWitch Shoulders 02 - Green
 			i(279139),	-- [ph] SpiceWitch Shoulders 02 - Hallow
-			i(279147),	-- Unrecognizable bone
+			i(279147),	-- Unrecognizable Bone
 			i(279151),	-- [ph] SpiceWitch Head 02 - Green
 			i(279155),	-- [ph] SpiceWitch Head 02 - Green (Hair Vis)
 			i(279159),	-- [ph] SpiceWitch Head 02 - Hallow
@@ -367,12 +358,6 @@ root(ROOTS.Unsorted, {
 			i(274765),	-- Fleeting Alluring Nostrum
 			i(274677),	-- Sky Blue Riverside Room Plans
 			i(274678),	-- Verdant Riverside Room Plans
-			n(PROFESSIONS, {
-				prof(LEATHERWORKING, {
-					i(273068),	-- Adorned Fang+
-					i(273069),	-- Adorned Fang++
-				}),
-			}),
 
 			--[[ If Darkal Needs
 			n(CLASS, {
@@ -2585,7 +2570,7 @@ root(ROOTS.Unsorted, {
 			i(169342),	-- Relinquished Azerite Chestpiece
 			i(169343),	-- Relinquished Azerite Chestpiece
 			i(169386),	-- Elune's Favor
-			i(169446),	-- Water Filled Bladder
+			i(169446),	-- Water-Filled Bladder
 			i(169447),	-- Air Filled Bladder \\ Air Filled Bladder - NYI
 			i(169590),	-- Burgeoning Battlefield Furor \\ Azeroth's Undying Gift
 			i(169615),	-- Small Skull

@@ -568,4 +568,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	q(93656, {	-- Completed together with Powering the Pylons (96018)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
+	q(98642, {	-- Narassin's Tome handed to Mordent Evenshade (The Dawn Waker, step 7): spell 1313907 takes the tome and completes this quest
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
 });

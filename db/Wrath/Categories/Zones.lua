@@ -2875,6 +2875,14 @@ n(3012,{coords={
 [1456]={{44.9,37.7}}},r=1,sym={{"select","itemID",20753,20752,20758,6342,22307}},g={
 r(7793,{isLimited=1,itemID=6349,learnedAt=100,q=1,requireSkill=333}),
 r(7867,{isLimited=1,itemID=6377,learnedAt=125,q=2,requireSkill=333})}}),
+n(3014,{coords={
+[1456]={{49.2,39.6}}},r=1,g={
+s(118748,3422,{f=1,q=1}),
+s(118746,3420,{f=1,q=1}),
+s(118750,3424,{f=1,q=1}),
+s(118749,3423,{f=1,q=1}),
+s(118745,3419,{f=1,q=1}),
+s(118747,3421,{f=1,q=1})}}),
 n(8398,{coords={
 [1456]={{53.6,56.8}}},r=1,sym={{"select","itemID",23346,52557,2523,2531,2521,73210,2525,2533,57244,12282,49778,57243,52532,2529}}}),
 n(8364,{coords={
@@ -5305,8 +5313,7 @@ qo(1,{providers={{"i",4890},{"o",3240}}})}}),
 q(1843,{c={1},coords={
 [1411]={{56.2,74.4}}},lvl=20,qgs={6408},r=1,rwp=40003,sourceQuests={1842},g={
 s(121775,7129,{b=1,c={1},f=6,loc=44,q=2})}}),
-q(832,{coords={
-[1411]={{51.78,9.56}}},crs={3204},lvl=4,maps={1454},qss={4903},r=1,rwp=40003}),
+q(832,{lvl=4,maps={1454},qss={4903},r=1,rwp=40003}),
 q(791,{coords={
 [1411]={{49.8,40.4}}},lvl=4,qgs={3147},r=1,rwp=40003,g={
 qo(1,{crs={3119,3120,3128,3129,3192,5808,5809},providers={{"i",4870}}}),
@@ -5476,6 +5483,8 @@ o(3239,{coords={
 [1411]={{59.3,57.7}}},cost={{"i",4882,1}},rwp=40003,g={
 i(4881,{b=1,q=1})}})}),
 h(-58,{
+n(3165,{coords={
+[1411]={{52,41.1}}},r=1,sym={{"select","itemID",2506,2507}}}),
 n(3881,{coords={
 [1411]={{51.2,42.6}}},r=1,g={
 r(6413,{itemID=5483,learnedAt=20,q=1,requireSkill=185})}}),
@@ -5502,6 +5511,8 @@ mnt(16084,{b=1,itemID=8586,lvl=40,q=4,r=1,rwp=10400,u=2})}}))}),
 h(-63,{
 i(4882,{coords={
 [1411]={{59.6,58.2}}},crs={3192},q=1,rwp=40003}),
+i(4903,{b=1,coords={
+[1411]={{51.78,9.56}}},crs={3204},lvl=4,q=1,rwp=40003}),
 i(5466,{crs={3125,3126,3127,3226,5823},description="Only drops from scorpids in Durotar, excluding Echo Isles and Valley of Trials.",maps={1411},q=1})})}}),
 m(1445,{icon=236758,lore="A hot, fetid swampland, underground springs feed Dustwallow Marsh and keep it eternally wet and muddy. Mosquitoes buzz in the air. Trees dip fronds into the waters. The climate is home to a variety of predators, including alligators and murlocs.\n\nBlack dragons dwell in the southern end of the swamp, and the creatures lair in such profusion that the area garners the name \"Wyrmbog.\" Dustwallow Marsh abuts the ocean on its east side, and the mixing of the waters makes a wide swath brackish. Off the coast is a rocky island, on which is perched the Alliance stronghold-city of Theramore.",maps={416},g={
 h(-61,{isRaid=1,lvl=60,g={
@@ -10036,10 +10047,10 @@ q(4904,{coords={
 [1441]={{38,26.6}}},lvl=25,qgs={10646},r=1,rwp=40003,g={
 s(127393,15469,{b=1,f=5,loc=45,q=2}),
 s(127392,15468,{b=1,f=3,q=2})}}),
-q(1120,{altQuests={1121},coords={
-[1441]={{78.8,77.3}}},lvl=35,qgs={4452},qis={5806},rwp=40003,sourceQuests={1119}}),
-q(1121,{altQuests={1120},coords={
-[1441]={{78.8,77.3}}},lvl=35,qgs={4452},qis={5806},rwp=40003,sourceQuests={1119}}),
+q(1120,{coords={
+[1441]={{78.8,77.3}}},lc={1,"questID",1121},lvl=35,qgs={4452},qis={5806},rwp=40003,sourceQuests={1119}}),
+q(1121,{coords={
+[1441]={{78.8,77.3}}},lc={1,"questID",1120},lvl=35,qgs={4452},qis={5806},rwp=40003,sourceQuests={1119}}),
 q(1950,{c={8},coords={
 [1441]={{78.2,75.8}}},lvl=30,qgs={6548},rwp=40003,sourceQuests={1949},g={
 qo(1,{coords={

@@ -545,6 +545,31 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					}),
 				},
 			}),
+			q(96601, {	-- CLUCK! CLUCK!
+				description = "Target a Wild Chicken in Elderwild and spam |cFFFFD700/chicken|r at it until it turns friendly and offers this quest. Pick the berries from the bush by the tree, then |cFFFFD700/cheer|r at the chicken before handing them over, or you won't get the egg. If you forget, you can do the quest again.",
+				qg = 265796,	-- Wild Chicken
+				coords = {
+					{ 12.4, 49.2, MAP.MOUNT_HYJAL },
+					{ 12.8, 51.4, MAP.MOUNT_HYJAL },
+					{ 12.8, 51.8, MAP.MOUNT_HYJAL },
+					{ 12.8, 52.8, MAP.MOUNT_HYJAL },
+					{ 15.2, 46.4, MAP.MOUNT_HYJAL },
+					{ 15.4, 45.0, MAP.MOUNT_HYJAL },
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 54,
+				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Especially Delicious Berries
+						providers = {
+							{ "i", 274958 },	-- Especially Delicious Berries
+							{ "o", 654509 },	-- Especially Delicious Berry Bush
+						},
+						coord = { 13.5, 44.3, MAP.MOUNT_HYJAL },
+					}),
+					i(274956),	-- Wild Chicken Egg (PET!)
+				},
+			}),
 			q(93383, {	-- Contents Under Pressure
 				sourceQuest = 96559,	-- Supply Drop
 				qg = 254644,	-- Personal Survival Pack
@@ -703,6 +728,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				qg = 266802,	-- Thark Gorax
 				coord = { 80.0, 70.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = HORDE_ONLY,
 				lvl = 54,
 			}),
 			q(95027, {	-- Feathers in Flight [A]
@@ -1036,6 +1062,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				qg = 244517,	-- Sefira Everbright
 				coord = { 15.6, 54.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = ALLIANCE_ONLY,
 				lvl = 54,
 				groups = {
 					objective(1),	-- 0/1 Speak with the worker

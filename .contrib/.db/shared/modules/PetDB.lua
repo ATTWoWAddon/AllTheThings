@@ -730,7 +730,7 @@ local CompanionPetSpeciesIDToSpellID = {
 	[2530] = 286514,	-- Mechantula
 	[2531] = 286574,	-- Mechanical Cockroach
 	[2532] = 286576,	-- Leper Rat
-	[2533] = 286582,	-- Alarm-O-Dog
+	[2533] = 286582,	-- Alarm-o-Dog
 	[2534] = 286790,	-- Mini Spider Tank
 	[2535] = 286837,	-- Wicker Wraith
 	[2538] = 287997,	-- Dasher
@@ -1181,11 +1181,12 @@ i(277714, 5122);	-- Spectral Bear Cub
 i(284176, 5172);	-- Tallstrider Hatchling
 i(280699, 5152);	-- Undercity Cockroach
 i(280456, 5136);	-- Weevil K. Neevil
+i(274956, 5069);	-- Wild Chicken
+i(249898, 5202);	-- Wilted Lashling Bud
 i(281167, 5160);	-- Zergling
 i(249897, 0);	-- Flowery Lashling Bud [TODO: Find the speciesID]
 i(249895, 0);	-- Frosty Lashling Bud [TODO: Find the speciesID]
 i(249896, 0);	-- Viridian Lashling Bud [TODO: Find the speciesID]
-i(249898, 0);	-- Wilted Lashling Bud [TODO: Find the speciesID]
 -- #if FOREVER
 i(11903, 5006);		-- Corrupted Kitten
 i(13342, 0);		-- Pet Fish [TODO: Find the speciesID]
@@ -3061,7 +3062,7 @@ i(152880, 0);		-- REUSE ME
 -----------------
 -- PATCH 8.1.0 --
 -----------------
-i(165857, 2533);	-- Alarm-O-Dog
+i(165857, 2533);	-- Alarm-o-Dog
 i(166714, 2566);	-- Albatross Hatchling
 i(166491, 2555);	-- Albino Duskwatcher
 i(166486, 2551);	-- Baby Stonehide
@@ -4411,7 +4412,7 @@ i(232842, 4638);	-- Crimson Mechasaur
 i(232858, 4655);	-- Cruncher
 i(232853, 4632);	-- Eepy
 i(232855, 4631);	-- Foreman
-i(232844, 4640);	-- Fuz-Size Flarendo
+i(232844, 4640);	-- Fun-Size Flarendo
 i(232843, 4642);	-- Gorillion
 i(232807, 4664);	-- Iron Chick
 i(232859, 4653);	-- Lab Rat
@@ -4552,7 +4553,6 @@ i(129108, 1751);	-- Son of Goredome
 i(253699, 4903);	-- Starshard Whelpling
 i(239699, 4801);	-- Tidbit
 --- NYI ---
-i(252199, 4899);	-- Festive Eve
 i(252137, 4895);	-- Lil' Chompers
 i(252193, 4896);	-- Slippery Saul
 
@@ -4630,7 +4630,7 @@ i(266076, 4881);	-- Nether Siphoner
 i(262392, 4961);	-- Nibblesworth
 i(240840, 4803);	-- Niblet
 i(264892, 4981);	-- Nova
-i(262391, 4958);	-- Ominous Dominus
+i(262391, 4958);	-- Ominous Domanus
 i(250145, 4884);	-- Pangolil
 i(258903, 4927);	-- Percival
 i(260730, 4948);	-- Perturbed Sporebat
@@ -4749,6 +4749,7 @@ i(284179, 5173);	-- Eyestalker
 -- PATCH 12.1.7 --
 ------------------
 i(277270, 5114);	-- Bewitching Familiar
+i(252199, 4899);	-- Festive Eve
 i(284094, 5170);	-- Hex-Cursed Manifestation
 i(283378, 5169);	-- Inquisitor's Messenger
 i(283375, 5168);	-- Slayer's Faithful Tracker

@@ -59,11 +59,31 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 					add(results, "");
 				end]],
 				groups = {
+					inst(2974, {	-- Blackmaw Hold
+						groups = sharedData({
+							isDaily = true,
+						},{
+							hqt(96193, name(HEADERS.NPC, 247195)),	-- Withermaw
+							hqt(96192, name(HEADERS.NPC, 247206)),	-- Impaan the Imprisoner
+							hqt(96191, name(HEADERS.NPC, 247198)),	-- Bonesnout the Unbroken
+							hqt(96196, name(HEADERS.NPC, 247231)),	-- Unbound Spirit
+							hqt(96195, name(HEADERS.NPC, 247209)),	-- Elder Shaman Bloodmane
+							hqt(96194, name(HEADERS.NPC, 247207)),	-- Blackmaw Behemoth
+							hqt(96197, name(HEADERS.NPC, 247234)),	-- Varrox Bleakhoof
+						}),
+					}),
 					inst(228, {	-- Blackrock Depths
 						mapID = MAP.BLACKROCK_DEPTHS,
 						groups = sharedData({
 							isDaily = true,
 						},{
+							hqt(83946, name(HEADERS.NPC, 9056)),	-- Fineous Darkvire
+							hqt(83945, name(HEADERS.NPC, 9016)),	-- Bael'Gar
+							hqt(83944, name(HEADERS.NPC, 9537)),	-- Hurley Blackbreath
+							hqt(83943, name(HEADERS.NPC, 9033)),	-- General Angerforge
+							hqt(83942, name(HEADERS.NPC, 8983)),	-- Golem Lord Argelmach
+							hqt(83941, name(HEADERS.NPC, 9502)),	-- Phalanx
+							hqt(83940, name(HEADERS.NPC, 9017)),	-- Lord Incendius
 							hqt(83938, name(HEADERS.NPC, 9938)),	-- Magmus
 							hqt(83937, name(HEADERS.NPC, 9019)),	-- Emperor Dagran Thaurissan
 						}),
@@ -74,9 +94,33 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 							isDaily = true,
 						},{
 							hqt(83947, name(HEADERS.NPC, 9196)),	-- Highlord Omokk
+							hqt(83948, name(HEADERS.NPC, 9236)),	-- Shadow Hunter Vosh'gajin
+							hqt(83949, name(HEADERS.NPC, 9237)),	-- War Master Voone
 							hqt(83950, name(HEADERS.NPC, 10596)),	-- Mother Smolderweb
+							hqt(83951, name(HEADERS.NPC, 10584)),	-- Urok Doomhowl
 							hqt(83952, name(HEADERS.NPC, 10268)),	-- Gizrul the Slavener
+							hqt(83953, name(HEADERS.NPC, 10220)),	-- Halycon
 							hqt(83954, name(HEADERS.NPC, 9568)),	-- Overlord Wyrmthalak
+						}),
+					}),
+					inst(236, {	-- Stratholme
+						mapID = MAP.STRATHOLME,
+						groups = sharedData({
+							isDaily = true,
+						},{
+							hqt(83984, name(HEADERS.NPC, 11058)),	-- Ezra Grimm
+							hqt(83985, name(HEADERS.NPC, 10516)),	-- The Unforgiven
+							hqt(83987, name(HEADERS.NPC, 10808)),	-- Timmy the Cruel
+							hqt(83988, name(HEADERS.NPC, 11032)),	-- Malor the Zealous
+							hqt(83990, name(HEADERS.NPC, 10997)),	-- Cannon Master Willey
+							hqt(83991, name(HEADERS.NPC, 10811)),	-- Archivist Galford
+							hqt(83992, name(HEADERS.NPC, 10813)),	-- Balnazzar
+							hqt(83993, name(HEADERS.NPC, 10435)),	-- Magistrate Barthilas
+							hqt(83994, name(HEADERS.NPC, 10437)),	-- Nerub'enkan
+							hqt(83995, name(HEADERS.NPC, 10438)),	-- Maleki the Pallid
+							hqt(83996, name(HEADERS.NPC, 10436)),	-- Baroness Anastari
+							hqt(83997, name(HEADERS.NPC, 10439)),	-- Ramstein the Gorger
+							hqt(83998, name(HEADERS.NPC, 10440)),	-- Baron Rivendare
 						}),
 					}),
 					inst(237, {	-- The Temple of Atal'hakkar

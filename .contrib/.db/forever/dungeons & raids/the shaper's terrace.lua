@@ -117,6 +117,16 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			}),
 		}),
 		n(ZONE_DROPS, {
+			i(250183, {	-- Recipe: Prehistoric Pulled Raptor
+				crs = {
+					253214,	-- Ravasaur Hunter
+					253215,	-- Ravasaur Matriarch
+					261898,	-- Ravasaur Juvenile
+					261934,	-- Ravasaur Stalker
+					262689,	-- Ravasaur Juvenile
+					262696,	-- Ravasaur Juvenile
+				},
+			}),
 			i(287038, {	-- Naturopathy Footpads
 				crs = {
 					253214,	-- Ravasaur Hunter

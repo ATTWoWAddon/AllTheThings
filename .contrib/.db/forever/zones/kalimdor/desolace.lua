@@ -2,6 +2,38 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+ExportDB.OnTooltipDB.ForDesolaceCentaurs = [[~function(t, tooltipInfo)
+	local reputation = t.reputation;
+	if reputation < ]] .. EXALTED .. [[ then
+		local addRepInfo = _.Modules.FactionData.AddReputationTooltipInfo;
+		if reputation < ]] .. NEUTRAL .. [[ then
+			addRepInfo(tooltipInfo, reputation, "Kill the other clan's Centaurs to Neutral.", 20, ]] .. NEUTRAL .. [[);
+			reputation = ]] .. NEUTRAL .. [[;
+		end
+		if not t.friendship then
+			local alliance = UnitFactionGroup("player") == "Alliance";
+			local questID;
+			if t.factionID == ]] .. FACTION_GELKIS_CLAN_CENTAUR .. [[ then
+				questID = alliance and 93227 or 94873;
+			else
+				questID = alliance and 93226 or 94872;
+			end
+			local f = _.SearchForField("questID", questID);
+			if f and #f > 0 then t.friendship = f[1]; end
+		end
+		if t.friendship and not t.friendship.saved then
+			_.Modules.FactionData.AddQuestTooltip(tooltipInfo, "Complete %s (+3000, unlocks the turn-ins)", t.friendship);
+			reputation = reputation + 3000;
+		end
+		local repPer, remainingTurnIns = addRepInfo(tooltipInfo, reputation, "Turn in Carved Centaur Totems (x5)", 750, ]] .. EXALTED .. [[);
+		local remaining = (remainingTurnIns * 5) - ]] .. WOWAPI_GetItemCount(254432) .. [[;
+		if remaining > 0 then
+			tooltipInfo[#tooltipInfo+1] = { left = "You need " .. remaining .. " more Carved Centaur Totems for Exalted.", r = 1, g = 1, b = 0 };
+		end
+		tooltipInfo[#tooltipInfo+1] = { left = " * PROTIP: Reputation with one clan lowers your reputation with the other.", r = 1, g = 0.5, b = 0.5 };
+	end
+end]];
+
 maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 	lore =
 		"Centaur control this rugged wilderness. Desolace is a land of craggy rock faces and stormy skies, and the rampaging centaur let no other race survive. Five centaur tribes strike from individual strongholds, but the great fortress of Maraudon occasionally plays host to them all.",
@@ -33,13 +65,13 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				icon = 134151,
 				minReputation = { FACTION_GELKIS_CLAN_CENTAUR, HONORED },	-- Gelkis Clan Centaur, must be Honored.
 				maxReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },	-- Magram Clan Centaur, must be lower than Honored.
-				OnTooltip = [[_.OnTooltipDB.DesolaceCentaurs]],
+				OnTooltip = [[_.OnTooltipDB.ForDesolaceCentaurs]],
 			}),
 			faction(FACTION_MAGRAM_CLAN_CENTAUR, {	-- Magram Clan Centaur
 				icon = 134151,
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },	-- Magram Clan Centaur, must be Honored.
 				maxReputation = { FACTION_GELKIS_CLAN_CENTAUR, HONORED },	-- Gelkis Clan Centaur, must be lower than Honored.
-				OnTooltip = [[_.OnTooltipDB.DesolaceCentaurs]],
+				OnTooltip = [[_.OnTooltipDB.ForDesolaceCentaurs]],
 			}),
 		}),
 		n(FLIGHT_PATHS, {
@@ -540,14 +572,23 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				qg = 253140,	-- Molkar <Gelkis Clan Quartermaster>
 				coord = { 35.6, 92.0, MAP.DESOLACE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				-- TODO: Wowhead doesn't list this quest's objectives yet.
+				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/5 Carved Centaur Totem
+						provider = { "i", 254432 },	-- Carved Centaur Totem
+					}),
+				},
 			}),
 			q(92811, {	-- Economic Warfare (Magram)
 				qg = 253139,	-- Gorhak <Magram Clan Quartermaster>
 				coord = { 66.2, 79.4, MAP.DESOLACE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
-				-- TODO: Wowhead doesn't list this quest's objectives yet.
+				groups = {
+					objective(1, {	-- 0/5 Carved Centaur Totem
+						provider = { "i", 254432 },	-- Carved Centaur Totem
+					}),
+				},
 			}),
 			q(5421, {	-- Fish in a Bucket
 				description =
@@ -713,6 +754,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				qg = 5397,	-- Uthek the Wise
 				coord = { 36.2, 79.2, MAP.DESOLACE },
 				minReputation = { FACTION_GELKIS_CLAN_CENTAUR, FRIENDLY },
+				timeline = { TIMELINE.REMOVED_1_60_1 },
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Maraudine Key Fragment
@@ -730,6 +772,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				qg = 5398,	-- Warug
 				coord = { 74.8, 68.0, MAP.DESOLACE },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, FRIENDLY },
+				timeline = { TIMELINE.REMOVED_1_60_1 },
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Maraudine Key Fragment
@@ -766,6 +809,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				qg = 5397,	-- Uthek the Wise
 				coord = { 36.2, 79.2, MAP.DESOLACE },
 				minReputation = { FACTION_GELKIS_CLAN_CENTAUR, FRIENDLY },
+				timeline = { TIMELINE.REMOVED_1_60_1 },
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Khan Jehn's Head
@@ -818,6 +862,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				qg = 5398,	-- Warug
 				coord = { 74.8, 68.0, MAP.DESOLACE },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, FRIENDLY },
+				timeline = { TIMELINE.REMOVED_1_60_1 },
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Khan Shaka's Head
@@ -1742,6 +1787,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			}),
 			i(254016, {	-- Pattern: Earthen Silk Hood (RECIPE!)
 				cr = 4719,	-- Slitherblade Sea Witch
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
+			i(211247, {	-- Pattern: Phoenix Bindings (RECIPE!)
+				cr = 4663,	-- Burning Blade Augur
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(254681, {	-- Pattern: Stormcloth Pants (RECIPE!)

@@ -307,19 +307,18 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				lvl = 40,
 			}),
 			q(97270, {	-- Brawl at the Maul
-				-- TODO: Wowhead doesn't list the quest giver yet.
-				qi = 277556,	-- Razza's Heart (PQI!)
+				qs = 277556,	-- Razza's Heart (QS!)
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 55,
 			}),
 			q(99233, {	-- Brawl at the Maul
-				-- TODO: Wowhead doesn't list the quest giver yet.
-				qi = 277557,	-- Skarr's Broken Gauntlet (PQI!)
+				qs = 277557,	-- Skarr's Broken Gauntlet (QS!)
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 55,
 			}),
 			q(95555, {	-- Corrupted Nature
-				-- TODO: Wowhead doesn't list the quest giver yet.
+				qs = 221976,	-- Diseased Nature Staff (QS!)
+				-- TODO: source the Diseased Nature Staff: Combine Diseased Nature Staff (447556) uses a Broken Woodpaw Staff and a Grimtotem Necklace; their drop sources are unknown.
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 40,
 				groups = {
@@ -1524,9 +1523,17 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 					{ 78.6, 63.8, MAP.FERALAS },
 					{ 76.8, 65.4, MAP.FERALAS },
 				},
+				groups = {
+					i(284859, {	-- Silithid Sinew Crossbow
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(11498, {	-- Skarr the Broken [CATA+] / Skarr the Unbreakable
 				description = "Spawns in the Dire Maul Arena.",
+				groups = {
+					i(277557),	-- Skarr's Broken Gauntlet (QS!)
+				},
 			}),
 			n(5356, {	-- Snarler
 				coords = {
@@ -1545,6 +1552,9 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 			}),
 			n(11497, {	-- The Razza
 				description = "Spawns in the Dire Maul Arena.",
+				groups = {
+					i(277556),	-- Razza's Heart (QS!)
+				},
 			}),
 		}),
 		n(TREASURES, {
@@ -1790,6 +1800,9 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.CLASSIC, {
 	m(MAP.KALIMDOR, {
 		m(MAP.FERALAS, {
+			q(82656, {	-- Wild Leather Vest [H] (SoD copy): completed together with Wild Leather Vest [H] (2856)
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			q(95600, {	-- completed when opening the Old Chest after The Old Key (95599)
 				name = "Opened the Old Chest",
 				timeline = { TIMELINE.ADDED_1_60_1 },

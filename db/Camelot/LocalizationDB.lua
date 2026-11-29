@@ -2793,6 +2793,7 @@ local ObjectNames = {
 	[424010] = "Nailed Plank",
 	[424012] = "Mound of Dirt",
 	[424082] = "Firepit",
+	[433596] = "Spellbound War Chest",
 	[441222] = "Grave Mound",
 	[441247] = "Book",
 	[441248] = "Book",
@@ -4126,6 +4127,7 @@ local ObjectModels = {
 	[424010] = 200454,
 	[424012] = 189528,
 	[424082] = 219237,
+	[433596] = 196987,
 	[441222] = 219463,
 	[441946] = 201267,
 	[441947] = 201267,
@@ -4233,6 +4235,7 @@ local phases = {
 } L.PHASES = phases
 -- Automatic Types
 L.QUEST_NAMES = {
+	[78682] = "S03 - Rogue 35 Quest Reward",
 	[95600] = "Opened the Old Chest",
 }
 -- Supported Locales
@@ -5463,6 +5466,7 @@ localize(ObjectNames, {
 	[424010] = "Planke mit Nagel",
 	[424012] = "Erdhaufen",
 	[424082] = "Feuergrube",
+	[433596] = "Verzauberte Kriegstruhe",
 	[441222] = "Grabhügel",
 	[441247] = "Buch",
 	[441248] = "Buch",
@@ -6827,6 +6831,7 @@ localize(ObjectNames, {
 	[424010] = "Planche clouée",
 	[424012] = "Monticule de terre",
 	[424082] = "Fosse à feu",
+	[433596] = "Coffre de guerre envoûté",
 	[441222] = "Tumulus",
 	[441247] = "Livre",
 	[441248] = "Livre",

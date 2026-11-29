@@ -382,6 +382,7 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				maps = { MAP.WETLANDS },
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,
+				lockCriteria = { 1, "questID", 1282 },	-- They Call Him Smiling Jim
 				lvl = 30,
 			}),
 			q(1302, {	-- James Hyal (2/2)

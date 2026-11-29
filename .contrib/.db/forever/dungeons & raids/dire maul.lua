@@ -783,6 +783,9 @@ instanceroot(230, {	-- Dire Maul
 						i(18316, {	-- Obsidian Bauble
 							timeline = { TIMELINE.ADDED_1_60_1 },
 						}),
+						i(18304, {	-- Greenroot Mail
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
 						i(18255),	-- Runn Tum Tuber
 					},
 				}),
@@ -1239,4 +1242,21 @@ instanceroot(230, {	-- Dire Maul
 			},
 		}),
 	},
+});
+root(ROOTS.HiddenQuestTriggers, {
+	q(83965, {	-- Completed when killing Tendris Warpwood
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(83966, {	-- Completed when killing Magister Kalendris
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(83968, {	-- Completed when killing Illyanna Ravenoak
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(83969, {	-- Completed when killing Immol'thar
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(83970, {	-- Completed when killing Prince Tortheldrin
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
 });
