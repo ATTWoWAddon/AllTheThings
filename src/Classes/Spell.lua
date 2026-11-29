@@ -306,12 +306,17 @@ end
 -- Recipe Lib
 do
 	local KEY, CACHE, SETTING = "recipeID", "Spells", "Recipes"
+	-- Recipes which are taught through another spell (Hunter Beast Training ranks) are character unlocks rather than
+	-- profession recipes, so they follow the Character Unlocks setting (e.g. to hide them in Account Mode)
+	local function GetSetting(t)
+		return t.teachSpellID and "CharacterUnlocks" or SETTING
+	end
 	app.CreateRecipe = app.ExtendClass("Spell", "Recipe", KEY, {
 		spellID = function(t)
 			return t[KEY]
 		end,
 		collectible = function(t)
-			return app.Settings.Collectibles[SETTING];
+			return app.Settings.Collectibles[GetSetting(t)];
 			-- TODO: revise? this prevents showing a BoP, wrong-profession Recipe under a BoE used to obtain it, when within a Popout and NOT tracking Account-Wide Recipes
 			-- return app.Settings.Collectibles.Recipes and
 			-- 	(
@@ -322,7 +327,7 @@ do
 			-- 	);
 		end,
 		collected = function(t)
-			return app.TypicalCharacterCollected(CACHE, t[KEY], SETTING)
+			return app.TypicalCharacterCollected(CACHE, t[KEY], GetSetting(t))
 		end,
 		b = function(t)
 			-- If not tracking Recipes Account-Wide, then pretend that every Recipe is BoP
