@@ -77,6 +77,9 @@ end
 local function SetOption(option, value)
 	if option.set then
 		option.set(value);
+		-- Own setters (e.g. the Window keybindings) don't always go through a setting, which would refresh the
+		-- page, and the changed markers and section resets would otherwise wait for the next refresh
+		settings:Refresh();
 	elseif option.setting then
 		if option.inverse then value = not value; end
 		settings:Set(option.setting, value);
