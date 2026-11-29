@@ -1510,6 +1510,7 @@ local ObjectNames = {
 	[610954] = "Bounty Available: Vulgara the Insatiable!",
 	[613238] = "Zephyrseed Cone",
 	[613286] = "Raw Windstone",
+	[613836] = "Burning Keystone",
 	[614679] = "Crest of Lordaeron",
 	[616907] = "Windstone",
 	[617674] = "Arvensus Shadowsong",

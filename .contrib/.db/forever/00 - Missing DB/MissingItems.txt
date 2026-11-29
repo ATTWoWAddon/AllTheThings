@@ -8015,7 +8015,6 @@ i(258774),	-- Gimashi's Findings
 i(259226),	-- Spectral Iron Ore
 i(259229),	-- Vindael's Spectral Pickaxe
 i(259268),	-- Bag of Thorn Seeds
-i(259357),	-- Burning Keystone
 i(259460),	-- Shield, Lordaeron Guard
 i(259461),	-- Partially Digested Collar
 i(259846),	-- Wide-Brimmed Fishing Hat

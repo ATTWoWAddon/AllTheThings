@@ -342558,6 +342558,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "遺忘的壁畫",
 		},
 	},
+	[613836] = {
+		readable = "Burning Keystone",
+		text = {
+			en = "Burning Keystone",
+		},
+	},
 	[613847] = {
 		readable = "Mirveda's Notes",
 		model = 6025932,

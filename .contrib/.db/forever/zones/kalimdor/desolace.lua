@@ -1500,6 +1500,14 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			}),
 		}),
 		n(TREASURES, {
+			o(613836, {	-- Burning Keystone
+				description = "The key to the tower where Gimashi is, for Notes on Draenethyst.",
+				coord = { 82.4, 81.1, MAP.DESOLACE },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				groups = {
+					i(259357),	-- Burning Keystone
+				},
+			}),
 			o(423898, {	-- Mysterious Book
 				coord = { 55.1, 26.2, MAP.DESOLACE },
 				timeline = { TIMELINE.ADDED_1_60_1 },

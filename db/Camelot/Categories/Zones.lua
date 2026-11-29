@@ -2695,6 +2695,9 @@ n(14225,{coords={
 [1443]={{74.6,13.4},{76.4,18.6},{77.8,23.2}}},g={
 s(316215,284717,{awp=16001,f=21,lvl=30})}})}),
 h(-56,{
+o(613836,{awp=16001,coords={
+[1443]={{82.4,81.1}}},description="The key to the tower where Gimashi is, for Notes on Draenethyst.",g={
+i(259357,{b=1,spellID=1264887})}}),
 o(423898,{awp=16001,coords={
 [1443]={{55.1,26.2}}},g={
 i(215817,{b=1})}}),
