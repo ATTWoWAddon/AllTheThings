@@ -387,6 +387,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 					{ 42.6, 51.4, MAP.BURNING_STEPPES },
 					{ 48.0, 62.2, MAP.BURNING_STEPPES },
 				},
+				groups = {
+					i(282070, {	-- Gruklash's Basher
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(9602, {	-- Hahk'Zor
 				coords = {
