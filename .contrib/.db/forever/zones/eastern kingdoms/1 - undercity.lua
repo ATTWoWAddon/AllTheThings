@@ -671,12 +671,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 				lvl = 42,
 				groups = {
 					objective(1, {	-- Burn the Highvale Records
+						provider = { "o", 144071 },	-- Highvale Records
 						coord = { 32.0, 46.9, MAP.THE_HINTERLANDS },
 					}),
 					objective(2, {	-- Burn the Highvale Notes
+						provider = { "o", 144072 },	-- Highvale Notes
 						coord = { 29.7, 48.5, MAP.THE_HINTERLANDS },
 					}),
 					objective(3, {	-- Burn the Highvale Report
+						provider = { "o", 144073 },	-- Highvale Report
 						coord = { 28.7, 46.1, MAP.THE_HINTERLANDS },
 					}),
 				},
