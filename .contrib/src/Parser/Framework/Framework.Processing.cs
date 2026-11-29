@@ -5007,6 +5007,13 @@ namespace ATT
 				LogDebug($"INFO: Type Conversion {conversionObject.ConvertedKey}=>{conversionObject.ObjectType} ({convertValue})");
 				data.Remove(conversionObject.ConvertedKey);
 				data[conversionObject.ObjectType] = convertValue;
+				// A Recipe which becomes a Character Unlock Spell (e.g. Forever's class quest spells in CharacterSpellDB.lua)
+				// would otherwise keep exporting as a Recipe
+				if (conversionObject.ObjectType == "characterUnlockSpellID"
+					&& data.TryGetValue("recipeID", out decimal recipeID) && recipeID == convertValue)
+				{
+					data.Remove("recipeID");
+				}
 				if (DebugMode)
 				{
 					CaptureDebugDBData(data);

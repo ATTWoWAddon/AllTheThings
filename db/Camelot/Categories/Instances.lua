@@ -1,7 +1,7 @@
 ﻿---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
-local ach,ah,cl,crit,e,faction,h,i,inst,mnt,n,o,p,prof,q,qo,r,s,settings,toy=_.CreateAchievement,_.CreateHeader,_.CreateCharacterClass,_.CreateAchievementCriteria,_.CreateEncounter,_.CreateFaction,_.CreateCustomHeader,_.CreateItem,_.CreateInstance,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.Settings,_.CreateToy;
+local ach,ah,cl,crit,cs,e,faction,h,i,inst,mnt,n,o,p,prof,q,qo,r,s,settings,toy=_.CreateAchievement,_.CreateHeader,_.CreateCharacterClass,_.CreateAchievementCriteria,_.CreateCharacterUnlockSpell,_.CreateEncounter,_.CreateFaction,_.CreateCustomHeader,_.CreateItem,_.CreateInstance,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.Settings,_.CreateToy;
 categories.Instances=
 h(-75,{SortPriority=1,g={
 h(-318,{
@@ -2121,7 +2121,7 @@ qo(1,{coords={
 [1451]={{63.2,55.4}}},providers={{"i",22201},{"o",179565}}})}}),
 q(7463,{c={8},lvl=60,maps={236,237,238,239},qgs={14368},g={
 qo(1,{providers={{"i",18299}}}),
-r(10140)}}),
+cs(10140)}}),
 q(7492,{coords={
 [1454]={{46.6,64.6}},
 [1456]={{41.4,54.2}},
@@ -3441,6 +3441,7 @@ s(308786,274294,{awp=16001,b=1,f=4,loc=47,lvl=34}),
 crit(116059,{achID=62032,awp=16001,id=6})})}}),
 h(-363,{attunement={{"i",7146}},lvl=35,g={
 n(3975,{
+i(274295,{awp=16001,b=1,f=52,lvl=37}),
 s(159002,7717,{f=22}),
 s(159004,7719,{f=6,loc=40}),
 s(159003,7718,{f=6,loc=41}),
