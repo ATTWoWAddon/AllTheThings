@@ -199,10 +199,6 @@ headerMode:SetPoint("TOPLEFT", child.separator, "BOTTOMLEFT", 8, -8);
 headerMode.OnRefresh = function(self)
 	self:SetText(settings:GetModeString() .. " (" .. settings:GetShortModeString() .. ")");
 end
-local textModeExplain = child:CreateTextLabel(L.MODE_EXPLAIN_LABEL)
-textModeExplain:SetPoint("TOPLEFT", headerMode, "BOTTOMLEFT", 0, -4)
-textModeExplain:SetWidth(640)
-textModeExplain:SetWordWrap(true)
 
 -- Restore
 local buttonRestore = child:CreateButton({ text = L.PRESET_RESTORE, tooltip = L.PRESET_RESTORE_TOOLTIP, }, {
@@ -213,7 +209,7 @@ buttonRestore.OnRefresh = function(self) self:SetShown(HasStoredSettings()); end
 buttonRestore:Hide()
 
 -- Preset cards
-local CARD_WIDTH, CARD_HEIGHT, CARD_GAP, CARDS_PER_ROW, CARDS_Y = 212, 96, 8, 3, -74;
+local CARD_WIDTH, CARD_HEIGHT, CARD_GAP, CARDS_PER_ROW, CARDS_Y = 212, 96, 8, 3, -40;
 local function CreateCard(preset, index)
 	local card = CreateFrame("Button", nil, child, BackdropTemplateMixin and "BackdropTemplate");
 	card:SetSize(CARD_WIDTH, CARD_HEIGHT);

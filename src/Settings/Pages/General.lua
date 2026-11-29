@@ -62,7 +62,9 @@ local Groups = {
 
 local ACCOUNT_X, TRACK_X, ROW_HEIGHT, LABEL_WIDTH, EXTRA_GAP = 8, 28, 19, 220, 8;
 -- The modes are at the top, above the Things and the content (see General - Content.lua)
-local COLUMN_TOP, COLUMN_X, PAGE_WIDTH = 46, 384, 656;
+-- The explanation of the modes takes two lines
+local EXPLAIN_HEIGHT = 30;
+local COLUMN_TOP, COLUMN_X, PAGE_WIDTH = 46 + EXPLAIN_HEIGHT, 384, 656;
 local content = settings.CreatePageColumn(child, 0, COLUMN_X, COLUMN_TOP);
 settings.GeneralPage = child;
 settings.GeneralContentColumn = { left = COLUMN_X, right = PAGE_WIDTH, top = COLUMN_TOP };
@@ -190,13 +192,17 @@ header:SetPoint("TOPLEFT", child.separator, "BOTTOMLEFT", 8, -8);
 header.OnRefresh = function(self)
 	self:SetText(settings:GetModeString() .. " (" .. settings:GetShortModeString() .. ")");
 end
+local explanation = child:CreateTextLabel(L.MODE_EXPLAIN_LABEL);
+explanation:SetPoint("TOPLEFT", header, "BOTTOMLEFT", 0, -4);
+explanation:SetWidth(PAGE_WIDTH - 16);
+explanation:SetWordWrap(true);
 local previousMode;
 for _,mode in ipairs(settings.Modes) do
 	local cb = settings.CreateModeCheckBox(child, mode);
 	if previousMode then
 		AlignAfter(cb, previousMode);
 	else
-		cb:SetPoint("TOPLEFT", child.separator, "BOTTOMLEFT", ACCOUNT_X, -24);
+		cb:SetPoint("TOPLEFT", child.separator, "BOTTOMLEFT", ACCOUNT_X, -24 - EXPLAIN_HEIGHT);
 	end
 	previousMode = cb;
 end
