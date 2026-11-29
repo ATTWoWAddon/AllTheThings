@@ -664,7 +664,79 @@ settings.DeleteProfile = function(self, key)
 				AllTheThingsProfiles.Assignments[char] = nil
 			end
 		end
+		if AllTheThingsProfiles.SkipNext then AllTheThingsProfiles.SkipNext[key] = nil end
 		return true
+	end
+end
+local function IsDefaultProfile(key)
+	return key == "Default" or key == DEFAULT
+end
+-- Returns the keys of all Profiles in the order chosen by the player, followed by any others alphabetically
+settings.GetProfileOrder = function(self)
+	local keys = {}
+	if not AllTheThingsProfiles then return keys end
+	local profiles, added = AllTheThingsProfiles.Profiles, {}
+	if AllTheThingsProfiles.Order then
+		for _,key in ipairs(AllTheThingsProfiles.Order) do
+			if profiles[key] and not added[key] then
+				keys[#keys + 1] = key
+				added[key] = true
+			end
+		end
+	end
+	local others = {}
+	for key in pairs(profiles) do
+		if not added[key] then others[#others + 1] = key end
+	end
+	app.Sort(others, app.SortDefaults.Strings)
+	for _,key in ipairs(others) do keys[#keys + 1] = key end
+	return keys
+end
+-- Moves a Profile up (-1) or down (1) in the order
+settings.MoveProfile = function(self, key, offset)
+	local keys = settings:GetProfileOrder()
+	local index = app.indexOf(keys, key)
+	local target = index and index + offset
+	if not target or target < 1 or target > #keys then return end
+	keys[index], keys[target] = keys[target], keys[index]
+	AllTheThingsProfiles.Order = keys
+	return true
+end
+-- Gives a Profile a new name, keeping its settings, the characters which use it and its place in the order
+settings.RenameProfile = function(self, key, newKey)
+	if not AllTheThingsProfiles or not key or IsDefaultProfile(key) then return end
+	newKey = newKey and newKey:match("^%s*(.-)%s*$")
+	if not newKey or newKey == "" or IsDefaultProfile(newKey) or AllTheThingsProfiles.Profiles[newKey] then return end
+	local profiles = AllTheThingsProfiles.Profiles
+	if not profiles[key] then return end
+	local keys = settings:GetProfileOrder()
+	profiles[newKey] = profiles[key]
+	profiles[key] = nil
+	for char,profKey in pairs(AllTheThingsProfiles.Assignments) do
+		if profKey == key then
+			AllTheThingsProfiles.Assignments[char] = newKey
+		end
+	end
+	keys[app.indexOf(keys, key)] = newKey
+	AllTheThingsProfiles.Order = keys
+	local skipped = AllTheThingsProfiles.SkipNext
+	if skipped and skipped[key] then
+		skipped[key] = nil
+		skipped[newKey] = true
+	end
+	return true
+end
+-- Whether the Next Profile keybind passes over a Profile
+settings.IsProfileSkipped = function(self, key)
+	return AllTheThingsProfiles and AllTheThingsProfiles.SkipNext and AllTheThingsProfiles.SkipNext[key] or false
+end
+settings.SetProfileSkipped = function(self, key, skipped)
+	if not AllTheThingsProfiles or not key then return end
+	if skipped then
+		AllTheThingsProfiles.SkipNext = AllTheThingsProfiles.SkipNext or {}
+		AllTheThingsProfiles.SkipNext[key] = true
+	elseif AllTheThingsProfiles.SkipNext then
+		AllTheThingsProfiles.SkipNext[key] = nil
 	end
 end
 -- Gets the Profile for the current character
@@ -1690,18 +1762,25 @@ settings.ToggleFilters = function(self)
 end
 settings.ActivateNextProfile = function(self)
 	if AllTheThingsProfiles and AllTheThingsProfiles.Profiles then
-		local profileKeys = {}
+		-- The profiles follow the order of the Profiles page, without the ones which are skipped
+		local profileKeys = self:GetProfileOrder()
 		local ActiveProfile = self:GetProfile()
-		for key in pairs(AllTheThingsProfiles.Profiles) do
-			profileKeys[#profileKeys + 1] = key
+		local currentProfile = ActiveProfile and app.indexOf(profileKeys, ActiveProfile)
+		if not currentProfile and IsDefaultProfile(ActiveProfile) then
+			currentProfile = app.indexOf(profileKeys, "Default") or app.indexOf(profileKeys, DEFAULT)
 		end
-		if #profileKeys >= 2 and ActiveProfile then
-			app.Sort(profileKeys, app.SortDefaults.Strings)
-			local currentProfile = app.indexOf(profileKeys, ActiveProfile)
-			local nextProfile = currentProfile % #profileKeys + 1
+		local nextKey
+		for i=1,#profileKeys - 1 do
+			local key = profileKeys[((currentProfile or 0) + i - 1) % #profileKeys + 1]
+			if not self:IsProfileSkipped(key) then
+				nextKey = key
+				break
+			end
+		end
+		if nextKey then
 			local announceProfile = settings:Get("Profile:ShowProfileLoadedMessage")
 			settings:Set("Profile:ShowProfileLoadedMessage", true)
-			settings:SetProfile(profileKeys[nextProfile])
+			settings:SetProfile(nextKey)
 			settings:ApplyProfile()
 			settings:UpdateMode(1)
 			settings:Set("Profile:ShowProfileLoadedMessage", announceProfile)

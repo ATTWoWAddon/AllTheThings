@@ -24,6 +24,9 @@ end
 local function IsActiveProfile(profile)
 	return settings:GetProfile(true) == GetProfileName(profile);
 end
+local function IsDefaultProfile(profile)
+	return profile == "Default" or profile == DEFAULT;
+end
 -- common function for setting the current profile
 local function UseProfile(profile)
 	SelectedProfile = nil
@@ -110,6 +113,9 @@ local function GetRow(index)
 	row.OnTooltip = function(self, tooltipInfo)
 		tooltipInfo[#tooltipInfo + 1] = { left = GetProfileName(self.profile) }
 		tooltipInfo[#tooltipInfo + 1] = { left = L.PROFILE_SWITCH_TOOLTIP, wrap = true, r = 1, g = 1, b = 1 }
+		if settings:IsProfileSkipped(self.profile) then
+			tooltipInfo[#tooltipInfo + 1] = { left = L.PROFILE_SKIP_NEXT_CHECKBOX, r = 0.6, g = 0.6, b = 0.6 }
+		end
 	end
 	row:SetATTTooltip()
 	Rows[index] = row
@@ -118,8 +124,8 @@ end
 
 -- Actions for the selected profile
 local lastAction
-local function CreateAction(text, tooltip, IsEnabled, OnClick)
-	local button = child:CreateButton({ text = text, tooltip = tooltip, width = 200 }, {
+local function CreateAction(text, tooltip, IsEnabled, OnClick, width)
+	local button = child:CreateButton({ text = text, tooltip = tooltip, width = width or 200 }, {
 		OnClick = function()
 			if SelectedProfile then OnClick(SelectedProfile) end
 		end,
@@ -136,6 +142,25 @@ local function CreateAction(text, tooltip, IsEnabled, OnClick)
 	return button
 end
 local function IsNotActive(profile) return not IsActiveProfile(profile) end
+-- Renaming uses the name in the New Profile box
+local function GetNewName()
+	local name = textboxNewProfile:GetText()
+	name = name and name:match("^%s*(.-)%s*$")
+	return name ~= "" and name or nil
+end
+local function CanRename(profile)
+	local name = GetNewName()
+	return not IsDefaultProfile(profile) and name and not IsDefaultProfile(name)
+		and not (AllTheThingsProfiles and AllTheThingsProfiles.Profiles[name])
+end
+local function CanMove(profile, offset)
+	local keys = settings:GetProfileOrder()
+	local index = app.indexOf(keys, profile)
+	return index and keys[index + offset] ~= nil
+end
+local function MoveSelected(profile, offset)
+	if settings:MoveProfile(profile, offset) then RefreshProfiles() end
+end
 local Actions = {
 	CreateAction(SWITCH, L.PROFILE_SWITCH_TOOLTIP, IsNotActive, UseProfile),
 	CreateAction(CALENDAR_COPY_EVENT, L.PROFILE_COPY_TOOLTIP, IsNotActive, function(profile)
@@ -147,7 +172,14 @@ local Actions = {
 			RefreshProfiles()
 		end)
 	end),
-	CreateAction(DELETE, L.PROFILE_DELETE_TOOLTIP, function(profile) return profile ~= "Default" and profile ~= DEFAULT end, function(profile)
+	CreateAction(L.PROFILE_RENAME, L.PROFILE_RENAME_TOOLTIP, CanRename, function(profile)
+		if settings:RenameProfile(profile, GetNewName()) then
+			SelectedProfile = GetNewName()
+			textboxNewProfile:SetText("")
+			RefreshProfiles()
+		end
+	end),
+	CreateAction(DELETE, L.PROFILE_DELETE_TOOLTIP, function(profile) return not IsDefaultProfile(profile) end, function(profile)
 		app:ShowPopupDialog(L.PROFILE_DELETE_CONFIRM:format(GetProfileName(profile)), function()
 			if settings:DeleteProfile(profile) then
 				SelectedProfile = nil
@@ -157,6 +189,36 @@ local Actions = {
 		end)
 	end),
 }
+-- Move Up and Move Down share a row below the other actions
+local buttonMoveUp = CreateAction(L.PROFILE_MOVE_UP, L.PROFILE_MOVE_TOOLTIP, function(profile) return CanMove(profile, -1) end,
+	function(profile) MoveSelected(profile, -1) end, 97)
+local buttonMoveDown = CreateAction(L.PROFILE_MOVE_DOWN, L.PROFILE_MOVE_TOOLTIP, function(profile) return CanMove(profile, 1) end,
+	function(profile) MoveSelected(profile, 1) end, 97)
+buttonMoveDown:ClearAllPoints()
+buttonMoveDown:SetPoint("LEFT", buttonMoveUp, "RIGHT", 6, 0)
+Actions[#Actions + 1] = buttonMoveUp
+Actions[#Actions + 1] = buttonMoveDown
+-- The textbox decides whether Rename can be used
+textboxNewProfile:HookScript("OnTextChanged", function()
+	for _,button in ipairs(Actions) do button:UpdateAction() end
+end)
+
+-- Whether the Next Profile keybind skips the selected profile
+local checkboxSkipNext = child:CreateCheckBox(L.PROFILE_SKIP_NEXT_CHECKBOX,
+function(self)
+	self:SetChecked(SelectedProfile and settings:IsProfileSkipped(SelectedProfile) and true or false)
+	self:SetEnabled(SelectedProfile ~= nil)
+	self:SetAlpha(SelectedProfile and 1 or 0.4)
+end,
+function(self)
+	if SelectedProfile then
+		settings:SetProfileSkipped(SelectedProfile, self:GetChecked())
+	end
+	RefreshProfiles()
+end)
+settings.StyleCheckBox(checkboxSkipNext, 200)
+checkboxSkipNext:SetATTTooltip(L.PROFILE_SKIP_NEXT_TOOLTIP)
+checkboxSkipNext:SetPoint("TOPLEFT", buttonMoveUp, "BOTTOMLEFT", -4, -8)
 
 -- Checkbox to show profile loaded message
 local checkboxShowProfileLoaded = child:CreateCheckBox(L.SHOW_PROFILE_LOADED,
@@ -180,21 +242,23 @@ RefreshProfiles = function()
 	-- update the current profile label
 	textCurrentProfile:SetText(REFORGE_CURRENT .. ": |cffFFFFFF" .. (settings:GetProfile(true) or NOT_APPLICABLE) .. "|r")
 
-	local profiles = {}
-	if AllTheThingsProfiles then
-		for profile in pairs(AllTheThingsProfiles.Profiles) do
-			profiles[#profiles + 1] = profile
-		end
-	end
+	-- in the order which the Next Profile keybind follows
+	local profiles = settings:GetProfileOrder()
+	if SelectedProfile and not app.indexOf(profiles, SelectedProfile) then SelectedProfile = nil end
 	buttonInitializeProfiles:SetShown(not AllTheThingsProfiles)
 	textboxNewProfile:SetShown(AllTheThingsProfiles and true or false)
 	buttonCreateProfile:SetShown(AllTheThingsProfiles and true or false)
-	app.Sort(profiles, app.SortDefaults.Strings)
 
 	for i,profile in ipairs(profiles) do
 		local row = GetRow(i)
 		row.profile = profile
 		row.Text:SetText(GetProfileName(profile))
+		-- profiles which the Next Profile keybind skips are grayed out
+		if settings:IsProfileSkipped(profile) then
+			row.Text:SetTextColor(0.5, 0.5, 0.5)
+		else
+			row.Text:SetTextColor(1, 1, 1)
+		end
 		row.Active:SetShown(IsActiveProfile(profile))
 		row.Selected:SetShown(SelectedProfile == profile)
 		row:Show()
@@ -204,5 +268,6 @@ RefreshProfiles = function()
 	content:SetHeight(#profiles * ROW_HEIGHT + 8)
 
 	for _,button in ipairs(Actions) do button:UpdateAction() end
+	checkboxSkipNext:OnRefresh()
 end
 child.OnRefresh = RefreshProfiles
