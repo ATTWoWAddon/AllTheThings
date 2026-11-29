@@ -56,6 +56,15 @@ journal entries also share a physical map. The three Dire Maul wing entries
 230, 1276, and 1277 all map to 429. [Instance mappings][sod-ids] ·
 [Dire Maul wings][wing-ids] · [ATT map constants][map-constants]
 
+Blizzard's generated API lists two map lookups in `C_EncounterJournal`.
+For a physical map, `GetInstanceForGameMap(mapID)` can return a journal
+instance ID. For entrance pins,
+`GetDungeonEntrancesForMap(uiMapID)` accepts the UI view being displayed.
+Each entrance record carries an `areaPoiID` (point of interest), position,
+and `journalInstanceID`. ATT resolves its current instance through
+`GetInstanceInfo` and its own map index. [Game map lookup][game-map-journal] ·
+[Entrance lookup][entrances] · [Entrance fields][entrance-fields]
+
 On Classic Era and Season of Discovery, an instance with a positive
 `savedInstanceID` can obtain its localized title from
 `GetRealZoneText(savedInstanceID)`. ATT caches a nonempty result by physical
@@ -66,14 +75,95 @@ header carrying an `instanceID` and retains its localized description.
 [PR #1881][pr] · [Name lookup][native-name] · [Instance class][instance-class] ·
 [Custom header class][header-class] · [Blizzard API][zone-api]
 
-For the current instance, `GetInstanceInfo()` returns the game instance ID
-in position eight. When ATT needs a fallback for the current map, it first
-tries an exact instance name. On Era and SoD it can also use the reported ID
-if the matching `savedInstanceID` entries identify one distinct ATT map. For
-lockouts, ATT reads the fourteenth result of `GetSavedInstanceInfo()` and
-stores saves under `Lockouts[savedInstanceID][difficulty]`. It stores the
-second result separately as the ID of that particular save.
-[Instance detection][detect] · [Lockout storage][locks] · [Blizzard instance API][instance-api]
+For the current instance, `GetInstanceInfo()` returns the difficulty in
+position three and the game instance ID in position eight. When ATT needs
+a fallback for the current map, it first tries an exact instance name. On
+Era and SoD it can also use the reported ID if the matching `savedInstanceID`
+entries identify one distinct ATT map. For lockouts, ATT uses the fourteenth
+and fourth results of `GetSavedInstanceInfo()`
+to index `Lockouts[savedInstanceID][difficulty]`. It stores the second result
+as the ID of that particular save. After a `BOSS_KILL`, ATT requests an update
+when loot closes. It records boss names and kill flags returned by
+`GetSavedInstanceEncounterInfo` in encounter order.
+[Instance detection][detect] · [Lockout storage][locks] · [Kill and loot events][boss-kill] ·
+[Blizzard instance API][instance-api]
+
+### Encounters, creatures, and loot
+
+A `JournalEncounter` row describes a boss encounter in the guide.
+`JournalInstanceID` identifies its guide entry for the dungeon or raid,
+`DungeonEncounterID` links to the game encounter, and `UiMapID` can identify
+the map view. The `DungeonEncounter` row in turn carries `MapID` and
+`DifficultyID`. ATT's `e(...)` takes the journal encounter key. When ATT uses
+the journal, it calls `EJ_GetEncounterInfo` for the name, description, and
+link, and `EJ_GetCreatureInfo` for creature display IDs. On its fallback
+path it can display the encounter through a supplied NPC or object and
+retain the encounter key. [JournalEncounter schema][journal-encounter] ·
+[DungeonEncounter schema][dungeon-encounter] · [ATT encounter class][encounter-class] ·
+[Encounter fallback][encounter-fallback]
+
+| Journal table | What the IDs connect |
+| --- | --- |
+| [`JournalEncounterCreature`][journal-creature] | Links a journal encounter to a creature display ID used for its model. ATT's `npcID` identifies the creature itself. |
+| [`JournalEncounterSection`][journal-section] | Organizes the encounter's guide text into sections and subsections. |
+| [`JournalEncounterItem`][journal-item] | Links a journal encounter to an `ItemID` shown in its loot list. ATT's own encounter data can explicitly list item children. |
+| [`JournalEncounterXDifficulty`][encounter-diff] | Associates a journal encounter with a `DifficultyID`. |
+| [`JournalItemXDifficulty`][item-diff] | Associates a *journal loot row* (`JournalEncounterItemID`) with a `DifficultyID`. |
+
+**Heart of Fear** has journal instance ID **330** and physical map ID
+**1009**. ATT lists **Garalon** as `e(713)` with creature **62164**.
+Achievement criterion `crit(19632)`
+explicitly targets encounter **713** for the listed raid difficulties.
+The meaning of that criterion's `Asset` depends on its client data.
+In Mists Classic 5.5.4.71089, type **0** refers to creature **62164**.
+In The War Within 11.2.7.65299, type **165** has asset **1463**. The
+Reminder Reborn addon's encounter mapping independently pairs journal
+encounter **713** with gameplay encounter **1463**. The criterion ID stays
+the same across the two exports.
+[Instance mapping][heart-map] · [Boss and loot][garalon-boss] · [Criterion source][garalon-crit] ·
+[Mists criteria export][garalon-mists] · [The War Within criteria export][garalon-tww] ·
+[Garalon encounter mapping][garalon-conversion]
+
+### Dungeon Journal availability by client
+
+Blizzard introduced the Dungeon Journal in patch 4.2. The table compares
+the player-facing guide shipped in specific client versions with the two
+lookups ATT enables. ATT checks the interface number (the fourth result of
+`GetBuildInfo()`) and the corresponding Lua function. Its instance lookup
+requires interface 50000 or higher. Its
+boss lookup requires 60000 or higher. Shared API declarations and DB2
+schemas can also appear in clients that load a different interface.
+[Blizzard's 4.2 preview][journal-origin] · [ATT interface versions][att-interfaces] ·
+[Interface check][att-interface-check] ·
+[Instance lookup][journal-lookup] · [Boss lookup][encounter-class]
+
+| Client | Blizzard's Dungeon Journal | ATT instance / boss journal lookup |
+| --- | --- | --- |
+| Classic Era and Season of Discovery (1.15.9) | The Era family's Vanilla menu has no journal button. Its inventory lists the Cataclysm and Mists journal packages. The evidence for SoD is limited to these shared client files. [Era UI inventory][era-inventory] · [Vanilla menu][vanilla-menu] | Neither |
+| Burning Crusade Classic Anniversary (2.5.6) | Uses the Vanilla menu. The UI inventory likewise lists journal packages for Cataclysm and Mists. [TBC UI inventory][tbc-inventory] · [Classic menu selection][classic-menu] | Neither |
+| Wrath Classic (3.4) | The 3.4.3 micro menu has no journal button. The exact 3.4.5 UI is unverified. [Wrath menu][wrath-ui] | Neither |
+| Titan Reforged (3.80.2) | Its Wrath-family menu has no journal button. Its inventory lists the Cataclysm and Mists journal packages. [Titan UI inventory][titan-inventory] · [Wrath-family menu][wrath-menu] | Neither |
+| Forever (1.60.1) | Before launch, Blizzard described a release without a Dungeon Journal. The menu includes a button controlled by game rules, and the package selects the full journal for other game types. Live availability remains unverified. [Developer interview][forever-interview] · [Forever menu][forever-menu] · [Forever package][forever-toc] | Neither |
+| Cataclysm Classic (4.4.2) | Blizzard documents **Shift-J** to open the Dungeon Journal, and the Cata package loads it. [Blizzard's Cataclysm Classic guide][cata-guide] · [Cata package][cata-toc] | Neither |
+| Mists of Pandaria Classic (5.5.4) | The Mists package loads the journal, and its menu has a journal button. [Mists package][mists-toc] · [Mists menu][mists-menu] | Instance only |
+| Retail (12.1.5 live, 12.1.7 PTR) | The Mainline package loads the Encounter Journal in both snapshots. [Live package][retail-toc] · [PTR package][retail-ptr] | Both |
+
+### Difficulty, group finding, and challenge modes
+
+`Difficulty.ID` identifies a mode, such as Heroic or Mythic. A
+`MapDifficulty` record has its own row ID and associates a physical
+`MapID` with a `DifficultyID` and settings such as `MaxPlayers`. ATT uses
+the mode ID for `GetDifficultyInfo` and for a character's lockout. ATT can
+also group several modes into one difficulty header and match its member
+IDs against the character's saves. [MapDifficulty schema][difficulty-schema] ·
+[ATT difficulty groups][difficulty-groups] · [Difficulty names][difficulty-class] ·
+[Lockout matching][difficulty-lock]
+
+| Table | What the ID identifies | How ATT uses the feature |
+| --- | --- | --- |
+| [`LFGDungeons`][lfg-schema] | A Dungeon Finder entry, which can specify a physical map and difficulty. | ATT looks up names and icons with `GetLFGDungeonInfo` and uses the queue entry ID to query random dungeon rewards. [Dungeon headers][lfg-headers] · [Random dungeon rewards][lfg-rewards] |
+| [`GroupFinderActivity`][activity-schema] | A premade group activity, which can refer to an area, map, difficulty, or challenge mode. | The Raid Assistant checks the player's active listing and can remove it through `C_LFGList`. It needs only the listing state for that action. [Raid Assistant][lfg-list] |
+| [`MapChallengeMode`][challenge-schema] | A challenge-mode entry with its own ID and a physical `MapID`. | ATT's unit tooltip checks whether a challenge is active via `C_ChallengeMode.IsChallengeModeActive()` or difficulty 8. [Challenge check][challenge-active] |
 
 ## UI maps, area names, and the Mini List
 
@@ -139,7 +229,6 @@ used above.
 | [`UiMapGroupMember`][group-schema] | Places a `UiMapID` in a `UiMapGroupID` with a `FloorIndex` and `RelativeHeightIndex`. |
 | [`UiMapLink`][link-schema] | Connects a `ParentUiMapID` and a `ChildUiMapID` with UI bounds (`UiMin`, `UiMax`). |
 | [`WMOAreaTable`][wmo-schema] | Associates a world model and group (`WMOID`, `WMOGroupID`) with an `AreaTableID`. |
-| [`MapDifficulty`][difficulty-schema] | Associates a physical `MapID` with a `DifficultyID` and records settings such as `MaxPlayers`. |
 
 [map-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/Map.dbd#L1-L23
 [ui-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/UiMap.dbd#L1-L16
@@ -190,3 +279,51 @@ used above.
 [link-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/UiMapLink.dbd#L1-L10
 [wmo-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/WMOAreaTable.dbd#L1-L13
 [difficulty-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/MapDifficulty.dbd#L1-L9
+[journal-encounter]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/JournalEncounter.dbd#L1-L15
+[dungeon-encounter]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/DungeonEncounter.dbd#L1-L10
+[journal-creature]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/JournalEncounterCreature.dbd#L1-L9
+[journal-section]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/JournalEncounterSection.dbd#L1-L18
+[journal-item]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/JournalEncounterItem.dbd#L1-L8
+[encounter-diff]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/JournalEncounterXDifficulty.dbd#L1-L4
+[item-diff]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/JournalItemXDifficulty.dbd#L1-L4
+[lfg-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/LFGDungeons.dbd#L1-L10
+[activity-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/GroupFinderActivity.dbd#L1-L21
+[challenge-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/MapChallengeMode.dbd#L1-L9
+[encounter-class]: ../src/Classes/Encounter.lua#L5
+[encounter-fallback]: ../src/Classes/Encounter.lua#L53
+[heart-map]: ../.contrib/.db/standard/00%20-%20DB/InstanceDB.lua#L113
+[garalon-boss]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/05%20-%20Mists%20of%20Pandaria/3%20-%20Heart%20of%20Fear.lua#L524
+[garalon-crit]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/05%20-%20Mists%20of%20Pandaria/3%20-%20Heart%20of%20Fear.lua#L81
+[garalon-mists]: ../.contrib/.db/standard/.config/.wago/05%20-%20Mists%20of%20Pandaria/Criteria.5.5.4.71089.csv#L9224
+[garalon-tww]: ../.contrib/.db/standard/.config/.wago/11%20-%20The%20War%20Within/Criteria.11.2.7.65299.csv#L8925
+[garalon-conversion]: https://github.com/6dreams/reminder-reborn/blob/62ff45999517557d2120b06dcd4656f6d0583420/EncounterJournalParser.lua#L66
+[difficulty-groups]: ../.contrib/.db/shared/constants/difficultyIDs.lua#L68
+[difficulty-class]: ../src/Classes/Difficulty.lua#L101
+[difficulty-lock]: ../src/Classes/Difficulty.lua#L132
+[boss-kill]: ../src/Classes/Maps.lua#L1353
+[lfg-headers]: ../src/Classes/Header.lua#L48
+[lfg-rewards]: ../src/UI/Windows/World%20Quests.lua#L498
+[lfg-list]: ../src/UI/Windows/Raid%20Assistant.lua#L730
+[challenge-active]: ../src/Modules/Tooltip.lua#L1085
+[att-interfaces]: ../AllTheThings.toc#L6
+[att-interface-check]: ../src/WoW%20API%20Wrappers.lua#L2
+[game-map-journal]: https://github.com/Gethe/wow-ui-source/blob/4192ac60067fc55566182291bc67c85dd9b6794d/Interface/AddOns/Blizzard_APIDocumentationGenerated/EncounterJournalDocumentation.lua#L56-L68
+[entrances]: https://github.com/Gethe/wow-ui-source/blob/4192ac60067fc55566182291bc67c85dd9b6794d/Interface/AddOns/Blizzard_APIDocumentationGenerated/EncounterJournalDocumentation.lua#L11-L22
+[entrance-fields]: https://github.com/Gethe/wow-ui-source/blob/4192ac60067fc55566182291bc67c85dd9b6794d/Interface/AddOns/Blizzard_APIDocumentationGenerated/EncounterJournalDocumentation.lua#L246-L255
+[era-inventory]: https://github.com/Gethe/wow-ui-source/blob/4192ac60067fc55566182291bc67c85dd9b6794d/Interface/ui-toc-list.txt#L106-L107
+[vanilla-menu]: https://github.com/Gethe/wow-ui-source/blob/4192ac60067fc55566182291bc67c85dd9b6794d/Interface/AddOns/Blizzard_MicroMenu/Vanilla/MicroMenuContainerOverrides.lua#L2-L15
+[tbc-inventory]: https://github.com/Gethe/wow-ui-source/blob/68e0a2ec559d9761dfc4e7f864c3944f9d758a49/Interface/ui-toc-list.txt#L106-L107
+[classic-menu]: https://github.com/Gethe/wow-ui-source/blob/68e0a2ec559d9761dfc4e7f864c3944f9d758a49/Interface/AddOns/Blizzard_MicroMenu/Blizzard_MicroMenu_Classic.toc#L1-L13
+[titan-inventory]: https://github.com/Gethe/wow-ui-source/blob/7014c309a25338905c41dc3799a93f9719ebb533/Interface/ui-toc-list.txt#L104-L105
+[wrath-menu]: https://github.com/Gethe/wow-ui-source/blob/7014c309a25338905c41dc3799a93f9719ebb533/Interface/AddOns/Blizzard_MicroMenu/Wrath/MicroMenuContainerOverrides.lua#L2-L17
+[forever-menu]: https://github.com/Gethe/wow-ui-source/blob/d9c22e32cb240afb82bb2ecefbb78ef935333f59/Interface/AddOns/Blizzard_MicroMenu/Camelot/MicroMenuContainerOverrides.lua
+[forever-toc]: https://github.com/Gethe/wow-ui-source/blob/d9c22e32cb240afb82bb2ecefbb78ef935333f59/Interface/AddOns/Blizzard_EncounterJournal/Blizzard_EncounterJournal.toc
+[cata-toc]: https://github.com/Gethe/wow-ui-source/blob/a1ca983a43a7aa73b5764d3245925ba40869fce3/Interface/AddOns/Blizzard_EncounterJournal/Blizzard_EncounterJournal_Cata.toc
+[mists-toc]: https://github.com/Gethe/wow-ui-source/blob/b440d809126599ab29ce7a85cb4be18266d48883/Interface/AddOns/Blizzard_EncounterJournal/Blizzard_EncounterJournal_Mists.toc#L1-L9
+[mists-menu]: https://github.com/Gethe/wow-ui-source/blob/b440d809126599ab29ce7a85cb4be18266d48883/Interface/AddOns/Blizzard_MicroMenu/Mists/MicroMenuContainerOverrides.lua#L2-L17
+[retail-toc]: https://github.com/Gethe/wow-ui-source/blob/ab5cb850a3f65e742959e379c4689353a2f4549f/Interface/AddOns/Blizzard_EncounterJournal/Blizzard_EncounterJournal_Mainline.toc
+[retail-ptr]: https://github.com/Gethe/wow-ui-source/blob/fbb18ce126862cedee284308dec404ff93fa27b1/Interface/AddOns/Blizzard_EncounterJournal/Blizzard_EncounterJournal.toc
+[wrath-ui]: https://github.com/Gethe/wow-ui-source/blob/564ca565fd2de4d1bd4ca787d75d9f8c6d1ffcde/Interface/FrameXML/MainMenuBarMicroButtons.lua#L5-L15
+[journal-origin]: https://worldofwarcraft.blizzard.com/en-us/news/2943357/42-dungeon-journal-preview
+[cata-guide]: https://worldofwarcraft.blizzard.com/en-us/news/24095666
+[forever-interview]: https://www.mmorpg.com/interviews/blizzcon-2026-interview-chatting-wow-forevers-campsites-horizontal-progression-and-more-with-blizzard-2000138932-30
