@@ -700,6 +700,7 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 				coord = { 43.5, 76.3, MAP.DARKSHORE },
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				lockCriteria = { 1, "questID", 949 },	-- The Twilight Camp
 				groups = {
 					i(5251),	-- Phial of Scrying
 				},
@@ -711,6 +712,7 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 				coord = { 43.5, 76.3, MAP.DARKSHORE },
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				lockCriteria = { 1, "questID", 950 },	-- Return to Onu
 				groups = {
 					i(5251),	-- Phial of Scrying
 				},

@@ -658,7 +658,6 @@ q(79098),	-- 	 CLASSIC:Clear the Forest!	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79099),	-- 	 CLASSIC:Baron Aquanis	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79298),	-- CLASSIC:Tempting Fate	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79348),	-- CLASSIC:The Lost Ancient	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(79365),	-- CLASSIC:With Wind Beneath Your Wings	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79377),	-- CLASSIC:The Lost Saplings	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79482),	-- CLASSIC:Stolen Winter Veil Treats	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79483),	-- CLASSIC:Stolen Winter Veil Treats	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1067,7 +1066,6 @@ q(84369),	-- CLASSIC:Healing the Healer	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84372),	-- 	 CLASSIC:Lava Diving	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84374),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(84375),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(84377),	-- 	 CLASSIC:End of the Dark Horde	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84383),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(84384),	-- 	 CLASSIC:Demonic Deceptions	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84405),	-- CLASSIC:Lost Heirloom	 TBC:	 WOTLK:	 CATA:	 MOP:

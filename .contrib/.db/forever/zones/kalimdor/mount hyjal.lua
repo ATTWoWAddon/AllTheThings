@@ -703,6 +703,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				qg = 266802,	-- Thark Gorax
 				coord = { 80.0, 70.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = HORDE_ONLY,
 				lvl = 54,
 			}),
 			q(95027, {	-- Feathers in Flight [A]

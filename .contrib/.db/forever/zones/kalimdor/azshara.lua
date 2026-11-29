@@ -538,8 +538,10 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 			q(86747, {	-- Legashi Horns
 				sourceQuest = 86746,	-- The Legashi Threat
 				-- TODO: Giver unknown. Wowhead lists only the turn-in, Ekkal (235903) at 42.0, 38.8; a Contributor Report completed it there right after The Legashi Threat.
+				maxReputation = { FACTION_TIMBERMAW_HOLD, EXALTED },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 47,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/5 Severed Legashi Horn
 						provider = { "i", 235256 },	-- Severed Legashi Horn

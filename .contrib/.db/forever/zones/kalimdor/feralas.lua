@@ -307,19 +307,18 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				lvl = 40,
 			}),
 			q(97270, {	-- Brawl at the Maul
-				-- TODO: Wowhead doesn't list the quest giver yet.
-				qi = 277556,	-- Razza's Heart (PQI!)
+				qs = 277556,	-- Razza's Heart (QS!)
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 55,
 			}),
 			q(99233, {	-- Brawl at the Maul
-				-- TODO: Wowhead doesn't list the quest giver yet.
-				qi = 277557,	-- Skarr's Broken Gauntlet (PQI!)
+				qs = 277557,	-- Skarr's Broken Gauntlet (QS!)
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 55,
 			}),
 			q(95555, {	-- Corrupted Nature
-				-- TODO: Wowhead doesn't list the quest giver yet.
+				qs = 221976,	-- Diseased Nature Staff (QS!)
+				-- TODO: source the Diseased Nature Staff: Combine Diseased Nature Staff (447556) uses a Broken Woodpaw Staff and a Grimtotem Necklace; their drop sources are unknown.
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 40,
 				groups = {
@@ -1532,6 +1531,9 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 			}),
 			n(11498, {	-- Skarr the Broken [CATA+] / Skarr the Unbreakable
 				description = "Spawns in the Dire Maul Arena.",
+				groups = {
+					i(277557),	-- Skarr's Broken Gauntlet (QS!)
+				},
 			}),
 			n(5356, {	-- Snarler
 				coords = {
@@ -1550,6 +1552,9 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 			}),
 			n(11497, {	-- The Razza
 				description = "Spawns in the Dire Maul Arena.",
+				groups = {
+					i(277556),	-- Razza's Heart (QS!)
+				},
 			}),
 		}),
 		n(TREASURES, {

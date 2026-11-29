@@ -64,6 +64,19 @@ instanceroot(2974, {	-- Blackmaw Hold
 					}),
 				},
 			}),
+			q(96246, {	-- Blackmaw Pouches (Repeatable)
+				qg = 235903,	-- Ekkal
+				coord = { 42.0, 38.8, MAP.AZSHARA },
+				maxReputation = { FACTION_TIMBERMAW_HOLD, EXALTED },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 55,
+				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/5 Blackmaw Pouch
+						provider = { "i", 273050 },	-- Blackmaw Pouch
+					}),
+				},
+			}),
 			q(92065, {	-- Blackmaw Reclamation
 				sourceQuest = 86814,	-- Blackmaw Counter-Offensive
 				qg = 236573,	-- Gatekeeper Rageroar

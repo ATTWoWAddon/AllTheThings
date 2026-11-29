@@ -935,6 +935,15 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 					}),
 				},
 			}),
+			q(79365, {	-- With Wind Beneath Your Wings
+				qg = 6176,	-- Bath'rah the Windwatcher
+				qi = 212982,	-- Squall-breakers Potion (PQI!)
+				coord = { 80.4, 63.0, MAP.ALTERAC_MOUNTAINS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = HORDE_SHAMANS,
+				classes = { SHAMAN },
+				-- TODO: Wowhead Forever lists "Requires level 100" (changed from 30), yet Data for Azeroth shows Forever players completing it (seen Nov 27, 2026). Find out when Bath'rah offers it.
+			}),
 			q(1191, {	-- Zamek's Distraction
 				description = "This quest is repeatable, but can only be completed while you have the quest \"Keeping Pace\" in your quest log.",
 				altQuests = { 1190 },	-- Keeping Pace

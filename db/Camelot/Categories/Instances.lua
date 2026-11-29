@@ -811,6 +811,9 @@ qo(1,{providers={{"i",276893}}})}}),
 q(97327,{awp=16001,coords={
 [1447]={{42,38.8}}},lvl=55,qgs={235903},g={
 qo(1,{providers={{"i",273050}}})}}),
+q(96246,{awp=16001,coords={
+[1447]={{42,38.8}}},lvl=55,maxReputation={576,42000},qgs={235903},repeatable=1,g={
+qo(1,{providers={{"i",273050}}})}}),
 q(92065,{awp=16001,coords={
 [1447]={{42.4,20.2}}},lvl=47,qgs={236573},sourceQuests={86814},g={
 qo(1,{providers={{"i",249692}}}),
@@ -1389,8 +1392,9 @@ q(4862,{coords={
 [1428]={{65.8,22}}},lvl=55,qgs={10260},g={
 qo(1,{description="Interacting with a spider egg may spawn baby spiders, beware!",providers={{"i",12530},{"o",175606}}}),
 p(90,{itemID=12529,npcID=10598,spellID=16450})}}),
+q(84377,{awp=16001,lvl=60,qss={227911},r=2}),
 q(97883,{awp=16001,coords={
-[1453]={{78.4,70.6}}},lvl=60,qgs={332},qis={278836},r=2}),
+[1453]={{78.4,70.6}}},lvl=60,qgs={332},qis={278836},r=2,sourceQuests={84377}}),
 q(5124,{coords={
 [1452]={{61,38.8}}},cost={{"i",7910,4},{"i",7078,2},{"i",12655,6},{"i",12812,1}},lvl=55,qgs={10637},requireSkill=9788,sourceQuests={5103},g={
 r(16655,{b=1,itemID=12699,learnedAt=265,requireSkill=9788,skillID=2938}),
@@ -1720,6 +1724,7 @@ s(160704,12960,{f=5,loc=40}),
 s(162984,16669,{b=1,f=6,loc=41,lvl=55})}),
 n(10429,{
 i(12630),
+i(227911,{awp=16001,b=1,lvl=60}),
 s(160560,12583,{f=29}),
 s(160692,12940,{f=25}),
 s(160691,12939,{f=25}),

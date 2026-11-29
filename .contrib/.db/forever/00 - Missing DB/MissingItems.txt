@@ -7337,7 +7337,6 @@ i(227907),	-- Pattern: Masterwork Volcanic Shoulders
 i(227908),	-- Pattern: Masterwork Volcanic Leggings
 i(227909),	-- Plans: Fiery Plate Gauntlets of the Hidden Technique
 i(227910),	-- Pattern: Brilliant Chromatic Cloak
-i(227911),	-- Head of Rend Blackhand
 i(227912),	-- Applied Divinity
 i(227921),	-- Rune of Knives
 i(227922),	-- Rune of the Swashbuckler

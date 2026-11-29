@@ -313,6 +313,22 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 					}),
 				},
 			}),
+			q(5644, {	-- Dark Sacrifice [Thunder Bluff]
+				altQuests = {
+					5646,	-- Dark Sacrifice [Orgrimmar]
+					5679,	-- Dark Sacrifice [Undercity]
+				},
+				qg = 3044,	-- Miles Welsh <Priest Trainer>
+				coord = { 26.0, 15.8, MAP.THUNDER_BLUFF },
+				classes = { PRIEST },
+				races = { UNDEAD },
+				lvl = 20,
+				groups = {
+					{
+						recipeID = 1277324,	-- Dark Sacrifice
+					},
+				},
+			}),
 			q(1205, {	-- Deadmire
 				qg = 3441,	-- Melor Stonehoof
 				coord = { 61.52, 80.88, MAP.THUNDER_BLUFF },
@@ -325,23 +341,6 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 						coord = { 47.6, 56.6, MAP.DUSTWALLOW_MARSH },
 						cr = 4841,	-- Deadmire
 					}),
-				},
-			}),
-			q(5644, {	-- Devouring Plague [Thunder Bluff]
-				altQuests = {
-					5646,	-- Devouring Plague [Orgrimmar]
-					5679,	-- Devouring Plague [Undercity]
-				},
-				qg = 3044,	-- Miles Welsh <Priest Trainer>
-				coord = { 26.0, 15.8, MAP.THUNDER_BLUFF },
-				classes = { PRIEST },
-				races = { UNDEAD },
-				lvl = 20,
-				groups = {
-					{
-						recipeID = 2944,	-- Devouring Plague (Rank 1)
-						rank = 1,
-					},
 				},
 			}),
 			q(1064, {	-- Forsaken Aid

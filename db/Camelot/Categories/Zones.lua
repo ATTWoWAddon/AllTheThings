@@ -432,11 +432,11 @@ q(1501,{altQuests={1473},c={9},coords={
 [1454]={{48.2,45.6}}},lvl=10,maps={1411},qgs={5875},races={2,5,8},sourceQuests={1506},g={
 qo(1,{coords={
 [1411]={{51.6,9.7}}},providers={{"i",6535},{"o",58595}}})}}),
-q(2458,{c={4},coords={
-[1454]={{43,53.4}}},lvl=20,qgs={3401},qis={8051},r=1,sourceQuests={2460}}),
 q(5646,{altQuests={5644,5679},c={5},coords={
 [1454]={{35.6,87.6}}},lvl=20,qgs={6018},races={5},g={
-r(2944,{rank=1})}}),
+r(1277324)}}),
+q(2458,{c={4},coords={
+[1454]={{43,53.4}}},lvl=20,qgs={3401},qis={8051},r=1,sourceQuests={2460}}),
 q(97249,{awp=16001,coords={
 [1454]={{57.4,53.4}}},lvl=5,qgs={3368},qis={277284},r=1,sourceQuests={97246}}),
 q(2378,{altQuests={2380},c={4},coords={
@@ -800,13 +800,13 @@ qo(1,{providers={{"i",6653}}})}}),
 q(1844,{c={1},coords={
 [1456]={{39,55.8}}},lvl=20,maps={1442},qgs={6410},r=1,sourceQuests={1840},g={
 qo(1,{crs={6167},providers={{"i",6840}}})}}),
+q(5644,{altQuests={5646,5679},c={5},coords={
+[1456]={{26,15.8}}},lvl=20,qgs={3044},races={5},g={
+r(1277324)}}),
 q(1205,{coords={
 [1456]={{61.52,80.88}}},lvl=35,maps={1445},qgs={3441},r=1,g={
 qo(1,{coords={
 [1445]={{47.6,56.6}}},crs={4841},providers={{"i",5945}}})}}),
-q(5644,{altQuests={5646,5679},c={5},coords={
-[1456]={{26,15.8}}},lvl=20,qgs={3044},races={5},g={
-r(2944,{rank=1})}}),
 q(1064,{coords={
 [1456]={{69.85,30.91}}},lvl=13,qgs={4046},r=1,sourceQuests={1063}}),
 q(1136,{coords={
@@ -1608,7 +1608,7 @@ qo(1,{crs={6195,6196,7885,7886},providers={{"i",13815}}})}}),
 q(86796,{awp=16001,coords={
 [1447]={{65.8,14.8}}},lvl=47,qgs={237007},g={
 qo(1)}}),
-q(86747,{awp=16001,lvl=47,sourceQuests={86746},g={
+q(86747,{awp=16001,lvl=47,maxReputation={576,42000},repeatable=1,sourceQuests={86746},g={
 qo(1,{crs={6200,6201,6202,236867,236874,236876},providers={{"i",235256}}})}}),
 q(91685,{awp=16001,coords={
 [1447]={{22.4,51.8}}},lvl=45,qgs={247473},qis={247238},r=1,g={
@@ -2068,10 +2068,10 @@ q(5713,{coords={
 q(948,{coords={
 [1439]={{37.3,43.7}}},lvl=12,qgs={3583},r=2,sourceQuests={947}}),
 q(960,{coords={
-[1439]={{43.5,76.3}}},description="To complete this quest you must return to Onu after you complete The Master's Glaive, but before you turn in The Twilight Camp.",qgs={3616},r=2,repeatable=1,sourceQuests={944},g={
+[1439]={{43.5,76.3}}},description="To complete this quest you must return to Onu after you complete The Master's Glaive, but before you turn in The Twilight Camp.",lc={1,"questID",949},qgs={3616},r=2,repeatable=1,sourceQuests={944},g={
 i(5251,{spellID=5809})}}),
 q(961,{coords={
-[1439]={{43.5,76.3}}},description="To complete this quest you must return to Onu after you complete The Twilight Camp, but before you turn in Return to Onu.",qgs={3616},r=2,repeatable=1,sourceQuests={949},g={
+[1439]={{43.5,76.3}}},description="To complete this quest you must return to Onu after you complete The Twilight Camp, but before you turn in Return to Onu.",lc={1,"questID",950},qgs={3616},r=2,repeatable=1,sourceQuests={949},g={
 i(5251,{spellID=5809})}}),
 q(2118,{coords={
 [1439]={{38.8,43.4}}},lvl=10,qgs={3701},r=2,g={
@@ -3411,7 +3411,7 @@ q(1948,{c={8},coords={
 qo(2,{coords={
 [1417]={{52,51}}},cost={{"i",7273,10}},crs={2552,2553,2554,2555,2556,2557,2558,2605},providers={{"i",7272}}})}}),
 q(1301,{coords={
-[1453]={{51.1,95.5}}},isBreadcrumb=1,lvl=30,maps={1437},nextQuests={1302},qgs={5081},r=2}),
+[1453]={{51.1,95.5}}},isBreadcrumb=1,lc={1,"questID",1282},lvl=30,maps={1437},nextQuests={1302},qgs={5081},r=2}),
 q(1302,{altQuests={1282},coords={
 [1437]={{10.8,60.4}}},lvl=30,qgs={5082},r=2,sourceQuests={1301}}),
 q(1203,{coords={
@@ -4244,9 +4244,9 @@ q(3841,{coords={
 [1444]={{65.8,45.6}}},lvl=38,qgs={7956},qis={11102},r=2,sourceQuests={2972}}),
 q(4127,{coords={
 [1444]={{45.4,65}}},lvl=40,providers={{"o",164909}},qis={11462},r=2,sourceQuests={4125}}),
-q(97270,{awp=16001,lvl=55,qis={277556}}),
-q(99233,{awp=16001,lvl=55,qis={277557}}),
-q(95555,{awp=16001,lvl=40,g={
+q(97270,{awp=16001,lvl=55,qss={277556}}),
+q(99233,{awp=16001,lvl=55,qss={277557}}),
+q(95555,{awp=16001,lvl=40,qss={221976},g={
 qo(1,{providers={{"i",221976}}})}}),
 q(2979,{coords={
 [1444]={{74.2,44.6}}},lvl=38,qgs={7777},r=1,sourceQuests={2978},g={
@@ -4546,11 +4546,13 @@ n(5352,{coords={
 n(5350,{coords={
 [1444]={{71.8,63.4},{74,64.6},{74.2,62.2},{76.6,61.4},{76.8,65.4},{78.6,63.8}}},g={
 s(316221,284859,{awp=16001,f=33,lvl=44})}}),
-n(11498,{description="Spawns in the Dire Maul Arena."}),
+n(11498,{description="Spawns in the Dire Maul Arena.",g={
+i(277557,{b=1,f=53,lvl=55})}}),
 n(5356,{coords={
 [1444]={{75,36.2},{76.6,39.8},{77.6,37.2},{80,39.2},{81.6,39.4},{84,39.2}}},g={
 s(316309,285043,{awp=16001,f=20,lvl=42})}}),
-n(11497,{description="Spawns in the Dire Maul Arena."})}),
+n(11497,{description="Spawns in the Dire Maul Arena.",g={
+i(277556,{b=1,f=53,lvl=55})}})}),
 h(-56,{
 o(141931,{coords={
 [1444]={{57,78.2}}},g={
@@ -5078,7 +5080,7 @@ q(90865,{awp=16001,coords={
 [2482]={{18.8,61.8}}},lvl=54,qgs={264089},g={
 qo(1,{providers={{"i",273322}}})}}),
 q(96830,{awp=16001,coords={
-[2482]={{80,70.6}}},lvl=54,qgs={266802}}),
+[2482]={{80,70.6}}},lvl=54,qgs={266802},r=1}),
 q(95027,{awp=16001,coords={
 [2482]={{15.6,50.2}}},lvl=54,qgs={249968},r=2,g={
 qo(1,{providers={{"i",253341}}}),
@@ -9425,6 +9427,8 @@ q(4767,{coords={
 [1441]={{44.84,48.97}}},lvl=25,qgs={10377},r=1,sym={{"select","itemID",4265}},g={
 qo(1,{coords={
 [1441]={{11.7,35.8}}},providers={{"i",12356},{"o",175384}}})}}),
+q(79365,{awp=16001,c={7},coords={
+[1416]={{80.4,63}}},qgs={6176},qis={212982},races={2,6,8,96}}),
 q(1191,{altQuests={1190},coords={
 [1441]={{79.8,77}}},description="This quest is repeatable, but can only be completed while you have the quest \"Keeping Pace\" in your quest log.",lvl=29,qgs={4709},repeatable=1}),
 q(1119,{coords={
@@ -11359,12 +11363,12 @@ q(1473,{altQuests={1501},c={9},coords={
 [1458]={{85,25.6}}},lvl=10,maps={1420},qgs={5675},races={2,5},sourceQuests={1478},g={
 qo(1,{coords={
 [1420]={{51.1,67.6}}},providers={{"i",6285}}})}}),
+q(5679,{altQuests={5644,5646},c={5},coords={
+[1458]={{49.01,18.32}}},lvl=20,qgs={4606},races={5},g={
+r(1277324)}}),
 q(1507,{altQuests={1472},c={9},isBreadcrumb=1,lvl=20,nextQuests={1476,1508,65601},qgs={5875},races={2,5}}),
 q(1472,{altQuests={1507},c={9},coords={
 [1458]={{85,25.6}}},isBreadcrumb=1,lvl=20,nextQuests={1476,1508,65593},qgs={5675},races={2,5}}),
-q(5679,{altQuests={5644,5646},c={5},coords={
-[1458]={{49.01,18.32}}},lvl=20,qgs={4606},races={5},g={
-r(2944,{rank=1})}}),
 q(1846,{c={1},coords={
 [1458]={{62.4,39.2}}},lvl=20,maps={1437},qgs={6411},r=1,sourceQuests={1841},g={
 qo(1,{cost={{"i",7131,1}},crs={1034,1035,1036,1037,1038,1057,2091},providers={{"i",7134}}})}}),
