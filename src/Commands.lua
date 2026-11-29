@@ -302,6 +302,9 @@ do
 	app.ParseCommandArgsAndParams = function(msg)
 		wipe(__ItemLinkCache);
 
+		-- Step 0: Plain-text quest links ("[[90] Quest Name (12345)]", used for quests outside the quest log) become "quest:12345"
+		msg = msg:gsub("%[%[%d+%] .-%((%d+)%)%]", "quest:%1")
+
 		-- Step 1: Replace links with tokens
 		msg = msg:gsub("|c[%xnIQ:]+|H[a-z]+:%d+:.-|h%[.-%]|h|r", StoreLinks)
 		-- app.PrintDebug("tokenized",msg)
