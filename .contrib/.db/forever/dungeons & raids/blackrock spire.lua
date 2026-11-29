@@ -330,6 +330,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			q(84377, {	-- End of the Dark Horde (1/2)
+				description = "Turning this quest in will cause the Might of Stormwind world buff to drop for those in Stormwind City.",
 				qs = 227911,	-- Head of Rend Blackhand (QS!)
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
