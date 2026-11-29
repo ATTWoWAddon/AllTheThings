@@ -183,6 +183,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				},
 			}),
 			q(93678, {	-- Abridged Notes on Draenethyst
+				sourceQuest = 93465,	-- Notes on Draenethyst
 				qg = 11863,	-- Azore Aldamort <The Argent Dawn>
 				coord = { 38.8, 27.2, MAP.DESOLACE },
 				timeline = { TIMELINE.ADDED_1_60_1 },

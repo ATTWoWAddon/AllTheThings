@@ -2342,7 +2342,7 @@ q(92754,{awp=16001,coords={
 r(1251732,{b=1,itemID=250979,learnedAt=185,requireSkill=171,skillID=2937}),
 r(1251738,{b=1,itemID=250985,learnedAt=190,requireSkill=171,skillID=2937})}}),
 q(93678,{awp=16001,coords={
-[1443]={{38.8,27.2}}},lvl=30,qgs={11863},g={
+[1443]={{38.8,27.2}}},lvl=30,qgs={11863},sourceQuests={93465},g={
 qo(1,{providers={{"i",260518}}})}}),
 q(1431,{coords={
 [1454]={{49.8,47.8}}},lvl=30,qgs={5639},r=1}),
