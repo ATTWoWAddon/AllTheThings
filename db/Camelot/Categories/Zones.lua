@@ -2366,7 +2366,7 @@ qo(2,{providers={{"n",4672}}}),
 qo(3,{providers={{"n",4673}}}),
 qo(4,{providers={{"n",4675}}})}}),
 q(92818,{awp=16001,coords={
-[1443]={{69.6,78}}},cost={{"i",3855,2}},lvl=30,minReputation={93,3000},qgs={253163},r=2,g={
+[1443]={{69.6,78}}},cost={{"i",3855,2}},lvl=30,minReputation={93,3000},qgs={253163},g={
 r(1252287,{b=1,itemID=251390,learnedAt=175,requireSkill=164,skillID=2938}),
 r(1252355,{b=1,itemID=251458,learnedAt=165,requireSkill=164,skillID=2938})}}),
 q(5821,{coords={

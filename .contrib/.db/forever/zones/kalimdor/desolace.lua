@@ -274,7 +274,6 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				coord = { 69.6, 78.0, MAP.DESOLACE },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, FRIENDLY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = ALLIANCE_ONLY,
 				lvl = 30,
 				cost = { { "i", 3855, 2 } },	-- Massive Iron Axe
 				groups = {
