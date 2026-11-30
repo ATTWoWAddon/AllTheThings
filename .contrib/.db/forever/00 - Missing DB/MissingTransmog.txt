@@ -1194,7 +1194,6 @@ s(163442)/i(18208),	--
 s(163445)/i(18263),	-- Flarecore Wraps
 s(163446)/i(18282),	-- Core Marksman Rifle
 s(163447)/i(18293),	-- Monster - Glaive - 2 Blade B03 Green
-s(163452)/i(18303),	--
 s(163478)/i(18341),	--
 s(163479)/i(18342),	--
 s(163516)/i(18405),	-- Belt of the Archmage
