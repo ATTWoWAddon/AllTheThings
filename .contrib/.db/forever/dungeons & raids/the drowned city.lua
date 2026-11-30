@@ -267,6 +267,7 @@ instanceroot(2970, {	-- The Drowned City
 				273738,	-- Primeval Elemental
 			},
 			groups = {
+				i(274615),	-- Heart of the Primeval
 				i(274611),	-- Robe of the Drowned
 				i(274612),	-- Waterlogged Burial Shroud
 			},

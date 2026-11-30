@@ -369,6 +369,7 @@ instanceroot(241, {	-- Zul'Farrak
 				i(274654, {	-- Sandfury Guillotine
 					timeline = { TIMELINE.ADDED_1_60_1 },
 				}),
+				i(9479),	-- Embrace of the Lycan
 				i(274655, {	-- Peacekeeper Wand
 					timeline = { TIMELINE.ADDED_1_60_1 },
 				}),

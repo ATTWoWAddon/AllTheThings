@@ -269,7 +269,8 @@ instanceroot(63, {	-- Deadmines
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(210178, {	-- Schematic: Shredder Autosalvage Unit (RECIPE!)
-				timeline = { TIMELINE.ADDED_1_60_1 },
+				isBounty = true,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping here on Wowhead Forever
 			}),
 			i(5194),	-- Taskmaster Axe
 			i(5195),	-- Gold-flecked Gloves
