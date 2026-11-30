@@ -4,8 +4,6 @@ r(1240948),	-- Fishing
 r(1240959),	-- Fishing
 r(1240970),	-- Fishing
 r(1240983),	-- Fishing
-r(1262990),	-- Fishing Rack
-r(1262998),	-- Fishing Hut
 r(1278067),	-- Bait and Tackle
 
 

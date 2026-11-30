@@ -9,7 +9,6 @@ r(11447),	-- Draught of Water Walking
 r(11457),	--
 r(17556),	--
 r(17560),	-- Transmute: Fire to Earth
-r(17561),	-- Transmute: Earth to Water
 r(17579),	-- Greater Holy Protection Potion
 r(17632),	-- Alchemist's Stone
 r(22430),	-- Refined Scale of Onyxia
@@ -35,20 +34,11 @@ r(1213559),	-- Elixir of the Honey Badger
 r(1213563),	-- Elixir of the Mage-Lord
 r(1213565),	-- Elixir of the Ironside
 r(1213571),	-- Elixir of Alacrity
-r(1231583),	-- Major Discolored Healing Potion
 r(1240943),	-- Alchemy
 r(1240954),	-- Alchemy
 r(1240965),	-- Alchemy
 r(1240977),	-- Alchemy
-r(1244421),	-- Distilled Firewater
 r(1250775),	-- Revealing Draught
-r(1250776),	-- Potion of Predatory Senses \\ Draught of Predatory Senses
-r(1250783),	-- Elixir of Fortitude
-r(1250798),	-- Elixir of Strength
-r(1251733),	-- Superior Spellblasting Potion
-r(1251739),	-- Superior Frenzy Potion
-r(1251745),	-- Superior Mender's Potion
-r(1263078),	-- Alchemy Laboratory
 r(1277779),	--
 r(1293559),	-- Flask of Natural Accuracy
 r(1293560),	-- Flask of Natural Aggression
@@ -90,24 +80,10 @@ r(1213559),	-- Elixir of the Honey Badger
 r(1213563),	-- Elixir of the Mage-Lord
 r(1213565),	-- Elixir of the Ironside
 r(1213571),	-- Elixir of Alacrity
-r(1231583),	-- Major Discolored Healing Potion
 r(1240943),	-- Alchemy
 r(1240954),	-- Alchemy
 r(1240965),	-- Alchemy
 r(1240977),	-- Alchemy
-r(1244421),	-- Distilled Firewater
 r(1250775),	-- Revealing Draught
-r(1250776),	-- Potion of Predatory Senses \\ Draught of Predatory Senses
-r(1250781),	-- Cleric's Elixir
-r(1250783),	-- Elixir of Fortitude
-r(1250795),	-- Elixir of Spirit
-r(1250798),	-- Elixir of Strength
-r(1250802),	-- Elixir of Intellect
-r(1251733),	-- Superior Spellblasting Potion
-r(1251739),	-- Superior Frenzy Potion
-r(1251745),	-- Superior Mender's Potion
-r(1251752),	-- Potion of Elemental Purging \\ Potion of Elemental Siphoning
-r(1251753),	-- Potion of Beast Slaying \\ Potion of Beast Culling
-r(1263078),	-- Alchemy Laboratory
 r(1277779),	--
 r(1317279),	-- Transmute: Legionite

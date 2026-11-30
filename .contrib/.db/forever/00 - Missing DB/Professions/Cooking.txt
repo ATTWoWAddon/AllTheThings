@@ -13,20 +13,8 @@ r(1240956),	-- Cooking
 r(1240967),	-- Cooking
 r(1240980),	-- Cooking
 r(1247741),	-- Spinefin Halibut
-r(1249961),	-- Sunny Tea
-r(1249962),	-- Sage's Tea
 r(1250143),	-- Soaring Pamplona
-r(1250144),	-- Bat Hachee
-r(1250145),	-- Savory Turtle Stew
-r(1250146),	-- Flank au Poivre
-r(1250147),	-- Bear Bruscitti
-r(1250148),	-- Steaming Stag Steak
-r(1250149),	-- Swiftstrike Steak
-r(1250150),	-- Raging Raptor Ribs
-r(1250155),	-- Giant Scrambled Eggs
-r(1250158),	-- Clam Linguine
 r(1255241),	-- Cleansing Stew
-r(1263067),	-- Iron Oven
 r(1270632),	-- Critter Cookie
 
 
