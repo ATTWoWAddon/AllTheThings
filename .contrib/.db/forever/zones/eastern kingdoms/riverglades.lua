@@ -87,6 +87,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			prof(ENCHANTING, {
 				n(259287, {	-- Melanie Sable <Expert Enchanter>
 					coord = { 66.2, 83.2, MAP.RIVERGLADES },
+					races = ALLIANCE_ONLY,
 					sym = {
 						SymSelector.select("ENCHANTING_EXPERT"),
 						{"pop"},

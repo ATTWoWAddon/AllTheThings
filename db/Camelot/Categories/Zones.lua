@@ -16519,7 +16519,7 @@ n(256655,{coords={
 [2548]={{58.6,44.4}}},r=1,sym={{"select","symselector",18},{"select","symselector",19},{"select","symselector",20},{"select","symselector",21},{"pop"}}})}),
 prof(333,{
 n(259287,{coords={
-[2548]={{66.2,83.2}}},sym={{"select","symselector",24},{"pop"}}})}),
+[2548]={{66.2,83.2}}},r=2,sym={{"select","symselector",24},{"pop"}}})}),
 prof(356,{
 n(260558,{coords={
 [2548]={{79.2,54.8}}},sym={{"select","symselector",35},{"select","symselector",36},{"pop"}}})}),
