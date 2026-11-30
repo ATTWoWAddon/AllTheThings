@@ -1,4 +1,11 @@
 1.60.1.69876
+ach(15329),	-- Has Died
+ach(15330),	-- Survivor of the Firelord
+ach(15332),	-- Survivor
+ach(15333),	-- Survivor of the Shadow Flame
+ach(15334),	-- Survivor of the Old God
+ach(15335),	-- Survivor of the Damned
+ach(15637),	-- The Immortal
 ach(64030),	-- Conqueror of the Lair
 1.60.1.70009
 1.60.1.70170

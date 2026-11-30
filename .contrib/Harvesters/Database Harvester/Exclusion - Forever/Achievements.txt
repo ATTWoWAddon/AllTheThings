@@ -312,13 +312,6 @@
 64279@@@Hidden: Flight Path Tracker - K - Feralas (H)
 64280@@@Hidden: Flight Path Tracker - K - Ashenvale (H)
 64281@@@Hidden: Flight Path Tracker - K - The Barrens (H)
-15329@@@Has Died
-15330@@@Survivor of the Firelord
-15332@@@Survivor
-15333@@@Survivor of the Shadow Flame
-15334@@@Survivor of the Old God
-15335@@@Survivor of the Damned
-15637@@@The Immortal
 63969@@@Novice Warrior
 63970@@@Experienced Warrior
 63971@@@Master Warrior
