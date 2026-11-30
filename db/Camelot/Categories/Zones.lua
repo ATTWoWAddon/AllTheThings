@@ -671,6 +671,8 @@ n(3334,{coords={
 n(3319,{coords={
 [1454]={{55.6,73.6},{55.8,73}}},r=1,sym={{"select","symselector",92,93,97},{"pop"},{"select","itemID",17187,2445,17188,17185,1202,2376}}}),
 n(14581,{description="Found within the Hall of Legends.",r=1,sym={{"select","symselector",63},{"find","headerID",-101},{"pop"}}}),
+n(3342,{coords={
+[1454]={{37.6,52.4}}},r=1,sym={{"select","symselector",77},{"pop"}}}),
 n(3333,{coords={
 [1454]={{66.6,41.6}}},r=1,sym={{"select","itemID",6368}},g={
 r(20916,{itemID=17062,learnedAt=175,requireSkill=185,skillID=2939}),

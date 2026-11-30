@@ -1562,6 +1562,14 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				},
 				races = HORDE_ONLY,
 			}),
+			n(3342, {	-- Shan'ti <Fruit Vendor>
+				coord = { 37.6, 52.4, MAP.ORGRIMMAR },
+				races = HORDE_ONLY,
+				sym = {
+					SymSelector.select("VENDOR_FOOD_FRUIT"),	-- Fruit
+					{ "pop" },
+				},
+			}),
 			n(3333, {	-- Shankys <Fishing Supplies>
 				coord = { 66.6, 41.6, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
