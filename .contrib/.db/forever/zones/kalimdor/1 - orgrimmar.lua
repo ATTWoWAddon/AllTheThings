@@ -1667,6 +1667,10 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 			n(3366, {	-- Tamar <Leatherworking Supplies>
 				coord = { 63.0, 45.2, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
+				sym = {
+					SymSelector.select("VENDOR_LEATHERWORKING_MEDIUM_ARMOR_KITS"),
+					{ "pop" },
+				},
 				groups = {
 					i(18731, {	-- Pattern: Heavy Leather Ball (RECIPE!)
 						isLimited = true,

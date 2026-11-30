@@ -1068,6 +1068,10 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 			n(4225, {	-- Saenorion <Leatherworking Supplies>
 				coord = { 63.7, 22.3, MAP.DARNASSUS },
 				races = ALLIANCE_ONLY,
+				sym = {
+					SymSelector.select("VENDOR_LEATHERWORKING_MEDIUM_ARMOR_KITS"),
+					{ "pop" },
+				},
 				groups = {
 					i(18949, {	-- Pattern: Barbaric Bracers (RECIPE!)
 						isLimited = true,
@@ -1078,16 +1082,10 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 					i(252812, {	-- Pattern: Forceful Heavy Armor Kit (RECIPE!)
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
-					i(252784, {	-- Pattern: Forceful Medium Armor Kit (RECIPE!)
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
 					i(277716, {	-- Pattern: Light Leather Reagent Bag (RECIPE!)
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 					i(252811, {	-- Pattern: Mystic Heavy Armor Kit (RECIPE!)
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
-					i(252783, {	-- Pattern: Mystic Medium Armor Kit (RECIPE!)
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 				},

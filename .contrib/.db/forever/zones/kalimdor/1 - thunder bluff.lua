@@ -954,17 +954,15 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 			n(3005, {	-- Mahu <Leatherworking & Tailoring Supplies>
 				coord = { 43.8, 45.1, MAP.THUNDER_BLUFF },
 				races = HORDE_ONLY,
+				sym = {
+					SymSelector.select("VENDOR_LEATHERWORKING_MEDIUM_ARMOR_KITS"),
+					{ "pop" },
+				},
 				groups = {
 					i(252812, {	-- Pattern: Forceful Heavy Armor Kit (RECIPE!)
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
-					i(252784, {	-- Pattern: Forceful Medium Armor Kit (RECIPE!)
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
 					i(252811, {	-- Pattern: Mystic Heavy Armor Kit (RECIPE!)
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
-					i(252783, {	-- Pattern: Mystic Medium Armor Kit (RECIPE!)
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 					i(10311, {	-- Pattern: Orange Martial Shirt (RECIPE!)

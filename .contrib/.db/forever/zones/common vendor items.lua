@@ -568,6 +568,17 @@ root(ROOTS.Zones, n(COMMON_VENDOR_ITEMS, {
 					i(22307),	-- Pattern: Enchanted Mageweave Pouch (RECIPE!)
 				},
 			}),
+			prof(LEATHERWORKING, {
+				symselector = SymSelector.VENDOR_LEATHERWORKING_MEDIUM_ARMOR_KITS,
+				groups = {
+					i(252784, {	-- Pattern: Forceful Medium Armor Kit (RECIPE!)
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+					i(252783, {	-- Pattern: Mystic Medium Armor Kit (RECIPE!)
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
 			prof(TAILORING, {
 				symselector = SymSelector.VENDOR_TAILORING_REAGENT_BAGS,
 				groups = {

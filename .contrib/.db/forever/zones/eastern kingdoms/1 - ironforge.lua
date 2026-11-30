@@ -1340,14 +1340,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.IRONFORGE, {
 				races = ALLIANCE_ONLY,
 				sym = {{ "sub", "common_vendor", 5565 }},	-- Jillian Tanner <Leatherworking Supplies>
 				groups = {
-					i(252784, {	-- Pattern: Forceful Medium Armor Kit (RECIPE!)
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
 					i(18731, {	-- Pattern: Heavy Leather Ball (RECIPE!)
 						isLimited = true,
-					}),
-					i(252783, {	-- Pattern: Mystic Medium Armor Kit (RECIPE!)
-						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 				},
 			}),
