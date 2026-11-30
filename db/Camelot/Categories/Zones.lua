@@ -591,6 +591,8 @@ s(307958,272449,{awp=16001,b=1,f=9}),
 i(18839,{b=1,f=55,lvl=35,spellID=4042}),
 i(18841,{b=1,f=55,lvl=41,spellID=17530}),
 s(307959,272450,{awp=16001,b=1,f=9})}}),
+n(258463,{awp=16001,coords={
+[1454]={{63.5,50.6}}},r=1,sym={{"select","symselector",102},{"pop"}}}),
 n(3367,{coords={
 [1454]={{46.5,36.6},{50.8,58.7}}},description="This NPC walks between the Valley of Wisdom and Valley of Strength on the right path.",r=1,sym={{"select","itemID",277113,277115,277114,2325,5956,2324,6260,6532,3857,2320,6217,8925,3371,2321,6256,2605,4340,8343,4400,2692,3372,2678,2901,6530,4342,2604,4289,6529,4536,4291,7005,3713,3466,2880,4399,4341}}}),
 n(4043,{coords={
@@ -11130,9 +11132,7 @@ h(-58,{
 n(1294,{coords={
 [1453]={{54.8,55.2},{54.8,55.6},{62,67.2}}},r=2,sym={{"select","symselector",92,94,97},{"pop"}}}),
 n(258568,{awp=16001,coords={
-[1453]={{53.5,81.8}}},r=2,g={
-r(1257013,{itemID=253665,learnedAt=5,requireSkill=197,skillID=2948}),
-r(1257017,{itemID=253668,learnedAt=70,requireSkill=197,skillID=2948})}}),
+[1453]={{53.5,81.8}}},r=2,sym={{"select","symselector",102},{"pop"}}}),
 n(1310,{coords={
 [1453]={{52.5,83.6}}},r=2,sym={{"select","itemID",3889,3890,3891,3892,3893,3894}}}),
 n(1347,{coords={
@@ -16400,9 +16400,7 @@ r(9070,{isLimited=1,itemID=7289,learnedAt=75,requireSkill=165,skillID=2945})}}),
 n(956,{coords={
 [1433]={{25.8,46.5}}},r=2,sym={{"select","symselector",97},{"pop"}}}),
 n(3091,{coords={
-[1433]={{22.1,45.6}}},r=2,g={
-r(1257013,{awp=16001,itemID=253665,learnedAt=5,requireSkill=197,skillID=2948}),
-r(1257017,{awp=16001,itemID=253668,learnedAt=70,requireSkill=197,skillID=2948}),
+[1433]={{22.1,45.6}}},r=2,sym={{"select","symselector",102},{"pop"}},g={
 s(157906,4782,{f=4,isLimited=1,loc=42,lvl=13}),
 s(157905,4781,{f=4,isLimited=1,loc=42,lvl=15}),
 s(157908,4786,{f=4,isLimited=1,loc=45,lvl=15})}}),
@@ -17197,11 +17195,9 @@ i(248820)}}),
 n(259861,{coords={
 [2548]={{64.3,82}}},r=2,sym={{"select","symselector",90,69,87},{"pop"},{"select","itemID",2463,17189,2448,2520,2521,2522,2523,2524,2525,2526,2527}}}),
 n(6568,{coords={
-[2548]={{77.3,51.3}}},g={
+[2548]={{77.3,51.3}}},sym={{"select","symselector",102},{"pop"}},g={
 r(8802,{b=1,itemID=7088,learnedAt=170,requireSkill=197,skillID=2948}),
-r(26085,{itemID=21358,learnedAt=215,requireSkill=197,skillID=2948}),
-r(1257013,{itemID=253665,learnedAt=5,requireSkill=197,skillID=2948}),
-r(1257017,{itemID=253668,learnedAt=70,requireSkill=197,skillID=2948})}})})}}),
+r(26085,{itemID=21358,learnedAt=215,requireSkill=197,skillID=2948})}})})}}),
 m(1427,{icon=236815,lore="Just as Blackrock orcs and their allies dominate Burning Steppes, so Dark Iron dwarves dominate the Searing Gorge. A large population of Dark Iron dwarves, War Golems, and Elementals resides in this dark, mountainous area.\n\nThe climate is very similar to Burning Steppes, as it was the same catastrophe that blackened both: the summoning of Ragnaros. The Searing Gorge is a part of Khaz Modan. Before being shattered by the summoning it was a mountainous region, part of the Redridge Mountains.\n\nLarge mining operations take place in The Cauldron, a giant excavation site forming a huge rift in the middle of the Searing Gorge. The Slag Pit lies within The Cauldron and is an underground mining site rich with multiple types of ore. The mining work is mainly done by slave labor, which consists for the most part of captured enemies.\n\nEver since the Dark Iron dwarves' capital, Thaurissan, was destroyed by the summoning of Ragnaros, they have searched for a landmass to control for their filthy, industrious works. The Searing Gorge was the obvious choice due to a low military presence, scarce population, few settlements, and high vulnerability. The dwarven garrisons were soon overrun by a massive Dark Iron invasion which forced them to retreat to Loch Modan and seal the passage.",g={
 h(-12,{
 ach(774,{
@@ -21481,7 +21477,10 @@ r(7443,{isLimited=1,itemID=6342,learnedAt=20,requireSkill=333,skillID=2940}),
 r(25126,{itemID=20753,learnedAt=200,requireSkill=333,skillID=2940}),
 r(25125,{itemID=20752,learnedAt=150,requireSkill=333,skillID=2940}),
 r(25124,{itemID=20758,learnedAt=5,requireSkill=333,skillID=2940}),
-r(27658,{itemID=22307,learnedAt=190,requireSkill=197,skillID=2948})}})}),
+r(27658,{itemID=22307,learnedAt=190,requireSkill=197,skillID=2948})}}),
+prof(197,{symselector=102,g={
+r(1257013,{awp=16001,itemID=253665,learnedAt=5,requireSkill=197,skillID=2948}),
+r(1257017,{awp=16001,itemID=253668,learnedAt=70,requireSkill=197,skillID=2948})}})}),
 flt(8,{
 s(163287,17187,{f=8,lvl=9}),
 s(156834,2451,{f=8,lvl=45}),
@@ -22336,9 +22335,7 @@ n(257422,{coords={
 [2521]={{59,75.5}}},sym={{"select","itemID",2492,11303,2488,2491,2494,2490,2489,2495,2493}},g={
 s(317958,287063,{f=36,isLimited=1,lvl=12})}}),
 n(251991,{coords={
-[2521]={{77.3,51.3}}},g={
-r(1257013,{itemID=253665,learnedAt=5,requireSkill=197,skillID=2948}),
-r(1257017,{itemID=253668,learnedAt=70,requireSkill=197,skillID=2948})}}),
+[2521]={{77.3,51.3}}},sym={{"select","symselector",102},{"pop"}}}),
 n(271480,{coords={
 [2521]={{59.3,76.2}}},sym={{"select","symselector",74},{"pop"}},g={
 s(308605,273812,{b=1,f=10}),

@@ -568,6 +568,17 @@ root(ROOTS.Zones, n(COMMON_VENDOR_ITEMS, {
 					i(22307),	-- Pattern: Enchanted Mageweave Pouch (RECIPE!)
 				},
 			}),
+			prof(TAILORING, {
+				symselector = SymSelector.VENDOR_TAILORING_REAGENT_BAGS,
+				groups = {
+					i(253665, {	-- Pattern: Linen Reagent Bag (RECIPE!)
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+					i(253668, {	-- Pattern: Woolen Reagent Bag (RECIPE!)
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
 		}),
 		filter(SHIELDS, {
 			i(17187),	-- Banded Buckler

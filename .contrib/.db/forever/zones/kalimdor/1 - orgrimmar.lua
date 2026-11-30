@@ -1184,6 +1184,15 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 					}),
 				},
 			}),
+			n(258463, {	-- Darah <Recipe Vendor>
+				coord = { 63.5, 50.6, MAP.ORGRIMMAR },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = HORDE_ONLY,
+				sym = {
+					SymSelector.select("VENDOR_TAILORING_REAGENT_BAGS"),
+					{ "pop" },
+				},
+			}),
 			n(3367, {	-- Felika <Trade Supplies>
 				description = "This NPC walks between the Valley of Wisdom and Valley of Strength on the right path.",
 				coords = {

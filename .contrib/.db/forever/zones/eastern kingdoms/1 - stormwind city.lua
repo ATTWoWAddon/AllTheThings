@@ -2226,9 +2226,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				coord = { 53.5, 81.8, MAP.STORMWIND_CITY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
-				groups = {
-					i(253665),	-- Pattern: Linen Reagent Bag (RECIPE!)
-					i(253668),	-- Pattern: Woolen Reagent Bag (RECIPE!)
+				sym = {
+					SymSelector.select("VENDOR_TAILORING_REAGENT_BAGS"),
+					{ "pop" },
 				},
 			}),
 			n(1310, {	-- Evan Larson

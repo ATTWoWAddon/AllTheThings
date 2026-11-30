@@ -932,13 +932,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 			n(3091, {	-- Franklin Hamar <Tailoring Supplies>
 				coord = { 22.1, 45.6, MAP.REDRIDGE_MOUNTAINS },
 				races = ALLIANCE_ONLY,
+				sym = {
+					SymSelector.select("VENDOR_TAILORING_REAGENT_BAGS"),
+					{ "pop" },
+				},
 				groups = {
-					i(253665, {	-- Pattern: Linen Reagent Bag
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
-					i(253668, {	-- Pattern: Woolen Reagent Bag
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
 					i(4782, {	-- Solstice Robe
 						isLimited = true,
 					}),

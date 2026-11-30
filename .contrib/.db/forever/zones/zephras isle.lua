@@ -2320,9 +2320,9 @@ maproot(MAP.ZEPHRAS_ISLE, {
 			}),
 			n(251991, {	-- Taleen Shimmerthread <Tailor>
 				coord = { 77.3, 51.3, MAP.ZEPHRAS_ISLE },
-				groups = {
-					i(253665),	-- Pattern: Linen Reagent Bag (RECIPE!)
-					i(253668),	-- Pattern: Woolen Reagent Bag (RECIPE!)
+				sym = {
+					SymSelector.select("VENDOR_TAILORING_REAGENT_BAGS"),
+					{ "pop" },
 				},
 			}),
 			n(271480, {	-- Taliaa Brightsky <Artisan Clothier>

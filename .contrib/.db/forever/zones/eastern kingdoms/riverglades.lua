@@ -2531,11 +2531,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			}),
 			n(6568, {	-- Vizzklick <Tailoring Supplies>
 				coord = { 77.3, 51.3, MAP.RIVERGLADES },
+				sym = {
+					SymSelector.select("VENDOR_TAILORING_REAGENT_BAGS"),
+					{ "pop" },
+				},
 				groups = {
 					i(7088),	-- Pattern: Crimson Silk Robe (RECIPE!)
 					i(21358),	-- Pattern: Soul Pouch (RECIPE!)
-					i(253665),	-- Pattern: Linen Reagent Bag (RECIPE!)
-					i(253668),	-- Pattern: Woolen Reagent Bag (RECIPE!)
 				},
 			}),
 		}),
