@@ -360,17 +360,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 38,
 				groups = {
 					objective(1, {	-- 0/1 Admiral Lamora slain
-						provider = { "n", 257861 },	-- Admiral Lamora
+						cr = 257861,	-- Admiral Lamora
 					}),
 					objective(2, {	-- 0/1 Lamora's Loot
 						providers = {
 							{ "i", 268506 },	-- Lamora's Loot
+							{ "i", 268520 },	-- Lamora's Key
 							{ "o", 629472 },	-- Admiral's Treasure Chest
 						},
 						coords = {
 							{ 90.5, 29.2, MAP.RIVERGLADES },
 							{ 90.5, 29.5, MAP.RIVERGLADES },
 						},
+						cr = 257861,	-- Admiral Lamora
 					}),
 				},
 			}),

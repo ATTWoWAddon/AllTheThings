@@ -6514,7 +6514,6 @@ i(268417),	-- Unusual Herb Seeds
 i(268418),	-- Scarce Herb Seeds
 i(268422),	-- Velvet of Kala'th's Horn
 i(268423),	-- Whisker of Shalla'kal
-i(268520),	-- Lamora's Key
 i(268549),	-- Bundle of Boar Meat
 i(268558),	-- Trogg's Lucky Rock
 i(268559),	-- Leopard's Head
