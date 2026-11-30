@@ -1181,6 +1181,8 @@ end
 local function FormatMode(who, kind, extra)
 	local parts = { WHO = Trim(who), TYPE = Trim(kind), EXTRA = Trim(table.concat(extra, " ")), MODE = Trim(L.MODE) };
 	local text = L.MODE_FORMAT:gsub("{(%u+)}", function(key) return parts[key] or ""; end);
+	-- Colored parts (e.g. "Insane |r") end in a space inside the color code, which would double up with the separator
+	text = text:gsub("%s+(|r)", "%1");
 	return Trim((text:gsub("%s+", " ")));
 end
 -- What is tracked, as the mode's name and the Start page's cards see it:
