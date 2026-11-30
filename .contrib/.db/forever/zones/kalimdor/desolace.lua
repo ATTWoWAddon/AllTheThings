@@ -843,7 +843,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 					i(271801),	-- Abandoned Ferocity
 					i(271805),	-- Thrice-Damned Effigy
 					i(271802),	-- Bludgeon of Betrayed Virtues
-					-- TODO: also unlocks a character title (spell 1261774).
+					title(2),	-- %s of the Gelkis
 				},
 			}),
 			q(93196, {	-- Khan Jehn (Magram)
