@@ -1355,7 +1355,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			}),
 			q(94556, {	-- Jom-jom's Escape
 				qg = 258048,	-- Jom-jom
-				-- TODO: coord. Wowhead shows them wandering around 64-77, 15-33.
+				coord = { 73.5, 24.7, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
 				lvl = 36,
 				groups = {
