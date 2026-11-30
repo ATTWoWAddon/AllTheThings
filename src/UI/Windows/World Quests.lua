@@ -3,7 +3,7 @@ local _, app = ...;
 local L = app.L;
 
 -- This window is not currently supported by Classic!
-if not app.IsRetail then return; end
+if not (app.IsRetail or app.IsForever) then return; end
 
 -- World Quests weren't even a thing until... Was it WOD? Or was it Legion?
 if app.GameBuildVersion < 70000 then return; end

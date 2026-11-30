@@ -141,8 +141,8 @@ local function makeFixture(build, debugging)
 		Colors=setmetatable({}, {__index=function() return "ffffffff" end}),
 		Sort=table.sort, SortDefaults={Values=function(a,b) return a < b end},
 	}
-	app.IsRetail = build >= 110000 or app.IsForever
-	app.IsClassic = not app.IsRetail
+	app.IsRetail = build >= 110000
+	app.IsClassic = not (app.IsRetail or app.IsForever)
 	function app.AddEventHandler(event, handler)
 		local handlers = fixture.handlers[event] or {}
 		fixture.handlers[event] = handlers

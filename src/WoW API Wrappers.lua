@@ -1,8 +1,8 @@
 local app = select(2, ...);
 app.GameBuildVersion = select(4, GetBuildInfo());
 app.IsForever = app.GameBuildVersion >= 16001 and app.GameBuildVersion < 20000;
-app.IsRetail = app.GameBuildVersion >= 110000 or app.IsForever;
-app.IsClassic = not app.IsRetail;
+app.IsRetail = app.GameBuildVersion >= 110000;
+app.IsClassic = not (app.IsRetail or app.IsForever);
 
 app.EmptyFunction = function() end;
 app.EmptyTable = setmetatable({}, { __newindex = app.EmptyFunction });

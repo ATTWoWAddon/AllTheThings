@@ -36,7 +36,7 @@ settings.CreateOptionSections(child, {
 		{ type = "check", key = "Popout:AvailableFrom", advanced = true, text = L.POPOUT_AVAILABLE_FROM_CHECKBOX, tooltip = L.POPOUT_AVAILABLE_FROM_CHECKBOX_TOOLTIP, OnChanged = UpdateWindows },
 		{ type = "check", key = "Sort:Progress", advanced = true, text = L.SORT_BY_PROGRESS_CHECKBOX, tooltip = L.SORT_BY_PROGRESS_CHECKBOX_TOOLTIP },
 		-- CRIEVE NOTE: Classic Dynamic Categories don't support this just yet.
-		app.IsRetail and app.GameBuildVersion > 70000 and { type = "dropdown", setting = "Dynamic:Style", advanced = true, text = L.DYNAMIC_CATEGORY_LABEL,
+		app.IsRetail and { type = "dropdown", setting = "Dynamic:Style", advanced = true, text = L.DYNAMIC_CATEGORY_LABEL,
 			tooltip = L.DYNAMIC_CATEGORY_SIMPLE .. ": " .. L.DYNAMIC_CATEGORY_SIMPLE_TOOLTIP .. "\n\n" .. L.DYNAMIC_CATEGORY_NESTED .. ": " .. L.DYNAMIC_CATEGORY_NESTED_TOOLTIP .. L.DYNAMIC_CATEGORY_TOOLTIP_NOTE,
 			choices = {
 				{ value = 1, text = L.DYNAMIC_CATEGORY_SIMPLE },

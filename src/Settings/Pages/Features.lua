@@ -43,7 +43,7 @@ local function UpdateCutsceneSkipper()
 end
 
 -- Timerunning
-local HasTimerunning = app.IsRetail and app.GameBuildVersion > 70000;
+local HasTimerunning = app.IsRetail;
 -- TODO: revise with Legion Remix so that Minilist can grab/assign extra filters without needing to be loaded immediately
 -- in case someone isn't even using it
 local function AddTimerunningToCurrentInstance()

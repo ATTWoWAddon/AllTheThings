@@ -2,7 +2,7 @@ local _, app = ...;
 local L, settings = app.L, app.Settings;
 
 -- Only load for Retail
-if not (app.IsRetail and app.GameBuildVersion > 70000) then return end
+if not app.IsRetail then return end
 
 -- Global locals
 local ipairs = ipairs;
