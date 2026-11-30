@@ -27,6 +27,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			exploration(16731),	-- Windstead
 		}),
 		n(FACTIONS, {
+			faction(2782, {	-- Bolder'ok Clan
+				icon = 237277,	-- Bolder'ok Loincloth
+				races = HORDE_ONLY,
+			}),
 			faction(2826, {	-- Brotherhood of the Horse
 				races = ALLIANCE_ONLY,
 			}),
