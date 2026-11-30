@@ -15,6 +15,7 @@ These guidelines apply to contributions to AllTheThings (ATT), including code, d
 - In Markdown PR and issue disclosures, wrap each model name in backticks.
 - Every PR must contain an `AI Assistance` section. If no AI was used, state: `No AI assistance was used for this contribution.`
 - For AI-assisted issues, add an `AI Assistance` section to the issue description. When using an existing issue form, place it in `Additional Context` or the equivalent free-text field.
+- When editing a user's existing GitHub comment, preserve their original wording. Put a Markdown horizontal rule (`---`) between the original text and any AI-written addition. Include an `AI Assistance` section naming each model actually used and what it contributed.
 - Describe assistance and verification accurately. Do not claim human review, testing, or source verification that did not occur.
 
 ## Git Branch Protection
