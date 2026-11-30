@@ -2468,6 +2468,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 					}),
 				},
 			}),
+			n(258032, {	-- Twilight Forgemaster
+				coords = {
+					{ 27.3, 47.1, MAP.RIVERGLADES },
+					{ 27.8, 46.0, MAP.RIVERGLADES },
+					{ 27.9, 45.4, MAP.RIVERGLADES },
+					{ 28.9, 45.6, MAP.RIVERGLADES },
+					{ 29.2, 50.7, MAP.RIVERGLADES },
+					{ 29.4, 45.3, MAP.RIVERGLADES },
+					{ 29.9, 44.4, MAP.RIVERGLADES },
+				},
+				groups = {
+					i(281665),	-- Twilight Forgehammer
+				},
+			}),
 		}),
 		n(VENDORS, {
 			n(263230, {	-- Dorb <Rare Goods>
