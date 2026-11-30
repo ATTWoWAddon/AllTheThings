@@ -483,7 +483,14 @@ ShowPage = function(page)
 end
 window:SetScript("OnShow", function()
 	if not CurrentPage then
-		ShowPage(settings.DefaultPage or Pages[1]);
+		-- The Start page introduces the settings once per account, after that they open on the default page
+		local saved, startPage = AllTheThingsSavedVariables, PagesByText[L.SETTINGS_START_PAGE];
+		if saved and startPage and not saved.SettingsStartSeen then
+			saved.SettingsStartSeen = true;
+			ShowPage(startPage);
+		else
+			ShowPage(settings.DefaultPage or Pages[1]);
+		end
 	else
 		RefreshResults();
 	end

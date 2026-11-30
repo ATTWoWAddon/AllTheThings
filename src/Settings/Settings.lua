@@ -1343,6 +1343,25 @@ settings.GetModeString = function(self)
 	end
 	return mode;
 end
+-- The progress and short mode for sharing, e.g. as a Discord server profile: "30.49% SIC" (with the infinity emoji in Forever).
+-- Discord only turns ":infinity:" into the emoji in the message box, so the character itself (U+267E + U+FE0F) is used.
+local INFINITY_EMOJI = "\226\153\190\239\184\143";
+settings.GetProfileString = function(self)
+	-- The main list only knows its totals once it has been updated, which doesn't happen while it was never shown
+	local prime = app:GetWindow("Prime");
+	local data = prime and prime.data;
+	if data and (not data.TLUG or not data.total) and prime.ForceUpdate then
+		prime:ForceUpdate(true);
+		data = prime.data;
+	end
+	local total = data and data.total;
+	local text = self:GetShortModeString();
+	if total and total > 0 then
+		text = ("%.2f%% %s"):format((data.progress or 0) / total * 100, text);
+	end
+	if app.IsForever then text = text .. " " .. INFINITY_EMOJI; end
+	return text;
+end
 settings.GetShortModeString = function(self)
 	if app.MODE_DEBUG then
 		return "D";

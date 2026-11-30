@@ -7,7 +7,7 @@ local ipairs = ipairs;
 -- Settings: General Page
 -- A table of every Thing which can be collected: whether it's tracked, whether it counts for the
 -- whole account, and the options which belong to it.
-local child = settings:CreateOptionsPage(L.GENERAL_PAGE, appName)
+local child = settings:CreateOptionsPage(L.GENERAL_PAGE, appName, true)
 
 local GameBuildVersion = app.GameBuildVersion;
 local HasNativeCollections = app.IsForever or GameBuildVersion >= 30000;	-- Forever includes native collection support.
@@ -192,6 +192,65 @@ header:SetPoint("TOPLEFT", child.separator, "BOTTOMLEFT", 8, -8);
 header.OnRefresh = function(self)
 	self:SetText(settings:GetModeString() .. " (" .. settings:GetShortModeString() .. ")");
 end
+-- The presets (see Start.lua) as a menu after the mode, with Restore once a preset has been applied
+local presetButton;
+if MenuUtil and MenuUtil.CreateContextMenu and settings.Presets then
+	presetButton = CreateFrame("Button", nil, child, "UIDropDownMenuButtonScriptTemplate");
+	presetButton:SetSize(24, 24);
+	presetButton:SetPoint("LEFT", header, "RIGHT", 1, 0);
+	presetButton:SetNormalTexture("Interface\\ChatFrame\\UI-ChatIcon-ScrollDown-Up");
+	presetButton:SetPushedTexture("Interface\\ChatFrame\\UI-ChatIcon-ScrollDown-Down");
+	presetButton:SetDisabledTexture("Interface\\ChatFrame\\UI-ChatIcon-ScrollDown-Disabled");
+	presetButton:SetHighlightTexture("Interface\\Buttons\\UI-Common-MouseHilight");
+	local CHECK = "|TInterface\\Buttons\\UI-CheckBox-Check:0|t";
+	local function AddPresetTooltip(button, text)
+		button:SetTooltip(function(tooltip, elementDescription)
+			GameTooltip_SetTitle(tooltip, MenuUtil.GetElementText(elementDescription));
+			GameTooltip_AddInstructionLine(tooltip, L.PRESET_TOOLTIP);
+			GameTooltip_AddNormalLine(tooltip, text);
+		end);
+	end
+	presetButton:SetScript("OnClick", function()
+		MenuUtil.CreateContextMenu(presetButton, function(owner, rootDescription)
+			if settings.HasPresetRestore() then
+				local restore = rootDescription:CreateButton(app.Modules.Color.Colorize(L.PRESET_RESTORE, app.Colors.Default), function()
+					settings.RestorePresetSettings();
+					return MenuResponse.Close;
+				end);
+				restore:SetTooltip(function(tooltip, elementDescription)
+					GameTooltip_SetTitle(tooltip, MenuUtil.GetElementText(elementDescription));
+					GameTooltip_AddInstructionLine(tooltip, L.PRESET_RESTORE_TOOLTIP);
+				end);
+				rootDescription:CreateDivider();
+			end
+			-- A divider between what's tracked, Account or Solo, and Unique or Completionist
+			local lastGroup;
+			for _,preset in ipairs(settings.Presets) do
+				if lastGroup and preset.group ~= lastGroup then rootDescription:CreateDivider(); end
+				lastGroup = preset.group;
+				local title = preset.title;
+				if settings.IsPresetActive(preset) then title = CHECK .. " " .. title; end
+				local button = rootDescription:CreateButton(title, function()
+					settings.ApplyPreset(preset);
+					return MenuResponse.Close;
+				end);
+				AddPresetTooltip(button, preset.text);
+			end
+		end);
+	end);
+	presetButton:SetATTTooltip(L.PRESET_TOOLTIP);
+end
+-- Copies the progress and short mode (e.g. "30.49% SIC"), which players like to show in their Discord server profile
+local copyButton = CreateFrame("Button", nil, child);
+copyButton:SetSize(18, 18);
+copyButton:SetPoint("LEFT", presetButton or header, "RIGHT", 2, 0);
+copyButton:SetNormalTexture("Interface\\Buttons\\UI-GuildButton-PublicNote-Up");
+copyButton:SetPushedTexture("Interface\\Buttons\\UI-GuildButton-PublicNote-Up");
+copyButton:SetHighlightTexture("Interface\\Buttons\\UI-Common-MouseHilight");
+copyButton:SetScript("OnClick", function()
+	app:ShowPopupDialogWithEditBox(L.CLIPBOARDCOPYPASTE, settings:GetProfileString(), nil, 10);
+end);
+copyButton:SetATTTooltip(L.CLIPBOARDCOPYPASTE);
 local explanation = child:CreateTextLabel(L.MODE_EXPLAIN_LABEL);
 explanation:SetPoint("TOPLEFT", header, "BOTTOMLEFT", 0, -4);
 explanation:SetWidth(PAGE_WIDTH - 16);

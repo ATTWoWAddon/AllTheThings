@@ -7,7 +7,7 @@ local ipairs, pairs, next
 
 -- Settings: Start Page
 -- The current mode, the presets as cards, and the modes which can be combined with them.
-local child = settings:CreateOptionsPage(L.SETTINGS_START_PAGE, appName, true)
+local child = settings:CreateOptionsPage(L.SETTINGS_START_PAGE, appName)
 
 -- The settings which are stored before a preset is applied, so they can be restored
 local StoredSettings = {
@@ -24,8 +24,10 @@ local StoredSettings = {
 	"AccountWide:Followers", "AccountWide:AzeriteEssences", "AccountWide:Conduits",
 };
 local MAX_FILTER_ID = 113;	-- 113 = Bags, highest filterID in our Settings
+-- group: presets which belong together (1: what's tracked, None and the Core > Ranked > Insane progression;
+-- 2: Account or Solo; 3: Unique or Completionist). slot: the card's place in its row. level: the progression step.
 local Presets = {
-	{ title = L.TITLE_NONE_THINGS, text = L.PRESET_NONE, tracking = "none", filters = "all",
+	{ title = L.TITLE_NONE_THINGS, text = L.PRESET_NONE, tracking = "none", filters = "all", group = 1, slot = 1,
 		on = {
 			"Hide:BoEs", "Filter:ByLevel", "Show:OnlyActiveEvents", "Hide:PvP", "Hide:ChallengeMaster",
 		},
@@ -40,7 +42,7 @@ local Presets = {
 			"CC:SL_COV_VEN",
 		},
 	},
-	{ title = L.TITLE_CORE, text = L.PRESET_CORE, tracking = "core", filters = "all",
+	{ title = L.TITLE_CORE, text = L.PRESET_CORE, tracking = "core", filters = "all", group = 1, slot = 2, level = 1,
 		on = {
 			"Thing:Transmog", "Thing:Heirlooms", "Thing:Illusions", "Thing:Mounts", "Thing:BattlePets", "Thing:Toys",
 			"Thing:Campsites", "Thing:Decor", "Filter:BoEs", "Show:UnavailablePersonalLoot", "Show:PetBattles",
@@ -54,7 +56,7 @@ local Presets = {
 			"Thing:AzeriteEssences", "Thing:Conduits", "Thing:RuneforgeLegendaries", "Thing:MountMods",
 		},
 	},
-	{ title = L.TITLE_RANKED, text = L.PRESET_RANKED, tracking = "ranked", filters = "all",
+	{ title = L.TITLE_RANKED, text = L.PRESET_RANKED, tracking = "ranked", filters = "all", group = 1, slot = 3, level = 2,
 		on = {
 			"Thing:Transmog", "Completionist", "Thing:Heirlooms", "Thing:HeirloomUpgrades", "Thing:Illusions",
 			"Thing:Mounts", "Thing:BattlePets", "Thing:Toys", "Thing:Decor", "Thing:Achievements", "Thing:Quests",
@@ -68,7 +70,7 @@ local Presets = {
 			"Thing:AzeriteEssences", "Thing:Conduits", "Thing:RuneforgeLegendaries", "Thing:MountMods",
 		},
 	},
-	{ title = L.TITLE_INSANE, text = L.PRESET_INSANE, tracking = "insane", filters = "all",
+	{ title = L.TITLE_INSANE, text = L.PRESET_INSANE, tracking = "insane", filters = "all", group = 1, slot = 4, level = 3,
 		on = {
 			"Thing:Transmog", "Thing:Heirlooms", "Thing:HeirloomUpgrades", "Thing:Illusions", "Thing:Mounts",
 			"Thing:BattlePets", "Thing:Toys", "Thing:Campsites", "Thing:Decor", "Thing:Achievements",
@@ -85,23 +87,21 @@ local Presets = {
 		-- CRIEVE NOTE: For now, until Blizzard adds an exploration API that doesn't suck
 		other = { ["Thing:Exploration"] = app.GameBuildVersion < 100000 and not app.IsForever },
 	},
-	-- Not a preset, but shows when none of the ones above are what's tracked
-	{ title = L.SETTINGS_PRESET_CUSTOM, text = L.SETTINGS_PRESET_CUSTOM_TEXT, isCustom = true },
-	{ title = L.TITLE_ACCOUNT, text = L.PRESET_ACCOUNT, accountMode = true, filters = "all",
+	{ title = L.TITLE_ACCOUNT, text = L.PRESET_ACCOUNT, accountMode = true, filters = "all", group = 2, slot = 1,
 		on = {
 			"AccountWide:Achievements", "AccountWide:CharacterUnlocks", "AccountWide:Quests", "AccountWide:Recipes",
 			"AccountWide:Reputations", "AccountWide:Titles", "AccountWide:Followers", "AccountWide:AzeriteEssences",
 			"AccountWide:Conduits",
 		},
 	},
-	{ title = L.TITLE_SOLO, text = L.PRESET_SOLO, accountMode = false, filters = "reset",
+	{ title = L.TITLE_SOLO, text = L.PRESET_SOLO, accountMode = false, filters = "reset", group = 2, slot = 2,
 		off = {
 			"AccountWide:Achievements", "AccountWide:CharacterUnlocks", "AccountWide:Quests", "AccountWide:Recipes",
 			"AccountWide:Reputations", "AccountWide:Titles", "AccountWide:Followers", "AccountWide:AzeriteEssences",
 			"AccountWide:Conduits", "CC:SL_COV_KYR", "CC:SL_COV_NEC", "CC:SL_COV_NFA", "CC:SL_COV_VEN",
 		},
 	},
-	{ title = L.TITLE_UNIQUE_APPEARANCE, text = L.PRESET_UNIQUE,
+	{ title = L.TITLE_UNIQUE_APPEARANCE, text = L.PRESET_UNIQUE, group = 3, slot = 3,
 		on = {
 			"Thing:Transmog",
 		},
@@ -109,7 +109,7 @@ local Presets = {
 			"Completionist",
 		},
 	},
-	{ title = L.TITLE_COMPLETIONIST, text = L.PRESET_COMP,
+	{ title = L.TITLE_COMPLETIONIST, text = L.PRESET_COMP, group = 3, slot = 4,
 		on = {
 			"Thing:Transmog", "Completionist",
 		},
@@ -169,7 +169,6 @@ local IsPresetActive;
 IsPresetActive = function(preset)
 	-- What's tracked is decided like the mode's name does (Insane, Ranked, ...), so tracking more doesn't matter
 	if preset.tracking then return settings:GetTrackingMode() == preset.tracking; end
-	if preset.isCustom then return not settings:GetTrackingMode(); end
 	if preset.accountMode ~= nil and (settings:Get("AccountMode") or false) ~= preset.accountMode then return false; end
 	if preset.on then
 		for _,key in ipairs(preset.on) do
@@ -189,6 +188,20 @@ IsPresetActive = function(preset)
 	return true;
 end
 
+-- The progression level which is tracked (Core 1, Ranked 2, Insane 3), so lower levels can show they're included
+local TrackingLevels = { core = 1, ranked = 2, insane = 3 };
+local function IsPresetIncluded(preset)
+	local level = TrackingLevels[settings:GetTrackingMode() or ""];
+	return preset.level and level and preset.level < level or false;
+end
+
+-- Shared with the General page's preset menu
+settings.Presets = Presets;
+settings.ApplyPreset = ApplyPreset;
+settings.IsPresetActive = IsPresetActive;
+settings.HasPresetRestore = HasStoredSettings;
+settings.RestorePresetSettings = RestoreSettings;
+
 -- Current mode
 local headerMode = child:CreateHeaderLabel("")
 headerMode:SetPoint("TOPLEFT", child.separator, "BOTTOMLEFT", 8, -8);
@@ -204,28 +217,50 @@ buttonRestore:SetPoint("TOPRIGHT", child.separator, "BOTTOMRIGHT", -4, -6)
 buttonRestore.OnRefresh = function(self) self:SetShown(HasStoredSettings()); end
 buttonRestore:Hide()
 
--- Preset cards
-local CARD_WIDTH, CARD_HEIGHT, CARD_GAP, CARDS_PER_ROW, CARDS_Y = 212, 96, 8, 3, -40;
-local function CreateCard(preset, index)
+-- Preset cards, two rows of four:
+--   None    | Core > Ranked > Insane
+--   Account / Solo  | Unique / Completionist
+-- The arrows show the progression, the slashes the presets which replace each other.
+local CARD_WIDTH, CARD_HEIGHT, ROW_GAP, CARDS_Y = 148, 112, 12, -40;
+local RowSlots = {
+	{ 4, 168, 330, 492 },	-- None, then the progression with an arrow between each
+	{ 4, 168, 330, 492 },	-- the two pairs with a slash between their cards, in the same columns
+};
+local Joiners = {
+	{ [3] = ">", [4] = ">" },
+	{ [2] = "/", [4] = "/" },
+};
+local function CreateJoiner(text, x, y)
+	local joiner = child:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge");
+	joiner:SetText(text);
+	joiner:SetPoint("CENTER", child.separator, "BOTTOMLEFT", x, y - CARD_HEIGHT / 2);
+end
+local function CreateCard(preset)
 	local card = CreateFrame("Button", nil, child, BackdropTemplateMixin and "BackdropTemplate");
 	card:SetSize(CARD_WIDTH, CARD_HEIGHT);
-	local column, row = (index - 1) % CARDS_PER_ROW, math.floor((index - 1) / CARDS_PER_ROW);
-	card:SetPoint("TOPLEFT", child.separator, "BOTTOMLEFT", 4 + column * (CARD_WIDTH + CARD_GAP), CARDS_Y - row * (CARD_HEIGHT + CARD_GAP));
+	local row = preset.group == 1 and 1 or 2;
+	local slots, y = RowSlots[row], CARDS_Y - (row - 1) * (CARD_HEIGHT + ROW_GAP);
+	card:SetPoint("TOPLEFT", child.separator, "BOTTOMLEFT", slots[preset.slot], y);
+	local joiner = Joiners[row][preset.slot];
+	if joiner then CreateJoiner(joiner, (slots[preset.slot - 1] + CARD_WIDTH + slots[preset.slot]) / 2, y); end
 	card:SetBackdrop({
 		bgFile = "Interface\\Tooltips\\UI-Tooltip-Background",
 		edgeFile = "Interface\\Tooltips\\UI-Tooltip-Border",
 		tile = true, tileSize = 16, edgeSize = 12,
 		insets = { left = 3, right = 3, top = 3, bottom = 3 },
 	});
-	local title = card:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge");
+	local title = card:CreateFontString(nil, "ARTWORK", "GameFontNormal");
 	title:SetPoint("TOPLEFT", card, "TOPLEFT", 10, -8);
+	title:SetPoint("RIGHT", card, "RIGHT", -8, 0);
+	title:SetJustifyH("LEFT");
+	title:SetWordWrap(false);
 	title:SetText(preset.title);
 	local active = card:CreateFontString(nil, "ARTWORK", "GameFontGreenSmall");
-	active:SetPoint("TOPRIGHT", card, "TOPRIGHT", -10, -10);
+	active:SetPoint("BOTTOMRIGHT", card, "BOTTOMRIGHT", -8, 6);
 	active:SetText(L.SETTINGS_PRESET_ACTIVE);
 	local text = card:CreateFontString(nil, "ARTWORK", "GameFontHighlightSmall");
 	text:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -4);
-	text:SetPoint("BOTTOMRIGHT", card, "BOTTOMRIGHT", -10, 6);
+	text:SetPoint("BOTTOMRIGHT", card, "BOTTOMRIGHT", -8, 18);
 	text:SetJustifyH("LEFT");
 	text:SetJustifyV("TOP");
 	text:SetText(preset.text);
@@ -236,25 +271,22 @@ local function CreateCard(preset, index)
 		card:SetBackdropColor(hovered and 0.18 or 0.08, hovered and 0.18 or 0.08, hovered and 0.2 or 0.1, 1);
 		if isActive then
 			card:SetBackdropBorderColor(0.2, 0.9, 0.2, 1);
+		elseif IsPresetIncluded(preset) and not hovered then
+			-- A lower step of the progression which is tracked as well
+			card:SetBackdropBorderColor(0.1, 0.6, 0.1, 1);
 		else
 			card:SetBackdropBorderColor(hovered and 1 or 0.4, hovered and 0.82 or 0.4, hovered and 0 or 0.4, 1);
 		end
 	end
-	card:SetATTTooltip(preset.isCustom and L.SETTINGS_PRESET_CUSTOM_TOOLTIP or L.PRESET_TOOLTIP);
+	card:SetATTTooltip(L.PRESET_TOOLTIP);
 	card:HookScript("OnEnter", function() UpdateColors(true); end);
 	card:HookScript("OnLeave", function() UpdateColors(false); end);
-	card:SetScript("OnClick", function()
-		if preset.isCustom then
-			settings:Open(L.GENERAL_PAGE);
-		else
-			ApplyPreset(preset);
-		end
-	end);
+	card:SetScript("OnClick", function() ApplyPreset(preset); end);
 	card.OnRefresh = function(self) UpdateColors(self:IsMouseOver()); end
 	child:RegisterObject(card);
 	settings.RegisterOption({ frame = card, text = preset.title, tooltip = preset.text });
 end
-for index,preset in ipairs(Presets) do CreateCard(preset, index); end
+for _,preset in ipairs(Presets) do CreateCard(preset); end
 
 -- Modes, which are on the General page as well
 local englishFaction = UnitFactionGroup("player")
@@ -303,7 +335,7 @@ settings.CreateModeCheckBox = function(panel, mode)
 	if mode.texture then cb:SetCheckedTexture(app.asset(mode.texture)); end
 	return cb;
 end
-local modesY = CARDS_Y - math.ceil(#Presets / CARDS_PER_ROW) * (CARD_HEIGHT + CARD_GAP) - 10;
+local modesY = CARDS_Y - 2 * (CARD_HEIGHT + ROW_GAP) + 2;
 local previousMode;
 for _,mode in ipairs(settings.Modes) do
 	local cb = settings.CreateModeCheckBox(child, mode);
