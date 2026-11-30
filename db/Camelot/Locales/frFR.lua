@@ -1031,6 +1031,7 @@ localize(ObjectNames, {
 	[177747] = "Registre de Quel'Thalas",
 	[177750] = "Floraison fongique lunaire",
 	[177784] = "Praire géante",
+	[177785] = "Conteneur de babioles",
 	[177786] = "Coffre de Rackmore",
 	[177787] = "Journal de Rackmore",
 	[177789] = "Livre de compte d'Augustus",

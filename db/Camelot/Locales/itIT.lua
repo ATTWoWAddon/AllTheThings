@@ -393,6 +393,7 @@ localize(ObjectNames, {
 	[177544] = "Cassa di Joseph",
 	[177667] = "Pergamena Strappata",
 	[177784] = "Bivalve Gusciomolle Gigante",
+	[177785] = "Contenitore per Bigiotteria",
 	[177786] = "Cassa di Rackmore",
 	[177787] = "Diario di Rackmore",
 	[177789] = "Libro Mastro di Augustus",

@@ -1067,6 +1067,7 @@ localize(ObjectNames, {
 	[177747] = "Registratur von Quel'Thalas",
 	[177750] = "Lunarfungusblüte",
 	[177784] = "Riesenweichpanzermuschel",
+	[177785] = "Schmuckstückbehälter",
 	[177786] = "Rackmores Truhe",
 	[177787] = "Rackmores Logbuch",
 	[177789] = "Augustus' Quittungsbuch",

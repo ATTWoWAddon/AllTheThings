@@ -4800,11 +4800,11 @@ q(98362,{awp=16001,c={11},coords={
 q(29,{c={11},coords={
 [1450]={{56.2,30.4}}},lvl=16,qgs={11802},r=2,sourceQuests={26},g={
 qo(1,{coords={
-[1450]={{36.4,40.2},{54.1,50.1}}},providers={{"i",15877}}})}}),
+[1450]={{36.4,40.2},{54.1,50.1}}},cost={{"i",15877,1}},providers={{"o",177785}}})}}),
 q(28,{c={11},coords={
 [1450]={{56.2,30.4}}},lvl=16,qgs={11802},r=1,sourceQuests={27},g={
 qo(1,{coords={
-[1450]={{36.4,40.2},{54.1,50.1}}},providers={{"i",15877}}})}}),
+[1450]={{36.4,40.2},{54.1,50.1}}},cost={{"i",15877,1}},providers={{"o",177785}}})}}),
 q(272,{c={11},coords={
 [1450]={{36.4,40.2}}},lvl=16,qgs={11799},r=2,sourceQuests={29},g={
 qo(1,{cost={{"i",15883,1},{"i",15882,1}},providers={{"i",15885}}}),
@@ -14722,6 +14722,7 @@ r(19082,{b=1,isLimited=1,itemID=15756,learnedAt=265,requireSkill=165,skillID=294
 n(11536,{coords={
 [1423]={{81.6,60}}},g={
 i(13724,{f=55,lvl=45,minReputation={529,3000},spellID=1226814}),
+r(23705,{b=1,itemID=19328,learnedAt=265,minReputation={529,9000},requireSkill=165,skillID=2945}),
 r(17559,{b=1,itemID=13482,learnedAt=275,minReputation={529,9000},requireSkill=171,skillID=2937}),
 i(22014,{b=1,cost=1500000,minReputation={529,9000}}),
 i(18171,{b=1,description="You must have first completed 'Mantles of the Dawn' in order to purchase this.",minReputation={529,21000},sourceQuests={5504,5507,5513},spellID=22598}),
@@ -14729,6 +14730,10 @@ i(18169,{b=1,description="You must have first completed 'Mantles of the Dawn' in
 i(18170,{b=1,description="You must have first completed 'Mantles of the Dawn' in order to purchase this.",minReputation={529,21000},sourceQuests={5504,5507,5513},spellID=22594}),
 i(18172,{b=1,description="You must have first completed 'Mantles of the Dawn' in order to purchase this.",minReputation={529,21000},sourceQuests={5504,5507,5513},spellID=22597}),
 i(18173,{b=1,description="You must have first completed 'Mantles of the Dawn' in order to purchase this.",minReputation={529,21000},sourceQuests={5504,5507,5513},spellID=22596}),
+r(23802,{b=1,itemID=19447,minReputation={529,21000},requireSkill=333}),
+r(23665,{b=1,itemID=19217,learnedAt=290,minReputation={529,21000},requireSkill=197,skillID=2948}),
+r(23706,{b=1,itemID=19329,learnedAt=295,minReputation={529,21000},requireSkill=165,skillID=2945}),
+r(23633,{b=1,itemID=19205,learnedAt=300,minReputation={529,21000},requireSkill=164,skillID=2938}),
 i(13810,{b=1,f=55,lvl=45,minReputation={529,21000},spellID=18124}),
 i(13813,{b=1,f=55,lvl=45,minReputation={529,21000},spellID=18140}),
 i(18182,{b=1,description="You must have first completed 'Chromatic Mantle of the Dawn' in order to purchase this.",minReputation={529,42000},sourceQuests={5517,5521,5524},spellID=22599})}})}),

@@ -3344,7 +3344,6 @@ i(19199),	-- 3500 Test 2h Axe 63 blue
 i(19200),	-- 3600 Test 2h Axe 63 blue
 i(19201),	-- 3700 Test 2h Axe 63 blue
 i(19203),	-- Plans: Girdle of the Dawn
-i(19205),	-- Plans: Gloves of the Dawn
 i(19206),	-- Plans: Dark Iron Helm
 i(19207),	-- Plans: Dark Iron Gauntlets
 i(19208),	-- Plans: Black Amnesty
@@ -3355,7 +3354,6 @@ i(19212),	-- Plans: Nightfall
 i(19213),	-- Silverwing Talisman of Merit
 i(19214),	-- Monster - Staff, Wooden Handle Spiral Head Dark
 i(19216),	-- Pattern: Argent Boots
-i(19217),	-- Pattern: Argent Shoulders
 i(19219),	-- Pattern: Flarecore Robe
 i(19220),	-- Pattern: Flarecore Leggings
 i(19226),	-- Fast Test Fist
@@ -3367,8 +3365,6 @@ i(19290),	-- Darkmoon Card: Twisting Nether
 i(19313),	-- 1300 Test Dagger 63 blue
 i(19314),	-- 2000 Test Dagger 63 blue
 i(19322),	-- Warsong Mark of Honor
-i(19328),	-- Pattern: Dawn Treaders
-i(19329),	-- Pattern: Golden Mantle of the Dawn
 i(19330),	-- Pattern: Lava Belt
 i(19331),	-- Pattern: Chromatic Gauntlets
 i(19332),	-- Pattern: Corehound Belt
@@ -3403,7 +3399,6 @@ i(19434),	-- Band of Dark Dominion
 i(19442),	-- Formula: Powerful Anti-Venom
 i(19444),	-- Formula: Enchant Weapon - Strength
 i(19446),	-- Formula: Enchant Bracer - Mana Regeneration
-i(19447),	-- Formula: Enchant Bracer - Healing
 i(19448),	-- Formula: Enchant Weapon - Mighty Spirit
 i(19449),	-- Formula: Enchant Weapon - Mighty Intellect
 i(19455),	-- 3500 Test 2h Axe 70 purple

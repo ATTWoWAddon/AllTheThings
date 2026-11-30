@@ -745,6 +745,7 @@ localize(ObjectNames, {
 	[177667] = "Pergaminho Rasgado",
 	[177750] = "Broto Fúngico Lunar",
 	[177784] = "Marisco de Casca Mole Gigante",
+	[177785] = "Recipiente de Adorno",
 	[177786] = "Baú de Rodovalho",
 	[177787] = "Diário de Rodovalho",
 	[177789] = "Livro-caixa do Augustus",

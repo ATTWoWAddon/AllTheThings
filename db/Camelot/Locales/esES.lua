@@ -1540,6 +1540,7 @@ localize(ObjectNames, {
 	[177747] = "Registro de Quel'Thalas",
 	[177750] = "Flor de hongo lunar",
 	[177784] = "Almeja blanda gigante",
+	[177785] = "Adorno contenedor",
 	[177786] = "Cofre de Masatormento",
 	[177787] = "Cuaderno de bitácora de Masatormento",
 	[177789] = "Libro de entradas de Augustus",
