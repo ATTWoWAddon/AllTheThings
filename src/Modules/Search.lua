@@ -69,6 +69,7 @@ local KeyMaps = setmetatable({
 	gameobject = "objectID",
 	garrbuilding = "garrisonbuildingID",
 	garrfollower = "followerID",
+	housingdecor = "decorID",
 	["journal:0"] = "instanceID",
 	["journal:1"] = "encounterID",
 	i = "modItemID",
