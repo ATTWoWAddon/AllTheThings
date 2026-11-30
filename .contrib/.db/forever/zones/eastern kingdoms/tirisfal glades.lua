@@ -769,6 +769,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				races = { UNDEAD },
 				classes = { PALADIN },
 				lvl = 40,
+				groups = {
+					mount(1279399),	-- Summon Warhorse (MOUNT!)
+				},
 			}),
 			q(404, {	-- A Putrid Task
 				qg = 1496,	-- Deathguard Dillinger

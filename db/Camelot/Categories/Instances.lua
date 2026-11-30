@@ -3542,7 +3542,8 @@ q(97185,{awp=16001,c={2},coords={
 qo(1,{providers={{"i",276783}}}),
 qo(2,{providers={{"i",18792}}}),
 qo(3,{crs={14516},providers={{"i",276784}}}),
-qo(4,{providers={{"i",18746}}})}}),
+qo(4,{providers={{"i",18746}}}),
+mnt(1296534)}}),
 q(5384,{coords={
 [1422]={{70.2,73.7}}},lvl=55,qgs={11216},sourceQuests={5515},g={
 qo(1,{providers={{"n",10506}}}),

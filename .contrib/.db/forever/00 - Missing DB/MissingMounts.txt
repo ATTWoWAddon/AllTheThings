@@ -35,7 +35,6 @@ mount(436329),	-- Golden Sabercat
 mount(1277329),	-- Green Skeletal Horse
 mount(1277330),	-- Dark Skeletal Horse
 mount(1277336),	-- Purple Skeletal Horse
-mount(1279399),	-- Summon Warhorse
 mount(1286011),	-- Swift Empyrean Galestrider
 mount(1286021),	-- Swift Regal Galestrider
 mount(1286022),	-- Swift Stormy Galestrider
@@ -48,7 +47,6 @@ mount(1294897),	-- Striped Dawnsaber
 mount(1295387),	-- Ochre Skeletal Warhorse \\ Orchre Skeletal Warhorse
 mount(1295678),	-- Umber Galestrider
 mount(1295683),	-- Swift Umber Galestrider
-mount(1296534),	-- Summon Forsaken Charger
 mount(1298450),	-- White Kodo
 mount(1298496),	-- Black Skeletal Horse
 mount(1301636),	-- Pack Kodo
@@ -85,7 +83,6 @@ Missing in MountDB.lua
 mount(1277329),	-- Green Skeletal Horse
 mount(1277330),	-- Dark Skeletal Horse
 mount(1277336),	-- Purple Skeletal Horse
-mount(1279399),	-- Summon Warhorse
 mount(1286011),	-- Swift Empyrean Galestrider
 mount(1286021),	-- Swift Regal Galestrider
 mount(1286022),	-- Swift Stormy Galestrider
@@ -98,7 +95,6 @@ mount(1294897),	-- Striped Dawnsaber
 mount(1295387),	-- Ochre Skeletal Warhorse \\ Orchre Skeletal Warhorse
 mount(1295678),	-- Umber Galestrider
 mount(1295683),	-- Swift Umber Galestrider
-mount(1296534),	-- Summon Forsaken Charger
 mount(1298450),	-- White Kodo
 mount(1298496),	-- Black Skeletal Horse
 mount(1301636),	-- Pack Kodo

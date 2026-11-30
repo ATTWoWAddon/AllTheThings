@@ -227,7 +227,6 @@ instanceroot(246, {	-- Scholomance
 				races = HORDE_PALADINS,
 				lvl = 60,
 				groups = {
-					-- TODO: Wowhead doesn't list the charger mount reward yet.
 					objective(1, {	-- 0/1 Spirit of Retribution
 						provider = { "i", 276783 },	-- Spirit of Retribution
 					}),
@@ -241,6 +240,7 @@ instanceroot(246, {	-- Scholomance
 					objective(4, {	-- 0/1 Divination Scryer
 						provider = { "i", 18746 },	-- Divination Scryer
 					}),
+					mount(1296534),	-- Summon Forsaken Charger (MOUNT!)
 				},
 			}),
 			q(5384, {	-- Kirtonos the Herald
