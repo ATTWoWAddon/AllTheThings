@@ -247,6 +247,7 @@ instanceroot(241, {	-- Zul'Farrak
 			}),
 			n(10081, {	-- Dustwraith
 				i(12471),	-- Desertwalker Cane
+				i(12469),	-- Mutilator
 			}),
 		}),
 		e(485, {	-- Theka the Martyr

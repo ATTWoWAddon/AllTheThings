@@ -483,7 +483,6 @@ s(160526)/i(12454),	-- Monster - Shield, Horde B01 Brown
 s(160527)/i(12456),	-- Monster - Shield, Horde B02 Brown
 s(160528)/i(12461),	-- Monster - Axe, 2H Horde Brown Tombstone
 s(160534)/i(12468),	-- Chilton Wand
-s(160535)/i(12469),	--
 s(160538)/i(12482),	-- Monster - Glaive - Demonhunter Black
 s(160539)/i(12502),	-- Monster - Glaive - Demonhunter Black Offhand
 s(160541)/i(12523),	-- Monster - Gun, Silver Musket
