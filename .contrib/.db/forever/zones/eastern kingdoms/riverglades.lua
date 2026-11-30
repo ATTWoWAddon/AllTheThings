@@ -897,7 +897,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/20 Makeshift Stickin' Spear
-						provider = { "i", 271630 },	-- Makeshift Stickin' Spear
+						providers = {
+							{ "i", 271630 },	-- Makeshift Stickin' Spear
+							{ "i", 271629 },	-- Wood Bundle
+							{ "o", 645516 },	-- Bundle of Wood
+						},
+						coords = {
+							{ 37.2, 63.5, MAP.RIVERGLADES },
+							{ 37.3, 61.4, MAP.RIVERGLADES },
+							{ 37.4, 65.7, MAP.RIVERGLADES },
+							{ 41.8, 60.7, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),

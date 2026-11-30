@@ -8355,7 +8355,6 @@ i(271612),	-- Head of Scaldaron
 i(271613),	-- Head of Scaldaron
 i(271618),	-- Rejected Roses
 i(271620),	-- Foreman's Crate
-i(271629),	-- Wood Bundle
 i(271630),	-- Makeshift Stickin' Spear
 i(271639),	-- Makeshift Stickin' Spear
 i(271650),	-- Crawler Spittle
