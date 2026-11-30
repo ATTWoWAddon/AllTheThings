@@ -184,9 +184,7 @@ q(6822),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(6823),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(6824),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(6841),	-- <UNUSED>	 CLASSIC:<UNUSED>	 TBC:<UNUSED>	 WOTLK:<UNUSED>	 CATA:	 MOP:
-q(6842),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(6843),	-- Da Foo	 CLASSIC:Da Foo	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(7069),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(7181),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(7202),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(7221),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -337,7 +335,6 @@ q(8444),	-- <NYI> <TXT> gossip shade of ambermoon	 CLASSIC:<NYI> <TXT> gossip sh
 q(8445),	-- <NYI> <TXT> gossip shade of ambermoon	 CLASSIC:<NYI> <TXT> gossip shade of ambermoon	 TBC:<NYI> <TXT> gossip shade of ambermoon	 WOTLK:<NYI> <TXT> gossip shade of ambermoon	 CATA:	 MOP:
 q(8446),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(8447),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(8458),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(8459),	-- <UNUSED>	 CLASSIC:<UNUSED>	 TBC:<UNUSED>	 WOTLK:<UNUSED>	 CATA:	 MOP:
 q(8492),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(8494),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -541,7 +538,6 @@ q(74584),	--
 q(75300),	--
 q(75939),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(75940),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(75969),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(77568),	-- CLASSIC:A Hunter's Strength	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(77571),	-- CLASSIC:Relics of the Kaldorei	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(77573),	-- CLASSIC:Second-Story Work	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -625,7 +621,6 @@ q(78652),	--
 q(78653),	--
 q(78654),	--
 q(78675),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(78676),	-- CLASSIC:The Eye of Bhossca	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(78680),	-- 	 CLASSIC:Rumors Abound	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(78681),	-- 	 CLASSIC:The Conjuring	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(78684),	-- 	 CLASSIC:Mysterious Traveler	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -681,15 +676,9 @@ q(79705),	-- 	 CLASSIC:Salvaging the Salvagematic	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79719),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(79731),	-- CLASSIC:The Troll Scroll	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79905),	-- CLASSIC:A Taste of Knowledge	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(79939),	-- 	 CLASSIC:The Broken Hammer	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(79940),	-- 	 CLASSIC:A Lost Brother	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79942),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(79945),	-- 	 CLASSIC:Orders from the Grand Crusader	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(79946),	-- 	 CLASSIC:A Brother In Need	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79953),	-- CLASSIC:A Ludite's Guide to Caring for Your Demonic Pet	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79961),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(79963),	-- 	 CLASSIC:By The Light's Grace	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(79970),	-- 	 CLASSIC:Aeonas the Vindicated	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79972),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79973),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(79977),	-- TBC:	 WOTLK:	 CATA:	 MOP:
@@ -737,7 +726,6 @@ q(80324),	-- 	 CLASSIC:The Mad King	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(80325),	-- 	 CLASSIC:The Mad King	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(80393),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(80410),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(81570),	-- 	 CLASSIC:Jarl Needs a Blade	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(81573),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(81682),	-- 	 CLASSIC:The Old Champ	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(81697),	-- 	 CLASSIC:Defanged	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -815,9 +803,6 @@ q(81872),	-- CLASSIC:Feralas Mission XVI: Rescue Mellias Earthtender	 TBC:	 WOTL
 q(81873),	-- CLASSIC:Feralas Mission XVII: Rescue Nerene Brooksinger	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(81874),	-- CLASSIC:Feralas Mission XVIII: Rescue Jamniss Treemender	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(81877),	-- 	 CLASSIC:Fight Night	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(81900),	-- CLASSIC:The Burning Beast	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(81917),	-- CLASSIC:Chains That Bind	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(81919),	-- CLASSIC:Brought to Heel	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(81951),	-- CLASSIC:The Liminal and the Arcane	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(81960),	-- CLASSIC:Clarifying Air	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(81961),	-- TBC:	 WOTLK:	 CATA:	 MOP:
@@ -865,7 +850,6 @@ q(82075),	-- CLASSIC:Answering Earth's Call	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(82076),	-- CLASSIC:Answering Water's Call	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(82081),	-- 	 CLASSIC:A Broken Ritual	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(82083),	-- 	 CLASSIC:A Broken Ritual	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(82084),	-- CLASSIC:A Lesson in Literacy	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(82089),	-- CLASSIC:Master of Transmutation	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(82090),	-- CLASSIC:Mixology For Fun and Profit	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(82091),	-- TBC:	 WOTLK:	 CATA:	 MOP:
@@ -915,11 +899,8 @@ q(83756),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(83808),	-- 	 CLASSIC:In a Bind	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(83822),	-- 	 CLASSIC:The Fallen Knight	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(83823),	-- CLASSIC:A Lesson in Violence	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(83934),	-- 	 CLASSIC:Show Me The Money!	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(83935),	-- 	 CLASSIC:Clearing the Path	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(83936),	-- 	 CLASSIC:Dalton's Quest	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(83937),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(83938),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(83939),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(83959),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(83960),	-- TBC:	 WOTLK:	 CATA:	 MOP:
@@ -947,14 +928,7 @@ q(84017),	-- CLASSIC:A Time to Kill	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84124),	-- CLASSIC:Legacy of Valor	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84125),	-- CLASSIC:Close Enough To Touch	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84126),	-- CLASSIC:Finish the Fight	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84135),	-- CLASSIC:Beach Bot	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84136),	-- CLASSIC:The Beast Master of Moonglade	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84137),	-- CLASSIC:Mechanical Romance	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84138),	-- CLASSIC:Frosty Favors	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84146),	-- CLASSIC:Red Bag Blues	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84211),	-- CLASSIC:Poacher's Den	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84212),	-- CLASSIC:Bookin' it Back	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84213),	-- CLASSIC:Rift Away	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84235),	-- CLASSIC:Dive! Dive!	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84238),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(84317),	-- CLASSIC:Infinite Midnight	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1183,9 +1157,6 @@ q(86443),	-- CLASSIC:The Nightmare Manifests	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(86444),	-- CLASSIC:The Only Prescription	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(86445),	-- CLASSIC:The Wrath of Neptulon	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(86449),	-- CLASSIC:Treasure of the Timeless One	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86577),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86611),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86612),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(86670),	-- CLASSIC:The Savior of Kalimdor	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(86673),	-- CLASSIC:The Fall of Ossirian	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(86674),	-- CLASSIC:The Perfect Poison	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1193,22 +1164,6 @@ q(86679),	-- 	 CLASSIC:Shrouded in Nightmare	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(86680),	-- 	 CLASSIC:Waking Legends	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(86724),	-- CLASSIC:Dust to Dust	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(86725),	-- CLASSIC:Dust to Dust	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86746),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86752),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86777),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86791),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86792),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86796),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86797),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86798),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86799),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86804),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86812),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86813),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86814),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86925),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86926),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(86927),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(86964),	-- 	 CLASSIC:For Gold and Glory!	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(86965),	-- 	 CLASSIC:No Ordinary Shadows	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(86966),	-- 	 CLASSIC:Seeking Survivors	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1218,8 +1173,6 @@ q(86969),	-- 	 CLASSIC:The Hypothesis	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(86970),	-- 	 CLASSIC:Testing Our Hypothesis	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(86971),	-- CLASSIC:Curious Karazhan Curios!	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(87283),	-- CLASSIC:The Violet Satchel	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(87295),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(87346),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(87360),	-- CLASSIC:The Fall of Kel'Thuzad	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(87361),	-- CLASSIC:Laid to Rest	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(87362),	-- CLASSIC:Hope Begins in the Dark	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1237,11 +1190,8 @@ q(87441),	-- CLASSIC:Atiesh, Greatstaff of the Guardian	 TBC:	 WOTLK:	 CATA:	 MO
 q(87442),	-- CLASSIC:Atiesh, Greatstaff of the Guardian	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(87443),	-- CLASSIC:Atiesh, Greatstaff of the Guardian	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(87444),	-- CLASSIC:Atiesh, Greatstaff of the Guardian	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(87451),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(87459),	-- CLASSIC:Scarlet Activities	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(87492),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(87493),	-- CLASSIC:Unrest at Tyr's Hand	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(87494),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(87497),	-- CLASSIC:The Schism	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(87498),	-- CLASSIC:The Scarlet Reclamation	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(87502),	-- CLASSIC:Gathering Intelligence	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1267,37 +1217,23 @@ q(88762),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(88763),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(88764),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(88765),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(88807),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(88809),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(88812),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(88813),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(88821),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(88822),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(88857),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(88884),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(88917),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(88940),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(88943),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(88944),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(88968),	-- CLASSIC:The Lord of Blackrock	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(88969),	-- CLASSIC:The Lord of Blackrock	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(89001),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89006),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89007),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89008),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89009),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89010),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89014),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(89015),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(89037),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(89038),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(89053),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89058),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89059),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89224),	-- CLASSIC:Food Shortage	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89225),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89226),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(89228),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89229),	-- CLASSIC:The Right Path	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89232),	-- CLASSIC:The First Step	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89234),	-- CLASSIC:A Personal Matter	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1362,7 +1298,6 @@ q(89449),	-- CLASSIC:The Radiant Forge	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89451),	-- CLASSIC:Journey To Moonglade	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89462),	-- CLASSIC:The Druid of the Talon	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89463),	-- CLASSIC:Nondisclosure Arguement	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(89470),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89471),	-- CLASSIC:Goblin Tinkering	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89473),	-- CLASSIC:The Well of Eternity	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(89474),	-- CLASSIC:Forgiveness	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1386,7 +1321,6 @@ q(90107),	-- CLASSIC:The Blade Reformed	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(90116),	-- 	 CLASSIC:Holy Threads	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(90117),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(90120),	-- 	 CLASSIC:Red is Not Dead	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(90487),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(90506),	-- CLASSIC:Take Their Breath Away	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(90507),	-- CLASSIC:Logistics Challenges	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(90508),	-- CLASSIC:As The Crow Flies	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1413,90 +1347,21 @@ q(90625),	-- CLASSIC:On Dreaded Wings	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(90626),	-- CLASSIC:Sinew of Light	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(90627),	-- CLASSIC:Crafty the Crafter	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(90629),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(90647),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(90702),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(90756),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(90758),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(90789),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(90854),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(90865),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(91354),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(91488),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91497),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(91498),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(91499),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91500),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91531),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91538),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91547),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91548),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91564),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91568),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91569),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(91609),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91610),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91611),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91685),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91688),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91696),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91697),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91698),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91734),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91735),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91737),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91754),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91755),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(91760),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(91762),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91770),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91794),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91877),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91881),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91883),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(91917),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91923),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(91952),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92008),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92009),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92011),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92014),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92015),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92016),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92017),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92020),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92064),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92065),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92066),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92068),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92069),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92070),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92094),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92100),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92101),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92102),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92111),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92147),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92169),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92171),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92189),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92317),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92328),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92329),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92335),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92343),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92344),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92345),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92346),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92433),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92446),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92449),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92480),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92490),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92500),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92525),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92526),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92527),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92533),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92543),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92545),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92548),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1505,160 +1370,54 @@ q(92561),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92562),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92575),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92590),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92591),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92592),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92593),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92594),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92609),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92612),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92639),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92702),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92726),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92822),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92833),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92842),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92859),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92878),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92908),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92912),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92913),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92941),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92942),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(92956),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92959),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(92960),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93014),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93015),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93030),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93054),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93123),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93126),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93127),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93156),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93163),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93166),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93167),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93173),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93197),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93269),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93314),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93316),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93341),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93362),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93383),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93404),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93406),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93407),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93422),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93444),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93450),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93451),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93460),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93510),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93521),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93546),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93547),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93551),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93567),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93568),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93572),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93574),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93580),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93584),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93594),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93601),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93604),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93606),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93609),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93615),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93617),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93653),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93654),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93655),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93656),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93657),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93658),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93659),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93660),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93661),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93662),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93679),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93684),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93685),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93732),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93733),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93747),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93759),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93773),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93825),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93826),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93827),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93828),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93830),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93831),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93832),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93833),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93834),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93844),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93845),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93846),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93847),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93848),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93854),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93894),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93900),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93952),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(94049),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(94405),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(94406),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(94407),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(94479),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(94504),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(94559),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(94782),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(94832),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(94898),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(94948),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(94971),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95006),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95025),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95026),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95027),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95032),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95056),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95107),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95108),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95143),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95181),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95194),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95196),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95198),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95218),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95248),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95262),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95263),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95264),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95273),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95283),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95284),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95285),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95309),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95316),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95317),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95318),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95319),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95320),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95331),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95351),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95365),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95377),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95378),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95379),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95380),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95385),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95419),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95454),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95483),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95497),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95498),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95499),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1671,93 +1430,41 @@ q(95505),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95506),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95512),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95544),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95555),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95556),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95557),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95560),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95568),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95569),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95570),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95586),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95588),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95599),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95611),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95726),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95730),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95736),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95738),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95739),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95751),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95753),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95766),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95769),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95790),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95793),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95820),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95821),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95924),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95925),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95926),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95928),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95950),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(95955),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95977),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95978),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95980),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(95993),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96003),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96020),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96025),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96027),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96028),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96060),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96062),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96064),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96065),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96075),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96076),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96077),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96078),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96079),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96087),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96088),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96131),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96132),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96133),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96134),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96145),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96185),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96186),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96187),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96188),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96189),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96190),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96209),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96247),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96248),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96249),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96250),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96251),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96252),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96255),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96256),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96257),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96258),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96262),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96263),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96265),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96266),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96296),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96301),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96302),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96303),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96321),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96322),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96328),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96332),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96334),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96335),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96337),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96340),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96341),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96342),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1767,11 +1474,6 @@ q(96351),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96366),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96367),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96368),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96369),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96376),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96377),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96379),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96381),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96384),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96385),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96386),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1796,135 +1498,34 @@ q(96422),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96423),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96424),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96425),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96435),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96437),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96438),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96449),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96452),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96476),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96477),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96494),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96524),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96526),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96529),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96530),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96531),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96550),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96558),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96559),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96561),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96603),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96616),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96622),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96653),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96654),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96666),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96674),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96676),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96735),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96769),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96775),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96776),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96796),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96799),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96811),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96812),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96828),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96830),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96833),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96912),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96913),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96914),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96916),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96917),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96919),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96920),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96930),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96931),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96939),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96957),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96959),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96964),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96971),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96978),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96979),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96983),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96991),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96992),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96998),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96999),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97000),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97001),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97006),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97007),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97009),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97010),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97022),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97049),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97078),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97119),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97168),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97169),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97173),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97174),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97175),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97176),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97177),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97178),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97179),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97180),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97182),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97183),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97184),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97185),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97186),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97196),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97197),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97198),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97235),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97252),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97264),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97266),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97268),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97269),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97270),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97272),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97273),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97319),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97327),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97378),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97386),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97403),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97404),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97405),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97411),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97412),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97413),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97414),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97447),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97448),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97449),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97450),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97453),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97486),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97487),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97488),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97489),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97490),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97663),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97821),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97883),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97986),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97987),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97988),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(98109),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(98192),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(98203),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(98205),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(98215),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(98225),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(98231),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(98325),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(98395),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(98426),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(98465),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1935,11 +1536,9 @@ q(98469),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(98470),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(98472),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(98520),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(98830),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(98916),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(98917),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(98918),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(98919),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(99043),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(99045),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(99054),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1951,29 +1550,6 @@ q(99065),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(99066),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(99067),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(99068),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99187),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99193),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99198),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99199),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99201),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99202),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99203),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99204),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99205),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99206),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99207),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99208),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99209),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99210),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99211),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99212),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99213),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99214),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99215),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99216),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99217),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99218),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99233),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(99234),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 1.60.1.70170
 q(99344),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1983,7 +1559,6 @@ q(99367),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 1.60.1.70425
 q(99600),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(99602),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(99670),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 1.60.1.70450
 q(90930),	-- CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(99470),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
