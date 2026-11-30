@@ -11636,6 +11636,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[148503] = {
 		readable = "Fire Plume Ridge Hot Spot",
+		model = 189218,
 		icon = 135805,
 		ignorewowhead = true,
 		text = {
@@ -14889,6 +14890,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[174792] = {
 		readable = "Gorishi Silithid Crystal",
+		model = 202483,
 		ignorewowhead = true,
 		text = {
 			en = "Gorishi Silithid Crystal",
@@ -19178,6 +19180,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[177525] = {
 		readable = "Moonkin Stone",
+		model = 198951,
 		text = {
 			en = "Moonkin Stone",
 			es = "Piedra de lechúcico lunar",
@@ -307654,6 +307657,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[406918] = {
 		readable = "Messenger Bag",
+		model = 198990,
 		text = {
 			en = "Messenger Bag",
 			es = "Bolsa de mensajero",
@@ -308877,6 +308881,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[409315] = {
 		readable = "Shattered Orb",
+		model = 4614116,
 		text = {
 			en = "Shattered Orb",
 			de = "Zerschmetterte Kugel",
@@ -310388,6 +310393,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[413699] = {
 		readable = "Large Nest",
+		model = 199452,
 		text = {
 			en = "Large Nest",
 			de = "Großes Nest",
@@ -311562,6 +311568,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[421526] = {
 		readable = "Research Notes",
+		model = 198453,
 		text = {
 			en = "Research Notes",
 			mx = "Notas de investigación",
@@ -311978,6 +311985,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[423895] = {
 		readable = "Scrolls",
+		model = 198455,
 		text = {
 			en = "Scrolls",
 			es = "Pergaminos",
@@ -311994,6 +312002,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[423896] = {
 		readable = "Manual",
+		model = 200911,
 		text = {
 			en = "Manual",
 			es = "Manual",
@@ -312010,6 +312019,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[423897] = {
 		readable = "Scrolls",
+		model = 198453,
 		text = {
 			en = "Scrolls",
 			es = "Pergaminos",
@@ -312026,6 +312036,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[423898] = {
 		readable = "Mysterious Book",
+		model = 198028,
 		text = {
 			en = "Mysterious Book",
 			es = "Libro misterioso",
@@ -312042,6 +312053,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[423899] = {
 		readable = "Scrolls",
+		model = 198454,
 		text = {
 			en = "Scrolls",
 			es = "Pergaminos",
@@ -312057,6 +312069,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[423900] = {
 		readable = "Waterlogged Book",
+		model = 198029,
 		text = {
 			en = "Waterlogged Book",
 			es = "Libro empapado",
@@ -312189,6 +312202,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[424002] = {
 		readable = "Kurzen Supply Crate",
+		model = 200960,
 		text = {
 			en = "Kurzen Supply Crate",
 			es = "Cajón de suministros Kurzen",
@@ -314581,6 +314595,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[441247] = {
 		readable = "Book",
+		model = 198026,
 		text = {
 			en = "Book",
 			es = "Libro",
@@ -314596,6 +314611,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[441248] = {
 		readable = "Book",
+		model = 198022,
 		text = {
 			en = "Book",
 			de = "Buch",
@@ -314607,6 +314623,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[441250] = {
 		readable = "Book",
+		model = 198022,
 		text = {
 			en = "Book",
 			es = "Libro",
@@ -314622,6 +314639,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[441251] = {
 		readable = "Book",
+		model = 198016,
 		text = {
 			en = "Book",
 			mx = "Libro",
@@ -314637,6 +314655,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[441252] = {
 		readable = "Book",
+		model = 198036,
 		text = {
 			en = "Book",
 			es = "Libro",
@@ -314650,6 +314669,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[441253] = {
 		readable = "Book",
+		model = 198036,
 		text = {
 			en = "Book",
 			es = "Libro",
@@ -314666,6 +314686,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[441254] = {
 		readable = "Book",
+		model = 198036,
 		text = {
 			en = "Book",
 			es = "Libro",
@@ -315176,6 +315197,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[442688] = {
 		readable = "Old Crate",
+		model = 198167,
 		text = {
 			en = "Old Crate",
 		},
@@ -320931,6 +320953,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[456682] = {
 		readable = "Half-Buried Mech",
+		model = 197718,
 		text = {
 			en = "Half-Buried Mech",
 			de = "Halbvergrabener Mech",
@@ -321637,6 +321660,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[457387] = {
 		readable = "Dwarven Heirloom",
+		model = 190914,
 		ignorewowhead = true,
 		text = {
 			en = "Dwarven Heirloom",
@@ -321808,6 +321832,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[463206] = {
 		readable = "Book",
+		model = 198022,
 		text = {
 			en = "Book",
 			mx = "Libro",
@@ -321823,6 +321848,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[463207] = {
 		readable = "Book",
+		model = 198027,
 		text = {
 			en = "Book",
 			mx = "Libro",
@@ -321838,6 +321864,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[463208] = {
 		readable = "Book",
+		model = 198028,
 		text = {
 			en = "Book",
 			mx = "Libro",
@@ -321853,6 +321880,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[463209] = {
 		readable = "Book",
+		model = 198046,
 		text = {
 			en = "Book",
 			es = "Libro",
@@ -321869,6 +321897,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[463211] = {
 		readable = "Book",
+		model = 198032,
 		text = {
 			en = "Book",
 			mx = "Libro",
@@ -321882,6 +321911,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[463212] = {
 		readable = "Book",
+		model = 198031,
 		text = {
 			en = "Book",
 			mx = "Libro",
@@ -321896,6 +321926,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[463213] = {
 		readable = "Book",
+		model = 198046,
 		text = {
 			en = "Book",
 			mx = "Libro",
@@ -321911,6 +321942,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[463214] = {
 		readable = "Book",
+		model = 198035,
 		text = {
 			en = "Book",
 			es = "Libro",
@@ -327640,6 +327672,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[506307] = {
 		readable = "Legashi Cauldron",
+		model = 198100,
 		text = {
 			en = "Legashi Cauldron",
 			de = "Kessel der Legashi",
@@ -329744,6 +329777,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[524260] = {
 		readable = "Highborne Tablet",
+		model = 200640,
 		text = {
 			en = "Highborne Tablet",
 			de = "Tafel der Hochgeborenen",
@@ -329756,6 +329790,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[524284] = {
 		readable = "Highborne Tablet",
+		model = 200640,
 		text = {
 			en = "Highborne Tablet",
 			de = "Tafel der Hochgeborenen",
@@ -329768,6 +329803,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[524298] = {
 		readable = "Highborne Tablet",
+		model = 200640,
 		text = {
 			en = "Highborne Tablet",
 			de = "Tafel der Hochgeborenen",
@@ -329812,6 +329848,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[524759] = {
 		readable = "Sesspira's Hoard",
+		model = 200953,
 		text = {
 			en = "Sesspira's Hoard",
 			de = "Sesspiras Schatz",
@@ -331868,6 +331905,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[527828] = {
 		readable = "Saria's Knapsack",
+		model = 200442,
 		text = {
 			en = "Saria's Knapsack",
 			de = "Sarias Wandererknappsack",
@@ -334644,6 +334682,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[556670] = {
 		readable = "WANTED",
+		model = 199424,
 		icon = 134939,
 		text = {
 			en = "WANTED",
@@ -335173,6 +335212,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[562105] = {
 		readable = "Waterlogged Axe",
+		model = 200391,
 		text = {
 			en = "Waterlogged Axe",
 			es = "Hacha empapada",
@@ -335441,6 +335481,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[566037] = {
 		readable = "Charred Remains",
+		model = 4690423,
 		text = {
 			en = "Charred Remains",
 			mx = "Restos carbonizados",
@@ -339749,6 +339790,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[576179] = {
 		readable = "Supply Cache",
+		model = 878854,
 		text = {
 			en = "Supply Cache",
 			es = "Cajón de provisiones",
@@ -340185,6 +340227,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[578937] = {
 		readable = "Ripe Stormapple",
+		model = 324948,
 		text = {
 			en = "Ripe Stormapple",
 		},
@@ -340225,6 +340268,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[578959] = {
 		readable = "Flutterfly Dust",
+		model = 533089,
 		text = {
 			en = "Flutterfly Dust",
 		},
@@ -340692,6 +340736,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[580100] = {
 		readable = "Conqueror's Helm",
+		model = 3718228,
 		text = {
 			en = "Conqueror's Helm",
 			de = "Helm des Eroberers",
@@ -340729,6 +340774,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[581822] = {
 		readable = "Bloodstained Satchel",
+		model = 878854,
 		text = {
 			en = "Bloodstained Satchel",
 			de = "Blutbefleckter Beutel",
@@ -340863,6 +340909,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[582187] = {
 		readable = "Petrified Tree",
+		model = 189571,
 		text = {
 			en = "Petrified Tree",
 			de = "Versteinerter Baum",
@@ -341348,6 +341395,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[587299] = {
 		readable = "Tear of Theradras",
+		model = 190809,
 		text = {
 			en = "Tear of Theradras",
 			it = "Tear of Theradras",
@@ -341689,6 +341737,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[610954] = {
 		readable = "Bounty Available: Vulgara the Insatiable!",
+		model = 8172756,
 		text = {
 			en = "Bounty Available: Vulgara the Insatiable!",
 			es = "Recompensa disponible: ¡Vulgara el Insaciable!",
@@ -342045,6 +342094,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[613238] = {
 		readable = "Zephyrseed Cone",
+		model = 1131677,
 		text = {
 			en = "Zephyrseed Cone",
 		},
@@ -342156,6 +342206,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[613286] = {
 		readable = "Raw Windstone",
+		model = 8172752,
 		ignorewowhead = true,
 		text = {
 			en = "Raw Windstone",
@@ -342741,6 +342792,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[614679] = {
 		readable = "Crest of Lordaeron",
+		model = 5835628,
 		text = {
 			en = "Crest of Lordaeron",
 			es = "Blasón de Lordaeron",
@@ -343019,6 +343071,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[616907] = {
 		readable = "Windstone",
+		model = 8172752,
 		text = {
 			en = "Windstone",
 		},
@@ -343223,6 +343276,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[617674] = {
 		readable = "Arvensus Shadowsong",
+		model = 1100087,
 		text = {
 			en = "Arvensus Shadowsong",
 			es = "Arvensus Cantosombrío",
@@ -343236,6 +343290,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[617675] = {
 		readable = "Raani Windgazer",
+		model = 1100087,
 		text = {
 			en = "Raani Windgazer",
 			es = "Raani Observaviento",
@@ -343266,12 +343321,14 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[617704] = {
 		readable = "Bloody Note",
+		model = 203402,
 		text = {
 			en = "Bloody Note",
 		},
 	},
 	[617839] = {
 		readable = "Hippogryph Down",
+		model = 199704,
 		text = {
 			en = "Hippogryph Down",
 			es = "Hipogrifo caído",
@@ -344046,6 +344103,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[618822] = {
 		readable = "Ancient Sword",
+		model = 7581840,
 		text = {
 			en = "Ancient Sword",
 			es = "Espada antigua",
@@ -344108,6 +344166,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[619450] = {
 		readable = "Lady's Tear Moss",
+		model = 1115597,
 		text = {
 			en = "Lady's Tear Moss",
 		},
@@ -345042,6 +345101,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[623295] = {
 		readable = "Abandonded Belongings",
+		model = 950862,
 		text = {
 			en = "Abandonded Belongings",
 		},
@@ -345354,6 +345414,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[629065] = {
 		readable = "Enchanted Silver Ingot",
+		model = 199863,
 		text = {
 			en = "Enchanted Silver Ingot",
 			de = "Verzauberter Silberbarren",
@@ -345437,6 +345498,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[629596] = {
 		readable = "Snowdrift",
+		model = 196993,
 		ignorewowhead = true,
 		text = {
 			en = "Snowdrift",
@@ -345460,6 +345522,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[629761] = {
 		readable = "Painted Hide",
+		model = 197200,
 		text = {
 			en = "Painted Hide",
 			de = "Bemalter Balg",
@@ -345502,6 +345565,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[630871] = {
 		readable = "Bottle",
+		model = 304791,
 		text = {
 			en = "Bottle",
 			es = "Botella",
@@ -345514,6 +345578,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[630885] = {
 		readable = "Bottle",
+		model = 304791,
 		text = {
 			en = "Bottle",
 			es = "Botella",
@@ -345811,6 +345876,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[640104] = {
 		readable = "Sprung Trap",
+		model = 200890,
 		text = {
 			en = "Sprung Trap",
 			es = "Trampa activada",
@@ -345976,6 +346042,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[642517] = {
 		readable = "Burned Memorial Candle",
+		model = 199812,
 		text = {
 			en = "Burned Memorial Candle",
 			de = "Heruntergebrannte Gedenkkerze",
@@ -346012,6 +346079,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[642943] = {
 		readable = "The First Tablet of I'lalai",
+		model = 511906,
 		text = {
 			en = "The First Tablet of I'lalai",
 			de = "Die erste Schrifttafel von I'lalai",
@@ -346020,6 +346088,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[642944] = {
 		readable = "The Second Tablet of I'lalai",
+		model = 511906,
 		text = {
 			en = "The Second Tablet of I'lalai",
 			de = "Die zweite Schrifttafel von I'lalai",
@@ -346028,6 +346097,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[642945] = {
 		readable = "The Third Tablet of I'lalai",
+		model = 511906,
 		text = {
 			en = "The Third Tablet of I'lalai",
 			de = "Die dritte Schrifttafel von I'lalai",
@@ -346036,6 +346106,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[642946] = {
 		readable = "The Fourth Tablet of I'lalai",
+		model = 511906,
 		text = {
 			en = "The Fourth Tablet of I'lalai",
 			de = "Die vierte Schrifttafel von I'lalai",
@@ -346158,6 +346229,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[645153] = {
 		readable = "Offering Stone",
+		model = 189280,
 		text = {
 			en = "Offering Stone",
 			es = "Piedra de ofrendas",
@@ -346537,6 +346609,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[649374] = {
 		readable = "Vibrant Flower",
+		model = 201872,
 		text = {
 			en = "Vibrant Flower",
 			es = "Flor vibrante",
@@ -346715,6 +346788,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[650234] = {
 		readable = "Loose Cog",
+		model = 203234,
 		text = {
 			en = "Loose Cog",
 			de = "Lockeres Zahnrad",
@@ -348820,6 +348894,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[650929] = {
 		readable = "The Lost Magic of the Runemasters",
+		model = 198028,
 		text = {
 			en = "The Lost Magic of the Runemasters",
 			it = "The Lost Magic of the Runemasters",
@@ -348877,6 +348952,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[651262] = {
 		readable = "Unmarked Grave",
+		model = 189528,
 		text = {
 			en = "Unmarked Grave",
 			de = "Nicht gekennzeichnetes Grab",
@@ -348889,6 +348965,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[651409] = {
 		readable = "Corrupted Growth",
+		model = 202013,
 		text = {
 			en = "Corrupted Growth",
 			de = "Verderbter Auswuchs",
@@ -348942,6 +349019,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[652449] = {
 		readable = "Bone Pile",
+		model = 511490,
 		text = {
 			en = "Bone Pile",
 			de = "Knochenhaufen",
@@ -349096,6 +349174,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[654121] = {
 		readable = "Embroidered Scabbard",
+		model = 4569801,
 		text = {
 			en = "Embroidered Scabbard",
 			de = "Geschmückte Waffenscheide",
@@ -349226,6 +349305,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[654846] = {
 		readable = "Lost Journal",
+		model = 125512,
 		text = {
 			en = "Lost Journal",
 			es = "Diario perdido",
@@ -349240,6 +349320,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[654925] = {
 		readable = "Lost Journal",
+		model = 198040,
 		text = {
 			en = "Lost Journal",
 			es = "Diario perdido",
@@ -349665,6 +349746,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[656157] = {
 		readable = "Syndicate Footlocker",
+		model = 196989,
 		text = {
 			en = "Syndicate Footlocker",
 			de = "Schließkiste des Syndikats",
@@ -349688,6 +349770,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[656177] = {
 		readable = "Prickly Pear Fruit",
+		model = 201766,
 		text = {
 			en = "Prickly Pear Fruit",
 			es = "Fruto pera espinosa",
@@ -349703,6 +349786,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[656180] = {
 		readable = "Raider's Bow",
+		model = 200243,
 		text = {
 			en = "Raider's Bow",
 			es = "Arco de asaltante",
@@ -349717,6 +349801,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[656181] = {
 		readable = "Raider's Battleaxe",
+		model = 199430,
 		text = {
 			en = "Raider's Battleaxe",
 			es = "Hacha de batalla de asaltante",
@@ -349731,6 +349816,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[656182] = {
 		readable = "Raider's Shield",
+		model = 199254,
 		text = {
 			en = "Raider's Shield",
 			es = "Escudo de asaltante",
@@ -349753,6 +349839,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[656366] = {
 		readable = "Naxxramas Crystal Fragment",
+		model = 3067409,
 		text = {
 			en = "Naxxramas Crystal Fragment",
 			es = "Fragmento de cristal de Naxxramas",
@@ -349829,6 +349916,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[656405] = {
 		readable = "Anastasia's Stash",
+		model = 196982,
 		text = {
 			en = "Anastasia's Stash",
 			de = "Anastasias Versteck",
@@ -349874,6 +349962,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[656786] = {
 		readable = "Troll Remains",
+		model = 199681,
 		text = {
 			en = "Troll Remains",
 			de = "Trollüberreste",
@@ -349896,6 +349985,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[656815] = {
 		readable = "Old Wardrobe",
+		model = 198634,
 		text = {
 			en = "Old Wardrobe",
 			de = "Alter Kleiderschrank",
@@ -350869,6 +350959,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[660647] = {
 		readable = "Forgotten Loa Idol",
+		model = 200629,
 		text = {
 			en = "Forgotten Loa Idol",
 			mx = "Ídolo loa olvidado",
@@ -350889,6 +350980,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[660729] = {
 		readable = "The Forsaken Ally",
+		model = 200914,
 		ignorewowhead = true,
 		text = {
 			en = "The Forsaken Ally",
@@ -350912,6 +351004,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[660732] = {
 		readable = "Cycles of Morality",
+		model = 200910,
 		ignorewowhead = true,
 		text = {
 			en = "Cycles of Morality",
@@ -350919,6 +351012,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[660739] = {
 		readable = "Ritual Fire",
+		model = 198197,
 		text = {
 			en = "Ritual Fire",
 			es = "Fuego ritual",
@@ -350932,6 +351026,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[660930] = {
 		readable = "Pile of Complicated Parts",
+		model = 999889,
 		text = {
 			en = "Pile of Complicated Parts",
 			es = "Montón de piezas complicadas",
@@ -350968,6 +351063,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[661092] = {
 		readable = "Speargrass",
+		model = 201372,
 		text = {
 			en = "Speargrass",
 			es = "Apiácea",
@@ -350984,6 +351080,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[661093] = {
 		readable = "Cattail",
+		model = 189739,
 		text = {
 			en = "Cattail",
 			es = "Enea",
@@ -351014,6 +351111,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[661446] = {
 		readable = "Smooth Boulder",
+		model = 190103,
 		text = {
 			en = "Smooth Boulder",
 			es = "Roca suave",
@@ -351030,6 +351128,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[661448] = {
 		readable = "Smooth Boulder",
+		model = 201776,
 		text = {
 			en = "Smooth Boulder",
 			es = "Roca suave",
@@ -351046,6 +351145,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[661449] = {
 		readable = "Smooth Boulder",
+		model = 347915,
 		text = {
 			en = "Smooth Boulder",
 			es = "Roca suave",
@@ -351062,6 +351162,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[661516] = {
 		readable = "Thoroughly Scavenged Supplies",
+		model = 199103,
 		text = {
 			en = "Thoroughly Scavenged Supplies",
 			de = "Gründlich geplünderte Vorräte",
@@ -351070,6 +351171,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[661518] = {
 		readable = "Stolen Shipment",
+		model = 199100,
 		text = {
 			en = "Stolen Shipment",
 		},
@@ -351092,6 +351194,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[661778] = {
 		readable = "Statue of Malorne",
+		model = 392574,
 		text = {
 			en = "Statue of Malorne",
 			es = "Estatua de Malorne",
@@ -351108,6 +351211,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[664122] = {
 		readable = "Gozwin's Mechanic's Log",
+		model = 200910,
 		ignorewowhead = true,
 		text = {
 			en = "Gozwin's Mechanic's Log",
@@ -351130,6 +351234,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[665282] = {
 		readable = "Excavation Tools",
+		model = 189834,
 		text = {
 			en = "Excavation Tools",
 			es = "Herramientas de excavación",
@@ -351141,6 +351246,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[665289] = {
 		readable = "Discarded Fishing Toolbox",
+		model = 197617,
 		text = {
 			en = "Discarded Fishing Toolbox",
 			es = "Caja de herramientas de pesca abandonada",
@@ -351152,6 +351258,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[665373] = {
 		readable = "Incense Burner",
+		model = 195324,
 		text = {
 			en = "Incense Burner",
 			es = "Quemador de incienso",
@@ -351183,6 +351290,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[667362] = {
 		readable = "Mirkweed",
+		model = 189434,
 		text = {
 			en = "Mirkweed",
 			es = "Hierbaoscura",
@@ -351229,6 +351337,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[667674] = {
 		readable = "Explorers' League Supplies",
+		model = 194994,
 		text = {
 			en = "Explorers' League Supplies",
 			de = "Vorräte der Forscherliga",
@@ -351240,6 +351349,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[667676] = {
 		readable = "Pristine Mattock",
+		model = 166560,
 		text = {
 			en = "Pristine Mattock",
 			de = "Makellose Kreuzhacke",
@@ -351247,12 +351357,14 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[667686] = {
 		readable = "Packaged Tonics",
+		model = 197621,
 		text = {
 			en = "Packaged Tonics",
 		},
 	},
 	[668003] = {
 		readable = "Etched Stone",
+		model = 202941,
 		text = {
 			en = "Etched Stone",
 			es = "Piedra con grabados",
@@ -351269,6 +351381,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[668004] = {
 		readable = "Etched Stone",
+		model = 202944,
 		text = {
 			en = "Etched Stone",
 			es = "Piedra con grabados",
@@ -351299,6 +351412,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[668482] = {
 		readable = "Gnarlpine Totem",
+		model = 202018,
 		text = {
 			en = "Gnarlpine Totem",
 			es = "Tótem Tuercepinos",
@@ -351313,6 +351427,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[668493] = {
 		readable = "Gnarlpine Totem",
+		model = 202019,
 		text = {
 			en = "Gnarlpine Totem",
 			es = "Tótem Tuercepinos",
@@ -351515,6 +351630,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[669115] = {
 		readable = "Lost Gryphon Egg",
+		model = 661112,
 		text = {
 			en = "Lost Gryphon Egg",
 			de = "Verlorenes Greifenei",
@@ -351522,6 +351638,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[669176] = {
 		readable = "Gleaming Crescent Pendant",
+		model = 190057,
 		text = {
 			en = "Gleaming Crescent Pendant",
 			mx = "Colgante curvo resplandeciente",
@@ -351659,6 +351776,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[670348] = {
 		readable = "Homebrew Hops",
+		model = 190015,
 		text = {
 			en = "Homebrew Hops",
 			de = "Selbstgezogener Hopfen",
@@ -351670,6 +351788,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[670771] = {
 		readable = "Khaz Modan Timber",
+		model = 342320,
 		text = {
 			en = "Khaz Modan Timber",
 			es = "Madera de Khaz Modan",
@@ -351683,6 +351802,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[670774] = {
 		readable = "Khaz Modan Iron",
+		model = 199872,
 		text = {
 			en = "Khaz Modan Iron",
 			es = "Hierro de Khaz Modan",
@@ -351696,6 +351816,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[670962] = {
 		readable = "Nord'el",
+		model = 344262,
 		text = {
 			en = "Nord'el",
 			es = "Nord'el",
@@ -351709,6 +351830,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[671148] = {
 		readable = "Shed Dark Dragonscale",
+		model = 142940,
 		text = {
 			en = "Shed Dark Dragonscale",
 			de = "Abgeworfene dunkle Drachenschuppe",
@@ -351723,6 +351845,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[671154] = {
 		readable = "Dry Branch",
+		model = 147557,
 		text = {
 			en = "Dry Branch",
 			es = "Rama seca",
@@ -351739,6 +351862,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[671481] = {
 		readable = "Attack Plan: Menethil Harbor",
+		model = 198457,
 		text = {
 			en = "Attack Plan: Menethil Harbor",
 			es = "Plan de ataque: Puerto de Menethil",
@@ -351752,6 +351876,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[671483] = {
 		readable = "Attack Plan: Southshore",
+		model = 198457,
 		text = {
 			en = "Attack Plan: Southshore",
 			es = "Plan de ataque: Costasur",
@@ -351765,6 +351890,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[671486] = {
 		readable = "Attack Plan: Thelsamar",
+		model = 198457,
 		text = {
 			en = "Attack Plan: Thelsamar",
 			es = "Plan de ataque: Thelsamar",
@@ -351778,6 +351904,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[671487] = {
 		readable = "Attack Plan: Ironforge",
+		model = 198457,
 		text = {
 			en = "Attack Plan: Ironforge",
 			es = "Plan de ataque: Forjaz",
@@ -351841,6 +351968,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[671518] = {
 		readable = "Tattered Spellbook",
+		model = 200909,
 		text = {
 			en = "Tattered Spellbook",
 			es = "Libro de hechizos andrajoso",
@@ -351854,6 +351982,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[671644] = {
 		readable = "Wyrmtail",
+		model = 201087,
 		text = {
 			en = "Wyrmtail",
 			de = "Drachenwinde",
@@ -351874,6 +352003,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[671892] = {
 		readable = "Razormaw Eggs",
+		model = 199225,
 		text = {
 			en = "Razormaw Eggs",
 			es = "Huevos de Tajobuche",
@@ -351886,6 +352016,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[671931] = {
 		readable = "Razormaw Egg",
+		model = 199223,
 		text = {
 			en = "Razormaw Egg",
 			es = "Huevo de Tajobuche",
@@ -351898,6 +352029,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[672323] = {
 		readable = "Leyline Focus",
+		model = 125451,
 		text = {
 			en = "Leyline Focus",
 			es = "Foco de línea Ley",
@@ -351910,6 +352042,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[672330] = {
 		readable = "Dragonmaw Armaments",
+		model = 465187,
 		text = {
 			en = "Dragonmaw Armaments",
 			es = "Armamento Faucedraco",
@@ -351922,6 +352055,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[672334] = {
 		readable = "Dragonmaw Armaments",
+		model = 465187,
 		text = {
 			en = "Dragonmaw Armaments",
 			es = "Armamento Faucedraco",
@@ -351934,6 +352068,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[672336] = {
 		readable = "Dragonmaw Armaments",
+		model = 465188,
 		text = {
 			en = "Dragonmaw Armaments",
 			es = "Armamento Faucedraco",
@@ -351946,6 +352081,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[672337] = {
 		readable = "Dragonmaw Armaments",
+		model = 465189,
 		text = {
 			en = "Dragonmaw Armaments",
 			es = "Armamento Faucedraco",
@@ -351958,6 +352094,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[672508] = {
 		readable = "Flintfire's Shipment",
+		model = 198167,
 		ignorewowhead = true,
 		text = {
 			en = "Flintfire's Shipment",
@@ -351983,6 +352120,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[673085] = {
 		readable = "Tarantula Egg",
+		model = 200974,
 		text = {
 			en = "Tarantula Egg",
 			es = "Huevo de tarántula",
@@ -351995,6 +352133,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[673101] = {
 		readable = "Tarantula Egg",
+		model = 200974,
 		text = {
 			en = "Tarantula Egg",
 			es = "Huevo de tarántula",
@@ -352035,6 +352174,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[673206] = {
 		readable = "Stolen Explosives",
+		model = 197464,
 		text = {
 			en = "Stolen Explosives",
 			es = "Explosivos robados",
@@ -352053,6 +352193,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[673378] = {
 		readable = "Oracle Tree Bark",
+		model = 202044,
 		text = {
 			en = "Oracle Tree Bark",
 			es = "Corteza de árbol de oráculo",
@@ -352065,6 +352206,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[673384] = {
 		readable = "Water Barrel",
+		model = 199563,
 		ignorewowhead = true,
 		text = {
 			en = "Water Barrel",
@@ -352072,6 +352214,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[673385] = {
 		readable = "Grain Sack",
+		model = 199100,
 		ignorewowhead = true,
 		text = {
 			en = "Grain Sack",
@@ -352079,6 +352222,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[673390] = {
 		readable = "Weapon Rack",
+		model = 198636,
 		text = {
 			en = "Weapon Rack",
 			es = "Expositor de armas",
@@ -352090,6 +352234,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[673399] = {
 		readable = "Stolen Weapon",
+		model = 198662,
 		ignorewowhead = true,
 		text = {
 			en = "Stolen Weapon",
@@ -352120,6 +352265,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[673431] = {
 		readable = "Vine-Wrapped Scroll",
+		model = 146919,
 		text = {
 			en = "Vine-Wrapped Scroll",
 			mx = "Vine-Wrapped Scroll",
@@ -352133,6 +352279,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[673476] = {
 		readable = "Abandoned Training Weapon",
+		model = 200391,
 		text = {
 			en = "Abandoned Training Weapon",
 			es = "Arma de entrenamiento abandonada",
@@ -352149,6 +352296,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[673494] = {
 		readable = "Shredder Operation Instructions",
+		model = 198457,
 		text = {
 			en = "Shredder Operation Instructions",
 			es = "Instrucciones de manejo de trituradora",
@@ -352164,6 +352312,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[673496] = {
 		readable = "Barrens Operations Best Practices",
+		model = 198457,
 		text = {
 			en = "Barrens Operations Best Practices",
 			es = "Manual de buenas prácticas de las operaciones en Los Baldíos",
@@ -352179,6 +352328,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[673497] = {
 		readable = "One \"Gerenzo\", of Stonetalon",
+		model = 198457,
 		text = {
 			en = "One \"Gerenzo\", of Stonetalon",
 			es = "Un tal \"Gerenzo\" de Sierra Espolón",
@@ -352194,6 +352344,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[673515] = {
 		readable = "Memory of Valor",
+		model = 200901,
 		text = {
 			en = "Memory of Valor",
 			es = "Recuerdo de valor",
@@ -352267,6 +352418,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[674124] = {
 		readable = "Traveler's Cache",
+		model = 196988,
 		text = {
 			en = "Traveler's Cache",
 			de = "Truhe des Reisenden",
@@ -352276,6 +352428,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[674126] = {
 		readable = "Hidden Stash",
+		model = 362649,
 		text = {
 			en = "Hidden Stash",
 			de = "Versteckte Vorräte",
@@ -352303,6 +352456,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[676051] = {
 		readable = "Ancient Heirloom",
+		model = 3718234,
 		text = {
 			en = "Ancient Heirloom",
 			es = "Reliquia antigua",
@@ -352315,12 +352469,14 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[676059] = {
 		readable = "Ancient Hilt",
+		model = 7581840,
 		text = {
 			en = "Ancient Hilt",
 		},
 	},
 	[676349] = {
 		readable = "Narassin's Strongbox",
+		model = 446677,
 		text = {
 			en = "Narassin's Strongbox",
 			es = "Caja fuerte de Narassin",
@@ -352723,6 +352879,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[678585] = {
 		readable = "Essene's Waterskin",
+		model = 146919,
 		text = {
 			en = "Essene's Waterskin",
 			de = "Essenes Wasserschlauch",
@@ -352734,6 +352891,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[678590] = {
 		readable = "Essene's Spellbook",
+		model = 244162,
 		text = {
 			en = "Essene's Spellbook",
 			de = "Essenes Zauberbuch",
@@ -352745,6 +352903,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[687845] = {
 		readable = "Essene's Necklace",
+		model = 242727,
 		text = {
 			en = "Essene's Necklace",
 			de = "Essenes Halskette",
@@ -352782,6 +352941,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[693669] = {
 		readable = "Weapon Piece",
+		model = 366782,
 		text = {
 			en = "Weapon Piece",
 			mx = "Parte de arma",
@@ -352796,6 +352956,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[693670] = {
 		readable = "Strange Debris",
+		model = 355490,
 		text = {
 			en = "Strange Debris",
 			mx = "Escombros extraños",
@@ -352810,6 +352971,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[693674] = {
 		readable = "Abandoned Dagger",
+		model = 146313,
 		text = {
 			en = "Abandoned Dagger",
 			mx = "Daga abandonada",
@@ -352911,6 +353073,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[694855] = {
 		readable = "Overgrown Duskweed",
+		model = 195822,
 		text = {
 			en = "Overgrown Duskweed",
 			es = "Floraocaso frondoso",
@@ -352927,6 +353090,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[694895] = {
 		readable = "Glowing Crystal Fragment",
+		model = 3036644,
 		text = {
 			en = "Glowing Crystal Fragment",
 			es = "Fragmento de cristal resplandeciente",
@@ -352939,6 +353103,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[694934] = {
 		readable = "Fallen Log",
+		model = 201503,
 		text = {
 			en = "Fallen Log",
 			es = "Tronco caído",
@@ -352954,6 +353119,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[695222] = {
 		readable = "Coalbeard's Rifle",
+		model = 198262,
 		ignorewowhead = true,
 		text = {
 			en = "Coalbeard's Rifle",
@@ -352961,6 +353127,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[695223] = {
 		readable = "Sunhammer's Rifle",
+		model = 198262,
 		text = {
 			en = "Sunhammer's Rifle",
 			es = "Rifle de Martisol",
@@ -352975,6 +353142,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[695277] = {
 		readable = "Stoneanvil's Rifle",
+		model = 198262,
 		text = {
 			en = "Stoneanvil's Rifle",
 			es = "Rifle de Yunquepiedra",
@@ -356654,6 +356822,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[697118] = {
 		readable = "Windstone Formation",
+		model = 8172752,
 		text = {
 			en = "Windstone Formation",
 			es = "Formación de piedras de viento",
@@ -356673,6 +356842,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[701788] = {
 		readable = "Knife",
+		model = 146072,
 		text = {
 			en = "Knife",
 			es = "Cuchillo",
@@ -356724,6 +356894,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[706187] = {
 		readable = "Tear of Tilloa",
+		model = 198203,
 		text = {
 			en = "Tear of Tilloa",
 			it = "Tear of Tilloa",
@@ -356749,6 +356920,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[710894] = {
 		readable = "Bookshelf",
+		model = 198054,
 		text = {
 			en = "Bookshelf",
 			de = "Bücherregal",
