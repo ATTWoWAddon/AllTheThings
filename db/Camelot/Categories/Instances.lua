@@ -5022,7 +5022,6 @@ i(6470,{description="Can drop-, as well as be skinned from all deviates within t
 i(6471,{description="Can drop-, as well as be skinned from all deviates within the Wailing Caverns, although the droprate is low."})}),
 e(474,{npcID=3671,g={
 i(9739),
-s(161290,14159,{f=4,loc=47,lvl=17}),
 s(158158,5404,{b=1,f=5,loc=41,lvl=18}),
 s(160045,10412,{b=1,f=5,loc=45,lvl=16}),
 i(273088,{awp=16001,b=1,f=51,lvl=17}),

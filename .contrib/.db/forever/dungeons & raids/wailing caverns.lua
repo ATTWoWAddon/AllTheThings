@@ -210,7 +210,6 @@ instanceroot(240, {	-- Wailing Caverns
 			creatureID = 3671,
 			groups = {
 				i(9739),	-- Gem of Anacondra
-				i(14159),	-- Pagan Shoes
 				i(5404),	-- Serpent's Shoulders
 				i(10412),	-- Belt of the Fang
 				i(273088, {	-- Snake Eye Kaleidoscope
