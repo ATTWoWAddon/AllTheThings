@@ -2092,9 +2092,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 					i(274948),	-- Bottle of Powderfuse Port
 				},
 			}),
-			q(95601, {	-- The Purple Ones
+			q(95417, {	-- The Purple Ones (1/2)
+				sourceQuest = 95424,	-- Might Makes Right
+				qg = 260931,	-- Clubtoe
+				coord = { 49.8, 47.0, MAP.RIVERGLADES },
+				races = HORDE_ONLY,
+				lvl = 36,
+			}),
+			q(95601, {	-- The Purple Ones (2/2)
+				sourceQuest = 95417,	-- The Purple Ones (1/2)
 				qg = 261208,	-- Twilight Brute
-				-- TODO: coord. Wowhead shows them wandering around 45-49, 47-52.
+				coord = { 49.2, 46.8, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
 				lvl = 36,
 				groups = {
@@ -2105,13 +2113,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 						provider = { "n", 262169 },	-- Twilight Ritualist
 					}),
 				},
-			}),
-			q(95417, {	-- The Purple Ones
-				sourceQuest = 95424,	-- Might Makes Right
-				qg = 260931,	-- Clubtoe
-				coord = { 49.8, 47.0, MAP.RIVERGLADES },
-				races = HORDE_ONLY,
-				lvl = 36,
 			}),
 			q(95315, {	-- The Riverglades Report
 				qg = 2700,	-- Captain Nials
@@ -2188,7 +2189,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95427, {	-- Twilight No More!
-				sourceQuest = 95601,	-- The Purple Ones
+				sourceQuest = 95601,	-- The Purple Ones (2/2)
 				qg = 260931,	-- Clubtoe
 				coord = { 49.8, 47.0, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
