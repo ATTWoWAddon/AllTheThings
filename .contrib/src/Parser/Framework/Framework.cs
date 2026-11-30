@@ -3708,13 +3708,22 @@ namespace ATT
 
 				CurrentParseStage = ParseStage.ExportAutoSources;
 
-				if (Config["DoConsolidateObjectDB"] && !PreProcessorTags.Contains("ANYCLASSIC"))
-					Console.WriteLine("ObjectDB consolidation is disabled. Harvested fields will be exported to Dynamic for manual review.");
-				ObjectHarvester.ExportDirtyObjectsToFilePath($"../.db/shared/objects/Dynamic/DynamicObjectDB_{DateTime.UtcNow.Ticks}.lua");
+				ExportHarvestedObjects();
 
 				// DEBUGGING: Output Parsed Data
 				ExportDebugOutputDBs(addonRootFolder);
 			}
+		}
+
+		/**
+		 * @brief Exports dirty harvested object fields for manual review.
+		 * @note Logs the disabled consolidation request for non-Classic parses, then writes a timestamped Dynamic Lua file only if dirty fields exist. Export and filesystem errors propagate.
+		 */
+		private static void ExportHarvestedObjects()
+		{
+			if (Config["DoConsolidateObjectDB"] && !PreProcessorTags.Contains("ANYCLASSIC"))
+				Console.WriteLine("ObjectDB consolidation is disabled. Harvested fields will be exported to Dynamic for manual review.");
+			ObjectHarvester.ExportDirtyObjectsToFilePath($"../.db/shared/objects/Dynamic/DynamicObjectDB_{DateTime.UtcNow.Ticks}.lua");
 		}
 
 		private static void ExportDebugOutputDBs(string addonRootFolder)

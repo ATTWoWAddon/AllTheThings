@@ -234,6 +234,85 @@ namespace ATT
 			*/
 		}
 
+		/**
+		 * @brief Prepares the shared Lua paths and the validated ObjectDB store before parsing begins.
+		 * @param sharedRootFolder Existing shared-data directory.
+		 * @param[out] objectSlot Receives the legacy monolith path used as the shard sort slot.
+		 * @param[out] store Receives the validated canonical store, or null for a custom legacy directory.
+		 * @return The eager, invariant-culture-sorted file list.
+		 * @throws InvalidDataException Coexisting stores or invalid shard data prevent loading.
+		 * @throws DirectoryNotFoundException The default shared-data directory has no canonical store.
+		 * @note Path and file-access failures propagate before the shared Lua execution error handler.
+		 */
+		private static List<string> PrepareSharedFiles(string sharedRootFolder, out string objectSlot, out ObjectDBStore store)
+		{
+			string objectStore = Path.GetFullPath(Path.Combine(sharedRootFolder, "objects", "ObjectDB"));
+			objectSlot = Path.Combine(sharedRootFolder, "objects", "ObjectDB.lua");
+			store = OpenSharedObjectDBStore(sharedRootFolder, objectStore, objectSlot);
+			return ListSharedLuaFiles(sharedRootFolder, objectStore, store == null ? null : objectSlot);
+		}
+
+		/**
+		 * @brief Resolves the canonical shard store and enforces compatibility with legacy shared-data roots.
+		 * @param sharedRootFolder Existing shared-data directory.
+		 * @param objectStore Absolute path of the canonical shard directory.
+		 * @param objectSlot Path of the legacy monolith.
+		 * @return Validated store if present, otherwise null for a custom shared-data directory.
+		 * @throws InvalidDataException The canonical store and legacy monolith coexist, or the shards fail validation.
+		 * @throws DirectoryNotFoundException A default shared-data root has no canonical store.
+		 */
+		private static ObjectDBStore OpenSharedObjectDBStore(string sharedRootFolder, string objectStore, string objectSlot)
+		{
+			bool hasStore = Directory.Exists(objectStore);
+			if (hasStore && File.Exists(objectSlot))
+				throw new InvalidDataException("Legacy ObjectDB.lua must not coexist with the canonical ObjectDB store.");
+			if (!hasStore && string.Equals(Path.GetFullPath(sharedRootFolder), Path.GetFullPath("../.db/shared"), StringComparison.OrdinalIgnoreCase))
+				throw new DirectoryNotFoundException("Canonical ObjectDB store is missing: " + objectStore);
+			return hasStore ? new ObjectDBStore(objectStore) : null;
+		}
+
+		/**
+		 * @brief Enumerates shared Lua files outside the canonical ObjectDB directory and sorts their load positions.
+		 * @param sharedRootFolder Directory to enumerate recursively.
+		 * @param objectStore Absolute path of the shard directory excluded from enumeration.
+		 * @param objectSlot Legacy monolith path to insert as a placeholder, or null if no store exists.
+		 * @return Paths sorted with StringComparer.InvariantCulture.
+		 * @note Directory enumeration and sorting complete before any Lua file is executed.
+		 */
+		private static List<string> ListSharedLuaFiles(string sharedRootFolder, string objectStore, string objectSlot)
+		{
+			var sharedFiles = Directory.GetFiles(sharedRootFolder, "*.lua", SearchOption.AllDirectories)
+				.Where(file => !Path.GetFullPath(file).StartsWith(objectStore + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase)).ToList();
+			if (objectSlot != null) sharedFiles.Add(objectSlot);
+			sharedFiles.Sort(StringComparer.InvariantCulture);
+			return sharedFiles;
+		}
+
+		/**
+		 * @brief Executes shared Lua files and expands the legacy ObjectDB slot in manifest order.
+		 * @param lua Active Parser Lua state modified by the files.
+		 * @param sharedFiles Prepared path list in load order.
+		 * @param objectSlot Placeholder identifying the shard load position.
+		 * @param store Validated canonical store or null for an ordinary path list.
+		 * @note Stops before the next file or shard once Errored is set. Exceptions propagate to the caller's shared Lua error handler.
+		 */
+		private static void LoadPreparedSharedFiles(NLua.Lua lua, List<string> sharedFiles, string objectSlot, ObjectDBStore store)
+		{
+			foreach (var fileName in sharedFiles)
+			{
+				if (Errored) break;
+				if (store != null && Path.GetFullPath(fileName) == Path.GetFullPath(objectSlot))
+				{
+					foreach (var shard in store.Files)
+					{
+						if (Errored) break;
+						ParseLUAFile(lua, shard);
+					}
+				}
+				else ParseLUAFile(lua, fileName);
+			}
+		}
+
 		static int Main(string[] args)
 		{
 			ToolJson.WriteLicenseNotice();
@@ -469,31 +548,10 @@ namespace ATT
 				string sharedRootFolder = Framework.Config["shared-data"] ?? "../.db/shared";
 				if (Directory.Exists(sharedRootFolder))
 				{
-					string objectStore = Path.GetFullPath(Path.Combine(sharedRootFolder, "objects", "ObjectDB"));
-					string objectSlot = Path.Combine(sharedRootFolder, "objects", "ObjectDB.lua");
-					bool hasStore = Directory.Exists(objectStore);
-					if (hasStore && File.Exists(objectSlot)) throw new InvalidDataException("Legacy ObjectDB.lua must not coexist with the canonical ObjectDB store.");
-					if (!hasStore && string.Equals(Path.GetFullPath(sharedRootFolder), Path.GetFullPath("../.db/shared"), StringComparison.OrdinalIgnoreCase)) throw new DirectoryNotFoundException("Canonical ObjectDB store is missing: " + objectStore);
-					var store = hasStore ? new ObjectDBStore(objectStore) : null;
-					var sharedFiles = Directory.GetFiles(sharedRootFolder, "*.lua", SearchOption.AllDirectories)
-						.Where(file => !Path.GetFullPath(file).StartsWith(objectStore + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase)).ToList();
-					if (hasStore) sharedFiles.Add(objectSlot);
-					sharedFiles.Sort(StringComparer.InvariantCulture);
+					var sharedFiles = PrepareSharedFiles(sharedRootFolder, out string objectSlot, out ObjectDBStore store);
 					try
 					{
-						foreach (var fileName in sharedFiles)
-						{
-							if (Errored) break;
-							if (hasStore && Path.GetFullPath(fileName) == Path.GetFullPath(objectSlot))
-							{
-								foreach (var shard in store.Files)
-								{
-									if (Errored) break;
-									ParseLUAFile(lua, shard);
-								}
-							}
-							else ParseLUAFile(lua, fileName);
-						}
+						LoadPreparedSharedFiles(lua, sharedFiles, objectSlot, store);
 					}
 					catch (Exception e)
 					{
