@@ -312,3 +312,62 @@
 64279@@@Hidden: Flight Path Tracker - K - Feralas (H)
 64280@@@Hidden: Flight Path Tracker - K - Ashenvale (H)
 64281@@@Hidden: Flight Path Tracker - K - The Barrens (H)
+15329@@@Has Died
+15330@@@Survivor of the Firelord
+15332@@@Survivor
+15333@@@Survivor of the Shadow Flame
+15334@@@Survivor of the Old God
+15335@@@Survivor of the Damned
+15637@@@The Immortal
+63969@@@Novice Warrior
+63970@@@Experienced Warrior
+63971@@@Master Warrior
+63972@@@Novice Druid
+63973@@@Experienced Druid
+63974@@@Master Druid
+63975@@@Novice Hunter
+63976@@@Experienced Hunter
+63977@@@Master Hunter
+63978@@@Novice Mage
+63979@@@Experienced Mage
+63980@@@Master Mage
+63981@@@Novice Paladin
+63982@@@Experienced Paladin
+63983@@@Master Paladin
+63984@@@Novice Priest
+63985@@@Experienced Priest
+63986@@@Master Priest
+63987@@@Novice Rogue
+63988@@@Experienced Rogue
+63989@@@Master Rogue
+63990@@@Novice Shaman
+63991@@@Experienced Shaman
+63992@@@Master Shaman
+63993@@@Novice Warlock
+63994@@@Experienced Warlock
+63995@@@Master Warlock
+63996@@@Journeyman Alchemist
+63997@@@Expert Alchemist
+63998@@@Artisan Alchemist
+63999@@@Journeyman Blacksmith
+64000@@@Expert Blacksmith
+64001@@@Artisan Blacksmith
+64002@@@Journeyman Enchanter
+64003@@@Expert Enchanter
+64004@@@Artisan Enchanter
+64005@@@Journeyman Engineer
+64006@@@Expert Engineer
+64007@@@Artisan Engineer
+64008@@@Journeyman Leatherworker
+64009@@@Expert Leatherworker
+64010@@@Artisan Leatherworker
+64011@@@Journeyman Tailor
+64012@@@Expert Tailor
+64013@@@Artisan Tailor
+64014@@@Lord Valthalak Laid to Rest
+64015@@@Explorer
+64016@@@Novice Spelunker
+64017@@@Experienced Spelunker
+64018@@@Master Spelunker
+64019@@@Conqueror of the Wilds \\ Conquerer of the Wilds
+64020@@@Conqueror of the Deeps \\ Conquerer of the Deeps
