@@ -1,4 +1,11 @@
 local ObjectDB = ObjectDB; for objectID,objectData in pairs({
+[630533] = {
+		readable = "Fresh Wreckage",
+		model = 219411,
+		text = {
+			en = "Fresh Wreckage",
+		},
+	},
 [630588] = {
 		readable = "Rotflesh Mushroom",
 		model = 203791,
