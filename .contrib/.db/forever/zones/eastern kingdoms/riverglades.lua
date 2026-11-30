@@ -1813,6 +1813,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95294, {	-- Smuggler's Bargain
+				sourceQuest = 95293,	-- Smuggler's Special
 				qg = 260391,	-- Captain Haynes
 				coord = { 91.2, 39.6, MAP.RIVERGLADES },
 				lvl = 38,
