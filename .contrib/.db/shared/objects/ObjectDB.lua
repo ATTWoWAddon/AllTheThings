@@ -342561,12 +342561,14 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 	[613836] = {
 		readable = "Burning Keystone",
+		model = 202450,
 		text = {
 			en = "Burning Keystone",
 		},
 	},
 	[613843] = {
 		readable = "Wall of Fire",
+		model = 942833,
 		text = {
 			en = "Wall of Fire",
 		},
@@ -342925,6 +342927,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Спрятанный сундучок",
 			ko = "숨겨진 사물함",
 			tw = "隱藏的置物箱",
+		},
+	},
+	[616740] = {
+		readable = "Feed Satchel",
+		model = 199745,
+		text = {
+			en = "Feed Satchel",
 		},
 	},
 	[616804] = {
@@ -344696,6 +344705,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			en = "Chair",
 		},
 	},
+	[620422] = {
+		readable = "Riverweed",
+		model = 189772,
+		text = {
+			en = "Riverweed",
+		},
+	},
+	[620424] = {
+		readable = "Freshly Picked Berries",
+		model = 203602,
+		text = {
+			en = "Freshly Picked Berries",
+		},
+	},
 	[620460] = {
 		readable = "Voidhoarder's Corpse",
 		model = 7012542,
@@ -344955,6 +344978,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			en = "Loose Soil",
 		},
 	},
+	[622001] = {
+		readable = "Discarded Doll",
+		model = 198179,
+		text = {
+			en = "Discarded Doll",
+		},
+	},
 	[622048] = {
 		readable = "Journal of a Literate Lich",
 		model = 1319077,
@@ -344970,6 +345000,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "Journal of a Literate Lich",
 			cn = "Journal of a Literate Lich",
 			tw = "Journal of a Literate Lich",
+		},
+	},
+	[623246] = {
+		readable = "Twilight Page",
+		model = 198455,
+		text = {
+			en = "Twilight Page",
 		},
 	},
 	[623258] = {
@@ -345007,6 +345044,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 		readable = "Abandonded Belongings",
 		text = {
 			en = "Abandonded Belongings",
+		},
+	},
+	[624202] = {
+		readable = "Hollow Clam Shell",
+		model = 196998,
+		text = {
+			en = "Hollow Clam Shell",
+		},
+	},
+	[624265] = {
+		readable = "Stolen Tools",
+		model = 198168,
+		text = {
+			en = "Stolen Tools",
+		},
+	},
+	[625779] = {
+		readable = "Track",
+		model = 243369,
+		text = {
+			en = "Track",
+		},
+	},
+	[626594] = {
+		readable = "Fresh Manure",
+		model = 304609,
+		text = {
+			en = "Fresh Manure",
 		},
 	},
 	[626718] = {
@@ -345349,6 +345414,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			cn = "私运者的背包",
 		},
 	},
+	[629451] = {
+		readable = "Powder Keg",
+		model = 197463,
+		text = {
+			en = "Powder Keg",
+		},
+	},
+	[629472] = {
+		readable = "Admiral's Treasure Chest",
+		model = 196987,
+		text = {
+			en = "Admiral's Treasure Chest",
+		},
+	},
+	[629484] = {
+		readable = "Hay Bale",
+		model = 195489,
+		text = {
+			en = "Hay Bale",
+		},
+	},
 	[629596] = {
 		readable = "Snowdrift",
 		ignorewowhead = true,
@@ -345377,6 +345463,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 		text = {
 			en = "Painted Hide",
 			de = "Bemalter Balg",
+		},
+	},
+	[630588] = {
+		readable = "Rotflesh Mushroom",
+		model = 203791,
+		text = {
+			en = "Rotflesh Mushroom",
 		},
 	},
 	[630860] = {
@@ -346179,6 +346272,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			cn = "Sunken Diver's Chest",
 		},
 	},
+	[645233] = {
+		readable = "Fresh Apple",
+		model = 199724,
+		text = {
+			en = "Fresh Apple",
+		},
+	},
 	[645410] = {
 		readable = "Fangbound Sack",
 		text = {
@@ -346205,6 +346305,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Profane Ritual Spoils",
 			ko = "Profane Ritual Spoils",
 			cn = "Profane Ritual Spoils",
+		},
+	},
+	[645449] = {
+		readable = "Foreman's Crate",
+		model = 200961,
+		text = {
+			en = "Foreman's Crate",
+		},
+	},
+	[645516] = {
+		readable = "Bundle of Wood",
+		model = 198389,
+		text = {
+			en = "Bundle of Wood",
 		},
 	},
 	[645537] = {
@@ -346275,6 +346389,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			cn = "Vul'zahn's Smuggled Treasure",
 		},
 	},
+	[648590] = {
+		readable = "Cubic Draconia",
+		model = 202144,
+		text = {
+			en = "Cubic Draconia",
+		},
+	},
 	[648981] = {
 		readable = "Bubbling Clam",
 		model = 196998,
@@ -346288,6 +346409,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Bubbling Clam",
 			ko = "Bubbling Clam",
 			cn = "Bubbling Clam",
+		},
+	},
+	[648994] = {
+		readable = "Wildflower",
+		model = 189752,
+		text = {
+			en = "Wildflower",
 		},
 	},
 	[649016] = {
@@ -346346,6 +346474,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			cn = "Brine-Crusted Chest",
 		},
 	},
+	[649094] = {
+		readable = "Rock Pile",
+		model = 203613,
+		text = {
+			en = "Rock Pile",
+		},
+	},
 	[649115] = {
 		readable = "Chewed Meat",
 		model = 198343,
@@ -346391,6 +346526,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "잘못 놓인 의식의 양초",
 			cn = "错置的仪式蜡烛",
 			tw = "錯置的儀式蠟燭",
+		},
+	},
+	[649232] = {
+		readable = "Marsh Gas Vent",
+		model = 202766,
+		text = {
+			en = "Marsh Gas Vent",
 		},
 	},
 	[649374] = {
@@ -349075,6 +349217,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			cn = "Worn Tablet",
 		},
 	},
+	[654618] = {
+		readable = "Rog'mar Supply Crate",
+		model = 199101,
+		text = {
+			en = "Rog'mar Supply Crate",
+		},
+	},
 	[654846] = {
 		readable = "Lost Journal",
 		text = {
@@ -351132,6 +351281,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "글이 새겨진 돌",
 			cn = "蚀刻的石头",
 			tw = "蝕刻石",
+		},
+	},
+	[668295] = {
+		readable = "Tremayne Family Blacksmithing Techniques",
+		model = 198022,
+		text = {
+			en = "Tremayne Family Blacksmithing Techniques",
 		},
 	},
 	[668297] = {
