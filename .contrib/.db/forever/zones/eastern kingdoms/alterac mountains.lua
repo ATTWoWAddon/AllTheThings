@@ -149,27 +149,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				}),
 			}),
 			prof(FISHING, {
-				i(286304, {	-- A Footman's Copper Coin
-					timeline = { TIMELINE.ADDED_1_60_1 },
-				}),
-				i(286307, {	-- Ansirem's Copper Coin
-					timeline = { TIMELINE.ADDED_1_60_1 },
-				}),
-				i(286267, {	-- Arcanist Doan's Silver Coin
-					timeline = { TIMELINE.ADDED_1_60_1 },
-				}),
-				i(286308, {	-- Attumen's Copper Coin
-					timeline = { TIMELINE.ADDED_1_60_1 },
-				}),
-				i(286313, {	-- Landro Longshot's Copper Coin
-					timeline = { TIMELINE.ADDED_1_60_1 },
-				}),
-				i(286275, {	-- Prince Magni Bronzebeard's Silver Coin
-					timeline = { TIMELINE.ADDED_1_60_1 },
-				}),
-				i(286306, {	-- Vargoth's Copper Coin
-					timeline = { TIMELINE.ADDED_1_60_1 },
-				}),
 				o(180685),	-- Waterlogged Wreckage
 			}),
 			prof(HERBALISM, {
