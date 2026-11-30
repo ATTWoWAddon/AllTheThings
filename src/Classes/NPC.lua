@@ -59,9 +59,14 @@ local function IsWaitingToRetry(id)
 		RetryNameAt[id] = nil
 	end
 end
+-- A name which still hasn't loaded this long after its first failed lookup is given up on, and the NPC is shown
+-- with a placeholder name instead of 'Retrieving data' (the NPC most likely doesn't exist for this client)
+local GIVE_UP_AFTER = 3
+local FirstNameFailAt = {}
 -- Names which failed for the first time are checked again shortly after, since the server usually sends them
--- within a moment. Once any of them arrive, the windows are redrawn so the rows show the name right away.
-local PENDING_CHECK_INTERVAL, PENDING_CHECKS = 0.5, 4
+-- within a moment. Once any of them arrive (or are given up on), the windows are redrawn so the rows update.
+-- The checks run until past GIVE_UP_AFTER, so the placeholder shows up even if nothing else redraws.
+local PENDING_CHECK_INTERVAL, PENDING_CHECKS = 0.5, 8
 local PendingNames, CheckingPendingNames = {}, false
 local CheckPendingNames
 CheckPendingNames = function()
@@ -126,13 +131,21 @@ if C_TooltipInfo_GetHyperlink then
 				if not IsRetrievingData(title) then
 					t[id] = title
 					RetryNames[id] = nil
+					FirstNameFailAt[id] = nil
 					return title
 				end
 			end
 			RetryNames[id] = RetryNames[id] + 1
-			if RetryNames[id] > MAX_RETRY then
+			local firstFailAt = FirstNameFailAt[id]
+			if not firstFailAt then
+				firstFailAt = GetTime()
+				FirstNameFailAt[id] = firstFailAt
+			end
+			if RetryNames[id] > MAX_RETRY or GetTime() - firstFailAt >= GIVE_UP_AFTER then
 				t[id] = AUCTION_MAIL_ITEM_STACK:format("NPC", id)
 				RetryNames[id] = 0
+				FirstNameFailAt[id] = nil
+				RetryNameAt[id] = nil
 			else
 				MarkNameFailed(id, RetryNames[id])
 			end
@@ -181,7 +194,10 @@ else
 	end})
 end
 -- Names which haven't loaded yet can be looked up again right away in a new zone
-app.AddEventHandler("OnCurrentMapIDChanged", function() wipe(RetryNameAt) end)
+app.AddEventHandler("OnCurrentMapIDChanged", function()
+	wipe(RetryNameAt)
+	wipe(FirstNameFailAt)
+end)
 app.NPCNameFromID = NPCNameFromID
 app.NPCTitlesFromID = NPCTitlesFromID
 
