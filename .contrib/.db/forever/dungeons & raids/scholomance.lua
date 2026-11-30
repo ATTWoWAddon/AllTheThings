@@ -664,7 +664,10 @@ instanceroot(246, {	-- Scholomance
 			i(18689),	-- Phantasmal Cloak
 			i(16701),	-- Dreadmist Mantle
 			i(14548),	-- Royal Cap Spaulders
-			i(14543),	-- Darkshade Gloves
+			i(14543, {	-- Darkshade Gloves
+				isBounty = true,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping on Wowhead Forever
+			}),
 			i(14545),	-- Ghostloom Leggings
 			i(18690),	-- Wraithplate Leggings
 		}),
@@ -839,7 +842,10 @@ instanceroot(246, {	-- Scholomance
 				i(16720),	-- Wildheart Cowl
 				i(13944),	-- Tombstone Breastplate
 				i(13951),	-- Vigorsteel Vambraces
-				i(13950),	-- Detention Strap
+				i(13950, {	-- Detention Strap
+					isBounty = true,
+					timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping on Wowhead Forever
+				}),
 				i(13398),	-- Boots of the Shrieker
 				i(22433),	-- Don Mauricio's Band of Domination
 				i(19276),	-- Ace of Portals
