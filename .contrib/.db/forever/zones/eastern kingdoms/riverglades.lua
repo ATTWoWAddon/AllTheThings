@@ -879,7 +879,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(93787, {	-- Food for the Taking
-				sourceQuest = 93786,	-- A Message in Blood
 				qg = 256418,	-- Krom'rosh
 				coord = { 59.4, 45.4, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
