@@ -87,12 +87,6 @@ s(156729)/i(2248),	--
 s(156744)/i(2273),	--
 s(156758)/i(2301),	--
 s(156810)/i(2410),	-- Smoky Torch
-s(156817)/i(2423),	-- Brigandine Vest
-s(156818)/i(2424),	-- Brigandine Belt
-s(156819)/i(2425),	-- Brigandine Leggings
-s(156820)/i(2426),	-- Brigandine Boots
-s(156821)/i(2427),	-- Brigandine Bracers
-s(156822)/i(2428),	-- Brigandine Gloves
 s(156885)/i(2543),	--
 s(156890)/i(2550),	-- Monster - Bow, Short
 s(156891)/i(2551),	-- Monster - Crossbow
@@ -176,10 +170,8 @@ s(157444)/i(3756),	-- Monster - Item, Bottle - Black Offhand
 s(157445)/i(3757),	-- Monster - Item, Bottle - Green Offhand
 s(157452)/i(3774),	-- Monster - Dynamite, Unlit
 s(157512)/i(3865),	-- Test Offhand Weapon
-s(157518)/i(3894),	-- Brigandine Helm
 s(157519)/i(3895),	-- TEST Legendary
 s(157520)/i(3896),	--
-s(157522)/i(3935),	-- Smotts' Cutlass
 s(157539)/i(3952),	-- Mesh Belt
 s(157540)/i(3953),	-- Mesh Boots
 s(157541)/i(3954),	-- Mesh Bracers
@@ -362,13 +354,6 @@ s(159071)/i(7951),	-- Hands of Thero-shan
 s(159072)/i(7952),	-- Boots of Thero-shan
 s(159073)/i(7953),	-- Mask of Thero-shan
 s(159083)/i(7996),	-- Worn Fishing Hat
-s(159097)/i(8088),	-- Platemail Belt
-s(159098)/i(8089),	-- Platemail Boots
-s(159099)/i(8090),	-- Platemail Bracers
-s(159100)/i(8091),	-- Platemail Gloves
-s(159101)/i(8092),	-- Platemail Helm
-s(159102)/i(8093),	-- Platemail Leggings
-s(159103)/i(8094),	-- Platemail Armor
 s(159171)/i(8195),	-- Nightscape Cloak
 s(159293)/i(9042),	--
 s(159294)/i(9239),	--
@@ -380,7 +365,6 @@ s(159482)/i(9701),	-- Monster - Item, Sparkler Red
 s(159483)/i(9702),	-- Monster - Item, Sparkler White
 s(159728)/i(10006),	--
 s(160048)/i(10422),	--
-s(160063)/i(10515),	-- Torch of Retribution
 s(160075)/i(10568),	-- Monster - Mace2H, Pacifier
 s(160082)/i(10579),	-- Explosive Arrow
 s(160088)/i(10591),	-- Monster - Mace, Stormhammer
@@ -1262,19 +1246,7 @@ s(163744)/i(18985),	-- Monster - Sword, Long Silver - Green Pommel - High Black 
 s(163745)/i(19014),	-- Monster - Item, 2H Horde Wood Axe
 s(163746)/i(19015),	-- Monster - Item, 2H Alliance Wood Axe
 s(163747)/i(19019),	-- Thunderfury, Blessed Blade of the Windseeker
-s(163757)/i(19043),	-- Heavy Timbermaw Belt
-s(163758)/i(19044),	-- Might of the Timbermaw
-s(163759)/i(19047),	-- Wisdom of the Timbermaw
-s(163760)/i(19048),	-- Heavy Timbermaw Boots
-s(163761)/i(19049),	-- Timbermaw Brawlers
-s(163762)/i(19050),	-- Mantle of the Timbermaw
-s(163763)/i(19051),	-- Girdle of the Dawn
-s(163764)/i(19052),	-- Dawn Treaders
 s(163765)/i(19053),	-- Monster - Item, Orb - A01 Blue
-s(163766)/i(19056),	-- Argent Boots
-s(163767)/i(19057),	-- Gloves of the Dawn
-s(163768)/i(19058),	-- Golden Mantle of the Dawn
-s(163769)/i(19059),	-- Argent Shoulders
 s(163770)/i(19082),	-- Monster - Fire Arrow
 s(163810)/i(19129),	-- Everglowing Robe
 s(163811)/i(19130),	--
@@ -1291,21 +1263,8 @@ s(163821)/i(19143),	--
 s(163822)/i(19144),	--
 s(163823)/i(19145),	--
 s(163824)/i(19146),	--
-s(163825)/i(19148),	-- Dark Iron Helm
-s(163826)/i(19149),	-- Lava Belt
-s(163827)/i(19156),	-- Flarecore Robe
-s(163828)/i(19157),	-- Chromatic Gauntlets
 s(163829)/i(19158),	-- TEST Sulfuras, Hand of Ragnaros
 s(163830)/i(19160),	-- Contest Winner's Tabard
-s(163831)/i(19162),	-- Corehound Belt
-s(163832)/i(19163),	-- Molten Belt
-s(163833)/i(19164),	-- Dark Iron Gauntlets
-s(163834)/i(19165),	-- Flarecore Leggings
-s(163835)/i(19166),	-- Black Amnesty
-s(163836)/i(19167),	-- Blackfury
-s(163837)/i(19168),	-- Blackguard
-s(163838)/i(19169),	-- Nightfall
-s(163839)/i(19170),	-- Ebon Hand
 s(163840)/i(19214),	-- Monster - Staff, Wooden Handle Spiral Head Dark
 s(163841)/i(19226),	-- Fast Test Fist
 s(163842)/i(19285),	--
@@ -1500,7 +1459,6 @@ s(164107)/i(20033),	-- Zandalar Demoniac's Robe
 s(164108)/i(20034),	-- Zandalar Illusionist's Robe
 s(164110)/i(20038),	--
 s(164111)/i(20039),	-- Dark Iron Boots
-s(164184)/i(20133),	--
 s(164249)/i(20213),	-- Belt of Shrunken Heads
 s(164251)/i(20215),	-- Belt of Shriveled Heads
 s(164252)/i(20216),	-- Belt of Preserved Heads
@@ -1893,14 +1851,11 @@ s(164845)/i(22196),	-- Thick Obsidian Breastplate
 s(164846)/i(22197),	-- Heavy Obsidian Belt
 s(164847)/i(22198),	-- Jagged Obsidian Shield
 s(164848)/i(22199),	-- Monster - Axe, 2H Arcanite Reaper
-s(164853)/i(22208),	--
 s(164854)/i(22210),	-- Monster - Knuckle, B01 Red
 s(164855)/i(22211),	-- Monster - Knuckle, B01 Red Offhand
 s(164857)/i(22213),	-- Monster - Mace, Hand of Edward the Odd
 s(164858)/i(22215),	-- Monster - Dagger, Bonescraper
 s(164861)/i(22230),	-- Frightmaw Hide
-s(164871)/i(22254),	--
-s(164876)/i(22270),	--
 s(164879)/i(22273),	-- Moonshadow Hood
 s(164912)/i(22341),	-- Monster - Mace, Horde A04 Pale - Bone Wrench
 s(164915)/i(22346),	-- Monster - Mace2H, Unstoppable Force
@@ -2152,7 +2107,6 @@ s(189607)/i(208194),	--
 s(189612)/i(208222),	-- Old Guard Retaliator
 s(189729)/i(208413),	--
 s(189733)/i(208422),	--
-s(189735)/i(208424),	--
 s(189773)/i(208483),	--
 s(189774)/i(208484),	--
 s(190111)/i(208740),	--
@@ -2475,7 +2429,6 @@ s(199517)/i(217305),	--
 s(199518)/i(217306),	--
 s(199519)/i(217307),	--
 s(199523)/i(217336),	-- Monster - Incubus Whip Mace1H
-s(200231)/i(217497),	--
 s(200391)/i(217704),	--
 s(200650)/i(218083),	--
 s(218240)/i(219223),	--
@@ -2749,7 +2702,6 @@ s(218959)/i(221004),	--
 s(218960)/i(221005),	--
 s(218961)/i(221006),	--
 s(218962)/i(221007),	--
-s(219209)/i(221344),	-- Personal Spellbook
 s(219210)/i(221376),	--
 s(219211)/i(221377),	--
 s(219212)/i(221378),	--
@@ -3169,38 +3121,6 @@ s(223266)/i(226768),	--
 s(223267)/i(226769),	--
 s(223268)/i(226770),	--
 s(223269)/i(226771),	--
-s(223270)/i(226772),	--
-s(223271)/i(226773),	--
-s(223272)/i(226774),	--
-s(223273)/i(226775),	--
-s(223274)/i(226776),	--
-s(223275)/i(226777),	--
-s(223276)/i(226778),	--
-s(223277)/i(226779),	--
-s(223278)/i(226780),	--
-s(223279)/i(226781),	--
-s(223280)/i(226782),	--
-s(223281)/i(226783),	--
-s(223282)/i(226784),	--
-s(223283)/i(226785),	--
-s(223284)/i(226786),	--
-s(223285)/i(226787),	--
-s(223286)/i(226788),	--
-s(223287)/i(226789),	--
-s(223288)/i(226790),	--
-s(223289)/i(226791),	--
-s(223290)/i(226792),	--
-s(223291)/i(226793),	--
-s(223292)/i(226794),	--
-s(223293)/i(226795),	--
-s(223294)/i(226796),	--
-s(223295)/i(226797),	--
-s(223296)/i(226798),	--
-s(223297)/i(226799),	--
-s(223299)/i(226801),	--
-s(223300)/i(226802),	--
-s(223301)/i(226803),	--
-s(223302)/i(226804),	--
 s(223303)/i(226815),	--
 s(223304)/i(226816),	--
 s(223305)/i(226817),	--
@@ -3209,14 +3129,6 @@ s(223307)/i(226819),	--
 s(223308)/i(226820),	--
 s(223309)/i(226821),	--
 s(223310)/i(226822),	--
-s(223311)/i(226825),	--
-s(223312)/i(226826),	--
-s(223313)/i(226827),	--
-s(223314)/i(226828),	--
-s(223315)/i(226829),	--
-s(223316)/i(226830),	--
-s(223317)/i(226831),	--
-s(223318)/i(226832),	--
 s(223321)/i(226835),	--
 s(223322)/i(226836),	--
 s(223323)/i(226837),	--
@@ -3233,22 +3145,6 @@ s(223335)/i(226849),	--
 s(223336)/i(226850),	--
 s(223337)/i(226851),	--
 s(223338)/i(226852),	--
-s(223340)/i(226857),	--
-s(223341)/i(226858),	--
-s(223342)/i(226859),	--
-s(223343)/i(226860),	--
-s(223344)/i(226861),	--
-s(223345)/i(226862),	--
-s(223346)/i(226863),	--
-s(223347)/i(226864),	--
-s(223348)/i(226865),	--
-s(223349)/i(226866),	--
-s(223350)/i(226867),	--
-s(223351)/i(226868),	--
-s(223352)/i(226869),	--
-s(223353)/i(226870),	--
-s(223354)/i(226871),	--
-s(223355)/i(226872),	--
 s(223356)/i(226873),	--
 s(223357)/i(226874),	--
 s(223358)/i(226875),	--
@@ -3257,14 +3153,6 @@ s(223360)/i(226877),	--
 s(223361)/i(226878),	--
 s(223362)/i(226879),	--
 s(223363)/i(226880),	--
-s(223364)/i(226881),	--
-s(223365)/i(226882),	--
-s(223366)/i(226883),	--
-s(223367)/i(226884),	--
-s(223368)/i(226885),	--
-s(223369)/i(226886),	--
-s(223370)/i(226887),	--
-s(223371)/i(226888),	--
 s(223372)/i(226889),	--
 s(223373)/i(226890),	--
 s(223374)/i(226891),	--
@@ -3281,20 +3169,11 @@ s(223384)/i(226901),	--
 s(223385)/i(226902),	--
 s(223386)/i(226903),	--
 s(223387)/i(226904),	--
-s(223388)/i(226905),	--
-s(223389)/i(226906),	--
-s(223390)/i(226907),	--
-s(223391)/i(226908),	--
-s(223392)/i(226909),	--
-s(223393)/i(226910),	--
-s(223394)/i(226911),	--
-s(223395)/i(226912),	--
 s(223396)/i(226913),	--
 s(223397)/i(226914),	--
 s(223398)/i(226915),	--
 s(223399)/i(226916),	--
 s(223400)/i(226917),	--
-s(223401)/i(226918),	--
 s(223402)/i(226919),	--
 s(223403)/i(226920),	--
 s(223404)/i(226921),	--
@@ -3305,14 +3184,6 @@ s(223408)/i(226925),	--
 s(223409)/i(226926),	--
 s(223410)/i(226927),	--
 s(223411)/i(226928),	--
-s(223412)/i(226929),	--
-s(223413)/i(226930),	--
-s(223414)/i(226931),	--
-s(223415)/i(226932),	--
-s(223416)/i(226933),	--
-s(223417)/i(226934),	--
-s(223418)/i(226935),	--
-s(223419)/i(226936),	--
 s(223420)/i(226937),	--
 s(223421)/i(226938),	--
 s(223422)/i(226939),	--
@@ -3321,22 +3192,6 @@ s(223424)/i(226941),	--
 s(223425)/i(226942),	--
 s(223426)/i(226943),	--
 s(223427)/i(226944),	--
-s(223428)/i(226945),	--
-s(223429)/i(226946),	--
-s(223430)/i(226947),	--
-s(223431)/i(226948),	--
-s(223432)/i(226949),	--
-s(223433)/i(226950),	--
-s(223434)/i(226951),	--
-s(223435)/i(226952),	--
-s(223436)/i(226953),	--
-s(223437)/i(226954),	--
-s(223438)/i(226955),	--
-s(223439)/i(226956),	--
-s(223440)/i(226957),	--
-s(223441)/i(226958),	--
-s(223442)/i(226959),	--
-s(223443)/i(226960),	--
 s(223444)/i(226961),	--
 s(223445)/i(226962),	--
 s(223446)/i(226963),	--
@@ -3345,30 +3200,6 @@ s(223448)/i(226965),	--
 s(223449)/i(226966),	--
 s(223450)/i(226967),	--
 s(223451)/i(226968),	--
-s(223452)/i(226969),	--
-s(223453)/i(226970),	--
-s(223454)/i(226971),	--
-s(223455)/i(226972),	--
-s(223456)/i(226973),	--
-s(223457)/i(226974),	--
-s(223458)/i(226975),	--
-s(223459)/i(226976),	--
-s(223460)/i(226977),	--
-s(223461)/i(226978),	--
-s(223462)/i(226979),	--
-s(223463)/i(226980),	--
-s(223464)/i(226981),	--
-s(223465)/i(226982),	--
-s(223466)/i(226983),	--
-s(223467)/i(226984),	--
-s(223468)/i(226985),	--
-s(223469)/i(226986),	--
-s(223470)/i(226987),	--
-s(223471)/i(226988),	--
-s(223472)/i(226989),	--
-s(223473)/i(226990),	--
-s(223474)/i(226991),	--
-s(223475)/i(226992),	--
 s(223476)/i(226993),	--
 s(223477)/i(226994),	--
 s(223478)/i(226995),	--
@@ -3377,30 +3208,6 @@ s(223480)/i(226997),	--
 s(223481)/i(226998),	--
 s(223482)/i(226999),	--
 s(223483)/i(227000),	--
-s(223484)/i(227001),	--
-s(223485)/i(227002),	--
-s(223486)/i(227003),	--
-s(223487)/i(227004),	--
-s(223488)/i(227005),	--
-s(223489)/i(227006),	--
-s(223490)/i(227007),	--
-s(223491)/i(227008),	--
-s(223492)/i(227009),	--
-s(223493)/i(227010),	--
-s(223494)/i(227011),	--
-s(223495)/i(227012),	--
-s(223496)/i(227013),	--
-s(223497)/i(227014),	--
-s(223498)/i(227015),	--
-s(223499)/i(227016),	--
-s(223500)/i(227017),	--
-s(223501)/i(227018),	--
-s(223502)/i(227019),	--
-s(223503)/i(227020),	--
-s(223504)/i(227021),	--
-s(223505)/i(227022),	--
-s(223506)/i(227023),	--
-s(223507)/i(227024),	--
 s(223508)/i(227025),	--
 s(223509)/i(227026),	--
 s(223510)/i(227027),	--
@@ -6289,34 +6096,7 @@ s(301348)/i(257878),	-- Highlander's Chain Vest
 s(301349)/i(257879),	-- Prideclaw Hide Armor
 s(301993)/i(259460),	-- Shield, Lordaeron Guard
 s(301999)/i(259846),	-- Wide-Brimmed Fishing Hat
-s(302000)/i(259890),	-- Deep-Sea Waders
 s(302001)/i(259891),	-- Berdun's Trusty Rifle
-s(302066)/i(260166),	-- Rageroar's Best Club
-s(302067)/i(260167),	-- Adventurer's Lost Boots
-s(302068)/i(260168),	-- Mourner's Shroud
-s(302069)/i(260169),	-- Amice of Sorrow
-s(302070)/i(260172),	-- Assassin's Dagger
-s(302071)/i(260178),	-- Honor Guard's Plate
-s(302072)/i(260179),	-- Barkwoven Belt
-s(302073)/i(260180),	-- Scout's Dagger
-s(302074)/i(260181),	-- Sentinel's Plate
-s(302075)/i(260182),	-- Elunar Belt
-s(302076)/i(260183),	-- Sacred Bangle
-s(302077)/i(260184),	-- Cliff Walker's Cinch
-s(302078)/i(260185),	-- Hippogryph Hide Boots
-s(302079)/i(260186),	-- Darkblade
-s(302086)/i(260195),	-- Headdress of the Damned
-s(302087)/i(260196),	-- Belt of Shadows
-s(302088)/i(260201),	-- Highborne Memory Crystal
-s(302089)/i(260207),	-- Staff of Archmage Selwyn
-s(302090)/i(260208),	-- Prelate's Orb
-s(302091)/i(260209),	-- Truesong's Hammer
-s(302092)/i(260210),	-- A Bigger Shield
-s(302093)/i(260211),	-- Panic Hands
-s(302094)/i(260212),	-- Bad Hat
-s(302095)/i(260213),	--
-s(302096)/i(260214),	--
-s(302097)/i(260215),	--
 s(302286)/i(260897),	-- (DNT) Moonglaive
 s(302298)/i(260912),	--
 s(302642)/i(263187),	--
@@ -6335,39 +6115,6 @@ s(304780)/i(269327),	-- Edge of Oblivion
 s(304785)/i(269501),	-- Elven Chain Wristguards
 s(304786)/i(269502),	-- Dwarven Plate
 s(304787)/i(269503),	-- Poacher Boots
-s(304916)/i(270073),	-- Stromgarde Cuffs
-s(304919)/i(270076),	-- Tidal Bracers
-s(304920)/i(270077),	-- Undertow Legguards
-s(304921)/i(270078),	--
-s(304924)/i(270082),	-- Ceremonial Gown
-s(304925)/i(270083),	-- Blooded Pants
-s(304928)/i(270086),	-- Oversized Ogre's Mittens
-s(304929)/i(270087),	-- Thick Ogre's Belt
-s(304930)/i(270088),	-- Thane's Hammer
-s(304931)/i(270089),	-- Ironforge Agent's Gloves
-s(304934)/i(270092),	-- Blackwater Scimitar
-s(304935)/i(270093),	-- Blackwater Cap
-s(304936)/i(270094),	-- Black Whelp Boots
-s(304937)/i(270096),	-- Rebel Breastplate
-s(304938)/i(270097),	-- Archer's Leggings
-s(304942)/i(270101),	-- Gnomish Floatation Device
-s(304943)/i(270102),	-- Projectile Redirectors
-s(304944)/i(270103),	-- Reloading Assist Armbands
-s(304945)/i(270104),	-- Stonewalker's Slippers
-s(304946)/i(270105),	-- Protector's Armguards
-s(304947)/i(270106),	-- Vicious Throwing Stars
-s(304948)/i(270107),	-- Bloodstained Longbow
-s(304949)/i(270108),	-- Bloodied Longmace
-s(304950)/i(270110),	-- First Mate's Armguards
-s(304951)/i(270111),	-- Forest Troll Leggings
-s(304952)/i(270112),	-- Gryphon Rider's Crop
-s(304953)/i(270113),	-- Singed Cloth Robe
-s(304954)/i(270114),	-- Dragonscale Pants
-s(304955)/i(270115),	--
-s(304957)/i(270117),	--
-s(304958)/i(270118),	-- Cindercloth Gown
-s(304961)/i(270122),	-- Yesterday's Pants
-s(304962)/i(270123),	--
 s(305022)/i(270270),	-- Scale of the Tidebender
 s(305042)/i(270303),	-- Monster - Trident, Naga (Brass)
 s(305043)/i(270304),	-- Monster - Trident, Silver
@@ -6377,7 +6124,6 @@ s(305109)/i(270428),	-- Monster - Glaive - Demonhunter Illidan
 s(305110)/i(270429),	-- Monster - Glaive - Demonhunter Illidan Offhand
 s(306247)/i(270931),	-- Monster - Mace, Thrall's Hammer (Doomhammer)
 s(306391)/i(271090),	--
-s(307612)/i(271618),	-- Rejected Roses
 s(307654)/i(271720),	-- Crocolisk Skin Gaiter
 s(307655)/i(271722),	-- Shen'dorei Magister's Belt
 s(307656)/i(271723),	-- Shen'dorei Magister's Boots
@@ -6409,9 +6155,6 @@ s(307692)/i(271764),	-- Al'Aketh Zealot's Pauldrons
 s(307709)/i(271824),	--
 s(307710)/i(271825),	--
 s(307723)/i(271813),	--
-s(307736)/i(271810),	-- Corpsefeeder's Shedding
-s(307737)/i(271811),	-- Clacking Carapace Spaulders
-s(307738)/i(271812),	-- Discarded Circlet
 s(307746)/i(271923),	--
 s(307750)/i(271927),	--
 s(307754)/i(271931),	--
@@ -6439,246 +6182,67 @@ s(307847)/i(272169),	-- Monster - Mace 2H, Skyborne (Blue)
 s(307848)/i(272170),	-- Monster - Mace 2H, Skyborne (Gray)
 s(307849)/i(272171),	-- Monster - Mace 2H, Skyborne (Green)
 s(307850)/i(272172),	-- Monster - Mace 2H, Skyborne (White)
-s(307851)/i(272179),	-- Greatsword of Great Pasts
-s(307852)/i(272180),	-- Spectral Magister's Commission
-s(307853)/i(272181),	-- Phantasmal Shiv
-s(307854)/i(272186),	-- Overgrown Cuffs
-s(307855)/i(272187),	-- Thornplated Cord
 s(307960)/i(272451),	-- Sergeant's Cloak
-s(307961)/i(272452),	-- Premier High Warlord's Blade
-s(307962)/i(272453),	-- Premier Magus Footwraps
-s(307963)/i(272454),	-- Premier Magus Cuffs
-s(307964)/i(272455),	-- Premier Magus Gloves
-s(307965)/i(272456),	-- Premier Magus Belt
-s(307966)/i(272457),	-- Premier Magus Hood
-s(307967)/i(272458),	-- Premier Magus Pants
-s(307968)/i(272459),	-- Premier Magus Robes
 s(307969)/i(272460),	--
-s(307970)/i(272461),	-- Premier Kodohide Armguards
-s(307971)/i(272462),	-- Premier Dragonhide Boots
-s(307972)/i(272463),	-- Premier Dragonhide Waistband
-s(307973)/i(272464),	-- Premier Kodohide Gauntlets
-s(307974)/i(272465),	-- Premier Shadowhide Armguards
 s(307975)/i(272466),	--
-s(307976)/i(272467),	-- Premier Shadowhide Vices
-s(307977)/i(272468),	-- Premier Shadowhide Girdle
-s(307978)/i(272469),	-- Premier Dragonhide Spaulders
-s(307979)/i(272470),	-- Premier Dragonhide Trousers
-s(307980)/i(272471),	-- Premier Dragonhide Helm
-s(307981)/i(272472),	-- Premier Dragonhide Breastplate
-s(307982)/i(272473),	-- Premier Shadowhide Hauberk
-s(307983)/i(272474),	-- Premier Shadowhide Headguard
-s(307984)/i(272475),	-- Premier Shadowhide Mantle
-s(307985)/i(272476),	-- Premier Shadowhide Leggings
-s(307986)/i(272477),	-- Premier Mortarplate Boots
-s(307987)/i(272478),	-- Premier Mortarplate Gloves
-s(307988)/i(272479),	-- Premier Mortarplate Armor
-s(307989)/i(272480),	-- Premier Mortarplate Headguard
-s(307990)/i(272481),	-- Premier Mortarplate Legguards
 s(307991)/i(272482),	--
-s(307992)/i(272483),	-- Premier Chain Bracers
-s(307993)/i(272484),	-- Premier Mail Walkers
-s(307994)/i(272485),	-- Premier Linked Grips
-s(307995)/i(272486),	-- Premier Mail Helm
-s(307996)/i(272487),	-- Premier Mail Chestpiece
-s(307997)/i(272488),	-- Premier Linked Leggings
-s(307998)/i(272489),	-- Premier Linked Shoulders
-s(307999)/i(272490),	-- Premier Chain Breastplate
 s(308000)/i(272491),	--
-s(308001)/i(272492),	-- Premier Chain Leggings
 s(308002)/i(272493),	--
-s(308003)/i(272494),	-- Premier Chain Girdle
-s(308004)/i(272495),	-- Premier Chain Gauntlets
-s(308005)/i(272496),	-- Premier Chain Boots
-s(308006)/i(272497),	-- Premier Linked Wristguards
-s(308007)/i(272498),	-- Premier Warlord's Magus Cowl
-s(308008)/i(272499),	-- Premier General's Magus Trousers
-s(308009)/i(272500),	-- Premier Warlord's Magus Raiment
-s(308010)/i(272501),	-- Premier General's Magus Amice
-s(308011)/i(272502),	-- Premier Legionnaire's Magus Sash
-s(308012)/i(272503),	-- Premier Legionnaire's Magus Cuffs
-s(308013)/i(272504),	-- Premier Centurion's Magus Boots
-s(308014)/i(272505),	-- Premier Champion's Magus Handguards
-s(308015)/i(272506),	-- Premier Warlord's Mortarplate Armor
-s(308016)/i(272507),	-- Premier Warlord's Mortarplate Headpiece
-s(308017)/i(272508),	-- Premier General's Mortarplate Leggings
-s(308018)/i(272509),	-- Premier General's Mortarplate Shoulders
-s(308019)/i(272510),	-- Premier Centurion's Mortarplate Boots
-s(308020)/i(272511),	-- Premier Legionnaire's Mortarplate Armguards
-s(308021)/i(272512),	-- Premier Legionnaire's Mortarplate Girdle
-s(308022)/i(272513),	-- Premier Champion's Mortarplate Gauntlets
-s(308023)/i(272514),	-- Premier Warlord's Dragonhide Hauberk
-s(308024)/i(272515),	-- Premier Warlord's Dragonhide Helmet
-s(308025)/i(272516),	-- Premier General's Dragonhide Epaulets
-s(308026)/i(272517),	-- Premier General's Dragonhide Leggings
-s(308027)/i(272518),	-- Premier Legionnaire's Dragonhide Bracers
-s(308028)/i(272519),	-- Premier Centurion's Dragonhide Boots
-s(308029)/i(272520),	-- Premier Champion's Dragonhide Gloves
-s(308030)/i(272521),	-- Premier Legionnaire's Dragonhide Belt
-s(308031)/i(272522),	-- Premier Legionnaire's Shadowhide Girdle
-s(308032)/i(272523),	-- Premier Centurion's Shadowhide Treads
-s(308033)/i(272524),	-- Premier Legionnaire's Shadowhide Armsplints
-s(308034)/i(272525),	-- Premier Champion's Shadowhide Mitts
-s(308035)/i(272526),	-- Premier Warlord's Shadowhide Helm
-s(308036)/i(272527),	-- Premier General's Shadowhide Spaulders
-s(308037)/i(272528),	-- Premier Warlord's Shadowhide Breastplate
-s(308038)/i(272529),	-- Premier General's Shadowhide Legguards
-s(308039)/i(272530),	-- Premier Warlord's Chain Chestpiece
-s(308040)/i(272531),	-- Premier Warlord's Chain Helmet
-s(308041)/i(272532),	-- Premier General's Chain Legguards
-s(308042)/i(272533),	-- Premier General's Chain Shoulders
-s(308043)/i(272534),	-- Premier Centurion's Chain Sabatons
-s(308044)/i(272535),	-- Premier Legionnaire's Chain Wristguards
-s(308045)/i(272536),	-- Premier Champion's Chain Gloves
-s(308046)/i(272537),	-- Premier Legionnaire's Chain Girdle
-s(308047)/i(272538),	-- Premier Centurion's Linked Boots
-s(308048)/i(272539),	-- Premier Champion's Linked Gauntlets
-s(308049)/i(272540),	-- Premier Legionnaire's Linked Waistband
-s(308050)/i(272541),	-- Premier Legionnaire's Linked Bracers
-s(308051)/i(272542),	-- Premier Warlord's Linked Armor
-s(308052)/i(272543),	-- Premier Warlord's Linked Helm
-s(308053)/i(272544),	-- Premier General's Linked Leggings
-s(308054)/i(272545),	-- Premier General's Linked Spaulders
 s(308055)/i(272546),	--
 s(308056)/i(272547),	--
-s(308057)/i(272548),	-- Premier Felweave Robe
-s(308058)/i(272549),	-- Premier Felweave Shoulders
-s(308059)/i(272550),	-- Premier Felweave Belt
-s(308060)/i(272551),	-- Premier Felweave Bracers
-s(308061)/i(272552),	-- Premier Felweave Boots
-s(308062)/i(272553),	-- Premier Felweave Gloves
-s(308063)/i(272554),	-- Premier Centurion's Felweave Boots
-s(308064)/i(272555),	-- Premier Legionnaire's Felweave Bracers
-s(308065)/i(272556),	-- Premier Champion's Felweave Gloves
-s(308066)/i(272557),	-- Premier Legionnaire's Felweave Belt
-s(308067)/i(272558),	-- Premier General's Felweave Mantle
-s(308068)/i(272559),	-- Premier Warlord's Felweave Hood
-s(308069)/i(272560),	-- Premier Warlord's Felweave Robe
-s(308070)/i(272561),	-- Premier General's Felweave Pants
-s(308071)/i(272562),	-- Premier Satin Cowl
-s(308072)/i(272563),	-- Premier Satin Trousers
-s(308073)/i(272564),	-- Premier Satin Vestments
-s(308074)/i(272565),	-- Premier Satin Shoulderpads
-s(308075)/i(272566),	-- Premier Satin Sash
-s(308076)/i(272567),	-- Premier Satin Cuffs
-s(308077)/i(272568),	-- Premier Satin Boots
-s(308078)/i(272569),	-- Premier Satin Gloves
-s(308079)/i(272570),	-- Premier Centurion's Satin Boots
-s(308080)/i(272571),	-- Premier Legionnaire's Satin Bracers
-s(308081)/i(272572),	-- Premier Champion's Satin Gloves
-s(308082)/i(272573),	-- Premier Legionnaire's Satin Cinch
-s(308083)/i(272574),	-- Premier General's Satin Mantle
-s(308084)/i(272575),	-- Premier Warlord's Satin Cowl
-s(308085)/i(272576),	-- Premier Warlord's Satin Robes
-s(308086)/i(272577),	-- Premier General's Satin Leggings
-s(308087)/i(272578),	-- Premier Sergeant's Cloak
-s(308088)/i(272579),	-- Premier Mortarplate Bracers
 s(308089)/i(272580),	-- First Sergeant's Plate Bracers
 s(308090)/i(272581),	-- First Sergeant's Mail Wristguards
-s(308091)/i(272582),	-- Premier Dragonhide Armguards
 s(308092)/i(272583),	--
 s(308093)/i(272584),	--
 s(308094)/i(272585),	--
 s(308095)/i(272587),	--
 s(308096)/i(272588),	--
-s(308097)/i(272589),	-- Premier Sergeant's Cape
 s(308098)/i(272590),	--
-s(308099)/i(272591),	-- Premier High Warlord's Shield Wall
-s(308100)/i(272592),	-- Premier High Warlord's Cleaver
-s(308101)/i(272593),	-- Premier High Warlord's Battle Axe
-s(308102)/i(272594),	-- Premier High Warlord's Recurve
-s(308103)/i(272595),	-- Premier High Warlord's Crossbow
-s(308104)/i(272596),	-- Premier High Warlord's Razor
-s(308105)/i(272597),	-- Premier High Warlord's Right Claw
-s(308106)/i(272598),	-- Premier High Warlord's Left Claw
-s(308107)/i(272599),	-- Premier High Warlord's Street Sweeper
-s(308108)/i(272600),	-- Premier High Warlord's Bludgeon
-s(308109)/i(272601),	-- Premier High Warlord's Pulverizer
-s(308110)/i(272602),	-- Premier High Warlord's Pig Sticker
-s(308111)/i(272603),	-- Premier High Warlord's War Staff
-s(308112)/i(272604),	-- Premier High Warlord's Greatsword
 s(308113)/i(272605),	--
-s(308114)/i(272606),	-- Premier Kodohide Treads
 s(308115)/i(272607),	--
-s(308116)/i(272608),	-- Premier Shadowhide Walkers
-s(308117)/i(272609),	-- Premier Linked Greaves
 s(308118)/i(272610),	--
-s(308119)/i(272611),	-- Premier Silken Walkers
 s(308120)/i(272612),	--
 s(308121)/i(272613),	--
-s(308122)/i(272614),	-- Premier Dragonhide Grips
 s(308123)/i(272615),	--
 s(308124)/i(272616),	--
-s(308125)/i(272617),	-- Premier Mail Vices
 s(308126)/i(272618),	--
-s(308127)/i(272619),	-- Premier Silken Handwraps
 s(308128)/i(272620),	--
 s(308129)/i(272621),	--
 s(308130)/i(272622),	--
 s(308131)/i(272623),	--
 s(308132)/i(272624),	--
-s(308133)/i(272625),	-- Premier Linked Hauberk
-s(308134)/i(272626),	-- Premier Kodohide Chestpiece
-s(308135)/i(272627),	-- Premier Kodohide Leggings
 s(308136)/i(272628),	--
 s(308137)/i(272629),	--
-s(308138)/i(272630),	-- Premier Felweave Legguards
 s(308139)/i(272631),	--
 s(308140)/i(272632),	--
 s(308141)/i(272633),	--
-s(308142)/i(272634),	-- Premier Silken Tunic
 s(308143)/i(272635),	--
-s(308144)/i(272636),	-- Premier Mail Legguards
-s(308145)/i(272637),	-- Premier Mortarplate Shoulders
 s(308146)/i(272638),	--
 s(308147)/i(272639),	--
-s(308148)/i(272640),	-- Premier Chain Shoulders
-s(308149)/i(272641),	-- Premier Kodohide Headguard
-s(308150)/i(272642),	-- Premier Kodohide Shoulders
-s(308151)/i(272643),	-- Premier Felweave Cowl
 s(308152)/i(272644),	--
 s(308153)/i(272645),	--
 s(308154)/i(272646),	--
-s(308155)/i(272647),	-- Premier Linked Headguard
-s(308156)/i(272648),	-- Premier Mail Pauldrons
-s(308157)/i(272649),	-- Premier Silken Hood
-s(308158)/i(272650),	-- Premier Silken Mantle
 s(308159)/i(272651),	--
 s(308160)/i(272652),	--
 s(308161)/i(272653),	--
 s(308162)/i(272654),	--
 s(308163)/i(272655),	--
-s(308164)/i(272656),	-- Premier Lunarhide Leggings
-s(308165)/i(272657),	-- Premier Dreadweave Legguards
 s(308166)/i(272658),	--
 s(308167)/i(272659),	--
 s(308168)/i(272660),	--
 s(308169)/i(272661),	--
 s(308170)/i(272662),	--
-s(308171)/i(272663),	-- Premier Silken Legguards
 s(308172)/i(272664),	--
 s(308173)/i(272665),	--
 s(308174)/i(272666),	--
 s(308175)/i(272667),	--
 s(308176)/i(272668),	--
-s(308177)/i(272669),	-- Premier Lunarhide Headguard
-s(308178)/i(272670),	-- Premier Lunarhide Shoulders
-s(308179)/i(272671),	-- Premier Dreadweave Cowl
 s(308180)/i(272672),	--
 s(308181)/i(272673),	--
 s(308182)/i(272674),	--
 s(308183)/i(272675),	--
 s(308184)/i(272676),	--
-s(308185)/i(272677),	-- Premier Mooncloth Hood
-s(308186)/i(272678),	-- Premier Mooncloth Mantle
 s(308187)/i(272679),	--
-s(308188)/i(272680),	-- Premier Magus Mantle
-s(308189)/i(272681),	-- Premier High Warlord's Battle Mace
-s(308190)/i(272682),	-- Premier High Warlord's Destroyer
-s(308191)/i(272683),	-- Premier High Warlord's Spellblade
-s(308192)/i(272684),	-- Premier High Warlord's Quickblade
-s(308193)/i(272685),	-- Premier High Warlord's Tome of Destruction
-s(308194)/i(272686),	-- Premier High Warlord's Tome of Mending
 s(308195)/i(272687),	--
 s(308196)/i(272688),	--
 s(308197)/i(272689),	--
@@ -6687,141 +6251,17 @@ s(308199)/i(272691),	--
 s(308200)/i(272692),	--
 s(308204)/i(272696),	--
 s(308205)/i(272697),	--
-s(308208)/i(272700),	-- Premier Silk Sash
-s(308209)/i(272701),	-- Premier Silk Boots
-s(308210)/i(272702),	-- Premier Silk Cuffs
-s(308211)/i(272703),	-- Premier Silk Gloves
-s(308212)/i(272704),	-- Premier Leather Boots
-s(308213)/i(272705),	-- Premier Beasthide Footwraps
-s(308214)/i(272706),	-- Premier Leather Bracers
-s(308215)/i(272707),	-- Premier Beasthide Armsplints
-s(308216)/i(272708),	-- Premier Leather Gauntlets
-s(308217)/i(272709),	-- Premier Beasthide Gloves
-s(308218)/i(272710),	-- Premier Leather Belt
-s(308219)/i(272711),	-- Premier Beasthide Girdle
-s(308220)/i(272712),	-- Premier Chainmail Girdle
-s(308221)/i(272713),	-- Premier Chainmail Boots
 s(308222)/i(272714),	--
-s(308223)/i(272715),	-- Premier Chainmail Gauntlets
-s(308226)/i(272718),	-- Premier Chevalier Sabatons
-s(308227)/i(272719),	-- Premier Chevalier Gauntlets
-s(308228)/i(272720),	-- Premier Chevalier Cinch
-s(308229)/i(272721),	-- Premier Chevalier Armsplints
-s(308230)/i(272722),	-- Premier Silk Raiment
-s(308231)/i(272723),	-- Premier Silk Leggings
-s(308232)/i(272724),	-- Premier Silk Spaulders
-s(308233)/i(272725),	-- Premier Silk Crown
-s(308234)/i(272726),	-- Premier Leather Armor
-s(308235)/i(272727),	-- Premier Leather Veil
-s(308236)/i(272728),	-- Premier Leather Legguards
-s(308237)/i(272729),	-- Premier Leather Spaulders
-s(308238)/i(272730),	-- Premier Beasthide Tunic
-s(308239)/i(272731),	-- Premier Beasthide Leggings
-s(308240)/i(272732),	-- Premier Beasthide Epaulets
-s(308241)/i(272733),	-- Premier Beasthide Shroud
-s(308242)/i(272734),	-- Premier Chainmail Hauberk
-s(308243)/i(272735),	-- Premier Chainmail Leggings
-s(308244)/i(272736),	-- Premier Chainmail Pauldrons
-s(308245)/i(272737),	-- Premier Chainmail Helmet
-s(308250)/i(272742),	-- Premier Chevalier Breastplate
-s(308251)/i(272743),	-- Premier Chevalier Headguard
-s(308252)/i(272744),	-- Premier Chevalier Leggings
-s(308253)/i(272745),	-- Premier Chevalier Shoulders
-s(308254)/i(272746),	-- Premier Knight-Champion's Silk Footwraps
-s(308255)/i(272747),	-- Premier Knight-Captain's Silk Bracers
-s(308256)/i(272748),	-- Premier Knight-Captain's Silk Sash
-s(308257)/i(272749),	-- Premier Lieutenant Commander's Silk Gloves
-s(308258)/i(272750),	-- Premier Field Marshal's Silk Coronet
-s(308259)/i(272751),	-- Premier Marshal's Silk Leggings
-s(308260)/i(272752),	-- Premier Field Marshal's Silk Vestments
-s(308261)/i(272753),	-- Premier Marshal's Silk Spaulders
-s(308262)/i(272754),	-- Premier Knight-Captain's Beasthide Bracers
-s(308263)/i(272755),	-- Premier Knight-Champion's Leather Footguards
-s(308264)/i(272756),	-- Premier Knight-Captain's Beasthide Waistguard
-s(308265)/i(272757),	-- Premier Lieutenant Commander's Beasthide Gauntlets
-s(308266)/i(272758),	-- Premier Marshal's Beasthide Spaulders
-s(308267)/i(272759),	-- Premier Marshal's Beasthide Legguards
-s(308268)/i(272760),	-- Premier Field Marshal's Beasthide Helmet
-s(308269)/i(272761),	-- Premier Field Marshal's Beasthide Breastplate
-s(308270)/i(272762),	-- Premier Field Marshal's Leather Chestpiece
-s(308271)/i(272763),	-- Premier Lieutenant Commander's Leather Handgrips
-s(308272)/i(272764),	-- Premier Field Marshal's Leather Mask
-s(308273)/i(272765),	-- Premier Marshal's Leather Leggings
-s(308274)/i(272766),	-- Premier Marshal's Leather Epaulets
-s(308275)/i(272767),	-- Premier Knight-Captain's Leather Cinch
-s(308276)/i(272768),	-- Premier Knight-Champion's Beasthide Boots
-s(308277)/i(272769),	-- Premier Knight-Captain's Leather Armsplints
-s(308278)/i(272770),	-- Premier Knight-Captain's Chainmail Bracers
-s(308279)/i(272771),	-- Premier Knight-Champion's Chainmail Boots
-s(308280)/i(272772),	-- Premier Lieutenant Commander's Chainmail Grips
-s(308281)/i(272773),	-- Premier Knight-Captain's Chainmail Girdle
-s(308282)/i(272774),	-- Premier Field Marshal's Chainmail Helm
-s(308283)/i(272775),	-- Premier Field Marshal's Chainmail Breastplate
-s(308284)/i(272776),	-- Premier Marshal's Chainmail Legguards
-s(308285)/i(272777),	-- Premier Marshal's Chainmail Spaulders
-s(308286)/i(272778),	-- Premier Knight-Captain's Chevalier Armguards
-s(308287)/i(272779),	-- Premier Knight-Captain's Chevalier Belt
-s(308288)/i(272780),	-- Premier Lieutenant Commander's Chevalier Gloves
-s(308289)/i(272781),	-- Premier Knight-Champion's Chevalier Boots
-s(308290)/i(272782),	-- Premier Field Marshal's Chevalier Chestplate
-s(308291)/i(272783),	-- Premier Field Marshal's Chevalier Faceguard
-s(308292)/i(272784),	-- Premier Marshal's Chevalier Legplates
-s(308293)/i(272785),	-- Premier Marshal's Chevalier Pauldrons
-s(308294)/i(272786),	-- Premier Field Marshal's Plate Armor
-s(308295)/i(272787),	-- Premier Field Marshal's Plate Helm
-s(308296)/i(272788),	-- Premier Marshal's Plate Legguards
-s(308297)/i(272789),	-- Premier Marshal's Plate Shoulderguards
-s(308298)/i(272790),	-- Premier Knight-Captain's Plate Bracers
-s(308299)/i(272791),	-- Premier Knight-Captain's Plate Girdle
-s(308300)/i(272792),	-- Premier Knight-Champion's Plate Boots
-s(308301)/i(272793),	-- Premier Lieutenant Commander's Plate Gauntlets
-s(308302)/i(272794),	-- Premier Dreadweave Boots
-s(308303)/i(272795),	-- Premier Dreadweave Bracers
-s(308304)/i(272796),	-- Premier Dreadweave Gloves
-s(308305)/i(272797),	-- Premier Dreadweave Belt
 s(308306)/i(272798),	--
 s(308307)/i(272799),	--
-s(308308)/i(272800),	-- Premier Dreadweave Robe
-s(308309)/i(272801),	-- Premier Dreadweave Mantle
-s(308310)/i(272802),	-- Premier Field Marshal's Dreadweave Coronal
-s(308311)/i(272803),	-- Premier Marshal's Dreadweave Leggings
-s(308312)/i(272804),	-- Premier Marshal's Dreadweave Shoulders
-s(308313)/i(272805),	-- Premier Field Marshal's Dreadweave Robe
-s(308314)/i(272806),	-- Premier Knight-Captain's Dreadweave Cuffs
-s(308315)/i(272807),	-- Premier Knight-Champion's Dreadweave Boots
-s(308316)/i(272808),	-- Premier Lieutenant Commander's Dreadweave Gloves
-s(308317)/i(272809),	-- Premier Knight-Captain's Dreadweave Sash
-s(308318)/i(272810),	-- Premier Voidcloth Boots
-s(308319)/i(272811),	-- Premier Voidcloth Cuffs
-s(308320)/i(272812),	-- Premier Voidcloth Gloves
-s(308321)/i(272813),	-- Premier Voidcloth Cord
-s(308322)/i(272814),	-- Premier Voidcloth Diadem
-s(308323)/i(272815),	-- Premier Voidcloth Leggings
-s(308324)/i(272816),	-- Premier Voidcloth Robes
-s(308325)/i(272817),	-- Premier Voidcloth Amice
-s(308326)/i(272818),	-- Premier Field Marshal's Voidcloth Headdress
-s(308327)/i(272819),	-- Premier Marshal's Voidcloth Pants
-s(308328)/i(272820),	-- Premier Marshal's Voidcloth Mantle
-s(308329)/i(272821),	-- Premier Field Marshal's Voidcloth Vestments
-s(308330)/i(272822),	-- Premier Knight-Captain's Voidcloth Bracers
-s(308331)/i(272823),	-- Premier Knight-Champion's Voidcloth Sandals
-s(308332)/i(272824),	-- Premier Lieutenant Commander's Voidcloth Gloves
-s(308333)/i(272825),	-- Premier Knight-Captain's Voidcloth Sash
 s(308334)/i(272826),	--
 s(308335)/i(272827),	--
 s(308337)/i(272829),	--
-s(308338)/i(272830),	-- Premier Chainmail Armguards
 s(308339)/i(272831),	--
 s(308340)/i(272832),	--
 s(308341)/i(272833),	--
-s(308342)/i(272834),	-- Premier Dreamhide Armsplints
-s(308343)/i(272835),	-- Premier Lunarhide Armsplints
 s(308344)/i(272836),	--
 s(308345)/i(272837),	--
-s(308360)/i(272852),	-- Premier Luminous Breastplate
-s(308361)/i(272853),	-- Premier Luminous Leggings
-s(308362)/i(272854),	-- Premier Luminous Headguard
-s(308363)/i(272855),	-- Premier Luminous Shoulders
 s(308368)/i(272860),	--
 s(308369)/i(272861),	--
 s(308370)/i(272862),	--
@@ -6830,231 +6270,22 @@ s(308372)/i(272864),	--
 s(308373)/i(272865),	--
 s(308433)/i(273166),	-- Monster - Sword1H, Skyborne (Blue - Glowing)
 s(308434)/i(273167),	-- Monster - Staff, Skyborne (White - Glow)
-s(308452)/i(273324),	-- Premier Mortarplate Girdle
-s(308454)/i(273327),	-- Premier Knight-Captain's Luminous Armguards
-s(308455)/i(273328),	-- Premier Knight-Captain's Luminous Belt
-s(308456)/i(273329),	-- Premier Lieutenant Commander's Luminous Gloves
-s(308457)/i(273330),	-- Premier Knight-Champion's Luminous Boots
-s(308458)/i(273331),	-- Premier Field Marshal's Luminous Chestplate
-s(308459)/i(273332),	-- Premier Field Marshal's Luminous Faceguard
-s(308460)/i(273333),	-- Premier Marshal's Luminous Legplates
-s(308461)/i(273334),	-- Premier Marshal's Luminous Pauldrons
-s(308462)/i(273336),	-- Premier Centurion's Mail Boots
-s(308463)/i(273337),	-- Premier Champion's Mail Gauntlets
-s(308464)/i(273338),	-- Premier Legionnaire's Mail Waistband
-s(308465)/i(273339),	-- Premier Legionnaire's Mail Bracers
-s(308466)/i(273340),	-- Premier Warlord's Mail Armor
-s(308467)/i(273341),	-- Premier Warlord's Mail Helm
-s(308468)/i(273342),	-- Premier General's Mail Leggings
-s(308469)/i(273343),	-- Premier General's Mail Spaulders
-s(308470)/i(273344),	-- Premier Centurion's Ringmail Boots
-s(308471)/i(273345),	-- Premier Champion's Ringmail Gauntlets
-s(308472)/i(273346),	-- Premier Legionnaire's Ringmail Waistband
-s(308473)/i(273347),	-- Premier Legionnaire's Ringmail Bracers
-s(308474)/i(273348),	-- Premier Warlord's Ringmail Armor
-s(308475)/i(273349),	-- Premier Warlord's Ringmail Helm
-s(308476)/i(273350),	-- Premier General's Ringmail Leggings
-s(308477)/i(273351),	-- Premier General's Ringmail Spaulders
-s(308478)/i(273352),	-- Premier Linked Girdle
-s(308479)/i(273353),	-- Premier Mail Wristguards
 s(308480)/i(273354),	--
-s(308481)/i(273355),	-- Premier Ringmail Walkers
-s(308482)/i(273356),	-- Premier Ringmail Helm
-s(308483)/i(273357),	-- Premier Ringmail Chestpiece
-s(308484)/i(273358),	-- Premier Ringmail Vices
-s(308485)/i(273359),	-- Premier Ringmail Legguards
-s(308486)/i(273360),	-- Premier Ringmail Pauldrons
-s(308487)/i(273361),	-- Premier Ringmail Wristguards
-s(308488)/i(273362),	-- Premier Ringmail Girdle
-s(308489)/i(273363),	-- Premier Luminous Gauntlets
-s(308490)/i(273364),	-- Premier Luminous Armsplints
-s(308491)/i(273365),	-- Premier Luminous Sabatons
-s(308492)/i(273366),	-- Premier Luminous Cinch
-s(308493)/i(273367),	-- Premier Kodohide Waistband
-s(308494)/i(273368),	-- Premier Lunarhide Gloves
-s(308495)/i(273369),	-- Premier Lunarhide Girdle
-s(308496)/i(273370),	-- Premier Lunarhide Footwraps
-s(308497)/i(273371),	-- Premier Lunarhide Tunic
-s(308498)/i(273372),	-- Premier Mail Girdle
-s(308499)/i(273373),	-- Premier Dreamhide Leggings
-s(308500)/i(273374),	-- Premier Dreamhide Headguard
-s(308501)/i(273375),	-- Premier Dreamhide Shoulders
 s(308502)/i(273376),	--
-s(308503)/i(273377),	-- Premier Dreamhide Gloves
-s(308504)/i(273378),	-- Premier Dreamhide Girdle
-s(308505)/i(273379),	-- Premier Dreamhide Footwraps
-s(308506)/i(273380),	-- Premier Dreamhide Tunic
-s(308507)/i(273381),	-- Premier Wyrmhide Armguards
-s(308508)/i(273382),	-- Premier Wyrmhide Gauntlets
-s(308509)/i(273383),	-- Premier Wyrmhide Treads
-s(308510)/i(273384),	-- Premier Wyrmhide Chestpiece
-s(308511)/i(273385),	-- Premier Wyrmhide Leggings
-s(308512)/i(273386),	-- Premier Wyrmhide Headguard
-s(308513)/i(273387),	-- Premier Wyrmhide Shoulders
-s(308514)/i(273388),	-- Premier Wyrmhide Waistband
-s(308515)/i(273389),	-- Premier Knight-Captain's Lunarhide Bracers
-s(308516)/i(273390),	-- Premier Knight-Captain's Lunarhide Waistguard
-s(308517)/i(273391),	-- Premier Lieutenant Commander's Lunarhide Gauntlets
-s(308518)/i(273392),	-- Premier Marshal's Lunarhide Spaulders
-s(308519)/i(273393),	-- Premier Marshal's Lunarhide Legguards
-s(308520)/i(273394),	-- Premier Field Marshal's Lunarhide Helmet
-s(308521)/i(273395),	-- Premier Field Marshal's Lunarhide Breastplate
-s(308522)/i(273396),	-- Premier Knight-Champion's Lunarhide Boots
-s(308523)/i(273397),	-- Premier Knight-Captain's Dreamhide Bracers
-s(308524)/i(273398),	-- Premier Knight-Captain's Dreamhide Waistguard
-s(308525)/i(273399),	-- Premier Lieutenant Commander's Dreamhide Gauntlets
-s(308526)/i(273400),	-- Premier Marshal's Dreamhide Spaulders
-s(308527)/i(273401),	-- Premier Marshal's Dreamhide Legguards
-s(308528)/i(273402),	-- Premier Field Marshal's Dreamhide Helmet
-s(308529)/i(273403),	-- Premier Field Marshal's Dreamhide Breastplate
-s(308530)/i(273404),	-- Premier Knight-Champion's Dreamhide Boots
-s(308531)/i(273405),	-- Premier Warlord's Wyrmhide Hauberk
-s(308532)/i(273406),	-- Premier Warlord's Wyrmhide Helmet
-s(308533)/i(273407),	-- Premier General's Wyrmhide Epaulets
-s(308534)/i(273408),	-- Premier General's Wyrmhide Leggings
-s(308535)/i(273409),	-- Premier Legionnaire's Wyrmhide Bracers
-s(308536)/i(273410),	-- Premier Centurion's Wyrmhide Boots
-s(308537)/i(273411),	-- Premier Champion's Wyrmhide Gloves
-s(308538)/i(273412),	-- Premier Legionnaire's Wyrmhide Belt
-s(308539)/i(273413),	-- Premier Warlord's Kodohide Hauberk
-s(308540)/i(273414),	-- Premier Warlord's Kodohide Helmet
-s(308541)/i(273415),	-- Premier General's Kodohide Epaulets
-s(308542)/i(273416),	-- Premier General's Kodohide Leggings
-s(308543)/i(273417),	-- Premier Legionnaire's Kodohide Bracers
-s(308544)/i(273418),	-- Premier Centurion's Kodohide Boots
-s(308545)/i(273419),	-- Premier Champion's Kodohide Gloves
-s(308546)/i(273420),	-- Premier Legionnaire's Kodohide Belt
-s(308547)/i(273421),	-- Premier Field Marshal's Mooncloth Headdress
-s(308548)/i(273422),	-- Premier Marshal's Mooncloth Pants
-s(308549)/i(273423),	-- Premier Marshal's Mooncloth Mantle
-s(308550)/i(273424),	-- Premier Field Marshal's Mooncloth Vestments
-s(308551)/i(273425),	-- Premier Knight-Captain's Mooncloth Bracers
-s(308552)/i(273426),	-- Premier Knight-Champion's Mooncloth Sandals
-s(308553)/i(273427),	-- Premier Lieutenant Commander's Mooncloth Gloves
-s(308554)/i(273428),	-- Premier Knight-Captain's Mooncloth Sash
-s(308555)/i(273429),	-- Premier Centurion's Silken Boots
-s(308556)/i(273430),	-- Premier Legionnaire's Silken Bracers
-s(308557)/i(273431),	-- Premier Champion's Silken Gloves
-s(308558)/i(273432),	-- Premier Legionnaire's Silken Cinch
-s(308559)/i(273433),	-- Premier General's Silken Mantle
-s(308560)/i(273434),	-- Premier Warlord's Silken Cowl
-s(308561)/i(273435),	-- Premier Warlord's Silken Robes
-s(308562)/i(273436),	-- Premier General's Silken Leggings
-s(308563)/i(273443),	-- Premier Mooncloth Boots
-s(308564)/i(273444),	-- Premier Mooncloth Cuffs
-s(308565)/i(273445),	-- Premier Mooncloth Gloves
 s(308566)/i(273446),	--
-s(308567)/i(273447),	-- Premier Mooncloth Leggings
-s(308568)/i(273448),	-- Premier Mooncloth Robes
-s(308569)/i(273449),	-- Premier Mooncloth Cord
-s(308570)/i(273450),	-- Premier Silken Cuffs
 s(308609)/i(273816),	-- Apprentice's Blouse
 s(308612)/i(273822),	-- Vengeance
-s(308616)/i(273828),	--
 s(308618)/i(273830),	--
-s(308619)/i(273832),	--
-s(308647)/i(274035),	-- Staghide Drape
 s(308690)/i(274173),	--
 s(308691)/i(274174),	--
 s(308692)/i(274175),	--
-s(308693)/i(274176),	-- Premier Scalemail Walkers
-s(308694)/i(274177),	-- Premier Flatmail Grips
-s(308695)/i(274178),	-- Premier Scalemail Helm
-s(308696)/i(274179),	-- Premier Scalemail Chestpiece
-s(308697)/i(274180),	-- Premier Flatmail Leggings
-s(308698)/i(274181),	-- Premier Flatmail Shoulders
-s(308699)/i(274182),	-- Premier Flatmail Wristguards
-s(308700)/i(274183),	-- Premier Knight-Champion's Flatmail Boots
-s(308701)/i(274184),	-- Premier Lieutenant Commander's Flatmail Gauntlets
-s(308702)/i(274185),	-- Premier Knight-Captain's Flatmail Waistband
-s(308703)/i(274186),	-- Premier Knight-Captain's Flatmail Bracers
-s(308704)/i(274187),	-- Premier Field Marshal's Flatmail Armor
-s(308705)/i(274188),	-- Premier Field Marshal's Flatmail Helm
-s(308706)/i(274189),	-- Premier Marshal's Flatmail Leggings
-s(308707)/i(274190),	-- Premier Marshal's Flatmail Spaulders
 s(308708)/i(274191),	--
-s(308709)/i(274192),	-- Premier Flatmail Greaves
-s(308710)/i(274193),	-- Premier Scalemail Vices
-s(308711)/i(274194),	-- Premier Flatmail Hauberk
-s(308712)/i(274195),	-- Premier Scalemail Legguards
-s(308713)/i(274196),	-- Premier Flatmail Headguard
-s(308714)/i(274197),	-- Premier Scalemail Pauldrons
-s(308715)/i(274198),	-- Premier Knight-Champion's Scalemail Boots
-s(308716)/i(274199),	-- Premier Lieutenant Commander's Scalemail Gauntlets
-s(308717)/i(274200),	-- Premier Knight-Captain's Scalemail Waistband
-s(308718)/i(274201),	-- Premier Knight-Captain's Scalemail Bracers
-s(308719)/i(274202),	-- Premier Field Marshal's Scalemail Armor
-s(308720)/i(274203),	-- Premier Field Marshal's Scalemail Helm
-s(308721)/i(274204),	-- Premier Marshal's Scalemail Leggings
-s(308722)/i(274205),	-- Premier Marshal's Scalemail Spaulders
-s(308723)/i(274206),	-- Premier Knight-Champion's Linkmail Boots
-s(308724)/i(274207),	-- Premier Lieutenant Commander's Linkmail Gauntlets
-s(308725)/i(274208),	-- Premier Knight-Captain's Linkmail Waistband
-s(308726)/i(274209),	-- Premier Knight-Captain's Linkmail Bracers
-s(308727)/i(274210),	-- Premier Field Marshal's Linkmail Armor
-s(308728)/i(274211),	-- Premier Field Marshal's Linkmail Helm
-s(308729)/i(274212),	-- Premier Marshal's Linkmail Leggings
-s(308730)/i(274213),	-- Premier Marshal's Linkmail Spaulders
-s(308731)/i(274214),	-- Premier Flatmail Girdle
-s(308732)/i(274215),	-- Premier Scalemail Wristguards
 s(308733)/i(274216),	--
-s(308734)/i(274217),	-- Premier Linkmail Walkers
-s(308735)/i(274218),	-- Premier Linkmail Helm
-s(308736)/i(274219),	-- Premier Linkmail Chestpiece
-s(308737)/i(274220),	-- Premier Linkmail Vices
-s(308738)/i(274221),	-- Premier Linkmail Legguards
-s(308739)/i(274222),	-- Premier Linkmail Pauldrons
-s(308740)/i(274223),	-- Premier Linkmail Wristguards
-s(308741)/i(274224),	-- Premier Linkmail Girdle
-s(308742)/i(274225),	-- Premier Scalemail Girdle
-s(308743)/i(274226),	-- Premier Scaled Sabatons
-s(308744)/i(274227),	-- Premier Scaled Gauntlets
-s(308745)/i(274228),	-- Premier Scaled Cinch
-s(308746)/i(274229),	-- Premier Scaled Armsplints
-s(308747)/i(274230),	-- Premier Scaled Breastplate
-s(308748)/i(274231),	-- Premier Scaled Headguard
-s(308749)/i(274232),	-- Premier Scaled Leggings
-s(308750)/i(274233),	-- Premier Scaled Shoulders
-s(308751)/i(274234),	-- Premier Legionnaire's Scaled Armguards
-s(308752)/i(274235),	-- Premier Legionnaire's Scaled Belt
-s(308753)/i(274236),	-- Premier Champion's Scaled Gloves
-s(308754)/i(274237),	-- Premier Centurion's Scaled Boots
-s(308755)/i(274238),	-- Premier Warlord's Scaled Chestplate
-s(308756)/i(274239),	-- Premier Warlord's Scaled Faceguard
-s(308757)/i(274240),	-- Premier General's Scaled Legplates
-s(308758)/i(274241),	-- Premier General's Scaled Pauldrons
 s(308759)/i(274242),	--
 s(308760)/i(274243),	--
-s(308761)/i(274244),	-- Premier Lamellar Breastplate
-s(308762)/i(274245),	-- Premier Lamellar Leggings
-s(308763)/i(274246),	-- Premier Lamellar Headguard
-s(308764)/i(274247),	-- Premier Lamellar Shoulders
-s(308765)/i(274248),	-- Premier Legionnaire's Lamellar Armguards
-s(308766)/i(274249),	-- Premier Legionnaire's Lamellar Belt
-s(308767)/i(274250),	-- Premier Champion's Lamellar Gloves
-s(308768)/i(274251),	-- Premier Centurion's Lamellar Boots
-s(308769)/i(274252),	-- Premier Warlord's Lamellar Chestplate
-s(308770)/i(274253),	-- Premier Warlord's Lamellar Faceguard
-s(308771)/i(274254),	-- Premier General's Lamellar Legplates
-s(308772)/i(274255),	-- Premier General's Lamellar Pauldrons
-s(308773)/i(274256),	-- Premier Lamellar Gauntlets
-s(308774)/i(274257),	-- Premier Lamellar Armsplints
-s(308775)/i(274258),	-- Premier Lamellar Sabatons
-s(308776)/i(274259),	-- Premier Lamellar Cinch
-s(308777)/i(274265),	--
-s(308779)/i(274270),	--
-s(308780)/i(274271),	--
-s(308856)/i(274380),	--
-s(308857)/i(274381),	--
 s(308858)/i(274382),	--
-s(308859)/i(274383),	-- Kanai's Knife
 s(308867)/i(274409),	--
-s(308872)/i(274425),	--
-s(308873)/i(274428),	--
 s(308874)/i(274429),	-- Monster Weapon
-s(308875)/i(274430),	--
-s(308876)/i(274431),	--
-s(308877)/i(274432),	--
 s(308882)/i(274440),	--
 s(308883)/i(274441),	--
 s(308884)/i(274442),	--
@@ -7064,75 +6295,12 @@ s(308889)/i(274460),	-- Monster - Shield, Night Elf Huntress
 s(308890)/i(274461),	-- Monster - Glaive, Night Elf Huntress
 s(308891)/i(274466),	-- Monster - Polearm, 2H NightElf
 s(308892)/i(274480),	-- Monster - Staff, Druid of the Talon
-s(308894)/i(274484),	--
-s(308895)/i(274485),	--
 s(308897)/i(274501),	-- Monster - Sword, Golden Long
 s(308903)/i(274560),	-- Hyjal Summit Trash Weapon
-s(308912)/i(274606),	--
-s(308913)/i(274607),	--
-s(308918)/i(274612),	--
-s(308919)/i(274613),	--
-s(308920)/i(274614),	--
-s(308940)/i(274638),	--
-s(308941)/i(274639),	--
-s(308942)/i(274643),	--
-s(308943)/i(274644),	--
-s(308944)/i(274645),	--
-s(308945)/i(274646),	--
-s(308946)/i(274647),	--
-s(308947)/i(274651),	--
-s(308948)/i(274652),	--
-s(308949)/i(274653),	--
-s(308951)/i(274655),	--
-s(308952)/i(274657),	--
-s(308953)/i(274658),	--
-s(308954)/i(274659),	--
-s(308955)/i(274660),	--
-s(308959)/i(274718),	-- Lost Veteran's Sabatons
-s(308960)/i(274719),	-- Forgotten Trompers
-s(308961)/i(274720),	-- Abandoned Boots
-s(308962)/i(274721),	-- Tattered Sandals
 s(309092)/i(274960),	--
-s(309104)/i(275004),	--
-s(309109)/i(275009),	--
-s(309262)/i(275291),	-- Staff of the Deeproar
-s(309263)/i(275293),	-- Barkskin Scepter
-s(309264)/i(275296),	-- Deadwood Boomstick
-s(309265)/i(275390),	-- Shallow Bindings
-s(309306)/i(275434),	-- Murkborn Girdle
-s(309307)/i(275437),	-- Premier Silken Sash
-s(309308)/i(275438),	-- Greaves of Mourning
-s(309309)/i(275439),	-- Blunderflame Bone Bow
-s(309310)/i(275441),	-- Cremation Longbow
 s(309329)/i(275478),	-- Monster - Mace, Barrow Deeps
-s(309446)/i(275630),	-- Depleted Eye of Influence
-s(309453)/i(275645),	-- Reforged Spear
-s(309454)/i(275647),	-- Cleansed Ritual Kris
-s(309455)/i(275648),	-- Purified Gnarlybark Staff
-s(309456)/i(275649),	-- Bramblebark Barrier
-s(309464)/i(275666),	-- Whitemane's Plateau
-s(309465)/i(275668),	-- Summit Drape
-s(309466)/i(275669),	-- Punchy's Punchers
-s(309467)/i(275671),	-- Field Agent Beverage
-s(309480)/i(275698),	-- Yaely's Mending Tool
-s(309481)/i(275700),	-- Glaive Thrower Muffler
-s(309482)/i(275701),	-- Copper Plated Pipe
-s(309483)/i(275708),	-- Ghansurok Hide Tunic
-s(309485)/i(275711),	-- Chimaera Wing Cape
 s(309486)/i(275712),	--
-s(309488)/i(275715),	-- Rocket Pilot Gloves
-s(309489)/i(275721),	--
-s(309490)/i(275729),	-- Rusty Propeller Blade
-s(309492)/i(275737),	-- Hermit's Pauldron \\ Horned Pauldron
-s(309493)/i(275739),	-- Wild Wristguards
-s(309494)/i(275741),	-- Ketharas' Linked Belt
-s(309495)/i(275742),	-- Demonbane Blade
 s(309496)/i(275824),	-- Wardcleaver
-s(309498)/i(275827),	-- Wool-Stitched Waistband
-s(309499)/i(275832),	-- Crowfeather Tunic
-s(309500)/i(275833),	-- Bristlecone Cloak
-s(309502)/i(275836),	-- Acolyte Blade
-s(309503)/i(275837),	-- Felflick's Fire Flicker
 s(309508)/i(275896),	--
 s(309510)/i(275916),	-- Glaive
 s(309520)/i(275987),	--
@@ -7158,38 +6326,17 @@ s(309627)/i(276226),	--
 s(309628)/i(276227),	--
 s(309629)/i(276228),	--
 s(309635)/i(276271),	-- Monster - Staff, Skyborne (White)
-s(309656)/i(276332),	-- Abigail's Hope
-s(309657)/i(276334),	-- Hand-Hewn Buckler
-s(309658)/i(276335),	-- Polished Doomguard Edge
-s(309659)/i(276336),	-- Yashiro's Spirit Bead
-s(309660)/i(276338),	-- Claw of Shalla'kal
-s(309661)/i(276339),	-- Cured Staghide Leggings
 s(309662)/i(276340),	-- Blademaster Hakama
-s(309663)/i(276341),	-- Plaguecrusher Greaves
 s(309695)/i(276469),	-- Monster - 2H Mace, Barrow Deeps - Dark
 s(309696)/i(276502),	-- Darkspear Battle Tabard
 s(309697)/i(276504),	-- Theramore Battle Tabard
 s(309740)/i(276631),	--
 s(309741)/i(276632),	--
-s(309755)/i(276732),	--
-s(309756)/i(276733),	--
-s(309771)/i(276754),	-- Sunderbark Vigil
-s(309780)/i(276782),	-- Distant Communication Device
 s(309781)/i(276786),	--
-s(309903)/i(276877),	--
-s(309905)/i(276884),	--
 s(309910)/i(276897),	-- A Lesson in Destruction
-s(309914)/i(276901),	-- Uncle's Heroism
-s(309915)/i(276902),	-- Youngster's First Bow
-s(309947)/i(277211),	-- Dudd's Thinkin' Cap
 s(309948)/i(277212),	-- Soulwoven Epaulets
-s(309951)/i(277215),	-- Plain Handwraps \\ Nimble Gloves
-s(309952)/i(277216),	-- Cross-Stitched Cord
 s(309953)/i(277217),	-- Patchy Pants
 s(309955)/i(277219),	-- Solomon's Comfortable Hat
-s(309956)/i(277220),	-- Shabby Spaulders
-s(309957)/i(277221),	-- Grimtotem Naturalist's Tunic
-s(309958)/i(277222),	-- War Painted Cuffs \\ Feathered Cuffs
 s(310071)/i(277225),	-- Feathered Leggings
 s(310075)/i(277518),	-- Last Week's Ration
 s(310077)/i(277555),	-- Monster - Shield, Skyborne (Gray)
@@ -7201,7 +6348,6 @@ s(310128)/i(277229),	-- Enduring Chain Vest
 s(310129)/i(277230),	-- Grayscale Bracers
 s(310130)/i(277231),	-- Conductive Gauntlets
 s(310132)/i(277233),	-- Clinking Mail Legguards
-s(310135)/i(277236),	-- Pauldrons of Vindication
 s(310136)/i(277237),	-- Inspiring Chestplate
 s(310137)/i(277238),	-- Shimmering Bracers
 s(310138)/i(277239),	-- Bejeweled Punchers
@@ -7219,8 +6365,6 @@ s(310151)/i(277252),	--
 s(310156)/i(277257),	-- Raven Hill Crest
 s(310158)/i(277259),	-- Fermented Restoration Potion
 s(310160)/i(277846),	--
-s(310181)/i(277979),	-- Mauler's Mutton
-s(310182)/i(277980),	-- Ogre Bone
 s(310214)/i(278202),	--
 s(310215)/i(278203),	--
 s(310216)/i(278204),	--
@@ -7357,7 +6501,6 @@ s(310347)/i(278459),	--
 s(310348)/i(278461),	--
 s(310349)/i(278463),	--
 s(310350)/i(278464),	--
-s(310352)/i(278469),	-- Premier High Warlord's Barricade
 s(310449)/i(278473),	--
 s(310470)/i(278474),	--
 s(310503)/i(278477),	--
@@ -7492,15 +6635,12 @@ s(310836)/i(279047),	--
 s(311028)/i(279215),	-- Monster - Bow, Skyborne
 s(311074)/i(279392),	-- Glimmer
 s(311075)/i(279393),	-- Frostfall
-s(311095)/i(279448),	--
 s(311096)/i(279464),	-- Monster Shoulder (DNT)
 s(311097)/i(279465),	-- Monster Chest (DNT)
 s(311098)/i(279466),	-- Monster Waist (DNT)
 s(311099)/i(279467),	-- Monster Legs (DNT)
 s(311100)/i(279468),	-- Monster Feet (DNT)
 s(311101)/i(279470),	-- Monster Hand (DNT)
-s(311102)/i(279473),	--
-s(311103)/i(279474),	--
 s(311105)/i(279482),	--
 s(311106)/i(279484),	--
 s(311107)/i(279485),	--
@@ -7523,34 +6663,11 @@ s(311123)/i(279514),	--
 s(311124)/i(279515),	--
 s(311125)/i(279516),	--
 s(311126)/i(279517),	--
-s(311354)/i(279824),	--
-s(311355)/i(279825),	--
-s(311356)/i(279826),	--
 s(311357)/i(279827),	--
-s(311358)/i(279829),	--
 s(311359)/i(279830),	--
-s(311361)/i(279831),	--
 s(311362)/i(279832),	--
 s(311385)/i(280030),	--
 s(311395)/i(280046),	--
-s(311396)/i(280056),	--
-s(311397)/i(280057),	--
-s(311398)/i(280058),	--
-s(311399)/i(280059),	--
-s(311401)/i(280061),	--
-s(311402)/i(280062),	--
-s(311403)/i(280063),	--
-s(311404)/i(280064),	--
-s(311406)/i(280066),	--
-s(311407)/i(280067),	--
-s(311408)/i(280068),	--
-s(311409)/i(280069),	--
-s(311410)/i(280070),	--
-s(311411)/i(280071),	--
-s(311412)/i(280072),	--
-s(311413)/i(280073),	--
-s(311415)/i(280075),	--
-s(311416)/i(280076),	--
 s(311417)/i(280077),	--
 s(311418)/i(280078),	--
 s(311421)/i(280081),	--
@@ -7570,27 +6687,11 @@ s(311443)/i(280209),	--
 s(311444)/i(280210),	--
 s(311445)/i(280211),	--
 s(311446)/i(280280),	--
-s(311449)/i(279910),	--
 s(311450)/i(279909),	--
-s(311451)/i(279908),	--
 s(311452)/i(280304),	--
-s(311453)/i(279912),	--
-s(311454)/i(279905),	--
-s(311455)/i(279906),	--
 s(311459)/i(280309),	--
 s(311466)/i(280317),	-- Frying Pan
-s(311471)/i(279903),	--
-s(311472)/i(279931),	--
-s(311473)/i(279901),	--
-s(311475)/i(279904),	--
-s(311476)/i(279932),	--
-s(311477)/i(279902),	--
-s(311478)/i(279891),	--
-s(311479)/i(279892),	--
 s(311494)/i(280402),	-- Rusty Dagger
-s(311496)/i(279886),	--
-s(311497)/i(279887),	--
-s(311498)/i(279885),	--
 s(311507)/i(280449),	-- Skyborne Tabard
 s(311508)/i(280450),	--
 s(311509)/i(280451),	--
@@ -7701,36 +6802,15 @@ s(311691)/i(281000),	--
 s(311692)/i(281001),	--
 s(311693)/i(281002),	--
 s(311694)/i(281003),	--
-s(311697)/i(279861),	--
-s(311698)/i(279862),	--
 s(311702)/i(281019),	-- Monster - Sword1H, Skyborne Back Sheathe (Blue) \\ Monster - Sword1H, Skyborne Back Sheathe (White)
 s(311703)/i(281020),	-- Monster - Shield, Skyborne (White)
 s(311844)/i(281332),	--
-s(311851)/i(281259),	-- Stonard Stompers
-s(311852)/i(281260),	-- Ancestral Waistcord
-s(311853)/i(281261),	-- Crystal-flecked Cord
-s(311854)/i(281262),	-- Crystal-flecked Waistguard
 s(311855)/i(281263),	-- Wicked Lich's Finger
 s(311856)/i(281264),	-- Ghastly Bow
-s(311865)/i(281275),	-- Mantle of Scaleslaying
-s(311866)/i(281276),	-- Pauldrons of Scaleslaying
-s(311867)/i(281277),	-- Shoulders of Scaleslaying
-s(311868)/i(281278),	-- Shoulderplates of Scaleslaying
-s(311869)/i(281279),	-- Hailgiant's Fists
-s(311870)/i(281280),	-- Mountain Climbers
-s(311889)/i(281299),	-- Profane Ritual Robes
-s(311890)/i(281301),	-- Sacrificial Shackles
-s(311891)/i(281298),	-- Ti'ik's Tattered Trousers
-s(311892)/i(281303),	-- Bleached Scale Vest
 s(311903)/i(281316),	-- Glimmerchain Trousers
 s(311904)/i(281317),	-- Redstone Boots
 s(311908)/i(281323),	-- Spirit-buckle Belt
 s(311909)/i(281324),	-- Sailing Tunic
-s(311939)/i(281538),	-- Matriarch's Mantle
-s(311940)/i(281539),	-- Bear Fur Cowl
-s(311947)/i(281587),	-- Greatflank Flayer
-s(311948)/i(281588),	-- Nature's Cull
-s(311949)/i(281586),	-- Elderwild Construction Hammer
 s(311950)/i(281599),	--
 s(311951)/i(281600),	--
 s(311952)/i(281601),	--
@@ -7740,8 +6820,6 @@ s(311955)/i(281623),	--
 s(311956)/i(281628),	-- Blade of Bandarion
 s(311957)/i(281631),	-- Collector's Edition Tabard
 s(311959)/i(281642),	--
-s(311960)/i(281648),	--
-s(311961)/i(281650),	--
 s(311962)/i(281655),	--
 s(312037)/i(281661),	--
 s(312039)/i(281665),	--
@@ -7797,11 +6875,8 @@ s(313039)/i(281733),	-- Restored Wand
 s(313040)/i(281732),	-- Restored Bow
 s(313041)/i(281731),	-- Restored Buckler
 s(313042)/i(281730),	-- Restored Bauble
-s(313043)/i(281926),	--
-s(313047)/i(282004),	--
 s(313048)/i(282005),	--
 s(313049)/i(282007),	--
-s(313050)/i(282008),	--
 s(313051)/i(282009),	--
 s(313052)/i(282010),	--
 s(313053)/i(282012),	--
@@ -7817,7 +6892,6 @@ s(313069)/i(282071),	--
 s(313070)/i(282074),	--
 s(313071)/i(282085),	--
 s(313072)/i(282088),	--
-s(313073)/i(282094),	--
 s(313074)/i(282097),	--
 s(313087)/i(282294),	-- Guild Tabard
 s(313425)/i(282546),	--
@@ -7834,14 +6908,12 @@ s(313498)/i(282631),	--
 s(313499)/i(282632),	--
 s(313500)/i(282633),	--
 s(313504)/i(282642),	--
-s(313510)/i(282655),	--
 s(313511)/i(282658),	--
 s(313514)/i(282700),	--
 s(313515)/i(282701),	--
 s(313516)/i(282702),	--
 s(313518)/i(282704),	--
 s(313519)/i(282706),	--
-s(313522)/i(282713),	--
 s(313525)/i(282719),	-- Monster - Bow, Skyborne (Gray)
 s(314725)/i(283257),	--
 s(314737)/i(283364),	--
@@ -7850,8 +6922,6 @@ s(316027)/i(284040),	--
 s(316028)/i(284043),	--
 s(316031)/i(284046),	--
 s(316032)/i(284050),	--
-s(316039)/i(284061),	--
-s(316040)/i(284063),	--
 s(316041)/i(284064),	--
 s(316042)/i(284065),	--
 s(316043)/i(284066),	--
@@ -7868,8 +6938,6 @@ s(316067)/i(284157),	--
 s(316068)/i(284158),	--
 s(316069)/i(284161),	--
 s(316070)/i(284162),	--
-s(316081)/i(284187),	--
-s(316082)/i(284192),	--
 s(316084)/i(284197),	--
 s(316085)/i(284199),	--
 s(316086)/i(284215),	--
@@ -7895,10 +6963,6 @@ s(316203)/i(284667),	--
 s(316205)/i(284696),	--
 s(316207)/i(284700),	--
 s(316209)/i(284703),	--
-s(316211)/i(284707),	--
-s(316213)/i(284712),	--
-s(316214)/i(284713),	--
-s(316215)/i(284717),	--
 s(316216)/i(284843),	--
 s(316218)/i(284847),	--
 s(316219)/i(284848),	--
@@ -7917,14 +6981,11 @@ s(316319)/i(285103),	--
 s(316320)/i(285177),	--
 s(316321)/i(285191),	--
 s(316322)/i(285192),	--
-s(316349)/i(285236),	--
 s(316356)/i(285242),	-- Monster - 2H Mace, Barrow Deeps - Red
 s(316383)/i(285283),	--
-s(316384)/i(285284),	--
 s(317118)/i(285874),	--
 s(317254)/i(286139),	-- Monster - 1H Mace, Barrow Deeps - Red
 s(317255)/i(286140),	-- Monster - Shield, Paladin
-s(317296)/i(286408),	--
 s(317297)/i(286424),	-- Monster - Sword, Scimitar Basic
 s(317298)/i(286425),	-- Monster - Sword, Scimitar Basic
 s(317303)/i(279857),	--
@@ -7948,8 +7009,6 @@ s(317384)/i(286640),	--
 s(317385)/i(286641),	--
 s(317386)/i(286645),	--
 s(317388)/i(286650),	--
-s(317389)/i(286658),	--
-s(317390)/i(286662),	--
 s(317391)/i(286669),	--
 s(317477)/i(286736),	--
 s(317478)/i(286738),	--
@@ -7965,12 +7024,6 @@ s(317698)/i(287423),	--
 s(316406)/i(285352),	-- Tabard of Eternal Exploration
 s(316407)/i(285353),	-- Eternal Explorer's Backpack
 1.60.1.70291
-s(317797)/i(287012),	--
-s(317798)/i(287013),	--
-s(317799)/i(287014),	--
-s(317800)/i(287021),	--
-s(317801)/i(287020),	--
-s(317802)/i(287019),	--
 s(317808)/i(286996),	--
 s(317809)/i(286990),	--
 s(317813)/i(286993),	--
@@ -7982,19 +7035,8 @@ s(317819)/i(286999),	--
 s(317820)/i(287000),	--
 s(317821)/i(287001),	--
 s(317823)/i(287003),	--
-s(317824)/i(287016),	--
-s(317825)/i(287015),	--
-s(317826)/i(287011),	--
 s(317827)/i(287010),	--
-s(317831)/i(287009),	--
-s(317832)/i(287008),	--
-s(317835)/i(287007),	--
 s(317836)/i(287026),	--
-s(317843)/i(287025),	--
-s(317851)/i(287023),	--
-s(317852)/i(287022),	--
-s(317853)/i(287018),	--
-s(317854)/i(287017),	--
 s(317856)/i(287034),	--
 1.60.1.70425
 s(317857)/i(287033),	--
@@ -8010,12 +7052,7 @@ s(317866)/i(287044),	--
 s(317871)/i(287042),	--
 s(317873)/i(287040),	--
 s(317877)/i(287039),	--
-s(317940)/i(287069),	--
-s(317943)/i(287077),	--
-s(317947)/i(287074),	--
 s(317948)/i(287076),	--
-s(317949)/i(287075),	--
-s(317953)/i(287071),	--
 s(317957)/i(287070),	--
 s(317959)/i(287065),	--
 s(318002)/i(288506),	--
