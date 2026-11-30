@@ -2006,11 +2006,17 @@ inst(2959,{attunement={{"i",277507}},awp=16001,coords={
 [1416]={{9.1,60}}},icon=_.asset("cityofdalaran"),lore="The City of Dalaran features us clearing out the threats that have overrun the beloved city of mages after the Magic barrier surrounding the city was cleared. Dalaran was one of the original cities in Azeroth and was ruled by the Kirin Tor, a council of wizards who housed some of the most impressive libraries and research facilities in all of Azeroth within the Dalaran walls. ",zoneTextAreaID=16544,g={
 h(-44,{
 prof(356,{
+i(286304),
+i(286307),
+i(286267),
+i(286308),
 i(286328),
 i(286311),
 i(286271),
+i(286313),
 i(286274),
 i(286263),
+i(286275),
 i(286318),
 i(286314),
 i(286306)})}),

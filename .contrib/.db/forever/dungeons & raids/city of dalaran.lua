@@ -12,11 +12,17 @@ instanceroot(2959, {	-- City of Dalaran
 	groups = {
 		n(PROFESSIONS, {
 			prof(FISHING, {
+				i(286304),	-- A Footman's Copper Coin
+				i(286307),	-- Ansirem's Copper Coin
+				i(286267),	-- Arcanist Doan's Silver Coin
+				i(286308),	-- Attumen's Copper Coin
 				i(286328),	-- Elaadrin Evengale's Silver Coin
 				i(286311),	-- Falstad Wildhammer's Copper Coin
 				i(286271),	-- Khadgar's Silver Coin
+				i(286313),	-- Landro Longshot's Copper Coin
 				i(286274),	-- Medivh's Silver Coin
 				i(286263),	-- Muradin Bronzebeard's Silver Coin
+				i(286275),	-- Prince Magni Bronzebeard's Silver Coin
 				i(286318),	-- Sair's Copper Coin
 				i(286314),	-- Squire Rowan's Copper Coin
 				i(286306),	-- Vargoth's Copper Coin
