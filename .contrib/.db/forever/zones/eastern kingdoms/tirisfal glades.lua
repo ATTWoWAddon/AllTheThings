@@ -871,8 +871,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 			}),
 			q(97182, {	-- An Offering of Vengeance
 				sourceQuest = 97176,	-- Exorcising Terrordale
-				-- TODO: Wowhead doesn't list the quest giver yet.
+				qg = 246378,	-- Danitha Morr
 				qi = 18753,	-- Arcanite Barding (PQI!)
+				coord = { 22.0, 44.6, MAP.TIRISFAL_GLADES },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				maps = { MAP.DIRE_MAUL, MAP.EASTERN_PLAGUELANDS },
 				classes = { PALADIN },

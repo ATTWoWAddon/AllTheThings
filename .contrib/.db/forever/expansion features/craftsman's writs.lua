@@ -280,7 +280,8 @@ root(ROOTS.ExpansionFeatures, {
 						}),
 						q(94333, {	-- Craftsman's Writ: Ebon Shiv [Artisan]
 							qs = 264133,	-- Craftsman's Writ: Ebon Shiv (QS!)
-							-- TODO: Wowhead doesn't list the customer yet.
+							cr = 11185,	-- Xizzer Fizzbolt <Engineering Supplies>
+							coord = { 60.8, 38.6, MAP.WINTERSPRING },
 							cost = { { "i", 7947, 1 } },	-- Ebon Shiv
 							isDaily = true,
 						}),
@@ -404,7 +405,8 @@ root(ROOTS.ExpansionFeatures, {
 						}),
 						q(94325, {	-- Craftsman's Writ: Radiant Circlet [Artisan]
 							qs = 264125,	-- Craftsman's Writ: Radiant Circlet (QS!)
-							-- TODO: Wowhead doesn't list the customer yet.
+							cr = 11705,	-- Rayan Dawnrisen
+							coord = { 30.0, 40.2, MAP.AZSHARA },
 							cost = { { "i", 12417, 1 } },	-- Radiant Circlet
 							isDaily = true,
 						}),
@@ -502,7 +504,8 @@ root(ROOTS.ExpansionFeatures, {
 						}),
 						q(94291, {	-- Craftsman's Writ: Dark Iron Bomb [Expert]
 							qs = 264091,	-- Craftsman's Writ: Dark Iron Bomb (QS!)
-							-- TODO: Wowhead doesn't list the customer yet.
+							cr = 3000,	-- Gibbert <Weapon Merchant>
+							coord = { 44.0, 7.2, MAP.UNGORO_CRATER },
 							cost = { { "i", 16005, 1 } },	-- Dark Iron Bomb
 							isDaily = true,
 						}),
@@ -515,7 +518,8 @@ root(ROOTS.ExpansionFeatures, {
 						}),
 						q(94339, {	-- Craftsman's Writ: Field Repair Bot 74A [Artisan]
 							qs = 264139,	-- Craftsman's Writ: Field Repair Bot 74A (QS!)
-							-- TODO: Wowhead doesn't list the customer yet.
+							cr = 249235,	-- Kaylaena Springwhisper <Cenarion Circle>
+							coord = { 59.9, 62.7, MAP.MOUNT_HYJAL },
 							cost = { { "i", 18232, 1 } },	-- Field Repair Bot 74A
 							isDaily = true,
 						}),
@@ -535,7 +539,8 @@ root(ROOTS.ExpansionFeatures, {
 						}),
 						q(94337, {	-- Craftsman's Writ: Gnomish Alarm-O-Bot [Artisan]
 							qs = 264137,	-- Craftsman's Writ: Gnomish Alarm-O-Bot (QS!)
-							-- TODO: Wowhead doesn't list the customer yet.
+							cr = 257743,	-- Hastings <The Caretaker>
+							coord = { 47.2, 75.0, MAP.DEADWIND_PASS },
 							cost = { { "i", 18645, 1 } },	-- Gnomish Alarm-O-Bot
 							isDaily = true,
 						}),
@@ -551,7 +556,8 @@ root(ROOTS.ExpansionFeatures, {
 						}),
 						q(94338, {	-- Craftsman's Writ: Goblin Jumper Cables XL [Artisan]
 							qs = 264138,	-- Craftsman's Writ: Goblin Jumper Cables XL (QS!)
-							-- TODO: Wowhead doesn't list the customer yet.
+							cr = 11038,	-- Caretaker Alen <The Argent Dawn>
+							coord = { 79.4, 63.8, MAP.EASTERN_PLAGUELANDS },
 							cost = { { "i", 18587, 1 } },	-- Goblin Jumper Cables XL
 							isDaily = true,
 						}),
@@ -578,7 +584,8 @@ root(ROOTS.ExpansionFeatures, {
 						}),
 						q(94336, {	-- Craftsman's Writ: Lifelike Mechanical Toad [Artisan]
 							qs = 264136,	-- Craftsman's Writ: Lifelike Mechanical Toad (QS!)
-							-- TODO: Wowhead doesn't list the customer yet.
+							cr = 257673,	-- Ugkragg <Humiliated Blackrock Soldier>
+							coord = { 38.2, 35.0, MAP.BURNING_STEPPES },
 							cost = { { "i", 15996, 1 } },	-- Lifelike Mechanical Toad
 							isDaily = true,
 						}),
@@ -709,7 +716,8 @@ root(ROOTS.ExpansionFeatures, {
 						}),
 						q(94348, {	-- Craftsman's Writ: Chimeric Vest [Artisan]
 							qs = 264148,	-- Craftsman's Writ: Chimeric Vest (QS!)
-							-- TODO: Wowhead doesn't list the customer yet.
+							cr = 14348,	-- Earthcaller Franzahl
+							coord = { 53.8, 90.2, MAP.WINTERSPRING },
 							cost = { { "i", 15075, 1 } },	-- Chimeric Vest
 							isDaily = true,
 						}),
@@ -753,7 +761,8 @@ root(ROOTS.ExpansionFeatures, {
 						}),
 						q(94351, {	-- Craftsman's Writ: Frostsaber Boots [Artisan]
 							qs = 264151,	-- Craftsman's Writ: Frostsaber Boots (QS!)
-							-- TODO: Wowhead doesn't list the customer yet.
+							cr = 11183,	-- Blixxrak <Light Armor Merchant>
+							coord = { 61.6, 37.8, MAP.WINTERSPRING },
 							cost = { { "i", 15071, 1 } },	-- Frostsaber Boots
 							isDaily = true,
 						}),
@@ -970,7 +979,7 @@ root(ROOTS.ExpansionFeatures, {
 						}),
 						q(94359, {	-- Craftsman's Writ: Ghostweave Vest [Artisan]
 							qs = 264159,	-- Craftsman's Writ: Ghostweave Vest (QS!)
-							-- TODO: Wowhead doesn't list the customer yet.
+							coord = { 49.8, 77.6, MAP.WESTERN_PLAGUELANDS },	-- An Old Tombstone (object 642497)
 							cost = { { "i", 14141, 1 } },	-- Ghostweave Vest
 							isDaily = true,
 						}),

@@ -78,7 +78,8 @@ root(ROOTS.Character, {
 			},
 		}),
 		q(99212, {	-- An Epic Ride (Gnome)
-			-- TODO: Wowhead doesn't list the quest giver yet.
+			qg = 7955,	-- Milli Featherwhistle <Mechanostrider Merchant>
+			coord = { 49.2, 48.0, MAP.DUN_MOROGH },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { GNOME },
 			lvl = 60,
@@ -103,7 +104,8 @@ root(ROOTS.Character, {
 			},
 		}),
 		q(99213, {	-- An Epic Ride (Human)
-			-- TODO: Wowhead doesn't list the quest giver yet.
+			qg = 384,	-- Katie Hunter <Horse Breeder>
+			coord = { 84.0, 65.4, MAP.ELWYNN_FOREST },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { HUMAN },
 			lvl = 60,
@@ -180,7 +182,8 @@ root(ROOTS.Character, {
 			},
 		}),
 		q(99216, {	-- An Epic Ride (Skyborne)
-			-- TODO: Wowhead doesn't list the quest giver yet.
+			qg = 265756,	-- Genn Fairweather
+			coord = { 53.8, 81.2, MAP.ZEPHRAS_ISLE },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { SKYBORNE_ALLIANCE, SKYBORNE_HORDE },
 			lvl = 60,
@@ -231,7 +234,8 @@ root(ROOTS.Character, {
 			},
 		}),
 		q(99218, {	-- An Epic Ride (Troll)
-			-- TODO: Wowhead doesn't list the quest giver yet.
+			qg = 7952,	-- Zjolnir <Raptor Handler>
+			coord = { 55.2, 75.6, MAP.DUROTAR },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { TROLL },
 			lvl = 60,

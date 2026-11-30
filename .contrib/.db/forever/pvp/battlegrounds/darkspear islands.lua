@@ -154,8 +154,9 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				lvl = { 60, 69 },
 			}),
 			q(98912, {	-- Darkspear's Advanced Care Package [Level 50]
-				-- TODO: Wowhead doesn't list the quest giver or objectives yet.
-				timeline = { TIMELINE.CREATED_1_60_1 },
+				qg = 263570,	-- Creeg Bothunk <Darkspear Raiders Quartermaster>
+				coord = { 65.0, 34.4, MAP.THE_BARRENS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = { 50, 60 },
 				groups = {
@@ -163,8 +164,9 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				},
 			}),
 			q(98910, {	-- Darkspear's Basic Care Package [Level 30]
-				-- TODO: Wowhead doesn't list the quest giver or objectives yet.
-				timeline = { TIMELINE.CREATED_1_60_1 },
+				qg = 263570,	-- Creeg Bothunk <Darkspear Raiders Quartermaster>
+				coord = { 65.0, 34.4, MAP.THE_BARRENS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = { 30, 39 },
 				groups = {

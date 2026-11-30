@@ -1479,7 +1479,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 				lvl = 8,
 			}),
 			q(99207, {	-- Swift as the Wind
-				-- TODO: Wowhead doesn't list the quest giver yet.
+				qg = 7954,	-- Binjy Featherwhistle <Mechanostrider Pilot>
+				coord = { 49.2, 48.0, MAP.DUN_MOROGH },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = { GNOME },
 				lvl = 60,

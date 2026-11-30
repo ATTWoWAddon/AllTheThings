@@ -927,7 +927,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(91564, {	-- Itching for a Fixing
-				-- TODO: Wowhead doesn't list the quest giver yet.
+				qg = 249968,	-- Hnaz Blunderflame
+				coord = { 15.6, 50.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 54,
