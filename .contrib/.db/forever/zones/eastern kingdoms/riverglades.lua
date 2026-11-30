@@ -481,7 +481,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			q(94963, {	-- Biting the Hand (2/2)
 				sourceQuest = 94961,	-- Biting the Hand (1/2)
 				qg = 259158,	-- Fuzzle
-				coord = { 47.3, 51.3, MAP.RIVERGLADES },
+				provider = { "o", 625582 },	-- Fuzzle's Treasure
+				coords = {
+					{ 47.3, 51.3, MAP.RIVERGLADES },
+					{ 41.7, 47.7, MAP.RIVERGLADES },
+				},
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/1 Fuzzle slain

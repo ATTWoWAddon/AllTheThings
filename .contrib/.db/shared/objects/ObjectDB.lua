@@ -345120,6 +345120,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			en = "Stolen Tools",
 		},
 	},
+	[625582] = {
+		readable = "Fuzzle's Treasure",
+		model = 196979,
+		text = {
+			en = "Fuzzle's Treasure",
+		},
+	},
 	[625779] = {
 		readable = "Track",
 		model = 243369,
