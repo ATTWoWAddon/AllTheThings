@@ -7073,8 +7073,6 @@ i(221304),	-- Six of Nightmares
 i(221305),	-- Seven of Nightmares
 i(221306),	-- Eight of Nightmares
 i(221314),	-- Wanted Notice
-i(221315),	-- Traveler's Symbols
-i(221316),	-- Premo's Poise-Demanding Uniform
 i(221317),	-- Feralas Leycryst
 i(221318),	-- Azshara Leycryst
 i(221319),	-- Blackrock Leycryst

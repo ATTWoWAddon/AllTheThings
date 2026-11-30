@@ -1147,6 +1147,10 @@ qo(1,{providers={{"n",7047}}}),
 qo(2,{providers={{"n",7040}}}),
 qo(3,{providers={{"n",7044}}}),
 qo(4,{providers={{"n",7041}}})}}),
+q(82062,{awp=16001,description="Just east of the Ring in Blackrock Depths is a bridge that leads north over lava.\n\nAs you get onto the bridge, look down and to the left; you'll see a friendly Dark Iron Dwarf below you on the base of a pillar. Clear the rest of the mobs ahead of you (Blazing Fireguards and a group of Shadowforge dwarves).\n\nMove to the left side of the bridge near a small brazier. Get onto the railing, hug the rock wall, and jump ahead onto the platform near the wall.\n\nMove to the end of the platform, hugging the wall, and move hard into the rock corner.\n\nTurn with your left shoulder to the wall and run carefully against the wall, until you just fall down into the exposed corner. Drop down onto the rock outcrop below.\n\nTurn left into a small room, where you'll encounter the Rugged Traveler.",lvl=48,qgs={222530},g={
+s(219208,221316,{b=1,f=10,spellID=446398}),
+i(216619,{b=1,f=55,spellID=436432}),
+toy(221315,{b=1})}}),
 q(97197,{awp=16001,coords={
 [1412]={{33.4,22.4}}},lvl=46,qgs={259119},r=1,g={
 qo(1,{providers={{"i",277129}}})}}),

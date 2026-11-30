@@ -1,6 +1,5 @@
 1.60.1.69876
 i(5462),	-- Dartol's Rod of Transformation
-i(221315),	-- Traveler's Symbols
 i(270870),	-- Orcish Tradeskill Signpost
 i(279471),	--
 i(279519),	--

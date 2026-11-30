@@ -855,7 +855,6 @@ q(82032),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(82043),	-- 	 CLASSIC:The Wild Gods	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(82044),	-- 	 CLASSIC:The Wild Gods	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(82060),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(82062),	-- 	 CLASSIC:Ever After	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(82068),	-- CLASSIC:Fight the Nightmare Incursions	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(82070),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(82071),	-- CLASSIC:Purifying Fire	 TBC:	 WOTLK:	 CATA:	 MOP:

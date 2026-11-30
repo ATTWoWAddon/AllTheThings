@@ -81,6 +81,7 @@ i(286573);	-- Unleashed Swarm
 -- Older items that Forever's Toy table lists as toys; gated so they stay items in the other flavours.
 -- i(5462);	-- Dartol's Rod of Transformation (no longer a toy in Forever; the toy is the Replica, 276242)
 i(22728);	-- Steam Tonk Controller
+i(221315);	-- Traveler's Symbols (Rainbow Generator in Season of Discovery)
 -- #endif
 
 -----------------
