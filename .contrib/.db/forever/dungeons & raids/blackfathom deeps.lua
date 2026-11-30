@@ -246,10 +246,6 @@ instanceroot(227, {	-- Blackfathom Deeps
 			i(6907),	-- Tortoise Armor
 		}),
 		n(4831, {	-- Lady Sarevess
-			i(252798, {	-- Pattern: Brawler's Leather Hood (RECIPE!)
-				isBounty = true,
-				timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping here on Wowhead Forever
-			}),
 			i(11121),	-- Darkwater Talwar
 			i(888),		-- Naga Battle Gloves
 			i(3078),	-- Naga Heartpiercer
