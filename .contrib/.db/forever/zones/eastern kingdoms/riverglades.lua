@@ -1641,6 +1641,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(96067, {	-- Rock 'em and Sock 'em
+				sourceQuest = 96063,	-- Gaseous Gold
 				qg = 263367,	-- Sleebo Fizzlespout
 				coord = { 68.1, 48.7, MAP.RIVERGLADES },
 				lvl = 36,
