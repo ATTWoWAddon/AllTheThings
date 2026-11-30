@@ -436,12 +436,15 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 			q(97378, {	-- Mirrorscale
 				qg = 3441,	-- Melor Stonehoof
 				coord = { 61.4, 80.6, MAP.THUNDER_BLUFF },
+				maps = { MAP.FERALAS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/1 Mirrorscale's Wing
 						provider = { "i", 277972 },	-- Mirrorscale's Wing
+						coord = { 48.9, 46.2, MAP.FERALAS },
+						cr = 269057,	-- Mirrorscale
 					}),
 					i(281275),	-- Mantle of Scaleslaying
 					i(281276),	-- Pauldrons of Scaleslaying

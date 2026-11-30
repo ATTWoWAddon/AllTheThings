@@ -830,8 +830,9 @@ r(5244,{description="This recipe is not soulbound and can be mailed to Horde alt
 q(1130,{coords={
 [1413]={{44.8,59}}},isBreadcrumb=1,lvl=20,nextQuests={1131},qgs={3387},r=1}),
 q(97378,{awp=16001,coords={
-[1456]={{61.4,80.6}}},lvl=45,qgs={3441},r=1,g={
-qo(1,{providers={{"i",277972}}}),
+[1456]={{61.4,80.6}}},lvl=45,maps={1444},qgs={3441},r=1,g={
+qo(1,{coords={
+[1444]={{48.9,46.2}}},crs={269057},providers={{"i",277972}}}),
 s(311865,281275,{b=1,f=4,loc=41}),
 s(311866,281276,{b=1,f=5,loc=41}),
 s(311867,281277,{b=1,f=6,loc=41}),
