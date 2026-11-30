@@ -7506,7 +7506,8 @@ i(8646,{b=1}),
 i(8643,{b=1}),
 i(8644,{b=1}),
 i(8645,{b=1})}})}}),
-q(8893,{cost={{"i",8564,1}},lvl=42,maps={1444},providers={{"o",142071}},repeatable=1,sourceQuests={2741},g={
+q(8893,{coords={
+[1446]={{52.4,27}}},cost={{"i",8564,1}},lvl=42,maps={1444},providers={{"o",142071}},repeatable=1,sourceQuests={2741},g={
 i(8647,{b=1,g={
 i(8646,{b=1}),
 i(8643,{b=1}),
