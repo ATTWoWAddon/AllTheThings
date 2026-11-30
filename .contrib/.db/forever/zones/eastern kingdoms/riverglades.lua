@@ -606,6 +606,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(94535, {	-- Bristle Hills Bandits
+				-- TODO: offered after turning in A Hunter's Quiver (96109) or King of the Wild Plains [H] (96105); which one unlocks it isn't confirmed yet.
 				qg = 256657,	-- Kreza Darkthorn <Weaponsmith & Armorcrafter>
 				coord = { 59.8, 46.0, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
