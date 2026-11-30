@@ -145,6 +145,7 @@ docs export-ignore
 
 # Documentation
 /docs/deprecated-wow-api-audit.md text eol=lf
+/docs/objectdb.md text eol=lf
 
 # VS Code workspace configuration
 /.vscode/*.json text eol=lf
@@ -176,6 +177,9 @@ MiniJSON.cs text eol=crlf
 
 # Contributor tools
 /.contrib/.tools/Lua/*.js text eol=lf
+/.contrib/.tools/Lua/tests/*.cjs text eol=lf
+/.contrib/.tools/Lua/tests/native-objectdb.cs.txt text eol=lf
+/.contrib/.db/shared/objects/ObjectDB/manifest.json text eol=lf
 /.contrib/.tools/Localization/*.py text eol=lf
 /.contrib/.tools/Localization/requirements.txt text eol=lf
 /.contrib/.tools/.wago.update.bat text eol=crlf
@@ -239,7 +243,6 @@ MiniJSON.cs text eol=crlf
 "/.contrib/.db/shared/**/*.lua" text eol=lf
 # Preserve generated shared Lua outputs in CRLF.
 "/.contrib/.db/shared/constants/headerIDs.lua" text eol=crlf
-"/.contrib/.db/shared/objects/ObjectDB.lua" text eol=crlf
 
 # Normalize Parser input configuration files to LF.
 /.contrib/.db/*.config text eol=lf
