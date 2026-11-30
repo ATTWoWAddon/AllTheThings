@@ -123,6 +123,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 		}),
 		n(QUESTS, {
 			q(95123, {	-- A Blast Ye Scurvy Dogs!
+				sourceQuest = 95119,	-- Unfriendly Competition
 				qg = 259961,	-- Wharfmaster Whizzbuzz
 				coord = { 79.4, 52.6, MAP.RIVERGLADES },
 				lvl = 38,
@@ -2211,6 +2212,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 			}),
 			q(95122, {	-- Unchecked Expansion
+				sourceQuest = 95119,	-- Unfriendly Competition
 				qg = 259961,	-- Wharfmaster Whizzbuzz
 				coord = { 79.4, 52.6, MAP.RIVERGLADES },
 				lvl = 38,
