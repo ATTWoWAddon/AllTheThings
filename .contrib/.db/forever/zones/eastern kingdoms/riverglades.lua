@@ -351,6 +351,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95124, {	-- Admiral Lamora
+				sourceQuests = {
+					95122,	-- Unchecked Expansion
+					95123,	-- A Blast Ye Scurvy Dogs!
+				},
 				qg = 259961,	-- Wharfmaster Whizzbuzz
 				coord = { 79.4, 52.6, MAP.RIVERGLADES },
 				lvl = 38,
@@ -1749,9 +1753,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95165, {	-- See Ya, Scallywags!
+				sourceQuests = {
+					95122,	-- Unchecked Expansion
+					95123,	-- A Blast Ye Scurvy Dogs!
+				},
 				qg = 259961,	-- Wharfmaster Whizzbuzz
-				coord = { 79.4, 52.6, MAP.RIVERGLADES },
 				qi = 268505,	-- Remote Explosive Charge (PQI!)
+				coord = { 79.4, 52.6, MAP.RIVERGLADES },
 				lvl = 38,
 				groups = {
 					objective(1, {	-- 0/1 First Ship Charge planted
