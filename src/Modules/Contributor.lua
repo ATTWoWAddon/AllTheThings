@@ -3641,6 +3641,7 @@ MobileDB.GameObject = {
 	[644613] = true,	-- Sugar Beet (q:95825)
 	[645579] = true,	-- Congealed Bile (q:95953)
 	[649016] = true,	-- Venom-Etched Sword (q:95906)
+	[649094] = true,	-- Rock Pile (loots Bad Rock 271893)
 	[649481] = true,	-- Wood Debris (q:96111)
 	[649640] = true,	-- Soulcoiler's Cache
 	[649687] = true,	-- Soulcoiler's Cache
