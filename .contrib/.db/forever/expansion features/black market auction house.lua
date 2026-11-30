@@ -31,11 +31,15 @@ root(ROOTS.ExpansionFeatures, {
 			n(ARMOR, {
 				---- DUNGEON SET 1 ----
 				-- Hunter
+				i(16677),	-- Beaststalker's Cap
 				i(16674),	-- Beaststalker's Tunic
 				-- Mage
 				i(16686),	-- Magister's Crown
 				i(16688),	-- Magister's Robes
+				-- Paladin
+				i(16728),	-- Lightforge Legplates
 				-- Rogue
+				i(16711),	-- Shadowcraft Boots
 				i(16709),	-- Shadowcraft Pants
 				-- Shaman
 				i(16670),	-- Boots of Elements
@@ -43,6 +47,7 @@ root(ROOTS.ExpansionFeatures, {
 				i(16733),	-- Spaulders of Valor
 				-- Warlock
 				i(16701),	-- Dreadmist Mantle
+				i(16700),	-- Dreadmist Robe
 			}),
 			filter(BATTLE_PETS, {
 				i(11903),	-- Cat Carrier (Corrupted Kitten) (PET!)
