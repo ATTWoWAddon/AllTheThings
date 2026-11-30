@@ -1806,7 +1806,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/5 Twilight Ritual Circle destroyed
-						provider = { "n", 272603 },	-- Twilight Ritual Circle destroyed
+						cr = 262006,	-- Twilight Ritual Circle
+						coord = { 49.2, 46.7, MAP.RIVERGLADES },
 					}),
 				},
 			}),
