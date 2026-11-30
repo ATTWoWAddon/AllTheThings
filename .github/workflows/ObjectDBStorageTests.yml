@@ -13,7 +13,7 @@ on:
       - '.contrib/src/Parser/Program.cs'
       - '.contrib/.tools/GameObjectCache-to-ObjectDB.ps1'
       - '.contrib/.db/shared/objects/ObjectDB/**'
-      - '.github/workflows/ObjectDBStorage.yml'
+      - '.github/workflows/ObjectDBStorageTests.yml'
   pull_request:
     paths:
       - '.contrib/.tools/Lua/tests/**'
@@ -24,7 +24,7 @@ on:
       - '.contrib/src/Parser/Program.cs'
       - '.contrib/.tools/GameObjectCache-to-ObjectDB.ps1'
       - '.contrib/.db/shared/objects/ObjectDB/**'
-      - '.github/workflows/ObjectDBStorage.yml'
+      - '.github/workflows/ObjectDBStorageTests.yml'
   workflow_dispatch:
 
 permissions:

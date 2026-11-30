@@ -11,14 +11,14 @@ on: # Run when addon code, tests, or this workflow changes
       - 'src/**'
       - 'lib/**'
       - 'tests/**'
-      - '.github/workflows/LuaRegression.yml'
+      - '.github/workflows/LuaRegressionTests.yml'
   pull_request:
     paths:
       - 'AllTheThings.lua'
       - 'src/**'
       - 'lib/**'
       - 'tests/**'
-      - '.github/workflows/LuaRegression.yml'
+      - '.github/workflows/LuaRegressionTests.yml'
   workflow_dispatch: # Actions -> Lua Regression Tests -> Run workflow -> select a branch (requires this file on the default branch)
 
 permissions:

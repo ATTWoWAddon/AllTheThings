@@ -1,4 +1,4 @@
-name: BuildTools
+name: Build Tools
 
 on:
   push:
