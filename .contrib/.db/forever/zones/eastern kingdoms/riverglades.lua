@@ -1099,6 +1099,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(94532, {	-- Gnoll Infestation [H]
+				sourceQuest = 96109,	-- A Hunter's Quiver
 				qg = 258031,	-- Neza Bloodsnout
 				coord = { 60.4, 47.8, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
@@ -1827,6 +1828,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 38,
 			}),
 			q(94533, {	-- Snargl's Snout [H]
+				sourceQuest = 96109,	-- A Hunter's Quiver
 				qg = 258031,	-- Neza Bloodsnout
 				coord = { 60.4, 47.8, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
