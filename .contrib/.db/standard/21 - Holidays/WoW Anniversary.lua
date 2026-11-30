@@ -810,7 +810,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 					},
 				}),
 				n(DRAGONS_OF_NIGHTMARE, {
-					questID = 47463,
 					isRaid = true,
 					isDaily = true,
 					groups = {
@@ -836,6 +835,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							},
 						}),
 						n(121913, {	-- Emeriss [Duskwood - 4th Rotation]
+							questID = 47465,
+							isDaily = true,
 							isRaid = true,
 							coord = { 46.54, 39.73, DUSKWOOD },
 							groups = {
@@ -847,6 +848,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							},
 						}),
 						n(121821, {	-- Lethon [The Hinterlands - 3rd Rotation]
+							questID = 47464,
+							isDaily = true,
 							isRaid = true,
 							coord = { 62.87, 25.2, THE_HINTERLANDS },
 							groups = {
@@ -858,6 +861,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							},
 						}),
 						n(121911, {	-- Taerar [Ashenvale - 1st Rotation] [1st one in 2017]
+							questID = 47466,
+							isDaily = true,
 							isRaid = true,
 							coord = { 93.8, 40.8, ASHENVALE },
 							groups = {
@@ -869,6 +874,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							},
 						}),
 						n(121912, {	-- Ysondre [Feralas - 2nd Rotation] [1st one in 2018]
+							questID = 47463,
+							isDaily = true,
 							isRaid = true,
 							coord = { 50.93, 11.91, FERALAS },
 							groups = {
