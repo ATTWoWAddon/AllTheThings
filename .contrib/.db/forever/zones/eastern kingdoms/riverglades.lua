@@ -1644,6 +1644,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				qg = 263367,	-- Sleebo Fizzlespout
 				coord = { 68.1, 48.7, MAP.RIVERGLADES },
 				lvl = 36,
+				groups = {
+					objective(1, {	-- Fight G45-B4G in a stress test of Sleebo's engine.
+						provider = { "n", 263369 },	-- G45-B4G
+					}),
+				},
 			}),
 			q(95426, {	-- Rog'mar Supplies
 				qg = 259352,	-- Watcher Cornelius
