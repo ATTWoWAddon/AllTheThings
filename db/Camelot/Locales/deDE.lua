@@ -752,6 +752,7 @@ localize(ObjectNames, {
 	[129127] = "Gallywix' Schließkassette",
 	[131474] = "Die Scheiben von Norgannon",
 	[138492] = "Splitter von Myzrael",
+	[138497] = "Halterung des Mundstücks",
 	[140911] = "Rolle blassgelber Seidenfaden",
 	[140971] = "Gahz’ridian",
 	[141812] = "Stein der Bindung",

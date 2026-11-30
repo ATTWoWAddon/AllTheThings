@@ -477,6 +477,7 @@ localize(ObjectNames, {
 	[129127] = "Cofre de Gallywix",
 	[131474] = "Os Discos de Norgannon",
 	[138492] = "Estilhaços de Myzrael",
+	[138497] = "Montar Bocal",
 	[140911] = "Bobina de Seda Chartreuse Leve",
 	[141812] = "Pedra de Vínculo",
 	[141832] = "Gongo de Zul'Farrak",

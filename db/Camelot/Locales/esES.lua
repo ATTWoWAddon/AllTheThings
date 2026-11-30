@@ -1227,6 +1227,7 @@ localize(ObjectNames, {
 	[129127] = "Arcón de Gallywix",
 	[131474] = "Los Discos de Norgannon",
 	[138492] = "Fragmentos de Myzrael",
+	[138497] = "Soporte de boquilla",
 	[140911] = "Bobina de hilo de seda verde pistacho",
 	[140971] = "Gahz'rilo",
 	[141812] = "Piedra de Vínculo",

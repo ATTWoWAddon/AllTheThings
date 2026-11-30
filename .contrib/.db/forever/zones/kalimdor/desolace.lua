@@ -803,9 +803,15 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/1 Maraudine Key Fragment
-						provider = { "i", 6077 },	-- Maraudine Key Fragment
+						providers = {
+							{ "i", 6077 },	-- Maraudine Key Fragment
+							{ "o", 138497 },	-- Mouthpiece Mount
+						},
 						cost = { { "i", 6074, 1 } },	-- War Horn Mouthpiece
-						coord = { 29.6, 50.6, MAP.DESOLACE },
+						coords = {
+							{ 29.6, 50.6, MAP.DESOLACE },
+							{ 29.7, 53.4, MAP.DESOLACE },
+						},
 						cr = 5402,	-- Khan Hratha
 					}),
 					i(254432),	-- Carved Centaur Totem (x10)
