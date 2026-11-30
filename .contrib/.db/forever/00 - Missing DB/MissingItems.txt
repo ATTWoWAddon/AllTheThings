@@ -9865,10 +9865,6 @@ i(286085),	-- Schematic: Large Purple Rocket Cluster
 i(286086),	-- Schematic: Large White Rocket Cluster
 i(286087),	-- Schematic: Large Yellow Rocket Cluster
 i(286139),	-- Monster - 1H Mace, Barrow Deeps - Red
-i(286205),	-- Half-Eaten Fish
-i(286209),	-- Shiny Junk
-i(286214),	-- Duskweed Petal
-i(286215),	-- Vial of Animal Blood
 i(286263),	-- Muradin Bronzebeard's Silver Coin
 i(286264),	-- Aegwynn's Silver Coin
 i(286265),	-- Alleria's Silver Coin
@@ -9911,62 +9907,18 @@ i(286315),	-- Rath'mael's Copper Coin
 i(286316),	-- Mason's Copper Coin
 i(286317),	-- Ofalo's Copper Coin
 i(286318),	-- Sair's Copper Coin
-i(286325),	-- Avala's Core
 i(286327),	-- Rhonin's Gold Coin
 i(286328),	-- Elaadrin Evengale's Silver Coin
-i(286339),	-- Mostly Dry Firewood
-i(286358),	-- Coalbeard's Rifle
-i(286359),	-- Sunhammer's Rifle
-i(286360),	-- Stoneanvil's Rifle
 i(286405),	-- Blooming Heart
 i(286411),	-- Plant Stem
-i(286415),	-- Reliquary of Tyr
 i(286424),	-- Monster - Sword, Scimitar Basic
 i(286425),	-- Monster - Sword, Scimitar Basic
 1.60.1.70009
-i(279082),	-- Gnarlpine Totem
-i(279279),	-- Peerless Eye
-i(279378),	-- Lunar Pendant
-i(279821),	-- Khaz Modan Timber
-i(279822),	-- Khaz Modan Iron
-i(279915),	-- Nord'el
-i(279993),	-- Titanic Keystone
-i(280103),	-- Razormaw Incisor
-i(280132),	-- Perfect Razormaw Egg
-i(280319),	-- Unruptured Stalker Gland
-i(280330),	-- Carnage's Head
-i(280331),	-- Malignant Rotclaw Flesh
-i(280369),	-- Dragonmaw Armaments
-i(280395),	-- Heart of Ados
-i(280396),	-- Heart of Modr
-i(280397),	-- Heart of Golm
-i(280398),	-- Heart of Neru
-i(280608),	-- Eldarath Relic
-i(280610),	-- Lord Sarthiss' Head
-i(280831),	-- Hatescreech's Amulet
-i(280832),	-- Windmistress Gaedress' Amulet
-i(280834),	-- Witchmother Arysa's Amulet
-i(281023),	-- Mature Fel Moss
-i(281035),	-- Shredder Operation Instructions
-i(281036),	-- Barrens Operations Best Practices
-i(281037),	-- One "Gerenzo", of Stonetalon
 i(281039),	-- Mulgore Expansion Plans
-i(281048),	-- Clearcutter Key
-i(286017),	-- Dewy Lasher Frond
-i(286075),	-- Herak's Head
-i(286200),	-- Dillinger's Report
-i(286201),	-- Kristof's Report
-i(286202),	-- Gordo's Report
-i(286204),	-- Tomb Weed
-i(286259),	-- Faintly Glowing Bone
-i(286269),	-- Glowing Crystal Fragment
-i(286326),	-- Riptear's Heart
-i(286647),	-- Depleted Crystal Heart
 i(287090),	-- Letter Opener \\ Sharpened Letter Opener
 1.60.1.70170
 i(286140),	-- Monster - Shield, Paladin
 i(287416),	-- Truskis' Cheesecake Slice
-i(287505),	-- Tender Strider Meat
 1.60.1.70245
 i(285352),	-- Tabard of Eternal Exploration
 i(285353),	-- Eternal Explorer's Backpack
@@ -9988,7 +9940,6 @@ i(287977),	-- Greater Healing Potion
 i(287978),	-- Rough Sharpening Stone
 i(287979),	-- Lesser Wizard Oil
 i(287980),	-- Elemental Sharpening Stone
-i(287992),	-- Old Key
 1.60.1.70425
 i(250991),	-- Recipe: Greater Mender's Potion
 i(288336),	-- Blue Firework
