@@ -1801,6 +1801,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95602, {	-- Sickening Lights
+				sourceQuest = 94727,	-- Digging for Answers
 				qg = 260931,	-- Clubtoe
 				coord = { 49.8, 47.0, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
@@ -2093,7 +2094,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95417, {	-- The Purple Ones (1/2)
-				sourceQuest = 95424,	-- Might Makes Right
+				sourceQuest = 94727,	-- Digging for Answers
 				qg = 260931,	-- Clubtoe
 				coord = { 49.8, 47.0, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
