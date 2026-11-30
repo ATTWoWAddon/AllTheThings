@@ -453,8 +453,10 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				lvl = 50,
 			}),
 			q(99197, {	-- A Donation of Silk
-				-- Not yet available in game.
-				timeline = { TIMELINE.CREATED_1_60_1 },
+				qg = 276171,	-- Oura Stormspinner
+				coord = { 34.2, 22.4, MAP.MULGORE },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				cost = {{ "i", 4306, 60 }},	-- Silk Cloth
 				races = HORDE_ONLY,
 				lvl = 26,
 			}),
