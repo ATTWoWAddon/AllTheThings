@@ -124,7 +124,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 38,
 				groups = {
 					objective(1, {	-- 0/5 Eastsea Powder Keg
-						provider = { "i", 268346 },	-- Eastsea Powder Keg
+						providers = {
+							{ "i", 268346 },	-- Eastsea Powder Keg
+							{ "o", 629451 },	-- Powder Keg
+						},
+						coords = {
+							{ 77.7, 31.9, MAP.RIVERGLADES },
+							{ 77.7, 33.7, MAP.RIVERGLADES },
+							{ 78.2, 37.3, MAP.RIVERGLADES },
+							{ 78.3, 34.8, MAP.RIVERGLADES },
+							{ 78.5, 36.0, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
@@ -136,10 +146,30 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/8 Sweetberry
-						provider = { "i", 265808 },	-- Sweetberry
+						providers = {
+							{ "i", 265808 },	-- Sweetberry
+							{ "o", 620424 },	-- Freshly Picked Berries
+						},
+						coords = {
+							{ 78.4, 37.0, MAP.RIVERGLADES },
+							{ 78.7, 31.0, MAP.RIVERGLADES },
+							{ 78.9, 36.4, MAP.RIVERGLADES },
+							{ 79.1, 38.1, MAP.RIVERGLADES },
+							{ 80.0, 37.4, MAP.RIVERGLADES },
+						},
 					}),
 					objective(2, {	-- 0/12 Riverweed
-						provider = { "i", 265806 },	-- Riverweed
+						providers = {
+							{ "i", 265806 },	-- Riverweed
+							{ "o", 620422 },	-- Riverweed
+						},
+						coords = {
+							{ 41.8, 65.3, MAP.RIVERGLADES },
+							{ 42.3, 67.0, MAP.RIVERGLADES },
+							{ 42.6, 59.7, MAP.RIVERGLADES },
+							{ 42.9, 63.5, MAP.RIVERGLADES },
+							{ 43.3, 56.4, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
@@ -326,7 +356,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 						provider = { "n", 257861 },	-- Admiral Lamora
 					}),
 					objective(2, {	-- 0/1 Lamora's Loot
-						provider = { "i", 268506 },	-- Lamora's Loot
+						providers = {
+							{ "i", 268506 },	-- Lamora's Loot
+							{ "o", 629472 },	-- Admiral's Treasure Chest
+						},
+						coords = {
+							{ 90.5, 29.2, MAP.RIVERGLADES },
+							{ 90.5, 29.5, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
@@ -338,10 +375,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/1 Discarded Doll
-						provider = { "i", 266251 },	-- Discarded Doll
+						providers = {
+							{ "i", 266251 },	-- Discarded Doll
+							{ "o", 622001 },	-- Discarded Doll
+						},
+						coord = { 53.7, 44.8, MAP.RIVERGLADES },
 					}),
 					objective(2, {	-- 0/1 Damaged Locket
 						provider = { "i", 266252 },	-- Damaged Locket
+						cr = 259258,	-- Converted Farmer
 					}),
 				},
 			}),
@@ -378,7 +420,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				sym = {{ "select", "itemID", 4539 }},	-- Goldenbark Apple
 				groups = {
 					objective(1, {	-- 0/6 Fresh Apple
-						provider = { "i", 271431 },	-- Fresh Apple
+						providers = {
+							{ "i", 271431 },	-- Fresh Apple
+							{ "o", 645233 },	-- Fresh Apple
+						},
+						coords = {
+							{ 61.1, 86.1, MAP.RIVERGLADES },
+							{ 61.3, 83.3, MAP.RIVERGLADES },
+							{ 62.0, 86.1, MAP.RIVERGLADES },
+							{ 62.1, 81.3, MAP.RIVERGLADES },
+							{ 62.9, 83.8, MAP.RIVERGLADES },
+							{ 64.8, 83.2, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
@@ -389,7 +442,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/1 Tremayne Family Blacksmithing Techniques
-						provider = { "i", 278868 },	-- Tremayne Family Blacksmithing Techniques
+						providers = {
+							{ "i", 278868 },	-- Tremayne Family Blacksmithing Techniques
+							{ "o", 668295 },	-- Tremayne Family Blacksmithing Techniques
+						},
+						coord = { 46.9, 49.9, MAP.RIVERGLADES },
 					}),
 					i(280943),	-- Tome of Tremayne Family Blacksmithing Techniques
 				},
@@ -524,6 +581,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/1 Kilgar's Head
 						provider = { "i", 265837 },	-- Kilgar's Head
+						cr = 256881,	-- Overlord Kilgar
 					}),
 					i(275050),	-- Cloak of the Cult
 					i(275051),	-- Twilight Barrier
@@ -537,6 +595,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/1 Kilgar's Head
 						provider = { "i", 265837 },	-- Kilgar's Head
+						cr = 256881,	-- Overlord Kilgar
 					}),
 					i(275049),	-- Farholde Bastion
 					i(275046),	-- Twilight Overlord Drape
@@ -670,6 +729,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/1 Chogg's Head
 						provider = { "i", 265750 },	-- Chogg's Head
+						cr = 256899,	-- Chogg'Zac
 					}),
 					objective(2, {	-- 0/1 Zac's Head
 						provider = { "i", 265751 },	-- Zac's Head
@@ -685,6 +745,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/1 Executioner's Mace
 						provider = { "i", 269351 },	-- Executioner's Mace
+						cr = 256891,	-- Executioner Morg
 					}),
 					i(275011),	-- Thud Hammer
 				},
@@ -755,6 +816,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/1 Komuk's Warmaul
 						provider = { "i", 266889 },	-- Komuk's Warmaul
+						cr = 259056,	-- Komuk
 					}),
 					i(275036),	-- Pauldron of Order
 				},
@@ -842,6 +904,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/1 Field Marshal's Log
 						provider = { "i", 266427 },	-- Field Marshal's Log
+						crs = {
+							254560,	-- Twilight Shadowmancer
+							256798,	-- Twilight Neophyte
+							256952,	-- Twilight Raider
+							260969,	-- Twilight Instigator
+							260996,	-- Twilight Subjugator
+						},
 					}),
 				},
 			}),
@@ -874,7 +943,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/1 Pawprint Tracing
-						provider = { "i", 267223 },	-- Pawprint Tracing
+						providers = {
+							{ "i", 267223 },	-- Pawprint Tracing
+							{ "o", 625779 },	-- Track
+						},
+						coords = {
+							{ 54.3, 77.8, MAP.RIVERGLADES },
+							{ 54.8, 78.0, MAP.RIVERGLADES },
+							{ 54.8, 78.5, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
@@ -885,7 +962,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/6 Feed Satchel
-						provider = { "i", 262640 },	-- Feed Satchel
+						providers = {
+							{ "i", 262640 },	-- Feed Satchel
+							{ "o", 616740 },	-- Feed Satchel
+						},
+						coords = {
+							{ 43.1, 82.4, MAP.RIVERGLADES },
+							{ 44.6, 79.8, MAP.RIVERGLADES },
+							{ 45.0, 80.5, MAP.RIVERGLADES },
+							{ 45.4, 81.9, MAP.RIVERGLADES },
+							{ 45.9, 79.2, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
@@ -896,7 +983,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/1 Foreman's Crate
-						provider = { "i", 271620 },	-- Foreman's Crate
+						providers = {
+							{ "i", 271620 },	-- Foreman's Crate
+							{ "o", 645449 },	-- Foreman's Crate
+						},
+						coord = { 51.1, 57.5, MAP.RIVERGLADES },
 					}),
 				},
 			}),
@@ -966,7 +1057,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/8 Marsh Gas Vial
-						provider = { "i", 272004 },	-- Marsh Gas Vial
+						providers = {
+							{ "i", 272004 },	-- Marsh Gas Vial
+							{ "o", 649232 },	-- Marsh Gas Vent
+						},
+						coords = {
+							{ 59.4, 59.2, MAP.RIVERGLADES },
+							{ 60.2, 58.4, MAP.RIVERGLADES },
+							{ 60.2, 60.9, MAP.RIVERGLADES },
+							{ 60.7, 59.3, MAP.RIVERGLADES },
+							{ 60.7, 59.6, MAP.RIVERGLADES },
+						},
 					}),
 					i(274922),	-- Riverglades Marsh Gas
 				},
@@ -978,7 +1079,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/1 Bloodsail Trunk examined
-						provider = { "o", 639870 },	-- Bloodsail Trunk examined
+						provider = { "o", 639870 },	-- Bloodsail Trunk
+						coord = { 29.9, 71.1, MAP.STRANGLETHORN_VALE },
 					}),
 				},
 			}),
@@ -1048,6 +1150,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/1 Head of Scaldaron
 						provider = { "i", 271612 },	-- Head of Scaldaron
+						cr = 263141,	-- Scaldaron
 					}),
 				},
 			}),
@@ -1058,6 +1161,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/1 Head of Scaldaron
 						provider = { "i", 271613 },	-- Head of Scaldaron
+						cr = 263141,	-- Scaldaron
 					}),
 				},
 			}),
@@ -1068,7 +1172,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/1 Robbie's Hat
-						provider = { "i", 266884 },	-- Robbie's Hat
+						providers = {
+							{ "i", 266884 },	-- Robbie's Hat
+							{ "o", 624202 },	-- Hollow Clam Shell
+						},
+						coord = { 49.2, 78.7, MAP.RIVERGLADES },
 					}),
 				},
 			}),
@@ -1090,7 +1198,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/20 Wildflower
-						provider = { "i", 271823 },	-- Wildflower
+						providers = {
+							{ "i", 271823 },	-- Wildflower
+							{ "o", 648994 },	-- Wildflower
+						},
+						coords = {
+							{ 55.4, 56.9, MAP.RIVERGLADES },
+							{ 56.2, 59.8, MAP.RIVERGLADES },
+							{ 56.4, 57.9, MAP.RIVERGLADES },
+							{ 57.0, 53.4, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
@@ -1101,7 +1218,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/10 Wood Bundle
-						provider = { "i", 271877 },	-- Wood Bundle
+						providers = {
+							{ "i", 271877 },	-- Wood Bundle
+							{ "o", 645516 },	-- Bundle of Wood
+						},
+						coords = {
+							{ 37.2, 63.5, MAP.RIVERGLADES },
+							{ 37.3, 61.4, MAP.RIVERGLADES },
+							{ 37.4, 65.7, MAP.RIVERGLADES },
+						},
 					}),
 					i(274957),	-- Lumber Luggers
 				},
@@ -1182,9 +1307,30 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/15 Beast Entrails
 						provider = { "i", 268632 },	-- Beast Entrails
+						crs = {
+							255851,	-- Mature Paletusk
+							255901,	-- Sand Crawler
+							256807,	-- Shore Crawler
+							257017,	-- Twilight Worg
+							258331,	-- Young Paletusk
+							258522,	-- Sootfur
+							258617,	-- Snort
+							259046,	-- Freshwater Crocolisk
+							259054,	-- Wildplains Patriarch
+						},
 					}),
 					objective(2, {	-- 0/8 Rotflesh Mushroom
-						provider = { "i", 268664 },	-- Rotflesh Mushroom
+						providers = {
+							{ "i", 268664 },	-- Rotflesh Mushroom
+							{ "o", 630588 },	-- Rotflesh Mushroom
+						},
+						coords = {
+							{ 73.4, 24.6, MAP.RIVERGLADES },
+							{ 73.9, 26.7, MAP.RIVERGLADES },
+							{ 74.1, 25.4, MAP.RIVERGLADES },
+							{ 74.8, 25.6, MAP.RIVERGLADES },
+							{ 74.8, 27.0, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
@@ -1313,7 +1459,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 38,
 				groups = {
 					objective(1, {	-- 0/10 Good Rock
-						provider = { "i", 271892 },	-- Good Rock
+						providers = {
+							{ "i", 271892 },	-- Good Rock
+							{ "o", 649094 },	-- Rock Pile
+						},
+						coords = {
+							{ 65.2, 25.0, MAP.RIVERGLADES },
+							{ 65.3, 34.4, MAP.RIVERGLADES },
+							{ 65.4, 32.7, MAP.RIVERGLADES },
+							{ 65.9, 31.5, MAP.RIVERGLADES },
+							{ 66.0, 26.0, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
@@ -1433,7 +1589,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/1 Cubic Draconia
-						provider = { "i", 271611 },	-- Cubic Draconia
+						providers = {
+							{ "i", 271611 },	-- Cubic Draconia
+							{ "o", 648590 },	-- Cubic Draconia
+						},
+						coord = { 30.1, 73.2, MAP.RIVERGLADES },
 					}),
 				},
 			}),
@@ -1472,7 +1632,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/8 Rog'mar Supply Crate
-						provider = { "i", 274975 },	-- Rog'mar Supply Crate
+						providers = {
+							{ "i", 274975 },	-- Rog'mar Supply Crate
+							{ "o", 654618 },	-- Rog'mar Supply Crate
+						},
+						coords = {
+							{ 57.2, 36.3, MAP.RIVERGLADES },
+							{ 57.3, 36.9, MAP.RIVERGLADES },
+							{ 57.7, 36.4, MAP.RIVERGLADES },
+							{ 59.4, 37.9, MAP.RIVERGLADES },
+							{ 59.4, 38.8, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
@@ -1536,7 +1706,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/5 Twilight Page
-						provider = { "i", 266424 },	-- Twilight Page
+						providers = {
+							{ "i", 266424 },	-- Twilight Page
+							{ "o", 623246 },	-- Twilight Page
+						},
+						coords = {
+							{ 43.3, 47.6, MAP.RIVERGLADES },
+							{ 43.9, 47.2, MAP.RIVERGLADES },
+							{ 44.2, 50.4, MAP.RIVERGLADES },
+							{ 45.0, 49.5, MAP.RIVERGLADES },
+							{ 45.0, 51.8, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
@@ -1547,13 +1727,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 38,
 				groups = {
 					objective(1, {	-- 0/1 First Ship Charge planted
-						provider = { "o", 629425 },	-- First Ship Charge planted
+						provider = { "o", 629425 },	-- Cannon Ammunition
+						coord = { 88.4, 25.8, MAP.RIVERGLADES },
 					}),
 					objective(2, {	-- 0/1 Second Ship Charge planted
-						provider = { "o", 629426 },	-- Second Ship Charge planted
+						provider = { "o", 629426 },	-- Cannon Ammunition
+						coords = {
+							{ 90.5, 29.3, MAP.RIVERGLADES },
+							{ 90.6, 29.6, MAP.RIVERGLADES },
+						},
 					}),
 					objective(3, {	-- 0/1 Third Ship Charge planted
-						provider = { "o", 629427 },	-- Third Ship Charge planted
+						provider = { "o", 629427 },	-- Cannon Ammunition
+						coord = { 90.9, 39.5, MAP.RIVERGLADES },
 					}),
 				},
 			}),
@@ -1634,6 +1820,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/1 Snargl's Snout
 						provider = { "i", 265357 },	-- Snargl's Snout
+						cr = 255906,	-- Snargl
 					}),
 					i(274944),	-- Bloodsnout Striker
 					i(274942),	-- Bristlepelt Vest
@@ -1649,6 +1836,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/1 Snargl's Snout
 						provider = { "i", 265357 },	-- Snargl's Snout
+						cr = 255906,	-- Snargl
 					}),
 					i(274941),	-- Bristle Hills Mystic Robe
 					i(274938),	-- Gnollhide Tunic
@@ -1723,7 +1911,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 38,
 				groups = {
 					objective(1, {	-- 0/10 Good Rock
-						provider = { "i", 271892 },	-- Good Rock
+						providers = {
+							{ "i", 271892 },	-- Good Rock
+							{ "o", 649094 },	-- Rock Pile
+						},
+						coords = {
+							{ 65.2, 25.0, MAP.RIVERGLADES },
+							{ 65.3, 34.4, MAP.RIVERGLADES },
+							{ 65.4, 32.7, MAP.RIVERGLADES },
+							{ 65.9, 31.5, MAP.RIVERGLADES },
+							{ 66.0, 26.0, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
@@ -1770,7 +1968,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/8 Saw Blade
-						provider = { "i", 266897 },	-- Saw Blade
+						providers = {
+							{ "i", 266897 },	-- Saw Blade
+							{ "o", 624265 },	-- Stolen Tools
+						},
+						coords = {
+							{ 17.4, 72.0, MAP.RIVERGLADES },
+							{ 17.7, 70.4, MAP.RIVERGLADES },
+							{ 17.9, 71.1, MAP.RIVERGLADES },
+							{ 18.3, 69.4, MAP.RIVERGLADES },
+							{ 18.5, 70.7, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
@@ -1781,7 +1989,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/3 Bundle of Hay
-						provider = { "i", 268536 },	-- Bundle of Hay
+						providers = {
+							{ "i", 268536 },	-- Bundle of Hay
+							{ "o", 629484 },	-- Hay Bale
+						},
+						coords = {
+							{ 53.7, 75.3, MAP.RIVERGLADES },
+							{ 54.0, 77.0, MAP.RIVERGLADES },
+							{ 54.7, 75.2, MAP.RIVERGLADES },
+							{ 54.8, 76.6, MAP.RIVERGLADES },
+							{ 55.1, 75.5, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
@@ -1839,6 +2057,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/1 Sea Monster's Head
 						provider = { "i", 268633 },	-- Sea Monster's Head
+						cr = 260244,	-- Monstrous Threshadon
 					}),
 					i(274948),	-- Bottle of Powderfuse Port
 				},
@@ -1947,6 +2166,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/1 Chogg's Head
 						provider = { "i", 265750 },	-- Chogg's Head
+						cr = 256899,	-- Chogg'Zac
 					}),
 					objective(2, {	-- 0/1 Zac's Head
 						provider = { "i", 265751 },	-- Zac's Head
@@ -1998,7 +2218,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 						cr = 258588,	-- Jumbo Crawfish
 					}),
 					objective(2, {	-- 0/4 Fresh Manure
-						provider = { "i", 266156 },	-- Fresh Manure
+						providers = {
+							{ "i", 266156 },	-- Fresh Manure
+							{ "o", 626594 },	-- Fresh Manure
+						},
+						coords = {
+							{ 44.4, 79.0, MAP.RIVERGLADES },
+							{ 44.6, 78.5, MAP.RIVERGLADES },
+							{ 44.7, 79.6, MAP.RIVERGLADES },
+							{ 45.0, 81.7, MAP.RIVERGLADES },
+							{ 45.4, 81.1, MAP.RIVERGLADES },
+							{ 45.5, 79.0, MAP.RIVERGLADES },
+						},
 					}),
 					objective(3, {	-- 0/8 Mudfin Murloc Head
 						provider = { "i", 267266 },	-- Mudfin Murloc Head
@@ -2018,6 +2249,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/1 Skullbasher
 						provider = { "i", 269257 },	-- Skullbasher
+						cr = 260973,	-- Klunk
 					}),
 				},
 			}),
@@ -2080,6 +2312,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					objective(1, {	-- 0/1 Rot-Covered Harpoon
 						provider = { "i", 268341 },	-- Rot-Covered Harpoon
+						cr = 257001,	-- Old Rot-Chum
 					}),
 					i(274963),	-- Rot-Covered Harpoon
 				},
@@ -2126,7 +2359,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 						cr = 256952,	-- Twilight Raider
 					}),
 					objective(2, {	-- 0/5 Mementos buried
-						provider = { "o", 621813 },	-- Mementos buried
+						provider = { "o", 621813 },	-- Loose Soil
+						coords = {
+							{ 46.9, 44.4, MAP.RIVERGLADES },
+							{ 47.2, 44.9, MAP.RIVERGLADES },
+							{ 48.3, 43.9, MAP.RIVERGLADES },
+							{ 48.4, 43.2, MAP.RIVERGLADES },
+							{ 48.4, 44.8, MAP.RIVERGLADES },
+						},
 					}),
 				},
 			}),
