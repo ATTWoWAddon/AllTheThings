@@ -5,8 +5,15 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 		text = {
 			en = "Bookshelf",
 			de = "Bücherregal",
+			-- TODO: es = "",
+			-- TODO: mx = "",
 			fr = "Étagère de livres",
+			-- TODO: it = "",
 			ko = "책장",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
 		},
 	},
 })
