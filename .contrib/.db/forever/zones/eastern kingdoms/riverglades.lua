@@ -2086,11 +2086,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				coord = { 79.8, 52.4, MAP.RIVERGLADES },
 				lvl = 38,
 				groups = {
-					o(630533, {	-- Fresh Wreckage
-						coord = { 74.4, 72.4, MAP.RIVERGLADES },
-					}),
 					objective(1, {	-- 0/1 Sea Monster's Head
-						provider = { "i", 268633 },	-- Sea Monster's Head
+						providers = {
+							{ "i", 268633 },	-- Sea Monster's Head
+							{ "o", 630533 },	-- Fresh Wreckage
+						},
+						coord = { 74.4, 72.4, MAP.RIVERGLADES },
 						cr = 260244,	-- Monstrous Threshadon
 					}),
 					i(274948),	-- Bottle of Powderfuse Port
