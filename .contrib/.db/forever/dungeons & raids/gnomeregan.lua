@@ -612,18 +612,6 @@ instanceroot(231, {	-- Gnomeregan
 				i(6716),	-- Schematic: EZ-Thro Dynamite (RECIPE!)
 				i(4411),	-- Schematic: Flame Deflector (RECIPE!)
 				i(6672),	-- Schematic: Flash Bomb (RECIPE!)
-				i(7742, {	-- Schematic: Gnomish Cloaking Device (RECIPE!)
-					isBounty = true,
-					timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping here on Wowhead Forever
-				}),
-				i(7560, {	-- Schematic: Gnomish Universal Remote (RECIPE!)
-					isBounty = true,
-					timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping here on Wowhead Forever
-				}),
-				i(7561, {	-- Schematic: Goblin Jumper Cables (RECIPE!)
-					isBounty = true,
-					timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping here on Wowhead Forever
-				}),
 				i(4416),	-- Schematic: Goblin Land Mine (RECIPE!)
 				i(7192),	-- Schematic: Goblin Rocket Boots (RECIPE!)
 				i(4417),	-- Schematic: Large Seaforium Charge (RECIPE!)
