@@ -358,7 +358,6 @@ AddSlashCommands({"att","allthethings","attc"}, function(cmd)
 			app.ToggleMiniListForCurrentZone(tonumber(cmd:sub(7)))
 			return true
 		end
-
 		-- Search for the Link in the database
 		if app.CreatePopoutForSearch(cmd) then
 			return true
