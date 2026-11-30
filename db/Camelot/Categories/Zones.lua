@@ -2309,9 +2309,9 @@ exp(607,{
 crit(1376,{achID=848,id=1})})}),
 h(-31,{
 faction(92,{icon=134151,maxReputation={93,9000},OnTooltip=_.OnTooltipDB.ForDesolaceCentaurs,g={
-title(2,{awp=16001})}}),
+title(2,{awp=16001,lc={1,"factionID",93.8}})}}),
 faction(93,{icon=134151,maxReputation={92,9000},OnTooltip=_.OnTooltipDB.ForDesolaceCentaurs,g={
-title(1,{awp=16001})}})}),
+title(1,{awp=16001,lc={1,"factionID",92.8}})}})}),
 h(-32,{
 fp(37,{coords={
 [1443]={{64.7,10.5}}},crs={6706},r=2}),

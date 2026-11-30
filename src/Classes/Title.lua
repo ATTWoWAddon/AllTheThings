@@ -76,6 +76,20 @@ local OnUpdateForSpecificGender = function(t, parent, defaultUpdate)
 	end
 	return true
 end
+-- Titles with 'lockCriteria' (e.g. the Desolace centaur titles, lost once Exalted with the other clan) are locked
+-- while those criteria are met and the character doesn't have the title, and then stop counting as collectible
+local AndLockCriteria = {
+	__name = "AndLockCriteria",
+	locked = function(t)
+		return not t.saved and app.IsGroupLocked(t) or nil
+	end,
+	collectible = function(t)
+		return app.Settings.Collectibles.Titles and (t.saved or not t.locked)
+	end,
+	__condition = function(t)
+		return t.lc
+	end,
+}
 app.CreateTitle = app.CreateClass("Title", "titleID", {
 	CACHE = function() return CACHE end,
 	icon = function(t)
@@ -114,6 +128,9 @@ app.CreateTitle = app.CreateClass("Title", "titleID", {
 	saved = function(t)
 		return IsTitleKnown(t[KEY]);
 	end,
+	variants = {
+		AndLockCriteria,
+	},
 }
 ,"WithGender",{
 	OnUpdate = function(t)

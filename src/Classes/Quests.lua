@@ -3225,6 +3225,7 @@ app.TryPopulateQuestRewards = TryPopulateQuestRewards;
 app.CheckFollowupQuests = CheckFollowupQuests;
 app.CollectibleAsQuest = CollectibleAsQuest;
 app.CollectibleAsQuestOrAsLocked = CollectibleAsQuestOrAsLocked;
+app.IsGroupLocked = IsGroupLocked;
 app.GetQuestIndicator = GetQuestIndicator;
 app.GetQuestName = function(questID)
 	return QuestNameFromID[questID];

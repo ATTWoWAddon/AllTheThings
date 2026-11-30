@@ -67,6 +67,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				OnTooltip = [[_.OnTooltipDB.ForDesolaceCentaurs]],
 				groups = {
 					title(2, {	-- %s of the Gelkis
+						lockCriteria = { 1, "factionID", 93.8 },	-- Magram Clan Centaur, Exalted
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 				},
@@ -77,6 +78,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				OnTooltip = [[_.OnTooltipDB.ForDesolaceCentaurs]],
 				groups = {
 					title(1, {	-- %s of the Magram
+						lockCriteria = { 1, "factionID", 92.8 },	-- Gelkis Clan Centaur, Exalted
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 				},
