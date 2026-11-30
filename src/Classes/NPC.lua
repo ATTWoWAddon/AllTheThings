@@ -45,6 +45,57 @@ local blacklisted = {
 }
 local MAX_RETRY = 500
 local RetryNames = setmetatable({}, { __index = function() return 0 end})
+-- When a name lookup fails (the creature isn't cached by the client yet), don't look it up again for a while.
+-- Every redraw of a list asks for the names of its NPCs, so a header full of unseen rares would otherwise
+-- run a tooltip lookup for each of them on every refresh. The first lookup usually makes the server send
+-- the name within a moment, so the wait starts short and doubles with each failure (1, 2, 4, 8... seconds).
+local MAX_RETRY_DELAY = 60
+local GetTime, math_min = GetTime, math.min
+local RetryNameAt = {}
+local function IsWaitingToRetry(id)
+	local retryAt = RetryNameAt[id]
+	if retryAt then
+		if GetTime() < retryAt then return true end
+		RetryNameAt[id] = nil
+	end
+end
+-- Names which failed for the first time are checked again shortly after, since the server usually sends them
+-- within a moment. Once any of them arrive, the windows are redrawn so the rows show the name right away.
+local PENDING_CHECK_INTERVAL, PENDING_CHECKS = 0.5, 4
+local PendingNames, CheckingPendingNames = {}, false
+local CheckPendingNames
+CheckPendingNames = function()
+	local resolved
+	for id,checks in pairs(PendingNames) do
+		RetryNameAt[id] = nil
+		local _ = NPCNameFromID[id]
+		if rawget(NPCNameFromID, id) then
+			resolved = true
+			PendingNames[id] = nil
+		elseif checks >= PENDING_CHECKS then
+			PendingNames[id] = nil
+		else
+			PendingNames[id] = checks + 1
+		end
+	end
+	if resolved then app.CallbackEvent("OnRedrawWindows") end
+	if next(PendingNames) then
+		C_Timer.After(PENDING_CHECK_INTERVAL, CheckPendingNames)
+	else
+		CheckingPendingNames = false
+	end
+end
+local function MarkNameFailed(id, attempts)
+	attempts = attempts or 1
+	RetryNameAt[id] = GetTime() + math_min(2 ^ (attempts - 1), MAX_RETRY_DELAY)
+	if attempts == 1 and not PendingNames[id] then
+		PendingNames[id] = 1
+		if not CheckingPendingNames then
+			CheckingPendingNames = true
+			C_Timer.After(PENDING_CHECK_INTERVAL, CheckPendingNames)
+		end
+	end
+end
 if C_TooltipInfo_GetHyperlink then
 	local issecretvalue = app.WOWAPI.issecretvalue
 	setmetatable(NPCNameFromID, { __index = function(t, id)
@@ -53,6 +104,7 @@ if C_TooltipInfo_GetHyperlink then
 		if not id then return end
 
 		if id > 0 then
+			if IsWaitingToRetry(id) then return end
 			local tooltipData = C_TooltipInfo_GetHyperlink(("unit:Creature-0-0-0-0-%d-0000000000"):format(id))
 			if tooltipData then
 				local title = tooltipData.lines[1].leftText
@@ -81,6 +133,8 @@ if C_TooltipInfo_GetHyperlink then
 			if RetryNames[id] > MAX_RETRY then
 				t[id] = AUCTION_MAIL_ITEM_STACK:format("NPC", id)
 				RetryNames[id] = 0
+			else
+				MarkNameFailed(id, RetryNames[id])
 			end
 		else
 			return L.HEADER_NAMES[id]
@@ -104,6 +158,7 @@ else
 		id = id and tonumber(id)
 		if not id then return end
 		if id > 0 then
+			if IsWaitingToRetry(id) then return end
 			ATTCNPCHarvester:SetOwner(UIParent,"ANCHOR_NONE")
 			ATTCNPCHarvester:SetHyperlink(("unit:Creature-0-0-0-0-%d-0000000000"):format(id))
 			local title = ATTCNPCHarvesterTextLeft1:GetText()
@@ -118,11 +173,15 @@ else
 				t[id] = title
 				return title
 			end
+			RetryNames[id] = RetryNames[id] + 1
+			MarkNameFailed(id, RetryNames[id])
 		else
 			return L.HEADER_NAMES[id]
 		end
 	end})
 end
+-- Names which haven't loaded yet can be looked up again right away in a new zone
+app.AddEventHandler("OnCurrentMapIDChanged", function() wipe(RetryNameAt) end)
 app.NPCNameFromID = NPCNameFromID
 app.NPCTitlesFromID = NPCTitlesFromID
 
