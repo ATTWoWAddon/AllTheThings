@@ -1264,15 +1264,15 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			q(5727, {	-- Hidden Enemies (2/5)
 				sourceQuest = 5726,	-- Hidden Enemies (1/5)
 				qg = 4949,	-- Thrall <Warchief>
+				qi = 14544,	-- Lieutenant's Insignia
 				coord = { 32.0, 37.8, ORGRIMMAR },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 9,
 				groups = {
 					objective(1, {	-- 0/1 Gauge Neeru Fireblade's reaction to you being a member of the Burning Blade
-						provider = { "i", 14544 },	-- Lieutenant's Insignia
+						provider = { "n", 3216 },	-- Neeru Fireblade
 						coord = { 49.5, 50.6, ORGRIMMAR },
-						cr = 3216,	-- Neeru Fireblade
 					}),
 				},
 			}),
