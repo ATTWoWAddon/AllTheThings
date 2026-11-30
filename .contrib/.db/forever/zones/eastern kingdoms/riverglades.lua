@@ -1258,6 +1258,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95295, {	-- I Know a Guy
+				sourceQuest = 95294,	-- Smuggler's Bargain
 				qg = 255897,	-- Friz Frazzlespark <Specialty Goods>
 				coord = { 77.0, 52.8, MAP.RIVERGLADES },
 				lvl = 36,
