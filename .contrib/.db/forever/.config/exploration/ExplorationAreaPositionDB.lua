@@ -1822,4 +1822,12 @@ ExportDB.ExplorationAreaPositionDB={
 },
 },
 },
+[1778] = {
+[1435] = {
+{
+79.8,
+37.4,
+},
+},
+},
 };
