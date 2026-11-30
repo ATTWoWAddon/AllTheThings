@@ -425,8 +425,12 @@ maproot(KALIMDOR, MOONGLADE, {
 				classes = { DRUID },
 				lvl = 16,
 				groups = {
-					objective(1, {	-- 0/1 Shrine Bauble
-						provider = { "i", 15877 },	-- Shrine Bauble
+					objective(1, {	-- 0/1 Complete the Trial of the Lake.
+						providers = {
+							{ "i", 15877 },	-- Shrine Bauble
+							{ "o", 177785 },	-- Bauble Container
+						},
+						cost = { { "i", 15877, 1 } },	-- Shrine Bauble
 						coords = {
 							{ 54.1, 50.1, MOONGLADE },
 							{ 36.4, 40.2, MOONGLADE },
