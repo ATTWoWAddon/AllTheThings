@@ -340,14 +340,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				races = ALLIANCE_ONLY,
 				lvl = 36,
 				groups = {
-					objective(1, {	-- 0/25 Empowered Brute
-						provider = { "n", 261711 },	-- Empowered Brute
-					}),
-					objective(2, {	-- 0/1 Twilight Ritual Circle
-						provider = { "n", 262006 },	-- Twilight Ritual Circle
-					}),
-					objective(3, {	-- 0/1 Twilight Ritualist
-						provider = { "n", 262169 },	-- Twilight Ritualist
+					objective(1, {	-- 0/25 Crystal Catalyst filled
+						crs = {
+							261711,	-- Empowered Brute
+							262006,	-- Twilight Ritual Circle
+							262169,	-- Twilight Ritualist
+						},
 					}),
 				},
 			}),
@@ -1294,10 +1292,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/5 Empowered Brute slain
-						provider = { "n", 261711 },	-- Empowered Brute
+						cr = 261711,	-- Empowered Brute
 					}),
 					objective(2, {	-- 0/5 Twilight Ritualist slain
-						provider = { "n", 262169 },	-- Twilight Ritualist
+						cr = 262169,	-- Twilight Ritualist
 					}),
 				},
 			}),
@@ -2108,10 +2106,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/5 Empowered Brute slain
-						provider = { "n", 261711 },	-- Empowered Brute
+						cr = 261711,	-- Empowered Brute
 					}),
 					objective(2, {	-- 0/10 Twilight Ritualist slain
-						provider = { "n", 262169 },	-- Twilight Ritualist
+						cr = 262169,	-- Twilight Ritualist
 					}),
 				},
 			}),
