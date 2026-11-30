@@ -1059,7 +1059,10 @@ instanceroot(229, {	-- Blackrock Spire
 					}),
 					i(12335),	-- Gemstone of Smolderthorn
 					i(12582),	-- Keris of Zul'Serak
-					i(13175),	-- Voone's Twitchbow
+					i(13175, {	-- Voone's Twitchbow
+						isBounty = true,
+						timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping on Wowhead Forever
+					}),
 					i(13177),	-- Talisman of Evasion
 					i(13179),	-- Brazecore Armguards
 					i(16676),	-- Beaststalker's Gloves
@@ -1154,7 +1157,10 @@ instanceroot(229, {	-- Blackrock Spire
 				groups = {
 					i(12780),	-- General Drakkisath's Command
 					i(12337),	-- Gemstone of Bloodaxe
-					i(13148),	-- Chillpike
+					i(13148, {	-- Chillpike
+						isBounty = true,
+						timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping on Wowhead Forever
+					}),
 					i(13163),	-- Relentless Scythe
 					i(13161),	-- Trindlehaven Staff
 					i(13162),	-- Reiver Claws
@@ -1232,7 +1238,7 @@ instanceroot(229, {	-- Blackrock Spire
 				}),
 				n(10899, {	-- Goraluk Anvilcrack
 					i(18779),	-- Bottom Half of Advanced Armorsmithing: Volume I
-					i(12848, {	-- Unforged Rune Covered Breastplate
+					i(12806, {	-- Unforged Rune Covered Breastplate
 						description = "Found on the rack behind Anvilcrack in Upper Blackrock Spire.",
 						provider = { "o", 175970 },	-- Unforged Runic Breastplate
 					}),
@@ -1263,7 +1269,10 @@ instanceroot(229, {	-- Blackrock Spire
 					i(12939),	-- Dal'Rend's Tribal Guardian
 					i(12590),	-- Felstriker
 					i(12587),	-- Eye of Rend
-					i(12588),	-- Bonespike Shoulder
+					i(12588, {	-- Bonespike Shoulder
+						isBounty = true,
+						timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping on Wowhead Forever
+					}),
 					i(16733),	-- Spaulders of Valor
 					i(12936),	-- Battleborn Armbraces
 					i(18104),	-- Feralsurge Girdle
@@ -1276,7 +1285,12 @@ instanceroot(229, {	-- Blackrock Spire
 					}),
 				}),
 				n(10430, {	-- The Beast
+					i(273109, {	-- Blueprint: Trapper's Workbench (RECIPE!)
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 					i(12731, {	-- Pristine Hide of the Beast
+						isBounty = true,
+						timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen on Wowhead Forever
 						description = "This can only be accomplished with the Zulian Slicer or Pip's Skinner.",
 						requireSkill = SKINNING,
 						learnedAt = 315,
