@@ -63,7 +63,6 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 		n(FACTIONS, {
 			faction(FACTION_GELKIS_CLAN_CENTAUR, {	-- Gelkis Clan Centaur
 				icon = 134151,
-				minReputation = { FACTION_GELKIS_CLAN_CENTAUR, EXALTED },	-- Gelkis Clan Centaur, must be Exalted.
 				maxReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },	-- Magram Clan Centaur, must be lower than Honored.
 				OnTooltip = [[_.OnTooltipDB.ForDesolaceCentaurs]],
 				groups = {
@@ -74,7 +73,6 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			}),
 			faction(FACTION_MAGRAM_CLAN_CENTAUR, {	-- Magram Clan Centaur
 				icon = 134151,
-				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, EXALTED },	-- Magram Clan Centaur, must be Exalted.
 				maxReputation = { FACTION_GELKIS_CLAN_CENTAUR, HONORED },	-- Gelkis Clan Centaur, must be lower than Honored.
 				OnTooltip = [[_.OnTooltipDB.ForDesolaceCentaurs]],
 				groups = {

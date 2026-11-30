@@ -2308,9 +2308,9 @@ crit(1368,{achID=848,id=1})}),
 exp(607,{
 crit(1376,{achID=848,id=1})})}),
 h(-31,{
-faction(92,{icon=134151,maxReputation={93,9000},minReputation={92,42000},OnTooltip=_.OnTooltipDB.ForDesolaceCentaurs,g={
+faction(92,{icon=134151,maxReputation={93,9000},OnTooltip=_.OnTooltipDB.ForDesolaceCentaurs,g={
 title(2,{awp=16001})}}),
-faction(93,{icon=134151,maxReputation={92,9000},minReputation={93,42000},OnTooltip=_.OnTooltipDB.ForDesolaceCentaurs,g={
+faction(93,{icon=134151,maxReputation={92,9000},OnTooltip=_.OnTooltipDB.ForDesolaceCentaurs,g={
 title(1,{awp=16001})}})}),
 h(-32,{
 fp(37,{coords={
