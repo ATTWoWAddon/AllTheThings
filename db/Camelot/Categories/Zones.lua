@@ -2308,7 +2308,8 @@ crit(1368,{achID=848,id=1})}),
 exp(607,{
 crit(1376,{achID=848,id=1})})}),
 h(-31,{
-faction(92,{icon=134151,maxReputation={93,9000},minReputation={92,9000},OnTooltip=_.OnTooltipDB.ForDesolaceCentaurs}),
+faction(92,{icon=134151,maxReputation={93,9000},minReputation={92,9000},OnTooltip=_.OnTooltipDB.ForDesolaceCentaurs,g={
+title(2,{awp=16001})}}),
 faction(93,{icon=134151,maxReputation={92,9000},minReputation={93,9000},OnTooltip=_.OnTooltipDB.ForDesolaceCentaurs,g={
 title(1,{awp=16001})}})}),
 h(-32,{
@@ -2530,8 +2531,7 @@ qo(1,{coords={
 [1443]={{66,80.4}}},providers={{"n",5601}}}),
 s(307706,271801,{b=1,f=22,lvl=35}),
 s(307722,271805,{b=1,f=1,lvl=35}),
-s(307707,271802,{b=1,f=23,lvl=35}),
-title(2)}}),
+s(307707,271802,{b=1,f=23,lvl=35})}}),
 q(93196,{awp=16001,coords={
 [2652]={{35.6,12.8}}},lvl=35,minReputation={93,9000},qgs={253136},sourceQuests={93188},g={
 qo(1,{providers={{"i",257517}}}),

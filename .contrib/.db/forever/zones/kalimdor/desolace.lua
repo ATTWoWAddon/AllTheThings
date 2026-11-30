@@ -66,6 +66,11 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				minReputation = { FACTION_GELKIS_CLAN_CENTAUR, HONORED },	-- Gelkis Clan Centaur, must be Honored.
 				maxReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },	-- Magram Clan Centaur, must be lower than Honored.
 				OnTooltip = [[_.OnTooltipDB.ForDesolaceCentaurs]],
+				groups = {
+					title(2, {	-- %s of the Gelkis
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			faction(FACTION_MAGRAM_CLAN_CENTAUR, {	-- Magram Clan Centaur
 				icon = 134151,
@@ -843,7 +848,6 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 					i(271801),	-- Abandoned Ferocity
 					i(271805),	-- Thrice-Damned Effigy
 					i(271802),	-- Bludgeon of Betrayed Virtues
-					title(2),	-- %s of the Gelkis
 				},
 			}),
 			q(93196, {	-- Khan Jehn (Magram)
