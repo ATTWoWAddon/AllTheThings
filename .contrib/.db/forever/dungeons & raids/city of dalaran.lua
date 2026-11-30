@@ -10,6 +10,18 @@ instanceroot(2959, {	-- City of Dalaran
 	timeline = { TIMELINE.ADDED_1_60_1 },
 	--lvl = 23,
 	groups = {
+		n(PROFESSIONS, {
+			prof(FISHING, {
+				i(286328),	-- Elaadrin Evengale's Silver Coin
+				i(286311),	-- Falstad Wildhammer's Copper Coin
+				i(286271),	-- Khadgar's Silver Coin
+				i(286274),	-- Medivh's Silver Coin
+				i(286263),	-- Muradin Bronzebeard's Silver Coin
+				i(286318),	-- Sair's Copper Coin
+				i(286314),	-- Squire Rowan's Copper Coin
+				i(286306),	-- Vargoth's Copper Coin
+			}),
+		}),
 		n(QUESTS, {
 			--[[
 			q(, {	--

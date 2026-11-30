@@ -9865,18 +9865,13 @@ i(286085),	-- Schematic: Large Purple Rocket Cluster
 i(286086),	-- Schematic: Large White Rocket Cluster
 i(286087),	-- Schematic: Large Yellow Rocket Cluster
 i(286139),	-- Monster - 1H Mace, Barrow Deeps - Red
-i(286263),	-- Muradin Bronzebeard's Silver Coin
 i(286264),	-- Aegwynn's Silver Coin
 i(286265),	-- Alleria's Silver Coin
 i(286266),	-- Antonidas' Silver Coin
-i(286267),	-- Arcanist Doan's Silver Coin
 i(286268),	-- Fandral Staghelm's Silver Coin
 i(286270),	-- High Tinker Mekkatorque's Silver Coin
-i(286271),	-- Khadgar's Silver Coin
 i(286272),	-- King Terenas Menethil's Silver Coin
 i(286273),	-- Maiev Shadowsong's Silver Coin
-i(286274),	-- Medivh's Silver Coin
-i(286275),	-- Prince Magni Bronzebeard's Silver Coin
 i(286279),	-- Anduin Wrynn's Gold Coin
 i(286280),	-- Uther Lightbringer's Gold Coin
 i(286281),	-- Arthas' Gold Coin
@@ -9893,22 +9888,13 @@ i(286298),	-- Umbrinoth's Gold Coin
 i(286299),	-- Thrall's Gold Coin
 i(286300),	-- Sonya Darkhallow's Gold Coin
 i(286302),	-- Zarla Ober's Gold Coin
-i(286304),	-- A Footman's Copper Coin
-i(286306),	-- Vargoth's Copper Coin
-i(286307),	-- Ansirem's Copper Coin
-i(286308),	-- Attumen's Copper Coin
 i(286309),	-- Danath's Copper Coin
 i(286310),	-- Elling Trias' Copper Coin
-i(286311),	-- Falstad Wildhammer's Copper Coin
 i(286312),	-- Inigo's Copper Coin
-i(286313),	-- Landro Longshot's Copper Coin
-i(286314),	-- Squire Rowan's Copper Coin
 i(286315),	-- Rath'mael's Copper Coin
 i(286316),	-- Mason's Copper Coin
 i(286317),	-- Ofalo's Copper Coin
-i(286318),	-- Sair's Copper Coin
 i(286327),	-- Rhonin's Gold Coin
-i(286328),	-- Elaadrin Evengale's Silver Coin
 i(286405),	-- Blooming Heart
 i(286411),	-- Plant Stem
 i(286424),	-- Monster - Sword, Scimitar Basic
