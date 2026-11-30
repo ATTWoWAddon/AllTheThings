@@ -1199,7 +1199,6 @@ instanceroot(228, {	-- Blackrock Depths
 					}),
 					i(11745),	-- Fists of Phalanx
 					i(22212),	-- Golem Fitted Pauldrons
-					i(11746),	-- Golem Skull Helm
 					i(11743),	-- Rockfist
 				},
 			}),
@@ -1242,7 +1241,6 @@ instanceroot(228, {	-- Blackrock Depths
 			e(386, {	-- Magmus
 				creatureID = 9938,
 				groups = {
-					i(22275),	-- Firemoss Boots
 					i(11746),	-- Golem Skull Helm
 					i(22208),	-- Lavastone Hammer
 					i(22400),	-- Libram of Truth
@@ -1270,13 +1268,10 @@ instanceroot(228, {	-- Blackrock Depths
 					i(11934),	-- Emperor's Seal
 					i(11932),	-- Guiding Stave of Wisdom
 					i(11815),	-- Hand of Justice
-					i(12556),	-- High Priestess Boots
 					i(11933),	-- Imperial Jewel
 					i(11684),	-- Ironfoe
-					i(16724),	-- Lightforge Gauntlets
 					i(11924),	-- Robes of the Royal Crown
 					i(22207),	-- Sash of the Grand Hunt
-					i(12553),	-- Swiftwalker Boots
 					i(11928),	-- Thaurissan's Royal Scepter
 					i(11930),	-- The Emperor's New Cape
 					i(22204),	-- Wristguards of Renown
