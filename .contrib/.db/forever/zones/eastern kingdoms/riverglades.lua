@@ -2124,13 +2124,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			}),
 			q(95066, {	-- The Rog'mar Situation
 				qg = 259352,	-- Watcher Cornelius
+				qi = 274981,	-- Rog'mar Report (PQI!)
 				coord = { 59.5, 63.9, MAP.RIVERGLADES },
 				races = ALLIANCE_ONLY,
 				lvl = 36,
 				groups = {
-					objective(1, {	-- 0/1 Rog'mar Report
-						provider = { "i", 274981 },	-- Rog'mar Report
-					}),
 					i(275052),	-- Orc Bone Bow
 				},
 			}),
