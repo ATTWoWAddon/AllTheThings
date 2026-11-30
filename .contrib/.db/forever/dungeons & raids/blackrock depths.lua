@@ -1025,7 +1025,10 @@ instanceroot(228, {	-- Blackrock Depths
 					i(11764),	-- Cinderhide Armsplints
 					i(11767),	-- Emberplate Armguards
 					i(11766),	-- Flameweave Cuffs
-					i(11768),	-- Incendic Bracers
+					i(11768, {	-- Incendic Bracers
+						isBounty = true,
+						timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping on Wowhead Forever
+					}),
 					i(11765),	-- Pyremail Wristguards
 					i(19268),	-- Ace of Elementals
 				},
@@ -1199,7 +1202,10 @@ instanceroot(228, {	-- Blackrock Depths
 					}),
 					i(11745),	-- Fists of Phalanx
 					i(22212),	-- Golem Fitted Pauldrons
-					i(11743),	-- Rockfist
+					i(11743, {	-- Rockfist
+						isBounty = true,
+						timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping on Wowhead Forever
+					}),
 				},
 			}),
 			e(384, {	-- Ambassador Flamelash
