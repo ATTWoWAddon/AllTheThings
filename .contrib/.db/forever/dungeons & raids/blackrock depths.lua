@@ -1133,7 +1133,6 @@ instanceroot(228, {	-- Blackrock Depths
 					i(11464),	-- Marshal Windsor's Lost Information
 					i(11816),	-- Angerforge's Battle Axe
 					i(11810),	-- Force of Will
-					i(11815),	-- Hand of Justice
 					i(11817),	-- Lord General's Sword
 					i(11820),	-- Royal Decorated Armor
 					i(11821),	-- Warstrife Leggings
@@ -1270,6 +1269,7 @@ instanceroot(228, {	-- Blackrock Depths
 					i(11931),	-- Dreadforge Retaliator
 					i(11934),	-- Emperor's Seal
 					i(11932),	-- Guiding Stave of Wisdom
+					i(11815),	-- Hand of Justice
 					i(12556),	-- High Priestess Boots
 					i(11933),	-- Imperial Jewel
 					i(11684),	-- Ironfoe
