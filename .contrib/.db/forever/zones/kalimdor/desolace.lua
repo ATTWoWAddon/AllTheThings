@@ -1542,6 +1542,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 		n(VENDORS, {
 			n(253139, {	-- Gorhak <Magram Clan Quartermaster>
 				coord = { 66.2, 79.4, MAP.DESOLACE },
+				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, FRIENDLY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
 					i(249486, {	-- Formula: Enchant Bracer - Lesser Agility (RECIPE!)
@@ -1599,6 +1600,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			}),
 			n(253140, {	-- Molkar <Gelkis Clan Quartermaster>
 				coord = { 35.6, 92.0, MAP.DESOLACE },
+				minReputation = { FACTION_GELKIS_CLAN_CENTAUR, FRIENDLY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
 					i(249486, {	-- Formula: Enchant Bracer - Lesser Agility (RECIPE!)

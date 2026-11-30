@@ -2711,7 +2711,7 @@ s(158433,6367,{f=57,learnedAt=100,lvl=25,requireSkill=356}),
 i(13545)}})}),
 h(-58,{
 n(253139,{awp=16001,coords={
-[1443]={{66.2,79.4}}},g={
+[1443]={{66.2,79.4}}},minReputation={93,3000},g={
 r(1248460,{b=1,cost={{"i",254432,60}},itemID=249486,learnedAt=140,requireSkill=333,skillID=2940}),
 r(1248498,{b=1,cost={{"i",254432,60}},itemID=249489,learnedAt=205,requireSkill=333,skillID=2940}),
 r(1294289,{b=1,cost={{"i",254432,60}},itemID=274491,learnedAt=165,requireSkill=165,skillID=2945}),
@@ -2727,7 +2727,7 @@ r(1286796,{b=1,cost={{"i",254432,15}},itemID=269903,learnedAt=140,requireSkill=2
 n(1322,{coords={
 [1443]={{67.8,8.4},{67.8,8.6}}},r=2,sym={{"select","symselector",90},{"pop"},{"select","itemID",2448,17189}}}),
 n(253140,{awp=16001,coords={
-[1443]={{35.6,92}}},g={
+[1443]={{35.6,92}}},minReputation={92,3000},g={
 r(1248460,{b=1,cost={{"i",254432,15}},itemID=249486,learnedAt=140,requireSkill=333,skillID=2940}),
 r(1248498,{b=1,cost={{"i",254432,15}},itemID=249489,learnedAt=205,requireSkill=333,skillID=2940}),
 r(1294289,{b=1,cost={{"i",254432,15}},itemID=274491,learnedAt=165,requireSkill=165,skillID=2945}),
