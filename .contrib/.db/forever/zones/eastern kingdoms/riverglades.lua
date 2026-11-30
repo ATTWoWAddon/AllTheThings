@@ -1164,26 +1164,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95935, {	-- Hail the Dragonslayer [A]
-				-- TODO: Wowhead doesn't list the quest giver yet.
+				qs = 271612,	-- Head of Scaldaron (QS!)
 				races = ALLIANCE_ONLY,
 				lvl = 36,
-				groups = {
-					objective(1, {	-- 0/1 Head of Scaldaron
-						provider = { "i", 271612 },	-- Head of Scaldaron
-						cr = 263141,	-- Scaldaron
-					}),
-				},
 			}),
 			q(95936, {	-- Hail the Dragonslayer [H]
-				-- TODO: Wowhead doesn't list the quest giver yet.
+				qs = 271613,	-- Head of Scaldaron (QS!)
 				races = HORDE_ONLY,
 				lvl = 36,
-				groups = {
-					objective(1, {	-- 0/1 Head of Scaldaron
-						provider = { "i", 271613 },	-- Head of Scaldaron
-						cr = 263141,	-- Scaldaron
-					}),
-				},
 			}),
 			q(94923, {	-- Hats Off
 				qg = 259049,	-- Robbie Holmsby
@@ -2451,6 +2439,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 				groups = {
 					i(281650),	-- Dragonscale Buckler
+					i(271612, {	-- Head of Scaldaron [A] (QS!)
+						races = ALLIANCE_ONLY,
+					}),
+					i(271613, {	-- Head of Scaldaron [H] (QS!)
+						races = HORDE_ONLY,
+					}),
 				},
 			}),
 		}),
