@@ -890,7 +890,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				},
 			}),
 			q(535, {	-- Valik
-				altQuests = { 533 },	-- Infiltration (Can only be completed while on this quest)
+				lockCriteria = { 1, "questID", 533 },	-- Infiltration (Can only be completed while on this quest)
 				qg = 2333,	-- Henchman Valik
 				coord = { 57.15, 69.50, MAP.ALTERAC_MOUNTAINS },
 				cost = { { "i", 3703, 1 } },	-- Southshore Stout
