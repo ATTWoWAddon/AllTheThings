@@ -1325,6 +1325,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 							258617,	-- Snort
 							259046,	-- Freshwater Crocolisk
 							259054,	-- Wildplains Patriarch
+							259055,	-- Wildplains Huntress
+							259267,	-- Plains Coyote
+							259269,	-- High Plains Buzzard
+							260235,	-- Trapclaw
+							262037,	-- Roosting Duskbat
+							263307,	-- Glade Viper
+							263343,	-- Low Plains Buzzard
+							263348,	-- Roving Tallstrider
+							263380,	-- Ghostmaw
+							266862,	-- Juvenile Paletusk
+							268831,	-- Plains Prowler
 						},
 					}),
 					objective(2, {	-- 0/8 Rotflesh Mushroom
