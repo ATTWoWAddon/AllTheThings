@@ -126,10 +126,15 @@ All 331 store **0** in that field. [Mists journal encounters][mists-journal] ·
 | **Several journal entries for one battle** | Battle **788** returns journal entries **177–180** (Cache of Madness). In End Time, **1268** (Second Echo) returns **283, 285**, and **1269** (First Echo) returns **323, 340**. Each journal row has one direct target. |
 | **No direct link** | Garalon's journal entry **713** stores **0**, although battle **1463** exists on map **1009**. Sha of Anger's **691** likewise stores **0**. |
 
-A direct link establishes the stored relationship. In Mists the four Cache
-of Madness entries reference battle **788** on map **309**, while their
-journal instance **76** is on map **859**. There is also a separate battle
-**1188** named *Cache of Madness* on **859**. Verifying which ID the game
+For all **99** direct Mists links, the reverse lookup included the journal
+entry that supplied the battle ID. Starting from the **94** referenced
+battles and reading each returned journal row's `DungeonEncounterID`
+reproduced exactly the same 99 pairs. The name-and-map matches for Garalon
+and Sha of Anger remain inferred candidates.
+
+The four Cache of Madness entries reference battle **788** on map **309**,
+while their journal instance **76** is on map **859**. A separate battle,
+**1188**, is named *Cache of Madness* on **859**. Verifying which ID the game
 reports during that fight requires an encounter event from the relevant
 client. [Mists battles][mists-battles] · [Mists journal instances][mists-instances]
 
@@ -180,6 +185,12 @@ field matches a given battle ID. [Retail journal encounters][retail-journal] ·
 | Journal → battle | **1,103 of 1,161 (95.0%)** have a nonzero reference, and every target exists. | **58** store zero. |
 | Battle → journal | **1,086 of 1,358 (80.0%)** have at least one reference. **1,074** resolve to one journal row and **12** to several. | **272** have no journal reference. |
 
+All **1,103** direct Retail links passed the same round-trip check on
+`JournalEncounter.DungeonEncounterID`. Starting from a journal entry, the
+reverse lookup for its battle always included that entry. Starting from a
+battle, every journal entry returned by the reverse lookup pointed back to
+it, including when several entries shared the battle.
+
 The **1,358** battle rows include outdoor maps and scenarios. Restricting
 the count to dungeons and raids (`Map.InstanceType` **1** or **2**) leaves
 **1,148** battle rows, of which **80** have no journal reference. [Retail maps][retail-maps] ·
@@ -187,9 +198,10 @@ the count to dungeons and raids (`Map.InstanceType` **1** or **2**) leaves
 
 Garalon **713 ↔ 1463** is a unique direct match in Retail. Sha of Anger's
 journal entry **691** still stores **0**, and battle **1564** has no journal
-reference. Cache of Madness battle **788** on map **309** returns journal
-entries **177–180**, whose parent instance **76** is on map **859**. Battle
-**1188** on **859** has no journal reference. An encounter event on that
+reference. Cache of Madness battle **788** returns journal entries **177–180**.
+Battle **788** has `DungeonEncounter.MapID = 309`, and the entries' parent,
+journal instance **76**, has `JournalInstance.MapID = 859`. Battle **1188**
+on **859** has no journal reference. An encounter event on that
 map would establish which ID the client reports at runtime. [Retail journal encounters][retail-journal] ·
 [Retail journal instances][retail-instances] · [Retail battles][retail-battles]
 
