@@ -3543,7 +3543,7 @@ q(5652,{altQuests={5654,5655,5656,5657},c={5},coords={
 q(5726,{coords={
 [85]={{32,37.8}}},crs={3197,3198},maps={1},qgs={4949},qis={14544},r=1,rwp=40003,u=2}),
 q(5727,{coords={
-[85]={{32,37.8}}},crs={3216},qgs={4949},qis={14544},r=1,rwp=40003,sourceQuests={5726},u=2}),
+[85]={{32,37.8}}},qgs={4949},qis={14544},r=1,rwp=40003,sourceQuests={5726},u=2}),
 q(2479,{c={4},coords={
 [85]={{43,53.4}}},qgs={3401},qis={8087},r=1,rwp=40003,sourceQuests={2478},u=2}),
 q(53372,{awp=80001,coords={
@@ -13019,9 +13019,13 @@ q(6122,{c={11},coords={
 q(6127,{c={11},coords={
 [80]={{56.2,30.4}}},cost={{"i",15842,1}},maps={10},qgs={11802},qis={15843},r=1,rwp=40003,sourceQuests={6121},u=2}),
 q(29,{c={11},coords={
-[80]={{56.2,30.4}}},qgs={11802},qis={15877},r=2,rwp=40003,sourceQuests={26},u=2}),
+[80]={{56.2,30.4}}},cost={{"i",15877,1}},qgs={11802},qis={15877},r=2,rwp=40003,sourceQuests={26},u=2,g={
+o(177785,{coords={
+[80]={{36.4,40.2},{54.1,50.1}}}})}}),
 q(28,{c={11},coords={
-[80]={{56.2,30.4}}},qgs={11802},qis={15877},r=1,rwp=40003,sourceQuests={27},u=2}),
+[80]={{56.2,30.4}}},cost={{"i",15877,1}},qgs={11802},qis={15877},r=1,rwp=40003,sourceQuests={27},u=2,g={
+o(177785,{coords={
+[80]={{36.4,40.2},{54.1,50.1}}}})}}),
 q(272,{c={11},coords={
 [80]={{36.4,40.2}}},cost={{"i",15883,1},{"i",15882,1}},qgs={11799},qis={15885},r=2,rwp=40003,sourceQuests={29},u=2}),
 q(30,{c={11},coords={
@@ -22278,7 +22282,7 @@ m(1186,{awp=80001,icon=1786406,isRaid=1,lore="Known for their fiery tempers and 
 h(-58,{
 n(144129,{coords={
 [1186]={{49.9,32.5}}},g={
-de(1120,{awp=110207,cost=25000000,itemID=245291,spellID=1238389})}})})}}),
+de(1120,{awp=110207,cost=25000000,description="This is only available in the Dark Iron Dwarf starter zone, NOT the instance.\nUse the Mole Machine on any Dark Iron Dwarf to purchase this.",itemID=245291,races={34},spellID=1238389})}})})}}),
 m(110,{awp=20003,icon=255136,isRaid=1,lore="Silvermoon City is the capital city of the blood elves. It is located in Eversong Woods, next to the tainted Dead Scar.",g={
 flt(101,{awp=50004,pb=1,sym={{"select","speciesID",459,385,378}}}),
 h(-31,{

@@ -3209,9 +3209,9 @@ q(5726,{coords={
 [85]={{32,37.8}}},lvl=9,maps={1},qgs={4949},r=1,rwp=40003,u=2,g={
 qo(1,{crs={3197,3198},providers={{"i",14544}},u=2})}}),
 q(5727,{coords={
-[85]={{32,37.8}}},lvl=9,qgs={4949},r=1,rwp=40003,sourceQuests={5726},u=2,g={
+[85]={{32,37.8}}},lvl=9,qgs={4949},qis={14544},r=1,rwp=40003,sourceQuests={5726},u=2,g={
 qo(1,{coords={
-[85]={{49.5,50.6}}},crs={3216},providers={{"i",14544}},u=2})}}),
+[85]={{49.5,50.6}}},providers={{"n",3216}},u=2})}}),
 q(2479,{c={4},coords={
 [85]={{43,53.4}}},lvl=20,qgs={3401},qis={8087},r=1,rwp=40003,sourceQuests={2478},u=2}),
 q(32674,{awp=50200,description="This quest is automatically offered to Horde players upon reaching level 30.",DisablePartySync=1,isBreadcrumb=1,lc={1,"spellID",34090,"spellID",34091,"spellID",90265},r=1,rwp=100105}),
@@ -12900,11 +12900,11 @@ qo(1,{coords={
 q(29,{c={11},coords={
 [80]={{56.2,30.4}}},lvl=16,qgs={11802},r=2,rwp=40003,sourceQuests={26},u=2,g={
 qo(1,{coords={
-[80]={{36.4,40.2},{54.1,50.1}}},providers={{"i",15877}},u=2})}}),
+[80]={{36.4,40.2},{54.1,50.1}}},cost={{"i",15877,1}},providers={{"o",177785}},u=2})}}),
 q(28,{c={11},coords={
 [80]={{56.2,30.4}}},lvl=16,qgs={11802},r=1,rwp=40003,sourceQuests={27},u=2,g={
 qo(1,{coords={
-[80]={{36.4,40.2},{54.1,50.1}}},providers={{"i",15877}},u=2})}}),
+[80]={{36.4,40.2},{54.1,50.1}}},cost={{"i",15877,1}},providers={{"o",177785}},u=2})}}),
 q(272,{c={11},coords={
 [80]={{36.4,40.2}}},lvl=16,qgs={11799},r=2,rwp=40003,sourceQuests={29},u=2,g={
 qo(1,{cost={{"i",15883,1},{"i",15882,1}},providers={{"i",15885}},u=2})}}),

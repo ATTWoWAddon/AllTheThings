@@ -144,7 +144,7 @@ L.CLEAR_WORLD_QUESTS = "Limpiar misiones de mundo"
 L.CLEAR_WORLD_QUESTS_DESC = "Haz clic para limpiar la información actual en el marco de misiones de mundo"
 L.CLICK_TO_CHANGE = "Haz clic para cambiar ahora. (si está disponible)"
 L.CLICK_TO_CREATE_FORMAT = "Haz clic para crear %s"
-L.CLIPBOARDCOPYPASTE = "Ctrl+A, Ctrl+C para Copiar a tu Portapapeles."
+L.CLIPBOARDCOPYPASTE = "Ctrl+C para Copiar a tu Portapapeles."
 L.COLLECTED = "|T" .. _.asset("known") .. ":0|t |c" .. _.DefaultColors.Completed .. "Adquirido|r"
 L.COLLECTED_APPEARANCE = "|T" .. _.asset("known_circle") .. ":0|t |c" .. _.DefaultColors.Completed .. "Adquirido*|r"
 L.COLLECTED_STRING = " Recolectado"
@@ -1879,6 +1879,7 @@ localize(ObjectNames, {
 	[177747] = "Registro de Quel'Thalas",
 	[177750] = "Flor de hongo lunar",
 	[177784] = "Almeja blanda gigante",
+	[177785] = "Adorno contenedor",
 	[177786] = "Cofre de Masatormento",
 	[177787] = "Cuaderno de bitácora de Masatormento",
 	[177789] = "Libro de entradas de Augustus",

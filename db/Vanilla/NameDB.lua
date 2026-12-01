@@ -449,7 +449,6 @@ _.Modules.Events.SetEventInformation(1181, {
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=9,monthDay=12,weekday=7,year=2026},{hour=0,minute=0,month=9,monthDay=13,weekday=1,year=2026})
 })
 _.Modules.Events.SetEventInformation(1, {
-	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=10,monthDay=2,weekday=6,year=2026},{hour=0,minute=0,month=10,monthDay=12,weekday=2,year=2026},{remappedID=375}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=11,monthDay=6,weekday=6,year=2026},{hour=0,minute=0,month=11,monthDay=16,weekday=2,year=2026},{remappedID=374}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=12,monthDay=4,weekday=6,year=2026},{hour=0,minute=0,month=12,monthDay=14,weekday=2,year=2026},{remappedID=375}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=1,monthDay=1,weekday=6,year=2027},{hour=0,minute=0,month=1,monthDay=11,weekday=2,year=2027},{remappedID=374}),
@@ -459,7 +458,8 @@ _.Modules.Events.SetEventInformation(1, {
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=5,monthDay=7,weekday=6,year=2027},{hour=0,minute=0,month=5,monthDay=17,weekday=2,year=2027},{remappedID=374}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=6,monthDay=4,weekday=6,year=2027},{hour=0,minute=0,month=6,monthDay=14,weekday=2,year=2027},{remappedID=375}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=7,monthDay=2,weekday=6,year=2027},{hour=0,minute=0,month=7,monthDay=12,weekday=2,year=2027},{remappedID=374}),
-	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=8,monthDay=6,weekday=6,year=2027},{hour=0,minute=0,month=8,monthDay=16,weekday=2,year=2027},{remappedID=375})
+	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=8,monthDay=6,weekday=6,year=2027},{hour=0,minute=0,month=8,monthDay=16,weekday=2,year=2027},{remappedID=375}),
+	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=9,monthDay=3,weekday=6,year=2027},{hour=0,minute=0,month=9,monthDay=13,weekday=2,year=2027},{remappedID=374})
 })
 -- Filter Database Module
 _.FilterConstants = {
@@ -1366,6 +1366,7 @@ local ObjectNames = {
 	[177747] = "Quel'Thalas Registry",
 	[177750] = "Lunar Fungal Bloom",
 	[177784] = "Giant Softshell Clam",
+	[177785] = "Bauble Container",
 	[177786] = "Rackmore's Chest",
 	[177787] = "Rackmore's Log",
 	[177789] = "Augustus' Receipt Book",
@@ -2496,6 +2497,7 @@ local ObjectModels = {
 	[177747] = 198046,
 	[177750] = 189761,
 	[177784] = 196998,
+	[177785] = 200350,
 	[177786] = 196987,
 	[177787] = 200910,
 	[177789] = 198030,

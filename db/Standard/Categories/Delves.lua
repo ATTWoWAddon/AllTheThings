@@ -3812,7 +3812,7 @@ q(97241,{coords={
 flt(50,{
 i(271156,{spellID=1288723})})}),
 h(-47,{
-i(285801,{spellID=1318437,sym={{"select","symselector",3,4}}})}),
+i(285801,{spellID=1318437,sym={{"select","symselector",3,4},{"exclude","itemID",251884,251935,251885}}})}),
 h(-56,{
 ah(63717,{type="a",g={
 o(659517,{coords={
@@ -3991,7 +3991,7 @@ o(705957,{description="Can be found behind the 'Locked Doors' inside the Labyrin
 o(705958),
 o(705959,{description="Can be found behind the 'Locked Doors' inside the Labyrinth."})}),
 h(-58,{
-n(264886,{sym={{"select","symselector",3,4}}})}),
+n(264886,{sym={{"select","symselector",3,4},{"exclude","itemID",251884,251935,251885}}})}),
 h(-64,{providers={{"o",705929}},g={
 s(316034,284052,{f=3}),
 de(8992,{itemID=252044,spellID=1254109}),
