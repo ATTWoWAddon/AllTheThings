@@ -648,7 +648,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			}),
 			q(5943, {	-- Gizelton Caravan
 				qg = 11626,	-- Rigger Gizelton
-				coord = { 40.4, 79.4, MAP.DESOLACE },
+				coords = {
+					{ 40.4, 79.4, MAP.DESOLACE },
+					{ 45.4, 75.3, MAP.DESOLACE },
+				},
 				lvl = 32,
 				groups = {
 					i(15691),	-- Sidegunner Shottie
