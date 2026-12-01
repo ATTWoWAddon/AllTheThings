@@ -29,9 +29,10 @@ local Groups = {
 		{ "MOUNTS", "Mounts", unofficial = not HasNativeCollections },
 		{ "BATTLE_PETS", "BattlePets", unofficial = not HasNativeCollections },
 		{ "TOYS", "Toys", unofficial = not HasNativeCollections },
-		-- Campsites and Decor were added during The War Within
+		-- Campsites were added during The War Within
 		GameBuildVersion >= 110100 and { "CAMPSITES", "Campsites", icon = "Expansion_TWW", iconBuild = 110000 },
-		GameBuildVersion >= 110207 and { "DECOR", "Decor", icon = "Expansion_TWW", iconBuild = 110000 },
+		-- Decor came with Housing, a Midnight feature which arrived in its pre-patch
+		GameBuildVersion >= 110207 and { "DECOR", "Decor", icon = "Expansion_MN", iconBuild = 110207 },
 		-- Flight Paths are account-wide since The War Within
 		settings.ForceAccountWide.FlightPaths and { "FLIGHT_PATHS", "FlightPaths" },
 		GameBuildVersion >= 100000 and { "MOUNTMODS", "MountMods" },	-- Dragonflight+
