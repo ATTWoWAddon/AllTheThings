@@ -1440,6 +1440,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95424, {	-- Might Makes Right
+				sourceQuest = 95420,	-- Land of Giants
 				qg = 255829,	-- Clugfist
 				coord = { 64.5, 14.8, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
@@ -2249,6 +2250,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95425, {	-- Unworthy Champion
+				sourceQuest = 95420,	-- Land of Giants
 				qg = 255829,	-- Clugfist
 				coord = { 64.5, 14.8, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
