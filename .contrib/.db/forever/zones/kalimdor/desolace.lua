@@ -580,24 +580,18 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			q(92812, {	-- Economic Warfare (Gelkis)
 				qg = 253140,	-- Molkar <Gelkis Clan Quartermaster>
 				coord = { 35.6, 92.0, MAP.DESOLACE },
+				maxReputation = { FACTION_GELKIS_CLAN_CENTAUR, EXALTED },
+				cost = { { "i", 254432, 5 } },	-- 5x Carved Centaur Totem
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				repeatable = true,
-				groups = {
-					objective(1, {	-- 0/5 Carved Centaur Totem
-						provider = { "i", 254432 },	-- Carved Centaur Totem
-					}),
-				},
 			}),
 			q(92811, {	-- Economic Warfare (Magram)
 				qg = 253139,	-- Gorhak <Magram Clan Quartermaster>
 				coord = { 66.2, 79.4, MAP.DESOLACE },
+				maxReputation = { FACTION_MAGRAM_CLAN_CENTAUR, EXALTED },
+				cost = { { "i", 254432, 5 } },	-- 5x Carved Centaur Totem
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				repeatable = true,
-				groups = {
-					objective(1, {	-- 0/5 Carved Centaur Totem
-						provider = { "i", 254432 },	-- Carved Centaur Totem
-					}),
-				},
 			}),
 			q(5421, {	-- Fish in a Bucket
 				description =
