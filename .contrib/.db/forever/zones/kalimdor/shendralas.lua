@@ -546,6 +546,13 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 			}),
 		}),
 		n(ZONE_DROPS, {
+			i(260348),	-- Barely Legible Journal Entry, Page I
+			i(260349),	-- Barely Legible Journal Entry, Page II
+			i(260350),	-- Barely Legible Journal Entry, Page III
+			i(260351),	-- Barely Legible Journal Entry, Page IV
+			i(260352),	-- Barely Legible Journal Entry, Page V
+			i(260353),	-- Barely Legible Journal Entry, Page VI
+			i(260354),	-- Barely Legible Journal Entry, Page VII
 			i(259893, {	-- Corpsefeeder's Carapace (QS!)
 				cr = 253394,	-- Corpsefeeder
 			}),
