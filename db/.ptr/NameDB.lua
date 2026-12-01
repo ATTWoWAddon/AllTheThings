@@ -859,7 +859,7 @@ localize(L.HEADER_NAMES, {
 	[-797] = "World of Warcraft: Forever",
 	[-798] = select(2,GetAchievementInfo(63714)),
 	[-800] = "Alliance Outrunners",
-	[-801] = "Talebound",
+	[-801] = WOW_LABS_PRESENCE_GM3 or "Talebound",
 	[-817] = "Talebound Store",
 	[-819] = "Dungeons & Dragons",
 	[-823] = "Moonwell",

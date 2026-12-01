@@ -1481,6 +1481,7 @@ localize(L.HEADER_NAMES, {
 	[-759] = "Épreuve de force",
 	[-770] = "Vagues de Malédiction",
 	[-790] = "Invasions des Aqir",
+	[-817] = "Boutique des Entrelacs de l’histoire",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-24] = "Contient des objets de récompenses ou disponibles dans d’autres contenus de la section qui les contient.\nIls sont regroupés ici dans le but de réduire la duplication de nombreuses sources possibles.",

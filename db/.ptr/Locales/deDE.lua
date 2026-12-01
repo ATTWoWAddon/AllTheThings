@@ -1438,6 +1438,7 @@ localize(L.HEADER_NAMES, {
 	[-759] = "Konfrontationen",
 	[-770] = "Fluchwellen",
 	[-790] = "Aqirinvasionen",
+	[-817] = "Shop von Ruf der Legenden",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-36] = "Es muss möglicherweise ein bestimmter Feiertag aktiv sein, um hier genannte Dinge abschließen zu können.",
