@@ -64,13 +64,10 @@ The same `git config` command works in Terminal, Command Prompt, and Git Bash.
 On Windows, Git for Windows supplies Bash for the hooks. The hook prefers the
 Windows `py -3` launcher, then falls back to `python3` or `python` as available.
 
-The hooks attempt a sync after checkout and after a merge/pull only when the
-current commit is already reachable from a remote-tracking ref. This covers a
-fast-forward to a commit that CI can have built, while skipping a locally
-created merge commit that cannot have an artifact yet. Rebase/amend does not
-run a sync hook because it creates new local commit IDs. A missing or delayed
-asset, missing dependency, network problem, or checksum failure is reported
-but never blocks the Git operation. Run the manual command later to retry.
+The optional `post-checkout` hook attempts a sync after checkout. After a
+pull, merge, or rebase, run the manual command to sync the resulting commit.
+When an asset is delayed, a download fails, or local files have changed,
+the hook reports the problem and lets checkout finish. You can retry manually.
 
 Setting `core.hooksPath` replaces the default `.git/hooks` location. If the
 clone already has custom hooks, merge `run-db-sync` into that hook setup instead
