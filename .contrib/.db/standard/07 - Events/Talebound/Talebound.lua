@@ -7,7 +7,7 @@ local TALEBOUND = createHeader({
 	constant = "TALEBOUND",
 	icon = 7815705,
 	text = {
-		en = "Talebound",
+		en = [[~WOW_LABS_PRESENCE_GM3 or "Talebound"]],
 	},
 	description = {
 		en = "The village of Quillgrave awaits, and the stories are far from finished. The Storyteller is waiting, and the fire is lit. Gather around the campfire and prepare to lose yourself in Talebound’s macabre tales.",
@@ -19,6 +19,16 @@ local TALEBOUND_STORE = createHeader({
 	icon = 2744751,
 	text = {
 		en = "Talebound Store",
+		de = "Shop von Ruf der Legenden",
+		es = "Tienda de Historias de leyenda",
+		mx = "Tienda de Relatos",
+		fr = "Boutique des Entrelacs de l’histoire",
+		it = "Negozio dei Racconti del Terrore",
+		ko = "모험담 상점",
+		pt = "Loja de Rumo às Lendas",
+		-- TODO: Verify the ruRU store name.
+		cn = "奇闻之境商店",
+		tw = "魔咒奇譚商店",
 	},
 });
 
