@@ -11,6 +11,16 @@ local TALEBOUND = createHeader({
 	},
 	description = {
 		en = "The village of Quillgrave awaits, and the stories are far from finished. The Storyteller is waiting, and the fire is lit. Gather around the campfire and prepare to lose yourself in Talebound’s macabre tales.",
+		de = "In Tintengrab gibt es noch viele Geschichten zu hören. Der Geschichtenerzähler wartet am brennenden Lagerfeuer auf euch. Setzt euch zu ihm und taucht in die schaurigen Geschichten von Ruf der Legenden ein.",
+		es = "En Tumbaspina quedan muchas historias por desvelar. El narrador te espera junto a la hoguera encendida. Acércate y adéntrate en los relatos más sombríos de Historias de leyenda.",
+		mx = "En Tumbapluma todavía quedan historias por contar. El narrador te espera junto a la fogata encendida. Toma asiento y deja que te envuelvan los cuentos sombríos de Relatos.",
+		fr = "À Plumetombe, il reste bien des histoires à raconter. Le Conteur vous attend près du feu de camp. Venez vous y asseoir et laissez-vous emporter par les récits les plus sombres des Entrelacs de l’histoire.",
+		it = "A Fossalieve ci sono ancora molte storie da raccontare. Il Cantastorie ti aspetta accanto al falò già acceso. Siediti con lui e lasciati avvolgere dalle storie più cupe dei Racconti del Terrore.",
+		ko = "깃털무덤에는 아직 들려줄 이야기가 많습니다. 이야기꾼이 타오르는 모닥불 곁에서 여러분을 기다리고 있습니다. 불가에 둘러앉아 모험담의 오싹한 이야기에 귀를 기울여 보세요.",
+		pt = "Ainda há muitas histórias para ouvir em Penúria. O Contador de Histórias espera por você junto à fogueira acesa. Sente-se e mergulhe nas lendas mais sombrias de Rumo às Lendas.",
+		ru = "В Мертвословье ещё есть что рассказать. Сказитель ждёт вас у горящего костра. Садитесь поближе к огню и погрузитесь в мрачные сказания «Отзвуков мифов».",	-- TODO: verify it.
+		cn = "棘坟镇还有许多故事等你来听。篝火已经点燃，说书人正在火边等候。围坐下来，听听奇闻之境的诡谲故事吧。",
+		tw = "羽筆之墓的故事還沒說完。營火已經點燃，說書人正等著你。到火邊坐下，聽聽魔咒奇譚的駭人故事吧。",
 	},
 });
 local TALEBOUND_STORE = createHeader({
