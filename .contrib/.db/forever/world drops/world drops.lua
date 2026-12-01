@@ -5372,6 +5372,35 @@ root(ROOTS.WorldDrops, {
 				MAP.STRANGLETHORN_VALE,
 			},
 		}),
+		i(20767, {	-- Scum Covered Bag
+			maps = {
+				MAP.AZSHARA,
+				MAP.DUSTWALLOW_MARSH,
+				MAP.FELWOOD,
+				MAP.MARAUDON,
+				MAP.SUNKEN_TEMPLE,
+				MAP.SWAMP_OF_SORROWS,
+				MAP.THE_HINTERLANDS,
+				MAP.UNGORO_CRATER,
+			},
+			crs = {
+				4394,	-- Bubbling Swamp Ooze
+				12222,	-- Creeping Sludge
+				7086,	-- Cursed Ooze
+				4469,	-- Emerald Ooze
+				8766,	-- Forest Ooze
+				5235,	-- Fungal Ooze
+				2655,	-- Green Sludge
+				2656,	-- Jade Ooze
+				4468,	-- Jade Sludge
+				6556,	-- Muculent Ooze
+				12221,	-- Noxious Slime
+				6557,	-- Primal Ooze
+				5228,	-- Saturated Ooze
+				8212,	-- The Reak
+				14235,	-- The Rot
+			},
+		}),
 		i(5635, {	-- Sharp Claw
 			maps = {
 				MAP.ASHENVALE,

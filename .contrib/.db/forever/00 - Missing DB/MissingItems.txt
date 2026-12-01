@@ -3907,7 +3907,6 @@ i(20756),	-- Formula: Brilliant Wizard Oil
 i(20757),	-- Formula: Brilliant Mana Oil
 i(20761),	-- Recipe: Transmute Elemental Fire
 i(20763),	-- Broken Weapon
-i(20767),	-- Scum Covered Bag
 i(20770),	-- Bubbling Green Ichor
 i(20814),	-- Master's Throwing Dagger
 i(20844),	-- Deadly Poison V
