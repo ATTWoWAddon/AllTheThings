@@ -5,6 +5,7 @@ import io
 import importlib.util
 import json
 import os
+import sys
 import subprocess
 import tempfile
 import unittest
@@ -188,21 +189,14 @@ class SourceSwitchTests(unittest.TestCase):
         self.install("repo")
         self.assertEqual(self.git("status", "--porcelain", "--", "db"), "")
 
-    def test_release_rollover_uses_utc_iso_week_for_download_and_recovery(self):
-        # Local Monday is Sunday in UTC; January 3, 2021 belongs to ISO 2020-W53.
-        dates = {
-            "GIT_AUTHOR_DATE": "2024-01-01T00:00:00Z",
-            "GIT_COMMITTER_DATE": "2021-01-04T00:30:00+08:00",
-        }
-        with patch.dict(os.environ, dates):
-            self.git("commit", "--allow-empty", "-qm", "week boundary")
-        sha = self.git("rev-parse", "HEAD")
-        base = f"https://github.com/{self.repo}/releases/download"
-        name = f"db-sha1-{sha}"
-        fixed = f"{base}/db-artifacts/{name}"
-        legacy = f"{base}/db-artifacts/db-{sha}"
-        weekly = f"{base}/db-artifacts-2020-W53/{name}"
-        shard = f"{base}/db-artifacts-2020-W53-{sha[0]}/{name}"
+    def test_http_lookup_records_dedicated_release_and_legacy_fallback(self):
+        root = "https://github.com"
+        new_repo = "ATTWoWAddon/AllTheThings-DB"
+        tag = f"db-{self.sha}"
+        name = f"db-sha1-{self.sha}"
+        new = f"{root}/{new_repo}/releases/download/{tag}/{name}"
+        fixed = f"{root}/{self.repo}/releases/download/db-artifacts/{name}"
+        legacy = f"{root}/{self.repo}/releases/download/db-artifacts/db-{self.sha}"
         archive = self.root / "test.zip"
         manifest = self.root / "test.sha256"
         self.write_bundle_file(archive)
@@ -220,7 +214,11 @@ class SourceSwitchTests(unittest.TestCase):
         with patch.object(sync, "download_public_file", HTTP_DOWNLOADER), patch.object(
             sync.urllib.request, "urlopen", side_effect=respond
         ):
-            for prefix, earlier in ((weekly, [fixed, legacy]), (shard, [fixed, legacy, weekly])):
+            for prefix, repo, release_tag, earlier in (
+                (new, new_repo, tag, []),
+                (fixed, self.repo, "db-artifacts", [new]),
+                (legacy, self.repo, "db-artifacts", [new, fixed]),
+            ):
                 with self.subTest(prefix=prefix):
                     assets.clear()
                     assets[prefix + ".zip"] = archive.read_bytes()
@@ -229,32 +227,57 @@ class SourceSwitchTests(unittest.TestCase):
                     self.install("release")
                     self.assertEqual(requests, [url + ".zip" for url in earlier]
                                      + [prefix + ".zip", prefix + ".sha256"])
-                    self.assertEqual((self.db / "data.lua").read_bytes(), b"generated")
                     stamp = sync.read_stamp(self.root)
+                    self.assertEqual((stamp["repository"], stamp["release_tag"]), (repo, release_tag))
+                    self.assertEqual((self.db / "data.lua").read_bytes(), b"generated")
                     del stamp["files"]
+                    if release_tag == "db-artifacts":
+                        # Stamps written before the dedicated repository had no tag field.
+                        del stamp["release_tag"]
                     sync.stamp_path(self.root).write_text(json.dumps(stamp), encoding="utf-8")
                     requests.clear()
                     self.install("repo")
-                    self.assertEqual(requests, [url + ".sha256" for url in earlier + [prefix]])
+                    expected = ([fixed + ".sha256"] if prefix == legacy else []) + [prefix + ".sha256"]
+                    self.assertEqual(requests, expected)
                     self.assertEqual((self.db / "data.lua").read_bytes(), b"tracked\r\n")
 
-            # A ZIP and checksum available in different releases do not form a pair.
             assets.clear()
-            assets[fixed + ".zip"] = archive.read_bytes()
-            assets[weekly + ".sha256"] = manifest.read_bytes()
+            assets[new + ".zip"] = archive.read_bytes()
+            assets[fixed + ".sha256"] = manifest.read_bytes()
             with self.assertRaisesRegex(sync.SyncError, "No release artifact"):
                 self.install("release")
             self.assertEqual(sync.read_stamp(self.root)["channel"], "repo")
-            self.assertEqual((self.db / "data.lua").read_bytes(), b"tracked\r\n")
+
+    def test_fork_uses_explicit_release_repository_and_its_own_actions(self):
+        fork = "example/AllTheThings"
+        release_repo = "example/DB"
+        with patch.dict(os.environ, ATT_DB_RELEASE_REPOSITORY="default/DB"):
+            with patch.object(sys, "argv", ["sync_db.py", "--repo", fork]):
+                self.assertEqual(sync.parse_args().release_repo, "default/DB")
+            with patch.object(sys, "argv", ["sync_db.py", "--repo", fork, "--release-repo", release_repo]):
+                args = sync.parse_args()
+        with patch.object(sync, "download_public_file", wraps=self.download_release) as download:
+            sync.synchronize(self.root, [args.repo], False, "release", release_repository=args.release_repo)
+            base = f"https://github.com/{release_repo}/releases/download/db-{self.sha}/db-sha1-{self.sha}"
+            self.assertEqual([call.args[0] for call in download.call_args_list], [base + ".zip", base + ".sha256"])
+            self.assertEqual(sync.read_stamp(self.root)["repository"], release_repo)
+            download.reset_mock()
+            sync.synchronize(self.root, [args.repo], False, "actions", release_repository=args.release_repo)
+            self.assertFalse(download.called)
+            self.assertEqual(sync.read_stamp(self.root)["repository"], fork)
 
     def test_legacy_fixed_tag_in_shallow_history_needs_no_commit_date(self):
         self.install("release")
         stamp = sync.read_stamp(self.root)
         del stamp["files"]
+        del stamp["release_tag"]
+        stamp["repository"] = self.repo
         stamp["commit"] = "1" * 40  # No such local commit object.
         sync.stamp_path(self.root).write_text(json.dumps(stamp), encoding="utf-8")
-        with patch.object(sync, "weekly_release_tag", side_effect=AssertionError("date lookup")):
+        with patch.object(sync, "download_public_file", wraps=self.download_release) as download:
             self.install("repo")
+        url = f"https://github.com/{self.repo}/releases/download/db-artifacts/db-sha1-{stamp['commit']}.sha256"
+        self.assertEqual(download.call_args.args[0], url)
         self.assertEqual(sync.read_stamp(self.root)["channel"], "repo")
 
     def test_direct_repo_restore_from_legacy_release_stamp(self):
