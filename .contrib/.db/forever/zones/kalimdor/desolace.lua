@@ -1834,6 +1834,9 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 					4684,	-- Nether Sorceress
 				},
 			}),
+			i(254432, {	-- Carved Centaur Totem
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(249488, {	-- Formula: Enchant Bracer - Agility (RECIPE!)
 				cr = 4681,	-- Mage Hunter
 				timeline = { TIMELINE.ADDED_1_60_1 },
