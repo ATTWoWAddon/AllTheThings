@@ -285,7 +285,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			}),
 			q(5821, {	-- Bodyguard for Hire
 				qg = 11625,	-- Cork Gizelton
-				coord = { 60.2, 38.2, MAP.DESOLACE },
+				coords = {
+					{ 60.2, 38.2, MAP.DESOLACE },
+					{ 66.5, 37.4, MAP.DESOLACE },
+				},
 				lvl = 30,
 				groups = {
 					i(15689),	-- Trader's Ring

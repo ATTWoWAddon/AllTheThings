@@ -2371,7 +2371,7 @@ q(92818,{awp=16001,coords={
 r(1252287,{b=1,itemID=251390,learnedAt=175,requireSkill=164,skillID=2938}),
 r(1252355,{b=1,itemID=251458,learnedAt=165,requireSkill=164,skillID=2938})}}),
 q(5821,{coords={
-[1443]={{60.2,38.2}}},lvl=30,qgs={11625},g={
+[1443]={{60.2,38.2},{66.5,37.4}}},lvl=30,qgs={11625},g={
 i(15689,{b=1,f=52})}}),
 q(5501,{coords={
 [1443]={{62.3,39}}},lvl=33,qgs={11438},g={
