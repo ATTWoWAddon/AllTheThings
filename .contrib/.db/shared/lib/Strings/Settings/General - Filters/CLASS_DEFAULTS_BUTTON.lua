@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Class Defaults",
-		-- TODO: de = "",
+		de = "Klassenstandard",	-- TODO: verify it.
 		es = "Predeterminados de Clase",
 		mx = "Predeterminados de Clase",
 		fr = "Votre classe",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Predefiniti di classe",	-- TODO: verify it.
+		pt = "Padrões da Classe",	-- TODO: verify it.
 		ru = "Классовые",
-		-- TODO: ko = "",
+		ko = "직업 기본값",	-- TODO: verify it.
 		cn = "职业默认",
 		tw = "職業預設",
 	},

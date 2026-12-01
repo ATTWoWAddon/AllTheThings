@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Modes",
-		-- TODO: de = "",
+		de = "Modi",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Modes",	-- TODO: verify it.
+		it = "Modalità",	-- TODO: verify it.
+		pt = "Modos",	-- TODO: verify it.
+		ru = "Режимы",	-- TODO: verify it.
+		ko = "모드",	-- TODO: verify it.
 		cn = "模式",
 		-- TODO: tw = "",
 	},

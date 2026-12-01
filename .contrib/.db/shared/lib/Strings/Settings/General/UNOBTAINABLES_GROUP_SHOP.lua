@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Shops & Trading",
-		-- TODO: de = "",
+		de = "Shops & Handel",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Boutiques & échanges",	-- TODO: verify it.
+		it = "Negozi e scambi",	-- TODO: verify it.
+		pt = "Lojas e Comércio",	-- TODO: verify it.
+		ru = "Магазины и торговля",	-- TODO: verify it.
+		ko = "상점 및 거래",	-- TODO: verify it.
 		cn = "商店与交易",
 		-- TODO: tw = "",
 	},

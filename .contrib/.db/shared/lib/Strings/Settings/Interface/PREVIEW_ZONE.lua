@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Sample Zone",
-		-- TODO: de = "",
+		de = "Beispielzone",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Zone d'exemple",	-- TODO: verify it.
+		it = "Zona di esempio",	-- TODO: verify it.
+		pt = "Zona de Exemplo",	-- TODO: verify it.
+		ru = "Пример зоны",	-- TODO: verify it.
+		ko = "예시 지역",	-- TODO: verify it.
 		cn = "示例区域",
 		-- TODO: tw = "",
 	},

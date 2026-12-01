@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "No disponible en botín personal.",
 		mx = "No disponible en botín personal.",
 		fr = "Non disponible pour le butin personnel.",
-		-- TODO: it = "",
+		it = "Non disponibile con il bottino personale.",	-- TODO: verify it.
 		pt = "Não disponível para saque (loot) pessoal.",
 		ru = "Недоступно в Персональной добыче.",
-		-- TODO: ko = "",
+		ko = "개인 전리품으로 획득할 수 없습니다.",	-- TODO: verify it.
 		cn = "在个人拾取中不可用。",
 		tw = "在個人拾取中不可用。",
 	},

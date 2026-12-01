@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Refresh Collections",
-		-- TODO: de = "",
+		de = "Sammlungen aktualisieren",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Actualiser les collections",	-- TODO: verify it.
+		it = "Aggiorna collezioni",	-- TODO: verify it.
+		pt = "Atualizar Coleções",	-- TODO: verify it.
+		ru = "Обновить коллекции",	-- TODO: verify it.
+		ko = "수집 현황 새로고침",	-- TODO: verify it.
 		cn = "刷新收藏",
 		-- TODO: tw = "",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Dungeons",
-		-- TODO: de = "",
+		de = "Dungeons",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Donjons",	-- TODO: verify it.
+		it = "Spedizioni",	-- TODO: verify it.
+		pt = "Masmorras",	-- TODO: verify it.
+		ru = "Подземелья",	-- TODO: verify it.
+		ko = "던전",	-- TODO: verify it.
 		cn = "地下城",
 		-- TODO: tw = "",
 	},

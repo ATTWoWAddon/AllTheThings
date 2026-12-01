@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Rename",
-		-- TODO: de = "",
+		de = "Umbenennen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Renommer",	-- TODO: verify it.
+		it = "Rinomina",	-- TODO: verify it.
+		pt = "Renomear",	-- TODO: verify it.
+		ru = "Переименовать",	-- TODO: verify it.
+		ko = "이름 변경",	-- TODO: verify it.
 		cn = "重命名",
 		-- TODO: tw = "",
 	},

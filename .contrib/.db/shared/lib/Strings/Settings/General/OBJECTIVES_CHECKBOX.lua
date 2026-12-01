@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Quest Objectives",
-		-- TODO: de = "",
+		de = "Questziele",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Objectifs de quête",	-- TODO: verify it.
+		it = "Obiettivi delle missioni",	-- TODO: verify it.
+		pt = "Objetivos de Missão",	-- TODO: verify it.
+		ru = "Цели заданий",	-- TODO: verify it.
+		ko = "퀘스트 목표",	-- TODO: verify it.
 		cn = "任务目标",
 		tw = "任務目標",
 	},

@@ -6,10 +6,10 @@ createLocalizationString({
 		en = "Sync",
 		es = "Sincronización",
 		mx = "Sincronización",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Sincronizzazione",	-- TODO: verify it.
+		pt = "Sincronização",	-- TODO: verify it.
 		ru = "Синхронизация",
-		-- TODO: ko = "",
+		ko = "동기화",	-- TODO: verify it.
 		cn = "同步",
 		tw = "同步",
 	},

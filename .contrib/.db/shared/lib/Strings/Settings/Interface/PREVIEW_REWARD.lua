@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Sample Reward %d",
-		-- TODO: de = "",
+		de = "Beispielbelohnung %d",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Récompense d'exemple %d",	-- TODO: verify it.
+		it = "Ricompensa di esempio %d",	-- TODO: verify it.
+		pt = "Recompensa de Exemplo %d",	-- TODO: verify it.
+		ru = "Пример награды %d",	-- TODO: verify it.
+		ko = "예시 보상 %d",	-- TODO: verify it.
 		cn = "示例奖励%d",
 		-- TODO: tw = "",
 	},

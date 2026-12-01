@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Rastreando progreso",
 		mx = "Rastreando progreso",
 		fr = "Suivi des progrès",
-		-- TODO: it = "",
+		it = "Monitoraggio dei progressi",	-- TODO: verify it.
 		pt = "Rastreando Progresso",
 		ru = "Отслеживание выполнения",
-		-- TODO: ko = "",
+		ko = "진행 상황 추적",	-- TODO: verify it.
 		cn = "追踪进度",
 		tw = "追蹤進度",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Imported",
-		-- TODO: de = "",
+		de = "Importiert",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Importé",	-- TODO: verify it.
+		it = "Importato",	-- TODO: verify it.
+		pt = "Importado",	-- TODO: verify it.
+		ru = "Импортированный",	-- TODO: verify it.
+		ko = "가져온 프로필",	-- TODO: verify it.
 		cn = "已导入",
 		-- TODO: tw = "",
 	},

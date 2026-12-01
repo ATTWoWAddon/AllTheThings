@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Clear Auction Data",
-		-- TODO: de = "",
+		de = "Auktionsdaten löschen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Effacer les données d'enchères",	-- TODO: verify it.
+		it = "Cancella dati delle aste",	-- TODO: verify it.
+		ko = "경매 데이터 지우기",	-- TODO: verify it.
+		pt = "Limpar Dados de Leilão",	-- TODO: verify it.
+		ru = "Очистить данные аукциона",	-- TODO: verify it.
 		cn = "清除拍卖数据",
 		tw = "清除拍賣資料",
 	},

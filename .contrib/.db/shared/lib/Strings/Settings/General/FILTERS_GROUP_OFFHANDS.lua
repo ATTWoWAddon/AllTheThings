@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Off-Hands",
-		-- TODO: de = "",
+		de = "Schildhand",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Main gauche",	-- TODO: verify it.
+		it = "Mano secondaria",	-- TODO: verify it.
+		pt = "Mãos Secundárias",	-- TODO: verify it.
+		ru = "Левая рука",	-- TODO: verify it.
+		ko = "보조장비",	-- TODO: verify it.
 		cn = "副手",
 		-- TODO: tw = "",
 	},

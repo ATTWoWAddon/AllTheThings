@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Thing Removed",
-		-- TODO: de = "",
+		de = "Ding entfernt",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Élément retiré",	-- TODO: verify it.
+		it = "Cosa rimossa",	-- TODO: verify it.
+		pt = "Coisa Removida",	-- TODO: verify it.
+		ru = "Штучка убрана",	-- TODO: verify it.
+		ko = "항목 제거",	-- TODO: verify it.
 		cn = "事物已移除",
 		-- TODO: tw = "",
 	},

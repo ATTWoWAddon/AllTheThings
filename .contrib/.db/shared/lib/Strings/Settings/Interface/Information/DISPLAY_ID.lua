@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Display ID",
-		-- TODO: de = "",
+		de = "Anzeige-ID",	-- TODO: verify it.
 		es = "Mostrar ID",
 		mx = "Mostrar ID",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID d'affichage",	-- TODO: verify it.
+		it = "ID modello",	-- TODO: verify it.
+		pt = "ID de Exibição",	-- TODO: verify it.
+		ru = "ID модели",	-- TODO: verify it.
+		ko = "모델 ID",	-- TODO: verify it.
 		cn = "显示 ID",
 		tw = "顯示 ID",
 	},

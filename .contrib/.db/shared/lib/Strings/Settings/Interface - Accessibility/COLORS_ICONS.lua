@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Colors and Icons",
-		-- TODO: de = "",
+		de = "Farben und Symbole",	-- TODO: verify it.
 		es = "Colores e Iconos",
 		mx = "Iconos y Colores",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Couleurs et icônes",	-- TODO: verify it.
+		it = "Colori e icone",	-- TODO: verify it.
+		pt = "Cores e Ícones",	-- TODO: verify it.
 		ru = "Цвета и Иконки",
-		-- TODO: ko = "",
+		ko = "색상 및 아이콘",	-- TODO: verify it.
 		cn = "颜色和图标",
 		tw = "顏色和圖標",
 	},

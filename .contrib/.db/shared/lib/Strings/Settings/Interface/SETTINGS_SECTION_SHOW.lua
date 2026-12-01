@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Show",
-		-- TODO: de = "",
+		de = "Anzeigen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Afficher",	-- TODO: verify it.
+		it = "Mostra",	-- TODO: verify it.
+		pt = "Exibir",	-- TODO: verify it.
+		ru = "Показывать",	-- TODO: verify it.
+		ko = "표시",	-- TODO: verify it.
 		cn = "显示",
 		-- TODO: tw = "",
 	},

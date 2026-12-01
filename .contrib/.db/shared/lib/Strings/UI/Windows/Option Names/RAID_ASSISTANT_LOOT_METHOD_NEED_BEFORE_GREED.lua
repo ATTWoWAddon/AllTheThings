@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Need Before Greed",
-		-- TODO: de = "",
+		de = "Bedarf vor Gier",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Le besoin avant la cupidité",	-- TODO: verify it.
+		it = "Necessità prima di avidità",	-- TODO: verify it.
+		ko = "입찰 우선 획득",	-- TODO: verify it.
+		pt = "Necessidade antes de Ganância",	-- TODO: verify it.
+		ru = "Приоритет по нужности",	-- TODO: verify it.
 		cn = "需求优先",
 		tw = "需求優先",
 	},

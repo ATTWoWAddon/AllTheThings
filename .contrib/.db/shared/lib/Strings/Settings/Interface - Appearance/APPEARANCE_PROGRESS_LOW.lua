@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Nothing Collected",
-		-- TODO: de = "",
+		de = "Nichts gesammelt",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Rien de collecté",	-- TODO: verify it.
+		it = "Nulla collezionato",	-- TODO: verify it.
+		pt = "Nada Coletado",	-- TODO: verify it.
+		ru = "Ничего не собрано",	-- TODO: verify it.
+		ko = "수집한 것 없음",	-- TODO: verify it.
 		cn = "尚未收藏",
 		-- TODO: tw = "",
 	},

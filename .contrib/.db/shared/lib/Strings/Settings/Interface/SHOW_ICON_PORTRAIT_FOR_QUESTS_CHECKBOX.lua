@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "For Quests",
-		-- TODO: de = "",
+		de = "Für Quests",	-- TODO: verify it.
 		es = "Para misiones",
 		mx = "Para misiones",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Pour les quêtes",	-- TODO: verify it.
+		it = "Per le missioni",	-- TODO: verify it.
+		pt = "Para Missões",	-- TODO: verify it.
 		ru = "Для заданий",
-		-- TODO: ko = "",
+		ko = "퀘스트에도",	-- TODO: verify it.
 		cn = "对任务",
 		tw = "對任務",
 	},

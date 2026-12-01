@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Show Scroll Bars",
-		-- TODO: de = "",
+		de = "Bildlaufleisten anzeigen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Afficher les barres de défilement",	-- TODO: verify it.
+		it = "Mostra barre di scorrimento",	-- TODO: verify it.
+		pt = "Mostrar Barras de Rolagem",	-- TODO: verify it.
+		ru = "Показывать полосы прокрутки",	-- TODO: verify it.
+		ko = "스크롤 막대 표시",	-- TODO: verify it.
 		cn = "显示滚动条",
 		-- TODO: tw = "",
 	},

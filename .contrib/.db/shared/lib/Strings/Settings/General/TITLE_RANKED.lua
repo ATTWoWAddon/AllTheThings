@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Ranked ",
-		-- TODO: de = "",
+		de = "Rangliste ",	-- TODO: verify it.
 		es = "Competitivo ",
 		mx = "Competitivo ",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Classé ",	-- TODO: verify it.
+		it = "Classificata ",	-- TODO: verify it.
+		pt = "Ranqueado ",	-- TODO: verify it.
+		ru = "Рейтинговый ",	-- TODO: verify it.
+		ko = "평점제 ",	-- TODO: verify it.
 		cn = "排名 ",
 		tw = "排名 ",
 	},

@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Proveedor(es)",
 		mx = "Proveedor(es)",
 		fr = "Fournisseur(s)",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Fornitore/i",	-- TODO: verify it.
+		pt = "Fornecedor(es)",	-- TODO: verify it.
 		ru = "Начинает",
-		-- TODO: ko = "",
+		ko = "제공자",	-- TODO: verify it.
 		cn = "供应商",
 		tw = "供應商",
 	},

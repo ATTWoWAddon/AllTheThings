@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Teleportiert zu/von Instanz",
 		es = "Teletransporte a/desde la mazmorra",
 		mx = "Teletransporte a/desde el calabozo",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Téléportation vers/depuis le donjon",	-- TODO: verify it.
+		it = "Teletrasporto verso/da spedizione",	-- TODO: verify it.
+		pt = "Teleportar para/da Masmorra",	-- TODO: verify it.
 		ru = "Телепортировать в/из Подземелья",
-		-- TODO: ko = "",
+		ko = "던전으로/에서 순간이동",	-- TODO: verify it.
 		cn = "传送到/从地下城传送",
 		tw = "傳送至/出地城",
 	},

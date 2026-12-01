@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Export Raw Data",
-		-- TODO: de = "",
+		de = "Rohdaten exportieren",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Exporter les données brutes",	-- TODO: verify it.
+		it = "Esporta dati grezzi",	-- TODO: verify it.
+		ko = "원시 데이터 내보내기",	-- TODO: verify it.
+		pt = "Exportar Dados Brutos",	-- TODO: verify it.
+		ru = "Экспорт необработанных данных",	-- TODO: verify it.
 		cn = "导出原始数据",
 		tw = "匯出原始資料",
 	},

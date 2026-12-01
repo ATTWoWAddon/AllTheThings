@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Known By",
-		-- TODO: de = "",
+		de = "Bekannt durch",	-- TODO: verify it.
 		es = "Conocido por",
 		mx = "Conocido por",
 		fr = "Connu par",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Conosciuto da",	-- TODO: verify it.
+		pt = "Conhecido por",	-- TODO: verify it.
 		ru = "Изучено",
-		-- TODO: ko = "",
+		ko = "알고 있는 캐릭터",	-- TODO: verify it.
 		cn = "已知",
 		tw = "已知角色",
 	},

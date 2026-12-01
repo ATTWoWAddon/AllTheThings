@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Popout List",
-		-- TODO: de = "",
+		de = "Ausklappliste",	-- TODO: verify it.
 		es = "Lista ventana emergente",
 		mx = "Lista ventana emergente",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Liste détachée",	-- TODO: verify it.
+		it = "Lista a comparsa",	-- TODO: verify it.
+		pt = "Lista Destacada",	-- TODO: verify it.
 		ru = "Открываемый список",
-		-- TODO: ko = "",
+		ko = "분리 목록",	-- TODO: verify it.
 		cn = "弹出列表",
 		tw = "彈出列表",
 	},

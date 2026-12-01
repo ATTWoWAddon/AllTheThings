@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "ATT's own look.",
-		-- TODO: de = "",
+		de = "ATTs eigener Look.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Le style propre à ATT.",	-- TODO: verify it.
+		it = "Lo stile di ATT.",	-- TODO: verify it.
+		pt = "O visual próprio do ATT.",	-- TODO: verify it.
+		ru = "Собственный стиль ATT.",	-- TODO: verify it.
+		ko = "ATT 기본 모양입니다.",	-- TODO: verify it.
 		cn = "ATT 自身的外观。",
 		-- TODO: tw = "",
 	},

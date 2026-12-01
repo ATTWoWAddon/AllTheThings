@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Auction Module",
-		-- TODO: de = "",
+		de = "Auktionsmodul",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Module d'enchères",	-- TODO: verify it.
+		it = "Modulo aste",	-- TODO: verify it.
+		ko = "경매 모듈",	-- TODO: verify it.
+		pt = "Módulo de Leilão",	-- TODO: verify it.
+		ru = "Модуль аукциона",	-- TODO: verify it.
 		cn = "拍卖模块",
 		tw = "拍賣模組",
 	},

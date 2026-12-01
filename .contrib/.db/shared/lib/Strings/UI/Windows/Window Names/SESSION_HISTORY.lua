@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Session History",
-		-- TODO: de = "",
+		de = "Sitzungsverlauf",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Historique de session",	-- TODO: verify it.
+		it = "Cronologia sessione",	-- TODO: verify it.
+		ko = "세션 기록",	-- TODO: verify it.
+		pt = "Histórico da Sessão",	-- TODO: verify it.
+		ru = "История сеанса",	-- TODO: verify it.
 		cn = "会话历史",
 		tw = "工作階段歷程",
 	},

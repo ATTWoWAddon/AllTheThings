@@ -10,10 +10,10 @@ createLocalizationString({
 		es = "Adquirido",
 		mx = "Coleccionado",
 		fr = "Collecté",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Collezionato",	-- TODO: verify it.
+		pt = "Coletado",	-- TODO: verify it.
 		ru = "Собрано",
-		-- TODO: ko = "",
+		ko = "수집 완료",	-- TODO: verify it.
 		cn = "已收藏",
 		tw = "已收集",
 	},

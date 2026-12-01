@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Removed With Patch",
-		-- TODO: de = "",
+		de = "Entfernt mit Patch",	-- TODO: verify it.
 		es = "Eliminado en el Parche",
 		mx = "Removido en el Parche",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Retiré avec le patch",	-- TODO: verify it.
+		it = "Rimosso con la patch",	-- TODO: verify it.
+		pt = "Removido no Patch",	-- TODO: verify it.
 		ru = "Убрано в патче",
-		-- TODO: ko = "",
+		ko = "제거된 패치",	-- TODO: verify it.
 		cn = "随补丁移除",
 		tw = "隨更新移除",
 	},

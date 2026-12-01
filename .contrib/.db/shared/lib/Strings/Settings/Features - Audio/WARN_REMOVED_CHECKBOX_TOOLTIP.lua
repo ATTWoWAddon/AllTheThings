@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Enable this option if you want to hear a warning sound effect when you accidentally sell back or trade an item that granted you an appearance that would cause you to lose that appearance from your collection.\n\nThis can be extremely helpful if you vendor an item with a purchase timer. The addon will tell you that you've made a mistake.",
-		-- TODO: de = "",
+		de = "Aktiviere diese Option, um einen Warnton zu hören, wenn Ihr versehentlich einen Gegenstand zurückverkauft oder handelt, der Euch eine Vorlage gewährt hat, und Ihr diese Vorlage dadurch aus Eurer Sammlung verlieren würdet.\n\nDas kann äußerst hilfreich sein, wenn Ihr einen Gegenstand mit Rückkauf-Timer an einen Händler verkauft. Das Addon sagt Euch dann, dass Ihr einen Fehler gemacht habt.",	-- TODO: verify it.
 		es = "Activa esta opción si quieres oír un efecto de sonido de aviso cuando accidentalmente vendas o comercies un objeto que te dio una apariencia y que cause que pierdas esa apariencia de tu colección.\n\nPuede ser extremadamente útil si vendes un objeto que tiene un temporizador de compra. El addon te va a decir que has cometido un error.",
 		mx = "Activa esta opción si quieres oír un efecto de sonido de aviso cuando accidentalmente vendas o comercies un objeto que te dio una apariencia y que cause que pierdas esa apariencia de tu colección.\n\nPuede ser extremadamente útil si vendes un objeto que tiene un temporizador de compra. El addon te va a decir que has cometido un error.",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Activer cette option si vous souhaitez entendre un son d'avertissement lorsque vous revendez ou échangez par erreur un objet qui vous a donné une apparence, ce qui vous ferait perdre cette apparence de votre collection.\n\nC'est extrêmement utile si vous vendez à un marchand un objet encore remboursable. L'addon vous indiquera que vous avez fait une erreur.",	-- TODO: verify it.
+		it = "Attiva questa opzione se vuoi sentire un effetto sonoro di avviso quando rivendi o scambi per errore un oggetto che ti ha fornito un aspetto, facendoti perdere quell'aspetto dalla tua collezione.\n\nPuò essere estremamente utile se vendi a un mercante un oggetto con un timer di rimborso. L'addon ti dirà che hai commesso un errore.",	-- TODO: verify it.
+		pt = "Ative esta opção se quiser ouvir um efeito sonoro de aviso quando, sem querer, revender ou negociar um item que lhe concedeu uma aparência, o que faria você perder essa aparência da sua coleção.\n\nIsso pode ser extremamente útil se você vender a um mercador um item com tempo de recompra. O addon avisará que você cometeu um erro.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите слышать предупреждающий звуковой эффект, когда Вы случайно продаёте обратно или передаёте предмет, который добавил Вам облик, который Вы потеряете из своей коллекции.\n\nМожет быть крайне полезно, если Вы продаёте торговцу предмет с таймером возврата. Аддон скажет Вам, что совершаете ошибку.",
-		-- TODO: ko = "",
+		ko = "형상을 얻게 해 준 아이템을 실수로 되팔거나 거래하여 수집품에서 해당 형상을 잃게 될 때 경고 효과음을 들으려면 이 옵션을 활성화하세요.\n\n환불 가능 시간이 있는 아이템을 상인에게 팔 때 매우 유용합니다. 애드온이 실수했다고 알려 줍니다.",	-- TODO: verify it.
 		cn = "如果你想在你不小心卖掉或交易一个给予你外观的物品从而导致收藏中失去该外观时听到警告的声音效果，请启用这个选项。\n\n如果你的商品有购买计时这可能非常有用。该插件会告诉你你犯了一个错误。",
 		tw = "如果你想在你不小心賣掉或交易一個給予你外觀的物品從而導致收藏中失去該外觀時聽到警告的聲音效果，請啟用這個選項。\n\n如果你的商品有購買計時這可能非常有用。該插件會告訴你你犯了一個錯誤。",
 	},

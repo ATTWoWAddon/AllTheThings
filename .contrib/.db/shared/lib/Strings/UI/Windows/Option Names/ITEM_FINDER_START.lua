@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Start Search",
-		-- TODO: de = "",
+		de = "Suche starten",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Lancer la recherche",	-- TODO: verify it.
+		it = "Avvia ricerca",	-- TODO: verify it.
+		ko = "검색 시작",	-- TODO: verify it.
+		pt = "Iniciar Busca",	-- TODO: verify it.
+		ru = "Начать поиск",	-- TODO: verify it.
 		cn = "开始搜索",
 		tw = "開始搜尋",
 	},

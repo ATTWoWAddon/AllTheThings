@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Quite literally ... ALL THE THINGS IN THE GAME. PERIOD. DOT. YEAH, ALL OF IT. Even Uncollectible things like bags, consumables, reagents, etc will appear in the lists. (Even yourself! No, really. Look.)\n\nThis is for Debugging purposes only. Not intended to be used for completion tracking.\n\nThis mode bypasses all filters, including Unobtainables.",
-		-- TODO: de = "",
+		de = "Ganz wörtlich ... ALLE DINGE IM SPIEL. PUNKT. SCHLUSS. JA, ALLES. Sogar nicht sammelbare Dinge wie Taschen, Verbrauchsgüter, Reagenzien usw. erscheinen in den Listen. (Sogar Ihr selbst! Nein, wirklich. Schaut.)\n\nDies dient nur zum Debuggen. Nicht für die Verfolgung des Fortschritts gedacht.\n\nDieser Modus umgeht alle Filter, auch Unerreichbares.",	-- TODO: verify it.
 		es = "Literalmente ... TODAS LAS COSAS EN EL JUEGO. PUNTO. SI, TODO DE TODO. Incluso las cosas no coleccionables como bolsas, consumibles, ingredientes, etc aparecerán en las listas. (Incluido tú! No, en serio. Mira.)\n\nEsto es sólo para propósitos de Depuración. No está pensado para ser usado para el rastreo de completado.\n\nEste modo se salta todos los filtros, incluyendo no obtenibles.",
 		mx = "Literalmente ... TODAS LAS COSAS EN EL JUEGO. PUNTO. SI, TODO DE TODO. Incluso las cosas no coleccionables como bolsas, consumibles, ingredientes, etc aparecerán en las listas. (Incluido tú! No, enserió. Mira.)\n\nEsto es sólo para propósitos de Depuración. No está pensado para ser usado para el rastreo de completado.\n\nEste modo se salta todos los filtros, incluyendo no obtenibles.",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Littéralement ... TOUTES LES CHOSES DU JEU. POINT. FINAL. OUI, ABSOLUMENT TOUT. Même les choses non collectables comme les sacs, les consommables, les composants, etc. apparaîtront dans les listes. (Même vous ! Si, vraiment. Regardez.)\n\nRéservé au débogage. Pas prévu pour suivre votre progression.\n\nCe mode ignore tous les filtres, y compris les Inaccessibles.",	-- TODO: verify it.
+		it = "Letteralmente ... TUTTE LE COSE DEL GIOCO. PUNTO. FINE. SÌ, PROPRIO TUTTE. Anche le cose non collezionabili come borse, consumabili, reagenti, ecc. appariranno nelle liste. (Anche tu! No, davvero. Guarda.)\n\nSolo a scopo di debug. Non pensato per tracciare il completamento.\n\nQuesta modalità ignora tutti i filtri, inclusi i Non ottenibili.",	-- TODO: verify it.
+		pt = "Literalmente ... TODAS AS COISAS DO JOGO. PONTO. FINAL. SIM, TUDO MESMO. Até coisas Não Colecionáveis como bolsas, consumíveis, reagentes etc. aparecerão nas listas. (Até você mesmo! Sério. Olhe.)\n\nIsto serve apenas para Depuração. Não foi feito para acompanhar o progresso.\n\nEste modo ignora todos os filtros, incluindo os Inobteníveis.",	-- TODO: verify it.
 		ru = "Буквально ... ВСЕ ШТУКИ В ИГРЕ. ОКОНЧАТЕЛЬНО. ТОЧКА. АГА, ВСЕ ОНИ. Даже Несобираемые штуки, как сумки, расходуемые, реагенты и прочие, появятся в списках. (Даже Вы сами! Нет, серьёзно. Смотрите.)\n\nДанный режим только для отладки. Не предназначен для отслеживания выполнения.\n\nЭтот режим игнорирует все фильтры, включая Несобираемые.",
-		-- TODO: ko = "",
+		ko = "말 그대로 ... 게임 속 모든 것. 끝. 마침표. 네, 전부 다요. 가방, 소비용품, 재료 등 수집할 수 없는 것까지 목록에 나타납니다. (당신 자신도요! 정말로. 보세요.)\n\n디버깅 전용입니다. 수집 진행도 추적용이 아닙니다.\n\n이 모드는 획득 불가를 포함한 모든 필터를 무시합니다.",	-- TODO: verify it.
 		cn = "就字面意思…游戏中的所有事情。时间。点滴。是的，所有的一切。即使是不可收藏的事物，如袋子、消耗品、试剂等也会出现在列表中。（甚至你自己！不，是真的。看。）\n\n这仅用于调试目的。不用于完成追踪。\n\n此模式绕过所有过滤，包括不可获得的。",
 		tw = "就字面意思…遊戲中的所有事情。時間。點滴。是的，所有的一切。即使是不可收藏的事物，如袋子、消耗品、試劑等也會出現在列表中。（甚至你自己！不，是真的。看。）\n\n這僅用於偵錯目的。不用於完成追蹤。\n\n此模式將忽略所有篩選，包括無法獲得的。",
 	},

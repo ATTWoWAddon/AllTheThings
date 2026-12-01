@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Allow Wrapping",
-		-- TODO: de = "",
+		de = "Zeilenumbruch erlauben",	-- TODO: verify it.
 		es = "Permitir ajuste de largo",
 		mx = "Permitir ajuste de largo",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Autoriser le retour à la ligne",	-- TODO: verify it.
+		it = "Consenti a capo",	-- TODO: verify it.
+		pt = "Permitir Quebra de Linha",	-- TODO: verify it.
 		ru = "Сокращение",
-		-- TODO: ko = "",
+		ko = "줄 바꿈 허용",	-- TODO: verify it.
 		cn = "允许换行",
 		tw = "允許換行",
 	},

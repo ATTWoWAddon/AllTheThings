@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "The space between the rows of ATT windows.",
-		-- TODO: de = "",
+		de = "Der Abstand zwischen den Zeilen der ATT Fenster.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "L'espace entre les lignes des fenêtres d'ATT.",	-- TODO: verify it.
+		it = "Lo spazio tra le righe delle finestre di ATT.",	-- TODO: verify it.
+		pt = "O espaço entre as linhas das janelas do ATT.",	-- TODO: verify it.
+		ru = "Расстояние между строками в окнах ATT.",	-- TODO: verify it.
+		ko = "ATT 창의 줄 사이 간격입니다.",	-- TODO: verify it.
 		cn = "ATT 窗口各行之间的间距。",
 		-- TODO: tw = "",
 	},

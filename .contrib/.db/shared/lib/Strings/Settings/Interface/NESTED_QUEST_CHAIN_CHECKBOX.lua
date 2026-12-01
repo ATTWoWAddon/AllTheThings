@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Show Nested Quest Chains",
-		-- TODO: de = "",
+		de = "Verschachtelte Questreihen anzeigen",	-- TODO: verify it.
 		es = "Muestra cadenas de misiones anidadas",
 		mx = "Muestra cadenas de misiones anidadas",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Afficher les chaînes de quêtes imbriquées",	-- TODO: verify it.
+		it = "Mostra catene di missioni annidate",	-- TODO: verify it.
+		pt = "Mostrar Cadeias de Missões Aninhadas",	-- TODO: verify it.
 		ru = "Вложенные Требования Заданий",
-		-- TODO: ko = "",
+		ko = "중첩된 연계 퀘스트 표시",	-- TODO: verify it.
 		cn = "显示嵌套任务链",
 		tw = "顯示嵌套任務鏈",
 	},

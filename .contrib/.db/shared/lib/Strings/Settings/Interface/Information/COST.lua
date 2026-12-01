@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Coste",
 		mx = "Costo",
 		fr = "Coût",
-		-- TODO: it = "",
+		it = "Costo",	-- TODO: verify it.
 		pt = "Custo",
 		ru = "Стоимость",
-		-- TODO: ko = "",
+		ko = "비용",	-- TODO: verify it.
 		cn = "花费",
 		tw = "花費",
 	},

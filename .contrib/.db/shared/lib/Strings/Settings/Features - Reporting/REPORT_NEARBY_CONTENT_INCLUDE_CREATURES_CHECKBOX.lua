@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Include Creatures",
-		-- TODO: de = "",
+		de = "Kreaturen einbeziehen",	-- TODO: verify it.
 		es = "Incluir Criaturas",
 		mx = "Incluir Criaturas",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Inclure les créatures",	-- TODO: verify it.
+		it = "Includi creature",	-- TODO: verify it.
+		pt = "Incluir Criaturas",	-- TODO: verify it.
 		ru = "Включить существ",
-		-- TODO: ko = "",
+		ko = "생물 포함",	-- TODO: verify it.
 		cn = "包含生物",
 		tw = "包含生物",
 	},

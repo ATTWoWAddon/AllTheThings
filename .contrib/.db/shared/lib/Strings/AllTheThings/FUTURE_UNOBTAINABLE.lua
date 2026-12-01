@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Future Unobtainable!",
-		-- TODO: de = "",
+		de = "Zukünftig unerreichbar!",	-- TODO: verify it.
 		es = "No conseguible en un futuro!",
 		mx = "No obtenible en un futuro!",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Bientôt inaccessible !",	-- TODO: verify it.
+		it = "Presto non ottenibile!",	-- TODO: verify it.
+		pt = "Indisponível no Futuro!",	-- TODO: verify it.
 		ru = "Будущие Недоступные!",
-		-- TODO: ko = "",
+		ko = "향후 획득 불가!",	-- TODO: verify it.
 		cn = "未来不可获取！",
 		tw = "未來無法獲得！",
 	},

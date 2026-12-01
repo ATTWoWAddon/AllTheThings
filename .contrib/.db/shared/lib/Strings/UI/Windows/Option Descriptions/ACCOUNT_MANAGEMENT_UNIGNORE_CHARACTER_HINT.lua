@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Alt-Right Click to Unignore this Character",
-		-- TODO: de = "",
+		de = "Alt-Rechtsklick, um diesen Charakter nicht mehr zu ignorieren",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Alt-clic droit pour ne plus ignorer ce personnage",	-- TODO: verify it.
+		it = "Alt-clic destro per non ignorare più questo personaggio",	-- TODO: verify it.
+		ko = "Alt+오른쪽 클릭으로 이 캐릭터 무시 해제",	-- TODO: verify it.
+		pt = "Alt+Clique com o botão direito para deixar de ignorar este personagem",	-- TODO: verify it.
+		ru = "Alt-Правый Клик - Перестать игнорировать этого Персонажа",	-- TODO: verify it.
 		cn = "Alt+右键点击取消忽略此角色",
 		tw = "按住 Alt 並按右鍵即可取消忽略此角色。",
 	},

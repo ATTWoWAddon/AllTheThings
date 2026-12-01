@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Toys",
-		-- TODO: de = "",
+		de = "Spielzeuge",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Jouets",	-- TODO: verify it.
+		it = "Giocattoli",	-- TODO: verify it.
+		ko = "장난감",	-- TODO: verify it.
+		pt = "Brinquedos",	-- TODO: verify it.
+		ru = "Игрушки",	-- TODO: verify it.
 		cn = "玩具",
 		tw = "玩具",
 	},

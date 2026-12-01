@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Click to open it.\nShift-click to copy a command which opens it.",
-		-- TODO: de = "",
+		de = "Klicken, um es zu öffnen.\nUmschalt-Klick, um einen Befehl zu kopieren, der es öffnet.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Cliquez pour l'ouvrir.\nMaj-clic pour copier une commande qui l'ouvre.",	-- TODO: verify it.
+		it = "Clicca per aprirlo.\nMaiusc-clic per copiare un comando che lo apre.",	-- TODO: verify it.
+		pt = "Clique para abrir.\nShift + clique para copiar um comando que o abre.",	-- TODO: verify it.
+		ru = "Нажмите, чтобы открыть.\nShift-клик, чтобы скопировать команду для открытия.",	-- TODO: verify it.
+		ko = "클릭하면 엽니다.\nShift+클릭하면 이것을 여는 명령어를 복사합니다.",	-- TODO: verify it.
 		cn = "点击打开。\n按住 Shift 点击可复制打开它的命令。",
 		-- TODO: tw = "",
 	},

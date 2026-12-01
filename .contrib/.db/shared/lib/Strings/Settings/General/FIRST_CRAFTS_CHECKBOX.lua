@@ -6,14 +6,14 @@ createLocalizationString({
 	-- #endif
 	text = {
 		en = "First Crafts",
-		-- TODO: de = "",
+		de = "Erstmalige Herstellungen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Premières fabrications",	-- TODO: verify it.
+		it = "Prime creazioni",	-- TODO: verify it.
+		pt = "Primeiras Criações",	-- TODO: verify it.
+		ru = "Первое создание",	-- TODO: verify it.
+		ko = "첫 제작",	-- TODO: verify it.
 		cn = "首次制作",
 		tw = "首次製作",
 	},

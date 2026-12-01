@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Y %s más ...",
 		mx = "Y %s más ...",
 		fr = "Et %s plus ...",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "E altri %s ...",	-- TODO: verify it.
+		pt = "E mais %s ...",	-- TODO: verify it.
 		ru = "И ещё %s ...",
-		-- TODO: ko = "",
+		ko = "외 %s개 ...",	-- TODO: verify it.
 		cn = "和 %s 更多…",
 		tw = "還有 %s 個……",
 	},

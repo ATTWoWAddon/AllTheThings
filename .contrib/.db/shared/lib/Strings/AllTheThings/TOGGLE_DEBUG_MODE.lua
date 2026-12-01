@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Activar Modo Depuración",
 		mx = "Activar Modo Debug",
 		fr = "Afficher / masquer le mode Débogage",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Modalità debug",	-- TODO: verify it.
+		pt = "Modo de Depuração",	-- TODO: verify it.
 		ru = "Переключить режим Отладки",
-		-- TODO: ko = "",
+		ko = "디버그 모드",	-- TODO: verify it.
 		cn = "切换调试模式",
 		tw = "切換偵錯模式",
 	},

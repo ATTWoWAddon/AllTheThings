@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Difficulty ID",
-		-- TODO: de = "",
+		de = "Schwierigkeits-ID",	-- TODO: verify it.
 		es = "Dificultad ID",
 		mx = "ID de Dificultad",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID de difficulté",	-- TODO: verify it.
+		it = "ID difficoltà",	-- TODO: verify it.
+		pt = "ID da Dificuldade",	-- TODO: verify it.
+		ru = "ID сложности",	-- TODO: verify it.
+		ko = "난이도 ID",	-- TODO: verify it.
 		cn = "难度 ID",
 		tw = "難度 ID",
 	},

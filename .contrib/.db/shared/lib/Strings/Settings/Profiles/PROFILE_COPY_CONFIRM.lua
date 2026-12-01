@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Copy '%s' into '%s'?\n\nThis replaces all of its settings.",
-		-- TODO: de = "",
+		de = "'%s' in '%s' kopieren?\n\nDies ersetzt alle Einstellungen.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Copier '%s' dans '%s' ?\n\nCela remplace tous ses paramètres.",	-- TODO: verify it.
+		it = "Copiare '%s' in '%s'?\n\nQuesto sostituisce tutte le sue impostazioni.",	-- TODO: verify it.
+		pt = "Copiar '%s' para '%s'?\n\nIsso substitui todas as configurações dele.",	-- TODO: verify it.
+		ru = "Скопировать '%s' в '%s'?\n\nЭто заменит все его настройки.",	-- TODO: verify it.
+		ko = "'%s' 프로필을 '%s'에 복사할까요?\n\n대상의 모든 설정이 바뀝니다.",	-- TODO: verify it.
 		cn = "将“%s”复制到“%s”？\n\n这将替换其所有设置。",
 		-- TODO: tw = "",
 	},

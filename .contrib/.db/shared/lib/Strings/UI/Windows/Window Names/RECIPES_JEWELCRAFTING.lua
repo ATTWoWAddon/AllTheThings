@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Recipes: Jewelcrafting",
-		-- TODO: de = "",
+		de = "Rezepte: Juwelierskunst",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Recettes : Joaillerie",	-- TODO: verify it.
+		it = "Ricette: Oreficeria",	-- TODO: verify it.
+		ko = "제조법: 보석세공",	-- TODO: verify it.
+		pt = "Receitas: Joalheria",	-- TODO: verify it.
+		ru = "Рецепты: Ювелирное дело",	-- TODO: verify it.
 		cn = "配方：珠宝加工",
 		tw = "配方：珠寶設計",
 	},

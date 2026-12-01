@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Progreso de la colección",
 		mx = "Progreso de la colección",
 		fr = "Progression de la collection",
-		-- TODO: it = "",
+		it = "Progresso della collezione",	-- TODO: verify it.
 		pt = "Progresso da Coleção",
 		ru = "Прогресс Коллекции",
-		-- TODO: ko = "",
+		ko = "수집 진행도",	-- TODO: verify it.
 		cn = "收藏进度",
 		tw = "收藏進度",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Show 'Also Available From'",
-		-- TODO: de = "",
+		de = "'Auch erhältlich bei' anzeigen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Afficher 'Également disponible auprès de'",	-- TODO: verify it.
+		it = "Mostra 'Disponibile anche da'",	-- TODO: verify it.
+		pt = "Mostrar 'Também Disponível Em'",	-- TODO: verify it.
+		ru = "Показывать 'Также доступно у'",	-- TODO: verify it.
+		ko = "'다른 획득처' 표시",	-- TODO: verify it.
 		cn = "显示“其他来源”",
 		-- TODO: tw = "",
 	},

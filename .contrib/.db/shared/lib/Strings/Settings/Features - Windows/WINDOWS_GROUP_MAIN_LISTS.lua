@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Main Lists",
-		-- TODO: de = "",
+		de = "Hauptlisten",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Listes principales",	-- TODO: verify it.
+		it = "Liste principali",	-- TODO: verify it.
+		pt = "Listas Principais",	-- TODO: verify it.
+		ru = "Основные списки",	-- TODO: verify it.
+		ko = "메인 목록",	-- TODO: verify it.
 		cn = "主列表",
 		-- TODO: tw = "",
 	},

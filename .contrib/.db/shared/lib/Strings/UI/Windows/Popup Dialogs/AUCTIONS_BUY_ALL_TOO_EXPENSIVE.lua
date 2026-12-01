@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Not enough money to buy %s for %s, skipping.",
-		-- TODO: de = "",
+		de = "Nicht genug Gold, um %s für %s zu kaufen, wird übersprungen.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Pas assez d'argent pour acheter %s pour %s, ignoré.",	-- TODO: verify it.
+		it = "Denaro insufficiente per comprare %s a %s, saltato.",	-- TODO: verify it.
+		ko = "%s 구매에 필요한 골드(%s)가 부족하여 건너뜁니다.",	-- TODO: verify it.
+		pt = "Dinheiro insuficiente para comprar %s por %s, ignorando.",	-- TODO: verify it.
+		ru = "Недостаточно денег, чтобы купить %s за %s, пропуск.",	-- TODO: verify it.
 		cn = "金币不足，无法购买 %s（价格 %s），正在跳过。",
 		-- TODO: tw = "",
 	},

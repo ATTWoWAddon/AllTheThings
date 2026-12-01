@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Title Background",
-		-- TODO: de = "",
+		de = "Titelhintergrund",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Fond du titre",	-- TODO: verify it.
+		it = "Sfondo del titolo",	-- TODO: verify it.
+		pt = "Fundo do Título",	-- TODO: verify it.
+		ru = "Фон заголовка",	-- TODO: verify it.
+		ko = "제목 배경",	-- TODO: verify it.
 		cn = "标题背景",
 		-- TODO: tw = "",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Enable this option to show loot from all sources. This can include items such as Rings, Trinkets, Necklaces and the like. Whether or not something is collectible is irrelevant when using this mode. Not recommended all the time, but if you want to see items that can come from a source like they do in AtlasLoot, you can enable this to see that information.\n\nYou can change which sort of loot displays for you based on the Filters tab.\n\nDefault: Class Defaults, Disabled.",
-		-- TODO: de = "",
+		de = "Diese Option aktivieren, um Beute aus allen Quellen anzuzeigen. Dazu können Gegenstände wie Ringe, Schmuckstücke, Halsketten und Ähnliches gehören. Ob etwas sammelbar ist oder nicht, spielt in diesem Modus keine Rolle. Nicht dauerhaft empfohlen, aber wenn du Gegenstände einer Quelle so sehen möchtest wie in AtlasLoot, kannst du dies aktivieren, um diese Informationen zu sehen.\n\nWelche Art von Beute angezeigt wird, lässt sich im Reiter Filter ändern.\n\nStandard: Klassenstandard, Deaktiviert.",	-- TODO: verify it.
 		es = "Activa esta opción para mostrar el botín de todas las fuentes.\n\nPuedes cambiar el tipo de botín que se muestra en la pestaña de Filtros.",
 		mx = "Activa esta opción para mostrar el botín de todas las fuentes.\n\nPuedes cambiar el tipo de botín que se muestra en la pestaña de Filtros.",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Activer cette option pour afficher le butin de toutes les sources. Cela peut inclure des objets comme les anneaux, bijoux, colliers et autres. Que quelque chose soit collectionnable ou non n'a aucune importance dans ce mode. Déconseillé en permanence, mais si vous voulez voir les objets d'une source comme dans AtlasLoot, vous pouvez l'activer pour afficher ces informations.\n\nVous pouvez choisir le type de butin affiché dans l'onglet Filtres.\n\nDéfaut : Votre classe, Désactivé.",	-- TODO: verify it.
+		it = "Attiva questa opzione per mostrare il bottino di tutte le fonti. Può includere oggetti come anelli, monili, collane e simili. In questa modalità non importa se qualcosa sia collezionabile o meno. Sconsigliato da tenere sempre attivo, ma se vuoi vedere gli oggetti di una fonte come in AtlasLoot, puoi attivarla per vedere queste informazioni.\n\nPuoi cambiare il tipo di bottino mostrato nella scheda Filtri.\n\nPredefinito: Predefiniti della classe, Disattivato.",	-- TODO: verify it.
+		pt = "Ative esta opção para mostrar o saque de todas as fontes. Isso pode incluir itens como Anéis, Berloques, Colares e afins. Se algo é colecionável ou não é irrelevante neste modo. Não é recomendado o tempo todo, mas se você quiser ver os itens que podem vir de uma fonte como no AtlasLoot, pode ativar isto para ver essa informação.\n\nVocê pode alterar que tipo de saque é exibido para você na aba Filtros.\n\nPadrão: Padrões da Classe, Desativado.",	-- TODO: verify it.
 		ru = "Включите данную настройку, если Вы хотите отслеживать весь лут.\n\nВы можете отрегулировать отображаемый лут на вкладке Фильтры.",
-		-- TODO: ko = "",
+		ko = "모든 출처의 전리품을 표시하려면 이 옵션을 활성화하세요. 반지, 장신구, 목걸이 같은 아이템이 포함될 수 있습니다. 이 모드에서는 수집 가능 여부가 상관없습니다. 항상 쓰는 것은 권장하지 않지만, AtlasLoot처럼 한 출처에서 나오는 아이템을 보고 싶다면 이 옵션을 켜서 확인할 수 있습니다.\n\n필터 탭에서 표시할 전리품 종류를 바꿀 수 있습니다.\n\n기본값: 직업 기본값, 비활성화.",	-- TODO: verify it.
 		cn = "启用此选项可以显示来自所有来源的战利品。\n\n您可以根据“过滤器”标签更改显示的战利品类型。",
 		tw = "啟用此選項可以顯示來自所有來源的戰利品。\n\n您可以依據“篩選器”標籤更改顯示的戰利品類型。",
 	},

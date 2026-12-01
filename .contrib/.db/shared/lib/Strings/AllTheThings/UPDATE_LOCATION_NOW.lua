@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Actualizar localización ahora",
 		mx = "Actualizar ubicación ahora",
 		fr = "Mettre à jour l’emplacement maintenant",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Aggiorna posizione ora",	-- TODO: verify it.
+		pt = "Atualizar Local Agora",	-- TODO: verify it.
 		ru = "Обновить Зону Сейчас",
-		-- TODO: ko = "",
+		ko = "지금 위치 갱신",	-- TODO: verify it.
 		cn = "现在更新位置",
 		tw = "立即更新位置",
 	},

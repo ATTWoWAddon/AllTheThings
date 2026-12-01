@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Flat",
-		-- TODO: de = "",
+		de = "Flach",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Plate",	-- TODO: verify it.
+		it = "Piatta",	-- TODO: verify it.
+		pt = "Plana",	-- TODO: verify it.
+		ru = "Плоский",	-- TODO: verify it.
+		ko = "평면",	-- TODO: verify it.
 		cn = "平铺",
 		-- TODO: tw = "",
 	},

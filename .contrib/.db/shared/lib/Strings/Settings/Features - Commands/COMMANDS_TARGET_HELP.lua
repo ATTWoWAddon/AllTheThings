@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Allows opening a popout window for your targeted NPC",
-		-- TODO: de = "",
+		de = "Öffnet ein Popout-Fenster für den NPC in deinem Ziel",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Ouvre une fenêtre détachée pour le PNJ que vous ciblez",	-- TODO: verify it.
+		it = "Apre una finestra separata per il PNG che hai come bersaglio",	-- TODO: verify it.
+		pt = "Permite abrir uma janela destacada para o PNJ que você está mirando",	-- TODO: verify it.
+		ru = "Открывает отдельное окно для НИП в цели",	-- TODO: verify it.
+		ko = "대상으로 지정한 NPC의 팝업 창을 엽니다",	-- TODO: verify it.
 		cn = "为当前选中的 NPC 打开弹出窗口。",
 		-- TODO: tw = "",
 	},

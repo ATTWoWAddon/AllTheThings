@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Custom",
-		-- TODO: de = "",
+		de = "Benutzerdefiniert",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Personnalisé",	-- TODO: verify it.
+		it = "Personalizzata",	-- TODO: verify it.
+		pt = "Personalizado",	-- TODO: verify it.
+		ru = "Свой",	-- TODO: verify it.
+		ko = "사용자 설정",	-- TODO: verify it.
 		cn = "自定义",
 		-- TODO: tw = "",
 	},

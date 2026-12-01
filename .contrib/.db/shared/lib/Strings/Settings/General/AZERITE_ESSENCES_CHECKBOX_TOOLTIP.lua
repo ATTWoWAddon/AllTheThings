@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Enable this option to track Azerite Essences.\n\nTracked per character by default.",
-		-- TODO: de = "",
+		de = "Aktiviere diese Option, um Herzensessenzen zu verfolgen.\n\nStandardmäßig pro Charakter verfolgt.",	-- TODO: verify it.
 		es = "Activa esta opción para rastrear Esencias de azerita.\n\nRastreados por personaje por defecto.",
 		mx = "Activa esta opción para rastrear Esencias de azerita.\n\nRastreados por personaje por defecto.",
 		fr = "Activer cette option pour suivre les essences d’Azérite.\n\nPar défaut, suivi actif sur le personnage.",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Attiva questa opzione per tracciare le Essenze del Cuore di Azeroth.\n\nTracciate per personaggio per impostazione predefinita.",	-- TODO: verify it.
+		pt = "Ative esta opção para acompanhar as Essências do Coração de Azeroth.\n\nAcompanhadas por personagem por padrão.",	-- TODO: verify it.
 		ru = "Включите для отслеживания Азеритовых Сущностей.\n\nПо умолчанию отслеживается на каждом персонаже отдельно.",
-		-- TODO: ko = "",
+		ko = "아제로스의 심장 정수를 추적하려면 이 옵션을 활성화하세요.\n\n기본적으로 캐릭터별로 추적됩니다.",	-- TODO: verify it.
 		cn = "启用此选项以追踪艾泽里特精华。\n\n默认情况下每个角色都会被追踪。",
 		tw = "啟用此選項以追蹤艾澤拉斯精華。\n\n預設情況下每個角色都會被追蹤。",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Report Quests",
-		-- TODO: de = "",
+		de = "Quests melden",	-- TODO: verify it.
 		es = "Notificar misiones",
 		mx = "Notificar misiones",
 		fr = "Afficher l’ID de quête",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Segnala le missioni",	-- TODO: verify it.
+		pt = "Relatar Missões",	-- TODO: verify it.
 		ru = "Сообщать о Заданиях",
-		-- TODO: ko = "",
+		ko = "퀘스트 보고",	-- TODO: verify it.
 		cn = "报告任务",
 		tw = "回報任務",
 	},

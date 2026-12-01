@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Profession Nodes",
-		-- TODO: de = "",
+		de = "Sammelvorkommen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Points de récolte",	-- TODO: verify it.
+		it = "Punti di raccolta",	-- TODO: verify it.
+		pt = "Nós de Profissão",	-- TODO: verify it.
+		ru = "Точки сбора ресурсов",	-- TODO: verify it.
+		ko = "전문 기술 채집물",	-- TODO: verify it.
 		cn = "专业节点",
 		tw = "專業技能節點",
 	},

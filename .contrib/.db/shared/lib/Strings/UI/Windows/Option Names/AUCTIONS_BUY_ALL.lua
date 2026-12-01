@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Buy All",
-		-- TODO: de = "",
+		de = "Alle kaufen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Tout acheter",	-- TODO: verify it.
+		it = "Compra tutto",	-- TODO: verify it.
+		ko = "모두 구매",	-- TODO: verify it.
+		pt = "Comprar Tudo",	-- TODO: verify it.
+		ru = "Купить всё",	-- TODO: verify it.
 		cn = "全部购买",
 		-- TODO: tw = "",
 	},

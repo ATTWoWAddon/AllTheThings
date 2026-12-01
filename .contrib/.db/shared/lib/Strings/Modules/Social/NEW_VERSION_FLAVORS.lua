@@ -30,66 +30,66 @@ addVersionFlavor({
 });
 addVersionFlavor({
 	en = "and Invincible will drop |cffffaaaafor sure|r next time.",
-	-- TODO: de = "",
+	de = "und Unbesiegbar droppt nächstes Mal |cffffaaaaganz sicher|r.",	-- TODO: verify it.
 	es = "e Invencible te caerá |cffffaaaasegurísimo|r la próxima vez",
 	mx = "e Invencible te caerá |cffffaaaasegurísimo|r la próxima vez",
-	-- TODO: fr = "",
-	-- TODO: it = "",
-	-- TODO: pt = "",
+	fr = "et Invincible tombera |cffffaaaaà coup sûr|r la prochaine fois.",	-- TODO: verify it.
+	it = "e Invincibile cadrà |cffffaaaadi sicuro|r la prossima volta.",	-- TODO: verify it.
+	pt = "e Invencível vai cair |cffffaaaacom certeza|r na próxima vez.",	-- TODO: verify it.
 	ru = "и Непобедимый |cffffaaaaточно|r дропнет в следующий раз",
-	-- TODO: ko = "",
+	ko = "그리고 다음엔 |cffffaaaa분명히|r 무적이 나올 거예요.",	-- TODO: verify it.
 	cn = "下次|cffffaaaa一定|r出无敌！",
 	tw = "下次|cffffaaaa一定|r會掉落無敵！",
 });
 addVersionFlavor({
 	en = "or a murloc will scream outside your window tonight.",
-	-- TODO: de = "",
+	de = "oder heute Nacht schreit ein Murloc vor deinem Fenster.",	-- TODO: verify it.
 	-- TODO: es = "",
 	-- TODO: mx = "",
-	-- TODO: fr = "",
-	-- TODO: it = "",
-	-- TODO: pt = "",
-	-- TODO: ru = "",
-	-- TODO: ko = "",
+	fr = "ou un murloc hurlera sous votre fenêtre cette nuit.",	-- TODO: verify it.
+	it = "o stanotte un murloc urlerà fuori dalla tua finestra.",	-- TODO: verify it.
+	pt = "ou um murloc vai gritar do lado de fora da sua janela esta noite.",	-- TODO: verify it.
+	ru = "или сегодня ночью под вашим окном закричит мурлок.",	-- TODO: verify it.
+	ko = "안 그러면 오늘 밤 창밖에서 멀록이 울부짖을 거예요.",	-- TODO: verify it.
 	cn = "否则今晚会有鱼人在你窗外尖叫。",
 	tw = "否則今晚會有魚人在你窗外尖叫",
 });
 addVersionFlavor({
 	en = "because collecting is just hoarding with extra steps.",
-	-- TODO: de = "",
+	de = "denn Sammeln ist nur Horten mit Extraschritten.",	-- TODO: verify it.
 	-- TODO: es = "",
 	-- TODO: mx = "",
-	-- TODO: fr = "",
-	-- TODO: it = "",
-	-- TODO: pt = "",
-	-- TODO: ru = "",
-	-- TODO: ko = "",
+	fr = "car collectionner, c'est juste amasser avec des étapes en plus.",	-- TODO: verify it.
+	it = "perché collezionare è solo accumulare con passaggi in più.",	-- TODO: verify it.
+	pt = "porque colecionar é só acumular com etapas extras.",	-- TODO: verify it.
+	ru = "ведь коллекционирование - это просто накопительство с лишними шагами.",	-- TODO: verify it.
+	ko = "수집이란 단계가 좀 더 많은 사재기일 뿐이니까요.",	-- TODO: verify it.
 	cn = "因为所谓的收藏，不过是换了个说法的囤积癖罢了。",
 	tw = "因為所謂的收藏不過是換個說法的囤積癖。",
 });
 addVersionFlavor({
 	en = "and Crieve will help a turtle to make it to the water.",
-	-- TODO: de = "",
+	de = "und Crieve hilft einer Schildkröte, das Wasser zu erreichen.",	-- TODO: verify it.
 	es = "y Crieve ayudará a una tortuga a llegar al agua.",
 	mx = "y Crieve ayudará a una tortuga a llegar al agua.",
-	-- TODO: fr = "",
-	-- TODO: it = "",
-	-- TODO: pt = "",
-	-- TODO: ru = "",
-	-- TODO: ko = "",
+	fr = "et Crieve aidera une tortue à rejoindre l'eau.",	-- TODO: verify it.
+	it = "e Crieve aiuterà una tartaruga a raggiungere l'acqua.",	-- TODO: verify it.
+	pt = "e Crieve vai ajudar uma tartaruga a chegar à água.",	-- TODO: verify it.
+	ru = "и Crieve поможет черепахе добраться до воды.",	-- TODO: verify it.
+	ko = "그리고 Crieve가 거북이가 물에 닿도록 도와줄 거예요.",	-- TODO: verify it.
 	cn = "而 Crieve 会帮一只乌龟重新入水。",
 	tw = "而 Crieve 會幫一隻烏龜重新入水。",
 });
 addVersionFlavor({
 	en = "or your battle pets will unionize.",
-	-- TODO: de = "",
+	de = "oder deine Kampfhaustiere gründen eine Gewerkschaft.",	-- TODO: verify it.
 	-- TODO: es = "",
 	-- TODO: mx = "",
-	-- TODO: fr = "",
-	-- TODO: it = "",
-	-- TODO: pt = "",
-	-- TODO: ru = "",
-	-- TODO: ko = "",
+	fr = "ou vos mascottes de combat vont se syndiquer.",	-- TODO: verify it.
+	it = "o le tue mascotte da combattimento fonderanno un sindacato.",	-- TODO: verify it.
+	pt = "ou seus mascotes de batalha vão formar um sindicato.",	-- TODO: verify it.
+	ru = "или ваши боевые питомцы создадут профсоюз.",	-- TODO: verify it.
+	ko = "안 그러면 전투 애완동물들이 노조를 결성할 거예요.",	-- TODO: verify it.
 	cn = "否则你的战斗宠物就要成立公会了！",
 	tw = "否則你的戰鬥寵物要成立工會了。",
 });

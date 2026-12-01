@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Personal Loot",
-		-- TODO: de = "",
+		de = "Persönliche Beute",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Butin personnel",	-- TODO: verify it.
+		it = "Bottino personale",	-- TODO: verify it.
+		ko = "개인 획득",	-- TODO: verify it.
+		pt = "Saque Pessoal",	-- TODO: verify it.
+		ru = "Персональная добыча",	-- TODO: verify it.
 		cn = "个人拾取",
 		tw = "個人拾取",
 	},

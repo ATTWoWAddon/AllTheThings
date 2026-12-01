@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Play a Sound Effect",
-		-- TODO: de = "",
+		de = "Soundeffekt abspielen",	-- TODO: verify it.
 		es = "Reproduce un efecto de sonido",
 		mx = "Reproduce un efecto de sonido",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Jouer un effet sonore",	-- TODO: verify it.
+		it = "Riproduci un effetto sonoro",	-- TODO: verify it.
+		pt = "Tocar um Efeito Sonoro",	-- TODO: verify it.
 		ru = "Воспроизвести звуковой эффект",
-		-- TODO: ko = "",
+		ko = "효과음 재생",	-- TODO: verify it.
 		cn = "播放音效",
 		tw = "播放音效",
 	},

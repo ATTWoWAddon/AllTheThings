@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Activar Modo Cuenta",
 		mx = "Activar Modo Cuenta",
 		fr = "Afficher / masquer le mode Compte",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Modalità Account",	-- TODO: verify it.
+		pt = "Modo Conta",	-- TODO: verify it.
 		ru = "Переключить режим Аккаунта",
-		-- TODO: ko = "",
+		ko = "계정 모드",	-- TODO: verify it.
 		cn = "切换账号模式",
 		tw = "切換帳號模式",
 	},

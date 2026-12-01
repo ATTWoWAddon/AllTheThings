@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Report Deaths",
-		-- TODO: de = "",
+		de = "Tode melden",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Signaler les morts",	-- TODO: verify it.
+		it = "Segnala le morti",	-- TODO: verify it.
+		pt = "Relatar Mortes",	-- TODO: verify it.
+		ru = "Сообщать о смертях",	-- TODO: verify it.
+		ko = "죽음 보고",	-- TODO: verify it.
 		cn = "报告死亡",
 		tw = "回報死亡次數",
 	},

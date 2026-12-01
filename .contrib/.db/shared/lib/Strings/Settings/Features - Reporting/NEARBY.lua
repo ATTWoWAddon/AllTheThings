@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Nearby:",
-		-- TODO: de = "",
+		de = "In der Nähe:",	-- TODO: verify it.
 		es = "Cerca:",
 		mx = "Cerca:",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "À proximité :",	-- TODO: verify it.
+		it = "Nelle vicinanze:",	-- TODO: verify it.
+		pt = "Por perto:",	-- TODO: verify it.
+		ru = "Поблизости:",	-- TODO: verify it.
+		ko = "근처:",	-- TODO: verify it.
 		cn = "附近：",
 		tw = "附近：",
 	},

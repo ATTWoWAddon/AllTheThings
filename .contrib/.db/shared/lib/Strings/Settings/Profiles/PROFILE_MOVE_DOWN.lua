@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Move Down",
-		-- TODO: de = "",
+		de = "Nach unten",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Descendre",	-- TODO: verify it.
+		it = "Sposta giù",	-- TODO: verify it.
+		pt = "Mover para Baixo",	-- TODO: verify it.
+		ru = "Переместить вниз",	-- TODO: verify it.
+		ko = "아래로 이동",	-- TODO: verify it.
 		cn = "下移",
 		-- TODO: tw = "",
 	},

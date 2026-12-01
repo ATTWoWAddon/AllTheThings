@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "MERGE CHARACTER DATA:\n%s,",
-		-- TODO: de = "",
+		de = "CHARAKTERDATEN ZUSAMMENFÜHREN:\n%s,",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "FUSIONNER LES DONNÉES DU PERSONNAGE :\n%s,",	-- TODO: verify it.
+		it = "UNISCI DATI DEL PERSONAGGIO:\n%s,",	-- TODO: verify it.
+		ko = "캐릭터 데이터 병합:\n%s,",	-- TODO: verify it.
+		pt = "MESCLAR DADOS DO PERSONAGEM:\n%s,",	-- TODO: verify it.
+		ru = "ОБЪЕДИНЕНИЕ ДАННЫХ ПЕРСОНАЖА:\n%s,",	-- TODO: verify it.
 		cn = "合并角色数据：\n%s，",
 		tw = "合併角色資料：\n%s，",
 	},

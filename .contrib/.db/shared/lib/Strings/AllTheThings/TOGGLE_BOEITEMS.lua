@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Activar objetos LaE/LaC (Ligados al equipar/cuenta)",
 		mx = "Activar objetos LaE/LaC (Ligados al equipar/cuenta)",
 		fr = "Afficher / masquer les objets LqE / LqA",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Oggetti BoE/BoA",	-- TODO: verify it.
+		pt = "Itens VaE/VaC",	-- TODO: verify it.
 		ru = "Переключить БоЕ/БоА Предметы",
-		-- TODO: ko = "",
+		ko = "착용 시 귀속/계정 귀속 아이템",	-- TODO: verify it.
 		cn = "切换装备绑定/拾取绑定物品",
 		tw = "切換裝備綁定/拾取綁定物品",
 	},

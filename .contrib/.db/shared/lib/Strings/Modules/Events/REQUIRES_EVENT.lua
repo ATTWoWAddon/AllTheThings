@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Requires Event",
-		-- TODO: de = "",
+		de = "Erfordert Ereignis",	-- TODO: verify it.
 		es = "Requiere el evento",
 		mx = "Requiere el evento",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Nécessite l’évènement",	-- TODO: verify it.
+		it = "Richiede l'evento",	-- TODO: verify it.
+		pt = "Requer Evento",	-- TODO: verify it.
 		ru = "Требуется Событие",
-		-- TODO: ko = "",
+		ko = "이벤트 필요",	-- TODO: verify it.
 		cn = "需要事件",
 		tw = "需要活動",
 	},

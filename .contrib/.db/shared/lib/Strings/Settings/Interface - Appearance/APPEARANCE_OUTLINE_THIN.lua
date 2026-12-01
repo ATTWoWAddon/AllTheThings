@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Thin",
-		-- TODO: de = "",
+		de = "Dünn",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Fin",	-- TODO: verify it.
+		it = "Sottile",	-- TODO: verify it.
+		pt = "Fino",	-- TODO: verify it.
+		ru = "Тонкая",	-- TODO: verify it.
+		ko = "얇게",	-- TODO: verify it.
 		cn = "细",
 		-- TODO: tw = "",
 	},

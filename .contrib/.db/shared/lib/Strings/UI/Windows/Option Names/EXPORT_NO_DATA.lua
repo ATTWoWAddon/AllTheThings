@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "NO DATA",
-		-- TODO: de = "",
+		de = "KEINE DATEN",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "AUCUNE DONNÉE",	-- TODO: verify it.
+		it = "NESSUN DATO",	-- TODO: verify it.
+		ko = "데이터 없음",	-- TODO: verify it.
+		pt = "SEM DADOS",	-- TODO: verify it.
+		ru = "НЕТ ДАННЫХ",	-- TODO: verify it.
 		cn = "无数据",
 		tw = "無資料",
 	},

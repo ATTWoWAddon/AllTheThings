@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "No se encontraron cuentas conectadas.",
 		mx = "No se encontraron cuentas conectadas.",
 		fr = "Aucun compte lié n’a été trouvé.",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Nessun account collegato trovato.",	-- TODO: verify it.
+		pt = "Nenhuma conta vinculada encontrada.",	-- TODO: verify it.
 		ru = "Прикреплённых аккаунтов не найдено.",
-		-- TODO: ko = "",
+		ko = "연결된 계정을 찾을 수 없습니다.",	-- TODO: verify it.
 		cn = "未找到链接帐号。",
 		tw = "未找到連接帳號。",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Precision Level",
-		-- TODO: de = "",
+		de = "Genauigkeit",	-- TODO: verify it.
 		es = "Nivel de precisión",
 		mx = "Nivel de precisión",
 		fr = "Niveau de précision",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Livello di precisione",	-- TODO: verify it.
+		pt = "Nível de Precisão",	-- TODO: verify it.
 		ru = "Уровень точности",
-		-- TODO: ko = "",
+		ko = "정밀도",	-- TODO: verify it.
 		cn = "百分比精确度",
 		tw = "百分比精確度",
 	},

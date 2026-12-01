@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "General Content",
-		-- TODO: de = "",
+		de = "Allgemeine Inhalte",	-- TODO: verify it.
 		es = "Contenido General",
 		mx = "Contenido General",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Contenu général",	-- TODO: verify it.
+		it = "Contenuti generali",	-- TODO: verify it.
+		pt = "Conteúdo Geral",	-- TODO: verify it.
 		ru = "Общее содержимое",
-		-- TODO: ko = "",
+		ko = "일반 콘텐츠",	-- TODO: verify it.
 		cn = "通用内容",
 		tw = "共通內容",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "This shows all of the linked characters you have defined so far.\n\nClick on a Linked Character in the list below to initiate a sync with that character. The character on your other account must also assign this character as a Linked Character.\n\nNOTE: Your character must be able to send whispers to other Linked characters (when not using Battle.net sync) to sync properly.",
-		-- TODO: de = "",
+		de = "Hier werden alle verknüpften Charaktere angezeigt, die du bisher festgelegt hast.\n\nKlicke in der Liste unten auf einen verknüpften Charakter, um eine Synchronisierung mit diesem Charakter zu starten. Der Charakter auf deinem anderen Account muss diesen Charakter ebenfalls als verknüpften Charakter festlegen.\n\nHINWEIS: Dein Charakter muss anderen verknüpften Charakteren flüstern können (ohne Battle.net-Synchronisierung), damit die Synchronisierung richtig funktioniert.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Affiche tous les personnages liés que vous avez définis jusqu'à présent.\n\nCliquez sur un personnage lié dans la liste ci-dessous pour lancer une synchronisation avec ce personnage. Le personnage de votre autre compte doit également définir ce personnage comme personnage lié.\n\nREMARQUE : votre personnage doit pouvoir chuchoter aux autres personnages liés (si vous n'utilisez pas la synchronisation Battle.net) pour que la synchronisation fonctionne correctement.",	-- TODO: verify it.
+		it = "Qui vengono mostrati tutti i personaggi collegati che hai definito finora.\n\nClicca su un personaggio collegato nell'elenco sottostante per avviare una sincronizzazione con quel personaggio. Anche il personaggio sull'altro account deve impostare questo personaggio come personaggio collegato.\n\nNOTA: il tuo personaggio deve poter sussurrare agli altri personaggi collegati (se non usi la sincronizzazione Battle.net) per sincronizzare correttamente.",	-- TODO: verify it.
+		ko = "지금까지 지정한 모든 연결된 캐릭터를 보여줍니다.\n\n아래 목록에서 연결된 캐릭터를 클릭하면 해당 캐릭터와 동기화를 시작합니다. 다른 계정의 캐릭터도 이 캐릭터를 연결된 캐릭터로 지정해야 합니다.\n\n참고: 제대로 동기화하려면(Battle.net 동기화를 사용하지 않을 때) 다른 연결된 캐릭터에게 귓속말을 보낼 수 있어야 합니다.",	-- TODO: verify it.
+		pt = "Mostra todos os personagens vinculados que você definiu até agora.\n\nClique em um Personagem Vinculado na lista abaixo para iniciar uma sincronização com ele. O personagem na sua outra conta também precisa definir este personagem como Personagem Vinculado.\n\nOBSERVAÇÃO: Para sincronizar corretamente, seu personagem precisa poder enviar sussurros aos outros personagens Vinculados (quando não estiver usando a sincronização pela Battle.net).",	-- TODO: verify it.
+		ru = "Здесь отображаются все прикреплённые персонажи, которых Вы добавили.\n\nНажмите на Прикреплённого Персонажа в списке ниже, чтобы начать синхронизацию с этим персонажем. Персонаж на Вашей другой учётной записи также должен назначить этого персонажа Прикреплённым Персонажем.\n\nПРИМЕЧАНИЕ: для правильной синхронизации Ваш персонаж должен иметь возможность шептать другим Прикреплённым персонажам (если не используется синхронизация через Battle.net).",	-- TODO: verify it.
 		cn = "这会显示你目前定义的所有已链接角色。\n\n点击下方列表中的已链接角色即可与该角色发起同步。你另一个帐号上的角色也必须将此角色指定为已链接角色。\n\n注意：你的角色必须能够向其他已链接角色发送密语（不使用战网同步时）才能正常同步。",
 		tw = "此處會顯示你目前設定的所有已連結角色。\n\n點擊下方列表中的已連結角色，即可與該角色開始同步。你另一個帳號中的角色也必須將此角色指定為已連結角色。\n\n注意：若未使用 Battle.net 同步，你的角色必須能向其他已連結角色傳送悄悄話，才能正確同步。",
 	},

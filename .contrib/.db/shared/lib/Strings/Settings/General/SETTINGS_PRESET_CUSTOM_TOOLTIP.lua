@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Click to choose what to track.",
-		-- TODO: de = "",
+		de = "Klicken, um auszuwählen, was verfolgt wird.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Cliquez pour choisir ce qu'il faut suivre.",	-- TODO: verify it.
+		it = "Clicca per scegliere cosa tracciare.",	-- TODO: verify it.
+		pt = "Clique para escolher o que rastrear.",	-- TODO: verify it.
+		ru = "Нажмите, чтобы выбрать, что отслеживать.",	-- TODO: verify it.
+		ko = "클릭하여 추적할 항목을 선택하세요.",	-- TODO: verify it.
 		cn = "点击以选择要追踪的内容。",
 		-- TODO: tw = "",
 	},

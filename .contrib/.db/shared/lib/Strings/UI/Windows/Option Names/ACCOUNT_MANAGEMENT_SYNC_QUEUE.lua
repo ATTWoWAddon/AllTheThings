@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Pending Sync Queue",
-		-- TODO: de = "",
+		de = "Ausstehende Synchronisierungen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "File de synchronisation en attente",	-- TODO: verify it.
+		it = "Coda di sincronizzazione in sospeso",	-- TODO: verify it.
+		ko = "대기 중인 동기화 대기열",	-- TODO: verify it.
+		pt = "Fila de Sincronização Pendente",	-- TODO: verify it.
+		ru = "Очередь синхронизации",	-- TODO: verify it.
 		cn = "待处理同步队列",
 		tw = "待同步佇列",
 	},

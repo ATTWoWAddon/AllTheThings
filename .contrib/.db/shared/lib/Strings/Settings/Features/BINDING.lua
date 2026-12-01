@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Binding",
-		-- TODO: de = "",
+		de = "Bindung",	-- TODO: verify it.
 		es = "Ligado",
 		mx = "Ligado",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Liaison",	-- TODO: verify it.
+		it = "Vincolo",	-- TODO: verify it.
+		pt = "Atalho",	-- TODO: verify it.
+		ru = "Привязка",	-- TODO: verify it.
+		ko = "단축키",	-- TODO: verify it.
 		cn = "绑定",
 		tw = "綁定",
 	},

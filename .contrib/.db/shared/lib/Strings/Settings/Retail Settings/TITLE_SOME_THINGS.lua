@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Einige der Dinge ",
 		es = "Algunas de las cosas ",
 		mx = "Algunas de las cosas ",
-		-- TODO: fr = "",
-		-- TODO: it = "",
+		fr = "Certaines des Choses ",	-- TODO: verify it.
+		it = "Alcune delle Cose ",	-- TODO: verify it.
 		pt = "Alguams das Coisas ",
 		ru = "Некоторые Штучки ",
-		-- TODO: ko = "",
+		ko = "일부 항목 ",	-- TODO: verify it.
 		cn = "随随便便 ",
 		tw = "隨隨便便 ",
 	},

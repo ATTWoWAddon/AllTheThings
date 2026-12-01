@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Comandos de Chat",
 		mx = "Comandos de Chat",
 		fr = "Commandes du chat",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Comandi chat",	-- TODO: verify it.
+		pt = "Comandos de Chat",	-- TODO: verify it.
 		ru = "Команды Чата",
-		-- TODO: ko = "",
+		ko = "대화 명령어",	-- TODO: verify it.
 		cn = "聊天命令",
 		tw = "聊天指令",
 	},

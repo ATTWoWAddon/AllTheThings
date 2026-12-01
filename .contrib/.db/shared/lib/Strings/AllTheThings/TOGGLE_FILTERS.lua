@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Default Filters",
-		-- TODO: de = "",
+		de = "Standardfilter",	-- TODO: verify it.
 		es = "Alternar Filtros",
 		mx = "Switch de Filtros",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Filtres par défaut",	-- TODO: verify it.
+		it = "Filtri predefiniti",	-- TODO: verify it.
+		pt = "Filtros Padrão",	-- TODO: verify it.
 		ru = "Переключить Фильтры",
-		-- TODO: ko = "",
+		ko = "기본 필터",	-- TODO: verify it.
 		cn = "切换过滤器",
 		tw = "切換篩選器",
 	},

@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Establecer un filtro de objeto",
 		mx = "Establecer un filtro de objeto",
 		fr = "Définir le filtre des objets",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Imposta filtro oggetti",	-- TODO: verify it.
+		pt = "Definir Filtro de Item",	-- TODO: verify it.
 		ru = "Задать фильтр",
-		-- TODO: ko = "",
+		ko = "아이템 필터 설정",	-- TODO: verify it.
 		cn = "设置物品过滤",
 		tw = "設定物品篩選",
 	},

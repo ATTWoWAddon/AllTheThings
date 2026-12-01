@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Use Automatically",
-		-- TODO: de = "",
+		de = "Automatisch verwenden",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Utiliser automatiquement",	-- TODO: verify it.
+		it = "Usa automaticamente",	-- TODO: verify it.
+		pt = "Usar Automaticamente",	-- TODO: verify it.
+		ru = "Использовать автоматически",	-- TODO: verify it.
+		ko = "자동 사용",	-- TODO: verify it.
 		cn = "自动使用",
 		-- TODO: tw = "",
 	},

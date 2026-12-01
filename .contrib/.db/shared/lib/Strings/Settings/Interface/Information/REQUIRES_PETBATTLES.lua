@@ -8,11 +8,11 @@ createLocalizationString({
 		de = "Dies erfodert Haustierkampf.",
 		es = "Esta cosa requiere duelos de mascota.",
 		mx = "Esta cosa requiere duelos de mascota.",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Nécessite des combats de mascottes",	-- TODO: verify it.
+		it = "Richiede scontri tra mascotte",	-- TODO: verify it.
+		pt = "Requer Batalha de Mascotes",	-- TODO: verify it.
 		ru = "Эта Штучка требует игру с Боевыми Питомцами.",
-		-- TODO: ko = "",
+		ko = "애완동물 대전 필요",	-- TODO: verify it.
 		cn = "需要宠物对战",
 		tw = "需要寵物對戰",
 	},

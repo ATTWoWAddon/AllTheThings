@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Missing Recipes",
-		-- TODO: de = "",
+		de = "Fehlende Rezepte",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Recettes manquantes",	-- TODO: verify it.
+		it = "Ricette mancanti",	-- TODO: verify it.
+		ko = "누락된 제조법",	-- TODO: verify it.
+		pt = "Receitas Ausentes",	-- TODO: verify it.
+		ru = "Недостающие рецепты",	-- TODO: verify it.
 		cn = "缺失的配方",
 		tw = "缺少的配方",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Previous Profile",
-		-- TODO: de = "",
+		de = "Vorheriges Profil",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Profil précédent",	-- TODO: verify it.
+		it = "Profilo precedente",	-- TODO: verify it.
+		pt = "Perfil Anterior",	-- TODO: verify it.
+		ru = "Предыдущий профиль",	-- TODO: verify it.
+		ko = "이전 프로필",	-- TODO: verify it.
 		cn = "上一个配置文件",
 		-- TODO: tw = "",
 	},

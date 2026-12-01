@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Outline",
-		-- TODO: de = "",
+		de = "Kontur",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Contour",	-- TODO: verify it.
+		it = "Contorno",	-- TODO: verify it.
+		pt = "Contorno",	-- TODO: verify it.
+		ru = "Обводка",	-- TODO: verify it.
+		ko = "외곽선",	-- TODO: verify it.
 		cn = "描边",
 		-- TODO: tw = "",
 	},

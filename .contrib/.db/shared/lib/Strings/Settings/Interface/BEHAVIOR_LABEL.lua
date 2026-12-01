@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "List Behavior",
-		-- TODO: de = "",
+		de = "Listenverhalten",	-- TODO: verify it.
 		es = "Comportamiento de lista",
 		mx = "Comportamiento de lista",
 		fr = "Comportement de la liste",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Comportamento delle liste",	-- TODO: verify it.
+		pt = "Comportamento da Lista",	-- TODO: verify it.
 		ru = "Настройки Списков",
-		-- TODO: ko = "",
+		ko = "목록 동작",	-- TODO: verify it.
 		cn = "列表行为",
 		tw = "列表行為",
 	},

@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Die Voreinstellung wurde erfolgreich aktualisiert.",
 		es = "Se actualizó el ajuste preestablecido con éxito.",
 		mx = "Se actualizó el ajuste preestablecido con éxito.",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Préréglage mis à jour avec succès.",	-- TODO: verify it.
+		it = "Preimpostazione aggiornata con successo.",	-- TODO: verify it.
+		pt = "Predefinição atualizada com sucesso.",	-- TODO: verify it.
 		ru = "Группа обновлена успешно.",
-		-- TODO: ko = "",
+		ko = "프리셋을 업데이트했습니다.",	-- TODO: verify it.
 		cn = "更新预设成功。",
 		tw = "更新預設值成功。",
 	},

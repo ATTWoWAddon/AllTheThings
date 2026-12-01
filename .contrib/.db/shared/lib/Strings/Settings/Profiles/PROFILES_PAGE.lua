@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Perfiles",
 		mx = "Perfiles",
 		fr = "Profils",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Profili",	-- TODO: verify it.
+		pt = "Perfis",	-- TODO: verify it.
 		ru = "Профили",
-		-- TODO: ko = "",
+		ko = "프로필",	-- TODO: verify it.
 		cn = "配置文件",
 		tw = "設定檔",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Special Conditions",
-		-- TODO: de = "",
+		de = "Besondere Bedingungen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Conditions spéciales",	-- TODO: verify it.
+		it = "Condizioni speciali",	-- TODO: verify it.
+		pt = "Condições Especiais",	-- TODO: verify it.
+		ru = "Особые условия",	-- TODO: verify it.
+		ko = "특수 조건",	-- TODO: verify it.
 		cn = "特殊条件",
 		-- TODO: tw = "",
 	},

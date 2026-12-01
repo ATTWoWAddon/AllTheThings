@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Player Coordinates",
-		-- TODO: de = "",
+		de = "Spielerkoordinaten",	-- TODO: verify it.
 		es = "Coordenadas del jugador",
 		mx = "Coordenadas del jugador",
-		-- TODO: fr = "",
-		-- TODO: it = "",
+		fr = "Coordonnées du joueur",	-- TODO: verify it.
+		it = "Coordinate del giocatore",	-- TODO: verify it.
 		pt = "Coordenadas do Jogador",
 		ru = "Ваши Координаты",
-		-- TODO: ko = "",
+		ko = "플레이어 좌표",	-- TODO: verify it.
 		cn = "玩家坐标",
 		tw = "玩家座標",
 	},

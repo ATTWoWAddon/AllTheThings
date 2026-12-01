@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Text Size",
-		-- TODO: de = "",
+		de = "Textgröße",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Taille du texte",	-- TODO: verify it.
+		it = "Dimensione del testo",	-- TODO: verify it.
+		pt = "Tamanho do Texto",	-- TODO: verify it.
+		ru = "Размер текста",	-- TODO: verify it.
+		ko = "글자 크기",	-- TODO: verify it.
 		cn = "文字大小",
 		-- TODO: tw = "",
 	},

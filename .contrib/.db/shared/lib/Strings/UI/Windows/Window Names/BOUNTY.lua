@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Bounty",
-		-- TODO: de = "",
+		de = "Kopfgeld",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Prime",	-- TODO: verify it.
+		it = "Taglia",	-- TODO: verify it.
+		ko = "현상금",	-- TODO: verify it.
+		pt = "Recompensa",	-- TODO: verify it.
+		ru = "Награда",	-- TODO: verify it.
 		cn = "悬赏",
 		tw = "懸賞",
 	},

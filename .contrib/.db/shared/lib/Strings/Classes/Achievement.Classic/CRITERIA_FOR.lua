@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Criterio para",
 		mx = "Criterio para",
 		fr = "Critères de",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Criteri per",	-- TODO: verify it.
+		pt = "Critério para",	-- TODO: verify it.
 		ru = "Критерий для",
-		-- TODO: ko = "",
+		ko = "조건 대상:",	-- TODO: verify it.
 		cn = "准则",
 		tw = "準則",
 	},

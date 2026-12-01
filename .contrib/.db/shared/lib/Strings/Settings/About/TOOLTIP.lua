@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Tooltip",
-		-- TODO: de = "",
+		de = "Tooltip",	-- TODO: verify it.
 		es = "Ventana emergente",
 		mx = "Ventana emergente",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Infobulle",	-- TODO: verify it.
+		it = "Tooltip",	-- TODO: verify it.
+		pt = "Dica de Interface",	-- TODO: verify it.
 		ru = "Подсказка",
-		-- TODO: ko = "",
+		ko = "툴팁",	-- TODO: verify it.
 		cn = "提示",
 		tw = "工具提示",
 	},

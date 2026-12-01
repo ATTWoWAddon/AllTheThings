@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Credits",
-		-- TODO: de = "",
+		de = "Mitwirkende",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Crédits",	-- TODO: verify it.
+		it = "Riconoscimenti",	-- TODO: verify it.
+		pt = "Créditos",	-- TODO: verify it.
+		ru = "Благодарности",	-- TODO: verify it.
+		ko = "제작진",	-- TODO: verify it.
 		cn = "制作人员",
 		tw = "製作人員",
 	},

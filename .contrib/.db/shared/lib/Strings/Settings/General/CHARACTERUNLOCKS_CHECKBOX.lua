@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Character Unlocks",
-		-- TODO: de = "",
+		de = "Charakterfreischaltungen",	-- TODO: verify it.
 		es = "Desbloqueos de personaje",
 		mx = "Desbloqueos de personaje",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Déblocages de personnage",	-- TODO: verify it.
+		it = "Sblocchi del personaggio",	-- TODO: verify it.
+		pt = "Desbloqueios de Personagem",	-- TODO: verify it.
 		ru = "Разблокирования Персонажа",
-		-- TODO: ko = "",
+		ko = "캐릭터 해금",	-- TODO: verify it.
 		cn = "角色解锁",
 		tw = "角色解鎖",
 	},

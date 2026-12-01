@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Imported the profile \"%s\".",
-		-- TODO: de = "",
+		de = "Das Profil \"%s\" wurde importiert.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Le profil \"%s\" a été importé.",	-- TODO: verify it.
+		it = "Profilo \"%s\" importato.",	-- TODO: verify it.
+		pt = "Perfil \"%s\" importado.",	-- TODO: verify it.
+		ru = "Профиль \"%s\" импортирован.",	-- TODO: verify it.
+		ko = "\"%s\" 프로필을 가져왔습니다.",	-- TODO: verify it.
 		cn = "已导入配置文件“%s”。",
 		-- TODO: tw = "",
 	},

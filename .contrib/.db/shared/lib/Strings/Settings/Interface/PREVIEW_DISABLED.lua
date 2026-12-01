@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "ATT adds nothing to the game's tooltips.",
-		-- TODO: de = "",
+		de = "ATT fügt den Tooltips des Spiels nichts hinzu.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ATT n'ajoute rien aux infobulles du jeu.",	-- TODO: verify it.
+		it = "ATT non aggiunge nulla ai tooltip del gioco.",	-- TODO: verify it.
+		pt = "O ATT não adiciona nada às dicas do jogo.",	-- TODO: verify it.
+		ru = "ATT ничего не добавляет в подсказки игры.",	-- TODO: verify it.
+		ko = "ATT가 게임 툴팁에 아무것도 추가하지 않습니다.",	-- TODO: verify it.
 		cn = "ATT 未向游戏的鼠标提示添加任何内容。",
 		-- TODO: tw = "",
 	},

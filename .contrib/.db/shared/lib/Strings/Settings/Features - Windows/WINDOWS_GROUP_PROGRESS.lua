@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Quests & Progress",
-		-- TODO: de = "",
+		de = "Quests & Fortschritt",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Quêtes et progression",	-- TODO: verify it.
+		it = "Missioni e progressi",	-- TODO: verify it.
+		pt = "Missões e Progresso",	-- TODO: verify it.
+		ru = "Задания и прогресс",	-- TODO: verify it.
+		ko = "퀘스트 및 진행 상황",	-- TODO: verify it.
 		cn = "任务与进度",
 		-- TODO: tw = "",
 	},

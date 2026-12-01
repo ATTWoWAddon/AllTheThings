@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Maximum Price",
-		-- TODO: de = "",
+		de = "Höchstpreis",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Prix maximum",	-- TODO: verify it.
+		it = "Prezzo massimo",	-- TODO: verify it.
+		ko = "최고 가격",	-- TODO: verify it.
+		pt = "Preço Máximo",	-- TODO: verify it.
+		ru = "Максимальная цена",	-- TODO: verify it.
 		cn = "最高价格",
 		tw = "最高價格",
 	},

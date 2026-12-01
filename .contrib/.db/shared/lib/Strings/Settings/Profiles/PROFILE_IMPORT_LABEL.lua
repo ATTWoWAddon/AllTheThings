@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Paste an exported profile (Ctrl+V) and click Okay",
-		-- TODO: de = "",
+		de = "Exportiertes Profil einfügen (Strg+V) und auf Okay klicken",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Collez un profil exporté (Ctrl+V) et cliquez sur OK",	-- TODO: verify it.
+		it = "Incolla un profilo esportato (Ctrl+V) e clicca su OK",	-- TODO: verify it.
+		pt = "Cole um perfil exportado (Ctrl+V) e clique em Okay",	-- TODO: verify it.
+		ru = "Вставьте экспортированный профиль (Ctrl+V) и нажмите OK",	-- TODO: verify it.
+		ko = "내보낸 프로필을 붙여넣고(Ctrl+V) Okay를 클릭하세요",	-- TODO: verify it.
 		cn = "粘贴导出的配置文件（Ctrl+V），然后点击“确定”",
 		-- TODO: tw = "",
 	},

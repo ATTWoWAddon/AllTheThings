@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Species ID",
-		-- TODO: de = "",
+		de = "Spezies-ID",	-- TODO: verify it.
 		es = "Especies ID",
 		mx = "ID de las Especies",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID d'espèce",	-- TODO: verify it.
+		it = "ID specie",	-- TODO: verify it.
+		pt = "ID da Espécie",	-- TODO: verify it.
+		ru = "ID вида",	-- TODO: verify it.
+		ko = "종 ID",	-- TODO: verify it.
 		cn = "品种 ID",
 		tw = "品種 ID",
 	},

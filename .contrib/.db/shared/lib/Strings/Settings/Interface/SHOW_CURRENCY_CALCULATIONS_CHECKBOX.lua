@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Currency calculation",
-		-- TODO: de = "",
+		de = "Währungsberechnung",	-- TODO: verify it.
 		es = "Cálculo de divisas",
 		mx = "Cálculo de monedas",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Calcul des monnaies",	-- TODO: verify it.
+		it = "Calcolo valute",	-- TODO: verify it.
+		pt = "Cálculo de moedas",	-- TODO: verify it.
 		ru = "Рассчет покупок",
-		-- TODO: ko = "",
+		ko = "화폐 계산",	-- TODO: verify it.
 		cn = "货币计算",
 		tw = "貨幣計算",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Decor ID",
-		-- TODO: de = "",
+		de = "Dekor-ID",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID de décoration",	-- TODO: verify it.
+		it = "ID decorazione",	-- TODO: verify it.
+		pt = "ID da Decoração",	-- TODO: verify it.
+		ru = "ID декора",	-- TODO: verify it.
+		ko = "장식품 ID",	-- TODO: verify it.
 		cn = "装饰 ID",
 		tw = "裝飾 ID",
 	},

@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Es gibt Brotkrümelquests, die nicht mehr abschließbar sind, nachdem dies abgeschlossen wurde:",
 		es = "Hay una cadena de misiones que no puede conseguirse después de completar esto:",
 		mx = "Hay misiones de exploración optativa que pueden no estar disponibles después de completar esto:",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Certaines quêtes d'introduction risquent de ne plus être disponibles après avoir terminé ceci :",	-- TODO: verify it.
+		it = "Ci sono missioni introduttive che potrebbero non essere più ottenibili dopo aver completato questa:",	-- TODO: verify it.
+		pt = "Há missões introdutórias que podem não ser obtidas depois de concluir isto:",	-- TODO: verify it.
 		ru = "Есть задания-\"хлебные крохи\", которые могут быть недоступны после выполнения:",
-		-- TODO: ko = "",
+		ko = "이것을 완료하면 받을 수 없게 될 수 있는 안내 퀘스트가 있습니다:",	-- TODO: verify it.
 		cn = "完成此任务后，部分线索任务将无法再接取：",
 		tw = "完成此任務後可能無法獲得無關緊要的任務：",
 	},

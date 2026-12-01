@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Border Style",
-		-- TODO: de = "",
+		de = "Rahmenstil",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Style des bords",	-- TODO: verify it.
+		it = "Stile del bordo",	-- TODO: verify it.
+		pt = "Estilo da Borda",	-- TODO: verify it.
+		ru = "Стиль рамки",	-- TODO: verify it.
+		ko = "테두리 스타일",	-- TODO: verify it.
 		cn = "边框样式",
 		-- TODO: tw = "",
 	},

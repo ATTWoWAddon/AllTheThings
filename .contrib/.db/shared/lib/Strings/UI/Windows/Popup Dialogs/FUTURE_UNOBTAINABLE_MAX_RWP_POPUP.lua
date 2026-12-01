@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Please enter a new maximum RWP",
-		-- TODO: de = "",
+		de = "Bitte einen neuen maximalen RWP eingeben",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Saisissez un nouveau RWP maximum",	-- TODO: verify it.
+		it = "Inserisci un nuovo RWP massimo",	-- TODO: verify it.
+		ko = "새 최대 RWP를 입력하세요",	-- TODO: verify it.
+		pt = "Digite um novo RWP máximo",	-- TODO: verify it.
+		ru = "Введите новый максимальный RWP",	-- TODO: verify it.
 		cn = "请输入新的最高 RWP",
 		tw = "請輸入新的最高 RWP",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Only Non-Trivial",
-		-- TODO: de = "",
+		de = "Nur nicht-triviale",	-- TODO: verify it.
 		es = "Sólo no triviales",
 		mx = "Sólo no triviales",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Non triviales uniquement",	-- TODO: verify it.
+		it = "Solo non banali",	-- TODO: verify it.
+		pt = "Apenas Não Triviais",	-- TODO: verify it.
+		ru = "Только не тривиальные",	-- TODO: verify it.
+		ko = "숙련도 오르는 것만",	-- TODO: verify it.
 		cn = "仅非低等级",
 		tw = "僅非低等級",
 	},

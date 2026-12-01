@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Check Models",
-		-- TODO: de = "",
+		de = "Modelle prüfen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Vérifier les modèles",	-- TODO: verify it.
+		it = "Controlla modelli",	-- TODO: verify it.
+		ko = "모델 확인",	-- TODO: verify it.
+		pt = "Verificar Modelos",	-- TODO: verify it.
+		ru = "Проверить модели",	-- TODO: verify it.
 		cn = "检查模型",
 		tw = "檢查模型",
 	},

@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "No conseguibles",
 		mx = "No obtenibles",
 		fr = "Inaccessibles",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Non ottenibili",	-- TODO: verify it.
+		pt = "Inobteníveis",	-- TODO: verify it.
 		ru = "Недоступные",
-		-- TODO: ko = "",
+		ko = "획득 불가",	-- TODO: verify it.
 		cn = "不可获得",
 		tw = "無法獲得",
 	},

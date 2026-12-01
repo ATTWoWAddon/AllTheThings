@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "No matches.",
-		-- TODO: de = "",
+		de = "Keine Treffer.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Aucun résultat.",	-- TODO: verify it.
+		it = "Nessun risultato.",	-- TODO: verify it.
+		pt = "Nenhum resultado.",	-- TODO: verify it.
+		ru = "Совпадений нет.",	-- TODO: verify it.
+		ko = "일치하는 항목이 없습니다.",	-- TODO: verify it.
 		cn = "没有匹配项。",
 		tw = "找不到符合的選項。",
 	},

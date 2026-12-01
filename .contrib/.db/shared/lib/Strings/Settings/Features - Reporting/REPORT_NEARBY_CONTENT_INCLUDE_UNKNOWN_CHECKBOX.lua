@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Include Unknown/Unsourced",
-		-- TODO: de = "",
+		de = "Unbekannte/Ohne Quelle einbeziehen",	-- TODO: verify it.
 		es = "Incluir Desconocidos/Sin fuente",
 		mx = "Incluir Desconocidos/Sin fuente",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Inclure inconnus/non sourcés",	-- TODO: verify it.
+		it = "Includi sconosciuti/senza fonte",	-- TODO: verify it.
+		pt = "Incluir Desconhecidos/Sem Fonte",	-- TODO: verify it.
 		ru = "Включить неизвестные/без источника",
-		-- TODO: ko = "",
+		ko = "알 수 없음/출처 없음 포함",	-- TODO: verify it.
 		cn = "包括未知/无来源",
 		tw = "包括未知/無來源",
 	},

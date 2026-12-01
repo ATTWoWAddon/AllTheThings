@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Spell Finder",
-		-- TODO: de = "",
+		de = "Zaubersuche",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Recherche de sorts",	-- TODO: verify it.
+		it = "Cerca incantesimi",	-- TODO: verify it.
+		ko = "주문 찾기",	-- TODO: verify it.
+		pt = "Localizador de Feitiços",	-- TODO: verify it.
+		ru = "Поиск заклинаний",	-- TODO: verify it.
 		cn = "法术查找器",
 		tw = "法術搜尋器",
 	},

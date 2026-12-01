@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Check Icons",
-		-- TODO: de = "",
+		de = "Symbole prüfen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Vérifier les icônes",	-- TODO: verify it.
+		it = "Controlla icone",	-- TODO: verify it.
+		ko = "아이콘 확인",	-- TODO: verify it.
+		pt = "Verificar Ícones",	-- TODO: verify it.
+		ru = "Проверить значки",	-- TODO: verify it.
 		cn = "检查图标",
 		tw = "檢查圖示",
 	},

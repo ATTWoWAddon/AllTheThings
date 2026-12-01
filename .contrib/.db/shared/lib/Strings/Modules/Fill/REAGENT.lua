@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Reagent",
-		-- TODO: de = "",
+		de = "Reagenz",	-- TODO: verify it.
 		es = "Componente",
 		mx = "Material",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Composant",	-- TODO: verify it.
+		it = "Reagente",	-- TODO: verify it.
+		pt = "Reagente",	-- TODO: verify it.
 		ru = "Реагент",
-		-- TODO: ko = "",
+		ko = "재료",	-- TODO: verify it.
 		cn = "材料",
 		tw = "材料",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Core ",
-		-- TODO: de = "",
+		de = "Kern ",	-- TODO: verify it.
 		es = "Banda guerrera ",
 		mx = "Tropa ",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Essentiel ",	-- TODO: verify it.
+		it = "Essenziale ",	-- TODO: verify it.
+		pt = "Essencial ",	-- TODO: verify it.
+		ru = "Базовый ",	-- TODO: verify it.
+		ko = "핵심 ",	-- TODO: verify it.
 		cn = "核心 ",
 		tw = "核心 ",
 	},

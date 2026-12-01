@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Especializaciones",
 		mx = "Especializaciones",
 		fr = "Spécialisations",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Specializzazioni",	-- TODO: verify it.
+		pt = "Especializações",	-- TODO: verify it.
 		ru = "Специализации",
-		-- TODO: ko = "",
+		ko = "전문화",	-- TODO: verify it.
 		cn = "专精",
 		tw = "專精",
 	},

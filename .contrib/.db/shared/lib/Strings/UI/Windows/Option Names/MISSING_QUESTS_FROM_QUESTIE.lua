@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "From Questie",
-		-- TODO: de = "",
+		de = "Aus Questie",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Depuis Questie",	-- TODO: verify it.
+		it = "Da Questie",	-- TODO: verify it.
+		ko = "Questie에서",	-- TODO: verify it.
+		pt = "Do Questie",	-- TODO: verify it.
+		ru = "Из Questie",	-- TODO: verify it.
 		cn = "来自 Questie",
 		tw = "來自 Questie",
 	},

@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Brotkrümelquests",
 		es = "Misiones de exploración opcionales",
 		mx = "Misiones de exploración optativas",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Quêtes de liaison",	-- TODO: verify it.
+		it = "Missioni di collegamento",	-- TODO: verify it.
+		pt = "Missões de Ligação",	-- TODO: verify it.
 		ru = "Задания-\"хлебные крохи\"",
-		-- TODO: ko = "",
+		ko = "연계 퀘스트",	-- TODO: verify it.
 		cn = "线索任务",
 		tw = "無關緊要",
 	},

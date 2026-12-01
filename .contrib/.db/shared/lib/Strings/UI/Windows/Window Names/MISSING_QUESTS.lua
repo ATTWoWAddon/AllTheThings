@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Missing Quests",
-		-- TODO: de = "",
+		de = "Fehlende Quests",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Quêtes manquantes",	-- TODO: verify it.
+		it = "Missioni mancanti",	-- TODO: verify it.
+		ko = "누락된 퀘스트",	-- TODO: verify it.
+		pt = "Missões Ausentes",	-- TODO: verify it.
+		ru = "Недостающие задания",	-- TODO: verify it.
 		cn = "缺失任务",
 		tw = "缺少的任務",
 	},

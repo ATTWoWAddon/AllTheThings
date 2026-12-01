@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Find Target",
-		-- TODO: de = "",
+		de = "Ziel finden",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Trouver la cible",	-- TODO: verify it.
+		it = "Trova bersaglio",	-- TODO: verify it.
+		pt = "Encontrar Alvo",	-- TODO: verify it.
+		ru = "Найти цель",	-- TODO: verify it.
+		ko = "대상 찾기",	-- TODO: verify it.
 		cn = "查找目标",
 		-- TODO: tw = "",
 	},

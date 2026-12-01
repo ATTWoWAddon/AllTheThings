@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Only Skip Movies You've Seen",
-		-- TODO: de = "",
+		de = "Nur bereits gesehene Filme überspringen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Ne passer que les vidéos déjà vues",	-- TODO: verify it.
+		it = "Salta solo i filmati già visti",	-- TODO: verify it.
+		pt = "Pular Só Vídeos Já Vistos",	-- TODO: verify it.
+		ru = "Пропускать только просмотренные ролики",	-- TODO: verify it.
+		ko = "이미 본 동영상만 건너뛰기",	-- TODO: verify it.
 		cn = "仅跳过已看过的影片",
 		-- TODO: tw = "",
 	},

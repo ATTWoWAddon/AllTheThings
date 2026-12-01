@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Play Next",
-		-- TODO: de = "",
+		de = "Nächsten abspielen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Jouer le suivant",	-- TODO: verify it.
+		it = "Riproduci il successivo",	-- TODO: verify it.
+		pt = "Tocar Próximo",	-- TODO: verify it.
+		ru = "Воспроизвести следующий",	-- TODO: verify it.
+		ko = "다음 재생",	-- TODO: verify it.
 		cn = "播放下一个",
 		-- TODO: tw = "",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Skip",
-		-- TODO: de = "",
+		de = "Überspringen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Passer",	-- TODO: verify it.
+		it = "Salta",	-- TODO: verify it.
+		ko = "건너뛰기",	-- TODO: verify it.
+		pt = "Pular",	-- TODO: verify it.
+		ru = "Пропустить",	-- TODO: verify it.
 		cn = "跳过",
 		-- TODO: tw = "",
 	},

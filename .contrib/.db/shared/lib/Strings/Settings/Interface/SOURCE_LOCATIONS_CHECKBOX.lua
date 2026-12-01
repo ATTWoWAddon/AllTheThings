@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Source Locations",
-		-- TODO: de = "",
+		de = "Quellorte",	-- TODO: verify it.
 		es = "Ubicaciones de fuentes",
 		mx = "Ubicaciones de orígenes",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Emplacements des sources",	-- TODO: verify it.
+		it = "Posizioni delle fonti",	-- TODO: verify it.
+		pt = "Locais de Origem",	-- TODO: verify it.
 		ru = "Местонахождение\nИсточников",
-		-- TODO: ko = "",
+		ko = "획득처 위치",	-- TODO: verify it.
 		cn = "来源位置",
 		tw = "來源位置",
 	},

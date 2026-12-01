@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "General",
-		-- TODO: de = "",
+		de = "Allgemein",	-- TODO: verify it.
 		es = "General",
 		mx = "General",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Général",	-- TODO: verify it.
+		it = "Generale",	-- TODO: verify it.
+		pt = "Geral",	-- TODO: verify it.
 		ru = "Основные настройки",
-		-- TODO: ko = "",
+		ko = "일반",	-- TODO: verify it.
 		cn = "通用",
 		tw = "共通",
 	},

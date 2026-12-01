@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Icon Path",
-		-- TODO: de = "",
+		de = "Symbolpfad",	-- TODO: verify it.
 		es = "Icono de ruta",
 		mx = "Icono de ruta",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Chemin de l'icône",	-- TODO: verify it.
+		it = "Percorso icona",	-- TODO: verify it.
+		pt = "Caminho do Ícone",	-- TODO: verify it.
+		ru = "Путь к иконке",	-- TODO: verify it.
+		ko = "아이콘 경로",	-- TODO: verify it.
 		cn = "图标路径",
 		tw = "圖示路徑",
 	},

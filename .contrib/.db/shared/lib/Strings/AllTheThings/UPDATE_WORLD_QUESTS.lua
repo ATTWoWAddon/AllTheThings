@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Actualiza las misiones de mundo ahora",
 		mx = "Actualiza las misiones de mundo ahora",
 		fr = "Mettre à jour les quêtes mondiales",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Aggiorna missioni mondiali ora",	-- TODO: verify it.
+		pt = "Atualizar Missões Mundiais Agora",	-- TODO: verify it.
 		ru = "Обновить Локальные Задания",
-		-- TODO: ko = "",
+		ko = "지금 전역 퀘스트 갱신",	-- TODO: verify it.
 		cn = "立即更新世界任务",
 		tw = "立即更新世界任務",
 	},

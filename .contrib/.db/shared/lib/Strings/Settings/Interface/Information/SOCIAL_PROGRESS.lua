@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Social Progress",
-		-- TODO: de = "",
+		de = "Sozialer Fortschritt",	-- TODO: verify it.
 		es = "Progreso social",
 		mx = "Progreso social",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Progression sociale",	-- TODO: verify it.
+		it = "Progresso sociale",	-- TODO: verify it.
+		pt = "Progresso Social",	-- TODO: verify it.
 		ru = "Социальный Прогресс",
-		-- TODO: ko = "",
+		ko = "소셜 진행도",	-- TODO: verify it.
 		cn = "社交进度",
 		tw = "社交進度",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Target or point at an NPC first.",
-		-- TODO: de = "",
+		de = "Zuerst einen NSC anvisieren oder mit der Maus darauf zeigen.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Ciblez ou survolez d'abord un PNJ.",	-- TODO: verify it.
+		it = "Seleziona o punta prima un PNG.",	-- TODO: verify it.
+		pt = "Primeiro selecione ou aponte para um PNJ.",	-- TODO: verify it.
+		ru = "Сначала возьмите НИП в цель или наведите на него курсор.",	-- TODO: verify it.
+		ko = "먼저 NPC를 대상으로 지정하거나 마우스를 올리세요.",	-- TODO: verify it.
 		cn = "请先选中一个 NPC，或将鼠标指向它。",
 		-- TODO: tw = "",
 	},

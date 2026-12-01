@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Provee reputación con '",
 		mx = "Otorga reputación con '",
 		fr = "Fournit la réputation avec '",
-		-- TODO: it = "",
+		it = "Fornisce reputazione con '",	-- TODO: verify it.
 		pt = "Concede reputação com '",
 		ru = "Улучшает Репутацию с '",
-		-- TODO: ko = "",
+		ko = "평판 제공: '",	-- TODO: verify it.
 		cn = "提供声望 '",
 		tw = "提供聲望 '",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Currency ID",
-		-- TODO: de = "",
+		de = "Währungs-ID",	-- TODO: verify it.
 		es = "Moneda ID",
 		mx = "ID de moneda",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID de monnaie",	-- TODO: verify it.
+		it = "ID valuta",	-- TODO: verify it.
+		pt = "ID da Moeda",	-- TODO: verify it.
+		ru = "ID валюты",	-- TODO: verify it.
+		ko = "화폐 ID",	-- TODO: verify it.
 		cn = "货币 ID",
 		tw = "貨幣 ID",
 	},

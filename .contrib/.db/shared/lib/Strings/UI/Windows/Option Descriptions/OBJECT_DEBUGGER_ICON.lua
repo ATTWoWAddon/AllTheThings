@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Icon",
-		-- TODO: de = "",
+		de = "Symbol",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Icône",	-- TODO: verify it.
+		it = "Icona",	-- TODO: verify it.
+		ko = "아이콘",	-- TODO: verify it.
+		pt = "Ícone",	-- TODO: verify it.
+		ru = "Значок",	-- TODO: verify it.
 		cn = "图标",
 		tw = "圖示",
 	},

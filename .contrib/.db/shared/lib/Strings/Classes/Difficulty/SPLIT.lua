@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Por dificultad",
 		mx = "Por dificultad",
 		fr = "Par difficulté",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Per difficoltà",	-- TODO: verify it.
+		pt = "Por Dificuldade",	-- TODO: verify it.
 		ru = "Отдельные Сложности",
-		-- TODO: ko = "",
+		ko = "난이도별",	-- TODO: verify it.
 		cn = "按难度",
 		tw = "按難度",
 	},

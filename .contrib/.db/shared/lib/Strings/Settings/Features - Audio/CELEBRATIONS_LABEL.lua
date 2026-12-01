@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Feierlichkeiten & Sound Effekte",
 		es = "Celebraciones y Efectos de Sonido",
 		mx = "Celebraciones y Efectos de Sonido",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Célébrations et effets sonores",	-- TODO: verify it.
+		it = "Celebrazioni ed effetti sonori",	-- TODO: verify it.
+		pt = "Comemorações e Efeitos Sonoros",	-- TODO: verify it.
 		ru = "Поздравления и Звуковые Эффекты",
-		-- TODO: ko = "",
+		ko = "축하 및 효과음",	-- TODO: verify it.
 		cn = "庆祝和音效",
 		tw = "慶祝和音效",
 	},

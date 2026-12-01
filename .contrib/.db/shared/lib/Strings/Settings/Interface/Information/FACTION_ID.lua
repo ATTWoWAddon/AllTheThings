@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Faction ID",
-		-- TODO: de = "",
+		de = "Fraktions-ID",	-- TODO: verify it.
 		es = "Facción ID",
 		mx = "ID de Facción",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID de faction",	-- TODO: verify it.
+		it = "ID fazione",	-- TODO: verify it.
+		pt = "ID da Facção",	-- TODO: verify it.
+		ru = "ID фракции",	-- TODO: verify it.
+		ko = "평판 세력 ID",	-- TODO: verify it.
 		cn = "阵营 ID",
 		tw = "陣營 ID",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "No illusions found.",
-		-- TODO: de = "",
+		de = "Keine Illusionen gefunden.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Aucune illusion trouvée.",	-- TODO: verify it.
+		it = "Nessuna illusione trovata.",	-- TODO: verify it.
+		ko = "환영을 찾을 수 없습니다.",	-- TODO: verify it.
+		pt = "Nenhuma ilusão encontrada.",	-- TODO: verify it.
+		ru = "Иллюзии не найдены.",	-- TODO: verify it.
 		cn = "未找到幻象。",
 		tw = "找不到任何幻象。",
 	},

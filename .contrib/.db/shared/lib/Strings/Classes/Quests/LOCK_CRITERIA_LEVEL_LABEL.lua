@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Spieler Stufe",
 		es = "Nivel de personaje",
 		mx = "Nivel de personaje",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Niveau du joueur",	-- TODO: verify it.
+		it = "Livello del giocatore",	-- TODO: verify it.
+		pt = "Nível do Personagem",	-- TODO: verify it.
 		ru = "Уровень Игрока",
-		-- TODO: ko = "",
+		ko = "캐릭터 레벨",	-- TODO: verify it.
 		cn = "玩家等级",
 		tw = "玩家等級",
 	},

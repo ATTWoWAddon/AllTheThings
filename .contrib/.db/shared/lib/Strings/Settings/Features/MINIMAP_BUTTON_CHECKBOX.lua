@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Muestra el botón del minimapa",
 		mx = "Muestra el botón del minimapa",
 		fr = "Afficher le bouton sur la mini-carte",
-		-- TODO: it = "",
+		it = "Mostra il pulsante della minimappa",	-- TODO: verify it.
 		pt = "Mostrar Botão no Minimapa",
 		ru = "Показывать Кнопку у Миникарты",
-		-- TODO: ko = "",
+		ko = "미니맵 버튼 표시",	-- TODO: verify it.
 		cn = "显示小地图按钮",
 		tw = "顯示小地圖按鈕",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Quest Mobs",
-		-- TODO: de = "",
+		de = "Quest Gegner",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Monstres de quête",	-- TODO: verify it.
+		it = "Mostri delle missioni",	-- TODO: verify it.
+		pt = "Criaturas da Missão",	-- TODO: verify it.
+		ru = "Существа для заданий",	-- TODO: verify it.
+		ko = "퀘스트 몬스터",	-- TODO: verify it.
 		cn = "任务怪",
 		tw = "任務生物",
 	},

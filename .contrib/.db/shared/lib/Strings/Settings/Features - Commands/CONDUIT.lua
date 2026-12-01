@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Conduit",
-		-- TODO: de = "",
+		de = "Medium",	-- TODO: verify it.
 		es = "Conductos",
 		mx = "Conductos",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Intermédiaire",	-- TODO: verify it.
+		it = "Condotto",	-- TODO: verify it.
+		pt = "Conduíte",	-- TODO: verify it.
 		ru = "Проводник",
-		-- TODO: ko = "",
+		ko = "도관",	-- TODO: verify it.
 		cn = "导灵器",
 		tw = "導靈器",
 	},

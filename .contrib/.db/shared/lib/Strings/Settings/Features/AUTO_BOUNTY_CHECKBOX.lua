@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Preisgeld Liste automatisch öffnen",
 		es = "Abre automáticamente la Lista de Recompensas",
 		mx = "Abre automáticamente la Lista de Recompensas",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Ouvrir automatiquement la liste des primes",	-- TODO: verify it.
+		it = "Apri automaticamente la lista delle taglie",	-- TODO: verify it.
+		pt = "Abrir a Lista de Recompensas Automaticamente",	-- TODO: verify it.
 		ru = "Авто Открывать Список Пропаж",
-		-- TODO: ko = "",
+		ko = "현상금 목록 자동 열기",	-- TODO: verify it.
 		cn = "自动打开奖励列表",
 		tw = "自動打開獎勵列表",
 	},

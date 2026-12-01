@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Reliquias desbloqueadas",
 		mx = "Reliquias desbloqueadas",
 		fr = "Objet Héritage déverrouillé",
-		-- TODO: it = "",
+		it = "Cimelio sbloccato",	-- TODO: verify it.
 		pt = "Herança Desbloqueada",
 		ru = "Разблокированное Наследство",
-		-- TODO: ko = "",
+		ko = "해제된 계승품",	-- TODO: verify it.
 		cn = "解锁传家宝",
 		tw = "解鎖傳家寶",
 	},

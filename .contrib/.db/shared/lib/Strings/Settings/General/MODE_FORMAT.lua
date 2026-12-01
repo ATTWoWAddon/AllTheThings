@@ -6,14 +6,14 @@ createLocalizationString({
 	-- {TYPE}: Completionist or Unique, {MODE}: the word Mode. Parts which don't apply are left out.
 	text = {
 		en = "{EXTRA} {WHO} {TYPE} {MODE}",
-		-- TODO: de = "",
+		de = "{EXTRA} {WHO} {TYPE} {MODE}",	-- TODO: verify it.
 		es = "{WHO} {MODE} {EXTRA} {TYPE}",
 		mx = "{WHO} {MODE} {EXTRA} {TYPE}",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "{MODE} {EXTRA} {WHO} {TYPE}",	-- TODO: verify it.
+		it = "{MODE} {EXTRA} {WHO} {TYPE}",	-- TODO: verify it.
+		pt = "{MODE} {EXTRA} {WHO} {TYPE}",	-- TODO: verify it.
+		ru = "{EXTRA} {WHO} {TYPE} {MODE}",	-- TODO: verify it.
+		ko = "{EXTRA} {WHO} {TYPE} {MODE}",	-- TODO: verify it.
 		-- TODO: cn = "",
 		-- TODO: tw = "",
 	},

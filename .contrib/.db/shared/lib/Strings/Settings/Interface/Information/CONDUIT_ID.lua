@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Conduit ID",
-		-- TODO: de = "",
+		de = "Medium-ID",	-- TODO: verify it.
 		es = "Conducto ID",
 		mx = "ID de conducto",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID de transmetteur",	-- TODO: verify it.
+		it = "ID condotto",	-- TODO: verify it.
+		pt = "ID do Conduíte",	-- TODO: verify it.
+		ru = "ID проводника",	-- TODO: verify it.
+		ko = "도관 ID",	-- TODO: verify it.
 		cn = "导能 ID",
 		tw = "靈印 ID",
 	},

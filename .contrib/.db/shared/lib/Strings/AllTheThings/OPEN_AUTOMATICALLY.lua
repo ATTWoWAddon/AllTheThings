@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Abrir automáticamente",
 		mx = "Abrir automáticamente",
 		fr = "Ouvrir automatiquement",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Apri automaticamente",	-- TODO: verify it.
+		pt = "Abrir Automaticamente",	-- TODO: verify it.
 		ru = "Открывается автоматически",
-		-- TODO: ko = "",
+		ko = "자동으로 열기",	-- TODO: verify it.
 		cn = "自动开启",
 		tw = "自動開啟",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Recipes: First Aid",
-		-- TODO: de = "",
+		de = "Rezepte: Erste Hilfe",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Recettes : Secourisme",	-- TODO: verify it.
+		it = "Ricette: Primo soccorso",	-- TODO: verify it.
+		ko = "제조법: 응급치료",	-- TODO: verify it.
+		pt = "Receitas: Primeiros Socorros",	-- TODO: verify it.
+		ru = "Рецепты: Первая помощь",	-- TODO: verify it.
 		cn = "配方：急救",
 		tw = "配方：急救",
 	},

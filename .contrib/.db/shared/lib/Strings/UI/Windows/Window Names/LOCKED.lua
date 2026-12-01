@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Locked",
-		-- TODO: de = "",
+		de = "Gesperrt",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Verrouillé",	-- TODO: verify it.
+		it = "Bloccato",	-- TODO: verify it.
+		ko = "잠김",	-- TODO: verify it.
+		pt = "Bloqueado",	-- TODO: verify it.
+		ru = "Ограниченные",	-- TODO: verify it.
 		cn = "未解锁",
 		tw = "已錯過",
 	},

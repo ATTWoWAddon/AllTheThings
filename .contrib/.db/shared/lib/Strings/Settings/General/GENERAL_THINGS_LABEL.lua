@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Allgemeine Dinge",
 		es = "Cosas generales",
 		mx = "Cosas generales",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Choses générales",	-- TODO: verify it.
+		it = "Cose generali",	-- TODO: verify it.
+		pt = "Coisas Gerais",	-- TODO: verify it.
 		ru = "Общие Штучки",
-		-- TODO: ko = "",
+		ko = "일반 항목",	-- TODO: verify it.
 		cn = "通用事物",
 		tw = "共通事物",
 	},

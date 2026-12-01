@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Newly Added Things",
-		-- TODO: de = "",
+		de = "Neu hinzugefügte Dinge",	-- TODO: verify it.
 		es = "Cosas recién agregadas",
 		mx = "Cosas recién agregadas",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Choses récemment ajoutées",	-- TODO: verify it.
+		it = "Cose aggiunte di recente",	-- TODO: verify it.
+		pt = "Coisas Recém-Adicionadas",	-- TODO: verify it.
 		ru = "Недавно добавленные Штучки",
-		-- TODO: ko = "",
+		ko = "새로 추가된 항목",	-- TODO: verify it.
 		cn = "最新添加内容",
 		tw = "最新加入內容",
 	},

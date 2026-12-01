@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Mounts",
-		-- TODO: de = "",
+		de = "Reittiere",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Montures",	-- TODO: verify it.
+		it = "Cavalcature",	-- TODO: verify it.
+		ko = "탈것",	-- TODO: verify it.
+		pt = "Montarias",	-- TODO: verify it.
+		ru = "Транспорт",	-- TODO: verify it.
 		cn = "坐骑",
 		tw = "坐騎",
 	},

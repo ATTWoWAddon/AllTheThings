@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Progress Colors",
-		-- TODO: de = "",
+		de = "Fortschrittsfarben",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Couleurs de progression",	-- TODO: verify it.
+		it = "Colori di avanzamento",	-- TODO: verify it.
+		pt = "Cores de Progresso",	-- TODO: verify it.
+		ru = "Цвета прогресса",	-- TODO: verify it.
+		ko = "진행도 색상",	-- TODO: verify it.
 		cn = "进度颜色",
 		-- TODO: tw = "",
 	},

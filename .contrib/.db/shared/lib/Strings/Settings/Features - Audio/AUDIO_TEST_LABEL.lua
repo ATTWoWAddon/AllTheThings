@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Sounds",
-		-- TODO: de = "",
+		de = "Sounds",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Sons",	-- TODO: verify it.
+		it = "Suoni",	-- TODO: verify it.
+		pt = "Sons",	-- TODO: verify it.
+		ru = "Звуки",	-- TODO: verify it.
+		ko = "소리",	-- TODO: verify it.
 		cn = "音效",
 		-- TODO: tw = "",
 	},

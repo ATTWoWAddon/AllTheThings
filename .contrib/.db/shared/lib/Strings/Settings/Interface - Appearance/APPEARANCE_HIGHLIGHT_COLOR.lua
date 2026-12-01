@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Highlight",
-		-- TODO: de = "",
+		de = "Hervorhebung",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Surbrillance",	-- TODO: verify it.
+		it = "Evidenziazione",	-- TODO: verify it.
+		pt = "Destaque",	-- TODO: verify it.
+		ru = "Подсветка",	-- TODO: verify it.
+		ko = "강조",	-- TODO: verify it.
 		cn = "高亮",
 		-- TODO: tw = "",
 	},

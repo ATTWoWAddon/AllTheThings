@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Border Thickness",
-		-- TODO: de = "",
+		de = "Rahmenstärke",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Épaisseur des bords",	-- TODO: verify it.
+		it = "Spessore del bordo",	-- TODO: verify it.
+		pt = "Espessura da Borda",	-- TODO: verify it.
+		ru = "Толщина рамки",	-- TODO: verify it.
+		ko = "테두리 두께",	-- TODO: verify it.
 		cn = "边框粗细",
 		-- TODO: tw = "",
 	},

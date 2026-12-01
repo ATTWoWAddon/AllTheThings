@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Pet Cages",
-		-- TODO: de = "",
+		de = "Haustierkäfige",	-- TODO: verify it.
 		es = "Jaulas de mascotas",
 		mx = "Jaulas de mascotas",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Cages de mascotte",	-- TODO: verify it.
+		it = "Gabbie per mascotte",	-- TODO: verify it.
+		pt = "Gaiolas de Mascote",	-- TODO: verify it.
 		ru = "Клетки для питомцев",
-		-- TODO: ko = "",
+		ko = "애완동물 우리",	-- TODO: verify it.
 		cn = "宠物笼",
 		tw = "寵物籠",
 	},

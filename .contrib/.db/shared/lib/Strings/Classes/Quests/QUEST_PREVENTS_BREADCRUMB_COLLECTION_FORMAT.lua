@@ -8,11 +8,11 @@ createLocalizationString({
 		de = "Quest '%s' %s verhindert die Sammlung von Brotkrumenquests '%s' %s",
 		es = "La misión '%s' %s evitará que puedas completar la cadena de misiones '%s' %s",
 		mx = "La misión '%s' %s evitará que puedas completar la misión de exploración '%s' %s",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "La quête '%s' %s empêchera de collectionner '%s' %s",	-- TODO: verify it.
+		it = "La missione '%s' %s impedirà di collezionare '%s' %s",	-- TODO: verify it.
+		pt = "A missão '%s' %s impedirá a coleta de '%s' %s",	-- TODO: verify it.
 		ru = "Задание '%s' %s не позволит собрать '%s' %s",
-		-- TODO: ko = "",
+		ko = "'%s' %s 퀘스트를 완료하면 '%s' %s 항목을 수집할 수 없게 됩니다",	-- TODO: verify it.
 		cn = "任务「%s」%s 将阻止收藏任务「%s」%s",
 		tw = "任務 '%s' %s 將阻止收藏無關緊要的任務 '%s' %s",
 	},

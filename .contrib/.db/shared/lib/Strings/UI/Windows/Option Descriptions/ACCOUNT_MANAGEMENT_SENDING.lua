@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Sending: ",
-		-- TODO: de = "",
+		de = "Sende: ",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Envoi : ",	-- TODO: verify it.
+		it = "Invio: ",	-- TODO: verify it.
+		ko = "전송 중: ",	-- TODO: verify it.
+		pt = "Enviando: ",	-- TODO: verify it.
+		ru = "Отправка: ",	-- TODO: verify it.
 		cn = "发送中：",
 		tw = "傳送中： ",
 	},

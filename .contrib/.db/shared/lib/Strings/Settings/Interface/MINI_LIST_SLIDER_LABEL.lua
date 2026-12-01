@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Mini Lists Scale",
-		-- TODO: de = "",
+		de = "Skalierung der Mini Listen",	-- TODO: verify it.
 		es = "Escala Mini Listas",
 		mx = "Escala Mini Listas",
 		fr = "Échelle de la mini-liste",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Scala delle mini liste",	-- TODO: verify it.
+		pt = "Escala das Minilistas",	-- TODO: verify it.
 		ru = "Масштаб Мини Списков",
-		-- TODO: ko = "",
+		ko = "미니 목록 크기",	-- TODO: verify it.
 		cn = "小列表缩放",
 		tw = "小列表縮放",
 	},

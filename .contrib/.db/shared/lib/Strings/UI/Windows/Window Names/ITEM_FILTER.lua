@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Item Filter",
-		-- TODO: de = "",
+		de = "Gegenstandsfilter",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Filtre d'objets",	-- TODO: verify it.
+		it = "Filtro oggetti",	-- TODO: verify it.
+		ko = "아이템 필터",	-- TODO: verify it.
+		pt = "Filtro de Itens",	-- TODO: verify it.
+		ru = "Фильтр предметов",	-- TODO: verify it.
 		cn = "物品过滤",
 		tw = "物品篩選器",
 	},

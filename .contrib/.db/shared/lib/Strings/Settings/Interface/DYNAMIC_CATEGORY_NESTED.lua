@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Nested",
-		-- TODO: de = "",
+		de = "Verschachtelt",	-- TODO: verify it.
 		es = "Anidado",
 		mx = "Anidado",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Imbriquées",	-- TODO: verify it.
+		it = "Annidate",	-- TODO: verify it.
+		pt = "Aninhado",	-- TODO: verify it.
 		ru = "Вложенные",
-		-- TODO: ko = "",
+		ko = "중첩",	-- TODO: verify it.
 		cn = "嵌套",
 		tw = "巢狀",
 	},

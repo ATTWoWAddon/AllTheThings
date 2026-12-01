@@ -4,13 +4,13 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Modules",
-		-- TODO: de = "",
+		de = "Module",	-- TODO: verify it.
 		es = "Módulos",
 		mx = "Módulos",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Moduli",	-- TODO: verify it.
+		pt = "Módulos",	-- TODO: verify it.
 		ru = "Модули",
-		-- TODO: ko = "",
+		ko = "모듈",	-- TODO: verify it.
 		cn = "模块",
 		tw = "模組",
 	},

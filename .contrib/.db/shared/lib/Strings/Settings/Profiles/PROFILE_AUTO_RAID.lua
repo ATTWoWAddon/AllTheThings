@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Raids",
-		-- TODO: de = "",
+		de = "Schlachtzüge",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Raids",	-- TODO: verify it.
+		it = "Incursioni",	-- TODO: verify it.
+		pt = "Raides",	-- TODO: verify it.
+		ru = "Рейды",	-- TODO: verify it.
+		ko = "공격대",	-- TODO: verify it.
 		cn = "团队副本",
 		-- TODO: tw = "",
 	},

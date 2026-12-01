@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Loot Threshold",
-		-- TODO: de = "",
+		de = "Plündergrenze",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Seuil de butin",	-- TODO: verify it.
+		it = "Soglia del bottino",	-- TODO: verify it.
+		ko = "획득 기준 등급",	-- TODO: verify it.
+		pt = "Limite de Saque",	-- TODO: verify it.
+		ru = "Порог добычи",	-- TODO: verify it.
 		cn = "拾取品质阈值",
 		tw = "拾取門檻",
 	},

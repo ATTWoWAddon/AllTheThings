@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Show Debug Output",
-		-- TODO: de = "",
+		de = "Debug-Ausgabe anzeigen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Afficher la sortie de débogage",	-- TODO: verify it.
+		it = "Mostra output di debug",	-- TODO: verify it.
+		ko = "디버그 출력 표시",	-- TODO: verify it.
+		pt = "Mostrar Saída de Depuração",	-- TODO: verify it.
+		ru = "Показывать отладочный вывод",	-- TODO: verify it.
 		cn = "显示调试输出",
 		tw = "顯示除錯輸出",
 	},

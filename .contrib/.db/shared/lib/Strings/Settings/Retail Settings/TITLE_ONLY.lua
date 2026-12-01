@@ -8,10 +8,10 @@ createLocalizationString({
 		es = " Sólo ",
 		mx = " Sólo ",
 		fr = " Seulement ",
-		-- TODO: it = "",
+		it = " Solo ",	-- TODO: verify it.
 		pt = " Apenas ",
 		ru = "",
-		-- TODO: ko = "",
+		ko = " 전용 ",	-- TODO: verify it.
 		cn = " 仅 ",
 		tw = " 僅 ",
 	},

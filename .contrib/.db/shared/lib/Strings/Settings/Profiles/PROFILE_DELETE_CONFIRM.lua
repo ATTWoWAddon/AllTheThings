@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Delete the profile '%s'?\n\nThis can't be undone.",
-		-- TODO: de = "",
+		de = "Das Profil '%s' löschen?\n\nDies kann nicht rückgängig gemacht werden.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Supprimer le profil '%s' ?\n\nCette action est irréversible.",	-- TODO: verify it.
+		it = "Eliminare il profilo '%s'?\n\nL'operazione non può essere annullata.",	-- TODO: verify it.
+		pt = "Excluir o perfil '%s'?\n\nIsso não pode ser desfeito.",	-- TODO: verify it.
+		ru = "Удалить профиль '%s'?\n\nЭто действие нельзя отменить.",	-- TODO: verify it.
+		ko = "'%s' 프로필을 삭제할까요?\n\n되돌릴 수 없습니다.",	-- TODO: verify it.
 		cn = "删除配置文件“%s”？\n\n此操作无法撤销。",
 		-- TODO: tw = "",
 	},

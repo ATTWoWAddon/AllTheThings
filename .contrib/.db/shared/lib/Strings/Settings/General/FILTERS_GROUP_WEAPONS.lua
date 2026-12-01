@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Weapons",
-		-- TODO: de = "",
+		de = "Waffen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Armes",	-- TODO: verify it.
+		it = "Armi",	-- TODO: verify it.
+		pt = "Armas",	-- TODO: verify it.
+		ru = "Оружие",	-- TODO: verify it.
+		ko = "무기",	-- TODO: verify it.
 		cn = "武器",
 		-- TODO: tw = "",
 	},

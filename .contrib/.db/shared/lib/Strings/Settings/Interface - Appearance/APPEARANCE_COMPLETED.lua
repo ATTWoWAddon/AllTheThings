@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Completed",
-		-- TODO: de = "",
+		de = "Abgeschlossen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Terminé",	-- TODO: verify it.
+		it = "Completato",	-- TODO: verify it.
+		pt = "Concluído",	-- TODO: verify it.
+		ru = "Выполнено",	-- TODO: verify it.
+		ko = "완료",	-- TODO: verify it.
 		cn = "已完成",
 		-- TODO: tw = "",
 	},

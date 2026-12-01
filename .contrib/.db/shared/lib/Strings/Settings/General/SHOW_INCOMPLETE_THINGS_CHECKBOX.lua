@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Zeig alle verfolgbaren Dinge",
 		es = "Muestra todas las cosas repetibles/rastreables",
 		mx = "Muestra todas las cosas repetibles/rastreables",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Afficher les Choses répétables/suivables",	-- TODO: verify it.
+		it = "Mostra Cose ripetibili/tracciabili",	-- TODO: verify it.
+		pt = "Mostrar Coisas Repetíveis/Rastreáveis",	-- TODO: verify it.
 		ru = "Все Отслеживаемые Штучки",
-		-- TODO: ko = "",
+		ko = "반복/추적 가능 항목 표시",	-- TODO: verify it.
 		cn = "显示所有可追踪事物",
 		tw = "顯示所有可追蹤事物",
 	},

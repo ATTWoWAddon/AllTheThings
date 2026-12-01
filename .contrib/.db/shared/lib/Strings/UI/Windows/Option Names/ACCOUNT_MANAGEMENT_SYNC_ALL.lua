@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Sync All Characters",
-		-- TODO: de = "",
+		de = "Alle Charaktere synchronisieren",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Synchroniser tous les personnages",	-- TODO: verify it.
+		it = "Sincronizza tutti i personaggi",	-- TODO: verify it.
+		ko = "모든 캐릭터 동기화",	-- TODO: verify it.
+		pt = "Sincronizar Todos os Personagens",	-- TODO: verify it.
+		ru = "Синхронизировать всех персонажей",	-- TODO: verify it.
 		cn = "同步所有角色",
 		tw = "同步所有角色",
 	},

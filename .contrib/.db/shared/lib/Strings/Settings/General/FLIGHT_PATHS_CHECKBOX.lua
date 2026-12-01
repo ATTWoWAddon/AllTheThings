@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Rutas de vuelo",
 		mx = "Rutas de vuelo",
 		fr = "Trajets Aériens",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Punti di volo",	-- TODO: verify it.
+		pt = "Rotas de Voo",	-- TODO: verify it.
 		ru = "Полёты и Паромные Станции",
-		-- TODO: ko = "",
+		ko = "비행 경로",	-- TODO: verify it.
 		cn = "飞行路径",
 		tw = "飛行路線",
 	},

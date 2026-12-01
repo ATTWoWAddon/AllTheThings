@@ -4,13 +4,13 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Modifier",
-		-- TODO: de = "",
+		de = "Modifikator",	-- TODO: verify it.
 		es = "Modificador",
 		mx = "Modificador",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Modificatore",	-- TODO: verify it.
+		pt = "Modificador",	-- TODO: verify it.
 		ru = "Модификатор",
-		-- TODO: ko = "",
+		ko = "보조 키",	-- TODO: verify it.
 		cn = "修饰键",
 		tw = "修飾鍵",
 	},

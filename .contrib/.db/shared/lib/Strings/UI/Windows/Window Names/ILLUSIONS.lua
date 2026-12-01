@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Illusions",
-		-- TODO: de = "",
+		de = "Illusionen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Illusions",	-- TODO: verify it.
+		it = "Illusioni",	-- TODO: verify it.
+		ko = "환영",	-- TODO: verify it.
+		pt = "Ilusões",	-- TODO: verify it.
+		ru = "Иллюзии",	-- TODO: verify it.
 		cn = "幻象",
 		tw = "幻象",
 	},

@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Comerciable",
 		mx = "Comerciable",
 		fr = "Échangeable",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		it = "Scambiabile",	-- TODO: verify it.
+		pt = "Negociável",	-- TODO: verify it.
+		ru = "Можно передать",	-- TODO: verify it.
+		ko = "거래 가능",	-- TODO: verify it.
 		cn = "可交易",
 		tw = "可交易",
 	},

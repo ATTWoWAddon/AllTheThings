@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Click to put it in the chat box.",
-		-- TODO: de = "",
+		de = "Klicken, um ihn in das Chatfenster einzufügen.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Cliquer pour l'insérer dans la zone de discussion.",	-- TODO: verify it.
+		it = "Clicca per inserirlo nella chat.",	-- TODO: verify it.
+		pt = "Clique para colocar no chat.",	-- TODO: verify it.
+		ru = "Нажмите, чтобы вставить в чат.",	-- TODO: verify it.
+		ko = "클릭하면 대화창에 입력합니다.",	-- TODO: verify it.
 		cn = "点击将其放入聊天框。",
 		-- TODO: tw = "",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "End:",
-		-- TODO: de = "",
+		de = "Ende:",	-- TODO: verify it.
 		es = "Fin:",
 		mx = "Fin:",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Fin :",	-- TODO: verify it.
+		it = "Fine:",	-- TODO: verify it.
+		pt = "Fim:",	-- TODO: verify it.
 		ru = "Конец:",
-		-- TODO: ko = "",
+		ko = "종료:",	-- TODO: verify it.
 		cn = "结束：",
 		tw = "結束:",
 	},

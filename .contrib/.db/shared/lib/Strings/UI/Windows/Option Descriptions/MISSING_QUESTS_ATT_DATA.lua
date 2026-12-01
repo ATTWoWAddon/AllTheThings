@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "ATT Data:",
-		-- TODO: de = "",
+		de = "ATT-Daten:",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Données ATT :",	-- TODO: verify it.
+		it = "Dati ATT:",	-- TODO: verify it.
+		ko = "ATT 데이터:",	-- TODO: verify it.
+		pt = "Dados do ATT:",	-- TODO: verify it.
+		ru = "Данные ATT:",	-- TODO: verify it.
 		cn = "ATT 数据：",
 		tw = "ATT 資料：",
 	},

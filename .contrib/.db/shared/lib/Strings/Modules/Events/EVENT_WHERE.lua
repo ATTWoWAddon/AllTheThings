@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Where:",
-		-- TODO: de = "",
+		de = "Wo:",	-- TODO: verify it.
 		es = "Dónde:",
 		mx = "Dónde:",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Où :",	-- TODO: verify it.
+		it = "Dove:",	-- TODO: verify it.
+		pt = "Onde:",	-- TODO: verify it.
 		ru = "Когда:",
-		-- TODO: ko = "",
+		ko = "장소:",	-- TODO: verify it.
 		cn = "地点：",
 		tw = "地點:",
 	},

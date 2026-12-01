@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Profile \"%s\": press Ctrl+C to copy",
-		-- TODO: de = "",
+		de = "Profil \"%s\": Strg+C zum Kopieren drücken",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Profil \"%s\" : appuyez sur Ctrl+C pour copier",	-- TODO: verify it.
+		it = "Profilo \"%s\": premi Ctrl+C per copiare",	-- TODO: verify it.
+		pt = "Perfil \"%s\": pressione Ctrl+C para copiar",	-- TODO: verify it.
+		ru = "Профиль \"%s\": нажмите Ctrl+C, чтобы скопировать",	-- TODO: verify it.
+		ko = "프로필 \"%s\": Ctrl+C를 눌러 복사하세요",	-- TODO: verify it.
 		cn = "配置文件“%s”：按 Ctrl+C 复制",
 		-- TODO: tw = "",
 	},

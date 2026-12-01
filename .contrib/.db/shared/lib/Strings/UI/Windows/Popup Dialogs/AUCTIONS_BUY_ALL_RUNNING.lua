@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Buy All is already running.",
-		-- TODO: de = "",
+		de = "„Alle kaufen“ läuft bereits.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Tout acheter est déjà en cours.",	-- TODO: verify it.
+		it = "Compra tutto è già in esecuzione.",	-- TODO: verify it.
+		ko = "모두 구매가 이미 실행 중입니다.",	-- TODO: verify it.
+		pt = "Comprar Tudo já está em execução.",	-- TODO: verify it.
+		ru = "«Купить всё» уже выполняется.",	-- TODO: verify it.
 		cn = "“全部购买”已在运行。",
 		-- TODO: tw = "",
 	},

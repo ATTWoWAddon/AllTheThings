@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Crea un perfil vacío para usarlo en el Personaje actual",
 		mx = "Crea un perfil vacío para usarlo en el Personaje actual",
 		fr = "Créer un nouveau profil qui sera utilisé par le personnage actuel.",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Crea un profilo vuoto da usare per il personaggio attuale",	-- TODO: verify it.
+		pt = "Criar um Perfil em branco para ser usado pelo Personagem atual",	-- TODO: verify it.
 		ru = "Создать пустой Профиль для использования текущим персонажем",
-		-- TODO: ko = "",
+		ko = "현재 캐릭터가 사용할 빈 프로필을 만듭니다",	-- TODO: verify it.
 		cn = "为当前角色创建一个空白配置文件",
 		tw = "為當前角色創建一個空白設定檔",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Jewelry",
-		-- TODO: de = "",
+		de = "Schmuck",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Bijoux",	-- TODO: verify it.
+		it = "Gioielli",	-- TODO: verify it.
+		pt = "Joias",	-- TODO: verify it.
+		ru = "Украшения",	-- TODO: verify it.
+		ko = "장신구류",	-- TODO: verify it.
 		cn = "珠宝",
 		-- TODO: tw = "",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Deaths Per Character:",
-		-- TODO: de = "",
+		de = "Tode pro Charakter:",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Morts par personnage :",	-- TODO: verify it.
+		it = "Morti per personaggio:",	-- TODO: verify it.
+		ko = "캐릭터별 죽음:",	-- TODO: verify it.
+		pt = "Mortes por Personagem:",	-- TODO: verify it.
+		ru = "Смертей на персонажа:",	-- TODO: verify it.
 		cn = "各角色死亡次数：",
 		tw = "各角色死亡次數：",
 	},

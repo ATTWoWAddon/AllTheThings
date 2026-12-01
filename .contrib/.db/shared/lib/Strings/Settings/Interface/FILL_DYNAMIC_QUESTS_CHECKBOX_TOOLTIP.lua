@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Enable this option if you want to allow Items/Currencies which are used to purchase collectible Things to be filled with those purchases when under automatically-populated Quests.\n\nFor example, this will cause the [World Quests] window to behave like the minilist rather than the Main list regarding Cost display.\nNote that in most cases, this will drastically increase the apparent content within the window.",
-		-- TODO: de = "",
+		de = "Aktiviere diese Option, wenn Gegenstände/Währungen, mit denen sammelbare Dinge gekauft werden, unter automatisch erzeugten Quests mit diesen Käufen gefüllt werden sollen.\n\nDadurch verhält sich z. B. das Fenster [Weltquests] bei der Kostenanzeige wie die Mini Liste statt wie die Hauptliste.\nBeachte, dass dies in den meisten Fällen den sichtbaren Inhalt des Fensters drastisch erhöht.",	-- TODO: verify it.
 		es = "Activa esta opción si quieres permitir objetos/divisas que son usadas para coleccionar cosas se rellenen con esas compras cuando estás en misiones dinámicas.\n\nPor ejemplo, esto causa que la ventana de [Misiones de mundo] actúe como una Mini Lista en vez de actuar como una lista principal en cuento a mostrar el Coste.\nTen en cuenta que esto aumenta drásticamente la cantidad de contenido que aparece en la ventana.",
 		mx = "Activa esta opción si quieres permitir objetos/divisas que son usadas para coleccionar cosas se rellenen con esas compras cuando estás en misiones dinámicas.\n\nPor ejemplo, esto causa que la ventana de [Misiones de mundo] actúe como una Mini Lista en vez de actuar como una lista principal en cuento a mostrar el Coste.\nTen en cuenta que esto aumenta drásticamente la cantidad de contenido que aparece en la ventana.",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Activez cette option si vous voulez que les objets/monnaies servant à acheter des choses à collectionner soient remplis avec ces achats sous les quêtes générées automatiquement.\n\nPar exemple, la fenêtre [Expéditions] se comportera comme la mini-liste plutôt que comme la liste principale pour l'affichage des coûts.\nNotez que dans la plupart des cas, cela augmente fortement le contenu visible dans la fenêtre.",	-- TODO: verify it.
+		it = "Attiva questa opzione se vuoi che gli oggetti/valute usati per acquistare Cose collezionabili vengano riempiti con quegli acquisti sotto le missioni generate automaticamente.\n\nAd esempio, la finestra [Missioni mondiali] si comporterà come la mini lista invece che come la lista principale per quanto riguarda la visualizzazione dei costi.\nNota che nella maggior parte dei casi questo aumenterà molto il contenuto visibile nella finestra.",	-- TODO: verify it.
+		pt = "Ative esta opção se quiser permitir que Itens/Moedas usados para comprar Coisas colecionáveis sejam preenchidos com essas compras quando estiverem sob Missões preenchidas automaticamente.\n\nPor exemplo, isso fará a janela [Missões Mundiais] se comportar como a minilista em vez da Lista Principal quanto à exibição de Custo.\nNote que, na maioria dos casos, isso aumentará drasticamente o conteúdo aparente na janela.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите считать валюту/предметы, которые можно использовать для получения собираемых Штучек, тоже считать собираемыми в наградах Заданий.",
-		-- TODO: ko = "",
+		ko = "자동으로 채워지는 퀘스트 아래에서, 수집 가능한 항목 구매에 쓰이는 아이템/화폐를 해당 구매 품목으로 채우려면 이 옵션을 활성화하세요.\n\n예를 들어 [전역 퀘스트] 창이 비용 표시에서 주 목록이 아니라 미니 목록처럼 동작하게 됩니다.\n대부분의 경우 창에 보이는 내용이 크게 늘어납니다.",	-- TODO: verify it.
 		cn = "如果您想让用于购买收藏品的物品/货币被视为收藏品并显示在动态填充的任务下，请启用此选项。 ",
 		tw = "如果您想讓用於購買收藏品的物品/貨幣被視為收藏品並顯示在動態填充的任務下，請啟用此選項。 ",
 	},

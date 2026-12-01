@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Automatically Plot Waypoints",
-		-- TODO: de = "",
+		de = "Wegpunkte automatisch setzen",	-- TODO: verify it.
 		es = "Pon puntos de referencia automáticamente",
 		mx = "Pon puntos de referencia automáticamente",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Placer automatiquement des points de repère",	-- TODO: verify it.
+		it = "Imposta automaticamente i waypoint",	-- TODO: verify it.
+		pt = "Marcar Pontos de Referência Automaticamente",	-- TODO: verify it.
 		ru = "Автоматически устанавливать точки маршрута",
-		-- TODO: ko = "",
+		ko = "자동으로 경유지 표시",	-- TODO: verify it.
 		cn = "自动绘制路径点",
 		tw = "自動繪製路線點",
 	},

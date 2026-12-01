@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Class Specific Things",
-		-- TODO: de = "",
+		de = "Klassenspezifische Dinge",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Éléments propres aux classes",	-- TODO: verify it.
+		it = "Elementi specifici di classe",	-- TODO: verify it.
+		ko = "직업 전용 항목",	-- TODO: verify it.
+		pt = "Coisas Específicas de Classe",	-- TODO: verify it.
+		ru = "Классовые штучки",	-- TODO: verify it.
 		cn = "职业专属内容",
 		tw = "職業專屬內容",
 	},

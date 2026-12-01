@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Expansion ID",
-		-- TODO: de = "",
+		de = "Erweiterungs-ID",	-- TODO: verify it.
 		es = "Expansión ID",
 		mx = "ID de Expansión",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID d'extension",	-- TODO: verify it.
+		it = "ID espansione",	-- TODO: verify it.
+		pt = "ID da Expansão",	-- TODO: verify it.
+		ru = "ID дополнения",	-- TODO: verify it.
+		ko = "확장팩 ID",	-- TODO: verify it.
 		cn = "资料片 ID",
 		tw = "資料片 ID",
 	},

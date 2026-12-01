@@ -5,14 +5,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Account ",
-		-- TODO: de = "",
+		de = "Account ",	-- TODO: verify it.
 		es = "Cuenta ",
 		mx = "Cuenta ",
 		fr = "Compte ",
-		-- TODO: it = "",
+		it = "Account ",	-- TODO: verify it.
 		pt = "Conta ",
 		ru = "Учётная Запись ",
-		-- TODO: ko = "",
+		ko = "계정 ",	-- TODO: verify it.
 		cn = "帐号 ",
 		tw = "帳號 ",
 	},

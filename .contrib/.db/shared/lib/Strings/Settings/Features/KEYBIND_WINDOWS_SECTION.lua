@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Window Keybindings",
-		-- TODO: de = "",
+		de = "Fenster-Tastenbelegungen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Raccourcis des fenêtres",	-- TODO: verify it.
+		it = "Tasti delle finestre",	-- TODO: verify it.
+		pt = "Teclas de Atalho das Janelas",	-- TODO: verify it.
+		ru = "Клавиши окон",	-- TODO: verify it.
+		ko = "창 단축키",	-- TODO: verify it.
 		cn = "窗口快捷键",
 		-- TODO: tw = "",
 	},

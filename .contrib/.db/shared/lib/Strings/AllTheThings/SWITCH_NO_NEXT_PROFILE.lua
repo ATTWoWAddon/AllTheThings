@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "No next profile to switch to.",
-		-- TODO: de = "",
+		de = "Kein nächstes Profil zum Wechseln vorhanden.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Aucun profil suivant vers lequel basculer.",	-- TODO: verify it.
+		it = "Nessun profilo successivo a cui passare.",	-- TODO: verify it.
+		pt = "Não há próximo perfil para trocar.",	-- TODO: verify it.
+		ru = "Нет следующего профиля для переключения.",	-- TODO: verify it.
+		ko = "전환할 다음 프로필이 없습니다.",	-- TODO: verify it.
 		cn = "没有可切换的下一个配置文件。",
 		tw = "沒有可切換的下一個設定檔。",
 	},

@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "+Mejoras",
 		mx = "+Mejoras",
 		fr = "+ Améliorations",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "+Miglioramenti",	-- TODO: verify it.
+		pt = "+Aprimoramentos",	-- TODO: verify it.
 		ru = "+Улучшения",
-		-- TODO: ko = "",
+		ko = "+강화",	-- TODO: verify it.
 		cn = "+升级",
 		tw = "+升級",
 	},

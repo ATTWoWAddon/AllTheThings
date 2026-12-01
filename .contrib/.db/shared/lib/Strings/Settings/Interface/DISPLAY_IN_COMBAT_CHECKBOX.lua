@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "En combate",
 		mx = "En combate",
 		fr = "En combat",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "In combattimento",	-- TODO: verify it.
+		pt = "Em Combate",	-- TODO: verify it.
 		ru = "В Бою",
-		-- TODO: ko = "",
+		ko = "전투 중",	-- TODO: verify it.
 		cn = "在战斗中",
 		tw = "在戰鬥中",
 	},

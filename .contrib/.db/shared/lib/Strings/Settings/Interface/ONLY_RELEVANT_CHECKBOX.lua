@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Only Relevant",
-		-- TODO: de = "",
+		de = "Nur relevante",	-- TODO: verify it.
 		es = "Sólo relevante",
 		mx = "Sólo relevante",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Seulement pertinentes",	-- TODO: verify it.
+		it = "Solo pertinenti",	-- TODO: verify it.
+		pt = "Apenas Relevantes",	-- TODO: verify it.
 		ru = "Только Уместные",
-		-- TODO: ko = "",
+		ko = "관련된 것만",	-- TODO: verify it.
 		cn = "仅相关",
 		tw = "僅相關",
 	},

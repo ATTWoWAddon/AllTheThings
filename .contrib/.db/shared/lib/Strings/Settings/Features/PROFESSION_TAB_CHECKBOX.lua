@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Show the Profession List Tab",
-		-- TODO: de = "",
+		de = "Reiter für die Berufsliste anzeigen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Afficher l'onglet de la liste des métiers",	-- TODO: verify it.
+		it = "Mostra la scheda della Lista Professioni",	-- TODO: verify it.
+		pt = "Mostrar a Aba da Lista de Profissões",	-- TODO: verify it.
+		ru = "Показывать вкладку Списка Профессий",	-- TODO: verify it.
+		ko = "전문 기술 목록 탭 표시",	-- TODO: verify it.
 		cn = "显示专业列表标签页",
 		-- TODO: tw = "",
 	},

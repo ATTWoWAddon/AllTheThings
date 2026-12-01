@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "LINKED ACCOUNT: %s\n \nAre you sure you want to delete this?",
-		-- TODO: de = "",
+		de = "VERKNÜPFTER ACCOUNT: %s\n \nWirklich löschen?",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "COMPTE LIÉ : %s\n \nVoulez-vous vraiment supprimer ceci ?",	-- TODO: verify it.
+		it = "ACCOUNT COLLEGATO: %s\n \nVuoi davvero eliminarlo?",	-- TODO: verify it.
+		ko = "연결된 계정: %s\n \n정말 삭제하시겠습니까?",	-- TODO: verify it.
+		pt = "CONTA VINCULADA: %s\n \nTem certeza de que deseja excluir isto?",	-- TODO: verify it.
+		ru = "СВЯЗАННЫЙ АККАУНТ: %s\n \nВы уверены, что хотите удалить это?",	-- TODO: verify it.
 		cn = "已关联账号：%s\n \n确定要删除吗？",
 		tw = "已連結帳號：%s\n \n確定要刪除此連結嗎？",
 	},

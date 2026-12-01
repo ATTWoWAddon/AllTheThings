@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Updates Paused",
-		-- TODO: de = "",
+		de = "Aktualisierungen pausiert",	-- TODO: verify it.
 		es = "Actualizaciones pausadas",
 		mx = "Actualizaciones pausadas",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Mises à jour en pause",	-- TODO: verify it.
+		it = "Aggiornamenti in pausa",	-- TODO: verify it.
+		pt = "Atualizações Pausadas",	-- TODO: verify it.
 		ru = "Обновления приостановлены",
-		-- TODO: ko = "",
+		ko = "업데이트 일시 중지됨",	-- TODO: verify it.
 		cn = "更新已暂停",
 		tw = "更新已暫停",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Select a new loot threshold.",
-		-- TODO: de = "",
+		de = "Eine neue Plündergrenze auswählen.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Sélectionnez un nouveau seuil de butin.",	-- TODO: verify it.
+		it = "Seleziona una nuova soglia del bottino.",	-- TODO: verify it.
+		ko = "새 획득 기준 등급을 선택하세요.",	-- TODO: verify it.
+		pt = "Selecione um novo limite de saque.",	-- TODO: verify it.
+		ru = "Выберите новый порог добычи.",	-- TODO: verify it.
 		cn = "选择新的拾取门槛。",
 		tw = "選擇新的拾取門檻。",
 	},

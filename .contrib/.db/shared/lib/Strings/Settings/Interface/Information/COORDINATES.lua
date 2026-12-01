@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Coordenadas",
 		mx = "Coordenadas",
 		fr = "Coordonnées",
-		-- TODO: it = "",
+		it = "Coordinate",	-- TODO: verify it.
 		pt = "Coordenadas",
 		ru = "Координаты",
-		-- TODO: ko = "",
+		ko = "좌표",	-- TODO: verify it.
 		cn = "坐标",
 		tw = "座標",
 	},

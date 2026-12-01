@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Filters",
-		-- TODO: de = "",
+		de = "Filter",	-- TODO: verify it.
 		es = "Filtros",
 		mx = "Filtros",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Filtres",	-- TODO: verify it.
+		it = "Filtri",	-- TODO: verify it.
+		pt = "Filtros",	-- TODO: verify it.
 		ru = "Фильтры",
-		-- TODO: ko = "",
+		ko = "필터",	-- TODO: verify it.
 		cn = "过滤器",
 		tw = "篩選器",
 	},

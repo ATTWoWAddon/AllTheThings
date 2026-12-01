@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Recipes: Herbalism",
-		-- TODO: de = "",
+		de = "Rezepte: Kräuterkunde",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Recettes : Herboristerie",	-- TODO: verify it.
+		it = "Ricette: Erbalismo",	-- TODO: verify it.
+		ko = "제조법: 약초채집",	-- TODO: verify it.
+		pt = "Receitas: Herborismo",	-- TODO: verify it.
+		ru = "Рецепты: Травничество",	-- TODO: verify it.
 		cn = "配方：草药学",
 		tw = "配方：草藥學",
 	},

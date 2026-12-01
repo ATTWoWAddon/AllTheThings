@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Status Icons Legend",
-		-- TODO: de = "",
+		de = "Legende der Statussymbole",	-- TODO: verify it.
 		es = "Leyenda de iconos",
 		mx = "Mensaje del icono",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Légende des icônes d'état",	-- TODO: verify it.
+		it = "Legenda delle icone di stato",	-- TODO: verify it.
+		pt = "Legenda de Ícones de Status",	-- TODO: verify it.
 		ru = "Аннотация иконок",
-		-- TODO: ko = "",
+		ko = "상태 아이콘 범례",	-- TODO: verify it.
 		cn = "图标图例",
 		tw = "圖標圖例",
 	},

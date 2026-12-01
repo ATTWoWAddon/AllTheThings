@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Quest Vollendet",
 		es = "Misión completada",
 		mx = "Misión completada",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Quête terminée",	-- TODO: verify it.
+		it = "Missione completata",	-- TODO: verify it.
+		pt = "Missão Concluída",	-- TODO: verify it.
 		ru = "Выполненное Задание",
-		-- TODO: ko = "",
+		ko = "완료한 퀘스트",	-- TODO: verify it.
 		cn = "已完成任务",
 		tw = "已完成任務",
 	},

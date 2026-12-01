@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Race ID",
-		-- TODO: de = "",
+		de = "Volk-ID",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID de race",	-- TODO: verify it.
+		it = "ID razza",	-- TODO: verify it.
+		pt = "ID da Raça",	-- TODO: verify it.
+		ru = "ID расы",	-- TODO: verify it.
+		ko = "종족 ID",	-- TODO: verify it.
 		cn = "种族 ID",
 		tw = "種族 ID",
 	},

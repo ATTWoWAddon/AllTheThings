@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Lists the settings which you changed from ATT's defaults.",
-		-- TODO: de = "",
+		de = "Listet die Einstellungen auf, die du gegenüber den Standardwerten von ATT geändert hast.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Liste les paramètres que vous avez modifiés par rapport aux valeurs par défaut d'ATT.",	-- TODO: verify it.
+		it = "Elenca le impostazioni che hai modificato rispetto ai valori predefiniti di ATT.",	-- TODO: verify it.
+		pt = "Lista as configurações que você alterou em relação aos padrões do ATT.",	-- TODO: verify it.
+		ru = "Список настроек, которые Вы изменили относительно стандартных настроек ATT.",	-- TODO: verify it.
+		ko = "ATT 기본값에서 변경한 설정을 나열합니다.",	-- TODO: verify it.
 		cn = "列出你从 ATT 默认值更改过的设置。",
 		-- TODO: tw = "",
 	},

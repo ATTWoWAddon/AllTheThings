@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Contiene:",
 		mx = "Contiene:",
 		fr = "Contient :",
-		-- TODO: it = "",
+		it = "Contiene:",	-- TODO: verify it.
 		pt = "Contém:",
 		ru = "Содержит:",
-		-- TODO: ko = "",
+		ko = "포함:",	-- TODO: verify it.
 		cn = "包含：",
 		tw = "包含：",
 	},

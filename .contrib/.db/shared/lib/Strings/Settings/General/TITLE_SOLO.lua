@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Alleine ",
 		es = "Solo ",
 		mx = "Solo ",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Solo ",	-- TODO: verify it.
+		it = "Solo ",	-- TODO: verify it.
+		pt = "Solo ",	-- TODO: verify it.
 		ru = "Соло ",
-		-- TODO: ko = "",
+		ko = "솔로 ",	-- TODO: verify it.
 		cn = "个人 ",
 		tw = "單人 ",
 	},

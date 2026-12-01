@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "%s / %s Chunks",
-		-- TODO: de = "",
+		de = "%s / %s Teile",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "%s / %s fragments",	-- TODO: verify it.
+		it = "%s / %s blocchi",	-- TODO: verify it.
+		ko = "%s / %s 블록",	-- TODO: verify it.
+		pt = "%s / %s Blocos",	-- TODO: verify it.
+		ru = "%s / %s частей",	-- TODO: verify it.
 		cn = "%s / %s 数据块",
 		tw = "%s / %s 個區塊",
 	},

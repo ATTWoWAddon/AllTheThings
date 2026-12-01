@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Klassen",
 		es = "Clases",
 		mx = "Clases",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Classes",	-- TODO: verify it.
+		it = "Classi",	-- TODO: verify it.
+		pt = "Classes",	-- TODO: verify it.
 		ru = "Классы",
-		-- TODO: ko = "",
+		ko = "직업",	-- TODO: verify it.
 		cn = "职业",
 		tw = "職業",
 	},

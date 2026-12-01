@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Original Source",
-		-- TODO: de = "",
+		de = "Ursprüngliche Quelle",	-- TODO: verify it.
 		es = "Fuente original",
 		mx = "origen original",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Source d'origine",	-- TODO: verify it.
+		it = "Fonte originale",	-- TODO: verify it.
+		pt = "Origem Original",	-- TODO: verify it.
 		ru = "Оригинал",
-		-- TODO: ko = "",
+		ko = "원래 획득처",	-- TODO: verify it.
 		cn = "原始来源",
 		tw = "原始來源",
 	},

@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Modus",
 		es = "Modo",
 		mx = "Modo",
-		-- TODO: fr = "",
-		-- TODO: it = "",
+		fr = "Mode",	-- TODO: verify it.
+		it = "Modalità",	-- TODO: verify it.
 		pt = "Modo",
 		ru = "Режим",
-		-- TODO: ko = "",
+		ko = "모드",	-- TODO: verify it.
 		cn = "模式",
 		tw = "模式",
 	},

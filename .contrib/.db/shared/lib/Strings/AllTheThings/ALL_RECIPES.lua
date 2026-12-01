@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "All Recipes",
-		-- TODO: de = "",
+		de = "Alle Rezepte",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Toutes les recettes",	-- TODO: verify it.
+		it = "Tutte le ricette",	-- TODO: verify it.
+		pt = "Todas as Receitas",	-- TODO: verify it.
 		ru = "Все Рецепты",
-		-- TODO: ko = "",
+		ko = "모든 제조법",	-- TODO: verify it.
 		cn = "所有配方",
 		tw = "所有配方",
 	},

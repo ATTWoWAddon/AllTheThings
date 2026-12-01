@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Disable this option to hide items that are listed as \"Not Available in Personal Loot\" for quests.\n\nThis is useful for tracking items that your class can't use in World Drops, but still marking quests as completed.\n\nSome items can be marked incorrectly: this setting WILL hide items that you can obtain!",
-		-- TODO: de = "",
+		de = "Diese Option deaktivieren, um Gegenstände auszublenden, die bei Quests als \"Nicht in persönlicher Beute verfügbar\" gelistet sind.\n\nDas ist nützlich, um Gegenstände zu verfolgen, die deine Klasse in Weltdrops nicht verwenden kann, Quests aber trotzdem als abgeschlossen zu markieren.\n\nManche Gegenstände können falsch markiert sein: Diese Einstellung WIRD Gegenstände ausblenden, die du erhalten kannst!",	-- TODO: verify it.
 		es = "Desactiva esta opción para esconder objetos marcados como \"No disponible en Botín Personal\" en misiones.\n\nEsto es útil para rastrear objetos que tu clase no puede usar de Botín de mundo, pero marcando las misiones como completadas.\n\nAlgunos objetos pueden marcarse incorrectamente: este ajuste ESCONDERÁ objetos que puedes obtener!",
 		mx = "Desactiva esta opción para esconder objetos marcados como \"No disponible en Botín Personal\" en misiones.\n\nEsto es útil para rastrear objetos que tu clase no puede usar de Botín de mundo, pero marcando las misiones como completadas.\n\nAlgunos objetos pueden marcarse incorrectamente: este ajuste ESCONDERÁ objetos que puedes obtener!",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Désactiver cette option pour masquer les objets indiqués comme \"Non disponible en butin personnel\" pour les quêtes.\n\nC'est utile pour suivre les objets que votre classe ne peut pas utiliser dans les butins du monde, tout en marquant les quêtes comme terminées.\n\nCertains objets peuvent être mal marqués : ce paramètre MASQUERA des objets que vous pouvez obtenir !",	-- TODO: verify it.
+		it = "Disattiva questa opzione per nascondere gli oggetti indicati come \"Non disponibile nel bottino personale\" per le missioni.\n\nÈ utile per tracciare gli oggetti che la tua classe non può usare nei bottini del mondo, segnando comunque le missioni come completate.\n\nAlcuni oggetti possono essere segnati in modo errato: questa impostazione NASCONDERÀ oggetti che puoi ottenere!",	-- TODO: verify it.
+		pt = "Desative esta opção para ocultar itens listados como \"Não disponível no saque pessoal\" em missões.\n\nIsso é útil para rastrear itens que sua classe não pode usar em Saques do Mundo, mas ainda marcar as missões como concluídas.\n\nAlguns itens podem estar marcados incorretamente: esta configuração VAI ocultar itens que você pode obter!",	-- TODO: verify it.
 		ru = "Выключите данную опцию, что спрятать вещи, которые являются \"Недоступными в Персональном Луте\" в заданиях.\n\nУдобно для отслеживания вещей, которые Ваш класс не может получить в Мировых Дропах, но в то же время помечая задания как выполненные.\n\nНекоторые вещи могут быть помечены неверно: данная настройка СПРЯЧЕТ часть вещей, которые вы можете получить!",
-		-- TODO: ko = "",
+		ko = "퀘스트에서 \"개인 전리품으로 획득 불가\"로 표시된 아이템을 숨기려면 이 옵션을 비활성화하세요.\n\n직업이 사용할 수 없는 월드 드랍 아이템을 추적하면서도 퀘스트는 완료로 표시하고 싶을 때 유용합니다.\n\n일부 아이템은 잘못 표시될 수 있습니다: 이 설정은 획득 가능한 아이템도 숨깁니다!",	-- TODO: verify it.
 		cn = "禁用此选项可隐藏任务中列为“在个人拾取中不可用”的物品。\n\n这对于追踪您的职业无法在世界掉落中使用的物品很有用，但仍会将任务标记为已完成。\n\n某些物品可能被错误标记：此设置将隐藏您可以获得的物品！",
 		tw = "停用此選項可隱藏任務中列為“在個人拾取中不可用”的物品。\n\n這對於追蹤您的職業無法在世界掉落中使用的物品很有用，但仍會將任務標記為已完成。\n\n某些物品可能被錯誤標記：此設定將隱藏您可以獲得的物品！",
 	},

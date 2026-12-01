@@ -8,10 +8,10 @@ createLocalizationString({
 		es = " (Sólo Principal)",
 		mx = " (Sólo Principal)",
 		fr = " (Joueur principal seulement)",
-		-- TODO: it = "",
+		it = " (Solo personaggio principale)",	-- TODO: verify it.
 		pt = " (Apenas main)",
 		ru = " (Основной Персонаж)",
-		-- TODO: ko = "",
+		ko = " (본캐 전용)",	-- TODO: verify it.
 		cn = " （仅主要）",
 		tw = " （僅主要）",
 	},

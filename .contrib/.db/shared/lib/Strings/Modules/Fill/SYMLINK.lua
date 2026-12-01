@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Sym-Link",
-		-- TODO: de = "",
+		de = "Symlink",	-- TODO: verify it.
 		es = "Enlace simbólico",
 		mx = "Enlace simbólico",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Lien symbolique",	-- TODO: verify it.
+		it = "Symlink",	-- TODO: verify it.
+		pt = "Sym-Link",	-- TODO: verify it.
 		ru = "Симлинк",
-		-- TODO: ko = "",
+		ko = "심볼릭 링크",	-- TODO: verify it.
 		cn = "符号链接",
 		tw = "符號連結",
 	},

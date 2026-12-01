@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Automated Content",
-		-- TODO: de = "",
+		de = "Automatisierte Inhalte",	-- TODO: verify it.
 		es = "Contenido automatizado",
 		mx = "Contenido automatizado",
 		fr = "Contenu automatique",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Contenuti automatici",	-- TODO: verify it.
+		pt = "Conteúdo Automatizado",	-- TODO: verify it.
 		ru = "Автоматический контент",
-		-- TODO: ko = "",
+		ko = "자동 분류 콘텐츠",	-- TODO: verify it.
 		cn = "自动化内容",
 		tw = "自動化內容",
 	},

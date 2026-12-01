@@ -7,10 +7,10 @@ createLocalizationString({
 		de = "Einzigartig ",
 		es = "Único ",
 		mx = "Única ",
-		-- TODO: it = "",
+		it = "Unica ",	-- TODO: verify it.
 		pt = "Única ",
 		ru = "Уникальный ",
-		-- TODO: ko = "",
+		ko = "고유 ",	-- TODO: verify it.
 		cn = "独特外观 ",
 		tw = "獨特外觀 ",
 	},

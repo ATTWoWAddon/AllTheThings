@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Simplify Zone Drops",
-		-- TODO: de = "",
+		de = "Zonenbeute vereinfachen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Simplifier les butins de zone",	-- TODO: verify it.
+		it = "Semplifica bottini della zona",	-- TODO: verify it.
+		pt = "Simplificar Saques da Zona",	-- TODO: verify it.
+		ru = "Упростить добычу в зоне",	-- TODO: verify it.
+		ko = "지역 드랍 간소화",	-- TODO: verify it.
 		cn = "简化地区掉落",
 		tw = "簡化地區掉落",
 	},

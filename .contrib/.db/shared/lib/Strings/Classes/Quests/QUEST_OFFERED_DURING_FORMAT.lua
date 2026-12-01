@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Quest '%s' %s is only offered during '%s' %s. Accept it when it is offered.",
-		-- TODO: de = "",
+		de = "Quest '%s' %s wird nur während '%s' %s angeboten. Nehmt sie an, wenn sie angeboten wird.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "La quête '%s' %s n’est proposée que pendant '%s' %s. Acceptez-la lorsqu’elle est proposée.",	-- TODO: verify it.
+		it = "La missione '%s' %s viene offerta solo durante '%s' %s. Accettala quando viene offerta.",	-- TODO: verify it.
+		pt = "A missão '%s' %s só é oferecida durante '%s' %s. Aceite-a quando ela for oferecida.",	-- TODO: verify it.
+		ru = "Задание '%s' %s предлагается только во время '%s' %s. Примите его, когда оно будет доступно.",	-- TODO: verify it.
+		ko = "'%s' %s 퀘스트는 '%s' %s 기간에만 제공됩니다. 제공될 때 수락하세요.",	-- TODO: verify it.
 		-- TODO: cn = "",
 		-- TODO: tw = "",
 	},

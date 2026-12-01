@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Zeig gesammelte Dinge",
 		es = "Muestra las cosas coleccionadas",
 		mx = "Muestra las cosas coleccionadas",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Afficher les Choses collectées",	-- TODO: verify it.
+		it = "Mostra Cose collezionate",	-- TODO: verify it.
+		pt = "Mostrar Coisas Coletadas",	-- TODO: verify it.
 		ru = "Показать Собранные Штучки",
-		-- TODO: ko = "",
+		ko = "수집한 항목 표시",	-- TODO: verify it.
 		cn = "显示已收藏事物",
 		tw = "顯示已收藏事物",
 	},

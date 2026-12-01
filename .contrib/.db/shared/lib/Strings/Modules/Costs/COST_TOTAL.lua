@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Total Cost",
-		-- TODO: de = "",
+		de = "Gesamtkosten",	-- TODO: verify it.
 		es = "Coste total",
 		mx = "Costo total",
-		-- TODO: fr = "",
-		-- TODO: it = "",
+		fr = "Coût total",	-- TODO: verify it.
+		it = "Costo totale",	-- TODO: verify it.
 		pt = "Custo total",
 		ru = "Полная Стоимость",
-		-- TODO: ko = "",
+		ko = "총 비용",	-- TODO: verify it.
 		cn = "总花费",
 		tw = "總花費",
 	},

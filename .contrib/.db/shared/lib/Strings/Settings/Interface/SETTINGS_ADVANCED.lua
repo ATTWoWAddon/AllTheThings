@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Advanced Options",
-		-- TODO: de = "",
+		de = "Erweiterte Optionen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Options avancées",	-- TODO: verify it.
+		it = "Opzioni avanzate",	-- TODO: verify it.
+		pt = "Opções Avançadas",	-- TODO: verify it.
+		ru = "Расширенные настройки",	-- TODO: verify it.
+		ko = "고급 설정",	-- TODO: verify it.
 		cn = "高级选项",
 		-- TODO: tw = "",
 	},

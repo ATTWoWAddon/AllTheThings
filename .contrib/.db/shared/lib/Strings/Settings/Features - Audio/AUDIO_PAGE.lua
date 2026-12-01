@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Audio",
-		-- TODO: de = "",
+		de = "Audio",	-- TODO: verify it.
 		es = "Audio",
 		mx = "Audio",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Audio",	-- TODO: verify it.
+		it = "Audio",	-- TODO: verify it.
+		pt = "Áudio",	-- TODO: verify it.
 		ru = "Аудио",
-		-- TODO: ko = "",
+		ko = "오디오",	-- TODO: verify it.
 		cn = "声音",
 		tw = "聲音",
 	},

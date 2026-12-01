@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Instance ID",
-		-- TODO: de = "",
+		de = "Instanz-ID",	-- TODO: verify it.
 		es = "Mazmorra ID",
 		mx = "ID de Calabozo",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID d'instance",	-- TODO: verify it.
+		it = "ID istanza",	-- TODO: verify it.
+		pt = "ID da Instância",	-- TODO: verify it.
+		ru = "ID подземелья",	-- TODO: verify it.
+		ko = "인스턴스 ID",	-- TODO: verify it.
 		cn = "副本 ID",
 		tw = "副本 ID",
 	},

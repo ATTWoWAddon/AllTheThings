@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "No se encontraron personajes.",
 		mx = "No se encontraron personajes.",
 		fr = "Aucun personnage trouvé.",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Nessun personaggio trovato.",	-- TODO: verify it.
+		pt = "Nenhum personagem encontrado.",	-- TODO: verify it.
 		ru = "Персонажей не найдено.",
-		-- TODO: ko = "",
+		ko = "캐릭터를 찾을 수 없습니다.",	-- TODO: verify it.
 		cn = "未找到角色。",
 		tw = "找不到角色。",
 	},

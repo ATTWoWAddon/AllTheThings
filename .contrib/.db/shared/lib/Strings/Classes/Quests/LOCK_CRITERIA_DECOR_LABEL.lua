@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Known Decor",
-		-- TODO: de = "",
+		de = "Bekannte Dekoration",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: ms = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Décoration connue",	-- TODO: verify it.
+		it = "Decorazione conosciuta",	-- TODO: verify it.
+		pt = "Decoração Conhecida",	-- TODO: verify it.
+		ru = "Известный предмет обстановки",	-- TODO: verify it.
+		ko = "알고 있는 장식품",	-- TODO: verify it.
 		cn = "已知装饰",
 		tw = "已知裝飾",
 	},

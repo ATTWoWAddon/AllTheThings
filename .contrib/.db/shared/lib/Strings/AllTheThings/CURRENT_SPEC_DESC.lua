@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Si cambias tus talentos, tu especialización de despojo también cambia contigo.",
 		mx = "Si cambias tus talentos, tu especialización de botín también cambia contigo.",
 		fr = "Si vous changez de talent, votre spécialisation en matière de butin change également.",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Se cambi i talenti, la tua specializzazione bottino cambia con te.",	-- TODO: verify it.
+		pt = "Se você trocar seus talentos, sua especialização de saque muda junto.",	-- TODO: verify it.
 		ru = "Если Вы меняете Вашу Специализацию, Ваша Специализация для добычи меняется вместе с Вами.",
-		-- TODO: ko = "",
+		ko = "특성을 변경하면 전리품 전문화도 함께 변경됩니다.",	-- TODO: verify it.
 		cn = "如果你改变你的专精，你的战利品就会随之改变。",
 		tw = "如果你改變你的專精，你的戰利品就會隨之改變。",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Clear History",
-		-- TODO: de = "",
+		de = "Verlauf leeren",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Effacer l'historique",	-- TODO: verify it.
+		it = "Cancella cronologia",	-- TODO: verify it.
+		ko = "기록 지우기",	-- TODO: verify it.
+		pt = "Limpar Histórico",	-- TODO: verify it.
+		ru = "Очистить историю",	-- TODO: verify it.
 		cn = "清除历史",
 		tw = "清除歷程",
 	},

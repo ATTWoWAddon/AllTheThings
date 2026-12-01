@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "The font of ATT windows. If one of your addons includes LibSharedMedia, you can choose its fonts as well.",
-		-- TODO: de = "",
+		de = "Die Schriftart der ATT Fenster. Enthält eines deiner Addons LibSharedMedia, kannst du auch dessen Schriftarten wählen.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "La police des fenêtres d'ATT. Si l'un de vos addons inclut LibSharedMedia, vous pouvez aussi choisir ses polices.",	-- TODO: verify it.
+		it = "Il carattere delle finestre di ATT. Se uno dei tuoi addon include LibSharedMedia, puoi scegliere anche i suoi caratteri.",	-- TODO: verify it.
+		pt = "A fonte das janelas do ATT. Se algum dos seus addons incluir LibSharedMedia, você também pode escolher as fontes dele.",	-- TODO: verify it.
+		ru = "Шрифт окон ATT. Если один из Ваших аддонов включает LibSharedMedia, можно выбрать и его шрифты.",	-- TODO: verify it.
+		ko = "ATT 창의 글꼴입니다. 사용 중인 애드온에 LibSharedMedia가 포함되어 있으면 그 글꼴도 선택할 수 있습니다.",	-- TODO: verify it.
 		cn = "ATT 窗口的字体。如果你的某个插件包含 LibSharedMedia，也可以选择其中的字体。",
 		-- TODO: tw = "",
 	},

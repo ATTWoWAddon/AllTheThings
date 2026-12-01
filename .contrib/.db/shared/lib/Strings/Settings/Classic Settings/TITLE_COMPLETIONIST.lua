@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Completista ",
 		mx = "Completista ",
 		fr = "Complétionniste ",
-		-- TODO: it = "",
+		it = "Complezionista ",	-- TODO: verify it.
 		pt = "Complecionista ",
 		ru = "Коллекционер ",
-		-- TODO: ko = "",
+		ko = "완벽주의자 ",	-- TODO: verify it.
 		cn = "完美主义 ",
 		tw = "完美主義者 ",
 	},

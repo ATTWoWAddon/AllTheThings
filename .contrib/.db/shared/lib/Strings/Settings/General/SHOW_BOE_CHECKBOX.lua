@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "BoE/Warbound Items",
-		-- TODO: de = "",
+		de = "BoE/Kriegsmeutengebundene Gegenstände",	-- TODO: verify it.
 		es = "Objetos BoE/BoA",
 		mx = "Objetos LaE/LaC",
 		fr = "Objets LqE / LaC",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Oggetti BoE/Vincolati alla brigata",	-- TODO: verify it.
+		pt = "Itens Vinculados ao Equipar/Bando de Guerra",	-- TODO: verify it.
 		ru = "БоЕ/БоА Предметы",
-		-- TODO: ko = "",
+		ko = "착용 시 귀속/전투부대 귀속 아이템",	-- TODO: verify it.
 		cn = "装备绑定/战团绑定物品",
 		tw = "裝備綁定/拾取綁定物品",
 	},

@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Añadir personaje / cuenta conectado/a ",
 		mx = "Añadir personaje / cuenta conectado/a ",
 		fr = "Ajouter un personnage / compte lié",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Aggiungi personaggio / account collegato",	-- TODO: verify it.
+		pt = "Adicionar Personagem / Conta Vinculada",	-- TODO: verify it.
 		ru = "Прикрепить Персонажа / Аккаунт",
-		-- TODO: ko = "",
+		ko = "연결된 캐릭터 / 계정 추가",	-- TODO: verify it.
 		cn = "添加关联角色/帐号",
 		tw = "加入關聯角色/帳號",
 	},

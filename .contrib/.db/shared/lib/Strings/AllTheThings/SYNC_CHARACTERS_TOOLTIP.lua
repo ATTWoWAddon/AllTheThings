@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Muestra todos los personajes en tu cuenta.",
 		mx = "Muestra todos los personajes en tu cuenta.",
 		fr = "Affiche tous les personnages de votre compte.",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Mostra tutti i personaggi del tuo account.",	-- TODO: verify it.
+		pt = "Mostra todos os personagens da sua conta.",	-- TODO: verify it.
 		ru = "Здесь отображаются все персонажи на Вашей учётной записи.",
-		-- TODO: ko = "",
+		ko = "계정의 모든 캐릭터를 보여줍니다.",	-- TODO: verify it.
 		cn = "这会显示您帐号中的所有角色。",
 		tw = "這會顯示您帳號中的所有角色。",
 	},

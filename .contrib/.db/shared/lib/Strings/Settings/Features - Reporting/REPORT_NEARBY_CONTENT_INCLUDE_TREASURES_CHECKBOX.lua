@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Include Treasures",
-		-- TODO: de = "",
+		de = "Schätze einbeziehen",	-- TODO: verify it.
 		es = "Incluir Tesoros",
 		mx = "Incluir Tesoros",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Inclure les trésors",	-- TODO: verify it.
+		it = "Includi tesori",	-- TODO: verify it.
+		pt = "Incluir Tesouros",	-- TODO: verify it.
 		ru = "Включить сокровища",
-		-- TODO: ko = "",
+		ko = "보물 포함",	-- TODO: verify it.
 		cn = "包含宝藏",
 		tw = "包含寶藏",
 	},

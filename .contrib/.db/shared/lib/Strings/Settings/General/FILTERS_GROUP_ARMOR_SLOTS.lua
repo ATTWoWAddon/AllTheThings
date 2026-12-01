@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Armor Slots",
-		-- TODO: de = "",
+		de = "Rüstungsplätze",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Emplacements d'armure",	-- TODO: verify it.
+		it = "Parti dell'armatura",	-- TODO: verify it.
+		pt = "Partes da Armadura",	-- TODO: verify it.
+		ru = "Ячейки брони",	-- TODO: verify it.
+		ko = "방어구 부위",	-- TODO: verify it.
 		cn = "护甲部位",
 		-- TODO: tw = "",
 	},

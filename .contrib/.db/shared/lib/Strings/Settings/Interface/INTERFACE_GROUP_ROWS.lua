@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Rows",
-		-- TODO: de = "",
+		de = "Zeilen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Lignes",	-- TODO: verify it.
+		it = "Righe",	-- TODO: verify it.
+		pt = "Linhas",	-- TODO: verify it.
+		ru = "Строки",	-- TODO: verify it.
+		ko = "줄",	-- TODO: verify it.
 		cn = "行",
 		-- TODO: tw = "",
 	},

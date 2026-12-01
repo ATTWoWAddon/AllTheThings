@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Master Loot",
-		-- TODO: de = "",
+		de = "Plündermeister",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Responsable du butin",	-- TODO: verify it.
+		it = "Capo del bottino",	-- TODO: verify it.
+		ko = "담당자 획득",	-- TODO: verify it.
+		pt = "Mestre Saqueador",	-- TODO: verify it.
+		ru = "Ответственный за добычу",	-- TODO: verify it.
 		cn = "团长分配",
 		tw = "隊長分配",
 	},

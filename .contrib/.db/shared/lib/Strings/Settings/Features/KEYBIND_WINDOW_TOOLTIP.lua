@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "The window which this keybinding opens and closes.",
-		-- TODO: de = "",
+		de = "Das Fenster, das diese Tastenbelegung öffnet und schließt.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "La fenêtre que ce raccourci ouvre et ferme.",	-- TODO: verify it.
+		it = "La finestra che questo tasto apre e chiude.",	-- TODO: verify it.
+		pt = "A janela que este atalho abre e fecha.",	-- TODO: verify it.
+		ru = "Окно, которое открывает и закрывает эта клавиша.",	-- TODO: verify it.
+		ko = "이 단축키로 열고 닫는 창입니다.",	-- TODO: verify it.
 		cn = "此快捷键所打开和关闭的窗口。",
 		-- TODO: tw = "",
 	},

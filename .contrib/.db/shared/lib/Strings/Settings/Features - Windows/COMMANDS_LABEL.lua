@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Commands:",
-		-- TODO: de = "",
+		de = "Befehle:",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Commandes :",	-- TODO: verify it.
+		it = "Comandi:",	-- TODO: verify it.
+		pt = "Comandos:",	-- TODO: verify it.
+		ru = "Команды:",	-- TODO: verify it.
+		ko = "명령어:",	-- TODO: verify it.
 		cn = "命令：",
 		-- TODO: tw = "",
 	},

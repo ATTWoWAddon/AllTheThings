@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Spell ID",
-		-- TODO: de = "",
+		de = "Zauber-ID",	-- TODO: verify it.
 		es = "Hechizo ID",
 		mx = "ID del Hechizo",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID de sort",	-- TODO: verify it.
+		it = "ID incantesimo",	-- TODO: verify it.
+		pt = "ID do Feitiço",	-- TODO: verify it.
+		ru = "ID заклинания",	-- TODO: verify it.
+		ko = "주문 ID",	-- TODO: verify it.
 		cn = "法术 ID",
 		tw = "法術 ID",
 	},

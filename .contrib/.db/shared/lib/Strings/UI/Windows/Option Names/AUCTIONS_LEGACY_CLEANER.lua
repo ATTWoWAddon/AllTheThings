@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Legacy Cleaner",
-		-- TODO: de = "",
+		de = "Veraltet-Bereinigung",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Nettoyage des anciens objets",	-- TODO: verify it.
+		it = "Pulizia obsoleti",	-- TODO: verify it.
+		ko = "구버전 정리",	-- TODO: verify it.
+		pt = "Limpador de Legado",	-- TODO: verify it.
+		ru = "Очистка устаревшего",	-- TODO: verify it.
 		cn = "旧版内容清理",
 		tw = "舊版內容清理",
 	},

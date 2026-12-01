@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Availability",
-		-- TODO: de = "",
+		de = "Verfügbarkeit",	-- TODO: verify it.
 		es = "Disponibilidad",
 		mx = "Disponibilidad",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Disponibilité",	-- TODO: verify it.
+		it = "Disponibilità",	-- TODO: verify it.
+		pt = "Disponibilidade",	-- TODO: verify it.
 		ru = "Доступность",
-		-- TODO: ko = "",
+		ko = "획득 가능 여부",	-- TODO: verify it.
 		cn = "可用性",
 		tw = "可取得性",
 	},

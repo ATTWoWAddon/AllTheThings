@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Season of Discovery",
-		-- TODO: de = "",
+		de = "Saison der Entdeckungen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Saison de la découverte",	-- TODO: verify it.
+		it = "Stagione della Scoperta",	-- TODO: verify it.
+		ko = "발견의 시즌",	-- TODO: verify it.
+		pt = "Temporada da Descoberta",	-- TODO: verify it.
+		ru = "Сезон открытий",	-- TODO: verify it.
 		cn = "探索赛季",
 		tw = "探索賽季",
 	},

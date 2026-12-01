@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "The shape of the borders of ATT windows.",
-		-- TODO: de = "",
+		de = "Die Form der Rahmen der ATT Fenster.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "La forme des bords des fenêtres d'ATT.",	-- TODO: verify it.
+		it = "La forma dei bordi delle finestre di ATT.",	-- TODO: verify it.
+		pt = "O formato das bordas das janelas do ATT.",	-- TODO: verify it.
+		ru = "Форма рамок окон ATT.",	-- TODO: verify it.
+		ko = "ATT 창 테두리의 모양입니다.",	-- TODO: verify it.
 		cn = "ATT 窗口边框的形状。",
 		-- TODO: tw = "",
 	},

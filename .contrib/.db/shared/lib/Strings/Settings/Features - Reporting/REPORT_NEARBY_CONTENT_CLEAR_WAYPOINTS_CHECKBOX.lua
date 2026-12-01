@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Automatically Clear",
-		-- TODO: de = "",
+		de = "Automatisch entfernen",	-- TODO: verify it.
 		es = "Limpiar automáticamente",
 		mx = "Limpiar automáticamente",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Effacer automatiquement",	-- TODO: verify it.
+		it = "Cancella automaticamente",	-- TODO: verify it.
+		pt = "Limpar Automaticamente",	-- TODO: verify it.
 		ru = "Автоматически очищать",
-		-- TODO: ko = "",
+		ko = "자동으로 지우기",	-- TODO: verify it.
 		cn = "自动清除",
 		tw = "自動清除",
 	},

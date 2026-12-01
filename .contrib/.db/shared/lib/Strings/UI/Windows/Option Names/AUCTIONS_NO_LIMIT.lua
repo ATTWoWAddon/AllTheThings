@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "NO LIMIT",
-		-- TODO: de = "",
+		de = "KEIN LIMIT",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "SANS LIMITE",	-- TODO: verify it.
+		it = "NESSUN LIMITE",	-- TODO: verify it.
+		ko = "제한 없음",	-- TODO: verify it.
+		pt = "SEM LIMITE",	-- TODO: verify it.
+		ru = "БЕЗ ОГРАНИЧЕНИЙ",	-- TODO: verify it.
 		cn = "无限制",
 		tw = "不限",
 	},

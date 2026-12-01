@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Locked quests",
-		-- TODO: de = "",
+		de = "Gesperrte Quests",	-- TODO: verify it.
 		es = "Misiones bloqueadas",
 		mx = "Misiones bloqueadas",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Quêtes verrouillées",	-- TODO: verify it.
+		it = "Missioni bloccate",	-- TODO: verify it.
+		pt = "Missões bloqueadas",	-- TODO: verify it.
 		ru = "Ограниченные задания",
-		-- TODO: ko = "",
+		ko = "잠긴 퀘스트",	-- TODO: verify it.
 		cn = "锁定任务",
 		tw = "鎖定任務",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "White/Gray Transmog",
-		-- TODO: de = "",
+		de = "Weiße/graue Transmogrifikation",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Transmo blanche/grise",	-- TODO: verify it.
+		it = "Trasmogrificazione bianca/grigia",	-- TODO: verify it.
+		pt = "Transmog Branco/Cinza",	-- TODO: verify it.
+		ru = "Белые/серые модели",	-- TODO: verify it.
+		ko = "흰색/회색 형상변환",	-- TODO: verify it.
 		cn = "灰白幻化",
 		tw = "灰白塑形",
 	},

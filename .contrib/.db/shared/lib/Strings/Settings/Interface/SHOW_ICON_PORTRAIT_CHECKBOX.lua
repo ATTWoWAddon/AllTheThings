@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Icon Portraits",
-		-- TODO: de = "",
+		de = "Porträtsymbole",	-- TODO: verify it.
 		es = "Iconos de Retratos",
 		mx = "Iconos de Retratos",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Portraits en icône",	-- TODO: verify it.
+		it = "Ritratti come icone",	-- TODO: verify it.
+		pt = "Retratos como Ícones",	-- TODO: verify it.
 		ru = "Иконки портретов",
-		-- TODO: ko = "",
+		ko = "초상화 아이콘",	-- TODO: verify it.
 		cn = "图标头像",
 		tw = "圖標頭像",
 	},

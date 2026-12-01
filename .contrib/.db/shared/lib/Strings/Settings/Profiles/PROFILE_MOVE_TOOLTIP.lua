@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Move the Selected Profile in the list. The Next Profile keybind follows this order.",
-		-- TODO: de = "",
+		de = "Verschiebt das ausgewählte Profil in der Liste. Die Tastenbelegung für das nächste Profil folgt dieser Reihenfolge.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Déplace le profil sélectionné dans la liste. Le raccourci Profil suivant suit cet ordre.",	-- TODO: verify it.
+		it = "Sposta il profilo selezionato nell'elenco. Il tasto rapido Profilo successivo segue quest'ordine.",	-- TODO: verify it.
+		pt = "Move o Perfil Selecionado na lista. O atalho Próximo Perfil segue esta ordem.",	-- TODO: verify it.
+		ru = "Перемещает выбранный профиль в списке. Назначенная клавиша «Следующий профиль» следует этому порядку.",	-- TODO: verify it.
+		ko = "선택한 프로필의 목록 순서를 옮깁니다. 다음 프로필 단축키는 이 순서를 따릅니다.",	-- TODO: verify it.
 		cn = "在列表中移动选定的配置文件。“激活下一个配置文件”按键绑定会遵循此顺序。",
 		-- TODO: tw = "",
 	},

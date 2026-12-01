@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Activar Asistente de Banda ATT",
 		mx = "Activar Asistente de Banda ATT",
 		fr = "Afficher / masquer l’assistant de raid d’ATT",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Assistente incursioni",	-- TODO: verify it.
+		pt = "Assistente de Raide",	-- TODO: verify it.
 		ru = "Переключить Рейдового Помощника",
-		-- TODO: ko = "",
+		ko = "공격대 도우미",	-- TODO: verify it.
 		cn = "打开/关闭团队助手",
 		tw = "打開/關閉團隊助手",
 	},

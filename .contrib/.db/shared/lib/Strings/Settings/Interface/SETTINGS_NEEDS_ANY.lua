@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Needs one of: %s",
-		-- TODO: de = "",
+		de = "Benötigt eines von: %s",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Nécessite l'un de : %s",	-- TODO: verify it.
+		it = "Richiede uno tra: %s",	-- TODO: verify it.
+		pt = "Requer um destes: %s",	-- TODO: verify it.
+		ru = "Требуется одно из: %s",	-- TODO: verify it.
+		ko = "다음 중 하나 필요: %s",	-- TODO: verify it.
 		cn = "需要以下之一：%s",
 		-- TODO: tw = "",
 	},

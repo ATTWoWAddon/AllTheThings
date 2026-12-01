@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "No help provided.",
-		-- TODO: de = "",
+		de = "Keine Hilfe verfügbar.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Aucune aide disponible.",	-- TODO: verify it.
+		it = "Nessun aiuto disponibile.",	-- TODO: verify it.
+		pt = "Nenhuma ajuda disponível.",	-- TODO: verify it.
+		ru = "Справка отсутствует.",	-- TODO: verify it.
+		ko = "도움말이 없습니다.",	-- TODO: verify it.
 		cn = "未提供帮助。",
 		-- TODO: tw = "",
 	},

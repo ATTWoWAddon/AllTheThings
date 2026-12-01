@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Enable this option if you want to see completed groups as a header with a completion percentage. If a group has nothing relevant for your class, this setting will also make those groups appear in the listing.\n\nWe recommend you turn this setting off as it will conserve the space in the mini list and allow you to quickly see what you are missing from the zone.",
-		-- TODO: de = "",
+		de = "Diese Option aktivieren, um erledigte Gruppen als Überschrift mit Abschlussprozentsatz zu sehen. Hat eine Gruppe nichts Relevantes für deine Klasse, lässt diese Einstellung auch solche Gruppen in der Liste erscheinen.\n\nWir empfehlen, diese Einstellung auszuschalten, da sie Platz in der Mini Liste spart und du schnell siehst, was dir in der Zone noch fehlt.",	-- TODO: verify it.
 		es = "Activa esta opción si quieres ver los grupos completados como cabecera con un porcentaje de completado. Si un grupo no tiene nada relevante para tu clase, este ajuste hará que también se muestren estos grupos en el listado.\n\nRecomendamos que desactives este ajuste para conservar espacio en la Mini Lista y te permite ver rápidamente qué te falta de la zona.",
 		mx = "Activa esta opción si quieres ver los grupos completados como cabecera con un porcentaje de completado. Si un grupo no tiene nada relevante para tu clase, este ajuste hará que también se muestren estos grupos en el listado.\n\nRecomendamos que desactives este ajuste para conservar espacio en la Mini Lista y te permite ver rápidamente qué te falta de la zona.",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Activer cette option pour voir les groupes terminés sous forme d'en-tête avec un pourcentage d'achèvement. Si un groupe n'a rien d'utile pour votre classe, ce paramètre fera aussi apparaître ces groupes dans la liste.\n\nNous vous recommandons de désactiver ce paramètre : cela économise de la place dans la mini-liste et vous permet de voir rapidement ce qu'il vous manque dans la zone.",	-- TODO: verify it.
+		it = "Attiva questa opzione per vedere i gruppi completati come intestazione con una percentuale di completamento. Se un gruppo non ha nulla di rilevante per la tua classe, questa impostazione farà comparire anche quei gruppi nell'elenco.\n\nTi consigliamo di disattivare questa impostazione: risparmia spazio nella Mini Lista e ti permette di vedere subito cosa ti manca nella zona.",	-- TODO: verify it.
+		pt = "Ative esta opção se quiser ver grupos concluídos como um cabeçalho com uma porcentagem de conclusão. Se um grupo não tiver nada relevante para sua classe, esta configuração também fará esses grupos aparecerem na lista.\n\nRecomendamos desativar esta configuração, pois isso economiza espaço na minilista e permite ver rapidamente o que está faltando na zona.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите видеть выполненные группы как заголовок с процентом выполнения. Если группа не имеет ничего важного для Вашего класса, эта настройка также отобразит такие группы в списке.\n\nМы рекомендуем Вам отключить эту настройку, поскольку будет занимать место в Мини списке и мешать быстро определить, что доступно в текущей зоне.",
-		-- TODO: ko = "",
+		ko = "완료된 그룹을 완료율과 함께 머리글로 보려면 이 옵션을 활성화하세요. 직업과 관련된 것이 없는 그룹도 이 설정으로 목록에 표시됩니다.\n\n미니 목록의 공간을 아끼고 지역에서 놓친 항목을 빠르게 확인할 수 있도록 이 설정을 끄는 것을 권장합니다.",	-- TODO: verify it.
 		cn = "如果想在标题中看到已完成的组和完成百分比，请启用此选项。如果一个组没有与你职业相关的内容，这个设置也会让这些组出现在列表中。\n\n我们建议你关闭此设置，因为它将节省小列表中的空间，并允许你快速查看区域中缺少的内容。",
 		tw = "如果想在標題中看到已完成的組和完成百分比，請啟用此選項。如果一個組沒有與你職業相關的內容，這個設定也會讓這些組出現在列表中。\n\n我們建議你關閉此設定，因為它將節省小列表中的空間，並允許你快速查看區域中缺少的內容。",
 	},

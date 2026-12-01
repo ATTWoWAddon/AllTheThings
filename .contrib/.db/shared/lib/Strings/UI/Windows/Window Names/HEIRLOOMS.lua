@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Heirlooms",
-		-- TODO: de = "",
+		de = "Erbstücke",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Objets en héritage",	-- TODO: verify it.
+		it = "Cimeli",	-- TODO: verify it.
+		ko = "계승품",	-- TODO: verify it.
+		pt = "Heranças",	-- TODO: verify it.
+		ru = "Фамильные предметы",	-- TODO: verify it.
 		cn = "传家宝",
 		tw = "傳家寶",
 	},

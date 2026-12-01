@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Windows",
-		-- TODO: de = "",
+		de = "Fenster",	-- TODO: verify it.
 		es = "Ventanas",
 		mx = "Ventanas",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Fenêtres",	-- TODO: verify it.
+		it = "Finestre",	-- TODO: verify it.
+		pt = "Janelas",	-- TODO: verify it.
+		ru = "Окна",	-- TODO: verify it.
+		ko = "창",	-- TODO: verify it.
 		cn = "窗口",
 		tw = "視窗",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Map ID",
-		-- TODO: de = "",
+		de = "Karten-ID",	-- TODO: verify it.
 		es = "Mapa ID",
 		mx = "ID de mapa",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID de carte",	-- TODO: verify it.
+		it = "ID mappa",	-- TODO: verify it.
+		pt = "ID do Mapa",	-- TODO: verify it.
+		ru = "ID карты",	-- TODO: verify it.
+		ko = "지도 ID",	-- TODO: verify it.
 		cn = "地图 ID",
 		tw = "地圖 ID",
 	},

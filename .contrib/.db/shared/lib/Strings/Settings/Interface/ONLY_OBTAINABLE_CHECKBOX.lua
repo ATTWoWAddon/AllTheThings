@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Only Obtainable",
-		-- TODO: de = "",
+		de = "Nur erhältliche",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Seulement obtenables",	-- TODO: verify it.
+		it = "Solo ottenibili",	-- TODO: verify it.
+		pt = "Apenas Obtíveis",	-- TODO: verify it.
+		ru = "Только доступные",	-- TODO: verify it.
+		ko = "획득 가능한 것만",	-- TODO: verify it.
 		cn = "仅可获得",
 		tw = "僅顯示可取得項目",
 	},

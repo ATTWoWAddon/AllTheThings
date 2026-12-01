@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Ad-Hoc Window Updates",
-		-- TODO: de = "",
+		de = "Ad-hoc-Fensteraktualisierung",	-- TODO: verify it.
 		es = "Actualizaciones de ventanas Ad Hoc",
 		mx = "Actualizaciones de ventanas Ad Hoc",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Mises à jour ponctuelles des fenêtres",	-- TODO: verify it.
+		it = "Aggiornamento finestre ad hoc",	-- TODO: verify it.
+		pt = "Atualizações de Janela Sob Demanda",	-- TODO: verify it.
 		ru = "Обновлять только видимые окна",
-		-- TODO: ko = "",
+		ko = "필요 시 창 업데이트",	-- TODO: verify it.
 		cn = "使用临时窗口更新",
 		tw = "使用臨時視窗更新",
 	},

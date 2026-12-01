@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Automatically Open the Auction Module",
-		-- TODO: de = "",
+		de = "Auktionsmodul automatisch öffnen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Ouvrir automatiquement le module Hôtel des ventes",	-- TODO: verify it.
+		it = "Apri automaticamente il modulo Casa d'aste",	-- TODO: verify it.
+		pt = "Abrir o Módulo de Leilões Automaticamente",	-- TODO: verify it.
+		ru = "Авто Открывать Модуль Аукциона",	-- TODO: verify it.
+		ko = "경매 모듈 자동 열기",	-- TODO: verify it.
 		cn = "自动打开拍卖模块",
 		-- TODO: tw = "",
 	},

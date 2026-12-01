@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Attunements",
-		-- TODO: de = "",
+		de = "Einstimmungen",	-- TODO: verify it.
 		es = "Armonizaciones",
 		mx = "Armonizaciones",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Harmonisations",	-- TODO: verify it.
+		it = "Sintonizzazioni",	-- TODO: verify it.
+		pt = "Sintonizações",	-- TODO: verify it.
+		ru = "Доступ к подземельям",	-- TODO: verify it.
+		ko = "입장 자격",	-- TODO: verify it.
 		cn = "开门任务",
 		tw = "副本前置條件",
 	},

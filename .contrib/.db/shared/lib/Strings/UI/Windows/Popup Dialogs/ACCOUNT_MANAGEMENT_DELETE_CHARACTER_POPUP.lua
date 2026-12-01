@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "CHARACTER DATA: %s\n \nAre you sure you want to delete this?",
-		-- TODO: de = "",
+		de = "CHARAKTERDATEN: %s\n \nWirklich löschen?",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "DONNÉES DU PERSONNAGE : %s\n \nVoulez-vous vraiment supprimer ceci ?",	-- TODO: verify it.
+		it = "DATI DEL PERSONAGGIO: %s\n \nVuoi davvero eliminarli?",	-- TODO: verify it.
+		ko = "캐릭터 데이터: %s\n \n정말 삭제하시겠습니까?",	-- TODO: verify it.
+		pt = "DADOS DO PERSONAGEM: %s\n \nTem certeza de que deseja excluir isto?",	-- TODO: verify it.
+		ru = "ДАННЫЕ ПЕРСОНАЖА: %s\n \nВы уверены, что хотите удалить это?",	-- TODO: verify it.
 		cn = "角色数据：%s\n \n确定要删除吗？",
 		tw = "角色資料：%s\n \n確定要刪除此資料嗎？",
 	},

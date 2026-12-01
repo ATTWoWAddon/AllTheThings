@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Recipes: Skinning",
-		-- TODO: de = "",
+		de = "Rezepte: Kürschnerei",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Recettes : Dépeçage",	-- TODO: verify it.
+		it = "Ricette: Scuoiatura",	-- TODO: verify it.
+		ko = "제조법: 무두질",	-- TODO: verify it.
+		pt = "Receitas: Esfolamento",	-- TODO: verify it.
+		ru = "Рецепты: Снятие шкур",	-- TODO: verify it.
 		cn = "配方：剥皮",
 		tw = "配方：剝皮",
 	},

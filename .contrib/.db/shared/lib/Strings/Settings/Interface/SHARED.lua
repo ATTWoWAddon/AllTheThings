@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Compartido/a",
 		mx = "Compartido/a",
 		fr = "Partagé",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Condiviso",	-- TODO: verify it.
+		pt = "Compartilhado",	-- TODO: verify it.
 		ru = "Все Сложности",
-		-- TODO: ko = "",
+		ko = "공유",	-- TODO: verify it.
 		cn = "共享",
 		tw = "共用",
 	},

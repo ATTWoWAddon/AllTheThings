@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Missing",
-		-- TODO: de = "",
+		de = "Fehlt",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Manquant",	-- TODO: verify it.
+		it = "Mancante",	-- TODO: verify it.
+		ko = "누락",	-- TODO: verify it.
+		pt = "Ausente",	-- TODO: verify it.
+		ru = "Отсутствует",	-- TODO: verify it.
 		cn = "缺失",
 		tw = "缺失",
 	},

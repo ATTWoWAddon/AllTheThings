@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Fillers",
-		-- TODO: de = "",
+		de = "Füller",	-- TODO: verify it.
 		es = "Rellenos",
 		mx = "Rellenos",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Remplisseurs",	-- TODO: verify it.
+		it = "Riempitivi",	-- TODO: verify it.
+		pt = "Preenchimentos",	-- TODO: verify it.
 		ru = "Заполнители",
-		-- TODO: ko = "",
+		ko = "필러",	-- TODO: verify it.
 		cn = "填充项",
 		tw = "填充項",
 	},

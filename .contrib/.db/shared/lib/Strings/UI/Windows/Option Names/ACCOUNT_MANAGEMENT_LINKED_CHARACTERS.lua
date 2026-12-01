@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Linked Characters",
-		-- TODO: de = "",
+		de = "Verknüpfte Charaktere",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Personnages liés",	-- TODO: verify it.
+		it = "Personaggi collegati",	-- TODO: verify it.
+		ko = "연결된 캐릭터",	-- TODO: verify it.
+		pt = "Personagens Vinculados",	-- TODO: verify it.
+		ru = "Связанные персонажи",	-- TODO: verify it.
 		cn = "关联角色",
 		tw = "已連結角色",
 	},

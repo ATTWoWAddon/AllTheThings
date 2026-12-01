@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Salir del grupo",
 		mx = "Dejar el grupo",
 		fr = "Quitter le groupe",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Abbandona gruppo",	-- TODO: verify it.
+		pt = "Sair do Grupo",	-- TODO: verify it.
 		ru = "Покинуть Группу",
-		-- TODO: ko = "",
+		ko = "파티 떠나기",	-- TODO: verify it.
 		cn = "离开队伍",
 		tw = "離開隊伍",
 	},

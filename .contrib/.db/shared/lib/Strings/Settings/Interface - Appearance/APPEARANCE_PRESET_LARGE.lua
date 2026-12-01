@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Large Text",
-		-- TODO: de = "",
+		de = "Großer Text",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Grand texte",	-- TODO: verify it.
+		it = "Testo grande",	-- TODO: verify it.
+		pt = "Texto Grande",	-- TODO: verify it.
+		ru = "Крупный текст",	-- TODO: verify it.
+		ko = "큰 글씨",	-- TODO: verify it.
 		cn = "大号文字",
 		-- TODO: tw = "",
 	},

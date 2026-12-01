@@ -7,10 +7,10 @@ createLocalizationString({
 		de = "Fraktionen",
 		es = "Reputaciones",
 		mx = "Reputaciones",
-		-- TODO: it = "",
+		it = "Fazioni",	-- TODO: verify it.
 		pt = "Facções",
 		ru = "Фракции",
-		-- TODO: ko = "",
+		ko = "평판",	-- TODO: verify it.
 		cn = "阵营",
 		tw = "陣營",
 	},

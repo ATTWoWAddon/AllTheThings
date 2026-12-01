@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Row Spacing",
-		-- TODO: de = "",
+		de = "Zeilenabstand",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Espacement des lignes",	-- TODO: verify it.
+		it = "Spaziatura delle righe",	-- TODO: verify it.
+		pt = "Espaçamento das Linhas",	-- TODO: verify it.
+		ru = "Интервал строк",	-- TODO: verify it.
+		ko = "줄 간격",	-- TODO: verify it.
 		cn = "行距",
 		-- TODO: tw = "",
 	},

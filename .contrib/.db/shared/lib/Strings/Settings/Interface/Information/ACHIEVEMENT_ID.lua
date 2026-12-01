@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Achievement ID",
-		-- TODO: de = "",
+		de = "Erfolgs-ID",	-- TODO: verify it.
 		es = "Logro ID",
 		mx = "ID de logro",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID de haut fait",	-- TODO: verify it.
+		it = "ID impresa",	-- TODO: verify it.
+		pt = "ID da Conquista",	-- TODO: verify it.
+		ru = "ID достижения",	-- TODO: verify it.
+		ko = "업적 ID",	-- TODO: verify it.
 		cn = "成就 ID",
 		tw = "成就 ID",
 	},

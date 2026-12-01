@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Gesammelte Dinge lösen einen Screenshot aus",
 		es = "Coleccionar cosas dispara una Captura de pantalla",
 		mx = "Coleccionar cosas toma una Captura de pantalla",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Les éléments collectés déclenchent une capture d'écran",	-- TODO: verify it.
+		it = "Le Cose collezionate attivano uno screenshot",	-- TODO: verify it.
+		pt = "Coisas Coletadas Disparam uma Captura de Tela",	-- TODO: verify it.
 		ru = "Собранная Штучка заслуживает Скриншота",
-		-- TODO: ko = "",
+		ko = "항목 획득 시 스크린샷",	-- TODO: verify it.
 		cn = "收藏物品后触发截图",
 		tw = "收藏物品後觸發截圖",
 	},

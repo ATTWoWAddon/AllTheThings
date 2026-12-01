@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Allows toggling debug printing within ATT",
-		-- TODO: de = "",
+		de = "Schaltet die Debug-Ausgabe in ATT um",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Active ou désactive l'affichage de débogage dans ATT",	-- TODO: verify it.
+		it = "Attiva o disattiva la stampa di debug in ATT",	-- TODO: verify it.
+		pt = "Permite alternar a exibição de depuração no ATT",	-- TODO: verify it.
+		ru = "Включает или выключает отладочный вывод в ATT",	-- TODO: verify it.
+		ko = "ATT 내 디버그 출력을 켜고 끕니다",	-- TODO: verify it.
 		cn = "用于切换 ATT 内的调试输出。",
 		-- TODO: tw = "",
 	},

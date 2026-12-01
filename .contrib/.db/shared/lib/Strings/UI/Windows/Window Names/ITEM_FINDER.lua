@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Item Finder",
-		-- TODO: de = "",
+		de = "Gegenstandssuche",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Recherche d'objets",	-- TODO: verify it.
+		it = "Cerca oggetti",	-- TODO: verify it.
+		ko = "아이템 찾기",	-- TODO: verify it.
+		pt = "Localizador de Itens",	-- TODO: verify it.
+		ru = "Поиск предметов",	-- TODO: verify it.
 		cn = "物品查找器",
 		tw = "物品搜尋器",
 	},

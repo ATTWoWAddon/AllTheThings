@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Enable this option to specifically include tracking of Locked Quest completion.\n\nLocked Quests are those which the player is no longer able to complete (according to known ATT data) through normal gameplay.\n\nObtaining these Quests is very reliant on the Party Sync feature or using Account-Wide Quests to incorporate progress from other characters.",
-		-- TODO: de = "",
+		de = "Diese Option aktivieren, um gezielt den Abschluss gesperrter Quests zu verfolgen.\n\nGesperrte Quests sind Quests, die der Spieler (laut bekannten ATT Daten) im normalen Spielverlauf nicht mehr abschließen kann.\n\nDiese Quests zu erhalten hängt stark von der Gruppensynchronisation oder accountweiten Quests ab, um den Fortschritt anderer Charaktere einzubeziehen.",	-- TODO: verify it.
 		es = "Activa esta opción para incluir específicamente el rastreo de completado de misiones bloqueadas.\n\nLas misiones bloqueadas son aquellas que el personaje ya no puede completar (según los datos de ATT) jugando normalmente.\n\nLa obtención de estas misiones se basa mucho en la funcionalidad de Sincronización de Grupo o usando Misiones de cuenta para incorporar el progreso desde otros personajes.",
 		mx = "Activa esta opción para incluir específicamente el rastreo de completado de misiones bloqueadas.\n\nLas misiones bloqueadas son aquellas que el personaje ya no puede completar (según los datos de ATT) jugando normalmente.\n\nLa obtención de estas misiones se basa mucho en la funcionalidad de Sincronización de Grupo o usando Misiones de cuenta para incorporar el progreso desde otros personajes.",
 		fr = "Activer cette option pour inclure spécifiquement le suivi de l’achèvement des quêtes verrouillées.\n\nLes quêtes verrouillées sont celles que le joueur n’est plus en mesure de terminer (selon les données connues d’ATT) en jouant normalement.\n\nL’obtention de ces quêtes dépend beaucoup de la fonction de synchronisation des groupes ou de l’utilisation de quêtes à l’échelle du compte pour intégrer la progression d’autres personnages.",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Attiva questa opzione per includere specificamente il tracciamento del completamento delle missioni bloccate.\n\nLe missioni bloccate sono quelle che il giocatore non può più completare (secondo i dati noti di ATT) giocando normalmente.\n\nOttenere queste missioni dipende molto dalla Sincronizzazione del gruppo o dalle missioni dell'account per includere i progressi di altri personaggi.",	-- TODO: verify it.
+		pt = "Ative esta opção para incluir especificamente o acompanhamento da conclusão de Missões Bloqueadas.\n\nMissões Bloqueadas são aquelas que o jogador não consegue mais concluir (segundo os dados conhecidos do ATT) pela jogabilidade normal.\n\nObter essas Missões depende muito do recurso Sincronização de Grupo ou de usar Missões de Toda a Conta para incorporar o progresso de outros personagens.",	-- TODO: verify it.
 		ru = "Включите для специального отслеживания выполнения Ограниченных Заданий.\n\nОграниченные Задания - это те, которые игрок не может выполнить (исходя из известных ATT данных) при обычной игре.\n\nПолучение этих Заданий полагается на Синхронизацию группы или отслеживание заданий для Всего Аккаунта",
-		-- TODO: ko = "",
+		ko = "잠긴 퀘스트 완료 추적을 따로 포함하려면 이 옵션을 활성화하세요.\n\n잠긴 퀘스트는 (ATT가 아는 데이터에 따르면) 일반적인 게임 플레이로는 더 이상 완료할 수 없는 퀘스트입니다.\n\n이 퀘스트를 얻으려면 파티 동기화 기능을 쓰거나, 계정 공유 퀘스트로 다른 캐릭터의 진행도를 반영하는 방법에 크게 의존해야 합니다.",	-- TODO: verify it.
 		cn = "启用此选项可专门包括跟踪锁定任务的完成情况。\n\n锁定任务是指玩家无法再通过正常游戏完成的任务（根据已知的 ATT 数据）。\n\n获得这些任务非常依赖于小队同步功能或使用帐号通用内的任务来整合其他角色的进度。",
 		tw = "啟用此選項可專門包括追蹤鎖定任務的完成情況。\n\n鎖定任務是指玩家無法再通過正常遊戲完成的任務（依據已知的 ATT 資料）。\n\n獲得這些任務非常依賴於隊伍同步功能或使用帳號共通的任務來整合其他角色的進度。",
 	},

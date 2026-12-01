@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Legacy",
-		-- TODO: de = "",
+		de = "Veraltet",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Ancien",	-- TODO: verify it.
+		it = "Obsoleto",	-- TODO: verify it.
+		ko = "구버전",	-- TODO: verify it.
+		pt = "Legado",	-- TODO: verify it.
+		ru = "Устаревшее",	-- TODO: verify it.
 		cn = "旧版内容",
 		tw = "舊版",
 	},

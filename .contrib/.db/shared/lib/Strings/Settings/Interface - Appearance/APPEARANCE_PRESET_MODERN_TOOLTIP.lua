@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Sharp edges, a title bar and more space between the rows.",
-		-- TODO: de = "",
+		de = "Scharfe Kanten, eine Titelleiste und mehr Abstand zwischen den Zeilen.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Angles nets, une barre de titre et plus d'espace entre les lignes.",	-- TODO: verify it.
+		it = "Angoli netti, una barra del titolo e più spazio tra le righe.",	-- TODO: verify it.
+		pt = "Bordas retas, uma barra de título e mais espaço entre as linhas.",	-- TODO: verify it.
+		ru = "Чёткие края, строка заголовка и больше места между строками.",	-- TODO: verify it.
+		ko = "각진 모서리, 제목 표시줄, 넓은 줄 간격을 사용합니다.",	-- TODO: verify it.
 		cn = "锐利的边角、标题栏以及更大的行间距。",
 		-- TODO: tw = "",
 	},

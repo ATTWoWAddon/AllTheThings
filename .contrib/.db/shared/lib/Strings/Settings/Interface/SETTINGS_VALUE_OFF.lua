@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Off",
-		-- TODO: de = "",
+		de = "Aus",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Désactivé",	-- TODO: verify it.
+		it = "Disattivato",	-- TODO: verify it.
+		pt = "Desligado",	-- TODO: verify it.
+		ru = "Выкл.",	-- TODO: verify it.
+		ko = "끔",	-- TODO: verify it.
 		cn = "关闭",
 		-- TODO: tw = "",
 	},

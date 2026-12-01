@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Follower ID",
-		-- TODO: de = "",
+		de = "Anhänger-ID",	-- TODO: verify it.
 		es = "Seguidores ID",
 		mx = "ID de seguidores",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID de sujet",	-- TODO: verify it.
+		it = "ID seguace",	-- TODO: verify it.
+		pt = "ID do Seguidor",	-- TODO: verify it.
+		ru = "ID соратника",	-- TODO: verify it.
+		ko = "추종자 ID",	-- TODO: verify it.
 		cn = "追随者 ID",
 		tw = "追隨者 ID",
 	},

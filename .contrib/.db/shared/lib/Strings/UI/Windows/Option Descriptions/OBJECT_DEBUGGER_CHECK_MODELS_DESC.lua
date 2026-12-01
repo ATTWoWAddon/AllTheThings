@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Click this row to toggle model checking",
-		-- TODO: de = "",
+		de = "Klicke auf diese Zeile, um die Modellprüfung umzuschalten",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Cliquez sur cette ligne pour activer/désactiver la vérification des modèles",	-- TODO: verify it.
+		it = "Clicca su questa riga per attivare/disattivare il controllo dei modelli",	-- TODO: verify it.
+		ko = "모델 확인을 켜거나 끄려면 이 줄을 클릭하세요",	-- TODO: verify it.
+		pt = "Clique nesta linha para ativar/desativar a verificação de modelos",	-- TODO: verify it.
+		ru = "Нажмите на эту строку, чтобы переключить проверку моделей",	-- TODO: verify it.
 		cn = "点击此行以切换模型检查",
 		tw = "點選此列以切換模型檢查",
 	},

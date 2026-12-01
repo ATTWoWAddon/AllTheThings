@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Square",
-		-- TODO: de = "",
+		de = "Eckig",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Carré",	-- TODO: verify it.
+		it = "Quadrato",	-- TODO: verify it.
+		pt = "Quadrada",	-- TODO: verify it.
+		ru = "Квадратные",	-- TODO: verify it.
+		ko = "사각형",	-- TODO: verify it.
 		cn = "方形",
 		-- TODO: tw = "",
 	},

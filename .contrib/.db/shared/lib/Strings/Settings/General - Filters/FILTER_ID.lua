@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Filter ID",
-		-- TODO: de = "",
+		de = "Filter-ID",	-- TODO: verify it.
 		es = "Filtro ID",
 		mx = "ID de Filtro",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID de filtre",	-- TODO: verify it.
+		it = "ID filtro",	-- TODO: verify it.
+		pt = "ID do Filtro",	-- TODO: verify it.
+		ru = "ID фильтра",	-- TODO: verify it.
+		ko = "필터 ID",	-- TODO: verify it.
 		cn = "滤镜 ID",
 		tw = "濾鏡 ID",
 	},

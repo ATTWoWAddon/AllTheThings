@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Loot Mode",
-		-- TODO: de = "",
+		de = "Beutemodus",	-- TODO: verify it.
 		es = "Modo botín",
 		mx = "Modo botín",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Mode butin",	-- TODO: verify it.
+		it = "Modalità bottino",	-- TODO: verify it.
+		pt = "Modo Saque",	-- TODO: verify it.
 		ru = "Режим Лута",
-		-- TODO: ko = "",
+		ko = "전리품 모드",	-- TODO: verify it.
 		cn = "拾取模式",
 		tw = "拾取模式",
 	},

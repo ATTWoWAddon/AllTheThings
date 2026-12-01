@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "\n \nThe following fields will be merged:\n ",
-		-- TODO: de = "",
+		de = "\n \nFolgende Felder werden zusammengeführt:\n ",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "\n \nLes champs suivants seront fusionnés :\n ",	-- TODO: verify it.
+		it = "\n \nVerranno uniti i seguenti campi:\n ",	-- TODO: verify it.
+		ko = "\n \n다음 항목이 병합됩니다:\n ",	-- TODO: verify it.
+		pt = "\n \nOs seguintes campos serão mesclados:\n ",	-- TODO: verify it.
+		ru = "\n \nБудут объединены следующие поля:\n ",	-- TODO: verify it.
 		cn = "\n \n以下字段将被合并：\n ",
 		tw = "\n \n下列欄位將會合併：\n ",
 	},

@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Gruppe abmelden",
 		es = "Quitar Grupo",
 		mx = "Quitar Grupo",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Retirer le groupe de la liste",	-- TODO: verify it.
+		it = "Rimuovi gruppo dall'elenco",	-- TODO: verify it.
+		pt = "Remover Grupo da Lista",	-- TODO: verify it.
 		ru = "Отписать Группу",
-		-- TODO: ko = "",
+		ko = "파티 목록 해제",	-- TODO: verify it.
 		cn = "群组除名",
 		tw = "群組除名",
 	},

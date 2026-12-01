@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Profile",
-		-- TODO: de = "",
+		de = "Profil",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Profil",	-- TODO: verify it.
+		it = "Profilo",	-- TODO: verify it.
+		pt = "Perfil",	-- TODO: verify it.
+		ru = "Профиль",	-- TODO: verify it.
+		ko = "프로필",	-- TODO: verify it.
 		cn = "配置文件",
 		-- TODO: tw = "",
 	},

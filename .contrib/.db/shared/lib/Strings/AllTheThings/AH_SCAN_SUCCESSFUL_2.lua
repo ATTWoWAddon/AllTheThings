@@ -8,10 +8,10 @@ createLocalizationString({
 		es = " objeto(s).",
 		mx = " objeto(s).",
 		fr = " objet(s).",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = " oggetto/i.",	-- TODO: verify it.
+		pt = " item(ns).",	-- TODO: verify it.
 		ru = " предмет(ов).",
-		-- TODO: ko = "",
+		ko = " 개의 아이템.",	-- TODO: verify it.
 		cn = " 物品。",
 		tw = " 件物品。",
 	},

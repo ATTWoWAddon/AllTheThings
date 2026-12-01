@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "YOU DID IT!",
-		-- TODO: de = "",
+		de = "DU HAST ES GESCHAFFT!",	-- TODO: verify it.
 		es = "¡LO LOGRASTE! ",
 		mx = "¡LO LOGRASTE! ",
 		fr = "VOUS AVEZ RÉUSSI !",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "CE L'HAI FATTA!",	-- TODO: verify it.
+		pt = "VOCÊ CONSEGUIU!",	-- TODO: verify it.
 		ru = "ВЫ СДЕЛАЛИ ЭТО!",
-		-- TODO: ko = "",
+		ko = "해냈습니다!",	-- TODO: verify it.
 		cn = "你做到了！",
 		tw = "你做到了！",
 	},

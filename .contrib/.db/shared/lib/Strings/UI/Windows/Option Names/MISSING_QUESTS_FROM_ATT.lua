@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "From ATT",
-		-- TODO: de = "",
+		de = "Aus ATT",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Depuis ATT",	-- TODO: verify it.
+		it = "Da ATT",	-- TODO: verify it.
+		ko = "ATT에서",	-- TODO: verify it.
+		pt = "Do ATT",	-- TODO: verify it.
+		ru = "Из ATT",	-- TODO: verify it.
 		cn = "来自 ATT",
 		tw = "來自 ATT",
 	},

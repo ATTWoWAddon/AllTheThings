@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Fremde Dinge",
 		es = "Cosas extrañas",
 		mx = "Cosas extrañas",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Choses étranges",	-- TODO: verify it.
+		it = "Cose strane",	-- TODO: verify it.
+		pt = "Coisas Estranhas",	-- TODO: verify it.
 		ru = "Очень Странные Штучки",
-		-- TODO: ko = "",
+		ko = "기묘한 항목",	-- TODO: verify it.
 		cn = "陌生事物",
 		tw = "Stranger Things",	-- TODO: verify it.
 	},

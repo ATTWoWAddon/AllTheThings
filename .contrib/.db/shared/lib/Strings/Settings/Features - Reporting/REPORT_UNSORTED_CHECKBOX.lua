@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Only 'Unsourced'",
-		-- TODO: de = "",
+		de = "Nur 'Ohne Quelle'",	-- TODO: verify it.
 		es = "Sólo 'Sin fuente'",
 		mx = "Sólo 'Sin fuente'",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Seulement 'Non sourcé'",	-- TODO: verify it.
+		it = "Solo 'Senza fonte'",	-- TODO: verify it.
+		pt = "Apenas 'Sem Fonte'",	-- TODO: verify it.
 		ru = "Только 'Без Источника'",
-		-- TODO: ko = "",
+		ko = "'출처 없음'만",	-- TODO: verify it.
 		cn = "仅'无来源'",
 		tw = "僅'無來源'",
 	},

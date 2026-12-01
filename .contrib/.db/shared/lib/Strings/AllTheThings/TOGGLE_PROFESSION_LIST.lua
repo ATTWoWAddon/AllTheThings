@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Activar Lista de Profesiones ATT",
 		mx = "Activar Lista de Profesiones ATT",
 		fr = "Afficher / masquer la liste des métiers d’ATT",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Lista professioni",	-- TODO: verify it.
+		pt = "Lista de Profissões",	-- TODO: verify it.
 		ru = "Переключить Список Профессии",
-		-- TODO: ko = "",
+		ko = "전문 기술 목록",	-- TODO: verify it.
 		cn = "打开/关闭专业技能列表",
 		tw = "打開/關閉專業技能列表",
 	},

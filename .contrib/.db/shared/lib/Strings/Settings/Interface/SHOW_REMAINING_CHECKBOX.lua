@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Show Remaining Things",
-		-- TODO: de = "",
+		de = "Verbleibende Dinge anzeigen",	-- TODO: verify it.
 		es = "Muestra cosas pendientes",
 		mx = "Muestra cosas pendientes",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Afficher les Choses restantes",	-- TODO: verify it.
+		it = "Mostra Cose rimanenti",	-- TODO: verify it.
+		pt = "Mostrar Coisas Restantes",	-- TODO: verify it.
 		ru = "Показать Оставшиеся Штучки",
-		-- TODO: ko = "",
+		ko = "남은 항목 표시",	-- TODO: verify it.
 		cn = "显示剩余事物",
 		tw = "顯示剩餘事物",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Container for '%s' object types.",
-		-- TODO: de = "",
+		de = "Container für Objekttypen '%s'.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Conteneur pour les types d'objets '%s'.",	-- TODO: verify it.
+		it = "Contenitore per i tipi di oggetto '%s'.",	-- TODO: verify it.
+		ko = "'%s' 개체 유형의 컨테이너입니다.",	-- TODO: verify it.
+		pt = "Contêiner para objetos do tipo '%s'.",	-- TODO: verify it.
+		ru = "Контейнер для типов объектов '%s'.",	-- TODO: verify it.
 		cn = "“%s”对象类型的容器。",
 		tw = "「%s」物件類型的容器。",
 	},

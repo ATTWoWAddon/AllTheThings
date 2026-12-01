@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Geschichte",
 		es = "Trasfondo",
 		mx = "Historia",
-		-- TODO: fr = "",
-		-- TODO: it = "",
+		fr = "Histoire",	-- TODO: verify it.
+		it = "Storia",	-- TODO: verify it.
 		pt = "História",
 		ru = "Лор",
-		-- TODO: ko = "",
+		ko = "배경 이야기",	-- TODO: verify it.
 		cn = "传言",
 		tw = "傳言",
 	},

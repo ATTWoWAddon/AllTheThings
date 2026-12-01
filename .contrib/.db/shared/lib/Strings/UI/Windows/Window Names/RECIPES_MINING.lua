@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Recipes: Mining",
-		-- TODO: de = "",
+		de = "Rezepte: Bergbau",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Recettes : Minage",	-- TODO: verify it.
+		it = "Ricette: Estrazione",	-- TODO: verify it.
+		ko = "제조법: 채광",	-- TODO: verify it.
+		pt = "Receitas: Mineração",	-- TODO: verify it.
+		ru = "Рецепты: Горное дело",	-- TODO: verify it.
 		cn = "配方：采矿",
 		tw = "配方：採礦",
 	},

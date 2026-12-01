@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Upgrade",
-		-- TODO: de = "",
+		de = "Aufwertung",	-- TODO: verify it.
 		es = "Mejora",
 		mx = "Mejora",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Amélioration",	-- TODO: verify it.
+		it = "Potenziamento",	-- TODO: verify it.
+		pt = "Aprimoramento",	-- TODO: verify it.
 		ru = "Улучшение",
-		-- TODO: ko = "",
+		ko = "업그레이드",	-- TODO: verify it.
 		cn = "更新",
 		tw = "升級",
 	},

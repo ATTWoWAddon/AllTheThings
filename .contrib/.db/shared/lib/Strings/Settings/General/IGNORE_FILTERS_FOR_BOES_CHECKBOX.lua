@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Ignore BoE/Warbound Item Filters",
-		-- TODO: de = "",
+		de = "BoE/Kriegsgebunden-Filter ignorieren",	-- TODO: verify it.
 		es = "Ignora los filtros de objetos BoE/BoA",
 		mx = "Ignora los filtros de objetos LaE/LaC",
 		fr = "Ignorer les objets LqE / LqR",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Ignora filtri oggetti BoE/Brigata",	-- TODO: verify it.
+		pt = "Ignorar Filtros de Itens BoE/Vinculados ao Bando",	-- TODO: verify it.
 		ru = "Игнорировать Фильтры БоЕ/БоА",
-		-- TODO: ko = "",
+		ko = "착용 시 귀속/전투부대 귀속 아이템 필터 무시",	-- TODO: verify it.
 		cn = "忽略装备绑定/战团绑定的筛选",
 		tw = "忽略裝備綁定/拾取綁定的篩選",
 	},

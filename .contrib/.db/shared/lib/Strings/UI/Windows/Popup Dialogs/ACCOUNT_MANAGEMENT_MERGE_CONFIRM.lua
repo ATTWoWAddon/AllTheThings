@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "\n \nAre you sure you want to merge this?",
-		-- TODO: de = "",
+		de = "\n \nWirklich zusammenführen?",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "\n \nVoulez-vous vraiment fusionner ceci ?",	-- TODO: verify it.
+		it = "\n \nVuoi davvero unirli?",	-- TODO: verify it.
+		ko = "\n \n정말 병합하시겠습니까?",	-- TODO: verify it.
+		pt = "\n \nTem certeza de que deseja mesclar isto?",	-- TODO: verify it.
+		ru = "\n \nВы уверены, что хотите объединить это?",	-- TODO: verify it.
 		cn = "\n \n确定要合并吗？",
 		tw = "\n \n確定要合併此項目嗎？",
 	},

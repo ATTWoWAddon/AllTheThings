@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Header ID",
-		-- TODO: de = "",
+		de = "Überschrift-ID",	-- TODO: verify it.
 		es = "Encabezado ID",
 		mx = "ID de Encabezado",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID d'en-tête",	-- TODO: verify it.
+		it = "ID intestazione",	-- TODO: verify it.
+		pt = "ID do Cabeçalho",	-- TODO: verify it.
+		ru = "ID заголовка",	-- TODO: verify it.
+		ko = "머리글 ID",	-- TODO: verify it.
 		cn = "标头 ID",
 		tw = "標頭 ID",
 	},

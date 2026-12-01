@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Recipes: Engineering",
-		-- TODO: de = "",
+		de = "Rezepte: Ingenieurskunst",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Recettes : Ingénierie",	-- TODO: verify it.
+		it = "Ricette: Ingegneria",	-- TODO: verify it.
+		ko = "제조법: 기계공학",	-- TODO: verify it.
+		pt = "Receitas: Engenharia",	-- TODO: verify it.
+		ru = "Рецепты: Инженерное дело",	-- TODO: verify it.
 		cn = "配方：工程学",
 		tw = "配方：工程學",
 	},

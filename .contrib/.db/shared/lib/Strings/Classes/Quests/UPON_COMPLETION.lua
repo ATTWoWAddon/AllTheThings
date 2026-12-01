@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Bei Fertigstellung",
 		es = "Al finalizar",
 		mx = "Al completar",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Une fois terminé",	-- TODO: verify it.
+		it = "Al completamento",	-- TODO: verify it.
+		pt = "Ao Concluir",	-- TODO: verify it.
 		ru = "По выполнении",
-		-- TODO: ko = "",
+		ko = "완료 시",	-- TODO: verify it.
 		cn = "前置条件",
 		tw = "前置條件",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Event ID",
-		-- TODO: de = "",
+		de = "Event-ID",	-- TODO: verify it.
 		es = "Evento ID",
 		mx = "ID de Evento",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID d'événement",	-- TODO: verify it.
+		it = "ID evento",	-- TODO: verify it.
+		pt = "ID do Evento",	-- TODO: verify it.
+		ru = "ID события",	-- TODO: verify it.
+		ko = "이벤트 ID",	-- TODO: verify it.
 		cn = "事件 ID",
 		tw = "事件 ID",
 	},

@@ -8,10 +8,10 @@ createLocalizationString({
 		es = ": Escaneado exitoso",
 		mx = ": Escaneo exitoso",
 		fr = ": Analyser avec succès ",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = ": Scansionati con successo ",	-- TODO: verify it.
+		pt = ": Verificação concluída de ",	-- TODO: verify it.
 		ru = ": Успешно сканировано ",
-		-- TODO: ko = "",
+		ko = ": 검색 완료 ",	-- TODO: verify it.
 		cn = "：成功扫描 ",
 		tw = "：掃描成功 ",
 	},

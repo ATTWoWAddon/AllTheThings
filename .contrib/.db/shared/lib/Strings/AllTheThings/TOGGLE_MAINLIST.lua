@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Activar Lista Principal ATT",
 		mx = "Activar Lista Principal ATT",
 		fr = "Afficher / masquer la liste principale d’ATT",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Lista principale",	-- TODO: verify it.
+		pt = "Lista Principal",	-- TODO: verify it.
 		ru = "Переключить Основной Список",
-		-- TODO: ko = "",
+		ko = "메인 목록",	-- TODO: verify it.
 		cn = "打开/关闭主列表",
 		tw = "打開/關閉主列表",
 	},

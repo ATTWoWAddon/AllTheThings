@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Race Specific Things",
-		-- TODO: de = "",
+		de = "Volksspezifische Dinge",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Éléments propres aux races",	-- TODO: verify it.
+		it = "Elementi specifici di razza",	-- TODO: verify it.
+		ko = "종족 전용 항목",	-- TODO: verify it.
+		pt = "Coisas Específicas de Raça",	-- TODO: verify it.
+		ru = "Расовые штучки",	-- TODO: verify it.
 		cn = "种族专属内容",
 		tw = "種族專屬內容",
 	},

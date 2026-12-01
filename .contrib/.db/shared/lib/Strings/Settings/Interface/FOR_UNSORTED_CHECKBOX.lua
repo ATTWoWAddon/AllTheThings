@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Für Unsortiert",
 		es = "Para no listados",
 		mx = "Para no listados",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Pour les non triés",	-- TODO: verify it.
+		it = "Per i non ordinati",	-- TODO: verify it.
+		pt = "Para Não Classificados",	-- TODO: verify it.
 		ru = "Для Несортированного",
-		-- TODO: ko = "",
+		ko = "미분류",	-- TODO: verify it.
 		cn = "对未分类",
 		tw = "對未分類",
 	},

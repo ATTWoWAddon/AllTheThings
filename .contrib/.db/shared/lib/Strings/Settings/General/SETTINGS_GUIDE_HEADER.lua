@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Looking for a setting?",
-		-- TODO: de = "",
+		de = "Suchst du eine Einstellung?",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Vous cherchez un paramètre ?",	-- TODO: verify it.
+		it = "Cerchi un'impostazione?",	-- TODO: verify it.
+		pt = "Procurando uma configuração?",	-- TODO: verify it.
+		ru = "Ищете настройку?",	-- TODO: verify it.
+		ko = "설정을 찾고 계신가요?",	-- TODO: verify it.
 		cn = "在找某个设置？",
 		-- TODO: tw = "",
 	},

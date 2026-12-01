@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Asignador de misión",
 		mx = "Otorgador de misión",
 		fr = "Donneur de quête",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Datore di missione",	-- TODO: verify it.
+		pt = "Doador de Missão",	-- TODO: verify it.
 		ru = "Начинает Задание",
-		-- TODO: ko = "",
+		ko = "퀘스트 제공자",	-- TODO: verify it.
 		cn = "任务发放者",
 		tw = "任務給予者",
 	},

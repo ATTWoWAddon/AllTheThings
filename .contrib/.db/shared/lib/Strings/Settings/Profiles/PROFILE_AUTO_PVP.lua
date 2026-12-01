@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "PvP",
-		-- TODO: de = "",
+		de = "PvP",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "JcJ",	-- TODO: verify it.
+		it = "PvP",	-- TODO: verify it.
+		pt = "JxJ",	-- TODO: verify it.
+		ru = "PvP",	-- TODO: verify it.
+		ko = "PvP",	-- TODO: verify it.
 		-- TODO: cn = "",
 		-- TODO: tw = "",
 	},

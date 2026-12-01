@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Drop Chances",
-		-- TODO: de = "",
+		de = "Beutechancen",	-- TODO: verify it.
 		es = "Probabilidad de botín",
 		mx = "Probabilidad de botín",
 		fr = "Chances de tomber",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Probabilità di bottino",	-- TODO: verify it.
+		pt = "Chances de Saque",	-- TODO: verify it.
 		ru = "Шанс Выпадения",
-		-- TODO: ko = "",
+		ko = "획득 확률",	-- TODO: verify it.
 		cn = "掉率",
 		tw = "掉落率",
 	},

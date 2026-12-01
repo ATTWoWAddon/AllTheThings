@@ -8,10 +8,10 @@ createLocalizationString({
 		es = "Dificultad de banda antigua",
 		mx = "Dificultad de banda legado",
 		fr = "Difficulté du raid héritage",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Difficoltà incursioni legacy",	-- TODO: verify it.
+		pt = "Dificuldade de Raide Antiga",	-- TODO: verify it.
 		ru = "Сложность Старинных Рейдов",
-		-- TODO: ko = "",
+		ko = "옛 공격대 난이도",	-- TODO: verify it.
 		cn = "经典团队难度",
 		tw = "經典團隊難度",
 	},

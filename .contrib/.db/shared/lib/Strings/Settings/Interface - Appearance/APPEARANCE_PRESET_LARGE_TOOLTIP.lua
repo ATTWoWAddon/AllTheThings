@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Larger text and icons which are easier to read.",
-		-- TODO: de = "",
+		de = "Größerer Text und größere Symbole, die leichter zu lesen sind.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Texte et icônes plus grands, plus faciles à lire.",	-- TODO: verify it.
+		it = "Testo e icone più grandi, più facili da leggere.",	-- TODO: verify it.
+		pt = "Texto e ícones maiores, mais fáceis de ler.",	-- TODO: verify it.
+		ru = "Более крупные текст и иконки, которые легче читать.",	-- TODO: verify it.
+		ko = "읽기 쉽도록 글자와 아이콘을 크게 합니다.",	-- TODO: verify it.
 		cn = "更大的文字和图标，更易阅读。",
 		-- TODO: tw = "",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Shared Appearances",
-		-- TODO: de = "",
+		de = "Geteilte Vorlagen",	-- TODO: verify it.
 		es = "Apariencias compartidas",
 		mx = "Apariencias compartidas",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Apparences partagées",	-- TODO: verify it.
+		it = "Aspetti condivisi",	-- TODO: verify it.
+		pt = "Aparências Compartilhadas",	-- TODO: verify it.
 		ru = "Общие Облики",
-		-- TODO: ko = "",
+		ko = "공유 형상",	-- TODO: verify it.
 		cn = "共享外观",
 		tw = "共享外觀",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Adjust Row Indents",
-		-- TODO: de = "",
+		de = "Zeileneinzüge anpassen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Ajuster l'indentation des lignes",	-- TODO: verify it.
+		it = "Regola rientro delle righe",	-- TODO: verify it.
+		pt = "Ajustar Recuo das Linhas",	-- TODO: verify it.
+		ru = "Настроить отступы строк",	-- TODO: verify it.
+		ko = "줄 들여쓰기 조정",	-- TODO: verify it.
 		cn = "调整行缩进",
 		tw = "調整列縮排",
 	},

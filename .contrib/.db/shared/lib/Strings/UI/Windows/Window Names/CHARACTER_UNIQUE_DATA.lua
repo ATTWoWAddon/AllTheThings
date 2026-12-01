@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Character Unique Data",
-		-- TODO: de = "",
+		de = "Einzigartige Charakterdaten",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Données uniques du personnage",	-- TODO: verify it.
+		it = "Dati unici del personaggio",	-- TODO: verify it.
+		ko = "캐릭터 고유 데이터",	-- TODO: verify it.
+		pt = "Dados Exclusivos do Personagem",	-- TODO: verify it.
+		ru = "Уникальные данные персонажа",	-- TODO: verify it.
 		cn = "角色独有数据",
 		tw = "角色專屬資料",
 	},

@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Erneut würfeln",
 		es = "Volver a tirar",
 		mx = "Volver a tirar",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Relancer",	-- TODO: verify it.
+		it = "Ritira",	-- TODO: verify it.
+		pt = "Sortear Novamente",	-- TODO: verify it.
 		ru = "Повторный бросок",
-		-- TODO: ko = "",
+		ko = "다시 뽑기",	-- TODO: verify it.
 		cn = "重新刷新",
 		tw = "重新抽選",
 	},

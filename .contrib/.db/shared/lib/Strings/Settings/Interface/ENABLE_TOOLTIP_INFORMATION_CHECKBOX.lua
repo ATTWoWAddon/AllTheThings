@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Tooltip Integrations",
-		-- TODO: de = "",
+		de = "Tooltip-Integration",	-- TODO: verify it.
 		es = "Integraciones con ventanas emergentes",
 		mx = "Integraciones con ventanas emergentes",
 		fr = "Intégrations des infobulles",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		it = "Integrazione nei tooltip",	-- TODO: verify it.
+		pt = "Integrações de Dica",	-- TODO: verify it.
 		ru = "Интеграция Подсказок",
-		-- TODO: ko = "",
+		ko = "툴팁 연동",	-- TODO: verify it.
 		cn = "启用鼠标提示",
 		tw = "啟用指標提示",
 	},

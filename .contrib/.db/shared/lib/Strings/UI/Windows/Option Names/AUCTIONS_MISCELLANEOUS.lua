@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Miscellaneous",
-		-- TODO: de = "",
+		de = "Verschiedenes",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Divers",	-- TODO: verify it.
+		it = "Varie",	-- TODO: verify it.
+		ko = "기타",	-- TODO: verify it.
+		pt = "Diversos",	-- TODO: verify it.
+		ru = "Разное",	-- TODO: verify it.
 		cn = "杂项",
 		tw = "其他",
 	},

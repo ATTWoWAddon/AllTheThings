@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Full Scan on Cooldown",
-		-- TODO: de = "",
+		de = "Vollständiger Scan in Abklingzeit",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Analyse complète en recharge",	-- TODO: verify it.
+		it = "Scansione completa in ricarica",	-- TODO: verify it.
+		ko = "전체 검색 재사용 대기 중",	-- TODO: verify it.
+		pt = "Varredura Completa em Recarga",	-- TODO: verify it.
+		ru = "Полное сканирование перезаряжается",	-- TODO: verify it.
 		cn = "完整扫描冷却中",
 		tw = "完整掃描冷卻中",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Exploration ID",
-		-- TODO: de = "",
+		de = "Erkundungs-ID",	-- TODO: verify it.
 		es = "Exploración ID",
 		mx = "ID de Exploración",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID d'exploration",	-- TODO: verify it.
+		it = "ID esplorazione",	-- TODO: verify it.
+		pt = "ID de Exploração",	-- TODO: verify it.
+		ru = "ID исследования",	-- TODO: verify it.
+		ko = "탐험 ID",	-- TODO: verify it.
 		cn = "探索 ID",
 		tw = "探索 ID",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Owned by %s",
-		-- TODO: de = "",
+		de = "Im Besitz von %s",	-- TODO: verify it.
 		es = "Poseído por %s",
 		mx = "Poseído por %s",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Possédé par %s",	-- TODO: verify it.
+		it = "Posseduto da %s",	-- TODO: verify it.
+		pt = "Possuído por %s",	-- TODO: verify it.
 		ru = "Имеется на %s",
-		-- TODO: ko = "",
+		ko = "%s 보유",	-- TODO: verify it.
 		cn = "拥有者 %s",
 		tw = "擁有者 %s",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Patch: ",
-		-- TODO: de = "",
+		de = "Patch: ",	-- TODO: verify it.
 		es = "Parche: ",
 		mx = "Parche: ",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Patch : ",	-- TODO: verify it.
+		it = "Patch: ",	-- TODO: verify it.
+		pt = "Patch: ",	-- TODO: verify it.
+		ru = "Патч: ",	-- TODO: verify it.
+		ko = "패치: ",	-- TODO: verify it.
 		cn = "补丁：",
 		tw = "版本： ",
 	},

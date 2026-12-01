@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Free for All",
-		-- TODO: de = "",
+		de = "Jeder gegen jeden",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Chacun pour soi",	-- TODO: verify it.
+		it = "Libero per tutti",	-- TODO: verify it.
+		ko = "자유 획득",	-- TODO: verify it.
+		pt = "Livre para Todos",	-- TODO: verify it.
+		ru = "Каждый за себя",	-- TODO: verify it.
 		cn = "自由拾取",
 		tw = "自由拾取",
 	},

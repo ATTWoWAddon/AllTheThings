@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Recipes: Fishing",
-		-- TODO: de = "",
+		de = "Rezepte: Angeln",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Recettes : Pêche",	-- TODO: verify it.
+		it = "Ricette: Pesca",	-- TODO: verify it.
+		ko = "제조법: 낚시",	-- TODO: verify it.
+		pt = "Receitas: Pesca",	-- TODO: verify it.
+		ru = "Рецепты: Рыбная ловля",	-- TODO: verify it.
 		cn = "配方：钓鱼",
 		tw = "配方：釣魚",
 	},

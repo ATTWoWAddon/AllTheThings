@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "The outline around the text of ATT windows.",
-		-- TODO: de = "",
+		de = "Die Kontur um den Text der ATT Fenster.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Le contour autour du texte des fenêtres d'ATT.",	-- TODO: verify it.
+		it = "Il contorno attorno al testo delle finestre di ATT.",	-- TODO: verify it.
+		pt = "O contorno ao redor do texto das janelas do ATT.",	-- TODO: verify it.
+		ru = "Обводка текста в окнах ATT.",	-- TODO: verify it.
+		ko = "ATT 창 텍스트 주위의 외곽선입니다.",	-- TODO: verify it.
 		cn = "ATT 窗口文字周围的描边。",
 		-- TODO: tw = "",
 	},

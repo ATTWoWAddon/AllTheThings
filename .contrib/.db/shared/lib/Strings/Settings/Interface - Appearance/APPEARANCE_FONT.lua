@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Font",
-		-- TODO: de = "",
+		de = "Schriftart",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Police",	-- TODO: verify it.
+		it = "Carattere",	-- TODO: verify it.
+		pt = "Fonte",	-- TODO: verify it.
+		ru = "Шрифт",	-- TODO: verify it.
+		ko = "글꼴",	-- TODO: verify it.
 		cn = "字体",
 		-- TODO: tw = "",
 	},

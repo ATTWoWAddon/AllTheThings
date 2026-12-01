@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Phases",
-		-- TODO: de = "",
+		de = "Phasen",	-- TODO: verify it.
 		es = "Fases",
 		mx = "Fases",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Phases",	-- TODO: verify it.
+		it = "Fasi",	-- TODO: verify it.
+		pt = "Fases",	-- TODO: verify it.
+		ru = "Фазы",	-- TODO: verify it.
+		ko = "단계",	-- TODO: verify it.
 		cn = "阶段",
 		tw = "階段",
 	},

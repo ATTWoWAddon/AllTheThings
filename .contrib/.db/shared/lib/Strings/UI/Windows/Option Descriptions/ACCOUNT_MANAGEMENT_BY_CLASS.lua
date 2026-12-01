@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "By Class:",
-		-- TODO: de = "",
+		de = "Nach Klasse:",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Par classe :",	-- TODO: verify it.
+		it = "Per classe:",	-- TODO: verify it.
+		ko = "직업별:",	-- TODO: verify it.
+		pt = "Por Classe:",	-- TODO: verify it.
+		ru = "По классу:",	-- TODO: verify it.
 		cn = "按职业：",
 		tw = "依職業：",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "This shows the contents of the sync queue.",
-		-- TODO: de = "",
+		de = "Hier wird der Inhalt der Synchronisierungswarteschlange angezeigt.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Affiche le contenu de la file de synchronisation.",	-- TODO: verify it.
+		it = "Qui viene mostrato il contenuto della coda di sincronizzazione.",	-- TODO: verify it.
+		ko = "동기화 대기열의 내용을 표시합니다.",	-- TODO: verify it.
+		pt = "Mostra o conteúdo da fila de sincronização.",	-- TODO: verify it.
+		ru = "Здесь отображается содержимое очереди синхронизации.",	-- TODO: verify it.
 		cn = "这会显示同步队列的内容。",
 		tw = "此處會顯示同步佇列的內容。",
 	},

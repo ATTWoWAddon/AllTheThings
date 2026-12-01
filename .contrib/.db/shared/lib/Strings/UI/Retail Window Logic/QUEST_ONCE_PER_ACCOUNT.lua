@@ -7,11 +7,11 @@ createLocalizationString({
 		de = "Einmalig pro Account Quest",
 		es = "Misión única por cuenta",
 		mx = "Misión única por cuenta",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Quête unique par compte",	-- TODO: verify it.
+		it = "Missione unica per account",	-- TODO: verify it.
+		pt = "Missão Uma Vez por Conta",	-- TODO: verify it.
 		ru = "Один-Раз-На-Аккаунт Задание",
-		-- TODO: ko = "",
+		ko = "계정당 1회 퀘스트",	-- TODO: verify it.
 		cn = "帐号一次性任务",
 		tw = "帳號一次性任務",
 	},

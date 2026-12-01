@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Main List changes take effect after a UI reload.",
-		-- TODO: de = "",
+		de = "Änderungen an der Hauptliste werden nach einem Neuladen des Interface wirksam.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Les modifications de la liste principale prennent effet après un rechargement de l'interface.",	-- TODO: verify it.
+		it = "Le modifiche alla Lista principale hanno effetto dopo un ricaricamento dell'interfaccia.",	-- TODO: verify it.
+		pt = "Alterações na Lista Principal entram em vigor após recarregar a interface.",	-- TODO: verify it.
+		ru = "Изменения Основного Списка вступают в силу после перезагрузки интерфейса.",	-- TODO: verify it.
+		ko = "메인 목록 변경 사항은 UI를 다시 불러온 후 적용됩니다.",	-- TODO: verify it.
 		cn = "主列表的更改将在界面重载后生效。",
 		-- TODO: tw = "",
 	},

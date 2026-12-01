@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Links",
-		-- TODO: de = "",
+		de = "Links",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Liens",	-- TODO: verify it.
+		it = "Link",	-- TODO: verify it.
+		pt = "Links",	-- TODO: verify it.
+		ru = "Ссылки",	-- TODO: verify it.
+		ko = "링크",	-- TODO: verify it.
 		cn = "链接",
 		-- TODO: tw = "",
 	},

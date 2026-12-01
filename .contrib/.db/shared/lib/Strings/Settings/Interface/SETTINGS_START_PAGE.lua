@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Start",
-		-- TODO: de = "",
+		de = "Start",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Accueil",	-- TODO: verify it.
+		it = "Inizio",	-- TODO: verify it.
+		pt = "Início",	-- TODO: verify it.
+		ru = "Начало",	-- TODO: verify it.
+		ko = "시작",	-- TODO: verify it.
 		cn = "开始",
 		-- TODO: tw = "",
 	},

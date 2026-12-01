@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Layer",
-		-- TODO: de = "",
+		de = "Ebene",	-- TODO: verify it.
 		es = "Capa",
 		mx = "Capa",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Couche",	-- TODO: verify it.
+		it = "Strato",	-- TODO: verify it.
+		pt = "Camada",	-- TODO: verify it.
+		ru = "Слой",	-- TODO: verify it.
+		ko = "레이어",	-- TODO: verify it.
 		cn = "位面",
 		tw = "相位",
 	},

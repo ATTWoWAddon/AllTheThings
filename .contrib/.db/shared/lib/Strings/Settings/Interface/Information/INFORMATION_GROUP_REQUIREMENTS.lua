@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Requirements",
-		-- TODO: de = "",
+		de = "Voraussetzungen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Prérequis",	-- TODO: verify it.
+		it = "Requisiti",	-- TODO: verify it.
+		pt = "Requisitos",	-- TODO: verify it.
+		ru = "Требования",	-- TODO: verify it.
+		ko = "요구 사항",	-- TODO: verify it.
 		cn = "所需条件",
 		tw = "需求",
 	},

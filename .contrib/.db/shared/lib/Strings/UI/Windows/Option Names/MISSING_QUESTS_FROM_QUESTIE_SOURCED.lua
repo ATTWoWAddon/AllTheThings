@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "From Questie (With ATT Sources)",
-		-- TODO: de = "",
+		de = "Aus Questie (mit ATT-Quellen)",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Depuis Questie (avec sources ATT)",	-- TODO: verify it.
+		it = "Da Questie (con fonti ATT)",	-- TODO: verify it.
+		ko = "Questie에서 (ATT 출처 포함)",	-- TODO: verify it.
+		pt = "Do Questie (Com Fontes do ATT)",	-- TODO: verify it.
+		ru = "Из Questie (с источниками ATT)",	-- TODO: verify it.
 		cn = "来自 Questie（含 ATT 来源）",
 		tw = "來自 Questie（含 ATT 資料來源）",
 	},

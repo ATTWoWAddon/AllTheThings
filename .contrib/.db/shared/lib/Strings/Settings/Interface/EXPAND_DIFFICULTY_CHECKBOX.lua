@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Expand Current Difficulty",
-		-- TODO: de = "",
+		de = "Aktuelle Schwierigkeit ausklappen",	-- TODO: verify it.
 		es = "Expandir la dificultad actual",
 		mx = "Expandir la dificultad actual",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Développer la difficulté actuelle",	-- TODO: verify it.
+		it = "Espandi difficoltà attuale",	-- TODO: verify it.
+		pt = "Expandir Dificuldade Atual",	-- TODO: verify it.
 		ru = "Развернуть Текущую Сложность",
-		-- TODO: ko = "",
+		ko = "현재 난이도 펼치기",	-- TODO: verify it.
 		cn = "展开当前难度",
 		tw = "展開當前難度",
 	},

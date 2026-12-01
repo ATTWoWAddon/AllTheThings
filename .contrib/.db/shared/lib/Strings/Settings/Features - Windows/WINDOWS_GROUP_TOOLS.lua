@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Tools",
-		-- TODO: de = "",
+		de = "Werkzeuge",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Outils",	-- TODO: verify it.
+		it = "Strumenti",	-- TODO: verify it.
+		pt = "Ferramentas",	-- TODO: verify it.
+		ru = "Инструменты",	-- TODO: verify it.
+		ko = "도구",	-- TODO: verify it.
 		cn = "工具",
 		-- TODO: tw = "",
 	},

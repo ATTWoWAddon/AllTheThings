@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "This text isn't an exported ATT profile.",
-		-- TODO: de = "",
+		de = "Dieser Text ist kein exportiertes ATT-Profil.",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Ce texte n'est pas un profil ATT exporté.",	-- TODO: verify it.
+		it = "Questo testo non è un profilo di ATT esportato.",	-- TODO: verify it.
+		pt = "Este texto não é um perfil exportado do ATT.",	-- TODO: verify it.
+		ru = "Этот текст не является экспортированным профилем ATT.",	-- TODO: verify it.
+		ko = "이 텍스트는 내보낸 ATT 프로필이 아닙니다.",	-- TODO: verify it.
 		cn = "此文本不是导出的 ATT 配置文件。",
 		-- TODO: tw = "",
 	},

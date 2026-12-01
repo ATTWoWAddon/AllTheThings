@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Prints stats for every ATT Runner",
-		-- TODO: de = "",
+		de = "Gibt Statistiken für jeden ATT-Runner aus",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Affiche les statistiques de chaque Runner d'ATT",	-- TODO: verify it.
+		it = "Mostra le statistiche di ogni Runner di ATT",	-- TODO: verify it.
+		pt = "Exibe estatísticas de cada Runner do ATT",	-- TODO: verify it.
+		ru = "Выводит статистику по каждому Runner ATT",	-- TODO: verify it.
+		ko = "모든 ATT Runner의 통계를 출력합니다",	-- TODO: verify it.
 		cn = "输出每个 ATT Runner 的统计数据。",
 		-- TODO: tw = "",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Rounded",
-		-- TODO: de = "",
+		de = "Abgerundet",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Arrondi",	-- TODO: verify it.
+		it = "Arrotondato",	-- TODO: verify it.
+		pt = "Arredondada",	-- TODO: verify it.
+		ru = "Скруглённые",	-- TODO: verify it.
+		ko = "둥근 모양",	-- TODO: verify it.
 		cn = "圆角",
 		-- TODO: tw = "",
 	},

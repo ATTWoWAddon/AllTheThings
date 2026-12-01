@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Invalid",
-		-- TODO: de = "",
+		de = "Ungültig",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Invalide",	-- TODO: verify it.
+		it = "Non valido",	-- TODO: verify it.
+		ko = "잘못됨",	-- TODO: verify it.
+		pt = "Inválido",	-- TODO: verify it.
+		ru = "Недопустимо",	-- TODO: verify it.
 		cn = "无效",
 		tw = "無效",
 	},

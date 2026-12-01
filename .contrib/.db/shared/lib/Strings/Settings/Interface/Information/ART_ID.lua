@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Art ID",
-		-- TODO: de = "",
+		de = "Grafik-ID",	-- TODO: verify it.
 		es = "Arte ID",
 		mx = "ID Arte",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID d'illustration",	-- TODO: verify it.
+		it = "ID grafica",	-- TODO: verify it.
+		pt = "ID da Arte",	-- TODO: verify it.
+		ru = "ID изображения",	-- TODO: verify it.
+		ko = "아트 ID",	-- TODO: verify it.
 		cn = "美术 ID",
 		tw = "美術 ID",
 	},

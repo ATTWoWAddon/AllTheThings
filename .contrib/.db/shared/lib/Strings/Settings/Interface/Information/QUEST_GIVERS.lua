@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Quest Givers",
-		-- TODO: de = "",
+		de = "Questgeber",	-- TODO: verify it.
 		es = "Asignadores de misiones",
 		mx = "Otorgadores de misiones",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
+		fr = "Donneurs de quête",	-- TODO: verify it.
+		it = "Datori di missione",	-- TODO: verify it.
+		pt = "Doadores de Missão",	-- TODO: verify it.
 		ru = "Квестодатели",
-		-- TODO: ko = "",
+		ko = "퀘스트 제공자",	-- TODO: verify it.
 		cn = "任务给予者",
 		tw = "任務給予者",
 	},

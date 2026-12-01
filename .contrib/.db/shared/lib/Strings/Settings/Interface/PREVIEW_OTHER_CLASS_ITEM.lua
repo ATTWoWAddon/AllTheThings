@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Another Class's Item",
-		-- TODO: de = "",
+		de = "Gegenstand einer anderen Klasse",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "Objet d'une autre classe",	-- TODO: verify it.
+		it = "Oggetto di un'altra classe",	-- TODO: verify it.
+		pt = "Item de Outra Classe",	-- TODO: verify it.
+		ru = "Предмет другого класса",	-- TODO: verify it.
+		ko = "다른 직업의 아이템",	-- TODO: verify it.
 		cn = "其他职业的物品",
 		-- TODO: tw = "",
 	},

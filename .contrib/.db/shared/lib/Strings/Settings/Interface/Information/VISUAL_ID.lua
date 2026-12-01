@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Visual ID",
-		-- TODO: de = "",
+		de = "Visuelle ID",	-- TODO: verify it.
 		es = "Visual ID",
 		mx = "ID Visual",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		-- TODO: ko = "",
+		fr = "ID visuel",	-- TODO: verify it.
+		it = "ID visivo",	-- TODO: verify it.
+		pt = "ID Visual",	-- TODO: verify it.
+		ru = "Визуальный ID",	-- TODO: verify it.
+		ko = "외형 ID",	-- TODO: verify it.
 		cn = "外观 ID",
 		tw = "外觀 ID",
 	},

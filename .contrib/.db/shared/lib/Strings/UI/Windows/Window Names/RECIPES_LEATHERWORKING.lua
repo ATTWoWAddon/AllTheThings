@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Recipes: Leatherworking",
-		-- TODO: de = "",
+		de = "Rezepte: Lederverarbeitung",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Recettes : Travail du cuir",	-- TODO: verify it.
+		it = "Ricette: Conciatura",	-- TODO: verify it.
+		ko = "제조법: 가죽세공",	-- TODO: verify it.
+		pt = "Receitas: Couraria",	-- TODO: verify it.
+		ru = "Рецепты: Кожевничество",	-- TODO: verify it.
 		cn = "配方：制皮",
 		tw = "配方：製皮",
 	},

@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Exclude Non-Collectibles",
-		-- TODO: de = "",
+		de = "Nicht sammelbare ausschließen",	-- TODO: verify it.
 		-- TODO: es = "",
 		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Exclure les non-collectionnables",	-- TODO: verify it.
+		it = "Escludi non collezionabili",	-- TODO: verify it.
+		ko = "수집 불가 항목 제외",	-- TODO: verify it.
+		pt = "Excluir Não Colecionáveis",	-- TODO: verify it.
+		ru = "Исключить несобираемое",	-- TODO: verify it.
 		cn = "排除非收藏品",
 		tw = "排除非收藏品",
 	},
