@@ -1258,7 +1258,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 							{ "i", 22050, 1 },	-- Brazier of Beckoning [Isalien]
 						},
 						-- #endif
-						provider = { "i", 22057 },	-- Brazier of Invocation
+						attunement = { { "i", 22057 } },	-- Brazier of Invocation
 						-- #if AFTER 4.0.3
 						sourceQuest = 8996,	-- Return to Bodley
 						u_sqs = true,	-- remove the u flag if sourcequests are completed

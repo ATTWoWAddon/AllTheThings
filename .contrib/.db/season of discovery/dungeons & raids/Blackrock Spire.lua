@@ -1283,7 +1283,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 
 
-				provider = { "i", 22057 },	-- Brazier of Invocation
+				attunement = { { "i", 22057 } },	-- Brazier of Invocation
 				groups = {
 					objective(2, {	-- 0/1 Left Piece of Lord Valthalak's Amulet
 						questID = 8966,	-- The Left Piece of Lord Valthalak's Amulet [WARRIOR, MAGE]
@@ -1773,7 +1773,7 @@ instanceroot(229, {	-- Blackrock Spire
 					},
 
 
-					provider = { "i", 22057 },	-- Brazier of Invocation
+					attunement = { { "i", 22057 } },	-- Brazier of Invocation
 					groups = {
 						i(22336),	-- Draconian Aegis of the Legion
 						applyclassicphase(SOD_PHASE_FOUR, i(228682, {	-- Lord Valthalak's Staff of Command

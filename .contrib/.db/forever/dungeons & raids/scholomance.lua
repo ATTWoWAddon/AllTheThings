@@ -753,7 +753,7 @@ instanceroot(246, {	-- Scholomance
 		n(16118, {	-- Kormok
 			description = "This boss can be summoned in Ras Frostwhisper's room using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: Ras Frostwhisper's room.",
 			cost = {{"i", 22052, 1}},	-- Brazier of Beckoning [Kormok]
-			provider = { "i", 22057 },	-- Brazier of Invocation
+			attunement = { { "i", 22057 } },	-- Brazier of Invocation
 			groups = {
 				i(22332),	-- Blade of Necromancy
 				i(22333),	-- Hammer of Divine Might

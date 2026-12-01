@@ -835,7 +835,7 @@ instanceroot(230, {	-- Dire Maul
 				n(16097, {	-- Isalien
 					description = "This boss can be summoned using items from the |cff3399ff(Dungeon Set 2 questline)|r.\nSummon Location: Alzzin the Wildshaper's room.",
 					cost = {{ "i", 22050, 1 }},	-- Brazier of Beckoning [Isalien]
-					provider = { "i", 22057 },	-- Brazier of Invocation
+					attunement = { { "i", 22057 } },	-- Brazier of Invocation
 					groups = {
 						objective(1, {	-- 0/1 Left Piece of Lord Valthalak's Amulet
 							questID = 8967,	-- The Left Piece of Lord Valthalak's Amulet [WARLOCK, DRUID]

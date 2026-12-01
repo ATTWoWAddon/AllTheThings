@@ -1846,7 +1846,7 @@ s(160883,13179,{f=6,loc=43}),
 s(162991,16676,{f=6,loc=44,lvl=54}),
 s(164862,22231,{b=1,f=4,loc=47,lvl=56}),
 s(160881,13173,{f=36})}}),
-n(16080,{cost={{"i",22049,1}},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: The Beast's room. (Requires parkour inside LBRS to the ledge above the entrance portal to access the old UBRS areas)",providers={{"i",22057}},g={
+n(16080,{attunement={{"i",22057}},cost={{"i",22049,1}},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: The Beast's room. (Requires parkour inside LBRS to the ledge above the entrance portal to access the old UBRS areas)",g={
 qo(1,{providers={{"i",21984}},questID=8966}),
 qo(2,{providers={{"i",22046}},questID=8989}),
 s(164902,22322,{b=1,f=23,lvl=56}),
@@ -1975,7 +1975,7 @@ s(160709,12965,{f=4,loc=46}),
 s(160708,12964,{f=6,loc=46}),
 s(164895,22311,{b=1,c={5,8,9},f=4,loc=47,lvl=56}),
 i(19227,{spellID=23677})}),
-n(16042,{cost={{"i",22056,1}},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: War Master Voone's room.",providers={{"i",22057}},g={
+n(16042,{attunement={{"i",22057}},cost={{"i",22056,1}},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: War Master Voone's room.",g={
 s(164910,22336,{b=1,f=8,lvl=58}),
 s(164909,22335,{b=1,f=28,lvl=58}),
 s(164890,22302,{b=1,c={5,8,9},f=4,loc=40,lvl=58}),
@@ -2294,7 +2294,7 @@ s(163455,18306,{f=4,loc=44}),
 s(163462,18313,{f=7,loc=40,spellID=1292149}),
 s(163469,18323,{f=32})}}),
 n(11491,{description="Talk to him for him to break down the door."}),
-n(16097,{cost={{"i",22050,1}},description="This boss can be summoned using items from the |cff3399ff(Dungeon Set 2 questline)|r.\nSummon Location: Alzzin the Wildshaper's room.",providers={{"i",22057}},g={
+n(16097,{attunement={{"i",22057}},cost={{"i",22050,1}},description="This boss can be summoned using items from the |cff3399ff(Dungeon Set 2 questline)|r.\nSummon Location: Alzzin the Wildshaper's room.",g={
 qo(1,{providers={{"i",21984}},questID=8967}),
 qo(2,{providers={{"i",22046}},questID=8990}),
 s(164969,22472,{b=1,f=5,loc=47,lvl=56}),
@@ -3735,7 +3735,7 @@ s(163636,18694,{f=6,loc=47}),
 r(1263078,{awp=16001,itemID=273112,learnedAt=300,requireSkill=171,skillID=2937}),
 i(273125,{awp=16001}),
 i(285960,{awp=16001})}),
-n(16118,{cost={{"i",22052,1}},description="This boss can be summoned in Ras Frostwhisper's room using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: Ras Frostwhisper's room.",providers={{"i",22057}},g={
+n(16118,{attunement={{"i",22057}},cost={{"i",22052,1}},description="This boss can be summoned in Ras Frostwhisper's room using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: Ras Frostwhisper's room.",g={
 s(164907,22332,{b=1,f=25,lvl=57,spellID=1302108}),
 s(164908,22333,{b=1,f=24,lvl=57}),
 s(164891,22303,{b=1,c={5,8,9},f=4,loc=46,lvl=57}),
@@ -4094,7 +4094,7 @@ s(163653,18720,{f=4,loc=41}),
 s(160948,13358,{f=5,loc=41}),
 s(160953,13369,{f=4,loc=47}),
 s(163040,16725,{b=1,f=7,loc=47,lvl=54})}}),
-n(16102,{cost={{"i",22051,1}},crs={16101},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits. Unfortunately, after the modifications made to the instance with 4.0.3, these drops become truly unobtainable even with the brazier.",providers={{"i",22057},{"o",181083}},g={
+n(16102,{attunement={{"i",22057}},cost={{"i",22051,1}},crs={16101},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits. Unfortunately, after the modifications made to the instance with 4.0.3, these drops become truly unobtainable even with the brazier.",providers={{"o",181083}},g={
 qo(1,{providers={{"i",21984}},questID=8968}),
 qo(2,{providers={{"i",22046}},questID=8991}),
 s(164905,22329,{b=1,f=1,lvl=58}),

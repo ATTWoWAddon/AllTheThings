@@ -3713,7 +3713,7 @@ s(128385,16676,{f=6,loc=44,lvl=54,q=3,rwp=40003}),
 s(132630,22231,{b=1,f=4,loc=47,lvl=56,q=3}),
 i(28972,{awp=20001,b=1,f=36,lvl=55,q=3,rwp=50004}),
 i(13173,{awp=11101,b=1,lvl=55,q=3,rwp=20001,u=2})}}),
-n(16080,{cost={{"i",22049,1}},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: The Beast's room. (Requires parkour inside LBRS to the ledge above the entrance portal to access the old UBRS areas)",phase=15,providers={{"i",22057}},rwp=40003,g={
+n(16080,{attunement={{"i",22057}},cost={{"i",22049,1}},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: The Beast's room. (Requires parkour inside LBRS to the ledge above the entrance portal to access the old UBRS areas)",phase=15,rwp=40003,g={
 qo(2,{providers={{"i",21984}},questID=8966}),
 qo(2,{providers={{"i",22046}},questID=8989}),
 s(132721,22322,{b=1,f=23,lvl=56,q=3}),
@@ -3840,7 +3840,7 @@ s(132710,22311,{b=1,c={5,8,9},f=4,loc=47,lvl=56,phase=15,q=3,rwp=40003}),
 i(19227,{phase=13,q=3}),
 prof(393,{
 i(12731,{q=4})})}}),
-n(16042,{cost={{"i",22056,1}},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: War Master Voone's room.",phase=15,providers={{"i",22057}},rwp=40003,g={
+n(16042,{attunement={{"i",22057}},cost={{"i",22056,1}},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: War Master Voone's room.",phase=15,rwp=40003,g={
 s(132735,22336,{b=1,f=8,lvl=58,q=3}),
 s(132734,22335,{b=1,f=28,lvl=58,q=3}),
 s(132701,22302,{b=1,c={5,8,9},f=4,loc=40,lvl=58,q=3}),
@@ -4037,7 +4037,7 @@ s(129267,18319,{b=1,f=6,loc=40,lvl=53,q=3}),
 s(129261,18313,{b=1,f=7,loc=40,lvl=53,q=3}),
 s(129254,18306,{b=1,f=4,loc=44,lvl=53,q=2})}}),
 n(11491,{description="Talk to him for him to break down the door."}),
-n(16097,{cost={{"i",22050,1}},description="This boss can be summoned using items from the |cff3399ff(Dungeon Set 2 questline)|r.\nSummon Location: Alzzin the Wildshaper's room.",phase=15,providers={{"i",22057}},rwp=40003,g={
+n(16097,{attunement={{"i",22057}},cost={{"i",22050,1}},description="This boss can be summoned using items from the |cff3399ff(Dungeon Set 2 questline)|r.\nSummon Location: Alzzin the Wildshaper's room.",phase=15,rwp=40003,g={
 qo(2,{providers={{"i",21984}},questID=8967}),
 qo(2,{providers={{"i",22046}},questID=8990}),
 s(132714,22315,{b=1,f=23,lvl=56,q=3}),
@@ -5102,7 +5102,7 @@ s(126516,14502,{b=1,f=5,loc=45,lvl=57,q=3}),
 s(126527,14522,{b=1,f=6,loc=46,lvl=57,q=3}),
 s(129598,18694,{b=1,f=6,loc=47,lvl=57,q=3}),
 crit(548,{achID=645,awp=30002,id=1})}}),
-n(16118,{cost={{"i",22052,1}},description="This boss can be summoned in Ras Frostwhisper's room using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: Ras Frostwhisper's room.",phase=15,providers={{"i",22057}},rwp=40003,g={
+n(16118,{attunement={{"i",22057}},cost={{"i",22052,1}},description="This boss can be summoned in Ras Frostwhisper's room using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: Ras Frostwhisper's room.",phase=15,rwp=40003,g={
 s(132731,22332,{b=1,f=25,lvl=57,q=3}),
 s(132732,22333,{b=1,f=24,lvl=57,q=3}),
 s(132702,22303,{b=1,c={5,8,9},f=4,loc=46,lvl=57,q=3}),
@@ -5436,7 +5436,7 @@ s(129624,18720,{b=1,f=4,loc=41,lvl=58,q=3}),
 s(125637,13358,{b=1,f=5,loc=41,lvl=58,q=3}),
 s(125648,13369,{b=1,f=4,loc=47,lvl=58,q=3}),
 s(128434,16725,{b=1,f=7,loc=47,lvl=54,q=3,rwp=40003})}}),
-n(16102,{awp=11101,cost={{"i",22051,1}},crs={16101},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits. Unfortunately, after the modifications made to the instance with 4.0.3, these drops become truly unobtainable even with the brazier.",phase=15,providers={{"i",22057},{"o",181083}},rwp=40003,g={
+n(16102,{attunement={{"i",22057}},awp=11101,cost={{"i",22051,1}},crs={16101},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits. Unfortunately, after the modifications made to the instance with 4.0.3, these drops become truly unobtainable even with the brazier.",phase=15,providers={{"o",181083}},rwp=40003,g={
 qo(2,{providers={{"i",21984}},questID=8968}),
 qo(2,{providers={{"i",22046}},questID=8991}),
 s(132728,22329,{b=1,f=1,lvl=58,q=3}),

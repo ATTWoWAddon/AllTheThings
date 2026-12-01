@@ -951,7 +951,7 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 					cost = {
 						{ "i", 22050, 1 },	-- Brazier of Beckoning [Isalien]
 					},
-					provider = { "i", 22057 },	-- Brazier of Invocation
+					attunement = { { "i", 22057 } },	-- Brazier of Invocation
 					groups = {
 						objective(2, {	-- 0/1 Left Piece of Lord Valthalak's Amulet
 							questID = 8967,	-- The Left Piece of Lord Valthalak's Amulet [WARLOCK, DRUID]

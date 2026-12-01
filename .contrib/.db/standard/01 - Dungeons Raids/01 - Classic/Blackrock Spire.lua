@@ -1374,7 +1374,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				u_sqs = true,	-- remove the u flag if sourcequests are completed
 				-- #endif
 
-				provider = { "i", 22057 },	-- Brazier of Invocation
+				attunement = { { "i", 22057 } },	-- Brazier of Invocation
 				timeline = { REMOVED_4_0_3 },
 				groups = {
 					objective(2, {	-- 0/1 Left Piece of Lord Valthalak's Amulet
@@ -1847,10 +1847,11 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					-- #elseif AFTER 4.0.3
 						-- #if BEFORE 6.0.2
 						u_providers = true,	-- remove the u flag if providers are available
+						provider = { "i", 22057 },	-- Brazier of Invocation (checked by u_providers)
 						-- #endif
 					-- #endif
 
-					provider = { "i", 22057 },	-- Brazier of Invocation
+					attunement = { { "i", 22057 } },	-- Brazier of Invocation
 					timeline = { REMOVED_4_0_3 },
 					groups = {
 						i(22336),	-- Draconian Aegis of the Legion

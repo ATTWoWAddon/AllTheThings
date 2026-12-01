@@ -901,10 +901,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						u_sqs = true,	-- remove the u flag if sourcequests are completed
 						-- #endif
 
-						providers = {
-							{ "i", 22057 },	-- Brazier of Invocation
-							{ "o", 181083 },	-- Sothos and Jarien's Heirlooms
-						},
+						provider = { "o", 181083 },	-- Sothos and Jarien's Heirlooms
+						attunement = { { "i", 22057 } },	-- Brazier of Invocation
 						timeline = { ADDED_1_11_1, REMOVED_4_0_3 },
 						groups = {
 							objective(2, {	-- 0/1 Left Piece of Lord Valthalak's Amulet

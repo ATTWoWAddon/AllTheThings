@@ -985,10 +985,11 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		-- #elseif AFTER 4.0.3
 			-- #if BEFORE 5.0.4
 			u_providers = true,	-- remove the u flag if providers are available
+			provider = { "i", 22057 },	-- Brazier of Invocation (checked by u_providers)
 			-- #endif
 		-- #endif
 
-		provider = { "i", 22057 },	-- Brazier of Invocation
+		attunement = { { "i", 22057 } },	-- Brazier of Invocation
 		timeline = { REMOVED_4_0_3 },
 		groups = {
 			i(22332),	-- Blade of Necromancy

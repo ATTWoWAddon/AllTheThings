@@ -1073,7 +1073,7 @@ instanceroot(229, {	-- Blackrock Spire
 			n(16080, {	-- Mor Grayhoof
 				description = "This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: The Beast's room. (Requires parkour inside LBRS to the ledge above the entrance portal to access the old UBRS areas)",
 				cost = {{ "i", 22049, 1 }},	-- Brazier of Beckoning [Mor Grayhoof]
-				provider = { "i", 22057 },	-- Brazier of Invocation
+				attunement = { { "i", 22057 } },	-- Brazier of Invocation
 				groups = {
 					objective(1, {	-- 0/1 Left Piece of Lord Valthalak's Amulet
 						questID = 8966,	-- The Left Piece of Lord Valthalak's Amulet [WARRIOR, MAGE]
@@ -1319,7 +1319,7 @@ instanceroot(229, {	-- Blackrock Spire
 				n(16042, {	-- Lord Valthalak
 					description = "This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: War Master Voone's room.",
 					cost = {{ "i", 22056, 1 }},	-- Brazier of Beckoning [Lord Valthalak]
-					provider = { "i", 22057 },	-- Brazier of Invocation
+					attunement = { { "i", 22057 } },	-- Brazier of Invocation
 					groups = {
 						i(22336),	-- Draconian Aegis of the Legion
 						i(22335),	-- Lord Valthalak's Staff of Command

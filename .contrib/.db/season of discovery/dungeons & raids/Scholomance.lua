@@ -911,7 +911,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 
 
-		provider = { "i", 22057 },	-- Brazier of Invocation
+		attunement = { { "i", 22057 } },	-- Brazier of Invocation
 		groups = {
 			applyclassicphase(SOD_PHASE_FOUR, i(228026, {	-- Blade of Blackwood
 				timeline = { ADDED_1_15_3 },
