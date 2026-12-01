@@ -1884,6 +1884,9 @@ root(ROOTS.HiddenQuestTriggers, {
 	q(8458, {	-- Completes with The Corrupter (2/5) (1481)
 		races = HORDE_ONLY,
 	}),
+	q(92822, {	-- Accepting Umarak's offer to change your centaur clan (Gelkis to Magram, per a report)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
 	q(92823, {	-- Accepting Umarak's offer to change your centaur clan (Magram to Gelkis, per a report)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
