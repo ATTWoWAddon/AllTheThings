@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "启用此选项后，弹出列表会列出提供此事物的其他地点，例如共享物品的商人。",
 		-- TODO: tw = "",
 	},
 })

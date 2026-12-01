@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "列出你从 ATT 默认值更改过的设置。",
 		-- TODO: tw = "",
 	},
 })

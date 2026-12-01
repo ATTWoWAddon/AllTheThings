@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "此快捷键所打开和关闭的窗口。",
 		-- TODO: tw = "",
 	},
 })

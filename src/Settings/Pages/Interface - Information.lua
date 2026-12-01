@@ -967,7 +967,7 @@ local InformationTypes = {
 	}),
 
 	-- Contextual fields
-	CreateInformationType("parent", { text = "Parent", priority = 1.1, ShouldDisplayInExternalTooltips = false,
+	CreateInformationType("parent", { text = L.PARENT, priority = 1.1, ShouldDisplayInExternalTooltips = false,
 		Process = function(t, reference, tooltipInfo)
 			if not reference.itemID then
 				local parent = reference.parent or reference.sourceParent;
@@ -1305,7 +1305,7 @@ local InformationTypes = {
 	});
 	CreateInformationType("sym", {
 		priority = 2.8,
-		text = "SymLink",
+		text = L.SYMLINK,
 		ForceActive = true,
 		ShouldDisplayInExternalTooltips = false,
 		Process = function(t, reference, tooltipInfo)

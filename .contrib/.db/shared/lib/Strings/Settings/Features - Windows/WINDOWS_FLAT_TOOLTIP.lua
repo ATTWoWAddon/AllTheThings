@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "将此窗口显示为单个平铺列表，而不是按类别分组。\n\n立即生效。",
 		-- TODO: tw = "",
 	},
 })

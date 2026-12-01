@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "ATT 未向游戏的鼠标提示添加任何内容。",
 		-- TODO: tw = "",
 	},
 })

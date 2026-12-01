@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "启用此选项后，每部影片在此账号首次观看时会正常播放，之后才会跳过。\n\n引擎内的过场动画没有可与插件共享的 ID，因此启用此选项时它们始终会播放。",
 		-- TODO: tw = "",
 	},
 })

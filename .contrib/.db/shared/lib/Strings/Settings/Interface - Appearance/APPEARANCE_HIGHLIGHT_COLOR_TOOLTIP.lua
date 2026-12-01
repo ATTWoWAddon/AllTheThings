@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "鼠标悬停行的颜色。白色即游戏自带的高亮。",
 		-- TODO: tw = "",
 	},
 })

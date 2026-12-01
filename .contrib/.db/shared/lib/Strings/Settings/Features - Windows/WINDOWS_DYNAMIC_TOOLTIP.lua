@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "在主列表中将此窗口显示为一个类别。\n\n界面重载后生效。",
 		-- TODO: tw = "",
 	},
 })

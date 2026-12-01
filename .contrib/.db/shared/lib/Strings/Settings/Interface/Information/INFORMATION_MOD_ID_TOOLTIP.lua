@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "此物品版本的修正参数，例如其难度。",
 		tw = "此物品版本的修飾參數，例如難度。",
 	},
 })

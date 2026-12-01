@@ -189,8 +189,13 @@ local function BuildCommands()
 				entry = { command = "/att " .. command, text = "/att " .. command }
 				if help then
 					entryByHelp[help] = entry
-					entry.usage = #help > 1 and help[1] or nil
-					entry.description = table.concat(help, "\n", #help > 1 and 2 or 1)
+					local usage, description = app.ChatCommands.GetLocalizedHelp(command, help)
+					if #help > 1 then
+						entry.usage = usage
+						entry.description = description or table.concat(help, "\n", 2)
+					else
+						entry.description = description or usage or help[1]
+					end
 				else
 					entry.description = "|cff808080" .. L.COMMANDS_NO_HELP .. "|r"
 				end

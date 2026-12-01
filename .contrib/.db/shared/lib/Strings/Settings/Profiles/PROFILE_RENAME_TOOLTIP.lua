@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "将选定的配置文件重命名为“新配置”输入框中的名称。其设置和使用它的角色都会保留。“默认”配置文件无法重命名。",
 		-- TODO: tw = "",
 	},
 })

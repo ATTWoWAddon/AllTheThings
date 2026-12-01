@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "在游戏选项中打开快捷键，ATT 的快捷键位于“插件”部分。",
 		-- TODO: tw = "",
 	},
 })

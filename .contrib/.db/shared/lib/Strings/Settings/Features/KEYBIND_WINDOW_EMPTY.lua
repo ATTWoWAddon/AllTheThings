@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "“窗口%d”尚未指定窗口。请在 ATT 设置的“快捷键”页面选择一个。",
 		-- TODO: tw = "",
 	},
 })

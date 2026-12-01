@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Also Available From",
+		cn = "其他来源",
 	},
 })

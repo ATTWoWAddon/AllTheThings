@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "以你职业颜色显示的锐利边框。",
 		-- TODO: tw = "",
 	},
 })

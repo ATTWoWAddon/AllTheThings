@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		-- TODO: cn = "",
+		cn = "在你的最高价格范围内没有可购买的未收藏外观。",
 		-- TODO: tw = "",
 	},
 })

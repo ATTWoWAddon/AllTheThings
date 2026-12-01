@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "随着你收集得越来越多，进度文字的颜色会从第一种颜色渐变到第二种颜色。",
 		-- TODO: tw = "",
 	},
 })

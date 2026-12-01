@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "游戏用来描述此特定物品版本的原始文本。",
 		tw = "遊戲用來描述此特定物品版本的原始字串。",
 	},
 })

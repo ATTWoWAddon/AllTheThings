@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "你自己选择要追踪的内容，与任何其他模式都不相同。",
 		-- TODO: tw = "",
 	},
 })

@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "显示所有页面和选项。\n\n关闭时仅显示常用选项和你更改过的选项。搜索始终能找到全部选项。",
 		-- TODO: tw = "",
 	},
 })

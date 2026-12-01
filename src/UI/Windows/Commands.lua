@@ -17,10 +17,19 @@ app:CreateWindow("Commands", {
 			local help = app.ChatCommands.Help[command]
 
 			if not help then
-				return "|cffff8080No help provided.|r"
+				return "|cffff8080" .. L.COMMANDS_NO_HELP .. "|r"
 			end
 
-			return table.concat(help, "\n")
+			local usage, description = app.ChatCommands.GetLocalizedHelp(command, help)
+			if description then
+				return usage .. "\n" .. description
+			end
+
+			local lines = {}
+			for i,line in ipairs(help) do
+				lines[i] = (i == 1 and usage) or line
+			end
+			return table.concat(lines, "\n")
 		end
 
 		local function BuildCommandList()

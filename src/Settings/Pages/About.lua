@@ -95,7 +95,8 @@ for _,link in ipairs(Links) do
 end
 y = y - 40
 
-y = y - settings.CreatePageSectionHeader(content, CREDITS or "Credits", y)
+local creditsLabel = (CREDITS and CREDITS ~= "Credits" and CREDITS) or L.ABOUT_CREDITS
+y = y - settings.CreatePageSectionHeader(content, creditsLabel, y)
 AddText(L.ABOUT_BOTTOM:format(
 	app.TableConcat(ACTIVE_CONTRIBUTORS, nil, nil, ", "),
 	app.TableConcat(HALL_OF_FAME, nil, nil, ", "),

@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "此事物在 ATT 中的所属位置。",
 		tw = "此項目在 ATT 中的分類位置。",
 	},
 })

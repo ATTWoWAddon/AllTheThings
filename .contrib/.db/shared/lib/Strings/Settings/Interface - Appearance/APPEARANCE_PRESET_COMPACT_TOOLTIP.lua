@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "更小的文字和更紧凑的行距，让屏幕上显示更多内容。",
 		-- TODO: tw = "",
 	},
 })

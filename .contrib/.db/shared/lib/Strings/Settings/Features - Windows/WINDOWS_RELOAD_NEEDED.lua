@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "主列表的更改将在界面重载后生效。",
 		-- TODO: tw = "",
 	},
 })

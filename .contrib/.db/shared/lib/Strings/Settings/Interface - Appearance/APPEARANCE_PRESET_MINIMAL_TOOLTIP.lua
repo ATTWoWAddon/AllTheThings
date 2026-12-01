@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "无边框、无滚动条，背景透明。",
 		-- TODO: tw = "",
 	},
 })

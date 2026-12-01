@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "此文本不是导出的 ATT 配置文件。",
 		-- TODO: tw = "",
 	},
 })
