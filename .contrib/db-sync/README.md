@@ -33,8 +33,15 @@ inspect a specific run, including a pull request, use `--source actions
 
 The **Parser Distribution** workflow rebuilds all eight supported game versions
 from source on Windows. The bundle also carries that commit's tracked `.beta`
-and `.ptr` preview snapshots. Build logs list differences from the tracked
+and `.ptr` preview snapshots. The build uses the contributor format and US
+Central time for phase dates. For pre-Wrath achievements, Parser assigns some
+internal criterion IDs in traversal order. The build reuses their Git numbering
+only after matching the generated criteria, references and translations.
+Build logs list differences from the tracked
 checkout. During Phase 1, contributors continue to update the repository DB.
+A public build must match the tracked files byte for byte. When they differ,
+the workflow lists the paths and stops before uploading. A read-only PR build
+can still offer a preview for contributors working on a DB update.
 The developer bundle uses the standard Retail configuration. Player releases
 use the separate Release workflow and its simplified Retail configuration.
 
@@ -57,7 +64,8 @@ file from the pair.
 ## Optional checkout hook
 
 Run `git config core.hooksPath .githooks` once per clone to enable automatic
-sync after checkout. If the clone already has custom hooks, integrate
+sync after a branch or commit checkout. Checking out individual files skips the
+hook so you can restore tracked data. If the clone already has custom hooks, integrate
 `.githooks/run-db-sync` into that setup. Git for Windows provides the hook
 shell. The hook prefers `py -3` on Windows and otherwise looks for Python 3.
 

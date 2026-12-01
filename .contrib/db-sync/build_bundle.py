@@ -11,6 +11,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 from pathlib import Path
 
+from stabilize_criteria import stabilize_criteria
 from sync_db import current_identity
 
 
@@ -114,6 +115,7 @@ def write_bundle(db, baseline, files, output, key):
     print(f"Bundled {len(files)} files. Differences from tracked db/: {len(differences)}.")
     for name in sorted(differences):
         print(f"  {name}")
+    return differences
 
 
 def main():
@@ -121,6 +123,8 @@ def main():
     parser.add_argument("--repo", type=Path, required=True, help="Git checkout of the source commit")
     parser.add_argument("--commit", help="expected full source commit ID")
     parser.add_argument("--output", type=Path, required=True, help="directory for the ZIP and manifest")
+    parser.add_argument("--allow-drift", action="store_true",
+                        help="allow a read-only PR preview to differ from its tracked DB")
     args = parser.parse_args()
     repo = args.repo.resolve()
     object_format, commit = current_identity(repo)
@@ -141,10 +145,16 @@ def main():
         for preview in PREVIEWS:
             shutil.copytree(baseline / preview, db / preview)
         parse_flavors(tree)
+        # Pre-Wrath exports use private, run-dependent IDs for some criteria.
+        for flavor in ("Vanilla", "VanillaSOD", "TBC"):
+            stabilize_criteria(db / flavor, baseline / flavor)
         files = validate_db(db, tree / "AllTheThings.toc")
         args.output.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=args.output) as staging:
-            write_bundle(db, baseline, files, Path(staging), f"{object_format}-{commit}")
+            differences = write_bundle(db, baseline, files, Path(staging), f"{object_format}-{commit}")
+            if differences and not args.allow_drift:
+                raise ValueError("Distribution stopped: the generated DB differs from the Git snapshot. "
+                                 "Check the listed paths and rebuild the tracked DB as needed.")
             for asset in Path(staging).iterdir():
                 asset.replace(args.output / asset.name)
 

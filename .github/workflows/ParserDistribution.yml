@@ -67,7 +67,9 @@ jobs:
         env:
           SOURCE_SHA: ${{ needs.source.outputs.sha }}
         run: |
-          python tools/.contrib/db-sync/build_bundle.py --repo source --output "$env:RUNNER_TEMP/db-assets" --commit $env:SOURCE_SHA
+          $options = @()
+          if ($env:GITHUB_EVENT_NAME -eq 'pull_request') { $options += '--allow-drift' }
+          python tools/.contrib/db-sync/build_bundle.py --repo source --output "$env:RUNNER_TEMP/db-assets" --commit $env:SOURCE_SHA @options
       - name: Upload the commit-matched pair
         uses: actions/upload-artifact@v7
         with:
@@ -159,6 +161,7 @@ jobs:
           path: tools
           sparse-checkout: |
             .contrib/db-sync
+            .githooks
             tests/db_sync
           persist-credentials: false
       - uses: actions/setup-python@v6
