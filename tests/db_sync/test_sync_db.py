@@ -187,6 +187,33 @@ class SourceSwitchTests(unittest.TestCase):
         self.install("actions")
         self.assertEqual((self.db / "data.lua").read_bytes(), b"generated")
 
+    def test_missing_legacy_evidence_keeps_local_copy(self):
+        self.install("release")
+        stamp = sync.read_stamp(self.root)
+        del stamp["files"]
+        sync.stamp_path(self.root).write_text(json.dumps(stamp), encoding="utf-8")
+        self.release_available = False
+        with self.assertRaisesRegex(sync.SyncError, "Local db changes"):
+            self.install("repo")
+        self.assertEqual(sync.read_stamp(self.root), stamp)
+        self.assertEqual((self.db / "data.lua").read_bytes(), b"generated")
+
+    def test_generic_parser_artifact_is_skipped_in_legacy_lookup(self):
+        runs = [
+            {"headSha": self.sha, "createdAt": "2", "databaseId": 2},
+            {"headSha": self.sha, "createdAt": "1", "databaseId": 1},
+        ]
+        def list_artifacts(args, *other, **kwargs):
+            if args[:2] == ["gh", "run"]:
+                result = runs
+            else:
+                names = (["db"] if "/runs/2/" in args[-1]
+                         else [f"db-{self.sha}", f"db-{self.sha}-checksums"])
+                result = {"artifacts": [{"name": item, "expired": False} for item in names]}
+            return subprocess.CompletedProcess(args, 0, json.dumps(result), "")
+        with patch.object(sync, "run", list_artifacts):
+            self.assertEqual(sync.find_run(self.root, self.repo, self.sha), 1)
+
     def test_lookup_can_fall_back_to_the_next_remote(self):
         def inaccessible_fork(root, repository, artifact_name, commit):
             if repository == "fork/AllTheThings":
@@ -206,6 +233,18 @@ class SourceSwitchTests(unittest.TestCase):
                 self.install("release")
         self.assertEqual(sync.read_stamp(self.root), {})
         self.assertEqual((self.db / "data.lua").read_bytes(), b"tracked\r\n")
+
+    def test_edit_during_download_preserves_db_and_previous_stamp(self):
+        self.install("repo")
+        original = sync.read_stamp(self.root)
+        def edit_file(url, destination):
+            (self.db / "data.lua").write_bytes(b"edit made during download")
+            return self.download_release(url, destination)
+        with patch.object(sync, "download_public_file", edit_file):
+            with self.assertRaisesRegex(sync.SyncError, "changed during synchronization"):
+                self.install("release")
+        self.assertEqual(sync.read_stamp(self.root), original)
+        self.assertEqual((self.db / "data.lua").read_bytes(), b"edit made during download")
 
     def test_implicit_actions_excludes_pr_bundles_and_accepts_master_backfills(self):
         metadata = {

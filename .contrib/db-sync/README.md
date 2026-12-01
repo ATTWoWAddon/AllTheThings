@@ -19,6 +19,10 @@ protected. Stash or move your work before replacing it intentionally. The
 `--force` option discards unstaged DB changes; staged changes must be resolved
 first. The script verifies all files before replacing the directory.
 
+Older installations recorded only the commit ID. The first switch can need
+the original checksum manifest to recognize an installed DB that differs from
+Git. If that manifest has expired, the tool keeps the local copy.
+
 Actions downloads require an authenticated GitHub CLI (`gh`). Use `--repo
 OWNER/REPO` or `ATT_DB_REPOSITORY=OWNER/REPO` to query a repository first. The
 other candidates are `origin`, `upstream` and `ATTWoWAddon/AllTheThings`. To

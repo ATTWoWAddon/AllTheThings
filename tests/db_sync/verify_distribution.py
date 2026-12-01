@@ -76,7 +76,7 @@ def main():
         raise AssertionError(f'Local edit protection failed: {refusal.stderr}')
     drift = sorted(key for key in original.keys() | packaged.keys()
                    if original.get(key) != packaged.get(key))
-    summary = (f"Verified {' → '.join(cycle)} without --force, including local edit protection. "
+    summary = (f"Verified {' -> '.join(cycle)} without --force, including local edit protection. "
                f"{len(packaged)} distributed files; {len(drift)} differ from the Git checkout.")
     print(summary, flush=True)
     if drift:
