@@ -308,7 +308,8 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 			q(2874, {	-- Deliver to MacKinley
 				sourceQuest = 2873,	-- Stoley's Shipment
 				qg = 7881,	-- Stoley
-				qi = 9245,	-- Stoley's Bottle
+				qi = 9245,	-- Stoley's Bottle (PQI!)
+				coord = { 67.1, 24.0, MAP.TANARIS },
 				maps = { MAP.STRANGLETHORN_VALE },
 				lvl = 40,
 				groups = {
