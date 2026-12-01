@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Текст прогресса",	-- TODO: verify it.
 		ko = "진행도 텍스트",	-- TODO: verify it.
 		cn = "进度文字",
-		-- TODO: tw = "",
+		tw = "進度文字",
 	},
 })

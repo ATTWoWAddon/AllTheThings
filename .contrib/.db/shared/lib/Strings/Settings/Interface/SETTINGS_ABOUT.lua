@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Об аддоне",	-- TODO: verify it.
 		ko = "정보",	-- TODO: verify it.
 		cn = "关于",
-		-- TODO: tw = "",
+		tw = "關於",
 	},
 })

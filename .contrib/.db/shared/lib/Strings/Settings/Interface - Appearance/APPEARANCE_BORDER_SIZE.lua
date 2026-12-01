@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Толщина рамки",	-- TODO: verify it.
 		ko = "테두리 두께",	-- TODO: verify it.
 		cn = "边框粗细",
-		-- TODO: tw = "",
+		tw = "邊框粗細",
 	},
 })

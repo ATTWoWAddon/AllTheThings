@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Найти цель",	-- TODO: verify it.
 		ko = "대상 찾기",	-- TODO: verify it.
 		cn = "查找目标",
-		-- TODO: tw = "",
+		tw = "尋找目標",
 	},
 })

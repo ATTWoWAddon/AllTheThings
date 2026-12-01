@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Для всей учётной записи",	-- TODO: verify it.
 		ko = "계정 공유",	-- TODO: verify it.
 		cn = "账号通用",
-		-- TODO: tw = "",
+		tw = "帳號共通",
 	},
 })

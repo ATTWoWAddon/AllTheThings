@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Режимы",	-- TODO: verify it.
 		ko = "모드",	-- TODO: verify it.
 		cn = "模式",
-		-- TODO: tw = "",
+		tw = "模式",
 	},
 })

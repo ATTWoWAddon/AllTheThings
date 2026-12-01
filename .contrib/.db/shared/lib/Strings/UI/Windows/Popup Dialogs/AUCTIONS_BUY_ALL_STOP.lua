@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Parar",	-- TODO: verify it.
 		ru = "Стоп",	-- TODO: verify it.
 		cn = "停止",
-		-- TODO: tw = "",
+		tw = "停止",
 	},
 })

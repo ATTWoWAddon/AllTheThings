@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Требуется одно из: %s",	-- TODO: verify it.
 		ko = "다음 중 하나 필요: %s",	-- TODO: verify it.
 		cn = "需要以下之一：%s",
-		-- TODO: tw = "",
+		tw = "需要下列任一項：%s",
 	},
 })

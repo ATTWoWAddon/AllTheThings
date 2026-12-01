@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Comprar Tudo já está em execução.",	-- TODO: verify it.
 		ru = "«Купить всё» уже выполняется.",	-- TODO: verify it.
 		cn = "“全部购买”已在运行。",
-		-- TODO: tw = "",
+		tw = "「全部購買」正在進行中。",
 	},
 })

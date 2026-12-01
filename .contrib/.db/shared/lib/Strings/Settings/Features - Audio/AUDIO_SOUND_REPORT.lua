@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Сообщение",	-- TODO: verify it.
 		ko = "보고",	-- TODO: verify it.
 		cn = "报告",
-		-- TODO: tw = "",
+		tw = "回報",
 	},
 })

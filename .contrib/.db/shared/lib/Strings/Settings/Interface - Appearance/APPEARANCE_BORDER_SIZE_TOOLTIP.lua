@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Толщина рамок окон ATT. Изменить можно только квадратные рамки.",	-- TODO: verify it.
 		ko = "ATT 창 테두리의 두께입니다. 사각 테두리만 변경할 수 있습니다.",	-- TODO: verify it.
 		cn = "ATT 窗口边框的粗细。仅方形边框可以更改。",
-		-- TODO: tw = "",
+		tw = "調整 ATT 視窗的邊框粗細。只有直角邊框可以調整。",
 	},
 })

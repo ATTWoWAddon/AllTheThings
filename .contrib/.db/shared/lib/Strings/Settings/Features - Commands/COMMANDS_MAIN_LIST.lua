@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Открывает Основной Список.",	-- TODO: verify it.
 		ko = "메인 목록을 엽니다.",	-- TODO: verify it.
 		cn = "打开主列表。",
-		-- TODO: tw = "",
+		tw = "開啟主清單。",
 	},
 })

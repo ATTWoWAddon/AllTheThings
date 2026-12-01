@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Минимальный",	-- TODO: verify it.
 		ko = "최소",	-- TODO: verify it.
 		cn = "极简",
-		-- TODO: tw = "",
+		tw = "極簡",
 	},
 })

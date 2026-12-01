@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Толстая",	-- TODO: verify it.
 		ko = "두껍게",	-- TODO: verify it.
 		cn = "粗",
-		-- TODO: tw = "",
+		tw = "粗",
 	},
 })

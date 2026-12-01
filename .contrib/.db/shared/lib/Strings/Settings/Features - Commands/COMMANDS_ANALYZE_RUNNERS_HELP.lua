@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Выводит статистику по каждому Runner ATT",	-- TODO: verify it.
 		ko = "모든 ATT Runner의 통계를 출력합니다",	-- TODO: verify it.
 		cn = "输出每个 ATT Runner 的统计数据。",
-		-- TODO: tw = "",
+		tw = "顯示 ATT 各個執行器（Runner）的統計資料。",
 	},
 })

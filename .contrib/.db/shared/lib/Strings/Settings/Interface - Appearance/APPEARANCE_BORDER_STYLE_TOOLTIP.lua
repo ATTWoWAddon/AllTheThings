@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Форма рамок окон ATT.",	-- TODO: verify it.
 		ko = "ATT 창 테두리의 모양입니다.",	-- TODO: verify it.
 		cn = "ATT 窗口边框的形状。",
-		-- TODO: tw = "",
+		tw = "選擇 ATT 視窗邊框的形狀。",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Шрифт окон ATT. Если один из Ваших аддонов включает LibSharedMedia, можно выбрать и его шрифты.",	-- TODO: verify it.
 		ko = "ATT 창의 글꼴입니다. 사용 중인 애드온에 LibSharedMedia가 포함되어 있으면 그 글꼴도 선택할 수 있습니다.",	-- TODO: verify it.
 		cn = "ATT 窗口的字体。如果你的某个插件包含 LibSharedMedia，也可以选择其中的字体。",
-		-- TODO: tw = "",
+		tw = "選擇 ATT 視窗使用的字型。如果你安裝的插件包含 LibSharedMedia，也可以選用它提供的字型。",
 	},
 })

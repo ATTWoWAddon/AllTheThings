@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Разворачивание и сортировка",	-- TODO: verify it.
 		ko = "펼치기 및 정렬",	-- TODO: verify it.
 		cn = "展开与排序",
-		-- TODO: tw = "",
+		tw = "展開與排序",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Строки",	-- TODO: verify it.
 		ko = "줄",	-- TODO: verify it.
 		cn = "行",
-		-- TODO: tw = "",
+		tw = "列",
 	},
 })

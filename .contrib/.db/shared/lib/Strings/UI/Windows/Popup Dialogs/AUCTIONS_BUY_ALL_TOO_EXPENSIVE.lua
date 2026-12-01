@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Dinheiro insuficiente para comprar %s por %s, ignorando.",	-- TODO: verify it.
 		ru = "Недостаточно денег, чтобы купить %s за %s, пропуск.",	-- TODO: verify it.
 		cn = "金币不足，无法购买 %s（价格 %s），正在跳过。",
-		-- TODO: tw = "",
+		tw = "金錢不足，無法購買 %s（直購價：%s），已略過。",
 	},
 })

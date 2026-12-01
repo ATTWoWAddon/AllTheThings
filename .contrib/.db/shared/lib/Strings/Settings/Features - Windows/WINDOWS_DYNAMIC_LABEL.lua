@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "В Основном Списке",	-- TODO: verify it.
 		ko = "메인 목록에 표시",	-- TODO: verify it.
 		cn = "在主列表中",
-		-- TODO: tw = "",
+		tw = "在主清單中顯示",
 	},
 })

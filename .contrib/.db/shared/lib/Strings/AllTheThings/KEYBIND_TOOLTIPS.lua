@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Информация в подсказках",	-- TODO: verify it.
 		ko = "툴팁 정보",	-- TODO: verify it.
 		cn = "鼠标提示信息",
-		-- TODO: tw = "",
+		tw = "指標提示資訊",
 	},
 })

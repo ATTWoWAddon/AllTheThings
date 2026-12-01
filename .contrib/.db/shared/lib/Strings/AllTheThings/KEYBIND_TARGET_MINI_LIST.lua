@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Мини Список для цели",	-- TODO: verify it.
 		ko = "대상 미니 목록",	-- TODO: verify it.
 		cn = "目标的小列表",
-		-- TODO: tw = "",
+		tw = "開啟目標的小列表",
 	},
 })

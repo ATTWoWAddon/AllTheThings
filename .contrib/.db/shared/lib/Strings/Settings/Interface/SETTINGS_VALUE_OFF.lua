@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Выкл.",	-- TODO: verify it.
 		ko = "끔",	-- TODO: verify it.
 		cn = "关闭",
-		-- TODO: tw = "",
+		tw = "關閉",
 	},
 })

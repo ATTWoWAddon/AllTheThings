@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Особые условия",	-- TODO: verify it.
 		ko = "특수 조건",	-- TODO: verify it.
 		cn = "特殊条件",
-		-- TODO: tw = "",
+		tw = "特殊條件",
 	},
 })

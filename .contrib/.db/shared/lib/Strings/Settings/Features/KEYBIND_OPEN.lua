@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Открыть назначение клавиш",	-- TODO: verify it.
 		ko = "단축키 설정 열기",	-- TODO: verify it.
 		cn = "打开快捷键",
-		-- TODO: tw = "",
+		tw = "開啟按鍵綁定",
 	},
 })

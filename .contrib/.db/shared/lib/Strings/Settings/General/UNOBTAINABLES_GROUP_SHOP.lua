@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Магазины и торговля",	-- TODO: verify it.
 		ko = "상점 및 거래",	-- TODO: verify it.
 		cn = "商店与交易",
-		-- TODO: tw = "",
+		tw = "商店與交易",
 	},
 })

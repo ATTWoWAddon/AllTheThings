@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Нажмите, чтобы открыть.\nShift-клик, чтобы скопировать команду для открытия.",	-- TODO: verify it.
 		ko = "클릭하면 엽니다.\nShift+클릭하면 이것을 여는 명령어를 복사합니다.",	-- TODO: verify it.
 		cn = "点击打开。\n按住 Shift 点击可复制打开它的命令。",
-		-- TODO: tw = "",
+		tw = "點擊即可開啟。\n按住 Shift 再點擊，即可複製用來開啟此項目的指令。",
 	},
 })

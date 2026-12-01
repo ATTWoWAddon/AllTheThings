@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Предыдущий профиль",	-- TODO: verify it.
 		ko = "이전 프로필",	-- TODO: verify it.
 		cn = "上一个配置文件",
-		-- TODO: tw = "",
+		tw = "啟用上一個設定檔",
 	},
 })

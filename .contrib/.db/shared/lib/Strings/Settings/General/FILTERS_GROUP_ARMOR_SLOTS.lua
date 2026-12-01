@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Ячейки брони",	-- TODO: verify it.
 		ko = "방어구 부위",	-- TODO: verify it.
 		cn = "护甲部位",
-		-- TODO: tw = "",
+		tw = "護甲部位",
 	},
 })

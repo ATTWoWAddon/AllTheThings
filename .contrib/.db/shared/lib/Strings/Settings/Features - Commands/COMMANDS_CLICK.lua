@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Нажмите, чтобы вставить в чат.",	-- TODO: verify it.
 		ko = "클릭하면 대화창에 입력합니다.",	-- TODO: verify it.
 		cn = "点击将其放入聊天框。",
-		-- TODO: tw = "",
+		tw = "點一下即可將指令填入聊天輸入框。",
 	},
 })

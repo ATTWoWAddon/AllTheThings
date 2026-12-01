@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Воспроизвести следующий",	-- TODO: verify it.
 		ko = "다음 재생",	-- TODO: verify it.
 		cn = "播放下一个",
-		-- TODO: tw = "",
+		tw = "播放下一個",
 	},
 })

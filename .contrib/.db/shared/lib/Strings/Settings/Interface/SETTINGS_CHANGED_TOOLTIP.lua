@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Список настроек, которые Вы изменили относительно стандартных настроек ATT.",	-- TODO: verify it.
 		ko = "ATT 기본값에서 변경한 설정을 나열합니다.",	-- TODO: verify it.
 		cn = "列出你从 ATT 默认值更改过的设置。",
-		-- TODO: tw = "",
+		tw = "列出你已變更、目前與 ATT 預設值不同的設定。",
 	},
 })

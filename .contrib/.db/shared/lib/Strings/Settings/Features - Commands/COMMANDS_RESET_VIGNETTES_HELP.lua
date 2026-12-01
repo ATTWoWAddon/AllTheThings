@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Сбрасывает кэш виньеток, чтобы они снова сообщались в чат",	-- TODO: verify it.
 		ko = "비네트 캐시를 초기화하여 비네트가 대화창에 다시 보고되도록 합니다",	-- TODO: verify it.
 		cn = "允许重置 Vignette 缓存，使其可以再次在聊天中报告。",
-		-- TODO: tw = "",
+		tw = "重設地圖標記（Vignette）的快取，讓這些標記能在聊天視窗中再次回報。",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Нельзя изменить в Режиме Отладки.",	-- TODO: verify it.
 		ko = "디버그 모드에서는 변경할 수 없습니다.",	-- TODO: verify it.
 		cn = "在调试模式下无法更改此项。",
-		-- TODO: tw = "",
+		tw = "偵錯模式下無法變更此設定。",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Транспорт получен",	-- TODO: verify it.
 		ko = "탈것 획득",	-- TODO: verify it.
 		cn = "坐骑已收藏",
-		-- TODO: tw = "",
+		tw = "收集到新坐騎",
 	},
 })

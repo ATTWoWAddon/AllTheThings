@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Задания и прогресс",	-- TODO: verify it.
 		ko = "퀘스트 및 진행 상황",	-- TODO: verify it.
 		cn = "任务与进度",
-		-- TODO: tw = "",
+		tw = "任務與進度",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Окно %d",	-- TODO: verify it.
 		ko = "창 %d",	-- TODO: verify it.
 		cn = "窗口%d",
-		-- TODO: tw = "",
+		tw = "視窗 %d",
 	},
 })

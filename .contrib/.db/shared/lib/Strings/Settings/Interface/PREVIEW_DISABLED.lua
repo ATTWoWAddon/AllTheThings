@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "ATT ничего не добавляет в подсказки игры.",	-- TODO: verify it.
 		ko = "ATT가 게임 툴팁에 아무것도 추가하지 않습니다.",	-- TODO: verify it.
 		cn = "ATT 未向游戏的鼠标提示添加任何内容。",
-		-- TODO: tw = "",
+		tw = "ATT 目前未在遊戲的工具提示中加入任何資訊。",
 	},
 })

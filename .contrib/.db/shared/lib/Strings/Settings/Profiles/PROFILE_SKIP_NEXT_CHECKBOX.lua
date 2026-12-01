@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Пропускать при смене профиля",	-- TODO: verify it.
 		ko = "다음 프로필에서 건너뛰기",	-- TODO: verify it.
 		cn = "使用“激活下一个配置文件”时跳过",
-		-- TODO: tw = "",
+		tw = "切換至下一個設定檔時略過",
 	},
 })

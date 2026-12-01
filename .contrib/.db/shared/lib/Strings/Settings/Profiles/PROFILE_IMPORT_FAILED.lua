@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Этот текст не является экспортированным профилем ATT.",	-- TODO: verify it.
 		ko = "이 텍스트는 내보낸 ATT 프로필이 아닙니다.",	-- TODO: verify it.
 		cn = "此文本不是导出的 ATT 配置文件。",
-		-- TODO: tw = "",
+		tw = "這段文字並非 ATT 匯出的設定檔。",
 	},
 })

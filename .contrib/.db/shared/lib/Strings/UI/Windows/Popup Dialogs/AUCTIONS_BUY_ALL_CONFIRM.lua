@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Comprar %s\npor %s?\n(%d de %d)",	-- TODO: verify it.
 		ru = "Купить %s\nза %s?\n(%d из %d)",	-- TODO: verify it.
 		cn = "购买 %s\n价格为 %s？\n（%d/%d）",
-		-- TODO: tw = "",
+		tw = "要購買 %s 嗎？\n價格：%s\n（第 %d 件，共 %d 件）",
 	},
 })

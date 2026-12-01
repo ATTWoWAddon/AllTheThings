@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Дополнительные сведения",	-- TODO: verify it.
 		ko = "추가 정보",	-- TODO: verify it.
 		cn = "额外详情",
-		-- TODO: tw = "",
+		tw = "額外資訊",
 	},
 })

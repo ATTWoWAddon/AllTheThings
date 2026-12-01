@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Н/Д",	-- TODO: verify it.
 		ko = "없음",	-- TODO: verify it.
 		cn = "不适用",
-		-- TODO: tw = "",
+		tw = "不適用",
 	},
 })

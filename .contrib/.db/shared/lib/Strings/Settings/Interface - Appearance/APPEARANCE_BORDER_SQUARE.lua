@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Квадратные",	-- TODO: verify it.
 		ko = "사각형",	-- TODO: verify it.
 		cn = "方形",
-		-- TODO: tw = "",
+		tw = "直角",
 	},
 })

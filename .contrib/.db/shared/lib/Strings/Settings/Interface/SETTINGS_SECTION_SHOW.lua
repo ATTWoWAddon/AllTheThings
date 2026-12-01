@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Показывать",	-- TODO: verify it.
 		ko = "표시",	-- TODO: verify it.
 		cn = "显示",
-		-- TODO: tw = "",
+		tw = "顯示",
 	},
 })

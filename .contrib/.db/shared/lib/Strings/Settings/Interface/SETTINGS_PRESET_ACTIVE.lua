@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Активно",	-- TODO: verify it.
 		ko = "사용 중",	-- TODO: verify it.
 		cn = "使用中",
-		-- TODO: tw = "",
+		tw = "使用中",
 	},
 })

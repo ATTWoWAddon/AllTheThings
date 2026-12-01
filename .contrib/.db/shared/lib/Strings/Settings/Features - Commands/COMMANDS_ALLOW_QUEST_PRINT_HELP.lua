@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Пример: /att allow-quest-print 12345\nСообщать в чат об отметке задания 12345",	-- TODO: verify it.
 		ko = "예시 : /att allow-quest-print 12345\n퀘스트 12345의 완료 표시가 대화창에 보고되도록 허용합니다",	-- TODO: verify it.
 		cn = "示例：/att allow-quest-print 12345\n允许在聊天中报告任务 12345 的状态变化。",
-		-- TODO: tw = "",
+		tw = "範例：/att allow-quest-print 12345\n允許在聊天視窗中回報任務 12345 的狀態變更。",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Пример задания",	-- TODO: verify it.
 		ko = "예시 퀘스트",	-- TODO: verify it.
 		cn = "示例任务",
-		-- TODO: tw = "",
+		tw = "範例任務",
 	},
 })

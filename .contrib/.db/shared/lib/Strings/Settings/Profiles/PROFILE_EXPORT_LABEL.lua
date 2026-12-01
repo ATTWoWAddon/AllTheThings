@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Профиль \"%s\": нажмите Ctrl+C, чтобы скопировать",	-- TODO: verify it.
 		ko = "프로필 \"%s\": Ctrl+C를 눌러 복사하세요",	-- TODO: verify it.
 		cn = "配置文件“%s”：按 Ctrl+C 复制",
-		-- TODO: tw = "",
+		tw = "設定檔「%s」：按 Ctrl+C 複製",
 	},
 })

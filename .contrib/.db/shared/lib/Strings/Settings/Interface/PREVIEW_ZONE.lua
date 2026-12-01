@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Пример зоны",	-- TODO: verify it.
 		ko = "예시 지역",	-- TODO: verify it.
 		cn = "示例区域",
-		-- TODO: tw = "",
+		tw = "範例區域",
 	},
 })

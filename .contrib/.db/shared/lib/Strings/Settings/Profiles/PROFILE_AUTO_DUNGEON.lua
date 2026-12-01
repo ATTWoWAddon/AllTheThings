@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Подземелья",	-- TODO: verify it.
 		ko = "던전",	-- TODO: verify it.
 		cn = "地下城",
-		-- TODO: tw = "",
+		tw = "地城",
 	},
 })

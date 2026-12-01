@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Удерживайте %s, чтобы показать остальное.",	-- TODO: verify it.
 		ko = "나머지를 보려면 %s 키를 누르고 있으세요.",	-- TODO: verify it.
 		cn = "按住 %s 以显示其余内容。",
-		-- TODO: tw = "",
+		tw = "按住 %s 即可顯示其餘內容。",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Расширенные настройки",	-- TODO: verify it.
 		ko = "고급 설정",	-- TODO: verify it.
 		cn = "高级选项",
-		-- TODO: tw = "",
+		tw = "進階選項",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Почти выполнено",	-- TODO: verify it.
 		ko = "거의 완료",	-- TODO: verify it.
 		cn = "即将完成",
-		-- TODO: tw = "",
+		tw = "即將完成",
 	},
 })

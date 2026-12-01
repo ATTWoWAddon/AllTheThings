@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Использовать автоматически",	-- TODO: verify it.
 		ko = "자동 사용",	-- TODO: verify it.
 		cn = "自动使用",
-		-- TODO: tw = "",
+		tw = "自動使用",
 	},
 })

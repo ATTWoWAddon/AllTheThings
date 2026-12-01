@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Выполняет поиск по данным ATT и переходит к найденным результатам",	-- TODO: verify it.
 		ko = "ATT 데이터를 검색하고 찾은 결과로 이동합니다",	-- TODO: verify it.
 		cn = "搜索 ATT 数据并跳转到搜索结果。",
-		-- TODO: tw = "",
+		tw = "搜尋 ATT 資料，並跳至符合條件的項目。",
 	},
 })

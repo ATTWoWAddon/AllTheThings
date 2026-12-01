@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Переименовать",	-- TODO: verify it.
 		ko = "이름 변경",	-- TODO: verify it.
 		cn = "重命名",
-		-- TODO: tw = "",
+		tw = "重新命名",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Фон заголовка",	-- TODO: verify it.
 		ko = "제목 배경",	-- TODO: verify it.
 		cn = "标题背景",
-		-- TODO: tw = "",
+		tw = "標題背景",
 	},
 })

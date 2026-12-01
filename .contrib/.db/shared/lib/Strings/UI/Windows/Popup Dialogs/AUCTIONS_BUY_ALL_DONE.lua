@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Comprar Tudo concluído: %d de %d itens comprados.",	-- TODO: verify it.
 		ru = "Покупка завершена: куплено %d из %d предметов.",	-- TODO: verify it.
 		cn = "“全部购买”已完成：已购买 %d/%d 件物品。",
-		-- TODO: tw = "",
+		tw = "「全部購買」已結束，已買下 %d 件，共 %d 件。",
 	},
 })

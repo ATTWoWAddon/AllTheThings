@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Внешний вид",	-- TODO: verify it.
 		ko = "모양",	-- TODO: verify it.
 		cn = "外观",
-		-- TODO: tw = "",
+		tw = "外觀",
 	},
 })

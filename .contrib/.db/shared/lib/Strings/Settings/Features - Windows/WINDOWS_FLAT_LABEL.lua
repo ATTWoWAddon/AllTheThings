@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Плоский",	-- TODO: verify it.
 		ko = "평면",	-- TODO: verify it.
 		cn = "平铺",
-		-- TODO: tw = "",
+		tw = "不分組",
 	},
 })

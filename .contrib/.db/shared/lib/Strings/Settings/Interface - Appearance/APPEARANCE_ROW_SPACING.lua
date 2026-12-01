@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Интервал строк",	-- TODO: verify it.
 		ko = "줄 간격",	-- TODO: verify it.
 		cn = "行距",
-		-- TODO: tw = "",
+		tw = "列距",
 	},
 })

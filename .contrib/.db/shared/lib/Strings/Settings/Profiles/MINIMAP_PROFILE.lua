@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Профиль",	-- TODO: verify it.
 		ko = "프로필",	-- TODO: verify it.
 		cn = "配置文件",
-		-- TODO: tw = "",
+		tw = "設定檔",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Стиль рамки",	-- TODO: verify it.
 		ko = "테두리 스타일",	-- TODO: verify it.
 		cn = "边框样式",
-		-- TODO: tw = "",
+		tw = "邊框樣式",
 	},
 })

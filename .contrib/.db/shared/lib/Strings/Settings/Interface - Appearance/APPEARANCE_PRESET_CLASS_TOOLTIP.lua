@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Чёткие рамки цвета Вашего класса.",	-- TODO: verify it.
 		ko = "직업 색상의 선명한 테두리입니다.",	-- TODO: verify it.
 		cn = "以你职业颜色显示的锐利边框。",
-		-- TODO: tw = "",
+		tw = "使用職業顏色的直角邊框。",
 	},
 })

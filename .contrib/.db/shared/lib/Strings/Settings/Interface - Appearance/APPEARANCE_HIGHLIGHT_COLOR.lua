@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Подсветка",	-- TODO: verify it.
 		ko = "강조",	-- TODO: verify it.
 		cn = "高亮",
-		-- TODO: tw = "",
+		tw = "反白顏色",
 	},
 })

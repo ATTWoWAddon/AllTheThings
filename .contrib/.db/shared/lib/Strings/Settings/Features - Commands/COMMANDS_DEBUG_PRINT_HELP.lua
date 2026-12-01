@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Включает или выключает отладочный вывод в ATT",	-- TODO: verify it.
 		ko = "ATT 내 디버그 출력을 켜고 끕니다",	-- TODO: verify it.
 		cn = "用于切换 ATT 内的调试输出。",
-		-- TODO: tw = "",
+		tw = "開啟或關閉 ATT 的偵錯訊息輸出。",
 	},
 })

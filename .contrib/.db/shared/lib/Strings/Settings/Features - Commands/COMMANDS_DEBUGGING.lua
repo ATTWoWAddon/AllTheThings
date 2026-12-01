@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Отладка",	-- TODO: verify it.
 		ko = "디버깅",	-- TODO: verify it.
 		cn = "调试",
-		-- TODO: tw = "",
+		tw = "偵錯",
 	},
 })

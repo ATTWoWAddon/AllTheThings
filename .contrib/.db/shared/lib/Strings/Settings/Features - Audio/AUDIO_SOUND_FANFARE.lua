@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Штучка собрана",	-- TODO: verify it.
 		ko = "항목 획득",	-- TODO: verify it.
 		cn = "事物已收藏",
-		-- TODO: tw = "",
+		tw = "收集到新項目",
 	},
 })

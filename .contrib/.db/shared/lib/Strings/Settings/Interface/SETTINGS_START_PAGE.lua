@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Начало",	-- TODO: verify it.
 		ko = "시작",	-- TODO: verify it.
 		cn = "开始",
-		-- TODO: tw = "",
+		tw = "開始",
 	},
 })

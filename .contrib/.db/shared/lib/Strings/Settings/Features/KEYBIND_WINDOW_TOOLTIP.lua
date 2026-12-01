@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Окно, которое открывает и закрывает эта клавиша.",	-- TODO: verify it.
 		ko = "이 단축키로 열고 닫는 창입니다.",	-- TODO: verify it.
 		cn = "此快捷键所打开和关闭的窗口。",
-		-- TODO: tw = "",
+		tw = "使用此按鍵綁定可開啟或關閉所選的視窗。",
 	},
 })

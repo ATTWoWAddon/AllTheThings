@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Справка отсутствует.",	-- TODO: verify it.
 		ko = "도움말이 없습니다.",	-- TODO: verify it.
 		cn = "未提供帮助。",
-		-- TODO: tw = "",
+		tw = "此指令沒有使用說明。",
 	},
 })

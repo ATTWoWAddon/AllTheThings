@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Расстояние между строками в окнах ATT.",	-- TODO: verify it.
 		ko = "ATT 창의 줄 사이 간격입니다.",	-- TODO: verify it.
 		cn = "ATT 窗口各行之间的间距。",
-		-- TODO: tw = "",
+		tw = "調整 ATT 視窗中各列之間的距離。",
 	},
 })

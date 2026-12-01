@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Pular",	-- TODO: verify it.
 		ru = "Пропустить",	-- TODO: verify it.
 		cn = "跳过",
-		-- TODO: tw = "",
+		tw = "略過",
 	},
 })

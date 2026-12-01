@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Показывать вкладку Списка Профессий",	-- TODO: verify it.
 		ko = "전문 기술 목록 탭 표시",	-- TODO: verify it.
 		cn = "显示专业列表标签页",
-		-- TODO: tw = "",
+		tw = "顯示專業技能列表分頁",
 	},
 })

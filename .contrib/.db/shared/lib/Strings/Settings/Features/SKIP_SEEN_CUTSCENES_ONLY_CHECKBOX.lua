@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Пропускать только просмотренные ролики",	-- TODO: verify it.
 		ko = "이미 본 동영상만 건너뛰기",	-- TODO: verify it.
 		cn = "仅跳过已看过的影片",
-		-- TODO: tw = "",
+		tw = "只跳過已看過的影片",
 	},
 })

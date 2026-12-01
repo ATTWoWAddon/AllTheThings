@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Обводка текста в окнах ATT.",	-- TODO: verify it.
 		ko = "ATT 창 텍스트 주위의 외곽선입니다.",	-- TODO: verify it.
 		cn = "ATT 窗口文字周围的描边。",
-		-- TODO: tw = "",
+		tw = "選擇 ATT 視窗中文字的外框樣式。",
 	},
 })

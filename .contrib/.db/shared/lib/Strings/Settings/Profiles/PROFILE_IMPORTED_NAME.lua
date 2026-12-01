@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Импортированный",	-- TODO: verify it.
 		ko = "가져온 프로필",	-- TODO: verify it.
 		cn = "已导入",
-		-- TODO: tw = "",
+		tw = "已匯入",
 	},
 })

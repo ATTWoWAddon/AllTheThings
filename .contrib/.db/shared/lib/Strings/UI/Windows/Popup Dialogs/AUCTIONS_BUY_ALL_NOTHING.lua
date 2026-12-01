@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Não há aparências não coletadas dentro do seu Preço Máximo para comprar.",	-- TODO: verify it.
 		ru = "Нет несобранных моделей для покупки в пределах Вашей максимальной цены.",	-- TODO: verify it.
 		cn = "在你的最高价格范围内没有可购买的未收藏外观。",
-		-- TODO: tw = "",
+		tw = "「最高價格」以內沒有可購買的未收集外觀。",
 	},
 })

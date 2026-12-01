@@ -5,5 +5,6 @@ createLocalizationString({
 	text = {
 		en = "Also Available From",
 		cn = "其他来源",
+		tw = "其他來源",
 	},
 })

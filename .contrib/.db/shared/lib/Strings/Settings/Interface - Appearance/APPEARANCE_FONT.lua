@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Шрифт",	-- TODO: verify it.
 		ko = "글꼴",	-- TODO: verify it.
 		cn = "字体",
-		-- TODO: tw = "",
+		tw = "字型",
 	},
 })

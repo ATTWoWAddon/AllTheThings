@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Недоступный предмет",	-- TODO: verify it.
 		ko = "획득 불가 아이템",	-- TODO: verify it.
 		cn = "无法获得的物品",
-		-- TODO: tw = "",
+		tw = "無法取得的物品",
 	},
 })

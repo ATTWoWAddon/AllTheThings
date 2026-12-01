@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Обводка",	-- TODO: verify it.
 		ko = "외곽선",	-- TODO: verify it.
 		cn = "描边",
-		-- TODO: tw = "",
+		tw = "文字外框",
 	},
 })

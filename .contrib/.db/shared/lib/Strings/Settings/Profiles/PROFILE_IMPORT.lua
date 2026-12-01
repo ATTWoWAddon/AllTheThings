@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Импорт",	-- TODO: verify it.
 		ko = "가져오기",	-- TODO: verify it.
 		cn = "导入",
-		-- TODO: tw = "",
+		tw = "匯入",
 	},
 })

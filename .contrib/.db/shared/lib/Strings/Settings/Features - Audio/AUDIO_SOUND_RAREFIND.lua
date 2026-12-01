@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Найден редкий противник",	-- TODO: verify it.
 		ko = "희귀 몬스터 발견",	-- TODO: verify it.
 		cn = "发现稀有",
-		-- TODO: tw = "",
+		tw = "發現稀有目標",
 	},
 })

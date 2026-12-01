@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Открывает отдельное окно для НИП в цели",	-- TODO: verify it.
 		ko = "대상으로 지정한 NPC의 팝업 창을 엽니다",	-- TODO: verify it.
 		cn = "为当前选中的 NPC 打开弹出窗口。",
-		-- TODO: tw = "",
+		tw = "為目前選取的 NPC 開啟彈出視窗。",
 	},
 })

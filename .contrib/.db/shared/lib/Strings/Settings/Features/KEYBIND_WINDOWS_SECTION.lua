@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Клавиши окон",	-- TODO: verify it.
 		ko = "창 단축키",	-- TODO: verify it.
 		cn = "窗口快捷键",
-		-- TODO: tw = "",
+		tw = "視窗按鍵綁定",
 	},
 })

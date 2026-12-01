@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Ищете настройку?",	-- TODO: verify it.
 		ko = "설정을 찾고 계신가요?",	-- TODO: verify it.
 		cn = "在找某个设置？",
-		-- TODO: tw = "",
+		tw = "在找某個設定嗎？",
 	},
 })

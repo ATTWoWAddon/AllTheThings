@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Наборов звуков: %d",	-- TODO: verify it.
 		ko = "사운드팩 %d개",	-- TODO: verify it.
 		cn = "%d个声音包",
-		-- TODO: tw = "",
+		tw = "%d 個聲音包",
 	},
 })

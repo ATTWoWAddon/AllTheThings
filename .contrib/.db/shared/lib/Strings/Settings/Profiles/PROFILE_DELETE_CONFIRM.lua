@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Удалить профиль '%s'?\n\nЭто действие нельзя отменить.",	-- TODO: verify it.
 		ko = "'%s' 프로필을 삭제할까요?\n\n되돌릴 수 없습니다.",	-- TODO: verify it.
 		cn = "删除配置文件“%s”？\n\n此操作无法撤销。",
-		-- TODO: tw = "",
+		tw = "要刪除設定檔「%s」嗎？\n\n刪除後無法復原。",
 	},
 })

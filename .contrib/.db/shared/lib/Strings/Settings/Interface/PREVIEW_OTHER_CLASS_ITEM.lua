@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Предмет другого класса",	-- TODO: verify it.
 		ko = "다른 직업의 아이템",	-- TODO: verify it.
 		cn = "其他职业的物品",
-		-- TODO: tw = "",
+		tw = "其他職業的物品",
 	},
 })

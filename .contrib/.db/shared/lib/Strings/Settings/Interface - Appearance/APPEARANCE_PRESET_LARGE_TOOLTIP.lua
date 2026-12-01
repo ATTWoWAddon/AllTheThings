@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Более крупные текст и иконки, которые легче читать.",	-- TODO: verify it.
 		ko = "읽기 쉽도록 글자와 아이콘을 크게 합니다.",	-- TODO: verify it.
 		cn = "更大的文字和图标，更易阅读。",
-		-- TODO: tw = "",
+		tw = "放大文字和圖示，方便閱讀。",
 	},
 })

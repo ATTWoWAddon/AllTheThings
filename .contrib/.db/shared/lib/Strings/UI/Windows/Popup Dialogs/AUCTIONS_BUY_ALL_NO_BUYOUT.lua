@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Nenhum arremate dentro do seu Preço Máximo encontrado para %s, ignorando.",	-- TODO: verify it.
 		ru = "Для %s не найден выкуп в пределах Вашей максимальной цены, пропуск.",	-- TODO: verify it.
 		cn = "在最高价格范围内未找到 %s 的一口价，正在跳过。",
-		-- TODO: tw = "",
+		tw = "已略過 %s，沒有直購價符合「最高價格」限制的拍賣。",
 	},
 })

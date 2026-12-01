@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Изменённые настройки",	-- TODO: verify it.
 		ko = "변경한 설정",	-- TODO: verify it.
 		cn = "已更改的设置",
-		-- TODO: tw = "",
+		tw = "已變更的設定",
 	},
 })

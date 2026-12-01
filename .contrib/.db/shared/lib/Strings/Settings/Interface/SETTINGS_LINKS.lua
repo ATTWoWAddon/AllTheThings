@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Ссылки",	-- TODO: verify it.
 		ko = "링크",	-- TODO: verify it.
 		cn = "链接",
-		-- TODO: tw = "",
+		tw = "連結",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Abra a Casa de Leilões para usar Comprar Tudo.",	-- TODO: verify it.
 		ru = "Откройте аукцион, чтобы использовать «Купить всё».",	-- TODO: verify it.
 		cn = "请打开拍卖行以使用“全部购买”。",
-		-- TODO: tw = "",
+		tw = "請先開啟拍賣場，再使用「全部購買」。",
 	},
 })

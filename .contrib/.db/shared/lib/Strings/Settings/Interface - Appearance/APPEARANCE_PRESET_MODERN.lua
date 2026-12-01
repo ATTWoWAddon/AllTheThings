@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Современный",	-- TODO: verify it.
 		ko = "모던",	-- TODO: verify it.
 		cn = "现代",
-		-- TODO: tw = "",
+		tw = "現代",
 	},
 })

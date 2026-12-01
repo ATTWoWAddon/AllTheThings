@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Показывать 'Также доступно у'",	-- TODO: verify it.
 		ko = "'다른 획득처' 표시",	-- TODO: verify it.
 		cn = "显示“其他来源”",
-		-- TODO: tw = "",
+		tw = "顯示「其他來源」",
 	},
 })

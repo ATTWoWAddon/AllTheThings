@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Предустановки",	-- TODO: verify it.
 		ko = "프리셋",	-- TODO: verify it.
 		cn = "预设",
-		-- TODO: tw = "",
+		tw = "預設樣式",
 	},
 })

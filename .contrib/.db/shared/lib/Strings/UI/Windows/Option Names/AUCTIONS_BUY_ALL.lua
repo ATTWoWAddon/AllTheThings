@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Comprar Tudo",	-- TODO: verify it.
 		ru = "Купить всё",	-- TODO: verify it.
 		cn = "全部购买",
-		-- TODO: tw = "",
+		tw = "全部購買",
 	},
 })

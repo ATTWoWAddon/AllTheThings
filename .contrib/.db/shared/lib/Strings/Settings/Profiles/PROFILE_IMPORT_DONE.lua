@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Профиль \"%s\" импортирован.",	-- TODO: verify it.
 		ko = "\"%s\" 프로필을 가져왔습니다.",	-- TODO: verify it.
 		cn = "已导入配置文件“%s”。",
-		-- TODO: tw = "",
+		tw = "已匯入設定檔「%s」。",
 	},
 })

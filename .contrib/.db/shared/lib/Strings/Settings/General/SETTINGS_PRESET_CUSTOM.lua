@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Свой",	-- TODO: verify it.
 		ko = "사용자 설정",	-- TODO: verify it.
 		cn = "自定义",
-		-- TODO: tw = "",
+		tw = "自訂",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Вставьте экспортированный профиль (Ctrl+V) и нажмите OK",	-- TODO: verify it.
 		ko = "내보낸 프로필을 붙여넣고(Ctrl+V) Okay를 클릭하세요",	-- TODO: verify it.
 		cn = "粘贴导出的配置文件（Ctrl+V），然后点击“确定”",
-		-- TODO: tw = "",
+		tw = "貼上已匯出的設定檔（Ctrl+V），然後點選「確定」",
 	},
 })

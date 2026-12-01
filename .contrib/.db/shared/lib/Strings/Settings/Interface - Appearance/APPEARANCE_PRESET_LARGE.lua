@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Крупный текст",	-- TODO: verify it.
 		ko = "큰 글씨",	-- TODO: verify it.
 		cn = "大号文字",
-		-- TODO: tw = "",
+		tw = "大字體",
 	},
 })

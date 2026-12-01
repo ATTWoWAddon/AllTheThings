@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Переключает окно %s.",	-- TODO: verify it.
 		ko = "%s 창을 켜고 끕니다.",	-- TODO: verify it.
 		cn = "打开/关闭 %s 窗口。",
-		-- TODO: tw = "",
+		tw = "開啟或關閉「%s」視窗。",
 	},
 })

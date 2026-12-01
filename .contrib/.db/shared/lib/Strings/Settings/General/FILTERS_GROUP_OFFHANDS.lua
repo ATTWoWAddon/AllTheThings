@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Левая рука",	-- TODO: verify it.
 		ko = "보조장비",	-- TODO: verify it.
 		cn = "副手",
-		-- TODO: tw = "",
+		tw = "副手",
 	},
 })

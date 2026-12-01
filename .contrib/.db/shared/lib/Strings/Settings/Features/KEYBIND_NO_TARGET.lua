@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Сначала возьмите НИП в цель или наведите на него курсор.",	-- TODO: verify it.
 		ko = "먼저 NPC를 대상으로 지정하거나 마우스를 올리세요.",	-- TODO: verify it.
 		cn = "请先选中一个 NPC，或将鼠标指向它。",
-		-- TODO: tw = "",
+		tw = "請先選取一個 NPC，或將滑鼠游標移到 NPC 上。",
 	},
 })

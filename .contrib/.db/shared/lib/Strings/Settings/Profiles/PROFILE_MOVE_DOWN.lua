@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Переместить вниз",	-- TODO: verify it.
 		ko = "아래로 이동",	-- TODO: verify it.
 		cn = "下移",
-		-- TODO: tw = "",
+		tw = "下移",
 	},
 })

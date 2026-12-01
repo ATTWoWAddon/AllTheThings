@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Размер текста",	-- TODO: verify it.
 		ko = "글자 크기",	-- TODO: verify it.
 		cn = "文字大小",
-		-- TODO: tw = "",
+		tw = "文字大小",
 	},
 })

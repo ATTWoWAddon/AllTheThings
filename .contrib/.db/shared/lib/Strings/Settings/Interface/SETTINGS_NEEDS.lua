@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Требуется: %s",	-- TODO: verify it.
 		ko = "필요: %s",	-- TODO: verify it.
 		cn = "所需：%s",
-		-- TODO: tw = "",
+		tw = "需要：%s",
 	},
 })

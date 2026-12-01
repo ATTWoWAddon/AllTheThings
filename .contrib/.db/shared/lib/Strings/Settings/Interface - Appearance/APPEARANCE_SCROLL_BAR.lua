@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Показывать полосы прокрутки",	-- TODO: verify it.
 		ko = "스크롤 막대 표시",	-- TODO: verify it.
 		cn = "显示滚动条",
-		-- TODO: tw = "",
+		tw = "顯示捲軸",
 	},
 })
