@@ -189,13 +189,12 @@ instanceroot(2999, {	-- Ruins of Lordaeron
 			q(97292, {	-- Unending Torment (5/5)
 				sourceQuest = 97291,	-- Unending Torment (4/5)
 				qg = 2055,	-- Master Apothecary Faranell <Royal Apothecary Society>
+				qi = 281327,	-- Hissing Serum (PQI!)
 				coord = { 48.4, 69.4, MAP.UNDERCITY },
 				races = HORDE_ONLY,
 				lvl = 16,
 				groups = {
-					objective(1, {	-- 0/1 Hissing Serum administered
-						provider = { "i", 281327 },	-- Hissing Serum
-					}),
+					objective(1),	-- 0/1 Hissing Serum administered
 				},
 			}),
 		}),

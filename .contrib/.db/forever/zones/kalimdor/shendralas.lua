@@ -169,6 +169,7 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 					93037,	-- Outing Outcasts
 				},
 				qg = 253177,	-- Nerlokh
+				qi = 255941,	-- Gelkis Necromantic Garb (PQI!)
 				coords = {
 					{ 58.4, 88.6, MAP.DESOLACE },
 					{ 20.8, 22.6, MAP.SHENDRALAS },
@@ -178,9 +179,6 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				groups = {
 					objective(1, {	-- 0/1 Accursed Skull
 						provider = { "i", 255945 },	-- Accursed Skull
-					}),
-					objective(2, {	-- 0/1 Gelkis Necromantic Garb
-						provider = { "i", 255941 },	-- Gelkis Necromantic Garb
 					}),
 				},
 			}),

@@ -425,16 +425,12 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 		n(QUESTS, {
 			q(96294, {	-- A Darker Truth
 				qs = 273658,	-- Bloody Parchment (QS!)
+				qi = 273659,	-- Bloody Parchment (PQI!)
 				qg = 259118,	-- Muln Earthfury (quest recipient)
 				coord = { 33.4, 22.4, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = exclude(TAUREN, HORDE_ONLY),
 				lvl = 23,	-- Required level; quest level 30.
-				groups = {
-					objective(1, {	-- 0/1 Bloody Parchment
-						provider = { "i", 273659 },	-- Bloody Parchment (delivery item)
-					}),
-				},
 			}),
 			q(99198, {	-- A Donation of Mageweave [H]
 				qg = 276171,	-- Oura Stormspinner

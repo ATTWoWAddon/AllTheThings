@@ -356,10 +356,8 @@ i(21315,{b=1,e=14,g={
 i(21314,{b=1,e=14}),
 i(21211,{e=14})}}),
 i(21213,{e=14,f=106,lvl=40,spellID=25860})}}),
-q(8860,{description="This quest is only available on December 31. Quest can be obtained from Wonderform Operator in any major city.",e=14,isYearly=1,maps={1411,1420,1426,1434,1437,1446,1453,1454},qgs={15732},r=2,g={
-qo(1,{e=14,providers={{"i",21545}}})}}),
-q(8861,{description="This quest is only available on December 31. Quest can be obtained from Wonderform Operator in any major city.",e=14,isYearly=1,maps={1411,1420,1426,1434,1437,1446,1453,1454},qgs={15732},r=1,g={
-qo(1,{e=14,providers={{"i",21545}}})}}),
+q(8860,{description="This quest is only available on December 31. Quest can be obtained from Wonderform Operator in any major city.",e=14,isYearly=1,maps={1411,1420,1426,1434,1437,1446,1453,1454},qgs={15732},qis={21545},r=2}),
+q(8861,{description="This quest is only available on December 31. Quest can be obtained from Wonderform Operator in any major city.",e=14,isYearly=1,maps={1411,1420,1426,1434,1437,1446,1453,1454},qgs={15732},qis={21545},r=1}),
 q(7042,{coords={
 [1455]={{33.4,67}}},e=14,isYearly=1,lvl=30,maps={1416},qgs={13433},r=2}),
 q(6963,{coords={

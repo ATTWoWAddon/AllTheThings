@@ -296,6 +296,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 			q(8860, {	-- New Year Celebrations! (Alliance)
 				description = "This quest is only available on December 31. Quest can be obtained from Wonderform Operator in any major city.",
 				qg = 15732,	-- Wonderform Operator <Smokywood Pastures>
+				qi = 21545,	-- Smokywood Supplies (PQI!)
 				maps = {
 					MAP.DUN_MOROGH,
 					MAP.DUROTAR,
@@ -308,15 +309,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				},
 				races = ALLIANCE_ONLY,
 				isYearly = true,
-				groups = {
-					objective(1, {	-- 0/1 Smokywood Supplies
-						provider = { "i", 21545 },	-- Smokywood Supplies
-					}),
-				},
 			}),
 			q(8861, {	-- New Year Celebrations! (Horde)
 				description = "This quest is only available on December 31. Quest can be obtained from Wonderform Operator in any major city.",
 				qg = 15732,	-- Wonderform Operator <Smokywood Pastures>
+				qi = 21545,	-- Smokywood Supplies (PQI!)
 				maps = {
 					MAP.DUN_MOROGH,
 					MAP.DUROTAR,
@@ -329,11 +326,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				},
 				races = HORDE_ONLY,
 				isYearly = true,
-				groups = {
-					objective(1, {	-- 0/1 Smokywood Supplies
-						provider = { "i", 21545 },	-- Smokywood Supplies
-					}),
-				},
 			}),
 			q(7042, {	-- Stolen Winter Veil Treats (Alliance)
 				qg = 13433,	-- Wulmort Jinglepocket <Smokywood Pastures>

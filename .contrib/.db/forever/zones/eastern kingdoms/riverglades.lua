@@ -217,14 +217,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			}),
 			q(94480, {	-- A Gift From Our Enemies
 				qg = 256418,	-- Krom'rosh
+				qi = 265065,	-- Stolen Feed (PQI!)
 				coord = { 59.4, 45.4, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
 				lvl = 36,
-				groups = {
-					objective(1, {	-- 0/1 Stolen Feed
-						provider = { "i", 265065 },	-- Stolen Feed
-					}),
-				},
 			}),
 			q(96109, {	-- A Hunter's Quiver
 				sourceQuest = 96108,	-- Poison Tips
@@ -272,15 +268,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			q(94481, {	-- A Serving of Strength
 				sourceQuest = 94480,	-- A Gift From Our Enemies
 				qg = 256655,	-- Gorg <Cook>
+				qi = 265066,	-- Hearty Stew (PQI!)
 				coord = { 58.6, 44.5, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/8 Rog'mar Trainee fed
 						provider = { "n", 256749 },	-- Rog'mar Trainee fed
-					}),
-					objective(2, {	-- 0/1 Hearty Stew
-						provider = { "i", 265066 },	-- Hearty Stew
 					}),
 				},
 			}),
@@ -325,14 +319,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			q(94737, {	-- A Treat for a Friend
 				sourceQuest = 94734,	-- A Boar's Delight
 				qg = 257058,	-- Gobam
+				qi = 265810,	-- Treat for Snufflesnout (PQI!)
 				coord = { 66.8, 17.2, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
 				lvl = 36,
-				groups = {
-					objective(1, {	-- 0/1 Treat for Snufflesnout
-						provider = { "i", 265810 },	-- Treat for Snufflesnout
-					}),
-				},
 			}),
 			q(95642, {	-- Abominable Magics
 				qg = 256831,	-- Apprentice Claire
@@ -1021,25 +1011,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			}),
 			q(95059, {	-- Frazzlespark's Crate [A]
 				qg = 255897,	-- Friz Frazzlespark <Specialty Goods>
+				qi = 276066,	-- Frazzlespark's Crate (PQI!)
 				coord = { 77.0, 52.8, MAP.RIVERGLADES },
 				races = ALLIANCE_ONLY,
 				lvl = 36,
-				groups = {
-					objective(1, {	-- 0/1 Frazzlespark's Crate
-						provider = { "i", 276066 },	-- Frazzlespark's Crate
-					}),
-				},
 			}),
 			q(95062, {	-- Frazzlespark's Crate [H]
 				qg = 255897,	-- Friz Frazzlespark <Specialty Goods>
+				qi = 276066,	-- Frazzlespark's Crate (PQI!)
 				coord = { 77.0, 52.8, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
 				lvl = 36,
-				groups = {
-					objective(1, {	-- 0/1 Frazzlespark's Crate
-						provider = { "i", 276066 },	-- Frazzlespark's Crate
-					}),
-				},
 			}),
 			q(94614, {	-- Freshwater Fiends
 				qg = 258317,	-- Benjy Wheeler
@@ -1057,14 +1039,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			}),
 			q(95219, {	-- From Port to Port
 				qg = 255897,	-- Friz Frazzlespark <Specialty Goods>
+				qi = 276068,	-- Cask of Powderfuse Port (PQI!)
 				coord = { 77.0, 52.8, MAP.RIVERGLADES },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
-				groups = {
-					objective(1, {	-- 0/1 Cask of Powderfuse Port
-						provider = { "i", 276068 },	-- Cask of Powderfuse Port
-					}),
-				},
 			}),
 			q(94843, {	-- From Seed to Sprout
 				qg = 256438,	-- Halligan Turner <Foreman>
@@ -1149,6 +1127,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			}),
 			q(95988, {	-- Goes Down Smooth
 				qg = 255894,	-- Innkeeper Zizplink <Innkeeper>
+				qi = 276101,	-- Zizplink's Grocery List (PQI!)
 				coord = { 78.8, 54.0, MAP.RIVERGLADES },
 				races = ALLIANCE_ONLY,
 				lvl = 36,
@@ -1165,9 +1144,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 					}),
 					objective(4, {	-- 0/1 Expired Poison
 						provider = { "i", 271654 },	-- Expired Poison
-					}),
-					objective(5, {	-- 0/1 Zizplink's Grocery List
-						provider = { "i", 276101 },	-- Zizplink's Grocery List
 					}),
 					i(274935),	-- Tessa's Tonic
 				},
@@ -1309,14 +1285,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			}),
 			q(95278, {	-- It Is Time, Brother...
 				qg = 258570,	-- Da'grosh
+				qi = 268705,	-- Blood and Battle (PQI!)
 				coord = { 33.4, 38.0, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
 				lvl = 38,
-				groups = {
-					objective(1, {	-- 0/1 Blood and Battle
-						provider = { "i", 268705 },	-- Blood and Battle
-					}),
-				},
 			}),
 			q(95261, {	-- It Takes Guts
 				qg = 260231,	-- Argo Brinewhistle
@@ -1703,15 +1675,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			q(94887, {	-- Saving Marshal Ryan
 				sourceQuest = 94885,	-- Field Marshal's Log
 				qg = 257558,	-- Demar Brant
+				qi = 267256,	-- Field Marshal's Log (PQI!)
 				coord = { 66.6, 81.0, MAP.RIVERGLADES },
 				races = ALLIANCE_ONLY,
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/1 Marshal Ryan found
 						provider = { "n", 257250 },	-- Marshal Ryan found
-					}),
-					objective(2, {	-- 0/1 Field Marshal's Log
-						provider = { "i", 267256 },	-- Field Marshal's Log
 					}),
 				},
 			}),
@@ -1889,15 +1859,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			}),
 			q(96084, {	-- Something's in the Water
 				qg = 262031,	-- Sister Rowland
+				qi = 281229,	-- Empty Phial (PQI!)
 				coord = { 61.8, 83.2, MAP.RIVERGLADES },
 				races = ALLIANCE_ONLY,
 				lvl = 36,
 				groups = {
 					objective(1, {	-- 0/1 Filled Freshwater Phial
 						provider = { "i", 281228 },	-- Filled Freshwater Phial
-					}),
-					objective(2, {	-- 0/1 Empty Phial
-						provider = { "i", 281229 },	-- Empty Phial
 					}),
 				},
 			}),
@@ -1930,14 +1898,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			q(95148, {	-- Southern Watch Gnoll Report
 				sourceQuest = 95147,	-- The Lost Scout
 				qg = 259353,	-- Cedric Dalton <Watch Captain>
+				qi = 268421,	-- Southern Watch Gnoll Report (PQI!)
 				coord = { 39.5, 74.6, MAP.RIVERGLADES },
 				races = ALLIANCE_ONLY,
 				lvl = 36,
-				groups = {
-					objective(1, {	-- 0/1 Southern Watch Gnoll Report
-						provider = { "i", 268421 },	-- Southern Watch Gnoll Report
-					}),
-				},
 			}),
 			q(95418, {	-- Spread the Word
 				sourceQuest = 95427,	-- Twilight No More!
@@ -2083,14 +2047,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			}),
 			q(95147, {	-- The Lost Scout
 				qg = 260026,	-- Scout Bolain
+				qi = 263931,	-- Crudely Fashioned Report (PQI!)
 				coord = { 23.6, 67.9, MAP.RIVERGLADES },
 				races = ALLIANCE_ONLY,
 				lvl = 36,
-				groups = {
-					objective(1, {	-- 0/1 Crudely Fashioned Report
-						provider = { "i", 263931 },	-- Crudely Fashioned Report
-					}),
-				},
 			}),
 			q(95267, {	-- The Monster Surfaces
 				qg = 260231,	-- Argo Brinewhistle

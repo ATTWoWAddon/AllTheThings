@@ -306,16 +306,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 			q(95786, {	-- An Acquaintance in Southshore
 				sourceQuest = 205,	-- Troll Witchery
 				qg = 739,	-- Brother Nimetz
+				qi = 270340,	-- Savage Coast Report Bundle (PQI!)
 				coord = { 37.8, 3.6, MAP.STRANGLETHORN_VALE },
 				maps = { MAP.HILLSBRAD_FOOTHILLS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
-				groups = {
-					objective(1, {	-- 0/1 Savage Coast Report Bundle
-						provider = { "i", 270340 },	-- Savage Coast Report Bundle
-					}),
-				},
 			}),
 			q(3721, {	-- An OOX of Your Own
 				sourceQuests = {

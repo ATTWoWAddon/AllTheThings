@@ -190,14 +190,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			q(93678, {	-- Abridged Notes on Draenethyst
 				sourceQuest = 93465,	-- Notes on Draenethyst
 				qg = 11863,	-- Azore Aldamort <The Argent Dawn>
+				qi = 260518,	-- Azore's Transcription (PQI!)
 				coord = { 38.8, 27.2, MAP.DESOLACE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 30,
-				groups = {
-					objective(1, {	-- 0/1 Azore's Transcription
-						provider = { "i", 260518 },	-- Azore's Transcription
-					}),
-				},
 			}),
 			q(1431, {	-- Alliance Relations (1/4)
 				qg = 5639,	-- Craven Drok
@@ -862,14 +858,13 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			q(93196, {	-- Khan Jehn (Magram)
 				sourceQuest = 93188,	-- Return to Orgrul
 				qg = 253136,	-- Orgrul
+				qi = 257517,	-- Ultimate Necromancy Staff (PQI!)
 				coord = { 35.6, 12.8, MAP.SHENDRALAS },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 35,
 				groups = {
-					objective(1, {	-- 0/1 Khan Jehn resurrected
-						provider = { "i", 257517 },	-- Ultimate Necromancy Staff
-					}),
+					objective(1),	-- 0/1 Khan Jehn resurrected
 					i(271803),	-- Greatstaff of the Necrokhans
 					i(271804),	-- Soulsplatter Mace
 					i(271800),	-- Scavenged Magram Armament
@@ -1224,14 +1219,13 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			q(93045, {	-- Test Your Theory
 				sourceQuest = 93044,	-- A Cleansing Cry
 				qg = 5397,	-- Uthek the Wise
+				qi = 256057,	-- Draenethyst Crystal (PQI!)
 				coord = { 36.2, 79.2, MAP.DESOLACE },
 				minReputation = { FACTION_GELKIS_CLAN_CENTAUR, HONORED },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 35,
 				groups = {
-					objective(1, {	-- 0/1 Dispel the Accursed Skull
-						provider = { "i", 256057 },	-- Draenethyst Crystal
-					}),
+					objective(1),	-- 0/1 Dispel the Accursed Skull
 					i(271794),	-- Centaur Spear
 					i(271795),	-- Wanderer's Broadsword
 					i(271799),	-- Desert Crawler's Claw
