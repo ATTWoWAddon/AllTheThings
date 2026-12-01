@@ -34,7 +34,11 @@ instanceroot(233, {	-- Razorfen Downs
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/1 Virulent Blood of Agamaggan
-						provider = { "i", 260237 },	-- Virulent Blood of Agamaggan
+						description = "Interact with the Cauldron of Agamaggan's Blood to summon the Virulent Blood of Agamaggan, a level 41 elite that drops it.",
+						providers = {
+							{ "i", 260237 },	-- Virulent Blood of Agamaggan
+							{ "o", 614524 },	-- Cauldron of Agamaggan's Blood
+						},
 						cr = 255669,	-- Virulent Blood of Agamaggan
 					}),
 				},

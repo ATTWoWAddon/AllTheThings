@@ -86,6 +86,10 @@ instanceroot(232, {	-- Maraudon
 					objective(1, {	-- 0/1 Vial of Earth Song Water
 						provider = { "i", 258296 },	-- Vial of Earth Song Water
 					}),
+					objective(2, {	-- 0/1 Woodwyrd extinguished
+						provider = { "n", 254674 },	-- Woodwyrd
+						coord = { 69.6, 71.8, MAP.SHENDRALAS },
+					}),
 					i(272186),	-- Overgrown Cuffs
 					i(272187),	-- Thornplated Cord
 				},

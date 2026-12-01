@@ -830,6 +830,7 @@ maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 				coords = {
 					{ 28.2, 12.8, MAP.STONETALON_MOUNTAINS },
 				},
+				races = HORDE_ONLY,
 				groups = {
 					i(284459, {	-- Dendweller's Hammer
 						timeline = { TIMELINE.ADDED_1_60_1 },

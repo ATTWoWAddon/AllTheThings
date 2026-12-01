@@ -2866,6 +2866,8 @@ qo(2,{providers={{"i",17702}}})}}),
 q(93404,{awp=16001,coords={
 [2652]={{69.4,71.8}}},lvl=35,qgs={254674},sourceQuests={93594},g={
 qo(1,{providers={{"i",258296}}}),
+qo(2,{coords={
+[2652]={{69.6,71.8}}},providers={{"n",254674}}}),
 s(307854,272186,{b=1,f=5,loc=43}),
 s(307855,272187,{b=1,f=7,loc=45})}}),
 q(7066,{description="This quest becomes available after you defeat Princess Theradras.",lvl=39,maps={1450},qgs={12238},qis={17760}}),
@@ -3037,7 +3039,7 @@ qo(2,{providers={{"n",7874}}}),
 qo(3,{providers={{"n",7872}}})}}),
 q(93604,{awp=16001,coords={
 [2652]={{72.6,31.4}}},lvl=35,qgs={253527},sourceQuests={93601},g={
-qo(1,{crs={255669},providers={{"i",260237}}})}}),
+qo(1,{crs={255669},description="Interact with the Cauldron of Agamaggan's Blood to summon the Virulent Blood of Agamaggan, a level 41 elite that drops it.",providers={{"i",260237},{"o",614524}}})}}),
 q(6521,{coords={
 [1458]={{56.3,92.2}}},lvl=28,maps={1413},qgs={2425},r=1,sourceQuests={6522},g={
 qo(1,{coords={

@@ -591,6 +591,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				races = { SKYBORNE_ALLIANCE },
 				lvl = 30,
 			}),
+			q(96602, {	-- More Unstable Magic
+				sourceQuest = 96603,	-- Unstable Magic
+				qg = 252085,	-- Archmage Celindra
+				coord = { 14.2, 60.0, MAP.ALTERAC_MOUNTAINS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = ALLIANCE_ONLY,
+				repeatable = true,
+				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/5 Mote of Unstable Magic
+						provider = { "i", 274964 },	-- Mote of Unstable Magic
+					}),
+				},
+			}),
 			q(512, {	-- Noble Deaths
 				sourceQuest = 510,	-- Foreboding Plans
 				qg = 2276,	-- Magistrate Henry Maleb

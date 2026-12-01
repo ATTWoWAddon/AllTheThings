@@ -40,17 +40,19 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 		}),
 		n(QUESTS, {
 			q(93016, {	-- A Brief History Lesson
+				sourceQuest = 96018,	-- Powering the Pylons
 				qg = 253471,	-- Mordent Evenshade
 				coord = { 35.0, 46.5, MAP.SHENDRALAS },
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/1 Speak with Mordent Evenshade
+						provider = { "n", 253471 },	-- Mordent Evenshade
 						coord = { 35.0, 46.6, MAP.SHENDRALAS },
-						cr = 253471,	-- Mordent Evenshade
 					}),
 				},
 			}),
 			q(99257, {	-- A Heart of Crystal
+				sourceQuest = 93394,	-- Meeting the Magister
 				qg = 255486,	-- Historian Biraxas
 				coord = { 45.8, 78.2, MAP.SHENDRALAS },
 				lvl = 35,
@@ -84,7 +86,6 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				qg = 253136,	-- Orgrul
 				coord = { 35.6, 12.0, MAP.SHENDRALAS },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },
-				races = ALLIANCE_ONLY,
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/10 Summon or Slay Haggard Bones
@@ -149,7 +150,6 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				qg = 253136,	-- Orgrul
 				coord = { 35.6, 12.0, MAP.SHENDRALAS },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },
-				races = ALLIANCE_ONLY,
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/3 Petrified Bark
@@ -193,9 +193,15 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				},
 			}),
 			q(93341, {	-- Forlorn Gardens
+				sourceQuest = 93394,	-- Meeting the Magister
 				qg = 254578,	-- Mithera
 				coord = { 53.0, 75.8, MAP.SHENDRALAS },
 				lvl = 35,
+				groups = {
+					objective(1, {	-- 0/1 Pedestal examined
+						coord = { 70.5, 79.8, MAP.SHENDRALAS },
+					}),
+				},
 			}),
 			q(93609, {	-- Forlorn Necklace
 				qs = 260247,	-- Forlorn Necklace (QS!)
@@ -238,8 +244,8 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/1 Escort Rokren out of the Outcast Hideaway
+						provider = { "n", 254040 },	-- Rokren
 						coord = { 34.1, 78.0, MAP.SHENDRALAS },
-						cr = 254040,	-- Rokren
 					}),
 				},
 			}),
@@ -266,18 +272,26 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				},
 			}),
 			q(99258, {	-- Mana Mania
+				sourceQuest = 99257,	-- A Heart of Crystal
 				qg = 255486,	-- Historian Biraxas
-				qi = 286648,	-- Depleted Crystal Heart (PQI!)
 				coord = { 45.8, 78.2, MAP.SHENDRALAS },
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/1 Nascent Pylon Protector slain
-						provider = { "n", 276401 },	-- Nascent Pylon Protector
-						coord = { 37.6, 52.8, MAP.SHENDRALAS },
+						providers = {
+							{ "i", 286648 },	-- Depleted Crystal Heart
+							{ "n", 276401 },	-- Nascent Pylon Protector
+						},
+						coords = {
+							{ 37.6, 52.8, MAP.SHENDRALAS },
+							{ 38.4, 46.1, MAP.SHENDRALAS },
+						},
+						cr = 264149,	-- Unstable Mana Rift
 					}),
 				},
 			}),
 			q(93394, {	-- Meeting the Magister
+				sourceQuest = 93016,	-- A Brief History Lesson
 				qg = 253471,	-- Mordent Evenshade
 				coord = { 35.0, 46.5, MAP.SHENDRALAS },
 				lvl = 35,
@@ -287,7 +301,6 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				qg = 253136,	-- Orgrul
 				coord = { 35.6, 12.0, MAP.SHENDRALAS },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },
-				races = ALLIANCE_ONLY,
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/426 Gently Cursed Bone
@@ -303,7 +316,6 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				qg = 253136,	-- Orgrul
 				coord = { 35.6, 12.0, MAP.SHENDRALAS },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },
-				races = ALLIANCE_ONLY,
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/5 Gelkis Captive slain
@@ -313,6 +325,7 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				},
 			}),
 			q(93606, {	-- Not on Squealing Terms
+				sourceQuest = 93604,	-- Agamaggan's Blood
 				qg = 253527,	-- Kog'thug the Brave <Nomadic Bristleback Chief>
 				coord = { 72.6, 31.4, MAP.SHENDRALAS },
 				qi = 260237,	-- Virulent Blood of Agamaggan (PQI!)
@@ -341,7 +354,6 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				qg = 253136,	-- Orgrul
 				coord = { 35.6, 12.0, MAP.SHENDRALAS },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },
-				races = ALLIANCE_ONLY,
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/6 Outcast Necromancer slain
@@ -378,23 +390,19 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 			}),
 			q(93450, {	-- Phantasmal Problems
+				sourceQuest = 93394,	-- Meeting the Magister
 				qg = 254717,	-- Vindael
 				coord = { 42.0, 78.8, MAP.SHENDRALAS },
-				qi = 258734,	-- Unfinished Masterwork Sword (PQI!)
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/1 Phantasmal Blade
-						provider = { "i", 258735 },	-- Phantasmal Blade
-						-- TODO: Wowhead doesn't say yet how the sword is ushered into the spirit realm.
-					}),
-				},
-			}),
-			q(93451, {	-- Phantasmal Problems
-				-- TODO: Wowhead doesn't list the quest giver yet. Wowhead's series lists it as an alternative to the other Phantasmal Problems (93450).
-				lvl = 35,
-				groups = {
-					objective(1, {	-- 0/1 Phantasmal Blade
-						provider = { "i", 258735 },	-- Phantasmal Blade
+						description = "Die with the Unfinished Masterwork Sword in your bags for it to become the Phantasmal Blade.",
+						providers = {
+							{ "i", 258735 },	-- Phantasmal Blade
+							{ "i", 258734 },	-- Unfinished Masterwork Sword
+							{ "o", 613223 },	-- Unfinished Masterwork Sword
+						},
+						coord = { 42.1, 78.8, MAP.SHENDRALAS },
 					}),
 				},
 			}),
@@ -443,7 +451,6 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				qg = 253136,	-- Orgrul
 				coord = { 35.6, 12.0, MAP.SHENDRALAS },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },
-				races = ALLIANCE_ONLY,
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/426 Well Cursed Bone
@@ -493,24 +500,20 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/5 Gelkis Captive rescued
-						cr = 254825,	-- Gelkis Captive
+						provider = { "n", 254825 },	-- Gelkis Captive
 					}),
 				},
 			}),
 			q(93546, {	-- Spectral Iron Ore
-				sourceQuests = {
-					93450,	-- Phantasmal Problems
-					93451,	-- Phantasmal Problems
-				},
-				sourceQuestNumRequired = 1,
+				sourceQuest = 93450,	-- Phantasmal Problems
 				qg = 254717,	-- Vindael
 				coord = { 42.0, 78.8, MAP.SHENDRALAS },
-				qi = 259229,	-- Vindael's Spectral Pickaxe (PQI!)
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/10 Spectral Iron Ore
 						providers = {
 							{ "i", 259226 },	-- Spectral Iron Ore
+							{ "i", 259229 },	-- Vindael's Spectral Pickaxe
 							{ "o", 613761 },	-- Spectral Iron Deposit
 							{ "o", 613764 },	-- Spectral Iron Deposit
 						},
@@ -540,10 +543,10 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				sourceQuest = 93546,	-- Spectral Iron Ore
 				qg = 254717,	-- Vindael
 				coord = { 42.0, 78.8, MAP.SHENDRALAS },
-				qi = 271992,	-- Phantasmal Blade (PQI!)
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/8 Shen'dralas wildlife slain with the blade
+						provider = { "i", 271992 },	-- Phantasmal Blade
 						crs = {
 							263681,	-- Bear
 							255174,	-- Blind Screecher
@@ -589,7 +592,6 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				qg = 5398,	-- Warug
 				coord = { 74.8, 68.0, MAP.DESOLACE },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },
-				races = ALLIANCE_ONLY,
 				lvl = 35,
 			}),
 			q(93362, {	-- What They've Done to My Peonies
@@ -599,16 +601,16 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/4 Rowdy Rose slain
+						provider = { "n", 254566 },	-- Rowdy Rose
 						coord = { 63.6, 74.2, MAP.SHENDRALAS },
-						cr = 254566,	-- Rowdy Rose
 					}),
 					objective(2, {	-- 0/4 Terrible Tulip slain
+						provider = { "n", 254567 },	-- Terrible Tulip
 						coord = { 63.9, 74.2, MAP.SHENDRALAS },
-						cr = 254567,	-- Terrible Tulip
 					}),
 					objective(3, {	-- 0/20 Malevolent Marigold slain
+						provider = { "n", 254572 },	-- Malevolent Marigold
 						coord = { 65.4, 64.9, MAP.SHENDRALAS },
-						cr = 254572,	-- Malevolent Marigold
 					}),
 				},
 			}),
@@ -680,6 +682,14 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				cr = 253394,	-- Corpsefeeder
 			}),
 			i(259461, {	-- Partially Digested Collar (QS!)
+				description = "Prowlers can jump out at you from the bushes; look for their big red eyes.",
+				coords = {
+					{ 45.1, 50.2, MAP.SHENDRALAS },
+					{ 46.5, 58.7, MAP.SHENDRALAS },
+					{ 50.2, 54.8, MAP.SHENDRALAS },
+					{ 53.7, 59.5, MAP.SHENDRALAS },
+					{ 56.5, 55.2, MAP.SHENDRALAS },
+				},
 				cr = 255207,	-- Prowler
 			}),
 			i(260347, {	-- Tattered Journal (QS!)
@@ -692,6 +702,9 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 	},
 });
 root(ROOTS.HiddenQuestTriggers, {
+	q(93451, {	-- Phantasmal Problems: completes with Phantasmal Problems (93450)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
 	q(98642, {	-- Narassin's Tome handed to Mordent Evenshade (The Dawn Waker, step 7): spell 1313907 takes the tome and completes this quest
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),

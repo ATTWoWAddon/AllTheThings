@@ -421,6 +421,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "搶來的傳家寶",
 		},
 	},
+[613223] = {
+		readable = "Unfinished Masterwork Sword",
+		model = 148277,
+		text = {
+			en = "Unfinished Masterwork Sword",
+		},
+	},
 [613238] = {
 		readable = "Zephyrseed Cone",
 		model = 1131677,
@@ -1172,6 +1179,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Крабовая ловушка",
 			cn = "捕蟹笼",
 			tw = "螃蟹陷阱",
+		},
+	},
+[614524] = {
+		readable = "Cauldron of Agamaggan's Blood",
+		model = 200896,
+		text = {
+			en = "Cauldron of Agamaggan's Blood",
 		},
 	},
 [614560] = {
