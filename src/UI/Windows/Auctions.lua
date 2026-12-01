@@ -5,8 +5,8 @@ local GetItemInfo = app.WOWAPI.GetItemInfo;
 local GetCoinTextureString = app.WOWAPI.GetCoinTextureString;
 
 -- Global locals
-local debugprofilestop, next, pcall, select, tinsert, tonumber, type,math_min
-	= debugprofilestop, next, pcall, select, tinsert, tonumber, type,math.min
+local debugprofilestop, next, pairs, pcall, select, tinsert, tonumber, type,math_min,math_floor
+	= debugprofilestop, next, pairs, pcall, select, tinsert, tonumber, type,math.min,math.floor
 
 -- Module locals
 local auctionData, priceA, priceB, oldLegacyFilter = {};
@@ -161,6 +161,36 @@ else
 end
 
 -- Implementation
+-- Reads an amount of money typed into a popup: a plain number is gold (0.5 = 50s), or coin
+-- amounts like "1g 50s", "1s" or "75c" (the game's own coin letters work as well). Returns copper.
+local CoinUnits = { g = 10000, s = 100, c = 1 };
+for symbol,value in pairs({ [GOLD_AMOUNT_SYMBOL or "g"] = 10000, [SILVER_AMOUNT_SYMBOL or "s"] = 100, [COPPER_AMOUNT_SYMBOL or "c"] = 1 }) do
+	CoinUnits[symbol:lower()] = value;
+end
+local function ParseMoney(text)
+	local amount = tonumber(text);
+	if amount then return math_floor(amount * 10000 + 0.5); end
+	local total, found = 0, nil;
+	local rest = text:gsub("([%d%.]+)%s*([^%d%s%.]+)", function(number, unit)
+		local value, multiplier = tonumber(number), CoinUnits[unit];
+		if value and multiplier then
+			total = total + value * multiplier;
+			found = true;
+			return "";
+		end
+	end);
+	if found and not rest:find("%S") then return math_floor(total + 0.5); end
+end
+-- Writes copper the way ParseMoney reads it, e.g. "1g 50s"
+local function FormatMoney(copper)
+	local gold, silver, rest = math_floor(copper / 10000), math_floor(copper / 100) % 100, copper % 100;
+	local parts = {};
+	if gold > 0 then parts[#parts + 1] = gold .. "g"; end
+	if silver > 0 then parts[#parts + 1] = silver .. "s"; end
+	if rest > 0 or #parts == 0 then parts[#parts + 1] = rest .. "c"; end
+	return table.concat(parts, " ");
+end
+
 local LastCmd;
 local MaximumPrice = GoldCap;
 local function ParseCommand(self, cmd, skipUpdate)
@@ -179,12 +209,7 @@ local function ParseCommand(self, cmd, skipUpdate)
 	elseif cmd == "warband" and app.GameBuildVersion >= 110000 then
 		price = C_Bank.FetchDepositedMoney(Enum.BankType.Account) + GetMoney();
 	else
-		price = tonumber(cmd);
-		if type(price) == "number" then
-			price = price * 10000;
-		else
-			price = 0;
-		end
+		price = ParseMoney(cmd) or 0;
 	end
 	if not price or price <= 0 or price > GoldCap then
 		price = GoldCap;
@@ -202,13 +227,8 @@ end
 local MaximumAboveVendor = GoldCap;
 local function ParseAboveVendorCommand(self, cmd)
 	cmd = cmd and cmd:lower() or "";
-	local price = tonumber(cmd);
-	if price and price >= 0 then
-		price = price * 10000;
-	else
-		price = GoldCap;
-	end
-	if price > GoldCap then price = GoldCap; end
+	local price = ParseMoney(cmd);
+	if not price or price < 0 or price > GoldCap then price = GoldCap; end
 	if MaximumAboveVendor ~= price then
 		MaximumAboveVendor = price;
 		self:Update(true);
@@ -980,7 +1000,7 @@ app:CreateWindow("Auctions", {
 					visible = true,
 					SortPriority = 1.5,
 					OnClick = function(row, button)
-						app:ShowPopupDialogWithEditBox(L.AUCTIONS_MAX_PRICE_POPUP, tostring(MaximumPrice * 0.0001), function(cmd)
+						app:ShowPopupDialogWithEditBox(L.AUCTIONS_MAX_PRICE_POPUP, MaximumPrice == GoldCap and "cap" or FormatMoney(MaximumPrice), function(cmd)
 							ParseCommand(self, cmd);
 						end);
 						return true;
@@ -996,7 +1016,7 @@ app:CreateWindow("Auctions", {
 					visible = true,
 					SortPriority = 1.6,
 					OnClick = function(row, button)
-						local current = MaximumAboveVendor == GoldCap and "cap" or tostring(MaximumAboveVendor * 0.0001);
+						local current = MaximumAboveVendor == GoldCap and "cap" or FormatMoney(MaximumAboveVendor);
 						app:ShowPopupDialogWithEditBox(L.AUCTIONS_MAX_ABOVE_VENDOR_POPUP, current, function(cmd)
 							ParseAboveVendorCommand(self, cmd);
 						end);
