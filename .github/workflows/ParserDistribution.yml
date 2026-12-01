@@ -22,6 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       sha: ${{ steps.select.outputs.sha }}
+      trusted: ${{ steps.select.outputs.trusted }}
     steps:
       - name: Select source commit
         id: select
@@ -30,6 +31,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
           TARGET_SHA: ${{ inputs.target_sha }}
+          TRUSTED: >-
+            ${{ github.repository == 'ATTWoWAddon/AllTheThings' &&
+                ((github.event_name == 'push' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/CI-test')) ||
+                 (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master')) }}
         run: |
           sha=${TARGET_SHA:-$HEAD_SHA}
           if [[ ! $sha =~ ^[0-9a-f]{40}$ ]]; then
@@ -44,6 +49,7 @@ jobs:
             fi
           fi
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "trusted=$TRUSTED" >> "$GITHUB_OUTPUT"
 
   build:
     needs: source
@@ -81,42 +87,29 @@ jobs:
           if-no-files-found: error
           overwrite: true
           retention-days: 7
-
-  publish:
-    needs: [source, build]
-    if: >-
-      github.repository == 'ATTWoWAddon/AllTheThings' &&
-      ((github.event_name == 'push' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/CI-test')) ||
-       (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master'))
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    concurrency:
-      group: db-release-publishing
-      queue: max
-    steps:
-      # No source checkout runs with write access. Only the two named build outputs are handled as data.
-      - uses: actions/download-artifact@v8
-        with:
-          name: db-bundle-sha1-${{ needs.source.outputs.sha }}
-          path: assets
-      - name: Publish the commit-matched DB assets
-        shell: bash
+      - name: Record both verified file hashes
+        id: proof
+        if: needs.source.outputs.trusted == 'true'
+        shell: pwsh
         env:
-          GH_TOKEN: ${{ github.token }}
           SOURCE_SHA: ${{ needs.source.outputs.sha }}
         run: |
-          # Only execute the publisher from this trusted workflow's own immutable revision.
-          gh api -H 'Accept: application/vnd.github.raw+json' \
-            "repos/$GITHUB_REPOSITORY/contents/.github/scripts/publish_db_assets.py?ref=$GITHUB_WORKFLOW_SHA" \
-            > "$RUNNER_TEMP/publish_db_assets.py"
-          python -I "$RUNNER_TEMP/publish_db_assets.py"
+          $base = Join-Path $env:RUNNER_TEMP "db-assets/db-sha1-$env:SOURCE_SHA"
+          $zip = (Get-FileHash -Algorithm SHA256 -LiteralPath "$base.zip").Hash.ToLowerInvariant()
+          $manifest = (Get-FileHash -Algorithm SHA256 -LiteralPath "$base.sha256").Hash.ToLowerInvariant()
+          "name=db-proof-sha1-$env:SOURCE_SHA-$zip-$manifest" >> $env:GITHUB_OUTPUT
+      - name: Upload the public receipt for the DB repository
+        if: steps.proof.outputs.name != ''
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ steps.proof.outputs.name }}
+          path: ${{ runner.temp }}/db-assets/db-sha1-${{ needs.source.outputs.sha }}.sha256
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 7
 
   verify:
-    needs: [source, build, publish]
-    if: >-
-      !cancelled() && needs.build.result == 'success' &&
-      (needs.publish.result == 'success' || needs.publish.result == 'skipped')
+    needs: [source, build]
     strategy:
       fail-fast: false
       matrix:
@@ -139,7 +132,6 @@ jobs:
           sparse-checkout: |
             .contrib/db-sync
             .githooks
-            .github/scripts
             tests/db_sync
           persist-credentials: false
       - uses: actions/setup-python@v6
@@ -153,10 +145,22 @@ jobs:
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
-          RELEASE_PUBLISHED: ${{ needs.publish.result == 'success' }}
+          TRUSTED: ${{ needs.source.outputs.trusted }}
+          SOURCE_SHA: ${{ needs.source.outputs.sha }}
         run: |
           channels=(repo actions)
-          if [[ $RELEASE_PUBLISHED == true ]]; then
-            channels+=(release)
+          if [[ $TRUSTED == true ]]; then
+            tag="db-$SOURCE_SHA"
+            prefix="db-sha1-$SOURCE_SHA"
+            if gh api "repos/ATTWoWAddon/AllTheThings-DB/releases/tags/$tag" > "$RUNNER_TEMP/db-release.json" &&
+              jq -e --arg tag "$tag" --arg prefix "$prefix" '
+                .tag_name == $tag and .draft == false and
+                ([.assets[] | select(.state == "uploaded") | .name] |
+                  (index($prefix + ".zip") != null and index($prefix + ".sha256") != null))
+              ' "$RUNNER_TEMP/db-release.json" > /dev/null; then
+              channels+=(release)
+            else
+              echo "Public DB release verification pending for $tag. Checking repo and Actions." >> "$GITHUB_STEP_SUMMARY"
+            fi
           fi
           python ../tools/tests/db_sync/verify_distribution.py --channels "${channels[@]}"
