@@ -2607,6 +2607,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 					i(16767),	-- Recipe: Undermine Clam Chowder (RECIPE!)
 				},
 			}),
+			n(263440, {	-- Hamur
+				coord = { 67.2, 21.6, MAP.RIVERGLADES },
+				sym = {
+					{ "select", "itemID",
+						2527,	-- Battle Staff
+						2524,	-- Truncheon
+						2525,	-- War Hammer
+					},
+				},
+			}),
 			n(255894, {	-- Innkeeper Zizplink <Innkeeper>
 				coord = { 78.8, 54.0, MAP.RIVERGLADES },
 				sym = {
