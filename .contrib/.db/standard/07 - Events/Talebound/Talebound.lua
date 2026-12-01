@@ -266,6 +266,53 @@ root(ROOTS.WorldEvents, {
 				}),
 				]]--
 			}),
+			n(QUESTS, {	-- WoWhead Data
+				header(HEADERS.Achievement, 64417, {	-- Delving into a Tale
+					q(93357, {	-- Alone in the Dark
+					}),
+					q(93192, {	-- A Grave for Wealthy Fools
+					}),
+					q(93193, {	-- Protection Fit for a King
+					}),
+					q(93190, {	-- Her Brews Are Alchemical
+					}),
+					q(95382, {	-- Tales of the Storyteller
+					}),
+				}),
+				q(98826, {	-- The Alchemist's Gambit
+				}),
+				q(93192, {	-- A Grave for Wealthy Fools
+				}),
+				q(98766, {	-- The Inquisitor's Tale
+				}),
+				q(98835, {	-- A Daunting Final Tale
+				}),
+				q(98825, {	-- A Tale Yet Told
+				}),
+				q(98828, {	-- The Veteran's Ballad
+				}),
+				q(98829, {	-- The Hero's Saga
+				}),
+				q(98762, {	-- The Tale of the Court of Night
+				}),
+				q(93191, {	-- Unspeaking Witnesses of History
+				}),
+				q(98763, {	-- The Tale of Greywake's Expedition
+				}),
+				q(98760, {	-- The Tale of Greenthistle Wood
+				}),
+				q(93194, {	-- Half-Finished Tales
+				}),
+				q(98761, {	-- The Tale of Darkhaven
+				}),
+				q(98765, {	-- The Witch's Tale
+				}),
+				q(98764, {	-- The Slayer's Tale
+				}),
+				n(REWARDS, {
+					currency(BOUND_SILVER),
+				}),
+			}),
 			n(REWARDS, {
 				currency(DUCATS),
 				currency(OUTFITTER_SUPPLIES),
