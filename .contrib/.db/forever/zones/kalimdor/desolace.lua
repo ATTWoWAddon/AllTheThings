@@ -1748,33 +1748,51 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			}),
 			n(12245, {	-- Vendor-Tron 1000
 				coord = { 60.2, 38.0, MAP.DESOLACE },
-				sym = {{"select", "itemID",
-					5973,	-- Pattern: Barbaric Leggings (RECIPE!)
-					14635,	-- Pattern: Gem-studded Leather Belt (RECIPE!)
-					7613,	-- Pattern: Green Leather Armor (RECIPE!)
+				sym = {{ "select", "itemID",
+					2325,	-- Black Dye
+					6532,	-- Bright Baubles
+					3857,	-- Coal
+					2320,	-- Coarse Thread
+					6217,	-- Copper Rod
+					8925,	-- Crystal Vial
+					2928,	-- Dust of Decay
+					3371,	-- Empty Vial
+					2321,	-- Fine Thread
+					6256,	-- Fishing Pole
+					4340,	-- Gray Dye
+					1710,	-- Greater Healing Potion
+					8343,	-- Heavy Silken Thread
+					4400,	-- Heavy Stock
+					2692,	-- Hot Spices
+					3372,	-- Leaded Vial
+					3827,	-- Mana Potion
+					2678,	-- Mild Spices
+					2901,	-- Mining Pick
+					6530,	-- Nightcrawlers
+					4342,	-- Purple Dye
+					2604,	-- Red Dye
+					4289,	-- Salt
+					4291,	-- Silken Thread
+					7005,	-- Skinning Knife
+					3713,	-- Soothing Spices
+					3466,	-- Strong Flux
+					2880,	-- Weak Flux
+					4399,	-- Wooden Stock
+					4341,	-- Yellow Dye
 				}},
 				groups = {
-					i(12232, {	-- Recipe: Carrion Surprise (RECIPE!)
-						isLimited = true,
-					}),
-					i(5643, {	-- Recipe: Great Rage Potion (RECIPE!)
-						isLimited = true,
-					}),
-					i(12240, {	-- Recipe: Heavy Kodo Stew (RECIPE!)
-						isLimited = true,
-					}),
-					i(3735, {	-- Recipe: Hot Lion Chops (RECIPE!)
-						isLimited = true,
-					}),
-					i(12231, {	-- Recipe: Jungle Stew (RECIPE!)
-						isLimited = true,
-					}),
-					i(5489, {	-- Recipe: Lean Venison (RECIPE!)
-						isLimited = true,
-					}),
-					i(12228, {	-- Recipe: Roast Raptor (RECIPE!)
-						isLimited = true,
-					}),
+					i(5973),	-- Pattern: Barbaric Leggings (RECIPE!)
+					i(7613),	-- Pattern: Green Leather Armor (RECIPE!)
+					i(7451),	-- Pattern: Green Whelp Bracers (RECIPE!)
+					i(12232),	-- Recipe: Carrion Surprise (RECIPE!)
+					i(5642),	-- Recipe: Free Action Potion (RECIPE!)
+					i(5643),	-- Recipe: Great Rage Potion (RECIPE!)
+					i(12240),	-- Recipe: Heavy Kodo Stew (RECIPE!)
+					i(3735),	-- Recipe: Hot Lion Chops (RECIPE!)
+					i(12231),	-- Recipe: Jungle Stew (RECIPE!)
+					i(5489),	-- Recipe: Lean Venison (RECIPE!)
+					i(12228),	-- Recipe: Roast Raptor (RECIPE!)
+					i(6068),	-- Recipe: Shadow Oil (RECIPE!)
 				},
 			}),
 			n(12033, {	-- Wulan <Cooking Supplies>
