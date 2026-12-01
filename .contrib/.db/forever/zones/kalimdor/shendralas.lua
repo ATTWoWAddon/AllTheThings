@@ -399,8 +399,8 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				},
 			}),
 			q(96018, {	-- Powering the Pylons
+				sourceQuest = 96010,	-- Fragments of the Pylons
 				qg = 253471,	-- Mordent Evenshade
-				qi = 271882,	-- Pile of Pylon Parts (PQI!)
 				coord = { 35.0, 46.5, MAP.SHENDRALAS },
 				lvl = 35,
 				groups = {
@@ -411,8 +411,30 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 						},
 						coord = { 46.0, 78.1, MAP.SHENDRALAS },
 					}),
-					objective(4, {	-- 0/1 Coalesced Mana Crystal
-						provider = { "i", 255667 },	-- Coalesced Mana Crystal
+					objective(2, {	-- 0/1 Western pylon repaired
+						provider = { "i", 271882 },	-- Pile of Pylon Parts (PQI!)
+						coord = { 43.7, 34.6, MAP.SHENDRALAS },
+						cost = {{ "i", 255667, 4 }},	-- 4x Coalesced Mana Crystal
+					}),
+					objective(3, {	-- 0/1 Eastern pylon repaired
+						provider = { "i", 271882 },	-- Pile of Pylon Parts (PQI!)
+						coord = { 73.5, 23.1, MAP.SHENDRALAS },
+						cost = {{ "i", 255667, 4 }},	-- 4x Coalesced Mana Crystal
+					}),
+					i(255667, {	-- Coalesced Mana Crystal
+						coords = {
+							{ 37.6, 45.8, MAP.SHENDRALAS },
+							{ 38.0, 53.2, MAP.SHENDRALAS },
+							{ 42.8, 60.2, MAP.SHENDRALAS },
+							{ 45.6, 38.4, MAP.SHENDRALAS },
+							{ 45.6, 54.4, MAP.SHENDRALAS },
+							{ 48.6, 43.0, MAP.SHENDRALAS },
+							{ 50.4, 36.4, MAP.SHENDRALAS },
+							{ 50.8, 66.2, MAP.SHENDRALAS },
+							{ 53.6, 51.4, MAP.SHENDRALAS },
+							{ 57.4, 78.8, MAP.SHENDRALAS },
+						},
+						cr = 264149,	-- Unstable Mana Rift
 					}),
 				},
 			}),
