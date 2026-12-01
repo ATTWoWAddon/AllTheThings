@@ -30,11 +30,15 @@ root(ROOTS.ExpansionFeatures, {
 		groups = {
 			n(ARMOR, {
 				---- DUNGEON SET 1 ----
+				-- Druid
+				i(16720),	-- Wildheart Cowl
+				i(16718),	-- Wildheart Spaulders
 				-- Hunter
 				i(16677),	-- Beaststalker's Cap
 				i(16674),	-- Beaststalker's Tunic
 				-- Mage
 				i(16686),	-- Magister's Crown
+				i(16682),	-- Magister's Boots
 				i(16688),	-- Magister's Robes
 				-- Paladin
 				i(16728),	-- Lightforge Legplates
@@ -44,6 +48,7 @@ root(ROOTS.ExpansionFeatures, {
 				-- Shaman
 				i(16670),	-- Boots of Elements
 				-- Warrior
+				i(16732),	-- Legplates of Valor
 				i(16733),	-- Spaulders of Valor
 				-- Warlock
 				i(16701),	-- Dreadmist Mantle
@@ -76,6 +81,9 @@ root(ROOTS.ExpansionFeatures, {
 			}),
 			filter(TOYS, {
 				i(23716),	-- Carved Ogre Idol
+			}),
+			filter(TRINKET_F, {
+				i(23714),	-- Perpetual Purple Firework
 			}),
 		},
 	}),
