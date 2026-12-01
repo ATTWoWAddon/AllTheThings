@@ -592,7 +592,6 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				qg = 253139,	-- Gorhak <Magram Clan Quartermaster>
 				coord = { 66.2, 79.4, MAP.DESOLACE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/5 Carved Centaur Totem
