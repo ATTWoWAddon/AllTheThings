@@ -819,7 +819,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				},
 			}),
 			q(2876, {	-- Ship Schedules
-				qi = 9250,	-- Ship Schedule
+				qs = 9250,	-- Ship Schedule (QS!)
 				lvl = 40,
 			}),
 			q(3639, {	-- Show Your Work
