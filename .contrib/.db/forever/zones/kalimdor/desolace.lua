@@ -456,11 +456,9 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				lvl = 32,
 				sym = {{ "select", "itemID",
 					3858,	-- Mithril Ore
+					4304,	-- Thick Leather
 					4338,	-- Mageweave Cloth
 				}},
-				groups = {
-					i(4304),	-- Thick Leather
-				},
 			}),
 			q(1387, {	-- Centaur Bounty [A]
 				qg = 5752,	-- Corporal Melkins
