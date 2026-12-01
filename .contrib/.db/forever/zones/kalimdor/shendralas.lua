@@ -545,6 +545,24 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 			}),
 		}),
+		n(TREASURES, {
+			o(613713, {	-- Evenshade's Journal
+				coords = {
+					{ 34.6, 47.5, MAP.SHENDRALAS },
+					{ 35.0, 46.6, MAP.SHENDRALAS },
+					{ 35.1, 46.4, MAP.SHENDRALAS },
+				},
+				groups = {
+					i(260348),	-- Barely Legible Journal Entry, Page I
+					i(260349),	-- Barely Legible Journal Entry, Page II
+					i(260350),	-- Barely Legible Journal Entry, Page III
+					i(260351),	-- Barely Legible Journal Entry, Page IV
+					i(260352),	-- Barely Legible Journal Entry, Page V
+					i(260353),	-- Barely Legible Journal Entry, Page VI
+					i(260354),	-- Barely Legible Journal Entry, Page VII
+				},
+			}),
+		}),
 		n(ZONE_DROPS, {
 			i(260348),	-- Barely Legible Journal Entry, Page I
 			i(260349),	-- Barely Legible Journal Entry, Page II

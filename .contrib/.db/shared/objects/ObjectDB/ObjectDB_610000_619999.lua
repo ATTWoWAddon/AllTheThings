@@ -813,6 +813,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "逐日者容器",
 		},
 	},
+[613713] = {
+		readable = "Evenshade's Journal",
+		model = 1124086,
+		text = {
+			en = "Evenshade's Journal",
+		},
+	},
 [613727] = {
 		readable = "Honored Warrior's Cache",
 		model = 6195750,
