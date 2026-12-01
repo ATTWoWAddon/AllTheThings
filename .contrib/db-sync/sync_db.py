@@ -700,6 +700,118 @@ def synchronize_locked(root: Path, repositories: List[str], force: bool,
     return f"Synchronized {len(files)} db files for {commit[:12]} from {provenance}."
 
 
+# Keep the installed launcher independent of the destination checkout. Git runs
+# post-checkout from that worktree even when core.hooksPath is absolute.
+CHECKOUT_HOOK = b"""#!/bin/sh
+# AllTheThings DB sync
+[ "$3" = 1 ] || exit 0
+client="$(dirname "$0")/../sync_db.py"
+case "$(uname -s 2>/dev/null)" in
+    MINGW*|MSYS*|CYGWIN*)
+        if command -v py >/dev/null 2>&1; then
+            py -3 "$client" || :
+            exit 0
+        fi ;;
+esac
+if command -v python3 >/dev/null 2>&1; then
+    python3 "$client" || :
+elif command -v python >/dev/null 2>&1; then
+    python "$client" || :
+else
+    echo "db sync: Python 3.8 or newer is required; skipping checkout sync." >&2
+fi
+exit 0
+"""
+
+# Pristine versions of the repository hooks that used to be enabled with
+# core.hooksPath=.githooks. A customized launcher or extra active hook stays put.
+LEGACY_HOOK_HASHES = {
+    "post-checkout": {
+        "7fae3fac354bc105802afa75c5a814f8caff33dbbca53903ef687a26d0e41e41",
+        "6f35213fe62fa3281a9dce66dcdc8156c0c6b287a9f22e031dbd109f9526956d",
+    },
+    "run-db-sync": {
+        "05aa61a0510f3c7ff8d1ca61b7553ccf7ba8c33f3cd9cba5b028fb7d90360ff5",
+        "acffb18f433c75b39ce0c9488a0db3f72e2bf5e1f49fd6b682b6bf1b46350ea6",
+    },
+}
+
+
+def executable_hooks(directory: Path):
+    if directory.is_dir():
+        for path in directory.iterdir():
+            if not path.name.endswith(".sample") and path.is_file() and os.access(path, os.X_OK):
+                yield path
+
+
+def stock_hook_worktrees(root: Path) -> bool:
+    # core.hooksPath is clone-local, so an upgrade affects linked worktrees too.
+    entries = subprocess.check_output(["git", "worktree", "list", "--porcelain", "-z"], cwd=root)
+    for entry in entries.split(b"\0"):
+        if not entry.startswith(b"worktree "):
+            continue
+        worktree = Path(os.fsdecode(entry[len(b"worktree "):]))
+        if not worktree.is_dir():
+            return False
+        for hook in executable_hooks(worktree / ".githooks"):
+            if hook.is_symlink() or hook.name not in LEGACY_HOOK_HASHES:
+                return False
+            digest = hashlib.sha256(hook.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+            if digest not in LEGACY_HOOK_HASHES[hook.name]:
+                return False
+    return True
+
+
+def install_file(path: Path, content: bytes, mode: int) -> None:
+    if path.is_symlink():
+        raise SyncError(f"Refusing to replace symbolic link {path}")
+    stream = tempfile.NamedTemporaryFile(dir=path.parent, delete=False)
+    temporary = Path(stream.name)
+    try:
+        with stream:
+            stream.write(content)
+        temporary.chmod(mode)
+        temporary.replace(path)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
+def install_hook(root: Path) -> str:
+    common = (root / git(root, "rev-parse", "--git-common-dir")).resolve()
+    runtime = common / "att-db-sync"
+    hooks = runtime / "hooks"
+    for directory in (runtime, hooks):
+        if directory.is_symlink():
+            raise SyncError(f"Refusing to install through symbolic link {directory}")
+        directory.mkdir(mode=0o755, exist_ok=True)
+    hook = hooks / "post-checkout"
+    client = runtime / "sync_db.py"
+    if hook.is_symlink() or (hook.exists() and hook.read_bytes() != CHECKOUT_HOOK):
+        raise SyncError(f"Preserving custom hook at {hook}; choose another integration setup.")
+    content = Path(__file__).read_bytes()
+    if client.exists() and not hook.exists() and client.read_bytes() != content:
+        raise SyncError(f"Preserving an existing unmanaged client at {client}")
+    install_file(client, content, 0o644)
+    install_file(hook, CHECKOUT_HOOK, 0o755)
+
+    result = run(["git", "config", "--show-scope", "--get", "core.hooksPath"], root, check=False)
+    if result.returncode not in (0, 1):
+        raise SyncError(result.stderr.strip() or "Could not read core.hooksPath")
+    scope, _, configured = result.stdout.rstrip("\n").partition("\t")
+    if result.returncode == 0:
+        selected = Path(configured)
+        if selected.is_absolute() and selected.resolve() == hooks:
+            return f"Updated the installed checkout hook at {hook}."
+        protected = not (scope == "local" and configured == ".githooks" and stock_hook_worktrees(root))
+    else:
+        protected = any(executable_hooks(common / "hooks"))
+    if protected or any(p != hook for p in executable_hooks(hooks)):
+        return (f"Kept the existing Git hooks configuration. To enable DB sync, "
+                f"call this installed handler with the original post-checkout arguments: {hook}")
+    run(["git", "config", "--local", "core.hooksPath", hooks.as_posix()], root)
+    return f"Enabled the checkout hook for this clone and its linked worktrees at {hook}."
+
+
 def fail(message: str) -> NoReturn:
     print(f"db sync: {message}", file=sys.stderr)
     raise SystemExit(1)
@@ -729,6 +841,8 @@ def parse_args() -> argparse.Namespace:
         help="choose tracked Git files, a public release, or Actions (auto: release then Actions)",
     )
     parser.add_argument("--run-id", type=int, help="download the named bundle from this Actions run")
+    parser.add_argument("--install-hook", action="store_true",
+                        help="install the checkout hook and sync client in the clone's shared Git directory")
     arguments = parser.parse_args()
     if arguments.run_id is not None and arguments.run_id < 1:
         parser.error("--run-id must be a positive Actions run ID")
@@ -747,6 +861,9 @@ def main() -> None:
                 ["git", "rev-parse", "--show-toplevel"], Path.cwd()
             ).stdout.strip()
         )
+        if arguments.install_hook:
+            print(install_hook(root))
+            return
         repositories = (
             [arguments.repo] if arguments.run_id
             else candidate_repositories(root, arguments.repo)

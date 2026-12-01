@@ -70,14 +70,39 @@ to rebuild an earlier reachable commit that uses the supported Parser layout.
 Commits between push tips may need this step. The separate DB publisher also
 supports manual publication of a trusted build.
 
-## Optional checkout hook
+## Automatic sync on commit checkout
 
-Run `git config core.hooksPath .githooks` once per clone to enable automatic
-sync after a branch or commit checkout. Checking out individual files skips the
-hook so you can restore tracked data. If the clone already has custom hooks, integrate
-`.githooks/run-db-sync` into that setup. Git for Windows provides the hook
-shell. The hook prefers `py -3` on Windows and otherwise looks for Python 3.
+Enable the hook once from a checkout of this version or later.
 
-After a pull, merge, or rebase, run the manual command to sync the resulting
-commit. When an asset is delayed, a download fails, or local files have changed,
-the hook reports the problem and lets checkout finish. You can retry manually.
+| macOS / Linux | Windows Command Prompt |
+| --- | --- |
+| `.contrib/db-sync/sync-db.sh --install-hook` | `.contrib\db-sync\sync-db.cmd --install-hook` |
+
+This installs the hook and its Python client in the clone’s common Git directory.
+A normal `git switch` or `git checkout <commit>` then fetches the Release for the
+new `HEAD`, including when the destination commit predates the sync tools.
+Each linked worktree tracks its own installed DB. Run the installer again from a
+newer checkout to update the client. A shallow clone works when the target commit
+has been fetched. File checkouts such as `git checkout -- db/file.lua` keep the
+version explicitly restored by Git.
+
+If you previously set `core.hooksPath` to `.githooks` for ATT, run the installer
+to migrate that setup. If you use custom hooks, the installer prints the path to
+the installed `post-checkout` handler. Call that handler with `"$@"` from your
+existing `post-checkout` to pass Git’s checkout arguments through.
+
+When Git refuses a switch because it would overwrite a file, `HEAD` stays on the
+original commit and Git cannot invoke `post-checkout`. This can happen after
+installing a historical Release whose DB differs from its tracked files. To
+restore the tracked DB on that commit, run the installed client from the clone
+root, then retry the switch. From a POSIX shell, run the following command.
+
+```sh
+python3 "$(git rev-parse --git-common-dir)/att-db-sync/sync_db.py" --source repo
+```
+
+The sync tool checks for local edits before restoring the managed files. Preserve
+any edits it reports. If an artifact is unavailable or fails verification after a
+successful checkout, the hook reports it and Git completes the checkout. Retry
+later with the sync command. After a pull, merge or rebase, run the sync command
+for the resulting commit.
