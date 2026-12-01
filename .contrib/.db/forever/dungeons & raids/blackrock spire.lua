@@ -80,11 +80,11 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			q(7761, {	-- Blackhand's Command
-				qg = 9046,	-- Scarshield Quartermaster <Scarshield Legion>
 				qs = 18987,	-- Blackhand's Command (QS!)
 				provider = { "o", 179880 },	-- Drakkisath's Brand
 				coord = { 34.9, 27.9, MAP.BURNING_STEPPES },
 				maps = { MAP.BLACKROCK_MOUNTAIN },
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Scarshield Quartermaster, who drops the starter, isn't spawning in Forever (Blackwing Lair isn't out yet)
 				lvl = 55,
 			}),
 			q(98325, {	-- Blood and Thunder

@@ -20,6 +20,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLACKROCK_MOUNTAIN, {
 				},
 			}),
 			n(9046, {	-- Scarshield Quartermaster <Scarshield Legion>
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Not spawning in Forever yet (Blackwing Lair isn't out)
 				groups = {
 					i(13254),	-- Astral Guard
 					i(13248),	-- Burstshot Harquebus
