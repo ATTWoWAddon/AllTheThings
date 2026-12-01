@@ -153,6 +153,18 @@ end
 local InheritedEntryFields = { "phase", "u", "e", "awp", "rwp" };
 local GetRelativeValue = app.GetRelativeValue;
 
+-- Right Click on an attunement searches ATT for the Thing it unlocks, like /att search
+local function OnClickForAttunement(row, button)
+	if button ~= "RightButton" or IsShiftKeyDown() or IsControlKeyDown() or IsAltKeyDown() then return; end
+	local link = row.ref and row.ref.attunementSearch;
+	if not link then return; end
+	app.SetSkipLevel(2);
+	local group = app.GetCachedSearchResults(app.SearchForLink, link, nil, {IgnoreCache=true});
+	app.SetSkipLevel(0);
+	if group then app:CreateMiniListForGroup(group); end
+	return true;
+end
+
 -- Creates a fresh object for the window instead of reusing the DB group, so none of
 -- the group's contents (an instance's loot, costs or progress) can show up here.
 -- Wings are named after their instance: "Scarlet Monastery - Armory".
@@ -166,12 +178,19 @@ local function CreateAttunementEntry(group)
 		skipFill = 2,
 		attunementRequirements = GetCharacterAttunements(group),
 		OnUpdate = OnUpdateForAttunement,
+		OnClick = OnClickForAttunement,
 	};
+	-- A difficulty is searched as its instance, since every instance shares its difficultyID
+	local key = group.key;
+	if key == "difficultyID" and instance then
+		data.attunementSearch = "instanceID:" .. instance.instanceID;
+	elseif key and group[key] then
+		data.attunementSearch = key .. ":" .. group[key];
+	end
 	-- Keep the availability of the DB group (often inherited from its instance or header).
 	for _,field in ipairs(InheritedEntryFields) do
 		data[field] = GetRelativeValue(group, field);
 	end
-	local key = group.key;
 	if key == "instanceID" then
 		return app.CreateInstance(group.instanceID, data);
 	elseif key == "difficultyID" and instance then
