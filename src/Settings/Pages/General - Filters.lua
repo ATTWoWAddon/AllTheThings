@@ -6,7 +6,7 @@ local ipairs, pairs, wipe
 	= ipairs, pairs, wipe;
 
 -- Settings: Filters Page
-local child = settings:CreateOptionsPage(L.FILTERS_PAGE, L.GENERAL_PAGE)
+local child = settings:CreateOptionsPage(L.FILTERS_APPEARANCES_PAGE, L.GENERAL_PAGE)
 
 local AllFilters = {}
 local ProfileFilters
