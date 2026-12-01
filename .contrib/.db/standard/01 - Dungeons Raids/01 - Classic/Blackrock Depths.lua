@@ -2375,10 +2375,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							sourceQuest = 9015,	-- The Challenge
 							u_sqs = true,	-- remove the u flag if sourcequests are completed
 							-- #endif
-							providers = {
-								{ "i", 21986 },	-- Banner of Provocation
-								{ "o", 181074 },	-- Arena Spoils
-							},
+							provider = { "o", 181074 },	-- Arena Spoils
+							attunement = { { "i", 21986 } },	-- Banner of Provocation
 							groups = {
 								i(22047),	-- Top Piece of Lord Valthalak's Amulet
 								i(22305),	-- Ironweave Mantle

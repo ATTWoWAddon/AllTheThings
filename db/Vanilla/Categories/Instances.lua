@@ -3112,7 +3112,7 @@ s(160301,11665,{b=1,f=5,loc=44,lvl=49,q=3}),
 s(160300,11662,{b=1,f=4,loc=45,lvl=49,q=3}),
 s(160313,11728,{b=1,f=6,loc=46,lvl=52,q=3}),
 i(11824,{b=1,f=52,lvl=49,q=3})}),
-n(16059,{description="Requires Banner of Provocation (Dungeon Set 2 Questline) to summon this boss. Loot the grey chest on the grey grate after killing the mobs. You must use the banner before the non-elites are killed.\nSummon Location: Ring of Law.",phase=15,providers={{"i",21986},{"o",181074}},rwp=40003,g={
+n(16059,{attunement={{"i",21986}},description="Requires Banner of Provocation (Dungeon Set 2 Questline) to summon this boss. Loot the grey chest on the grey grate after killing the mobs. You must use the banner before the non-elites are killed.\nSummon Location: Ring of Law.",phase=15,providers={{"o",181074}},rwp=40003,g={
 i(22047,{q=1}),
 s(164893,22305,{b=1,c={5,8,9},f=4,loc=41,lvl=56,q=3}),
 s(164899,22317,{b=1,f=34,lvl=56,q=3}),
