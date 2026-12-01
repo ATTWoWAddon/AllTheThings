@@ -1,0 +1,24 @@
+<Project>
+  <UsingTask TaskName="NormalizeToolXml" TaskFactory="RoslynCodeTaskFactory" AssemblyFile="$(MSBuildToolsPath)/Microsoft.Build.Tasks.Core.dll">
+    <Task>
+      <Code Type="Class" Language="cs" Source="$(MSBuildThisFileDirectory)NormalizeToolXml.cs" />
+    </Task>
+  </UsingTask>
+
+  <Target Name="NormalizeAttToolBuildXml" AfterTargets="Build" Condition="'$(DesignTimeBuild)' != 'true'">
+    <ItemGroup>
+      <_AttToolBuildXml Include="@(FileWrites)" Condition="'%(FileWrites.Extension)' == '.xml' Or '%(FileWrites.Extension)' == '.config'" />
+    </ItemGroup>
+    <NormalizeToolXml Files="@(_AttToolBuildXml)" OutputDirectory="$(TargetDir)" Condition="'@(_AttToolBuildXml)' != ''" />
+  </Target>
+
+  <Target Name="NormalizeAttDeployedToolXml">
+    <ItemGroup>
+      <_AttToolFile Include="ATT Sync Tool.exe.config;Database.dll.config;Item Database Consolidator.exe.config;Parser.exe.config;Csv.xml;Database.xml;KeraLua.xml" />
+      <_AttHarvesterFile Include="Blizzard API Harvester.exe.config;Classic Item Detector.exe.config;DBs/Item DB Compare Tool.exe.config" />
+      <_AttDeployedXml Include="@(_AttToolFile->'$(MSBuildThisFileDirectory).tools/%(Identity)')" />
+      <_AttDeployedXml Include="@(_AttHarvesterFile->'$(MSBuildThisFileDirectory)Harvesters/%(Identity)')" />
+    </ItemGroup>
+    <NormalizeToolXml Files="@(_AttDeployedXml)" />
+  </Target>
+</Project>

@@ -69,6 +69,12 @@ jobs:
         run: |
           & ./.github/scripts/Check-EditorConfig.ps1 -Group xml -VerboseChecker
 
+      - name: Check generated XML documentation
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        shell: pwsh
+        run: |
+          & ./.github/scripts/Check-EditorConfig.ps1 -Group xml-documentation -VerboseChecker
+
       - name: Check documentation
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         shell: pwsh

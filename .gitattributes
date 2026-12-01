@@ -17,6 +17,10 @@
 /.contrib/Standard.lua text eol=lf
 # project config / tool config
 *.config    text eol=crlf
+App.config text eol=lf
+app.config text eol=lf
+*.exe.config text eol=lf
+*.dll.config text eol=lf
 # WOW addon filelist
 *.toc       text eol=crlf
 # C# project file
@@ -25,12 +29,12 @@
 *.cs        text eol=lf
 # text file
 *.text      text eol=crlf
-# xml file
-*.xml       text eol=crlf
-# Runtime XML
-/Bindings.xml text eol=lf
-/src/Settings/Settings.xml text eol=lf
-/src/UI/Windows/Windows.xml text eol=lf
+# XML documents and MSBuild files
+*.xml       text eol=lf
+*.props     text eol=lf
+*.targets   text eol=lf
+*.resx      text eol=lf
+*.settings  text eol=lf
 ###############################################################################
 # Set default behavior for command prompt diff.
 #
