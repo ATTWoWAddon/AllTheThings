@@ -45,11 +45,20 @@ can still offer a preview for contributors working on a DB update.
 The developer bundle uses the standard Retail configuration. Player releases
 use the separate Release workflow and its simplified Retail configuration.
 
-Each upstream push to `master` or `CI-test` builds its tip and attaches the
-following pair to the existing [Database Artifacts prerelease](https://github.com/ATTWoWAddon/AllTheThings/releases/tag/db-artifacts).
+Each upstream push to `master` or `CI-test` builds its tip. The normal public
+download location is the [Database Artifacts prerelease](https://github.com/ATTWoWAddon/AllTheThings/releases/tag/db-artifacts).
+Each commit has two assets.
 
 - `db-sha1-<full commit ID>.zip` contains the files inside `db/`.
 - `db-sha1-<full commit ID>.sha256` lists the SHA-256 digest of every file.
+
+GitHub allows up to 1,000 assets per release. At 990 assets, new pairs go to a
+prerelease named `db-artifacts-YYYY-Www` using the commit's UTC ISO week. If
+that release also reaches the threshold, the next location adds the SHA's
+first hex digit. Existing pairs keep their URLs, including a pair that needs
+its missing file restored. The downloader discovers all three locations.
+Overflow tags point at the original DB tag's commit and are marked as
+prereleases. [GitHub release limits](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases#storage-and-bandwidth-quotas)
 
 The same two files are available for seven days as the Actions artifact
 `db-bundle-sha1-<full commit ID>`. Pull requests produce a test bundle.

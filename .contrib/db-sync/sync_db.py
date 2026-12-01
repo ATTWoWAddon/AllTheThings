@@ -5,6 +5,8 @@ from __future__ import annotations
 
 import argparse
 from contextlib import contextmanager
+from datetime import datetime, timezone
+from functools import lru_cache
 import hashlib
 import json
 import os
@@ -311,6 +313,7 @@ def download_public_file(url: str, destination: Path) -> bool:
             with destination.open("wb") as output:
                 shutil.copyfileobj(response, output, length=1024 * 1024)
     except urllib.error.HTTPError as error:
+        error.close()
         if error.code == 404:
             return False
         raise DownloadUnavailable(f"Public DB download failed with HTTP {error.code}") from error
@@ -341,15 +344,33 @@ def extract_zip_safely(archive: Path, destination: Path) -> None:
         raise SyncError("The public DB asset is not a valid ZIP archive") from error
 
 
-def release_prefixes(repository: str, object_format: str, commit: str) -> List[str]:
-    url = f"https://github.com/{repository}/releases/download/{PUBLIC_RELEASE_TAG}/db-"
-    prefixes = [f"{url}{object_format}-{commit}"]
+@lru_cache(maxsize=16)
+def weekly_release_tag(root: Path, commit: str) -> Optional[str]:
+    timestamp = git(root, "show", "-s", "--no-show-signature", "--no-notes",
+                    "--format=%ct", commit, check=False)
+    if not timestamp.isdecimal():
+        return None
+    year, week, _ = datetime.fromtimestamp(int(timestamp), timezone.utc).isocalendar()
+    return f"{PUBLIC_RELEASE_TAG}-{year:04}-W{week:02}"
+
+
+def release_prefixes(root: Path, repository: str, object_format: str, commit: str) -> Iterable[str]:
+    base = f"https://github.com/{repository}/releases/download"
+    name = f"db-{object_format}-{commit}"
+    yield f"{base}/{PUBLIC_RELEASE_TAG}/{name}"
     if object_format == "sha1":
-        prefixes.append(f"{url}{commit}")
-    return prefixes
+        yield f"{base}/{PUBLIC_RELEASE_TAG}/db-{commit}"
+
+    # Read the timestamp only after the fixed-tag lookups: an old stamp can
+    # reference a commit object which no longer exists in a shallow clone.
+    weekly_tag = weekly_release_tag(root, commit)
+    if weekly_tag:
+        yield f"{base}/{weekly_tag}/{name}"
+        yield f"{base}/{weekly_tag}-{commit[0]}/{name}"
 
 
 def download_public_release(
+    root: Path,
     repository: str,
     object_format: str,
     commit: str,
@@ -357,7 +378,7 @@ def download_public_release(
     downloaded_db: Path,
     downloaded_checksums: Path,
 ) -> bool:
-    for url in release_prefixes(repository, object_format, commit):
+    for url in release_prefixes(root, repository, object_format, commit):
         asset_prefix = url.rsplit("/", 1)[1]
         archive = temporary_root / f"{asset_prefix}.zip"
         manifest = downloaded_checksums / "db.sha256"
@@ -473,7 +494,7 @@ def fetch_db(root: Path, repositories: Iterable[str], object_format: str, commit
         for repository in repositories:
             try:
                 available = download_public_release(
-                    repository, object_format, commit, temporary, downloaded, checksums
+                    root, repository, object_format, commit, temporary, downloaded, checksums
                 )
             except DownloadUnavailable:
                 continue
@@ -542,7 +563,7 @@ def previous_manifest(root: Path, stamp: dict, temporary: Path) -> Dict[str, str
     directory.mkdir()
     manifest = directory / "previous.sha256"
     if stamp.get("channel") == "release":
-        for url in release_prefixes(repository, object_format, commit):
+        for url in release_prefixes(root, repository, object_format, commit):
             if download_public_file(f"{url}.sha256", manifest):
                 return read_manifest(manifest)
     run_id = stamp.get("run_id")

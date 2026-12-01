@@ -92,48 +92,25 @@ jobs:
     permissions:
       contents: write
     concurrency:
-      group: db-release-${{ needs.source.outputs.sha }}
-      cancel-in-progress: false
+      group: db-release-publishing
+      queue: max
     steps:
-      # The job holding the write token only handles the two named files as data.
+      # No source checkout runs with write access. Only the two named build outputs are handled as data.
       - uses: actions/download-artifact@v8
         with:
           name: db-bundle-sha1-${{ needs.source.outputs.sha }}
           path: assets
-      - name: Attach missing assets to the existing DB prerelease
+      - name: Publish the commit-matched DB assets
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
           SOURCE_SHA: ${{ needs.source.outputs.sha }}
         run: |
-          tag=db-artifacts
-          prefix=db-sha1-$SOURCE_SHA
-          api="repos/$GITHUB_REPOSITORY/releases"
-          release_id=$(gh api "$api/tags/$tag" --jq 'select(.prerelease and (.draft | not)) | .id')
-          if [[ -z $release_id ]]; then
-            echo "Expected an existing published prerelease named $tag." >&2
-            exit 1
-          fi
-          gh api --paginate --slurp "$api/$release_id/assets?per_page=100" > "$RUNNER_TEMP/release-assets.json"
-          missing=()
-          for suffix in zip sha256; do
-            name=$prefix.$suffix
-            file=assets/$name
-            test -s "$file"
-            asset_id=$(jq -r --arg name "$name" '.[][] | select(.name == $name) | .id' "$RUNNER_TEMP/release-assets.json")
-            if [[ -z $asset_id ]]; then
-              missing+=("$file")
-            else
-              gh api -H 'Accept: application/octet-stream' "$api/assets/$asset_id" > "$RUNNER_TEMP/existing-asset"
-              if ! cmp -s "$file" "$RUNNER_TEMP/existing-asset"; then
-                echo "Published $name differs from this build." >&2
-                exit 1
-              fi
-            fi
-          done
-          for file in "${missing[@]}"; do
-            gh release upload "$tag" "$file" --repo "$GITHUB_REPOSITORY"
-          done
+          # Only execute the publisher from this trusted workflow's own immutable revision.
+          gh api -H 'Accept: application/vnd.github.raw+json' \
+            "repos/$GITHUB_REPOSITORY/contents/.github/scripts/publish_db_assets.py?ref=$GITHUB_WORKFLOW_SHA" \
+            > "$RUNNER_TEMP/publish_db_assets.py"
+          python -I "$RUNNER_TEMP/publish_db_assets.py"
 
   verify:
     needs: [source, build, publish]
@@ -162,6 +139,7 @@ jobs:
           sparse-checkout: |
             .contrib/db-sync
             .githooks
+            .github/scripts
             tests/db_sync
           persist-credentials: false
       - uses: actions/setup-python@v6
