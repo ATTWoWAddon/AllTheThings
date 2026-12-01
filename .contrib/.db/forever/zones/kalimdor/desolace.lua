@@ -1710,15 +1710,23 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 					11284,	-- Accurate Slugs
 					4498,	-- Brown Leather Satchel
 					3137,	-- Deadly Throwing Axe
+					4471,	-- Flint and Tinder
 					15326,	-- Gleaming Throwing Axe
 					4497,	-- Heavy Brown Bag
 					2519,	-- Heavy Shot
+					3108,	-- Heavy Throwing Dagger
 					11285,	-- Jagged Arrow
 					3107,	-- Keen Throwing Knife
 					1205,	-- Melon Juice
 					1645,	-- Moonberry Juice
 					3030,	-- Razor Arrow
 					159,	-- Refreshing Spring Water
+					1477,	-- Scroll of Agility II
+					2290,	-- Scroll of Intellect II
+					4421,	-- Scroll of Protection III
+					4424,	-- Scroll of Spirit III
+					1711,	-- Scroll of Stamina II
+					2289,	-- Scroll of Strength II
 					2515,	-- Sharp Arrow
 					3135,	-- Sharp Throwing Axe
 					4470,	-- Simple Wood
@@ -1729,6 +1737,12 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				}},
 				groups = {
 					i(7087, {	-- Pattern: Crimson Silk Cloak (RECIPE!)
+						isLimited = true,
+					}),
+					i(6401, {	-- Pattern: Dark Silk Shirt (RECIPE!)
+						isLimited = true,
+					}),
+					i(14630, {	-- Pattern: Enchanter's Cowl (RECIPE!)
 						isLimited = true,
 					}),
 					i(4609, {	-- Recipe: Barbecued Buzzard Wing (RECIPE!)
@@ -1750,6 +1764,9 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 						isLimited = true,
 					}),
 					i(7561, {	-- Schematic: Goblin Jumper Cables (RECIPE!)
+						isLimited = true,
+					}),
+					i(13308, {	-- Schematic: Ice Deflector (RECIPE!)
 						isLimited = true,
 					}),
 				},
