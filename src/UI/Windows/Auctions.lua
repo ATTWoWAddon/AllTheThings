@@ -198,6 +198,30 @@ local function ParseCommand(self, cmd, skipUpdate)
 	end
 end
 
+-- How much more than its vendor sell price an auction may cost (GoldCap = no limit)
+local MaximumAboveVendor = GoldCap;
+local function ParseAboveVendorCommand(self, cmd)
+	cmd = cmd and cmd:lower() or "";
+	local price = tonumber(cmd);
+	if price and price >= 0 then
+		price = price * 10000;
+	else
+		price = GoldCap;
+	end
+	if price > GoldCap then price = GoldCap; end
+	if MaximumAboveVendor ~= price then
+		MaximumAboveVendor = price;
+		self:Update(true);
+	end
+end
+-- Returns the highest buyout allowed for an item, from both the Maximum Price and the
+-- Maximum Above Vendor Price. Items without a vendor price count their full price.
+local function GetMaximumPriceForItem(itemID)
+	if MaximumAboveVendor >= GoldCap or not itemID then return MaximumPrice; end
+	local vendorPrice = select(11, GetItemInfo(itemID)) or 0;
+	return math_min(MaximumPrice, vendorPrice + MaximumAboveVendor);
+end
+
 -- Buy All
 -- Searches the Auction House for each queued item, finds its cheapest buyout,
 -- and asks for confirmation (with the price) before buying it. Bid-only and own auctions are skipped.
@@ -471,7 +495,7 @@ if BuyAllBackend then
 		SetListening(false);
 		if not running or not current then return end
 		local job = current;
-		local state, nextQuery = Backend.OnResults(job, MaximumPrice);
+		local state, nextQuery = Backend.OnResults(job, GetMaximumPriceForItem(job.itemID));
 		if state == "query" then
 			return Query(nextQuery);
 		end
@@ -555,7 +579,7 @@ if BuyAllBackend then
 			local itemID, price = o.itemID, o.price;
 			-- Only things ATT tracks as collectible and still missing (some items have an appearance
 			-- but aren't collectible, e.g. profession tools like the Arclight Spanner).
-			if itemID and price and price > 0 and price <= MaximumPrice and o.collectible and not o.collected
+			if itemID and price and price > 0 and price <= GetMaximumPriceForItem(itemID) and o.collectible and not o.collected
 				and not o.saved and o.visible ~= false and not seen[itemID] then
 				seen[itemID] = true;
 				queue[#queue + 1] = { itemID = itemID, link = o.link, row = o };
@@ -579,10 +603,10 @@ end
 
 do	-- Auction Item Type
 	local KEY = "itemID"
-	-- Only update an Auction Item if it's within the MaximumPrice
+	-- Only update an Auction Item if it's within the price limits
 	local function OnUpdateAuctionItem(t, parent, UpdateGroup)
 		local price = t.price
-		if price <= MaximumPrice then return end
+		if price <= GetMaximumPriceForItem(t.itemID) then return end
 
 		return true
 	end
@@ -966,6 +990,23 @@ app:CreateWindow("Auctions", {
 						return app.AlwaysShowUpdate(data);
 					end,
 				}),
+				app.CreateRawText(L.AUCTIONS_MAXIMUM_ABOVE_VENDOR, {
+					icon = 133785,
+					description = L.AUCTIONS_MAX_ABOVE_VENDOR_DESC,
+					visible = true,
+					SortPriority = 1.6,
+					OnClick = function(row, button)
+						local current = MaximumAboveVendor == GoldCap and "cap" or tostring(MaximumAboveVendor * 0.0001);
+						app:ShowPopupDialogWithEditBox(L.AUCTIONS_MAX_ABOVE_VENDOR_POPUP, current, function(cmd)
+							ParseAboveVendorCommand(self, cmd);
+						end);
+						return true;
+					end,
+					OnUpdate = function(data)
+						data.summaryText = MaximumAboveVendor == GoldCap and L.AUCTIONS_NO_LIMIT or GetCoinTextureString(MaximumAboveVendor);
+						return app.AlwaysShowUpdate(data);
+					end,
+				}),
 				app.CreateRawText(L.ACHIEVEMENT, {	-- Achievements
 					Metas = { "Achievement", "AchievementCriteria" },
 					icon = app.asset("Category_Achievements"),
@@ -1189,7 +1230,7 @@ app:CreateWindow("Auctions", {
 		}));
 		self.VisibilityFilter = function(t)
 			local price = t.price
-			if not price or price <= MaximumPrice then return app.VisibilityFilter(t) end
+			if not price or price <= GetMaximumPriceForItem(t.itemID) then return app.VisibilityFilter(t) end
 		end
 		if rawget(app.HeaderConstants, "MOUNT_MODS") then
 			tinsert(self.data.options, app.CreateCustomHeader(app.HeaderConstants.MOUNT_MODS, {	-- Mount Mods
