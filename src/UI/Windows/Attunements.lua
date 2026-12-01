@@ -5,6 +5,7 @@ local L = app.L;
 -- Global locals
 local ipairs = ipairs;
 local GetItemCount = app.WOWAPI.GetItemCount;
+local issecretvalue = app.WOWAPI.issecretvalue;
 
 -- Module locals
 -- Every group in the DB with an 'attunement' field is listed in this window.
@@ -96,6 +97,17 @@ local function GetInstanceGroup(group)
 end
 
 local function OnUpdateForAttunement(t)
+	-- Name an NPC's row once the client has its name (the windows redraw when it arrives)
+	local npcID = t.attunementNPC;
+	if npcID then
+		local name = app.NPCNameFromID[npcID];
+		if name and not (issecretvalue and issecretvalue(name)) then
+			if t.attunementPrefix then name = t.attunementPrefix .. " - " .. name; end
+			t.name = name;
+			t.text = name;
+			t.attunementNPC = nil;
+		end
+	end
 	local requirements = t.attunementRequirements;
 	-- Respect the character/account filters (e.g. a Classic phase that isn't released yet).
 	local available;
@@ -168,9 +180,15 @@ local function CreateAttunementEntry(group)
 		data.sourceParent = app.CreateInstance(instance.instanceID, { mapID = instance.mapID });
 		return app.CreateDifficulty(group.difficultyID, data);
 	end
+	local prefix = instance and instance ~= group and instance.text;
+	-- An NPC's name may not be cached by the client yet, so its row fills it in once it is
+	if key == "npcID" then
+		data.attunementNPC = group.npcID;
+		data.attunementPrefix = prefix or nil;
+	end
 	local text = group.text;
-	if instance and instance ~= group and instance.text and text then
-		text = instance.text .. " - " .. text;
+	if prefix and text then
+		text = prefix .. " - " .. text;
 	end
 	return app.CreateRawText(text or UNKNOWN, data);
 end
