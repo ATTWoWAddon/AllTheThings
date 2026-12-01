@@ -13,6 +13,11 @@ instanceroot(78790, {	-- Barrow Deeps
 		n(ACHIEVEMENTS, {
 			ach(62035),	-- Conqueror of the Deeps
 		}),
+		n(FACTIONS, {
+			faction(FACTION_FOREVER_THE_WATCHERS, {	-- The Watchers
+				icon = 1394958,	-- inv_legion_faction_warden
+			}),
+		}),
 		n(QUESTS, {
 
 		}),

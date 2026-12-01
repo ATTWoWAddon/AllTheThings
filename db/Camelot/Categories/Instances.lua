@@ -732,7 +732,9 @@ crit(116064,{achID=62035,id=5,providers={{"n",259907}}}),
 crit(116065,{achID=62035,id=4,providers={{"n",259866}}}),
 crit(116066,{achID=62035,id=6,providers={{"n",259911}}}),
 crit(116067,{achID=62035,id=1,providers={{"n",259867}}}),
-crit(116068,{achID=62035,id=7,providers={{"n",259905}}})})})}}),
+crit(116068,{achID=62035,id=7,providers={{"n",259905}}})})}),
+h(-31,{
+faction(2819,{icon=1394958})})}}),
 inst(78789,{awp=16001,icon=409547,isRaid=1,lvl=60,g={
 h(-12,{
 ach(62034,{
