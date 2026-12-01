@@ -261,7 +261,15 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 				}),
 			}),
 			n(REWARDS, {
-				i(285801, { sym = { { "select", "symselector", SymSelector.MID_DELVES_S2_ARMOR, SymSelector.MID_DELVES_S2_WEAPONS } } }),	-- Heroic Soul Fragment
+				i(285801, {	-- Heroic Soul Fragment
+					sym = { { "select", "symselector", SymSelector.MID_DELVES_S2_ARMOR, SymSelector.MID_DELVES_S2_WEAPONS },
+							{ "exclude","itemID",
+								-- pretty sure these 'special' weapons can't be gotten from the token
+								251884,	-- Abyss Sabre
+								251935,	-- Lightgrasp Worldroot
+								251885,	-- Radiant Foil
+						} },
+				}),
 			}),
 			n(TREASURES, {
 				header(HEADERS.Achievement, 63717, {	-- Kindo'jan's Labyrinth Discoveries
@@ -563,7 +571,13 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 			}),
 			n(VENDORS, {
 				n(264886, {	-- Wah'du <Servant of de Loa>
-					sym = { { "select", "symselector", SymSelector.MID_DELVES_S2_ARMOR, SymSelector.MID_DELVES_S2_WEAPONS } },
+					sym = { { "select", "symselector", SymSelector.MID_DELVES_S2_ARMOR, SymSelector.MID_DELVES_S2_WEAPONS },
+							{ "exclude","itemID",
+								-- these 'special' weapons can't be bought directly from Wah'du
+								251884,	-- Abyss Sabre
+								251935,	-- Lightgrasp Worldroot
+								251885,	-- Radiant Foil
+						} },
 				}),
 			}),
 			n(ZONE_REWARDS, {
