@@ -580,23 +580,17 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 			o(572998, {	-- Burning Branch of the World Tree
 				coord = { 47.0, 50.4, MAP.MIDNIGHT.HARANDAR },
 				questID = 92426,
-				groups = {
-					i(258900),	-- Charred World Tree Branch (gray item)
-				},
+				groups = { i(258900) },	-- Charred World Tree Branch
 			}),
 			o(572958, {	-- Failed Shroom Jumper's Satchel
 				coord = { 71.7, 31.0, MAP.MIDNIGHT.HARANDAR },
 				questID = 92424,
-				groups = {
-					i(258963),	-- Shroom Jumper's Parachute (TOY!)
-				},
+				groups = { i(258963) },	-- Shroom Jumper's Parachute (TOY!)
 			}),
 			header(HEADERS.Item, 259084, {	-- Gift of the Cycle
 				o(588966, {	-- A Tattered Ball
 					coord = { 51.1, 50.5, MAP.MIDNIGHT.HARANDAR },
-					groups = {
-						i(256882),	-- A Tattered Ball
-					},
+					groups = { i(256882) },	-- A Tattered Ball
 				}),
 				n(254030, {	-- Child-Like Spirit
 					coord = { 51.4, 47.5, MAP.MIDNIGHT.HARANDAR },
@@ -605,9 +599,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 				}),
 				o(590801, {	-- A Rolled-Up Pillow
 					coord = { 51.4, 56.0, MAP.MIDNIGHT.HARANDAR },
-					groups = {
-						i(257054),	-- A Rolled-Up Pillow
-					},
+					groups = { i(257054) },	-- A Rolled-Up Pillow
 				}),
 				n(254116, {	-- Elder Spirit
 					coord = { 51.2, 58.6, MAP.MIDNIGHT.HARANDAR },
@@ -616,9 +608,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 				}),
 				o(589205, {	-- A Lost Hunting Knife
 					coord = { 45.1, 54.0, MAP.MIDNIGHT.HARANDAR },
-					groups = {
-						i(257024),	-- A Lost Hunting Knife
-					},
+					groups = { i(257024) },	-- A Lost Hunting Knife
 				}),
 				n(254104, {	-- Huntress Spirit
 					coord = { 47.2, 53.2, MAP.MIDNIGHT.HARANDAR },
@@ -633,9 +623,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 						93146,	-- Elder Spirit
 						93145,	-- Huntress Spirit
 					},
-					groups = {
-						i(259084),	-- Gift of the Cycle (TOY!)
-					},
+					groups = { i(259084) },	-- Gift of the Cycle (TOY!)
 				}),
 			}),
 			header(HEADERS.Object, 613392, {	-- Impenetrably Sealed Gourd
@@ -718,10 +706,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 			},
 			groups = { i(260531) },	-- Crystallized Resin Fragment
 		}),
-		--o(613829, {	-- A Frayed Scroll
-		--	coord = { 47.6, 47.3, MAP.MIDNIGHT.HARANDAR },
-		--	questID = XXXXX,
-		--}),
 		-- Random Repeatables, Unlock at Renown 3
 		o(573991, {	-- Budding Barrel
 			description = "Spawns randomly throughout the zone.",

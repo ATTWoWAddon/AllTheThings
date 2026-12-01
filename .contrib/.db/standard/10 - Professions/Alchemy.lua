@@ -1293,7 +1293,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 				},
 			}),
 			o(525964, {	-- Measured Ladle
-				coord = { 49.1, 23.6, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+				coord = { 49.1, 23.1, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
 				questID = 89116,
 				groups = {
 					i(238537),	-- Measured Ladle
