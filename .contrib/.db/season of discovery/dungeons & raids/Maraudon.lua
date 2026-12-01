@@ -266,7 +266,7 @@ instanceroot(232, {	-- Maraudon
 		n(MARAUDON_PORTAL, {
 			coord = { 44.5, 77.1, MARAUDON_OUTDOOR_LEVEL2 },	-- Maraudon [Falls], Foulspore Cavern [Desolace]
 			sourceQuest = 7046,	-- The Scepter of Celebras
-			cost = { { "i", 17191, 1 } },	-- Scepter of Celebras
+			attunement = { { "i", 17191 } },	-- Scepter of Celebras
 			groups = {
 				e(428, {	-- Celebras the Cursed
 					creatureID = 12225,

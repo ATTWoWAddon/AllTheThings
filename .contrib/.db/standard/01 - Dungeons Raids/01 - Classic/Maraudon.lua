@@ -382,7 +382,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				coord = { 44.5, 77.1, MARAUDON_OUTDOOR_LEVEL2 },	-- Maraudon [Falls], Foulspore Cavern [Desolace]
 				-- #if BEFORE 3.0.8
 				sourceQuest = 7046,	-- The Scepter of Celebras
-				cost = { { "i", 17191, 1 } },	-- Scepter of Celebras
+				attunement = { { "i", 17191 } },	-- Scepter of Celebras
 				-- #endif
 				groups = {
 					e(428, {	-- Celebras the Cursed
