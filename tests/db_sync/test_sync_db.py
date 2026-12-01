@@ -82,6 +82,22 @@ class SourceSwitchTests(unittest.TestCase):
     def install(self, source, *, force=False):
         return sync.synchronize(self.root, [self.repo], force, source)
 
+    def test_file_checkout_does_not_reinstall_an_external_db(self):
+        hooks = self.root / "hooks"
+        hooks.mkdir()
+        hook = hooks / "post-checkout"
+        hook.write_bytes((SCRIPT.parents[2] / ".githooks" / "post-checkout").read_bytes())
+        helper = hooks / "run-db-sync"
+        helper.write_bytes(b'#!/bin/sh\necho sync >> hook-runs\n')
+        for path in (hook, helper):
+            path.chmod(0o755)
+        self.git("config", "core.hooksPath", str(hooks))
+        (self.db / "data.lua").write_bytes(b"working edit")
+        self.git("checkout", "--", "db/data.lua")
+        self.assertFalse((self.root / "hook-runs").exists())
+        self.git("checkout", "-qb", "other")
+        self.assertEqual((self.root / "hook-runs").read_text().strip(), "sync")
+
     def test_same_commit_can_switch_every_source(self):
         self.install("repo")
         self.assertEqual((self.db / "data.lua").read_bytes(), b"tracked\r\n")
