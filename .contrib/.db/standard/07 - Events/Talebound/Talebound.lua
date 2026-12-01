@@ -146,7 +146,7 @@ root(ROOTS.WorldEvents, {
 				}),
 				ach(63777),	-- Veteran: The Final Confrontation
 				ach(63778),	-- Heroic: The Final Confrontation
-				ach(63729),	-- The Giant of Greenthistle Wood	-- Exo Note: This one got removed along with Mythic achievements in build 70986. Keeping it here because it should not have been removed. TODO: Remove note when fixed.
+				ach(63729),	-- The Giant of Greenthistle Wood
 				ach(63734),	-- Veteran: The Giant of Greenthistle Wood
 				ach(63735),	-- Heroic: The Giant of Greenthistle Wood
 				ach(63768),	-- The Hadal Tyrant
