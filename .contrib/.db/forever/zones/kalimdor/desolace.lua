@@ -1894,19 +1894,4 @@ root(ROOTS.HiddenQuestTriggers, {
 	q(92823, {	-- Accepting Umarak's offer to change your centaur clan (Magram to Gelkis, per a report)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
-	q(93654, {	-- Completed on its own near Nerlokh (Shen'dralas 20.8, 22.5)
-		timeline = { TIMELINE.ADDED_1_60_1 },
-	}),
-	q(93655, {	-- Completed together with 93657, 93658 and 93659, near Nerlokh [54.1, 87.7]
-		timeline = { TIMELINE.ADDED_1_60_1 },
-	}),
-	q(93657, {	-- Completed together with 93655, 93658 and 93659, near Nerlokh [54.1, 87.7]
-		timeline = { TIMELINE.ADDED_1_60_1 },
-	}),
-	q(93658, {	-- Completed together with 93655, 93657 and 93659, near Nerlokh [54.1, 87.7]
-		timeline = { TIMELINE.ADDED_1_60_1 },
-	}),
-	q(93659, {	-- Completed together with 93655, 93657 and 93658, near Nerlokh [54.1, 87.7]
-		timeline = { TIMELINE.ADDED_1_60_1 },
-	}),
 });

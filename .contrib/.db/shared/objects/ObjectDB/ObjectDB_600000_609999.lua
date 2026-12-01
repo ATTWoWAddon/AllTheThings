@@ -1,4 +1,11 @@
 local ObjectDB = ObjectDB; for objectID,objectData in pairs({
+[602101] = {
+		readable = "Centaur Supplies",
+		model = 199096,
+		text = {
+			en = "Centaur Supplies",
+		},
+	},
 [602759] = {
 		readable = "Ka'dani Spear",
 		model = 6252866,
@@ -65,6 +72,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Рассыпанный песок",
 			cn = "松动的沙子",
 			tw = "鬆動的沙子",
+		},
+	},
+[607122] = {
+		readable = "Pylon Shard",
+		model = 195052,
+		text = {
+			en = "Pylon Shard",
+		},
+	},
+[607123] = {
+		readable = "Pylon Shard",
+		model = 195052,
+		text = {
+			en = "Pylon Shard",
 		},
 	},
 [609862] = {

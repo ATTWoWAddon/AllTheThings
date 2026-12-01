@@ -905,6 +905,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "尊敬戰士之甕",
 		},
 	},
+[613761] = {
+		readable = "Spectral Iron Deposit",
+		model = 219532,
+		text = {
+			en = "Spectral Iron Deposit",
+		},
+	},
+[613764] = {
+		readable = "Spectral Iron Deposit",
+		model = 219532,
+		text = {
+			en = "Spectral Iron Deposit",
+		},
+	},
 [613789] = {
 		readable = "Paint Globule",
 		model = 5465249,

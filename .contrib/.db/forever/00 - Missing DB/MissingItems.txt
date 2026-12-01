@@ -6440,9 +6440,6 @@ i(259846),	-- Wide-Brimmed Fishing Hat
 i(259891),	-- Berdun's Trusty Rifle
 i(259990),	-- Tusk Ring
 i(260236),	-- Scribbled Directions to Sulfur Vents
-i(260356),	-- Barely Legible Journal Entry, Page VIII
-i(260357),	-- Barely Legible Journal Entry, Page IX
-i(260358),	-- Barely Legible Journal Entry, Page X
 i(260466),	-- A Blood Spattered Letter
 i(260623),	-- Candied Fruit Sampler
 i(260624),	-- Pristine Peach

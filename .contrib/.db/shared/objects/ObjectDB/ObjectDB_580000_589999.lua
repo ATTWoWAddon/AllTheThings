@@ -680,6 +680,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "鐵木木材",
 		},
 	},
+[584729] = {
+		readable = "Mana Sieve",
+		model = 198781,
+		text = {
+			en = "Mana Sieve",
+		},
+	},
 [584750] = {
 		readable = "Lost Page from Nostro's Compendium",
 		model = 4324473,
@@ -848,6 +855,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Сундук с сокровищами золотистого облачного змея",
 			cn = "金色云端翔龙宝箱",
 			tw = "金色雲蛟寶箱",
+		},
+	},
+[587276] = {
+		readable = "Accursed Skull",
+		model = 192756,
+		text = {
+			en = "Accursed Skull",
 		},
 	},
 [587299] = {

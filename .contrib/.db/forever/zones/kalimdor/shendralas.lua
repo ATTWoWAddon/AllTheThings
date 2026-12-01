@@ -43,6 +43,12 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				qg = 253471,	-- Mordent Evenshade
 				coord = { 35.0, 46.5, MAP.SHENDRALAS },
 				lvl = 35,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Mordent Evenshade
+						coord = { 35.0, 46.6, MAP.SHENDRALAS },
+						cr = 253471,	-- Mordent Evenshade
+					}),
+				},
 			}),
 			q(99257, {	-- A Heart of Crystal
 				qg = 255486,	-- Historian Biraxas
@@ -178,7 +184,11 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/1 Accursed Skull
-						provider = { "i", 255945 },	-- Accursed Skull
+						providers = {
+							{ "i", 255945 },	-- Accursed Skull
+							{ "o", 587276 },	-- Accursed Skull
+						},
+						coord = { 31.3, 24.2, MAP.SHENDRALAS },
 					}),
 				},
 			}),
@@ -201,10 +211,18 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/1 Pylon Fragment
-						provider = { "i", 255656 },	-- Pylon Fragment
+						providers = {
+							{ "i", 255656 },	-- Pylon Fragment
+							{ "o", 607122 },	-- Pylon Shard
+						},
+						coord = { 68.1, 79.1, MAP.DESOLACE },
 					}),
 					objective(2, {	-- 0/1 Pylon Shard
-						provider = { "i", 255657 },	-- Pylon Shard
+						providers = {
+							{ "i", 255657 },	-- Pylon Shard
+							{ "o", 607123 },	-- Pylon Shard
+						},
+						coord = { 36.1, 85.6, MAP.DESOLACE },
 					}),
 				},
 			}),
@@ -218,7 +236,12 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				minReputation = { FACTION_GELKIS_CLAN_CENTAUR, HONORED },
 				lvl = 35,
-				-- TODO: Escort Rokren out of the Outcast Hideaway; Wowhead has no IDs for the escort yet.
+				groups = {
+					objective(1, {	-- 0/1 Escort Rokren out of the Outcast Hideaway
+						coord = { 34.1, 78.0, MAP.SHENDRALAS },
+						cr = 254040,	-- Rokren
+					}),
+				},
 			}),
 			q(93072, {	-- Long-Term Solutions
 				sourceQuest = 93066,	-- Bristleback Retreat
@@ -382,7 +405,11 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/1 Mana Sieve
-						provider = { "i", 255662 },	-- Mana Sieve
+						providers = {
+							{ "i", 255662 },	-- Mana Sieve
+							{ "o", 584729 },	-- Mana Sieve
+						},
+						coord = { 46.0, 78.1, MAP.SHENDRALAS },
 					}),
 					objective(4, {	-- 0/1 Coalesced Mana Crystal
 						provider = { "i", 255667 },	-- Coalesced Mana Crystal
@@ -444,7 +471,7 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/5 Gelkis Captive rescued
-						provider = { "n", 254825 },	-- Gelkis Captive
+						cr = 254825,	-- Gelkis Captive
 					}),
 				},
 			}),
@@ -460,8 +487,21 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/10 Spectral Iron Ore
-						provider = { "i", 259226 },	-- Spectral Iron Ore
-						-- TODO: Mined from Spectral Iron Deposits around Shen'dralas; Wowhead doesn't list the object yet.
+						providers = {
+							{ "i", 259226 },	-- Spectral Iron Ore
+							{ "o", 613761 },	-- Spectral Iron Deposit
+							{ "o", 613764 },	-- Spectral Iron Deposit
+						},
+						coords = {
+							{ 30.1, 54.1, MAP.SHENDRALAS },
+							{ 32.4, 81.5, MAP.SHENDRALAS },
+							{ 41.7, 75.2, MAP.SHENDRALAS },
+							{ 44.5, 45.1, MAP.SHENDRALAS },
+							{ 48.0, 64.0, MAP.SHENDRALAS },
+							{ 53.9, 78.9, MAP.SHENDRALAS },
+							{ 62.4, 67.3, MAP.SHENDRALAS },
+							{ 65.5, 80.3, MAP.SHENDRALAS },
+						},
 					}),
 				},
 			}),
@@ -502,7 +542,16 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/6 Stolen Supplies
-						provider = { "i", 256892 },	-- Stolen Supplies
+						providers = {
+							{ "i", 256892 },	-- Stolen Supplies
+							{ "o", 602101 },	-- Centaur Supplies
+						},
+						coords = {
+							{ 29.3, 72.0, MAP.SHENDRALAS },
+							{ 30.4, 73.2, MAP.SHENDRALAS },
+							{ 33.1, 76.0, MAP.SHENDRALAS },
+							{ 34.0, 79.0, MAP.SHENDRALAS },
+						},
 					}),
 				},
 			}),
@@ -528,13 +577,16 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/4 Rowdy Rose slain
-						provider = { "n", 254566 },	-- Rowdy Rose
+						coord = { 63.6, 74.2, MAP.SHENDRALAS },
+						cr = 254566,	-- Rowdy Rose
 					}),
 					objective(2, {	-- 0/4 Terrible Tulip slain
-						provider = { "n", 254567 },	-- Terrible Tulip
+						coord = { 63.9, 74.2, MAP.SHENDRALAS },
+						cr = 254567,	-- Terrible Tulip
 					}),
 					objective(3, {	-- 0/20 Malevolent Marigold slain
-						provider = { "n", 254572 },	-- Malevolent Marigold
+						coord = { 65.4, 64.9, MAP.SHENDRALAS },
+						cr = 254572,	-- Malevolent Marigold
 					}),
 				},
 			}),
@@ -547,30 +599,59 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 		}),
 		n(TREASURES, {
 			o(613713, {	-- Evenshade's Journal
+				sourceQuests = {
+					93653,	-- Barely Legible Journal Entry, Page I
+					93654,	-- Barely Legible Journal Entry, Page II
+					93655,	-- Barely Legible Journal Entry, Page III
+					93656,	-- Barely Legible Journal Entry, Page IV
+					93657,	-- Barely Legible Journal Entry, Page V
+					93658,	-- Barely Legible Journal Entry, Page VI
+					93659,	-- Barely Legible Journal Entry, Page VII
+					93660,	-- Barely Legible Journal Entry, Page VIII
+					93661,	-- Barely Legible Journal Entry, Page IX
+					93662,	-- Barely Legible Journal Entry, Page X
+				},
 				coords = {
 					{ 34.6, 47.5, MAP.SHENDRALAS },
 					{ 35.0, 46.6, MAP.SHENDRALAS },
 					{ 35.1, 46.4, MAP.SHENDRALAS },
 				},
-				groups = {
-					i(260348),	-- Barely Legible Journal Entry, Page I
-					i(260349),	-- Barely Legible Journal Entry, Page II
-					i(260350),	-- Barely Legible Journal Entry, Page III
-					i(260351),	-- Barely Legible Journal Entry, Page IV
-					i(260352),	-- Barely Legible Journal Entry, Page V
-					i(260353),	-- Barely Legible Journal Entry, Page VI
-					i(260354),	-- Barely Legible Journal Entry, Page VII
-				},
 			}),
 		}),
 		n(ZONE_DROPS, {
-			i(260348),	-- Barely Legible Journal Entry, Page I
-			i(260349),	-- Barely Legible Journal Entry, Page II
-			i(260350),	-- Barely Legible Journal Entry, Page III
-			i(260351),	-- Barely Legible Journal Entry, Page IV
-			i(260352),	-- Barely Legible Journal Entry, Page V
-			i(260353),	-- Barely Legible Journal Entry, Page VI
-			i(260354),	-- Barely Legible Journal Entry, Page VII
+			i(260348, {	-- Barely Legible Journal Entry, Page I
+				questID = 93653,
+			}),
+			i(260349, {	-- Barely Legible Journal Entry, Page II
+				questID = 93654,
+			}),
+			i(260350, {	-- Barely Legible Journal Entry, Page III
+				questID = 93655,
+			}),
+			i(260351, {	-- Barely Legible Journal Entry, Page IV
+				questID = 93656,
+			}),
+			i(260352, {	-- Barely Legible Journal Entry, Page V
+				questID = 93657,
+			}),
+			i(260353, {	-- Barely Legible Journal Entry, Page VI
+				questID = 93658,
+			}),
+			i(260354, {	-- Barely Legible Journal Entry, Page VII
+				questID = 93659,
+			}),
+			i(260356, {	-- Barely Legible Journal Entry, Page VIII
+				questID = 93660,
+				timeline = { TIMELINE.CREATED_1_60_1 },
+			}),
+			i(260357, {	-- Barely Legible Journal Entry, Page IX
+				questID = 93661,
+				timeline = { TIMELINE.CREATED_1_60_1 },
+			}),
+			i(260358, {	-- Barely Legible Journal Entry, Page X
+				questID = 93662,
+				timeline = { TIMELINE.CREATED_1_60_1 },
+			}),
 			i(259893, {	-- Corpsefeeder's Carapace (QS!)
 				cr = 253394,	-- Corpsefeeder
 			}),
@@ -587,12 +668,6 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 	},
 });
 root(ROOTS.HiddenQuestTriggers, {
-	q(93653, {	-- TODO: unknown trigger; completed at 47.3, 67.4 in Shen'dralas (Contributor Report)
-		timeline = { TIMELINE.ADDED_1_60_1 },
-	}),
-	q(93656, {	-- Completed together with Powering the Pylons (96018)
-		timeline = { TIMELINE.ADDED_1_60_1 },
-	}),
 	q(98642, {	-- Narassin's Tome handed to Mordent Evenshade (The Dawn Waker, step 7): spell 1313907 takes the tome and completes this quest
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
