@@ -1,11 +1,14 @@
 """Exercise source switching in disposable Git worktrees with real release bundles."""
 
 import hashlib
+import io
 import importlib.util
 import json
+import os
 import subprocess
 import tempfile
 import unittest
+import urllib.error
 import zipfile
 from pathlib import Path
 from unittest.mock import patch
@@ -15,6 +18,7 @@ SCRIPT = Path(__file__).resolve().parents[2] / ".contrib" / "db-sync" / "sync_db
 spec = importlib.util.spec_from_file_location("sync_db", SCRIPT)
 sync = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(sync)
+HTTP_DOWNLOADER = sync.download_public_file
 
 
 class SourceSwitchTests(unittest.TestCase):
@@ -183,6 +187,75 @@ class SourceSwitchTests(unittest.TestCase):
         self.assertIn("files", sync.read_stamp(self.root))
         self.install("repo")
         self.assertEqual(self.git("status", "--porcelain", "--", "db"), "")
+
+    def test_release_rollover_uses_utc_iso_week_for_download_and_recovery(self):
+        # Local Monday is Sunday in UTC; January 3, 2021 belongs to ISO 2020-W53.
+        dates = {
+            "GIT_AUTHOR_DATE": "2024-01-01T00:00:00Z",
+            "GIT_COMMITTER_DATE": "2021-01-04T00:30:00+08:00",
+        }
+        with patch.dict(os.environ, dates):
+            self.git("commit", "--allow-empty", "-qm", "week boundary")
+        sha = self.git("rev-parse", "HEAD")
+        base = f"https://github.com/{self.repo}/releases/download"
+        name = f"db-sha1-{sha}"
+        fixed = f"{base}/db-artifacts/{name}"
+        legacy = f"{base}/db-artifacts/db-{sha}"
+        weekly = f"{base}/db-artifacts-2020-W53/{name}"
+        shard = f"{base}/db-artifacts-2020-W53-{sha[0]}/{name}"
+        archive = self.root / "test.zip"
+        manifest = self.root / "test.sha256"
+        self.write_bundle_file(archive)
+        self.write_bundle_file(manifest)
+        assets = {}
+        requests = []
+
+        def respond(request, timeout):
+            url = request.full_url
+            requests.append(url)
+            if url not in assets:
+                raise urllib.error.HTTPError(url, 404, "Not found", {}, None)
+            return io.BytesIO(assets[url])
+
+        with patch.object(sync, "download_public_file", HTTP_DOWNLOADER), patch.object(
+            sync.urllib.request, "urlopen", side_effect=respond
+        ):
+            for prefix, earlier in ((weekly, [fixed, legacy]), (shard, [fixed, legacy, weekly])):
+                with self.subTest(prefix=prefix):
+                    assets.clear()
+                    assets[prefix + ".zip"] = archive.read_bytes()
+                    assets[prefix + ".sha256"] = manifest.read_bytes()
+                    requests.clear()
+                    self.install("release")
+                    self.assertEqual(requests, [url + ".zip" for url in earlier]
+                                     + [prefix + ".zip", prefix + ".sha256"])
+                    self.assertEqual((self.db / "data.lua").read_bytes(), b"generated")
+                    stamp = sync.read_stamp(self.root)
+                    del stamp["files"]
+                    sync.stamp_path(self.root).write_text(json.dumps(stamp), encoding="utf-8")
+                    requests.clear()
+                    self.install("repo")
+                    self.assertEqual(requests, [url + ".sha256" for url in earlier + [prefix]])
+                    self.assertEqual((self.db / "data.lua").read_bytes(), b"tracked\r\n")
+
+            # A ZIP and checksum available in different releases do not form a pair.
+            assets.clear()
+            assets[fixed + ".zip"] = archive.read_bytes()
+            assets[weekly + ".sha256"] = manifest.read_bytes()
+            with self.assertRaisesRegex(sync.SyncError, "No release artifact"):
+                self.install("release")
+            self.assertEqual(sync.read_stamp(self.root)["channel"], "repo")
+            self.assertEqual((self.db / "data.lua").read_bytes(), b"tracked\r\n")
+
+    def test_legacy_fixed_tag_in_shallow_history_needs_no_commit_date(self):
+        self.install("release")
+        stamp = sync.read_stamp(self.root)
+        del stamp["files"]
+        stamp["commit"] = "1" * 40  # No such local commit object.
+        sync.stamp_path(self.root).write_text(json.dumps(stamp), encoding="utf-8")
+        with patch.object(sync, "weekly_release_tag", side_effect=AssertionError("date lookup")):
+            self.install("repo")
+        self.assertEqual(sync.read_stamp(self.root)["channel"], "repo")
 
     def test_direct_repo_restore_from_legacy_release_stamp(self):
         self.install("release")
