@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "此对象在游戏中的唯一标识符。",
 		tw = "此物件在遊戲中的唯一識別碼。",
 	},
 })

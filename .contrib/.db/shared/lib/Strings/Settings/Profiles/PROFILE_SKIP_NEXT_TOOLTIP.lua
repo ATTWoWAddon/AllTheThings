@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "启用后，“激活下一个配置文件”按键绑定将跳过选定的配置文件，例如“默认”配置文件。",
 		-- TODO: tw = "",
 	},
 })

@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "用于显示生物的模型 ID。",
 		tw = "用於顯示生物的模型 ID。",
 	},
 })

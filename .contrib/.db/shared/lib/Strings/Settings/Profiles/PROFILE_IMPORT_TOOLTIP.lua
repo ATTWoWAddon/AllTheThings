@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "从导出的文本创建新的配置文件。如果“新配置”输入框中填写了名称，就使用该名称，否则使用导出时的名称。",
 		-- TODO: tw = "",
 	},
 })

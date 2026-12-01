@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		-- TODO: cn = "",
+		cn = "在最高价格范围内未找到 %s 的一口价，正在跳过。",
 		-- TODO: tw = "",
 	},
 })

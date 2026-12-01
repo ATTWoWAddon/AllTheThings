@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "使用“激活下一个配置文件”时跳过",
 		-- TODO: tw = "",
 	},
 })

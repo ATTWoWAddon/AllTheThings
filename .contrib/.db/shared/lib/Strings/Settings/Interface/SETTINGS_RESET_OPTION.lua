@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "你已将其从默认值更改。\n\n点击可重置。",
 		-- TODO: tw = "",
 	},
 })

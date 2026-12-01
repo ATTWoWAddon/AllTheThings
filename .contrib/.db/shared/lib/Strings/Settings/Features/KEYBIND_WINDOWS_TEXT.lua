@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "快捷键“窗口1”到“窗口6”会打开你在此处选择的窗口。请在游戏的快捷键设置中为它们绑定按键。",
 		-- TODO: tw = "",
 	},
 })

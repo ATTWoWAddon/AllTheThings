@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		-- TODO: cn = "",
+		cn = "“全部购买”已完成：已购买 %d/%d 件物品。",
 		-- TODO: tw = "",
 	},
 })

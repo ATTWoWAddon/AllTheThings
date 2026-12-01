@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "此窗口在游戏的此版本中不可用。",
 		-- TODO: tw = "",
 	},
 })

@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "ATT 窗口边框的粗细。仅方形边框可以更改。",
 		-- TODO: tw = "",
 	},
 })

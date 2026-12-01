@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "+目标",
+		cn = "任务目标",
 		tw = "任務目標",
 	},
 })

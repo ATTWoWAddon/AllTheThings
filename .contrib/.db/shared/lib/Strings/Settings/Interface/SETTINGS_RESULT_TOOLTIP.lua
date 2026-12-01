@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "点击打开。\n按住 Shift 点击可复制打开它的命令。",
 		-- TODO: tw = "",
 	},
 })

@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "显示 ATT 窗口的滚动条。隐藏后仍可用鼠标滚轮滚动，并可拖动底边调整大小。",
 		-- TODO: tw = "",
 	},
 })

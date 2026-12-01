@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "ATT 窗口中文字和图标的大小。",
 		-- TODO: tw = "",
 	},
 })

@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "粘贴导出的配置文件（Ctrl+V），然后点击“确定”",
 		-- TODO: tw = "",
 	},
 })

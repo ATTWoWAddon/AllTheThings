@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "外观来源的 ID，对应此特定物品版本。",
 		tw = "外觀來源的 ID，對應此特定物品版本。",
 	},
 })

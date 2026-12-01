@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "ATT 标头的 ID。",
 		tw = "ATT 標頭的 ID。",
 	},
 })

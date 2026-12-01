@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "仅在 ATT 窗口的鼠标提示中显示。",
 		tw = "只顯示在 ATT 視窗的工具提示中。",
 	},
 })

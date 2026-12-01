@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "在法术 ID 旁显示法术名称。",
 		tw = "在法術 ID 旁顯示法術名稱。",
 	},
 })

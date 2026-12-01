@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "此类型的音效是否播放。点击“播放下一个”可依次试听其声音。",
 		-- TODO: tw = "",
 	},
 })

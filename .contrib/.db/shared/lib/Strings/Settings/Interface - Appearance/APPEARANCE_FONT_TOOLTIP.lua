@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "ATT 窗口的字体。如果你的某个插件包含 LibSharedMedia，也可以选择其中的字体。",
 		-- TODO: tw = "",
 	},
 })

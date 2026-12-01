@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "将选定的配置文件以文本形式显示，你可以复制并分享。导入可再次将其变为配置文件。",
 		-- TODO: tw = "",
 	},
 })

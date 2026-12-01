@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "删除配置文件“%s”？\n\n此操作无法撤销。",
 		-- TODO: tw = "",
 	},
 })

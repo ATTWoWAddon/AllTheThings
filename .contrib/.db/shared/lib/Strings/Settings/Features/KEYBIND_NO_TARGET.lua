@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "请先选中一个 NPC，或将鼠标指向它。",
 		-- TODO: tw = "",
 	},
 })

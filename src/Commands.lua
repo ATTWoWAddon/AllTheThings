@@ -156,6 +156,22 @@ app.ChatCommands.Remove = function(cmd)
 	app.ChatCommands[cmd:lower()] = nil
 	app.ChatCommands.Help[cmd:lower()] = nil
 end
+-- Commands are registered before the localized strings are loaded, so their Help is resolved when shown.
+-- The description is localized through a COMMANDS_<COMMAND>_HELP string, when one exists.
+app.ChatCommands.GetLocalizedHelp = function(cmd, help)
+	if not help then return end
+	local L = app.L
+	local usage = help[1]
+	if usage then
+		local args = usage:match("^Usage ?: (.*)$")
+		local usageFormat = rawget(L, "COMMANDS_USAGE_FORMAT")
+		if args and usageFormat then
+			usage = usageFormat:format(args)
+		end
+	end
+	local key = "COMMANDS_" .. cmd:gsub("[^%w]", "_"):upper() .. "_HELP"
+	return usage, rawget(L, key)
+end
 -- Prints the Help information for a given command
 -- cmd : The command's Help to print
 app.ChatCommands.PrintHelp = function(cmd)
@@ -168,8 +184,16 @@ app.ChatCommands.PrintHelp = function(cmd)
 		local allHelp = app.ChatCommands.Help;
 		local help = allHelp[cmd]
 		if help then
-			for _,helpLine in ipairs(help) do
-				app.print(helpLine)
+			local usage, description = app.ChatCommands.GetLocalizedHelp(cmd, help)
+			if description then
+				app.print(usage)
+				for line in description:gmatch("[^\n]+") do
+					app.print(line)
+				end
+			else
+				for i,helpLine in ipairs(help) do
+					app.print(i == 1 and usage or helpLine)
+				end
 			end
 		else
 			app.print("No Help provided for Command:",cmd)

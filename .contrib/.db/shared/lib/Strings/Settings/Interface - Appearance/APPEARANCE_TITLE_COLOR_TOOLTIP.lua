@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "ATT 窗口第一行背后的颜色。调高不透明度即可显示。",
 		-- TODO: tw = "",
 	},
 })

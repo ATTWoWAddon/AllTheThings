@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		-- TODO: cn = "",
+		cn = "金币不足，无法购买 %s（价格 %s），正在跳过。",
 		-- TODO: tw = "",
 	},
 })

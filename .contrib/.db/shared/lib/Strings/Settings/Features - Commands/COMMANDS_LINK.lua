@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "为任何你链接的内容打开一个窗口，例如物品或任务，或上方的某个 ID。",
 		-- TODO: tw = "",
 	},
 })

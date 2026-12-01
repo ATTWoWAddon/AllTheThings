@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "将“%s”复制到“%s”？\n\n这将替换其所有设置。",
 		-- TODO: tw = "",
 	},
 })

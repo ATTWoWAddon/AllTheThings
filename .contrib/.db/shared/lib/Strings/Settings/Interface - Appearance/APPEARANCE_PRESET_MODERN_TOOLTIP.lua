@@ -12,7 +12,7 @@ createLocalizationString({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: ko = "",
-		-- TODO: cn = "",
+		cn = "锐利的边角、标题栏以及更大的行间距。",
 		-- TODO: tw = "",
 	},
 })
