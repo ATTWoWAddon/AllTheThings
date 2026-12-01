@@ -454,10 +454,12 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				cost = { { "i", 13546, 2 } },	-- Bloodbelly Fish
 				races = HORDE_ONLY,
 				lvl = 32,
+				sym = {{ "select", "itemID",
+					3858,	-- Mithril Ore
+					4338,	-- Mageweave Cloth
+				}},
 				groups = {
-					i(3858),	-- Mithril Ore
 					i(4304),	-- Thick Leather
-					i(4338),	-- Mageweave Cloth
 				},
 			}),
 			q(1387, {	-- Centaur Bounty [A]
