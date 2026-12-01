@@ -923,7 +923,6 @@ root(ROOTS.NeverImplemented, filter(COSMETIC, {
 			n(ARMOR, {
 				i(251670),	-- Battered Wearable Pot Lid
 				i(249718),	-- Bronze Food Fanatic Backpack
-				i(252741),	-- Camo Winter Toque
 				i(249719),	-- Fine Food Fanatic Backpack
 				i(235903),	-- Gold Lightforged Chestguard
 				i(249717),	-- Golden Food Fanatic Backpack
@@ -984,10 +983,6 @@ root(ROOTS.NeverImplemented, filter(COSMETIC, {
 				i(248828),	-- Fiery Great Axe of the Frostwolf
 				i(248913),	-- Fiery Warglaives of the North
 				i(250781),	-- Fine Food Fanatic Shield
-				i(248736),	-- Glowing Dirk of the Ice Queen
-				i(248818),	-- Glowing Wand of the Ice Queen
-				i(248830),	-- Glowing Great Axe of the Fros
-				i(248915),	-- Glowing Warglaives of the Nor
 				i(250779),	-- Golden Food Fanatic Shield
 				i(245663),	-- Holy Golden Greatsword
 				i(245664),	-- Holy Hologem Greatsword
@@ -1026,16 +1021,6 @@ root(ROOTS.NeverImplemented, filter(COSMETIC, {
 				i(260412),	-- Rusty Chainkini
 			}),
 			n(SETS, {
-
-				------ Sorcerer's Azure Garb Set ------
-				i(257971),	-- Ensemble: Sorcerer's Azure Garb
-				i(257780),	-- Sorcerer's Azure Cape
-				i(257760),	-- Sorcerer's Azure Cowl
-
-				------ Sorcerer's Camo Garb Set ------
-				i(257978),	-- Ensemble: Sorcerer's Camo Garb
-				i(257785),	-- Sorcerer's Camo Cape
-				i(257765),	-- Sorcerer's Camo Cowl
 
 				------ Sorcerer's Crimson Garb Set ------
 				i(258017),	-- Ensemble: Sorcerer's Crimson Garb
@@ -1160,9 +1145,6 @@ root(ROOTS.NeverImplemented, filter(COSMETIC, {
 				i(266972),	-- [PH] Hara'ti Shoulders - Yellow
 				i(266974),	-- [PH] Hara'ti Tabard - Blue
 				i(266973),	-- [PH] Hara'ti Tabard - Yellow
-				i(262838),	-- Azure Dunecloth Belt
-				i(262820),	-- Azure Dunecloth Skirt
-				i(262856),	-- Azure Dunecloth Vest
 				i(266078),	-- Basic Blue Quiver
 				i(266079),	-- Basic Bronze Quiver
 				i(266082),	-- Basic Dark Red Quiver
@@ -1175,9 +1157,6 @@ root(ROOTS.NeverImplemented, filter(COSMETIC, {
 				i(266092),	-- Basic Sea Green Quiver
 				i(262587),	-- Brown Lunch Bag
 				i(248933),	-- Burden of War
-				i(262843),	-- Camo Dunecloth Belt
-				i(262825),	-- Camo Dunecloth Skirt
-				i(262861),	-- Camo Dunecloth Vest
 				i(262850),	-- Crimson Dunecloth Belt
 				i(262832),	-- Crimson Dunecloth Skirt
 				i(262868),	-- Crimson Dunecloth Vest

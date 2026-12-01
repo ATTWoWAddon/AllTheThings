@@ -2329,7 +2329,6 @@ i(250726, 1251257);	-- Leyfrost Manasaber
 i(250727, 1251264);	-- Nightwell Manasaber
 i(250927, 1251685);	-- Quirky Turkey
 i(239666, 1229278);	-- Risen Fel Bat
-i(250105, 1250285);	-- Sharktested Crest-Horn
 i(250321, 1250740);	-- Thorignir Drake
 
 ------------------
@@ -2604,6 +2603,7 @@ i(275255, 1296315);	-- Shadowbound Storybook
 i(282278, 1313363);	-- Shadowpaw Wood Watcher
 i(282271, 1313280);	-- Stone-Carved Crusher
 i(223284, 448849);	-- The Watcher in the Waves
+i(250105, 1250285);	-- Whaletested Crest-Horn
 --- UNSORTED ---
 i(274262, 1293485);	-- [PH] Dino Size Test
 i(286632, 1320798);	-- Attuned Ancient Stegodon

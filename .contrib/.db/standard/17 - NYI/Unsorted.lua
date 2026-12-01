@@ -40,19 +40,15 @@ root(ROOTS.Unsorted, {
 			i(281217),	-- Ensemble: Grill Chef's Uniform
 			i(281218),	-- Ensemble: Pastry Chef's Uniform
 			i(281219),	-- Ensemble: Sauce Chef's Uniform
-			i(282273),	-- Ice Walker's Frost Fetish
 			i(282275),	-- Embered Frost Fetish
 			i(282276),	-- Frost Revenant's Frost Fetish
 			i(282277),	-- Wood Haunter's Frost Fetish
-			i(282563),	-- Ice Walker's Bell-Scythe
 			i(282564),	-- Embered Bell-Scythe
 			i(282565),	-- Frost Revenant's Bell-Scythe
 			i(282566),	-- Wood Haunter's Bell-Scythe
 			i(282567),	-- Wood Haunter's Frost Scepter
 			i(282569),	-- Frost Revenant's Frost Scepter
 			i(282570),	-- Embered Frost Scepter
-			i(282571),	-- Ice Walker's Frost Scepter
-			i(282641),	-- Ice Walker's Hide Piercer
 			i(282643),	-- Embered Hide Piercer
 			i(282644),	-- Frost Revenant's Hide Piercer
 			i(282645),	-- Wood Haunter's Hide Piercer
@@ -101,7 +97,6 @@ root(ROOTS.Unsorted, {
 			i(285334),	-- Embered Reversed Pauldrons
 			i(285335),	-- Ice-Walker's Reversed Pauldrons
 			i(285942),	-- Spirited Tidesage Manse
-			i(285956),	-- Ice Walker's Bell-Crook
 			i(285957),	-- Wood Haunter's Bell-Crook
 			i(285958),	-- Frost Revenant's Bell-Crook
 			i(285959),	-- Embered Bell-Crook
@@ -325,12 +320,10 @@ root(ROOTS.Unsorted, {
 			i(279365),	-- Fine Captain's Bottle
 			i(279368),	-- Inscribed Amani Mural
 			i(279428),	-- Midnight Gloomcap
-			i(279429),	-- Azure Gloomcap
 			i(279430),	-- Sepia Gloomcap
 			i(279431),	-- Grassy Gloomcap
 			i(279432),	-- Cloudy Gloomcap
 			i(279433),	-- Deep Gloomcap
-			i(279434),	-- Camo Gloomcap
 			i(279436),	-- Lively Gloomcap
 			i(279437),	-- Faded Gloomcap
 			i(279441),	-- Crimson Gloomcap
@@ -542,11 +535,9 @@ root(ROOTS.Unsorted, {
 				i(273870),	-- Duskwatch Outlaw's Britches
 				i(273871),	-- Duskwatch Outlaw's Treads
 				i(273872),	-- Duskwatch Outlaw's Undercoat
-				i(274051),	-- Bandit's Azure Highboot
 				i(274052),	-- Bandit's Sepia Highboot
 				i(274053),	-- Bandit's Grassy Highboot
 				i(274055),	-- Bandit's Deep Highboot
-				i(274056),	-- Bandit's Camo Highboot
 				i(274058),	-- Bandit's Lively Highboot
 				i(274059),	-- Bandit's Faded Highboot
 				i(274063),	-- Bandit's Crimson Highboot
@@ -563,11 +554,9 @@ root(ROOTS.Unsorted, {
 				i(274435),	-- Duskwatch Outlaw's Knife
 				i(274436),	-- Bloodwatch Outlaw's Knife
 				i(274542),	-- Bloodwatch Outlaw's Hand Cannon
-				i(274621),	-- Gunslinger's Azure Lid
 				i(274622),	-- Gunslinger's Sepia Lid
 				i(274623),	-- Gunslinger's Grassy Lid
 				i(274625),	-- Gunslinger's Deep Lid
-				i(274626),	-- Gunslinger's Camo Lid
 				i(274628),	-- Gunslinger's Lively Lid
 				i(274629),	-- Gunslinger's Faded Lid
 				i(274633),	-- Gunslinger's Crimson Lid

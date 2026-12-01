@@ -2967,13 +2967,47 @@ root(ROOTS.TradingPost, bubbleDown({ u = TRADING_POST }, {
 		}),
 		Month(DECEMBER, { ADDED_12_1_7, "removed 12.1.7.99999" }, {	-- TODO: Timeline out correctly
 			-- TODO: Filled Traveler's Log reward
+			filter(MOUNTS, {
+				traderstender(500, i(248994)),	-- Kalu'ak Crest-Horn (MOUNT!)
+				traderstender(500, i(250105)),	-- Whaletested Crest-Horn (MOUNT!)
+			}),
 			filter(BATTLE_PETS, {
 				traderstender(250, i(229366)),	-- Brrrgl (PET!)
+				traderstender(250, i(252200)),	-- Bundled-Up Bob (PET!)
 				traderstender(250, i(252199)),	-- Festive Eve (PET!)
 			}),
 			filter(COSMETIC, {
+				traderstender(30, i(262838)),	-- Azure Dunecloth Belt
+				traderstender(35, i(262820)),	-- Azure Dunecloth Skirt
+				traderstender(35, i(262856)),	-- Azure Dunecloth Vest
+				traderstender(50, i(279429)),	-- Azure Gloomcap
+				traderstender(40, i(274051)),	-- Bandit's Azure Highboot
+				traderstender(40, i(274056)),	-- Bandit's Camo Highboot
+				traderstender(30, i(262843)),	-- Camo Dunecloth Belt
+				traderstender(35, i(262825)),	-- Camo Dunecloth Skirt
+				traderstender(35, i(262861)),	-- Camo Dunecloth Vest
+				traderstender(50, i(279434)),	-- Camo Gloomcap
+				traderstender(50, i(252741)),	-- Camo Winter Toque
 				traderstender(700, iensemble(284016)),	-- Ensemble: Ice-Walker's Guise of the Wight
+				traderstender(100, iensemble(257971)),	-- Ensemble: Sorcerer's Azure Garb
+				traderstender(100, iensemble(257978)),	-- Ensemble: Sorcerer's Camo Garb
+				traderstender(600, iensemble(249736)),	-- Ensemble: The Noble's Winter Collection
 				traderstender(600, iensemble(249745)),	-- Ensemble: The Seafarer's Winter Collection
+				traderstender(170, i(248733)),	-- Frozen Dirk of the Ice Queen
+				traderstender(260, i(248827)),	-- Frozen Great Axe of the Frostwolf
+				traderstender(170, i(248812)),	-- Frozen Wand of the Ice Queen
+				traderstender(175, i(248912)),	-- Frozen Warglaives of the North
+				traderstender(50, i(274621)),	-- Gunslinger's Azure Lid
+				traderstender(50, i(274626)),	-- Gunslinger's Camo Lid
+				traderstender(165, i(285956)),	-- Ice Walker's Bell-Crook
+				traderstender(165, i(282563)),	-- Ice Walker's Bell-Scythe
+				traderstender(165, i(282273)),	-- Ice Walker's Frost Fetish
+				traderstender(165, i(282571)),	-- Ice Walker's Frost Scepter
+				traderstender(165, i(282641)),	-- Ice Walker's Hide Piercer
+				traderstender(170, i(248736)),	-- Ominous Dirk of the Ice Queen
+				traderstender(260, i(248830)),	-- Ominous Edge of the Frostwolf
+				traderstender(175, i(248915)),	-- Ominous Iceglaives of the North
+				traderstender(170, i(248818)),	-- Ominous Wand of the Ice Queen
 			}),
 		}),
 	}),

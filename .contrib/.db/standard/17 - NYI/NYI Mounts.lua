@@ -1033,9 +1033,6 @@ root(ROOTS.NeverImplemented, filter(MOUNTS, {
 			i(250321, {	-- Reins of the Thorignir Drake
 				-- displayID = ,
 			}),
-			i(250105, {	-- Sharktested Crest-Horn
-				displayID = 136074,
-			}),
 			-- Without MountID Attached
 			i(250762, {	-- Felfueled Memento of the Abyss
 				-- displayID = ,
