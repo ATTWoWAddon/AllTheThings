@@ -130,7 +130,10 @@ instanceroot(232, {	-- Maraudon
 					{ "n", 13717 },	-- Centaur Pariah
 					{ "i", 17781 },	-- The Pariah's Instructions
 				},
-				coord = { 50.5, 86.7, MAP.DESOLACE },
+				coords = {	-- He patrols between these spots
+					{ 44.5, 85.9, MAP.DESOLACE },
+					{ 50.5, 86.7, MAP.DESOLACE },
+				},
 				lvl = 39,
 				groups = {
 					objective(1, {	-- 0/1 Amulet of Union
