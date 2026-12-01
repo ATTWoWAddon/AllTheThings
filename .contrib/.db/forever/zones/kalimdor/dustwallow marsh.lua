@@ -682,20 +682,6 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				isBreadcrumb = true,
 				lvl = 35,
 			}),
-			q(95285, {	-- Right Place, Wrong Time
-				sourceQuest = 95284,	-- The Elite of the Elite
-				qg = 260383,	-- Sergeant Ulka
-				coord = { 70.3, 19.1, MAP.DUSTWALLOW_MARSH },
-				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = HORDE_ONLY,
-				lvl = 48,
-				groups = {
-					objective(1, {	-- 0/1 Speak with Sergeant Ulka
-						provider = { "n", 260383 },	-- Sergeant Ulka
-						coord = { 70.2, 19.0, MAP.DUSTWALLOW_MARSH },
-					}),
-				},
-			}),
 			q(7541, {	-- Service to the Horde
 				sourceQuest = 1262,	-- Report to Zor
 				qg = 4047,	-- Zor Lonetree
@@ -901,14 +887,6 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				coord = { 36.0, 54.2, MAP.DUSTWALLOW_MARSH },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
-			}),
-			q(95284, {	-- The Elite of the Elite
-				sourceQuest = 95283,	-- The Missing Kor'kron
-				qg = 4791,	-- Nazeer Bloodpike
-				coord = { 35.2, 30.6, MAP.DUSTWALLOW_MARSH },
-				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = HORDE_ONLY,
-				lvl = 48,
 			}),
 			q(1955, {	-- The Exorcism
 				sourceQuest = 1954,	-- The Infernal Orb

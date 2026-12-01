@@ -105,6 +105,19 @@ instanceroot(2994, {	-- Alcaz Prison
 				races = ALLIANCE_ONLY,
 				lvl = 48,
 			}),
+			q(95285, {	-- Right Place, Wrong Time
+				sourceQuest = 95284,	-- The Elite of the Elite
+				qg = 260383,	-- Sergeant Ulka
+				coord = { 70.3, 19.1, MAP.DUSTWALLOW_MARSH },
+				races = HORDE_ONLY,
+				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Sergeant Ulka
+						provider = { "n", 260383 },	-- Sergeant Ulka
+						coord = { 70.2, 19.0, MAP.DUSTWALLOW_MARSH },
+					}),
+				},
+			}),
 			q(95264, {	-- Shaw Needs To Know
 				sourceQuest = 95263,	-- Somber News
 				qg = 260271,	-- Sully McCleary
@@ -185,6 +198,13 @@ instanceroot(2994, {	-- Alcaz Prison
 						cr = 255702,	-- Blazeroar
 					}),
 				},
+			}),
+			q(95284, {	-- The Elite of the Elite
+				sourceQuest = 95283,	-- The Missing Kor'kron
+				qg = 4791,	-- Nazeer Bloodpike
+				coord = { 35.2, 30.6, MAP.DUSTWALLOW_MARSH },
+				races = HORDE_ONLY,
+				lvl = 48,
 			}),
 			q(95454, {	-- The Honor of the Kor'kron
 				-- TODO: Wowhead doesn't list the quest giver yet.
