@@ -206,8 +206,11 @@ L.AUCTIONS_ITEMS_FOR_ACHIEVEMENTS_DESC = "Todos los objetos que se podrían usar
 L.AUCTIONS_LEGACY = "Antiguo"
 L.AUCTIONS_LEGACY_CLEANER = "Limpiador antiguo"
 L.AUCTIONS_MATERIALS = "Materiales"
+L.AUCTIONS_MAX_ABOVE_VENDOR_DESC = "Pulsa este botón para cambiar cuánto más que su precio de venta al vendedor puede costar una subasta.\n\nUn objeto de 1 oro que se vende al vendedor por 90 platas te cuesta 10 platas, lo mismo que un objeto de 11 platas que se vende por 1 plata. Los objetos sin precio de venta cuentan su precio completo."
+L.AUCTIONS_MAX_ABOVE_VENDOR_POPUP = "Introduce cuánto más que su precio de venta puede costar una subasta (en oro)\n(cap) elimina el límite"
 L.AUCTIONS_MAX_PRICE_DESC = "Pulsa este botón para cambiar el precio máximo de las subastas mostradas.\n\nAl cambiar este valor se filtran los objetos que superen esta cantidad."
 L.AUCTIONS_MAX_PRICE_POPUP = "Introduce un nuevo precio máximo\n(all / cap / warband) también son valores aceptados"
+L.AUCTIONS_MAXIMUM_ABOVE_VENDOR = "Máximo sobre el precio de venta"
 L.AUCTIONS_MAXIMUM_PRICE = "Precio máximo"
 L.AUCTIONS_MISCELLANEOUS = "Miscelánea"
 L.AUCTIONS_MOUNT_MODS_DESC = "Aquí se muestran todas las modificaciones de montura que aún no has coleccionado."
@@ -1724,6 +1727,7 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-748] = "Visita https://www.coca-cola.com/us/en/offerings/fanta/wanta-fanta/come-get-it, juega un mini juego y consigue 1 premio por semana. El sorteo comienza el 1 de abril de 2026 y finaliza a las 23:59 (hora del este) del 30 de julio de 2026 o cuando se hayan reclamado todos los premios, lo que ocurra primero. Hay 2392 premios de cada tipo disponibles por semana. Se reinicia semanalmente a las 00:00 (ET). No es necesario realizar ninguna compra.",
 	[-749] = "Duelo de adornos es un evento de búsqueda de objetos por equipos en Ciudad Lunargenta, que ofrece una actividad divertida para escapar de la locura de la invasión del Vacío con un amistoso juego mágico de escondite.\n\nLos jugadores pueden acceder a la cola de Duelo de adornos a través de la sección Partida rápida en la pestaña JcJ del Buscador de grupos. Equipos de hasta 5 pueden unirse a la cola para esta actividad JcJ casual. Los grupos de 1 a 4 jugadores se emparejarán con otros jugadores aleatorios.",
 	[-760] = "La Aventura del Año Nuevo Lunar es un evento promocional exclusivo para China de World of Warcraft, que se llevó a cabo del 5 de febrero al 13 de marzo de 2026. El evento principal funcionó de manera similar al evento Tesoros de Azeroth.",
+	[-801] = "En Tumbaspina quedan muchas historias por desvelar. El narrador te espera junto a la hoguera encendida. Acércate y adéntrate en los relatos más sombríos de Historias de leyenda.",
 })
 localize(L.HEADER_LORE, {
 	[-74] = "Uno de estos dragones aparecerá aleatoriamente en las coordenadas asociadas en todo Azeroth.",

@@ -198,8 +198,11 @@ L.AUCTIONS_ITEMS_FOR_ACHIEVEMENTS_DESC = "Tous les objets pouvant servir pour un
 L.AUCTIONS_LEGACY = "Ancien"
 L.AUCTIONS_LEGACY_CLEANER = "Nettoyage des anciens objets"
 L.AUCTIONS_MATERIALS = "Matériaux"
+L.AUCTIONS_MAX_ABOVE_VENDOR_DESC = "Cliquez sur ce bouton pour modifier de combien une enchère peut dépasser le prix de vente de l'objet au marchand.\n\nUn objet à 1 pièce d'or revendu 90 pièces d'argent au marchand vous coûte 10 pièces d'argent, autant qu'un objet à 11 pièces d'argent revendu 1 pièce d'argent. Les objets sans prix marchand comptent pour leur prix total."
+L.AUCTIONS_MAX_ABOVE_VENDOR_POPUP = "Saisissez de combien une enchère peut dépasser le prix marchand (en or)\n(cap) supprime la limite"
 L.AUCTIONS_MAX_PRICE_DESC = "Cliquez sur ce bouton pour modifier le prix maximum des enchères affichées.\n\nModifier cette valeur filtrera les objets qui dépassent ce montant."
 L.AUCTIONS_MAX_PRICE_POPUP = "Saisissez un nouveau prix maximum\n(all / cap / warband sont aussi des valeurs acceptées)"
+L.AUCTIONS_MAXIMUM_ABOVE_VENDOR = "Maximum au-dessus du prix marchand"
 L.AUCTIONS_MAXIMUM_PRICE = "Prix maximum"
 L.AUCTIONS_MISCELLANEOUS = "Divers"
 L.AUCTIONS_MOUNT_MODS_DESC = "Toutes les modifications de monture que vous n'avez pas encore collectionnées sont affichées ici."
@@ -1500,6 +1503,7 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-395] = "Trois chasseurs ont encerclé Mara Vif-Crins. Engagez-les au combat et un Coffre endommagé apparaîtra près de Mara Vif-Crins. Une fois la bataille terminée, Mara vous remerciera et vous laissera avec le Coffre endommagé.",
 	[-396] = "Il y a une bataille en 4x4 en cours. Aidez l'Alliance en battant l'escadron de la mort abandonné.",
 	[-397] = "Il y a une bataille en 4x4 en cours. Aidez la Horde en battant les Worgen Stalkers.",
+	[-801] = "À Plumetombe, il reste bien des histoires à raconter. Le Conteur vous attend près du feu de camp. Venez vous y asseoir et laissez-vous emporter par les récits les plus sombres des Entrelacs de l’histoire.",
 })
 localize(L.HEADER_LORE, {
 	[-389] = "Les objets suivants peuvent être créés en utilisant un Fardeau de l'éternité sur un jeton de Cache d'armure du Temps figé pour une double dose de RNG inutile.",

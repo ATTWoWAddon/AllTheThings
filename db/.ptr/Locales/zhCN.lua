@@ -206,8 +206,11 @@ L.AUCTIONS_ITEMS_FOR_ACHIEVEMENTS_DESC = "所有可用于成就的物品。"
 L.AUCTIONS_LEGACY = "旧版内容"
 L.AUCTIONS_LEGACY_CLEANER = "旧版内容清理"
 L.AUCTIONS_MATERIALS = "材料"
+L.AUCTIONS_MAX_ABOVE_VENDOR_DESC = "按此按钮可修改拍卖价格最多可比物品的商人出售价高出多少。\n\n一件 1 金、卖给商人可得 90 银的物品，实际花费 10 银，与一件 11 银、卖给商人可得 1 银的物品相同。没有商人价格的物品按全价计算。"
+L.AUCTIONS_MAX_ABOVE_VENDOR_POPUP = "请输入拍卖价格最多可比商人价格高出多少（以金币计）\n（输入 cap 取消限制）"
 L.AUCTIONS_MAX_PRICE_DESC = "按此按钮可修改所显示拍卖的最高价格。\n\n修改此值会过滤掉超过该金额的物品。"
 L.AUCTIONS_MAX_PRICE_POPUP = "请输入新的最高价格\n（也接受 all / cap / warband）"
+L.AUCTIONS_MAXIMUM_ABOVE_VENDOR = "高于商人价格的上限"
 L.AUCTIONS_MAXIMUM_PRICE = "最高价格"
 L.AUCTIONS_MISCELLANEOUS = "杂项"
 L.AUCTIONS_MOUNT_MODS_DESC = "此处显示了所有你尚未收集的坐骑外观改件。"
@@ -1892,6 +1895,7 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-795] = "这些奖励是提供给购买了魔兽無限收藏或其实体等价物的玩家的。",
 	[-797] = "这些奖励是提供给购买了魔兽世界：无限升级包的玩家的。",
 	[-800] = "这些斥候成群在贫瘠之地各处巡逻，会袭击过于靠近的部落玩家。",
+	[-801] = "棘坟镇还有许多故事等你来听。篝火已经点燃，说书人正在火边等候。围坐下来，听听奇闻之境的诡谲故事吧。",
 })
 localize(L.HEADER_LORE, {
 	[-74] = "这些龙中的一只会在艾泽拉斯的相关坐标随机生成。",

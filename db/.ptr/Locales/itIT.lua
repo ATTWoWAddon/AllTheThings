@@ -196,8 +196,11 @@ L.AUCTIONS_ITEMS_FOR_ACHIEVEMENTS_DESC = "Tutti gli oggetti che possono essere u
 L.AUCTIONS_LEGACY = "Obsoleto"
 L.AUCTIONS_LEGACY_CLEANER = "Pulizia obsoleti"
 L.AUCTIONS_MATERIALS = "Materiali"
+L.AUCTIONS_MAX_ABOVE_VENDOR_DESC = "Premi questo pulsante per modificare di quanto un'asta può superare il prezzo di vendita dell'oggetto al mercante.\n\nUn oggetto da 1 oro che si vende al mercante per 90 argento ti costa 10 argento, come un oggetto da 11 argento che si vende per 1 argento. Gli oggetti senza prezzo di vendita contano il loro prezzo pieno."
+L.AUCTIONS_MAX_ABOVE_VENDOR_POPUP = "Inserisci di quanto un'asta può superare il prezzo del mercante (in oro)\n(cap) rimuove il limite"
 L.AUCTIONS_MAX_PRICE_DESC = "Premi questo pulsante per modificare il prezzo massimo delle aste mostrate.\n\nModificando questo valore verranno esclusi gli oggetti che superano tale importo."
 L.AUCTIONS_MAX_PRICE_POPUP = "Inserisci un nuovo prezzo massimo\n(sono accettati anche i valori all / cap / warband)"
+L.AUCTIONS_MAXIMUM_ABOVE_VENDOR = "Massimo oltre il prezzo del mercante"
 L.AUCTIONS_MAXIMUM_PRICE = "Prezzo massimo"
 L.AUCTIONS_MISCELLANEOUS = "Varie"
 L.AUCTIONS_MOUNT_MODS_DESC = "Qui sono mostrate tutte le modifiche per cavalcature che non hai ancora collezionato."
@@ -1390,6 +1393,7 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-395] = "Tre cacciatori hanno circondato Mara Manto Lesto. Coinvolgili in combattimento e un Cassa Danneggiata verrà generato vicino a Mara Manto Lesto. Una volta terminata la battaglia, Mara ti ringrazierà e ti lascerà con il Cassa Danneggiata.",
 	[-396] = "C'è una battaglia 4x4 in corso. Aiuta l'Alleanza sconfiggendo la Squadra della Morte dei Rinnegati.",
 	[-397] = "C'è una battaglia 4x4 in corso. Aiuta l'Orda sconfiggendo i Worgen Stalker.",
+	[-801] = "A Fossalieve ci sono ancora molte storie da raccontare. Il Cantastorie ti aspetta accanto al falò già acceso. Siediti con lui e lasciati avvolgere dalle storie più cupe dei Racconti del Terrore.",
 })
 localize(ObjectNames, {
 	[31] = "Vecchia Statua di Leone",

@@ -46,6 +46,8 @@ L.AUCTIONS_BATTLE_PETS_DESC = "Aquí se muestran todas las mascotas de batalla q
 L.AUCTIONS_CLEAR_CACHE_DESC = "Haz click en este botón para borrar todos los datos de subastas en caché."
 L.AUCTIONS_DEBUG_MODE_DESC = "¡Haz click en este botón para alternar el Modo Debug y mostrar todo sin importar los filtros!"
 L.AUCTIONS_FACTION_MODE_DESC = "¡Haz click en este botón para alternar el Modo Facción y mostrar todo lo de tu facción!"
+L.AUCTIONS_MAX_ABOVE_VENDOR_DESC = "Presiona este botón para cambiar cuánto más que su precio de venta al vendedor puede costar una subasta.\n\nUn objeto de 1 oro que se vende al vendedor por 90 platas te cuesta 10 platas, lo mismo que un objeto de 11 platas que se vende por 1 plata. Los objetos sin precio de venta cuentan su precio completo."
+L.AUCTIONS_MAX_ABOVE_VENDOR_POPUP = "Ingresa cuánto más que su precio de venta puede costar una subasta (en oro)\n(cap) elimina el límite"
 L.AUCTIONS_MAX_PRICE_DESC = "Presiona este botón para cambiar el precio máximo de las subastas mostradas.\n\nAl cambiar este valor se filtran los objetos que superen esta cantidad."
 L.AUCTIONS_MAX_PRICE_POPUP = "Ingresa un nuevo precio máximo\n(all / cap / warband) también son valores aceptados"
 L.AUCTIONS_SCAN_CLICK_DESC = "Haz click en este botón para hacer un escaneo completo de la casa de subastas. Esta información aparecerá en esta ventana y borrará los datos existentes."
@@ -470,6 +472,7 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-736] = "Esta sección está para promociones del mundo real que introdujeron contenido extremadamente raro en el juego antes de que algunos de ellos aparecieran en la tienda del juego.",
 	[-748] = "Visita https://www.coca-cola.com/us/en/offerings/fanta/wanta-fanta/come-get-it, juega un minijuego y consigue 1 premio por semana. El sorteo empieza el 1 de abril de 2026 y acaba a las 23:59 (hora del este) del 30 de julio de 2026 o cuando se hayan reclamado todos los premios, lo que ocurra primero. Hay 2392 premios de cada tipo disponibles por semana. Se reinicia semanalmente a las 00:00 (ET). No es necesario realizar ninguna compra.",
 	[-749] = "Duelo de decoraciones es un evento de búsqueda de objetos por equipos en Ciudad Lunargenta, que ofrece una actividad divertida para escapar de la locura de la invasión del Vacío con un amistoso juego mágico de escondite.\n\nLos jugadores pueden acceder a la cola de Duelo de decoraciones a través de la sección Partida rápida en la pestaña JcJ del Buscador de grupos. Equipos de hasta 5 pueden unirse a la cola para esta actividad JcJ casual. Los grupos de 1 a 4 jugadores se emparejarán con otros jugadores aleatorios.",
+	[-801] = "En Tumbapluma todavía quedan historias por contar. El narrador te espera junto a la fogata encendida. Toma asiento y deja que te envuelvan los cuentos sombríos de Relatos.",
 })
 localize(ObjectNames, {
 	[76] = "Un tarro vacío",

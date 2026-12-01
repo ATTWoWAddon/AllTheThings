@@ -196,8 +196,11 @@ L.AUCTIONS_ITEMS_FOR_ACHIEVEMENTS_DESC = "업적에 사용할 수 있는 모든 
 L.AUCTIONS_LEGACY = "구버전"
 L.AUCTIONS_LEGACY_CLEANER = "구버전 정리"
 L.AUCTIONS_MATERIALS = "재료"
+L.AUCTIONS_MAX_ABOVE_VENDOR_DESC = "경매 가격이 상점 판매가보다 얼마나 더 비쌀 수 있는지 변경하려면 이 버튼을 누르세요.\n\n상점에 90실버에 팔리는 1골드짜리 아이템은 실제로 10실버가 드는 셈이며, 1실버에 팔리는 11실버짜리 아이템과 같습니다. 상점 판매가가 없는 아이템은 전체 가격으로 계산됩니다."
+L.AUCTIONS_MAX_ABOVE_VENDOR_POPUP = "경매 가격이 상점 판매가보다 얼마나 더 비쌀 수 있는지 입력하세요 (골드 단위)\n(cap) 입력 시 제한이 없어집니다"
 L.AUCTIONS_MAX_PRICE_DESC = "표시되는 경매의 최고 가격을 변경하려면 이 버튼을 누르세요.\n\n이 값을 변경하면 이 금액을 초과하는 아이템은 걸러집니다."
 L.AUCTIONS_MAX_PRICE_POPUP = "새 최고 가격을 입력하세요\n(all / cap / warband) 값도 사용할 수 있습니다"
+L.AUCTIONS_MAXIMUM_ABOVE_VENDOR = "상점 판매가 대비 최대 금액"
 L.AUCTIONS_MAXIMUM_PRICE = "최고 가격"
 L.AUCTIONS_MISCELLANEOUS = "기타"
 L.AUCTIONS_MOUNT_MODS_DESC = "아직 수집하지 않은 모든 탈것 개조가 여기에 표시됩니다."
@@ -1393,6 +1396,7 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-395] = "세 명의 사냥꾼이 마라 스위프트메인을 둘러싸고 있습니다. 전투에 참여하면 마라 스위프트메인 근처에 낡은 상자가 생성됩니다. 전투가 끝나면 마라는 감사 인사를 전하고 낡은 상자를 남겨줄 것입니다.",
 	[-396] = "4대4 전투가 진행 중입니다. Forsaken Deathsquad를 물리쳐 얼라이언스를 지원하세요.",
 	[-397] = "4대4 전투가 진행 중입니다. 늑대인간 추적자를 물리쳐 호드를 도와주세요.",
+	[-801] = "깃털무덤에는 아직 들려줄 이야기가 많습니다. 이야기꾼이 타오르는 모닥불 곁에서 여러분을 기다리고 있습니다. 불가에 둘러앉아 모험담의 오싹한 이야기에 귀를 기울여 보세요.",
 })
 localize(ObjectNames, {
 	[31] = "오래된 사자상",

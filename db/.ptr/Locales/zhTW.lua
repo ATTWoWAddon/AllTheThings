@@ -195,8 +195,11 @@ L.AUCTIONS_ILLUSIONS_DESC = "此處會顯示你尚未收集的所有幻象。"
 L.AUCTIONS_ITEMS_FOR_ACHIEVEMENTS_DESC = "所有可用於成就的物品。"
 L.AUCTIONS_LEGACY = "舊版"
 L.AUCTIONS_LEGACY_CLEANER = "舊版內容清理"
+L.AUCTIONS_MAX_ABOVE_VENDOR_DESC = "按此按鈕更改拍賣價格最多可比物品的商人售價高出多少。\n\n一件 1 金、賣給商人可得 90 銀的物品，實際花費 10 銀，與一件 11 銀、賣給商人可得 1 銀的物品相同。沒有商人售價的物品以全價計算。"
+L.AUCTIONS_MAX_ABOVE_VENDOR_POPUP = "請輸入拍賣價格最多可比商人售價高出多少（以金幣計）\n（輸入 cap 取消限制）"
 L.AUCTIONS_MAX_PRICE_DESC = "按此按鈕更改所顯示拍賣品的最高價格。\n\n更改此值會篩除價格超過上限的物品。"
 L.AUCTIONS_MAX_PRICE_POPUP = "請輸入新的最高價格\n（也可輸入 all / cap / warband）"
+L.AUCTIONS_MAXIMUM_ABOVE_VENDOR = "高於商人價格的上限"
 L.AUCTIONS_MAXIMUM_PRICE = "最高價格"
 L.AUCTIONS_MISCELLANEOUS = "其他"
 L.AUCTIONS_MOUNT_MODS_DESC = "此處會顯示你尚未收集的所有坐騎改件。"
@@ -487,6 +490,7 @@ L.FILTER_THINGS_BY_LEVEL_CHECKBOX = "無等級限制"
 L.FILTER_THINGS_BY_LEVEL_CHECKBOX_TOOLTIP = "如果只想查看當前級別角色可用的事物，請啟用此設定。\n\n注意：這對新戰隊特別有用。"
 L.FILTER_THINGS_BY_SKILL_LEVEL_CHECKBOX = "無技能等級限制"
 L.FILTER_THINGS_BY_SKILL_LEVEL_CHECKBOX_TOOLTIP = "如果您只想查看遊戲環境中可用的最高技能級別可用的內容，請停用此設定。"
+L.FILTERS_APPEARANCES_PAGE = "裝備外觀"
 L.FILTERS_DEFAULT_TOOLTIP = "啟用時，帳號模式會套用所有篩選條件，其他模式則採用職業預設值；停用時會改用自訂篩選條件。"
 L.FILTERS_GROUP_ARMOR_SLOTS = "護甲部位"
 L.FILTERS_GROUP_ARMOR_TYPES = "護甲類型"
@@ -1790,6 +1794,7 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-795] = "這些獎勵是提供給購買了魔獸永恆收藏或其實體等價物的玩家的。",
 	[-797] = "這些獎勵是提供給購買了魔獸世界：永恆升级包的玩家的。",
 	[-800] = "這群斥候成群在貧瘠之地各處巡邏，會威脅靠得太近的部落玩家。",
+	[-801] = "羽筆之墓的故事還沒說完。營火已經點燃，說書人正等著你。到火邊坐下，聽聽魔咒奇譚的駭人故事吧。",
 })
 localize(L.HEADER_LORE, {
 	[-74] = "這些龍中的一隻會在艾澤拉斯的相關座標隨機生成。",

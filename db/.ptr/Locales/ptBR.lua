@@ -197,8 +197,11 @@ L.AUCTIONS_ITEMS_FOR_ACHIEVEMENTS_DESC = "Todos os itens que podem ser usados pa
 L.AUCTIONS_LEGACY = "Legado"
 L.AUCTIONS_LEGACY_CLEANER = "Limpador de Legado"
 L.AUCTIONS_MATERIALS = "Materiais"
+L.AUCTIONS_MAX_ABOVE_VENDOR_DESC = "Pressione este botão para alterar quanto a mais que o preço de venda ao vendedor um leilão pode custar.\n\nUm item de 1 ouro que é vendido ao vendedor por 90 pratas custa 10 pratas, o mesmo que um item de 11 pratas vendido por 1 prata. Itens sem preço de venda contam o preço total."
+L.AUCTIONS_MAX_ABOVE_VENDOR_POPUP = "Digite quanto a mais que o preço do vendedor um leilão pode custar (em ouro)\n(cap) remove o limite"
 L.AUCTIONS_MAX_PRICE_DESC = "Pressione este botão para alterar o preço máximo dos leilões exibidos.\n\nAlterar este valor filtrará os itens que excederem esse valor."
 L.AUCTIONS_MAX_PRICE_POPUP = "Digite um novo preço máximo\n(all / cap / warband) também são valores aceitos"
+L.AUCTIONS_MAXIMUM_ABOVE_VENDOR = "Máximo acima do preço do vendedor"
 L.AUCTIONS_MAXIMUM_PRICE = "Preço Máximo"
 L.AUCTIONS_MISCELLANEOUS = "Diversos"
 L.AUCTIONS_MOUNT_MODS_DESC = "Todas as modificações de montaria que você ainda não coletou são exibidas aqui."
@@ -1410,6 +1413,7 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-395] = "Três caçadores cercaram Mara Crinaveloz. Envolva-os em combate e um Baú Desgastado aparecerá perto de Mara Crinaveloz. Assim que a batalha terminar, Mara agradecerá e deixará você com o Baú Desgastado.",
 	[-396] = "Há uma batalha 4x4 em andamento. Ajude a Aliança derrotando o Esquadrão da Morte Abandonado.",
 	[-397] = "Há uma batalha 4x4 em andamento. Ajude a Horda derrotando os Worgen Stalkers.",
+	[-801] = "Ainda há muitas histórias para ouvir em Penúria. O Contador de Histórias espera por você junto à fogueira acesa. Sente-se e mergulhe nas lendas mais sombrias de Rumo às Lendas.",
 })
 localize(ObjectNames, {
 	[31] = "Estátua de Leão Antiga",

@@ -199,8 +199,11 @@ L.AUCTIONS_ITEMS_FOR_ACHIEVEMENTS_DESC = "Alle Gegenstände, die für einen Erfo
 L.AUCTIONS_LEGACY = "Veraltet"
 L.AUCTIONS_LEGACY_CLEANER = "Veraltet-Bereinigung"
 L.AUCTIONS_MATERIALS = "Materialien"
+L.AUCTIONS_MAX_ABOVE_VENDOR_DESC = "Klicke auf diese Schaltfläche, um festzulegen, wie viel mehr als sein Verkaufspreis beim Händler eine Auktion kosten darf.\n\nEin Gegenstand für 1 Gold, den ein Händler für 90 Silber kauft, kostet dich 10 Silber, genauso viel wie ein Gegenstand für 11 Silber, der für 1 Silber verkauft wird. Gegenstände ohne Händlerpreis zählen mit ihrem vollen Preis."
+L.AUCTIONS_MAX_ABOVE_VENDOR_POPUP = "Bitte gib ein, wie viel mehr als sein Händlerpreis eine Auktion kosten darf (in Gold)\n(cap) entfernt das Limit"
 L.AUCTIONS_MAX_PRICE_DESC = "Klicke auf diese Schaltfläche, um den Höchstpreis der angezeigten Auktionen zu ändern.\n\nDurch Ändern dieses Werts werden Gegenstände ausgefiltert, die diesen Betrag überschreiten."
 L.AUCTIONS_MAX_PRICE_POPUP = "Bitte einen neuen Höchstpreis eingeben\n(all / cap / warband sind ebenfalls gültige Werte)"
+L.AUCTIONS_MAXIMUM_ABOVE_VENDOR = "Höchstbetrag über Händlerpreis"
 L.AUCTIONS_MAXIMUM_PRICE = "Höchstpreis"
 L.AUCTIONS_MISCELLANEOUS = "Verschiedenes"
 L.AUCTIONS_MOUNT_MODS_DESC = "Alle Reittiermodifikationen, die du noch nicht gesammelt hast, werden hier angezeigt."
@@ -1451,6 +1454,7 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-395] = "Drei Jäger haben Mara Flinkmähne umzingelt. Wenn Sie sie in den Kampf verwickeln, wird in der Nähe von Mara Flinkmähne eine Ramponierte Truhe erscheinen. Sobald der Kampf vorbei ist, wird Mara sich bei Ihnen bedanken und Sie mit der Ramponierte Truhe zurücklassen.",
 	[-396] = "Es gibt einen laufenden 4x4-Kampf. Unterstützen Sie die Allianz, indem Sie die Todesschwadron der Forsaken besiegen.",
 	[-397] = "Es gibt einen laufenden 4x4-Kampf. Unterstützen Sie die Horde, indem Sie die Worgenpirscher besiegen.",
+	[-801] = "In Tintengrab gibt es noch viele Geschichten zu hören. Der Geschichtenerzähler wartet am brennenden Lagerfeuer auf euch. Setzt euch zu ihm und taucht in die schaurigen Geschichten von Ruf der Legenden ein.",
 })
 localize(L.FILTER_ID_TYPES, {
 	[11] = "Artefakte",
