@@ -44,12 +44,19 @@ def checkout(repo, commit, scratch):
 
 def parse_flavors(tree):
     tools = tree / ".contrib" / ".tools"
+    # The development DB encodes Lua os.time() phase dates in US Central time.
+    env = dict(os.environ, TZ="CST6CDT")
+    print(f"Parser time zone: {env['TZ']}", flush=True)
     for flavor, config in FLAVORS.items():
         print(f"Building {flavor}", flush=True)
-        command = [str(tools / "Parser.exe"), "auto", f"baseconfig=../.db/{BASE_CONFIG}"]
+        # Contributor builds use the configured category line breaks. Passing
+        # auto would suppress those line breaks on every generated category.
+        command = [str(tools / "Parser.exe"), f"baseconfig=../.db/{BASE_CONFIG}"]
         if config != BASE_CONFIG:
             command.append(f"config=../.db/{config}")
-        subprocess.run(command, cwd=tools, check=True, timeout=600)
+        subprocess.run(command, cwd=tools, env=env, stdin=subprocess.DEVNULL, check=True, timeout=600)
+        # Parser writes its contributor-mode trace beside the runtime files.
+        (tree / "db" / flavor / "log.txt").unlink(missing_ok=True)
 
 
 def relative_files(directory):
