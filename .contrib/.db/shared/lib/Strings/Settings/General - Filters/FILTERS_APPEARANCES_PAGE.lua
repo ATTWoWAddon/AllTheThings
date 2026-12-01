@@ -13,6 +13,6 @@ createLocalizationString({
 		ru = "Модели",	-- TODO: verify it.
 		ko = "형상",	-- TODO: verify it.
 		-- TODO: cn = "",	-- Not "外观": that's the Appearance page under Lists, and page names must differ.
-		-- TODO: tw = "",	-- Not "外觀": that's the Appearance page under Lists, and page names must differ.
+		tw = "裝備外觀",	-- Not "外觀": that's the Appearance page under Lists, and page names must differ.
 	},
 })
