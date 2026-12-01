@@ -36,7 +36,7 @@ local TALEBOUND_STORE = createHeader({
 		it = "Negozio dei Racconti del Terrore",
 		ko = "모험담 상점",
 		pt = "Loja de Rumo às Lendas",
-		ru = "Talebound Store",	-- TODO: verify it.
+		ru = "Магазин режима «Отзвуки мифов»",	-- TODO: verify it.
 		cn = "奇闻之境商店",
 		tw = "魔咒奇譚商店",
 	},
