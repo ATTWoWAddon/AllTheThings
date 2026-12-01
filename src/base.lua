@@ -710,12 +710,30 @@ function app:ShowPopupDialogWithEditBox(msg, text, callback, timeout)
 			end,
 			-- OnCancel = function(self)
 			-- end,
+			OnHide = function(self)
+				-- The edit box is shared with other popups, so give back its own key handler
+				local editBox = self.editBox or self.EditBox or (self.GetEditBox and self:GetEditBox())
+				if editBox and popup.oldOnKeyUp ~= nil then
+					editBox:SetScript("OnKeyUp", popup.oldOnKeyUp or nil)
+					popup.oldOnKeyUp = nil
+				end
+			end,
 			preferredIndex = 3,  -- avoid some UI taint, see http://www.wowace.com/announcements/how-to-avoid-some-ui-taint/
 		};
 		StaticPopupDialogs.ALL_THE_THINGS_EDITBOX = popup;
 	end
 	popup.OnShow = function(self, data)
 		local editBox = self.editBox or self.EditBox or (self.GetEditBox and self:GetEditBox())
+		-- Without a callback the popup only offers text to copy: close it once it's copied
+		if not popup.callback then
+			popup.oldOnKeyUp = editBox:GetScript("OnKeyUp") or false
+			editBox:SetScript("OnKeyUp", function(self, key)
+				if (key == "C" or key == "X") and (IsControlKeyDown() or (IsMetaKeyDown and IsMetaKeyDown())) then
+					StaticPopup_Hide("ALL_THE_THINGS_EDITBOX")
+					app.print(app.L.CLIPBOARD_COPIED)
+				end
+			end)
+		end
 		editBox:SetText(text)
 		editBox:SetJustifyH("CENTER")
 		editBox:SetWidth(240)
@@ -742,7 +760,12 @@ function app:ShowPopupDialogWithEditBox(msg, text, callback, timeout)
 			end
 		end)
 	end;
-	popup.text = msg or "";
+	msg = msg or "";
+	-- Mac keyboards copy with Cmd instead of Ctrl
+	if IsMacClient and IsMacClient() then
+		msg = msg:gsub("Ctrl%+", "Cmd+"):gsub("Strg%+", "Cmd+");
+	end
+	popup.text = msg;
 	popup.callback = callback;
 	popup.timeout = timeout;
 	StaticPopup_Hide ("ALL_THE_THINGS_EDITBOX");
