@@ -1,74 +1,62 @@
 # Commit-matched DB sync
 
-The `Parser` workflow publishes public release assets addressed by Git object
-format and full commit ID:
+The `db/` directory in a normal clone is ready to use. To try the Windows CI
+build for your current `HEAD`, run the command below from the repository root.
+Python 3.8 or newer is required. Public downloads work without a GitHub login.
 
-- `db-<object format>-<full commit ID>.zip` contains the generated `db` files.
-- `db-<object format>-<full commit ID>.sha256` contains the file checksums.
+| Source | macOS / Linux | Windows Command Prompt |
+| --- | --- | --- |
+| Automatic (Release, then Actions) | `.contrib/db-sync/sync-db.sh` | `.contrib\db-sync\sync-db.cmd` |
+| Public GitHub Release | `.contrib/db-sync/sync-db.sh --source release` | `.contrib\db-sync\sync-db.cmd --source release` |
+| GitHub Actions | `.contrib/db-sync/sync-db.sh --source actions` | `.contrib\db-sync\sync-db.cmd --source actions` |
+| Files from the current Git commit, offline | `.contrib/db-sync/sync-db.sh --source repo` | `.contrib\db-sync\sync-db.cmd --source repo` |
 
-For the current SHA-1 repository, the prefix is `db-sha1-`. Keeping the object
-format in the name avoids ambiguity if the repository later moves to SHA-256.
+Switch sources by running the command again with the desired `--source`.
+The tool records the source, commit and hashes it installed in this worktree.
+Switching can replace files installed by a previous sync, even when their
+contents differ from Git. Edits, deletions and additional files in `db/` are
+protected. Stash or move your work before replacing it intentionally. The
+`--force` option discards unstaged DB changes; staged changes must be resolved
+first. The script verifies all files before replacing the directory.
 
-`sync_db.py` downloads both assets for the current `HEAD` without requiring a
-GitHub account, verifies every file, and only then replaces the local `db`
-directory. It never commits or pushes generated files.
+Actions downloads require an authenticated GitHub CLI (`gh`). Use `--repo
+OWNER/REPO` or `ATT_DB_REPOSITORY=OWNER/REPO` to query a repository first. The
+other candidates are `origin`, `upstream` and `ATTWoWAddon/AllTheThings`. To
+inspect a specific run, including a pull request, use `--source actions
+--repo OWNER/REPO --run-id RUN_ID` from the commit built by that run.
 
-On the default branch, every commit included in a push is built. Other branches
-build only the push tip. A maintainer can rebuild one expired commit with the
-workflow's `target_sha` manual input.
+## Builds and availability
 
-Default-branch release assets are retained for 30 days. Branch-tip and manual
-rebuild assets are retained for 7 days. The authenticated Actions bundle is
-also retained for 7 days.
+The **Parser Distribution** workflow rebuilds all eight supported game versions
+from source on Windows. The bundle also carries that commit's tracked `.beta`
+and `.ptr` preview snapshots. Build logs list differences from the tracked
+checkout. During Phase 1, contributors continue to update the repository DB.
+The developer bundle uses the standard Retail configuration. Player releases
+use the separate Release workflow and its simplified Retail configuration.
 
-## Requirements
+Each upstream push to `master` or `CI-test` builds its tip and attaches the
+following pair to the existing [Database Artifacts prerelease](https://github.com/ATTWoWAddon/AllTheThings/releases/tag/db-artifacts).
 
-- Python 3.8 or newer
-- Internet access to the public GitHub repository
+- `db-sha1-<full commit ID>.zip` contains the files inside `db/`.
+- `db-sha1-<full commit ID>.sha256` lists the SHA-256 digest of every file.
 
-GitHub CLI is optional. When it is already authenticated, the script can use a
-matching Actions bundle as a fallback while a public release is missing. Normal
-syncing does not need GitHub CLI or a GitHub login.
+The same two files are available for seven days as the Actions artifact
+`db-bundle-sha1-<full commit ID>`. Pull requests produce a test bundle.
+A missing or delayed artifact leaves the current DB available. Retry later or
+use `--source repo`. Once the workflow is on `master`, maintainers can use
+**Actions → Parser Distribution → Run workflow** on `master` with `target_sha`
+to rebuild a specific reachable commit that uses the supported Parser layout.
+Older commits between push tips may need this step. Published assets are keyed
+by the full commit ID. A retry verifies existing assets before adding a missing
+file from the pair.
 
-## Manual use
+## Optional checkout hook
 
-From the repository root on macOS or Linux:
+Run `git config core.hooksPath .githooks` once per clone to enable automatic
+sync after checkout. If the clone already has custom hooks, integrate
+`.githooks/run-db-sync` into that setup. Git for Windows provides the hook
+shell. The hook prefers `py -3` on Windows and otherwise looks for Python 3.
 
-```sh
-.contrib/db-sync/sync-db.sh
-```
-
-From Command Prompt on Windows:
-
-```bat
-.contrib\db-sync\sync-db.cmd
-```
-
-The script queries the public release on `origin`, then `upstream`, and finally
-the canonical `ATTWoWAddon/AllTheThings` repository. Use `--repo OWNER/REPO` to
-query a specific fork first. `ATT_DB_REPOSITORY=OWNER/REPO` provides the same
-override for hooks and other unattended use.
-
-The script refuses to overwrite local `db` changes. `--force` is available for
-an intentional replacement.
-
-## Optional automatic use
-
-Enable the repository hooks once per clone:
-
-```sh
-git config core.hooksPath .githooks
-```
-
-The same `git config` command works in Terminal, Command Prompt, and Git Bash.
-On Windows, Git for Windows supplies Bash for the hooks. The hook prefers the
-Windows `py -3` launcher, then falls back to `python3` or `python` as available.
-
-The optional `post-checkout` hook attempts a sync after checkout. After a
-pull, merge, or rebase, run the manual command to sync the resulting commit.
-When an asset is delayed, a download fails, or local files have changed,
+After a pull, merge, or rebase, run the manual command to sync the resulting
+commit. When an asset is delayed, a download fails, or local files have changed,
 the hook reports the problem and lets checkout finish. You can retry manually.
-
-Setting `core.hooksPath` replaces the default `.git/hooks` location. If the
-clone already has custom hooks, merge `run-db-sync` into that hook setup instead
-of changing `core.hooksPath`.
