@@ -81,6 +81,8 @@ def main():
     print(summary, flush=True)
     if drift:
         print('\n'.join(drift), flush=True)
+        if 'release' in channels:
+            raise AssertionError('Published DB must match the tracked Git snapshot')
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as stream:
             print(summary, file=stream)
