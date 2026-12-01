@@ -1736,39 +1736,17 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 					15327,	-- Wicked Throwing Dagger
 				}},
 				groups = {
-					i(7087, {	-- Pattern: Crimson Silk Cloak (RECIPE!)
-						isLimited = true,
-					}),
-					i(6401, {	-- Pattern: Dark Silk Shirt (RECIPE!)
-						isLimited = true,
-					}),
-					i(14630, {	-- Pattern: Enchanter's Cowl (RECIPE!)
-						isLimited = true,
-					}),
-					i(4609, {	-- Recipe: Barbecued Buzzard Wing (RECIPE!)
-						isLimited = true,
-					}),
-					i(3734, {	-- Recipe: Big Bear Steak (RECIPE!)
-						isLimited = true,
-					}),
-					i(12229, {	-- Recipe: Hot Wolf Ribs (RECIPE!)
-						isLimited = true,
-					}),
-					i(12227, {	-- Recipe: Lean Wolf Steak (RECIPE!)
-						isLimited = true,
-					}),
-					i(12233, {	-- Recipe: Mystery Stew (RECIPE!)
-						isLimited = true,
-					}),
-					i(13310, {	-- Schematic: Accurate Scope (RECIPE!)
-						isLimited = true,
-					}),
-					i(7561, {	-- Schematic: Goblin Jumper Cables (RECIPE!)
-						isLimited = true,
-					}),
-					i(13308, {	-- Schematic: Ice Deflector (RECIPE!)
-						isLimited = true,
-					}),
+					i(7087),	-- Pattern: Crimson Silk Cloak (RECIPE!)
+					i(6401),	-- Pattern: Dark Silk Shirt (RECIPE!)
+					i(14630),	-- Pattern: Enchanter's Cowl (RECIPE!)
+					i(4609),	-- Recipe: Barbecued Buzzard Wing (RECIPE!)
+					i(3734),	-- Recipe: Big Bear Steak (RECIPE!)
+					i(12229),	-- Recipe: Hot Wolf Ribs (RECIPE!)
+					i(12227),	-- Recipe: Lean Wolf Steak (RECIPE!)
+					i(12233),	-- Recipe: Mystery Stew (RECIPE!)
+					i(13310),	-- Schematic: Accurate Scope (RECIPE!)
+					i(7561),	-- Schematic: Goblin Jumper Cables (RECIPE!)
+					i(13308),	-- Schematic: Ice Deflector (RECIPE!)
 				},
 			}),
 			n(12245, {	-- Vendor-Tron 1000
