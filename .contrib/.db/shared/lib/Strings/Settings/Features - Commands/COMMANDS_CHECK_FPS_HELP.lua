@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Allows scanning all sourced FPs to find Flight Masters which have no NPC linked to them.",
 		de = "Durchsucht alle erfassten Flugpunkte nach Flugmeistern, mit denen kein NPC verknüpft ist.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Permite escanear todas las rutas de vuelo con fuente para encontrar maestros de vuelo que no tienen ningún PNJ vinculado.",	-- TODO: verify it.
+		mx = "Permite escanear todas las rutas de vuelo con fuente para encontrar maestros de vuelo que no tienen ningún PNJ vinculado.",	-- TODO: verify it.
 		fr = "Analyse tous les points de vol référencés pour trouver les maîtres de vol sans PNJ associé.",	-- TODO: verify it.
 		it = "Analizza tutti i punti di volo registrati per trovare i maestri di volo senza un PNG collegato.",	-- TODO: verify it.
 		pt = "Permite verificar todos os pontos de voo com fonte para encontrar Mestres de Voo sem nenhum PNJ vinculado.",	-- TODO: verify it.

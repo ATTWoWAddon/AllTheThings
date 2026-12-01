@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click this button to toggle debug mode to show everything regardless of filters!",
 		de = "Klicke auf diese Schaltfläche, um den Debug Modus umzuschalten und unabhängig von Filtern alles anzuzeigen!",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "¡Haz clic en este botón para alternar el Modo Depuración y mostrar todo sin importar los filtros!",	-- TODO: verify it.
+		mx = "¡Haz click en este botón para alternar el Modo Debug y mostrar todo sin importar los filtros!",	-- TODO: verify it.
 		fr = "Cliquez sur ce bouton pour activer/désactiver le mode Débogage et tout afficher, quels que soient les filtres !",	-- TODO: verify it.
 		it = "Clicca su questo pulsante per attivare/disattivare la modalità debug e mostrare tutto indipendentemente dai filtri!",	-- TODO: verify it.
 		ko = "필터와 관계없이 모든 것을 표시하는 디버그 모드를 켜거나 끄려면 이 버튼을 클릭하세요!",	-- TODO: verify it.

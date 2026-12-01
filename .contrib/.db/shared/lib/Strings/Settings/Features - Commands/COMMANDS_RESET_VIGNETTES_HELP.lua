@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Allows resetting the Vignette cache such that Vignettes can be reported again in chat",
 		de = "Setzt den Vignetten-Cache zurück, damit Vignetten erneut im Chat gemeldet werden können",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Permite reiniciar la caché de viñetas para que las viñetas puedan volver a notificarse en el chat",	-- TODO: verify it.
+		mx = "Permite reiniciar la caché de viñetas para que las viñetas puedan volver a notificarse en el chat",	-- TODO: verify it.
 		fr = "Réinitialise le cache des vignettes pour qu'elles puissent de nouveau être signalées dans la discussion",	-- TODO: verify it.
 		it = "Reimposta la cache delle vignette così che possano essere segnalate di nuovo in chat",	-- TODO: verify it.
 		pt = "Permite redefinir o cache de Vinhetas para que as Vinhetas possam ser relatadas novamente no chat",	-- TODO: verify it.

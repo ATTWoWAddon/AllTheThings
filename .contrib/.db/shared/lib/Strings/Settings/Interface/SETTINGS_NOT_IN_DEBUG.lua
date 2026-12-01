@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This can't be changed in Debug Mode.",
 		de = "Dies kann im Debug Modus nicht geändert werden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Esto no se puede cambiar en Modo Depuración.",	-- TODO: verify it.
+		mx = "Esto no se puede cambiar en Modo Debug.",	-- TODO: verify it.
 		fr = "Ceci ne peut pas être modifié en mode Débogage.",	-- TODO: verify it.
 		it = "Non può essere modificato in modalità debug.",	-- TODO: verify it.
 		pt = "Isto não pode ser alterado no Modo de Depuração.",	-- TODO: verify it.

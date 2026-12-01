@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The font of ATT windows. If one of your addons includes LibSharedMedia, you can choose its fonts as well.",
 		de = "Die Schriftart der ATT Fenster. Enthält eines deiner Addons LibSharedMedia, kannst du auch dessen Schriftarten wählen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "La fuente de las ventanas de ATT. Si uno de tus addons incluye LibSharedMedia, también puedes elegir sus fuentes.",	-- TODO: verify it.
+		mx = "La fuente de las ventanas de ATT. Si uno de tus addons incluye LibSharedMedia, también puedes elegir sus fuentes.",	-- TODO: verify it.
 		fr = "La police des fenêtres d'ATT. Si l'un de vos addons inclut LibSharedMedia, vous pouvez aussi choisir ses polices.",	-- TODO: verify it.
 		it = "Il carattere delle finestre di ATT. Se uno dei tuoi addon include LibSharedMedia, puoi scegliere anche i suoi caratteri.",	-- TODO: verify it.
 		pt = "A fonte das janelas do ATT. Se algum dos seus addons incluir LibSharedMedia, você também pode escolher as fontes dele.",	-- TODO: verify it.

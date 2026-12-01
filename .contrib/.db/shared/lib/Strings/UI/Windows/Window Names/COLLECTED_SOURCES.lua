@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Collected Sources",
 		de = "Gesammelte Quellen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Fuentes adquiridas",	-- TODO: verify it.
+		mx = "Orígenes coleccionados",	-- TODO: verify it.
 		fr = "Sources collectées",	-- TODO: verify it.
 		it = "Fonti raccolte",	-- TODO: verify it.
 		ko = "수집한 출처",	-- TODO: verify it.

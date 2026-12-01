@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Presets",
 		de = "Voreinstellungen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Preajustes",	-- TODO: verify it.
+		mx = "Preajustes",	-- TODO: verify it.
 		fr = "Préréglages",	-- TODO: verify it.
 		it = "Preimpostazioni",	-- TODO: verify it.
 		pt = "Predefinições",	-- TODO: verify it.

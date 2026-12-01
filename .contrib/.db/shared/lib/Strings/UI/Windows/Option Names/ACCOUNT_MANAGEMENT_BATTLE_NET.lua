@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Enable Battle.net",
 		de = "Battle.net aktivieren",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Activar Battle.net",	-- TODO: verify it.
+		mx = "Activar Battle.net",	-- TODO: verify it.
 		fr = "Activer Battle.net",	-- TODO: verify it.
 		it = "Attiva Battle.net",	-- TODO: verify it.
 		ko = "Battle.net 사용",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "\n \nThe following fields will be merged:\n ",
 		de = "\n \nFolgende Felder werden zusammengeführt:\n ",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "\n \nSe fusionarán los siguientes campos:\n ",	-- TODO: verify it.
+		mx = "\n \nSe fusionarán los siguientes campos:\n ",	-- TODO: verify it.
 		fr = "\n \nLes champs suivants seront fusionnés :\n ",	-- TODO: verify it.
 		it = "\n \nVerranno uniti i seguenti campi:\n ",	-- TODO: verify it.
 		ko = "\n \n다음 항목이 병합됩니다:\n ",	-- TODO: verify it.

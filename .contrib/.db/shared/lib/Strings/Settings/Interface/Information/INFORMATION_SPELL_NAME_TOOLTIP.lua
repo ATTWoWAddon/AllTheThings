@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Shows the name of the spell next to its Spell ID.",
 		de = "Zeigt den Namen des Zaubers neben seiner Zauber-ID an.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Muestra el nombre del hechizo junto a su ID de hechizo.",	-- TODO: verify it.
+		mx = "Muestra el nombre del hechizo junto a su ID de hechizo.",	-- TODO: verify it.
 		fr = "Affiche le nom du sort à côté de son ID de sort.",	-- TODO: verify it.
 		it = "Mostra il nome dell'incantesimo accanto al suo ID incantesimo.",	-- TODO: verify it.
 		pt = "Mostra o nome do feitiço ao lado do seu ID de Feitiço.",	-- TODO: verify it.

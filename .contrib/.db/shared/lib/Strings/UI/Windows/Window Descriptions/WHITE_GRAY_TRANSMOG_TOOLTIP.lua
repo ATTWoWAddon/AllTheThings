@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Lists white and gray appearance sources ATT treats as collectible for your game version and tracking settings.",
 		de = "Listet weiße und graue Vorlagenquellen auf, die ATT für deine Spielversion und Verfolgungseinstellungen als sammelbar behandelt.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Lista las fuentes de apariencias blancas y grises que ATT trata como coleccionables según tu versión del juego y tus ajustes de seguimiento.",	-- TODO: verify it.
+		mx = "Lista los orígenes de apariencias blancas y grises que ATT trata como coleccionables según tu versión del juego y tus opciones de seguimiento.",	-- TODO: verify it.
 		fr = "Liste les sources d'apparences blanches et grises qu'ATT considère comme collectionnables selon votre version du jeu et vos paramètres de suivi.",	-- TODO: verify it.
 		it = "Elenca le fonti di aspetti bianche e grigie che ATT considera collezionabili per la tua versione del gioco e le impostazioni di tracciamento.",	-- TODO: verify it.
 		ko = "게임 버전과 추적 설정에 따라 ATT가 수집 가능으로 취급하는 흰색 및 회색 형상 출처를 표시합니다.",	-- TODO: verify it.

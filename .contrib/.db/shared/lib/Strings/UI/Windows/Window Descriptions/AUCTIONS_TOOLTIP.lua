@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This is a debug window for all of the auction data that was returned. Turn on 'Account Mode' to show items usable on any character on your account!",
 		de = "Dies ist ein Debug-Fenster für alle erhaltenen Auktionsdaten. Den „Account Modus“ aktivieren, um Gegenstände anzuzeigen, die jeder Charakter deines Accounts verwenden kann!",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Esta es una ventana de depuración con todos los datos de subastas recibidos. ¡Activa el 'Modo Cuenta' para mostrar objetos utilizables por cualquier personaje de tu cuenta!",	-- TODO: verify it.
+		mx = "Esta es una ventana de depuración con todos los datos de subastas recibidos. ¡Activa el 'Modo Cuenta' para mostrar objetos utilizables por cualquier personaje de tu cuenta!",	-- TODO: verify it.
 		fr = "Ceci est une fenêtre de débogage pour toutes les données d'enchères reçues. Activez le « Mode Compte » pour afficher les objets utilisables par n'importe quel personnage de votre compte !",	-- TODO: verify it.
 		it = "Questa è una finestra di debug per tutti i dati delle aste ricevuti. Attiva la \"Modalità Account\" per mostrare gli oggetti utilizzabili da qualsiasi personaggio del tuo account!",	-- TODO: verify it.
 		ko = "반환된 모든 경매 데이터를 위한 디버그 창입니다. '계정 모드'를 켜면 계정의 모든 캐릭터가 사용할 수 있는 아이템이 표시됩니다!",	-- TODO: verify it.

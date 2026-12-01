@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Flat",
 		de = "Flach",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Plana",	-- TODO: verify it.
+		mx = "Plana",	-- TODO: verify it.
 		fr = "Plate",	-- TODO: verify it.
 		it = "Piatta",	-- TODO: verify it.
 		pt = "Plana",	-- TODO: verify it.

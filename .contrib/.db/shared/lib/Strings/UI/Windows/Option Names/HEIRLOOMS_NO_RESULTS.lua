@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "No heirlooms found.",
 		de = "Keine Erbstücke gefunden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "No se encontraron reliquias.",	-- TODO: verify it.
+		mx = "No se encontraron reliquias.",	-- TODO: verify it.
 		fr = "Aucun objet en héritage trouvé.",	-- TODO: verify it.
 		it = "Nessun cimelio trovato.",	-- TODO: verify it.
 		ko = "계승품을 찾을 수 없습니다.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click this button to check for missing achievements.\n\nWARNING: This is going to be REALLY SLOW!!",
 		de = "Klicke auf diese Schaltfläche, um nach fehlenden Erfolgen zu suchen.\n\nWARNUNG: Das wird WIRKLICH LANGSAM!!",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic en este botón para buscar logros que faltan.\n\nAVISO: ¡¡Esto va a ser MUY LENTO!!",	-- TODO: verify it.
+		mx = "Haz click en este botón para buscar logros que faltan.\n\nADVERTENCIA: ¡¡Esto va a ser MUY LENTO!!",	-- TODO: verify it.
 		fr = "Cliquez sur ce bouton pour rechercher les hauts faits manquants.\n\nATTENTION : ce sera VRAIMENT LENT !!",	-- TODO: verify it.
 		it = "Clicca su questo pulsante per cercare le imprese mancanti.\n\nATTENZIONE: sarà DAVVERO LENTO!!",	-- TODO: verify it.
 		ko = "누락된 업적을 확인하려면 이 버튼을 클릭하세요.\n\n경고: 정말 매우 느립니다!!",	-- TODO: verify it.

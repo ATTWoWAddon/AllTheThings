@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Refresh Collections",
 		de = "Sammlungen aktualisieren",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Refrescar colecciones",	-- TODO: verify it.
+		mx = "Actualizar colecciones",	-- TODO: verify it.
 		fr = "Actualiser les collections",	-- TODO: verify it.
 		it = "Aggiorna collezioni",	-- TODO: verify it.
 		pt = "Atualizar Coleções",	-- TODO: verify it.

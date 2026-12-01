@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Off",
 		de = "Aus",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Desactivado",	-- TODO: verify it.
+		mx = "Desactivado",	-- TODO: verify it.
 		fr = "Désactivé",	-- TODO: verify it.
 		it = "Disattivato",	-- TODO: verify it.
 		pt = "Desligado",	-- TODO: verify it.

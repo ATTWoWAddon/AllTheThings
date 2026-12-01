@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Completed & Collected",
 		de = "Erledigt & Gesammelt",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Completado y recolectado",	-- TODO: verify it.
+		mx = "Completado y coleccionado",	-- TODO: verify it.
 		fr = "Terminé et collectionné",	-- TODO: verify it.
 		it = "Completato e raccolto",	-- TODO: verify it.
 		pt = "Concluídos e Coletados",	-- TODO: verify it.

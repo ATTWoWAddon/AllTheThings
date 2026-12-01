@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Move Up",
 		de = "Nach oben",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Subir",	-- TODO: verify it.
+		mx = "Subir",	-- TODO: verify it.
 		fr = "Monter",	-- TODO: verify it.
 		it = "Sposta su",	-- TODO: verify it.
 		pt = "Mover para Cima",	-- TODO: verify it.

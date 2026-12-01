@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Legacy",
 		de = "Veraltet",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Antiguo",	-- TODO: verify it.
+		mx = "Antiguo",	-- TODO: verify it.
 		fr = "Ancien",	-- TODO: verify it.
 		it = "Obsoleto",	-- TODO: verify it.
 		ko = "구버전",	-- TODO: verify it.

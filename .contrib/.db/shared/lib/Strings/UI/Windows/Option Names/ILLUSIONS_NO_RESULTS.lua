@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "No illusions found.",
 		de = "Keine Illusionen gefunden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "No se encontraron ilusiones.",	-- TODO: verify it.
+		mx = "No se encontraron ilusiones.",	-- TODO: verify it.
 		fr = "Aucune illusion trouvée.",	-- TODO: verify it.
 		it = "Nessuna illusione trovata.",	-- TODO: verify it.
 		ko = "환영을 찾을 수 없습니다.",	-- TODO: verify it.

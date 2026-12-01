@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Restore your own look from before you chose a preset.",
 		de = "Stellt deinen eigenen Look von vor der Wahl einer Voreinstellung wieder her.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Restaura tu propio aspecto de antes de elegir un preajuste.",	-- TODO: verify it.
+		mx = "Restaura tu propio aspecto de antes de elegir un preajuste.",	-- TODO: verify it.
 		fr = "Restaure votre propre style d'avant le choix d'un préréglage.",	-- TODO: verify it.
 		it = "Ripristina il tuo stile precedente alla scelta di una preimpostazione.",	-- TODO: verify it.
 		pt = "Restaura o seu visual de antes de escolher uma predefinição.",	-- TODO: verify it.

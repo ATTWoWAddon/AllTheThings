@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Mount Collected",
 		de = "Reittier gesammelt",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Montura coleccionada",	-- TODO: verify it.
+		mx = "Montura coleccionada",	-- TODO: verify it.
 		fr = "Monture collectée",	-- TODO: verify it.
 		it = "Cavalcatura collezionata",	-- TODO: verify it.
 		pt = "Montaria Coletada",	-- TODO: verify it.

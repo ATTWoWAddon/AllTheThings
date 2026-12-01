@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Race ID",
 		de = "Volk-ID",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "ID de raza",	-- TODO: verify it.
+		mx = "ID de raza",	-- TODO: verify it.
 		fr = "ID de race",	-- TODO: verify it.
 		it = "ID razza",	-- TODO: verify it.
 		pt = "ID da Raça",	-- TODO: verify it.

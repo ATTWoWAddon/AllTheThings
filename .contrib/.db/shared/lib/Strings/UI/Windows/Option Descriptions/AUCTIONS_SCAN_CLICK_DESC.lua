@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click this button to perform a full scan of the auction house. This information will appear within this window and clear out the existing data.",
 		de = "Klicke auf diese Schaltfläche, um das Auktionshaus vollständig zu scannen. Die Informationen erscheinen in diesem Fenster und ersetzen die vorhandenen Daten.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic en este botón para hacer un escaneo completo de la casa de subastas. Esta información aparecerá en esta ventana y borrará los datos existentes.",	-- TODO: verify it.
+		mx = "Haz click en este botón para hacer un escaneo completo de la casa de subastas. Esta información aparecerá en esta ventana y borrará los datos existentes.",	-- TODO: verify it.
 		fr = "Cliquez sur ce bouton pour effectuer une analyse complète de l'hôtel des ventes. Les informations apparaîtront dans cette fenêtre et remplaceront les données existantes.",	-- TODO: verify it.
 		it = "Clicca su questo pulsante per eseguire una scansione completa della casa d'aste. Le informazioni appariranno in questa finestra e sostituiranno i dati esistenti.",	-- TODO: verify it.
 		ko = "경매장 전체 검색을 수행하려면 이 버튼을 클릭하세요. 이 정보는 이 창에 표시되며 기존 데이터를 지웁니다.",	-- TODO: verify it.

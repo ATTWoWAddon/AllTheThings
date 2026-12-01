@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click here to create a group and then immediately leave it. This will port you to the nearest graveyard after 1 minute.",
 		de = "Klicke hier, um eine Gruppe zu erstellen und sie sofort wieder zu verlassen. Dadurch wirst du nach 1 Minute zum nächsten Friedhof teleportiert.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic aquí para crear un grupo y abandonarlo inmediatamente. Esto te teletransportará al cementerio más cercano después de 1 minuto.",	-- TODO: verify it.
+		mx = "Haz clic aquí para crear un grupo y abandonarlo inmediatamente. Esto te teletransportará al cementerio más cercano después de 1 minuto.",	-- TODO: verify it.
 		fr = "Cliquez ici pour créer un groupe puis le quitter immédiatement. Vous serez téléporté au cimetière le plus proche au bout d'une minute.",	-- TODO: verify it.
 		it = "Clicca qui per creare un gruppo e abbandonarlo subito. Verrai teletrasportato al cimitero più vicino dopo 1 minuto.",	-- TODO: verify it.
 		ko = "파티를 만든 뒤 바로 탈퇴하려면 여기를 클릭하세요. 1분 후 가장 가까운 무덤으로 이동합니다.",	-- TODO: verify it.

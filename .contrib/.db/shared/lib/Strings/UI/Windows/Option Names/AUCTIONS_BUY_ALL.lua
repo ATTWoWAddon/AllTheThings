@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Buy All",
 		de = "Alle kaufen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Comprar todo",	-- TODO: verify it.
+		mx = "Comprar todo",	-- TODO: verify it.
 		fr = "Tout acheter",	-- TODO: verify it.
 		it = "Compra tutto",	-- TODO: verify it.
 		ko = "모두 구매",	-- TODO: verify it.

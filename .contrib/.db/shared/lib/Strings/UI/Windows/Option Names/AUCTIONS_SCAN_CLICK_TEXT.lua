@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click to run a Full Scan",
 		de = "Klicken für einen vollständigen Scan",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic para hacer un escaneo completo",	-- TODO: verify it.
+		mx = "Haz clic para hacer un escaneo completo",	-- TODO: verify it.
 		fr = "Cliquez pour lancer une analyse complète",	-- TODO: verify it.
 		it = "Clicca per avviare una scansione completa",	-- TODO: verify it.
 		ko = "클릭하여 전체 검색 실행",	-- TODO: verify it.

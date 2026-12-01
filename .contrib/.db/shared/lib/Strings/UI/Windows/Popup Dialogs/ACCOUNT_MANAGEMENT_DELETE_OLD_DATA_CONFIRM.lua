@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Would you also like to delete the old character data?\n\nNOTE: Any cached quest IDs that you have only completed on %s will be lost. You have been warned.",
 		de = "Sollen auch die alten Charakterdaten gelöscht werden?\n\nHINWEIS: Zwischengespeicherte Quest-IDs, die nur auf %s abgeschlossen wurden, gehen verloren. Du wurdest gewarnt.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "¿Quieres borrar también los datos antiguos del personaje?\n\nNOTA: Se perderán los IDs de misiones en caché que solo hayas completado con %s. Quedas advertido.",	-- TODO: verify it.
+		mx = "¿Quieres borrar también los datos antiguos del personaje?\n\nNOTA: Se perderán los IDs de misiones en caché que solo hayas completado con %s. Quedas advertido.",	-- TODO: verify it.
 		fr = "Voulez-vous aussi supprimer les anciennes données du personnage ?\n\nREMARQUE : les ID de quêtes en cache que vous avez terminées uniquement sur %s seront perdus. Vous êtes prévenu.",	-- TODO: verify it.
 		it = "Vuoi eliminare anche i vecchi dati del personaggio?\n\nNOTA: gli ID delle missioni in cache completate solo su %s andranno persi. Sei stato avvisato.",	-- TODO: verify it.
 		ko = "이전 캐릭터 데이터도 삭제하시겠습니까?\n\n참고: %s에서만 완료한 캐시된 퀘스트 ID는 모두 사라집니다. 경고했습니다.",	-- TODO: verify it.

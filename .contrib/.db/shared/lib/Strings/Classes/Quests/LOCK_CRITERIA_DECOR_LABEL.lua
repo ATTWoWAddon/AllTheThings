@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Known Decor",
 		de = "Bekannte Dekoration",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: ms = "",
+		es = "Decoración conocida",	-- TODO: verify it.
+		mx = "Decoración conocida",	-- TODO: verify it.
 		fr = "Décoration connue",	-- TODO: verify it.
 		it = "Decorazione conosciuta",	-- TODO: verify it.
 		pt = "Decoração Conhecida",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Sample Zone",
 		de = "Beispielzone",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Zona de ejemplo",	-- TODO: verify it.
+		mx = "Zona de ejemplo",	-- TODO: verify it.
 		fr = "Zone d'exemple",	-- TODO: verify it.
 		it = "Zona di esempio",	-- TODO: verify it.
 		pt = "Zona de Exemplo",	-- TODO: verify it.

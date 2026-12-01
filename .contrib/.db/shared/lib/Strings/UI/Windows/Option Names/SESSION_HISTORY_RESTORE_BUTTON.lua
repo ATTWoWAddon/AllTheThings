@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Restore Button %s",
 		de = "Wiederherstellen-Schaltfläche %s",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Botón de restauración %s",	-- TODO: verify it.
+		mx = "Botón de restauración %s",	-- TODO: verify it.
 		fr = "Bouton de restauration %s",	-- TODO: verify it.
 		it = "Pulsante di ripristino %s",	-- TODO: verify it.
 		ko = "복원 버튼 %s",	-- TODO: verify it.

@@ -7,8 +7,8 @@ createLocalizationString({
 	text = {
 		en = "First Crafts",
 		de = "Erstmalige Herstellungen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Primeras creaciones",	-- TODO: verify it.
+		mx = "Primeras creaciones",	-- TODO: verify it.
 		fr = "Premières fabrications",	-- TODO: verify it.
 		it = "Prime creazioni",	-- TODO: verify it.
 		pt = "Primeiras Criações",	-- TODO: verify it.

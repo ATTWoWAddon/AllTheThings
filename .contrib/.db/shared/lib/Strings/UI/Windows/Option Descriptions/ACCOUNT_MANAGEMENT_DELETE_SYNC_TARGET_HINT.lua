@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Right Click to Delete this Sync Target",
 		de = "Rechtsklick zum Löschen dieses Synchronisierungsziels",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Botón derecho para eliminar este destino de sincronización",	-- TODO: verify it.
+		mx = "Click derecho para eliminar este destino de sincronización",	-- TODO: verify it.
 		fr = "Clic droit pour supprimer cette cible de synchronisation",	-- TODO: verify it.
 		it = "Clic destro per eliminare questo obiettivo di sincronizzazione",	-- TODO: verify it.
 		ko = "오른쪽 클릭하여 이 동기화 대상 삭제",	-- TODO: verify it.

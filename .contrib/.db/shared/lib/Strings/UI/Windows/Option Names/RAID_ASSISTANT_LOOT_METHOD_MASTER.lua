@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Master Loot",
 		de = "Plündermeister",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Maestro despojador",	-- TODO: verify it.
+		mx = "Maestro despojador",	-- TODO: verify it.
 		fr = "Responsable du butin",	-- TODO: verify it.
 		it = "Capo del bottino",	-- TODO: verify it.
 		ko = "담당자 획득",	-- TODO: verify it.

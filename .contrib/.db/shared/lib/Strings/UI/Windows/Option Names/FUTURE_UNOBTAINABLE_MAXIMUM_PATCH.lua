@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Maximum Patch",
 		de = "Maximaler Patch",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Parche máximo",	-- TODO: verify it.
+		mx = "Parche máximo",	-- TODO: verify it.
 		fr = "Patch maximum",	-- TODO: verify it.
 		it = "Patch massima",	-- TODO: verify it.
 		ko = "최대 패치",	-- TODO: verify it.

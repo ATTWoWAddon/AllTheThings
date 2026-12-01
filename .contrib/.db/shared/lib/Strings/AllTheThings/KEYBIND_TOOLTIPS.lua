@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Tooltip Information",
 		de = "Tooltip-Informationen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Información de la descripción emergente",	-- TODO: verify it.
+		mx = "Información de la descripción emergente",	-- TODO: verify it.
 		fr = "Informations des infobulles",	-- TODO: verify it.
 		it = "Informazioni tooltip",	-- TODO: verify it.
 		pt = "Informações da Dica",	-- TODO: verify it.

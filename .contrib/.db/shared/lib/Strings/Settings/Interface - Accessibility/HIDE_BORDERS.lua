@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Hide Borders",
 		de = "Rahmen ausblenden",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Ocultar bordes",	-- TODO: verify it.
+		mx = "Ocultar bordes",	-- TODO: verify it.
 		fr = "Masquer les bordures",	-- TODO: verify it.
 		it = "Nascondi bordi",	-- TODO: verify it.
 		pt = "Ocultar bordas",	-- TODO: verify it.
@@ -23,8 +23,8 @@ createLocalizationString({
 	text = {
 		en = "Whether ATT Windows should not have Borders and adjust internal padding/alignment to compensate",
 		de = "Ob ATT-Fenster keine Rahmen haben und Innenabstände/Ausrichtung entsprechend anpassen sollen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Indica si las ventanas de ATT deben mostrarse sin bordes, ajustando el espaciado y la alineación internos para compensar",	-- TODO: verify it.
+		mx = "Indica si las ventanas de ATT deben mostrarse sin bordes, ajustando el espaciado y la alineación internos para compensar",	-- TODO: verify it.
 		fr = "Indique si les fenêtres d'ATT doivent être sans bordures, avec un espacement et un alignement internes ajustés en conséquence",	-- TODO: verify it.
 		it = "Indica se le finestre di ATT non devono avere bordi, adattando spaziatura e allineamento interni di conseguenza",	-- TODO: verify it.
 		pt = "Define se as janelas do ATT devem ficar sem bordas, ajustando o espaçamento e o alinhamento internos para compensar",	-- TODO: verify it.

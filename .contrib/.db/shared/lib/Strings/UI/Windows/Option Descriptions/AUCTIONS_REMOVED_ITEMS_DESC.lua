@@ -12,8 +12,8 @@ createLocalizationString({
 	text = {
 		en = "All items that were removed from game that you could probably still collect for a... nominal fee.\n\nAlso if you have found something here, feel free to post about it on the ATT Discord's " .. discordChannel .. " channel! I'm sure some folks might want to find these.",
 		de = "Alle aus dem Spiel entfernten Gegenstände, die du wahrscheinlich noch für eine... geringe Gebühr sammeln kannst.\n\nWenn du hier etwas gefunden hast, poste es gern im " .. discordChannel .. "-Kanal des ATT-Discords! Sicher wollen einige Leute diese finden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Todos los objetos retirados del juego que probablemente aún puedes coleccionar por una... módica suma.\n\nSi encuentras algo aquí, ¡no dudes en publicarlo en el canal " .. discordChannel .. " del Discord de ATT! Seguro que a alguien le interesa encontrarlos.",	-- TODO: verify it.
+		mx = "Todos los objetos retirados del juego que probablemente aún puedes coleccionar por una... módica suma.\n\nSi encuentras algo aquí, ¡no dudes en publicarlo en el canal " .. discordChannel .. " del Discord de ATT! Seguro que a alguien le interesa encontrarlos.",	-- TODO: verify it.
 		fr = "Tous les objets retirés du jeu que vous pouvez sans doute encore collectionner pour une... modique somme.\n\nSi vous trouvez quelque chose ici, n'hésitez pas à le signaler sur le Discord d'ATT dans le salon " .. discordChannel .. " ! Certains voudront sûrement les trouver.",	-- TODO: verify it.
 		it = "Tutti gli oggetti rimossi dal gioco che probabilmente puoi ancora collezionare per un... modico prezzo.\n\nSe trovi qualcosa qui, segnalalo pure sul Discord di ATT nel canale " .. discordChannel .. "! Di sicuro qualcuno vorrà trovarli.",	-- TODO: verify it.
 		ko = "게임에서 삭제되었지만 아마도... 약간의 수수료로 아직 수집할 수 있는 모든 아이템입니다.\n\n여기서 무언가를 찾았다면 ATT 디스코드의 " .. discordChannel .. " 채널에 자유롭게 올려 주세요! 분명 찾고 싶어 하는 사람이 있을 거예요.",	-- TODO: verify it.

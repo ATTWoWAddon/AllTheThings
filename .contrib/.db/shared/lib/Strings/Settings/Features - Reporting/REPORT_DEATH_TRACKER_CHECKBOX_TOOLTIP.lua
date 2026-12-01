@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Enable this option if you want to see the Death Tracker in the Main List.",
 		de = "Aktiviere diese Option, um den Todeszähler in der Hauptliste zu sehen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Activa esta opción si quieres ver el contador de muertes en la Lista Principal.",	-- TODO: verify it.
+		mx = "Activa esta opción si quieres ver el contador de muertes en la Lista Principal.",	-- TODO: verify it.
 		fr = "Activer cette option si vous souhaitez voir le compteur de morts dans la liste principale.",	-- TODO: verify it.
 		it = "Attiva questa opzione se vuoi vedere il contatore delle morti nella Lista principale.",	-- TODO: verify it.
 		pt = "Ative esta opção se quiser ver o Rastreador de Mortes na Lista Principal.",	-- TODO: verify it.

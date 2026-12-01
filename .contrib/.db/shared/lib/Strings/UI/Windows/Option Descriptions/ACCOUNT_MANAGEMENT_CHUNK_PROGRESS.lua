@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "%s / %s Chunks",
 		de = "%s / %s Teile",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "%s / %s fragmentos",	-- TODO: verify it.
+		mx = "%s / %s fragmentos",	-- TODO: verify it.
 		fr = "%s / %s fragments",	-- TODO: verify it.
 		it = "%s / %s blocchi",	-- TODO: verify it.
 		ko = "%s / %s 블록",	-- TODO: verify it.

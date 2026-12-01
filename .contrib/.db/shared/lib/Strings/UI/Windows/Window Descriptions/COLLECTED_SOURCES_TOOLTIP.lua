@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This window shows you all of the collected sources (according to Blizzard) tracked by ATT. Go get 'em!",
 		de = "Dieses Fenster zeigt alle von ATT verfolgten gesammelten Quellen (laut Blizzard). Los, holt sie euch!",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Esta ventana muestra todas las fuentes adquiridas (según Blizzard) que sigue ATT. ¡Ve a por ellas!",	-- TODO: verify it.
+		mx = "Esta ventana muestra todos los orígenes coleccionados (según Blizzard) que sigue ATT. ¡Ve a buscarlos!",	-- TODO: verify it.
 		fr = "Cette fenêtre affiche toutes les sources collectées (selon Blizzard) suivies par ATT. À vous de jouer !",	-- TODO: verify it.
 		it = "Questa finestra mostra tutte le fonti raccolte (secondo Blizzard) tracciate da ATT. Vai a prenderle!",	-- TODO: verify it.
 		ko = "이 창에는 ATT가 추적하는 (블리자드 기준) 수집한 모든 출처가 표시됩니다. 가서 해치우세요!",	-- TODO: verify it.

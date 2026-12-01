@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Smaller text and tighter rows, to fit more on your screen.",
 		de = "Kleinerer Text und engere Zeilen, damit mehr auf den Bildschirm passt.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Texto más pequeño y filas más juntas, para que quepa más en tu pantalla.",	-- TODO: verify it.
+		mx = "Texto más pequeño y filas más juntas, para que quepa más en tu pantalla.",	-- TODO: verify it.
 		fr = "Texte plus petit et lignes plus serrées, pour en afficher davantage à l'écran.",	-- TODO: verify it.
 		it = "Testo più piccolo e righe più strette, per far stare più cose sullo schermo.",	-- TODO: verify it.
 		pt = "Texto menor e linhas mais juntas, para caber mais na tela.",	-- TODO: verify it.

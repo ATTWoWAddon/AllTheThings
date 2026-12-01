@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Unique Data for this character only. Do not remove this character if you don't want to lose these things.",
 		de = "Einzigartige Daten nur für diesen Charakter. Diesen Charakter nicht entfernen, wenn diese Dinge nicht verloren gehen sollen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Datos únicos solo de este personaje. No elimines este personaje si no quieres perder estas cosas.",	-- TODO: verify it.
+		mx = "Datos únicos solo de este personaje. No elimines este personaje si no quieres perder estas cosas.",	-- TODO: verify it.
 		fr = "Données uniques à ce personnage. Ne supprimez pas ce personnage si vous ne voulez pas perdre ces éléments.",	-- TODO: verify it.
 		it = "Dati unici solo per questo personaggio. Non rimuovere questo personaggio se non vuoi perdere questi elementi.",	-- TODO: verify it.
 		ko = "이 캐릭터만의 고유 데이터입니다. 이 데이터를 잃고 싶지 않다면 이 캐릭터를 삭제하지 마세요.",	-- TODO: verify it.

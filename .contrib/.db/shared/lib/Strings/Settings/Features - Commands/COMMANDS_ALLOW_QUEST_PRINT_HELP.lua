@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Example : /att allow-quest-print 12345\nWill allow Quest 12345 flagging to be reported in chat",
 		de = "Beispiel: /att allow-quest-print 12345\nMeldet das Markieren von Quest 12345 im Chat",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Ejemplo: /att allow-quest-print 12345\nPermitirá que se notifique en el chat el marcado de la misión 12345",	-- TODO: verify it.
+		mx = "Ejemplo: /att allow-quest-print 12345\nPermitirá que se notifique en el chat el marcado de la misión 12345",	-- TODO: verify it.
 		fr = "Exemple : /att allow-quest-print 12345\nSignale dans la discussion le marquage de la quête 12345",	-- TODO: verify it.
 		it = "Esempio: /att allow-quest-print 12345\nSegnala in chat il contrassegno della missione 12345",	-- TODO: verify it.
 		pt = "Exemplo : /att allow-quest-print 12345\nPermitirá que a marcação da Missão 12345 seja relatada no chat",	-- TODO: verify it.

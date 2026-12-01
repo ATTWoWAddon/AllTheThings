@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The shape of the borders of ATT windows.",
 		de = "Die Form der Rahmen der ATT Fenster.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "La forma de los bordes de las ventanas de ATT.",	-- TODO: verify it.
+		mx = "La forma de los bordes de las ventanas de ATT.",	-- TODO: verify it.
 		fr = "La forme des bords des fenêtres d'ATT.",	-- TODO: verify it.
 		it = "La forma dei bordi delle finestre di ATT.",	-- TODO: verify it.
 		pt = "O formato das bordas das janelas do ATT.",	-- TODO: verify it.

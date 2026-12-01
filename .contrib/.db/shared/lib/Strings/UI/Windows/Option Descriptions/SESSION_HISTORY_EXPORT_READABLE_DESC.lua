@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click this to export all of the data in readable string format.",
 		de = "Hier klicken, um alle Daten in lesbarem Format zu exportieren.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic aquí para exportar todos los datos en formato de texto legible.",	-- TODO: verify it.
+		mx = "Haz clic aquí para exportar todos los datos en formato de texto legible.",	-- TODO: verify it.
 		fr = "Cliquez ici pour exporter toutes les données dans un format lisible.",	-- TODO: verify it.
 		it = "Clicca qui per esportare tutti i dati in formato leggibile.",	-- TODO: verify it.
 		ko = "모든 데이터를 읽기 쉬운 문자열 형식으로 내보내려면 클릭하세요.",	-- TODO: verify it.

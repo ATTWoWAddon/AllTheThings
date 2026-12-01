@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This list shows you all of the achievements that you can collect.",
 		de = "Diese Liste zeigt alle Erfolge, die du sammeln kannst.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Esta lista muestra todos los logros que puedes coleccionar.",	-- TODO: verify it.
+		mx = "Esta lista muestra todos los logros que puedes coleccionar.",	-- TODO: verify it.
 		fr = "Cette liste affiche tous les hauts faits que vous pouvez obtenir.",	-- TODO: verify it.
 		it = "Questa lista mostra tutte le imprese che puoi ottenere.",	-- TODO: verify it.
 		ko = "이 목록에는 수집할 수 있는 모든 업적이 표시됩니다.",	-- TODO: verify it.

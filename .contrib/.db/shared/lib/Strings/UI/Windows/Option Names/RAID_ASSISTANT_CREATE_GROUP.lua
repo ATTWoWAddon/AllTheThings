@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Create a Group",
 		de = "Gruppe erstellen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Crear un grupo",	-- TODO: verify it.
+		mx = "Crear un grupo",	-- TODO: verify it.
 		fr = "Créer un groupe",	-- TODO: verify it.
 		it = "Crea un gruppo",	-- TODO: verify it.
 		ko = "파티 만들기",	-- TODO: verify it.

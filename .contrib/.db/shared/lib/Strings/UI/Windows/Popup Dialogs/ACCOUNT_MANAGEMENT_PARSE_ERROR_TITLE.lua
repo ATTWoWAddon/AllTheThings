@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "A parsing error occurred during the sync process.",
 		de = "Beim Synchronisieren ist ein Analysefehler aufgetreten.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Se produjo un error de análisis durante la sincronización.",	-- TODO: verify it.
+		mx = "Se produjo un error de análisis durante la sincronización.",	-- TODO: verify it.
 		fr = "Une erreur d'analyse s'est produite pendant la synchronisation.",	-- TODO: verify it.
 		it = "Si è verificato un errore di analisi durante la sincronizzazione.",	-- TODO: verify it.
 		ko = "동기화 과정에서 구문 분석 오류가 발생했습니다.",	-- TODO: verify it.

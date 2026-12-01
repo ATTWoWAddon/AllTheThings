@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Removed From Game",
 		de = "Aus dem Spiel entfernt",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Eliminado del juego",	-- TODO: verify it.
+		mx = "Removido del juego",	-- TODO: verify it.
 		fr = "Retiré du jeu",	-- TODO: verify it.
 		it = "Rimosso dal gioco",	-- TODO: verify it.
 		ko = "게임에서 삭제됨",	-- TODO: verify it.

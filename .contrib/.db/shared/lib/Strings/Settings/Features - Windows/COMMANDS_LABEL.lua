@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Commands:",
 		de = "Befehle:",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Comandos:",	-- TODO: verify it.
+		mx = "Comandos:",	-- TODO: verify it.
 		fr = "Commandes :",	-- TODO: verify it.
 		it = "Comandi:",	-- TODO: verify it.
 		pt = "Comandos:",	-- TODO: verify it.

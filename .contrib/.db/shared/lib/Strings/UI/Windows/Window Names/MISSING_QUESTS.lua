@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Missing Quests",
 		de = "Fehlende Quests",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Misiones que faltan",	-- TODO: verify it.
+		mx = "Misiones que faltan",	-- TODO: verify it.
 		fr = "Quêtes manquantes",	-- TODO: verify it.
 		it = "Missioni mancanti",	-- TODO: verify it.
 		ko = "누락된 퀘스트",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Enable this option if you want to see only obtainable shared appearances.",
 		de = "Aktiviere diese Option, um nur erhältliche geteilte Vorlagen zu sehen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Activa esta opción si quieres ver solo las apariencias compartidas conseguibles.",	-- TODO: verify it.
+		mx = "Activa esta opción si quieres ver solo las apariencias compartidas obtenibles.",	-- TODO: verify it.
 		fr = "Activez cette option si vous voulez voir uniquement les apparences partagées obtenables.",	-- TODO: verify it.
 		it = "Attiva questa opzione se vuoi vedere solo gli aspetti condivisi ottenibili.",	-- TODO: verify it.
 		pt = "Ative esta opção se quiser ver apenas aparências compartilhadas que podem ser obtidas.",	-- TODO: verify it.

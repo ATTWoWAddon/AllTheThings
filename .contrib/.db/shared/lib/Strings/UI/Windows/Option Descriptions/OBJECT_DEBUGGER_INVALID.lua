@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Invalid",
 		de = "Ungültig",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "No válido",	-- TODO: verify it.
+		mx = "No válido",	-- TODO: verify it.
 		fr = "Invalide",	-- TODO: verify it.
 		it = "Non valido",	-- TODO: verify it.
 		ko = "잘못됨",	-- TODO: verify it.

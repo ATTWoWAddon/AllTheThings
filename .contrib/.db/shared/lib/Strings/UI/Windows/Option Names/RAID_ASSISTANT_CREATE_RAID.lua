@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Create a Raid",
 		de = "Schlachtzug erstellen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Crear una banda",	-- TODO: verify it.
+		mx = "Crear una banda",	-- TODO: verify it.
 		fr = "Créer un raid",	-- TODO: verify it.
 		it = "Crea un'incursione",	-- TODO: verify it.
 		ko = "공격대 만들기",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Tradeskills",
 		de = "Berufe",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Profesiones",	-- TODO: verify it.
+		mx = "Profesiones",	-- TODO: verify it.
 		fr = "Métiers",	-- TODO: verify it.
 		it = "Professioni",	-- TODO: verify it.
 		ko = "전문 기술",	-- TODO: verify it.

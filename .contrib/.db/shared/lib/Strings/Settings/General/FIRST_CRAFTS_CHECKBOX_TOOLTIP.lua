@@ -7,8 +7,8 @@ createLocalizationString({
 	text = {
 		en = "Enable this option to track first craft completion.",
 		de = "Aktiviere diese Option, um erstmalige Herstellungen zu verfolgen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Activa esta opción para rastrear el completado de primeras creaciones.",	-- TODO: verify it.
+		mx = "Activa esta opción para rastrear el completado de primeras creaciones.",	-- TODO: verify it.
 		fr = "Activez cette option pour suivre les premières fabrications.",	-- TODO: verify it.
 		it = "Attiva questa opzione per tracciare le prime creazioni.",	-- TODO: verify it.
 		pt = "Ative esta opção para acompanhar a conclusão de primeiras criações.",	-- TODO: verify it.

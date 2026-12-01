@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Enable this option to list a creature's Zone Drops directly in its tooltip instead of under a 'Zone Drop' header.",
 		de = "Aktiviere diese Option, um die Zonenbeute einer Kreatur direkt in ihrem Tooltip aufzulisten statt unter einer Überschrift 'Zonenbeute'.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Activa esta opción para mostrar el botín de zona de una criatura directamente en su descripción emergente, en lugar de bajo un encabezado 'Botín de zona'.",	-- TODO: verify it.
+		mx = "Activa esta opción para mostrar el botín de zona de una criatura directamente en su descripción emergente, en lugar de bajo un encabezado 'Botín de zona'.",	-- TODO: verify it.
 		fr = "Activez cette option pour lister les butins de zone d'une créature directement dans son infobulle au lieu de les placer sous un en-tête 'Butin de zone'.",	-- TODO: verify it.
 		it = "Attiva questa opzione per elencare i bottini della zona di una creatura direttamente nel suo tooltip invece che sotto un'intestazione 'Bottino della zona'.",	-- TODO: verify it.
 		pt = "Ative esta opção para listar os Saques da Zona de uma criatura diretamente na dica, em vez de sob um cabeçalho 'Saque da Zona'.",	-- TODO: verify it.

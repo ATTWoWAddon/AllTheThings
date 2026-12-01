@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Season of Discovery",
 		de = "Saison der Entdeckungen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Temporada de descubrimiento",	-- TODO: verify it.
+		mx = "Temporada de descubrimiento",	-- TODO: verify it.
 		fr = "Saison de la découverte",	-- TODO: verify it.
 		it = "Stagione della Scoperta",	-- TODO: verify it.
 		ko = "발견의 시즌",	-- TODO: verify it.

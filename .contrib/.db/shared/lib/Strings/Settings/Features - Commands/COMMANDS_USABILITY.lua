@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Usability",
 		de = "Benutzerfreundlichkeit",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Usabilidad",	-- TODO: verify it.
+		mx = "Usabilidad",	-- TODO: verify it.
 		fr = "Ergonomie",	-- TODO: verify it.
 		it = "Usabilità",	-- TODO: verify it.
 		pt = "Usabilidade",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Set whether or not to adjust the indent for rows based on the non-header row with the lowest indent.\n\nDefault: True",
 		de = "Legt fest, ob der Einzug der Zeilen anhand der Nicht-Überschriftszeile mit dem geringsten Einzug angepasst wird.\n\nStandard: Ein",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Define si se ajusta la sangría de las filas según la fila sin encabezado con menor sangría.\n\nPor defecto: Activado",	-- TODO: verify it.
+		mx = "Define si se ajusta la sangría de las filas según la fila sin encabezado con menor sangría.\n\nPor defecto: Activado",	-- TODO: verify it.
 		fr = "Définit si l'indentation des lignes est ajustée en fonction de la ligne (hors en-têtes) ayant la plus petite indentation.\n\nDéfaut : Activé",	-- TODO: verify it.
 		it = "Imposta se regolare il rientro delle righe in base alla riga non di intestazione con il rientro minore.\n\nPredefinito: Attivo",	-- TODO: verify it.
 		pt = "Define se o recuo das linhas deve ser ajustado com base na linha (que não seja cabeçalho) com o menor recuo.\n\nPadrão: Ativado",	-- TODO: verify it.

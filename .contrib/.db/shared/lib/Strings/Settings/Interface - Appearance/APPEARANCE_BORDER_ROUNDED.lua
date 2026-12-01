@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Rounded",
 		de = "Abgerundet",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Redondeado",	-- TODO: verify it.
+		mx = "Redondeado",	-- TODO: verify it.
 		fr = "Arrondi",	-- TODO: verify it.
 		it = "Arrotondato",	-- TODO: verify it.
 		pt = "Arredondada",	-- TODO: verify it.

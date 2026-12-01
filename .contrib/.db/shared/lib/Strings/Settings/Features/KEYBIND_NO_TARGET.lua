@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Target or point at an NPC first.",
 		de = "Zuerst einen NSC anvisieren oder mit der Maus darauf zeigen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Selecciona o señala primero a un PNJ.",	-- TODO: verify it.
+		mx = "Selecciona o señala primero a un PNJ.",	-- TODO: verify it.
 		fr = "Ciblez ou survolez d'abord un PNJ.",	-- TODO: verify it.
 		it = "Seleziona o punta prima un PNG.",	-- TODO: verify it.
 		pt = "Primeiro selecione ou aponte para um PNJ.",	-- TODO: verify it.

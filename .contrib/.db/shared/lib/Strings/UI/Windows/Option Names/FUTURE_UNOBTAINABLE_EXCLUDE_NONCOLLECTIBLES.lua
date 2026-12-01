@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Exclude Non-Collectibles",
 		de = "Nicht sammelbare ausschließen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Excluir no coleccionables",	-- TODO: verify it.
+		mx = "Excluir no coleccionables",	-- TODO: verify it.
 		fr = "Exclure les non-collectionnables",	-- TODO: verify it.
 		it = "Escludi non collezionabili",	-- TODO: verify it.
 		ko = "수집 불가 항목 제외",	-- TODO: verify it.

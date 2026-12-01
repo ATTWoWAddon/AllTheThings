@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Heirlooms",
 		de = "Erbstücke",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Reliquias",	-- TODO: verify it.
+		mx = "Reliquias",	-- TODO: verify it.
 		fr = "Objets en héritage",	-- TODO: verify it.
 		it = "Cimeli",	-- TODO: verify it.
 		ko = "계승품",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Show / Hide",
 		de = "Anzeigen / Ausblenden",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Mostrar / Ocultar",	-- TODO: verify it.
+		mx = "Mostrar / Ocultar",	-- TODO: verify it.
 		fr = "Afficher / masquer",	-- TODO: verify it.
 		it = "Mostra / nascondi",	-- TODO: verify it.
 		pt = "Mostrar / Ocultar",	-- TODO: verify it.

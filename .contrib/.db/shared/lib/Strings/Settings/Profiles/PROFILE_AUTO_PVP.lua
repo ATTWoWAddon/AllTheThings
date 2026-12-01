@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "PvP",
 		de = "PvP",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "JcJ",	-- TODO: verify it.
+		mx = "JcJ",	-- TODO: verify it.
 		fr = "JcJ",	-- TODO: verify it.
 		it = "PvP",	-- TODO: verify it.
 		pt = "JxJ",	-- TODO: verify it.

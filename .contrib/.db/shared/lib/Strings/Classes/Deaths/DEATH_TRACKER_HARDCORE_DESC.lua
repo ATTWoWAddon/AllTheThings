@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The ATT Gods must be sated. Go forth and attempt to level, mortal!\n\n 'Live! Die! Try Again!'\n",
 		de = "Die ATT-Götter müssen besänftigt werden. Zieh los und versuche zu leveln, Sterblicher!\n\n 'Leben! Sterben! Nochmal versuchen!'\n",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Hay que saciar a los Dioses de ATT. ¡Ve y trata de subir de nivel, mortal!\n\n '¡Vive! ¡Muere! ¡Inténtalo de nuevo!'\n",	-- TODO: verify it.
+		mx = "Hay que saciar a los Dioses de ATT. ¡Ve y trata de subir de nivel, mortal!\n\n '¡Vive! ¡Muere! ¡Inténtalo de nuevo!'\n",	-- TODO: verify it.
 		fr = "Les dieux d’ATT doivent être rassasiés. Allez, mortel, tentez de monter de niveau !\n\n 'Vivre ! Mourir ! Réessayer !'\n",	-- TODO: verify it.
 		it = "Gli Dei di ATT devono essere saziati. Va' e prova a salire di livello, mortale!\n\n 'Vivi! Muori! Riprova!'\n",	-- TODO: verify it.
 		ko = "ATT의 신들을 만족시켜야 합니다. 나아가 레벨을 올려 보아라, 필멸자여!\n\n '살아라! 죽어라! 다시 도전하라!'\n",	-- TODO: verify it.

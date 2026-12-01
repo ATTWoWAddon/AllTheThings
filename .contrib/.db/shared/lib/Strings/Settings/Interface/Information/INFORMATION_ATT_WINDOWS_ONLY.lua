@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Only shown in the tooltips of ATT windows.",
 		de = "Wird nur in den Tooltips von ATT-Fenstern angezeigt.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Solo se muestra en las descripciones emergentes de las ventanas de ATT.",	-- TODO: verify it.
+		mx = "Solo se muestra en las descripciones emergentes de las ventanas de ATT.",	-- TODO: verify it.
 		fr = "Affiché uniquement dans les infobulles des fenêtres d'ATT.",	-- TODO: verify it.
 		it = "Mostrato solo nei tooltip delle finestre di ATT.",	-- TODO: verify it.
 		pt = "Exibido apenas nas dicas das janelas do ATT.",	-- TODO: verify it.

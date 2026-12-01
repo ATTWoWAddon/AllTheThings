@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "No window is chosen for Window %d. Choose one on the Keybindings page of the ATT settings.",
 		de = "Für Fenster %d ist kein Fenster ausgewählt. Wählt eins auf der Seite Tastenbelegung in den ATT-Einstellungen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "No hay ninguna ventana elegida para la Ventana %d. Elige una en la página Atajos de teclado de los ajustes de ATT.",	-- TODO: verify it.
+		mx = "No hay ninguna ventana elegida para la Ventana %d. Elige una en la página Atajos de teclado de la configuración de ATT.",	-- TODO: verify it.
 		fr = "Aucune fenêtre n'est choisie pour Fenêtre %d. Choisissez-en une sur la page Raccourcis des paramètres d'ATT.",	-- TODO: verify it.
 		it = "Nessuna finestra scelta per Finestra %d. Scegline una nella pagina Tasti delle impostazioni di ATT.",	-- TODO: verify it.
 		pt = "Nenhuma janela foi escolhida para Janela %d. Escolha uma na página Atalhos das configurações do ATT.",	-- TODO: verify it.

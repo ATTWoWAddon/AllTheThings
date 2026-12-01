@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "You changed this from the default.\n\nClick to reset it.",
 		de = "Du hast dies gegenüber dem Standard geändert.\n\nKlicken, um es zurückzusetzen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Has cambiado esto respecto al valor por defecto.\n\nHaz clic para restablecerlo.",	-- TODO: verify it.
+		mx = "Cambiaste esto respecto al valor predeterminado.\n\nHaz click para restablecerlo.",	-- TODO: verify it.
 		fr = "Vous avez modifié ce paramètre par rapport à la valeur par défaut.\n\nCliquez pour le réinitialiser.",	-- TODO: verify it.
 		it = "Hai modificato questa impostazione rispetto al valore predefinito.\n\nClicca per ripristinarla.",	-- TODO: verify it.
 		pt = "Você alterou isto em relação ao padrão.\n\nClique para redefinir.",	-- TODO: verify it.

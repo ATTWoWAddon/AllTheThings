@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Item Filter",
 		de = "Gegenstandsfilter",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Filtro de objetos",	-- TODO: verify it.
+		mx = "Filtro de objetos",	-- TODO: verify it.
 		fr = "Filtre d'objets",	-- TODO: verify it.
 		it = "Filtro oggetti",	-- TODO: verify it.
 		ko = "아이템 필터",	-- TODO: verify it.

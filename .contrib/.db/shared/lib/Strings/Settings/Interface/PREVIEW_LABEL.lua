@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Preview",
 		de = "Vorschau",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Vista previa",	-- TODO: verify it.
+		mx = "Vista previa",	-- TODO: verify it.
 		fr = "Aperçu",	-- TODO: verify it.
 		it = "Anteprima",	-- TODO: verify it.
 		pt = "Pré-visualização",	-- TODO: verify it.

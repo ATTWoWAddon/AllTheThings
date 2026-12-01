@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Example : /att ignore-quest-print 12345\nWill ignore Quest 12345 flagging from being reported in chat",
 		de = "Beispiel: /att ignore-quest-print 12345\nMeldet das Markieren von Quest 12345 nicht mehr im Chat",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Ejemplo: /att ignore-quest-print 12345\nIgnorará el marcado de la misión 12345 para que no se notifique en el chat",	-- TODO: verify it.
+		mx = "Ejemplo: /att ignore-quest-print 12345\nIgnorará el marcado de la misión 12345 para que no se notifique en el chat",	-- TODO: verify it.
 		fr = "Exemple : /att ignore-quest-print 12345\nNe signale plus dans la discussion le marquage de la quête 12345",	-- TODO: verify it.
 		it = "Esempio: /att ignore-quest-print 12345\nNon segnala più in chat il contrassegno della missione 12345",	-- TODO: verify it.
 		pt = "Exemplo : /att ignore-quest-print 12345\nIgnorará a marcação da Missão 12345, que não será relatada no chat",	-- TODO: verify it.

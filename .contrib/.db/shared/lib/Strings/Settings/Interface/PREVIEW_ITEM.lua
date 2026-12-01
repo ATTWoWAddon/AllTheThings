@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Sample Item",
 		de = "Beispielgegenstand",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Objeto de ejemplo",	-- TODO: verify it.
+		mx = "Objeto de ejemplo",	-- TODO: verify it.
 		fr = "Objet d'exemple",	-- TODO: verify it.
 		it = "Oggetto di esempio",	-- TODO: verify it.
 		pt = "Item de Exemplo",	-- TODO: verify it.

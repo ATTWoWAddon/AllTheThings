@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Allows exporting the data of an active window using a specified Style.",
 		de = "Ermöglicht den Export der Daten eines aktiven Fensters in einem festgelegten Stil.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Permite exportar los datos de una ventana activa con un estilo determinado.",	-- TODO: verify it.
+		mx = "Permite exportar los datos de una ventana activa con un estilo determinado.",	-- TODO: verify it.
 		fr = "Permet d'exporter les données d'une fenêtre active dans un style donné.",	-- TODO: verify it.
 		it = "Permette di esportare i dati di una finestra attiva usando uno stile specifico.",	-- TODO: verify it.
 		ko = "지정한 스타일로 활성 창의 데이터를 내보낼 수 있습니다.",	-- TODO: verify it.

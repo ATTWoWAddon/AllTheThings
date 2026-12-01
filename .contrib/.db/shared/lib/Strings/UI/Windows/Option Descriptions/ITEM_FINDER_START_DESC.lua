@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click this to start the search.",
 		de = "Klicke hier, um die Suche zu starten.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic aquí para iniciar la búsqueda.",	-- TODO: verify it.
+		mx = "Haz clic aquí para iniciar la búsqueda.",	-- TODO: verify it.
 		fr = "Cliquez ici pour lancer la recherche.",	-- TODO: verify it.
 		it = "Clicca qui per avviare la ricerca.",	-- TODO: verify it.
 		ko = "검색을 시작하려면 클릭하세요.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Each player has an independent chance at looting an item useful for their class...\n\n... Or useless things like rings.",
 		de = "Jeder Spieler hat eine unabhängige Chance, einen für seine Klasse nützlichen Gegenstand zu erbeuten...\n\n... oder nutzlose Dinge wie Ringe.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Cada jugador tiene una probabilidad independiente de obtener un objeto útil para su clase...\n\n... O cosas inútiles como anillos.",	-- TODO: verify it.
+		mx = "Cada jugador tiene una probabilidad independiente de obtener un objeto útil para su clase...\n\n... O cosas inútiles como anillos.",	-- TODO: verify it.
 		fr = "Chaque joueur a une chance indépendante d'obtenir un objet utile pour sa classe...\n\n... ou des choses inutiles comme des anneaux.",	-- TODO: verify it.
 		it = "Ogni giocatore ha una probabilità indipendente di ottenere un oggetto utile per la sua classe...\n\n... o cose inutili come gli anelli.",	-- TODO: verify it.
 		ko = "각 플레이어가 자기 직업에 유용한 아이템을 독립적으로 획득할 기회를 얻습니다...\n\n... 아니면 반지 같은 쓸모없는 것을요.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click here to attempt to create a group.\n\nNOTE: This will invite a fake character and you can use this to force teleport out of dungeons when used in conjunction with the Leave Group option.",
 		de = "Klicke hier, um zu versuchen, eine Gruppe zu erstellen.\n\nHINWEIS: Dabei wird ein nicht existierender Charakter eingeladen. In Kombination mit der Option 'Gruppe verlassen' kannst du dich so aus Dungeons teleportieren lassen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic aquí para intentar crear un grupo.\n\nNOTA: Esto invitará a un personaje falso y puedes usarlo para forzar la salida de las mazmorras si lo combinas con la opción Abandonar grupo.",	-- TODO: verify it.
+		mx = "Haz clic aquí para intentar crear un grupo.\n\nNOTA: Esto invitará a un personaje falso y puedes usarlo para forzar la salida de los calabozos si lo combinas con la opción Abandonar grupo.",	-- TODO: verify it.
 		fr = "Cliquez ici pour tenter de créer un groupe.\n\nREMARQUE : cela invitera un personnage fictif. Combiné à l'option Quitter le groupe, vous pouvez ainsi forcer une téléportation hors des donjons.",	-- TODO: verify it.
 		it = "Clicca qui per tentare di creare un gruppo.\n\nNOTA: verrà invitato un personaggio fittizio. Insieme all'opzione Abbandona gruppo, puoi usarlo per forzare il teletrasporto fuori dalle spedizioni.",	-- TODO: verify it.
 		ko = "파티를 만들어 보려면 여기를 클릭하세요.\n\n참고: 가짜 캐릭터를 초대하며, 파티 탈퇴 옵션과 함께 사용하면 던전 밖으로 강제 순간이동할 수 있습니다.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Credits",
 		de = "Mitwirkende",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Créditos",	-- TODO: verify it.
+		mx = "Créditos",	-- TODO: verify it.
 		fr = "Crédits",	-- TODO: verify it.
 		it = "Riconoscimenti",	-- TODO: verify it.
 		pt = "Créditos",	-- TODO: verify it.

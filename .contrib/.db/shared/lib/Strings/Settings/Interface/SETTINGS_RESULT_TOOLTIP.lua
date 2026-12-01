@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click to open it.\nShift-click to copy a command which opens it.",
 		de = "Klicken, um es zu öffnen.\nUmschalt-Klick, um einen Befehl zu kopieren, der es öffnet.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic para abrirlo.\nMayús-clic para copiar un comando que lo abre.",	-- TODO: verify it.
+		mx = "Haz click para abrirlo.\nShift-click para copiar un comando que lo abre.",	-- TODO: verify it.
 		fr = "Cliquez pour l'ouvrir.\nMaj-clic pour copier une commande qui l'ouvre.",	-- TODO: verify it.
 		it = "Clicca per aprirlo.\nMaiusc-clic per copiare un comando che lo apre.",	-- TODO: verify it.
 		pt = "Clique para abrir.\nShift + clique para copiar um comando que o abre.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Maximum Price",
 		de = "Höchstpreis",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Precio máximo",	-- TODO: verify it.
+		mx = "Precio máximo",	-- TODO: verify it.
 		fr = "Prix maximum",	-- TODO: verify it.
 		it = "Prezzo massimo",	-- TODO: verify it.
 		ko = "최고 가격",	-- TODO: verify it.

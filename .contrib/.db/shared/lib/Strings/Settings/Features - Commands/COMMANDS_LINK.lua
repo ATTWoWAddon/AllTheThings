@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Opens a window for whatever you link, such as an item or a quest, or for one of the IDs above.",
 		de = "Öffnet ein Fenster für alles, was Ihr verlinkt, etwa einen Gegenstand oder eine Quest, oder für eine der IDs oben.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Abre una ventana para lo que enlaces, como un objeto o una misión, o para uno de los ID de arriba.",	-- TODO: verify it.
+		mx = "Abre una ventana para lo que enlaces, como un objeto o una misión, o para uno de los ID de arriba.",	-- TODO: verify it.
 		fr = "Ouvre une fenêtre pour tout ce que vous liez, comme un objet ou une quête, ou pour l'un des ID ci-dessus.",	-- TODO: verify it.
 		it = "Apre una finestra per qualsiasi cosa colleghi, come un oggetto o una missione, o per uno degli ID qui sopra.",	-- TODO: verify it.
 		pt = "Abre uma janela para o que você vincular, como um item ou uma missão, ou para um dos IDs acima.",	-- TODO: verify it.

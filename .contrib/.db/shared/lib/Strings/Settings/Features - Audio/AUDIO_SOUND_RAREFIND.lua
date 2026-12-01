@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Rare Found",
 		de = "Rarer Gegner gefunden",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Raro encontrado",	-- TODO: verify it.
+		mx = "Raro encontrado",	-- TODO: verify it.
 		fr = "Rare trouvé",	-- TODO: verify it.
 		it = "Raro trovato",	-- TODO: verify it.
 		pt = "Raro Encontrado",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Only Obtainable",
 		de = "Nur erhältliche",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Solo conseguibles",	-- TODO: verify it.
+		mx = "Solo obtenibles",	-- TODO: verify it.
 		fr = "Seulement obtenables",	-- TODO: verify it.
 		it = "Solo ottenibili",	-- TODO: verify it.
 		pt = "Apenas Obtíveis",	-- TODO: verify it.

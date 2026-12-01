@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The color behind the first row of ATT windows. Raise the opacity to make it visible.",
 		de = "Die Farbe hinter der ersten Zeile von ATT-Fenstern. Erhöhe die Deckkraft, um sie sichtbar zu machen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El color detrás de la primera fila de las ventanas de ATT. Sube la opacidad para hacerlo visible.",	-- TODO: verify it.
+		mx = "El color detrás de la primera fila de las ventanas de ATT. Sube la opacidad para hacerlo visible.",	-- TODO: verify it.
 		fr = "La couleur derrière la première ligne des fenêtres d'ATT. Augmentez l'opacité pour la rendre visible.",	-- TODO: verify it.
 		it = "Il colore dietro la prima riga delle finestre di ATT. Aumenta l'opacità per renderlo visibile.",	-- TODO: verify it.
 		pt = "A cor atrás da primeira linha das janelas do ATT. Aumente a opacidade para torná-la visível.",	-- TODO: verify it.

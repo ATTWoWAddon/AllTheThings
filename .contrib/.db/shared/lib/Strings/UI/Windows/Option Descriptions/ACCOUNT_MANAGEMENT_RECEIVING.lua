@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Receiving: ",
 		de = "Empfange: ",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Recibiendo: ",	-- TODO: verify it.
+		mx = "Recibiendo: ",	-- TODO: verify it.
 		fr = "Réception : ",	-- TODO: verify it.
 		it = "Ricezione: ",	-- TODO: verify it.
 		ko = "수신 중: ",	-- TODO: verify it.

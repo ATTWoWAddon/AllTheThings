@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "No next profile to switch to.",
 		de = "Kein nächstes Profil zum Wechseln vorhanden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "No hay un perfil siguiente al que cambiar.",	-- TODO: verify it.
+		mx = "No hay un perfil siguiente al que cambiar.",	-- TODO: verify it.
 		fr = "Aucun profil suivant vers lequel basculer.",	-- TODO: verify it.
 		it = "Nessun profilo successivo a cui passare.",	-- TODO: verify it.
 		pt = "Não há próximo perfil para trocar.",	-- TODO: verify it.

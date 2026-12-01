@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Imported the profile \"%s\".",
 		de = "Das Profil \"%s\" wurde importiert.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Perfil \"%s\" importado.",	-- TODO: verify it.
+		mx = "Perfil \"%s\" importado.",	-- TODO: verify it.
 		fr = "Le profil \"%s\" a été importé.",	-- TODO: verify it.
 		it = "Profilo \"%s\" importato.",	-- TODO: verify it.
 		pt = "Perfil \"%s\" importado.",	-- TODO: verify it.

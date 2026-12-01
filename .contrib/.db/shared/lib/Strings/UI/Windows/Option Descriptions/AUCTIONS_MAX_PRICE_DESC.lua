@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Press this button to change the maximum price of auctions displayed.\n\nChanging this value will filter out items that exceed this amount.",
 		de = "Klicke auf diese Schaltfläche, um den Höchstpreis der angezeigten Auktionen zu ändern.\n\nDurch Ändern dieses Werts werden Gegenstände ausgefiltert, die diesen Betrag überschreiten.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Pulsa este botón para cambiar el precio máximo de las subastas mostradas.\n\nAl cambiar este valor se filtran los objetos que superen esta cantidad.",	-- TODO: verify it.
+		mx = "Presiona este botón para cambiar el precio máximo de las subastas mostradas.\n\nAl cambiar este valor se filtran los objetos que superen esta cantidad.",	-- TODO: verify it.
 		fr = "Cliquez sur ce bouton pour modifier le prix maximum des enchères affichées.\n\nModifier cette valeur filtrera les objets qui dépassent ce montant.",	-- TODO: verify it.
 		it = "Premi questo pulsante per modificare il prezzo massimo delle aste mostrate.\n\nModificando questo valore verranno esclusi gli oggetti che superano tale importo.",	-- TODO: verify it.
 		ko = "표시되는 경매의 최고 가격을 변경하려면 이 버튼을 누르세요.\n\n이 값을 변경하면 이 금액을 초과하는 아이템은 걸러집니다.",	-- TODO: verify it.

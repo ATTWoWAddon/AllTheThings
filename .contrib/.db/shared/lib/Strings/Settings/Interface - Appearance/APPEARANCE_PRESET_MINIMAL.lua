@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Minimal",
 		de = "Minimal",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Mínimo",	-- TODO: verify it.
+		mx = "Mínimo",	-- TODO: verify it.
 		fr = "Minimal",	-- TODO: verify it.
 		it = "Minimale",	-- TODO: verify it.
 		pt = "Mínimo",	-- TODO: verify it.

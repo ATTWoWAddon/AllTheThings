@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Row Spacing",
 		de = "Zeilenabstand",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Espaciado de filas",	-- TODO: verify it.
+		mx = "Espaciado de filas",	-- TODO: verify it.
 		fr = "Espacement des lignes",	-- TODO: verify it.
 		it = "Spaziatura delle righe",	-- TODO: verify it.
 		pt = "Espaçamento das Linhas",	-- TODO: verify it.

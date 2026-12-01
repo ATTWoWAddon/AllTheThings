@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This list shows you all of the heirlooms that you can collect.",
 		de = "Diese Liste zeigt alle Erbstücke, die du sammeln kannst.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Esta lista muestra todas las reliquias que puedes coleccionar.",	-- TODO: verify it.
+		mx = "Esta lista muestra todas las reliquias que puedes coleccionar.",	-- TODO: verify it.
 		fr = "Cette liste affiche tous les objets en héritage que vous pouvez collectionner.",	-- TODO: verify it.
 		it = "Questa lista mostra tutti i cimeli che puoi collezionare.",	-- TODO: verify it.
 		ko = "이 목록에는 수집할 수 있는 모든 계승품이 표시됩니다.",	-- TODO: verify it.

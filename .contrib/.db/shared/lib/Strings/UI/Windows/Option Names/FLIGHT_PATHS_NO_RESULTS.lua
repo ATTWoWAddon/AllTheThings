@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "No flight paths found.",
 		de = "Keine Flugpunkte gefunden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "No se encontraron rutas de vuelo.",	-- TODO: verify it.
+		mx = "No se encontraron rutas de vuelo.",	-- TODO: verify it.
 		fr = "Aucun trajet aérien trouvé.",	-- TODO: verify it.
 		it = "Nessuna rotta di volo trovata.",	-- TODO: verify it.
 		ko = "비행 경로를 찾을 수 없습니다.",	-- TODO: verify it.

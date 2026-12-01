@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Main Lists",
 		de = "Hauptlisten",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Listas principales",	-- TODO: verify it.
+		mx = "Listas principales",	-- TODO: verify it.
 		fr = "Listes principales",	-- TODO: verify it.
 		it = "Liste principali",	-- TODO: verify it.
 		pt = "Listas Principais",	-- TODO: verify it.

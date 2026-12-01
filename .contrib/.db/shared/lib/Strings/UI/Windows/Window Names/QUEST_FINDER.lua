@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Quest Finder",
 		de = "Questsuche",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Buscador de misiones",	-- TODO: verify it.
+		mx = "Buscador de misiones",	-- TODO: verify it.
 		fr = "Recherche de quêtes",	-- TODO: verify it.
 		it = "Cerca missioni",	-- TODO: verify it.
 		ko = "퀘스트 찾기",	-- TODO: verify it.

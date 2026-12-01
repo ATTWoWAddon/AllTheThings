@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "All items that could be used for an achievement.",
 		de = "Alle Gegenstände, die für einen Erfolg verwendet werden können.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Todos los objetos que se podrían usar para un logro.",	-- TODO: verify it.
+		mx = "Todos los objetos que se podrían usar para un logro.",	-- TODO: verify it.
 		fr = "Tous les objets pouvant servir pour un haut fait.",	-- TODO: verify it.
 		it = "Tutti gli oggetti che possono essere usati per un'impresa.",	-- TODO: verify it.
 		ko = "업적에 사용할 수 있는 모든 아이템입니다.",	-- TODO: verify it.

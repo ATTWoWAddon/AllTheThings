@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Sample Reward %d",
 		de = "Beispielbelohnung %d",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Recompensa de ejemplo %d",	-- TODO: verify it.
+		mx = "Recompensa de ejemplo %d",	-- TODO: verify it.
 		fr = "Récompense d'exemple %d",	-- TODO: verify it.
 		it = "Ricompensa di esempio %d",	-- TODO: verify it.
 		pt = "Recompensa de Exemplo %d",	-- TODO: verify it.

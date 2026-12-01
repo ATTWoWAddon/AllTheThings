@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "All illusions that you have not collected yet are displayed here.",
 		de = "Alle Illusionen, die du noch nicht gesammelt hast, werden hier angezeigt.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Aquí se muestran todas las ilusiones que aún no has coleccionado.",	-- TODO: verify it.
+		mx = "Aquí se muestran todas las ilusiones que aún no has coleccionado.",	-- TODO: verify it.
 		fr = "Toutes les illusions que vous n'avez pas encore collectionnées sont affichées ici.",	-- TODO: verify it.
 		it = "Qui sono mostrate tutte le illusioni che non hai ancora collezionato.",	-- TODO: verify it.
 		ko = "아직 수집하지 않은 모든 환영이 여기에 표시됩니다.",	-- TODO: verify it.

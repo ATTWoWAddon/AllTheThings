@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Merge Transferred Character Data",
 		de = "Daten transferierter Charaktere zusammenführen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Fusionar datos de personaje transferido",	-- TODO: verify it.
+		mx = "Fusionar datos de personaje transferido",	-- TODO: verify it.
 		fr = "Fusionner les données d'un personnage transféré",	-- TODO: verify it.
 		it = "Unisci i dati del personaggio trasferito",	-- TODO: verify it.
 		ko = "이전된 캐릭터 데이터 병합",	-- TODO: verify it.

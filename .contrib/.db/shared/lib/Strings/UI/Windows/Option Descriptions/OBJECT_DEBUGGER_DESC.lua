@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This is a contribution debug tool. NOT intended to be used by the majority of the player base.",
 		de = "Dies ist ein Debug-Werkzeug für Mitwirkende. NICHT für den Großteil der Spieler gedacht.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Esta es una herramienta de depuración para colaboradores. NO está pensada para la mayoría de los jugadores.",	-- TODO: verify it.
+		mx = "Esta es una herramienta de depuración para colaboradores. NO está pensada para la mayoría de los jugadores.",	-- TODO: verify it.
 		fr = "Ceci est un outil de débogage pour les contributeurs. Il n'est PAS destiné à la majorité des joueurs.",	-- TODO: verify it.
 		it = "Questo è uno strumento di debug per i collaboratori. NON è pensato per la maggior parte dei giocatori.",	-- TODO: verify it.
 		ko = "기여용 디버그 도구입니다. 대부분의 플레이어가 사용하도록 만든 것이 아닙니다.",	-- TODO: verify it.

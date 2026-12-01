@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Linked Characters",
 		de = "Verknüpfte Charaktere",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Personajes vinculados",	-- TODO: verify it.
+		mx = "Personajes vinculados",	-- TODO: verify it.
 		fr = "Personnages liés",	-- TODO: verify it.
 		it = "Personaggi collegati",	-- TODO: verify it.
 		ko = "연결된 캐릭터",	-- TODO: verify it.

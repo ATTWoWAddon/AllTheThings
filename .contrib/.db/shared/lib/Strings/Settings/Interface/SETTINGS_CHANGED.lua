@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Changed Settings",
 		de = "Geänderte Einstellungen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Opciones cambiadas",	-- TODO: verify it.
+		mx = "Opciones cambiadas",	-- TODO: verify it.
 		fr = "Paramètres modifiés",	-- TODO: verify it.
 		it = "Impostazioni modificate",	-- TODO: verify it.
 		pt = "Configurações Alteradas",	-- TODO: verify it.

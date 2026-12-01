@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click this button to select a random decor based on what you're missing.",
 		de = "Klick diesen Knopf um eine zufällige Dekoration auszuwählen, die Euch noch fehlt.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic en este botón para seleccionar una decoración aleatoria basada en lo que te falta.",	-- TODO: verify it.
+		mx = "Haz click en este botón para seleccionar una decoración aleatoria basada en lo que te falta.",	-- TODO: verify it.
 		fr = "Cliquez sur ce bouton pour sélectionner une décoration aléatoire basée sur ce qu’il vous manque.",	-- TODO: verify it.
 		it = "Clicca questo pulsante per selezionare una decorazione casuale in base a ciò che ti manca.",	-- TODO: verify it.
 		pt = "Clique neste botão para selecionar uma decoração aleatória com base no que está faltando.",	-- TODO: verify it.

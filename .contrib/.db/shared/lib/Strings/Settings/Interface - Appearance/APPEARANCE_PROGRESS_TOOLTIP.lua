@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The color of progress text goes from the first color to the second one as you collect more.",
 		de = "Die Farbe des Fortschrittstexts geht von der ersten zur zweiten Farbe über, je mehr du sammelst.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El color del texto de progreso pasa del primer color al segundo a medida que coleccionas más.",	-- TODO: verify it.
+		mx = "El color del texto de progreso pasa del primer color al segundo a medida que coleccionas más.",	-- TODO: verify it.
 		fr = "La couleur du texte de progression passe de la première à la seconde couleur à mesure que vous collectionnez.",	-- TODO: verify it.
 		it = "Il colore del testo di avanzamento passa dal primo al secondo colore man mano che collezioni.",	-- TODO: verify it.
 		pt = "A cor do texto de progresso vai da primeira cor para a segunda conforme você coleta mais.",	-- TODO: verify it.

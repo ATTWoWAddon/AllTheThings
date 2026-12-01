@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Class Specific Things",
 		de = "Klassenspezifische Dinge",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Cosas específicas de clase",	-- TODO: verify it.
+		mx = "Cosas específicas de clase",	-- TODO: verify it.
 		fr = "Éléments propres aux classes",	-- TODO: verify it.
 		it = "Elementi specifici di classe",	-- TODO: verify it.
 		ko = "직업 전용 항목",	-- TODO: verify it.

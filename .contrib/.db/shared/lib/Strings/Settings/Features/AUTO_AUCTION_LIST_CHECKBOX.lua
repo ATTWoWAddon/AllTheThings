@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Automatically Open the Auction Module",
 		de = "Auktionsmodul automatisch öffnen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Abrir automáticamente el módulo de subastas",	-- TODO: verify it.
+		mx = "Abrir automáticamente el módulo de subastas",	-- TODO: verify it.
 		fr = "Ouvrir automatiquement le module Hôtel des ventes",	-- TODO: verify it.
 		it = "Apri automaticamente il modulo Casa d'aste",	-- TODO: verify it.
 		pt = "Abrir o Módulo de Leilões Automaticamente",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Sharp borders in the color of your class.",
 		de = "Scharfe Rahmen in deiner Klassenfarbe.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Bordes nítidos del color de tu clase.",	-- TODO: verify it.
+		mx = "Bordes nítidos del color de tu clase.",	-- TODO: verify it.
 		fr = "Bords nets aux couleurs de votre classe.",	-- TODO: verify it.
 		it = "Bordi netti nel colore della tua classe.",	-- TODO: verify it.
 		pt = "Bordas nítidas na cor da sua classe.",	-- TODO: verify it.

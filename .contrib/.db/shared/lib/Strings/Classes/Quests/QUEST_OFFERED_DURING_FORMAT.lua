@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Quest '%s' %s is only offered during '%s' %s. Accept it when it is offered.",
 		de = "Quest '%s' %s wird nur während '%s' %s angeboten. Nehmt sie an, wenn sie angeboten wird.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "La misión '%s' %s solo se ofrece durante '%s' %s. Acéptala cuando se ofrezca.",	-- TODO: verify it.
+		mx = "La misión '%s' %s solo se ofrece durante '%s' %s. Acéptala cuando se ofrezca.",	-- TODO: verify it.
 		fr = "La quête '%s' %s n’est proposée que pendant '%s' %s. Acceptez-la lorsqu’elle est proposée.",	-- TODO: verify it.
 		it = "La missione '%s' %s viene offerta solo durante '%s' %s. Accettala quando viene offerta.",	-- TODO: verify it.
 		pt = "A missão '%s' %s só é oferecida durante '%s' %s. Aceite-a quando ela for oferecida.",	-- TODO: verify it.

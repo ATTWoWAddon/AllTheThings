@@ -18,8 +18,8 @@ createLocalizationString({
 		-- #else
 		en = "Click here to teleport to/from your current instance when using Dungeon Group Finder.",
 		de = "Klicke hier um Euch von/zu Eurer derzeitigen Instanz zu teleportieren.\n\nIhr könnt die Mists of Pandaria Szenarien nutzen, um Euch auf diese Weise schnell aus Eurer aktuellen Instanz zu teleportieren.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic aquí para teletransportarte a/desde tu instancia actual al usar el buscador de mazmorras.",	-- TODO: verify it.
+		mx = "Haz clic aquí para teletransportarte a/desde tu instancia actual al usar el buscador de calabozos.",	-- TODO: verify it.
 		fr = "Cliquez ici pour vous téléporter vers ou depuis votre instance actuelle lorsque vous utilisez la recherche de donjons.",	-- TODO: verify it.
 		it = "Clicca qui per teletrasportarti da/verso la tua istanza attuale quando usi la ricerca delle spedizioni.",	-- TODO: verify it.
 		pt = "Clique aqui para se teleportar para/de sua instância atual ao usar o Localizador de Masmorras.",	-- TODO: verify it.

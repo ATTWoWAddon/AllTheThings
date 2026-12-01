@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "No help provided.",
 		de = "Keine Hilfe verfügbar.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "No hay ayuda disponible.",	-- TODO: verify it.
+		mx = "No hay ayuda disponible.",	-- TODO: verify it.
 		fr = "Aucune aide disponible.",	-- TODO: verify it.
 		it = "Nessun aiuto disponibile.",	-- TODO: verify it.
 		pt = "Nenhuma ajuda disponível.",	-- TODO: verify it.

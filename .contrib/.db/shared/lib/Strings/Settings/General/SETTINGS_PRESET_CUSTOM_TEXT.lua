@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Your own choice of what to track, which doesn't match any of the other Modes.",
 		de = "Deine eigene Auswahl, was verfolgt wird, die keinem der anderen Modi entspricht.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Tu propia elección de qué rastrear, que no coincide con ninguno de los otros Modos.",	-- TODO: verify it.
+		mx = "Tu propia elección de qué rastrear, que no coincide con ninguno de los otros Modos.",	-- TODO: verify it.
 		fr = "Votre propre choix de ce qu'il faut suivre, qui ne correspond à aucun des autres modes.",	-- TODO: verify it.
 		it = "La tua scelta personale di cosa tracciare, che non corrisponde a nessuna delle altre modalità.",	-- TODO: verify it.
 		pt = "Sua própria escolha do que rastrear, que não corresponde a nenhum dos outros Modos.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Rename the Selected Profile to the name in the New Profile box. Its settings and the characters which use it are kept. The Default profile can't be renamed.",
 		de = "Benennt das ausgewählte Profil in den Namen aus dem Feld Neues Profil um. Seine Einstellungen und die Charaktere, die es verwenden, bleiben erhalten. Das Standardprofil kann nicht umbenannt werden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Cambia el nombre del perfil seleccionado al de la casilla Nuevo perfil. Se conservan sus opciones y los personajes que lo usan. El perfil por defecto no se puede renombrar.",	-- TODO: verify it.
+		mx = "Cambia el nombre del perfil seleccionado al de la casilla Nuevo perfil. Se conservan sus opciones y los personajes que lo usan. No se puede cambiar el nombre del perfil predeterminado.",	-- TODO: verify it.
 		fr = "Renomme le profil sélectionné avec le nom indiqué dans le champ Nouveau profil. Ses paramètres et les personnages qui l'utilisent sont conservés. Le profil par défaut ne peut pas être renommé.",	-- TODO: verify it.
 		it = "Rinomina il profilo selezionato con il nome inserito nel campo Nuovo profilo. Le sue impostazioni e i personaggi che lo usano vengono mantenuti. Il profilo predefinito non può essere rinominato.",	-- TODO: verify it.
 		pt = "Renomeia o Perfil Selecionado com o nome da caixa Novo Perfil. Suas configurações e os personagens que o usam são mantidos. O perfil Padrão não pode ser renomeado.",	-- TODO: verify it.

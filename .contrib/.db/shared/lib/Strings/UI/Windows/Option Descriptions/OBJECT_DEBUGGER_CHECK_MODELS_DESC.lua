@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click this row to toggle model checking",
 		de = "Klicke auf diese Zeile, um die Modellprüfung umzuschalten",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic en esta fila para activar o desactivar la comprobación de modelos",	-- TODO: verify it.
+		mx = "Haz clic en esta fila para activar o desactivar la comprobación de modelos",	-- TODO: verify it.
 		fr = "Cliquez sur cette ligne pour activer/désactiver la vérification des modèles",	-- TODO: verify it.
 		it = "Clicca su questa riga per attivare/disattivare il controllo dei modelli",	-- TODO: verify it.
 		ko = "모델 확인을 켜거나 끄려면 이 줄을 클릭하세요",	-- TODO: verify it.

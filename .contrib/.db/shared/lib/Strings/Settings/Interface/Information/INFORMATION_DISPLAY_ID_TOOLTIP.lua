@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The ID of the model used to display a creature.",
 		de = "Die ID des Modells, mit dem eine Kreatur dargestellt wird.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El ID del modelo usado para mostrar una criatura.",	-- TODO: verify it.
+		mx = "El ID del modelo usado para mostrar una criatura.",	-- TODO: verify it.
 		fr = "L'ID du modèle utilisé pour afficher une créature.",	-- TODO: verify it.
 		it = "L'ID del modello usato per mostrare una creatura.",	-- TODO: verify it.
 		pt = "O ID do modelo usado para exibir uma criatura.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Shows every page and option.\n\nWithout it, only the common ones and those you changed are shown. The search always finds all of them.",
 		de = "Zeigt alle Seiten und Optionen.\n\nOhne diese Option werden nur die gängigen und die von dir geänderten angezeigt. Die Suche findet immer alle.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Muestra todas las páginas y opciones.\n\nSin esto, solo se muestran las comunes y las que has cambiado. La búsqueda siempre las encuentra todas.",	-- TODO: verify it.
+		mx = "Muestra todas las páginas y opciones.\n\nSin esto, solo se muestran las comunes y las que cambiaste. La búsqueda siempre las encuentra todas.",	-- TODO: verify it.
 		fr = "Affiche toutes les pages et options.\n\nSans cela, seules les plus courantes et celles que vous avez modifiées sont affichées. La recherche les trouve toujours toutes.",	-- TODO: verify it.
 		it = "Mostra tutte le pagine e le opzioni.\n\nSenza questa opzione vengono mostrate solo quelle comuni e quelle che hai modificato. La ricerca le trova sempre tutte.",	-- TODO: verify it.
 		pt = "Mostra todas as páginas e opções.\n\nSem isto, apenas as mais comuns e as que você alterou são exibidas. A busca sempre encontra todas.",	-- TODO: verify it.

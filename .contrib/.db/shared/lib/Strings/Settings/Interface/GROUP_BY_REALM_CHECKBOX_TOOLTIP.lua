@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Group character lists in Known By, Completed By, Owned By, and Useful For tooltip information by realm. This option can be used together with Group Characters by Faction.",
 		de = "Gruppiert die Charakterlisten in den Tooltip-Informationen 'Bekannt durch', 'Abgeschlossen von', 'Im Besitz von' und 'Nützlich für' nach Realm. Diese Option kann zusammen mit 'Charaktere nach Fraktion gruppieren' verwendet werden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Agrupa por reino las listas de personajes de Conocido por, Completado por, Poseído por y Útil para en las descripciones emergentes. Esta opción se puede combinar con Agrupar personajes por facción.",	-- TODO: verify it.
+		mx = "Agrupa por reino las listas de personajes de Conocido por, Completado por, Poseído por y Útil para en las descripciones emergentes. Esta opción se puede combinar con Agrupar personajes por facción.",	-- TODO: verify it.
 		fr = "Regroupe par royaume les listes de personnages des informations d'infobulle Connu par, Complété par, Possédé par et Utile pour. Cette option peut être utilisée avec Regrouper les personnages par faction.",	-- TODO: verify it.
 		it = "Raggruppa per reame gli elenchi dei personaggi nelle informazioni del tooltip Conosciuto da, Completato da, Posseduto da e Utile per. Questa opzione può essere usata insieme a Raggruppa personaggi per fazione.",	-- TODO: verify it.
 		pt = "Agrupa por reino as listas de personagens nas informações de dica Conhecido por, Concluído por, Possuído por e Útil para. Esta opção pode ser usada junto com Agrupar Personagens por Facção.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Linked as",
 		de = "Verknüpft als",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Conectado como",	-- TODO: verify it.
+		mx = "Conectado como",	-- TODO: verify it.
 		fr = "Lié en tant que",	-- TODO: verify it.
 		it = "Collegato come",	-- TODO: verify it.
 		ko = "연결 이름",	-- TODO: verify it.

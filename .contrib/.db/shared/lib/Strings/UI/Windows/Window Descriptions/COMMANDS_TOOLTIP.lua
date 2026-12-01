@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "List of all available ATT commands.",
 		de = "Liste aller verfügbaren ATT-Befehle.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Lista de todos los comandos de ATT disponibles.",	-- TODO: verify it.
+		mx = "Lista de todos los comandos de ATT disponibles.",	-- TODO: verify it.
 		fr = "Liste de toutes les commandes ATT disponibles.",	-- TODO: verify it.
 		it = "Elenco di tutti i comandi ATT disponibili.",	-- TODO: verify it.
 		ko = "사용 가능한 모든 ATT 명령어 목록입니다.",	-- TODO: verify it.

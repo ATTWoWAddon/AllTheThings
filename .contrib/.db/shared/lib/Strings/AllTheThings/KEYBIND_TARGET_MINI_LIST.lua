@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Mini List for Target",
 		de = "Mini Liste für Ziel",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Mini Lista del objetivo",	-- TODO: verify it.
+		mx = "Mini Lista del objetivo",	-- TODO: verify it.
 		fr = "Mini-liste de la cible",	-- TODO: verify it.
 		it = "Mini lista del bersaglio",	-- TODO: verify it.
 		pt = "Minilista do Alvo",	-- TODO: verify it.

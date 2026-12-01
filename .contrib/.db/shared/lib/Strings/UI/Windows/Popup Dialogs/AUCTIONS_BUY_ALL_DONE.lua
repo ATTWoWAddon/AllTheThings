@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Buy All finished: bought %d of %d items.",
 		de = "Alle kaufen beendet: %d von %d Gegenständen gekauft.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Comprar todo terminado: se compraron %d de %d objetos.",	-- TODO: verify it.
+		mx = "Comprar todo terminado: se compraron %d de %d objetos.",	-- TODO: verify it.
 		fr = "Achat terminé : %d objets achetés sur %d.",	-- TODO: verify it.
 		it = "Compra tutto terminato: acquistati %d oggetti su %d.",	-- TODO: verify it.
 		ko = "모두 구매 완료: 아이템 %d / %d개 구매함.",	-- TODO: verify it.

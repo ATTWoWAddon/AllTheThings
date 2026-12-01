@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "No mounts found.",
 		de = "Keine Reittiere gefunden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "No se encontraron monturas.",	-- TODO: verify it.
+		mx = "No se encontraron monturas.",	-- TODO: verify it.
 		fr = "Aucune monture trouvée.",	-- TODO: verify it.
 		it = "Nessuna cavalcatura trovata.",	-- TODO: verify it.
 		ko = "탈것을 찾을 수 없습니다.",	-- TODO: verify it.

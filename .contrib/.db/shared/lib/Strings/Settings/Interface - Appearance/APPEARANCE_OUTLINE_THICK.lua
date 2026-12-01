@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Thick",
 		de = "Dick",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Grueso",	-- TODO: verify it.
+		mx = "Grueso",	-- TODO: verify it.
 		fr = "Épais",	-- TODO: verify it.
 		it = "Spesso",	-- TODO: verify it.
 		pt = "Grosso",	-- TODO: verify it.

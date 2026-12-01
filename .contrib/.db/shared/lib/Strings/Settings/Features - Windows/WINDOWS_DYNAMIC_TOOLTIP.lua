@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Show this window as a category in the Main List.\n\nTakes effect after a UI reload.",
 		de = "Dieses Fenster als Kategorie in der Hauptliste anzeigen.\n\nWird nach einem Neuladen des Interface wirksam.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Muestra esta ventana como una categoría en la Lista Principal.\n\nSe aplica tras recargar la IU.",	-- TODO: verify it.
+		mx = "Muestra esta ventana como una categoría en la Lista Principal.\n\nSe aplica tras recargar la IU.",	-- TODO: verify it.
 		fr = "Afficher cette fenêtre comme catégorie dans la liste principale.\n\nPrend effet après un rechargement de l'interface.",	-- TODO: verify it.
 		it = "Mostra questa finestra come categoria nella Lista principale.\n\nHa effetto dopo un ricaricamento dell'interfaccia.",	-- TODO: verify it.
 		pt = "Mostra esta janela como uma categoria na Lista Principal.\n\nEntra em vigor após recarregar a interface.",	-- TODO: verify it.

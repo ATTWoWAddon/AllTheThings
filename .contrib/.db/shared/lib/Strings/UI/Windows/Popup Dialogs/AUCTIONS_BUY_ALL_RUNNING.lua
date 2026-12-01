@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Buy All is already running.",
 		de = "„Alle kaufen“ läuft bereits.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Comprar todo ya está en curso.",	-- TODO: verify it.
+		mx = "Comprar todo ya está en curso.",	-- TODO: verify it.
 		fr = "Tout acheter est déjà en cours.",	-- TODO: verify it.
 		it = "Compra tutto è già in esecuzione.",	-- TODO: verify it.
 		ko = "모두 구매가 이미 실행 중입니다.",	-- TODO: verify it.

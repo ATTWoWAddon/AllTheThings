@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Custom",
 		de = "Benutzerdefiniert",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Personalizado",	-- TODO: verify it.
+		mx = "Personalizado",	-- TODO: verify it.
 		fr = "Personnalisé",	-- TODO: verify it.
 		it = "Personalizzata",	-- TODO: verify it.
 		pt = "Personalizado",	-- TODO: verify it.

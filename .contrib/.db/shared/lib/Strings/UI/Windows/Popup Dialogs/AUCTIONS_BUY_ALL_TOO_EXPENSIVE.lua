@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Not enough money to buy %s for %s, skipping.",
 		de = "Nicht genug Gold, um %s für %s zu kaufen, wird übersprungen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "No tienes suficiente dinero para comprar %s por %s; se omite.",	-- TODO: verify it.
+		mx = "No tienes suficiente dinero para comprar %s por %s; se omite.",	-- TODO: verify it.
 		fr = "Pas assez d'argent pour acheter %s pour %s, ignoré.",	-- TODO: verify it.
 		it = "Denaro insufficiente per comprare %s a %s, saltato.",	-- TODO: verify it.
 		ko = "%s 구매에 필요한 골드(%s)가 부족하여 건너뜁니다.",	-- TODO: verify it.

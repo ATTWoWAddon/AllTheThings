@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Profile \"%s\": press Ctrl+C to copy",
 		de = "Profil \"%s\": Strg+C zum Kopieren drücken",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Perfil \"%s\": pulsa Ctrl+C para copiar",	-- TODO: verify it.
+		mx = "Perfil \"%s\": presiona Ctrl+C para copiar",	-- TODO: verify it.
 		fr = "Profil \"%s\" : appuyez sur Ctrl+C pour copier",	-- TODO: verify it.
 		it = "Profilo \"%s\": premi Ctrl+C per copiare",	-- TODO: verify it.
 		pt = "Perfil \"%s\": pressione Ctrl+C para copiar",	-- TODO: verify it.

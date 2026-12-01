@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "From Questie",
 		de = "Aus Questie",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "De Questie",	-- TODO: verify it.
+		mx = "De Questie",	-- TODO: verify it.
 		fr = "Depuis Questie",	-- TODO: verify it.
 		it = "Da Questie",	-- TODO: verify it.
 		ko = "Questie에서",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "NO DATA",
 		de = "KEINE DATEN",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "SIN DATOS",	-- TODO: verify it.
+		mx = "SIN DATOS",	-- TODO: verify it.
 		fr = "AUCUNE DONNÉE",	-- TODO: verify it.
 		it = "NESSUN DATO",	-- TODO: verify it.
 		ko = "데이터 없음",	-- TODO: verify it.

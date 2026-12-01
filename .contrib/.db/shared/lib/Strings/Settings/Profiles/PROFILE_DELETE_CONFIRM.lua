@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Delete the profile '%s'?\n\nThis can't be undone.",
 		de = "Das Profil '%s' löschen?\n\nDies kann nicht rückgängig gemacht werden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "¿Borrar el perfil '%s'?\n\nEsto no se puede deshacer.",	-- TODO: verify it.
+		mx = "¿Eliminar el perfil '%s'?\n\nEsto no se puede deshacer.",	-- TODO: verify it.
 		fr = "Supprimer le profil '%s' ?\n\nCette action est irréversible.",	-- TODO: verify it.
 		it = "Eliminare il profilo '%s'?\n\nL'operazione non può essere annullata.",	-- TODO: verify it.
 		pt = "Excluir o perfil '%s'?\n\nIsso não pode ser desfeito.",	-- TODO: verify it.

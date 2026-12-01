@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click here to leave the delve.",
 		de = "Klicke hier, um die Tiefe zu verlassen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic aquí para salir de la profundidad.",	-- TODO: verify it.
+		mx = "Haz click aquí para salir del abismo.",	-- TODO: verify it.
 		fr = "Cliquez ici pour quitter le gouffre.",	-- TODO: verify it.
 		it = "Clicca qui per abbandonare la scorribanda.",	-- TODO: verify it.
 		pt = "Clique aqui para sair da imersão.",	-- TODO: verify it.

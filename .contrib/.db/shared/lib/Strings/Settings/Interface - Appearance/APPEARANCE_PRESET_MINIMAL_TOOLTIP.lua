@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "No borders or scroll bars, and a see-through background.",
 		de = "Keine Rahmen oder Bildlaufleisten und ein durchsichtiger Hintergrund.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Sin bordes ni barras de desplazamiento, y con un fondo transparente.",	-- TODO: verify it.
+		mx = "Sin bordes ni barras de desplazamiento, y con un fondo transparente.",	-- TODO: verify it.
 		fr = "Pas de bords ni de barres de défilement, et un arrière-plan transparent.",	-- TODO: verify it.
 		it = "Niente bordi né barre di scorrimento, e uno sfondo trasparente.",	-- TODO: verify it.
 		pt = "Sem bordas nem barras de rolagem, e com fundo transparente.",	-- TODO: verify it.

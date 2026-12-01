@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Enable this option to let each movie play the first time this account sees it, and only skip it after that.\n\nIn-engine cinematics don't have an ID the game shares with addons, so they always play while this is enabled.",
 		de = "Aktiviere diese Option, damit jeder Film beim ersten Mal auf diesem Account abgespielt und erst danach übersprungen wird.\n\nZwischensequenzen in Spielgrafik haben keine ID, die das Spiel mit Addons teilt, daher werden sie immer abgespielt, solange dies aktiviert ist.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Activa esta opción para que cada cinemática se reproduzca la primera vez que esta cuenta la vea, y solo se salte después.\n\nLas cinemáticas del motor del juego no tienen un ID que el juego comparta con los addons, así que siempre se reproducen mientras esto esté activado.",	-- TODO: verify it.
+		mx = "Activa esta opción para que cada cinemática se reproduzca la primera vez que esta cuenta la vea, y solo se omita después.\n\nLas cinemáticas del motor del juego no tienen un ID que el juego comparta con los addons, así que siempre se reproducen mientras esto esté activado.",	-- TODO: verify it.
 		fr = "Activez cette option pour que chaque vidéo soit lue la première fois que ce compte la voit, et ne soit passée qu'ensuite.\n\nLes cinématiques en jeu n'ont pas d'identifiant que le jeu partage avec les addons ; elles sont donc toujours lues tant que cette option est activée.",	-- TODO: verify it.
 		it = "Attiva questa opzione per far riprodurre ogni filmato la prima volta che questo account lo vede, e saltarlo solo in seguito.\n\nLe scene d'intermezzo realizzate con il motore di gioco non hanno un ID che il gioco condivide con gli addon, quindi vengono sempre riprodotte mentre questa opzione è attiva.",	-- TODO: verify it.
 		pt = "Ative esta opção para deixar cada vídeo ser exibido na primeira vez que esta conta o vê, e só pulá-lo depois disso.\n\nCinemáticas feitas no motor do jogo não têm um ID que o jogo compartilhe com addons, então elas sempre são exibidas enquanto isto estiver ativado.",	-- TODO: verify it.

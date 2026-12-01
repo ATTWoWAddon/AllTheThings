@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Press this button to change the maximum removed with patch value.\n\nChanging this value will filter out items that get removed after the given patch.",
 		de = "Klicke auf diese Schaltfläche, um den Höchstwert für 'Entfernt mit Patch' zu ändern.\n\nDurch Ändern dieses Werts werden Gegenstände ausgefiltert, die nach dem angegebenen Patch entfernt werden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Pulsa este botón para cambiar el valor máximo de eliminado en el parche.\n\nCambiar este valor filtrará los objetos que se eliminen después del parche indicado.",	-- TODO: verify it.
+		mx = "Presiona este botón para cambiar el valor máximo de removido en el parche.\n\nCambiar este valor filtrará los objetos que se remuevan después del parche indicado.",	-- TODO: verify it.
 		fr = "Cliquez sur ce bouton pour modifier la valeur maximale de 'retiré au patch'.\n\nModifier cette valeur filtrera les objets qui sont retirés après le patch indiqué.",	-- TODO: verify it.
 		it = "Premi questo pulsante per modificare il valore massimo di 'rimosso con la patch'.\n\nModificando questo valore verranno esclusi gli oggetti che vengono rimossi dopo la patch indicata.",	-- TODO: verify it.
 		ko = "삭제 패치 최댓값을 변경하려면 이 버튼을 누르세요.\n\n이 값을 변경하면 지정한 패치 이후에 삭제되는 아이템은 걸러집니다.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Lookalike Item",
 		de = "Ähnlich aussehender Gegenstand",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Objeto de aspecto similar",	-- TODO: verify it.
+		mx = "Objeto de aspecto similar",	-- TODO: verify it.
 		fr = "Objet similaire",	-- TODO: verify it.
 		it = "Oggetto simile",	-- TODO: verify it.
 		pt = "Item Semelhante",	-- TODO: verify it.

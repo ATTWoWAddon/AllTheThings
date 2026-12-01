@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "No matches.",
 		de = "Keine Treffer.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Sin coincidencias.",	-- TODO: verify it.
+		mx = "Sin coincidencias.",	-- TODO: verify it.
 		fr = "Aucun résultat.",	-- TODO: verify it.
 		it = "Nessun risultato.",	-- TODO: verify it.
 		pt = "Nenhum resultado.",	-- TODO: verify it.

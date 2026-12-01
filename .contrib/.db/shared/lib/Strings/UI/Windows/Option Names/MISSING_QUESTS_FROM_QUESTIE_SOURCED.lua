@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "From Questie (With ATT Sources)",
 		de = "Aus Questie (mit ATT-Quellen)",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "De Questie (con fuentes de ATT)",	-- TODO: verify it.
+		mx = "De Questie (con orígenes de ATT)",	-- TODO: verify it.
 		fr = "Depuis Questie (avec sources ATT)",	-- TODO: verify it.
 		it = "Da Questie (con fonti ATT)",	-- TODO: verify it.
 		ko = "Questie에서 (ATT 출처 포함)",	-- TODO: verify it.

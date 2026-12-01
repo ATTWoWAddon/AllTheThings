@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "\n \nAre you sure you want to merge this?",
 		de = "\n \nWirklich zusammenführen?",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "\n \n¿Seguro que quieres fusionar esto?",	-- TODO: verify it.
+		mx = "\n \n¿Seguro que quieres fusionar esto?",	-- TODO: verify it.
 		fr = "\n \nVoulez-vous vraiment fusionner ceci ?",	-- TODO: verify it.
 		it = "\n \nVuoi davvero unirli?",	-- TODO: verify it.
 		ko = "\n \n정말 병합하시겠습니까?",	-- TODO: verify it.

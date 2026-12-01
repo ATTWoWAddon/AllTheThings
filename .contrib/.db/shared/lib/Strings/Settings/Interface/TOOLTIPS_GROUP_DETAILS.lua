@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Extra Details",
 		de = "Zusätzliche Details",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Detalles adicionales",	-- TODO: verify it.
+		mx = "Detalles adicionales",	-- TODO: verify it.
 		fr = "Détails supplémentaires",	-- TODO: verify it.
 		it = "Dettagli aggiuntivi",	-- TODO: verify it.
 		pt = "Detalhes Extras",	-- TODO: verify it.

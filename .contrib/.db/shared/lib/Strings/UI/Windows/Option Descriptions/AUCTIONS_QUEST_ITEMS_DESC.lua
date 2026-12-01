@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "All items that trigger a non-character unlock quest.",
 		de = "Alle Gegenstände, die eine Quest für eine nicht charaktergebundene Freischaltung auslösen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Todos los objetos que activan una misión de desbloqueo que no es de personaje.",	-- TODO: verify it.
+		mx = "Todos los objetos que activan una misión de desbloqueo que no es de personaje.",	-- TODO: verify it.
 		fr = "Tous les objets qui déclenchent une quête de déblocage non liée au personnage.",	-- TODO: verify it.
 		it = "Tutti gli oggetti che attivano una missione di sblocco non legata al personaggio.",	-- TODO: verify it.
 		ko = "캐릭터 해제가 아닌 해제 퀘스트를 발동시키는 모든 아이템입니다.",	-- TODO: verify it.

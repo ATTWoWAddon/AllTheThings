@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click this button to select a random follower based on what you're missing.",
 		de = "Klick diesen Knopf um einen zufälligen Anhänger auszuwählen, der Euch noch fehlt.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic en este botón para seleccionar un seguidor aleatorio basado en lo que te falta.",	-- TODO: verify it.
+		mx = "Haz click en este botón para seleccionar un seguidor aleatorio basado en lo que te falta.",	-- TODO: verify it.
 		fr = "Cliquez sur ce bouton pour sélectionner un sujet aléatoire basé sur ce qu’il vous manque.",	-- TODO: verify it.
 		it = "Clicca questo pulsante per selezionare un seguace casuale in base a ciò che ti manca.",	-- TODO: verify it.
 		pt = "Clique neste botão para selecionar um seguidor aleatório com base no que está faltando.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Alerts",
 		de = "Benachrichtigungen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Alertas",	-- TODO: verify it.
+		mx = "Alertas",	-- TODO: verify it.
 		fr = "Alertes",	-- TODO: verify it.
 		it = "Avvisi",	-- TODO: verify it.
 		pt = "Alertas",	-- TODO: verify it.

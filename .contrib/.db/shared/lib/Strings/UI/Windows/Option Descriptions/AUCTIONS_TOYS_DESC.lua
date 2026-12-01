@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "All items that are classified as Toys either by ATT for the future or by the game presently.",
 		de = "Alle Gegenstände, die entweder von ATT für die Zukunft oder derzeit vom Spiel als Spielzeuge eingestuft werden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Todos los objetos clasificados como juguetes, ya sea por ATT para el futuro o por el juego actualmente.",	-- TODO: verify it.
+		mx = "Todos los objetos clasificados como juguetes, ya sea por ATT para el futuro o por el juego actualmente.",	-- TODO: verify it.
 		fr = "Tous les objets classés comme jouets, soit par ATT pour l'avenir, soit actuellement par le jeu.",	-- TODO: verify it.
 		it = "Tutti gli oggetti classificati come giocattoli da ATT per il futuro o attualmente dal gioco.",	-- TODO: verify it.
 		ko = "ATT가 향후를 위해, 또는 현재 게임이 장난감으로 분류한 모든 아이템입니다.",	-- TODO: verify it.

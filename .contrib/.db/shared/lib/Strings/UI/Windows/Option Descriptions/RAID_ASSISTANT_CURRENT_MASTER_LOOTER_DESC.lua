@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This player is currently the Master Looter.",
 		de = "Dieser Spieler ist derzeit der Plündermeister.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Este jugador es actualmente el maestro despojador.",	-- TODO: verify it.
+		mx = "Este jugador es actualmente el maestro despojador.",	-- TODO: verify it.
 		fr = "Ce joueur est actuellement le responsable du butin.",	-- TODO: verify it.
 		it = "Questo giocatore è attualmente il responsabile del bottino.",	-- TODO: verify it.
 		ko = "이 플레이어가 현재 전리품 담당자입니다.",	-- TODO: verify it.

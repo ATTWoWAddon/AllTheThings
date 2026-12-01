@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "All mount mods that you have not collected yet are displayed here.",
 		de = "Alle Reittiermodifikationen, die du noch nicht gesammelt hast, werden hier angezeigt.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Aquí se muestran todas las modificaciones de montura que aún no has coleccionado.",	-- TODO: verify it.
+		mx = "Aquí se muestran todas las modificaciones de montura que aún no has coleccionado.",	-- TODO: verify it.
 		fr = "Toutes les modifications de monture que vous n'avez pas encore collectionnées sont affichées ici.",	-- TODO: verify it.
 		it = "Qui sono mostrate tutte le modifiche per cavalcature che non hai ancora collezionato.",	-- TODO: verify it.
 		ko = "아직 수집하지 않은 모든 탈것 개조가 여기에 표시됩니다.",	-- TODO: verify it.

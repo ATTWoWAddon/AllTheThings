@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Quest Mobs",
 		de = "Quest Gegner",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Enemigos de misión",	-- TODO: verify it.
+		mx = "Enemigos de misión",	-- TODO: verify it.
 		fr = "Monstres de quête",	-- TODO: verify it.
 		it = "Mostri delle missioni",	-- TODO: verify it.
 		pt = "Criaturas da Missão",	-- TODO: verify it.

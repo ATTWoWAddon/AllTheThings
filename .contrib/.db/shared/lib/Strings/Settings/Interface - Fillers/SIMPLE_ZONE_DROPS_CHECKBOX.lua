@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Simplify Zone Drops",
 		de = "Zonenbeute vereinfachen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Simplificar botín de zona",	-- TODO: verify it.
+		mx = "Simplificar botín de zona",	-- TODO: verify it.
 		fr = "Simplifier les butins de zone",	-- TODO: verify it.
 		it = "Semplifica bottini della zona",	-- TODO: verify it.
 		pt = "Simplificar Saques da Zona",	-- TODO: verify it.

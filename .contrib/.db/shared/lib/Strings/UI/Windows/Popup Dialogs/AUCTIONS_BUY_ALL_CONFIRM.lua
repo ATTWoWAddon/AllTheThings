@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Buy %s\nfor %s?\n(%d of %d)",
 		de = "%s\nfür %s kaufen?\n(%d von %d)",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "¿Comprar %s\npor %s?\n(%d de %d)",	-- TODO: verify it.
+		mx = "¿Comprar %s\npor %s?\n(%d de %d)",	-- TODO: verify it.
 		fr = "Acheter %s\npour %s ?\n(%d sur %d)",	-- TODO: verify it.
 		it = "Comprare %s\nper %s?\n(%d di %d)",	-- TODO: verify it.
 		ko = "%s\n%s에 구매하시겠습니까?\n(%d / %d)",	-- TODO: verify it.

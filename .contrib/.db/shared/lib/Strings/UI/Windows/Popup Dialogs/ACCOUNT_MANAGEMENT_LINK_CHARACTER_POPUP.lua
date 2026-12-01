@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Please type the name of the character to link to. You can use Name or Name-Realm as the format. This is case-sensitive!",
 		de = "Bitte den Namen des zu verknüpfenden Charakters eingeben. Als Format kann Name oder Name-Realm verwendet werden. Groß- und Kleinschreibung beachten!",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Escribe el nombre del personaje que quieres vincular. Puedes usar el formato Nombre o Nombre-Reino. ¡Distingue entre mayúsculas y minúsculas!",	-- TODO: verify it.
+		mx = "Escribe el nombre del personaje que quieres vincular. Puedes usar el formato Nombre o Nombre-Reino. ¡Distingue entre mayúsculas y minúsculas!",	-- TODO: verify it.
 		fr = "Saisissez le nom du personnage à lier. Vous pouvez utiliser le format Nom ou Nom-Royaume. Respectez les majuscules et minuscules !",	-- TODO: verify it.
 		it = "Digita il nome del personaggio da collegare. Puoi usare il formato Nome o Nome-Reame. Fai attenzione a maiuscole e minuscole!",	-- TODO: verify it.
 		ko = "연결할 캐릭터의 이름을 입력하세요. 이름 또는 이름-서버 형식을 사용할 수 있습니다. 대소문자를 구분합니다!",	-- TODO: verify it.

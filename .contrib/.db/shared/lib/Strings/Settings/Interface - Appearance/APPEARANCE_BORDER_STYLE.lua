@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Border Style",
 		de = "Rahmenstil",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Estilo del borde",	-- TODO: verify it.
+		mx = "Estilo del borde",	-- TODO: verify it.
 		fr = "Style des bords",	-- TODO: verify it.
 		it = "Stile del bordo",	-- TODO: verify it.
 		pt = "Estilo da Borda",	-- TODO: verify it.

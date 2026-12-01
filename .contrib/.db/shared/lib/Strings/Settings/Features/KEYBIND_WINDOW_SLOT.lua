@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Window %d",
 		de = "Fenster %d",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Ventana %d",	-- TODO: verify it.
+		mx = "Ventana %d",	-- TODO: verify it.
 		fr = "Fenêtre %d",	-- TODO: verify it.
 		it = "Finestra %d",	-- TODO: verify it.
 		pt = "Janela %d",	-- TODO: verify it.

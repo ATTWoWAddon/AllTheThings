@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click this to fully clear this window.\n\nNOTE: If you click this by accident, use the dynamic Restore Buttons that this generates to reapply the data that was cleared.\n\nWARNING: If you reload the UI, the data stored in the Reload Button will be lost forever!",
 		de = "Hier klicken, um dieses Fenster vollständig zu leeren.\n\nHINWEIS: Falls versehentlich geklickt, die dabei erzeugten dynamischen Wiederherstellen-Schaltflächen verwenden, um die geleerten Daten wiederherzustellen.\n\nWARNUNG: Wird die UI neu geladen, gehen die in der Schaltfläche gespeicherten Daten für immer verloren!",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic aquí para vaciar por completo esta ventana.\n\nNOTA: Si haces clic por accidente, usa los botones de restauración dinámicos que se generan para volver a aplicar los datos borrados.\n\nADVERTENCIA: ¡Si recargas la interfaz, los datos guardados en el botón de restauración se perderán para siempre!",	-- TODO: verify it.
+		mx = "Haz clic aquí para vaciar por completo esta ventana.\n\nNOTA: Si haces clic por accidente, usa los botones de restauración dinámicos que se generan para volver a aplicar los datos borrados.\n\nADVERTENCIA: ¡Si recargas la interfaz, los datos guardados en el botón de restauración se perderán para siempre!",	-- TODO: verify it.
 		fr = "Cliquez ici pour vider entièrement cette fenêtre.\n\nREMARQUE : si vous cliquez par erreur, utilisez les boutons de restauration dynamiques ainsi créés pour rétablir les données effacées.\n\nATTENTION : si vous rechargez l'interface, les données stockées dans le bouton seront perdues pour toujours !",	-- TODO: verify it.
 		it = "Clicca qui per svuotare completamente questa finestra.\n\nNOTA: se clicchi per errore, usa i pulsanti di ripristino dinamici generati per recuperare i dati cancellati.\n\nATTENZIONE: se ricarichi l'interfaccia, i dati salvati nel pulsante andranno persi per sempre!",	-- TODO: verify it.
 		ko = "이 창을 완전히 지우려면 클릭하세요.\n\n참고: 실수로 클릭했다면 생성되는 동적 복원 버튼을 사용해 지워진 데이터를 다시 적용하세요.\n\n경고: UI를 다시 불러오면 복원 버튼에 저장된 데이터는 영구히 사라집니다!",	-- TODO: verify it.

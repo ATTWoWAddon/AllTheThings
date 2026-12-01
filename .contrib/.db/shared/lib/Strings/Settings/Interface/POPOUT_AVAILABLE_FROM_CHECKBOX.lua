@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Show 'Also Available From'",
 		de = "'Auch erhältlich bei' anzeigen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Mostrar 'También disponible en'",	-- TODO: verify it.
+		mx = "Mostrar 'También disponible en'",	-- TODO: verify it.
 		fr = "Afficher 'Également disponible auprès de'",	-- TODO: verify it.
 		it = "Mostra 'Disponibile anche da'",	-- TODO: verify it.
 		pt = "Mostrar 'Também Disponível Em'",	-- TODO: verify it.

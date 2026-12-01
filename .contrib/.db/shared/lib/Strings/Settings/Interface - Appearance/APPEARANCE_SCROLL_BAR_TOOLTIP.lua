@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Show the scroll bars of ATT windows. Without them you can still scroll with the mouse wheel, and drag the bottom edge to resize.",
 		de = "Zeigt die Bildlaufleisten der ATT Fenster. Ohne sie kannst du weiterhin mit dem Mausrad scrollen und die Größe über den unteren Rand ändern.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Muestra las barras de desplazamiento de las ventanas de ATT. Sin ellas puedes seguir desplazándote con la rueda del ratón y arrastrar el borde inferior para cambiar el tamaño.",	-- TODO: verify it.
+		mx = "Muestra las barras de desplazamiento de las ventanas de ATT. Sin ellas puedes seguir desplazándote con la rueda del mouse y arrastrar el borde inferior para cambiar el tamaño.",	-- TODO: verify it.
 		fr = "Affiche les barres de défilement des fenêtres d'ATT. Sans elles, vous pouvez toujours défiler avec la molette et faire glisser le bord inférieur pour redimensionner.",	-- TODO: verify it.
 		it = "Mostra le barre di scorrimento delle finestre di ATT. Senza di esse puoi comunque scorrere con la rotellina del mouse e trascinare il bordo inferiore per ridimensionare.",	-- TODO: verify it.
 		pt = "Mostra as barras de rolagem das janelas do ATT. Sem elas, você ainda pode rolar com a roda do mouse e arrastar a borda inferior para redimensionar.",	-- TODO: verify it.

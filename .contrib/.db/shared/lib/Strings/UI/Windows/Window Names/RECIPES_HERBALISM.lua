@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Recipes: Herbalism",
 		de = "Rezepte: Kräuterkunde",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Recetas: Herboristería",	-- TODO: verify it.
+		mx = "Recetas: Herboristería",	-- TODO: verify it.
 		fr = "Recettes : Herboristerie",	-- TODO: verify it.
 		it = "Ricette: Erbalismo",	-- TODO: verify it.
 		ko = "제조법: 약초채집",	-- TODO: verify it.

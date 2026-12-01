@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Sync All Characters",
 		de = "Alle Charaktere synchronisieren",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Sincronizar todos los personajes",	-- TODO: verify it.
+		mx = "Sincronizar todos los personajes",	-- TODO: verify it.
 		fr = "Synchroniser tous les personnages",	-- TODO: verify it.
 		it = "Sincronizza tutti i personaggi",	-- TODO: verify it.
 		ko = "모든 캐릭터 동기화",	-- TODO: verify it.

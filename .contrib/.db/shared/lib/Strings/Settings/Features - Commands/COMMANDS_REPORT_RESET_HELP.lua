@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Allows resetting the tracking of displayed Dialog reports such that duplicate reports can be repeated in the same game session.",
 		de = "Setzt die Liste der angezeigten Berichtsdialoge zurück, damit doppelte Berichte in derselben Spielsitzung erneut erscheinen können.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Permite reiniciar el seguimiento de los reportes de diálogo mostrados, para que los reportes duplicados puedan repetirse en la misma sesión de juego.",	-- TODO: verify it.
+		mx = "Permite reiniciar el seguimiento de los reportes de diálogo mostrados, para que los reportes duplicados puedan repetirse en la misma sesión de juego.",	-- TODO: verify it.
 		fr = "Réinitialise le suivi des rapports déjà affichés, pour que les rapports en double puissent réapparaître dans la même session de jeu.",	-- TODO: verify it.
 		it = "Reimposta il tracciamento dei report già mostrati, così i report duplicati possono ricomparire nella stessa sessione di gioco.",	-- TODO: verify it.
 		pt = "Permite redefinir o controle dos relatórios de Diálogo exibidos, para que relatórios duplicados possam se repetir na mesma sessão de jogo.",	-- TODO: verify it.

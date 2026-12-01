@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Adjust Row Indents",
 		de = "Zeileneinzüge anpassen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Ajustar sangría de filas",	-- TODO: verify it.
+		mx = "Ajustar sangría de filas",	-- TODO: verify it.
 		fr = "Ajuster l'indentation des lignes",	-- TODO: verify it.
 		it = "Regola rientro delle righe",	-- TODO: verify it.
 		pt = "Ajustar Recuo das Linhas",	-- TODO: verify it.

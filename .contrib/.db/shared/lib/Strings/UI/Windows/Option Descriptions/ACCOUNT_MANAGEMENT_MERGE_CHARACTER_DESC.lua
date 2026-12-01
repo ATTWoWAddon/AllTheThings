@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click here to initiate a process to merge old data from your current character's old server. This will merge most of the larger cached tables. (Spells, Quests, Flight Paths, Exploration, etc)",
 		de = "Klicke hier, um alte Daten vom alten Server deines aktuellen Charakters zusammenzuführen. Dabei werden die meisten größeren zwischengespeicherten Tabellen zusammengeführt. (Zauber, Quests, Flugpunkte, Erkundung usw.)",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic aquí para iniciar la fusión de los datos antiguos del servidor anterior de tu personaje actual. Esto fusiona la mayoría de las tablas en caché más grandes. (Hechizos, misiones, rutas de vuelo, exploración, etc.)",	-- TODO: verify it.
+		mx = "Haz click aquí para iniciar la fusión de los datos antiguos del servidor anterior de tu personaje actual. Esto fusiona la mayoría de las tablas en caché más grandes. (Hechizos, misiones, rutas de vuelo, exploración, etc.)",	-- TODO: verify it.
 		fr = "Cliquez ici pour fusionner les anciennes données de l'ancien serveur de votre personnage actuel. La plupart des grandes tables en cache seront fusionnées. (Sorts, quêtes, trajets aériens, exploration, etc.)",	-- TODO: verify it.
 		it = "Clicca qui per unire i vecchi dati del reame precedente del tuo personaggio attuale. Verrà unita la maggior parte delle tabelle in cache più grandi. (Incantesimi, missioni, percorsi di volo, esplorazione, ecc.)",	-- TODO: verify it.
 		ko = "현재 캐릭터의 이전 서버에 있던 오래된 데이터를 병합하는 과정을 시작하려면 여기를 클릭하세요. 캐시된 큰 테이블 대부분이 병합됩니다. (주문, 퀘스트, 비행 경로, 탐험 등)",	-- TODO: verify it.

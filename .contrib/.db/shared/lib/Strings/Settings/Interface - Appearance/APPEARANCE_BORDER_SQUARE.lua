@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Square",
 		de = "Eckig",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Cuadrado",	-- TODO: verify it.
+		mx = "Cuadrado",	-- TODO: verify it.
 		fr = "Carré",	-- TODO: verify it.
 		it = "Quadrato",	-- TODO: verify it.
 		pt = "Quadrada",	-- TODO: verify it.

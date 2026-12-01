@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Find Target",
 		de = "Ziel finden",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Buscar objetivo",	-- TODO: verify it.
+		mx = "Buscar objetivo",	-- TODO: verify it.
 		fr = "Trouver la cible",	-- TODO: verify it.
 		it = "Trova bersaglio",	-- TODO: verify it.
 		pt = "Encontrar Alvo",	-- TODO: verify it.

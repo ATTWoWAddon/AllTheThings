@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Press this button to toggle excluding non-collectible items such as Thrown weapons and Relic items.",
 		de = "Klicke auf diese Schaltfläche, um nicht sammelbare Gegenstände wie Wurfwaffen und Reliktgegenstände auszuschließen oder einzubeziehen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Pulsa este botón para activar o desactivar la exclusión de objetos no coleccionables, como armas arrojadizas y reliquias.",	-- TODO: verify it.
+		mx = "Presiona este botón para activar o desactivar la exclusión de objetos no coleccionables, como armas arrojadizas y reliquias.",	-- TODO: verify it.
 		fr = "Cliquez sur ce bouton pour exclure ou non les objets non collectionnables, comme les armes de jet et les reliques.",	-- TODO: verify it.
 		it = "Premi questo pulsante per escludere o includere gli oggetti non collezionabili, come le armi da lancio e le reliquie.",	-- TODO: verify it.
 		ko = "투척 무기나 유물 아이템처럼 수집할 수 없는 아이템 제외를 켜거나 끄려면 이 버튼을 누르세요.",	-- TODO: verify it.

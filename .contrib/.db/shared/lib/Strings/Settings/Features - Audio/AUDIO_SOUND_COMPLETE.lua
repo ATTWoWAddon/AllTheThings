@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "List Completed",
 		de = "Liste abgeschlossen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Lista completada",	-- TODO: verify it.
+		mx = "Lista completada",	-- TODO: verify it.
 		fr = "Liste terminée",	-- TODO: verify it.
 		it = "Lista completata",	-- TODO: verify it.
 		pt = "Lista Concluída",	-- TODO: verify it.

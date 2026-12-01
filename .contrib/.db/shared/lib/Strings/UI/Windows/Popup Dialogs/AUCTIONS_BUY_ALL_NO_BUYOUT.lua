@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "No buyout within your Maximum Price found for %s, skipping.",
 		de = "Kein Sofortkauf innerhalb deines Höchstpreises für %s gefunden, wird übersprungen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "No se encontró ningún precio de compra dentro de tu precio máximo para %s; se omite.",	-- TODO: verify it.
+		mx = "No se encontró ningún precio de compra dentro de tu precio máximo para %s; se omite.",	-- TODO: verify it.
 		fr = "Aucun prix d'achat immédiat dans votre prix maximum pour %s, ignoré.",	-- TODO: verify it.
 		it = "Nessun prezzo d'acquisto immediato entro il tuo prezzo massimo per %s, saltato.",	-- TODO: verify it.
 		ko = "%s의 즉시 구입가가 최고 가격 이내에 없어 건너뜁니다.",	-- TODO: verify it.

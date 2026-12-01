@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Pending Sync Queue",
 		de = "Ausstehende Synchronisierungen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Cola de sincronización pendiente",	-- TODO: verify it.
+		mx = "Cola de sincronización pendiente",	-- TODO: verify it.
 		fr = "File de synchronisation en attente",	-- TODO: verify it.
 		it = "Coda di sincronizzazione in sospeso",	-- TODO: verify it.
 		ko = "대기 중인 동기화 대기열",	-- TODO: verify it.

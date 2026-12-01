@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Recipes: Leatherworking",
 		de = "Rezepte: Lederverarbeitung",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Recetas: Peletería",	-- TODO: verify it.
+		mx = "Recetas: Peletería",	-- TODO: verify it.
 		fr = "Recettes : Travail du cuir",	-- TODO: verify it.
 		it = "Ricette: Conciatura",	-- TODO: verify it.
 		ko = "제조법: 가죽세공",	-- TODO: verify it.

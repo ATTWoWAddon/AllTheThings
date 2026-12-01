@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Account-Wide",
 		de = "Accountweit",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Para toda la cuenta",	-- TODO: verify it.
+		mx = "Para toda la cuenta",	-- TODO: verify it.
 		fr = "À l'échelle du compte",	-- TODO: verify it.
 		it = "Per tutto l'account",	-- TODO: verify it.
 		pt = "Para Toda a Conta",	-- TODO: verify it.

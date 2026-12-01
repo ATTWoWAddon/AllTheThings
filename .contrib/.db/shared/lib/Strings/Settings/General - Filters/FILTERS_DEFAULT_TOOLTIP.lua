@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Enable all filters in Account Mode, and class defaults out of Account Mode. Disable to apply custom filters.",
 		de = "Aktiviert im Account Modus alle Filter und außerhalb des Account Modus die Klassenstandards. Deaktivieren, um eigene Filter anzuwenden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Activa todos los filtros en Modo Cuenta, y los predeterminados de la clase fuera del Modo Cuenta. Desactívalo para aplicar filtros personalizados.",	-- TODO: verify it.
+		mx = "Activa todos los filtros en Modo Cuenta, y los predeterminados de la clase fuera del Modo Cuenta. Desactívalo para aplicar filtros personalizados.",	-- TODO: verify it.
 		fr = "Active tous les filtres en mode Compte, et ceux de votre classe hors du mode Compte. Désactivez pour appliquer des filtres personnalisés.",	-- TODO: verify it.
 		it = "Attiva tutti i filtri in Modalità Account e i predefiniti di classe fuori dalla Modalità Account. Disattiva per applicare filtri personalizzati.",	-- TODO: verify it.
 		pt = "Ativa todos os filtros no Modo Conta e os padrões da classe fora do Modo Conta. Desative para aplicar filtros personalizados.",	-- TODO: verify it.

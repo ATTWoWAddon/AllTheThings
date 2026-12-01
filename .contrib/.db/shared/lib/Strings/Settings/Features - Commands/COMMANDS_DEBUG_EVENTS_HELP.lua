@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Allows toggling the debug printing and monitoring of all game events that ATT handles.",
 		de = "Schaltet die Debug-Ausgabe und Überwachung aller Spielereignisse um, die ATT verarbeitet.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Permite activar o desactivar la impresión de depuración y el monitoreo de todos los eventos del juego que gestiona ATT.",	-- TODO: verify it.
+		mx = "Permite activar o desactivar la impresión de debug y el monitoreo de todos los eventos del juego que gestiona ATT.",	-- TODO: verify it.
 		fr = "Active ou désactive l'affichage de débogage et le suivi de tous les événements de jeu gérés par ATT.",	-- TODO: verify it.
 		it = "Attiva o disattiva la stampa di debug e il monitoraggio di tutti gli eventi di gioco gestiti da ATT.",	-- TODO: verify it.
 		pt = "Permite alternar a exibição de depuração e o monitoramento de todos os eventos do jogo tratados pelo ATT.",	-- TODO: verify it.

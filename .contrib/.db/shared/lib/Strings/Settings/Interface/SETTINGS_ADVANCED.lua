@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Advanced Options",
 		de = "Erweiterte Optionen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Opciones avanzadas",	-- TODO: verify it.
+		mx = "Opciones avanzadas",	-- TODO: verify it.
 		fr = "Options avancées",	-- TODO: verify it.
 		it = "Opzioni avanzate",	-- TODO: verify it.
 		pt = "Opções Avançadas",	-- TODO: verify it.

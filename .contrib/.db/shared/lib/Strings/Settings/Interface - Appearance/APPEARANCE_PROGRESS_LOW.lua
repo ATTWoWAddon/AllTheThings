@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Nothing Collected",
 		de = "Nichts gesammelt",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Nada coleccionado",	-- TODO: verify it.
+		mx = "Nada coleccionado",	-- TODO: verify it.
 		fr = "Rien de collecté",	-- TODO: verify it.
 		it = "Nulla collezionato",	-- TODO: verify it.
 		pt = "Nada Coletado",	-- TODO: verify it.

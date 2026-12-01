@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Check Models",
 		de = "Modelle prüfen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Comprobar modelos",	-- TODO: verify it.
+		mx = "Comprobar modelos",	-- TODO: verify it.
 		fr = "Vérifier les modèles",	-- TODO: verify it.
 		it = "Controlla modelli",	-- TODO: verify it.
 		ko = "모델 확인",	-- TODO: verify it.

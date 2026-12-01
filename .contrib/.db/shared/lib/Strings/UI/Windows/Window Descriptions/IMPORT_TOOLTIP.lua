@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Import objects using their IDs, separated by commas.",
 		de = "Objekte über ihre IDs importieren, durch Kommas getrennt.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Importa objetos mediante sus IDs, separados por comas.",	-- TODO: verify it.
+		mx = "Importa objetos mediante sus IDs, separados por comas.",	-- TODO: verify it.
 		fr = "Importez des objets à l'aide de leurs ID, séparés par des virgules.",	-- TODO: verify it.
 		it = "Importa oggetti tramite i loro ID, separati da virgole.",	-- TODO: verify it.
 		ko = "쉼표로 구분한 ID로 개체를 가져옵니다.",	-- TODO: verify it.

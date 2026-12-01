@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click this to clear the harvested item database.",
 		de = "Klicke hier, um die gesammelte Gegenstandsdatenbank zu löschen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic aquí para borrar la base de datos de objetos recopilados.",	-- TODO: verify it.
+		mx = "Haz clic aquí para borrar la base de datos de objetos recopilados.",	-- TODO: verify it.
 		fr = "Cliquez ici pour effacer la base de données d'objets récupérés.",	-- TODO: verify it.
 		it = "Clicca qui per cancellare il database degli oggetti raccolti.",	-- TODO: verify it.
 		ko = "수집한 아이템 데이터베이스를 지우려면 클릭하세요.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Where this Thing is listed in ATT.",
 		de = "Wo dieses Ding in ATT aufgeführt ist.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Dónde aparece esta Cosa en ATT.",	-- TODO: verify it.
+		mx = "Dónde aparece esta Cosa en ATT.",	-- TODO: verify it.
 		fr = "L'endroit où cette chose est listée dans ATT.",	-- TODO: verify it.
 		it = "Dove questa Cosa è elencata in ATT.",	-- TODO: verify it.
 		pt = "Onde esta Coisa está listada no ATT.",	-- TODO: verify it.

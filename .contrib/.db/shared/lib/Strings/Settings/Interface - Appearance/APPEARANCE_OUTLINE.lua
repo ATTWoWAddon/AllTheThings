@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Outline",
 		de = "Kontur",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Contorno",	-- TODO: verify it.
+		mx = "Contorno",	-- TODO: verify it.
 		fr = "Contour",	-- TODO: verify it.
 		it = "Contorno",	-- TODO: verify it.
 		pt = "Contorno",	-- TODO: verify it.

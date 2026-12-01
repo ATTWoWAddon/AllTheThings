@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This text isn't an exported ATT profile.",
 		de = "Dieser Text ist kein exportiertes ATT-Profil.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Este texto no es un perfil de ATT exportado.",	-- TODO: verify it.
+		mx = "Este texto no es un perfil de ATT exportado.",	-- TODO: verify it.
 		fr = "Ce texte n'est pas un profil ATT exporté.",	-- TODO: verify it.
 		it = "Questo testo non è un profilo di ATT esportato.",	-- TODO: verify it.
 		pt = "Este texto não é um perfil exportado do ATT.",	-- TODO: verify it.

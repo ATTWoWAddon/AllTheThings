@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Highlight",
 		de = "Hervorhebung",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Resaltado",	-- TODO: verify it.
+		mx = "Resaltado",	-- TODO: verify it.
 		fr = "Surbrillance",	-- TODO: verify it.
 		it = "Evidenziazione",	-- TODO: verify it.
 		pt = "Destaque",	-- TODO: verify it.

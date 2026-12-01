@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Locked Out",
 		de = "Ausgesperrt",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Bloqueado",	-- TODO: verify it.
+		mx = "Bloqueado",	-- TODO: verify it.
 		fr = "Bloqué",	-- TODO: verify it.
 		it = "Escluso",	-- TODO: verify it.
 		ko = "접근 불가",	-- TODO: verify it.

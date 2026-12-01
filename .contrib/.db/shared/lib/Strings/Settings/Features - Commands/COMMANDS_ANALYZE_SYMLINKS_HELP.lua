@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Opens an ATT window with every symlink in ATT to check for symlinks which fail to retrieve expected data",
 		de = "Öffnet ein ATT-Fenster mit allen Symlinks in ATT, um Symlinks zu finden, die nicht die erwarteten Daten liefern",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Abre una ventana de ATT con todos los symlinks de ATT para comprobar cuáles no obtienen los datos esperados",	-- TODO: verify it.
+		mx = "Abre una ventana de ATT con todos los symlinks de ATT para comprobar cuáles no obtienen los datos esperados",	-- TODO: verify it.
 		fr = "Ouvre une fenêtre ATT avec tous les symlinks d'ATT pour repérer ceux qui ne récupèrent pas les données attendues",	-- TODO: verify it.
 		it = "Apre una finestra di ATT con tutti i symlink di ATT per trovare quelli che non recuperano i dati previsti",	-- TODO: verify it.
 		pt = "Abre uma janela do ATT com todos os symlinks do ATT para verificar quais symlinks não retornam os dados esperados",	-- TODO: verify it.

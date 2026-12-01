@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This window shows you all of the quests that are missing from ATT that exist in Questie or in your Saved Variables.",
 		de = "Dieses Fenster zeigt alle Quests, die in ATT fehlen, aber in Questie oder deinen Saved Variables vorhanden sind.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Esta ventana muestra todas las misiones que faltan en ATT y que existen en Questie o en tus Saved Variables.",	-- TODO: verify it.
+		mx = "Esta ventana muestra todas las misiones que faltan en ATT y que existen en Questie o en tus Saved Variables.",	-- TODO: verify it.
 		fr = "Cette fenêtre affiche toutes les quêtes absentes d'ATT mais présentes dans Questie ou dans vos Saved Variables.",	-- TODO: verify it.
 		it = "Questa finestra mostra tutte le missioni mancanti in ATT ma presenti in Questie o nelle tue Saved Variables.",	-- TODO: verify it.
 		ko = "이 창에는 Questie 또는 저장된 변수(Saved Variables)에는 있지만 ATT에 없는 모든 퀘스트가 표시됩니다.",	-- TODO: verify it.

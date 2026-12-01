@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Needs one of: %s",
 		de = "Benötigt eines von: %s",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Requiere uno de: %s",	-- TODO: verify it.
+		mx = "Requiere uno de: %s",	-- TODO: verify it.
 		fr = "Nécessite l'un de : %s",	-- TODO: verify it.
 		it = "Richiede uno tra: %s",	-- TODO: verify it.
 		pt = "Requer um destes: %s",	-- TODO: verify it.

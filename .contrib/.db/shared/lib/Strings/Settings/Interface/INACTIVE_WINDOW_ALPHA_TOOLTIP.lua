@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Set an alpha to use for inactive windows.\n\nDefault: 1",
 		de = "Legt die Deckkraft für inaktive Fenster fest.\n\nStandard: 1",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Define la opacidad de las ventanas inactivas.\n\nPor defecto: 1",	-- TODO: verify it.
+		mx = "Define la opacidad de las ventanas inactivas.\n\nPor defecto: 1",	-- TODO: verify it.
 		fr = "Définit l'opacité des fenêtres inactives.\n\nDéfaut : 1",	-- TODO: verify it.
 		it = "Imposta l'opacità da usare per le finestre inattive.\n\nPredefinito: 1",	-- TODO: verify it.
 		pt = "Define a opacidade das janelas inativas.\n\nPadrão: 1",	-- TODO: verify it.

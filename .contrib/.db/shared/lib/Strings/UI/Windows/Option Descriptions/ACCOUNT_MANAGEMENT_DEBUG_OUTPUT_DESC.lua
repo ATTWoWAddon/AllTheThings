@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "ONLY toggle this when needing to enable spammy Debug output for troubleshooting purposes.",
 		de = "Schalte dies NUR ein, wenn du zur Fehlersuche ausführliche Debug-Ausgaben benötigst.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "SOLO activa esto si necesitas la salida de depuración (muy abundante) para solucionar problemas.",	-- TODO: verify it.
+		mx = "SOLO activa esto si necesitas la salida de debug (muy abundante) para solucionar problemas.",	-- TODO: verify it.
 		fr = "N'activez cette option QUE si vous avez besoin d'une sortie de débogage abondante pour résoudre un problème.",	-- TODO: verify it.
 		it = "Attiva questa opzione SOLO se ti servono messaggi di debug dettagliati per risolvere un problema.",	-- TODO: verify it.
 		ko = "문제 해결을 위해 대량의 디버그 출력이 필요할 때만 켜세요.",	-- TODO: verify it.

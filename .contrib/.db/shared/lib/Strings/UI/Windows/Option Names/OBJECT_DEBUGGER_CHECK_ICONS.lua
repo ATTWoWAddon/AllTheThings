@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Check Icons",
 		de = "Symbole prüfen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Comprobar iconos",	-- TODO: verify it.
+		mx = "Comprobar iconos",	-- TODO: verify it.
 		fr = "Vérifier les icônes",	-- TODO: verify it.
 		it = "Controlla icone",	-- TODO: verify it.
 		ko = "아이콘 확인",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Show the Selected Profile as a text, which you can copy and share. Import makes a profile from it again.",
 		de = "Zeigt das ausgewählte Profil als Text, den du kopieren und teilen kannst. Mit Importieren wird daraus wieder ein Profil.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Muestra el perfil seleccionado como texto, que puedes copiar y compartir. Importar crea de nuevo un perfil a partir de él.",	-- TODO: verify it.
+		mx = "Muestra el perfil seleccionado como texto, que puedes copiar y compartir. Importar crea de nuevo un perfil a partir de él.",	-- TODO: verify it.
 		fr = "Affiche le profil sélectionné sous forme de texte, que vous pouvez copier et partager. Importer en refait un profil.",	-- TODO: verify it.
 		it = "Mostra il profilo selezionato come testo, che puoi copiare e condividere. Importa lo trasforma di nuovo in un profilo.",	-- TODO: verify it.
 		pt = "Mostra o Perfil Selecionado como texto, que você pode copiar e compartilhar. Importar cria um perfil a partir dele novamente.",	-- TODO: verify it.

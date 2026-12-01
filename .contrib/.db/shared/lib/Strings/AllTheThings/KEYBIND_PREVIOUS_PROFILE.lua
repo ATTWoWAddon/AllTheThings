@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Previous Profile",
 		de = "Vorheriges Profil",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Perfil anterior",	-- TODO: verify it.
+		mx = "Perfil anterior",	-- TODO: verify it.
 		fr = "Profil précédent",	-- TODO: verify it.
 		it = "Profilo precedente",	-- TODO: verify it.
 		pt = "Perfil Anterior",	-- TODO: verify it.

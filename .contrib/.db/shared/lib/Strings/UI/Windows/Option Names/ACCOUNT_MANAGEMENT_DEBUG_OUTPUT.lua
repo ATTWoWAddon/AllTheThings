@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Show Debug Output",
 		de = "Debug-Ausgabe anzeigen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Mostrar salida de depuración",	-- TODO: verify it.
+		mx = "Mostrar salida de debug",	-- TODO: verify it.
 		fr = "Afficher la sortie de débogage",	-- TODO: verify it.
 		it = "Mostra output di debug",	-- TODO: verify it.
 		ko = "디버그 출력 표시",	-- TODO: verify it.

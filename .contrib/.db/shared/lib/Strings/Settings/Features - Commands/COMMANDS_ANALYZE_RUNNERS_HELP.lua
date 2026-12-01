@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Prints stats for every ATT Runner",
 		de = "Gibt Statistiken für jeden ATT-Runner aus",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Muestra estadísticas de cada ATT Runner",	-- TODO: verify it.
+		mx = "Muestra estadísticas de cada ATT Runner",	-- TODO: verify it.
 		fr = "Affiche les statistiques de chaque Runner d'ATT",	-- TODO: verify it.
 		it = "Mostra le statistiche di ogni Runner di ATT",	-- TODO: verify it.
 		pt = "Exibe estatísticas de cada Runner do ATT",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Character Unique Data",
 		de = "Einzigartige Charakterdaten",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Datos únicos del personaje",	-- TODO: verify it.
+		mx = "Datos únicos del personaje",	-- TODO: verify it.
 		fr = "Données uniques du personnage",	-- TODO: verify it.
 		it = "Dati unici del personaggio",	-- TODO: verify it.
 		ko = "캐릭터 고유 데이터",	-- TODO: verify it.

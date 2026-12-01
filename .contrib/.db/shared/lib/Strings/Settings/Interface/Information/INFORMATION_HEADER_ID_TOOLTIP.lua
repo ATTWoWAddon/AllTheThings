@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The ID of an ATT header.",
 		de = "Die ID einer ATT-Überschrift.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El ID de un encabezado de ATT.",	-- TODO: verify it.
+		mx = "El ID de un encabezado de ATT.",	-- TODO: verify it.
 		fr = "L'ID d'un en-tête d'ATT.",	-- TODO: verify it.
 		it = "L'ID di un'intestazione di ATT.",	-- TODO: verify it.
 		pt = "O ID de um cabeçalho do ATT.",	-- TODO: verify it.

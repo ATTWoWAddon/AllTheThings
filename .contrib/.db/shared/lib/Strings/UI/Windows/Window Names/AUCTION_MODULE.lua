@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Auction Module",
 		de = "Auktionsmodul",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Módulo de subastas",	-- TODO: verify it.
+		mx = "Módulo de subastas",	-- TODO: verify it.
 		fr = "Module d'enchères",	-- TODO: verify it.
 		it = "Modulo aste",	-- TODO: verify it.
 		ko = "경매 모듈",	-- TODO: verify it.

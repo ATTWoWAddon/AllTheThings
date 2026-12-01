@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Allows toggling debug printing within ATT",
 		de = "Schaltet die Debug-Ausgabe in ATT um",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Permite activar o desactivar la impresión de depuración en ATT",	-- TODO: verify it.
+		mx = "Permite activar o desactivar la impresión de debug en ATT",	-- TODO: verify it.
 		fr = "Active ou désactive l'affichage de débogage dans ATT",	-- TODO: verify it.
 		it = "Attiva o disattiva la stampa di debug in ATT",	-- TODO: verify it.
 		pt = "Permite alternar a exibição de depuração no ATT",	-- TODO: verify it.

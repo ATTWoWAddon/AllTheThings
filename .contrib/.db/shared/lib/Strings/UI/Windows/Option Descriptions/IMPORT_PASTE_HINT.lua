@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Paste %s IDs or Global Reference [ATTC.CurrentCharacter.Quests] etc.",
 		de = "%s-IDs oder globale Referenz [ATTC.CurrentCharacter.Quests] usw. einfügen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Pega IDs de %s o una referencia global [ATTC.CurrentCharacter.Quests], etc.",	-- TODO: verify it.
+		mx = "Pega IDs de %s o una referencia global [ATTC.CurrentCharacter.Quests], etc.",	-- TODO: verify it.
 		fr = "Collez des ID de %s ou une référence globale [ATTC.CurrentCharacter.Quests], etc.",	-- TODO: verify it.
 		it = "Incolla gli ID %s o un riferimento globale [ATTC.CurrentCharacter.Quests], ecc.",	-- TODO: verify it.
 		ko = "%s ID 또는 전역 참조 [ATTC.CurrentCharacter.Quests] 등을 붙여 넣으세요.",	-- TODO: verify it.

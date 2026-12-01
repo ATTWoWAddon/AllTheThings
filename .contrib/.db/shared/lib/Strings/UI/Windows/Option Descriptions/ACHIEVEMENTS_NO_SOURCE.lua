@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "@CRIEVE: This achievement has not been sourced yet.",
 		de = "@CRIEVE: Dieser Erfolg hat noch keine Quelle.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "@CRIEVE: Este logro aún no tiene origen.",	-- TODO: verify it.
+		mx = "@CRIEVE: Este logro aún no tiene origen.",	-- TODO: verify it.
 		fr = "@CRIEVE : ce haut fait n'a pas encore de source.",	-- TODO: verify it.
 		it = "@CRIEVE: questa impresa non ha ancora una fonte.",	-- TODO: verify it.
 		ko = "@CRIEVE: 이 업적은 아직 출처가 등록되지 않았습니다.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "%d Soundpacks",
 		de = "%d Soundpakete",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "%d paquetes de sonidos",	-- TODO: verify it.
+		mx = "%d paquetes de sonidos",	-- TODO: verify it.
 		fr = "%d packs de sons",	-- TODO: verify it.
 		it = "%d pacchetti audio",	-- TODO: verify it.
 		pt = "%d Pacotes de Som",	-- TODO: verify it.

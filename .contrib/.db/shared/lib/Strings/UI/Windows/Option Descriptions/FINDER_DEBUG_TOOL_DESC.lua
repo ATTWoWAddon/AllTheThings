@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This is a contribution debug tool. NOT intended to be used by the majority of the player base.\n\nUsing this tool will lag your WoW every 5 seconds. Not sure why - likely a bad Blizzard Database thing.",
 		de = "Dies ist ein Debug-Werkzeug für Mitwirkende. NICHT für den Großteil der Spieler gedacht.\n\nDieses Werkzeug lässt dein WoW alle 5 Sekunden ruckeln. Warum, ist unklar - wahrscheinlich ein schlechtes Blizzard-Datenbank-Ding.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Esta es una herramienta de depuración para colaboradores. NO está pensada para la mayoría de los jugadores.\n\nUsar esta herramienta hará que tu WoW se ralentice cada 5 segundos. No sabemos por qué; probablemente sea algo de la base de datos de Blizzard.",	-- TODO: verify it.
+		mx = "Esta es una herramienta de depuración para colaboradores. NO está pensada para la mayoría de los jugadores.\n\nUsar esta herramienta hará que tu WoW se ralentice cada 5 segundos. No sabemos por qué; probablemente sea algo de la base de datos de Blizzard.",	-- TODO: verify it.
 		fr = "Ceci est un outil de débogage pour les contributeurs. Il n'est PAS destiné à la majorité des joueurs.\n\nUtiliser cet outil fera ralentir votre WoW toutes les 5 secondes. On ne sait pas trop pourquoi - sans doute un souci de base de données de Blizzard.",	-- TODO: verify it.
 		it = "Questo è uno strumento di debug per i collaboratori. NON è pensato per la maggior parte dei giocatori.\n\nUsare questo strumento farà rallentare il tuo WoW ogni 5 secondi. Non si sa bene perché - probabilmente un problema del database di Blizzard.",	-- TODO: verify it.
 		ko = "기여용 디버그 도구입니다. 대부분의 플레이어가 사용하도록 만든 것이 아닙니다.\n\n이 도구를 사용하면 5초마다 WoW가 버벅입니다. 이유는 모르겠지만 아마 블리자드 데이터베이스 문제일 것입니다.",	-- TODO: verify it.

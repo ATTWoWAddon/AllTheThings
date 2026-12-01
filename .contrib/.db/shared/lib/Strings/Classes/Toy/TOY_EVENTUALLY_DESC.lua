@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This is not officially a Toy yet, but it is something that SHOULD be a Toy! Keep this in your inventory until Blizzard makes it so!",
 		de = "Das ist offiziell noch kein Spielzeug, aber es SOLLTE eins sein! Behaltet es im Inventar, bis Blizzard es dazu macht!",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Esto aún no es oficialmente un juguete, ¡pero es algo que DEBERÍA serlo! ¡Guárdalo en tu inventario hasta que Blizzard lo convierta en uno!",	-- TODO: verify it.
+		mx = "Esto aún no es oficialmente un juguete, ¡pero es algo que DEBERÍA serlo! ¡Guárdalo en tu inventario hasta que Blizzard lo convierta en uno!",	-- TODO: verify it.
 		fr = "Ce n’est pas encore officiellement un jouet, mais ça DEVRAIT en être un ! Gardez-le dans votre inventaire jusqu’à ce que Blizzard en fasse un !",	-- TODO: verify it.
 		it = "Non è ancora ufficialmente un giocattolo, ma DOVREBBE esserlo! Tienilo nell'inventario finché Blizzard non lo renderà tale!",	-- TODO: verify it.
 		pt = "Isto ainda não é oficialmente um Brinquedo, mas é algo que DEVERIA ser um Brinquedo! Guarde-o no seu inventário até a Blizzard torná-lo um!",	-- TODO: verify it.

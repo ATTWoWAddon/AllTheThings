@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "How thick the borders of ATT windows are. Only square borders can be changed.",
 		de = "Wie dick die Rahmen der ATT Fenster sind. Nur eckige Rahmen können geändert werden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El grosor de los bordes de las ventanas de ATT. Solo se pueden cambiar los bordes cuadrados.",	-- TODO: verify it.
+		mx = "El grosor de los bordes de las ventanas de ATT. Solo se pueden cambiar los bordes cuadrados.",	-- TODO: verify it.
 		fr = "Épaisseur des bords des fenêtres d'ATT. Seuls les bords carrés peuvent être modifiés.",	-- TODO: verify it.
 		it = "Lo spessore dei bordi delle finestre di ATT. Si possono modificare solo i bordi quadrati.",	-- TODO: verify it.
 		pt = "A espessura das bordas das janelas do ATT. Só bordas quadradas podem ser alteradas.",	-- TODO: verify it.

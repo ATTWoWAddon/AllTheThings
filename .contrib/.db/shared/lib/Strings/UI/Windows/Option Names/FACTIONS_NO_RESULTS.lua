@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "No factions found.",
 		de = "Keine Fraktionen gefunden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "No se encontraron reputaciones.",	-- TODO: verify it.
+		mx = "No se encontraron reputaciones.",	-- TODO: verify it.
 		fr = "Aucune faction trouvée.",	-- TODO: verify it.
 		it = "Nessuna fazione trovata.",	-- TODO: verify it.
 		ko = "진영을 찾을 수 없습니다.",	-- TODO: verify it.

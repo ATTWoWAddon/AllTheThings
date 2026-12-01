@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Start Search",
 		de = "Suche starten",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Iniciar búsqueda",	-- TODO: verify it.
+		mx = "Iniciar búsqueda",	-- TODO: verify it.
 		fr = "Lancer la recherche",	-- TODO: verify it.
 		it = "Avvia ricerca",	-- TODO: verify it.
 		ko = "검색 시작",	-- TODO: verify it.

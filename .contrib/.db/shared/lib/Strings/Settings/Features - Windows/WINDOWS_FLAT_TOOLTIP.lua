@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Show this window as one flat list instead of grouped by category.\n\nApplies right away.",
 		de = "Dieses Fenster als eine flache Liste statt nach Kategorien gruppiert anzeigen.\n\nWird sofort angewendet.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Muestra esta ventana como una sola lista plana en lugar de agrupada por categoría.\n\nSe aplica al instante.",	-- TODO: verify it.
+		mx = "Muestra esta ventana como una sola lista plana en lugar de agrupada por categoría.\n\nSe aplica al instante.",	-- TODO: verify it.
 		fr = "Afficher cette fenêtre en une seule liste plate au lieu de la grouper par catégorie.\n\nS'applique immédiatement.",	-- TODO: verify it.
 		it = "Mostra questa finestra come un'unica lista piatta invece che raggruppata per categoria.\n\nSi applica subito.",	-- TODO: verify it.
 		pt = "Mostra esta janela como uma lista única em vez de agrupada por categoria.\n\nAplica-se imediatamente.",	-- TODO: verify it.

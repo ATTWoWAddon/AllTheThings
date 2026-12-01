@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Next Profile",
 		de = "Nächstes Profil",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Perfil siguiente",	-- TODO: verify it.
+		mx = "Perfil siguiente",	-- TODO: verify it.
 		fr = "Profil suivant",	-- TODO: verify it.
 		it = "Profilo successivo",	-- TODO: verify it.
 		pt = "Próximo Perfil",	-- TODO: verify it.

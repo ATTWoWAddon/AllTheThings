@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Bounty",
 		de = "Kopfgeld",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Recompensa",	-- TODO: verify it.
+		mx = "Recompensa",	-- TODO: verify it.
 		fr = "Prime",	-- TODO: verify it.
 		it = "Taglia",	-- TODO: verify it.
 		ko = "현상금",	-- TODO: verify it.

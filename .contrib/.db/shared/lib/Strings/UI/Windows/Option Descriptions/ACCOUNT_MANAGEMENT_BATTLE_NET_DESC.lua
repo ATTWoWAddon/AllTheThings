@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click here to toggle allowing Battle.net. Sometimes BNET breaks. If it does, you can enable sending messages the old fashioned way by turning this off!",
 		de = "Klicke hier, um Battle.net zu erlauben oder nicht. Manchmal funktioniert BNET nicht. Wenn das passiert, kannst du Nachrichten auf die altmodische Art senden, indem du dies ausschaltest!",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic aquí para permitir o no Battle.net. A veces BNET falla. ¡Si pasa, puedes enviar los mensajes a la antigua desactivando esto!",	-- TODO: verify it.
+		mx = "Haz click aquí para permitir o no Battle.net. A veces BNET falla. ¡Si pasa, puedes enviar los mensajes a la antigua desactivando esto!",	-- TODO: verify it.
 		fr = "Cliquez ici pour autoriser ou non Battle.net. Parfois, BNET ne fonctionne plus. Si c'est le cas, vous pouvez envoyer les messages à l'ancienne en désactivant cette option !",	-- TODO: verify it.
 		it = "Clicca qui per consentire o meno Battle.net. A volte BNET smette di funzionare. Se succede, puoi inviare i messaggi alla vecchia maniera disattivando questa opzione!",	-- TODO: verify it.
 		ko = "Battle.net 사용 허용 여부를 전환하려면 여기를 클릭하세요. 가끔 BNET이 고장 납니다. 그럴 때는 이 옵션을 끄면 예전 방식으로 메시지를 보낼 수 있습니다!",	-- TODO: verify it.

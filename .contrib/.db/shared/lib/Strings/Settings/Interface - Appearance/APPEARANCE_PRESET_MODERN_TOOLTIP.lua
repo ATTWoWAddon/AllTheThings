@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Sharp edges, a title bar and more space between the rows.",
 		de = "Scharfe Kanten, eine Titelleiste und mehr Abstand zwischen den Zeilen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Bordes rectos, una barra de título y más espacio entre las filas.",	-- TODO: verify it.
+		mx = "Bordes rectos, una barra de título y más espacio entre las filas.",	-- TODO: verify it.
 		fr = "Angles nets, une barre de titre et plus d'espace entre les lignes.",	-- TODO: verify it.
 		it = "Angoli netti, una barra del titolo e più spazio tra le righe.",	-- TODO: verify it.
 		pt = "Bordas retas, uma barra de título e mais espaço entre as linhas.",	-- TODO: verify it.

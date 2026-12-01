@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Class",
 		de = "Klasse",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Clase",	-- TODO: verify it.
+		mx = "Clase",	-- TODO: verify it.
 		fr = "Classe",	-- TODO: verify it.
 		it = "Classe",	-- TODO: verify it.
 		pt = "Classe",	-- TODO: verify it.

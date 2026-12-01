@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Text & Rows",
 		de = "Text & Zeilen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Texto y filas",	-- TODO: verify it.
+		mx = "Texto y filas",	-- TODO: verify it.
 		fr = "Texte & lignes",	-- TODO: verify it.
 		it = "Testo e righe",	-- TODO: verify it.
 		pt = "Texto e Linhas",	-- TODO: verify it.

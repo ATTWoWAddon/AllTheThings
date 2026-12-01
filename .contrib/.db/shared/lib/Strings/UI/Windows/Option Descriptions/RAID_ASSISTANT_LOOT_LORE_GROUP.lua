@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Group loot, round-robin for normal items, rolling for special ones.",
 		de = "Gruppenplündern, abwechselnd für normale Gegenstände, Würfeln für besondere.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Botín de grupo: por turnos para los objetos normales y con tirada para los especiales.",	-- TODO: verify it.
+		mx = "Botín de grupo: por turnos para los objetos normales y con tirada para los especiales.",	-- TODO: verify it.
 		fr = "Butin de groupe, chacun son tour pour les objets normaux, jet de dés pour les objets spéciaux.",	-- TODO: verify it.
 		it = "Bottino di gruppo, a turno per gli oggetti normali, tiro di dadi per quelli speciali.",	-- TODO: verify it.
 		ko = "파티 획득: 일반 아이템은 차례대로, 특별한 아이템은 주사위로 획득합니다.",	-- TODO: verify it.

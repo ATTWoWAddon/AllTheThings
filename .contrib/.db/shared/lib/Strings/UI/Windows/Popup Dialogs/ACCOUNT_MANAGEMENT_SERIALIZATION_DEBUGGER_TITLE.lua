@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Serialization Debugger",
 		de = "Serialisierungs-Debugger",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Depurador de serialización",	-- TODO: verify it.
+		mx = "Debugger de serialización",	-- TODO: verify it.
 		fr = "Débogueur de sérialisation",	-- TODO: verify it.
 		it = "Debugger di serializzazione",	-- TODO: verify it.
 		ko = "직렬화 디버거",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click to change the filter",
 		de = "Klicken, um den Filter zu ändern",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic para cambiar el filtro",	-- TODO: verify it.
+		mx = "Haz clic para cambiar el filtro",	-- TODO: verify it.
 		fr = "Cliquez pour changer le filtre",	-- TODO: verify it.
 		it = "Clicca per cambiare il filtro",	-- TODO: verify it.
 		ko = "클릭하여 필터 변경",	-- TODO: verify it.

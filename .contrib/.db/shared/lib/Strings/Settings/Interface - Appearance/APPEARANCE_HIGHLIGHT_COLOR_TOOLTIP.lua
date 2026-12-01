@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The color of the row you're hovering. White is the game's own highlight.",
 		de = "Die Farbe der Zeile unter dem Mauszeiger. Weiß ist die Hervorhebung des Spiels.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El color de la fila sobre la que pasas el cursor. El blanco es el resaltado propio del juego.",	-- TODO: verify it.
+		mx = "El color de la fila sobre la que pasas el cursor. El blanco es el resaltado propio del juego.",	-- TODO: verify it.
 		fr = "La couleur de la ligne survolée. Le blanc correspond à la surbrillance du jeu.",	-- TODO: verify it.
 		it = "Il colore della riga sotto il cursore. Il bianco è l'evidenziazione del gioco.",	-- TODO: verify it.
 		pt = "A cor da linha sob o cursor. Branco é o destaque padrão do jogo.",	-- TODO: verify it.

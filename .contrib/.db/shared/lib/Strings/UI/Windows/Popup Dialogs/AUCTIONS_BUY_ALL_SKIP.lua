@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Skip",
 		de = "Überspringen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Omitir",	-- TODO: verify it.
+		mx = "Omitir",	-- TODO: verify it.
 		fr = "Passer",	-- TODO: verify it.
 		it = "Salta",	-- TODO: verify it.
 		ko = "건너뛰기",	-- TODO: verify it.

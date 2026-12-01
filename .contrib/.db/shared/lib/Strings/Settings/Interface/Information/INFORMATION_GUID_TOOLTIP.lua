@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The game's unique identifier for this specific object.",
 		de = "Die eindeutige Kennung des Spiels für genau dieses Objekt.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El identificador único del juego para este objeto concreto.",	-- TODO: verify it.
+		mx = "El identificador único del juego para este objeto específico.",	-- TODO: verify it.
 		fr = "L'identifiant unique du jeu pour cet objet précis.",	-- TODO: verify it.
 		it = "L'identificatore univoco del gioco per questo specifico oggetto.",	-- TODO: verify it.
 		pt = "O identificador único do jogo para este objeto específico.",	-- TODO: verify it.

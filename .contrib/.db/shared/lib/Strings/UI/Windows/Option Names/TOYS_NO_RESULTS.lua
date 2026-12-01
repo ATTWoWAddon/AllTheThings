@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "No toys found.",
 		de = "Kein Spielzeug gefunden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "No se encontraron juguetes.",	-- TODO: verify it.
+		mx = "No se encontraron juguetes.",	-- TODO: verify it.
 		fr = "Aucun jouet trouvé.",	-- TODO: verify it.
 		it = "Nessun giocattolo trovato.",	-- TODO: verify it.
 		ko = "장난감을 찾을 수 없습니다.",	-- TODO: verify it.

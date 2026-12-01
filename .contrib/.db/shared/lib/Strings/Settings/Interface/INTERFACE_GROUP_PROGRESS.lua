@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Progress Text",
 		de = "Fortschrittstext",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Texto de progreso",	-- TODO: verify it.
+		mx = "Texto de progreso",	-- TODO: verify it.
 		fr = "Texte de progression",	-- TODO: verify it.
 		it = "Testo di progresso",	-- TODO: verify it.
 		pt = "Texto de Progresso",	-- TODO: verify it.

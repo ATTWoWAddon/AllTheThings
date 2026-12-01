@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Main List changes take effect after a UI reload.",
 		de = "Änderungen an der Hauptliste werden nach einem Neuladen des Interface wirksam.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Los cambios en la Lista Principal se aplican tras recargar la IU.",	-- TODO: verify it.
+		mx = "Los cambios en la Lista Principal se aplican tras recargar la IU.",	-- TODO: verify it.
 		fr = "Les modifications de la liste principale prennent effet après un rechargement de l'interface.",	-- TODO: verify it.
 		it = "Le modifiche alla Lista principale hanno effetto dopo un ricaricamento dell'interfaccia.",	-- TODO: verify it.
 		pt = "Alterações na Lista Principal entram em vigor após recarregar a interface.",	-- TODO: verify it.

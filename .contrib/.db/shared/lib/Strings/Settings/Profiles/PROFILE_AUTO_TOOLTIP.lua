@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The profile which is used while you are here (dungeons, raids and PvP for every character) or in this specialization (for this character). Afterwards your profile from before comes back, unless you switched profiles in the meantime.",
 		de = "Das Profil, das verwendet wird, während du hier bist (Dungeons, Schlachtzüge und PvP für jeden Charakter) oder in dieser Spezialisierung (für diesen Charakter). Danach kehrt dein vorheriges Profil zurück, sofern du nicht zwischendurch das Profil gewechselt hast.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El perfil que se usa mientras estás aquí (mazmorras, bandas y JcJ para todos los personajes) o en esta especialización (para este personaje). Después vuelve tu perfil anterior, salvo que hayas cambiado de perfil mientras tanto.",	-- TODO: verify it.
+		mx = "El perfil que se usa mientras estás aquí (calabozos, bandas y JcJ para todos los personajes) o en esta especialización (para este personaje). Después vuelve tu perfil anterior, a menos que hayas cambiado de perfil mientras tanto.",	-- TODO: verify it.
 		fr = "Le profil utilisé pendant que vous êtes ici (donjons, raids et JcJ pour chaque personnage) ou dans cette spécialisation (pour ce personnage). Ensuite, votre profil précédent revient, sauf si vous avez changé de profil entre-temps.",	-- TODO: verify it.
 		it = "Il profilo usato mentre ti trovi qui (spedizioni, incursioni e PvP per ogni personaggio) o con questa specializzazione (per questo personaggio). Dopo torna il profilo precedente, a meno che nel frattempo tu non abbia cambiato profilo.",	-- TODO: verify it.
 		pt = "O perfil usado enquanto você está aqui (masmorras, raides e JxJ para todos os personagens) ou nesta especialização (para este personagem). Depois, o perfil que você usava antes volta, a menos que você tenha trocado de perfil nesse meio-tempo.",	-- TODO: verify it.

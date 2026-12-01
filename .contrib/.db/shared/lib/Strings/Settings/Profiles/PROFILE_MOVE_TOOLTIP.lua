@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Move the Selected Profile in the list. The Next Profile keybind follows this order.",
 		de = "Verschiebt das ausgewählte Profil in der Liste. Die Tastenbelegung für das nächste Profil folgt dieser Reihenfolge.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Mueve el perfil seleccionado en la lista. El atajo Siguiente perfil sigue este orden.",	-- TODO: verify it.
+		mx = "Mueve el perfil seleccionado en la lista. El atajo Siguiente perfil sigue este orden.",	-- TODO: verify it.
 		fr = "Déplace le profil sélectionné dans la liste. Le raccourci Profil suivant suit cet ordre.",	-- TODO: verify it.
 		it = "Sposta il profilo selezionato nell'elenco. Il tasto rapido Profilo successivo segue quest'ordine.",	-- TODO: verify it.
 		pt = "Move o Perfil Selecionado na lista. O atalho Próximo Perfil segue esta ordem.",	-- TODO: verify it.

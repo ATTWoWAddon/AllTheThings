@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The ID of a bonus applied to this version of the item.",
 		de = "Die ID eines Bonus, der auf diese Version des Gegenstands angewendet wird.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El ID de una bonificación aplicada a esta versión del objeto.",	-- TODO: verify it.
+		mx = "El ID de una bonificación aplicada a esta versión del objeto.",	-- TODO: verify it.
 		fr = "L'ID d'un bonus appliqué à cette version de l'objet.",	-- TODO: verify it.
 		it = "L'ID di un bonus applicato a questa versione dell'oggetto.",	-- TODO: verify it.
 		pt = "O ID de um bônus aplicado a esta versão do item.",	-- TODO: verify it.

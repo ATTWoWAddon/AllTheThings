@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Lists",
 		de = "Listen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Listas",	-- TODO: verify it.
+		mx = "Listas",	-- TODO: verify it.
 		fr = "Listes",	-- TODO: verify it.
 		it = "Elenchi",	-- TODO: verify it.
 		pt = "Listas",	-- TODO: verify it.

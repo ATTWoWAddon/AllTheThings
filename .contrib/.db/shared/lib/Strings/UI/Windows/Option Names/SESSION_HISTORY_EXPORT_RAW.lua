@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Export Raw Data",
 		de = "Rohdaten exportieren",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Exportar datos sin procesar",	-- TODO: verify it.
+		mx = "Exportar datos sin procesar",	-- TODO: verify it.
 		fr = "Exporter les données brutes",	-- TODO: verify it.
 		it = "Esporta dati grezzi",	-- TODO: verify it.
 		ko = "원시 데이터 내보내기",	-- TODO: verify it.

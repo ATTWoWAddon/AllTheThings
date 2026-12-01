@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Text Size",
 		de = "Textgröße",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Tamaño del texto",	-- TODO: verify it.
+		mx = "Tamaño del texto",	-- TODO: verify it.
 		fr = "Taille du texte",	-- TODO: verify it.
 		it = "Dimensione del testo",	-- TODO: verify it.
 		pt = "Tamanho do Texto",	-- TODO: verify it.

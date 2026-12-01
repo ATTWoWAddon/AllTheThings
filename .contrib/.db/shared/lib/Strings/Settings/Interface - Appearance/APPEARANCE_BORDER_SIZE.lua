@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Border Thickness",
 		de = "Rahmenstärke",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Grosor del borde",	-- TODO: verify it.
+		mx = "Grosor del borde",	-- TODO: verify it.
 		fr = "Épaisseur des bords",	-- TODO: verify it.
 		it = "Spessore del bordo",	-- TODO: verify it.
 		pt = "Espessura da Borda",	-- TODO: verify it.

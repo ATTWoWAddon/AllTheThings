@@ -44,8 +44,8 @@ addVersionFlavor({
 addVersionFlavor({
 	en = "or a murloc will scream outside your window tonight.",
 	de = "oder heute Nacht schreit ein Murloc vor deinem Fenster.",	-- TODO: verify it.
-	-- TODO: es = "",
-	-- TODO: mx = "",
+	es = "o un múrloc gritará esta noche junto a tu ventana.",	-- TODO: verify it.
+	mx = "o un múrloc gritará esta noche junto a tu ventana.",	-- TODO: verify it.
 	fr = "ou un murloc hurlera sous votre fenêtre cette nuit.",	-- TODO: verify it.
 	it = "o stanotte un murloc urlerà fuori dalla tua finestra.",	-- TODO: verify it.
 	pt = "ou um murloc vai gritar do lado de fora da sua janela esta noite.",	-- TODO: verify it.
@@ -57,8 +57,8 @@ addVersionFlavor({
 addVersionFlavor({
 	en = "because collecting is just hoarding with extra steps.",
 	de = "denn Sammeln ist nur Horten mit Extraschritten.",	-- TODO: verify it.
-	-- TODO: es = "",
-	-- TODO: mx = "",
+	es = "porque coleccionar es solo acaparar con pasos extra.",	-- TODO: verify it.
+	mx = "porque coleccionar es solo acaparar con pasos extra.",	-- TODO: verify it.
 	fr = "car collectionner, c'est juste amasser avec des étapes en plus.",	-- TODO: verify it.
 	it = "perché collezionare è solo accumulare con passaggi in più.",	-- TODO: verify it.
 	pt = "porque colecionar é só acumular com etapas extras.",	-- TODO: verify it.
@@ -83,8 +83,8 @@ addVersionFlavor({
 addVersionFlavor({
 	en = "or your battle pets will unionize.",
 	de = "oder deine Kampfhaustiere gründen eine Gewerkschaft.",	-- TODO: verify it.
-	-- TODO: es = "",
-	-- TODO: mx = "",
+	es = "o tus mascotas de duelo formarán un sindicato.",	-- TODO: verify it.
+	mx = "o tus mascotas de batalla formarán un sindicato.",	-- TODO: verify it.
 	fr = "ou vos mascottes de combat vont se syndiquer.",	-- TODO: verify it.
 	it = "o le tue mascotte da combattimento fonderanno un sindacato.",	-- TODO: verify it.
 	pt = "ou seus mascotes de batalha vão formar um sindicato.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Harvest Exploration",
 		de = "Erkundung sammeln",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Recopilar exploración",	-- TODO: verify it.
+		mx = "Recopilar exploración",	-- TODO: verify it.
 		fr = "Collecter l'exploration",	-- TODO: verify it.
 		it = "Raccogli esplorazione",	-- TODO: verify it.
 		ko = "탐험 수집",	-- TODO: verify it.

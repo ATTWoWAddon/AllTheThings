@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Clear Harvested Item Database",
 		de = "Gesammelte Gegenstandsdatenbank löschen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Borrar base de datos de objetos recopilados",	-- TODO: verify it.
+		mx = "Borrar base de datos de objetos recopilados",	-- TODO: verify it.
 		fr = "Effacer la base d'objets collectés",	-- TODO: verify it.
 		it = "Cancella database degli oggetti raccolti",	-- TODO: verify it.
 		ko = "수집한 아이템 데이터베이스 지우기",	-- TODO: verify it.

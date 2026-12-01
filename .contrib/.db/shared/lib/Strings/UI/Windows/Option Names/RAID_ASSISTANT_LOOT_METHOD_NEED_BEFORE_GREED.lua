@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Need Before Greed",
 		de = "Bedarf vor Gier",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Necesidad antes que codicia",	-- TODO: verify it.
+		mx = "Necesidad antes que codicia",	-- TODO: verify it.
 		fr = "Le besoin avant la cupidité",	-- TODO: verify it.
 		it = "Necessità prima di avidità",	-- TODO: verify it.
 		ko = "입찰 우선 획득",	-- TODO: verify it.

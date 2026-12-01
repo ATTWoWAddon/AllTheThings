@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Allows changing some load behavior of ATT to spread out the load sequence across many more game frames, potentially allowing successful loading in some game environments or locations where tighter addon restrictions may temporarily exist.",
 		de = "Ändert das Ladeverhalten von ATT, sodass der Ladevorgang auf viel mehr Frames verteilt wird. Das kann das Laden in Umgebungen oder an Orten ermöglichen, an denen vorübergehend strengere Addon-Beschränkungen gelten.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Permite cambiar parte del comportamiento de carga de ATT para repartir la secuencia de carga entre muchos más fotogramas del juego, lo que puede permitir una carga correcta en algunos entornos o ubicaciones del juego donde puedan existir temporalmente restricciones más estrictas para los addons.",	-- TODO: verify it.
+		mx = "Permite cambiar parte del comportamiento de carga de ATT para repartir la secuencia de carga entre muchos más fotogramas del juego, lo que puede permitir una carga correcta en algunos entornos o ubicaciones del juego donde puedan existir temporalmente restricciones más estrictas para los addons.",	-- TODO: verify it.
 		fr = "Modifie le chargement d'ATT pour le répartir sur beaucoup plus d'images, ce qui peut permettre de charger dans des environnements ou lieux où des restrictions plus strictes sur les addons s'appliquent temporairement.",	-- TODO: verify it.
 		it = "Modifica il caricamento di ATT per distribuirlo su molti più frame, il che può permettere di caricare in ambienti o luoghi dove sono temporaneamente attive restrizioni più rigide per gli addon.",	-- TODO: verify it.
 		pt = "Permite alterar parte do comportamento de carregamento do ATT para distribuir a sequência de carregamento por muito mais quadros do jogo, o que pode permitir carregar com sucesso em alguns ambientes ou locais do jogo onde restrições mais rígidas a addons possam existir temporariamente.",	-- TODO: verify it.

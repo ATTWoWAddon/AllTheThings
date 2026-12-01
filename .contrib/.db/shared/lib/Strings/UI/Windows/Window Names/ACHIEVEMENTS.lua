@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Achievements",
 		de = "Erfolge",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Logros",	-- TODO: verify it.
+		mx = "Logros",	-- TODO: verify it.
 		fr = "Hauts faits",	-- TODO: verify it.
 		it = "Imprese",	-- TODO: verify it.
 		ko = "업적",	-- TODO: verify it.

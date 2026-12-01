@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Parent",
 		de = "Übergeordnet",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Superior",	-- TODO: verify it.
+		mx = "Superior",	-- TODO: verify it.
 		fr = "Parent",	-- TODO: verify it.
 		it = "Genitore",	-- TODO: verify it.
 		pt = "Pai",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Missing",
 		de = "Fehlt",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Falta",	-- TODO: verify it.
+		mx = "Falta",	-- TODO: verify it.
 		fr = "Manquant",	-- TODO: verify it.
 		it = "Mancante",	-- TODO: verify it.
 		ko = "누락",	-- TODO: verify it.

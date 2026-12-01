@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Clear History",
 		de = "Verlauf leeren",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Borrar historial",	-- TODO: verify it.
+		mx = "Borrar historial",	-- TODO: verify it.
 		fr = "Effacer l'historique",	-- TODO: verify it.
 		it = "Cancella cronologia",	-- TODO: verify it.
 		ko = "기록 지우기",	-- TODO: verify it.

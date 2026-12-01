@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The following quests are missing from Questie, but were found in the ATT DB!",
 		de = "Die folgenden Quests fehlen in Questie, wurden aber in der ATT-Datenbank gefunden!",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "¡Las siguientes misiones faltan en Questie, pero se encontraron en la base de datos de ATT!",	-- TODO: verify it.
+		mx = "¡Las siguientes misiones faltan en Questie, pero se encontraron en la base de datos de ATT!",	-- TODO: verify it.
 		fr = "Les quêtes suivantes sont absentes de Questie, mais ont été trouvées dans la base de données d'ATT !",	-- TODO: verify it.
 		it = "Le seguenti missioni mancano in Questie, ma sono state trovate nel database di ATT!",	-- TODO: verify it.
 		ko = "다음 퀘스트는 Questie에 없지만 ATT DB에서 발견되었습니다!",	-- TODO: verify it.

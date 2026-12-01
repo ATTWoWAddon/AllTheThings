@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Session History",
 		de = "Sitzungsverlauf",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Historial de sesión",	-- TODO: verify it.
+		mx = "Historial de sesión",	-- TODO: verify it.
 		fr = "Historique de session",	-- TODO: verify it.
 		it = "Cronologia sessione",	-- TODO: verify it.
 		ko = "세션 기록",	-- TODO: verify it.

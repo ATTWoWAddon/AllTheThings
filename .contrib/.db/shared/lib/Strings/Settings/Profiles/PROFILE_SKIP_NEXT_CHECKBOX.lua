@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Skip with Next Profile",
 		de = "Bei nächstem Profil überspringen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Omitir con Siguiente perfil",	-- TODO: verify it.
+		mx = "Omitir con Siguiente perfil",	-- TODO: verify it.
 		fr = "Ignorer avec Profil suivant",	-- TODO: verify it.
 		it = "Salta con Profilo successivo",	-- TODO: verify it.
 		pt = "Pular com Próximo Perfil",	-- TODO: verify it.

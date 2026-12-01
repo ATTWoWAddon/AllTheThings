@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Master looter, designated player distributes loot.",
 		de = "Plündermeister, ein bestimmter Spieler verteilt die Beute.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Maestro despojador: un jugador designado reparte el botín.",	-- TODO: verify it.
+		mx = "Maestro despojador: un jugador designado reparte el botín.",	-- TODO: verify it.
 		fr = "Responsable du butin, un joueur désigné distribue le butin.",	-- TODO: verify it.
 		it = "Responsabile del bottino, un giocatore designato distribuisce il bottino.",	-- TODO: verify it.
 		ko = "담당자 획득: 지정된 플레이어가 전리품을 분배합니다.",	-- TODO: verify it.

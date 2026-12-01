@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Personal Loot",
 		de = "Persönliche Beute",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Botín personal",	-- TODO: verify it.
+		mx = "Botín personal",	-- TODO: verify it.
 		fr = "Butin personnel",	-- TODO: verify it.
 		it = "Bottino personale",	-- TODO: verify it.
 		ko = "개인 획득",	-- TODO: verify it.

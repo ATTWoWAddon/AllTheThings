@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Open the Auction House to use Buy All.",
 		de = "Das Auktionshaus öffnen, um „Alle kaufen“ zu verwenden.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Abre la casa de subastas para usar Comprar todo.",	-- TODO: verify it.
+		mx = "Abre la casa de subastas para usar Comprar todo.",	-- TODO: verify it.
 		fr = "Ouvrez l'hôtel des ventes pour utiliser Tout acheter.",	-- TODO: verify it.
 		it = "Apri la casa d'aste per usare Compra tutto.",	-- TODO: verify it.
 		ko = "모두 구매를 사용하려면 경매장을 여세요.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Copied to your clipboard.",
 		de = "In die Zwischenablage kopiert.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Copiado a tu portapapeles.",	-- TODO: verify it.
+		mx = "Copiado a tu portapapeles.",	-- TODO: verify it.
 		fr = "Copié dans le presse-papiers.",	-- TODO: verify it.
 		it = "Copiato negli appunti.",	-- TODO: verify it.
 		pt = "Copiado para a área de transferência.",	-- TODO: verify it.

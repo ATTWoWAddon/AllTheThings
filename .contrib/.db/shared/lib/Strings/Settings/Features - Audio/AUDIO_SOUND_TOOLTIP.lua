@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Whether this type of sound is played. Click Play Next to hear its sounds one after another.",
 		de = "Ob diese Art von Sound abgespielt wird. Klicke auf „Nächsten abspielen“, um die Sounds nacheinander zu hören.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Si se reproduce este tipo de sonido. Haz clic en Reproducir siguiente para escuchar sus sonidos uno tras otro.",	-- TODO: verify it.
+		mx = "Si se reproduce este tipo de sonido. Haz click en Reproducir siguiente para escuchar sus sonidos uno tras otro.",	-- TODO: verify it.
 		fr = "Indique si ce type de son est joué. Cliquez sur « Jouer le suivant » pour entendre ses sons l'un après l'autre.",	-- TODO: verify it.
 		it = "Indica se questo tipo di suono viene riprodotto. Clicca su «Riproduci il successivo» per ascoltarne i suoni uno dopo l'altro.",	-- TODO: verify it.
 		pt = "Define se este tipo de som é tocado. Clique em Tocar Próximo para ouvir seus sons um após o outro.",	-- TODO: verify it.

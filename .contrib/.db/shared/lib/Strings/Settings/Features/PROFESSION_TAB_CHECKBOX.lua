@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Show the Profession List Tab",
 		de = "Reiter für die Berufsliste anzeigen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Mostrar la pestaña de la Lista de profesiones",	-- TODO: verify it.
+		mx = "Mostrar la pestaña de la Lista de profesiones",	-- TODO: verify it.
 		fr = "Afficher l'onglet de la liste des métiers",	-- TODO: verify it.
 		it = "Mostra la scheda della Lista Professioni",	-- TODO: verify it.
 		pt = "Mostrar a Aba da Lista de Profissões",	-- TODO: verify it.

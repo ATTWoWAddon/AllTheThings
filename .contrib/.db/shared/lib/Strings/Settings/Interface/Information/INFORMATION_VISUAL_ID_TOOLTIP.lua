@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The ID of the appearance, which items with the same look share.",
 		de = "Die ID der Vorlage, die Gegenstände mit gleichem Aussehen teilen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El ID de la apariencia, que comparten los objetos con el mismo aspecto.",	-- TODO: verify it.
+		mx = "El ID de la apariencia, que comparten los objetos con el mismo aspecto.",	-- TODO: verify it.
 		fr = "L'ID de l'apparence, partagé par les objets ayant le même aspect.",	-- TODO: verify it.
 		it = "L'ID dell'aspetto, condiviso dagli oggetti con lo stesso aspetto.",	-- TODO: verify it.
 		pt = "O ID da aparência, compartilhado por itens com o mesmo visual.",	-- TODO: verify it.

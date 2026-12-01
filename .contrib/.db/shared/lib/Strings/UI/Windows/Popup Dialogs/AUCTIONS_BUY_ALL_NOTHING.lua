@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "There are no uncollected appearances within your Maximum Price to buy.",
 		de = "Es gibt keine nicht gesammelten Vorlagen innerhalb deines Höchstpreises zu kaufen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "No hay apariencias sin coleccionar dentro de tu precio máximo para comprar.",	-- TODO: verify it.
+		mx = "No hay apariencias sin coleccionar dentro de tu precio máximo para comprar.",	-- TODO: verify it.
 		fr = "Aucune apparence non collectée à acheter dans la limite de votre prix maximum.",	-- TODO: verify it.
 		it = "Non ci sono aspetti non raccolti da comprare entro il tuo prezzo massimo.",	-- TODO: verify it.
 		ko = "최고 가격 이내에서 구매할 수집하지 않은 형상이 없습니다.",	-- TODO: verify it.

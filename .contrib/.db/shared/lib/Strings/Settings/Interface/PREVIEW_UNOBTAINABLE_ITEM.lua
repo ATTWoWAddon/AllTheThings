@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Unobtainable Item",
 		de = "Unerreichbarer Gegenstand",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Objeto no conseguible",	-- TODO: verify it.
+		mx = "Objeto no obtenible",	-- TODO: verify it.
 		fr = "Objet inaccessible",	-- TODO: verify it.
 		it = "Oggetto non ottenibile",	-- TODO: verify it.
 		pt = "Item Não Obtível",	-- TODO: verify it.

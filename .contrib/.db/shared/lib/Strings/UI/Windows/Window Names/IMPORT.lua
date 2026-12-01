@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Import",
 		de = "Importieren",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Importar",	-- TODO: verify it.
+		mx = "Importar",	-- TODO: verify it.
 		fr = "Importer",	-- TODO: verify it.
 		it = "Importa",	-- TODO: verify it.
 		ko = "가져오기",	-- TODO: verify it.

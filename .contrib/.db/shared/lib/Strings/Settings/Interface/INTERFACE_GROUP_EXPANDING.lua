@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Expanding & Sorting",
 		de = "Ausklappen & Sortieren",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Expandir y ordenar",	-- TODO: verify it.
+		mx = "Expandir y ordenar",	-- TODO: verify it.
 		fr = "Développement et tri",	-- TODO: verify it.
 		it = "Espansione e ordinamento",	-- TODO: verify it.
 		pt = "Expansão e Ordenação",	-- TODO: verify it.

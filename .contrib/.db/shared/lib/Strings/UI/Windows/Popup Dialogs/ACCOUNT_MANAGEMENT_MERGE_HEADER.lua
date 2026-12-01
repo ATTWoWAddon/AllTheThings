@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "MERGE CHARACTER DATA:\n%s,",
 		de = "CHARAKTERDATEN ZUSAMMENFÜHREN:\n%s,",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "FUSIONAR DATOS DE PERSONAJE:\n%s,",	-- TODO: verify it.
+		mx = "FUSIONAR DATOS DE PERSONAJE:\n%s,",	-- TODO: verify it.
 		fr = "FUSIONNER LES DONNÉES DU PERSONNAGE :\n%s,",	-- TODO: verify it.
 		it = "UNISCI DATI DEL PERSONAGGIO:\n%s,",	-- TODO: verify it.
 		ko = "캐릭터 데이터 병합:\n%s,",	-- TODO: verify it.

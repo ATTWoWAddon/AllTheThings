@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click this button to select a random campsite based on what you're missing.",
 		de = "Klick diesen Knopf um ein zufälliges Lager auszuwählen, das Euch noch fehlt.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic en este botón para seleccionar un campamento aleatorio basado en lo que te falta.",	-- TODO: verify it.
+		mx = "Haz click en este botón para seleccionar un sitio de acampado aleatorio basado en lo que te falta.",	-- TODO: verify it.
 		fr = "Cliquez sur ce bouton pour sélectionner un campement aléatoire basé sur ce qu’il vous manque.",	-- TODO: verify it.
 		it = "Clicca questo pulsante per selezionare un accampamento casuale in base a ciò che ti manca.",	-- TODO: verify it.
 		pt = "Clique neste botão para selecionar um acampamento aleatório com base no que está faltando.",	-- TODO: verify it.

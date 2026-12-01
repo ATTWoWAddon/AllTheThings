@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Race Specific Things",
 		de = "Volksspezifische Dinge",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Cosas específicas de raza",	-- TODO: verify it.
+		mx = "Cosas específicas de raza",	-- TODO: verify it.
 		fr = "Éléments propres aux races",	-- TODO: verify it.
 		it = "Elementi specifici di razza",	-- TODO: verify it.
 		ko = "종족 전용 항목",	-- TODO: verify it.

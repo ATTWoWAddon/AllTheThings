@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Item Finder",
 		de = "Gegenstandssuche",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Buscador de objetos",	-- TODO: verify it.
+		mx = "Buscador de objetos",	-- TODO: verify it.
 		fr = "Recherche d'objets",	-- TODO: verify it.
 		it = "Cerca oggetti",	-- TODO: verify it.
 		ko = "아이템 찾기",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Toggles the %s window.",
 		de = "Schaltet das Fenster %s ein/aus.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Muestra u oculta la ventana %s.",	-- TODO: verify it.
+		mx = "Muestra u oculta la ventana %s.",	-- TODO: verify it.
 		fr = "Affiche / masque la fenêtre %s.",	-- TODO: verify it.
 		it = "Mostra/nasconde la finestra %s.",	-- TODO: verify it.
 		pt = "Alterna a janela %s.",	-- TODO: verify it.

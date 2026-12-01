@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Make a new profile from a text which was exported. It gets the name in the New Profile box, or else its own name.",
 		de = "Erstellt ein neues Profil aus einem exportierten Text. Es erhält den Namen aus dem Feld Neues Profil oder sonst seinen eigenen Namen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Crea un perfil nuevo a partir de un texto exportado. Recibe el nombre de la casilla Nuevo perfil o, si no, su propio nombre.",	-- TODO: verify it.
+		mx = "Crea un perfil nuevo a partir de un texto exportado. Recibe el nombre de la casilla Nuevo perfil o, si no, su propio nombre.",	-- TODO: verify it.
 		fr = "Crée un nouveau profil à partir d'un texte exporté. Il prend le nom indiqué dans le champ Nouveau profil, ou sinon son propre nom.",	-- TODO: verify it.
 		it = "Crea un nuovo profilo da un testo esportato. Prende il nome inserito nel campo Nuovo profilo, altrimenti il proprio nome.",	-- TODO: verify it.
 		pt = "Cria um novo perfil a partir de um texto exportado. Ele recebe o nome da caixa Novo Perfil ou, se vazia, o próprio nome.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Title Background",
 		de = "Titelhintergrund",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Fondo del título",	-- TODO: verify it.
+		mx = "Fondo del título",	-- TODO: verify it.
 		fr = "Fond du titre",	-- TODO: verify it.
 		it = "Sfondo del titolo",	-- TODO: verify it.
 		pt = "Fundo do Título",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Dungeons",
 		de = "Dungeons",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Mazmorras",	-- TODO: verify it.
+		mx = "Calabozos",	-- TODO: verify it.
 		fr = "Donjons",	-- TODO: verify it.
 		it = "Spedizioni",	-- TODO: verify it.
 		pt = "Masmorras",	-- TODO: verify it.

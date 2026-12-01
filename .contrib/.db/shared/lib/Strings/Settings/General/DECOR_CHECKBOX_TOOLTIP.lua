@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Enable this option to track warband decor completion.",
 		de = "Aktiviere diese Option, um die Dekorationen der Kriegsmeute zu verfolgen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Activa esta opción para rastrear el completado de decoraciones de la banda guerrera.",	-- TODO: verify it.
+		mx = "Activa esta opción para rastrear el completado de decoraciones de la tropa.",	-- TODO: verify it.
 		fr = "Activez cette option pour suivre les décorations du bataillon.",	-- TODO: verify it.
 		it = "Attiva questa opzione per tracciare le decorazioni della brigata.",	-- TODO: verify it.
 		pt = "Ative esta opção para acompanhar a conclusão de decorações do bando de guerra.",	-- TODO: verify it.

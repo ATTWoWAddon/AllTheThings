@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click this button to clear all of the cached auction data.",
 		de = "Klicke auf diese Schaltfläche, um alle zwischengespeicherten Auktionsdaten zu löschen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic en este botón para borrar todos los datos de subastas en caché.",	-- TODO: verify it.
+		mx = "Haz click en este botón para borrar todos los datos de subastas en caché.",	-- TODO: verify it.
 		fr = "Cliquez sur ce bouton pour effacer toutes les données d'enchères en cache.",	-- TODO: verify it.
 		it = "Clicca su questo pulsante per cancellare tutti i dati delle aste in cache.",	-- TODO: verify it.
 		ko = "캐시된 모든 경매 데이터를 지우려면 이 버튼을 클릭하세요.",	-- TODO: verify it.

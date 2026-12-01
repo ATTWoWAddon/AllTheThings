@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Needs: %s",
 		de = "Benötigt: %s",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Requiere: %s",	-- TODO: verify it.
+		mx = "Requiere: %s",	-- TODO: verify it.
 		fr = "Nécessite : %s",	-- TODO: verify it.
 		it = "Richiede: %s",	-- TODO: verify it.
 		pt = "Requer: %s",	-- TODO: verify it.

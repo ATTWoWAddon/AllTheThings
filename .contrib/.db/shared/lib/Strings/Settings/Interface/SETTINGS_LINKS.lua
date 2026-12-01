@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Links",
 		de = "Links",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Enlaces",	-- TODO: verify it.
+		mx = "Enlaces",	-- TODO: verify it.
 		fr = "Liens",	-- TODO: verify it.
 		it = "Link",	-- TODO: verify it.
 		pt = "Links",	-- TODO: verify it.

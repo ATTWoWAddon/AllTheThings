@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Larger text and icons which are easier to read.",
 		de = "Größerer Text und größere Symbole, die leichter zu lesen sind.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Texto e iconos más grandes y fáciles de leer.",	-- TODO: verify it.
+		mx = "Texto e iconos más grandes y fáciles de leer.",	-- TODO: verify it.
 		fr = "Texte et icônes plus grands, plus faciles à lire.",	-- TODO: verify it.
 		it = "Testo e icone più grandi, più facili da leggere.",	-- TODO: verify it.
 		pt = "Texto e ícones maiores, mais fáceis de ler.",	-- TODO: verify it.

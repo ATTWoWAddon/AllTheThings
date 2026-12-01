@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Full Data List",
 		de = "Vollständige Datenliste",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Lista completa de datos",	-- TODO: verify it.
+		mx = "Lista completa de datos",	-- TODO: verify it.
 		fr = "Liste complète des données",	-- TODO: verify it.
 		it = "Elenco completo dei dati",	-- TODO: verify it.
 		ko = "전체 데이터 목록",	-- TODO: verify it.

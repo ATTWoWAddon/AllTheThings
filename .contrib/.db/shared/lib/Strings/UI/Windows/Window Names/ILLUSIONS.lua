@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Illusions",
 		de = "Illusionen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Ilusiones",	-- TODO: verify it.
+		mx = "Ilusiones",	-- TODO: verify it.
 		fr = "Illusions",	-- TODO: verify it.
 		it = "Illusioni",	-- TODO: verify it.
 		ko = "환영",	-- TODO: verify it.

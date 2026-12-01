@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "In Main List",
 		de = "In der Hauptliste",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "En la Lista Principal",	-- TODO: verify it.
+		mx = "En la Lista Principal",	-- TODO: verify it.
 		fr = "Dans la liste principale",	-- TODO: verify it.
 		it = "Nella Lista principale",	-- TODO: verify it.
 		pt = "Na Lista Principal",	-- TODO: verify it.

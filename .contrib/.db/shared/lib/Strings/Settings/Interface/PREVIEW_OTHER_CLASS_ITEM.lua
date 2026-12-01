@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Another Class's Item",
 		de = "Gegenstand einer anderen Klasse",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Objeto de otra clase",	-- TODO: verify it.
+		mx = "Objeto de otra clase",	-- TODO: verify it.
 		fr = "Objet d'une autre classe",	-- TODO: verify it.
 		it = "Oggetto di un'altra classe",	-- TODO: verify it.
 		pt = "Item de Outra Classe",	-- TODO: verify it.

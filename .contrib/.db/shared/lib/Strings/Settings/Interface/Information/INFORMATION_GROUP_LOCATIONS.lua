@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Locations & Sources",
 		de = "Orte & Quellen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Ubicaciones y orígenes",	-- TODO: verify it.
+		mx = "Ubicaciones y orígenes",	-- TODO: verify it.
 		fr = "Lieux et sources",	-- TODO: verify it.
 		it = "Luoghi e fonti",	-- TODO: verify it.
 		pt = "Locais e Origens",	-- TODO: verify it.

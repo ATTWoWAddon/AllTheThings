@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Cosmetics",
 		de = "Kosmetik",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Cosméticos",	-- TODO: verify it.
+		mx = "Cosméticos",	-- TODO: verify it.
 		fr = "Cosmétiques",	-- TODO: verify it.
 		it = "Cosmetici",	-- TODO: verify it.
 		pt = "Cosméticos",	-- TODO: verify it.

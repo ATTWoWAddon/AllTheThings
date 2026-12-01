@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Group Characters by Faction",
 		de = "Charaktere nach Fraktion gruppieren",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Agrupar personajes por facción",	-- TODO: verify it.
+		mx = "Agrupar personajes por facción",	-- TODO: verify it.
 		fr = "Regrouper les personnages par faction",	-- TODO: verify it.
 		it = "Raggruppa personaggi per fazione",	-- TODO: verify it.
 		pt = "Agrupar Personagens por Facção",	-- TODO: verify it.

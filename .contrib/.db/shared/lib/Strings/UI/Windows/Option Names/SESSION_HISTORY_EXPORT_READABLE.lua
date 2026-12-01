@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Export Readable Data",
 		de = "Lesbare Daten exportieren",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Exportar datos legibles",	-- TODO: verify it.
+		mx = "Exportar datos legibles",	-- TODO: verify it.
 		fr = "Exporter les données lisibles",	-- TODO: verify it.
 		it = "Esporta dati leggibili",	-- TODO: verify it.
 		ko = "읽기 쉬운 데이터 내보내기",	-- TODO: verify it.

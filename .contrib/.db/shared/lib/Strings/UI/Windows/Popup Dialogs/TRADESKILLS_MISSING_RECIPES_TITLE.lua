@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Missing Recipes",
 		de = "Fehlende Rezepte",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Recetas que faltan",	-- TODO: verify it.
+		mx = "Recetas que faltan",	-- TODO: verify it.
 		fr = "Recettes manquantes",	-- TODO: verify it.
 		it = "Ricette mancanti",	-- TODO: verify it.
 		ko = "누락된 제조법",	-- TODO: verify it.

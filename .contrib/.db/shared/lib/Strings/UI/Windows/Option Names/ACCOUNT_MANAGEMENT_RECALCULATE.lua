@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Recalculate Account Wide Data",
 		de = "Accountweite Daten neu berechnen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Recalcular datos de toda la cuenta",	-- TODO: verify it.
+		mx = "Recalcular datos de toda la cuenta",	-- TODO: verify it.
 		fr = "Recalculer les données du compte",	-- TODO: verify it.
 		it = "Ricalcola i dati dell'account",	-- TODO: verify it.
 		ko = "계정 전체 데이터 재계산",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Show Scroll Bars",
 		de = "Bildlaufleisten anzeigen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Mostrar barras de desplazamiento",	-- TODO: verify it.
+		mx = "Mostrar barras de desplazamiento",	-- TODO: verify it.
 		fr = "Afficher les barres de défilement",	-- TODO: verify it.
 		it = "Mostra barre di scorrimento",	-- TODO: verify it.
 		pt = "Mostrar Barras de Rolagem",	-- TODO: verify it.

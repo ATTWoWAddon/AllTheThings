@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The kind of Thing this is, as used by ATT's filters.",
 		de = "Die Art dieses Dings, wie sie von den Filtern von ATT verwendet wird.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El tipo de Cosa que es, según los filtros de ATT.",	-- TODO: verify it.
+		mx = "El tipo de Cosa que es, según los filtros de ATT.",	-- TODO: verify it.
 		fr = "Le type de cette chose, tel qu'utilisé par les filtres d'ATT.",	-- TODO: verify it.
 		it = "Il tipo di questa Cosa, come usato dai filtri di ATT.",	-- TODO: verify it.
 		pt = "O tipo desta Coisa, como usado pelos filtros do ATT.",	-- TODO: verify it.

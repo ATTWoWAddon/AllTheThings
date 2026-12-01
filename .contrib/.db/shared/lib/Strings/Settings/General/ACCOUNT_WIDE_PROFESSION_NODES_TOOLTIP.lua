@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Profession nodes are not normally tracked Account-Wide in Blizzard's database, but we can do that.\n\nIt is impossible to collect them all on one character, so with this, you can give your alts and their professions meaning.",
 		de = "Berufsvorkommen werden in der Datenbank von Blizzard normalerweise nicht accountweit verfolgt, aber wir können das.\n\nEs ist unmöglich, alle auf einem Charakter zu sammeln, so könnt Ihr Euren Twinks und ihren Berufen einen Sinn geben.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Normalmente, los nodos de profesión no se rastrean para toda la cuenta en la base de datos de Blizzard, pero nosotros podemos hacerlo.\n\nEs imposible coleccionarlos todos con un solo personaje, así que con esto puedes darles sentido a tus alters y a sus profesiones.",	-- TODO: verify it.
+		mx = "Normalmente, los nodos de profesión no se rastrean para toda la cuenta en la base de datos de Blizzard, pero nosotros podemos hacerlo.\n\nEs imposible coleccionarlos todos con un solo personaje, así que con esto puedes darles sentido a tus alters y a sus profesiones.",	-- TODO: verify it.
 		fr = "Les points de récolte des métiers ne sont normalement pas suivis à l'échelle du compte dans la base de données de Blizzard, mais nous pouvons le faire.\n\nIl est impossible de tous les collectionner sur un seul personnage ; ainsi, vous pouvez donner un sens à vos personnages secondaires et à leurs métiers.",	-- TODO: verify it.
 		it = "I nodi delle professioni normalmente non sono tracciati per tutto l'account nel database di Blizzard, ma noi possiamo farlo.\n\nÈ impossibile collezionarli tutti su un solo personaggio, quindi così puoi dare un senso ai tuoi personaggi secondari e alle loro professioni.",	-- TODO: verify it.
 		pt = "Pontos de coleta de profissão normalmente não são acompanhados em toda a conta no banco de dados da Blizzard, mas nós podemos fazer isso.\n\nÉ impossível coletar todos em um só personagem, então, com isto, você pode dar sentido aos seus alts e às profissões deles.",	-- TODO: verify it.

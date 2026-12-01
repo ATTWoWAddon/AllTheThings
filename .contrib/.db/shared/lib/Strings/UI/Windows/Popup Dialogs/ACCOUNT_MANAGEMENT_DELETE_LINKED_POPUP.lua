@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "LINKED ACCOUNT: %s\n \nAre you sure you want to delete this?",
 		de = "VERKNÜPFTER ACCOUNT: %s\n \nWirklich löschen?",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "CUENTA VINCULADA: %s\n \n¿Seguro que quieres borrar esto?",	-- TODO: verify it.
+		mx = "CUENTA VINCULADA: %s\n \n¿Seguro que quieres borrar esto?",	-- TODO: verify it.
 		fr = "COMPTE LIÉ : %s\n \nVoulez-vous vraiment supprimer ceci ?",	-- TODO: verify it.
 		it = "ACCOUNT COLLEGATO: %s\n \nVuoi davvero eliminarlo?",	-- TODO: verify it.
 		ko = "연결된 계정: %s\n \n정말 삭제하시겠습니까?",	-- TODO: verify it.

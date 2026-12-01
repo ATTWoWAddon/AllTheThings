@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Recipes: First Aid",
 		de = "Rezepte: Erste Hilfe",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Recetas: Primeros auxilios",	-- TODO: verify it.
+		mx = "Recetas: Primeros auxilios",	-- TODO: verify it.
 		fr = "Recettes : Secourisme",	-- TODO: verify it.
 		it = "Ricette: Primo soccorso",	-- TODO: verify it.
 		ko = "제조법: 응급치료",	-- TODO: verify it.

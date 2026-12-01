@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Rename",
 		de = "Umbenennen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Renombrar",	-- TODO: verify it.
+		mx = "Cambiar nombre",	-- TODO: verify it.
 		fr = "Renommer",	-- TODO: verify it.
 		it = "Rinomina",	-- TODO: verify it.
 		pt = "Renomear",	-- TODO: verify it.

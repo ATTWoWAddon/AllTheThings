@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Armor Types",
 		de = "Rüstungstypen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Tipos de armadura",	-- TODO: verify it.
+		mx = "Tipos de armadura",	-- TODO: verify it.
 		fr = "Types d'armure",	-- TODO: verify it.
 		it = "Tipi di armatura",	-- TODO: verify it.
 		pt = "Tipos de Armadura",	-- TODO: verify it.

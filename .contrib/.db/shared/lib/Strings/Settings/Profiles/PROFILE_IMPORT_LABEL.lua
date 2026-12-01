@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Paste an exported profile (Ctrl+V) and click Okay",
 		de = "Exportiertes Profil einfügen (Strg+V) und auf Okay klicken",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Pega un perfil exportado (Ctrl+V) y haz clic en Aceptar",	-- TODO: verify it.
+		mx = "Pega un perfil exportado (Ctrl+V) y haz click en Aceptar",	-- TODO: verify it.
 		fr = "Collez un profil exporté (Ctrl+V) et cliquez sur OK",	-- TODO: verify it.
 		it = "Incolla un profilo esportato (Ctrl+V) e clicca su OK",	-- TODO: verify it.
 		pt = "Cole um perfil exportado (Ctrl+V) e clique em Okay",	-- TODO: verify it.

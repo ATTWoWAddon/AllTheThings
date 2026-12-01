@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "CHARACTER DATA: %s\n \nAre you sure you want to delete this?",
 		de = "CHARAKTERDATEN: %s\n \nWirklich löschen?",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "DATOS DEL PERSONAJE: %s\n \n¿Seguro que quieres borrar esto?",	-- TODO: verify it.
+		mx = "DATOS DEL PERSONAJE: %s\n \n¿Seguro que quieres borrar esto?",	-- TODO: verify it.
 		fr = "DONNÉES DU PERSONNAGE : %s\n \nVoulez-vous vraiment supprimer ceci ?",	-- TODO: verify it.
 		it = "DATI DEL PERSONAGGIO: %s\n \nVuoi davvero eliminarli?",	-- TODO: verify it.
 		ko = "캐릭터 데이터: %s\n \n정말 삭제하시겠습니까?",	-- TODO: verify it.

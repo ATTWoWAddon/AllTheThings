@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click this row to toggle icon checking",
 		de = "Klicke auf diese Zeile, um die Symbolprüfung umzuschalten",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic en esta fila para activar o desactivar la comprobación de iconos",	-- TODO: verify it.
+		mx = "Haz clic en esta fila para activar o desactivar la comprobación de iconos",	-- TODO: verify it.
 		fr = "Cliquez sur cette ligne pour activer/désactiver la vérification des icônes",	-- TODO: verify it.
 		it = "Clicca su questa riga per attivare/disattivare il controllo delle icone",	-- TODO: verify it.
 		ko = "아이콘 확인을 켜거나 끄려면 이 줄을 클릭하세요",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Container for '%s' object types.",
 		de = "Container für Objekttypen '%s'.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Contenedor para los tipos de objeto '%s'.",	-- TODO: verify it.
+		mx = "Contenedor para los tipos de objeto '%s'.",	-- TODO: verify it.
 		fr = "Conteneur pour les types d'objets '%s'.",	-- TODO: verify it.
 		it = "Contenitore per i tipi di oggetto '%s'.",	-- TODO: verify it.
 		ko = "'%s' 개체 유형의 컨테이너입니다.",	-- TODO: verify it.

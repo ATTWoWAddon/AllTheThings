@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Enable this to have the Next Profile keybind skip the Selected Profile, for example the Default one.",
 		de = "Aktiviere dies, damit die Tastenbelegung für das nächste Profil das ausgewählte Profil überspringt, z. B. das Standardprofil.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Activa esto para que el atajo Siguiente perfil omita el perfil seleccionado, por ejemplo el perfil por defecto.",	-- TODO: verify it.
+		mx = "Activa esto para que el atajo Siguiente perfil omita el perfil seleccionado, por ejemplo el predeterminado.",	-- TODO: verify it.
 		fr = "Activez cette option pour que le raccourci Profil suivant ignore le profil sélectionné, par exemple celui par défaut.",	-- TODO: verify it.
 		it = "Attiva questa opzione perché il tasto rapido Profilo successivo salti il profilo selezionato, ad esempio quello predefinito.",	-- TODO: verify it.
 		pt = "Ative isto para que o atalho Próximo Perfil pule o Perfil Selecionado, por exemplo o Padrão.",	-- TODO: verify it.

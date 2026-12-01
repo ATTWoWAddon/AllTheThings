@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Open ATT Settings",
 		de = "ATT-Einstellungen öffnen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Abrir opciones de ATT",	-- TODO: verify it.
+		mx = "Abrir opciones de ATT",	-- TODO: verify it.
 		fr = "Ouvrir les paramètres d'ATT",	-- TODO: verify it.
 		it = "Apri le impostazioni di ATT",	-- TODO: verify it.
 		pt = "Abrir Configurações do ATT",	-- TODO: verify it.

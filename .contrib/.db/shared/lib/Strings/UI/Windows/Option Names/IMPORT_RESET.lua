@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Reset Import",
 		de = "Import zurücksetzen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Restablecer importación",	-- TODO: verify it.
+		mx = "Restablecer importación",	-- TODO: verify it.
 		fr = "Réinitialiser l'importation",	-- TODO: verify it.
 		it = "Reimposta importazione",	-- TODO: verify it.
 		ko = "가져오기 초기화",	-- TODO: verify it.

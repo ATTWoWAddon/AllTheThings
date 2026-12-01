@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Allows opening a popout window for your targeted NPC",
 		de = "Öffnet ein Popout-Fenster für den NPC in deinem Ziel",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Permite abrir una ventana emergente para el PNJ que tengas como objetivo",	-- TODO: verify it.
+		mx = "Permite abrir una ventana emergente para el PNJ que tengas como objetivo",	-- TODO: verify it.
 		fr = "Ouvre une fenêtre détachée pour le PNJ que vous ciblez",	-- TODO: verify it.
 		it = "Apre una finestra separata per il PNG che hai come bersaglio",	-- TODO: verify it.
 		pt = "Permite abrir uma janela destacada para o PNJ que você está mirando",	-- TODO: verify it.

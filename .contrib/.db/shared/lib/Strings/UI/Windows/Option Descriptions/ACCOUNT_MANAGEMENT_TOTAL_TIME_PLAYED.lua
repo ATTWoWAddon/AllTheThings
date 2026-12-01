@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Total Time Played (Account)",
 		de = "Gesamte Spielzeit (Account)",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Tiempo total jugado (cuenta)",	-- TODO: verify it.
+		mx = "Tiempo total jugado (cuenta)",	-- TODO: verify it.
 		fr = "Temps de jeu total (compte)",	-- TODO: verify it.
 		it = "Tempo di gioco totale (account)",	-- TODO: verify it.
 		ko = "총 플레이 시간 (계정)",	-- TODO: verify it.

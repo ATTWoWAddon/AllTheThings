@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Free for All",
 		de = "Jeder gegen jeden",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Libre para todos",	-- TODO: verify it.
+		mx = "Libre para todos",	-- TODO: verify it.
 		fr = "Chacun pour soi",	-- TODO: verify it.
 		it = "Libero per tutti",	-- TODO: verify it.
 		ko = "자유 획득",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Nearly Completed",
 		de = "Fast abgeschlossen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Casi completado",	-- TODO: verify it.
+		mx = "Casi completado",	-- TODO: verify it.
 		fr = "Presque terminé",	-- TODO: verify it.
 		it = "Quasi completato",	-- TODO: verify it.
 		pt = "Quase Concluído",	-- TODO: verify it.

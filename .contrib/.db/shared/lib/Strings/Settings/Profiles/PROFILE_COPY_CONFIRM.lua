@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Copy '%s' into '%s'?\n\nThis replaces all of its settings.",
 		de = "'%s' in '%s' kopieren?\n\nDies ersetzt alle Einstellungen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "¿Copiar '%s' en '%s'?\n\nEsto reemplaza todas sus opciones.",	-- TODO: verify it.
+		mx = "¿Copiar '%s' en '%s'?\n\nEsto reemplaza todas sus opciones.",	-- TODO: verify it.
 		fr = "Copier '%s' dans '%s' ?\n\nCela remplace tous ses paramètres.",	-- TODO: verify it.
 		it = "Copiare '%s' in '%s'?\n\nQuesto sostituisce tutte le sue impostazioni.",	-- TODO: verify it.
 		pt = "Copiar '%s' para '%s'?\n\nIsso substitui todas as configurações dele.",	-- TODO: verify it.

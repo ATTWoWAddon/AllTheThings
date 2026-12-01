@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "ATT's own look.",
 		de = "ATTs eigener Look.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El aspecto propio de ATT.",	-- TODO: verify it.
+		mx = "El aspecto propio de ATT.",	-- TODO: verify it.
 		fr = "Le style propre à ATT.",	-- TODO: verify it.
 		it = "Lo stile di ATT.",	-- TODO: verify it.
 		pt = "O visual próprio do ATT.",	-- TODO: verify it.

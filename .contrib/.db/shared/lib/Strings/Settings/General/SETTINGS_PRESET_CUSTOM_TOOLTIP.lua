@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click to choose what to track.",
 		de = "Klicken, um auszuwählen, was verfolgt wird.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic para elegir qué rastrear.",	-- TODO: verify it.
+		mx = "Haz click para elegir qué rastrear.",	-- TODO: verify it.
 		fr = "Cliquez pour choisir ce qu'il faut suivre.",	-- TODO: verify it.
 		it = "Clicca per scegliere cosa tracciare.",	-- TODO: verify it.
 		pt = "Clique para escolher o que rastrear.",	-- TODO: verify it.

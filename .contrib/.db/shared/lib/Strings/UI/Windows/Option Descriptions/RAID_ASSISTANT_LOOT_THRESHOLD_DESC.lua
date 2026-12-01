@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Select a new loot threshold.",
 		de = "Eine neue Plündergrenze auswählen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Selecciona un nuevo umbral de botín.",	-- TODO: verify it.
+		mx = "Selecciona un nuevo umbral de botín.",	-- TODO: verify it.
 		fr = "Sélectionnez un nouveau seuil de butin.",	-- TODO: verify it.
 		it = "Seleziona una nuova soglia del bottino.",	-- TODO: verify it.
 		ko = "새 획득 기준 등급을 선택하세요.",	-- TODO: verify it.

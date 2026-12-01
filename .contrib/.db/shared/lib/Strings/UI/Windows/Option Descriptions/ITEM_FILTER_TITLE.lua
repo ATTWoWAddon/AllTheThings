@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Filter: %s",
 		de = "Filter: %s",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Filtro: %s",	-- TODO: verify it.
+		mx = "Filtro: %s",	-- TODO: verify it.
 		fr = "Filtre : %s",	-- TODO: verify it.
 		it = "Filtro: %s",	-- TODO: verify it.
 		ko = "필터: %s",	-- TODO: verify it.

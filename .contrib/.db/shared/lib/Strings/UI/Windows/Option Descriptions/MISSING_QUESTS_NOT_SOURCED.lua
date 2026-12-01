@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "@Crieve: This has not been sourced in ATT yet!",
 		de = "@Crieve: Dies hat in ATT noch keine Quelle!",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "@Crieve: ¡Esto aún no tiene fuente en ATT!",	-- TODO: verify it.
+		mx = "@Crieve: ¡Esto aún no tiene origen en ATT!",	-- TODO: verify it.
 		fr = "@Crieve : ceci n'a pas encore de source dans ATT !",	-- TODO: verify it.
 		it = "@Crieve: questo non ha ancora una fonte in ATT!",	-- TODO: verify it.
 		ko = "@Crieve: 아직 ATT에 출처가 등록되지 않았습니다!",	-- TODO: verify it.

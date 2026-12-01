@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "SYNC QUEUE: %s\n \nAre you sure you want to delete this?",
 		de = "SYNCHRONISIERUNGSWARTESCHLANGE: %s\n \nWirklich löschen?",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "COLA DE SINCRONIZACIÓN: %s\n \n¿Seguro que quieres borrar esto?",	-- TODO: verify it.
+		mx = "COLA DE SINCRONIZACIÓN: %s\n \n¿Seguro que quieres borrar esto?",	-- TODO: verify it.
 		fr = "FILE DE SYNCHRONISATION : %s\n \nVoulez-vous vraiment supprimer ceci ?",	-- TODO: verify it.
 		it = "CODA DI SINCRONIZZAZIONE: %s\n \nVuoi davvero eliminarla?",	-- TODO: verify it.
 		ko = "동기화 대기열: %s\n \n정말 삭제하시겠습니까?",	-- TODO: verify it.

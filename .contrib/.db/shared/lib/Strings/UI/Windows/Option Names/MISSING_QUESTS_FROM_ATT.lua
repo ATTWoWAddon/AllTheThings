@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "From ATT",
 		de = "Aus ATT",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "De ATT",	-- TODO: verify it.
+		mx = "De ATT",	-- TODO: verify it.
 		fr = "Depuis ATT",	-- TODO: verify it.
 		it = "Da ATT",	-- TODO: verify it.
 		ko = "ATT에서",	-- TODO: verify it.

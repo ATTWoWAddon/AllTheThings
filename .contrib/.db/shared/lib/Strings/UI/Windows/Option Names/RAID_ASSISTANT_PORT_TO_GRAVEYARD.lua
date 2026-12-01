@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Port to Graveyard",
 		de = "Zum Friedhof teleportieren",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Ir al cementerio",	-- TODO: verify it.
+		mx = "Ir al cementerio",	-- TODO: verify it.
 		fr = "Se téléporter au cimetière",	-- TODO: verify it.
 		it = "Teletrasporto al cimitero",	-- TODO: verify it.
 		ko = "무덤으로 이동",	-- TODO: verify it.

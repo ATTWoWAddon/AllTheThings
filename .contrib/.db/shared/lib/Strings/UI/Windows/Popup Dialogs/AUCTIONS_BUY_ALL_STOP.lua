@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Stop",
 		de = "Stopp",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Detener",	-- TODO: verify it.
+		mx = "Detener",	-- TODO: verify it.
 		fr = "Arrêter",	-- TODO: verify it.
 		it = "Ferma",	-- TODO: verify it.
 		ko = "중지",	-- TODO: verify it.

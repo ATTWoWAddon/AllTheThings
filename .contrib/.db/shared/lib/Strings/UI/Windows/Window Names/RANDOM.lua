@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Random",
 		de = "Zufall",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Aleatorio",	-- TODO: verify it.
+		mx = "Aleatorio",	-- TODO: verify it.
 		fr = "Aléatoire",	-- TODO: verify it.
 		it = "Casuale",	-- TODO: verify it.
 		ko = "무작위",	-- TODO: verify it.

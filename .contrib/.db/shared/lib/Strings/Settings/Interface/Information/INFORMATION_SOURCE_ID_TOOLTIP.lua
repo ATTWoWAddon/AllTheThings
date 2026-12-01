@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The ID of the appearance source, which is specific to this version of the item.",
 		de = "Die ID der Vorlagenquelle, die zu genau dieser Version des Gegenstands gehört.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El ID del origen de la apariencia, que es específico de esta versión del objeto.",	-- TODO: verify it.
+		mx = "El ID del origen de la apariencia, que es específico de esta versión del objeto.",	-- TODO: verify it.
 		fr = "L'ID de la source d'apparence, propre à cette version de l'objet.",	-- TODO: verify it.
 		it = "L'ID della fonte dell'aspetto, specifico di questa versione dell'oggetto.",	-- TODO: verify it.
 		pt = "O ID da fonte da aparência, que é específico desta versão do item.",	-- TODO: verify it.

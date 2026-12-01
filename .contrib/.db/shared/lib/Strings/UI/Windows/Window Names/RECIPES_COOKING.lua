@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Recipes: Cooking",
 		de = "Rezepte: Kochkunst",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Recetas: Cocina",	-- TODO: verify it.
+		mx = "Recetas: Cocina",	-- TODO: verify it.
 		fr = "Recettes : Cuisine",	-- TODO: verify it.
 		it = "Ricette: Cucina",	-- TODO: verify it.
 		ko = "제조법: 요리",	-- TODO: verify it.

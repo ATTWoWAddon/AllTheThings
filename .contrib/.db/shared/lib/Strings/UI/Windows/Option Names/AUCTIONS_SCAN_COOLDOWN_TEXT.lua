@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Full Scan on Cooldown",
 		de = "Vollständiger Scan in Abklingzeit",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Escaneo completo en tiempo de reutilización",	-- TODO: verify it.
+		mx = "Escaneo completo en tiempo de reutilización",	-- TODO: verify it.
 		fr = "Analyse complète en recharge",	-- TODO: verify it.
 		it = "Scansione completa in ricarica",	-- TODO: verify it.
 		ko = "전체 검색 재사용 대기 중",	-- TODO: verify it.

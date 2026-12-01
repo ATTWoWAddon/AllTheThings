@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This enables ATT to perform real-time Exploration checks when the Player visits new sub-zones of maps. This cannot be turned off except by reloading the UI.\n\nNOTE: This is not intended to be used except by Contribs in order to do fine-tuned testing of Exploration data",
 		de = "ATT prüft die Erkundung in Echtzeit, wenn der Spieler neue Unterzonen von Karten besucht. Lässt sich nur durch Neuladen der UI wieder ausschalten.\n\nHINWEIS: Nur für Mitwirkende gedacht, um Erkundungsdaten genau zu testen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Permite que ATT realice comprobaciones de exploración en tiempo real cuando el jugador visita nuevas subzonas de los mapas. Solo se puede desactivar recargando la IU.\n\nNOTA: Solo está pensado para que lo usen los contribuyentes para hacer pruebas precisas de los datos de exploración",	-- TODO: verify it.
+		mx = "Permite que ATT realice comprobaciones de exploración en tiempo real cuando el jugador visita nuevas subzonas de los mapas. Solo se puede desactivar recargando la IU.\n\nNOTA: Solo está pensado para que lo usen los contribuyentes para hacer pruebas precisas de los datos de exploración",	-- TODO: verify it.
 		fr = "Permet à ATT de vérifier l'exploration en temps réel quand le joueur visite de nouvelles sous-zones des cartes. Ne peut être désactivé qu'en rechargeant l'interface.\n\nREMARQUE : réservé aux contributeurs, pour tester finement les données d'exploration",	-- TODO: verify it.
 		it = "Fa controllare ad ATT l'esplorazione in tempo reale quando il giocatore visita nuove sottozone delle mappe. Si può disattivare solo ricaricando l'interfaccia.\n\nNOTA: pensato solo per i collaboratori, per testare con precisione i dati di esplorazione",	-- TODO: verify it.
 		pt = "Isto permite que o ATT faça verificações de Exploração em tempo real quando o Jogador visita novas subzonas dos mapas. Só pode ser desativado recarregando a interface.\n\nOBSERVAÇÃO: Não se destina ao uso geral, apenas a Contribuidores, para testes detalhados dos dados de Exploração",	-- TODO: verify it.

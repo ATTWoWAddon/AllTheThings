@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Show characters who have not learned the Recipe and whose saved profession and skill rank meet its requirements. Profession ranks are cached when you log in to each character and open its profession window.",
 		de = "Zeigt Charaktere, die das Rezept noch nicht erlernt haben und deren gespeicherter Beruf samt Fertigkeitsstufe die Anforderungen erfüllt. Berufsstufen werden gespeichert, wenn du dich mit jedem Charakter einloggst und sein Berufsfenster öffnest.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Muestra los personajes que no han aprendido la receta y cuya profesión y nivel de habilidad guardados cumplen sus requisitos. Los niveles de profesión se guardan al conectarte con cada personaje y abrir su ventana de profesión.",	-- TODO: verify it.
+		mx = "Muestra los personajes que no han aprendido la receta y cuya profesión y nivel de habilidad guardados cumplen sus requisitos. Los niveles de profesión se guardan al conectarte con cada personaje y abrir su ventana de profesión.",	-- TODO: verify it.
 		fr = "Affiche les personnages qui n'ont pas appris la recette et dont le métier et le niveau de compétence enregistrés remplissent ses conditions. Les niveaux de métier sont mis en cache lorsque vous vous connectez avec chaque personnage et ouvrez sa fenêtre de métier.",	-- TODO: verify it.
 		it = "Mostra i personaggi che non hanno imparato la ricetta e la cui professione e livello di abilità salvati soddisfano i requisiti. I livelli delle professioni vengono memorizzati quando accedi con ogni personaggio e apri la sua finestra delle professioni.",	-- TODO: verify it.
 		pt = "Mostra os personagens que não aprenderam a Receita e cuja profissão e nível de habilidade salvos atendem aos requisitos dela. Os níveis de profissão são registrados quando você entra com cada personagem e abre a janela de profissão dele.",	-- TODO: verify it.

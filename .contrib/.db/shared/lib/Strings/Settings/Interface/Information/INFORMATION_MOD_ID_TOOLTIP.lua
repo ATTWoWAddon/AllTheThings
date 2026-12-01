@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The modifier of this version of the item, such as its difficulty.",
 		de = "Der Modifikator dieser Version des Gegenstands, z. B. seine Schwierigkeit.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El modificador de esta versión del objeto, como su dificultad.",	-- TODO: verify it.
+		mx = "El modificador de esta versión del objeto, como su dificultad.",	-- TODO: verify it.
 		fr = "Le modificateur de cette version de l'objet, comme sa difficulté.",	-- TODO: verify it.
 		it = "Il modificatore di questa versione dell'oggetto, come la sua difficoltà.",	-- TODO: verify it.
 		pt = "O modificador desta versão do item, como sua dificuldade.",	-- TODO: verify it.

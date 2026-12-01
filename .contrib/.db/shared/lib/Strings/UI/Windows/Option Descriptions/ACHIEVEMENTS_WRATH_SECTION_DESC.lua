@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This section isn't a thing until Wrath, but by popular demand and my own insanity, I've added this section so you can track your progress for at least one of the big ticket achievements if you have the stomach for it.",
 		de = "Diesen Abschnitt gibt es erst ab Wrath, aber auf vielfachen Wunsch und aus meinem eigenen Wahnsinn heraus habe ich ihn hinzugefügt, damit du deinen Fortschritt für zumindest einen der großen Erfolge verfolgen kannst, wenn du dir das zutraust.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Esta sección no existe hasta Wrath, pero por petición popular y por mi propia locura, la he añadido para que puedas seguir tu progreso en al menos uno de los grandes logros, si tienes estómago para ello.",	-- TODO: verify it.
+		mx = "Esta sección no existe hasta Wrath, pero por petición popular y por mi propia locura, la agregué para que puedas seguir tu progreso en al menos uno de los grandes logros, si tienes estómago para ello.",	-- TODO: verify it.
 		fr = "Cette section n'existe pas avant Wrath, mais à la demande générale et par pure folie de ma part, je l'ai ajoutée pour que vous puissiez suivre votre progression pour au moins un des grands hauts faits, si vous en avez le courage.",	-- TODO: verify it.
 		it = "Questa sezione non esiste fino a Wrath, ma a grande richiesta e per mia pura follia l'ho aggiunta, così puoi seguire i tuoi progressi per almeno una delle grandi imprese, se te la senti.",	-- TODO: verify it.
 		ko = "이 섹션은 리치 왕의 분노 전까지는 존재하지 않지만, 많은 요청과 제 광기 덕분에 추가했습니다. 각오가 되어 있다면 큰 업적 중 적어도 하나의 진행 상황을 추적할 수 있습니다.",	-- TODO: verify it.

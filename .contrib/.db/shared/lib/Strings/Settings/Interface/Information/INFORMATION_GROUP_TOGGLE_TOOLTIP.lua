@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Enable or disable everything listed in this group.\n\nA gray check means only some of it is enabled.",
 		de = "Alles in dieser Gruppe aktivieren oder deaktivieren.\n\nEin grauer Haken bedeutet, dass nur ein Teil davon aktiviert ist.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Activa o desactiva todo lo que aparece en este grupo.\n\nUna marca gris significa que solo una parte está activada.",	-- TODO: verify it.
+		mx = "Activa o desactiva todo lo que aparece en este grupo.\n\nUna marca gris significa que solo una parte está activada.",	-- TODO: verify it.
 		fr = "Activer ou désactiver tout ce qui figure dans ce groupe.\n\nUne coche grise signifie que seule une partie est activée.",	-- TODO: verify it.
 		it = "Attiva o disattiva tutto ciò che è elencato in questo gruppo.\n\nUna spunta grigia indica che solo una parte è attiva.",	-- TODO: verify it.
 		pt = "Ativa ou desativa tudo o que está listado neste grupo.\n\nUma marca cinza significa que só parte está ativada.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "ATT adds nothing to the game's tooltips.",
 		de = "ATT fügt den Tooltips des Spiels nichts hinzu.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "ATT no añade nada a las descripciones emergentes del juego.",	-- TODO: verify it.
+		mx = "ATT no agrega nada a las descripciones emergentes del juego.",	-- TODO: verify it.
 		fr = "ATT n'ajoute rien aux infobulles du jeu.",	-- TODO: verify it.
 		it = "ATT non aggiunge nulla ai tooltip del gioco.",	-- TODO: verify it.
 		pt = "O ATT não adiciona nada às dicas do jogo.",	-- TODO: verify it.

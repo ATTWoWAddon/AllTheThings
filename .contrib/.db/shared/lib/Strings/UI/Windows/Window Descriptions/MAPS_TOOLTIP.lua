@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This window helps debug when we're missing map IDs in the addon.",
 		de = "Dieses Fenster hilft beim Debuggen, wenn dem Addon Karten-IDs fehlen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Esta ventana ayuda a depurar cuando faltan IDs de mapas en el addon.",	-- TODO: verify it.
+		mx = "Esta ventana ayuda a depurar cuando faltan IDs de mapas en el addon.",	-- TODO: verify it.
 		fr = "Cette fenêtre aide au débogage lorsqu'il manque des ID de carte dans l'addon.",	-- TODO: verify it.
 		it = "Questa finestra aiuta il debug quando mancano ID di mappe nell'addon.",	-- TODO: verify it.
 		ko = "이 창은 애드온에 누락된 지도 ID를 디버그하는 데 도움이 됩니다.",	-- TODO: verify it.

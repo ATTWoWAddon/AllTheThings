@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Group Characters by Realm",
 		de = "Charaktere nach Realm gruppieren",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Agrupar personajes por reino",	-- TODO: verify it.
+		mx = "Agrupar personajes por reino",	-- TODO: verify it.
 		fr = "Regrouper les personnages par royaume",	-- TODO: verify it.
 		it = "Raggruppa personaggi per reame",	-- TODO: verify it.
 		pt = "Agrupar Personagens por Reino",	-- TODO: verify it.

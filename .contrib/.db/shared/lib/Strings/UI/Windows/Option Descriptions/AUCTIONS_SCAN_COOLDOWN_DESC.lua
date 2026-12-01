@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Please wait while we wait for the server to respond.",
 		de = "Bitte warten, bis der Server antwortet.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Espera mientras aguardamos la respuesta del servidor.",	-- TODO: verify it.
+		mx = "Espera mientras aguardamos la respuesta del servidor.",	-- TODO: verify it.
 		fr = "Veuillez patienter pendant que nous attendons la réponse du serveur.",	-- TODO: verify it.
 		it = "Attendi mentre aspettiamo la risposta del server.",	-- TODO: verify it.
 		ko = "서버의 응답을 기다리는 중입니다. 잠시 기다려 주세요.",	-- TODO: verify it.

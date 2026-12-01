@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Please type the index of the character data you'd like to merge into your current character:\n ",
 		de = "Bitte den Index der Charakterdaten eingeben, die mit dem aktuellen Charakter zusammengeführt werden sollen:\n ",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Escribe el índice de los datos de personaje que quieres fusionar con tu personaje actual:\n ",	-- TODO: verify it.
+		mx = "Escribe el índice de los datos de personaje que quieres fusionar con tu personaje actual:\n ",	-- TODO: verify it.
 		fr = "Saisissez l'index des données de personnage à fusionner avec votre personnage actuel :\n ",	-- TODO: verify it.
 		it = "Digita l'indice dei dati del personaggio da unire al tuo personaggio attuale:\n ",	-- TODO: verify it.
 		ko = "현재 캐릭터에 병합할 캐릭터 데이터의 번호를 입력하세요:\n ",	-- TODO: verify it.

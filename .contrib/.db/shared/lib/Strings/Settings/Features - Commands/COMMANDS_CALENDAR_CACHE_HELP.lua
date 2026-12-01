@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Provides a quick way to reset ATT's cache of the user's calendar data for determining in-game event schedules and visibility",
 		de = "Setzt schnell den ATT-Cache der Kalenderdaten zurück, mit dem Zeitpläne und Sichtbarkeit von Ereignissen im Spiel bestimmt werden",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Ofrece una forma rápida de reiniciar la caché de ATT con los datos del calendario del usuario, usada para determinar los horarios y la visibilidad de los eventos del juego",	-- TODO: verify it.
+		mx = "Ofrece una forma rápida de reiniciar la caché de ATT con los datos del calendario del usuario, usada para determinar los horarios y la visibilidad de los eventos del juego",	-- TODO: verify it.
 		fr = "Réinitialise rapidement le cache d'ATT des données du calendrier, utilisé pour les horaires et la visibilité des événements en jeu",	-- TODO: verify it.
 		it = "Reimposta rapidamente la cache di ATT dei dati del calendario, usata per determinare orari e visibilità degli eventi di gioco",	-- TODO: verify it.
 		pt = "Oferece uma forma rápida de redefinir o cache do ATT com os dados do calendário do usuário, usado para determinar os horários e a visibilidade de eventos no jogo",	-- TODO: verify it.

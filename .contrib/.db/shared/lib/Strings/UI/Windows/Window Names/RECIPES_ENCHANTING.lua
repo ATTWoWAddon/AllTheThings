@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Recipes: Enchanting",
 		de = "Rezepte: Verzauberkunst",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Recetas: Encantamiento",	-- TODO: verify it.
+		mx = "Recetas: Encantamiento",	-- TODO: verify it.
 		fr = "Recettes : Enchantement",	-- TODO: verify it.
 		it = "Ricette: Incantamento",	-- TODO: verify it.
 		ko = "제조법: 마법부여",	-- TODO: verify it.

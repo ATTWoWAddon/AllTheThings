@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Character List Grouping",
 		de = "Gruppierung der Charakterliste",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Agrupación de la lista de personajes",	-- TODO: verify it.
+		mx = "Agrupación de la lista de personajes",	-- TODO: verify it.
 		fr = "Regroupement de la liste des personnages",	-- TODO: verify it.
 		it = "Raggruppamento elenco personaggi",	-- TODO: verify it.
 		pt = "Agrupamento da Lista de Personagens",	-- TODO: verify it.

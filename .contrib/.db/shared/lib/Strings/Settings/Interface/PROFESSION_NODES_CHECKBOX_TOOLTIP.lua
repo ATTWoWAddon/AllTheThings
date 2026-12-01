@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Enable this option to track profession nodes completion.",
 		de = "Aktiviere diese Option, um den Abschluss von Sammelvorkommen zu verfolgen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Activa esta opción para rastrear la finalización de los nodos de profesión.",	-- TODO: verify it.
+		mx = "Activa esta opción para rastrear la finalización de los nodos de profesión.",	-- TODO: verify it.
 		fr = "Activez cette option pour suivre la progression des points de récolte.",	-- TODO: verify it.
 		it = "Attiva questa opzione per tracciare il completamento dei punti di raccolta.",	-- TODO: verify it.
 		pt = "Ative esta opção para acompanhar a conclusão dos nós de profissão.",	-- TODO: verify it.

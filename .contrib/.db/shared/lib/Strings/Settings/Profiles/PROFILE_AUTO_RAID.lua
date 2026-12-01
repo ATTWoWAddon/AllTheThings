@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Raids",
 		de = "Schlachtzüge",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Bandas",	-- TODO: verify it.
+		mx = "Bandas",	-- TODO: verify it.
 		fr = "Raids",	-- TODO: verify it.
 		it = "Incursioni",	-- TODO: verify it.
 		pt = "Raides",	-- TODO: verify it.

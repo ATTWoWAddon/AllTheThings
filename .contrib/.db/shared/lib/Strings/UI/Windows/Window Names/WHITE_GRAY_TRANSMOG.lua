@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "White/Gray Transmog",
 		de = "Weiße/graue Transmogrifikation",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Transfiguración blanca/gris",	-- TODO: verify it.
+		mx = "Transfiguración blanca/gris",	-- TODO: verify it.
 		fr = "Transmo blanche/grise",	-- TODO: verify it.
 		it = "Trasmogrificazione bianca/grigia",	-- TODO: verify it.
 		pt = "Transmog Branco/Cinza",	-- TODO: verify it.

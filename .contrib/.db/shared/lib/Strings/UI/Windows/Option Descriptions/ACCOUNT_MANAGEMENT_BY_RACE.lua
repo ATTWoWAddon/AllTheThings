@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "By Race:",
 		de = "Nach Volk:",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Por raza:",	-- TODO: verify it.
+		mx = "Por raza:",	-- TODO: verify it.
 		fr = "Par race :",	-- TODO: verify it.
 		it = "Per razza:",	-- TODO: verify it.
 		ko = "종족별:",	-- TODO: verify it.

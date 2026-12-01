@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click to put it in the chat box.",
 		de = "Klicken, um ihn in das Chatfenster einzufügen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Haz clic para ponerlo en el cuadro de chat.",	-- TODO: verify it.
+		mx = "Haz click para ponerlo en el cuadro de chat.",	-- TODO: verify it.
 		fr = "Cliquer pour l'insérer dans la zone de discussion.",	-- TODO: verify it.
 		it = "Clicca per inserirlo nella chat.",	-- TODO: verify it.
 		pt = "Clique para colocar no chat.",	-- TODO: verify it.

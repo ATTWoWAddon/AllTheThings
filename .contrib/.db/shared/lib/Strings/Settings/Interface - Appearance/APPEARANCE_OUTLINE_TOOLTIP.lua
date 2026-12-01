@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The outline around the text of ATT windows.",
 		de = "Die Kontur um den Text der ATT Fenster.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "El contorno alrededor del texto de las ventanas de ATT.",	-- TODO: verify it.
+		mx = "El contorno alrededor del texto de las ventanas de ATT.",	-- TODO: verify it.
 		fr = "Le contour autour du texte des fenêtres d'ATT.",	-- TODO: verify it.
 		it = "Il contorno attorno al testo delle finestre di ATT.",	-- TODO: verify it.
 		pt = "O contorno ao redor do texto das janelas do ATT.",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Use Automatically",
 		de = "Automatisch verwenden",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Usar automáticamente",	-- TODO: verify it.
+		mx = "Usar automáticamente",	-- TODO: verify it.
 		fr = "Utiliser automatiquement",	-- TODO: verify it.
 		it = "Usa automaticamente",	-- TODO: verify it.
 		pt = "Usar Automaticamente",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Hold %s to show the rest.",
 		de = "%s gedrückt halten, um den Rest anzuzeigen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Mantén %s para ver el resto.",	-- TODO: verify it.
+		mx = "Mantén %s para ver el resto.",	-- TODO: verify it.
 		fr = "Maintenez %s pour afficher le reste.",	-- TODO: verify it.
 		it = "Tieni premuto %s per mostrare il resto.",	-- TODO: verify it.
 		pt = "Segure %s para mostrar o resto.",	-- TODO: verify it.

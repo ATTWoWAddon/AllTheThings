@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "By Class:",
 		de = "Nach Klasse:",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Por clase:",	-- TODO: verify it.
+		mx = "Por clase:",	-- TODO: verify it.
 		fr = "Par classe :",	-- TODO: verify it.
 		it = "Per classe:",	-- TODO: verify it.
 		ko = "직업별:",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Open Settings",
 		de = "Einstellungen öffnen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Abrir ajustes",	-- TODO: verify it.
+		mx = "Abrir configuración",	-- TODO: verify it.
 		fr = "Ouvrir les paramètres",	-- TODO: verify it.
 		it = "Apri impostazioni",	-- TODO: verify it.
 		pt = "Abrir Configurações",	-- TODO: verify it.

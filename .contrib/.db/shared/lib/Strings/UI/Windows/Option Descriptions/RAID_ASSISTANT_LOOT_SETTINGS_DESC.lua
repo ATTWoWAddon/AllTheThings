@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "This setting allows you to customize what kind of loot will drop and how much.\n\nThis only works while in a party - If you're by yourself, you can create a Premade Group (just don't invite anyone) and then change it.\n\nClick this row to go back to the Raid Assistant.",
 		de = "Mit dieser Einstellung kannst du festlegen, welche Art von Beute fällt und wie viel.\n\nDas funktioniert nur in einer Gruppe - wenn du allein bist, kannst du eine vorgefertigte Gruppe erstellen (lade einfach niemanden ein) und es dann ändern.\n\nKlicke auf diese Zeile, um zum Raid Assistenten zurückzukehren.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Este ajuste te permite personalizar qué tipo de botín caerá y cuánto.\n\nSolo funciona estando en grupo. Si vas solo, puedes crear un grupo predefinido (sin invitar a nadie) y luego cambiarlo.\n\nHaz clic en esta fila para volver al Asistente de Banda.",	-- TODO: verify it.
+		mx = "Esta opción te permite personalizar qué tipo de botín caerá y cuánto.\n\nSolo funciona estando en grupo. Si estás solo, puedes crear un grupo predefinido (sin invitar a nadie) y luego cambiarla.\n\nHaz clic en esta fila para volver al Asistente de Banda.",	-- TODO: verify it.
 		fr = "Ce paramètre vous permet de choisir le type de butin qui tombe et en quelle quantité.\n\nCela ne fonctionne qu'en groupe - si vous êtes seul, vous pouvez créer un groupe prédéfini (sans inviter personne) puis le modifier.\n\nCliquez sur cette ligne pour revenir à l'assistant de raid.",	-- TODO: verify it.
 		it = "Questa impostazione ti permette di personalizzare il tipo e la quantità di bottino.\n\nFunziona solo in gruppo - se sei da solo, puoi creare un gruppo predefinito (senza invitare nessuno) e poi modificarla.\n\nClicca su questa riga per tornare all'assistente d'incursione.",	-- TODO: verify it.
 		ko = "이 설정으로 어떤 전리품이 얼마나 나올지 조정할 수 있습니다.\n\n파티에 있을 때만 작동합니다 - 혼자라면 파티 찾기 그룹을 만든 뒤 (아무도 초대하지 말고) 변경하면 됩니다.\n\n공격대 도우미로 돌아가려면 이 줄을 클릭하세요.",	-- TODO: verify it.

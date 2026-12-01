@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "No auctions cached. Waiting on Auction data.",
 		de = "Keine Auktionen zwischengespeichert. Warte auf Auktionsdaten.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "No hay subastas en caché. Esperando datos de subastas.",	-- TODO: verify it.
+		mx = "No hay subastas en caché. Esperando datos de subastas.",	-- TODO: verify it.
 		fr = "Aucune enchère en cache. En attente des données de l'hôtel des ventes.",	-- TODO: verify it.
 		it = "Nessuna asta in cache. In attesa dei dati della casa d'aste.",	-- TODO: verify it.
 		ko = "캐시된 경매가 없습니다. 경매 데이터를 기다리는 중입니다.",	-- TODO: verify it.

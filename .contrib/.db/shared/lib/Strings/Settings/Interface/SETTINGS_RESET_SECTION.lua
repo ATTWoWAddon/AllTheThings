@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Reset everything in this section to the defaults.",
 		de = "Alles in diesem Abschnitt auf die Standardwerte zurücksetzen.",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Restablece todo lo de esta sección a los valores por defecto.",	-- TODO: verify it.
+		mx = "Restablece todo lo de esta sección a los valores predeterminados.",	-- TODO: verify it.
 		fr = "Réinitialiser toute cette section aux valeurs par défaut.",	-- TODO: verify it.
 		it = "Ripristina tutto in questa sezione ai valori predefiniti.",	-- TODO: verify it.
 		pt = "Redefinir tudo nesta seção para os padrões.",	-- TODO: verify it.
