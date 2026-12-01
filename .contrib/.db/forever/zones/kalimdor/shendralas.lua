@@ -599,57 +599,59 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 		}),
 		n(TREASURES, {
 			o(613713, {	-- Evenshade's Journal
-				sourceQuests = {
-					93653,	-- Barely Legible Journal Entry, Page I
-					93654,	-- Barely Legible Journal Entry, Page II
-					93655,	-- Barely Legible Journal Entry, Page III
-					93656,	-- Barely Legible Journal Entry, Page IV
-					93657,	-- Barely Legible Journal Entry, Page V
-					93658,	-- Barely Legible Journal Entry, Page VI
-					93659,	-- Barely Legible Journal Entry, Page VII
-					93660,	-- Barely Legible Journal Entry, Page VIII
-					93661,	-- Barely Legible Journal Entry, Page IX
-					93662,	-- Barely Legible Journal Entry, Page X
-				},
-				coords = {
-					{ 34.6, 47.5, MAP.SHENDRALAS },
-					{ 35.0, 46.6, MAP.SHENDRALAS },
-					{ 35.1, 46.4, MAP.SHENDRALAS },
+				coord = { 35.1, 46.6, MAP.SHENDRALAS },
+				groups = {
+					q(93653, name(HEADERS.Item, 260348, {	-- Barely Legible Journal Entry, Page I
+						qs = 260348,	-- Barely Legible Journal Entry, Page I
+					})),
+					q(93654, name(HEADERS.Item, 260349, {	-- Barely Legible Journal Entry, Page II
+						qs = 260349,	-- Barely Legible Journal Entry, Page II
+					})),
+					q(93655, name(HEADERS.Item, 260350, {	-- Barely Legible Journal Entry, Page III
+						qs = 260350,	-- Barely Legible Journal Entry, Page III
+					})),
+					q(93656, name(HEADERS.Item, 260351, {	-- Barely Legible Journal Entry, Page IV
+						qs = 260351,	-- Barely Legible Journal Entry, Page IV
+					})),
+					q(93657, name(HEADERS.Item, 260352, {	-- Barely Legible Journal Entry, Page V
+						qs = 260352,	-- Barely Legible Journal Entry, Page V
+					})),
+					q(93658, name(HEADERS.Item, 260353, {	-- Barely Legible Journal Entry, Page VI
+						qs = 260353,	-- Barely Legible Journal Entry, Page VI
+					})),
+					q(93659, name(HEADERS.Item, 260354, {	-- Barely Legible Journal Entry, Page VII
+						qs = 260354,	-- Barely Legible Journal Entry, Page VII
+					})),
+					q(93660, name(HEADERS.Item, 260356, {	-- Barely Legible Journal Entry, Page VIII
+						qs = 260356,	-- Barely Legible Journal Entry, Page VIII
+						timeline = { TIMELINE.CREATED_1_60_1 },
+					})),
+					q(93661, name(HEADERS.Item, 260357, {	-- Barely Legible Journal Entry, Page IX
+						qs = 260357,	-- Barely Legible Journal Entry, Page IX
+						timeline = { TIMELINE.CREATED_1_60_1 },
+					})),
+					q(93662, name(HEADERS.Item, 260358, {	-- Barely Legible Journal Entry, Page X
+						qs = 260358,	-- Barely Legible Journal Entry, Page X
+						timeline = { TIMELINE.CREATED_1_60_1 },
+					})),
 				},
 			}),
 		}),
 		n(ZONE_DROPS, {
-			i(260348, {	-- Barely Legible Journal Entry, Page I
-				questID = 93653,
-			}),
-			i(260349, {	-- Barely Legible Journal Entry, Page II
-				questID = 93654,
-			}),
-			i(260350, {	-- Barely Legible Journal Entry, Page III
-				questID = 93655,
-			}),
-			i(260351, {	-- Barely Legible Journal Entry, Page IV
-				questID = 93656,
-			}),
-			i(260352, {	-- Barely Legible Journal Entry, Page V
-				questID = 93657,
-			}),
-			i(260353, {	-- Barely Legible Journal Entry, Page VI
-				questID = 93658,
-			}),
-			i(260354, {	-- Barely Legible Journal Entry, Page VII
-				questID = 93659,
-			}),
+			i(260348),	-- Barely Legible Journal Entry, Page I
+			i(260349),	-- Barely Legible Journal Entry, Page II
+			i(260350),	-- Barely Legible Journal Entry, Page III
+			i(260351),	-- Barely Legible Journal Entry, Page IV
+			i(260352),	-- Barely Legible Journal Entry, Page V
+			i(260353),	-- Barely Legible Journal Entry, Page VI
+			i(260354),	-- Barely Legible Journal Entry, Page VII
 			i(260356, {	-- Barely Legible Journal Entry, Page VIII
-				questID = 93660,
 				timeline = { TIMELINE.CREATED_1_60_1 },
 			}),
 			i(260357, {	-- Barely Legible Journal Entry, Page IX
-				questID = 93661,
 				timeline = { TIMELINE.CREATED_1_60_1 },
 			}),
 			i(260358, {	-- Barely Legible Journal Entry, Page X
-				questID = 93662,
 				timeline = { TIMELINE.CREATED_1_60_1 },
 			}),
 			i(259893, {	-- Corpsefeeder's Carapace (QS!)
