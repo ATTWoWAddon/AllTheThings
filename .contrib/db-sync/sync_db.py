@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+from contextlib import contextmanager
 import hashlib
 import json
 import os
@@ -17,10 +18,10 @@ import urllib.request
 import zipfile
 from pathlib import Path
 from pathlib import PurePosixPath
-from typing import Dict, Iterable, List, NoReturn, Optional, Set, Tuple
+from typing import Dict, Iterable, List, NoReturn, Optional, Tuple
 
 
-WORKFLOW = "Parser.yml"
+LEGACY_WORKFLOW = "Parser.yml"
 CANONICAL_REPOSITORY = "ATTWoWAddon/AllTheThings"
 PUBLIC_RELEASE_TAG = "db-artifacts"
 OBJECT_ID_RE = re.compile(r"^(?:[0-9a-f]{40}|[0-9a-f]{64})$")
@@ -30,6 +31,10 @@ MINIMUM_PYTHON = (3, 8)
 
 class SyncError(RuntimeError):
     """A user-actionable db sync failure."""
+
+
+class DownloadUnavailable(SyncError):
+    """The repository or distribution service could not be reached."""
 
 
 def run(
@@ -104,30 +109,57 @@ def current_identity(root: Path) -> Tuple[str, str]:
     return object_format, commit
 
 
-def db_is_dirty(root: Path) -> bool:
-    return bool(
-        git(
-            root,
-            "status",
-            "--porcelain=v1",
-            "--untracked-files=all",
-            "--",
-            "db",
-        )
-    )
-
-
 def stamp_path(root: Path) -> Path:
     path = Path(git(root, "rev-parse", "--git-path", "att-db-sync.json"))
     return path if path.is_absolute() else root / path
 
 
-def already_synced(root: Path, commit: str) -> bool:
+def read_stamp(root: Path) -> dict:
     try:
-        stamp = json.loads(stamp_path(root).read_text(encoding="utf-8"))
-    except (FileNotFoundError, json.JSONDecodeError, OSError):
-        return False
-    return stamp.get("commit") == commit and (root / "db").is_dir()
+        value = json.loads(stamp_path(root).read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        return {}
+    return value if isinstance(value, dict) else {}
+
+
+@contextmanager
+def sync_lock(root: Path):
+    # The OS releases this per-worktree lock even when the process is killed.
+    with stamp_path(root).with_suffix(".lock").open("a+b") as lock:
+        if os.name == "nt":
+            import msvcrt
+            lock.seek(0)
+            try:
+                msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+            except OSError as error:
+                raise SyncError("Another db sync is running") from error
+        else:
+            import fcntl
+            try:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except BlockingIOError as error:
+                raise SyncError("Another db sync is running") from error
+        yield
+
+
+def checkout_repo_db(root: Path, commit: str, temporary: Path) -> Path:
+    # A private index applies the same checkout filters and line endings as Git,
+    # without updating the user's index, working tree, or checkout hooks.
+    target = temporary / "checkout"
+    target.mkdir()
+    env = dict(os.environ, GIT_INDEX_FILE=str(temporary / "checkout.index"))
+    paths = subprocess.check_output(
+        ["git", "ls-tree", "-r", "-z", "--name-only", commit, "--", "db"], cwd=root
+    )
+    if not paths:
+        raise SyncError(f"No tracked db files exist at {commit[:12]}")
+    subprocess.run(["git", "read-tree", commit], cwd=root, env=env, check=True)
+    subprocess.run(
+        ["git", "checkout-index", "--ignore-skip-worktree-bits",
+         "--prefix=" + target.as_posix() + "/", "--stdin", "-z"],
+        cwd=root, env=env, input=paths, check=True,
+    )
+    return target / "db"
 
 
 def find_run(root: Path, repository: str, commit: str) -> Optional[int]:
@@ -139,7 +171,7 @@ def find_run(root: Path, repository: str, commit: str) -> Optional[int]:
             "--repo",
             repository,
             "--workflow",
-            WORKFLOW,
+            LEGACY_WORKFLOW,
             "--commit",
             commit,
             "--event",
@@ -170,12 +202,55 @@ def find_run(root: Path, repository: str, commit: str) -> Optional[int]:
     ]
     if not matching:
         return None
-    latest = max(matching, key=lambda item: item.get("createdAt", ""))
-    return int(latest["databaseId"])
+    expected = {f"db-{commit}", f"db-{commit}-checksums"}
+    for item in sorted(matching, key=lambda item: item.get("createdAt", ""), reverse=True):
+        run_id = int(item["databaseId"])
+        result = run(
+            ["gh", "api", f"repos/{repository}/actions/runs/{run_id}/artifacts"],
+            root, check=False,
+        )
+        if result.returncode:
+            continue
+        artifacts = json.loads(result.stdout)["artifacts"]
+        names = {entry["name"] for entry in artifacts if not entry["expired"]}
+        if expected <= names:
+            return run_id
+    return None
+
+
+def trusted_bundle_run(root: Path, repository: str, run_id: int,
+                       commit: str, *, explicit: bool) -> bool:
+    result = run(
+        ["gh", "api", f"repos/{repository}/actions/runs/{run_id}"], root,
+        check=False,
+    )
+    if result.returncode:
+        return False
+    metadata = json.loads(result.stdout)
+    if metadata.get("path") != ".github/workflows/ParserDistribution.yml":
+        return False
+    if not explicit and metadata.get("conclusion") != "success":
+        return False
+    event = metadata.get("event")
+    if event == "workflow_dispatch" and metadata.get("head_branch") == "master":
+        # The master workflow can backfill a verified ancestor. The bundle
+        # name contains the actual checked-out source SHA.
+        return True
+    if event == "push":
+        return metadata.get("head_sha") == commit and metadata.get("head_branch") in (
+            "master", "CI-test"
+        )
+    if explicit and event == "workflow_dispatch":
+        return metadata.get("head_sha") == commit
+    if explicit and event == "pull_request":
+        return metadata.get("head_sha") == commit or any(
+            pr.get("head", {}).get("sha") == commit for pr in metadata.get("pull_requests", [])
+        )
+    return False
 
 
 def find_bundle_run(
-    root: Path, repository: str, artifact_name: str
+    root: Path, repository: str, artifact_name: str, commit: str
 ) -> Optional[int]:
     result = run(
         [
@@ -208,10 +283,11 @@ def find_bundle_run(
         and not item.get("expired", False)
         and (item.get("workflow_run") or {}).get("id")
     ]
-    if not candidates:
-        return None
-    latest = max(candidates, key=lambda item: item.get("updated_at", ""))
-    return int(latest["workflow_run"]["id"])
+    for candidate in sorted(candidates, key=lambda item: item.get("updated_at", ""), reverse=True):
+        run_id = int(candidate["workflow_run"]["id"])
+        if trusted_bundle_run(root, repository, run_id, commit, explicit=False):
+            return run_id
+    return None
 
 
 def github_cli_authenticated(root: Path) -> bool:
@@ -237,9 +313,9 @@ def download_public_file(url: str, destination: Path) -> bool:
     except urllib.error.HTTPError as error:
         if error.code == 404:
             return False
-        raise SyncError(f"Public DB download failed with HTTP {error.code}") from error
-    except urllib.error.URLError as error:
-        raise SyncError(f"Public DB download failed: {error.reason}") from error
+        raise DownloadUnavailable(f"Public DB download failed with HTTP {error.code}") from error
+    except (urllib.error.URLError, TimeoutError) as error:
+        raise DownloadUnavailable(f"Public DB download failed: {error}") from error
     return True
 
 
@@ -265,6 +341,14 @@ def extract_zip_safely(archive: Path, destination: Path) -> None:
         raise SyncError("The public DB asset is not a valid ZIP archive") from error
 
 
+def release_prefixes(repository: str, object_format: str, commit: str) -> List[str]:
+    url = f"https://github.com/{repository}/releases/download/{PUBLIC_RELEASE_TAG}/db-"
+    prefixes = [f"{url}{object_format}-{commit}"]
+    if object_format == "sha1":
+        prefixes.append(f"{url}{commit}")
+    return prefixes
+
+
 def download_public_release(
     repository: str,
     object_format: str,
@@ -273,21 +357,14 @@ def download_public_release(
     downloaded_db: Path,
     downloaded_checksums: Path,
 ) -> bool:
-    base_url = (
-        f"https://github.com/{repository}/releases/download/"
-        f"{PUBLIC_RELEASE_TAG}"
-    )
-    prefixes = [f"db-{object_format}-{commit}"]
-    if object_format == "sha1":
-        prefixes.append(f"db-{commit}")
-
-    for asset_prefix in prefixes:
+    for url in release_prefixes(repository, object_format, commit):
+        asset_prefix = url.rsplit("/", 1)[1]
         archive = temporary_root / f"{asset_prefix}.zip"
         manifest = downloaded_checksums / "db.sha256"
-        if not download_public_file(f"{base_url}/{asset_prefix}.zip", archive):
+        if not download_public_file(f"{url}.zip", archive):
             continue
         if not download_public_file(
-            f"{base_url}/{asset_prefix}.sha256", manifest
+            f"{url}.sha256", manifest
         ):
             archive.unlink(missing_ok=True)
             continue
@@ -318,14 +395,6 @@ def download_artifact(
         ],
         root,
     )
-
-
-def relative_files(root: Path) -> Set[str]:
-    return {
-        path.relative_to(root).as_posix()
-        for path in root.rglob("*")
-        if path.is_file()
-    }
 
 
 def read_manifest(manifest_path: Path) -> Dict[str, str]:
@@ -360,199 +429,247 @@ def file_sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
-def verify_db(db_root: Path, manifest_path: Path) -> int:
-    checksums = read_manifest(manifest_path)
-    actual_files = relative_files(db_root)
-    expected_files = set(checksums)
-    if actual_files != expected_files:
-        missing = sorted(expected_files - actual_files)
-        unexpected = sorted(actual_files - expected_files)
-        details: List[str] = []
-        if missing:
-            details.append(f"missing: {', '.join(missing[:5])}")
-        if unexpected:
-            details.append(f"unexpected: {', '.join(unexpected[:5])}")
-        detail = "; ".join(details)
-        raise SyncError(f"DB file list does not match manifest ({detail})")
-
-    for relative, expected_hash in checksums.items():
-        if file_sha256(db_root / relative) != expected_hash:
-            raise SyncError(f"Checksum mismatch: {relative}")
-    return len(checksums)
+def file_checksums(directory: Path) -> Dict[str, str]:
+    if directory.is_symlink() or (directory.exists() and not directory.is_dir()):
+        raise SyncError(f"Expected a regular db directory: {directory}")
+    if not directory.exists():
+        return {}
+    result = {}
+    for base, directories, files in os.walk(directory, onerror=raise_walk_error):
+        for name in directories + files:
+            path = Path(base) / name
+            if path.is_symlink() or (not path.is_dir() and not path.is_file()):
+                raise SyncError(f"Unsupported file in db: {path}")
+        for name in files:
+            path = Path(base) / name
+            result[path.relative_to(directory).as_posix()] = file_sha256(path)
+    return result
 
 
-def replace_db(root: Path, downloaded_db: Path) -> None:
-    destination = root / "db"
-    backup = downloaded_db.parent / "previous-db"
-    if destination.exists():
-        destination.rename(backup)
-    try:
-        downloaded_db.rename(destination)
-    except BaseException:
-        if backup.exists() and not destination.exists():
-            backup.rename(destination)
-        raise
-    if backup.exists():
-        shutil.rmtree(backup)
+def raise_walk_error(error: OSError) -> None:
+    raise error
 
 
-def write_stamp(
-    root: Path,
-    object_format: str,
-    commit: str,
-    repository: str,
-    channel: str,
-    run_id: Optional[int],
-) -> None:
-    path = stamp_path(root)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(
-        json.dumps(
-            {
-                "git_object_format": object_format,
-                "commit": commit,
-                "repository": repository,
-                "channel": channel,
-                "run_id": run_id,
-            },
-            indent=2,
-        )
-        + "\n",
-        encoding="utf-8",
-    )
+def verify_db(directory: Path, manifest: Path) -> Dict[str, str]:
+    expected = read_manifest(manifest)
+    actual = file_checksums(directory)
+    if expected.keys() != actual.keys():
+        raise SyncError("DB file list does not match manifest")
+    for name, digest in expected.items():
+        if actual[name] != digest:
+            raise SyncError(f"Checksum mismatch: {name}")
+    return actual
 
 
-def synchronize(root: Path, repositories: Iterable[str], force: bool) -> str:
-    repository_list = list(repositories)
-    object_format, commit = current_identity(root)
+def fetch_db(root: Path, repositories: Iterable[str], object_format: str, commit: str,
+             source: str, temporary: Path, requested_run: Optional[int]):
     artifact_key = f"{object_format}-{commit}"
-    if already_synced(root, commit) and not force:
-        return f"DB is already synchronized for {commit[:12]}."
-    if db_is_dirty(root) and not force:
-        raise SyncError(
-            "Local db changes were found; refusing to overwrite them. "
-            "Commit/stash them, or run again with --force."
-        )
+    downloaded = temporary / "downloaded-db"
+    downloaded.mkdir()
+    checksums = temporary / "checksums"
+    checksums.mkdir()
+    manifest = checksums / "db.sha256"
+    if source in ("auto", "release"):
+        for repository in repositories:
+            try:
+                available = download_public_release(
+                    repository, object_format, commit, temporary, downloaded, checksums
+                )
+            except DownloadUnavailable:
+                continue
+            if available:
+                return downloaded, verify_db(downloaded, manifest), repository, "release", None
 
-    selected_repository: Optional[str] = None
-    channel: Optional[str] = None
-    run_id: Optional[int] = None
-    with tempfile.TemporaryDirectory(prefix=".db-sync-", dir=root) as temporary:
-        temporary_root = Path(temporary)
-        downloaded_db = temporary_root / "downloaded-db"
-        downloaded_checksums = temporary_root / "downloaded-checksums"
-        downloaded_db.mkdir()
-        downloaded_checksums.mkdir()
-
-        for repository in repository_list:
-            if download_public_release(
-                repository,
-                object_format,
-                commit,
-                temporary_root,
-                downloaded_db,
-                downloaded_checksums,
-            ):
-                selected_repository = repository
-                channel = "release"
-                break
-
-        if selected_repository is None and github_cli_authenticated(root):
-            for repository in repository_list:
+    if source in ("auto", "actions") and github_cli_authenticated(root):
+        name = f"db-bundle-{artifact_key}"
+        for repository in repositories:
+            if requested_run is not None:
+                if not trusted_bundle_run(root, repository, requested_run, commit, explicit=True):
+                    raise SyncError(f"Run {requested_run} does not match the distribution workflow and commit")
+                run_id = requested_run
+            else:
                 try:
-                    run_id = find_bundle_run(
-                        root, repository, f"db-bundle-{artifact_key}"
-                    )
+                    run_id = find_bundle_run(root, repository, name, commit)
                 except SyncError:
                     continue
-                if run_id is not None:
-                    selected_repository = repository
-                    channel = "actions"
-                    break
-            if selected_repository is not None and run_id is not None:
-                bundle_directory = temporary_root / "actions-bundle"
-                bundle_directory.mkdir()
-                download_artifact(
-                    root,
-                    selected_repository,
-                    run_id,
-                    f"db-bundle-{artifact_key}",
-                    bundle_directory,
-                )
-                archives = list(
-                    bundle_directory.rglob(f"db-{artifact_key}.zip")
-                )
-                manifests = list(
-                    bundle_directory.rglob(f"db-{artifact_key}.sha256")
-                )
-                if len(archives) != 1 or len(manifests) != 1:
-                    raise SyncError(
-                        f"Actions bundle for {artifact_key} is incomplete"
-                    )
-                extract_zip_safely(archives[0], downloaded_db)
-                shutil.copy2(
-                    manifests[0], downloaded_checksums / "db.sha256"
-                )
+            if run_id is None:
+                continue
+            bundle = temporary / "actions-bundle"
+            download_artifact(root, repository, run_id, name, bundle)
+            archives = list(bundle.rglob(f"db-{artifact_key}.zip"))
+            manifests = list(bundle.rglob(f"db-{artifact_key}.sha256"))
+            if len(archives) != 1 or len(manifests) != 1:
+                raise SyncError(f"Actions bundle for {artifact_key} is incomplete")
+            extract_zip_safely(archives[0], downloaded)
+            return downloaded, verify_db(downloaded, manifests[0]), repository, "actions", run_id
 
-        # Compatibility with artifacts produced before per-commit bundles.
-        if selected_repository is None and github_cli_authenticated(root):
-            for repository in repository_list:
+        # Older Parser.yml runs published two separate artifacts.
+        if requested_run is None:
+            for repository in repositories:
                 try:
                     run_id = find_run(root, repository, commit)
                 except SyncError:
                     continue
                 if run_id is not None:
-                    selected_repository = repository
-                    channel = "actions-legacy"
-                    break
-            if selected_repository is not None and run_id is not None:
-                artifact_name = f"db-{commit}"
-                download_artifact(
-                    root,
-                    selected_repository,
-                    run_id,
-                    artifact_name,
-                    downloaded_db,
-                )
-                download_artifact(
-                    root,
-                    selected_repository,
-                    run_id,
-                    f"{artifact_name}-checksums",
-                    downloaded_checksums,
-                )
+                    name = f"db-{commit}"
+                    download_artifact(root, repository, run_id, name, downloaded)
+                    download_artifact(root, repository, run_id, f"{name}-checksums", checksums)
+                    return downloaded, verify_db(downloaded, manifest), repository, "actions-legacy", run_id
 
-        if selected_repository is None or channel is None:
-            raise SyncError(
-                f"No public DB release is available for {commit[:12]} yet. "
-                "Retry after the Parser workflow finishes."
+    raise SyncError(f"No {source} artifact is available for {commit[:12]}. "
+                    "Retry later or use --source repo for the tracked database.")
+
+
+def guard_staged(root: Path, commit: str) -> None:
+    result = run(["git", "diff", "--cached", "--quiet", commit, "--", "db"], root, check=False)
+    if result.returncode == 1:
+        raise SyncError("Local db changes are staged; commit or unstage them first")
+    if result.returncode:
+        raise SyncError(result.stderr.strip() or "Unable to verify the Git index")
+
+
+def previous_manifest(root: Path, stamp: dict, temporary: Path) -> Dict[str, str]:
+    # V1 stamps did not retain digests. Fetch only evidence from the recorded
+    # source/run. Never trust an old SHA alone to discard an edited local file.
+    repository = stamp.get("repository")
+    commit = stamp.get("commit")
+    object_format = stamp.get("git_object_format")
+    if (not isinstance(repository, str) or not re.fullmatch(r"[\w.-]+/[\w.-]+", repository)
+            or not isinstance(commit, str) or not OBJECT_ID_RE.fullmatch(commit)
+            or object_format not in ("sha1", "sha256")):
+        return {}
+    directory = temporary / "previous-manifest"
+    directory.mkdir()
+    manifest = directory / "previous.sha256"
+    if stamp.get("channel") == "release":
+        for url in release_prefixes(repository, object_format, commit):
+            if download_public_file(f"{url}.sha256", manifest):
+                return read_manifest(manifest)
+    run_id = stamp.get("run_id")
+    if stamp.get("channel") in ("actions", "actions-legacy") and isinstance(run_id, int):
+        if not github_cli_authenticated(root):
+            return {}
+        if stamp["channel"] == "actions-legacy":
+            download_artifact(root, repository, run_id, f"db-{commit}-checksums", directory)
+            return read_manifest(directory / "db.sha256")
+        key = f"{object_format}-{commit}"
+        download_artifact(root, repository, run_id, f"db-bundle-{key}", directory)
+        matches = list(directory.rglob(f"db-{key}.sha256"))
+        if len(matches) == 1:
+            return read_manifest(matches[0])
+    return {}
+
+
+def safe_to_replace(root: Path, commit: str, stamp: dict, current: Dict[str, str],
+                    checkout: Path, proposed: Dict[str, str], temporary: Path) -> bool:
+    repo = file_checksums(checkout)
+    if current == repo or current == proposed:
+        return True
+    previous = stamp.get("files")
+    if previous is None:
+        try:
+            previous = previous_manifest(root, stamp, temporary) if stamp else {}
+        except SyncError as error:
+            raise SyncError(f"Unable to verify the previously installed db: {error}. "
+                            "Local files were preserved.") from error
+        if not previous:
+            return False
+        if current == previous:
+            return True
+    old_commit = stamp.get("commit", "")
+    if (old_commit == commit or not isinstance(previous, dict)
+            or not isinstance(old_commit, str) or not OBJECT_ID_RE.fullmatch(old_commit)):
+        return False
+    changed = subprocess.run(
+        ["git", "diff", "--name-only", "--no-renames", "-z", old_commit, commit, "--", "db"],
+        cwd=root, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+    )
+    if changed.returncode:
+        return False
+    checkout_paths = {os.fsdecode(path[len(b"db/"):]) for path in changed.stdout.split(b"\0") if path}
+    return all(
+        current.get(path) == previous.get(path)
+        or (path in checkout_paths and current.get(path) == repo.get(path))
+        for path in current.keys() | previous.keys()
+    )
+
+
+def synchronize(root: Path, repositories: Iterable[str], force: bool,
+                source: str = "auto", requested_run: Optional[int] = None) -> str:
+    with sync_lock(root):
+        return synchronize_locked(root, list(repositories), force, source, requested_run)
+
+
+def synchronize_locked(root: Path, repositories: List[str], force: bool,
+                       source: str, requested_run: Optional[int]) -> str:
+    object_format, commit = current_identity(root)
+    stamp = read_stamp(root)
+    guard_staged(root, commit)
+    current = file_checksums(root / "db")
+    installed = stamp.get("channel")
+    same_channel = (installed == source or (source == "auto" and installed == "release")
+                    or (source == "actions" and installed == "actions-legacy"))
+    same_repo = source == "repo" or stamp.get("repository") in repositories[:1]
+    if (not force and stamp.get("commit") == commit and same_channel and same_repo
+            and current == stamp.get("files")
+            and (requested_run is None or requested_run == stamp.get("run_id"))):
+        return f"DB is already synchronized for {commit[:12]} from {installed}."
+
+    with tempfile.TemporaryDirectory(prefix=".db-sync-", dir=root) as temporary:
+        temp = Path(temporary)
+        if source == "repo":
+            selected = checkout_repo_db(root, commit, temp)
+            files = file_checksums(selected)
+            repository, channel, run_id = None, "repo", None
+        else:
+            selected, files, repository, channel, run_id = fetch_db(
+                root, repositories, object_format, commit, source, temp, requested_run
             )
+        if not force and current != stamp.get("files"):
+            checkout = selected if source == "repo" else checkout_repo_db(root, commit, temp)
+            if not safe_to_replace(root, commit, stamp, current, checkout, files, temp):
+                raise SyncError("Local db changes were found; refusing to overwrite them. "
+                                "Move or stash them, or use --force for intentional replacement.")
 
-        file_count = verify_db(
-            downloaded_db, downloaded_checksums / "db.sha256"
-        )
-
-        if current_identity(root) != (object_format, commit):
-            raise SyncError("HEAD changed while downloading; db was not replaced")
-        if db_is_dirty(root) and not force:
-            raise SyncError("Local db changed while downloading; db was not replaced")
-        replace_db(root, downloaded_db)
-
-    write_stamp(
-        root,
-        object_format,
-        commit,
-        selected_repository,
-        channel,
-        run_id,
-    )
-    source = f"{selected_repository} {channel}"
+        new_stamp = {
+            "git_object_format": object_format, "commit": commit,
+            "repository": repository, "channel": channel, "run_id": run_id,
+            "files": files,
+        }
+        state = stamp_path(root)
+        # Prepare the new state on the same filesystem as the worktree's gitdir.
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=state.parent,
+                                         prefix="att-db-sync-", delete=False) as pending:
+            pending_path = Path(pending.name)
+            json.dump(new_stamp, pending, indent=2)
+            pending.write("\n")
+        try:
+            if current_identity(root) != (object_format, commit):
+                raise SyncError("HEAD changed during synchronization; db was not replaced")
+            guard_staged(root, commit)
+            if file_checksums(root / "db") != current:
+                raise SyncError("Local db changed during synchronization; db was not replaced")
+            backup = temp / "previous-db"
+            destination = root / "db"
+            if destination.exists():
+                destination.rename(backup)
+            try:
+                selected.rename(destination)
+                try:
+                    pending_path.replace(state)
+                except BaseException:
+                    destination.rename(selected)
+                    raise
+            except BaseException:
+                if backup.exists():
+                    backup.rename(destination)
+                raise
+        finally:
+            pending_path.unlink(missing_ok=True)
+    provenance = "repository HEAD" if channel == "repo" else f"{repository} {channel}"
     if run_id is not None:
-        source += f" run {run_id}"
-    return (
-        f"Synchronized {file_count} db files for {commit[:12]} "
-        f"from {source}."
-    )
+        provenance += f" run {run_id}"
+    return f"Synchronized {len(files)} db files for {commit[:12]} from {provenance}."
 
 
 def fail(message: str) -> NoReturn:
@@ -572,9 +689,19 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--force",
         action="store_true",
-        help="replace db even if it is locally modified or already synchronized",
+        help="replace locally modified db files (staged changes are always protected)",
     )
-    return parser.parse_args()
+    parser.add_argument(
+        "--source", choices=("auto", "repo", "release", "actions"), default="auto",
+        help="choose tracked Git files, a public release, or Actions (auto: release then Actions)",
+    )
+    parser.add_argument("--run-id", type=int, help="download the named bundle from this Actions run")
+    arguments = parser.parse_args()
+    if arguments.run_id is not None and arguments.run_id < 1:
+        parser.error("--run-id must be a positive Actions run ID")
+    if arguments.run_id is not None and (arguments.source != "actions" or not arguments.repo):
+        parser.error("--run-id requires --source actions and --repo OWNER/REPO")
+    return arguments
 
 
 def main() -> None:
@@ -587,9 +714,14 @@ def main() -> None:
                 ["git", "rev-parse", "--show-toplevel"], Path.cwd()
             ).stdout.strip()
         )
-        repositories = candidate_repositories(root, arguments.repo)
-        print(synchronize(root, repositories, arguments.force))
-    except SyncError as error:
+        repositories = (
+            [arguments.repo] if arguments.run_id
+            else candidate_repositories(root, arguments.repo)
+        )
+        print(synchronize(
+            root, repositories, arguments.force, arguments.source, arguments.run_id
+        ))
+    except (OSError, SyncError, subprocess.CalledProcessError) as error:
         fail(str(error))
 
 
