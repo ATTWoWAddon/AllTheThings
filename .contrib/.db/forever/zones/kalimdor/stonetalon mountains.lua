@@ -853,6 +853,7 @@ maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 				coords = {
 					{ 25.6, 12.6, MAP.STONETALON_MOUNTAINS },
 				},
+				races = HORDE_ONLY,
 				groups = {
 					i(284383, {	-- Faerie Dragon's Skin
 						timeline = { TIMELINE.ADDED_1_60_1 },
