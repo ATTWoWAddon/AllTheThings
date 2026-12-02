@@ -1765,6 +1765,10 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				cr = 5296,	-- Rage Scar Yeti
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
+			i(252892, {	-- Pattern: Dawn Armor (RECIPE!)
+				cr = 11443,	-- Gordok Ogre-Mage
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(254094, {	-- Pattern: Earthenweave Boots (RECIPE!)
 				cr = 5297,	-- Elder Rage Scar
 				timeline = { TIMELINE.ADDED_1_60_1 },

@@ -4632,6 +4632,7 @@ r(1248511,{awp=16001,b=1,crs={5336},itemID=249513,learnedAt=220,requireSkill=333
 r(1244435,{awp=16001,crs={5236},itemID=255725,learnedAt=215,requireSkill=129,skillID=2942}),
 i(8705,{b=1,description="This item has a chance to drop from any creature in Feralas.",lvl=40}),
 r(1254998,{awp=16001,crs={5296},itemID=252909,learnedAt=230,requireSkill=165,skillID=2945}),
+r(1255015,{awp=16001,crs={11443},itemID=252892,learnedAt=300,requireSkill=165,skillID=2945}),
 r(1257472,{awp=16001,crs={5297},itemID=254094,learnedAt=225,requireSkill=197,skillID=2948}),
 r(12090,{awp=16001,crs={5333},itemID=254686,learnedAt=205,requireSkill=197,skillID=2948}),
 r(1254991,{awp=16001,crs={5262},itemID=252916,learnedAt=250,requireSkill=165,skillID=2945}),

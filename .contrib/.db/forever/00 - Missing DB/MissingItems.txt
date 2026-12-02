@@ -6362,7 +6362,6 @@ i(252678),	-- Demon Dust
 i(252882),	-- Pattern: Tooled Leather Crown
 i(252884),	-- Pattern: Wicked Leather Shoulders \\ Pattern: Wicked Leather Shoulder
 i(252887),	-- Pattern: Tooled Leather Epaulets
-i(252892),	-- Pattern: Dawn Armor
 i(252917),	-- Pattern: Charged Scorpid Shoulders \\ Pattern: Charged Scorpid Shoulder
 i(252929),	-- Pattern: Supple Scorpid Belt
 i(252938),	-- Pattern: Blue Dragonscale Helm

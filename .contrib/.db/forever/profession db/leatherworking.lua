@@ -391,6 +391,7 @@ i(252888, 1255019);	-- Blue Suede Bracers
 i(252889, 1255018);	-- Tooled Leather Pants
 i(252890, 1255017);	-- Blue Suede Hat
 i(252891, 1255016);	-- Living Crown
+i(252892, 1255015);	-- Dawn Armor
 i(252893, 1255014);	-- Timbermaw Tunic
 i(252894, 1255013);	-- Warbear Helm
 i(252895, 1255012);	-- Ironfeather Leggings
@@ -421,11 +422,9 @@ i(19204, 23629);	-- Heavy Timbermaw Boots
 --[[
 r(1254969),	-- Blue Dragonscale Helm
 r(1254990),	-- Charged Scorpid Shoulder
-r(1255015),	-- Dawn Armor
 r(1306527),	-- Outlaw's Collar
 i(252938),	-- Pattern: Blue Dragonscale Helm
 i(252917),	-- Pattern: Charged Scorpid Shoulder
-i(252892),	-- Pattern: Dawn Armor
 i(279302),	-- Pattern: Outlaw's Collar
 i(252929),	-- Pattern: Supple Scorpid Belt
 i(252882),	-- Pattern: Tooled Leather Crown
