@@ -442,7 +442,7 @@ app.AddEventHandler("OnLoad", function()
 		ForceActive = true,
 		HideCheckBox = true,
 		priority = 2.9,
-		text = rawget(L, "REQUIRED_REPUTATION") or "Required Reputation",
+		text = "Required Reputation",
 		Process = function(t, reference, tooltipInfo)
 			local mi, ma = reference.minReputation, reference.maxReputation;
 			if mi or ma then

@@ -1233,7 +1233,7 @@ local InformationTypes = {
 		end,
 	});
 	CreateInformationType("customCollect", {
-		text = rawget(L, "CUSTOM_COLLECT_REQUIREMENTS") or "Custom Collect Requirements",
+		text = "Custom Collect Requirements",
 		HideCheckBox = true,
 		ForceActive = true,
 		priority = 2.7,
