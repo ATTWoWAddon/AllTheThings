@@ -763,7 +763,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.IRONFORGE, {
 					{ "i", 6214, 4 },	-- Heavy Copper Maul
 				},
 				requireSkill = BLACKSMITHING,
-				learnedAt = 60,
+				learnedAt = 35,	-- TODO: offered at 35 in game; the exact minimum may be lower
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(6735, {	-- Plans: Ironforge Breastplate (RECIPE!)

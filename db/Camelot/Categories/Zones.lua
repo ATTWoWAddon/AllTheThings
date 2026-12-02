@@ -10427,7 +10427,7 @@ cs(2651,{rank=1})}}),
 q(2039,{coords={
 [1455]={{69.4,50.6}}},isBreadcrumb=1,lvl=12,nextQuests={2038},qgs={6569},r=2}),
 q(1618,{coords={
-[1455]={{48.6,43}}},cost={{"i",6214,4},{"i",2857,4}},learnedAt=60,maps={1433},qgs={6031},r=2,requireSkill=164,g={
+[1455]={{48.6,43}}},cost={{"i",6214,4},{"i",2857,4}},learnedAt=35,maps={1433},qgs={6031},r=2,requireSkill=164,g={
 r(8367,{description="This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",itemID=6735,learnedAt=100,requireSkill=164,skillID=2938})}}),
 q(3632,{altQuests={3526,3629,3630,3633,3634,3635,3637,4181},coords={
 [1455]={{68.8,45.2}}},learnedAt=200,lvl=30,qgs={5174},qis={10789},r=2,requireSkill=202}),
