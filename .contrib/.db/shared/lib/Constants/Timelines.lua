@@ -127,84 +127,84 @@ REMOVED_1_12_3 = "removed 1.12.3.6141";					-- World of Warcraft 1.12.3 launch o
 --- CLASSIC TIMELINES ---
 ADDED_1_13_0 = "added 1.13.0";	-- This is Beta..
 ----
-CREATED_1_13_2 = "created 1.13.2.31650";					-- World of Warcraft Classic launch on August 26th, 2019
-ADDED_1_13_2 = "added 1.13.2.31650";						-- World of Warcraft Classic launch on August 26th, 2019
-REMOVED_1_13_2 = "removed 1.13.2.31650";					-- World of Warcraft Classic launch on August 26th, 2019
-CREATED_1_13_3 = "created 1.13.3.32790";					-- World of Warcraft Classic 1.13.3 launch on December 10th, 2019
-ADDED_1_13_3 = "added 1.13.3.32790";						-- World of Warcraft Classic 1.13.3 launch on December 10th, 2019
-REMOVED_1_13_3 = "removed 1.13.3.32790";					-- World of Warcraft Classic 1.13.3 launch on December 10th, 2019
-CREATED_1_13_4 = "created 1.13.4.33598";					-- World of Warcraft Classic 1.13.4 launch on March 10th, 2020
-ADDED_1_13_4 = "added 1.13.4.33598";						-- World of Warcraft Classic 1.13.4 launch on March 10th, 2020
-REMOVED_1_13_4 = "removed 1.13.4.33598";					-- World of Warcraft Classic 1.13.4 launch on March 10th, 2020
-CREATED_1_13_5 = "created 1.13.5.35000";					-- World of Warcraft Classic 1.13.5 launch on July 2nd, 2020
-ADDED_1_13_5 = "added 1.13.5.35000";						-- World of Warcraft Classic 1.13.5 launch on July 2nd, 2020
-REMOVED_1_13_5 = "removed 1.13.5.35000";					-- World of Warcraft Classic 1.13.5 launch on July 2nd, 2020
-CREATED_1_13_6 = "created 1.13.6.36714";					-- World of Warcraft Classic 1.13.6 launch on December 1st, 2020
-ADDED_1_13_6 = "added 1.13.6.36714";						-- World of Warcraft Classic 1.13.6 launch on December 1st, 2020
-REMOVED_1_13_6 = "removed 1.13.6.36714";					-- World of Warcraft Classic 1.13.6 launch on December 1st, 2020
-CREATED_1_13_7 = "created 1.13.7.38363";					-- World of Warcraft Classic 1.13.7 launch on April 20th, 2021
-ADDED_1_13_7 = "added 1.13.7.38363";						-- World of Warcraft Classic 1.13.7 launch on April 20th, 2021
-REMOVED_1_13_7 = "removed 1.13.7.38363";					-- World of Warcraft Classic 1.13.7 launch on April 20th, 2021
+CREATED_1_13_2 = "created 1.13.2.31650";				-- World of Warcraft Classic launch on August 26th, 2019
+ADDED_1_13_2 = "added 1.13.2.31650";					-- World of Warcraft Classic launch on August 26th, 2019
+REMOVED_1_13_2 = "removed 1.13.2.31650";				-- World of Warcraft Classic launch on August 26th, 2019
+CREATED_1_13_3 = "created 1.13.3.32790";				-- World of Warcraft Classic 1.13.3 launch on December 10th, 2019
+ADDED_1_13_3 = "added 1.13.3.32790";					-- World of Warcraft Classic 1.13.3 launch on December 10th, 2019
+REMOVED_1_13_3 = "removed 1.13.3.32790";				-- World of Warcraft Classic 1.13.3 launch on December 10th, 2019
+CREATED_1_13_4 = "created 1.13.4.33598";				-- World of Warcraft Classic 1.13.4 launch on March 10th, 2020
+ADDED_1_13_4 = "added 1.13.4.33598";					-- World of Warcraft Classic 1.13.4 launch on March 10th, 2020
+REMOVED_1_13_4 = "removed 1.13.4.33598";				-- World of Warcraft Classic 1.13.4 launch on March 10th, 2020
+CREATED_1_13_5 = "created 1.13.5.35000";				-- World of Warcraft Classic 1.13.5 launch on July 2nd, 2020
+ADDED_1_13_5 = "added 1.13.5.35000";					-- World of Warcraft Classic 1.13.5 launch on July 2nd, 2020
+REMOVED_1_13_5 = "removed 1.13.5.35000";				-- World of Warcraft Classic 1.13.5 launch on July 2nd, 2020
+CREATED_1_13_6 = "created 1.13.6.36714";				-- World of Warcraft Classic 1.13.6 launch on December 1st, 2020
+ADDED_1_13_6 = "added 1.13.6.36714";					-- World of Warcraft Classic 1.13.6 launch on December 1st, 2020
+REMOVED_1_13_6 = "removed 1.13.6.36714";				-- World of Warcraft Classic 1.13.6 launch on December 1st, 2020
+CREATED_1_13_7 = "created 1.13.7.38363";				-- World of Warcraft Classic 1.13.7 launch on April 20th, 2021
+ADDED_1_13_7 = "added 1.13.7.38363";					-- World of Warcraft Classic 1.13.7 launch on April 20th, 2021
+REMOVED_1_13_7 = "removed 1.13.7.38363";				-- World of Warcraft Classic 1.13.7 launch on April 20th, 2021
 --- CLASSIC ERA ---
-CREATED_1_14_0 = "created 1.14.0.40347";					-- World of Warcraft Classic 1.14.0 launch on September 28th, 2021
-ADDED_1_14_0 = "added 1.14.0.40347";						-- World of Warcraft Classic 1.14.0 launch on September 28th, 2021
-REMOVED_1_14_0 = "removed 1.14.0.40347";					-- World of Warcraft Classic 1.14.0 launch on September 28th, 2021
+CREATED_1_14_0 = "created 1.14.0.40347";				-- World of Warcraft Classic 1.14.0 launch on September 28th, 2021
+ADDED_1_14_0 = "added 1.14.0.40347";					-- World of Warcraft Classic 1.14.0 launch on September 28th, 2021
+REMOVED_1_14_0 = "removed 1.14.0.40347";				-- World of Warcraft Classic 1.14.0 launch on September 28th, 2021
 --- SEASON OF MASTERY ---
-CREATED_1_14_1 = "created 1.14.1.40962";					-- World of Warcraft Classic 1.14.1 launch on November 9th, 2021
-ADDED_1_14_1 = "added 1.14.1.40962";						-- World of Warcraft Classic 1.14.1 launch on November 9th, 2021
-REMOVED_1_14_1 = "removed 1.14.1.40962";					-- World of Warcraft Classic 1.14.1 launch on November 9th, 2021
-CREATED_1_14_2 = "created 1.14.2.42214";					-- World of Warcraft Classic 1.14.2 launch on February 10th, 2022
-ADDED_1_14_2 = "added 1.14.2.42214";						-- World of Warcraft Classic 1.14.2 launch on February 10th, 2022
-REMOVED_1_14_2 = "removed 1.14.2.42214";					-- World of Warcraft Classic 1.14.2 launch on February 10th, 2022
-CREATED_1_14_3 = "created 1.14.3.43154";					-- World of Warcraft Classic 1.14.3 launch on April 19th, 2022
-ADDED_1_14_3 = "added 1.14.3.43154";						-- World of Warcraft Classic 1.14.3 launch on April 19th, 2022
-REMOVED_1_14_3 = "removed 1.14.3.43154";					-- World of Warcraft Classic 1.14.3 launch on April 19th, 2022
+CREATED_1_14_1 = "created 1.14.1.40962";				-- World of Warcraft Classic 1.14.1 launch on November 9th, 2021
+ADDED_1_14_1 = "added 1.14.1.40962";					-- World of Warcraft Classic 1.14.1 launch on November 9th, 2021
+REMOVED_1_14_1 = "removed 1.14.1.40962";				-- World of Warcraft Classic 1.14.1 launch on November 9th, 2021
+CREATED_1_14_2 = "created 1.14.2.42214";				-- World of Warcraft Classic 1.14.2 launch on February 10th, 2022
+ADDED_1_14_2 = "added 1.14.2.42214";					-- World of Warcraft Classic 1.14.2 launch on February 10th, 2022
+REMOVED_1_14_2 = "removed 1.14.2.42214";				-- World of Warcraft Classic 1.14.2 launch on February 10th, 2022
+CREATED_1_14_3 = "created 1.14.3.43154";				-- World of Warcraft Classic 1.14.3 launch on April 19th, 2022
+ADDED_1_14_3 = "added 1.14.3.43154";					-- World of Warcraft Classic 1.14.3 launch on April 19th, 2022
+REMOVED_1_14_3 = "removed 1.14.3.43154";				-- World of Warcraft Classic 1.14.3 launch on April 19th, 2022
 --- HARDCORE ---
-CREATED_1_14_4 = "created 1.14.4.50643";					-- World of Warcraft Classic 1.14.4 launch on August 22th, 2023
-ADDED_1_14_4 = "added 1.14.4.50643";						-- World of Warcraft Classic 1.14.4 launch on August 22th, 2023
-REMOVED_1_14_4 = "removed 1.14.4.50643";					-- World of Warcraft Classic 1.14.4 launch on August 22th, 2023
+CREATED_1_14_4 = "created 1.14.4.50643";				-- World of Warcraft Classic 1.14.4 launch on August 22th, 2023
+ADDED_1_14_4 = "added 1.14.4.50643";					-- World of Warcraft Classic 1.14.4 launch on August 22th, 2023
+REMOVED_1_14_4 = "removed 1.14.4.50643";				-- World of Warcraft Classic 1.14.4 launch on August 22th, 2023
 --- SEASON OF DISCOVERY ---
-CREATED_1_15_0 = "created 1.15.0.52186";					-- World of Warcraft Classic 1.15.0 launch on November 14th, 2023
-ADDED_1_15_0 = "added 1.15.0.52186";						-- World of Warcraft Classic 1.15.0 launch on November 14th, 2023
-REMOVED_1_15_0 = "removed 1.15.0.52186";					-- World of Warcraft Classic 1.15.0 launch on November 14th, 2023
-CREATED_1_15_1 = "created 1.15.1.53181";					-- World of Warcraft Classic 1.15.1 launch on February 6th, 2024
-ADDED_1_15_1 = "added 1.15.1.53181";						-- World of Warcraft Classic 1.15.1 launch on February 6th, 2024
-REMOVED_1_15_1 = "removed 1.15.1.53181";					-- World of Warcraft Classic 1.15.1 launch on February 6th, 2024
-CREATED_1_15_2 = "created 1.15.2.54029";					-- World of Warcraft Classic 1.15.2 launch on April 2nd, 2024
-ADDED_1_15_2 = "added 1.15.2.54029";						-- World of Warcraft Classic 1.15.2 launch on April 2nd, 2024
-REMOVED_1_15_2 = "removed 1.15.2.54029";					-- World of Warcraft Classic 1.15.2 launch on April 2nd, 2024
-CREATED_1_15_3 = "created 1.15.3.55515";					-- World of Warcraft Classic 1.15.3 launch on July 9th, 2024
-ADDED_1_15_3 = "added 1.15.3.55515";						-- World of Warcraft Classic 1.15.3 launch on July 9th, 2024
-REMOVED_1_15_3 = "removed 1.15.3.55515";					-- World of Warcraft Classic 1.15.3 launch on July 9th, 2024
-CREATED_1_15_4 = "created 1.15.4.56738";					-- World of Warcraft Classic 1.15.4 launch on September 26th, 2024
-ADDED_1_15_4 = "added 1.15.4.56738";						-- World of Warcraft Classic 1.15.4 launch on September 26th, 2024
-REMOVED_1_15_4 = "removed 1.15.4.56738";					-- World of Warcraft Classic 1.15.4 launch on September 26th, 2024
-CREATED_1_15_5 = "created 1.15.5.57638";					-- World of Warcraft Classic 1.15.5 launch on November 21st, 2024
-ADDED_1_15_5 = "added 1.15.5.57638";						-- World of Warcraft Classic 1.15.5 launch on November 21st, 2024
-REMOVED_1_15_5 = "removed 1.15.5.57638";					-- World of Warcraft Classic 1.15.5 launch on November 21st, 2024
-CREATED_1_15_6 = "created 1.15.6.58844";					-- World of Warcraft Classic 1.15.6 launch on January 28th, 2025
-ADDED_1_15_6 = "added 1.15.6.58844";						-- World of Warcraft Classic 1.15.6 launch on January 28th, 2025
-REMOVED_1_15_6 = "removed 1.15.6.58844";					-- World of Warcraft Classic 1.15.6 launch on January 28th, 2025
-CREATED_1_15_7 = "created 1.15.7.60141";					-- World of Warcraft Classic 1.15.7 launch on April 8th, 2025
-ADDED_1_15_7 = "added 1.15.7.60141";						-- World of Warcraft Classic 1.15.7 launch on April 8th, 2025
-REMOVED_1_15_7 = "removed 1.15.7.60141";					-- World of Warcraft Classic 1.15.7 launch on April 8th, 2025
+CREATED_1_15_0 = "created 1.15.0.52186";				-- World of Warcraft Classic 1.15.0 launch on November 14th, 2023
+ADDED_1_15_0 = "added 1.15.0.52186";					-- World of Warcraft Classic 1.15.0 launch on November 14th, 2023
+REMOVED_1_15_0 = "removed 1.15.0.52186";				-- World of Warcraft Classic 1.15.0 launch on November 14th, 2023
+CREATED_1_15_1 = "created 1.15.1.53181";				-- World of Warcraft Classic 1.15.1 launch on February 6th, 2024
+ADDED_1_15_1 = "added 1.15.1.53181";					-- World of Warcraft Classic 1.15.1 launch on February 6th, 2024
+REMOVED_1_15_1 = "removed 1.15.1.53181";				-- World of Warcraft Classic 1.15.1 launch on February 6th, 2024
+CREATED_1_15_2 = "created 1.15.2.54029";				-- World of Warcraft Classic 1.15.2 launch on April 2nd, 2024
+ADDED_1_15_2 = "added 1.15.2.54029";					-- World of Warcraft Classic 1.15.2 launch on April 2nd, 2024
+REMOVED_1_15_2 = "removed 1.15.2.54029";				-- World of Warcraft Classic 1.15.2 launch on April 2nd, 2024
+CREATED_1_15_3 = "created 1.15.3.55515";				-- World of Warcraft Classic 1.15.3 launch on July 9th, 2024
+ADDED_1_15_3 = "added 1.15.3.55515";					-- World of Warcraft Classic 1.15.3 launch on July 9th, 2024
+REMOVED_1_15_3 = "removed 1.15.3.55515";				-- World of Warcraft Classic 1.15.3 launch on July 9th, 2024
+CREATED_1_15_4 = "created 1.15.4.56738";				-- World of Warcraft Classic 1.15.4 launch on September 26th, 2024
+ADDED_1_15_4 = "added 1.15.4.56738";					-- World of Warcraft Classic 1.15.4 launch on September 26th, 2024
+REMOVED_1_15_4 = "removed 1.15.4.56738";				-- World of Warcraft Classic 1.15.4 launch on September 26th, 2024
+CREATED_1_15_5 = "created 1.15.5.57638";				-- World of Warcraft Classic 1.15.5 launch on November 21st, 2024
+ADDED_1_15_5 = "added 1.15.5.57638";					-- World of Warcraft Classic 1.15.5 launch on November 21st, 2024
+REMOVED_1_15_5 = "removed 1.15.5.57638";				-- World of Warcraft Classic 1.15.5 launch on November 21st, 2024
+CREATED_1_15_6 = "created 1.15.6.58844";				-- World of Warcraft Classic 1.15.6 launch on January 28th, 2025
+ADDED_1_15_6 = "added 1.15.6.58844";					-- World of Warcraft Classic 1.15.6 launch on January 28th, 2025
+REMOVED_1_15_6 = "removed 1.15.6.58844";				-- World of Warcraft Classic 1.15.6 launch on January 28th, 2025
+CREATED_1_15_7 = "created 1.15.7.60141";				-- World of Warcraft Classic 1.15.7 launch on April 8th, 2025
+ADDED_1_15_7 = "added 1.15.7.60141";					-- World of Warcraft Classic 1.15.7 launch on April 8th, 2025
+REMOVED_1_15_7 = "removed 1.15.7.60141";				-- World of Warcraft Classic 1.15.7 launch on April 8th, 2025
 --- All vanilla flavors are grouped in the same build again ---
-CREATED_1_15_8 = "created 1.15.8.63829";					-- World of Warcraft Classic Anniversary 1.15.8 launch on October 21st, 2025
-ADDED_1_15_8 = "added 1.15.8.63829";						-- World of Warcraft Classic Anniversary 1.15.8 launch on October 21st, 2025
-REMOVED_1_15_8 = "removed 1.15.8.63829";					-- World of Warcraft Classic Anniversary 1.15.8 launch on October 21st, 2025
-CREATED_1_15_9 = "created 1.15.9.68808";					-- World of Warcraft Classic 1.15.9 launch on July 21st, 2026
-ADDED_1_15_9 = "added 1.15.9.68808";						-- World of Warcraft Classic 1.15.9 launch on July 21st, 2026
-REMOVED_1_15_9 = "removed 1.15.9.68808";					-- World of Warcraft Classic 1.15.9 launch on July 21st, 2026
+CREATED_1_15_8 = "created 1.15.8.63829";				-- World of Warcraft Classic Anniversary 1.15.8 launch on October 21st, 2025
+ADDED_1_15_8 = "added 1.15.8.63829";					-- World of Warcraft Classic Anniversary 1.15.8 launch on October 21st, 2025
+REMOVED_1_15_8 = "removed 1.15.8.63829";				-- World of Warcraft Classic Anniversary 1.15.8 launch on October 21st, 2025
+CREATED_1_15_9 = "created 1.15.9.68808";				-- World of Warcraft Classic 1.15.9 launch on July 21st, 2026
+ADDED_1_15_9 = "added 1.15.9.68808";					-- World of Warcraft Classic 1.15.9 launch on July 21st, 2026
+REMOVED_1_15_9 = "removed 1.15.9.68808";				-- World of Warcraft Classic 1.15.9 launch on July 21st, 2026
 --- AFTER SEASON OF DISCOVERY ---
 REMOVED_SOD_END = "removed 1.16.0";
 
 -------------
 -- FOREVER --
 -------------
-CREATED_1_60_1 = "created 1.60.1.69893";					-- This is Beta..
-ADDED_1_60_1 = "added 1.60.1.69893";						-- This is Beta..
-REMOVED_1_60_1 = "removed 1.60.1.69893";					-- This is Beta..
-DELETED_1_60_1 = "deleted 1.60.1.69893";					-- This is Beta..
+CREATED_1_60_1 = "created 1.60.1.69893";				-- This is Beta..
+ADDED_1_60_1 = "added 1.60.1.69893";					-- This is Beta..
+REMOVED_1_60_1 = "removed 1.60.1.69893";				-- This is Beta..
+DELETED_1_60_1 = "deleted 1.60.1.69893";				-- This is Beta..
 
 -------------------------
 -- THE BURNING CRUSADE --
@@ -712,9 +712,9 @@ DELETED_12_1_0 = "deleted 12.1.0.69214";				-- Midnight 12.1.0 launch on August 
 CREATED_12_1_5 = "created 12.1.5.70340";				-- Midnight 12.1.5 launch on October 13th, 2026
 ADDED_12_1_5 = "added 12.1.5.70340";					-- Midnight 12.1.5 launch on October 13th, 2026
 REMOVED_12_1_5 = "removed 12.1.5.70340";				-- Midnight 12.1.5 launch on October 13th, 2026
-CREATED_12_1_7 = "created 12.1.7.71238";						-- Midnight 12.1.7 launch on December 1st, 2026
-ADDED_12_1_7 = "added 12.1.7.71238";							-- Midnight 12.1.7 launch on December 1st, 2026
-REMOVED_12_1_7 = "removed 12.1.7.71238";						-- Midnight 12.1.7 launch on December 1st, 2026
+CREATED_12_1_7 = "created 12.1.7.71238";				-- Midnight 12.1.7 launch on December 1st, 2026
+ADDED_12_1_7 = "added 12.1.7.71238";					-- Midnight 12.1.7 launch on December 1st, 2026
+REMOVED_12_1_7 = "removed 12.1.7.71238";				-- Midnight 12.1.7 launch on December 1st, 2026
 
 CREATED_12_2_0 = "created 12.2.0";						-- Midnight 12.2.0 launch on January 26th, 2027
 ADDED_12_2_0 = "added 12.2.0";							-- Midnight 12.2.0 launch on January 26th, 2027

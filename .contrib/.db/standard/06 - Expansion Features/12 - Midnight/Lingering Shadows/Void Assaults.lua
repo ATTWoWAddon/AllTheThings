@@ -26,10 +26,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 		timeline = { ADDED_12_0_5 },
 		groups = {
 			n(VOID_ASSAULTS, {
-				maps = {
-					MAP.MIDNIGHT.EVERSONG_WOODS,
-					MAP.MIDNIGHT.ZULAMAN,
-				},
+				maps = { MAP.MIDNIGHT.EVERSONG_WOODS, MAP.MIDNIGHT.ZULAMAN },
 				groups = {
 					n(ACHIEVEMENTS, {	-- Achievements do not reward Mounts and Pets. They unlock the ability for you to buy them from the vendor.
 						ach(62574),	-- Accolade to Rest
@@ -51,30 +48,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						}),
 						ach(63325, {	-- Omnium Folio Studies
 							timeline = { ADDED_12_0_7 },
-							maps = {
-								MAP.MIDNIGHT.EVERSONG_WOODS,
-								MAP.MIDNIGHT.ISLE_OF_QUELDANAS,
-								MAP.MIDNIGHT.SILVERMOON_CITY,
-							},
+							maps = { MAP.MIDNIGHT.EVERSONG_WOODS, MAP.MIDNIGHT.ISLE_OF_QUELDANAS, MAP.MIDNIGHT.SILVERMOON_CITY },
 							groups = { i(276083) },	-- Sunstrider Omnium Simulacrum (DECOR!)
 						}),
 						ach(62513),	-- Outstanding in the Field
 						ach(64290, {	-- The Power of Stories
 							timeline = { ADDED_12_1_7 },
-							maps = {
-								MAP.MIDNIGHT.EVERSONG_WOODS,
-								MAP.MIDNIGHT.ISLE_OF_QUELDANAS,
-								MAP.MIDNIGHT.SILVERMOON_CITY,
-							},
+							maps = { MAP.MIDNIGHT.EVERSONG_WOODS, MAP.MIDNIGHT.ISLE_OF_QUELDANAS, MAP.MIDNIGHT.SILVERMOON_CITY },
 						}),
 						ach(62569),	-- Traces in the Dark
 						ach(62606, {	-- The Sunstrider Omnium
 							timeline = { ADDED_12_0_7 },
-							maps = {
-								MAP.MIDNIGHT.EVERSONG_WOODS,
-								MAP.MIDNIGHT.ISLE_OF_QUELDANAS,
-								MAP.MIDNIGHT.SILVERMOON_CITY,
-							},
+							maps = { MAP.MIDNIGHT.EVERSONG_WOODS, MAP.MIDNIGHT.ISLE_OF_QUELDANAS, MAP.MIDNIGHT.SILVERMOON_CITY },
 						}),
 						ach(62498, {	-- Void Assault: Eversong
 							maps = { MAP.MIDNIGHT.EVERSONG_WOODS },
@@ -129,14 +114,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 								description = "This pet can drop only during Void Assault in Zul'Aman.",
 							}),
 						}),
-						-- Nearly all cosmetics are added to vendor with 12.0.7.
-						-- Only Forest Hunter's Quiver did not make it to vendor bags it seems.
-						-- #if AFTER 12.0.7
 						filter(COSMETIC, {
+							-- Nearly all cosmetics are added to vendor with 12.0.7.
+							-- Only Forest Hunter's Quiver did not make it to vendor bags it seems.
+							-- #if AFTER 12.0.7
 							i(271050),	-- Forest Hunter's Quiver (COSMETIC!)
-						}),
-						-- #else
-						filter(COSMETIC, {
+							-- #else
 							i(271013),	-- Adherent's Wriggling Backstabber (COSMETIC!)
 							i(270992),	-- Amani Hex Crest (COSMETIC!)
 							i(271028),	-- Amani War Spear (COSMETIC!)
@@ -198,8 +181,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							i(271005),	-- Violet Thalassian Greatbow (COSMETIC!)
 							i(271046),	-- Voodoo Hex Stick (COSMETIC!)
 							i(271048),	-- Wriggling Tentacle Fetish (COSMETIC!)
+							-- #endif
 						}),
-						-- #endif
 						n(LEVELING_CHARACTERS, {
 							n(ARMOR, {
 								n(BACK, {
@@ -328,12 +311,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							qg = 257411,	-- Ranger Captain Lilatha
 							coord = { 48.1, 49.7, MAP.MIDNIGHT.SILVERMOON_CITY },
 							groups = {
-								-- Box given to Max Level Characters
-								i(264914),	-- Ranger's Cache
-								-- Box given to Leveling Characters
-								i(272125, {	-- Recruit's Cache
-									sym = LEVELING_BOX_SYM,
-								}),
+								i(264914),	-- Ranger's Cache (Given to Max Level Characters)
+								i(272125, { sym = LEVELING_BOX_SYM }),	-- Recruit's Cache (Given to Leveling Characters)
 							},
 						}),
 						q(94381, {	-- Outfitting and Allies
@@ -341,12 +320,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							qg = 257411,	-- Ranger Captain Lilatha
 							coord = { 48.1, 49.7, MAP.MIDNIGHT.SILVERMOON_CITY },
 						}),
-						q(94383, {	-- Ritual Interest
+						q(94383, {	-- Ritual Interest (Unlocks the 'Ritual Sites' faction)
 							description = "Becomes available after accepting 'Outfitting and Allies' (94381).",
 							sourceQuest = 96080,	-- Void Strike
 							qg = 257415,	-- Kul'amara the Fierce
 							coord = { 48.1, 49.9, MAP.MIDNIGHT.SILVERMOON_CITY },
-							-- This quest unlocks the 'Ritual Sites' faction
 						}),
 						-- Repeatable Quests, Assaults are weekly per zone. 1 week is in Eversong, 1 week is in Zul'Aman
 						q(94385, {	-- Void Assaults: Eversong Woods
@@ -355,12 +333,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							coord = { 48.1, 49.7, MAP.MIDNIGHT.SILVERMOON_CITY },
 							isWeekly = true,
 							groups = {
-								-- Box given to Max Level Characters
-								i(264914),	-- Ranger's Cache
-								-- Box given to Leveling Characters
-								i(272125, {	-- Recruit's Cache
-									sym = LEVELING_BOX_SYM,
-								}),
+								i(264914),	-- Ranger's Cache (Given to Max Level Characters)
+								i(272125, { sym = LEVELING_BOX_SYM }),	-- Recruit's Cache (Given to Leveling Characters)
 							},
 						}),
 						q(94386, {	-- Void Assaults: Zul'Aman
@@ -369,26 +343,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							coord = { 48.1, 49.9, MAP.MIDNIGHT.SILVERMOON_CITY },
 							isWeekly = true,
 							groups = {
-								-- Box given to Max Level Characters
-								i(264914),	-- Ranger's Cache
-								-- Box given to Leveling Characters
-								i(272125, {	-- Recruit's Cache
-									sym = LEVELING_BOX_SYM,
-								}),
+								i(264914),	-- Ranger's Cache (Given to Max Level Characters)
+								i(272125, { sym = LEVELING_BOX_SYM }),	-- Recruit's Cache (Given to Leveling Characters)
 							},
 						}),
 						header(HEADERS.Achievement, 62569, {	-- Traces in the Dark
 							q(94920, {	-- Hal'hadar Battery Core
-								provider = { "i", 266448 },	-- Hal'hadar Battery Core (QS!)
+								qs = 266448,	-- Hal'hadar Battery Core (QS!)
 							}),
 							q(95071, {	-- Enchanted Naga Scroll
-								provider = { "i", 268809 },	-- Enchanted Naga Scroll (QS!)
+								qs = 268809,	-- Enchanted Naga Scroll (QS!)
 							}),
 							q(95070, {	-- Permafrosted Keystone
-								provider = { "i", 268808 },	-- Permafrosted Keystone (QS!)
+								qs = 268808,	-- Permafrosted Keystone (QS!)
 							}),
 							q(95069, {	-- Torn Twilight Missive
-								provider = { "i", 268807 },	-- Torn Twilight Missive (QS!)
+								qs = 268807,	-- Torn Twilight Missive (QS!)
 							}),
 						}),
 						header(HEADERS.Achievement, 62606, {	-- The Sunstrider Omnium
