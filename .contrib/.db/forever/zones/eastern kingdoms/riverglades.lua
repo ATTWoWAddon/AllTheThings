@@ -1300,6 +1300,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95278, {	-- It Is Time, Brother...
+				sourceQuest = 94768,	-- Bring Me His Head [H]
 				qg = 258570,	-- Da'grosh
 				qi = 268705,	-- Blood and Battle (PQI!)
 				coord = { 33.4, 38.0, MAP.RIVERGLADES },

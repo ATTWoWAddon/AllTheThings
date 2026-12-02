@@ -12,6 +12,7 @@ instanceroot(3039, {	-- Krol'dok Stronghold
 	groups = {
 		n(QUESTS, {
 			q(94975, {	-- A Token of Vengeance
+				sourceQuest = 94768,	-- Bring Me His Head [H]
 				qg = 258570,	-- Da'grosh
 				coord = { 33.4, 38.0, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
