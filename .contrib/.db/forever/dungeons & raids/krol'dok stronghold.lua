@@ -59,6 +59,7 @@ instanceroot(3039, {	-- Krol'dok Stronghold
 				},
 			}),
 			q(94968, {	-- Eye of Mugg [H]
+				sourceQuest = 95278,	-- It Is Time, Brother...
 				qg = 256418,	-- Krom'rosh
 				coord = { 59.4, 45.4, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
@@ -159,6 +160,7 @@ instanceroot(3039, {	-- Krol'dok Stronghold
 				},
 			}),
 			q(94972, {	-- Tome of Twilight [H]
+				sourceQuest = 95278,	-- It Is Time, Brother...
 				qg = 256710,	-- Tran'gul
 				coord = { 59.4, 44.0, MAP.RIVERGLADES },
 				races = HORDE_ONLY,

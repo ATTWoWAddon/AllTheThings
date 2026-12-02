@@ -145,6 +145,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				coord = { 36.4, 90.8, MAP.EASTERN_PLAGUELANDS },
 				lvl = 50,
 			}),
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9131, {	-- Binding the Dreadnaught
 				qg = 16112,	-- Korfax, Champion of the Light
 				coord = { 81.8, 58.1, MAP.EASTERN_PLAGUELANDS },
@@ -154,6 +155,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22523),	-- Insignia of the Dawn
 				},
 			}),
+			--]=]
 			q(98109, {	-- Bleeding Edge
 				sourceQuest = 97986,	-- Argent Arbiter
 				qg = 2614,	-- Argent Medic
@@ -191,6 +193,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					}),
 				},
 			}),
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9127, {	-- Bone Fragments
 				sourceQuest = 9126,	-- Bonescythe Digs
 				qg = 16131,	-- Rohan the Assassin
@@ -202,6 +205,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22524),	-- Insignia of the Crusade
 				},
 			}),
+			--]=]
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9126, {	-- Bonescythe Digs
 				qg = 16131,	-- Rohan the Assassin
 				coord = { 81.4, 58.5, MAP.EASTERN_PLAGUELANDS },
@@ -211,6 +216,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22524),	-- Insignia of the Crusade
 				},
 			}),
+			--]=]
 			q(5544, {	-- Carrion Grubbage
 				qg = 1855,	-- Tirion Fordring
 				coord = { 7.6, 43.6, MAP.EASTERN_PLAGUELANDS },
@@ -241,6 +247,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(18182),	-- Chromatic Mantle of the Dawn
 				},
 			}),
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9129, {	-- Core of Elements
 				sourceQuest = 9128,	-- The Elemental Equation
 				qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
@@ -252,6 +259,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22523),	-- Insignia of the Dawn
 				},
 			}),
+			--]=]
 			q(5508, {	-- Corruptor's Scourgestones
 				qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
 				coord = { 81.4, 59.8, MAP.EASTERN_PLAGUELANDS },
@@ -262,6 +270,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			}),
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9142, {	-- Craftsman's Writ
 				sourceQuest = 9141,	-- They Call Me "The Rooster"
 				qg = 16212,	-- Dispatch Commander Metz <The Argent Dawn>
@@ -273,6 +282,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22568),	-- Sealed Craftsman's Writ
 				},
 			}),
+			--]=]
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9125, {	-- Crypt Fiend Parts
 				sourceQuest = 9124,	-- Cryptstalker Armor Doesn't Make Itself...
 				qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
@@ -284,6 +295,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22524),	-- Insignia of the Crusade
 				},
 			}),
+			--]=]
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9124, {	-- Cryptstalker Armor Doesn't Make Itself...
 				qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 				coord = { 82.5, 58.6, MAP.EASTERN_PLAGUELANDS },
@@ -293,6 +306,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22524),	-- Insignia of the Crusade
 				},
 			}),
+			--]=]
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9132, {	-- Dark Iron Scraps
 				sourceQuest = 9131,	-- Binding the Dreadnaught
 				qg = 16112,	-- Korfax, Champion of the Light
@@ -304,6 +319,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22523),	-- Insignia of the Dawn
 				},
 			}),
+			--]=]
 			q(5211, {	-- Defenders of Darrowshire
 				sourceQuest = 5241,	-- Uncle Carlin
 				qg = 11063,	-- Carlin Redpath
@@ -355,6 +371,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(16995),	-- Duskwing Mantle
 				},
 			}),
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9228, {	-- Epic Armaments of Battle - Exalted Amongst the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
 				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
@@ -374,6 +391,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22656),	-- The Purifier
 				},
 			}),
+			--]=]
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9222, {	-- Epic Armaments of Battle - Friend of the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
 				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
@@ -394,6 +413,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22656),	-- The Purifier
 				},
 			}),
+			--]=]
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9224, {	-- Epic Armaments of Battle - Honored Amongst the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
 				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
@@ -414,6 +435,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22656),	-- The Purifier
 				},
 			}),
+			--]=]
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9225, {	-- Epic Armaments of Battle - Revered Amongst the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
 				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
@@ -434,6 +457,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22656),	-- The Purifier
 				},
 			}),
+			--]=]
 			q(9664, {	-- Establishing New Outposts
 				qg = 17069,	-- Emissary Whitebeard
 				coord = { 81.3, 59.4, MAP.EASTERN_PLAGUELANDS },
@@ -671,6 +695,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				races = HORDE_ONLY,
 				lvl = 56,
 			}),
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9136, {	-- Savage Flora
 				qg = 16135,	-- Rayne <Cenarion Circle>
 				coord = { 81.2, 59.0, MAP.EASTERN_PLAGUELANDS },
@@ -681,6 +706,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22523),	-- Insignia of the Dawn
 				},
 			}),
+			--]=]
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9137, {	-- Savage Fronds
 				sourceQuest = 9136,	-- Savage Flora
 				qg = 16135,	-- Rayne <Cenarion Circle>
@@ -693,6 +720,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22523),	-- Insignia of the Dawn
 				},
 			}),
+			--]=]
 			q(97987, {	-- Stormwind's High Order
 				sourceQuest = 98109,	-- Bleeding Edge
 				qg = 11706,	-- Adon
@@ -705,6 +733,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(281288),	-- Shen'dorei Signet
 				},
 			}),
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9227, {	-- Superior Armaments of Battle - Exalted Amongst the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
 				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
@@ -724,6 +753,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22689),	-- Sanctified Leather Helm
 				},
 			}),
+			--]=]
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9221, {	-- Superior Armaments of Battle - Friend of the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
 				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
@@ -744,6 +775,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22689),	-- Sanctified Leather Helm
 				},
 			}),
+			--]=]
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9223, {	-- Superior Armaments of Battle - Honored Amongst the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
 				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
@@ -764,6 +797,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22689),	-- Sanctified Leather Helm
 				},
 			}),
+			--]=]
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9226, {	-- Superior Armaments of Battle - Revered Amongst the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
 				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
@@ -784,6 +819,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22689),	-- Sanctified Leather Helm
 				},
 			}),
+			--]=]
 			q(6026, {	-- That's Asking A Lot
 				qg = 11033,	-- Smokey LaRue
 				coord = { 80.6, 58.0, MAP.EASTERN_PLAGUELANDS },
@@ -874,6 +910,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					}),
 				},
 			}),
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9128, {	-- The Elemental Equation
 				qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 				coord = { 81.5, 58.3, MAP.EASTERN_PLAGUELANDS },
@@ -883,6 +920,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22523),	-- Insignia of the Dawn
 				},
 			}),
+			--]=]
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9211, {	-- The Ice Guard
 				qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 				coord = { 81.4, 58.2, MAP.EASTERN_PLAGUELANDS },
@@ -896,6 +935,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22636),	-- Ice Guard
 				},
 			}),
+			--]=]
 			q(6133, {	-- The Ranger Lord's Behest
 				qg = 11878,	-- Nathanos Blightcaller <Champion of the Banshee Queen>
 				coord = { 26.6, 74.8, MAP.EASTERN_PLAGUELANDS },
@@ -935,6 +975,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(16998),	-- Sacred Protector
 				},
 			}),
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9213, {	-- The Shadow Guard
 				qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 				coord = { 81.4, 58.2, MAP.EASTERN_PLAGUELANDS },
@@ -948,6 +989,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22638),	-- Shadow Guard
 				},
 			}),
+			--]=]
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9141, {	-- They Call Me "The Rooster"
 				qg = 16212,	-- Dispatch Commander Metz <The Argent Dawn>
 				coord = { 81.1, 57.5, MAP.EASTERN_PLAGUELANDS },
@@ -957,6 +1000,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22568),	-- Sealed Craftsman's Writ
 				},
 			}),
+			--]=]
 			q(6022, {	-- To Kill With Purpose
 				qg = 11878,	-- Nathanos Blightcaller <Champion of the Banshee Queen>
 				coord = { 26.6, 74.8, MAP.EASTERN_PLAGUELANDS },
@@ -1055,6 +1099,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(5951),	-- Moist Towelette
 				},
 			}),
+			--[=[ Naxxramas patch, not in Forever yet
 			q(9165, {	-- Writ of Safe Passage
 				description = "Twice per day, Guard Didier starts a caravan westward. Simply protect him and the mules, but if any of them die, it's over. After the caravan arrives at its destination, he will offer this quest.",
 				qg = 16226,	-- Guard Didier <Brotherhood of the Light>
@@ -1069,6 +1114,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(22523),	-- Insignia of the Dawn
 				},
 			}),
+			--]=]
 			q(6021, {	-- Zaeldarr the Outcast
 				qg = 11038,	-- Caretaker Alen <The Argent Dawn>
 				coord = { 79.4, 63.8, MAP.EASTERN_PLAGUELANDS },
@@ -1145,6 +1191,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(16039),	-- Ta'Kierthan Songblade
 				},
 			}),
+			--[=[ Naxxramas patch, not in Forever yet
 			n(16184, {	-- Nerubian Overseer
 				coords = {
 					{ 7.4, 43.6, MAP.EASTERN_PLAGUELANDS },
@@ -1153,6 +1200,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					{ 20.2, 31.6, MAP.EASTERN_PLAGUELANDS },
 				},
 			}),
+			--]=]
 			n(10822, {	-- Warlord Thresh'jin
 				coords = {
 					{ 65.6, 21.8, MAP.EASTERN_PLAGUELANDS },
@@ -1170,6 +1218,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				},
 			}),
 		}),
+		--[=[ Naxxramas patch, not in Forever yet
 		n(REWARDS, {
 			description = "These are rewarded from multiple quests in the zone. Refer to the individual item tooltips for more information.",
 			groups = {
@@ -1225,6 +1274,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				}),
 			},
 		}),
+		--]=]
 		n(TREASURES, {
 			o(176213, {	-- Blood of Heroes
 				description = "This item can be found sporatically on the ground in the Plaguelands.",
@@ -1520,7 +1570,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 		}),
 		n(ZONE_DROPS, {
-			i(22526),	-- Bone Fragments
+			--i(22526),	-- Bone Fragments (Naxxramas patch, not in Forever yet)
 			i(12843, {	-- Corruptor's Scourgestone / Inert Corruptor's Scourgestone
 				description = "Can drop from any Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
 			}),
