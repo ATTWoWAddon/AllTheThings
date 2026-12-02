@@ -2239,7 +2239,6 @@ namespace ATT
 					switch (commandName)
 					{
 						case "select":
-						case "select_raw":
 						case "exclude":
 							List<object> selections = command.Skip(2).ToList();
 
@@ -2277,10 +2276,6 @@ namespace ATT
 					// checks for the previous command
 					switch (previousCommand)
 					{
-						// 'select_raw' lists this group as a source of every selected ID, so nothing may change its results
-						case "select_raw":
-							LogError($"'sym' 'select_raw' must be the last command (found '{commandName}' after it)", data);
-							break;
 						// 'sub' commands always finalize, so any following command which is dependent on existing results won't do anything
 						case "sub":
 							switch (commandName)

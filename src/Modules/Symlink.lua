@@ -509,9 +509,6 @@ local ResolveFunctions = {
 		end
 	end,
 };
--- Selects like 'select', but each selected ID also lists this group as one of its sources (see the SymSelector
--- References below and Cache.lua). The Parser makes sure it is the last command, so every selected ID is shown.
-ResolveFunctions.select_raw = ResolveFunctions.select
 
 --[[ TODO: not used anymore, likely can be removed soon
 -- Replace achievementy_criteria function if criteria API doesn't exist
@@ -1223,11 +1220,12 @@ do
 	api.GetSymSelectorReferences = GetSymSelectorReferences
 
 	-- Returns the unique groups which select a symselector on the given group, its Sourced copies, or their parents,
-	-- or which select the group itself with 'select_raw' (or nil)
+	-- or whose sym is a lone 'select' of the group itself (or nil)
 	local function GetReferencesForGroup(group)
 		local objects = { group }
 		local key = group.key
-		local rawRefs = key and group[key] and GetRawField(key .. "Ref", group[key])
+		-- Headers share their ID with many unrelated headers, so only Things use the lone-'select' references
+		local rawRefs = key and app.ThingKeys[key] and group[key] and GetRawField(key .. "Ref", group[key])
 		if not rawRefs and key ~= "itemID" and group.itemID then
 			rawRefs = GetRawField("itemIDRef", group.itemID)
 		end

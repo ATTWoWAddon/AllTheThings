@@ -3397,13 +3397,14 @@ do
 end
 
 -- Gathering
--- A node lists what it gives with `sym = gather(itemID, ...)`. 'select_raw' also caches the node as a source of each
--- item, so the item's popout lists those nodes under "Also Available From" (it must stay the node's last sym command).
+-- A node lists what it gives with `sym = gather(itemID, ...)`. A sym which is a lone 'select' also makes the node a
+-- source of each item, so the items list the node in their Source Locations and under "Also Available From".
+-- Adding another command to the node's sym turns that off.
 --- Returns the sym of a gathering node which gives the given items.
 ---@param ... integer # Item IDs the node gives.
 ---@return ATTSymCommand[] # Symlink selecting each item.
 gather = function(...)
-	return { { "select_raw", "itemID", ... } }
+	return { { "select", "itemID", ... } }
 end
 
 -- Temporary function to force Items to use the Misc filter so that they do not get turned into Recipes by the Parser
