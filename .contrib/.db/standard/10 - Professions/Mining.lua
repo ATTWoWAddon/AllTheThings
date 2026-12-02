@@ -2387,6 +2387,443 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				},
 			}),
 		}),
+		n(GATHERING_HEADER, {
+			o(523295, {	-- Brilliant Silver
+				maps = {
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.ATAL_AMAN,
+					MAP.THE_RING_OF_GLORY,
+					MAP.SHADOWGUARD_POINT,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.THE_DARKWAY,
+					MAP.THE_SHADOW_ENCLAVE,
+					MAP.THE_GRUDGE_PIT,
+					MAP.GNARLDOR_ISLE,
+				},
+				sym = gather(
+					237364,	-- Brilliant Silver Ore+
+					237365,	-- Brilliant Silver Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523298, {	-- Brilliant Silver Seam
+				maps = {
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+				},
+				sym = gather(
+					237364,	-- Brilliant Silver Ore+
+					237365,	-- Brilliant Silver Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(660374, {	-- Cursed Brilliant Silver
+				maps = { MAP.MIDNIGHT.THE_COILED_ISLE },
+				timeline = { ADDED_12_1_0 },
+				sym = gather(
+					237364,	-- Brilliant Silver Ore+
+					237365,	-- Brilliant Silver Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(656001, {	-- Cursed Refulgent Copper
+				maps = { MAP.MIDNIGHT.THE_COILED_ISLE },
+				timeline = { ADDED_12_1_0 },
+				sym = gather(
+					237359,	-- Refulgent Copper Ore+
+					237361,	-- Refulgent Copper Ore++
+					237496,	-- Igneous Rock Specimen
+					237507,	-- Cloudy Quartz
+					237366,	-- Dazzling Thorium
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(660376, {	-- Cursed Umbral Tin
+				maps = { MAP.MIDNIGHT.THE_COILED_ISLE },
+				timeline = { ADDED_12_1_0 },
+				sym = gather(
+					237362,	-- Umbral Tin Ore+
+					237363,	-- Umbral Tin Ore++
+					237366,	-- Dazzling Thorium
+					237496,	-- Igneous Rock Specimen
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523303, {	-- Lightfused Brilliant Silver
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.THE_SHADOW_ENCLAVE,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.THE_DARKWAY,
+				},
+				sym = gather(
+					237364,	-- Brilliant Silver Ore+
+					237365,	-- Brilliant Silver Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523284, {	-- Lightfused Refulgent Copper
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.THE_DARKWAY,
+					MAP.THE_SHADOW_ENCLAVE,
+				},
+				sym = gather(
+					237359,	-- Refulgent Copper Ore+
+					237361,	-- Refulgent Copper Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523294, {	-- Lightfused Umbral Tin
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.THE_DARKWAY,
+					MAP.THE_SHADOW_ENCLAVE,
+				},
+				sym = gather(
+					237362,	-- Umbral Tin Ore+
+					237363,	-- Umbral Tin Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523299, {	-- Primal Brilliant Silver
+				maps = {
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.THE_GRUDGE_PIT,
+				},
+				sym = gather(
+					237364,	-- Brilliant Silver Ore+
+					237365,	-- Brilliant Silver Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523285, {	-- Primal Refulgent Copper
+				maps = {
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.THE_GRUDGE_PIT,
+				},
+				sym = gather(
+					237359,	-- Refulgent Copper Ore+
+					237361,	-- Refulgent Copper Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523291, {	-- Primal Umbral Tin
+				maps = {
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.THE_GRUDGE_PIT,
+				},
+				sym = gather(
+					237362,	-- Umbral Tin Ore+
+					237363,	-- Umbral Tin Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523281, {	-- Refulgent Copper
+				maps = {
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.THE_SHADOW_ENCLAVE,
+					MAP.THE_RING_OF_GLORY,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.SHADOWGUARD_POINT,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.THE_DARKWAY,
+					MAP.ATAL_AMAN,
+					MAP.GNARLDOR_ISLE,
+					MAP.THE_GRUDGE_PIT,
+				},
+				sym = gather(
+					237359,	-- Refulgent Copper Ore+
+					237361,	-- Refulgent Copper Ore++
+					237496,	-- Igneous Rock Specimen
+					237507,	-- Cloudy Quartz
+					237366,	-- Dazzling Thorium
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523283, {	-- Refulgent Copper Seam
+				maps = {
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+				},
+				sym = gather(
+					237359,	-- Refulgent Copper Ore+
+					237361,	-- Refulgent Copper Ore++
+					237496,	-- Igneous Rock Specimen
+					237507,	-- Cloudy Quartz
+					237366,	-- Dazzling Thorium
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523297, {	-- Rich Brilliant Silver
+				maps = {
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.THE_RING_OF_GLORY,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.THE_GRUDGE_PIT,
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.ATAL_AMAN,
+					MAP.THE_SHADOW_ENCLAVE,
+					MAP.THE_DARKWAY,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+					MAP.SHADOWGUARD_POINT,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.GNARLDOR_ISLE,
+				},
+				sym = gather(
+					237364,	-- Brilliant Silver Ore+
+					237365,	-- Brilliant Silver Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523282, {	-- Rich Refulgent Copper
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.ATAL_AMAN,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.GNARLDOR_ISLE,
+					MAP.THE_RING_OF_GLORY,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.THE_SHADOW_ENCLAVE,
+					MAP.THE_GRUDGE_PIT,
+					MAP.THE_DARKWAY,
+					MAP.SHADOWGUARD_POINT,
+				},
+				sym = gather(
+					237359,	-- Refulgent Copper Ore+
+					237361,	-- Refulgent Copper Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523289, {	-- Rich Umbral Tin
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.THE_SHADOW_ENCLAVE,
+					MAP.THE_RING_OF_GLORY,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.THE_DARKWAY,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.ATAL_AMAN,
+					MAP.SHADOWGUARD_POINT,
+					MAP.GNARLDOR_ISLE,
+					MAP.THE_GRUDGE_PIT,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+				},
+				sym = gather(
+					237362,	-- Umbral Tin Ore+
+					237363,	-- Umbral Tin Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523288, {	-- Umbral Tin
+				maps = {
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.ATAL_AMAN,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.THE_SHADOW_ENCLAVE,
+					MAP.THE_RING_OF_GLORY,
+					MAP.SHADOWGUARD_POINT,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.THE_DARKWAY,
+					MAP.GNARLDOR_ISLE,
+					MAP.THE_GRUDGE_PIT,
+				},
+				sym = gather(
+					237362,	-- Umbral Tin Ore+
+					237363,	-- Umbral Tin Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523290, {	-- Umbral Tin Seam
+				maps = {
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+				},
+				sym = gather(
+					237362,	-- Umbral Tin Ore+
+					237363,	-- Umbral Tin Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523301, {	-- Voidbound Brilliant Silver
+				maps = {
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.SHADOWGUARD_POINT,
+					MAP.SUNKILLER_SANCTUM,
+				},
+				sym = gather(
+					237364,	-- Brilliant Silver Ore+
+					237365,	-- Brilliant Silver Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523287, {	-- Voidbound Refulgent Copper
+				maps = {
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.SUNKILLER_SANCTUM,
+					MAP.SHADOWGUARD_POINT,
+				},
+				sym = gather(
+					237359,	-- Refulgent Copper Ore+
+					237361,	-- Refulgent Copper Ore++
+					237496,	-- Igneous Rock Specimen
+					237507,	-- Cloudy Quartz
+					237366,	-- Dazzling Thorium
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523293, {	-- Voidbound Umbral Tin
+				maps = {
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.SHADOWGUARD_POINT,
+					MAP.SUNKILLER_SANCTUM,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+				},
+				sym = gather(
+					237362,	-- Umbral Tin Ore+
+					237363,	-- Umbral Tin Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523300, {	-- Wild Brilliant Silver
+				maps = {
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.THE_RING_OF_GLORY,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.ATAL_AMAN,
+				},
+				sym = gather(
+					237364,	-- Brilliant Silver Ore+
+					237365,	-- Brilliant Silver Ore++
+					237496,	-- Igneous Rock Specimen
+					237366,	-- Dazzling Thorium
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523286, {	-- Wild Refulgent Copper
+				maps = {
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.ATAL_AMAN,
+					MAP.THE_RING_OF_GLORY,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+				},
+				sym = gather(
+					237359,	-- Refulgent Copper Ore+
+					237361,	-- Refulgent Copper Ore++
+					237496,	-- Igneous Rock Specimen
+					237507,	-- Cloudy Quartz
+					237366,	-- Dazzling Thorium
+					237506	-- Septarian Nodule
+				),
+			}),
+			o(523292, {	-- Wild Umbral Tin
+				maps = {
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.THE_RING_OF_GLORY,
+					MAP.ATAL_AMAN,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+				},
+				sym = gather(
+					237362,	-- Umbral Tin Ore+
+					237363,	-- Umbral Tin Ore++
+					237366,	-- Dazzling Thorium
+					237496,	-- Igneous Rock Specimen
+					237507,	-- Cloudy Quartz
+					237506	-- Septarian Nodule
+				),
+			}),
+		}),
 		n(PROFESSION_NODES_HEADER, sharedData({
 			cost = {{ "c", PROFESSION_KNOWLEDGE.MID.MINING, 1 }}
 		},{

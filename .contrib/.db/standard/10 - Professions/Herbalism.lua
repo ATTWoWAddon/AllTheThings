@@ -2817,6 +2817,810 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				},
 			}),
 		}),
+		n(GATHERING_HEADER, {
+			o(516936, {	-- Argentleaf
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+					MAP.THE_RING_OF_GLORY,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.ATAL_AMAN,
+					MAP.PARHELION_PLAZA,
+					MAP.COLLEGIATE_CALAMITY,
+					MAP.THE_GRUDGE_PIT,
+					MAP.THE_DARKWAY,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.GNARLDOR_ISLE,
+					MAP.MIDNIGHT.SILVERMOON_CITY,
+				},
+				sym = gather(
+					236776,	-- Argentleaf+
+					237497,	-- Resilient Seed
+					236777,	-- Argentleaf++
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516935, {	-- Azeroot
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+					MAP.ATAL_AMAN,
+					MAP.COLLEGIATE_CALAMITY,
+					MAP.THE_GRUDGE_PIT,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.THE_RING_OF_GLORY,
+					MAP.GNARLDOR_ISLE,
+					MAP.PARHELION_PLAZA,
+					MAP.MIDNIGHT.SILVERMOON_CITY,
+				},
+				sym = gather(
+					236774,	-- Azeroot+
+					237497,	-- Resilient Seed
+					236775,	-- Azeroot++
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(660380, {	-- Cursed Argentleaf
+				maps = { MAP.MIDNIGHT.THE_COILED_ISLE },
+				timeline = { ADDED_12_1_0 },
+				sym = gather(
+					236776,	-- Argentleaf+
+					236777,	-- Argentleaf++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(660381, {	-- Cursed Azeroot
+				maps = { MAP.MIDNIGHT.THE_COILED_ISLE },
+				timeline = { ADDED_12_1_0 },
+				sym = gather(
+					236774,	-- Azeroot+
+					236775,	-- Azeroot++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(660385, {	-- Cursed Mana Lily
+				maps = { MAP.MIDNIGHT.THE_COILED_ISLE },
+				timeline = { ADDED_12_1_0 },
+				sym = gather(
+					236778,	-- Mana Lily+
+					236779,	-- Mana Lily++
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					236780,	-- Nocturnal Lotus
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(660387, {	-- Cursed Sanguithorn
+				maps = { MAP.MIDNIGHT.THE_COILED_ISLE },
+				timeline = { ADDED_12_1_0 },
+				sym = gather(
+					236770,	-- Sanguithorn+
+					236771,	-- Sanguithorn++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(660388, {	-- Cursed Tranquility Bloom
+				maps = { MAP.MIDNIGHT.THE_COILED_ISLE },
+				timeline = { ADDED_12_1_0 },
+				sym = gather(
+					236761,	-- Tranquility Bloom+
+					236767,	-- Tranquility Bloom++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516964, {	-- Lightfused Argentleaf
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.COLLEGIATE_CALAMITY,
+					MAP.PARHELION_PLAZA,
+					MAP.MIDNIGHT.SILVERMOON_CITY,
+					MAP.THE_DARKWAY,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+				},
+				sym = gather(
+					236776,	-- Argentleaf+
+					236777,	-- Argentleaf++
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					237498,	-- Glowing Resilient Seed
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516965, {	-- Lightfused Azeroot
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.PARHELION_PLAZA,
+					MAP.COLLEGIATE_CALAMITY,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.SILVERMOON_CITY,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+				},
+				sym = gather(
+					236774,	-- Azeroot+
+					236775,	-- Azeroot++
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					237498,	-- Glowing Resilient Seed
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516963, {	-- Lightfused Mana Lily
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+				},
+				sym = gather(
+					236778,	-- Mana Lily+
+					236779,	-- Mana Lily++
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					237498,	-- Glowing Resilient Seed
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516966, {	-- Lightfused Sanguithorn
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.THE_SHADOW_ENCLAVE,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.PARHELION_PLAZA,
+					MAP.THE_DARKWAY,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+					MAP.COLLEGIATE_CALAMITY,
+				},
+				sym = gather(
+					236770,	-- Sanguithorn+
+					236771,	-- Sanguithorn++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					237498,	-- Glowing Resilient Seed
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516967, {	-- Lightfused Tranquility Bloom
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.THE_SHADOW_ENCLAVE,
+					MAP.THE_DARKWAY,
+					MAP.MIDNIGHT.SILVERMOON_CITY,
+					MAP.PARHELION_PLAZA,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+				},
+				sym = gather(
+					236761,	-- Tranquility Bloom+
+					236767,	-- Tranquility Bloom++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					237498,	-- Glowing Resilient Seed
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516985, {	-- Lush Argentleaf
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.THE_RING_OF_GLORY,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.COLLEGIATE_CALAMITY,
+					MAP.THE_GRUDGE_PIT,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.PARHELION_PLAZA,
+					MAP.GNARLDOR_ISLE,
+					MAP.ATAL_AMAN,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+					MAP.THE_DARKWAY,
+					MAP.MIDNIGHT.SILVERMOON_CITY,
+				},
+				sym = gather(
+					236776,	-- Argentleaf+
+					236777,	-- Argentleaf++
+					237497,	-- Resilient Seed
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516986, {	-- Lush Azeroot
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.COLLEGIATE_CALAMITY,
+					MAP.PARHELION_PLAZA,
+					MAP.THE_GRUDGE_PIT,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.MIDNIGHT.SILVERMOON_CITY,
+					MAP.GNARLDOR_ISLE,
+					MAP.THE_RING_OF_GLORY,
+					MAP.ATAL_AMAN,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+				},
+				sym = gather(
+					236774,	-- Azeroot+
+					236775,	-- Azeroot++
+					237497,	-- Resilient Seed
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516984, {	-- Lush Mana Lily
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.THE_GRUDGE_PIT,
+					MAP.THE_RING_OF_GLORY,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+				},
+				sym = gather(
+					236778,	-- Mana Lily+
+					236779,	-- Mana Lily++
+					237497,	-- Resilient Seed
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516987, {	-- Lush Sanguithorn
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.PARHELION_PLAZA,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.THE_DARKWAY,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+					MAP.COLLEGIATE_CALAMITY,
+				},
+				sym = gather(
+					236770,	-- Sanguithorn+
+					236771,	-- Sanguithorn++
+					237497,	-- Resilient Seed
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516988, {	-- Lush Tranquility Bloom
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.ATAL_AMAN,
+					MAP.GNARLDOR_ISLE,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.MIDNIGHT.SILVERMOON_CITY,
+					MAP.THE_RING_OF_GLORY,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.PARHELION_PLAZA,
+					MAP.THE_DARKWAY,
+					MAP.THE_GRUDGE_PIT,
+					MAP.COLLEGIATE_CALAMITY,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+				},
+				sym = gather(
+					236761,	-- Tranquility Bloom+
+					236767,	-- Tranquility Bloom++
+					237497,	-- Resilient Seed
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516937, {	-- Mana Lily
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.THE_RING_OF_GLORY,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+					MAP.THE_GRUDGE_PIT,
+					MAP.MIDNIGHT.SILVERMOON_CITY,
+				},
+				sym = gather(
+					236778,	-- Mana Lily+
+					237497,	-- Resilient Seed
+					236779,	-- Mana Lily++
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516976, {	-- Primal Argentleaf
+				maps = {
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.THE_GRUDGE_PIT,
+				},
+				sym = gather(
+					236776,	-- Argentleaf+
+					236777,	-- Argentleaf++
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					237500,	-- Primal Resilient Seed
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516975, {	-- Primal Azeroot
+				maps = {
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.THE_GRUDGE_PIT,
+					MAP.THE_GULF_OF_MEMORY,
+				},
+				sym = gather(
+					236774,	-- Azeroot+
+					236775,	-- Azeroot++
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					237500,	-- Primal Resilient Seed
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516977, {	-- Primal Mana Lily
+				maps = {
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.THE_GRUDGE_PIT,
+				},
+				sym = gather(
+					236778,	-- Mana Lily+
+					236779,	-- Mana Lily++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					237500,	-- Primal Resilient Seed
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516974, {	-- Primal Sanguithorn
+				maps = {
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.THE_GULF_OF_MEMORY,
+				},
+				sym = gather(
+					236770,	-- Sanguithorn+
+					236771,	-- Sanguithorn++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					237500,	-- Primal Resilient Seed
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516973, {	-- Primal Tranquility Bloom
+				maps = {
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.THE_GRUDGE_PIT,
+				},
+				sym = gather(
+					236761,	-- Tranquility Bloom+
+					236767,	-- Tranquility Bloom++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					237500,	-- Primal Resilient Seed
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516934, {	-- Sanguithorn
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.PARHELION_PLAZA,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+					MAP.COLLEGIATE_CALAMITY,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.THE_DARKWAY,
+					MAP.MIDNIGHT.SILVERMOON_CITY,
+				},
+				sym = gather(
+					236770,	-- Sanguithorn+
+					237497,	-- Resilient Seed
+					236771,	-- Sanguithorn++
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516932, {	-- Tranquility Bloom
+				maps = {
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+					MAP.PARHELION_PLAZA,
+					MAP.GNARLDOR_ISLE,
+					MAP.MIDNIGHT.SILVERMOON_CITY,
+					MAP.THE_GULF_OF_MEMORY,
+					MAP.THE_DARKWAY,
+					MAP.THE_RING_OF_GLORY,
+					MAP.ATAL_AMAN,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.COLLEGIATE_CALAMITY,
+					MAP.THE_GRUDGE_PIT,
+				},
+				sym = gather(
+					236761,	-- Tranquility Bloom+
+					237497,	-- Resilient Seed
+					236767,	-- Tranquility Bloom++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(612101, {	-- Transplanted Argentleaf
+				maps = {
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.SHADOWGUARD_POINT,
+				},
+				sym = gather(
+					236776,	-- Argentleaf+
+					237497,	-- Resilient Seed
+					236777,	-- Argentleaf++
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(612104, {	-- Transplanted Azeroot
+				maps = { MAP.MIDNIGHT.VOIDSTORM },
+				sym = gather(
+					236774,	-- Azeroot+
+					236775,	-- Azeroot++
+					237497,	-- Resilient Seed
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(612111, {	-- Transplanted Lush Argentleaf
+				maps = {
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.SHADOWGUARD_POINT,
+				},
+				sym = gather(
+					236776,	-- Argentleaf+
+					236777,	-- Argentleaf++
+					237497,	-- Resilient Seed
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(612114, {	-- Transplanted Lush Azeroot
+				maps = { MAP.MIDNIGHT.VOIDSTORM },
+				sym = gather(
+					236774,	-- Azeroot+
+					236775,	-- Azeroot++
+					237497,	-- Resilient Seed
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(612113, {	-- Transplanted Lush Mana Lily
+				maps = { MAP.MIDNIGHT.VOIDSTORM },
+				sym = gather(
+					236778,	-- Mana Lily+
+					236779,	-- Mana Lily++
+					237497,	-- Resilient Seed
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(612115, {	-- Transplanted Lush Sanguithorn
+				maps = { MAP.MIDNIGHT.VOIDSTORM },
+				sym = gather(
+					236770,	-- Sanguithorn+
+					237497,	-- Resilient Seed
+					236771,	-- Sanguithorn++
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(612112, {	-- Transplanted Lush Tranquility Bloom
+				maps = {
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.SHADOWGUARD_POINT,
+				},
+				sym = gather(
+					236761,	-- Tranquility Bloom+
+					236767,	-- Tranquility Bloom++
+					237497,	-- Resilient Seed
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					236780,	-- Nocturnal Lotus
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(612103, {	-- Transplanted Mana Lily
+				maps = { MAP.MIDNIGHT.VOIDSTORM },
+				sym = gather(
+					236778,	-- Mana Lily+
+					236779,	-- Mana Lily++
+					237497,	-- Resilient Seed
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(612105, {	-- Transplanted Sanguithorn
+				maps = {
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.SHADOWGUARD_POINT,
+				},
+				sym = gather(
+					236770,	-- Sanguithorn+
+					237497,	-- Resilient Seed
+					236771,	-- Sanguithorn++
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(612102, {	-- Transplanted Tranquility Bloom
+				maps = {
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.SHADOWGUARD_POINT,
+				},
+				sym = gather(
+					236761,	-- Tranquility Bloom+
+					237497,	-- Resilient Seed
+					236767,	-- Tranquility Bloom++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516982, {	-- Voidbound Argentleaf
+				maps = {
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.SHADOWGUARD_POINT,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+				},
+				sym = gather(
+					236776,	-- Argentleaf+
+					236777,	-- Argentleaf++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516981, {	-- Voidbound Azeroot
+				maps = {
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+				},
+				sym = gather(
+					236774,	-- Azeroot+
+					236775,	-- Azeroot++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516983, {	-- Voidbound Mana Lily
+				maps = {
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+				},
+				sym = gather(
+					236778,	-- Mana Lily+
+					236779,	-- Mana Lily++
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516980, {	-- Voidbound Sanguithorn
+				maps = {
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.SHADOWGUARD_POINT,
+				},
+				sym = gather(
+					236770,	-- Sanguithorn+
+					236771,	-- Sanguithorn++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516979, {	-- Voidbound Tranquility Bloom
+				maps = {
+					MAP.MIDNIGHT.VOIDSTORM,
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.SHADOWGUARD_POINT,
+				},
+				sym = gather(
+					236761,	-- Tranquility Bloom+
+					236767,	-- Tranquility Bloom++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516971, {	-- Wild Argentleaf
+				maps = {
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.THE_RING_OF_GLORY,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.ATAL_AMAN,
+					MAP.GNARLDOR_ISLE,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.THE_COILED_ISLE,
+				},
+				sym = gather(
+					236776,	-- Argentleaf+
+					236777,	-- Argentleaf++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					237499,	-- Wild Resilient Seed
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516970, {	-- Wild Azeroot
+				maps = {
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.ATAL_AMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.GNARLDOR_ISLE,
+					MAP.THE_RING_OF_GLORY,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+				},
+				sym = gather(
+					236774,	-- Azeroot+
+					236775,	-- Azeroot++
+					236780,	-- Nocturnal Lotus
+					238465,	-- Thalassian Phoenix Plume
+					238467,	-- Thalassian Phoenix Ember
+					237499,	-- Wild Resilient Seed
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516972, {	-- Wild Mana Lily
+				maps = {
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.THE_RING_OF_GLORY,
+				},
+				sym = gather(
+					236778,	-- Mana Lily+
+					236779,	-- Mana Lily++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					237499,	-- Wild Resilient Seed
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516969, {	-- Wild Sanguithorn
+				maps = {
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+				},
+				sym = gather(
+					236770,	-- Sanguithorn+
+					236771,	-- Sanguithorn++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					237499,	-- Wild Resilient Seed
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+			o(516968, {	-- Wild Tranquility Bloom
+				maps = {
+					MAP.MIDNIGHT.ZULAMAN,
+					MAP.MIDNIGHT.EVERSONG_WOODS,
+					MAP.ATAL_AMAN,
+					MAP.MIDNIGHT.HARANDAR,
+					MAP.THE_RING_OF_GLORY,
+					MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+				},
+				sym = gather(
+					236761,	-- Tranquility Bloom+
+					236767,	-- Tranquility Bloom++
+					238465,	-- Thalassian Phoenix Plume
+					236780,	-- Nocturnal Lotus
+					238467,	-- Thalassian Phoenix Ember
+					237499,	-- Wild Resilient Seed
+					238466	-- Thalassian Phoenix Tail
+				),
+			}),
+		}),
 		n(PROFESSION_NODES_HEADER, sharedData({
 			cost = {{ "c", PROFESSION_KNOWLEDGE.MID.HERBALISM, 1 }}
 		},{
