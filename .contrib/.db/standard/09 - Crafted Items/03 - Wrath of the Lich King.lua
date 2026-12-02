@@ -1055,12 +1055,22 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 				learnedAt = 400,
 				-- #endif
 				maps = { SHOLAZAR_BASIN },
+				sym = gather(
+					36903,	-- Adder's Tongue
+					108353,	-- Adder's Tongue Stem
+					36908	-- Frost Lotus
+				),
 			}),
 			o(191303, {	-- Firethorn
 				coord = { 70.6, 33.7, BOREAN_TUNDRA },	-- The Southern Geyser Fields
 				-- #if BEFORE 6.0.0
 				learnedAt = 360,
 				-- #endif
+				sym = gather(
+					39970,	-- Fire Leaf
+					108359,	-- Fire Leaf Bramble
+					36908	-- Frost Lotus
+				),
 			}),
 			o(189973, {	-- Goldclover
 				coords = {
@@ -1077,6 +1087,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					HOWLING_FJORD,
 					SHOLAZAR_BASIN,
 				},
+				sym = gather(
+					37921,	-- Deadnettle
+					36908,	-- Frost Lotus
+					36901,	-- Goldclover
+					108352	-- Goldclover Leaf
+				),
 			}),
 			o(190172, {	-- Icethorn
 				-- #if BEFORE 6.0.0
@@ -1086,6 +1102,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					ICECROWN,
 					THE_STORM_PEAKS,
 				},
+				sym = gather(
+					36908,	-- Frost Lotus
+					36906,	-- Icethorn
+					108356	-- Icethorn Bramble
+				),
 			}),
 			o(190171, {	-- Lichbloom
 				-- #if BEFORE 6.0.0
@@ -1095,6 +1116,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					ICECROWN,
 					THE_STORM_PEAKS,
 				},
+				sym = gather(
+					36908,	-- Frost Lotus
+					36905,	-- Lichbloom
+					108355	-- Lichbloom Stalk
+				),
 			}),
 			o(190170, {	-- Talandra's Rose
 				description = "Found around the lower tiers of Zul'Drak.",
@@ -1102,6 +1128,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 				-- #if BEFORE 6.0.0
 				learnedAt = 385,
 				-- #endif
+				sym = gather(
+					37921,	-- Deadnettle
+					36908,	-- Frost Lotus
+					36907,	-- Talandra's Rose
+					108357	-- Talandra's Rose Petal
+				),
 			}),
 			o(190169, {	-- Tiger Lily
 				description = "Found around inland waters and waterways.",
@@ -1114,15 +1146,19 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					HOWLING_FJORD,
 					SHOLAZAR_BASIN,
 				},
+				sym = gather(
+					37921,	-- Deadnettle
+					36908,	-- Frost Lotus
+					36904,	-- Tiger Lily
+					108354	-- Tiger Lily Petal
+				),
 			}),
 		}),
 		{	-- Herbs
 			i(36903, {	-- Adder's Tongue
 				maps_disp = { SHOLAZAR_BASIN },
-				provider = { "o", 191019 },	-- Adder's Tongue
 			}),
 			i(108353, {	-- Adder's Tongue Stem
-				provider = { "o", 191019 },	-- Adder's Tongue
 				timeline = { ADDED_6_0_2 },
 				groups = {
 					i(36903),	-- Adder's Tongue
@@ -1138,11 +1174,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					SHOLAZAR_BASIN,
 					ZULDRAK,
 				},
-				providers = {
-					{ "o", 189973 },	-- Goldclover
-					{ "o", 190170 },	-- Talandra's Rose
-					{ "o", 190169 },	-- Tiger Lily
-				},
 			}),
 			i(108358, {	-- Deadnettle Bramble
 				timeline = { ADDED_6_0_2 },
@@ -1153,10 +1184,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			i(39970, {	-- Fire Leaf
 				coord = { 70.6, 33.7, BOREAN_TUNDRA },	-- The Southern Geyser Fields
 				_allowObjectProvider = true,
-				provider = { "o", 191303 },	-- Firethorn
 			}),
 			i(108359, {	-- Fire Leaf Bramble
-				provider = { "o", 191303 },	-- Firethorn
 				timeline = { ADDED_6_0_2 },
 				groups = {
 					i(39970),	-- Fire Leaf
@@ -1164,15 +1193,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			}),
 			i(36908, {	-- Frost Lotus
 				description = "Can uncommonly be looted when gathering WotLK herbs.",
-				providers = {
-					{ "o", 191019 },	-- Adder's Tongue
-					{ "o", 191303 },	-- Firethorn
-					{ "o", 189973 },	-- Goldclover
-					{ "o", 190172 },	-- Icethorn
-					{ "o", 190171 },	-- Lichbloom
-					{ "o", 190170 },	-- Talandra's Rose
-					{ "o", 190169 },	-- Tiger Lily
-				},
 			}),
 			i(36901, {	-- Goldclover
 				coords = {
@@ -1187,10 +1207,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					SHOLAZAR_BASIN,
 				},
 				_allowObjectProvider = true,
-				provider = { "o", 189973 },	-- Goldclover
 			}),
 			i(108352, {	-- Goldclover Leaf
-				provider = { "o", 189973 },	-- Goldclover
 				timeline = { ADDED_6_0_2 },
 				groups = {
 					i(36901),	-- Goldclover
@@ -1201,10 +1219,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					ICECROWN,
 					THE_STORM_PEAKS,
 				},
-				provider = { "o", 190172 },	-- Icethorn
 			}),
 			i(108356, {	-- Icethorn Bramble
-				provider = { "o", 190172 },	-- Icethorn
 				timeline = { ADDED_6_0_2 },
 				groups = {
 					i(36906),	-- Icethorn
@@ -1215,10 +1231,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					ICECROWN,
 					THE_STORM_PEAKS,
 				},
-				provider = { "o", 190171 },	-- Lichbloom
 			}),
 			i(108355, {	-- Lichbloom Stalk
-				provider = { "o", 190171 },	-- Lichbloom
 				timeline = { ADDED_6_0_2 },
 				groups = {
 					i(36905),	-- Lichbloom
@@ -1228,10 +1242,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 				coord = { 33.2, 66.7, ZULDRAK },	-- Lower Zul'Drak
 				description = "Found around the lower tiers of Zul'Drak.",
 				_allowObjectProvider = true,
-				provider = { "o", 190170 },	-- Talandra's Rose
 			}),
 			i(108357, {	-- Talandra's Rose Petal
-				provider = { "o", 190170 },	-- Talandra's Rose
 				timeline = { ADDED_6_0_2 },
 				groups = {
 					i(36907),	-- Talandra's Rose
@@ -1246,10 +1258,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					SHOLAZAR_BASIN,
 				},
 				_allowObjectProvider = true,
-				provider = { "o", 190169 },	-- Tiger Lily
 			}),
 			i(108354, {	-- Tiger Lily Petal
-				provider = { "o", 190169 },	-- Tiger Lily
 				timeline = { ADDED_6_0_2 },
 				groups = {
 					i(36904),	-- Tiger Lily
@@ -2381,6 +2391,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					HOWLING_FJORD,
 					ZULDRAK,
 				},
+				sym = gather(
+					36909,	-- Cobalt Ore
+					108305	-- Cobalt Ore Nugget
+				),
 			}),
 			o(189979, {	-- Rich Cobalt Deposit
 				-- #if BEFORE 6.0.0
@@ -2393,6 +2407,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					HOWLING_FJORD,
 					ZULDRAK,
 				},
+				sym = gather(
+					36909,	-- Cobalt Ore
+					108305	-- Cobalt Ore Nugget
+				),
 			}),
 			o(189981, {	-- Rich Saronite Deposit
 				-- #if BEFORE 6.0.0
@@ -2405,6 +2423,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					THE_STORM_PEAKS,
 					WINTERGRASP,
 				},
+				sym = gather(
+					36912,	-- Saronite Ore
+					108306	-- Saronite Ore Nugget
+				),
 			}),
 			o(189980, {	-- Saronite Deposit
 				-- #if BEFORE 6.0.0
@@ -2417,6 +2439,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					THE_STORM_PEAKS,
 					WINTERGRASP,
 				},
+				sym = gather(
+					36912,	-- Saronite Ore
+					108306	-- Saronite Ore Nugget
+				),
 			}),
 			o(191133, {	-- Titanium Vein
 				-- #if BEFORE 6.0.0
@@ -2429,6 +2455,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					THE_STORM_PEAKS,
 					WINTERGRASP,
 				},
+				sym = gather(
+					36910,	-- Titanium Ore
+					108391	-- Titanium Ore Nugget
+				),
 			}),
 		}),
 		{	-- Ores
@@ -2439,16 +2469,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					GRIZZLY_HILLS,
 					HOWLING_FJORD,
 				},
-				providers = {
-					{ "o", 189978 },	-- Cobalt Deposit
-					{ "o", 189979 },	-- Rich Cobalt Deposit
-				},
 			}),
 			i(108305, {	-- Cobalt Ore Nugget
-				providers = {
-					{ "o", 189978 },	-- Cobalt Deposit
-					{ "o", 189979 },	-- Rich Cobalt Deposit
-				},
 				timeline = {ADDED_6_0_2},
 				groups = {
 					i(36909),	-- Cobalt Ore
@@ -2461,16 +2483,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					THE_STORM_PEAKS,
 					WINTERGRASP,
 				},
-				providers = {
-					{ "o", 189981 },	-- Rich Saronite Deposit
-					{ "o", 189980 },	-- Saronite Deposit
-				},
 			}),
 			i(108306, {	-- Saronite Ore Nugget
-				providers = {
-					{ "o", 189981 },	-- Rich Saronite Deposit
-					{ "o", 189980 },	-- Saronite Deposit
-				},
 				timeline = {ADDED_6_0_2},
 				groups = {
 					i(36912),	-- Saronite Ore
@@ -2483,10 +2497,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					THE_STORM_PEAKS,
 					WINTERGRASP,
 				},
-				provider = { "o", 191133 },	-- Titanium Vein
 			}),
 			i(108391, {	-- Titanium Ore Nugget
-				provider = { "o", 191133 },	-- Titanium Vein
 				timeline = {ADDED_6_0_2},
 				groups = {
 					i(36910),	-- Titanium Ore

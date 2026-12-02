@@ -1071,6 +1071,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						COILFANG_RESERVOIR_STEAMVAULT,
 						COILFANG_RESERVOIR_UNDERBOG,
 					},
+					sym = gather(
+						22790,	-- Ancient Lichen
+						108348,	-- Ancient Lichen Petal
+						22794,	-- Fel Lotus
+						35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+					),
 				}),
 				o(181271, {	-- Dreaming Glory
 					description = "Found near edges and highly uneven terrain.",
@@ -1084,6 +1090,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						SHADOWMOON_VALLEY,
 						TEROKKAR_FOREST,
 					},
+					sym = gather(
+						22786,	-- Dreaming Glory
+						108345,	-- Dreaming Glory Petal
+						22794,	-- Fel Lotus
+						35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+					),
 				}),
 				o(181270, {	-- Felweed
 					-- #if BEFORE 6.0.0
@@ -1098,6 +1110,13 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						TEROKKAR_FOREST,
 						ZANGARMARSH,
 					},
+					sym = gather(
+						22795,	-- Fel Blossom
+						22794,	-- Fel Lotus
+						22785,	-- Felweed
+						108344,	-- Felweed Stalk
+						35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+					),
 				}),
 				o(181276, {	-- Flame Cap
 					-- #if BEFORE 6.0.0
@@ -1109,18 +1128,31 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						COILFANG_RESERVOIR_UNDERBOG,
 						ZANGARMARSH,
 					},
+					sym = gather(22788),	-- Flame Cap
 				}),
 				o(181281, {	-- Mana Thistle
 					-- #if BEFORE 6.0.0
 					learnedAt = 375,
 					-- #endif
 					maps = { ISLE_OF_QUELDANAS },
+					sym = gather(
+						22794,	-- Fel Lotus
+						22793,	-- Mana Thistle
+						108351,	-- Mana Thistle Leaf
+						35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+					),
 				}),
 				o(181279, {	-- Netherbloom
 					-- #if BEFORE 6.0.0
 					learnedAt = 350,
 					-- #endif
 					maps = { NETHERSTORM },
+					sym = gather(
+						22794,	-- Fel Lotus
+						35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+						22791,	-- Netherbloom
+						108349	-- Netherbloom Leaf
+					),
 				}),
 				o(181280, {	-- Nightmare Vine
 					description = "Although this can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",
@@ -1134,6 +1166,13 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 					learnedAt = 365,
 					-- #endif
 					maps = SHADOWMOON_VALLEY,
+					sym = gather(
+						22794,	-- Fel Lotus
+						35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+						22797,	-- Nightmare Seed
+						22792,	-- Nightmare Vine
+						108350	-- Nightmare Vine Stem
+					),
 				}),
 				o(181275, {	-- Ragveil
 					-- #if BEFORE 6.0.0
@@ -1145,6 +1184,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						COILFANG_RESERVOIR_UNDERBOG,
 						ZANGARMARSH,
 					},
+					sym = gather(
+						22794,	-- Fel Lotus
+						35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+						22787,	-- Ragveil
+						108346	-- Ragveil Cap
+					),
 				}),
 				o(181277, {	-- Terocone
 					description = "Found near the base of trees.",
@@ -1158,6 +1203,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 					learnedAt = 325,
 					-- #endif
 					maps = { TEROKKAR_FOREST },
+					sym = gather(
+						22794,	-- Fel Lotus
+						35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+						22789,	-- Terocone
+						108347	-- Terocone Leaf
+					),
 				}),
 			}),
 			{	-- Herbs
@@ -1171,10 +1222,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						COILFANG_RESERVOIR_STEAMVAULT,
 						COILFANG_RESERVOIR_UNDERBOG,
 					},
-					provider = { "o", 181278 },	-- Ancient Lichen
 				}),
 				i(108348, {	-- Ancient Lichen Petal
-					provider = { "o", 181278 },	-- Ancient Lichen
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(22790),	-- Ancient Lichen
@@ -1189,30 +1238,17 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						SHADOWMOON_VALLEY,
 						TEROKKAR_FOREST,
 					},
-					provider = { "o", 181271 },	-- Dreaming Glory
 				}),
 				i(108345, {	-- Dreaming Glory Petal
-					provider = { "o", 181271 },	-- Dreaming Glory
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(22786),	-- Dreaming Glory
 					},
 				}),
 				i(22795, {	-- Fel Blossom
-					provider = { "o", 181270 },	-- Felweed
 				}),
 				i(22794, {	-- Fel Lotus
 					description = "Can uncommonly be looted when gathering TBC herbs.",
-					providers = {
-						{ "o", 181278 },	-- Ancient Lichen
-						{ "o", 181271 },	-- Dreaming Glory
-						{ "o", 181270 },	-- Felweed
-						{ "o", 181281 },	-- Mana Thistle
-						{ "o", 181279 },	-- Netherbloom
-						{ "o", 181280 },	-- Nightmare Vine
-						{ "o", 181275 },	-- Ragveil
-						{ "o", 181277 },	-- Terocone
-					},
 				}),
 				i(22785, {	-- Felweed
 					maps_disp = {
@@ -1223,10 +1259,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						TEROKKAR_FOREST,
 						ZANGARMARSH,
 					},
-					provider = { "o", 181270 },	-- Felweed
 				}),
 				i(108344, {	-- Felweed Stalk
-					provider = { "o", 181270 },	-- Felweed
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(22785),	-- Felweed
@@ -1239,45 +1273,29 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						COILFANG_RESERVOIR_UNDERBOG,
 						ZANGARMARSH,
 					},
-					provider = { "o", 181276 },	-- Flame Cap
 				}),
 				i(22793, {	-- Mana Thistle
 					maps_disp = { ISLE_OF_QUELDANAS },
-					provider = { "o", 181281 },	-- Mana Thistle
 				}),
 				i(108351, {	-- Mana Thistle Leaf
-					provider = { "o", 181281 },	-- Mana Thistle
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(22793),	-- Mana Thistle
 					},
 				}),
 				i(35229, {	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
-					providers = {
-						{ "o", 181278 },	-- Ancient Lichen
-						{ "o", 181271 },	-- Dreaming Glory
-						{ "o", 181270 },	-- Felweed
-						{ "o", 181281 },	-- Mana Thistle
-						{ "o", 181279 },	-- Netherbloom
-						{ "o", 181280 },	-- Nightmare Vine
-						{ "o", 181275 },	-- Ragveil
-						{ "o", 181277 },	-- Terocone
-					},
 					timeline = { ADDED_2_4_0 },
 				}),
 				i(22791, {	-- Netherbloom
 					maps_disp = { NETHERSTORM },
-					provider = { "o", 181279 },	-- Netherbloom
 				}),
 				i(108349, {	-- Netherbloom Leaf
-					provider = { "o", 181279 },	-- Netherbloom
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(22791),	-- Netherbloom
 					},
 				}),
 				i(22797, {	-- Nightmare Seed
-					provider = { "o", 181280 },	-- Nightmare Vine
 					timeline = { REMOVED_3_3_0 },	-- Danny Donkey: Must confirm how this applies to Classic!
 				}),
 				i(22792, {	-- Nightmare Vine
@@ -1290,10 +1308,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 					description = "Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",
 					maps_disp = SHADOWMOON_VALLEY,
 					_allowObjectProvider = true,
-					provider = { "o", 181280 },	-- Nightmare Vine
 				}),
 				i(108350, {	-- Nightmare Vine Stem
-					provider = { "o", 181280 },	-- Nightmare Vine
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(22792),	-- Nightmare Vine
@@ -1301,10 +1317,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				}),
 				i(22787, {	-- Ragveil
 					maps_disp = ZANGARMARSH,
-					provider = { "o", 181275 },	-- Ragveil
 				}),
 				i(108346, {	-- Ragveil Cap
-					provider = { "o", 181275 },	-- Ragveil
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(22787),	-- Ragveil
@@ -1320,10 +1334,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 					description = "Found near the base of trees.",
 					maps_disp = TEROKKAR_FOREST,
 					_allowObjectProvider = true,
-					provider = { "o", 181277 },	-- Terocone
 				}),
 				i(108347, {	-- Terocone Leaf
-					provider = { "o", 181277 },	-- Terocone
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(22789),	-- Terocone
@@ -2078,6 +2090,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						TEROKKAR_FOREST,
 						ZANGARMARSH,
 					},
+					sym = gather(
+						23425,	-- Adamantite Ore
+						108302,	-- Adamantite Ore Nugget
+						23427	-- Eternium Ore
+					),
 				}),
 				o(181555, {	-- Fel Iron Deposit
 					-- #if BEFORE 6.0.0
@@ -2092,6 +2109,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						TEROKKAR_FOREST,
 						ZANGARMARSH,
 					},
+					sym = gather(
+						23424,	-- Fel Iron Ore
+						108301	-- Fel Iron Ore Nugget
+					),
 				}),
 				o(181557, {	-- Khorium Vein
 					-- #if BEFORE 6.0.0
@@ -2112,6 +2133,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						SHADOWMOON_VALLEY,
 						TEROKKAR_FOREST,
 					},
+					sym = gather(
+						23427,	-- Eternium Ore
+						23426,	-- Khorium Ore
+						108304	-- Khorium Ore Nugget
+					),
 				}),
 				o(181569, {	-- Rich Adamantite Deposit
 					-- #if BEFORE 6.0.0
@@ -2126,12 +2152,21 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						TEROKKAR_FOREST,
 						ZANGARMARSH,
 					},
+					sym = gather(
+						23425,	-- Adamantite Ore
+						108302,	-- Adamantite Ore Nugget
+						23427	-- Eternium Ore
+					),
 				}),
 				o(181570, {	-- Rich Adamantite Deposit (Another ID for deposits exclusive to Nagrand.)
 					-- #if BEFORE 6.0.0
 					learnedAt = 350,
 					-- #endif
 					maps = { NAGRAND },
+					sym = gather(
+						23425,	-- Adamantite Ore
+						23427	-- Eternium Ore
+					),
 				}),
 			}),
 			{	-- Ores
@@ -2145,17 +2180,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						TEROKKAR_FOREST,
 						ZANGARMARSH,
 					},
-					providers = {
-						{ "o", 181556 },	-- Adamantite Deposit
-						{ "o", 181569 },	-- Rich Adamantite Deposit
-						{ "o", 181570 },	-- Rich Adamantite Deposit (Nagrand special)
-					},
 				}),
 				i(108302, {	-- Adamantite Ore Nugget
-					providers = {
-						{ "o", 181556 },	-- Adamantite Deposit
-						{ "o", 181569 },	-- Rich Adamantite Deposit
-					},
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(23425),	-- Adamantite Ore
@@ -2170,12 +2196,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						SHADOWMOON_VALLEY,
 						TEROKKAR_FOREST,
 						ZANGARMARSH,
-					},
-					providers = {
-						{ "o", 181556 },	-- Adamantite Deposit
-						{ "o", 181557 },	-- Khorium Vein
-						{ "o", 181569 },	-- Rich Adamantite Deposit
-						{ "o", 181570 },	-- Rich Adamantite Deposit (Nagrand special)
 					},
 				}),
 				i(108303, {	-- Eternium Ore Nugget
@@ -2194,10 +2214,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						TEROKKAR_FOREST,
 						ZANGARMARSH,
 					},
-					provider = { "o", 181555 },	-- Fel Iron Deposit
 				}),
 				i(108301, {	-- Fel Iron Ore Nugget
-					provider = { "o", 181555 },	-- Fel Iron Deposit
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(23424),	-- Fel Iron Ore
@@ -2219,10 +2237,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						SHADOWMOON_VALLEY,
 						TEROKKAR_FOREST,
 					},
-					provider = { "o", 181557 },	-- Khorium Vein
 				}),
 				i(108304, {	-- Khorium Ore Nugget
-					provider = { "o", 181557 },	-- Khorium Vein
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(23426),	-- Khorium Ore

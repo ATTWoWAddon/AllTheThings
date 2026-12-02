@@ -833,6 +833,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					VASHJIR_KELPTHAR_FOREST,
 					VASHJIR_SHIMMERING_EXPANSE,
 				},
+				sym = gather(
+					52985,	-- Azshara's Veil
+					108362,	-- Azshara's Veil Stem
+					63122	-- Lifegiving Seed
+				),
 			}),
 			o(202747, {	-- Cinderbloom
 				description = "Mount Hyjal is the better place to look for these.",
@@ -847,12 +852,22 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					TWILIGHT_HIGHLANDS,
 					ULDUM,
 				},
+				sym = gather(
+					52983,	-- Cinderbloom
+					108360,	-- Cinderbloom Petal
+					63122	-- Lifegiving Seed
+				),
 			}),
 			o(202750, {	-- Heartblossom
 				-- #if BEFORE 6.0.0
 				learnedAt = 475,
 				-- #endif
 				maps = { DEEPHOLM },
+				sym = gather(
+					52986,	-- Heartblossom
+					108363,	-- Heartblossom Petal
+					63122	-- Lifegiving Seed
+				),
 			}),
 			o(202748, {	-- Stormvine
 				coords = {
@@ -869,12 +884,22 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					MOUNT_HYJAL,
 					VASHJIR_KELPTHAR_FOREST,
 				},
+				sym = gather(
+					63122,	-- Lifegiving Seed
+					52984,	-- Stormvine
+					108361	-- Stormvine Stalk
+				),
 			}),
 			o(202751, {	-- Twilight Jasmine
 				-- #if BEFORE 6.0.0
 				learnedAt = 525,
 				-- #endif
 				maps = { TWILIGHT_HIGHLANDS },
+				sym = gather(
+					63122,	-- Lifegiving Seed
+					52987,	-- Twilight Jasmine
+					108364	-- Twilight Jasmine Petal
+				),
 			}),
 			o(202752, {	-- Whiptail
 				coords = {
@@ -887,6 +912,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				-- #if BEFORE 6.0.0
 				learnedAt = 500,
 				-- #endif
+				sym = gather(
+					63122,	-- Lifegiving Seed
+					52988,	-- Whiptail
+					108365	-- Whiptail Stem
+				),
 			}),
 		}),
 		{	-- Herbs:
@@ -898,11 +928,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					VASHJIR_KELPTHAR_FOREST,
 					VASHJIR_SHIMMERING_EXPANSE,
 				},
-				provider = { "o", 202749 },	-- Azshara's Veil
 			}),
 			i(108362, {	-- Azshara's Veil Stem
 				groups = { i(52985) },	-- Azshara's Veil
-				provider = { "o", 202749 },	-- Azshara's Veil
 				timeline = { ADDED_6_0_2 },
 			}),
 			i(52983, {	-- Cinderbloom
@@ -915,31 +943,19 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					TWILIGHT_HIGHLANDS,
 					ULDUM,
 				},
-				provider = { "o", 202747 },	-- Cinderbloom
 			}),
 			i(108360, {	-- Cinderbloom Petal
 				groups = { i(52983) },	-- Cinderbloom
-				provider = { "o", 202747 },	-- Cinderbloom
 				timeline = { ADDED_6_0_2 },
 			}),
 			i(52986, {	-- Heartblossom
 				maps_disp = { DEEPHOLM },
-				provider = { "o", 202750 },	-- Heartblossom
 			}),
 			i(108363, {	-- Heartblossom Petal
 				groups = { i(52986) },	-- Heartblossom
-				provider = { "o", 202750 },	-- Heartblossom
 				timeline = { ADDED_6_0_2 },
 			}),
 			i(63122, {	-- Lifegiving Seed
-				providers = {
-					{ "o", 202749 },	-- Azshara's Veil
-					{ "o", 202747 },	-- Cinderbloom
-					{ "o", 202750 },	-- Heartblossom
-					{ "o", 202748 },	-- Stormvine
-					{ "o", 202751 },	-- Twilight Jasmine
-					{ "o", 202752 },	-- Whiptail
-				},
 			}),
 			i(52984, {	-- Stormvine
 				coords = {
@@ -954,11 +970,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					VASHJIR_KELPTHAR_FOREST,
 				},
 				_allowObjectProvider = true,
-				provider = { "o", 202748 },	-- Stormvine
 			}),
 			i(108361, {	-- Stormvine Stalk
 				groups = { i(52984) },	-- Stormvine
-				provider = { "o", 202748 },	-- Stormvine
 				timeline = { ADDED_6_0_2 },
 			}),
 			i(52987, {	-- Twilight Jasmine
@@ -967,12 +981,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					-- #if AFTER 4.1.0
 					{ "i", 69817 },	-- Hive Queen's Honeycomb
 					-- #endif
-					{ "o", 202751 },	-- Twilight Jasmine
 				},
 			}),
 			i(108364, {	-- Twilight Jasmine Petal
 				groups = { i(52987) },	-- Twilight Jasmine
-				provider = { "o", 202751 },	-- Twilight Jasmine
 				timeline = { ADDED_6_0_2 },
 			}),
 			i(52988, {	-- Whiptail
@@ -984,11 +996,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					{ 62.0, 77.9, ULDUM },	-- Vir'naal River Delta
 				},
 				_allowObjectProvider = true,
-				provider = { "o", 202752 },	-- Whiptail
 			}),
 			i(108365, {	-- Whiptail Stem
 				groups = { i(52988) },	-- Whiptail
-				provider = { "o", 202752 },	-- Whiptail
 				timeline = { ADDED_6_0_2 },
 			}),
 		})),
@@ -1831,10 +1841,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					TWILIGHT_HIGHLANDS,
 					ULDUM,
 				},
-				providers = {
-					{ "o", 202738 },	-- Elementium Vein
-					{ "o", 202741 },	-- Rich Elementium Vein
-				},
 				requireSkill = MINING,
 			}),
 		}),
@@ -1851,6 +1857,13 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					TWILIGHT_HIGHLANDS,
 					ULDUM,
 				},
+				sym = gather({
+					52185,	-- Elementium Ore
+					108308,	-- Elementium Ore Nugget
+					-- #if NOT ANYCLASSIC
+					67282,	-- Elementium Geode (PET!)
+					-- #endif
+				}),
 			}),
 			o(202736, {	-- Obsidium Deposit
 				-- #if BEFORE 6.0.0
@@ -1863,6 +1876,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					VASHJIR_KELPTHAR_FOREST,
 					VASHJIR_SHIMMERING_EXPANSE,
 				},
+				sym = gather(
+					53038,	-- Obsidium Ore
+					108307	-- Obsidium Ore Nugget
+				),
 			}),
 			o(202737, {	-- Pyrite Deposit
 				-- #if BEFORE 6.0.0
@@ -1872,6 +1889,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					TWILIGHT_HIGHLANDS,
 					ULDUM,
 				},
+				sym = gather(
+					52183,	-- Pyrite Ore
+					108309	-- Pyrite Ore Nugget
+				),
 			}),
 			o(202741, {	-- Rich Elementium Vein
 				-- #if BEFORE 6.0.0
@@ -1883,6 +1904,13 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					TWILIGHT_HIGHLANDS,
 					ULDUM,
 				},
+				sym = gather({
+					52185,	-- Elementium Ore
+					108308,	-- Elementium Ore Nugget
+					-- #if NOT ANYCLASSIC
+					67282,	-- Elementium Geode (PET!)
+					-- #endif
+				}),
 			}),
 			o(202739, {	-- Rich Obsidium Deposit
 				-- #if BEFORE 6.0.0
@@ -1895,6 +1923,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					VASHJIR_KELPTHAR_FOREST,
 					VASHJIR_SHIMMERING_EXPANSE,
 				},
+				sym = gather(
+					53038,	-- Obsidium Ore
+					108307	-- Obsidium Ore Nugget
+				),
 			}),
 			o(202740, {	-- Rich Pyrite Deposit
 				-- #if BEFORE 6.0.0
@@ -1904,6 +1936,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					TOL_BARAD,
 					TOL_BARAD_PENINSULA,
 				},
+				sym = gather(
+					52183,	-- Pyrite Ore
+					108309	-- Pyrite Ore Nugget
+				),
 			}),
 		}),
 		{	-- Ores
@@ -1915,16 +1951,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					ULDUM,
 				},
 				providers = {
-					{ "o", 202738 },	-- Elementium Vein
-					{ "o", 202741 },	-- Rich Elementium Vein
 					{ "i", 67539 },	-- Tiny Treasure Chest
 				},
 			}),
 			i(108308, {	-- Elementium Ore Nugget
-				providers = {
-					{ "o", 202738 },	-- Elementium Vein
-					{ "o", 202741 },	-- Rich Elementium Vein
-				},
 				timeline = {ADDED_6_0_2},
 				groups = {
 					i(52185),	-- Elementium Ore
@@ -1938,16 +1968,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					VASHJIR_KELPTHAR_FOREST,
 					VASHJIR_SHIMMERING_EXPANSE,
 				},
-				providers = {
-					{ "o", 202736 },	-- Obsidium Deposit
-					{ "o", 202739 },	-- Rich Obsidium Deposit
-				},
 			}),
 			i(108307, {	-- Obsidium Ore Nugget
-				providers = {
-					{ "o", 202736 },	-- Obsidium Deposit
-					{ "o", 202739 },	-- Rich Obsidium Deposit
-				},
 				timeline = {ADDED_6_0_2},
 				groups = {
 					i(53038),	-- Obsidium Ore
@@ -1961,16 +1983,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					ULDUM,
 				},
 				providers = {
-					{ "o", 202737 },	-- Pyrite Deposit
-					{ "o", 202740 },	-- Rich Pyrite Deposit
 					{ "i", 67539 },	-- Tiny Treasure Chest
 				},
 			}),
 			i(108309, {	-- Pyrite Ore Nugget
-				providers = {
-					{ "o", 202737 },	-- Pyrite Deposit
-					{ "o", 202740 },	-- Rich Pyrite Deposit
-				},
 				timeline = {ADDED_6_0_2},
 				groups = {
 					i(52183),	-- Pyrite Ore

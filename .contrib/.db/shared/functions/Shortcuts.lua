@@ -3400,11 +3400,21 @@ end
 -- A node lists what it gives with `sym = gather(itemID, ...)`. A sym which is a lone 'select' also makes the node a
 -- source of each item, so the items list the node in their Source Locations and under "Also Available From".
 -- Adding another command to the node's sym turns that off.
+-- Pass the IDs as a table, gather({ ... }), when some of them sit in preprocessor blocks (a table allows the
+-- trailing commas those need).
 --- Returns the sym of a gathering node which gives the given items.
----@param ... integer # Item IDs the node gives.
+---@param ... integer|integer[] # Item IDs the node gives, or one table of them.
 ---@return ATTSymCommand[] # Symlink selecting each item.
 gather = function(...)
-	return { { "select", "itemID", ... } }
+	local ids = ...
+	if type(ids) ~= "table" then
+		return { { "select", "itemID", ... } }
+	end
+	local cmd = { "select", "itemID" }
+	for i=1,#ids do
+		cmd[#cmd + 1] = ids[i]
+	end
+	return { cmd }
 end
 
 -- Temporary function to force Items to use the Misc filter so that they do not get turned into Recipes by the Parser

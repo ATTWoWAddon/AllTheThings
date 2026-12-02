@@ -2470,14 +2470,16 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						STRATHOLME,
 						WESTERN_PLAGUELANDS,
 					},
-					timeline = { REMOVED_4_0_3 }
+					timeline = { REMOVED_4_0_3 },
+					sym = gather(8836),	-- Arthas' Tears
 				}),
 				o(176642, {	-- Arthas' Tears (Felwood)
 					-- #if BEFORE 6.0.0
 					learnedAt = 220,
 					-- #endif
 					maps = { FELWOOD },
-					timeline = { REMOVED_4_0_3 }
+					timeline = { REMOVED_4_0_3 },
+					sym = gather(8836),	-- Arthas' Tears
 				}),
 				o(176589, {	-- Black Lotus
 					-- #if NOT ANYCLASSIC
@@ -2506,6 +2508,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						BLASTED_LANDS,
 						-- #endif
 					},
+					sym = gather(13468),	-- Black Lotus
 				}),
 				o(253069, {	-- Blacker Lotus
 					description = "Blacker Lotus is a special node at the given coords which can take days to respawn. This location also has a group of un-gatherable Black Lotuses.",
@@ -2514,6 +2517,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					learnedAt = 300,
 					-- #endif
 					timeline = { ADDED_7_0_3 },
+					sym = gather(13468),	-- Black Lotus
 				}),
 				o(142143, {	-- Blindweed
 					-- #if AFTER CATA
@@ -2535,6 +2539,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					-- #if BEFORE 6.0.0
 					learnedAt = 235,
 					-- #endif
+					sym = gather(
+						8839,	-- Blindweed
+						108336	-- Blindweed Stem
+					),
 				}),
 				o(1621, {	-- Briarthorn
 					-- #if BEFORE 6.0.0
@@ -2555,6 +2563,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						SILVERPINE_FOREST,
 						-- #endif
 					},
+					sym = gather(
+						2450,	-- Briarthorn
+						108320,	-- Briarthorn Bramble
+						2452,	-- Swiftthistle
+						108321	-- Swiftthistle Leaf
+					),
 				}),
 				-- #if ANYCLASSIC
 				o(3729, {	-- Briarthorn (The Barrens)
@@ -2569,6 +2583,14 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						THE_BARRENS
 						-- #endif
 					},
+					-- #if ANYCLASSIC
+					sym = gather(
+						2450,	-- Briarthorn
+						108320,	-- Briarthorn Bramble
+						2452,	-- Swiftthistle
+						108321	-- Swiftthistle Leaf
+					),
+					-- #endif
 				}),
 				-- #endif
 				o(1622, {	-- Bruiseweed
@@ -2588,6 +2610,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						WETLANDS,
 						-- #endif
 					},
+					sym = gather(
+						2453,	-- Bruiseweed
+						108322	-- Bruiseweed Stem
+					),
 				}),
 				-- #if ANYCLASSIC
 				o(3730, {	-- Bruiseweed (The Barrens/Stonetalon Mountains)
@@ -2603,6 +2629,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						THE_BARRENS
 						-- #endif
 					},
+					-- #if ANYCLASSIC
+					sym = gather(
+						2453,	-- Bruiseweed
+						108322	-- Bruiseweed Stem
+					),
+					-- #endif
 				}),
 				-- #endif
 				o(2044, {	-- Dragon's Teeth [CATA+] / Wintersbite
@@ -2614,6 +2646,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					-- #if BEFORE 6.0.0
 					learnedAt = 195,
 					-- #endif
+					sym = gather(
+						3819,	-- Dragon's Teeth [CATA+] / Wintersbite
+						108329	-- Dragon's Teeth Stem
+					),
 				}),
 				o(176584, {	-- Dreamfoil
 					-- #if BEFORE 6.0.0
@@ -2632,6 +2668,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						WESTERN_PLAGUELANDS,
 						-- #endif
 					},
+					sym = gather(
+						13463,	-- Dreamfoil
+						108339	-- Dreamfoil Blade
+					),
 				}),
 				o(176693, {	-- Dreamfoil (Felwood)
 					-- #if BEFORE 6.0.0
@@ -2639,6 +2679,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					-- #endif
 					maps = { FELWOOD },
 					timeline = { REMOVED_4_0_3 },
+					-- #if BEFORE CATA
+					sym = gather(13463),	-- Dreamfoil
+					-- #endif
 				}),
 				o(1619, {	-- Earthroot
 					-- #if BEFORE 6.0.0
@@ -2658,6 +2701,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						REDRIDGE_MOUNTAINS,
 						-- #endif
 					},
+					sym = gather(
+						2449,	-- Earthroot
+						108319	-- Earthroot Stem
+					),
 				}),
 				-- #if ANYCLASSIC
 				o(3726, {	-- Earthroot (The Barrens)
@@ -2673,6 +2720,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					-- #endif
 					-- #if BEFORE 6.0.0
 					learnedAt = 15,
+					-- #endif
+					-- #if ANYCLASSIC
+					sym = gather(
+						2449,	-- Earthroot
+						108319	-- Earthroot Stem
+					),
 					-- #endif
 				}),
 				-- #endif
@@ -2692,6 +2745,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						STRANGLETHORN_VALE,
 						-- #endif
 					},
+					sym = gather(
+						3818,	-- Fadeleaf
+						108328	-- Fadeleaf Petal
+					),
 				}),
 				o(2866, {	-- Firebloom
 					-- #if BEFORE 6.0.0
@@ -2707,6 +2764,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						BLASTED_LANDS,
 						-- #endif
 					},
+					sym = gather(
+						4625,	-- Firebloom
+						108332	-- Firebloom Petal
+					),
 				}),
 				o(206085, {	-- Frozen Herb (Hillsbrad Foothills)
 					coord = { 47.0, 26.0, HILLSBRAD_FOOTHILLS },	-- Alterac Mountains
@@ -2715,6 +2776,16 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					learnedAt = 125,
 					-- #endif
 					timeline = { ADDED_4_0_3 },
+					-- #if AFTER CATA
+					sym = gather(
+						2450,	-- Briarthorn
+						108320,	-- Briarthorn Bramble
+						2453,	-- Bruiseweed
+						108322,	-- Bruiseweed Stem
+						785,	-- Mageroyal
+						108318	-- Mageroyal Petal
+					),
+					-- #endif
 				}),
 				o(142144, {	-- Ghost Mushroom
 					coords = {
@@ -2733,6 +2804,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					-- #if BEFORE 6.0.0
 					learnedAt = 245,
 					-- #endif
+					sym = gather(
+						8845,	-- Ghost Mushroom
+						108337	-- Ghost Mushroom Cap
+					),
 				}),
 				o(176583, {	-- Golden Sansam
 					-- #if BEFORE 6.0.0
@@ -2753,6 +2828,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						THE_HINTERLANDS,
 						-- #endif
 					},
+					sym = gather(
+						13464,	-- Golden Sansam
+						108340	-- Golden Sansam Leaf
+					),
 				}),
 				o(176638, {	-- Golden Sansam (Felwood)
 					-- #if BEFORE 6.0.0
@@ -2760,6 +2839,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					-- #endif
 					maps = { FELWOOD },
 					timeline = { REMOVED_4_0_3 },
+					-- #if BEFORE CATA
+					sym = gather(13464),	-- Golden Sansam
+					-- #endif
 				}),
 				o(2046, {	-- Goldthorn
 					-- #if BEFORE 6.0.0
@@ -2779,6 +2861,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						SWAMP_OF_SORROWS,
 						-- #endif
 					},
+					sym = gather(
+						3821,	-- Goldthorn
+						108331	-- Goldthorn Bramble
+					),
 				}),
 				o(1628, {	-- Grave Moss
 					coords = {
@@ -2791,6 +2877,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					-- #if BEFORE 6.0.0
 					learnedAt = 120,
 					-- #endif
+					sym = gather(
+						3369,	-- Grave Moss
+						108327	-- Grave Moss Leaf
+					),
 				}),
 				o(142145, {	-- Gromsblood
 					coords = {
@@ -2804,6 +2894,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					-- #if BEFORE 6.0.0
 					learnedAt = 250,
 					-- #endif
+					sym = gather(
+						8846,	-- Gromsblood
+						108338	-- Gromsblood Leaf
+					),
 				}),
 				o(176637, {	-- Gromsblood (Felwood)
 					-- #if BEFORE 6.0.0
@@ -2811,12 +2905,19 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					-- #endif
 					maps = { FELWOOD },
 					timeline = { REMOVED_4_0_3 },
+					-- #if BEFORE CATA
+					sym = gather(8846),	-- Gromsblood
+					-- #endif
 				}),
 				o(176588, {	-- Icecap
 					-- #if BEFORE 6.0.0
 					learnedAt = 290,
 					-- #endif
 					maps = { WINTERSPRING },
+					sym = gather(
+						13467,	-- Icecap
+						108343	-- Icecap Petal
+					),
 				}),
 				o(2043, {	-- Khadgar's Whisker
 					-- #if BEFORE 6.0.0
@@ -2840,6 +2941,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						SWAMP_OF_SORROWS,
 						-- #endif
 					},
+					sym = gather(
+						3358,	-- Khadgar's Whisker
+						108326	-- Khadgar's Whisker Stem
+					),
 				}),
 				o(1624, {	-- Kingsblood
 					-- #if BEFORE 6.0.0
@@ -2868,6 +2973,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						THOUSAND_NEEDLES,
 						-- #endif
 					},
+					sym = gather(
+						3356,	-- Kingsblood
+						108324	-- Kingsblood Petal
+					),
 				}),
 				o(2041, {	-- Liferoot
 					-- #if BEFORE 6.0.0
@@ -2892,6 +3001,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						WESTERN_PLAGUELANDS,
 						-- #endif
 					},
+					sym = gather(
+						3357,	-- Liferoot
+						108325	-- Liferoot Stem
+					),
 				}),
 				o(1620, {	-- Mageroyal
 					-- #if BEFORE 6.0.0
@@ -2913,6 +3026,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						REDRIDGE_MOUNTAINS,
 						-- #endif
 					},
+					sym = gather(
+						785,	-- Mageroyal
+						108318,	-- Mageroyal Petal
+						2452,	-- Swiftthistle
+						108321	-- Swiftthistle Leaf
+					),
 				}),
 				-- #if ANYCLASSIC
 				o(3727, {	-- Mageroyal (The Barrens)
@@ -2927,6 +3046,14 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						THE_BARRENS
 						-- #endif
 					},
+					-- #if ANYCLASSIC
+					sym = gather(
+						785,	-- Mageroyal
+						108318,	-- Mageroyal Petal
+						2452,	-- Swiftthistle
+						108321	-- Swiftthistle Leaf
+					),
+					-- #endif
 				}),
 				-- #endif
 				o(176586, {	-- Mountain Silversage
@@ -2945,6 +3072,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						UNGORO_CRATER,
 						WINTERSPRING,
 					},
+					sym = gather(
+						13465,	-- Mountain Silversage
+						108341	-- Mountain Silversage Stalk
+					),
 				}),
 				o(176640, {	-- Mountain Silversage (Felwood)
 					-- #if BEFORE 6.0.0
@@ -2952,6 +3083,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					-- #endif
 					maps = { FELWOOD },
 					timeline = { REMOVED_4_0_3 },
+					-- #if BEFORE CATA
+					sym = gather(13465),	-- Mountain Silversage
+					-- #endif
 				}),
 				o(1618, {	-- Peacebloom
 					maps = {
@@ -2968,6 +3102,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						TIRISFAL_GLADES,
 						WESTFALL,
 					},
+					sym = gather(2447),	-- Peacebloom
 				}),
 				-- #if ANYCLASSIC
 				o(3724, {	-- Peacebloom (The Barrens)
@@ -2979,6 +3114,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						THE_BARRENS
 						-- #endif
 					},
+					-- #if ANYCLASSIC
+					sym = gather(2447),	-- Peacebloom
+					-- #endif
 				}),
 				-- #endif
 				o(142140, {	-- Purple Lotus
@@ -3002,6 +3140,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					-- #if BEFORE 6.0.0
 					learnedAt = 210,
 					-- #endif
+					sym = gather(
+						8831,	-- Purple Lotus
+						108333,	-- Purple Lotus Petal
+						8153	-- Wildvine
+					),
 				}),
 				o(1617, {	-- Silverleaf
 					maps = {
@@ -3016,6 +3159,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						TIRISFAL_GLADES,
 						WESTFALL,
 					},
+					sym = gather(765),	-- Silverleaf
 				}),
 				-- #if ANYCLASSIC
 				o(3725, {	-- Silverleaf (The Barrens)
@@ -3027,6 +3171,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						THE_BARRENS
 						-- #endif
 					},
+					-- #if ANYCLASSIC
+					sym = gather(765),	-- Silverleaf
+					-- #endif
 				}),
 				-- #endif
 				o(176587, {	-- Sorrowmoss [CATA+] / Plaguebloom
@@ -3041,6 +3188,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						WESTERN_PLAGUELANDS,
 						-- #endif
 					},
+					sym = gather(
+						13466,	-- Sorrowmoss [CATA+] / Plaguebloom
+						108342	-- Sorrowmoss Leaf
+					),
 				}),
 				o(176641, {	-- Plaguebloom (Felwood)
 					-- #if BEFORE 6.0.0
@@ -3048,6 +3199,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					-- #endif
 					maps = { FELWOOD },
 					timeline = { REMOVED_4_0_3 },
+					-- #if BEFORE CATA
+					sym = gather(13466),	-- Sorrowmoss [CATA+] / Plaguebloom
+					-- #endif
 				}),
 				o(2045, {	-- Stranglekelp
 					-- #if BEFORE 6.0.0
@@ -3074,6 +3228,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						THE_BARRENS,
 						-- #endif
 					},
+					sym = gather(
+						3820,	-- Stranglekelp
+						108330	-- Stranglekelp Blade
+					),
 				}),
 				o(142142, {	-- Sungrass
 					-- #if BEFORE 6.0.0
@@ -3097,6 +3255,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						-- #endif
 						EASTERN_PLAGUELANDS,
 					},
+					sym = gather(
+						8838,	-- Sungrass
+						108335	-- Sungrass Stalk
+					),
 				}),
 				o(176636, {	-- Sungrass (Felwood)
 					-- #if BEFORE 6.0.0
@@ -3104,6 +3266,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					-- #endif
 					maps = { FELWOOD },
 					timeline = { REMOVED_4_0_3 },
+					-- #if BEFORE CATA
+					sym = gather(8838),	-- Sungrass
+					-- #endif
 				}),
 				o(1623, {	-- Wild Steelbloom
 					-- #if BEFORE 6.0.0
@@ -3122,14 +3287,14 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						STONETALON_MOUNTAINS,
 						WETLANDS,
 					},
+					sym = gather(
+						3355,	-- Wild Steelbloom
+						108323	-- Wild Steelbloom Petal
+					),
 				}),
 			}),
 			{	-- Herbs:
 				i(8836, {	-- Arthas' Tears
-					providers = {
-						{ "o", 142141 },	-- Arthas' Tears (Scourge)
-						{ "o", 176642 },	-- Arthas' Tears (Felwood)
-					},
 					timeline = { REMOVED_4_0_3 }
 				}),
 				i(13468, {	-- Black Lotus
@@ -3151,10 +3316,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						BLASTED_LANDS,
 						-- #endif
 					},
-					providers = {
-						{ "o", 176589 },	-- Black Lotus
-						{ "o", 253069 },	-- Blacker Lotus
-					},
 				}),
 				i(8839, {	-- Blindweed
 					maps_disp = {
@@ -3164,10 +3325,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						SWAMP_OF_SORROWS,
 						-- #endif
 					},
-					provider = { "o", 142143 },	-- Blindweed
 				}),
 				i(108336, {	-- Blindweed Stem
-					provider = { "o", 142143 },	-- Blindweed
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(8839),	-- Blindweed
@@ -3190,26 +3349,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						THE_BARRENS,
 						-- #endif
 					},
-					providers = {
-						{ "o", 1621 },	-- Briarthorn
-						-- #if ANYCLASSIC
-						{ "o", 3729 },	-- Briarthorn (The Barrens)
-						-- #endif
-						-- #if AFTER CATA
-						{ "o", 206085 },	-- Frozen Herb (Hillsbrad Foothills)
-						-- #endif
-					},
 				}),
 				i(108320, {	-- Briarthorn Bramble
-					providers = {
-						{ "o", 1621 },	-- Briarthorn
-						-- #if ANYCLASSIC
-						{ "o", 3729 },	-- Briarthorn (The Barrens)
-						-- #endif
-						-- #if AFTER CATA
-						{ "o", 206085 },	-- Frozen Herb (Hillsbrad Foothills)
-						-- #endif
-					},
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(2450),	-- Briarthorn
@@ -3229,26 +3370,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						WETLANDS,
 						-- #endif
 					},
-					providers = {
-						{ "o", 1622 },	-- Bruiseweed
-						-- #if ANYCLASSIC
-						{ "o", 3730 },	-- Bruiseweed (The Barrens/Stonetalon Mountains)
-						-- #endif
-						-- #if AFTER CATA
-						{ "o", 206085 },	-- Frozen Herb (Hillsbrad Foothills)
-						-- #endif
-					},
 				}),
 				i(108322, {	-- Bruiseweed Stem
-					providers = {
-						{ "o", 1622 },	-- Bruiseweed
-						-- #if ANYCLASSIC
-						{ "o", 3730 },	-- Bruiseweed (The Barrens/Stonetalon Mountains)
-						-- #endif
-						-- #if AFTER CATA
-						{ "o", 206085 },	-- Frozen Herb (Hillsbrad Foothills)
-						-- #endif
-					},
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(2453),	-- Bruiseweed
@@ -3262,10 +3385,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						ALTERAC_MOUNTAINS,
 						-- #endif
 					},
-					provider = { "o", 2044 },	-- Dragon's Teeth [CATA+] / Wintersbite
 				}),
 				i(108329, {	-- Dragon's Teeth Stem
-					provider = { "o", 2044 },	-- Dragon's Teeth
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(3819),	-- Dragon's Teeth
@@ -3287,15 +3408,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						-- #endif
 					},
 					providers = {
-						{ "o", 176584 },	-- Dreamfoil
 						-- #if BEFORE CATA
-						{ "o", 176693 },	-- Dreamfoil (Felwood)
 						{ "o", 180168 },	-- Dreamfoil (Zul'Gurub)
 						-- #endif
 					},
 				}),
 				i(108339, {	-- Dreamfoil Blade
-					provider = { "o", 176584 },	-- Dreamfoil
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(13463),	-- Dreamfoil
@@ -3317,20 +3435,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						THE_BARRENS,
 						-- #endif
 					},
-					providers = {
-						{ "o", 1619 },	-- Earthroot
-						-- #if ANYCLASSIC
-						{ "o", 3726 },	-- Earthroot (The Barrens)
-						-- #endif
-					},
 				}),
 				i(108319, {	-- Earthroot Stem
-					providers = {
-						{ "o", 1619 },	-- Earthroot
-						-- #if ANYCLASSIC
-						{ "o", 3726 },	-- Earthroot (The Barrens)
-						-- #endif
-					},
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(2449),	-- Earthroot
@@ -3349,10 +3455,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						STRANGLETHORN_VALE,
 						-- #endif
 					},
-					provider = { "o", 2042 },	-- Fadeleaf
 				}),
 				i(108328, {	-- Fadeleaf Petal
-					provider = { "o", 2042 },	-- Fadeleaf
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(3818),	-- Fadeleaf
@@ -3369,10 +3473,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						BLASTED_LANDS,
 						-- #endif
 					},
-					provider = { "o", 2866 },	-- Firebloom
 				}),
 				i(108332, {	-- Firebloom Petal
-					provider = { "o", 2866 },	-- Firebloom
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(4625),	-- Firebloom
@@ -3389,10 +3491,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						ZANGARMARSH,	-- Ango'rosh Stronghold cave
 						-- #endif
 					},
-					provider = { "o", 142144 },	-- Ghost Mushroom
 				}),
 				i(108337, {	-- Ghost Mushroom Cap
-					provider = { "o", 142144 },	-- Ghost Mushroom
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(8845),	-- Ghost Mushroom
@@ -3416,15 +3516,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						-- #endif
 					},
 					providers = {
-						{ "o", 176583 },	-- Golden Sansam
 						-- #if BEFORE CATA
-						{ "o", 176638 },	-- Golden Sansam (Felwood)
 						{ "o", 180167 },	-- Golden Sansam (Zul'Gurub)
 						-- #endif
 					},
 				}),
 				i(108340, {	-- Golden Sansam Leaf
-					provider = { "o", 176583 },	-- Golden Sansam
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(13464),	-- Golden Sansam
@@ -3445,10 +3542,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						SWAMP_OF_SORROWS,
 						-- #endif
 					},
-					provider = { "o", 2046 },	-- Goldthorn
 				}),
 				i(108331, {	-- Goldthorn Bramble
-					provider = { "o", 2046 },	-- Goldthorn
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(3821),	-- Goldthorn
@@ -3461,10 +3556,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						-- #endif
 						DUSKWOOD,
 					},
-					provider = { "o", 1628 },	-- Grave Moss
 				}),
 				i(108327, {	-- Grave Moss Leaf
-					provider = { "o", 1628 },	-- Grave Moss
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(3369),	-- Grave Moss
@@ -3479,15 +3572,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						FELWOOD,
 						-- #endif
 					},
-					providers = {
-						{ "o", 142145 },	-- Gromsblood
-						-- #if BEFORE CATA
-						{ "o", 176637 },	-- Gromsblood
-						-- #endif
-					},
 				}),
 				i(108338, {	-- Gromsblood Leaf
-					provider = { "o", 142145 },	-- Gromsblood
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(8846),	-- Gromsblood
@@ -3495,10 +3581,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				}),
 				i(13467, {	-- Icecap
 					maps_disp = { WINTERSPRING },
-					provider = { "o", 176588 },	-- Icecap
 				}),
 				i(108343, {	-- Icecap Petal
-					provider = { "o", 176588 },	-- Icecap
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(13467),	-- Icecap
@@ -3523,10 +3607,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						SWAMP_OF_SORROWS,
 						-- #endif
 					},
-					provider = { "o", 2043 },	-- Khadgar's Whisker
 				}),
 				i(108326, {	-- Khadgar's Whisker Stem
-					provider = { "o", 2043 },	-- Khadgar's Whisker
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(3358),	-- Khadgar's Whisker
@@ -3556,10 +3638,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						THOUSAND_NEEDLES,
 						-- #endif
 					},
-					provider = { "o", 1624 },	-- Kingsblood
 				}),
 				i(108324, {	-- Kingsblood Petal
-					provider = { "o", 1624 },	-- Kingsblood
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(3356),	-- Kingsblood
@@ -3585,10 +3665,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						WESTERN_PLAGUELANDS,
 						-- #endif
 					},
-					provider = { "o", 2041 },	-- Liferoot
 				}),
 				i(108325, {	-- Liferoot Stem
-					provider = { "o", 2041 },	-- Liferoot
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(3357),	-- Liferoot
@@ -3611,26 +3689,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						REDRIDGE_MOUNTAINS,
 						-- #endif
 					},
-					providers = {
-						{ "o", 1620 },	-- Mageroyal
-						-- #if ANYCLASSIC
-						{ "o", 3727 },	-- Mageroyal (The Barrens)
-						-- #endif
-						-- #if AFTER CATA
-						{ "o", 206085 },	-- Frozen Herb (Hillsbrad Foothills)
-						-- #endif
-					},
 				}),
 				i(108318, {	-- Mageroyal Petal
-					providers = {
-						{ "o", 1620 },	-- Mageroyal
-						-- #if ANYCLASSIC
-						{ "o", 3727 },	-- Mageroyal (The Barrens)
-						-- #endif
-						-- #if AFTER CATA
-						{ "o", 206085 },	-- Frozen Herb (Hillsbrad Foothills)
-						-- #endif
-					},
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(785),	-- Mageroyal
@@ -3652,15 +3712,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						WINTERSPRING,
 					},
 					providers = {
-						{ "o", 176586 },	-- Mountain Silversage
 						-- #if BEFORE CATA
-						{ "o", 176640 },	-- Mountain Silversage (Felwood)
 						{ "o", 180166 },	-- Mountain Silversage (Zul'Gurub)
 						-- #endif
 					},
 				}),
 				i(108341, {	-- Mountain Silversage Stalk
-					provider = { "o", 176586 },	-- Mountain Silversage
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(13465),	-- Mountain Silversage
@@ -3681,12 +3738,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						TIRISFAL_GLADES,
 						WESTFALL,
 					},
-					providers = {
-						{ "o", 1618 },	-- Peacebloom
-						-- #if ANYCLASSIC
-						{ "o", 3724 },	-- Peacebloom (The Barrens)
-						-- #endif
-					},
 				}),
 				i(8831, {	-- Purple Lotus
 					maps_disp = {
@@ -3702,14 +3753,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						-- #endif
 					},
 					providers = {
-						{ "o", 142140 },	-- Purple Lotus
 						-- #if BEFORE CATA
 						{ "o", 180165 },	-- Purple Lotus (Zul'Gurub)
 						-- #endif
 					},
 				}),
 				i(108333, {	-- Purple Lotus Petal
-					provider = { "o", 142140 },	-- Purple Lotus
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(8831),	-- Purple Lotus
@@ -3728,12 +3777,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						TIRISFAL_GLADES,
 						WESTFALL,
 					},
-					providers = {
-						{ "o", 1617 },	-- Silverleaf
-						-- #if ANYCLASSIC
-						{ "o", 3725 },	-- Silverleaf (The Barrens)
-						-- #endif
-					},
 				}),
 				i(13466, {	-- Sorrowmoss [CATA+] / Plaguebloom
 					maps_disp = {
@@ -3745,15 +3788,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						WESTERN_PLAGUELANDS,
 						-- #endif
 					},
-					providers = {
-						{ "o", 176587 },	-- Sorrowmoss [CATA+] / Plaguebloom
-						-- #if BEFORE CATA
-						{ "o", 176641 },	-- Plaguebloom (Felwood)
-						-- #endif
-					},
 				}),
 				i(108342, {	-- Sorrowmoss Leaf
-					provider = { "o", 176587 },	-- Sorrowmoss
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(13466),	-- Sorrowmoss
@@ -3781,10 +3817,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						THE_BARRENS,
 						-- #endif
 					},
-					provider = { "o", 2045 },	-- Stranglekelp
 				}),
 				i(108330, {	-- Stranglekelp Blade
-					provider = { "o", 2045 },	-- Stranglekelp
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(3820),	-- Stranglekelp
@@ -3810,15 +3844,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						EASTERN_PLAGUELANDS,
 					},
 					providers = {
-						{ "o", 142142 },	-- Sungrass
 						-- #if BEFORE CATA
-						{ "o", 176636 },	-- Sungrass (Felwood)
 						{ "o", 180164 },	-- Sungrass (Zul'Gurub)
 						-- #endif
 					},
 				}),
 				i(108335, {	-- Sungrass Stalk
-					provider = { "o", 142142 },	-- Sungrass
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(8838),	-- Sungrass
@@ -3844,24 +3875,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						THE_BARRENS,
 						-- #endif
 					},
-					providers = {
-						{ "o", 1621 },	-- Briarthorn
-						{ "o", 1620 },	-- Mageroyal
-						-- #if ANYCLASSIC
-						{ "o", 3729 },	-- Briarthorn (The Barrens)
-						{ "o", 3727 },	-- Mageroyal (The Barrens)
-						-- #endif
-					},
 				}),
 				i(108321, {	-- Swiftthistle Leaf
-					providers = {
-						{ "o", 1621 },	-- Briarthorn
-						{ "o", 1620 },	-- Mageroyal
-						-- #if ANYCLASSIC
-						{ "o", 3729 },	-- Briarthorn (The Barrens)
-						{ "o", 3727 },	-- Mageroyal (The Barrens)
-						-- #endif
-					},
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(2452),	-- Swiftthistle
@@ -3881,17 +3896,14 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						STONETALON_MOUNTAINS,
 						WETLANDS,
 					},
-					provider = { "o", 1623 },	-- Wild Steelbloom
 				}),
 				i(108323, {	-- Wild Steelbloom Petal
-					provider = { "o", 1623 },	-- Wild Steelbloom
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(3355),	-- Wild Steelbloom
 					},
 				}),
 				i(8153, {	-- Wildvine
-					provider = { "o", 142140 },	-- Purple Lotus
 				}),
 			})),
 			filter(MISC, {
@@ -5193,6 +5205,15 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								EVERSONG_WOODS,
 								-- #endif
 							},
+							sym = gather({
+								2770,	-- Copper Ore
+								2835,	-- Rough Stone
+								-- #if BEFORE TBC
+								774,	-- Malachite
+								1210,	-- Shadowgem
+								818,	-- Tigerseye
+								-- #endif
+							}),
 						}),
 						-- #if ANYCLASSIC
 						o(2055, {	-- Copper Vein (Redridge Mountains - Rethban Ore)
@@ -5234,6 +5255,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								SEARING_GORGE,
 								-- #endif
 							},
+							sym = gather(
+								11370,	-- Dark Iron Ore
+								11382	-- Blood of the Mountain
+							),
 						}),
 						-- ____________________________________________
 						-- Gold
@@ -5268,6 +5293,15 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							-- #if AFTER CATA
 							coord = { 44.1, 37.2, THOUSAND_NEEDLES },	-- Splithoof Hold cave
 							-- #endif
+							sym = gather({
+								2776,	-- Gold Ore
+								108296,	-- Gold Ore Nugget
+								-- #if BEFORE TBC
+								3864,	-- Citrine
+								1529,	-- Jade
+								1705,	-- Lesser Moonstone
+								-- #endif
+							}),
 						}),
 						-- #if ANYCLASSIC
 						o(150080, {	-- Gold Vein (Blasted Lands - Horde only)
@@ -5295,6 +5329,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							-- #if BEFORE 6.0.0
 							learnedAt = 155,
 							-- #endif
+							sym = gather(
+								2776,	-- Gold Ore
+								108296	-- Gold Ore Nugget
+							),
 						}),
 						-- ____________________________________________
 						-- Iron
@@ -5319,6 +5357,16 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								THOUSAND_NEEDLES,
 								-- #endif
 							},
+							sym = gather({
+								2772,	-- Iron Ore
+								108297,	-- Iron Ore Nugget
+								2838,	-- Heavy Stone
+								-- #if BEFORE TBC
+								3864,	-- Citrine
+								1529,	-- Jade
+								1705,	-- Lesser Moonstone
+								-- #endif
+							}),
 						}),
 						-- ____________________________________________
 						-- Mithril
@@ -5343,6 +5391,17 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								FELWOOD,
 								-- #endif
 							},
+							sym = gather({
+								3858,	-- Mithril Ore
+								108300,	-- Mithril Ore Nugget
+								7912,	-- Solid Stone
+								9262,	-- Black Vitriol
+								-- #if BEFORE TBC
+								7909,	-- Aquamarine
+								3864,	-- Citrine
+								7910,	-- Star Ruby
+								-- #endif
+							}),
 						}),
 						-- #if ANYCLASSIC
 						o(150079, {	-- Mithril Deposit (Blasted Lands - Horde only)
@@ -5384,6 +5443,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								SILITHUS,
 								-- #endif
 							},
+							sym = gather(
+								108297,	-- Iron Ore Nugget
+								108294	-- Silver Ore Nugget
+							),
 						}),
 						o(181068, {	-- Small Obsidian Chunk
 							-- #if BEFORE 6.0.0
@@ -5396,6 +5459,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								SILITHUS,
 								-- #endif
 							},
+							sym = gather(
+								108297,	-- Iron Ore Nugget
+								108294	-- Silver Ore Nugget
+							),
 						}),
 						-- ____________________________________________
 						-- Silver
@@ -5404,6 +5471,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							learnedAt = 75,
 							-- #endif
 							coord = { 66.1, 86.2, THOUSAND_NEEDLES },	-- Sunken Dig Site.
+							sym = gather(
+								2775,	-- Silver Ore
+								108294	-- Silver Ore Nugget
+							),
 						}),
 						o(1733, {	-- Silver Vein
 							-- #if BEFORE 6.0.0
@@ -5433,6 +5504,15 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								WESTERN_PLAGUELANDS,
 								-- #endif
 							},
+							sym = gather({
+								2775,	-- Silver Ore
+								108294,	-- Silver Ore Nugget
+								-- #if BEFORE TBC
+								1705,	-- Lesser Moonstone
+								1206,	-- Moss Agate
+								1210,	-- Shadowgem
+								-- #endif
+							}),
 						}),
 						-- #if ANYCLASSIC
 						o(105569, {	-- Silver Vein (The Barrens/Hillsbrad Foothills - Horde only)
@@ -5458,12 +5538,38 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							learnedAt = 275,
 							-- #endif
 							maps = { SILITHUS },
+							sym = gather({
+								10620,	-- Thorium Ore
+								108298,	-- Thorium Ore Nugget
+								12365,	-- Dense Stone
+								12363,	-- Arcane Crystal
+								-- #if BEFORE TBC
+								12800,	-- Azerothian Diamond
+								12361,	-- Blue Sapphire
+								12364,	-- Huge Emerald
+								12799,	-- Large Opal
+								7910,	-- Star Ruby
+								-- #endif
+							}),
 						}),
 						o(123848, {	-- Ooze Covered Thorium Vein
 							-- #if BEFORE 6.0.0
 							learnedAt = 245,
 							-- #endif
 							coord = { 50.0, 81.2, UNGORO_CRATER },	-- The Slithering Scar
+							sym = gather({
+								10620,	-- Thorium Ore
+								108298,	-- Thorium Ore Nugget
+								12365,	-- Dense Stone
+								12363,	-- Arcane Crystal
+								-- #if BEFORE TBC
+								12800,	-- Azerothian Diamond
+								12361,	-- Blue Sapphire
+								12364,	-- Huge Emerald
+								12799,	-- Large Opal
+								7910,	-- Star Ruby
+								-- #endif
+							}),
 						}),
 						o(175404, {	-- Rich Thorium Vein
 							-- #if BEFORE 6.0.0
@@ -5482,6 +5588,19 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								EASTERN_PLAGUELANDS,
 								-- #endif
 							},
+							sym = gather({
+								10620,	-- Thorium Ore
+								108298,	-- Thorium Ore Nugget
+								12365,	-- Dense Stone
+								12363,	-- Arcane Crystal
+								-- #if BEFORE TBC
+								12800,	-- Azerothian Diamond
+								12361,	-- Blue Sapphire
+								12364,	-- Huge Emerald
+								12799,	-- Large Opal
+								7910,	-- Star Ruby
+								-- #endif
+							}),
 						}),
 						o(324, {	-- Small Thorium Vein
 							-- #if BEFORE 6.0.0
@@ -5501,6 +5620,19 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								WESTERN_PLAGUELANDS,
 								-- #endif
 							},
+							sym = gather({
+								10620,	-- Thorium Ore
+								108298,	-- Thorium Ore Nugget
+								12365,	-- Dense Stone
+								9262,	-- Black Vitriol
+								-- #if BEFORE TBC
+								12800,	-- Azerothian Diamond
+								12361,	-- Blue Sapphire
+								12364,	-- Huge Emerald
+								12799,	-- Large Opal
+								7910,	-- Star Ruby
+								-- #endif
+							}),
 						}),
 						-- #if ANYCLASSIC
 						o(150082, {	-- Small Thorium Vein (Blasted Lands - Horde only)
@@ -5537,6 +5669,16 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								-- #endif
 								WETLANDS,
 							},
+							sym = gather({
+								2771,	-- Tin Ore
+								108295,	-- Tin Ore Nugget
+								2836,	-- Coarse Stone
+								-- #if BEFORE TBC
+								1705,	-- Lesser Moonstone
+								1206,	-- Moss Agate
+								1210,	-- Shadowgem
+								-- #endif
+							}),
 						}),
 						-- #if ANYCLASSIC
 						o(103711, {	-- Tin Vein (The Barrens/Hillsbrad Foothills - Horde only)
@@ -5596,6 +5738,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							learnedAt = 230,
 							-- #endif
 							maps = { SILITHUS },
+							sym = gather(
+								7911,	-- Truesilver Ore
+								108299	-- Truesilver Ore Nugget
+							),
 						}),
 						o(2047, {	-- Truesilver Deposit
 							-- #if BEFORE 6.0.0
@@ -5620,6 +5766,15 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								AZSHARA,
 								-- #endif
 							},
+							sym = gather({
+								7911,	-- Truesilver Ore
+								108299,	-- Truesilver Ore Nugget
+								-- #if BEFORE TBC
+								7909,	-- Aquamarine
+								3864,	-- Citrine
+								7910,	-- Star Ruby
+								-- #endif
+							}),
 						}),
 						-- #if ANYCLASSIC
 						o(150081, {	-- Truesilver Deposit (Blasted Lands - Horde only)
@@ -5666,7 +5821,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								GHOSTLANDS,
 								-- #endif
 							},
-							provider = { "o", 1731 },	-- Copper Vein
 						}),
 						i(11370, {	-- Dark Iron Ore
 							maps_disp = {
@@ -5677,7 +5831,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								SEARING_GORGE,
 								-- #endif
 							},
-							provider = { "o", 165658 },	-- Dark Iron Deposit
 						}),
 						i(2776, {	-- Gold Ore
 							maps_disp = {
@@ -5703,16 +5856,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								STRANGLETHORN_VALE,
 								-- #endif
 							},
-							providers = {
-								{ "o", 1734 },	-- Gold Vein
-								{ "o", 73941 },	-- Ooze Covered Gold Vein
-							},
 						}),
 						i(108296, {	-- Gold Ore Nugget
-							providers = {
-								{ "o", 1734 },	-- Gold Vein
-								{ "o", 73941 },	-- Ooze Covered Gold Vein
-							},
 							timeline = { ADDED_6_0_2 },
 							groups = {
 								i(2776),	-- Gold Ore
@@ -5736,10 +5881,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								THOUSAND_NEEDLES,
 								-- #endif
 							},
-							provider = { "o", 1735 },	-- Iron Deposit
 						}),
 						i(108297, {	-- Iron Ore Nugget
-							provider = { "o", 1735 },	-- Iron Deposit
 							timeline = { ADDED_6_0_2 },
 							groups = {
 								i(2772),	-- Iron Ore
@@ -5752,10 +5895,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								-- #if BEFORE CATA
 								SILITHUS,
 								-- #endif
-							},
-							providers = {
-								{ "o", 181069 },	-- Large Obsidian Chunk
-								{ "o", 181068 },	-- Small Obsidian Chunk
 							},
 						})),
 						i(3858, {	-- Mithril Ore
@@ -5773,10 +5912,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								AZSHARA,
 								-- #endif
 							},
-							provider = { "o", 2040 },	-- Mithril Deposit
 						}),
 						i(108300, {	-- Mithril Ore Nugget
-							provider = { "o", 2040 },	-- Mithril Deposit
 							timeline = { ADDED_6_0_2 },
 							groups = {
 								i(3858),	-- Mithril Ore
@@ -5808,16 +5945,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								WESTERN_PLAGUELANDS,
 								-- #endif
 							},
-							providers = {
-								{ "o", 73940 },	-- Ooze Covered Silver Vein
-								{ "o", 1733 },	-- Silver Vein
-							},
 						}),
 						i(108294, {	-- Silver Ore Nugget
-							providers = {
-								{ "o", 73940 },	-- Ooze Covered Silver Vein
-								{ "o", 1733 },	-- Silver Vein
-							},
 							timeline = { ADDED_6_0_2 },
 							groups = {
 								i(2775),	-- Silver Ore
@@ -5830,10 +5959,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								-- #if BEFORE CATA
 								SILITHUS,
 								-- #endif
-							},
-							providers = {
-								{ "o", 181069 },	-- Large Obsidian Chunk
-								{ "o", 181068 },	-- Small Obsidian Chunk
 							},
 						})),
 						i(10620, {	-- Thorium Ore
@@ -5856,10 +5981,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								-- #if BEFORE CATA
 								{ "o", 180215 },	-- Hakkari Thorium Vein
 								-- #endif
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
 							},
 						}),
 						i(108298, {	-- Thorium Ore Nugget
@@ -5867,10 +5988,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								-- #if BEFORE CATA
 								{ "o", 180215 },	-- Hakkari Thorium Vein
 								-- #endif
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
 							},
 							timeline = { ADDED_6_0_2 },
 							groups = {
@@ -5890,10 +6007,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								-- #endif
 								WETLANDS,
 							},
-							provider = { "o", 1732 },	-- Tin Vein
 						}),
 						i(108295, {	-- Tin Ore Nugget
-							provider = { "o", 1732 },	-- Tin Vein
 							timeline = { ADDED_6_0_2 },
 							groups = {
 								i(2771),	-- Tin Ore
@@ -5920,16 +6035,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								AZSHARA,
 								-- #endif
 							},
-							providers = {
-								{ "o", 123309 },	-- Ooze Covered Truesilver Deposit
-								{ "o", 2047 },	-- Truesilver Deposit
-							},
 						}),
 						i(108299, {	-- Truesilver Ore Nugget
-							providers = {
-								{ "o", 123309 },	-- Ooze Covered Truesilver Deposit
-								{ "o", 2047 },	-- Truesilver Deposit
-							},
 							timeline = { ADDED_6_0_2 },
 							groups = {
 								i(7911),	-- Truesilver Ore
@@ -5951,7 +6058,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								-- #endif
 								WETLANDS,
 							},
-							provider = { "o", 1732 },	-- Tin Vein
 						}),
 						i(12365, {	-- Dense Stone
 							maps_disp = {
@@ -5973,10 +6079,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								-- #if BEFORE CATA
 								{ "o", 180215 },	-- Hakkari Thorium Vein
 								-- #endif
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
 							},
 						}),
 						i(2838, {	-- Heavy Stone
@@ -5997,7 +6099,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								THOUSAND_NEEDLES,
 								-- #endif
 							},
-							provider = { "o", 1735 },	-- Iron Deposit
 						}),
 						i(2835, {	-- Rough Stone
 							maps_disp = {
@@ -6023,7 +6124,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								GHOSTLANDS,
 								-- #endif
 							},
-							provider = { "o", 1731 },	-- Copper Vein
 						}),
 						i(7912, {	-- Solid Stone
 							maps_disp = {
@@ -6041,7 +6141,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								ZULGURUB,
 								-- #endif
 							},
-							provider = { "o", 2040 },	-- Mithril Deposit
 						}),
 						-- ____________________________________________
 						--
@@ -6078,17 +6177,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								-- #else
 								{ "o", 324 },	-- Small Thorium Vein
 								-- #endif
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
 							},
 						}),
 						i(9262, {	-- Black Vitriol
 							description = "This gem is most reliably obtained from mining veins, although the droprate is 1%.",
-							providers = {
-								{ "o", 2040 },	-- Mithril Deposit
-								{ "o", 324 },	-- Small Thorium Vein
-							},
 						}),
 						i(11382, {	-- Blood of the Mountain
 							maps_disp = {
@@ -6099,7 +6191,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								SEARING_GORGE,
 								-- #endif
 							},
-							provider = { "o", 165658 },	-- Dark Iron Deposit
 						}),
 						i(8150, {	-- Deeprock Salt
 							description = "Can drop from any highlevel earth elemental and construct creatures, and miners can get additional yield from mining the corpse.",
@@ -6139,12 +6230,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								AZSHARA,
 								-- #endif
 							},
-							-- #if BEFORE TBC
-							providers = {
-								{ "o", 2040 },	-- Mithril Deposit
-								{ "o", 2047 },	-- Truesilver Deposit
-							},
-							-- #endif
 						}),
 						i(12800, {	-- Azerothian Diamond
 							maps_disp = {
@@ -6165,10 +6250,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							-- #if BEFORE TBC
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
 							},
 							-- #endif
 						}),
@@ -6191,10 +6272,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							-- #if BEFORE TBC
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
 							},
 							-- #endif
 						}),
@@ -6221,14 +6298,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								STRANGLETHORN_VALE,
 								-- #endif
 							},
-							-- #if BEFORE TBC
-							providers = {
-								{ "o", 1735 },	-- Iron Deposit
-								{ "o", 2040 },	-- Mithril Deposit
-								{ "o", 1734 },	-- Gold Vein
-								{ "o", 2047 },	-- Truesilver Deposit
-							},
-							-- #endif
 						}),
 						i(12364, {	-- Huge Emerald
 							maps_disp = {
@@ -6249,10 +6318,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							-- #if BEFORE TBC
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
 							},
 							-- #endif
 						}),
@@ -6274,12 +6339,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								THOUSAND_NEEDLES,
 								-- #endif
 							},
-							-- #if BEFORE TBC
-							providers = {
-								{ "o", 1735 },	-- Iron Deposit
-								{ "o", 1734 },	-- Gold Vein
-							},
-							-- #endif
 						}),
 						i(12799, {	-- Large Opal
 							maps_disp = {
@@ -6300,10 +6359,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							-- #if BEFORE TBC
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
 							},
 							-- #endif
 						}),
@@ -6332,14 +6387,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								THOUSAND_NEEDLES,
 								-- #endif
 							},
-							-- #if BEFORE TBC
-							providers = {
-								{ "o", 1732 },	-- Tin Vein
-								{ "o", 1735 },	-- Iron Deposit
-								{ "o", 1733 },	-- Silver Vein
-								{ "o", 1734 },	-- Gold Vein
-							},
-							-- #endif
 						}),
 						i(774, {	-- Malachite
 							maps_disp = {
@@ -6354,9 +6401,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								WESTFALL,
 								THE_BARRENS,
 							},
-							-- #if BEFORE TBC
-							provider = { "o", 1731 },	-- Copper Vein
-							-- #endif
 						}),
 						i(1206, {	-- Moss Agate
 							maps_disp = {
@@ -6372,12 +6416,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								-- #endif
 								WETLANDS,
 							},
-							-- #if BEFORE TBC
-							providers = {
-								{ "o", 1732 },	-- Tin Vein
-								{ "o", 1733 },	-- Silver Vein
-							},
-							-- #endif
 						}),
 						i(1210, {	-- Shadowgem
 							maps_disp = {
@@ -6405,13 +6443,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								-- #endif
 								WETLANDS,
 							},
-							-- #if BEFORE TBC
-							providers = {
-								{ "o", 1731 },	-- Copper Vein
-								{ "o", 1732 },	-- Tin Vein
-								{ "o", 1733 },	-- Silver Vein
-							},
-							-- #endif
 						}),
 						i(7910, {	-- Star Ruby
 							maps_disp = {
@@ -6436,13 +6467,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							},
 							-- #if BEFORE TBC
 							providers = {
-								{ "o", 2040 },	-- Mithril Deposit
 								{ "o", 180215 },	-- Hakkari Thorium Vein
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
-								{ "o", 2047 },	-- Truesilver Deposit
 							},
 							-- #endif
 						}),
@@ -6459,9 +6484,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								WESTFALL,
 								THE_BARRENS,
 							},
-							-- #if BEFORE TBC
-							provider = { "o", 1731 },	-- Copper Vein
-							-- #endif
 						}),
 					})
 				),
