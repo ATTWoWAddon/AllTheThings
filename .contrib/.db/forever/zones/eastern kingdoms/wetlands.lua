@@ -1202,6 +1202,22 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 			}),
 		}),
 		n(RARES, {
+			n(211965, {	-- Carrodin
+				coords = {
+					{ 46.4, 64.4, MAP.WETLANDS },
+					{ 46.4, 65.0, MAP.WETLANDS },
+					{ 46.8, 63.4, MAP.WETLANDS },
+					{ 47.2, 64.8, MAP.WETLANDS },
+					{ 47.2, 65.6, MAP.WETLANDS },
+					{ 47.4, 63.8, MAP.WETLANDS },
+					{ 47.6, 64.0, MAP.WETLANDS },
+					{ 47.6, 64.8, MAP.WETLANDS },
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				groups = {
+					i(282642),	-- Feather-Stitched Moccasins
+				},
+			}),
 			n(1037, {	-- Dragonmaw Battlemaster
 				coords = {
 					{ 42.8, 43.8, MAP.WETLANDS },
