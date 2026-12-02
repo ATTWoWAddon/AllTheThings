@@ -3392,6 +3392,39 @@ do
 	});
 end
 
+-- Gathering
+-- A node lists what it gives with `sym = gather(itemID, ...)`, and gatheredItems() gives each item in a list the
+-- matching hidden SymSelector, so the item's popout lists those nodes under "Also Available From".
+-- These selectors use their own range (above any SymSelector key's), so adding gathered items never shifts the IDs
+-- of the named SymSelectors in the compiled data.
+local GATHER_SELECTOR_OFFSET = 1000000
+--- Returns the hidden SymSelector ID of a gathered item.
+---@param itemID integer # Gathered item ID.
+---@return integer # Unique selector ID for that item.
+GatherSelector = function(itemID)
+	return GATHER_SELECTOR_OFFSET + itemID
+end
+--- Returns the sym of a gathering node which gives the given items.
+---@param ... integer # Item IDs the node gives.
+---@return ATTSymCommand[] # Symlink selecting each item's gathering selector.
+gather = function(...)
+	local cmd = { "select", "symselector" }
+	for n=1,select("#", ...) do
+		cmd[#cmd + 1] = GatherSelector((select(n, ...)))
+	end
+	return { cmd }
+end
+--- Gives each item in the list its gathering selector, so nodes using gather() select it.
+---@generic T: table
+---@param t T # List of gathered items.
+---@return T # The same list.
+gatheredItems = function(t)
+	for _,o in ipairs(t) do
+		if o.itemID then o.symselector = GatherSelector(o.itemID) end
+	end
+	return t
+end
+
 -- Temporary function to force Items to use the Misc filter so that they do not get turned into Recipes by the Parser
 -- until the 'guessing' logic is eventually relegated when Prof DB's are sufficient
 --- Forces an item to use the Misc filter to prevent parser recipe conversion.

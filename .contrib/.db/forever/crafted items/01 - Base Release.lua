@@ -1330,10 +1330,12 @@ root(ROOTS.Craftables, {
 					MAP.STRATHOLME,
 					MAP.WESTERN_PLAGUELANDS,
 				},
+				sym = gather(8836),	-- Arthas' Tears
 			}),
 			o(176642, {	-- Arthas' Tears (Felwood)
 				learnedAt = 220,
 				maps = { MAP.FELWOOD },
+				sym = gather(8836),	-- Arthas' Tears
 			}),
 			o(176589, {	-- Black Lotus
 				description = "Black Lotus is a rare spawn, and can spawn in place of other herbs.",
@@ -1344,10 +1346,12 @@ root(ROOTS.Craftables, {
 					MAP.EASTERN_PLAGUELANDS,
 					MAP.WINTERSPRING,
 				},
+				sym = gather(13468),	-- Black Lotus
 			}),
 			o(142143, {	-- Blindweed
 				maps = { MAP.SWAMP_OF_SORROWS },
 				learnedAt = 235,
+				sym = gather(8839),	-- Blindweed
 			}),
 			o(1621, {	-- Briarthorn
 				learnedAt = 70,
@@ -1361,6 +1365,10 @@ root(ROOTS.Craftables, {
 					MAP.REDRIDGE_MOUNTAINS,
 					MAP.SILVERPINE_FOREST,
 				},
+				sym = gather(
+					2450,	-- Briarthorn
+					2452	-- Swiftthistle
+				),
 			}),
 			o(3729, {	-- Briarthorn (The Barrens)
 				-- Note: This node get replaced by o(1621) at an unknown point between MOP and TWW.
@@ -1368,6 +1376,10 @@ root(ROOTS.Craftables, {
 				maps = {
 					MAP.THE_BARRENS,
 				},
+				sym = gather(
+					2450,	-- Briarthorn
+					2452	-- Swiftthistle
+				),
 			}),
 			o(1622, {	-- Bruiseweed
 				learnedAt = 100,
@@ -1380,6 +1392,7 @@ root(ROOTS.Craftables, {
 					MAP.THOUSAND_NEEDLES,
 					MAP.WETLANDS,
 				},
+				sym = gather(2453),	-- Bruiseweed
 			}),
 			o(3730, {	-- Bruiseweed (The Barrens/Stonetalon Mountains)
 				-- Note: This node get replaced by o(1622) at an unknown point between MOP and TWW.
@@ -1387,10 +1400,12 @@ root(ROOTS.Craftables, {
 				maps = {
 					MAP.THE_BARRENS,
 				},
+				sym = gather(2453),	-- Bruiseweed
 			}),
 			o(2044, {	-- Dragon's Teeth [CATA+] / Wintersbite
 				maps = { MAP.ALTERAC_MOUNTAINS },
 				learnedAt = 195,
+				sym = gather(3819),	-- Dragon's Teeth [CATA+] / Wintersbite
 			}),
 			o(176584, {	-- Dreamfoil
 				learnedAt = 270,
@@ -1402,10 +1417,12 @@ root(ROOTS.Craftables, {
 					MAP.UNGORO_CRATER,
 					MAP.WESTERN_PLAGUELANDS,
 				},
+				sym = gather(13463),	-- Dreamfoil
 			}),
 			o(176693, {	-- Dreamfoil (Felwood)
 				learnedAt = 270,
 				maps = { MAP.FELWOOD },
+				sym = gather(13463),	-- Dreamfoil
 			}),
 			o(1619, {	-- Earthroot
 				learnedAt = 15,
@@ -1421,11 +1438,13 @@ root(ROOTS.Craftables, {
 					MAP.DARKSHORE,
 					MAP.REDRIDGE_MOUNTAINS,
 				},
+				sym = gather(2449),	-- Earthroot
 			}),
 			o(3726, {	-- Earthroot (The Barrens)
 				-- Note: This node get replaced by o(1619) at an unknown point between MOP and TWW.
 				maps = { MAP.THE_BARRENS },
 				learnedAt = 15,
+				sym = gather(2449),	-- Earthroot
 			}),
 			o(2042, {	-- Fadeleaf
 				learnedAt = 160,
@@ -1435,6 +1454,7 @@ root(ROOTS.Craftables, {
 					MAP.DUSTWALLOW_MARSH,
 					MAP.STRANGLETHORN_VALE,
 				},
+				sym = gather(3818),	-- Fadeleaf
 			}),
 			o(2866, {	-- Firebloom
 				learnedAt = 205,
@@ -1444,6 +1464,7 @@ root(ROOTS.Craftables, {
 					MAP.TANARIS,
 					MAP.BLASTED_LANDS,
 				},
+				sym = gather(4625),	-- Firebloom
 			}),
 			o(142144, {	-- Ghost Mushroom
 				coords = {
@@ -1452,6 +1473,7 @@ root(ROOTS.Craftables, {
 					{ 57.0, 81.0, MAP.THE_HINTERLANDS },
 				},
 				learnedAt = 245,
+				sym = gather(8845),	-- Ghost Mushroom
 			}),
 			o(176583, {	-- Golden Sansam
 				learnedAt = 260,
@@ -1464,10 +1486,12 @@ root(ROOTS.Craftables, {
 					MAP.FERALAS,
 					MAP.THE_HINTERLANDS,
 				},
+				sym = gather(13464),	-- Golden Sansam
 			}),
 			o(176638, {	-- Golden Sansam (Felwood)
 				learnedAt = 260,
 				maps = { MAP.FELWOOD },
+				sym = gather(13464),	-- Golden Sansam
 			}),
 			o(2046, {	-- Goldthorn
 				learnedAt = 170,
@@ -1480,6 +1504,7 @@ root(ROOTS.Craftables, {
 					MAP.STRANGLETHORN_VALE,
 					MAP.SWAMP_OF_SORROWS,
 				},
+				sym = gather(3821),	-- Goldthorn
 			}),
 			o(1628, {	-- Grave Moss
 				coords = {
@@ -1488,6 +1513,7 @@ root(ROOTS.Craftables, {
 					{ 80.0, 71.0, MAP.DUSKWOOD },
 				},
 				learnedAt = 120,
+				sym = gather(3369),	-- Grave Moss
 			}),
 			o(142145, {	-- Gromsblood
 				coords = {
@@ -1496,14 +1522,17 @@ root(ROOTS.Craftables, {
 					{ 50.0, 80.0, MAP.DESOLACE },
 				},
 				learnedAt = 250,
+				sym = gather(8846),	-- Gromsblood
 			}),
 			o(176637, {	-- Gromsblood (Felwood)
 				learnedAt = 250,
 				maps = { MAP.FELWOOD },
+				sym = gather(8846),	-- Gromsblood
 			}),
 			o(176588, {	-- Icecap
 				learnedAt = 290,
 				maps = { MAP.WINTERSPRING },
+				sym = gather(13467),	-- Icecap
 			}),
 			o(2043, {	-- Khadgar's Whisker
 				learnedAt = 185,
@@ -1517,6 +1546,7 @@ root(ROOTS.Craftables, {
 					MAP.STRANGLETHORN_VALE,
 					MAP.SWAMP_OF_SORROWS,
 				},
+				sym = gather(3358),	-- Khadgar's Whisker
 			}),
 			o(1624, {	-- Kingsblood
 				learnedAt = 125,
@@ -1535,6 +1565,7 @@ root(ROOTS.Craftables, {
 					MAP.SWAMP_OF_SORROWS,
 					MAP.THOUSAND_NEEDLES,
 				},
+				sym = gather(3356),	-- Kingsblood
 			}),
 			o(2041, {	-- Liferoot
 				learnedAt = 150,
@@ -1551,6 +1582,7 @@ root(ROOTS.Craftables, {
 					MAP.SWAMP_OF_SORROWS,
 					MAP.WESTERN_PLAGUELANDS,
 				},
+				sym = gather(3357),	-- Liferoot
 			}),
 			o(1620, {	-- Mageroyal
 				learnedAt = 50,
@@ -1564,6 +1596,10 @@ root(ROOTS.Craftables, {
 					MAP.ASHENVALE,
 					MAP.REDRIDGE_MOUNTAINS,
 				},
+				sym = gather(
+					785,	-- Mageroyal
+					2452	-- Swiftthistle
+				),
 			}),
 			o(3727, {	-- Mageroyal (The Barrens)
 				-- Note: This node get replaced by o(1620) at an unknown point between MOP and TWW.
@@ -1571,6 +1607,10 @@ root(ROOTS.Craftables, {
 				maps = {
 					MAP.THE_BARRENS,
 				},
+				sym = gather(
+					785,	-- Mageroyal
+					2452	-- Swiftthistle
+				),
 			}),
 			o(176586, {	-- Mountain Silversage
 				learnedAt = 280,
@@ -1582,10 +1622,12 @@ root(ROOTS.Craftables, {
 					MAP.UNGORO_CRATER,
 					MAP.WINTERSPRING,
 				},
+				sym = gather(13465),	-- Mountain Silversage
 			}),
 			o(176640, {	-- Mountain Silversage (Felwood)
 				learnedAt = 280,
 				maps = { MAP.FELWOOD },
+				sym = gather(13465),	-- Mountain Silversage
 			}),
 			o(1618, {	-- Peacebloom
 				maps = {
@@ -1600,12 +1642,14 @@ root(ROOTS.Craftables, {
 					MAP.TIRISFAL_GLADES,
 					MAP.WESTFALL,
 				},
+				sym = gather(2447),	-- Peacebloom
 			}),
 			o(3724, {	-- Peacebloom (The Barrens)
 				-- Note: This node get replaced by o(1618) at an unknown point between MOP and TWW.
 				maps = {
 					MAP.THE_BARRENS,
 				},
+				sym = gather(2447),	-- Peacebloom
 			}),
 			o(142140, {	-- Purple Lotus
 				maps = {
@@ -1616,6 +1660,10 @@ root(ROOTS.Craftables, {
 					MAP.THE_HINTERLANDS,
 				},
 				learnedAt = 210,
+				sym = gather(
+					8831,	-- Purple Lotus
+					8153	-- Wildvine
+				),
 			}),
 			o(1617, {	-- Silverleaf
 				maps = {
@@ -1630,12 +1678,14 @@ root(ROOTS.Craftables, {
 					MAP.TIRISFAL_GLADES,
 					MAP.WESTFALL,
 				},
+				sym = gather(765),	-- Silverleaf
 			}),
 			o(3725, {	-- Silverleaf (The Barrens)
 				-- Note: This node get replaced by o(1617) at an unknown point between MOP and TWW.
 				maps = {
 					MAP.THE_BARRENS,
 				},
+				sym = gather(765),	-- Silverleaf
 			}),
 			o(176587, {	-- Sorrowmoss [CATA+] / Plaguebloom
 				learnedAt = 285,
@@ -1643,10 +1693,12 @@ root(ROOTS.Craftables, {
 					MAP.EASTERN_PLAGUELANDS,
 					MAP.WESTERN_PLAGUELANDS,
 				},
+				sym = gather(13466),	-- Sorrowmoss [CATA+] / Plaguebloom
 			}),
 			o(176641, {	-- Plaguebloom (Felwood)
 				learnedAt = 285,
 				maps = { MAP.FELWOOD },
+				sym = gather(13466),	-- Sorrowmoss [CATA+] / Plaguebloom
 			}),
 			o(2045, {	-- Stranglekelp
 				learnedAt = 85,
@@ -1665,6 +1717,7 @@ root(ROOTS.Craftables, {
 					MAP.STRANGLETHORN_VALE,
 					MAP.THE_BARRENS,
 				},
+				sym = gather(3820),	-- Stranglekelp
 			}),
 			o(142142, {	-- Sungrass
 				learnedAt = 230,
@@ -1677,10 +1730,12 @@ root(ROOTS.Craftables, {
 					MAP.WESTERN_PLAGUELANDS,
 					MAP.EASTERN_PLAGUELANDS,
 				},
+				sym = gather(8838),	-- Sungrass
 			}),
 			o(176636, {	-- Sungrass (Felwood)
 				learnedAt = 230,
 				maps = { MAP.FELWOOD },
+				sym = gather(8838),	-- Sungrass
 			}),
 			o(1623, {	-- Wild Steelbloom
 				learnedAt = 115,
@@ -1691,6 +1746,7 @@ root(ROOTS.Craftables, {
 					MAP.STONETALON_MOUNTAINS,
 					MAP.WETLANDS,
 				},
+				sym = gather(3355),	-- Wild Steelbloom
 			}),
 			o(656160, {	-- Wilted Peacebloom
 				maps = {
@@ -1702,15 +1758,11 @@ root(ROOTS.Craftables, {
 					MAP.TIRISFAL_GLADES,
 				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = gather(2447),	-- Peacebloom
 			}),
 		}),
-		{	-- Herbs:
-			i(8836, {	-- Arthas' Tears
-				providers = {
-					{ "o", 142141 },	-- Arthas' Tears (Scourge)
-					{ "o", 176642 },	-- Arthas' Tears (Felwood)
-				},
-			}),
+		gatheredItems({	-- Herbs:
+			i(8836),	-- Arthas' Tears
 			i(13468, {	-- Black Lotus
 				maps_disp = {
 					MAP.SILITHUS,
@@ -1718,16 +1770,12 @@ root(ROOTS.Craftables, {
 					MAP.EASTERN_PLAGUELANDS,
 					MAP.WINTERSPRING,
 				},
-				providers = {
-					{ "o", 176589 },	-- Black Lotus
-					{ "o", 253069 },	-- Blacker Lotus
-				},
+				provider = { "o", 253069 },	-- Blacker Lotus
 			}),
 			i(8839, {	-- Blindweed
 				maps_disp = {
 					MAP.SWAMP_OF_SORROWS,
 				},
-				provider = { "o", 142143 },	-- Blindweed
 			}),
 			i(2450, {	-- Briarthorn
 				maps_disp = {
@@ -1741,10 +1789,6 @@ root(ROOTS.Craftables, {
 					MAP.SILVERPINE_FOREST,
 					MAP.THE_BARRENS,
 				},
-				providers = {
-					{ "o", 1621 },	-- Briarthorn
-					{ "o", 3729 },	-- Briarthorn (The Barrens)
-				},
 			}),
 			i(2453, {	-- Bruiseweed
 				maps_disp = {
@@ -1756,16 +1800,11 @@ root(ROOTS.Craftables, {
 					MAP.THOUSAND_NEEDLES,
 					MAP.WETLANDS,
 				},
-				providers = {
-					{ "o", 1622 },	-- Bruiseweed
-					{ "o", 3730 },	-- Bruiseweed (The Barrens/Stonetalon Mountains)
-				},
 			}),
 			i(3819, {	-- Dragon's Teeth [CATA+] / Wintersbite
 				maps_disp = {
 					MAP.ALTERAC_MOUNTAINS,
 				},
-				provider = { "o", 2044 },	-- Dragon's Teeth [CATA+] / Wintersbite
 			}),
 			i(13463, {	-- Dreamfoil
 				maps_disp = {
@@ -1778,11 +1817,7 @@ root(ROOTS.Craftables, {
 					MAP.WESTERN_PLAGUELANDS,
 					MAP.ZULGURUB,
 				},
-				providers = {
-					{ "o", 176584 },	-- Dreamfoil
-					{ "o", 176693 },	-- Dreamfoil (Felwood)
-					{ "o", 180168 },	-- Dreamfoil (Zul'Gurub)
-				},
+				provider = { "o", 180168 },	-- Dreamfoil (Zul'Gurub)
 			}),
 			i(2449, {	-- Earthroot
 				maps_disp = {
@@ -1798,10 +1833,6 @@ root(ROOTS.Craftables, {
 					MAP.REDRIDGE_MOUNTAINS,
 					MAP.THE_BARRENS,
 				},
-				providers = {
-					{ "o", 1619 },	-- Earthroot
-					{ "o", 3726 },	-- Earthroot (The Barrens)
-				},
 			}),
 			i(3818, {	-- Fadeleaf
 				maps_disp = {
@@ -1810,7 +1841,6 @@ root(ROOTS.Craftables, {
 					MAP.DUSTWALLOW_MARSH,
 					MAP.STRANGLETHORN_VALE,
 				},
-				provider = { "o", 2042 },	-- Fadeleaf
 			}),
 			i(4625, {	-- Firebloom
 				maps_disp = {
@@ -1819,13 +1849,11 @@ root(ROOTS.Craftables, {
 					MAP.TANARIS,
 					MAP.BLASTED_LANDS,
 				},
-				provider = { "o", 2866 },	-- Firebloom
 			}),
 			i(8845, {	-- Ghost Mushroom
 				maps_disp = {
 					MAP.THE_HINTERLANDS,
 				},
-				provider = { "o", 142144 },	-- Ghost Mushroom
 			}),
 			i(13464, {	-- Golden Sansam
 				maps_disp = {
@@ -1839,11 +1867,7 @@ root(ROOTS.Craftables, {
 					MAP.THE_HINTERLANDS,
 					MAP.ZULGURUB,
 				},
-				providers = {
-					{ "o", 176583 },	-- Golden Sansam
-					{ "o", 176638 },	-- Golden Sansam (Felwood)
-					{ "o", 180167 },	-- Golden Sansam (Zul'Gurub)
-				},
+				provider = { "o", 180167 },	-- Golden Sansam (Zul'Gurub)
 			}),
 			i(3821, {	-- Goldthorn
 				maps_disp = {
@@ -1855,14 +1879,12 @@ root(ROOTS.Craftables, {
 					MAP.STRANGLETHORN_VALE,
 					MAP.SWAMP_OF_SORROWS,
 				},
-				provider = { "o", 2046 },	-- Goldthorn
 			}),
 			i(3369, {	-- Grave Moss
 				maps_disp = {
 					MAP.DESOLACE,
 					MAP.DUSKWOOD,
 				},
-				provider = { "o", 1628 },	-- Grave Moss
 			}),
 			i(8846, {	-- Gromsblood
 				maps_disp = {
@@ -1870,14 +1892,9 @@ root(ROOTS.Craftables, {
 					MAP.BLASTED_LANDS,
 					MAP.DESOLACE,
 				},
-				providers = {
-					{ "o", 142145 },	-- Gromsblood
-					{ "o", 176637 },	-- Gromsblood
-				},
 			}),
 			i(13467, {	-- Icecap
 				maps_disp = { MAP.WINTERSPRING },
-				provider = { "o", 176588 },	-- Icecap
 			}),
 			i(3358, {	-- Khadgar's Whisker
 				maps_disp = {
@@ -1890,7 +1907,6 @@ root(ROOTS.Craftables, {
 					MAP.STRANGLETHORN_VALE,
 					MAP.SWAMP_OF_SORROWS,
 				},
-				provider = { "o", 2043 },	-- Khadgar's Whisker
 			}),
 			i(3356, {	-- Kingsblood
 				maps_disp = {
@@ -1908,7 +1924,6 @@ root(ROOTS.Craftables, {
 					MAP.SWAMP_OF_SORROWS,
 					MAP.THOUSAND_NEEDLES,
 				},
-				provider = { "o", 1624 },	-- Kingsblood
 			}),
 			i(3357, {	-- Liferoot
 				maps_disp = {
@@ -1924,7 +1939,6 @@ root(ROOTS.Craftables, {
 					MAP.SWAMP_OF_SORROWS,
 					MAP.WESTERN_PLAGUELANDS,
 				},
-				provider = { "o", 2041 },	-- Liferoot
 			}),
 			i(785, {	-- Mageroyal
 				maps_disp = {
@@ -1936,10 +1950,6 @@ root(ROOTS.Craftables, {
 					MAP.WETLANDS,
 					MAP.ASHENVALE,
 					MAP.REDRIDGE_MOUNTAINS,
-				},
-				providers = {
-					{ "o", 1620 },	-- Mageroyal
-					{ "o", 3727 },	-- Mageroyal (The Barrens)
 				},
 			}),
 			i(13465, {	-- Mountain Silversage
@@ -1953,11 +1963,7 @@ root(ROOTS.Craftables, {
 					MAP.UNGORO_CRATER,
 					MAP.WINTERSPRING,
 				},
-				providers = {
-					{ "o", 176586 },	-- Mountain Silversage
-					{ "o", 176640 },	-- Mountain Silversage (Felwood)
-					{ "o", 180166 },	-- Mountain Silversage (Zul'Gurub)
-				},
+				provider = { "o", 180166 },	-- Mountain Silversage (Zul'Gurub)
 			}),
 			i(2447, {	-- Peacebloom
 				maps_disp = {
@@ -1972,11 +1978,6 @@ root(ROOTS.Craftables, {
 					MAP.TIRISFAL_GLADES,
 					MAP.WESTFALL,
 				},
-				providers = {
-					{ "o", 1618 },	-- Peacebloom
-					{ "o", 3724 },	-- Peacebloom (The Barrens)
-					{ "o", 656160 },	-- Wilted Peacebloom
-				},
 			}),
 			i(8831, {	-- Purple Lotus
 				maps_disp = {
@@ -1987,10 +1988,7 @@ root(ROOTS.Craftables, {
 					MAP.THE_HINTERLANDS,
 					MAP.ZULGURUB,
 				},
-				providers = {
-					{ "o", 142140 },	-- Purple Lotus
-					{ "o", 180165 },	-- Purple Lotus (Zul'Gurub)
-				},
+				provider = { "o", 180165 },	-- Purple Lotus (Zul'Gurub)
 			}),
 			i(765, {	-- Silverleaf
 				maps_disp = {
@@ -2005,20 +2003,12 @@ root(ROOTS.Craftables, {
 					MAP.TIRISFAL_GLADES,
 					MAP.WESTFALL,
 				},
-				providers = {
-					{ "o", 1617 },	-- Silverleaf
-					{ "o", 3725 },	-- Silverleaf (The Barrens)
-				},
 			}),
 			i(13466, {	-- Sorrowmoss [CATA+] / Plaguebloom
 				maps_disp = {
 					MAP.EASTERN_PLAGUELANDS,
 					MAP.FELWOOD,
 					MAP.WESTERN_PLAGUELANDS,
-				},
-				providers = {
-					{ "o", 176587 },	-- Sorrowmoss [CATA+] / Plaguebloom
-					{ "o", 176641 },	-- Plaguebloom (Felwood)
 				},
 			}),
 			i(3820, {	-- Stranglekelp
@@ -2037,7 +2027,6 @@ root(ROOTS.Craftables, {
 					MAP.STRANGLETHORN_VALE,
 					MAP.THE_BARRENS,
 				},
-				provider = { "o", 2045 },	-- Stranglekelp
 			}),
 			i(8838, {	-- Sungrass
 				maps_disp = {
@@ -2049,11 +2038,7 @@ root(ROOTS.Craftables, {
 					MAP.WESTERN_PLAGUELANDS,
 					MAP.EASTERN_PLAGUELANDS,
 				},
-				providers = {
-					{ "o", 142142 },	-- Sungrass
-					{ "o", 176636 },	-- Sungrass (Felwood)
-					{ "o", 180164 },	-- Sungrass (Zul'Gurub)
-				},
+				provider = { "o", 180164 },	-- Sungrass (Zul'Gurub)
 			}),
 			i(2452, {	-- Swiftthistle
 				maps_disp = {
@@ -2070,12 +2055,6 @@ root(ROOTS.Craftables, {
 					MAP.REDRIDGE_MOUNTAINS,
 					MAP.THE_BARRENS,
 				},
-				providers = {
-					{ "o", 1621 },	-- Briarthorn
-					{ "o", 1620 },	-- Mageroyal
-					{ "o", 3729 },	-- Briarthorn (The Barrens)
-					{ "o", 3727 },	-- Mageroyal (The Barrens)
-				},
 			}),
 			i(3355, {	-- Wild Steelbloom
 				maps_disp = {
@@ -2085,12 +2064,9 @@ root(ROOTS.Craftables, {
 					MAP.STONETALON_MOUNTAINS,
 					MAP.WETLANDS,
 				},
-				provider = { "o", 1623 },	-- Wild Steelbloom
 			}),
-			i(8153, {	-- Wildvine
-				provider = { "o", 142140 },	-- Purple Lotus
-			}),
-		})),
+			i(8153),	-- Wildvine
+		}))),
 		filter(MISC, {
 			i(11020, {	-- Evergreen Pouch
 				cost = {
