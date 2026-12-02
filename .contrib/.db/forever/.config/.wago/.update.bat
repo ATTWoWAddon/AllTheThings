@@ -19,7 +19,7 @@ call "%SHARED%" download CriteriaTree
 call "%SHARED%" downloadrenamed Holiday Holidays
 @REM call "%SHARED%" download HouseDecor
 call "%SHARED%" download Item
-call "%SHARED%" downloadcleaned ItemBonus
+call "%SHARED%" download ItemBonus
 call "%SHARED%" download ItemEffect
 call "%SHARED%" download ItemModifiedAppearance
 call "%SHARED%" download ItemXItemEffect
