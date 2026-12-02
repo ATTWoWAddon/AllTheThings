@@ -1001,6 +1001,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				sourceQuest = 98477,	-- Unstable Magic
 				qg = 272633,	-- Nuara Tremorhoof
 				coord = { 33.4, 22.6, MAP.MULGORE },
+				maxReputation = { FACTION_FOREVER_EARTHEN_RING, HONORED },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				repeatable = true,

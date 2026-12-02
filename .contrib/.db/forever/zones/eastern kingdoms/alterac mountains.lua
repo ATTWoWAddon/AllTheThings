@@ -595,6 +595,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				sourceQuest = 96603,	-- Unstable Magic
 				qg = 252085,	-- Archmage Celindra
 				coord = { 14.2, 60.0, MAP.ALTERAC_MOUNTAINS },
+				maxReputation = { FACTION_FOREVER_KIRIN_TOR, HONORED },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				repeatable = true,

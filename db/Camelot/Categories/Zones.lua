@@ -5831,7 +5831,7 @@ qo(4,{crs={2969,2970,2971},providers={{"i",4807}}}),
 s(157998,4972,{b=1,f=6,loc=47}),
 s(157999,4973,{b=1,f=5,loc=43})}}),
 q(98476,{awp=16001,coords={
-[1412]={{33.4,22.6}}},lvl=48,qgs={272633},r=1,repeatable=1,sourceQuests={98477},g={
+[1412]={{33.4,22.6}}},lvl=48,maxReputation={2787,9000},qgs={272633},r=1,repeatable=1,sourceQuests={98477},g={
 qo(1,{providers={{"i",274964}}})}}),
 q(99101,{awp=16001,coords={
 [1412]={{46.6,63}}},lvl=4,qgs={3222},qis={286104},r=1,sourceQuests={99081},g={
@@ -11876,7 +11876,7 @@ qo(1,{coords={
 [1416]={{39.2,14.4}}},providers={{"n",2423}}})}}),
 q(98471,{lvl=30,qis={281330},races={95},u=1}),
 q(96602,{awp=16001,coords={
-[1416]={{14.2,60}}},lvl=48,qgs={252085},r=2,repeatable=1,sourceQuests={96603},g={
+[1416]={{14.2,60}}},lvl=48,maxReputation={2740,9000},qgs={252085},r=2,repeatable=1,sourceQuests={96603},g={
 qo(1,{providers={{"i",274964}}})}}),
 q(512,{coords={
 [1424]={{48.2,59.4}}},lvl=26,qgs={2276},r=2,sourceQuests={510},g={
