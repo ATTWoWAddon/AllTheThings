@@ -2966,7 +2966,9 @@ root(ROOTS.TradingPost, bubbleDown({ u = TRADING_POST }, {
 			}),
 		}),
 		Month(DECEMBER, { ADDED_12_1_7, "removed 12.1.7.99999" }, {	-- TODO: Timeline out correctly
-			-- TODO: Filled Traveler's Log reward
+			n(FILLED_TRAVELERS_LOG, {
+				iensemble(249745),	-- Ensemble: The Seafarer's Winter Collection
+			}),
 			filter(MOUNTS, {
 				traderstender(500, i(248994)),	-- Kalu'ak Crest-Horn (MOUNT!)
 				traderstender(500, i(250105)),	-- Whaletested Crest-Horn (MOUNT!)
@@ -2994,7 +2996,6 @@ root(ROOTS.TradingPost, bubbleDown({ u = TRADING_POST }, {
 				traderstender(100, iensemble(257971)),	-- Ensemble: Sorcerer's Azure Garb
 				traderstender(100, iensemble(257978)),	-- Ensemble: Sorcerer's Camo Garb
 				traderstender(600, iensemble(249736)),	-- Ensemble: The Noble's Winter Collection
-				traderstender(600, iensemble(249745)),	-- Ensemble: The Seafarer's Winter Collection
 				traderstender(170, i(248733)),	-- Frozen Dirk of the Ice Queen
 				traderstender(260, i(248827)),	-- Frozen Great Axe of the Frostwolf
 				traderstender(170, i(248812)),	-- Frozen Wand of the Ice Queen
