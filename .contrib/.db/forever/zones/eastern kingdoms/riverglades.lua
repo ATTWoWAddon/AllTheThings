@@ -890,7 +890,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			}),
 			q(93971, {	-- Farholde Scouting Report
 				qs = 263930,	-- Farholde Scouting Report (QS!)
-				-- TODO: Wowhead doesn't show where the Farholde Scouting Report drops yet. Turned in to Krom'rosh (256418) at Rog'mar.
 				races = HORDE_ONLY,
 				lvl = 36,
 				groups = {
@@ -2841,6 +2840,31 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				groups = {
 					i(7088),	-- Pattern: Crimson Silk Robe (RECIPE!)
 					i(21358),	-- Pattern: Soul Pouch (RECIPE!)
+				},
+			}),
+		}),
+		n(ZONE_DROPS, {
+			i(263930, {	-- Farholde Scouting Report (QS!)
+				cr = 257079,	-- Cavalry Scout Alturin
+				coords = {
+					{ 53.6, 57.8, MAP.RIVERGLADES },
+					{ 54.2, 59.0, MAP.RIVERGLADES },
+					{ 55.0, 60.0, MAP.RIVERGLADES },
+					{ 55.0, 61.6, MAP.RIVERGLADES },
+					{ 55.1, 61.0, MAP.RIVERGLADES },
+					{ 55.8, 71.2, MAP.RIVERGLADES },
+					{ 56.2, 72.0, MAP.RIVERGLADES },
+					{ 56.4, 68.8, MAP.RIVERGLADES },
+					{ 56.8, 73.4, MAP.RIVERGLADES },
+					{ 57.1, 66.1, MAP.RIVERGLADES },
+					{ 57.3, 64.9, MAP.RIVERGLADES },
+					{ 57.6, 65.3, MAP.RIVERGLADES },
+					{ 57.8, 75.4, MAP.RIVERGLADES },
+					{ 58.2, 76.0, MAP.RIVERGLADES },
+					{ 58.8, 76.8, MAP.RIVERGLADES },
+					{ 60.0, 78.4, MAP.RIVERGLADES },
+					{ 60.2, 78.8, MAP.RIVERGLADES },
+					{ 61.4, 80.4, MAP.RIVERGLADES },
 				},
 			}),
 		}),

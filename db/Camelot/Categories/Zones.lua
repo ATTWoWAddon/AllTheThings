@@ -17051,7 +17051,10 @@ n(259861,{coords={
 n(6568,{coords={
 [2548]={{77.3,51.3}}},sym={{"select","symselector",103},{"pop"}},g={
 r(8802,{b=1,itemID=7088,learnedAt=170,requireSkill=197,skillID=2948}),
-r(26085,{itemID=21358,learnedAt=215,requireSkill=197,skillID=2948})}})})}}),
+r(26085,{itemID=21358,learnedAt=215,requireSkill=197,skillID=2948})}})}),
+h(-63,{
+i(263930,{b=1,coords={
+[2548]={{53.6,57.8},{54.2,59},{55,60},{55,61.6},{55.1,61},{55.8,71.2},{56.2,72},{56.4,68.8},{56.8,73.4},{57.1,66.1},{57.3,64.9},{57.6,65.3},{57.8,75.4},{58.2,76},{58.8,76.8},{60,78.4},{60.2,78.8},{61.4,80.4}}},crs={257079},lvl=38})})}}),
 m(1427,{icon=236815,lore="Just as Blackrock orcs and their allies dominate Burning Steppes, so Dark Iron dwarves dominate the Searing Gorge. A large population of Dark Iron dwarves, War Golems, and Elementals resides in this dark, mountainous area.\n\nThe climate is very similar to Burning Steppes, as it was the same catastrophe that blackened both: the summoning of Ragnaros. The Searing Gorge is a part of Khaz Modan. Before being shattered by the summoning it was a mountainous region, part of the Redridge Mountains.\n\nLarge mining operations take place in The Cauldron, a giant excavation site forming a huge rift in the middle of the Searing Gorge. The Slag Pit lies within The Cauldron and is an underground mining site rich with multiple types of ore. The mining work is mainly done by slave labor, which consists for the most part of captured enemies.\n\nEver since the Dark Iron dwarves' capital, Thaurissan, was destroyed by the summoning of Ragnaros, they have searched for a landmass to control for their filthy, industrious works. The Searing Gorge was the obvious choice due to a low military presence, scarce population, few settlements, and high vulnerability. The dwarven garrisons were soon overrun by a massive Dark Iron invasion which forced them to retreat to Loch Modan and seal the passage.",g={
 h(-12,{
 ach(774,{
