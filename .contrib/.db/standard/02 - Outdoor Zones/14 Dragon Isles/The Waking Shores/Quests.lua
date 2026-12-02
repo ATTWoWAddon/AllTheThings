@@ -1250,11 +1250,20 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				provider = { "n", 193838 },	-- Vish the Sneak
 				coord = { 76.6, 33.6, THE_WAKING_SHORES },
 				classes = { ROGUE },
+				qi = 198135,	-- Jeb's Supply Pack (QI!)
 				groups = {
-					i(198133),	-- Golden Expedition Compass (QI!)
-					i(198135),	-- Jeb's Supply Pack (QI!)
-					i(198139),	-- Jeb's Underwear
-					i(198134),	-- Shiny Surveyor Scope (QI!)
+					o(378997, {	-- Golden Expedition Compass
+						coord = { 75.8, 33.5, THE_WAKING_SHORES },
+						groups = { i(198133) },	-- Golden Expedition Compass (QI!)
+					}),
+					o(379000, {	-- Jeb's Backup Supply Pack
+						coord = { 76.7, 34.2, THE_WAKING_SHORES },
+						groups = { i(198139) },	-- Jeb's Underwear
+					}),
+					o(378999, {	-- Shiny Surveyors Scope
+						coord = { 76.5, 33.1, THE_WAKING_SHORES },
+						groups = { i(198134) },	-- Shiny Surveyor Scope (QI!)
+					}),
 				},
 			}),
 			q(69965, {	-- Quality Assurance

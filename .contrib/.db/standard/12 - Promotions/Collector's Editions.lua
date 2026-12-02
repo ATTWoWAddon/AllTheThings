@@ -857,7 +857,7 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 			ach(6849),	-- Collector's Edition: Imperial Quilen
 			ach(6848, {	-- Collector's Edition: Lucky Quilen Cub
 				_noautomation = true,	-- its criteria come from the In-Game Shop copy
-				provider = { "i", 85871 },	-- Lucky Quilen Cub
+				provider = { "i", 85871 },	-- Lucky Quilen Cub (PET!)
 			}),
 			i(85870),	-- Imperial Quilen (MOUNT!)
 			i(85871),	-- Lucky Quilen Cub (PET!)

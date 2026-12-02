@@ -43,41 +43,41 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 	-- #if AFTER 5.0.1.15662
 	n(ACHIEVEMENTS, {
 		ach(8917, {	-- Collector's Edition: Dread Hatchling
-			provider = { "i", 109014 },	-- Dread Hatchling
+			provider = { "i", 109014 },	-- Dread Hatchling (PET!)
 			timeline = { ADDED_10_1_0 },
 		}),
 		ach(8916, {	-- Collector's Edition: Dread Raven
-			provider = { "i", 109013 },	-- Dread Raven
+			provider = { "i", 109013 },	-- Dread Raven (MOUNT!)
 			timeline = { ADDED_10_1_0 },
 		}),
 		ach(12230, {	-- Collector's Edition: Gilded Ravasaur
-			provider = { "i", 153540 },	-- Gilded Ravasaur
+			provider = { "i", 153540 },	-- Gilded Ravasaur (MOUNT!)
 			timeline = { ADDED_7_3_5, REMOVED_10_1_0 },	-- Removed 17th April 2023
 			races = HORDE_ONLY,
 		}),
 		ach(10320, {	-- Collector's Edition: Illidari Felstalker
-			provider = { "i", 128425 },	-- Illidari Felstalker
+			provider = { "i", 128425 },	-- Illidari Felstalker (MOUNT!)
 			timeline = { ADDED_9_1_0, REMOVED_10_1_7 },	-- Removed Oct 31, 2023
 		}),
 		ach(6849, {	-- Collector's Edition: Imperial Quilen
-			provider = { "i", 85870 },	-- Imperial Quilen
+			provider = { "i", 85870 },	-- Imperial Quilen (MOUNT!)
 			timeline = { ADDED_8_3_0 },
 		}),
 		ach(6848, {	-- Collector's Edition: Lucky Quilen Cub
-			provider = { "i", 85871 },	-- Lucky Quilen Cub
+			provider = { "i", 85871 },	-- Lucky Quilen Cub (PET!)
 			timeline = { ADDED_8_3_0 },
 		}),
 		ach(10321, {	-- Collector's Edition: Nibbles
-			provider = { "i", 128426 },	-- Nibbles
+			provider = { "i", 128426 },	-- Nibbles (PET!)
 			timeline = { ADDED_9_1_0, REMOVED_10_1_7 },	-- Removed Oct 31, 2023
 		}),
 		ach(12229, {	-- Collector's Edition: Seabraid Stallion
-			provider = { "i", 153539 },	-- Seabraid Stallion
+			provider = { "i", 153539 },	-- Seabraid Stallion (MOUNT!)
 			timeline = { ADDED_7_3_5, REMOVED_10_1_0 },	-- Removed 17th April 2023
 			races = ALLIANCE_ONLY,
 		}),
 		ach(12232, {	-- Collector's Edition: Tottle
-			provider = { "i", 153541 },	-- Tottle
+			provider = { "i", 153541 },	-- Tottle (PET!)
 			timeline = { ADDED_9_1_0, REMOVED_10_1_7 },	-- Removed Sep 17th, 2023
 		}),
 		ach(14283, {	-- Heroic Edition: Ensorcelled Everwyrm
@@ -85,16 +85,16 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		}),
 		ach(17314,	{	-- Heroic Edition: Tangled Dreamweaver
 			-- #if AFTER 11.2.5
-			provider = { "i", 248089 },	-- Tangled Dreamweaver
+			provider = { "i", 248089 },	-- Tangled Dreamweaver (MOUNT!)
 			-- #endif
 			timeline = { ADDED_10_2_0 },
 		}),
 		ach(19029, {	-- Lil' Maggz
-			provider = { "i", 208850 },	-- Lil' Maggz
+			provider = { "i", 208850 },	-- Lil' Maggz (PET!)
 			timeline = { ADDED_10_1_7, REMOVED_10_1_7 },	-- Removed Oct 31, 2023
 		}),
 		ach(19031, {	-- Fyrn
-			provider = { "i", 208446 },	-- Fyrn
+			provider = { "i", 208446 },	-- Fyrn (PET!)
 			timeline = { CREATED_10_2_5, ADDED_11_1_5 },
 		}),
 	}),
