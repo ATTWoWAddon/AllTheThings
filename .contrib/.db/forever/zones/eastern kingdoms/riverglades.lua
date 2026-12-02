@@ -757,6 +757,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95433, {	-- Death to the Executioner
+				sourceQuest = 95432,	-- Rise Up!
 				qg = 260993,	-- Crag'rog
 				coord = { 27.4, 37.0, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
@@ -1624,6 +1625,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 			}),
 			q(95432, {	-- Rise Up!
+				sourceQuest = 95431,	-- Rumblings of Discontent
 				qg = 260993,	-- Crag'rog
 				coord = { 27.4, 37.0, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
