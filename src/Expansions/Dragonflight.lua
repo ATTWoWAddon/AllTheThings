@@ -33,7 +33,7 @@ do
 	app.AddSimpleCollectibleSwap(CLASSNAME, CACHE)
 
 	app.AddEventHandler("OnLoad", function()
-		app.AddDynamicCategoryHeader({ id = "mountmodID", name = "Mount Mods", icon = 975744 });
+		app.AddDynamicCategoryHeader({ id = "mountmodID", name = L.HEADER_NAMES[app.HeaderConstants.MOUNT_MODS] or "Mount Mods", icon = 975744 });
 	end);
 end
 
@@ -102,7 +102,7 @@ do
 		app.SetBatchCached(CACHE, none)
 	end)
 	app.AddEventHandler("OnLoad", function()
-		app.AddDynamicCategoryHeader({ id = "firstcraftID", name = "First Crafts", icon = app.asset("Category_Professions") });
+		app.AddDynamicCategoryHeader({ id = "firstcraftID", name = rawget(L, "FIRST_CRAFTS_CHECKBOX") or "First Crafts", icon = app.asset("Category_Professions") });
 	end);
 end
 
@@ -273,7 +273,7 @@ do
 		app.SetBatchCached(CACHE, none)
 	end)
 	app.AddEventHandler("OnLoad", function()
-		app.AddDynamicCategoryHeader({ id = "professionnodeID", name = "Profession Nodes", icon = app.asset("Category_Professions") });
+		app.AddDynamicCategoryHeader({ id = "professionnodeID", name = rawget(L, "PROFESSION_NODES_CHECKBOX") or "Profession Nodes", icon = app.asset("Category_Professions") });
 	end);
 
 	-- Debug code to get new Profession Nodes for ProfessionNodeDB

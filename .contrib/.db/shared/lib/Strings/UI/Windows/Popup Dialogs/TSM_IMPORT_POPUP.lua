@@ -1,0 +1,9 @@
+createLocalizationString({
+	readable = "Copy this to your TSM Import Group Popup",
+	constant = "TSM_IMPORT_POPUP",
+	export = true,
+	text = {
+		en = "Copy this to your TSM Import Group Popup",
+		cn = "将此内容复制到 TSM 的导入分组弹窗中。",
+	},
+})
