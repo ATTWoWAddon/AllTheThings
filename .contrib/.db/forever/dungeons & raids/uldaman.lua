@@ -506,7 +506,6 @@ instanceroot(239, {	-- Uldaman
 			i(9426),	-- Monolithic Bow
 			i(9383),	-- Obsidian Cleaver
 			i(9431),	-- Papal Fez
-			i(9425),	-- Pendulum of Doom
 			i(9422),	-- Shadowforge Bushmaster
 			i(9432),	-- Skullplate Bracers
 			i(9430),	-- Spaulders of a Lost Age
@@ -533,6 +532,19 @@ instanceroot(239, {	-- Uldaman
 					i(9378),	-- Shovelphlange's Mining Axe
 					i(9375),	-- Expert Goldminer's Helmet
 					i(9382),	-- Tromping Miner's Boots
+				},
+			}),
+		}),
+		n(SPECIAL, {
+			i(9425, {	-- Pendulum of Doom
+				description = "Use the Axe of Inevitable Ruin with the Axe of Lingering Dread in your bags to combine them into this weapon.",
+				cost = {
+					{ "i", 274484, 1 },	-- Axe of Inevitable Ruin
+					{ "i", 274485, 1 },	-- Axe of Lingering Dread
+				},
+				crs = {
+					7228,	-- Ironaya
+					7023,	-- Obsidian Sentinel
 				},
 			}),
 		}),
@@ -597,6 +609,7 @@ instanceroot(239, {	-- Uldaman
 				i(9394),	-- Horned Viking Helmet
 				i(9398),	-- Worn Running Boots
 				i(2459),	-- Swiftness Potion
+				i(7453),	-- Pattern: Swift Boots (RECIPE!)
 			},
 		}),
 		n(6908, {	-- Olaf

@@ -4893,7 +4893,6 @@ s(159357,9429,{f=4,loc=40}),
 s(159354,9426,{f=32}),
 s(159313,9383,{f=22}),
 s(159359,9431,{f=4,loc=40}),
-s(159353,9425,{f=22,spellID=1293881}),
 s(159350,9422,{f=31}),
 s(159360,9432,{f=7,loc=43}),
 s(159358,9430,{f=6,loc=41}),
@@ -4908,6 +4907,8 @@ n(7057,{description="This guy spawns outside of the instance in the cave leading
 s(159309,9378,{f=21}),
 s(159306,9375,{f=5,loc=40}),
 s(159312,9382,{f=5,loc=47})}})}),
+h(-55,{
+s(159353,9425,{cost={{"i",274485,1},{"i",274484,1}},crs={7023,7228},description="Use the Axe of Inevitable Ruin with the Axe of Lingering Dread in your bags to combine them into this weapon.",f=22,spellID=1293881})}),
 h(-56,{
 o(141979,{description="Found in the Hall of the Crafters after you defeat Archaedas. Contains 2-3 items.",modelScale=3,sym={{"select","itemID",8029}}}),
 o(123329,{
@@ -4928,7 +4929,8 @@ s(159330,9400,{f=32})}}),
 n(6907,{r=1,g={
 s(159324,9394,{f=7,loc=40,spellID=22641}),
 s(159328,9398,{f=5,loc=47}),
-i(2459,{f=55,lvl=5,spellID=2379})}}),
+i(2459,{f=55,lvl=5,spellID=2379}),
+r(9208,{itemID=7453,learnedAt=175,requireSkill=165,skillID=2945})}}),
 n(6908,{r=1,g={
 s(159334,9404,{f=8,spellID=12438}),
 s(159333,9403,{f=8}),
