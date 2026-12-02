@@ -17121,8 +17121,6 @@ s(163806,19125,{b=1,f=6,loc=45})}}),
 q(3443,{coords={
 [1427]={{39.1,39}}},lvl=40,qgs={8479},sourceQuests={3442},g={
 qo(1,{crs={5839,5840,5843,5844,5846,8337,8504,8566,8637,15692},providers={{"i",10551}}})}}),
-q(7737,{coords={
-[1427]={{38.8,28.5}}},cost={{"i",18945,4}},lvl=40,maxReputation={59,9000},minReputation={59,3000},qgs={14624},repeatable=1,sourceQuests={7722}}),
 q(93163,{awp=16001,lvl=40,g={
 qo(1,{providers={{"i",257126}}})}}),
 q(7727,{coords={
@@ -17156,12 +17154,6 @@ q(3372,{coords={
 [1427]={{41.2,25.6}}},lvl=40,providers={{"o",148498}},qgs={8417},r=2,sourceQuests={3371},g={
 qo(1,{coords={
 [1427]={{29.2,25.9}}},providers={{"i",10442},{"o",148506}}})}}),
-q(8242,{coords={
-[1427]={{38.8,28.5}}},cost={{"i",3857,1},{"i",4234,10},{"i",18944,2}},lvl=45,maxReputation={59,3000},minReputation={59,0},qgs={14624},repeatable=1,sourceQuests={7722}}),
-q(8241,{coords={
-[1427]={{38.8,28.5}}},cost={{"i",3857,1},{"i",3575,4},{"i",18944,2}},lvl=45,maxReputation={59,3000},minReputation={59,0},qgs={14624},repeatable=1,sourceQuests={7722}}),
-q(7736,{coords={
-[1427]={{38.8,28.5}}},cost={{"i",3857,1},{"i",3356,4},{"i",18944,2}},lvl=45,maxReputation={59,3000},minReputation={59,0},qgs={14624},repeatable=1,sourceQuests={7722}}),
 q(3566,{coords={
 [1427]={{41.2,25.6}}},lvl=40,qgs={8417},r=2,sourceQuests={3372},g={
 qo(1,{coords={

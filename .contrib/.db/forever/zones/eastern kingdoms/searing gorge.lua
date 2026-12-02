@@ -140,6 +140,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 					}),
 				},
 			}),
+			--[[Commented out until confirmed: Master Smith Burninate doesn't offer his Thorium Brotherhood repeatables in Forever yet
 			q(7737, {	-- Gaining Acceptance [Classic] / Gaining Even More Acceptance [Wrath+]
 				sourceQuests = {
 					7722,	-- What the Flux?
@@ -158,6 +159,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 				repeatable = true,
 				lvl = 40,
 			}),
+			--]]
 			q(93163, {	-- Heart of the Obliterator
 				-- TODO: Wowhead doesn't list the quest giver yet.
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -282,6 +284,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 					}),
 				},
 			}),
+			--[[Commented out until confirmed: Master Smith Burninate doesn't offer his Thorium Brotherhood repeatables in Forever yet
 			q(8242, {	-- Restoring Fiery Flux Supplies via Heavy Leather
 				sourceQuest = 7722,	-- What the Flux?
 				qg = 14624,	-- Master Smith Burninate
@@ -324,6 +327,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 				repeatable = true,
 				lvl = 45,
 			}),
+			--]]
 			q(3566, {	-- Rise, Obsidion!
 				sourceQuest = 3372,	-- Release Them
 				qg = 8417,	-- Dying Archaeologist
