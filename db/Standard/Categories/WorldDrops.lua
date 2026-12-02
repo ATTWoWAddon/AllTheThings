@@ -344,7 +344,7 @@ i(14557,{f=53,lvl=24,rwp=70003,spellID=20847,u=2}),
 i(11302,{f=53,lvl=20,spellID=8397})}),
 flt(200,{
 prof(171,{
-r(7935,{awp=80001,itemID=6454,requireSkill=171,skillID=2485}),
+r(7935,{awp=80001,itemID=6454,requireSkill=171}),
 r(3453,{itemID=3832,requireSkill=171,skillID=2485}),
 r(11468,{crs={10162,11583},itemID=9297,requireSkill=171,skillID=2485}),
 r(3450,{itemID=3830,requireSkill=171,skillID=2485}),
@@ -473,7 +473,7 @@ r(12620,{crs={10162,11583},itemID=10608,requireSkill=202,skillID=2506}),
 r(12615,{itemID=10605,requireSkill=202,rwp=20003,skillID=2506,u=2}),
 r(19792,{itemID=16043,requireSkill=202,rwp=20003,skillID=2506,u=2})}),
 prof(129,{
-r(7935,{itemID=6454,requireSkill=171,rwp=80001,skillID=2485,u=2})}),
+r(7935,{itemID=6454,requireSkill=171,rwp=80001,u=2})}),
 prof(755,{awp=20005,g={
 r(25622,{b=1,itemID=20976,requireSkill=755,skillID=2524}),
 r(26909,{itemID=21953,requireSkill=755,skillID=2524}),
@@ -5296,7 +5296,7 @@ r(53993,{awp=30008,itemID=41779,requireSkill=755,rwp=40003,skillID=2522,u=2}),
 r(55395,{awp=30008,itemID=41787,requireSkill=755,skillID=2522})}),
 prof(197,{
 r(59390,{b=1,collectible=false,itemID=43876,requireSkill=197}),
-r(45546,{b=1,itemID=39152,requireSkill=197,skillID=2538}),
+r(45546,{b=1,itemID=39152,requireSkill=197}),
 r(55994,{itemID=42173,requireSkill=197,skillID=2538}),
 r(55998,{itemID=42176,requireSkill=197,skillID=2538}),
 r(55996,{itemID=42175,requireSkill=197,skillID=2538}),
@@ -8187,10 +8187,10 @@ s(65403,116541,{f=27,lvl=37})})}),
 flt(200,{
 i(111364,{lvl=10,rwp=80001,u=2,g={
 r(158741,{collectible=false,rank=9,requireSkill=129,u=2}),
-r(172539,{requireSkill=197,skillID=2535,u=2}),
-r(172541,{learnedAt=50,requireSkill=171,skillID=2480,u=2}),
-r(172542,{learnedAt=75,requireSkill=171,skillID=2480,u=2}),
-r(172540,{requireSkill=171,skillID=2480,u=2})}}),
+r(172539,{learnedAt=600,requireSkill=197,u=2}),
+r(172541,{learnedAt=650,requireSkill=171,u=2}),
+r(172542,{learnedAt=675,requireSkill=171,u=2}),
+r(172540,{learnedAt=700,requireSkill=171,u=2})}}),
 i(111387,{b=1,description="This can drop from any Warlords of Draenor mob if you don't already have it learned.",f=200,lvl=10,requireSkill=185,spellID=160360,g={
 r(158765,{collectible=false,rank=9,requireSkill=185,rwp=80001,u=2}),
 r(264642,{awp=80001,requireSkill=185}),

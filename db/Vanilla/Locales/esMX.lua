@@ -403,6 +403,7 @@ localize(ObjectNames, {
 	[13359] = "Figurilla de gato",
 	[17282] = "Fardo de plantas",
 	[19015] = "Lágrima de Elune cubierta de hollín",
+	[19599] = "Tesoro de El Cubil del Espolón",
 	[19869] = "Escombros de coche cohete",
 	[20985] = "Porquería blanda",
 	[21015] = "Huellas de pezuñas",

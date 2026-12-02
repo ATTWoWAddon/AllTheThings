@@ -155,12 +155,13 @@ s(302524,262840,{awp=120100,description="Available with the purchase of anything
 s(302506,262822,{awp=120100,description="Available with the purchase of anything from the Grassy Dunecloth Transmog Collection on the Blizzard Gear Store between Sept. 28, 2026 (12pm ET) and Oct. 12, 2026 (12pm ET). The code will be emailed and can be redeemed on Battle.net or the launcher.",f=2,loc=46,rwp=120100,u=2}),
 s(302543,262859,{awp=120100,description="Available with the purchase of anything from the Grassy Dunecloth Transmog Collection on the Blizzard Gear Store between Sept. 28, 2026 (12pm ET) and Oct. 12, 2026 (12pm ET). The code will be emailed and can be redeemed on Battle.net or the launcher.",f=2,loc=42,rwp=120100,u=2}),
 de(15144,{awp=120105,description="Obtained through watching Twitch Streamers with Drops enabled for at least 4 hours between October 13th, 10:00 a.m. & November 3rd, 10:00 a.m. PDT.\n\nYour Twitch account has to be connected with your Battle.net Account & you have to redeem the drop on Twitch before receiving it in your in-game collection as gift.",itemID=263294,rwp=120105,spellID=1270362,u=2}),
-s(298517,252715,{awp=120105,description="Available with any purchase from the Blizzard Gear Store between Nov. 16, 2026 (12pm ET) and Nov. 23, 2026 (12pm ET). Then separately available from Nov. 27, 2026 (12pm ET) through Dec. 1, 2026 (12pm ET) in the Black Friday promotion. The code will be emailed and can be redeemed on Battle.net or the launcher.",f=2,loc=40,rwp=120107,u=3}),
+s(298517,252715,{awp=120105,description="Available with any purchase from the Blizzard Gear Store between Nov. 16, 2026 (12pm ET) and Nov. 23, 2026 (12pm ET). Then separately available from Nov. 27, 2026 (12pm ET) through Dec. 1, 2026 (12pm ET) in the Black Friday promotion. The code will be emailed and can be redeemed on Battle.net or the launcher.",f=2,loc=40,rwp=120107,u=2}),
 h(-819,{awp=120105,u=3,g={
 mnt(1311627,{itemID=281526,u=3}),
 p(5173,{itemID=284179,npcID=274350,spellID=1315275,u=3}),
 de(29999,{itemID=285216,spellID=1317813,u=3}),
-toy(284220,{u=3})}})}}),
+toy(284220,{u=3})}}),
+de(15072,{awp=120107,description="Obtained through watching Twitch Streamers with Drops enabled for at least 4 hours between December 1st, 10:00 a.m. & December 29th, 10:00 a.m. PST.\n\nYour Twitch account has to be connected with your Battle.net Account & you have to redeem the drop on Twitch before receiving it in your in-game collection as gift.",itemID=263241,rwp=120107,spellID=1270142})}}),
 h(-519,{awp=100007,rwp=100206,u=2,g={
 mnt(51412,{itemID=49282,lvl=10,rwp=100007,u=2}),
 p(256,{b=1,itemID=54847,npcID=40703,rwp=100100,spellID=75906,u=2}),
@@ -1943,11 +1944,11 @@ mm(205876,{b=1,providers={{"i",206955}},questID=75967,u=3}),
 mm(201790,{b=1,questID=72367,u=3}),
 mm(210536,{b=1,questID=78451,u=3}),
 mnt(1299156,{itemID=276245,u=3})}}),
-h(-781,{awp=120100,rwp=120107,g={
-mnt(1271549,{itemID=264273,lvl=10}),
-mnt(127158,{b=1,itemID=87771,lvl=10}),
-mnt(1244247,{b=1,description="Rewarded from completing the quiz.",itemID=246917}),
-en(272335,{questID=96144,spellID=1290952,tmogSetID=5705,g={
+h(-781,{awp=120100,rwp=120107,u=2,g={
+mnt(1271549,{itemID=264273,lvl=10,u=2}),
+mnt(127158,{b=1,itemID=87771,lvl=10,u=2}),
+mnt(1244247,{b=1,description="Rewarded from completing the quiz.",itemID=246917,u=2}),
+en(272335,{questID=96144,spellID=1290952,tmogSetID=5705,u=2,g={
 s(307929,272326,{f=2,loc=40}),
 s(307934,272331,{f=2,loc=41}),
 s(307931,272328,{f=2,loc=42}),
@@ -1957,5 +1958,5 @@ s(307930,272327,{f=2,loc=47}),
 s(307932,272329,{f=2,loc=44}),
 s(307935,272332,{f=3}),
 s(316222,284862,{f=2,loc=41})}}),
-toy(274967)}})}}))}})
+toy(274967,{u=2})}})}}))}})
 end)

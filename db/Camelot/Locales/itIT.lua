@@ -1296,6 +1296,7 @@ localize(ObjectNames, {
 	[334] = "Reliquia Antica",
 	[375] = "Zucca di Tirisfal",
 	[759] = "Sorgente Sacra",
+	[1165] = "Libri di Gunther",
 	[1166] = "Cassa di Alexston",
 	[1557] = "Tavolo da Pranzo di Lillith",
 	[1560] = "Forziere del Magazzino",

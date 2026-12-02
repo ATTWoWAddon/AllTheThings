@@ -2154,6 +2154,10 @@ localize(ObjectNames, {
 	[181582] = "Ninho de Kaliri",
 	[181597] = "Monte de Terra Silitista",
 	[181598] = "Gêiser Silitista",
+	[181620] = "Caixote Fechado",
+	[181627] = "Cavalete de Armas",
+	[181628] = "Barril Vazio",
+	[181629] = "Cofre Sagrado",
 	[181637] = "Relíquia de Sha'naar",
 	[181638] = "Cartaz de Procura-se",
 	[181643] = "Restos Mortais de Barbapena",
@@ -3379,6 +3383,7 @@ localize(ObjectNames, {
 	[253069] = "Lótus Mais Preto",
 	[307277] = "Velho Garrafão",
 	[307307] = "Barril Quebrado",
+	[307330] = "Maleta do Capitão",
 	[375544] = "Estatueta de Madeira",
 	[100000001] = "Tocha Apagada",
 })

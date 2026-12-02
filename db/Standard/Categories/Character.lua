@@ -135,7 +135,8 @@ mnt(280730,{b=1,itemID=163982,lvl=10}),
 title(379)}}),
 ach(18471,{awp=100105}),
 ach(2358,{awp=30100,c={2},rwp=40003,u=2}),
-ach(16,{rwp=40001,u=2}),
+ach(16,{rwp=40001,u=2,g={
+crit(167,{achID=16,id=2,learnedAt=400,requireSkill=162,u=2})}}),
 ach(2716,{rwp=70003,u=2}),
 ach(558,{awp=30002,rwp=80001,u=2}),
 ach(2336,{awp=30002,g={

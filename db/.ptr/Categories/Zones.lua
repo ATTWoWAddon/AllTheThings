@@ -170580,9 +170580,9 @@ hqt(92757,{coords={
 [2424]={{51.2,44.5}}},description="Dialogue becomes available after the cutscene during 'From Darkness, Light' (90867).",qgs={244578},sourceQuests={90862}})}})}}),
 ah(63713,{awp=120107,type="a",g={
 q(95287,{coords={
-[2393]={{45.4,70.3}}},qgs={235787}}),
+[2393]={{45.4,70.3}}},maps={2339},qgs={235787}}),
 q(95302,{coords={
-[2339]={{30,59.6}}},qgs={260512},sourceQuests={95287}}),
+[2339]={{30,59.6}}},maps={2215},qgs={260512,279616},sourceQuests={95287}}),
 q(95291,{coords={
 [2215]={{75.1,46.1}}},qgs={260511},sourceQuests={95302}}),
 q(95292,{coords={
@@ -170590,7 +170590,7 @@ q(95292,{coords={
 q(95289,{coords={
 [2215]={{75.1,46}}},qgs={260510},sourceQuests={95302}}),
 q(95297,{coords={
-[2215]={{76.3,44.9}}},qgs={260514},sourceQuests={95289,95291,95292}}),
+[2215]={{76.3,44.9}}},maps={2248},qgs={260514},sourceQuests={95289,95291,95292}}),
 q(95298,{coords={
 [2248]={{27.8,68.5}}},qgs={266226},sourceQuests={95297},g={
 o(655555,{coords={
@@ -170617,7 +170617,8 @@ o(631254,{coords={
 i(275915)}})}}),
 q(95307,{coords={
 [2367]={{50.9,61.7}}},qgs={226543},sourceQuests={95306},g={
-de(26200,{itemID=281401,spellID=1311071})}})}}),
+de(26200,{itemID=281401,spellID=1311071}),
+i(288355)}})}}),
 ah(63519,{awp=120105,type="a",g={
 ah(63519.01,{type="crit",g={
 q(95533,{coords={

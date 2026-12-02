@@ -42267,7 +42267,7 @@ ah(63325,{awp=120007,type="a",g={
 q(96410,{coords={
 [2649]={{60.4,10.4}}},qgs={264069},sourceQuests={96233}}),
 q(96831,{coords={
-[2393]={{38.6,59.6},{40.2,72.2},{47.6,80.8},{47.8,51.4},{50.8,73.4}}},description="You can accept this quest from your Adventure Journal after first weekly reset, following the completion of the previous 'Seeking Knowledge' quest.",isBreadcrumb=1,isWeekly=1,nextQuests={96441,96442,96443,96444},qgs={265903},sourceQuests={96410}}),
+[2393]={{38.6,59.6},{40.2,72.2},{47.6,80.8},{47.8,51.4},{50.8,73.4}}},description="You can accept this quest from your Adventure Journal after first weekly reset, following the completion of the previous 'Seeking Knowledge' quest.",isBreadcrumb=1,isWeekly=1,nextQuests={96441,96442,96443,96444,99509},qgs={265903},sourceQuests={96410}}),
 q(96441,{coords={
 [2649]={{60.4,10.4}}},qgs={264069},qis={274576},sourceQuests={96410,96831}}),
 hqt(97139,{coords={
@@ -42277,7 +42277,10 @@ q(96442,{coords={
 q(96443,{coords={
 [2649]={{59.7,10.9}}},qgs={264070},qis={274580,274581,274582,274583,274584,274585},sourceQuests={96442,96831}}),
 q(96444,{coords={
-[2649]={{60.5,11.4}}},qgs={264069},qis={274620,274640},sourceQuests={96443,96831}})}})})}})}}),
+[2649]={{60.5,11.4}}},qgs={264069},qis={274620,274640},sourceQuests={96443,96831}}),
+q(99509,{awp=120107,coords={
+[2649]={{59.7,10.9}}},qgs={264070},qis={288353},sourceQuests={96831}}),
+q(99647,{awp=120107,qss={288355}})}})})}})}}),
 h(-671,{
 h(-765,{rwp=120100,u=2,g={
 h(-12,{awp=120007,u=2,g={

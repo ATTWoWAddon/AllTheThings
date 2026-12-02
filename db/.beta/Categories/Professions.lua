@@ -2020,7 +2020,7 @@ o(525965,{coords={
 [2393]={{49.1,75.8}}},questID=89115,requireSkill=171,g={
 i(238536,{b=1,requireSkill=171,spellID=1225669})}}),
 o(525964,{coords={
-[2536]={{49.1,23.6}}},questID=89116,requireSkill=171,g={
+[2536]={{49.1,23.1}}},questID=89116,requireSkill=171,g={
 i(238537,{b=1,requireSkill=171,spellID=1225669})}}),
 o(525963,{coords={
 [2393]={{47.8,51.8}}},questID=89117,requireSkill=171,g={
