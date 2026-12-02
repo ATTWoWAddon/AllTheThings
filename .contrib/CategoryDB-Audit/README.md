@@ -2,9 +2,16 @@
 
 English reading index for all 855 CategoryDB entries. Each record page rearranges existing inline source comments into locale, condition, and evidence views.
 
+## December 2026 verification
+
+The [December 2 verification report](verification/2026-12-02/README.md) covers
+all 855 IDs. It found 98 IDs in generated ATT databases, 55 in Parser source only,
+and 702 with no observed reference. It also records which localization sources
+could be rechecked, with links to the per-ID results and evidence.
+
 ## Snapshot and limits
 
-The source comments are transcribed from commit **06e4a5fc80** and identify a **2026-10-18** snapshot. This document reorganizes the existing comments; it is not fresh verification, a new query, or a raw API/CSV export.
+The source comments are transcribed from commit **06e4a5fc80** and identify a **2026-10-18** snapshot. The individual record pages organize and preserve those historical comments.
 
 The nine-line build snapshot is retained from the source header. Forever Beta remains separate, Titan Beta retains its source-only label, and the historical source is not a current flavor:
 
