@@ -854,13 +854,18 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			q(93196, {	-- Khan Jehn (Magram)
 				sourceQuest = 93188,	-- Return to Orgrul
 				qg = 253136,	-- Orgrul
-				qi = 257517,	-- Ultimate Necromancy Staff (PQI!)
 				coord = { 35.6, 12.8, MAP.SHENDRALAS },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 35,
 				groups = {
-					objective(1),	-- 0/1 Khan Jehn resurrected
+					objective(1, {	-- 0/1 Khan Jehn resurrected
+						providers = {
+							{ "n", 254357 },	-- Khan Jehn
+							{ "i", 257517 },	-- Ultimate Necromancy Staff
+						},
+						coord = { 73.8, 73.8, MAP.DESOLACE },
+					}),
 					i(271803),	-- Greatstaff of the Necrokhans
 					i(271804),	-- Soulsplatter Mace
 					i(271800),	-- Scavenged Magram Armament
