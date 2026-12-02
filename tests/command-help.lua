@@ -72,6 +72,13 @@ usage, description = GetLocalizedHelp("awp", { "Usage: /att [ awp ]", "Toggles t
 equal(usage, "用法：/att [ awp ]", "Window usage is localized")
 equal(description, "打开/关闭 添加于补丁 窗口。", "Window description is localized")
 
+-- Window definitions map their display name, so the generic help has a localized SettingsName.
+local definitions = read("src/UI/Window Definitions.lua")
+local mappingSource = assert(definitions:match("local LocalizedWindowNames = (%b{})"),
+	"Cannot locate LocalizedWindowNames in src/UI/Window Definitions.lua")
+local mappings = assert(loadChunk("return " .. mappingSource, "LocalizedWindowNames", {}))()
+equal(mappings["Debugger"], "SESSION_HISTORY", "Debugger maps to the Session History window name")
+
 -- Aliases share the same lookup rules.
 usage, description = GetLocalizedHelp("t", { Category = "Usability", "Usage : /att [t|target]", "Allows opening a popout window" })
 equal(usage, "用法：/att [t|target]", "Alias usage is localized")

@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "경매 가격이 상점 판매가보다 얼마나 더 비쌀 수 있는지 입력하세요 (예: 1g 50s 또는 25s)\n(cap) 입력 시 제한이 없어집니다",	-- TODO: verify it.
 		pt = "Digite quanto a mais que o preço do vendedor um leilão pode custar (ex.: 1g 50s ou 25s)\n(cap) remove o limite",	-- TODO: verify it.
 		ru = "Введите, насколько цена лота может превышать цену у торговца (например, 1g 50s или 25s)\n(cap) снимает ограничение",	-- TODO: verify it.
-		cn = "请输入拍卖价格最多可比商人售价高出多少（例如1金50银或25银）\n（输入 cap 取消限制）",
+		cn = "请输入拍卖价格最多可比商人收购价高出多少（例如1金50银或25银）\n（输入 cap 取消限制）",
 		tw = "請輸入拍賣價格最多可比商人售價高出多少（例如 1g 50s 或 25s）\n（輸入 cap 取消限制）",	-- TODO: verify it.
 	},
 })

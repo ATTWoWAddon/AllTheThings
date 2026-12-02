@@ -2987,6 +2987,7 @@ local LocalizedWindowNames = {
 	["Collected Sources"] = "COLLECTED_SOURCES",
 	["Commands"] = "COMMANDS",
 	["Dailies"] = "DAILIES",
+	["Debugger"] = "SESSION_HISTORY",
 	["Exploration"] = "EXPLORATION",
 	["Export"] = "EXPORT",
 	["Factions"] = "FACTIONS",

@@ -4,6 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "The following contains things that may be related or relevant to the content.",
-		cn = "以下内容包含可能与该内容相关或有关的物品。",
+		cn = "以下列出可能与此内容相关的条目。",
 	},
 })

@@ -33,7 +33,7 @@ do
 	app.AddSimpleCollectibleSwap(CLASSNAME, CACHE)
 
 	app.AddEventHandler("OnLoad", function()
-		app.AddDynamicCategoryHeader({ id = "mountmodID", name = rawget(L, "MOUNT_MODS") or "Mount Mods", icon = 975744 });
+		app.AddDynamicCategoryHeader({ id = "mountmodID", name = L.HEADER_NAMES[app.HeaderConstants.MOUNT_MODS] or "Mount Mods", icon = 975744 });
 	end);
 end
 
