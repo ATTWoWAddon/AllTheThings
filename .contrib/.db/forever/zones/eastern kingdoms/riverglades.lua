@@ -449,7 +449,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 						},
 						coord = { 46.9, 49.9, MAP.RIVERGLADES },
 					}),
-					i(280943),	-- Tome of Tremayne Family Blacksmithing Techniques
+					i(280943, {	-- Tome of Tremayne Family Blacksmithing Techniques
+						sym = {
+							{ "select", "itemID",
+								7992,	-- Plans: Blue Glittering Axe
+								3868,	-- Plans: Frost Tiger Blade
+								3873,	-- Plans: Golden Scale Cuirass
+								7975,	-- Plans: Heavy Mithril Pants
+								7976,	-- Plans: Mithril Shield Spike
+								3874,	-- Plans: Polished Steel Boots
+								3869,	-- Plans: Shadow Crescent Axe
+								8029,	-- Plans: Wicked Mithril Blade
+							},
+						},
+					}),
 				},
 			}),
 			q(95603, {	-- Bats in the Belfry
