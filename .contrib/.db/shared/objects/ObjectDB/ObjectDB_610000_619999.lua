@@ -183,6 +183,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "蜂巢",
 		},
 	},
+[612179] = {
+		readable = "Earth Song Splash",
+		model = 378601,
+		text = {
+			en = "Earth Song Splash",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [612242] = {
 		readable = "Twilight Crypts",
 		model = 936419,

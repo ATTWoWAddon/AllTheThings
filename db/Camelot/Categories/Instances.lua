@@ -2873,7 +2873,7 @@ qo(1,{providers={{"i",17703}}}),
 qo(2,{providers={{"i",17702}}})}}),
 q(93404,{awp=16001,coords={
 [2652]={{69.4,71.8}}},lvl=35,qgs={254674},sourceQuests={93594},g={
-qo(1,{providers={{"i",258296}}}),
+qo(1,{description="Loot the vial from the Earth Song Splash, the round water geyser in the eastern part of the pool below Princess Theradras (where Rotgrip swims), under the stone bridge.",providers={{"i",258296},{"o",612179}}}),
 qo(2,{coords={
 [2652]={{69.6,71.8}}},providers={{"n",254674}}}),
 s(307854,272186,{b=1,f=5,loc=43}),
