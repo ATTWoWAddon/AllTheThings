@@ -304,7 +304,14 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/426 Gently Cursed Bone
-						provider = { "i", 254663 },	-- Gently Cursed Bone
+						providers = {
+							{ "i", 254663 },	-- Gently Cursed Bone
+							{ "o", 581734 },	-- Valley Bone
+							{ "o", 581737 },	-- Valley Bone
+							{ "o", 581738 },	-- Valley Bones
+							{ "o", 581739 },	-- Valley Bones
+						},
+						coord = { 35.9, 17.5, MAP.SHENDRALAS },
 						crs = {
 							11561,	-- Undead Ravager
 						},
