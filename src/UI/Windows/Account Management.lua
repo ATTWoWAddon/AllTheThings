@@ -301,6 +301,13 @@ local function SplitString(separator, text)
 	text:gsub('[^'..sep..']+', function(x) res[#res+1] = x end);
 	return res;
 end
+-- Like SplitString, but keeps empty fields so positional data (e.g. a blank realm) stays aligned.
+-- The separator must be a single non-magic character.
+local function SplitStringKeepEmpty(separator, text)
+	local res = {};
+	for x in (text .. separator):gmatch("(.-)" .. separator) do res[#res+1] = x end
+	return res;
+end
 local function TrimString(str)
 	return str and str:gsub("^%s*(.-)%s*$", "%1");
 end
@@ -1592,7 +1599,9 @@ local serializers = setmetatable({
 	-- The main data package containing the simple stuff.
 	Summary = function(character, value)
 		if value ~= nil then return; end	-- We don't want this to try to encode an invalid set of data.
-		return "Summary;" .. (character.battleTag or "TAG") .. ";" .. (character.text or character.name or character.guid)
+		local battleTag = character.battleTag;
+		if not battleTag or battleTag == "" then battleTag = "TAG"; end
+		return "Summary;" .. battleTag .. ";" .. (character.text or character.name or character.guid)
 			.. ";" .. (character.name or character.guid) .. ";" .. (character.realm or "REALM")
 			.. ";" .. (character.factionID or "1").. ";" .. (character.lvl or "1")
 			.. ";" .. (character.classID or "1") .. ";" .. (character.class or "CLASS")
@@ -1741,8 +1750,10 @@ MESSAGE_HANDLERS.rawchar = function(self, sender, content, responses)
 	-- Parse each of the fields.
 	for i=1,fieldCount,1 do
 		local fieldDataString = content[i];
-		local fieldData = SplitString(";", fieldDataString);
-		local fieldName = fieldData[1];
+		local fieldName = fieldDataString:match("^[^;]*");
+		-- Summary is positional, so keep its empty fields (e.g. WoW Forever's blank realm);
+		-- dropping one shifted every later field and put the build in Deaths.
+		local fieldData = fieldName == "Summary" and SplitStringKeepEmpty(";", fieldDataString) or SplitString(";", fieldDataString);
 		tremove(fieldData, 1);
 		-- app.PrintDebug("deserialize",fieldName,"@",fieldDataString:len())
 		-- app.PrintTable(fieldData)
@@ -2658,7 +2669,7 @@ app:CreateWindow("Account Management", {
 		-- Cache the current character's BattleTag.
 		if BNGetInfo then
 			local battleTag = select(2, BNGetInfo());
-			if battleTag then
+			if battleTag and battleTag ~= "" then
 				SilentlyLinkedCharacters[battleTag] = true;
 				CurrentCharacter.battleTag = battleTag;
 			end
