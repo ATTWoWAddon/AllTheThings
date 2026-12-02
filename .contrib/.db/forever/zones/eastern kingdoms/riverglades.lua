@@ -493,6 +493,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(94668, {	-- Bloodmaster's Ring (1/7)
+				sourceQuests = {
+					95424,	-- Might Makes Right
+					95425,	-- Unworthy Champion
+				},
 				qg = 255829,	-- Clugfist
 				coord = { 64.5, 14.8, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
@@ -680,6 +684,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 			}),
 			q(95428, {	-- Clugfist's Decree
+				sourceQuests = {
+					95424,	-- Might Makes Right
+					95425,	-- Unworthy Champion
+				},
 				qg = 255829,	-- Clugfist
 				coord = { 64.5, 14.8, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
