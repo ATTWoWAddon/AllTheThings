@@ -218,16 +218,16 @@ buttonRestore.OnRefresh = function(self) self:SetShown(HasStoredSettings()); end
 buttonRestore:Hide()
 
 -- Preset cards, two rows of four:
---   None    | Core > Ranked > Insane
+--   None    | Core < Ranked < Insane
 --   Account / Solo  | Unique / Completionist
--- The arrows show the progression, the slashes the presets which replace each other.
+-- "<" shows the progression (each preset includes the one before it), the slashes the presets which replace each other.
 local CARD_WIDTH, CARD_HEIGHT, ROW_GAP, CARDS_Y = 148, 112, 12, -40;
 local RowSlots = {
 	{ 4, 168, 330, 492 },	-- None, then the progression with an arrow between each
 	{ 4, 168, 330, 492 },	-- the two pairs with a slash between their cards, in the same columns
 };
 local Joiners = {
-	{ [3] = ">", [4] = ">" },
+	{ [3] = "<", [4] = "<" },
 	{ [2] = "/", [4] = "/" },
 };
 local function CreateJoiner(text, x, y)
