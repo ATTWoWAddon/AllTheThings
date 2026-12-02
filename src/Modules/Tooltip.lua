@@ -1116,7 +1116,10 @@ do
 		if #candidates == 0 then return end
 		local leftOutput, rightOutput, summaryOutput, anyText, anySummary = "", "", "", false, false
 		for _,candidate in ipairs(candidates) do
-			local gate = AnyNameMatches(unitName, candidate.names)
+			-- The client only compares secret values in untainted execution; when this tooltip is drawn from a tainted
+			-- path the comparison errors, so skip the block for this hover (nothing has been added to the tooltip yet).
+			local ok, gate = pcall(AnyNameMatches, unitName, candidate.names)
+			if not ok then app.PrintDebug("SecretUnitTooltip: comparison refused", gate) return end
 			if candidate.left then
 				anyText = true
 				leftOutput = leftOutput .. DisplayFragment(gate, candidate.separator .. candidate.left)
