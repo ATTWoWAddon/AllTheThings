@@ -4,10 +4,10 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Profession Nodes",
-		de = "Spezialisierungsknoten",	-- TODO: verify it.
+		de = "Sammelvorkommen",	-- TODO: verify it.
 		es = "Nodos de profesión",	-- TODO: verify it.
 		mx = "Nodos de profesión",	-- TODO: verify it.
-		fr = "Nœuds de spécialisation",	-- TODO: verify it.
+		fr = "Points de récolte",	-- TODO: verify it.
 		it = "Punti di raccolta",	-- TODO: verify it.
 		pt = "Nós de Profissão",	-- TODO: verify it.
 		ru = "Точки сбора ресурсов",	-- TODO: verify it.
