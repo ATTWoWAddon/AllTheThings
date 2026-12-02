@@ -13,7 +13,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			pt = "Veio de Prata Coberto de Gosma",
 			ru = "Покрытая слизью серебряная жила",
 			-- TODO: cn = "",
-			-- TODO: tw = "",
+			tw = "軟泥覆蓋的銀礦脈",
 		},
 	},
 [73941] = {

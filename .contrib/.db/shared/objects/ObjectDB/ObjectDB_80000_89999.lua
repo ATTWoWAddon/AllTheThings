@@ -64,7 +64,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			pt = "Cofre de Bandaferro",
 			ru = "Сейф Сталекрута",
 			cn = "铁环的保险箱",
-			-- TODO: tw = "",
+			tw = "鐵環的保險箱",
 		},
 	},
 [85563] = {
