@@ -29,6 +29,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 		n(FACTIONS, {
 			faction(2782, {	-- Bolder'ok Clan
 				icon = 237277,	-- Bolder'ok Loincloth
+				description = "Friendly is the highest you can currently reach with the Bolder'ok Clan: every Riverglades quest together only gets you partway into Friendly.",
+				minReputation = { 2782, FRIENDLY },	-- Bolder'ok Clan, Friendly
 				races = HORDE_ONLY,
 			}),
 			faction(2826, {	-- Brotherhood of the Horse

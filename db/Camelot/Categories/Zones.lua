@@ -16338,7 +16338,7 @@ crit(116890,{achID=62354,id=11})}),
 exp(16731,{
 crit(116894,{achID=62354,id=12})})}),
 h(-31,{
-faction(2782,{icon=237277,r=1}),
+faction(2782,{description="Friendly is the highest you can currently reach with the Bolder'ok Clan: every Riverglades quest together only gets you partway into Friendly.",icon=237277,minReputation={2782,3000},r=1}),
 faction(2826,{r=2}),
 faction(2827,{icon=133784})}),
 h(-32,{
