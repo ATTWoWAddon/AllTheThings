@@ -167,7 +167,7 @@ $groups = @{
 		Required = @('.contrib/Standard.lua')
 	}
 	'raw-itemdb' = @{
-		Pathspecs = @(':(glob).contrib/.raw/ItemDB/*.lua', '.contrib/.raw/ItemDB/README.txt')
+		Pathspecs = @(':(glob).contrib/.raw/ItemDB/*.lua', '.contrib/.raw/ItemDB/README.md')
 		Minimum = 1
 	}
 	'forever-database' = @{

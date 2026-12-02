@@ -199,7 +199,7 @@ MiniJSON.cs text eol=crlf
 /.contrib/.db/**/*.py text eol=lf
 
 /.contrib/.raw/ItemDB/*.lua text eol=crlf
-/.contrib/.raw/ItemDB/README.txt text eol=lf
+/.contrib/.raw/ItemDB/README.md text eol=lf
 
 /.contrib/.db/forever/*.lua text eol=lf
 /.contrib/.db/forever/**/*.lua text eol=lf
