@@ -1921,6 +1921,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 36,
 			}),
 			q(95183, {	-- Step One: Rock
+				sourceQuests = {
+					95424,	-- Might Makes Right
+					95425,	-- Unworthy Champion
+				},
 				qg = 263440,	-- Hamur
 				coord = { 67.2, 21.6, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
