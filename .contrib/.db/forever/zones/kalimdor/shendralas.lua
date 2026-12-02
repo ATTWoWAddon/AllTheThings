@@ -149,6 +149,7 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				},
 				qg = 253136,	-- Orgrul
 				coord = { 35.6, 12.0, MAP.SHENDRALAS },
+				maps = { MAP.DESOLACE },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, HONORED },
 				lvl = 35,
 				groups = {
@@ -166,6 +167,9 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 					}),
 					objective(2, {	-- 0/3 Imbued Tears
 						provider = { "i", 254840 },	-- Imbued Tears
+						coord = { 74.8, 68.0, MAP.DESOLACE },
+						cost = { { "i", 254432, 5 } },	-- 5x Carved Centaur Totem
+						cr = 5398,	-- Warug
 					}),
 				},
 			}),
