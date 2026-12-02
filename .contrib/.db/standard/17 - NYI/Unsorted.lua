@@ -95,7 +95,6 @@ root(ROOTS.Unsorted, {
 			i(285224),	-- Baker's Amethyst Bulwark
 			i(285333),	-- Frost Revenant's Reversed Pauldrons
 			i(285334),	-- Embered Reversed Pauldrons
-			i(285335),	-- Ice-Walker's Reversed Pauldrons
 			i(285942),	-- Spirited Tidesage Manse
 			i(285957),	-- Wood Haunter's Bell-Crook
 			i(285958),	-- Frost Revenant's Bell-Crook
@@ -607,8 +606,6 @@ root(ROOTS.Unsorted, {
 		expansion(EXPANSION.MID, patch(0,5), {
 			filter(COSMETIC, {
 				n(ARMOR, {
-					i(270280),	-- Crown of Azure Springflowers
-					i(270286),	-- Crown of Camo Springflowers
 					i(270293),	-- Crown of Crimson Springflowers
 					i(270285),	-- Crown of Deep Springflowers
 					i(270283),	-- Crown of Grassy Springflowers

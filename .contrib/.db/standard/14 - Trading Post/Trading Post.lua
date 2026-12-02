@@ -2983,6 +2983,8 @@ root(ROOTS.TradingPost, bubbleDown({ u = TRADING_POST }, {
 				traderstender(50, i(279429)),	-- Azure Gloomcap
 				traderstender(40, i(274051)),	-- Bandit's Azure Highboot
 				traderstender(40, i(274056)),	-- Bandit's Camo Highboot
+				traderstender(50, i(270280)),	-- Crown of Azure Springflowers
+				traderstender(50, i(270286)),	-- Crown of Camo Springflowers
 				traderstender(30, i(262843)),	-- Camo Dunecloth Belt
 				traderstender(35, i(262825)),	-- Camo Dunecloth Skirt
 				traderstender(35, i(262861)),	-- Camo Dunecloth Vest
