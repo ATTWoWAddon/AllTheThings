@@ -566,6 +566,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(94748, {	-- Break Their Chains
+				sourceQuest = 94744,	-- The Wayward Warrior
 				qg = 258570,	-- Da'grosh
 				coord = { 33.4, 38.0, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
@@ -631,6 +632,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(94745, {	-- Carving a Path [H]
+				sourceQuest = 94744,	-- The Wayward Warrior
 				qg = 258570,	-- Da'grosh
 				coord = { 33.4, 38.0, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
@@ -1663,6 +1665,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95431, {	-- Rumblings of Discontent
+				sourceQuest = 94744,	-- The Wayward Warrior
 				qg = 258570,	-- Da'grosh
 				coord = { 33.4, 38.0, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
