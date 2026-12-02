@@ -927,11 +927,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 					q(95287, {	-- The Coreway Advance
 						qg = 235787,	-- Lor'themar Theron
 						coord = { 45.4, 70.3, MAP.MIDNIGHT.SILVERMOON_CITY },
+						maps = { DORNOGAL },
 					}),
 					q(95302, {	-- To the Core of the Matter
 						sourceQuest = 95287,	-- The Coreway Advance
-						qg = 260512,	-- Arator
+						qgs = {
+							260512,	-- Arator
+							279616,	-- Arator
+						},
 						coord = { 30.0, 59.6, DORNOGAL },
+						maps = { HALLOWFALL },
 					}),
 					q(95291, {	-- Repair and Resist
 						sourceQuest = 95302,	-- To the Core of the Matter
@@ -956,6 +961,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						},
 						qg = 260514,	-- Dagran Thaurissan II
 						coord = { 76.3, 44.9, HALLOWFALL },
+						maps = { ISLE_OF_DORN },
 					}),
 					q(95298, {	-- Access Granted
 						sourceQuest = 95297,	-- Path of the Keeper
@@ -1027,7 +1033,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 95306,	-- Final Thoughts
 						qg = 226543,	-- Dagran Thaurissan II
 						coord = { 50.9, 61.7, VAULT_OF_MEMORY },
-						groups = { i(281401) },	-- Broken Uldaman Statue (DECOR!)
+						groups = {
+							i(281401),	-- Broken Uldaman Statue (DECOR!)
+							i(288355),	-- Runic Archive Orb (QS!)
+						},
 					}),
 				},
 			}),

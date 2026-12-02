@@ -541,6 +541,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 										274620,	-- Singularian Cryocore (QI!)
 									},
 								}),
+								q(99509, {	-- Seeking Knowledge: Archival Logic
+									sourceQuest = 96831,	-- Magister's Summons
+									qg = 264070,	-- Grand Magister Rommath
+									coord = { 59.7, 10.9, 2649 },	-- The Lycaneum, Magister's Terrace
+									timeline = { ADDED_12_1_7 },
+									qi = 288353,	-- Runic Archive Orb (QI!)
+								}),
+								q(99647, {	-- Seeking Knowledge: Coreway Rune Fragment
+									qs = 288355,	-- Runic Archive Orb (QS!)
+									timeline = { ADDED_12_1_7 },
+								}),
 							},
 						}),
 					}),
@@ -555,11 +566,11 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 		timeline = { ADDED_12_0_5 },
 		groups = {
 			n(QUESTS, {
-				q(92589, {isRepeatable = true,}),	-- <DNT> Last Scenario Step Quest, Triggers after completing any Void Strike
-				q(94456, {isRepeatable = true,}),	-- <DNT> Last Scenario Step Quest, Triggers after completing a Void Incursion
-				q(96100, {timeline = { ADDED_12_0_7 }}),	-- Triggered when accepting "Seeking Knowledge: The Omnium Folio' (96410)
-				q(97491, {timeline = { ADDED_12_0_7 }, isRepeatable = true}),	-- <DNT> Early Scenario Steps Quest, Triggers after completing phase 1 of any Void Strike
-				q(97492, {timeline = { ADDED_12_0_7 }, isRepeatable = true}),	-- <DNT> Early Scenario Steps Quest, Triggers after completing phase 1 of Void Incursion
+				q(92589, { isRepeatable = true, }),	-- <DNT> Last Scenario Step Quest, Triggers after completing any Void Strike
+				q(94456, { isRepeatable = true, }),	-- <DNT> Last Scenario Step Quest, Triggers after completing a Void Incursion
+				q(96100, { timeline = { ADDED_12_0_7 } }),	-- Triggered when accepting "Seeking Knowledge: The Omnium Folio' (96410)
+				q(97491, { timeline = { ADDED_12_0_7 }, isRepeatable = true }),	-- <DNT> Early Scenario Steps Quest, Triggers after completing phase 1 of any Void Strike
+				q(97492, { timeline = { ADDED_12_0_7 }, isRepeatable = true }),	-- <DNT> Early Scenario Steps Quest, Triggers after completing phase 1 of Void Incursion
 			}),
 		},
 	}),
