@@ -573,10 +573,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 38,
 				groups = {
 					objective(1, {	-- 0/5 Rog'mar Scout rescued
-						provider = { "n", 272737 },	-- Rog'mar Scout rescued
-					}),
-					objective(2, {	-- 0/5 Twilight Key
-						provider = { "i", 265821 },	-- Twilight Key
+						providers = {
+							{ "n", 257450 },	-- Rog'mar Scout
+							{ "i", 265821 },	-- Twilight Key
+							{ "o", 618568 },	-- Twilight Cage
+						},
 						cr = 256799,	-- Twilight Champion
 					}),
 				},
@@ -1509,10 +1510,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				lvl = 38,
 				groups = {
 					objective(1, {	-- 0/5 Farholde Scouts rescued
-						provider = { "n", 272737 },	-- Farholde Scouts rescued
-					}),
-					objective(2, {	-- 0/5 Twilight Key
-						provider = { "i", 265821 },	-- Twilight Key
+						providers = {
+							-- TODO: captive scout NPC ID
+							{ "i", 265821 },	-- Twilight Key
+							{ "o", 620625 },	-- Twilight Cage
+						},
 						cr = 256799,	-- Twilight Champion
 					}),
 				},

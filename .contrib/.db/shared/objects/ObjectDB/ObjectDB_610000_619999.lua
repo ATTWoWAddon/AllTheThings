@@ -2633,6 +2633,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "遺棄的望遠鏡",
 		},
 	},
+[618568] = {
+		readable = "Twilight Cage",
+		model = 200937,
+		text = {
+			en = "Twilight Cage",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [618569] = {
 		readable = "Tattered Page",
 		model = 3152067,
