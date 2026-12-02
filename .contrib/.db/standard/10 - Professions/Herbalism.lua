@@ -44,6 +44,1208 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			}),
 		},
 	}),
+	expansion(EXPANSION.CLASSIC, {
+		n(GATHERING_HEADER, {
+			o(142141, {	-- Arthas' Tears (Scourge)
+				-- #if BEFORE 6.0.0
+				learnedAt = 220,
+				-- #endif
+				maps = {
+					EASTERN_PLAGUELANDS,
+					RAZORFEN_DOWNS,
+					STRATHOLME,
+					WESTERN_PLAGUELANDS,
+				},
+				timeline = { REMOVED_4_0_3 },
+				sym = gather(8836),	-- Arthas' Tears
+			}),
+			o(176642, {	-- Arthas' Tears (Felwood)
+				-- #if BEFORE 6.0.0
+				learnedAt = 220,
+				-- #endif
+				maps = { FELWOOD },
+				timeline = { REMOVED_4_0_3 },
+				sym = gather(8836),	-- Arthas' Tears
+			}),
+			o(176589, {	-- Black Lotus
+				-- #if NOT ANYCLASSIC
+				description = "Black Lotus is a rare spawn, and can spawn in place of other herbs.",
+				-- #else
+				description = "Black Lotus is a rare spawn, and can spawn in place of other herbs. Please let us know in the ATT discord if the listed zones does not reflect the current spawn locations.",
+				-- #endif
+				-- #if BEFORE 8.0.0
+				learnedAt = 300,
+				-- #endif
+				maps = {
+					SILITHUS,
+					-- #if BEFORE WRATH
+					BURNING_STEPPES,
+					EASTERN_PLAGUELANDS,
+					WINTERSPRING,
+					-- #elseif WRATH
+					BURNING_STEPPES,
+					WINTERSPRING,
+					-- #elseif MOP
+					BURNING_STEPPES,
+					EASTERN_PLAGUELANDS,
+					WINTERSPRING,
+					-- #endif
+					-- #if AFTER WRATH
+					BLASTED_LANDS,
+					-- #endif
+				},
+				sym = gather(13468),	-- Black Lotus
+			}),
+			o(253069, {	-- Blacker Lotus
+				description = "Blacker Lotus is a special node at the given coords which can take days to respawn. This location also has a group of un-gatherable Black Lotuses.",
+				coord = { 74.8, 54.5, EASTERN_PLAGUELANDS },	-- Light's Hope Chapel
+				-- #if BEFORE 8.0.0
+				learnedAt = 300,
+				-- #endif
+				timeline = { ADDED_7_0_3 },
+				sym = gather(13468),	-- Black Lotus
+			}),
+			o(142143, {	-- Blindweed
+				-- #if AFTER CATA
+				coords = {
+					{ 75.3, 46.2, FERALAS },	-- Wildwind Lake
+					{ 72.1, 52.85, FERALAS },	-- Lower Wilds
+					{ 64.9, 58.1, FERALAS },	-- Darkmist Ruins
+					{ 62.9, 51.5, FERALAS },	-- Verdantis River
+					{ 49.35, 23.2, FERALAS },	-- The Twin Colossals
+					{ 46.65, 18.9, FERALAS },	-- The Twin Colossals
+					{ 48.05, 13.3, FERALAS },	-- Southwestern Jademir Lake
+					{ 52.8, 13.9, FERALAS },	-- Southeastern Jademir Lake
+					{ 53.5, 7.5, FERALAS },	-- Northeastern Jademir Lake
+					{ 49.2, 5.9, FERALAS },	-- Northwestern Jademir Lake
+				},
+				-- #else
+				maps = { SWAMP_OF_SORROWS },
+				-- #endif
+				-- #if BEFORE 6.0.0
+				learnedAt = 235,
+				-- #endif
+				sym = gather(
+					8839,	-- Blindweed
+					108336	-- Blindweed Stem
+				),
+			}),
+			o(1621, {	-- Briarthorn
+				-- #if BEFORE 6.0.0
+				learnedAt = 70,
+				-- #endif
+				maps = {
+					DARKSHORE,
+					DUSKWOOD,
+					HILLSBRAD_FOOTHILLS,
+					STONETALON_MOUNTAINS,
+					WETLANDS,
+					-- #if AFTER CATA
+					AZSHARA,
+					NORTHERN_BARRENS,
+					-- #else
+					ASHENVALE,
+					REDRIDGE_MOUNTAINS,
+					SILVERPINE_FOREST,
+					-- #endif
+				},
+				sym = gather(
+					2450,	-- Briarthorn
+					108320,	-- Briarthorn Bramble
+					2452,	-- Swiftthistle
+					108321	-- Swiftthistle Leaf
+				),
+			}),
+			-- #if ANYCLASSIC
+			o(3729, {	-- Briarthorn (The Barrens)
+				-- Note: This node get replaced by o(1621) at an unknown point between MOP and TWW.
+				-- #if BEFORE 6.0.0
+				learnedAt = 70,
+				-- #endif
+				maps = {
+					-- #if AFTER CATA
+					NORTHERN_BARRENS,
+					-- #else
+					THE_BARRENS
+					-- #endif
+				},
+				-- #if ANYCLASSIC
+				sym = gather(
+					2450,	-- Briarthorn
+					108320,	-- Briarthorn Bramble
+					2452,	-- Swiftthistle
+					108321	-- Swiftthistle Leaf
+				),
+				-- #endif
+			}),
+			-- #endif
+			o(1622, {	-- Bruiseweed
+				-- #if BEFORE 6.0.0
+				learnedAt = 100,
+				-- #endif
+				maps = {
+					ASHENVALE,
+					DUSKWOOD,
+					HILLSBRAD_FOOTHILLS,
+					STONETALON_MOUNTAINS,
+					-- #if AFTER CATA
+					NORTHERN_STRANGLETHORN,
+					-- #else
+					REDRIDGE_MOUNTAINS,
+					THOUSAND_NEEDLES,
+					WETLANDS,
+					-- #endif
+				},
+				sym = gather(
+					2453,	-- Bruiseweed
+					108322	-- Bruiseweed Stem
+				),
+			}),
+			-- #if ANYCLASSIC
+			o(3730, {	-- Bruiseweed (The Barrens/Stonetalon Mountains)
+				-- Note: This node get replaced by o(1622) at an unknown point between MOP and TWW.
+				-- #if BEFORE 6.0.0
+				learnedAt = 100,
+				-- #endif
+				maps = {
+					-- #if AFTER CATA
+					NORTHERN_BARRENS,
+					STONETALON_MOUNTAINS,
+					-- #else
+					THE_BARRENS
+					-- #endif
+				},
+				-- #if ANYCLASSIC
+				sym = gather(
+					2453,	-- Bruiseweed
+					108322	-- Bruiseweed Stem
+				),
+				-- #endif
+			}),
+			-- #endif
+			o(2044, {	-- Dragon's Teeth [CATA+] / Wintersbite
+				-- #if AFTER CATA
+				coord = { 33.5, 52.7, BADLANDS },	-- Scar of the Worldbreaker
+				-- #else
+				maps = { ALTERAC_MOUNTAINS },
+				-- #endif
+				-- #if BEFORE 6.0.0
+				learnedAt = 195,
+				-- #endif
+				sym = gather(
+					3819,	-- Dragon's Teeth [CATA+] / Wintersbite
+					108329	-- Dragon's Teeth Stem
+				),
+			}),
+			o(176584, {	-- Dreamfoil
+				-- #if BEFORE 6.0.0
+				learnedAt = 270,
+				-- #endif
+				maps = {
+					BURNING_STEPPES,
+					SILITHUS,
+					-- #if AFTER CATA
+					BLASTED_LANDS,
+					FELWOOD,
+					-- #else
+					AZSHARA,
+					EASTERN_PLAGUELANDS,
+					UNGORO_CRATER,
+					WESTERN_PLAGUELANDS,
+					-- #endif
+				},
+				sym = gather(
+					13463,	-- Dreamfoil
+					108339	-- Dreamfoil Blade
+				),
+			}),
+			o(176693, {	-- Dreamfoil (Felwood)
+				-- #if BEFORE 6.0.0
+				learnedAt = 270,
+				-- #endif
+				maps = { FELWOOD },
+				timeline = { REMOVED_4_0_3 },
+				-- #if BEFORE CATA
+				sym = gather(13463),	-- Dreamfoil
+				-- #endif
+			}),
+			o(1619, {	-- Earthroot
+				-- #if BEFORE 6.0.0
+				learnedAt = 15,
+				-- #endif
+				maps = {
+					DUN_MOROGH,
+					DUROTAR,
+					ELWYNN_FOREST,
+					MULGORE,
+					SILVERPINE_FOREST,
+					TELDRASSIL,
+					TIRISFAL_GLADES,
+					WESTFALL,
+					-- #if BEFORE CATA
+					DARKSHORE,
+					REDRIDGE_MOUNTAINS,
+					-- #endif
+				},
+				sym = gather(
+					2449,	-- Earthroot
+					108319	-- Earthroot Stem
+				),
+			}),
+			-- #if ANYCLASSIC
+			o(3726, {	-- Earthroot (The Barrens)
+				-- Note: This node get replaced by o(1619) at an unknown point between MOP and TWW.
+				-- #if AFTER CATA
+				coords = {
+					{ 65.8, 13.5, NORTHERN_BARRENS },
+					{ 67.0, 23.2, NORTHERN_BARRENS },
+					{ 66.7, 52.5, NORTHERN_BARRENS },
+				},
+				-- #else
+				maps = { THE_BARRENS },
+				-- #endif
+				-- #if BEFORE 6.0.0
+				learnedAt = 15,
+				-- #endif
+				-- #if ANYCLASSIC
+				sym = gather(
+					2449,	-- Earthroot
+					108319	-- Earthroot Stem
+				),
+				-- #endif
+			}),
+			-- #endif
+			o(2042, {	-- Fadeleaf
+				-- #if BEFORE 6.0.0
+				learnedAt = 160,
+				-- #endif
+				maps = {
+					-- #if AFTER CATA
+					FERALAS,
+					THE_CAPE_OF_STRANGLETHORN,
+					WESTERN_PLAGUELANDS,
+					-- #else
+					ALTERAC_MOUNTAINS,
+					ARATHI_HIGHLANDS,
+					DUSTWALLOW_MARSH,
+					STRANGLETHORN_VALE,
+					-- #endif
+				},
+				sym = gather(
+					3818,	-- Fadeleaf
+					108328	-- Fadeleaf Petal
+				),
+			}),
+			o(2866, {	-- Firebloom
+				-- #if BEFORE 6.0.0
+				learnedAt = 205,
+				-- #endif
+				maps = {
+					BADLANDS,
+					SEARING_GORGE,
+					TANARIS,
+					-- #if AFTER CATA
+					BURNING_STEPPES,
+					-- #else
+					BLASTED_LANDS,
+					-- #endif
+				},
+				sym = gather(
+					4625,	-- Firebloom
+					108332	-- Firebloom Petal
+				),
+			}),
+			o(206085, {	-- Frozen Herb (Hillsbrad Foothills)
+				coord = { 47.0, 26.0, HILLSBRAD_FOOTHILLS },	-- Alterac Mountains
+				description = "Found all over Alterac Mountains",
+				-- #if BEFORE 6.0.0
+				learnedAt = 125,
+				-- #endif
+				timeline = { ADDED_4_0_3 },
+				-- #if AFTER CATA
+				sym = gather(
+					2450,	-- Briarthorn
+					108320,	-- Briarthorn Bramble
+					2453,	-- Bruiseweed
+					108322,	-- Bruiseweed Stem
+					785,	-- Mageroyal
+					108318	-- Mageroyal Petal
+				),
+				-- #endif
+			}),
+			o(142144, {	-- Ghost Mushroom
+				coords = {
+					-- #if AFTER CATA
+					{ 64.3, 16.3, UNGORO_CRATER },	-- Fungal Rock
+					-- #else
+					{ 58.0, 41.2, THE_HINTERLANDS },
+					{ 55.8, 68.1, THE_HINTERLANDS },
+					{ 57.0, 81.0, THE_HINTERLANDS },
+					-- #endif
+					-- #if AFTER TBC
+					{ 74.4, 92.2, ZANGARMARSH },	-- Funggor Cavern
+					{ 17.25, 9.2, ZANGARMARSH },	-- Ango'rosh Stronghold cave
+					-- #endif
+				},
+				-- #if BEFORE 6.0.0
+				learnedAt = 245,
+				-- #endif
+				sym = gather(
+					8845,	-- Ghost Mushroom
+					108337	-- Ghost Mushroom Cap
+				),
+			}),
+			o(176583, {	-- Golden Sansam
+				-- #if BEFORE 6.0.0
+				learnedAt = 260,
+				-- #endif
+				maps = {
+					SILITHUS,
+					UNGORO_CRATER,
+					-- #if AFTER CATA
+					BADLANDS,
+					FELWOOD,
+					SWAMP_OF_SORROWS,
+					-- #else
+					AZSHARA,
+					BURNING_STEPPES,
+					EASTERN_PLAGUELANDS,
+					FERALAS,
+					THE_HINTERLANDS,
+					-- #endif
+				},
+				sym = gather(
+					13464,	-- Golden Sansam
+					108340	-- Golden Sansam Leaf
+				),
+			}),
+			o(176638, {	-- Golden Sansam (Felwood)
+				-- #if BEFORE 6.0.0
+				learnedAt = 260,
+				-- #endif
+				maps = { FELWOOD },
+				timeline = { REMOVED_4_0_3 },
+				-- #if BEFORE CATA
+				sym = gather(13464),	-- Golden Sansam
+				-- #endif
+			}),
+			o(2046, {	-- Goldthorn
+				-- #if BEFORE 6.0.0
+				learnedAt = 170,
+				-- #endif
+				maps = {
+					ARATHI_HIGHLANDS,
+					DUSTWALLOW_MARSH,
+					FERALAS,
+					THE_HINTERLANDS,
+					-- #if AFTER CATA
+					SOUTHERN_BARRENS,
+					THE_CAPE_OF_STRANGLETHORN,
+					-- #else
+					ALTERAC_MOUNTAINS,
+					STRANGLETHORN_VALE,
+					SWAMP_OF_SORROWS,
+					-- #endif
+				},
+				sym = gather(
+					3821,	-- Goldthorn
+					108331	-- Goldthorn Bramble
+				),
+			}),
+			o(1628, {	-- Grave Moss
+				coords = {
+					{ 20.0, 40.0, DUSKWOOD },	-- Raven Hill Cemetery
+					-- #if BEFORE CATA
+					{ 50.0, 58.0, DESOLACE },
+					{ 80.0, 71.0, DUSKWOOD },
+					-- #endif
+				},
+				-- #if BEFORE 6.0.0
+				learnedAt = 120,
+				-- #endif
+				sym = gather(
+					3369,	-- Grave Moss
+					108327	-- Grave Moss Leaf
+				),
+			}),
+			o(142145, {	-- Gromsblood
+				coords = {
+					{ 84.1, 71.65, ASHENVALE },	-- Felfire Hill
+					{ 53.5, 46.5, BLASTED_LANDS },
+					{ 50.0, 80.0, DESOLACE },
+				},
+				-- #if AFTER CATA
+				maps = { FELWOOD },
+				-- #endif
+				-- #if BEFORE 6.0.0
+				learnedAt = 250,
+				-- #endif
+				sym = gather(
+					8846,	-- Gromsblood
+					108338	-- Gromsblood Leaf
+				),
+			}),
+			o(176637, {	-- Gromsblood (Felwood)
+				-- #if BEFORE 6.0.0
+				learnedAt = 250,
+				-- #endif
+				maps = { FELWOOD },
+				timeline = { REMOVED_4_0_3 },
+				-- #if BEFORE CATA
+				sym = gather(8846),	-- Gromsblood
+				-- #endif
+			}),
+			o(176588, {	-- Icecap
+				-- #if BEFORE 6.0.0
+				learnedAt = 290,
+				-- #endif
+				maps = { WINTERSPRING },
+				sym = gather(
+					13467,	-- Icecap
+					108343	-- Icecap Petal
+				),
+			}),
+			o(2043, {	-- Khadgar's Whisker
+				-- #if BEFORE 6.0.0
+				learnedAt = 185,
+				-- #endif
+				maps = {
+					ARATHI_HIGHLANDS,
+					DUSTWALLOW_MARSH,
+					FERALAS,
+					-- #if AFTER CATA
+					EASTERN_PLAGUELANDS,
+					SOUTHERN_BARRENS,
+					THE_CAPE_OF_STRANGLETHORN,
+					THE_HINTERLANDS,
+					WESTERN_PLAGUELANDS,
+					-- #else
+					ALTERAC_MOUNTAINS,
+					AZSHARA,
+					BADLANDS,
+					STRANGLETHORN_VALE,
+					SWAMP_OF_SORROWS,
+					-- #endif
+				},
+				sym = gather(
+					3358,	-- Khadgar's Whisker
+					108326	-- Khadgar's Whisker Stem
+				),
+			}),
+			o(1624, {	-- Kingsblood
+				-- #if BEFORE 6.0.0
+				learnedAt = 125,
+				-- #endif
+				maps = {
+					ARATHI_HIGHLANDS,
+					DUSKWOOD,
+					WETLANDS,
+					-- #if AFTER CATA
+					FERALAS,
+					NORTHERN_STRANGLETHORN,
+					SOUTHERN_BARRENS,
+					THE_HINTERLANDS,
+					WESTERN_PLAGUELANDS,
+					-- #else
+					ALTERAC_MOUNTAINS,
+					ASHENVALE,
+					BADLANDS,
+					DESOLACE,
+					DUSTWALLOW_MARSH,
+					HILLSBRAD_FOOTHILLS,
+					STONETALON_MOUNTAINS,
+					STRANGLETHORN_VALE,
+					SWAMP_OF_SORROWS,
+					THOUSAND_NEEDLES,
+					-- #endif
+				},
+				sym = gather(
+					3356,	-- Kingsblood
+					108324	-- Kingsblood Petal
+				),
+			}),
+			o(2041, {	-- Liferoot
+				-- #if BEFORE 6.0.0
+				learnedAt = 150,
+				-- #endif
+				maps = {
+					ARATHI_HIGHLANDS,
+					DUSTWALLOW_MARSH,
+					THE_HINTERLANDS,
+					WETLANDS,
+					-- #if AFTER CATA
+					EASTERN_PLAGUELANDS,
+					NORTHERN_STRANGLETHORN,
+					SOUTHERN_BARRENS,
+					-- #else
+					ALTERAC_MOUNTAINS,
+					DESOLACE,
+					FERALAS,
+					HILLSBRAD_FOOTHILLS,
+					STRANGLETHORN_VALE,
+					SWAMP_OF_SORROWS,
+					WESTERN_PLAGUELANDS,
+					-- #endif
+				},
+				sym = gather(
+					3357,	-- Liferoot
+					108325	-- Liferoot Stem
+				),
+			}),
+			o(1620, {	-- Mageroyal
+				-- #if BEFORE 6.0.0
+				learnedAt = 50,
+				-- #endif
+				maps = {
+					DARKSHORE,
+					LOCH_MODAN,
+					SILVERPINE_FOREST,
+					TELDRASSIL,
+					WESTFALL,
+					WETLANDS,
+					-- #if AFTER CATA
+					AZSHARA,
+					HILLSBRAD_FOOTHILLS,
+					NORTHERN_BARRENS,
+					-- #else
+					ASHENVALE,
+					REDRIDGE_MOUNTAINS,
+					-- #endif
+				},
+				sym = gather(
+					785,	-- Mageroyal
+					108318,	-- Mageroyal Petal
+					2452,	-- Swiftthistle
+					108321	-- Swiftthistle Leaf
+				),
+			}),
+			-- #if ANYCLASSIC
+			o(3727, {	-- Mageroyal (The Barrens)
+				-- Note: This node get replaced by o(1620) at an unknown point between MOP and TWW.
+				-- #if BEFORE 6.0.0
+				learnedAt = 50,
+				-- #endif
+				maps = {
+					-- #if AFTER CATA
+					NORTHERN_BARRENS,
+					-- #else
+					THE_BARRENS
+					-- #endif
+				},
+				-- #if ANYCLASSIC
+				sym = gather(
+					785,	-- Mageroyal
+					108318,	-- Mageroyal Petal
+					2452,	-- Swiftthistle
+					108321	-- Swiftthistle Leaf
+				),
+				-- #endif
+			}),
+			-- #endif
+			o(176586, {	-- Mountain Silversage
+				-- #if BEFORE 6.0.0
+				learnedAt = 280,
+				-- #endif
+				maps = {
+					-- #if AFTER CATA
+					BLASTED_LANDS,
+					-- #else
+					AZSHARA,
+					BURNING_STEPPES,
+					EASTERN_PLAGUELANDS,
+					-- #endif
+					SILITHUS,
+					UNGORO_CRATER,
+					WINTERSPRING,
+				},
+				sym = gather(
+					13465,	-- Mountain Silversage
+					108341	-- Mountain Silversage Stalk
+				),
+			}),
+			o(176640, {	-- Mountain Silversage (Felwood)
+				-- #if BEFORE 6.0.0
+				learnedAt = 280,
+				-- #endif
+				maps = { FELWOOD },
+				timeline = { REMOVED_4_0_3 },
+				-- #if BEFORE CATA
+				sym = gather(13465),	-- Mountain Silversage
+				-- #endif
+			}),
+			o(1618, {	-- Peacebloom
+				maps = {
+					DARKSHORE,
+					DUN_MOROGH,
+					DUROTAR,
+					ELWYNN_FOREST,
+					LOCH_MODAN,
+					MULGORE,
+					-- #if BEFORE CATA
+					SILVERPINE_FOREST,
+					-- #endif
+					TELDRASSIL,
+					TIRISFAL_GLADES,
+					WESTFALL,
+				},
+				sym = gather(2447),	-- Peacebloom
+			}),
+			-- #if ANYCLASSIC
+			o(3724, {	-- Peacebloom (The Barrens)
+				-- Note: This node get replaced by o(1618) at an unknown point between MOP and TWW.
+				maps = {
+					-- #if AFTER CATA
+					NORTHERN_BARRENS,
+					-- #else
+					THE_BARRENS
+					-- #endif
+				},
+				-- #if ANYCLASSIC
+				sym = gather(2447),	-- Peacebloom
+				-- #endif
+			}),
+			-- #endif
+			o(142140, {	-- Purple Lotus
+				-- #if AFTER CATA
+				coords = {
+					{ 49.35, 30.85, FELWOOD },	-- Irontree Woods ruins
+					{ 42.2, 36.1, FELWOOD },	-- Shatter Scale Vale northern ruins
+					{ 39.45, 45.1, FELWOOD },	-- Shatter Scale Vale southern ruins
+					{ 38.6, 67.5, FELWOOD },	-- Ruins of Constellas
+					{ 56.95, 85.55, FELWOOD },	-- Morlos'Aran
+				},
+				-- #else
+				maps = {
+					AZSHARA,
+					FERALAS,
+					STRANGLETHORN_VALE,
+					TANARIS,
+					THE_HINTERLANDS,
+				},
+				-- #endif
+				-- #if BEFORE 6.0.0
+				learnedAt = 210,
+				-- #endif
+				sym = gather(
+					8831,	-- Purple Lotus
+					108333,	-- Purple Lotus Petal
+					8153	-- Wildvine
+				),
+			}),
+			o(1617, {	-- Silverleaf
+				maps = {
+					DARKSHORE,
+					DUN_MOROGH,
+					DUROTAR,
+					ELWYNN_FOREST,
+					LOCH_MODAN,
+					MULGORE,
+					SILVERPINE_FOREST,
+					TELDRASSIL,
+					TIRISFAL_GLADES,
+					WESTFALL,
+				},
+				sym = gather(765),	-- Silverleaf
+			}),
+			-- #if ANYCLASSIC
+			o(3725, {	-- Silverleaf (The Barrens)
+				-- Note: This node get replaced by o(1617) at an unknown point between MOP and TWW.
+				maps = {
+					-- #if AFTER CATA
+					NORTHERN_BARRENS,
+					-- #else
+					THE_BARRENS
+					-- #endif
+				},
+				-- #if ANYCLASSIC
+				sym = gather(765),	-- Silverleaf
+				-- #endif
+			}),
+			-- #endif
+			o(176587, {	-- Sorrowmoss [CATA+] / Plaguebloom
+				-- #if BEFORE 6.0.0
+				learnedAt = 285,
+				-- #endif
+				maps = {
+					-- #if AFTER CATA
+					SWAMP_OF_SORROWS,
+					-- #else
+					EASTERN_PLAGUELANDS,
+					WESTERN_PLAGUELANDS,
+					-- #endif
+				},
+				sym = gather(
+					13466,	-- Sorrowmoss [CATA+] / Plaguebloom
+					108342	-- Sorrowmoss Leaf
+				),
+			}),
+			o(176641, {	-- Plaguebloom (Felwood)
+				-- #if BEFORE 6.0.0
+				learnedAt = 285,
+				-- #endif
+				maps = { FELWOOD },
+				timeline = { REMOVED_4_0_3 },
+				-- #if BEFORE CATA
+				sym = gather(13466),	-- Sorrowmoss [CATA+] / Plaguebloom
+				-- #endif
+			}),
+			o(2045, {	-- Stranglekelp
+				-- #if BEFORE 6.0.0
+				learnedAt = 85,
+				-- #endif
+				maps = {
+					ASHENVALE,
+					DARKSHORE,
+					DUSTWALLOW_MARSH,
+					HILLSBRAD_FOOTHILLS,
+					SILVERPINE_FOREST,
+					SWAMP_OF_SORROWS,
+					THE_HINTERLANDS,
+					WESTFALL,
+					WETLANDS,
+					-- #if AFTER CATA
+					NORTHERN_STRANGLETHORN,
+					THE_CAPE_OF_STRANGLETHORN,
+					THOUSAND_NEEDLES,
+					-- #else
+					AZSHARA,
+					DESOLACE,
+					STRANGLETHORN_VALE,
+					THE_BARRENS,
+					-- #endif
+				},
+				sym = gather(
+					3820,	-- Stranglekelp
+					108330	-- Stranglekelp Blade
+				),
+			}),
+			o(142142, {	-- Sungrass
+				-- #if BEFORE 6.0.0
+				learnedAt = 230,
+				-- #endif
+				maps = {
+					-- #if AFTER CATA
+					BADLANDS,
+					BURNING_STEPPES,
+					SEARING_GORGE,
+					SILITHUS,
+					TANARIS,
+					THOUSAND_NEEDLES,
+					-- #else
+					AZSHARA,
+					BLASTED_LANDS,
+					FERALAS,
+					THE_HINTERLANDS,
+					UNGORO_CRATER,
+					WESTERN_PLAGUELANDS,
+					-- #endif
+					EASTERN_PLAGUELANDS,
+				},
+				sym = gather(
+					8838,	-- Sungrass
+					108335	-- Sungrass Stalk
+				),
+			}),
+			o(176636, {	-- Sungrass (Felwood)
+				-- #if BEFORE 6.0.0
+				learnedAt = 230,
+				-- #endif
+				maps = { FELWOOD },
+				timeline = { REMOVED_4_0_3 },
+				-- #if BEFORE CATA
+				sym = gather(8838),	-- Sungrass
+				-- #endif
+			}),
+			o(1623, {	-- Wild Steelbloom
+				-- #if BEFORE 6.0.0
+				learnedAt = 115,
+				-- #endif
+				maps = {
+					-- #if AFTER CATA
+					ASHENVALE,
+					DESOLACE,
+					NORTHERN_STRANGLETHORN,
+					-- #else
+					STRANGLETHORN_VALE,
+					THOUSAND_NEEDLES,
+					-- #endif
+					ARATHI_HIGHLANDS,
+					STONETALON_MOUNTAINS,
+					WETLANDS,
+				},
+				sym = gather(
+					3355,	-- Wild Steelbloom
+					108323	-- Wild Steelbloom Petal
+				),
+			}),
+		}),
+	}),
+	expansion(EXPANSION.TBC, {
+		n(GATHERING_HEADER, {
+			-- Nodes
+			o(181278, {	-- Ancient Lichen
+				-- #if BEFORE 6.0.0
+				learnedAt = 340,
+				-- #endif
+				maps = {
+					AUCHINDOUN_AUCHENAI_CRYPTS,
+					AUCHINDOUN_MANA_TOMBS,
+					AUCHINDOUN_SETHEKK_HALLS,
+					AUCHINDOUN_SHADOW_LABYRINTH,
+					COILFANG_RESERVOIR_SLAVE_PENS,
+					COILFANG_RESERVOIR_STEAMVAULT,
+					COILFANG_RESERVOIR_UNDERBOG,
+				},
+				sym = gather(
+					22790,	-- Ancient Lichen
+					108348,	-- Ancient Lichen Petal
+					22794,	-- Fel Lotus
+					35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+				),
+			}),
+			o(181271, {	-- Dreaming Glory
+				description = "Found near edges and highly uneven terrain.",
+				-- #if BEFORE 6.0.0
+				learnedAt = 315,
+				-- #endif
+				maps = {
+					BLADES_EDGE_MOUNTAINS,
+					NAGRAND,
+					NETHERSTORM,
+					SHADOWMOON_VALLEY,
+					TEROKKAR_FOREST,
+				},
+				sym = gather(
+					22786,	-- Dreaming Glory
+					108345,	-- Dreaming Glory Petal
+					22794,	-- Fel Lotus
+					35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+				),
+			}),
+			o(181270, {	-- Felweed
+				-- #if BEFORE 6.0.0
+				learnedAt = 300,
+				-- #endif
+				maps = {
+					BLADES_EDGE_MOUNTAINS,
+					HELLFIRE_PENINSULA,
+					NAGRAND,
+					NETHERSTORM,
+					SHADOWMOON_VALLEY,
+					TEROKKAR_FOREST,
+					ZANGARMARSH,
+				},
+				sym = gather(
+					22795,	-- Fel Blossom
+					22794,	-- Fel Lotus
+					22785,	-- Felweed
+					108344,	-- Felweed Stalk
+					35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+				),
+			}),
+			o(181276, {	-- Flame Cap
+				-- #if BEFORE 6.0.0
+				learnedAt = 335,
+				-- #endif
+				maps = {
+					COILFANG_RESERVOIR_SLAVE_PENS,
+					COILFANG_RESERVOIR_STEAMVAULT,
+					COILFANG_RESERVOIR_UNDERBOG,
+					ZANGARMARSH,
+				},
+				sym = gather(22788),	-- Flame Cap
+			}),
+			o(181281, {	-- Mana Thistle
+				-- #if BEFORE 6.0.0
+				learnedAt = 375,
+				-- #endif
+				maps = { ISLE_OF_QUELDANAS },
+				sym = gather(
+					22794,	-- Fel Lotus
+					22793,	-- Mana Thistle
+					108351,	-- Mana Thistle Leaf
+					35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+				),
+			}),
+			o(181279, {	-- Netherbloom
+				-- #if BEFORE 6.0.0
+				learnedAt = 350,
+				-- #endif
+				maps = { NETHERSTORM },
+				sym = gather(
+					22794,	-- Fel Lotus
+					35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+					22791,	-- Netherbloom
+					108349	-- Netherbloom Leaf
+				),
+			}),
+			o(181280, {	-- Nightmare Vine
+				description = "Although this can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",
+				coords = {
+					{ 63.9, 68.3, BLADES_EDGE_MOUNTAINS },	-- Death's Door
+					{ 34.8, 40.4, BLADES_EDGE_MOUNTAINS },	-- Forge Camp: Wrath
+					{ 29.2, 81.3, BLADES_EDGE_MOUNTAINS },	-- Forge Camp: Terror
+					{ 62.7, 19.5, HELLFIRE_PENINSULA },	-- Throne of Kil'jaeden
+				},
+				-- #if BEFORE 6.0.0
+				learnedAt = 365,
+				-- #endif
+				maps = SHADOWMOON_VALLEY,
+				sym = gather(
+					22794,	-- Fel Lotus
+					35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+					22797,	-- Nightmare Seed
+					22792,	-- Nightmare Vine
+					108350	-- Nightmare Vine Stem
+				),
+			}),
+			o(181275, {	-- Ragveil
+				-- #if BEFORE 6.0.0
+				learnedAt = 325,
+				-- #endif
+				maps = {
+					COILFANG_RESERVOIR_SLAVE_PENS,
+					COILFANG_RESERVOIR_STEAMVAULT,
+					COILFANG_RESERVOIR_UNDERBOG,
+					ZANGARMARSH,
+				},
+				sym = gather(
+					22794,	-- Fel Lotus
+					35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+					22787,	-- Ragveil
+					108346	-- Ragveil Cap
+				),
+			}),
+			o(181277, {	-- Terocone
+				description = "Found near the base of trees.",
+				coords = {
+					{ 43.4, 55.8, SHADOWMOON_VALLEY },	-- Sketh'lon Base Camp
+					{ 36.5, 32.5, SHADOWMOON_VALLEY },	-- Sketh'lon Wreckage
+					{ 29.2, 81.3, BLADES_EDGE_MOUNTAINS },	-- Forge Camp: Terror
+					{ 62.7, 19.5, HELLFIRE_PENINSULA },	-- Throne of Kil'jaeden
+				},
+				-- #if BEFORE 6.0.0
+				learnedAt = 325,
+				-- #endif
+				maps = { TEROKKAR_FOREST },
+				sym = gather(
+					22794,	-- Fel Lotus
+					35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+					22789,	-- Terocone
+					108347	-- Terocone Leaf
+				),
+			}),
+		}),
+	}),
+	expansion(EXPANSION.WRATH, {
+		n(GATHERING_HEADER, {
+			-- Nodes
+			o(191019, {	-- Adder's Tongue
+				-- #if BEFORE 6.0.0
+				learnedAt = 400,
+				-- #endif
+				maps = { SHOLAZAR_BASIN },
+				sym = gather(
+					36903,	-- Adder's Tongue
+					108353,	-- Adder's Tongue Stem
+					36908	-- Frost Lotus
+				),
+			}),
+			o(191303, {	-- Firethorn
+				coord = { 70.6, 33.7, BOREAN_TUNDRA },	-- The Southern Geyser Fields
+				-- #if BEFORE 6.0.0
+				learnedAt = 360,
+				-- #endif
+				sym = gather(
+					39970,	-- Fire Leaf
+					108359,	-- Fire Leaf Bramble
+					36908	-- Frost Lotus
+				),
+			}),
+			o(189973, {	-- Goldclover
+				coords = {
+					{ 48.8, 48.4, DRAGONBLIGHT },	-- Ruby Dragonshrine
+					{ 63.5, 72.5, DRAGONBLIGHT },	-- Emerald Dragonshrine
+				},
+				description = "Found on grassy terrain.",
+				-- #if BEFORE 6.0.0
+				learnedAt = 350,
+				-- #endif
+				maps = {
+					BOREAN_TUNDRA,
+					GRIZZLY_HILLS,
+					HOWLING_FJORD,
+					SHOLAZAR_BASIN,
+				},
+				sym = gather(
+					37921,	-- Deadnettle
+					36908,	-- Frost Lotus
+					36901,	-- Goldclover
+					108352	-- Goldclover Leaf
+				),
+			}),
+			o(190172, {	-- Icethorn
+				-- #if BEFORE 6.0.0
+				learnedAt = 435,
+				-- #endif
+				maps = {
+					ICECROWN,
+					THE_STORM_PEAKS,
+				},
+				sym = gather(
+					36908,	-- Frost Lotus
+					36906,	-- Icethorn
+					108356	-- Icethorn Bramble
+				),
+			}),
+			o(190171, {	-- Lichbloom
+				-- #if BEFORE 6.0.0
+				learnedAt = 425,
+				-- #endif
+				maps = {
+					ICECROWN,
+					THE_STORM_PEAKS,
+				},
+				sym = gather(
+					36908,	-- Frost Lotus
+					36905,	-- Lichbloom
+					108355	-- Lichbloom Stalk
+				),
+			}),
+			o(190170, {	-- Talandra's Rose
+				description = "Found around the lower tiers of Zul'Drak.",
+				coord = { 33.2, 66.7, ZULDRAK },	-- Lower Zul'Drak
+				-- #if BEFORE 6.0.0
+				learnedAt = 385,
+				-- #endif
+				sym = gather(
+					37921,	-- Deadnettle
+					36908,	-- Frost Lotus
+					36907,	-- Talandra's Rose
+					108357	-- Talandra's Rose Petal
+				),
+			}),
+			o(190169, {	-- Tiger Lily
+				description = "Found around inland waters and waterways.",
+				coord = { 51.6, 45.0, BOREAN_TUNDRA },	-- Lake Kum'uya
+				-- #if BEFORE 6.0.0
+				learnedAt = 375,
+				-- #endif
+				maps = {
+					GRIZZLY_HILLS,
+					HOWLING_FJORD,
+					SHOLAZAR_BASIN,
+				},
+				sym = gather(
+					37921,	-- Deadnettle
+					36908,	-- Frost Lotus
+					36904,	-- Tiger Lily
+					108354	-- Tiger Lily Petal
+				),
+			}),
+		}),
+	}),
+	expansion(EXPANSION.CATA, {
+		n(GATHERING_HEADER, {
+			o(202749, {	-- Azshara's Veil
+				description = "Can be found near and in waters.",
+				-- #if BEFORE 6.0.0
+				learnedAt = 425,
+				-- #endif
+				maps = {
+					MOUNT_HYJAL,
+					TOL_BARAD_PENINSULA,
+					VASHJIR_ABYSSAL_DEPTHS,
+					VASHJIR_KELPTHAR_FOREST,
+					VASHJIR_SHIMMERING_EXPANSE,
+				},
+				sym = gather(
+					52985,	-- Azshara's Veil
+					108362,	-- Azshara's Veil Stem
+					63122	-- Lifegiving Seed
+				),
+			}),
+			o(202747, {	-- Cinderbloom
+				description = "Mount Hyjal is the better place to look for these.",
+				-- #if BEFORE 6.0.0
+				learnedAt = 425,
+				-- #endif
+				maps = {
+					DEEPHOLM,
+					MOUNT_HYJAL,
+					TOL_BARAD,
+					TOL_BARAD_PENINSULA,
+					TWILIGHT_HIGHLANDS,
+					ULDUM,
+				},
+				sym = gather(
+					52983,	-- Cinderbloom
+					108360,	-- Cinderbloom Petal
+					63122	-- Lifegiving Seed
+				),
+			}),
+			o(202750, {	-- Heartblossom
+				-- #if BEFORE 6.0.0
+				learnedAt = 475,
+				-- #endif
+				maps = { DEEPHOLM },
+				sym = gather(
+					52986,	-- Heartblossom
+					108363,	-- Heartblossom Petal
+					63122	-- Lifegiving Seed
+				),
+			}),
+			o(202748, {	-- Stormvine
+				coords = {
+					{ 22.7, 65.4, VASHJIR_ABYSSAL_DEPTHS },	-- Abandoned Reef
+					{ 41.0, 36.2, VASHJIR_ABYSSAL_DEPTHS },	-- The Scalding Chasm
+					{ 50.4, 35.4, VASHJIR_SHIMMERING_EXPANSE },	-- Silver Tide Trench, beneath
+					{ 38.3, 64.1, VASHJIR_SHIMMERING_EXPANSE },	-- Quel'Dormir Gardens
+				},
+				description = "Can be found near the base of vegetation and structures.",
+				-- #if BEFORE 6.0.0
+				learnedAt = 425,
+				-- #endif
+				maps = {
+					MOUNT_HYJAL,
+					VASHJIR_KELPTHAR_FOREST,
+				},
+				sym = gather(
+					63122,	-- Lifegiving Seed
+					52984,	-- Stormvine
+					108361	-- Stormvine Stalk
+				),
+			}),
+			o(202751, {	-- Twilight Jasmine
+				-- #if BEFORE 6.0.0
+				learnedAt = 525,
+				-- #endif
+				maps = { TWILIGHT_HIGHLANDS },
+				sym = gather(
+					63122,	-- Lifegiving Seed
+					52987,	-- Twilight Jasmine
+					108364	-- Twilight Jasmine Petal
+				),
+			}),
+			o(202752, {	-- Whiptail
+				coords = {
+					{ 39.8, 49.2, TOL_BARAD },	-- Croc swamp
+					{ 56.2, 22.6, ULDUM },	-- Vir'naal Oasis, northeast of Ramkahen
+					{ 49.7, 32.2, ULDUM },	-- Vir'naal Oasis, west of Ramkahen
+					{ 56.6, 48.9, ULDUM },	-- Vir'naal River
+					{ 62.0, 77.9, ULDUM },	-- Vir'naal River Delta
+				},
+				-- #if BEFORE 6.0.0
+				learnedAt = 500,
+				-- #endif
+				sym = gather(
+					63122,	-- Lifegiving Seed
+					52988,	-- Whiptail
+					108365	-- Whiptail Stem
+				),
+			}),
+		}),
+	}),
 	expansion(EXPANSION.LEGION, {
 		n(ACHIEVEMENTS, {
 			ach(18837, {	-- Broken Isles Herbalism Techniques

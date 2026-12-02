@@ -4776,23 +4776,7 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 				})),
 
 			}),
-			n(createHeader({	-- Gathering
-				readable = "Gathering",
-				icon = 131025,
-				text = {
-					en = "Gathering",
-					-- TODO: de = "",
-					es = "Recolección",
-					mx = "Recolección",
-					-- TODO: fr = "",
-					-- TODO: it = "",
-					-- TODO: ko = "",
-					-- TODO: pt = "",
-					-- TODO: ru = "",
-					cn = "采集",
-					tw = "採集",
-				},
-			}), {
+			n(GATHERING_HEADER, {
 				-- iLvl 10 - Gathering Supplies
 				i(211331, {	-- Waylaid Supplies: Brilliant Smallfish
 					cost = { { "i", 6290, 20 } },	-- Brilliant Smallfish

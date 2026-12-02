@@ -1048,113 +1048,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 		}),
 	}),
 	prof(HERBALISM, {
-		header(HEADERS.Spell, 2366, appendAllGroups(sharedData({ requireSkill = HERBALISM, }, {	-- Herb Gathering
-			-- Nodes
-			o(191019, {	-- Adder's Tongue
-				-- #if BEFORE 6.0.0
-				learnedAt = 400,
-				-- #endif
-				maps = { SHOLAZAR_BASIN },
-				sym = gather(
-					36903,	-- Adder's Tongue
-					108353,	-- Adder's Tongue Stem
-					36908	-- Frost Lotus
-				),
-			}),
-			o(191303, {	-- Firethorn
-				coord = { 70.6, 33.7, BOREAN_TUNDRA },	-- The Southern Geyser Fields
-				-- #if BEFORE 6.0.0
-				learnedAt = 360,
-				-- #endif
-				sym = gather(
-					39970,	-- Fire Leaf
-					108359,	-- Fire Leaf Bramble
-					36908	-- Frost Lotus
-				),
-			}),
-			o(189973, {	-- Goldclover
-				coords = {
-					{ 48.8, 48.4, DRAGONBLIGHT },	-- Ruby Dragonshrine
-					{ 63.5, 72.5, DRAGONBLIGHT },	-- Emerald Dragonshrine
-				},
-				description = "Found on grassy terrain.",
-				-- #if BEFORE 6.0.0
-				learnedAt = 350,
-				-- #endif
-				maps = {
-					BOREAN_TUNDRA,
-					GRIZZLY_HILLS,
-					HOWLING_FJORD,
-					SHOLAZAR_BASIN,
-				},
-				sym = gather(
-					37921,	-- Deadnettle
-					36908,	-- Frost Lotus
-					36901,	-- Goldclover
-					108352	-- Goldclover Leaf
-				),
-			}),
-			o(190172, {	-- Icethorn
-				-- #if BEFORE 6.0.0
-				learnedAt = 435,
-				-- #endif
-				maps = {
-					ICECROWN,
-					THE_STORM_PEAKS,
-				},
-				sym = gather(
-					36908,	-- Frost Lotus
-					36906,	-- Icethorn
-					108356	-- Icethorn Bramble
-				),
-			}),
-			o(190171, {	-- Lichbloom
-				-- #if BEFORE 6.0.0
-				learnedAt = 425,
-				-- #endif
-				maps = {
-					ICECROWN,
-					THE_STORM_PEAKS,
-				},
-				sym = gather(
-					36908,	-- Frost Lotus
-					36905,	-- Lichbloom
-					108355	-- Lichbloom Stalk
-				),
-			}),
-			o(190170, {	-- Talandra's Rose
-				description = "Found around the lower tiers of Zul'Drak.",
-				coord = { 33.2, 66.7, ZULDRAK },	-- Lower Zul'Drak
-				-- #if BEFORE 6.0.0
-				learnedAt = 385,
-				-- #endif
-				sym = gather(
-					37921,	-- Deadnettle
-					36908,	-- Frost Lotus
-					36907,	-- Talandra's Rose
-					108357	-- Talandra's Rose Petal
-				),
-			}),
-			o(190169, {	-- Tiger Lily
-				description = "Found around inland waters and waterways.",
-				coord = { 51.6, 45.0, BOREAN_TUNDRA },	-- Lake Kum'uya
-				-- #if BEFORE 6.0.0
-				learnedAt = 375,
-				-- #endif
-				maps = {
-					GRIZZLY_HILLS,
-					HOWLING_FJORD,
-					SHOLAZAR_BASIN,
-				},
-				sym = gather(
-					37921,	-- Deadnettle
-					36908,	-- Frost Lotus
-					36904,	-- Tiger Lily
-					108354	-- Tiger Lily Petal
-				),
-			}),
-		}),
-		{	-- Herbs
+		header(HEADERS.Spell, 2366, {	-- Herb Gathering
 			i(36903, {	-- Adder's Tongue
 				maps_disp = { SHOLAZAR_BASIN },
 			}),
@@ -1265,7 +1159,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					i(36904),	-- Tiger Lily
 				},
 			}),
-		})),
+		}),
 	}),
 	prof(INSCRIPTION, {
 		-- Inks and reagents:
@@ -2378,90 +2272,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 		}),
 	}),
 	prof(MINING, {
-		header(HEADERS.Spell, 2575, appendAllGroups(sharedData({ requireSkill = MINING, }, {	-- Mining
-			-- Nodes
-			o(189978, {	-- Cobalt Deposit
-				-- #if BEFORE 6.0.0
-				learnedAt = 350,
-				-- #endif
-				maps = {
-					BOREAN_TUNDRA,
-					DRAGONBLIGHT,
-					GRIZZLY_HILLS,
-					HOWLING_FJORD,
-					ZULDRAK,
-				},
-				sym = gather(
-					36909,	-- Cobalt Ore
-					108305	-- Cobalt Ore Nugget
-				),
-			}),
-			o(189979, {	-- Rich Cobalt Deposit
-				-- #if BEFORE 6.0.0
-				learnedAt = 375,
-				-- #endif
-				maps = {
-					BOREAN_TUNDRA,
-					DRAGONBLIGHT,
-					GRIZZLY_HILLS,
-					HOWLING_FJORD,
-					ZULDRAK,
-				},
-				sym = gather(
-					36909,	-- Cobalt Ore
-					108305	-- Cobalt Ore Nugget
-				),
-			}),
-			o(189981, {	-- Rich Saronite Deposit
-				-- #if BEFORE 6.0.0
-				learnedAt = 425,
-				-- #endif
-				maps = {
-					DRAGONBLIGHT,
-					ICECROWN,
-					SHOLAZAR_BASIN,
-					THE_STORM_PEAKS,
-					WINTERGRASP,
-				},
-				sym = gather(
-					36912,	-- Saronite Ore
-					108306	-- Saronite Ore Nugget
-				),
-			}),
-			o(189980, {	-- Saronite Deposit
-				-- #if BEFORE 6.0.0
-				learnedAt = 400,
-				-- #endif
-				maps = {
-					DRAGONBLIGHT,
-					ICECROWN,
-					SHOLAZAR_BASIN,
-					THE_STORM_PEAKS,
-					WINTERGRASP,
-				},
-				sym = gather(
-					36912,	-- Saronite Ore
-					108306	-- Saronite Ore Nugget
-				),
-			}),
-			o(191133, {	-- Titanium Vein
-				-- #if BEFORE 6.0.0
-				learnedAt = 450,
-				-- #endif
-				maps = {
-					DRAGONBLIGHT,
-					ICECROWN,
-					SHOLAZAR_BASIN,
-					THE_STORM_PEAKS,
-					WINTERGRASP,
-				},
-				sym = gather(
-					36910,	-- Titanium Ore
-					108391	-- Titanium Ore Nugget
-				),
-			}),
-		}),
-		{	-- Ores
+		header(HEADERS.Spell, 2575, {	-- Mining
 			i(36909, {	-- Cobalt Ore
 				maps_disp = {
 					BOREAN_TUNDRA,
@@ -2531,7 +2342,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			i(35624),	-- Eternal Earth
 			i(35627),	-- Eternal Shadow
 			--]]
-		})),
+		}),
 		header(HEADERS.Spell, 2656, {	-- Smelting
 			i(36916, {	-- Cobalt Bar
 				cost = ClassicCost({ { "i", 36909, 1 } }),	-- Cobalt Ore

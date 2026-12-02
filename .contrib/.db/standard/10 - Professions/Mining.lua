@@ -21,6 +21,900 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				ach(18841),	-- Doing Your Share (automated)
 			},
 		}),
+		n(GATHERING_HEADER, {
+			-- Copper
+			o(1731, {	-- Copper Vein
+				maps = {
+					DARKSHORE,
+					DUN_MOROGH,
+					DUROTAR,
+					ELWYNN_FOREST,
+					LOCH_MODAN,
+					MULGORE,
+					SILVERPINE_FOREST,
+					TIRISFAL_GLADES,
+					WESTFALL,
+					-- #if AFTER CATA
+					AZSHARA,
+					NORTHERN_BARRENS,
+					-- #else
+					THE_BARRENS,
+					-- #endif
+					-- #if AFTER TBC
+					AZUREMYST_ISLE,
+					BLOODMYST_ISLE,
+					EVERSONG_WOODS,
+					-- #endif
+				},
+				sym = gather({
+					2770,	-- Copper Ore
+					2835,	-- Rough Stone
+					-- #if BEFORE TBC
+					774,	-- Malachite
+					1210,	-- Shadowgem
+					818,	-- Tigerseye
+					-- #endif
+				}),
+			}),
+			-- #if ANYCLASSIC
+			o(2055, {	-- Copper Vein (Redridge Mountains - Rethban Ore)
+			-- Note: This node reportedly was replaced by o(1731) with Cata during retail, but the same is not happening on classic Cata+
+				coord = { 20.7, 27.0, REDRIDGE_MOUNTAINS },	-- Rethban Caverns
+			}),
+			o(103713, {	-- Copper Vein (The Barrens - Horde only)
+				-- Note: This node get removed at an unknown point between MOP and TWW.
+				-- #if BEFORE CATA
+				coord = { 47.9, 87.2, THE_BARRENS },	-- Bael Modan Excavation
+				-- #endif
+				races = HORDE_ONLY,
+			}),
+			o(3763, {	-- Copper Vein (The Barrens - Blood Shard)
+				-- Note: This node get replaced by o(1731) at an unknown point between MOP and TWW.
+				maps = {
+					-- #if AFTER CATA
+					NORTHERN_BARRENS,
+					-- #else
+					THE_BARRENS,
+					-- #endif
+				},
+			}),
+			-- #endif
+			o(181248, {	-- Copper Vein (Ghostlands - Underlight Ore)
+				coord = { 30.0, 50.0, GHOSTLANDS },
+				timeline = { ADDED_2_0_1 },
+			}),
+			-- Dark Iron Ore
+			o(165658, {	-- Dark Iron Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 230,
+				-- #endif
+				maps = {
+					BLACKROCK_DEPTHS,
+					MOLTEN_CORE,
+					-- #if BEFORE CATA
+					BURNING_STEPPES,
+					SEARING_GORGE,
+					-- #endif
+				},
+				sym = gather(
+					11370,	-- Dark Iron Ore
+					11382	-- Blood of the Mountain
+				),
+			}),
+			-- ____________________________________________
+			-- Gold
+			o(1734, {	-- Gold Vein
+				description = "Gold Vein is a rare spawn in place of Iron Deposits and Mithril Deposits.",
+				-- #if BEFORE 6.0.0
+				learnedAt = 155,
+				-- #endif
+				maps = {
+					ARATHI_HIGHLANDS,
+					BADLANDS,
+					BURNING_STEPPES,
+					DESOLACE,
+					FERALAS,
+					SEARING_GORGE,
+					TANARIS,
+					-- #if AFTER CATA
+					EASTERN_PLAGUELANDS,
+					FERALAS,
+					SOUTHERN_BARRENS,
+					THE_CAPE_OF_STRANGLETHORN,
+					THE_HINTERLANDS,
+					WESTERN_PLAGUELANDS,
+					-- #else
+					ALTERAC_MOUNTAINS,
+					AZSHARA,
+					FELWOOD,
+					STRANGLETHORN_VALE,
+					THOUSAND_NEEDLES,
+					-- #endif
+				},
+				-- #if AFTER CATA
+				coord = { 44.1, 37.2, THOUSAND_NEEDLES },	-- Splithoof Hold cave
+				-- #endif
+				sym = gather({
+					2776,	-- Gold Ore
+					108296,	-- Gold Ore Nugget
+					-- #if BEFORE TBC
+					3864,	-- Citrine
+					1529,	-- Jade
+					1705,	-- Lesser Moonstone
+					-- #endif
+				}),
+			}),
+			-- #if ANYCLASSIC
+			o(150080, {	-- Gold Vein (Blasted Lands - Horde only)
+				-- Note: This node get removed at an unknown point between MOP and TWW.
+				coord = { 50.4, 10.3, BLASTED_LANDS },	-- Nethergarde Mine
+				-- #if BEFORE 6.0.0
+				learnedAt = 155,
+				-- #endif
+				races = HORDE_ONLY,
+			}),
+			o(181109, {	-- Gold Vein (Felwood)
+				-- Note: This node get replaced by o(1734) at an unknown point between MOP and TWW.
+				-- #if BEFORE 6.0.0
+				learnedAt = 155,
+				-- #endif
+				maps = { FELWOOD },
+			}),
+			-- #endif
+			o(73941, {	-- Ooze Covered Gold Vein
+				coords = {
+					{ 76.8, 61.5, FERALAS },	-- The Writhing Deep - west
+					{ 73.5, 63.5, FERALAS },	-- The Writhing Deep - east
+					{ 66.1, 86.2, THOUSAND_NEEDLES },	-- Sunken Dig Site.
+				},
+				-- #if BEFORE 6.0.0
+				learnedAt = 155,
+				-- #endif
+				sym = gather(
+					2776,	-- Gold Ore
+					108296	-- Gold Ore Nugget
+				),
+			}),
+			-- ____________________________________________
+			-- Iron
+			o(1735, {	-- Iron Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 125,
+				-- #endif
+				maps = {
+					ARATHI_HIGHLANDS,
+					BADLANDS,
+					DESOLACE,
+					-- #if AFTER CATA
+					EASTERN_PLAGUELANDS,
+					FERALAS,
+					SOUTHERN_BARRENS,
+					THE_CAPE_OF_STRANGLETHORN,
+					THE_HINTERLANDS,
+					WESTERN_PLAGUELANDS,
+					-- #else
+					ALTERAC_MOUNTAINS,
+					STRANGLETHORN_VALE,
+					THOUSAND_NEEDLES,
+					-- #endif
+				},
+				sym = gather({
+					2772,	-- Iron Ore
+					108297,	-- Iron Ore Nugget
+					2838,	-- Heavy Stone
+					-- #if BEFORE TBC
+					3864,	-- Citrine
+					1529,	-- Jade
+					1705,	-- Lesser Moonstone
+					-- #endif
+				}),
+			}),
+			-- ____________________________________________
+			-- Mithril
+			o(2040, {	-- Mithril Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 175,
+				-- #endif
+				maps = {
+					ARATHI_HIGHLANDS,
+					BADLANDS,
+					BURNING_STEPPES,
+					FERALAS,
+					SEARING_GORGE,
+					TANARIS,
+					-- #if AFTER CATA
+					EASTERN_PLAGUELANDS,
+					THOUSAND_NEEDLES,
+					-- #else
+					AZSHARA,
+					-- #endif
+					-- #if NOT ANYCLASSIC
+					FELWOOD,
+					-- #endif
+				},
+				sym = gather({
+					3858,	-- Mithril Ore
+					108300,	-- Mithril Ore Nugget
+					7912,	-- Solid Stone
+					9262,	-- Black Vitriol
+					-- #if BEFORE TBC
+					7909,	-- Aquamarine
+					3864,	-- Citrine
+					7910,	-- Star Ruby
+					-- #endif
+				}),
+			}),
+			-- #if ANYCLASSIC
+			o(150079, {	-- Mithril Deposit (Blasted Lands - Horde only)
+				-- Note: This node get removed at an unknown point between MOP and TWW.
+				coord = { 50.4, 10.3, BLASTED_LANDS },	-- Nethergarde Mine
+				-- #if BEFORE 6.0.0
+				learnedAt = 175,
+				-- #endif
+				races = HORDE_ONLY,
+			}),
+			o(176645, {	-- Mithril Deposit (Felwood)
+				-- Note: This node get replaced by o(2040) at an unknown point between MOP and TWW.
+				-- #if BEFORE 6.0.0
+				learnedAt = 175,
+				-- #endif
+				maps = { FELWOOD },
+			}),
+			-- #endif
+			o(123310, {	-- Ooze Covered Mithril Deposit
+				coords = {
+					{ 76.8, 61.5, FERALAS },	-- The Writhing Deep - west
+					{ 73.5, 63.5, FERALAS },	-- The Writhing Deep - east
+					{ 66.1, 86.2, THOUSAND_NEEDLES },	-- Sunken Dig Site.
+				},
+				-- #if BEFORE 6.0.0
+				learnedAt = 175,
+				-- #endif
+			}),
+			-- ____________________________________________
+			-- Obsidian Chunk
+			o(181069, {	-- Large Obsidian Chunk
+				-- #if BEFORE 6.0.0
+				learnedAt = 305,
+				-- #endif
+				maps = {
+					RUINS_OF_AHNQIRAJ,
+					TEMPLE_OF_AHNQIRAJ,
+					-- #if BEFORE CATA
+					SILITHUS,
+					-- #endif
+				},
+				sym = gather(
+					108297,	-- Iron Ore Nugget
+					108294	-- Silver Ore Nugget
+				),
+			}),
+			o(181068, {	-- Small Obsidian Chunk
+				-- #if BEFORE 6.0.0
+				learnedAt = 305,
+				-- #endif
+				maps = {
+					RUINS_OF_AHNQIRAJ,
+					TEMPLE_OF_AHNQIRAJ,
+					-- #if BEFORE CATA
+					SILITHUS,
+					-- #endif
+				},
+				sym = gather(
+					108297,	-- Iron Ore Nugget
+					108294	-- Silver Ore Nugget
+				),
+			}),
+			-- ____________________________________________
+			-- Silver
+			o(73940, {	-- Ooze Covered Silver Vein
+				-- #if BEFORE 6.0.0
+				learnedAt = 75,
+				-- #endif
+				coord = { 66.1, 86.2, THOUSAND_NEEDLES },	-- Sunken Dig Site.
+				sym = gather(
+					2775,	-- Silver Ore
+					108294	-- Silver Ore Nugget
+				),
+			}),
+			o(1733, {	-- Silver Vein
+				-- #if BEFORE 6.0.0
+				learnedAt = 75,
+				-- #endif
+				maps = {
+					ARATHI_HIGHLANDS,
+					ASHENVALE,
+					BADLANDS,
+					DESOLACE,
+					DUSKWOOD,
+					HILLSBRAD_FOOTHILLS,
+					STONETALON_MOUNTAINS,
+					WETLANDS,
+					-- #if BEFORE CATA
+					ALTERAC_MOUNTAINS,
+					REDRIDGE_MOUNTAINS,
+					STRANGLETHORN_VALE,
+					THOUSAND_NEEDLES,
+					-- #else
+					EASTERN_PLAGUELANDS,
+					FERALAS,
+					NORTHERN_STRANGLETHORN,
+					SOUTHERN_BARRENS,
+					THE_CAPE_OF_STRANGLETHORN,
+					THE_HINTERLANDS,
+					WESTERN_PLAGUELANDS,
+					-- #endif
+				},
+				sym = gather({
+					2775,	-- Silver Ore
+					108294,	-- Silver Ore Nugget
+					-- #if BEFORE TBC
+					1705,	-- Lesser Moonstone
+					1206,	-- Moss Agate
+					1210,	-- Shadowgem
+					-- #endif
+				}),
+			}),
+			-- #if ANYCLASSIC
+			o(105569, {	-- Silver Vein (The Barrens/Hillsbrad Foothills - Horde only)
+				-- Note: This node get removed at an unknown point between MOP and TWW.
+				coords = {
+					-- #if AFTER CATA
+					{ 33.5, 72.0, HILLSBRAD_FOOTHILLS },	-- Azureload Mine
+					-- #else
+					{ 27.5, 57.5, HILLSBRAD_FOOTHILLS },	-- Azureload Mine
+					{ 47.9, 87.2, THE_BARRENS },	-- Bael Modan Excavation
+					-- #endif
+				},
+				-- #if BEFORE 6.0.0
+				learnedAt = 75,
+				-- #endif
+				races = HORDE_ONLY,
+			}),
+			-- #endif
+			-- ____________________________________________
+			-- Thorium
+			o(177388, {	-- Ooze Covered Rich Thorium Vein
+				-- #if BEFORE 6.0.0
+				learnedAt = 275,
+				-- #endif
+				maps = { SILITHUS },
+				sym = gather({
+					10620,	-- Thorium Ore
+					108298,	-- Thorium Ore Nugget
+					12365,	-- Dense Stone
+					12363,	-- Arcane Crystal
+					-- #if BEFORE TBC
+					12800,	-- Azerothian Diamond
+					12361,	-- Blue Sapphire
+					12364,	-- Huge Emerald
+					12799,	-- Large Opal
+					7910,	-- Star Ruby
+					-- #endif
+				}),
+			}),
+			o(123848, {	-- Ooze Covered Thorium Vein
+				-- #if BEFORE 6.0.0
+				learnedAt = 245,
+				-- #endif
+				coord = { 50.0, 81.2, UNGORO_CRATER },	-- The Slithering Scar
+				sym = gather({
+					10620,	-- Thorium Ore
+					108298,	-- Thorium Ore Nugget
+					12365,	-- Dense Stone
+					12363,	-- Arcane Crystal
+					-- #if BEFORE TBC
+					12800,	-- Azerothian Diamond
+					12361,	-- Blue Sapphire
+					12364,	-- Huge Emerald
+					12799,	-- Large Opal
+					7910,	-- Star Ruby
+					-- #endif
+				}),
+			}),
+			o(175404, {	-- Rich Thorium Vein
+				-- #if BEFORE 6.0.0
+				learnedAt = 275,
+				-- #endif
+				maps = {
+					UNGORO_CRATER,
+					WINTERSPRING,
+					-- #if AFTER CATA
+					BLASTED_LANDS,
+					SILITHUS,
+					SWAMP_OF_SORROWS,
+					-- #else
+					AZSHARA,
+					BURNING_STEPPES,
+					EASTERN_PLAGUELANDS,
+					-- #endif
+				},
+				sym = gather({
+					10620,	-- Thorium Ore
+					108298,	-- Thorium Ore Nugget
+					12365,	-- Dense Stone
+					12363,	-- Arcane Crystal
+					-- #if BEFORE TBC
+					12800,	-- Azerothian Diamond
+					12361,	-- Blue Sapphire
+					12364,	-- Huge Emerald
+					12799,	-- Large Opal
+					7910,	-- Star Ruby
+					-- #endif
+				}),
+			}),
+			o(324, {	-- Small Thorium Vein
+				-- #if BEFORE 6.0.0
+				learnedAt = 245,
+				-- #endif
+				maps = {
+					SILITHUS,
+					UNGORO_CRATER,
+					WINTERSPRING,
+					-- #if AFTER CATA
+					BLASTED_LANDS,
+					SWAMP_OF_SORROWS,
+					-- #else
+					AZSHARA,
+					BURNING_STEPPES,
+					EASTERN_PLAGUELANDS,
+					WESTERN_PLAGUELANDS,
+					-- #endif
+				},
+				sym = gather({
+					10620,	-- Thorium Ore
+					108298,	-- Thorium Ore Nugget
+					12365,	-- Dense Stone
+					9262,	-- Black Vitriol
+					-- #if BEFORE TBC
+					12800,	-- Azerothian Diamond
+					12361,	-- Blue Sapphire
+					12364,	-- Huge Emerald
+					12799,	-- Large Opal
+					7910,	-- Star Ruby
+					-- #endif
+				}),
+			}),
+			-- #if ANYCLASSIC
+			o(150082, {	-- Small Thorium Vein (Blasted Lands - Horde only)
+				-- Note: This node get replaced by o(324) at an unknown point between MOP and TWW.
+				-- #if BEFORE 6.0.0
+				learnedAt = 245,
+				-- #endif
+				maps = { BLASTED_LANDS },
+				races = HORDE_ONLY,
+			}),
+			o(176643, {	-- Small Thorium Vein (Felwood)
+				-- Note: This node get removed at an unknown point between MOP and TWW.
+				-- #if BEFORE 6.0.0
+				learnedAt = 245,
+				-- #endif
+				maps = { FELWOOD },
+			}),
+			-- #endif
+			-- ____________________________________________
+			-- Tin
+			o(1732, {	-- Tin Vein
+				-- #if BEFORE 6.0.0
+				learnedAt = 65,
+				-- #endif
+				maps = {
+					ASHENVALE,
+					HILLSBRAD_FOOTHILLS,
+					STONETALON_MOUNTAINS,
+					-- #if BEFORE CATA
+					REDRIDGE_MOUNTAINS,
+					THOUSAND_NEEDLES,
+					-- #else
+					NORTHERN_STRANGLETHORN,
+					-- #endif
+					WETLANDS,
+				},
+				sym = gather({
+					2771,	-- Tin Ore
+					108295,	-- Tin Ore Nugget
+					2836,	-- Coarse Stone
+					-- #if BEFORE TBC
+					1705,	-- Lesser Moonstone
+					1206,	-- Moss Agate
+					1210,	-- Shadowgem
+					-- #endif
+				}),
+			}),
+			-- #if ANYCLASSIC
+			o(103711, {	-- Tin Vein (The Barrens/Hillsbrad Foothills - Horde only)
+				-- Note: This node get removed at an unknown point between MOP and TWW.
+				coords = {
+					-- #if AFTER CATA
+					{ 33.5, 72.0, HILLSBRAD_FOOTHILLS },	-- Azureload Mine
+					-- #else
+					{ 27.5, 57.5, HILLSBRAD_FOOTHILLS },	-- Azureload Mine
+					{ 47.9, 87.2, THE_BARRENS },	-- Bael Modan Excavation
+					-- #endif
+				},
+				-- #if BEFORE 6.0.0
+				learnedAt = 65,
+				-- #endif
+				races = HORDE_ONLY,
+			}),
+			o(2054, {	-- Tin Vein (Redridge Mountains - Rethban Ore)
+				-- Note: This node get replaced by o(1732) at an unknown point between MOP and TWW.
+				coord = { 20.7, 27.0, REDRIDGE_MOUNTAINS },	-- Rethban Caverns
+				-- #if BEFORE 6.0.0
+				learnedAt = 65,
+				-- #endif
+			}),
+			o(3764, {	-- Tin Vein (The Barrens - Blood Shard)
+				-- Note: This node get replaced by o(1732) at an unknown point between MOP and TWW.
+				-- #if BEFORE 6.0.0
+				learnedAt = 65,
+				-- #endif
+				maps = {
+					-- #if AFTER CATA
+					NORTHERN_BARRENS,
+					-- #else
+					THE_BARRENS,
+					-- #endif
+				},
+			}),
+			-- #endif
+			o(181249, {	-- Tin Vein (Ghostlands - Underlight Ore)
+				coord = { 30.0, 50.0, GHOSTLANDS },
+				timeline = { ADDED_2_0_1 },
+				-- #if BEFORE 6.0.0
+				learnedAt = 65,
+				-- #endif
+			}),
+			-- ____________________________________________
+			-- Truesilver
+			o(123309, {	-- Ooze Covered Truesilver Deposit
+				coords = {
+					-- #if BEFORE CATA
+					{ 76.8, 61.5, FERALAS },	-- The Writhing Deep - west
+					{ 73.5, 63.5, FERALAS },	-- The Writhing Deep - east
+					-- #endif
+					{ 50.0, 81.2, UNGORO_CRATER },	-- The Slithering Scar
+				},
+				-- #if BEFORE 6.0.0
+				learnedAt = 230,
+				-- #endif
+				maps = { SILITHUS },
+				sym = gather(
+					7911,	-- Truesilver Ore
+					108299	-- Truesilver Ore Nugget
+				),
+			}),
+			o(2047, {	-- Truesilver Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 230,
+				-- #endif
+				maps = {
+					BADLANDS,
+					BURNING_STEPPES,
+					EASTERN_PLAGUELANDS,
+					FERALAS,
+					SEARING_GORGE,
+					TANARIS,
+					UNGORO_CRATER,
+					WINTERSPRING,
+					-- #if AFTER CATA
+					BLASTED_LANDS,
+					FELWOOD,
+					SILITHUS,
+					SWAMP_OF_SORROWS,
+					THOUSAND_NEEDLES,
+					-- #else
+					AZSHARA,
+					-- #endif
+				},
+				sym = gather({
+					7911,	-- Truesilver Ore
+					108299,	-- Truesilver Ore Nugget
+					-- #if BEFORE TBC
+					7909,	-- Aquamarine
+					3864,	-- Citrine
+					7910,	-- Star Ruby
+					-- #endif
+				}),
+			}),
+			-- #if ANYCLASSIC
+			o(150081, {	-- Truesilver Deposit (Blasted Lands - Horde only)
+				-- Note: This node get removed at an unknown point between MOP and TWW.
+				coord = { 50.4, 10.3, BLASTED_LANDS },	-- Nethergarde Mine
+				-- #if BEFORE 6.0.0
+				learnedAt = 230,
+				-- #endif
+				races = HORDE_ONLY,
+			}),
+			o(181108, {	-- Truesilver Deposit (Felwood)
+				-- Note: This node get replaced by o(2047) at an unknown point between MOP and TWW.
+				-- #if BEFORE 6.0.0
+				learnedAt = 230,
+				-- #endif
+				maps = { FELWOOD },
+			}),
+			-- #endif
+		}),
+	}),
+	expansion(EXPANSION.TBC, {
+		n(GATHERING_HEADER, {
+			-- Nodes
+			o(181556, {	-- Adamantite Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 325,
+				-- #endif
+				maps = {
+					BLADES_EDGE_MOUNTAINS,
+					ISLE_OF_QUELDANAS,
+					NAGRAND,
+					NETHERSTORM,
+					SHADOWMOON_VALLEY,
+					TEROKKAR_FOREST,
+					ZANGARMARSH,
+				},
+				sym = gather(
+					23425,	-- Adamantite Ore
+					108302,	-- Adamantite Ore Nugget
+					23427	-- Eternium Ore
+				),
+			}),
+			o(181555, {	-- Fel Iron Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 300,
+				-- #endif
+				maps = {
+					BLADES_EDGE_MOUNTAINS,
+					HELLFIRE_PENINSULA,
+					NAGRAND,
+					NETHERSTORM,
+					SHADOWMOON_VALLEY,
+					TEROKKAR_FOREST,
+					ZANGARMARSH,
+				},
+				sym = gather(
+					23424,	-- Fel Iron Ore
+					108301	-- Fel Iron Ore Nugget
+				),
+			}),
+			o(181557, {	-- Khorium Vein
+				-- #if BEFORE 6.0.0
+				learnedAt = 350,
+				-- #endif
+				maps = {
+					AUCHINDOUN_AUCHENAI_CRYPTS,
+					AUCHINDOUN_MANA_TOMBS,
+					AUCHINDOUN_SETHEKK_HALLS,
+					AUCHINDOUN_SHADOW_LABYRINTH,
+					BLADES_EDGE_MOUNTAINS,
+					COILFANG_RESERVOIR_SLAVE_PENS,
+					COILFANG_RESERVOIR_STEAMVAULT,
+					COILFANG_RESERVOIR_UNDERBOG,
+					ISLE_OF_QUELDANAS,
+					NAGRAND,
+					NETHERSTORM,
+					SHADOWMOON_VALLEY,
+					TEROKKAR_FOREST,
+				},
+				sym = gather(
+					23427,	-- Eternium Ore
+					23426,	-- Khorium Ore
+					108304	-- Khorium Ore Nugget
+				),
+			}),
+			o(181569, {	-- Rich Adamantite Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 350,
+				-- #endif
+				maps = {
+					BLADES_EDGE_MOUNTAINS,
+					ISLE_OF_QUELDANAS,
+					NAGRAND,
+					NETHERSTORM,
+					SHADOWMOON_VALLEY,
+					TEROKKAR_FOREST,
+					ZANGARMARSH,
+				},
+				sym = gather(
+					23425,	-- Adamantite Ore
+					108302,	-- Adamantite Ore Nugget
+					23427	-- Eternium Ore
+				),
+			}),
+			o(181570, {	-- Rich Adamantite Deposit (Another ID for deposits exclusive to Nagrand.)
+				-- #if BEFORE 6.0.0
+				learnedAt = 350,
+				-- #endif
+				maps = { NAGRAND },
+				sym = gather(
+					23425,	-- Adamantite Ore
+					23427	-- Eternium Ore
+				),
+			}),
+		}),
+	}),
+	expansion(EXPANSION.WRATH, {
+		n(GATHERING_HEADER, {
+			-- Nodes
+			o(189978, {	-- Cobalt Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 350,
+				-- #endif
+				maps = {
+					BOREAN_TUNDRA,
+					DRAGONBLIGHT,
+					GRIZZLY_HILLS,
+					HOWLING_FJORD,
+					ZULDRAK,
+				},
+				sym = gather(
+					36909,	-- Cobalt Ore
+					108305	-- Cobalt Ore Nugget
+				),
+			}),
+			o(189979, {	-- Rich Cobalt Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 375,
+				-- #endif
+				maps = {
+					BOREAN_TUNDRA,
+					DRAGONBLIGHT,
+					GRIZZLY_HILLS,
+					HOWLING_FJORD,
+					ZULDRAK,
+				},
+				sym = gather(
+					36909,	-- Cobalt Ore
+					108305	-- Cobalt Ore Nugget
+				),
+			}),
+			o(189981, {	-- Rich Saronite Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 425,
+				-- #endif
+				maps = {
+					DRAGONBLIGHT,
+					ICECROWN,
+					SHOLAZAR_BASIN,
+					THE_STORM_PEAKS,
+					WINTERGRASP,
+				},
+				sym = gather(
+					36912,	-- Saronite Ore
+					108306	-- Saronite Ore Nugget
+				),
+			}),
+			o(189980, {	-- Saronite Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 400,
+				-- #endif
+				maps = {
+					DRAGONBLIGHT,
+					ICECROWN,
+					SHOLAZAR_BASIN,
+					THE_STORM_PEAKS,
+					WINTERGRASP,
+				},
+				sym = gather(
+					36912,	-- Saronite Ore
+					108306	-- Saronite Ore Nugget
+				),
+			}),
+			o(191133, {	-- Titanium Vein
+				-- #if BEFORE 6.0.0
+				learnedAt = 450,
+				-- #endif
+				maps = {
+					DRAGONBLIGHT,
+					ICECROWN,
+					SHOLAZAR_BASIN,
+					THE_STORM_PEAKS,
+					WINTERGRASP,
+				},
+				sym = gather(
+					36910,	-- Titanium Ore
+					108391	-- Titanium Ore Nugget
+				),
+			}),
+		}),
+	}),
+	expansion(EXPANSION.CATA, {
+		n(GATHERING_HEADER, {
+			-- Nodes
+			o(202738, {	-- Elementium Vein
+				-- #if BEFORE 6.0.0
+				learnedAt = 475,
+				-- #endif
+				maps = {
+					TOL_BARAD,
+					TOL_BARAD_PENINSULA,
+					TWILIGHT_HIGHLANDS,
+					ULDUM,
+				},
+				sym = gather({
+					52185,	-- Elementium Ore
+					108308,	-- Elementium Ore Nugget
+					-- #if NOT ANYCLASSIC
+					67282,	-- Elementium Geode (PET!)
+					-- #endif
+				}),
+			}),
+			o(202736, {	-- Obsidium Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 425,
+				-- #endif
+				maps = {
+					DEEPHOLM,
+					MOUNT_HYJAL,
+					VASHJIR_ABYSSAL_DEPTHS,
+					VASHJIR_KELPTHAR_FOREST,
+					VASHJIR_SHIMMERING_EXPANSE,
+				},
+				sym = gather(
+					53038,	-- Obsidium Ore
+					108307	-- Obsidium Ore Nugget
+				),
+			}),
+			o(202737, {	-- Pyrite Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 525,
+				-- #endif
+				maps = {
+					TWILIGHT_HIGHLANDS,
+					ULDUM,
+				},
+				sym = gather(
+					52183,	-- Pyrite Ore
+					108309	-- Pyrite Ore Nugget
+				),
+			}),
+			o(202741, {	-- Rich Elementium Vein
+				-- #if BEFORE 6.0.0
+				learnedAt = 500,
+				-- #endif
+				maps = {
+					TOL_BARAD,
+					TOL_BARAD_PENINSULA,
+					TWILIGHT_HIGHLANDS,
+					ULDUM,
+				},
+				sym = gather({
+					52185,	-- Elementium Ore
+					108308,	-- Elementium Ore Nugget
+					-- #if NOT ANYCLASSIC
+					67282,	-- Elementium Geode (PET!)
+					-- #endif
+				}),
+			}),
+			o(202739, {	-- Rich Obsidium Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 450,
+				-- #endif
+				maps = {
+					DEEPHOLM,
+					MOUNT_HYJAL,
+					VASHJIR_ABYSSAL_DEPTHS,
+					VASHJIR_KELPTHAR_FOREST,
+					VASHJIR_SHIMMERING_EXPANSE,
+				},
+				sym = gather(
+					53038,	-- Obsidium Ore
+					108307	-- Obsidium Ore Nugget
+				),
+			}),
+			o(202740, {	-- Rich Pyrite Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 525,
+				-- #endif
+				maps = {
+					TOL_BARAD,
+					TOL_BARAD_PENINSULA,
+				},
+				sym = gather(
+					52183,	-- Pyrite Ore
+					108309	-- Pyrite Ore Nugget
+				),
+			}),
+		}),
 	}),
 	expansion(EXPANSION.LEGION, {
 		n(ACHIEVEMENTS, timelineSelf({ timeline = { ADDED_10_1_7 } }, {

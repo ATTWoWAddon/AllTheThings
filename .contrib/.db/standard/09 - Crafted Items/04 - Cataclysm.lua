@@ -819,107 +819,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 		}),
 	}),
 	prof(HERBALISM, {
-		header(HEADERS.Spell, 2366, appendAllGroups(sharedData({ requireSkill = HERBALISM, }, {	-- Herb Gathering
-			-- Nodes:
-			o(202749, {	-- Azshara's Veil
-				description = "Can be found near and in waters.",
-				-- #if BEFORE 6.0.0
-				learnedAt = 425,
-				-- #endif
-				maps = {
-					MOUNT_HYJAL,
-					TOL_BARAD_PENINSULA,
-					VASHJIR_ABYSSAL_DEPTHS,
-					VASHJIR_KELPTHAR_FOREST,
-					VASHJIR_SHIMMERING_EXPANSE,
-				},
-				sym = gather(
-					52985,	-- Azshara's Veil
-					108362,	-- Azshara's Veil Stem
-					63122	-- Lifegiving Seed
-				),
-			}),
-			o(202747, {	-- Cinderbloom
-				description = "Mount Hyjal is the better place to look for these.",
-				-- #if BEFORE 6.0.0
-				learnedAt = 425,
-				-- #endif
-				maps = {
-					DEEPHOLM,
-					MOUNT_HYJAL,
-					TOL_BARAD,
-					TOL_BARAD_PENINSULA,
-					TWILIGHT_HIGHLANDS,
-					ULDUM,
-				},
-				sym = gather(
-					52983,	-- Cinderbloom
-					108360,	-- Cinderbloom Petal
-					63122	-- Lifegiving Seed
-				),
-			}),
-			o(202750, {	-- Heartblossom
-				-- #if BEFORE 6.0.0
-				learnedAt = 475,
-				-- #endif
-				maps = { DEEPHOLM },
-				sym = gather(
-					52986,	-- Heartblossom
-					108363,	-- Heartblossom Petal
-					63122	-- Lifegiving Seed
-				),
-			}),
-			o(202748, {	-- Stormvine
-				coords = {
-					{ 22.7, 65.4, VASHJIR_ABYSSAL_DEPTHS },	-- Abandoned Reef
-					{ 41.0, 36.2, VASHJIR_ABYSSAL_DEPTHS },	-- The Scalding Chasm
-					{ 50.4, 35.4, VASHJIR_SHIMMERING_EXPANSE },	-- Silver Tide Trench, beneath
-					{ 38.3, 64.1, VASHJIR_SHIMMERING_EXPANSE },	-- Quel'Dormir Gardens
-				},
-				description = "Can be found near the base of vegetation and structures.",
-				-- #if BEFORE 6.0.0
-				learnedAt = 425,
-				-- #endif
-				maps = {
-					MOUNT_HYJAL,
-					VASHJIR_KELPTHAR_FOREST,
-				},
-				sym = gather(
-					63122,	-- Lifegiving Seed
-					52984,	-- Stormvine
-					108361	-- Stormvine Stalk
-				),
-			}),
-			o(202751, {	-- Twilight Jasmine
-				-- #if BEFORE 6.0.0
-				learnedAt = 525,
-				-- #endif
-				maps = { TWILIGHT_HIGHLANDS },
-				sym = gather(
-					63122,	-- Lifegiving Seed
-					52987,	-- Twilight Jasmine
-					108364	-- Twilight Jasmine Petal
-				),
-			}),
-			o(202752, {	-- Whiptail
-				coords = {
-					{ 39.8, 49.2, TOL_BARAD },	-- Croc swamp
-					{ 56.2, 22.6, ULDUM },	-- Vir'naal Oasis, northeast of Ramkahen
-					{ 49.7, 32.2, ULDUM },	-- Vir'naal Oasis, west of Ramkahen
-					{ 56.6, 48.9, ULDUM },	-- Vir'naal River
-					{ 62.0, 77.9, ULDUM },	-- Vir'naal River Delta
-				},
-				-- #if BEFORE 6.0.0
-				learnedAt = 500,
-				-- #endif
-				sym = gather(
-					63122,	-- Lifegiving Seed
-					52988,	-- Whiptail
-					108365	-- Whiptail Stem
-				),
-			}),
-		}),
-		{	-- Herbs:
+		header(HEADERS.Spell, 2366, {	-- Herb Gathering
 			i(52985, {	-- Azshara's Veil
 				description = "Can be found near and in waters.",
 				maps_disp = {
@@ -1001,7 +901,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				groups = { i(52988) },	-- Whiptail
 				timeline = { ADDED_6_0_2 },
 			}),
-		})),
+		}),
 	}),
 	prof(INSCRIPTION, {
 		-- Inks and reagents:
@@ -1845,104 +1745,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			}),
 		}),
 		-- #endif
-		header(HEADERS.Spell, 2575, appendAllGroups(sharedData({ requireSkill = MINING, }, {	-- Mining
-			-- Nodes
-			o(202738, {	-- Elementium Vein
-				-- #if BEFORE 6.0.0
-				learnedAt = 475,
-				-- #endif
-				maps = {
-					TOL_BARAD,
-					TOL_BARAD_PENINSULA,
-					TWILIGHT_HIGHLANDS,
-					ULDUM,
-				},
-				sym = gather({
-					52185,	-- Elementium Ore
-					108308,	-- Elementium Ore Nugget
-					-- #if NOT ANYCLASSIC
-					67282,	-- Elementium Geode (PET!)
-					-- #endif
-				}),
-			}),
-			o(202736, {	-- Obsidium Deposit
-				-- #if BEFORE 6.0.0
-				learnedAt = 425,
-				-- #endif
-				maps = {
-					DEEPHOLM,
-					MOUNT_HYJAL,
-					VASHJIR_ABYSSAL_DEPTHS,
-					VASHJIR_KELPTHAR_FOREST,
-					VASHJIR_SHIMMERING_EXPANSE,
-				},
-				sym = gather(
-					53038,	-- Obsidium Ore
-					108307	-- Obsidium Ore Nugget
-				),
-			}),
-			o(202737, {	-- Pyrite Deposit
-				-- #if BEFORE 6.0.0
-				learnedAt = 525,
-				-- #endif
-				maps = {
-					TWILIGHT_HIGHLANDS,
-					ULDUM,
-				},
-				sym = gather(
-					52183,	-- Pyrite Ore
-					108309	-- Pyrite Ore Nugget
-				),
-			}),
-			o(202741, {	-- Rich Elementium Vein
-				-- #if BEFORE 6.0.0
-				learnedAt = 500,
-				-- #endif
-				maps = {
-					TOL_BARAD,
-					TOL_BARAD_PENINSULA,
-					TWILIGHT_HIGHLANDS,
-					ULDUM,
-				},
-				sym = gather({
-					52185,	-- Elementium Ore
-					108308,	-- Elementium Ore Nugget
-					-- #if NOT ANYCLASSIC
-					67282,	-- Elementium Geode (PET!)
-					-- #endif
-				}),
-			}),
-			o(202739, {	-- Rich Obsidium Deposit
-				-- #if BEFORE 6.0.0
-				learnedAt = 450,
-				-- #endif
-				maps = {
-					DEEPHOLM,
-					MOUNT_HYJAL,
-					VASHJIR_ABYSSAL_DEPTHS,
-					VASHJIR_KELPTHAR_FOREST,
-					VASHJIR_SHIMMERING_EXPANSE,
-				},
-				sym = gather(
-					53038,	-- Obsidium Ore
-					108307	-- Obsidium Ore Nugget
-				),
-			}),
-			o(202740, {	-- Rich Pyrite Deposit
-				-- #if BEFORE 6.0.0
-				learnedAt = 525,
-				-- #endif
-				maps = {
-					TOL_BARAD,
-					TOL_BARAD_PENINSULA,
-				},
-				sym = gather(
-					52183,	-- Pyrite Ore
-					108309	-- Pyrite Ore Nugget
-				),
-			}),
-		}),
-		{	-- Ores
+		header(HEADERS.Spell, 2575, {	-- Mining
 			i(52185, {	-- Elementium Ore
 				maps_disp = {
 					TOL_BARAD,
@@ -2002,7 +1805,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			i(52180),	-- Nightstone
 			i(52178),	-- Zephyrite
 			--]]
-		})),
+		}),
 		header(HEADERS.Spell, 2656, {	-- Smelting
 			i(52186),	-- Elementium Bar
 			i(53039),	-- Hardened Elementium Bar

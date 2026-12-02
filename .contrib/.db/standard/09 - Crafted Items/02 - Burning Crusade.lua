@@ -1056,162 +1056,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 	prof(HERBALISM, {
 		timeline = { ADDED_2_0_5 },
 		groups = {
-			header(HEADERS.Spell, 2366, appendAllGroups(sharedData({ requireSkill = HERBALISM, }, {	-- Herb Gathering
-				-- Nodes
-				o(181278, {	-- Ancient Lichen
-					-- #if BEFORE 6.0.0
-					learnedAt = 340,
-					-- #endif
-					maps = {
-						AUCHINDOUN_AUCHENAI_CRYPTS,
-						AUCHINDOUN_MANA_TOMBS,
-						AUCHINDOUN_SETHEKK_HALLS,
-						AUCHINDOUN_SHADOW_LABYRINTH,
-						COILFANG_RESERVOIR_SLAVE_PENS,
-						COILFANG_RESERVOIR_STEAMVAULT,
-						COILFANG_RESERVOIR_UNDERBOG,
-					},
-					sym = gather(
-						22790,	-- Ancient Lichen
-						108348,	-- Ancient Lichen Petal
-						22794,	-- Fel Lotus
-						35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
-					),
-				}),
-				o(181271, {	-- Dreaming Glory
-					description = "Found near edges and highly uneven terrain.",
-					-- #if BEFORE 6.0.0
-					learnedAt = 315,
-					-- #endif
-					maps = {
-						BLADES_EDGE_MOUNTAINS,
-						NAGRAND,
-						NETHERSTORM,
-						SHADOWMOON_VALLEY,
-						TEROKKAR_FOREST,
-					},
-					sym = gather(
-						22786,	-- Dreaming Glory
-						108345,	-- Dreaming Glory Petal
-						22794,	-- Fel Lotus
-						35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
-					),
-				}),
-				o(181270, {	-- Felweed
-					-- #if BEFORE 6.0.0
-					learnedAt = 300,
-					-- #endif
-					maps = {
-						BLADES_EDGE_MOUNTAINS,
-						HELLFIRE_PENINSULA,
-						NAGRAND,
-						NETHERSTORM,
-						SHADOWMOON_VALLEY,
-						TEROKKAR_FOREST,
-						ZANGARMARSH,
-					},
-					sym = gather(
-						22795,	-- Fel Blossom
-						22794,	-- Fel Lotus
-						22785,	-- Felweed
-						108344,	-- Felweed Stalk
-						35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
-					),
-				}),
-				o(181276, {	-- Flame Cap
-					-- #if BEFORE 6.0.0
-					learnedAt = 335,
-					-- #endif
-					maps = {
-						COILFANG_RESERVOIR_SLAVE_PENS,
-						COILFANG_RESERVOIR_STEAMVAULT,
-						COILFANG_RESERVOIR_UNDERBOG,
-						ZANGARMARSH,
-					},
-					sym = gather(22788),	-- Flame Cap
-				}),
-				o(181281, {	-- Mana Thistle
-					-- #if BEFORE 6.0.0
-					learnedAt = 375,
-					-- #endif
-					maps = { ISLE_OF_QUELDANAS },
-					sym = gather(
-						22794,	-- Fel Lotus
-						22793,	-- Mana Thistle
-						108351,	-- Mana Thistle Leaf
-						35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
-					),
-				}),
-				o(181279, {	-- Netherbloom
-					-- #if BEFORE 6.0.0
-					learnedAt = 350,
-					-- #endif
-					maps = { NETHERSTORM },
-					sym = gather(
-						22794,	-- Fel Lotus
-						35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
-						22791,	-- Netherbloom
-						108349	-- Netherbloom Leaf
-					),
-				}),
-				o(181280, {	-- Nightmare Vine
-					description = "Although this can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",
-					coords = {
-						{ 63.9, 68.3, BLADES_EDGE_MOUNTAINS },	-- Death's Door
-						{ 34.8, 40.4, BLADES_EDGE_MOUNTAINS },	-- Forge Camp: Wrath
-						{ 29.2, 81.3, BLADES_EDGE_MOUNTAINS },	-- Forge Camp: Terror
-						{ 62.7, 19.5, HELLFIRE_PENINSULA },	-- Throne of Kil'jaeden
-					},
-					-- #if BEFORE 6.0.0
-					learnedAt = 365,
-					-- #endif
-					maps = SHADOWMOON_VALLEY,
-					sym = gather(
-						22794,	-- Fel Lotus
-						35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
-						22797,	-- Nightmare Seed
-						22792,	-- Nightmare Vine
-						108350	-- Nightmare Vine Stem
-					),
-				}),
-				o(181275, {	-- Ragveil
-					-- #if BEFORE 6.0.0
-					learnedAt = 325,
-					-- #endif
-					maps = {
-						COILFANG_RESERVOIR_SLAVE_PENS,
-						COILFANG_RESERVOIR_STEAMVAULT,
-						COILFANG_RESERVOIR_UNDERBOG,
-						ZANGARMARSH,
-					},
-					sym = gather(
-						22794,	-- Fel Lotus
-						35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
-						22787,	-- Ragveil
-						108346	-- Ragveil Cap
-					),
-				}),
-				o(181277, {	-- Terocone
-					description = "Found near the base of trees.",
-					coords = {
-						{ 43.4, 55.8, SHADOWMOON_VALLEY },	-- Sketh'lon Base Camp
-						{ 36.5, 32.5, SHADOWMOON_VALLEY },	-- Sketh'lon Wreckage
-						{ 29.2, 81.3, BLADES_EDGE_MOUNTAINS },	-- Forge Camp: Terror
-						{ 62.7, 19.5, HELLFIRE_PENINSULA },	-- Throne of Kil'jaeden
-					},
-					-- #if BEFORE 6.0.0
-					learnedAt = 325,
-					-- #endif
-					maps = { TEROKKAR_FOREST },
-					sym = gather(
-						22794,	-- Fel Lotus
-						35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
-						22789,	-- Terocone
-						108347	-- Terocone Leaf
-					),
-				}),
-			}),
-			{	-- Herbs
+			header(HEADERS.Spell, 2366, {	-- Herb Gathering
 				i(22790, {	-- Ancient Lichen
 					maps_disp = {
 						AUCHINDOUN_AUCHENAI_CRYPTS,
@@ -1344,7 +1189,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				i(24401, {	-- Unidentified Plant Parts (Quest Item for Zangarmarsh q(9802) and q(9784))
 					maps_disp = ZANGARMARSH,
 				}),
-			})),
+			}),
 		},
 	}),
 	-- #if AFTER WRATH
@@ -2075,101 +1920,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 	prof(MINING, {
 		timeline = { ADDED_2_0_5 },
 		groups = {
-			header(HEADERS.Spell, 2575, appendAllGroups(sharedData({ requireSkill = MINING, }, {	-- Mining
-				-- Nodes
-				o(181556, {	-- Adamantite Deposit
-					-- #if BEFORE 6.0.0
-					learnedAt = 325,
-					-- #endif
-					maps = {
-						BLADES_EDGE_MOUNTAINS,
-						ISLE_OF_QUELDANAS,
-						NAGRAND,
-						NETHERSTORM,
-						SHADOWMOON_VALLEY,
-						TEROKKAR_FOREST,
-						ZANGARMARSH,
-					},
-					sym = gather(
-						23425,	-- Adamantite Ore
-						108302,	-- Adamantite Ore Nugget
-						23427	-- Eternium Ore
-					),
-				}),
-				o(181555, {	-- Fel Iron Deposit
-					-- #if BEFORE 6.0.0
-					learnedAt = 300,
-					-- #endif
-					maps = {
-						BLADES_EDGE_MOUNTAINS,
-						HELLFIRE_PENINSULA,
-						NAGRAND,
-						NETHERSTORM,
-						SHADOWMOON_VALLEY,
-						TEROKKAR_FOREST,
-						ZANGARMARSH,
-					},
-					sym = gather(
-						23424,	-- Fel Iron Ore
-						108301	-- Fel Iron Ore Nugget
-					),
-				}),
-				o(181557, {	-- Khorium Vein
-					-- #if BEFORE 6.0.0
-					learnedAt = 350,
-					-- #endif
-					maps = {
-						AUCHINDOUN_AUCHENAI_CRYPTS,
-						AUCHINDOUN_MANA_TOMBS,
-						AUCHINDOUN_SETHEKK_HALLS,
-						AUCHINDOUN_SHADOW_LABYRINTH,
-						BLADES_EDGE_MOUNTAINS,
-						COILFANG_RESERVOIR_SLAVE_PENS,
-						COILFANG_RESERVOIR_STEAMVAULT,
-						COILFANG_RESERVOIR_UNDERBOG,
-						ISLE_OF_QUELDANAS,
-						NAGRAND,
-						NETHERSTORM,
-						SHADOWMOON_VALLEY,
-						TEROKKAR_FOREST,
-					},
-					sym = gather(
-						23427,	-- Eternium Ore
-						23426,	-- Khorium Ore
-						108304	-- Khorium Ore Nugget
-					),
-				}),
-				o(181569, {	-- Rich Adamantite Deposit
-					-- #if BEFORE 6.0.0
-					learnedAt = 350,
-					-- #endif
-					maps = {
-						BLADES_EDGE_MOUNTAINS,
-						ISLE_OF_QUELDANAS,
-						NAGRAND,
-						NETHERSTORM,
-						SHADOWMOON_VALLEY,
-						TEROKKAR_FOREST,
-						ZANGARMARSH,
-					},
-					sym = gather(
-						23425,	-- Adamantite Ore
-						108302,	-- Adamantite Ore Nugget
-						23427	-- Eternium Ore
-					),
-				}),
-				o(181570, {	-- Rich Adamantite Deposit (Another ID for deposits exclusive to Nagrand.)
-					-- #if BEFORE 6.0.0
-					learnedAt = 350,
-					-- #endif
-					maps = { NAGRAND },
-					sym = gather(
-						23425,	-- Adamantite Ore
-						23427	-- Eternium Ore
-					),
-				}),
-			}),
-			{	-- Ores
+			header(HEADERS.Spell, 2575, {	-- Mining
 				i(23425, {	-- Adamantite Ore
 					maps_disp = {
 						BLADES_EDGE_MOUNTAINS,
@@ -2245,7 +1996,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 					}
 				}),
 				i(35229, {timeline = {ADDED_2_4_0}}),	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
-			})),
+			}),
 			header(HEADERS.Spell, 2656, {	-- Smelting
 				i(23446, {	-- Adamantite Bar
 					cost = ClassicCost({ { "i", 23425, 2 } }),	-- Adamantite Ore
