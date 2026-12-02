@@ -201,6 +201,9 @@ MiniJSON.cs text eol=crlf
 /.contrib/.raw/ItemDB/*.lua text eol=crlf
 /.contrib/.raw/ItemDB/README.txt text eol=lf
 
+# Store the ObjectDB CSV with CRLF in Git and in downloads.
+"/.contrib/.raw/ObjectDB/Retail - ObjectDB.csv" -text whitespace=cr-at-eol
+
 /.contrib/.db/forever/*.lua text eol=lf
 /.contrib/.db/forever/**/*.lua text eol=lf
 
