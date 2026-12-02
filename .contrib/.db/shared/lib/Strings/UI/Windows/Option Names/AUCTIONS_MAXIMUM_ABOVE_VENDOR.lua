@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Máximo acima do preço do vendedor",	-- TODO: verify it.
 		ru = "Максимум сверх цены у торговца",	-- TODO: verify it.
 		cn = "高于商人收购价的金额上限",
-		tw = "高於商人價格的上限",	-- TODO: verify it.
+		tw = "拍賣價與商人收購價的差額上限",
 	},
 })

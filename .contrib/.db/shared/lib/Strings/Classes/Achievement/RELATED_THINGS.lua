@@ -5,5 +5,6 @@ createLocalizationString({
 	text = {
 		en = "Related Things",
 		cn = "相关内容",
+		tw = "相關項目",
 	},
 })
