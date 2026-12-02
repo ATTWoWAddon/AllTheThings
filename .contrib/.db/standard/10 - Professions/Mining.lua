@@ -916,6 +916,431 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			}),
 		}),
 	}),
+	expansion(EXPANSION.MOP, {
+		n(GATHERING_HEADER, {
+			o(209311, {	-- Ghost Iron Deposit
+				maps = {
+					MAP.THE_JADE_FOREST,
+					MAP.VALLEY_OF_THE_FOUR_WINDS,
+					MAP.DREAD_WASTES,
+					MAP.KUN_LAI_SUMMIT,
+					MAP.TOWNLONG_STEPPES,
+					MAP.KRASARANG_WILDS,
+					MAP.VALE_OF_ETERNAL_BLOSSOMS,
+					MAP.TIMELESS_ISLE,
+					MAP.THE_VEILED_STAIR,
+					MAP.NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS,
+					MAP.SHADOPAN_MONASTERY,
+				},
+				sym = gather(
+					72092,	-- Ghost Iron Ore
+					97512,	-- Ghost Iron Nugget
+					76130,	-- Tiger Opal
+					76133,	-- Lapis Lazuli
+					76135,	-- Roguestone
+					76134,	-- Sunstone
+					76137,	-- Alexandrite
+					76136,	-- Pandarian Garnet
+					76131,	-- Primordial Ruby
+					76141,	-- Imperial Amethyst
+					76139,	-- Wild Jade
+					76142,	-- Sun's Radiance
+					76138,	-- River's Heart
+					76140	-- Vermilion Onyx
+				),
+			}),
+			o(221538, {	-- Ghost Iron Deposit
+				maps = { MAP.TIMELESS_ISLE },
+				sym = gather(
+					72092,	-- Ghost Iron Ore
+					97512,	-- Ghost Iron Nugget
+					76136,	-- Pandarian Garnet
+					76134,	-- Sunstone
+					76135,	-- Roguestone
+					76133,	-- Lapis Lazuli
+					76137,	-- Alexandrite
+					76142,	-- Sun's Radiance
+					76131,	-- Primordial Ruby
+					76130,	-- Tiger Opal
+					76139,	-- Wild Jade
+					76138,	-- River's Heart
+					76141,	-- Imperial Amethyst
+					76140	-- Vermilion Onyx
+				),
+			}),
+			o(209312, {	-- Kyparite Deposit
+				maps = {
+					MAP.DREAD_WASTES,
+					MAP.TOWNLONG_STEPPES,
+					MAP.SIEGE_OF_NIUZAO_TEMPLE,
+				},
+				sym = gather(
+					72093,	-- Kyparite
+					97546,	-- Kyparite Fragment
+					76137,	-- Alexandrite
+					76133,	-- Lapis Lazuli
+					76134,	-- Sunstone
+					76130,	-- Tiger Opal
+					76136,	-- Pandarian Garnet
+					76140,	-- Vermilion Onyx
+					76135,	-- Roguestone
+					76141,	-- Imperial Amethyst
+					76138,	-- River's Heart
+					76131,	-- Primordial Ruby
+					76139,	-- Wild Jade
+					76142	-- Sun's Radiance
+				),
+			}),
+			o(209328, {	-- Rich Ghost Iron Deposit
+				maps = {
+					MAP.THE_JADE_FOREST,
+					MAP.VALLEY_OF_THE_FOUR_WINDS,
+					MAP.DREAD_WASTES,
+					MAP.TOWNLONG_STEPPES,
+					MAP.KUN_LAI_SUMMIT,
+					MAP.KRASARANG_WILDS,
+					MAP.VALE_OF_ETERNAL_BLOSSOMS,
+					MAP.TIMELESS_ISLE,
+					MAP.THE_VEILED_STAIR,
+					MAP.SHADOPAN_MONASTERY,
+					MAP.NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS,
+				},
+				sym = gather(
+					72092,	-- Ghost Iron Ore
+					97512,	-- Ghost Iron Nugget
+					76137,	-- Alexandrite
+					76135,	-- Roguestone
+					76134,	-- Sunstone
+					76136,	-- Pandarian Garnet
+					76130,	-- Tiger Opal
+					76133,	-- Lapis Lazuli
+					76142,	-- Sun's Radiance
+					76138,	-- River's Heart
+					76139,	-- Wild Jade
+					76141,	-- Imperial Amethyst
+					76131,	-- Primordial Ruby
+					76140	-- Vermilion Onyx
+				),
+			}),
+			o(221539, {	-- Rich Ghost Iron Deposit
+				maps = { MAP.TIMELESS_ISLE },
+				sym = gather(
+					72092,	-- Ghost Iron Ore
+					97512,	-- Ghost Iron Nugget
+					76130,	-- Tiger Opal
+					76135,	-- Roguestone
+					76136,	-- Pandarian Garnet
+					76137,	-- Alexandrite
+					76134,	-- Sunstone
+					76133,	-- Lapis Lazuli
+					76131,	-- Primordial Ruby
+					76142,	-- Sun's Radiance
+					76141,	-- Imperial Amethyst
+					76140,	-- Vermilion Onyx
+					76138,	-- River's Heart
+					76139	-- Wild Jade
+				),
+			}),
+			o(209329, {	-- Rich Kyparite Deposit
+				maps = {
+					MAP.DREAD_WASTES,
+					MAP.TOWNLONG_STEPPES,
+					MAP.SIEGE_OF_NIUZAO_TEMPLE,
+				},
+				sym = gather(
+					72093,	-- Kyparite
+					97546,	-- Kyparite Fragment
+					76131,	-- Primordial Ruby
+					76135,	-- Roguestone
+					76140,	-- Vermilion Onyx
+					76137,	-- Alexandrite
+					76133,	-- Lapis Lazuli
+					76142,	-- Sun's Radiance
+					76141,	-- Imperial Amethyst
+					76134,	-- Sunstone
+					76130,	-- Tiger Opal
+					76139,	-- Wild Jade
+					76136	-- Pandarian Garnet
+				),
+			}),
+			o(209330, {	-- Rich Trillium Vein
+				maps = {
+					MAP.TOWNLONG_STEPPES,
+					MAP.DREAD_WASTES,
+					MAP.VALE_OF_ETERNAL_BLOSSOMS,
+					MAP.VALLEY_OF_THE_FOUR_WINDS,
+					MAP.THE_JADE_FOREST,
+					MAP.NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS,
+					MAP.TIMELESS_ISLE,
+				},
+				sym = gather(
+					72103,	-- White Trillium Ore
+					72094,	-- Black Trillium Ore
+					76134,	-- Sunstone
+					76135,	-- Roguestone
+					76130,	-- Tiger Opal
+					76137,	-- Alexandrite
+					76136,	-- Pandarian Garnet
+					76133,	-- Lapis Lazuli
+					76141,	-- Imperial Amethyst
+					76140,	-- Vermilion Onyx
+					76142,	-- Sun's Radiance
+					76139,	-- Wild Jade
+					76138,	-- River's Heart
+					76131	-- Primordial Ruby
+				),
+			}),
+			o(221540, {	-- Rich Trillium Vein
+				maps = { MAP.TIMELESS_ISLE },
+				sym = gather(
+					72094,	-- Black Trillium Ore
+					72103,	-- White Trillium Ore
+					76135,	-- Roguestone
+					76130,	-- Tiger Opal
+					76137,	-- Alexandrite
+					76136,	-- Pandarian Garnet
+					76134,	-- Sunstone
+					76133,	-- Lapis Lazuli
+					76142,	-- Sun's Radiance
+					76140,	-- Vermilion Onyx
+					76138,	-- River's Heart
+					76131,	-- Primordial Ruby
+					76141,	-- Imperial Amethyst
+					76139	-- Wild Jade
+				),
+			}),
+			o(209313, {	-- Trillium Vein
+				maps = {
+					MAP.DREAD_WASTES,
+					MAP.KUN_LAI_SUMMIT,
+					MAP.TOWNLONG_STEPPES,
+					MAP.VALE_OF_ETERNAL_BLOSSOMS,
+					MAP.THE_JADE_FOREST,
+					MAP.VALLEY_OF_THE_FOUR_WINDS,
+					MAP.TIMELESS_ISLE,
+					MAP.SHADOPAN_MONASTERY,
+				},
+				sym = gather(
+					72094,	-- Black Trillium Ore
+					72103,	-- White Trillium Ore
+					76136,	-- Pandarian Garnet
+					76130,	-- Tiger Opal
+					76134,	-- Sunstone
+					76133,	-- Lapis Lazuli
+					76135,	-- Roguestone
+					76137,	-- Alexandrite
+					76141,	-- Imperial Amethyst
+					76142,	-- Sun's Radiance
+					76139,	-- Wild Jade
+					76138,	-- River's Heart
+					76131,	-- Primordial Ruby
+					76140	-- Vermilion Onyx
+				),
+			}),
+			o(221541, {	-- Trillium Vein
+				maps = { MAP.TIMELESS_ISLE },
+				sym = gather(
+					72094,	-- Black Trillium Ore
+					72103,	-- White Trillium Ore
+					76133,	-- Lapis Lazuli
+					76136,	-- Pandarian Garnet
+					76135,	-- Roguestone
+					76137,	-- Alexandrite
+					76130,	-- Tiger Opal
+					76142,	-- Sun's Radiance
+					76131,	-- Primordial Ruby
+					76134	-- Sunstone
+				),
+			}),
+		}),
+	}),
+	expansion(EXPANSION.WOD, {
+		n(GATHERING_HEADER, {
+			o(228563, {	-- Blackrock Deposit
+				maps = {
+					MAP.DRAENOR_NAGRAND,
+					MAP.TALADOR,
+					MAP.FROSTFIRE_RIDGE,
+					MAP.DRAENOR_SHADOWMOON_VALLEY,
+					MAP.SPIRES_OF_ARAK,
+					MAP.GORGROND,
+					MAP.LUNARFALL,
+				},
+				sym = gather(
+					109118,	-- Blackrock Ore
+					115508,	-- Draenic Stone
+					109992	-- Blackrock Fragment
+				),
+			}),
+			o(232542, {	-- Blackrock Deposit
+				maps = {
+					MAP.LUNARFALL,
+					MAP.FROSTWALL,
+					MAP.FROSTFIRE_RIDGE,
+					MAP.DRAENOR_SHADOWMOON_VALLEY,
+				},
+				sym = gather(
+					109118,	-- Blackrock Ore
+					115508,	-- Draenic Stone
+					109992	-- Blackrock Fragment
+				),
+			}),
+			o(237359, {	-- Blackrock Deposit
+				sym = gather(
+					115508,	-- Draenic Stone
+					109118,	-- Blackrock Ore
+					109992	-- Blackrock Fragment
+				),
+			}),
+			o(243313, {	-- Blackrock Deposit
+				maps = { MAP.TANAAN_JUNGLE },
+				sym = gather(
+					115508,	-- Draenic Stone
+					109118,	-- Blackrock Ore
+					109992	-- Blackrock Fragment
+				),
+			}),
+			o(228564, {	-- Rich Blackrock Deposit
+				maps = {
+					MAP.DRAENOR_NAGRAND,
+					MAP.DRAENOR_SHADOWMOON_VALLEY,
+					MAP.FROSTFIRE_RIDGE,
+					MAP.TALADOR,
+					MAP.GORGROND,
+					MAP.SPIRES_OF_ARAK,
+					MAP.TANAAN_JUNGLE,
+					MAP.LUNARFALL,
+				},
+				sym = gather(
+					109118,	-- Blackrock Ore
+					115508,	-- Draenic Stone
+					109992	-- Blackrock Fragment
+				),
+			}),
+			o(232543, {	-- Rich Blackrock Deposit
+				maps = {
+					MAP.LUNARFALL,
+					MAP.FROSTWALL,
+					MAP.FROSTFIRE_RIDGE,
+					MAP.DRAENOR_SHADOWMOON_VALLEY,
+				},
+				sym = gather(
+					109118,	-- Blackrock Ore
+					115508,	-- Draenic Stone
+					109992	-- Blackrock Fragment
+				),
+			}),
+			o(237360, {	-- Rich Blackrock Deposit
+				sym = gather(
+					115508,	-- Draenic Stone
+					109118,	-- Blackrock Ore
+					109992	-- Blackrock Fragment
+				),
+			}),
+			o(243312, {	-- Rich Blackrock Deposit
+				maps = { MAP.TANAAN_JUNGLE },
+				sym = gather(
+					115508,	-- Draenic Stone
+					109118,	-- Blackrock Ore
+					109992	-- Blackrock Fragment
+				),
+			}),
+			o(228510, {	-- Rich True Iron Deposit
+				maps = {
+					MAP.DRAENOR_NAGRAND,
+					MAP.DRAENOR_SHADOWMOON_VALLEY,
+					MAP.FROSTFIRE_RIDGE,
+					MAP.TALADOR,
+					MAP.GORGROND,
+					MAP.SPIRES_OF_ARAK,
+				},
+				sym = gather(
+					109119,	-- True Iron Ore
+					115508,	-- Draenic Stone
+					109991	-- True Iron Nugget
+				),
+			}),
+			o(232545, {	-- Rich True Iron Deposit
+				maps = {
+					MAP.LUNARFALL,
+					MAP.FROSTWALL,
+					MAP.DRAENOR_SHADOWMOON_VALLEY,
+					MAP.FROSTFIRE_RIDGE,
+				},
+				sym = gather(
+					109119,	-- True Iron Ore
+					115508,	-- Draenic Stone
+					109991	-- True Iron Nugget
+				),
+			}),
+			o(237357, {	-- Rich True Iron Deposit
+				sym = gather(
+					109119,	-- True Iron Ore
+					115508,	-- Draenic Stone
+					109991	-- True Iron Nugget
+				),
+			}),
+			o(243315, {	-- Rich True Iron Deposit
+				maps = { MAP.TANAAN_JUNGLE },
+				sym = gather(
+					109119,	-- True Iron Ore
+					115508,	-- Draenic Stone
+					109991	-- True Iron Nugget
+				),
+			}),
+			o(230428, {	-- Smoldering True Iron Deposit
+				maps = { MAP.FROSTFIRE_RIDGE },
+				sym = gather(
+					109119,	-- True Iron Ore
+					115508	-- Draenic Stone
+				),
+			}),
+			o(228493, {	-- True Iron Deposit
+				maps = {
+					MAP.DRAENOR_NAGRAND,
+					MAP.TALADOR,
+					MAP.FROSTFIRE_RIDGE,
+					MAP.DRAENOR_SHADOWMOON_VALLEY,
+					MAP.SPIRES_OF_ARAK,
+					MAP.GORGROND,
+					MAP.LUNARFALL,
+				},
+				sym = gather(
+					109119,	-- True Iron Ore
+					115508,	-- Draenic Stone
+					109991	-- True Iron Nugget
+				),
+			}),
+			o(232544, {	-- True Iron Deposit
+				maps = {
+					MAP.LUNARFALL,
+					MAP.FROSTWALL,
+					MAP.FROSTFIRE_RIDGE,
+					MAP.DRAENOR_SHADOWMOON_VALLEY,
+				},
+				sym = gather(
+					109119,	-- True Iron Ore
+					115508,	-- Draenic Stone
+					109991	-- True Iron Nugget
+				),
+			}),
+			o(237358, {	-- True Iron Deposit
+				sym = gather(
+					109119,	-- True Iron Ore
+					115508,	-- Draenic Stone
+					109991	-- True Iron Nugget
+				),
+			}),
+			o(243314, {	-- True Iron Deposit
+				maps = { MAP.TANAAN_JUNGLE },
+				sym = gather(
+					109119,	-- True Iron Ore
+					115508,	-- Draenic Stone
+					109991	-- True Iron Nugget
+				),
+			}),
+		}),
+	}),
 	expansion(EXPANSION.LEGION, {
 		n(ACHIEVEMENTS, timelineSelf({ timeline = { ADDED_10_1_7 } }, {
 			ach(18839),	-- Broken Isles Mining Techniques (automated)
@@ -953,6 +1378,256 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 					},
 				}),
 			},
+		}),
+		n(GATHERING_HEADER, {
+			o(247370, {	-- Brimstone Destroyer Core
+				maps = { MAP.HIGHMOUNTAIN },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(247956, {	-- Brimstone Destroyer Core
+				maps = { MAP.HIGHMOUNTAIN },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(247957, {	-- Brimstone Destroyer Core
+				maps = { MAP.HIGHMOUNTAIN },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(247958, {	-- Brimstone Destroyer Core
+				maps = { MAP.AZSUNA },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(247959, {	-- Brimstone Destroyer Core
+				maps = { MAP.AZSUNA },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(247960, {	-- Brimstone Destroyer Core
+				maps = { MAP.AZSUNA },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(247961, {	-- Brimstone Destroyer Core
+				maps = { MAP.VALSHARAH },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(247962, {	-- Brimstone Destroyer Core
+				maps = { MAP.VALSHARAH },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(247963, {	-- Brimstone Destroyer Core
+				maps = { MAP.VALSHARAH },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(247964, {	-- Brimstone Destroyer Core
+				maps = { MAP.STORMHEIM },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(247965, {	-- Brimstone Destroyer Core
+				maps = { MAP.STORMHEIM },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(247966, {	-- Brimstone Destroyer Core
+				maps = { MAP.STORMHEIM },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(247967, {	-- Brimstone Destroyer Core
+				maps = { MAP.SURAMAR },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(247968, {	-- Brimstone Destroyer Core
+				maps = { MAP.SURAMAR },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(247969, {	-- Brimstone Destroyer Core
+				maps = { MAP.SURAMAR },
+				sym = gather(
+					124444,	-- Infernal Brimstone
+					124502	-- Infernal Brimstone Sample
+				),
+			}),
+			o(272768, {	-- Empyrium Deposit
+				maps = {
+					MAP.KROKUUN,
+					MAP.EREDATH,
+					MAP.ANTORAN_WASTES,
+				},
+				timeline = { ADDED_7_3_0 },
+				sym = gather(
+					151564,	-- Empyrium
+					151860,	-- Empyrium Deposit Chunk
+					151861,	-- Empyrium Dust
+					151862	-- Unusable Empyrium Core
+				),
+			}),
+			o(272780, {	-- Empyrium Seam
+				maps = {
+					MAP.KROKUUN,
+					MAP.ANTORAN_WASTES,
+					MAP.EREDATH,
+				},
+				timeline = { ADDED_7_3_0 },
+				sym = gather(
+					151564,	-- Empyrium
+					151863,	-- Empyrium Seam Chunk
+					151864,	-- Embedded Empyrium Ore
+					151865	-- Empyrium Bits
+				),
+			}),
+			o(241743, {	-- Felslate Deposit
+				maps = {
+					MAP.AZSUNA,
+					MAP.SURAMAR,
+					MAP.VALSHARAH,
+					MAP.STORMHEIM,
+					MAP.HIGHMOUNTAIN,
+					MAP.BROKEN_SHORE,
+					MAP.TRUESHOT_LODGE,
+				},
+				sym = gather(
+					123919,	-- Felslate
+					124496,	-- Felslate Deposit Sample
+					124499	-- Ore-Bound Eye
+				),
+			}),
+			o(255344, {	-- Felslate Seam
+				maps = {
+					MAP.HIGHMOUNTAIN,
+					MAP.BROKEN_SHORE,
+					MAP.SURAMAR,
+					MAP.AZSUNA,
+					MAP.STORMHEIM,
+					MAP.VALSHARAH,
+				},
+				sym = gather(
+					123919,	-- Felslate
+					124497,	-- Felslate Seam Sample
+					124500	-- Severed Arm
+				),
+			}),
+			o(268901, {	-- Felslate Spike
+				maps = { MAP.BROKEN_SHORE },
+				sym = gather(
+					123919,	-- Felslate
+					124496	-- Felslate Deposit Sample
+				),
+			}),
+			o(241726, {	-- Leystone Deposit
+				maps = {
+					MAP.AZSUNA,
+					MAP.SURAMAR,
+					MAP.STORMHEIM,
+					MAP.VALSHARAH,
+					MAP.HIGHMOUNTAIN,
+					MAP.BROKEN_SHORE,
+					MAP.TRUESHOT_LODGE,
+				},
+				sym = gather(
+					123918,	-- Leystone Ore
+					124489,	-- Leystone Deposit Sample
+					124492	-- Torn Journal Page
+				),
+			}),
+			o(253280, {	-- Leystone Seam
+				maps = {
+					MAP.HIGHMOUNTAIN,
+					MAP.BROKEN_SHORE,
+					MAP.SURAMAR,
+					MAP.AZSUNA,
+					MAP.STORMHEIM,
+					MAP.VALSHARAH,
+				},
+				sym = gather(
+					123918,	-- Leystone Ore
+					124490,	-- Leystone Seam Sample
+					124493	-- Battered Mining Pick
+				),
+			}),
+			o(272778, {	-- Rich Empyrium Deposit
+				maps = {
+					MAP.KROKUUN,
+					MAP.ANTORAN_WASTES,
+					MAP.EREDATH,
+				},
+				timeline = { ADDED_7_3_0 },
+				sym = gather(
+					151564,	-- Empyrium
+					151860,	-- Empyrium Deposit Chunk
+					151862,	-- Unusable Empyrium Core
+					151861	-- Empyrium Dust
+				),
+			}),
+			o(245325, {	-- Rich Felslate Deposit
+				maps = {
+					MAP.SURAMAR,
+					MAP.AZSUNA,
+					MAP.VALSHARAH,
+					MAP.STORMHEIM,
+					MAP.HIGHMOUNTAIN,
+					MAP.BROKEN_SHORE,
+					MAP.TRUESHOT_LODGE,
+				},
+				sym = gather(
+					123919,	-- Felslate
+					124496,	-- Felslate Deposit Sample
+					124499	-- Ore-Bound Eye
+				),
+			}),
+			o(245324, {	-- Rich Leystone Deposit
+				maps = {
+					MAP.SURAMAR,
+					MAP.AZSUNA,
+					MAP.VALSHARAH,
+					MAP.STORMHEIM,
+					MAP.HIGHMOUNTAIN,
+					MAP.BROKEN_SHORE,
+					MAP.TRUESHOT_LODGE,
+				},
+				sym = gather(
+					123918,	-- Leystone Ore
+					124489,	-- Leystone Deposit Sample
+					124492	-- Torn Journal Page
+				),
+			}),
 		}),
 		header(HEADERS.Spell, 247853, {	-- Empyrium Seam [Rank 3]
 			provider = { "o", 272780 },	-- Empyrium Seam
@@ -1394,6 +2069,159 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				},
 			}),
 		}),
+		n(GATHERING_HEADER, {
+			o(276616, {	-- Monelite Deposit
+				maps = {
+					MAP.TIRAGARDE_SOUND,
+					MAP.VOLDUN,
+					MAP.STORMSONG_VALLEY,
+					MAP.DRUSTVAR,
+					MAP.NAZMIR,
+					MAP.ZULDAZAR,
+					MAP.MECHAGON,
+					MAP.DAZARALOR,
+					MAP.BORALUS,
+				},
+				sym = gather(152512),	-- Monelite Ore
+			}),
+			o(276619, {	-- Monelite Seam
+				maps = {
+					MAP.TIRAGARDE_SOUND,
+					MAP.STORMSONG_VALLEY,
+					MAP.DRUSTVAR,
+					MAP.ZULDAZAR,
+					MAP.NAZMIR,
+					MAP.MECHAGON,
+					MAP.VOLDUN,
+					MAP.DAZARALOR,
+				},
+				sym = gather(
+					152512,	-- Monelite Ore
+					160905,	-- Lost Anchor Necklace
+					160944	-- An Exquisite Brooch
+				),
+			}),
+			o(325875, {	-- Osmenite Deposit
+				maps = { MAP.NAZJATAR },
+				timeline = { ADDED_8_2_0 },
+				sym = gather(
+					168185,	-- Osmenite Ore
+					168939,	-- Osmenite Shards [A]
+					169597	-- Osmenite Shards [H]
+				),
+			}),
+			o(325874, {	-- Osmenite Seam
+				maps = { MAP.NAZJATAR },
+				timeline = { ADDED_8_2_0 },
+				sym = gather(
+					168185,	-- Osmenite Ore
+					169598,	-- Osmenite Dust [H]
+					168954	-- Osmenite Dust [A]
+				),
+			}),
+			o(276618, {	-- Platinum Deposit
+				maps = {
+					MAP.TIRAGARDE_SOUND,
+					MAP.VOLDUN,
+					MAP.STORMSONG_VALLEY,
+					MAP.DRUSTVAR,
+					MAP.NAZMIR,
+					MAP.ZULDAZAR,
+					MAP.MECHAGON,
+					MAP.DAZARALOR,
+					MAP.BORALUS,
+				},
+				sym = gather(
+					152513,	-- Platinum Ore
+					161078,	-- Exceptional Platinum Shard [A]
+					161079,	-- Exceptional Platinum Shard [H]
+					161085,	-- Tattered Map
+					161088	-- Platinum Map
+				),
+			}),
+			o(276621, {	-- Rich Monelite Deposit
+				maps = {
+					MAP.TIRAGARDE_SOUND,
+					MAP.VOLDUN,
+					MAP.STORMSONG_VALLEY,
+					MAP.DRUSTVAR,
+					MAP.NAZMIR,
+					MAP.ZULDAZAR,
+					MAP.MECHAGON,
+					MAP.DAZARALOR,
+					MAP.BORALUS,
+				},
+				sym = gather(152512),	-- Monelite Ore
+			}),
+			o(325873, {	-- Rich Osmenite Deposit
+				maps = { MAP.NAZJATAR },
+				timeline = { ADDED_8_2_0 },
+				sym = gather(
+					168185,	-- Osmenite Ore
+					169597,	-- Osmenite Shards [H]
+					168939	-- Osmenite Shards [A]
+				),
+			}),
+			o(276623, {	-- Rich Platinum Deposit
+				maps = {
+					MAP.TIRAGARDE_SOUND,
+					MAP.VOLDUN,
+					MAP.STORMSONG_VALLEY,
+					MAP.DRUSTVAR,
+					MAP.NAZMIR,
+					MAP.ZULDAZAR,
+					MAP.DAZARALOR,
+					MAP.BORALUS,
+				},
+				sym = gather(
+					152513,	-- Platinum Ore
+					161078,	-- Exceptional Platinum Shard [A]
+					161085,	-- Tattered Map
+					161079,	-- Exceptional Platinum Shard [H]
+					161088	-- Platinum Map
+				),
+			}),
+			o(276622, {	-- Rich Storm Silver Deposit
+				maps = {
+					MAP.TIRAGARDE_SOUND,
+					MAP.VOLDUN,
+					MAP.STORMSONG_VALLEY,
+					MAP.DRUSTVAR,
+					MAP.NAZMIR,
+					MAP.ZULDAZAR,
+					MAP.MECHAGON,
+					MAP.DAZARALOR,
+					MAP.BORALUS,
+				},
+				sym = gather(152579),	-- Storm Silver Ore
+			}),
+			o(276617, {	-- Storm Silver Deposit
+				maps = {
+					MAP.TIRAGARDE_SOUND,
+					MAP.VOLDUN,
+					MAP.STORMSONG_VALLEY,
+					MAP.DRUSTVAR,
+					MAP.NAZMIR,
+					MAP.ZULDAZAR,
+					MAP.MECHAGON,
+					MAP.DAZARALOR,
+					MAP.BORALUS,
+				},
+				sym = gather(152579),	-- Storm Silver Ore
+			}),
+			o(276620, {	-- Storm Silver Seam
+				maps = {
+					MAP.TIRAGARDE_SOUND,
+					MAP.STORMSONG_VALLEY,
+					MAP.DRUSTVAR,
+					MAP.ZULDAZAR,
+					MAP.NAZMIR,
+					MAP.MECHAGON,
+					MAP.VOLDUN,
+				},
+				sym = gather(152579),	-- Storm Silver Ore
+			}),
+		}),
 		header(HEADERS.Spell, 253335, {	-- Monelite Deposit [Rank 3]
 			providers = {
 				{ "o", 276616 },	-- Monelite Deposit
@@ -1802,6 +2630,193 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			},
 		}),
 	}),
+	expansion(EXPANSION.SL, {
+		n(GATHERING_HEADER, {
+			o(349900, {	-- Elethium Deposit
+				maps = {
+					MAP.ZERETH_MORTIS,
+					MAP.THE_MAW,
+					MAP.KORTHIA,
+					MAP.ARDENWEALD,
+					MAP.MALDRAXXUS,
+					MAP.REVENDRETH,
+					MAP.BASTION,
+				},
+				sym = gather(
+					171833,	-- Elethium Ore
+					171841	-- Shaded Stone
+				),
+			}),
+			o(375331, {	-- Elusive Progenium Deposit
+				maps = { MAP.ZERETH_MORTIS },
+				timeline = { ADDED_9_2_0 },
+				sym = gather(
+					187700,	-- Progenium Ore
+					171841	-- Shaded Stone
+				),
+			}),
+			o(375333, {	-- Elusive Rich Elethium Deposit
+				maps = { MAP.ZERETH_MORTIS },
+				sym = gather(
+					171833,	-- Elethium Ore
+					171841	-- Shaded Stone
+				),
+			}),
+			o(375332, {	-- Elusive Rich Progenium Deposit
+				maps = { MAP.ZERETH_MORTIS },
+				timeline = { ADDED_9_2_0 },
+				sym = gather(
+					187700,	-- Progenium Ore
+					171841	-- Shaded Stone
+				),
+			}),
+			o(349898, {	-- Laestrite Deposit
+				maps = {
+					MAP.ARDENWEALD,
+					MAP.BASTION,
+					MAP.REVENDRETH,
+					MAP.MALDRAXXUS,
+					MAP.ZERETH_MORTIS,
+				},
+				sym = gather(
+					171828,	-- Laestrite Ore
+					171840,	-- Porous Stone
+					171833	-- Elethium Ore
+				),
+			}),
+			o(349981, {	-- Oxxein Deposit
+				maps = { MAP.MALDRAXXUS },
+				sym = gather(
+					171830,	-- Oxxein Ore
+					171840,	-- Porous Stone
+					171841,	-- Shaded Stone
+					171833	-- Elethium Ore
+				),
+			}),
+			o(349982, {	-- Phaedrum Deposit
+				maps = { MAP.ARDENWEALD },
+				sym = gather(
+					171831,	-- Phaedrum Ore
+					177061,	-- Twilight Bark
+					171833	-- Elethium Ore
+				),
+			}),
+			o(355508, {	-- Phaedrum Deposit
+				maps = { MAP.ARDENWEALD },
+				sym = gather(
+					171831,	-- Phaedrum Ore
+					177061,	-- Twilight Bark
+					171833	-- Elethium Ore
+				),
+			}),
+			o(370400, {	-- Progenium Deposit
+				maps = { MAP.ZERETH_MORTIS },
+				timeline = { ADDED_9_2_0 },
+				sym = gather(
+					187700,	-- Progenium Ore
+					171841	-- Shaded Stone
+				),
+			}),
+			o(350082, {	-- Rich Elethium Deposit
+				maps = {
+					MAP.THE_MAW,
+					MAP.ZERETH_MORTIS,
+					MAP.KORTHIA,
+					MAP.ARDENWEALD,
+					MAP.MALDRAXXUS,
+					MAP.REVENDRETH,
+					MAP.BASTION,
+				},
+				sym = gather(
+					171833,	-- Elethium Ore
+					171841	-- Shaded Stone
+				),
+			}),
+			o(349899, {	-- Rich Laestrite Deposit
+				maps = {
+					MAP.ARDENWEALD,
+					MAP.BASTION,
+					MAP.REVENDRETH,
+					MAP.MALDRAXXUS,
+					MAP.ZERETH_MORTIS,
+				},
+				sym = gather(
+					171828,	-- Laestrite Ore
+					171840,	-- Porous Stone
+					171833	-- Elethium Ore
+				),
+			}),
+			o(350085, {	-- Rich Oxxein Deposit
+				maps = { MAP.MALDRAXXUS },
+				sym = gather(
+					171830,	-- Oxxein Ore
+					171840,	-- Porous Stone
+					171841,	-- Shaded Stone
+					171833	-- Elethium Ore
+				),
+			}),
+			o(350087, {	-- Rich Phaedrum Deposit
+				maps = { MAP.ARDENWEALD },
+				sym = gather(
+					171831,	-- Phaedrum Ore
+					177061,	-- Twilight Bark
+					171833	-- Elethium Ore
+				),
+			}),
+			o(355507, {	-- Rich Phaedrum Deposit
+				maps = { MAP.ARDENWEALD },
+				sym = gather(
+					171831,	-- Phaedrum Ore
+					177061,	-- Twilight Bark
+					171833	-- Elethium Ore
+				),
+			}),
+			o(370399, {	-- Rich Progenium Deposit
+				maps = { MAP.ZERETH_MORTIS },
+				timeline = { ADDED_9_2_0 },
+				sym = gather(
+					187700,	-- Progenium Ore
+					171841	-- Shaded Stone
+				),
+			}),
+			o(350084, {	-- Rich Sinvyr Deposit
+				maps = { MAP.REVENDRETH },
+				sym = gather(
+					171832,	-- Sinvyr Ore
+					171840,	-- Porous Stone
+					171841,	-- Shaded Stone
+					171833	-- Elethium Ore
+				),
+			}),
+			o(350086, {	-- Rich Solenium Deposit
+				maps = { MAP.BASTION },
+				sym = gather(
+					171829,	-- Solenium Ore
+					171840,	-- Porous Stone
+					171841,	-- Shaded Stone
+					171833	-- Elethium Ore
+				),
+			}),
+			o(349983, {	-- Sinvyr Deposit
+				maps = { MAP.REVENDRETH },
+				sym = gather(
+					171832,	-- Sinvyr Ore
+					171840,	-- Porous Stone
+					171841,	-- Shaded Stone
+					171833	-- Elethium Ore
+				),
+			}),
+			o(349980, {	-- Solenium Deposit
+				maps = { MAP.BASTION },
+				sym = gather(
+					171829,	-- Solenium Ore
+					171840,	-- Porous Stone
+					171841,	-- Shaded Stone
+					171833	-- Elethium Ore
+				),
+			}),
+		}),
+	}),
 	expansion(EXPANSION.DF, {
 		n(ACHIEVEMENTS, {
 			timeline = { ADDED_10_1_7 },
@@ -2105,6 +3120,1260 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				}),
 			},
 		}),
+		n(GATHERING_HEADER, {
+			o(379248, {	-- Draconium Deposit
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.EMERALD_DREAM,
+					MAP.THALDRASZUS,
+					MAP.OHNAHRAN_PLAINS,
+				},
+				sym = gather(
+					188658,	-- Draconium Ore++
+					189143,	-- Draconium Ore+
+					197754,	-- Salt Deposit
+					190313,	-- Khaz'gorite Ore++
+					190312,	-- Khaz'gorite Ore+
+					190311,	-- Draconium Ore+++
+					201300,	-- Iridescent Ore Fragments
+					190314,	-- Khaz'gorite Ore+++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192838,	-- Queen's Ruby++
+					192844,	-- Vibrant Emerald++
+					192850,	-- Eternity Amber++
+					192847,	-- Sundered Onyx++
+					192841,	-- Mystic Sapphire++
+					192845,	-- Vibrant Emerald+++
+					192851,	-- Eternity Amber+++
+					192839,	-- Queen's Ruby+++
+					192842,	-- Mystic Sapphire+++
+					192857,	-- Malygite++
+					192860,	-- Ysemerald++
+					192848,	-- Sundered Onyx+++
+					192853,	-- Alexstraszite++
+					192867,	-- Nozdorite++
+					192863,	-- Neltharite++
+					192865,	-- Neltharite+++
+					192855,	-- Alexstraszite+++
+					192870,	-- Illimited Diamond++
+					192858,	-- Malygite+++
+					192868,	-- Nozdorite+++
+					192869,	-- Illimited Diamond+
+					192840,	-- Mystic Sapphire+
+					192843	-- Vibrant Emerald+
+				),
+			}),
+			o(379252, {	-- Draconium Deposit
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.THE_PRIMALIST_FUTURE,
+					MAP.ZARALEK_CAVERN,
+					MAP.EMERALD_DREAM,
+					MAP.VALDRAKKEN,
+				},
+				sym = gather(
+					188658,	-- Draconium Ore++
+					197754,	-- Salt Deposit
+					190313,	-- Khaz'gorite Ore++
+					189143,	-- Draconium Ore+
+					190311,	-- Draconium Ore+++
+					190312,	-- Khaz'gorite Ore+
+					201300,	-- Iridescent Ore Fragments
+					190314,	-- Khaz'gorite Ore+++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192850,	-- Eternity Amber++
+					192841,	-- Mystic Sapphire++
+					192838,	-- Queen's Ruby++
+					192847,	-- Sundered Onyx++
+					192844,	-- Vibrant Emerald++
+					192845,	-- Vibrant Emerald+++
+					192851,	-- Eternity Amber+++
+					192848,	-- Sundered Onyx+++
+					192839,	-- Queen's Ruby+++
+					192842,	-- Mystic Sapphire+++
+					192857,	-- Malygite++
+					192860,	-- Ysemerald++
+					192853,	-- Alexstraszite++
+					192863,	-- Neltharite++
+					192867,	-- Nozdorite++
+					203418,	-- Amplified Quaking Stone
+					192855,	-- Alexstraszite+++
+					192865,	-- Neltharite+++
+					192861,	-- Ysemerald+++
+					192868,	-- Nozdorite+++
+					192846,	-- Sundered Onyx+
+					192858,	-- Malygite+++
+					192870,	-- Illimited Diamond++
+					192843,	-- Vibrant Emerald+
+					192837,	-- Queen's Ruby+
+					192849,	-- Eternity Amber+
+					192840	-- Mystic Sapphire+
+				),
+			}),
+			o(407679, {	-- Draconium Deposit
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					188658,	-- Draconium Ore++
+					197754,	-- Salt Deposit
+					190313,	-- Khaz'gorite Ore++
+					190311,	-- Draconium Ore+++
+					189143,	-- Draconium Ore+
+					201300,	-- Iridescent Ore Fragments
+					190312,	-- Khaz'gorite Ore+
+					190314,	-- Khaz'gorite Ore+++
+					192850,	-- Eternity Amber++
+					192847,	-- Sundered Onyx++
+					192838,	-- Queen's Ruby++
+					192844,	-- Vibrant Emerald++
+					192841,	-- Mystic Sapphire++
+					192845,	-- Vibrant Emerald+++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192842,	-- Mystic Sapphire+++
+					192839,	-- Queen's Ruby+++
+					192851,	-- Eternity Amber+++
+					192857,	-- Malygite++
+					192867,	-- Nozdorite++
+					192848,	-- Sundered Onyx+++
+					192853,	-- Alexstraszite++
+					192860,	-- Ysemerald++
+					192863,	-- Neltharite++
+					192865,	-- Neltharite+++
+					192855,	-- Alexstraszite+++
+					192868,	-- Nozdorite+++
+					192861	-- Ysemerald+++
+				),
+			}),
+			o(379272, {	-- Draconium Seam
+				maps = {
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.ZARALEK_CAVERN,
+				},
+				sym = gather(
+					188658,	-- Draconium Ore++
+					190313,	-- Khaz'gorite Ore++
+					190311,	-- Draconium Ore+++
+					197754,	-- Salt Deposit
+					190314,	-- Khaz'gorite Ore+++
+					189143,	-- Draconium Ore+
+					190312,	-- Khaz'gorite Ore+
+					201300,	-- Iridescent Ore Fragments
+					192847,	-- Sundered Onyx++
+					192841,	-- Mystic Sapphire++
+					192850,	-- Eternity Amber++
+					192844,	-- Vibrant Emerald++
+					192838,	-- Queen's Ruby++
+					192842,	-- Mystic Sapphire+++
+					192848,	-- Sundered Onyx+++
+					192839,	-- Queen's Ruby+++
+					192851,	-- Eternity Amber+++
+					192845,	-- Vibrant Emerald+++
+					201301,	-- Iridescent Ore
+					192853,	-- Alexstraszite++
+					192857,	-- Malygite++
+					192863,	-- Neltharite++
+					192867,	-- Nozdorite++
+					192860,	-- Ysemerald++
+					202011,	-- Elementally Charged Stone
+					203418,	-- Amplified Quaking Stone
+					192865,	-- Neltharite+++
+					192861,	-- Ysemerald+++
+					192855,	-- Alexstraszite+++
+					192858,	-- Malygite+++
+					192868,	-- Nozdorite+++
+					192846	-- Sundered Onyx+
+				),
+			}),
+			o(375234, {	-- Hardened Draconium Deposit
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_WAKING_SHORES,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.EMERALD_DREAM,
+					MAP.ZARALEK_CAVERN,
+					MAP.THE_PRIMALIST_FUTURE,
+					MAP.VALDRAKKEN,
+				},
+				sym = gather(
+					188658,	-- Draconium Ore++
+					197754,	-- Salt Deposit
+					190313,	-- Khaz'gorite Ore++
+					190311,	-- Draconium Ore+++
+					189143,	-- Draconium Ore+
+					194062,	-- Unyielding Stone Chunk
+					190312,	-- Khaz'gorite Ore+
+					201300,	-- Iridescent Ore Fragments
+					190314,	-- Khaz'gorite Ore+++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192850,	-- Eternity Amber++
+					192838,	-- Queen's Ruby++
+					192847,	-- Sundered Onyx++
+					192844,	-- Vibrant Emerald++
+					192841,	-- Mystic Sapphire++
+					192839,	-- Queen's Ruby+++
+					192842,	-- Mystic Sapphire+++
+					192851,	-- Eternity Amber+++
+					192845,	-- Vibrant Emerald+++
+					192848,	-- Sundered Onyx+++
+					203418,	-- Amplified Quaking Stone
+					192863,	-- Neltharite++
+					192867,	-- Nozdorite++
+					192853,	-- Alexstraszite++
+					192857,	-- Malygite++
+					192860,	-- Ysemerald++
+					192858,	-- Malygite+++
+					192861,	-- Ysemerald+++
+					192868,	-- Nozdorite+++
+					192855,	-- Alexstraszite+++
+					192865,	-- Neltharite+++
+					192840,	-- Mystic Sapphire+
+					192837,	-- Queen's Ruby+
+					192849,	-- Eternity Amber+
+					192870,	-- Illimited Diamond++
+					192856,	-- Malygite+
+					192862,	-- Neltharite+
+					192846	-- Sundered Onyx+
+				),
+			}),
+			o(381515, {	-- Hardened Serevite Deposit
+				maps = {
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THE_AZURE_SPAN,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.ZARALEK_CAVERN,
+					MAP.EMERALD_DREAM,
+					MAP.THE_PRIMALIST_FUTURE,
+					MAP.VALDRAKKEN,
+				},
+				sym = gather(
+					190396,	-- Serevite Ore++
+					190394,	-- Serevite Ore+++
+					197754,	-- Salt Deposit
+					190395,	-- Serevite Ore+
+					194062,	-- Unyielding Stone Chunk
+					201300,	-- Iridescent Ore Fragments
+					190313,	-- Khaz'gorite Ore++
+					190312,	-- Khaz'gorite Ore+
+					190314,	-- Khaz'gorite Ore+++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192844,	-- Vibrant Emerald++
+					192838,	-- Queen's Ruby++
+					192850,	-- Eternity Amber++
+					192841,	-- Mystic Sapphire++
+					192847,	-- Sundered Onyx++
+					192842,	-- Mystic Sapphire+++
+					192848,	-- Sundered Onyx+++
+					192839,	-- Queen's Ruby+++
+					192845,	-- Vibrant Emerald+++
+					192851,	-- Eternity Amber+++
+					203418,	-- Amplified Quaking Stone
+					192867,	-- Nozdorite++
+					192863,	-- Neltharite++
+					192860,	-- Ysemerald++
+					192853,	-- Alexstraszite++
+					192857,	-- Malygite++
+					192861,	-- Ysemerald+++
+					192865,	-- Neltharite+++
+					192868,	-- Nozdorite+++
+					192855,	-- Alexstraszite+++
+					192858,	-- Malygite+++
+					192843,	-- Vibrant Emerald+
+					192849,	-- Eternity Amber+
+					192837,	-- Queen's Ruby+
+					192846,	-- Sundered Onyx+
+					192840	-- Mystic Sapphire+
+				),
+			}),
+			o(381479, {	-- Hardened Shard
+				maps = {
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THALDRASZUS,
+					MAP.THE_PRIMALIST_FUTURE,
+					MAP.THE_WAKING_SHORES,
+					MAP.EMERALD_DREAM,
+					MAP.ZARALEK_CAVERN,
+					MAP.VALDRAKKEN,
+					MAP.THE_FORBIDDEN_REACH,
+				},
+				sym = gather(
+					190395,	-- Serevite Ore+
+					189143,	-- Draconium Ore+
+					190396,	-- Serevite Ore++
+					190394,	-- Serevite Ore+++
+					188658,	-- Draconium Ore++
+					190311,	-- Draconium Ore+++
+					197754,	-- Salt Deposit
+					190312,	-- Khaz'gorite Ore+
+					190313	-- Khaz'gorite Ore++
+				),
+			}),
+			o(375240, {	-- Infurious Draconium Deposit
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.ZARALEK_CAVERN,
+					MAP.THE_PRIMALIST_FUTURE,
+					MAP.EMERALD_DREAM,
+				},
+				sym = gather(
+					188658,	-- Draconium Ore++
+					197754,	-- Salt Deposit
+					190313,	-- Khaz'gorite Ore++
+					190311,	-- Draconium Ore+++
+					189143,	-- Draconium Ore+
+					201300,	-- Iridescent Ore Fragments
+					190312,	-- Khaz'gorite Ore+
+					190314,	-- Khaz'gorite Ore+++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192847,	-- Sundered Onyx++
+					192850,	-- Eternity Amber++
+					192844,	-- Vibrant Emerald++
+					192838,	-- Queen's Ruby++
+					192841,	-- Mystic Sapphire++
+					192848,	-- Sundered Onyx+++
+					192842,	-- Mystic Sapphire+++
+					192845,	-- Vibrant Emerald+++
+					192851,	-- Eternity Amber+++
+					192865,	-- Neltharite+++
+					192867,	-- Nozdorite++
+					192839,	-- Queen's Ruby+++
+					192853,	-- Alexstraszite++
+					192863,	-- Neltharite++
+					192860,	-- Ysemerald++
+					192855,	-- Alexstraszite+++
+					192837,	-- Queen's Ruby+
+					192861	-- Ysemerald+++
+				),
+			}),
+			o(381519, {	-- Infurious Serevite Deposit
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.ZARALEK_CAVERN,
+					MAP.THE_PRIMALIST_FUTURE,
+					MAP.EMERALD_DREAM,
+					MAP.VALDRAKKEN,
+				},
+				sym = gather(
+					190396,	-- Serevite Ore++
+					190394,	-- Serevite Ore+++
+					197754,	-- Salt Deposit
+					190395,	-- Serevite Ore+
+					201300,	-- Iridescent Ore Fragments
+					190313,	-- Khaz'gorite Ore++
+					190312,	-- Khaz'gorite Ore+
+					190314,	-- Khaz'gorite Ore+++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192838,	-- Queen's Ruby++
+					192841,	-- Mystic Sapphire++
+					192850,	-- Eternity Amber++
+					192844,	-- Vibrant Emerald++
+					192847,	-- Sundered Onyx++
+					192848,	-- Sundered Onyx+++
+					192842,	-- Mystic Sapphire+++
+					192839,	-- Queen's Ruby+++
+					192845,	-- Vibrant Emerald+++
+					192860,	-- Ysemerald++
+					192851,	-- Eternity Amber+++
+					192863,	-- Neltharite++
+					192867,	-- Nozdorite++
+					192853,	-- Alexstraszite++
+					203418,	-- Amplified Quaking Stone
+					192865,	-- Neltharite+++
+					192857,	-- Malygite++
+					192868,	-- Nozdorite+++
+					192870,	-- Illimited Diamond++
+					192858,	-- Malygite+++
+					192846,	-- Sundered Onyx+
+					192861	-- Ysemerald+++
+				),
+			}),
+			o(390138, {	-- Metamorphic Draconium Deposit
+				maps = {
+					MAP.ZARALEK_CAVERN,
+					MAP.EMERALD_DREAM,
+				},
+				sym = gather(
+					188658,	-- Draconium Ore++
+					190311,	-- Draconium Ore+++
+					197754,	-- Salt Deposit
+					190313,	-- Khaz'gorite Ore++
+					201300,	-- Iridescent Ore Fragments
+					190314,	-- Khaz'gorite Ore+++
+					189143,	-- Draconium Ore+
+					190312,	-- Khaz'gorite Ore+
+					192841,	-- Mystic Sapphire++
+					192838,	-- Queen's Ruby++
+					192844,	-- Vibrant Emerald++
+					192850,	-- Eternity Amber++
+					192847,	-- Sundered Onyx++
+					202011,	-- Elementally Charged Stone
+					192845,	-- Vibrant Emerald+++
+					201301,	-- Iridescent Ore
+					192851,	-- Eternity Amber+++
+					192839,	-- Queen's Ruby+++
+					192848,	-- Sundered Onyx+++
+					192842,	-- Mystic Sapphire+++
+					192860,	-- Ysemerald++
+					192863,	-- Neltharite++
+					192853,	-- Alexstraszite++
+					192857,	-- Malygite++
+					192861,	-- Ysemerald+++
+					192868,	-- Nozdorite+++
+					192865,	-- Neltharite+++
+					192867,	-- Nozdorite++
+					192855,	-- Alexstraszite+++
+					192858,	-- Malygite+++
+					192840	-- Mystic Sapphire+
+				),
+			}),
+			o(390137, {	-- Metamorphic Serevite Deposit
+				maps = {
+					MAP.ZARALEK_CAVERN,
+					MAP.EMERALD_DREAM,
+				},
+				sym = gather(
+					190396,	-- Serevite Ore++
+					190394,	-- Serevite Ore+++
+					197754,	-- Salt Deposit
+					201300,	-- Iridescent Ore Fragments
+					190313,	-- Khaz'gorite Ore++
+					190395,	-- Serevite Ore+
+					190314,	-- Khaz'gorite Ore+++
+					192841,	-- Mystic Sapphire++
+					192847,	-- Sundered Onyx++
+					192838,	-- Queen's Ruby++
+					192844,	-- Vibrant Emerald++
+					192850,	-- Eternity Amber++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192839,	-- Queen's Ruby+++
+					192848,	-- Sundered Onyx+++
+					192842,	-- Mystic Sapphire+++
+					192851,	-- Eternity Amber+++
+					190312,	-- Khaz'gorite Ore+
+					192845,	-- Vibrant Emerald+++
+					192857,	-- Malygite++
+					192863,	-- Neltharite++
+					192867,	-- Nozdorite++
+					192853,	-- Alexstraszite++
+					192868,	-- Nozdorite+++
+					192860,	-- Ysemerald++
+					192855,	-- Alexstraszite+++
+					192858,	-- Malygite+++
+					192861,	-- Ysemerald+++
+					192865	-- Neltharite+++
+				),
+			}),
+			o(398747, {	-- Metamorphic Spire
+				maps = {
+					MAP.ZARALEK_CAVERN,
+					MAP.EMERALD_DREAM,
+				},
+				sym = gather(
+					190395,	-- Serevite Ore+
+					189143,	-- Draconium Ore+
+					190396,	-- Serevite Ore++
+					188658,	-- Draconium Ore++
+					190394,	-- Serevite Ore+++
+					190311	-- Draconium Ore+++
+				),
+			}),
+			o(375235, {	-- Molten Draconium Deposit
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.THE_AZURE_SPAN,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.THALDRASZUS,
+					MAP.ZARALEK_CAVERN,
+					MAP.EMERALD_DREAM,
+					MAP.THE_PRIMALIST_FUTURE,
+				},
+				sym = gather(
+					188658,	-- Draconium Ore++
+					197754,	-- Salt Deposit
+					190313,	-- Khaz'gorite Ore++
+					190311,	-- Draconium Ore+++
+					189143,	-- Draconium Ore+
+					194039,	-- Heated Ore Sample
+					201300,	-- Iridescent Ore Fragments
+					190312,	-- Khaz'gorite Ore+
+					190314,	-- Khaz'gorite Ore+++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192850,	-- Eternity Amber++
+					192838,	-- Queen's Ruby++
+					192841,	-- Mystic Sapphire++
+					192844,	-- Vibrant Emerald++
+					192847,	-- Sundered Onyx++
+					192845,	-- Vibrant Emerald+++
+					192839,	-- Queen's Ruby+++
+					192842,	-- Mystic Sapphire+++
+					192848,	-- Sundered Onyx+++
+					203418,	-- Amplified Quaking Stone
+					192851,	-- Eternity Amber+++
+					192857,	-- Malygite++
+					192853,	-- Alexstraszite++
+					192863,	-- Neltharite++
+					192867,	-- Nozdorite++
+					192860,	-- Ysemerald++
+					192865,	-- Neltharite+++
+					192868,	-- Nozdorite+++
+					192855,	-- Alexstraszite+++
+					192858,	-- Malygite+++
+					192861,	-- Ysemerald+++
+					192846	-- Sundered Onyx+
+				),
+			}),
+			o(381516, {	-- Molten Serevite Deposit
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.THALDRASZUS,
+					MAP.ZARALEK_CAVERN,
+					MAP.EMERALD_DREAM,
+					MAP.THE_PRIMALIST_FUTURE,
+					MAP.VALDRAKKEN,
+				},
+				sym = gather(
+					190396,	-- Serevite Ore++
+					190394,	-- Serevite Ore+++
+					197754,	-- Salt Deposit
+					190395,	-- Serevite Ore+
+					194039,	-- Heated Ore Sample
+					201300,	-- Iridescent Ore Fragments
+					190313,	-- Khaz'gorite Ore++
+					190312,	-- Khaz'gorite Ore+
+					190314,	-- Khaz'gorite Ore+++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192850,	-- Eternity Amber++
+					192844,	-- Vibrant Emerald++
+					192841,	-- Mystic Sapphire++
+					192847,	-- Sundered Onyx++
+					192838,	-- Queen's Ruby++
+					192842,	-- Mystic Sapphire+++
+					192848,	-- Sundered Onyx+++
+					192845,	-- Vibrant Emerald+++
+					192851,	-- Eternity Amber+++
+					192839,	-- Queen's Ruby+++
+					203418,	-- Amplified Quaking Stone
+					192857,	-- Malygite++
+					192863,	-- Neltharite++
+					192860,	-- Ysemerald++
+					192853,	-- Alexstraszite++
+					192867,	-- Nozdorite++
+					192865,	-- Neltharite+++
+					192868,	-- Nozdorite+++
+					192861,	-- Ysemerald+++
+					192855,	-- Alexstraszite+++
+					192858,	-- Malygite+++
+					192843,	-- Vibrant Emerald+
+					192856,	-- Malygite+
+					192837,	-- Queen's Ruby+
+					192849,	-- Eternity Amber+
+					192870,	-- Illimited Diamond++
+					192846	-- Sundered Onyx+
+				),
+			}),
+			o(375239, {	-- Primal Draconium Deposit
+				maps = {
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.THALDRASZUS,
+					MAP.THE_PRIMALIST_FUTURE,
+					MAP.ZARALEK_CAVERN,
+					MAP.EMERALD_DREAM,
+				},
+				sym = gather(
+					188658,	-- Draconium Ore++
+					190311,	-- Draconium Ore+++
+					197754,	-- Salt Deposit
+					190313,	-- Khaz'gorite Ore++
+					189143,	-- Draconium Ore+
+					201300,	-- Iridescent Ore Fragments
+					190312,	-- Khaz'gorite Ore+
+					194039,	-- Heated Ore Sample
+					194062,	-- Unyielding Stone Chunk
+					190314,	-- Khaz'gorite Ore+++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192838,	-- Queen's Ruby++
+					192847,	-- Sundered Onyx++
+					192850,	-- Eternity Amber++
+					192844,	-- Vibrant Emerald++
+					192841,	-- Mystic Sapphire++
+					192851,	-- Eternity Amber+++
+					192845,	-- Vibrant Emerald+++
+					192842,	-- Mystic Sapphire+++
+					192839,	-- Queen's Ruby+++
+					192848,	-- Sundered Onyx+++
+					192857,	-- Malygite++
+					203418,	-- Amplified Quaking Stone
+					192863,	-- Neltharite++
+					192853,	-- Alexstraszite++
+					192867,	-- Nozdorite++
+					192860,	-- Ysemerald++
+					192855,	-- Alexstraszite+++
+					192865,	-- Neltharite+++
+					192858,	-- Malygite+++
+					192868,	-- Nozdorite+++
+					192861,	-- Ysemerald+++
+					192849,	-- Eternity Amber+
+					192840	-- Mystic Sapphire+
+				),
+			}),
+			o(381518, {	-- Primal Serevite Deposit
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.THE_WAKING_SHORES,
+					MAP.ZARALEK_CAVERN,
+					MAP.THALDRASZUS,
+					MAP.EMERALD_DREAM,
+					MAP.THE_PRIMALIST_FUTURE,
+					MAP.VALDRAKKEN,
+				},
+				sym = gather(
+					190396,	-- Serevite Ore++
+					190394,	-- Serevite Ore+++
+					197754,	-- Salt Deposit
+					190395,	-- Serevite Ore+
+					201300,	-- Iridescent Ore Fragments
+					194062,	-- Unyielding Stone Chunk
+					194039,	-- Heated Ore Sample
+					190313,	-- Khaz'gorite Ore++
+					190312,	-- Khaz'gorite Ore+
+					190314,	-- Khaz'gorite Ore+++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192847,	-- Sundered Onyx++
+					192841,	-- Mystic Sapphire++
+					192844,	-- Vibrant Emerald++
+					192850,	-- Eternity Amber++
+					192838,	-- Queen's Ruby++
+					192845,	-- Vibrant Emerald+++
+					192842,	-- Mystic Sapphire+++
+					192848,	-- Sundered Onyx+++
+					192851,	-- Eternity Amber+++
+					192839,	-- Queen's Ruby+++
+					203418,	-- Amplified Quaking Stone
+					192857,	-- Malygite++
+					192863,	-- Neltharite++
+					192867,	-- Nozdorite++
+					192860,	-- Ysemerald++
+					192853,	-- Alexstraszite++
+					192855,	-- Alexstraszite+++
+					192858,	-- Malygite+++
+					192865,	-- Neltharite+++
+					192868,	-- Nozdorite+++
+					192861,	-- Ysemerald+++
+					192849,	-- Eternity Amber+
+					192852,	-- Alexstraszite+
+					192846,	-- Sundered Onyx+
+					192837	-- Queen's Ruby+
+				),
+			}),
+			o(384944, {	-- Reverberating Boulder
+				sym = gather(
+					188658,	-- Draconium Ore++
+					190313,	-- Khaz'gorite Ore++
+					197754,	-- Salt Deposit
+					194062,	-- Unyielding Stone Chunk
+					190311,	-- Draconium Ore+++
+					189143,	-- Draconium Ore+
+					190314,	-- Khaz'gorite Ore+++
+					190312,	-- Khaz'gorite Ore+
+					192853,	-- Alexstraszite++
+					192860,	-- Ysemerald++
+					192857,	-- Malygite++
+					192863,	-- Neltharite++
+					192847,	-- Sundered Onyx++
+					192855,	-- Alexstraszite+++
+					192844,	-- Vibrant Emerald++
+					192870,	-- Illimited Diamond++
+					192850,	-- Eternity Amber++
+					192838,	-- Queen's Ruby++
+					192858,	-- Malygite+++
+					192841,	-- Mystic Sapphire++
+					192861,	-- Ysemerald+++
+					192865,	-- Neltharite+++
+					192856,	-- Malygite+
+					192859,	-- Ysemerald+
+					192852,	-- Alexstraszite+
+					192848,	-- Sundered Onyx+++
+					192842,	-- Mystic Sapphire+++
+					192851,	-- Eternity Amber+++
+					192845,	-- Vibrant Emerald+++
+					192869,	-- Illimited Diamond+
+					192862,	-- Neltharite+
+					192867,	-- Nozdorite++
+					192871,	-- Illimited Diamond+++
+					192839,	-- Queen's Ruby+++
+					192868	-- Nozdorite+++
+				),
+			}),
+			o(379263, {	-- Rich Draconium Deposit
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.ZARALEK_CAVERN,
+					MAP.EMERALD_DREAM,
+					MAP.THALDRASZUS,
+					MAP.OHNAHRAN_PLAINS,
+				},
+				sym = gather(
+					188658,	-- Draconium Ore++
+					197754,	-- Salt Deposit
+					190313,	-- Khaz'gorite Ore++
+					190311,	-- Draconium Ore+++
+					189143,	-- Draconium Ore+
+					190312,	-- Khaz'gorite Ore+
+					201300,	-- Iridescent Ore Fragments
+					190314,	-- Khaz'gorite Ore+++
+					192838,	-- Queen's Ruby++
+					192841,	-- Mystic Sapphire++
+					192847,	-- Sundered Onyx++
+					192850,	-- Eternity Amber++
+					192870,	-- Illimited Diamond++
+					192844,	-- Vibrant Emerald++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192848,	-- Sundered Onyx+++
+					192845,	-- Vibrant Emerald+++
+					192851,	-- Eternity Amber+++
+					192839,	-- Queen's Ruby+++
+					192871,	-- Illimited Diamond+++
+					192842,	-- Mystic Sapphire+++
+					192863,	-- Neltharite++
+					192867,	-- Nozdorite++
+					192853,	-- Alexstraszite++
+					192860,	-- Ysemerald++
+					192857,	-- Malygite++
+					192855,	-- Alexstraszite+++
+					192865,	-- Neltharite+++
+					192868,	-- Nozdorite+++
+					192858,	-- Malygite+++
+					192861,	-- Ysemerald+++
+					192849,	-- Eternity Amber+
+					192843	-- Vibrant Emerald+
+				),
+			}),
+			o(379267, {	-- Rich Draconium Deposit
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.THALDRASZUS,
+					MAP.THE_PRIMALIST_FUTURE,
+				},
+				sym = gather(
+					188658,	-- Draconium Ore++
+					197754,	-- Salt Deposit
+					190313,	-- Khaz'gorite Ore++
+					189143,	-- Draconium Ore+
+					190311,	-- Draconium Ore+++
+					190312,	-- Khaz'gorite Ore+
+					201300,	-- Iridescent Ore Fragments
+					190314,	-- Khaz'gorite Ore+++
+					192870,	-- Illimited Diamond++
+					192844,	-- Vibrant Emerald++
+					192841,	-- Mystic Sapphire++
+					192850,	-- Eternity Amber++
+					192838,	-- Queen's Ruby++
+					192847,	-- Sundered Onyx++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192845,	-- Vibrant Emerald+++
+					192848,	-- Sundered Onyx+++
+					192871,	-- Illimited Diamond+++
+					192851,	-- Eternity Amber+++
+					192842,	-- Mystic Sapphire+++
+					192839,	-- Queen's Ruby+++
+					192867,	-- Nozdorite++
+					192863,	-- Neltharite++
+					192857,	-- Malygite++
+					192860,	-- Ysemerald++
+					192853,	-- Alexstraszite++
+					203418,	-- Amplified Quaking Stone
+					192861,	-- Ysemerald+++
+					192855,	-- Alexstraszite+++
+					192865,	-- Neltharite+++
+					192868,	-- Nozdorite+++
+					192837,	-- Queen's Ruby+
+					192869,	-- Illimited Diamond+
+					192858,	-- Malygite+++
+					192840,	-- Mystic Sapphire+
+					192866,	-- Nozdorite+
+					192843	-- Vibrant Emerald+
+				),
+			}),
+			o(407681, {	-- Rich Draconium Deposit
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					188658,	-- Draconium Ore++
+					197754,	-- Salt Deposit
+					190313,	-- Khaz'gorite Ore++
+					190311,	-- Draconium Ore+++
+					189143,	-- Draconium Ore+
+					201300,	-- Iridescent Ore Fragments
+					190314,	-- Khaz'gorite Ore+++
+					190312,	-- Khaz'gorite Ore+
+					192850,	-- Eternity Amber++
+					192847,	-- Sundered Onyx++
+					192838,	-- Queen's Ruby++
+					192844,	-- Vibrant Emerald++
+					192870,	-- Illimited Diamond++
+					192841,	-- Mystic Sapphire++
+					192845,	-- Vibrant Emerald+++
+					192839,	-- Queen's Ruby+++
+					192848,	-- Sundered Onyx+++
+					192851,	-- Eternity Amber+++
+					192871,	-- Illimited Diamond+++
+					192842,	-- Mystic Sapphire+++
+					202011,	-- Elementally Charged Stone
+					201301,	-- Iridescent Ore
+					192853,	-- Alexstraszite++
+					192863,	-- Neltharite++
+					192867,	-- Nozdorite++
+					192860,	-- Ysemerald++
+					192857,	-- Malygite++
+					192855,	-- Alexstraszite+++
+					192849,	-- Eternity Amber+
+					192858,	-- Malygite+++
+					192846,	-- Sundered Onyx+
+					192861	-- Ysemerald+++
+				),
+			}),
+			o(381104, {	-- Rich Serevite Deposit
+				maps = {
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.ZARALEK_CAVERN,
+					MAP.EMERALD_DREAM,
+					MAP.VALDRAKKEN,
+					MAP.THE_PRIMALIST_FUTURE,
+				},
+				sym = gather(
+					190396,	-- Serevite Ore++
+					190394,	-- Serevite Ore+++
+					197754,	-- Salt Deposit
+					190395,	-- Serevite Ore+
+					190313,	-- Khaz'gorite Ore++
+					201300,	-- Iridescent Ore Fragments
+					190312,	-- Khaz'gorite Ore+
+					192844,	-- Vibrant Emerald++
+					192847,	-- Sundered Onyx++
+					192841,	-- Mystic Sapphire++
+					192850,	-- Eternity Amber++
+					192838,	-- Queen's Ruby++
+					190314,	-- Khaz'gorite Ore+++
+					192870,	-- Illimited Diamond++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192845,	-- Vibrant Emerald+++
+					192848,	-- Sundered Onyx+++
+					192851,	-- Eternity Amber+++
+					192839,	-- Queen's Ruby+++
+					192842,	-- Mystic Sapphire+++
+					192857,	-- Malygite++
+					192867,	-- Nozdorite++
+					192853,	-- Alexstraszite++
+					192863,	-- Neltharite++
+					192871,	-- Illimited Diamond+++
+					192860,	-- Ysemerald++
+					203418,	-- Amplified Quaking Stone
+					192861,	-- Ysemerald+++
+					192858,	-- Malygite+++
+					192855,	-- Alexstraszite+++
+					192868,	-- Nozdorite+++
+					192865,	-- Neltharite+++
+					192849,	-- Eternity Amber+
+					192843,	-- Vibrant Emerald+
+					192837,	-- Queen's Ruby+
+					192869,	-- Illimited Diamond+
+					192840,	-- Mystic Sapphire+
+					192846,	-- Sundered Onyx+
+					192856,	-- Malygite+
+					192862,	-- Neltharite+
+					192859	-- Ysemerald+
+				),
+			}),
+			o(381105, {	-- Rich Serevite Deposit
+				maps = { MAP.THE_WAKING_SHORES },
+				sym = gather(
+					190396,	-- Serevite Ore++
+					197754,	-- Salt Deposit
+					190395,	-- Serevite Ore+
+					190394,	-- Serevite Ore+++
+					190313,	-- Khaz'gorite Ore++
+					190312,	-- Khaz'gorite Ore+
+					201300,	-- Iridescent Ore Fragments
+					192847,	-- Sundered Onyx++
+					190314,	-- Khaz'gorite Ore+++
+					192844,	-- Vibrant Emerald++
+					192838,	-- Queen's Ruby++
+					192841,	-- Mystic Sapphire++
+					192850,	-- Eternity Amber++
+					192870,	-- Illimited Diamond++
+					202011,	-- Elementally Charged Stone
+					201301,	-- Iridescent Ore
+					192839,	-- Queen's Ruby+++
+					192842,	-- Mystic Sapphire+++
+					192848,	-- Sundered Onyx+++
+					192851,	-- Eternity Amber+++
+					192863,	-- Neltharite++
+					192867,	-- Nozdorite++
+					192857,	-- Malygite++
+					192845,	-- Vibrant Emerald+++
+					192853,	-- Alexstraszite++
+					192871,	-- Illimited Diamond+++
+					192860,	-- Ysemerald++
+					192858,	-- Malygite+++
+					192865,	-- Neltharite+++
+					192868,	-- Nozdorite+++
+					192861,	-- Ysemerald+++
+					192846,	-- Sundered Onyx+
+					192855,	-- Alexstraszite+++
+					192849,	-- Eternity Amber+
+					192840,	-- Mystic Sapphire+
+					192869,	-- Illimited Diamond+
+					192866,	-- Nozdorite+
+					192837,	-- Queen's Ruby+
+					192843,	-- Vibrant Emerald+
+					192859	-- Ysemerald+
+				),
+			}),
+			o(407678, {	-- Rich Serevite Deposit
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					190396,	-- Serevite Ore++
+					190394,	-- Serevite Ore+++
+					197754,	-- Salt Deposit
+					190313,	-- Khaz'gorite Ore++
+					190395,	-- Serevite Ore+
+					201300,	-- Iridescent Ore Fragments
+					190312,	-- Khaz'gorite Ore+
+					192841,	-- Mystic Sapphire++
+					190314,	-- Khaz'gorite Ore+++
+					192844,	-- Vibrant Emerald++
+					192847,	-- Sundered Onyx++
+					192850,	-- Eternity Amber++
+					192838,	-- Queen's Ruby++
+					192870,	-- Illimited Diamond++
+					202011,	-- Elementally Charged Stone
+					192848,	-- Sundered Onyx+++
+					192851,	-- Eternity Amber+++
+					192842,	-- Mystic Sapphire+++
+					192839,	-- Queen's Ruby+++
+					192863,	-- Neltharite++
+					192845,	-- Vibrant Emerald+++
+					201301,	-- Iridescent Ore
+					192857,	-- Malygite++
+					192853,	-- Alexstraszite++
+					192871,	-- Illimited Diamond+++
+					192867,	-- Nozdorite++
+					192860,	-- Ysemerald++
+					192861,	-- Ysemerald+++
+					192868,	-- Nozdorite+++
+					192855,	-- Alexstraszite+++
+					192840	-- Mystic Sapphire+
+				),
+			}),
+			o(381102, {	-- Serevite Deposit
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THALDRASZUS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.ZARALEK_CAVERN,
+					MAP.EMERALD_DREAM,
+					MAP.THE_PRIMALIST_FUTURE,
+					MAP.VALDRAKKEN,
+				},
+				sym = gather(
+					190396,	-- Serevite Ore++
+					197754,	-- Salt Deposit
+					190394,	-- Serevite Ore+++
+					190395,	-- Serevite Ore+
+					201300,	-- Iridescent Ore Fragments
+					190313,	-- Khaz'gorite Ore++
+					190312,	-- Khaz'gorite Ore+
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192838,	-- Queen's Ruby++
+					192847,	-- Sundered Onyx++
+					192841,	-- Mystic Sapphire++
+					192844,	-- Vibrant Emerald++
+					190314,	-- Khaz'gorite Ore+++
+					192850,	-- Eternity Amber++
+					192845,	-- Vibrant Emerald+++
+					192848,	-- Sundered Onyx+++
+					192842,	-- Mystic Sapphire+++
+					192839,	-- Queen's Ruby+++
+					192851,	-- Eternity Amber+++
+					203418,	-- Amplified Quaking Stone
+					192860,	-- Ysemerald++
+					192853,	-- Alexstraszite++
+					192867,	-- Nozdorite++
+					192857,	-- Malygite++
+					192863,	-- Neltharite++
+					192858,	-- Malygite+++
+					192861,	-- Ysemerald+++
+					192868,	-- Nozdorite+++
+					192865,	-- Neltharite+++
+					192855,	-- Alexstraszite+++
+					192846,	-- Sundered Onyx+
+					192870,	-- Illimited Diamond++
+					192849,	-- Eternity Amber+
+					192837,	-- Queen's Ruby+
+					192840,	-- Mystic Sapphire+
+					192843,	-- Vibrant Emerald+
+					192862	-- Neltharite+
+				),
+			}),
+			o(381103, {	-- Serevite Deposit
+				maps = { MAP.THE_WAKING_SHORES },
+				sym = gather(
+					190396,	-- Serevite Ore++
+					190395,	-- Serevite Ore+
+					197754,	-- Salt Deposit
+					190394,	-- Serevite Ore+++
+					201300,	-- Iridescent Ore Fragments
+					190312,	-- Khaz'gorite Ore+
+					190313,	-- Khaz'gorite Ore++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192850,	-- Eternity Amber++
+					192838,	-- Queen's Ruby++
+					190314,	-- Khaz'gorite Ore+++
+					192841,	-- Mystic Sapphire++
+					192844,	-- Vibrant Emerald++
+					192847,	-- Sundered Onyx++
+					192842,	-- Mystic Sapphire+++
+					192851,	-- Eternity Amber+++
+					192863,	-- Neltharite++
+					192839,	-- Queen's Ruby+++
+					192867,	-- Nozdorite++
+					192848,	-- Sundered Onyx+++
+					192860,	-- Ysemerald++
+					192853,	-- Alexstraszite++
+					192845,	-- Vibrant Emerald+++
+					192857,	-- Malygite++
+					192868,	-- Nozdorite+++
+					192865,	-- Neltharite+++
+					192855,	-- Alexstraszite+++
+					192870,	-- Illimited Diamond++
+					192861,	-- Ysemerald+++
+					192858,	-- Malygite+++
+					192843,	-- Vibrant Emerald+
+					192837	-- Queen's Ruby+
+				),
+			}),
+			o(407677, {	-- Serevite Deposit
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					190396,	-- Serevite Ore++
+					190394,	-- Serevite Ore+++
+					197754,	-- Salt Deposit
+					201300,	-- Iridescent Ore Fragments
+					190395,	-- Serevite Ore+
+					190313,	-- Khaz'gorite Ore++
+					190312,	-- Khaz'gorite Ore+
+					192841,	-- Mystic Sapphire++
+					192838,	-- Queen's Ruby++
+					192844,	-- Vibrant Emerald++
+					190314,	-- Khaz'gorite Ore+++
+					192850,	-- Eternity Amber++
+					192847,	-- Sundered Onyx++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192842,	-- Mystic Sapphire+++
+					192845,	-- Vibrant Emerald+++
+					192851,	-- Eternity Amber+++
+					192867,	-- Nozdorite++
+					192848,	-- Sundered Onyx+++
+					192839,	-- Queen's Ruby+++
+					192853,	-- Alexstraszite++
+					192857,	-- Malygite++
+					192863,	-- Neltharite++
+					192860,	-- Ysemerald++
+					192865,	-- Neltharite+++
+					192868,	-- Nozdorite+++
+					192855,	-- Alexstraszite+++
+					192858,	-- Malygite+++
+					192861,	-- Ysemerald+++
+					192840	-- Mystic Sapphire+
+				),
+			}),
+			o(381106, {	-- Serevite Seam
+				maps = {
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.ZARALEK_CAVERN,
+				},
+				sym = gather(
+					190396,	-- Serevite Ore++
+					190394,	-- Serevite Ore+++
+					197754,	-- Salt Deposit
+					190313,	-- Khaz'gorite Ore++
+					201300,	-- Iridescent Ore Fragments
+					190395,	-- Serevite Ore+
+					192847,	-- Sundered Onyx++
+					192838,	-- Queen's Ruby++
+					192844,	-- Vibrant Emerald++
+					190314,	-- Khaz'gorite Ore+++
+					192850,	-- Eternity Amber++
+					192841,	-- Mystic Sapphire++
+					190312,	-- Khaz'gorite Ore+
+					192845,	-- Vibrant Emerald+++
+					192839,	-- Queen's Ruby+++
+					192848,	-- Sundered Onyx+++
+					192851,	-- Eternity Amber+++
+					192842,	-- Mystic Sapphire+++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192860,	-- Ysemerald++
+					192857,	-- Malygite++
+					192867,	-- Nozdorite++
+					192863,	-- Neltharite++
+					192853,	-- Alexstraszite++
+					203418,	-- Amplified Quaking Stone
+					192868,	-- Nozdorite+++
+					192861,	-- Ysemerald+++
+					192855,	-- Alexstraszite+++
+					192865,	-- Neltharite+++
+					192858,	-- Malygite+++
+					192852,	-- Alexstraszite+
+					192840,	-- Mystic Sapphire+
+					192843	-- Vibrant Emerald+
+				),
+			}),
+			o(375238, {	-- Titan-Touched Draconium Deposit
+				maps = {
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.ZARALEK_CAVERN,
+					MAP.EMERALD_DREAM,
+				},
+				sym = gather(
+					188658,	-- Draconium Ore++
+					197754,	-- Salt Deposit
+					190311,	-- Draconium Ore+++
+					190313,	-- Khaz'gorite Ore++
+					189143,	-- Draconium Ore+
+					190312,	-- Khaz'gorite Ore+
+					201300,	-- Iridescent Ore Fragments
+					190314,	-- Khaz'gorite Ore+++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192838,	-- Queen's Ruby++
+					192847,	-- Sundered Onyx++
+					192841,	-- Mystic Sapphire++
+					192850,	-- Eternity Amber++
+					192844,	-- Vibrant Emerald++
+					192842,	-- Mystic Sapphire+++
+					192845,	-- Vibrant Emerald+++
+					192851,	-- Eternity Amber+++
+					192848,	-- Sundered Onyx+++
+					192839,	-- Queen's Ruby+++
+					192857,	-- Malygite++
+					192853,	-- Alexstraszite++
+					192867,	-- Nozdorite++
+					203418,	-- Amplified Quaking Stone
+					192860,	-- Ysemerald++
+					192868,	-- Nozdorite+++
+					192863,	-- Neltharite++
+					192855,	-- Alexstraszite+++
+					192858,	-- Malygite+++
+					192865,	-- Neltharite+++
+					192861,	-- Ysemerald+++
+					192837,	-- Queen's Ruby+
+					192843	-- Vibrant Emerald+
+				),
+			}),
+			o(381517, {	-- Titan-Touched Serevite Deposit
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THALDRASZUS,
+					MAP.ZARALEK_CAVERN,
+					MAP.EMERALD_DREAM,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.VALDRAKKEN,
+				},
+				sym = gather(
+					190396,	-- Serevite Ore++
+					190394,	-- Serevite Ore+++
+					197754,	-- Salt Deposit
+					190395,	-- Serevite Ore+
+					201300,	-- Iridescent Ore Fragments
+					190313,	-- Khaz'gorite Ore++
+					190312,	-- Khaz'gorite Ore+
+					190314,	-- Khaz'gorite Ore+++
+					201301,	-- Iridescent Ore
+					202011,	-- Elementally Charged Stone
+					192838,	-- Queen's Ruby++
+					192841,	-- Mystic Sapphire++
+					192850,	-- Eternity Amber++
+					192847,	-- Sundered Onyx++
+					192844,	-- Vibrant Emerald++
+					192842,	-- Mystic Sapphire+++
+					192839,	-- Queen's Ruby+++
+					192845,	-- Vibrant Emerald+++
+					192848,	-- Sundered Onyx+++
+					192851,	-- Eternity Amber+++
+					192857,	-- Malygite++
+					192853,	-- Alexstraszite++
+					192860,	-- Ysemerald++
+					192863,	-- Neltharite++
+					192867,	-- Nozdorite++
+					192865,	-- Neltharite+++
+					192855,	-- Alexstraszite+++
+					203418,	-- Amplified Quaking Stone
+					192868,	-- Nozdorite+++
+					192861,	-- Ysemerald+++
+					192858,	-- Malygite+++
+					192849,	-- Eternity Amber+
+					192840,	-- Mystic Sapphire+
+					192843	-- Vibrant Emerald+
+				),
+			}),
+		}),
 		n(PROFESSION_NODES_HEADER, sharedData({
 			cost = {{ "c", PROFESSION_KNOWLEDGE.DF.MINING, 1 }}
 		},{
@@ -2210,6 +4479,771 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 		})),
 	}),
 	expansion(EXPANSION.TWW, {
+		n(GATHERING_HEADER, {
+			o(413047, {	-- Aqirite
+				maps = {
+					MAP.HALLOWFALL,
+					MAP.AZJ_KAHET,
+					MAP.THE_RINGING_DEEPS,
+					MAP.UNDERMINE,
+					MAP.EARTHCRAWL_MINES,
+					MAP.SKITTERING_BREACH,
+					MAP.THE_DREAD_PIT,
+					MAP.EXCAVATION_SITE_9,
+					MAP.THE_UNDERKEEP,
+				},
+				sym = gather(
+					210933,	-- Aqirite+
+					210934,	-- Aqirite++
+					210935,	-- Aqirite+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					224838,	-- Null Sliver
+					210939,	-- Null Stone
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(434556, {	-- Aqirite Chunk
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.THE_RINGING_DEEPS,
+					MAP.HALLOWFALL,
+					MAP.SIDESTREET_SLUICE,
+					MAP.AZJ_KAHET,
+					MAP.UNDERMINE,
+					MAP.EARTHCRAWL_MINES,
+					MAP.EXCAVATION_SITE_9,
+					MAP.SKITTERING_BREACH,
+					MAP.THE_UNDERKEEP,
+					MAP.THE_DREAD_PIT,
+					MAP.DORNOGAL,
+				},
+				sym = gather(
+					210933,	-- Aqirite+
+					210934,	-- Aqirite++
+					210935,	-- Aqirite+++
+					210939,	-- Null Stone
+					224583,	-- Slab of Slate
+					224838,	-- Null Sliver
+					217707,	-- Imperfect Null Stone
+					224584,	-- Erosion-Polished Slate
+					210930	-- Bismuth+
+				),
+			}),
+			o(413881, {	-- Aqirite Seam
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.THE_SINKHOLE,
+					MAP.HALLOWFALL,
+					MAP.THE_UNDERKEEP,
+					MAP.SKITTERING_BREACH,
+					MAP.THE_RINGING_DEEPS,
+					MAP.MYCOMANCER_CAVERN,
+				},
+				sym = gather(
+					210933,	-- Aqirite+
+					210934,	-- Aqirite++
+					210935,	-- Aqirite+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					210939,	-- Null Stone
+					224838	-- Null Sliver
+				),
+			}),
+			o(413046, {	-- Bismuth
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.ISLE_OF_DORN,
+					MAP.HALLOWFALL,
+					MAP.AZJ_KAHET,
+					MAP.UNDERMINE,
+					MAP.EARTHCRAWL_MINES,
+					MAP.SKITTERING_BREACH,
+					MAP.THE_DREAD_PIT,
+					MAP.THE_WATERWORKS,
+					MAP.THE_SINKHOLE,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.KRIEGVALS_REST,
+					MAP.EXCAVATION_SITE_9,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.THE_UNDERKEEP,
+					MAP.THE_PROSCENIUM,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.FUNGAL_FOLLY,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.DORNOGAL,
+					MAP.SIDESTREET_SLUICE,
+				},
+				sym = gather(
+					210930,	-- Bismuth+
+					210931,	-- Bismuth++
+					210932,	-- Bismuth+++
+					224583,	-- Slab of Slate
+					224838,	-- Null Sliver
+					217707,	-- Imperfect Null Stone
+					210939,	-- Null Stone
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(434558, {	-- Bismuth Chunk
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.THE_RINGING_DEEPS,
+					MAP.HALLOWFALL,
+					MAP.SKITTERING_BREACH,
+					MAP.THE_DREAD_PIT,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.AZJ_KAHET,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.EARTHCRAWL_MINES,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.KRIEGVALS_REST,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.EXCAVATION_SITE_9,
+					MAP.THE_WATERWORKS,
+					MAP.THE_SINKHOLE,
+					MAP.THE_UNDERKEEP,
+					MAP.SIDESTREET_SLUICE,
+					MAP.FUNGAL_FOLLY,
+					MAP.DORNOGAL,
+				},
+				sym = gather(
+					210930,	-- Bismuth+
+					210931,	-- Bismuth++
+					210932,	-- Bismuth+++
+					224583,	-- Slab of Slate
+					210939,	-- Null Stone
+					224838,	-- Null Sliver
+					224584,	-- Erosion-Polished Slate
+					217707,	-- Imperfect Null Stone
+					210933,	-- Aqirite+
+					210935,	-- Aqirite+++
+					210937,	-- Ironclaw Ore++
+					210938	-- Ironclaw Ore+++
+				),
+			}),
+			o(413880, {	-- Bismuth Seam
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.AZJ_KAHET,
+					MAP.FUNGAL_FOLLY,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.ISLE_OF_DORN,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.THE_UNDERKEEP,
+					MAP.THE_SINKHOLE,
+					MAP.HALLOWFALL,
+					MAP.THE_DREAD_PIT,
+					MAP.SKITTERING_BREACH,
+				},
+				sym = gather(
+					210930,	-- Bismuth+
+					210931,	-- Bismuth++
+					210932,	-- Bismuth+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					210939,	-- Null Stone
+					224838,	-- Null Sliver
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413897, {	-- Camouflaged Aqirite
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.ISLE_OF_DORN,
+					MAP.THE_DREAD_PIT,
+					MAP.EXCAVATION_SITE_9,
+					MAP.EARTHCRAWL_MINES,
+					MAP.UNDERMINE,
+				},
+				sym = gather(
+					210933,	-- Aqirite+
+					210934,	-- Aqirite++
+					210935,	-- Aqirite+++
+					210939,	-- Null Stone
+					224838,	-- Null Sliver
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413889, {	-- Camouflaged Bismuth
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.HALLOWFALL,
+					MAP.AZJ_KAHET,
+					MAP.ISLE_OF_DORN,
+					MAP.FUNGAL_FOLLY,
+					MAP.THE_DREAD_PIT,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.EARTHCRAWL_MINES,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.THE_SINKHOLE,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.KRIEGVALS_REST,
+					MAP.EXCAVATION_SITE_9,
+					MAP.THE_WATERWORKS,
+					MAP.SKITTERING_BREACH,
+					MAP.UNDERMINE,
+				},
+				sym = gather(
+					210930,	-- Bismuth+
+					210931,	-- Bismuth++
+					210932,	-- Bismuth+++
+					224838,	-- Null Sliver
+					224583,	-- Slab of Slate
+					210939,	-- Null Stone
+					217707,	-- Imperfect Null Stone
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413907, {	-- Camouflaged Ironclaw
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.HALLOWFALL,
+					MAP.UNDERMINE,
+				},
+				sym = gather(
+					210936,	-- Ironclaw Ore+
+					210937,	-- Ironclaw Ore++
+					210938,	-- Ironclaw Ore+++
+					224838,	-- Null Sliver
+					224583,	-- Slab of Slate
+					210939,	-- Null Stone
+					217707,	-- Imperfect Null Stone
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413890, {	-- Crystallized Aqirite
+				maps = {
+					MAP.HALLOWFALL,
+					MAP.AZJ_KAHET,
+					MAP.EARTHCRAWL_MINES,
+					MAP.THE_DREAD_PIT,
+					MAP.THE_RINGING_DEEPS,
+					MAP.SKITTERING_BREACH,
+				},
+				sym = gather(
+					213610,	-- Crystalline Powder
+					210933,	-- Aqirite+
+					210934,	-- Aqirite++
+					210935,	-- Aqirite+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					224838,	-- Null Sliver
+					210939,	-- Null Stone
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413883, {	-- Crystallized Bismuth
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.HALLOWFALL,
+					MAP.THE_RINGING_DEEPS,
+					MAP.AZJ_KAHET,
+					MAP.THE_DREAD_PIT,
+					MAP.THE_SINKHOLE,
+					MAP.EARTHCRAWL_MINES,
+					MAP.KRIEGVALS_REST,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.THE_WATERWORKS,
+					MAP.SKITTERING_BREACH,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.THE_PROSCENIUM,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.FUNGAL_FOLLY,
+					MAP.UNDERMINE,
+					MAP.DORNOGAL,
+				},
+				sym = gather(
+					213610,	-- Crystalline Powder
+					210930,	-- Bismuth+
+					210931,	-- Bismuth++
+					210932,	-- Bismuth+++
+					224583,	-- Slab of Slate
+					224838,	-- Null Sliver
+					217707,	-- Imperfect Null Stone
+					210939,	-- Null Stone
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413900, {	-- Crystallized Ironclaw
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.THE_RINGING_DEEPS,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.KRIEGVALS_REST,
+					MAP.UNDERMINE,
+					MAP.THE_WATERWORKS,
+					MAP.EARTHCRAWL_MINES,
+					MAP.THE_DREAD_PIT,
+					MAP.THE_SINKHOLE,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.THE_PROSCENIUM,
+					MAP.SKITTERING_BREACH,
+					MAP.FUNGAL_FOLLY,
+					MAP.DORNOGAL,
+				},
+				sym = gather(
+					213610,	-- Crystalline Powder
+					210936,	-- Ironclaw Ore+
+					210937,	-- Ironclaw Ore++
+					210938,	-- Ironclaw Ore+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					210939,	-- Null Stone
+					224838,	-- Null Sliver
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(523491, {	-- Desolate Deposit
+				maps = {
+					MAP.KARESH,
+					MAP.KARESH_TAZAVESH,
+				},
+				sym = gather(
+					238201,	-- Desolate Talus+
+					238212,	-- Desolate Talus++
+					238213,	-- Desolate Talus+++
+					224583,	-- Slab of Slate
+					246504,	-- Inscrutable Ore (QS!)
+					240216,	-- K'areshi Resonating Stone
+					224838,	-- Null Sliver
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413895, {	-- EZ-Mine Aqirite
+				maps = {
+					MAP.HALLOWFALL,
+					MAP.SKITTERING_BREACH,
+					MAP.THE_RINGING_DEEPS,
+					MAP.THE_UNDERKEEP,
+					MAP.EARTHCRAWL_MINES,
+					MAP.THE_DREAD_PIT,
+					MAP.UNDERMINE,
+					MAP.AZJ_KAHET,
+				},
+				sym = gather(
+					210933,	-- Aqirite+
+					210934,	-- Aqirite++
+					210935,	-- Aqirite+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					210939,	-- Null Stone
+					224838,	-- Null Sliver
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413886, {	-- EZ-Mine Bismuth
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.THE_RINGING_DEEPS,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.EARTHCRAWL_MINES,
+					MAP.THE_UNDERKEEP,
+					MAP.SKITTERING_BREACH,
+					MAP.THE_SINKHOLE,
+					MAP.THE_WATERWORKS,
+					MAP.THE_PROSCENIUM,
+					MAP.THE_DREAD_PIT,
+					MAP.KRIEGVALS_REST,
+					MAP.FUNGAL_FOLLY,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.DORNOGAL,
+					MAP.UNDERMINE,
+				},
+				sym = gather(
+					210930,	-- Bismuth+
+					210931,	-- Bismuth++
+					210932,	-- Bismuth+++
+					224583,	-- Slab of Slate
+					224838,	-- Null Sliver
+					210939,	-- Null Stone
+					217707,	-- Imperfect Null Stone
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413905, {	-- EZ-Mine Ironclaw
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.THE_RINGING_DEEPS,
+					MAP.SKITTERING_BREACH,
+					MAP.THE_UNDERKEEP,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.KRIEGVALS_REST,
+					MAP.THE_WATERWORKS,
+					MAP.EARTHCRAWL_MINES,
+					MAP.THE_PROSCENIUM,
+					MAP.THE_DREAD_PIT,
+					MAP.FUNGAL_FOLLY,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.THE_SINKHOLE,
+					MAP.UNDERMINE,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.DORNOGAL,
+				},
+				sym = gather(
+					210936,	-- Ironclaw Ore+
+					210937,	-- Ironclaw Ore++
+					210938,	-- Ironclaw Ore+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					224838,	-- Null Sliver
+					210939,	-- Null Stone
+					224584,	-- Erosion-Polished Slate
+					210931	-- Bismuth++
+				),
+			}),
+			o(413049, {	-- Ironclaw
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.ISLE_OF_DORN,
+					MAP.UNDERMINE,
+					MAP.SKITTERING_BREACH,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.THE_WATERWORKS,
+					MAP.THE_SINKHOLE,
+					MAP.THE_DREAD_PIT,
+					MAP.EARTHCRAWL_MINES,
+					MAP.KRIEGVALS_REST,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.THE_UNDERKEEP,
+					MAP.THE_PROSCENIUM,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.FUNGAL_FOLLY,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.DORNOGAL,
+				},
+				sym = gather(
+					210936,	-- Ironclaw Ore+
+					210937,	-- Ironclaw Ore++
+					210938,	-- Ironclaw Ore+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					210939,	-- Null Stone
+					224838,	-- Null Sliver
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(440219, {	-- Ironclaw
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210936,	-- Ironclaw Ore+
+					210937,	-- Ironclaw Ore++
+					210938,	-- Ironclaw Ore+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					210939,	-- Null Stone
+					224838	-- Null Sliver
+				),
+			}),
+			o(434557, {	-- Ironclaw Chunk
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.THE_RINGING_DEEPS,
+					MAP.HALLOWFALL,
+					MAP.UNDERMINE,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.THE_SINKHOLE,
+					MAP.FUNGAL_FOLLY,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.KRIEGVALS_REST,
+					MAP.THE_WATERWORKS,
+					MAP.EARTHCRAWL_MINES,
+					MAP.THE_DREAD_PIT,
+					MAP.SKITTERING_BREACH,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.THE_PROSCENIUM,
+					MAP.DORNOGAL,
+				},
+				sym = gather(
+					210936,	-- Ironclaw Ore+
+					210937,	-- Ironclaw Ore++
+					210938,	-- Ironclaw Ore+++
+					224583,	-- Slab of Slate
+					210939,	-- Null Stone
+					224838,	-- Null Sliver
+					217707,	-- Imperfect Null Stone
+					224584,	-- Erosion-Polished Slate
+					210934,	-- Aqirite++
+					210933,	-- Aqirite+
+					210931	-- Bismuth++
+				),
+			}),
+			o(413882, {	-- Ironclaw Seam
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.ISLE_OF_DORN,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.FUNGAL_FOLLY,
+					MAP.THE_SINKHOLE,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.SKITTERING_BREACH,
+					MAP.THE_DREAD_PIT,
+					MAP.THE_UNDERKEEP,
+				},
+				sym = gather(
+					210936,	-- Ironclaw Ore+
+					210937,	-- Ironclaw Ore++
+					210938,	-- Ironclaw Ore+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					210939,	-- Null Stone
+					224838,	-- Null Sliver
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413875, {	-- Rich Aqirite
+				maps = {
+					MAP.HALLOWFALL,
+					MAP.AZJ_KAHET,
+					MAP.THE_RINGING_DEEPS,
+					MAP.UNDERMINE,
+					MAP.EARTHCRAWL_MINES,
+					MAP.EXCAVATION_SITE_9,
+					MAP.SKITTERING_BREACH,
+					MAP.THE_DREAD_PIT,
+					MAP.THE_UNDERKEEP,
+				},
+				sym = gather(
+					210933,	-- Aqirite+
+					210934,	-- Aqirite++
+					210935,	-- Aqirite+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					210939,	-- Null Stone
+					224838,	-- Null Sliver
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413874, {	-- Rich Bismuth
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.ISLE_OF_DORN,
+					MAP.HALLOWFALL,
+					MAP.AZJ_KAHET,
+					MAP.EARTHCRAWL_MINES,
+					MAP.SKITTERING_BREACH,
+					MAP.THE_SINKHOLE,
+					MAP.THE_DREAD_PIT,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.EXCAVATION_SITE_9,
+					MAP.THE_WATERWORKS,
+					MAP.KRIEGVALS_REST,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.THE_PROSCENIUM,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.THE_UNDERKEEP,
+					MAP.FUNGAL_FOLLY,
+					MAP.DORNOGAL,
+					MAP.UNDERMINE,
+				},
+				sym = gather(
+					210930,	-- Bismuth+
+					210931,	-- Bismuth++
+					210932,	-- Bismuth+++
+					224583,	-- Slab of Slate
+					224838,	-- Null Sliver
+					210939,	-- Null Stone
+					217707,	-- Imperfect Null Stone
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(523512, {	-- Rich Desolate Deposit
+				maps = {
+					MAP.KARESH,
+					MAP.KARESH_TAZAVESH,
+				},
+				sym = gather(
+					238201,	-- Desolate Talus+
+					238212,	-- Desolate Talus++
+					238213,	-- Desolate Talus+++
+					224583,	-- Slab of Slate
+					240216,	-- K'areshi Resonating Stone
+					246504,	-- Inscrutable Ore (QS!)
+					224838,	-- Null Sliver
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413877, {	-- Rich Ironclaw
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.THE_RINGING_DEEPS,
+					MAP.SKITTERING_BREACH,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.EARTHCRAWL_MINES,
+					MAP.THE_DREAD_PIT,
+					MAP.THE_WATERWORKS,
+					MAP.THE_SINKHOLE,
+					MAP.KRIEGVALS_REST,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.THE_PROSCENIUM,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.FUNGAL_FOLLY,
+					MAP.THE_UNDERKEEP,
+					MAP.DORNOGAL,
+					MAP.UNDERMINE,
+				},
+				sym = gather(
+					210936,	-- Ironclaw Ore+
+					210937,	-- Ironclaw Ore++
+					210938,	-- Ironclaw Ore+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					210939,	-- Null Stone
+					224838,	-- Null Sliver
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(430335, {	-- Webbed Ore Deposit
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.HALLOWFALL,
+					MAP.THE_RINGING_DEEPS,
+					MAP.AZJ_KAHET,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.EARTHCRAWL_MINES,
+					MAP.SKITTERING_BREACH,
+					MAP.THE_SINKHOLE,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.EXCAVATION_SITE_9,
+					MAP.THE_WATERWORKS,
+					MAP.KRIEGVALS_REST,
+					MAP.THE_DREAD_PIT,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.THE_PROSCENIUM,
+					MAP.FUNGAL_FOLLY,
+					MAP.DORNOGAL,
+				},
+				sym = gather(
+					210930,	-- Bismuth+
+					210931,	-- Bismuth++
+					210932,	-- Bismuth+++
+					224583,	-- Slab of Slate
+					224838,	-- Null Sliver
+					217707,	-- Imperfect Null Stone
+					210939,	-- Null Stone
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(430351, {	-- Webbed Ore Deposit
+				maps = {
+					MAP.HALLOWFALL,
+					MAP.AZJ_KAHET,
+					MAP.THE_RINGING_DEEPS,
+					MAP.EXCAVATION_SITE_9,
+					MAP.EARTHCRAWL_MINES,
+					MAP.THE_DREAD_PIT,
+					MAP.SKITTERING_BREACH,
+				},
+				sym = gather(
+					210933,	-- Aqirite+
+					210934,	-- Aqirite++
+					210935,	-- Aqirite+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					224838,	-- Null Sliver
+					210939,	-- Null Stone
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(430352, {	-- Webbed Ore Deposit
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.THE_RINGING_DEEPS,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.THE_SINKHOLE,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.THE_DREAD_PIT,
+					MAP.THE_WATERWORKS,
+					MAP.THE_PROSCENIUM,
+					MAP.KRIEGVALS_REST,
+					MAP.EARTHCRAWL_MINES,
+					MAP.FUNGAL_FOLLY,
+					MAP.SKITTERING_BREACH,
+					MAP.DORNOGAL,
+				},
+				sym = gather(
+					210936,	-- Ironclaw Ore+
+					210937,	-- Ironclaw Ore++
+					210938,	-- Ironclaw Ore+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					210939,	-- Null Stone
+					224838,	-- Null Sliver
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413892, {	-- Weeping Aqirite
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.HALLOWFALL,
+					MAP.THE_RINGING_DEEPS,
+					MAP.THE_UNDERKEEP,
+					MAP.UNDERMINE,
+					MAP.EXCAVATION_SITE_9,
+					MAP.SKITTERING_BREACH,
+				},
+				sym = gather(
+					213611,	-- Writhing Sample
+					210933,	-- Aqirite+
+					210934,	-- Aqirite++
+					210935,	-- Aqirite+++
+					224583,	-- Slab of Slate
+					217707,	-- Imperfect Null Stone
+					224838,	-- Null Sliver
+					210939,	-- Null Stone
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413884, {	-- Weeping Bismuth
+				maps = {
+					MAP.HALLOWFALL,
+					MAP.AZJ_KAHET,
+					MAP.THE_RINGING_DEEPS,
+					MAP.THE_UNDERKEEP,
+					MAP.EXCAVATION_SITE_9,
+					MAP.UNDERMINE,
+					MAP.SKITTERING_BREACH,
+					MAP.TAK_RETHAN_ABYSS,
+				},
+				sym = gather(
+					213611,	-- Writhing Sample
+					210930,	-- Bismuth+
+					210931,	-- Bismuth++
+					210932,	-- Bismuth+++
+					224583,	-- Slab of Slate
+					224838,	-- Null Sliver
+					210939,	-- Null Stone
+					217707,	-- Imperfect Null Stone
+					224584	-- Erosion-Polished Slate
+				),
+			}),
+			o(413902, {	-- Weeping Ironclaw
+				maps = {
+					MAP.SKITTERING_BREACH,
+					MAP.THE_UNDERKEEP,
+					MAP.TAK_RETHAN_ABYSS,
+				},
+				sym = gather(
+					213611,	-- Writhing Sample
+					210936,	-- Ironclaw Ore+
+					210937,	-- Ironclaw Ore++
+					210938,	-- Ironclaw Ore+++
+					224583,	-- Slab of Slate
+					224838,	-- Null Sliver
+					210939	-- Null Stone
+				),
+			}),
+		}),
 		n(PROFESSION_NODES_HEADER, sharedData({
 			cost = {{ "c", PROFESSION_KNOWLEDGE.TWW.MINING, 1 }}
 		},{

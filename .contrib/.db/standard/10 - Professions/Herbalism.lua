@@ -1246,6 +1246,353 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			}),
 		}),
 	}),
+	expansion(EXPANSION.MOP, {
+		n(GATHERING_HEADER, {
+			o(209355, {	-- Fool's Cap
+				maps = {
+					MAP.DREAD_WASTES,
+					MAP.TOWNLONG_STEPPES,
+					MAP.TIMELESS_ISLE,
+					MAP.THE_JADE_FOREST,
+					MAP.SCARLET_MONASTERY,
+				},
+				sym = gather(
+					79011,	-- Fool's Cap
+					97623,	-- Fool's Cap Spores
+					72238	-- Golden Lotus
+				),
+			}),
+			o(221547, {	-- Fool's Cap
+				maps = { MAP.TIMELESS_ISLE },
+				sym = gather(
+					79011,	-- Fool's Cap
+					97623,	-- Fool's Cap Spores
+					72238	-- Golden Lotus
+				),
+			}),
+			o(209354, {	-- Golden Lotus
+				maps = {
+					MAP.THE_JADE_FOREST,
+					MAP.VALLEY_OF_THE_FOUR_WINDS,
+					MAP.KUN_LAI_SUMMIT,
+					MAP.DREAD_WASTES,
+					MAP.TOWNLONG_STEPPES,
+					MAP.NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS,
+					MAP.VALE_OF_ETERNAL_BLOSSOMS,
+					MAP.KRASARANG_WILDS,
+					MAP.TIMELESS_ISLE,
+					MAP.THE_VEILED_STAIR,
+					MAP.SIEGE_OF_NIUZAO_TEMPLE,
+					MAP.SHADOPAN_MONASTERY,
+					MAP.TEMPLE_OF_THE_JADE_SERPENT,
+				},
+				sym = gather(72238),	-- Golden Lotus
+			}),
+			o(221545, {	-- Golden Lotus
+				maps = { MAP.TIMELESS_ISLE },
+				sym = gather(72238),	-- Golden Lotus
+			}),
+			o(209349, {	-- Green Tea Leaf
+				maps = {
+					MAP.THE_JADE_FOREST,
+					MAP.VALLEY_OF_THE_FOUR_WINDS,
+					MAP.KRASARANG_WILDS,
+					MAP.TOWNLONG_STEPPES,
+					MAP.KUN_LAI_SUMMIT,
+					MAP.DREAD_WASTES,
+					MAP.VALE_OF_ETERNAL_BLOSSOMS,
+					MAP.TEMPLE_OF_THE_JADE_SERPENT,
+					MAP.TIMELESS_ISLE,
+					MAP.SIEGE_OF_NIUZAO_TEMPLE,
+					MAP.SCARLET_MONASTERY,
+					MAP.SCARLET_HALLS_TRAINING_GROUNDS,
+					MAP.NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS,
+				},
+				sym = gather(
+					72234,	-- Green Tea Leaf
+					97619,	-- Torn Green Tea Leaf
+					72238	-- Golden Lotus
+				),
+			}),
+			o(221542, {	-- Green Tea Leaf
+				maps = { MAP.TIMELESS_ISLE },
+				sym = gather(
+					72234,	-- Green Tea Leaf
+					97619,	-- Torn Green Tea Leaf
+					72238	-- Golden Lotus
+				),
+			}),
+			o(209353, {	-- Rain Poppy
+				maps = {
+					MAP.THE_JADE_FOREST,
+					MAP.VALE_OF_ETERNAL_BLOSSOMS,
+					MAP.TIMELESS_ISLE,
+					MAP.NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS,
+				},
+				sym = gather(
+					72237,	-- Rain Poppy
+					97620,	-- Rain Poppy Petal
+					72238	-- Golden Lotus
+				),
+			}),
+			o(221543, {	-- Rain Poppy
+				maps = { MAP.TIMELESS_ISLE },
+				sym = gather(
+					72237,	-- Rain Poppy
+					97620,	-- Rain Poppy Petal
+					72238	-- Golden Lotus
+				),
+			}),
+			o(214510, {	-- Sha-Touched Herb
+				maps = {
+					MAP.DREAD_WASTES,
+					MAP.KUN_LAI_SUMMIT,
+					MAP.VALLEY_OF_THE_FOUR_WINDS,
+					MAP.THE_JADE_FOREST,
+					MAP.TOWNLONG_STEPPES,
+				},
+				sym = gather(
+					89639,	-- Desecrated Herb
+					72234,	-- Green Tea Leaf
+					79010,	-- Snow Lily
+					79011,	-- Fool's Cap
+					97624,	-- Desecrated Herb Pod
+					72238,	-- Golden Lotus
+					97622,	-- Snow Lily Petal
+					97623,	-- Fool's Cap Spores
+					97619	-- Torn Green Tea Leaf
+				),
+			}),
+			o(209350, {	-- Silkweed
+				maps = {
+					MAP.VALLEY_OF_THE_FOUR_WINDS,
+					MAP.KRASARANG_WILDS,
+					MAP.THE_VEILED_STAIR,
+					MAP.THE_JADE_FOREST,
+					MAP.TIMELESS_ISLE,
+				},
+				sym = gather(
+					72235,	-- Silkweed
+					97621,	-- Silkweed Stem
+					72238	-- Golden Lotus
+				),
+			}),
+			o(221544, {	-- Silkweed
+				maps = { MAP.TIMELESS_ISLE },
+				sym = gather(
+					72235,	-- Silkweed
+					97621,	-- Silkweed Stem
+					72238	-- Golden Lotus
+				),
+			}),
+			o(209351, {	-- Snow Lily
+				maps = {
+					MAP.KUN_LAI_SUMMIT,
+					MAP.SHADOPAN_MONASTERY,
+					MAP.TOWNLONG_STEPPES,
+				},
+				sym = gather(
+					79010,	-- Snow Lily
+					97622,	-- Snow Lily Petal
+					72238	-- Golden Lotus
+				),
+			}),
+		}),
+	}),
+	expansion(EXPANSION.WOD, {
+		n(GATHERING_HEADER, {
+			o(228572, {	-- Fireweed
+				maps = {
+					MAP.SPIRES_OF_ARAK,
+					MAP.FROSTFIRE_RIDGE,
+					MAP.FROSTWALL,
+				},
+				sym = gather(
+					109125,	-- Fireweed
+					116053,	-- Draenic Seeds
+					109625	-- Broken Fireweed Stem
+				),
+			}),
+			o(235387, {	-- Fireweed
+				maps = {
+					MAP.LUNARFALL,
+					MAP.FROSTWALL,
+				},
+				sym = gather(
+					109125,	-- Fireweed
+					116053	-- Draenic Seeds
+				),
+			}),
+			o(237396, {	-- Fireweed
+				sym = gather(
+					116053,	-- Draenic Seeds
+					109125,	-- Fireweed
+					109625	-- Broken Fireweed Stem
+				),
+			}),
+			o(228571, {	-- Frostweed
+				maps = {
+					MAP.DRAENOR_SHADOWMOON_VALLEY,
+					MAP.SPIRES_OF_ARAK,
+					MAP.LUNARFALL,
+					MAP.TALADOR,
+				},
+				sym = gather(
+					109124,	-- Frostweed
+					116053,	-- Draenic Seeds
+					109624	-- Broken Frostweed Stem
+				),
+			}),
+			o(233117, {	-- Frostweed
+				maps = {
+					MAP.FROSTFIRE_RIDGE,
+					MAP.FROSTWALL,
+				},
+				sym = gather(
+					109124,	-- Frostweed
+					116053,	-- Draenic Seeds
+					109624	-- Broken Frostweed Stem
+				),
+			}),
+			o(235376, {	-- Frostweed
+				maps = {
+					MAP.LUNARFALL,
+					MAP.FROSTWALL,
+				},
+				sym = gather(
+					109124,	-- Frostweed
+					116053	-- Draenic Seeds
+				),
+			}),
+			o(237398, {	-- Frostweed
+				sym = gather(
+					116053,	-- Draenic Seeds
+					109124,	-- Frostweed
+					109624	-- Broken Frostweed Stem
+				),
+			}),
+			o(228573, {	-- Gorgrond Flytrap
+				maps = {
+					MAP.SPIRES_OF_ARAK,
+					MAP.GORGROND,
+				},
+				sym = gather(
+					109126,	-- Gorgrond Flytrap
+					116053,	-- Draenic Seeds
+					109626	-- Gorgrond Flytrap Ichor
+				),
+			}),
+			o(235388, {	-- Gorgrond Flytrap
+				maps = {
+					MAP.LUNARFALL,
+					MAP.FROSTWALL,
+				},
+				sym = gather(
+					109126,	-- Gorgrond Flytrap
+					116053	-- Draenic Seeds
+				),
+			}),
+			o(237402, {	-- Gorgrond Flytrap
+				sym = gather(
+					116053,	-- Draenic Seeds
+					109126,	-- Gorgrond Flytrap
+					109626	-- Gorgrond Flytrap Ichor
+				),
+			}),
+			o(228575, {	-- Nagrand Arrowbloom
+				maps = {
+					MAP.DRAENOR_NAGRAND,
+					MAP.SPIRES_OF_ARAK,
+					MAP.TALADOR,
+				},
+				sym = gather(
+					116053,	-- Draenic Seeds
+					109128,	-- Nagrand Arrowbloom
+					109628	-- Nagrand Arrowbloom Petal
+				),
+			}),
+			o(235390, {	-- Nagrand Arrowbloom
+				maps = {
+					MAP.LUNARFALL,
+					MAP.FROSTWALL,
+				},
+				sym = gather(
+					109128,	-- Nagrand Arrowbloom
+					116053	-- Draenic Seeds
+				),
+			}),
+			o(237406, {	-- Nagrand Arrowbloom
+				sym = gather(
+					116053,	-- Draenic Seeds
+					109128,	-- Nagrand Arrowbloom
+					109628	-- Nagrand Arrowbloom Petal
+				),
+			}),
+			o(228574, {	-- Starflower
+				maps = {
+					MAP.DRAENOR_SHADOWMOON_VALLEY,
+					MAP.SPIRES_OF_ARAK,
+					MAP.LUNARFALL,
+				},
+				sym = gather(
+					109127,	-- Starflower
+					116053,	-- Draenic Seeds
+					109627	-- Starflower Petal
+				),
+			}),
+			o(235389, {	-- Starflower
+				maps = {
+					MAP.LUNARFALL,
+					MAP.FROSTWALL,
+				},
+				sym = gather(
+					109127,	-- Starflower
+					116053	-- Draenic Seeds
+				),
+			}),
+			o(237404, {	-- Starflower
+				sym = gather(
+					116053,	-- Draenic Seeds
+					109127,	-- Starflower
+					109627	-- Starflower Petal
+				),
+			}),
+			o(228576, {	-- Talador Orchid
+				maps = {
+					MAP.TALADOR,
+					MAP.SPIRES_OF_ARAK,
+				},
+				sym = gather(116053),	-- Draenic Seeds
+			}),
+			o(235391, {	-- Talador Orchid
+				maps = {
+					MAP.LUNARFALL,
+					MAP.FROSTWALL,
+				},
+				sym = gather(116053),	-- Draenic Seeds
+			}),
+			o(237400, {	-- Talador Orchid
+				maps = { MAP.SPIRES_OF_ARAK },
+				sym = gather(116053),	-- Draenic Seeds
+			}),
+			o(243334, {	-- Withered Herb
+				maps = { MAP.TANAAN_JUNGLE },
+				sym = gather(
+					116053,	-- Draenic Seeds
+					109124,	-- Frostweed
+					109128,	-- Nagrand Arrowbloom
+					109127,	-- Starflower
+					109125,	-- Fireweed
+					109126,	-- Gorgrond Flytrap
+					109625,	-- Broken Fireweed Stem
+					109624,	-- Broken Frostweed Stem
+					109626,	-- Gorgrond Flytrap Ichor
+					109627,	-- Starflower Petal
+					109628	-- Nagrand Arrowbloom Petal
+				),
+			}),
+		}),
+	}),
 	expansion(EXPANSION.LEGION, {
 		n(ACHIEVEMENTS, {
 			ach(18837, {	-- Broken Isles Herbalism Techniques
@@ -1273,6 +1620,285 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 						sourceQuests = { 40039 },	-- Tharillon's Fall
 					}),
 				},
+			}),
+		}),
+		n(GATHERING_HEADER, {
+			o(244774, {	-- Aethril
+				maps = {
+					MAP.AZSUNA,
+					MAP.BROKEN_SHORE,
+					MAP.HIGHMOUNTAIN,
+					MAP.STORMHEIM,
+					MAP.VALSHARAH,
+					MAP.SURAMAR,
+				},
+				sym = gather(
+					124101,	-- Aethril
+					129117,	-- Aethril Sample
+					129284,	-- Aethril Seed
+					129135	-- Ragged Strips of Silk
+				),
+			}),
+			o(272782, {	-- Astral Glory
+				maps = { MAP.EREDATH },
+				timeline = { ADDED_7_3_0 },
+				sym = gather(
+					151565,	-- Astral Glory
+					151856,	-- Withered Astral Glory
+					153045,	-- Fel Lasher (PET!)
+					151858,	-- Astral Glory Root Cluster
+					151857	-- Adolescent Astral Glory
+				),
+			}),
+			o(244775, {	-- Dreamleaf
+				maps = {
+					MAP.VALSHARAH,
+					MAP.HIGHMOUNTAIN,
+					MAP.STORMHEIM,
+					MAP.AZSUNA,
+					MAP.SURAMAR,
+				},
+				sym = gather(
+					124102,	-- Dreamleaf
+					129118,	-- Dreamleaf Sample
+					129285	-- Dreamleaf Seed
+				),
+			}),
+			o(244776, {	-- Dreamleaf
+				maps = { MAP.VALSHARAH },
+				sym = gather(
+					124102,	-- Dreamleaf
+					129118,	-- Dreamleaf Sample
+					129136,	-- Blight-Twisted Herb
+					129285	-- Dreamleaf Seed
+				),
+			}),
+			o(269278, {	-- Fel-Encrusted Herb
+				maps = { MAP.BROKEN_SHORE },
+				sym = gather(
+					124101,	-- Aethril
+					124103,	-- Foxflower
+					124102,	-- Dreamleaf
+					124104	-- Fjarnskaggl
+				),
+			}),
+			o(273052, {	-- Fel-Encrusted Herb
+				maps = {
+					MAP.KROKUUN,
+					MAP.ANTORAN_WASTES,
+				},
+				timeline = { ADDED_7_3_0 },
+				sym = gather(
+					151565,	-- Astral Glory
+					151856,	-- Withered Astral Glory
+					151857,	-- Adolescent Astral Glory
+					153045,	-- Fel Lasher (PET!)
+					151858	-- Astral Glory Root Cluster
+				),
+			}),
+			o(269887, {	-- Fel-Encrusted Herb Cluster
+				maps = { MAP.BROKEN_SHORE },
+				sym = gather(
+					124102,	-- Dreamleaf
+					124104,	-- Fjarnskaggl
+					124101,	-- Aethril
+					124103,	-- Foxflower
+					129138,	-- Ram's-Horn Trowel
+					129137	-- Nibbled Foxflower Stem
+				),
+			}),
+			o(273053, {	-- Fel-Encrusted Herb Cluster
+				maps = {
+					MAP.KROKUUN,
+					MAP.ANTORAN_WASTES,
+				},
+				timeline = { ADDED_7_3_0 },
+				sym = gather(
+					151565,	-- Astral Glory
+					151856,	-- Withered Astral Glory
+					151857,	-- Adolescent Astral Glory
+					153045	-- Fel Lasher (PET!)
+				),
+			}),
+			o(244786, {	-- Felwort
+				maps = { MAP.HIGHMOUNTAIN },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(247999, {	-- Felwort
+				maps = { MAP.HIGHMOUNTAIN },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(248000, {	-- Felwort
+				maps = { MAP.HIGHMOUNTAIN },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(248001, {	-- Felwort
+				maps = { MAP.AZSUNA },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(248002, {	-- Felwort
+				maps = { MAP.AZSUNA },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(248003, {	-- Felwort
+				maps = { MAP.AZSUNA },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(248004, {	-- Felwort
+				maps = { MAP.VALSHARAH },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(248005, {	-- Felwort
+				maps = { MAP.VALSHARAH },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(248006, {	-- Felwort
+				maps = { MAP.VALSHARAH },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(248007, {	-- Felwort
+				maps = { MAP.STORMHEIM },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(248008, {	-- Felwort
+				maps = { MAP.STORMHEIM },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(248009, {	-- Felwort
+				maps = { MAP.STORMHEIM },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(248010, {	-- Felwort
+				maps = { MAP.SURAMAR },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(248011, {	-- Felwort
+				maps = { MAP.SURAMAR },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(248012, {	-- Felwort
+				maps = { MAP.SURAMAR },
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(252404, {	-- Felwort
+				maps = {
+					MAP.AZSUNA,
+					MAP.HIGHMOUNTAIN,
+					MAP.STORMHEIM,
+					MAP.SURAMAR,
+					MAP.VALSHARAH,
+				},
+				sym = gather(
+					124106,	-- Felwort
+					129289,	-- Felwort Seed
+					129122	-- Felwort Sample
+				),
+			}),
+			o(244777, {	-- Fjarnskaggl
+				maps = {
+					MAP.STORMHEIM,
+					MAP.HIGHMOUNTAIN,
+					MAP.AZSUNA,
+					MAP.SURAMAR,
+					MAP.VALSHARAH,
+				},
+				sym = gather(
+					124104,	-- Fjarnskaggl
+					129120,	-- Fjarnskaggl Sample
+					129287,	-- Fjarnskaggl Seed
+					129138	-- Ram's-Horn Trowel
+				),
+			}),
+			o(241641, {	-- Foxflower
+				maps = {
+					MAP.HIGHMOUNTAIN,
+					MAP.VALSHARAH,
+					MAP.AZSUNA,
+					MAP.STORMHEIM,
+					MAP.SURAMAR,
+				},
+				sym = gather(
+					124103,	-- Foxflower
+					129137,	-- Nibbled Foxflower Stem
+					129286	-- Foxflower Seed
+				),
+			}),
+			o(244778, {	-- Starlight Rose
+				maps = {
+					MAP.SURAMAR,
+					MAP.BROKEN_SHORE,
+					MAP.HIGHMOUNTAIN,
+					MAP.STORMHEIM,
+					MAP.AZSUNA,
+					MAP.VALSHARAH,
+				},
+				sym = gather(
+					124105,	-- Starlight Rose
+					129158,	-- Starlight Rosedust
+					129121,	-- Starlight Rosedust
+					129288,	-- Starlight Rose Seed
+					129140	-- Jeweled Spade Handle
+				),
 			}),
 		}),
 		header(HEADERS.Spell, 193294, {	-- Aethril [Rank 3]
@@ -1642,6 +2268,162 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 						sourceQuestNumRequired = 1,
 					}),
 				},
+			}),
+		}),
+		n(GATHERING_HEADER, {
+			o(276237, {	-- Akunda's Bite
+				maps = {
+					MAP.VOLDUN,
+					MAP.NAZMIR,
+				},
+				sym = gather(
+					152507,	-- Akunda's Bite
+					160117	-- Fully Charged Lightning Pod
+				),
+			}),
+			o(276242, {	-- Anchor Weed
+				maps = {
+					MAP.NAZMIR,
+					MAP.VOLDUN,
+					MAP.TIRAGARDE_SOUND,
+					MAP.STORMSONG_VALLEY,
+					MAP.ZULDAZAR,
+					MAP.DRUSTVAR,
+					MAP.MECHAGON,
+					MAP.DAZARALOR,
+					MAP.BORALUS,
+				},
+				sym = gather(
+					152510,	-- Anchor Weed
+					160035	-- Enormous Anchor Pod
+				),
+			}),
+			o(294125, {	-- Anchor Weed
+				maps = {
+					MAP.DRUSTVAR,
+					MAP.TIRAGARDE_SOUND,
+					MAP.STORMSONG_VALLEY,
+				},
+				sym = gather(
+					152510,	-- Anchor Weed
+					160035	-- Enormous Anchor Pod
+				),
+			}),
+			o(276234, {	-- Riverbud
+				maps = {
+					MAP.TIRAGARDE_SOUND,
+					MAP.STORMSONG_VALLEY,
+					MAP.DRUSTVAR,
+					MAP.MECHAGON,
+				},
+				sym = gather(152505),	-- Riverbud
+			}),
+			o(281870, {	-- Riverbud
+				maps = {
+					MAP.NAZMIR,
+					MAP.ZULDAZAR,
+					MAP.DAZARALOR,
+					MAP.VOLDUN,
+				},
+				sym = gather(152505),	-- Riverbud
+			}),
+			o(276240, {	-- Sea Stalks
+				maps = {
+					MAP.TIRAGARDE_SOUND,
+					MAP.STORMSONG_VALLEY,
+					MAP.DRUSTVAR,
+					MAP.MECHAGON,
+					MAP.BORALUS,
+				},
+				sym = gather(152511),	-- Sea Stalk
+			}),
+			o(281872, {	-- Sea Stalks
+				maps = {
+					MAP.NAZMIR,
+					MAP.ZULDAZAR,
+					MAP.VOLDUN,
+					MAP.DAZARALOR,
+				},
+				sym = gather(152511),	-- Sea Stalk
+			}),
+			o(276239, {	-- Siren's Sting
+				maps = {
+					MAP.TIRAGARDE_SOUND,
+					MAP.DRUSTVAR,
+					MAP.STORMSONG_VALLEY,
+					MAP.MECHAGON,
+					MAP.BORALUS,
+				},
+				sym = gather(
+					152509,	-- Siren's Pollen
+					159877,	-- Dead Pollen-Covered Bee
+					159956	-- Disgustingly Damp Flower
+				),
+			}),
+			o(281869, {	-- Siren's Sting
+				maps = {
+					MAP.NAZMIR,
+					MAP.ZULDAZAR,
+					MAP.VOLDUN,
+					MAP.DAZARALOR,
+				},
+				sym = gather(
+					152509,	-- Siren's Pollen
+					160250,	-- Dead Pollen-Covered Bee
+					160301	-- Disgustingly Damp Flower
+				),
+			}),
+			o(276236, {	-- Star Moss
+				maps = {
+					MAP.TIRAGARDE_SOUND,
+					MAP.DRUSTVAR,
+					MAP.STORMSONG_VALLEY,
+					MAP.BORALUS,
+				},
+				sym = gather(152506),	-- Star Moss
+			}),
+			o(281079, {	-- Star Moss
+				maps = {
+					MAP.TIRAGARDE_SOUND,
+					MAP.DRUSTVAR,
+					MAP.STORMSONG_VALLEY,
+					MAP.BORALUS,
+				},
+				sym = gather(152506),	-- Star Moss
+			}),
+			o(281867, {	-- Star Moss
+				maps = {
+					MAP.VOLDUN,
+					MAP.NAZMIR,
+					MAP.ZULDAZAR,
+					MAP.DAZARALOR,
+				},
+				sym = gather(152506),	-- Star Moss
+			}),
+			o(281868, {	-- Star Moss
+				maps = {
+					MAP.VOLDUN,
+					MAP.NAZMIR,
+					MAP.ZULDAZAR,
+					MAP.DAZARALOR,
+				},
+				sym = gather(152506),	-- Star Moss
+			}),
+			o(276238, {	-- Winter's Kiss
+				maps = {
+					MAP.DRUSTVAR,
+					MAP.TIRAGARDE_SOUND,
+					MAP.STORMSONG_VALLEY,
+				},
+				sym = gather(
+					152508,	-- Winter's Kiss
+					160064	-- The Frigid Boon
+				),
+			}),
+			o(326598, {	-- Zin'anthid
+				maps = { MAP.NAZJATAR },
+				timeline = { ADDED_8_2_0 },
+				sym = gather(168487),	-- Zin'anthid
 			}),
 		}),
 		header(HEADERS.Spell, 252413, {	-- Akunda's Bite [Rank 3]
@@ -2094,6 +2876,113 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			},
 		}),
 	}),
+	expansion(EXPANSION.SL, {
+		n(GATHERING_HEADER, {
+			o(336686, {	-- Death Blossom
+				maps = { MAP.ARDENWEALD },
+				sym = gather(169701),	-- Death Blossom
+			}),
+			o(351469, {	-- Death Blossom
+				maps = { MAP.BASTION },
+				sym = gather(169701),	-- Death Blossom
+			}),
+			o(351470, {	-- Death Blossom
+				maps = { MAP.MALDRAXXUS },
+				sym = gather(169701),	-- Death Blossom
+			}),
+			o(351471, {	-- Death Blossom
+				maps = { MAP.REVENDRETH },
+				sym = gather(169701),	-- Death Blossom
+			}),
+			o(375096, {	-- Death Blossom
+				maps = { MAP.ZERETH_MORTIS },
+				sym = gather(169701),	-- Death Blossom
+			}),
+			o(375099, {	-- Death Blossom
+				maps = { MAP.ZERETH_MORTIS },
+				sym = gather(169701),	-- Death Blossom
+			}),
+			o(375100, {	-- Death Blossom
+				maps = { MAP.ZERETH_MORTIS },
+				sym = gather(169701),	-- Death Blossom
+			}),
+			o(375101, {	-- Death Blossom
+				maps = { MAP.ZERETH_MORTIS },
+				sym = gather(169701),	-- Death Blossom
+			}),
+			o(375337, {	-- Elusive First Flower
+				maps = { MAP.ZERETH_MORTIS },
+				timeline = { ADDED_9_2_0 },
+				sym = gather(187699),	-- First Flower
+			}),
+			o(375338, {	-- Elusive Nightshade
+				maps = { MAP.ZERETH_MORTIS },
+				sym = gather(171315),	-- Nightshade
+			}),
+			o(370398, {	-- First Flower
+				maps = { MAP.ZERETH_MORTIS },
+				timeline = { ADDED_9_2_0 },
+				sym = gather(187699),	-- First Flower
+			}),
+			o(375340, {	-- Lush Elusive First Flower
+				maps = { MAP.ZERETH_MORTIS },
+				timeline = { ADDED_9_2_0 },
+				sym = gather(187699),	-- First Flower
+			}),
+			o(375341, {	-- Lush Elusive Nightshade
+				maps = { MAP.ZERETH_MORTIS },
+				sym = gather(171315),	-- Nightshade
+			}),
+			o(370397, {	-- Lush First Flower
+				maps = { MAP.ZERETH_MORTIS },
+				timeline = { ADDED_9_2_0 },
+				sym = gather(187699),	-- First Flower
+			}),
+			o(375071, {	-- Lush Nightshade
+				maps = { MAP.ZERETH_MORTIS },
+				sym = gather(171315),	-- Nightshade
+			}),
+			o(336689, {	-- Marrowroot
+				maps = { MAP.MALDRAXXUS },
+				sym = gather(168589),	-- Marrowroot
+			}),
+			o(336691, {	-- Nightshade
+				maps = {
+					MAP.ARDENWEALD,
+					MAP.BASTION,
+					MAP.MALDRAXXUS,
+					MAP.REVENDRETH,
+				},
+				sym = gather(
+					171315,	-- Nightshade
+					169697	-- Nightshade Petal
+				),
+			}),
+			o(356537, {	-- Nightshade
+				maps = {
+					MAP.THE_MAW,
+					MAP.KORTHIA,
+				},
+				sym = gather(171315),	-- Nightshade
+			}),
+			o(375097, {	-- Nightshade
+				maps = { MAP.ZERETH_MORTIS },
+				sym = gather(171315),	-- Nightshade
+			}),
+			o(336690, {	-- Rising Glory
+				maps = { MAP.BASTION },
+				sym = gather(168586),	-- Rising Glory
+			}),
+			o(336688, {	-- Vigil's Torch
+				maps = { MAP.ARDENWEALD },
+				sym = gather(170554),	-- Vigil's Torch
+			}),
+			o(336433, {	-- Widowbloom
+				maps = { MAP.REVENDRETH },
+				sym = gather(168583),	-- Widowbloom
+			}),
+		}),
+	}),
 	expansion(EXPANSION.DF, {
 		n(ACHIEVEMENTS, {
 			timeline = { ADDED_10_1_7 },
@@ -2519,6 +3408,1267 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				}),
 			},
 		}),
+		n(GATHERING_HEADER, {
+			o(375241, {	-- Bubble Poppy
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_WAKING_SHORES,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+				},
+				sym = gather(
+					191468,	-- Bubble Poppy++
+					191467,	-- Bubble Poppy+
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					191469,	-- Bubble Poppy+++
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					202014,	-- Infused Pollen
+					200509,	-- Agitated Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(398755, {	-- Bubble Poppy
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191468,	-- Bubble Poppy++
+					197755,	-- Lava Beetle
+					191469,	-- Bubble Poppy+++
+					191467,	-- Bubble Poppy+
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200678,	-- Dreambloom
+					200508,	-- Propagating Roused Seedling
+					202014	-- Infused Pollen
+				),
+			}),
+			o(407685, {	-- Bubble Poppy
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					191468,	-- Bubble Poppy++
+					197755,	-- Lava Beetle
+					191467,	-- Bubble Poppy+
+					191469,	-- Bubble Poppy+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					200678,	-- Dreambloom
+					202014	-- Infused Pollen
+				),
+			}),
+			o(375246, {	-- Decayed Bubble Poppy
+				maps = { MAP.THE_AZURE_SPAN },
+				sym = gather(
+					190330,	-- Rousing Decay
+					191468,	-- Bubble Poppy++
+					197755,	-- Lava Beetle
+					191467,	-- Bubble Poppy+
+					191469,	-- Bubble Poppy+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					202014	-- Infused Pollen
+				),
+			}),
+			o(381212, {	-- Decayed Hochenblume
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.THALDRASZUS,
+				},
+				sym = gather(
+					190330,	-- Rousing Decay
+					191461,	-- Hochenblume++
+					197755,	-- Lava Beetle
+					191460,	-- Hochenblume+
+					191462,	-- Hochenblume+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200678,	-- Dreambloom
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					202014,	-- Infused Pollen
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(381203, {	-- Decayed Saxifrage
+				maps = {
+					MAP.THALDRASZUS,
+					MAP.THE_AZURE_SPAN,
+				},
+				sym = gather(
+					190330,	-- Rousing Decay
+					191465,	-- Saxifrage++
+					197755,	-- Lava Beetle
+					191464,	-- Saxifrage+
+					191466,	-- Saxifrage+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(381198, {	-- Decayed Writhebark
+				maps = { MAP.THE_AZURE_SPAN },
+				sym = gather(
+					190330,	-- Rousing Decay
+					191471,	-- Writhebark++
+					191470,	-- Writhebark+
+					197755,	-- Lava Beetle
+					191472,	-- Writhebark+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200678,	-- Dreambloom
+					200508,	-- Propagating Roused Seedling
+					202014	-- Infused Pollen
+				),
+			}),
+			o(375244, {	-- Frigid Bubble Poppy
+				maps = {
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+				},
+				sym = gather(
+					191468,	-- Bubble Poppy++
+					191467,	-- Bubble Poppy+
+					197755,	-- Lava Beetle
+					191469,	-- Bubble Poppy+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200678,	-- Dreambloom
+					202014,	-- Infused Pollen
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(381214, {	-- Frigid Hochenblume
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+				},
+				sym = gather(
+					191461,	-- Hochenblume++
+					191460,	-- Hochenblume+
+					197755,	-- Lava Beetle
+					191462,	-- Hochenblume+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					200509,	-- Agitated Roused Seedling
+					202014,	-- Infused Pollen
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(381201, {	-- Frigid Saxifrage
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+				},
+				sym = gather(
+					191465,	-- Saxifrage++
+					191464,	-- Saxifrage+
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					191466,	-- Saxifrage+++
+					200506,	-- Roused Seedling
+					200678,	-- Dreambloom
+					202014,	-- Infused Pollen
+					200509,	-- Agitated Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(381200, {	-- Frigid Writhebark
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.OHNAHRAN_PLAINS,
+				},
+				sym = gather(
+					191471,	-- Writhebark++
+					191470,	-- Writhebark+
+					197755,	-- Lava Beetle
+					191472,	-- Writhebark+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					200509,	-- Agitated Roused Seedling
+					202014,	-- Infused Pollen
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(382075, {	-- Frozen Herb
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+				},
+				sym = gather(
+					191470,	-- Writhebark+
+					191467,	-- Bubble Poppy+
+					191464,	-- Saxifrage+
+					191460,	-- Hochenblume+
+					191461,	-- Hochenblume++
+					191471,	-- Writhebark++
+					191468,	-- Bubble Poppy++
+					191465,	-- Saxifrage++
+					191472,	-- Writhebark+++
+					191469,	-- Bubble Poppy+++
+					191466,	-- Saxifrage+++
+					191462	-- Hochenblume+++
+				),
+			}),
+			o(381209, {	-- Hochenblume
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_WAKING_SHORES,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.VALDRAKKEN,
+				},
+				sym = gather(
+					191461,	-- Hochenblume++
+					191460,	-- Hochenblume+
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					191462,	-- Hochenblume+++
+					200506,	-- Roused Seedling
+					200678,	-- Dreambloom
+					200507,	-- Decayed Roused Seedling
+					202014,	-- Infused Pollen
+					200509,	-- Agitated Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(398757, {	-- Hochenblume
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191461,	-- Hochenblume++
+					197755,	-- Lava Beetle
+					191462,	-- Hochenblume+++
+					200677,	-- Dreambloom Petal
+					191460,	-- Hochenblume+
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200678,	-- Dreambloom
+					200508,	-- Propagating Roused Seedling
+					202014	-- Infused Pollen
+				),
+			}),
+			o(407703, {	-- Hochenblume
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					191461,	-- Hochenblume++
+					197755,	-- Lava Beetle
+					191462,	-- Hochenblume+++
+					191460,	-- Hochenblume+
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					202014,	-- Infused Pollen
+					200678,	-- Dreambloom
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(375243, {	-- Infurious Bubble Poppy
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+				},
+				sym = gather(
+					191468,	-- Bubble Poppy++
+					191467,	-- Bubble Poppy+
+					197755,	-- Lava Beetle
+					191469,	-- Bubble Poppy+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200678,	-- Dreambloom
+					200507,	-- Decayed Roused Seedling
+					202014,	-- Infused Pollen
+					200509,	-- Agitated Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(398764, {	-- Infurious Bubble Poppy
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191468,	-- Bubble Poppy++
+					191469,	-- Bubble Poppy+++
+					197755,	-- Lava Beetle
+					191467,	-- Bubble Poppy+
+					200677,	-- Dreambloom Petal
+					200509,	-- Agitated Roused Seedling
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678	-- Dreambloom
+				),
+			}),
+			o(381211, {	-- Infurious Hochenblume
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.THALDRASZUS,
+				},
+				sym = gather(
+					191461,	-- Hochenblume++
+					197755,	-- Lava Beetle
+					191460,	-- Hochenblume+
+					191462,	-- Hochenblume+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					202014,	-- Infused Pollen
+					200678,	-- Dreambloom
+					200509,	-- Agitated Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(398766, {	-- Infurious Hochenblume
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191461,	-- Hochenblume++
+					191462,	-- Hochenblume+++
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					191460,	-- Hochenblume+
+					200506,	-- Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					202014,	-- Infused Pollen
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(409408, {	-- Infurious Hochenblume
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					191461,	-- Hochenblume++
+					191462,	-- Hochenblume+++
+					197755,	-- Lava Beetle
+					191460,	-- Hochenblume+
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507	-- Decayed Roused Seedling
+				),
+			}),
+			o(381204, {	-- Infurious Saxifrage
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.THE_AZURE_SPAN,
+				},
+				sym = gather(
+					191465,	-- Saxifrage++
+					191464,	-- Saxifrage+
+					197755,	-- Lava Beetle
+					191466,	-- Saxifrage+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					202014,	-- Infused Pollen
+					200508,	-- Propagating Roused Seedling
+					200678	-- Dreambloom
+				),
+			}),
+			o(398767, {	-- Infurious Saxifrage
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191465,	-- Saxifrage++
+					191466,	-- Saxifrage+++
+					197755,	-- Lava Beetle
+					191464,	-- Saxifrage+
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					200678,	-- Dreambloom
+					200507,	-- Decayed Roused Seedling
+					200509	-- Agitated Roused Seedling
+				),
+			}),
+			o(409407, {	-- Infurious Saxifrage
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					191465,	-- Saxifrage++
+					197755,	-- Lava Beetle
+					191466,	-- Saxifrage+++
+					200677,	-- Dreambloom Petal
+					191464,	-- Saxifrage+
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200506,	-- Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(381197, {	-- Infurious Writhebark
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THALDRASZUS,
+					MAP.THE_WAKING_SHORES,
+					MAP.VALDRAKKEN,
+				},
+				sym = gather(
+					191471,	-- Writhebark++
+					197755,	-- Lava Beetle
+					191470,	-- Writhebark+
+					191472,	-- Writhebark+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					202014,	-- Infused Pollen
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(398765, {	-- Infurious Writhebark
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191471,	-- Writhebark++
+					191472,	-- Writhebark+++
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					191470,	-- Writhebark+
+					200506,	-- Roused Seedling
+					202014,	-- Infused Pollen
+					200507,	-- Decayed Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					200509	-- Agitated Roused Seedling
+				),
+			}),
+			o(409405, {	-- Infurious Writhebark
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					191471,	-- Writhebark++
+					197755,	-- Lava Beetle
+					191472,	-- Writhebark+++
+					191470,	-- Writhebark+
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(390142, {	-- Lambent Bubble Poppy
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191468,	-- Bubble Poppy++
+					197755,	-- Lava Beetle
+					191469,	-- Bubble Poppy+++
+					191467,	-- Bubble Poppy+
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(390139, {	-- Lambent Hochenblume
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191461,	-- Hochenblume++
+					191462,	-- Hochenblume+++
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					191460,	-- Hochenblume+
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					200678,	-- Dreambloom
+					202014	-- Infused Pollen
+				),
+			}),
+			o(390140, {	-- Lambent Saxifrage
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191465,	-- Saxifrage++
+					197755,	-- Lava Beetle
+					191466,	-- Saxifrage+++
+					191464,	-- Saxifrage+
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					202014,	-- Infused Pollen
+					200678	-- Dreambloom
+				),
+			}),
+			o(390141, {	-- Lambent Writhebark
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191471,	-- Writhebark++
+					197755,	-- Lava Beetle
+					191472,	-- Writhebark+++
+					200677,	-- Dreambloom Petal
+					191470,	-- Writhebark+
+					200506,	-- Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					202014,	-- Infused Pollen
+					200678	-- Dreambloom
+				),
+			}),
+			o(381957, {	-- Lush Bubble Poppy
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+				},
+				sym = gather(
+					191468,	-- Bubble Poppy++
+					191467,	-- Bubble Poppy+
+					197755,	-- Lava Beetle
+					191469,	-- Bubble Poppy+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					202014,	-- Infused Pollen
+					200509,	-- Agitated Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(398751, {	-- Lush Bubble Poppy
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191468,	-- Bubble Poppy++
+					191469,	-- Bubble Poppy+++
+					197755,	-- Lava Beetle
+					191467,	-- Bubble Poppy+
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					200678	-- Dreambloom
+				),
+			}),
+			o(407686, {	-- Lush Bubble Poppy
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					191468,	-- Bubble Poppy++
+					191469,	-- Bubble Poppy+++
+					197755,	-- Lava Beetle
+					191467,	-- Bubble Poppy+
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					202014,	-- Infused Pollen
+					200509,	-- Agitated Roused Seedling
+					200678	-- Dreambloom
+				),
+			}),
+			o(381960, {	-- Lush Hochenblume
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.VALDRAKKEN,
+				},
+				sym = gather(
+					191461,	-- Hochenblume++
+					191460,	-- Hochenblume+
+					197755,	-- Lava Beetle
+					191462,	-- Hochenblume+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200678,	-- Dreambloom
+					200507,	-- Decayed Roused Seedling
+					202014,	-- Infused Pollen
+					200509,	-- Agitated Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(398753, {	-- Lush Hochenblume
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191461,	-- Hochenblume++
+					191462,	-- Hochenblume+++
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					191460,	-- Hochenblume+
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					200678,	-- Dreambloom
+					202014	-- Infused Pollen
+				),
+			}),
+			o(407705, {	-- Lush Hochenblume
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					191461,	-- Hochenblume++
+					191462,	-- Hochenblume+++
+					197755,	-- Lava Beetle
+					191460,	-- Hochenblume+
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					200678,	-- Dreambloom
+					202014	-- Infused Pollen
+				),
+			}),
+			o(381959, {	-- Lush Saxifrage
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THALDRASZUS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_FORBIDDEN_REACH,
+				},
+				sym = gather(
+					191465,	-- Saxifrage++
+					191464,	-- Saxifrage+
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					191466,	-- Saxifrage+++
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					200509,	-- Agitated Roused Seedling
+					202014,	-- Infused Pollen
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(398754, {	-- Lush Saxifrage
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191465,	-- Saxifrage++
+					191466,	-- Saxifrage+++
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					191464,	-- Saxifrage+
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200678,	-- Dreambloom
+					200508,	-- Propagating Roused Seedling
+					202014	-- Infused Pollen
+				),
+			}),
+			o(407706, {	-- Lush Saxifrage
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					191465,	-- Saxifrage++
+					197755,	-- Lava Beetle
+					191464,	-- Saxifrage+
+					191466,	-- Saxifrage+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					202014,	-- Infused Pollen
+					200678,	-- Dreambloom
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(381958, {	-- Lush Writhebark
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.THALDRASZUS,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.VALDRAKKEN,
+				},
+				sym = gather(
+					191471,	-- Writhebark++
+					191470,	-- Writhebark+
+					197755,	-- Lava Beetle
+					191472,	-- Writhebark+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200678,	-- Dreambloom
+					200507,	-- Decayed Roused Seedling
+					202014,	-- Infused Pollen
+					200509,	-- Agitated Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(398752, {	-- Lush Writhebark
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191471,	-- Writhebark++
+					191472,	-- Writhebark+++
+					197755,	-- Lava Beetle
+					191470,	-- Writhebark+
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					202014,	-- Infused Pollen
+					200508,	-- Propagating Roused Seedling
+					200678	-- Dreambloom
+				),
+			}),
+			o(407707, {	-- Lush Writhebark
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					191471,	-- Writhebark++
+					191472,	-- Writhebark+++
+					197755,	-- Lava Beetle
+					191470,	-- Writhebark+
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200678,	-- Dreambloom
+					200508,	-- Propagating Roused Seedling
+					202014	-- Infused Pollen
+				),
+			}),
+			o(381207, {	-- Saxifrage
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THALDRASZUS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_FORBIDDEN_REACH,
+				},
+				sym = gather(
+					191465,	-- Saxifrage++
+					191464,	-- Saxifrage+
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					191466,	-- Saxifrage+++
+					200678,	-- Dreambloom
+					200507,	-- Decayed Roused Seedling
+					202014,	-- Infused Pollen
+					200509,	-- Agitated Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(398758, {	-- Saxifrage
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191465,	-- Saxifrage++
+					197755,	-- Lava Beetle
+					191466,	-- Saxifrage+++
+					200677,	-- Dreambloom Petal
+					191464,	-- Saxifrage+
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					200678,	-- Dreambloom
+					202014	-- Infused Pollen
+				),
+			}),
+			o(407701, {	-- Saxifrage
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					191465,	-- Saxifrage++
+					197755,	-- Lava Beetle
+					191464,	-- Saxifrage+
+					191466,	-- Saxifrage+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					202014,	-- Infused Pollen
+					200678	-- Dreambloom
+				),
+			}),
+			o(384294, {	-- Self-Grown Bubble Poppy
+				maps = {
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+				},
+				sym = gather(
+					191468,	-- Bubble Poppy++
+					197755,	-- Lava Beetle
+					191467,	-- Bubble Poppy+
+					200677,	-- Dreambloom Petal
+					191469,	-- Bubble Poppy+++
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200678,	-- Dreambloom
+					202014	-- Infused Pollen
+				),
+			}),
+			o(384299, {	-- Self-Grown Decayed Bubble Poppy
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THALDRASZUS,
+				},
+				sym = gather(
+					190330,	-- Rousing Decay
+					191468,	-- Bubble Poppy++
+					191469,	-- Bubble Poppy+++
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					191467,	-- Bubble Poppy+
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					200678,	-- Dreambloom
+					202014	-- Infused Pollen
+				),
+			}),
+			o(384296, {	-- Self-Grown Decayed Hochenblume
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THALDRASZUS,
+				},
+				sym = gather(
+					190330,	-- Rousing Decay
+					191461,	-- Hochenblume++
+					191462,	-- Hochenblume+++
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					191460,	-- Hochenblume+
+					200509,	-- Agitated Roused Seedling
+					200678,	-- Dreambloom
+					200508,	-- Propagating Roused Seedling
+					202014	-- Infused Pollen
+				),
+			}),
+			o(384297, {	-- Self-Grown Decayed Saxifrage
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THALDRASZUS,
+				},
+				sym = gather(
+					190330,	-- Rousing Decay
+					191465,	-- Saxifrage++
+					191466,	-- Saxifrage+++
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					191464,	-- Saxifrage+
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					200678	-- Dreambloom
+				),
+			}),
+			o(384298, {	-- Self-Grown Decayed Writhebark
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THALDRASZUS,
+				},
+				sym = gather(
+					190330,	-- Rousing Decay
+					191471,	-- Writhebark++
+					191472,	-- Writhebark+++
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					191470,	-- Writhebark+
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					200678	-- Dreambloom
+				),
+			}),
+			o(384291, {	-- Self-Grown Hochenblume
+				maps = {
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+				},
+				sym = gather(
+					191461,	-- Hochenblume++
+					197755,	-- Lava Beetle
+					191460,	-- Hochenblume+
+					191462,	-- Hochenblume+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					202014	-- Infused Pollen
+				),
+			}),
+			o(384295, {	-- Self-Grown Saxifrage
+				maps = {
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+				},
+				sym = gather(
+					191465,	-- Saxifrage++
+					197755,	-- Lava Beetle
+					191464,	-- Saxifrage+
+					200677,	-- Dreambloom Petal
+					191466,	-- Saxifrage+++
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200678,	-- Dreambloom
+					200508,	-- Propagating Roused Seedling
+					202014	-- Infused Pollen
+				),
+			}),
+			o(384293, {	-- Self-Grown Writhebark
+				maps = {
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+				},
+				sym = gather(
+					191471,	-- Writhebark++
+					197755,	-- Lava Beetle
+					191470,	-- Writhebark+
+					191472,	-- Writhebark+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					200509,	-- Agitated Roused Seedling
+					202014,	-- Infused Pollen
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(375242, {	-- Titan-Touched Bubble Poppy
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_FORBIDDEN_REACH,
+				},
+				sym = gather(
+					191468,	-- Bubble Poppy++
+					191467,	-- Bubble Poppy+
+					197755,	-- Lava Beetle
+					191469,	-- Bubble Poppy+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					202014,	-- Infused Pollen
+					200508,	-- Propagating Roused Seedling
+					200509	-- Agitated Roused Seedling
+				),
+			}),
+			o(398759, {	-- Titan-Touched Bubble Poppy
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191468,	-- Bubble Poppy++
+					191469,	-- Bubble Poppy+++
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					191467,	-- Bubble Poppy+
+					200506,	-- Roused Seedling
+					200507	-- Decayed Roused Seedling
+				),
+			}),
+			o(381210, {	-- Titan-Touched Hochenblume
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+					MAP.THE_AZURE_SPAN,
+					MAP.THE_FORBIDDEN_REACH,
+				},
+				sym = gather(
+					191461,	-- Hochenblume++
+					191460,	-- Hochenblume+
+					197755,	-- Lava Beetle
+					191462,	-- Hochenblume+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					202014,	-- Infused Pollen
+					200509,	-- Agitated Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(398761, {	-- Titan-Touched Hochenblume
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191461,	-- Hochenblume++
+					191462,	-- Hochenblume+++
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					191460,	-- Hochenblume+
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					200678,	-- Dreambloom
+					202014	-- Infused Pollen
+				),
+			}),
+			o(381205, {	-- Titan-Touched Saxifrage
+				maps = {
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+				},
+				sym = gather(
+					191465,	-- Saxifrage++
+					191464,	-- Saxifrage+
+					197755,	-- Lava Beetle
+					191466,	-- Saxifrage+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					202014,	-- Infused Pollen
+					200678,	-- Dreambloom
+					200509,	-- Agitated Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(398762, {	-- Titan-Touched Saxifrage
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191465,	-- Saxifrage++
+					191466,	-- Saxifrage+++
+					197755,	-- Lava Beetle
+					191464,	-- Saxifrage+
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200678,	-- Dreambloom
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(381196, {	-- Titan-Touched Writhebark
+				maps = {
+					MAP.THALDRASZUS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THE_AZURE_SPAN,
+				},
+				sym = gather(
+					191471,	-- Writhebark++
+					191470,	-- Writhebark+
+					197755,	-- Lava Beetle
+					191472,	-- Writhebark+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200678,	-- Dreambloom
+					202014,	-- Infused Pollen
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(398760, {	-- Titan-Touched Writhebark
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191471,	-- Writhebark++
+					191472,	-- Writhebark+++
+					197755,	-- Lava Beetle
+					191470,	-- Writhebark+
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					202014	-- Infused Pollen
+				),
+			}),
+			o(375245, {	-- Windswept Bubble Poppy
+				maps = {
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THE_FORBIDDEN_REACH,
+				},
+				sym = gather(
+					191468,	-- Bubble Poppy++
+					191467,	-- Bubble Poppy+
+					197755,	-- Lava Beetle
+					191469,	-- Bubble Poppy+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					202014,	-- Infused Pollen
+					200508,	-- Propagating Roused Seedling
+					200678	-- Dreambloom
+				),
+			}),
+			o(381213, {	-- Windswept Hochenblume
+				maps = {
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.THALDRASZUS,
+					MAP.VALDRAKKEN,
+					MAP.THE_AZURE_SPAN,
+				},
+				sym = gather(
+					191461,	-- Hochenblume++
+					191460,	-- Hochenblume+
+					197755,	-- Lava Beetle
+					191462,	-- Hochenblume+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200678,	-- Dreambloom
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					202014,	-- Infused Pollen
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(381202, {	-- Windswept Saxifrage
+				maps = {
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THALDRASZUS,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.THE_AZURE_SPAN,
+				},
+				sym = gather(
+					191465,	-- Saxifrage++
+					191464,	-- Saxifrage+
+					197755,	-- Lava Beetle
+					191466,	-- Saxifrage+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					202014,	-- Infused Pollen
+					200509,	-- Agitated Roused Seedling
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(381199, {	-- Windswept Writhebark
+				maps = {
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THALDRASZUS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.VALDRAKKEN,
+				},
+				sym = gather(
+					191471,	-- Writhebark++
+					191470,	-- Writhebark+
+					197755,	-- Lava Beetle
+					191472,	-- Writhebark+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					200509,	-- Agitated Roused Seedling
+					202014,	-- Infused Pollen
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(381154, {	-- Writhebark
+				maps = {
+					MAP.THE_AZURE_SPAN,
+					MAP.THALDRASZUS,
+					MAP.OHNAHRAN_PLAINS,
+					MAP.THE_WAKING_SHORES,
+					MAP.THE_FORBIDDEN_REACH,
+					MAP.VALDRAKKEN,
+				},
+				sym = gather(
+					191471,	-- Writhebark++
+					191470,	-- Writhebark+
+					197755,	-- Lava Beetle
+					200677,	-- Dreambloom Petal
+					191472,	-- Writhebark+++
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200678,	-- Dreambloom
+					200509,	-- Agitated Roused Seedling
+					202014,	-- Infused Pollen
+					200508	-- Propagating Roused Seedling
+				),
+			}),
+			o(398756, {	-- Writhebark
+				maps = { MAP.ZARALEK_CAVERN },
+				sym = gather(
+					191471,	-- Writhebark++
+					197755,	-- Lava Beetle
+					191472,	-- Writhebark+++
+					200677,	-- Dreambloom Petal
+					191470,	-- Writhebark+
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					200678,	-- Dreambloom
+					202014	-- Infused Pollen
+				),
+			}),
+			o(407702, {	-- Writhebark
+				maps = { MAP.EMERALD_DREAM },
+				sym = gather(
+					191471,	-- Writhebark++
+					197755,	-- Lava Beetle
+					191470,	-- Writhebark+
+					191472,	-- Writhebark+++
+					200677,	-- Dreambloom Petal
+					200506,	-- Roused Seedling
+					200507,	-- Decayed Roused Seedling
+					200509,	-- Agitated Roused Seedling
+					200508,	-- Propagating Roused Seedling
+					202014,	-- Infused Pollen
+					200678	-- Dreambloom
+				),
+			}),
+		}),
 		n(PROFESSION_NODES_HEADER, sharedData({
 			cost = {{ "c", PROFESSION_KNOWLEDGE.DF.HERBALISM, 1 }}
 		},{
@@ -2639,6 +4789,1436 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 		})),
 	}),
 	expansion(EXPANSION.TWW, {
+		n(GATHERING_HEADER, {
+			o(414331, {	-- Altered Luredrop
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.HALLOWFALL,
+					MAP.UNDERMINE,
+					MAP.THE_UNDERKEEP,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.THE_RINGING_DEEPS,
+				},
+				sym = gather(
+					213611,	-- Writhing Sample
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414330, {	-- Altered Mycobloom
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.HALLOWFALL,
+					MAP.THE_RINGING_DEEPS,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.THE_UNDERKEEP,
+					MAP.UNDERMINE,
+				},
+				sym = gather(
+					213611,	-- Writhing Sample
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414332, {	-- Altered Orbinid
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.THE_RINGING_DEEPS,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.HALLOWFALL,
+				},
+				sym = gather(
+					213611,	-- Writhing Sample
+					210802,	-- Orbinid+
+					210803,	-- Orbinid++
+					210804,	-- Orbinid+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414319, {	-- Arathor's Spear
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.HALLOWFALL,
+					MAP.THE_RINGING_DEEPS,
+					MAP.THE_PROSCENIUM,
+				},
+				sym = gather(
+					210808,	-- Arathor's Spear+
+					210809,	-- Arathor's Spear++
+					210810,	-- Arathor's Spear+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414318, {	-- Blessing Blossom
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.HALLOWFALL,
+					MAP.THE_RINGING_DEEPS,
+				},
+				sym = gather(
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454081, {	-- Blessing Blossom
+				maps = { MAP.THE_RINGING_DEEPS },
+				sym = gather(
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454086, {	-- Blessing Blossom
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414344, {	-- Camouflaged Arathor's Spear
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.THE_RINGING_DEEPS,
+					MAP.HALLOWFALL,
+				},
+				sym = gather(
+					210808,	-- Arathor's Spear+
+					210809,	-- Arathor's Spear++
+					210810,	-- Arathor's Spear+++
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224264,	-- Deepgrove Petal
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414343, {	-- Camouflaged Blessing Blossom
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.DORNOGAL,
+				},
+				sym = gather(
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					213197,	-- Null Lotus
+					224264,	-- Deepgrove Petal
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454078, {	-- Camouflaged Blessing Blossom
+				maps = { MAP.THE_RINGING_DEEPS },
+				sym = gather(
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224264,	-- Deepgrove Petal
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454083, {	-- Camouflaged Blessing Blossom
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224264,	-- Deepgrove Petal
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414341, {	-- Camouflaged Luredrop
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.THE_DREAD_PIT,
+					MAP.ISLE_OF_DORN,
+					MAP.FUNGAL_FOLLY,
+					MAP.UNDERMINE,
+				},
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					213197,	-- Null Lotus
+					224264,	-- Deepgrove Petal
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454007, {	-- Camouflaged Luredrop
+				maps = {
+					MAP.HALLOWFALL,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.SKITTERING_BREACH,
+				},
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224264,	-- Deepgrove Petal
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454051, {	-- Camouflaged Luredrop
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.THE_UNDERKEEP,
+				},
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					213197,	-- Null Lotus
+					224264,	-- Deepgrove Petal
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414340, {	-- Camouflaged Mycobloom
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.FUNGAL_FOLLY,
+					MAP.THE_DREAD_PIT,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.KRIEGVALS_REST,
+					MAP.DORNOGAL,
+				},
+				sym = gather(
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					224835,	-- Deepgrove Roots
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454065, {	-- Camouflaged Mycobloom
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.UNDERMINE,
+					MAP.THE_WATERWORKS,
+				},
+				sym = gather(
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					224264,	-- Deepgrove Petal
+					224835,	-- Deepgrove Roots
+					213197,	-- Null Lotus
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454068, {	-- Camouflaged Mycobloom
+				maps = {
+					MAP.HALLOWFALL,
+					MAP.THE_SINKHOLE,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.SKITTERING_BREACH,
+					MAP.NIGHTFALL_SANCTUM,
+				},
+				sym = gather(
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					224835,	-- Deepgrove Roots
+					213197,	-- Null Lotus
+					224264,	-- Deepgrove Petal
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454073, {	-- Camouflaged Mycobloom
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.EXCAVATION_SITE_9,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.THE_UNDERKEEP,
+				},
+				sym = gather(
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414342, {	-- Camouflaged Orbinid
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.THE_RINGING_DEEPS,
+					MAP.THE_SINKHOLE,
+					MAP.HALLOWFALL,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.EXCAVATION_SITE_9,
+					MAP.FUNGAL_FOLLY,
+					MAP.UNDERMINE,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.ISLE_OF_DORN,
+					MAP.KRIEGVALS_REST,
+				},
+				sym = gather(
+					210802,	-- Orbinid+
+					210803,	-- Orbinid++
+					210804,	-- Orbinid+++
+					213197,	-- Null Lotus
+					224264,	-- Deepgrove Petal
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414329, {	-- Crystallized Arathor's Spear
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.HALLOWFALL,
+					MAP.THE_RINGING_DEEPS,
+					MAP.THE_PROSCENIUM,
+				},
+				sym = gather(
+					213610,	-- Crystalline Powder
+					210808,	-- Arathor's Spear+
+					210809,	-- Arathor's Spear++
+					210810,	-- Arathor's Spear+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214605,	-- Crystallized Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414328, {	-- Crystallized Blessing Blossom
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.HALLOWFALL,
+					MAP.THE_RINGING_DEEPS,
+				},
+				sym = gather(
+					213610,	-- Crystalline Powder
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214605,	-- Crystallized Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414326, {	-- Crystallized Luredrop
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.AZJ_KAHET,
+					MAP.HALLOWFALL,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.THE_DREAD_PIT,
+					MAP.ISLE_OF_DORN,
+					MAP.SKITTERING_BREACH,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.UNDERMINE,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.FUNGAL_FOLLY,
+					MAP.THE_WATERWORKS,
+				},
+				sym = gather(
+					213610,	-- Crystalline Powder
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214605,	-- Crystallized Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414325, {	-- Crystallized Mycobloom
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.THE_RINGING_DEEPS,
+					MAP.HALLOWFALL,
+					MAP.AZJ_KAHET,
+					MAP.THE_DREAD_PIT,
+					MAP.THE_SINKHOLE,
+					MAP.KRIEGVALS_REST,
+					MAP.SKITTERING_BREACH,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.THE_PROSCENIUM,
+					MAP.THE_WATERWORKS,
+					MAP.UNDERMINE,
+					MAP.FUNGAL_FOLLY,
+					MAP.MYCOMANCER_CAVERN,
+				},
+				sym = gather(
+					213610,	-- Crystalline Powder
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					224264,	-- Deepgrove Petal
+					214605,	-- Crystallized Verdant Seed
+					224835,	-- Deepgrove Roots
+					213197,	-- Null Lotus
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414327, {	-- Crystallized Orbinid
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.THE_RINGING_DEEPS,
+					MAP.HALLOWFALL,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.THE_SINKHOLE,
+					MAP.ISLE_OF_DORN,
+					MAP.FUNGAL_FOLLY,
+					MAP.KRIEGVALS_REST,
+					MAP.UNDERMINE,
+					MAP.THE_WATERWORKS,
+				},
+				sym = gather(
+					213610,	-- Crystalline Powder
+					210802,	-- Orbinid+
+					210803,	-- Orbinid++
+					210804,	-- Orbinid+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214605,	-- Crystallized Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414339, {	-- Irradiated Arathor's Spear
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.HALLOWFALL,
+					MAP.THE_RINGING_DEEPS,
+					MAP.THE_PROSCENIUM,
+				},
+				sym = gather(
+					213613,	-- Leyline Residue
+					210808,	-- Arathor's Spear+
+					210809,	-- Arathor's Spear++
+					210810,	-- Arathor's Spear+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214597,	-- Irradiated Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414338, {	-- Irradiated Blessing Blossom
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.HALLOWFALL,
+				},
+				sym = gather(
+					213613,	-- Leyline Residue
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214597,	-- Irradiated Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454079, {	-- Irradiated Blessing Blossom
+				maps = { MAP.THE_RINGING_DEEPS },
+				sym = gather(
+					213613,	-- Leyline Residue
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214597,	-- Irradiated Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454084, {	-- Irradiated Blessing Blossom
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					213613,	-- Leyline Residue
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					214597,	-- Irradiated Verdant Seed
+					213197,	-- Null Lotus
+					224264,	-- Deepgrove Petal
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414336, {	-- Irradiated Luredrop
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.ISLE_OF_DORN,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.FUNGAL_FOLLY,
+					MAP.HALLOWFALL,
+				},
+				sym = gather(
+					213613,	-- Leyline Residue
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214597,	-- Irradiated Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454008, {	-- Irradiated Luredrop
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					213613,	-- Leyline Residue
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					224264,	-- Deepgrove Petal
+					224835,	-- Deepgrove Roots
+					213197,	-- Null Lotus
+					214597,	-- Irradiated Verdant Seed
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454053, {	-- Irradiated Luredrop
+				maps = { MAP.AZJ_KAHET },
+				sym = gather(
+					213613,	-- Leyline Residue
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					214597,	-- Irradiated Verdant Seed
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414335, {	-- Irradiated Mycobloom
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.KRIEGVALS_REST,
+					MAP.HALLOWFALL,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.THE_PROSCENIUM,
+				},
+				sym = gather(
+					213613,	-- Leyline Residue
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					224264,	-- Deepgrove Petal
+					214597,	-- Irradiated Verdant Seed
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454066, {	-- Irradiated Mycobloom
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.EXCAVATION_SITE_9,
+				},
+				sym = gather(
+					213613,	-- Leyline Residue
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					224264,	-- Deepgrove Petal
+					214597,	-- Irradiated Verdant Seed
+					224835,	-- Deepgrove Roots
+					213197,	-- Null Lotus
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454069, {	-- Irradiated Mycobloom
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					213613,	-- Leyline Residue
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					224264,	-- Deepgrove Petal
+					214597,	-- Irradiated Verdant Seed
+					224835,	-- Deepgrove Roots
+					213197,	-- Null Lotus
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454074, {	-- Irradiated Mycobloom
+				maps = { MAP.AZJ_KAHET },
+				sym = gather(
+					213613,	-- Leyline Residue
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					224264,	-- Deepgrove Petal
+					214597,	-- Irradiated Verdant Seed
+					224835,	-- Deepgrove Roots
+					213197,	-- Null Lotus
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414337, {	-- Irradiated Orbinid
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.AZJ_KAHET,
+					MAP.HALLOWFALL,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.FUNGAL_FOLLY,
+					MAP.KRIEGVALS_REST,
+					MAP.EXCAVATION_SITE_9,
+				},
+				sym = gather(
+					213613,	-- Leyline Residue
+					210802,	-- Orbinid+
+					210803,	-- Orbinid++
+					210804,	-- Orbinid+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214597,	-- Irradiated Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414316, {	-- Luredrop
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.ISLE_OF_DORN,
+					MAP.THE_DREAD_PIT,
+					MAP.UNDERMINE,
+					MAP.FUNGAL_FOLLY,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.HALLOWFALL,
+					MAP.AZJ_KAHET,
+					MAP.THE_WATERWORKS,
+				},
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(440162, {	-- Luredrop
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(440164, {	-- Luredrop
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					224264,	-- Deepgrove Petal
+					214561,	-- Verdant Seed
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(452971, {	-- Luredrop
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(452973, {	-- Luredrop
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(452975, {	-- Luredrop
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					224264,	-- Deepgrove Petal
+					214561,	-- Verdant Seed
+					224835	-- Deepgrove Roots
+				),
+			}),
+			o(452977, {	-- Luredrop
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					224264,	-- Deepgrove Petal
+					214561,	-- Verdant Seed
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454010, {	-- Luredrop
+				maps = {
+					MAP.HALLOWFALL,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.SKITTERING_BREACH,
+					MAP.MYCOMANCER_CAVERN,
+				},
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454055, {	-- Luredrop
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.THE_UNDERKEEP,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.HALLOWFALL,
+				},
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414324, {	-- Lush Arathor's Spear
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.HALLOWFALL,
+					MAP.THE_RINGING_DEEPS,
+					MAP.THE_PROSCENIUM,
+				},
+				sym = gather(
+					210808,	-- Arathor's Spear+
+					210809,	-- Arathor's Spear++
+					210810,	-- Arathor's Spear+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414323, {	-- Lush Blessing Blossom
+				maps = { MAP.ISLE_OF_DORN },
+				sym = gather(
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454080, {	-- Lush Blessing Blossom
+				maps = { MAP.THE_RINGING_DEEPS },
+				sym = gather(
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454085, {	-- Lush Blessing Blossom
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414321, {	-- Lush Luredrop
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.ISLE_OF_DORN,
+					MAP.THE_DREAD_PIT,
+					MAP.FUNGAL_FOLLY,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.THE_WATERWORKS,
+				},
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454009, {	-- Lush Luredrop
+				maps = {
+					MAP.HALLOWFALL,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.SKITTERING_BREACH,
+					MAP.MYCOMANCER_CAVERN,
+				},
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454054, {	-- Lush Luredrop
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.THE_UNDERKEEP,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.HALLOWFALL,
+				},
+				sym = gather(
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414320, {	-- Lush Mycobloom
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.FUNGAL_FOLLY,
+					MAP.KRIEGVALS_REST,
+					MAP.THE_DREAD_PIT,
+					MAP.EXCAVATION_SITE_9,
+					MAP.THE_WATERWORKS,
+					MAP.SIDESTREET_SLUICE,
+					MAP.UNDERMINE,
+				},
+				sym = gather(
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454062, {	-- Lush Mycobloom
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.THE_PROSCENIUM,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.FUNGAL_FOLLY,
+				},
+				sym = gather(
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					224835,	-- Deepgrove Roots
+					213197,	-- Null Lotus
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454070, {	-- Lush Mycobloom
+				maps = {
+					MAP.HALLOWFALL,
+					MAP.THE_SINKHOLE,
+					MAP.SKITTERING_BREACH,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.MYCOMANCER_CAVERN,
+				},
+				sym = gather(
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					224835,	-- Deepgrove Roots
+					213197,	-- Null Lotus
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454075, {	-- Lush Mycobloom
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.THE_UNDERKEEP,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.HALLOWFALL,
+				},
+				sym = gather(
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					224835,	-- Deepgrove Roots
+					213197,	-- Null Lotus
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414322, {	-- Lush Orbinid
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.THE_RINGING_DEEPS,
+					MAP.HALLOWFALL,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.THE_SINKHOLE,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.FUNGAL_FOLLY,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.KRIEGVALS_REST,
+					MAP.ISLE_OF_DORN,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.EXCAVATION_SITE_9,
+					MAP.UNDERMINE,
+					MAP.THE_WATERWORKS,
+				},
+				sym = gather(
+					210802,	-- Orbinid+
+					210803,	-- Orbinid++
+					210804,	-- Orbinid+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(527489, {	-- Lush Phantom Bloom
+				maps = {
+					MAP.KARESH,
+					MAP.KARESH_TAZAVESH,
+				},
+				timeline = { ADDED_11_2_0 },
+				sym = gather(
+					239690,	-- Phantom Bloom+
+					239691,	-- Phantom Bloom++
+					239692,	-- Phantom Bloom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					240194,	-- K'areshi Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414315, {	-- Mycobloom
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.UNDERMINE,
+					MAP.ISLE_OF_DORN,
+					MAP.THE_DREAD_PIT,
+					MAP.KRIEGVALS_REST,
+					MAP.EXCAVATION_SITE_9,
+					MAP.FUNGAL_FOLLY,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.HALLOWFALL,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.AZJ_KAHET,
+					MAP.THE_WATERWORKS,
+					MAP.SIDESTREET_SLUICE,
+				},
+				sym = gather(
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(440200, {	-- Mycobloom
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(440204, {	-- Mycobloom
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454063, {	-- Mycobloom
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.FUNGAL_FOLLY,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.THE_PROSCENIUM,
+				},
+				sym = gather(
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					224835,	-- Deepgrove Roots
+					213197,	-- Null Lotus
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454071, {	-- Mycobloom
+				maps = {
+					MAP.HALLOWFALL,
+					MAP.THE_SINKHOLE,
+					MAP.SKITTERING_BREACH,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.MYCOMANCER_CAVERN,
+				},
+				sym = gather(
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					224835,	-- Deepgrove Roots
+					213197,	-- Null Lotus
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454076, {	-- Mycobloom
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.THE_UNDERKEEP,
+					MAP.HALLOWFALL,
+				},
+				sym = gather(
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(414317, {	-- Orbinid
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.THE_RINGING_DEEPS,
+					MAP.HALLOWFALL,
+					MAP.THE_SINKHOLE,
+					MAP.FUNGAL_FOLLY,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.EXCAVATION_SITE_9,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.KRIEGVALS_REST,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.ISLE_OF_DORN,
+					MAP.UNDERMINE,
+					MAP.ARCHIVAL_ASSAULT,
+					MAP.THE_WATERWORKS,
+				},
+				sym = gather(
+					210802,	-- Orbinid+
+					210803,	-- Orbinid++
+					210804,	-- Orbinid+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(452948, {	-- Orbinid
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210802,	-- Orbinid+
+					210803,	-- Orbinid++
+					210804,	-- Orbinid+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(452958, {	-- Orbinid
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210802,	-- Orbinid+
+					210803,	-- Orbinid++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					210804,	-- Orbinid+++
+					213197,	-- Null Lotus
+					224835	-- Deepgrove Roots
+				),
+			}),
+			o(452959, {	-- Orbinid
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210802,	-- Orbinid+
+					210803,	-- Orbinid++
+					210804,	-- Orbinid+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197	-- Null Lotus
+				),
+			}),
+			o(452964, {	-- Orbinid
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					210802,	-- Orbinid+
+					210803,	-- Orbinid++
+					210804,	-- Orbinid+++
+					214561,	-- Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835	-- Deepgrove Roots
+				),
+			}),
+			o(527488, {	-- Phantom Bloom
+				maps = {
+					MAP.KARESH,
+					MAP.KARESH_TAZAVESH,
+				},
+				timeline = { ADDED_11_2_0 },
+				sym = gather(
+					239690,	-- Phantom Bloom+
+					239691,	-- Phantom Bloom++
+					239692,	-- Phantom Bloom+++
+					224264,	-- Deepgrove Petal
+					214561,	-- Verdant Seed
+					240194,	-- K'areshi Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(423363, {	-- Sporefused Arathor's Spear
+				maps = {
+					MAP.HALLOWFALL,
+					MAP.THE_RINGING_DEEPS,
+				},
+				sym = gather(
+					213612,	-- Viridescent Spores
+					210808,	-- Arathor's Spear+
+					210809,	-- Arathor's Spear++
+					210810,	-- Arathor's Spear+++
+					213197,	-- Null Lotus
+					224264,	-- Deepgrove Petal
+					214595,	-- Sporefused Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(423364, {	-- Sporefused Blessing Blossom
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					213612,	-- Viridescent Spores
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					214595,	-- Sporefused Verdant Seed
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454077, {	-- Sporefused Blessing Blossom
+				maps = { MAP.THE_RINGING_DEEPS },
+				sym = gather(
+					213612,	-- Viridescent Spores
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214595,	-- Sporefused Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454082, {	-- Sporefused Blessing Blossom
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					213612,	-- Viridescent Spores
+					210805,	-- Blessing Blossom+
+					210806,	-- Blessing Blossom++
+					210807,	-- Blessing Blossom+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214595,	-- Sporefused Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(423366, {	-- Sporefused Luredrop
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.ISLE_OF_DORN,
+					MAP.THE_UNDERKEEP,
+					MAP.THE_DREAD_PIT,
+					MAP.SKITTERING_BREACH,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.HALLOWFALL,
+					MAP.UNDERMINE,
+					MAP.THE_WATERWORKS,
+					MAP.TAK_RETHAN_ABYSS,
+				},
+				sym = gather(
+					213612,	-- Viridescent Spores
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214595,	-- Sporefused Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454006, {	-- Sporefused Luredrop
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					213612,	-- Viridescent Spores
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214595,	-- Sporefused Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454050, {	-- Sporefused Luredrop
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.HALLOWFALL,
+				},
+				sym = gather(
+					213612,	-- Viridescent Spores
+					210799,	-- Luredrop+
+					210800,	-- Luredrop++
+					210801,	-- Luredrop+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214595,	-- Sporefused Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(423367, {	-- Sporefused Mycobloom
+				maps = {
+					MAP.ISLE_OF_DORN,
+					MAP.THE_SINKHOLE,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.THE_DREAD_PIT,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.SKITTERING_BREACH,
+					MAP.HALLOWFALL,
+					MAP.THE_UNDERKEEP,
+					MAP.THE_WATERWORKS,
+				},
+				sym = gather(
+					213612,	-- Viridescent Spores
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					224264,	-- Deepgrove Petal
+					214595,	-- Sporefused Verdant Seed
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454064, {	-- Sporefused Mycobloom
+				maps = {
+					MAP.THE_RINGING_DEEPS,
+					MAP.UNDERMINE,
+					MAP.SIDESTREET_SLUICE,
+				},
+				sym = gather(
+					213612,	-- Viridescent Spores
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					224264,	-- Deepgrove Petal
+					214595,	-- Sporefused Verdant Seed
+					213197,	-- Null Lotus
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454067, {	-- Sporefused Mycobloom
+				maps = { MAP.HALLOWFALL },
+				sym = gather(
+					213612,	-- Viridescent Spores
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					224264,	-- Deepgrove Petal
+					214595,	-- Sporefused Verdant Seed
+					224835,	-- Deepgrove Roots
+					213197,	-- Null Lotus
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(454072, {	-- Sporefused Mycobloom
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.EXCAVATION_SITE_9,
+					MAP.HALLOWFALL,
+				},
+				sym = gather(
+					213612,	-- Viridescent Spores
+					210796,	-- Mycobloom+
+					210797,	-- Mycobloom++
+					210798,	-- Mycobloom+++
+					224264,	-- Deepgrove Petal
+					214595,	-- Sporefused Verdant Seed
+					224835,	-- Deepgrove Roots
+					213197,	-- Null Lotus
+					224265	-- Deepgrove Rose
+				),
+			}),
+			o(423368, {	-- Sporefused Orbinid
+				maps = {
+					MAP.AZJ_KAHET,
+					MAP.THE_RINGING_DEEPS,
+					MAP.HALLOWFALL,
+					MAP.MYCOMANCER_CAVERN,
+					MAP.NIGHTFALL_SANCTUM,
+					MAP.THE_SINKHOLE,
+					MAP.ISLE_OF_DORN,
+					MAP.TAK_RETHAN_ABYSS,
+					MAP.UNDERMINE,
+					MAP.EXCAVATION_SITE_9,
+					MAP.THE_WATERWORKS,
+				},
+				sym = gather(
+					213612,	-- Viridescent Spores
+					210802,	-- Orbinid+
+					210803,	-- Orbinid++
+					210804,	-- Orbinid+++
+					224264,	-- Deepgrove Petal
+					213197,	-- Null Lotus
+					214595,	-- Sporefused Verdant Seed
+					224835,	-- Deepgrove Roots
+					224265	-- Deepgrove Rose
+				),
+			}),
+		}),
 		n(PROFESSION_NODES_HEADER, sharedData({
 			cost = {{ "c", PROFESSION_KNOWLEDGE.TWW.HERBALISM, 1 }}
 		},{
