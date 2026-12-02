@@ -607,6 +607,7 @@ _.FlightPathNames = {
 	[87] = "Crown Guard Tower, Eastern Plaguelands",
 	[559] = "Summit of Eternity, Mount Hyjal",
 	[3203] = "Rog'mar, Riverglades",
+	[3206] = "zzOLDBolder'ok, Riverglades",
 	[3207] = "zzOLDRiverglades, Farholde Keep",
 	[3208] = "zzOLDPowderfuse Port, Riverglades",
 	[3242] = "Tainted Foothills, Mount Hyjal",
