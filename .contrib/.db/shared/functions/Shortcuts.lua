@@ -3363,7 +3363,11 @@ do
 	IDGROUP = SelfAutoTable()
 	---@type table<string, table>
 	SYM = SelfAutoTable()
-	local symselector = 0
+	-- SymSelector IDs are reserved like Custom Header IDs: the Parser saves every key's ID in
+	-- shared/constants/symselectorIDs.lua (SymSelectorAssignments), so a key keeps its ID across parses and flavours,
+	-- and only new keys take the next free one (NextSymSelectorID).
+	local assignments = rawget(_G, "SymSelectorAssignments")
+	local symselector = (rawget(_G, "NextSymSelectorID") or 1) - 1
 	--- Returns the next unique symbolic-selector ID.
 	---@return integer # New unique symbolic selector ID.
 	local NextSymSelector = function()
@@ -3385,7 +3389,7 @@ do
 		---@param key string # Selector key.
 		---@return integer # Newly assigned selector ID.
 		__index = function(t, key)
-			local s = NextSymSelector()
+			local s = assignments and assignments[key] or NextSymSelector()
 			t[key] = s
 			return s
 		end
@@ -3395,14 +3399,11 @@ end
 -- Gathering
 -- A node lists what it gives with `sym = gather(itemID, ...)`, and gatheredItems() gives each item in a list the
 -- matching hidden SymSelector, so the item's popout lists those nodes under "Also Available From".
--- These selectors use their own range (above any SymSelector key's), so adding gathered items never shifts the IDs
--- of the named SymSelectors in the compiled data.
-local GATHER_SELECTOR_OFFSET = 1000000
 --- Returns the hidden SymSelector ID of a gathered item.
 ---@param itemID integer # Gathered item ID.
 ---@return integer # Unique selector ID for that item.
 GatherSelector = function(itemID)
-	return GATHER_SELECTOR_OFFSET + itemID
+	return SymSelector["GATHER_" .. itemID]
 end
 --- Returns the sym of a gathering node which gives the given items.
 ---@param ... integer # Item IDs the node gives.

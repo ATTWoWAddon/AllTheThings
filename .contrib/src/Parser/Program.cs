@@ -657,6 +657,27 @@ namespace ATT
 						}
 					}
 
+					// SymSelector IDs: the saved assignments (SymSelectorAssignments) plus every key this parse used (SymSelector)
+					var symSelectorAssignments = lua.GetTable("SymSelectorAssignments");
+					if (symSelectorAssignments != null)
+					{
+						foreach (var pair in Framework.ParseAsDictionary<string>(symSelectorAssignments))
+						{
+							Framework.SymSelectorIDsByKey[pair.Key] = Convert.ToInt64(pair.Value);
+						}
+					}
+					var symSelectors = lua.GetTable("SymSelector");
+					if (symSelectors != null)
+					{
+						foreach (var pair in Framework.ParseAsDictionary<string>(symSelectors))
+						{
+							if (pair.Value is long || pair.Value is double || pair.Value is int)
+							{
+								Framework.SymSelectorIDsByKey[pair.Key] = Convert.ToInt64(pair.Value);
+							}
+						}
+					}
+
 					// Try to grab the contents of the global variable "CustomHeaders".
 					var customHeaders = lua.GetTable("CustomHeaders");
 					if (customHeaders != null)
