@@ -106,3 +106,6 @@ any edits it reports. If an artifact is unavailable or fails verification after 
 successful checkout, the hook reports it and Git completes the checkout. Retry
 later with the sync command. After a pull, merge or rebase, run the sync command
 for the resulting commit.
+
+See the [shallow checkout experiment](../../docs/db-checkout-sync.md) to reproduce
+the historical failure and verify automatic downloads against public manifests.
