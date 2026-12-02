@@ -1236,6 +1236,14 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					7463,	-- Hederine Slayer
 				},
 			}),
+			i(268503, {	-- Tiny Azure Whelpling (PET!)
+				crs = {
+					10661,	-- Spell Eater
+					10660,	-- Cobalt Broodling
+					10659,	-- Cobalt Whelp
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(12433, {	-- Wildkin E'ko
 				provider = { "i", 12384 },	-- Cache of Mau'ari
 				crs = {
