@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "상점 판매가 대비 최대 금액",	-- TODO: verify it.
 		pt = "Máximo acima do preço do vendedor",	-- TODO: verify it.
 		ru = "Максимум сверх цены у торговца",	-- TODO: verify it.
-		cn = "高于商人价格的上限",	-- TODO: verify it.
+		cn = "高于商人售价的上限",
 		tw = "高於商人價格的上限",	-- TODO: verify it.
 	},
 })

@@ -2360,7 +2360,7 @@ app.AddEventHandler("OnLoad", function()
 		end,
 	})
 	app.Settings.CreateInformationType("timeRemaining", {
-		text = "Time Remaining",
+		text = rawget(L, "TIME_REMAINING") or "Time Remaining",
 		priority = 2.2,
 		HideCheckBox = true,
 		ForceActive = true,

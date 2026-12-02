@@ -5,8 +5,8 @@ local L, settings = app.L, app.Settings;
 local Fill = app.Modules.Fill
 if not Fill then return end
 
-local ipairs,rawget
-	= ipairs,rawget
+local ipairs,rawget,type
+	= ipairs,rawget,type
 
 -- Settings: Fillers Page
 -- A table with a row for every Filler, and a column for every place it can be used in.
@@ -103,6 +103,7 @@ app.AddEventHandler("Fill.DefinedSettings", function(fillSettings)
 				stripe:SetSize(content.SectionWidth - NAME_X + 4, ROW_HEIGHT)
 			end
 			local tooltip = fillSettings.Tooltips[rowval]
+			if type(tooltip) == "function" then tooltip = tooltip(rowval) end
 			local name = rawget(L, rowval) or rowval
 			local x = NAME_X + NAME_WIDTH
 			for c,colval in ipairs(fillSettings.Col) do

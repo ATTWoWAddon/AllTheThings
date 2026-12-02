@@ -12,7 +12,7 @@ createLocalizationString({
 		pt = "Aparências",	-- TODO: verify it.
 		ru = "Модели",	-- TODO: verify it.
 		ko = "형상",	-- TODO: verify it.
-		-- TODO: cn = "",	-- Not "外观": that's the Appearance page under Lists, and page names must differ.
+		cn = "装备外观",	-- Not "外观": that's the Appearance page under Lists, and page names must differ.
 		tw = "裝備外觀",	-- Not "外觀": that's the Appearance page under Lists, and page names must differ.
 	},
 })

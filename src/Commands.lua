@@ -170,7 +170,13 @@ app.ChatCommands.GetLocalizedHelp = function(cmd, help)
 		end
 	end
 	local key = "COMMANDS_" .. cmd:gsub("[^%w]", "_"):upper() .. "_HELP"
-	return usage, rawget(L, key)
+	local description = rawget(L, key)
+	-- Window commands share the generic "Toggles the %s window." string.
+	if not description and help.SettingsName then
+		local toggles = rawget(L, "COMMANDS_TOGGLES")
+		if toggles then description = toggles:format(help.SettingsName) end
+	end
+	return usage, description
 end
 -- Prints the Help information for a given command
 -- cmd : The command's Help to print

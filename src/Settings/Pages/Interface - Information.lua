@@ -942,7 +942,7 @@ local InformationTypes = {
 	CreateInformationType("SocialProgress", { text = L.SOCIAL_PROGRESS, priority = 1, IsStandaloneProperty = false }),
 
 	CreateInformationType("title", {
-		text = "Title",
+		text = rawget(L, "TITLE_LABEL") or "Title",
 		priority = 1.01,
 		HideCheckBox = true,
 		ForceActive = true,
@@ -1233,7 +1233,7 @@ local InformationTypes = {
 		end,
 	});
 	CreateInformationType("customCollect", {
-		text = "Custom Collect Requirements",
+		text = rawget(L, "CUSTOM_COLLECT_REQUIREMENTS") or "Custom Collect Requirements",
 		HideCheckBox = true,
 		ForceActive = true,
 		priority = 2.7,

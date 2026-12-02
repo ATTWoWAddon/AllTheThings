@@ -1,0 +1,9 @@
+createLocalizationString({
+	readable = "Shows the breakdown of total reagents required to complete all Crafted Items within the current popout based on iterative crafting requirements and visible collectibles.\n\nNote: Any collectible Thing required to subsequently craft another collectible Thing will be assumed collected by the process of using it for the subsequent Thing.\n\nNote: Reagents with multiple qualities will all show the same quantity, but typically Recipes don't require specific quality reagents.",
+	constant = "TOTAL_REAGENTS_DESC",
+	export = true,
+	text = {
+		en = "Shows the breakdown of total reagents required to complete all Crafted Items within the current popout based on iterative crafting requirements and visible collectibles.\n\nNote: Any collectible Thing required to subsequently craft another collectible Thing will be assumed collected by the process of using it for the subsequent Thing.\n\nNote: Reagents with multiple qualities will all show the same quantity, but typically Recipes don't require specific quality reagents.",
+		cn = "显示完成当前弹出列表内所有可制作物品所需的总材料明细，计算基于反复制作的需求和当前可见的收藏品。\n\n注意：如果某个收藏品被用作材料来制作另一个收藏品，则会视为已通过后续制作过程获得。\n\n注意：具有多种品质的材料都会显示相同的数量，但配方通常不要求特定品质的材料。",
+	},
+})
