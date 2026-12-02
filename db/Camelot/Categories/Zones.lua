@@ -14416,6 +14416,13 @@ qo(1,{providers={{"i",13852}}}),
 i(15876,{
 i(15875,{spellID=19690}),
 i(13852)})}}),
+q(84319,{awp=16001,c={2},coords={
+[1423]={{61.3,69.2}}},lvl=50,qgs={228619},sourceQuests={84318},g={
+qo(1,{crs={8543,8545},providers={{"i",227689}}})}}),
+q(84318,{awp=16001,c={2},coords={
+[1423]={{39.6,66.3}}},description="Orthas appears after you kill a Slack-Jawed Ghoul, a dwarf-sized ghoul that wanders the zone.",lvl=50,qgs={228619},qis={227687},g={
+qo(1,{coords={
+[1423]={{61.3,69.2}}},providers={{"i",227686},{"o",461639}}})}}),
 q(97988,{awp=16001,coords={
 [1423]={{58.4,17.2}}},lvl=53,qgs={11706},r=1,g={
 i(281287,{b=1,f=51}),

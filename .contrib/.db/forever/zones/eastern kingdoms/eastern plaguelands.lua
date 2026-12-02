@@ -643,6 +643,41 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					}),
 				},
 			}),
+			q(84319, {	-- Oh No Ye Don't!
+				sourceQuest = 84318,	-- Oi!
+				qg = 228619,	-- Orthas <Dwarven Spirit>
+				coord = { 61.3, 69.2, MAP.EASTERN_PLAGUELANDS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { PALADIN },
+				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Partially-Digested Plate Armor
+						provider = { "i", 227689 },	-- Partially-Digested Plate Armor
+						crs = {
+							8543,	-- Stitched Horror
+							8545,	-- Abomination
+						},
+					}),
+				},
+			}),
+			q(84318, {	-- Oi!
+				description = "Orthas appears after you kill a Slack-Jawed Ghoul, a dwarf-sized ghoul that wanders the zone.",
+				qg = 228619,	-- Orthas <Dwarven Spirit>
+				qi = 227687,	-- Orthas' Favorite Gold Tooth (PQI!)
+				coord = { 39.6, 66.3, MAP.EASTERN_PLAGUELANDS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { PALADIN },
+				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Ornate Warhammer
+						providers = {
+							{ "i", 227686 },	-- Ornate Warhammer
+							{ "o", 461639 },	-- Orthas' Hammer
+						},
+						coord = { 61.3, 69.2, MAP.EASTERN_PLAGUELANDS },
+					}),
+				},
+			}),
 			q(97988, {	-- Orgrimmar's Windshapers
 				qg = 11706,	-- Adon
 				coord = { 58.4, 17.2, MAP.EASTERN_PLAGUELANDS },

@@ -932,8 +932,6 @@ q(84136),	-- CLASSIC:The Beast Master of Moonglade	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84235),	-- CLASSIC:Dive! Dive!	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84238),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(84317),	-- CLASSIC:Infinite Midnight	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84318),	-- 	 CLASSIC:Oi!	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84319),	-- 	 CLASSIC:Oh No Ye Don't!	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84320),	-- CLASSIC:Lost Heirloom	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84321),	-- CLASSIC:Relic of Light	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84322),	-- CLASSIC:Scarlet Research	 TBC:	 WOTLK:	 CATA:	 MOP:
