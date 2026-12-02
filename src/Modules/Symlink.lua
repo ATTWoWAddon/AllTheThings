@@ -509,6 +509,9 @@ local ResolveFunctions = {
 		end
 	end,
 };
+-- Selects like 'select', but each selected ID also lists this group as one of its sources (see the SymSelector
+-- References below and Cache.lua). The Parser makes sure it is the last command, so every selected ID is shown.
+ResolveFunctions.select_raw = ResolveFunctions.select
 
 --[[ TODO: not used anymore, likely can be removed soon
 -- Replace achievementy_criteria function if criteria API doesn't exist
@@ -1219,10 +1222,15 @@ do
 	end
 	api.GetSymSelectorReferences = GetSymSelectorReferences
 
-	-- Returns the unique groups which select a symselector on the given group, its Sourced copies, or their parents (or nil)
+	-- Returns the unique groups which select a symselector on the given group, its Sourced copies, or their parents,
+	-- or which select the group itself with 'select_raw' (or nil)
 	local function GetReferencesForGroup(group)
 		local objects = { group }
 		local key = group.key
+		local rawRefs = key and group[key] and GetRawField(key .. "Ref", group[key])
+		if not rawRefs and key ~= "itemID" and group.itemID then
+			rawRefs = GetRawField("itemIDRef", group.itemID)
+		end
 		-- Headers (e.g. 'Weapons') share their ID with many unrelated headers, so only Things use their other Sources
 		if key and app.ThingKeys[key] and group[key] then
 			app.ArrayAppend(objects, GetRawField(key, group[key]))
@@ -1232,6 +1240,16 @@ do
 			app.ArrayAppend(objects, GetRawField("itemID", group.itemID))
 		end
 		local refs, seen, o, depth, selected
+		if rawRefs then
+			refs, seen = {}, {}
+			for j=1,#rawRefs do
+				local ref = rawRefs[j]
+				if not seen[ref] then
+					seen[ref] = true
+					refs[#refs + 1] = ref
+				end
+			end
+		end
 		for i=1,#objects do
 			o, depth = objects[i], 0
 			while o and depth <= MAX_SELECTOR_DEPTH do

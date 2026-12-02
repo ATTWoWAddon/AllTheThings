@@ -4769,7 +4769,7 @@ inst(239,{coords={
 [1418]={{64,44}}},icon=136363,lore="Uldaman is an ancient Titan vault buried deep within the Khaz Mountains, accessible from the Badlands. Partially excavated, it has since fallen into the hands of the Dark Iron dwarves who seek to corrupt its riches for their master, Ragnaros.",lvl=35,mapID=230,zoneTextAreaID=1337,g={
 h(-44,{
 prof(333,{
-n(11073,{description="To get the Annora to spawn, you'll have to kill all scorpions first.",sym={{"select","symselector",99},{"pop"}}})})}),
+n(11073,{description="To get the Annora to spawn, you'll have to kill all scorpions first.",sym={{"select","symselector",69},{"pop"}}})})}),
 h(-45,{
 q(2964,{coords={
 [1455]={{77.2,11.8}}},lvl=45,qgs={2916},r=2,sourceQuests={2977}}),

@@ -975,14 +975,23 @@ fieldConverters.symselector = function(group, value)
 end
 -- Reverse lookup for symselector: caches each group whose sym selects a given symselector under 'symselectorRef',
 -- so the groups which pull in a shared header (e.g. vendors selecting a vendor armor set) can be listed for it.
--- Referenced in Modules/Symlink (GetSymSelectorReferences)
+-- 'select_raw' does the same for any ID type, under '<field>Ref' (e.g. a gathering node selecting its herbs by itemID
+-- is cached under 'itemIDRef' for each herb).
+-- Referenced in Modules/Symlink (GetSymSelectorReferences, GetReferencesForGroup)
 fieldConverters.sym = function(group, value)
 	local cmd
 	for i=1,#value do
 		cmd = value[i]
-		if type(cmd) == "table" and cmd[1] == "select" and cmd[2] == "symselector" then
-			for j=3,#cmd do
-				CacheField(group, "symselectorRef", cmd[j]);
+		if type(cmd) == "table" then
+			if cmd[1] == "select" and cmd[2] == "symselector" then
+				for j=3,#cmd do
+					CacheField(group, "symselectorRef", cmd[j]);
+				end
+			elseif cmd[1] == "select_raw" then
+				local refField = cmd[2] .. "Ref"
+				for j=3,#cmd do
+					CacheField(group, refField, cmd[j]);
+				end
 			end
 		end
 	end

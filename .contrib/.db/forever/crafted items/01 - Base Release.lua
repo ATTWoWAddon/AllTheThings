@@ -1761,7 +1761,7 @@ root(ROOTS.Craftables, {
 				sym = gather(2447),	-- Peacebloom
 			}),
 		}),
-		gatheredItems({	-- Herbs:
+		{	-- Herbs:
 			i(8836),	-- Arthas' Tears
 			i(13468, {	-- Black Lotus
 				maps_disp = {
@@ -2066,7 +2066,7 @@ root(ROOTS.Craftables, {
 				},
 			}),
 			i(8153),	-- Wildvine
-		}))),
+		})),
 		filter(MISC, {
 			i(11020, {	-- Evergreen Pouch
 				cost = {

@@ -3397,33 +3397,13 @@ do
 end
 
 -- Gathering
--- A node lists what it gives with `sym = gather(itemID, ...)`, and gatheredItems() gives each item in a list the
--- matching hidden SymSelector, so the item's popout lists those nodes under "Also Available From".
---- Returns the hidden SymSelector ID of a gathered item.
----@param itemID integer # Gathered item ID.
----@return integer # Unique selector ID for that item.
-GatherSelector = function(itemID)
-	return SymSelector["GATHER_" .. itemID]
-end
+-- A node lists what it gives with `sym = gather(itemID, ...)`. 'select_raw' also caches the node as a source of each
+-- item, so the item's popout lists those nodes under "Also Available From" (it must stay the node's last sym command).
 --- Returns the sym of a gathering node which gives the given items.
 ---@param ... integer # Item IDs the node gives.
----@return ATTSymCommand[] # Symlink selecting each item's gathering selector.
+---@return ATTSymCommand[] # Symlink selecting each item.
 gather = function(...)
-	local cmd = { "select", "symselector" }
-	for n=1,select("#", ...) do
-		cmd[#cmd + 1] = GatherSelector((select(n, ...)))
-	end
-	return { cmd }
-end
---- Gives each item in the list its gathering selector, so nodes using gather() select it.
----@generic T: table
----@param t T # List of gathered items.
----@return T # The same list.
-gatheredItems = function(t)
-	for _,o in ipairs(t) do
-		if o.itemID then o.symselector = GatherSelector(o.itemID) end
-	end
-	return t
+	return { { "select_raw", "itemID", ... } }
 end
 
 -- Temporary function to force Items to use the Misc filter so that they do not get turned into Recipes by the Parser
