@@ -879,8 +879,11 @@ do
 	local MAX_CANDIDATES = 120	-- Upper bound on NPCs per map, so a huge zone can't stall the tooltip
 
 	-- The selection only works if every secret-safe helper exists on this client.
+	-- 12.1.7 only takes secret values in C_Intl.CompareStrings/IsNormalized during untainted execution, which addon code
+	-- never is, so the selection can't work there anymore.
+	local SECRET_COMPARE_ALLOWED = app.GameBuildVersion < 120107
 	local function CanSelect()
-		return Enum and Enum.CollationStrength and Enum.CollationStrength.Identical
+		return SECRET_COMPARE_ALLOWED and Enum and Enum.CollationStrength and Enum.CollationStrength.Identical
 			and Enum.NormalizationForm and Enum.NormalizationForm.Nfc
 			and C_Intl and type(C_Intl.CompareStrings) == "function" and type(C_Intl.IsNormalized) == "function"
 			and C_StringUtil and type(C_StringUtil.TruncateWhenZero) == "function" and type(C_StringUtil.WrapString) == "function"
@@ -1177,8 +1180,8 @@ local function TryShowUnitTooltipInfo(self, guid, unitName)
 		end
 	elseif t == "Creature" or t == "Vehicle" then
 		if InCombatLockdown() and app.Settings:GetTooltipSetting("DisplayInCombatExceptNPCs") then return end
-		-- Forever obfuscates the spawn timestamp (since build 70425) and the layer in NPC GUIDs, so Alive/Spawned/Layer give nonsense there
-		if not app.IsForever then
+		-- Forever and retail 12.1.7+ obfuscate the spawn timestamp and the layer in NPC GUIDs, so Alive/Spawned/Layer give nonsense there
+		if not app.SpawnGUIDsObfuscated then
 			if spawn_uid then
 				local showAliveTime = app.Settings:GetTooltipSetting("Alive");
 				local showSpawnTime = app.Settings:GetTooltipSetting("Spawned");

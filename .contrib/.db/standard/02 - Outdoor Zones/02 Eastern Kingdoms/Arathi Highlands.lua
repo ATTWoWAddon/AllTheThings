@@ -900,6 +900,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				coord = { 39.6, 47.9, ARATHI_HIGHLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				isBreadcrumb = true,
 			}),
 			q(26114, {	-- Quae Trusts You
 				sourceQuest = 26110,	-- Just Like Old Times

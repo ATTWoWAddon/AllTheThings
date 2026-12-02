@@ -27,6 +27,7 @@ local L = setmetatable({
 	COMMANDS_T_HELP = "目标说明",
 	COMMANDS_SEARCH_HELP = "搜索说明",
 	COMMANDS___HELP = "搜索说明",
+	COMMANDS_TOGGLES = "打开/关闭 %s 窗口。",
 }, { __index = function(t, key)
 	fallbackReads = fallbackReads + 1
 	rawset(t, key, UNKNOWN)
@@ -65,6 +66,18 @@ equal(description, nil, "Usage-only help has no description")
 usage, description = GetLocalizedHelp("window", { "Toggles the Window" })
 equal(usage, "Toggles the Window", "Non-usage text stays unchanged")
 equal(description, nil, "Non-usage help has no description")
+
+-- Window commands use the shared "Toggles the %s window." string.
+usage, description = GetLocalizedHelp("awp", { "Usage: /att [ awp ]", "Toggles the Added With Patch Window", SettingsName = "添加于补丁" })
+equal(usage, "用法：/att [ awp ]", "Window usage is localized")
+equal(description, "打开/关闭 添加于补丁 窗口。", "Window description is localized")
+
+-- Window definitions map their display name, so the generic help has a localized SettingsName.
+local definitions = read("src/UI/Window Definitions.lua")
+local mappingSource = assert(definitions:match("local LocalizedWindowNames = (%b{})"),
+	"Cannot locate LocalizedWindowNames in src/UI/Window Definitions.lua")
+local mappings = assert(loadChunk("return " .. mappingSource, "LocalizedWindowNames", {}))()
+equal(mappings["Debugger"], "SESSION_HISTORY", "Debugger maps to the Session History window name")
 
 -- Aliases share the same lookup rules.
 usage, description = GetLocalizedHelp("t", { Category = "Usability", "Usage : /att [t|target]", "Allows opening a popout window" })

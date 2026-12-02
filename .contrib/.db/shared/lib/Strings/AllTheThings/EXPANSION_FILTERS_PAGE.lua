@@ -12,7 +12,7 @@ createLocalizationString({
 		pt = "Expansões",	-- TODO: verify it.
 		ru = "Дополнения",	-- TODO: verify it.
 		ko = "확장팩",	-- TODO: verify it.
-		cn = "资料片",	-- TODO: verify it.
+		cn = "资料片",
 		tw = "資料片",
 	},
 })

@@ -23,9 +23,8 @@ local function BuildReagents(group)
 	-- Pop out the cost objects into their own sub-groups for accessibility
 	-- Gold cost currently ignored
 	-- Pop out the cost totals into their own sub-groups for accessibility
-	-- TODO: localize
-	local reagentGroup = app.CreateRawText("Total Reagents", {
-		description = "Shows the breakdown of total reagents required to complete all Crafted Items within the current popout based on iterative crafting requirements and visible collectibles.\n\nNote: Any collectible Thing required to subsequently craft another collectible Thing will be assumed collected by the process of using it for the subsequent Thing.\n\nNote: Reagents with multiple qualities will all show the same quantity, but typically Recipes don't require specific quality reagents.",
+	local reagentGroup = app.CreateRawText(rawget(app.L, "TOTAL_REAGENTS") or "Total Reagents", {
+		description = rawget(app.L, "TOTAL_REAGENTS_DESC") or "Shows the breakdown of total reagents required to complete all Crafted Items within the current popout based on iterative crafting requirements and visible collectibles.\n\nNote: Any collectible Thing required to subsequently craft another collectible Thing will be assumed collected by the process of using it for the subsequent Thing.\n\nNote: Reagents with multiple qualities will all show the same quantity, but typically Recipes don't require specific quality reagents.",
 		icon = app.asset("Interface_Reagent"),
 		sourceIgnored = true,
 		skipFull = true,

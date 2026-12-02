@@ -1141,7 +1141,7 @@ local function HandleLeftClickShift(self, reference, window)
 					end
 					search = search .. "group:" .. path .. "," .. itemString;
 				end
-				app:ShowPopupDialogWithMultiLineEditBox(search, nil, "Copy this to your TSM Import Group Popup");
+				app:ShowPopupDialogWithMultiLineEditBox(search, nil, rawget(L, "TSM_IMPORT_POPUP") or "Copy this to your TSM Import Group Popup");
 				return true;
 			elseif Auctionator and Auctionator.API and (AuctionatorShoppingFrame and (AuctionatorShoppingFrame:IsVisible() or count > 1)) then
 				-- Auctionator needs unique Item Names. Nothing else.
@@ -2482,6 +2482,8 @@ local function SetupCommandsForDefinition(definition)
 			definition.UsageText or ("Usage: /att [ " .. app.TableConcat(commands, nil, nil, " | ").." ]"),
 			definition.HelpText or ("Toggles the " .. (definition.SettingsName or suffix) .. " Window"),
 		}
+		-- Lets GetLocalizedHelp translate the generic window description (COMMANDS_TOGGLES).
+		if not definition.HelpText then help.SettingsName = definition.SettingsName or suffix end
 		for i=1,#commands do
 			app.ChatCommands.Add(commands[i], windowCmdHandler, help)
 		end
@@ -2985,6 +2987,7 @@ local LocalizedWindowNames = {
 	["Collected Sources"] = "COLLECTED_SOURCES",
 	["Commands"] = "COMMANDS",
 	["Dailies"] = "DAILIES",
+	["Debugger"] = "SESSION_HISTORY",
 	["Exploration"] = "EXPLORATION",
 	["Export"] = "EXPORT",
 	["Factions"] = "FACTIONS",

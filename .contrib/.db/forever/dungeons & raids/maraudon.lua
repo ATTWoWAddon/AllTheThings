@@ -84,7 +84,11 @@ instanceroot(232, {	-- Maraudon
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/1 Vial of Earth Song Water
-						provider = { "i", 258296 },	-- Vial of Earth Song Water
+						description = "Loot the vial from the Earth Song Splash, the round water geyser in the eastern part of the pool below Princess Theradras (where Rotgrip swims), under the stone bridge.",
+						providers = {
+							{ "i", 258296 },	-- Vial of Earth Song Water
+							{ "o", 612179 },	-- Earth Song Splash
+						},
 					}),
 					objective(2, {	-- 0/1 Woodwyrd extinguished
 						provider = { "n", 254674 },	-- Woodwyrd

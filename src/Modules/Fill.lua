@@ -93,9 +93,12 @@ local Scopes = {"TOOLTIP","LIST","POPOUT"}
 local FillSettings = {
 	Container = "Fillers",
 	ScopesIgnored = {},
-	-- TODO: move these to Locales
 	Tooltips = {
-		REAGENT = "Fills any Reagent |T"..app.asset("Interface_Reagent")..":0|t with known crafting outputs based on in-game Recipes.",
+		-- Resolved when the Settings page is built, since the locales load after this file.
+		REAGENT = function()
+			local tooltip = rawget(app.L, "FILLER_REAGENT_TOOLTIP")
+			return tooltip and tooltip:format(app.asset("Interface_Reagent")) or "Fills any Reagent |T"..app.asset("Interface_Reagent")..":0|t with known crafting outputs based on in-game Recipes."
+		end,
 	},
 	Icons = {
 		REAGENT = app.asset("Interface_Reagent")

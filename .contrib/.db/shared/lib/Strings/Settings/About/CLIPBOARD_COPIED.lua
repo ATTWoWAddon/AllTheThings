@@ -12,7 +12,7 @@ createLocalizationString({
 		pt = "Copiado para a área de transferência.",	-- TODO: verify it.
 		ru = "Скопировано в буфер обмена.",	-- TODO: verify it.
 		ko = "클립보드에 복사되었습니다.",	-- TODO: verify it.
-		-- TODO: cn = "",
-		-- TODO: tw = "",
+		cn = "已复制到剪贴板。",
+		tw = "已複製到剪貼簿。",
 	},
 })

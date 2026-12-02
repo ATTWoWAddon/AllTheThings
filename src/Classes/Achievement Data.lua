@@ -662,8 +662,8 @@ if app.GameBuildVersion < 30000 then
 end
 app.AddEventHandler("OnNewPopoutGroup", function(group)
 	if group.GetRelatedThings then
-		local relatedThingsGroup = app.CreateRawText("Related Things", {
-			description = "The following contains things that may be related or relevant to the content.",
+		local relatedThingsGroup = app.CreateRawText(rawget(app.L, "RELATED_THINGS") or "Related Things", {
+			description = rawget(app.L, "RELATED_THINGS_DESC") or "The following contains things that may be related or relevant to the content.",
 			sourceIgnored = true,
 			skipFull = true,
 			icon = 133785,
