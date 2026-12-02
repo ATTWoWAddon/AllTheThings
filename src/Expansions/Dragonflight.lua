@@ -102,7 +102,7 @@ do
 		app.SetBatchCached(CACHE, none)
 	end)
 	app.AddEventHandler("OnLoad", function()
-		app.AddDynamicCategoryHeader({ id = "firstcraftID", name = rawget(L, "FIRST_CRAFTS") or "First Crafts", icon = app.asset("Category_Professions") });
+		app.AddDynamicCategoryHeader({ id = "firstcraftID", name = rawget(L, "FIRST_CRAFTS_CHECKBOX") or "First Crafts", icon = app.asset("Category_Professions") });
 	end);
 end
 
