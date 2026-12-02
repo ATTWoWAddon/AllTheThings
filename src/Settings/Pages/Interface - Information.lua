@@ -1784,9 +1784,9 @@ local InformationTypes = {
 		end,
 	}),
 };
-if not app.IsForever then
+if not app.SpawnGUIDsObfuscated then
 	-- Only displayed in NPC Tooltips that are alive and exist in the world.
-	-- Forever obfuscates the spawn time and layer in NPC GUIDs, so these are hidden there.
+	-- Forever and retail 12.1.7+ obfuscate the spawn time and layer in NPC GUIDs, so these are hidden there.
 	tinsert(InformationTypes, CreateInformationType("Alive", { text = L.ALIVE, priority = 0, IsStandaloneProperty = false }));
 	tinsert(InformationTypes, CreateInformationType("Spawned", { text = L.SPAWNED, priority = 0, IsStandaloneProperty = false }));
 	tinsert(InformationTypes, CreateInformationType("Layer", { text = L.LAYER, priority = 1, IsStandaloneProperty = false }));

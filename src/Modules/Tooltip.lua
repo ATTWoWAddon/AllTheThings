@@ -1177,8 +1177,8 @@ local function TryShowUnitTooltipInfo(self, guid, unitName)
 		end
 	elseif t == "Creature" or t == "Vehicle" then
 		if InCombatLockdown() and app.Settings:GetTooltipSetting("DisplayInCombatExceptNPCs") then return end
-		-- Forever obfuscates the spawn timestamp (since build 70425) and the layer in NPC GUIDs, so Alive/Spawned/Layer give nonsense there
-		if not app.IsForever then
+		-- Forever and retail 12.1.7+ obfuscate the spawn timestamp and the layer in NPC GUIDs, so Alive/Spawned/Layer give nonsense there
+		if not app.SpawnGUIDsObfuscated then
 			if spawn_uid then
 				local showAliveTime = app.Settings:GetTooltipSetting("Alive");
 				local showSpawnTime = app.Settings:GetTooltipSetting("Spawned");

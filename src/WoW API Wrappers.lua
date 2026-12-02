@@ -3,6 +3,9 @@ app.GameBuildVersion = select(4, GetBuildInfo());
 app.IsForever = app.GameBuildVersion >= 16001 and app.GameBuildVersion < 20000;
 app.IsRetail = app.GameBuildVersion >= 110000;
 app.IsClassic = not (app.IsRetail or app.IsForever);
+-- The server/spawn fields of creature and object GUIDs are obfuscated (Forever since build 70425, retail since 12.1.7),
+-- so the spawn time and layer can't be read from them anymore.
+app.SpawnGUIDsObfuscated = app.IsForever or app.GameBuildVersion >= 120107;
 
 app.EmptyFunction = function() end;
 app.EmptyTable = setmetatable({}, { __newindex = app.EmptyFunction });
