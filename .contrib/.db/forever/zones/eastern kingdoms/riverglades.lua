@@ -583,6 +583,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(94768, {	-- Bring Me His Head [H]
+				sourceQuests = {
+					94748,	-- Break Their Chains
+					94745,	-- Carving a Path [H]
+				},
 				qg = 258570,	-- Da'grosh
 				coord = { 33.4, 38.0, MAP.RIVERGLADES },
 				races = HORDE_ONLY,
