@@ -53,6 +53,7 @@ local sections = {
 		{ type = "check", key = "SourceLocations:Completed", advanced = true, text = L.COMPLETED_SOURCES_CHECKBOX, tooltip = L.COMPLETED_SOURCES_CHECKBOX_TOOLTIP, indent = 1, requires = SOURCES },
 		{ type = "check", key = "SourceLocations:Creatures", advanced = true, text = L.FOR_CREATURES_CHECKBOX, tooltip = L.FOR_CREATURES_CHECKBOX_TOOLTIP, indent = 1, requires = SOURCES },
 		{ type = "check", key = "SourceLocations:Things", advanced = true, text = L.FOR_THINGS_CHECKBOX, tooltip = L.FOR_THINGS_CHECKBOX_TOOLTIP, indent = 1, requires = SOURCES },
+		{ type = "check", key = "SourceLocations:Gathering", advanced = true, text = L.FOR_GATHERING_NODES_CHECKBOX, tooltip = L.FOR_GATHERING_NODES_CHECKBOX_TOOLTIP, indent = 1, requires = SOURCES },
 		{ type = "check", key = "SourceLocations:Unsorted", advanced = true, text = L.FOR_UNSORTED_CHECKBOX, tooltip = L.FOR_UNSORTED_CHECKBOX_TOOLTIP, indent = 1, requires = SOURCES },
 		{ type = "check", key = "SourceLocations:Wrapping", advanced = true, text = L.WITH_WRAPPING_CHECKBOX, tooltip = L.WITH_WRAPPING_CHECKBOX_TOOLTIP, indent = 1, requires = SOURCES },
 	} },

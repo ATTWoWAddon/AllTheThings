@@ -424,6 +424,7 @@ local TooltipSettingsBase = {
 		["SourceLocations"] = true,
 		["SourceLocations:Completed"] = true,
 		["SourceLocations:Creatures"] = true,
+		["SourceLocations:Gathering"] = true,
 		["SourceLocations:Things"] = true,
 		["SourceLocations:Unsorted"] = false,
 		["SpecializationRequirements"] = true,

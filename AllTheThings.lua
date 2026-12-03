@@ -412,7 +412,8 @@ local function AddSourceLinesForTooltip(tooltipInfo, paramA, paramB)
 	local allReferences, directSources = SourceSearcher[paramA](paramA,paramB)
 	allReferences = allReferences or app.EmptyTable
 	-- Groups whose sym is a lone 'select' of this Thing (e.g. the gathering nodes of a herb) are Sources too
-	local rawRefs = app.GetRawField(paramA .. "Ref", paramA == "itemID" and (app.GetItemIDAndModID(paramB)) or paramB)
+	local rawRefs = settings:GetTooltipSetting("SourceLocations:Gathering")
+		and app.GetRawField(paramA .. "Ref", paramA == "itemID" and (app.GetItemIDAndModID(paramB)) or paramB)
 	local referenceCount = #allReferences
 	local j
 	-- app.PrintDebug(directSources and "Source count" or "Search count",#allReferences,paramA,paramB,app.GetItemIDAndModID(paramB))
