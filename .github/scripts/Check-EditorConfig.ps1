@@ -41,7 +41,10 @@ $groups = @{
 		Required = @('Bindings.xml', 'src/Settings/Settings.xml', 'src/UI/Windows/Windows.xml')
 	}
 	'documentation' = @{
-		Pathspecs = @('AGENTS.md', 'CLAUDE.md', 'README.md', 'docs/deprecated-wow-api-audit.md')
+		Pathspecs = @(
+			'AGENTS.md', 'CLAUDE.md', 'README.md', 'docs/deprecated-wow-api-audit.md',
+			'.contrib/Harvesters/Database Harvester/README.md'
+		)
 		Required = @('AGENTS.md', 'CLAUDE.md', 'README.md', 'docs/deprecated-wow-api-audit.md')
 	}
 	'root-metadata' = @{
