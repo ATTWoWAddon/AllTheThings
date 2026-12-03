@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Notificar misiones",
 		fr = "Afficher l’ID de quête",
 		it = "Segnala le missioni",	-- TODO: verify it.
+		ko = "퀘스트 보고",	-- TODO: verify it.
 		pt = "Relatar Missões",	-- TODO: verify it.
 		ru = "Сообщать о Заданиях",
-		ko = "퀘스트 보고",	-- TODO: verify it.
 		cn = "报告任务",
 		tw = "回報任務",
 	},

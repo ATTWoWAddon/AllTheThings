@@ -3888,8 +3888,6 @@ i(20728),	-- Formula: Enchant Gloves - Frost Power
 i(20729),	-- Formula: Enchant Gloves - Fire Power
 i(20730),	-- Formula: Enchant Gloves - Healing Power
 i(20731),	-- Formula: Enchant Gloves - Superior Agility
-i(20732),	-- Formula: Enchant Cloak - Greater Fire Resistance
-i(20733),	-- Formula: Enchant Cloak - Greater Nature Resistance
 i(20734),	-- Formula: Enchant Cloak - Stealth
 i(20735),	-- Formula: Enchant Cloak - Subtlety
 i(20736),	-- Formula: Enchant Cloak - Dodge
@@ -3901,8 +3899,6 @@ i(20747),	-- Lesser Mana Oil
 i(20748),	-- Brilliant Mana Oil
 i(20749),	-- Brilliant Wizard Oil
 i(20750),	-- Wizard Oil
-i(20754),	-- Formula: Lesser Mana Oil
-i(20755),	-- Formula: Wizard Oil
 i(20756),	-- Formula: Brilliant Wizard Oil
 i(20757),	-- Formula: Brilliant Mana Oil
 i(20761),	-- Recipe: Transmute Elemental Fire
@@ -4390,7 +4386,6 @@ i(22251),	-- Cenarion Herb Bag
 i(22252),	-- Satchel of Cenarius
 i(22260),	-- Friendship Bracelet
 i(22273),	-- Moonshadow Hood
-i(22308),	-- Pattern: Enchanted Runecloth Bag
 i(22309),	-- Pattern: Big Bag of Enchantment
 i(22310),	-- Pattern: Cenarion Herb Bag
 i(22312),	-- Pattern: Satchel of Cenarius

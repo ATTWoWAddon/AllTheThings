@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "+Mejoras",
 		fr = "+ Améliorations",
 		it = "+Miglioramenti",	-- TODO: verify it.
+		ko = "+강화",	-- TODO: verify it.
 		pt = "+Aprimoramentos",	-- TODO: verify it.
 		ru = "+Улучшения",
-		ko = "+강화",	-- TODO: verify it.
 		cn = "+升级",
 		tw = "+升級",
 	},

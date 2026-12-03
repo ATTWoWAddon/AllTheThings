@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = " COSAS HASTA ",
 		fr = " CHOSE AVANT ",	-- TODO: verify it.
 		it = " COSA FINO A ",	-- TODO: verify it.
+		ko = " 항목 더 모으면 ",	-- TODO: verify it.
 		pt = " COISA ATÉ ",	-- TODO: verify it.
 		ru = " ШТУЧКА ДО ",
-		ko = " 항목 더 모으면 ",	-- TODO: verify it.
 		cn = " 事物到 ",
 		tw = " 個項目後可達 ",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Mínimo",	-- TODO: verify it.
 		fr = "Minimal",	-- TODO: verify it.
 		it = "Minimale",	-- TODO: verify it.
+		ko = "최소",	-- TODO: verify it.
 		pt = "Mínimo",	-- TODO: verify it.
 		ru = "Минимальный",	-- TODO: verify it.
-		ko = "최소",	-- TODO: verify it.
 		cn = "极简",
 		tw = "極簡",
 	},

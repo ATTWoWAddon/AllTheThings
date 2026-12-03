@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Muestra la pestaña del módulo de Casa de Subastas",
 		fr = "Afficher l'onglet du module Hôtel des ventes",	-- TODO: verify it.
 		it = "Mostra la scheda del modulo Casa d'aste",	-- TODO: verify it.
+		ko = "경매장 모듈 탭 표시",	-- TODO: verify it.
 		pt = "Mostrar a Aba do Módulo da Casa de Leilões",	-- TODO: verify it.
 		ru = "Показать Модуль Ауциона",
-		ko = "경매장 모듈 탭 표시",	-- TODO: verify it.
 		cn = "显示拍卖行模块标签",
 		tw = "顯示拍賣行模組標籤",
 	},

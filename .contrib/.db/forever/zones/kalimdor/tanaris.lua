@@ -1171,7 +1171,10 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 			}),
 			q(1560, {	-- Tooga's Quest
 				qg = 5955,	-- Tooga
-				coord = { 29.6, 60.6, MAP.TANARIS },
+				coords = {
+					{ 29.6, 60.6, MAP.TANARIS },
+					{ 30.6, 70.9, MAP.TANARIS },
+				},
 				lvl = 40,
 				groups = {
 					objective(1, {	-- Lead Tooga to Torta

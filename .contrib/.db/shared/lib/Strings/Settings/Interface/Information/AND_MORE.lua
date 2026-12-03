@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Y %s más ...",
 		fr = "Et %s plus ...",
 		it = "E altri %s ...",	-- TODO: verify it.
+		ko = "외 %s개 ...",	-- TODO: verify it.
 		pt = "E mais %s ...",	-- TODO: verify it.
 		ru = "И ещё %s ...",
-		ko = "외 %s개 ...",	-- TODO: verify it.
 		cn = "和 %s 更多…",
 		tw = "還有 %s 個……",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Quitar Grupo",
 		fr = "Retirer le groupe de la liste",	-- TODO: verify it.
 		it = "Rimuovi gruppo dall'elenco",	-- TODO: verify it.
+		ko = "파티 목록 해제",	-- TODO: verify it.
 		pt = "Remover Grupo da Lista",	-- TODO: verify it.
 		ru = "Отписать Группу",
-		ko = "파티 목록 해제",	-- TODO: verify it.
 		cn = "群组除名",
 		tw = "群組除名",
 	},

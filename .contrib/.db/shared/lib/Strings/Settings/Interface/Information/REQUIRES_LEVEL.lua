@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Necesitas ser nivel",
 		fr = "Niveau requis",
 		it = "Richiede il livello",	-- TODO: verify it.
+		ko = "요구 레벨",	-- TODO: verify it.
 		pt = "Requer Nível",	-- TODO: verify it.
 		ru = "Требуется Уровень",
-		ko = "요구 레벨",	-- TODO: verify it.
 		cn = "需要等级",
 		tw = "需要等級",
 	},

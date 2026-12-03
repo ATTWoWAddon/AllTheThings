@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Probabilidad de botín",
 		fr = "Chances de tomber",
 		it = "Probabilità di bottino",	-- TODO: verify it.
+		ko = "획득 확률",	-- TODO: verify it.
 		pt = "Chances de Saque",	-- TODO: verify it.
 		ru = "Шанс Выпадения",
-		ko = "획득 확률",	-- TODO: verify it.
 		cn = "掉率",
 		tw = "掉落率",
 	},

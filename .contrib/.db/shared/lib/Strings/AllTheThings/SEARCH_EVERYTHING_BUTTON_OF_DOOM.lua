@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Haz click en este botón para buscar ...TODO.",
 		fr = "Cliquez sur ce bouton pour cherchez ... TOUT.",
 		it = "Clicca questo pulsante per cercare ... TUTTO.",	-- TODO: verify it.
+		ko = "이 버튼을 클릭하여 ... 모든 것을 검색합니다.",	-- TODO: verify it.
 		pt = "Clique neste botão para buscar ... TUDO.",	-- TODO: verify it.
 		ru = "Нажмите эту Кнопку для поиска ... ВСЕГО.",
-		ko = "이 버튼을 클릭하여 ... 모든 것을 검색합니다.",	-- TODO: verify it.
 		cn = "点击此按钮搜索…一切。",
 		tw = "點擊此按鈕搜尋…一切。",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Esta es una misión de exploración optativa.",
 		fr = "Ceci est une quête d'introduction.",	-- TODO: verify it.
 		it = "Questa è una missione introduttiva.",	-- TODO: verify it.
+		ko = "안내 퀘스트입니다.",	-- TODO: verify it.
 		pt = "Esta é uma missão introdutória.",	-- TODO: verify it.
 		ru = "Это задание-\"хлебная кроха\".",
-		ko = "안내 퀘스트입니다.",	-- TODO: verify it.
 		cn = "这是个线索任务。",
 		tw = "這是個無關緊要的任務。",
 	},

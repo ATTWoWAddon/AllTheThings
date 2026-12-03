@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "No hay coordenadas conocidas para %s",
 		fr = "Aucune coordonnée connue pour %s",
 		it = "Nessuna coordinata nota per %s",	-- TODO: verify it.
+		ko = "%s의 알려진 좌표가 없습니다",	-- TODO: verify it.
 		pt = "Sem coordenadas conhecidas para %s",
 		ru = "Нет координат для %s",
-		ko = "%s의 알려진 좌표가 없습니다",	-- TODO: verify it.
 		cn = "%s 没有已知坐标",
 		tw = "%s 沒有已知座標",
 	},

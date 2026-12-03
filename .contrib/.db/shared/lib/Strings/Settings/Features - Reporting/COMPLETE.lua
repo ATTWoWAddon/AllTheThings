@@ -11,9 +11,9 @@ createLocalizationString({
 		mx = "Completado",
 		fr = "Complet",
 		it = "Completo",	-- TODO: verify it.
+		ko = "완료",	-- TODO: verify it.
 		pt = "Concluído",	-- TODO: verify it.
 		ru = "Выполнено",
-		ko = "완료",	-- TODO: verify it.
 		cn = "已完成",
 		tw = "已完成",
 	},

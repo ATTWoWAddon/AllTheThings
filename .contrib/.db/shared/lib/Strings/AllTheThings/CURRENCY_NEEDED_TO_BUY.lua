@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Cantidad estimada necesaria para obtener las cosas restantes",
 		fr = "Montant estimé nécessaire pour obtenir les choses restantes",	-- TODO: verify it.
 		it = "Quantità stimata necessaria per ottenere le Cose rimanenti",	-- TODO: verify it.
+		ko = "남은 항목을 얻는 데 필요한 예상 수량",	-- TODO: verify it.
 		pt = "Quantidade estimada necessária para obter as Coisas restantes",	-- TODO: verify it.
 		ru = "Примерно необходимо для покупки Не Собранных Штучек",
-		ko = "남은 항목을 얻는 데 필요한 예상 수량",	-- TODO: verify it.
 		cn = "需要购买物品未收藏的事物",
 		tw = "需要購買物品未收藏的事物",
 	},

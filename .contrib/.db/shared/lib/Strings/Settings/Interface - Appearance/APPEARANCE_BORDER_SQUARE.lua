@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Cuadrado",	-- TODO: verify it.
 		fr = "Carré",	-- TODO: verify it.
 		it = "Quadrato",	-- TODO: verify it.
+		ko = "사각형",	-- TODO: verify it.
 		pt = "Quadrada",	-- TODO: verify it.
 		ru = "Квадратные",	-- TODO: verify it.
-		ko = "사각형",	-- TODO: verify it.
 		cn = "方形",
 		tw = "直角",
 	},

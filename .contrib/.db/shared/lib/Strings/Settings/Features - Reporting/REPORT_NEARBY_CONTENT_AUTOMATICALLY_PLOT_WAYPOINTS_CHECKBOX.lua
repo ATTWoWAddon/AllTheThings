@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Pon puntos de referencia automáticamente",
 		fr = "Placer automatiquement des points de repère",	-- TODO: verify it.
 		it = "Imposta automaticamente i waypoint",	-- TODO: verify it.
+		ko = "자동으로 경유지 표시",	-- TODO: verify it.
 		pt = "Marcar Pontos de Referência Automaticamente",	-- TODO: verify it.
 		ru = "Автоматически устанавливать точки маршрута",
-		ko = "자동으로 경유지 표시",	-- TODO: verify it.
 		cn = "自动绘制路径点",
 		tw = "自動繪製路線點",
 	},

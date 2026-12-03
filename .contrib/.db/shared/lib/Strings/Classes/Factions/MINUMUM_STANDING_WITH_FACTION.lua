@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Requiere un nivel mínimo de %s con %s.",
 		fr = "Il faut avoir obtenu une note minimale de %s avec %s.",
 		it = "Richiede un livello di reputazione minimo di %s con %s.",	-- TODO: verify it.
+		ko = "최소 평판 등급 %s 필요: %s",	-- TODO: verify it.
 		pt = "Requer uma posição mínima de %s com %s.",	-- TODO: verify it.
 		ru = "Требуется отношение не менее, чем %s с %s.",
-		ko = "최소 평판 등급 %s 필요: %s",	-- TODO: verify it.
 		cn = "最低阵营声望等级 %s 和 %s。",
 		tw = "最低陣營聲望等級 %s 和 %s。",
 	},

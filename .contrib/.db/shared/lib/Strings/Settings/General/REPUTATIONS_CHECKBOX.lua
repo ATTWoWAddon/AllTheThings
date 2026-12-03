@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Reputaciones",
 		fr = "Réputations",
 		it = "Reputazioni",	-- TODO: verify it.
+		ko = "평판",	-- TODO: verify it.
 		pt = "Reputações",	-- TODO: verify it.
 		ru = "Репутации",
-		ko = "평판",	-- TODO: verify it.
 		cn = "声望",
 		tw = "聲望",
 	},

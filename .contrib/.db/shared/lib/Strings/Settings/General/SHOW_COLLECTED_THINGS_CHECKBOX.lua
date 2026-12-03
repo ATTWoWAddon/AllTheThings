@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Muestra las cosas coleccionadas",
 		fr = "Afficher les Choses collectées",	-- TODO: verify it.
 		it = "Mostra Cose collezionate",	-- TODO: verify it.
+		ko = "수집한 항목 표시",	-- TODO: verify it.
 		pt = "Mostrar Coisas Coletadas",	-- TODO: verify it.
 		ru = "Показать Собранные Штучки",
-		ko = "수집한 항목 표시",	-- TODO: verify it.
 		cn = "显示已收藏事物",
 		tw = "顯示已收藏事物",
 	},

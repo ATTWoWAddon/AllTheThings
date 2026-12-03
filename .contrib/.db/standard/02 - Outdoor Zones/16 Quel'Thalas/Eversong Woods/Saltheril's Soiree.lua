@@ -10,6 +10,14 @@ local SALTHERILS_HAVEN = createHeader({
 	icon = 132809,
 	text = {
 		en = "Saltheril's Soiree",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "萨瑟利尔的聚会",
 		tw = "Saltheril's Soiree",	-- TODO: verify it.
 	},

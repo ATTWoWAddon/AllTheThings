@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Clases",
 		fr = "Classes",	-- TODO: verify it.
 		it = "Classi",	-- TODO: verify it.
+		ko = "직업",	-- TODO: verify it.
 		pt = "Classes",	-- TODO: verify it.
 		ru = "Классы",
-		ko = "직업",	-- TODO: verify it.
 		cn = "职业",
 		tw = "職業",
 	},

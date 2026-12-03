@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Fin:",
 		fr = "Fin :",	-- TODO: verify it.
 		it = "Fine:",	-- TODO: verify it.
+		ko = "종료:",	-- TODO: verify it.
 		pt = "Fim:",	-- TODO: verify it.
 		ru = "Конец:",
-		ko = "종료:",	-- TODO: verify it.
 		cn = "结束：",
 		tw = "結束:",
 	},

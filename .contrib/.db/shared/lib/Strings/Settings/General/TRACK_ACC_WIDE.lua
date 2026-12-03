@@ -10,9 +10,9 @@ createLocalizationString({
 		mx = "Rastrear para toda la cuenta",
 		fr = "Suivre à l'échelle du compte",	-- TODO: verify it.
 		it = "Traccia a livello di account",	-- TODO: verify it.
+		ko = "계정 전체 추적",	-- TODO: verify it.
 		pt = "Rastrear em Toda a Conta",	-- TODO: verify it.
 		ru = "Отслеживать на весь аккаунт",
-		ko = "계정 전체 추적",	-- TODO: verify it.
 		cn = "追踪 账号通用",
 		tw = "追蹤 帳號共通",
 	},

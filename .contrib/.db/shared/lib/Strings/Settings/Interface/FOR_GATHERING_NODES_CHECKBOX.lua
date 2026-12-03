@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Para nodos de recolección",	-- TODO: verify it.
 		fr = "Pour les points de récolte",	-- TODO: verify it.
 		it = "Per i punti di raccolta",	-- TODO: verify it.
+		ko = "채집 지점",	-- TODO: verify it.
 		pt = "Para Pontos de Coleta",	-- TODO: verify it.
 		ru = "Для Точек Сбора",	-- TODO: verify it.
-		ko = "채집 지점",	-- TODO: verify it.
 		cn = "对采集点",	-- TODO: verify it.
 		tw = "對採集點",	-- TODO: verify it.
 	},

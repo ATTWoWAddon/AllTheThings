@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Simple",
 		fr = "Simples",	-- TODO: verify it.
 		it = "Semplici",	-- TODO: verify it.
+		ko = "단순",	-- TODO: verify it.
 		pt = "Simples",	-- TODO: verify it.
 		ru = "Простые",
-		ko = "단순",	-- TODO: verify it.
 		cn = "简单",
 		tw = "簡單",
 	},

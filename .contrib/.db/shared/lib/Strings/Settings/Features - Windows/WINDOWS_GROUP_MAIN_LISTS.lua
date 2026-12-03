@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Listas principales",	-- TODO: verify it.
 		fr = "Listes principales",	-- TODO: verify it.
 		it = "Liste principali",	-- TODO: verify it.
+		ko = "메인 목록",	-- TODO: verify it.
 		pt = "Listas Principais",	-- TODO: verify it.
 		ru = "Основные списки",	-- TODO: verify it.
-		ko = "메인 목록",	-- TODO: verify it.
 		cn = "主列表",
 		tw = "主要清單",
 	},

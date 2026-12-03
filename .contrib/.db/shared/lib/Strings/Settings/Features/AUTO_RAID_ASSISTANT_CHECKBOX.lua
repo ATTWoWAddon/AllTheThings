@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Abre automáticamente el Asistente de Banda",
 		fr = "Ouvrir automatiquement l'assistant de raid",	-- TODO: verify it.
 		it = "Apri automaticamente l'Assistente incursione",	-- TODO: verify it.
+		ko = "공격대 도우미 자동 열기",	-- TODO: verify it.
 		pt = "Abrir o Assistente de Raide Automaticamente",	-- TODO: verify it.
 		ru = "Авто Открывать Рейдового Помощника",
-		ko = "공격대 도우미 자동 열기",	-- TODO: verify it.
 		cn = "自动打开团队助手",
 		tw = "自動打開團隊助手",
 	},

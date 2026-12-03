@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Modo botín",
 		fr = "Mode butin",	-- TODO: verify it.
 		it = "Modalità bottino",	-- TODO: verify it.
+		ko = "전리품 모드",	-- TODO: verify it.
 		pt = "Modo Saque",	-- TODO: verify it.
 		ru = "Режим Лута",
-		ko = "전리품 모드",	-- TODO: verify it.
 		cn = "拾取模式",
 		tw = "拾取模式",
 	},

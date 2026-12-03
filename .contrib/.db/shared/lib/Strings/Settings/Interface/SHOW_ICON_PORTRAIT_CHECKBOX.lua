@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Iconos de Retratos",
 		fr = "Portraits en icône",	-- TODO: verify it.
 		it = "Ritratti come icone",	-- TODO: verify it.
+		ko = "초상화 아이콘",	-- TODO: verify it.
 		pt = "Retratos como Ícones",	-- TODO: verify it.
 		ru = "Иконки портретов",
-		ko = "초상화 아이콘",	-- TODO: verify it.
 		cn = "图标头像",
 		tw = "圖標頭像",
 	},

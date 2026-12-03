@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Ninguna de las cosas ",
 		fr = "Aucune des Choses ",	-- TODO: verify it.
 		it = "Nessuna delle Cose ",	-- TODO: verify it.
+		ko = "아무것도 없는 ",	-- TODO: verify it.
 		pt = "Nenhuma das Coisas ",
 		ru = "Без Штучек ",
-		ko = "아무것도 없는 ",	-- TODO: verify it.
 		cn = "一无所有 ",
 		tw = "一無所有 ",
 	},

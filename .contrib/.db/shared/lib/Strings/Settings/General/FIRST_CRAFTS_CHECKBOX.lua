@@ -11,9 +11,9 @@ createLocalizationString({
 		mx = "Primeras creaciones",	-- TODO: verify it.
 		fr = "Premières fabrications",	-- TODO: verify it.
 		it = "Prime creazioni",	-- TODO: verify it.
+		ko = "첫 제작",	-- TODO: verify it.
 		pt = "Primeiras Criações",	-- TODO: verify it.
 		ru = "Первое создание",	-- TODO: verify it.
-		ko = "첫 제작",	-- TODO: verify it.
 		cn = "首次制作",
 		tw = "首次製作",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Volver a tirar: ",
 		fr = "Reroll :",
 		it = "Ritira: ",	-- TODO: verify it.
+		ko = "다시 뽑기: ",	-- TODO: verify it.
 		pt = "Sortear Novamente: ",	-- TODO: verify it.
 		ru = "Повторный бросок: ",
-		ko = "다시 뽑기: ",	-- TODO: verify it.
 		cn = "重新刷新：",
 		tw = "重新抽選： ",
 	},

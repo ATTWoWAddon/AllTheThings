@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Reinicios",
 		fr = "Réinitialisations",	-- TODO: verify it.
 		it = "Ripristini",	-- TODO: verify it.
+		ko = "초기화",	-- TODO: verify it.
 		pt = "Reinicia",	-- TODO: verify it.
 		ru = "Сбросы",	-- TODO: verify it.
-		ko = "초기화",	-- TODO: verify it.
 		cn = "重置",
 		tw = "重置時間",
 	},

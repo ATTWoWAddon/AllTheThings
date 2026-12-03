@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Nodos de profesión",	-- TODO: verify it.
 		fr = "Points de récolte",	-- TODO: verify it.
 		it = "Punti di raccolta",	-- TODO: verify it.
+		ko = "전문 기술 채집물",	-- TODO: verify it.
 		pt = "Nós de Profissão",	-- TODO: verify it.
 		ru = "Точки сбора ресурсов",	-- TODO: verify it.
-		ko = "전문 기술 채집물",	-- TODO: verify it.
 		cn = "专业节点",
 		tw = "專業技能節點",
 	},

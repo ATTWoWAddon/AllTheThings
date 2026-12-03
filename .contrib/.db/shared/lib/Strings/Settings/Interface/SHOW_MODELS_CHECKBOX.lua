@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Previsualizar Modelos",
 		fr = "Aperçu du modèle",	-- TODO: verify it.
 		it = "Anteprima del modello",	-- TODO: verify it.
+		ko = "모델 미리 보기",	-- TODO: verify it.
 		pt = "Pré-visualização do Modelo",	-- TODO: verify it.
 		ru = "Предпоказ",
-		ko = "모델 미리 보기",	-- TODO: verify it.
 		cn = "模型预览",
 		tw = "模型預覽",
 	},

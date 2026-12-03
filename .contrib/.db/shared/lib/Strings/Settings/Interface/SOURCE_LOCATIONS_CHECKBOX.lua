@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Ubicaciones de orígenes",
 		fr = "Emplacements des sources",	-- TODO: verify it.
 		it = "Posizioni delle fonti",	-- TODO: verify it.
+		ko = "획득처 위치",	-- TODO: verify it.
 		pt = "Locais de Origem",	-- TODO: verify it.
 		ru = "Местонахождение\nИсточников",
-		ko = "획득처 위치",	-- TODO: verify it.
 		cn = "来源位置",
 		tw = "來源位置",
 	},

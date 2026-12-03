@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "ID de conducto",
 		fr = "ID de transmetteur",	-- TODO: verify it.
 		it = "ID condotto",	-- TODO: verify it.
+		ko = "도관 ID",	-- TODO: verify it.
 		pt = "ID do Conduíte",	-- TODO: verify it.
 		ru = "ID проводника",	-- TODO: verify it.
-		ko = "도관 ID",	-- TODO: verify it.
 		cn = "导能 ID",
 		tw = "靈印 ID",
 	},

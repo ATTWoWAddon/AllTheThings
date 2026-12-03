@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Haz click en este botón para restaurar todos los filtros a tus predeterminados de clase.",
 		fr = "Cliquez sur ce bouton pour reinitialiser tous les filtres en rapport avec votre classe acutelle.",
 		it = "Fai clic su questo pulsante per ripristinare tutti i filtri ai valori predefiniti della tua classe.",	-- TODO: verify it.
+		ko = "모든 필터를 직업 기본값으로 초기화하려면 이 버튼을 클릭하세요.",	-- TODO: verify it.
 		pt = "Clique neste botão para redefinir todos os filtros para os padrões da sua classe.",	-- TODO: verify it.
 		ru = "Нажмите на эту кнопку, чтобы сбросить все фильтры к стандартным для Вашего класса.",
-		ko = "모든 필터를 직업 기본값으로 초기화하려면 이 버튼을 클릭하세요.",	-- TODO: verify it.
 		cn = "点击此按钮可将所有选项重置为职业默认。",
 		tw = "點擊此按鈕可將所有篩選重置為職業預設。",
 	},

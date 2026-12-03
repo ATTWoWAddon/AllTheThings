@@ -2130,13 +2130,11 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					{"pop"},
 				},
 				groups = {
-					--[[Commented out until confirmed
 					i(20732),	-- Formula: Enchant Cloak - Greater Fire Resistance (RECIPE!)
 					i(20733),	-- Formula: Enchant Cloak - Greater Nature Resistance (RECIPE!)
 					i(20754),	-- Formula: Lesser Mana Oil (RECIPE!)
 					i(20755),	-- Formula: Wizard Oil (RECIPE!)
 					i(22308),	-- Pattern: Enchanted Runecloth Bag (RECIPE!)
-					--]]
 				},
 			}),
 			n(15175, {	-- Khur Hornstriker <Reagent Vendor>

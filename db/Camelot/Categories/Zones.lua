@@ -6890,7 +6890,12 @@ n(15293,{coords={
 n(15174,{coords={
 [1451]={{51.8,39}}},sym={{"select","symselector",18,22},{"pop"},{"select","itemID",11284,4498,3137,15326,4497,2519,11285,3107,3030,2515,3135,4470,3033,11291,15327}}}),
 n(15419,{coords={
-[1451]={{52,39.7}}},sym={{"select","symselector",130},{"pop"}}}),
+[1451]={{52,39.7}}},sym={{"select","symselector",130},{"pop"}},g={
+r(25081,{b=1,itemID=20732,minReputation={609,3000},requireSkill=333}),
+r(25082,{b=1,itemID=20733,minReputation={609,9000},requireSkill=333}),
+r(25127,{itemID=20754,requireSkill=333}),
+r(25128,{itemID=20755}),
+r(27659,{itemID=22308,requireSkill=197})}}),
 n(15175,{coords={
 [1451]={{48.8,37}}}}),
 n(15179,{coords={
@@ -7575,7 +7580,7 @@ q(3362,{coords={
 qo(1,{providers={{"n",5490}}}),
 qo(2,{providers={{"n",5485}}})}}),
 q(1560,{coords={
-[1446]={{29.6,60.6}}},lvl=40,qgs={5955},g={
+[1446]={{29.6,60.6},{30.6,70.9}}},lvl=40,qgs={5955},g={
 qo(1,{coords={
 [1446]={{66.6,25.6}}},providers={{"n",6015}}}),
 s(159445,9638,{b=1,f=6,loc=43}),

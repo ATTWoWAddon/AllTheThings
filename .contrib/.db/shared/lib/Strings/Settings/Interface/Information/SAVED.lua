@@ -6,8 +6,13 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Saved",
+		-- TODO: de = "",
 		es = "Guardado",
 		mx = "Guardado",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
 		ru = "Сохранено",
 		cn = "已保存",
 		tw = "已儲存",

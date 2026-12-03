@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Todos los eventos festivos",
 		fr = "Événemnts saisonniers",
 		it = "Tutti gli eventi stagionali",	-- TODO: verify it.
+		ko = "모든 계절 이벤트",	-- TODO: verify it.
 		pt = "Todos os Eventos Sazonais",	-- TODO: verify it.
 		ru = "Все праздничные события",
-		ko = "모든 계절 이벤트",	-- TODO: verify it.
 		cn = "所有季节性事件",
 		tw = "所有季節性事件",
 	},

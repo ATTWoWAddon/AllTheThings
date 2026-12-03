@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Requiere un nivel entre %s y %s con %s.",
 		fr = "Il faut avoir obtenu une note entre %s et %s avec %s.",
 		it = "Richiede un livello di reputazione tra %s e %s con %s.",	-- TODO: verify it.
+		ko = "평판 등급이 %s에서 %s 사이여야 합니다: %s",	-- TODO: verify it.
 		pt = "Requer uma posição entre %s e %s com %s.",	-- TODO: verify it.
 		ru = "Требуется отношение между %s и %s с %s.",
-		ko = "평판 등급이 %s에서 %s 사이여야 합니다: %s",	-- TODO: verify it.
 		cn = "阵营声望等级在 %s 與 %s 之间，和 %s。",
 		tw = "陣營聲望等級在 %s 與 %s 之間，和 %s。",
 	},

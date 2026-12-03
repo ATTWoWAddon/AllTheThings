@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Limpiar automáticamente",
 		fr = "Effacer automatiquement",	-- TODO: verify it.
 		it = "Cancella automaticamente",	-- TODO: verify it.
+		ko = "자동으로 지우기",	-- TODO: verify it.
 		pt = "Limpar Automaticamente",	-- TODO: verify it.
 		ru = "Автоматически очищать",
-		ko = "자동으로 지우기",	-- TODO: verify it.
 		cn = "自动清除",
 		tw = "自動清除",
 	},

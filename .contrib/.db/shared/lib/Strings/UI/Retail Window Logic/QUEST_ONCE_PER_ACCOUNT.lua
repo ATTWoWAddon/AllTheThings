@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Misión única por cuenta",
 		fr = "Quête unique par compte",	-- TODO: verify it.
 		it = "Missione unica per account",	-- TODO: verify it.
+		ko = "계정당 1회 퀘스트",	-- TODO: verify it.
 		pt = "Missão Uma Vez por Conta",	-- TODO: verify it.
 		ru = "Один-Раз-На-Аккаунт Задание",
-		ko = "계정당 1회 퀘스트",	-- TODO: verify it.
 		cn = "帐号一次性任务",
 		tw = "帳號一次性任務",
 	},

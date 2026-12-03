@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Créditos",	-- TODO: verify it.
 		fr = "Crédits",	-- TODO: verify it.
 		it = "Riconoscimenti",	-- TODO: verify it.
+		ko = "제작진",	-- TODO: verify it.
 		pt = "Créditos",	-- TODO: verify it.
 		ru = "Благодарности",	-- TODO: verify it.
-		ko = "제작진",	-- TODO: verify it.
 		cn = "制作人员",
 		tw = "製作人員",
 	},

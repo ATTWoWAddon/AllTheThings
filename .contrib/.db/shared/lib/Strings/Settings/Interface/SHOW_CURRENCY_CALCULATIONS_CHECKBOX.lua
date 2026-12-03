@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Cálculo de monedas",
 		fr = "Calcul des monnaies",	-- TODO: verify it.
 		it = "Calcolo valute",	-- TODO: verify it.
+		ko = "화폐 계산",	-- TODO: verify it.
 		pt = "Cálculo de moedas",	-- TODO: verify it.
 		ru = "Рассчет покупок",
-		ko = "화폐 계산",	-- TODO: verify it.
 		cn = "货币计算",
 		tw = "貨幣計算",
 	},

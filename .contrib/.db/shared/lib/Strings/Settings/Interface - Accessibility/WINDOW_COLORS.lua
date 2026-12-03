@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Colores de ventana",
 		fr = "Couleurs de la fenêtre",
 		it = "Colori della finestra",	-- TODO: verify it.
+		ko = "창 색상",	-- TODO: verify it.
 		pt = "Cores da Janela",	-- TODO: verify it.
 		ru = "Цвет окна",
-		ko = "창 색상",	-- TODO: verify it.
 		cn = "窗口颜色",
 		tw = "視窗顏色",
 	},

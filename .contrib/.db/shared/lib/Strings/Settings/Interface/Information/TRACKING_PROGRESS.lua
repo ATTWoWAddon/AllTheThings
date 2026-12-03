@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Rastreando progreso",
 		fr = "Suivi des progrès",
 		it = "Monitoraggio dei progressi",	-- TODO: verify it.
+		ko = "진행 상황 추적",	-- TODO: verify it.
 		pt = "Rastreando Progresso",
 		ru = "Отслеживание выполнения",
-		ko = "진행 상황 추적",	-- TODO: verify it.
 		cn = "追踪进度",
 		tw = "追蹤進度",
 	},

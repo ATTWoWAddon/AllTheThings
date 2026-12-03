@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Categorías dinámicas",
 		fr = "Catégories dynamiques",
 		it = "Categorie dinamiche",	-- TODO: verify it.
+		ko = "동적 분류",	-- TODO: verify it.
 		pt = "Categorias Dinâmicas",	-- TODO: verify it.
 		ru = "Динамические Категории",
-		ko = "동적 분류",	-- TODO: verify it.
 		cn = "动态类别",
 		tw = "動態類別",
 	},

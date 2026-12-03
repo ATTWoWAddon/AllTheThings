@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Predeterminados de Clase",
 		fr = "Votre classe",
 		it = "Predefiniti di classe",	-- TODO: verify it.
+		ko = "직업 기본값",	-- TODO: verify it.
 		pt = "Padrões da Classe",	-- TODO: verify it.
 		ru = "Классовые",
-		ko = "직업 기본값",	-- TODO: verify it.
 		cn = "职业默认",
 		tw = "職業預設",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Criatura de ejemplo",	-- TODO: verify it.
 		fr = "Créature d'exemple",	-- TODO: verify it.
 		it = "Creatura di esempio",	-- TODO: verify it.
+		ko = "예시 생물",	-- TODO: verify it.
 		pt = "Criatura de Exemplo",	-- TODO: verify it.
 		ru = "Пример существа",	-- TODO: verify it.
-		ko = "예시 생물",	-- TODO: verify it.
 		cn = "示例生物",
 		tw = "範例生物",
 	},

@@ -9,9 +9,10 @@ createLocalizationString({
 		mx = "PNJ",
 		fr = "PNJ",	-- TODO: verify it.
 		it = "PNG",	-- TODO: verify it.
+		ko = "NPC",	-- TODO: verify it.
 		pt = "PNJ",	-- TODO: verify it.
 		ru = "НИП",	-- TODO: verify it.
-		ko = "NPC",	-- TODO: verify it.
+		-- TODO: cn = "",
 		tw = "NPC",
 	},
 })

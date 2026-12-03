@@ -3,6 +3,15 @@ DRAGONRIDING_RACING = createHeader({
 	icon = [[~_.asset("Interface_Racing")]],
 	text = {
 		en = WOWAPI_GetSpellName(400433),
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		-- TODO: cn = "",
 		tw = "馭天者競速",
 	},
 });

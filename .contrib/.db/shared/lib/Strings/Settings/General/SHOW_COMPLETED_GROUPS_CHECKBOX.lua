@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Muestra los grupos completados",
 		fr = "Afficher les groupes complétés",
 		it = "Mostra gruppi completati",	-- TODO: verify it.
+		ko = "완료된 그룹 표시",	-- TODO: verify it.
 		pt = "Mostrar Grupos Concluídos",	-- TODO: verify it.
 		ru = "Показать Выполненные Группы",
-		ko = "완료된 그룹 표시",	-- TODO: verify it.
 		cn = "显示完成的组",
 		tw = "顯示完成的群組",
 	},

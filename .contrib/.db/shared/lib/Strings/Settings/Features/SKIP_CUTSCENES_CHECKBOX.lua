@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Omitir automáticamente cinemáticas",
 		fr = "Passer automatiquement les cinématiques",	-- TODO: verify it.
 		it = "Salta automaticamente le scene d'intermezzo",	-- TODO: verify it.
+		ko = "동영상 자동 건너뛰기",	-- TODO: verify it.
 		pt = "Pular Cinemáticas Automaticamente",	-- TODO: verify it.
 		ru = "Авто Пропуск Сцен",
-		ko = "동영상 자동 건너뛰기",	-- TODO: verify it.
 		cn = "自动跳过场景动画",
 		tw = "自動跳過過場動畫",
 	},

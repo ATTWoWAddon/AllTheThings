@@ -13,7 +13,13 @@ local BLIZZCON = createHeader({
 	},
 	text = {
 		en = "BlizzCon",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
 		ko = "블리즈컨",
+		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "暴雪嘉年华",
 		tw = "暴雪嘉年華",

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Activadores de misiones ocultas",
 		fr = "Déclencheurs de quêtes cachés",	-- TODO: verify it.
 		it = "Attivatori di missioni nascosti",	-- TODO: verify it.
+		ko = "숨겨진 퀘스트 트리거",	-- TODO: verify it.
 		pt = "Gatilhos Ocultos de Missões",	-- TODO: verify it.
 		ru = "Скрытые Триггеры Заданий",
-		ko = "숨겨진 퀘스트 트리거",	-- TODO: verify it.
 		cn = "隐藏任务触发",
 		tw = "隱藏任務觸發",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Importar",	-- TODO: verify it.
 		fr = "Importer",	-- TODO: verify it.
 		it = "Importa",	-- TODO: verify it.
+		ko = "가져오기",	-- TODO: verify it.
 		pt = "Importar",	-- TODO: verify it.
 		ru = "Импорт",	-- TODO: verify it.
-		ko = "가져오기",	-- TODO: verify it.
 		cn = "导入",
 		tw = "匯入",
 	},

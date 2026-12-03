@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Progreso",
 		fr = "Progression",
 		it = "Progresso",	-- TODO: verify it.
+		ko = "진행도",	-- TODO: verify it.
 		pt = "Progresso",
 		ru = "Прогресс",
-		ko = "진행도",	-- TODO: verify it.
 		cn = "进度",
 		tw = "進度",
 	},

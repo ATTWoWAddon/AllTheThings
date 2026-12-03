@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Asistente de Banda",
 		fr = "Assistant de raid",	-- TODO: verify it.
 		it = "Assistente incursione",	-- TODO: verify it.
+		ko = "공격대 도우미",	-- TODO: verify it.
 		pt = "Assistente de Raide",	-- TODO: verify it.
 		ru = "Рейдовый Помощник",
-		ko = "공격대 도우미",	-- TODO: verify it.
 		cn = "团队助手",
 		tw = "團隊助手",
 	},

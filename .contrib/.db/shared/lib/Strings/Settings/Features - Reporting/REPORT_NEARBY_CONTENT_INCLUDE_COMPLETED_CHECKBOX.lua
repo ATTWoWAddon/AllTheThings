@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Incluir Completados",
 		fr = "Inclure les terminés",	-- TODO: verify it.
 		it = "Includi completati",	-- TODO: verify it.
+		ko = "완료한 항목 포함",	-- TODO: verify it.
 		pt = "Incluir Concluídos",	-- TODO: verify it.
 		ru = "Включить завершённые",
-		ko = "완료한 항목 포함",	-- TODO: verify it.
 		cn = "包含已完成",
 		tw = "包含已完成項目",
 	},

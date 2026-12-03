@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Armas",	-- TODO: verify it.
 		fr = "Armes",	-- TODO: verify it.
 		it = "Armi",	-- TODO: verify it.
+		ko = "무기",	-- TODO: verify it.
 		pt = "Armas",	-- TODO: verify it.
 		ru = "Оружие",	-- TODO: verify it.
-		ko = "무기",	-- TODO: verify it.
 		cn = "武器",
 		tw = "武器",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Criterio para",
 		fr = "Critères de",
 		it = "Criteri per",	-- TODO: verify it.
+		ko = "조건 대상:",	-- TODO: verify it.
 		pt = "Critério para",	-- TODO: verify it.
 		ru = "Критерий для",
-		ko = "조건 대상:",	-- TODO: verify it.
 		cn = "准则",
 		tw = "準則",
 	},

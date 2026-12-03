@@ -9,8 +9,9 @@ createLocalizationString({
 		mx = "Muestra el botón del mapa de mundo",
 		fr = "Afficher le bouton sur la carte du monde",	-- TODO: verify it.
 		it = "Mostra il pulsante sulla mappa del mondo",	-- TODO: verify it.
-		ru = "Показывать Кнопку на Карте",
 		ko = "세계 지도 버튼 표시",	-- TODO: verify it.
+		-- TODO: pt = "",
+		ru = "Показывать Кнопку на Карте",
 		cn = "显示世界地图按钮",
 		tw = "顯示世界地圖按鈕",
 	},

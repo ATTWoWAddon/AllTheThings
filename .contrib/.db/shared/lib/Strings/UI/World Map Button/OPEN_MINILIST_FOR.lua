@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Abrir Mini lista para",
 		fr = "Ouvrir la mini-liste pour ",	-- TODO: verify it.
 		it = "Apri mini lista per ",	-- TODO: verify it.
+		ko = "다음의 미니 목록 열기: ",	-- TODO: verify it.
 		pt = "Abrir mini lista de ",	-- TODO: verify it.
 		ru = "Открыть мини-список для ",
-		ko = "다음의 미니 목록 열기: ",	-- TODO: verify it.
 		cn = "打开小列表：",
 		tw = "打開小列表：",
 	},

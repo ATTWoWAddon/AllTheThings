@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Anidado",
 		fr = "Imbriquées",	-- TODO: verify it.
 		it = "Annidate",	-- TODO: verify it.
+		ko = "중첩",	-- TODO: verify it.
 		pt = "Aninhado",	-- TODO: verify it.
 		ru = "Вложенные",
-		ko = "중첩",	-- TODO: verify it.
 		cn = "嵌套",
 		tw = "巢狀",
 	},

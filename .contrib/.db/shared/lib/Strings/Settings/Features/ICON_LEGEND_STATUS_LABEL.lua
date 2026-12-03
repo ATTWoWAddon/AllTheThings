@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Mensaje del icono",
 		fr = "Légende des icônes d'état",	-- TODO: verify it.
 		it = "Legenda delle icone di stato",	-- TODO: verify it.
+		ko = "상태 아이콘 범례",	-- TODO: verify it.
 		pt = "Legenda de Ícones de Status",	-- TODO: verify it.
 		ru = "Аннотация иконок",
-		ko = "상태 아이콘 범례",	-- TODO: verify it.
 		cn = "图标图例",
 		tw = "圖標圖例",
 	},

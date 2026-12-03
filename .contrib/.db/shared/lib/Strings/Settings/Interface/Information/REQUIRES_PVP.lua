@@ -10,9 +10,9 @@ createLocalizationString({
 		mx = "Esta cosa requiere actividades Jugador contra Jugador o una divisa relacionada con esas actividades.",
 		fr = "Nécessite des activités ou monnaies JcJ",	-- TODO: verify it.
 		it = "Richiede attività o valute PvP",	-- TODO: verify it.
+		ko = "PvP 활동 또는 화폐 필요",	-- TODO: verify it.
 		pt = "Requer Atividades ou Moedas JxJ",	-- TODO: verify it.
 		ru = "Эта Штучка требует участия в ПвП или ПвП валюту.",
-		ko = "PvP 활동 또는 화폐 필요",	-- TODO: verify it.
 		cn = "需要 PvP 活动或货币",
 		tw = "需要 PvP 活動或貨幣",
 	},

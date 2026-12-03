@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Switch de Filtros",
 		fr = "Filtres par défaut",	-- TODO: verify it.
 		it = "Filtri predefiniti",	-- TODO: verify it.
+		ko = "기본 필터",	-- TODO: verify it.
 		pt = "Filtros Padrão",	-- TODO: verify it.
 		ru = "Переключить Фильтры",
-		ko = "기본 필터",	-- TODO: verify it.
 		cn = "切换过滤器",
 		tw = "切換篩選器",
 	},
