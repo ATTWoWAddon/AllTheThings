@@ -176,6 +176,307 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 			timeline = { ADDED_3_0_2 },
 			maps = { ORGRIMMAR, STORMWIND_CITY },
 		}),
+		n(GATHERING_HEADER, {
+			o(180683, {	-- Firefin Snapper School
+				maps = {
+					ARATHI_HIGHLANDS,
+					ASHENVALE,
+					AZSHARA,
+					BLASTED_LANDS,
+					DARKSHORE,
+					DESOLACE,
+					DUSTWALLOW_MARSH,
+					FERALAS,
+					HILLSBRAD_FOOTHILLS,
+					SILVERPINE_FOREST,
+					SWAMP_OF_SORROWS,
+					TANARIS,
+					-- #if BEFORE 4.0.3
+					THE_BARRENS,
+					-- #else
+					NORTHERN_BARRENS,
+					SOUTHERN_BARRENS,
+					THOUSAND_NEEDLES,
+					-- #endif
+					THE_HINTERLANDS,
+					WESTFALL,
+					WETLANDS,
+				},
+				sym = gather({
+					6359,	-- Firefin Snapper
+					21150,	-- Iron Bound Trunk
+					21151,	-- Rumsey Rum Black Label
+					-- #if AFTER CATA
+					3820,	-- Stranglekelp
+					-- #endif
+				}),
+			}),
+			-- These Firefin Snapper school IDs needs to be confirmed in game.
+			o(180657, {	-- Firefin Snapper School 2
+				sym = gather(6359),	-- Firefin Snapper
+			}),
+			o(180752, {	-- Firefin Snapper School 4
+				sym = gather(6359),	-- Firefin Snapper
+			}),
+			o(180902, {	-- Firefin Snapper School 5
+				sym = gather(6359),	-- Firefin Snapper
+			}),
+			o(180684, {	-- Greater Sagefish School
+				maps = {
+					-- #if BEFORE 4.0.3
+					ALTERAC_MOUNTAINS,
+					STRANGLETHORN_VALE,
+					-- #else
+					ARATHI_HIGHLANDS,
+					BLASTED_LANDS,
+					DESOLACE,
+					DUSTWALLOW_MARSH,
+					EASTERN_PLAGUELANDS,
+					FERALAS,
+					MOONGLADE,
+					STONETALON_MOUNTAINS,
+					THE_HINTERLANDS,
+					UNGORO_CRATER,
+					WESTERN_PLAGUELANDS,
+					-- #endif
+				},
+				sym = gather({
+					21153,	-- Raw Greater Sagefish
+					21150,	-- Iron Bound Trunk
+					21151,	-- Rumsey Rum Black Label
+					-- #if AFTER CATA
+					3820,	-- Stranglekelp
+					-- #endif
+				}),
+			}),
+			o(216761, {	-- Mixed Ocean School
+				maps = {
+					NORTHERN_STRANGLETHORN,
+					THE_CAPE_OF_STRANGLETHORN,
+				},
+				timeline = { ADDED_5_1_0 },
+				sym = gather(
+					6359,	-- Firefin Snapper
+					21150,	-- Iron Bound Trunk
+					6358,	-- Oily Blackmouth
+					21151,	-- Rumsey Rum Black Label
+					3820	-- Stranglekelp
+				),
+			}),
+			o(180682, {	-- Oily Blackmouth School
+				maps = {
+					ARATHI_HIGHLANDS,
+					ASHENVALE,
+					AZSHARA,
+					BLASTED_LANDS,
+					DARKSHORE,
+					DESOLACE,
+					DUSTWALLOW_MARSH,
+					FERALAS,
+					HILLSBRAD_FOOTHILLS,
+					SILVERPINE_FOREST,
+					SWAMP_OF_SORROWS,
+					TANARIS,
+					-- #if BEFORE 4.0.3
+					THE_BARRENS,
+					-- #else
+					NORTHERN_BARRENS,
+					SOUTHERN_BARRENS,
+					THOUSAND_NEEDLES,
+					-- #endif
+					THE_HINTERLANDS,
+					WESTFALL,
+					WETLANDS,
+				},
+				sym = gather({
+					6358,	-- Oily Blackmouth
+					21150,	-- Iron Bound Trunk
+					21151,	-- Rumsey Rum Black Label
+					-- #if AFTER CATA
+					3820,	-- Stranglekelp
+					-- #endif
+				}),
+			}),
+			-- The following pre-5.1.0 Sagefish school IDs needs to be confirmed in game.
+			o(180656, {	-- Sagefish School
+				-- #if BEFORE 4.0.3
+				coord = { 50.0, 40.0, STONETALON_MOUNTAINS },	-- Mirkfallon Lake
+				-- #endif
+				timeline = { REMOVED_5_1_0 },
+				sym = gather(
+					21071,	-- Raw Sagefish
+					21151	-- Rumsey Rum Black Label
+				),
+			}),
+			o(180663, {	-- Sagefish School
+				-- #if BEFORE 4.0.3
+				coord = { 50.0, 40.0, STONETALON_MOUNTAINS },	-- Mirkfallon Lake
+				-- #endif
+				timeline = { REMOVED_5_1_0 },
+				sym = gather(
+					21071,	-- Raw Sagefish
+					21151	-- Rumsey Rum Black Label
+				),
+			}),
+			o(216764, {	-- Sagefish School
+				maps = {
+					ASHENVALE,
+					HILLSBRAD_FOOTHILLS,
+					LOCH_MODAN,
+					SILVERPINE_FOREST,
+					DUSKWOOD,
+					REDRIDGE_MOUNTAINS,
+					WETLANDS,
+				},
+				timeline = { ADDED_5_1_0 },
+				sym = gather(
+					21071,	-- Raw Sagefish
+					21151,	-- Rumsey Rum Black Label
+					3820,	-- Stranglekelp
+					21113	-- Watertight Trunk
+				),
+			}),
+			o(180658, {	-- School of Deviate Fish
+				coords = {
+					-- #if AFTER 4.0.3
+					{ 56.0, 80.6, NORTHERN_BARRENS },	-- The Stagnant Oasis
+					{ 39.9, 74.9, NORTHERN_BARRENS },	-- Lushwater Oasis
+					{ 37.3, 45.9, NORTHERN_BARRENS },	-- The Forgotten Oasis
+					-- #else
+					{ 56.0, 43.0, THE_BARRENS },	-- The Stagnant Oasis
+					{ 46.0, 38.0, THE_BARRENS },	-- Lushwater Oasis
+					{ 45.0, 22.0, THE_BARRENS },	-- The Forgotten Oasis
+					-- #endif
+				},
+				sym = gather({
+					6522,	-- Deviate Fish
+					21151,	-- Rumsey Rum Black Label
+					-- #if AFTER CATA
+					3820,	-- Stranglekelp
+					-- #endif
+					20708,	-- Tightly Sealed Trunk
+				}),
+			}),
+			o(180712, {	-- Stonescale Eel Swarm
+				maps = {
+					TANARIS,
+					-- #if BEFORE 4.0.3
+					AZSHARA,
+					FERALAS,
+					THE_HINTERLANDS,
+					STRANGLETHORN_VALE,
+					-- #else
+					BLASTED_LANDS,
+					SWAMP_OF_SORROWS,
+					-- #endif
+				},
+				sym = gather({
+					13422,	-- Stonescale Eel
+					21228,	-- Mithril Bound Trunk
+					21151,	-- Rumsey Rum Black Label
+					-- #if AFTER CATA
+					3820,	-- Stranglekelp
+					-- #endif
+				}),
+			}),
+			-- Wreckages:
+			o(180901, {	-- Bloodsail Wreckage
+				maps = {
+					-- #if AFTER 4.0.3
+					NORTHERN_STRANGLETHORN,
+					THE_CAPE_OF_STRANGLETHORN,
+					-- #else
+					STRANGLETHORN_VALE,
+					-- #endif
+				},
+				sym = gather({
+					21150,	-- Iron Bound Trunk
+					21151,	-- Rumsey Rum Black Label
+					-- #if AFTER CATA
+					3820,	-- Stranglekelp
+					-- #endif
+				}),
+			}),
+			o(180655, {	-- Floating Debris
+				maps = {
+					DARKSHORE,
+					DUSKWOOD,
+					REDRIDGE_MOUNTAINS,
+					SILVERPINE_FOREST,
+					WESTFALL,
+					-- #if BEFORE 4.0.3
+					THE_BARRENS,
+					-- #else
+					AZSHARA,
+					NORTHERN_BARRENS,
+					-- #endif
+				},
+				sym = gather({
+					21151,	-- Rumsey Rum Black Label
+					20709,	-- Rumsey Rum Light
+					-- #if AFTER CATA
+					3820,	-- Stranglekelp
+					-- #endif
+					20708,	-- Tightly Sealed Trunk
+				}),
+			}),
+			o(180751, {	-- Floating Wreckage
+				maps = {
+					BLASTED_LANDS,
+					EASTERN_PLAGUELANDS,
+					SWAMP_OF_SORROWS,
+					TANARIS,
+					-- #if AFTER 4.0.3
+					THOUSAND_NEEDLES,
+					-- #endif
+				},
+				sym = gather({
+					21228,	-- Mithril Bound Trunk
+					21151,	-- Rumsey Rum Black Label
+					-- #if AFTER CATA
+					3820,	-- Stranglekelp
+					-- #endif
+				}),
+			}),
+			o(180662, {	-- Schooner Wreckage / Pre WotLK: Floating Wreckage
+				maps = {
+					ASHENVALE,
+					HILLSBRAD_FOOTHILLS,
+					STONETALON_MOUNTAINS,
+					WETLANDS,
+				},
+				sym = gather({
+					21151,	-- Rumsey Rum Black Label
+					-- #if AFTER CATA
+					3820,	-- Stranglekelp
+					-- #endif
+					21113,	-- Watertight Trunk
+				}),
+			}),
+			o(180685, {	-- Waterlogged Wreckage / Pre WotLK: Floating Wreckage
+				maps = {
+					TANARIS,
+					-- #if BEFORE 4.0.3
+					STRANGLETHORN_VALE,
+					-- #else
+					DESOLACE,
+					DUSTWALLOW_MARSH,
+					FERALAS,
+					WESTERN_PLAGUELANDS,
+					-- #endif
+				},
+				sym = gather({
+					-- #if AFTER CATA
+					21164,	-- Bloated Rockscale Cod
+					-- #endif
+					21150,	-- Iron Bound Trunk
+					21151,	-- Rumsey Rum Black Label
+					-- #if AFTER CATA
+					3820,	-- Stranglekelp
+					-- #endif
+				}),
+			}),
+		}),
 	}),
 	applyclassicphase(TBC_PHASE_ONE, expansion(EXPANSION.TBC, {
 		timeline = {
@@ -191,12 +492,290 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				maps = { NAGRAND, TEROKKAR_FOREST, ZANGARMARSH },
 				timeline = { ADDED_3_0_2 },
 			}),
+			n(GATHERING_HEADER, {
+				o(182959, {	-- Bluefish School
+					maps = { NAGRAND },
+					sym = gather(
+						27437,	-- Icefin Bluefish
+						27513,	-- Curious Crate
+						27516,	-- Enormous Barbed Gill Trout
+						27442,	-- Goldenscale Vendorfish
+						27515,	-- Huge Spotted Feltail
+						27511,	-- Inscribed Scrollcase
+						22578	-- Mote of Water
+					),
+				}),
+				o(182954, {	-- Brackish Mixed School
+					maps = {
+						TEROKKAR_FOREST,
+						ZANGARMARSH,
+					},
+					sym = gather(
+						27513,	-- Curious Crate
+						27516,	-- Enormous Barbed Gill Trout
+						27438,	-- Golden Darter
+						27442,	-- Goldenscale Vendorfish
+						27515,	-- Huge Spotted Feltail
+						27511,	-- Inscribed Scrollcase
+						22578,	-- Mote of Water
+						27425	-- Spotted Feltail
+					),
+				}),
+				o(182957, {	-- Highland Mixed School
+					coords = {
+						{ 59.6, 59.85, TEROKKAR_FOREST },	-- Lake Ere'Noru
+						{ 46.6, 40.7, TEROKKAR_FOREST },	-- Lake Jorune
+						{ 66.0, 78.3, TEROKKAR_FOREST },	-- Skettis
+					},
+					sym = gather(
+						53064,	-- Highland Guppy
+						27513,	-- Curious Crate
+						27516,	-- Enormous Barbed Gill Trout
+						27439,	-- Furious Crawdad
+						27438,	-- Golden Darter
+						27442,	-- Goldenscale Vendorfish
+						27515,	-- Huge Spotted Feltail
+						27511,	-- Inscribed Scrollcase
+						22578,	-- Mote of Water
+						27388	-- Mr. Pinchy
+					),
+				}),
+				o(182958, {	-- Mudfish School
+					maps = { NAGRAND },
+					sym = gather(
+						27435,	-- Figluster's Mudfish
+						27513,	-- Curious Crate
+						27516,	-- Enormous Barbed Gill Trout
+						27442,	-- Goldenscale Vendorfish
+						27515,	-- Huge Spotted Feltail
+						27511,	-- Inscribed Scrollcase
+						22578	-- Mote of Water
+					),
+				}),
+				o(182951, {	-- Pure Water (fishing school)
+					maps = { NAGRAND },
+					sym = gather(
+						22578,	-- Mote of Water
+						27513,	-- Curious Crate
+						27516,	-- Enormous Barbed Gill Trout
+						27442,	-- Goldenscale Vendorfish
+						27515,	-- Huge Spotted Feltail
+						27511	-- Inscribed Scrollcase
+					),
+				}),
+				o(182956, {	-- School of Darter
+					maps = { TEROKKAR_FOREST },
+					sym = gather(
+						27438,	-- Golden Darter
+						27513,	-- Curious Crate
+						27516,	-- Enormous Barbed Gill Trout
+						27442,	-- Goldenscale Vendorfish
+						27515,	-- Huge Spotted Feltail
+						27511,	-- Inscribed Scrollcase
+						22578	-- Mote of Water
+					),
+				}),
+				o(182953, {	-- Sporefish School
+					maps = { ZANGARMARSH },
+					sym = gather(
+						27429,	-- Zangarian Sporefish
+						27513,	-- Curious Crate
+						27516,	-- Enormous Barbed Gill Trout
+						27442,	-- Goldenscale Vendorfish
+						27515,	-- Huge Spotted Feltail
+						27511,	-- Inscribed Scrollcase
+						22578	-- Mote of Water
+					),
+				}),
+				o(182952, {	-- Steam Pump Flotsam
+					maps = { ZANGARMARSH },
+					sym = gather(
+						27513,	-- Curious Crate
+						27516,	-- Enormous Barbed Gill Trout
+						27442,	-- Goldenscale Vendorfish
+						27481,	-- Heavy Supply Crate
+						27515,	-- Huge Spotted Feltail
+						27511,	-- Inscribed Scrollcase
+						22578,	-- Mote of Water
+						34469	-- Strange Engine Part
+					),
+				}),
+			}),
 		},
 	})),
 	expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 		ach(130),	-- Grand Master Fisherman
 		ach(1517, {	-- Northrend Angler
 			maps = { BOREAN_TUNDRA, DRAGONBLIGHT, HOWLING_FJORD, GRIZZLY_HILLS, CRYSTALSONG_FOREST, SHOLAZAR_BASIN },
+		}),
+		n(GATHERING_HEADER, {
+			o(192051, {	-- Borean Man O' War School
+				description = "Can be found on the seaside.",
+				maps = { BOREAN_TUNDRA },
+				sym = gather({
+					41805,	-- Borean Man O' War
+					37705,	-- Crystallized Water
+					44505,	-- Dustbringer
+					40199,	-- Pygmy Suckerfish
+					44475,	-- Reinforced Crate
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+				}),
+			}),
+			o(192053, {	-- Deep Sea Monsterbelly School
+				coords = {
+					{ 31.1, 67.6, BOREAN_TUNDRA },	-- Outside Unu'pe
+					{ 33.5, 66.6, BOREAN_TUNDRA },	-- Outside Death's Advance
+					{ 50.1, 69.7, DRAGONBLIGHT },	-- Path of the Titans on the Sea
+					{ 82.9, 90.3, HOWLING_FJORD },	-- Outside Baelgun's Excavation Site
+				},
+				description = "Have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",
+				sym = gather({
+					41800,	-- Deep Sea Monsterbelly
+					37705,	-- Crystallized Water
+					44505,	-- Dustbringer
+					40199,	-- Pygmy Suckerfish
+					44475,	-- Reinforced Crate
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+				}),
+			}),
+			o(192048, {	-- Dragonfin Angelfish School
+				coords = {
+					{ 40.1, 67.7, DRAGONBLIGHT },	-- Lake Indu'le
+					{ 91.0, 28.6, DRAGONBLIGHT },	-- Drak'Mar Lake
+					{ 89.9, 38.5, DRAGONBLIGHT },	-- Dragonspine Tributary by Onslaught Base Camp
+					{ 92.9, 48.2, DRAGONBLIGHT },	-- Dragonspine Tributary by Northern Carrion Fields
+					{ 92.8, 58.2, DRAGONBLIGHT },	-- Dragonspine Tributary by Southern Carrion Fields
+					{ 92.0, 69.0, DRAGONBLIGHT },	-- Dragonspine Tributary by Eldritch Heights
+				},
+				sym = gather({
+					41807,	-- Dragonfin Angelfish
+					37705,	-- Crystallized Water
+					44505,	-- Dustbringer
+					40199,	-- Pygmy Suckerfish
+					44475,	-- Reinforced Crate
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+				}),
+			}),
+			o(192049, {	-- Fangtooth Herring School
+				description = "Can be found in inland waters.",
+				maps = { HOWLING_FJORD },
+				sym = gather({
+					41810,	-- Fangtooth Herring
+					37705,	-- Crystallized Water
+					44703,	-- Dark Herring
+					44505,	-- Dustbringer
+					40199,	-- Pygmy Suckerfish
+					44475,	-- Reinforced Crate
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+				}),
+			}),
+			o(192050, {	-- Glacial Salmon School
+				description = "Can be found in inland waters.",
+				maps = { GRIZZLY_HILLS },
+				sym = gather({
+					41809,	-- Glacial Salmon
+					37705,	-- Crystallized Water
+					44505,	-- Dustbringer
+					40199,	-- Pygmy Suckerfish
+					44475,	-- Reinforced Crate
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+				}),
+			}),
+			o(192059, {	-- Glassfin Minnow School
+				maps = { CRYSTALSONG_FOREST },
+				sym = gather({
+					41814,	-- Glassfin Minnow
+					37705,	-- Crystallized Water
+					44505,	-- Dustbringer
+					40199,	-- Pygmy Suckerfish
+					44475,	-- Reinforced Crate
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+				}),
+			}),
+			o(192052, {	-- Imperial Manta Ray School
+				description = "Schools can be found on the seaside.",
+				maps = {
+					BOREAN_TUNDRA,
+					DRAGONBLIGHT,
+					GRIZZLY_HILLS,
+					HOWLING_FJORD,
+				},
+				sym = gather({
+					41802,	-- Imperial Manta Ray
+					37705,	-- Crystallized Water
+					44505,	-- Dustbringer
+					40199,	-- Pygmy Suckerfish
+					44475,	-- Reinforced Crate
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+				}),
+			}),
+			o(192054, {	-- Moonglow Cuttlefish School
+				coords = {
+					{ 31.1, 67.6, BOREAN_TUNDRA },	-- Outside Unu'pe
+					{ 33.5, 66.6, BOREAN_TUNDRA },	-- Outside Death's Advance
+					{ 50.1, 69.7, DRAGONBLIGHT },	-- Path of the Titans on the Sea
+					{ 82.9, 90.3, HOWLING_FJORD },	-- Outside Baelgun's Excavation Site
+				},
+				description = "Have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",
+				sym = gather({
+					41801,	-- Moonglow Cuttlefish
+					37705,	-- Crystallized Water
+					44505,	-- Dustbringer
+					40199,	-- Pygmy Suckerfish
+					44475,	-- Reinforced Crate
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+				}),
+			}),
+			o(192046, {	-- Musselback Sculpin School
+				coord = { 51.6, 45.0, BOREAN_TUNDRA },	-- Lake Kum'uya
+				sym = gather({
+					41806,	-- Musselback Sculpin
+					37705,	-- Crystallized Water
+					44505,	-- Dustbringer
+					40199,	-- Pygmy Suckerfish
+					44475,	-- Reinforced Crate
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+				}),
+			}),
+			o(192057, {	-- Nettlefish School
+				maps = { SHOLAZAR_BASIN },
+				sym = gather({
+					41813,	-- Nettlefish
+					37705,	-- Crystallized Water
+					44505,	-- Dustbringer
+					45902,	-- Phantom Ghostfish (Dalaran Fishing daily quest objective)
+					40199,	-- Pygmy Suckerfish
+					44475,	-- Reinforced Crate
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+				}),
+			}),
+			o(194479, {	-- Pool of Blood (Dalaran Fishing daily quest objective)
+				maps = { BOREAN_TUNDRA },
+				sym = gather(
+					45905,	-- Bloodtooth Frenzy (Dalaran Fishing daily quest objective)
+					46109	-- Sea Turtle
+				),
+			}),
 		}),
 	})),
 	expansion(EXPANSION.CATA, {
@@ -242,6 +821,116 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				i(67410),	-- Very Unlucky Rock
 				i(67388),	-- String of Alligator Teeth
 			},
+		}),
+		n(GATHERING_HEADER, {
+			o(202778, {	-- Albino Cavefish School
+				coords = {
+					{ 68.3, 69.9, DEEPHOLM },	-- Lower Silvermarsh
+					{ 69.4, 68.1, DEEPHOLM },	-- Lower Silvermarsh cave entrance
+					{ 71.8, 63.1, DEEPHOLM },	-- Upper Silvermarsh
+					{ 76.8, 41.9, DEEPHOLM },	-- Crimson Expanse
+					{ 27.2, 34.8, DEEPHOLM },	-- Needlerock Chasm
+				},
+				description = "Can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",
+				sym = gather({
+					53065,	-- Albino Cavefish
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+					22739,	-- Tome of Polymorph: Turtle
+					52326,	-- Volatile Water
+				}),
+			}),
+			o(202779, {	-- Blackbelly Mudfish School
+				description = "Can be found in inland waterways.",
+				maps = { ULDUM },
+				sym = gather({
+					53066,	-- Blackbelly Mudfish
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+					22739,	-- Tome of Polymorph: Turtle
+					52326,	-- Volatile Water
+				}),
+			}),
+			o(208311, {	-- Deepsea Sagefish School
+				description = "Can be found on the seaside.",
+				maps = { TWILIGHT_HIGHLANDS },
+				timeline = { ADDED_4_3_0 },
+				sym = gather({
+					53072,	-- Deepsea Sagefish
+					52985,	-- Azshara's Veil
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+					22739,	-- Tome of Polymorph: Turtle
+					52326,	-- Volatile Water
+				}),
+			}),
+			o(202780, {	-- Fathom Eel Swarm
+				description = "Can be found on the seaside.",
+				maps = {
+					TOL_BARAD_PENINSULA,
+					ULDUM,
+				},
+				sym = gather({
+					53070,	-- Fathom Eel
+					52985,	-- Azshara's Veil
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+					22739,	-- Tome of Polymorph: Turtle
+					52326,	-- Volatile Water
+				}),
+			}),
+			o(202777, {	-- Highland Guppy School
+				description = "Can be found in inland waterways.",
+				maps = { TWILIGHT_HIGHLANDS },
+				sym = gather({
+					53064,	-- Highland Guppy
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+					22739,	-- Tome of Polymorph: Turtle
+					52326,	-- Volatile Water
+				}),
+			}),
+			o(202776, {	-- Mountain Trout School
+				coords = {
+					{ 69.6, 68.9, MOUNT_HYJAL },	-- Gates of Sothann
+					{ 29.1, 33.0, MOUNT_HYJAL },	-- Shrine of Goldrinn
+					{ 41.2, 29.8, MOUNT_HYJAL },	-- The Verdant Thicket
+					{ 52.6, 17.3, MOUNT_HYJAL },	-- Hyjal Barrow Dens (entrance)
+					{ 60.8, 25.9, MOUNT_HYJAL },	-- Nordrassil
+				},
+				sym = gather({
+					53063,	-- Mountain Trout
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+					22739,	-- Tome of Polymorph: Turtle
+					52326,	-- Volatile Water
+				}),
+			}),
+			o(207734, {	-- Pool of Fire (Fishing school)
+				coords = {
+					{ 52.4, 77.0, MOUNT_HYJAL },	-- The Throne of Flame
+					{ 41.0, 79.1, TWILIGHT_HIGHLANDS },	-- Cannon's Inferno
+				},
+				sym = gather(52325),	-- Volatile Fire
+			}),
+			o(207724, {	-- Shipwreck Debris
+				maps = { TOL_BARAD_PENINSULA },
+				sym = gather({
+					52985,	-- Azshara's Veil
+					-- #if BEFORE 5.0.3
+					46109,	-- Sea Turtle
+					-- #endif
+					67597,	-- Sealed Crate
+					22739,	-- Tome of Polymorph: Turtle
+					52326,	-- Volatile Water
+				}),
+			}),
 		}),
 	}),
 	expansion(EXPANSION.MOP, {

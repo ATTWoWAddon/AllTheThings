@@ -567,16 +567,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 	prof(FISHING, {
 		-- Fish
 		i(53065, {	-- Albino Cavefish
-			coords = {
-				{ 68.3, 69.9, DEEPHOLM },	-- Lower Silvermarsh
-				{ 69.4, 68.1, DEEPHOLM },	-- Lower Silvermarsh cave entrance
-				{ 71.8, 63.1, DEEPHOLM },	-- Upper Silvermarsh
-				{ 76.8, 41.9, DEEPHOLM },	-- Crimson Expanse
-				{ 27.2, 34.8, DEEPHOLM },	-- Needlerock Chasm
-			},
+			maps_disp = { DEEPHOLM },
 			description = "Schools can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",
-			_allowObjectProvider = true,
-			provider = { "o", 202778 },	-- Albino Cavefish School
 		}),
 		i(53071, {	-- Algaefin Rockfish
 			-- Danny Donkey: Wowhead comments indicates that these possibly had dedicated schools before 4.3.0.
@@ -594,7 +586,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 		i(53066, {	-- Blackbelly Mudfish
 			description = "Schools can be found in inland waterways.",
 			maps_disp = { ULDUM },
-			provider = { "o", 202779 },	-- Blackbelly Mudfish School
 		}),
 		i(53072, {	-- Deepsea Sagefish
 			-- #if BEFORE 4.3.0
@@ -611,9 +602,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			-- #if AFTER 4.1.0
 			providers = {
 				{ "i", 69823 },	-- Gub's Catch
-				-- #if AFTER 4.3.0
-				{ "o", 208311 },	-- Deepsea Sagefish School
-				-- #endif
 			},
 			-- #endif
 		}),
@@ -624,7 +612,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				ULDUM,
 			},
 			providers = {
-				{ "o", 202780 },	-- Fathom Eel Swarm
 				-- #if AFTER 4.1.0
 				{ "i", 69823 },	-- Gub's Catch
 				-- #endif
@@ -633,7 +620,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 		i(53064, {	-- Highland Guppy
 			description = "Schools can be found in inland waterways.",
 			maps_disp = { TWILIGHT_HIGHLANDS },
-			provider = { "o", 202777 },	-- Highland Guppy School
 		}),
 		i(53068, {	-- Lavascale Catfish
 			description = "Can be caught in inland waterways.",
@@ -646,15 +632,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			-- #endif
 		}),
 		i(53063, {	-- Mountain Trout
-			coords = {
-				{ 69.6, 68.9, MOUNT_HYJAL },	-- Gates of Sothann
-				{ 29.1, 33.0, MOUNT_HYJAL },	-- Shrine of Goldrinn
-				{ 41.2, 29.8, MOUNT_HYJAL },	-- The Verdant Thicket
-				{ 52.6, 17.3, MOUNT_HYJAL },	-- Hyjal Barrow Dens (entrance)
-				{ 60.8, 25.9, MOUNT_HYJAL },	-- Nordrassil
-			},
-			_allowObjectProvider = true,
-			provider = { "o", 202776 },	-- Mountain Trout School
+			maps_disp = { MOUNT_HYJAL },
 		}),
 		i(53069, {	-- Murglesnout
 			description = "Can be caught on the seaside.",
@@ -680,27 +658,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				TWILIGHT_HIGHLANDS,
 				ULDUM,
 			},
-			providers = {
-				{ "o", 202778 },	-- Albino Cavefish School
-				{ "o", 202779 },	-- Blackbelly Mudfish School
-				{ "o", 192051 },	-- Borean Man O' War School
-				{ "o", 192053 },	-- Deep Sea Monsterbelly School
-				-- #if AFTER 4.3.0
-				{ "o", 208311 },	-- Deepsea Sagefish School
-				-- #endif
-				{ "o", 192048 },	-- Dragonfin Angelfish School
-				{ "o", 192049 },	-- Fangtooth Herring School
-				{ "o", 202780 },	-- Fathom Eel Swarm
-				{ "o", 192050 },	-- Glacial Salmon School
-				{ "o", 192059 },	-- Glassfin Minnow School
-				{ "o", 202777 },	-- Highland Guppy School
-				{ "o", 192052 },	-- Imperial Manta Ray School
-				{ "o", 192054 },	-- Moonglow Cuttlefish School
-				{ "o", 202776 },	-- Mountain Trout School
-				{ "o", 192046 },	-- Musselback Sculpin School
-				{ "o", 192057 },	-- Nettlefish School
-				{ "o", 207724 },	-- Shipwreck Debris
-			},
 			-- #endif
 		}),
 		i(53062, {	-- Sharptooth
@@ -714,9 +671,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 		}),
 		-- #if NOT ANYCLASSIC
 		i(68050, {	-- Shatterscale Mightfish
-			coords = {
-				{ 52.4, 77.0, MOUNT_HYJAL },	-- The Throne of Flame
-				{ 41.0, 79.1, TWILIGHT_HIGHLANDS },	-- Cannon's Inferno
+			maps_disp = {
+				MOUNT_HYJAL,
+				TWILIGHT_HIGHLANDS,
 			},
 			description = "Can be caught by fishing in lava using a special lure.",
 			provider = { "i", 68049 },	-- Heat-Treated Spinning Lure
@@ -741,75 +698,13 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				TWILIGHT_HIGHLANDS,
 				ULDUM,
 			},
-			providers = {
-				{ "o", 202778 },	-- Albino Cavefish School
-				{ "o", 202779 },	-- Blackbelly Mudfish School
-				-- #if AFTER 4.3.0
-				{ "o", 208311 },	-- Deepsea Sagefish School
-				-- #endif
-				{ "o", 202780 },	-- Fathom Eel Swarm
-				{ "o", 202777 },	-- Highland Guppy School
-				{ "o", 202776 },	-- Mountain Trout School
-				{ "o", 207724 },	-- Shipwreck Debris
-			},
 		}),
 		-- #endif
 		-- Schools:
-		o(202778, {	-- Albino Cavefish School
-			coords = {
-				{ 68.3, 69.9, DEEPHOLM },	-- Lower Silvermarsh
-				{ 69.4, 68.1, DEEPHOLM },	-- Lower Silvermarsh cave entrance
-				{ 71.8, 63.1, DEEPHOLM },	-- Upper Silvermarsh
-				{ 76.8, 41.9, DEEPHOLM },	-- Crimson Expanse
-				{ 27.2, 34.8, DEEPHOLM },	-- Needlerock Chasm
-			},
-			description = "Can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",
-		}),
 		o(202781, {	-- Algaefin Rockfish School
 			description = "Please let us in the ATT-discord know if this school appears in any iterations of the game.",
 			maps = { TWILIGHT_HIGHLANDS },
 			timeline = { REMOVED_4_3_0 },
-		}),
-		o(202779, {	-- Blackbelly Mudfish School
-			description = "Can be found in inland waterways.",
-			maps = { ULDUM },
-		}),
-		o(208311, {	-- Deepsea Sagefish School
-			description = "Can be found on the seaside.",
-			maps = { TWILIGHT_HIGHLANDS },
-			timeline = { ADDED_4_3_0 },
-		}),
-		o(202780, {	-- Fathom Eel Swarm
-			description = "Can be found on the seaside.",
-			maps = {
-				TOL_BARAD_PENINSULA,
-				ULDUM,
-			},
-		}),
-		o(202777, {	-- Highland Guppy School
-			description = "Can be found in inland waterways.",
-			maps = { TWILIGHT_HIGHLANDS },
-		}),
-		o(202776, {	-- Mountain Trout School
-			coords = {
-				{ 69.6, 68.9, MOUNT_HYJAL },	-- Gates of Sothann
-				{ 29.1, 33.0, MOUNT_HYJAL },	-- Shrine of Goldrinn
-				{ 41.2, 29.8, MOUNT_HYJAL },	-- The Verdant Thicket
-				{ 52.6, 17.3, MOUNT_HYJAL },	-- Hyjal Barrow Dens (entrance)
-				{ 60.8, 25.9, MOUNT_HYJAL },	-- Nordrassil
-			},
-		}),
-		o(207734, {	-- Pool of Fire (Fishing school)
-			coords = {
-				{ 52.4, 77.0, MOUNT_HYJAL },	-- The Throne of Flame
-				{ 41.0, 79.1, TWILIGHT_HIGHLANDS },	-- Cannon's Inferno
-			},
-		}),
-		o(207724, {	-- Shipwreck Debris
-			maps = { TOL_BARAD_PENINSULA },
-			groups = {
-				i(67597),	-- Sealed Crate
-			},
 		}),
 		-- Recipe:
 		filter(RECIPES, {
@@ -848,7 +743,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					{ 38.3, 64.1, VASHJIR_SHIMMERING_EXPANSE },	-- Quel'Dormir Gardens
 				},
 				description = "Can be found near the base of vegetation and structures.",
-				_allowObjectProvider = true,
 			}),
 			i(108361, {	-- Stormvine Stalk
 				groups = { i(52984) },	-- Stormvine
@@ -873,7 +767,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					{ 56.6, 48.9, ULDUM },	-- Vir'naal River
 					{ 62.0, 77.9, ULDUM },	-- Vir'naal River Delta
 				},
-				_allowObjectProvider = true,
 			}),
 			i(108365, {	-- Whiptail Stem
 				groups = { i(52988) },	-- Whiptail

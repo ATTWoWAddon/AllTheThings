@@ -740,7 +740,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 		}),
 		i(45905, {	-- Bloodtooth Frenzy (Dalaran Fishing daily quest objective)
 			description = "Kill an animal and then swim in a body of water to create a pool to fish from.",
-			provider = { "o", 194479 },	-- Pool of Blood
 		}),
 		i(41808, {	-- Bonescale Snapper
 			maps_disp = {
@@ -759,34 +758,20 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 		i(41805, {	-- Borean Man O' War
 			description = "Schools can be found on the seaside.",
 			maps_disp = { BOREAN_TUNDRA },
-			provider = { "o", 192051 },	-- Borean Man O' War School
 		}),
 		i(41800, {	-- Deep Sea Monsterbelly
-			coords = {
-				{ 31.1, 67.6, BOREAN_TUNDRA },	-- Outside Unu'pe
-				{ 33.5, 66.6, BOREAN_TUNDRA },	-- Outside Death's Advance
-				{ 50.1, 69.7, DRAGONBLIGHT },	-- Path of the Titans on the Sea
-				{ 82.9, 90.3, HOWLING_FJORD },	-- Outside Baelgun's Excavation Site
+			maps_disp = {
+				BOREAN_TUNDRA,
+				DRAGONBLIGHT,
+				HOWLING_FJORD,
 			},
 			description = "The schools have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",
-			_allowObjectProvider = true,
-			provider = { "o", 192053 },	-- Deep Sea Monsterbelly School
 		}),
 		i(41807, {	-- Dragonfin Angelfish
-			coords = {
-				{ 40.1, 67.7, DRAGONBLIGHT },	-- Lake Indu'le
-				{ 91.0, 28.6, DRAGONBLIGHT },	-- Drak'Mar Lake
-				{ 89.9, 38.5, DRAGONBLIGHT },	-- Dragonspine Tributary by Onslaught Base Camp
-				{ 92.9, 48.2, DRAGONBLIGHT },	-- Dragonspine Tributary by Northern Carrion Fields
-				{ 92.8, 58.2, DRAGONBLIGHT },	-- Dragonspine Tributary by Southern Carrion Fields
-				{ 92.0, 69.0, DRAGONBLIGHT },	-- Dragonspine Tributary by Eldritch Heights
-			},
-			_allowObjectProvider = true,
-			provider = { "o", 192048 },	-- Dragonfin Angelfish School
+			maps_disp = { DRAGONBLIGHT },
 		}),
 		i(44703, {	-- Dark Herring
 			maps_disp = { HOWLING_FJORD },
-			provider = { "o", 192049 },	-- Fangtooth Herring School
 			description =
 				-- #if BEFORE LEGION
 				"Keep this in your bank until Transmog is added, otherwise you'll need to obtain it again. Fair warning!",
@@ -801,27 +786,14 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 		}),
 		i(44505, {	-- Dustbringer
 			description = "Can be caught in schools or open water in Northrend.",
-			providers = {
-				{ "o", 192051 },	-- Borean Man O' War School
-				{ "o", 192053 },	-- Deep Sea Monsterbelly School
-				{ "o", 192048 },	-- Dragonfin Angelfish School
-				{ "o", 192049 },	-- Fangtooth Herring School
-				{ "o", 192050 },	-- Glacial Salmon School
-				{ "o", 192059 },	-- Glassfin Minnow School
-				{ "o", 192052 },	-- Imperial Manta Ray School
-				{ "o", 192054 },	-- Moonglow Cuttlefish School
-				{ "o", 192046 },	-- Musselback Sculpin School
-				{ "o", 192057 },	-- Nettlefish School
-			},
 		}),
 		i(41810, {	-- Fangtooth Herring
 			description = "Schools can be found in inland waters.",
 			maps_disp = { HOWLING_FJORD },
-			provider = { "o", 192049 },	-- Fangtooth Herring School
 		}),
 		i(43646, {	-- Fountain Goldfish
+			maps_disp = { NORTHREND_DALARAN },
 			description = "Can be caught in the fountain.",
-			coord = { 52.9, 65.9, NORTHREND_DALARAN },	-- Dalaran fountain
 		}),
 		i(45909, {	-- Giant Darkwater Clam
 			maps_disp = { WINTERGRASP },
@@ -834,11 +806,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 		i(41809, {	-- Glacial Salmon
 			description = "Schools can be found in inland waters.",
 			maps_disp = { GRIZZLY_HILLS },
-			provider = { "o", 192050 },	-- Glacial Salmon School
 		}),
 		i(41814, {	-- Glassfin Minnow
 			maps_disp = { CRYSTALSONG_FOREST },
-			provider = { "o", 192059 },	-- Glassfin Minnow School
 		}),
 		i(41802, {	-- Imperial Manta Ray
 			description = "Schools can be found on the seaside.",
@@ -848,7 +818,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 				GRIZZLY_HILLS,
 				HOWLING_FJORD,
 			},
-			provider = { "o", 192052 },	-- Imperial Manta Ray School
 		}),
 		i(43572, {	-- Magic Eater
 			description = "Can be caught in any waters on both WotLK and Legion Dalaran.",
@@ -858,24 +827,18 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			},
 		}),
 		i(41801, {	-- Moonglow Cuttlefish
-			coords = {
-				{ 31.1, 67.6, BOREAN_TUNDRA },	-- Outside Unu'pe
-				{ 33.5, 66.6, BOREAN_TUNDRA },	-- Outside Death's Advance
-				{ 50.1, 69.7, DRAGONBLIGHT },	-- Path of the Titans on the Sea
-				{ 82.9, 90.3, HOWLING_FJORD },	-- Outside Baelgun's Excavation Site
+			maps_disp = {
+				BOREAN_TUNDRA,
+				DRAGONBLIGHT,
+				HOWLING_FJORD,
 			},
 			description = "The schools have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",
-			_allowObjectProvider = true,
-			provider = { "o", 192054 },	-- Moonglow Cuttlefish School
 		}),
 		i(41806, {	-- Musselback Sculpin
-			coord = { 51.6, 45.0, BOREAN_TUNDRA },	-- Lake Kum'uya
-			_allowObjectProvider = true,
-			provider = { "o", 192046 },	-- Musselback Sculpin School
+			maps_disp = { BOREAN_TUNDRA },
 		}),
 		i(41813, {	-- Nettlefish
 			maps_disp = { SHOLAZAR_BASIN },
-			provider = { "o", 192057 },	-- Nettlefish School
 		}),
 		i(45902, {	-- Phantom Ghostfish (Dalaran Fishing daily quest objective)
 			description = "Eat this before it despawns!",
@@ -891,32 +854,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 				HOWLING_FJORD,
 				SHOLAZAR_BASIN,
 			},
-			providers = {
-				{ "o", 192051 },	-- Borean Man O' War School
-				{ "o", 192053 },	-- Deep Sea Monsterbelly School
-				{ "o", 192048 },	-- Dragonfin Angelfish School
-				{ "o", 192049 },	-- Fangtooth Herring School
-				{ "o", 192050 },	-- Glacial Salmon School
-				{ "o", 192059 },	-- Glassfin Minnow School
-				{ "o", 192052 },	-- Imperial Manta Ray School
-				{ "o", 192054 },	-- Moonglow Cuttlefish School
-				{ "o", 192046 },	-- Musselback Sculpin School
-				{ "o", 192057 },	-- Nettlefish School
-			},
 		}),
 		i(44475, {	-- Reinforced Crate
-			providers = {
-				{ "o", 192051 },	-- Borean Man O' War School
-				{ "o", 192053 },	-- Deep Sea Monsterbelly School
-				{ "o", 192048 },	-- Dragonfin Angelfish School
-				{ "o", 192049 },	-- Fangtooth Herring School
-				{ "o", 192050 },	-- Glacial Salmon School
-				{ "o", 192059 },	-- Glassfin Minnow School
-				{ "o", 192052 },	-- Imperial Manta Ray School
-				{ "o", 192054 },	-- Moonglow Cuttlefish School
-				{ "o", 192046 },	-- Musselback Sculpin School
-				{ "o", 192057 },	-- Nettlefish School
-			},
 			groups = {
 				i(33567),	-- Borean Leather Scraps
 				i(36909),	-- Cobalt Ore
@@ -946,18 +885,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 				HOWLING_FJORD,
 				SHOLAZAR_BASIN,
 			},
-			providers = {
-				{ "o", 192051 },	-- Borean Man O' War School
-				{ "o", 192053 },	-- Deep Sea Monsterbelly School
-				{ "o", 192048 },	-- Dragonfin Angelfish School
-				{ "o", 192049 },	-- Fangtooth Herring School
-				{ "o", 192050 },	-- Glacial Salmon School
-				{ "o", 192059 },	-- Glassfin Minnow School
-				{ "o", 192052 },	-- Imperial Manta Ray School
-				{ "o", 192054 },	-- Moonglow Cuttlefish School
-				{ "o", 192046 },	-- Musselback Sculpin School
-				{ "o", 192057 },	-- Nettlefish School
-			},
 			-- #endif
 		}),
 		i(43571, {	-- Sewer Carp
@@ -968,78 +895,17 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			},
 		}),
 		i(43647, {	-- Shimmering Minnow
+			maps_disp = { NORTHREND_DALARAN },
 			description = "Can be caught outside Violet Hold on both WotLK and Legion Dalaran.",
-			coord = { 63.8, 64.3, NORTHREND_DALARAN },	-- The Violet Hold
 		}),
 		i(43652, {	-- Slippery Eel
+			maps_disp = { NORTHREND_DALARAN },
 			description = "Can be caught outside Violet Hold on both WotLK and Legion Dalaran.",
-			coord = { 63.8, 64.3, NORTHREND_DALARAN },	-- The Violet Hold
 		}),
 		i(45904, {	-- Terrorfish (Dalaran Fishing daily quest objective)
 			maps_disp = { WINTERGRASP },
 		}),
 		-- Schools
-		o(192051, {	-- Borean Man O' War School
-			description = "Can be found on the seaside.",
-			maps = { BOREAN_TUNDRA },
-		}),
-		o(192053, {	-- Deep Sea Monsterbelly School
-			coords = {
-				{ 31.1, 67.6, BOREAN_TUNDRA },	-- Outside Unu'pe
-				{ 33.5, 66.6, BOREAN_TUNDRA },	-- Outside Death's Advance
-				{ 50.1, 69.7, DRAGONBLIGHT },	-- Path of the Titans on the Sea
-				{ 82.9, 90.3, HOWLING_FJORD },	-- Outside Baelgun's Excavation Site
-			},
-			description = "Have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",
-		}),
-		o(192048, {	-- Dragonfin Angelfish School
-			coords = {
-				{ 40.1, 67.7, DRAGONBLIGHT },	-- Lake Indu'le
-				{ 91.0, 28.6, DRAGONBLIGHT },	-- Drak'Mar Lake
-				{ 89.9, 38.5, DRAGONBLIGHT },	-- Dragonspine Tributary by Onslaught Base Camp
-				{ 92.9, 48.2, DRAGONBLIGHT },	-- Dragonspine Tributary by Northern Carrion Fields
-				{ 92.8, 58.2, DRAGONBLIGHT },	-- Dragonspine Tributary by Southern Carrion Fields
-				{ 92.0, 69.0, DRAGONBLIGHT },	-- Dragonspine Tributary by Eldritch Heights
-			},
-		}),
-		o(192049, {	-- Fangtooth Herring School
-			description = "Can be found in inland waters.",
-			maps = { HOWLING_FJORD },
-		}),
-		o(192050, {	-- Glacial Salmon School
-			description = "Can be found in inland waters.",
-			maps = { GRIZZLY_HILLS },
-		}),
-		o(192059, {	-- Glassfin Minnow School
-			maps = { CRYSTALSONG_FOREST },
-		}),
-		o(192052, {	-- Imperial Manta Ray School
-			description = "Schools can be found on the seaside.",
-			maps = {
-				BOREAN_TUNDRA,
-				DRAGONBLIGHT,
-				GRIZZLY_HILLS,
-				HOWLING_FJORD,
-			},
-		}),
-		o(192054, {	-- Moonglow Cuttlefish School
-			coords = {
-				{ 31.1, 67.6, BOREAN_TUNDRA },	-- Outside Unu'pe
-				{ 33.5, 66.6, BOREAN_TUNDRA },	-- Outside Death's Advance
-				{ 50.1, 69.7, DRAGONBLIGHT },	-- Path of the Titans on the Sea
-				{ 82.9, 90.3, HOWLING_FJORD },	-- Outside Baelgun's Excavation Site
-			},
-			description = "Have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",
-		}),
-		o(192046, {	-- Musselback Sculpin School
-			coord = { 51.6, 45.0, BOREAN_TUNDRA },	-- Lake Kum'uya
-		}),
-		o(192057, {	-- Nettlefish School
-			maps = { SHOLAZAR_BASIN },
-		}),
-		o(194479, {	-- Pool of Blood (Dalaran Fishing daily quest objective)
-			maps = { BOREAN_TUNDRA },
-		}),
 		-- Recipe
 		filter(RECIPES, {
 			i(34109, {	-- Weather-Beaten Journal (RECIPE!)
@@ -1067,7 +933,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			}),
 			i(39970, {	-- Fire Leaf
 				coord = { 70.6, 33.7, BOREAN_TUNDRA },	-- The Southern Geyser Fields
-				_allowObjectProvider = true,
 			}),
 			i(108359, {	-- Fire Leaf Bramble
 				timeline = { ADDED_6_0_2 },
@@ -1084,7 +949,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					{ 63.5, 72.5, DRAGONBLIGHT },	-- Emerald Dragonshrine
 				},
 				description = "Found on grassy terrain.",
-				_allowObjectProvider = true,
 			}),
 			i(108352, {	-- Goldclover Leaf
 				timeline = { ADDED_6_0_2 },
@@ -1109,7 +973,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			i(36907, {	-- Talandra's Rose
 				coord = { 33.2, 66.7, ZULDRAK },	-- Lower Zul'Drak
 				description = "Found around the lower tiers of Zul'Drak.",
-				_allowObjectProvider = true,
 			}),
 			i(108357, {	-- Talandra's Rose Petal
 				timeline = { ADDED_6_0_2 },
@@ -1120,7 +983,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			i(36904, {	-- Tiger Lily
 				coord = { 51.6, 45.0, BOREAN_TUNDRA },	-- Lake Kum'uya
 				description = "Found around inland waters and waterways.",
-				_allowObjectProvider = true,
 			}),
 			i(108354, {	-- Tiger Lily Petal
 				timeline = { ADDED_6_0_2 },

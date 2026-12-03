@@ -857,16 +857,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				timeline = { ADDED_2_3_0 },
 			})),
 			i(27513, {	-- Curious Crate
-				providers = {
-					{ "o", 182959 },	-- Bluefish School
-					{ "o", 182954 },	-- Brackish Mixed School
-					{ "o", 182957 },	-- Highland Mixed School
-					{ "o", 182958 },	-- Mudfish School
-					{ "o", 182951 },	-- Pure Water (fishing school)
-					{ "o", 182956 },	-- School of Darter
-					{ "o", 182953 },	-- Sporefish School
-					{ "o", 182952 },	-- Steam Pump Flotsam
-				},
 				maps_disp = {
 					NAGRAND,
 					TEROKKAR_FOREST,
@@ -874,16 +864,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				},
 			}),
 			i(27516, {	-- Enormous Barbed Gill Trout
-				providers = {
-					{ "o", 182959 },	-- Bluefish School
-					{ "o", 182954 },	-- Brackish Mixed School
-					{ "o", 182957 },	-- Highland Mixed School
-					{ "o", 182958 },	-- Mudfish School
-					{ "o", 182951 },	-- Pure Water (fishing school)
-					{ "o", 182956 },	-- School of Darter
-					{ "o", 182953 },	-- Sporefish School
-					{ "o", 182952 },	-- Steam Pump Flotsam
-				},
 				maps_disp = {
 					NAGRAND,
 					TEROKKAR_FOREST,
@@ -891,61 +871,27 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				},
 			}),
 			i(27435, {	-- Figluster's Mudfish
-				provider = { "o", 182958 },	-- Mudfish School
 				maps_disp = { NAGRAND },
 			}),
 			i(27439, {	-- Furious Crawdad
-				coords = {
-					{ 59.6, 59.85, TEROKKAR_FOREST },	-- Lake Ere'Noru
-					{ 46.6, 40.7, TEROKKAR_FOREST },	-- Lake Jorune
-					{ 66.0, 78.3, TEROKKAR_FOREST },	-- Skettis
-				},
-				_allowObjectProvider = true,
-				provider = { "o", 182957 },	-- Highland Mixed School
+				maps_disp = { TEROKKAR_FOREST },
 			}),
 			applyclassicphase(TBC_PHASE_FIVE, i(35285, {	-- Giant Sunfish
 				maps_disp = { ISLE_OF_QUELDANAS },
 				timeline = { ADDED_2_4_0 },
 			})),
 			i(27438, {	-- Golden Darter
-				providers = {
-					{ "o", 182954 },	-- Brackish Mixed School
-					{ "o", 182957 },	-- Highland Mixed School
-					{ "o", 182956 },	-- School of Darter
-				},
 				maps_disp = TEROKKAR_FOREST,
 			}),
 			i(27442, {	-- Goldenscale Vendorfish
-				providers = {
-					{ "o", 182959 },	-- Bluefish School
-					{ "o", 182954 },	-- Brackish Mixed School
-					{ "o", 182957 },	-- Highland Mixed School
-					{ "o", 182958 },	-- Mudfish School
-					{ "o", 182951 },	-- Pure Water (fishing school)
-					{ "o", 182956 },	-- School of Darter
-					{ "o", 182953 },	-- Sporefish School
-					{ "o", 182952 },	-- Steam Pump Flotsam
-				},
 				maps_disp = {
 					NAGRAND,
 					TEROKKAR_FOREST,
 					ZANGARMARSH,
 				},
 			}),
-			i(27481, {	-- Heavy Supply Crate
-				provider = { "o", 182952 },	-- Steam Pump Flotsam
-			}),
+			i(27481),	-- Heavy Supply Crate
 			i(27515, {	-- Huge Spotted Feltail
-				providers = {
-					{ "o", 182959 },	-- Bluefish School
-					{ "o", 182954 },	-- Brackish Mixed School
-					{ "o", 182957 },	-- Highland Mixed School
-					{ "o", 182958 },	-- Mudfish School
-					{ "o", 182951 },	-- Pure Water (fishing school)
-					{ "o", 182956 },	-- School of Darter
-					{ "o", 182953 },	-- Sporefish School
-					{ "o", 182952 },	-- Steam Pump Flotsam
-				},
 				maps_disp = {
 					NAGRAND,
 					TEROKKAR_FOREST,
@@ -953,20 +899,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				},
 			}),
 			i(27437, {	-- Icefin Bluefish
-				provider = { "o", 182959 },	-- Bluefish School
 				maps_disp = { NAGRAND },
 			}),
 			i(27511, {	-- Inscribed Scrollcase
-				providers = {
-					{ "o", 182959 },	-- Bluefish School
-					{ "o", 182954 },	-- Brackish Mixed School
-					{ "o", 182957 },	-- Highland Mixed School
-					{ "o", 182958 },	-- Mudfish School
-					{ "o", 182951 },	-- Pure Water (fishing school)
-					{ "o", 182956 },	-- School of Darter
-					{ "o", 182953 },	-- Sporefish School
-					{ "o", 182952 },	-- Steam Pump Flotsam
-				},
 				maps_disp = {
 					NAGRAND,
 					TEROKKAR_FOREST,
@@ -981,14 +916,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				timeline = { ADDED_2_4_0 },
 			}),
 			i(27388, {	-- Mr. Pinchy
-				coords = {
-					{ 59.6, 59.85, TEROKKAR_FOREST },	-- Lake Ere'Noru
-					{ 46.6, 40.7, TEROKKAR_FOREST },	-- Lake Jorune
-					{ 66.0, 78.3, TEROKKAR_FOREST },	-- Skettis
-				},
+				maps_disp = { TEROKKAR_FOREST },
 				description = "Fished up from Highland Mixed Schools. You have 3 wishes per Mr. Pinchy, each wish granting one of the following effects:\n\n1) Mr. Pinchy's Blessing (Flask)\n2) Summon Furious Mr. Pinchy (Enemy)\n3) Magical Crawdad Box (Rare Pet)\n4) Mr. Pinchy's Gift (Potions)\n5) Benevolent Mr. Pinchy (Guardian)",
-				_allowObjectProvider = true,
-				provider = { "o", 182957 },	-- Highland Mixed School
 				groups = {
 					i(27445),	-- Magical Crawdad (PET!)
 					i(27446, {	-- Mr. Pinchy's Gift
@@ -1009,41 +938,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				maps_disp = { NAGRAND },
 			}),
 			i(27429, {	-- Zangarian Sporefish
-				provider = { "o", 182953 },	-- Sporefish School
 				maps_disp = { ZANGARMARSH },
 			}),
 			-- Schools
-			o(182959, {	-- Bluefish School
-				maps = { NAGRAND },
-			}),
-			o(182954, {	-- Brackish Mixed School
-				maps = {
-					TEROKKAR_FOREST,
-					ZANGARMARSH,
-				},
-			}),
-			o(182957, {	-- Highland Mixed School
-				coords = {
-					{ 59.6, 59.85, TEROKKAR_FOREST },	-- Lake Ere'Noru
-					{ 46.6, 40.7, TEROKKAR_FOREST },	-- Lake Jorune
-					{ 66.0, 78.3, TEROKKAR_FOREST },	-- Skettis
-				},
-			}),
-			o(182958, {	-- Mudfish School
-				maps = { NAGRAND },
-			}),
-			o(182951, {	-- Pure Water (fishing school)
-				maps = { NAGRAND },
-			}),
-			o(182956, {	-- School of Darter
-				maps = { TEROKKAR_FOREST },
-			}),
-			o(182953, {	-- Sporefish School
-				maps = { ZANGARMARSH },
-			}),
-			o(182952, {	-- Steam Pump Flotsam
-				maps = { ZANGARMARSH },
-			}),
 			-- Recipe
 			filter(RECIPES, {
 				i(34109, {	-- Weather-Beaten Journal (RECIPE!)
@@ -1113,7 +1010,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						{ 62.7, 19.5, HELLFIRE_PENINSULA },	-- Throne of Kil'jaeden
 					},
 					description = "Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",
-					_allowObjectProvider = true,
 				}),
 				i(108350, {	-- Nightmare Vine Stem
 					timeline = { ADDED_6_0_2 },
@@ -1136,7 +1032,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						{ 62.7, 19.5, HELLFIRE_PENINSULA },	-- Throne of Kil'jaeden
 					},
 					description = "Found near the base of trees.",
-					_allowObjectProvider = true,
 				}),
 				i(108347, {	-- Terocone Leaf
 					timeline = { ADDED_6_0_2 },
