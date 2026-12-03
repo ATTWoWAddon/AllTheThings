@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "click derecho para ver contenido adicional que su fuente está en otra zona",
 		fr = "Clic droit afficher du contenu supplémentaire provenant d’un autre endroit.",
 		it = "Clic destro per vedere contenuti aggiuntivi la cui fonte si trova in un altro luogo",	-- TODO: verify it.
+		ko = "오른쪽 클릭하여 다른 위치에 획득처가 있는 추가 콘텐츠 보기",	-- TODO: verify it.
 		pt = "Clique com o botão direito para ver conteúdo adicional com Origem em outro local",	-- TODO: verify it.
 		ru = "Правый клик - Показать дополнительный контент из других источников",
-		ko = "오른쪽 클릭하여 다른 위치에 획득처가 있는 추가 콘텐츠 보기",	-- TODO: verify it.
 		cn = "右键单击以查看来自其他位置的其它内容",
 		tw = "點擊右鍵以查看來自其他位置的其它內容",
 	},

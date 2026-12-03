@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Competitivo ",
 		fr = "Classé ",	-- TODO: verify it.
 		it = "Classificata ",	-- TODO: verify it.
+		ko = "평점제 ",	-- TODO: verify it.
 		pt = "Ranqueado ",	-- TODO: verify it.
 		ru = "Рейтинговый ",	-- TODO: verify it.
-		ko = "평점제 ",	-- TODO: verify it.
 		cn = "排名 ",
 		tw = "排名 ",
 	},

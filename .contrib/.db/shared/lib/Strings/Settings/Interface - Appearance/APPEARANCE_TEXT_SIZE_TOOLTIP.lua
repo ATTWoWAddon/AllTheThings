@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "El tamaño del texto y los iconos en las ventanas de ATT.",	-- TODO: verify it.
 		fr = "La taille du texte et des icônes dans les fenêtres d'ATT.",	-- TODO: verify it.
 		it = "La dimensione del testo e delle icone nelle finestre di ATT.",	-- TODO: verify it.
+		ko = "ATT 창의 글자와 아이콘 크기입니다.",	-- TODO: verify it.
 		pt = "O tamanho do texto e dos ícones nas janelas do ATT.",	-- TODO: verify it.
 		ru = "Размер текста и иконок в окнах ATT.",	-- TODO: verify it.
-		ko = "ATT 창의 글자와 아이콘 크기입니다.",	-- TODO: verify it.
 		cn = "ATT 窗口中文字和图标的大小。",
 		tw = "調整 ATT 視窗中文字與圖示的大小。",
 	},

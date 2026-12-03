@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Celebraciones y Efectos de Sonido",
 		fr = "Célébrations et effets sonores",	-- TODO: verify it.
 		it = "Celebrazioni ed effetti sonori",	-- TODO: verify it.
+		ko = "축하 및 효과음",	-- TODO: verify it.
 		pt = "Comemorações e Efeitos Sonoros",	-- TODO: verify it.
 		ru = "Поздравления и Звуковые Эффекты",
-		ko = "축하 및 효과음",	-- TODO: verify it.
 		cn = "庆祝和音效",
 		tw = "慶祝和音效",
 	},

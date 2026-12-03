@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Activar ATT Aleatorio",
 		fr = "Afficher / masquer ATT Aléatoire",
 		it = "Casuale",	-- TODO: verify it.
+		ko = "무작위",	-- TODO: verify it.
 		pt = "Aleatório",	-- TODO: verify it.
 		ru = "Переключить Рандомизатор",
-		ko = "무작위",	-- TODO: verify it.
 		cn = "打开/关闭随机列表",
 		tw = "打開/關閉隨機列表",
 	},

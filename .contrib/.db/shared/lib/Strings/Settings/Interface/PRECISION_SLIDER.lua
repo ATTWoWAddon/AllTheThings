@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Nivel de precisión",
 		fr = "Niveau de précision",
 		it = "Livello di precisione",	-- TODO: verify it.
+		ko = "정밀도",	-- TODO: verify it.
 		pt = "Nível de Precisão",	-- TODO: verify it.
 		ru = "Уровень точности",
-		ko = "정밀도",	-- TODO: verify it.
 		cn = "百分比精确度",
 		tw = "百分比精確度",
 	},

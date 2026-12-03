@@ -7,10 +7,11 @@ createLocalizationString({
 		de = "Beschreibungen",
 		es = "Descripciones",
 		mx = "Descripciones",
+		-- TODO: fr = "",
 		it = "Descrizioni",	-- TODO: verify it.
+		ko = "설명",	-- TODO: verify it.
 		pt = "Descrições",
 		ru = "Описания",
-		ko = "설명",	-- TODO: verify it.
 		cn = "描述",
 		tw = "描述",
 	},

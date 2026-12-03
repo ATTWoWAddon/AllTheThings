@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Dificultad de calabozo",
 		fr = "Difficulté du donjon",
 		it = "Difficoltà spedizioni",	-- TODO: verify it.
+		ko = "던전 난이도",	-- TODO: verify it.
 		pt = "Dificuldade de Masmorra",	-- TODO: verify it.
 		ru = "Сложность Подземелий",
-		ko = "던전 난이도",	-- TODO: verify it.
 		cn = "地下城难度",
 		tw = "地城難度",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Solo obtenibles",	-- TODO: verify it.
 		fr = "Seulement obtenables",	-- TODO: verify it.
 		it = "Solo ottenibili",	-- TODO: verify it.
+		ko = "획득 가능한 것만",	-- TODO: verify it.
 		pt = "Apenas Obtíveis",	-- TODO: verify it.
 		ru = "Только доступные",	-- TODO: verify it.
-		ko = "획득 가능한 것만",	-- TODO: verify it.
 		cn = "仅可获得",
 		tw = "僅顯示可取得項目",
 	},

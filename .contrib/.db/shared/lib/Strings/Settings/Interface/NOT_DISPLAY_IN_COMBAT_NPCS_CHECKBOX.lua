@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Excepto PNJ",
 		fr = "Sauf les PNJ",	-- TODO: verify it.
 		it = "Tranne i PNG",	-- TODO: verify it.
+		ko = "NPC 제외",	-- TODO: verify it.
 		pt = "Exceto PNJs",	-- TODO: verify it.
 		ru = "Кроме НИП",
-		ko = "NPC 제외",	-- TODO: verify it.
 		cn = "排除 NPC",
 		tw = "NPC 除外",
 	},

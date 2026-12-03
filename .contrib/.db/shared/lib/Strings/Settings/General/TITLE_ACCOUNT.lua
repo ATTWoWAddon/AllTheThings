@@ -10,9 +10,9 @@ createLocalizationString({
 		mx = "Cuenta ",
 		fr = "Compte ",
 		it = "Account ",	-- TODO: verify it.
+		ko = "계정 ",	-- TODO: verify it.
 		pt = "Conta ",
 		ru = "Учётная Запись ",
-		ko = "계정 ",	-- TODO: verify it.
 		cn = "帐号 ",
 		tw = "帳號 ",
 	},

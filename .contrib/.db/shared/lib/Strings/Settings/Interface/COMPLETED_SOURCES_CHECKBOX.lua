@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "completados",
 		fr = "Pour les terminées",	-- TODO: verify it.
 		it = "Per completate",	-- TODO: verify it.
+		ko = "완료한 항목",	-- TODO: verify it.
 		pt = "Para Concluídos",	-- TODO: verify it.
 		ru = "Для Собранных",
-		ko = "완료한 항목",	-- TODO: verify it.
 		cn = "对已完成",
 		tw = "對已完成",
 	},

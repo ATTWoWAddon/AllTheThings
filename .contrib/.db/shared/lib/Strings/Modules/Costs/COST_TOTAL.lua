@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Costo total",
 		fr = "Coût total",	-- TODO: verify it.
 		it = "Costo totale",	-- TODO: verify it.
+		ko = "총 비용",	-- TODO: verify it.
 		pt = "Custo total",
 		ru = "Полная Стоимость",
-		ko = "총 비용",	-- TODO: verify it.
 		cn = "总花费",
 		tw = "總花費",
 	},

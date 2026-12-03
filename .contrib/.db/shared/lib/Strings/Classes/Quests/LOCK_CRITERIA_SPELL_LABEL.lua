@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Habilidad/Montura/Receta aprendida",
 		fr = "Sort/monture/recette appris",	-- TODO: verify it.
 		it = "Incantesimo/cavalcatura/ricetta appresi",	-- TODO: verify it.
+		ko = "배운 주문/탈것/제조법",	-- TODO: verify it.
 		pt = "Feitiço/Montaria/Receita Aprendido",	-- TODO: verify it.
 		ru = "Выученный Навык/Транспорт/Рецепт",
-		ko = "배운 주문/탈것/제조법",	-- TODO: verify it.
 		cn = "已学法术/坐骑/配方",
 		tw = "已學法術/坐騎/配方",
 	},

@@ -130,6 +130,14 @@ CORRAL = createHeader({
 	readable = "Corral",
 	text = {
 		en = "Corral",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "兽栏",
 		tw = "Corral",	-- TODO: verify it.
 	},

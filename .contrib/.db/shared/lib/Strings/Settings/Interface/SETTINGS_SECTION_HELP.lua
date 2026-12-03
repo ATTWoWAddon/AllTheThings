@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Ayuda",	-- TODO: verify it.
 		fr = "Aide",	-- TODO: verify it.
 		it = "Aiuto",	-- TODO: verify it.
+		ko = "도움말",	-- TODO: verify it.
 		pt = "Ajuda",	-- TODO: verify it.
 		ru = "Помощь",	-- TODO: verify it.
-		ko = "도움말",	-- TODO: verify it.
 		cn = "帮助",
 		tw = "說明",
 	},

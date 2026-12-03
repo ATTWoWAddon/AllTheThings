@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "\n \n¿Estás seguro de que quieres eliminar esto?",
 		fr = "\n\nÊtes-vous sûr de vouloir supprimer ce personnage ?",
 		it = "\n \nSei sicuro di volerlo eliminare?",	-- TODO: verify it.
+		ko = "\n \n정말 삭제하시겠습니까?",	-- TODO: verify it.
 		pt = "\n \nTem certeza de que deseja excluir isto?",	-- TODO: verify it.
 		ru = "\n \nВы точно хотите удалить это?",
-		ko = "\n \n정말 삭제하시겠습니까?",	-- TODO: verify it.
 		cn = "\n \n确定删除此项？",
 		tw = "\n \n確定刪除此項？",
 	},

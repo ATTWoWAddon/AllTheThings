@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Requiere el evento",
 		fr = "Nécessite l’évènement",	-- TODO: verify it.
 		it = "Richiede l'evento",	-- TODO: verify it.
+		ko = "이벤트 필요",	-- TODO: verify it.
 		pt = "Requer Evento",	-- TODO: verify it.
 		ru = "Требуется Событие",
-		ko = "이벤트 필요",	-- TODO: verify it.
 		cn = "需要事件",
 		tw = "需要活動",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Muestra cosas pendientes",
 		fr = "Afficher les Choses restantes",	-- TODO: verify it.
 		it = "Mostra Cose rimanenti",	-- TODO: verify it.
+		ko = "남은 항목 표시",	-- TODO: verify it.
 		pt = "Mostrar Coisas Restantes",	-- TODO: verify it.
 		ru = "Показать Оставшиеся Штучки",
-		ko = "남은 항목 표시",	-- TODO: verify it.
 		cn = "显示剩余事物",
 		tw = "顯示剩餘事物",
 	},

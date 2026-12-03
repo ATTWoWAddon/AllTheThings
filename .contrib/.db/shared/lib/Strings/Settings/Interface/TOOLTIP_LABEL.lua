@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Descripciones emergentes",
 		fr = "Infobulles",
 		it = "Tooltip",	-- TODO: verify it.
+		ko = "툴팁",	-- TODO: verify it.
 		pt = "Dicas",	-- TODO: verify it.
 		ru = "Подсказки",
-		ko = "툴팁",	-- TODO: verify it.
 		cn = "鼠标提示",
 		tw = "指標提示",
 	},

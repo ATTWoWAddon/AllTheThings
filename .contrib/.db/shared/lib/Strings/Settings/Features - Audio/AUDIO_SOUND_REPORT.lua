@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Reporte",	-- TODO: verify it.
 		fr = "Signalement",	-- TODO: verify it.
 		it = "Segnalazione",	-- TODO: verify it.
+		ko = "보고",	-- TODO: verify it.
 		pt = "Relatório",	-- TODO: verify it.
 		ru = "Сообщение",	-- TODO: verify it.
-		ko = "보고",	-- TODO: verify it.
 		cn = "报告",
 		tw = "回報",
 	},

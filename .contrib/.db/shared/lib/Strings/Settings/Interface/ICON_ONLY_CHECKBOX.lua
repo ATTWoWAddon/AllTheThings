@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Sólo icono",
 		fr = "Icône seulement",
 		it = "Solo icona",	-- TODO: verify it.
+		ko = "아이콘만",	-- TODO: verify it.
 		pt = "Apenas Ícone",	-- TODO: verify it.
 		ru = "Только Иконка",
-		ko = "아이콘만",	-- TODO: verify it.
 		cn = "仅图标",
 		tw = "僅圖標",
 	},

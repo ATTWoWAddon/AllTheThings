@@ -11,9 +11,9 @@ createLocalizationString({
 		mx = "Modificaciones de montura",
 		fr = "Modifications de monture",	-- TODO: verify it.
 		it = "Modifiche delle cavalcature",	-- TODO: verify it.
+		ko = "탈것 개조",	-- TODO: verify it.
 		pt = "Modificações de Montaria",	-- TODO: verify it.
 		ru = "Модификации транспорта",
-		ko = "탈것 개조",	-- TODO: verify it.
 		cn = "坐骑定制",
 		tw = "坐騎外形",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "origen original",
 		fr = "Source d'origine",	-- TODO: verify it.
 		it = "Fonte originale",	-- TODO: verify it.
+		ko = "원래 획득처",	-- TODO: verify it.
 		pt = "Origem Original",	-- TODO: verify it.
 		ru = "Оригинал",
-		ko = "원래 획득처",	-- TODO: verify it.
 		cn = "原始来源",
 		tw = "原始來源",
 	},

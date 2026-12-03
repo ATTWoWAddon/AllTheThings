@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Algunas de las cosas ",
 		fr = "Certaines des Choses ",	-- TODO: verify it.
 		it = "Alcune delle Cose ",	-- TODO: verify it.
+		ko = "일부 항목 ",	-- TODO: verify it.
 		pt = "Alguams das Coisas ",
 		ru = "Некоторые Штучки ",
-		ko = "일부 항목 ",	-- TODO: verify it.
 		cn = "随随便便 ",
 		tw = "隨隨便便 ",
 	},

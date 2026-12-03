@@ -10,9 +10,9 @@ createLocalizationString({
 		mx = "Modo Cuenta",
 		fr = "Mode Compte",
 		it = "Modalità Account",	-- TODO: verify it.
+		ko = "계정 모드",	-- TODO: verify it.
 		pt = "Modo Conta",	-- TODO: verify it.
 		ru = "Режим Аккаунта",
-		ko = "계정 모드",	-- TODO: verify it.
 		cn = "帐号模式",
 		tw = "帳號模式",
 	},

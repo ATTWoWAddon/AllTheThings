@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Preajustes",	-- TODO: verify it.
 		fr = "Préréglages",	-- TODO: verify it.
 		it = "Preimpostazioni",	-- TODO: verify it.
+		ko = "프리셋",	-- TODO: verify it.
 		pt = "Predefinições",	-- TODO: verify it.
 		ru = "Предустановки",	-- TODO: verify it.
-		ko = "프리셋",	-- TODO: verify it.
 		cn = "预设",
 		tw = "預設樣式",
 	},

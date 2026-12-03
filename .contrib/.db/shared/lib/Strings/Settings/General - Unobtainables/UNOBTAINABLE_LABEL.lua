@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Contenido no obtenible",
 		fr = "Contenu inaccessible",
 		it = "Contenuti non ottenibili",	-- TODO: verify it.
+		ko = "획득 불가 콘텐츠",	-- TODO: verify it.
 		pt = "Conteúdo Inobtenível",	-- TODO: verify it.
 		ru = "Недоступный контент",
-		ko = "획득 불가 콘텐츠",	-- TODO: verify it.
 		cn = "无法获取的内容",
 		tw = "無法獲得的內容",
 	},

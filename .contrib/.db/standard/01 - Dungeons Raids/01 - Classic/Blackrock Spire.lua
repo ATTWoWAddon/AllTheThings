@@ -10,8 +10,14 @@ local LOWER_BLACKROCK_SPIRE = createHeader({
 	},
 	description = {
 		en = "Also known as 'Lower' Blackrock Spire.",
+		-- TODO: de = "",
 		es = "También conocida como 'Cumbre de Roca inferior'.",
 		mx = "También conocida como 'Cumbre de Roca inferior'.",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "又称黑石塔下层。",
 		tw = "又稱黑石塔下層。",
 	},
@@ -29,6 +35,7 @@ local UPPER_BLACKROCK_SPIRE = createHeader({
 			-- #else
 			"One member of your group must have completed the Seal of Ascension quest chain in order for the fires to light and the door to open to this portion of the instance. Also known as 'Upper' Blackrock Spire.",
 			-- #endif
+		-- TODO: de = "",
 		es =
 			-- #if AFTER 3.0.8
 			"También conocida como 'Cumbre de Roca superior'.",
@@ -41,6 +48,11 @@ local UPPER_BLACKROCK_SPIRE = createHeader({
 			-- #else
 			"Un miembro de tu grupo debe haber completado la cadena de misiones del Sello de Ascensión para que se prendan las hogueras y se abra la puerta a esta parte de la instancia. También conocida como la Cumbre de Roca Negra superior.",
 			-- #endif
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn =
 			-- #if AFTER 3.0.8
 			"又称黑石塔上层",

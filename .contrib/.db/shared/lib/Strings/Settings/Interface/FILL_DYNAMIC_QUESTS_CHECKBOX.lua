@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Rellenar misiones dinámicas",
 		fr = "Remplir les quêtes dynamiques",	-- TODO: verify it.
 		it = "Riempi missioni dinamiche",	-- TODO: verify it.
+		ko = "동적 퀘스트 채우기",	-- TODO: verify it.
 		pt = "Preencher Missões Dinâmicas",	-- TODO: verify it.
 		ru = "Считать Валюту собираемой",
-		ko = "동적 퀘스트 채우기",	-- TODO: verify it.
 		cn = "显示可回收成本组",
 		tw = "顯示可回收成本組",
 	},

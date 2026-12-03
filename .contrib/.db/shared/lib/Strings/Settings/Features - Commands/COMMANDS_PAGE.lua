@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Comandos",
 		fr = "Commandes",	-- TODO: verify it.
 		it = "Comandi",	-- TODO: verify it.
+		ko = "명령어",	-- TODO: verify it.
 		pt = "Comandos",	-- TODO: verify it.
 		ru = "Команды",
-		ko = "명령어",	-- TODO: verify it.
 		cn = "命令行",
 		tw = "指令",
 	},

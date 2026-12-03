@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Todas las recetas",	-- TODO: verify it.
 		fr = "Toutes les recettes",	-- TODO: verify it.
 		it = "Tutte le ricette",	-- TODO: verify it.
+		ko = "모든 제조법",	-- TODO: verify it.
 		pt = "Todas as Receitas",	-- TODO: verify it.
 		ru = "Все Рецепты",
-		ko = "모든 제조법",	-- TODO: verify it.
 		cn = "所有配方",
 		tw = "所有配方",
 	},

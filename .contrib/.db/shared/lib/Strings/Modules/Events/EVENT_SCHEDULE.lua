@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Horario del evento",
 		fr = "Calendrier de l’évènement",	-- TODO: verify it.
 		it = "Calendario dell'evento",	-- TODO: verify it.
+		ko = "이벤트 일정",	-- TODO: verify it.
 		pt = "Agenda do Evento",	-- TODO: verify it.
 		ru = "Расписание События",
-		ko = "이벤트 일정",	-- TODO: verify it.
 		cn = "事件时间表",
 		tw = "事件時程表",
 	},

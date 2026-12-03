@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "%s (%d) [+%d] fueron añadidos a tu colección.",
 		fr = "%s (%d) [+%d] ont été ajoutés à votre collection.",
 		it = "%s (%d) [+%d] sono stati aggiunti alla tua collezione.",	-- TODO: verify it.
+		ko = "%s (%d) [+%d] 항목이 수집품에 추가되었습니다.",	-- TODO: verify it.
 		pt = "%s (%d) [+%d] foi adicionado à sua coleção.",	-- TODO: verify it.
 		ru = "%s (%d) [+%d] были добавлены в Вашу коллекцию.",
-		ko = "%s (%d) [+%d] 항목이 수집품에 추가되었습니다.",	-- TODO: verify it.
 		cn = "%s (%d) [+%d] 已加入收藏。",
 		tw = "%s (%d) [+%d] 已加入你的收藏。",
 	},

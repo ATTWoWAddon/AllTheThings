@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Montura coleccionada",	-- TODO: verify it.
 		fr = "Monture collectée",	-- TODO: verify it.
 		it = "Cavalcatura collezionata",	-- TODO: verify it.
+		ko = "탈것 획득",	-- TODO: verify it.
 		pt = "Montaria Coletada",	-- TODO: verify it.
 		ru = "Транспорт получен",	-- TODO: verify it.
-		ko = "탈것 획득",	-- TODO: verify it.
 		cn = "坐骑已收藏",
 		tw = "收集到新坐騎",
 	},

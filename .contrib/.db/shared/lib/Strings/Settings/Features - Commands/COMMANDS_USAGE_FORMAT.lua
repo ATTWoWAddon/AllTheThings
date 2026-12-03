@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Uso: %s",	-- TODO: verify it.
 		fr = "Utilisation : %s",	-- TODO: verify it.
 		it = "Uso: %s",	-- TODO: verify it.
+		ko = "사용법 : %s",	-- TODO: verify it.
 		pt = "Uso : %s",	-- TODO: verify it.
 		ru = "Использование: %s",	-- TODO: verify it.
-		ko = "사용법 : %s",	-- TODO: verify it.
 		cn = "用法：%s",
 		tw = "用法：%s",
 	},

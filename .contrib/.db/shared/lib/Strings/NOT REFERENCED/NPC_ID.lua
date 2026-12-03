@@ -9,9 +9,10 @@ createLocalizationString({
 		mx = "ID de Pnj",
 		-- TODO: fr = "",
 		-- TODO: it = "",
+		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		-- TODO: ko = "",
+		-- TODO: cn = "",
 		tw = "NPC 編號",
 	},
 })

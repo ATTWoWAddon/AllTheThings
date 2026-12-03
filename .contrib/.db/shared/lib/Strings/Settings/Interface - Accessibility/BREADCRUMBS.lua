@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Misiones de exploración optativas",
 		fr = "Quêtes de liaison",	-- TODO: verify it.
 		it = "Missioni di collegamento",	-- TODO: verify it.
+		ko = "연계 퀘스트",	-- TODO: verify it.
 		pt = "Missões de Ligação",	-- TODO: verify it.
 		ru = "Задания-\"хлебные крохи\"",
-		ko = "연계 퀘스트",	-- TODO: verify it.
 		cn = "线索任务",
 		tw = "無關緊要",
 	},

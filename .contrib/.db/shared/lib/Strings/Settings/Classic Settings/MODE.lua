@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Modo",
 		fr = "Mode",	-- TODO: verify it.
 		it = "Modalità",	-- TODO: verify it.
+		ko = "모드",	-- TODO: verify it.
 		pt = "Modo",
 		ru = "Режим",
-		ko = "모드",	-- TODO: verify it.
 		cn = "模式",
 		tw = "模式",
 	},

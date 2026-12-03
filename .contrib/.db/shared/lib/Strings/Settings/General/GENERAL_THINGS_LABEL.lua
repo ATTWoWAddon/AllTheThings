@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Cosas generales",
 		fr = "Choses générales",	-- TODO: verify it.
 		it = "Cose generali",	-- TODO: verify it.
+		ko = "일반 항목",	-- TODO: verify it.
 		pt = "Coisas Gerais",	-- TODO: verify it.
 		ru = "Общие Штучки",
-		ko = "일반 항목",	-- TODO: verify it.
 		cn = "通用事物",
 		tw = "共通事物",
 	},

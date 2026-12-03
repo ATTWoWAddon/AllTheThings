@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = " objeto(s).",
 		fr = " objet(s).",
 		it = " oggetto/i.",	-- TODO: verify it.
+		ko = " 개의 아이템.",	-- TODO: verify it.
 		pt = " item(ns).",	-- TODO: verify it.
 		ru = " предмет(ов).",
-		ko = " 개의 아이템.",	-- TODO: verify it.
 		cn = " 物品。",
 		tw = " 件物品。",
 	},

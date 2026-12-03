@@ -17,9 +17,9 @@ createLocalizationString({
 		mx = "¡Por favor, reporta esto al Discord de ATT en " .. discordErrorChannel .. "! ¡gracias!",
 		fr = "Merci de signaler sur le serveur Discord d’ATT dans le canal " .. discordErrorChannel .. " ! Merci !",
 		it = "Segnalalo sul Discord di ATT nel canale " .. discordErrorChannel .. "! Grazie!",	-- TODO: verify it.
+		ko = "ATT 디스코드의 " .. discordErrorChannel .. " 채널에 제보해 주세요! 감사합니다!",	-- TODO: verify it.
 		pt = "Por favor reporte isso no Discord do ATT em " .. discordErrorChannel .. "! Obrigado!",
 		ru = "Пожалуйста, сообщите об этом на Discord-сервере ATT в канале " .. discordErrorChannel .. "! Спасибо!",
-		ko = "ATT 디스코드의 " .. discordErrorChannel .. " 채널에 제보해 주세요! 감사합니다!",	-- TODO: verify it.
 		cn = "请把错误报告给 ATT Discord 的 " .. discordErrorChannel .. "！谢谢！",
 		tw = "請把錯誤回報給 ATT Discord 的 " .. discordErrorChannel .. "！謝謝！",
 	},

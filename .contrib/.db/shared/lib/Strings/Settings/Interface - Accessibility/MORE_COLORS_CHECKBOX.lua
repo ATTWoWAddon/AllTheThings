@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Muestra colores",
 		fr = "Afficher les couleurs",
 		it = "Mostra colori",	-- TODO: verify it.
+		ko = "색상 표시",	-- TODO: verify it.
 		pt = "Mostrar Cores",	-- TODO: verify it.
 		ru = "Использовать Цвета",
-		ko = "색상 표시",	-- TODO: verify it.
 		cn = "显示颜色",
 		tw = "顯示顏色",
 	},

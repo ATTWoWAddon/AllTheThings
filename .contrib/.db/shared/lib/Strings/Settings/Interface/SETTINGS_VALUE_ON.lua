@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Activado",	-- TODO: verify it.
 		fr = "Activé",	-- TODO: verify it.
 		it = "Attivato",	-- TODO: verify it.
+		ko = "켬",	-- TODO: verify it.
 		pt = "Ligado",	-- TODO: verify it.
 		ru = "Вкл.",	-- TODO: verify it.
-		ko = "켬",	-- TODO: verify it.
 		cn = "开启",
 		tw = "開啟",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Activo",	-- TODO: verify it.
 		fr = "Actif",	-- TODO: verify it.
 		it = "Attivo",	-- TODO: verify it.
+		ko = "사용 중",	-- TODO: verify it.
 		pt = "Ativo",	-- TODO: verify it.
 		ru = "Активно",	-- TODO: verify it.
-		ko = "사용 중",	-- TODO: verify it.
 		cn = "使用中",
 		tw = "使用中",
 	},

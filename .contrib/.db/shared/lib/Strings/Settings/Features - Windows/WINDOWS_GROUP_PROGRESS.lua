@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Misiones y progreso",	-- TODO: verify it.
 		fr = "Quêtes et progression",	-- TODO: verify it.
 		it = "Missioni e progressi",	-- TODO: verify it.
+		ko = "퀘스트 및 진행 상황",	-- TODO: verify it.
 		pt = "Missões e Progresso",	-- TODO: verify it.
 		ru = "Задания и прогресс",	-- TODO: verify it.
-		ko = "퀘스트 및 진행 상황",	-- TODO: verify it.
 		cn = "任务与进度",
 		tw = "任務與進度",
 	},

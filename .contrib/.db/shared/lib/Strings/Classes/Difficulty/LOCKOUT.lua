@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Bloqueo",
 		fr = "Verrouillage",
 		it = "Blocco",	-- TODO: verify it.
+		ko = "귀속",	-- TODO: verify it.
 		pt = "Bloqueio",	-- TODO: verify it.
 		ru = "Сохранение",
-		ko = "귀속",	-- TODO: verify it.
 		cn = "锁定",
 		tw = "鎖定",
 	},

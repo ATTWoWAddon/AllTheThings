@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Para no listados",
 		fr = "Pour les non triés",	-- TODO: verify it.
 		it = "Per i non ordinati",	-- TODO: verify it.
+		ko = "미분류",	-- TODO: verify it.
 		pt = "Para Não Classificados",	-- TODO: verify it.
 		ru = "Для Несортированного",
-		ko = "미분류",	-- TODO: verify it.
 		cn = "对未分类",
 		tw = "對未分類",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Agregado en el parche",
 		fr = "Ajouté avec le patch",	-- TODO: verify it.
 		it = "Aggiunto con la patch",	-- TODO: verify it.
+		ko = "추가된 패치",	-- TODO: verify it.
 		pt = "Adicionado no Patch",	-- TODO: verify it.
 		ru = "Добавлено в патче",
-		ko = "추가된 패치",	-- TODO: verify it.
 		cn = "随补丁添加",
 		tw = "隨更新加入",
 	},

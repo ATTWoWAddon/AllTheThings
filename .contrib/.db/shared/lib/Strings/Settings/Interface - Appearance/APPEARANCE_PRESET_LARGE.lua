@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Texto grande",	-- TODO: verify it.
 		fr = "Grand texte",	-- TODO: verify it.
 		it = "Testo grande",	-- TODO: verify it.
+		ko = "큰 글씨",	-- TODO: verify it.
 		pt = "Texto Grande",	-- TODO: verify it.
 		ru = "Крупный текст",	-- TODO: verify it.
-		ko = "큰 글씨",	-- TODO: verify it.
 		cn = "大号文字",
 		tw = "大字體",
 	},

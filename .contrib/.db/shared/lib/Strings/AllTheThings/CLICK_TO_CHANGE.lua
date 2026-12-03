@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Haz click para cambiar ahora. (si está disponible)",
 		fr = "Cliquez pour changer maintenant. (si disponible)",
 		it = "Clicca per cambiare ora. (se disponibile)",	-- TODO: verify it.
+		ko = "클릭하여 지금 변경합니다. (가능한 경우)",	-- TODO: verify it.
 		pt = "Clique para alterar agora. (se disponível)",	-- TODO: verify it.
 		ru = "Нажмите, чтобы изменить. (Если доступно)",
-		ko = "클릭하여 지금 변경합니다. (가능한 경우)",	-- TODO: verify it.
 		cn = "点击立即更改。（如果可用）",
 		tw = "點擊立即更改。（如果可用）",
 	},

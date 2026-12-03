@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Haz click aquí para cambiar el filtro de objeto por el que quieres buscar en ATT.",
 		fr = "Cliquez sur ce bouton pour modifier le filtre des objets que vous souhaitez rechercher dans ATT.",
 		it = "Clicca qui per cambiare il filtro oggetti da cercare in ATT.",	-- TODO: verify it.
+		ko = "ATT에서 검색할 아이템 필터를 변경하려면 클릭하세요.",	-- TODO: verify it.
 		pt = "Clique aqui para alterar o filtro de item que você deseja buscar no ATT.",	-- TODO: verify it.
 		ru = "Нажмите, чтобы поменять фильтр.",
-		ko = "ATT에서 검색할 아이템 필터를 변경하려면 클릭하세요.",	-- TODO: verify it.
 		cn = "点击这个来改变你想在 ATT 内搜索的物品过滤。",
 		tw = "點擊這個來改變你想在 ATT 內搜尋的物品篩選。",
 	},

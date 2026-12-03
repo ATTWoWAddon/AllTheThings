@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Incluir Tesoros",
 		fr = "Inclure les trésors",	-- TODO: verify it.
 		it = "Includi tesori",	-- TODO: verify it.
+		ko = "보물 포함",	-- TODO: verify it.
 		pt = "Incluir Tesouros",	-- TODO: verify it.
 		ru = "Включить сокровища",
-		ko = "보물 포함",	-- TODO: verify it.
 		cn = "包含宝藏",
 		tw = "包含寶藏",
 	},

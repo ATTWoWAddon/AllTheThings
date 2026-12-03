@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Cerca:",
 		fr = "À proximité :",	-- TODO: verify it.
 		it = "Nelle vicinanze:",	-- TODO: verify it.
+		ko = "근처:",	-- TODO: verify it.
 		pt = "Por perto:",	-- TODO: verify it.
 		ru = "Поблизости:",	-- TODO: verify it.
-		ko = "근처:",	-- TODO: verify it.
 		cn = "附近：",
 		tw = "附近：",
 	},

@@ -12,6 +12,14 @@ local OBSIDIAN_FRAGMENT_EXCHANGE_VENDOR = createHeader({
 	icon = 135241,
 	text = {
 		en = "Obsidian Fragment Exchange",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "黑曜碎片",
 		tw = "Obsidian Fragment Exchange",	-- TODO: verify it.
 	},

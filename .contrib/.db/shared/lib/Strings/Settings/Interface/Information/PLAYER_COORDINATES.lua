@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Coordenadas del jugador",
 		fr = "Coordonnées du joueur",	-- TODO: verify it.
 		it = "Coordinate del giocatore",	-- TODO: verify it.
+		ko = "플레이어 좌표",	-- TODO: verify it.
 		pt = "Coordenadas do Jogador",
 		ru = "Ваши Координаты",
-		ko = "플레이어 좌표",	-- TODO: verify it.
 		cn = "玩家坐标",
 		tw = "玩家座標",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Debug",	-- TODO: verify it.
 		fr = "Débogage",	-- TODO: verify it.
 		it = "Debug",	-- TODO: verify it.
+		ko = "디버깅",	-- TODO: verify it.
 		pt = "Depuração",	-- TODO: verify it.
 		ru = "Отладка",	-- TODO: verify it.
-		ko = "디버깅",	-- TODO: verify it.
 		cn = "调试",
 		tw = "偵錯",
 	},

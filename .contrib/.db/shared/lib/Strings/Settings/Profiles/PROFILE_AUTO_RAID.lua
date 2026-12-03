@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Bandas",	-- TODO: verify it.
 		fr = "Raids",	-- TODO: verify it.
 		it = "Incursioni",	-- TODO: verify it.
+		ko = "공격대",	-- TODO: verify it.
 		pt = "Raides",	-- TODO: verify it.
 		ru = "Рейды",	-- TODO: verify it.
-		ko = "공격대",	-- TODO: verify it.
 		cn = "团队副本",
 		tw = "團隊副本",
 	},

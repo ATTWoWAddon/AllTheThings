@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Actualizaciones pausadas",
 		fr = "Mises à jour en pause",	-- TODO: verify it.
 		it = "Aggiornamenti in pausa",	-- TODO: verify it.
+		ko = "업데이트 일시 중지됨",	-- TODO: verify it.
 		pt = "Atualizações Pausadas",	-- TODO: verify it.
 		ru = "Обновления приостановлены",
-		ko = "업데이트 일시 중지됨",	-- TODO: verify it.
 		cn = "更新已暂停",
 		tw = "更新已暫停",
 	},

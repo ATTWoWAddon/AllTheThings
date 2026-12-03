@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Especialización actual",
 		fr = "Spécialisation actuelle",
 		it = "Specializzazione attuale",	-- TODO: verify it.
+		ko = "현재 전문화",	-- TODO: verify it.
 		pt = "Especialização Atual",	-- TODO: verify it.
 		ru = "Текущая Специализация",
-		ko = "현재 전문화",	-- TODO: verify it.
 		cn = "当前专精",
 		tw = "當前專精",
 	},

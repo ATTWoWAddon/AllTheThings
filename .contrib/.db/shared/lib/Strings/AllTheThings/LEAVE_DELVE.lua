@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Salir del abismo",	-- TODO: verify it.
 		fr = "Quitter le gouffre",	-- TODO: verify it.
 		it = "Abbandona scorribanda",	-- TODO: verify it.
+		ko = "구렁 나가기",	-- TODO: verify it.
 		pt = "Sair da Imersão",	-- TODO: verify it.
 		ru = "Покинуть вылазку",	-- TODO: verify it.
-		ko = "구렁 나가기",	-- TODO: verify it.
 		cn = "离开地下堡",
 		tw = "離開探究",
 	},

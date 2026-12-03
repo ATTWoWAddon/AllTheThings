@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Activar Modo Debug",
 		fr = "Afficher / masquer le mode Débogage",
 		it = "Modalità debug",	-- TODO: verify it.
+		ko = "디버그 모드",	-- TODO: verify it.
 		pt = "Modo de Depuração",	-- TODO: verify it.
 		ru = "Переключить режим Отладки",
-		ko = "디버그 모드",	-- TODO: verify it.
 		cn = "切换调试模式",
 		tw = "切換偵錯模式",
 	},

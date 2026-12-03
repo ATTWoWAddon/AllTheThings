@@ -16,6 +16,7 @@ local CHETT = createHeader({
 		ko = "안.녕.거.기.",
 		pt = "C.H.A.T.A.",
 		ru = "КРОТ",
+		-- TODO: cn = "",
 		tw = "C.H.E.T.T.",
 	},
 });

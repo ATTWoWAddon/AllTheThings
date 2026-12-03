@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = " Sólo ",
 		fr = " Seulement ",
 		it = " Solo ",	-- TODO: verify it.
+		ko = " 전용 ",	-- TODO: verify it.
 		pt = " Apenas ",
 		ru = "",
-		ko = " 전용 ",	-- TODO: verify it.
 		cn = " 仅 ",
 		tw = " 僅 ",
 	},

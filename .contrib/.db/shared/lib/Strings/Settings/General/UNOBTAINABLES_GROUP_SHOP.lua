@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Tiendas y comercio",	-- TODO: verify it.
 		fr = "Boutiques & échanges",	-- TODO: verify it.
 		it = "Negozi e scambi",	-- TODO: verify it.
+		ko = "상점 및 거래",	-- TODO: verify it.
 		pt = "Lojas e Comércio",	-- TODO: verify it.
 		ru = "Магазины и торговля",	-- TODO: verify it.
-		ko = "상점 및 거래",	-- TODO: verify it.
 		cn = "商店与交易",
 		tw = "商店與交易",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Nivel de personaje",
 		fr = "Niveau du joueur",	-- TODO: verify it.
 		it = "Livello del giocatore",	-- TODO: verify it.
+		ko = "캐릭터 레벨",	-- TODO: verify it.
 		pt = "Nível do Personagem",	-- TODO: verify it.
 		ru = "Уровень Игрока",
-		ko = "캐릭터 레벨",	-- TODO: verify it.
 		cn = "玩家等级",
 		tw = "玩家等級",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Canal de audio",
 		fr = "Canal audio",	-- TODO: verify it.
 		it = "Canale audio",	-- TODO: verify it.
+		ko = "오디오 채널",	-- TODO: verify it.
 		pt = "Canal de Áudio",	-- TODO: verify it.
 		ru = "Канал звука",
-		ko = "오디오 채널",	-- TODO: verify it.
 		cn = "声音通道",
 		tw = "聲音通道",
 	},

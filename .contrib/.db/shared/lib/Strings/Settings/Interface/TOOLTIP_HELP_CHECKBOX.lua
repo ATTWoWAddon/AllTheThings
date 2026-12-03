@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Muestra la ayuda de las descripciones emergentes",
 		fr = "Afficher l’infobulle d’aide",
 		it = "Mostra aiuto nei tooltip",	-- TODO: verify it.
+		ko = "툴팁 도움말 표시",	-- TODO: verify it.
 		pt = "Mostrar Ajuda na Dica",	-- TODO: verify it.
 		ru = "Показать Помощь в Подсказке",
-		ko = "툴팁 도움말 표시",	-- TODO: verify it.
 		cn = "显示鼠标提示帮助",
 		tw = "顯示指標提示幫助",
 	},

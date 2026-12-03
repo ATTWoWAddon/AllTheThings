@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Rellenos",
 		fr = "Remplisseurs",	-- TODO: verify it.
 		it = "Riempitivi",	-- TODO: verify it.
+		ko = "필러",	-- TODO: verify it.
 		pt = "Preenchimentos",	-- TODO: verify it.
 		ru = "Заполнители",
-		ko = "필러",	-- TODO: verify it.
 		cn = "填充项",
 		tw = "填充項",
 	},

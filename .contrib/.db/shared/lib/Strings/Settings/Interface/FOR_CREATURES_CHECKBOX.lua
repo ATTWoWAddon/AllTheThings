@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Para criaturas",
 		fr = "Pour les créatures",	-- TODO: verify it.
 		it = "Per le creature",	-- TODO: verify it.
+		ko = "몬스터",	-- TODO: verify it.
 		pt = "Para Criaturas",	-- TODO: verify it.
 		ru = "Для Существ",
-		ko = "몬스터",	-- TODO: verify it.
 		cn = "对生物",
 		tw = "對生物",
 	},

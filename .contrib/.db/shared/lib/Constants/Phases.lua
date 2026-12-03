@@ -592,7 +592,16 @@ CurrentClassicExpansion = {
 		-- #else
 		en = "Classic",
 		-- #endif
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "经典旧世",
+		-- TODO: tw = "",
 	},
 };
 PHASE_ONE = createClassicPhase({
@@ -1217,8 +1226,16 @@ SOM_PHASE_ONE = createClassicPhase({
 CurrentClassicExpansion = {
 	text = {
 		en = "Season of Discovery",
+		-- TODO: de = "",
+		-- TODO: es = "",
 		mx = "Temporada de descubrimiento",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "探索赛季",
+		-- TODO: tw = "",
 	},
 };
 --- Adjusts a Season of Discovery phase for the active flavor and delegates registration.
@@ -1554,7 +1571,16 @@ CurrentClassicExpansion = {
 		-- #else
 		en = "The Burning Crusade",
 		-- #endif
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "燃烧的远征",
+		-- TODO: tw = "",
 	},
 };
 TBC_PHASE_ONE = createClassicPhase({
@@ -2323,7 +2349,16 @@ CurrentClassicExpansion = {
 		-- #else
 		en = "Wrath of the Lich King",
 		-- #endif
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "巫妖王之怒",
+		-- TODO: tw = "",
 	},
 };
 WRATH_PHASE_ONE = createClassicPhase({
@@ -2732,7 +2767,16 @@ CurrentClassicExpansion = {
 		-- #else
 		en = "Cataclysm",
 		-- #endif
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "大地的裂变",
+		-- TODO: tw = "",
 	},
 };
 CATA_PHASE_ONE = createClassicPhase({
@@ -2957,7 +3001,16 @@ CurrentClassicExpansion = {
 		-- #else
 		en = "Mists of Pandaria",
 		-- #endif
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "熊猫人之谜",
+		-- TODO: tw = "",
 	},
 };
 MOP_PHASE_ONE = createClassicPhase({
@@ -3476,7 +3529,16 @@ CurrentClassicExpansion = {
 		-- #else
 		en = "Warlords of Draenor",
 		-- #endif
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "德拉诺之王",
+		-- TODO: tw = "",
 	},
 };
 WOD_PHASE_ONE = 60;
@@ -3492,7 +3554,16 @@ CurrentClassicExpansion = {
 		-- #else
 		en = "Legion",
 		-- #endif
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "军团再临",
+		-- TODO: tw = "",
 	},
 };
 LEGION_PHASE_ONE = 70;
@@ -3508,7 +3579,16 @@ CurrentClassicExpansion = {
 		-- #else
 		en = "Battle for Azeroth",
 		-- #endif
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "争霸艾泽拉斯",
+		-- TODO: tw = "",
 	},
 };
 BFA_PHASE_ONE = 80;
@@ -3524,7 +3604,16 @@ CurrentClassicExpansion = {
 		-- #else
 		en = "Shadowlands",
 		-- #endif
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "暗影国度",
+		-- TODO: tw = "",
 	},
 };
 SL_PHASE_ONE = 90;
@@ -3540,7 +3629,16 @@ CurrentClassicExpansion = {
 		-- #else
 		en = "Dragonflight",
 		-- #endif
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "巨龙时代",
+		-- TODO: tw = "",
 	},
 };
 DF_PHASE_ONE = 100;
@@ -3556,7 +3654,16 @@ CurrentClassicExpansion = {
 		-- #else
 		en = "The War Within",
 		-- #endif
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
 		cn = "地心之战",
+		-- TODO: tw = "",
 	},
 };
 TWW_PHASE_ONE = 110;

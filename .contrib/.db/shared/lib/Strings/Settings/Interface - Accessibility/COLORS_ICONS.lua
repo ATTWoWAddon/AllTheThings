@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Iconos y Colores",
 		fr = "Couleurs et icônes",	-- TODO: verify it.
 		it = "Colori e icone",	-- TODO: verify it.
+		ko = "색상 및 아이콘",	-- TODO: verify it.
 		pt = "Cores e Ícones",	-- TODO: verify it.
 		ru = "Цвета и Иконки",
-		ko = "색상 및 아이콘",	-- TODO: verify it.
 		cn = "颜色和图标",
 		tw = "顏色和圖標",
 	},

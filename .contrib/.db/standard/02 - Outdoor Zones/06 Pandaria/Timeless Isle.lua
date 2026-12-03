@@ -1640,6 +1640,14 @@ maproot(PANDARIA, {
 					},
 					description = {
 						en = "Buy a Kukuru's Cache Key to open this. Has a very small chance of containing a Burden of Eternity and more frequently, the Bonkers pet.",
+						-- TODO: de = "",
+						-- TODO: es = "",
+						-- TODO: mx = "",
+						-- TODO: fr = "",
+						-- TODO: it = "",
+						-- TODO: ko = "",
+						-- TODO: pt = "",
+						-- TODO: ru = "",
 						cn = "购买库库鲁的宝箱钥匙即可开启。有极低几率开出不朽之责，更常见的是宠物邦卡斯。",
 						tw = "購買 Kukuru's Cache Key 即可開啟。內容物有極低機率包含 Burden of Eternity；較常見的獎勵則是 Bonkers 寵物。",	-- TODO: verify it.
 					},

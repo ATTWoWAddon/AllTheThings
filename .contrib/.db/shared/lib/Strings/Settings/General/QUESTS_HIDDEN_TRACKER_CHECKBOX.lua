@@ -9,9 +9,10 @@ createLocalizationString({
 		mx = "+AMO",
 		fr = "+HQT",	-- TODO: verify it.
 		it = "+HQT",	-- TODO: verify it.
+		ko = "+HQT",	-- TODO: verify it.
 		pt = "+HQT",	-- TODO: verify it.
 		ru = "+HQT",	-- TODO: verify it.
-		ko = "+HQT",	-- TODO: verify it.
+		-- TODO: cn = "",
 		tw = "+HQT",
 	},
 })

@@ -7,10 +7,11 @@ createLocalizationString({
 		de = "Quelle(n)",
 		es = "Fuente(s)",
 		mx = "Origen(es)",
+		-- TODO: fr = "",
 		it = "Fonte/i",	-- TODO: verify it.
+		ko = "획득처",	-- TODO: verify it.
 		pt = "Fonte(s)",
 		ru = "Источник(и)",
-		ko = "획득처",	-- TODO: verify it.
 		cn = "来源",
 		tw = "來源",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Habilita esta opción si quieres ver las ubicaciones de las fuentes completadas en la información sobre herramientas.\n\nPor ejemplo, si completas la misión \"Cabello de Bathran\" en Vallefresno, la información sobre herramientas de Evenar Plácido Susurro ya no mostrará esa misión al pasar el cursor sobre él.",	-- TODO: update
 		fr = "Activez cette option si vous voulez voir l'emplacement des sources pour les choses terminées.",	-- TODO: verify it.
 		it = "Attiva questa opzione se vuoi vedere le posizioni delle fonti per le Cose completate.",	-- TODO: verify it.
+		ko = "완료한 항목의 획득처를 보려면 이 옵션을 활성화하세요.",	-- TODO: verify it.
 		pt = "Ative esta opção se quiser ver os Locais de Origem de Coisas Concluídas.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите видеть местонахождение Собранных Штучек в подсказке.",
-		ko = "완료한 항목의 획득처를 보려면 이 옵션을 활성화하세요.",	-- TODO: verify it.
 		cn = "如果你想看到已完成内容的来源位置，请启用此选项。",
 		tw = "啟用此選項可顯示已完成項目的來源位置。",
 	},

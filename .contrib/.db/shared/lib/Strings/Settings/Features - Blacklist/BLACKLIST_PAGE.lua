@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "lista negra",
 		fr = "Liste noire",	-- TODO: verify it.
 		it = "Lista nera",	-- TODO: verify it.
+		ko = "블랙리스트",	-- TODO: verify it.
 		pt = "Lista Negra",	-- TODO: verify it.
 		ru = "Чёрный список",	-- TODO: verify it.
-		ko = "블랙리스트",	-- TODO: verify it.
 		cn = "黑名单",
 		tw = "黑名單",
 	},

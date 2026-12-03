@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Nivel ",
 		fr = "Niveau ",
 		it = "Livello ",	-- TODO: verify it.
+		ko = "레벨 ",	-- TODO: verify it.
 		pt = "Nível ",
 		ru = "Уровень ",
-		ko = "레벨 ",	-- TODO: verify it.
 		cn = "等级 ",
 		tw = "等級 ",
 	},

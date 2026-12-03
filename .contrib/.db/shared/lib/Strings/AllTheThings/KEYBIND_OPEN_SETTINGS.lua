@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Abrir configuración",	-- TODO: verify it.
 		fr = "Ouvrir les paramètres",	-- TODO: verify it.
 		it = "Apri impostazioni",	-- TODO: verify it.
+		ko = "설정 열기",	-- TODO: verify it.
 		pt = "Abrir Configurações",	-- TODO: verify it.
 		ru = "Открыть настройки",	-- TODO: verify it.
-		ko = "설정 열기",	-- TODO: verify it.
 		cn = "打开设置",
 		tw = "開啟設定",
 	},

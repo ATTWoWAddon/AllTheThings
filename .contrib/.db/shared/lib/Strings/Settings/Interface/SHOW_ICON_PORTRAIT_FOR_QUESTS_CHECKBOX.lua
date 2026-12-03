@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Para misiones",
 		fr = "Pour les quêtes",	-- TODO: verify it.
 		it = "Per le missioni",	-- TODO: verify it.
+		ko = "퀘스트에도",	-- TODO: verify it.
 		pt = "Para Missões",	-- TODO: verify it.
 		ru = "Для заданий",
-		ko = "퀘스트에도",	-- TODO: verify it.
 		cn = "对任务",
 		tw = "對任務",
 	},

@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "ID de Criatura",
 		fr = "ID de créature",	-- TODO: verify it.
 		it = "ID creatura",	-- TODO: verify it.
+		ko = "몬스터 ID",	-- TODO: verify it.
 		pt = "ID da Criatura",	-- TODO: verify it.
 		ru = "ID существа",	-- TODO: verify it.
-		ko = "몬스터 ID",	-- TODO: verify it.
 		cn = "生物 ID",
 		tw = "生物 ID",
 	},

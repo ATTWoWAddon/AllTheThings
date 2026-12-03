@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Resaltado",	-- TODO: verify it.
 		fr = "Surbrillance",	-- TODO: verify it.
 		it = "Evidenziazione",	-- TODO: verify it.
+		ko = "강조",	-- TODO: verify it.
 		pt = "Destaque",	-- TODO: verify it.
 		ru = "Подсветка",	-- TODO: verify it.
-		ko = "강조",	-- TODO: verify it.
 		cn = "高亮",
 		tw = "反白顏色",
 	},

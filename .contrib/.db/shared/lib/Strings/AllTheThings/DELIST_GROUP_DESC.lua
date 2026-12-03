@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Haz click aquí para quitar el grupo. Si estás sólo, saldrá suavemente del grupo sin teletransportarte fuera de la instancia en la que estás.",
 		fr = "Cliquez ici pour retirer le groupe de la liste. Si vous êtes seul, vous quitterez le groupe en douceur sans être téléporté hors de l’instance où vous vous trouvez.",	-- TODO: verify it.
 		it = "Clicca qui per rimuovere il gruppo dall'elenco. Se sei da solo, lascerai il gruppo senza essere teletrasportato fuori dall'istanza in cui ti trovi.",	-- TODO: verify it.
+		ko = "여기를 클릭하여 파티를 목록에서 해제합니다. 혼자인 경우, 현재 있는 인스턴스에서 밖으로 이동되지 않고 조용히 파티를 떠납니다.",	-- TODO: verify it.
 		pt = "Clique aqui para remover o grupo da lista. Se você estiver sozinho, sairá do grupo discretamente sem ser teleportado para fora da instância em que está.",	-- TODO: verify it.
 		ru = "Нажмите здесь, чтобы отписать группу. Если Вы сами по себе, то покинете группу без телепортации Вас из подземелья.",
-		ko = "여기를 클릭하여 파티를 목록에서 해제합니다. 혼자인 경우, 현재 있는 인스턴스에서 밖으로 이동되지 않고 조용히 파티를 떠납니다.",	-- TODO: verify it.
 		cn = "点击此处将群组除名。如果您独自一人，它会轻松地离开该组，而不会将您从您所在的任何实例中移出。 ",
 		tw = "點擊此處將群組除名。如果您獨自一人，它會輕鬆地離開該群組，而不會將您從您所在的任何實例中移出。 ",
 	},

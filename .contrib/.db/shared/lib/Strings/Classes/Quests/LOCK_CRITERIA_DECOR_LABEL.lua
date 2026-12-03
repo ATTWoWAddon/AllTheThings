@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Decoración conocida",	-- TODO: verify it.
 		fr = "Décoration connue",	-- TODO: verify it.
 		it = "Decorazione conosciuta",	-- TODO: verify it.
+		ko = "알고 있는 장식품",	-- TODO: verify it.
 		pt = "Decoração Conhecida",	-- TODO: verify it.
 		ru = "Известный предмет обстановки",	-- TODO: verify it.
-		ko = "알고 있는 장식품",	-- TODO: verify it.
 		cn = "已知装饰",
 		tw = "已知裝飾",
 	},

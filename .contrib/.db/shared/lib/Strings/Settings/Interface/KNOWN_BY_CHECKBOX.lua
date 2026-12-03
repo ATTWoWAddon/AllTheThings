@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Conocido por",
 		fr = "Connu par",
 		it = "Conosciuto da",	-- TODO: verify it.
+		ko = "알고 있는 캐릭터",	-- TODO: verify it.
 		pt = "Conhecido por",	-- TODO: verify it.
 		ru = "Изучено",
-		ko = "알고 있는 캐릭터",	-- TODO: verify it.
 		cn = "已知",
 		tw = "已知角色",
 	},

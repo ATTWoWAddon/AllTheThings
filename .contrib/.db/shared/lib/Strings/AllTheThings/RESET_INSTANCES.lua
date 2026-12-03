@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Reiniciar instancias",
 		fr = "Réinitiialiser les instances",
 		it = "Ripristina istanze",	-- TODO: verify it.
+		ko = "인스턴스 초기화",	-- TODO: verify it.
 		pt = "Reiniciar Instâncias",	-- TODO: verify it.
 		ru = "Обновление подземелий",
-		ko = "인스턴스 초기화",	-- TODO: verify it.
 		cn = "重置副本",
 		tw = "重置所有副本",
 	},

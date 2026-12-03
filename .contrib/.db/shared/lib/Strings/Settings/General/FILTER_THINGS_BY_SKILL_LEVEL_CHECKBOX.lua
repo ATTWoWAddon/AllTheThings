@@ -9,9 +9,9 @@ createLocalizationString({
 		mx = "Sin restricciones de habilidad",
 		fr = "Aucune restriction de compétence",	-- TODO: verify it.
 		it = "Nessuna restrizione di abilità",	-- TODO: verify it.
+		ko = "숙련도 제한 없음",	-- TODO: verify it.
 		pt = "Sem Restrições de Nível de Perícia",	-- TODO: verify it.
 		ru = "Без Фильтра по Уровню Навыка",	-- TODO: verify it.
-		ko = "숙련도 제한 없음",	-- TODO: verify it.
 		cn = "无技能等级限制",
 		tw = "無技能等級限制",
 	},
