@@ -1174,7 +1174,7 @@ i(13422,{maps_disp={1425,1434,1444,1446,1447}})}}),
 prof(182,{awp=16001,description="It is beneficial to gather all herbs in the area even if you only need specific herbs because the node spawns are often connected.",g={
 ah(2366,{type="s",g={
 i(8836),
-i(13468,{providers={{"o",253069}}}),
+i(13468),
 i(8839),
 i(2450),
 i(2453),

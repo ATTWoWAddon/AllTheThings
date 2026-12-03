@@ -2084,7 +2084,6 @@ localize(ObjectNames, {
 	[181598] = "Silithystgeysir",
 	[181672] = "Weidenmann",
 	[201579] = "Schlüsselsteinscherbe",
-	[253069] = "Schwärzerer Lotus",
 	[375544] = "Holzstatuette",
 	[386691] = "Bibliotheksbuch",
 	[386759] = "Bibliotheksbuch",

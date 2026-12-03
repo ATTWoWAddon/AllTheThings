@@ -1145,9 +1145,7 @@ root(ROOTS.Craftables, {
 	prof(HERBALISM, {
 		header(HEADERS.Spell, 2366, {	-- Herb Gathering
 			i(8836),	-- Arthas' Tears
-			i(13468, {	-- Black Lotus
-				provider = { "o", 253069 },	-- Blacker Lotus
-			}),
+			i(13468),	-- Black Lotus
 			i(8839),	-- Blindweed
 			i(2450),	-- Briarthorn
 			i(2453),	-- Bruiseweed

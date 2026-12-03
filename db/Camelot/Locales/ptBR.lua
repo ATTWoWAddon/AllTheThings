@@ -2001,7 +2001,6 @@ localize(ObjectNames, {
 	[181598] = "Gêiser Silitista",
 	[181672] = "Efígie do Homem de Palha",
 	[201579] = "Fragmento do Monolito",
-	[253069] = "Lótus Mais Preto",
 	[375544] = "Estatueta de Madeira",
 	[386691] = "Livro da Biblioteca",
 	[386759] = "Livro da Biblioteca",

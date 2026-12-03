@@ -433,7 +433,6 @@ localize(ObjectNames, {
 	[180685] = "Restos de un naufragio",
 	[180901] = "Restos de un naufragio",
 	[180902] = "Banco de pargos de fuego",
-	[253069] = "Loto oscuro",
 	[386691] = "Libro de biblioteca",
 	[386759] = "Libro de biblioteca",
 	[403105] = "Cono de viento furioso",
