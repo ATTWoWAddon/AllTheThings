@@ -50,22 +50,33 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 220,
 				-- #endif
+				timeline = { REMOVED_4_0_3 },
+				-- #if BEFORE CATA
 				maps = {
 					EASTERN_PLAGUELANDS,
-					RAZORFEN_DOWNS,
-					STRATHOLME,
 					WESTERN_PLAGUELANDS,
 				},
-				timeline = { REMOVED_4_0_3 },
 				sym = gather(8836),	-- Arthas' Tears
+				-- #else
+				maps = {
+					RAZORFEN_DOWNS,
+					WESTERN_PLAGUELANDS,
+					EASTERN_PLAGUELANDS,
+					FELWOOD,
+				},
+				sym = gather(8836),	-- Arthas' Tears
+				-- #endif
 			}),
 			o(176642, {	-- Arthas' Tears (Felwood)
 				-- #if BEFORE 6.0.0
 				learnedAt = 220,
 				-- #endif
-				maps = { FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				sym = gather(8836),	-- Arthas' Tears
+				maps = { FELWOOD },
+				sym = gather(
+					8836,	-- Arthas' Tears
+					11514	-- Fel Creep
+				),
 			}),
 			o(176589, {	-- Black Lotus
 				-- #if NOT ANYCLASSIC
@@ -76,25 +87,23 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 8.0.0
 				learnedAt = 300,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
+					BURNING_STEPPES,
 					SILITHUS,
-					-- #if BEFORE WRATH
-					BURNING_STEPPES,
+					WINTERSPRING,
 					EASTERN_PLAGUELANDS,
-					WINTERSPRING,
-					-- #elseif WRATH
-					BURNING_STEPPES,
-					WINTERSPRING,
-					-- #elseif MOP
-					BURNING_STEPPES,
-					EASTERN_PLAGUELANDS,
-					WINTERSPRING,
-					-- #endif
-					-- #if AFTER WRATH
-					BLASTED_LANDS,
-					-- #endif
 				},
 				sym = gather(13468),	-- Black Lotus
+				-- #else
+				maps = {
+					SILITHUS,
+					BLASTED_LANDS,
+					EASTERN_PLAGUELANDS,
+					WINTERSPRING,
+				},
+				sym = gather(13468),	-- Black Lotus
+				-- #endif
 			}),
 			o(253069, {	-- Blacker Lotus
 				description = "Blacker Lotus is a special node at the given coords which can take days to respawn. This location also has a group of un-gatherable Black Lotuses.",
@@ -103,6 +112,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				learnedAt = 300,
 				-- #endif
 				timeline = { ADDED_7_0_3 },
+				maps = { EASTERN_PLAGUELANDS },
 				sym = gather(13468),	-- Black Lotus
 			}),
 			o(142143, {	-- Blindweed
@@ -120,41 +130,76 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					{ 49.2, 5.9, FERALAS },	-- Northwestern Jademir Lake
 				},
 				-- #else
-				maps = { SWAMP_OF_SORROWS },
 				-- #endif
 				-- #if BEFORE 6.0.0
 				learnedAt = 235,
 				-- #endif
+				-- #if BEFORE CATA
+				maps = {
+					SWAMP_OF_SORROWS,
+					UNGORO_CRATER,
+				},
+				sym = gather(8839),	-- Blindweed
+				-- #else
+				maps = {
+					FERALAS,
+					ZANGARMARSH,
+					WESTERN_PLAGUELANDS,
+					THE_HINTERLANDS,
+					UNGORO_CRATER,
+					SWAMP_OF_SORROWS,
+				},
 				sym = gather(
 					8839,	-- Blindweed
-					108336	-- Blindweed Stem
+					108336,	-- Blindweed Stem
+					24401	-- Unidentified Plant Parts
 				),
+				-- #endif
 			}),
 			o(1621, {	-- Briarthorn
 				-- #if BEFORE 6.0.0
 				learnedAt = 70,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					DARKSHORE,
-					DUSKWOOD,
-					HILLSBRAD_FOOTHILLS,
-					STONETALON_MOUNTAINS,
-					WETLANDS,
-					-- #if AFTER CATA
-					AZSHARA,
-					NORTHERN_BARRENS,
-					-- #else
-					ASHENVALE,
 					REDRIDGE_MOUNTAINS,
+					DUSKWOOD,
 					SILVERPINE_FOREST,
-					-- #endif
+					WESTFALL,
+					HILLSBRAD_FOOTHILLS,
+					WETLANDS,
+					ASHENVALE,
+					LOCH_MODAN,
+					DARKSHORE,
+					STONETALON_MOUNTAINS,
 				},
 				sym = gather(
 					2450,	-- Briarthorn
-					108320,	-- Briarthorn Bramble
-					2452,	-- Swiftthistle
-					108321	-- Swiftthistle Leaf
+					2452	-- Swiftthistle
 				),
+				-- #else
+				maps = {
+					HILLSBRAD_FOOTHILLS,
+					DUSKWOOD,
+					AZSHARA,
+					DARKSHORE,
+					REDRIDGE_MOUNTAINS,
+					NORTHERN_BARRENS,
+					WETLANDS,
+					WESTFALL,
+					BLOODMYST_ISLE,
+					LOCH_MODAN,
+					STONETALON_MOUNTAINS,
+					GHOSTLANDS,
+					SILVERPINE_FOREST,
+					ASHENVALE,
+				},
+				sym = gather(
+					2450,	-- Briarthorn
+					2452,	-- Swiftthistle
+					5056	-- Root Sample
+				),
+				-- #endif
 			}),
 			-- #if ANYCLASSIC
 			o(3729, {	-- Briarthorn (The Barrens)
@@ -162,44 +207,57 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 70,
 				-- #endif
-				maps = {
-					-- #if AFTER CATA
-					NORTHERN_BARRENS,
-					-- #else
-					THE_BARRENS
-					-- #endif
-				},
-				-- #if ANYCLASSIC
+				maps = { THE_BARRENS },
 				sym = gather(
 					2450,	-- Briarthorn
-					108320,	-- Briarthorn Bramble
 					2452,	-- Swiftthistle
-					108321	-- Swiftthistle Leaf
+					5056	-- Root Sample
 				),
-				-- #endif
 			}),
 			-- #endif
 			o(1622, {	-- Bruiseweed
 				-- #if BEFORE 6.0.0
 				learnedAt = 100,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					ASHENVALE,
-					DUSKWOOD,
-					HILLSBRAD_FOOTHILLS,
 					STONETALON_MOUNTAINS,
-					-- #if AFTER CATA
-					NORTHERN_STRANGLETHORN,
-					-- #else
 					REDRIDGE_MOUNTAINS,
-					THOUSAND_NEEDLES,
+					DUSKWOOD,
+					ASHENVALE,
+					HILLSBRAD_FOOTHILLS,
 					WETLANDS,
-					-- #endif
+					WESTFALL,
+					THOUSAND_NEEDLES,
+					DESOLACE,
+					LOCH_MODAN,
+					SILVERPINE_FOREST,
+					DARKSHORE,
+					ARATHI_HIGHLANDS,
 				},
-				sym = gather(
-					2453,	-- Bruiseweed
-					108322	-- Bruiseweed Stem
-				),
+				sym = gather(2453),	-- Bruiseweed
+				-- #else
+				maps = {
+					NORTHERN_STRANGLETHORN,
+					DUSKWOOD,
+					REDRIDGE_MOUNTAINS,
+					WETLANDS,
+					ASHENVALE,
+					STONETALON_MOUNTAINS,
+					WESTFALL,
+					THE_HINTERLANDS,
+					HILLSBRAD_FOOTHILLS,
+					ARATHI_HIGHLANDS,
+					GHOSTLANDS,
+					BLOODMYST_ISLE,
+					LOCH_MODAN,
+					NORTHERN_BARRENS,
+					THOUSAND_NEEDLES,
+					WAILING_CAVERNS,
+					SILVERPINE_FOREST,
+				},
+				sym = gather(2453),	-- Bruiseweed
+				-- #endif
 			}),
 			-- #if ANYCLASSIC
 			o(3730, {	-- Bruiseweed (The Barrens/Stonetalon Mountains)
@@ -207,57 +265,65 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 100,
 				-- #endif
-				maps = {
-					-- #if AFTER CATA
-					NORTHERN_BARRENS,
-					STONETALON_MOUNTAINS,
-					-- #else
-					THE_BARRENS
-					-- #endif
-				},
-				-- #if ANYCLASSIC
+				maps = { THE_BARRENS },
 				sym = gather(
 					2453,	-- Bruiseweed
-					108322	-- Bruiseweed Stem
+					5056	-- Root Sample
 				),
-				-- #endif
 			}),
 			-- #endif
 			o(2044, {	-- Dragon's Teeth [CATA+] / Wintersbite
 				-- #if AFTER CATA
 				coord = { 33.5, 52.7, BADLANDS },	-- Scar of the Worldbreaker
 				-- #else
-				maps = { ALTERAC_MOUNTAINS },
 				-- #endif
 				-- #if BEFORE 6.0.0
 				learnedAt = 195,
 				-- #endif
+				-- #if BEFORE CATA
+				maps = { HILLSBRAD_FOOTHILLS },
+				sym = gather(3819),	-- Dragon's Teeth
+				-- #else
+				maps = { BADLANDS },
 				sym = gather(
-					3819,	-- Dragon's Teeth [CATA+] / Wintersbite
+					3819,	-- Dragon's Teeth
 					108329	-- Dragon's Teeth Stem
 				),
+				-- #endif
 			}),
 			o(176584, {	-- Dreamfoil
 				-- #if BEFORE 6.0.0
 				learnedAt = 270,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					BURNING_STEPPES,
-					SILITHUS,
-					-- #if AFTER CATA
-					BLASTED_LANDS,
-					FELWOOD,
-					-- #else
 					AZSHARA,
 					EASTERN_PLAGUELANDS,
 					UNGORO_CRATER,
+					BURNING_STEPPES,
 					WESTERN_PLAGUELANDS,
-					-- #endif
+					SILITHUS,
+				},
+				sym = gather(13463),	-- Dreamfoil
+				-- #else
+				maps = {
+					BLASTED_LANDS,
+					SILITHUS,
+					FELWOOD,
+					HELLFIRE_PENINSULA,
+					BURNING_STEPPES,
+					ZANGARMARSH,
+					UNGORO_CRATER,
+					EASTERN_PLAGUELANDS,
+					AZSHARA,
+					WESTERN_PLAGUELANDS,
+					DIRE_MAUL,
 				},
 				sym = gather(
 					13463,	-- Dreamfoil
 					108339	-- Dreamfoil Blade
 				),
+				-- #endif
 			}),
 			o(176693, {	-- Dreamfoil (Felwood)
 				-- #if BEFORE 6.0.0
@@ -273,24 +339,44 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 15,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					DUN_MOROGH,
-					DUROTAR,
-					ELWYNN_FOREST,
-					MULGORE,
-					SILVERPINE_FOREST,
-					TELDRASSIL,
 					TIRISFAL_GLADES,
-					WESTFALL,
-					-- #if BEFORE CATA
-					DARKSHORE,
+					TELDRASSIL,
+					DUN_MOROGH,
+					ELWYNN_FOREST,
 					REDRIDGE_MOUNTAINS,
-					-- #endif
+					MULGORE,
+					DUROTAR,
+					DARKSHORE,
+					SILVERPINE_FOREST,
+					WESTFALL,
+					LOCH_MODAN,
 				},
-				sym = gather(
-					2449,	-- Earthroot
-					108319	-- Earthroot Stem
-				),
+				sym = gather(2449),	-- Earthroot
+				-- #else
+				maps = {
+					DUROTAR,
+					SILVERPINE_FOREST,
+					TIRISFAL_GLADES,
+					ELWYNN_FOREST,
+					REDRIDGE_MOUNTAINS,
+					TELDRASSIL,
+					MULGORE,
+					DUN_MOROGH,
+					EVERSONG_WOODS,
+					GHOSTLANDS,
+					AZUREMYST_ISLE,
+					THE_LOST_ISLES,
+					BLOODMYST_ISLE,
+					WESTFALL,
+					GILNEAS,
+					LOCH_MODAN,
+					AZSHARA,
+					NORTHERN_BARRENS,
+				},
+				sym = gather(2449),	-- Earthroot
+				-- #endif
 			}),
 			-- #if ANYCLASSIC
 			o(3726, {	-- Earthroot (The Barrens)
@@ -302,58 +388,76 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					{ 66.7, 52.5, NORTHERN_BARRENS },
 				},
 				-- #else
-				maps = { THE_BARRENS },
 				-- #endif
 				-- #if BEFORE 6.0.0
 				learnedAt = 15,
 				-- #endif
-				-- #if ANYCLASSIC
+				maps = { THE_BARRENS },
 				sym = gather(
 					2449,	-- Earthroot
-					108319	-- Earthroot Stem
+					5056	-- Root Sample
 				),
-				-- #endif
 			}),
 			-- #endif
 			o(2042, {	-- Fadeleaf
 				-- #if BEFORE 6.0.0
 				learnedAt = 160,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					-- #if AFTER CATA
-					FERALAS,
-					THE_CAPE_OF_STRANGLETHORN,
-					WESTERN_PLAGUELANDS,
-					-- #else
-					ALTERAC_MOUNTAINS,
-					ARATHI_HIGHLANDS,
 					DUSTWALLOW_MARSH,
+					HILLSBRAD_FOOTHILLS,
 					STRANGLETHORN_VALE,
-					-- #endif
+					SWAMP_OF_SORROWS,
+					ARATHI_HIGHLANDS,
+					BADLANDS,
+					THE_HINTERLANDS,
+				},
+				sym = gather(3818),	-- Fadeleaf
+				-- #else
+				maps = {
+					FERALAS,
+					STRANGLETHORN_VALE,
+					DUSTWALLOW_MARSH,
+					ARATHI_HIGHLANDS,
+					WESTERN_PLAGUELANDS,
+					SCARLET_MONASTERY,
+					SWAMP_OF_SORROWS,
+					THE_HINTERLANDS,
+					TELDRASSIL,
+					BADLANDS,
 				},
 				sym = gather(
 					3818,	-- Fadeleaf
 					108328	-- Fadeleaf Petal
 				),
+				-- #endif
 			}),
 			o(2866, {	-- Firebloom
 				-- #if BEFORE 6.0.0
 				learnedAt = 205,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					BADLANDS,
 					SEARING_GORGE,
 					TANARIS,
-					-- #if AFTER CATA
-					BURNING_STEPPES,
-					-- #else
 					BLASTED_LANDS,
-					-- #endif
+					BADLANDS,
+				},
+				sym = gather(4625),	-- Firebloom
+				-- #else
+				maps = {
+					SEARING_GORGE,
+					TANARIS,
+					BURNING_STEPPES,
+					BADLANDS,
+					BLASTED_LANDS,
 				},
 				sym = gather(
 					4625,	-- Firebloom
 					108332	-- Firebloom Petal
 				),
+				-- #endif
 			}),
 			o(206085, {	-- Frozen Herb (Hillsbrad Foothills)
 				coord = { 47.0, 26.0, HILLSBRAD_FOOTHILLS },	-- Alterac Mountains
@@ -362,16 +466,12 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				learnedAt = 125,
 				-- #endif
 				timeline = { ADDED_4_0_3 },
-				-- #if AFTER CATA
+				maps = { HILLSBRAD_FOOTHILLS },
 				sym = gather(
 					2450,	-- Briarthorn
-					108320,	-- Briarthorn Bramble
 					2453,	-- Bruiseweed
-					108322,	-- Bruiseweed Stem
-					785,	-- Mageroyal
-					108318	-- Mageroyal Petal
+					785	-- Mageroyal
 				),
-				-- #endif
 			}),
 			o(142144, {	-- Ghost Mushroom
 				coords = {
@@ -390,67 +490,108 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 245,
 				-- #endif
+				-- #if BEFORE CATA
+				maps = {
+					THE_HINTERLANDS,
+					DESOLACE,
+				},
+				sym = gather(8845),	-- Ghost Mushroom
+				-- #else
+				maps = {
+					UNGORO_CRATER,
+					THE_HINTERLANDS,
+					ZANGARMARSH,
+					DESOLACE,
+				},
 				sym = gather(
 					8845,	-- Ghost Mushroom
 					108337	-- Ghost Mushroom Cap
 				),
+				-- #endif
 			}),
 			o(176583, {	-- Golden Sansam
 				-- #if BEFORE 6.0.0
 				learnedAt = 260,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					SILITHUS,
-					UNGORO_CRATER,
-					-- #if AFTER CATA
-					BADLANDS,
-					FELWOOD,
-					SWAMP_OF_SORROWS,
-					-- #else
 					AZSHARA,
-					BURNING_STEPPES,
+					UNGORO_CRATER,
 					EASTERN_PLAGUELANDS,
-					FERALAS,
 					THE_HINTERLANDS,
-					-- #endif
+					BURNING_STEPPES,
+					FERALAS,
+					SILITHUS,
+				},
+				sym = gather(13464),	-- Golden Sansam
+				-- #else
+				maps = {
+					SWAMP_OF_SORROWS,
+					FELWOOD,
+					SILITHUS,
+					HELLFIRE_PENINSULA,
+					ZANGARMARSH,
+					UNGORO_CRATER,
+					BADLANDS,
+					BLASTED_LANDS,
+					NETHERSTORM,
+					AZSHARA,
+					THE_HINTERLANDS,
+					DARKSHORE,
 				},
 				sym = gather(
 					13464,	-- Golden Sansam
 					108340	-- Golden Sansam Leaf
 				),
+				-- #endif
 			}),
 			o(176638, {	-- Golden Sansam (Felwood)
 				-- #if BEFORE 6.0.0
 				learnedAt = 260,
 				-- #endif
-				maps = { FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				-- #if BEFORE CATA
-				sym = gather(13464),	-- Golden Sansam
-				-- #endif
+				maps = { FELWOOD },
+				sym = gather(
+					13464,	-- Golden Sansam
+					11514	-- Fel Creep
+				),
 			}),
 			o(2046, {	-- Goldthorn
 				-- #if BEFORE 6.0.0
 				learnedAt = 170,
 				-- #endif
+				-- #if BEFORE CATA
+				maps = {
+					STRANGLETHORN_VALE,
+					FERALAS,
+					DUSTWALLOW_MARSH,
+					ARATHI_HIGHLANDS,
+					SWAMP_OF_SORROWS,
+					HILLSBRAD_FOOTHILLS,
+					THE_HINTERLANDS,
+					BADLANDS,
+					AZSHARA,
+				},
+				sym = gather(3821),	-- Goldthorn
+				-- #else
 				maps = {
 					ARATHI_HIGHLANDS,
-					DUSTWALLOW_MARSH,
-					FERALAS,
 					THE_HINTERLANDS,
-					-- #if AFTER CATA
-					SOUTHERN_BARRENS,
-					THE_CAPE_OF_STRANGLETHORN,
-					-- #else
-					ALTERAC_MOUNTAINS,
+					DUSTWALLOW_MARSH,
 					STRANGLETHORN_VALE,
+					SOUTHERN_BARRENS,
+					FERALAS,
+					SCARLET_MONASTERY,
+					DESOLACE,
 					SWAMP_OF_SORROWS,
-					-- #endif
+					HILLSBRAD_FOOTHILLS,
+					BADLANDS,
 				},
 				sym = gather(
 					3821,	-- Goldthorn
 					108331	-- Goldthorn Bramble
 				),
+				-- #endif
 			}),
 			o(1628, {	-- Grave Moss
 				coords = {
@@ -463,10 +604,25 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 120,
 				-- #endif
+				-- #if BEFORE CATA
+				maps = {
+					DESOLACE,
+					DUSKWOOD,
+					WETLANDS,
+				},
+				sym = gather(3369),	-- Grave Moss
+				-- #else
+				maps = {
+					DUSKWOOD,
+					SCARLET_MONASTERY,
+					ARATHI_HIGHLANDS,
+					WETLANDS,
+				},
 				sym = gather(
 					3369,	-- Grave Moss
 					108327	-- Grave Moss Leaf
 				),
+				-- #endif
 			}),
 			o(142145, {	-- Gromsblood
 				coords = {
@@ -474,150 +630,229 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					{ 53.5, 46.5, BLASTED_LANDS },
 					{ 50.0, 80.0, DESOLACE },
 				},
-				-- #if AFTER CATA
-				maps = { FELWOOD },
-				-- #endif
 				-- #if BEFORE 6.0.0
 				learnedAt = 250,
 				-- #endif
+				-- #if BEFORE CATA
+				maps = {
+					BLASTED_LANDS,
+					DESOLACE,
+					ASHENVALE,
+				},
+				sym = gather(8846),	-- Gromsblood
+				-- #else
+				maps = {
+					FELWOOD,
+					BLASTED_LANDS,
+					DIRE_MAUL,
+					DESOLACE,
+				},
 				sym = gather(
 					8846,	-- Gromsblood
 					108338	-- Gromsblood Leaf
 				),
+				-- #endif
 			}),
 			o(176637, {	-- Gromsblood (Felwood)
 				-- #if BEFORE 6.0.0
 				learnedAt = 250,
 				-- #endif
-				maps = { FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				-- #if BEFORE CATA
-				sym = gather(8846),	-- Gromsblood
-				-- #endif
+				maps = { FELWOOD },
+				sym = gather(
+					8846,	-- Gromsblood
+					11514	-- Fel Creep
+				),
 			}),
 			o(176588, {	-- Icecap
 				-- #if BEFORE 6.0.0
 				learnedAt = 290,
 				-- #endif
+				-- #if BEFORE CATA
+				maps = { WINTERSPRING },
+				sym = gather(13467),	-- Icecap
+				-- #else
 				maps = { WINTERSPRING },
 				sym = gather(
 					13467,	-- Icecap
 					108343	-- Icecap Petal
 				),
+				-- #endif
 			}),
 			o(2043, {	-- Khadgar's Whisker
 				-- #if BEFORE 6.0.0
 				learnedAt = 185,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
+					STRANGLETHORN_VALE,
+					FERALAS,
+					ARATHI_HIGHLANDS,
+					SWAMP_OF_SORROWS,
+					DUSTWALLOW_MARSH,
+					HILLSBRAD_FOOTHILLS,
+					BADLANDS,
+					AZSHARA,
+					THE_HINTERLANDS,
+				},
+				sym = gather(3358),	-- Khadgar's Whisker
+				-- #else
+				maps = {
+					EASTERN_PLAGUELANDS,
+					WESTERN_PLAGUELANDS,
+					FERALAS,
+					STRANGLETHORN_VALE,
 					ARATHI_HIGHLANDS,
 					DUSTWALLOW_MARSH,
-					FERALAS,
-					-- #if AFTER CATA
-					EASTERN_PLAGUELANDS,
-					SOUTHERN_BARRENS,
-					THE_CAPE_OF_STRANGLETHORN,
 					THE_HINTERLANDS,
-					WESTERN_PLAGUELANDS,
-					-- #else
-					ALTERAC_MOUNTAINS,
-					AZSHARA,
-					BADLANDS,
-					STRANGLETHORN_VALE,
+					DESOLACE,
+					SOUTHERN_BARRENS,
 					SWAMP_OF_SORROWS,
-					-- #endif
 				},
 				sym = gather(
 					3358,	-- Khadgar's Whisker
 					108326	-- Khadgar's Whisker Stem
 				),
+				-- #endif
 			}),
 			o(1624, {	-- Kingsblood
 				-- #if BEFORE 6.0.0
 				learnedAt = 125,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
+					STRANGLETHORN_VALE,
+					WETLANDS,
+					HILLSBRAD_FOOTHILLS,
+					ASHENVALE,
+					STONETALON_MOUNTAINS,
 					ARATHI_HIGHLANDS,
 					DUSKWOOD,
-					WETLANDS,
-					-- #if AFTER CATA
-					FERALAS,
-					NORTHERN_STRANGLETHORN,
-					SOUTHERN_BARRENS,
-					THE_HINTERLANDS,
-					WESTERN_PLAGUELANDS,
-					-- #else
-					ALTERAC_MOUNTAINS,
-					ASHENVALE,
-					BADLANDS,
-					DESOLACE,
-					DUSTWALLOW_MARSH,
-					HILLSBRAD_FOOTHILLS,
-					STONETALON_MOUNTAINS,
-					STRANGLETHORN_VALE,
 					SWAMP_OF_SORROWS,
 					THOUSAND_NEEDLES,
-					-- #endif
+					DUSTWALLOW_MARSH,
+					THE_BARRENS,
+					BADLANDS,
+					DESOLACE,
+				},
+				sym = gather(3356),	-- Kingsblood
+				-- #else
+				maps = {
+					NORTHERN_STRANGLETHORN,
+					WETLANDS,
+					WESTERN_PLAGUELANDS,
+					ARATHI_HIGHLANDS,
+					SOUTHERN_BARRENS,
+					DESOLACE,
+					THE_HINTERLANDS,
+					DUSKWOOD,
+					DUSTWALLOW_MARSH,
+					STRANGLETHORN_VALE,
+					FERALAS,
+					SCARLET_MONASTERY,
+					HILLSBRAD_FOOTHILLS,
+					STONETALON_MOUNTAINS,
+					BADLANDS,
+					SWAMP_OF_SORROWS,
+					NORTHERN_BARRENS,
+					THOUSAND_NEEDLES,
 				},
 				sym = gather(
 					3356,	-- Kingsblood
 					108324	-- Kingsblood Petal
 				),
+				-- #endif
 			}),
 			o(2041, {	-- Liferoot
 				-- #if BEFORE 6.0.0
 				learnedAt = 150,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					ARATHI_HIGHLANDS,
 					DUSTWALLOW_MARSH,
-					THE_HINTERLANDS,
-					WETLANDS,
-					-- #if AFTER CATA
-					EASTERN_PLAGUELANDS,
-					NORTHERN_STRANGLETHORN,
-					SOUTHERN_BARRENS,
-					-- #else
-					ALTERAC_MOUNTAINS,
-					DESOLACE,
-					FERALAS,
-					HILLSBRAD_FOOTHILLS,
 					STRANGLETHORN_VALE,
 					SWAMP_OF_SORROWS,
+					WETLANDS,
+					HILLSBRAD_FOOTHILLS,
+					DESOLACE,
+					ASHENVALE,
+					FERALAS,
+					ARATHI_HIGHLANDS,
+					THE_HINTERLANDS,
+				},
+				sym = gather(3357),	-- Liferoot
+				-- #else
+				maps = {
+					EASTERN_PLAGUELANDS,
 					WESTERN_PLAGUELANDS,
-					-- #endif
+					NORTHERN_STRANGLETHORN,
+					DUSTWALLOW_MARSH,
+					WETLANDS,
+					ARATHI_HIGHLANDS,
+					THOUSAND_NEEDLES,
+					STRANGLETHORN_VALE,
+					THE_HINTERLANDS,
+					SWAMP_OF_SORROWS,
+					ASHENVALE,
+					DESOLACE,
+					SOUTHERN_BARRENS,
+					SCARLET_MONASTERY,
+					FERALAS,
+					NETHERSTORM,
 				},
 				sym = gather(
 					3357,	-- Liferoot
 					108325	-- Liferoot Stem
 				),
+				-- #endif
 			}),
 			o(1620, {	-- Mageroyal
 				-- #if BEFORE 6.0.0
 				learnedAt = 50,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					DARKSHORE,
-					LOCH_MODAN,
 					SILVERPINE_FOREST,
-					TELDRASSIL,
+					LOCH_MODAN,
 					WESTFALL,
-					WETLANDS,
-					-- #if AFTER CATA
-					AZSHARA,
-					HILLSBRAD_FOOTHILLS,
-					NORTHERN_BARRENS,
-					-- #else
-					ASHENVALE,
 					REDRIDGE_MOUNTAINS,
-					-- #endif
+					DARKSHORE,
+					WETLANDS,
+					ASHENVALE,
+					TELDRASSIL,
+					DUSKWOOD,
+					STONETALON_MOUNTAINS,
+					HILLSBRAD_FOOTHILLS,
+					DUROTAR,
 				},
 				sym = gather(
 					785,	-- Mageroyal
-					108318,	-- Mageroyal Petal
-					2452,	-- Swiftthistle
-					108321	-- Swiftthistle Leaf
+					2452	-- Swiftthistle
 				),
+				-- #else
+				maps = {
+					HILLSBRAD_FOOTHILLS,
+					DARKSHORE,
+					SILVERPINE_FOREST,
+					NORTHERN_BARRENS,
+					AZSHARA,
+					LOCH_MODAN,
+					WESTFALL,
+					REDRIDGE_MOUNTAINS,
+					WETLANDS,
+					BLOODMYST_ISLE,
+					STONETALON_MOUNTAINS,
+					GHOSTLANDS,
+					DUSKWOOD,
+					TELDRASSIL,
+					ASHENVALE,
+				},
+				sym = gather(
+					785,	-- Mageroyal
+					2452,	-- Swiftthistle
+					5056	-- Root Sample
+				),
+				-- #endif
 			}),
 			-- #if ANYCLASSIC
 			o(3727, {	-- Mageroyal (The Barrens)
@@ -625,84 +860,102 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 50,
 				-- #endif
-				maps = {
-					-- #if AFTER CATA
-					NORTHERN_BARRENS,
-					-- #else
-					THE_BARRENS
-					-- #endif
-				},
-				-- #if ANYCLASSIC
+				maps = { THE_BARRENS },
 				sym = gather(
 					785,	-- Mageroyal
-					108318,	-- Mageroyal Petal
 					2452,	-- Swiftthistle
-					108321	-- Swiftthistle Leaf
+					5056	-- Root Sample
 				),
-				-- #endif
 			}),
 			-- #endif
 			o(176586, {	-- Mountain Silversage
 				-- #if BEFORE 6.0.0
 				learnedAt = 280,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					-- #if AFTER CATA
-					BLASTED_LANDS,
-					-- #else
-					AZSHARA,
-					BURNING_STEPPES,
-					EASTERN_PLAGUELANDS,
-					-- #endif
-					SILITHUS,
-					UNGORO_CRATER,
 					WINTERSPRING,
+					EASTERN_PLAGUELANDS,
+					AZSHARA,
+					UNGORO_CRATER,
+					BURNING_STEPPES,
+					SILITHUS,
+					WESTERN_PLAGUELANDS,
+				},
+				sym = gather(13465),	-- Mountain Silversage
+				-- #else
+				maps = {
+					WINTERSPRING,
+					HELLFIRE_PENINSULA,
+					UNGORO_CRATER,
+					BLASTED_LANDS,
+					SILITHUS,
+					EASTERN_PLAGUELANDS,
+					FELWOOD,
+					AZSHARA,
 				},
 				sym = gather(
 					13465,	-- Mountain Silversage
 					108341	-- Mountain Silversage Stalk
 				),
+				-- #endif
 			}),
 			o(176640, {	-- Mountain Silversage (Felwood)
 				-- #if BEFORE 6.0.0
 				learnedAt = 280,
 				-- #endif
-				maps = { FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				-- #if BEFORE CATA
-				sym = gather(13465),	-- Mountain Silversage
-				-- #endif
+				maps = { FELWOOD },
+				sym = gather(
+					13465,	-- Mountain Silversage
+					11514	-- Fel Creep
+				),
 			}),
 			o(1618, {	-- Peacebloom
+				-- #if BEFORE CATA
 				maps = {
-					DARKSHORE,
-					DUN_MOROGH,
 					DUROTAR,
-					ELWYNN_FOREST,
-					LOCH_MODAN,
-					MULGORE,
-					-- #if BEFORE CATA
-					SILVERPINE_FOREST,
-					-- #endif
-					TELDRASSIL,
 					TIRISFAL_GLADES,
+					TELDRASSIL,
+					DUN_MOROGH,
+					MULGORE,
+					ELWYNN_FOREST,
+					SILVERPINE_FOREST,
+					LOCH_MODAN,
 					WESTFALL,
+					DARKSHORE,
 				},
 				sym = gather(2447),	-- Peacebloom
+				-- #else
+				maps = {
+					DUROTAR,
+					TELDRASSIL,
+					TIRISFAL_GLADES,
+					AZUREMYST_ISLE,
+					MULGORE,
+					DUN_MOROGH,
+					EVERSONG_WOODS,
+					GILNEAS,
+					ELWYNN_FOREST,
+					BLOODMYST_ISLE,
+					THE_LOST_ISLES,
+					GHOSTLANDS,
+					LOCH_MODAN,
+					WESTFALL,
+					SILVERPINE_FOREST,
+					AZSHARA,
+				},
+				sym = gather(2447),	-- Peacebloom
+				-- #endif
 			}),
 			-- #if ANYCLASSIC
 			o(3724, {	-- Peacebloom (The Barrens)
 				-- Note: This node get replaced by o(1618) at an unknown point between MOP and TWW.
-				maps = {
-					-- #if AFTER CATA
-					NORTHERN_BARRENS,
-					-- #else
-					THE_BARRENS
-					-- #endif
-				},
-				-- #if ANYCLASSIC
-				sym = gather(2447),	-- Peacebloom
-				-- #endif
+				maps = { THE_BARRENS },
+				sym = gather(
+					2447,	-- Peacebloom
+					5056	-- Root Sample
+				),
 			}),
 			-- #endif
 			o(142140, {	-- Purple Lotus
@@ -715,168 +968,245 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					{ 56.95, 85.55, FELWOOD },	-- Morlos'Aran
 				},
 				-- #else
-				maps = {
-					AZSHARA,
-					FERALAS,
-					STRANGLETHORN_VALE,
-					TANARIS,
-					THE_HINTERLANDS,
-				},
 				-- #endif
 				-- #if BEFORE 6.0.0
 				learnedAt = 210,
 				-- #endif
+				-- #if BEFORE CATA
+				maps = {
+					AZSHARA,
+					THE_HINTERLANDS,
+					FERALAS,
+					TANARIS,
+					STRANGLETHORN_VALE,
+					ASHENVALE,
+				},
 				sym = gather(
 					8831,	-- Purple Lotus
-					108333,	-- Purple Lotus Petal
 					8153	-- Wildvine
 				),
+				-- #else
+				maps = { FELWOOD },
+				sym = gather(
+					8831,	-- Purple Lotus
+					8153,	-- Wildvine
+					108333	-- Purple Lotus Petal
+				),
+				-- #endif
 			}),
 			o(1617, {	-- Silverleaf
+				-- #if BEFORE CATA
 				maps = {
-					DARKSHORE,
+					TIRISFAL_GLADES,
+					ELWYNN_FOREST,
+					TELDRASSIL,
+					MULGORE,
 					DUN_MOROGH,
 					DUROTAR,
-					ELWYNN_FOREST,
-					LOCH_MODAN,
-					MULGORE,
 					SILVERPINE_FOREST,
-					TELDRASSIL,
-					TIRISFAL_GLADES,
+					LOCH_MODAN,
 					WESTFALL,
+					DARKSHORE,
 				},
 				sym = gather(765),	-- Silverleaf
+				-- #else
+				maps = {
+					ELWYNN_FOREST,
+					TIRISFAL_GLADES,
+					MULGORE,
+					TELDRASSIL,
+					EVERSONG_WOODS,
+					DUN_MOROGH,
+					AZUREMYST_ISLE,
+					BLOODMYST_ISLE,
+					DUROTAR,
+					GHOSTLANDS,
+					SILVERPINE_FOREST,
+					GILNEAS,
+					LOCH_MODAN,
+					WESTFALL,
+					THE_LOST_ISLES,
+					DARKSHORE,
+				},
+				sym = gather(765),	-- Silverleaf
+				-- #endif
 			}),
 			-- #if ANYCLASSIC
 			o(3725, {	-- Silverleaf (The Barrens)
 				-- Note: This node get replaced by o(1617) at an unknown point between MOP and TWW.
-				maps = {
-					-- #if AFTER CATA
-					NORTHERN_BARRENS,
-					-- #else
-					THE_BARRENS
-					-- #endif
-				},
-				-- #if ANYCLASSIC
-				sym = gather(765),	-- Silverleaf
-				-- #endif
+				maps = { THE_BARRENS },
+				sym = gather(
+					765,	-- Silverleaf
+					5056	-- Root Sample
+				),
 			}),
 			-- #endif
 			o(176587, {	-- Sorrowmoss [CATA+] / Plaguebloom
 				-- #if BEFORE 6.0.0
 				learnedAt = 285,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					-- #if AFTER CATA
-					SWAMP_OF_SORROWS,
-					-- #else
 					EASTERN_PLAGUELANDS,
 					WESTERN_PLAGUELANDS,
-					-- #endif
 				},
+				sym = gather(13466),	-- Sorrowmoss
+				-- #else
+				maps = { SWAMP_OF_SORROWS },
 				sym = gather(
-					13466,	-- Sorrowmoss [CATA+] / Plaguebloom
+					13466,	-- Sorrowmoss
 					108342	-- Sorrowmoss Leaf
 				),
+				-- #endif
 			}),
 			o(176641, {	-- Plaguebloom (Felwood)
 				-- #if BEFORE 6.0.0
 				learnedAt = 285,
 				-- #endif
-				maps = { FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				-- #if BEFORE CATA
-				sym = gather(13466),	-- Sorrowmoss [CATA+] / Plaguebloom
-				-- #endif
+				maps = { FELWOOD },
+				sym = gather(
+					13466,	-- Plaguebloom
+					11514	-- Fel Creep
+				),
 			}),
 			o(2045, {	-- Stranglekelp
 				-- #if BEFORE 6.0.0
 				learnedAt = 85,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					ASHENVALE,
-					DARKSHORE,
-					DUSTWALLOW_MARSH,
-					HILLSBRAD_FOOTHILLS,
-					SILVERPINE_FOREST,
-					SWAMP_OF_SORROWS,
-					THE_HINTERLANDS,
+					STRANGLETHORN_VALE,
 					WESTFALL,
 					WETLANDS,
-					-- #if AFTER CATA
-					NORTHERN_STRANGLETHORN,
-					THE_CAPE_OF_STRANGLETHORN,
-					THOUSAND_NEEDLES,
-					-- #else
-					AZSHARA,
+					HILLSBRAD_FOOTHILLS,
+					ASHENVALE,
+					DARKSHORE,
 					DESOLACE,
-					STRANGLETHORN_VALE,
+					SWAMP_OF_SORROWS,
 					THE_BARRENS,
-					-- #endif
+					THE_HINTERLANDS,
+					SILVERPINE_FOREST,
+					AZSHARA,
+					FERALAS,
+					DUSTWALLOW_MARSH,
+					TANARIS,
+				},
+				sym = gather(3820),	-- Stranglekelp
+				-- #else
+				maps = {
+					THOUSAND_NEEDLES,
+					WESTFALL,
+					WETLANDS,
+					STRANGLETHORN_VALE,
+					WESTERN_PLAGUELANDS,
+					HILLSBRAD_FOOTHILLS,
+					NORTHERN_STRANGLETHORN,
+					THE_HINTERLANDS,
+					SWAMP_OF_SORROWS,
+					BLOODMYST_ISLE,
+					DUSTWALLOW_MARSH,
+					SILVERPINE_FOREST,
+					DARKSHORE,
+					GHOSTLANDS,
 				},
 				sym = gather(
 					3820,	-- Stranglekelp
 					108330	-- Stranglekelp Blade
 				),
+				-- #endif
 			}),
 			o(142142, {	-- Sungrass
 				-- #if BEFORE 6.0.0
 				learnedAt = 230,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					-- #if AFTER CATA
-					BADLANDS,
-					BURNING_STEPPES,
-					SEARING_GORGE,
-					SILITHUS,
-					TANARIS,
-					THOUSAND_NEEDLES,
-					-- #else
-					AZSHARA,
-					BLASTED_LANDS,
 					FERALAS,
+					AZSHARA,
 					THE_HINTERLANDS,
 					UNGORO_CRATER,
 					WESTERN_PLAGUELANDS,
-					-- #endif
 					EASTERN_PLAGUELANDS,
+					BLASTED_LANDS,
+					SILITHUS,
+					BURNING_STEPPES,
+				},
+				sym = gather(8838),	-- Sungrass
+				-- #else
+				maps = {
+					EASTERN_PLAGUELANDS,
+					THOUSAND_NEEDLES,
+					BADLANDS,
+					BURNING_STEPPES,
+					SILITHUS,
+					SEARING_GORGE,
+					TANARIS,
+					UNGORO_CRATER,
+					THE_HINTERLANDS,
+					AZSHARA,
+					FERALAS,
+					WESTERN_PLAGUELANDS,
+					BLASTED_LANDS,
+					DUN_MOROGH,
+					FELWOOD,
 				},
 				sym = gather(
 					8838,	-- Sungrass
 					108335	-- Sungrass Stalk
 				),
+				-- #endif
 			}),
 			o(176636, {	-- Sungrass (Felwood)
 				-- #if BEFORE 6.0.0
 				learnedAt = 230,
 				-- #endif
-				maps = { FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				-- #if BEFORE CATA
-				sym = gather(8838),	-- Sungrass
-				-- #endif
+				maps = { FELWOOD },
+				sym = gather(
+					8838,	-- Sungrass
+					11514	-- Fel Creep
+				),
 			}),
 			o(1623, {	-- Wild Steelbloom
 				-- #if BEFORE 6.0.0
 				learnedAt = 115,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					-- #if AFTER CATA
-					ASHENVALE,
-					DESOLACE,
-					NORTHERN_STRANGLETHORN,
-					-- #else
 					STRANGLETHORN_VALE,
+					STONETALON_MOUNTAINS,
+					ARATHI_HIGHLANDS,
+					WETLANDS,
 					THOUSAND_NEEDLES,
-					-- #endif
+					HILLSBRAD_FOOTHILLS,
+					DUSKWOOD,
+					THE_BARRENS,
+					BADLANDS,
+					DESOLACE,
+					ASHENVALE,
+				},
+				sym = gather(3355),	-- Wild Steelbloom
+				-- #else
+				maps = {
 					ARATHI_HIGHLANDS,
 					STONETALON_MOUNTAINS,
+					NORTHERN_STRANGLETHORN,
+					ASHENVALE,
+					DESOLACE,
 					WETLANDS,
+					DUSKWOOD,
+					THE_HINTERLANDS,
+					HILLSBRAD_FOOTHILLS,
+					STRANGLETHORN_VALE,
+					THOUSAND_NEEDLES,
+					BADLANDS,
 				},
 				sym = gather(
 					3355,	-- Wild Steelbloom
 					108323	-- Wild Steelbloom Petal
 				),
+				-- #endif
 			}),
 		}),
 	}),
@@ -887,20 +1217,28 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 340,
 				-- #endif
-				maps = {
-					AUCHINDOUN_AUCHENAI_CRYPTS,
-					AUCHINDOUN_MANA_TOMBS,
-					AUCHINDOUN_SETHEKK_HALLS,
-					AUCHINDOUN_SHADOW_LABYRINTH,
-					COILFANG_RESERVOIR_SLAVE_PENS,
-					COILFANG_RESERVOIR_STEAMVAULT,
-					COILFANG_RESERVOIR_UNDERBOG,
-				},
+				-- #if BEFORE CATA
 				sym = gather(
 					22790,	-- Ancient Lichen
-					108348,	-- Ancient Lichen Petal
+					22575,	-- Mote of Life
 					22794,	-- Fel Lotus
-					35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+					35229	-- Nether Residue
+				),
+				-- #else
+				sym = gather(
+					22790,	-- Ancient Lichen
+					22575,	-- Mote of Life
+					22794,	-- Fel Lotus
+					108348	-- Ancient Lichen Petal
+				),
+				-- #endif
+			}),
+			o(183046, {	-- Blindweed
+				timeline = { REMOVED_4_0_3 },
+				maps = { ZANGARMARSH },
+				sym = gather(
+					8839,	-- Blindweed
+					24401	-- Unidentified Plant Parts
 				),
 			}),
 			o(181271, {	-- Dreaming Glory
@@ -908,75 +1246,189 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 315,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					BLADES_EDGE_MOUNTAINS,
 					NAGRAND,
+					BLADES_EDGE_MOUNTAINS,
 					NETHERSTORM,
+					TEROKKAR_FOREST,
+					HELLFIRE_PENINSULA,
 					SHADOWMOON_VALLEY,
+				},
+				sym = gather(
+					22786,	-- Dreaming Glory
+					22575,	-- Mote of Life
+					22794	-- Fel Lotus
+				),
+				-- #else
+				maps = {
+					NAGRAND,
+					BLADES_EDGE_MOUNTAINS,
+					TEROKKAR_FOREST,
+					NETHERSTORM,
+					HELLFIRE_PENINSULA,
+					ZANGARMARSH,
+					SHADOWMOON_VALLEY,
+				},
+				sym = gather(
+					22786,	-- Dreaming Glory
+					22575,	-- Mote of Life
+					24401,	-- Unidentified Plant Parts
+					22794,	-- Fel Lotus
+					108345,	-- Dreaming Glory Petal
+					35229	-- Nether Residue
+				),
+				-- #endif
+			}),
+			o(183045, {	-- Dreaming Glory
+				timeline = { REMOVED_4_0_3 },
+				maps = {
+					ZANGARMARSH,
 					TEROKKAR_FOREST,
 				},
 				sym = gather(
 					22786,	-- Dreaming Glory
-					108345,	-- Dreaming Glory Petal
-					22794,	-- Fel Lotus
-					35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+					24401,	-- Unidentified Plant Parts
+					22575,	-- Mote of Life
+					35229,	-- Nether Residue
+					22794	-- Fel Lotus
 				),
 			}),
 			o(181270, {	-- Felweed
 				-- #if BEFORE 6.0.0
 				learnedAt = 300,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					BLADES_EDGE_MOUNTAINS,
 					HELLFIRE_PENINSULA,
 					NAGRAND,
-					NETHERSTORM,
-					SHADOWMOON_VALLEY,
 					TEROKKAR_FOREST,
-					ZANGARMARSH,
+					BLADES_EDGE_MOUNTAINS,
+					SHADOWMOON_VALLEY,
+					NETHERSTORM,
 				},
 				sym = gather(
-					22795,	-- Fel Blossom
-					22794,	-- Fel Lotus
 					22785,	-- Felweed
+					22575,	-- Mote of Life
+					22795,	-- Fel Blossom
+					22794	-- Fel Lotus
+				),
+				-- #else
+				maps = {
+					NAGRAND,
+					HELLFIRE_PENINSULA,
+					ZANGARMARSH,
+					TEROKKAR_FOREST,
+					BLADES_EDGE_MOUNTAINS,
+					SHADOWMOON_VALLEY,
+					NETHERSTORM,
+				},
+				sym = gather(
+					22785,	-- Felweed
+					22575,	-- Mote of Life
+					22795,	-- Fel Blossom
+					24401,	-- Unidentified Plant Parts
+					22794,	-- Fel Lotus
 					108344,	-- Felweed Stalk
-					35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+					35229	-- Nether Residue
+				),
+				-- #endif
+			}),
+			o(183044, {	-- Felweed
+				timeline = { REMOVED_4_0_3 },
+				maps = { ZANGARMARSH },
+				sym = gather(
+					22785,	-- Felweed
+					24401,	-- Unidentified Plant Parts
+					22575,	-- Mote of Life
+					22795,	-- Fel Blossom
+					22794	-- Fel Lotus
 				),
 			}),
 			o(181276, {	-- Flame Cap
 				-- #if BEFORE 6.0.0
 				learnedAt = 335,
 				-- #endif
-				maps = {
-					COILFANG_RESERVOIR_SLAVE_PENS,
-					COILFANG_RESERVOIR_STEAMVAULT,
-					COILFANG_RESERVOIR_UNDERBOG,
-					ZANGARMARSH,
-				},
-				sym = gather(22788),	-- Flame Cap
+				-- #if BEFORE CATA
+				maps = { ZANGARMARSH },
+				sym = gather(
+					22788,	-- Flame Cap
+					22794,	-- Fel Lotus
+					35229	-- Nether Residue
+				),
+				-- #else
+				maps = { ZANGARMARSH },
+				sym = gather(
+					22788,	-- Flame Cap
+					22794	-- Fel Lotus
+				),
+				-- #endif
 			}),
 			o(181281, {	-- Mana Thistle
 				-- #if BEFORE 6.0.0
 				learnedAt = 375,
 				-- #endif
-				maps = { ISLE_OF_QUELDANAS },
+				-- #if BEFORE CATA
+				maps = {
+					TEROKKAR_FOREST,
+					SHADOWMOON_VALLEY,
+					NAGRAND,
+					BLADES_EDGE_MOUNTAINS,
+					NETHERSTORM,
+					ISLE_OF_QUELDANAS,
+				},
 				sym = gather(
-					22794,	-- Fel Lotus
 					22793,	-- Mana Thistle
-					108351,	-- Mana Thistle Leaf
-					35229	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
+					22575,	-- Mote of Life
+					35229,	-- Nether Residue
+					22794	-- Fel Lotus
 				),
+				-- #else
+				maps = {
+					TEROKKAR_FOREST,
+					ISLE_OF_QUELDANAS,
+					SHADOWMOON_VALLEY,
+					NAGRAND,
+					BLADES_EDGE_MOUNTAINS,
+					NETHERSTORM,
+				},
+				sym = gather(
+					22793,	-- Mana Thistle
+					22575,	-- Mote of Life
+					22794,	-- Fel Lotus
+					35229	-- Nether Residue
+				),
+				-- #endif
 			}),
 			o(181279, {	-- Netherbloom
 				-- #if BEFORE 6.0.0
 				learnedAt = 350,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = { NETHERSTORM },
 				sym = gather(
-					22794,	-- Fel Lotus
-					35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
 					22791,	-- Netherbloom
+					22576,	-- Mote of Mana
+					22794	-- Fel Lotus
+				),
+				-- #else
+				maps = { NETHERSTORM },
+				sym = gather(
+					22791,	-- Netherbloom
+					22576,	-- Mote of Mana
+					22794,	-- Fel Lotus
+					35229,	-- Nether Residue
 					108349	-- Netherbloom Leaf
+				),
+				-- #endif
+			}),
+			o(185881, {	-- Netherdust Bush
+				maps = { SHADOWMOON_VALLEY },
+				sym = gather(
+					32468,	-- Netherdust Pollen
+					22576,	-- Mote of Mana
+					22794,	-- Fel Lotus
+					32506	-- Netherwing Egg
 				),
 			}),
 			o(181280, {	-- Nightmare Vine
@@ -991,29 +1443,59 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				learnedAt = 365,
 				-- #endif
 				maps = SHADOWMOON_VALLEY,
+				-- #if BEFORE CATA
+				maps = { SHADOWMOON_VALLEY },
 				sym = gather(
-					22794,	-- Fel Lotus
-					35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
-					22797,	-- Nightmare Seed
 					22792,	-- Nightmare Vine
-					108350	-- Nightmare Vine Stem
+					22797,	-- Nightmare Seed
+					22794,	-- Fel Lotus
+					35229	-- Nether Residue
 				),
+				-- #else
+				maps = {
+					SHADOWMOON_VALLEY,
+					BLADES_EDGE_MOUNTAINS,
+					HELLFIRE_PENINSULA,
+				},
+				sym = gather(
+					22792,	-- Nightmare Vine
+					22794,	-- Fel Lotus
+					108350,	-- Nightmare Vine Stem
+					35229	-- Nether Residue
+				),
+				-- #endif
 			}),
 			o(181275, {	-- Ragveil
 				-- #if BEFORE 6.0.0
 				learnedAt = 325,
 				-- #endif
-				maps = {
-					COILFANG_RESERVOIR_SLAVE_PENS,
-					COILFANG_RESERVOIR_STEAMVAULT,
-					COILFANG_RESERVOIR_UNDERBOG,
-					ZANGARMARSH,
-				},
+				-- #if BEFORE CATA
 				sym = gather(
-					22794,	-- Fel Lotus
-					35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
 					22787,	-- Ragveil
+					22575,	-- Mote of Life
+					22794,	-- Fel Lotus
+					35229	-- Nether Residue
+				),
+				-- #else
+				maps = { ZANGARMARSH },
+				sym = gather(
+					22787,	-- Ragveil
+					24401,	-- Unidentified Plant Parts
+					22575,	-- Mote of Life
+					22794,	-- Fel Lotus
 					108346	-- Ragveil Cap
+				),
+				-- #endif
+			}),
+			o(183043, {	-- Ragveil
+				timeline = { REMOVED_4_0_3 },
+				maps = { ZANGARMARSH },
+				sym = gather(
+					22787,	-- Ragveil
+					24401,	-- Unidentified Plant Parts
+					22575,	-- Mote of Life
+					22794,	-- Fel Lotus
+					35229	-- Nether Residue
 				),
 			}),
 			o(181277, {	-- Terocone
@@ -1027,13 +1509,30 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 325,
 				-- #endif
-				maps = { TEROKKAR_FOREST },
+				-- #if BEFORE CATA
+				maps = {
+					TEROKKAR_FOREST,
+					SHADOWMOON_VALLEY,
+				},
 				sym = gather(
-					22794,	-- Fel Lotus
-					35229,	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
 					22789,	-- Terocone
-					108347	-- Terocone Leaf
+					22575,	-- Mote of Life
+					22794,	-- Fel Lotus
+					35229	-- Nether Residue
 				),
+				-- #else
+				maps = {
+					TEROKKAR_FOREST,
+					SHADOWMOON_VALLEY,
+				},
+				sym = gather(
+					22789,	-- Terocone
+					22575,	-- Mote of Life
+					22794,	-- Fel Lotus
+					108347,	-- Terocone Leaf
+					35229	-- Nether Residue
+				),
+				-- #endif
 			}),
 		}),
 	}),
@@ -1044,22 +1543,107 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 400,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = { SHOLAZAR_BASIN },
 				sym = gather(
 					36903,	-- Adder's Tongue
-					108353,	-- Adder's Tongue Stem
+					37704,	-- Crystallized Life
 					36908	-- Frost Lotus
 				),
+				-- #else
+				maps = {
+					SHOLAZAR_BASIN,
+					ULDUAR,
+					GUNDRAK,
+				},
+				sym = gather(
+					36903,	-- Adder's Tongue
+					37704,	-- Crystallized Life
+					36908,	-- Frost Lotus
+					108353	-- Adder's Tongue Stem
+				),
+				-- #endif
 			}),
 			o(191303, {	-- Firethorn
 				coord = { 70.6, 33.7, BOREAN_TUNDRA },	-- The Southern Geyser Fields
 				-- #if BEFORE 6.0.0
 				learnedAt = 360,
 				-- #endif
+				-- #if BEFORE CATA
+				maps = { BOREAN_TUNDRA },
 				sym = gather(
 					39970,	-- Fire Leaf
-					108359,	-- Fire Leaf Bramble
+					37704,	-- Crystallized Life
 					36908	-- Frost Lotus
+				),
+				-- #else
+				maps = { BOREAN_TUNDRA },
+				sym = gather(
+					39970,	-- Fire Leaf
+					37704,	-- Crystallized Life
+					36908,	-- Frost Lotus
+					108359	-- Fire Leaf Bramble
+				),
+				-- #endif
+			}),
+			o(190176, {	-- Frost Lotus
+				-- #if BEFORE CATA
+				sym = gather(
+					36908,	-- Frost Lotus
+					37921,	-- Deadnettle
+					37704	-- Crystallized Life
+				),
+				-- #else
+				maps = { WINTERGRASP },
+				sym = gather(
+					36908,	-- Frost Lotus
+					37921,	-- Deadnettle
+					37704	-- Crystallized Life
+				),
+				-- #endif
+			}),
+			o(190173, {	-- Frozen Herb
+				-- #if BEFORE CATA
+				maps = { DRAGONBLIGHT },
+				sym = gather(
+					36901,	-- Goldclover
+					36907,	-- Talandra's Rose
+					36904	-- Tiger Lily
+				),
+				-- #else
+				maps = {
+					ZULDRAK,
+					DRAGONBLIGHT,
+					WINTERGRASP,
+					HILLSBRAD_FOOTHILLS,
+					THE_NEXUS,
+				},
+				sym = gather(
+					36901,	-- Goldclover
+					36907,	-- Talandra's Rose
+					36904,	-- Tiger Lily
+					2453,	-- Bruiseweed
+					2450,	-- Briarthorn
+					785	-- Mageroyal
+				),
+				-- #endif
+			}),
+			o(190174, {	-- Frozen Herb
+				sym = gather(
+					36901,	-- Goldclover
+					36904,	-- Tiger Lily
+					36907	-- Talandra's Rose
+				),
+			}),
+			o(190175, {	-- Frozen Herb
+				maps = {
+					ZULDRAK,
+					WINTERGRASP,
+				},
+				sym = gather(
+					36901,	-- Goldclover
+					36907,	-- Talandra's Rose
+					36904	-- Tiger Lily
 				),
 			}),
 			o(189973, {	-- Goldclover
@@ -1071,46 +1655,95 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 350,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					BOREAN_TUNDRA,
-					GRIZZLY_HILLS,
 					HOWLING_FJORD,
+					BOREAN_TUNDRA,
 					SHOLAZAR_BASIN,
+					GRIZZLY_HILLS,
 				},
 				sym = gather(
-					37921,	-- Deadnettle
-					36908,	-- Frost Lotus
 					36901,	-- Goldclover
+					37921,	-- Deadnettle
+					37704,	-- Crystallized Life
+					36908	-- Frost Lotus
+				),
+				-- #else
+				maps = {
+					GRIZZLY_HILLS,
+					HOWLING_FJORD,
+					BOREAN_TUNDRA,
+					SHOLAZAR_BASIN,
+					AZJOL_NERUB,
+					AHNKAHET_THE_OLD_KINGDOM,
+					DRAGONBLIGHT,
+					ULDUAR,
+				},
+				sym = gather(
+					36901,	-- Goldclover
+					37921,	-- Deadnettle
+					37704,	-- Crystallized Life
+					36908,	-- Frost Lotus
 					108352	-- Goldclover Leaf
 				),
+				-- #endif
 			}),
 			o(190172, {	-- Icethorn
 				-- #if BEFORE 6.0.0
 				learnedAt = 435,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					ICECROWN,
 					THE_STORM_PEAKS,
+					ICECROWN,
 				},
 				sym = gather(
-					36908,	-- Frost Lotus
 					36906,	-- Icethorn
+					37704,	-- Crystallized Life
+					36908	-- Frost Lotus
+				),
+				-- #else
+				maps = {
+					THE_STORM_PEAKS,
+					ICECROWN,
+					WINTERGRASP,
+				},
+				sym = gather(
+					36906,	-- Icethorn
+					37704,	-- Crystallized Life
+					36908,	-- Frost Lotus
 					108356	-- Icethorn Bramble
 				),
+				-- #endif
 			}),
 			o(190171, {	-- Lichbloom
 				-- #if BEFORE 6.0.0
 				learnedAt = 425,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					ICECROWN,
 					THE_STORM_PEAKS,
+					ICECROWN,
 				},
 				sym = gather(
-					36908,	-- Frost Lotus
 					36905,	-- Lichbloom
+					37704,	-- Crystallized Life
+					36908	-- Frost Lotus
+				),
+				-- #else
+				maps = {
+					THE_STORM_PEAKS,
+					ICECROWN,
+					WINTERGRASP,
+					ULDUAR,
+				},
+				sym = gather(
+					36905,	-- Lichbloom
+					37704,	-- Crystallized Life
+					36908,	-- Frost Lotus
 					108355	-- Lichbloom Stalk
 				),
+				-- #endif
 			}),
 			o(190170, {	-- Talandra's Rose
 				description = "Found around the lower tiers of Zul'Drak.",
@@ -1118,12 +1751,30 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 385,
 				-- #endif
+				-- #if BEFORE CATA
+				maps = { ZULDRAK },
 				sym = gather(
-					37921,	-- Deadnettle
-					36908,	-- Frost Lotus
 					36907,	-- Talandra's Rose
+					37921,	-- Deadnettle
+					37704,	-- Crystallized Life
+					36908	-- Frost Lotus
+				),
+				-- #else
+				maps = {
+					ZULDRAK,
+					ULDUAR,
+					DRAKTHARON_KEEP,
+					GUNDRAK,
+					AHNKAHET_THE_OLD_KINGDOM,
+				},
+				sym = gather(
+					36907,	-- Talandra's Rose
+					37921,	-- Deadnettle
+					37704,	-- Crystallized Life
+					36908,	-- Frost Lotus
 					108357	-- Talandra's Rose Petal
 				),
+				-- #endif
 			}),
 			o(190169, {	-- Tiger Lily
 				description = "Found around inland waters and waterways.",
@@ -1131,17 +1782,36 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 375,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					GRIZZLY_HILLS,
-					HOWLING_FJORD,
 					SHOLAZAR_BASIN,
+					HOWLING_FJORD,
+					GRIZZLY_HILLS,
+					BOREAN_TUNDRA,
 				},
 				sym = gather(
-					37921,	-- Deadnettle
-					36908,	-- Frost Lotus
 					36904,	-- Tiger Lily
+					37921,	-- Deadnettle
+					37704,	-- Crystallized Life
+					36908	-- Frost Lotus
+				),
+				-- #else
+				maps = {
+					SHOLAZAR_BASIN,
+					GRIZZLY_HILLS,
+					HOWLING_FJORD,
+					BOREAN_TUNDRA,
+					AZJOL_NERUB,
+					AHNKAHET_THE_OLD_KINGDOM,
+				},
+				sym = gather(
+					36904,	-- Tiger Lily
+					37921,	-- Deadnettle
+					37704,	-- Crystallized Life
+					36908,	-- Frost Lotus
 					108354	-- Tiger Lily Petal
 				),
+				-- #endif
 			}),
 		}),
 	}),
@@ -1153,15 +1823,12 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				learnedAt = 425,
 				-- #endif
 				maps = {
-					MOUNT_HYJAL,
 					TOL_BARAD_PENINSULA,
-					VASHJIR_ABYSSAL_DEPTHS,
-					VASHJIR_KELPTHAR_FOREST,
-					VASHJIR_SHIMMERING_EXPANSE,
+					MOUNT_HYJAL,
 				},
 				sym = gather(
 					52985,	-- Azshara's Veil
-					108362,	-- Azshara's Veil Stem
+					52329,	-- Volatile Life
 					63122	-- Lifegiving Seed
 				),
 			}),
@@ -1172,15 +1839,16 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #endif
 				maps = {
 					DEEPHOLM,
-					MOUNT_HYJAL,
-					TOL_BARAD,
-					TOL_BARAD_PENINSULA,
 					TWILIGHT_HIGHLANDS,
+					MOUNT_HYJAL,
 					ULDUM,
+					TOL_BARAD_PENINSULA,
+					TOL_BARAD,
+					DUN_MOROGH,
 				},
 				sym = gather(
 					52983,	-- Cinderbloom
-					108360,	-- Cinderbloom Petal
+					52329,	-- Volatile Life
 					63122	-- Lifegiving Seed
 				),
 			}),
@@ -1191,7 +1859,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				maps = { DEEPHOLM },
 				sym = gather(
 					52986,	-- Heartblossom
-					108363,	-- Heartblossom Petal
+					52329,	-- Volatile Life
 					63122	-- Lifegiving Seed
 				),
 			}),
@@ -1206,14 +1874,11 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 425,
 				-- #endif
-				maps = {
-					MOUNT_HYJAL,
-					VASHJIR_KELPTHAR_FOREST,
-				},
+				maps = { MOUNT_HYJAL },
 				sym = gather(
-					63122,	-- Lifegiving Seed
 					52984,	-- Stormvine
-					108361	-- Stormvine Stalk
+					52329,	-- Volatile Life
+					63122	-- Lifegiving Seed
 				),
 			}),
 			o(202751, {	-- Twilight Jasmine
@@ -1222,9 +1887,9 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #endif
 				maps = { TWILIGHT_HIGHLANDS },
 				sym = gather(
-					63122,	-- Lifegiving Seed
 					52987,	-- Twilight Jasmine
-					108364	-- Twilight Jasmine Petal
+					52329,	-- Volatile Life
+					63122	-- Lifegiving Seed
 				),
 			}),
 			o(202752, {	-- Whiptail
@@ -1238,10 +1903,15 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 500,
 				-- #endif
+				maps = {
+					ULDUM,
+					TOL_BARAD,
+					DUN_MOROGH,
+				},
 				sym = gather(
-					63122,	-- Lifegiving Seed
 					52988,	-- Whiptail
-					108365	-- Whiptail Stem
+					52329,	-- Volatile Life
+					63122	-- Lifegiving Seed
 				),
 			}),
 		}),

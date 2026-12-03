@@ -24,42 +24,90 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 		n(GATHERING_HEADER, {
 			-- Copper
 			o(1731, {	-- Copper Vein
+				-- #if BEFORE CATA
 				maps = {
-					DARKSHORE,
-					DUN_MOROGH,
-					DUROTAR,
-					ELWYNN_FOREST,
-					LOCH_MODAN,
-					MULGORE,
-					SILVERPINE_FOREST,
-					TIRISFAL_GLADES,
-					WESTFALL,
-					-- #if AFTER CATA
-					AZSHARA,
-					NORTHERN_BARRENS,
-					-- #else
 					THE_BARRENS,
-					-- #endif
-					-- #if AFTER TBC
-					AZUREMYST_ISLE,
-					BLOODMYST_ISLE,
-					EVERSONG_WOODS,
-					-- #endif
+					DUN_MOROGH,
+					ELWYNN_FOREST,
+					DUROTAR,
+					LOCH_MODAN,
+					TIRISFAL_GLADES,
+					MULGORE,
+					DARKSHORE,
+					WESTFALL,
+					REDRIDGE_MOUNTAINS,
+					SILVERPINE_FOREST,
+					STONETALON_MOUNTAINS,
+					DUSKWOOD,
+					THOUSAND_NEEDLES,
+					ASHENVALE,
+					HILLSBRAD_FOOTHILLS,
+					WETLANDS,
 				},
-				sym = gather({
+				sym = gather(
 					2770,	-- Copper Ore
 					2835,	-- Rough Stone
-					-- #if BEFORE TBC
-					774,	-- Malachite
 					1210,	-- Shadowgem
 					818,	-- Tigerseye
-					-- #endif
-				}),
+					774	-- Malachite
+				),
+				-- #else
+				maps = {
+					DUROTAR,
+					DARKSHORE,
+					ELWYNN_FOREST,
+					DUN_MOROGH,
+					NORTHERN_BARRENS,
+					WESTFALL,
+					AZSHARA,
+					TIRISFAL_GLADES,
+					GILNEAS,
+					MULGORE,
+					LOCH_MODAN,
+					EVERSONG_WOODS,
+					AZUREMYST_ISLE,
+					REDRIDGE_MOUNTAINS,
+					THE_LOST_ISLES,
+					BLOODMYST_ISLE,
+					GHOSTLANDS,
+					SILVERPINE_FOREST,
+					DUSKWOOD,
+					STONETALON_MOUNTAINS,
+				},
+				sym = gather(
+					2770,	-- Copper Ore
+					2835,	-- Rough Stone
+					774,	-- Malachite
+					1210,	-- Shadowgem
+					818	-- Tigerseye
+				),
+				-- #endif
 			}),
 			-- #if ANYCLASSIC
 			o(2055, {	-- Copper Vein (Redridge Mountains - Rethban Ore)
 			-- Note: This node reportedly was replaced by o(1731) with Cata during retail, but the same is not happening on classic Cata+
 				coord = { 20.7, 27.0, REDRIDGE_MOUNTAINS },	-- Rethban Caverns
+				-- #if BEFORE TBC
+				maps = { REDRIDGE_MOUNTAINS },
+				sym = gather(
+					2770,	-- Copper Ore
+					2835,	-- Rough Stone
+					2798,	-- Rethban Ore
+					774,	-- Malachite
+					1210,	-- Shadowgem
+					818	-- Tigerseye
+				),
+				-- #elseif BEFORE CATA
+				maps = { REDRIDGE_MOUNTAINS },
+				sym = gather(
+					2770,	-- Copper Ore
+					2835,	-- Rough Stone
+					2798,	-- Rethban Ore
+					1210,	-- Shadowgem
+					774,	-- Malachite
+					818	-- Tigerseye
+				),
+				-- #endif
 			}),
 			o(103713, {	-- Copper Vein (The Barrens - Horde only)
 				-- Note: This node get removed at an unknown point between MOP and TWW.
@@ -67,39 +115,86 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				coord = { 47.9, 87.2, THE_BARRENS },	-- Bael Modan Excavation
 				-- #endif
 				races = HORDE_ONLY,
+				maps = { THE_BARRENS },
+				sym = gather(
+					2770,	-- Copper Ore
+					2835,	-- Rough Stone
+					774,	-- Malachite
+					818,	-- Tigerseye
+					1210	-- Shadowgem
+				),
 			}),
 			o(3763, {	-- Copper Vein (The Barrens - Blood Shard)
 				-- Note: This node get replaced by o(1731) at an unknown point between MOP and TWW.
-				maps = {
-					-- #if AFTER CATA
-					NORTHERN_BARRENS,
-					-- #else
-					THE_BARRENS,
-					-- #endif
-				},
+				-- #if BEFORE TBC
+				maps = { THE_BARRENS },
+				sym = gather(
+					2770,	-- Copper Ore
+					2835,	-- Rough Stone
+					5075,	-- Blood Shard
+					1210,	-- Shadowgem
+					774,	-- Malachite
+					818	-- Tigerseye
+				),
+				-- #elseif BEFORE CATA
+				maps = { THE_BARRENS },
+				sym = gather(
+					2770,	-- Copper Ore
+					2835,	-- Rough Stone
+					5075,	-- Blood Shard
+					774,	-- Malachite
+					818,	-- Tigerseye
+					1210	-- Shadowgem
+				),
+				-- #endif
 			}),
 			-- #endif
 			o(181248, {	-- Copper Vein (Ghostlands - Underlight Ore)
 				coord = { 30.0, 50.0, GHOSTLANDS },
 				timeline = { ADDED_2_0_1 },
+				-- #if BEFORE CATA
+				maps = { GHOSTLANDS },
+				sym = gather(
+					2770,	-- Copper Ore
+					2835,	-- Rough Stone
+					22634,	-- Underlight Ore
+					1210	-- Shadowgem
+				),
+				-- #else
+				maps = { GHOSTLANDS },
+				sym = gather(
+					2770,	-- Copper Ore
+					2835,	-- Rough Stone
+					22634,	-- Underlight Ore
+					1210,	-- Shadowgem
+					774,	-- Malachite
+					818	-- Tigerseye
+				),
+				-- #endif
 			}),
 			-- Dark Iron Ore
 			o(165658, {	-- Dark Iron Deposit
 				-- #if BEFORE 6.0.0
 				learnedAt = 230,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					BLACKROCK_DEPTHS,
-					MOLTEN_CORE,
-					-- #if BEFORE CATA
 					BURNING_STEPPES,
 					SEARING_GORGE,
-					-- #endif
 				},
 				sym = gather(
 					11370,	-- Dark Iron Ore
+					9262,	-- Black Vitriol
 					11382	-- Blood of the Mountain
 				),
+				-- #else
+				maps = { MOLTEN_CORE },
+				sym = gather(
+					11370,	-- Dark Iron Ore
+					9262,	-- Black Vitriol
+					11382	-- Blood of the Mountain
+				),
+				-- #endif
 			}),
 			-- ____________________________________________
 			-- Gold
@@ -108,41 +203,67 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 155,
 				-- #endif
-				maps = {
-					ARATHI_HIGHLANDS,
-					BADLANDS,
-					BURNING_STEPPES,
-					DESOLACE,
-					FERALAS,
-					SEARING_GORGE,
-					TANARIS,
-					-- #if AFTER CATA
-					EASTERN_PLAGUELANDS,
-					FERALAS,
-					SOUTHERN_BARRENS,
-					THE_CAPE_OF_STRANGLETHORN,
-					THE_HINTERLANDS,
-					WESTERN_PLAGUELANDS,
-					-- #else
-					ALTERAC_MOUNTAINS,
-					AZSHARA,
-					FELWOOD,
-					STRANGLETHORN_VALE,
-					THOUSAND_NEEDLES,
-					-- #endif
-				},
 				-- #if AFTER CATA
 				coord = { 44.1, 37.2, THOUSAND_NEEDLES },	-- Splithoof Hold cave
 				-- #endif
-				sym = gather({
+				-- #if BEFORE CATA
+				maps = {
+					DESOLACE,
+					ARATHI_HIGHLANDS,
+					STRANGLETHORN_VALE,
+					BADLANDS,
+					HILLSBRAD_FOOTHILLS,
+					THE_HINTERLANDS,
+					TANARIS,
+					THOUSAND_NEEDLES,
+					SWAMP_OF_SORROWS,
+					AZSHARA,
+					SEARING_GORGE,
+					DUSTWALLOW_MARSH,
+					FERALAS,
+					ASHENVALE,
+					DUSKWOOD,
+					BURNING_STEPPES,
+					WESTERN_PLAGUELANDS,
+					STONETALON_MOUNTAINS,
+					SILITHUS,
+					WINTERSPRING,
+					BLASTED_LANDS,
+					WETLANDS,
+					UNGORO_CRATER,
+				},
+				sym = gather(
 					2776,	-- Gold Ore
-					108296,	-- Gold Ore Nugget
-					-- #if BEFORE TBC
-					3864,	-- Citrine
 					1529,	-- Jade
+					3864,	-- Citrine
+					1705	-- Lesser Moonstone
+				),
+				-- #else
+				maps = {
+					THOUSAND_NEEDLES,
+					FERALAS,
+					EASTERN_PLAGUELANDS,
+					BURNING_STEPPES,
+					BADLANDS,
+					FELWOOD,
+					SEARING_GORGE,
+					WESTERN_PLAGUELANDS,
+					DESOLACE,
+					STRANGLETHORN_VALE,
+					ARATHI_HIGHLANDS,
+					SOUTHERN_BARRENS,
+					TANARIS,
+					NORTHERN_STRANGLETHORN,
+					THE_HINTERLANDS,
+				},
+				sym = gather(
+					2776,	-- Gold Ore
 					1705,	-- Lesser Moonstone
-					-- #endif
-				}),
+					1529,	-- Jade
+					3864,	-- Citrine
+					108296	-- Gold Ore Nugget
+				),
+				-- #endif
 			}),
 			-- #if ANYCLASSIC
 			o(150080, {	-- Gold Vein (Blasted Lands - Horde only)
@@ -152,15 +273,49 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 155,
 				-- #endif
 				races = HORDE_ONLY,
+				maps = { BLASTED_LANDS },
+				sym = gather(2776),	-- Gold Ore
 			}),
 			o(181109, {	-- Gold Vein (Felwood)
 				-- Note: This node get replaced by o(1734) at an unknown point between MOP and TWW.
 				-- #if BEFORE 6.0.0
 				learnedAt = 155,
 				-- #endif
+				-- #if BEFORE TBC
 				maps = { FELWOOD },
+				sym = gather(
+					2776,	-- Gold Ore
+					11513,	-- Tainted Vitriol
+					7910,	-- Star Ruby
+					7909	-- Aquamarine
+				),
+				-- #elseif BEFORE CATA
+				maps = { FELWOOD },
+				sym = gather(
+					2776,	-- Gold Ore
+					11513,	-- Tainted Vitriol
+					7910,	-- Star Ruby
+					7909,	-- Aquamarine
+					3864	-- Citrine
+				),
+				-- #else
+				-- #endif
 			}),
 			-- #endif
+			o(180215, {	-- Hakkari Thorium Vein
+				timeline = { REMOVED_4_0_3 },
+				sym = gather(
+					10620,	-- Thorium Ore
+					12365,	-- Dense Stone
+					19774,	-- Souldarite
+					12363,	-- Arcane Crystal
+					7910,	-- Star Ruby
+					12364,	-- Huge Emerald
+					12800,	-- Azerothian Diamond
+					12799,	-- Large Opal
+					12361	-- Blue Sapphire
+				),
+			}),
 			o(73941, {	-- Ooze Covered Gold Vein
 				coords = {
 					{ 76.8, 61.5, FERALAS },	-- The Writhing Deep - west
@@ -170,10 +325,14 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 155,
 				-- #endif
-				sym = gather(
-					2776,	-- Gold Ore
-					108296	-- Gold Ore Nugget
-				),
+				-- #if BEFORE CATA
+				maps = {
+					FERALAS,
+					THOUSAND_NEEDLES,
+				},
+				sym = gather(2776),	-- Gold Ore
+				-- #else
+				-- #endif
 			}),
 			-- ____________________________________________
 			-- Iron
@@ -181,33 +340,59 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 125,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
 					ARATHI_HIGHLANDS,
-					BADLANDS,
 					DESOLACE,
-					-- #if AFTER CATA
-					EASTERN_PLAGUELANDS,
-					FERALAS,
-					SOUTHERN_BARRENS,
-					THE_CAPE_OF_STRANGLETHORN,
-					THE_HINTERLANDS,
-					WESTERN_PLAGUELANDS,
-					-- #else
-					ALTERAC_MOUNTAINS,
 					STRANGLETHORN_VALE,
+					HILLSBRAD_FOOTHILLS,
 					THOUSAND_NEEDLES,
-					-- #endif
+					BADLANDS,
+					ASHENVALE,
+					SWAMP_OF_SORROWS,
+					DUSTWALLOW_MARSH,
+					DUSKWOOD,
+					TANARIS,
+					WETLANDS,
+					FERALAS,
+					STONETALON_MOUNTAINS,
+					THE_HINTERLANDS,
 				},
-				sym = gather({
+				sym = gather(
 					2772,	-- Iron Ore
-					108297,	-- Iron Ore Nugget
 					2838,	-- Heavy Stone
-					-- #if BEFORE TBC
-					3864,	-- Citrine
 					1529,	-- Jade
 					1705,	-- Lesser Moonstone
-					-- #endif
-				}),
+					3864	-- Citrine
+				),
+				-- #else
+				maps = {
+					FERALAS,
+					DESOLACE,
+					ARATHI_HIGHLANDS,
+					EASTERN_PLAGUELANDS,
+					WESTERN_PLAGUELANDS,
+					STRANGLETHORN_VALE,
+					SOUTHERN_BARRENS,
+					THOUSAND_NEEDLES,
+					THE_HINTERLANDS,
+					NORTHERN_STRANGLETHORN,
+					DUSTWALLOW_MARSH,
+					DUSKWOOD,
+					WETLANDS,
+					BADLANDS,
+					TANARIS,
+				},
+				sym = gather(
+					2772,	-- Iron Ore
+					2838,	-- Heavy Stone
+					1529,	-- Jade
+					3864,	-- Citrine
+					1705,	-- Lesser Moonstone
+					108297,	-- Iron Ore Nugget
+					7909	-- Aquamarine
+				),
+				-- #endif
 			}),
 			-- ____________________________________________
 			-- Mithril
@@ -215,34 +400,93 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 175,
 				-- #endif
+				-- #if BEFORE TBC
 				maps = {
-					ARATHI_HIGHLANDS,
-					BADLANDS,
-					BURNING_STEPPES,
-					FERALAS,
-					SEARING_GORGE,
-					TANARIS,
-					-- #if AFTER CATA
-					EASTERN_PLAGUELANDS,
-					THOUSAND_NEEDLES,
-					-- #else
+					THE_HINTERLANDS,
 					AZSHARA,
-					-- #endif
-					-- #if NOT ANYCLASSIC
-					FELWOOD,
-					-- #endif
+					TANARIS,
+					DESOLACE,
+					BADLANDS,
+					SEARING_GORGE,
+					STRANGLETHORN_VALE,
+					FERALAS,
+					ARATHI_HIGHLANDS,
+					BURNING_STEPPES,
+					WESTERN_PLAGUELANDS,
+					HILLSBRAD_FOOTHILLS,
+					SWAMP_OF_SORROWS,
+					WINTERSPRING,
+					SILITHUS,
+					DUSTWALLOW_MARSH,
+					BLASTED_LANDS,
+					UNGORO_CRATER,
+					EASTERN_PLAGUELANDS,
+					STONETALON_MOUNTAINS,
+					THOUSAND_NEEDLES,
 				},
-				sym = gather({
+				sym = gather(
 					3858,	-- Mithril Ore
-					108300,	-- Mithril Ore Nugget
+					7912,	-- Solid Stone
+					3864,	-- Citrine
+					9262,	-- Black Vitriol
+					7909,	-- Aquamarine
+					7910	-- Star Ruby
+				),
+				-- #elseif BEFORE CATA
+				maps = {
+					THE_HINTERLANDS,
+					AZSHARA,
+					TANARIS,
+					DESOLACE,
+					BADLANDS,
+					SEARING_GORGE,
+					STRANGLETHORN_VALE,
+					FERALAS,
+					ARATHI_HIGHLANDS,
+					BURNING_STEPPES,
+					WESTERN_PLAGUELANDS,
+					HILLSBRAD_FOOTHILLS,
+					SWAMP_OF_SORROWS,
+					WINTERSPRING,
+					SILITHUS,
+					DUSTWALLOW_MARSH,
+					BLASTED_LANDS,
+					UNGORO_CRATER,
+					EASTERN_PLAGUELANDS,
+					STONETALON_MOUNTAINS,
+					THOUSAND_NEEDLES,
+				},
+				sym = gather(
+					3858,	-- Mithril Ore
 					7912,	-- Solid Stone
 					9262,	-- Black Vitriol
-					-- #if BEFORE TBC
+					3864,	-- Citrine
 					7909,	-- Aquamarine
+					7910	-- Star Ruby
+				),
+				-- #else
+				maps = {
+					THOUSAND_NEEDLES,
+					BADLANDS,
+					SEARING_GORGE,
+					BURNING_STEPPES,
+					FELWOOD,
+					TANARIS,
+					EASTERN_PLAGUELANDS,
+					THE_HINTERLANDS,
+					ARATHI_HIGHLANDS,
+					DUSTWALLOW_MARSH,
+				},
+				sym = gather(
+					3858,	-- Mithril Ore
+					7912,	-- Solid Stone
 					3864,	-- Citrine
 					7910,	-- Star Ruby
-					-- #endif
-				}),
+					9262,	-- Black Vitriol
+					7909,	-- Aquamarine
+					108300	-- Mithril Ore Nugget
+				),
+				-- #endif
 			}),
 			-- #if ANYCLASSIC
 			o(150079, {	-- Mithril Deposit (Blasted Lands - Horde only)
@@ -252,13 +496,57 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 175,
 				-- #endif
 				races = HORDE_ONLY,
+				-- #if BEFORE TBC
+				maps = { BLASTED_LANDS },
+				sym = gather(
+					3858,	-- Mithril Ore
+					7912,	-- Solid Stone
+					3864,	-- Citrine
+					7067,	-- Elemental Earth
+					7909,	-- Aquamarine
+					9262	-- Black Vitriol
+				),
+				-- #elseif BEFORE CATA
+				maps = { BLASTED_LANDS },
+				sym = gather(
+					3858,	-- Mithril Ore
+					7912,	-- Solid Stone
+					3864,	-- Citrine
+					9262,	-- Black Vitriol
+					7909	-- Aquamarine
+				),
+				-- #endif
 			}),
 			o(176645, {	-- Mithril Deposit (Felwood)
 				-- Note: This node get replaced by o(2040) at an unknown point between MOP and TWW.
 				-- #if BEFORE 6.0.0
 				learnedAt = 175,
 				-- #endif
+				-- #if BEFORE TBC
 				maps = { FELWOOD },
+				sym = gather(
+					3858,	-- Mithril Ore
+					7912,	-- Solid Stone
+					11513,	-- Tainted Vitriol
+					9262,	-- Black Vitriol
+					7909,	-- Aquamarine
+					7910,	-- Star Ruby
+					3864,	-- Citrine
+					7067,	-- Elemental Earth
+					7068	-- Elemental Fire
+				),
+				-- #elseif BEFORE CATA
+				maps = { FELWOOD },
+				sym = gather(
+					3858,	-- Mithril Ore
+					7912,	-- Solid Stone
+					11513,	-- Tainted Vitriol
+					9262,	-- Black Vitriol
+					7909,	-- Aquamarine
+					3864,	-- Citrine
+					7910	-- Star Ruby
+				),
+				-- #endif
 			}),
 			-- #endif
 			o(123310, {	-- Ooze Covered Mithril Deposit
@@ -270,6 +558,42 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 175,
 				-- #endif
+				-- #if BEFORE TBC
+				maps = {
+					FERALAS,
+					THOUSAND_NEEDLES,
+				},
+				sym = gather(
+					3858,	-- Mithril Ore
+					7912,	-- Solid Stone
+					9262,	-- Black Vitriol
+					3864,	-- Citrine
+					7909,	-- Aquamarine
+					7067,	-- Elemental Earth
+					7068	-- Elemental Fire
+				),
+				-- #elseif BEFORE CATA
+				maps = {
+					FERALAS,
+					THOUSAND_NEEDLES,
+				},
+				sym = gather(
+					3858,	-- Mithril Ore
+					7912,	-- Solid Stone
+					3864,	-- Citrine
+					7909,	-- Aquamarine
+					9262	-- Black Vitriol
+				),
+				-- #else
+				maps = {
+					THOUSAND_NEEDLES,
+					FERALAS,
+				},
+				sym = gather(
+					3858,	-- Mithril Ore
+					7912	-- Solid Stone
+				),
+				-- #endif
 			}),
 			-- ____________________________________________
 			-- Obsidian Chunk
@@ -277,33 +601,46 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 305,
 				-- #endif
-				maps = {
-					RUINS_OF_AHNQIRAJ,
-					TEMPLE_OF_AHNQIRAJ,
-					-- #if BEFORE CATA
-					SILITHUS,
-					-- #endif
-				},
+				-- #if BEFORE CATA
+				maps = { SILITHUS },
 				sym = gather(
-					108297,	-- Iron Ore Nugget
-					108294	-- Silver Ore Nugget
+					22202,	-- Small Obsidian Shard
+					22203,	-- Large Obsidian Shard
+					7076,	-- Essence of Earth
+					12800	-- Azerothian Diamond
 				),
+				-- #else
+				sym = gather(
+					22202,	-- Small Obsidian Shard
+					22203,	-- Large Obsidian Shard
+					7076,	-- Essence of Earth
+					12800,	-- Azerothian Diamond
+					12364,	-- Huge Emerald
+					12363	-- Arcane Crystal
+				),
+				-- #endif
 			}),
 			o(181068, {	-- Small Obsidian Chunk
 				-- #if BEFORE 6.0.0
 				learnedAt = 305,
 				-- #endif
-				maps = {
-					RUINS_OF_AHNQIRAJ,
-					TEMPLE_OF_AHNQIRAJ,
-					-- #if BEFORE CATA
-					SILITHUS,
-					-- #endif
-				},
+				-- #if BEFORE CATA
+				maps = { SILITHUS },
 				sym = gather(
-					108297,	-- Iron Ore Nugget
-					108294	-- Silver Ore Nugget
+					22202,	-- Small Obsidian Shard
+					7076,	-- Essence of Earth
+					22203,	-- Large Obsidian Shard
+					12364,	-- Huge Emerald
+					12800	-- Azerothian Diamond
 				),
+				-- #else
+				sym = gather(
+					22202,	-- Small Obsidian Shard
+					22203,	-- Large Obsidian Shard
+					7076,	-- Essence of Earth
+					12800	-- Azerothian Diamond
+				),
+				-- #endif
 			}),
 			-- ____________________________________________
 			-- Silver
@@ -312,48 +649,72 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 75,
 				-- #endif
 				coord = { 66.1, 86.2, THOUSAND_NEEDLES },	-- Sunken Dig Site.
-				sym = gather(
-					2775,	-- Silver Ore
-					108294	-- Silver Ore Nugget
-				),
+				-- #if BEFORE CATA
+				maps = { THOUSAND_NEEDLES },
+				sym = gather(2775),	-- Silver Ore
+				-- #else
+				-- #endif
 			}),
 			o(1733, {	-- Silver Vein
 				-- #if BEFORE 6.0.0
 				learnedAt = 75,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
 					ARATHI_HIGHLANDS,
-					ASHENVALE,
-					BADLANDS,
-					DESOLACE,
-					DUSKWOOD,
-					HILLSBRAD_FOOTHILLS,
-					STONETALON_MOUNTAINS,
-					WETLANDS,
-					-- #if BEFORE CATA
-					ALTERAC_MOUNTAINS,
-					REDRIDGE_MOUNTAINS,
-					STRANGLETHORN_VALE,
 					THOUSAND_NEEDLES,
-					-- #else
-					EASTERN_PLAGUELANDS,
-					FERALAS,
-					NORTHERN_STRANGLETHORN,
-					SOUTHERN_BARRENS,
-					THE_CAPE_OF_STRANGLETHORN,
-					THE_HINTERLANDS,
-					WESTERN_PLAGUELANDS,
-					-- #endif
+					DESOLACE,
+					ASHENVALE,
+					STRANGLETHORN_VALE,
+					HILLSBRAD_FOOTHILLS,
+					THE_BARRENS,
+					DUSKWOOD,
+					REDRIDGE_MOUNTAINS,
+					WETLANDS,
+					LOCH_MODAN,
+					BADLANDS,
+					STONETALON_MOUNTAINS,
+					DUSTWALLOW_MARSH,
+					SILVERPINE_FOREST,
+					DARKSHORE,
+					SWAMP_OF_SORROWS,
+					WESTFALL,
+					TANARIS,
 				},
-				sym = gather({
+				sym = gather(
 					2775,	-- Silver Ore
-					108294,	-- Silver Ore Nugget
-					-- #if BEFORE TBC
-					1705,	-- Lesser Moonstone
 					1206,	-- Moss Agate
 					1210,	-- Shadowgem
-					-- #endif
-				}),
+					1705	-- Lesser Moonstone
+				),
+				-- #else
+				maps = {
+					FERALAS,
+					NORTHERN_STRANGLETHORN,
+					HILLSBRAD_FOOTHILLS,
+					STONETALON_MOUNTAINS,
+					DESOLACE,
+					ARATHI_HIGHLANDS,
+					STRANGLETHORN_VALE,
+					SOUTHERN_BARRENS,
+					DUSKWOOD,
+					WETLANDS,
+					REDRIDGE_MOUNTAINS,
+					THOUSAND_NEEDLES,
+					LOCH_MODAN,
+					THE_HINTERLANDS,
+					BLOODMYST_ISLE,
+					SILVERPINE_FOREST,
+					DUSTWALLOW_MARSH,
+				},
+				sym = gather(
+					2775,	-- Silver Ore
+					1206,	-- Moss Agate
+					1705,	-- Lesser Moonstone
+					1210,	-- Shadowgem
+					108294	-- Silver Ore Nugget
+				),
+				-- #endif
 			}),
 			-- #if ANYCLASSIC
 			o(105569, {	-- Silver Vein (The Barrens/Hillsbrad Foothills - Horde only)
@@ -370,6 +731,27 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 75,
 				-- #endif
 				races = HORDE_ONLY,
+				-- #if BEFORE TBC
+				maps = {
+					HILLSBRAD_FOOTHILLS,
+					THE_BARRENS,
+				},
+				sym = gather(
+					2775,	-- Silver Ore
+					1206,	-- Moss Agate
+					1705,	-- Lesser Moonstone
+					1210	-- Shadowgem
+				),
+				-- #elseif BEFORE CATA
+				maps = {
+					HILLSBRAD_FOOTHILLS,
+					THE_BARRENS,
+				},
+				sym = gather(
+					2775,	-- Silver Ore
+					1206	-- Moss Agate
+				),
+				-- #endif
 			}),
 			-- #endif
 			-- ____________________________________________
@@ -378,102 +760,212 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 275,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = { SILITHUS },
-				sym = gather({
+				sym = gather(
 					10620,	-- Thorium Ore
-					108298,	-- Thorium Ore Nugget
 					12365,	-- Dense Stone
 					12363,	-- Arcane Crystal
-					-- #if BEFORE TBC
-					12800,	-- Azerothian Diamond
 					12361,	-- Blue Sapphire
 					12364,	-- Huge Emerald
-					12799,	-- Large Opal
 					7910,	-- Star Ruby
-					-- #endif
-				}),
+					12800,	-- Azerothian Diamond
+					12799	-- Large Opal
+				),
+				-- #else
+				maps = { SILITHUS },
+				sym = gather(
+					10620,	-- Thorium Ore
+					12365,	-- Dense Stone
+					7910,	-- Star Ruby
+					12361,	-- Blue Sapphire
+					12363,	-- Arcane Crystal
+					12800,	-- Azerothian Diamond
+					12364	-- Huge Emerald
+				),
+				-- #endif
 			}),
 			o(123848, {	-- Ooze Covered Thorium Vein
 				-- #if BEFORE 6.0.0
 				learnedAt = 245,
 				-- #endif
 				coord = { 50.0, 81.2, UNGORO_CRATER },	-- The Slithering Scar
-				sym = gather({
+				-- #if BEFORE TBC
+				maps = {
+					UNGORO_CRATER,
+					FERALAS,
+				},
+				sym = gather(
 					10620,	-- Thorium Ore
-					108298,	-- Thorium Ore Nugget
+					12365,	-- Dense Stone
+					12364,	-- Huge Emerald
+					9262,	-- Black Vitriol
+					12799,	-- Large Opal
+					12361,	-- Blue Sapphire
+					12800,	-- Azerothian Diamond
+					7068	-- Elemental Fire
+				),
+				-- #elseif BEFORE CATA
+				maps = {
+					UNGORO_CRATER,
+					FERALAS,
+				},
+				sym = gather(
+					10620,	-- Thorium Ore
+					12365,	-- Dense Stone
+					12364,	-- Huge Emerald
+					9262,	-- Black Vitriol
+					12361,	-- Blue Sapphire
+					12363,	-- Arcane Crystal
+					12799,	-- Large Opal
+					12800,	-- Azerothian Diamond
+					7910	-- Star Ruby
+				),
+				-- #else
+				maps = {
+					UNGORO_CRATER,
+					FERALAS,
+				},
+				sym = gather(
+					10620,	-- Thorium Ore
 					12365,	-- Dense Stone
 					12363,	-- Arcane Crystal
-					-- #if BEFORE TBC
-					12800,	-- Azerothian Diamond
-					12361,	-- Blue Sapphire
-					12364,	-- Huge Emerald
-					12799,	-- Large Opal
 					7910,	-- Star Ruby
-					-- #endif
-				}),
+					12361,	-- Blue Sapphire
+					9262,	-- Black Vitriol
+					12364,	-- Huge Emerald
+					12800,	-- Azerothian Diamond
+					12799,	-- Large Opal
+					108298	-- Thorium Ore Nugget
+				),
+				-- #endif
 			}),
 			o(175404, {	-- Rich Thorium Vein
 				-- #if BEFORE 6.0.0
 				learnedAt = 275,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					UNGORO_CRATER,
 					WINTERSPRING,
-					-- #if AFTER CATA
-					BLASTED_LANDS,
-					SILITHUS,
-					SWAMP_OF_SORROWS,
-					-- #else
+					EASTERN_PLAGUELANDS,
 					AZSHARA,
 					BURNING_STEPPES,
-					EASTERN_PLAGUELANDS,
-					-- #endif
+					UNGORO_CRATER,
+					WESTERN_PLAGUELANDS,
 				},
-				sym = gather({
+				sym = gather(
 					10620,	-- Thorium Ore
-					108298,	-- Thorium Ore Nugget
 					12365,	-- Dense Stone
 					12363,	-- Arcane Crystal
-					-- #if BEFORE TBC
-					12800,	-- Azerothian Diamond
-					12361,	-- Blue Sapphire
 					12364,	-- Huge Emerald
+					12800,	-- Azerothian Diamond
 					12799,	-- Large Opal
+					12361,	-- Blue Sapphire
+					7910	-- Star Ruby
+				),
+				-- #else
+				maps = {
+					WINTERSPRING,
+					SILITHUS,
+					SWAMP_OF_SORROWS,
+					UNGORO_CRATER,
+					BLASTED_LANDS,
+					EASTERN_PLAGUELANDS,
+					DUN_MOROGH,
+				},
+				sym = gather(
+					10620,	-- Thorium Ore
+					12365,	-- Dense Stone
+					12363,	-- Arcane Crystal
 					7910,	-- Star Ruby
-					-- #endif
-				}),
+					12361,	-- Blue Sapphire
+					12799,	-- Large Opal
+					12800,	-- Azerothian Diamond
+					12364,	-- Huge Emerald
+					9262	-- Black Vitriol
+				),
+				-- #endif
 			}),
 			o(324, {	-- Small Thorium Vein
 				-- #if BEFORE 6.0.0
 				learnedAt = 245,
 				-- #endif
+				-- #if BEFORE TBC
 				maps = {
-					SILITHUS,
 					UNGORO_CRATER,
-					WINTERSPRING,
-					-- #if AFTER CATA
-					BLASTED_LANDS,
-					SWAMP_OF_SORROWS,
-					-- #else
-					AZSHARA,
+					SILITHUS,
 					BURNING_STEPPES,
-					EASTERN_PLAGUELANDS,
+					WINTERSPRING,
 					WESTERN_PLAGUELANDS,
-					-- #endif
+					EASTERN_PLAGUELANDS,
+					BLASTED_LANDS,
+					SEARING_GORGE,
+					THE_HINTERLANDS,
+					TANARIS,
+					FERALAS,
 				},
-				sym = gather({
+				sym = gather(
 					10620,	-- Thorium Ore
-					108298,	-- Thorium Ore Nugget
 					12365,	-- Dense Stone
 					9262,	-- Black Vitriol
-					-- #if BEFORE TBC
-					12800,	-- Azerothian Diamond
-					12361,	-- Blue Sapphire
+					7910,	-- Star Ruby
 					12364,	-- Huge Emerald
 					12799,	-- Large Opal
+					12361,	-- Blue Sapphire
+					12800	-- Azerothian Diamond
+				),
+				-- #elseif BEFORE CATA
+				maps = {
+					UNGORO_CRATER,
+					SILITHUS,
+					BURNING_STEPPES,
+					WINTERSPRING,
+					WESTERN_PLAGUELANDS,
+					EASTERN_PLAGUELANDS,
+					BLASTED_LANDS,
+					SEARING_GORGE,
+					THE_HINTERLANDS,
+					TANARIS,
+					FERALAS,
+				},
+				sym = gather(
+					10620,	-- Thorium Ore
+					12365,	-- Dense Stone
+					9262,	-- Black Vitriol
 					7910,	-- Star Ruby
-					-- #endif
-				}),
+					12364,	-- Huge Emerald
+					12800,	-- Azerothian Diamond
+					12799,	-- Large Opal
+					12361	-- Blue Sapphire
+				),
+				-- #else
+				maps = {
+					WINTERSPRING,
+					SILITHUS,
+					UNGORO_CRATER,
+					SWAMP_OF_SORROWS,
+					BLASTED_LANDS,
+					WESTERN_PLAGUELANDS,
+					EASTERN_PLAGUELANDS,
+					FELWOOD,
+					BURNING_STEPPES,
+					TANARIS,
+					DUN_MOROGH,
+					THE_HINTERLANDS,
+				},
+				sym = gather(
+					10620,	-- Thorium Ore
+					12365,	-- Dense Stone
+					12363,	-- Arcane Crystal
+					9262,	-- Black Vitriol
+					7910,	-- Star Ruby
+					12361,	-- Blue Sapphire
+					12800,	-- Azerothian Diamond
+					12799,	-- Large Opal
+					12364,	-- Huge Emerald
+					108298	-- Thorium Ore Nugget
+				),
+				-- #endif
 			}),
 			-- #if ANYCLASSIC
 			o(150082, {	-- Small Thorium Vein (Blasted Lands - Horde only)
@@ -481,15 +973,69 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 245,
 				-- #endif
-				maps = { BLASTED_LANDS },
 				races = HORDE_ONLY,
+				-- #if BEFORE TBC
+				maps = { BLASTED_LANDS },
+				sym = gather(
+					10620,	-- Thorium Ore
+					12365,	-- Dense Stone
+					7068,	-- Elemental Fire
+					7067,	-- Elemental Earth
+					9262,	-- Black Vitriol
+					12364,	-- Huge Emerald
+					12799,	-- Large Opal
+					12361,	-- Blue Sapphire
+					7910,	-- Star Ruby
+					12800	-- Azerothian Diamond
+				),
+				-- #elseif BEFORE CATA
+				maps = { BLASTED_LANDS },
+				sym = gather(
+					10620,	-- Thorium Ore
+					12365,	-- Dense Stone
+					9262,	-- Black Vitriol
+					12364,	-- Huge Emerald
+					12799,	-- Large Opal
+					12361,	-- Blue Sapphire
+					12800,	-- Azerothian Diamond
+					7910	-- Star Ruby
+				),
+				-- #endif
 			}),
 			o(176643, {	-- Small Thorium Vein (Felwood)
 				-- Note: This node get removed at an unknown point between MOP and TWW.
 				-- #if BEFORE 6.0.0
 				learnedAt = 245,
 				-- #endif
+				-- #if BEFORE TBC
 				maps = { FELWOOD },
+				sym = gather(
+					10620,	-- Thorium Ore
+					12365,	-- Dense Stone
+					11513,	-- Tainted Vitriol
+					9262,	-- Black Vitriol
+					12800,	-- Azerothian Diamond
+					7910,	-- Star Ruby
+					12361,	-- Blue Sapphire
+					12364,	-- Huge Emerald
+					12799,	-- Large Opal
+					7067,	-- Elemental Earth
+					7068	-- Elemental Fire
+				),
+				-- #elseif BEFORE CATA
+				maps = { FELWOOD },
+				sym = gather(
+					10620,	-- Thorium Ore
+					12365,	-- Dense Stone
+					11513,	-- Tainted Vitriol
+					9262,	-- Black Vitriol
+					12364,	-- Huge Emerald
+					12800,	-- Azerothian Diamond
+					7910,	-- Star Ruby
+					12361,	-- Blue Sapphire
+					12799	-- Large Opal
+				),
+				-- #endif
 			}),
 			-- #endif
 			-- ____________________________________________
@@ -498,28 +1044,87 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 65,
 				-- #endif
+				-- #if BEFORE TBC
 				maps = {
 					ASHENVALE,
-					HILLSBRAD_FOOTHILLS,
-					STONETALON_MOUNTAINS,
-					-- #if BEFORE CATA
 					REDRIDGE_MOUNTAINS,
-					THOUSAND_NEEDLES,
-					-- #else
-					NORTHERN_STRANGLETHORN,
-					-- #endif
+					LOCH_MODAN,
+					DUSKWOOD,
 					WETLANDS,
+					HILLSBRAD_FOOTHILLS,
+					THOUSAND_NEEDLES,
+					THE_BARRENS,
+					STONETALON_MOUNTAINS,
+					SILVERPINE_FOREST,
+					DESOLACE,
+					DARKSHORE,
+					WESTFALL,
+					ARATHI_HIGHLANDS,
+					DUSTWALLOW_MARSH,
+					STRANGLETHORN_VALE,
 				},
-				sym = gather({
+				sym = gather(
 					2771,	-- Tin Ore
-					108295,	-- Tin Ore Nugget
 					2836,	-- Coarse Stone
-					-- #if BEFORE TBC
-					1705,	-- Lesser Moonstone
+					1210,	-- Shadowgem
+					1206,	-- Moss Agate
+					1705	-- Lesser Moonstone
+				),
+				-- #elseif BEFORE CATA
+				maps = {
+					ASHENVALE,
+					REDRIDGE_MOUNTAINS,
+					LOCH_MODAN,
+					DUSKWOOD,
+					WETLANDS,
+					HILLSBRAD_FOOTHILLS,
+					THOUSAND_NEEDLES,
+					THE_BARRENS,
+					STONETALON_MOUNTAINS,
+					SILVERPINE_FOREST,
+					DESOLACE,
+					DARKSHORE,
+					WESTFALL,
+					ARATHI_HIGHLANDS,
+					DUSTWALLOW_MARSH,
+					STRANGLETHORN_VALE,
+				},
+				sym = gather(
+					2771,	-- Tin Ore
+					2836,	-- Coarse Stone
 					1206,	-- Moss Agate
 					1210,	-- Shadowgem
-					-- #endif
-				}),
+					1705	-- Lesser Moonstone
+				),
+				-- #else
+				maps = {
+					HILLSBRAD_FOOTHILLS,
+					ASHENVALE,
+					NORTHERN_STRANGLETHORN,
+					STONETALON_MOUNTAINS,
+					REDRIDGE_MOUNTAINS,
+					DUSKWOOD,
+					WETLANDS,
+					LOCH_MODAN,
+					ARATHI_HIGHLANDS,
+					BLOODMYST_ISLE,
+					WESTFALL,
+					THOUSAND_NEEDLES,
+					DUN_MOROGH,
+					SILVERPINE_FOREST,
+					GHOSTLANDS,
+					DARKSHORE,
+					THE_HINTERLANDS,
+				},
+				sym = gather(
+					2771,	-- Tin Ore
+					2836,	-- Coarse Stone
+					1206,	-- Moss Agate
+					1705,	-- Lesser Moonstone
+					1210,	-- Shadowgem
+					1529	-- Jade
+				),
+				-- #endif
 			}),
 			-- #if ANYCLASSIC
 			o(103711, {	-- Tin Vein (The Barrens/Hillsbrad Foothills - Horde only)
@@ -536,6 +1141,31 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 65,
 				-- #endif
 				races = HORDE_ONLY,
+				-- #if BEFORE TBC
+				maps = {
+					HILLSBRAD_FOOTHILLS,
+					THE_BARRENS,
+				},
+				sym = gather(
+					2771,	-- Tin Ore
+					2836,	-- Coarse Stone
+					1705,	-- Lesser Moonstone
+					1210,	-- Shadowgem
+					1206	-- Moss Agate
+				),
+				-- #elseif BEFORE CATA
+				maps = {
+					HILLSBRAD_FOOTHILLS,
+					THE_BARRENS,
+				},
+				sym = gather(
+					2771,	-- Tin Ore
+					2836,	-- Coarse Stone
+					1705,	-- Lesser Moonstone
+					1206,	-- Moss Agate
+					1210	-- Shadowgem
+				),
+				-- #endif
 			}),
 			o(2054, {	-- Tin Vein (Redridge Mountains - Rethban Ore)
 				-- Note: This node get replaced by o(1732) at an unknown point between MOP and TWW.
@@ -543,19 +1173,54 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 65,
 				-- #endif
+				-- #if BEFORE TBC
+				maps = { REDRIDGE_MOUNTAINS },
+				sym = gather(
+					2771,	-- Tin Ore
+					2836,	-- Coarse Stone
+					2798,	-- Rethban Ore
+					1206,	-- Moss Agate
+					1210,	-- Shadowgem
+					1705	-- Lesser Moonstone
+				),
+				-- #elseif BEFORE CATA
+				maps = { REDRIDGE_MOUNTAINS },
+				sym = gather(
+					2771,	-- Tin Ore
+					2836,	-- Coarse Stone
+					2798,	-- Rethban Ore
+					1206,	-- Moss Agate
+					1705,	-- Lesser Moonstone
+					1210	-- Shadowgem
+				),
+				-- #endif
 			}),
 			o(3764, {	-- Tin Vein (The Barrens - Blood Shard)
 				-- Note: This node get replaced by o(1732) at an unknown point between MOP and TWW.
 				-- #if BEFORE 6.0.0
 				learnedAt = 65,
 				-- #endif
-				maps = {
-					-- #if AFTER CATA
-					NORTHERN_BARRENS,
-					-- #else
-					THE_BARRENS,
-					-- #endif
-				},
+				-- #if BEFORE TBC
+				maps = { THE_BARRENS },
+				sym = gather(
+					2771,	-- Tin Ore
+					2836,	-- Coarse Stone
+					5075,	-- Blood Shard
+					1705,	-- Lesser Moonstone
+					1210,	-- Shadowgem
+					1206	-- Moss Agate
+				),
+				-- #elseif BEFORE CATA
+				maps = { THE_BARRENS },
+				sym = gather(
+					2771,	-- Tin Ore
+					2836,	-- Coarse Stone
+					5075,	-- Blood Shard
+					1705,	-- Lesser Moonstone
+					1206,	-- Moss Agate
+					1210	-- Shadowgem
+				),
+				-- #endif
 			}),
 			-- #endif
 			o(181249, {	-- Tin Vein (Ghostlands - Underlight Ore)
@@ -563,6 +1228,24 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				timeline = { ADDED_2_0_1 },
 				-- #if BEFORE 6.0.0
 				learnedAt = 65,
+				-- #endif
+				-- #if BEFORE CATA
+				maps = { GHOSTLANDS },
+				sym = gather(
+					2771,	-- Tin Ore
+					2836,	-- Coarse Stone
+					22634	-- Underlight Ore
+				),
+				-- #else
+				maps = { GHOSTLANDS },
+				sym = gather(
+					2771,	-- Tin Ore
+					2836,	-- Coarse Stone
+					22634,	-- Underlight Ore
+					1206,	-- Moss Agate
+					1705,	-- Lesser Moonstone
+					1210	-- Shadowgem
+				),
 				-- #endif
 			}),
 			-- ____________________________________________
@@ -578,44 +1261,86 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 230,
 				-- #endif
-				maps = { SILITHUS },
+				-- #if BEFORE CATA
+				maps = {
+					SILITHUS,
+					FERALAS,
+					UNGORO_CRATER,
+				},
 				sym = gather(
 					7911,	-- Truesilver Ore
-					108299	-- Truesilver Ore Nugget
+					3864,	-- Citrine
+					7909,	-- Aquamarine
+					7910	-- Star Ruby
 				),
+				-- #else
+				maps = {
+					UNGORO_CRATER,
+					SILITHUS,
+				},
+				sym = gather(
+					7911,	-- Truesilver Ore
+					7910,	-- Star Ruby
+					3864,	-- Citrine
+					7909	-- Aquamarine
+				),
+				-- #endif
 			}),
 			o(2047, {	-- Truesilver Deposit
 				-- #if BEFORE 6.0.0
 				learnedAt = 230,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					BADLANDS,
+					THE_HINTERLANDS,
+					WINTERSPRING,
+					AZSHARA,
 					BURNING_STEPPES,
 					EASTERN_PLAGUELANDS,
-					FERALAS,
-					SEARING_GORGE,
 					TANARIS,
 					UNGORO_CRATER,
-					WINTERSPRING,
-					-- #if AFTER CATA
-					BLASTED_LANDS,
-					FELWOOD,
+					SEARING_GORGE,
+					WESTERN_PLAGUELANDS,
 					SILITHUS,
+					DESOLACE,
+					BADLANDS,
+					FERALAS,
+					STRANGLETHORN_VALE,
+					BLASTED_LANDS,
+					ARATHI_HIGHLANDS,
+					HILLSBRAD_FOOTHILLS,
+					DUSTWALLOW_MARSH,
 					SWAMP_OF_SORROWS,
-					THOUSAND_NEEDLES,
-					-- #else
-					AZSHARA,
-					-- #endif
 				},
-				sym = gather({
+				sym = gather(
 					7911,	-- Truesilver Ore
-					108299,	-- Truesilver Ore Nugget
-					-- #if BEFORE TBC
 					7909,	-- Aquamarine
 					3864,	-- Citrine
+					7910	-- Star Ruby
+				),
+				-- #else
+				maps = {
+					WINTERSPRING,
+					THOUSAND_NEEDLES,
+					BURNING_STEPPES,
+					BADLANDS,
+					FELWOOD,
+					SEARING_GORGE,
+					SILITHUS,
+					SWAMP_OF_SORROWS,
+					BLASTED_LANDS,
+					EASTERN_PLAGUELANDS,
+					TANARIS,
+					UNGORO_CRATER,
+				},
+				sym = gather(
+					7911,	-- Truesilver Ore
+					7909,	-- Aquamarine
 					7910,	-- Star Ruby
-					-- #endif
-				}),
+					3864,	-- Citrine
+					108299	-- Truesilver Ore Nugget
+				),
+				-- #endif
 			}),
 			-- #if ANYCLASSIC
 			o(150081, {	-- Truesilver Deposit (Blasted Lands - Horde only)
@@ -625,13 +1350,37 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 230,
 				-- #endif
 				races = HORDE_ONLY,
+				maps = { BLASTED_LANDS },
+				sym = gather(7911),	-- Truesilver Ore
 			}),
 			o(181108, {	-- Truesilver Deposit (Felwood)
 				-- Note: This node get replaced by o(2047) at an unknown point between MOP and TWW.
 				-- #if BEFORE 6.0.0
 				learnedAt = 230,
 				-- #endif
+				-- #if BEFORE TBC
 				maps = { FELWOOD },
+				sym = gather(
+					7911,	-- Truesilver Ore
+					11513,	-- Tainted Vitriol
+					7909,	-- Aquamarine
+					3864,	-- Citrine
+					7910,	-- Star Ruby
+					7067,	-- Elemental Earth
+					7068	-- Elemental Fire
+				),
+				-- #elseif BEFORE CATA
+				maps = { FELWOOD },
+				sym = gather(
+					7911,	-- Truesilver Ore
+					11513,	-- Tainted Vitriol
+					7909,	-- Aquamarine
+					3864,	-- Citrine
+					7910	-- Star Ruby
+				),
+				-- #else
+				maps = { THE_HINTERLANDS },
+				-- #endif
 			}),
 			-- #endif
 		}),
@@ -643,92 +1392,257 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 325,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
 					BLADES_EDGE_MOUNTAINS,
-					ISLE_OF_QUELDANAS,
 					NAGRAND,
 					NETHERSTORM,
 					SHADOWMOON_VALLEY,
 					TEROKKAR_FOREST,
 					ZANGARMARSH,
+					ISLE_OF_QUELDANAS,
 				},
 				sym = gather(
 					23425,	-- Adamantite Ore
-					108302,	-- Adamantite Ore Nugget
+					22573,	-- Mote of Earth
 					23427	-- Eternium Ore
 				),
+				-- #else
+				maps = {
+					NAGRAND,
+					BLADES_EDGE_MOUNTAINS,
+					NETHERSTORM,
+					SHADOWMOON_VALLEY,
+					TEROKKAR_FOREST,
+					ZANGARMARSH,
+					ISLE_OF_QUELDANAS,
+				},
+				sym = gather(
+					23425,	-- Adamantite Ore
+					22573,	-- Mote of Earth
+					23427,	-- Eternium Ore
+					108302,	-- Adamantite Ore Nugget
+					35229,	-- Nether Residue
+					21929,	-- Flame Spessarite
+					23117,	-- Azure Moonstone
+					23107,	-- Shadow Draenite
+					23077,	-- Blood Garnet
+					23079,	-- Deep Peridot
+					23112	-- Golden Draenite
+				),
+				-- #endif
 			}),
 			o(181555, {	-- Fel Iron Deposit
 				-- #if BEFORE 6.0.0
 				learnedAt = 300,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					BLADES_EDGE_MOUNTAINS,
 					HELLFIRE_PENINSULA,
+					ZANGARMARSH,
+					SHADOWMOON_VALLEY,
+					BLADES_EDGE_MOUNTAINS,
+					TEROKKAR_FOREST,
 					NAGRAND,
 					NETHERSTORM,
-					SHADOWMOON_VALLEY,
-					TEROKKAR_FOREST,
-					ZANGARMARSH,
 				},
 				sym = gather(
 					23424,	-- Fel Iron Ore
-					108301	-- Fel Iron Ore Nugget
+					22574,	-- Mote of Fire
+					22573,	-- Mote of Earth
+					23427	-- Eternium Ore
 				),
+				-- #else
+				maps = {
+					HELLFIRE_PENINSULA,
+					ZANGARMARSH,
+					NAGRAND,
+					SHADOWMOON_VALLEY,
+					BLADES_EDGE_MOUNTAINS,
+					TEROKKAR_FOREST,
+					NETHERSTORM,
+				},
+				sym = gather(
+					23424,	-- Fel Iron Ore
+					22574,	-- Mote of Fire
+					22573,	-- Mote of Earth
+					23427,	-- Eternium Ore
+					108301,	-- Fel Iron Ore Nugget
+					35229	-- Nether Residue
+				),
+				-- #endif
 			}),
 			o(181557, {	-- Khorium Vein
 				-- #if BEFORE 6.0.0
 				learnedAt = 350,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					AUCHINDOUN_AUCHENAI_CRYPTS,
-					AUCHINDOUN_MANA_TOMBS,
-					AUCHINDOUN_SETHEKK_HALLS,
-					AUCHINDOUN_SHADOW_LABYRINTH,
-					BLADES_EDGE_MOUNTAINS,
-					COILFANG_RESERVOIR_SLAVE_PENS,
-					COILFANG_RESERVOIR_STEAMVAULT,
-					COILFANG_RESERVOIR_UNDERBOG,
-					ISLE_OF_QUELDANAS,
+					HELLFIRE_PENINSULA,
 					NAGRAND,
-					NETHERSTORM,
-					SHADOWMOON_VALLEY,
-					TEROKKAR_FOREST,
-				},
-				sym = gather(
-					23427,	-- Eternium Ore
-					23426,	-- Khorium Ore
-					108304	-- Khorium Ore Nugget
-				),
-			}),
-			o(181569, {	-- Rich Adamantite Deposit
-				-- #if BEFORE 6.0.0
-				learnedAt = 350,
-				-- #endif
-				maps = {
 					BLADES_EDGE_MOUNTAINS,
-					ISLE_OF_QUELDANAS,
-					NAGRAND,
 					NETHERSTORM,
 					SHADOWMOON_VALLEY,
 					TEROKKAR_FOREST,
 					ZANGARMARSH,
 				},
 				sym = gather(
+					23426,	-- Khorium Ore
+					22573,	-- Mote of Earth
+					22574,	-- Mote of Fire
+					23427,	-- Eternium Ore
+					23079,	-- Deep Peridot
+					21929,	-- Flame Spessarite
+					23112,	-- Golden Draenite
+					23077,	-- Blood Garnet
+					23107,	-- Shadow Draenite
+					23117,	-- Azure Moonstone
+					23436,	-- Living Ruby
+					23438,	-- Star of Elune
+					23440,	-- Dawnstone
+					23441,	-- Nightseye
+					23437,	-- Talasite
+					23439	-- Noble Topaz
+				),
+				-- #else
+				maps = {
+					NAGRAND,
+					BLADES_EDGE_MOUNTAINS,
+					NETHERSTORM,
+					SHADOWMOON_VALLEY,
+					TEROKKAR_FOREST,
+					ISLE_OF_QUELDANAS,
+				},
+				sym = gather(
+					22573,	-- Mote of Earth
+					23426,	-- Khorium Ore
+					22574,	-- Mote of Fire
+					23427,	-- Eternium Ore
+					23079,	-- Deep Peridot
+					23077,	-- Blood Garnet
+					21929,	-- Flame Spessarite
+					23112,	-- Golden Draenite
+					23107,	-- Shadow Draenite
+					23117,	-- Azure Moonstone
+					23439,	-- Noble Topaz
+					108304,	-- Khorium Ore Nugget
+					23436,	-- Living Ruby
+					23440,	-- Dawnstone
+					23437,	-- Talasite
+					23438,	-- Star of Elune
+					23441,	-- Nightseye
+					35229	-- Nether Residue
+				),
+				-- #endif
+			}),
+			o(185877, {	-- Nethercite Deposit
+				-- #if BEFORE CATA
+				maps = { SHADOWMOON_VALLEY },
+				sym = gather(
+					32464,	-- Nethercite Ore
+					22573,	-- Mote of Earth
+					22574,	-- Mote of Fire
+					32506,	-- Netherwing Egg
+					23427,	-- Eternium Ore
+					21929,	-- Flame Spessarite
+					23077,	-- Blood Garnet
+					23117	-- Azure Moonstone
+				),
+				-- #else
+				maps = { SHADOWMOON_VALLEY },
+				sym = gather(
+					32464,	-- Nethercite Ore
+					22574,	-- Mote of Fire
+					22573,	-- Mote of Earth
+					23427,	-- Eternium Ore
+					23079,	-- Deep Peridot
+					21929,	-- Flame Spessarite
+					23117,	-- Azure Moonstone
+					23077,	-- Blood Garnet
+					23112,	-- Golden Draenite
+					23107,	-- Shadow Draenite
+					32506,	-- Netherwing Egg
+					23437	-- Talasite
+				),
+				-- #endif
+			}),
+			o(181569, {	-- Rich Adamantite Deposit
+				-- #if BEFORE 6.0.0
+				learnedAt = 350,
+				-- #endif
+				-- #if BEFORE CATA
+				maps = {
+					NETHERSTORM,
+					SHADOWMOON_VALLEY,
+					BLADES_EDGE_MOUNTAINS,
+					TEROKKAR_FOREST,
+					ISLE_OF_QUELDANAS,
+				},
+				sym = gather(
 					23425,	-- Adamantite Ore
-					108302,	-- Adamantite Ore Nugget
+					22573,	-- Mote of Earth
 					23427	-- Eternium Ore
 				),
+				-- #else
+				maps = {
+					NAGRAND,
+					NETHERSTORM,
+					SHADOWMOON_VALLEY,
+					ISLE_OF_QUELDANAS,
+					BLADES_EDGE_MOUNTAINS,
+					TEROKKAR_FOREST,
+				},
+				sym = gather(
+					23425,	-- Adamantite Ore
+					22573,	-- Mote of Earth
+					23427,	-- Eternium Ore
+					23079,	-- Deep Peridot
+					23112,	-- Golden Draenite
+					35229,	-- Nether Residue
+					21929,	-- Flame Spessarite
+					23077,	-- Blood Garnet
+					23107,	-- Shadow Draenite
+					23117,	-- Azure Moonstone
+					108302,	-- Adamantite Ore Nugget
+					23439,	-- Noble Topaz
+					23436,	-- Living Ruby
+					23440,	-- Dawnstone
+					23441,	-- Nightseye
+					23437	-- Talasite
+				),
+				-- #endif
 			}),
 			o(181570, {	-- Rich Adamantite Deposit (Another ID for deposits exclusive to Nagrand.)
 				-- #if BEFORE 6.0.0
 				learnedAt = 350,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = { NAGRAND },
 				sym = gather(
 					23425,	-- Adamantite Ore
-					23427	-- Eternium Ore
+					22573,	-- Mote of Earth
+					23427,	-- Eternium Ore
+					35229	-- Nether Residue
 				),
+				-- #else
+				maps = { NAGRAND },
+				sym = gather(
+					23425,	-- Adamantite Ore
+					22573,	-- Mote of Earth
+					23427,	-- Eternium Ore
+					108302,	-- Adamantite Ore Nugget
+					23438,	-- Star of Elune
+					23436,	-- Living Ruby
+					21929,	-- Flame Spessarite
+					23079,	-- Deep Peridot
+					23107,	-- Shadow Draenite
+					23117,	-- Azure Moonstone
+					23112,	-- Golden Draenite
+					23077,	-- Blood Garnet
+					23441,	-- Nightseye
+					35229	-- Nether Residue
+				),
+				-- #endif
 			}),
 		}),
 	}),
@@ -739,72 +1653,259 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 350,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
+					HOWLING_FJORD,
+					ZULDRAK,
 					BOREAN_TUNDRA,
 					DRAGONBLIGHT,
 					GRIZZLY_HILLS,
-					HOWLING_FJORD,
-					ZULDRAK,
 				},
 				sym = gather(
 					36909,	-- Cobalt Ore
+					37701,	-- Crystallized Earth
+					37705,	-- Crystallized Water
+					36932	-- Dark Jade
+				),
+				-- #else
+				maps = {
+					ZULDRAK,
+					HOWLING_FJORD,
+					BOREAN_TUNDRA,
+					DRAGONBLIGHT,
+					GRIZZLY_HILLS,
+					UTGARDE_KEEP,
+					THE_STORM_PEAKS,
+					CRYSTALSONG_FOREST,
+				},
+				sym = gather(
+					36909,	-- Cobalt Ore
+					37705,	-- Crystallized Water
+					37701,	-- Crystallized Earth
 					108305	-- Cobalt Ore Nugget
 				),
+				-- #endif
+			}),
+			o(195036, {	-- Pure Saronite Deposit
+				-- #if BEFORE CATA
+				sym = gather(
+					36912,	-- Saronite Ore
+					35624,	-- Eternal Earth
+					35627,	-- Eternal Shadow
+					36924,	-- Sky Sapphire
+					36927,	-- Twilight Opal
+					36921,	-- Autumn's Glow
+					36918,	-- Scarlet Ruby
+					36930,	-- Monarch Topaz
+					36933,	-- Forest Emerald
+					36923,	-- Chalcedony
+					36932,	-- Dark Jade
+					36926,	-- Shadow Crystal
+					36917,	-- Bloodstone
+					36929,	-- Huge Citrine
+					36920	-- Sun Crystal
+				),
+				-- #else
+				maps = { ULDUAR },
+				sym = gather(
+					36912,	-- Saronite Ore
+					35627,	-- Eternal Shadow
+					35624,	-- Eternal Earth
+					36930,	-- Monarch Topaz
+					36921,	-- Autumn's Glow
+					36923,	-- Chalcedony
+					36924,	-- Sky Sapphire
+					36927,	-- Twilight Opal
+					36932,	-- Dark Jade
+					36933,	-- Forest Emerald
+					36918,	-- Scarlet Ruby
+					36926,	-- Shadow Crystal
+					36929,	-- Huge Citrine
+					36917,	-- Bloodstone
+					36920	-- Sun Crystal
+				),
+				-- #endif
 			}),
 			o(189979, {	-- Rich Cobalt Deposit
 				-- #if BEFORE 6.0.0
 				learnedAt = 375,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					BOREAN_TUNDRA,
 					DRAGONBLIGHT,
-					GRIZZLY_HILLS,
-					HOWLING_FJORD,
 					ZULDRAK,
+					GRIZZLY_HILLS,
+					BOREAN_TUNDRA,
 				},
 				sym = gather(
 					36909,	-- Cobalt Ore
-					108305	-- Cobalt Ore Nugget
+					37701,	-- Crystallized Earth
+					37705,	-- Crystallized Water
+					36929,	-- Huge Citrine
+					36932,	-- Dark Jade
+					36926,	-- Shadow Crystal
+					36920,	-- Sun Crystal
+					36923,	-- Chalcedony
+					36917,	-- Bloodstone
+					36918,	-- Scarlet Ruby
+					36933,	-- Forest Emerald
+					36924,	-- Sky Sapphire
+					36927,	-- Twilight Opal
+					36921	-- Autumn's Glow
 				),
+				-- #else
+				maps = {
+					ZULDRAK,
+					HOWLING_FJORD,
+					BOREAN_TUNDRA,
+					DRAGONBLIGHT,
+					GRIZZLY_HILLS,
+					THE_STORM_PEAKS,
+				},
+				sym = gather(
+					36909,	-- Cobalt Ore
+					37705,	-- Crystallized Water
+					37701,	-- Crystallized Earth
+					36929,	-- Huge Citrine
+					36932,	-- Dark Jade
+					36926,	-- Shadow Crystal
+					36917,	-- Bloodstone
+					36920,	-- Sun Crystal
+					36923,	-- Chalcedony
+					108305,	-- Cobalt Ore Nugget
+					36921,	-- Autumn's Glow
+					36924,	-- Sky Sapphire
+					36927,	-- Twilight Opal
+					36918,	-- Scarlet Ruby
+					36930,	-- Monarch Topaz
+					36933	-- Forest Emerald
+				),
+				-- #endif
 			}),
 			o(189981, {	-- Rich Saronite Deposit
 				-- #if BEFORE 6.0.0
 				learnedAt = 425,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					DRAGONBLIGHT,
+					ICECROWN,
+					WINTERGRASP,
+					THE_STORM_PEAKS,
+					SHOLAZAR_BASIN,
+				},
+				sym = gather(
+					36912,	-- Saronite Ore
+					37701,	-- Crystallized Earth
+					37703,	-- Crystallized Shadow
+					36917,	-- Bloodstone
+					36929,	-- Huge Citrine
+					36932,	-- Dark Jade
+					36923,	-- Chalcedony
+					36920,	-- Sun Crystal
+					36926,	-- Shadow Crystal
+					36918,	-- Scarlet Ruby
+					36930,	-- Monarch Topaz
+					36924,	-- Sky Sapphire
+					36933,	-- Forest Emerald
+					36921,	-- Autumn's Glow
+					36927	-- Twilight Opal
+				),
+				-- #else
+				maps = {
 					ICECROWN,
 					SHOLAZAR_BASIN,
 					THE_STORM_PEAKS,
 					WINTERGRASP,
+					DRAGONBLIGHT,
 				},
 				sym = gather(
 					36912,	-- Saronite Ore
+					37703,	-- Crystallized Shadow
+					37701,	-- Crystallized Earth
+					36932,	-- Dark Jade
+					36923,	-- Chalcedony
+					36929,	-- Huge Citrine
+					36917,	-- Bloodstone
+					36920,	-- Sun Crystal
+					36926,	-- Shadow Crystal
+					36924,	-- Sky Sapphire
+					36927,	-- Twilight Opal
+					36918,	-- Scarlet Ruby
+					36921,	-- Autumn's Glow
+					36930,	-- Monarch Topaz
+					36933,	-- Forest Emerald
 					108306	-- Saronite Ore Nugget
 				),
+				-- #endif
 			}),
 			o(189980, {	-- Saronite Deposit
 				-- #if BEFORE 6.0.0
 				learnedAt = 400,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					DRAGONBLIGHT,
 					ICECROWN,
 					SHOLAZAR_BASIN,
 					THE_STORM_PEAKS,
 					WINTERGRASP,
+					CRYSTALSONG_FOREST,
 				},
 				sym = gather(
 					36912,	-- Saronite Ore
-					108306	-- Saronite Ore Nugget
+					37701,	-- Crystallized Earth
+					37703	-- Crystallized Shadow
 				),
+				-- #else
+				maps = {
+					ICECROWN,
+					SHOLAZAR_BASIN,
+					THE_STORM_PEAKS,
+					WINTERGRASP,
+					ZULDRAK,
+					DRAGONBLIGHT,
+				},
+				sym = gather(
+					36912,	-- Saronite Ore
+					37703,	-- Crystallized Shadow
+					37701,	-- Crystallized Earth
+					108306,	-- Saronite Ore Nugget
+					36929,	-- Huge Citrine
+					36932,	-- Dark Jade
+					36923	-- Chalcedony
+				),
+				-- #endif
 			}),
 			o(191133, {	-- Titanium Vein
 				-- #if BEFORE 6.0.0
 				learnedAt = 450,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					DRAGONBLIGHT,
+					ICECROWN,
+					WINTERGRASP,
+					THE_STORM_PEAKS,
+				},
+				sym = gather(
+					36910,	-- Titanium Ore
+					37700,	-- Crystallized Air
+					37701,	-- Crystallized Earth
+					37702,	-- Crystallized Fire
+					37705,	-- Crystallized Water
+					36926,	-- Shadow Crystal
+					36917,	-- Bloodstone
+					36923,	-- Chalcedony
+					36929,	-- Huge Citrine
+					36920,	-- Sun Crystal
+					36932,	-- Dark Jade
+					36927,	-- Twilight Opal
+					36924,	-- Sky Sapphire
+					36930,	-- Monarch Topaz
+					36921,	-- Autumn's Glow
+					36933,	-- Forest Emerald
+					36918	-- Scarlet Ruby
+				),
+				-- #else
+				maps = {
 					ICECROWN,
 					SHOLAZAR_BASIN,
 					THE_STORM_PEAKS,
@@ -812,8 +1913,25 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				},
 				sym = gather(
 					36910,	-- Titanium Ore
+					37705,	-- Crystallized Water
+					37700,	-- Crystallized Air
+					37701,	-- Crystallized Earth
+					37702,	-- Crystallized Fire
+					36932,	-- Dark Jade
+					36923,	-- Chalcedony
+					36929,	-- Huge Citrine
+					36917,	-- Bloodstone
+					36920,	-- Sun Crystal
+					36926,	-- Shadow Crystal
+					36927,	-- Twilight Opal
+					36918,	-- Scarlet Ruby
+					36933,	-- Forest Emerald
+					36930,	-- Monarch Topaz
+					36924,	-- Sky Sapphire
+					36921,	-- Autumn's Glow
 					108391	-- Titanium Ore Nugget
 				),
+				-- #endif
 			}),
 		}),
 	}),
@@ -825,18 +1943,25 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 475,
 				-- #endif
 				maps = {
-					TOL_BARAD,
-					TOL_BARAD_PENINSULA,
+					DEEPHOLM,
 					TWILIGHT_HIGHLANDS,
 					ULDUM,
+					TOL_BARAD_PENINSULA,
+					TOL_BARAD,
 				},
-				sym = gather({
+				sym = gather(
 					52185,	-- Elementium Ore
-					108308,	-- Elementium Ore Nugget
-					-- #if NOT ANYCLASSIC
-					67282,	-- Elementium Geode (PET!)
-					-- #endif
-				}),
+					52325,	-- Volatile Fire
+					52327,	-- Volatile Earth
+					52326,	-- Volatile Water
+					52328,	-- Volatile Air
+					52177,	-- Carnelian
+					52179,	-- Alicite
+					52180,	-- Nightstone
+					52181,	-- Hessonite
+					52182,	-- Jasper
+					52178	-- Zephyrite
+				),
 			}),
 			o(202736, {	-- Obsidium Deposit
 				-- #if BEFORE 6.0.0
@@ -845,13 +1970,18 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				maps = {
 					DEEPHOLM,
 					MOUNT_HYJAL,
-					VASHJIR_ABYSSAL_DEPTHS,
-					VASHJIR_KELPTHAR_FOREST,
-					VASHJIR_SHIMMERING_EXPANSE,
+					DUN_MOROGH,
 				},
 				sym = gather(
 					53038,	-- Obsidium Ore
-					108307	-- Obsidium Ore Nugget
+					52327,	-- Volatile Earth
+					52328,	-- Volatile Air
+					52182,	-- Jasper
+					52180,	-- Nightstone
+					52181,	-- Hessonite
+					52177,	-- Carnelian
+					52178,	-- Zephyrite
+					52179	-- Alicite
 				),
 			}),
 			o(202737, {	-- Pyrite Deposit
@@ -864,7 +1994,14 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				},
 				sym = gather(
 					52183,	-- Pyrite Ore
-					108309	-- Pyrite Ore Nugget
+					52325,	-- Volatile Fire
+					52328,	-- Volatile Air
+					52180,	-- Nightstone
+					52178,	-- Zephyrite
+					52177,	-- Carnelian
+					52182,	-- Jasper
+					52179,	-- Alicite
+					52181	-- Hessonite
 				),
 			}),
 			o(202741, {	-- Rich Elementium Vein
@@ -872,33 +2009,41 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 500,
 				-- #endif
 				maps = {
-					TOL_BARAD,
-					TOL_BARAD_PENINSULA,
+					DEEPHOLM,
 					TWILIGHT_HIGHLANDS,
 					ULDUM,
+					TOL_BARAD_PENINSULA,
+					TOL_BARAD,
 				},
-				sym = gather({
+				sym = gather(
 					52185,	-- Elementium Ore
-					108308,	-- Elementium Ore Nugget
-					-- #if NOT ANYCLASSIC
-					67282,	-- Elementium Geode (PET!)
-					-- #endif
-				}),
+					52325,	-- Volatile Fire
+					52327,	-- Volatile Earth
+					52326,	-- Volatile Water
+					52328,	-- Volatile Air
+					52182,	-- Jasper
+					52179,	-- Alicite
+					52181,	-- Hessonite
+					52177,	-- Carnelian
+					52178,	-- Zephyrite
+					52180	-- Nightstone
+				),
 			}),
 			o(202739, {	-- Rich Obsidium Deposit
 				-- #if BEFORE 6.0.0
 				learnedAt = 450,
 				-- #endif
-				maps = {
-					DEEPHOLM,
-					MOUNT_HYJAL,
-					VASHJIR_ABYSSAL_DEPTHS,
-					VASHJIR_KELPTHAR_FOREST,
-					VASHJIR_SHIMMERING_EXPANSE,
-				},
+				maps = { DEEPHOLM },
 				sym = gather(
 					53038,	-- Obsidium Ore
-					108307	-- Obsidium Ore Nugget
+					52327,	-- Volatile Earth
+					52328,	-- Volatile Air
+					52181,	-- Hessonite
+					52179,	-- Alicite
+					52177,	-- Carnelian
+					52180,	-- Nightstone
+					52182,	-- Jasper
+					52178	-- Zephyrite
 				),
 			}),
 			o(202740, {	-- Rich Pyrite Deposit
@@ -906,12 +2051,19 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 525,
 				-- #endif
 				maps = {
-					TOL_BARAD,
 					TOL_BARAD_PENINSULA,
+					TOL_BARAD,
 				},
 				sym = gather(
 					52183,	-- Pyrite Ore
-					108309	-- Pyrite Ore Nugget
+					52325,	-- Volatile Fire
+					52328,	-- Volatile Air
+					52181,	-- Hessonite
+					52177,	-- Carnelian
+					52180,	-- Nightstone
+					52178,	-- Zephyrite
+					52179,	-- Alicite
+					52182	-- Jasper
 				),
 			}),
 		}),
