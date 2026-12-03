@@ -1481,19 +1481,6 @@ root(ROOTS.Craftables, {
 				i(3355),	-- Wild Steelbloom
 				i(8153),	-- Wildvine
 			}),
-			filter(MISC, {
-				i(11020, {	-- Evergreen Pouch
-					cost = {
-						{ "i", 11018, 2 },	-- Un'Goro Soil
-						{ "i", 11022, 1 },	-- Packet of Tharlendris Seeds
-					},
-					groups = {
-						i(11024, {	-- Evergreen Herb Casing
-							i(11040),	-- Morrowgrain
-						}),
-					},
-				}),
-			}),
 		},
 	}),
 	prof(LEATHERWORKING, {

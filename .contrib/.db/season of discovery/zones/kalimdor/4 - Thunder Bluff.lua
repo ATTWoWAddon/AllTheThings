@@ -268,6 +268,18 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				coord = { 78.4, 28.4, THUNDER_BLUFF },
 				races = HORDE_ONLY,
 				lvl = 47,
+				groups = {
+					i(11022, {	-- Packet of Tharlendris Seeds
+						i(11020, {	-- Evergreen Pouch
+							cost = { { "i", 11018, 2 } },	-- 2x Un'Goro Soil
+							groups = {
+								i(11024, {	-- Evergreen Herb Casing
+									i(11040),	-- Morrowgrain
+								}),
+							},
+						}),
+					}),
+				},
 			}),
 			q(3786, {	-- Morrowgrain Research (2/2)
 				sourceQuest = 3782,	-- Morrowgrain Research (1/2)

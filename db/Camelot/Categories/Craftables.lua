@@ -1203,15 +1203,12 @@ i(8838,{providers={{"o",180164}}}),
 i(2452),
 i(3355),
 i(8153)}}),
+i(268415,{description="Gathered from Peacebloom and Silverleaf.",spellID=1282398}),
+i(268416,{description="Gathered from Briarthorn, Bruiseweed, Mageroyal and Stranglekelp.",spellID=1282736}),
 flt(50,{
-i(11020,{b=1,cost={{"i",11022,1},{"i",11018,2}},spellID=13399,g={
-i(11024,{b=1,g={
-i(11040)}})}}),
 i(279964,{f=55,spellID=1307248}),
 i(279962,{f=55,spellID=1307251}),
-i(279947,{f=55,spellID=1307387})}),
-i(268415,{description="Gathered from Peacebloom and Silverleaf.",spellID=1282398}),
-i(268416,{description="Gathered from Briarthorn, Bruiseweed, Mageroyal and Stranglekelp.",spellID=1282736})}}),
+i(279947,{f=55,spellID=1307387})})}}),
 prof(165,{awp=16001,g={
 prof(10656,{description="These items can only be crafted by Leatherworkers who have completed the associated quest.",g={
 flt(6,{
