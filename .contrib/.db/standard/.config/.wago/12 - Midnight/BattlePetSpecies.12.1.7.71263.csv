@@ -23,7 +23,6 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "This dark-feathered bird of prey is often seen as a harbinger of doom amongst the druids of Teldrassil.","|cFFFFD200Vendor: |rShylenai|n|cFFFFD200Zone: |rTeldrassil|n|cFFFFD200Cost: |r50|TINTERFACE\MONEYFRAME\UI-SILVERICON.BLP:0|t",67,7555,10706,132150,2,2,2,6,7,0
 "Night elf children are given an owl feather on their first birthday as a token of good luck.","|cFFFFD200Vendor: |rShylenai|n|cFFFFD200Zone: |rTeldrassil|n|cFFFFD200Cost: |r50|TINTERFACE\MONEYFRAME\UI-SILVERICON.BLP:0|t",68,7553,10707,132150,2,2,2,6,7,0
 "Winterspring's furbolg prize the brilliant white feathers of these majestic creatures for ritual purposes.","|cFFFFD200Pet Battle: |rWinterspring|n|cFFFFD200Season: |rWinter",69,7554,0,132150,2,26,4,6,7,0
-"Gurky is a born performer, though she remains elusive, making public appearances only on the rarest of occasions.","|cFFFFD200Promotion:|r EU Fansite Promotion|n",121,16069,27241,656557,0,16466,7,6,7,0
 "A complex system of burrows protects the prairie dog from its neighbors' massive hooves.","|cFFFFD200Vendor: |rHalpa, Naleen|n|cFFFFD200Zone: |rMulgore|n|cFFFFD200Cost: |r50|TINTERFACE\MONEYFRAME\UI-SILVERICON.BLP:0|t",70,14421,10709,2126349,4,2,2,6,7,0
 "If you go chasing snowshoe rabbits, you know you're going to fall.","|cFFFFD200Vendor: |rYarlyn Amberstill|n|cFFFFD200Zone: |rDun Morogh|n|cFFFFD200Cost: |r20|TINTERFACE\MONEYFRAME\UI-SILVERICON.BLP:0|t",72,7560,10711,132762,4,2,2,6,7,0
 "A favored companion of Kirin Tor magi, this reptile makes one wonder whether it's truly a snake or something else altogether.","|cFFFFD200Vendor: |rBreanni|n|cFFFFD200Zone: |rDalaran|n|cFFFFD200Cost: |r50|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t",74,7561,10713,136040,7,2,2,6,7,0
@@ -51,6 +50,7 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "Would rather not spend any more time inside a wrapped holiday gift box.","|cFFFFD200World Event:|r Feast of Winter Veil",118,15706,26529,133706,4,2,6,6,7,0
 "These off-season allies work tirelessly to prepare for the Feast of Winter Veil, and would appreciate not being disturbed the rest of the year.","|cFFFFD200World Event:|r Feast of Winter Veil",119,15698,26533,133204,0,131074,6,39,7,0
 "During the majestic Winter Veil celebration, these faithful companions spread joy throughout the land. The rest of the year, they are busy.","|cFFFFD200World Event:|r Feast of Winter Veil",120,15705,26541,133202,0,131074,6,39,7,0
+"Gurky is a born performer, though she remains elusive, making public appearances only on the rarest of occasions.","|cFFFFD200Promotion:|r EU Fansite Promotion|n",121,16069,27241,656557,0,16466,7,6,7,0
 "The power of love can be a dangerous thing, especially when wielded by an airborne, ill-tempered goblin.","|cFFFFD200World Event:|r Love is in the Air|n|cFFFFD200Vendor: |rLovely Merchant|n|cFFFFD200Cost: |r40|TINTERFACE\ICONS\INV_ValentinesCard01:0|t|n",122,16085,27570,132382,0,2,6,6,7,0
 "This cub shares many traits with its relatives, but it's in a league of its own with its singing ability.","|cFFFFD200Promotion:|r iCoke",124,16456,28505,132498,7,16466,7,6,7,0
 "Slow and steady wins the race.","|cFFFFD200World Event:|r Children's Week",125,16547,28738,656341,8,2,6,6,7,0
@@ -76,7 +76,6 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "Lucky squeals when he's angry or when he's eating. Either way, you don't want to bother him.","|cFFFFD200Promotion:|r World Wide Invitational 2007|n",155,23198,40405,133858,4,16466,7,6,7,0
 "Although loath to part with Bananas, Landro realized it would be safer if the pet was far from Booty Bay when his father, King Mukla, discovered he was missing.","|cFFFFD200Trading Card Game:|r Through the Dark Portal",156,23234,40549,133980,7,2,8,6,7,0
 "He's slightly evil but extremely narcoleptic. Keep him away from critters!","|cFFFFD200World Event:|r Children's Week",157,23231,40613,294482,5,131074,6,6,7,0
-,,890,66145,0,463491,7,48,-1,6,7,0
 "The sin'dorei use hawkstriders as mounts, but this little one was deemed unfit after being diagnosed with numerous anxiety disorders.","|cFFFFD200World Event:|r Children's Week",158,23258,40614,294475,4,2,6,6,7,0
 "Domesticated elekks are trained as mounts by the draenei people. In the wild they are hunted for their ivory tusks.","|cFFFFD200World Event:|r Children's Week",159,23266,40634,656598,4,2,6,6,7,0
 "Stinker uses his aroma to repel predators and attract cats. He's much more successful with the former than the latter.","|cFFFFD200Achievement: |rShop Smart, Shop Pet...Smart|n|cFFFFD200Category: |rPet Battles",160,23274,40990,132599,4,82,5,6,7,0
@@ -183,7 +182,6 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "When guilds have accumulated enough wealth, brave soldiers are often called to bear their standards.","|cFFFFD200Vendor: |rGuild Vendor|n|cFFFFD200Zone:|r Stormwind, Orgrimmar|n|cFFFFD200Cost: |r500|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t|n|cFFFFD200Cooldown: |r4 hrs",282,49587,92397,413585,0,147607,2,42,7,0
 "Wealthy guilds draw the attention of soldiers willing to carry their standards into battle.","|cFFFFD200Vendor: |rGuild Vendor|n|cFFFFD200Zone:|r Stormwind, Orgrimmar|n|cFFFFD200Cost: |r500|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t|n|cFFFFD200Cooldown: |r4 hrs",283,49590,92398,413585,0,147607,2,42,7,0
 "Always 'ready to play,' Landro's Lil' XT is almost indistinguishable from the original. Prone to tantrums and narcolepsy.","|cFFFFD200Trading Card Game: |rWorldbreaker|n",285,50468,93624,254104,9,131074,8,36,7,0
-,,891,66154,0,132242,7,48,-1,6,7,0
 "The grubs of the Plaguelands are a side effect of necromantic corruption and the massive number of corpses there. Mr. Grubbs is from a particularly acrobatic breed.","|cFFFFD200World Drop:|r Eastern Plaguelands (requires Fiona's Lucky Charm)",286,50586,93739,648918,7,2,0,6,7,0
 "After swarming around open lava pits during the day, these strange insects emit a fiery glow at night.","|cFFFFD200Quest:|r SEVEN! YUP!, Not Fireflies, Flameflies|n|cFFFFD200Zone:|r Burning Steppes|n",287,51632,93813,237146,2,18,1,6,7,0
 "You'll find him in his shell, exactly where a snail has to be!","|cFFFFD200World Event:|r Children's Week",289,51635,93817,134434,4,2,6,6,7,0
@@ -211,7 +209,6 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "Previous owners of the crate have reported the disappearance of other pets from their collection.","|cFFFFD200World Event:|r Hallow's End",321,54128,100684,132762,3,131090,6,33,7,0
 "Most squirrels hoard acorns for sustenance. Nuts, on the other hand, hoards acorns to stock its supply of ammunition.","|cFFFFD200Achievement: |rPetting Zoo|n|cFFFFD200Category: |rPet Battles",323,54227,100970,133944,4,82,5,6,7,0
 "One of the rarest creatures, this kaliri is set apart from others by its brilliant plumage and the lengths hunters will go to capture them.","|cFFFFD200Achievement: |rMenagerie|n|cFFFFD200Category: |rPet Battles",325,54374,101424,132926,2,82,5,6,7,0
-,,892,66155,0,132368,4,48,-1,6,7,0
 "You might think this fish out of water would be a weak opponent... until you see the intensity that lies within its protective bubble.","|cFFFFD200Trading Card Game:|r Throne of the Tides",328,54383,101493,133920,8,2,8,6,7,0
 "When you're confronting Murkablo or any of the Prime Murlocs, possession of a soulstone is strongly advised.","|cFFFFD200Promotion:|r BlizzCon 2011",329,54438,101606,528288,0,82,7,6,7,0
 "The monkeys of Azeroth are infamous tricksters, and these beloved companions of the Darkmoon Faire have taken that innate cunning to a whole new level.","|cFFFFD200Vendor: |rLhara|n|cFFFFD200Zone: |rDarkmoon Island|n|cFFFFD200Cost: |r90|TINTERFACE\ICONS\inv_misc_ticket_darkmoon_01:0|t |n",330,54491,101733,132159,7,2,2,6,7,0
@@ -264,7 +261,6 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "Thought by many to be nothing more than the subject of children's nursery rhymes, the long-tailed mole is very much real.","|cFFFFD200Pet Battle: |rDun Morogh, Northern Stranglethorn, The Cape of Stranglethorn, Un'Goro Crater",404,61317,0,134324,4,26,4,6,7,0
 "Stranglethorn's Gurubashi trolls often capture these powerful beasts to keep as pets... or to cook as meals.","|cFFFFD200Pet Battle: |rNorthern Stranglethorn, Tanaan Jungle, The Cape of Stranglethorn, Un'Goro Crater",405,61318,0,132211,7,26,4,6,7,0
 "A hardy insect that can dwell in just about any climate, the beetle is known to thrive on battlefields after the fighting has ended.","|cFFFFD200Pet Battle: |rBadlands, Eastern Plaguelands, Felwood, Northern Stranglethorn, Silithus, The Cape of Stranglethorn, Un'Goro Crater, The Waking Shores, The Azure Span, Thaldraszus",406,61319,0,237144,4,26,4,6,7,0
-,,893,66156,0,132368,7,48,-1,6,7,0
 "This vicious species weaves elaborate webs throughout the dense jungles of Stranglethorn Vale.","|cFFFFD200Pet Battle: |rHighmountain, Northern Stranglethorn, Shadowmoon Valley, The Cape of Stranglethorn",407,61320,0,132196,7,26,4,6,7,0
 "If a female lizard does not lay her clutch in a well camouflaged area, her eggs will likely be devoured by Lashtail Raptors.","|cFFFFD200Pet Battle: |rNorthern Stranglethorn, The Cape of Stranglethorn",408,61321,0,463491,7,26,4,33,7,0
 "Parrots can't get enough of the fresh fish the Bloodscalp trolls eat. They're less interested in dry flatbreads.","|cFFFFD200Pet Battle: |rNorthern Stranglethorn",409,61322,0,136036,2,26,4,6,7,0
@@ -287,8 +283,6 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "These blisteringly hot spiders camouflage themselves by blending in with oozing magma.","|cFFFFD200Pet Battle: |rSearing Gorge",428,61425,0,132196,7,26,4,6,7,0
 "Beetles in the Burning Steppes roll magma into tiny balls and eat them once they cool off.","|cFFFFD200Pet Battle: |rBurning Steppes",429,61386,0,237144,4,26,4,6,7,0
 "Tiny, autonomous machines created by the Titans to clean and maintain their mighty edifices.","|cFFFFD200Pet Battle: |rBadlands, Gorgrond, Tanaris",430,61438,0,237144,4,26,4,6,7,0
-,,894,66329,0,236193,2,48,-1,6,7,0
-,,895,66330,0,442735,4,48,-1,6,7,0
 "Wildhammer dwarves train young gryphons by sending them out to hunt rattlesnakes in the Twilight Highlands.","|cFFFFD200Pet Battle: |rBadlands, Tanaris, Twilight Highlands",431,61439,0,132211,7,26,4,6,7,0
 "Less venomous but more aggressive than other breeds of scorpion.","|cFFFFD200Pet Battle: |rBadlands, Tanaris, Terokkar Forest",432,61440,0,132195,7,24,4,6,7,0
 "The coloration of the spiky lizard allows it to blend in seamlessly with the desert sands of Silithus.","|cFFFFD200Pet Battle: |rBadlands, Silithus",433,61441,0,463491,7,26,4,33,7,0
@@ -319,8 +313,6 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "This new arrival to Azeroth was spawned a short time ago. It seeks to thrive while awaiting its next phase of evolution.","|cFFFFD200Pet Battle: |rGhostlands",461,62022,0,651538,7,26,4,6,7,0
 "[DEBUG] This pet comes from the magical Test Land where it frolics all day in fields of structs.","|cFFFFD200Vendor: |rQuartermaster Brazie|n|cFFFFD200Zone: |rTol Barad Peninsula|n|cFFFFD200Faction: |rBaradin's Wardens - Honored",462,62035,89472,464160,2,32,2,6,7,0
 "The souls of slain crabs seek vengeance against the murlocs who ate them.","|cFFFFD200Pet Battle: |rGhostlands",463,62034,0,133275,3,26,4,6,7,0
-,,896,66331,0,132186,8,48,-1,6,7,0
-,,897,66333,0,132196,7,48,-1,6,7,0
 "You can easily locate moths if you wear expensive garments near Ammen Vale. They can't resist the delicious taste of high fashion.","|cFFFFD200Pet Battle: |rAzuremyst Isle",464,62050,0,236193,2,26,4,6,7,0
 "These voracious carnivores first arrived on Azeroth aboard the draenei's dimensional fortress, the Exodar.","|cFFFFD200Pet Battle: |rBloodmyst Isle",465,62051,0,132194,7,26,4,6,7,0
 "The children of Orgrimmar frequently capture these lizards as pets.  The adults of Orgrimmar frequently step on them.","|cFFFFD200Pet Battle: |rDurotar, Orgrimmar",466,62114,0,463491,7,26,4,33,7,0
@@ -351,7 +343,6 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "Hunts for food just below the water's surface on the coast of Darkshore.","|cFFFFD200Pet Battle: |rDarkshore",493,62246,0,442735,4,26,4,6,7,0
 "These hatchlings entertain themselves by clacking their mandibles together in increasingly complex rhythms.","|cFFFFD200Pet Battle: |rTanaris|n|cFFFFD200Weather: |rSandstorm",494,62258,0,236195,7,26,4,6,7,0
 "For every frog, a prince and princess in waiting.","|cFFFFD200Pet Battle: |rAshenvale",495,62312,0,237579,8,26,4,6,7,0
-,,898,66334,0,463569,4,48,-1,6,7,0
 "Don't let their lack of a face fool you--these slimy critters are angry and just itching for a fight.","|cFFFFD200Pet Battle: |rAshenvale",496,62313,0,442735,4,26,4,6,7,0
 "Even cockroaches were not strong enough to withstand the foul seepage of demonic corruption.","|cFFFFD200Pet Battle: |rFelwood, Shadowmoon Valley",497,62314,0,294474,4,26,4,6,7,0
 "Prefers to dwell in corrupted woodlands and feed on Purple Lotus nectar.","|cFFFFD200Pet Battle: |rFelwood",498,62315,0,236193,2,26,4,6,7,0
@@ -442,7 +433,6 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "And you thought turnips at the dinner table were bad.","|cFFFFD200Drop: |rWorld Drop|n|cFFFFD200Zone: |rValley of the Four Winds",650,63365,123778,646148,6,2,0,36,7,0
 "This bubble is way worse than a tank.","|cFFFFD200Vendor: |rNat Pagle|n|cFFFFD200Zone: |rKrasarang Wilds|n|cFFFFD200Faction: |rThe Anglers - Honored|n|cFFFFD200Cost: |r250|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t",652,63559,124000,133922,8,2,2,6,7,0
 "Easily mistaken for a common beetle, the sting of a sand scarab will quickly clear up the misconception should you be unlucky enough to be stung by one.","|cFFFFD200Trading Card Game: |rTomb of the Forgotten|n",665,54745,102353,134931,4,2,8,6,7,0
-"Known to feast on the tasty plants in Krasarang Wilds.","|cFFFFD200Achievement: |rPro Pet Mob|n|cFFFFD200Category: |rPet Battle",820,64232,127815,646325,4,82,4,6,7,0
 "Whenever his forces would experience setbacks in Azeroth, Kil'jaeden would pull out Micronax and terrorize the local cat-like creatures of Argus to vent his frustrations.","|cFFFFD200Achievement:|r Glory of the Tomb Raider|n",666,63724,249870,1450455,9,131154,5,33,60,0
 "Offspring of the Imperial Quilen.","|cFFFFD200Promotion:|r Mists of Pandaria Collector's Edition Pet",671,63832,124660,656128,4,82,7,6,7,0
 "Unnoticed but to cats and ratcatchers, when Deathwing descended upon Stormwind all the rats beat a hasty retreat from the city. Only of late have they returned.","|cFFFFD200Pet Battle: |rElwynn Forest, Stormwind City|n",675,62954,0,134324,4,26,4,6,7,0
@@ -474,7 +464,6 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "While stationary, the plains monitor will continuously flick its tail back and forth. From a distance this mimics the appearance of swaying tallgrass, camouflaging the lizard from aerial predators.","|cFFFFD200Pet Battle:|r Kun-Lai Summit|n",726,63547,0,463491,7,26,4,33,7,0
 "On the prairie there are numerous rodents and other small creatures, but none more common than the mouse.","|cFFFFD200Pet Battle:|r Kun-Lai Summit|n",727,59702,0,647701,4,26,4,6,7,0
 "Will only lay eggs in bright light.","|cFFFFD200Pet Battle:|r Kun-Lai Summit",728,63585,0,250626,2,26,4,6,7,0
-,,889,66144,0,133570,4,48,-1,6,7,0
 "In the ancient fables, the first Tolai hare strode across the gulf between the stars before it upset them and they tumbled from the heavens to the world below.","|cFFFFD200Pet Battle:|r Kun-Lai Summit|n",729,63557,0,254857,4,26,4,6,7,0
 "Tolai hare pups are sent from their dens at a young age to find their own way.","|cFFFFD200Pet Battle:|r Kun-Lai Summit|n",730,63558,0,254857,4,26,4,6,7,0
 "These reptiles possess hooked scales, allowing them to slither up Kun-Lai Summit's rocky slopes and steep cliffs.","|cFFFFD200Pet Battle:|r Kun-Lai Summit|n",731,63555,0,132211,7,26,4,6,7,0
@@ -507,6 +496,7 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "So cute, yet so epic.","|cFFFFD200Pet Battle:|r The Jade Forest|n|cFFFFD200Faction:|r Order of the Cloud Serpent (Exalted)|n",817,65323,0,646018,1,26,4,6,7,0
 "The offspring of Tsulong, hidden away before the corruption of the Sha had fully taken hold of the Terrace of Endless Spring.","|cFFFFD200Pet Battle:|r The Jade Forest|n|cFFFFD200Faction:|r Order of the Cloud Serpent (Exalted)",818,65324,0,652138,1,26,4,6,7,0
 "It's red, so it must fly faster.","|cFFFFD200Pet Battle:|r The Jade Forest|n|cFFFFD200Faction:|r Order of the Cloud Serpent (Exalted)|n",819,65321,0,630863,1,26,4,6,7,0
+"Known to feast on the tasty plants in Krasarang Wilds.","|cFFFFD200Achievement: |rPro Pet Mob|n|cFFFFD200Category: |rPet Battle",820,64232,127815,646325,4,82,4,6,7,0
 "It keeps looking at me. I think it wants to bite me.","|cFFFFD200Achievement: |rGoing to Need More Leashes|n|cFFFFD200Category: |rCollect",821,63621,124152,646445,0,82,5,6,7,0
 "This ferocious skunk can spray an attacker from thirty yards away, temporarily blinding them.  Handle with caution!","|cFFFFD200Pet Battle: |rTwilight Highlands",823,62907,0,463569,4,26,4,6,7,0
 ,,824,65829,0,618981,8,56,-1,6,7,0
@@ -552,6 +542,16 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 ,,886,65675,0,136036,2,48,-1,6,7,0
 ,,887,65676,0,132921,2,48,0,6,7,0
 ,,888,66930,0,132834,0,48,7,6,7,0
+,,889,66144,0,133570,4,48,-1,6,7,0
+,,890,66145,0,463491,7,48,-1,6,7,0
+,,891,66154,0,132242,7,48,-1,6,7,0
+,,892,66155,0,132368,4,48,-1,6,7,0
+,,893,66156,0,132368,7,48,-1,6,7,0
+,,894,66329,0,236193,2,48,-1,6,7,0
+,,895,66330,0,442735,4,48,-1,6,7,0
+,,896,66331,0,132186,8,48,-1,6,7,0
+,,897,66333,0,132196,7,48,-1,6,7,0
+,,898,66334,0,463569,4,48,-1,6,7,0
 ,,899,66335,0,132211,7,48,-1,6,7,0
 ,,900,66375,0,464159,4,48,-1,6,7,0
 ,,901,66376,0,134395,6,48,-1,6,7,0
@@ -673,7 +673,6 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "Terky is as shy as she is adorable, preferring the company of close friends over new ones.","|cFFFFD200Drop:|r White Murloc Egg",1073,16445,28487,656558,0,82,0,6,7,0
 "A playful, purring pyromaniac. Don't pet these kittens without fireproof mittens!","|cFFFFD200In-Game Shop|r",1117,68267,134538,666530,6,82,9,6,7,0
 "Though it appears to be a vaguely-related cousin to the Cinder Kitten, the two creatures actually share no ancestry.","|cFFFFD200Quest: |rPandaren Spirit Tamer|n|cFFFFD200Zone: |rVale of Eternal Blossoms|n",1124,68466,134892,774324,6,2,1,36,7,0
-,,1502,85680,0,443397,0,50,-1,6,7,0
 "These spirits represent the heart of Pandaria's elemental powers.","|cFFFFD200Quest: |rPandaren Spirit Tamer|n|cFFFFD200Zone: |rVale of Eternal Blossoms|n",1125,68467,134894,774322,6,2,1,36,7,0
 "The elements of Pandaria can be cute and playful, until their homeland is threatened.","|cFFFFD200Quest: |rPandaren Spirit Tamer|n|cFFFFD200Zone: |rVale of Eternal Blossoms|n",1126,68468,134895,774323,6,2,1,36,7,0
 "Capable of sitting in even the smallest of boxes, thanks to its ghostly nature.","|cFFFFD200Promotion:|r Battle.net World Championship Shanghai 2012",1127,68502,132759,298591,5,16466,7,6,7,0
@@ -847,7 +846,6 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "Tenacious and terrible, the mighty Hogs slaughters weaker enemies without hesitation.","|cFFFFD200Achievement:|r That's Whack!|n|cFFFFD200Category:|r Darkmoon Faire",1384,76873,170267,134163,0,82,5,6,7,0
 "Both heads are equally fearsome on the terrifying chimaera, each capable of its own unique breath attack.","|cFFFFD200Quest:|r Mastering the Menagerie|n",1385,77021,0,236190,1,2,1,6,7,0
 "The dark wings will cloud and consume the minds of the weak, because they are just so adorable!","|cFFFFD200Promotion:|r Warlords of Draenor Collector's Edition",1386,77137,155748,952507,2,82,7,6,7,0
-,,1503,85679,0,443397,0,50,-1,6,7,0
 "This massive weapon of destruction has been miniaturized for use in the garden.  Moles beware!","|cFFFFD200Quest:|r Report to the King (Alliance), Warning the Warchief (Horde)|n|cFFFFD200Zone:|r Blasted Lands (90+)|n",1387,77221,155838,892829,9,2,1,6,7,0
 "Made from bits and pieces of vanquished battle pets, dark magic, and just a pinch of love.","|cFFFFD200Quest:|r Mastering the Menagerie|n",1394,78421,0,136118,3,2,1,6,7,0
 "Cute enough to eat, but not recommended.","|cFFFFD200Profession:|r Warlords of Draenor Cooking",1395,78895,25162,134062,5,2,3,33,7,0
@@ -883,7 +881,6 @@ Squeeeeeeeawk!,"|cFFFFD200Profession: |rWarlords of Draenor Engineering",1403,79
 "The sea calf has a natural affinity for balancing things.","|cFFFFD200Profession:|r Warlords of Draenor Fishing|n|cFFFFD200Vendor:|r Nat Pagle|n|cFFFFD200Zone:|r Garrison, Fishing Shack|n|cFFFFD200Cost:|r 50|Tinterface\icons\inv_misc_coin_19.blp:0|t",1448,84441,168977,134480,8,2,3,6,7,0
 "This hatchling has an unusual sense that allows it to detect and follow along with alpha predators.","|cFFFFD200Vendor:|r Guild Vendor|n|cFFFFD200Zone:|r Stormwind, Orgrimmar|n|cFFFFD200Cost: |r300|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t",1449,84521,169220,1044497,7,18,2,6,7,0
 "While these tiny mechanical guardians were created to protect domesticated elekks from pests, they also turned out to be really good at giving back massages.","|cFFFFD200Vendor:|r Vinidcator Nuurem|n|cFFFFD200Reputation:|r Council of Exarchs|n",1450,84885,169666,986488,9,2,2,38,7,0
-,,1504,85682,0,133015,9,50,-1,6,7,0
 "Loves to herd imps, roll around in lava, and snuggle with elemental lords.","|cFFFFD200Achievement:|r WoW's 10th Anniversary|n|cFFFFD200Category:|r Feats of Strength",1451,84915,169695,1044792,6,16466,5,6,7,0
 "Surprisingly quick when provoked, but easily calmed with a meal of Nagrand arrowbloom.","|cFFFFD200Vendor: |rDraemus|n|cFFFFD200Zone: |rDalaran|n|cFFFFD200Cost: |r50|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",1453,79730,223110,1044480,7,2,2,6,7,0
 "After consuming the shin bone of Gul'dan, this fiesty demon hunter was caged for 10000 years by his brother Murkfurion.","|cFFFFD200Promotion:|r BlizzCon 2015|n|n",1454,85009,190036,1129435,0,82,7,6,7,0
@@ -929,6 +926,9 @@ Squeeeeeeeawk!,"|cFFFFD200Profession: |rWarlords of Draenor Engineering",1403,79
 ,,1499,85677,0,524793,6,50,-1,6,7,0
 ,,1500,85678,0,298642,6,50,-1,6,7,0
 ,,1501,85681,0,443397,0,50,-1,6,7,0
+,,1502,85680,0,443397,0,50,-1,6,7,0
+,,1503,85679,0,443397,0,50,-1,6,7,0
+,,1504,85682,0,133015,9,50,-1,6,7,0
 ,,1505,85683,0,986488,9,50,-1,6,7,0
 ,,1506,85684,0,986488,9,50,-1,6,7,0
 ,,1507,85685,0,136118,3,1074,-1,6,7,0
@@ -962,7 +962,6 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "Originally bred to make milk more palatable for gnomes.","|cFFFFD200Drop:|r Garrisons, Barn, Level 3",1543,87257,177216,136072,4,18,0,6,7,0
 "His hate is not diminished by size.","|cFFFFD200Drop:|r Ragnaros the Firelord|n|cFFFFD200Zone:|r Molten Core (Anniversary Edition)",1544,87669,170268,525026,6,2,0,6,7,0
 "Don't line her cage with paper unless you want a fire.","|cFFFFD200Quest:|r Mastering the Menagerie",1545,87704,170291,526578,2,2,1,6,7,0
-,,1858,105261,0,397907,5,32,-1,6,7,0
 "Half bird, half elemental, the beautiful Stormwing is truly capable of shock and awe.","|cFFFFD200Achievement:|r So. Many. Pets.",1546,87705,170289,897087,2,82,5,6,7,0
 ,,1547,87952,0,841541,5,50,-1,6,7,0
 ,,1548,87947,0,1044082,5,50,-1,6,7,0
@@ -1001,7 +1000,6 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "They will cover themselves in seaweed and other ocean foliage to get the upper claw on their prey.","|cFFFFD200Pet Battle: |rTalador",1583,88465,0,132186,8,26,4,6,7,0
 "Delicate and dangerous, brilliant and bold, a beauty worth more than gold.","|cFFFFD200Pet Battle:|r Tanaan Jungle|n|n",1586,88422,0,236193,2,26,4,6,7,0
 "Their deep purple wings are highly sought after by ogre magi believing that they can bring prolonged life when added to potions.","|cFFFFD200Pet Battle: |rShadowmoon Valley, Talador",1587,88417,0,236193,2,26,4,6,7,0
-"A shimmering creature made of pure arcane energy, it is hard to focus your eyes directly on it.","|cFFFFD200Drop: |rGuk|n|cFFFFD200Zone: |rNagrand",1765,98238,193589,237230,5,2,0,6,7,0
 "Their wings emit a fine powder as a defensive mechanism when it is in danger.","|cFFFFD200Vendor: |rTiffy Trapspring, Giada Goldleash|n|cFFFFD200Zone: |rGarrison",1588,88415,187383,236193,2,2,2,6,7,0
 "Delicate and dangerous, brilliant and bold, a beauty worth more than its weight in gold.  Too bad they are so light.","|cFFFFD200Pet Battle: |rTalador",1589,88413,0,236193,2,26,4,6,7,0
 "Scholars have debated at length about how fireflies glow, but the leading hypothesis is ""magic"".","|cFFFFD200Pet Battle: |rHighmountain, Spires of Arak",1590,88359,0,236196,2,26,4,6,7,0
@@ -1036,7 +1034,6 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "Hundreds of these wisps came together to defend Hyjal from Archimonde and save the world.","|cFFFFD200Drop: |rArchimonde|n|cFFFFD200Zone: |rHyjal Summit",1631,90208,179837,1100178,5,2,0,6,7,0
 "Because you don't want to know what happens when a rat wanders into the Sunwell.","|cFFFFD200Drop: |rBrutallus|n|cFFFFD200Zone: |rSunwell Plateau",1632,90212,179838,1100176,9,131074,0,6,7,0
 "The Twisting Nether is an infinite abyss of terrors and one small corner of extreme cuteness.","|cFFFFD200Drop: |rM'uru|n|cFFFFD200Zone: |rSunwell Plateau",1633,90213,179839,1100177,5,2,0,6,7,0
-,,1859,105262,0,433440,8,32,3,6,7,0
 "Magic-addicted elves too small and frail to serve in Kil'Jaeden's army were relegated to servant roles for the higher-class demons.","|cFFFFD200Drop: |rEredar Twins|n|cFFFFD200Zone: |rSunwell Plateau",1634,90214,179840,1100179,0,2,0,41,7,0
 "When this pet is near, calming chimes fill your mind and remind you of a time long passed.","|cFFFFD200Achievement: |rRaiding with Leashes III: Drinkin' From the Sunwell|n|cFFFFD200Category: |rCollect",1635,90215,179841,1100172,5,210,5,36,7,0
 "One of the Darkmoon Race's most obnoxious obstacles, now in the palm of your hand!","|cFFFFD200Achievement: |rBig Rocketeer: Gold|n|cFFFFD200Category: |rDarkmoon Faire",1636,90345,179954,134509,9,131154,5,6,7,0
@@ -1082,7 +1079,6 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 ,,1685,94649,0,841219,0,9264,-1,6,7,0
 ,,1686,94650,0,841219,6,9264,-1,6,7,0
 "Who would leave such a cute shark behind? The Iron Horde truly has no soul.","|cFFFFD200Garrison Mission:|r Orphaned Aquatic Animal Rescue|n",1687,94867,188084,294472,8,2,0,6,7,0
-"First created in the presence of Highmaul runes, this tiny manafiend really packs a punch!","|cFFFFD200Drop: |rPugg|n|cFFFFD200Zone: |rNagrand",1766,98237,193588,237227,5,2,0,6,7,0
 "Found wandering in a small blizzard, this lost goren carries a mining pick to show that he is a jack of all trades.","|cFFFFD200Vendor: |rTrader Araanda|n|cFFFFD200Zone: |rLunarfall|n|cFFFFD200Cost: |r1000|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t|n|n|cFFFFD200Vendor: |rTrader Darakk|n|cFFFFD200Zone: |rFrostwall|n|cFFFFD200Cost: |r1000|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t",1688,94927,188235,1003743,0,2,2,6,7,0
 "A small amount of Cyrukh burns everlasting within this portion of the Cipher. Best keep it close to you.","|cFFFFD200Treasure: |rForgotten Shard of the Cipher|n|cFFFFD200Zone: |rTanaan Jungle",1690,95572,189357,1135365,6,2,0,36,7,0
 "This young stalker was easily swayed from Sargeras' grasp by a handful of Magical Mini-Treats.","|cFFFFD200Promotion:|r Legion Collector's Edition",1691,95841,190020,1129035,4,82,7,6,7,0
@@ -1111,8 +1107,6 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "What's a little corruption between friends?","|cFFFFD200Drop: |rYsondre|n|cFFFFD200Zone: |rThe Emerald Nightmare",1723,112015,210675,1354171,1,2,0,6,7,0
 "Grumplings are created when the tears of a kidnapped child fall upon a mound of new snow.","|cFFFFD200World Event:|r Feast of Winter Veil",1725,97229,191967,1245298,0,2,6,6,7,0
 "The front legs of this spider are almost indestructable, allowing it to burrow into almost any surface.","|cFFFFD200Pet Battle: |rHighmountain",1726,97236,0,132196,7,26,4,6,7,0
-,,1770,98294,0,134060,7,48,-1,6,7,0
-,,1771,98295,0,877476,7,48,-1,6,7,0
 "Why is it called a nursery spider? Does it prefer to lurk in nurseries? Why would it do that? What does it do there? Oh, dear! Someone check on the kids!","|cFFFFD200Vendor: |rBreanni|n|cFFFFD200Zone: |rDalaran|n|cFFFFD200Cost: |r200|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t|n|n|cFFFFD200Vendor: |rBreanni|n|cFFFFD200Zone: |rCrystalsong Forest|n|cFFFFD200Cost: |r200|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t",1727,97238,194357,236551,7,2,2,6,7,0
 "Juvenile describes this scuttleback's age, not its maturity.","|cFFFFD200Pet Battle: |rAzsuna, Eye of Azshara",1728,97283,0,132186,8,26,4,6,7,0
 "Olivetail is a bit of misnomer, as its whole body is just brown...","|cFFFFD200Pet Battle: |rAzsuna, Eye of Azshara",1729,97294,0,254857,4,26,4,6,7,0
@@ -1148,6 +1142,10 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "Never say ""oink"" in its presence.","|cFFFFD200Pet Battle: |rHighmountain",1762,98192,0,132182,2,26,4,6,7,0
 "Its traveled all the way from New Beavertown.","|cFFFFD200Pet Battle: |rHighmountain",1763,98211,0,645526,7,26,4,6,7,0
 "Energized by the ogre-mages of Highmaul, this mana-hungry creature will drain you dry before you know it.","|cFFFFD200Drop: |rRukdug|n|cFFFFD200Zone: |rNagrand",1764,98236,193572,237228,5,2,0,6,7,0
+"A shimmering creature made of pure arcane energy, it is hard to focus your eyes directly on it.","|cFFFFD200Drop: |rGuk|n|cFFFFD200Zone: |rNagrand",1765,98238,193589,237230,5,2,0,6,7,0
+"First created in the presence of Highmaul runes, this tiny manafiend really packs a punch!","|cFFFFD200Drop: |rPugg|n|cFFFFD200Zone: |rNagrand",1766,98237,193588,237227,5,2,0,6,7,0
+,,1770,98294,0,134060,7,48,-1,6,7,0
+,,1771,98295,0,877476,7,48,-1,6,7,0
 ,,1772,98296,0,1044482,7,48,-1,6,7,0
 "Mages seek these manafiends to absorb their ley energies.","|cFFFFD200Pet Battle: |rAzsuna",1773,98385,0,135735,5,26,4,6,7,0
 "Once a manafiend consumes enough ley energy, it becomes more aggressive and twisted.  Approach with extreme caution.","|cFFFFD200Pet Battle: |rAzsuna",1774,98386,0,1391780,5,26,4,6,7,0
@@ -1202,6 +1200,8 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 ,,1853,105086,0,1044088,6,32,-1,6,7,0
 ,,1855,105241,0,647701,4,1072,4,6,7,0
 ,,1857,105260,0,667690,2,32,4,6,7,0
+,,1858,105261,0,397907,5,32,-1,6,7,0
+,,1859,105262,0,433440,8,32,3,6,7,0
 ,,1860,105318,0,236551,7,32,4,6,7,0
 ,,1861,105319,0,132182,2,32,4,6,7,0
 ,,1862,105320,0,801475,7,32,0,6,7,0
@@ -1252,7 +1252,6 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "It enjoys long walks on the beach.","|cFFFFD200Pet Battle: |rAzsuna, Eye of Azshara, Suramar",1914,110826,0,838694,2,26,4,6,7,0
 "Do you see how they run?","|cFFFFD200Pet Battle: |rDalaran Sewers",1915,111158,0,134324,4,26,4,6,7,0
 "This creature was once a normal beaver, but was struck by lightning, a stormwing drake's breath, and a rock all at the same time.","|cFFFFD200Pet Battle: |rStormheim",1917,111172,0,796787,6,26,4,6,7,0
-"Its friends call it ""Slappy.""","|cFFFFD200Treasure: |rElementium Fragment|n",2092,127954,253928,538042,6,2,0,34,7,0
 "Maybe a bit too enthusiastic.","|cFFFFD200PvP:|r Honor Level 20 Reward|n|n|cFFFFD200Vendor: |rCaptain Roberts|n|cFFFFD200Zone: |rDalaran|n|cFFFFD200Cost: |r500|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t|n|n|cFFFFD200Vendor: |rMarshal Frazer|n|cFFFFD200Zone: |rTiragarde Sound|n|cFFFFD200Cost: |r500|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t|n|n|cFFFFD200Vendor: |rKnight-Captain Jessica|n|cFFFFD200Zone: |rStormwind City|n|cFFFFD200Cost: |r500|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t",1918,111202,221684,1387710,0,131666,5,6,7,0
 "Puts the fan in fanatic!","|cFFFFD200PvP:|r Honor Level 20 Reward|n|n|cFFFFD200Vendor: |rSarah the Savage|n|cFFFFD200Zone: |rDalaran|n|cFFFFD200Cost: |r500|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t|n|n|cFFFFD200Vendor: |rViolet Shadowmend|n|cFFFFD200Zone: |rZuldazar|n|cFFFFD200Cost: |r500|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t|n|n|cFFFFD200Vendor: |rLegionnaire Voladis|n|cFFFFD200Zone: |rOrgrimmar|n|cFFFFD200Cost: |r500|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t",1919,111296,221683,1387710,0,131410,5,6,7,0
 "When alchemy goes wrong... So, so, wrong.","|cFFFFD200Profession:|r Legion Alchemy|n",1920,111425,221906,463532,5,2,3,33,7,0
@@ -1281,7 +1280,6 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "Thousands of these skittering nightmares swarm underneath Northrend to this day.","|cFFFFD200Drop: |rAnub'arak|n|cFFFFD200Zone: |rTrial of the Crusader",1954,115137,229092,236463,3,2,0,6,7,0
 "In the eternal balance of frost and fire, the raging flames fuel many aggressive fronts.","|cFFFFD200Drop: |rIgnis the Furnace Master|n|cFFFFD200Zone: |rUlduar",1955,115138,229093,236297,6,2,0,6,7,0
 "The denizens of Ulduar transformed even small whelps into ironclad monstrosities.","|cFFFFD200Drop: |rRazorscale|n|cFFFFD200Zone: |rUlduar",1956,115139,229094,298670,1,2,0,34,7,0
-," ",2144,129253,256010,1722953,7,32,0,6,7,0
 "The runeforged sentries of Ulduar march endlessly without the need for rest or recharging.","|cFFFFD200Drop: |rIron Council|n|cFFFFD200Zone: |rUlduar",1957,115140,229095,254109,9,2,0,6,7,0
 "Rub its belly more than twice and you're just asking to be pounced on.","|cFFFFD200Drop: |rAuriaya|n|cFFFFD200Zone: |rUlduar",1958,115141,229096,133236,5,2050,0,6,7,0
 "In the eternal balance of frost and fire, the stolid ice forms a defense without measure.","|cFFFFD200Treasure: |rCache of Winter|n|cFFFFD200Zone: |rUlduar",1959,115142,229097,135988,6,2,0,6,7,0
@@ -1356,7 +1354,6 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "Mr. Smite kept this in his trunk, but always seemed to prefer his hammer. Seems like a mistake in hindsight.","|cFFFFD200Vendor:|r Marcus ""Bagman"" Brown|n|cFFFFD200Zone:|r Westfall",2041,119794,0,1373903,9,18,2,6,7,0
 "He's one cowardly companion, because he's got no guts...","|cFFFFD200Drop:|r Curious Wyrmtongue Cache|n|cFFFFD200Zone:|r Broken Shore",2042,120397,240064,135551,3,2,0,6,7,0
 "Though they may look fierce, the bloodgazer species of falcosaur has a beak that makes it predisposed to consuming fruits.","|cFFFFD200NPC:|r Orphaned Bloodgazer|n|n",2046,120591,240385,1332546,2,112,0,6,7,0
-"Tottle's one wish is to explore the world at your side!","|cFFFFD200Promotion:|r Battle for Azeroth Collector's Edition|n",2143,129049,255702,1719412,8,82,7,6,7,0
 "Introducing the youngest member of the Xuen Dynasty! Daughter of Ban-Lu. Niece of Xu-Fu. Granddaughter of the celestial Xuen... It's Ban-Fu!","|cFFFFD200Vendor: |rMei Chele|n|cFFFFD200Zone: |rThe Wandering Isle|n|cFFFFD200Cost: |r1000|Hcurrency:1220|h|TInterface\Icons\inv_orderhall_orderresources.BLP:0|t|h",2047,120830,240794,1598223,7,82,2,6,7,0
 "Such a good boy.","|cFFFFD200Drop:|r PH|n",2048,120973,241072,1600298,6,16416,0,6,7,0
 "He's very friendly, but any amount of snuggles is going to result in you getting a nasty shock.","|cFFFFD200Achievement: |rPet Battle Challenge: Wailing Caverns",2049,121317,242047,134310,7,82,5,33,7,0
@@ -1389,6 +1386,7 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "During his time in the Firelands, Fandral would often grow bored and work shaping magic on the local flora and fauna.","|cFFFFD200Drop: |rMajordomo Staghelm|n|cFFFFD200Zone: |rFirelands",2089,127951,253925,464143,7,2,0,34,7,0
 "Can't quite take over your mind, but capable of giving you a really bad migraine.","|cFFFFD200Drop: |rYor'sahj the Unsleeping|n|cFFFFD200Zone: |rDragon Soul",2090,127952,253926,574793,5,2,0,34,7,0
 "Some fragments of Deathwing's blood live on to this day, deep within the lost places of the world, forever seeking their lost host.","|cFFFFD200Treasure: |rGreater Cache of the Aspects",2091,127953,253927,538039,6,2,0,34,7,0
+"Its friends call it ""Slappy.""","|cFFFFD200Treasure: |rElementium Fragment|n",2092,127954,253928,538042,6,2,0,34,7,0
 "Infused with the elementium ore used to plate the great dragon Deathwing, and one of the last remnants of the madness that nearly consumed Azeroth.","|cFFFFD200Achievement: |rRaiding with Leashes V: Cuteaclysm|n|cFFFFD200Category: |rCollect",2093,127956,253929,515033,6,131154,5,34,7,0
 ,,2095,128007,0,1711341,7,1072,-1,6,7,0
 ,,2096,128008,0,1711341,4,1072,-1,6,7,0
@@ -1431,6 +1429,8 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "Skyfin can fly from birth and there are some observed cases of mothers giving birth midflight!","|cFFFFD200Pet Battle:|r Eredath|n",2134,128167,0,1570761,2,26,4,6,7,0
 "What are they rebelling against? The real question is what are they NOT rebelling against.","|cFFFFD200Drop: |rMother Rosula",2135,128388,254749,460856,0,2050,0,6,7,0
 "Uuna was found bound to an Ur'zul, and was released into the Shadowlands, where she wandered in the utter darkness.","|cFFFFD200Drop:|r The Many-Faced Devourer",2136,128396,254763,134506,0,131218,0,41,7,0
+"Tottle's one wish is to explore the world at your side!","|cFFFFD200Promotion:|r Battle for Azeroth Collector's Edition|n",2143,129049,255702,1719412,8,82,7,6,7,0
+," ",2144,129253,256010,1722953,7,32,0,6,7,0
 ,,2145,129256,0,1044790,4,32,-1,6,7,0
 "Unfortunately, it's not a duck.","|cFFFFD200Drop:|r Finely-Embroidered Handbag",2146,129920,257603,1045161,1,32,0,6,7,0
 "This young crawgling was rescued from a vicious blood troll war camp. With care, and lots of feeding, you earned his trust and Krag'wa asked you to take care of him always.","|cFFFFD200Quest: |rIt Seems You've Made a Friend|n|cFFFFD200Zone: |rNazmir",2157,131644,259758,463492,7,66,1,6,7,0
@@ -1526,7 +1526,6 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "Long ago, the population of chickens in Stormsong Valley was so high, there was fear that the chickens would eat all of the corn from the fields and leave the other residents hungry.","|cFFFFD200Pet Battle: |rStormsong Valley",2376,143035,0,2027863,2,26,4,6,7,0
 "The sandyback crawlers get their name from having a slightly sticky outer shell that sand sticks to as they walk around.","|cFFFFD200Pet Battle: |rStormsong Valley, Tiragarde Sound",2377,143036,0,2027867,8,26,4,6,7,0
 "River otters start growing whiskers at a very young age and never stop.  By the time they are fully grown and reach old age, they have more whiskers on their face than any other known creature.","|cFFFFD200Pet Battle: |rDrustvar, Stormsong Valley",2378,143037,0,645906,8,26,4,6,7,0
-,,2613,150929,0,133729,3,1056,-1,6,7,0
 "It is rumored that these honey bees can detect the pollen of a newly blossomed plant in northern Stormsong Valley when they are all the way down in Drustvar.","|cFFFFD200Pet Battle: |rStormsong Valley",2379,143038,0,2027853,2,26,4,6,7,0
 "The stinger of a Ravager Wasp can cause intense pain for up to three hours.  Consult a physician immediately if stung.","|cFFFFD200Pet Battle: |rTiragarde Sound",2380,143039,0,2027900,2,26,4,6,7,0
 "Shack crabs are the only species of hermit crabs known to regenerate limbs if torn off in battle.","|cFFFFD200Pet Battle: |rTiragarde Sound",2381,143040,0,2027906,8,26,4,6,7,0
@@ -1554,8 +1553,6 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "Corlain Falcons are trained from birth to be scouts and fighting companions. The few spared from the Heartsbane curse serve the Order of Embers in the same capacity.","|cFFFFD200Vendor: |rQuartermaster Alcorn|n|cFFFFD200Zone: |rDrustvar|n|cFFFFD200Faction: |rOrder of Embers - Revered|n|cFFFFD200Cost: |r200|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",2405,143177,279207,132188,2,2,2,6,7,0
 "This piglet avoided being turned into sausage at the hands of Roland with the help of a cunning spider.","|cFFFFD200Vendor: |rNigel Rifthold|n|cFFFFD200Zone: |rDrustvar|n|cFFFFD200Cost: |r75|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h|n|n|cFFFFD200Vendor: |rOlly|n|cFFFFD200Zone: |rZuldazar|n|cFFFFD200Cost: |r75|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",2406,143178,279208,1721029,7,2,2,6,7,0
 "This red-nosed bunny is incredibly soft to the touch; just watch your fingers.","|cFFFFD200Vendor: |rNigel Rifthold|n|cFFFFD200Zone: |rDrustvar|n|cFFFFD200Cost: |r300|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h|n|n|cFFFFD200Vendor: |rOlly|n|cFFFFD200Zone: |rZuldazar|n|cFFFFD200Cost: |r300|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",2407,143179,279209,2399278,4,2,2,6,7,0
-"Scuttle was named after the ships he destroys, not his movement patterns, and don't you forget it.","|cFFFFD200Drop:|r Island Expeditions|n",2445,143794,177244,2061891,8,2,0,6,7,0
-"The shells of this particular group of crabs shimmer like gems on the sand.","|cFFFFD200Drop:|r Island Expeditions|n",2446,143801,177237,2027881,8,2,0,6,7,0
 "Silver dust sparkling on each of this spider's legs attracts prey; unwittingly drawn into an inescapable web.","|cFFFFD200Vendor: |rNigel Rifthold|n|cFFFFD200Zone: |rDrustvar|n|cFFFFD200Cost: |r100|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h|n|n|cFFFFD200Vendor: |rOlly|n|cFFFFD200Zone: |rZuldazar|n|cFFFFD200Cost: |r100|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",2408,143181,279210,2027859,3,2,2,6,7,0
 "Best not to park your mount beneath this one.","|cFFFFD200Vendor: |rDana Pull|n|cFFFFD200Zone: |rTiragarde Sound|n|cFFFFD200Cost: |r50|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h|n|n|cFFFFD200Vendor: |rOlly|n|cFFFFD200Zone: |rZuldazar|n|cFFFFD200Cost: |r50|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",2409,143184,279211,1716280,2,2,2,6,7,0
 "This adorable mass of whirlers, cogs, and sprockets wasn't assembled in Gnomeregan. Where then?","|cFFFFD200Vendor: |rDana Pull|n|cFFFFD200Zone: |rTiragarde Sound|n|cFFFFD200Cost: |r75|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h|n|n|cFFFFD200Vendor: |rOlly|n|cFFFFD200Zone: |rZuldazar|n|cFFFFD200Cost: |r75|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",2410,143188,279212,2126363,9,2,2,6,7,0
@@ -1572,8 +1569,6 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "They are so cute before they develop razor-sharp teeth and venom.","|cFFFFD200Vendor:|r Madeline Netley|n|cFFFFD200Zone:|r Stormsong Valley|n|cFFFFD200Cost:|r 200|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h|n|n|cFFFFD200Vendor:|r Happy Holaua|n|cFFFFD200Zone:|r Zuldazar|n|cFFFFD200Cost:|r 200|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",2421,143202,279225,2027847,1,2,4,6,7,0
 "So pretty you could eat it. But don't. It's poisonous.","|cFFFFD200Vendor:|r Madeline Netley|n|cFFFFD200Zone:|r Stormsong Valley|n|cFFFFD200Cost:|r 100|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h|n|n|cFFFFD200Vendor:|r Happy Holaua|n|cFFFFD200Zone:|r Zuldazar|n|cFFFFD200Cost:|r 100|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",2422,143203,279226,2059632,2,2,4,6,7,0
 "Finding freshwater pearls with this crab by your side will be a pinch.","|cFFFFD200Vendor:|r Madeline Netley|n|cFFFFD200Zone:|r Stormsong Valley|n|cFFFFD200Cost:|r 250|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h|n|n|cFFFFD200Vendor:|r Jenoh|n|cFFFFD200Zone:|r Vol'dun|n|cFFFFD200Cost:|r 250|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",2423,143204,279227,2027880,8,2,4,6,7,0
-"The kindleweb spider species is known amongst the island tribes for its warm, threadable webbing.","|cFFFFD200Drop:|r Island Expeditions|n|n",2447,143802,177236,520757,6,2,0,34,7,0
-,,2805,161429,0,134908,0,34,-1,6,7,0
 "This frog's peculiar red color appears to have evolved specifically for camouflage in blood. Spooky.","|cFFFFD200Vendor: |rNigel Rifthold|n|cFFFFD200Zone: |rDrustvar|n|cFFFFD200Cost: |r100|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h|n|n|cFFFFD200Vendor: |rShoak|n|cFFFFD200Zone: |rNazmir|n|cFFFFD200Cost: |r100|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",2424,143205,279228,804966,8,2,2,6,7,0
 "She just wanted to get away. Find a nice shell. Sit on a beach. Now she's your pet.","|cFFFFD200Vendor:|r Madeline Netley|n|cFFFFD200Zone:|r Stormsong Valley|n|cFFFFD200Cost:|r 50|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h|n|n|cFFFFD200Vendor:|r Jenoh|n|cFFFFD200Zone:|r Vol'dun|n|cFFFFD200Cost:|r 50|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",2425,143206,279230,2027921,8,2,4,6,7,0
 "It is a well-established fact that wasps produce far higher quality honey than bees. Well-established in very, very small circles of wasp farmers.","|cFFFFD200Vendor:|r Madeline Netley|n|cFFFFD200Zone:|r Stormsong Valley|n|cFFFFD200Cost:|r 50|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h|n|n|cFFFFD200Vendor:|r Jenoh|n|cFFFFD200Zone:|r Vol'dun|n|cFFFFD200Cost:|r 50|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",2426,143207,279231,2027902,2,2,4,6,7,0
@@ -1595,6 +1590,9 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "Bumbles may not have been the largest bee of the millions within the hive, but that doesn't mean he can't grow into a champion.","|cFFFFD200Achievement: |rLet's Bee Friends|n|cFFFFD200Category: |rBattle for Azeroth",2442,143730,280157,2027852,2,82,5,6,7,0
 "A mighty war machine of adorable proportions.","|cFFFFD200Vendor: |rVindicator Jaelaana|n|cFFFFD200Location: |rBoralus|n|cFFFFD200Faction: |r7th Legion",2443,143738,280185,132486,9,131586,2,6,7,0
 "A mighty war machine of adorable proportions.","|cFFFFD200Vendor: |rRansa Greyfeather|n|cFFFFD200Location: |rZuldazar|n|cFFFFD200Faction: |rThe Honorbound",2444,143739,280188,132485,9,258,2,6,7,0
+"Scuttle was named after the ships he destroys, not his movement patterns, and don't you forget it.","|cFFFFD200Drop:|r Island Expeditions|n",2445,143794,177244,2061891,8,2,0,6,7,0
+"The shells of this particular group of crabs shimmer like gems on the sand.","|cFFFFD200Drop:|r Island Expeditions|n",2446,143801,177237,2027881,8,2,0,6,7,0
+"The kindleweb spider species is known amongst the island tribes for its warm, threadable webbing.","|cFFFFD200Drop:|r Island Expeditions|n|n",2447,143802,177236,520757,6,2,0,34,7,0
 "The hooves of this subgroup of goats have evolved to be equally surefooted on sand or stone.","|cFFFFD200Drop:|r Island Expeditions|n",2448,143803,177235,877477,7,2,0,35,7,0
 "Someone put this mechanical gorilla on the island to monitor the species, but who, and why?","|cFFFFD200Drop:|r Island Expeditions|n",2449,143804,177231,132189,9,2,0,6,7,0
 "The only balls this hound chases are diamond-hard, fireproof rocks. Very heavy, not fun to throw.","|cFFFFD200Drop:|r Island Expeditions|n|n",2450,143805,177230,318343,6,2,0,34,7,0
@@ -1691,8 +1689,6 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "These whelps are frequently captured by the denizens of Jorundall when still young and trainable.","|cFFFFD200Drop:|r Island Expeditions|n",2561,148995,288916,134154,1,2,0,6,7,0
 "The crimson species of octopode grows larger and hardier than others, and is capable of sustaining crushing pressure in the depths.","|cFFFFD200Vendor: |rCaptain Klarisa|n|cFFFFD200Zone: |rTiragarde Sound|n|cFFFFD200Cost: |r100|Hcurrency:1710|h|TInterface\ICONS\INV_Misc_AzsharaCoin.BLP:0|t|h|n|n|cFFFFD200Vendor: |rCaptain Zen'taga|n|cFFFFD200Zone: |rZuldazar|n|cFFFFD200Cost: |r100|Hcurrency:1710|h|TInterface\ICONS\INV_Misc_AzsharaCoin.BLP:0|t|h",2562,148997,288919,2101158,8,2,2,6,7,0
 "It is an honor in the Sentinel Army to be entrusted with the care of an owl born from the boughs of the great tree Teldrassil.","|cFFFFD200Quest: |rA New Hope|n|cFFFFD200Zone: |rDarkshore|n|n|cFFFFD200Drop:|r Orwell Stevenson|n|cFFFFD200Zone:|r Darkshore|n|n|cFFFFD200Drop:|r Grimhorn|n|cFFFFD200Zone:|r Darkshore",2563,149205,289359,1387709,2,2,1,6,7,0
-,,2611,150924,0,2492256,5,32,-1,6,7,0
-,,2612,150925,0,134180,5,1056,-1,6,7,0
 "The convenient part of robots that fight each other is that you can just put them back together. Step two is to attach a giant laser cannon to ensure you win the next battle.","|cFFFFD200Drop:|r Dookthar the Destroyer|n|cFFFFD200Zone:|r Vol'dun|n",2564,149348,289604,1509628,9,2,0,6,7,0
 "Anyone serious about using a mechanical spider in battle knows that you need to buy replacement legs in bulk. Those things are fragile.","|cFFFFD200Drop:|r Arachni|n|cFFFFD200Zone:|r Vol'dun|n",2565,149361,289605,1511262,9,2,0,6,7,0
 "The Albatross is capable of flying further than any other species of bird on all of Azeroth.","|cFFFFD200Drop:|r Proudmoore Admiralty Supplies",2566,149363,289606,132923,2,2,0,6,7,0
@@ -1732,6 +1728,9 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 ,,2607,150921,0,254094,3,32,-1,6,7,0
 ,,2608,150922,0,2492254,3,1056,-1,6,7,0
 ,,2609,150923,0,1500940,5,32,-1,6,7,0
+,,2611,150924,0,2492256,5,32,-1,6,7,0
+,,2612,150925,0,134180,5,1056,-1,6,7,0
+,,2613,150929,0,133729,3,1056,-1,6,7,0
 "This pocket-sized Lord of Blackrock is too small to call out any classes, but he can still dish up a good insult.","|cFFFFD200WoW's 15th Anniversary|r|n",2621,151779,294206,2615850,1,82,6,6,7,0
 "These dazzling hatchlings have a distinctive coat color that has been highly sought after by leatherworkers for generations.","|cFFFFD200World Event:|r Feast of Winter Veil |n",2622,151780,294211,2741548,7,2130,6,6,7,0
 "Don't be fooled by Dottie's soft coat and big eyes, her tiny, sharp teeth are for more than just munching on grass.","|cFFFFD200In-Game Shop|r",2623,151788,294231,2735061,7,82,9,6,7,0
@@ -1791,8 +1790,6 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 "The elements clash and battle for relics constantly, but few moreso than the Tidestone.","|cFFFFD200Drop: |rPrince Typhonus|n|cFFFFD200Zone: |rNazjatar",2701,154840,301038,135861,6,2,0,6,7,0
 "The Tidestone would empower minions of both the storm and the sea, and is sought after by both parties.","|cFFFFD200Drop: |rPrince Vortran|n|cFFFFD200Zone: |rNazjatar",2702,154841,301039,236154,6,2,0,6,7,0
 "This pile of animated sand is fun to squish between your fingers, but doesn't really like it when you do that.","|cFFFFD200Drop:|r Sandcastle|n|cFFFFD200Zone:|r Nazjatar",2703,154842,301040,796636,6,2,0,6,7,0
-,,2806,161430,0,796636,6,34,-1,6,7,0
-,,2807,161432,0,1006111,6,34,-1,6,7,0
 "The hydra matriarchs of Nazjatar steal and destroy one another's eggs constantly, so you can never really know what will hatch out of one.","|cFFFFD200Drop: |rNazjatar",2704,154843,301041,463493,8,2,0,6,7,0
 "Standing next to a brinestone algan will remind you of the smell of the sea, mixed with rotting kelp.","|cFFFFD200Drop: |rAvarius|n|cFFFFD200Zone: |rNazjatar",2706,154845,301044,960692,6,2,0,34,7,0
 "There's no mistaking the evidence -- algan breed by budding. We can all put this argument to rest now.","|cFFFFD200Drop: |rRockweed Shambler|n|cFFFFD200Zone: |rNazjatar",2707,154846,301045,960692,6,2,0,34,7,0
@@ -1873,6 +1870,9 @@ Unburdened now, forever free to play.","|cFFFFD200Profession:|r Archaeology",153
 ,,2802,161424,0,2565232,9,34,-1,6,7,0
 ,,2803,161425,0,2620862,9,34,-1,6,7,0
 ,,2804,161426,0,460856,5,34,-1,6,7,0
+,,2805,161429,0,134908,0,34,-1,6,7,0
+,,2806,161430,0,796636,6,34,-1,6,7,0
+,,2807,161432,0,1006111,6,34,-1,6,7,0
 ,,2808,161435,0,451165,6,34,-1,6,7,0
 ,,2809,161438,0,132783,5,34,-1,6,7,0
 ,,2810,161440,0,1325312,3,34,-1,6,7,0
@@ -1947,7 +1947,6 @@ Cats go to Revendreth.","|cFFFFD200In-Game Shop|r ",2890,171025,333570,3604137,7
 "These creatures manifest in the catacombs beneath Revendreth due to vile rituals practiced on souls there.","|cFFFFD200Drop: |rGrand Proctor Beryllia|n|cFFFFD200Zone: |rSanguine Depths|n|cFFFFD200Difficulty: |rMythic",2898,171124,333802,1357796,6,2,0,6,7,0
 "The stone fiends were created to serve as messengers and spies for the realm of Revendreth, and those of the Court of Harvesters serve that role extremely well.","|cFFFFD200Vendor: |rMistress Mihaela|n|cFFFFD200Zone: |rRevendreth|n|cFFFFD200Faction: |rCourt of Harvesters - Revered|n|cFFFFD200Cost: |r250|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",2899,171127,333804,1103069,0,2,2,6,7,0
 "A fellow message courier to Chip, Dal was always on time until one day when he did not return from his appointed round.","|cFFFFD200Quest:|r A Stolen Stonefiend|n|cFFFFD200Zone:|r Revendreth|n",2900,171136,333819,2103878,0,2,1,6,7,0
-,,2998,173376,0,1096090,7,33826,-1,6,7,0
 "Trapped in a chest and forgotten for years, this stone fiend is mad and looking for a fight.","|cFFFFD200Treasure: |rBleakwood Chest|n|cFFFFD200Zone: |rRevendreth",2901,171125,333803,132766,0,2,0,6,7,0
 "This dredwing is the most common of the dredbats, seen throughout the entire realm.","|cFFFFD200Pet Battle:|r Revendreth|n",2902,171149,0,3087791,2,26,4,6,7,0
 "A wild dredbat, the crimson pups are tough to tame. Their elusiveness and hardiness set them apart from their kin.","|cFFFFD200Drop: |rRevendreth",2903,171150,333865,3087789,2,2,0,6,7,0
@@ -1972,7 +1971,6 @@ Cats go to Revendreth.","|cFFFFD200In-Game Shop|r ",2890,171025,333570,3604137,7
 "The whooping noise these pets make when hungry will rival any tormented cry you can find in Torghast.","|cFFFFD200Covenant Feature: |rThe Ember Court|n|cFFFFD200Covenant: |rVenthyr|n|n|cFFFFD200Covenant Feature: |rQueen's Conservatory|n|cFFFFD200Covenant: |rNight Fae|n|n|cFFFFD200Covenant Feature: |rPath of Ascension|n|cFFFFD200Covenant: |rKyrian|n|n|cFFFFD200Covenant Feature: |rAbomination Factory|n|cFFFFD200Covenant: |rNecrolord",2923,171227,334139,656318,2,2,2,6,7,0
 "Part of the wildlife of Ardenweald, they sometimes sleep while standing straight up in the water.","|cFFFFD200Pet Battle:|r Ardenweald|n",2924,171228,0,605484,2,26,4,6,7,0
 "A group of teroclaws is known as a fleece.","|cFFFFD200Drop: |rCloudfeather Guardian|n|cFFFFD200Zone: |rBastion",2925,171565,334789,657491,2,2,0,6,7,0
-,,2999,173381,0,797544,7,33826,-1,6,7,0
 "Young teroclaws are surprisingly effective hunters and will attempt to bring down prey up to twice their size.","|cFFFFD200Pet Battle:|r Bastion|n",2926,171567,0,656165,2,26,4,6,7,0
 "For some reason, these blue glimmerflies are often afraid of water.","|cFFFFD200Pet Battle:|r Bastion|n",2927,171664,0,3052545,2,26,4,6,7,0
 "A glimmerfly can load up nearly fifty percent of its weight as pollen and still retain full agility while flying.","|cFFFFD200Quest:|r How to Catch a Glimmerfly|n|cFFFFD200Zone:|r Bastion",2928,171667,334987,3052546,2,2,1,6,7,0
@@ -1999,7 +1997,6 @@ Cats go to Revendreth.","|cFFFFD200In-Game Shop|r ",2890,171025,333570,3604137,7
 "If this species spits venom at its prey, is it still technically considered venom, or just really gross?","|cFFFFD200Treasure: |rSprouting Growth|n|cFFFFD200Zone: |rMaldraxxus",2949,171987,335765,2027951,7,2,0,6,7,0
 "That place on your back you can't quite scratch? Get the help of this little guy. Problem solved.","|cFFFFD200Pet Battle: |rMaldraxxus",2950,172130,0,3386321,3,131098,4,6,7,0
 "The bubbles inside of these ooze creatures make a very satisfying pop noise when they finally surface and rupture.","|cFFFFD200Treasure: |rSlime-Coated Crate|n|cFFFFD200Zone: |rMaldraxxus",2952,172132,335966,3459800,5,2,0,6,7,0
-,,3000,173373,0,3065166,4,32802,-1,6,7,0
 "One of Plague Deviser Marileth's first creations, Shy Melvin was too timid for the demands placed on slimes by the House of Plagues.","|cFFFFD200Drop: |rDeadly Dapperling|n|cFFFFD200Zone: |rMaldraxxus",2953,172134,335969,3459798,5,2,0,6,7,0
 "A parasite that latches onto some of the larger beasts of Maldraxxus and drinks until fully-grown, one wonders how the beasts don't manage to notice.","|cFFFFD200Covenant Feature: |rThe Ember Court|n|cFFFFD200Covenant: |rVenthyr|n|n|cFFFFD200Covenant Feature: |rQueen's Conservatory|n|cFFFFD200Covenant: |rNight Fae|n|n|cFFFFD200Covenant Feature: |rPath of Ascension|n|cFFFFD200Covenant: |rKyrian|n|n|cFFFFD200Covenant Feature: |rAbomination Factory|n|cFFFFD200Covenant: |rNecrolord",2954,172135,335972,3860397,4,2,2,6,7,0
 "Though they are quite squishy while young, the bloodlouse will eventually grow hardened plates around its entire body.","|cFFFFD200Drop: |rSmorgas the Feaster|n|cFFFFD200Zone: |rMaldraxxus",2955,172136,335974,3860399,4,2,0,6,7,0
@@ -2043,6 +2040,9 @@ Cats go to Revendreth.","|cFFFFD200In-Game Shop|r ",2890,171025,333570,3604137,7
 ,,2993,173328,0,2027855,7,32802,-1,6,7,0
 ,,2994,173329,0,458967,0,32802,-1,6,7,0
 ,,2996,173332,0,132140,7,33826,-1,6,7,0
+,,2998,173376,0,1096090,7,33826,-1,6,7,0
+,,2999,173381,0,797544,7,33826,-1,6,7,0
+,,3000,173373,0,3065166,4,32802,-1,6,7,0
 ,,3001,173374,0,1394966,7,32802,-1,6,7,0
 ,,3002,173375,0,3255390,2,32802,-1,6,7,0
 ,,3003,173378,0,3255388,2,32802,-1,6,7,0
@@ -2163,7 +2163,6 @@ Cats go to Revendreth.","|cFFFFD200In-Game Shop|r ",2890,171025,333570,3604137,7
 "The garnetgullet rolls in bright red flowers to enhance its color, serving as a call to similar species and a warning to enemies.","|cFFFFD200Pet Battle: |rKorthia",3135,179250,0,3931158,4,26,4,6,7,0
 "With Korthia torn asunder by the Jailer, the few species that remain must be archived.","|cFFFFD200Drop: |rZelnithop|n|cFFFFD200Zone: |rKorthia",3136,179251,353663,3931157,4,2,0,6,7,0
 "The hide color of this species is more rare on Korthia, and helps it hide from predators. And mawsworn, in this case.","|cFFFFD200Drop:|r Death's Advance Supplies|n|cFFFFD200Zone:|r Korthia",3137,179252,353664,3931155,4,2,0,6,7,0
-"Three parts planning, one part danger, one part noodle.","|cFFFFD200Profession:|r Protoform Synthesis|n",3207,182735,361400,4095284,7,2,3,6,7,0
 "A domesticated species, it is quite calm and seems hungry.","|cFFFFD200Vendor: |rDuchess Mynx|n|cFFFFD200Zone: |rKorthia|n|cFFFFD200Faction: |rDeath's Advance - Honored|n|cFFFFD200Cost: |r50|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h 1500|Hcurrency:1767|h|TInterface\ICONS\INV_Stygia.BLP:0|t|h",3138,179253,353665,3931159,4,2,2,6,7,0
 "Devourers exist throughout the In-Between of various types and levels of power, but always seeking anima.","|cFFFFD200Pet Battle: |rKorthia",3139,179256,0,3924117,7,26,4,6,7,0
 "It only has two teeth, and they both mean business.","|cFFFFD200Drop:|r Supplies of the Archivists' Codex|n|cFFFFD200Zone:|r Korthia",3140,179255,353666,3924116,7,2,0,6,7,0
@@ -2198,6 +2197,7 @@ Cats go to Revendreth.","|cFFFFD200In-Game Shop|r ",2890,171025,333570,3604137,7
 "One part shell. One part claw. As many parts resilience as need be.","|cFFFFD200Profession: |rProtoform Synthesis",3204,182504,361157,3922918,4,2,3,6,7,0
 "Some of the smaller scarabids of Zereth Mortis have metallic outer shells to protect themselves. It also makes them look fabulous.","|cFFFFD200Pet Battle: |rZereth Mortis",3205,182568,0,3922919,4,26,4,6,7,0
 "This scarabid's brightly colored shell makes it more interesting to potential mates. Unfortunately, this also makes them interesting to potential predators.","|cFFFFD200Pet Battle: |rZereth Mortis",3206,182691,0,3922921,4,26,4,6,7,0
+"Three parts planning, one part danger, one part noodle.","|cFFFFD200Profession:|r Protoform Synthesis|n",3207,182735,361400,4095284,7,2,3,6,7,0
 "The distinctive red coloration of these viperids serves as a warning to potential predators: 'eat at your own risk!'","|cFFFFD200Pet Battle: |rZereth Mortis",3208,182758,0,4095288,7,26,4,6,7,0
 "Where does a 350-pound viperid sit? Anywhere it wants.","|cFFFFD200Pet Battle: |rZereth Mortis",3209,182760,0,4095284,7,26,4,6,7,0
 "Viperids can sit still for hours, silently awaiting their prey.","|cFFFFD200Pet Battle: |rZereth Mortis",3210,182768,0,4095286,7,26,4,6,7,0
@@ -2230,7 +2230,6 @@ Cats go to Revendreth.","|cFFFFD200In-Game Shop|r ",2890,171025,333570,3604137,7
 "Looks like Ben'jin and Maka'fon have kept busy since you last saw them. Maka'jin is ready for adventure but will settle for a large pile of leafy greens.","|cFFFFD200Trading Post|r",3242,185322,366833,4559236,7,16466,2,6,7,0
 "He has a heart of gold. Literally. These shiny good-boys are all the rage with affluent gnomes everywhere.","|cFFFFD200Trading Post|r",3243,183686,366841,1567069,9,16466,2,6,7,0
 "Fooled aeons ago by the clever loa of death into a bargain of unceasing service, this tiny ancient being carries out his duties eternally red with rage.","|cFFFFD200Trading Post|r",3244,185324,366842,2027568,3,16466,2,6,7,0
-"As small as it is, it's no wonder this little duckling got lost in time.",,3308,189145,375336,4048818,8,16416,-1,6,7,0
 "The name 'Beepbop' followed by the words 'Made by Threadis' are roughly but lovingly scratched into the bottom plate on this tiny nerubian-crafted bot.","|cFFFFD200World Event:|r Children's Week",3245,185425,367189,4235634,9,2,6,6,7,0
 ,,3246,185475,0,236446,2,16400,-1,6,7,0
 "This isn't the real Pocopoc, but it provided this replica to you for use outside Zereth Mortis. Its details are so accurate as to be utterly convincing to anyone who hasn't spent lots of time with the real one.","|cFFFFD200Vendor: |rOlea Manu|n|cFFFFD200Zone: |rZereth Mortis|n|cFFFFD200Cost: |r500|Hcurrency:1979|h|TInterface\ICONS\INV_Trinket_ProgenitorRaid_02_Blue.BLP:0|t|h",3247,185477,367376,4327611,5,147,2,41,7,0
@@ -2290,6 +2289,7 @@ Quack.,"|cFFFFD200Pet Battle: |rOhn'ahran Plains, Thaldraszus, The Waking Shores
 "What do you feed a cute little duckling? What? No, not cheese and quackers! Quackers aren't healthy for ducks.","|cFFFFD200Vendor: |rPakak|n|cFFFFD200Zone: |rValdrakken|n|cFFFFD200Cost: |r1|Hitem:197788|h|TInterface\ICONS\INV_Misc_Food_Meat_Cooked_06.blp:0|t|h 1|Hitem:197789|h|TInterface\ICONS\INV_Misc_Food_99.blp:0|t|h 3|Hitem:197792|h|TInterface\ICONS\INV_Misc_FortuneCookie_color03.BLP:0|t|h",3303,189140,375312,4048815,8,2,2,6,7,0
 "Beep. Beep. Beep. Quack.","|cFFFFD200Profession: |rEngineering",3306,189142,375321,4048816,8,2,3,6,7,0
 "This is the terror that flaps o'er the Dragon Isles. This is the winged nightmare that pecks at your emerald dreams. What? No it's not Deathwing, it's a duck!","|cFFFFD200Pet Battle: |rOhn'ahran Plains, The Waking Shores, Valdrakken",3307,189144,429053,4048817,8,26,4,6,7,0
+"As small as it is, it's no wonder this little duckling got lost in time.",,3308,189145,375336,4048818,8,16416,-1,6,7,0
 "These beautiful, elusive birds have very erratic migratory patterns, which can be difficult to track, leading some explorers to erroneously believe ducks simply didn't exist.","|cFFFFD200Treasure:|r Slightly Chewed Duck Egg|n|cFFFFD200Zone:|r Ohn'ahran Plains|n",3309,189133,375344,3953211,2,2,0,6,7,0
 "In the mountain air, frost lingers upon the grass as a storm rolls in.","|cFFFFD200Drop:|r World Drop|n|cFFFFD200Weather:|r Elemental Storm (Air)|n|cFFFFD200Zone:|r The Waking Shores, Ohn'ahran Plains, The Azure Span, Thaldraszus",3310,189132,389384,4554444,6,2,0,6,7,0
 "Its eyes can see the flick of a mouse tail from leagues away.","|cFFFFD200Drop:|r Grand Hunt Spoils|n",3311,189134,389429,4094306,2,82,0,6,7,0
@@ -2385,7 +2385,6 @@ Quack.,"|cFFFFD200Pet Battle: |rOhn'ahran Plains, Thaldraszus, The Waking Shores
 ,,3423,199940,0,2399293,8,32816,-1,6,7,0
 ,,3424,200003,0,2399293,8,33840,-1,6,7,0
 ,,3425,200004,0,2399293,8,50200,-1,6,7,0
-"The call of the lithengale is unique among birds in that it has a persistent, driving rhythm.","|cFFFFD200Pet Battle: |rZaralek Cavern",3486,203358,0,4870956,2,26,4,6,7,0
 "This creature is usually known to be quite docile, but try to stick a carrot in its face and YOU WILL lose feeling in your fingers.","|cFFFFD200Reputation:|r Winterpelt Furbolg|n|cFFFFD200Zone:|r Winterpelt Hollow|n",3427,200259,398170,4905304,6,18,2,6,7,0
 ,,3429,200684,0,237007,6,33840,-1,6,7,0
 ,,3430,200692,0,237008,6,33840,-1,6,7,0
@@ -2434,7 +2433,7 @@ Quack.,"|cFFFFD200Pet Battle: |rOhn'ahran Plains, Thaldraszus, The Waking Shores
 "Boulderfangs are known to make cozy nests in cabinets, shoes, and other inconvenient places.","|cFFFFD200Pet Battle: |rZaralek Cavern",3483,203311,0,5045824,7,26,4,6,7,0
 "Despite being made mostly of rock, these creatures can fly. Some attribute this to the strength of their wings, but most agree it's probably just magic.","|cFFFFD200Pet Battle: |rZaralek Cavern",3484,203312,0,5009626,6,26,4,6,7,0
 "Not all moths spin silk. These moths spin lies.","|cFFFFD200Pet Battle: |rZaralek Cavern",3485,203313,0,5015301,2,26,4,6,7,0
-,,3587,206907,0,4048813,9,32,-1,6,7,0
+"The call of the lithengale is unique among birds in that it has a persistent, driving rhythm.","|cFFFFD200Pet Battle: |rZaralek Cavern",3486,203358,0,4870956,2,26,4,6,7,0
 "Because their dens tend to be close to drogbar settlements, these snails are both faster and stronger than those on the surface.","|cFFFFD200Pet Battle: |rZaralek Cavern",3487,203364,429073,5003562,4,26,4,6,7,0
 "The fire at the center of the world burns within its carapace.","|cFFFFD200Pet Battle: |rZaralek Cavern",3488,203367,0,5009628,6,26,4,6,7,0
 "A tiny sun seems to burn in its chest.","|cFFFFD200Pet Battle: |rZaralek Cavern",3489,203372,0,5045825,7,26,4,6,7,0
@@ -2468,7 +2467,6 @@ That price is lots and lots of cheese.","|cFFFFD200Achievement: |rThe Gift of Ch
 "Sure it's just a rock, but how much can it lift?","|cFFFFD200Treasure: |rChest of Massive Gains|n|cFFFFD200Zone: |rZaralek Cavern",3533,204303,408110,1322283,6,2,0,6,7,0
 "Jerrie was once an ordinary rock mouse. He still is, in fact.",,3534,204305,408130,4616693,4,16386,-1,6,7,0
 "These snails are especially prized by many drogbar snail-racers for being fast and looking fantastic.","|cFFFFD200Vendor: |rSaccratros|n|cFFFFD200Zone: |rZaralek Cavern|n|cFFFFD200Cost: |r50|Hitem:204727|h|TInterface\ICONS\INV_Misc_CuriousCoin.BLP:0|t|h",3535,204320,408150,5003559,4,2,2,6,7,0
-"Keep it out of your backpack or it will eat all your food and then take a nap.","|cFFFFD200Pet Battle: |rEmerald Dream",4276,211177,429068,4748412,4,26,4,6,7,0
 "While not as fast as some of the other snails in the Zaralek Cavern, Bashful makes up for it with sheer power.","|cFFFFD200Quest: |rA Race To The Finish|n|cFFFFD200Zone: |rZaralek Cavern",3536,204321,408153,5003563,4,82,1,6,7,0
 "Known to hide money in its shell.","|cFFFFD200Vendor: |rPonzo|n|cFFFFD200Zone: |rZaralek Cavern|n|cFFFFD200Cost: |r45|Hitem:205188|h|TInterface\ICONS\INV_Stone_WeightStone_08.blp:0|t|h",3537,204323,408158,5003560,4,2,2,6,7,0
 "Layers of rocky skin make Ambershells very tough to hurt.","|cFFFFD200Quest: |rA Race To The Finish|n|cFFFFD200Zone: |rZaralek Cavern",3538,204324,408161,5003564,4,82,1,6,7,0
@@ -2508,6 +2506,7 @@ That price is lots and lots of cheese.","|cFFFFD200Achievement: |rThe Gift of Ch
 "Also known as the Lord of Lies, Baa'lial is a master of deceit.","|cFFFFD200Promotion:|r Greedy Emissary",3580,205637,411791,5159899,5,16466,7,6,7,0
 "The light of the new legacy illuminates the path you forge.","|cFFFFD200Treasure:|rWayward Motes of Nasz'uro |n",3581,205649,411800,5098442,6,210,10,6,7,0
 "Blub's heart has always been bigger than her tank, but once the rest of her got too big she had to find a new home. Fortunately, she can now travel with you and see all the marvels of the world!","|cFFFFD200Trading Post|r|n",3582,205795,412389,4777763,8,82,11,6,7,0
+,,3587,206907,0,4048813,9,32,-1,6,7,0
 "Solid and dependable, Iggy is always ready for a fierce battle or a gentle metaphor.","|cFFFFD200Quest: |rA Solid Pet|n|cFFFFD200Zone: |rValdrakken",3588,207064,375090,4554457,6,82,1,6,7,0
 "Rusziona's newfound courage means she can accompany you on adventures! Nothing in all of Azeroth can stop her! Not even a duck!","|cFFFFD200Quest: |rAnatidaephobia|n|cFFFFD200Zone: |rValdrakken",3589,207176,414377,4572399,1,146,1,41,7,0
 "Bela has learned some humility since you first met her, so she likely won't boss you around too much.","|cFFFFD200Quest: |rPatience, Please|n|cFFFFD200Zone: |rValdrakken",3590,207220,414428,4572404,1,146,1,6,7,0
@@ -2536,6 +2535,7 @@ That price is lots and lots of cheese.","|cFFFFD200Achievement: |rThe Gift of Ch
 "Though this little one's flight training has yet to be completed, their playfulness and enthusiasm are already fully grown.","|cFFFFD200Promotion:|r The War Within Epic Edition|n",4266,209681,420759,5333904,2,82,7,6,7,0
 "As heir to the Lord of Outland, Maggz has always shared his family's love of violence and power. He just happens to be even more in love with pet treats.",,4267,210058,421516,4891625,5,16466,-1,6,7,0
 "The first thing you might notice about this creature is its huge expressive eyes. This is a mistake. Instead focus on its razor-sharp claws.","|cFFFFD200Pet Battle: |rEmerald Dream",4275,211110,0,2103796,7,26,4,6,7,0
+"Keep it out of your backpack or it will eat all your food and then take a nap.","|cFFFFD200Pet Battle: |rEmerald Dream",4276,211177,429068,4748412,4,26,4,6,7,0
 "Sapnibblers are always up for a game of hide and squeak.","|cFFFFD200Pet Battle: |rEmerald Dream",4277,211182,429070,4883968,4,26,4,6,7,0
 "This little one likes cheese, but most fawn do.","|cFFFFD200Pet Battle: |rEmerald Dream",4278,211288,429064,3636845,4,26,4,6,7,0
 "As younglings, these critters need a lot of naps. Fortunately, adventurers' backpacks make good napping spots.","|cFFFFD200Pet Battle: |rEmerald Dream",4279,211295,0,4899643,7,26,4,6,7,0
@@ -2596,7 +2596,6 @@ That price is lots and lots of cheese.","|cFFFFD200Achievement: |rThe Gift of Ch
 |cFFFFD200Cost: |r10000|Hcurrency:3089|h|TInterface\ICONS\Spell_Azerite_Essence_15.BLP:0|t|h",4452,220680,442337,134154,5,82,2,6,7,0
 "Awww, aren't her pedipalps adorable?","|cFFFFD200Vendor: |rVes'trak|n|cFFFFD200Zone: |rAzj-Kahet|n|cFFFFD200Cost: |r2250|Hcurrency:3056|h|TInterface\ICONS\INV_10_Tailoring_SilkRare_Color3.BLP:0|t|h",4455,222046,446820,5688871,7,2,2,6,7,0
 "Many arachnids are left to fend for themselves after hatching. It's a common topic in spider therapy.","|cFFFFD200Pet Battle: |rAzj-Kahet, City of Threads, Hallowfall, Shadowvein Extraction Site, The Ringing Deeps|n",4456,222066,445486,5688871,7,26,4,6,7,0
-"These lambs savor a journey to the beaches of Khaz Algar to rest in warm sands.","|cFFFFD200Pet Battle: |rDornogal, Isle of Dorn",4526,222775,446797,4279015,4,26,4,6,7,0
 "Tough burrowing claws make it easy for arachnids to get around subterranean areas. But it's a boring life.","|cFFFFD200Pet Battle: |rAzj-Kahet, City of Threads, Hallowfall, Shadowvein Extraction Site, The Ringing Deeps",4457,222071,445450,5688871,7,26,4,6,7,0
 "Graduation from spiderling to fully-fledged spider monster is far off for this young arachnoid.","|cFFFFD200Drop:|r |n",4458,222069,445488,5688871,7,34,0,6,7,0
 "Finally caught a blind cave skipper. He flopped helplessly for twenty minutes and then let out a burp. Great companion he is!",,4459,222081,445493,5763493,8,82,-1,6,7,0
@@ -2659,6 +2658,7 @@ That price is lots and lots of cheese.","|cFFFFD200Achievement: |rThe Gift of Ch
 "The sound of the troglofrog echoing throughout deep caverns sounds almost like... ragtime music?","|cFFFFD200Pet Battle: |rAzj-Kahet, City of Threads, Deepforge Golemworks, Hallowfall, Isle of Dorn, The Ringing Deeps",4522,222739,446768,2399263,8,26,4,6,7,0
 "Brightly colored means do not touch. Red is nature's warning light!","|cFFFFD200Vendor: |rWorld Vendors|n|cFFFFD200Cost: |r50|Hitem:163036|h|TInterface\ICONS\INV_Currency_PetBattle.BLP:0|t|h",4524,222764,446791,2399260,8,2,2,6,7,0
 "Protosheep spend winters bereft their flowers. When the seasons turn, the plains are filled with a variety of earthy, sweet scents.","|cFFFFD200Pet Battle: |rIsle of Dorn",4525,222774,446796,4279015,4,26,4,6,7,0
+"These lambs savor a journey to the beaches of Khaz Algar to rest in warm sands.","|cFFFFD200Pet Battle: |rDornogal, Isle of Dorn",4526,222775,446797,4279015,4,26,4,6,7,0
 "Counting sheep to a dream of springtime.","|cFFFFD200Treasure: |rMosswool Flower|n|cFFFFD200Zone: |rIsle of Dorn",4527,222782,446798,4279015,4,82,0,6,7,0
 "Mosswools appreciate a seasonal shear.",,4528,222777,446799,4279015,4,58,-1,6,7,0
 "Expert Earthen florists are capable of arranging beautiful floral patterns upon the backs of protosheep.","|cFFFFD200Pet Battle: |rIsle of Dorn",4529,222778,446800,4279015,4,26,4,6,7,0
@@ -2734,6 +2734,7 @@ PREFERRED HERO: BIG.","|cFFFFD200Promotion|r |n",4617,229890,463242,5869666,9,16
 RELAXATION LEVEL: MAXIMUM.
 INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,5869665,9,16450,7,254,7,0
 "These small krolusks seem to prefer the sandy shoals and high humidity of the isles' many beaches.","|cFFFFD200Pet Battle: |rSiren Isle",4628,230394,0,1573605,7,26,4,6,7,0
+"A master of distractions, Brrrgl can steal your heart with a dance, a fish or some friends.","|cFFFFD200Promotion|r |n",4629,198987,464798,4693217,0,16466,7,6,7,0
 "Gill'el stepped down from leading Frostfin clan to commune with the elements. His return has sparked excitement in all.",|cFFFFD200Promotion|r,4630,230834,464808,5834819,0,16466,7,939,940,0
 "Eagerly attends every cookout. He just wants to grill for gob's sake!","|cFFFFD200Achievement: |rFamily Battler of Undermine|n|cFFFFD200Category: |rBattle",4631,231469,471902,5928915,7,82,5,6,7,0
 "He's just a bit tuckered out. He's just a little guy.","|cFFFFD200Vendor: |rLab Assistant Laszly|n|cFFFFD200Zone: |rUndermine|n|cFFFFD200Cost: |r6500|Hcurrency:2815|h|TInterface\ICONS\SPELL_AZERITE_ESSENCE14.BLP:0|t|h",4632,231468,471904,5928912,7,2,2,6,7,0
@@ -2794,7 +2795,6 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "Reaching for what you thought was a pile of plunder turned out to be Sparklesnap's treasure-laden shell. After mistakenly petting his back, he now eagerly follows you.","|cFFFFD200Special Event: |rPlunderstorm",4692,233797,471479,5559622,8,16466,0,6,7,0
 "Lab leaks are sometimes dangerous. Sometimes, they're cute. Sometimes, both!","|cFFFFD200Pet Battle: |rUndermine",4693,231728,471898,3459799,5,26,4,6,7,0
 "Previous owners of the crate have reported the disappearance of other pets from their collection.","|cFFFFD200World Event:|r Winter Veil",4694,233965,471751,133202,5,147538,6,33,7,0
-"In the wrong place at the wrong time.","|cFFFFD200Drop:|r Delve's End of Run Rewards",4959,256278,1268704,2399292,7,210,0,6,7,0
 "Parley is a rather serious and grumpy bird. If you value your eyeballs, it's best not to ask if Parley wants a cracker.","|cFFFFD200Special Event: |rPlunderstorm",4695,233967,471798,4395379,2,16466,0,6,7,0
 "People get turned into rats sometimes. It's not that weird.","|cFFFFD200Quest:|r Unsolicited Feedback|n|cFFFFD200Zone: |rUndermine",4701,234071,472194,6351952,4,2,1,6,7,0
 "Once protected by the thick forests of the isle, these smaller and less aggressive krolusks have had to rapidly adapt to their recently deforested home.","|cFFFFD200Pet Battle: |rSiren Isle",4702,234097,0,1573607,7,26,4,6,7,0
@@ -2829,7 +2829,6 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 ,"|cFFFFD200Pet Battle: |rUndermine",4745,237721,0,5847067,4,32802,4,6,7,0
 ,"|cFFFFD200Pet Battle: |rUndermine",4746,237719,0,5847065,4,32802,4,6,7,0
 "For so many years Mathias Shaw had his eyes and ears gathering intelligence around Azeroth. Now at least some eyes have come home.","|cFFFFD200Treasure:|r Valeera's Corrupted Chest|n|cFFFFD200Zone:|r Vision of Stormwind (Revisited)",4747,237850,1218378,3004126,5,2,0,41,7,0
-"This watcher's ennui is as eternal as the struggle between the Light and the Void.","|cFFFFD200Drop:|r Vibrating Box|n|cFFFFD200Zone: |rK'aresh",4828,245475,1238271,7119296,5,2,0,6,7,0
 "Stormwind's Trade District sees many goods and animals pass through its auction house. Once the parrots of Stranglethorn were an expensive luxury. Now those present when N'zoth took over are a scourge.","|cFFFFD200Treasure:|r Wyrmbane's Corrupted Chest|n|cFFFFD200Zone:|r Vision of Stormwind (Revisited)",4748,237852,1218379,2103815,2,2,0,6,7,0
 "A creature prized by rogues for its venom. Many lived in the many holes and warrens of the Drag, but after the fall these new horrors emerged to menace the survivors.","|cFFFFD200Treasure:|r Garona's Corrupted Chest|n|cFFFFD200Zone:|r Vision of Orgrimmar (Revisited)|n",4749,237855,1218381,132195,7,2,2,6,7,0
 "Rarely raised in captivity, Tallstrider's are extremely territorial. A small clutch of eggs was found during a hunt, and a tauren trainer came to Orgrimmar to show them off. However, after the fall, they have become deadly once more. So far, no one has been able to direct their corrupted forms.","|cFFFFD200Treasure:|r Geya'rah's Corrupted Chest|n|cFFFFD200Zone:|r Vision of Orgrimmar (Revisited)|n",4750,237856,1218383,132198,2,2,0,6,7,0
@@ -2859,6 +2858,7 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "This baby thorntail's favorite activity is splashing in small puddles.","|cFFFFD200Drop:|r Vibrating Box|n|cFFFFD200Zone: |rK'aresh",4825,245215,1237377,6159151,4,2,0,6,7,0
 "This little thorntail just loves to get into scraps and scrapes with its greatest foe: lapbugs.","|cFFFFD200Drop:|r Vibrating Box|n|cFFFFD200Zone: |rK'aresh",4826,245217,1237379,6159150,4,2,0,6,7,0
 "Early attempts to integrate with the ecosystem resulted in multiple specimens being eyeblasted.","|cFFFFD200Drop:|r Vibrating Box|n|cFFFFD200Zone: |rK'aresh",4827,245474,1238270,7119296,5,2,0,6,7,0
+"This watcher's ennui is as eternal as the struggle between the Light and the Void.","|cFFFFD200Drop:|r Vibrating Box|n|cFFFFD200Zone: |rK'aresh",4828,245475,1238271,7119296,5,2,0,6,7,0
 "It waits and watches from the shadows. Softly. Softly.","|cFFFFD200Vendor: |rShad'anis|n|cFFFFD200Zone: |rK'aresh|n|cFFFFD200Cost: |r4|Hcurrency:3303|h|TInterface\ICONS\INV_Misc_Coin_08.blp:0|t|h",4829,245476,1238272,7119389,5,18,2,6,7,0
 "Ever watchful, never blinking.","|cFFFFD200Vendor: |rMaterialist Ophinell|n|cFFFFD200Zone: |rTwilight Highlands|n|cFFFFD200Cost: |r30|Hcurrency:3319|h|TInterface\ICONS\INV12_Twilight_ Blade_Cultist_Insignia.BLP:0|t|h",4830,245477,1238273,7119297,5,16402,2,6,7,0
 "While not viewed as insightful enough to be a Watcher just yet, he's on the lookout for others to share his vision with.","|cFFFFD200Faction: |rManaforge Vandals|n|cFFFFD200Renown: |r13|n|cFFFFD200Location: |rShadow Point",4832,245479,1238275,7119298,5,18,1,6,7,0
@@ -2923,7 +2923,6 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "A rare auspicious beast in Pandaria. Well-traveled hozen call it a ""mobile luck amplifier.""","|cFFFFD200In-Game Shop|r",4902,252686,1256380,7315561,4,16466,9,34,60,0
 "Curious and inquisitive, this starry-eyed whelpling has big dreams and a wish to explore every world in the cosmos.","|cFFFFD200Promotion|r ",4903,252859,1257069,7317259,1,16466,7,6,7,0
 "Hatched from a long-forgotten egg, this scruffy little eagle has decided you're its new flock, whether you're ready or not.","|cFFFFD200Zone: |rZul'Aman",4906,253399,1258975,7210234,4,146,0,6,7,0
-"Truly evil, undeniably powerful... but above all, spectacularly lazy.","|cFFFFD200Drop:|r Nullaeus",4958,256265,1268687,5041293,6,210,0,6,7,0
 "No one knows how Lil' Coalee got his name. Was it his black heart? Was it his love for a warm fire? Was it simply that one of his parents were Big Coalee. Asking him yields no answers, only rage.","|cFFFFD200Promotion|r ",4907,254356,1261676,4891621,5,16466,9,6,7,0
 "Lil' Ashlee quietly bides her time waiting for a power vacuum. Once in power Lil' Ashlee will bring fun, merriment and fire to all!","|cFFFFD200Promotion|r ",4908,254359,1261687,4891622,5,16466,9,6,7,0
 "After getting lost in the thick of battle, this hawkstrider chick needs a new home.","|cFFFFD200World Quest: |rThe Battle of the Bridge|n|cFFFFD200Zone: |rSilvermoon City",4909,254647,1262832,6703755,4,210,1,6,7,0
@@ -2952,6 +2951,8 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "It doesn't bite. It rips and tears.","|cFFFFD200Vendor: |rNaleidea Rivergleam|n|cFFFFD200Zone: |rSilvermoon City|n|cFFFFD200Cost: |r10000|Hcurrency:2803|h|TInterface\ICONS\INV_Misc_ElvenCoins.blp:0|t|h",4955,256272,1268693,1723704,7,210,2,6,7,0
 "Waddles around in a constant cloud of spores. Harmless? Hard to say--we're still waiting on the research team... or what's left of them.","|cFFFFD200Drop:|r Delve's End of Run Rewards",4956,256237,1267219,5791588,6,210,0,6,7,0
 "Nothing is known for certain, though some believe it calls the night sky its home.","|cFFFFD200Drop:|r Delve's End of Run Rewards",4957,256282,1268718,7439212,5,210,0,6,7,0
+"Truly evil, undeniably powerful... but above all, spectacularly lazy.","|cFFFFD200Drop:|r Nullaeus",4958,256265,1268687,5041293,6,210,0,6,7,0
+"In the wrong place at the wrong time.","|cFFFFD200Drop:|r Delve's End of Run Rewards",4959,256278,1268704,2399292,7,210,0,6,7,0
 "A curious species found only within treasure chests. Harmless enough, unless you happen to be wearing jewelry.","|cFFFFD200Drop:|r Delve's End of Run Rewards",4960,256238,1267222,1618563,7,210,0,6,7,0
 "Very unhappy. Always goes for the jugular. Kind of cute.","|cFFFFD200Drop:|r Delve's End of Run Rewards|n",4961,256269,1268690,7119302,7,210,0,6,7,0
 "Warning: It may root against you.","|cFFFFD200Trading Post|r",4963,256559,1269346,7467152,6,16466,11,6,7,0
@@ -2980,7 +2981,6 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "The eagles of Zul'Aman are a regal species yet they have suffered without Akil'zon watching over them. Faithbreaker Ger'lok has been especially cruel testing his dark magic on the young eaglets.","|cFFFFD200Ritual Site:|r Broken Throne ",5017,261676,1286610,7210236,2,82,0,6,7,0
 "Separated from his mother when they were captured. Chubs is sad but fierce. He takes pride when he can bite his Twilight Blade handlers hands at feeding time.","|cFFFFD200Ritual Site:|r Broken Throne",5019,261684,1286634,7523130,7,82,0,6,7,0
 "The naga's mix of arcane and void magics have disturbed the mana wyrms around Daggerspine Point making them extremely hostile. The very few manalings remaining in the aftermath of their ritual are showing unique abilities.","|cFFFFD200Drop: |rMana-Gorged Greatwyrm|n|cFFFFD200Ritual Site: |rDaggerspine Point",5020,262066,1287339,1386549,5,2,0,6,7,0
-"On wings of white with torch to bear; a feathered friend by spoken prayer.","|cFFFFD200Vendor: Talebound|r |n",5169,273981,1314175,5547301,2,2,2,6,7,0
 "The loyal snapdragon are the perfect companion to any naga. They adapt well to their environment especially when the environment likes to adapt them.","|cFFFFD200Ritual Site: |rDaggerspine Point",5021,262089,1287374,2766227,8,82,0,6,7,0
 "Ravaged by the invading naga, many hawkstriders died in the area of Daggerspine Point. It is rare to find any of their young yet alive.","|cFFFFD200Ritual Sites: |rDaggerspine Point",5022,262090,1287376,6703754,4,82,10,6,7,0
 "This curious kitten has been hanging around one too many ritual sites.","|cFFFFD200Ritual Sites: |rRustling Underbrush",5023,262092,1287380,7390433,7,82,0,6,7,0
@@ -3007,6 +3007,7 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 ,"|cFFFFD200Promotion:|r BlizzCon 2026",5064,264863,1293301,7845057,0,82,7,6,7,0
 "A true Abyss Angler, certified by Depthdiver Jeju himself.","|cFFFFD200Vendor: |rDepthdiver Tu'nakit|n|cFFFFD200Zone: |rZul'Aman|n|cFFFFD200Cost: |r2400|Hcurrency:3373|h|TInterface\ICONS\Item_enchantedpearl.blp:0|t|h|n|n",5065,264933,1293499,2205592,4,154,10,6,7,0
 "These Aqir Scuttlers are persistent and among the most numerous of the many Aqir creatures.","|cFFFFD200Vendor: |rEstelia Archtender|n|cFFFFD200Zone: |rSilvermoon City|n|cFFFFD200Cost: |r1000|Hcurrency:3316|h|TInterface\ICONS\INV_112_RaidTrinkets_VoidPrism.BLP:0|t|h",5066,265740,1295644,134315,4,210,5,6,7,0
+,"|cFFFFD200In-Game Shop|r|n",5067,265748,1295658,7864628,7,16466,9,6,7,0
 "The winged aqir are very fast and agile, and their wings provide a nice breeze on a warm afternoon.","|cFFFFD200Vendor: |rEstelia Archtender|n|cFFFFD200Zone: |rSilvermoon City|n|cFFFFD200Cost: |r1000|Hcurrency:3316|h|TInterface\ICONS\INV_112_RaidTrinkets_VoidPrism.BLP:0|t|h",5068,265755,1295663,2103856,2,210,2,6,7,0
 "As potent as he is diminutive.","|cFFFFD200Vendor:|r Second Mate Sluggs",5070,265786,1295938,5041291,6,210,2,6,7,0
 "They're so cute when they're young! You still don't want to touch it...","|cFFFFD200Vendor: |rSkull of Er'inye|n|cFFFFD200Zone: |rVaults of Atal'Utek|n|cFFFFD200Cost: |r5000|Hcurrency:3448|h|TInterface\ICONS\INV_121_Ulatek_Currency.BLP:0|t|h",5071,266464,1297094,8032870,7,210,2,6,7,0
@@ -3016,6 +3017,7 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "A floating heart of magic drives a body made for the finish.","|cFFFFD200Vendor: |rConstruct V'anore|n|cFFFFD200Zone: |rSilvermoon City|n|cFFFFD200Cost: |r1200|Hcurrency:3392|h|TInterface\ICONS\INV_10_ElementalCombinedFoozles_Blood.BLP:0|t|h",5076,266833,1297702,7881305,9,18,2,6,7,0
 ,,5077,266834,1297703,7881306,9,32,-1,6,7,0
 "Each step hums with mana; each punch ends the chase.","|cFFFFD200Vendor: |rConstruct V'anore|n|cFFFFD200Zone: |rSilvermoon City|n|cFFFFD200Cost: |r1200|Hcurrency:3392|h|TInterface\ICONS\INV_10_ElementalCombinedFoozles_Blood.BLP:0|t|h",5078,266835,1297704,7881307,9,18,2,6,7,0
+"Pinky just hatched and is ready for adventure. But naptime may take precedence.",|cFFFFD200Promotion|r|n,5080,266912,1297823,7889090,1,16466,9,6,7,0
 "Ula'tek's venom gave rise to new color variants of wind serpents, like this little pink one.","|cFFFFD200Drop: |rWriggling Venom-Soaked Satchel|n|cFFFFD200Zone: |rThe Coiled Isle",5092,267689,1299089,8125117,7,210,0,6,7,0
 "Demands scritches and blood sacrifices.","|cFFFFD200Vendor: |rJan'sari the Watchful|n|cFFFFD200Zone: |rThe Coiled Isle|n|cFFFFD200Cost: |r2500|Hcurrency:3316|h|TInterface\ICONS\INV_112_RaidTrinkets_VoidPrism.BLP:0|t|h|n|n",5093,267805,1299255,8125118,7,210,2,6,7,0
 "The winged aqir are very fast and agile, and their wings provide a nice breeze on a warm afternoon.","|cFFFFD200Vendor: |rEstelia Archtender|n|cFFFFD200Zone: |rSilvermoon City|n|cFFFFD200Cost: |r2000|Hcurrency:3316|h|TInterface\ICONS\INV_112_RaidTrinkets_VoidPrism.BLP:0|t|h",5100,268483,1301393,2103895,2,82,2,6,7,0
@@ -3039,14 +3041,13 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "Big Mon was all alone until he found an injured snakebiter. He nursed the snakebiter back to health and named him Lil' Mon. Big Mon may have been undead, but he wasn't heartless. He loved Lil' Mon and would do anything to protect his only friend.","|cFFFFD200Drop:|r Big Mon|n|cFFFFD200Zone:|r The Coiled Isle|n",5137,271772,1309175,2027894,7,210,0,6,7,0
 "Got into a spot of trouble digging through magical garbage in Silvermoon. Luckily, you were there to help him out!","|cFFFFD200Discovery:|r Silvermoon City|n",5164,273775,1313813,8284165,4,82,10,6,7,0
 "Oh faithful friend, here at my side, through darkened tales to track and guide.","|cFFFFD200Vendor: Talebound|r ",5168,273980,1314164,5279603,7,82,2,6,7,0
+"On wings of white with torch to bear; a feathered friend by spoken prayer.","|cFFFFD200Vendor: Talebound|r |n",5169,273981,1314175,5547301,2,2,2,6,7,0
 "In blackened woods, where foes do dare, even the dark needs friends to care.","|cFFFFD200Vendor: Talebound|r ",5170,274233,1315041,2030683,5,16386,2,6,7,0
 "From fog and salt, where waters flow, in blackened depths small shadows grow.","|cFFFFD200Vendor: Talebound|r",5171,274252,1315373,5788266,0,16386,2,6,7,0
+"This creature is always watching you. It is a bit unsettling.",|cFFFFD200Promotion|r,5173,274350,1315275,8284180,5,16466,7,6,7,0
+"Kabonk isn't the most coordinated critter, but this kid's a bright little spark full of pent-up energy.","|cFFFFD200In-Game Shop|r",5178,275386,1318074,8145463,7,16466,9,6,7,0
 "Small in nature, plenty of strength.","|cFFFFD200Trading Post|r",5184,276413,1320926,8415179,7,16466,11,6,7,0
 "Once sat alone in a boggy marsh. Now eager to join on your adventures.","|cFFFFD200Trading Post|r",5185,276417,1320950,8415180,7,16466,11,6,7,0
 "Small in nature, mighty in spirit.","|cFFFFD200Trading Post|r",5186,276418,1320954,8415181,7,16466,11,6,7,0
 "It's not clear how Frump got her name, but she loves being an enigma.","|cFFFFD200Trading Post|r",5187,276419,1320959,8415182,7,16466,11,6,7,0
 "So much holiday spirit inside an itty-bitty amount of snow, it only makes sense to share it with the world!","|cFFFFD200World Event:|r Feast of Winter Veil|n",5188,276433,1320982,655957,5,16466,6,6,7,0
-"Pinky just hatched and is ready for adventure. But naptime may take precedence.",|cFFFFD200Promotion|r|n,5080,266912,1297823,7889090,1,16466,9,6,7,0
-"This creature is always watching you. It is a bit unsettling.",|cFFFFD200Promotion|r,5173,274350,1315275,8284180,5,16466,7,6,7,0
-,"|cFFFFD200In-Game Shop|r|n",5067,265748,1295658,7864628,7,16466,9,6,7,0
-"A master of distractions, Brrrgl can steal your heart with a dance, a fish or some friends.","|cFFFFD200Promotion|r |n",4629,198987,464798,4693217,0,16466,7,6,7,0

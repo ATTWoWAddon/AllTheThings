@@ -388,7 +388,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Harbinger Skyriss.","The Arcatraz",,660,-1,-1,0,14805,1,10,0,15,236414,0,4322,0,0,0,0
 "Defeat Kael'thas Sunstrider.","Magister's Terrace",,661,-1,-1,0,14805,1,10,0,16,250117,0,4318,0,0,0,0
 "Owner of the World of Warcraft Collector's Edition Mini-Diablo pet.","Collector's Edition: Mini-Diablo",,662,-1,-1,0,15268,1,0,133120,16,132787,0,2247,0,0,0,0
-"Total kills","Total kills",,1197,-1,-1,0,128,0,0,9,1,136243,0,1159,0,0,0,0
 "Owner of the World of Warcraft Collector's Edition Panda pet.","Collector's Edition: Panda",,663,-1,-1,0,15268,1,0,133120,17,132494,0,5799,0,0,0,0
 "Owner of the World of Warcraft Collector's Edition Zergling pet.","Collector's Edition: Zergling",,664,-1,-1,0,15268,1,0,133120,18,136217,0,20087,0,0,0,0
 "Owner of the The Burning Crusade's Collector's Edition Netherwhelp pet.","Collector's Edition: Netherwhelp",,665,-1,-1,0,15268,1,0,133120,19,134539,0,3740,0,0,0,0
@@ -732,6 +731,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete the Blade's Edge Mountains storylines listed below.","On the Blade's Edge",,1193,-1,-1,0,14862,0,10,131072,17,236719,0,63157,0,0,0,0
 "Complete the Netherstorm storylines listed below.","Into the Nether",,1194,-1,-1,0,14862,0,10,131072,18,236811,0,63236,0,0,0,0
 "Complete the Shadowmoon Valley storylines listed below.","Shadow of the Betrayer",,1195,-1,-1,0,14862,0,10,131072,21,236816,0,63255,0,0,0,0
+"Total kills","Total kills",,1197,-1,-1,0,128,0,0,9,1,136243,0,1159,0,0,0,0
 "Total kills that grant experience or honor","Total kills that grant experience or honor",,1198,-1,-1,0,128,0,0,9,2,136243,0,2513,0,0,0,0
 "Professions learned","Professions learned",,1199,-1,-1,0,132,0,0,1,1,136243,0,1163,0,0,0,0
 "Secondary skills at maximum skill","Secondary skills at maximum skill",,1200,-1,-1,0,132,0,0,1,3,136243,0,7766,0,0,0,0
@@ -1130,7 +1130,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Obtain a Mekgineer's Chopper or a Mechano-hog.","Get to the Choppa!",,2097,-1,-1,0,15248,1,10,131072,5,134248,0,10536,0,0,0,0
 "Obtained a Tabard of the Argent Dawn from the Scourge Invasion event.","Tabard of the Argent Dawn",,2116,-1,-1,0,15274,0,0,2048,44,135026,0,12650,0,0,0,0
 "Complete the Heroic dungeon achievements listed below.","Glory of the Hero","Mount: Red Proto-Drake",2136,-1,-1,0,168,0,25,131072,16,133127,44160,9760,0,0,0,0
-"Win 2 Twin Peaks battles.","Twin Peaking",,5208,726,-1,0,15074,0,10,131072,1,236376,0,15269,0,0,0,0
 "Complete the 10-player raid achievements listed below.","Glory of the Raider (10 player)",,2137,-1,-1,0,168,0,25,131072,17,133124,0,8905,0,0,0,0
 "Complete the 25-player raid achievements listed below.","Glory of the Raider (25 player)",,2138,-1,-1,0,168,0,25,131072,18,133074,0,10626,0,0,0,0
 "Defeat Heigan the Unclean in Naxxramas without anyone in the raid dying in 25-player mode.","The Safety Dance (25 player)",,2139,533,-1,0,14922,0,10,0,26,132301,0,9730,0,0,0,0
@@ -1159,7 +1158,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Thaddius in Naxxramas with less than 21 players in 25-player mode.","Subtraction (25 player)",,2181,533,-1,0,14922,0,10,0,32,135768,0,11207,0,0,0,0
 "Defeat Loatheb in Naxxramas without killing any spores in 10-player mode.","Spore Loser (10 player)",,2182,533,-1,0,14922,0,10,0,33,134220,0,9803,0,0,0,0
 "Defeat Loatheb in Naxxramas without killing any spores in 25-player mode.","Spore Loser (25 player)",,2183,533,-1,0,14922,0,10,0,34,134220,0,9806,0,0,0,0
-"Obtain an Aqual Quintessence.","The Fifth Element",,2496,-1,-1,0,15271,0,0,2048,18,135862,0,9976,0,0,0,0
 "Defeat Kel'Thuzad in Naxxramas while killing at least 18 abominations in his chamber in 10 player mode.","Just Can't Get Enough (10 player)",,2184,533,-1,0,14922,0,10,0,39,135774,0,9957,0,0,0,0
 "Defeat Kel'Thuzad in Naxxramas while killing at least 18 abominations in his chamber in 25-player mode.","Just Can't Get Enough (25 player)",,2185,533,-1,0,14922,0,10,0,40,135774,0,14667,0,0,0,0
 "Within one raid lockout period, defeat every boss in Naxxramas without allowing any raid member to die during any of the boss encounters in 25-player mode.","The Immortal","Title: The Immortal",2186,533,-1,0,15278,0,0,2048,10,135986,0,12500,0,0,0,0
@@ -1192,6 +1190,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Use the Spring Florist's Pouch to plant a flower in each of the deserts listed below.","Desert Rose",,2436,-1,-1,0,159,0,10,131072,13,237578,0,9963,0,0,0,0
 "Slew Prince Tenris Mirkblood and acquired his Vampiric Batling pet.","Vampire Hunter",,2456,-1,-1,0,15274,1,0,2048,3,132182,0,15013,0,0,0,0
 "Destroy each of the vehicles listed below.","Destruction Derby",,2476,571,0,0,14901,0,10,131072,6,135783,0,9970,0,0,0,0
+"Obtain an Aqual Quintessence.","The Fifth Element",,2496,-1,-1,0,15271,0,0,2048,18,135862,0,9976,0,0,0,0
 "Find your pet Spring Rabbit another one to love in each of the towns listed below.","Spring Fling",,2497,-1,0,0,159,0,10,131072,9,237000,0,12524,0,0,0,0
 "Collect 75 unique pets.","Lil' Game Hunter","Pet: Little Fawn",2516,-1,-1,1250,15118,0,10,135168,8,132599,44841,22158,0,0,0,0
 "Obtain 100 mounts (usable by a single character).","Mountain o' Mounts","Mount: Blue Dragonhawk Mount",2536,-1,1,2143,15248,0,10,135168,13,132188,44843,3059,0,0,0,0
@@ -1284,7 +1283,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Flame Leviathan with at least 1 Orbital Defense System active in 10-player mode.","Orbital Bombardment (10 player)",,2913,603,-1,0,15278,0,0,2048,79,134336,0,10374,0,0,0,0
 "Defeat Flame Leviathan with at least 2 Orbital Defense Systems active in 10-player mode.","Orbital Devastation (10 player)",,2914,603,-1,2913,15278,0,0,2048,81,134335,0,7866,0,0,0,0
 "Defeat Flame Leviathan with at least 3 Orbital Defense Systems active in 10-player mode.","Nuked from Orbit (10 player)",,2915,603,-1,2914,15278,0,0,2048,83,134337,0,11276,0,0,0,0
-"Defeat Alizabal.",Alizabal,,6108,-1,-1,0,15075,0,10,0,12,574999,0,20109,0,0,0,0
 "Defeat Flame Leviathan with 2 Orbital Defense Systems active in 25-player mode.","Orbital Devastation (25 player)",,2916,603,-1,2918,15278,0,0,2048,94,134335,0,10442,0,0,0,0
 "Defeat Flame Leviathan with 3 Orbital Defense Systems active in 25-player mode.","Nuked from Orbit (25 player)",,2917,603,-1,2916,15278,0,0,2048,100,134337,0,8613,0,0,0,0
 "Defeat Flame Leviathan with 1 Orbital Defense System active in 25-player mode.","Orbital Bombardment (25 player)",,2918,603,-1,0,15278,0,0,2048,92,134336,0,10445,0,0,0,0
@@ -1342,7 +1340,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Thorim while under the effect of Aura of Celerity in 25-player mode.","Who Needs Bloodlust? (25 player)",,2976,603,-1,0,15278,0,0,2048,136,136116,0,9136,0,0,0,0
 "Force Thorim to enter the arena while Sif is present in 10-player mode.","Siffed (10 player)",,2977,603,-1,0,15278,0,0,2048,51,298676,0,8844,0,0,0,0
 "Force Thorim to enter the arena while Sif is present in 25-player mode.","Siffed (25 player)",,2978,603,-1,0,15278,0,0,2048,137,298676,0,8670,0,0,0,0
-"Defeat Algalon the Observer in 25-player mode.","Observed (25 player)","Title: The Astral Walker",3037,603,-1,0,15278,0,0,2048,40,254087,0,4079,0,0,0,0
 "Defeat Elder Brightleaf, Elder Ironbranch and Elder Stonebark within 15 seconds of each other in 10-player mode.","Lumberjacked (10 player)",,2979,603,-1,0,15278,1,0,2048,54,132129,0,8232,0,0,0,0
 "Defeat Freya within 20 minutes of the first creature you kill in the Conservatory of Life in 10-player mode.","Con-speed-atory (10 player)",,2980,603,-1,0,15278,0,0,2048,56,236153,0,8126,0,0,0,0
 "Defeat Freya within 20 minutes of the first creature you kill in the Conservatory of Life in 25-player mode.","Con-speed-atory (25 player)",,2981,603,-1,0,15278,0,0,2048,139,236153,0,3871,0,0,0,0
@@ -1372,6 +1369,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat 9 Guardians of Yogg-Saron within 12 seconds in 25-player mode.","They're Coming Out of the Walls (25 player)",,3017,603,-1,0,15278,0,0,2048,32,298654,0,9930,0,0,0,0
 "Emblems of Conquest acquired","Emblems of Conquest acquired",,3018,-1,-1,0,15176,0,0,524289,4,136243,0,14998,0,0,0,0
 "Defeat Algalon the Observer in 10-player mode.","Observed (10 player)","Title: Starcaller",3036,603,-1,0,15278,0,0,2048,38,254087,0,9954,0,0,0,0
+"Defeat Algalon the Observer in 25-player mode.","Observed (25 player)","Title: The Astral Walker",3037,603,-1,0,15278,0,0,2048,40,254087,0,4079,0,0,0,0
 "Defeat Flame Leviathan with all 4 Orbital Defense Systems active in 10-player mode.","Orbit-uary (10 player)",,3056,603,-1,2915,15278,0,0,2048,86,134430,0,7996,0,0,0,0
 "Defeat Flame Leviathan with 4 Orbital Defense Systems active in 25-player mode.","Orbit-uary (25 player)",,3057,603,-1,2917,15278,0,0,2048,101,134430,0,0,0,0,0,0
 "Defeat XT-002 Deconstructor after destroying his heart in 10-player mode.","Heartbreaker (10 player)",,3058,603,-1,0,15278,0,0,2048,104,135455,0,8658,0,0,0,0
@@ -1434,7 +1432,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Pass one of every dish at a Bountiful Table.","Sharing is Caring",,3558,-1,-1,0,14981,0,10,131072,10,135928,0,7623,0,0,0,0
 "Blast those dirty, sneaking Rogues with your Turkey Shooter.","Turkey Lurkey",,3559,-1,-1,0,14981,0,10,131072,13,135434,0,7918,0,0,0,0
 "Cook up one of every Pilgrim's Bounty dish.","Now We're Cookin'",,3576,-1,1,0,14981,0,10,131072,2,236571,0,11253,0,0,0,0
-,"Archaedas kills (Uldaman)",,6142,70,-1,0,14821,0,0,1,12,136243,0,19752,0,0,0,0
 "Cook up one of every Pilgrim's Bounty dish.","Now We're Cookin'",,3577,-1,0,0,14981,0,10,131072,3,236571,0,11135,0,0,0,0
 "Hunt enough Wild Turkeys quickly enough to gain Turkey Triumph.","The Turkinator",,3578,-1,-1,0,14981,0,10,0,12,132210,0,10771,0,0,0,0
 "Bounce food off a fellow feaster's head at a Bountiful Table.","""FOOD FIGHT!""",,3579,-1,-1,0,14981,1,10,0,1,132333,0,11142,0,0,0,0
@@ -1553,7 +1550,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Onyxia in 25-player mode.","Onyxia's Lair (25 player)",,4397,249,-1,0,14922,0,10,0,58,254650,0,890,0,0,0,0
 "Logged in during WoW's 5th Anniversary.","WoW's 5th Anniversary",,4400,-1,-1,0,15274,0,0,2048,58,133783,49362,1972,0,0,0,0
 "Defeat Onyxia in less than 5 minutes in 10-player mode.","More Dots! (10 player)",,4402,249,-1,0,14922,0,10,0,59,254648,0,7563,0,0,0,0
-"Rotface kills (Heroic Icecrown 25 player)","Rotface kills (Heroic Icecrown 25 player)",,4670,-1,-1,0,14823,0,0,1,169,136243,0,13048,0,0,0,0
 "Cause 50 Onyxia Whelplings to hatch within 10 seconds of Onyxia's liftoff, and then defeat her in 10-player mode.","Many Whelps! Handle It! (10 player)",,4403,249,-1,0,14922,0,10,0,61,134154,0,10743,0,0,0,0
 "Defeat Onyxia without anyone taking damage from a Deep Breath in 10-player mode.","She Deep Breaths More (10 player)",,4404,249,-1,0,14922,0,10,0,63,135789,0,7850,0,0,0,0
 "Defeat Onyxia in less than 5 minutes in 25-player mode.","More Dots! (25 player)","Decor Reward: Head of the Broodmother",4405,249,-1,0,14922,0,10,132096,60,254648,0,11235,0,0,0,0
@@ -1612,7 +1608,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat the first four bosses in Icecrown Citadel in 25-player mode.","Storming the Citadel (25 player)",,4604,631,-1,0,14922,0,10,131072,153,343640,0,13907,0,0,0,0
 "Defeat the bosses of The Plagueworks in Icecrown Citadel in 25-player mode.","The Plagueworks (25 player)",,4605,631,-1,0,14922,0,10,131072,157,342919,0,15020,0,0,0,0
 "Defeat the bosses of The Crimson Hall in Icecrown Citadel in 25-player mode.","The Crimson Hall (25 player)",,4606,631,-1,0,14922,0,10,131072,161,341981,0,12796,0,0,0,0
-"Emblems of Triumph acquired","Emblems of Triumph acquired",,4729,-1,-1,0,15176,0,0,524289,5,136243,0,14168,0,0,0,0
 "Defeat the bosses of The Frostwing Halls in Icecrown Citadel in 25-player mode.","The Frostwing Halls (25 player)",,4607,631,-1,0,14922,0,10,131072,165,343638,0,15025,0,0,0,0
 "Defeat every boss in Icecrown Citadel in 25-player mode.","Fall of the Lich King (25 player)",,4608,-1,-1,0,14922,0,25,131072,173,343637,0,13851,0,0,0,0
 "Defeat Lord Marrowgar without any raid member remaining impaled for more than 8 seconds in 25-player mode.","Boned (25 player)",,4610,631,-1,0,14922,1,10,0,176,342917,0,13913,0,0,0,0
@@ -1674,6 +1669,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Festergut kills (Heroic Icecrown 25 player)","Festergut kills (Heroic Icecrown 25 player)",,4667,-1,-1,0,14823,0,0,1,165,136243,0,17937,0,0,0,0
 "Rotface kills (Heroic Icecrown 10 player)","Rotface kills (Heroic Icecrown 10 player)",,4668,-1,-1,0,14823,0,0,1,167,136243,0,17940,0,0,0,0
 "Rotface kills (Icecrown 25 player)","Rotface kills (Icecrown 25 player)",,4669,-1,-1,0,14823,0,0,1,168,136243,0,14899,0,0,0,0
+"Rotface kills (Heroic Icecrown 25 player)","Rotface kills (Heroic Icecrown 25 player)",,4670,-1,-1,0,14823,0,0,1,169,136243,0,13048,0,0,0,0
 "Blood Prince Council kills (Heroic Icecrown 10 player)","Blood Prince Council kills (Heroic Icecrown 10 player)",,4671,-1,-1,0,14823,0,0,1,171,136243,0,12602,0,0,0,0
 "Blood Prince Council kills (Icecrown 25 player)","Blood Prince Council kills (Icecrown 25 player)",,4672,-1,-1,0,14823,0,0,1,172,136243,0,17271,0,0,0,0
 "Blood Prince Council kills (Heroic Icecrown 25 player)","Blood Prince Council kills (Heroic Icecrown 25 player)",,4673,-1,-1,0,14823,0,0,1,173,136243,0,17112,0,0,0,0
@@ -1708,6 +1704,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Lich King escapes (Halls of Reflection)",,4726,-1,-1,0,14823,0,0,1,144,136243,0,18720,0,0,0,0
 ,"Lich King escapes (Heroic Halls of Reflection)",,4727,-1,-1,0,14823,0,0,1,145,136243,0,14902,0,0,0,0
 ,"Forgemaster Garfrost kills (Heroic Pit of Saron)",,4728,-1,-1,0,14823,0,0,1,135,136243,0,15290,0,0,0,0
+"Emblems of Triumph acquired","Emblems of Triumph acquired",,4729,-1,-1,0,15176,0,0,524289,5,136243,0,14168,0,0,0,0
 "Emblems of Frost acquired","Emblems of Frost acquired",,4730,-1,-1,0,15176,0,0,524289,6,136243,0,14171,0,0,0,0
 "Isle of Conquest Killing Blows","Isle of Conquest Killing Blows",,4777,-1,-1,0,137,0,0,1,13,136243,0,16627,0,0,0,0
 "Isle of Conquest Honorable Kills","Isle of Conquest Honorable Kills",,4779,-1,-1,0,136,0,0,1,13,136243,0,14264,0,0,0,0
@@ -1843,7 +1840,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat the bosses in the Bastion of Twilight while in a guild group.","The Bastion of Twilight Guild Run",,4986,671,-1,0,15087,0,10,53248,3,236695,0,17236,0,0,0,0
 "Defeat the bosses in Throne of the Four Winds while in a guild group.","Throne of the Four Winds Guild Run",,4987,754,-1,0,15087,0,10,53248,2,254501,0,15825,0,0,0,0
 "Complete the Cataclysm raid achievements listed below while in a guild group.","Guild Glory of the Cataclysm Raider","Mount: Dark Phoenix",4988,-1,-1,0,15079,0,10,28672,9,255346,0,17998,0,0,0,0
-,"Princess Theradras kills (Maraudon)",,6143,349,-1,0,14821,0,0,1,14,136243,0,19673,0,0,0,0
 "Reach max level on each of the classes listed below.","A Class Act","Reward: Shroud of Cooperation",4989,-1,-1,0,15088,0,10,28672,11,463852,0,18079,0,0,0,0
 "Explore the Cape of Stranglethorn, revealing the covered areas of the world map.","Explore the Cape of Stranglethorn",,4995,-1,-1,0,14777,0,10,2228224,16,236844,0,15257,0,0,0,0
 "Explore The Barrens, revealing the covered areas of the world map.","Explore Southern Barrens",,4996,-1,-1,0,14778,0,10,2228224,6,236717,0,14586,0,0,0,0
@@ -1873,7 +1869,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Algalon the Observer while in a guild group.","Observed - Guild Edition",,5020,603,-1,0,15086,0,10,53248,5,237555,0,15223,0,0,0,0
 "Defeat Anub'arak in the Trial of the Crusader on Heroic mode while in a guild group.","Call of the Crusade - Guild Edition",,5021,-1,-1,0,15086,1,10,53248,6,236689,0,19379,0,0,0,0
 "Defeat Halion on Heroic mode in The Ruby Sanctum while in a guild group.","The Twilight Destroyer - Guild Edition",,5022,724,-1,0,15086,1,10,53248,7,136223,0,19209,0,0,0,0
-"Defeat Ascendant Lord Obsidius in Blackrock Caverns on Heroic Difficulty.","Heroic: Blackrock Caverns",,5060,645,-1,4833,15067,0,10,0,2,409594,0,7407,0,0,0,0
 "Defeat the Lich King on Heroic mode in Icecrown Citadel while in a guild group.","The Frozen Throne - Guild Edition",,5023,631,-1,0,15086,1,10,53248,8,342402,0,18590,0,0,0,0
 "Create 3,000 Cataclysm flasks.","Better Leveling Through Chemistry","Reward: Big Cauldron of Battle (Recipe)",5024,-1,-1,5465,15080,0,10,28672,4,236880,0,17789,0,0,0,0
 "Disenchant 25,000 items.","Dust, Dust, and More Dust!",,5025,-1,-1,0,15080,0,10,28672,7,132854,0,15226,0,0,0,0
@@ -1908,7 +1903,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Nefarian while in a guild group.","Blackwing Lair Guild Run",,5057,-1,-1,0,15082,1,10,53248,22,254649,0,12449,0,0,0,0
 "Defeat C'Thun while in a guild group.","Temple of Ahn'Qiraj Guild Run",,5058,-1,-1,0,15082,1,10,53248,23,236407,0,18212,0,0,0,0
 "Defeat Ossirian the Unscarred while in a guild group.","Ruins of Ahn'Qiraj Guild Run",,5059,-1,-1,0,15082,1,10,53248,24,236428,0,12452,0,0,0,0
-,"Gold Challenge ratings earned",,7402,-1,-1,0,15176,0,0,524289,13,136243,0,24512,0,0,0,0
+"Defeat Ascendant Lord Obsidius in Blackrock Caverns on Heroic Difficulty.","Heroic: Blackrock Caverns",,5060,645,-1,4833,15067,0,10,0,2,409594,0,7407,0,0,0,0
 "Defeat Ozumat in Throne of the Tides on Heroic Difficulty.","Heroic: Throne of the Tides",,5061,643,-1,4839,15067,0,10,0,4,409600,0,7401,0,0,0,0
 "Defeat Erudax in Grim Batol on Heroic Difficulty.","Heroic: Grim Batol",,5062,670,-1,4840,15067,0,10,0,10,409596,0,15175,0,0,0,0
 "Defeat High Priestess Azil in the Stonecore on Heroic Difficulty.","Heroic: The Stonecore",,5063,725,-1,4846,15067,0,10,0,6,409595,0,7404,0,0,0,0
@@ -1970,7 +1965,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Cho'gall in the Bastion of Twilight on Heroic Difficulty.","Heroic: Cho'gall",,5120,671,-1,0,15068,1,10,0,13,429376,0,15542,0,0,0,0
 "Defeat Sinestra in the Bastion of Twilight on Heroic Difficulty.","Heroic: Sinestra","Title: Dragonslayer",5121,671,-1,0,15068,1,10,0,14,429377,0,15165,0,0,0,0
 "Defeat the Conclave of Wind in the Throne of the Four Winds on Heroic Difficulty.","Heroic: Conclave of Wind",,5122,754,-1,0,15068,1,10,0,15,236154,0,16420,0,0,0,0
-"Get 1,000,000 honorable kills.",Creepjackers,,5203,-1,-1,5029,15078,0,10,28672,3,237517,0,15779,0,0,0,0
 "Defeat Al'Akir in the Throne of the Four Winds on Heroic Difficulty.","Heroic: Al'Akir","Title: Of the Four Winds",5123,754,-1,0,15068,1,10,0,16,254501,0,19205,0,0,0,0
 "Complete the heroic Northrend dungeon achievements listed below while in a guild group.","Guild Northrend Dungeon Hero",,5124,-1,0,0,15079,0,20,28672,6,132293,0,20440,0,0,0,0
 "Earn Exalted with the dungeon reputations listed below.","Dungeon Diplomat",,5126,-1,1,0,15089,0,10,94208,8,464077,0,20458,0,0,0,0
@@ -2035,6 +2029,8 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Purchase the 7th guild bank tab.","Extended Storage",,5196,-1,-1,0,15088,0,10,20480,6,413587,0,20242,0,0,0,0
 "Earn 2000 guild achievement points.","Now That's an Achievement",,5198,-1,-1,0,15088,0,10,28672,10,236310,0,17174,0,0,0,0
 "Loot 100,000 gold from creatures.","Profit Sharing","Reward: Guild Herald",5201,-1,-1,0,15088,0,10,28672,4,133789,0,20430,0,0,0,0
+"Get 1,000,000 honorable kills.",Creepjackers,,5203,-1,-1,5029,15078,0,10,28672,3,237517,0,15779,0,0,0,0
+"Win 2 Twin Peaks battles.","Twin Peaking",,5208,726,-1,0,15074,0,10,131072,1,236376,0,15269,0,0,0,0
 "Complete 100 victories in Twin Peaks.","Twin Peaks Veteran",,5209,726,-1,5208,15074,0,10,131072,2,236384,0,15112,0,0,0,0
 "Personally carry and capture the flag 2 times in Twin Peaks.",Two-Timer,,5210,726,-1,0,15074,0,10,131072,3,236349,0,17786,0,0,0,0
 "Return 50 flags as a defender in Twin Peaks.","Top Defender",,5211,726,-1,0,15074,0,10,131072,4,236355,0,17986,0,0,0,0
@@ -2100,7 +2096,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat 3 Burning Souls during the High Prophet Barim encounter in Lost City of the Tol'vir on Heroic Difficulty.","Kill It With Fire!",,5290,755,-1,0,15067,0,10,0,34,133886,0,18118,0,0,0,0
 "Defeat 20 Frenzied Crocolisks within 10 seconds during the Lockmaw encounter in the Lost City of the Tol'vir on Heroic Difficulty.","Acrocalypse Now",,5291,755,-1,0,15067,0,10,0,35,132187,0,17946,0,0,0,0
 "Defeat Siamat, Lord of the South Wind, with 3 stacks of Lightning Charge in Lost City of the Tol'vir on Heroic Difficulty.","Headed South",,5292,755,-1,0,15067,0,10,0,36,236222,0,19188,0,0,0,0
-"Win 25 rated battlegrounds.","In Service of the Alliance",,5327,-1,1,5322,15092,0,10,131072,3,132486,0,17967,0,0,0,0
 "Defeat Temple Guardian Anhuur without allowing him to sing Reverberating Hymn for more than 15 seconds in Halls of Origination on Heroic Difficulty.","I Hate That Song",,5293,644,-1,0,15067,0,10,0,30,237540,0,19724,0,0,0,0
 "Defeat Earthrager Ptah while mounted on a camel in the Halls of Origination on Heroic Difficulty.","Straw That Broke the Camel's Back",,5294,755,-1,0,15067,0,10,0,31,454773,0,18221,0,0,0,0
 "Defeat Rajh before he completes an entire recharging phase in the Halls of Origination on Heroic Difficulty.","Sun of a....",,5295,644,-1,0,15067,0,10,0,33,433444,0,19373,0,0,0,0
@@ -2130,6 +2125,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Win 25 rated battlegrounds.","In Service of the Horde",,5324,-1,0,5323,15092,0,10,131072,11,132485,0,20059,0,0,0,0
 "Win 75 rated battlegrounds.","Veteran of the Horde","Reward: Epic Wolf and Veteran of the Horde Title",5325,-1,0,0,15092,0,10,131072,12,132485,0,15785,0,0,0,0
 "Win 300 rated battlegrounds.","Warbringer of the Horde","Reward: Epic Wolf and Warbringer Title",5326,-1,0,5824,15092,0,10,135168,15,132485,0,16488,0,0,0,0
+"Win 25 rated battlegrounds.","In Service of the Alliance",,5327,-1,1,5322,15092,0,10,131072,3,132486,0,17967,0,0,0,0
 "Win 75 rated battlegrounds.","Veteran of the Alliance","Reward: Epic Warhorse and Veteran of the Alliance Title",5328,-1,1,0,15092,0,10,131072,4,132486,0,18479,0,0,0,0
 "Win 300 rated battlegrounds.","Warbound Veteran of the Alliance","Reward: Epic Warhorse and Warbound Title",5329,-1,1,5823,15092,0,10,135168,7,132486,0,18656,0,0,0,0
 "Earn a rating of 1100 in either Rated Battlegrounds or Rated Battleground Blitz.",Private,"Title: Private",5330,-1,1,0,15092,0,10,0,17,236577,0,15788,0,0,0,0
@@ -2498,6 +2494,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Warmaster Blackhorn on Normal or Heroic Difficulty without allowing any Twilight Barrages to damage the Skyfire.","Deck Defender",,6105,967,-1,0,15068,0,10,0,60,425959,0,19483,0,0,0,0
 "Defeat the bosses laying siege to Wyrmrest Temple in the Dragon Soul raid.","Siege of Wyrmrest Temple",,6106,-1,-1,0,15068,0,10,0,44,236699,0,20097,0,0,0,0
 "Defeat the encounters leading up to the Fall of Deathwing in the Dragon Soul raid.","Fall of Deathwing",,6107,967,-1,0,15068,0,10,0,45,574788,0,20103,0,0,0,0
+"Defeat Alizabal.",Alizabal,,6108,-1,-1,0,15075,0,10,0,12,574999,0,20109,0,0,0,0
 "Defeat Morchok in Dragon Soul on Heroic Difficulty.","Heroic: Morchok",,6109,967,-1,0,15068,1,10,0,47,574789,0,20112,0,0,0,0
 "Defeat Warlord Zon'ozz in Dragon Soul on Heroic Difficulty.","Heroic: Warlord Zon'ozz",,6110,967,-1,0,15068,1,10,0,48,574794,0,19903,0,0,0,0
 "Defeat Yor'sahj the Unsleeping in Dragon Soul on Heroic Difficulty.","Heroic: Yor'sahj the Unsleeping",,6111,967,-1,0,15068,1,10,0,49,574793,0,20116,0,0,0,0
@@ -2530,6 +2527,8 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Charlga Razorflank kills (Razorfen Kraul)",,6139,47,-1,0,14821,0,0,1,7,136243,0,19398,0,0,0,0
 ,"Mekgineer Thermaplugg kills (Gnomeregan)",,6140,90,-1,0,14821,0,0,1,8,136243,0,19401,0,0,0,0
 ,"Amnennar the Coldbringer kills (Razorfen Downs)",,6141,129,-1,0,14821,0,0,1,9,136243,0,19670,0,0,0,0
+,"Archaedas kills (Uldaman)",,6142,70,-1,0,14821,0,0,1,12,136243,0,19752,0,0,0,0
+,"Princess Theradras kills (Maraudon)",,6143,349,-1,0,14821,0,0,1,14,136243,0,19673,0,0,0,0
 ,"Shade of Eranikus kills (Sunken Temple)",,6144,109,-1,0,14821,0,0,1,15,136243,0,19411,0,0,0,0
 ,"Overlord Wyrmthalak kills (Lower Blackrock Spire)",,6145,229,-1,0,14821,0,0,1,18,136243,0,19408,0,0,0,0
 ,"King Gordok kills (Dire Maul)",,6146,429,-1,0,14821,0,0,1,19,136243,0,19492,0,0,0,0
@@ -2887,7 +2886,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete the Scarlet Halls Challenge Mode.","Scarlet Halls Challenger",,6895,1001,-1,0,15277,0,0,133120,23,648749,0,0,0,0,0,0
 "Complete the Scarlet Monastery Challenge Mode.","Scarlet Monastery Challenger",,6896,1004,-1,0,15277,0,0,133120,27,648754,0,0,0,0,0,0
 "Complete the Scholomance Challenge Mode.","Scholomance Challenger",,6897,1007,-1,0,15277,0,0,133120,32,648759,0,0,0,0,0,0
-"Defeat Captain Ook without him getting an orange.","Monkey in the Middle",,7239,1048,-1,0,15302,0,10,0,65,133997,0,24045,0,0,0,0
 "Complete the Siege of Niuzao Temple Challenge Mode.","Siege of Niuzao Temple Challenger",,6898,1011,-1,0,15277,0,0,133120,36,648764,0,0,0,0,0,0
 "Complete the Mogu'shan Palace Challenge Mode with a rating of Bronze or better.","Mogu'shan Palace: Bronze",,6899,994,-1,6892,15277,0,0,133120,12,648742,0,0,0,0,0,0
 "Complete the Mogu'shan Palace Challenge Mode with a rating of Silver or better.","Mogu'shan Palace: Silver",,6900,994,-1,6899,15277,0,0,133120,13,648746,0,0,0,0,0,0
@@ -2917,7 +2915,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Earn 100,000 Valor Points.","100,000 Valor Points",,6924,-1,-1,5538,15280,0,0,133120,10,463447,0,22870,0,0,0,0
 "Complete the heroic Pandaria dungeon achievements listed below.","Pandaria Dungeon Hero",,6925,-1,-1,0,168,0,20,135168,29,446123,0,22872,0,0,0,0
 "Purge Pandaria of Sha corruption, defeating each known manifestation of negative emotion.","Tranquil Master","Title: The Tranquil Master",6926,-1,-1,0,168,0,10,131072,30,136198,0,22885,0,0,0,0
-"Complete Stage 2 of Unga Ingoo without any brew being stolen from the cauldron.","Spill No Evil",,7231,1048,-1,0,15302,0,10,0,67,594274,0,24286,0,0,0,0
 "Complete the Pandaria Heroic dungeon achievements listed below.","Glory of the Pandaria Hero","Mount: Crimson Cloud Serpent",6927,-1,-1,0,168,0,25,143360,31,603660,87769,22892,0,0,0,0
 "Cause Brother Korloff to light six nearby training dummies on fire, and then defeat him, in Scarlet Monastery on Heroic Difficulty.","Burning Man",,6928,1004,-1,0,15106,0,10,0,34,429590,0,23331,0,0,0,0
 "Allow High Inquisitor Whitemane to cast Mass Resurrection, defeat all revived Scarlet Judicators, and then defeat Whitemane in Scarlet Monastery on Heroic Difficulty.","And Stay Dead!",,6929,1004,-1,0,15106,0,10,0,35,135955,0,23441,0,0,0,0
@@ -2948,7 +2945,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Explore Kun-Lai Summit, revealing the covered areas of the world map.","Explore Kun-Lai Summit",,6976,-1,-1,0,15113,0,10,2228224,4,617832,0,23197,0,0,0,0
 "Explore Townlong Steppes, revealing the covered areas of the world map.","Explore Townlong Steppes",,6977,-1,-1,0,15113,0,10,2228224,5,618796,0,23212,0,0,0,0
 "Explore Dread Wastes, revealing the covered areas of the world map.","Explore Dread Wastes",,6978,-1,-1,0,15113,0,10,2228224,6,624970,0,27178,0,0,0,0
-"Complete Stage 2 of Unga Ingoo in less than four minutes.","The Keg Runner",,7232,1048,-1,0,15302,0,10,0,64,132621,0,24284,0,0,0,0
 "Explore the Vale of Eternal Blossoms, revealing the covered areas of the world map.","Explore Vale of Eternal Blossoms",,6979,-1,-1,0,15113,0,10,2228224,7,618798,0,23517,0,0,0,0
 "Hold four Orbs of Power and kill four enemies who are holding an Orb of Power in a single Temple of Kotmogu match.","Temple of Kotmogu All-Star",,6980,998,-1,0,15163,0,10,0,9,236320,0,27253,0,0,0,0
 "Complete the Temple of Kotmogu achievements listed below.","Master of Temple of Kotmogu","Decor Rewards: Kotmogu Orb of Power, Kotmogu Pedestal",6981,998,-1,0,15163,0,10,132096,10,623704,0,24555,0,0,0,0
@@ -2983,6 +2979,9 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Cataclysm dungeons completed (final boss killed)","Cataclysm dungeons completed (final boss defeated)",,7223,-1,-1,0,14807,0,0,1,15,136243,0,24566,0,0,0,0
 "Cataclysm raids completed (final boss killed)","Cataclysm raids completed (final boss defeated)",,7224,-1,-1,0,14807,0,0,1,16,136243,0,24585,0,0,0,0
 "Discover each of the three Brewfather Shrines in Pandaria.","Legend of the Brewfathers",,7230,-1,-1,0,15113,0,10,131072,19,132622,0,23695,0,0,0,0
+"Complete Stage 2 of Unga Ingoo without any brew being stolen from the cauldron.","Spill No Evil",,7231,1048,-1,0,15302,0,10,0,67,594274,0,24286,0,0,0,0
+"Complete Stage 2 of Unga Ingoo in less than four minutes.","The Keg Runner",,7232,1048,-1,0,15302,0,10,0,64,132621,0,24284,0,0,0,0
+"Defeat Captain Ook without him getting an orange.","Monkey in the Middle",,7239,1048,-1,0,15302,0,10,0,65,133997,0,24045,0,0,0,0
 "Pandaria dungeons completed (final boss killed)","Pandaria dungeons completed (final boss defeated)",,7240,-1,-1,0,14807,0,0,1,17,136243,0,24593,0,0,0,0
 "Pandaria raids completed (final boss killed)","Pandaria raids completed (final boss defeated)",,7241,-1,-1,0,14807,0,0,1,20,136243,0,24581,0,0,0,0
 "Pandaria 5-player bosses killed","Pandaria dungeon bosses defeated",,7242,-1,-1,0,14807,0,0,1,18,133112,0,24603,0,0,0,0
@@ -3049,7 +3048,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat the following powerful enemies within the Vale of Eternal Blossoms.","One Many Army",,7317,-1,-1,0,15110,0,10,131072,44,625908,0,23913,0,0,0,0
 "Find a Guo-Lai Vault Key and open an Ancient Guo-Lai Cache.","A Taste of History",,7318,-1,-1,0,15110,0,10,0,45,237379,0,23930,0,0,0,0
 "Complete the following Survival Ring challenges without taking any damage.","Ready for Raiding III",,7319,-1,-1,0,15110,0,10,131072,46,461119,0,23932,0,0,0,0
-,"Silver Challenge ratings earned",,7401,-1,-1,0,15176,0,0,524289,12,136243,0,24502,0,0,0,0
 "Defeat 10 Shado-Pan Trainees within 10 seconds.","Dog Pile",,7320,-1,-1,0,15110,0,10,0,47,463829,0,23938,0,0,0,0
 "Kill 60 Krik'thik Hivelings with a single Shado-Pan torch.","Spreading the Warmth",,7321,-1,-1,0,15110,0,10,131072,48,603962,0,23940,0,0,0,0
 "Complete the Serpent Spine roll course in 70 seconds or less.","Roll Club",,7322,-1,-1,0,15110,0,10,132096,50,574574,0,23942,0,0,0,0
@@ -3119,6 +3117,8 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Obtain a Grand Expedition Yak from Uncle Bigpocket in Kun-Lai Summit.","Grand Expedition Yak",,7386,-1,-1,0,15248,1,10,131072,7,616692,0,24292,0,0,0,0
 ,"Challenge mode dungeons completed",,7399,-1,-1,0,14807,0,0,1,35,136243,0,0,0,0,0,0
 ,"Bronze Challenge ratings earned",,7400,-1,-1,0,15176,0,0,524289,11,136243,0,24492,0,0,0,0
+,"Silver Challenge ratings earned",,7401,-1,-1,0,15176,0,0,524289,12,136243,0,24502,0,0,0,0
+,"Gold Challenge ratings earned",,7402,-1,-1,0,15176,0,0,524289,13,136243,0,24512,0,0,0,0
 "Complete 5000 daily quests.","5000 Daily Quests Completed",,7410,-1,-1,5751,96,0,10,131072,17,236677,0,28329,0,0,0,0
 "Complete 10000 daily quests.","10000 Daily Quests Completed",,7411,-1,-1,7410,96,0,10,131072,18,236678,0,28331,0,0,0,0
 "Owner of the Diablo III Collector's Edition Fetish Shaman pet.","Collector's Edition: Fetish Shaman",,7412,-1,-1,0,15268,1,0,133120,23,135128,0,24865,0,0,0,0
@@ -3152,7 +3152,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Collect 250 unique pets.","Going to Need More Leashes","Pet: Feral Vermling",7500,-1,-1,5875,15118,0,10,143360,12,132599,85578,28482,0,0,0,0
 "Collect 400 unique pets.","That's a Lot of Pet Food","Pet: Venus",7501,-1,-1,7500,15118,0,10,143360,13,132599,89736,28486,0,0,0,0
 "Defeat the Ik'thik Colossus.","Savior of Stoneplow",,7502,-1,-1,0,15110,0,10,0,49,646378,0,28510,0,0,0,0
-,"MOTHER kills (Heroic Uldir)",,12792,1861,-1,0,15409,0,0,1,37,136243,0,67700,0,0,0,0
 "Complete all of the scenarios listed below on a Saturday.",Scenaturday,"Title: Scenaturdist",7509,-1,0,0,15302,0,5,131072,6,609811,0,28629,0,0,0,0
 "Attend the opening or closing ceremonies of the Wanderer's Festival.","Wanderers, Dreamers, and You",,7518,-1,-1,0,15113,0,10,0,9,606553,0,29064,0,0,0,0
 "Complete the quest achievements listed below.","The Loremaster","Reward: Title & Loremaster's Colors",7520,-1,-1,0,96,0,10,135168,34,133739,43300,29150,0,0,0,0
@@ -3349,7 +3348,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Jin'rokh the Breaker kills (25-player Heroic Throne of Thunder)",,8145,1098,-1,0,15164,0,0,1,102,136243,0,32326,0,0,0,0
 ,"Nalak kills",,8146,1064,-1,0,15164,0,0,1,96,136243,0,32602,0,0,0,0
 ,"Oondasta kills",,8147,870,-1,0,15164,0,0,1,97,136243,0,32604,0,0,0,0
-,"MOTHER kills (Mythic Uldir)",,12793,1861,-1,0,15409,0,0,1,38,136243,0,67702,0,0,0,0
 ,"Horridon kills (LFR Throne of Thunder)",,8148,1098,-1,0,15164,0,0,1,103,136243,0,32328,0,0,0,0
 ,"Horridon kills (10-player Normal Throne of Thunder)",,8149,1098,-1,0,15164,0,0,1,104,136243,0,32330,0,0,0,0
 ,"Horridon kills (25-player Normal Throne of Thunder)",,8150,1098,-1,0,15164,0,0,1,105,136243,0,32332,0,0,0,0
@@ -3518,7 +3516,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Attain a realm-best time for the Stormstout Brewery Challenge Mode.","Challenge Master: Stormstout Brewery",,8431,-1,-1,0,15272,0,0,6144,74,648775,0,0,0,0,0,0
 "Attain a realm-best time for the Shado-Pan Monastery Challenge Mode.","Challenge Master: Shado-Pan Monastery",,8432,-1,-1,0,15272,0,0,6144,75,648770,0,0,0,0,0,0
 "Attain a realm-best time for the Mogu'shan Palace Challenge Mode.","Challenge Master: Mogu'shan Palace",,8433,-1,-1,0,15272,0,0,6144,76,648745,0,0,0,0,0,0
-,"Norushen's test passed (10-player Normal Siege of Orgrimmar)",,8563,1136,-1,0,15164,0,0,1,180,136243,0,33740,0,0,0,0
 "Attain a realm-best time for the Gate of the Setting Sun Challenge Mode.","Challenge Master: Gate of the Setting Sun",,8434,-1,-1,0,15272,0,0,6144,77,648740,0,0,0,0,0,0
 "Attain a realm-best time for the Scarlet Halls Challenge Mode.","Challenge Master: Scarlet Halls",,8436,-1,-1,0,15272,0,0,6144,78,648750,0,0,0,0,0,0
 "Attain a realm-best time for the Scarlet Monastery Challenge Mode.","Challenge Master: Scarlet Monastery",,8437,-1,-1,0,15272,0,0,6144,79,648755,0,0,0,0,0,0
@@ -3609,6 +3606,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Fallen Protectors kills (25-player Heroic Siege of Orgrimmar)",,8560,1136,-1,0,15164,0,0,1,177,136243,0,33734,0,0,0,0
 ,"Norushen's test passed (LFR Siege of Orgrimmar)",,8561,1136,-1,0,15164,0,0,1,178,136243,0,33736,0,0,0,0
 ,"Norushen's test passed (Flexible Siege of Orgrimmar)",,8562,1136,-1,0,15164,0,0,1,179,136243,0,33738,0,0,0,0
+,"Norushen's test passed (10-player Normal Siege of Orgrimmar)",,8563,1136,-1,0,15164,0,0,1,180,136243,0,33740,0,0,0,0
 ,"Norushen's test passed (25-player Normal Siege of Orgrimmar)",,8564,1136,-1,0,15164,0,0,1,181,136243,0,33742,0,0,0,0
 ,"Norushen's test passed (10-player Heroic Siege of Orgrimmar)",,8565,1136,-1,0,15164,0,0,1,182,136243,0,33744,0,0,0,0
 ,"Norushen's test passed (25-player Heroic Siege of Orgrimmar)",,8566,1136,-1,0,15164,0,0,1,183,136243,0,33746,0,0,0,0
@@ -3929,7 +3927,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Reach Rank 8 with Bizmo's Brawlpub during the Draenor campaign.","Brawlin' and Shot Callin' (Season 2)","Title: Brawler",9170,-1,1,9169,15234,0,0,6144,50,135906,0,37788,0,0,0,0
 "Defeat the following rare brawl bosses during the Draenor campaign.","Now You're Just Showing Off (Season 2)",,9171,-1,1,0,15234,0,0,133120,51,237499,0,37792,0,0,0,0
 "Win a brawl during the Draenor campaign.","You Are Not Your $#*@! Legplates (Season 2)",,9172,-1,0,7948,15234,0,0,2048,54,134681,0,37782,0,0,0,0
-,"Ner'zhul kills (Heroic Shadowmoon Burial Grounds)",,9274,1176,-1,0,15233,0,0,1,20,136243,0,38166,0,0,0,0
 "Reach Rank 4 with Brawl'gar Arena during the Draenor campaign.","The Second Rule of Brawler's Guild (Season 2)","Item Reward: Brawler's Pass",9173,-1,0,9172,15234,0,0,2048,55,133678,93228,37786,0,0,0,0
 "Reach Rank 8 with Brawl'gar Arena during the Draenor campaign.","Brawlin' and Shot Callin' (Season 2)","Title: Brawler",9174,-1,0,9173,15234,0,0,6144,56,135906,0,37790,0,0,0,0
 "Defeat the following rare brawl bosses during the Draenor campaign.","Now You're Just Showing Off (Season 2)",,9175,-1,0,0,15234,0,0,133120,57,237499,0,37797,0,0,0,0
@@ -3996,6 +3993,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Yalnu kills (The Everbloom)",,9271,1279,-1,0,15233,0,0,1,16,136243,0,38160,0,0,0,0
 ,"Yalnu kills (Heroic The Everbloom)",,9272,1279,-1,0,15233,0,0,1,17,136243,0,38162,0,0,0,0
 ,"Ner'zhul kills (Shadowmoon Burial Grounds)",,9273,1176,-1,0,15233,0,0,1,19,136243,0,38164,0,0,0,0
+,"Ner'zhul kills (Heroic Shadowmoon Burial Grounds)",,9274,1176,-1,0,15233,0,0,1,20,136243,0,38166,0,0,0,0
 ,"Warlord Zaela kills (Upper Blackrock Spire)",,9275,1358,-1,0,15233,0,0,1,22,136243,0,38168,0,0,0,0
 ,"Warlord Zaela kills (Heroic Upper Blackrock Spire)",,9276,1358,-1,0,15233,0,0,1,23,136243,0,38170,0,0,0,0
 ,"Drov the Ruiner kills (Gorgrond)",,9277,1116,-1,0,15233,0,0,1,25,136243,0,38884,0,0,0,0
@@ -4104,7 +4102,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat the bosses of Blackrock Foundry on Normal difficulty or higher, while in a guild group.","Blackrock Foundry Guild Run",,9417,-1,-1,0,15244,0,10,61440,4,1005700,0,38772,0,0,0,0
 "Defeat Tarlna the Ageless and Drov the Ruiner in Gorgrond while in a guild group.","Goliaths of Gorgrond Guild Run",,9418,-1,-1,0,15244,0,10,61440,1,978470,0,38888,0,0,0,0
 "Restore and display pristine versions of all Draenor artifacts.","Draenor Curator",,9419,-1,-1,0,15071,0,25,131072,97,1032149,0,38704,0,0,0,0
-"Catch 100 Enormous Jawless Skulker fish in Draenor.","Jawless Skulker Angler",,9460,-1,-1,0,171,0,5,131072,61,970820,0,38980,0,0,0,0
 "Complete the Imperator Mar'gok encounter in Highmaul on Mythic difficulty, while in a guild group.","Mythic: Imperator's Fall Guild Run",,9420,-1,-1,0,15244,0,10,61440,5,1030796,0,38768,0,0,0,0
 "Defeat Warlord Blackhand in Blackrock Foundry on Mythic difficulty, while in a guild group.","Mythic: Warlord Blackhand Guild Run",,9421,-1,-1,0,15244,0,10,61440,6,1005700,0,38770,0,0,0,0
 "Find 30 rare artifacts.","The Search For Fact, Not Truth",,9422,-1,-1,4856,15071,0,10,131072,18,442731,0,38754,0,0,0,0
@@ -4136,6 +4133,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Catch 100 Enormous Blackwater Whiptail fish in Draenor.","Blackwater Whiptail Angler",,9457,-1,-1,0,171,0,5,131072,58,970829,0,38974,0,0,0,0
 "Catch 100 Enormous Blind Lake Sturgeon fish in Draenor.","Blind Lake Sturgeon Angler",,9458,-1,-1,0,171,0,5,131072,59,970826,0,38976,0,0,0,0
 "Catch 100 Enormous Fat Sleeper fish in Draenor.","Fat Sleeper Angler",,9459,-1,-1,0,171,0,5,131072,60,970823,0,38978,0,0,0,0
+"Catch 100 Enormous Jawless Skulker fish in Draenor.","Jawless Skulker Angler",,9460,-1,-1,0,171,0,5,131072,61,970820,0,38980,0,0,0,0
 "Catch 100 Enormous Sea Scorpion fish in Draenor.","Sea Scorpion Angler",,9461,-1,-1,0,171,0,5,131072,62,970817,0,38982,0,0,0,0
 "Complete the Angler achievements listed below.","Draenor Angler","Unlock: Fishing Shack, Level 3 Blueprint",9462,-1,-1,0,171,0,10,131072,63,970852,0,38984,0,0,0,0
 "Win 150 pet battles in Draenor.","Draenic Pet Battler","Unlock: Pet Menagerie, Level 3 Blueprint",9463,-1,-1,0,15119,0,5,135168,10,1032149,0,38992,0,0,0,0
@@ -4199,7 +4197,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Gain the well fed effects from Toasted Roach Crunchies, Pickled Rat Skewers, and Charred Boar Chops at the same time in the Bloodmaul Stronghold.","Delectable Ogre Delicacies",,9534,-1,-1,0,15220,0,10,0,43,236571,0,40343,0,0,0,0
 "Punt 100 Goren Eggs in Magnarok.","That Was Entirely Unnecessary",,9535,-1,-1,0,15220,0,10,131072,46,1003743,0,39971,0,0,0,0
 "Defeat 20 creatures after slagging them with goren acid in Magnarok.",Slagnarok,,9536,-1,-1,0,15220,0,10,131072,45,538440,0,39969,0,0,0,0
-,"Odyn defeats (Normal Halls of Valor)",,10887,1477,-1,0,15264,0,0,1,10,136243,0,50711,0,0,0,0
 "Complete the quest ""Rekindling an Old Flame"" without using a Kindling Flame to rekindle the essence in Magnarok.","By Fire Be... Merged?",,9537,-1,-1,0,15220,0,10,0,44,519830,0,39967,0,0,0,0
 "Complete all of the capture quests at the Stables.","Intro to Husbandry",,9538,-1,-1,0,15303,0,5,131072,46,975744,0,39428,0,0,0,0
 "Defeat all mount-in-training targets in Nagrand while carrying the Black Claw of Sethe.","Advanced Husbandry",,9539,-1,1,0,15303,0,10,131072,48,975744,116668,39483,0,0,0,0
@@ -4420,7 +4417,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Acquire your legendary ring by completing Khadgar's quests.","Chapter IV: Darkness Incarnate","Reward: Garrison Monument",10021,-1,1,0,15447,0,0,2048,4,1129713,0,43799,0,0,0,0
 "Defeat the following bosses at the entrance to Hellfire Citadel:",Hellbreach,,10023,1448,-1,0,15231,0,10,0,45,1113440,0,43809,0,0,0,0
 "Defeat the following bosses in the depths of Hellfire Citadel:","Halls of Blood",,10024,1448,-1,0,15231,0,10,0,46,1113437,0,43813,0,0,0,0
-,"Odyn defeats (Heroic Halls of Valor)",,10888,1477,-1,0,15264,0,0,1,11,136243,0,50713,0,0,0,0
 "Defeat the following bosses in the upper reaches of Hellfire Citadel:","Bastion of Shadows",,10025,1448,-1,0,15231,0,10,0,47,1113430,0,43817,0,0,0,0
 "Complete the Hellfire Assault encounter in Hellfire Citadel while keeping the Hellfire Cannons above 90% health on Normal difficulty or higher.","Nearly Indestructible",,10026,1448,-1,0,15231,0,10,0,63,252172,0,43821,0,0,0,0
 "Complete the Hellfire Assault encounter in Hellfire Citadel on Mythic difficulty.","Mythic: Hellfire Assault",,10027,-1,-1,0,15231,0,10,0,50,1113440,0,43825,0,0,0,0
@@ -4545,7 +4541,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Iron Reaver kills (Raid Finder Hellfire Citadel)",,10205,-1,-1,0,15233,0,0,1,101,136243,0,44710,0,0,0,0
 ,"Iron Reaver kills (Normal Hellfire Citadel)",,10206,-1,-1,0,15233,0,0,1,102,136243,0,44712,0,0,0,0
 ,"Iron Reaver kills (Heroic Hellfire Citadel)",,10207,-1,-1,0,15233,0,0,1,103,136243,0,44714,0,0,0,0
-,"Odyn defeats (Mythic Halls of Valor)",,10889,1477,-1,0,15264,0,0,1,12,136243,0,50715,0,0,0,0
 ,"Iron Reaver kills (Mythic Hellfire Citadel)",,10208,-1,-1,0,15233,0,0,1,104,136243,0,44716,0,0,0,0
 ,"Kormrok kills (Raid Finder Hellfire Citadel)",,10209,-1,-1,0,15233,0,0,1,105,136243,0,44718,0,0,0,0
 ,"Kormrok kills (Normal Hellfire Citadel)",,10210,-1,-1,0,15233,0,0,1,106,136243,0,44720,0,0,0,0
@@ -4618,7 +4613,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Collect 200 toys.","Crashin' Thrashin' Commander","Title: Crashin' Thrashin'",10354,-1,-1,9673,15247,0,10,131072,5,134509,0,45827,0,0,0,0
 "Obtain 300 mounts (usable by a single character).","Lord of the Reins","Mount: Heavenly Azure Cloud Serpent",10355,-1,0,9599,15248,0,10,131072,26,656171,87776,45764,0,0,0,0
 "Obtain 300 mounts (usable by a single character).","Lord of the Reins","Mount: Heavenly Azure Cloud Serpent",10356,-1,1,9598,15248,0,10,131072,17,656171,87776,45766,0,0,0,0
-,"Vicious Saddle (8)",,13527,-1,0,13526,15270,0,0,1180672,28,1379171,103533,79591,0,0,0,0
 "Find Pepe wearing his spooky scarecrow costume.","A Frightening Friend","Decor Reward: Scarecrow Pepe",10365,-1,-1,0,158,0,10,131072,36,1044996,0,45812,0,0,0,0
 "Added for playercondition issues.","<DND> Account Has Curious Wolvar Pup",,10366,-1,-1,0,163,0,0,1179652,8,136243,0,45835,0,0,0,0
 "Added for playercondition issues.","<DND> Account Has Oracle Hatchling",,10367,-1,-1,0,163,0,0,1179652,9,136243,0,45837,0,0,0,0
@@ -4844,6 +4838,9 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Dargrul kills (Normal Neltharion's Lair)",,10884,1458,-1,0,15264,0,0,1,7,136243,0,50705,0,0,0,0
 ,"Dargrul kills (Heroic Neltharion's Lair)",,10885,1458,-1,0,15264,0,0,1,8,136243,0,50707,0,0,0,0
 ,"Dargrul kills (Mythic Neltharion's Lair)",,10886,1458,-1,0,15264,0,0,1,9,136243,0,50709,0,0,0,0
+,"Odyn defeats (Normal Halls of Valor)",,10887,1477,-1,0,15264,0,0,1,10,136243,0,50711,0,0,0,0
+,"Odyn defeats (Heroic Halls of Valor)",,10888,1477,-1,0,15264,0,0,1,11,136243,0,50713,0,0,0,0
+,"Odyn defeats (Mythic Halls of Valor)",,10889,1477,-1,0,15264,0,0,1,12,136243,0,50715,0,0,0,0
 ,"Fel Lord Betrug kills (Normal Assault on Violet Hold)",,10890,1544,-1,0,15264,0,0,1,13,136243,0,50717,0,0,0,0
 ,"Fel Lord Betrug kills (Heroic Assault on Violet Hold)",,10891,1544,-1,0,15264,0,0,1,15,136243,0,50720,0,0,0,0
 ,"Fel Lord Betrug kills (Mythic Assault on Violet Hold)",,10892,1544,-1,0,15264,0,0,1,17,136243,0,50723,0,0,0,0
@@ -4955,7 +4952,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Win 100 Arena (3v3) or 40 Rated Battlegrounds in Legion Season 4.","Ferocious Combatant","Mount Reward: Vicious Saddle",11010,-1,1,0,15270,0,0,6144,524,463448,103533,51235,0,0,0,0
 "End Legion PvP season 1 in the top 0.5% of the arena ladder (requires 50 games won in Legion Season 1).","Gladiator: Legion Season 1","Seasonal Character Title: Gladiator",11011,-1,-1,0,15270,0,0,14336,219,236541,141843,0,0,0,0,0
 "End Legion PvP season 1 in the top 0.1% of the arena ladder (requires 50 games won in Legion Season 1).","Vindictive Gladiator: Legion Season 1","Character Title: Vindictive Gladiator",11012,-1,-1,0,15270,0,0,14336,212,236541,0,0,0,0,0,0
-,"Hidden Tracking - Order Hall Class Set - Artifact XP Earned",,11158,-1,-1,0,15304,0,0,1048576,76,136243,0,51843,0,0,0,0
 "End Legion PvP season 2 in the top 0.5% of the arena ladder (requires 50 games won in Legion Season 2).","Gladiator: Legion Season 2","Seasonal Character Title: Gladiator",11013,-1,-1,0,15270,0,0,14336,250,236537,141844,0,0,0,0,0
 "End Legion PvP season 2 in the top 0.1% of the arena ladder (requires 50 games won in Legion Season 2).","Fearless Gladiator: Legion Season 2","Seasonal Character Title: Fearless Gladiator",11014,-1,-1,0,15270,0,0,14336,249,236537,0,0,0,0,0,0
 "End Legion PvP season 1 in the top 3% of the arena ladder (requires 50 games won in Legion Season 1).","Duelist: Legion Season 1","Seasonal Character Title: Duelist",11015,-1,-1,0,15270,0,0,14336,221,236540,0,0,0,0,0,0
@@ -4979,7 +4975,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "End Legion PvP season 2 in the top 10% of the rated battleground ladder (requires 50 games won in Legion Season 2).","Defender of the Horde: Legion Season 2","Seasonal Character Title: Defender of the Horde",11033,-1,0,0,15270,0,0,14336,258,236646,0,0,0,0,0,0
 "End Legion PvP season 2 in the top 10% of the rated battleground ladder (requires 50 games won in Legion Season 2).","Defender of the Alliance: Legion Season 2","Seasonal Character Title: Defender of the Alliance",11034,-1,1,0,15270,0,0,14336,259,236645,0,0,0,0,0,0
 "End Legion PvP season 2 in the top 35% of the rated battleground ladder (requires 50 games won in Legion Season 2).","Soldier of the Horde: Legion Season 2","Seasonal Character Title: Soldier of the Horde",11035,-1,0,0,15270,0,0,14336,262,236611,0,0,0,0,0,0
-"Earn Exalted with one of the Broken Isles reputations listed below.","Friends in a Broken Land",,11159,-1,-1,0,15258,0,5,131072,2,236688,0,51849,0,0,0,0
 "End Legion PvP season 2 in the top 35% of the rated battleground ladder (requires 50 games won in Legion Season 2).","Soldier of the Alliance: Legion Season 2","Seasonal Character Title: Soldier of the Alliance",11036,-1,1,0,15270,0,0,14336,263,236610,0,0,0,0,0,0
 "End Legion PvP season 3 in the top 0.1% of the arena ladder (requires 150 games won on your current faction in Legion Season 3).","Cruel Gladiator: Legion Season 3","Seasonal Character Title: Cruel Gladiator",11037,-1,-1,0,15270,0,0,14336,264,236540,0,0,0,0,0,0
 "End Legion PvP season 3 in the top 0.5% of the arena ladder (requires 150 games won your current faction in Legion Season 3).","Gladiator: Legion Season 3","Seasonal Character Title: Gladiator",11038,-1,-1,0,15270,0,0,14336,265,236540,141845,0,0,0,0,0
@@ -5033,7 +5028,8 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Hidden Tracking - Appearance Unlock - Hidden - Color 4",,11154,-1,-1,0,15304,0,0,1048576,95,136243,0,53133,0,0,0,0
 "Artifacts - Beast Master Hunter Hati Scale Info","Artifacts - Beast Master Hunter Hati Scale Info",,11156,-1,-1,0,130,0,0,1048577,11,136243,0,51820,0,0,0,0
 "Complete the Legion quest achievements listed below.","Loremaster of Legion",,11157,-1,-1,0,15252,0,10,131072,27,236853,0,51831,0,0,0,0
-,"Vicious Saddle (9)",,13528,-1,0,13527,15270,0,0,1180672,29,1379171,103533,79593,0,0,0,0
+,"Hidden Tracking - Order Hall Class Set - Artifact XP Earned",,11158,-1,-1,0,15304,0,0,1048576,76,136243,0,51843,0,0,0,0
+"Earn Exalted with one of the Broken Isles reputations listed below.","Friends in a Broken Land",,11159,-1,-1,0,15258,0,5,131072,2,236688,0,51849,0,0,0,0
 "Defeat 8 of the following monstrous creatures on the Broken Isles.","Unleashed Monstrosities",,11160,-1,-1,0,15255,0,10,131072,1,461145,0,51904,0,0,0,0
 "Complete a Level 10 or higher Mythic dungeon within the time limit.","Keystone Master",,11162,-1,-1,11185,168,0,10,0,7,618859,0,51812,0,0,0,0
 "Complete the Legion Mythic dungeon achievements listed below.","Glory of the Legion Hero","Mount: Leyfeather Hippogryph",11163,-1,-1,0,168,0,25,143360,41,1117702,141217,51919,0,0,0,0
@@ -5233,7 +5229,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Reach Prestige Level 19.","Hell, It's About Nineteen",,11694,-1,-1,11693,15279,0,0,2048,96,1713479,0,58327,0,0,0,0
 "Defeat the Demonic Inquisition in Tomb of Sargeras while every party member is at maximum Torment on Normal difficulty or higher.","Grin and Bear It",,11696,1676,-1,0,15255,0,10,0,70,1546411,0,59158,0,0,0,0
 "Reach 2000 in any Rated PvP Bracket during Legion Season 3","Cruel Elite",,11697,-1,-1,0,15270,0,0,6144,517,1582141,0,58355,0,0,0,0
-"Collect any class armor set from Molten Core.","So Hot Right Now",,11741,-1,-1,0,15259,0,10,131072,16,254652,0,58562,0,0,0,0
 "Reach 2000 in any Rated PvP Bracket during Legion Season 4","Ferocious Elite",,11698,-1,-1,0,15270,0,0,14336,521,1582142,0,58359,0,0,0,0
 "Summon Elder Murk-Eye using a Mrgrglhjorn, then defeat him and Harjatan in Tomb of Sargeras on Normal difficulty or higher.","Grand Fin-ale","Decor Reward: Murloc's Wind Chimes",11699,1676,-1,0,15255,0,10,132096,71,134169,0,58353,0,0,0,0
 "Defeat Mephistroth within the Cathedral of Eternal Night.","Cathedral of Eternal Night",,11700,1677,-1,0,15254,0,10,0,33,1378283,0,58373,0,0,0,0
@@ -5267,6 +5262,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Contribute to the Nether Disruptor on the Broken Shore 5 times.","Disrupting the Nether",,11737,-1,-1,0,15252,0,5,131072,56,1450144,0,58552,0,0,0,0
 "Contribute to the Nether Disruptor on the Broken Shore 50 times.","It'll Nether Happen",,11738,-1,-1,11737,15252,0,10,131072,57,1450144,0,58554,0,0,0,0
 "Collect any class armor set from Blackrock Foundry.","Make it W-orc W-orc",,11740,-1,-1,0,15259,0,10,131072,34,1029724,0,58560,0,0,0,0
+"Collect any class armor set from Molten Core.","So Hot Right Now",,11741,-1,-1,0,15259,0,10,131072,16,254652,0,58562,0,0,0,0
 "Collect any class armor set from Blackwing Lair.","Dress in Lairs",,11742,-1,-1,0,15259,0,10,131072,17,254649,0,58564,0,0,0,0
 "Collect any class armor set from the Temple of Ahn'Qiraj.",Accessor-Eyes,,11743,-1,-1,0,15259,0,10,131072,18,236407,0,58566,0,0,0,0
 "Collect any class armor set from Naxxramas.","Drop Dead, Gorgeous",,11744,-1,-1,0,15271,0,0,133120,19,254094,0,58568,0,0,0,0
@@ -5299,7 +5295,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Harjatan in Tomb of Sargeras on Mythic difficulty.","Mythic: Harjatan",,11775,1676,-1,0,15255,0,10,4096,62,1546413,0,58877,0,0,0,0
 "Defeat Mistress Sassz'ine in Tomb of Sargeras on Mythic difficulty.","Mythic: Mistress Sassz'ine",,11776,1676,-1,0,15255,0,10,4096,63,1546415,0,58879,0,0,0,0
 "Defeat Sisters of the Moon in Tomb of Sargeras on Mythic difficulty.","Mythic: Sisters of the Moon",,11777,1676,-1,0,15255,0,10,4096,64,1568516,0,58881,0,0,0,0
-,"Vicious Saddle (10)",,13529,-1,0,13528,15270,0,0,1180672,30,1379171,103533,79595,0,0,0,0
 "Defeat the Desolate Host in Tomb of Sargeras on Mythic difficulty.","Mythic: The Desolate Host",,11778,1676,-1,0,15255,0,10,4096,65,1546416,0,58883,0,0,0,0
 "Defeat the Maiden of Vigilance in Tomb of Sargeras on Mythic difficulty.","Mythic: Maiden of Vigilance",,11779,1676,-1,0,15255,0,10,4096,66,298664,0,58885,0,0,0,0
 "Defeat the Fallen Avatar in Tomb of Sargeras on Mythic difficulty.","Mythic: Fallen Avatar",,11780,1676,-1,0,15255,0,10,4096,67,1546417,0,58887,0,0,0,0
@@ -5369,7 +5364,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Participate in a perfect performance of the Blight Boar concert.","Perfect Performance",,11920,-1,-1,0,15101,0,10,0,60,629172,0,59933,0,0,0,0
 "Don't allow any ghouls to reach Devlynn Styx during the Blight Boar concert.","Mosh Pit",,11921,-1,-1,0,15101,0,5,0,61,236362,0,60211,0,0,0,0
 "Defeat Portal Keeper Hasabel in Antorus, the Burning Throne after opening a chaotic rift on Normal difficulty or higher.","Portal Combat",,11928,1712,-1,0,15255,0,10,0,98,1394890,0,59945,0,0,0,0
-,"Vicious Saddle (2)",,13530,-1,1,13452,15270,0,0,1180672,102,1379171,103533,79597,0,0,0,0
 "Defeat Viz'aduum the Watcher in Return to Karazhan on Heroic difficulty or higher.","Heroic: Return to Karazhan",,11929,1651,-1,0,15254,0,10,0,32,1530372,0,59947,0,0,0,0
 "Defeat Garothi Worldbreaker in Antorus, the Burning Throne after decimating 16 Blightscale Worms on Normal difficulty or higher.",Worm-monger,,11930,1712,-1,0,15255,0,10,0,95,236197,0,59957,0,0,0,0
 "Proud owner of the Stormwind Skychaser and Orgrimmar Interceptor from the 2017 BlizzCon.","Rides of War",,11931,-1,-1,0,15268,1,0,133120,12,1634246,0,59976,0,0,0,0
@@ -5547,7 +5541,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Win 100 Arena (3v3) or 40 Rated Battlegrounds in Legion Season 7.","Demonic Combatant","Mount Reward: Vicious Saddle",12200,-1,1,0,15279,0,0,6144,105,463448,103533,62159,0,0,0,0
 "Owner of the Battle for Azeroth Collector's Edition Seabraid Stallion mount.","Collector's Edition: Seabraid Stallion",,12229,-1,1,0,15268,1,0,133120,34,1720723,0,62215,0,0,0,0
 "Owner of the Battle for Azeroth Collector's Edition Gilded Ravasaur mount.","Collector's Edition: Gilded Ravasaur",,12230,-1,0,0,15268,1,0,133120,35,1719260,0,62218,0,0,0,0
-"Complete the Tiragarde Sound storylines listed below.","A Sound Plan",,12473,-1,1,0,15284,0,10,131072,5,464160,0,65708,0,0,0,0
 "Owner of the Battle for Azeroth Collector's Edition pet, Tottle.","Collector's Edition: Tottle",,12232,-1,-1,0,15268,1,0,133120,36,1719412,0,62221,0,0,0,0
 "Earn the allegiance of the void elves and welcome them into the Alliance.","Allied Races: Void Elf","Reward: Void Elf Race Unlocked",12242,-1,-1,0,201,0,10,131072,30,1786422,0,62296,0,0,0,0
 "Earn the allegiance of the Lightforged draenei and welcome them into the Alliance.","Allied Races: Lightforged Draenei","Reward: Lightforged Draenei Race Unlocked",12243,-1,-1,0,201,0,10,131072,26,1786420,0,62298,0,0,0,0
@@ -5578,7 +5571,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat the bosses of the Descent into Madness area of Ulduar.","The Descent into Madness",,12310,603,-1,0,14922,0,10,2228224,68,254105,0,64417,0,0,0,0
 "Defeat every boss in Ulduar.","The Secrets of Ulduar",,12311,-1,-1,0,14922,0,25,2228224,70,254111,0,64426,0,0,0,0
 "Destroy 100 Steelforged Defenders in 10 seconds in the Iron Concourse at the entrance to Ulduar.",Dwarfageddon,,12312,603,-1,0,14922,0,10,2097152,71,511713,0,64441,0,0,0,0
-"Complete the Vol'dun storylines listed below.","Secrets in the Sands",,12478,-1,0,0,15284,0,10,131072,20,236848,0,65783,0,0,0,0
 "Defeat Flame Leviathan in Ulduar on the first try without anyone repairing their vehicle.",Unbroken,,12313,603,-1,0,14922,0,10,2097152,72,134521,0,64445,0,0,0,0
 "Defeat Flame Leviathan in Ulduar while in each of the following vehicles.","Three Car Garage",,12314,603,-1,0,14922,0,10,2228224,73,132996,0,64449,0,0,0,0
 "Destroy a Flame Leviathan Defense Turret in Ulduar.","Take Out Those Turrets",,12315,603,-1,0,14922,0,10,2097152,74,134285,0,64462,0,0,0,0
@@ -5673,6 +5665,8 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Knight Captain Valyri without detonating any Munitions in Tol Dagor on Mythic difficulty.","Remix to Ignition",,12457,1771,-1,0,15285,0,10,0,44,2011118,0,65318,0,0,0,0
 "Defeat Overseer Korgus after all party members have been stunned by Heartstopper Venom at the same time in Tol Dagor on Mythic difficulty.","Shot Through the Heart",,12462,1771,-1,0,15285,0,10,0,45,2011130,0,65336,0,0,0,0
 ,"<Hidden> Zandalar Intro Breadcrumb Launch",,12472,-1,0,0,15284,0,0,1048576,91,136243,0,65596,0,0,0,0
+"Complete the Tiragarde Sound storylines listed below.","A Sound Plan",,12473,-1,1,0,15284,0,10,131072,5,464160,0,65708,0,0,0,0
+"Complete the Vol'dun storylines listed below.","Secrets in the Sands",,12478,-1,0,0,15284,0,10,131072,20,236848,0,65783,0,0,0,0
 "Complete the following achievements on the continent of Zandalar.","Zandalar Forever!","Decor Reward: Grand Mask of Bwonsamdi, Loa of Graves",12479,-1,0,0,15284,0,10,132096,25,1694560,0,65800,0,0,0,0
 "Complete the Blood Gate storyline in Zuldazar.","A Bargain of Blood",,12480,-1,0,0,15284,0,5,0,23,136008,0,65804,0,0,0,0
 "Complete the Zandalar Forever scenario in Zuldazar.","The Final Seal",,12481,-1,0,0,15284,0,5,0,24,2032601,0,65807,0,0,0,0
@@ -5703,7 +5697,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete the quest below.","Allied Races: Mag'har Orc (Hidden Character Achievement)","Reward: Mag'har Orc Race Unlocked",12517,-1,-1,0,81,0,0,1048580,204,1989713,0,66162,0,0,0,0
 "Earn the allegiance of the Mag'har orcs and welcome them into the Horde.","Allied Races: Mag'har Orc","Reward: Mag'har Orc Race Unlocked",12518,-1,-1,0,201,0,10,131072,38,1989713,0,66165,0,0,0,0
 "Defeat the following bosses in the first section of Uldir.","Halls of Containment",,12521,1861,-1,0,15286,0,10,131072,3,2032227,0,66224,0,0,0,0
-,"MOTHER kills (Normal Uldir)",,12791,1861,-1,0,15409,0,0,1,36,136243,0,67698,0,0,0,0
 "Defeat the following bosses in the depths of Uldir.","Crimson Descent",,12522,1861,-1,0,15286,0,10,131072,4,2032228,0,66228,0,0,0,0
 "Defeat the following bosses and extinguish the corruption in the lowest reaches of Uldir.","Heart of Corruption",,12523,1861,-1,0,15286,0,10,131072,6,2032223,0,66232,0,0,0,0
 "Defeat Taloc in Uldir on Mythic difficulty.","Mythic: Taloc",,12524,1861,-1,0,15286,0,10,4096,9,2032226,0,66235,0,0,0,0
@@ -5840,6 +5833,9 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Taloc kills (Heroic Uldir)",,12788,1861,-1,0,15409,0,0,1,33,136243,0,67692,0,0,0,0
 ,"Taloc kills (Mythic Uldir)",,12789,1861,-1,0,15409,0,0,1,34,136243,0,67694,0,0,0,0
 ,"MOTHER kills (Raid Finder Uldir)",,12790,1861,-1,0,15409,0,0,1,35,136243,0,67696,0,0,0,0
+,"MOTHER kills (Normal Uldir)",,12791,1861,-1,0,15409,0,0,1,36,136243,0,67698,0,0,0,0
+,"MOTHER kills (Heroic Uldir)",,12792,1861,-1,0,15409,0,0,1,37,136243,0,67700,0,0,0,0
+,"MOTHER kills (Mythic Uldir)",,12793,1861,-1,0,15409,0,0,1,38,136243,0,67702,0,0,0,0
 ,"Fetid Devourer kills (Raid Finder Uldir)",,12794,1861,-1,0,15409,0,0,1,39,136243,0,67704,0,0,0,0
 ,"Fetid Devourer kills (Normal Uldir)",,12795,1861,-1,0,15409,0,0,1,40,136243,0,67706,0,0,0,0
 ,"Fetid Devourer kills (Heroic Uldir)",,12796,1861,-1,0,15409,0,0,1,41,136243,0,67708,0,0,0,0
@@ -6170,7 +6166,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Win 50 3v3 games while at Elite rank during Battle for Azeroth Season 2.","Gladiator: Battle for Azeroth Season 2","Reward: Gladiator Mount & Seasonal Character Title",13212,-1,-1,0,15270,0,0,14336,438,236540,156880,72393,0,0,0,0
 ,"Sinister Combatant",,13227,-1,0,0,15270,0,0,1179648,14,236538,165020,71376,0,0,0,0
 ,"Sinister Combatant",,13228,-1,1,0,15270,0,0,1179648,76,236538,165019,71378,0,0,0,0
-,"Vicious Saddle (3)",,13531,-1,1,13530,15270,0,0,1180672,103,1379171,103533,79599,0,0,0,0
 "Complete the Kul Tiras and Zandalar achievements listed below.","Battle for Azeroth Pathfinder, Part Two","Mount: Wonderwing 2.0",13250,-1,-1,0,15298,0,25,393216,9,237383,169162,71465,0,0,0,0
 "Complete the Tyrande's Ascension storyline.","In Teldrassil's Shadow","Reward: 'Night Warrior' Night Elf Customization",13251,-1,1,0,15284,0,10,131072,45,236160,0,71483,0,0,0,0
 "Defeat the following enemy commanders in the Battle for Stromgarde:","Defeat 2 Commanders (Horde) (Hidden)",,13254,-1,0,0,15308,0,0,1048576,23,236358,0,71492,0,0,0,0
@@ -6269,7 +6264,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"King Rastakhan kills (Heroic Battle of Dazar'alor)",,13369,2070,-1,0,15409,0,0,1,101,136243,0,72355,0,0,0,0
 ,"King Rastakhan kills (Mythic Battle of Dazar'alor)",,13370,2070,-1,0,15409,0,0,1,102,136243,0,72357,0,0,0,0
 ,"Mekkatorque kills (Raid Finder Battle of Dazar'alor)",,13371,2070,-1,0,15409,0,0,1,103,136243,0,72359,0,0,0,0
-,"Vicious Saddle (4)",,13532,-1,1,13531,15270,0,0,1180672,104,1379171,103533,79601,0,0,0,0
 ,"Mekkatorque kills (Normal Battle of Dazar'alor)",,13372,2070,-1,0,15409,0,0,1,104,136243,0,72361,0,0,0,0
 ,"Mekkatorque kills (Heroic Battle of Dazar'alor)",,13373,2070,-1,0,15409,0,0,1,105,136243,0,72363,0,0,0,0
 ,"Mekkatorque kills (Mythic Battle of Dazar'alor)",,13374,2070,-1,0,15409,0,0,1,106,136243,0,72365,0,0,0,0
@@ -6365,6 +6359,12 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Vicious Saddle (5)",,13524,-1,0,13523,15270,0,0,1180672,25,1379171,103533,79585,0,0,0,0
 ,"Vicious Saddle (6)",,13525,-1,0,13524,15270,0,0,1180672,26,1379171,103533,79587,0,0,0,0
 ,"Vicious Saddle (7)",,13526,-1,0,13525,15270,0,0,1180672,27,1379171,103533,79589,0,0,0,0
+,"Vicious Saddle (8)",,13527,-1,0,13526,15270,0,0,1180672,28,1379171,103533,79591,0,0,0,0
+,"Vicious Saddle (9)",,13528,-1,0,13527,15270,0,0,1180672,29,1379171,103533,79593,0,0,0,0
+,"Vicious Saddle (10)",,13529,-1,0,13528,15270,0,0,1180672,30,1379171,103533,79595,0,0,0,0
+,"Vicious Saddle (2)",,13530,-1,1,13452,15270,0,0,1180672,102,1379171,103533,79597,0,0,0,0
+,"Vicious Saddle (3)",,13531,-1,1,13530,15270,0,0,1180672,103,1379171,103533,79599,0,0,0,0
+,"Vicious Saddle (4)",,13532,-1,1,13531,15270,0,0,1180672,104,1379171,103533,79601,0,0,0,0
 ,"Vicious Saddle (5)",,13533,-1,1,13532,15270,0,0,1180672,105,1379171,103533,79603,0,0,0,0
 ,"Vicious Saddle (6)",,13534,-1,1,13533,15270,0,0,1180672,106,1379171,103533,79605,0,0,0,0
 ,"Vicious Saddle (7)",,13535,-1,1,13534,15270,0,0,1180672,107,1379171,103533,79607,0,0,0,0
@@ -6437,7 +6437,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat the following mechanized minions on Mechagon Island.","Mighty Minions of Mechagon",,13625,-1,-1,0,15119,0,10,131072,92,2126356,0,80464,0,0,0,0
 "Defeat the following deep sea terrors of Nazjatar.","Nautical Nuisances of Nazjatar",,13626,-1,-1,0,15119,0,10,131072,93,2530489,0,80473,0,0,0,0
 "Complete the Pet Battle Challenge in Stratholme","Pet Battle Challenge: Stratholme","Pet: Evil Wizard Hat",13627,-1,-1,0,15117,0,5,131072,14,1390947,169670,80486,0,0,0,0
-,"Vicious Saddle (13)",,13824,-1,1,13823,15270,0,0,1180672,113,1379171,103533,81388,0,0,0,0
 "Defeat the Blackwater Behemoth in The Eternal Palace after collecting 50 samples of sea life from within the Darkest Depths on Normal Difficulty or higher.","Intro to Marine Biology",,13628,2164,-1,0,15286,0,10,0,72,2923993,0,80488,0,0,0,0
 "Defeat Lady Ashvane in The Eternal Palace after having each cast of Arcing Azerite pass through her on Normal difficulty or higher.","Simple Geometry",,13629,2164,-1,0,15286,0,10,0,74,2967101,0,80494,0,0,0,0
 "End Battle for Azeroth PvP Season 3 in the top 0.1% of the 3v3 arena ladder (requires 150 games won on your current faction in Battle for Azeroth Season 3).","Notorious Gladiator: Battle for Azeroth Season 3","Character Title: Notorious Gladiator",13630,-1,-1,0,15270,0,0,14336,283,236540,0,0,0,0,0,0
@@ -6564,6 +6563,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Vicious Saddle (20)",,13821,-1,0,13820,15270,0,0,1180672,50,1379171,103533,81422,0,0,0,0
 ,"Vicious Saddle (11)",,13822,-1,1,13538,15270,0,0,1180672,111,1379171,103533,81384,0,0,0,0
 ,"Vicious Saddle (12)",,13823,-1,1,13822,15270,0,0,1180672,112,1379171,103533,81386,0,0,0,0
+,"Vicious Saddle (13)",,13824,-1,1,13823,15270,0,0,1180672,113,1379171,103533,81388,0,0,0,0
 ,"Vicious Saddle (14)",,13825,-1,1,13824,15270,0,0,1180672,114,1379171,103533,81390,0,0,0,0
 ,"Vicious Saddle (15)",,13826,-1,1,13825,15270,0,0,1180672,115,1379171,103533,81392,0,0,0,0
 ,"Vicious Saddle (16)",,13827,-1,1,13826,15270,0,0,1180672,116,1379171,103533,81394,0,0,0,0
@@ -6795,7 +6795,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Tracking for account-wide essences","Azerite Essence - Rank 3 on any character - Nullification Dynamo <DND>",,14245,-1,-1,0,15417,0,0,1179648,47,136243,0,85098,0,0,0,0
 "Tracking for account-wide essences","Azerite Essence - Rank 3 on any character - Condensed Life Force <DND>",,14246,-1,-1,0,15417,0,0,1179648,48,136243,0,85100,0,0,0,0
 "Tracking for account-wide essences","Azerite Essence - Rank 3 on any character - Ripple in Space <DND>",,14247,-1,-1,0,15417,0,0,1179648,49,136243,0,85102,0,0,0,0
-,"Tred'ova kills (Heroic Mists of Tirna Scithe)",,14394,2290,-1,0,15430,0,0,1,8,136243,0,86841,0,0,0,0
 "Tracking for account-wide essences","Azerite Essence - Rank 3 on any character - Unwavering Ward <DND>",,14248,-1,-1,0,15417,0,0,1179648,50,136243,0,85104,0,0,0,0
 "Tracking for account-wide essences","Azerite Essence - Rank 3 on any character - Ever-Rising Tide <DND>",,14249,-1,-1,0,15417,0,0,1179648,51,136243,0,85106,0,0,0,0
 "Tracking for account-wide essences","Azerite Essence - Rank 3 on any character - Artifice of Time <DND>",,14250,-1,-1,0,15417,0,0,1179648,52,136243,0,85108,0,0,0,0
@@ -6826,7 +6825,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Echelon after shattering 18 or more Undying Stonefiends at one time in the Halls of Atonement on Mythic difficulty.","Breaking Bad",,14284,2287,-1,0,15428,0,10,0,46,1519262,0,85320,0,0,0,0
 "Defeat Nalthor the Rimebinder without being struck by Comet Storm, Blizzard, or the secondary effect of Frozen Binds in the Necrotic Wake on Mythic difficulty.","Ready for Raiding VII",,14285,2286,-1,0,15428,0,10,0,35,1033907,0,85466,0,0,0,0
 "Defeat Executor Tarvold after slaying 8 Forlorn Captives with the effects of Residue in Sanguine Depths on Mythic difficulty.","Residue Evil",,14286,2284,-1,0,15428,0,10,0,57,3528309,0,85470,0,0,0,0
-"Defeat the Hungering Destroyer in Castle Nathria on Mythic difficulty.","Mythic: Hungering Destroyer",,14358,2296,-1,0,15438,0,10,4096,9,3614363,0,86474,0,0,0,0
 "Once earned, the player is no longer considered ""new"" and is allowed to choose between Exlie's Reach and the racial starting experience when creating a new character.","<Hidden> Completed New Player Experience (Account)",,14287,-1,-1,0,96,0,0,11665412,44,136243,0,85509,0,0,0,0
 ,"<Hidden> - The Master of Lies - Scenario Complete",,14288,-1,-1,0,15422,0,0,1048576,49,136243,0,85532,0,0,0,0
 "Defeat General Kaal while affected by Slammed! in the Sanguine Depths on Mythic difficulty.","Kaal-ed Shot",,14289,2284,-1,0,15428,0,10,0,59,1545375,0,85555,0,0,0,0
@@ -6886,7 +6884,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete the Castle Nathria raid achievements listed below.","Glory of the Nathria Raider","Mount: Rampart Screecher",14355,-1,-1,0,168,0,25,143360,53,3614361,182596,86465,0,0,0,0
 "Defeat Shriekwing in Castle Nathria on Mythic difficulty.","Mythic: Shriekwing",,14356,2296,-1,0,15438,0,10,4096,5,3614368,0,86470,0,0,0,0
 "Defeat Huntsman Altimor in Castle Nathria on Mythic difficulty.","Mythic: Huntsman Altimor",,14357,2296,-1,0,15438,0,10,4096,6,3614359,0,86472,0,0,0,0
-,"Tred'ova kills (Normal Mists of Tirna Scithe)",,14393,2290,-1,0,15430,0,0,1,7,136243,0,86839,0,0,0,0
+"Defeat the Hungering Destroyer in Castle Nathria on Mythic difficulty.","Mythic: Hungering Destroyer",,14358,2296,-1,0,15438,0,10,4096,9,3614363,0,86474,0,0,0,0
 "Defeat Artificer Xy'mox in Castle Nathria on Mythic difficulty.","Mythic: Artificer Xy'mox",,14359,2296,-1,0,15438,0,10,4096,8,3614360,0,86476,0,0,0,0
 "Defeat Sun King's Salvation in Castle Nathria on Mythic difficulty.","Mythic: Sun King's Salvation",,14360,2296,-1,0,15438,0,10,4096,7,3614365,0,86478,0,0,0,0
 "Defeat Lady Inerva Darkvein in Castle Nathria on Mythic difficulty.","Mythic: Lady Inerva Darkvein",,14361,2296,-1,0,15438,0,10,4096,10,3614366,0,86480,0,0,0,0
@@ -6919,6 +6917,8 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Lord Chamberlain kills (Normal Halls of Atonement)",,14390,2287,-1,0,15430,0,0,1,4,136243,0,86833,0,0,0,0
 ,"Lord Chamberlain kills (Heroic Halls of Atonement)",,14391,2287,-1,0,15430,0,0,1,5,136243,0,86835,0,0,0,0
 ,"Lord Chamberlain kills (Mythic Halls of Atonement)",,14392,2287,-1,0,15430,0,0,1,6,136243,0,86837,0,0,0,0
+,"Tred'ova kills (Normal Mists of Tirna Scithe)",,14393,2290,-1,0,15430,0,0,1,7,136243,0,86839,0,0,0,0
+,"Tred'ova kills (Heroic Mists of Tirna Scithe)",,14394,2290,-1,0,15430,0,0,1,8,136243,0,86841,0,0,0,0
 ,"Tred'ova kills (Mythic Mists of Tirna Scithe)",,14395,2290,-1,0,15430,0,0,1,9,136243,0,86843,0,0,0,0
 ,"Margrave Stradama kills (Normal Plaguefall)",,14396,2289,-1,0,15430,0,0,1,10,136243,0,86845,0,0,0,0
 ,"Margrave Stradama kills (Heroic Plaguefall)",,14397,2289,-1,0,15430,0,0,1,11,136243,0,86847,0,0,0,0
@@ -7150,7 +7150,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Return another memory to the Runecarver.","It's Coming Back to Me...",,14759,-1,-1,0,15440,0,5,131072,27,878214,0,88197,0,0,0,0
 "Return 10 memories to the Runecarver.","Recollection Collection",,14760,-1,-1,14759,15440,0,10,131072,28,878214,0,88199,0,0,0,0
 "Collect all of the Maw Lore items in The Maw.","Deciphering Death's Intentions",,14761,-1,-1,0,15436,0,10,131072,69,133737,0,88216,0,0,0,0
-,"<Hidden> HoA Catch All <DNT> (copy)",,14886,-1,-1,0,15422,0,0,1048580,59,136243,0,0,0,0,0,0
 "Complete the Paragon's Challenge during the Bastion World Quest ""Flight School: Up and Away!""","Breaking the Stratus Fear",,14762,-1,-1,0,15422,0,5,131072,44,463565,0,88250,0,0,0,0
 "Collect every customization for the Necrotic Acolyte disguise in Maldraxxus.","Crypt Couture","Reward: Plague Doctor's Mask",14763,-1,-1,0,15441,0,10,131072,92,237274,0,88258,0,0,0,0
 "With Chordy's help, obtain the great Luckydo.","The Great Luckydo",,14764,-1,-1,0,15441,0,10,0,79,134899,0,88266,0,0,0,0
@@ -7251,6 +7250,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete the following achievements.","Family Exorcist","Pet: Spriggan Trickster",14879,-1,-1,0,15119,0,10,135168,106,135983,184509,90020,0,0,0,0
 "Defeat the following afterlife atrocities of the Shadowlands.","Abhorrent Adversaries of the Afterlife","Pet: Winterleaf Spriggan",14881,-1,-1,0,15119,0,10,131072,107,3860424,184512,90031,0,0,0,0
 "Reach level 45.","Level 45",,14884,-1,-1,0,92,0,0,3145732,27,236566,0,90069,0,0,0,0
+,"<Hidden> HoA Catch All <DNT> (copy)",,14886,-1,-1,0,15422,0,0,1048580,59,136243,0,0,0,0,0,0
 "Wave goodbye to Athanos after he waves to you.","To the Moon",,14887,-1,-1,0,15441,0,10,2048,52,3070804,0,90147,0,0,0,0
 "Hidden shared Achievement for vendor option tracking. [DNT]","Torghast: Tracking - Vendor - Uncommons Unlocked [DNT]",,14888,-1,-1,0,15440,0,0,3276804,67,136243,0,90259,0,0,0,0
 "Hidden shared Achievement for vendor option tracking. [DNT]","Torghast: Tracking - Vendor - Rares Unlocked [DNT]",,14889,-1,-1,0,15440,0,0,3276804,68,136243,0,90261,0,0,0,0
@@ -7343,7 +7343,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Aid each of the following characters during the Night Fae assault quest ""Just Don't Ask Me to Spell It"".","Krrprripripkraak's Heroes",,15044,-1,-1,0,15422,0,5,131072,8,3730999,0,91652,0,0,0,0
 "Complete The Necrotic Wake at Mythic Level 10 or higher, within the time limit.","Keystone Hero: The Necrotic Wake","Max Level Unlock: Teleport to The Necrotic Wake",15045,2286,-1,0,15272,0,0,395264,26,3601560,0,157659,0,0,0,0
 "Complete Plaguefall at Mythic Level 20 or higher, within the time limit.","Keystone Hero: Plaguefall","Max Level Unlock: Teleport to Plaguefall",15046,2289,-1,0,15272,0,0,395264,27,3601535,0,91661,0,0,0,0
-,"Dragon Isles Leatherworking 25 (DNT)",,15876,-1,-1,0,15495,0,0,9437188,1,136243,0,134203,0,0,0,0
 "Complete Mists of Tirna Scithe at Mythic Level 10 or higher, within the time limit.","Keystone Hero: Mists of Tirna Scithe","Max Level Unlock: Teleport to Mists of Tirna Scithe",15047,2290,-1,0,15272,0,0,395264,28,3601531,0,157657,0,0,0,0
 "Complete Halls of Atonement at Mythic Level 10 or higher, within the time limit.","Keystone Hero: Halls of Atonement","Max Level Unlock: Teleport to Halls of Atonement",15048,2287,-1,0,15272,0,0,395264,29,3601526,0,91665,0,0,0,0
 "Complete Spires of Ascension at Mythic Level 20 or higher, within the time limit.","Keystone Hero: Spires of Ascension","Max Level Unlock: Teleport to Spires of Ascension",15049,2285,-1,0,15272,0,0,395264,30,3601545,0,91667,0,0,0,0
@@ -7373,7 +7372,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Research rank 3 of Blessing of the Ancients in the Box of Many Things.","So Blessed",,15080,-1,-1,0,15440,0,10,0,48,135769,0,91819,0,0,0,0
 "Achieve a Flawless run on layer 12 in Skoldus Hall.","Flawless: Skoldus Hall (Layer 12)",,15081,-1,-1,0,15440,0,10,0,36,3555135,0,0,0,0,0,0
 "Achieve a Flawless run on layer 12 in Fracture Chambers.","Flawless: Fracture Chambers (Layer 12)",,15082,-1,-1,0,15440,0,10,0,38,3592448,0,0,0,0,0,0
-,"Soulrender Dormazain Kills (Mythic Sanctum of Domination)",,15155,2450,-1,0,15430,0,0,1,81,136243,0,92131,0,0,0,0
 "Achieve a Flawless run on layer 12 in Coldheart Interstitia.","Flawless: Coldheart Interstitia (Layer 12)",,15083,-1,-1,0,15440,0,10,0,42,3552748,0,0,0,0,0,0
 "Achieve a Flawless run on layer 12 in The Soulforges.","Flawless: The Soulforges (Layer 12)",,15084,-1,-1,0,15440,0,10,0,40,467102,0,0,0,0,0,0
 "Achieve a Flawless run on layer 12 in Mort'regar.","Flawless: Mort'regar (Layer 12)",,15087,-1,-1,0,15440,0,10,0,44,3586456,0,0,0,0,0,0
@@ -7403,7 +7401,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Guardian of the First Ones in the Sanctum of Domination on Mythic difficulty.","Mythic: Guardian of the First Ones",,15118,2450,-1,0,15438,0,10,4096,38,4062733,0,92022,0,0,0,0
 "Defeat Fatescribe Roh-Kalo in the Sanctum of Domination on Mythic difficulty.","Mythic: Fatescribe Roh-Kalo",,15119,2450,-1,0,15438,0,10,4096,39,4062732,0,92024,0,0,0,0
 "Defeat Kel'Thuzad in the Sanctum of Domination on Mythic difficulty.","Mythic: Kel'Thuzad",,15120,2450,-1,0,15438,0,10,4096,40,4062734,0,92026,0,0,0,0
-,"Painsmith Raznal Kills (Raid Finder Sanctum of Domination)",,15156,2450,-1,0,15430,0,0,1,86,136243,0,92133,0,0,0,0
 "Defeat Sylvanas Windrunner in the Sanctum of Domination on Mythic difficulty.","Mythic: Sylvanas Windrunner","Title: Breaker of Chains",15121,2450,-1,0,15438,0,10,4096,41,4062738,0,92028,0,0,0,0
 "Defeat the following bosses in the lower floors of the Sanctum of Domination.","The Jailer's Vanguard",,15122,2450,-1,0,15438,0,10,131072,28,4062741,0,92030,0,0,0,0
 "Defeat the following bosses in the wings of the Sanctum of Domination.","The Dark Bastille",,15123,2450,-1,0,15438,0,10,131072,29,4062735,0,92034,0,0,0,0
@@ -7437,6 +7434,8 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Soulrender Dormazain Kills (Raid Finder Sanctum of Domination)",,15152,2450,-1,0,15430,0,0,1,78,136243,0,92125,0,0,0,0
 ,"Soulrender Dormazain Kills (Normal Sanctum of Domination)",,15153,2450,-1,0,15430,0,0,1,79,136243,0,92127,0,0,0,0
 ,"Soulrender Dormazain Kills (Heroic Sanctum of Domination)",,15154,2450,-1,0,15430,0,0,1,80,136243,0,92129,0,0,0,0
+,"Soulrender Dormazain Kills (Mythic Sanctum of Domination)",,15155,2450,-1,0,15430,0,0,1,81,136243,0,92131,0,0,0,0
+,"Painsmith Raznal Kills (Raid Finder Sanctum of Domination)",,15156,2450,-1,0,15430,0,0,1,86,136243,0,92133,0,0,0,0
 ,"Painsmith Raznal Kills (Normal Sanctum of Domination)",,15157,2450,-1,0,15430,0,0,1,87,136243,0,92135,0,0,0,0
 ,"Painsmith Raznal Kills (Heroic Sanctum of Domination)",,15158,2450,-1,0,15430,0,0,1,88,136243,0,92137,0,0,0,0
 ,"Painsmith Raznal Kills (Mythic Sanctum of Domination)",,15159,2450,-1,0,15430,0,0,1,89,136243,0,92139,0,0,0,0
@@ -7531,7 +7530,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Completed every challenge at the Mage Tower across all classes and specializations during the Legion Timewalking event.","Tower Overwhelming",,15308,-1,-1,0,15274,0,0,133120,2,1033914,0,94114,0,0,0,0
 "Complete a challenge for any specialization at the Mage Tower during Legion Timewalking.","A Towering Success",,15309,-1,-1,0,15454,0,10,0,1,236351,0,94181,0,0,0,0
 "Complete every unique challenge available at the Mage Tower during Legion Timewalking.","A Tour of Towers","Mount: Mage-Bound Spelltome",15310,-1,-1,0,15454,0,20,131072,2,1536896,188674,94127,0,0,0,0
-"Earn the rank of Challenger II during Shadowlands Season 3.","Challenger II: Shadowlands Season 3",,15379,-1,-1,0,15270,0,0,14336,429,236542,0,94483,0,0,0,0
 "Used to control availability of the Blight of the Grizzlemaw druid bear form customization choice.","<Hidden> (Druid) Unlocked Blight of the Grizlemaw Form [DNT]",,15312,-1,-1,0,15259,0,0,9568260,112,136243,0,94196,0,0,0,0
 "Proud owner of the 2021 Vintage Winter Veil gift, the Rockin' Rollin' Racer Customizer 19.9.3.","Rockin' Rollin' Racer",,15313,-1,-1,0,15274,0,0,133120,35,133202,0,94208,0,0,0,0
 "Achieve a Flawless run on layer 16 in Skoldus Hall.","Flawless: Skoldus Hall (Layer 16)",,15314,-1,-1,15081,15440,0,10,0,37,3555135,0,0,0,0,0,0
@@ -7562,6 +7560,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "End Shadowlands Season 3 in the top 0.5% of the rated battleground ladder (requires 50 games won on your current faction in Shadowlands Season 3).","Hero of the Alliance: Cosmic",,15355,-1,1,0,15270,0,0,14336,476,236593,0,0,0,0,0,0
 "End Shadowlands Season 3 in the top 0.5% of the rated battleground ladder (requires 50 games won on your current faction in Shadowlands Season 3).","Hero of the Horde: Cosmic",,15356,-1,0,0,15270,0,0,14336,456,236629,0,0,0,0,0,0
 "Earn the rank of Rival II during Shadowlands Season 3.","Rival II: Shadowlands Season 3",,15378,-1,-1,0,15270,0,0,14336,349,236542,0,94475,0,0,0,0
+"Earn the rank of Challenger II during Shadowlands Season 3.","Challenger II: Shadowlands Season 3",,15379,-1,-1,0,15270,0,0,14336,429,236542,0,94483,0,0,0,0
 "Earn the rank of Combatant II during Shadowlands Season 3.","Combatant II: Shadowlands Season 3",,15380,-1,-1,0,15270,0,0,2048,403,236543,0,94479,0,0,0,0
 "Defeat the Vigilant Guardian after defeating the Depleted Automa in the Sepulcher of the First Ones on Normal difficulty or higher.","Power ON",,15381,2481,-1,0,15438,0,10,0,71,892827,0,94487,0,0,0,0
 "Obtain the Cosmic Gladiator's Soul Eater from Shadowlands Season 3.","Cosmic Gladiator's Soul Eater",,15384,-1,-1,0,15269,1,0,145408,50,3593822,0,94489,0,0,0,0
@@ -7629,7 +7628,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Anduin (Mythic Sepulcher of the First Ones)",,15455,2481,-1,0,15430,0,0,1,137,136243,0,94998,0,0,0,0
 ,"Lords of Dread (Raid Finder Sepulcher of the First Ones)",,15456,2481,-1,0,15430,0,0,1,138,136243,0,95000,0,0,0,0
 ,"Lords of Dread (Normal Sepulcher of the First Ones)",,15457,2481,-1,0,15430,0,0,1,139,136243,0,95002,0,0,0,0
-,"Dragon Isles Leatherworking 50 (DNT)",,15877,-1,-1,0,15495,0,0,9437188,3,136243,0,134205,0,0,0,0
 ,"Lords of Dread (Heroic Sepulcher of the First Ones)",,15458,2481,-1,0,15430,0,0,1,140,136243,0,95004,0,0,0,0
 ,"Lords of Dread (Mythic Sepulcher of the First Ones)",,15459,2481,-1,0,15430,0,0,1,141,136243,0,95006,0,0,0,0
 ,"Rygelon (Raid Finder Sepulcher of the First Ones)",,15460,2481,-1,0,15430,0,0,1,142,136243,0,95008,0,0,0,0
@@ -7725,7 +7723,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "End Shadowlands PvP Season 4 in the top 0.1% of the 3v3 arena ladder (requires 150 games won on your current faction in Shadowlands Season 4).","Eternal Gladiator: Shadowlands Season 4","Character Title: Eternal Gladiator",15606,-1,-1,0,15270,0,0,14336,288,236540,0,0,0,0,0,0
 "End Shadowlands Season 4 in the top 0.5% of the rated battleground ladder (requires 50 games won on your current faction in Shadowlands Season 4).","Hero of the Horde: Eternal",,15607,-1,0,0,15270,0,0,14336,458,236629,0,0,0,0,0,0
 "End Shadowlands Season 4 in the top 0.5% of the rated battleground ladder (requires 50 games won on your current faction in Shadowlands Season 4).","Hero of the Alliance: Eternal",,15608,-1,1,0,15270,0,0,14336,477,236593,0,0,0,0,0,0
-"Complete Waking Shores Wild Preserve Slalom Advanced.","Wild Preserve Slalom Advanced: Bronze",,15715,-1,-1,0,15462,0,0,1048576,45,1002572,0,0,0,0,0,0
 "Earn the rank of Combatant I during Shadowlands Season 4.","Combatant I: Shadowlands Season 4","Seasonal Character Title: Combatant",15609,-1,-1,0,15270,0,0,2048,395,236543,0,95543,0,0,0,0
 "Earn the rank of Combatant II during Shadowlands Season 4.","Combatant II: Shadowlands Season 4",,15610,-1,-1,0,15270,0,0,2048,404,236543,0,95547,0,0,0,0
 "Obtain the Eternal Gladiator's Soul Eater from Shadowlands Season 4.","Eternal Gladiator's Soul Eater",,15612,-1,-1,0,15269,1,0,145408,51,3593821,0,95551,0,0,0,0
@@ -7788,6 +7785,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete Waking Shores Wild Preserve Slalom.","Wild Preserve Slalom: Bronze",,15712,-1,-1,0,15462,0,0,1048576,42,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Waking Shores Wild Preserve Slalom.","Wild Preserve Slalom: Silver",,15713,-1,-1,15712,15462,0,0,1048576,43,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Waking Shores Wild Preserve Slalom.","Wild Preserve Slalom: Gold",,15714,-1,-1,15713,15462,0,0,1048576,44,1002573,0,0,0,0,0,0
+"Complete Waking Shores Wild Preserve Slalom Advanced.","Wild Preserve Slalom Advanced: Bronze",,15715,-1,-1,0,15462,0,0,1048576,45,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Waking Shores Wild Preserve Slalom Advanced.","Wild Preserve Slalom Advanced: Silver",,15716,-1,-1,15715,15462,0,0,1048576,46,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Waking Shores Wild Preserve Slalom Advanced.","Wild Preserve Slalom Advanced: Gold",,15717,-1,-1,15716,15462,0,0,1048576,47,1002573,0,0,0,0,0,0
 "Complete Waking Shores Wild Preserve Circuit.","Wild Preserve Circuit: Bronze",,15718,-1,-1,0,15462,0,0,1048576,78,1002572,0,0,0,0,0,0
@@ -7885,7 +7883,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Obtain 500 mounts (usable by a single character).","Thanks for the Carry!","Mount: Otterworldly Ottuk Carrier",15834,-1,1,12933,15248,0,10,131072,20,4093874,198654,135860,0,0,0,0
 "Complete Azure Span Iskaara Tour.","Iskaara Tour: Bronze",,15835,-1,-1,0,15462,0,0,1048576,138,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Azure Span Iskaara Tour.","Iskaara Tour: Silver",,15836,-1,-1,15835,15462,0,0,1048576,139,1002575,0,0,0,0,0,0
-,"Dragon Isles Jewelcrafting 75 (DNT)",,15875,-1,-1,0,15494,0,0,9437188,4,136243,0,134201,0,0,0,0
 "Get Gold ranked time for Azure Span Iskaara Tour.","Iskaara Tour: Gold",,15837,-1,-1,15836,15462,0,0,1048576,140,1002573,0,0,0,0,0,0
 "Complete Azure Span Iskaara Tour Advanced.","Iskaara Tour Advanced: Bronze",,15838,-1,-1,0,15462,0,0,1048576,141,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Azure Span Iskaara Tour Advanced.","Iskaara Tour Advanced: Silver",,15839,-1,-1,15838,15462,0,0,1048576,142,1002575,0,0,0,0,0,0
@@ -7922,6 +7919,9 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Dragon Isles Inscription 75 (DNT)",,15872,-1,-1,0,15493,0,0,9437188,4,136243,0,134193,0,0,0,0
 ,"Dragon Isles Jewelcrafting 25 (DNT)",,15873,-1,-1,0,15494,0,0,9437188,1,136243,0,134195,0,0,0,0
 ,"Dragon Isles Jewelcrafting 50 (DNT)",,15874,-1,-1,0,15494,0,0,9437188,2,136243,0,134197,0,0,0,0
+,"Dragon Isles Jewelcrafting 75 (DNT)",,15875,-1,-1,0,15494,0,0,9437188,4,136243,0,134201,0,0,0,0
+,"Dragon Isles Leatherworking 25 (DNT)",,15876,-1,-1,0,15495,0,0,9437188,1,136243,0,134203,0,0,0,0
+,"Dragon Isles Leatherworking 50 (DNT)",,15877,-1,-1,0,15495,0,0,9437188,3,136243,0,134205,0,0,0,0
 ,"Dragon Isles Leatherworking 60 (DNT)",,15878,-1,-1,0,15495,0,0,9437188,4,136243,0,137085,0,0,0,0
 ,"Dragon Isles Mining 25 (DNT)",,15879,-1,-1,0,15497,0,0,9437188,1,136243,0,134211,0,0,0,0
 ,"Dragon Isles Mining 50 (DNT)",,15880,-1,-1,0,15497,0,0,9437188,3,136243,0,134213,0,0,0,0
@@ -7988,7 +7988,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Crimson Combatant",,15942,-1,0,0,15270,0,0,1179648,21,236538,201788,136870,0,0,0,0
 ,"Crimson Combatant",,15943,-1,1,0,15270,0,0,1179648,83,236538,201789,136872,0,0,0,0
 "End Dragonflight PvP Season 1 in the top 0.1% of the 3v3 arena ladder (requires 150 games won in Dragonflight Season 1).","Crimson Gladiator: Dragonflight Season 1","Character Title: Crimson Gladiator",15951,-1,-1,0,15270,0,0,14336,289,236540,0,0,0,0,0,0
-,"Algari Leatherworking 25 (DNT)",,19759,-1,-1,0,15495,0,0,9437188,6,136243,0,154761,0,0,0,0
 "Earn the rank of Rival I during Dragonflight Season 1.","Rival I: Dragonflight Season 1","Seasonal Character Title: Rival",15952,-1,-1,0,15270,0,0,14336,342,236542,0,136882,0,0,0,0
 "Earn the rank of Rival II during Dragonflight Season 1.","Rival II: Dragonflight Season 1",,15953,-1,-1,0,15270,0,0,14336,351,236542,0,136886,0,0,0,0
 "Earn the rank of Duelist during Dragonflight Season 1.","Duelist: Dragonflight Season 1","Seasonal Character Title: Duelist",15954,-1,-1,0,15270,0,0,17053696,366,236542,0,136892,0,0,0,0
@@ -8120,7 +8119,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Get Gold ranked time for Ohn'ahran Plains River Rapids Route Advanced.","River Rapids Route Advanced: Gold",,16307,-1,-1,16306,15462,0,0,1048576,113,1002573,0,0,0,0,0,0
 "Gain Access to all Secret Fishing Pools.","Secret Fishing Spots",,16317,-1,-1,0,15466,0,10,196608,34,4638459,0,137868,0,0,0,0
 "Hidden achievement to turn on dragon riding talents for characters after the first. [DNT]","A New Friend - Per Character Unlocks",,16319,-1,-1,0,15455,0,0,1310724,15,136243,0,137932,0,0,0,0
-,"Broodkeeper Diurna kills (Mythic Vault of the Incarnates)",,16393,2522,-1,0,15469,0,0,1,52,136243,0,138301,0,0,0,0
 "Defeat Kokia Blazehoof after heating up 4 life pools with Molten Boulder in Ruby Life Pools on Mythic difficulty.","Does Steam Do Fire Damage?",,16320,2521,-1,0,15467,0,10,0,40,4554434,0,137968,0,0,0,0
 "Obtain Iskaaran harpoon and Iskaaran fishing net.","Cutting Tusk Equipment",,16321,-1,-1,0,15466,0,10,131072,35,1412207,0,137976,0,0,0,0
 "Fully upgrade your Iskaaran fishing gear.","Best in Slot",,16322,-1,-1,0,15466,0,10,131072,36,132933,0,137970,0,0,0,0
@@ -8187,6 +8185,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Sennarth, The Cold Breath kills (Mythic Vault of the Incarnates)",,16390,2522,-1,0,15469,0,0,1,40,136243,0,138295,0,0,0,0
 ,"Dathea, Ascended kills (Mythic Vault of the Incarnates)",,16391,2522,-1,0,15469,0,0,1,44,136243,0,138297,0,0,0,0
 ,"Kurog Grimtotem kills (Mythic Vault of the Incarnates)",,16392,2522,-1,0,15469,0,0,1,48,136243,0,138299,0,0,0,0
+,"Broodkeeper Diurna kills (Mythic Vault of the Incarnates)",,16393,2522,-1,0,15469,0,0,1,52,136243,0,138301,0,0,0,0
 ,"Raszageth kills (Mythic Vault of the Incarnates)",,16394,2522,-1,0,15469,0,0,1,56,136243,0,138303,0,0,0,0
 "Collect an armor set from Vault of the Incarnates.","Vaulternative Fashion",,16395,-1,-1,0,15259,0,10,131072,48,4630363,0,138313,0,0,0,0
 "Complete the optional Thaldraszus storylines listed below.","Sojourner of Thaldraszus",,16398,-1,-1,0,15455,0,10,131072,25,4672499,0,138319,0,0,0,0
@@ -8989,7 +8988,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "End Dragonflight PvP Season 2 in the top 0.1% of the 3v3 arena ladder (requires 150 games won in Dragonflight Season 2).","Obsidian Gladiator: Dragonflight Season 2","Character Title: Obsidian Gladiator",17764,-1,-1,0,15270,0,0,14336,290,236540,0,0,0,0,0,0
 "Collect an armor set from Aberrus, the Shadowed Crucible.","What We Wear In The Shadowflame",,17765,-1,-1,0,15259,0,10,131072,50,5161748,0,144729,0,0,0,0
 "Explore Zaralek Cavern, revealing the covered areas of the world map.","Explore Zaralek Cavern",,17766,-1,-1,0,15465,0,10,2228224,111,5140838,0,144731,0,0,0,0
-"Get Gold ranked time for The Azure Span Slalom Challenge.","The Azure Span Slalom Challenge: Gold",,17961,-1,-1,17960,15462,0,0,1048576,860,1002573,0,0,0,0,0,0
 "End Dragonflight PvP Season 2 in the top 0.1% of the Solo Shuffle ladder (requires 50 games won in Dragonflight Season 2).","Obsidian Legend: Dragonflight Season 2","Character Title: Obsidian Legend",17767,-1,-1,0,15270,0,0,14336,314,236540,0,0,0,0,0,0
 "End Dragonflight Season 2 in the top 0.5% of the rated battleground ladder (requires 50 games won in Dragonflight Season 2).","Hero of the Alliance: Obsidian",,17768,-1,1,0,15270,0,0,14336,479,236593,0,0,0,0,0,0
 "End Dragonflight Season 2 in the top 0.5% of the rated battleground ladder (requires 50 games won in Dragonflight Season 2).","Hero of the Horde: Obsidian",,17772,-1,0,0,15270,0,0,14336,460,236629,0,0,0,0,0,0
@@ -9079,7 +9077,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Get Silver ranked time for Waking Shores Flashfrost Flyover Challenge.","Flashfrost Flyover Challenge: Silver",,17898,-1,-1,17897,15462,0,0,1048576,805,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Waking Shores Flashfrost Flyover Challenge.","Flashfrost Flyover Challenge: Gold",,17899,-1,-1,17898,15462,0,0,1048576,806,1002573,0,0,0,0,0,0
 "Complete Waking Shores Flashfrost Flyover Reverse Challenge.","Flashfrost Flyover Reverse Challenge: Bronze",,17900,-1,-1,0,15462,0,0,1048576,807,1002572,0,0,0,0,0,0
-"Complete The Azure Span Slalom Reverse Challenge.","The Azure Span Slalom Reverse Challenge: Bronze",,17962,-1,-1,0,15462,0,0,1048576,861,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Waking Shores Flashfrost Flyover Reverse Challenge.","Flashfrost Flyover Reverse Challenge: Silver",,17901,-1,-1,17900,15462,0,0,1048576,808,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Waking Shores Flashfrost Flyover Reverse Challenge.","Flashfrost Flyover Reverse Challenge: Gold",,17902,-1,-1,17901,15462,0,0,1048576,809,1002573,0,0,0,0,0,0
 "Defeat the pet trainers of Zaralek Cavern with a team of all level 25 Elemental pets.","Elemental Battler of Zaralek Cavern",,17904,-1,-1,0,15119,0,5,131072,145,618975,0,145134,0,0,0,0
@@ -9109,7 +9106,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete Ohn'ahran Plains Ravine River Run Challenge.","Ravine River Run Challenge: Bronze",,17928,-1,-1,0,15462,0,0,1048576,828,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Ohn'ahran Plains Ravine River Run Challenge.","Ravine River Run Challenge: Silver",,17929,-1,-1,17928,15462,0,0,1048576,829,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Ohn'ahran Plains Ravine River Run Challenge.","Ravine River Run Challenge: Gold",,17930,-1,-1,17929,15462,0,0,1048576,830,1002573,0,0,0,0,0,0
-,"Algari Leatherworking 50 (DNT)",,19760,-1,-1,0,15495,0,0,9437188,7,136243,0,154763,0,0,0,0
 "Complete Ohn'ahran Plains Ravine River Run Reverse Challenge.","Ravine River Run Reverse Challenge: Bronze",,17931,-1,-1,0,15462,0,0,1048576,831,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Ohn'ahran Plains Ravine River Run Reverse Challenge.","Ravine River Run Reverse Challenge: Silver",,17932,-1,-1,17931,15462,0,0,1048576,832,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Ohn'ahran Plains Ravine River Run Reverse Challenge.","Ravine River Run Reverse Challenge: Gold",,17933,-1,-1,17932,15462,0,0,1048576,833,1002573,0,0,0,0,0,0
@@ -9140,6 +9136,8 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Get Gold ranked time for The Azure Span Sprint Reverse Challenge.","The Azure Span Sprint Reverse Challenge: Gold",,17958,-1,-1,17957,15462,0,0,1048576,857,1002573,0,0,0,0,0,0
 "Complete The Azure Span Slalom Challenge.","The Azure Span Slalom Challenge: Bronze",,17959,-1,-1,0,15462,0,0,1048576,858,1002572,0,0,0,0,0,0
 "Get Silver ranked time for The Azure Span Slalom Challenge.","The Azure Span Slalom Challenge: Silver",,17960,-1,-1,17959,15462,0,0,1048576,859,1002575,0,0,0,0,0,0
+"Get Gold ranked time for The Azure Span Slalom Challenge.","The Azure Span Slalom Challenge: Gold",,17961,-1,-1,17960,15462,0,0,1048576,860,1002573,0,0,0,0,0,0
+"Complete The Azure Span Slalom Reverse Challenge.","The Azure Span Slalom Reverse Challenge: Bronze",,17962,-1,-1,0,15462,0,0,1048576,861,1002572,0,0,0,0,0,0
 "Get Silver ranked time for The Azure Span Slalom Reverse Challenge.","The Azure Span Slalom Reverse Challenge: Silver",,17963,-1,-1,17962,15462,0,0,1048576,862,1002575,0,0,0,0,0,0
 "Get Gold ranked time for The Azure Span Slalom Reverse Challenge.","The Azure Span Slalom Reverse Challenge: Gold",,17964,-1,-1,17963,15462,0,0,1048576,863,1002573,0,0,0,0,0,0
 "Complete Azure Span Vakthros Ascent Challenge.","The Vakthros Ascent Challenge: Bronze",,17965,-1,-1,0,15462,0,0,1048576,864,1002572,0,0,0,0,0,0
@@ -9171,7 +9169,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete Thaldraszus Flowing Forest Flight Challenge.","The Flowing Forest Flight Challenge: Bronze",,17991,-1,-1,0,15462,0,0,1048576,888,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Thaldraszus Flowing Forest Flight Challenge.","The Flowing Forest Flight Challenge: Silver",,17992,-1,-1,17991,15462,0,0,1048576,889,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Thaldraszus Flowing Forest Flight Challenge.","The Flowing Forest Flight Challenge: Gold",,17993,-1,-1,17992,15462,0,0,1048576,890,1002573,0,0,0,0,0,0
-,"Algari Leatherworking 60 (DNT)",,19761,-1,-1,0,15495,0,0,9437188,8,136243,0,154765,0,0,0,0
 "Complete Thaldraszus Flowing Forest Flight Reverse Challenge.","The Flowing Forest Flight Reverse Challenge: Bronze",,17994,-1,-1,0,15462,0,0,1048576,891,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Thaldraszus Flowing Forest Flight Reverse Challenge.","The Flowing Forest Flight Reverse Challenge: Silver",,17995,-1,-1,17994,15462,0,0,1048576,892,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Thaldraszus Flowing Forest Flight Reverse Challenge.","The Flowing Forest Flight Reverse Challenge: Gold",,17996,-1,-1,17995,15462,0,0,1048576,893,1002573,0,0,0,0,0,0
@@ -9202,7 +9199,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete Thaldraszus Caverns Criss-Cross Challenge.","Caverns Criss-Cross Challenge: Bronze",,18021,-1,-1,0,15462,0,0,1048576,918,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Thaldraszus Caverns Criss-Cross Challenge.","Caverns Criss-Cross Challenge: Silver",,18022,-1,-1,18021,15462,0,0,1048576,919,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Thaldraszus Caverns Criss-Cross Challenge.","Caverns Criss-Cross Challenge: Gold",,18023,-1,-1,18022,15462,0,0,1048576,920,1002573,0,0,0,0,0,0
-,"Rashok, the Elder kills (Normal Aberrus, the Shadowed Crucible)",,18194,2569,-1,0,15469,0,0,1,70,136243,0,145665,0,0,0,0
 "Complete Thaldraszus Caverns Criss-Cross Reverse Challenge.","Caverns Criss-Cross Reverse Challenge: Bronze",,18024,-1,-1,0,15462,0,0,1048576,921,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Thaldraszus Caverns Criss-Cross Reverse Challenge.","Caverns Criss-Cross Reverse Challenge: Silver",,18025,-1,-1,18024,15462,0,0,1048576,922,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Thaldraszus Caverns Criss-Cross Reverse Challenge.","Caverns Criss-Cross Reverse Challenge: Gold",,18026,-1,-1,18025,15462,0,0,1048576,923,1002573,0,0,0,0,0,0
@@ -9232,7 +9228,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Get Silver ranked time for Forbidden Reach Southern Reach Route Reverse Challenge.","Southern Reach Route Reverse Challenge: Silver",,18050,-1,-1,18049,15462,0,0,1048576,946,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Forbidden Reach Southern Reach Route Reverse Challenge.","Southern Reach Route Reverse Challenge: Gold",,18051,-1,-1,18050,15462,0,0,1048576,947,1002573,0,0,0,0,0,0
 "Complete Forbidden Reach Caldera Coaster Challenge.","Caldera Coaster Challenge: Bronze",,18052,-1,-1,0,15462,0,0,1048576,948,1002572,0,0,0,0,0,0
-,"Algari Leatherworking 75 (DNT)",,19762,-1,-1,0,15495,0,0,9437188,9,136243,0,154767,0,0,0,0
 "Get Silver ranked time for Forbidden Reach Caldera Coaster Challenge.","Caldera Coaster Challenge: Silver",,18053,-1,-1,18052,15462,0,0,1048576,949,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Forbidden Reach Caldera Coaster Challenge.","Caldera Coaster Challenge: Gold",,18054,-1,-1,18053,15462,0,0,1048576,950,1002573,0,0,0,0,0,0
 "Complete Forbidden Reach Caldera Coaster Reverse Challenge.","Caldera Coaster Reverse Challenge: Bronze",,18055,-1,-1,0,15462,0,0,1048576,951,1002572,0,0,0,0,0,0
@@ -9292,7 +9287,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Magmorax in Aberrus, the Shadowed Crucible on Mythic difficulty.","Mythic: Magmorax",,18157,-1,-1,0,15468,0,10,0,39,5161746,0,145498,0,0,0,0
 "Defeat Echo of Neltharion in Aberrus, the Shadowed Crucible on Mythic difficulty.","Mythic: Echo of Neltharion",,18158,-1,-1,0,15468,0,10,0,40,5161747,0,145500,0,0,0,0
 "Defeat Scalecommander Sarkareth in Aberrus, the Shadowed Crucible on Mythic difficulty.","Mythic: Scalecommander Sarkareth","Title: Heir to the Void",18159,-1,-1,0,15468,0,10,0,41,5161750,0,145489,0,0,0,0
-,"Algari Tailoring 25 (DNT)",,19763,-1,-1,0,15496,0,0,9437188,5,136243,0,154769,0,0,0,0
 "Defeat the following bosses on any difficulty.","Aberrus, the Shadowed Crucible",,18160,2569,-1,0,15468,0,10,131072,26,5161748,0,145503,0,0,0,0
 "Defeat the following bosses on Heroic difficulty.","Heroic: Aberrus, the Shadowed Crucible",,18161,2569,-1,18160,15468,0,10,131072,27,5161748,0,145513,0,0,0,0
 "Defeat the following bosses on Mythic difficulty.","Mythic: Aberrus, the Shadowed Crucible",,18162,2569,-1,18161,15468,0,10,131072,28,5161748,0,145523,0,0,0,0
@@ -9323,6 +9317,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"The Forgotten Experiments kills (Normal Aberrus, the Shadowed Crucible)",,18191,2569,-1,0,15469,0,0,1,68,136243,0,145661,0,0,0,0
 ,"Assault of the Zaqali kills (Normal Aberrus, the Shadowed Crucible)",,18192,2569,-1,0,15469,0,0,1,69,136243,0,145663,0,0,0,0
 "Defeat The Vigilant Steward, Zskarn while a member of your raid is carrying the Delicate Experimental Egg in Aberrus, the Shadowed Crucible on Normal difficulty or higher.","Eggscellent Eggsecution",,18193,2569,-1,0,15468,0,10,0,47,4509413,0,146254,0,0,0,0
+,"Rashok, the Elder kills (Normal Aberrus, the Shadowed Crucible)",,18194,2569,-1,0,15469,0,0,1,70,136243,0,145665,0,0,0,0
 ,"The Vigilant Steward, Zskarn kills (Normal Aberrus, the Shadowed Crucible)",,18195,2569,-1,0,15469,0,0,1,71,136243,0,145667,0,0,0,0
 ,"Magmorax kills (Normal Aberrus, the Shadowed Crucible)",,18196,2569,-1,0,15469,0,0,1,72,136243,0,145669,0,0,0,0
 ,"Echo of Neltharion kills (Normal Aberrus, the Shadowed Crucible)",,18197,2569,-1,0,15469,0,0,1,73,136243,0,145671,0,0,0,0
@@ -9355,7 +9350,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"The Vigilant Steward, Zskarn kills (Mythic Aberrus, the Shadowed Crucible)",,18224,2569,-1,0,15469,0,0,1,89,136243,0,145757,0,0,0,0
 ,"Magmorax kills (Mythic Aberrus, the Shadowed Crucible)",,18225,2569,-1,0,15469,0,0,1,90,136243,0,145759,0,0,0,0
 ,"Echo of Neltharion kills (Mythic Aberrus, the Shadowed Crucible)",,18226,2569,-1,0,15469,0,0,1,91,136243,0,145761,0,0,0,0
-,"Algari Tailoring 50 (DNT)",,19764,-1,-1,0,15496,0,0,9437188,6,136243,0,154771,0,0,0,0
 ,"Scalecommander Sarkareth kills (Mythic Aberrus, the Shadowed Crucible)",,18227,2569,-1,0,15469,0,0,1,92,136243,0,145763,0,0,0,0
 "Defeat the Assault of the Zaqali after hitting the following creatures with a Cave Pebble in Aberrus, the Shadowed Crucible on Normal difficulty or higher.","Are You Even Trying?",,18228,2569,-1,0,15468,0,10,0,45,1385913,0,145806,0,0,0,0
 "Defeat Kazzara, the Hellforged after shattering your own Hellsteel Plating in Aberrus, the Shadowed Crucible on Normal difficulty or higher.",Cosplate,,18229,2569,-1,0,15468,0,10,0,42,574790,0,145808,0,0,0,0
@@ -9481,7 +9475,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Get Gold ranked time for Kalimdor Uldum Tour Reverse Challenge.","Uldum Tour Reverse Challenge: Gold",,18350,-1,-1,18349,15462,0,0,1048576,1085,1002573,0,0,0,0,0,0
 "Complete Kalimdor Un'Goro Crater Circuit Challenge.","Un'Goro Crater Circuit Challenge: Bronze",,18351,-1,-1,0,15462,0,0,1048576,1086,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Kalimdor Un'Goro Crater Circuit Challenge.","Un'Goro Crater Circuit Challenge: Silver",,18352,-1,-1,18351,15462,0,0,1048576,1087,1002575,0,0,0,0,0,0
-"Complete Eastern Kingdoms Loch Modan Loop Advanced.","Loch Modan Loop Advanced: Bronze",,18411,-1,-1,0,15462,0,0,1048576,654,1002572,0,0,0,0,0,0
 "Get Gold ranked time for Kalimdor Un'Goro Crater Circuit Challenge.","Un'Goro Crater Circuit Challenge: Gold",,18353,-1,-1,18352,15462,0,0,1048576,1088,1002573,0,0,0,0,0,0
 "Complete Kalimdor Un'Goro Crater Circuit Reverse Challenge.","Un'Goro Crater Circuit Reverse Challenge: Bronze",,18354,-1,-1,0,15462,0,0,1048576,1089,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Kalimdor Un'Goro Crater Circuit Reverse Challenge.","Un'Goro Crater Circuit Reverse Challenge: Silver",,18355,-1,-1,18354,15462,0,0,1048576,1090,1002575,0,0,0,0,0,0
@@ -9514,6 +9507,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete Eastern Kingdoms Loch Modan Loop.","Loch Modan Loop: Bronze",,18408,-1,-1,0,15462,0,0,1048576,651,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Eastern Kingdoms Loch Modan Loop.","Loch Modan Loop: Silver",,18409,-1,-1,18408,15462,0,0,1048576,652,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Eastern Kingdoms Loch Modan Loop.","Loch Modan Loop: Gold",,18410,-1,-1,18409,15462,0,0,1048576,653,1002573,0,0,0,0,0,0
+"Complete Eastern Kingdoms Loch Modan Loop Advanced.","Loch Modan Loop Advanced: Bronze",,18411,-1,-1,0,15462,0,0,1048576,654,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Eastern Kingdoms Loch Modan Loop Advanced.","Loch Modan Loop Advanced: Silver",,18412,-1,-1,18411,15462,0,0,1048576,655,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Eastern Kingdoms Loch Modan Loop Advanced.","Loch Modan Loop Advanced: Gold",,18413,-1,-1,18412,15462,0,0,1048576,656,1002573,0,0,0,0,0,0
 "Complete Eastern Kingdoms Loch Modan Loop Reverse.","Loch Modan Loop Reverse: Bronze",,18414,-1,-1,0,15462,0,0,1048576,657,1002572,0,0,0,0,0,0
@@ -9642,7 +9636,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete all races in Eastern Kingdoms.","Eastern Kingdoms: Bronze",,18566,-1,-1,0,15462,0,10,131072,1113,1002572,0,147249,0,0,0,0
 "Obtain silver in all normal races in Eastern Kingdoms.","Eastern Kingdoms: Silver",,18567,-1,-1,18566,15462,0,10,131072,1114,1002575,0,147264,0,0,0,0
 "Obtain gold in all normal races in Eastern Kingdoms.","Eastern Kingdoms: Gold",,18568,-1,-1,18567,15462,0,10,131072,1115,1002573,0,147279,0,0,0,0
-,"Algari Tailoring 60 (DNT)",,19765,-1,-1,0,15496,0,0,9437188,7,136243,0,154773,0,0,0,0
 "Complete all advanced races in Eastern Kingdoms.","Eastern Kingdoms Advanced: Bronze",,18569,-1,-1,0,15462,0,10,131072,1116,1002572,0,147294,0,0,0,0
 "Obtain silver in all advanced races in Eastern Kingdoms.","Eastern Kingdoms Advanced: Silver",,18570,-1,-1,18569,15462,0,10,131072,1117,1002575,0,147309,0,0,0,0
 "Obtain gold in all advanced races in Eastern Kingdoms.","Eastern Kingdoms Advanced: Gold",,18571,-1,-1,18570,15462,0,10,131072,1118,1002573,0,147324,0,0,0,0
@@ -9708,7 +9701,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Get Gold ranked time for Outland Razorthorn Rise Rush.","Razorthorn Rise Rush: Gold",,18651,-1,-1,18650,15462,0,0,1048576,1163,1002573,0,0,0,0,0,0
 "Complete Outland Razorthorn Rise Rush Advanced.","Razorthorn Rise Rush Advanced: Bronze",,18652,-1,-1,0,15462,0,0,1048576,1164,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Outland Razorthorn Rise Rush Advanced.","Razorthorn Rise Rush Advanced: Silver",,18653,-1,-1,18652,15462,0,0,1048576,1165,1002575,0,0,0,0,0,0
-,"Algari Tailoring 75 (DNT)",,19766,-1,-1,0,15496,0,0,9437188,8,136243,0,154775,0,0,0,0
 "Get Gold ranked time for Outland Razorthorn Rise Rush Advanced.","Razorthorn Rise Rush Advanced: Gold",,18654,-1,-1,18653,15462,0,0,1048576,1166,1002573,0,0,0,0,0,0
 "Complete Outland Razorthorn Rise Rush Reverse.","Razorthorn Rise Rush Reverse: Bronze",,18655,-1,-1,0,15462,0,0,1048576,1167,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Outland Razorthorn Rise Rush Reverse.","Razorthorn Rise Rush Reverse: Silver",,18656,-1,-1,18655,15462,0,0,1048576,1168,1002575,0,0,0,0,0,0
@@ -9772,7 +9764,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Empower yourself with a Vantus Rune 5 times. You must participate in the encounter to gain credit.","Gaining an Advantus",,18724,-1,-1,0,15493,0,5,131072,20,1392953,0,147993,0,0,0,0
 "Read the entire Rituals of the New Moon series written by scribes.","Best Stellar","Toy: Compendium of the New Moon",18725,-1,-1,0,15493,0,5,131072,19,133739,0,147995,0,0,0,0
 "Craft potions 100 times with the Alchemy profession.","A Cure for All Ails I",,18726,-1,-1,0,15489,0,5,131072,13,650638,0,148000,0,0,0,0
-"Get Gold ranked time for Outland Fel Pit Fracas.","Fel Pit Fracas: Gold",,18844,-1,-1,18843,15462,0,0,1048576,1235,1002573,0,0,0,0,0,0
 "Cycle through all colors of the Convergent Prism toy within a raid instance.","Rave Leader",,18727,-1,-1,0,15494,0,5,131072,20,4644001,0,148024,0,0,0,0
 "Obtain 300 skill points in a ""Classic"" category of two primary professions.","Working from the Start",,18728,-1,-1,732,169,1,10,131072,4,132281,0,148044,0,0,0,0
 "Obtain 75 skill points in an ""Outland"" category of two primary professions.","Working in Hellfire",,18729,-1,-1,733,169,1,10,131072,6,132281,0,148030,0,0,0,0
@@ -9870,6 +9861,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Smelt Enchanted Elementium Bars 5 times.","Doing Your Share",,18841,-1,-1,0,15497,0,5,131072,13,133235,0,148962,0,0,0,0
 "Complete Outland Fel Pit Fracas.","Fel Pit Fracas: Bronze",,18842,-1,-1,0,15462,0,0,1048576,1233,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Outland Fel Pit Fracas.","Fel Pit Fracas: Silver",,18843,-1,-1,18842,15462,0,0,1048576,1234,1002575,0,0,0,0,0,0
+"Get Gold ranked time for Outland Fel Pit Fracas.","Fel Pit Fracas: Gold",,18844,-1,-1,18843,15462,0,0,1048576,1235,1002573,0,0,0,0,0,0
 "Complete Outland Fel Pit Fracas Advanced.","Fel Pit Fracas Advanced: Bronze",,18845,-1,-1,0,15462,0,0,1048576,1236,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Outland Fel Pit Fracas Advanced.","Fel Pit Fracas Advanced: Silver",,18846,-1,-1,18845,15462,0,0,1048576,1237,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Outland Fel Pit Fracas Advanced.","Fel Pit Fracas Advanced: Gold",,18847,-1,-1,18846,15462,0,0,1048576,1239,1002573,0,0,0,0,0,0
@@ -9935,7 +9927,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Craft each of the following goggles listed below.","Chromatic Calibration: Bio-Optic Killshades","Reward: Cosmetic Bio-Optic Killshades of each color",18908,-1,-1,0,15492,0,5,131072,28,133023,209063,149365,0,0,0,0
 "Craft or repair each of the figurines listed below.","Fantastic Figurines",,18909,-1,-1,0,15494,0,5,131072,22,133274,0,149373,0,0,0,0
 "Complete Ruby Lifeshrine Loop Storm Gryphon.","Ruby Lifeshrine Loop Storm Gryphon: Bronze",,18910,-1,-1,0,15268,0,0,1048576,71,1002572,0,0,0,0,0,0
-"Complete all reverse races in Outland.","Outland Reverse: Bronze",,19102,-1,-1,0,15462,0,10,131072,1248,1002572,0,150373,0,0,0,0
 "Get Silver ranked time for Ruby Lifeshrine Loop Storm Gryphon.","Ruby Lifeshrine Loop Storm Gryphon: Silver",,18911,-1,-1,18910,15268,0,0,1048576,72,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Ruby Lifeshrine Loop Storm Gryphon.","Ruby Lifeshrine Loop Storm Gryphon: Gold",,18912,-1,-1,18911,15268,0,0,1048576,73,1002573,0,0,0,0,0,0
 "Complete Fen Flythrough Storm Gryphon.","Fen Flythrough Storm Gryphon: Bronze",,18913,-1,-1,0,15268,0,0,1048576,74,1002572,0,0,0,0,0,0
@@ -10090,6 +10081,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete all advanced races in Outland.","Outland Advanced: Bronze",,19099,-1,-1,0,15462,0,10,131072,1245,1002572,0,150331,0,0,0,0
 "Obtain silver in all advanced races in Outland.","Outland Advanced: Silver",,19100,-1,-1,19099,15462,0,10,131072,1246,1002575,0,150345,0,0,0,0
 "Obtain gold in all advanced races in Outland.","Outland Advanced: Gold",,19101,-1,-1,19100,15462,0,10,131072,1247,1002573,0,150359,0,0,0,0
+"Complete all reverse races in Outland.","Outland Reverse: Bronze",,19102,-1,-1,0,15462,0,10,131072,1248,1002572,0,150373,0,0,0,0
 "Obtain silver in all reverse races in Outland.","Outland Reverse: Silver",,19103,-1,-1,19102,15462,0,10,131072,1249,1002575,0,150387,0,0,0,0
 "Obtain gold in all reverse races in Outland.","Outland Reverse: Gold",,19104,-1,-1,19103,15462,0,10,131072,1250,1002573,0,150401,0,0,0,0
 "Complete all races in Outland.","Outland Racing Completionist",,19105,-1,-1,0,15462,0,20,131072,1251,1100022,0,150415,0,0,0,0
@@ -10121,7 +10113,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "End Dragonflight PvP Season 3 in the top 0.1% of the 3v3 arena ladder (requires 150 games won in Dragonflight Season 3).","Verdant Gladiator: Dragonflight Season 3","Character Title: Verdant Gladiator",19132,-1,-1,0,15270,0,0,14336,291,236540,0,0,0,0,0,0
 "Earn the rank of Rival I during Dragonflight Season 3.","Rival I: Dragonflight Season 3","Seasonal Character Title: Rival",19133,-1,-1,0,15270,0,0,14336,344,236542,0,150612,0,0,0,0
 ,"<Hidden> Base 11.0 Tender [DNT]","[DNT] 500 Tender Rewarded for Base",19137,-1,-1,0,81,0,0,3276804,26,4696085,0,150649,0,0,0,0
-,"Algari Herbalism 25 (DNT)",,19767,-1,-1,0,15499,0,0,9437188,6,136243,0,154777,0,0,0,0
 ,"<Hidden> Heroic 11.0 Tender [DNT]","[DNT] 750 Tender Rewarded for Heroic or 250 Tender for Upgrade to Heroic",19138,-1,-1,0,81,0,0,3276804,47,4696085,0,150658,0,0,0,0
 ,"<Hidden> Epic 11.0 Tender [DNT]","[DNT] 1000 Tender Rewarded for Epic or 500 Tender for Upgrade from Base to Epic or 250 Tender for Upgrade from Heroic to Epic",19139,-1,-1,0,81,0,0,3276804,48,4696085,0,150660,0,0,0,0
 ,"Verdant Combatant",,19140,-1,1,0,15270,0,0,1179648,89,236538,210070,150667,0,0,0,0
@@ -10249,7 +10240,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"[DNT] Hidden - Fyr'alath - Heroic/Mythic Marker",,19391,-1,-1,0,15468,0,0,1048580,2,136243,0,151630,0,0,0,0
 "Among the first two hundred guilds worldwide to defeat Fyrakk the Blazing on Mythic difficulty.","Hall of Fame: Fyrakk the Blazing","Title: Famed Slayer of Fyrakk",19392,2549,-1,0,15093,0,0,4258304,48,5342925,0,151636,0,0,0,0
 "Defeat Tindral Sageswift after rescuing 6 Lost Whelps in Amirdrassil, the Dream's Hope on Normal Difficulty or higher.","Whelp, I'm Lost",,19393,2549,-1,0,15468,0,10,0,58,4572402,0,152985,0,0,0,0
-"Earn the rank of Rival II during Dragonflight Season 4.","Rival II: Dragonflight Season 4",,19498,-1,-1,0,15270,0,0,14336,355,236542,0,153520,0,0,0,0
 "Defeat Nymue, Weaver of the Cycle after successfully collecting 5 Dream Projections while asleep and defeating the Manifested Monarch in Amirdrassil, the Dream's Hope on Normal Difficulty or Higher.","A Dream Within a Dream",,19394,2549,-1,0,15468,0,10,0,55,2059633,0,151638,0,0,0,0
 ,"<Hidden> Account has completed 10.2 Upgrade System tutorial quests",,19395,-1,-1,0,15455,0,0,3276804,79,136243,0,151648,0,0,0,0
 "Complete one of the achievements listed below during Dragonflight Season 3.","Dragonflight Season 3 Master","Item Reward: Emerald Mark of Mastery",19396,-1,-1,0,81,0,0,2048,63,5246410,0,151654,0,0,0,0
@@ -10312,6 +10302,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Earn the rank of Combatant I during Dragonflight Season 4.","Combatant I: Dragonflight Season 4","Seasonal Character Title: Combatant",19494,-1,-1,0,15270,0,0,2048,399,236543,0,153535,0,0,0,0
 "Earn the rank of Combatant II during Dragonflight Season 4.","Combatant II: Dragonflight Season 4",,19495,-1,-1,0,15270,0,0,2048,408,236543,0,153530,0,0,0,0
 "Earn the rank of Challenger I during Dragonflight Season 4.","Challenger I: Dragonflight Season 4","Seasonal Character Title: Challenger",19497,-1,-1,0,15270,0,0,14336,425,236542,0,153515,0,0,0,0
+"Earn the rank of Rival II during Dragonflight Season 4.","Rival II: Dragonflight Season 4",,19498,-1,-1,0,15270,0,0,14336,355,236542,0,153520,0,0,0,0
 "Earn the rank of Challenger II during Dragonflight Season 4.","Challenger II: Dragonflight Season 4",,19499,-1,-1,0,15270,0,0,14336,434,236542,0,153525,0,0,0,0
 "Win 100 Rated Solo Shuffle rounds while at Elite rank during Dragonflight Season 4.","Legend: Dragonflight Season 4","Reward: Legend Pennant & Seasonal Character Title",19500,-1,-1,0,15270,0,0,14336,39,236537,0,153501,0,0,0,0
 ,"Draconic Combatant",,19501,-1,1,0,15270,0,0,1179648,85,236538,213439,153540,0,0,0,0
@@ -10343,7 +10334,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete all three Awakened raids on Normal difficulty or higher in Dragonflight Season 4.","Awakening the Dragonflight Raids","Mount: Voyaging Wilderling",19574,-1,-1,0,81,0,0,231424,114,4631364,217340,153973,0,0,0,0
 "Complete all three Awakened raids on Heroic difficulty or higher in Dragonflight Season 4.","Heroic: Awakening the Dragonflight Raids","Title: Awakened Hero",19575,-1,-1,0,81,0,0,231424,115,4631364,0,153977,0,0,0,0
 "Complete all three Awakened raids on Mythic difficulty or higher in Dragonflight Season 4.","Mythic: Awakening the Dragonflight Raids","Unlock: Dragonflight Raid Teleports",19576,-1,-1,0,81,0,0,231424,116,4631364,0,153981,0,0,0,0
-,"Algari Jewelcrafting 75 (DNT)",,19758,-1,-1,0,15494,0,0,9437188,12,136243,0,154759,0,0,0,0
 "Outgrow the use of Whelpling's Awakened Crests during Dragonflight Season 4.","The Awakened Drake","Character Unlock: Trade Whelpling's for Drake's Awakened Crests",19577,-1,-1,0,81,0,0,1050624,247,134400,212458,153998,0,0,0,0
 "Outgrow the use of Drake's Awakened Crests during Dragonflight Season 4.","The Awakened Wyrm","Character Unlock: Trade Drake's for Wyrm's Awakened Crests",19578,-1,-1,0,81,0,0,1050624,263,134400,212458,154002,0,0,0,0
 "Outgrow the use of Wyrm's Awakened Crests during Dragonflight Season 4.","The Awakened Aspects","Character Unlock: Trade Wyrm's for Aspect's Awakened Crests",19579,-1,-1,0,81,0,0,1050624,265,134400,212458,154006,0,0,0,0
@@ -10479,6 +10469,16 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Algari Jewelcrafting 25 (DNT)",,19755,-1,-1,0,15494,0,0,9437188,5,136243,0,154753,0,0,0,0
 ,"Algari Jewelcrafting 50 (DNT)",,19756,-1,-1,0,15494,0,0,9437188,10,136243,0,154755,0,0,0,0
 ,"Algari Jewelcrafting 60 (DNT)",,19757,-1,-1,0,15494,0,0,9437188,11,136243,0,154757,0,0,0,0
+,"Algari Jewelcrafting 75 (DNT)",,19758,-1,-1,0,15494,0,0,9437188,12,136243,0,154759,0,0,0,0
+,"Algari Leatherworking 25 (DNT)",,19759,-1,-1,0,15495,0,0,9437188,6,136243,0,154761,0,0,0,0
+,"Algari Leatherworking 50 (DNT)",,19760,-1,-1,0,15495,0,0,9437188,7,136243,0,154763,0,0,0,0
+,"Algari Leatherworking 60 (DNT)",,19761,-1,-1,0,15495,0,0,9437188,8,136243,0,154765,0,0,0,0
+,"Algari Leatherworking 75 (DNT)",,19762,-1,-1,0,15495,0,0,9437188,9,136243,0,154767,0,0,0,0
+,"Algari Tailoring 25 (DNT)",,19763,-1,-1,0,15496,0,0,9437188,5,136243,0,154769,0,0,0,0
+,"Algari Tailoring 50 (DNT)",,19764,-1,-1,0,15496,0,0,9437188,6,136243,0,154771,0,0,0,0
+,"Algari Tailoring 60 (DNT)",,19765,-1,-1,0,15496,0,0,9437188,7,136243,0,154773,0,0,0,0
+,"Algari Tailoring 75 (DNT)",,19766,-1,-1,0,15496,0,0,9437188,8,136243,0,154775,0,0,0,0
+,"Algari Herbalism 25 (DNT)",,19767,-1,-1,0,15499,0,0,9437188,6,136243,0,154777,0,0,0,0
 ,"Algari Herbalism 50 (DNT)",,19768,-1,-1,0,15499,0,0,9437188,7,136243,0,154779,0,0,0,0
 ,"Algari Herbalism 60 (DNT)",,19769,-1,-1,0,15499,0,0,9437188,8,136243,0,154781,0,0,0,0
 ,"Algari Herbalism 75 (DNT)",,19770,-1,-1,0,15499,0,0,9437188,9,136243,0,154783,0,0,0,0
@@ -10511,7 +10511,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete one of the following achievements with a Timerunner.","Krasarang Wilds","Appearance: Chen Stormstout's Keg",19874,-1,-1,0,15536,0,0,133120,18,623769,0,154931,0,0,0,0
 "Complete two of the following achievements with a Timerunner.","Kun-Lai Summit","Appearance: Chen Stormstout's Hat",19875,-1,-1,0,15536,0,0,133120,19,617832,0,154932,0,0,0,0
 "Complete two of the following achievements with a Timerunner.","Vale of Eternal Blossoms","Mount: Astral Emperor's Serpent",19876,-1,-1,0,15536,0,0,133120,22,618798,0,154933,0,0,0,0
-"Complete The Wold Ways Advanced.","The Wold Ways Advanced: Bronze",,20285,-1,-1,0,15462,0,0,1048576,1525,1002572,0,0,0,0,0,0
 "Complete two of the following achievements with a Timerunner.","Townlong Steppes","Pet: Muskpaw Calf",19877,-1,-1,0,15536,0,0,133120,20,618796,0,154934,0,0,0,0
 "Complete two of the following achievements with a Timerunner.","Dread Wastes","Illusion: Sha Corruption",19878,-1,-1,0,15536,0,0,133120,21,624970,0,154935,0,0,0,0
 "Complete two of the following achievements with a Timerunner.",Landfall,"Appearance: Class Ensemble",19879,-1,-1,0,15536,0,0,2048,23,630786,0,154936,0,0,0,0
@@ -10601,7 +10600,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Recover treasures, defeat rare enemies, and reveal the covered areas of the Valley of the Four Winds with a Timerunner.","Tour Valley of the Four Winds","Bronze Cache",19963,-1,-1,0,15536,0,0,2048,61,618317,0,155042,0,0,0,0
 "Recover treasures, defeat rare enemies, and reveal the covered areas of Krasarang Wilds with a Timerunner.","Tour Krasarang Wilds","Bronze Cache",19964,-1,-1,0,15536,0,0,2048,62,623769,0,155046,0,0,0,0
 "Recover treasures, defeat rare enemies, and reveal the covered areas of Kun-Lai Summit with a Timerunner.","Tour Kun-Lai Summit","Bronze Cache",19965,-1,-1,0,15536,0,0,2048,63,617832,0,155050,0,0,0,0
-"Get Silver ranked time for Pit Plunge.","Pit Plunge: Silver",,20458,-1,-1,20457,15462,0,0,1048576,1694,1002575,0,0,0,0,0,0
 "Recover treasures, defeat rare enemies, and reveal the covered areas of Townlong Steppes with a Timerunner.","Tour Townlong Steppes","Bronze Cache",19966,-1,-1,0,15536,0,0,2048,64,618796,0,155054,0,0,0,0
 "Defeat rare enemies and reveal the covered areas of the Dread Wastes with a Timerunner.","Tour Dread Wastes","Bronze Cache",19967,-1,-1,0,15536,0,0,2048,65,624970,0,155058,0,0,0,0
 "Recover treasures and defeat rare enemies on the Timeless Isle with a Timerunner.","Tour Timeless Isle","Bronze Cache",19970,-1,-1,0,15536,0,0,2048,66,618798,0,155070,0,0,0,0
@@ -10631,7 +10629,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete the following group activities in Kun-Lai Summit.","Looking For Group: Kun-Lai Summit","Bronze Cache",20011,-1,-1,0,15536,0,0,2048,33,603796,0,155088,0,0,0,0
 "Complete the following group activities in Townlong Steppes.","Looking For Group: Townlong Steppes","Bronze Cache",20012,-1,-1,0,15536,0,0,2048,34,615986,0,155092,0,0,0,0
 "Complete the following group activities in Vale of Eternal Blossoms.","Looking For Group: Vale of Eternal Blossoms","Bronze Cache",20014,-1,-1,0,15536,0,0,2048,35,615499,0,155100,0,0,0,0
-"Get Gold ranked time for Pit Plunge.","Pit Plunge: Gold",,20459,-1,-1,20458,15462,0,0,1048576,1695,1002573,0,0,0,0,0,0
 "Complete the following group activities on the Isle of Thunder & Isle of Giants.","Looking For Group: Isle of Thunder","Bronze Cache",20015,-1,-1,0,15536,0,0,2048,36,840303,0,155108,0,0,0,0
 "Complete the following group activities in the Timeless Isle.","Looking For Group: Timeless Isle","Bronze Cache",20016,-1,-1,0,15536,0,0,2048,37,574786,0,155678,0,0,0,0
 "Defeat Salyis's Warband in the Valley of the Four Winds.","Salyis's Warband","Minor Bronze Cache",20017,-1,-1,0,15536,0,0,2048,148,4008181,0,155670,0,0,0,0
@@ -10700,6 +10697,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete The Wold Ways.","The Wold Ways: Bronze",,20282,-1,-1,0,15462,0,0,1048576,1522,1002572,0,0,0,0,0,0
 "Get Silver ranked time for The Wold Ways.","The Wold Ways: Silver",,20283,-1,-1,20282,15462,0,0,1048576,1523,1002575,0,0,0,0,0,0
 "Get Gold ranked time for The Wold Ways.","The Wold Ways: Gold",,20284,-1,-1,20283,15462,0,0,1048576,1524,1002573,0,0,0,0,0,0
+"Complete The Wold Ways Advanced.","The Wold Ways Advanced: Bronze",,20285,-1,-1,0,15462,0,0,1048576,1525,1002572,0,0,0,0,0,0
 "Get Silver ranked time for The Wold Ways Advanced.","The Wold Ways Advanced: Silver",,20286,-1,-1,20285,15462,0,0,1048576,1526,1002575,0,0,0,0,0,0
 "Get Gold ranked time for The Wold Ways Advanced.","The Wold Ways Advanced: Gold",,20287,-1,-1,20286,15462,0,0,1048576,1527,1002573,0,0,0,0,0,0
 "Complete The Wold Ways Reverse.","The Wold Ways Reverse: Bronze",,20288,-1,-1,0,15462,0,0,1048576,1528,1002572,0,0,0,0,0,0
@@ -10767,7 +10765,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Get Gold ranked time for Taelloch Twist Advanced.","Taelloch Twist Advanced: Gold",,20350,-1,-1,20349,15462,0,0,1048576,1590,1002573,0,0,0,0,0,0
 "Complete Taelloch Twist Reverse.","Taelloch Twist Reverse: Bronze",,20351,-1,-1,0,15462,0,0,1048576,1591,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Taelloch Twist Reverse.","Taelloch Twist Reverse: Silver",,20352,-1,-1,20351,15462,0,0,1048576,1592,1002575,0,0,0,0,0,0
-,"Dynamic Flight Power 13",,40184,-1,-1,0,15462,0,0,1179648,1725,136243,0,0,0,0,0,0
 "Get Gold ranked time for Taelloch Twist Reverse.","Taelloch Twist Reverse: Gold",,20353,-1,-1,20352,15462,0,0,1048576,1593,1002573,0,0,0,0,0,0
 "Complete Opportunity Point Amble.","Opportunity Point Amble: Bronze",,20354,-1,-1,0,15462,0,0,1048576,1594,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Opportunity Point Amble.","Opportunity Point Amble: Silver",,20355,-1,-1,20354,15462,0,0,1048576,1595,1002575,0,0,0,0,0,0
@@ -10801,7 +10798,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Get Gold ranked time for Light's Redoubt Descent.","Light's Redoubt Descent: Gold",,20383,-1,-1,20382,15462,0,0,1048576,1623,1002573,0,0,0,0,0,0
 "Complete Light's Redoubt Descent Advanced.","Light's Redoubt Descent Advanced: Bronze",,20384,-1,-1,0,15462,0,0,1048576,1624,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Light's Redoubt Descent Advanced.","Light's Redoubt Descent Advanced: Silver",,20385,-1,-1,20384,15462,0,0,1048576,1625,1002575,0,0,0,0,0,0
-"Complete Pit Plunge Advanced.","Pit Plunge Advanced: Bronze",,20460,-1,-1,0,15462,0,0,1048576,1696,1002572,0,0,0,0,0,0
 "Get Gold ranked time for Light's Redoubt Descent Advanced.","Light's Redoubt Descent Advanced: Gold",,20386,-1,-1,20385,15462,0,0,1048576,1626,1002573,0,0,0,0,0,0
 "Complete Light's Redoubt Descent Reverse.","Light's Redoubt Descent Reverse: Bronze",,20387,-1,-1,0,15462,0,0,1048576,1627,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Light's Redoubt Descent Reverse.","Light's Redoubt Descent Reverse: Silver",,20388,-1,-1,20387,15462,0,0,1048576,1628,1002575,0,0,0,0,0,0
@@ -10870,6 +10866,9 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Get Silver ranked time for Rak-Ahat Rush Reverse.","Rak-Ahat Rush Reverse: Silver",,20455,-1,-1,20454,15462,0,0,1048576,1691,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Rak-Ahat Rush Reverse.","Rak-Ahat Rush Reverse: Gold",,20456,-1,-1,20455,15462,0,0,1048576,1692,1002573,0,0,0,0,0,0
 "Complete Pit Plunge.","Pit Plunge: Bronze",,20457,-1,-1,0,15462,0,0,1048576,1693,1002572,0,0,0,0,0,0
+"Get Silver ranked time for Pit Plunge.","Pit Plunge: Silver",,20458,-1,-1,20457,15462,0,0,1048576,1694,1002575,0,0,0,0,0,0
+"Get Gold ranked time for Pit Plunge.","Pit Plunge: Gold",,20459,-1,-1,20458,15462,0,0,1048576,1695,1002573,0,0,0,0,0,0
+"Complete Pit Plunge Advanced.","Pit Plunge Advanced: Bronze",,20460,-1,-1,0,15462,0,0,1048576,1696,1002572,0,0,0,0,0,0
 "Get Silver ranked time for Pit Plunge Advanced.","Pit Plunge Advanced: Silver",,20461,-1,-1,20460,15462,0,0,1048576,1697,1002575,0,0,0,0,0,0
 "Get Gold ranked time for Pit Plunge Advanced.","Pit Plunge Advanced: Gold",,20462,-1,-1,20461,15462,0,0,1048576,1698,1002573,0,0,0,0,0,0
 "Complete Pit Plunge Reverse.","Pit Plunge Reverse: Bronze",,20463,-1,-1,0,15462,0,0,1048576,1699,1002572,0,0,0,0,0,0
@@ -10965,7 +10964,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete the Zangarmarsh storylines listed below.","Mysteries of the Marsh (char specific hidden copy)",,39938,-1,-1,0,14862,0,0,1048576,7,236855,0,159770,0,0,0,0
 "Complete the Terokkar Forest storylines listed below.","Terror of Terokkar (char specific hidden copy)",,39939,-1,1,0,14862,0,0,1048576,8,236847,0,159810,0,0,0,0
 "Complete the Nagrand storylines listed below.","Nagrand Slam (char specific hidden copy)",,39940,-1,1,0,14862,0,0,1048576,12,236810,0,159836,0,0,0,0
-,"Dynamic Flight Power 14",,40185,-1,-1,0,15462,0,0,1179648,1726,136243,0,0,0,0,0,0
 "Complete the Blade's Edge Mountains storylines listed below.","On the Blade's Edge (char specific hidden copy)",,39941,-1,-1,0,14862,0,0,1048576,16,236719,0,159858,0,0,0,0
 "Complete the Netherstorm storylines listed below.","Into the Nether (char specific hidden copy)",,39942,-1,-1,0,14862,0,0,1048576,19,236811,0,159887,0,0,0,0
 "Complete the Terokkar Forest storylines listed below.","Terror of Terokkar (char specific hidden copy)",,39943,-1,0,0,14862,0,0,1048576,10,236847,0,159908,0,0,0,0
@@ -11027,7 +11025,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete the Townlong Steppes storylines listed below.","One Steppe Forward, Two Steppes Back (char specific hidden copy)",,39999,-1,-1,0,15110,0,0,1048576,15,618797,0,160800,0,0,0,0
 "Complete the Dread Wastes storylines listed below.","Dread Haste Makes Dread Waste (char specific hidden copy)",,40000,-1,-1,0,15110,0,0,1048576,18,624971,0,160806,0,0,0,0
 "Recover the following Klaxxi Paragons.","Amber is the Color of My Energy (char specific hidden copy)",,40001,-1,-1,0,15110,0,0,1048576,39,624011,0,160813,0,0,0,0
-"Defeat the following bosses in the depths of Uldir.","Crimson Descent (char specific hidden copy)",,40032,1861,-1,0,15286,0,0,1048576,5,2032228,0,161088,0,0,0,0
 "Protected Jaina as she recovered the Focusing Iris from the Horde-ravaged ruins of Theramore.","Theramore's Fall (char specific hidden copy)",,40002,-1,1,0,15274,0,0,1050624,46,135764,0,160824,0,0,0,0
 "Assisted in the covert assault of Theramore Isle and the rescue of Thalen Songweaver.","Theramore's Fall (char specific hidden copy)",,40003,-1,0,0,15274,0,0,1050624,49,135764,0,160826,0,0,0,0
 "Complete the Frostfire Ridge storylines listed below.","You'll Get Caught Up In The... Frostfire! (char specific hidden copy)",,40004,-1,0,0,15220,0,0,1048576,11,1031536,0,160828,0,0,0,0
@@ -11058,6 +11055,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete the Stormsong Valley storylines listed below.","Stormsong and Dance (char specific hidden copy)",,40029,-1,1,0,15284,0,0,1048576,8,2065627,0,161064,0,0,0,0
 "Complete the Drustvar storylines listed below.","Drust Do It. (char specific hidden copy)",,40030,-1,1,0,15284,0,0,1048576,7,2065567,0,161073,0,0,0,0
 "Defeat the following bosses in the first section of Uldir.","Halls of Containment (char specific hidden copy)",,40031,1861,-1,0,15286,0,0,1048576,2,2032227,0,161084,0,0,0,0
+"Defeat the following bosses in the depths of Uldir.","Crimson Descent (char specific hidden copy)",,40032,1861,-1,0,15286,0,0,1048576,5,2032228,0,161088,0,0,0,0
 "Defeat the following bosses and extinguish the corruption in the lowest reaches of Uldir.","Heart of Corruption (char specific hidden copy)",,40033,1861,-1,0,15286,0,0,1048576,7,2032223,0,161092,0,0,0,0
 "Complete the introduction quests to Zandalar.","Welcome to Zandalar (char specific hidden copy)",,40034,-1,0,0,15284,0,0,1048576,16,1875083,0,161095,0,0,0,0
 "Complete the introduction to Kul Tiras.","Come Sail Away (char specific hidden copy)",,40035,-1,1,0,15284,0,0,1048576,3,464160,0,161097,0,0,0,0
@@ -11157,6 +11155,8 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Dynamic Flight Power 10",,40181,-1,-1,0,15462,0,0,1179648,1720,136243,0,161801,0,0,0,0
 ,"Dynamic Flight Power 11",,40182,-1,-1,0,15462,0,0,1179648,1721,136243,0,161803,0,0,0,0
 ,"Dynamic Flight Power 12",,40183,-1,-1,0,15462,0,0,1179648,1722,136243,0,0,0,0,0,0
+,"Dynamic Flight Power 13",,40184,-1,-1,0,15462,0,0,1179648,1725,136243,0,0,0,0,0,0
+,"Dynamic Flight Power 14",,40185,-1,-1,0,15462,0,0,1179648,1726,136243,0,0,0,0,0,0
 ,"Dynamic Flight Power 15",,40186,-1,-1,0,15462,0,0,1179648,1727,136243,0,0,0,0,0,0
 ,"Dynamic Flight Power 16",,40187,-1,-1,0,15462,0,0,1179648,1728,136243,0,0,0,0,0,0
 ,"Dynamic Flight Power 17",,40188,-1,-1,0,15462,0,0,1179648,1729,136243,0,0,0,0,0,0
@@ -11190,7 +11190,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "End The War Within PvP Season 1 in the top 0.1% of the Rated Battleground Blitz ladder (requires 50 games won in The War Within Season 1).","Forged Warlord: The War Within Season 1","Character Title: Forged Warlord",40234,-1,0,0,15270,0,0,14336,304,236540,0,0,0,0,0,0
 "End The War Within PvP Season 1 in the top 0.1% of the Rated Battleground Blitz ladder (requires 50 games won in The War Within Season 1).","Forged Marshal: The War Within Season 1","Character Title: Forged Marshal",40235,-1,1,0,15270,0,0,14336,307,236540,0,0,0,0,0,0
 "Defeat Ulgrax the Devourer in Nerub-ar Palace on Mythic difficulty.","Mythic: Ulgrax the Devourer",,40236,2657,-1,0,15526,0,10,0,7,5779390,0,162273,0,0,0,0
-"Complete 10 delves.","Delve Deep",,40460,-1,-1,40436,15522,0,10,131200,3,651436,0,163539,0,0,0,0
 "Defeat The Bloodbound Horror in Nerub-ar Palace on Mythic difficulty.","Mythic: The Bloodbound Horror",,40237,2657,-1,0,15526,0,10,0,8,5779386,0,162275,0,0,0,0
 "Defeat Sikran, Captain of the Sureki in Nerub-ar Palace on Mythic difficulty.","Mythic: Sikran, Captain of the Sureki",,40238,2657,-1,0,15526,0,10,0,9,5779389,0,162277,0,0,0,0
 "Defeat Rasha'nan in Nerub-ar Palace on Mythic difficulty.","Mythic: Rasha'nan",,40239,2657,-1,0,15526,0,10,0,10,5661707,0,162281,0,0,0,0
@@ -11220,7 +11219,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Broodtwister Ovi'nax after everyone proves their /love to a Disheartened Worm in Nerub-ar Palace on Normal difficulty or higher.","Would You Still /love Me if I Was a Worm...",,40263,2657,-1,0,15526,0,10,0,19,5688871,0,162874,0,0,0,0
 "Defeat Nexus-Princess Ky'veza while she has an active Kill Streak in Nerub-ar Palace on Normal difficulty or higher.","Kill Streak",,40264,2657,-1,0,15526,0,10,0,20,236203,0,167974,0,0,0,0
 "Defeat Queen Ansurek after all players use Abyssal Conduits to travel underneath her during Frothing Gluttony in Nerub-ar Palace on Normal difficulty or higher.","Missed 'Em by That Much",,40266,2657,-1,0,15526,0,10,0,22,5779391,0,163388,0,0,0,0
-,"Tier 3 delves completed",,40768,-1,-1,0,15533,0,0,1,7,136243,0,166671,0,0,0,0
 ,"Ulgrax the Devourer kills (Raid Finder Nerub-ar Palace)",,40267,2657,-1,0,15520,0,0,1,31,136243,0,162475,0,0,0,0
 ,"Ulgrax the Devourer kills (Normal Nerub-ar Palace)",,40268,2657,-1,0,15520,0,0,1,32,136243,0,162473,0,0,0,0
 ,"Ulgrax the Devourer kills (Heroic Nerub-ar Palace)",,40269,2657,-1,0,15520,0,0,1,33,136243,0,162469,0,0,0,0
@@ -11354,6 +11352,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Raise a companion to level 50.","Buddy System V",,40457,-1,-1,40456,15522,0,10,131072,12,236566,0,163517,0,0,0,0
 "Defeat a strange disturbance in a delve 10 times.","Stranger Delves",,40458,-1,-1,0,15522,0,10,131200,18,237551,0,163521,0,0,0,0
 "Obtain the Delver's Dirigible.","I've Got a Flying Machine!",,40459,-1,-1,0,15523,0,10,131072,22,6029241,0,163537,0,0,0,0
+"Complete 10 delves.","Delve Deep",,40460,-1,-1,40436,15522,0,10,131200,3,651436,0,163539,0,0,0,0
 "Raise a companion to level 60.","Buddy System VI",,40461,-1,-1,40457,15522,0,10,131072,13,236567,0,163541,0,0,0,0
 "Complete 50 delves.","Delve Deeper",,40462,-1,-1,40460,15522,0,10,131200,4,651438,0,163543,0,0,0,0
 "Complete 100 delves.","Delve Deepest",,40463,-1,-1,40462,15522,0,10,131200,5,1005969,0,163545,0,0,0,0
@@ -11410,7 +11409,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete each story variant of The Sinkhole.","The Sinkhole Stories",,40532,-1,-1,0,15523,0,5,131072,36,463570,0,164110,0,0,0,0
 "Complete each story variant of Skittering Breach.","Skittering Breach Stories",,40533,-1,-1,0,15523,0,5,131072,37,5464948,0,164114,0,0,0,0
 "Complete each story variant of The Underkeep.","The Underkeep Stories",,40534,-1,-1,0,15523,0,5,131072,38,5779389,0,164119,0,0,0,0
-,"Tier 4 delves completed",,40769,-1,-1,0,15533,0,0,1,8,136243,0,166673,0,0,0,0
 "Complete each story variant of Tak-Rethan Abyss.","Tak-Rethan Abyss Stories",,40535,-1,-1,0,15523,0,5,131072,39,5372523,0,164124,0,0,0,0
 "Complete each story variant of The Spiral Weave.","The Spiral Weave Stories",,40536,-1,-1,0,15523,0,5,131072,40,5862764,0,164128,0,0,0,0
 "Complete the War Within delve achievements listed below.","Delve Loremaster: War Within",,40537,-1,-1,0,15523,0,25,131072,63,645218,0,164057,0,0,0,0
@@ -11475,7 +11473,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Voidstone Monstrosity in The Rookery on Heroic difficulty or higher.","Heroic: The Rookery",,40637,2648,-1,40621,15524,0,10,0,24,5899332,0,166126,0,0,0,0
 "Defeat Voidstone Monstrosity in The Rookery on Mythic or Mythic Keystone difficulty.","Mythic: The Rookery",,40642,2648,-1,40637,15524,0,10,0,25,5899332,0,166128,0,0,0,0
 "Defeat Void Speaker Eirich in The Stonevault.","The Stonevault",,40643,2652,-1,0,15524,0,10,0,26,5899333,0,166130,0,0,0,0
-,"Tier 5 delves completed",,40770,-1,-1,0,15533,0,0,1,9,136243,0,166675,0,0,0,0
 "Defeat Void Speaker Eirich in The Stonevault on Heroic difficulty or higher.","Heroic: The Stonevault",,40644,2652,-1,40643,15524,0,10,0,27,5899333,0,166132,0,0,0,0
 "Defeat Void Speaker Eirich in The Stonevault on Mythic or Mythic Keystone difficulty.","Mythic: The Stonevault",,40648,2652,-1,40644,15524,0,10,0,28,5899333,0,166134,0,0,0,0
 ,"Goldie Baronbottom kills (Normal Cinderbrew Meadery)",,40652,2661,-1,0,15520,0,0,1,4,136243,0,166140,0,0,0,0
@@ -11580,6 +11577,9 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"The War Within treasures found",,40765,-1,-1,0,15534,0,0,1048577,19,136243,0,166661,0,0,0,0
 ,"Tier 1 delves completed",,40766,-1,-1,0,15533,0,0,1,5,136243,0,166667,0,0,0,0
 ,"Tier 2 delves completed",,40767,-1,-1,0,15533,0,0,1,6,136243,0,166669,0,0,0,0
+,"Tier 3 delves completed",,40768,-1,-1,0,15533,0,0,1,7,136243,0,166671,0,0,0,0
+,"Tier 4 delves completed",,40769,-1,-1,0,15533,0,0,1,8,136243,0,166673,0,0,0,0
+,"Tier 5 delves completed",,40770,-1,-1,0,15533,0,0,1,9,136243,0,166675,0,0,0,0
 ,"Tier 6 delves completed",,40771,-1,-1,0,15533,0,0,1,10,136243,0,166677,0,0,0,0
 ,"Tier 7 delves completed",,40772,-1,-1,0,15533,0,0,1,11,136243,0,166679,0,0,0,0
 ,"Tier 8 delves completed",,40773,-1,-1,0,15533,0,0,1,12,136243,0,166681,0,0,0,0
@@ -11712,7 +11712,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Aid Zandalar and Kul Tiras by completing the achievements below.","I'm On Island Time","Mount Reward: Honeyback Hivemother",40956,-1,-1,0,15298,0,40,131072,1,236817,170070,170347,0,0,0,0
 "Complete each of the War Effort achievements listed below.","Maximum Effort",,40957,-1,-1,0,15308,0,30,131072,1,1126583,0,170443,0,0,0,0
 "Complete each of the Heart of Azeroth achievements listed below.","Full Heart, Can't Lose",,40958,-1,-1,0,15417,0,30,131072,1,2065619,0,170428,0,0,0,0
-"Collect 100,000 Plunder.","Plunder Siege",,41157,-1,-1,0,15274,1,0,133120,11,4203076,0,170169,0,0,0,0
 "Repel the Black Empire by completing the achievements listed below.","Black Empire State of Mind",,40959,-1,-1,0,15284,0,30,131072,86,2917468,0,170435,0,0,0,0
 "Defeat the bosses of Uldir on Normal difficulty or higher.",Uldir,,40960,-1,-1,0,15286,0,10,131072,8,2032229,0,168612,0,0,0,0
 "Defeat the Bosses of Battle of Dazar'alot on Normal difficulty or higher.","Battle of Dazar'alor",,40961,-1,-1,0,15286,0,10,131072,34,2065640,0,168616,0,0,0,0
@@ -11841,6 +11840,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Collect 10,000 Plunder.","Swabbie Swag",,41153,-1,-1,0,15274,1,0,133120,8,4203076,0,170163,0,0,0,0
 "Collect 25,000 Plunder.","Decked Out",,41154,-1,-1,0,15274,1,0,133120,9,4203076,0,170165,0,0,0,0
 "Collect 50,000 Plunder.","Buckled Up",,41156,-1,-1,0,15274,1,0,133120,10,4203076,0,170167,0,0,0,0
+"Collect 100,000 Plunder.","Plunder Siege",,41157,-1,-1,0,15274,1,0,133120,11,4203076,0,170169,0,0,0,0
 "Collect 250,000 Plunder.","It's a Plunderful Life",,41160,-1,-1,0,15274,1,0,133120,12,4203076,0,170171,0,0,0,0
 "Reach rank 15 with the Council of Dornogal.","Council of Dornogal",,41161,-1,-1,0,15530,0,10,131072,1,5891369,0,167851,0,0,0,0
 "Reach rank 25 with the Council of Dornogal.","Cornerstone of Dornogal",,41162,-1,-1,41161,15530,0,10,131072,2,5891369,0,168308,0,0,0,0
@@ -11904,7 +11904,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat the following bosses that enthrall the masses within the Liberation of Undermine.","Shock and Awesome",,41225,2769,-1,0,15526,0,10,131072,38,1370984,0,205991,0,0,0,0
 "Defeat the following bosses that threaten to dismantle the city within the Liberation of Undermine.","Maniacal Machinist",,41226,2769,-1,0,15526,0,10,131072,39,896469,0,205994,0,0,0,0
 "Defeat the following bosses that control the casino within the Liberation of Undermine.","Beating the Odds",,41227,2769,-1,0,15526,0,10,131072,40,237285,0,205997,0,0,0,0
-,"Visions - Stormwind - Vision Hunter 3",,41266,-1,-1,0,15426,0,0,1179648,70,136243,0,0,0,0,0,0
 "Defeat the Chrome King within the Liberation of Undermine.","Fall of the Chrome King",,41228,2769,-1,0,15526,0,10,131072,41,6392621,0,206001,0,0,0,0
 "Defeat Vexie in the Liberation of Undermine on Mythic difficulty.","Mythic: Vexie and the Geargrinders",,41229,2769,-1,0,15526,0,10,0,42,6392628,0,206005,0,0,0,0
 "Defeat the Cauldron of Carnage in the Liberation of Undermine on Mythic difficulty.","Mythic: Cauldron of Carnage",,41230,2769,-1,0,15526,0,10,0,43,6253176,0,206007,0,0,0,0
@@ -11943,6 +11942,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Visions - Orgrimmar - Experimental Destabilization 3",,41263,-1,-1,0,15426,0,0,1179648,67,136243,0,0,0,0,0,0
 ,"Visions - Stormwind - Vision Hunter 1",,41264,-1,-1,0,15426,0,0,1179648,68,136243,0,0,0,0,0,0
 ,"Visions - Stormwind - Vision Hunter 2",,41265,-1,-1,0,15426,0,0,1179648,69,136243,0,0,0,0,0,0
+,"Visions - Stormwind - Vision Hunter 3",,41266,-1,-1,0,15426,0,0,1179648,70,136243,0,0,0,0,0,0
 ,"Visions - Orgrimmar - Vision Hunter 1",,41267,-1,-1,0,15426,0,0,1179648,71,136243,0,0,0,0,0,0
 ,"Visions - Orgrimmar - Vision Hunter 2",,41268,-1,-1,0,15426,0,0,1179648,72,136243,0,0,0,0,0,0
 ,"Visions - Orgrimmar - Vision Hunter 3",,41269,-1,-1,0,15426,0,0,1179648,73,136243,0,0,0,0,0,0
@@ -12071,7 +12071,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat the following bosses on Heroic difficulty.","Heroic: Manaforge Omega",,41599,2810,-1,41598,15526,0,10,131072,66,6997112,0,207157,0,0,0,0
 "Defeat the following bosses on Mythic difficulty.","Mythic: Manaforge Omega",,41600,2810,-1,41599,15526,0,10,131072,68,6997112,0,207158,0,0,0,0
 "Defeat the following bosses that bolster the defenses of Manaforge Omega.","Might of the Shadowguard",,41601,2810,-1,0,15526,0,10,131072,62,6922081,0,207159,0,0,0,0
-,"Midnight Herbalism 50 (DNT)",,41688,-1,-1,0,15499,0,0,9437188,11,136243,0,207366,0,0,0,0
 "Defeat the following bosses that halt progress towards the heart of Manaforge Omega.","Monsters of the Sands",,41602,2810,-1,0,15526,0,10,131072,63,6922085,0,207160,0,0,0,0
 "Defeat the following bosses that threaten to devour existence in Manaforge Omega.","Heart of Darkness",,41603,2810,-1,0,15526,0,10,131072,64,6922083,0,207161,0,0,0,0
 "Defeat the Plexus Sentinel in Manaforge Omega on Mythic difficulty.","Mythic: Plexus Sentinel",,41604,2810,-1,0,15526,0,10,0,69,6922080,0,207162,0,0,0,0
@@ -12140,6 +12139,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"Midnight Tailoring 75 (DNT)",,41679,-1,-1,0,15496,0,0,9437188,12,136243,0,207360,0,0,0,0
 "Catch every battle pet on Khaz Algar.","Khaz Algar Safari (copy)","Pet: Waxwick",41683,-1,-1,0,15118,0,0,1179648,54,5777860,221821,207362,0,0,0,0
 ,"Midnight Herbalism 25 (DNT)",,41684,-1,-1,0,15499,0,0,9437188,10,136243,0,207364,0,0,0,0
+,"Midnight Herbalism 50 (DNT)",,41688,-1,-1,0,15499,0,0,9437188,11,136243,0,207366,0,0,0,0
 ,"Midnight Herbalism 75 (DNT)",,41689,-1,-1,0,15499,0,0,9437188,12,136243,0,207368,0,0,0,0
 ,"Midnight Blacksmithing 25 (DNT)",,41690,-1,-1,0,15490,0,0,9437188,10,136243,0,207370,0,0,0,0
 ,"Midnight Blacksmithing 50 (DNT)",,41691,-1,-1,0,15490,0,0,9437188,11,136243,0,207372,0,0,0,0
@@ -12364,7 +12364,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete all Mythic+ dungeons within the time limit at keystone level 13 during The War Within Season Three.","The War Within Season 3: Resilient Keystone 13","Keystones will no longer deplete below level 13 during the War Within Season 3.",42150,-1,-1,0,15272,0,0,2048,169,648754,0,210135,0,0,0,0
 "Complete all Mythic+ dungeons within the time limit at keystone level 14 during The War Within Season Three.","The War Within Season 3: Resilient Keystone 14","Keystones will no longer deplete below level 14 during the War Within Season 3.",42151,-1,-1,0,15272,0,0,2048,170,648754,0,210144,0,0,0,0
 "Complete all Mythic+ dungeons within the time limit at keystone level 15 during The War Within Season Three.","The War Within Season 3: Resilient Keystone 15","Keystones will no longer deplete below level 15 during the War Within Season 3.",42152,-1,-1,0,15272,0,0,2048,172,648754,0,210153,0,0,0,0
-"Proud owner of the 2025 Vintage Winter Veil gift, Jubilant Snowman Costume.","Snowball Fight!",,42192,-1,-1,0,15274,0,0,133120,88,133202,0,210430,0,0,0,0
 "Complete all Mythic+ dungeons within the time limit at keystone level 16 during The War Within Season Three.","The War Within Season 3: Resilient Keystone 16","Keystones will no longer deplete below level 16 during the War Within Season 3.",42153,-1,-1,0,15272,0,0,2048,173,648754,0,210162,0,0,0,0
 "Complete all Mythic+ dungeons within the time limit at keystone level 17 during The War Within Season Three.","The War Within Season 3: Resilient Keystone 17","Keystones will no longer deplete below level 17 during the War Within Season 3.",42154,-1,-1,0,15272,0,0,2048,174,648754,0,210171,0,0,0,0
 "Complete all Mythic+ dungeons within the time limit at keystone level 18 during The War Within Season Three.","The War Within Season 3: Resilient Keystone 18","Keystones will no longer deplete below level 18 during the War Within Season 3.",42155,-1,-1,0,15272,0,0,2048,175,648754,0,210180,0,0,0,0
@@ -12390,6 +12389,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete the Lich King Lorewalking Campaign.","Lorewalking: The Lich King","Decor Reward: Tale of the Penultimate Lich King",42189,-1,-1,0,15552,0,5,132096,3,343637,0,210379,0,0,0,0
 "Defeat Nexus-Princess Ky'veza in her lair on Tier ?? without any other players in your party, before the release of the Midnight Pre-Patch.","Let Me Solo Her: Nexus-Princess Ky'veza","Reward: Delver's Mana-Skimmer Schematic: Hyperdrive",42190,-1,-1,0,15531,0,0,14336,21,6361900,0,210387,0,0,0,0
 "Buy six bank tabs.","Safer Deposit",,42191,-1,-1,0,92,0,10,0,140,4203076,0,210425,0,0,0,0
+"Proud owner of the 2025 Vintage Winter Veil gift, Jubilant Snowman Costume.","Snowball Fight!",,42192,-1,-1,0,15274,0,0,133120,88,133202,0,210430,0,0,0,0
 "Defeat Nexus-Princess Ky'veza in her lair before the release of the next season of delves.","My Stab-Happy Nemesis","Reward: Hal'hadar's Phasebound Visor",42193,-1,-1,0,15531,0,0,14336,10,6218232,0,210434,0,0,0,0
 "Defeat Nexus-Princess Ky'veza in her lair on Tier ?? before the release of the next season of delves.","Pruning the Princess","Title: Contract Killer",42194,-1,-1,0,15531,0,0,14336,16,5779388,0,210437,0,0,0,0
 ,"[HIDDEN] Renown 15 with Manaforge Vandals / Teach Raid Teleport Spell",,42195,-1,-1,0,15526,0,0,1310720,52,136243,0,210452,0,0,0,0
@@ -12728,7 +12728,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat L'ura in Seat of the Triumvirate on Mythic difficulty.","Mythic: Seat of the Triumvirate","Greater Bronze Cache",60853,1753,-1,0,15604,0,0,2048,152,1711336,0,213627,0,0,0,0
 "Defeat Viz'aduum the Watcher in Return to Karazhan on Heroic difficulty or higher.","Heroic: Return to Karazhan","+1 Infinite Knowledge",60854,1651,-1,0,15604,0,0,134144,87,1530372,0,213629,0,0,0,0
 "Defeat Viz'aduum the Watcher in Return to Karazhan on Mythic difficulty.","Mythic: Return to Karazhan","+1 Infinite Knowledge",60855,1651,-1,0,15604,0,0,134144,94,1530372,0,213631,0,0,0,0
-,"<Hidden> 11.2 Raid Renown - Manaforge Vandals Rank 11 [DNT]",,60927,-1,-1,0,81,0,0,3276804,20,136243,0,213973,0,0,0,0
 "Defeat the following bosses within the clutches of The Emerald Nightmare.",Darkbough,"Minor Bronze Cache",60856,1520,-1,0,15604,0,0,134144,59,1413864,0,213633,0,0,0,0
 "Defeat the following corrupted protectors in The Emerald Nightmare.","Tormented Guardians","Minor Bronze Cache",60857,1520,-1,0,15604,0,0,134144,66,1413865,0,213637,0,0,0,0
 "Defeat Xavius in The Emerald Nightmare.","Rift of Aln","Minor Bronze Cache",60858,1520,-1,0,15604,0,0,134144,69,1413871,0,213641,0,0,0,0
@@ -12762,6 +12761,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 ,"<Hidden> 11.2 Raid Renown - Manaforge Vandals Rank 8 [DNT]",,60921,-1,-1,0,81,0,0,3276804,17,136243,0,213967,0,0,0,0
 ,"<Hidden> 11.2 Raid Renown - Manaforge Vandals Rank 9 [DNT]",,60925,-1,-1,0,81,0,0,3276804,18,136243,0,213969,0,0,0,0
 ,"<Hidden> 11.2 Raid Renown - Manaforge Vandals Rank 10 [DNT]",,60926,-1,-1,0,81,0,0,3276804,19,136243,0,213971,0,0,0,0
+,"<Hidden> 11.2 Raid Renown - Manaforge Vandals Rank 11 [DNT]",,60927,-1,-1,0,81,0,0,3276804,20,136243,0,213973,0,0,0,0
 ,"<Hidden> 11.2 Raid Renown - Manaforge Vandals Rank 12 [DNT]",,60928,-1,-1,0,81,0,0,3276804,21,136243,0,213975,0,0,0,0
 ,"<Hidden> 11.2 Raid Renown - Manaforge Vandals Rank 13 [DNT]",,60929,-1,-1,0,81,0,0,3276804,22,136243,0,213977,0,0,0,0
 ,"<Hidden> 11.2 Raid Renown - Manaforge Vandals Rank 14 [DNT]",,60930,-1,-1,0,81,0,0,3276804,23,136243,0,213979,0,0,0,0
@@ -12856,7 +12856,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat the following trainers of Eastern Kingdoms with a team of all level 25 Elemental pets.","Elemental Battler of Eastern Kingdoms",,61033,-1,-1,0,15119,0,5,131072,125,618975,0,214914,0,0,0,0
 "Defeat the following trainers of Eastern Kingdoms with a team of all level 25 Flying pets.","Flying Battler of Eastern Kingdoms",,61034,-1,-1,0,15119,0,5,131072,126,618976,0,214927,0,0,0,0
 "Defeat the following trainers of Eastern Kingdoms with a team of all level 25 Humanoid pets.","Humanoid Battler of Eastern Kingdoms",,61035,-1,-1,0,15119,0,5,131072,127,618977,0,214940,0,0,0,0
-,"Shadowguard Point clears",,61769,-1,-1,0,15572,0,0,1,3,136243,0,220674,0,0,0,0
 "Defeat the following trainers of Eastern Kingdoms with a team of all level 25 Magic pets.","Magic Battler of Eastern Kingdoms",,61036,-1,-1,0,15119,0,5,131072,128,618978,0,214953,0,0,0,0
 "Defeat the following trainers of Eastern Kingdoms with a team of all level 25 Mechanical pets.","Mechanical Battler of Eastern Kingdoms",,61037,-1,-1,0,15119,0,5,131072,129,618979,0,214966,0,0,0,0
 "Complete the following achievements.","Family Battler of Eastern Kingdoms","Pet: Byrn",61040,-1,-1,0,15119,0,10,135168,163,655853,205017,215009,0,0,0,0
@@ -12976,7 +12975,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete all Mythic+ dungeons within the time limit at keystone level 15 during Midnight Season 1.","Midnight Season 1: Resilient Keystone 15","Keystones will no longer deplete below level 15 during Midnight Season 1.",61237,-1,-1,0,15272,0,0,2048,200,648754,0,216478,0,0,0,0
 "Loot 20 bounty from slain players in Midnight while in War Mode.","Midnight Bounty",,61238,-1,-1,0,15283,0,10,131072,10,2125377,0,216487,0,0,0,0
 "Complete all Mythic+ dungeons within the time limit at keystone level 16 during Midnight Season 1.","Midnight Season 1: Resilient Keystone 16","Keystones will no longer deplete below level 16 during Midnight Season 1.",61239,-1,-1,0,15272,0,0,2048,202,648754,0,216489,0,0,0,0
-"Open 10 Spectral Battle Chests in Slayer's Rise.","Spectral Stocker",,61266,-1,-1,61265,15283,0,5,131072,8,1542848,0,216675,0,0,0,0
 "Complete all Mythic+ dungeons within the time limit at keystone level 17 during Midnight Season 1.","Midnight Season 1: Resilient Keystone 17","Keystones will no longer deplete below level 17 during Midnight Season 1.",61240,-1,-1,0,15272,0,0,2048,205,648754,0,216498,0,0,0,0
 "Complete all Mythic+ dungeons within the time limit at keystone level 18 during Midnight Season 1.","Midnight Season 1: Resilient Keystone 18","Keystones will no longer deplete below level 18 during Midnight Season 1.",61241,-1,-1,0,15272,0,0,2048,206,648754,0,216507,0,0,0,0
 "Complete all Mythic+ dungeons within the time limit at keystone level 19 during Midnight Season 1.","Midnight Season 1: Resilient Keystone 19","Keystones will no longer deplete below level 19 during Midnight Season 1.",61242,-1,-1,0,15272,0,0,2048,207,648754,0,216516,0,0,0,0
@@ -13001,6 +12999,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Discover the hidden treasures across Harandar.","Treasures of Harandar","Mount: Vivacious Chloroceros",61263,-1,-1,0,15553,0,5,131072,25,1029751,263579,216639,0,0,0,0
 "Defeat all of the rare creatures found in Harandar.","Leaf None Behind","Decor Reward: Lightbloom Moss Mound",61264,-1,-1,0,15553,0,10,132096,17,614747,0,216648,0,0,0,0
 "Open a Spectral Battle Chest in Slayer's Rise.","Spectral Capture",,61265,-1,-1,0,15283,0,5,131072,7,1542848,0,216673,0,0,0,0
+"Open 10 Spectral Battle Chests in Slayer's Rise.","Spectral Stocker",,61266,-1,-1,61265,15283,0,5,131072,8,1542848,0,216675,0,0,0,0
 "Complete Magisters' Terrace at Mythic Level 10 or higher, within the time limit.","Keystone Hero: Magisters' Terrace","Max Level Unlock: Teleport to Magisters' Terrace",61267,2811,-1,0,15272,0,0,264192,59,7439625,0,216680,0,0,0,0
 "Complete Nexus-Point Xenas at Mythic Level 10 or higher, within the time limit.","Keystone Hero: Nexus-Point Xenas","Max Level Unlock: Teleport to Nexus-Point Xenas",61268,2915,-1,0,15272,0,0,264192,60,7553062,0,216682,0,0,0,0
 "Complete Maisara Caverns at Mythic Level 10 or higher, within the time limit.","Keystone Hero: Maisara Caverns","Max Level Unlock: Teleport to Maisara Caverns",61269,2874,-1,0,15272,0,0,264192,61,7322719,0,216684,0,0,0,0
@@ -13229,7 +13228,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat Prioress Murrpray in Priory of the Sacred Flame on Mythic difficulty while in a guild group.","Mythic: Priory of the Sacred Flame Guild Run",,61599,2649,-1,0,15528,0,10,49152,5,5899331,0,219675,0,0,0,0
 "Defeat Rasha'nan in The Dawnbreaker on Mythic difficulty while in a guild group.","Mythic: The Dawnbreaker Guild Run",,61600,2662,-1,0,15528,0,10,49152,6,5899330,0,219677,0,0,0,0
 "Defeat Voidstone Monstrosity in The Rookery on Mythic difficulty while in a guild group.","Mythic: The Rookery Guild Run",,61601,2648,-1,0,15528,0,10,49152,7,5899332,0,219679,0,0,0,0
-,"Sunkiller Sanctum clears",,61768,-1,-1,0,15572,0,0,1,2,136243,0,220676,0,0,0,0
 "Defeat Void Speaker Eirich in The Stonevault on Mythic difficulty while in a guild group.","Mythic: The Stonevault Guild Run",,61602,2652,-1,0,15528,0,10,49152,8,5899333,0,219681,0,0,0,0
 "Defeat Geezle Gigazap in Operation: Floodgate on Mythic difficulty while in a guild group.","Mythic: Operation: Floodgate Guild Run",,61603,2773,-1,0,15528,0,10,49152,9,6392629,0,219683,0,0,0,0
 "Defeat Soul-Scribe in Eco-Dome Al'dani on Mythic difficulty while in a guild group.","Mythic: Eco-Dome Al'dani Guild Run",,61604,2830,-1,0,15528,0,10,49152,10,6921877,0,219685,0,0,0,0
@@ -13324,6 +13322,8 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete the optional Harandar storylines listed below.","Sojourner of Harandar",,61739,-1,-1,0,15547,0,10,131072,20,7505704,0,220633,0,0,0,0
 "Complete the Midnight delve achievements listed below.","Delve Loremaster: Midnight",,61741,-1,-1,0,15571,0,25,131072,36,645218,0,220622,0,0,0,0
 ,"Parhelion Plaza clears",,61767,-1,-1,0,15572,0,0,1,1,136243,0,220658,0,0,0,0
+,"Sunkiller Sanctum clears",,61768,-1,-1,0,15572,0,0,1,2,136243,0,220676,0,0,0,0
+,"Shadowguard Point clears",,61769,-1,-1,0,15572,0,0,1,3,136243,0,220674,0,0,0,0
 ,"Atal'Aman clears",,61770,-1,-1,0,15572,0,0,1,4,136243,0,220666,0,0,0,0
 ,"Collegiate Calamity clears",,61771,-1,-1,0,15572,0,0,1,5,136243,0,220670,0,0,0,0
 ,"The Grudge Pit clears",,61772,-1,-1,0,15572,0,0,1,6,136243,0,220672,0,0,0,0
@@ -13719,7 +13719,6 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete 50 Void Strikes in Zul'Aman.","Void Bane: Zul'Aman",,62512,-1,-1,62511,15610,0,10,196608,9,7488399,0,224951,0,0,0,0
 "Earn 100 Field Accolades from Ritual Sites or Void Assaults.","Outstanding in the Field",,62513,-1,-1,0,15610,0,10,131072,10,2459456,0,224812,0,0,0,0
 "Win Slayer's Rise while controlling Shenzar Refinery, Bastion of Might, Gates of Might, Bastion of Valor, and Gates of Valor.","Slayer's Rise Dominance",,62514,-1,-1,0,15609,0,10,131072,3,7488401,0,224953,0,0,0,0
-"Defeat Rotmire in Sporefall on Heroic difficulty.","Heroic: Rotmire",,63240,1592,-1,0,15566,0,10,131072,36,7852823,0,229025,0,0,0,0
 "In Slayer's Rise, kill an enemy at the Path of Predation before they dismount.","The Voided Gazelle",,62516,-1,-1,0,15609,0,10,131072,4,236361,0,224963,0,0,0,0
 "Kill the enemy faction's ultradon summoned at The Husk or Sparring Grounds.","Rise of the Ultradon Slayer",,62517,-1,-1,0,15609,0,10,131072,5,7448210,0,224965,0,0,0,0
 "Defeat 100 creatures in Void Strikes afflicted with Apex Corruption.","Cosmic Exterminator","Reward: Unlock Cappy for purchase",62518,-1,-1,0,15610,0,10,196608,12,7501330,0,224968,0,0,0,0
@@ -13911,6 +13910,7 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 ,"Rotmire (Heroic Sporefall)",,63235,1592,-1,0,15542,0,0,1,55,0,0,229011,0,0,0,0
 ,"Rotmire (Mythic Sporefall)",,63236,1592,-1,0,15542,0,0,1,56,0,0,229019,0,0,0,0
 "Defeat Rotmire in Sporefall on any difficulty.",Rotmire,,63237,1592,-1,0,15566,0,10,131072,31,7852823,0,229023,0,0,0,0
+"Defeat Rotmire in Sporefall on Heroic difficulty.","Heroic: Rotmire",,63240,1592,-1,0,15566,0,10,131072,36,7852823,0,229025,0,0,0,0
 "Defeat Rotmire in Sporefall on Mythic difficulty.","Mythic: Rotmire",,63241,1592,-1,0,15566,0,10,131072,37,7852823,0,229027,0,0,0,0
 "Defeat Rotmire in Sporefall on Normal difficulty or higher while in a guild group.","Rotmire Guild Run",,63242,1592,-1,0,15570,0,10,61440,10,7852823,0,229029,0,0,0,0
 "Defeat Rotmire in Sporefall on Heroic difficulty while in a guild group.","Heroic: Rotmire Guild Run",,63246,1592,-1,0,15570,0,10,61440,11,7852823,0,229033,0,0,0,0
@@ -14042,7 +14042,6 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Retrieve and display all of the following items in the Arcantina.","Well Decorated",,63620,-1,-1,0,15553,0,5,131072,56,466729,0,231317,0,0,0,0
 "Attain a region-best keystone dungeon completion for Altar of Fangs.","Keystone Victor: Altar of Fangs",,63621,-1,-1,0,15272,0,0,6144,227,7956175,0,0,0,0,0,0
 "Attain a region-best keystone dungeon completion for Den of Nalorakk.","Keystone Victor: Den of Nalorakk",,63622,-1,-1,0,15272,0,0,6144,228,7266214,0,0,0,0,0,0
-,"<DNT> Vendor - Nebulous Void 3",,64409,-1,-1,0,15631,0,0,1179648,58,136243,0,236895,0,0,0,0
 "Attain a region-best keystone dungeon completion for Murder Row.","Keystone Victor: Murder Row",,63623,-1,-1,0,15272,0,0,6144,229,7266213,0,0,0,0,0,0
 "Attain a region-best keystone dungeon completion for The Blinding Vale.","Keystone Victor: The Blinding Vale",,63624,-1,-1,0,15272,0,0,6144,230,7354408,0,0,0,0,0,0
 "Attain a region-best keystone dungeon completion for Voidscar Arena.","Keystone Victor: Voidscar Arena",,63625,-1,-1,0,15272,0,0,6144,231,7439626,0,0,0,0,0,0
@@ -14105,7 +14104,6 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Logged in during WoW's 22nd Anniversary.","WoW's 22nd Anniversary",,63714,-1,-1,0,15274,0,0,2048,81,133783,0,232921,0,0,0,0
 "Defeat Kindo'jan in the Labyrinth on Tier 11 without any other players in your party during Midnight Season 2.","Let Me Solo Him: Kindo'jan","Reward: Loa-Blessed Wayfarer",63715,-1,-1,0,15531,0,0,14336,24,8269989,0,232931,0,0,0,0
 "Defeat Kindo'jan within his Labyrinth.","The First Hash'ey","Title: Loa-Blessed",63716,-1,-1,0,15531,0,0,14336,13,3601564,0,232998,0,0,0,0
-,"<DNT> Vendor - XP Potion 1",,64410,-1,-1,0,15631,0,0,1179648,59,136243,0,236897,0,0,0,0
 "Find and open all Sturdy Chests hidden in Kindo'jan's Labyrinth.","Kindo'jan's Labyrinth Discoveries","Title: Treasure Hound",63717,-1,-1,0,15522,0,10,131200,41,4203076,0,233000,0,0,0,0
 "Open the locked door hidden within Kindo'jan's Labyrinth.","Lock and Key",,63718,-1,-1,0,15522,0,5,131072,33,134241,0,235189,0,0,0,0
 "Open the locked door hidden within Kindo'jan's Labyrinth 20 times.","Lock and Key Master","Title: Lockpickin'",63719,-1,-1,63718,15522,0,5,131200,34,134241,0,235187,0,0,0,0
@@ -14116,13 +14114,75 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Enter Kindo'jan's Labyrinth for the first time.","Knock Knock",,63724,-1,-1,0,15522,0,5,131072,40,6025441,0,233092,0,0,0,0
 "Loot 10 Mislaid Treasures within Kindo'jan's Labyrinth.","Treasures Upon Treasures",,63727,-1,-1,0,15522,0,5,131200,42,7298691,0,233083,0,0,0,0
 "Loot 50 Mislaid Treasures within Kindo'jan's Labyrinth.","A Few More Can't Hurt",,63728,-1,-1,63727,15522,0,10,131200,43,7298691,0,233090,0,0,0,0
+"Defeat Mobog in the Tales of the Storyteller on any difficulty.","The Giant of Greenthistle Wood","Small Pile of Bound Silver",63729,-1,-1,0,15627,0,0,131072,3,432001,0,233043,0,0,0,0
 ,"Total Kindo'jan's Labyrinth Chambers completed",,63730,-1,-1,0,15533,0,0,1,18,136243,0,233094,0,0,0,0
 ,"Total Kindo'jan Kills",,63731,-1,-1,0,15533,0,0,1,19,136243,0,233096,0,0,0,0
+"Defeat Mobog in the Tales of the Storyteller on Veteran Difficulty","Veteran: The Giant of Greenthistle Wood","Small Pile of Bound Silver",63734,-1,-1,0,15627,0,0,131072,16,432001,0,233170,0,0,0,0
+"Defeat Mobog in the Tales of the Storyteller on Heroic Difficulty","Heroic: The Giant of Greenthistle Wood","Medium Pile of Bound Silver",63735,-1,-1,0,15627,0,0,131072,29,432001,0,233173,0,0,0,0
+"Defeat Granny Greenthumb in the Tales of the Storyteller on any difficulty.","The Witch of the Woods","Small Pile of Bound Silver",63737,-1,-1,0,15627,0,0,131072,4,2011141,0,233177,0,0,0,0
+"Defeat Granny Greenthumb in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Witch of the Woods","Small Pile of Bound Silver",63738,-1,-1,63737,15627,0,0,131072,17,2011141,0,233179,0,0,0,0
+"Defeat Granny Greenthumb in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Witch of the Woods","Medium Pile of Bound Silver",63741,-1,-1,63738,15627,0,0,131072,30,2011141,0,233181,0,0,0,0
+"Defeat Ylska Vilefang in the Tales of the Storyteller on any difficulty.","The Witch of the Wilds","Small Pile of Bound Silver",63743,-1,-1,0,15627,0,0,131072,5,2101972,0,233185,0,0,0,0
+"Defeat Ylska Vilefang in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Witch of the Wilds","Small Pile of Bound Silver",63744,-1,-1,63743,15627,0,0,131072,18,2101972,0,233187,0,0,0,0
+"Defeat Ylska Vilefang in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Witch of the Wilds","Medium Pile of Bound Silver",63745,-1,-1,63744,15627,0,0,131072,31,2101972,0,233189,0,0,0,0
+"Defeat Konrad von Sonnesheim in the Tales of the Storyteller on any difficulty.","The Lord Marshal","Small Pile of Bound Silver",63748,-1,-1,0,15627,0,0,131072,1,5899331,0,233225,0,0,0,0
+"Defeat Konrad von Sonnesheim in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Lord Marshal","Small Pile of Bound Silver",63749,-1,-1,63748,15627,0,0,131072,14,5899331,0,233227,0,0,0,0
+"Defeat Alexandre Dozsenc in the Tales of the Storyteller on any difficulty.","The Vampire Bishop","Small Pile of Bound Silver",63754,-1,-1,0,15627,0,0,131072,2,3670321,0,233233,0,0,0,0
+"Defeat Alexandre Dozsenc in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Vampire Bishop","Small Pile of Bound Silver",63755,-1,-1,63754,15627,0,0,131072,15,3670321,0,233235,0,0,0,0
+"Defeat Alexandre Dozsenc in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Vampire Bishop","Medium Pile of Bound Silver",63758,-1,-1,63755,15627,0,0,131072,27,3670321,0,233237,0,0,0,0
+"Defeat Tilywth in the Tales of the Storyteller on any difficulty.","The Fairy Queen","Small Pile of Bound Silver",63760,-1,-1,0,15627,0,0,131072,9,3601533,0,233241,0,0,0,0
+"Defeat Tilywth in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Fairy Queen","Small Pile of Bound Silver",63761,-1,-1,63760,15627,0,0,131072,21,3601533,0,233243,0,0,0,0
+"Defeat Tilywth in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Fairy Queen","Medium Pile of Bound Silver",63762,-1,-1,63761,15627,0,0,131072,34,3601533,0,233245,0,0,0,0
+"Defeat Maernok in the Tales of the Storyteller on any difficulty.","The Nightmare King","Small Pile of Bound Silver",63764,-1,-1,0,15627,0,0,131072,8,2011114,0,233249,0,0,0,0
+"Defeat Maernok in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Nightmare King","Small Pile of Bound Silver",63765,-1,-1,63764,15627,0,0,131072,22,2011114,0,233251,0,0,0,0
+"Defeat Maernok in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Nightmare King","Medium Pile of Bound Silver",63766,-1,-1,63765,15627,0,0,131072,35,2011114,0,233253,0,0,0,0
+"Defeat Zzyg'th in the Tales of the Storyteller on any difficulty.","The Hadal Tyrant","Small Pile of Bound Silver",63768,-1,-1,0,15627,0,0,131072,6,1546413,0,233257,0,0,0,0
+"Defeat Zzyg'th in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Hadal Tyrant","Small Pile of Bound Silver",63769,-1,-1,63768,15627,0,0,131072,19,1546413,0,233259,0,0,0,0
+"Defeat Zzyg'th in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Hadal Tyrant","Medium Pile of Bound Silver",63770,-1,-1,63769,15627,0,0,131072,32,1546413,0,233261,0,0,0,0
+"Defeat Chathoa in the Tales of the Storyteller on any difficulty.","The Herald from Beyond","Small Pile of Bound Silver",63772,-1,-1,0,15627,0,0,131072,7,3012070,0,233265,0,0,0,0
+"Defeat Chathoa in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Herald from Beyond","Small Pile of Bound Silver",63773,-1,-1,63772,15627,0,0,131072,20,3012070,0,233267,0,0,0,0
+"Defeat Chathoa in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Herald from Beyond","Medium Pile of Bound Silver",63774,-1,-1,63773,15627,0,0,131072,33,3012070,0,233269,0,0,0,0
 "Face the Final Confrontation in the Tales of the Storyteller on any difficulty.","The Final Confrontation","Warband Campsite: The Fate of Quillgrave",63776,-1,-1,0,15627,0,0,393216,10,7815705,0,233273,0,0,0,0
-,"<DNT> Vendor - XP Potion 2",,64411,-1,-1,0,15631,0,0,1179648,60,136243,0,236899,0,0,0,0
+"Face the Final Confrontation in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Final Confrontation","Medium Pile of Bound Silver",63777,-1,-1,63776,15627,0,0,131072,23,7815705,0,233275,0,0,0,0
+"Face the Final Confrontation in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Final Confrontation","Large Pile of Bound Silver",63778,-1,-1,63777,15627,0,0,131072,36,7815705,0,233277,0,0,0,0
+"Defeat Konrad von Sonnesheim in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Lord Marshal","Medium Pile of Bound Silver",63780,-1,-1,63749,15627,0,0,131072,28,5899331,0,233229,0,0,0,0
+"Complete Greenthistle Wood on any difficulty.","The Tale of Greenthistle Wood","Small Pile of Bound Silver",63782,-1,-1,0,15628,0,0,131072,2,4067364,0,233281,0,0,0,0
+"Complete the tale of Greenthistle Wood on Veteran difficulty.","Veteran: The Tale of Greenthistle Wood","Medium Pile of Bound Silver",63783,-1,-1,63782,15628,0,0,131072,7,4067364,0,233285,0,0,0,0
+"Complete the tale of Greenthistle Wood on Heroic difficulty.","Heroic: The Tale of Greenthistle Wood","Large Pile of Bound Silver",63784,-1,-1,63783,15628,0,0,131072,12,4067364,0,233289,0,0,0,0
+"Complete Darkhaven on any difficulty.","The Tale of Darkhaven","Small Pile of Bound Silver",63786,-1,-1,0,15628,0,0,131072,1,3551339,0,233297,0,0,0,0
+"Complete the tale of Darkhaven on Veteran difficulty.","Veteran: The Tale of Darkhaven","Medium Pile of Bound Silver",63787,-1,-1,63786,15628,0,0,131072,6,3551339,0,233300,0,0,0,0
+"Complete the tale of Darkhaven on Heroic difficulty.","Heroic: The Tale of Darkhaven","Large Pile of Bound Silver",63788,-1,-1,63787,15628,0,0,131072,11,3551339,0,233303,0,0,0,0
+"Complete the Court of Night on any difficulty.","The Tale of the Court of Night","Small Pile of Bound Silver",63790,-1,-1,0,15628,0,0,131072,4,3551336,0,233311,0,0,0,0
+"Complete the tale of the Court of Night on Veteran difficulty.","Veteran: The Tale of the Court of Night","Medium Pile of Bound Silver",63791,-1,-1,63790,15628,0,0,131072,9,3551336,0,233314,0,0,0,0
+"Complete the tale of the Court of Night on Heroic difficulty.","Heroic: The Tale of the Court of Night","Large Pile of Bound Silver",63792,-1,-1,63791,15628,0,0,131072,14,3551336,0,233319,0,0,0,0
+"Complete Greywake's Expedition on any difficulty.","The Tale of Greywake's Expedition","Small Pile of Bound Silver",63794,-1,-1,0,15628,0,0,131072,3,2011138,0,233325,0,0,0,0
+"Complete Greywake's Expedition on Veteran difficulty.","Veteran: The Tale of Greywake's Expedition","Medium Pile of Bound Silver",63795,-1,-1,63794,15628,0,0,131072,8,2011138,0,233328,0,0,0,0
+"Complete the tale of Greywake's Expedition on Heroic difficulty.","Heroic: The Tale of Greywake's Expedition","Large Pile of Bound Silver",63796,-1,-1,63795,15628,0,0,131072,13,2011138,0,233331,0,0,0,0
+"Complete all four tales then complete the Final Confrontation on any difficulty.","The Complete Tale","Huge Pile of Bound Silver",63798,-1,-1,0,15628,0,0,131072,5,7815705,0,233337,0,0,0,0
+"Complete all four tales then complete the Final Confrontation on Veteran difficulty.","Veteran: The Complete Tale","Huge Pile of Bound Silver",63799,-1,-1,63798,15628,0,0,131072,10,7815705,0,233339,0,0,0,0
+"Complete all four tales then complete the Final Confrontation on Heroic difficulty.","Heroic: The Complete Tale","Huge Pile of Bound Silver",63800,-1,-1,63799,15628,0,0,131072,15,7815705,0,233341,0,0,0,0
+"Face the Final Confrontation in the Tales of the Storyteller on any difficulty as a Slayer.","The Slayer's Final Confrontation","Medium Pile of Bound Silver",63802,-1,-1,0,15627,0,0,131072,11,4663970,0,233399,0,0,0,0
+"Face the Final Confrontation in the Tales of the Storyteller on Veteran difficulty as a Slayer.","Veteran: The Slayer's Final Confrontation","Medium Pile of Bound Silver",63803,-1,-1,63802,15627,0,0,131072,24,4663970,0,233401,0,0,0,0
 "Face the Final Confrontation in the Tales of the Storyteller on Heroic difficulty as a Slayer.","Heroic: The Slayer's Final Confrontation","Title: Monster Hunter",63804,-1,-1,63803,15627,0,0,131072,37,4663970,0,233403,0,0,0,0
+"Face the Final Confrontation in the Tales of the Storyteller on any difficulty as a Witch.","The Witch's Final Confrontation","Medium Pile of Bound Silver",63806,-1,-1,0,15627,0,0,131072,12,2440573,0,233407,0,0,0,0
+"Face the Final Confrontation in the Tales of the Storyteller on Veteran difficulty as a Witch.","Veteran: The Witch's Final Confrontation","Medium Pile of Bound Silver",63807,-1,-1,63806,15627,0,0,131072,25,2440573,0,233409,0,0,0,0
 "Face the Final Confrontation in the Tales of the Storyteller on Heroic difficulty as a Witch.","Heroic: The Witch's Final Confrontation","Title: of the Crooked Path",63808,-1,-1,63807,15627,0,0,131072,38,2440573,0,233411,0,0,0,0
+"Face the Final Confrontation in the Tales of the Storyteller on any difficulty as an Inquisitor.","The Inquisitor's Final Confrontation","Medium Pile of Bound Silver",63810,-1,-1,0,15627,0,0,131072,13,5681681,0,233415,0,0,0,0
+"Face the Final Confrontation in the Tales of the Storyteller on Veteran difficulty as an Inquisitor.","Veteran: The Inquisitor's Final Confrontation","Medium Pile of Bound Silver",63811,-1,-1,63810,15627,0,0,131072,26,5681681,0,233417,0,0,0,0
 "Face the Final Confrontation in the Tales of the Storyteller on Heroic difficulty as an Inquisitor.","Heroic: The Inquisitor's Final Confrontation","Title: of the Sacred Flame",63812,-1,-1,63811,15627,0,0,131072,39,5681681,0,233419,0,0,0,0
+"Earn Ducats through the Storyteller's Tales.","Traveler's Coin","Small Pile of Bound Silver",63814,-1,-1,0,15625,0,0,131072,1,6255014,0,233434,0,0,0,0
+"Earn Ducats through the Storyteller's Tales.","Traveler's Purse","Small Pile of Bound Silver",63815,-1,-1,63814,15625,0,0,131072,2,5931417,0,233436,0,0,0,0
+"Earn Ducats through the Storyteller's Tales.","Traveler's Cache","Medium Pile of Bound Silver",63816,-1,-1,63815,15625,0,0,131072,3,4208810,0,233438,0,0,0,0
+"Earn Ducats through the Storyteller's Tales.","Traveler's Trove","Medium Pile of Bound Silver",63817,-1,-1,63816,15625,0,0,131072,4,901746,0,233440,0,0,0,0
+"Earn Ducats through the Storyteller's Tales.","Traveler's Fortune","Large Pile of Bound Silver",63818,-1,-1,63817,15625,0,0,131072,5,4203076,0,233442,0,0,0,0
+"Complete a puzzle in the Tales of the Storyteller.","A Puzzling Tale","Small Pile of Bound Silver",63819,-1,-1,0,15625,0,0,131072,11,5948083,0,233444,0,0,0,0
+"Complete every puzzle in the Tales of the Storyteller.","The Tale of the Puzzle Master","Large Pile of Bound Silver",63820,-1,-1,0,15625,0,0,131072,16,4094821,0,233445,0,0,0,0
+"Unlock every Slayer improvement at the Scribe.","The Slayer and the Scribe","Huge Pile of Bound Silver",63821,-1,-1,0,15625,0,0,131072,20,7684216,0,233446,0,0,0,0
+"Unlock every Witch improvement at the Scribe.","The Witch and the Scribe","Huge Pile of Bound Silver",63822,-1,-1,0,15625,0,0,131072,21,2101972,0,233447,0,0,0,0
+"Unlock every Inquisitor improvement at the Scribe.","The Inquisitor and the Scribe","Huge Pile of Bound Silver",63823,-1,-1,0,15625,0,0,131072,22,5947993,0,233448,0,0,0,0
+"Fully upgrade your armor at the Outfitter.","The Outfitter's Story","Huge Pile of Bound Silver",63824,-1,-1,0,15625,0,0,131072,17,7549368,0,233449,0,0,0,0
+"Unlock every formula at the Arcanist.","The Arcanist's Account","Huge Pile of Bound Silver",63825,-1,-1,0,15625,0,0,131072,18,4624376,0,233450,0,0,0,0
+"Enable every relic at the Antiquarian.","The Antiquarian's Chapter","Huge Pile of Bound Silver",63826,-1,-1,0,15625,0,0,131072,19,1379240,0,233451,0,0,0,0
 "Owner of the Sporebearer Fungal Strider mount, sold in Harandar during Midnight.","Fungal Not Frugal",,63830,-1,-1,0,15269,0,0,133120,73,8262534,0,233492,0,0,0,0
 "Reach rank 20 with Zul'jarra's Forces.","Zul'jarra's Forces Champion",,63838,-1,-1,0,15600,0,10,131072,8,7903180,0,233621,0,0,0,0
 ,"Kith'ix (Raid Finder The Unbinding of Kith'ix)",,63839,3095,-1,0,15542,0,0,1,104,0,0,233666,0,0,0,0
@@ -14142,6 +14202,10 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Complete 3 chambers of Kindo'jan's Labyrinth on Tier 3.","The Labyrinth of Kindo'jan: Tier 3","Unlock: Tier 4 delves in Midnight Season 2",63865,-1,-1,0,15531,0,0,1181696,83,6025441,0,233718,0,0,0,0
 "Defeat Kindo'jan in his Labyrinth on Tier 11 without any other players in your party, before the second reset following his introduction.","Fabled Let Me Solo Him: Kindo'jan","Title: Fabled Vanquisher of The First Hash'ey",64039,-1,-1,0,15531,0,0,145408,31,1398085,0,234379,0,0,0,0
 "Defeat Kindo'jan in his Labyrinth without losing any lives on Tier 11 after completing all 9 chambers without any other players in your party during Midnight Season 2.","The Labyrinth of Kindo'jan: One-Champion Army","Title: Lone Raider",64118,-1,-1,0,15531,0,0,145408,27,8393517,0,234551,0,0,0,0
+"Hear the stories of Greenthistle Wood.","The Stories of Greenthistle Wood","Large Pile of Bound Silver",64135,-1,-1,0,15625,0,0,131072,7,4632799,0,234574,0,0,0,0
+"Hear the story of Darkhaven.","The Story of Darkhaven","Large Pile of Bound Silver",64136,-1,-1,0,15625,0,0,131072,6,3716928,0,234575,0,0,0,0
+"Hear the verses of the Court of Night.","The Verses of the Court of Night","Large Pile of Bound Silver",64137,-1,-1,0,15625,0,0,131072,9,3716925,0,234576,0,0,0,0
+"Hear the story of Greywake's Expedition.","The Story of Greywake's Expedition","Large Pile of Bound Silver",64138,-1,-1,0,15625,0,0,131072,8,2178484,0,234577,0,0,0,0
 "Hear all the stories of the Storyteller.","Stories to Share","Title: Listener",64139,-1,-1,0,15625,0,0,131072,10,7815705,0,234578,0,0,0,0
 "Login with an active subscription on 5 different days during the September 2026 Winds of Mysterious Fortune event.","Winds of Particularly Mysterious Fortune","Reward: 500 Trader's Tender",64140,-1,-1,0,15274,0,0,131072,104,6439633,0,59681,0,0,0,0
 "Complete all 3 candy quests from a Duskwood-themed neighborhood.","Duskwood Caramel Crafter",,64160,-1,-1,0,158,0,10,131072,33,1500920,0,234917,0,0,0,0
@@ -14155,6 +14219,10 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Use the Throw Bow 5 times.","Let's Put A Bow On It",,64175,-1,-1,0,156,0,10,131072,24,8473858,0,235043,0,0,0,0
 "[DNT] Complete 3+ Chambers within a single run of Kindo'jan's Labyrinth.","[DNT] Complete 3+ Chambers within a single run of Kindo'jan's Labyrinth.",,64186,-1,-1,0,15522,0,5,1179648,37,136243,0,235115,0,0,0,0
 "Gain Mastery of Timeways for 4 weeks during the Turbulent Timeways VI event.","Master of the Turbulent Timeways VI","Mount: Markeet of the Infinite",64207,-1,-1,0,15454,0,0,131072,27,1416740,287513,235235,0,0,0,0
+"Complete every puzzle in the Tale of Darkhaven.","The Sanguine Puzzlemaster","Medium Pile of Bound Silver",64227,-1,-1,0,15625,0,0,131072,12,3853936,0,235864,0,0,0,0
+"Complete every puzzle in the Tale of Greenthistle Wood.","The Hexed Puzzlemaster","Medium Pile of Bound Silver",64228,-1,-1,0,15625,0,0,131072,13,5224623,0,235866,0,0,0,0
+"Complete every puzzle in the Tale of Greywake's Expedition.","The Eldritch Puzzlemaster","Medium Pile of Bound Silver",64229,-1,-1,0,15625,0,0,131072,14,6011928,0,235870,0,0,0,0
+"Complete every puzzle in the Tale of the Court of Night.","The Fae Puzzlemaster","Medium Pile of Bound Silver",64230,-1,-1,0,15625,0,0,131072,15,3536173,0,235872,0,0,0,0
 "Complete the quest Seeking Knowledge: The Power of Stories","The Power of Stories",,64290,-1,-1,0,15610,0,0,1179648,54,236855,0,236100,0,0,0,0
 "Complete the quest Seeking Knowledge: Core Logic","Core Logic",,64291,-1,-1,0,15610,0,0,1179648,55,236855,0,236102,0,0,0,0
 "Join in with the neighborhood carolers by successfully ringing your bells.","Bells Will Be Ringing",,64367,-1,-1,0,156,0,10,131072,25,6012000,0,236741,0,0,0,0
@@ -14190,6 +14258,9 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 ,"<DNT> Vendor - Venomstone 4",,64406,-1,-1,0,15631,0,0,1179648,55,136243,0,236889,0,0,0,0
 ,"<DNT> Vendor - Nebulous Void 1",,64407,-1,-1,0,15631,0,0,1179648,56,136243,0,236891,0,0,0,0
 ,"<DNT> Vendor - Nebulous Void 2",,64408,-1,-1,0,15631,0,0,1179648,57,136243,0,236893,0,0,0,0
+,"<DNT> Vendor - Nebulous Void 3",,64409,-1,-1,0,15631,0,0,1179648,58,136243,0,236895,0,0,0,0
+,"<DNT> Vendor - XP Potion 1",,64410,-1,-1,0,15631,0,0,1179648,59,136243,0,236897,0,0,0,0
+,"<DNT> Vendor - XP Potion 2",,64411,-1,-1,0,15631,0,0,1179648,60,136243,0,236899,0,0,0,0
 ,"<DNT> Vendor - XP Potion 3",,64412,-1,-1,0,15631,0,0,1179648,61,136243,0,236901,0,0,0,0
 ,"<DNT> Vendor - XP Potion 4",,64413,-1,-1,0,15631,0,0,1179648,62,136243,0,236903,0,0,0,0
 "Visit the Traveling Raven near the Trading Post in Silvermoon City.","Tapping at the Trader's Door",,64416,-1,-1,0,15631,0,0,131072,1,1733737,0,236926,0,0,0,0
@@ -14222,74 +14293,3 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Complete a puzzle in the Tales of the Storyteller.","A Puzzling Tale Reward","Traveling Raven: Voidlight Marl Prism",64446,-1,-1,0,15631,0,0,131076,3,5948083,0,236932,0,0,0,0
 "Find and hear all the stories throughout the Storyteller's Tales.","Stories Shared","Traveling Raven: Hexed Tiny Tome",64464,-1,-1,0,15631,0,0,131076,13,7815705,0,237164,0,0,0,0
 "Complete all Storyteller Tales and the Final Confrontation on any Difficulty.","The Tale Complete","Traveling Raven: Wood-Cursed Hearthstone",64465,-1,-1,0,15631,0,0,131076,22,4497561,0,237169,0,0,0,0
-"Defeat Mobog in the Tales of the Storyteller on any difficulty.","The Giant of Greenthistle Wood","Small Pile of Bound Silver",63729,-1,-1,0,15627,0,0,131072,3,432001,0,233043,0,0,0,0
-"Defeat Mobog in the Tales of the Storyteller on Veteran Difficulty","Veteran: The Giant of Greenthistle Wood","Small Pile of Bound Silver",63734,-1,-1,0,15627,0,0,131072,16,432001,0,233170,0,0,0,0
-"Defeat Mobog in the Tales of the Storyteller on Heroic Difficulty","Heroic: The Giant of Greenthistle Wood","Medium Pile of Bound Silver",63735,-1,-1,0,15627,0,0,131072,29,432001,0,233173,0,0,0,0
-"Defeat Granny Greenthumb in the Tales of the Storyteller on any difficulty.","The Witch of the Woods","Small Pile of Bound Silver",63737,-1,-1,0,15627,0,0,131072,4,2011141,0,233177,0,0,0,0
-"Defeat Granny Greenthumb in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Witch of the Woods","Small Pile of Bound Silver",63738,-1,-1,63737,15627,0,0,131072,17,2011141,0,233179,0,0,0,0
-"Defeat Granny Greenthumb in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Witch of the Woods","Medium Pile of Bound Silver",63741,-1,-1,63738,15627,0,0,131072,30,2011141,0,233181,0,0,0,0
-"Defeat Ylska Vilefang in the Tales of the Storyteller on any difficulty.","The Witch of the Wilds","Small Pile of Bound Silver",63743,-1,-1,0,15627,0,0,131072,5,2101972,0,233185,0,0,0,0
-"Defeat Ylska Vilefang in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Witch of the Wilds","Small Pile of Bound Silver",63744,-1,-1,63743,15627,0,0,131072,18,2101972,0,233187,0,0,0,0
-"Defeat Ylska Vilefang in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Witch of the Wilds","Medium Pile of Bound Silver",63745,-1,-1,63744,15627,0,0,131072,31,2101972,0,233189,0,0,0,0
-"Defeat Konrad von Sonnesheim in the Tales of the Storyteller on any difficulty.","The Lord Marshal","Small Pile of Bound Silver",63748,-1,-1,0,15627,0,0,131072,1,5899331,0,233225,0,0,0,0
-"Defeat Konrad von Sonnesheim in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Lord Marshal","Small Pile of Bound Silver",63749,-1,-1,63748,15627,0,0,131072,14,5899331,0,233227,0,0,0,0
-"Defeat Alexandre Dozsenc in the Tales of the Storyteller on any difficulty.","The Vampire Bishop","Small Pile of Bound Silver",63754,-1,-1,0,15627,0,0,131072,2,3670321,0,233233,0,0,0,0
-"Defeat Alexandre Dozsenc in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Vampire Bishop","Small Pile of Bound Silver",63755,-1,-1,63754,15627,0,0,131072,15,3670321,0,233235,0,0,0,0
-"Defeat Alexandre Dozsenc in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Vampire Bishop","Medium Pile of Bound Silver",63758,-1,-1,63755,15627,0,0,131072,27,3670321,0,233237,0,0,0,0
-"Defeat Tilywth in the Tales of the Storyteller on any difficulty.","The Fairy Queen","Small Pile of Bound Silver",63760,-1,-1,0,15627,0,0,131072,9,3601533,0,233241,0,0,0,0
-"Defeat Tilywth in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Fairy Queen","Small Pile of Bound Silver",63761,-1,-1,63760,15627,0,0,131072,21,3601533,0,233243,0,0,0,0
-"Defeat Tilywth in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Fairy Queen","Medium Pile of Bound Silver",63762,-1,-1,63761,15627,0,0,131072,34,3601533,0,233245,0,0,0,0
-"Defeat Maernok in the Tales of the Storyteller on any difficulty.","The Nightmare King","Small Pile of Bound Silver",63764,-1,-1,0,15627,0,0,131072,8,2011114,0,233249,0,0,0,0
-"Defeat Maernok in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Nightmare King","Small Pile of Bound Silver",63765,-1,-1,63764,15627,0,0,131072,22,2011114,0,233251,0,0,0,0
-"Defeat Maernok in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Nightmare King","Medium Pile of Bound Silver",63766,-1,-1,63765,15627,0,0,131072,35,2011114,0,233253,0,0,0,0
-"Defeat Zzyg'th in the Tales of the Storyteller on any difficulty.","The Hadal Tyrant","Small Pile of Bound Silver",63768,-1,-1,0,15627,0,0,131072,6,1546413,0,233257,0,0,0,0
-"Defeat Zzyg'th in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Hadal Tyrant","Small Pile of Bound Silver",63769,-1,-1,63768,15627,0,0,131072,19,1546413,0,233259,0,0,0,0
-"Defeat Zzyg'th in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Hadal Tyrant","Medium Pile of Bound Silver",63770,-1,-1,63769,15627,0,0,131072,32,1546413,0,233261,0,0,0,0
-"Defeat Chathoa in the Tales of the Storyteller on any difficulty.","The Herald from Beyond","Small Pile of Bound Silver",63772,-1,-1,0,15627,0,0,131072,7,3012070,0,233265,0,0,0,0
-"Defeat Chathoa in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Herald from Beyond","Small Pile of Bound Silver",63773,-1,-1,63772,15627,0,0,131072,20,3012070,0,233267,0,0,0,0
-"Defeat Chathoa in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Herald from Beyond","Medium Pile of Bound Silver",63774,-1,-1,63773,15627,0,0,131072,33,3012070,0,233269,0,0,0,0
-"Face the Final Confrontation in the Tales of the Storyteller on Veteran difficulty.","Veteran: The Final Confrontation","Medium Pile of Bound Silver",63777,-1,-1,63776,15627,0,0,131072,23,7815705,0,233275,0,0,0,0
-"Face the Final Confrontation in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Final Confrontation","Large Pile of Bound Silver",63778,-1,-1,63777,15627,0,0,131072,36,7815705,0,233277,0,0,0,0
-"Defeat Konrad von Sonnesheim in the Tales of the Storyteller on Heroic difficulty.","Heroic: The Lord Marshal","Medium Pile of Bound Silver",63780,-1,-1,63749,15627,0,0,131072,28,5899331,0,233229,0,0,0,0
-"Complete Greenthistle Wood on any difficulty.","The Tale of Greenthistle Wood","Small Pile of Bound Silver",63782,-1,-1,0,15628,0,0,131072,2,4067364,0,233281,0,0,0,0
-"Complete the tale of Greenthistle Wood on Veteran difficulty.","Veteran: The Tale of Greenthistle Wood","Medium Pile of Bound Silver",63783,-1,-1,63782,15628,0,0,131072,7,4067364,0,233285,0,0,0,0
-"Complete the tale of Greenthistle Wood on Heroic difficulty.","Heroic: The Tale of Greenthistle Wood","Large Pile of Bound Silver",63784,-1,-1,63783,15628,0,0,131072,12,4067364,0,233289,0,0,0,0
-"Complete Darkhaven on any difficulty.","The Tale of Darkhaven","Small Pile of Bound Silver",63786,-1,-1,0,15628,0,0,131072,1,3551339,0,233297,0,0,0,0
-"Complete the tale of Darkhaven on Veteran difficulty.","Veteran: The Tale of Darkhaven","Medium Pile of Bound Silver",63787,-1,-1,63786,15628,0,0,131072,6,3551339,0,233300,0,0,0,0
-"Complete the tale of Darkhaven on Heroic difficulty.","Heroic: The Tale of Darkhaven","Large Pile of Bound Silver",63788,-1,-1,63787,15628,0,0,131072,11,3551339,0,233303,0,0,0,0
-"Complete the Court of Night on any difficulty.","The Tale of the Court of Night","Small Pile of Bound Silver",63790,-1,-1,0,15628,0,0,131072,4,3551336,0,233311,0,0,0,0
-"Complete the tale of the Court of Night on Veteran difficulty.","Veteran: The Tale of the Court of Night","Medium Pile of Bound Silver",63791,-1,-1,63790,15628,0,0,131072,9,3551336,0,233314,0,0,0,0
-"Complete the tale of the Court of Night on Heroic difficulty.","Heroic: The Tale of the Court of Night","Large Pile of Bound Silver",63792,-1,-1,63791,15628,0,0,131072,14,3551336,0,233319,0,0,0,0
-"Complete Greywake's Expedition on any difficulty.","The Tale of Greywake's Expedition","Small Pile of Bound Silver",63794,-1,-1,0,15628,0,0,131072,3,2011138,0,233325,0,0,0,0
-"Complete Greywake's Expedition on Veteran difficulty.","Veteran: The Tale of Greywake's Expedition","Medium Pile of Bound Silver",63795,-1,-1,63794,15628,0,0,131072,8,2011138,0,233328,0,0,0,0
-"Complete the tale of Greywake's Expedition on Heroic difficulty.","Heroic: The Tale of Greywake's Expedition","Large Pile of Bound Silver",63796,-1,-1,63795,15628,0,0,131072,13,2011138,0,233331,0,0,0,0
-"Complete all four tales then complete the Final Confrontation on any difficulty.","The Complete Tale","Huge Pile of Bound Silver",63798,-1,-1,0,15628,0,0,131072,5,7815705,0,233337,0,0,0,0
-"Complete all four tales then complete the Final Confrontation on Veteran difficulty.","Veteran: The Complete Tale","Huge Pile of Bound Silver",63799,-1,-1,63798,15628,0,0,131072,10,7815705,0,233339,0,0,0,0
-"Complete all four tales then complete the Final Confrontation on Heroic difficulty.","Heroic: The Complete Tale","Huge Pile of Bound Silver",63800,-1,-1,63799,15628,0,0,131072,15,7815705,0,233341,0,0,0,0
-"Face the Final Confrontation in the Tales of the Storyteller on any difficulty as a Slayer.","The Slayer's Final Confrontation","Medium Pile of Bound Silver",63802,-1,-1,0,15627,0,0,131072,11,4663970,0,233399,0,0,0,0
-"Face the Final Confrontation in the Tales of the Storyteller on Veteran difficulty as a Slayer.","Veteran: The Slayer's Final Confrontation","Medium Pile of Bound Silver",63803,-1,-1,63802,15627,0,0,131072,24,4663970,0,233401,0,0,0,0
-"Face the Final Confrontation in the Tales of the Storyteller on any difficulty as a Witch.","The Witch's Final Confrontation","Medium Pile of Bound Silver",63806,-1,-1,0,15627,0,0,131072,12,2440573,0,233407,0,0,0,0
-"Face the Final Confrontation in the Tales of the Storyteller on Veteran difficulty as a Witch.","Veteran: The Witch's Final Confrontation","Medium Pile of Bound Silver",63807,-1,-1,63806,15627,0,0,131072,25,2440573,0,233409,0,0,0,0
-"Face the Final Confrontation in the Tales of the Storyteller on any difficulty as an Inquisitor.","The Inquisitor's Final Confrontation","Medium Pile of Bound Silver",63810,-1,-1,0,15627,0,0,131072,13,5681681,0,233415,0,0,0,0
-"Face the Final Confrontation in the Tales of the Storyteller on Veteran difficulty as an Inquisitor.","Veteran: The Inquisitor's Final Confrontation","Medium Pile of Bound Silver",63811,-1,-1,63810,15627,0,0,131072,26,5681681,0,233417,0,0,0,0
-"Earn Ducats through the Storyteller's Tales.","Traveler's Coin","Small Pile of Bound Silver",63814,-1,-1,0,15625,0,0,131072,1,6255014,0,233434,0,0,0,0
-"Earn Ducats through the Storyteller's Tales.","Traveler's Purse","Small Pile of Bound Silver",63815,-1,-1,63814,15625,0,0,131072,2,5931417,0,233436,0,0,0,0
-"Earn Ducats through the Storyteller's Tales.","Traveler's Cache","Medium Pile of Bound Silver",63816,-1,-1,63815,15625,0,0,131072,3,4208810,0,233438,0,0,0,0
-"Earn Ducats through the Storyteller's Tales.","Traveler's Trove","Medium Pile of Bound Silver",63817,-1,-1,63816,15625,0,0,131072,4,901746,0,233440,0,0,0,0
-"Earn Ducats through the Storyteller's Tales.","Traveler's Fortune","Large Pile of Bound Silver",63818,-1,-1,63817,15625,0,0,131072,5,4203076,0,233442,0,0,0,0
-"Complete a puzzle in the Tales of the Storyteller.","A Puzzling Tale","Small Pile of Bound Silver",63819,-1,-1,0,15625,0,0,131072,11,5948083,0,233444,0,0,0,0
-"Complete every puzzle in the Tales of the Storyteller.","The Tale of the Puzzle Master","Large Pile of Bound Silver",63820,-1,-1,0,15625,0,0,131072,16,4094821,0,233445,0,0,0,0
-"Unlock every Slayer improvement at the Scribe.","The Slayer and the Scribe","Huge Pile of Bound Silver",63821,-1,-1,0,15625,0,0,131072,20,7684216,0,233446,0,0,0,0
-"Unlock every Witch improvement at the Scribe.","The Witch and the Scribe","Huge Pile of Bound Silver",63822,-1,-1,0,15625,0,0,131072,21,2101972,0,233447,0,0,0,0
-"Unlock every Inquisitor improvement at the Scribe.","The Inquisitor and the Scribe","Huge Pile of Bound Silver",63823,-1,-1,0,15625,0,0,131072,22,5947993,0,233448,0,0,0,0
-"Fully upgrade your armor at the Outfitter.","The Outfitter's Story","Huge Pile of Bound Silver",63824,-1,-1,0,15625,0,0,131072,17,7549368,0,233449,0,0,0,0
-"Unlock every formula at the Arcanist.","The Arcanist's Account","Huge Pile of Bound Silver",63825,-1,-1,0,15625,0,0,131072,18,4624376,0,233450,0,0,0,0
-"Enable every relic at the Antiquarian.","The Antiquarian's Chapter","Huge Pile of Bound Silver",63826,-1,-1,0,15625,0,0,131072,19,1379240,0,233451,0,0,0,0
-"Hear the stories of Greenthistle Wood.","The Stories of Greenthistle Wood","Large Pile of Bound Silver",64135,-1,-1,0,15625,0,0,131072,7,4632799,0,234574,0,0,0,0
-"Hear the story of Darkhaven.","The Story of Darkhaven","Large Pile of Bound Silver",64136,-1,-1,0,15625,0,0,131072,6,3716928,0,234575,0,0,0,0
-"Hear the verses of the Court of Night.","The Verses of the Court of Night","Large Pile of Bound Silver",64137,-1,-1,0,15625,0,0,131072,9,3716925,0,234576,0,0,0,0
-"Hear the story of Greywake's Expedition.","The Story of Greywake's Expedition","Large Pile of Bound Silver",64138,-1,-1,0,15625,0,0,131072,8,2178484,0,234577,0,0,0,0
-"Complete every puzzle in the Tale of Darkhaven.","The Sanguine Puzzlemaster","Medium Pile of Bound Silver",64227,-1,-1,0,15625,0,0,131072,12,3853936,0,235864,0,0,0,0
-"Complete every puzzle in the Tale of Greenthistle Wood.","The Hexed Puzzlemaster","Medium Pile of Bound Silver",64228,-1,-1,0,15625,0,0,131072,13,5224623,0,235866,0,0,0,0
-"Complete every puzzle in the Tale of Greywake's Expedition.","The Eldritch Puzzlemaster","Medium Pile of Bound Silver",64229,-1,-1,0,15625,0,0,131072,14,6011928,0,235870,0,0,0,0
-"Complete every puzzle in the Tale of the Court of Night.","The Fae Puzzlemaster","Medium Pile of Bound Silver",64230,-1,-1,0,15625,0,0,131072,15,3536173,0,235872,0,0,0,0
