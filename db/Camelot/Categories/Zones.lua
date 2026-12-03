@@ -21529,10 +21529,10 @@ exp(16663),
 exp(16625),
 exp(17676)}),
 h(-31,{
-faction(2779,{OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=2}),
+faction(2779,{icon=7749892,maps={1416},OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=2}),
 faction(2758,{icon=132115,g={
 title(38,{description="Awarded automatically upon reaching Exalted with the Nightclaw Druids."})}}),
-faction(2778,{OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=1})}),
+faction(2778,{icon=7813745,maps={1412},OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=1})}),
 h(-44,{
 prof(171,{
 n(253004,{coords={

@@ -32,6 +32,8 @@ maproot(MAP.ZEPHRAS_ISLE, {
 		}),
 		n(FACTIONS, {
 			faction(FACTION_HIGH_ORDER, {	-- High Order
+				icon = 7749892,
+				maps = { MAP.ALTERAC_MOUNTAINS },
 				OnTooltip = [[_.OnTooltipDB.RuneclothTurnIns]],
 				races = ALLIANCE_ONLY,
 			}),
@@ -44,6 +46,8 @@ maproot(MAP.ZEPHRAS_ISLE, {
 				},
 			}),
 			faction(FACTION_WINDSHAPERS, {	-- Windshapers
+				icon = 7813745,
+				maps = { MAP.MULGORE },
 				OnTooltip = [[_.OnTooltipDB.RuneclothTurnIns]],
 				races = HORDE_ONLY,
 			}),
