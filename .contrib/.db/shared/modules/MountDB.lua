@@ -1995,8 +1995,6 @@ i(224414, 452777);	-- [PH] Goliathus (Green)
 i(224416, 452780);	-- [PH] Goliathus (Purple)
 i(223271, 447214);	-- [PH] Gryphon_Air_Mount (White Skin, Gold Saddle)
 i(223502, 0);		-- [PH] MoleMount (Brown Skin, Red Saddle, Teeth Tusks, Nose Pointed)
-i(223500, 449260);	-- [PH] MoleMount (Gray Skin, Purple Saddle, Teeth Tusks, Nose Base)
-i(221852, 447466);	-- [PH] MoleMount (Pink Skin, Blue Saddle, Teeth Rodent, Nose Large Pointed)
 i(223503, 449271);	-- [PH] MoleMountBasic (Blue Skin, Purple Saddle, Teeth Tusks, Nose Base)
 i(223504, 449283);	-- [PH] MoleMountBasic (Green Skin, Black Saddle, Teeth Tusks, Nose Star)
 i(223506, 449265);	-- [PH] MoleMountBasic (Yellow Skin, Blue Saddle, Teeth Rodent, Nose Large Pointed)
@@ -2612,3 +2610,39 @@ i(288214, 1325226);	-- Reanimated Skeletal Raptor
 i(286634, 1320802);	-- Rumbling Jungle Stegodon
 i(286635, 1320803);	-- Thundering Primal Stegodon
 i(287092, 1321944);	-- Winterrrgl's Pine-Powered Candy Cane Contraption
+
+------------------
+-- PATCH 12.2.0 --
+------------------
+--- UNSORTED ---
+i(0, 1329673);	-- Azerite Comet
+i(277523, 1302222);	-- Azerite-Infused Drake
+i(289794, 1329679);	-- Crystalwing Screecher
+i(291497, 1332375);	-- Fractalite Flyer
+i(284388, 1316061);	-- Fragment of Midnight
+i(281138, 1310212);	-- Frost Drake
+i(277521, 1302230);	-- Gleaming Prismadrake
+i(0, 346718);	-- Gold Wilderling
+i(277522, 1302226);	-- Kyanaxx
+i(0, 1299651);	-- Luminar Nightsaber
+i(284387, 1316059);	-- Midnight Singularity
+i(221852, 447466);	-- Pinky the Mole
+i(286143, 1319277);	-- Preystalker's Agony
+i(286105, 1319118);	-- Preystalker's Ire
+i(286142, 1319276);	-- Preystalker's Rage
+i(0, 1329211);	-- Primeval Azerite Golem
+i(284389, 1316063);	-- Primeval Venomwing
+i(285296, 1318030);	-- Qi Yang, the Gallant Guide
+i(277524, 1302232);	-- Radiant Core Drake
+i(276461, 1299727);	-- Radiant Woundshard
+i(276463, 1299729);	-- Raging Bloodshard
+i(287533, 1299728);	-- Remade Crystalline Elemental
+i(0, 1299731);	-- Sanctified Bonewarden
+i(0, 1299648);	-- Soulfire Pegasus
+i(288956, 1327233);	-- Spawn of Quicksilver
+i(0, 1328057);	-- Sunblessed War Raptor
+i(260362, 1266216);	-- Twilight Gladiator's Goredrake
+i(0, 1329206);	-- Unmarred Crystal Golem
+i(277516, 1302214);	-- Vicious Geode Worm [H]
+i(277517, 1302215);	-- Vicious Geode Worm [H]
+i(223500, 449260);	-- Waxter
