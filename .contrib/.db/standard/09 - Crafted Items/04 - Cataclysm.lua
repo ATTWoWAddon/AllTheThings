@@ -822,12 +822,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 		header(HEADERS.Spell, 2366, {	-- Herb Gathering
 			i(52985, {	-- Azshara's Veil
 				description = "Can be found near and in waters.",
-				maps_disp = {
-					TOL_BARAD_PENINSULA,
-					VASHJIR_ABYSSAL_DEPTHS,
-					VASHJIR_KELPTHAR_FOREST,
-					VASHJIR_SHIMMERING_EXPANSE,
-				},
 			}),
 			i(108362, {	-- Azshara's Veil Stem
 				groups = { i(52985) },	-- Azshara's Veil
@@ -835,28 +829,17 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			}),
 			i(52983, {	-- Cinderbloom
 				description = "Mount Hyjal is the better place to look for these.",
-				maps_disp = {
-					DEEPHOLM,
-					MOUNT_HYJAL,
-					TOL_BARAD,
-					TOL_BARAD_PENINSULA,
-					TWILIGHT_HIGHLANDS,
-					ULDUM,
-				},
 			}),
 			i(108360, {	-- Cinderbloom Petal
 				groups = { i(52983) },	-- Cinderbloom
 				timeline = { ADDED_6_0_2 },
 			}),
-			i(52986, {	-- Heartblossom
-				maps_disp = { DEEPHOLM },
-			}),
+			i(52986),	-- Heartblossom
 			i(108363, {	-- Heartblossom Petal
 				groups = { i(52986) },	-- Heartblossom
 				timeline = { ADDED_6_0_2 },
 			}),
-			i(63122, {	-- Lifegiving Seed
-			}),
+			i(63122),	-- Lifegiving Seed
 			i(52984, {	-- Stormvine
 				coords = {
 					{ 22.7, 65.4, VASHJIR_ABYSSAL_DEPTHS },	-- Abandoned Reef
@@ -865,10 +848,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					{ 38.3, 64.1, VASHJIR_SHIMMERING_EXPANSE },	-- Quel'Dormir Gardens
 				},
 				description = "Can be found near the base of vegetation and structures.",
-				maps_disp = {
-					MOUNT_HYJAL,
-					VASHJIR_KELPTHAR_FOREST,
-				},
 				_allowObjectProvider = true,
 			}),
 			i(108361, {	-- Stormvine Stalk
@@ -876,7 +855,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				timeline = { ADDED_6_0_2 },
 			}),
 			i(52987, {	-- Twilight Jasmine
-				maps_disp = { TWILIGHT_HIGHLANDS },
 				providers = {
 					-- #if AFTER 4.1.0
 					{ "i", 69817 },	-- Hive Queen's Honeycomb
@@ -1735,24 +1713,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 		filter(BATTLE_PETS, {
 			i(67282, {	-- Elementium Geode (PET!)
 				description = "Elementium Veins (0.05% Drop Rate) and Rich Elementium Veins (0.08% Drop Rate) require a mining skill of 475-500.",
-				maps_disp = {
-					TOL_BARAD,
-					TOL_BARAD_PENINSULA,
-					TWILIGHT_HIGHLANDS,
-					ULDUM,
-				},
 				requireSkill = MINING,
 			}),
 		}),
 		-- #endif
 		header(HEADERS.Spell, 2575, {	-- Mining
 			i(52185, {	-- Elementium Ore
-				maps_disp = {
-					TOL_BARAD,
-					TOL_BARAD_PENINSULA,
-					TWILIGHT_HIGHLANDS,
-					ULDUM,
-				},
 				providers = {
 					{ "i", 67539 },	-- Tiny Treasure Chest
 				},
@@ -1763,15 +1729,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					i(52185),	-- Elementium Ore
 				},
 			}),
-			i(53038, {	-- Obsidium Ore
-				maps_disp = {
-					DEEPHOLM,
-					MOUNT_HYJAL,
-					VASHJIR_ABYSSAL_DEPTHS,
-					VASHJIR_KELPTHAR_FOREST,
-					VASHJIR_SHIMMERING_EXPANSE,
-				},
-			}),
+			i(53038),	-- Obsidium Ore
 			i(108307, {	-- Obsidium Ore Nugget
 				timeline = {ADDED_6_0_2},
 				groups = {
@@ -1779,12 +1737,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				},
 			}),
 			i(52183, {	-- Pyrite Ore
-				maps_disp = {
-					TOL_BARAD,
-					TOL_BARAD_PENINSULA,
-					TWILIGHT_HIGHLANDS,
-					ULDUM,
-				},
 				providers = {
 					{ "i", 67539 },	-- Tiny Treasure Chest
 				},

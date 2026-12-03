@@ -1049,9 +1049,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 	}),
 	prof(HERBALISM, {
 		header(HEADERS.Spell, 2366, {	-- Herb Gathering
-			i(36903, {	-- Adder's Tongue
-				maps_disp = { SHOLAZAR_BASIN },
-			}),
+			i(36903),	-- Adder's Tongue
 			i(108353, {	-- Adder's Tongue Stem
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -1060,14 +1058,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			}),
 			i(37921, {	-- Deadnettle
 				description = "Is obtained from gathering other herbs.",
-				maps_disp = {
-					BOREAN_TUNDRA,
-					DRAGONBLIGHT,
-					GRIZZLY_HILLS,
-					HOWLING_FJORD,
-					SHOLAZAR_BASIN,
-					ZULDRAK,
-				},
 			}),
 			i(108358, {	-- Deadnettle Bramble
 				timeline = { ADDED_6_0_2 },
@@ -1094,12 +1084,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					{ 63.5, 72.5, DRAGONBLIGHT },	-- Emerald Dragonshrine
 				},
 				description = "Found on grassy terrain.",
-				maps_disp = {
-					BOREAN_TUNDRA,
-					GRIZZLY_HILLS,
-					HOWLING_FJORD,
-					SHOLAZAR_BASIN,
-				},
 				_allowObjectProvider = true,
 			}),
 			i(108352, {	-- Goldclover Leaf
@@ -1108,24 +1092,14 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					i(36901),	-- Goldclover
 				},
 			}),
-			i(36906, {	-- Icethorn
-				maps_disp = {
-					ICECROWN,
-					THE_STORM_PEAKS,
-				},
-			}),
+			i(36906),	-- Icethorn
 			i(108356, {	-- Icethorn Bramble
 				timeline = { ADDED_6_0_2 },
 				groups = {
 					i(36906),	-- Icethorn
 				},
 			}),
-			i(36905, {	-- Lichbloom
-				maps_disp = {
-					ICECROWN,
-					THE_STORM_PEAKS,
-				},
-			}),
+			i(36905),	-- Lichbloom
 			i(108355, {	-- Lichbloom Stalk
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -1146,11 +1120,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			i(36904, {	-- Tiger Lily
 				coord = { 51.6, 45.0, BOREAN_TUNDRA },	-- Lake Kum'uya
 				description = "Found around inland waters and waterways.",
-				maps_disp = {
-					GRIZZLY_HILLS,
-					HOWLING_FJORD,
-					SHOLAZAR_BASIN,
-				},
 				_allowObjectProvider = true,
 			}),
 			i(108354, {	-- Tiger Lily Petal
@@ -2273,42 +2242,21 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 	}),
 	prof(MINING, {
 		header(HEADERS.Spell, 2575, {	-- Mining
-			i(36909, {	-- Cobalt Ore
-				maps_disp = {
-					BOREAN_TUNDRA,
-					DRAGONBLIGHT,
-					GRIZZLY_HILLS,
-					HOWLING_FJORD,
-				},
-			}),
+			i(36909),	-- Cobalt Ore
 			i(108305, {	-- Cobalt Ore Nugget
 				timeline = {ADDED_6_0_2},
 				groups = {
 					i(36909),	-- Cobalt Ore
 				},
 			}),
-			i(36912, {	-- Saronite Ore
-				maps_disp = {
-					ICECROWN,
-					SHOLAZAR_BASIN,
-					THE_STORM_PEAKS,
-					WINTERGRASP,
-				},
-			}),
+			i(36912),	-- Saronite Ore
 			i(108306, {	-- Saronite Ore Nugget
 				timeline = {ADDED_6_0_2},
 				groups = {
 					i(36912),	-- Saronite Ore
 				},
 			}),
-			i(36910, {	-- Titanium Ore
-				maps_disp = {
-					ICECROWN,
-					SHOLAZAR_BASIN,
-					THE_STORM_PEAKS,
-					WINTERGRASP,
-				},
-			}),
+			i(36910),	-- Titanium Ore
 			i(108391, {	-- Titanium Ore Nugget
 				timeline = {ADDED_6_0_2},
 				groups = {

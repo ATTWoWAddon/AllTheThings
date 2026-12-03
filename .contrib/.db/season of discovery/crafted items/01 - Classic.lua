@@ -1589,326 +1589,62 @@ root(ROOTS.Craftables, {
 		description = "It is beneficial to gather all herbs in the area even if you only need specific herbs because the node spawns are often connected.",
 		groups = {
 			header(HEADERS.Spell, 2366, {	-- Herb Gathering
-				i(8836, {	-- Arthas' Tears
-				}),
+				i(8836),	-- Arthas' Tears
 				i(13468, {	-- Black Lotus
-					maps_disp = {
-						SILITHUS,
-						BURNING_STEPPES,
-						EASTERN_PLAGUELANDS,
-						WINTERSPRING,
-					},
 					providers = {
 						{ "o", 253069 },	-- Blacker Lotus
 					},
 				}),
-				i(8839, {	-- Blindweed
-					maps_disp = {
-						SWAMP_OF_SORROWS,
-					},
-				}),
-				i(2450, {	-- Briarthorn
-					maps_disp = {
-						DARKSHORE,
-						DUSKWOOD,
-						HILLSBRAD_FOOTHILLS,
-						STONETALON_MOUNTAINS,
-						WETLANDS,
-						ASHENVALE,
-						REDRIDGE_MOUNTAINS,
-						SILVERPINE_FOREST,
-						THE_BARRENS,
-					},
-				}),
-				i(2453, {	-- Bruiseweed
-					maps_disp = {
-						ASHENVALE,
-						DUSKWOOD,
-						HILLSBRAD_FOOTHILLS,
-						STONETALON_MOUNTAINS,
-						REDRIDGE_MOUNTAINS,
-						THOUSAND_NEEDLES,
-						WETLANDS,
-					},
-				}),
-				i(3819, {	-- Dragon's Teeth [CATA+] / Wintersbite
-					maps_disp = {
-						ALTERAC_MOUNTAINS,
-					},
-				}),
+				i(8839),	-- Blindweed
+				i(2450),	-- Briarthorn
+				i(2453),	-- Bruiseweed
+				i(3819),	-- Dragon's Teeth [CATA+] / Wintersbite
 				i(13463, {	-- Dreamfoil
-					maps_disp = {
-						BURNING_STEPPES,
-						FELWOOD,
-						SILITHUS,
-						AZSHARA,
-						EASTERN_PLAGUELANDS,
-						UNGORO_CRATER,
-						WESTERN_PLAGUELANDS,
-						ZULGURUB,
-					},
 					providers = {
 						{ "o", 180168 },	-- Dreamfoil (Zul'Gurub)
 					},
 				}),
-				i(2449, {	-- Earthroot
-					maps_disp = {
-						DUN_MOROGH,
-						DUROTAR,
-						ELWYNN_FOREST,
-						MULGORE,
-						SILVERPINE_FOREST,
-						TELDRASSIL,
-						TIRISFAL_GLADES,
-						WESTFALL,
-						DARKSHORE,
-						REDRIDGE_MOUNTAINS,
-						THE_BARRENS,
-					},
-				}),
-				i(3818, {	-- Fadeleaf
-					maps_disp = {
-						ALTERAC_MOUNTAINS,
-						ARATHI_HIGHLANDS,
-						DUSTWALLOW_MARSH,
-						STRANGLETHORN_VALE,
-					},
-				}),
-				i(4625, {	-- Firebloom
-					maps_disp = {
-						BADLANDS,
-						SEARING_GORGE,
-						TANARIS,
-						BLASTED_LANDS,
-					},
-				}),
-				i(8845, {	-- Ghost Mushroom
-					maps_disp = {
-						THE_HINTERLANDS,
-					},
-				}),
+				i(2449),	-- Earthroot
+				i(3818),	-- Fadeleaf
+				i(4625),	-- Firebloom
+				i(8845),	-- Ghost Mushroom
 				i(13464, {	-- Golden Sansam
-					maps_disp = {
-						FELWOOD,
-						SILITHUS,
-						UNGORO_CRATER,
-						AZSHARA,
-						BURNING_STEPPES,
-						EASTERN_PLAGUELANDS,
-						FERALAS,
-						THE_HINTERLANDS,
-						ZULGURUB,
-					},
 					providers = {
 						{ "o", 180167 },	-- Golden Sansam (Zul'Gurub)
 					},
 				}),
-				i(3821, {	-- Goldthorn
-					maps_disp = {
-						ARATHI_HIGHLANDS,
-						DUSTWALLOW_MARSH,
-						FERALAS,
-						THE_HINTERLANDS,
-						ALTERAC_MOUNTAINS,
-						STRANGLETHORN_VALE,
-						SWAMP_OF_SORROWS,
-					},
-				}),
-				i(3369, {	-- Grave Moss
-					maps_disp = {
-						DESOLACE,
-						DUSKWOOD,
-					},
-				}),
-				i(8846, {	-- Gromsblood
-					maps_disp = {
-						ASHENVALE,
-						BLASTED_LANDS,
-						DESOLACE,
-					},
-				}),
+				i(3821),	-- Goldthorn
+				i(3369),	-- Grave Moss
+				i(8846),	-- Gromsblood
 				applyclassicphase(SOD_PHASE_SIX, i(234012, {	-- Hive Thistle
 				})),
-				i(13467, {	-- Icecap
-					maps_disp = { WINTERSPRING },
-				}),
-				i(3358, {	-- Khadgar's Whisker
-					maps_disp = {
-						ARATHI_HIGHLANDS,
-						DUSTWALLOW_MARSH,
-						FERALAS,
-						ALTERAC_MOUNTAINS,
-						AZSHARA,
-						BADLANDS,
-						STRANGLETHORN_VALE,
-						SWAMP_OF_SORROWS,
-					},
-				}),
-				i(3356, {	-- Kingsblood
-					maps_disp = {
-						ARATHI_HIGHLANDS,
-						DUSKWOOD,
-						WETLANDS,
-						ALTERAC_MOUNTAINS,
-						ASHENVALE,
-						BADLANDS,
-						DESOLACE,
-						DUSTWALLOW_MARSH,
-						HILLSBRAD_FOOTHILLS,
-						STONETALON_MOUNTAINS,
-						STRANGLETHORN_VALE,
-						SWAMP_OF_SORROWS,
-						THOUSAND_NEEDLES,
-					},
-				}),
-				i(3357, {	-- Liferoot
-					maps_disp = {
-						ARATHI_HIGHLANDS,
-						DUSTWALLOW_MARSH,
-						THE_HINTERLANDS,
-						WETLANDS,
-						ALTERAC_MOUNTAINS,
-						DESOLACE,
-						FERALAS,
-						HILLSBRAD_FOOTHILLS,
-						STRANGLETHORN_VALE,
-						SWAMP_OF_SORROWS,
-						WESTERN_PLAGUELANDS,
-					},
-				}),
-				i(785, {	-- Mageroyal
-					maps_disp = {
-						DARKSHORE,
-						LOCH_MODAN,
-						SILVERPINE_FOREST,
-						TELDRASSIL,
-						WESTFALL,
-						WETLANDS,
-						ASHENVALE,
-						REDRIDGE_MOUNTAINS,
-					},
-				}),
+				i(13467),	-- Icecap
+				i(3358),	-- Khadgar's Whisker
+				i(3356),	-- Kingsblood
+				i(3357),	-- Liferoot
+				i(785),	-- Mageroyal
 				i(13465, {	-- Mountain Silversage
-					maps_disp = {
-						AZSHARA,
-						BURNING_STEPPES,
-						EASTERN_PLAGUELANDS,
-						ZULGURUB,
-						FELWOOD,
-						SILITHUS,
-						UNGORO_CRATER,
-						WINTERSPRING,
-					},
 					providers = {
 						{ "o", 180166 },	-- Mountain Silversage (Zul'Gurub)
 					},
 				}),
-				i(2447, {	-- Peacebloom
-					maps_disp = {
-						DARKSHORE,
-						DUN_MOROGH,
-						DUROTAR,
-						ELWYNN_FOREST,
-						LOCH_MODAN,
-						MULGORE,
-						SILVERPINE_FOREST,
-						TELDRASSIL,
-						TIRISFAL_GLADES,
-						WESTFALL,
-					},
-				}),
+				i(2447),	-- Peacebloom
 				i(8831, {	-- Purple Lotus
-					maps_disp = {
-						AZSHARA,
-						FERALAS,
-						STRANGLETHORN_VALE,
-						TANARIS,
-						THE_HINTERLANDS,
-						ZULGURUB,
-					},
 					providers = {
 						{ "o", 180165 },	-- Purple Lotus (Zul'Gurub)
 					},
 				}),
-				i(765, {	-- Silverleaf
-					maps_disp = {
-						DARKSHORE,
-						DUN_MOROGH,
-						DUROTAR,
-						ELWYNN_FOREST,
-						LOCH_MODAN,
-						MULGORE,
-						SILVERPINE_FOREST,
-						TELDRASSIL,
-						TIRISFAL_GLADES,
-						WESTFALL,
-					},
-				}),
-				i(13466, {	-- Sorrowmoss [CATA+] / Plaguebloom
-					maps_disp = {
-						EASTERN_PLAGUELANDS,
-						FELWOOD,
-						WESTERN_PLAGUELANDS,
-					},
-				}),
-				i(3820, {	-- Stranglekelp
-					maps_disp = {
-						ASHENVALE,
-						DARKSHORE,
-						DUSTWALLOW_MARSH,
-						HILLSBRAD_FOOTHILLS,
-						SILVERPINE_FOREST,
-						SWAMP_OF_SORROWS,
-						THE_HINTERLANDS,
-						WESTFALL,
-						WETLANDS,
-						AZSHARA,
-						DESOLACE,
-						STRANGLETHORN_VALE,
-						THE_BARRENS,
-					},
-				}),
+				i(765),	-- Silverleaf
+				i(13466),	-- Sorrowmoss [CATA+] / Plaguebloom
+				i(3820),	-- Stranglekelp
 				i(8838, {	-- Sungrass
-					maps_disp = {
-						AZSHARA,
-						BLASTED_LANDS,
-						FERALAS,
-						THE_HINTERLANDS,
-						UNGORO_CRATER,
-						WESTERN_PLAGUELANDS,
-						EASTERN_PLAGUELANDS,
-					},
 					providers = {
 						{ "o", 180164 },	-- Sungrass (Zul'Gurub)
 					},
 				}),
-				i(2452, {	-- Swiftthistle
-					maps_disp = {
-						DARKSHORE,
-						DUSKWOOD,
-						HILLSBRAD_FOOTHILLS,
-						LOCH_MODAN,
-						SILVERPINE_FOREST,
-						STONETALON_MOUNTAINS,
-						TELDRASSIL,
-						WESTFALL,
-						WETLANDS,
-						ASHENVALE,
-						REDRIDGE_MOUNTAINS,
-						THE_BARRENS,
-					},
-				}),
-				i(3355, {	-- Wild Steelbloom
-					maps_disp = {
-						STRANGLETHORN_VALE,
-						THOUSAND_NEEDLES,
-						ARATHI_HIGHLANDS,
-						STONETALON_MOUNTAINS,
-						WETLANDS,
-					},
-				}),
-				i(8153, {	-- Wildvine
-				}),
+				i(2452),	-- Swiftthistle
+				i(3355),	-- Wild Steelbloom
+				i(8153),	-- Wildvine
 			}),
 			filter(MISC, {
 				i(11020, {	-- Evergreen Pouch
@@ -2343,197 +2079,38 @@ root(ROOTS.Craftables, {
 					{
 						-- ____________________________________________
 						-- Ores
-						i(2770, {	-- Copper Ore
-							maps_disp = {
-								DARKSHORE,
-								DUN_MOROGH,
-								DUROTAR,
-								ELWYNN_FOREST,
-								LOCH_MODAN,
-								MULGORE,
-								SILVERPINE_FOREST,
-								TIRISFAL_GLADES,
-								WESTFALL,
-								THE_BARRENS,
-							},
-						}),
-						i(11370, {	-- Dark Iron Ore
-							maps_disp = {
-								BLACKROCK_DEPTHS,
-								MOLTEN_CORE,
-								BURNING_STEPPES,
-								SEARING_GORGE,
-							},
-						}),
-						i(2776, {	-- Gold Ore
-							maps_disp = {
-								ARATHI_HIGHLANDS,
-								BADLANDS,
-								BURNING_STEPPES,
-								DESOLACE,
-								FELWOOD,
-								FERALAS,
-								SEARING_GORGE,
-								TANARIS,
-								THOUSAND_NEEDLES,
-								ALTERAC_MOUNTAINS,
-								AZSHARA,
-								STRANGLETHORN_VALE,
-							},
-						}),
-						i(2772, {	-- Iron Ore
-							maps_disp = {
-								ARATHI_HIGHLANDS,
-								BADLANDS,
-								DESOLACE,
-								ALTERAC_MOUNTAINS,
-								STRANGLETHORN_VALE,
-								THOUSAND_NEEDLES,
-							},
-						}),
+						i(2770),	-- Copper Ore
+						i(11370),	-- Dark Iron Ore
+						i(2776),	-- Gold Ore
+						i(2772),	-- Iron Ore
 						applyclassicphase(PHASE_FIVE, i(22203, {	-- Large Obsidian Shard
-							maps_disp = {
-								RUINS_OF_AHNQIRAJ,
-								TEMPLE_OF_AHNQIRAJ,
-								SILITHUS,
-							},
 						})),
-						i(3858, {	-- Mithril Ore
-							maps_disp = {
-								BADLANDS,
-								BURNING_STEPPES,
-								FELWOOD,
-								FERALAS,
-								SEARING_GORGE,
-								TANARIS,
-								AZSHARA,
-							},
-						}),
+						i(3858),	-- Mithril Ore
 						i(2775, {	-- Silver Ore
 							description = "Silver Veins is a rare spawn in place of Tin Veins and Iron Deposits.",
-							maps_disp = {
-								ARATHI_HIGHLANDS,
-								ASHENVALE,
-								BADLANDS,
-								DESOLACE,
-								DUSKWOOD,
-								HILLSBRAD_FOOTHILLS,
-								STONETALON_MOUNTAINS,
-								WETLANDS,
-								ALTERAC_MOUNTAINS,
-								REDRIDGE_MOUNTAINS,
-								STRANGLETHORN_VALE,
-								THOUSAND_NEEDLES,
-							},
 						}),
 						applyclassicphase(PHASE_FIVE, i(22202, {	-- Small Obsidian Shard
-							maps_disp = {
-								RUINS_OF_AHNQIRAJ,
-								TEMPLE_OF_AHNQIRAJ,
-								SILITHUS,
-							},
 						})),
 						i(10620, {	-- Thorium Ore
-							maps_disp = {
-								UNGORO_CRATER,
-								WINTERSPRING,
-								AZSHARA,
-								BURNING_STEPPES,
-								EASTERN_PLAGUELANDS,
-								FELWOOD,
-								ZULGURUB,
-							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
 							},
 						}),
-						i(2771, {	-- Tin Ore
-							maps_disp = {
-								ASHENVALE,
-								HILLSBRAD_FOOTHILLS,
-								STONETALON_MOUNTAINS,
-								REDRIDGE_MOUNTAINS,
-								THOUSAND_NEEDLES,
-								WETLANDS,
-							},
-						}),
+						i(2771),	-- Tin Ore
 						i(7911, {	-- Truesilver Ore
 							description = "Truesilver Deposits is a rare spawn in place of Mithril Deposits and Thorium Veins.",
-							maps_disp = {
-								BADLANDS,
-								BURNING_STEPPES,
-								EASTERN_PLAGUELANDS,
-								FELWOOD,
-								FERALAS,
-								SEARING_GORGE,
-								TANARIS,
-								UNGORO_CRATER,
-								WINTERSPRING,
-								AZSHARA,
-							},
 						}),
 						-- ____________________________________________
 						-- Stones:
-						i(2836, {	-- Coarse Stone
-							maps_disp = {
-								ASHENVALE,
-								DUSKWOOD,
-								HILLSBRAD_FOOTHILLS,
-								STONETALON_MOUNTAINS,
-								REDRIDGE_MOUNTAINS,
-								THOUSAND_NEEDLES,
-								WETLANDS,
-							},
-						}),
+						i(2836),	-- Coarse Stone
 						i(12365, {	-- Dense Stone
-							maps_disp = {
-								UNGORO_CRATER,
-								WINTERSPRING,
-								AZSHARA,
-								BURNING_STEPPES,
-								EASTERN_PLAGUELANDS,
-								FELWOOD,
-								ZULGURUB,
-							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
 							},
 						}),
-						i(2838, {	-- Heavy Stone
-							maps_disp = {
-								ARATHI_HIGHLANDS,
-								BADLANDS,
-								DESOLACE,
-								ALTERAC_MOUNTAINS,
-								STRANGLETHORN_VALE,
-								THOUSAND_NEEDLES,
-							},
-						}),
-						i(2835, {	-- Rough Stone
-							maps_disp = {
-								DARKSHORE,
-								DUN_MOROGH,
-								DUROTAR,
-								ELWYNN_FOREST,
-								LOCH_MODAN,
-								MULGORE,
-								SILVERPINE_FOREST,
-								TIRISFAL_GLADES,
-								WESTFALL,
-								THE_BARRENS,
-							},
-						}),
-						i(7912, {	-- Solid Stone
-							maps_disp = {
-								UNGORO_CRATER,
-								WINTERSPRING,
-								AZSHARA,
-								BURNING_STEPPES,
-								EASTERN_PLAGUELANDS,
-								FELWOOD,
-								ZULGURUB,
-							},
-						}),
+						i(2838),	-- Heavy Stone
+						i(2835),	-- Rough Stone
+						i(7912),	-- Solid Stone
 						-- ____________________________________________
 						--
 						-- Not Ore --
@@ -2544,15 +2121,6 @@ root(ROOTS.Craftables, {
 						-- Misc:
 						i(12363, {	-- Arcane Crystal
 							description = "Arcane Crystal is most reliably obtainable from mining veins, although the droprate is low.",
-							maps_disp = {
-								UNGORO_CRATER,
-								WINTERSPRING,
-								AZSHARA,
-								BURNING_STEPPES,
-								EASTERN_PLAGUELANDS,
-								FELWOOD,
-								ZULGURUB,
-							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
 							},
@@ -2560,21 +2128,9 @@ root(ROOTS.Craftables, {
 						i(9262, {	-- Black Vitriol
 							description = "This gem is most reliably obtained from mining veins, although the droprate is 1%.",
 						}),
-						i(11382, {	-- Blood of the Mountain
-							maps_disp = {
-								BLACKROCK_DEPTHS,
-								MOLTEN_CORE,
-								BURNING_STEPPES,
-								SEARING_GORGE,
-							},
-						}),
+						i(11382),	-- Blood of the Mountain
 						i(8150, {	-- Deeprock Salt
 							description = "Can drop from any highlevel earth elemental and construct creatures, and miners can get additional yield from mining the corpse.",
-							maps_disp = {
-								BLACKROCK_DEPTHS,
-								MARAUDON,
-								ULDAMAN,
-							},
 						}),
 						applyclassicphase(PHASE_FOUR, i(19774, {	-- Souldarite
 							provider = { "o", 180215 },	-- Hakkari Thorium Vein
@@ -2586,193 +2142,39 @@ root(ROOTS.Craftables, {
 					sharedData({
 						description = "This gem is most reliably obtained from mining veins, although the droprate is low.",
 					}, {
-						i(7909, {	-- Aquamarine
-							maps_disp = {
-								BADLANDS,
-								BURNING_STEPPES,
-								FELWOOD,
-								FERALAS,
-								SEARING_GORGE,
-								TANARIS,
-								AZSHARA,
-							},
-						}),
+						i(7909),	-- Aquamarine
 						i(12800, {	-- Azerothian Diamond
-							maps_disp = {
-								UNGORO_CRATER,
-								WINTERSPRING,
-								AZSHARA,
-								BURNING_STEPPES,
-								EASTERN_PLAGUELANDS,
-								FELWOOD,
-								ZULGURUB,
-							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
 							},
 						}),
 						i(12361, {	-- Blue Sapphire
-							maps_disp = {
-								UNGORO_CRATER,
-								WINTERSPRING,
-								AZSHARA,
-								BURNING_STEPPES,
-								EASTERN_PLAGUELANDS,
-								FELWOOD,
-								ZULGURUB,
-							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
 							},
 						}),
-						i(3864, {	-- Citrine
-							maps_disp = {
-								ARATHI_HIGHLANDS,
-								BADLANDS,
-								BURNING_STEPPES,
-								DESOLACE,
-								FELWOOD,
-								FERALAS,
-								SEARING_GORGE,
-								TANARIS,
-								THOUSAND_NEEDLES,
-								ALTERAC_MOUNTAINS,
-								AZSHARA,
-								STRANGLETHORN_VALE,
-							},
-						}),
+						i(3864),	-- Citrine
 						i(12364, {	-- Huge Emerald
-							maps_disp = {
-								UNGORO_CRATER,
-								WINTERSPRING,
-								AZSHARA,
-								BURNING_STEPPES,
-								EASTERN_PLAGUELANDS,
-								FELWOOD,
-								ZULGURUB,
-							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
 							},
 						}),
-						i(1529, {	-- Jade
-							maps_disp = {
-								ARATHI_HIGHLANDS,
-								BADLANDS,
-								DESOLACE,
-								ALTERAC_MOUNTAINS,
-								STRANGLETHORN_VALE,
-								THOUSAND_NEEDLES,
-							},
-						}),
+						i(1529),	-- Jade
 						i(12799, {	-- Large Opal
-							maps_disp = {
-								UNGORO_CRATER,
-								WINTERSPRING,
-								AZSHARA,
-								BURNING_STEPPES,
-								EASTERN_PLAGUELANDS,
-								FELWOOD,
-								ZULGURUB,
-							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
 							},
 						}),
-						i(1705, {	-- Lesser Moonstone
-							maps_disp = {
-								ARATHI_HIGHLANDS,
-								ASHENVALE,
-								BADLANDS,
-								DESOLACE,
-								DUSKWOOD,
-								HILLSBRAD_FOOTHILLS,
-								STONETALON_MOUNTAINS,
-								WETLANDS,
-								ALTERAC_MOUNTAINS,
-								REDRIDGE_MOUNTAINS,
-								STRANGLETHORN_VALE,
-								THOUSAND_NEEDLES,
-							},
-						}),
-						i(774, {	-- Malachite
-							maps_disp = {
-								DARKSHORE,
-								DUN_MOROGH,
-								DUROTAR,
-								ELWYNN_FOREST,
-								LOCH_MODAN,
-								MULGORE,
-								SILVERPINE_FOREST,
-								TIRISFAL_GLADES,
-								WESTFALL,
-								THE_BARRENS,
-							},
-						}),
-						i(1206, {	-- Moss Agate
-							maps_disp = {
-								ASHENVALE,
-								DUSKWOOD,
-								HILLSBRAD_FOOTHILLS,
-								STONETALON_MOUNTAINS,
-								REDRIDGE_MOUNTAINS,
-								THOUSAND_NEEDLES,
-								WETLANDS,
-							},
-						}),
-						i(1210, {	-- Shadowgem
-							maps_disp = {
-								DARKSHORE,
-								DUN_MOROGH,
-								DUROTAR,
-								ELWYNN_FOREST,
-								LOCH_MODAN,
-								MULGORE,
-								SILVERPINE_FOREST,
-								TIRISFAL_GLADES,
-								WESTFALL,
-								THE_BARRENS,
-								ASHENVALE,
-								DUSKWOOD,
-								HILLSBRAD_FOOTHILLS,
-								STONETALON_MOUNTAINS,
-								REDRIDGE_MOUNTAINS,
-								THOUSAND_NEEDLES,
-								WETLANDS,
-							},
-						}),
+						i(1705),	-- Lesser Moonstone
+						i(774),	-- Malachite
+						i(1206),	-- Moss Agate
+						i(1210),	-- Shadowgem
 						i(7910, {	-- Star Ruby
-							maps_disp = {
-								BADLANDS,
-								BURNING_STEPPES,
-								FELWOOD,
-								FERALAS,
-								SEARING_GORGE,
-								TANARIS,
-								AZSHARA,
-								UNGORO_CRATER,
-								WINTERSPRING,
-								EASTERN_PLAGUELANDS,
-								ZULGURUB,
-							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
 							},
 						}),
-						i(818, {	-- Tigerseye
-							maps_disp = {
-								DARKSHORE,
-								DUN_MOROGH,
-								DUROTAR,
-								ELWYNN_FOREST,
-								LOCH_MODAN,
-								MULGORE,
-								SILVERPINE_FOREST,
-								TIRISFAL_GLADES,
-								WESTFALL,
-								THE_BARRENS,
-							},
-						}),
+						i(818),	-- Tigerseye
 					})
 				),
 			}),

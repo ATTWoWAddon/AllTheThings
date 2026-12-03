@@ -1057,17 +1057,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 		timeline = { ADDED_2_0_5 },
 		groups = {
 			header(HEADERS.Spell, 2366, {	-- Herb Gathering
-				i(22790, {	-- Ancient Lichen
-					maps_disp = {
-						AUCHINDOUN_AUCHENAI_CRYPTS,
-						AUCHINDOUN_MANA_TOMBS,
-						AUCHINDOUN_SETHEKK_HALLS,
-						AUCHINDOUN_SHADOW_LABYRINTH,
-						COILFANG_RESERVOIR_SLAVE_PENS,
-						COILFANG_RESERVOIR_STEAMVAULT,
-						COILFANG_RESERVOIR_UNDERBOG,
-					},
-				}),
+				i(22790),	-- Ancient Lichen
 				i(108348, {	-- Ancient Lichen Petal
 					timeline = { ADDED_6_0_2 },
 					groups = {
@@ -1076,13 +1066,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				}),
 				i(22786, {	-- Dreaming Glory
 					description = "Found near edges and highly uneven terrain.",
-					maps_disp = {
-						BLADES_EDGE_MOUNTAINS,
-						NAGRAND,
-						NETHERSTORM,
-						SHADOWMOON_VALLEY,
-						TEROKKAR_FOREST,
-					},
 				}),
 				i(108345, {	-- Dreaming Glory Petal
 					timeline = { ADDED_6_0_2 },
@@ -1090,38 +1073,19 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						i(22786),	-- Dreaming Glory
 					},
 				}),
-				i(22795, {	-- Fel Blossom
-				}),
+				i(22795),	-- Fel Blossom
 				i(22794, {	-- Fel Lotus
 					description = "Can uncommonly be looted when gathering TBC herbs.",
 				}),
-				i(22785, {	-- Felweed
-					maps_disp = {
-						BLADES_EDGE_MOUNTAINS,
-						HELLFIRE_PENINSULA,
-						NAGRAND,
-						SHADOWMOON_VALLEY,
-						TEROKKAR_FOREST,
-						ZANGARMARSH,
-					},
-				}),
+				i(22785),	-- Felweed
 				i(108344, {	-- Felweed Stalk
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(22785),	-- Felweed
 					},
 				}),
-				i(22788, {	-- Flame Cap
-					maps_disp = {
-						COILFANG_RESERVOIR_SLAVE_PENS,
-						COILFANG_RESERVOIR_STEAMVAULT,
-						COILFANG_RESERVOIR_UNDERBOG,
-						ZANGARMARSH,
-					},
-				}),
-				i(22793, {	-- Mana Thistle
-					maps_disp = { ISLE_OF_QUELDANAS },
-				}),
+				i(22788),	-- Flame Cap
+				i(22793),	-- Mana Thistle
 				i(108351, {	-- Mana Thistle Leaf
 					timeline = { ADDED_6_0_2 },
 					groups = {
@@ -1131,9 +1095,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				i(35229, {	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
 					timeline = { ADDED_2_4_0 },
 				}),
-				i(22791, {	-- Netherbloom
-					maps_disp = { NETHERSTORM },
-				}),
+				i(22791),	-- Netherbloom
 				i(108349, {	-- Netherbloom Leaf
 					timeline = { ADDED_6_0_2 },
 					groups = {
@@ -1151,7 +1113,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						{ 62.7, 19.5, HELLFIRE_PENINSULA },	-- Throne of Kil'jaeden
 					},
 					description = "Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",
-					maps_disp = SHADOWMOON_VALLEY,
 					_allowObjectProvider = true,
 				}),
 				i(108350, {	-- Nightmare Vine Stem
@@ -1160,9 +1121,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						i(22792),	-- Nightmare Vine
 					},
 				}),
-				i(22787, {	-- Ragveil
-					maps_disp = ZANGARMARSH,
-				}),
+				i(22787),	-- Ragveil
 				i(108346, {	-- Ragveil Cap
 					timeline = { ADDED_6_0_2 },
 					groups = {
@@ -1177,7 +1136,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						{ 62.7, 19.5, HELLFIRE_PENINSULA },	-- Throne of Kil'jaeden
 					},
 					description = "Found near the base of trees.",
-					maps_disp = TEROKKAR_FOREST,
 					_allowObjectProvider = true,
 				}),
 				i(108347, {	-- Terocone Leaf
@@ -1186,9 +1144,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						i(22789),	-- Terocone
 					},
 				}),
-				i(24401, {	-- Unidentified Plant Parts (Quest Item for Zangarmarsh q(9802) and q(9784))
-					maps_disp = ZANGARMARSH,
-				}),
+				i(24401),	-- Unidentified Plant Parts (Quest Item for Zangarmarsh q(9802) and q(9784))
 			}),
 		},
 	}),
@@ -1921,74 +1877,28 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 		timeline = { ADDED_2_0_5 },
 		groups = {
 			header(HEADERS.Spell, 2575, {	-- Mining
-				i(23425, {	-- Adamantite Ore
-					maps_disp = {
-						BLADES_EDGE_MOUNTAINS,
-						ISLE_OF_QUELDANAS,
-						NAGRAND,
-						NETHERSTORM,
-						SHADOWMOON_VALLEY,
-						TEROKKAR_FOREST,
-						ZANGARMARSH,
-					},
-				}),
+				i(23425),	-- Adamantite Ore
 				i(108302, {	-- Adamantite Ore Nugget
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(23425),	-- Adamantite Ore
 					}
 				}),
-				i(23427, {	-- Eternium Ore
-					maps_disp = {
-						BLADES_EDGE_MOUNTAINS,
-						ISLE_OF_QUELDANAS,
-						NAGRAND,
-						NETHERSTORM,
-						SHADOWMOON_VALLEY,
-						TEROKKAR_FOREST,
-						ZANGARMARSH,
-					},
-				}),
+				i(23427),	-- Eternium Ore
 				i(108303, {	-- Eternium Ore Nugget
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(23427),	-- Eternium Ore
 					}
 				}),
-				i(23424, {	-- Fel Iron Ore
-					maps_disp = {
-						BLADES_EDGE_MOUNTAINS,
-						HELLFIRE_PENINSULA,
-						NAGRAND,
-						NETHERSTORM,
-						SHADOWMOON_VALLEY,
-						TEROKKAR_FOREST,
-						ZANGARMARSH,
-					},
-				}),
+				i(23424),	-- Fel Iron Ore
 				i(108301, {	-- Fel Iron Ore Nugget
 					timeline = { ADDED_6_0_2 },
 					groups = {
 						i(23424),	-- Fel Iron Ore
 					}
 				}),
-				i(23426, {	-- Khorium Ore
-					maps_disp = {
-						AUCHINDOUN_AUCHENAI_CRYPTS,
-						AUCHINDOUN_MANA_TOMBS,
-						AUCHINDOUN_SETHEKK_HALLS,
-						AUCHINDOUN_SHADOW_LABYRINTH,
-						BLADES_EDGE_MOUNTAINS,
-						COILFANG_RESERVOIR_SLAVE_PENS,
-						COILFANG_RESERVOIR_STEAMVAULT,
-						COILFANG_RESERVOIR_UNDERBOG,
-						ISLE_OF_QUELDANAS,
-						NAGRAND,
-						NETHERSTORM,
-						SHADOWMOON_VALLEY,
-						TEROKKAR_FOREST,
-					},
-				}),
+				i(23426),	-- Khorium Ore
 				i(108304, {	-- Khorium Ore Nugget
 					timeline = { ADDED_6_0_2 },
 					groups = {
