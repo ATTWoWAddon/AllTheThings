@@ -526,7 +526,7 @@ o(1622,{learnedAt=100,maps={1413,1417,1421,1424,1431,1432,1433,1436,1437,1439,14
 o(3730,{learnedAt=100,maps={1413},requireSkill=182,sym={{"select","itemID",2453,249399,5056}}}),
 o(2044,{learnedAt=195,maps={1424},requireSkill=182,sym={{"select","itemID",3819,249424,268417}}}),
 o(176584,{learnedAt=270,maps={1422,1423,1428,1447,1449,1451},requireSkill=182,sym={{"select","itemID",13463,249274,268418}}}),
-o(176693,{learnedAt=270,maps={1448},requireSkill=182,sym={{"select","itemID",13463}}}),
+o(176639,{learnedAt=270,maps={1448},requireSkill=182,sym={{"select","itemID",13463,11514}}}),
 o(1619,{learnedAt=15,maps={1411,1412,1413,1420,1421,1426,1429,1432,1433,1436,1438,1439,2521},requireSkill=182,sym={{"select","itemID",2449,249399,268415}}}),
 o(3726,{learnedAt=15,maps={1413},requireSkill=182,sym={{"select","itemID",2449,5056,249399}}}),
 o(2042,{learnedAt=160,maps={1417,1418,1424,1425,1434,1435,1445},requireSkill=182,sym={{"select","itemID",3818,249424,268417}}}),

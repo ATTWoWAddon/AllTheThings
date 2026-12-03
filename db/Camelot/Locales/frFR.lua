@@ -1941,6 +1941,7 @@ localize(ObjectNames, {
 	[176636] = "Soleillette",
 	[176637] = "Gromsang",
 	[176638] = "Sansam doré",
+	[176639] = "Feuillerêve",
 	[176640] = "Sauge-argent des montagnes",
 	[176641] = "Fleur de peste",
 	[176642] = "Larmes d'Arthas",

@@ -1870,6 +1870,7 @@ localize(ObjectNames, {
 	[176636] = "Ervassol",
 	[176637] = "Sangue-de-Grom",
 	[176638] = "Sonsona-dourada",
+	[176639] = "Folha-de-sonho",
 	[176640] = "Sálvia-prata-da-montanha",
 	[176641] = "Pragônia",
 	[176642] = "Lágrimas-de-arthas",

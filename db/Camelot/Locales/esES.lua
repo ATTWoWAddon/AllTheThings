@@ -2026,6 +2026,7 @@ localize(ObjectNames, {
 	[176636] = "Solea",
 	[176637] = "Gromsanguina",
 	[176638] = "Sansam dorado",
+	[176639] = "Hojasueño",
 	[176640] = "Salviargenta de montaña",
 	[176641] = "Flor de peste",
 	[176642] = "Lágrimas de Arthas",

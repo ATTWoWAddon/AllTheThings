@@ -1937,6 +1937,7 @@ localize(ObjectNames, {
 	[176636] = "Sonnengras",
 	[176637] = "Gromsblut",
 	[176638] = "Goldener Sansam",
+	[176639] = "Traumblatt",
 	[176640] = "Bergsilbersalbei",
 	[176641] = "Pestblüte",
 	[176642] = "Arthas' Tränen",

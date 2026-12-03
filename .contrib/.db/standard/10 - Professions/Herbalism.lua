@@ -274,15 +274,16 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					-- #endif
 				}),
 			}),
-			o(176693, {	-- Dreamfoil (Felwood)
+			o(176639, {	-- Dreamfoil (Felwood)
 				-- #if BEFORE 6.0.0
 				learnedAt = 270,
 				-- #endif
 				maps = { FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				-- #if BEFORE CATA
-				sym = gather(13463),	-- Dreamfoil
-				-- #endif
+				sym = gather(
+					13463,	-- Dreamfoil
+					11514	-- Fel Creep
+				),
 			}),
 			o(1619, {	-- Earthroot
 				-- #if BEFORE 6.0.0

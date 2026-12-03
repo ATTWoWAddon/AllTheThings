@@ -118,9 +118,13 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				234012	-- Hive Thistle
 			),
 		}),
-		o(176693, {	-- Dreamfoil (Felwood)
+		o(176639, {	-- Dreamfoil (Felwood)
 			learnedAt = 270,
 			maps = { FELWOOD },
+			sym = gather(
+				13463,	-- Dreamfoil
+				11514	-- Fel Creep
+			),
 		}),
 		o(1619, {	-- Earthroot
 			learnedAt = 15,
