@@ -68,7 +68,7 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				sourceQuest = 93601,	-- Passing the Blame
 				qg = 253527,	-- Kog'thug the Brave <Nomadic Bristleback Chief>
 				coord = { 72.6, 31.4, MAP.SHENDRALAS },
-				maps = { MAP.THE_BARRENS },
+				maps = { MAP.THE_BARRENS, MAP.RAZORFEN_DOWNS },
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/1 Virulent Blood of Agamaggan
