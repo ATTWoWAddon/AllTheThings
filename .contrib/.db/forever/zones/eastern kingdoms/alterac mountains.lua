@@ -277,6 +277,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				classes = { ROGUE },
 				lvl = 24,
 			}),
+			q(99195, {	-- Additional Runecloth [A]
+				-- TODO: sourceQuest (likely 99194 A Donation of Runecloth, like 99200 for the Horde) and the Runecloth cost.
+				qg = 276170,	-- Belanaa Windveil
+				coord = { 11.6, 57.8, MAP.ALTERAC_MOUNTAINS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = ALLIANCE_ONLY,
+				lvl = 50,
+			}),
 			q(522, {	-- Assassin's Contract
 				qs = 3668,	-- Assassin's Contract (QS!)
 				races = ALLIANCE_ONLY,

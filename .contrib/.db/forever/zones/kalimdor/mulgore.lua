@@ -482,6 +482,15 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				coord = { 38.6, 81.6, MAP.MULGORE },
 				races = HORDE_ONLY,
 			}),
+			q(99200, {	-- Additional Runecloth [H]
+				sourceQuest = 99199,	-- A Donation of Runecloth
+				qg = 276171,	-- Oura Stormspinner <Windshapers Cloth Quartermaster>
+				coord = { 34.2, 22.4, MAP.MULGORE },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				cost = {{ "i", 14047, 20 }},	-- Runecloth
+				races = HORDE_ONLY,
+				lvl = 50,
+			}),
 			q(97927, {	-- Camping 101: Alchemy [Mulgore]
 				sourceQuest = 96605,	-- The Great Outdoors [Mulgore]
 				altQuests = {
