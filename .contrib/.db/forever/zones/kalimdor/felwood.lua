@@ -123,7 +123,7 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 				},
 			}),
 			q(5202, {	-- A Strange Red Key
-				qi = 13140,	-- Blood Red Key
+				qs = 13140,	-- Blood Red Key (QS!)
 				crs = {
 					7118,	-- Jaedenar Darkweaver
 					7114,	-- Jaedenar Enforcer
@@ -588,7 +588,7 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 			}),
 			q(939, {	-- Flute of Xavaric
 				sourceQuest = 4906,	-- Further Corruption
-				qi = 11668,	-- Flute of Xavaric
+				qs = 11668,	-- Flute of Xavaric (QS!)
 				races = ALLIANCE_ONLY,
 				lvl = 49,
 				groups = {

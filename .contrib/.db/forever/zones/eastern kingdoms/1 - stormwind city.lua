@@ -1829,8 +1829,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 			}),
 			q(1642, {	-- The Tome of Divinity (3/10)
 				sourceQuest = 1641,	-- The Tome of Divinity (2/10)
-				qg = 6171,	-- Duthorian Rall
-				qi = 6775,	-- Tome of Divinity
+				qs = 6775,	-- Tome of Divinity (QS!)
 				coord = { 50.5, 47.5, MAP.STORMWIND_CITY },
 				races = { HUMAN },
 				classes = { PALADIN },
@@ -1953,8 +1952,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 					1794,	-- The Tome of Valor [Dwarf]
 					1793,	-- The Tome of Valor [Human]
 				},
-				qg = 6171,	-- Duthorian Rall
-				qi = 6776,	-- Tome of Valor
+				qs = 6776,	-- Tome of Valor (QS!)
 				coord = { 50.5, 47.5, MAP.STORMWIND_CITY },
 				races = ALLIANCE_PALADINS,
 				classes = { PALADIN },

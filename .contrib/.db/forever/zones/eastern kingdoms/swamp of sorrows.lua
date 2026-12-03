@@ -306,7 +306,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 			}),
 			q(87451, {	-- Memories of Rockard
 				-- TODO: Wowhead doesn't list the quest giver yet.
-				qi = 280390,	-- Carved Stone Trinket (PQI!)
+				qs = 280390,	-- Carved Stone Trinket (QS!)
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 45,
@@ -361,7 +361,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 				lvl = 30,
 			}),
 			q(1392, {	-- Noboru the Cudgel
-				qi = 6196,	-- Noboru's Cudgel
+				qs = 6196,	-- Noboru's Cudgel (QS!)
 				cr = 5477,	-- Noboru the Cudgel
 				lvl = 29,
 			}),

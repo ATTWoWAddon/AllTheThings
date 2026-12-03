@@ -586,7 +586,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 			}),
 			q(98471, {	-- Message from the Supreme Magister
 				-- TODO: Wowhead doesn't list the quest giver yet. Meet Elaadrin Evengale at the cliffs overlooking The Uplands.
-				qi = 281330,	-- Message from the Supreme Magister (PQI!)
+				qs = 281330,	-- Message from the Supreme Magister (QS!)
 				timeline = { TIMELINE.CREATED_1_60_1 },
 				races = { SKYBORNE_ALLIANCE },
 				lvl = 30,

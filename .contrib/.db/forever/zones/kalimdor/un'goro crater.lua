@@ -732,7 +732,7 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 				},
 			}),
 			q(3884, {	-- Williden's Journal
-				qi = 11116,	-- A Mangled Journal
+				qs = 11116,	-- A Mangled Journal (QS!)
 				lvl = 48,
 			}),
 		}),

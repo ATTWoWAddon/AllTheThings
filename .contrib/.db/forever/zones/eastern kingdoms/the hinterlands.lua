@@ -186,7 +186,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 			}),
 			q(485, {	-- Find OOX-09/HL!
 				description = "The item that starts this quest has a chance to drop from any killed creature in The Hinterlands.",
-				qi = 8704,	-- OOX-09/HL Distress Beacon
+				qs = 8704,	-- OOX-09/HL Distress Beacon (QS!)
 				lvl = 43,
 			}),
 			q(4297, {	-- Food for Baby

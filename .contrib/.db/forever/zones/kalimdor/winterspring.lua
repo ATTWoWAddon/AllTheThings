@@ -334,7 +334,7 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 			}),
 			q(4882, {	-- Guarding Secrets (1/2)
 				sourceQuest = 4741,	-- Wild Guardians (2/3)
-				qi = 12558,	-- Blue-feathered Necklace
+				qs = 12558,	-- Blue-feathered Necklace (QS!)
 				maps = { MAP.FELWOOD },
 				races = HORDE_ONLY,
 				lvl = 52,
@@ -638,7 +638,7 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 			},
 			q(5123, {	-- The Final Piece
 				sourceQuest = 5087,	-- Winterfall Runners
-				qi = 12842,	-- Crudely-written Log
+				qs = 12842,	-- Crudely-written Log (QS!)
 				coord = { 69.6, 38.2, MAP.WINTERSPRING },
 				cr = 10738,	-- High Chief Winterfall
 				lvl = 52,
@@ -801,7 +801,7 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				},
 			}),
 			q(5083, {	-- Winterfall Firewater
-				qi = 12771,	-- Empty Firewater Flask
+				qs = 12771,	-- Empty Firewater Flask (QS!)
 				lvl = 52,
 			}),
 			q(5201, {	-- Winterfall Intrusion

@@ -389,7 +389,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 			}),
 			q(351, {	-- Find OOX-17/TN!
 				description = "The item that starts this quest can be found as a zone drop in Tanaris or in Zul'Farrak.",
-				qi = 8623,	-- OOX-17/TN Distress Beacon
+				qs = 8623,	-- OOX-17/TN Distress Beacon (QS!)
 				lvl = 43,
 			}),
 			q(84138, {	-- Frosty Favors
