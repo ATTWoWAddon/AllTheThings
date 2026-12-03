@@ -1626,16 +1626,11 @@ root(ROOTS.Craftables, {
 				{
 					-- ____________________________________________
 					-- Ores
-					i(2770, {	-- Copper Ore
-					}),
-					i(11370, {	-- Dark Iron Ore
-					}),
-					i(2776, {	-- Gold Ore
-					}),
-					i(2772, {	-- Iron Ore
-					}),
-					i(3858, {	-- Mithril Ore
-					}),
+					i(2770),	-- Copper Ore
+					i(11370),	-- Dark Iron Ore
+					i(2776),	-- Gold Ore
+					i(2772),	-- Iron Ore
+					i(3858),	-- Mithril Ore
 					i(249391, {	-- Pyrite
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
@@ -1647,26 +1642,21 @@ root(ROOTS.Craftables, {
 							{ "o", 180215 },	-- Hakkari Thorium Vein
 						},
 					}),
-					i(2771, {	-- Tin Ore
-					}),
+					i(2771),	-- Tin Ore
 					i(7911, {	-- Truesilver Ore
 						description = "Truesilver Deposits is a rare spawn in place of Mithril Deposits and Thorium Veins.",
 					}),
 					-- ____________________________________________
 					-- Stones:
-					i(2836, {	-- Coarse Stone
-					}),
+					i(2836),	-- Coarse Stone
 					i(12365, {	-- Dense Stone
 						providers = {
 							{ "o", 180215 },	-- Hakkari Thorium Vein
 						},
 					}),
-					i(2838, {	-- Heavy Stone
-					}),
-					i(2835, {	-- Rough Stone
-					}),
-					i(7912, {	-- Solid Stone
-					}),
+					i(2838),	-- Heavy Stone
+					i(2835),	-- Rough Stone
+					i(7912),	-- Solid Stone
 					-- ____________________________________________
 					--
 					-- Not Ore --
@@ -1684,8 +1674,7 @@ root(ROOTS.Craftables, {
 					i(9262, {	-- Black Vitriol
 						description = "This gem is most reliably obtained from mining veins, although the droprate is 1%.",
 					}),
-					i(11382, {	-- Blood of the Mountain
-					}),
+					i(11382),	-- Blood of the Mountain
 					i(8150, {	-- Deeprock Salt
 						description = "Can drop from any highlevel earth elemental and construct creatures, and miners can get additional yield from mining the corpse.",
 					}),
@@ -1696,8 +1685,7 @@ root(ROOTS.Craftables, {
 				sharedData({
 					description = "This gem is most reliably obtained from mining veins, although the droprate is low.",
 				}, {
-					i(7909, {	-- Aquamarine
-					}),
+					i(7909),	-- Aquamarine
 					i(12800, {	-- Azerothian Diamond
 						providers = {
 							{ "o", 180215 },	-- Hakkari Thorium Vein
@@ -1708,35 +1696,28 @@ root(ROOTS.Craftables, {
 							{ "o", 180215 },	-- Hakkari Thorium Vein
 						},
 					}),
-					i(3864, {	-- Citrine
-					}),
+					i(3864),	-- Citrine
 					i(12364, {	-- Huge Emerald
 						providers = {
 							{ "o", 180215 },	-- Hakkari Thorium Vein
 						},
 					}),
-					i(1529, {	-- Jade
-					}),
+					i(1529),	-- Jade
 					i(12799, {	-- Large Opal
 						providers = {
 							{ "o", 180215 },	-- Hakkari Thorium Vein
 						},
 					}),
-					i(1705, {	-- Lesser Moonstone
-					}),
-					i(774, {	-- Malachite
-					}),
-					i(1206, {	-- Moss Agate
-					}),
-					i(1210, {	-- Shadowgem
-					}),
+					i(1705),	-- Lesser Moonstone
+					i(774),	-- Malachite
+					i(1206),	-- Moss Agate
+					i(1210),	-- Shadowgem
 					i(7910, {	-- Star Ruby
 						providers = {
 							{ "o", 180215 },	-- Hakkari Thorium Vein
 						},
 					}),
-					i(818, {	-- Tigerseye
-					}),
+					i(818),	-- Tigerseye
 				})
 			),
 		}),
