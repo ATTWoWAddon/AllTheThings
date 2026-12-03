@@ -173,6 +173,24 @@ instanceroot(2974, {	-- Blackmaw Hold
 			}),
 		}),
 		n(ZONE_DROPS, {
+			i(287030, {	-- Blackmaw Bindings
+				maps = { MAP.AZSHARA },
+				crs = {
+					247235,	-- Legashi Subjugator
+					247237,	-- Blackmaw Berserker
+					247248,	-- Legashi Summoner
+					250023,	-- Blackmaw Thrall
+					250027,	-- Blackmaw Headhunter
+					255347,	-- Legashi Slayer
+					255394,	-- Blackmaw Champion
+					258152,	-- Blackmaw Spearfisher
+					258329,	-- Bloated Grizzly
+					258508,	-- Blackmaw Shaman
+					258668,	-- Legashi Ritualist
+					280423,	-- Blackmaw Thrall
+					280427,	-- Legashi Satyr
+				},
+			}),
 			i(249695),	-- Fel-Tainted Flesh
 			i(252893, {	-- Pattern: Timbermaw Tunic (RECIPE!)
 				cr = 258516,	-- Blackmaw Druid
