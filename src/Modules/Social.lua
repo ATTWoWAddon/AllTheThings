@@ -280,12 +280,9 @@ SlashCmdList.ALLTHETHINGSYOU = function(cmd)
 		end
 	end
 end
-if app.IsClassic then
-	-- Yell is only supported in Classic Game Clients.
-	SLASH_ALLTHETHINGSYELL1 = "/attyell";
-	SlashCmdList.ALLTHETHINGSYELL = function(cmd)
-		C_ChatInfo.SendAddonMessage("ATTC", "?", "YELL");
-	end
+SLASH_ALLTHETHINGSYELL1 = "/attyell";
+SlashCmdList.ALLTHETHINGSYELL = function(cmd)
+	C_ChatInfo.SendAddonMessage("ATTC", "?", "YELL");
 end
 
 local lastProgressUpdateMessage;
