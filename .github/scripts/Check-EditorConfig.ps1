@@ -163,8 +163,8 @@ $groups = @{
 		Required = @('.codegraph/.gitignore')
 	}
 	'standard-addon' = @{
-		Pathspecs = @('.contrib/Standard.lua')
-		Required = @('.contrib/Standard.lua')
+		Pathspecs = @('.contrib/Standard.md')
+		Required = @('.contrib/Standard.md')
 	}
 	'raw-itemdb' = @{
 		Pathspecs = @(':(glob).contrib/.raw/ItemDB/*.lua', '.contrib/.raw/ItemDB/README.txt')

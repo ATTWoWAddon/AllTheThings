@@ -1,10 +1,20 @@
---[[
--- NEW FILE AND ROOT()
-At the start of a new file we always have 3 rows that explain which kind of "Module" (i.e. main category) it belongs to.
-Thereafter, the root() function follows with no space and will encapsulate most of the file.
-In the root() functions we use ROOTS constants followed by the next header and a bubbleDown for the main timeline(when this file first started to be used) of the file.
+# ATT database style guide
 
-Some examples
+Use these examples when adding a data file or writing a quest, rare NPC, or treasure entry.
+The templates use placeholders such as `questID`, `XX.X`, `YY.Y`, and `ADDED_TEMP`.
+Replace them with values for the record. The extended templates collect optional fields
+in one place. Choose the flags that apply to the entry.
+
+## Starting a data file
+
+Start with a three-line comment naming the module (the main category). Put `root()`
+on the next line and pass the matching `ROOTS` constant. The call encloses the
+category's data. Set `timeline` on the group where the content was introduced.
+Use `bubbleDown` when child entries should inherit a shared timeline.
+
+### Zones
+
+```lua
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -15,7 +25,11 @@ root(ROOTS.Zones, m(SHADOWLANDS, {
 		},
 	}),
 }))
+```
 
+### Dungeons and raids
+
+```lua
 -----------------------------------------------------
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
@@ -26,7 +40,11 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 		},
 	}),
 }))
+```
 
+### Expansion features
+
+```lua
 -------------------------------------------------------------------
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
@@ -37,8 +55,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 		},
 	}),
 }))
+```
 
-There could of course be an exception to this, and you could put the timeline on the next header like this.
+### Player versus player
+
+A season can have its own timeline under the expansion. This earlier example
+uses `header()`. The Cosmic season data now puts the timeline on
+`n(SEASON_COSMIC, ...)`. [Cosmic season data](.db/standard/08%20-%20PvP/09%20Shadowlands%20PvP%20Seasons/Shadowlands%20Season%203%20Cosmic.lua)
+
+```lua
 -----------------------------------------------
 --      P L A Y E R   V S   P L A Y E R      --
 -----------------------------------------------
@@ -48,15 +73,17 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.SL, {
 		groups = {
 		},
 	}),
-}));
+})));
+```
 
+## Quests
 
--------------------------------------------------------------------------------------------------------------------------------------------
--- q()
+### Braghe’s basic quest template
 
--- The Basic Standard Quest with no extra fields
+Use the prerequisite's ID in `sourceQuests` and the giver's NPC ID in `provider`.
+Rewards go in `groups`.
 
-Braghe:
+```lua
 q(questID, {	-- Quest Name
 	sourceQuests = { questID },	-- Quest Name
 	provider = { "n", npcID },	-- Npc Name
@@ -65,34 +92,47 @@ q(questID, {	-- Quest Name
 		i(itemID),	-- Item Name
 	},
 }),
+```
 
-Discussion Points
-1] The use of sourceQuest and sourceQuests.
-	using sourceQuest will only be able to take one quest and does not use brackets i.e. sourceQuest = questID,
-	using sourceQuests can use multiple quests and uses brackets sourceQuests = { questID },
+### Quest field choices
 
-	Braghe: I only use sourceQuests because I believe it's a lot easier to use just one field and the extra brackets don't matter. It's also easy to add multiple quests
-	sourceQuests = {
-		questID1,
-		questID2,
-	}, since this is the usual quest form it also looks uniform
+**Prerequisites.** `sourceQuest = questID` takes one ID. `sourceQuests = { questID }`
+takes a list. Braghe uses the list for a single prerequisite as well, so adding
+another quest only adds a row. He points out that `maps`, `altQuests`, `classes`,
+and `races` commonly use lists even for one entry.
 
-2] The use of qg and provider.
-	The field qg is used by some and it stands for questgiver and is usually in the form qg = npcID, but can be expanded to qgs = { npcID1, npcID2 }.
-	Others use provider = { "n", npcID } or for multiple
-	providers = {
-		{ "n", npcID1 },
-		{ "n", npcID2 },
-	}
+```lua
+sourceQuests = {
+	questID1,
+	questID2,
+},
+```
 
-	Braghe: Since parser converts providers with "n" to qg, we can just use providers since they are used anyway when the quest starts from an item or object. provider = { "i", itemID } or provider = { "o", objectID }
+**Quest givers.** Use `qg = npcID` for one quest giver or `qgs = { npcID1, npcID2 }`
+for several. Braghe prefers `provider` and `providers` because the same fields
+also describe quests started by an item (`{ "i", itemID }`) or an object
+(`{ "o", objectID }`). A single NPC is `provider = { "n", npcID }`. For several
+NPCs, use a list of typed pairs. The parser can merge eligible NPC providers
+into `qgs`. [Quest processing](src/Parser/Framework/Framework.Processing.cs)
 
-3] The use of coord and coords.
-	I don't think anyone uses coords for single coords....
+```lua
+providers = {
+	{ "n", npcID1 },
+	{ "n", npcID2 },
+},
+```
 
-Extended Quest
+**Coordinates.** The templates use `coord` for one location. Use `coords` to list
+several locations.
 
-Braghe:
+### Braghe’s extended quest template
+
+The `lockCriteria` line below is shorthand. For a quest blocked by completion
+of another quest, write `lockCriteria = { 1, "questID", otherQuestID }`. The
+first value is the number of conditions that must match, followed by condition
+types and their values. [Quest lock examples](.db/standard/00%20-%20DB/LockedQuestDB.lua)
+
+```lua
 q(questID, {	-- Quest Name
 	name = "Quest Name, if the name will NEVER load in game",
 	description = "Text",
@@ -121,33 +161,33 @@ q(questID, {	-- Quest Name
 		i(itemID),	-- Item Name
 	},
 }),
+```
 
-Crieve List
-qg/qgs/provider
-altQuests
-sourceQuest/sourceQuests
-coords
-timeline
-maps
-races
-classes
-isDaily/isYearly/repeatable/isBreadcrumb (they don't typically exist together on the same object)
-crs
-lvl
-f
-OnClick
-OnInit
-OnUpdate
-OnTooltip
-groups
+### Crieve’s quest field order
 
+1. `qg`, `qgs`, or `provider`
+2. `altQuests`
+3. `sourceQuest` or `sourceQuests`
+4. `coords`
+5. `timeline`
+6. `maps`
+7. `races`
+8. `classes`
+9. `isDaily`, `isYearly`, `repeatable`, or `isBreadcrumb` (these rarely occur together)
+10. `crs`
+11. `lvl`
+12. `f`
+13. `OnClick`
+14. `OnInit`
+15. `OnUpdate`
+16. `OnTooltip`
+17. `groups`
 
-Braghe: I don't think we ever use mapID (i.e. one map), altQuest (one altQuest), classID, raceID etc... so it's kinda weird to do it to sourceQuests.
+## Rare NPCs
 
+### Basic rare
 
--------------------------------------------------------------------------------------------------------------------------------------------
-Basic/Standard Rare
-
+```lua
 n(npcID, {	-- Name
 	description = "Text",
 	crs = { npcID },	-- Npc Name
@@ -158,8 +198,13 @@ n(npcID, {	-- Name
 		i(itemID),	-- Item Name
 	},
 }),
+```
 
-Example:
+**Helmix.** This historical example groups three NPC IDs under one rare. The
+Zereth Mortis data now uses `183748` as the main NPC and includes `184804` in
+`crs`. [Helmix in Zereth Mortis](.db/standard/02%20-%20Outdoor%20Zones/13%20Shadowlands/Zereth%20Mortis/Rares.lua)
+
+```lua
 n(184804, {	-- Helmix
 	description = "Will call out an emote\"The ground vibrates... something burrows beneath the surface!\" in the zone when spawned",
 	crs = {
@@ -175,10 +220,11 @@ n(184804, {	-- Helmix
 		i(190054),	-- Facet Sharpening Crossbow
 	},
 }),
+```
 
+### Extended rare
 
-Extended Rare
-
+```lua
 n(npcID, {	-- Name
 	description = "Text",
 	crs = { npcID },	-- Npc Name
@@ -196,8 +242,13 @@ n(npcID, {	-- Name
 		i(itemID),	-- Item Name
 	},
 }),
+```
 
-Example:
+**Morchok.** This example shows an item cost for summoning a rare. It records
+20 Restored Obsidian Keys. The Waking Shores entry now lists 10.
+[Morchok in the Waking Shores](.db/standard/02%20-%20Outdoor%20Zones/14%20Dragon%20Isles/The%20Waking%20Shores/Wrathion%20and%20Sabellian.lua)
+
+```lua
 n(187306, {	-- Morchok <Harbinger of Twilight>
 	description = "Restore 20 Obsidian Keys to Igys the Believer.",
 	coord = { 32.2, 51.9, THE_WAKING_SHORES },
@@ -208,10 +259,13 @@ n(187306, {	-- Morchok <Harbinger of Twilight>
 		i(200207),	-- Petrified Fungal Spores
 	},
 }),
+```
 
--------------------------------------------------------------------------------------------------------------------------------------------
-Basic/Standard Treasure
+## Treasures
 
+### Basic treasure
+
+```lua
 o(objectID, {	-- Object Name
 	description = "Text",
 	coord = { XX.X, YY.Y, MAPID_CONSTANT },
@@ -220,8 +274,12 @@ o(objectID, {	-- Object Name
 		i(itemID),	-- Item Name
 	},
 }),
+```
 
-Example:
+**Misty Treasure Chest.** The object has a location, a quest ID for tracking
+collection, and one item in `groups`. [Treasures in the Waking Shores](.db/standard/02%20-%20Outdoor%20Zones/14%20Dragon%20Isles/The%20Waking%20Shores/Treasures.lua)
+
+```lua
 o(375668, {	-- Misty Treasure Chest
 	description = "Stand on the Handhold sticking out of the waterfall and walk forward to find this treasure (it's very hidden behind the water).",
 	coord = { 58.6, 53.1, THE_WAKING_SHORES },
@@ -230,10 +288,11 @@ o(375668, {	-- Misty Treasure Chest
 		i(202194),	-- Misty Satchel
 	},
 }),
+```
 
+### Extended treasure
 
-Extended Treasure
-
+```lua
 o(objectID, {	-- Object Name
 	description = "Text",
 	crs = { npcID },	-- Npc Name
@@ -252,8 +311,13 @@ o(objectID, {	-- Object Name
 		i(itemID),	-- Item Name
 	},
 }),
+```
 
-Example:
+**Provis Cache.** The key is the cost of opening the cache. The item inside
+has its own quest ID. The Zereth Mortis data lists this object as *Locked
+Provis Cache*. [Zereth Mortis treasure chests](.db/standard/02%20-%20Outdoor%20Zones/13%20Shadowlands/Zereth%20Mortis/Treasure%20Chests.lua)
+
+```lua
 o(373568, {	-- Provis Cache
 	description = "Use Firim's Spare Forge-tap to gain 15xEphemera Strands(187728) to get Ephemera Orb(187787), not guaranteed.",
 	coord = { 42.0, 51.9, ZERETH_MORTIS },
@@ -265,5 +329,4 @@ o(373568, {	-- Provis Cache
 		}),
 	},
 }),
-
---]]
+```

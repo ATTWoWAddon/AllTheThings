@@ -400,7 +400,8 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-[/.contrib/Standard.lua]
+# The database style guide uses tabs in its Lua examples.
+[/.contrib/Standard.md]
 charset = utf-8
 end_of_line = lf
 indent_style = tab

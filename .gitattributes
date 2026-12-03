@@ -14,7 +14,6 @@
 /src/**/*.lua  text eol=lf
 /tests/*.lua     text eol=lf
 /locales/*.lua   text eol=lf
-/.contrib/Standard.lua text eol=lf
 # project config / tool config
 *.config    text eol=crlf
 # WOW addon filelist
@@ -144,6 +143,7 @@ docs export-ignore
 /setup.cfg text eol=lf
 
 # Documentation
+/.contrib/Standard.md text eol=lf
 /docs/deprecated-wow-api-audit.md text eol=lf
 /docs/objectdb.md text eol=lf
 
