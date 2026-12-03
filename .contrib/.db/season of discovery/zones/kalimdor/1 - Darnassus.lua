@@ -259,16 +259,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				races = ALLIANCE_ONLY,
 				lvl = 47,
 				groups = {
-					i(11022, {	-- Packet of Tharlendris Seeds
-						i(11020, {	-- Evergreen Pouch
-							cost = { { "i", 11018, 2 } },	-- 2x Un'Goro Soil
-							groups = {
-								i(11024, {	-- Evergreen Herb Casing
-									i(11040),	-- Morrowgrain
-								}),
-							},
-						}),
-					}),
+					i(11022),	-- Packet of Tharlendris Seeds
 				},
 			}),
 			q(3785, {	-- Morrowgrain Research (2/2)

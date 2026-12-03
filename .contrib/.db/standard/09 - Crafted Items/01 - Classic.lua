@@ -2406,20 +2406,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				}),
 				i(8153),	-- Wildvine
 			}),
-			filter(MISC, {
-				i(11020, {	-- Evergreen Pouch
-					timeline = { REMOVED_4_0_3 },
-					cost = {
-						{ "i", 11018, 2 },	-- Un'Goro Soil
-						{ "i", 11022, 1 },	-- Packet of Tharlendris Seeds
-					},
-					groups = {
-						i(11024, {	-- Evergreen Herb Casing
-							i(11040),	-- Morrowgrain
-						}),
-					},
-				}),
-			}),
 		},
 	}),
 	-- #if AFTER WRATH
