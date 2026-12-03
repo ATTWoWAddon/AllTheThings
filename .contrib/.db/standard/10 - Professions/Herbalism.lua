@@ -1756,8 +1756,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			}),
 			o(237396, {	-- Fireweed
 				sym = gather(
-					116053,	-- Draenic Seeds
 					109125,	-- Fireweed
+					116053,	-- Draenic Seeds
 					109625	-- Broken Fireweed Stem
 				),
 			}),
@@ -1797,8 +1797,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			}),
 			o(237398, {	-- Frostweed
 				sym = gather(
-					116053,	-- Draenic Seeds
 					109124,	-- Frostweed
+					116053,	-- Draenic Seeds
 					109624	-- Broken Frostweed Stem
 				),
 			}),
@@ -1825,8 +1825,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			}),
 			o(237402, {	-- Gorgrond Flytrap
 				sym = gather(
-					116053,	-- Draenic Seeds
 					109126,	-- Gorgrond Flytrap
+					116053,	-- Draenic Seeds
 					109626	-- Gorgrond Flytrap Ichor
 				),
 			}),
@@ -1837,8 +1837,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.TALADOR,
 				},
 				sym = gather(
-					116053,	-- Draenic Seeds
 					109128,	-- Nagrand Arrowbloom
+					116053,	-- Draenic Seeds
 					109628	-- Nagrand Arrowbloom Petal
 				),
 			}),
@@ -1854,8 +1854,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			}),
 			o(237406, {	-- Nagrand Arrowbloom
 				sym = gather(
-					116053,	-- Draenic Seeds
 					109128,	-- Nagrand Arrowbloom
+					116053,	-- Draenic Seeds
 					109628	-- Nagrand Arrowbloom Petal
 				),
 			}),
@@ -1883,8 +1883,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			}),
 			o(237404, {	-- Starflower
 				sym = gather(
-					116053,	-- Draenic Seeds
 					109127,	-- Starflower
+					116053,	-- Draenic Seeds
 					109627	-- Starflower Petal
 				),
 			}),
@@ -2021,9 +2021,9 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				timeline = { ADDED_7_3_0 },
 				sym = gather(
 					151565,	-- Astral Glory
+					153045,	-- Fel Lasher (PET!)
 					151856,	-- Withered Astral Glory
 					151857,	-- Adolescent Astral Glory
-					153045,	-- Fel Lasher (PET!)
 					151858	-- Astral Glory Root Cluster
 				),
 			}),
@@ -2046,9 +2046,9 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				timeline = { ADDED_7_3_0 },
 				sym = gather(
 					151565,	-- Astral Glory
+					153045,	-- Fel Lasher (PET!)
 					151856,	-- Withered Astral Glory
-					151857,	-- Adolescent Astral Glory
-					153045	-- Fel Lasher (PET!)
+					151857	-- Adolescent Astral Glory
 				),
 			}),
 			o(244786, {	-- Felwort
@@ -3797,8 +3797,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			o(375246, {	-- Decayed Bubble Poppy
 				maps = { MAP.THE_AZURE_SPAN },
 				sym = gather(
-					190330,	-- Rousing Decay
 					191468,	-- Bubble Poppy++
+					190330,	-- Rousing Decay
 					197755,	-- Lava Beetle
 					191467,	-- Bubble Poppy+
 					191469,	-- Bubble Poppy+++
@@ -3817,8 +3817,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THALDRASZUS,
 				},
 				sym = gather(
-					190330,	-- Rousing Decay
 					191461,	-- Hochenblume++
+					190330,	-- Rousing Decay
 					197755,	-- Lava Beetle
 					191460,	-- Hochenblume+
 					191462,	-- Hochenblume+++
@@ -3837,8 +3837,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THE_AZURE_SPAN,
 				},
 				sym = gather(
-					190330,	-- Rousing Decay
 					191465,	-- Saxifrage++
+					190330,	-- Rousing Decay
 					197755,	-- Lava Beetle
 					191464,	-- Saxifrage+
 					191466,	-- Saxifrage+++
@@ -3851,8 +3851,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			o(381198, {	-- Decayed Writhebark
 				maps = { MAP.THE_AZURE_SPAN },
 				sym = gather(
-					190330,	-- Rousing Decay
 					191471,	-- Writhebark++
+					190330,	-- Rousing Decay
 					191470,	-- Writhebark+
 					197755,	-- Lava Beetle
 					191472,	-- Writhebark+++
@@ -4576,8 +4576,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THALDRASZUS,
 				},
 				sym = gather(
-					190330,	-- Rousing Decay
 					191468,	-- Bubble Poppy++
+					190330,	-- Rousing Decay
 					191469,	-- Bubble Poppy+++
 					197755,	-- Lava Beetle
 					200677,	-- Dreambloom Petal
@@ -4598,8 +4598,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THALDRASZUS,
 				},
 				sym = gather(
-					190330,	-- Rousing Decay
 					191461,	-- Hochenblume++
+					190330,	-- Rousing Decay
 					191462,	-- Hochenblume+++
 					197755,	-- Lava Beetle
 					200677,	-- Dreambloom Petal
@@ -4620,8 +4620,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THALDRASZUS,
 				},
 				sym = gather(
-					190330,	-- Rousing Decay
 					191465,	-- Saxifrage++
+					190330,	-- Rousing Decay
 					191466,	-- Saxifrage+++
 					197755,	-- Lava Beetle
 					200677,	-- Dreambloom Petal
@@ -4641,8 +4641,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THALDRASZUS,
 				},
 				sym = gather(
-					190330,	-- Rousing Decay
 					191471,	-- Writhebark++
+					190330,	-- Rousing Decay
 					191472,	-- Writhebark+++
 					197755,	-- Lava Beetle
 					200677,	-- Dreambloom Petal
@@ -5131,8 +5131,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THE_RINGING_DEEPS,
 				},
 				sym = gather(
-					213611,	-- Writhing Sample
 					210799,	-- Luredrop+
+					213611,	-- Writhing Sample
 					210800,	-- Luredrop++
 					210801,	-- Luredrop+++
 					224264,	-- Deepgrove Petal
@@ -5151,8 +5151,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.UNDERMINE,
 				},
 				sym = gather(
-					213611,	-- Writhing Sample
 					210796,	-- Mycobloom+
+					213611,	-- Writhing Sample
 					210797,	-- Mycobloom++
 					210798,	-- Mycobloom+++
 					224264,	-- Deepgrove Petal
@@ -5169,8 +5169,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.HALLOWFALL,
 				},
 				sym = gather(
-					213611,	-- Writhing Sample
 					210802,	-- Orbinid+
+					213611,	-- Writhing Sample
 					210803,	-- Orbinid++
 					210804,	-- Orbinid+++
 					224264,	-- Deepgrove Petal
@@ -5448,8 +5448,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THE_PROSCENIUM,
 				},
 				sym = gather(
-					213610,	-- Crystalline Powder
 					210808,	-- Arathor's Spear+
+					213610,	-- Crystalline Powder
 					210809,	-- Arathor's Spear++
 					210810,	-- Arathor's Spear+++
 					224264,	-- Deepgrove Petal
@@ -5466,8 +5466,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THE_RINGING_DEEPS,
 				},
 				sym = gather(
-					213610,	-- Crystalline Powder
 					210805,	-- Blessing Blossom+
+					213610,	-- Crystalline Powder
 					210806,	-- Blessing Blossom++
 					210807,	-- Blessing Blossom+++
 					224264,	-- Deepgrove Petal
@@ -5493,8 +5493,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THE_WATERWORKS,
 				},
 				sym = gather(
-					213610,	-- Crystalline Powder
 					210799,	-- Luredrop+
+					213610,	-- Crystalline Powder
 					210800,	-- Luredrop++
 					210801,	-- Luredrop+++
 					224264,	-- Deepgrove Petal
@@ -5523,8 +5523,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.MYCOMANCER_CAVERN,
 				},
 				sym = gather(
-					213610,	-- Crystalline Powder
 					210796,	-- Mycobloom+
+					213610,	-- Crystalline Powder
 					210797,	-- Mycobloom++
 					210798,	-- Mycobloom+++
 					224264,	-- Deepgrove Petal
@@ -5550,8 +5550,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THE_WATERWORKS,
 				},
 				sym = gather(
-					213610,	-- Crystalline Powder
 					210802,	-- Orbinid+
+					213610,	-- Crystalline Powder
 					210803,	-- Orbinid++
 					210804,	-- Orbinid+++
 					224264,	-- Deepgrove Petal
@@ -5569,8 +5569,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THE_PROSCENIUM,
 				},
 				sym = gather(
-					213613,	-- Leyline Residue
 					210808,	-- Arathor's Spear+
+					213613,	-- Leyline Residue
 					210809,	-- Arathor's Spear++
 					210810,	-- Arathor's Spear+++
 					224264,	-- Deepgrove Petal
@@ -5586,8 +5586,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.HALLOWFALL,
 				},
 				sym = gather(
-					213613,	-- Leyline Residue
 					210805,	-- Blessing Blossom+
+					213613,	-- Leyline Residue
 					210806,	-- Blessing Blossom++
 					210807,	-- Blessing Blossom+++
 					224264,	-- Deepgrove Petal
@@ -5600,8 +5600,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			o(454079, {	-- Irradiated Blessing Blossom
 				maps = { MAP.THE_RINGING_DEEPS },
 				sym = gather(
-					213613,	-- Leyline Residue
 					210805,	-- Blessing Blossom+
+					213613,	-- Leyline Residue
 					210806,	-- Blessing Blossom++
 					210807,	-- Blessing Blossom+++
 					224264,	-- Deepgrove Petal
@@ -5614,8 +5614,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			o(454084, {	-- Irradiated Blessing Blossom
 				maps = { MAP.HALLOWFALL },
 				sym = gather(
-					213613,	-- Leyline Residue
 					210805,	-- Blessing Blossom+
+					213613,	-- Leyline Residue
 					210806,	-- Blessing Blossom++
 					210807,	-- Blessing Blossom+++
 					214597,	-- Irradiated Verdant Seed
@@ -5634,8 +5634,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.HALLOWFALL,
 				},
 				sym = gather(
-					213613,	-- Leyline Residue
 					210799,	-- Luredrop+
+					213613,	-- Leyline Residue
 					210800,	-- Luredrop++
 					210801,	-- Luredrop+++
 					224264,	-- Deepgrove Petal
@@ -5648,8 +5648,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			o(454008, {	-- Irradiated Luredrop
 				maps = { MAP.HALLOWFALL },
 				sym = gather(
-					213613,	-- Leyline Residue
 					210799,	-- Luredrop+
+					213613,	-- Leyline Residue
 					210800,	-- Luredrop++
 					210801,	-- Luredrop+++
 					224264,	-- Deepgrove Petal
@@ -5662,8 +5662,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			o(454053, {	-- Irradiated Luredrop
 				maps = { MAP.AZJ_KAHET },
 				sym = gather(
-					213613,	-- Leyline Residue
 					210799,	-- Luredrop+
+					213613,	-- Leyline Residue
 					210800,	-- Luredrop++
 					210801,	-- Luredrop+++
 					224264,	-- Deepgrove Petal
@@ -5682,8 +5682,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THE_PROSCENIUM,
 				},
 				sym = gather(
-					213613,	-- Leyline Residue
 					210796,	-- Mycobloom+
+					213613,	-- Leyline Residue
 					210797,	-- Mycobloom++
 					210798,	-- Mycobloom+++
 					224264,	-- Deepgrove Petal
@@ -5699,8 +5699,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.EXCAVATION_SITE_9,
 				},
 				sym = gather(
-					213613,	-- Leyline Residue
 					210796,	-- Mycobloom+
+					213613,	-- Leyline Residue
 					210797,	-- Mycobloom++
 					210798,	-- Mycobloom+++
 					224264,	-- Deepgrove Petal
@@ -5713,8 +5713,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			o(454069, {	-- Irradiated Mycobloom
 				maps = { MAP.HALLOWFALL },
 				sym = gather(
-					213613,	-- Leyline Residue
 					210796,	-- Mycobloom+
+					213613,	-- Leyline Residue
 					210797,	-- Mycobloom++
 					210798,	-- Mycobloom+++
 					224264,	-- Deepgrove Petal
@@ -5727,8 +5727,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			o(454074, {	-- Irradiated Mycobloom
 				maps = { MAP.AZJ_KAHET },
 				sym = gather(
-					213613,	-- Leyline Residue
 					210796,	-- Mycobloom+
+					213613,	-- Leyline Residue
 					210797,	-- Mycobloom++
 					210798,	-- Mycobloom+++
 					224264,	-- Deepgrove Petal
@@ -5749,8 +5749,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.EXCAVATION_SITE_9,
 				},
 				sym = gather(
-					213613,	-- Leyline Residue
 					210802,	-- Orbinid+
+					213613,	-- Leyline Residue
 					210803,	-- Orbinid++
 					210804,	-- Orbinid+++
 					224264,	-- Deepgrove Petal
@@ -6338,8 +6338,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THE_RINGING_DEEPS,
 				},
 				sym = gather(
-					213612,	-- Viridescent Spores
 					210808,	-- Arathor's Spear+
+					213612,	-- Viridescent Spores
 					210809,	-- Arathor's Spear++
 					210810,	-- Arathor's Spear+++
 					213197,	-- Null Lotus
@@ -6352,8 +6352,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			o(423364, {	-- Sporefused Blessing Blossom
 				maps = { MAP.HALLOWFALL },
 				sym = gather(
-					213612,	-- Viridescent Spores
 					210805,	-- Blessing Blossom+
+					213612,	-- Viridescent Spores
 					210806,	-- Blessing Blossom++
 					210807,	-- Blessing Blossom+++
 					214595,	-- Sporefused Verdant Seed
@@ -6366,8 +6366,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			o(454077, {	-- Sporefused Blessing Blossom
 				maps = { MAP.THE_RINGING_DEEPS },
 				sym = gather(
-					213612,	-- Viridescent Spores
 					210805,	-- Blessing Blossom+
+					213612,	-- Viridescent Spores
 					210806,	-- Blessing Blossom++
 					210807,	-- Blessing Blossom+++
 					224264,	-- Deepgrove Petal
@@ -6380,8 +6380,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			o(454082, {	-- Sporefused Blessing Blossom
 				maps = { MAP.HALLOWFALL },
 				sym = gather(
-					213612,	-- Viridescent Spores
 					210805,	-- Blessing Blossom+
+					213612,	-- Viridescent Spores
 					210806,	-- Blessing Blossom++
 					210807,	-- Blessing Blossom+++
 					224264,	-- Deepgrove Petal
@@ -6406,8 +6406,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.TAK_RETHAN_ABYSS,
 				},
 				sym = gather(
-					213612,	-- Viridescent Spores
 					210799,	-- Luredrop+
+					213612,	-- Viridescent Spores
 					210800,	-- Luredrop++
 					210801,	-- Luredrop+++
 					224264,	-- Deepgrove Petal
@@ -6420,8 +6420,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			o(454006, {	-- Sporefused Luredrop
 				maps = { MAP.HALLOWFALL },
 				sym = gather(
-					213612,	-- Viridescent Spores
 					210799,	-- Luredrop+
+					213612,	-- Viridescent Spores
 					210800,	-- Luredrop++
 					210801,	-- Luredrop+++
 					224264,	-- Deepgrove Petal
@@ -6437,8 +6437,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.HALLOWFALL,
 				},
 				sym = gather(
-					213612,	-- Viridescent Spores
 					210799,	-- Luredrop+
+					213612,	-- Viridescent Spores
 					210800,	-- Luredrop++
 					210801,	-- Luredrop+++
 					224264,	-- Deepgrove Petal
@@ -6462,8 +6462,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THE_WATERWORKS,
 				},
 				sym = gather(
-					213612,	-- Viridescent Spores
 					210796,	-- Mycobloom+
+					213612,	-- Viridescent Spores
 					210797,	-- Mycobloom++
 					210798,	-- Mycobloom+++
 					224264,	-- Deepgrove Petal
@@ -6480,8 +6480,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.SIDESTREET_SLUICE,
 				},
 				sym = gather(
-					213612,	-- Viridescent Spores
 					210796,	-- Mycobloom+
+					213612,	-- Viridescent Spores
 					210797,	-- Mycobloom++
 					210798,	-- Mycobloom+++
 					224264,	-- Deepgrove Petal
@@ -6494,8 +6494,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			o(454067, {	-- Sporefused Mycobloom
 				maps = { MAP.HALLOWFALL },
 				sym = gather(
-					213612,	-- Viridescent Spores
 					210796,	-- Mycobloom+
+					213612,	-- Viridescent Spores
 					210797,	-- Mycobloom++
 					210798,	-- Mycobloom+++
 					224264,	-- Deepgrove Petal
@@ -6512,8 +6512,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.HALLOWFALL,
 				},
 				sym = gather(
-					213612,	-- Viridescent Spores
 					210796,	-- Mycobloom+
+					213612,	-- Viridescent Spores
 					210797,	-- Mycobloom++
 					210798,	-- Mycobloom+++
 					224264,	-- Deepgrove Petal
@@ -6538,8 +6538,8 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					MAP.THE_WATERWORKS,
 				},
 				sym = gather(
-					213612,	-- Viridescent Spores
 					210802,	-- Orbinid+
+					213612,	-- Viridescent Spores
 					210803,	-- Orbinid++
 					210804,	-- Orbinid+++
 					224264,	-- Deepgrove Petal

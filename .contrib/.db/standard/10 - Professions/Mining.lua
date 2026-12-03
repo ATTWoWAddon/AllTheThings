@@ -1012,8 +1012,8 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 					-- #endif
 				},
 				sym = gather({
-					22573,	-- Mote of Earth
 					23426,	-- Khorium Ore
+					22573,	-- Mote of Earth
 					22574,	-- Mote of Fire
 					23427,	-- Eternium Ore
 					23079,	-- Deep Peridot
@@ -1706,16 +1706,16 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			}),
 			o(237359, {	-- Blackrock Deposit
 				sym = gather(
-					115508,	-- Draenic Stone
 					109118,	-- Blackrock Ore
+					115508,	-- Draenic Stone
 					109992	-- Blackrock Fragment
 				),
 			}),
 			o(243313, {	-- Blackrock Deposit
 				maps = { MAP.TANAAN_JUNGLE },
 				sym = gather(
-					115508,	-- Draenic Stone
 					109118,	-- Blackrock Ore
+					115508,	-- Draenic Stone
 					109992	-- Blackrock Fragment
 				),
 			}),
@@ -1751,16 +1751,16 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			}),
 			o(237360, {	-- Rich Blackrock Deposit
 				sym = gather(
-					115508,	-- Draenic Stone
 					109118,	-- Blackrock Ore
+					115508,	-- Draenic Stone
 					109992	-- Blackrock Fragment
 				),
 			}),
 			o(243312, {	-- Rich Blackrock Deposit
 				maps = { MAP.TANAAN_JUNGLE },
 				sym = gather(
-					115508,	-- Draenic Stone
 					109118,	-- Blackrock Ore
+					115508,	-- Draenic Stone
 					109992	-- Blackrock Fragment
 				),
 			}),
@@ -5244,8 +5244,8 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 					MAP.SKITTERING_BREACH,
 				},
 				sym = gather(
-					213610,	-- Crystalline Powder
 					210933,	-- Aqirite+
+					213610,	-- Crystalline Powder
 					210934,	-- Aqirite++
 					210935,	-- Aqirite+++
 					224583,	-- Slab of Slate
@@ -5276,8 +5276,8 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 					MAP.DORNOGAL,
 				},
 				sym = gather(
-					213610,	-- Crystalline Powder
 					210930,	-- Bismuth+
+					213610,	-- Crystalline Powder
 					210931,	-- Bismuth++
 					210932,	-- Bismuth+++
 					224583,	-- Slab of Slate
@@ -5306,8 +5306,8 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 					MAP.DORNOGAL,
 				},
 				sym = gather(
-					213610,	-- Crystalline Powder
 					210936,	-- Ironclaw Ore+
+					213610,	-- Crystalline Powder
 					210937,	-- Ironclaw Ore++
 					210938,	-- Ironclaw Ore+++
 					224583,	-- Slab of Slate
@@ -5712,8 +5712,8 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 					MAP.SKITTERING_BREACH,
 				},
 				sym = gather(
-					213611,	-- Writhing Sample
 					210933,	-- Aqirite+
+					213611,	-- Writhing Sample
 					210934,	-- Aqirite++
 					210935,	-- Aqirite+++
 					224583,	-- Slab of Slate
@@ -5735,8 +5735,8 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 					MAP.TAK_RETHAN_ABYSS,
 				},
 				sym = gather(
-					213611,	-- Writhing Sample
 					210930,	-- Bismuth+
+					213611,	-- Writhing Sample
 					210931,	-- Bismuth++
 					210932,	-- Bismuth+++
 					224583,	-- Slab of Slate
@@ -5753,8 +5753,8 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 					MAP.TAK_RETHAN_ABYSS,
 				},
 				sym = gather(
-					213611,	-- Writhing Sample
 					210936,	-- Ironclaw Ore+
+					213611,	-- Writhing Sample
 					210937,	-- Ironclaw Ore++
 					210938,	-- Ironclaw Ore+++
 					224583,	-- Slab of Slate
