@@ -975,27 +975,24 @@ fieldConverters.symselector = function(group, value)
 end
 -- Reverse lookup for symselector: caches each group whose sym selects a given symselector under 'symselectorRef',
 -- so the groups which pull in a shared header (e.g. vendors selecting a vendor armor set) can be listed for it.
--- A sym which is exactly one 'select' does the same for any ID type, under '<field>Ref' (e.g. a gathering node
--- selecting its herbs by itemID is cached under 'itemIDRef' for each herb). Any further command could change what
--- is selected, so only a lone 'select' counts.
+-- A 'gather' command (a 'select' from the gather() shortcut on gathering nodes) does the same for any ID type, under
+-- '<field>Ref' (e.g. a herb node gathering its herbs by itemID is cached under 'itemIDRef' for each herb). Syms which
+-- 'select' Things are not Sources of them, so only 'gather' counts.
 -- Referenced in Modules/Symlink (GetSymSelectorReferences, GetReferencesForGroup) and the Source Locations tooltip
 fieldConverters.sym = function(group, value)
-	local cmd
-	if #value == 1 then
-		cmd = value[1]
-		if type(cmd) == "table" and cmd[1] == "select" and cmd[2] then
-			local refField = cmd[2] .. "Ref"
-			for j=3,#cmd do
-				CacheField(group, refField, cmd[j]);
-			end
-		end
-		return
-	end
+	local cmd, refField
 	for i=1,#value do
 		cmd = value[i]
-		if type(cmd) == "table" and cmd[1] == "select" and cmd[2] == "symselector" then
-			for j=3,#cmd do
-				CacheField(group, "symselectorRef", cmd[j]);
+		if type(cmd) == "table" and cmd[2] then
+			if cmd[1] == "gather" then
+				refField = cmd[2] .. "Ref"
+				for j=3,#cmd do
+					CacheField(group, refField, cmd[j]);
+				end
+			elseif cmd[1] == "select" and cmd[2] == "symselector" then
+				for j=3,#cmd do
+					CacheField(group, "symselectorRef", cmd[j]);
+				end
 			end
 		end
 	end

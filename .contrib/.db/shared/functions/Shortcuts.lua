@@ -91,6 +91,7 @@
 ---| "catalyst_select_proper_tier_item" # Selects a catalyst tier item using catalyst, track, class, slot, and base item.
 ---@alias ATTSymCommand # Symbolic instruction: command name followed by positional arguments; some commands accept additional values.
 ---| { [1]: "select", [2]: string, [3]?: number } # Selects a field and zero or more numeric IDs.
+---| { [1]: "gather", [2]: string, [3]?: number } # Selects like 'select', and the selected Things list the node as a Source.
 ---| { [1]: "selectparent", [2]?: integer } # Selects an ancestor; the default level is one.
 ---| { [1]: "fill" } # Adds content from matching source objects.
 ---| { [1]: "finalize" } # Moves current results into the finalized set.
@@ -3397,20 +3398,20 @@ do
 end
 
 -- Gathering
--- A node lists what it gives with `sym = gather(itemID, ...)`. A sym which is a lone 'select' also makes the node a
--- source of each item, so the items list the node in their Source Locations and under "Also Available From".
--- Adding another command to the node's sym turns that off.
+-- A node lists what it gives with `sym = gather(itemID, ...)`. Its 'gather' command selects like 'select', and also
+-- makes the node a source of each item, so the items list the node in their Source Locations and under "Also Available
+-- From". A plain 'select' doesn't.
 -- Pass the IDs as a table, gather({ ... }), when some of them sit in preprocessor blocks (a table allows the
 -- trailing commas those need).
 --- Returns the sym of a gathering node which gives the given items.
 ---@param ... integer|integer[] # Item IDs the node gives, or one table of them.
----@return ATTSymCommand[] # Symlink selecting each item.
+---@return ATTSymCommand[] # Symlink gathering each item.
 gather = function(...)
 	local ids = ...
 	if type(ids) ~= "table" then
-		return { { "select", "itemID", ... } }
+		return { { "gather", "itemID", ... } }
 	end
-	local cmd = { "select", "itemID" }
+	local cmd = { "gather", "itemID" }
 	for i=1,#ids do
 		cmd[#cmd + 1] = ids[i]
 	end

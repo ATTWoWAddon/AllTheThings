@@ -106,6 +106,8 @@ local FillSettings = {
 	SettingsDefaults = {
 		["LIST:REAGENT"] = false,
 	},
+	-- Sub-Fillers and the Filler each belongs to: a Sub-Filler only fills where its parent Filler is enabled too
+	Parents = {},
 }
 local ActiveFillFunctions = {}
 local ScopeFillPriority = {}
@@ -212,8 +214,24 @@ end
 app.AddEventHandler("OnStartup", function()
 	FillSettings.Col = ArrayAppend({NAME}, Scopes)
 	local names = {"[]"}
+	-- Sub-Fillers are listed right after their parent Filler
+	local parents, children, parent = FillSettings.Parents, {}
 	for name,_ in pairs(FillFunctions) do
-		names[#names + 1] = name
+		parent = parents[name]
+		if parent and FillFunctions[parent] then
+			children[parent] = children[parent] or {}
+			children[parent][#children[parent] + 1] = name
+		else
+			names[#names + 1] = name
+		end
+	end
+	for i=#names,2,-1 do
+		parent = children[names[i]]
+		if parent then
+			for j=#parent,1,-1 do
+				tinsert(names, i + 1, parent[j])
+			end
+		end
 	end
 	FillSettings.Row = names
 	api.Settings = FillSettings
@@ -241,7 +259,13 @@ local function ToggleFiller(scope, name, active)
 	end
 end
 local function ToggleFillerBySetting(scope, name)
-	local value = app.Settings:GetValue(FillSettings.Container, scope..":"..name)
+	local settings, container = app.Settings, FillSettings.Container
+	local value = settings:GetValue(container, scope..":"..name)
+	-- Sub-Fillers only fill when their parent Filler is enabled too
+	local parent = FillSettings.Parents[name]
+	if value and parent then
+		value = settings:GetValue(container, scope..":"..parent)
+	end
 	ToggleFiller(scope, name, value)
 end
 local function SyncFillPriorityFromSettings()
@@ -260,7 +284,13 @@ app.AddEventHandler("OnStartup", function()
 		if container ~= FillSettings.Container then return end
 
 		local scope, name = (":"):split(key)
-		ToggleFiller(scope, name, value)
+		ToggleFillerBySetting(scope, name)
+		-- the Sub-Fillers of this Filler follow it
+		for child,parent in pairs(FillSettings.Parents) do
+			if parent == name then
+				ToggleFillerBySetting(scope, child)
+			end
+		end
 	end)
 
 	-- add a refresh fillers event
@@ -296,6 +326,7 @@ end)
 -- * ScopesIgnored -> [*scopes*] (used to disable Settings UI checkboxes entirely)
 -- * SettingsTooltip -> str (displayed in Settings UI tooltips)
 -- * SettingsIcon -> str (represents the icon asset appended to the filler name in Settings UI)
+-- * SettingsParent -> str (makes this a Sub-Filler of the named Filler: listed under it, and only fills where it is enabled)
 api.AddFiller = function(name, func, options)
 	if not name then error("Fill.AddFiller - Requires a 'name'") end
 	if not func or type(func) ~= "function" then error("Fill.AddFillter - Requires a 'func' provided as a function which accepts a 'group' and 'FillData'") end
@@ -321,6 +352,9 @@ api.AddFiller = function(name, func, options)
 			for k, v in pairs(options.SettingsDefaults) do
 				FillSettings.SettingsDefaults[k] = v
 			end
+		end
+		if options.SettingsParent then
+			FillSettings.Parents[name] = options.SettingsParent:upper()
 		end
 	end
 

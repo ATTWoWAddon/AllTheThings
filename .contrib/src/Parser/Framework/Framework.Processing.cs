@@ -2239,6 +2239,7 @@ namespace ATT
 					switch (commandName)
 					{
 						case "select":
+						case "gather":
 						case "exclude":
 							List<object> selections = command.Skip(2).ToList();
 

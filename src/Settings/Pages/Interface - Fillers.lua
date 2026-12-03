@@ -12,7 +12,7 @@ local ipairs,rawget,type
 -- A table with a row for every Filler, and a column for every place it can be used in.
 local child = settings:CreateOptionsPage(L.FILLERS_LABEL, L.INTERFACE_PAGE)
 
-local NAME_X, NAME_WIDTH, COLUMN_WIDTH, ROW_HEIGHT = 8, 220, 110, 24;
+local NAME_X, NAME_WIDTH, COLUMN_WIDTH, ROW_HEIGHT, SUB_INDENT = 8, 220, 110, 24, 16;
 
 app.AddEventHandler("Fill.DefinedSettings", function(fillSettings)
 
@@ -105,16 +105,19 @@ app.AddEventHandler("Fill.DefinedSettings", function(fillSettings)
 			local tooltip = fillSettings.Tooltips[rowval]
 			if type(tooltip) == "function" then tooltip = tooltip(rowval) end
 			local name = rawget(L, rowval) or rowval
+			-- Sub-Fillers sit indented under their parent Filler
+			local parent = fillSettings.Parents and fillSettings.Parents[rowval]
+			local indent = parent and SUB_INDENT or 0
 			local x = NAME_X + NAME_WIDTH
 			for c,colval in ipairs(fillSettings.Col) do
 				if colval == NAME then
 					local icon = fillSettings.Icons[rowval]
 					local label = content:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
 					label:SetJustifyH("LEFT")
-					label:SetWidth(NAME_WIDTH - 8)
+					label:SetWidth(NAME_WIDTH - 8 - indent)
 					label:SetWordWrap(false)
 					label:SetText(icon and (name .. " |T" .. icon .. ":0|t") or name)
-					label:SetPoint("TOPLEFT", content, "TOPLEFT", NAME_X, y - 6)
+					label:SetPoint("TOPLEFT", content, "TOPLEFT", NAME_X + indent, y - 6)
 				else
 					local settingkey = colval..":"..rowval
 					if fillSettings.ScopesIgnored[colval][rowval] then
@@ -123,8 +126,19 @@ app.AddEventHandler("Fill.DefinedSettings", function(fillSettings)
 						label:SetText("-")
 						label:SetPoint("TOP", content, "TOPLEFT", x + COLUMN_WIDTH / 2, y - 6)
 					else
+						local parentkey = parent and (colval..":"..parent)
 						local cb = content:CreateCheckBox("", function(self)
 							self:SetChecked(settings:GetValue(fillSettings.Container, settingkey))
+							-- a Sub-Filler can only be used where its parent Filler is enabled
+							if parentkey then
+								if settings:GetValue(fillSettings.Container, parentkey) then
+									self:Enable()
+									self:SetAlpha(1)
+								else
+									self:Disable()
+									self:SetAlpha(0.4)
+								end
+							end
 						end, function(self)
 							settings:SetValue(fillSettings.Container, settingkey, self:GetChecked())
 						end)
