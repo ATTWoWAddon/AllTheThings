@@ -262,6 +262,312 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				-- #endif
 			})),
 		}),
+		n(GATHERING_HEADER, {
+			o(218633, {	-- Brew Frenzied Emperor Salmon
+				maps = { MAP.VALLEY_OF_THE_FOUR_WINDS },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					74859,	-- Emperor Salmon
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94934,	-- Tiny Green Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(218648, {	-- Crowded Redbelly Mandarin
+				maps = { MAP.TOWNLONG_STEPPES },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					74860,	-- Redbelly Mandarin
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94933,	-- Tiny Blue Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(212163, {	-- Emperor Salmon School
+				maps = {
+					MAP.VALLEY_OF_THE_FOUR_WINDS,
+					MAP.KRASARANG_WILDS,
+					MAP.TOWNLONG_STEPPES,
+				},
+				sym = gather(
+					74859,	-- Emperor Salmon
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94934	-- Tiny Green Carp
+				),
+			}),
+			o(212169, {	-- Giant Mantis Shrimp Swarm
+				maps = {
+					MAP.KRASARANG_WILDS,
+					MAP.THE_JADE_FOREST,
+					MAP.ISLE_OF_THUNDER,
+					MAP.KUN_LAI_SUMMIT,
+					MAP.DREAD_WASTES,
+					MAP.TIMELESS_ISLE,
+					MAP.TOWNLONG_STEPPES,
+					MAP.ISLE_OF_GIANTS,
+				},
+				sym = gather(
+					74857,	-- Giant Mantis Shrimp
+					46109,	-- Sea Turtle
+					86545,	-- Mimic Octopus
+					94935	-- Tiny White Carp
+				),
+			}),
+			o(218652, {	-- Glimmering Jewel Danio Pool
+				maps = { MAP.TIMELESS_ISLE },
+				timeline = { ADDED_5_4_0 },
+				sym = gather(
+					74863,	-- Jewel Danio
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94933,	-- Tiny Blue Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(218629, {	-- Glowing Jade Lungfish
+				maps = { MAP.THE_JADE_FOREST },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					74856,	-- Jade Lungfish
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94934,	-- Tiny Green Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(212171, {	-- Jade Lungfish School
+				maps = { MAP.THE_JADE_FOREST },
+				sym = gather(
+					74856,	-- Jade Lungfish
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94934	-- Tiny Green Carp
+				),
+			}),
+			o(221548, {	-- Jewel Danio School
+				maps = { MAP.TIMELESS_ISLE },
+				timeline = { ADDED_5_4_0 },
+				sym = gather(
+					74863,	-- Jewel Danio
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94933,	-- Tiny Blue Carp
+					104034	-- Purse of Timeless Coins
+				),
+			}),
+			o(212172, {	-- Krasarang Paddlefish School
+				maps = {
+					MAP.VALLEY_OF_THE_FOUR_WINDS,
+					MAP.KRASARANG_WILDS,
+				},
+				sym = gather(
+					74865,	-- Krasarang Paddlefish
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94934	-- Tiny Green Carp
+				),
+			}),
+			o(218634, {	-- Large Pool of Brew Frenzied Emperor Salmon
+				maps = { MAP.VALLEY_OF_THE_FOUR_WINDS },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					74859,	-- Emperor Salmon
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94934,	-- Tiny Green Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(218649, {	-- Large Pool of Crowded Redbelly Mandarin
+				maps = { MAP.TOWNLONG_STEPPES },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					74860,	-- Redbelly Mandarin
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94933,	-- Tiny Blue Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(218653, {	-- Large Pool of Glimmering Jewel Danio
+				maps = { MAP.TIMELESS_ISLE },
+				timeline = { ADDED_5_4_0 },
+				sym = gather(
+					74863,	-- Jewel Danio
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94933,	-- Tiny Blue Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(218630, {	-- Large Pool of Glowing Jade Lungfish
+				maps = { MAP.THE_JADE_FOREST },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					74856,	-- Jade Lungfish
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94934,	-- Tiny Green Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(218651, {	-- Large Pool of Sha-Touched Spinefish
+				maps = { MAP.KUN_LAI_SUMMIT },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					46109,	-- Sea Turtle
+					86544,	-- Spinefish Alpha
+					94932,	-- Tiny Red Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(218636, {	-- Large Pool of Tiger Gourami Slush
+				maps = { MAP.KUN_LAI_SUMMIT },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					74861,	-- Tiger Gourami
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94935,	-- Tiny White Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(218539, {	-- Large Swarm of Migrated Reef Octopus
+				maps = { MAP.THE_JADE_FOREST },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					74864,	-- Reef Octopus
+					46109,	-- Sea Turtle
+					86545,	-- Mimic Octopus
+					94935,	-- Tiny White Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(218632, {	-- Large Swarm of Panicked Paddlefish
+				maps = { MAP.KRASARANG_WILDS },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					46109,	-- Sea Turtle
+					74865,	-- Krasarang Paddlefish
+					86542,	-- Flying Tiger Gourami
+					94934,	-- Tiny Green Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(218576, {	-- Large Tangled Mantis Shrimp Cluster
+				maps = { MAP.DREAD_WASTES },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					46109,	-- Sea Turtle
+					74857,	-- Giant Mantis Shrimp
+					86545,	-- Mimic Octopus
+					94935,	-- Tiny White Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(221549, {	-- Redbelly Mandarin School
+				maps = { MAP.TOWNLONG_STEPPES },
+				sym = gather(
+					74860,	-- Redbelly Mandarin
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94933	-- Tiny Blue Carp
+				),
+			}),
+			o(212174, {	-- Reef Octopus Swarm
+				maps = {
+					MAP.KRASARANG_WILDS,
+					MAP.THE_JADE_FOREST,
+					MAP.ISLE_OF_THUNDER,
+					MAP.KUN_LAI_SUMMIT,
+					MAP.DREAD_WASTES,
+					MAP.TIMELESS_ISLE,
+					MAP.TOWNLONG_STEPPES,
+					MAP.ISLE_OF_GIANTS,
+				},
+				sym = gather(
+					74864,	-- Reef Octopus
+					46109,	-- Sea Turtle
+					86545,	-- Mimic Octopus
+					94935,	-- Tiny White Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(218650, {	-- Sha-Touched Spinefish
+				maps = { MAP.KUN_LAI_SUMMIT },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					46109,	-- Sea Turtle
+					86544,	-- Spinefish Alpha
+					94932,	-- Tiny Red Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(214547, {	-- Shipwreck Debris
+				maps = { MAP.KRASARANG_WILDS },
+				sym = gather(80830),	-- Rusty Shipwreck Debris
+			}),
+			o(212177, {	-- Spinefish School
+				maps = {
+					MAP.KUN_LAI_SUMMIT,
+					MAP.DREAD_WASTES,
+					MAP.TOWNLONG_STEPPES,
+				},
+				sym = gather(
+					46109,	-- Sea Turtle
+					86544,	-- Spinefish Alpha
+					94932	-- Tiny Red Carp
+				),
+			}),
+			o(218631, {	-- Swarm of Panicked Paddlefish
+				maps = { MAP.KRASARANG_WILDS },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					46109,	-- Sea Turtle
+					74865,	-- Krasarang Paddlefish
+					86542,	-- Flying Tiger Gourami
+					94934,	-- Tiny Green Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(218577, {	-- Tangled Mantis Shrimp Cluster
+				maps = { MAP.DREAD_WASTES },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					46109,	-- Sea Turtle
+					74857,	-- Giant Mantis Shrimp
+					86545,	-- Mimic Octopus
+					94935,	-- Tiny White Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+			o(212175, {	-- Tiger Gourami School
+				maps = {
+					MAP.KUN_LAI_SUMMIT,
+					MAP.THE_VEILED_STAIR,
+				},
+				sym = gather(
+					74861,	-- Tiger Gourami
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94935	-- Tiny White Carp
+				),
+			}),
+			o(218635, {	-- Tiger Gourami Slush
+				maps = { MAP.KUN_LAI_SUMMIT },
+				timeline = { ADDED_5_3_0 },
+				sym = gather(
+					74861,	-- Tiger Gourami
+					46109,	-- Sea Turtle
+					86542,	-- Flying Tiger Gourami
+					94935,	-- Tiny White Carp
+					97981	-- Impeccably Sharp Tooth
+				),
+			}),
+		}),
 	}),
 	expansion(EXPANSION.WOD, {
 		n(ACHIEVEMENTS, {
@@ -277,6 +583,107 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 			ach(9455),	-- Fire Ammonite Angler
 			ach(9460),	-- Jawless Skulker Angler
 			ach(9461),	-- Sea Scorpion Angler
+		}),
+		n(GATHERING_HEADER, {
+			o(229072, {	-- Abyssal Gulper School
+				maps = { MAP.SPIRES_OF_ARAK },
+				sym = gather(
+					111659,	-- Small Abyssal Gulper Eel
+					111664,	-- Abyssal Gulper Eel
+					111671	-- Enormous Abyssal Gulper Eel
+				),
+			}),
+			o(229073, {	-- Blackwater Whiptail School
+				maps = { MAP.TALADOR },
+				sym = gather(
+					111663,	-- Blackwater Whiptail
+					111662,	-- Small Blackwater Whiptail
+					111670,	-- Enormous Blackwater Whiptail
+					116817	-- Blackwater Whiptail Lunker
+				),
+			}),
+			o(229069, {	-- Blind Lake Sturgeon School
+				maps = { MAP.DRAENOR_SHADOWMOON_VALLEY },
+				sym = gather(
+					111667,	-- Blind Lake Sturgeon
+					111652,	-- Small Blind Lake Sturgeon
+					111674,	-- Enormous Blind Lake Sturgeon
+					116820	-- Blind Lake Lunker
+				),
+			}),
+			o(229068, {	-- Fat Sleeper School
+				maps = { MAP.DRAENOR_NAGRAND },
+				sym = gather(
+					111668,	-- Fat Sleeper
+					111651,	-- Small Fat Sleeper
+					111675,	-- Enormous Fat Sleeper
+					116821	-- Fat Sleeper Lunker
+				),
+			}),
+			o(243325, {	-- Felmouth Frenzy School
+				maps = { MAP.TANAAN_JUNGLE },
+				timeline = { ADDED_6_2_0 },
+				sym = gather(
+					127991,	-- Felmouth Frenzy
+					127994	-- Felmouth Frenzy Lunker
+				),
+			}),
+			o(229070, {	-- Fire Ammonite School
+				maps = { MAP.FROSTFIRE_RIDGE },
+				sym = gather(
+					111656,	-- Small Fire Ammonite
+					110291,	-- Fire Ammonite Bait
+					111673,	-- Enormous Fire Ammonite
+					116819	-- Fire Ammonite Lunker
+				),
+			}),
+			o(229067, {	-- Jawless Skulker School
+				maps = { MAP.GORGROND },
+				sym = gather(
+					111669,	-- Jawless Skulker
+					111650,	-- Small Jawless Skulker
+					111676,	-- Enormous Jawless Skulker
+					116822	-- Jawless Skulker Lunker
+				),
+			}),
+			o(236756, {	-- Oily Abyssal Gulper School
+				maps = { MAP.SPIRES_OF_ARAK },
+				sym = gather(
+					111659,	-- Small Abyssal Gulper Eel
+					111664,	-- Abyssal Gulper Eel
+					111671,	-- Enormous Abyssal Gulper Eel
+					118046	-- Rubber Duck
+				),
+			}),
+			o(237295, {	-- Oily Sea Scorpion School
+				maps = { MAP.SPIRES_OF_ARAK },
+				sym = gather(
+					111665,	-- Sea Scorpion
+					111658,	-- Small Sea Scorpion
+					111672,	-- Enormous Sea Scorpion
+					118046	-- Rubber Duck
+				),
+			}),
+			o(237342, {	-- Savage Piranha Pool
+				sym = gather(118565),	-- Savage Piranha
+			}),
+			o(229071, {	-- Sea Scorpion School
+				maps = {
+					MAP.DRAENOR_NAGRAND,
+					MAP.SPIRES_OF_ARAK,
+					MAP.TALADOR,
+					MAP.DRAENOR_SHADOWMOON_VALLEY,
+					MAP.FROSTFIRE_RIDGE,
+					MAP.TANAAN_JUNGLE,
+					MAP.GORGROND,
+				},
+				sym = gather(
+					111665,	-- Sea Scorpion
+					111658,	-- Small Sea Scorpion
+					111672,	-- Enormous Sea Scorpion
+					122696	-- Sea Scorpion Lunker
+				),
+			}),
 		}),
 	}),
 	expansion(EXPANSION.LEGION, {
