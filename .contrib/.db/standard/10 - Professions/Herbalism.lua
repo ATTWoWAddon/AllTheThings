@@ -79,11 +79,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				),
 			}),
 			o(176589, {	-- Black Lotus
-				-- #if NOT ANYCLASSIC
 				description = "Black Lotus is a rare spawn, and can spawn in place of other herbs.",
-				-- #else
-				description = "Black Lotus is a rare spawn, and can spawn in place of other herbs. Please let us know in the ATT discord if the listed zones does not reflect the current spawn locations.",
-				-- #endif
 				-- #if BEFORE 8.0.0
 				learnedAt = 300,
 				-- #endif

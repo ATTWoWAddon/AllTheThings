@@ -1604,7 +1604,7 @@ root(ROOTS.Craftables, {
 					maps = { FELWOOD },
 				}),
 				o(176589, {	-- Black Lotus
-					description = "Black Lotus is a rare spawn, and can spawn in place of other herbs. Please let us know in the ATT discord if the listed zones does not reflect the current spawn locations.",
+					description = "Black Lotus is a rare spawn, and can spawn in place of other herbs.",
 					learnedAt = 300,
 					maps = {
 						SILITHUS,
