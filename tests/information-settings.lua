@@ -143,6 +143,8 @@ local function makeFixture(build, debugging)
 	}
 	app.IsRetail = build >= 110000
 	app.IsClassic = not (app.IsRetail or app.IsForever)
+	-- Mirrors WoW API Wrappers.lua: spawn GUID fields are obfuscated on Forever and retail 12.1.7+.
+	app.SpawnGUIDsObfuscated = app.IsForever or build >= 120107
 	function app.AddEventHandler(event, handler)
 		local handlers = fixture.handlers[event] or {}
 		fixture.handlers[event] = handlers
@@ -437,17 +439,17 @@ local AttachTypicalSearchResults = function() end;
 	local npcGUID = "Creature-0-123-4-55-66-000001"
 	local npcModifiers = {"Alive","Spawned","Layer"}
 	local modifiers = {"SocialProgress"}
-	if fixture.app.IsForever then
-		-- Older profiles can retain overrides for the NPC settings hidden on Forever.
+	if fixture.app.SpawnGUIDsObfuscated then
+		-- Older profiles can retain overrides for the NPC settings hidden on Forever and retail 12.1.7+.
 		local types = fixture:Types()
 		for _,key in ipairs(npcModifiers) do
-			equal(types[key], nil, "Forever omits the " .. key .. " information type")
-			equal(controls[key], nil, "Forever hides the " .. key .. " checkbox")
+			equal(types[key], nil, "Obfuscated GUIDs omit the " .. key .. " information type")
+			equal(controls[key], nil, "Obfuscated GUIDs hide the " .. key .. " checkbox")
 			settings:SetTooltipSetting(key, true)
 		end
 		process(tooltip, npcGUID)
 		for _,key in ipairs(npcModifiers) do
-			equal(captured[fixture.app.L[key:upper()]], nil, "Forever suppresses the " .. key .. " row")
+			equal(captured[fixture.app.L[key:upper()]], nil, "Obfuscated GUIDs suppress the " .. key .. " row")
 		end
 	else
 		for _,key in ipairs(npcModifiers) do modifiers[#modifiers + 1] = key end
