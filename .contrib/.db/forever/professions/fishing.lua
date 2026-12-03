@@ -95,12 +95,14 @@ profession(FISHING, {
 		}),
 		-- The following pre-5.1.0 Sagefish school IDs needs to be confirmed in game.
 		o(180656, {	-- Sagefish School
+			coord = { 50.0, 40.0, MAP.STONETALON_MOUNTAINS },	-- Mirkfallon Lake
 			sym = gather(
 				21071,	-- Raw Sagefish
 				21151	-- Rumsey Rum Black Label
 			),
 		}),
 		o(180663, {	-- Sagefish School
+			coord = { 50.0, 40.0, MAP.STONETALON_MOUNTAINS },	-- Mirkfallon Lake
 			sym = gather(
 				21071,	-- Raw Sagefish
 				21151	-- Rumsey Rum Black Label

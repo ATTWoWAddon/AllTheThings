@@ -1149,12 +1149,10 @@ i(279965,{f=55,requireSkill=356,spellID=1307247})}),
 flt(57,{
 s(158432,6366,{f=57,maps_disp={1417,1424,1433,1434,1437,1440}})}),
 i(13888,{lvl=45,maps_disp={1447},spellID=1129}),
-i(6522,{coords={
-[1413]={{45,22},{46,38},{56,43}}},f=55,spellID=8063}),
+i(6522,{f=55,maps_disp={1413},spellID=8063}),
 i(6359,{maps_disp={1413,1417,1419,1421,1424,1425,1434,1435,1436,1437,1439,1440,1443,1444,1445,1446,1447}}),
 i(13893,{f=55,lvl=45,maps_disp={1447},spellID=1129}),
-i(13757,{coords={
-[1451]={{60.6,71.7}}},maps_disp={1423,1428,1430,1452}}),
+i(13757,{maps_disp={1423,1428,1430,1451,1452}}),
 i(6358,{maps_disp={1413,1417,1419,1421,1424,1425,1434,1435,1436,1437,1439,1440,1443,1444,1445,1446,1447}}),
 i(6291,{maps_disp={1412,1420,1426,1429},spellID=7737}),
 i(6308,{lvl=15,maps_disp={1431,1433,1440,1442},spellID=434}),
@@ -1167,12 +1165,10 @@ i(13759,{description="Can be caught in inland waters and waterways during night 
 i(6361,{lvl=5,maps_disp={1413,1421,1424,1436,1437,1439,1440},spellID=433}),
 i(13758,{lvl=35,maps_disp={1422,1448,1449,1450},spellID=1127}),
 i(6362,{lvl=25,maps_disp={1435,1445},spellID=435}),
-i(21071,{coords={
-[1442]={{50,40}}},lvl=10,maps_disp={1421,1424,1432,1440},spellID=25692}),
+i(21071,{lvl=10,maps_disp={1421,1424,1432,1440,1442},spellID=25692}),
 i(6303,{maps_disp={1411,1438},spellID=7737}),
 i(4603,{lvl=35,maps_disp={1425,1435,1446},spellID=1127}),
-i(13760,{coords={
-[1451]={{60.6,71.7}}},description="Can be caught in inland waters and waterways during day time: 06:00/6am to 21:00/9pm server time.",lvl=35,spellID=1127}),
+i(13760,{description="Can be caught in inland waters and waterways during day time: 06:00/6am to 21:00/9pm server time.",lvl=35,maps_disp={1451},spellID=1127}),
 i(13889,{lvl=45,maps_disp={1423,1430,1451,1452},spellID=1129}),
 i(13422,{maps_disp={1425,1434,1444,1446,1447}})}}),
 prof(182,{awp=16001,description="It is beneficial to gather all herbs in the area even if you only need specific herbs because the node spawns are often connected.",g={

@@ -1230,11 +1230,7 @@ root(ROOTS.Craftables, {
 				},
 			}),
 			i(6522, {	-- Deviate Fish
-				coords = {
-					{ 56.0, 43.0, THE_BARRENS },	-- The Stagnant Oasis
-					{ 46.0, 38.0, THE_BARRENS },	-- Lushwater Oasis
-					{ 45.0, 22.0, THE_BARRENS },	-- The Forgotten Oasis
-				},
+				maps_disp = { THE_BARRENS },
 			}),
 			i(6359, {	-- Firefin Snapper
 				maps_disp = {
@@ -1263,12 +1259,12 @@ root(ROOTS.Craftables, {
 				},
 			}),
 			i(13757, {	-- Lightning Eel
-				coord = { 60.6, 71.7, SILITHUS },
 				maps_disp = {
 					BURNING_STEPPES,
 					EASTERN_PLAGUELANDS,
 					DEADWIND_PASS,
 					WINTERSPRING,
+					SILITHUS,
 				},
 			}),
 			i(6358, {	-- Oily Blackmouth
@@ -1378,14 +1374,12 @@ root(ROOTS.Craftables, {
 				},
 			}),
 			i(21071, {	-- Raw Sagefish
-				coords = {
-					{ 50.0, 40.0, STONETALON_MOUNTAINS },	-- Mirkfallon Lake
-				},
 				maps_disp = {
 					ASHENVALE,
 					HILLSBRAD_FOOTHILLS,
 					LOCH_MODAN,
 					SILVERPINE_FOREST,
+					STONETALON_MOUNTAINS,
 				},
 			}),
 			i(6303, {	-- Raw Slitherskin Mackerel
@@ -1404,7 +1398,7 @@ root(ROOTS.Craftables, {
 			-- i(13756),	-- Raw Summer Bass: Is properly sourced in 21 - Holidays/Seasonal Fish.lua.
 			i(13760, {	-- Raw Sunscale Salmon
 				description = "Can be caught in inland waters and waterways during day time: 06:00/6am to 21:00/9pm server time.",
-				coord = { 60.6, 71.7, SILITHUS },
+				maps_disp = { SILITHUS },
 			}),
 			i(13889, {	-- Raw Whitescale Salmon
 				maps_disp = {

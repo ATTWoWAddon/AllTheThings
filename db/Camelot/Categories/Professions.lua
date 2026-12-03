@@ -493,8 +493,10 @@ o(180752,{requireSkill=356,sym={{"select","itemID",6359}}}),
 o(180902,{requireSkill=356,sym={{"select","itemID",6359}}}),
 o(180684,{maps={1416,1434},requireSkill=356,sym={{"select","itemID",21153,21150,21151}}}),
 o(180682,{maps={1413,1417,1419,1421,1424,1425,1435,1436,1437,1439,1440,1443,1444,1445,1446,1447},requireSkill=356,sym={{"select","itemID",6358,21150,21151}}}),
-o(180656,{requireSkill=356,sym={{"select","itemID",21071,21151}}}),
-o(180663,{requireSkill=356,sym={{"select","itemID",21071,21151}}}),
+o(180656,{coords={
+[1442]={{50,40}}},requireSkill=356,sym={{"select","itemID",21071,21151}}}),
+o(180663,{coords={
+[1442]={{50,40}}},requireSkill=356,sym={{"select","itemID",21071,21151}}}),
 o(180658,{coords={
 [1413]={{45,22},{46,38},{56,43}}},requireSkill=356,sym={{"select","itemID",6522,21151,20708}}}),
 o(180712,{maps={1425,1434,1444,1446,1447},requireSkill=356,sym={{"select","itemID",13422,21228,21151}}}),
