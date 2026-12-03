@@ -515,12 +515,10 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 		}),
 	}),
 	prof(HERBALISM, {
-		i(268415, {	-- Commonplace Herb Seeds
-			description = "Gathered from Peacebloom and Silverleaf.",
-		}),
-		i(268416, {	-- Uncommon Herb Seeds
-			description = "Gathered from Briarthorn, Bruiseweed, Mageroyal and Stranglekelp.",
-		}),
+		i(268415),	-- Commonplace Herb Seeds
+		i(268418),	-- Scarce Herb Seeds
+		i(268416),	-- Uncommon Herb Seeds
+		i(268417),	-- Unusual Herb Seeds
 		filter(MISC, {
 			i(279964),	-- Greenhouse
 			i(279962),	-- Incense Candle

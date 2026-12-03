@@ -1149,11 +1149,20 @@ root(ROOTS.Craftables, {
 			i(8839),	-- Blindweed
 			i(2450),	-- Briarthorn
 			i(2453),	-- Bruiseweed
+			i(248822, {	-- Death Lotus
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
+			i(248821, {	-- Demonsage
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(3819),	-- Dragon's Teeth [CATA+] / Wintersbite
 			i(13463),	-- Dreamfoil
 			i(2449),	-- Earthroot
 			i(3818),	-- Fadeleaf
 			i(4625),	-- Firebloom
+			i(249399, {	-- Frilled Lichen
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(8845),	-- Ghost Mushroom
 			i(13464),	-- Golden Sansam
 			i(3821),	-- Goldthorn
@@ -1164,12 +1173,21 @@ root(ROOTS.Craftables, {
 			i(3356),	-- Kingsblood
 			i(3357),	-- Liferoot
 			i(785),	-- Mageroyal
+			i(248823, {	-- Marefoil
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(13465),	-- Mountain Silversage
 			i(2447),	-- Peacebloom
 			i(8831),	-- Purple Lotus
+			i(249424, {	-- Rosecap
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(765),	-- Silverleaf
 			i(13466),	-- Sorrowmoss [CATA+] / Plaguebloom
 			i(3820),	-- Stranglekelp
+			i(249274, {	-- Stranglevine
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(8838),	-- Sungrass
 			i(2452),	-- Swiftthistle
 			i(3355),	-- Wild Steelbloom
@@ -1424,11 +1442,20 @@ root(ROOTS.Craftables, {
 				{
 					-- ____________________________________________
 					-- Ores
+					i(249425, {	-- Bauxite
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 					i(2770),	-- Copper Ore
 					i(11370),	-- Dark Iron Ore
 					i(2776),	-- Gold Ore
+					i(248815, {	-- Heavy Thorium Ore
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 					i(2772),	-- Iron Ore
 					i(3858),	-- Mithril Ore
+					i(249426, {	-- Pitchblende
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 					i(249391, {	-- Pyrite
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
@@ -1464,6 +1491,18 @@ root(ROOTS.Craftables, {
 					i(11382),	-- Blood of the Mountain
 					i(8150, {	-- Deeprock Salt
 						description = "Can drop from any highlevel earth elemental and construct creatures, and miners can get additional yield from mining the corpse.",
+					}),
+					i(248819, {	-- Fel Crystal
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+					i(275842, {	-- Fossilized Insect
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+					i(248820, {	-- Torbernite
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+					i(275843, {	-- Tuft of Hair
+						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 				},
 				-- ____________________________________________
