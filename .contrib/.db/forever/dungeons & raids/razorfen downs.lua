@@ -191,7 +191,7 @@ instanceroot(233, {	-- Razorfen Downs
 		n(8696, {	-- Henry Stern
 			description = "The only source of acquiring Goldthorn Tea.",
 			groups = {
-				recipe(130289),	-- Goldthorn Tea
+				recipe(13028),	-- Goldthorn Tea
 			},
 		}),
 		n(7357, {	-- Mordresh Fire Eye

@@ -1997,7 +1997,7 @@ maproot(MAP.ZEPHRAS_ISLE, {
 			}),
 			q(92454, {	-- Welcome!
 				-- TODO: Wowhead doesn't list the quest giver yet. Bring the voucher to Dalia Windbreeze.
-				qi = 251900,	-- Thendal Grove Gift Voucher (PQI!)
+				qs = 251900,	-- Thendal Grove Gift Voucher (QS!)
 				timeline = { TIMELINE.CREATED_1_60_1 },
 				groups = {
 					i(13584),	-- Diablo Stone

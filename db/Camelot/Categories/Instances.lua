@@ -3102,7 +3102,7 @@ s(160158,10766,{f=27}),
 s(160152,10760,{f=5,loc=44,spellID=1293783}),
 s(308856,274380,{awp=16001,b=1,f=4,loc=43,lvl=37})}}),
 n(8696,{description="The only source of acquiring Goldthorn Tea.",g={
-r(130289)}}),
+r(13028,{learnedAt=215,requireSkill=185,skillID=2939})}}),
 n(7357,{
 s(160161,10770,{f=1}),
 i(10769,{f=51}),

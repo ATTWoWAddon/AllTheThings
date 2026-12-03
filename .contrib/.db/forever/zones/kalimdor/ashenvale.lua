@@ -732,7 +732,7 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 			}),
 			q(24, {		-- Shadumbra's Head
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
-				qi = 16304,	-- Shadumbra's Head
+				qs = 16304,	-- Shadumbra's Head (QS!)
 				coords = {
 					{ 59.8, 54.6, MAP.ASHENVALE },
 				},
@@ -768,7 +768,7 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 			}),
 			q(2, {		-- Sharptalon's Claw
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
-				qi = 16305,	-- Sharptalon's Claw
+				qs = 16305,	-- Sharptalon's Claw (QS!)
 				coords = {
 					{ 75.8, 69.6, MAP.ASHENVALE },
 				},
@@ -866,7 +866,7 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 			}),
 			q(1918, {	-- The Befouled Element
 				sourceQuest = 25,	-- Stonetalon Standstill / Simmer Down Now [CATA]
-				qi = 16408,	-- Befouled Water Globe
+				qs = 16408,	-- Befouled Water Globe (QS!)
 				coord = { 50.8, 71.6, MAP.ASHENVALE },
 				races = HORDE_ONLY,
 				cr = 12759,	-- Tideress
@@ -1126,7 +1126,7 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 			}),
 			q(23, {		-- Ursangous's Paw
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
-				qi = 16303,	-- Ursangous's Paw
+				qs = 16303,	-- Ursangous's Paw (QS!)
 				coords = {
 					{ 41.6, 66.6, MAP.ASHENVALE },
 				},

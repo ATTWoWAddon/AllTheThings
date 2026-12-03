@@ -432,7 +432,7 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				},
 			}),
 			q(2766, {	-- Find OOX-22/FE!
-				qi = 8705,	-- OOX-22/FE Distress Beacon
+				qs = 8705,	-- OOX-22/FE Distress Beacon (QS!)
 				lvl = 40,
 			}),
 			q(4265, {	-- Freed from the Hive
@@ -719,7 +719,7 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				},
 			}),
 			q(7738, {	-- Perfect Yeti Hide
-				qi = 18972,	-- Perfect Yeti Hide
+				qs = 18972,	-- Perfect Yeti Hide (QS!)
 				coord = { 55.6, 56.2, MAP.FERALAS },
 				races = HORDE_ONLY,
 				repeatable = true,
@@ -745,7 +745,7 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				},
 			}),
 			q(7735, {	-- Pristine Yeti Hide
-				qi = 18969,	-- Pristine Yeti Hide
+				qs = 18969,	-- Pristine Yeti Hide (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				crs = {
@@ -845,7 +845,7 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 			}),
 			q(4281, {	-- Thalanaar Delivery
 				sourceQuest = 4135,	-- The Writhing Deep
-				qi = 11463,	-- Undelivered Parcel
+				qs = 11463,	-- Undelivered Parcel (QS!)
 				coord = { 73.3, 56.3, MAP.FERALAS },
 				races = ALLIANCE_ONLY,
 				lvl = 40,

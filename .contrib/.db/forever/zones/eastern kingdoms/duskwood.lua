@@ -87,7 +87,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				},
 			}),
 			q(337, {	-- An Old History Book
-				qi = 2794,	-- An Old History Book
+				qs = 2794,	-- An Old History Book (QS!)
 				maps = { MAP.STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 20,

@@ -272,7 +272,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8780, {	-- Armor Kits for the Field (A)
-				qi = 21263,	-- Logistics Task Briefing VII (A)
+				qs = 21263,	-- Logistics Task Briefing VII (A) (QS!)
 				cost = {
 					{ "i", 15564, 8 },	-- Rugged Armor Kit
 					{ "i", 4265, 8 },	-- Heavy Armor Kit
@@ -286,7 +286,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8787, {	-- Armor Kits for the Field (H)
-				qi = 21264,	-- Logistics Task Briefing VII (H)
+				qs = 21264,	-- Logistics Task Briefing VII (H) (QS!)
 				cost = {
 					{ "i", 15564, 8 },	-- Rugged Armor Kit
 					{ "i", 4265, 8 },	-- Heavy Armor Kit
@@ -300,7 +300,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8781, {	-- Arms for the Field (A)
-				qi = 21260,	-- Logistics Task Briefing VI (A)
+				qs = 21260,	-- Logistics Task Briefing VI (A) (QS!)
 				cost = { { "i", 3853, 2 } },	-- Moonsteel Broadsword
 				races = ALLIANCE_ONLY,
 				repeatable = true,
@@ -311,7 +311,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8786, {	-- Arms for the Field (H)
-				qi = 21261,	-- Logistics Task Briefing VI (H)
+				qs = 21261,	-- Logistics Task Briefing VI (H) (QS!)
 				cost = { { "i", 3855, 3 } },	-- Massive Iron Axe
 				races = HORDE_ONLY,
 				repeatable = true,
@@ -329,7 +329,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				lvl = 54,
 			}),
 			q(8737, {	-- Azure Templar
-				qi = 21245,	-- Tactical Task Briefing I
+				qs = 21245,	-- Tactical Task Briefing I (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -341,7 +341,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8496, {	-- Bandages for the Field (A)
-				qi = 20806,	-- Logistics Task Briefing X (A)
+				qs = 20806,	-- Logistics Task Briefing X (A) (QS!)
 				cost = {
 					{ "i", 14530, 30 },	-- Heavy Runecloth Bandage
 					{ "i", 8545, 30 },	-- Heavy Mageweave Bandage
@@ -356,7 +356,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8810, {	-- Bandages for the Field (H)
-				qi = 21385,	-- Logistics Task Briefing X (H)
+				qs = 21385,	-- Logistics Task Briefing X (H) (QS!)
 				cost = {
 					{ "i", 14530, 30 },	-- Heavy Runecloth Bandage
 					{ "i", 8545, 30 },	-- Heavy Mageweave Bandage
@@ -371,7 +371,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8540, {	-- Boots for the Guard (A)
-				qi = 20939,	-- Logistics Task Briefing II (A)
+				qs = 20939,	-- Logistics Task Briefing II (A) (QS!)
 				cost = { { "i", 7936, 3 } },	-- Ornate Mithril Boots
 				races = ALLIANCE_ONLY,
 				repeatable = true,
@@ -382,7 +382,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8805, {	-- Boots for the Guard (H)
-				qi = 21379,	-- Logistics Task Briefing II (H)
+				qs = 21379,	-- Logistics Task Briefing II (H) (QS!)
 				cost = { { "i", 7936, 3 } },	-- Ornate Mithril Boots
 				races = HORDE_ONLY,
 				repeatable = true,
@@ -408,7 +408,10 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				lvl = 54,
 			}),
 			q(8308, {	-- Brann Bronzebeard's Lost Letter
-				qi = 20461,	-- Brann Bronzebeard's Lost Letter
+				qss = {
+					20460,	-- Brann Bronzebeard's Lost Letter (QS!)
+					20461,	-- Brann Bronzebeard's Lost Letter (QS!)
+				},
 				crs = {
 					13301,	-- Hive'Ashi Ambusher
 					11722,	-- Hive'Ashi Defender
@@ -498,7 +501,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8537, {	-- Crimson Templar
-				qi = 20945,	-- Tactical Task Briefing II
+				qs = 20945,	-- Tactical Task Briefing II (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -547,7 +550,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				lvl = 54,
 			}),
 			q(8497, {	-- Desert Survival Kits (A)
-				qi = 20807,	-- Logistics Task Briefing I (A)
+				qs = 20807,	-- Logistics Task Briefing I (A) (QS!)
 				cost = {
 					{ "i", 7079, 4 },	-- Globe of Water
 					{ "i", 19440, 4 },	-- Powerful Anti-Venom
@@ -576,7 +579,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8804, {	-- Desert Survival Kits (H)
-				qi = 21378,	-- Logistics Task Briefing I (H)
+				qs = 21378,	-- Logistics Task Briefing I (H) (QS!)
 				cost = {
 					{ "i", 7079, 4 },	-- Globe of Water
 					{ "i", 19440, 4 },	-- Powerful Anti-Venom
@@ -605,7 +608,10 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8536, {	-- Earthen Templar
-				qi = 21751,	-- Tactical Task Briefing III
+				qss = {
+					20946,	-- Tactical Task Briefing III (QS!)
+					21751,	-- Tactical Task Briefing III (QS!)
+				},
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -626,7 +632,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				lvl = 57,
 			}),
 			q(8783, {	-- Extraordinary Materials (A)
-				qi = 21265,	-- Logistics Task Briefing IX (A)
+				qs = 21265,	-- Logistics Task Briefing IX (A) (QS!)
 				cost = {
 					{ "i", 12655, 2 },	-- Enchanted Thorium Bar
 					{ "i", 12810, 2 },	-- Enchanted Leather
@@ -640,7 +646,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8809, {	-- Extraordinary Materials (H)
-				qi = 21381,	-- Logistics Task Briefing IX (H)
+				qs = 21381,	-- Logistics Task Briefing IX (H) (QS!)
 				cost = {
 					{ "i", 12655, 2 },	-- Enchanted Thorium Bar
 					{ "i", 12810, 2 },	-- Enchanted Leather
@@ -748,7 +754,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				lvl = 54,
 			}),
 			q(8541, {	-- Grinding Stones for the Guard (A)
-				qi = 20940,	-- Logistics Task Briefing III (A)
+				qs = 20940,	-- Logistics Task Briefing III (A) (QS!)
 				cost = {
 					{ "i", 12644, 10 },	-- Dense Grinding Stone
 					{ "i", 7966, 10 },	-- Solid Grinding Stone
@@ -762,7 +768,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8806, {	-- Grinding Stones for the Guard (H)
-				qi = 21380,	-- Logistics Task Briefing III (H)
+				qs = 21380,	-- Logistics Task Briefing III (H) (QS!)
 				cost = {
 					{ "i", 12644, 10 },	-- Dense Grinding Stone
 					{ "i", 7966, 10 },	-- Solid Grinding Stone
@@ -793,7 +799,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8739, {	-- Hive'Ashi Scout Report
-				qi = 21167,	-- Tactical Task Briefing VIII
+				qs = 21167,	-- Tactical Task Briefing VIII (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -807,7 +813,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8738, {	-- Hive'Regal Scout Report
-				qi = 21166,	-- Tactical Task Briefing VII
+				qs = 21166,	-- Tactical Task Briefing VII (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -821,7 +827,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8534, {	-- Hive'Zora Scout Report
-				qi = 21165,	-- Tactical Task Briefing VI
+				qs = 21165,	-- Tactical Task Briefing VI (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -835,7 +841,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8535, {	-- Hoary Templar
-				qi = 20947,	-- Tactical Task Briefing IV
+				qs = 20947,	-- Tactical Task Briefing IV (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1005,7 +1011,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8779, {	-- Scrying Materials (A)
-				qi = 21259,	-- Logistics Task Briefing V (A)
+				qs = 21259,	-- Logistics Task Briefing V (A) (QS!)
 				cost = {
 					{ "i", 12364, 1 },	-- Huge Emerald
 					{ "i", 14344, 1 },	-- Large Brilliant Shard
@@ -1019,7 +1025,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8807, {	-- Scrying Materials (H)
-				qi = 21382,	-- Logistics Task Briefing V (H)
+				qs = 21382,	-- Logistics Task Briefing V (H) (QS!)
 				cost = {
 					{ "i", 12364, 1 },	-- Huge Emerald
 					{ "i", 14344, 1 },	-- Large Brilliant Shard
@@ -1138,7 +1144,10 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				lvl = 54,
 			}),
 			q(8770, {	-- Target: Hive'Ashi Defenders
-				qi = 21749,	-- Combat Task Briefing I
+				qss = {
+					21246,	-- Combat Task Briefing I (QS!)
+					21749,	-- Combat Task Briefing I (QS!)
+				},
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1149,7 +1158,10 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8771, {	-- Target: Hive'Ashi Sandstalkers
-				qi = 21750,	-- Combat Task Briefing II
+				qss = {
+					21247,	-- Combat Task Briefing II (QS!)
+					21750,	-- Combat Task Briefing II (QS!)
+				},
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1160,7 +1172,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8501, {	-- Target: Hive'Ashi Stingers
-				qi = 20941,	-- Combat Task Briefing XII
+				qs = 20941,	-- Combat Task Briefing XII (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1171,7 +1183,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8502, {	-- Target: Hive'Ashi Workers
-				qi = 20942,	-- Combat Task Briefing III
+				qs = 20942,	-- Combat Task Briefing III (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1182,7 +1194,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8774, {	-- Target: Hive'Regal Ambushers
-				qi = 21252,	-- Combat Task Briefing VIII
+				qs = 21252,	-- Combat Task Briefing VIII (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1193,7 +1205,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8777, {	-- Target: Hive'Regal Burrowers
-				qi = 21256,	-- Combat Task Briefing XI
+				qs = 21256,	-- Combat Task Briefing XI (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1204,7 +1216,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8776, {	-- Target: Hive'Regal Slavemakers
-				qi = 21255,	-- Combat Task Briefing X
+				qs = 21255,	-- Combat Task Briefing X (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1215,7 +1227,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8775, {	-- Target: Hive'Regal Spitfires
-				qi = 21253,	-- Combat Task Briefing IX
+				qs = 21253,	-- Combat Task Briefing IX (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1226,7 +1238,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8539, {	-- Target: Hive'Zora Hive Sisters
-				qi = 21249,	-- Combat Task Briefing V
+				qs = 21249,	-- Combat Task Briefing V (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1237,7 +1249,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8773, {	-- Target: Hive'Zora Reavers
-				qi = 21248,	-- Combat Task Briefing IV
+				qs = 21248,	-- Combat Task Briefing IV (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1248,7 +1260,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8687, {	-- Target: Hive'Zora Tunnelers
-				qi = 21251,	-- Combat Task Briefing VII
+				qs = 21251,	-- Combat Task Briefing VII (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1259,7 +1271,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8772, {	-- Target: Hive'Zora Waywatchers
-				qi = 21250,	-- Combat Task Briefing VI
+				qs = 21250,	-- Combat Task Briefing VI (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1293,7 +1305,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				lvl = 54,
 			}),
 			q(8538, {	-- The Four Dukes
-				qi = 20948,	-- Tactical Task Briefing V
+				qs = 20948,	-- Tactical Task Briefing V (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1313,7 +1325,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8778, {	-- The Ironforge Brigade Needs Explosives!
-				qi = 21257,	-- Logistics Task Briefing IV (A)
+				qs = 21257,	-- Logistics Task Briefing IV (A) (QS!)
 				cost = {
 					{ "i", 15992, 10 },	-- Dense Blasting Powder
 					{ "i", 9061, 5 },	-- Goblin Rocket Fuel
@@ -1328,7 +1340,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8785, {	-- The Orgrimmar Legion Needs Mojo!
-				qi = 21258,	-- Logistics Task Briefing IV (H)
+				qs = 21258,	-- Logistics Task Briefing IV (H) (QS!)
 				cost = {
 					{ "i", 8152, 6 },	-- Flask of Big Mojo
 					{ "i", 8956, 8 },	-- Oil of Immolation
@@ -1415,7 +1427,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8829, {	-- The Ultimate Deception
-				qi = 21514,	-- Logistics Task Briefing XI
+				qs = 21514,	-- Logistics Task Briefing XI (QS!)
 				cost = {
 					{ "i", 12735, 3 },	-- Frayed Abomination Stitching
 					{ "i", 12753, 1 },	-- Skin of Shadow
@@ -1435,7 +1447,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				lvl = 54,
 			}),
 			q(8498, {	-- Twilight Battle Orders
-				qi = 20943,	-- Tactical Task Briefing X
+				qs = 20943,	-- Tactical Task Briefing X (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1458,7 +1470,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8740, {	-- Twilight Marauders
-				qi = 20944,	-- Tactical Task Briefing IX
+				qs = 20944,	-- Tactical Task Briefing IX (QS!)
 				repeatable = true,
 				lvl = 60,
 				groups = {
@@ -1496,7 +1508,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				lvl = 54,
 			}),
 			q(8782, {	-- Uniform Supplies (A)
-				qi = 21262,	-- Logistics Task Briefing VIII (A)
+				qs = 21262,	-- Logistics Task Briefing VIII (A) (QS!)
 				cost = {
 					{ "i", 14048, 2 },	-- Bolt of Runecloth
 					{ "i", 14227, 1 },	-- Ironweb Spider Silk
@@ -1510,7 +1522,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			q(8808, {	-- Uniform Supplies (H)
-				qi = 21384,	-- Logistics Task Briefing VIII (H)
+				qs = 21384,	-- Logistics Task Briefing VIII (H) (QS!)
 				cost = {
 					{ "i", 14048, 2 },	-- Bolt of Runecloth
 					{ "i", 14227, 1 },	-- Ironweb Spider Silk
