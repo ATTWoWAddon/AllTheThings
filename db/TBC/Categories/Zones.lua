@@ -9790,6 +9790,10 @@ n(6581,{coords={
 [1449]={{62.4,66}}}}),
 n(6585,{coords={
 [1449]={{68.5,12.7}}}})}),
+h(-55,{
+i(11020,{b=1,cost={{"i",11022,1},{"i",11018,2}},q=1,rwp=40003,g={
+i(11024,{b=1,q=1,g={
+i(11040,{q=1})}})}})}),
 h(-56,{
 i(11315,{b=1,providers={{"o",164958}},q=1}),
 i(11184,{providers={{"o",164658},{"o",164778}},q=1}),
@@ -11754,7 +11758,7 @@ s(117966,2445,{f=8,lvl=17,q=1}),
 s(128786,17188,{f=8,lvl=14,q=1})}}),
 n(12777,{coords={
 [1453]={{75,67.5}}},r=2,rwp=30002,sym={{"sub","pvp_gear_base",2,-249,-296},{"sub","pvp_gear_base",2,-248,-296},{"sub","pvp_gear_base",2,-247,-296},{"sub","pvp_gear_base",2,-299,-210},{"merge"},{"pop"},{"exclude","headerID",-101,-89},{"exclude","filterID",51,52,54,53}}}),
-n(12782,{description="Found within the Champion's Hall.",r=2,rwp=30002,sym={{"select","symselector",45},{"find","headerID",-101},{"pop"}}}),
+n(12782,{description="Found within the Champion's Hall.",r=2,rwp=30002,sym={{"select","symselector",46},{"find","headerID",-101},{"pop"}}}),
 n(1291,{coords={
 [1453]={{55,56}}},r=2,sym={{"select","symselector",7,8,13},{"pop"}},g={
 s(127915,16059,{f=10,q=1}),
@@ -11879,7 +11883,7 @@ r(2543,{itemID=728,learnedAt=75,q=1,requireSkill=185})}}),
 n(1295,{coords={
 [1453]={{54.8,55.6}}},r=2,sym={{"select","symselector",26,29,31},{"pop"}}}),
 n(12784,{awp=20001,coords={
-[1453]={{71.9,55.6}}},r=2,sym={{"select","symselector",45},{"pop"},{"where","headerID",-101},{"pop"}}}),
+[1453]={{71.9,55.6}}},r=2,sym={{"select","symselector",46},{"pop"},{"where","headerID",-101},{"pop"}}}),
 n(12783,{description="Found within the Champion's Hall.",pvp=1,r=2,g={
 mnt(22719,{awp=20001,b=1,cost={{"i",20558,30},{"i",20559,30},{"i",20560,30}},itemID=29465,lvl=60,pvp=1,q=4,races={3,7}}),
 mnt(22719,{b=1,itemID=18243,lvl=55,pvp=1,q=4,races={3,7},rwp=20001,u=2}),

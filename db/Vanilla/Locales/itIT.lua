@@ -477,9 +477,10 @@ L.FILL_CATALYST_DATA_CHECKBOX_TOOLTIP = "Mostra il risultato del Catalizzatore |
 L.FILL_COST_DATA_CHECKBOX_TOOLTIP = "Mostra tutti gli acquisti possibili con questo costo |T".._.asset("Currency")..":0|t\n\nNOTA: 'acquisto' è inteso in senso ampio: il 'costo' è richiesto/consumato/usato/esaurito/ecc. per ottenerlo."
 L.FILL_DYNAMIC_QUESTS_CHECKBOX = "Riempi missioni dinamiche"
 L.FILL_DYNAMIC_QUESTS_CHECKBOX_TOOLTIP = "Attiva questa opzione se vuoi che gli oggetti/valute usati per acquistare Cose collezionabili vengano riempiti con quegli acquisti sotto le missioni generate automaticamente.\n\nAd esempio, la finestra [Missioni mondiali] si comporterà come la mini lista invece che come la lista principale per quanto riguarda la visualizzazione dei costi.\nNota che nella maggior parte dei casi questo aumenterà molto il contenuto visibile nella finestra."
+L.FILL_GATHERING_NODES_CHECKBOX_TOOLTIP = "Riempie le erbe, i filoni e i banchi di pesci con ciò che danno.\nRiempie solo dove anche il symlink è attivo."
 L.FILL_NPC_DATA_CHECKBOX = "Riempi dati PNG"
 L.FILL_NPC_DATA_CHECKBOX_TOOLTIP = "Attiva questa opzione se vuoi riempire tutti i dati rilevanti di un PNG (bottino comune dei boss, bottino, ecc.). Questa opzione può causare molti duplicati, ma l'idea è che il PNG resti visibile se ti serve qualcosa che può fornire.\n\nNota: molti contenuti all'aperto di Dragonflight dipendono da questa impostazione attiva per essere accurati, dato che molti mostri rari condividono bottino comune.\n\nPredefinito: Disattivato"
-L.FILL_OBJECT_DATA_CHECKBOX_TOOLTIP = "Riempie i dati comuni forniti da un oggetto con fonte (es. nodi di estrazione/erbalismo/pesca)."
+L.FILL_OBJECT_DATA_CHECKBOX_TOOLTIP = "Riempie i dati comuni forniti da un oggetto con fonte (es. forzieri, avvisi di taglia e oggetti delle missioni)."
 L.FILL_SYMLINK_DATA_CHECKBOX_TOOLTIP = "Riempie i contenuti con disponibilità alternativa e rilevante tramite fonti aggiuntive.\nQuesto concetto serve di solito a mostrare contenuti che possono trovarsi in un gruppo generale 'Ricompense' (o simile) nella lista principale, ma che possono essere mostrati più chiaramente sotto fonti specifiche (più mercanti, ecc.) nella mini lista o nei tooltip.\n\nNOTA: i tooltip in cui è disponibile un symlink mostreranno questo testo:\n%s"
 L.FILL_UPGRADE_DATA_CHECKBOX_TOOLTIP = "Mostra ogni potenziamento |T".._.asset("Interface_Upgrade")..":0|t disponibile per l'oggetto\n\nIn una lista di ATT di solito appare se disponibile per lo stato predefinito dell'oggetto così come registrato; nei tooltip si basa sui dati grezzi dell'oggetto mostrato."
 L.FILLERS_EXPLANATION = "|cffFFFFFFI riempitivi sono meccanismi con cui dati aggiuntivi vengono 'inseriti' dentro/sotto altri contenuti di ATT in vari elementi dell'interfaccia, per mostrare l'ulteriore utilizzo o scopo di una Cosa. Ad esempio, mostrare gli acquisti possibili con un oggetto sarebbe compito di un 'riempitivo'.\nQuesta pagina ti permette di scegliere quali riempitivi saranno attivi in ATT.|r"
@@ -514,6 +515,8 @@ L.FOLLOWERS_CHECKBOX = "|T" .. _.asset("Expansion_WOD") .. ":0|t Seguaci & Avven
 L.FOLLOWERS_CHECKBOX_TOOLTIP = "Attiva questa opzione per tracciare seguaci e campioni.\n\nAd es.: seguaci della Guarnigione, campioni delle Sale di Classe di Legion, seguaci della campagna di BFA e avventurieri di SL."
 L.FOR_CREATURES_CHECKBOX = "Per le creature"
 L.FOR_CREATURES_CHECKBOX_TOOLTIP = "Attiva questa opzione se vuoi vedere le posizioni delle fonti per le creature."
+L.FOR_GATHERING_NODES_CHECKBOX = "Per i punti di raccolta"
+L.FOR_GATHERING_NODES_CHECKBOX_TOOLTIP = "Attiva questa opzione se vuoi vedere tra le posizioni delle fonti le erbe, i filoni e i banchi di pesci che danno un oggetto."
 L.FOR_THINGS_CHECKBOX = "Per le Cose"
 L.FOR_THINGS_CHECKBOX_TOOLTIP = "Attiva questa opzione se vuoi vedere le posizioni delle fonti per le Cose."
 L.FOR_UNSORTED_CHECKBOX = "Per i non ordinati"
@@ -527,6 +530,7 @@ L.FUTURE_UNOBTAINABLE_MAXIMUM_PATCH = "Patch massima"
 L.FUTURE_UNOBTAINABLE_NONCOLLECTIBLE_DESC = "Premi questo pulsante per escludere o includere gli oggetti non collezionabili, come le armi da lancio e le reliquie."
 L.FUTURE_UNOBTAINABLE_TOOLTIP = "Contenuti che è confermato, o molto probabile, diventeranno non ottenibili in una futura patch nota."
 L.GARRISON_BUILDINGS_REQUIRE_GARRISON = "A causa di un problema/una limitazione dell'API di Blizzard, questo può essere memorizzato correttamente come collezionato solo all'interno della tua guarnigione"
+L.GATHERING_NODES = "Punti di raccolta"
 L.GENERAL_CONTENT = "Contenuti generali"
 L.GENERAL_PAGE = "Generale"
 L.GENERAL_THINGS_LABEL = "Cose generali"
@@ -1254,6 +1258,7 @@ localize(L.HEADER_NAMES, {
 	[-483] = "Scettro delle Sabbie Mutevoli",
 	[-586] = "Pesce di stagione: spigola estiva",
 	[-587] = "Pesce di stagione: calamari invernali",
+	[-647] = "Raccolta",
 	[-724] = "Anziani dei Regni Orientali",
 	[-725] = "Anziani di Kalimdor",
 	[-726] = "Anziani dell'Alleanza",
@@ -1683,7 +1688,6 @@ localize(ObjectNames, {
 	[181672] = "Effige dell'Uomo di Paglia",
 	[201579] = "Frammento a Incastro",
 	[207724] = "Pezzi del Relitto",
-	[253069] = "Loto Nerissimo",
 })
 for key,value in pairs({
 	[3] = "Saldo Battle.net",

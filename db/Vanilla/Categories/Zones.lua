@@ -8216,6 +8216,10 @@ n(6581,{coords={
 [1449]={{62.4,66}}}}),
 n(6585,{coords={
 [1449]={{68.5,12.7}}}})}),
+h(-55,{
+i(11020,{b=1,cost={{"i",11022,1},{"i",11018,2}},q=1,rwp=40003,g={
+i(11024,{b=1,q=1,g={
+i(11040,{q=1})}})}})}),
 h(-56,{
 i(11315,{b=1,providers={{"o",164958}},q=1}),
 i(11184,{providers={{"o",164658},{"o",164778}},q=1}),
@@ -9795,7 +9799,7 @@ n(1319,{coords={
 s(156831,2445,{f=8,lvl=17,q=1}),
 s(163288,17188,{f=8,lvl=14,q=1})}}),
 n(12777,{description="Found within the Champion's Hall.",r=2,rwp=30002,sym={{"sub","pvp_gear_base",1,-210},{"merge"},{"pop"},{"exclude","headerID",-101},{"exclude","f",53,51}}}),
-n(12782,{description="Found within the Champion's Hall.",r=2,rwp=30002,sym={{"select","symselector",45},{"find","headerID",-101},{"pop"}}}),
+n(12782,{description="Found within the Champion's Hall.",r=2,rwp=30002,sym={{"select","symselector",46},{"find","headerID",-101},{"pop"}}}),
 n(1291,{coords={
 [1453]={{55,56}}},r=2,sym={{"select","symselector",7,8,13},{"pop"}},g={
 s(162718,16059,{f=10,q=1}),

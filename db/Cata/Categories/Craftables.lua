@@ -1,7 +1,7 @@
 ﻿---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
-local ach,ah,cat,crit,flt,h,i,mnt,n,o,p,prof,r,s,sp,toy,x=_.CreateAchievement,_.CreateHeader,_.CreateCategory,_.CreateAchievementCriteria,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateRecipe,_.CreateItemSource,_.CreateSpell,_.CreateToy,_.CreateExpansion;
+local ach,ah,cat,flt,h,i,mnt,n,o,p,prof,r,s,sp,toy,x=_.CreateAchievement,_.CreateHeader,_.CreateCategory,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateRecipe,_.CreateItemSource,_.CreateSpell,_.CreateToy,_.CreateExpansion;
 categories.Craftables=
 h(-23,{DontEnforceSkillRequirements=1,SortPriority=20,g={
 x(1,{awp=10100,g={
@@ -1005,32 +1005,30 @@ i(6643,{q=1}),
 i(8366,{lvl=25,q=1}),
 i(6351,{q=1}),
 i(13874,{q=1}),
-i(21150,{maps_disp={199,210,1413,1417,1419,1421,1422,1423,1424,1425,1434,1435,1436,1437,1439,1440,1441,1442,1443,1444,1445,1446,1447,1449,1450},providers={{"o",180682},{"o",180683},{"o",180685},{"o",180901}},q=1}),
+i(21150,{maps_disp={199,210,1413,1417,1419,1421,1422,1423,1424,1425,1434,1435,1436,1437,1439,1440,1441,1442,1443,1444,1445,1446,1447,1449,1450},q=1}),
 i(6307,{q=1}),
-i(21228,{maps_disp={1419,1423,1435,1441,1446},providers={{"o",180712},{"o",180751}},q=1}),
+i(21228,{maps_disp={1419,1423,1435,1441,1446},q=1}),
 i(13918,{q=1}),
 i(6357,{q=1}),
-i(20708,{maps_disp={1413,1421,1431,1433,1436,1439,1447},providers={{"o",180655},{"o",180658}},q=1}),
+i(20708,{maps_disp={1413,1421,1431,1433,1436,1439,1447},q=1}),
 i(6352,{q=1}),
-i(21113,{maps_disp={1424,1437,1440,1442},providers={{"o",180662}},q=1}),
-i(21151,{f=55,providers={{"o",180655},{"o",180656},{"o",180658},{"o",180662},{"o",180663},{"o",180682},{"o",180683},{"o",180685},{"o",180712},{"o",180751},{"o",180901}},q=1}),
-i(20709,{f=55,maps_disp={1413,1421,1431,1433,1436,1439,1447},providers={{"o",180655}},q=1})}),
+i(21113,{maps_disp={1424,1437,1440,1442},q=1}),
+i(21151,{f=55,q=1}),
+i(20709,{f=55,maps_disp={1413,1421,1431,1433,1436,1439,1447},q=1})}),
 flt(57,{
 s(121176,6366,{f=57,learnedAt=50,lvl=15,maps_disp={1417,1424,1433,1434,1437,1440},q=1,requireSkill=356})}),
 flt(200,{
 r(43308,{awp=20300,b=1,description="Can be fished from schools.",itemID=34109,learnedAt=100,q=1,requireSkill=356})}),
 i(13888,{lvl=45,maps_disp={1419,1435},q=1}),
-i(6522,{coords={
-[1413]={{37.3,45.9},{39.9,74.9},{56,80.6}}},f=55,providers={{"o",180658}},q=1}),
-i(6359,{maps_disp={199,210,1413,1417,1419,1421,1424,1425,1434,1435,1436,1437,1439,1440,1441,1443,1444,1445,1446,1447},providers={{"o",180683}},q=1}),
+i(6522,{f=55,maps_disp={1413},q=1}),
+i(6359,{maps_disp={199,210,1413,1417,1419,1421,1424,1425,1434,1435,1436,1437,1439,1440,1441,1443,1444,1445,1446,1447},q=1}),
 i(13893,{f=55,lvl=45,maps_disp={1419,1435},q=1}),
-i(13757,{coords={
-[1451]={{60.6,71.7}}},maps_disp={1430,1452},q=1}),
-i(6358,{maps_disp={199,210,1413,1417,1419,1421,1424,1425,1434,1435,1436,1437,1439,1440,1441,1443,1444,1445,1446,1447},providers={{"o",180682}},q=1}),
+i(13757,{maps_disp={1430,1451,1452},q=1}),
+i(6358,{maps_disp={199,210,1413,1417,1419,1421,1424,1425,1434,1435,1436,1437,1439,1440,1441,1443,1444,1445,1446,1447},q=1}),
 i(6291,{maps_disp={1412,1420,1426,1429},q=1}),
 i(6308,{lvl=15,maps_disp={1431,1433,1440,1442},q=1}),
 i(13754,{lvl=35,maps_disp={1446},q=1}),
-i(21153,{lvl=30,maps_disp={1417,1419,1422,1423,1425,1442,1443,1444,1445,1449,1450},providers={{"o",180684}},q=1}),
+i(21153,{lvl=30,maps_disp={1417,1419,1422,1423,1425,1442,1443,1444,1445,1449,1450},q=1}),
 i(6317,{lvl=5,maps_disp={1432},q=1}),
 i(6289,{lvl=5,maps_disp={1426,1453,1454,1455,1456,1457},q=1}),
 i(8365,{lvl=25,maps_disp={1422,1423,1443,1444,1445,1450},q=1}),
@@ -1038,122 +1036,44 @@ i(13759,{description="Can be caught in inland waters and waterways during night 
 i(6361,{lvl=5,maps_disp={217,1439,1942,1950},q=1}),
 i(13758,{lvl=35,maps_disp={1448,1450},q=1}),
 i(6362,{lvl=25,maps_disp={1443},q=1}),
-i(21071,{lvl=10,maps_disp={1421,1424,1431,1432,1433,1437,1440},providers={{"o",180656},{"o",180663}},q=1}),
+i(21071,{lvl=10,maps_disp={1421,1424,1431,1432,1433,1437,1440},q=1}),
 i(6303,{maps_disp={1411,1438,1943},q=1}),
 i(4603,{lvl=35,maps_disp={1418,1446},q=1}),
-i(13760,{coords={
-[1451]={{60.6,71.7}}},description="Can be caught in inland waters and waterways during day time: 06:00/6am to 21:00/9pm server time.",lvl=35,q=1}),
+i(13760,{description="Can be caught in inland waters and waterways during day time: 06:00/6am to 21:00/9pm server time.",lvl=35,maps_disp={1451},q=1}),
 i(13889,{lvl=45,maps_disp={1419,1449,1451,1452},q=1}),
-i(13422,{maps_disp={1419,1435,1446},providers={{"o",180712}},q=1}),
-o(180683,{maps={199,1413,1417,1419,1421,1424,1425,1435,1436,1437,1439,1440,1441,1443,1444,1445,1446,1447}}),
-o(180657),
-o(180752),
-o(180902),
-o(180684,{maps={1417,1419,1422,1423,1425,1442,1443,1444,1445,1449,1450}}),
-o(180682,{maps_disp={199,1413,1417,1419,1421,1424,1425,1435,1436,1437,1439,1440,1441,1443,1444,1445,1446,1447}}),
-o(180656,{rwp=50100}),
-o(180663,{rwp=50100}),
-o(180658,{coords={
-[1413]={{37.3,45.9},{39.9,74.9},{56,80.6}}}}),
-o(180712,{maps={1419,1435,1446}}),
-o(180901,{maps={210,1434},g={
-crit(3873,{achID=1257,awp=30002,id=1,maps={210,1434},providers={{"o",180901}},requireSkill=356})}}),
-o(180655,{maps={1413,1421,1431,1433,1436,1439,1447}}),
-o(180751,{maps={1419,1423,1435,1441,1446},g={
-crit(3876,{achID=1257,awp=30002,id=1,maps={1419,1423,1435,1441,1446},providers={{"o",180751}},requireSkill=356})}}),
-o(180662,{maps={1424,1437,1440,1442},g={
-crit(3874,{achID=1257,awp=30002,id=1,maps={1417,1424,1437,1440,1442},providers={{"o",180662}},requireSkill=356})}}),
-o(180685,{maps={1422,1443,1444,1445,1446},g={
-crit(3875,{achID=1257,awp=30002,id=1,maps={1422,1443,1444,1445},providers={{"o",180685}},requireSkill=356})}})}}),
+i(13422,{maps_disp={1419,1435,1446},q=1})}}),
 prof(182,{description="It is beneficial to gather all herbs in the area even if you only need specific herbs because the node spawns are often connected.",g={
 ah(2366,{type="s",g={
-o(142141,{learnedAt=220,maps={300,317,1422,1423},requireSkill=182,rwp=40003,u=2}),
-o(176642,{learnedAt=220,maps={1448},requireSkill=182,rwp=40003,u=2}),
-o(176589,{description="Black Lotus is a rare spawn, and can spawn in place of other herbs. Please let us know in the ATT discord if the listed zones does not reflect the current spawn locations.",learnedAt=300,maps={1419,1451},requireSkill=182}),
-o(142143,{coords={
-[1444]={{46.65,18.9},{48.05,13.3},{49.2,5.9},{49.35,23.2},{52.8,13.9},{53.5,7.5},{62.9,51.5},{64.9,58.1},{72.1,52.85},{75.3,46.2}}},learnedAt=235,requireSkill=182}),
-o(1621,{learnedAt=70,maps={1413,1424,1431,1437,1439,1442,1447},requireSkill=182}),
-o(3729,{learnedAt=70,maps={1413},requireSkill=182}),
-o(1622,{learnedAt=100,maps={1424,1431,1434,1440,1442},requireSkill=182}),
-o(3730,{learnedAt=100,maps={1413,1442},requireSkill=182}),
-o(2044,{coords={
-[1418]={{33.5,52.7}}},learnedAt=195,requireSkill=182}),
-o(176584,{learnedAt=270,maps={1419,1428,1448,1451},requireSkill=182}),
-o(176693,{learnedAt=270,maps={1448},requireSkill=182,rwp=40003,u=2}),
-o(1619,{learnedAt=15,maps={1411,1412,1420,1421,1426,1429,1436,1438},requireSkill=182}),
-o(3726,{coords={
-[1413]={{65.8,13.5},{66.7,52.5},{67,23.2}}},learnedAt=15,requireSkill=182}),
-o(2042,{learnedAt=160,maps={210,1422,1444},requireSkill=182}),
-o(2866,{learnedAt=205,maps={1418,1427,1428,1446},requireSkill=182}),
-o(206085,{awp=40003,coords={
-[1424]={{47,26}}},description="Found all over Alterac Mountains",learnedAt=125,requireSkill=182}),
-o(142144,{coords={
-[1449]={{64.3,16.3}},
-[1946]={{17.25,9.2},{74.4,92.2}}},learnedAt=245,requireSkill=182}),
-o(176583,{learnedAt=260,maps={1418,1435,1448,1449,1451},requireSkill=182}),
-o(176638,{learnedAt=260,maps={1448},requireSkill=182,rwp=40003,u=2}),
-o(2046,{learnedAt=170,maps={199,210,1417,1425,1444,1445},requireSkill=182}),
-o(1628,{coords={
-[1431]={{20,40}}},learnedAt=120,requireSkill=182}),
-o(142145,{coords={
-[1419]={{53.5,46.5}},
-[1440]={{84.1,71.65}},
-[1443]={{50,80}}},learnedAt=250,maps={1448},requireSkill=182}),
-o(176637,{learnedAt=250,maps={1448},requireSkill=182,rwp=40003,u=2}),
-o(176588,{learnedAt=290,maps={1452},requireSkill=182}),
-o(2043,{learnedAt=185,maps={199,210,1417,1422,1423,1425,1444,1445},requireSkill=182}),
-o(1624,{learnedAt=125,maps={199,1417,1422,1425,1431,1434,1437,1444},requireSkill=182}),
-o(2041,{learnedAt=150,maps={199,1417,1423,1425,1434,1437,1445},requireSkill=182}),
-o(1620,{learnedAt=50,maps={1413,1421,1424,1432,1436,1437,1438,1439,1447},requireSkill=182}),
-o(3727,{learnedAt=50,maps={1413},requireSkill=182}),
-o(176586,{learnedAt=280,maps={1419,1449,1451,1452},requireSkill=182}),
-o(176640,{learnedAt=280,maps={1448},requireSkill=182,rwp=40003,u=2}),
-o(1618,{maps={1411,1412,1420,1426,1429,1432,1436,1438,1439},requireSkill=182}),
-o(3724,{maps={1413},requireSkill=182}),
-o(142140,{coords={
-[1448]={{38.6,67.5},{39.45,45.1},{42.2,36.1},{49.35,30.85},{56.95,85.55}}},learnedAt=210,requireSkill=182}),
-o(1617,{maps={1411,1412,1420,1421,1426,1429,1432,1436,1438,1439},requireSkill=182}),
-o(3725,{maps={1413},requireSkill=182}),
-o(176587,{learnedAt=285,maps={1435},requireSkill=182}),
-o(176641,{learnedAt=285,maps={1448},requireSkill=182,rwp=40003,u=2}),
-o(2045,{learnedAt=85,maps={210,1421,1424,1425,1434,1435,1436,1437,1439,1440,1441,1445},requireSkill=182}),
-o(142142,{learnedAt=230,maps={1418,1423,1427,1428,1441,1446,1451},requireSkill=182}),
-o(176636,{learnedAt=230,maps={1448},requireSkill=182,rwp=40003,u=2}),
-o(1623,{learnedAt=115,maps={1417,1434,1437,1440,1442,1443},requireSkill=182}),
-i(8836,{providers={{"o",142141},{"o",176642}},q=1,rwp=40003,u=2}),
-i(13468,{maps_disp={1419,1451},providers={{"o",176589},{"o",253069}},q=2}),
-i(8839,{maps_disp={1444},providers={{"o",142143}},q=1}),
-i(2450,{maps_disp={1413,1424,1431,1437,1439,1442,1447},providers={{"o",1621},{"o",3729},{"o",206085}},q=1}),
-i(2453,{maps_disp={1424,1431,1434,1440,1442},providers={{"o",1622},{"o",3730},{"o",206085}},q=1}),
-i(3819,{maps_disp={1418},providers={{"o",2044}},q=1}),
-i(13463,{maps_disp={1419,1428,1448,1451},providers={{"o",176584}},q=1}),
-i(2449,{maps_disp={1411,1412,1420,1421,1426,1429,1436,1438},providers={{"o",1619},{"o",3726}},q=1}),
-i(3818,{maps_disp={210,1422,1444},providers={{"o",2042}},q=1}),
-i(4625,{maps_disp={1418,1427,1428,1446},providers={{"o",2866}},q=1}),
-i(8845,{maps_disp={1449,1946},providers={{"o",142144}},q=1}),
-i(13464,{maps_disp={1418,1435,1448,1449,1451},providers={{"o",176583}},q=1}),
-i(3821,{maps_disp={199,210,1417,1425,1444,1445},providers={{"o",2046}},q=1}),
-i(3369,{maps_disp={1431},providers={{"o",1628}},q=1}),
-i(8846,{maps_disp={1419,1440,1443,1448},providers={{"o",142145}},q=1}),
-i(13467,{maps_disp={1452},providers={{"o",176588}},q=1}),
-i(3358,{maps_disp={199,210,1417,1422,1423,1425,1444,1445},providers={{"o",2043}},q=1}),
-i(3356,{maps_disp={199,1417,1422,1425,1431,1434,1437,1444},providers={{"o",1624}},q=1}),
-i(3357,{maps_disp={199,1417,1423,1425,1434,1437,1445},providers={{"o",2041}},q=1}),
-i(785,{maps_disp={1413,1421,1424,1432,1436,1437,1438,1439,1447},providers={{"o",1620},{"o",3727},{"o",206085}},q=1}),
-i(13465,{maps_disp={1419,1448,1449,1451,1452},providers={{"o",176586}},q=1}),
-i(2447,{maps_disp={1411,1412,1420,1426,1429,1432,1436,1438,1439},providers={{"o",1618},{"o",3724}},q=1}),
-i(8831,{maps_disp={1448},providers={{"o",142140}},q=1}),
-i(765,{maps_disp={1411,1412,1420,1421,1426,1429,1432,1436,1438,1439},providers={{"o",1617},{"o",3725}},q=1}),
-i(13466,{maps_disp={1435},providers={{"o",176587}},q=1}),
-i(3820,{maps_disp={210,1421,1424,1425,1434,1435,1436,1437,1439,1440,1441,1445},providers={{"o",2045}},q=1}),
-i(8838,{maps_disp={1418,1423,1427,1428,1441,1446,1451},providers={{"o",142142}},q=1}),
-i(2452,{maps_disp={1413,1421,1424,1431,1432,1436,1437,1438,1439,1442,1447},providers={{"o",1620},{"o",1621},{"o",3727},{"o",3729}},q=1}),
-i(3355,{maps_disp={1417,1434,1437,1440,1442,1443},providers={{"o",1623}},q=1}),
-i(8153,{providers={{"o",142140}},q=2})}}),
-flt(50,{
-i(11020,{b=1,cost={{"i",11022,1},{"i",11018,2}},q=1,rwp=40003,u=2,g={
-i(11024,{b=1,q=1,u=2,g={
-i(11040,{q=1,u=2})}})}})})}}),
+i(8836,{q=1,rwp=40003,u=2}),
+i(13468,{q=2}),
+i(8839,{q=1}),
+i(2450,{q=1}),
+i(2453,{q=1}),
+i(3819,{q=1}),
+i(13463,{providers={},q=1}),
+i(2449,{q=1}),
+i(3818,{q=1}),
+i(4625,{q=1}),
+i(8845,{q=1}),
+i(13464,{providers={},q=1}),
+i(3821,{q=1}),
+i(3369,{q=1}),
+i(8846,{q=1}),
+i(13467,{q=1}),
+i(3358,{q=1}),
+i(3356,{q=1}),
+i(3357,{q=1}),
+i(785,{q=1}),
+i(13465,{providers={},q=1}),
+i(2447,{q=1}),
+i(8831,{providers={},q=1}),
+i(765,{q=1}),
+i(13466,{q=1}),
+i(3820,{q=1}),
+i(8838,{providers={},q=1}),
+i(2452,{q=1}),
+i(3355,{q=1}),
+i(8153,{q=2})}})}}),
 prof(773,{
 ah(51005,{type="s",g={
 i(39151,{providers={{"i",765},{"i",2447},{"i",2449}},q=1}),
@@ -1784,92 +1704,40 @@ i(4304,{q=1}),
 i(8218,{f=113,q=2,rwp=40001,u=2})})}),
 prof(186,{description="Mining veins are usually found on uneven terrain and mountainsides as well as inside caves. It is beneficial to mine all veins in the area even if you only need specific ore because the node spawns are often connected.",g={
 sp(2575,{
-o(1731,{maps={1411,1412,1413,1420,1421,1426,1429,1432,1436,1439,1447,1941,1943,1950},requireSkill=186}),
-o(2055,{coords={
-[1433]={{20.7,27}}},requireSkill=186}),
-o(103713,{r=1,requireSkill=186}),
-o(3763,{maps={1413},requireSkill=186}),
-o(181248,{awp=20001,coords={
-[1942]={{30,50}}},requireSkill=186}),
-o(165658,{learnedAt=230,maps={232,242},requireSkill=186}),
-o(1734,{coords={
-[1441]={{44.1,37.2}}},description="Gold Vein is a rare spawn in place of Iron Deposits and Mithril Deposits.",learnedAt=155,maps={199,210,1417,1418,1422,1423,1425,1427,1428,1443,1444,1446},requireSkill=186}),
-o(150080,{coords={
-[1419]={{50.4,10.3}}},learnedAt=155,r=1,requireSkill=186}),
-o(181109,{learnedAt=155,maps={1448},requireSkill=186}),
-o(73941,{coords={
-[1441]={{66.1,86.2}},
-[1444]={{73.5,63.5},{76.8,61.5}}},learnedAt=155,requireSkill=186}),
-o(1735,{learnedAt=125,maps={199,210,1417,1418,1422,1423,1425,1443,1444},requireSkill=186}),
-o(2040,{learnedAt=175,maps={1417,1418,1423,1427,1428,1441,1444,1446},requireSkill=186}),
-o(150079,{coords={
-[1419]={{50.4,10.3}}},learnedAt=175,r=1,requireSkill=186}),
-o(176645,{learnedAt=175,maps={1448},requireSkill=186}),
-o(123310,{coords={
-[1441]={{66.1,86.2}},
-[1444]={{73.5,63.5},{76.8,61.5}}},learnedAt=175,requireSkill=186}),
-o(181069,{learnedAt=305,maps={247,320},requireSkill=186}),
-o(181068,{learnedAt=305,maps={247,320},requireSkill=186}),
-o(73940,{coords={
-[1441]={{66.1,86.2}}},learnedAt=75,requireSkill=186}),
-o(1733,{learnedAt=75,maps={199,210,1417,1418,1422,1423,1424,1425,1431,1434,1437,1440,1442,1443,1444},requireSkill=186}),
-o(105569,{coords={
-[1424]={{33.5,72}}},learnedAt=75,r=1,requireSkill=186}),
-o(177388,{learnedAt=275,maps={1451},requireSkill=186}),
-o(123848,{coords={
-[1449]={{50,81.2}}},learnedAt=245,requireSkill=186}),
-o(175404,{learnedAt=275,maps={1419,1435,1449,1451,1452},requireSkill=186}),
-o(324,{learnedAt=245,maps={1419,1435,1449,1451,1452},requireSkill=186}),
-o(150082,{learnedAt=245,maps={1419},r=1,requireSkill=186}),
-o(176643,{learnedAt=245,maps={1448},requireSkill=186}),
-o(1732,{learnedAt=65,maps={1424,1434,1437,1440,1442},requireSkill=186}),
-o(103711,{coords={
-[1424]={{33.5,72}}},learnedAt=65,r=1,requireSkill=186}),
-o(2054,{coords={
-[1433]={{20.7,27}}},learnedAt=65,requireSkill=186}),
-o(3764,{learnedAt=65,maps={1413},requireSkill=186}),
-o(181249,{awp=20001,coords={
-[1942]={{30,50}}},learnedAt=65,requireSkill=186}),
-o(123309,{coords={
-[1449]={{50,81.2}}},learnedAt=230,maps={1451},requireSkill=186}),
-o(2047,{learnedAt=230,maps={1418,1419,1423,1427,1428,1435,1441,1444,1446,1448,1449,1451,1452},requireSkill=186}),
-o(150081,{coords={
-[1419]={{50.4,10.3}}},learnedAt=230,r=1,requireSkill=186}),
-o(181108,{learnedAt=230,maps={1448},requireSkill=186}),
-i(2770,{maps_disp={1411,1412,1413,1420,1421,1426,1429,1432,1436,1439,1447,1941,1942,1943,1950},providers={{"o",1731}},q=1}),
-i(11370,{maps_disp={232,242},providers={{"o",165658}},q=1}),
-i(2776,{maps_disp={199,210,1417,1418,1422,1423,1425,1427,1428,1441,1443,1444,1446,1448},providers={{"o",1734},{"o",73941}},q=2}),
-i(2772,{maps_disp={199,210,1417,1418,1422,1423,1425,1443,1444},providers={{"o",1735}},q=1}),
-i(22203,{maps_disp={247,320},phase=15,providers={{"o",181068},{"o",181069}},q=1}),
-i(3858,{maps_disp={1418,1423,1427,1428,1441,1444,1446,1448},providers={{"o",2040}},q=1}),
-i(2775,{description="Silver Veins is a rare spawn in place of Tin Veins and Iron Deposits.",maps_disp={199,210,1417,1418,1422,1423,1424,1425,1431,1434,1437,1440,1442,1443,1444},providers={{"o",1733},{"o",73940}},q=2}),
-i(22202,{maps_disp={247,320},phase=15,providers={{"o",181068},{"o",181069}},q=1}),
-i(10620,{maps_disp={1419,1435,1449,1451,1452},providers={{"o",324},{"o",123848},{"o",175404},{"o",177388}},q=1}),
-i(2771,{maps_disp={1424,1434,1437,1440,1442},providers={{"o",1732}},q=1}),
-i(7911,{description="Truesilver Deposits is a rare spawn in place of Mithril Deposits and Thorium Veins.",maps_disp={1418,1419,1423,1427,1428,1435,1441,1444,1446,1448,1449,1451,1452},providers={{"o",2047},{"o",123309}},q=2}),
-i(2836,{maps_disp={1424,1431,1434,1437,1440,1442},providers={{"o",1732}},q=1}),
-i(12365,{maps_disp={1419,1435,1449,1451,1452},providers={{"o",324},{"o",123848},{"o",175404},{"o",177388}},q=1}),
-i(2838,{maps_disp={199,210,1417,1418,1422,1423,1425,1443,1444},providers={{"o",1735}},q=1}),
-i(2835,{maps_disp={1411,1412,1413,1420,1421,1426,1429,1432,1436,1439,1447,1941,1942,1943,1950},providers={{"o",1731}},q=1}),
-i(7912,{maps_disp={1419,1435,1449,1451,1452},providers={{"o",2040}},q=1}),
-i(12363,{description="Arcane Crystal is most reliably obtainable from mining veins, although the droprate is low. |CFFFF0000You cannot get it from prospecting.|r",maps_disp={1419,1435,1449,1451,1452},providers={{"o",324},{"o",123848},{"o",175404},{"o",177388}},q=2}),
-i(9262,{description="This gem is most reliably obtained from mining veins, although the droprate is 1%.",providers={{"o",324},{"o",2040}},q=1}),
-i(11382,{maps_disp={232,242},providers={{"o",165658}},q=2}),
-i(8150,{description="Can drop from any highlevel earth elemental and construct creatures, and miners can get additional yield from mining the corpse.",maps_disp={230,242,280},q=1}),
-i(19774,{phase=14,providers={{"o",180215}},rwp=40003,u=2}),
-i(7909,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",maps_disp={1418,1423,1427,1428,1441,1444,1446,1448},q=2}),
-i(12800,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",maps_disp={1419,1435,1449,1451,1452},q=2}),
-i(12361,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",maps_disp={1419,1435,1449,1451,1452},q=2}),
-i(3864,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",maps_disp={199,210,1417,1418,1422,1423,1425,1427,1428,1441,1443,1444,1446,1448},q=2}),
-i(12364,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",maps_disp={1419,1435,1449,1451,1452},q=2}),
-i(1529,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",maps_disp={199,210,1417,1418,1422,1423,1425,1443,1444},q=2}),
-i(12799,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",maps_disp={1419,1435,1449,1451,1452},q=2}),
-i(1705,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",maps_disp={199,210,1417,1418,1422,1423,1424,1425,1431,1434,1437,1440,1442,1443,1444},q=2}),
-i(774,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",maps_disp={1411,1412,1413,1420,1421,1426,1429,1432,1436,1439},q=2}),
-i(1206,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",maps_disp={1424,1431,1434,1437,1440,1442},q=2}),
-i(1210,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",maps_disp={1424,1431,1434,1437,1440,1442},q=2}),
-i(7910,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",maps_disp={1418,1423,1427,1428,1441,1444,1446,1448},q=2}),
-i(818,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",maps_disp={1411,1412,1413,1420,1421,1426,1429,1432,1436,1439},q=2})}),
+i(2770,{q=1}),
+i(11370,{q=1}),
+i(2776,{q=2}),
+i(2772,{q=1}),
+i(22203,{phase=15,q=1}),
+i(3858,{q=1}),
+i(2775,{description="Silver Veins is a rare spawn in place of Tin Veins and Iron Deposits.",q=2}),
+i(22202,{phase=15,q=1}),
+i(10620,{providers={},q=1}),
+i(2771,{q=1}),
+i(7911,{description="Truesilver Deposits is a rare spawn in place of Mithril Deposits and Thorium Veins.",q=2}),
+i(2836,{q=1}),
+i(12365,{providers={},q=1}),
+i(2838,{q=1}),
+i(2835,{q=1}),
+i(7912,{q=1}),
+i(12363,{description="Arcane Crystal is most reliably obtainable from mining veins, although the droprate is low. |CFFFF0000You cannot get it from prospecting.|r",providers={{"o",324}},q=2}),
+i(9262,{description="This gem is most reliably obtained from mining veins, although the droprate is 1%.",q=1}),
+i(11382,{q=2}),
+i(8150,{description="Can drop from any highlevel earth elemental and construct creatures, and miners can get additional yield from mining the corpse.",q=1}),
+i(19774,{phase=14,rwp=40003,u=2}),
+i(7909,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",q=2}),
+i(12800,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",q=2}),
+i(12361,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",q=2}),
+i(3864,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",q=2}),
+i(12364,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",q=2}),
+i(1529,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",q=2}),
+i(12799,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",q=2}),
+i(1705,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",q=2}),
+i(774,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",q=2}),
+i(1206,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",q=2}),
+i(1210,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",q=2}),
+i(7910,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",q=2}),
+i(818,{description="This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",q=2})}),
 flt(57,{
 s(118338,2901,{collectible=false,f=2,q=1})}),
 ah(2656,{type="s",g={
@@ -2633,80 +2501,48 @@ i(35286,{awp=20400,maps_disp={1957},phase=21,q=1,g={
 i(35287,{f=55,lvl=55,q=1})}}),
 i(33823,{awp=20300,maps_disp={1430},phase=20,q=1}),
 i(33824,{awp=20300,maps_disp={1430},phase=20,q=1}),
-i(27513,{maps_disp={1946,1951,1952},providers={{"o",182951},{"o",182952},{"o",182953},{"o",182954},{"o",182956},{"o",182957},{"o",182958},{"o",182959}},q=1}),
-i(27516,{maps_disp={1946,1951,1952},providers={{"o",182951},{"o",182952},{"o",182953},{"o",182954},{"o",182956},{"o",182957},{"o",182958},{"o",182959}},q=1}),
-i(27435,{maps_disp={1951},providers={{"o",182958}},q=1}),
-i(27439,{coords={
-[1952]={{46.6,40.7},{59.6,59.85},{66,78.3}}},providers={{"o",182957}},q=1}),
+i(27513,{maps_disp={1946,1951,1952},q=1}),
+i(27516,{maps_disp={1946,1951,1952},q=1}),
+i(27435,{maps_disp={1951},q=1}),
+i(27439,{maps_disp={1952},q=1}),
 i(35285,{awp=20400,lvl=55,maps_disp={1957},phase=21,q=1}),
-i(27438,{maps_disp={1952},providers={{"o",182954},{"o",182956},{"o",182957}},q=1}),
-i(27442,{maps_disp={1946,1951,1952},providers={{"o",182951},{"o",182952},{"o",182953},{"o",182954},{"o",182956},{"o",182957},{"o",182958},{"o",182959}}}),
-i(27481,{providers={{"o",182952}},q=1}),
-i(27515,{maps_disp={1946,1951,1952},providers={{"o",182951},{"o",182952},{"o",182953},{"o",182954},{"o",182956},{"o",182957},{"o",182958},{"o",182959}},q=1}),
-i(27437,{maps_disp={1951},providers={{"o",182959}},q=1}),
-i(27511,{maps_disp={1946,1951,1952},providers={{"o",182951},{"o",182952},{"o",182953},{"o",182954},{"o",182956},{"o",182957},{"o",182958},{"o",182959}},q=1}),
+i(27438,{maps_disp={1952},q=1}),
+i(27442,{maps_disp={1946,1951,1952}}),
+i(27481,{q=1}),
+i(27515,{maps_disp={1946,1951,1952},q=1}),
+i(27437,{maps_disp={1951},q=1}),
+i(27511,{maps_disp={1946,1951,1952},q=1}),
 i(34867,{awp=20400,maps_disp={1944,1948},q=1}),
-i(27388,{b=1,coords={
-[1952]={{46.6,40.7},{59.6,59.85},{66,78.3}}},description="Fished up from Highland Mixed Schools. You have 3 wishes per Mr. Pinchy, each wish granting one of the following effects:\n\n1) Mr. Pinchy's Blessing (Flask)\n2) Summon Furious Mr. Pinchy (Enemy)\n3) Magical Crawdad Box (Rare Pet)\n4) Mr. Pinchy's Gift (Potions)\n5) Benevolent Mr. Pinchy (Guardian)",f=55,lvl=55,providers={{"o",182957}},q=3,g={
+i(27388,{b=1,description="Fished up from Highland Mixed Schools. You have 3 wishes per Mr. Pinchy, each wish granting one of the following effects:\n\n1) Mr. Pinchy's Blessing (Flask)\n2) Summon Furious Mr. Pinchy (Enemy)\n3) Magical Crawdad Box (Rare Pet)\n4) Mr. Pinchy's Gift (Potions)\n5) Benevolent Mr. Pinchy (Guardian)",f=55,lvl=55,maps_disp={1952},q=3,g={
 p(132,{b=1,itemID=27445,npcID=18839,petTypeID=9,q=1,spellID=33050}),
 i(27446,{description="Contains an assortment of potions.",q=3,g={
 i(8350,{f=52,lvl=10,q=2})}})}}),
 i(27425,{maps_disp={1946,1952},q=1}),
 i(34868,{maps_disp={1951},q=1}),
-i(27429,{maps_disp={1946},providers={{"o",182953}},q=1}),
-o(182959,{maps={1951},g={
-crit(3866,{achID=1225,awp=30002,id=1})}}),
-o(182954,{maps={1946,1952},g={
-crit(3865,{achID=1225,awp=30002,id=1})}}),
-o(182957,{coords={
-[1952]={{46.6,40.7},{59.6,59.85},{66,78.3}}},g={
-crit(3869,{achID=1225,awp=30002,id=1})}}),
-o(182958,{maps={1951},g={
-crit(3867,{achID=1225,awp=30002,id=1})}}),
-o(182951,{maps={1951}}),
-o(182956,{maps={1952},g={
-crit(3868,{achID=1225,awp=30002,id=1})}}),
-o(182953,{maps={1946},g={
-crit(3870,{achID=1225,awp=30002,id=1})}}),
-o(182952,{maps={1946},g={
-crit(3872,{achID=1257,awp=30002,id=1,maps={1946},providers={{"o",182952}},requireSkill=356})}}),
+i(27429,{maps_disp={1946},q=1}),
 flt(200,{
 r(43308,{awp=20300,b=1,description="Can be fished from schools.",itemID=34109,learnedAt=100,q=1,requireSkill=356})})}}),
 prof(182,{awp=20005,phase=17,g={
 ah(2366,{type="s",g={
-o(181278,{learnedAt=340,maps={256,258,260,262,263,265,272},requireSkill=182}),
-o(181271,{description="Found near edges and highly uneven terrain.",learnedAt=315,maps={1948,1949,1951,1952,1953},requireSkill=182}),
-o(181270,{learnedAt=300,maps={1944,1946,1948,1949,1951,1952,1953},requireSkill=182}),
-o(181276,{learnedAt=335,maps={262,263,265,1946},requireSkill=182}),
-o(181281,{learnedAt=375,maps={1957},requireSkill=182}),
-o(181279,{learnedAt=350,maps={1953},requireSkill=182}),
-o(181280,{coords={
-[1944]={{62.7,19.5}},
-[1949]={{29.2,81.3},{34.8,40.4},{63.9,68.3}}},description="Although this can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",learnedAt=365,maps={1948},requireSkill=182}),
-o(181275,{learnedAt=325,maps={262,263,265,1946},requireSkill=182}),
-o(181277,{coords={
-[1944]={{62.7,19.5}},
-[1948]={{36.5,32.5},{43.4,55.8}},
-[1949]={{29.2,81.3}}},description="Found near the base of trees.",learnedAt=325,maps={1952},requireSkill=182}),
-i(22790,{maps_disp={256,258,260,262,263,265,272},providers={{"o",181278}},q=1}),
-i(22786,{description="Found near edges and highly uneven terrain.",maps_disp={1948,1949,1951,1952,1953},providers={{"o",181271}},q=1}),
-i(22795,{f=55,lvl=60,providers={{"o",181270}},q=1,requireSkill=182}),
-i(22794,{description="Can uncommonly be looted when gathering TBC herbs.",providers={{"o",181270},{"o",181271},{"o",181275},{"o",181277},{"o",181278},{"o",181279},{"o",181280},{"o",181281}},q=2}),
-i(22785,{maps_disp={1944,1946,1948,1949,1951,1952},providers={{"o",181270}},q=1}),
-i(22788,{lvl=55,maps_disp={262,263,265,1946},providers={{"o",181276}},q=1}),
-i(22793,{maps_disp={1957},providers={{"o",181281}},q=1}),
-i(35229,{awp=20400,providers={{"o",181270},{"o",181271},{"o",181275},{"o",181277},{"o",181278},{"o",181279},{"o",181280},{"o",181281}},q=1}),
-i(22791,{maps_disp={1953},providers={{"o",181279}},q=1}),
-i(22797,{lvl=60,providers={{"o",181280}},q=1,rwp=30300,u=2}),
+i(22790,{q=1}),
+i(22786,{description="Found near edges and highly uneven terrain.",q=1}),
+i(22795,{f=55,lvl=60,q=1,requireSkill=182}),
+i(22794,{description="Can uncommonly be looted when gathering TBC herbs.",q=2}),
+i(22785,{q=1}),
+i(22788,{lvl=55,q=1}),
+i(22793,{q=1}),
+i(35229,{awp=20400,q=1}),
+i(22791,{q=1}),
+i(22797,{lvl=60,q=1,rwp=30300,u=2}),
 i(22792,{coords={
 [1944]={{62.7,19.5}},
-[1949]={{29.2,81.3},{34.8,40.4},{63.9,68.3}}},description="Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",maps_disp={1948},providers={{"o",181280}},q=1}),
-i(22787,{maps_disp={1946},providers={{"o",181275}},q=1}),
+[1949]={{29.2,81.3},{34.8,40.4},{63.9,68.3}}},description="Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",q=1}),
+i(22787,{q=1}),
 i(22789,{coords={
 [1944]={{62.7,19.5}},
 [1948]={{36.5,32.5},{43.4,55.8}},
-[1949]={{29.2,81.3}}},description="Found near the base of trees.",maps_disp={1952},providers={{"o",181277}},q=1}),
-i(24401,{maps_disp={1946},q=1})}})}}),
+[1949]={{29.2,81.3}}},description="Found near the base of trees.",q=1}),
+i(24401,{q=1})}})}}),
 prof(773,{awp=20005,phase=17,g={
 ah(51005,{type="s",g={
 i(43108,{providers={{"i",22785},{"i",22786},{"i",22787},{"i",22789},{"i",22790},{"i",22792},{"i",22793}},q=2}),
@@ -3126,15 +2962,10 @@ flt(53,{
 i(25653,{f=53,lvl=69,q=3})})}}),
 prof(186,{awp=20005,phase=17,g={
 ah(2575,{type="s",g={
-o(181556,{learnedAt=325,maps={1946,1948,1949,1951,1952,1953,1957},requireSkill=186}),
-o(181555,{learnedAt=300,maps={1944,1946,1948,1949,1951,1952,1953},requireSkill=186}),
-o(181557,{learnedAt=350,maps={256,258,260,262,263,265,272,1948,1949,1951,1952,1953,1957},requireSkill=186}),
-o(181569,{learnedAt=350,maps={1946,1948,1949,1951,1952,1953,1957},requireSkill=186}),
-o(181570,{learnedAt=350,maps={1951},requireSkill=186}),
-i(23425,{maps_disp={1946,1948,1949,1951,1952,1953,1957},providers={{"o",181556},{"o",181569},{"o",181570}},q=1}),
-i(23427,{maps_disp={1946,1948,1949,1951,1952,1953,1957},providers={{"o",181556},{"o",181557},{"o",181569},{"o",181570}},q=2}),
-i(23424,{maps_disp={1944,1946,1948,1949,1951,1952,1953},providers={{"o",181555}},q=1}),
-i(23426,{maps_disp={256,258,260,262,263,265,272,1948,1949,1951,1952,1953,1957},providers={{"o",181557}},q=2}),
+i(23425,{q=1}),
+i(23427,{q=2}),
+i(23424,{q=1}),
+i(23426,{q=2}),
 i(35229,{awp=20400,q=1})}}),
 ah(2656,{type="s",g={
 i(23446,{cost={{"i",23425,2}},q=1}),
@@ -3734,106 +3565,55 @@ i(34721,{f=55,lvl=50,q=1,requireSkill=129}),
 i(34722,{f=55,lvl=65,q=1,requireSkill=129})}}),
 prof(356,{phase=30,g={
 i(41812,{maps_disp={119},q=1}),
-i(45905,{description="Kill an animal and then swim in a body of water to create a pool to fish from.",providers={{"o",194479}},q=1}),
+i(45905,{description="Kill an animal and then swim in a body of water to create a pool to fish from.",q=1}),
 i(41808,{maps_disp={114,115,116,117,118,119,120,121,123,127},q=1}),
-i(41805,{description="Schools can be found on the seaside.",maps_disp={114},providers={{"o",192051}},q=1}),
-i(41800,{coords={
-[114]={{31.1,67.6},{33.5,66.6}},
-[115]={{50.1,69.7}},
-[117]={{82.9,90.3}}},description="The schools have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",providers={{"o",192053}},q=1}),
-i(41807,{coords={
-[115]={{40.1,67.7},{89.9,38.5},{91,28.6},{92,69},{92.8,58.2},{92.9,48.2}}},providers={{"o",192048}},q=1}),
-s(175396,44703,{description="Keep this in your bank until Transmog is added, otherwise you'll need to obtain it again. Fair warning!",f=20,lvl=78,maps_disp={117},providers={{"o",192049}},q=2}),
-s(175340,44505,{description="Can be caught in schools or open water in Northrend.",f=20,lvl=78,providers={{"o",192046},{"o",192048},{"o",192049},{"o",192050},{"o",192051},{"o",192052},{"o",192053},{"o",192054},{"o",192057},{"o",192059}},q=3}),
-i(41810,{description="Schools can be found in inland waters.",maps_disp={117},providers={{"o",192049}},q=1}),
-i(43646,{coords={
-[125]={{52.9,65.9}}},description="Can be caught in the fountain.",lvl=65,q=1}),
+i(41805,{description="Schools can be found on the seaside.",maps_disp={114},q=1}),
+i(41800,{description="The schools have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",maps_disp={114,115,117},q=1}),
+i(41807,{maps_disp={115},q=1}),
+s(175396,44703,{description="Keep this in your bank until Transmog is added, otherwise you'll need to obtain it again. Fair warning!",f=20,lvl=78,maps_disp={117},q=2}),
+s(175340,44505,{description="Can be caught in schools or open water in Northrend.",f=20,lvl=78,q=3}),
+i(41810,{description="Schools can be found in inland waters.",maps_disp={117},q=1}),
+i(43646,{description="Can be caught in the fountain.",lvl=65,maps_disp={125},q=1}),
 i(45909,{maps_disp={123},q=1,g={
 i(36782,{q=1}),
 i(36783,{q=2}),
 i(36784,{q=3})}}),
-i(41809,{description="Schools can be found in inland waters.",maps_disp={116},providers={{"o",192050}},q=1}),
-i(41814,{maps_disp={127},providers={{"o",192059}},q=1}),
-i(41802,{description="Schools can be found on the seaside.",maps_disp={114,115,116,117},providers={{"o",192052}},q=1}),
+i(41809,{description="Schools can be found in inland waters.",maps_disp={116},q=1}),
+i(41814,{maps_disp={127},q=1}),
+i(41802,{description="Schools can be found on the seaside.",maps_disp={114,115,116,117},q=1}),
 i(43572,{description="Can be caught in any waters on both WotLK and Legion Dalaran.",lvl=70,maps_disp={125,126},q=1}),
-i(41801,{coords={
-[114]={{31.1,67.6},{33.5,66.6}},
-[115]={{50.1,69.7}},
-[117]={{82.9,90.3}}},description="The schools have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",providers={{"o",192054}},q=1}),
-i(41806,{coords={
-[114]={{51.6,45}}},providers={{"o",192046}},q=1}),
-i(41813,{maps_disp={119},providers={{"o",192057}},q=1}),
+i(41801,{description="The schools have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",maps_disp={114,115,117},q=1}),
+i(41806,{maps_disp={114},q=1}),
+i(41813,{maps_disp={119},q=1}),
 i(45902,{description="Eat this before it despawns!",maps_disp={119},q=1}),
-i(40199,{maps_disp={114,115,116,117,119,127},providers={{"o",192046},{"o",192048},{"o",192049},{"o",192050},{"o",192051},{"o",192052},{"o",192053},{"o",192054},{"o",192057},{"o",192059}},q=1}),
-i(44475,{providers={{"o",192046},{"o",192048},{"o",192049},{"o",192050},{"o",192051},{"o",192052},{"o",192053},{"o",192054},{"o",192057},{"o",192059}},q=1,g={
+i(40199,{maps_disp={114,115,116,117,119,127},q=1}),
+i(44475,{q=1,g={
 i(33567,{q=1}),
 i(36909,{q=1}),
 i(33470,{q=1})}}),
 i(41803,{description="Can be caught on the seaside around Northrend.",maps_disp={114,115,116,117,118,119,120,121},q=1}),
 mnt(64731,{b=1,itemID=46109,q=3}),
 i(43571,{description="Can be caught in any waters on both WotLK and Legion Dalaran.",lvl=70,maps_disp={125,126},q=1}),
-i(43647,{coords={
-[125]={{63.8,64.3}}},description="Can be caught outside Violet Hold on both WotLK and Legion Dalaran.",lvl=70,q=1}),
-i(43652,{coords={
-[125]={{63.8,64.3}}},description="Can be caught outside Violet Hold on both WotLK and Legion Dalaran.",lvl=70,q=1}),
+i(43647,{description="Can be caught outside Violet Hold on both WotLK and Legion Dalaran.",lvl=70,maps_disp={125},q=1}),
+i(43652,{description="Can be caught outside Violet Hold on both WotLK and Legion Dalaran.",lvl=70,maps_disp={125},q=1}),
 i(45904,{maps_disp={123},q=1}),
-o(192051,{description="Can be found on the seaside.",maps={114},g={
-crit(5278,{achID=1517,id=1,phase=30})}}),
-o(192053,{coords={
-[114]={{31.1,67.6},{33.5,66.6}},
-[115]={{50.1,69.7}},
-[117]={{82.9,90.3}}},description="Have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",g={
-crit(5279,{achID=1517,id=1,phase=30})}}),
-o(192048,{coords={
-[115]={{40.1,67.7},{89.9,38.5},{91,28.6},{92,69},{92.8,58.2},{92.9,48.2}}},g={
-crit(5280,{achID=1517,id=1,phase=30})}}),
-o(192049,{description="Can be found in inland waters.",maps={117},g={
-crit(5281,{achID=1517,id=1,phase=30})}}),
-o(192050,{description="Can be found in inland waters.",maps={116},g={
-crit(5282,{achID=1517,id=1,phase=30})}}),
-o(192059,{maps={127},g={
-crit(5283,{achID=1517,id=1,phase=30})}}),
-o(192052,{description="Schools can be found on the seaside.",maps={114,115,116,117},g={
-crit(5284,{achID=1517,id=1,phase=30})}}),
-o(192054,{coords={
-[114]={{31.1,67.6},{33.5,66.6}},
-[115]={{50.1,69.7}},
-[117]={{82.9,90.3}}},description="Have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",g={
-crit(5285,{achID=1517,id=1,phase=30})}}),
-o(192046,{coords={
-[114]={{51.6,45}}},g={
-crit(5286,{achID=1517,id=1,phase=30})}}),
-o(192057,{maps={119},g={
-crit(5287,{achID=1517,id=1,phase=30})}}),
-o(194479,{maps={114}}),
 flt(200,{
 r(43308,{b=1,description="Can be fished from schools.",itemID=34109,learnedAt=100,q=1,requireSkill=356})})}}),
 prof(182,{phase=30,g={
 ah(2366,{type="s",g={
-o(191019,{learnedAt=400,maps={119},requireSkill=182}),
-o(191303,{coords={
-[114]={{70.6,33.7}}},learnedAt=360,requireSkill=182}),
-o(189973,{coords={
-[115]={{48.8,48.4},{63.5,72.5}}},description="Found on grassy terrain.",learnedAt=350,maps={114,116,117,119},requireSkill=182}),
-o(190172,{learnedAt=435,maps={118,120},requireSkill=182}),
-o(190171,{learnedAt=425,maps={118,120},requireSkill=182}),
-o(190170,{coords={
-[121]={{33.2,66.7}}},description="Found around the lower tiers of Zul'Drak.",learnedAt=385,requireSkill=182}),
-o(190169,{coords={
-[114]={{51.6,45}}},description="Found around inland waters and waterways.",learnedAt=375,maps={116,117,119},requireSkill=182}),
-i(36903,{maps_disp={119},providers={{"o",191019}},q=1}),
-i(37921,{description="Is obtained from gathering other herbs.",maps_disp={114,115,116,117,119,121},providers={{"o",189973},{"o",190169},{"o",190170}},q=1}),
+i(36903,{q=1}),
+i(37921,{description="Is obtained from gathering other herbs.",q=1}),
 i(39970,{coords={
-[114]={{70.6,33.7}}},providers={{"o",191303}},q=1}),
-i(36908,{description="Can uncommonly be looted when gathering WotLK herbs.",providers={{"o",189973},{"o",190169},{"o",190170},{"o",190171},{"o",190172},{"o",191019},{"o",191303}},q=2}),
+[114]={{70.6,33.7}}},q=1}),
+i(36908,{description="Can uncommonly be looted when gathering WotLK herbs.",q=2}),
 i(36901,{coords={
-[115]={{48.8,48.4},{63.5,72.5}}},description="Found on grassy terrain.",maps_disp={114,116,117,119},providers={{"o",189973}},q=1}),
-i(36906,{maps_disp={118,120},providers={{"o",190172}},q=1}),
-i(36905,{maps_disp={118,120},providers={{"o",190171}},q=1}),
+[115]={{48.8,48.4},{63.5,72.5}}},description="Found on grassy terrain.",q=1}),
+i(36906,{q=1}),
+i(36905,{q=1}),
 i(36907,{coords={
-[121]={{33.2,66.7}}},description="Found around the lower tiers of Zul'Drak.",providers={{"o",190170}},q=1}),
+[121]={{33.2,66.7}}},description="Found around the lower tiers of Zul'Drak.",q=1}),
 i(36904,{coords={
-[114]={{51.6,45}}},description="Found around inland waters and waterways.",maps_disp={116,117,119},providers={{"o",190169}},q=1})}})}}),
+[114]={{51.6,45}}},description="Found around inland waters and waterways.",q=1})}})}}),
 prof(773,{phase=30,g={
 ah(51005,{type="s",g={
 i(39343,{providers={{"i",36901},{"i",36903},{"i",36904},{"i",36905},{"i",36906},{"i",36907},{"i",37921},{"i",39970}},q=1}),
@@ -4471,14 +4251,9 @@ i(44446,{f=113,q=3}),
 i(38399,{f=113,q=3})})}}),
 prof(186,{phase=30,g={
 ah(2575,{type="s",g={
-o(189978,{learnedAt=350,maps={114,115,116,117,121},requireSkill=186}),
-o(189979,{learnedAt=375,maps={114,115,116,117,121},requireSkill=186}),
-o(189981,{learnedAt=425,maps={115,118,119,120,123},requireSkill=186}),
-o(189980,{learnedAt=400,maps={115,118,119,120,123},requireSkill=186}),
-o(191133,{learnedAt=450,maps={115,118,119,120,123},requireSkill=186}),
-i(36909,{maps_disp={114,115,116,117},providers={{"o",189978},{"o",189979}},q=1}),
-i(36912,{maps_disp={118,119,120,123},providers={{"o",189980},{"o",189981}},q=1}),
-i(36910,{maps_disp={118,119,120,123},providers={{"o",191133}},q=2})}}),
+i(36909,{q=1}),
+i(36912,{q=1}),
+i(36910,{q=2})}}),
 ah(2656,{type="s",g={
 i(36916,{cost={{"i",36909,1}},q=1}),
 i(36913,{cost={{"i",36912,2}},q=1}),
@@ -4951,59 +4726,34 @@ i(53051,{f=55,lvl=75,q=1,requireSkill=129}),
 i(53049,{f=55,lvl=65,q=1,requireSkill=129}),
 i(53050,{f=55,lvl=75,q=1,requireSkill=129})}}),
 prof(356,{phase=40,g={
-i(53065,{coords={
-[207]={{27.2,34.8},{68.3,69.9},{69.4,68.1},{71.8,63.1},{76.8,41.9}}},description="Schools can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",providers={{"o",202778}},q=1}),
+i(53065,{description="Schools can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",maps_disp={207},q=1}),
 i(53071,{description="Can be caught on the seaside, though might be more uncommon than other saltwater fish.",maps_disp={201,205,241,245},providers={{"i",69823}},q=1}),
-i(53066,{description="Schools can be found in inland waterways.",maps_disp={249},providers={{"o",202779}},q=1}),
-i(53072,{description="Schools can be found on the seaside.",maps_disp={201,205,241,245},providers={{"i",69823},{"o",208311}},q=1}),
-i(53070,{description="Schools can be found on the seaside.",maps_disp={245,249},providers={{"i",69823},{"o",202780}},q=1}),
-i(53064,{description="Schools can be found in inland waterways.",maps_disp={241},providers={{"o",202777}},q=1}),
+i(53066,{description="Schools can be found in inland waterways.",maps_disp={249},q=1}),
+i(53072,{description="Schools can be found on the seaside.",maps_disp={201,205,241,245},providers={{"i",69823}},q=1}),
+i(53070,{description="Schools can be found on the seaside.",maps_disp={245,249},providers={{"i",69823}},q=1}),
+i(53064,{description="Schools can be found in inland waterways.",maps_disp={241},q=1}),
 i(53068,{description="Can be caught in inland waterways.",maps_disp={207,249},providers={{"i",69823}},q=1}),
-i(53063,{coords={
-[198]={{29.1,33},{41.2,29.8},{52.6,17.3},{60.8,25.9},{69.6,68.9}}},providers={{"o",202776}},q=1}),
+i(53063,{maps_disp={198},q=1}),
 i(53069,{description="Can be caught on the seaside.",maps_disp={201,205,241,245},q=1}),
-mnt(64731,{b=1,itemID=46109,maps_disp={114,115,116,117,119,127,198,207,241,245,249},providers={{"o",192046},{"o",192048},{"o",192049},{"o",192050},{"o",192051},{"o",192052},{"o",192053},{"o",192054},{"o",192057},{"o",192059},{"o",202776},{"o",202777},{"o",202778},{"o",202779},{"o",202780},{"o",207724},{"o",208311}},q=3}),
+mnt(64731,{b=1,itemID=46109,maps_disp={114,115,116,117,119,127,198,207,241,245,249},q=3}),
 i(53062,{description="Can be caught in inland waterways.",maps_disp={198,207,241,249},q=1}),
 i(53067,{description="Can be caught in inland waterways.",maps_disp={198,241},q=1}),
-o(202778,{coords={
-[207]={{27.2,34.8},{68.3,69.9},{69.4,68.1},{71.8,63.1},{76.8,41.9}}},description="Can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh."}),
 o(202781,{description="Please let us in the ATT-discord know if this school appears in any iterations of the game.",maps={241},rwp=40300,u=2}),
-o(202779,{description="Can be found in inland waterways.",maps={249}}),
-o(208311,{awp=40300,description="Can be found on the seaside.",maps={241}}),
-o(202780,{description="Can be found on the seaside.",maps={245,249}}),
-o(202777,{description="Can be found in inland waterways.",maps={241}}),
-o(202776,{coords={
-[198]={{29.1,33},{41.2,29.8},{52.6,17.3},{60.8,25.9},{69.6,68.9}}}}),
-o(207734,{coords={
-[198]={{52.4,77}},
-[241]={{41,79.1}}}}),
-o(207724,{maps={245},g={
-i(67597,{q=1})}}),
 flt(200,{
 r(43308,{b=1,description="Can be fished from schools.",itemID=34109,learnedAt=100,q=1,requireSkill=356})})}}),
 prof(182,{phase=40,g={
 ah(2366,{type="s",g={
-o(202749,{description="Can be found near and in waters.",learnedAt=425,maps={198,201,204,205,245},requireSkill=182}),
-o(202747,{description="Mount Hyjal is the better place to look for these.",learnedAt=425,maps={198,207,241,245,249,2340},requireSkill=182}),
-o(202750,{learnedAt=475,maps={207},requireSkill=182}),
-o(202748,{coords={
-[204]={{22.7,65.4},{41,36.2}},
-[205]={{38.3,64.1},{50.4,35.4}}},description="Can be found near the base of vegetation and structures.",learnedAt=425,maps={198,201},requireSkill=182}),
-o(202751,{learnedAt=525,maps={241},requireSkill=182}),
-o(202752,{coords={
-[249]={{49.7,32.2},{56.2,22.6},{56.6,48.9},{62,77.9}},
-[2340]={{39.8,49.2}}},learnedAt=500,requireSkill=182}),
-i(52985,{description="Can be found near and in waters.",maps_disp={201,204,205,245},providers={{"o",202749}},q=1}),
-i(52983,{description="Mount Hyjal is the better place to look for these.",maps_disp={198,207,241,245,249,2340},providers={{"o",202747}},q=1}),
-i(52986,{maps_disp={207},providers={{"o",202750}},q=1}),
-i(63122,{f=55,providers={{"o",202747},{"o",202748},{"o",202749},{"o",202750},{"o",202751},{"o",202752}},q=1,requireSkill=182}),
+i(52985,{description="Can be found near and in waters.",q=1}),
+i(52983,{description="Mount Hyjal is the better place to look for these.",q=1}),
+i(52986,{q=1}),
+i(63122,{f=55,q=1,requireSkill=182}),
 i(52984,{coords={
 [204]={{22.7,65.4},{41,36.2}},
-[205]={{38.3,64.1},{50.4,35.4}}},description="Can be found near the base of vegetation and structures.",maps_disp={198,201},providers={{"o",202748}},q=1}),
-i(52987,{maps_disp={241},providers={{"i",69817},{"o",202751}},q=1}),
+[205]={{38.3,64.1},{50.4,35.4}}},description="Can be found near the base of vegetation and structures.",q=1}),
+i(52987,{providers={{"i",69817}},q=1}),
 i(52988,{coords={
 [249]={{49.7,32.2},{56.2,22.6},{56.6,48.9},{62,77.9}},
-[2340]={{39.8,49.2}}},providers={{"o",202752}},q=1})}})}}),
+[2340]={{39.8,49.2}}},q=1})}})}}),
 prof(773,{phase=40,g={
 ah(51005,{type="s",g={
 i(61979,{providers={{"o",202747},{"o",202748},{"o",202749},{"o",202750},{"o",202751},{"o",202752}},q=1}),
@@ -5613,15 +5363,9 @@ i(70137,{awp=40200,f=113,phase=4002,q=3}),
 i(56503,{lvl=80,q=3})})}}),
 prof(186,{phase=40,g={
 ah(2575,{type="s",g={
-o(202738,{learnedAt=475,maps={241,245,249,2340},requireSkill=186}),
-o(202736,{learnedAt=425,maps={198,201,204,205,207},requireSkill=186}),
-o(202737,{learnedAt=525,maps={241,249},requireSkill=186}),
-o(202741,{learnedAt=500,maps={241,245,249,2340},requireSkill=186}),
-o(202739,{learnedAt=450,maps={198,201,204,205,207},requireSkill=186}),
-o(202740,{learnedAt=525,maps={245,2340},requireSkill=186}),
-i(52185,{maps_disp={241,245,249,2340},providers={{"i",67539},{"o",202738},{"o",202741}},q=1}),
-i(53038,{maps_disp={198,201,204,205,207},providers={{"o",202736},{"o",202739}},q=1}),
-i(52183,{maps_disp={241,245,249,2340},providers={{"i",67539},{"o",202737},{"o",202740}},q=2})}}),
+i(52185,{providers={{"i",67539}},q=1}),
+i(53038,{q=1}),
+i(52183,{providers={{"i",67539}},q=2})}}),
 ah(2656,{type="s",g={
 i(52186,{q=1}),
 i(53039,{q=1}),

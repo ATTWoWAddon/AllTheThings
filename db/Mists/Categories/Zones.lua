@@ -21240,6 +21240,10 @@ o(202082,{awp=30200,coords={
 p(237,{itemID=48122,npcID=35397,q=1,spellID=67418})}}),
 n(6585,{coords={
 [78]={{63,18.6}}}})}),
+h(-55,{
+i(11020,{b=1,cost={{"i",11022,1},{"i",11018,2}},q=1,rwp=40003,u=2,g={
+i(11024,{b=1,q=1,u=2,g={
+i(11040,{q=1,u=2})}})}})}),
 h(-56,{
 i(11315,{b=1,providers={{"o",164958}},q=1}),
 i(11184,{providers={{"o",164658},{"o",164778}},q=1}),
@@ -25769,7 +25773,7 @@ n(1295,{coords={
 n(52027,{awp=40006,coords={
 [84]={{79.4,69.7}}},r=2,rwp=60002,sym={{"select","npcID",32509},{"pop"}}}),
 n(12784,{awp=20001,coords={
-[84]={{75.2,67.2}}},r=2,sym={{"select","symselector",45},{"sub","pvp_gear_base",2,-250,-296},{"merge"},{"sub","pvp_gear_base",3,-255,-296},{"merge"},{"pop"},{"where","headerID",-101},{"pop"}}}),
+[84]={{75.2,67.2}}},r=2,sym={{"select","symselector",46},{"sub","pvp_gear_base",2,-250,-296},{"merge"},{"sub","pvp_gear_base",3,-255,-296},{"merge"},{"pop"},{"where","headerID",-101},{"pop"}}}),
 n(12783,{coords={
 [84]={{76.2,65.6}}},pvp=1,r=2,g={
 mnt(22719,{awp=20001,b=1,cost={{"c",1901,2000}},itemID=29465,lvl=40,pvp=1,q=4}),
@@ -25782,7 +25786,7 @@ mnt(22717,{b=1,itemID=18241,lvl=40,pvp=1,q=4,rwp=20001,u=2}),
 mnt(22723,{awp=20001,b=1,cost={{"c",1901,2000}},itemID=29471,lvl=40,pvp=1,q=4}),
 mnt(22723,{b=1,itemID=18242,lvl=40,pvp=1,q=4,rwp=20001,u=2})}}),
 n(12778,{awp=30002,coords={
-[84]={{75.2,67.2}}},r=2,rwp=50004,sym={{"select","symselector",46,47,48,49},{"pop"},{"where","headerID",-296},{"pop"}},u=2}),
+[84]={{75.2,67.2}}},r=2,rwp=50004,sym={{"select","symselector",60,61,62,63},{"pop"},{"where","headerID",-296},{"pop"}},u=2}),
 n(54660,{coords={
 [84]={{74.8,67.6}}},phase=42,r=2,rwp=50004,sym={{"sub","pvp_gear_base",4,-258,-295},{"merge"},{"pop"}},u=2}),
 n(52545,{coords={
@@ -27192,7 +27196,7 @@ q(26093,{awp=40003,coords={
 [14]={{39.9,48.8}}},qgs={2700},r=2,sourceQuests={26139,28573},g={
 qo(1,{providers={{"n",2586},{"n",2587},{"n",2589}}})}}),
 q(26113,{awp=40003,coords={
-[14]={{39.6,47.9}}},qgs={2608},r=2}),
+[14]={{39.6,47.9}}},isBreadcrumb=1,nextQuests={26110},qgs={2608},r=2}),
 q(26114,{awp=40003,coords={
 [14]={{54.8,55.3}}},qgs={2712},r=2,sourceQuests={26110}}),
 q(672,{coords={

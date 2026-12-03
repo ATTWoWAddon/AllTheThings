@@ -139,6 +139,7 @@ L.FLIGHT_PATH_ID = "ID de Ruta de vuelo"
 L.FOLLOWER_DESC = "Haz click en este botón para seleccionar un seguidor aleatorio basado en lo que te falta."
 L.FOLLOWER_ID = "ID de seguidores"
 L.FOLLOWERS_CHECKBOX_TOOLTIP = "Activa esta opción para rastrear seguidores y campeones.\n\nPE: Seguidores de la Fortaleza, Campeones de la Sede de clase, seguidores de la Campaña de BFA o aventureros de SL."
+L.FOR_GATHERING_NODES_CHECKBOX_TOOLTIP = "Activa esta opción si quieres ver como ubicaciones de origen los nodos de hierbas, minerales y bancos de peces que dan un objeto."
 L.FOR_UNSORTED_CHECKBOX_TOOLTIP = "Activa esta opción si quieres ver las ubicaciones de origen que no se han añadido del todo a la base de datos."
 L.FORCE_REFRESH_REQUIRED = "Esto puede requerir una actualización forzada (" .. SHIFT_KEY_TEXT .. " + click) para detectarlo correctamente."
 L.FUTURE_UNOBTAINABLE = "No obtenible en un futuro!"
@@ -209,6 +210,7 @@ L.MODE_EXPLAIN_LABEL = "|cffFFFFFFLo que coleccionas se resume en un modo espec�
 L.MOP_REMIX_BRONZE_DESC = "El bronce debe visualizarse en una ventana emergente para ver todo el contenido normal de \"Contiene\".\n(Escribe '/att ' en el chat entonces " .. SHIFT_KEY_TEXT .. " click para linkear la moneda)\n\n|cFFfe040fDespués de comprar y usar un conjunto, vuelve a iniciar sesión y realizar una actualización forzada de ATT (en este orden)\npuede ser necesario para registrar todos los artículos correctamente.|r"
 L.MOUNT_DESC = "Haz click en este botón para seleccionar una montura aleatoria basado en lo que te falta."
 L.MOUNT_ID = "ID de Montura"
+L.MOUNTMODS_CHECKBOX = "|T" .. _.asset("Expansion_DF") .. ":0|t Modificaciones de montura"
 L.MUSIC_ROLL_ID = "ID de rollo musical"
 L.MUSIC_ROLLS_DESC = "Estos se desbloquean por personaje y actualmente no se comparten entre cuentas. Si alguien de Blizzard está leyendo esto, sería genial que los hicieran accesibles para toda la cuenta.\n\nDebes actualizar manualmente el addon " .. SHIFT_KEY_TEXT .. " click en el encabezado para que esto se detecte."
 L.MUSIC_ROLLS_DESC_2 = "\n\nPrimero debes desbloquear los Rollos musicales completando la misión Poniendo el ritmo en tu fortaleza para que aparezca este objeto.\n\nSelfies requieren el juguete S.E.L.F.I.E."
@@ -456,7 +458,6 @@ localize(ObjectNames, {
 	[189981] = "Depósito de saronita rico",
 	[190537] = "Pulverizador de peste aplastado",
 	[192941] = "Barra de plata manchada",
-	[253069] = "Loto oscuro",
 })
 for key,value in pairs({
 	[2] = "Removido del juego",
