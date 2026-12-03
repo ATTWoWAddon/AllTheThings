@@ -1623,369 +1623,49 @@ root(ROOTS.Craftables, {
 	prof(MINING, {
 		spell(2575, {	-- Mining
 			groups = appendAllGroups(
-				sharedData({ requireSkill = MINING, }, {	-- Nodes:
-					-- Copper
-					o(1731, {	-- Copper Vein
-						maps = {
-							MAP.DARKSHORE,
-							MAP.DUN_MOROGH,
-							MAP.DUROTAR,
-							MAP.ELWYNN_FOREST,
-							MAP.LOCH_MODAN,
-							MAP.MULGORE,
-							MAP.SILVERPINE_FOREST,
-							MAP.TIRISFAL_GLADES,
-							MAP.WESTFALL,
-							MAP.THE_BARRENS,
-						},
-					}),
-					o(2055, {	-- Copper Vein (Redridge Mountains - Rethban Ore)
-					-- Note: This node reportedly was replaced by o(1731) with Cata during retail, but the same is not happening on classic Cata+
-						coord = { 20.7, 27.0, MAP.REDRIDGE_MOUNTAINS },	-- Rethban Caverns
-					}),
-					o(103713, {	-- Copper Vein (The Barrens - Horde only)
-						-- Note: This node get removed at an unknown point between MOP and TWW.
-						coord = { 47.9, 87.2, MAP.THE_BARRENS },	-- Bael Modan Excavation
-						races = HORDE_ONLY,
-					}),
-					o(3763, {	-- Copper Vein (The Barrens - Blood Shard)
-						-- Note: This node get replaced by o(1731) at an unknown point between MOP and TWW.
-						maps = {
-							MAP.THE_BARRENS,
-						},
-					}),
-					-- Dark Iron Ore
-					o(165658, {	-- Dark Iron Deposit
-						learnedAt = 230,
-						maps = {
-							MAP.BLACKROCK_DEPTHS,
-							MAP.MOLTEN_CORE,
-							MAP.BURNING_STEPPES,
-							MAP.SEARING_GORGE,
-						},
-					}),
-					-- ____________________________________________
-					-- Gold
-					o(1734, {	-- Gold Vein
-						description = "Gold Vein is a rare spawn in place of Iron Deposits and Mithril Deposits.",
-						learnedAt = 155,
-						maps = {
-							MAP.ARATHI_HIGHLANDS,
-							MAP.BADLANDS,
-							MAP.BURNING_STEPPES,
-							MAP.DESOLACE,
-							MAP.FERALAS,
-							MAP.SEARING_GORGE,
-							MAP.TANARIS,
-							MAP.ALTERAC_MOUNTAINS,
-							MAP.AZSHARA,
-							MAP.FELWOOD,
-							MAP.STRANGLETHORN_VALE,
-							MAP.THOUSAND_NEEDLES,
-						},
-					}),
-					o(150080, {	-- Gold Vein (Blasted Lands - Horde only)
-						-- Note: This node get removed at an unknown point between MOP and TWW.
-						coord = { 50.4, 10.3, MAP.BLASTED_LANDS },	-- Nethergarde Mine
-						learnedAt = 155,
-						races = HORDE_ONLY,
-					}),
-					o(181109, {	-- Gold Vein (Felwood)
-						-- Note: This node get replaced by o(1734) at an unknown point between MOP and TWW.
-						learnedAt = 155,
-						maps = { MAP.FELWOOD },
-					}),
-					o(73941, {	-- Ooze Covered Gold Vein
-						coords = {
-							{ 76.8, 61.5, MAP.FERALAS },	-- The Writhing Deep - west
-							{ 73.5, 63.5, MAP.FERALAS },	-- The Writhing Deep - east
-							{ 66.1, 86.2, MAP.THOUSAND_NEEDLES },	-- Sunken Dig Site.
-						},
-						learnedAt = 155,
-					}),
-					-- ____________________________________________
-					-- Iron
-					o(1735, {	-- Iron Deposit
-						learnedAt = 125,
-						maps = {
-							MAP.ARATHI_HIGHLANDS,
-							MAP.BADLANDS,
-							MAP.DESOLACE,
-							MAP.ALTERAC_MOUNTAINS,
-							MAP.STRANGLETHORN_VALE,
-							MAP.THOUSAND_NEEDLES,
-						},
-					}),
-					-- ____________________________________________
-					-- Mithril
-					o(2040, {	-- Mithril Deposit
-						learnedAt = 175,
-						maps = {
-							MAP.ARATHI_HIGHLANDS,
-							MAP.BADLANDS,
-							MAP.BURNING_STEPPES,
-							MAP.FERALAS,
-							MAP.SEARING_GORGE,
-							MAP.TANARIS,
-							MAP.AZSHARA,
-						},
-					}),
-					o(150079, {	-- Mithril Deposit (Blasted Lands - Horde only)
-						-- Note: This node get removed at an unknown point between MOP and TWW.
-						coord = { 50.4, 10.3, MAP.BLASTED_LANDS },	-- Nethergarde Mine
-						learnedAt = 175,
-						races = HORDE_ONLY,
-					}),
-					o(176645, {	-- Mithril Deposit (Felwood)
-						-- Note: This node get replaced by o(2040) at an unknown point between MOP and TWW.
-						learnedAt = 175,
-						maps = { MAP.FELWOOD },
-					}),
-					o(123310, {	-- Ooze Covered Mithril Deposit
-						coords = {
-							{ 76.8, 61.5, MAP.FERALAS },	-- The Writhing Deep - west
-							{ 73.5, 63.5, MAP.FERALAS },	-- The Writhing Deep - east
-							{ 66.1, 86.2, MAP.THOUSAND_NEEDLES },	-- Sunken Dig Site.
-						},
-						learnedAt = 175,
-					}),
-					-- ____________________________________________
-					-- Obsidian Chunk
-					o(181069, {	-- Large Obsidian Chunk
-						learnedAt = 305,
-						maps = {
-							MAP.RUINS_OF_AHNQIRAJ,
-							MAP.TEMPLE_OF_AHNQIRAJ,
-							MAP.SILITHUS,
-						},
-					}),
-					o(181068, {	-- Small Obsidian Chunk
-						learnedAt = 305,
-						maps = {
-							MAP.RUINS_OF_AHNQIRAJ,
-							MAP.TEMPLE_OF_AHNQIRAJ,
-							MAP.SILITHUS,
-						},
-					}),
-					-- ____________________________________________
-					-- Silver
-					o(73940, {	-- Ooze Covered Silver Vein
-						learnedAt = 75,
-						coord = { 66.1, 86.2, MAP.THOUSAND_NEEDLES },	-- Sunken Dig Site.
-					}),
-					o(1733, {	-- Silver Vein
-						learnedAt = 75,
-						maps = {
-							MAP.ARATHI_HIGHLANDS,
-							MAP.ASHENVALE,
-							MAP.BADLANDS,
-							MAP.DESOLACE,
-							MAP.DUSKWOOD,
-							MAP.HILLSBRAD_FOOTHILLS,
-							MAP.STONETALON_MOUNTAINS,
-							MAP.WETLANDS,
-							MAP.ALTERAC_MOUNTAINS,
-							MAP.REDRIDGE_MOUNTAINS,
-							MAP.STRANGLETHORN_VALE,
-							MAP.THOUSAND_NEEDLES,
-						},
-					}),
-					o(105569, {	-- Silver Vein (The Barrens/Hillsbrad Foothills - Horde only)
-						-- Note: This node get removed at an unknown point between MOP and TWW.
-						coords = {
-							{ 27.5, 57.5, MAP.HILLSBRAD_FOOTHILLS },	-- Azureload Mine
-							{ 47.9, 87.2, MAP.THE_BARRENS },	-- Bael Modan Excavation
-						},
-						learnedAt = 75,
-						races = HORDE_ONLY,
-					}),
-					-- ____________________________________________
-					-- Thorium
-					o(177388, {	-- Ooze Covered Rich Thorium Vein
-						learnedAt = 275,
-						maps = { MAP.SILITHUS },
-					}),
-					o(123848, {	-- Ooze Covered Thorium Vein
-						learnedAt = 245,
-						coord = { 50.0, 81.2, MAP.UNGORO_CRATER },	-- The Slithering Scar
-					}),
-					o(175404, {	-- Rich Thorium Vein
-						learnedAt = 275,
-						maps = {
-							MAP.UNGORO_CRATER,
-							MAP.WINTERSPRING,
-							MAP.AZSHARA,
-							MAP.BURNING_STEPPES,
-							MAP.EASTERN_PLAGUELANDS,
-						},
-					}),
-					o(324, {	-- Small Thorium Vein
-						learnedAt = 245,
-						maps = {
-							MAP.SILITHUS,
-							MAP.UNGORO_CRATER,
-							MAP.WINTERSPRING,
-							MAP.AZSHARA,
-							MAP.BURNING_STEPPES,
-							MAP.EASTERN_PLAGUELANDS,
-							MAP.WESTERN_PLAGUELANDS,
-						},
-					}),
-					o(150082, {	-- Small Thorium Vein (Blasted Lands - Horde only)
-						-- Note: This node get replaced by o(324) at an unknown point between MOP and TWW.
-						learnedAt = 245,
-						maps = { MAP.BLASTED_LANDS },
-						races = HORDE_ONLY,
-					}),
-					o(176643, {	-- Small Thorium Vein (Felwood)
-						-- Note: This node get removed at an unknown point between MOP and TWW.
-						learnedAt = 245,
-						maps = { MAP.FELWOOD },
-					}),
-					-- ____________________________________________
-					-- Tin
-					o(1732, {	-- Tin Vein
-						learnedAt = 65,
-						maps = {
-							MAP.ASHENVALE,
-							MAP.HILLSBRAD_FOOTHILLS,
-							MAP.STONETALON_MOUNTAINS,
-							MAP.REDRIDGE_MOUNTAINS,
-							MAP.THOUSAND_NEEDLES,
-							MAP.WETLANDS,
-						},
-					}),
-					o(103711, {	-- Tin Vein (The Barrens/Hillsbrad Foothills - Horde only)
-						-- Note: This node get removed at an unknown point between MOP and TWW.
-						coords = {
-							{ 27.5, 57.5, MAP.HILLSBRAD_FOOTHILLS },	-- Azureload Mine
-							{ 47.9, 87.2, MAP.THE_BARRENS },	-- Bael Modan Excavation
-						},
-						learnedAt = 65,
-						races = HORDE_ONLY,
-					}),
-					o(2054, {	-- Tin Vein (Redridge Mountains - Rethban Ore)
-						-- Note: This node get replaced by o(1732) at an unknown point between MOP and TWW.
-						coord = { 20.7, 27.0, MAP.REDRIDGE_MOUNTAINS },	-- Rethban Caverns
-						learnedAt = 65,
-					}),
-					o(3764, {	-- Tin Vein (The Barrens - Blood Shard)
-						-- Note: This node get replaced by o(1732) at an unknown point between MOP and TWW.
-						learnedAt = 65,
-						maps = {
-							MAP.THE_BARRENS,
-						},
-					}),
-					-- ____________________________________________
-					-- Truesilver
-					o(123309, {	-- Ooze Covered Truesilver Deposit
-						coords = {
-							{ 76.8, 61.5, MAP.FERALAS },	-- The Writhing Deep - west
-							{ 73.5, 63.5, MAP.FERALAS },	-- The Writhing Deep - east
-							{ 50.0, 81.2, MAP.UNGORO_CRATER },	-- The Slithering Scar
-						},
-						learnedAt = 230,
-						maps = { MAP.SILITHUS },
-					}),
-					o(2047, {	-- Truesilver Deposit
-						learnedAt = 230,
-						maps = {
-							MAP.BADLANDS,
-							MAP.BURNING_STEPPES,
-							MAP.EASTERN_PLAGUELANDS,
-							MAP.FERALAS,
-							MAP.SEARING_GORGE,
-							MAP.TANARIS,
-							MAP.UNGORO_CRATER,
-							MAP.WINTERSPRING,
-							MAP.AZSHARA,
-						},
-					}),
-					o(150081, {	-- Truesilver Deposit (Blasted Lands - Horde only)
-						-- Note: This node get removed at an unknown point between MOP and TWW.
-						coord = { 50.4, 10.3, MAP.BLASTED_LANDS },	-- Nethergarde Mine
-						learnedAt = 230,
-						races = HORDE_ONLY,
-					}),
-					o(181108, {	-- Truesilver Deposit (Felwood)
-						-- Note: This node get replaced by o(2047) at an unknown point between MOP and TWW.
-						learnedAt = 230,
-						maps = { MAP.FELWOOD },
-					}),
-				}),
 				{
 					-- ____________________________________________
 					-- Ores
 					i(2770, {	-- Copper Ore
-						provider = { "o", 1731 },	-- Copper Vein
 					}),
 					i(11370, {	-- Dark Iron Ore
-						provider = { "o", 165658 },	-- Dark Iron Deposit
 					}),
 					i(2776, {	-- Gold Ore
-						providers = {
-							{ "o", 1734 },	-- Gold Vein
-							{ "o", 73941 },	-- Ooze Covered Gold Vein
-						},
 					}),
 					i(2772, {	-- Iron Ore
-						provider = { "o", 1735 },	-- Iron Deposit
 					}),
 					i(3858, {	-- Mithril Ore
-						provider = { "o", 2040 },	-- Mithril Deposit
 					}),
 					i(249391, {	-- Pyrite
-						provider = { "o", 1731 },	-- Copper Vein
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 					i(2775, {	-- Silver Ore
 						description = "Silver Veins is a rare spawn in place of Tin Veins and Iron Deposits.",
-						providers = {
-							{ "o", 73940 },	-- Ooze Covered Silver Vein
-							{ "o", 1733 },	-- Silver Vein
-						},
 					}),
 					i(10620, {	-- Thorium Ore
 						providers = {
 							{ "o", 180215 },	-- Hakkari Thorium Vein
-							{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-							{ "o", 123848 },	-- Ooze Covered Thorium Vein
-							{ "o", 175404 },	-- Rich Thorium Vein
-							{ "o", 324 },	-- Small Thorium Vein
 						},
 					}),
 					i(2771, {	-- Tin Ore
-						provider = { "o", 1732 },	-- Tin Vein
 					}),
 					i(7911, {	-- Truesilver Ore
 						description = "Truesilver Deposits is a rare spawn in place of Mithril Deposits and Thorium Veins.",
-						providers = {
-							{ "o", 123309 },	-- Ooze Covered Truesilver Deposit
-							{ "o", 2047 },	-- Truesilver Deposit
-						},
 					}),
 					-- ____________________________________________
 					-- Stones:
 					i(2836, {	-- Coarse Stone
-						provider = { "o", 1732 },	-- Tin Vein
 					}),
 					i(12365, {	-- Dense Stone
 						providers = {
 							{ "o", 180215 },	-- Hakkari Thorium Vein
-							{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-							{ "o", 123848 },	-- Ooze Covered Thorium Vein
-							{ "o", 175404 },	-- Rich Thorium Vein
-							{ "o", 324 },	-- Small Thorium Vein
 						},
 					}),
 					i(2838, {	-- Heavy Stone
-						provider = { "o", 1735 },	-- Iron Deposit
 					}),
 					i(2835, {	-- Rough Stone
-						provider = { "o", 1731 },	-- Copper Vein
 					}),
 					i(7912, {	-- Solid Stone
-						provider = { "o", 2040 },	-- Mithril Deposit
 					}),
 					-- ____________________________________________
 					--
@@ -1999,20 +1679,12 @@ root(ROOTS.Craftables, {
 						description = "Arcane Crystal is most reliably obtainable from mining Rich Thorium Veins, although the droprate is low.",
 						providers = {
 							{ "o", 180215 },	-- Hakkari Thorium Vein
-							{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-							{ "o", 123848 },	-- Ooze Covered Thorium Vein
-							{ "o", 175404 },	-- Rich Thorium Vein
 						},
 					}),
 					i(9262, {	-- Black Vitriol
 						description = "This gem is most reliably obtained from mining veins, although the droprate is 1%.",
-						providers = {
-							{ "o", 2040 },	-- Mithril Deposit
-							{ "o", 324 },	-- Small Thorium Vein
-						},
 					}),
 					i(11382, {	-- Blood of the Mountain
-						provider = { "o", 165658 },	-- Dark Iron Deposit
 					}),
 					i(8150, {	-- Deeprock Salt
 						description = "Can drop from any highlevel earth elemental and construct creatures, and miners can get additional yield from mining the corpse.",
@@ -2025,98 +1697,45 @@ root(ROOTS.Craftables, {
 					description = "This gem is most reliably obtained from mining veins, although the droprate is low.",
 				}, {
 					i(7909, {	-- Aquamarine
-						providers = {
-							{ "o", 2040 },	-- Mithril Deposit
-							{ "o", 2047 },	-- Truesilver Deposit
-						},
 					}),
 					i(12800, {	-- Azerothian Diamond
 						providers = {
 							{ "o", 180215 },	-- Hakkari Thorium Vein
-							{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-							{ "o", 123848 },	-- Ooze Covered Thorium Vein
-							{ "o", 175404 },	-- Rich Thorium Vein
-							{ "o", 324 },	-- Small Thorium Vein
 						},
 					}),
 					i(12361, {	-- Blue Sapphire
 						providers = {
 							{ "o", 180215 },	-- Hakkari Thorium Vein
-							{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-							{ "o", 123848 },	-- Ooze Covered Thorium Vein
-							{ "o", 175404 },	-- Rich Thorium Vein
-							{ "o", 324 },	-- Small Thorium Vein
 						},
 					}),
 					i(3864, {	-- Citrine
-						providers = {
-							{ "o", 1735 },	-- Iron Deposit
-							{ "o", 2040 },	-- Mithril Deposit
-							{ "o", 1734 },	-- Gold Vein
-							{ "o", 2047 },	-- Truesilver Deposit
-						},
 					}),
 					i(12364, {	-- Huge Emerald
 						providers = {
 							{ "o", 180215 },	-- Hakkari Thorium Vein
-							{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-							{ "o", 123848 },	-- Ooze Covered Thorium Vein
-							{ "o", 175404 },	-- Rich Thorium Vein
-							{ "o", 324 },	-- Small Thorium Vein
 						},
 					}),
 					i(1529, {	-- Jade
-						providers = {
-							{ "o", 1735 },	-- Iron Deposit
-							{ "o", 1734 },	-- Gold Vein
-						},
 					}),
 					i(12799, {	-- Large Opal
 						providers = {
 							{ "o", 180215 },	-- Hakkari Thorium Vein
-							{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-							{ "o", 123848 },	-- Ooze Covered Thorium Vein
-							{ "o", 175404 },	-- Rich Thorium Vein
-							{ "o", 324 },	-- Small Thorium Vein
 						},
 					}),
 					i(1705, {	-- Lesser Moonstone
-						providers = {
-							{ "o", 1732 },	-- Tin Vein
-							{ "o", 1735 },	-- Iron Deposit
-							{ "o", 1733 },	-- Silver Vein
-							{ "o", 1734 },	-- Gold Vein
-						},
 					}),
 					i(774, {	-- Malachite
-						provider = { "o", 1731 },	-- Copper Vein
 					}),
 					i(1206, {	-- Moss Agate
-						providers = {
-							{ "o", 1732 },	-- Tin Vein
-							{ "o", 1733 },	-- Silver Vein
-						},
 					}),
 					i(1210, {	-- Shadowgem
-						providers = {
-							{ "o", 1731 },	-- Copper Vein
-							{ "o", 1732 },	-- Tin Vein
-							{ "o", 1733 },	-- Silver Vein
-						},
 					}),
 					i(7910, {	-- Star Ruby
 						providers = {
-							{ "o", 2040 },	-- Mithril Deposit
 							{ "o", 180215 },	-- Hakkari Thorium Vein
-							{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-							{ "o", 123848 },	-- Ooze Covered Thorium Vein
-							{ "o", 175404 },	-- Rich Thorium Vein
-							{ "o", 324 },	-- Small Thorium Vein
-							{ "o", 2047 },	-- Truesilver Deposit
 						},
 					}),
 					i(818, {	-- Tigerseye
-						provider = { "o", 1731 },	-- Copper Vein
 					}),
 				})
 			),

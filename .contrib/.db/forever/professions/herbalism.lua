@@ -46,98 +46,139 @@ profession(HERBALISM, {
 			learnedAt = 220,
 			maps = {
 				MAP.EASTERN_PLAGUELANDS,
-				MAP.RAZORFEN_DOWNS,
-				MAP.STRATHOLME,
 				MAP.WESTERN_PLAGUELANDS,
 			},
-			sym = gather(8836),	-- Arthas' Tears
+			sym = gather(
+				8836,	-- Arthas' Tears
+				249424,	-- Rosecap
+				268418	-- Scarce Herb Seeds
+			),
 		}),
 		o(176642, {	-- Arthas' Tears (Felwood)
 			learnedAt = 220,
 			maps = { MAP.FELWOOD },
-			sym = gather(8836),	-- Arthas' Tears
+			sym = gather(
+				8836,	-- Arthas' Tears
+				11514,	-- Fel Creep
+				249424	-- Rosecap
+			),
 		}),
 		o(176589, {	-- Black Lotus
 			description = "Black Lotus is a rare spawn, and can spawn in place of other herbs.",
 			learnedAt = 300,
 			maps = {
-				MAP.SILITHUS,
 				MAP.BURNING_STEPPES,
-				MAP.EASTERN_PLAGUELANDS,
+				MAP.SILITHUS,
 				MAP.WINTERSPRING,
+				MAP.EASTERN_PLAGUELANDS,
 			},
-			sym = gather(13468),	-- Black Lotus
+			sym = gather(
+				13468,	-- Black Lotus
+				249274	-- Stranglevine
+			),
 		}),
 		o(142143, {	-- Blindweed
-			maps = { MAP.SWAMP_OF_SORROWS },
 			learnedAt = 235,
-			sym = gather(8839),	-- Blindweed
+			maps = {
+				MAP.SWAMP_OF_SORROWS,
+				MAP.UNGORO_CRATER,
+			},
+			sym = gather(
+				8839,	-- Blindweed
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
 		}),
 		o(1621, {	-- Briarthorn
 			learnedAt = 70,
 			maps = {
-				MAP.DARKSHORE,
-				MAP.DUSKWOOD,
-				MAP.HILLSBRAD_FOOTHILLS,
-				MAP.STONETALON_MOUNTAINS,
-				MAP.WETLANDS,
-				MAP.ASHENVALE,
 				MAP.REDRIDGE_MOUNTAINS,
 				MAP.SILVERPINE_FOREST,
+				MAP.DUSKWOOD,
+				MAP.WESTFALL,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.WETLANDS,
+				MAP.ASHENVALE,
+				MAP.LOCH_MODAN,
+				MAP.DARKSHORE,
+				MAP.STONETALON_MOUNTAINS,
 			},
 			sym = gather(
 				2450,	-- Briarthorn
-				2452	-- Swiftthistle
+				2452,	-- Swiftthistle
+				249399,	-- Frilled Lichen
+				268416	-- Uncommon Herb Seeds
 			),
 		}),
 		o(3729, {	-- Briarthorn (The Barrens)
 			-- Note: This node get replaced by o(1621) at an unknown point between MOP and TWW.
 			learnedAt = 70,
-			maps = {
-				MAP.THE_BARRENS,
-			},
+			maps = { MAP.THE_BARRENS },
 			sym = gather(
 				2450,	-- Briarthorn
-				2452	-- Swiftthistle
+				2452,	-- Swiftthistle
+				249399,	-- Frilled Lichen
+				5056	-- Root Sample
 			),
 		}),
 		o(1622, {	-- Bruiseweed
 			learnedAt = 100,
 			maps = {
+				MAP.REDRIDGE_MOUNTAINS,
+				MAP.STONETALON_MOUNTAINS,
 				MAP.ASHENVALE,
 				MAP.DUSKWOOD,
 				MAP.HILLSBRAD_FOOTHILLS,
-				MAP.STONETALON_MOUNTAINS,
-				MAP.REDRIDGE_MOUNTAINS,
-				MAP.THOUSAND_NEEDLES,
 				MAP.WETLANDS,
+				MAP.WESTFALL,
+				MAP.THOUSAND_NEEDLES,
+				MAP.DESOLACE,
+				MAP.LOCH_MODAN,
+				MAP.SILVERPINE_FOREST,
+				MAP.DARKSHORE,
+				MAP.ARATHI_HIGHLANDS,
+				MAP.THE_BARRENS,
 			},
-			sym = gather(2453),	-- Bruiseweed
+			sym = gather(
+				2453,	-- Bruiseweed
+				249399,	-- Frilled Lichen
+				268416	-- Uncommon Herb Seeds
+			),
 		}),
 		o(3730, {	-- Bruiseweed (The Barrens/Stonetalon Mountains)
 			-- Note: This node get replaced by o(1622) at an unknown point between MOP and TWW.
 			learnedAt = 100,
-			maps = {
-				MAP.THE_BARRENS,
-			},
-			sym = gather(2453),	-- Bruiseweed
+			maps = { MAP.THE_BARRENS },
+			sym = gather(
+				2453,	-- Bruiseweed
+				249399,	-- Frilled Lichen
+				5056	-- Root Sample
+			),
 		}),
 		o(2044, {	-- Dragon's Teeth [CATA+] / Wintersbite
-			maps = { MAP.ALTERAC_MOUNTAINS },
 			learnedAt = 195,
-			sym = gather(3819),	-- Dragon's Teeth [CATA+] / Wintersbite
+			maps = { MAP.HILLSBRAD_FOOTHILLS },
+			sym = gather(
+				3819,	-- Wintersbite
+				249424,	-- Rosecap
+				268417	-- Unusual Herb Seeds
+			),
 		}),
 		o(176584, {	-- Dreamfoil
 			learnedAt = 270,
 			maps = {
-				MAP.BURNING_STEPPES,
-				MAP.SILITHUS,
 				MAP.AZSHARA,
 				MAP.EASTERN_PLAGUELANDS,
 				MAP.UNGORO_CRATER,
+				MAP.BURNING_STEPPES,
 				MAP.WESTERN_PLAGUELANDS,
+				MAP.SILITHUS,
 			},
-			sym = gather(13463),	-- Dreamfoil
+			sym = gather(
+				13463,	-- Dreamfoil
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
 		}),
 		o(176693, {	-- Dreamfoil (Felwood)
 			learnedAt = 270,
@@ -147,44 +188,66 @@ profession(HERBALISM, {
 		o(1619, {	-- Earthroot
 			learnedAt = 15,
 			maps = {
-				MAP.DUN_MOROGH,
-				MAP.DUROTAR,
-				MAP.ELWYNN_FOREST,
+				MAP.ZEPHRAS_ISLE,
 				MAP.MULGORE,
-				MAP.SILVERPINE_FOREST,
-				MAP.TELDRASSIL,
-				MAP.TIRISFAL_GLADES,
-				MAP.WESTFALL,
-				MAP.DARKSHORE,
 				MAP.REDRIDGE_MOUNTAINS,
+				MAP.TIRISFAL_GLADES,
+				MAP.DUN_MOROGH,
+				MAP.TELDRASSIL,
+				MAP.ELWYNN_FOREST,
+				MAP.DUROTAR,
+				MAP.DARKSHORE,
+				MAP.SILVERPINE_FOREST,
+				MAP.THE_BARRENS,
+				MAP.WESTFALL,
+				MAP.LOCH_MODAN,
 			},
-			sym = gather(2449),	-- Earthroot
+			sym = gather(
+				2449,	-- Earthroot
+				249399,	-- Frilled Lichen
+				268415	-- Commonplace Herb Seeds
+			),
 		}),
 		o(3726, {	-- Earthroot (The Barrens)
 			-- Note: This node get replaced by o(1619) at an unknown point between MOP and TWW.
-			maps = { MAP.THE_BARRENS },
 			learnedAt = 15,
-			sym = gather(2449),	-- Earthroot
+			maps = { MAP.THE_BARRENS },
+			sym = gather(
+				2449,	-- Earthroot
+				5056,	-- Root Sample
+				249399	-- Frilled Lichen
+			),
 		}),
 		o(2042, {	-- Fadeleaf
 			learnedAt = 160,
 			maps = {
-				MAP.ALTERAC_MOUNTAINS,
-				MAP.ARATHI_HIGHLANDS,
 				MAP.DUSTWALLOW_MARSH,
+				MAP.HILLSBRAD_FOOTHILLS,
 				MAP.STRANGLETHORN_VALE,
+				MAP.ARATHI_HIGHLANDS,
+				MAP.SWAMP_OF_SORROWS,
+				MAP.BADLANDS,
+				MAP.THE_HINTERLANDS,
 			},
-			sym = gather(3818),	-- Fadeleaf
+			sym = gather(
+				3818,	-- Fadeleaf
+				249424,	-- Rosecap
+				268417	-- Unusual Herb Seeds
+			),
 		}),
 		o(2866, {	-- Firebloom
 			learnedAt = 205,
 			maps = {
-				MAP.BADLANDS,
 				MAP.SEARING_GORGE,
 				MAP.TANARIS,
 				MAP.BLASTED_LANDS,
+				MAP.BADLANDS,
 			},
-			sym = gather(4625),	-- Firebloom
+			sym = gather(
+				4625,	-- Firebloom
+				249424,	-- Rosecap
+				268418	-- Scarce Herb Seeds
+			),
 		}),
 		o(142144, {	-- Ghost Mushroom
 			coords = {
@@ -193,38 +256,61 @@ profession(HERBALISM, {
 				{ 57.0, 81.0, MAP.THE_HINTERLANDS },
 			},
 			learnedAt = 245,
-			sym = gather(8845),	-- Ghost Mushroom
+			maps = {
+				MAP.THE_HINTERLANDS,
+				MAP.DESOLACE,
+			},
+			sym = gather(
+				8845,	-- Ghost Mushroom
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
 		}),
 		o(176583, {	-- Golden Sansam
 			learnedAt = 260,
 			maps = {
-				MAP.SILITHUS,
-				MAP.UNGORO_CRATER,
 				MAP.AZSHARA,
-				MAP.BURNING_STEPPES,
+				MAP.UNGORO_CRATER,
 				MAP.EASTERN_PLAGUELANDS,
-				MAP.FERALAS,
+				MAP.BURNING_STEPPES,
 				MAP.THE_HINTERLANDS,
+				MAP.SILITHUS,
+				MAP.FERALAS,
 			},
-			sym = gather(13464),	-- Golden Sansam
+			sym = gather(
+				13464,	-- Golden Sansam
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
 		}),
 		o(176638, {	-- Golden Sansam (Felwood)
 			learnedAt = 260,
 			maps = { MAP.FELWOOD },
-			sym = gather(13464),	-- Golden Sansam
+			sym = gather(
+				13464,	-- Golden Sansam
+				249274,	-- Stranglevine
+				11514	-- Fel Creep
+			),
 		}),
 		o(2046, {	-- Goldthorn
 			learnedAt = 170,
 			maps = {
+				MAP.STRANGLETHORN_VALE,
+				MAP.RIVERGLADES,
+				MAP.FERALAS,
 				MAP.ARATHI_HIGHLANDS,
 				MAP.DUSTWALLOW_MARSH,
-				MAP.FERALAS,
-				MAP.THE_HINTERLANDS,
-				MAP.ALTERAC_MOUNTAINS,
-				MAP.STRANGLETHORN_VALE,
 				MAP.SWAMP_OF_SORROWS,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.THE_HINTERLANDS,
+				MAP.BADLANDS,
+				MAP.AZSHARA,
 			},
-			sym = gather(3821),	-- Goldthorn
+			sym = gather(
+				3821,	-- Goldthorn
+				249424,	-- Rosecap
+				268418	-- Scarce Herb Seeds
+			),
 		}),
 		o(1628, {	-- Grave Moss
 			coords = {
@@ -233,7 +319,17 @@ profession(HERBALISM, {
 				{ 80.0, 71.0, MAP.DUSKWOOD },
 			},
 			learnedAt = 120,
-			sym = gather(3369),	-- Grave Moss
+			maps = {
+				MAP.DESOLACE,
+				MAP.DUSKWOOD,
+				MAP.SHENDRALAS,
+				MAP.WETLANDS,
+			},
+			sym = gather(
+				3369,	-- Grave Moss
+				249399,	-- Frilled Lichen
+				268416	-- Uncommon Herb Seeds
+			),
 		}),
 		o(142145, {	-- Gromsblood
 			coords = {
@@ -242,170 +338,234 @@ profession(HERBALISM, {
 				{ 50.0, 80.0, MAP.DESOLACE },
 			},
 			learnedAt = 250,
-			sym = gather(8846),	-- Gromsblood
+			maps = {
+				MAP.BLASTED_LANDS,
+				MAP.DESOLACE,
+				MAP.ASHENVALE,
+			},
+			sym = gather(
+				8846,	-- Gromsblood
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
 		}),
 		o(176637, {	-- Gromsblood (Felwood)
 			learnedAt = 250,
 			maps = { MAP.FELWOOD },
-			sym = gather(8846),	-- Gromsblood
+			sym = gather(
+				8846,	-- Gromsblood
+				249274,	-- Stranglevine
+				11514	-- Fel Creep
+			),
 		}),
 		o(176588, {	-- Icecap
 			learnedAt = 290,
 			maps = { MAP.WINTERSPRING },
-			sym = gather(13467),	-- Icecap
+			sym = gather(
+				13467,	-- Icecap
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
 		}),
 		o(2043, {	-- Khadgar's Whisker
 			learnedAt = 185,
 			maps = {
+				MAP.STRANGLETHORN_VALE,
+				MAP.FERALAS,
 				MAP.ARATHI_HIGHLANDS,
 				MAP.DUSTWALLOW_MARSH,
-				MAP.FERALAS,
-				MAP.ALTERAC_MOUNTAINS,
-				MAP.AZSHARA,
-				MAP.BADLANDS,
-				MAP.STRANGLETHORN_VALE,
 				MAP.SWAMP_OF_SORROWS,
+				MAP.RIVERGLADES,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.BADLANDS,
+				MAP.AZSHARA,
+				MAP.THE_HINTERLANDS,
 			},
-			sym = gather(3358),	-- Khadgar's Whisker
+			sym = gather(
+				3358,	-- Khadgar's Whisker
+				249424,	-- Rosecap
+				268417	-- Unusual Herb Seeds
+			),
 		}),
 		o(1624, {	-- Kingsblood
 			learnedAt = 125,
 			maps = {
+				MAP.STRANGLETHORN_VALE,
+				MAP.RIVERGLADES,
+				MAP.WETLANDS,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.ASHENVALE,
+				MAP.STONETALON_MOUNTAINS,
 				MAP.ARATHI_HIGHLANDS,
 				MAP.DUSKWOOD,
-				MAP.WETLANDS,
-				MAP.ALTERAC_MOUNTAINS,
-				MAP.ASHENVALE,
+				MAP.THOUSAND_NEEDLES,
+				MAP.SWAMP_OF_SORROWS,
+				MAP.THE_BARRENS,
+				MAP.DUSTWALLOW_MARSH,
 				MAP.BADLANDS,
 				MAP.DESOLACE,
-				MAP.DUSTWALLOW_MARSH,
-				MAP.HILLSBRAD_FOOTHILLS,
-				MAP.STONETALON_MOUNTAINS,
-				MAP.STRANGLETHORN_VALE,
-				MAP.SWAMP_OF_SORROWS,
-				MAP.THOUSAND_NEEDLES,
 			},
-			sym = gather(3356),	-- Kingsblood
+			sym = gather(
+				3356,	-- Kingsblood
+				249399,	-- Frilled Lichen
+				268416	-- Uncommon Herb Seeds
+			),
 		}),
 		o(2041, {	-- Liferoot
 			learnedAt = 150,
 			maps = {
-				MAP.ARATHI_HIGHLANDS,
 				MAP.DUSTWALLOW_MARSH,
-				MAP.THE_HINTERLANDS,
-				MAP.WETLANDS,
-				MAP.ALTERAC_MOUNTAINS,
-				MAP.DESOLACE,
-				MAP.FERALAS,
-				MAP.HILLSBRAD_FOOTHILLS,
 				MAP.STRANGLETHORN_VALE,
 				MAP.SWAMP_OF_SORROWS,
-				MAP.WESTERN_PLAGUELANDS,
+				MAP.WETLANDS,
+				MAP.RIVERGLADES,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.DESOLACE,
+				MAP.ASHENVALE,
+				MAP.ARATHI_HIGHLANDS,
+				MAP.FERALAS,
+				MAP.THE_HINTERLANDS,
 			},
-			sym = gather(3357),	-- Liferoot
+			sym = gather(
+				3357,	-- Liferoot
+				249424,	-- Rosecap
+				268417	-- Unusual Herb Seeds
+			),
 		}),
 		o(1620, {	-- Mageroyal
 			learnedAt = 50,
 			maps = {
-				MAP.DARKSHORE,
-				MAP.LOCH_MODAN,
+				MAP.REDRIDGE_MOUNTAINS,
 				MAP.SILVERPINE_FOREST,
-				MAP.TELDRASSIL,
+				MAP.LOCH_MODAN,
 				MAP.WESTFALL,
+				MAP.DARKSHORE,
 				MAP.WETLANDS,
 				MAP.ASHENVALE,
-				MAP.REDRIDGE_MOUNTAINS,
+				MAP.ZEPHRAS_ISLE,
+				MAP.TELDRASSIL,
+				MAP.DUSKWOOD,
+				MAP.STONETALON_MOUNTAINS,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.DUROTAR,
 			},
 			sym = gather(
 				785,	-- Mageroyal
-				2452	-- Swiftthistle
+				2452,	-- Swiftthistle
+				249399,	-- Frilled Lichen
+				268416	-- Uncommon Herb Seeds
 			),
 		}),
 		o(3727, {	-- Mageroyal (The Barrens)
 			-- Note: This node get replaced by o(1620) at an unknown point between MOP and TWW.
 			learnedAt = 50,
-			maps = {
-				MAP.THE_BARRENS,
-			},
+			maps = { MAP.THE_BARRENS },
 			sym = gather(
 				785,	-- Mageroyal
-				2452	-- Swiftthistle
+				2452,	-- Swiftthistle
+				249399,	-- Frilled Lichen
+				5056	-- Root Sample
 			),
 		}),
 		o(176586, {	-- Mountain Silversage
 			learnedAt = 280,
 			maps = {
-				MAP.AZSHARA,
-				MAP.BURNING_STEPPES,
-				MAP.EASTERN_PLAGUELANDS,
-				MAP.SILITHUS,
-				MAP.UNGORO_CRATER,
 				MAP.WINTERSPRING,
+				MAP.EASTERN_PLAGUELANDS,
+				MAP.AZSHARA,
+				MAP.UNGORO_CRATER,
+				MAP.BURNING_STEPPES,
+				MAP.SILITHUS,
+				MAP.WESTERN_PLAGUELANDS,
+				MAP.MOUNT_HYJAL,
 			},
-			sym = gather(13465),	-- Mountain Silversage
+			sym = gather(
+				13465,	-- Mountain Silversage
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
 		}),
 		o(176640, {	-- Mountain Silversage (Felwood)
 			learnedAt = 280,
 			maps = { MAP.FELWOOD },
-			sym = gather(13465),	-- Mountain Silversage
+			sym = gather(
+				13465,	-- Mountain Silversage
+				249274,	-- Stranglevine
+				11514	-- Fel Creep
+			),
 		}),
 		o(1618, {	-- Peacebloom
 			maps = {
-				MAP.DARKSHORE,
-				MAP.DUN_MOROGH,
-				MAP.DUROTAR,
-				MAP.ELWYNN_FOREST,
-				MAP.LOCH_MODAN,
+				MAP.ZEPHRAS_ISLE,
 				MAP.MULGORE,
-				MAP.SILVERPINE_FOREST,
-				MAP.TELDRASSIL,
 				MAP.TIRISFAL_GLADES,
+				MAP.DUROTAR,
+				MAP.TELDRASSIL,
+				MAP.DUN_MOROGH,
+				MAP.ELWYNN_FOREST,
+				MAP.SILVERPINE_FOREST,
+				MAP.LOCH_MODAN,
 				MAP.WESTFALL,
+				MAP.DARKSHORE,
+				MAP.THE_BARRENS,
 			},
-			sym = gather(2447),	-- Peacebloom
+			sym = gather(
+				2447,	-- Peacebloom
+				268415	-- Commonplace Herb Seeds
+			),
 		}),
 		o(3724, {	-- Peacebloom (The Barrens)
 			-- Note: This node get replaced by o(1618) at an unknown point between MOP and TWW.
-			maps = {
-				MAP.THE_BARRENS,
-			},
-			sym = gather(2447),	-- Peacebloom
+			maps = { MAP.THE_BARRENS },
+			sym = gather(
+				2447,	-- Peacebloom
+				5056	-- Root Sample
+			),
 		}),
 		o(142140, {	-- Purple Lotus
+			learnedAt = 210,
 			maps = {
 				MAP.AZSHARA,
-				MAP.FERALAS,
-				MAP.STRANGLETHORN_VALE,
-				MAP.TANARIS,
 				MAP.THE_HINTERLANDS,
+				MAP.FERALAS,
+				MAP.TANARIS,
+				MAP.STRANGLETHORN_VALE,
+				MAP.ASHENVALE,
 			},
-			learnedAt = 210,
 			sym = gather(
 				8831,	-- Purple Lotus
-				8153	-- Wildvine
+				8153,	-- Wildvine
+				249424,	-- Rosecap
+				268418	-- Scarce Herb Seeds
 			),
 		}),
 		o(1617, {	-- Silverleaf
 			maps = {
-				MAP.DARKSHORE,
+				MAP.ZEPHRAS_ISLE,
+				MAP.MULGORE,
+				MAP.TIRISFAL_GLADES,
+				MAP.ELWYNN_FOREST,
+				MAP.TELDRASSIL,
 				MAP.DUN_MOROGH,
 				MAP.DUROTAR,
-				MAP.ELWYNN_FOREST,
-				MAP.LOCH_MODAN,
-				MAP.MULGORE,
 				MAP.SILVERPINE_FOREST,
-				MAP.TELDRASSIL,
-				MAP.TIRISFAL_GLADES,
+				MAP.LOCH_MODAN,
 				MAP.WESTFALL,
+				MAP.DARKSHORE,
+				MAP.THE_BARRENS,
 			},
-			sym = gather(765),	-- Silverleaf
+			sym = gather(
+				765,	-- Silverleaf
+				268415	-- Commonplace Herb Seeds
+			),
 		}),
 		o(3725, {	-- Silverleaf (The Barrens)
 			-- Note: This node get replaced by o(1617) at an unknown point between MOP and TWW.
-			maps = {
-				MAP.THE_BARRENS,
-			},
-			sym = gather(765),	-- Silverleaf
+			maps = { MAP.THE_BARRENS },
+			sym = gather(
+				765,	-- Silverleaf
+				5056	-- Root Sample
+			),
 		}),
 		o(176587, {	-- Sorrowmoss [CATA+] / Plaguebloom
 			learnedAt = 285,
@@ -413,72 +573,140 @@ profession(HERBALISM, {
 				MAP.EASTERN_PLAGUELANDS,
 				MAP.WESTERN_PLAGUELANDS,
 			},
-			sym = gather(13466),	-- Sorrowmoss [CATA+] / Plaguebloom
+			sym = gather(
+				13466,	-- Plaguebloom
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
 		}),
 		o(176641, {	-- Plaguebloom (Felwood)
 			learnedAt = 285,
 			maps = { MAP.FELWOOD },
-			sym = gather(13466),	-- Sorrowmoss [CATA+] / Plaguebloom
+			sym = gather(
+				13466,	-- Plaguebloom
+				249274,	-- Stranglevine
+				11514	-- Fel Creep
+			),
 		}),
 		o(2045, {	-- Stranglekelp
 			learnedAt = 85,
 			maps = {
-				MAP.ASHENVALE,
-				MAP.DARKSHORE,
-				MAP.DUSTWALLOW_MARSH,
-				MAP.HILLSBRAD_FOOTHILLS,
-				MAP.SILVERPINE_FOREST,
-				MAP.SWAMP_OF_SORROWS,
-				MAP.THE_HINTERLANDS,
-				MAP.WESTFALL,
-				MAP.WETLANDS,
-				MAP.AZSHARA,
-				MAP.DESOLACE,
 				MAP.STRANGLETHORN_VALE,
+				MAP.WETLANDS,
+				MAP.WESTFALL,
+				MAP.ASHENVALE,
+				MAP.DESOLACE,
+				MAP.DARKSHORE,
 				MAP.THE_BARRENS,
+				MAP.AZSHARA,
+				MAP.FERALAS,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.DUSTWALLOW_MARSH,
+				MAP.THE_HINTERLANDS,
+				MAP.SILVERPINE_FOREST,
+				MAP.TANARIS,
+				MAP.RIVERGLADES,
+				MAP.SWAMP_OF_SORROWS,
 			},
-			sym = gather(3820),	-- Stranglekelp
+			sym = gather(
+				3820,	-- Stranglekelp
+				249399,	-- Frilled Lichen
+				268416	-- Uncommon Herb Seeds
+			),
 		}),
 		o(142142, {	-- Sungrass
 			learnedAt = 230,
 			maps = {
-				MAP.AZSHARA,
-				MAP.BLASTED_LANDS,
 				MAP.FERALAS,
+				MAP.AZSHARA,
 				MAP.THE_HINTERLANDS,
 				MAP.UNGORO_CRATER,
-				MAP.WESTERN_PLAGUELANDS,
 				MAP.EASTERN_PLAGUELANDS,
+				MAP.WESTERN_PLAGUELANDS,
+				MAP.BLASTED_LANDS,
+				MAP.SILITHUS,
+				MAP.BURNING_STEPPES,
 			},
-			sym = gather(8838),	-- Sungrass
+			sym = gather(
+				8838,	-- Sungrass
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
 		}),
 		o(176636, {	-- Sungrass (Felwood)
 			learnedAt = 230,
 			maps = { MAP.FELWOOD },
-			sym = gather(8838),	-- Sungrass
+			sym = gather(
+				8838,	-- Sungrass
+				249274,	-- Stranglevine
+				11514	-- Fel Creep
+			),
 		}),
 		o(1623, {	-- Wild Steelbloom
 			learnedAt = 115,
 			maps = {
 				MAP.STRANGLETHORN_VALE,
-				MAP.THOUSAND_NEEDLES,
-				MAP.ARATHI_HIGHLANDS,
 				MAP.STONETALON_MOUNTAINS,
+				MAP.ARATHI_HIGHLANDS,
+				MAP.RIVERGLADES,
 				MAP.WETLANDS,
+				MAP.THOUSAND_NEEDLES,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.THE_BARRENS,
+				MAP.DUSKWOOD,
+				MAP.BADLANDS,
+				MAP.ASHENVALE,
+				MAP.DESOLACE,
 			},
-			sym = gather(3355),	-- Wild Steelbloom
+			sym = gather(
+				3355,	-- Wild Steelbloom
+				249399,	-- Frilled Lichen
+				268416	-- Uncommon Herb Seeds
+			),
 		}),
 		o(656160, {	-- Wilted Peacebloom
+			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = {
-				MAP.DUN_MOROGH,
-				MAP.DUROTAR,
-				MAP.ELWYNN_FOREST,
 				MAP.MULGORE,
 				MAP.TELDRASSIL,
+				MAP.ELWYNN_FOREST,
 				MAP.TIRISFAL_GLADES,
+				MAP.DUROTAR,
+				MAP.DUN_MOROGH,
 			},
-			timeline = { TIMELINE.ADDED_1_60_1 },
 			sym = gather(2447),	-- Peacebloom
+		}),
+		o(656161, {	-- Stunted Silverleaf
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.MULGORE,
+				MAP.TELDRASSIL,
+				MAP.ELWYNN_FOREST,
+				MAP.TIRISFAL_GLADES,
+				MAP.DUROTAR,
+				MAP.DUN_MOROGH,
+			},
+			sym = gather(765),	-- Silverleaf
+		}),
+		o(566786, {	-- Demonsage
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.MOUNT_HYJAL },
+			sym = gather(
+				248821,	-- Demonsage
+				13465,	-- Mountain Silversage
+				249274,	-- Stranglevine
+				248822	-- Death Lotus
+			),
+		}),
+		o(566788, {	-- Marefoil
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.MOUNT_HYJAL },
+			sym = gather(
+				248823,	-- Marefoil
+				13463,	-- Dreamfoil
+				249274,	-- Stranglevine
+				248822	-- Death Lotus
+			),
 		}),
 	})),
 });

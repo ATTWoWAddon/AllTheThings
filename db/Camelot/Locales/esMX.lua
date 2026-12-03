@@ -458,6 +458,7 @@ localize(ObjectNames, {
 	[562103] = "Sierra calada",
 	[562105] = "Hacha calada",
 	[562106] = "Caja de herramientas calada",
+	[562111] = "Filón de cobre escasa",
 	[562131] = "Destilador de licor de manzana",
 	[563442] = "Huellas de kóbold",
 	[576179] = "Alijo de suministros",
