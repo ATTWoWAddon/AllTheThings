@@ -253,6 +253,12 @@ ObjectDB[176213].text.es = "Sangre de Héroes";	-- Blood of Heroes
 ObjectDB[182947].icon = 133738;	-- The Codex of Blood
 -- #endif
 
+-- #if BEFORE 7.0.3
+-- Felweed was renamed from "Hierba vil" to "Pasto vil" in esMX with 7.0.3, when Legion's Felweed took the old name.
+ObjectDB[181270].text.mx = "Hierba vil";	-- Felweed
+ObjectDB[183044].text.mx = "Hierba vil";	-- Felweed
+-- #endif
+
 -- Hero's Call Board
 for i,objectID in pairs({
 	206111,

@@ -437,7 +437,6 @@ localize(ObjectNames, {
 	[180685] = "Restos de un naufragio",
 	[180901] = "Restos de un naufragio",
 	[180902] = "Banco de pargos de fuego",
-	[181270] = "Pasto vil",
 	[181698] = "Piedra del vacío",
 	[182355] = "Armamentos de Mata'penas",
 	[185890] = "Reliquia de ápices",

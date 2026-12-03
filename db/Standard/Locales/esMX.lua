@@ -541,6 +541,7 @@ localize(ObjectNames, {
 	[181270] = "Pasto vil",
 	[181698] = "Piedra del vacío",
 	[182355] = "Armamentos de Mata'penas",
+	[183044] = "Pasto vil",
 	[185890] = "Reliquia de ápices",
 	[186301] = "Armamentos Pezuñanegra",
 	[188236] = "Armamentos de la Horda",
