@@ -282,6 +282,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				qg = 276170,	-- Belanaa Windveil
 				coord = { 11.6, 57.8, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				maxReputation = { 2779, EXALTED },	-- High Order
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
