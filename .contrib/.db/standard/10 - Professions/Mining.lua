@@ -225,20 +225,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #endif
 			}),
 			-- #endif
-			o(180215, {	-- Hakkari Thorium Vein
-				timeline = { REMOVED_4_0_3 },
-				sym = gather(
-					10620,	-- Thorium Ore
-					12365,	-- Dense Stone
-					19774,	-- Souldarite
-					12363,	-- Arcane Crystal
-					7910,	-- Star Ruby
-					12364,	-- Huge Emerald
-					12800,	-- Azerothian Diamond
-					12799,	-- Large Opal
-					12361	-- Blue Sapphire
-				),
-			}),
 			o(73941, {	-- Ooze Covered Gold Vein
 				coords = {
 					{ 76.8, 61.5, FERALAS },	-- The Writhing Deep - west

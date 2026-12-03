@@ -2228,7 +2228,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(13463, {	-- Dreamfoil
 					providers = {
 						-- #if BEFORE CATA
-						{ "o", 180168 },	-- Dreamfoil (Zul'Gurub)
 						-- #endif
 					},
 				}),
@@ -2269,7 +2268,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(13464, {	-- Golden Sansam
 					providers = {
 						-- #if BEFORE CATA
-						{ "o", 180167 },	-- Golden Sansam (Zul'Gurub)
 						-- #endif
 					},
 				}),
@@ -2338,7 +2336,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(13465, {	-- Mountain Silversage
 					providers = {
 						-- #if BEFORE CATA
-						{ "o", 180166 },	-- Mountain Silversage (Zul'Gurub)
 						-- #endif
 					},
 				}),
@@ -2352,7 +2349,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(8831, {	-- Purple Lotus
 					providers = {
 						-- #if BEFORE CATA
-						{ "o", 180165 },	-- Purple Lotus (Zul'Gurub)
 						-- #endif
 					},
 				}),
@@ -2380,7 +2376,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(8838, {	-- Sungrass
 					providers = {
 						-- #if BEFORE CATA
-						{ "o", 180164 },	-- Sungrass (Zul'Gurub)
 						-- #endif
 					},
 				}),
@@ -3708,14 +3703,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						i(10620, {	-- Thorium Ore
 							providers = {
 								-- #if BEFORE CATA
-								{ "o", 180215 },	-- Hakkari Thorium Vein
 								-- #endif
 							},
 						}),
 						i(108298, {	-- Thorium Ore Nugget
 							providers = {
 								-- #if BEFORE CATA
-								{ "o", 180215 },	-- Hakkari Thorium Vein
 								-- #endif
 							},
 							timeline = { ADDED_6_0_2 },
@@ -3745,7 +3738,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						i(12365, {	-- Dense Stone
 							providers = {
 								-- #if BEFORE CATA
-								{ "o", 180215 },	-- Hakkari Thorium Vein
 								-- #endif
 							},
 						}),
@@ -3768,7 +3760,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							-- #endif
 							providers = {
 								-- #if BEFORE CATA
-								{ "o", 180215 },	-- Hakkari Thorium Vein
 								-- #else
 								{ "o", 324 },	-- Small Thorium Vein
 								-- #endif
@@ -3782,7 +3773,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							description = "Can drop from any highlevel earth elemental and construct creatures, and miners can get additional yield from mining the corpse.",
 						}),
 						applyclassicphase(PHASE_FOUR, i(19774, {	-- Souldarite
-							provider = { "o", 180215 },	-- Hakkari Thorium Vein
 							timeline = { REMOVED_4_0_3 }
 						})),
 					},
@@ -3799,32 +3789,20 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						i(7909),	-- Aquamarine
 						i(12800, {	-- Azerothian Diamond
 							-- #if BEFORE TBC
-							providers = {
-								{ "o", 180215 },	-- Hakkari Thorium Vein
-							},
 							-- #endif
 						}),
 						i(12361, {	-- Blue Sapphire
 							-- #if BEFORE TBC
-							providers = {
-								{ "o", 180215 },	-- Hakkari Thorium Vein
-							},
 							-- #endif
 						}),
 						i(3864),	-- Citrine
 						i(12364, {	-- Huge Emerald
 							-- #if BEFORE TBC
-							providers = {
-								{ "o", 180215 },	-- Hakkari Thorium Vein
-							},
 							-- #endif
 						}),
 						i(1529),	-- Jade
 						i(12799, {	-- Large Opal
 							-- #if BEFORE TBC
-							providers = {
-								{ "o", 180215 },	-- Hakkari Thorium Vein
-							},
 							-- #endif
 						}),
 						i(1705),	-- Lesser Moonstone
@@ -3833,9 +3811,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						i(1210),	-- Shadowgem
 						i(7910, {	-- Star Ruby
 							-- #if BEFORE TBC
-							providers = {
-								{ "o", 180215 },	-- Hakkari Thorium Vein
-							},
 							-- #endif
 						}),
 						i(818),	-- Tigerseye

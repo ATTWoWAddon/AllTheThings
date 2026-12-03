@@ -990,53 +990,76 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FOUR,
 				}),
 			}),
 			prof(FISHING, {
-				i(19975, {	-- Zulian Mudskunk
-					provider = { "o", 180369 },	-- Muddy Churning Waters
+				i(19975),	-- Zulian Mudskunk
+				o(180369, {	-- Muddy Churning Waters
+					sym = gather(19975),	-- Zulian Mudskunk
 				}),
 			}),
 			prof(HERBALISM, {
 				i(19726, {	-- Bloodvine
-					providers = {
-						{ "o", 180168 },	-- Dreamfoil (Zul'Gurub)
-						{ "o", 180167 },	-- Golden Sansam (Zul'Gurub)
-						{ "o", 180166 },	-- Mountain Silversage (Zul'Gurub)
-						{ "o", 180165 },	-- Purple Lotus (Zul'Gurub)
-						{ "o", 180164 },	-- Sungrass (Zul'Gurub)
-					},
 					cost = { { "i", 19727, 1 } },	-- Blood Scythe
 				}),
 				o(180168, {	-- Dreamfoil (Zul'Gurub)
 					-- #if BEFORE 6.0.0
 					learnedAt = 270,
 					-- #endif
+					sym = gather(
+						13463,	-- Dreamfoil
+						19726	-- Bloodvine
+					),
 				}),
 				o(180167, {	-- Golden Sansam (Zul'Gurub)
 					-- #if BEFORE 6.0.0
 					learnedAt = 260,
 					-- #endif
+					sym = gather(
+						13464,	-- Golden Sansam
+						19726	-- Bloodvine
+					),
 				}),
 				o(180166, {	-- Mountain Silversage (Zul'Gurub)
 					-- #if BEFORE 6.0.0
 					learnedAt = 280,
 					-- #endif
+					sym = gather(
+						13465,	-- Mountain Silversage
+						19726	-- Bloodvine
+					),
 				}),
 				o(180165, {	-- Purple Lotus (Zul'Gurub)
 					-- #if BEFORE 6.0.0
 					learnedAt = 210,
 					-- #endif
+					sym = gather(
+						8831,	-- Purple Lotus
+						19726	-- Bloodvine
+					),
 				}),
 				o(180164, {	-- Sungrass (Zul'Gurub)
 					-- #if BEFORE 6.0.0
 					learnedAt = 230,
 					-- #endif
+					sym = gather(
+						8838,	-- Sungrass
+						19726	-- Bloodvine
+					),
 				}),
 			}),
 			prof(MINING, {
-				i(19774, {	-- Souldarite
-					provider = { "o", 180215 },	-- Hakkari Thorium Vein
-				}),
+				i(19774),	-- Souldarite
 				o(180215, {	-- Hakkari Thorium Vein
 					learnedAt = 275,
+					sym = gather(
+						10620,	-- Thorium Ore
+						12365,	-- Dense Stone
+						19774,	-- Souldarite
+						12363,	-- Arcane Crystal
+						7910,	-- Star Ruby
+						12364,	-- Huge Emerald
+						12800,	-- Azerothian Diamond
+						12799,	-- Large Opal
+						12361	-- Blue Sapphire
+					),
 				}),
 			}),
 			prof(SKINNING, {

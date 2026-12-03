@@ -1152,16 +1152,12 @@ root(ROOTS.Craftables, {
 			i(2450),	-- Briarthorn
 			i(2453),	-- Bruiseweed
 			i(3819),	-- Dragon's Teeth [CATA+] / Wintersbite
-			i(13463, {	-- Dreamfoil
-				provider = { "o", 180168 },	-- Dreamfoil (Zul'Gurub)
-			}),
+			i(13463),	-- Dreamfoil
 			i(2449),	-- Earthroot
 			i(3818),	-- Fadeleaf
 			i(4625),	-- Firebloom
 			i(8845),	-- Ghost Mushroom
-			i(13464, {	-- Golden Sansam
-				provider = { "o", 180167 },	-- Golden Sansam (Zul'Gurub)
-			}),
+			i(13464),	-- Golden Sansam
 			i(3821),	-- Goldthorn
 			i(3369),	-- Grave Moss
 			i(8846),	-- Gromsblood
@@ -1170,19 +1166,13 @@ root(ROOTS.Craftables, {
 			i(3356),	-- Kingsblood
 			i(3357),	-- Liferoot
 			i(785),	-- Mageroyal
-			i(13465, {	-- Mountain Silversage
-				provider = { "o", 180166 },	-- Mountain Silversage (Zul'Gurub)
-			}),
+			i(13465),	-- Mountain Silversage
 			i(2447),	-- Peacebloom
-			i(8831, {	-- Purple Lotus
-				provider = { "o", 180165 },	-- Purple Lotus (Zul'Gurub)
-			}),
+			i(8831),	-- Purple Lotus
 			i(765),	-- Silverleaf
 			i(13466),	-- Sorrowmoss [CATA+] / Plaguebloom
 			i(3820),	-- Stranglekelp
-			i(8838, {	-- Sungrass
-				provider = { "o", 180164 },	-- Sungrass (Zul'Gurub)
-			}),
+			i(8838),	-- Sungrass
 			i(2452),	-- Swiftthistle
 			i(3355),	-- Wild Steelbloom
 			i(8153),	-- Wildvine
@@ -1447,11 +1437,7 @@ root(ROOTS.Craftables, {
 					i(2775, {	-- Silver Ore
 						description = "Silver Veins is a rare spawn in place of Tin Veins and Iron Deposits.",
 					}),
-					i(10620, {	-- Thorium Ore
-						providers = {
-							{ "o", 180215 },	-- Hakkari Thorium Vein
-						},
-					}),
+					i(10620),	-- Thorium Ore
 					i(2771),	-- Tin Ore
 					i(7911, {	-- Truesilver Ore
 						description = "Truesilver Deposits is a rare spawn in place of Mithril Deposits and Thorium Veins.",
@@ -1459,11 +1445,7 @@ root(ROOTS.Craftables, {
 					-- ____________________________________________
 					-- Stones:
 					i(2836),	-- Coarse Stone
-					i(12365, {	-- Dense Stone
-						providers = {
-							{ "o", 180215 },	-- Hakkari Thorium Vein
-						},
-					}),
+					i(12365),	-- Dense Stone
 					i(2838),	-- Heavy Stone
 					i(2835),	-- Rough Stone
 					i(7912),	-- Solid Stone
@@ -1477,9 +1459,6 @@ root(ROOTS.Craftables, {
 					-- Misc:
 					i(12363, {	-- Arcane Crystal
 						description = "Arcane Crystal is most reliably obtainable from mining Rich Thorium Veins, although the droprate is low.",
-						providers = {
-							{ "o", 180215 },	-- Hakkari Thorium Vein
-						},
 					}),
 					i(9262, {	-- Black Vitriol
 						description = "This gem is most reliably obtained from mining veins, although the droprate is 1%.",
@@ -1496,37 +1475,17 @@ root(ROOTS.Craftables, {
 					description = "This gem is most reliably obtained from mining veins, although the droprate is low.",
 				}, {
 					i(7909),	-- Aquamarine
-					i(12800, {	-- Azerothian Diamond
-						providers = {
-							{ "o", 180215 },	-- Hakkari Thorium Vein
-						},
-					}),
-					i(12361, {	-- Blue Sapphire
-						providers = {
-							{ "o", 180215 },	-- Hakkari Thorium Vein
-						},
-					}),
+					i(12800),	-- Azerothian Diamond
+					i(12361),	-- Blue Sapphire
 					i(3864),	-- Citrine
-					i(12364, {	-- Huge Emerald
-						providers = {
-							{ "o", 180215 },	-- Hakkari Thorium Vein
-						},
-					}),
+					i(12364),	-- Huge Emerald
 					i(1529),	-- Jade
-					i(12799, {	-- Large Opal
-						providers = {
-							{ "o", 180215 },	-- Hakkari Thorium Vein
-						},
-					}),
+					i(12799),	-- Large Opal
 					i(1705),	-- Lesser Moonstone
 					i(774),	-- Malachite
 					i(1206),	-- Moss Agate
 					i(1210),	-- Shadowgem
-					i(7910, {	-- Star Ruby
-						providers = {
-							{ "o", 180215 },	-- Hakkari Thorium Vein
-						},
-					}),
+					i(7910),	-- Star Ruby
 					i(818),	-- Tigerseye
 				})
 			),
