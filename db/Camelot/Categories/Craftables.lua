@@ -1,7 +1,7 @@
 ﻿---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
-local ah,cl,flt,h,i,o,p,prof,r,s,sp,toy=_.CreateHeader,_.CreateCharacterClass,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateRecipe,_.CreateItemSource,_.CreateSpell,_.CreateToy;
+local ah,cl,flt,h,i,p,prof,r,s,sp,toy=_.CreateHeader,_.CreateCharacterClass,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateSpecies,_.CreateProfession,_.CreateRecipe,_.CreateItemSource,_.CreateSpell,_.CreateToy;
 categories.Craftables=
 h(-23,{DontEnforceSkillRequirements=1,SortPriority=20,g={
 prof(171,{awp=16001,g={
@@ -1133,16 +1133,16 @@ i(6643,{b=1}),
 i(8366,{b=1}),
 i(6351),
 i(13874),
-i(21150,{maps_disp={1413,1416,1417,1419,1421,1424,1425,1434,1435,1436,1437,1439,1440,1443,1444,1445,1446,1447},providers={{"o",180682},{"o",180683},{"o",180685},{"o",180901}}}),
+i(21150,{maps_disp={1413,1416,1417,1419,1421,1424,1425,1434,1435,1436,1437,1439,1440,1443,1444,1445,1446,1447}}),
 i(6307),
-i(21228,{maps_disp={1419,1423,1435,1446},providers={{"o",180712},{"o",180751}}}),
+i(21228,{maps_disp={1419,1423,1435,1446}}),
 i(13918),
 i(6357),
-i(20708,{maps_disp={1413,1421,1431,1433,1436,1439},providers={{"o",180655},{"o",180658}}}),
+i(20708,{maps_disp={1413,1421,1431,1433,1436,1439}}),
 i(6352),
-i(21113,{maps_disp={1424,1437,1440,1442},providers={{"o",180662}}}),
-i(21151,{f=55,providers={{"o",180655},{"o",180656},{"o",180658},{"o",180662},{"o",180663},{"o",180682},{"o",180683},{"o",180685},{"o",180712},{"o",180751},{"o",180901}},spellID=25804}),
-i(20709,{f=55,maps_disp={1413,1421,1431,1433,1436,1439},providers={{"o",180655}},spellID=25037}),
+i(21113,{maps_disp={1424,1437,1440,1442}}),
+i(21151,{f=55,spellID=25804}),
+i(20709,{f=55,maps_disp={1413,1421,1431,1433,1436,1439},spellID=25037}),
 i(279967,{f=55,requireSkill=356,spellID=1307245}),
 i(279966,{f=55,requireSkill=356,spellID=1307246}),
 i(279965,{f=55,requireSkill=356,spellID=1307247})}),
@@ -1150,16 +1150,16 @@ flt(57,{
 s(158432,6366,{f=57,maps_disp={1417,1424,1433,1434,1437,1440}})}),
 i(13888,{lvl=45,maps_disp={1447},spellID=1129}),
 i(6522,{coords={
-[1413]={{45,22},{46,38},{56,43}}},f=55,providers={{"o",180658}},spellID=8063}),
-i(6359,{maps_disp={1413,1417,1419,1421,1424,1425,1434,1435,1436,1437,1439,1440,1443,1444,1445,1446,1447},providers={{"o",180683}}}),
+[1413]={{45,22},{46,38},{56,43}}},f=55,spellID=8063}),
+i(6359,{maps_disp={1413,1417,1419,1421,1424,1425,1434,1435,1436,1437,1439,1440,1443,1444,1445,1446,1447}}),
 i(13893,{f=55,lvl=45,maps_disp={1447},spellID=1129}),
 i(13757,{coords={
 [1451]={{60.6,71.7}}},maps_disp={1423,1428,1430,1452}}),
-i(6358,{maps_disp={1413,1417,1419,1421,1424,1425,1434,1435,1436,1437,1439,1440,1443,1444,1445,1446,1447},providers={{"o",180682}}}),
+i(6358,{maps_disp={1413,1417,1419,1421,1424,1425,1434,1435,1436,1437,1439,1440,1443,1444,1445,1446,1447}}),
 i(6291,{maps_disp={1412,1420,1426,1429},spellID=7737}),
 i(6308,{lvl=15,maps_disp={1431,1433,1440,1442},spellID=434}),
 i(13754,{lvl=35,maps_disp={1425,1444,1446,1447},spellID=1127}),
-i(21153,{lvl=30,maps_disp={1416,1434},providers={{"o",180684}},spellID=25693}),
+i(21153,{lvl=30,maps_disp={1416,1434},spellID=25693}),
 i(6317,{lvl=5,maps_disp={1432},spellID=433}),
 i(6289,{lvl=5,maps_disp={1453,1454,1456,1457},spellID=433}),
 i(8365,{lvl=25,maps_disp={1417,1441},spellID=435}),
@@ -1168,29 +1168,13 @@ i(6361,{lvl=5,maps_disp={1413,1421,1424,1436,1437,1439,1440},spellID=433}),
 i(13758,{lvl=35,maps_disp={1422,1448,1449,1450},spellID=1127}),
 i(6362,{lvl=25,maps_disp={1435,1445},spellID=435}),
 i(21071,{coords={
-[1442]={{50,40}}},lvl=10,maps_disp={1421,1424,1432,1440},providers={{"o",180656},{"o",180663}},spellID=25692}),
+[1442]={{50,40}}},lvl=10,maps_disp={1421,1424,1432,1440},spellID=25692}),
 i(6303,{maps_disp={1411,1438},spellID=7737}),
 i(4603,{lvl=35,maps_disp={1425,1435,1446},spellID=1127}),
 i(13760,{coords={
 [1451]={{60.6,71.7}}},description="Can be caught in inland waters and waterways during day time: 06:00/6am to 21:00/9pm server time.",lvl=35,spellID=1127}),
 i(13889,{lvl=45,maps_disp={1423,1430,1451,1452},spellID=1129}),
-i(13422,{maps_disp={1425,1434,1444,1446,1447},providers={{"o",180712}}}),
-o(180683,{maps={1413,1417,1419,1421,1424,1425,1435,1436,1437,1439,1440,1443,1444,1445,1446,1447}}),
-o(180657),
-o(180752),
-o(180902),
-o(180684,{maps={1416,1434}}),
-o(180682,{maps_disp={1413,1417,1419,1421,1424,1425,1435,1436,1437,1439,1440,1443,1444,1445,1446,1447}}),
-o(180656),
-o(180663),
-o(180658,{coords={
-[1413]={{45,22},{46,38},{56,43}}}}),
-o(180712,{maps={1425,1434,1444,1446,1447}}),
-o(180901,{maps={1434}}),
-o(180655,{maps={1413,1421,1431,1433,1436,1439}}),
-o(180751,{maps={1419,1423,1435,1446}}),
-o(180662,{maps={1424,1437,1440,1442}}),
-o(180685,{maps={1434,1446}})}}),
+i(13422,{maps_disp={1425,1434,1444,1446,1447}})}}),
 prof(182,{awp=16001,description="It is beneficial to gather all herbs in the area even if you only need specific herbs because the node spawns are often connected.",g={
 ah(2366,{type="s",g={
 i(8836),

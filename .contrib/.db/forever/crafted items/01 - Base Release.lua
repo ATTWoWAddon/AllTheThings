@@ -857,13 +857,6 @@ root(ROOTS.Craftables, {
 					MAP.WESTFALL,
 					MAP.WETLANDS,
 				},
-				providers = {
-					{ "o", 180901 },	-- Bloodsail Wreckage
-					{ "o", 180683 },	-- Firefin Snapper School
-					{ "o", 180683 },	-- Greater Sagefish School
-					{ "o", 180682 },	-- Oily Blackmouth School
-					{ "o", 180685 },	-- Waterlogged Wreckage
-				},
 				--[[groups = {
 					i(4339),	-- Bolt of Mageweave
 					i(4305),	-- Bolt of Silk Cloth
@@ -880,10 +873,6 @@ root(ROOTS.Craftables, {
 					MAP.EASTERN_PLAGUELANDS,
 					MAP.SWAMP_OF_SORROWS,
 					MAP.TANARIS,
-				},
-				providers = {
-					{ "o", 180751 },	-- Floating Wreckage
-					{ "o", 180712 },	-- Stonescale Eel Swarm
 				},
 				--[[groups = {
 					i(4339),	-- Bolt of Mageweave
@@ -905,10 +894,6 @@ root(ROOTS.Craftables, {
 					MAP.WESTFALL,
 					MAP.THE_BARRENS,
 				},
-				providers = {
-					{ "o", 180655 },	-- Floating Debris
-					{ "o", 180658 },	-- School of Deviate Fish
-				},
 				--[[groups = {
 					i(2996),	-- Bolt of Linen Cloth
 					i(2997),	-- Bolt of Woolen Cloth
@@ -926,9 +911,6 @@ root(ROOTS.Craftables, {
 					MAP.STONETALON_MOUNTAINS,
 					MAP.WETLANDS,
 				},
-				providers = {
-					{ "o", 180662 },	-- Schooner Wreckage / Pre WotLK: Floating Wreckage
-				},
 				--[[groups = {
 					i(4305),	-- Bolt of Silk Cloth
 					i(2997),	-- Bolt of Woolen Cloth
@@ -939,22 +921,7 @@ root(ROOTS.Craftables, {
 				},]]
 			}),
 			-- Consumables:
-			i(21151, {	-- Rumsey Rum Black Label
-				providers = {
-					{ "o", 180901 },	-- Bloodsail Wreckage
-					{ "o", 180683 },	-- Firefin Snapper School
-					{ "o", 180655 },	-- Floating Debris
-					{ "o", 180751 },	-- Floating Wreckage
-					{ "o", 180683 },	-- Greater Sagefish School
-					{ "o", 180682 },	-- Oily Blackmouth School
-					{ "o", 180658 },	-- School of Deviate Fish
-					{ "o", 180662 },	-- Schooner Wreckage / Pre WotLK: Floating Wreckage
-					{ "o", 180712 },	-- Stonescale Eel Swarm
-					{ "o", 180685 },	-- Waterlogged Wreckage
-					{ "o", 180663 },	-- Sagefish School
-					{ "o", 180656 },	-- Sagefish School
-				},
-			}),
+			i(21151),	-- Rumsey Rum Black Label
 			i(20709, {	-- Rumsey Rum Light
 				maps_disp = {
 					MAP.DARKSHORE,
@@ -963,9 +930,6 @@ root(ROOTS.Craftables, {
 					MAP.SILVERPINE_FOREST,
 					MAP.WESTFALL,
 					MAP.THE_BARRENS,
-				},
-				providers = {
-					{ "o", 180655 },	-- Floating Debris
 				},
 			}),
 		}),
@@ -989,13 +953,11 @@ root(ROOTS.Craftables, {
 			},
 		}),
 		i(6522, {	-- Deviate Fish
-			_allowObjectProvider = true,
 			coords = {
 				{ 56.0, 43.0, MAP.THE_BARRENS },	-- The Stagnant Oasis
 				{ 46.0, 38.0, MAP.THE_BARRENS },	-- Lushwater Oasis
 				{ 45.0, 22.0, MAP.THE_BARRENS },	-- The Forgotten Oasis
 			},
-			provider = { "o", 180658 },	-- School of Deviate Fish
 		}),
 		i(6359, {	-- Firefin Snapper
 			maps_disp = {
@@ -1016,9 +978,6 @@ root(ROOTS.Craftables, {
 				MAP.THE_HINTERLANDS,
 				MAP.WESTFALL,
 				MAP.WETLANDS,
-			},
-			providers = {
-				{ "o", 180683 },	-- Firefin Snapper School
 			},
 		}),
 		i(13893, {	-- Large Raw Mightfish
@@ -1055,9 +1014,6 @@ root(ROOTS.Craftables, {
 				MAP.WESTFALL,
 				MAP.WETLANDS,
 			},
-			providers = {
-				{ "o", 180682 },	-- Oily Blackmouth School
-			},
 		}),
 		i(6291, {	-- Raw Brilliant Smallfish
 			maps_disp = {
@@ -1088,7 +1044,6 @@ root(ROOTS.Craftables, {
 				MAP.ALTERAC_MOUNTAINS,
 				MAP.STRANGLETHORN_VALE,
 			},
-			provider = { "o", 180684 },	-- Greater Sagefish School
 		}),
 		i(6317, {	-- Raw Loch Frenzy
 			maps_disp = { MAP.LOCH_MODAN },
@@ -1155,10 +1110,6 @@ root(ROOTS.Craftables, {
 				MAP.LOCH_MODAN,
 				MAP.SILVERPINE_FOREST,
 			},
-			providers = {
-				{ "o", 180663 },	-- Sagefish School
-				{ "o", 180656 },	-- Sagefish School
-			},
 		}),
 		i(6303, {	-- Raw Slitherskin Mackerel
 			maps_disp = {
@@ -1194,130 +1145,8 @@ root(ROOTS.Craftables, {
 				MAP.THE_HINTERLANDS,
 				MAP.STRANGLETHORN_VALE,
 			},
-			provider = { "o", 180712 },	-- Stonescale Eel Swarm
 		}),
 		--i(13755),	-- Winter Squid: Is properly sourced in 21 - Holidays/Seasonal Fish.lua.
-		-- Fish schools:
-		o(180683, {	-- Firefin Snapper School
-			maps = {
-				MAP.ARATHI_HIGHLANDS,
-				MAP.ASHENVALE,
-				MAP.AZSHARA,
-				MAP.BLASTED_LANDS,
-				MAP.DARKSHORE,
-				MAP.DESOLACE,
-				MAP.DUSTWALLOW_MARSH,
-				MAP.FERALAS,
-				MAP.HILLSBRAD_FOOTHILLS,
-				MAP.SILVERPINE_FOREST,
-				MAP.SWAMP_OF_SORROWS,
-				MAP.TANARIS,
-				MAP.THE_BARRENS,
-				MAP.THE_HINTERLANDS,
-				MAP.WESTFALL,
-				MAP.WETLANDS,
-			},
-		}),
-		-- These Firefin Snapper school IDs needs to be confirmed in game.
-		o(180657),	-- Firefin Snapper School 2
-		o(180683),	-- Firefin Snapper School 3
-		o(180752),	-- Firefin Snapper School 4
-		o(180902),	-- Firefin Snapper School 5
-		o(180684, {	-- Greater Sagefish School
-			maps = {
-				MAP.ALTERAC_MOUNTAINS,
-				MAP.STRANGLETHORN_VALE,
-			},
-		}),
-		o(180682, {	-- Oily Blackmouth School
-			maps_disp = {
-				MAP.ARATHI_HIGHLANDS,
-				MAP.ASHENVALE,
-				MAP.AZSHARA,
-				MAP.BLASTED_LANDS,
-				MAP.DARKSHORE,
-				MAP.DESOLACE,
-				MAP.DUSTWALLOW_MARSH,
-				MAP.FERALAS,
-				MAP.HILLSBRAD_FOOTHILLS,
-				MAP.SILVERPINE_FOREST,
-				MAP.SWAMP_OF_SORROWS,
-				MAP.TANARIS,
-				MAP.THE_BARRENS,
-				MAP.THE_HINTERLANDS,
-				MAP.WESTFALL,
-				MAP.WETLANDS,
-			},
-		}),
-		-- The following pre-5.1.0 Sagefish school IDs needs to be confirmed in game.
-		o(180656),	-- Sagefish School
-		o(180663),	-- Sagefish School
-		o(216764, {	-- Sagefish School
-			maps = {
-				MAP.ASHENVALE,
-				MAP.HILLSBRAD_FOOTHILLS,
-				MAP.LOCH_MODAN,
-				MAP.SILVERPINE_FOREST,
-				MAP.DUSKWOOD,
-				MAP.REDRIDGE_MOUNTAINS,
-				MAP.WETLANDS,
-			},
-			timeline = { ADDED_5_1_0 },
-		}),
-		o(180658, {	-- School of Deviate Fish
-			coords = {
-				{ 56.0, 43.0, MAP.THE_BARRENS },	-- The Stagnant Oasis
-				{ 46.0, 38.0, MAP.THE_BARRENS },	-- Lushwater Oasis
-				{ 45.0, 22.0, MAP.THE_BARRENS },	-- The Forgotten Oasis
-			},
-		}),
-		o(180712, {	-- Stonescale Eel Swarm
-			maps = {
-				MAP.TANARIS,
-				MAP.AZSHARA,
-				MAP.FERALAS,
-				MAP.THE_HINTERLANDS,
-				MAP.STRANGLETHORN_VALE,
-			},
-		}),
-		-- Wreckages:
-		o(180901, {	-- Bloodsail Wreckage
-			maps = {
-				MAP.STRANGLETHORN_VALE,
-			},
-		}),
-		o(180655, {	-- Floating Debris
-			maps = {
-				MAP.DARKSHORE,
-				MAP.DUSKWOOD,
-				MAP.REDRIDGE_MOUNTAINS,
-				MAP.SILVERPINE_FOREST,
-				MAP.WESTFALL,
-				MAP.THE_BARRENS,
-			},
-		}),
-		o(180751, {	-- Floating Wreckage
-			maps = {
-				MAP.BLASTED_LANDS,
-				MAP.EASTERN_PLAGUELANDS,
-				MAP.SWAMP_OF_SORROWS,
-				MAP.TANARIS,
-			},
-		}),
-		o(180662, {	-- Schooner Wreckage / Pre WotLK: Floating Wreckage
-			maps = {
-				MAP.ASHENVALE,
-				MAP.HILLSBRAD_FOOTHILLS,
-				MAP.STONETALON_MOUNTAINS,
-				MAP.WETLANDS,
-			},
-		}),
-		o(180685, {	-- Waterlogged Wreckage / Pre WotLK: Floating Wreckage
-			maps = {
-				MAP.TANARIS,
-				MAP.STRANGLETHORN_VALE,
-			},
-		}),
 	}),
 	prof(HERBALISM, {
 		header(HEADERS.Spell, 2366, {	-- Herb Gathering
