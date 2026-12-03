@@ -64,6 +64,24 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 					}),
 				},
 			}),
+			q(93604, {	-- Agamaggan's Blood
+				sourceQuest = 93601,	-- Passing the Blame
+				qg = 253527,	-- Kog'thug the Brave <Nomadic Bristleback Chief>
+				coord = { 72.6, 31.4, MAP.SHENDRALAS },
+				maps = { MAP.THE_BARRENS },
+				lvl = 35,
+				groups = {
+					objective(1, {	-- 0/1 Virulent Blood of Agamaggan
+						description = "Interact with the Cauldron of Agamaggan's Blood to summon the Virulent Blood of Agamaggan, a level 41 elite that drops it.",
+						providers = {
+							{ "i", 260237 },	-- Virulent Blood of Agamaggan
+							{ "o", 614524 },	-- Cauldron of Agamaggan's Blood
+						},
+						coord = { 49.1, 93.4, MAP.THE_BARRENS },
+						cr = 255669,	-- Virulent Blood of Agamaggan
+					}),
+				},
+			}),
 			q(93062, {	-- Bone Burying
 				sourceQuest = 93045,	-- Test Your Theory
 				qg = 253177,	-- Nerlokh

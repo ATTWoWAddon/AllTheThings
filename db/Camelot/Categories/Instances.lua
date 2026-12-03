@@ -3047,9 +3047,6 @@ q(6626,{coords={
 qo(1,{providers={{"n",7873}}}),
 qo(2,{providers={{"n",7874}}}),
 qo(3,{providers={{"n",7872}}})}}),
-q(93604,{awp=16001,coords={
-[2652]={{72.6,31.4}}},lvl=35,qgs={253527},sourceQuests={93601},g={
-qo(1,{crs={255669},description="Interact with the Cauldron of Agamaggan's Blood to summon the Virulent Blood of Agamaggan, a level 41 elite that drops it.",providers={{"i",260237},{"o",614524}}})}}),
 q(6521,{coords={
 [1458]={{56.3,92.2}}},lvl=28,maps={1413},qgs={2425},r=1,sourceQuests={6522},g={
 qo(1,{coords={
