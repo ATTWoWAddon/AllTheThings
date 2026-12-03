@@ -204,7 +204,6 @@ Name_lang,ID,ClassMask,TrackingQuestID,Flags,TransmogSetGroupID,ItemNameDescript
 "Grievous Gladiator's Ironskin Armor",213,512,45619,276,15,13301,0,1,4,50200,5220,0
 "Grievous Gladiator's Leather Armor",214,8,45620,276,15,13301,0,1,4,50200,5220,0
 "Grievous Gladiator's Plate Armor",215,1,45621,276,15,13301,0,1,4,50200,5220,0
-G'Hanir,4955,1024,0,450,0,0,0,1,10,110205,350,0
 "Grievous Gladiator's Ringmail Armor",216,64,45622,276,15,13301,0,1,4,50200,5220,0
 "Grievous Gladiator's Satin Armor",217,16,45623,276,15,13301,0,1,4,50200,5220,0
 "Grievous Gladiator's Scaled Armor",218,2,45624,276,15,13301,0,1,4,50200,5220,0
@@ -548,7 +547,7 @@ G'Hanir,4955,1024,0,450,0,0,0,1,10,110205,350,0
 "Cataclysmic Gladiator's Chain Armor",600,4,46355,272,17,13301,0,1,3,40300,3900,0
 "Cataclysmic Gladiator's Chain Armor",601,4,0,274,17,3859,600,1,3,40300,3902,0
 "Cataclysmic Gladiator's Dragonhide Armor",602,1024,46523,272,17,13301,0,1,3,40300,3900,0
-"Cataclysmic Gladiator's Dragonhide Armor",603,1024,0,274,17,3859,602,1,3,40300,3902,0
+"Elite Cataclysmic Gladiator's Dragonhide Armor",603,1024,0,274,17,3859,602,1,3,40300,3902,0
 "Cataclysmic Gladiator's Dreadplate Armor",604,32,46524,272,17,13301,0,1,3,40300,3900,0
 "Cataclysmic Gladiator's Dreadplate Armor",605,32,0,274,17,3859,604,1,3,40300,3902,0
 "Ruthless Gladiator's Plate Armor",606,1,46549,272,18,13301,0,1,3,40200,3710,0
@@ -697,7 +696,7 @@ G'Hanir,4955,1024,0,450,0,0,0,1,10,110205,350,0
 "Vicious Gladiator's Chain Armor",755,4,46533,272,19,13301,0,1,3,40000,3520,0
 "Vicious Gladiator's Chain Armor",756,4,0,274,19,3859,755,1,3,40000,3522,0
 "Vicious Gladiator's Dragonhide Armor",757,1024,46534,272,19,13301,0,1,3,40000,3520,0
-"Vicious Gladiator's Dragonhide Armor",758,1024,0,274,19,3859,757,1,3,40000,3522,0
+"Elite Vicious Gladiator's Dragonhide Armor",758,1024,0,274,19,3859,757,1,3,40000,3522,0
 "Vicious Gladiator's Dreadplate Armor",759,32,46535,272,19,13301,0,1,3,40000,3520,0
 "Vicious Gladiator's Dreadplate Armor",760,32,0,274,19,3859,759,1,3,40000,3522,0
 "Wrathful Gladiator's Plate Armor",761,1,46582,272,20,13301,0,1,2,30300,2700,0
@@ -816,16 +815,16 @@ G'Hanir,4955,1024,0,450,0,0,0,1,10,110205,350,0
 "Stormcaller's Garb",874,64,0,0,51,13193,0,1,0,10900,880,0
 "The Ten Storms",875,64,0,0,43,13193,0,1,0,10600,760,0
 "The Earthfury",876,64,0,0,44,13193,0,1,0,0,660,0
-"Cataclysmic Gladiator's Arsenal",877,0,0,275,0,0,0,1,3,40300,4102,0
+"Arsenal: Elite Cataclysmic Gladiator's Weapons",877,0,0,275,0,0,0,1,3,40300,4102,0
 "Cataclysmic Gladiator's Arsenal",878,0,46532,273,0,0,0,1,3,40300,3840,0
 "Ruthless Gladiator's Arsenal",879,0,46554,273,0,0,0,1,3,40200,3780,0
-"Ruthless Gladiator's Arsenal",880,0,0,275,0,0,0,1,3,40200,3912,0
+"Arsenal: Elite Ruthless Gladiator's Weapons",880,0,0,275,0,0,0,1,3,40200,3912,0
 "Vicious Gladiator's Arsenal",881,0,46543,273,0,0,0,1,3,40000,3590,0
-"Vicious Gladiator's Arsenal",882,0,0,275,0,0,0,1,3,40000,3592,0
+"Arsenal: Elite Vicious Gladiator's Weapons",882,0,0,275,0,0,0,1,3,40000,3592,0
 "Wrathful Gladiator's Arsenal",883,0,46587,273,0,0,0,1,2,30300,2640,0
-"Wrathful Gladiator's Arsenal",884,0,0,275,0,0,0,1,2,30300,2642,0
+"Arsenal: Elite Wrathful Gladiator's Weapons",884,0,0,275,0,0,0,1,2,30300,2642,0
 "Relentless Gladiator's Arsenal",885,0,46620,273,0,0,0,1,2,30200,2510,0
-"Relentless Gladiator's Arsenal",886,0,0,275,0,0,0,1,2,30200,2512,0
+"Arsenal: Elite Relentless Gladiator's Weapons",886,0,0,275,0,0,0,1,2,30200,2512,0
 "Slayer's Battlegear",887,8,0,0,50,13305,0,1,1,20400,1540,0
 "Slayer's Armor",888,8,0,0,39,13193,0,1,1,20100,1460,0
 Deathmantle,889,8,0,0,40,13193,0,1,1,20003,1330,0
@@ -864,7 +863,7 @@ Netherblade,890,8,0,0,41,13193,0,1,1,20000,1200,0
 "Malorne Raiment",922,1024,0,0,41,13193,0,1,1,20000,1200,0
 "Furious Gladiator's Arsenal",923,0,46609,273,0,0,0,1,2,30100,2321,0
 "Dreamwalker Raiment",924,1024,0,2,42,13193,0,1,0,20000,920,0
-"Furious Gladiator's Arsenal",925,0,0,275,0,0,0,1,2,30100,2322,0
+"Arsenal: Elite Furious Gladiator's Weapons",925,0,0,275,0,0,0,1,2,30100,2322,0
 "Genesis Raiment",926,1024,0,0,51,13193,0,1,0,10900,880,0
 "Stormrage Raiment",927,1024,0,0,43,13193,0,1,0,10600,760,0
 "Cenarion Raiment",928,1024,0,0,44,13193,0,1,0,0,660,0
@@ -989,23 +988,23 @@ Netherblade,890,8,0,0,41,13193,0,1,1,20000,1200,0
 "Grievous Gladiator's Felweave Armor",1047,256,0,282,15,3859,202,1,4,50200,5220,0
 "Grievous Gladiator's Plate Armor",1048,1,0,278,15,3859,215,1,4,50200,5222,0
 "Grievous Gladiator's Plate Armor",1049,1,0,282,15,3859,205,1,4,50200,5222,0
-,1050,0,0,283,0,0,0,1,4,50300,5220,0
-,1051,0,0,279,0,0,0,1,4,50300,5220,0
-,1052,0,0,279,0,0,0,1,4,50200,4980,0
-,1053,0,0,283,0,0,0,1,4,50200,4980,0
+"Arsenal: Elite Grievous Gladiator's Weapons",1050,0,0,283,0,0,0,1,4,50300,5220,0
+"Arsenal: Elite Grievous Gladiator's Weapons",1051,0,0,279,0,0,0,1,4,50300,5220,0
+"Arsenal: Elite Tyrannical Gladiator's Weapons",1052,0,0,279,0,0,0,1,4,50200,4980,0
+"Arsenal: Elite Tyrannical Gladiator's Weapons",1053,0,0,283,0,0,0,1,4,50200,4980,0
 "Malevolent Gladiator's Dreadplate Armor",1054,32,0,274,9,3859,285,1,4,50003,4760,0
 "Malevolent Gladiator's Dragonhide Armor",1055,1024,0,274,9,3859,281,1,4,50003,4760,0
 "Malevolent Gladiator's Chain Armor",1056,4,0,274,9,3859,286,1,4,50003,4760,0
 "Malevolent Gladiator's Silk Armor",1057,128,0,274,9,3859,276,1,4,50003,4760,0
-,1058,0,0,275,0,0,0,1,4,60001,4700,0
+"Arsenal: Elite Malevolent Gladiator's Weapons",1058,0,0,275,0,0,0,1,4,60001,4700,0
 "Malevolent Gladiator's Ironskin Armor",1059,512,45961,272,9,13301,0,1,4,50003,4760,0
 "Malevolent Gladiator's Scaled Armor",1060,2,0,274,9,3859,277,1,4,50003,4760,0
 "Malevolent Gladiator's Leather Armor",1061,8,0,274,9,3859,280,1,4,50003,4760,0
 "Malevolent Gladiator's Ringmail Armor",1062,64,0,274,9,3859,284,1,4,50003,4760,0
 "Malevolent Gladiator's Felweave Armor",1063,256,0,274,9,3859,283,1,4,50003,4760,0
 "Malevolent Gladiator's Plate Armor",1064,1,0,274,9,3859,278,1,4,50003,4760,0
-,1065,0,0,279,0,0,0,1,4,50400,5500,0
-,1066,0,0,283,0,0,0,1,4,50400,5500,0
+"Arsenal: Elite Prideful Gladiator's Weapons",1065,0,0,279,0,0,0,1,4,50400,5500,0
+"Arsenal: Elite Prideful Gladiator's Weapons",1066,0,0,283,0,0,0,1,4,50400,5500,0
 "Vindictive Combatant's Leather Armor",1067,8,46364,280,45,13302,1126,1,6,70001,8100,0
 "Vindictive Combatant's Leather Armor",1068,8,46363,276,45,13302,1125,1,6,70001,8100,0
 "Vindictive Combatant's Plate Armor",1069,1,46365,280,45,13302,1134,1,6,70001,8100,0
@@ -1542,7 +1541,7 @@ BT,1344,0,0,1,0,0,0,1,0,0,4630,0
 "Dread Gladiator's Vestment",1734,400,0,282,167,3859,1666,1,7,80001,11003,0
 "Dread Gladiator's Plate",1735,35,0,278,167,3859,1663,1,7,80001,11003,0
 "Dread Gladiator's Chain",1736,4164,0,278,167,3859,1660,1,7,80001,11003,0
-"Dread Gladiator's Leathers",1737,3592,0,278,167,3859,1657,1,7,80001,11003,0
+"Elite Dread Gladiator's Leathers",1737,3592,0,278,167,3859,1657,1,7,80001,11003,0
 "Dread Gladiator's Vestment",1738,400,0,278,167,3859,1654,1,7,80001,11003,0
 ,1739,0,0,1,0,0,0,1,7,80001,1200,0
 ,1740,0,0,3,0,0,0,1,0,20001,200,0
@@ -1651,25 +1650,25 @@ BT,1344,0,0,1,0,0,0,1,0,0,4630,0
 "Razorfin Regalia",1844,3592,0,512,172,1641,1832,1,7,80200,11109,0
 "Frilled Harbinger's Vestments",1845,400,0,512,172,1641,1833,1,7,80200,11109,0
 "Notorious Gladiator's Vestment",1846,400,63559,278,173,13301,0,1,7,80200,3600,0
-"Notorious Gladiator's Vestment",1847,400,0,310,173,3859,1846,1,7,80200,3601,0
+"Notorious Gladiator's Vestment",1847,400,0,278,173,3859,1846,1,7,80200,3601,0
 "Notorious Gladiator's Vestment",1848,400,0,23,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Vestment",1849,400,0,23,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Vestment",1850,400,0,23,0,0,0,1,7,80200,3600,0
 "Notorious Aspirant's Vestment",1851,400,60691,278,173,13303,1846,1,7,80200,3250,0
 "Notorious Gladiator's Leathers",1852,3592,63558,278,173,13301,0,1,7,80200,3600,0
-"Notorious Gladiator's Leathers",1853,3592,0,310,173,3859,1852,1,7,80200,3601,0
+"Notorious Gladiator's Leathers",1853,3592,0,278,173,3859,1852,1,7,80200,3601,0
 "Notorious Gladiator's Leathers",1854,3592,0,23,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Leathers",1855,3592,0,23,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Leathers",1856,3592,0,23,0,0,0,1,7,80200,3600,0
 "Notorious Aspirant's Leathers",1857,3592,60694,278,173,13303,1852,1,7,80200,3300,0
 "Notorious Gladiator's Chain",1858,4164,63557,278,173,13301,0,1,7,80200,3600,0
-"Notorious Gladiator's Chain",1859,4164,0,310,173,3859,1858,1,7,80200,3601,0
+"Notorious Gladiator's Chain",1859,4164,0,278,173,3859,1858,1,7,80200,3601,0
 "Notorious Gladiator's Chain",1860,4164,0,23,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Chain",1861,4164,0,23,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Chain",1862,4164,0,23,0,0,0,1,7,80200,3600,0
 "Notorious Aspirant's Chain",1863,4164,60696,278,173,13303,1858,1,7,80200,3300,0
 "Notorious Gladiator's Plate",1864,35,63556,278,173,13301,0,1,7,80200,3600,0
-"Notorious Gladiator's Plate",1865,35,0,310,173,3859,1864,1,7,80200,3601,0
+"Notorious Gladiator's Plate",1865,35,0,278,173,3859,1864,1,7,80200,3601,0
 "Notorious Gladiator's Plate",1866,35,0,23,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Plate",1867,35,0,23,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Plate",1868,35,0,23,0,0,0,1,7,80200,3600,0
@@ -1682,25 +1681,25 @@ BT,1344,0,0,1,0,0,0,1,0,0,4630,0
 "Notorious Gladiator's Plate",1875,35,0,27,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Plate",1876,35,0,27,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Plate",1877,35,0,27,0,0,0,1,7,80200,3600,0
-"Notorious Gladiator's Plate",1878,35,0,314,173,3859,1879,1,7,80200,3601,0
+"Notorious Gladiator's Plate",1878,35,0,282,173,3859,1879,1,7,80200,3601,0
 "Notorious Gladiator's Plate",1879,35,63555,282,173,13301,0,1,7,80200,3600,0
 "Notorious Aspirant's Chain",1880,4164,60697,282,173,13303,1885,1,7,80200,3250,0
 "Notorious Gladiator's Chain",1881,4164,0,27,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Chain",1882,4164,0,27,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Chain",1883,4164,0,27,0,0,0,1,7,80200,3600,0
-"Notorious Gladiator's Chain",1884,4164,0,314,173,3859,1885,1,7,80200,3601,0
+"Notorious Gladiator's Chain",1884,4164,0,282,173,3859,1885,1,7,80200,3601,0
 "Notorious Gladiator's Chain",1885,4164,63554,282,173,13301,0,1,7,80200,3600,0
 "Notorious Aspirant's Leathers",1886,3592,60695,282,173,13303,1891,1,7,80200,3300,0
 "Notorious Gladiator's Leathers",1887,3592,0,27,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Leathers",1888,3592,0,27,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Leathers",1889,3592,0,27,0,0,0,1,7,80200,3600,0
-"Notorious Gladiator's Leathers",1890,3592,0,314,173,3859,1891,1,7,80200,3601,0
+"Notorious Gladiator's Leathers",1890,3592,0,282,173,3859,1891,1,7,80200,3601,0
 "Notorious Gladiator's Leathers",1891,3592,63553,280,173,13301,0,1,7,80200,3600,0
 "Notorious Aspirant's Vestment",1892,400,60692,282,173,13303,1897,1,7,80200,3250,0
 "Notorious Gladiator's Vestment",1893,400,0,27,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Vestment",1894,400,0,27,0,0,0,1,7,80200,3600,0
 "Notorious Gladiator's Vestment",1895,400,0,27,0,0,0,1,7,80200,3600,0
-"Notorious Gladiator's Vestment",1896,400,0,314,173,3859,1897,1,7,80200,3601,0
+"Notorious Gladiator's Vestment",1896,400,0,282,173,3859,1897,1,7,80200,3601,0
 "Notorious Gladiator's Vestment",1897,400,63552,282,173,13301,0,1,7,80200,3600,0
 "Renowned Explorer's Attire",1902,0,0,2,174,0,0,1,7,80205,10,0
 "Wendigo Woolies",1903,0,0,258,240,0,0,1,7,80205,10,0
@@ -3605,7 +3604,7 @@ Dreamfire,2748,35,0,2,199,13992,2667,1,9,100000,10200,0
 "Prowler's Sunny Headgear",3930,0,85135,67,0,0,0,1,10,0,1640,0
 "Crimson & Obsidian Aspirant's Weapons",3931,0,85364,275,0,0,0,1,9,100000,3400,0
 "Crimson Gladiator's Weapons",3932,0,85365,275,0,0,0,1,9,100000,3820,0
-"Crimson Elite's Weapons",3933,0,85366,275,0,0,0,1,10,110005,10,0
+"Crimson Elite's Weapons",3933,0,85366,275,0,0,0,1,9,0,10,0
 "Obsidian Gladiator's Weapons",3934,0,85367,275,0,0,0,1,9,100100,4080,0
 "Obsidian Elite's Weapons",3935,0,85368,275,0,0,0,1,9,100100,10,0
 "Verdant Aspirant's Weapons",3936,0,85369,275,0,0,0,1,9,100200,4150,0
@@ -4262,6 +4261,7 @@ Moonspirit,4946,1024,0,450,0,0,0,1,10,110205,350,0
 "Avatar of Ursol",4952,1024,0,450,0,0,0,1,10,110205,350,0
 "Fallen to Nightmare",4953,1024,0,450,0,0,0,1,10,110205,350,0
 Stonepaw,4954,1024,0,450,0,0,0,1,10,110205,350,0
+G'Hanir,4955,1024,0,450,0,0,0,1,10,110205,350,0
 "Warden's Crown",4956,1024,0,450,0,0,0,1,10,110205,350,0
 "Crystalline Awakening",4957,1024,0,450,0,0,0,1,10,110205,350,0
 "Deadwood Keeper",4958,1024,0,450,0,0,0,1,10,110205,350,0
@@ -4963,6 +4963,10 @@ Huojin,5367,0,0,8,0,13965,5368,1,10,110207,10,147474
 "Duskwatch Outlaw",5697,0,95920,258,392,14015,5695,1,11,120007,4000,0
 "Badlands Lawbringer",5698,0,95930,258,392,14097,5695,1,11,120007,4000,0
 "Midnight Outlaw",5699,0,95932,258,392,13966,5695,1,11,120007,4000,0
+"Shen'dorei Magister's Garb",5700,0,95977,258,393,13967,0,1,11,120100,1000,0
+"Shen'dorei Peacekeeper's Garb",5701,0,95978,258,393,13968,5700,1,11,120100,1000,0
+"Shen'dorei Skyseer's Garb",5702,0,95979,258,393,14120,5700,1,11,120100,1000,0
+"Al'Aketh Zealot's Garb",5703,0,95980,258,393,14245,5700,1,11,120100,1000,0
 "Varian's Azure Dragon Attire",5705,0,96144,258,0,14130,0,1,11,120007,10,0
 "Slinger's Munitions",5706,0,96298,323,0,0,0,1,11,120007,1640,0
 "Response Team's Plate Armor",5707,35,0,0,395,13966,5617,1,11,120000,3000,0
@@ -4990,70 +4994,70 @@ Huojin,5367,0,0,8,0,13965,5368,1,10,110207,10,147474
 "Venomous Gladiator's Plate Armor",5730,1,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Plate Armor",5731,1,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Plate Armor",5732,1,0,19,0,0,0,1,11,120100,3820,0
-"Venomous Gladiator's Plate Armor",5733,1,0,304,401,3859,5727,1,11,120100,6001,0
+"Venomous Gladiator's Plate Armor",5733,1,0,272,401,3859,5727,1,11,120100,6001,0
 "Venomous Gladiator's Silk Armor",5734,256,0,272,401,13301,0,1,11,120100,6000,0
 "Venomous Gladiator's Silk Armor",5735,256,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Silk Armor",5736,256,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Silk Armor",5737,256,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Silk Armor",5738,256,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Silk Armor",5739,256,0,19,0,0,0,1,11,120100,3820,0
-"Venomous Gladiator's Silk Armor",5740,256,0,304,401,3859,5734,1,11,120100,6001,0
+"Venomous Gladiator's Silk Armor",5740,256,0,272,401,3859,5734,1,11,120100,6001,0
 "Venomous Gladiator's Chain Armor",5741,64,0,272,401,13301,0,1,11,120100,6000,0
 "Venomous Gladiator's Chain Armor",5742,64,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Chain Armor",5743,64,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Chain Armor",5744,64,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Chain Armor",5745,64,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Chain Armor",5746,64,0,19,0,0,0,1,11,120100,3820,0
-"Venomous Gladiator's Chain Armor",5747,64,0,304,401,3859,5741,1,11,120100,6001,0
+"Venomous Gladiator's Chain Armor",5747,64,0,272,401,3859,5741,1,11,120100,6001,0
 "Venomous Gladiator's Leather Armor",5748,8,0,272,401,13301,0,1,11,120100,6000,0
 "Venomous Gladiator's Leather Armor",5749,8,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Leather Armor",5750,8,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Leather Armor",5751,8,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Leather Armor",5752,8,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Leather Armor",5753,8,0,19,0,0,0,1,11,120100,3820,0
-"Venomous Gladiator's Leather Armor",5754,8,0,304,401,3859,5748,1,11,120100,6001,0
+"Venomous Gladiator's Leather Armor",5754,8,0,272,401,3859,5748,1,11,120100,6001,0
 "Venomous Gladiator's Silk Armor",5755,16,0,272,401,13301,0,1,11,120100,6000,0
 "Venomous Gladiator's Silk Armor",5756,16,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Silk Armor",5757,16,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Silk Armor",5758,16,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Silk Armor",5759,16,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Silk Armor",5760,16,0,19,0,0,0,1,11,120100,3820,0
-"Venomous Gladiator's Silk Armor",5761,16,0,304,401,3859,5755,1,11,120100,6001,0
+"Venomous Gladiator's Silk Armor",5761,16,0,272,401,3859,5755,1,11,120100,6001,0
 "Venomous Gladiator's Plate Armor",5762,2,0,272,401,13301,0,1,11,120100,6000,0
 "Venomous Gladiator's Plate Armor",5763,2,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Plate Armor",5764,2,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Plate Armor",5765,2,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Plate Armor",5766,2,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Plate Armor",5767,2,0,19,0,0,0,1,11,120100,3820,0
-"Venomous Gladiator's Plate Armor",5768,2,0,304,401,3859,5762,1,11,120100,6001,0
+"Venomous Gladiator's Plate Armor",5768,2,0,272,401,3859,5762,1,11,120100,6001,0
 "Venomous Gladiator's Leather Armor",5769,512,0,272,401,13301,0,1,11,120100,6000,0
 "Venomous Gladiator's Leather Armor",5770,512,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Leather Armor",5771,512,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Leather Armor",5772,512,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Leather Armor",5773,512,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Leather Armor",5774,512,0,19,0,0,0,1,11,120100,3820,0
-"Venomous Gladiator's Leather Armor",5775,512,0,304,401,3859,5769,1,11,120100,6001,0
+"Venomous Gladiator's Leather Armor",5775,512,0,272,401,3859,5769,1,11,120100,6001,0
 "Venomous Gladiator's Silk Armor",5776,128,0,272,401,13301,0,1,11,120100,6000,0
 "Venomous Gladiator's Silk Armor",5777,128,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Silk Armor",5778,128,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Silk Armor",5779,128,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Silk Armor",5780,128,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Silk Armor",5781,128,0,19,0,0,0,1,11,120100,3820,0
-"Venomous Gladiator's Silk Armor",5782,128,0,304,401,3859,5776,1,11,120100,6001,0
+"Venomous Gladiator's Silk Armor",5782,128,0,272,401,3859,5776,1,11,120100,6001,0
 "Venomous Gladiator's Chain Armor",5783,4,0,272,401,13301,0,1,11,120100,6000,0
 "Venomous Gladiator's Chain Armor",5784,4,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Chain Armor",5785,4,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Chain Armor",5786,4,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Chain Armor",5787,4,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Chain Armor",5788,4,0,19,0,0,0,1,11,120100,3820,0
-"Venomous Gladiator's Chain Armor",5789,4,0,304,401,3859,5783,1,11,120100,6001,0
+"Venomous Gladiator's Chain Armor",5789,4,0,272,401,3859,5783,1,11,120100,6001,0
 "Venomous Gladiator's Chain Armor",5790,4096,0,272,401,13301,0,1,11,120100,6000,0
 "Venomous Gladiator's Chain Armor",5791,4096,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Chain Armor",5792,4096,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Chain Armor",5793,4096,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Chain Armor",5794,4096,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Chain Armor",5795,4096,0,19,0,0,0,1,11,120100,3820,0
-"Venomous Gladiator's Chain Armor",5796,4096,0,304,401,3859,5790,1,11,120100,6001,0
+"Venomous Gladiator's Chain Armor",5796,4096,0,272,401,3859,5790,1,11,120100,6001,0
 "Venomous Gladiator's Tabard",5797,0,0,19,0,0,0,1,11,120100,10,0
 "Venomous Gladiator's Leather Armor",5799,1024,0,272,401,13301,0,1,11,120100,6000,0
 "Venomous Gladiator's Leather Armor",5800,1024,0,19,0,0,0,1,11,120100,3820,0
@@ -5061,21 +5065,21 @@ Huojin,5367,0,0,8,0,13965,5368,1,10,110207,10,147474
 "Venomous Gladiator's Leather Armor",5802,1024,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Leather Armor",5803,1024,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Leather Armor",5804,1024,0,19,0,0,0,1,11,120100,3820,0
-"Venomous Gladiator's Leather Armor",5805,1024,0,304,401,3859,5799,1,11,120100,6001,0
+"Venomous Gladiator's Leather Armor",5805,1024,0,272,401,3859,5799,1,11,120100,6001,0
 "Venomous Gladiator's Leather Armor",5806,2048,0,272,401,13301,0,1,11,120100,6000,0
 "Venomous Gladiator's Leather Armor",5807,2048,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Leather Armor",5808,2048,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Leather Armor",5809,2048,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Leather Armor",5810,2048,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Leather Armor",5811,2048,0,19,0,0,0,1,11,120100,3820,0
-"Venomous Gladiator's Leather Armor",5812,2048,0,304,401,3859,5806,1,11,120100,6001,0
+"Venomous Gladiator's Leather Armor",5812,2048,0,272,401,3859,5806,1,11,120100,6001,0
 "Venomous Gladiator's Plate Armor",5813,32,0,272,401,13301,0,1,11,120100,6000,0
 "Venomous Gladiator's Plate Armor",5814,32,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Plate Armor",5815,32,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Plate Armor",5816,32,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Plate Armor",5817,32,0,19,0,0,0,1,11,120100,3820,0
 "Venomous Gladiator's Plate Armor",5818,32,0,19,0,0,0,1,11,120100,3820,0
-"Venomous Gladiator's Plate Armor",5819,32,0,304,401,3859,5813,1,11,120100,6001,0
+"Venomous Gladiator's Plate Armor",5819,32,0,272,401,3859,5813,1,11,120100,6001,0
 "Arsenal: Venomous Gladiator's Weapons",5820,0,0,275,0,0,0,1,11,120100,5840,0
 "Arsenal: Elite Venomous Gladiator's Weapons",5821,0,0,275,0,0,0,1,11,120100,10,0
 "Arsenal: Venomous Aspirant's Weapons",5822,0,0,273,0,0,0,1,11,120100,5450,0
@@ -5170,6 +5174,7 @@ Huojin,5367,0,0,8,0,13965,5368,1,10,110207,10,147474
 "Scarlet Witchwick",5911,0,97974,258,410,13965,5908,1,11,120100,10,0
 "Autumnal Witchwick",5912,0,97975,258,410,14097,5908,1,11,120100,10,0
 "Blushing Witchwick",5913,0,97976,258,410,14151,5908,1,11,120100,10,0
+"Veteran Adventurer's Outdoor Wear",5914,0,97984,258,0,13968,0,1,11,120100,10,0
 "Venom-Cursed Arms",5915,0,98066,257,0,13988,0,1,11,120100,4000,0
 "[DNT] 12.1 Mythic VFX Unlock - All Items",5916,0,98217,259,0,0,0,1,11,120100,5710,0
 "Witch Hunter's Shadow Attire",5917,0,98429,258,411,13966,0,1,11,120107,10,0
@@ -5206,6 +5211,106 @@ Huojin,5367,0,0,8,0,13965,5368,1,10,110207,10,147474
 "Ice-Walker's Guise of the Wight",5949,0,98728,258,413,13967,5948,1,11,120105,4000,0
 "Embered Guise of the Wight",5950,0,98729,258,413,14097,5948,1,11,120105,4000,0
 "Frost Revenant's Guise of the Wight",5951,0,98730,258,413,14015,5948,1,11,120105,4000,0
+"[DNT] Season Skirmisher's Plate Armor",5952,35,0,273,414,14478,0,1,11,120100,6000,0
+"[DNT] Season Skirmisher's Chain Armor",5953,4164,0,273,414,14478,0,1,11,120100,6000,0
+"[DNT] Season Skirmisher's Leather Armor",5954,3592,0,273,414,14478,0,1,11,120100,6000,0
+"[DNT] Season Skirmisher's Silk Armor",5955,400,0,273,414,14478,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",5956,1,0,273,414,13301,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",5957,1,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",5958,1,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",5959,1,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",5960,1,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",5961,1,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",5962,1,0,273,414,3859,5956,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",5963,256,0,273,414,13301,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",5964,256,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",5965,256,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",5966,256,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",5967,256,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",5968,256,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",5969,256,0,273,414,3859,5963,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",5970,64,0,273,414,13301,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",5971,64,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",5972,64,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",5973,64,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",5974,64,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",5975,64,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",5976,64,0,273,414,3859,5970,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",5977,8,0,273,414,13301,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",5978,8,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",5979,8,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",5980,8,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",5981,8,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",5982,8,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",5983,8,0,273,414,3859,5977,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",5984,16,0,273,414,13301,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",5985,16,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",5986,16,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",5987,16,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",5988,16,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",5989,16,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",5990,16,0,273,414,3859,5984,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",5991,2,0,273,414,13301,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",5992,2,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",5993,2,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",5994,2,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",5995,2,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",5996,2,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",5997,2,0,273,414,3859,5991,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",5998,512,0,273,414,13301,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",5999,512,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6000,512,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6001,512,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6002,512,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6003,512,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6004,512,0,273,414,3859,5998,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",6005,128,0,273,414,13301,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",6006,128,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",6007,128,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",6008,128,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",6009,128,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",6010,128,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Silk Armor",6011,128,0,273,414,3859,6005,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",6012,4,0,273,414,13301,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",6013,4,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",6014,4,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",6015,4,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",6016,4,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",6017,4,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",6018,4,0,273,414,3859,6012,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",6019,4096,0,273,414,13301,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",6020,4096,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",6021,4096,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",6022,4096,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",6023,4096,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",6024,4096,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Chain Armor",6025,4096,0,273,414,3859,6019,1,11,120100,6000,0
+"[DNT] Season Gladiator's Tabard",6026,0,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Prestigious Cloak",6027,0,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6028,1024,0,273,414,13301,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6029,1024,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6030,1024,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6031,1024,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6032,1024,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6033,1024,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6034,1024,0,273,414,3859,6028,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6035,2048,0,273,414,13301,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6036,2048,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6037,2048,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6038,2048,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6039,2048,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6040,2048,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Leather Armor",6041,2048,0,273,414,3859,6035,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",6042,32,0,273,414,13301,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",6043,32,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",6044,32,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",6045,32,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",6046,32,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",6047,32,0,19,0,0,0,1,11,120100,6000,0
+"[DNT] Season Gladiator's Plate Armor",6048,32,0,273,414,3859,6042,1,11,120100,6000,0
+"[DNT] Arsenal: Season Aspirant's Weapons",6049,0,0,273,0,0,0,1,11,120100,6000,0
+"[DNT] Arsenal: Season Gladiator's Weapons",6050,0,0,275,0,0,0,1,11,120100,6000,0
+"[DNT] Arsenal: Elite Season Gladiator's Weapons",6051,0,0,275,0,0,0,1,11,120100,6000,0
 "Traveler's Velvet Commonwear",6159,0,99110,67,0,0,0,1,10,0,1640,0
 "Traveler's Charcoal Commonwear",6160,0,99109,67,0,0,0,1,10,0,1640,0
 "Villager's Linen Commonwear",6161,0,99112,67,0,0,0,1,10,0,1640,0
@@ -5213,14 +5318,169 @@ Huojin,5367,0,0,8,0,13965,5368,1,10,110207,10,147474
 "Traveler's Colorful Mantle Collection",6163,0,99138,67,0,0,0,1,11,120107,10,0
 "Cursed Wood-Witch's Mask Gallery",6164,0,99139,67,0,0,0,1,11,120107,10,0
 "Noble's Literary Caps",6165,0,99140,67,0,0,0,1,11,120107,10,0
+"Twilight Skirmisher's Silk Armor",6166,400,0,272,416,14478,0,1,11,120200,6000,0
+"Twilight Skirmisher's Plate Armor",6167,35,0,272,416,14478,0,1,11,120200,6000,0
+"Twilight Skirmisher's Leather Armor",6168,3592,0,272,416,14478,0,1,11,120200,6000,0
+"Twilight Skirmisher's Chain Armor",6169,4164,0,272,416,14478,0,1,11,120200,6000,0
+"Twilight Gladiator's Silk Armor",6171,16,0,272,416,3859,6175,1,11,120200,6000,0
+"Twilight Gladiator's Silk Armor",6175,16,0,272,416,13301,0,1,11,120200,6000,0
+"Twilight Gladiator's Silk Armor",6177,256,0,272,416,13301,0,1,11,120200,6000,0
+"Twilight Gladiator's Silk Armor",6185,128,0,272,416,13301,0,1,11,120200,6000,0
+"Twilight Gladiator's Silk Armor",6188,256,0,272,416,3859,6177,1,11,120200,6000,0
+"Twilight Gladiator's Silk Armor",6190,128,0,272,416,3859,6185,1,11,120200,6000,0
+"Twilight Gladiator's Plate Armor",6193,2,0,272,416,13301,0,1,11,120200,6000,0
+"Twilight Gladiator's Plate Armor",6195,2,0,272,416,3859,6193,1,11,120200,6000,0
+"Twilight Gladiator's Plate Armor",6198,1,0,272,416,3859,6207,1,11,120200,6000,0
+"Twilight Gladiator's Plate Armor",6203,32,0,272,416,3859,6206,1,11,120200,6000,0
+"Twilight Gladiator's Plate Armor",6206,32,0,272,416,13301,0,1,11,120200,6000,0
+"Twilight Gladiator's Plate Armor",6207,1,0,272,416,13301,0,1,11,120200,6000,0
+"Twilight Gladiator's Leather Armor",6221,2048,0,272,416,3859,6229,1,11,120200,6000,0
+"Twilight Gladiator's Leather Armor",6228,512,0,272,416,13301,0,1,11,120200,6000,0
+"Twilight Gladiator's Leather Armor",6229,2048,0,272,416,13301,0,1,11,120200,6000,0
+"Twilight Gladiator's Leather Armor",6232,8,0,272,416,3859,6236,1,11,120200,6000,0
+"Twilight Gladiator's Leather Armor",6233,1024,0,272,416,13301,0,1,11,120200,6000,0
+"Twilight Gladiator's Leather Armor",6236,8,0,272,416,13301,0,1,11,120200,6000,0
+"Twilight Gladiator's Leather Armor",6239,1024,0,272,416,3859,6233,1,11,120200,6000,0
+"Twilight Gladiator's Leather Armor",6240,512,0,272,416,3859,6228,1,11,120200,6000,0
+"Twilight Gladiator's Chain Armor",6242,4,0,272,416,3859,6249,1,11,120200,6000,0
+"Twilight Gladiator's Chain Armor",6245,64,0,272,416,3859,6260,1,11,120200,6000,0
+"Twilight Gladiator's Chain Armor",6249,4,0,272,416,13301,0,1,11,120200,6000,0
+"Twilight Gladiator's Chain Armor",6251,4096,0,272,416,3859,6259,1,11,120200,6000,0
+"Twilight Gladiator's Chain Armor",6259,4096,0,272,416,13301,0,1,11,120200,6000,0
+"Twilight Gladiator's Chain Armor",6260,64,0,272,416,13301,0,1,11,120200,6000,0
+"Arsenal: Twilight Gladiator's Weapons",6263,0,0,275,0,0,0,1,11,120200,6000,0
+"Arsenal: Twilight Skirmisher's Weapons",6264,0,0,273,0,0,0,1,11,120200,6000,0
+"Arsenal: Elite Twilight Gladiator's Weapons",6265,0,0,275,0,0,0,1,11,120200,6000,0
+"Radiant Azerite Armaments",6268,0,99570,257,0,13591,0,1,11,120200,2000,0
 "Wastewander Hunter's Kit",6269,0,99574,258,232,14015,3306,1,11,120107,10,0
+"Regalia of the Radiant Core",6270,400,99606,0,417,13591,0,1,11,120200,2000,0
+"Garb of the Radiant Core",6271,3592,99607,0,417,13591,0,1,11,120200,2000,0
+"Chains of the Radiant Core",6272,4164,99608,0,417,13591,0,1,11,120200,2000,0
+"Plate of the Radiant Core",6273,35,99609,0,417,13591,0,1,11,120200,2000,0
 "Red-and-Greench Sweatsuit",6276,0,99697,2,0,0,0,1,11,120107,10,0
+"Arsenal: Elite Primal Gladiator's Weapons",6278,0,0,275,0,0,0,1,5,0,5500,0
+"Arsenal: Elite Wild Gladiator's Weapons",6279,0,0,275,0,0,0,1,5,0,5500,0
+"Arsenal: Elite Warmongering Gladiator's Weapons",6280,0,0,275,0,0,0,1,4,60202,5500,0
+"Arsenal: Elite Sinful Gladiator's Weapons",6281,0,0,275,182,3859,0,1,8,90001,600,0
+"Arsenal: Elite Unchained Gladiator's Weapons",6282,0,0,275,189,3859,0,1,8,90100,600,0
+"Arsenal: Elite Cosmic Gladiator's Weapons",6283,0,0,275,193,3859,0,1,8,90200,600,0
+"Arsenal: Elite Eternal Gladiator's Weapons",6284,0,0,273,0,3859,0,1,8,90205,600,0
+"Regalia: Elite Furious Gladiator's Tabards",6285,0,0,275,0,0,0,1,2,30100,6000,0
+"Regalia: Elite Tyrannical Gladiator's Tabard and Cloak",6286,0,0,275,0,0,0,1,4,50200,6000,0
+"Regalia: Elite Grievous Gladiator's Tabard and Cloak",6287,0,0,275,0,0,0,1,4,50300,6000,0
+"Regalia: Elite Primal Gladiator's Tabard and Cloak",6288,0,0,275,0,0,0,1,5,60002,6000,0
+"Regalia: Elite Wild Gladiator's Tabard and Cloak",6289,0,0,279,0,0,0,1,5,60200,6000,0
+"Regalia: Elite Wild Gladiator's Tabard and Cloak",6290,0,0,283,0,0,0,1,5,60200,6000,0
+"Regalia: Elite Warmongering Gladiator's Tabard and Cloak",6291,0,0,279,0,0,0,1,5,60202,6000,0
+"Regalia: Elite Warmongering Gladiator's Tabard and Cloak",6292,0,0,283,0,0,0,1,5,60202,6000,0
+"Regalia: Elite Cruel Gladiator's Tabard and Cloak",6293,0,0,279,0,0,0,1,6,70200,6000,0
+"Regalia: Elite Cruel Gladiator's Tabard and Cloak",6294,0,0,283,0,0,0,1,6,70200,6000,0
+"Regalia: Elite Ferocious Gladiator's Tabard and Cloak",6295,0,0,279,0,0,0,1,6,70200,6000,0
+"Regalia: Elite Ferocious Gladiator's Tabard and Cloak",6296,0,0,283,0,0,0,1,6,70200,6000,0
+"Regalia: Elite Fierce Gladiator's Tabard and Cloak",6297,0,0,279,0,0,0,1,6,70300,6000,0
+"Regalia: Elite Fierce Gladiator's Tabard and Cloak",6298,0,0,283,0,0,0,1,6,70300,6000,0
+"Regalia: Elite Dominant Gladiator's Tabard and Cloak",6299,0,0,279,0,0,0,1,6,70300,6000,0
+"Regalia: Elite Dominant Gladiator's Tabard and Cloak",6300,0,0,283,0,0,0,1,6,70300,6000,0
+"Regalia: Elite Dread Gladiator's Tabard and Cloak",6301,0,0,279,0,0,0,1,7,80000,6000,0
+"Regalia: Elite Dread Gladiator's Tabard and Cloak",6302,0,0,283,0,0,0,1,7,80000,6000,0
+"Regalia: Elite Sinister Gladiator's Tabard and Cloak",6303,0,0,279,0,0,0,1,7,80100,6000,0
+"Regalia: Elite Sinister Gladiator's Tabard and Cloak",6304,0,0,283,0,0,0,1,7,80100,6000,0
+"Regalia: Elite Notorious Gladiator's Tabard and Cloak",6305,0,0,279,0,0,0,1,7,80200,6000,0
+"Regalia: Elite Notorious Gladiator's Tabard and Cloak",6306,0,0,283,0,0,0,1,7,80200,6000,0
+"Regalia: Elite Corrupted Gladiator's Tabard and Cloak",6307,0,0,279,0,0,0,1,7,80300,6000,0
+"Regalia: Elite Corrupted Gladiator's Tabard and Cloak",6308,0,0,283,0,0,0,1,7,80300,6000,0
+"Regalia: Elite Sinful Gladiator's Tabard and Cloak",6309,0,0,275,0,0,0,1,8,90000,6000,0
+"Regalia: Elite Unchained Gladiator's Tabard and Cloak",6310,0,0,275,0,0,0,1,8,90100,6000,0
+"Regalia: Elite Cosmic Gladiator's Tabard and Cloak",6311,0,0,275,0,0,0,1,8,90200,6000,0
+"Regalia: Elite Eternal Gladiator's Tabard and Cloak",6312,0,0,275,0,0,0,1,8,90205,6000,0
+"Regalia: Elite Crimson Gladiator's Tabard and Cloak",6313,0,0,275,0,0,0,1,9,100000,6000,0
+"Regalia: Elite Obsidian Gladiator's Tabard and Cloak",6314,0,0,275,0,0,0,1,9,100100,6000,0
+"Regalia: Elite Verdant Gladiator's Tabard and Cloak",6315,0,0,275,0,0,0,1,9,100200,6000,0
+"Regalia: Elite Draconic Gladiator's Tabard and Cloak",6316,0,0,275,0,0,0,1,9,100206,6000,0
+"Regalia: Elite Forged Gladiator's Tabard and Cloak",6317,0,0,275,0,0,0,1,10,110000,6000,0
+"Regalia: Elite Prized Gladiator's Tabard and Cloak",6318,0,0,275,0,0,0,1,10,110100,6000,0
+"Regalia: Elite Astral Gladiator's Tabard and Cloak",6319,0,0,275,0,0,0,1,10,110200,6000,0
+"Regalia: Elite Galactic Gladiator's Tabard and Cloak",6320,0,0,279,0,0,0,1,11,120000,6000,0
+"Regalia: Elite Galactic Gladiator's Tabard and Cloak",6321,0,0,283,0,0,0,1,11,120000,6000,0
+"Regalia: Elite Venomous Gladiator's Tabard and Cloak",6322,0,0,279,0,0,0,1,11,120100,6000,0
+"Regalia: Elite Venomous Gladiator's Tabard and Cloak",6323,0,0,283,0,0,0,1,11,120100,6000,0
+"Regalia: Elite Twilight Gladiator's Tabard and Cloak",6324,0,0,279,0,0,0,1,11,120200,6000,0
+"Regalia: Elite Twilight Gladiator's Tabard and Cloak",6325,0,0,283,0,0,0,1,11,120200,6000,0
 "Brutal Silver Armor",6326,0,99983,258,419,14131,0,1,11,120107,4000,0
 "Brutal Gold Armor",6327,0,99984,258,419,14130,6326,1,11,120107,4000,0
 "Brutal Iron Armor",6328,0,99986,258,419,14015,6326,1,11,120107,4000,0
 "Brutal Steel Armor",6329,0,99987,258,419,13965,6326,1,11,120107,4000,0
-"Veteran Adventurer's Outdoor Wear",5914,0,97984,258,0,13968,0,1,11,120100,10,0
-"Shen'dorei Magister's Garb",5700,0,95977,258,393,13967,0,1,11,120100,1000,0
-"Shen'dorei Peacekeeper's Garb",5701,0,95978,258,393,13968,5700,1,11,120100,1000,0
-"Shen'dorei Skyseer's Garb",5702,0,95979,258,393,14120,5700,1,11,120100,1000,0
-"Al'Aketh Zealot's Garb",5703,0,95980,258,393,14245,5700,1,11,120100,1000,0
+"Twilight Legend's Pennant",6330,0,0,273,0,0,0,1,11,120200,10,0
+"Shadowed Azerite Weaponry",6331,0,99991,257,420,14174,6268,1,11,120200,3060,0
+"Faceted Prismguard's War Regalia",6332,35,99992,256,420,14174,6273,1,11,120200,3060,0
+"Resonant Crystalwarden's Array",6333,4164,99993,256,420,14174,6272,1,11,120200,3060,0
+"Prismatic Gemkeeper's Trappings",6334,3592,99994,256,420,14174,6271,1,11,120200,3060,0
+"Crystalline Shardwatcher's Raiment",6335,400,99995,256,420,14174,6270,1,11,120200,3060,0
+"Riftbender's Vestments",6336,0,100132,0,427,14131,6402,1,11,120200,1000,0
+"Riftwatcher's Armor",6337,0,100133,0,428,14131,6403,1,11,120200,1000,0
+"Apex of Slaughter",6338,1,0,512,423,13193,0,1,11,120200,7001,0
+"Apex of Slaughter",6339,1,0,512,423,1641,6338,1,11,120200,7000,0
+"Apex of Slaughter",6340,1,0,512,423,2015,6338,1,11,120200,7002,0
+"Apex of Slaughter",6341,1,0,0,423,13145,6338,1,11,120200,7003,0
+"Plaguefiend's Undying Grasp",6342,32,0,512,423,13193,0,1,11,120200,7001,0
+"Plaguefiend's Undying Grasp",6343,32,0,512,423,1641,6342,1,11,120200,7000,0
+"Plaguefiend's Undying Grasp",6344,32,0,512,423,2015,6342,1,11,120200,7002,0
+"Plaguefiend's Undying Grasp",6345,32,0,0,423,13145,6342,1,11,120200,7003,0
+"Stand of the Wrathful Judicator",6346,2,0,512,423,13193,0,1,11,120200,7001,0
+"Stand of the Wrathful Judicator",6347,2,0,512,423,1641,6346,1,11,120200,7000,0
+"Stand of the Wrathful Judicator",6348,2,0,512,423,2015,6346,1,11,120200,7002,0
+"Stand of the Wrathful Judicator",6349,2,0,0,423,13145,6346,1,11,120200,7003,0
+"Visage of the Dread Aspect",6350,4096,0,512,423,13193,0,1,11,120200,7001,0
+"Visage of the Dread Aspect",6351,4096,0,512,423,1641,6350,1,11,120200,7000,0
+"Visage of the Dread Aspect",6352,4096,0,512,423,2015,6350,1,11,120200,7002,0
+"Visage of the Dread Aspect",6353,4096,0,0,423,13145,6350,1,11,120200,7003,0
+"Trappings of the Lightless Tracker",6354,4,0,512,423,13193,0,1,11,120200,7001,0
+"Trappings of the Lightless Tracker",6355,4,0,512,423,1641,6354,1,11,120200,7000,0
+"Trappings of the Lightless Tracker",6356,4,0,512,423,2015,6354,1,11,120200,7002,0
+"Trappings of the Lightless Tracker",6357,4,0,0,423,13145,6354,1,11,120200,7003,0
+"Echoes of the Radiant Song",6358,64,0,512,423,13193,0,1,11,120200,7001,0
+"Echoes of the Radiant Song",6359,64,0,512,423,1641,6358,1,11,120100,7000,0
+"Echoes of the Radiant Song",6360,64,0,512,423,2015,6358,1,11,120200,7002,0
+"Echoes of the Radiant Song",6361,64,0,0,404,13145,6358,1,11,120200,7003,0
+"Blacktalon Enforcer's Attire",6362,8,0,512,423,13193,0,1,11,120200,7001,0
+"Blacktalon Enforcer's Attire",6363,8,0,512,423,1641,6362,1,11,120200,7000,0
+"Blacktalon Enforcer's Attire",6364,8,0,512,423,2015,6362,1,11,120200,7002,0
+"Blacktalon Enforcer's Attire",6365,8,0,0,423,13145,6362,1,11,120200,7003,0
+"Burden of the Ox's Chosen",6366,512,0,512,423,13193,0,1,11,120200,7001,0
+"Burden of the Ox's Chosen",6367,512,0,512,423,1641,6366,1,11,120200,7000,0
+"Burden of the Ox's Chosen",6368,512,0,512,423,2015,6366,1,11,120200,7002,0
+"Burden of the Ox's Chosen",6369,512,0,0,423,13145,6366,1,11,120200,7003,0
+"Dance of the Shivarra",6370,2048,0,512,423,13193,0,1,11,120200,7001,0
+"Dance of the Shivarra",6371,2048,0,512,423,1641,6370,1,11,120200,7000,0
+"Dance of the Shivarra",6372,2048,0,512,423,2015,6370,1,11,120200,7002,0
+"Dance of the Shivarra",6373,2048,0,0,423,13145,6370,1,11,120200,7003,0
+"Raiment of Elune's Chosen",6374,1024,0,512,423,13193,0,1,11,120200,7001,0
+"Raiment of Elune's Chosen",6375,1024,0,512,423,1641,6374,1,11,120200,7000,0
+"Raiment of Elune's Chosen",6376,1024,0,512,423,2015,6374,1,11,120200,7002,0
+"Raiment of Elune's Chosen",6377,1024,0,0,423,13145,6374,1,11,120200,7003,0
+"Chains of the Fel Dominator",6378,256,0,512,423,13193,0,1,11,120200,7001,0
+"Chains of the Fel Dominator",6379,256,0,512,423,1641,6378,1,11,120200,7000,0
+"Chains of the Fel Dominator",6380,256,0,512,423,2015,6378,1,11,120200,7002,0
+"Chains of the Fel Dominator",6381,256,0,0,423,13145,6378,1,11,120200,7003,0
+"Fury of the Flights",6382,128,0,512,423,13193,0,1,11,120200,7001,0
+"Fury of the Flights",6383,128,0,512,423,1641,6382,1,11,120200,7000,0
+"Fury of the Flights",6384,128,0,512,423,2015,6382,1,11,120200,7002,0
+"Fury of the Flights",6385,128,0,0,423,13145,6382,1,11,120200,7003,0
+"Wings of Dawn",6386,16,0,512,423,13193,0,1,11,120200,7001,0
+"Wings of Dawn",6387,16,0,512,423,1641,6386,1,11,120200,7000,0
+"Wings of Dawn",6388,16,0,512,404,2015,5870,1,11,120200,7002,0
+"Wings of Dawn",6389,16,0,0,423,13145,6386,1,11,120200,7003,0
+"[DNT] 12.2 Mythic VFX Unlock - All Items",6390,0,98528,259,0,0,0,1,11,120200,5710,0
+"Filigreed Gold Armor",6391,0,100156,258,424,14130,0,1,11,120200,4000,0
+"Filigreed Brass Armor",6392,0,100157,258,424,14015,6391,1,11,120200,4000,0
+"Filigreed Bronze Armor",6393,0,100158,258,424,13964,6391,1,11,120200,4000,0
+"Filigreed Platinum Armor",6394,0,100159,258,424,14264,6391,1,11,120200,4000,0
+"Egressa's Headwear",6395,0,100164,1,0,0,0,1,11,120200,1000,0
+"Mantle Vault Vestments",6398,400,0,0,426,14405,6270,1,11,120200,2500,0
+"Mantle Vault Garb",6399,3592,0,0,426,14405,6271,1,11,120200,2500,0
+"Mantle Vault Chains",6400,4164,0,0,426,14405,6272,1,11,120200,2500,0
+"Mantle Vault Armor",6401,35,0,0,426,14405,6273,1,11,120200,2500,0
+"Shadowlord's Vestments",6402,0,100304,0,427,13964,0,1,11,120200,1000,0
+"Annihilator's Armor",6403,0,100306,0,428,13964,0,1,11,120200,1000,0
+"Liminal Vestments",6404,0,0,0,427,14123,6402,1,11,120200,1000,0
+"Scavenged Slayer's Armor",6405,0,100307,0,428,14123,6403,1,11,120200,1000,0

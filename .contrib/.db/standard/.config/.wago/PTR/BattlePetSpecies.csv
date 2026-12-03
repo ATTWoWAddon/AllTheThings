@@ -836,7 +836,7 @@ Description_lang,SourceText_lang,ID,CreatureID,SummonSpellID,IconFileDataID,PetT
 "Swarmlings of Gu'chi spin an ancient, and very powerful, form of silk that has not been seen in Pandaria in ages.","|cFFFFD200Drop:|r Gu'chi the Swarmbringer|n|cFFFFD200Zone:|r Timeless Isle",1345,73730,148527,648918,4,2,0,6,7,0
 "Prolonged exposure to Shaohao's tranquil mists has calmed these spirits, which act as peaceful companions to the Mistweavers.","|cFFFFD200Vendor: |rMistweaver Ku|n|cFFFFD200Zone: |rTimeless Isle|n|cFFFFD200Faction: |rShaohao - Pathwalker",1346,73732,148530,838550,5,2,2,6,7,0
 "The Jadefire Spirit is thought to be a living embodiment of Yu'lon's own jade breath.","|cFFFFD200Drop:|r Spirit of Jadefire|n|cFFFFD200Zone:|r Timeless Isle|n|n",1348,73738,148552,135794,6,131074,0,36,7,0
-"Fed up with long hours, low pay, and entitled adventurers whining about sub-standard Winter Veil gifts, these nasty little creatures fled their magical workshops to join up with the Abominable Greench.","|cFFFFD200World Event:|r Feast of Winter Veil|n",1349,73741,148567,134144,0,131074,1,39,7,0
+"Fed up with long hours, low pay, and entitled adventurers whining about substandard Winter Veil gifts, these nasty little creatures fled their magical workshops to join up with the Abominable Greench.","|cFFFFD200World Event:|r Feast of Winter Veil|n",1349,73741,148567,134144,0,131074,1,39,7,0
 "A candle inside of the kite heats the air, causing it to rise into the air without the need for wind.","|cFFFFD200Vendor:|r Ku-Mo|n|cFFFFD200Zone:|r Timeless Isle",1350,73809,148684,645352,2,146,2,36,7,0
 "These possessed puppets are given a semblance of life by whimsical spirits of the departed.","|cFFFFD200World Event:|r Day of the Dead",1351,34770,66175,237272,3,2,6,40,7,0
 ,,1352,444,0,135997,7,49,-1,6,7,0
@@ -2795,7 +2795,7 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "Reaching for what you thought was a pile of plunder turned out to be Sparklesnap's treasure-laden shell. After mistakenly petting his back, he now eagerly follows you.","|cFFFFD200Special Event: |rPlunderstorm",4692,233797,471479,5559622,8,16466,0,6,7,0
 "Lab leaks are sometimes dangerous. Sometimes, they're cute. Sometimes, both!","|cFFFFD200Pet Battle: |rUndermine",4693,231728,471898,3459799,5,26,4,6,7,0
 "Previous owners of the crate have reported the disappearance of other pets from their collection.","|cFFFFD200World Event:|r Winter Veil",4694,233965,471751,133202,5,147538,6,33,7,0
-"In the wrong place at the wrong time.","|cFFFFD200Drop:|r Delve's End of Run Rewards",4959,256278,1268704,2399292,7,210,0,6,7,0
+"Truly evil, undeniably powerful... but above all, spectacularly lazy.","|cFFFFD200Drop:|r Nullaeus",4958,256265,1268687,5041293,6,210,0,6,7,0
 "Parley is a rather serious and grumpy bird. If you value your eyeballs, it's best not to ask if Parley wants a cracker.","|cFFFFD200Special Event: |rPlunderstorm",4695,233967,471798,4395379,2,16466,0,6,7,0
 "People get turned into rats sometimes. It's not that weird.","|cFFFFD200Quest:|r Unsolicited Feedback|n|cFFFFD200Zone: |rUndermine",4701,234071,472194,6351952,4,2,1,6,7,0
 "Once protected by the thick forests of the isle, these smaller and less aggressive krolusks have had to rapidly adapt to their recently deforested home.","|cFFFFD200Pet Battle: |rSiren Isle",4702,234097,0,1573607,7,26,4,6,7,0
@@ -2810,7 +2810,7 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "A wag of their tail always brings a smile to your face, like clockwork.","|cFFFFD200Trading Post|r",4719,234664,473945,6231700,9,16466,2,6,7,0
 "These small cubs are as fiesty as they are cuddly.","|cFFFFD200Pet Battle: |rSiren Isle",4723,234710,0,298596,7,26,4,6,7,0
 "Rigorously trained from birth these young boars eat, fight and sleep in their armor.","|cFFFFD200Pet Battle:|r Siren Isle",4724,234734,0,132184,7,26,10,6,7,0
-,"|cFFFFD200Zone: |rSiren Isle",4725,234908,474730,897131,9,16416,0,6,7,0
+"These tiny constructs watch over the creations of the Titans and record their findings. This one seems like it's malfunctioning and doesn't contain any useful information. Maybe that's why it was left behind.","|cFFFFD200Zone:|r The Mantle Vault",4725,234908,474730,897131,9,154,4,6,7,0
 "This small cub has been influenced by constant storms on Siren Isle. Just petting it's soft fur sends static shocks across your hand.","|cFFFFD200Zone: |rSiren Isle|n|cFFFFD200Drop: |rStormtouched Pridetalon",4726,235124,1213821,298588,7,2,10,6,7,0
 "This krolusk seems to display an unusual level of intellegence in it's shiny red, reflective eyes.","|cFFFFD200Vendor: |rSoweezi|n|cFFFFD200Zone: |rSiren Isle|n|cFFFFD200Cost: |r750|Hcurrency:3090|h|TInterface\ICONS\INV_Siren_Isle_FlameBlessed_Iron.BLP:0|t|h",4727,235130,1213831,2011146,7,18,2,6,7,0
 "The meeksi Teatuft Tamers love lounging with their Teatufts and sipping a cup of mystical tea after a long lazy day.","|cFFFFD200Trading Post|r",4728,235152,1213903,6310499,0,16466,11,6,7,0
@@ -2830,7 +2830,6 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 ,"|cFFFFD200Pet Battle: |rUndermine",4745,237721,0,5847067,4,32802,4,6,7,0
 ,"|cFFFFD200Pet Battle: |rUndermine",4746,237719,0,5847065,4,32802,4,6,7,0
 "For so many years Mathias Shaw had his eyes and ears gathering intelligence around Azeroth. Now at least some eyes have come home.","|cFFFFD200Treasure:|r Valeera's Corrupted Chest|n|cFFFFD200Zone:|r Vision of Stormwind (Revisited)",4747,237850,1218378,3004126,5,2,0,41,7,0
-"This watcher's ennui is as eternal as the struggle between the Light and the Void.","|cFFFFD200Drop:|r Vibrating Box|n|cFFFFD200Zone: |rK'aresh",4828,245475,1238271,7119296,5,2,0,6,7,0
 "Stormwind's Trade District sees many goods and animals pass through its auction house. Once the parrots of Stranglethorn were an expensive luxury. Now those present when N'zoth took over are a scourge.","|cFFFFD200Treasure:|r Wyrmbane's Corrupted Chest|n|cFFFFD200Zone:|r Vision of Stormwind (Revisited)",4748,237852,1218379,2103815,2,2,0,6,7,0
 "A creature prized by rogues for its venom. Many lived in the many holes and warrens of the Drag, but after the fall these new horrors emerged to menace the survivors.","|cFFFFD200Treasure:|r Garona's Corrupted Chest|n|cFFFFD200Zone:|r Vision of Orgrimmar (Revisited)|n",4749,237855,1218381,132195,7,2,2,6,7,0
 "Rarely raised in captivity, Tallstrider's are extremely territorial. A small clutch of eggs was found during a hunt, and a tauren trainer came to Orgrimmar to show them off. However, after the fall, they have become deadly once more. So far, no one has been able to direct their corrupted forms.","|cFFFFD200Treasure:|r Geya'rah's Corrupted Chest|n|cFFFFD200Zone:|r Vision of Orgrimmar (Revisited)|n",4750,237856,1218383,132198,2,2,0,6,7,0
@@ -2860,6 +2859,8 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "This baby thorntail's favorite activity is splashing in small puddles.","|cFFFFD200Drop:|r Vibrating Box|n|cFFFFD200Zone: |rK'aresh",4825,245215,1237377,6159151,4,2,0,6,7,0
 "This little thorntail just loves to get into scraps and scrapes with its greatest foe: lapbugs.","|cFFFFD200Drop:|r Vibrating Box|n|cFFFFD200Zone: |rK'aresh",4826,245217,1237379,6159150,4,2,0,6,7,0
 "Early attempts to integrate with the ecosystem resulted in multiple specimens being eyeblasted.","|cFFFFD200Drop:|r Vibrating Box|n|cFFFFD200Zone: |rK'aresh",4827,245474,1238270,7119296,5,2,0,6,7,0
+"In the wrong place at the wrong time.","|cFFFFD200Drop:|r Delve's End of Run Rewards",4959,256278,1268704,2399292,7,210,0,6,7,0
+"This watcher's ennui is as eternal as the struggle between the Light and the Void.","|cFFFFD200Drop:|r Vibrating Box|n|cFFFFD200Zone: |rK'aresh",4828,245475,1238271,7119296,5,2,0,6,7,0
 "It waits and watches from the shadows. Softly. Softly.","|cFFFFD200Vendor: |rShad'anis|n|cFFFFD200Zone: |rK'aresh|n|cFFFFD200Cost: |r4|Hcurrency:3303|h|TInterface\ICONS\INV_Misc_Coin_08.blp:0|t|h",4829,245476,1238272,7119389,5,18,2,6,7,0
 "Ever watchful, never blinking.","|cFFFFD200Vendor: |rMaterialist Ophinell|n|cFFFFD200Zone: |rTwilight Highlands|n|cFFFFD200Cost: |r30|Hcurrency:3319|h|TInterface\ICONS\INV12_Twilight_ Blade_Cultist_Insignia.BLP:0|t|h",4830,245477,1238273,7119297,5,16402,2,6,7,0
 "While not viewed as insightful enough to be a Watcher just yet, he's on the lookout for others to share his vision with.","|cFFFFD200Faction: |rManaforge Vandals|n|cFFFFD200Renown: |r13|n|cFFFFD200Location: |rShadow Point",4832,245479,1238275,7119298,5,18,1,6,7,0
@@ -2889,6 +2890,7 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "An especially aggressive snooter. Its unpleasant disposition makes it an outcast among other snooters.","|cFFFFD200Trading Post|r",4855,246662,1241760,6993783,7,16466,11,6,7,0
 "Of all snooters, this one has the scruffiest and warmest fur. It is a very friendly snooter but use extreme caution when petting it.","|cFFFFD200Trading Post|r",4856,246663,1241763,6993782,7,16466,11,6,7,0
 "If you have milk tea, keep an eye on it. Brewthieves love to pop out of the shadows and steal tea. Even worse, once in paw they love to show off their newly acquired beverage.",|cFFFFD200Promotion|r,4858,246983,1242265,6310500,0,16466,7,6,7,0
+"Hatched from a long-forgotten egg, this scruffy little eagle has decided you're its new flock, whether you're ready or not.","|cFFFFD200Zone: |rZul'Aman",4906,253399,1258975,7210234,4,146,0,6,7,0
 "Zo'ya is cunning and beautiful, both highly desirable traits among purrkins. Despite being the culprit behind many mishaps, her warm glow ensures she is forgiven for any transgression.","|cFFFFD200Faction: |rManaforge Vandals|n|cFFFFD200Renown: |r8|n|cFFFFD200Location: |rShadow Point",4859,247463,1243337,3742946,7,2,1,6,7,0
 "While purrkin have a knack for getting lost, none have ever been so talented as this one. Purrfectly unbothered however, this curious creature can thrive in any situation.","|cFFFFD200Source: |r???
 |cFFFFD200Zone: |rTazavesh, the Veiled Market",4860,247465,1243343,3742947,7,82,-1,6,7,0
@@ -2923,8 +2925,6 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "This young fledgeling is ready and eager to begin training.","|cFFFFD200World Event:|r WoW Remix: Legion",4901,251889,1254381,7197225,2,16466,6,6,7,0
 "A rare auspicious beast in Pandaria. Well-traveled hozen call it a ""mobile luck amplifier.""","|cFFFFD200In-Game Shop|r",4902,252686,1256380,7315561,4,16466,9,34,60,0
 "Curious and inquisitive, this starry-eyed whelpling has big dreams and a wish to explore every world in the cosmos.","|cFFFFD200Promotion|r ",4903,252859,1257069,7317259,1,16466,7,6,7,0
-"Hatched from a long-forgotten egg, this scruffy little eagle has decided you're its new flock, whether you're ready or not.","|cFFFFD200Zone: |rZul'Aman",4906,253399,1258975,7210234,4,146,0,6,7,0
-"Truly evil, undeniably powerful... but above all, spectacularly lazy.","|cFFFFD200Drop:|r Nullaeus",4958,256265,1268687,5041293,6,210,0,6,7,0
 "No one knows how Lil' Coalee got his name. Was it his black heart? Was it his love for a warm fire? Was it simply that one of his parents were Big Coalee. Asking him yields no answers, only rage.","|cFFFFD200Promotion|r ",4907,254356,1261676,4891621,5,16466,9,6,7,0
 "Lil' Ashlee quietly bides her time waiting for a power vacuum. Once in power Lil' Ashlee will bring fun, merriment and fire to all!","|cFFFFD200Promotion|r ",4908,254359,1261687,4891622,5,16466,9,6,7,0
 "After getting lost in the thick of battle, this hawkstrider chick needs a new home.","|cFFFFD200World Quest: |rThe Battle of the Bridge|n|cFFFFD200Zone: |rSilvermoon City",4909,254647,1262832,6703755,4,210,1,6,7,0
@@ -2981,7 +2981,7 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "The eagles of Zul'Aman are a regal species yet they have suffered without Akil'zon watching over them. Faithbreaker Ger'lok has been especially cruel testing his dark magic on the young eaglets.","|cFFFFD200Ritual Site:|r Broken Throne ",5017,261676,1286610,7210236,2,82,0,6,7,0
 "Separated from his mother when they were captured. Chubs is sad but fierce. He takes pride when he can bite his Twilight Blade handlers hands at feeding time.","|cFFFFD200Ritual Site:|r Broken Throne",5019,261684,1286634,7523130,7,82,0,6,7,0
 "The naga's mix of arcane and void magics have disturbed the mana wyrms around Daggerspine Point making them extremely hostile. The very few manalings remaining in the aftermath of their ritual are showing unique abilities.","|cFFFFD200Drop: |rMana-Gorged Greatwyrm|n|cFFFFD200Ritual Site: |rDaggerspine Point",5020,262066,1287339,1386549,5,2,0,6,7,0
-"On wings of white with torch to bear; a feathered friend by spoken prayer.","|cFFFFD200Vendor: Talebound|r |n",5169,273981,1314175,5547301,2,2,2,6,7,0
+"Skipper loves water and magic. Watch out if you get her angry!",|cFFFFD200Promotion|r|n,5127,269780,1305392,8030676,4,16466,7,6,7,0
 "The loyal snapdragon are the perfect companion to any naga. They adapt well to their environment especially when the environment likes to adapt them.","|cFFFFD200Ritual Site: |rDaggerspine Point",5021,262089,1287374,2766227,8,82,0,6,7,0
 "Ravaged by the invading naga, many hawkstriders died in the area of Daggerspine Point. It is rare to find any of their young yet alive.","|cFFFFD200Ritual Sites: |rDaggerspine Point",5022,262090,1287376,6703754,4,82,10,6,7,0
 "This curious kitten has been hanging around one too many ritual sites.","|cFFFFD200Ritual Sites: |rRustling Underbrush",5023,262092,1287380,7390433,7,82,0,6,7,0
@@ -3015,11 +3015,20 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "Trying to live up to her ancestry, this little one is ready to rampage. She is going to start with small spiders and work up from there.","|cFFFFD200Achievement:|r Ultradon Carnage|n|cFFFFD200Vendor: |rKifaan|n|cFFFFD200Zones: |rVal or Naigtal|n|cFFFFD200Cost: |r15|Hcurrency:3316|h|TInterface\ICONS\INV_112_RaidTrinkets_VoidPrism.BLP:0|t|h",5073,266577,1267050,7126995,7,82,5,6,7,0
 "Unlike most Voidwalkers in the Voidstorm, Silento prefers the peace and quiet of silence. Even if that means silencing the more chatty of his kin.","|cFFFFD200Achievements:|r Showdown Success: Val and Showdown Success: Naigtal|n|cFFFFD200Vendor: |rKifaan|n|cFFFFD200Zones: |rVal or Naigtal|n|cFFFFD200Cost: |r15|Hcurrency:3316|h|TInterface\ICONS\INV_112_RaidTrinkets_VoidPrism.BLP:0|t|h",5074,266580,1297418,6992623,6,82,5,6,7,0
 "A floating heart of magic drives a body made for the finish.","|cFFFFD200Vendor: |rConstruct V'anore|n|cFFFFD200Zone: |rSilvermoon City|n|cFFFFD200Cost: |r1200|Hcurrency:3392|h|TInterface\ICONS\INV_10_ElementalCombinedFoozles_Blood.BLP:0|t|h",5076,266833,1297702,7881305,9,18,2,6,7,0
-,,5077,266834,1297703,7881306,9,32,-1,6,7,0
+"The third iteration of Astalor's attempts to infuse miniaturized golems with anguish. This golem would prove quite a formidible threat...if it were about 3 times the size.","|cFFFFD200Vendor: |rConstruct V'anore|n|cFFFFD200Zone: |rThe Mantle Vault|n|cFFFFD200Cost: |r1200|Hcurrency:3392|h|TInterface\ICONS\INV_10_ElementalCombinedFoozles_Blood.BLP:0|t|h|n|n|cFFFFD200Vendor: |rConstruct V'anore|n|cFFFFD200Zone: |rSilvermoon City|n|cFFFFD200Cost: |r1200|Hcurrency:3392|h|TInterface\ICONS\INV_10_ElementalCombinedFoozles_Blood.BLP:0|t|h",5077,266834,1297703,7881306,9,18,2,6,7,0
 "Each step hums with mana; each punch ends the chase.","|cFFFFD200Vendor: |rConstruct V'anore|n|cFFFFD200Zone: |rSilvermoon City|n|cFFFFD200Cost: |r1200|Hcurrency:3392|h|TInterface\ICONS\INV_10_ElementalCombinedFoozles_Blood.BLP:0|t|h",5078,266835,1297704,7881307,9,18,2,6,7,0
 "Ula'tek's venom gave rise to new color variants of wind serpents, like this little pink one.","|cFFFFD200Drop: |rWriggling Venom-Soaked Satchel|n|cFFFFD200Zone: |rThe Coiled Isle",5092,267689,1299089,8125117,7,210,0,6,7,0
 "Demands scritches and blood sacrifices.","|cFFFFD200Vendor: |rJan'sari the Watchful|n|cFFFFD200Zone: |rThe Coiled Isle|n|cFFFFD200Cost: |r2500|Hcurrency:3316|h|TInterface\ICONS\INV_112_RaidTrinkets_VoidPrism.BLP:0|t|h|n|n",5093,267805,1299255,8125118,7,210,2,6,7,0
 "The winged aqir are very fast and agile, and their wings provide a nice breeze on a warm afternoon.","|cFFFFD200Vendor: |rEstelia Archtender|n|cFFFFD200Zone: |rSilvermoon City|n|cFFFFD200Cost: |r2000|Hcurrency:3316|h|TInterface\ICONS\INV_112_RaidTrinkets_VoidPrism.BLP:0|t|h",5100,268483,1301393,2103895,2,82,2,6,7,0
+"Shards of shimmering Void smashed together into impossible angles.","|cFFFFD200Zone:|r The Mantle Vault",5101,268528,1301743,1466168,6,154,4,254,7,0
+"Her breath shows shapes of those trying to return to her. As they were always meant to.","|cFFFFD200Zone:|r The Mantle Vault",5102,268529,1301748,3015740,5,154,4,6,7,0
+"A creature from the elemental plane of earth bathed in Azeroth's blood, forever changed.","|cFFFFD200Zone:|r The Mantle Vault",5103,268531,1301754,877478,7,154,4,6,7,0
+"So close to her prison, these droplets of Azerite thrum with whispers of her voice.","|cFFFFD200Zone:|r The Mantle Vault",5104,268532,1301755,2967109,5,154,4,6,7,0
+"A wise Pandaren once said: Slooow doooown.","|cFFFFD200Zone:|r The Mantle Vault",5105,268533,1301756,5003564,7,154,4,6,7,0
+"With their boring maw infused with Azerite, these creatures can cut through almost any material--except those of Titan construction.","|cFFFFD200Zone:|r The Mantle Vault",5106,268534,1301758,8147687,6,154,4,6,7,0
+"The Devouring Host leaves carnage and corruption in its wake. Okay, sure, sometimes cute things get corrupted too.","|cFFFFD200Zone:|r The Mantle Vault",5107,268535,1301759,8186658,6,154,4,6,7,0
+"Smash the beetles! Smash 'em! Kun kun kun!","|cFFFFD200Achievement: |rFamily Battler of Cataclysm|n|cFFFFD200Category: |rBattle|n|n",5108,268541,1287534,1044801,0,114,5,6,7,0
+"Earth, earth, and earth! Heed my call!","|cFFFFD200Achievement: |rFamily Battler of Pandaria|n|cFFFFD200Category: |rBattle|n|n",5109,268540,1301695,774323,6,82,5,36,7,0
 "Where witches lie, in forests deep, their feline friends curled up asleep.","|cFFFFD200Vendor: Talebound|r ",5114,268609,1301935,8014864,7,16466,2,6,7,0
 "Knocks potions and reagents off shelves for ""research purposes.""","|cFFFFD200Trading Post|r",5115,268636,1302008,8014864,7,16466,11,6,7,0
 "Sometimes a good cat nap is all you need to stave off death.","|cFFFFD200Trading Post|r",5116,268671,1302084,7977787,7,16466,11,6,7,0
@@ -3030,7 +3039,6 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "Beep. Beep. Quack. Quack.","|cFFFFD200Promotion:|r BlizzCon 2026",5124,269374,12243,8029660,8,82,7,6,7,0
 "Even a failed ritual can leave something behind.","|cFFFFD200Drop: |rNek'zali the Soulcoiler|n|cFFFFD200Zone: |rThe Venomous Abyss",5125,269501,1304581,7558868,5,202,0,6,7,0
 "Its bite carries more than venom.","|cFFFFD200Drop:|r Ral'kala|n",5126,269712,1305199,2399234,7,18,0,6,7,0
-"Skipper loves water and magic. Watch out if you get her angry!",|cFFFFD200Promotion|r|n,5127,269780,1305392,8030676,4,16466,7,6,7,0
 "Rescued from the Altar of Fangs, Slitherfang is a tenacious, fierce, and positively adorable survivor.","|cFFFFD200Zone:|r Altar of Fangs",5129,270147,1306197,8032873,7,194,5,6,7,0
 "Found during your ordeal in The Venemous Abyss, this little fella sure has a strong bite!","|cFFFFD200Achievement: |rNo Egg Scramble|n|cFFFFD200Category: |rMidnight Raid",5130,270425,1306694,8125119,7,210,5,6,7,0
 "The Snip Snapper. Also known as the Snip Snacker.","|cFFFFD200Achievement: |rA Stack of Snacks|n|cFFFFD200Category: |rMidnight",5131,270857,1307328,8032875,8,210,5,6,7,0
@@ -3040,13 +3048,31 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "Big Mon was all alone until he found an injured snakebiter. He nursed the snakebiter back to health and named him Lil' Mon. Big Mon may have been undead, but he wasn't heartless. He loved Lil' Mon and would do anything to protect his only friend.","|cFFFFD200Drop:|r Big Mon|n|cFFFFD200Zone:|r The Coiled Isle|n",5137,271772,1309175,2027894,7,210,0,6,7,0
 "Got into a spot of trouble digging through magical garbage in Silvermoon. Luckily, you were there to help him out!","|cFFFFD200Discovery:|r Silvermoon City|n",5164,273775,1313813,8284165,4,82,10,6,7,0
 "Oh faithful friend, here at my side, through darkened tales to track and guide.","|cFFFFD200Vendor: Talebound|r ",5168,273980,1314164,5279603,7,82,2,6,7,0
+"On wings of white with torch to bear; a feathered friend by spoken prayer.","|cFFFFD200Vendor: Talebound|r |n",5169,273981,1314175,5547301,2,2,2,6,7,0
 "In blackened woods, where foes do dare, even the dark needs friends to care.","|cFFFFD200Vendor: Talebound|r ",5170,274233,1315041,2030683,5,16386,2,6,7,0
 "From fog and salt, where waters flow, in blackened depths small shadows grow.","|cFFFFD200Vendor: Talebound|r",5171,274252,1315373,5788266,0,16386,2,6,7,0
+"After being tragically orphaned following Screechmaw's defeat in the Gearhold, this young bat was lucky enough to be taken in by an adventurer like you. Critics might question the circumstances of this adoption, but it'd be best to just move past it.","|cFFFFD200Drop:|r Screechmaw|n|cFFFFD200Zone:|r The Gearhold",5175,274774,1316527,8186659,6,210,4,6,7,0
+"Azeritius's favorite activities include eating succulent minerals and traversing the deepest passages of the world.","|cFFFFD200Achievement: |rPrey: Agony Mode I|n|cFFFFD200Category: |rPrey",5177,275383,1318066,8152469,5,210,5,6,7,0
+"Astalor Bloodsworn's trusty familiar. Amiculus has seen, and taken part in, countless of Astalor's experiments.","|cFFFFD200Vendor: |rConstruct V'anore|n|cFFFFD200Zone: |rThe Mantle Vault|n|cFFFFD200Cost: |r800|Hcurrency:3392|h|TInterface\ICONS\INV_10_ElementalCombinedFoozles_Blood.BLP:0|t|h|n|n|cFFFFD200Vendor: |rConstruct V'anore|n|cFFFFD200Zone: |rSilvermoon City|n|cFFFFD200Cost: |r800|Hcurrency:3392|h|TInterface\ICONS\INV_10_ElementalCombinedFoozles_Blood.BLP:0|t|h",5180,275505,1318339,6351953,4,210,2,6,7,0
+"The blood of Azeroth crystallizes into chunks of Azerite, an extremely adorable and endearing creature.","|cFFFFD200Quest: |rScreams in the Darkness|n|cFFFFD200Zone: |rThe Mantle Vault",5181,276260,1320558,7938545,6,82,1,6,7,0
+"Crush: it's who he is and it's what he does.","|cFFFFD200Treasure: |rSecret Stockpile|n|cFFFFD200Zone: |rThe Mantle Vault",5182,276274,1320588,1137556,0,210,0,6,7,0
 "Small in nature, plenty of strength.","|cFFFFD200Trading Post|r",5184,276413,1320926,8415179,7,16466,11,6,7,0
 "Once sat alone in a boggy marsh. Now eager to join on your adventures.","|cFFFFD200Trading Post|r",5185,276417,1320950,8415180,7,16466,11,6,7,0
 "Small in nature, mighty in spirit.","|cFFFFD200Trading Post|r",5186,276418,1320954,8415181,7,16466,11,6,7,0
 "It's not clear how Frump got her name, but she loves being an enigma.","|cFFFFD200Trading Post|r",5187,276419,1320959,8415182,7,16466,11,6,7,0
 "So much holiday spirit inside an itty-bitty amount of snow, it only makes sense to share it with the world!","|cFFFFD200World Event:|r Feast of Winter Veil|n",5188,276433,1320982,655957,5,16466,6,6,7,0
+"The living crystals in the Worldcore entrusted the smallest of their number to you.","|cFFFFD200Treasure: |rSinter's Gift|n|cFFFFD200Zone: |rThe Mantle Vault",5189,276657,1321616,7938542,6,194,0,6,7,0
+"Exposure to Azerite has warped this ramolith into something unnatural yet beautiful.","|cFFFFD200Drop:|r Deepskar Loot|n|cFFFFD200Drop:|r Lost Earthen Coffer|n|cFFFFD200Zone: |rThe Mantle Vault",5193,277029,1322660,5767167,7,2,0,6,7,0
+"He is what he eats.","|cFFFFD200Quest: |rMending and Minding|n|cFFFFD200Zone: |rThe Mantle Vault",5195,277963,1325104,5009625,7,210,1,6,7,0
+"A splendid amalgamation of crystallized Azerite.","|cFFFFD200Quest: |rBitter Memories|n|cFFFFD200Zone: |rThe Mantle Vault",5196,277974,1325168,2065603,6,210,1,6,7,0
+"This hardy juvenile doesn't seem to mind the volatile Azerite crystals sprouting from its body.","|cFFFFD200Vendor: |rAcquisant Mordenn|n|cFFFFD200Zone: |rThe Mantle Vault|n|cFFFFD200Cost: |r2500|Hcurrency:3316|h|TInterface\ICONS\INV_112_RaidTrinkets_VoidPrism.BLP:0|t|h",5199,278140,1325583,2065622,7,210,2,6,7,0
+"Though voracious, they will rarely bite the hand that feeds them. Unless that hand belongs to an Earthen.","|cFFFFD200Drop: |rFractzhon|n|cFFFFD200Zone: |rThe Mantle Vault",5204,278607,1326904,8147686,6,130,0,6,7,0
+"Rockflayers have a reputation for an ornery disposition, and the green ones especially so.","|cFFFFD200Drop: |rAzerite-Fiending Flayer|n|cFFFFD200Zone: |rThe Mantle Vault",5205,278682,1327226,5009627,7,194,0,6,7,0
+"These rare bats are attracted to Azeroth's screams.","|cFFFFD200Drop:|r Avatar of Pain|n|cFFFFD200Zone:|r The Mantle Vault",5207,279071,1328677,8186657,6,130,0,6,7,0
+"This worm gets its distinct color from devouring rubies. Talk about expensive taste!","|cFFFFD200Vendor: |rSurveyor Drazein|n|cFFFFD200Zone: |rThe Mantle Vault|n|cFFFFD200Cost: |r1000|Hcurrency:3316|h|TInterface\ICONS\INV_112_RaidTrinkets_VoidPrism.BLP:0|t|h",5208,279083,1328746,8147685,6,146,2,6,7,0
+"He is a beryl of laughs.","|cFFFFD200Achievement:|r The Mantle Vault Safari",5209,279150,1328997,7938543,6,210,5,6,7,0
+"Diggy likes to dig.","|cFFFFD200Achievement:|r Treasures of the Mantle Vault",5210,279198,1329129,6129766,0,210,5,6,7,0
 "Pinky just hatched and is ready for adventure. But naptime may take precedence.",|cFFFFD200Promotion|r|n,5080,266912,1297823,7889090,1,16466,9,6,7,0
 "This creature is always watching you. It is a bit unsettling.",|cFFFFD200Promotion|r,5173,274350,1315275,8284180,5,16466,7,6,7,0
 ,"|cFFFFD200In-Game Shop|r|n",5067,265748,1295658,7864628,7,16466,9,6,7,0
+"Kabonk isn't the most coordinated critter, but this kid's a bright little spark full of pent-up energy.","|cFFFFD200In-Game Shop|r",5178,275386,1318074,8145463,7,16466,9,6,7,0

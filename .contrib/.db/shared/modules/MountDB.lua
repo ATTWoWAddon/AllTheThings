@@ -2606,6 +2606,7 @@ i(250105, 1250285);	-- Whaletested Crest-Horn
 i(274262, 1293485);	-- [PH] Dino Size Test
 i(286632, 1320798);	-- Attuned Ancient Stegodon
 i(286633, 1320801);	-- Crackling Ancient Stegodon
+i(285296, 1318030);	-- Qi Yang, the Gallant Guide
 i(288214, 1325226);	-- Reanimated Skeletal Raptor
 i(286634, 1320802);	-- Rumbling Jungle Stegodon
 i(286635, 1320803);	-- Thundering Primal Stegodon
@@ -2632,7 +2633,6 @@ i(286105, 1319118);	-- Preystalker's Ire
 i(286142, 1319276);	-- Preystalker's Rage
 i(0, 1329211);	-- Primeval Azerite Golem
 i(284389, 1316063);	-- Primeval Venomwing
-i(285296, 1318030);	-- Qi Yang, the Gallant Guide
 i(277524, 1302232);	-- Radiant Core Drake
 i(276461, 1299727);	-- Radiant Woundshard
 i(276463, 1299729);	-- Raging Bloodshard

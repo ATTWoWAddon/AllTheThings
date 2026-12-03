@@ -43158,7 +43158,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 109999,"Witherbark's Branch",3,5,0,0,-1,0,0,0,0,44,524288,8192,0,0,0,-1,-1
 110000,"Crushto's Runic Alarm",3,5,0,0,-1,0,0,0,0,44,528384,8192,0,0,0,-1,-1
 110001,"Tovra's Lightning Repository",3,5,0,0,-1,0,0,0,0,44,528384,8192,0,0,0,-1,-1
-110002,"Fleshrender's Meathook",3,5,0,0,-1,0,0,0,0,44,528384,8192,0,0,0,-1,-1
+110002,"Fleshrender's Burning Arrow",3,5,0,0,-1,0,0,0,0,44,528384,8192,0,0,0,-1,-1
 110003,"Ragewing's Firefang",3,5,0,0,-1,0,0,0,0,44,528384,8192,0,0,0,-1,-1
 110004,"Coagulated Genesaur Blood",3,5,0,0,-1,0,0,0,0,44,528384,8192,0,0,0,-1,-1
 110005,"Crystalline Blood Drop",3,5,0,0,-1,0,0,0,0,44,528384,8192,0,0,0,-1,-1
@@ -43173,7 +43173,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 110014,"Spores of Alacrity",3,5,0,0,-1,0,0,0,0,44,524288,8192,0,0,0,-1,-1
 110015,"Toria's Unseeing Eye",3,5,0,0,-1,0,0,0,0,44,524288,8192,0,0,0,-1,-1
 110016,"Solar Containment Unit",3,5,0,0,-1,0,0,0,0,44,524288,8192,0,0,0,-1,-1
-110017,"Enforcer's Stun Grenade",3,5,0,0,-1,0,0,0,0,44,524288,8192,0,0,0,-1,-1
+110017,"Neesa's Jumper Cables",3,5,0,0,-1,0,0,0,0,44,524288,8192,0,0,0,-1,-1
 110018,"Kyrak's Vileblood Serum",3,5,0,0,-1,0,0,0,0,44,524288,8192,0,0,0,-1,-1
 110019,"Xeri'tac's Unhatched Egg Sac",3,5,0,0,-1,0,0,0,0,44,524288,8208,0,0,0,-1,-1
 110030,"Chakram-Breaker Greatsword",3,5,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
@@ -90010,19 +90010,19 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 233207,"The Coward's Azure Target",4,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 233218,"Crimson Lunar Lantern",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 233219,"Azure Lunar Lantern",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-233220,"Lively Lunar Lantern",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+233220,"Lively Lunar Lantern",3,-3,0,0,-1,1,0,0,0,1,134254592,139264,8388608,65536,0,-1,-1
 233221,"Violet Lunar Lantern",3,-3,0,0,-1,1,0,0,0,1,134254592,139264,8388608,65536,0,-1,-1
 233223,"Jade Lunar Blade",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 233224,"Obsidian Lunar Blade",3,-3,0,0,-1,1,0,0,0,1,134254592,139264,8388608,65536,0,-1,-1
 233225,"Cobalt Lunar Blade",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-233227,"Gold Lunar Blade",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+233227,"Gold Lunar Blade",3,-3,0,0,-1,1,0,0,0,1,134254592,139264,8388608,65536,0,-1,-1
 233228,"Jade Lunar Polearm",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 233229,"Silver Lunar Polearm",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
-233230,"Gold Lunar Polearm",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
+233230,"Gold Lunar Polearm",3,-3,0,0,-1,1,0,0,0,1,134254592,143360,8388608,65536,0,-1,-1
 233231,"Steel Lunar Polearm",3,-3,0,0,-1,1,0,0,0,1,134254592,139264,8388608,65536,0,-1,-1
 233232,"Crimson Lunar Firewhacker",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 233233,"Azure Lunar Firewhacker",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-233234,"Lively Lunar Firewhacker",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+233234,"Lively Lunar Firewhacker",3,-3,0,0,-1,1,0,0,0,1,134254592,139264,8388608,65536,0,-1,-1
 233235,"Violet Lunar Firewhacker",3,-3,0,0,-1,1,0,0,0,1,134254592,139264,8388608,65536,0,-1,-1
 233236,"Crimson Pack of Lunar Explosives",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 233237,"Lively Pack of Lunar Explosives",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -91924,7 +91924,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 238777,"Gallagio Raider's Blackwater Blasthammer",4,10,0,0,-1,80,0,0,0,1,32768,8192,0,65536,0,-1,-1
 238778,"Gallagio Raider's Darkfuse Blasthammer",4,10,0,0,-1,80,0,0,0,1,32768,8192,0,65536,0,-1,-1
 238824,"Radiant Traveler's Backpack",3,10,0,0,-1,1,0,0,0,1,134254592,139264,0,65536,0,-1,-1
-238857,"Moon-Blessed Storage Crate",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+238857,"Moon-Blessed Storage Crate",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 238892,"Coldflame's Bite",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 238893,"Lavaborn Emerald Blade",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 238894,"Lavaborn Barb",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -92910,7 +92910,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 241033,"Arathi Templar's Claymore",4,10,0,0,-1,80,0,0,0,610,4096,8192,0,0,0,-1,-1
 241035,"Arathi Soldier's Morningstar",4,10,0,0,-1,80,0,0,0,610,4096,8192,0,0,0,-1,-1
 241036,"Arathi Anointer's Wand",4,10,0,0,-1,80,0,0,0,610,4096,8704,0,0,0,-1,-1
-241044,"Argussian Crate",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+241044,"Argussian Crate",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 241093,"GM3 Plate Helm",2,0,0,0,-1,1,0,0,0,1,131072,4218880,8388608,0,0,-1,-1
 241095,"GM3 Chest",2,0,0,0,-1,1,0,0,0,1,163840,4218880,8388608,0,0,-1,-1
 241096,"GM3 Plate Chestplate",2,0,0,0,-1,1,0,0,0,1,131072,4218880,8388608,0,0,-1,-1
@@ -93882,7 +93882,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 244650,"Fort Triumph Longbow",3,3,0,0,-1,1,0,0,0,1,134254592,139264,0,65536,0,-1,-1
 244651,"Forest Ranger's Buckler",2,3,0,0,-1,1,0,0,0,1,134254592,143360,0,65536,0,-1,-1
 244652,"Prayer Beacon of the Goddess",3,3,0,0,-1,1,0,0,0,1,36864,12288,0,65536,0,-1,-1
-244655,"Gilnean Circular Rug",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+244655,"Gilnean Circular Rug",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 244679,"Murder Row Fishhook",4,11,0,0,-1,90,0,0,0,197,0,24576,0,16777216,0,-1,-1
 244680,"Morchie's Desynchronized Chime",4,3,0,0,-1,1,0,0,0,1,134254592,159744,0,65536,0,-1,-1
 244681,"Pyrewood Silver Blade",3,3,0,0,-1,1,0,0,0,1,134254592,143360,0,65536,0,-1,-1
@@ -93994,23 +93994,23 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 245342,"Evercore Binding",3,11,0,0,-1,80,0,0,0,197,0,24576,0,16777216,0,-1,-1
 245343,"Evercore Chainguards",3,11,0,0,-1,80,0,0,0,197,0,24576,0,16777216,0,-1,-1
 245344,"Evercore Gear Weight",3,11,0,0,-1,80,0,0,0,197,0,24576,0,16777216,0,-1,-1
-245434,"Orgrimmar Sconce",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
-245435,"Horde Battle Emblem",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
-245451,"Thunder Totem Brazier",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+245434,"Orgrimmar Sconce",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
+245435,"Horde Battle Emblem",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
+245451,"Thunder Totem Brazier",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 245524,"Shadowguard's Phasebound Visor",4,10,0,0,-1,60,0,0,0,60,134254592,139264,0,65536,0,-1,-1
 245525,"Opulent Phasebound Visor",4,10,0,0,-1,60,0,0,0,60,134254592,139264,0,65536,0,-1,-1
 245526,"Bloodmarked Phasebound Visor",4,11,0,0,-1,1,0,0,0,1,134254592,139264,0,65536,0,-1,-1
 245527,"Consortium's Phasebound Visor",4,10,0,0,-1,60,0,0,0,60,134254592,139264,0,65536,0,-1,-1
 245528,"Wastelander's Phasebound Visor",4,10,0,0,-1,60,0,0,0,60,134254592,139264,0,65536,0,-1,-1
 245529,"Hal'hadar's Phasebound Visor",4,10,0,0,-1,60,0,0,0,60,134254592,139264,0,65536,0,-1,-1
-245560,"Meadery Ochre Window",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+245560,"Meadery Ochre Window",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 245663,"Holy Golden Greatsword",3,6,0,0,-1,0,0,0,0,1,36864,8400896,8388608,65536,0,-1,-1
 245664,"Holy Hologem Greatsword",3,6,0,0,-1,0,0,0,0,1,36864,8400896,8388608,65536,0,-1,-1
 245667,"Warglaive of the Audacious Hunter",3,10,0,0,-1,1,0,0,0,1,134254592,143360,0,65536,0,-1,-1
 245669,"P.O.S.T. Master's Prototype Parcel and Postage Presser",3,10,0,0,-1,1,0,0,0,1,36864,12288,0,65536,0,-1,-1
 245671,"Phaseblade of the Void Marches",3,10,0,0,-1,1,0,0,0,1,134250496,143360,0,65536,0,-1,-1
 245673,"Bladed Rifle of Unfettered Momentum",3,10,0,0,-1,1,0,0,0,1,32768,12288,0,65536,0,-1,-1
-245681,"Tidesage's Fireplace",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+245681,"Tidesage's Fireplace",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 245707,"Shoulderpads of the Exiled Vow",2,10,0,0,-1,80,0,0,0,400,0,8192,0,0,0,-1,-1
 245708,"Epaulets of the Exiled Vow",2,10,0,0,-1,80,0,0,0,400,0,8192,0,0,0,-1,-1
 245709,"Shoulderguards of the Exiled Vow",2,10,0,0,-1,80,0,0,0,400,0,8192,0,0,0,-1,-1
@@ -94055,7 +94055,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 245868,"Thalassian Competitor's Pillar",2,11,0,0,-1,80,0,0,0,197,4096,24576,0,16777216,0,-1,-1
 245869,"Thalassian Competitor's Bow",2,11,0,0,-1,80,0,0,0,197,4096,24576,0,16777216,0,-1,-1
 245870,"Thalassian Competitor's Lamp",2,11,0,0,-1,80,0,0,0,197,4096,24576,0,16777216,0,-1,-1
-245938,"Overgrown Arathi Trellis",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+245938,"Overgrown Arathi Trellis",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 245947,"Barrel Helm",2,-3,0,0,-1,1,0,0,0,1,134320128,155648,0,65536,0,-1,-1
 245948,"Bronzebeard's Portable Forge",3,-3,0,0,-1,10,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 245949,"The Speaker's Portable Forge",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
@@ -94142,8 +94142,8 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 246299,"Blade of Lost Hope",3,10,0,0,-1,1,0,0,0,1,134250496,143360,0,65536,0,-1,-1
 246319,"Festering Scythe",4,6,0,0,-1,45,0,0,0,50,134250496,139264,8388608,65536,0,-1,-1
 246344,"Cursed Stone Idol",3,10,0,0,-1,68,0,0,0,600,528448,8192,0,0,0,-1,-1
-246421,"Stolen Ironforge Seat",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
-246429,"Dark Iron Chandelier",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+246421,"Stolen Ironforge Seat",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
+246429,"Dark Iron Chandelier",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 246462,"Draconic Polearm",2,0,0,0,-1,0,0,0,0,5,0,8192,0,0,0,-1,-1
 246514,"Super Elegant Artisan's Tailoring Robe",4,11,0,0,-1,78,2918,1,0,132,65536,24576,0,16777216,8,-1,-1
 246515,"Super Elegant Artisan's Herbalism Hat",4,11,0,0,-1,78,2912,1,0,132,65536,24576,0,16777216,8,-1,-1
@@ -94225,7 +94225,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 246799,"The Speaker's Mighty Crossbow",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 246800,"Wildhammer's Mighty Crossbow",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 246801,"Dark Iron's Mighty Crossbow",3,-3,0,0,-1,1,0,0,0,1,32768,12288,8388608,65536,0,-1,-1
-246846,"Tome of Pandaren Wisdom",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+246846,"Tome of Pandaren Wisdom",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 246865,"Tome of Reliquary Insights",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
 246892,"Void's Binding Wraps",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 246893,"Void's Binding Briefs",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -94701,7 +94701,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 247903,"The Horseman's Chilling Treads",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 247904,"The Horseman's Chilling Grips",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 247905,"The Horseman's Chilling Cloak",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-247913,"Ornate Suramar Table",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+247913,"Ornate Suramar Table",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 247964,"The Horseman's Ghoulish Helm",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 247965,"The Horseman's Ghoulish Mantle",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 247966,"The Horseman's Ghoulish Breastplate",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -94820,7 +94820,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 248324,"Dark Iron's Ceremonial Legguards",3,-3,0,0,-1,1,0,0,0,1,134254592,155648,8388608,65536,0,-1,-1
 248325,"Dark Iron's Ceremonial Gauntlets",3,-3,0,0,-1,1,0,0,0,1,134254592,155648,8388608,65536,0,-1,-1
 248326,"Dark Iron's Ceremonial Cloak",3,-3,0,0,-1,1,0,0,0,1,134254592,155648,8388608,65536,0,-1,-1
-248332,"Stormwind Footlocker",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+248332,"Stormwind Footlocker",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 248340,"Astral Gladiator's Focus",4,10,0,0,-1,80,0,0,0,584,4096,8192,0,0,0,-1,-1
 248341,"Astral Gladiator's Mace",4,10,0,0,-1,80,0,0,0,584,4096,8192,0,0,0,-1,-1
 248343,"Astral Gladiator's Dagger",4,10,0,0,-1,80,0,0,0,1,134254592,139264,0,65536,0,-1,-1
@@ -95735,7 +95735,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 251310,"Traveler's Cloak",2,0,0,0,-1,1,0,0,0,1,131072,4218880,8388608,0,4,-1,-1
 251311,"Traveler's Shirt",2,0,0,0,-1,1,0,0,0,1,131072,4218880,8388608,0,4,-1,-1
 251312,"Traveler's Tabard",2,0,0,0,-1,1,0,0,0,1,131072,4218880,8388608,0,4,-1,-1
-251331,"Draenic Ottoman",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+251331,"Draenic Ottoman",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 251514,"Shield of Unending Sorrow",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 251515,"Shield of Unending Grief",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 251516,"Shield of Unending Pain",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
@@ -95972,7 +95972,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 253228,"Felscorned Shalla'tor",4,6,0,0,-1,1,0,0,0,1,32768,24576,8388608,65536,0,-1,-1
 253229,"Felscorned Ellemayne",4,6,0,0,-1,1,0,0,0,1,32768,24576,8388608,65536,0,-1,-1
 253230,"Felscorned Shalamayne",4,6,0,0,-1,1,0,0,0,1,32768,24576,8388608,65536,0,-1,-1
-253242,"Horde Warlord's Throne",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+253242,"Horde Warlord's Throne",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 253274,"Crusader's Emerald Greatmace",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 253275,"Crusader's Amethyst Greatmace",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 253276,"Crusader's Citrine Greatmace",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
@@ -96047,7 +96047,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 253384,"Duskwatch Manablade's Mantle",2,6,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 253388,"Tyrannus's Runeblade",6,6,0,0,32,10,0,0,0,13,4292640,16789504,8388608,524288,0,-1,-1
 253402,"Scorching Polearm",4,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
-253451,"Veilroot Fountain",2,-3,0,0,-1,1,0,0,0,1,134221888,139264,0,0,0,-1,-1
+253451,"Veilroot Fountain",2,-3,0,0,-1,1,0,0,0,1,134221888,139392,0,0,0,-1,-1
 253520,"Enclave Aspirant's Hatchet",3,6,0,0,-1,45,0,0,0,50,0,12288,8454144,32,0,-1,-1
 253548,"Legionforged Mo'arg Sword",3,6,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 253549,"Ebonsteel Mo'arg Sword",3,6,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
@@ -96539,7 +96539,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 255637,"Galactic Gladiator's Battlestaff",4,11,0,0,-1,90,0,0,0,197,4096,8192,0,0,0,-1,-1
 255638,"Galactic Gladiator's Focus",4,11,0,0,-1,90,0,0,0,197,4096,8192,0,0,0,-1,-1
 255639,"Galactic Gladiator's Mace",4,11,0,0,-1,90,0,0,0,197,4096,8192,0,0,0,-1,-1
-255672,"Gnomish Tesla Tower",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+255672,"Gnomish Tesla Tower",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 255680,"Forgotten Talon",0,11,0,0,-1,1,0,0,0,1,0,8192,0,0,0,-1,-1
 255879,"Galactic Legend's Pennant",4,11,0,0,-1,90,0,0,0,1,32768,24576,8388608,65536,0,-1,-1
 255882,"Galactic Warmonger's Garb",4,11,0,0,-1,90,0,0,0,197,4096,8192,0,0,0,-1,-1
@@ -96672,7 +96672,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 256358,"Elysian Pathfinder's Visor",3,8,0,0,-1,1,0,0,0,164,36864,12288,0,0,0,-1,-1
 256359,"Cowl of the Forsworn Seer",3,8,0,0,-1,1,0,0,0,164,36864,12288,0,0,0,-1,-1
 256360,"Mask of Harmonized Spirit",3,8,0,0,-1,1,0,0,0,164,36864,12288,0,0,0,-1,-1
-256428,"Valdrakken Hanging Lamp",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+256428,"Valdrakken Hanging Lamp",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 256613,"Cloak of the Hara'ti Elder",3,11,0,0,-1,1,0,0,0,1,134254592,143360,0,65536,0,-1,-1
 256614,"Shoulderguards of the Hara'ti Elder",3,11,0,0,-1,1,0,0,0,1,134254592,143360,0,65536,0,-1,-1
 256615,"Tabard of the Hara'ti Elder",3,11,0,0,-1,1,0,0,0,1,134254592,143360,0,65536,0,-1,-1
@@ -96682,8 +96682,8 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 256652,"Pattern: World Tender's Trunkplate",4,11,0,0,-1,1,2915,50,0,1,4160,24576,0,16384,0,-1,-1
 256653,"Pattern: Ranger-General's Grips",4,11,0,0,-1,1,2915,50,0,1,4160,24576,0,16384,0,-1,-1
 256656,"Pattern: World Tender's Barkclasp",4,11,0,0,-1,1,2915,50,0,1,4160,24576,0,16384,0,-1,-1
-256682,"Magistrix's Garden Fountain",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
-256683,"Silvermoon Training Dummy",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+256682,"Magistrix's Garden Fountain",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
+256683,"Silvermoon Training Dummy",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 256715,"Design: Thalassian Phoenix Torque",3,11,0,0,-1,1,2914,50,0,1,64,24576,0,0,0,-1,-1
 256716,"Design: Prismatic Focusing Iris",3,11,0,0,-1,1,2914,50,0,1,64,24576,0,0,0,-1,-1
 256721,"Design: Voidstone Shielding Array",3,11,0,0,-1,1,2914,50,0,1,64,24576,0,0,0,-1,-1
@@ -96974,8 +96974,8 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 258009,"Hara'ti Rootdancer's Boots",3,11,0,0,-1,1,0,0,0,1,134254592,139264,0,65536,0,-1,-1
 258022,"Skilled Preyseeker's Plumed Helm",3,11,0,0,-1,1,0,0,0,1,134254592,139264,0,65536,0,-1,-1
 258023,"Skilled Preyseeker's Knapsack",3,11,0,0,-1,1,0,0,0,1,134254592,143360,0,65536,0,-1,-1
-258024,"Skilled Preyseeker's Shoulder-spikes",3,11,0,0,-1,1,0,0,0,1,134254592,139264,0,65536,0,-1,-1
-258026,"Famed Preyseeker's Shoulder-spikes",3,11,0,0,-1,1,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+258024,"Skilled Preyseeker's Shoulder-Spikes",3,11,0,0,-1,1,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+258026,"Famed Preyseeker's Shoulder-Spikes",3,11,0,0,-1,1,0,0,0,1,134254592,139264,0,65536,0,-1,-1
 258027,"Vaunted Preyhunter's Shoulder-Spikes",3,11,0,0,-1,1,0,0,0,1,134254592,143360,0,65536,0,-1,-1
 258028,"Famed Preyseeker's Plumed Helm",3,11,0,0,-1,1,0,0,0,1,134254592,139264,0,65536,0,-1,-1
 258029,"Vaunted Preyhunter's Plumed Helm",3,11,0,0,-1,1,0,0,0,1,134254592,143360,0,65536,0,-1,-1
@@ -97013,7 +97013,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 258260,"Vengeful Gloves of the Crusader",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 258261,"Vengeful Cloak of the Crusader",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 258263,"Vengeful Chestplate of the Crusader",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-258268,"Waxmaster's Candle Rack",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+258268,"Waxmaster's Candle Rack",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 258308,"Pious Cowl of the Crusader",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 258309,"Pious Mantle of the Crusader",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 258310,"Pious Robe of the Crusader",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -97132,7 +97132,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 258721,"Elaborate Lavender Mageweave Belt",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 258722,"Elaborate Ruby Mageweave Belt",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 258723,"Elaborate Golden Mageweave Belt",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-258744,"Skyreach Circular Table",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+258744,"Skyreach Circular Table",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 258776,"South Guard's Silver Facemask",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 258777,"South Guard's Silver Mantle",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 258778,"South Guard's Silver Cinch",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -97406,7 +97406,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 260231,"Lucent Hawkstrider",4,11,0,0,-1,10,0,0,33388,10,32768,8192,0,16384,0,-1,-1
 260235,"Umbral Plume",4,11,0,0,-1,90,0,0,0,197,0,8192,0,0,0,-1,-1
 260312,"Defiant Defender's Drape",3,11,0,0,-1,78,0,0,0,108,0,8192,0,0,0,-1,-1
-260359,"Valdrakken Bookcase",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+260359,"Valdrakken Bookcase",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 260370,"Visage of Unseen Truths",4,11,0,0,-1,90,0,0,0,197,0,8192,0,0,0,-1,-1
 260371,"Infernal Greatlock Girdle",4,11,0,0,-1,90,0,0,0,197,0,8192,0,0,0,-1,-1
 260372,"Nullstrider's Boots",4,11,0,0,-1,90,0,0,0,197,0,8192,0,0,0,-1,-1
@@ -97748,9 +97748,9 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 262990,"Sin'dorei Arcane Manuscript",3,11,0,0,-1,1,0,0,0,1,134320128,139264,0,65536,0,-1,-1
 262991,"Two Thousand and Two Nights",3,11,0,0,-1,1,0,0,0,1,134320128,139264,0,65536,0,-1,-1
 262992,"Myth Maker's Brush",4,11,0,0,-1,1,0,0,0,1,134316032,139264,0,65544,0,-1,-1
-263009,"Valeera's Wicked Knife",4,11,0,0,-1,1,0,0,0,1,98304,8192,8388608,65536,0,-1,-1
+263009,"Valeera's Wicked Knife",4,11,0,0,-1,1,0,0,0,1,102400,8192,8388608,65536,0,-1,-1
 263193,"Trollhunter's Bands",3,11,0,0,-1,78,0,0,0,108,0,8192,0,0,0,-1,-1
-263230,"Magister's Bookshelf",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+263230,"Magister's Bookshelf",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 263238,"Illicit Long Table",2,-3,0,0,-1,1,0,0,0,1,134221888,139392,0,0,0,-1,-1
 263262,"Shadowflame Vest",4,9,0,0,-1,1,0,0,0,1,134250496,139264,1024,65536,0,-1,-1
 263263,"Shadowflame Kilt",4,9,0,0,-1,1,0,0,0,1,134250496,139264,1024,65536,0,-1,-1
@@ -98144,9 +98144,9 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 264326,"Pauldrons of the Stormarion Defender",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
 264327,"Spaulders of the Stormarion Defender",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
 264328,"Shoulderpads of the Stormarion Defender",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
-264332,"Amani Ritual Altar",2,-3,0,0,-1,1,0,0,0,1,134221888,139264,0,0,0,-1,-1
-264336,"Voidlight Brazier",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
-264338,"Domanaar Control Console",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+264332,"Amani Ritual Altar",2,-3,0,0,-1,1,0,0,0,1,134221888,139392,0,0,0,-1,-1
+264336,"Voidlight Brazier",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
+264338,"Domanaar Control Console",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 264367,"Mycomancer's Hearthspore",3,11,0,0,-1,0,0,0,0,1,32832,8192,32768,0,0,-1,-1
 264403,"Repurposed Farstrider Slippers",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
 264404,"Repurposed Farstrider Boots",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
@@ -98326,7 +98326,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 264665,"Defiant Loa Platebody",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
 264672,"Cosmic Ritual Stone",3,11,0,0,-1,1,0,0,0,1,64,24576,32768,0,0,-1,-1
 264716,"Hexed Tomb Brazier",3,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
-264717,"Amani Warding Hex",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+264717,"Amani Warding Hex",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 264847,"Dozing Vinepouch",4,11,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
 264848,"Sunlit Vinepouch",4,11,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
 264849,"Dewy Vinepouch",3,11,0,0,-1,1,0,0,0,1,134254592,139264,0,65536,0,-1,-1
@@ -98461,7 +98461,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 266983,"Pauldrons of the Nebulous Collapsed Star",4,11,0,0,-1,1,0,0,0,1,134254592,139264,0,65536,0,-1,-1
 266984,"Shawl of the Nebulous Collapsed Star",4,11,0,0,-1,1,0,0,0,1,134254592,139264,0,65536,0,-1,-1
 267004,"Twinblade of the Devourer",3,11,0,0,-1,90,0,0,0,1,134250496,139264,0,65536,0,-1,-1
-267007,"Eye of Acherus",2,-3,0,0,-1,1,0,0,0,1,134217792,139264,0,0,0,-1,-1
+267007,"Eye of Acherus",2,-3,0,0,-1,1,0,0,0,1,134217792,139392,0,0,0,-1,-1
 267008,"Crucible Votive Rack",2,-3,0,0,-1,1,0,0,0,1,134217792,139264,0,0,0,-1,-1
 267052,"Thalassian Alchemy Coveralls",4,11,0,0,-1,78,2906,1,0,132,65536,24576,0,16777216,8,-1,-1
 267054,"Thalassian Chef's Chapeau",4,11,0,0,-1,78,2908,1,0,132,65536,24576,0,16777216,8,-1,-1
@@ -98781,6 +98781,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 270219,"Sire's Ornate Cloak",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
 270220,"Sire's Ornate Bracers",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
 270221,"Sire's Ornate Belt",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
+270272,"Lordaeron Forever",1,11,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
 270279,"Crown of Midnight Springflowers",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 270280,"Crown of Azure Springflowers",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 270281,"Crown of Sepia Springflowers",1,-3,0,0,-1,1,0,0,0,1,134254592,139264,8388608,65536,0,-1,-1
@@ -98860,6 +98861,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 270408,"Venomous Warmonger's Sword",4,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
 270430,"Windpetal Haranir Crook",2,-3,0,0,512,10,0,0,0,16,32768,8704,8388608,0,0,1572864,0
 270433,"Dawnroot Haranir Quarterstaff",2,-3,0,0,1024,10,0,0,0,16,32768,8192,8388608,0,0,1572864,0
+270437,"Mace of the Keepers",4,11,0,0,-1,1,0,0,0,1,2048,8192,0,0,0,-1,-1
 270439,"Wildgrove Haranir Spear",2,-3,0,0,4,10,0,0,0,16,32768,8192,8388608,0,0,1572864,0
 270440,"Rootbound Haranir Handaxe",2,-3,0,0,64,10,0,0,0,16,32768,8704,8388608,0,0,1572864,0
 270441,"Thornpierce Haranir Chopper",2,-3,0,0,8,10,0,0,0,16,32768,8192,8388608,0,0,1572864,0
@@ -99465,6 +99467,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 271493,"Skulking Viper's Hidepiercers",4,11,0,0,4,90,0,0,0,219,4096,8192,0,0,0,-1,-1
 271494,"Skulking Viper's Tracks",4,11,0,0,4,90,0,0,0,219,0,8192,0,0,0,-1,-1
 271495,"Skulking Viper's Scuteplate",4,11,0,0,4,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+271577,"Duskwatch Outlaw's Headgear",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 271496,"Fearsome Greatcloak of Calamity",4,11,0,0,4096,90,0,0,0,219,0,8192,0,0,0,-1,-1
 271497,"Calamitous Echo's Scalebands",4,11,0,0,4096,90,0,0,0,219,0,8192,0,0,0,-1,-1
 271498,"Calamitous Echo's Scarred Girdle",4,11,0,0,4096,90,0,0,0,219,0,8192,0,0,0,-1,-1
@@ -99545,7 +99548,6 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 271573,"Bloodwatch Outlaw's Epaulets",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 271574,"Bloodwatch Outlaw's Cloak",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 271575,"Bloodwatch Outlaw's Gloves",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-271577,"Duskwatch Outlaw's Headgear",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 271578,"Duskwatch Outlaw's Tunic",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 271579,"Duskwatch Outlaw's Buckle",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 271580,"Duskwatch Outlaw's Trousers",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -99581,6 +99583,42 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 271689,"Bloodwatch Outlaw's Bandana",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 271690,"Duskwatch Outlaw's Hat",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 271691,"Duskwatch Outlaw's Bandana",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+271722,"Shen'dorei Magister's Belt",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271723,"Shen'dorei Magister's Boots",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271724,"Shen'dorei Magister's Cloak",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271725,"Shen'dorei Magister's Robe",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271726,"Shen'dorei Magister's Gloves",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271727,"Shen'dorei Magister's Helm",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271728,"Shen'dorei Magister's Leggings",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271729,"Shen'dorei Magister's Vest",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271730,"Shen'dorei Magister's Pauldrons",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271733,"Shen'dorei Peacekeeper's Belt",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271734,"Shen'dorei Peacekeeper's Boots",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271735,"Shen'dorei Peacekeeper's Cloak",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271736,"Shen'dorei Peacekeeper's Robe",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271737,"Shen'dorei Peacekeeper's Gloves",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271738,"Shen'dorei Peacekeeper's Helm",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271739,"Shen'dorei Peacekeeper's Leggings",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271742,"Shen'dorei Peacekeeper's Vest",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271743,"Shen'dorei Peacekeeper's Pauldrons",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271746,"Shen'dorei Skyseer's Belt",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271747,"Shen'dorei Skyseer's Boots",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271748,"Shen'dorei Skyseer's Cloak",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271749,"Shen'dorei Skyseer's Robe",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271750,"Shen'dorei Skyseer's Gloves",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271751,"Shen'dorei Skyseer's Helm",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271752,"Shen'dorei Skyseer's Leggings",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271753,"Shen'dorei Skyseer's Vest",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271754,"Shen'dorei Skyseer's Pauldrons",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271756,"Al'Aketh Zealot's Belt",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271757,"Al'Aketh Zealot's Boots",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271758,"Al'Aketh Zealot's Cloak",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271759,"Al'Aketh Zealot's Robe",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271760,"Al'Aketh Zealot's Gloves",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271761,"Al'Aketh Zealot's Helm",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271762,"Al'Aketh Zealot's Leggings",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271763,"Al'Aketh Zealot's Vest",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
+271764,"Al'Aketh Zealot's Pauldrons",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
 271874,"Venomkeeper's Horrific Cowl",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
 271875,"Gaze of the Coiled Watcher",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
 271876,"Awoken Dreadfang Cuirass",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
@@ -100136,6 +100174,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 276418,"Battle-Hardened Talasite War Maul",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 276420,"[PH] Rainbow Mace- 2h - Purple",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 276421,"Battle-Hardened Pyrestone War Maul",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
+276422,"Soulfire Pegasus",4,11,0,0,-1,0,0,0,33388,10,0,8192,0,16384,0,-1,-1
 276531,"Cursebreaker's Vambraces",4,11,0,0,-1,90,0,0,0,285,32768,8192,0,0,0,-1,-1
 276532,"Cursebreaker's Bracers",4,11,0,0,-1,90,0,0,0,285,32768,8192,0,0,0,-1,-1
 276533,"Cursebreaker's Wristwraps",4,11,0,0,-1,90,0,0,0,285,32768,8192,0,0,0,-1,-1
@@ -100143,7 +100182,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 276571,"Greathelm of Nalorakk's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
 276572,"Helm of Akil'zon's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
 276573,"Cowl of Halazzi's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
-276574,"Headdress of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
+276574,"Headdress of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
 276575,"Shoulderplates of Nalorakk's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
 276576,"Breastplate of Nalorakk's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
 276577,"Greatcloak of Nalorakk's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
@@ -100168,14 +100207,14 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 276596,"Belt of Halazzi's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
 276597,"Breeches of Halazzi's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
 276598,"Anklewraps of Halazzi's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
-276599,"Epaulets of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
-276600,"Vestments of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
-276601,"Cloak of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
-276602,"Bracelets of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
-276603,"Handwraps of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
-276604,"Sash of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
-276605,"Pantaloons of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
-276606,"Footwraps of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
+276599,"Epaulets of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+276600,"Vestments of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+276601,"Cloak of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+276602,"Bracelets of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+276603,"Handwraps of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+276604,"Sash of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+276605,"Pantaloons of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+276606,"Footwraps of Jan'alai's Chosen",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
 276641,"Corroded Cursebreaker's Vambraces",4,11,0,0,-1,90,0,0,0,272,32768,8192,0,0,0,-1,-1
 276642,"Corroded Cursebreaker's Bracers",4,11,0,0,-1,90,0,0,0,272,32768,8192,0,0,0,-1,-1
 276643,"Corroded Cursebreaker's Wristwraps",4,11,0,0,-1,90,0,0,0,272,32768,8192,0,0,0,-1,-1
@@ -100227,6 +100266,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 277312,"Venomous Gladiator's Axe",4,11,0,0,-1,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
 277326,"Axe of the Amani",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
 277327,"Mantle of Nalorakk",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
+277524,"Reins of the Radiant Core Drake",4,11,0,0,-1,0,0,0,33388,10,0,8192,0,16384,0,-1,-1
 277764,"Venom-Cursed Bear's Battle Bands",2,11,0,0,-1,90,0,0,0,279,0,8192,0,0,0,-1,-1
 277765,"Venom-Cursed Bear's Warbelt",2,11,0,0,-1,90,0,0,0,279,0,8192,0,0,0,-1,-1
 277766,"Venom-Cursed Bear's Pauldrons",2,11,0,0,-1,90,0,0,0,279,0,8192,0,0,0,-1,-1
@@ -100297,7 +100337,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 278113,"DNT Ula'tek Pole Dummy D",4,11,0,0,-1,80,0,0,0,1,32768,24576,0,65536,0,-1,-1
 278114,"DNT Ula'tek Pole Dummy E",4,11,0,0,-1,80,0,0,0,1,32768,24576,0,65536,0,-1,-1
 278115,"DNT Ula'tek Pole Dummy F",4,11,0,0,-1,80,0,0,0,1,32768,24576,0,65536,0,-1,-1
-278245,"Royal Attendant's Coffin",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+278245,"Royal Attendant's Coffin",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 278577,"Ravenholdt Assassin's Tunic",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 278578,"Ravenholdt Assassin's Mask",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 278579,"Ravenholdt Assassin's Spaulder",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -100327,6 +100367,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 278603,"Moonlit Assassin's Leggings",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 278604,"Moonlit Assassin's Boots",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 278683,"Dryad Polearm",3,-3,0,0,-1,1,0,0,0,1,134217728,143360,0,589824,0,-1,-1
+278684,"Voyager's Rucksack",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 278776,"Brown Mogu Mask",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 278777,"Blue Mogu Mask",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 278778,"Green Mogu Mask",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -100395,7 +100436,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 278910,"Yl'mul's Waterlogged Wrap",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
 278911,"Shipwrecked Shroud",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
 278912,"Gral-Blessed Greatcloak",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
-278982,"Hatchery of Hissing Eggs",2,-3,0,0,-1,1,0,0,0,1,134287424,139264,0,0,0,-1,-1
+278982,"Hatchery of Hissing Eggs",2,-3,0,0,-1,1,0,0,0,1,134287424,139392,0,0,0,-1,-1
 278993,"Lil' Armegeddon's Play-More",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 278994,"Big Green Armageddon",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 279001,"Big Dark Armageddon",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -100475,6 +100516,15 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 279163,"Autumnal Witchwick Flowing Jack Hat",4,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 279164,"Blushing Witchwick Jack Hat",4,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 279165,"Blushing Witchwick Flowing Jack Hat",4,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
+279173,"Veteran Adventurer's Chestpiece",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+279174,"Veteran Adventurer's Belt",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+279175,"Veteran Adventurer's Legguards",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+279176,"Veteran Adventurer's Boots",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+279177,"Veteran Adventurer's Bracer",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+279178,"Veteran Adventurer's Gloves",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+279179,"Veteran Adventurer's Cloak",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+279180,"Veteran Adventurer's Hood",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+279181,"Veteran Adventurer's Shoulderpads",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 279209,"Plainsrunner's Sun Tunic",3,-3,0,0,-1,1,0,0,0,1,102400,8192,0,0,0,-1,-1
 279211,"Pillar of the Fanged Altar",2,-3,0,0,-1,1,0,0,0,1,134283328,139264,0,0,0,-1,-1
 279217,"Venom-Cursed Dragonhawk's Shroud",2,11,0,0,-1,90,0,0,0,279,0,8192,0,0,0,-1,-1
@@ -100559,8 +100609,11 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 280300,"Phalanx Spear",4,11,0,0,-1,1,0,0,0,1,134217728,143360,0,589824,0,-1,-1
 280301,"Phalanx Shield",4,11,0,0,-1,1,0,0,0,1,134217728,143360,0,589824,0,-1,-1
 280305,"Soulcoil Remnant",3,11,0,0,-1,1,0,0,0,1,163904,8192,0,0,0,-1,-1
+280314,"Silver Hand Pauldron",4,-3,0,0,-1,1,0,0,0,1,0,8192,0,0,0,-1,-1
 280333,"Pirate's Eyepatch",2,-3,0,0,-1,1,0,0,0,1,134250496,155648,0,65536,0,-1,-1
+280545,"Shen'dorei Tabard",1,11,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
 280617,"Lightbearer's Shield Fragment",4,11,0,0,-1,90,0,0,0,219,1572864,8192,0,0,0,-1,-1
+280623,"Veteran Adventurer's Rucksack",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 280689,"Big Mon's Big Spear",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
 280690,"Bow of the Snapper",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
 280691,"Dagger of the Slithering Ritual",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
@@ -100619,6 +100672,27 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 281093,"Witch Hunter's Ivory Kilt",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 281094,"Witch Hunter's Ivory Striders",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 281095,"Witch Hunter's Ivory Drape",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+281113,"Preystalker's Polished Cloak",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281114,"Preystalker's Refined Shawl",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281116,"Preystalker's Rugged Stole",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281118,"Preystalker's Sleek Capelet",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281119,"Preystalker's Cudgel",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281120,"Preystalker's Falchion",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281121,"Preystalker's Hammer",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281122,"Preystalker's Hatchet",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281123,"Preystalker's Kukri",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281124,"Preystalker's Lantern",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281125,"Preystalker's Longbow",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281126,"Preystalker's Longsword",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281127,"Preystalker's Ritual Blade",2,11,0,0,-1,80,0,0,0,100,0,8704,0,0,0,-1,-1
+281128,"Preystalker's Scepter",2,11,0,0,-1,80,0,0,0,100,0,8704,0,0,0,-1,-1
+281129,"Preystalker's Scimitar",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281130,"Preystalker's Shiv",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281131,"Preystalker's Spear",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281132,"Preystalker's Spire",2,11,0,0,-1,80,0,0,0,100,0,8704,0,0,0,-1,-1
+281133,"Preystalker's Staff",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281134,"Preystalker's Tower Shield",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+281135,"Preystalker's Warglaive",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
 281169,"Executive Chef's Jacket",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 281170,"Executive Chef's Hat",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 281171,"Executive Chef's Gloves",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -100678,6 +100752,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 281368,"Witch Hunter's Forest Pants",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 281369,"Witch Hunter's Sanguine Pants",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 281370,"Witch Hunter's Ivory Pants",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+281403,"Titan Thunderbow",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,589824,0,-1,-1
 281487,"Cursed Wood-Haunt's Bleached Mask",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 281488,"Cursed Wood-Haunt's Bloody Mask",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 281489,"Cursed Wood-Haunt's Mossy Mask",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -100704,6 +100779,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 281514,"Traveler's Dusk Cowl",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 281515,"Traveler's Oaken Cowl",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 281516,"Traveler's Ivory Cowl",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+281524,"TitanForgemaste's Hammer",3,11,0,0,-1,60,0,0,0,350,0,8192,0,0,0,-1,-1
 281566,"Amani Warrior's Cleaver",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
 281567,"Profane Ritual Staff",3,-3,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
 281568,"Vul'zahn's Smuggled Spear",3,-3,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
@@ -100711,6 +100787,149 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 281570,"Amani Incense Stick",3,-3,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
 281571,"Focus of Fangs",3,-3,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
 281615,"Shadeweaver's Hearthstone",3,11,0,0,-1,0,0,0,0,1,32832,8192,32768,0,0,-1,-1
+281643,"Foreman's Shiny Bucket",3,11,0,0,-1,90,0,0,0,219,524352,8192,0,0,0,-1,-1
+281647,"Flickering Azerite Corestone",3,11,0,0,-1,90,0,0,0,219,524288,8192,0,0,0,-1,-1
+281654,"Extermination Authorization",3,11,0,0,-1,90,0,0,0,219,524288,8192,0,0,0,-1,-1
+281656,"Visored Helm of Decimation",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281658,"Extirpator's Ruinous Greatspear",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281752,"Slaughterfiend's Bloodied Banner",4,11,0,0,1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281753,"Slaughterfiend's Cruel Shackles",4,11,0,0,1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281754,"Slaughterfiend's Stained Greatbelt",4,11,0,0,1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281755,"Slaughterfiend's Ichorous Mantleblades",4,11,0,0,1,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281756,"Slaughterfiend's Crimson Tasses",4,11,0,0,1,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281757,"Slaughterfiend's Dripping Contingency",4,11,0,0,1,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281758,"Slaughterfiend's Gorespattered Grips",4,11,0,0,1,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281759,"Slaughterfiend's Skullcrushers",4,11,0,0,1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281760,"Slaughterfiend's Grim Rancorplate",4,11,0,0,1,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281761,"Wrathful Judicator's Chaincloak",4,11,0,0,2,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281762,"Wrathful Judicator's Blessed Wristguards",4,11,0,0,2,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281763,"Wrathful Judicator's Girdle",4,11,0,0,2,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281764,"Wrathful Judicator's Radiant Justice",4,11,0,0,2,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281765,"Wrathful Judicator's Talisman Greaves",4,11,0,0,2,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281766,"Wrathful Judicator's Enshrouded Casque",4,11,0,0,2,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281767,"Wrathful Judicator's Righteous Might",4,11,0,0,2,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281768,"Wrathful Judicator's Consecrated Sabatons",4,11,0,0,2,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281769,"Wrathful Judicator's Anointed Battleplate",4,11,0,0,2,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281770,"Plaguefiend's Dread Wings",4,11,0,0,32,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281771,"Plaguefiend's Poxmarked Wristguards",4,11,0,0,32,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281772,"Plaguefiend's Emblazoned Waistplate",4,11,0,0,32,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281773,"Plaguefiend's Pestilent Nests",4,11,0,0,32,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281774,"Plaguefiend's Blighted Pillars",4,11,0,0,32,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281775,"Plaguefiend's Piercing Horns",4,11,0,0,32,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281776,"Plaguefiend's Defiling Grasps",4,11,0,0,32,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281777,"Plaguefiend's Putrid Stompers",4,11,0,0,32,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281778,"Plaguefiend's Vitiated Carapace",4,11,0,0,32,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281779,"Cloak of the Radiant Song",4,11,0,0,64,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281780,"Manacles of the Radiant Song",4,11,0,0,64,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281781,"Girdle of the Radiant Song",4,11,0,0,64,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281782,"Overflowing Mantle of the Radiant Song",4,11,0,0,64,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281783,"Obsidian Legguards of the Radiant Song",4,11,0,0,64,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281784,"Locus of the Radiant Song",4,11,0,0,64,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281785,"Terraformers of the Radiant Song",4,11,0,0,64,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281786,"Earthshakers of the Radiant Song",4,11,0,0,64,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281787,"World Pillar of the Radiant Song",4,11,0,0,64,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281788,"Drape of the Lightless Tracker",4,11,0,0,4,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281789,"Deflectors of the Lightless Tracker",4,11,0,0,4,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281790,"Cinch of the Lightless Tracker",4,11,0,0,4,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281791,"Ensnaring Orbits of the Lightless Tracker",4,11,0,0,4,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281792,"Wargreaves of the Lightless Tracker",4,11,0,0,4,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281793,"Crown of the Lightless Tracker",4,11,0,0,4,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281794,"Crushing Grips of the Lightless Tracker",4,11,0,0,4,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281795,"Riftrunners of the Lightless Tracker",4,11,0,0,4,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281796,"Hauberk of the Lightless Tracker",4,11,0,0,4,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281797,"Dread Aspect's Emblazoned Wings",4,11,0,0,4096,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281798,"Dread Aspect's Vambraces",4,11,0,0,4096,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281799,"Dread Aspect's Fearforged Belt",4,11,0,0,4096,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281800,"Dread Aspect's Essence Binders",4,11,0,0,4096,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281801,"Dread Aspect's Mountainous Legplates",4,11,0,0,4096,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281802,"Dread Aspect's Echoing Roar",4,11,0,0,4096,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281803,"Dread Aspect's Sundering Claws",4,11,0,0,4096,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281804,"Dread Aspect's Ruinous Wake",4,11,0,0,4096,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281805,"Dread Aspect's Scaled Guard",4,11,0,0,4096,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281806,"Blacktalon Enforcer's Shroud",4,11,0,0,8,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281807,"Blacktalon Enforcer's Leather Bands",4,11,0,0,8,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281808,"Blacktalon Enforcer's Cincture",4,11,0,0,8,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281809,"Blacktalon Enforcer's Serrated Pauldrons",4,11,0,0,8,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281810,"Blacktalon Enforcer's Embroidered Leggings",4,11,0,0,8,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281811,"Blacktalon Enforcer's Grim Veil",4,11,0,0,8,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281812,"Blacktalon Enforcer's Lifetakers",4,11,0,0,8,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281813,"Blacktalon Enforcer's Bladed Tabi",4,11,0,0,8,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281814,"Blacktalon Enforcer's Skulking Vest",4,11,0,0,8,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281815,"Ringwoven Mantle of the Ox's Chosen",4,11,0,0,512,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281816,"Iron Guards of the Ox's Chosen",4,11,0,0,512,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281817,"Resilient Sash of the Ox's Chosen",4,11,0,0,512,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281818,"Thundering Shoulderguards of the Ox's Chosen",4,11,0,0,512,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281819,"Unbreakable Charge of the Ox's Chosen",4,11,0,0,512,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281820,"Goring Mask of the Ox's Chosen",4,11,0,0,512,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281821,"Bladebreakers of the Ox's Chosen",4,11,0,0,512,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281822,"Hooves of the Ox's Chosen",4,11,0,0,512,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281823,"Toughened Hide of the Ox's Chosen",4,11,0,0,512,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281824,"Plumed Shade of Elune's Chosen",4,11,0,0,1024,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281825,"Lush Bindings of Elune's Chosen",4,11,0,0,1024,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281826,"Sigil of Elune's Chosen",4,11,0,0,1024,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281827,"Moonglow of Elune's Chosen",4,11,0,0,1024,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281828,"Sylvan Leggings of Elune's Chosen",4,11,0,0,1024,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281829,"Radiant Horns of Elune's Chosen",4,11,0,0,1024,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281830,"Lunar Grasps of Elune's Chosen",4,11,0,0,1024,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281831,"Gladewalkers of Elune's Chosen",4,11,0,0,1024,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281832,"Verdant Robes of Elune's Chosen",4,11,0,0,1024,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281833,"Shivarra's Flowing Shawl",4,11,0,0,2048,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281834,"Shivarra's Parrying Bracers",4,11,0,0,2048,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281835,"Shivarra's Shifting Sash",4,11,0,0,2048,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281836,"Shivarra's Bladed Amice",4,11,0,0,2048,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281837,"Shivarra's Lithe Sarong",4,11,0,0,2048,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281838,"Shivarra's Unerring Vision",4,11,0,0,2048,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281839,"Shivarra's Exacting Strikes",4,11,0,0,2048,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281840,"Shivarra's Elegant Steps",4,11,0,0,2048,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281841,"Shivarra's Battle Finery",4,11,0,0,2048,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281842,"Fel Dominator's Shadowy Embrace",4,11,0,0,256,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281843,"Fel Dominator's Armguards",4,11,0,0,256,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281844,"Fel Dominator's Chained Binding",4,11,0,0,256,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281845,"Fel Dominator's Channeling Foci",4,11,0,0,256,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281846,"Fel Dominator's Arresting Legwraps",4,11,0,0,256,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281847,"Fel Dominator's Gaze",4,11,0,0,256,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281848,"Fel Dominator's Clutches",4,11,0,0,256,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281849,"Fel Dominator's Dissent Crushers",4,11,0,0,256,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281850,"Fel Dominator's Ritual Raiment",4,11,0,0,256,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281851,"Dawn's Glorious Plumes",4,11,0,0,16,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281852,"Dawn's Wristwraps",4,11,0,0,16,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281853,"Dawn's Gleaming Sash",4,11,0,0,16,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281854,"Dawn's Seraphic Mantle",4,11,0,0,16,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281855,"Dawn's Hallowed Legguards",4,11,0,0,16,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281856,"Dawn's Winged Helm",4,11,0,0,16,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281857,"Dawn's Brilliant Conduits",4,11,0,0,16,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281858,"Dawn's Slippers",4,11,0,0,16,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281859,"Dawn's Sacral Vestments",4,11,0,0,16,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281860,"Fury's Triumphant Flight",4,11,0,0,128,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281861,"Fury's Embroidered Cuffs",4,11,0,0,128,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281862,"Fury's Impeccable Sash",4,11,0,0,128,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281863,"Fury's Vengeful Breath",4,11,0,0,128,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281864,"Fury's Plated Trousers",4,11,0,0,128,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281865,"Fury's Smoldering Hood",4,11,0,0,128,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281866,"Fury's Virtuosic Spellbinders",4,11,0,0,128,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281867,"Fury's Blazeforged Boots",4,11,0,0,128,90,0,0,0,219,0,8192,0,0,0,-1,-1
+281868,"Fury's Scalewoven Robes",4,11,0,0,128,90,0,0,0,219,4096,8192,0,0,0,-1,-1
+281870,"Aberrant Titan Curio",4,11,0,0,-1,90,0,0,0,219,0,12288,128,16386,1,-1,-1
+281871,"Orderwoven Framework",4,11,0,0,400,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281872,"Ordercured Framework",4,11,0,0,3592,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281873,"Ordercast Framework",4,11,0,0,4164,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281874,"Orderforged Framework",4,11,0,0,35,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281875,"Orderwoven Matrix",4,11,0,0,400,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281876,"Ordercured Matrix",4,11,0,0,3592,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281877,"Ordercast Matrix",4,11,0,0,4164,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281878,"Orderforged Matrix",4,11,0,0,35,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281879,"Orderwoven Configuration",4,11,0,0,400,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281880,"Ordercured Configuration",4,11,0,0,3592,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281881,"Ordercast Configuration",4,11,0,0,4164,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281882,"Orderforged Configuration",4,11,0,0,35,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281883,"Orderwoven Blueprint",4,11,0,0,400,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281884,"Ordercured Blueprint",4,11,0,0,3592,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281885,"Ordercast Blueprint",4,11,0,0,4164,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281886,"Orderforged Blueprint",4,11,0,0,35,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281887,"Orderwoven Schematic",4,11,0,0,400,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281888,"Ordercured Schematic",4,11,0,0,3592,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281889,"Ordercast Schematic",4,11,0,0,4164,90,0,0,0,219,64,8192,0,2,1,-1,-1
+281890,"Orderforged Schematic",4,11,0,0,35,90,0,0,0,219,64,8192,0,2,1,-1,-1
 282273,"Ice Walker's Frost Fetish",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 282275,"Embered Frost Fetish",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 282276,"Frost Revenant's Frost Fetish",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
@@ -100758,6 +100977,96 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 282411,"Noble's Peering Cap",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 282412,"Slayer's Ashen Cap",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 282413,"Blood-Spattered Ritual Cap",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+282432,"Slippers of Radiant Threads",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282433,"Humming Crystalwing Robes",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282434,"Radiant Batfur Wristwraps",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282435,"Clasp of Lightbound Fervor",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282436,"Crystalwoven Pantaloons",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282438,"Hood of Boundless Rage",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282439,"Cinder-Smothering Mitts",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282440,"Footwraps of the Ceaseless Eclipse",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282442,"Grand Sash of the Forge",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282445,"Amice of Unstable Energies",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282446,"Crown of the Harbinger",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282449,"Veil of the Crystal Behemoth",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282450,"Crystalline Shale Leggings",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282451,"Zealous Adherent's Waistguard",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282452,"Fur-Lined Crystal Grips",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282453,"Memory-Devouring Lamellar",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282454,"Harmonious Geodebands",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282455,"Mantle of Fading Stars",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282456,"Abyssal Phantom Treads",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282458,"Matrix Disarmer's Leggings",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282459,"Directive Denier's Clasp",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282463,"Burrowerhide Stompers",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282465,"Cinch of Reverberating Geodes",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282466,"Shimmering Umbral Wristguards",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282467,"Skulker's Shalescale Mail",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282468,"Flare Reduction Visor",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282469,"Shoulderguards of Containment",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282470,"Fateshatterer's Warboots",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282471,"Shardling Fragment Legguards",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282472,"Thrumming Mineral Gauntlets",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282473,"Girdle of Cosmic Ripples",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282474,"Shifting Spacetime Cuirass",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282477,"Madness-Tinged Sabatons",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282482,"Chestguard of the Crystal Behemoth",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282483,"Legplates of Oblivion",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282484,"Pauldrons of Potential Agonies",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282486,"Static-Proof Runebands",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282487,"Mineralized Prismatic Ceinture",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282488,"Supremely Stellar Stompers",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282489,"Warden's Titanplate Grips",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282491,"Greaves of Voidborn Spite",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282493,"Noctinaxx's Resonating Skull",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282494,"Munition-Grade Girdle",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282495,"Crystalbreaker's Treads",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282497,"Band of Scheming Whispers",4,11,0,0,-1,90,0,0,0,219,524288,8192,0,0,0,-1,-1
+282498,"Singularity Shredder's Signet",4,11,0,0,-1,90,0,0,0,219,524288,8192,0,0,0,-1,-1
+282499,"Loop of Ensnaring Shadows",4,11,0,0,-1,90,0,0,0,219,524288,8192,0,0,0,-1,-1
+282500,"Singing Crystal Torque",4,11,0,0,-1,90,0,0,0,219,64,8192,0,0,0,-1,-1
+282501,"Orderforged Cannon Chain",4,11,0,0,-1,90,0,0,0,219,64,8192,0,0,0,-1,-1
+282502,"Functional Overload Loop",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282503,"Swarmslayer's Greatcloak",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282504,"Forgewatcher's Grand Shawl",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282505,"Worldsong Emitter",4,11,0,0,-1,90,0,0,0,219,524288,8192,0,0,0,-1,-1
+282506,"Prism of the Endless Cosmos",4,11,0,0,-1,90,0,0,0,219,524352,8192,0,0,0,-1,-1
+282507,"Purified Heart of Madness",4,11,0,0,-1,90,0,0,0,219,524352,8192,0,0,0,-1,-1
+282508,"Fragment of Ephemeral Futures",4,11,0,0,-1,90,0,0,0,219,524288,8192,0,0,0,-1,-1
+282509,"Keeper's Forgebeacon",4,11,0,0,-1,90,0,0,0,219,524352,8192,0,0,0,-1,-1
+282510,"Repurposed Realmguard Canister",4,11,0,0,-1,90,0,0,0,219,524352,8192,0,0,0,-1,-1
+282511,"Prototype Pocket Forge",4,11,0,0,-1,90,0,0,0,219,524352,8192,0,0,0,-1,-1
+282512,"Enigmatic Constellation Carver",4,11,0,0,-1,90,0,0,0,219,524352,8192,0,0,0,-1,-1
+282513,"Sliver of Resonating Echoes",4,11,0,0,-1,90,0,0,0,219,524352,8192,0,0,0,-1,-1
+282514,"Harbinger's Eclipsing Onyx",4,11,0,0,-1,90,0,0,0,219,524288,8192,0,0,0,-1,-1
+282515,"Overloaded Titancore",4,11,0,0,-1,90,0,0,0,219,524288,8192,0,0,0,-1,-1
+282516,"Cosmic Communicator",4,11,0,0,-1,90,0,0,0,219,524352,8192,0,0,0,-1,-1
+282517,"Oblivion's Severed Claw",4,11,0,0,-1,90,0,0,0,219,524288,8192,0,0,0,-1,-1
+282518,"Scyphozoan Proliferator",4,11,0,0,-1,90,0,0,0,219,524288,8192,0,0,0,-1,-1
+282519,"Experimental Azerite Infuser",4,11,0,0,-1,90,0,0,0,219,524352,8192,0,0,0,-1,-1
+282520,"Worldsinger's Aegis",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282521,"Censer of Cosmic Miasma",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282522,"Penumbra, the Cosmic Reaver",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282523,"Resonating Particle Accelerator",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282524,"Umbra, the Devouring Maw",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282525,"Blade of Echoing Resonance",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282526,"Galactic Crownshard Glaive",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282527,"Fang of Lingering Horrors",4,11,0,0,-1,90,0,0,0,219,0,8704,0,0,0,-1,-1
+282528,Voidshroud,4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282529,"Spite of the Great Voidbeast",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282530,"Ulvenar, the Stellar Locus",4,11,0,0,-1,90,0,0,0,219,0,8704,0,0,0,-1,-1
+282531,"Gavel of Titanic Verdicts",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282532,"Dorinvar, Stellar Arc",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282533,"Cleaver of Unfounded Fates",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282534,"Azerite-Toothed Hatchet",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282537,"Eternity Fracturer's Scepter",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282538,"Shardbreaker's Greataxe",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282539,"Greatblade of Dark Eternities",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282540,"Orderforged Guisarme",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282541,"Archaedic Stone Bulwark",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282542,"Echoes of Midnight",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282543,"Stiletto of Ravening Shadows",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+282544,"Schism, the Disquieting Whisper",4,11,0,0,-1,90,0,0,0,219,0,8704,0,0,0,-1,-1
 282563,"Ice Walker's Bell-Scythe",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 282564,"Embered Bell-Scythe",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 282565,"Frost Revenant's Bell-Scythe",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
@@ -100772,6 +101081,385 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 282645,"Wood Haunter's Hide Piercer",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 282659,"Ghost Goggles",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 282660,"Vacpack 84-X",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+282782,"Twilight Aspirant's Shield",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282783,"Twilight Aspirant's Sigil",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282784,"Twilight Aspirant's Claymore",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282785,"Twilight Aspirant's Warblade",3,11,0,0,4,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282786,"Twilight Aspirant's Greatblade",3,11,0,0,-1,90,0,0,0,259,0,8704,0,0,0,-1,-1
+282787,"Twilight Aspirant's Stave",3,11,0,0,-1,90,0,0,0,259,0,8704,0,0,0,-1,-1
+282788,"Twilight Aspirant's Polearm",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282789,"Twilight Aspirant's Spear",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282791,"Twilight Aspirant's Warglaive",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282793,"Twilight Aspirant's Spellblade",3,11,0,0,-1,90,0,0,0,259,0,8704,0,0,0,-1,-1
+282794,"Twilight Aspirant's Sword",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282795,"Twilight Aspirant's Blade",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282796,"Twilight Aspirant's Crusher",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282797,"Twilight Aspirant's Cudgel",3,11,0,0,-1,90,0,0,0,259,0,8704,0,0,0,-1,-1
+282798,"Twilight Aspirant's Mace",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282799,"Twilight Aspirant's Dagger",3,11,0,0,-1,90,0,0,0,259,0,8704,0,0,0,-1,-1
+282800,"Twilight Aspirant's Shank",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282801,"Twilight Aspirant's Chopper",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282802,"Twilight Aspirant's Splitter",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282803,"Twilight Aspirant's Plate Armguards",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282804,"Twilight Aspirant's Plate Cuffs",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282805,"Twilight Aspirant's Plate Greatbelt",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282806,"Twilight Aspirant's Plate Girdle",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282807,"Twilight Aspirant's Plate Pauldrons",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282808,"Twilight Aspirant's Plate Shoulders",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282809,"Twilight Aspirant's Plate Wargreaves",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282810,"Twilight Aspirant's Plate Legguards",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282811,"Twilight Aspirant's Plate Headguard",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282812,"Twilight Aspirant's Plate Helm",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282813,"Twilight Aspirant's Plate Handguards",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282814,"Twilight Aspirant's Plate Gauntlets",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282815,"Twilight Aspirant's Plate Stompers",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282816,"Twilight Aspirant's Plate Warboots",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282817,"Twilight Aspirant's Plate Armor",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282818,"Twilight Aspirant's Chestplate",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282819,"Twilight Aspirant's Chain Bracer",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282820,"Twilight Aspirant's Chain Wristwraps",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282821,"Twilight Aspirant's Chain Clasp",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282822,"Twilight Aspirant's Chain Belt",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282823,"Twilight Aspirant's Chain Shoulderguards",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282824,"Twilight Aspirant's Chain Spaulders",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282825,"Twilight Aspirant's Chain Wargreaves",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282826,"Twilight Aspirant's Chain Leggings",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282827,"Twilight Aspirant's Chain Headguard",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282828,"Twilight Aspirant's Chain Helm",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282829,"Twilight Aspirant's Chain Handguards",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282830,"Twilight Aspirant's Chain Gauntlets",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282831,"Twilight Aspirant's Chain Stompers",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282832,"Twilight Aspirant's Chain Sabatons",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282833,"Twilight Aspirant's Chain Tunic",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282834,"Twilight Aspirant's Chain Vest",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282835,"Twilight Aspirant's Leather Armguards",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282836,"Twilight Aspirant's Leather Wristwraps",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282837,"Twilight Aspirant's Leather Cord",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282838,"Twilight Aspirant's Leather Belt",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282839,"Twilight Aspirant's Leather Mantle",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282840,"Twilight Aspirant's Leather Spaulders",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282841,"Twilight Aspirant's Leather Leggings",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282842,"Twilight Aspirant's Leather Breeches",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282843,"Twilight Aspirant's Leather Mask",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282844,"Twilight Aspirant's Leather Helm",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282845,"Twilight Aspirant's Leather Grips",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282846,"Twilight Aspirant's Leather Gloves",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282847,"Twilight Aspirant's Leather Footpads",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282848,"Twilight Aspirant's Leather Boots",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282849,"Twilight Aspirant's Leather Tunic",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282850,"Twilight Aspirant's Leather Vest",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282851,"Twilight Aspirant's Silk Bindings",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282852,"Twilight Aspirant's Silk Wristwraps",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282853,"Twilight Aspirant's Silk Belt",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282854,"Twilight Aspirant's Silk Cord",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282855,"Twilight Aspirant's Silk Shawl",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282856,"Twilight Aspirant's Silk Mantle",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282857,"Twilight Aspirant's Silk Legwraps",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282858,"Twilight Aspirant's Silk Leggings",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282859,"Twilight Aspirant's Silk Cover",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282860,"Twilight Aspirant's Silk Hood",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282861,"Twilight Aspirant's Silk Handwraps",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282862,"Twilight Aspirant's Silk Gloves",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282863,"Twilight Aspirant's Silk Footwraps",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282864,"Twilight Aspirant's Silk Treads",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282865,"Twilight Aspirant's Silk Shirt",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282866,"Twilight Aspirant's Silk Robe",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282873,"Twilight Aspirant's Greatcloak",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282874,"Twilight Aspirant's Cape",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282875,"Twilight Aspirant's Cloak",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282876,"Twilight Aspirant's Drape",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+282889,"Twilight Gladiator's Cloak",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282890,"Twilight Gladiator's Drape",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282891,"Twilight Gladiator's Shawl",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282892,"Twilight Gladiator's Cloak",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282893,"Twilight Gladiator's Drape",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282894,"Twilight Gladiator's Shawl",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282895,"Twilight Gladiator's Cloak",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282896,"Twilight Gladiator's Drape",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282897,"Twilight Gladiator's Shawl",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282898,"Twilight Gladiator's Cloak",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282899,"Twilight Gladiator's Drape",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282900,"Twilight Gladiator's Shawl",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282904,"Twilight Gladiator's Cloak",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282905,"Twilight Gladiator's Drape",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282906,"Twilight Gladiator's Shawl",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282907,"Twilight Gladiator's Cloak",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282908,"Twilight Gladiator's Drape",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282909,"Twilight Gladiator's Shawl",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282910,"Twilight Gladiator's Cloak",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282911,"Twilight Gladiator's Drape",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282912,"Twilight Gladiator's Shawl",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282916,"Twilight Gladiator's Cloak",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282917,"Twilight Gladiator's Drape",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282918,"Twilight Gladiator's Shawl",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282919,"Twilight Gladiator's Cloak",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282920,"Twilight Gladiator's Drape",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282921,"Twilight Gladiator's Shawl",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282922,"Twilight Gladiator's Cloak",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282923,"Twilight Gladiator's Drape",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282924,"Twilight Gladiator's Shawl",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282925,"Twilight Gladiator's Cloak",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282926,"Twilight Gladiator's Drape",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282927,"Twilight Gladiator's Shawl",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282933,"Twilight Gladiator's Cloak",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282934,"Twilight Gladiator's Drape",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282935,"Twilight Gladiator's Shawl",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282936,"Twilight Gladiator's Cloak",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282937,"Twilight Gladiator's Drape",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282938,"Twilight Gladiator's Shawl",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282939,"Twilight Gladiator's Silk Robe",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282940,"Twilight Gladiator's Silk Gown",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282941,"Twilight Gladiator's Silk Slippers",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282942,"Twilight Gladiator's Silk Treads",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282943,"Twilight Gladiator's Silk Gloves",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282944,"Twilight Gladiator's Silk Handwraps",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282945,"Twilight Gladiator's Silk Hat",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282946,"Twilight Gladiator's Silk Cap",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282947,"Twilight Gladiator's Silk Leggings",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282948,"Twilight Gladiator's Silk Trousers",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282949,"Twilight Gladiator's Silk Mantle",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282950,"Twilight Gladiator's Silk Amice",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282951,"Twilight Gladiator's Silk Cord",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282952,"Twilight Gladiator's Silk Belt",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282953,"Twilight Gladiator's Silk Wristwraps",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282954,"Twilight Gladiator's Silk Armbands",4,11,0,0,128,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282955,"Twilight Gladiator's Silk Robe",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282956,"Twilight Gladiator's Silk Vestments",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282957,"Twilight Gladiator's Silk Slippers",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282958,"Twilight Gladiator's Silk Treads",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282959,"Twilight Gladiator's Silk Gloves",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282960,"Twilight Gladiator's Silk Handwraps",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282961,"Twilight Gladiator's Silk Hood",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282962,"Twilight Gladiator's Silk Guise",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282963,"Twilight Gladiator's Silk Leggings",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282964,"Twilight Gladiator's Silk Trousers",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282965,"Twilight Gladiator's Silk Mantle",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282966,"Twilight Gladiator's Silk Amice",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282967,"Twilight Gladiator's Silk Cord",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282968,"Twilight Gladiator's Silk Belt",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282969,"Twilight Gladiator's Silk Wristwraps",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282970,"Twilight Gladiator's Silk Armbands",4,11,0,0,16,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282971,"Twilight Gladiator's Silk Raiment",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282972,"Twilight Gladiator's Silk Vestments",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282973,"Twilight Gladiator's Silk Slippers",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282974,"Twilight Gladiator's Silk Treads",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282975,"Twilight Gladiator's Silk Gloves",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282976,"Twilight Gladiator's Silk Handwraps",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282977,"Twilight Gladiator's Silk Hood",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282978,"Twilight Gladiator's Silk Guise",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282979,"Twilight Gladiator's Silk Leggings",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282980,"Twilight Gladiator's Silk Trousers",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282981,"Twilight Gladiator's Silk Mantle",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282982,"Twilight Gladiator's Silk Amice",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282983,"Twilight Gladiator's Silk Cord",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282984,"Twilight Gladiator's Silk Belt",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282985,"Twilight Gladiator's Silk Wristwraps",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282986,"Twilight Gladiator's Silk Armbands",4,11,0,0,256,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282987,"Twilight Gladiator's Leather Vest",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282988,"Twilight Gladiator's Leather Jerkin",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282989,"Twilight Gladiator's Leather Boots",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282990,"Twilight Gladiator's Leather Treads",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282991,"Twilight Gladiator's Leather Gloves",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282992,"Twilight Gladiator's Leather Grips",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282993,"Twilight Gladiator's Leather Helm",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282994,"Twilight Gladiator's Leather Mask",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283153,"Twilight Gladiator's Cudgel",4,11,0,0,-1,90,0,0,0,298,0,8704,0,0,0,-1,-1
+282995,"Twilight Gladiator's Leather Breeches",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282996,"Twilight Gladiator's Leather Legwraps",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282997,"Twilight Gladiator's Leather Spaulders",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282998,"Twilight Gladiator's Leather Shoulderpads",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+282999,"Twilight Gladiator's Leather Belt",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283000,"Twilight Gladiator's Leather Strap",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283001,"Twilight Gladiator's Leather Wristwraps",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283002,"Twilight Gladiator's Leather Wristguards",4,11,0,0,2048,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283003,"Twilight Gladiator's Leather Vest",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283004,"Twilight Gladiator's Leather Vestments",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283005,"Twilight Gladiator's Leather Boots",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283006,"Twilight Gladiator's Leather Treads",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283007,"Twilight Gladiator's Leather Gloves",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283008,"Twilight Gladiator's Leather Grips",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283009,"Twilight Gladiator's Leather Helm",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283010,"Twilight Gladiator's Leather Mask",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283011,"Twilight Gladiator's Leather Breeches",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283012,"Twilight Gladiator's Leather Legwraps",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283013,"Twilight Gladiator's Leather Spaulders",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283014,"Twilight Gladiator's Leather Shoulderpads",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283015,"Twilight Gladiator's Leather Belt",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283016,"Twilight Gladiator's Leather Strap",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283017,"Twilight Gladiator's Leather Wristwraps",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283018,"Twilight Gladiator's Leather Wristguards",4,11,0,0,1024,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283019,"Twilight Gladiator's Leather Vest",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283020,"Twilight Gladiator's Leather Jerkin",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283021,"Twilight Gladiator's Leather Boots",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283022,"Twilight Gladiator's Leather Treads",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283023,"Twilight Gladiator's Leather Gloves",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283024,"Twilight Gladiator's Leather Grips",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283025,"Twilight Gladiator's Leather Helm",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283026,"Twilight Gladiator's Leather Mask",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283027,"Twilight Gladiator's Leather Breeches",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283028,"Twilight Gladiator's Leather Legwraps",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283029,"Twilight Gladiator's Leather Spaulders",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283030,"Twilight Gladiator's Leather Shoulderpads",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283031,"Twilight Gladiator's Leather Belt",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283032,"Twilight Gladiator's Leather Strap",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283033,"Twilight Gladiator's Leather Wristwraps",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283034,"Twilight Gladiator's Leather Wristguards",4,11,0,0,512,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283035,"Twilight Gladiator's Leather Vest",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283036,"Twilight Gladiator's Leather Jerkin",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283037,"Twilight Gladiator's Leather Boots",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283038,"Twilight Gladiator's Leather Treads",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283039,"Twilight Gladiator's Leather Gloves",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283040,"Twilight Gladiator's Leather Grips",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283041,"Twilight Gladiator's Leather Helm",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283042,"Twilight Gladiator's Leather Mask",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283043,"Twilight Gladiator's Leather Breeches",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283044,"Twilight Gladiator's Leather Legwraps",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283045,"Twilight Gladiator's Leather Spaulders",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283046,"Twilight Gladiator's Leather Shoulderpads",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283047,"Twilight Gladiator's Leather Belt",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283048,"Twilight Gladiator's Leather Strap",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283049,"Twilight Gladiator's Leather Wristwraps",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283050,"Twilight Gladiator's Leather Wristguards",4,11,0,0,8,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283051,"Twilight Gladiator's Armored Scales",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283052,"Twilight Gladiator's Scaleguard",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283053,"Twilight Gladiator's Chain Sabatons",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283054,"Twilight Gladiator's Chain Boots",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283055,"Twilight Gladiator's Chain Gauntlets",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283056,"Twilight Gladiator's Chain Handguards",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283057,"Twilight Gladiator's Chain Helm",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283058,"Twilight Gladiator's Chain Faceguard",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283059,"Twilight Gladiator's Chain Leggings",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283060,"Twilight Gladiator's Chain Breeches",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283061,"Twilight Gladiator's Chain Monnion",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283062,"Twilight Gladiator's Chain Shoulderguard",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283063,"Twilight Gladiator's Chain Belt",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283064,"Twilight Gladiator's Chain Girdle",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283065,"Twilight Gladiator's Chain Wristguards",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283066,"Twilight Gladiator's Chain Bracers",4,11,0,0,4096,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283067,"Twilight Gladiator's Chain Vest",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283068,"Twilight Gladiator's Chain Tunic",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283069,"Twilight Gladiator's Chain Sabatons",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283070,"Twilight Gladiator's Chain Boots",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283071,"Twilight Gladiator's Chain Gauntlets",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283072,"Twilight Gladiator's Chain Handguards",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283073,"Twilight Gladiator's Chain Helm",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283074,"Twilight Gladiator's Chain Faceguard",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283075,"Twilight Gladiator's Chain Leggings",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283076,"Twilight Gladiator's Chain Breeches",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283077,"Twilight Gladiator's Chain Monnion",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283078,"Twilight Gladiator's Chain Shoulderguard",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283079,"Twilight Gladiator's Chain Belt",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283080,"Twilight Gladiator's Chain Girdle",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283081,"Twilight Gladiator's Chain Wristguards",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283082,"Twilight Gladiator's Chain Bracers",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283083,"Twilight Gladiator's Chain Vest",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283084,"Twilight Gladiator's Chain Tunic",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283085,"Twilight Gladiator's Chain Sabatons",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283086,"Twilight Gladiator's Chain Boots",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283087,"Twilight Gladiator's Chain Gauntlets",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283088,"Twilight Gladiator's Chain Handguards",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283089,"Twilight Gladiator's Chain Helm",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283090,"Twilight Gladiator's Chain Faceguard",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283091,"Twilight Gladiator's Chain Leggings",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283092,"Twilight Gladiator's Chain Breeches",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283093,"Twilight Gladiator's Chain Monnion",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283094,"Twilight Gladiator's Chain Shoulderguard",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283095,"Twilight Gladiator's Chain Belt",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283096,"Twilight Gladiator's Chain Girdle",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283097,"Twilight Gladiator's Chain Wristguards",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283098,"Twilight Gladiator's Chain Bracers",4,11,0,0,64,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283099,"Twilight Gladiator's Chestguard",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283100,"Twilight Gladiator's Chestplate",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283101,"Twilight Gladiator's Plate Warboots",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283102,"Twilight Gladiator's Plate Stompers",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283103,"Twilight Gladiator's Plate Gauntlets",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283104,"Twilight Gladiator's Plate Handguards",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283105,"Twilight Gladiator's Plate Helm",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283106,"Twilight Gladiator's Plate Helmet",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283107,"Twilight Gladiator's Plate Legguards",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283108,"Twilight Gladiator's Plate Wargreaves",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283109,"Twilight Gladiator's Plate Shoulders",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283110,"Twilight Gladiator's Plate Pauldrons",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283111,"Twilight Gladiator's Plate Girdle",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283112,"Twilight Gladiator's Plate Greatbelt",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283113,"Twilight Gladiator's Plate Wristguards",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283114,"Twilight Gladiator's Plate Vambraces",4,11,0,0,32,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283115,"Twilight Gladiator's Chestguard",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283116,"Twilight Gladiator's Chestplate",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283117,"Twilight Gladiator's Plate Warboots",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283118,"Twilight Gladiator's Plate Stompers",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283119,"Twilight Gladiator's Plate Gauntlets",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283120,"Twilight Gladiator's Plate Handguards",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283121,"Twilight Gladiator's Plate Helm",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283122,"Twilight Gladiator's Plate Helmet",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283123,"Twilight Gladiator's Plate Legguards",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283124,"Twilight Gladiator's Plate Tasses",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283125,"Twilight Gladiator's Plate Shoulders",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283126,"Twilight Gladiator's Plate Pauldrons",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283127,"Twilight Gladiator's Plate Girdle",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283128,"Twilight Gladiator's Plate Greatbelt",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283129,"Twilight Gladiator's Plate Wristguards",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283130,"Twilight Gladiator's Plate Vambraces",4,11,0,0,2,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283131,"Twilight Gladiator's Chestguard",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283132,"Twilight Gladiator's Chestplate",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283133,"Twilight Gladiator's Plate Warboots",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283134,"Twilight Gladiator's Plate Stompers",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283135,"Twilight Gladiator's Plate Gauntlets",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283136,"Twilight Gladiator's Plate Handguards",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283137,"Twilight Gladiator's Plate Helm",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283138,"Twilight Gladiator's Plate Helmet",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283139,"Twilight Gladiator's Plate Legguards",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283140,"Twilight Gladiator's Plate Wargreaves",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283141,"Twilight Gladiator's Plate Shoulders",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283142,"Twilight Gladiator's Plate Pauldrons",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283143,"Twilight Gladiator's Plate Girdle",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283144,"Twilight Gladiator's Plate Greatbelt",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283145,"Twilight Gladiator's Plate Wristguards",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283146,"Twilight Gladiator's Plate Vambraces",4,11,0,0,1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283147,"Twilight Gladiator's Shank",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283148,"Twilight Gladiator's Spine",4,11,0,0,-1,90,0,0,0,298,0,8704,0,0,0,-1,-1
+283151,"Twilight Gladiator's Crusher",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283152,"Twilight Gladiator's Mace",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283154,"Twilight Gladiator's Chopper",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283155,"Twilight Gladiator's Splitter",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283156,"Twilight Gladiator's Slicer",4,11,0,0,-1,90,0,0,0,298,0,8704,0,0,0,-1,-1
+283157,"Twilight Gladiator's Blade",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283158,"Twilight Gladiator's Sword",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283159,"Twilight Gladiator's Spellblade",4,11,0,0,-1,90,0,0,0,298,0,8704,0,0,0,-1,-1
+283160,"Twilight Gladiator's Edge",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283161,"Twilight Gladiator's Battleaxe",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283162,"Twilight Gladiator's Cleaver",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283163,"Twilight Gladiator's Reaper",4,11,0,0,-1,90,0,0,0,298,0,8704,0,0,0,-1,-1
+283164,"Twilight Gladiator's Bow",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283165,"Twilight Gladiator's Spitter",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283166,"Twilight Gladiator's Spear",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283167,"Twilight Gladiator's Spike",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283168,"Twilight Gladiator's Staff",4,11,0,0,-1,90,0,0,0,298,0,8704,0,0,0,-1,-1
+283169,"Twilight Gladiator's Stave",4,11,0,0,-1,90,0,0,0,298,0,8704,0,0,0,-1,-1
+283170,"Twilight Gladiator's Scepter",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283171,"Twilight Gladiator's Sigil",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283172,"Twilight Gladiator's Scaleshield",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283173,"Twilight Gladiator's Spikeshield",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283174,"Twilight Gladiator's Claymore",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283175,"Twilight Gladiator's Warblade",4,11,0,0,4,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283176,"Twilight Gladiator's Greatblade",4,11,0,0,-1,90,0,0,0,298,0,8704,0,0,0,-1,-1
+283177,"Twilight Aspirant's Slicer",3,11,0,0,-1,90,0,0,0,259,0,8704,0,0,0,-1,-1
+283181,"Twilight Gladiator's Dagger",4,11,0,0,7645,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283182,"Twilight Gladiator's Warglaive",4,11,0,0,2048,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283183,"Twilight Gladiator's Spear",4,11,0,0,1575,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283184,"Twilight Gladiator's Spire",4,11,0,0,6101,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283185,"Twilight Gladiator's Bow",4,11,0,0,13,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283186,"Twilight Gladiator's Censer",4,11,0,0,8191,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283187,"Twilight Gladiator's Aegis",4,11,0,0,67,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283188,"Twilight Gladiator's Point",4,11,0,0,7645,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283190,"Twilight Gladiator's Gun",4,11,0,0,13,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283191,"Twilight Gladiator's Greatsword",4,11,0,0,4135,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283193,"Twilight Gladiator's Shotel",4,11,0,0,7087,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283194,"Twilight Gladiator's Scythe",4,11,0,0,6101,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283195,"Twilight Gladiator's Star",4,11,0,0,5755,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283196,"Twilight Gladiator's Executioner",4,11,0,0,4199,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283197,"Twilight Gladiator's Splitter",4,11,0,0,6767,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
+283199,"Twilight Gladiator's Cutter",4,11,0,0,7087,90,0,0,0,1,134254592,139264,0,65536,0,-1,-1
 283351,"Rexxar's Fabled Chestguard",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
 283352,"Rexxar's Fabled Cloak",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
 283353,"Rexxar's Fabled Boots",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
@@ -100781,7 +101469,15 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 283357,"Rexxar's Fabled Spiked Shoulders",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
 283358,"Rexxar's Fabled Padded Shoulders",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
 283359,"Rexxar's Fabled Belt",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
+283393,"Twilight Aspirant's Gun",3,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
+283394,"Twilight Aspirant's Maul",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+283447,"Twilight Aspirant's Claws",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+283465,"Twilight Aspirant's Sledge",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+283469,"Twilight Aspirant's Greathammer",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
 283472,"Steel-Plated Cushion Boots",1,-3,0,0,-1,1,0,0,0,1,134250496,159744,8388608,65536,0,-1,-1
+283474,"Twilight Aspirant's Battlestaff",3,11,0,0,-1,90,0,0,0,259,0,8704,0,0,0,-1,-1
+283477,"Twilight Aspirant's Spikes",3,11,0,0,-1,90,0,0,0,259,0,8192,0,0,0,-1,-1
+283479,"Twilight Gladiator's Polearm",4,11,0,0,-1,90,0,0,0,298,0,8192,0,0,0,-1,-1
 283481,"Baker's Frosty Cookbook",3,-3,0,0,-1,1,0,0,0,1,134250496,143872,8388608,65536,0,-1,-1
 283483,"Baker's Mysterious Cookbook",3,-3,0,0,-1,1,0,0,0,1,134250496,143872,8388608,65536,0,-1,-1
 283484,"Baker's Fiery Cookbook",3,-3,0,0,-1,1,0,0,0,1,134250496,143872,8388608,65536,0,-1,-1
@@ -100832,6 +101528,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 284055,"Hexbinder's Spaulders",4,11,0,0,-1,1,0,0,0,1,134320128,139264,0,65536,0,-1,-1
 284056,"Spirit Effigy",4,11,0,0,-1,1,0,0,0,1,134320128,139264,0,65536,0,-1,-1
 284057,"Effigy of Corrosion",4,11,0,0,-1,1,0,0,0,1,134316032,139264,0,65536,0,-1,-1
+284155,"Forged Order Breastplate",4,11,0,0,-1,90,0,0,0,219,32768,12352,0,0,0,-1,-1
 284159,"Libram of the Matriarch",4,11,0,0,-1,0,0,0,0,1,1081408,8192,32768,0,0,-1,-1
 284180,"Loa-Touched Deltoid",4,11,0,0,-1,1,0,0,0,1,134316032,139264,0,65536,0,-1,-1
 284181,"Loa-Touched Spine",4,11,0,0,-1,1,0,0,0,1,134316032,139264,0,65536,0,-1,-1
@@ -100843,22 +101540,123 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 284235,"Baker's Morganite Tray",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 284236,"Baker's Amethyst Tray",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 284237,"Baker's Citrine Tray",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+284288,"Preystalker's Polished Brigandine",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284289,"Preystalker's Polished Greatbelt",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284290,"Preystalker's Polished Greatboots",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284291,"Preystalker's Polished Handguards",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284292,"Preystalker's Polished Helmet",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284293,"Preystalker's Polished Pauldrons",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284294,"Preystalker's Polished Tassets",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284295,"Preystalker's Polished Vambraces",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284296,"Preystalker's Refined Cord",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284297,"Preystalker's Refined Crown",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284298,"Preystalker's Refined Cuffs",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284299,"Preystalker's Refined Epaulets",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284300,"Preystalker's Refined Gloves",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284301,"Preystalker's Refined Slippers",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284302,"Preystalker's Refined Tights",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284303,"Preystalker's Refined Vestments",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284304,"Preystalker's Rugged Bindings",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284305,"Preystalker's Rugged Clasp",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284306,"Preystalker's Rugged Grips",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284307,"Preystalker's Rugged Haubergeon",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284308,"Preystalker's Rugged Legguards",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284309,"Preystalker's Rugged Plume",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284310,"Preystalker's Rugged Sabatons",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284311,"Preystalker's Rugged Shoulderguards",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284312,"Preystalker's Sleek Armlets",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284313,"Preystalker's Sleek Belt",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284314,"Preystalker's Sleek Boots",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284315,"Preystalker's Sleek Gauntlets",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284316,"Preystalker's Sleek Jerkin",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284317,"Preystalker's Sleek Mask",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284318,"Preystalker's Sleek Shoulderpads",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284319,"Preystalker's Sleek Trousers",2,11,0,0,-1,80,0,0,0,100,0,8192,0,0,0,-1,-1
+284337,"Coreminder's Resonant Stones",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+284338,"Stenvarg's Precision Annihilator",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+284339,"Construct's Razor Falchion",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+284340,"Hulking Azerite Shard",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+284341,"Gaudy Gemspire of the Deeps",3,11,0,0,-1,90,0,0,0,219,0,8704,0,0,0,-1,-1
+284342,"Cragcleaver's Facemasher",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+284343,"Forgotten Slaughtergrips",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+284344,"Crystallized Wormhide Tights",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+284345,"The Boss's Ornamented Epaulets",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+284346,"Sullk's Shining Sash",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+284347,"Gleaming Giant Stompers",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+284348,"Crystal Scholar's Gleaming Hood",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+284349,"Miner's Shuffleshoes",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+284350,"Auric Greatcloak",3,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+284351,"Band of the Broken Core",3,11,0,0,-1,90,0,0,0,219,524288,8192,0,0,0,-1,-1
+284352,"Torc of Inevitable Demise",3,11,0,0,-1,90,0,0,0,219,64,8192,0,0,0,-1,-1
+284458,"Val'denar, Hand of the Forgewatcher",4,11,0,0,-1,90,0,0,0,219,0,8704,0,0,0,-1,-1
+284590,"Kor'golar, the Celestial Earthshaper",4,11,0,0,-1,90,0,0,0,219,524288,8192,0,0,0,-1,-1
+284598,Glimmerwing,3,11,0,0,-1,1,0,0,0,1,163904,8192,0,0,0,-1,-1
+284601,"Sullk's Confiscated Chapeau",3,11,0,0,-1,1,0,0,0,1,98304,8256,0,65536,0,-1,-1
 284605,"Wardens' Pool of Judgment",2,-3,0,0,-1,1,0,0,0,1,134283328,139264,0,0,0,-1,-1
 284846,"Venomous Gladiator's Smasher",4,11,0,0,-1,90,0,0,0,298,4096,8192,0,0,0,-1,-1
+284872,"[DNT] Season Gladiator's Tabard",4,11,0,0,-1,90,0,0,0,1,36864,28672,0,0,0,-1321907123,1427461461
+284873,"[DNT] Season Gladiator's Tabard",4,11,0,0,-1,90,0,0,0,1,36864,28672,0,0,0,1309324210,-1440044374
+284874,"[DNT] Season Gladiator's Prestigious Cloak",4,11,0,0,-1,90,0,0,0,1,0,8192,8388608,0,0,1309324210,-1440044374
+284875,"[DNT] Season Gladiator's Prestigious Cloak",4,11,0,0,-1,90,0,0,0,1,0,8192,8388608,0,0,-1321907123,1427461461
 285096,"Azure Mage Hunter's Rune Circle",2,-3,0,0,-1,1,0,0,0,1,134283328,139264,0,0,0,-1,-1
+285211,"Preystalker's Tabard",3,11,0,0,-1,1,0,0,0,1,102400,8192,0,65536,0,-1,-1
 285221,"Baker's Sapphire Bulwark",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 285222,"Baker's Emerald Bulwark",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 285223,"Baker's Morganite Bulwark",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 285224,"Baker's Amethyst Bulwark",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 285225,"Baker's Citrine Bulwark",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
+285234,"Anguished Preystalker's Shoulder-Spikes",3,11,0,0,-1,1,0,0,0,1,134254592,139264,0,65536,0,-1,-1
 285333,"Frost Revenant's Reversed Pauldrons",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 285334,"Embered Reversed Pauldrons",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 285335,"Ice-Walker's Reversed Pauldrons",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 285336,"Wood Haunter's Reversed Pauldrons",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-285956,"Ice Walker's Bell-Crook",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
+285956,"Ice-Walker's Bell-Crook",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 285957,"Wood Haunter's Bell-Crook",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 285958,"Frost Revenant's Bell-Crook",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 285959,"Embered Bell-Crook",2,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
+286022,"Chaps of the Lost Edict",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286023,"Coif of the Lost Edict",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286024,"Gloves of the Lost Edict",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286025,"Jackboots of the Lost Edict",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286026,"Ringmail of the Lost Edict",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286027,"Coredweller's Belt",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286028,"Coredweller's Mantle",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286029,"Coredweller's Chausses",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286030,"Coredweller's Cover",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286031,"Coredweller's Grips",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286032,"Coredweller's Footpads",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286033,"Coredweller's Tunic",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286034,"Waistwrap of Buried Memories",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286035,"Mantle of Buried Memories",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286036,"Tights of Buried Memories",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286037,"Hood of Buried Memories",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286038,"Grips of Buried Memories",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286039,"Sandals of Buried Memories",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286040,"Frock of Buried Memories",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286045,"Unearthed Sentinel's Girdle",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286046,"Unearthed Sentinel's Mantle",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286047,"Unearthed Sentinel's Pants",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286048,"Unearthed Sentinel's Helm",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286049,"Unearthed Sentinel's Gauntlets",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286050,"Unearthed Sentinel's Kickers",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286051,"Unearthed Sentinel's Breastplate",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286052,"Ringbelt of the Lost Edict",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286053,"Mantle of the Lost Edict",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286054,"Corewarden's Bulwark",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286055,"Mantle Vault Focus",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286056,"Mantle Vault Halberd",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286057,"Mantle Vault Shooter",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286058,"Mantle Vault Crusher",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286059,"Mantle Vault Thrasher",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286060,"Mantle Vault Shortsword",2,11,0,0,-1,90,0,0,0,250,0,8704,0,0,0,-1,-1
+286061,"Mantle Vault Spellblade",2,11,0,0,-1,90,0,0,0,250,0,8704,0,0,0,-1,-1
+286062,"Mantle Vault Knife",2,11,0,0,-1,90,0,0,0,250,0,8704,0,0,0,-1,-1
+286063,"Mantle Vault Blade",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286064,"Mantle Vault Stabber",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286065,"Mantle Vault Smasher",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286066,"Mantle Vault Handaxe",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286067,"Mantle Vault Claw",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286068,"Mantle Vault Warglaive",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
 286093,"Traveler's Forest Ember Mask",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 286094,"Traveler's Sanguine Ember Mask",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 286095,"Traveler's Dusk Blood Mask",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -100906,13 +101704,309 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 286161,"Villager's Woolen Perch-Cap",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 286162,"Villager's Woolen Skirt",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 286163,"Villager's Woolen Slippers",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+286169,"Unearthed Sentinel's Wristguards",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286170,"Bracers of the Lost Edict",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286171,"Coredweller's Bands",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286172,"Bindings of Buried Memories",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286174,"Worldcore Shroud",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286181,"Mantle Vault Pillar",2,11,0,0,-1,90,0,0,0,250,0,8704,0,0,0,-1,-1
+286206,"Mantle of the Mantle",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286207,"Vaultcore Cloak",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+286330,"Flawed Worldcore Robes",4,11,0,0,-1,90,0,0,0,324,0,8192,0,0,0,-1,-1
+286331,"Flawed Worldcore Jerkin",4,11,0,0,-1,90,0,0,0,324,0,8192,0,0,0,-1,-1
+286332,"Flawed Worldcore Chainmail",4,11,0,0,-1,90,0,0,0,324,0,8192,0,0,0,-1,-1
+286333,"Flawed Worldcore Cuirass",4,11,0,0,-1,90,0,0,0,324,0,8192,0,0,0,-1,-1
+286334,"Flawless Worldcore Robes",4,11,0,0,-1,90,0,0,0,337,0,8192,0,0,0,-1,-1
+286335,"Flawless Worldcore Jerkin",4,11,0,0,-1,90,0,0,0,337,0,8192,0,0,0,-1,-1
+286336,"Flawless Worldcore Chainmail",4,11,0,0,-1,90,0,0,0,337,0,8192,0,0,0,-1,-1
+286337,"Flawless Worldcore Cuirass",4,11,0,0,-1,90,0,0,0,337,0,8192,0,0,0,-1,-1
+286418,"Massive Azerite Shard",2,-3,0,0,-1,1,0,0,0,1,134283328,139392,0,0,0,-1,-1
+286480,"Crystalline Shardwatcher's Gleamcloak",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286481,"Prismatic Gemkeeper's Shimmershroud",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286482,"Resonant Crystalwarden's Prismveil",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286485,"Faceted Prismguard's Crystal Drape",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286486,"Crystalline Shardwatcher's Raiment",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286487,"Crystalline Shardwatcher's Footpads",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286488,"Crystalline Shardwatcher's Handwraps",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286489,"Crystalline Shardwatcher's Hood",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286490,"Crystalline Shardwatcher's Legwraps",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286491,"Crystalline Shardwatcher's Shoulderguards",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286492,"Crystalline Shardwatcher's Cincture",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286493,"Crystalline Shardwatcher's Bindings",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286494,"Prismatic Gemkeeper's Jerkin",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286495,"Prismatic Gemkeeper's Treads",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286496,"Prismatic Gemkeeper's Gloves",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286497,"Prismatic Gemkeeper's Mask",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286498,"Prismatic Gemkeeper's Leggings",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286499,"Prismatic Gemkeeper's Mantle",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286500,"Prismatic Gemkeeper's Belt",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286501,"Prismatic Gemkeeper's Armlets",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286502,"Resonant Crystalwarden's Hauberk",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286503,"Resonant Crystalwarden's Trailboots",4,11,0,0,-1,78,0,0,0,206,0,8192,0,0,0,-1,-1
+286504,"Resonant Crystalwarden's Handguards",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286505,"Resonant Crystalwarden's Cassis",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286506,"Resonant Crystalwarden's Legguards",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286507,"Resonant Crystalwarden's Epaulets",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286508,"Resonant Crystalwarden's Clasp",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286509,"Resonant Crystalwarden's Bracers",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286510,"Faceted Prismguard's Warplate",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286511,"Faceted Prismguard's Warboots",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286512,"Faceted Prismguard's Gauntlets",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286513,"Faceted Prismguard's Greathelm",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286514,"Faceted Prismguard's Legplates",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286515,"Faceted Prismguard's Ramparts",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286516,"Faceted Prismguard's Waistguard",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286517,"Faceted Prismguard's Armplates",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286519,"Stone-Render's Handaxe",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286520,"Diamond Carver",4,11,0,0,-1,78,0,0,0,206,0,8192,0,0,0,-1,-1
+286522,"Gleaming Orebreaker",4,11,0,0,-1,78,0,0,0,206,4096,8712,0,0,0,-1,-1
+286523,"Evershattering Fist",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286524,"Prismbreaker's Spear",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286525,"Splintering Spire",4,11,0,0,-1,78,0,0,0,206,4096,8704,0,0,0,-1,-1
+286526,Shatteredge,4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286527,"Shining Edict",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286528,"Earthbound Gemwall",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286529,"Perfectly Cut Glaive",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286530,"Crackling Shardshooter",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286531,"Coreway Guardian's Greatmace",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286532,"Prismatic Edge",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+286564,"Builder's Lost Towel",3,11,0,0,-1,1,0,0,0,1,134316032,155648,0,65536,0,-1,-1
+286620,"Twilight Gladiator's Tabard",4,11,0,0,-1,90,0,0,0,1,36864,28672,0,0,0,-1321907123,1427461461
+286621,"Twilight Gladiator's Tabard",4,11,0,0,-1,90,0,0,0,1,36864,28672,0,0,0,1309324210,-1440044374
+286622,"Twilight Gladiator's Prestigious Cloak",4,11,0,0,-1,90,0,0,0,1,0,8192,8388608,0,0,1309324210,-1440044374
+286623,"Twilight Gladiator's Prestigious Cloak",4,11,0,0,-1,90,0,0,0,1,4096,8192,8388608,0,0,-1321907123,1427461461
+286677,"[DNT] single stat test item",4,11,0,0,-1,80,0,0,0,219,0,8192,0,0,0,-1,-1
+286679,"Azil's Earthbound Aegis",3,11,0,0,-1,32,0,0,0,37,0,8192,0,0,0,-1,-1
+286688,"Soulrender Crossbow",3,11,0,0,-1,60,0,0,0,158,4096,8192,0,0,0,-1,-1
+286689,"Band of Ripped Flesh",3,11,0,0,-1,0,0,0,0,44,524288,8192,0,0,0,-1,-1
+286690,"Gutcrusher Breastplate",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286691,"Firefused Vestments",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286692,"Burningblade Hood",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286693,"Gutcrusher Greathelm",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286694,"Reinforced Bloodsteel Pendant",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286695,"Gutcrusher Spaulders",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286696,"Blackfume Girdle",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286697,"Smokescar Chestguard",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286698,"Rockhide Bracers",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286699,"Iron Docks Bulwark",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286700,"Oshir's Bloodsoaked Hammer",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286701,"Oshir's Goremarked Helm",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286702,"Blackrock Legplates",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286703,"Skullcrusher Stompers",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286704,"Rockhide Spaulders",3,11,0,0,-1,0,0,0,0,44,0,8192,0,0,0,-1,-1
+286705,"Siegebreaker's Greatstaff",3,11,0,0,-1,0,0,0,0,44,0,8704,0,0,0,-1,-1
+286706,"Cannonmaster's Legguards",3,11,0,6,-1,0,0,0,0,44,524288,8192,0,0,0,-1,-1
+286722,"Heart-Piercing Edge",3,11,0,0,-1,0,0,0,0,59,0,8704,0,0,0,-1,-1
+287048,"Bulwark of the Last Vow",2,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+287052,"Recurve of the Lost Edict",2,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
 287058,"Wearable Winter Veil Wreath",3,-3,0,0,-1,1,0,0,0,1,134254592,159744,8388608,65536,0,-1,-1
 287097,"Alchemist's Research Kit",4,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 287098,"Witch-Scribe's Haunted Scroll",4,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
+287203,"Twilight Gladiator's Cloak",4,11,0,0,32,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287204,"Twilight Gladiator's Cloak",4,11,0,0,2048,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287205,"Twilight Gladiator's Cloak",4,11,0,0,1024,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287206,"Twilight Gladiator's Cloak",4,11,0,0,4096,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287207,"Twilight Gladiator's Cloak",4,11,0,0,4,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287208,"Twilight Gladiator's Cloak",4,11,0,0,128,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287209,"Twilight Gladiator's Cloak",4,11,0,0,512,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287210,"Twilight Gladiator's Cloak",4,11,0,0,2,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287211,"Twilight Gladiator's Cloak",4,11,0,0,16,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287212,"Twilight Gladiator's Cloak",4,11,0,0,8,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287213,"Twilight Gladiator's Cloak",4,11,0,0,64,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287214,"Twilight Gladiator's Cloak",4,11,0,0,256,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287215,"Twilight Gladiator's Cloak",4,11,0,0,1,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287216,"Twilight Gladiator's Silk Robe",4,11,0,0,128,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287217,"Twilight Gladiator's Silk Slippers",4,11,0,0,128,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287218,"Twilight Gladiator's Silk Handwraps",4,11,0,0,128,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287219,"Twilight Gladiator's Silk Cap",4,11,0,0,128,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287221,"Twilight Gladiator's Silk Leggings",4,11,0,0,128,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287222,"Twilight Gladiator's Silk Mantle",4,11,0,0,128,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287223,"Twilight Gladiator's Silk Belt",4,11,0,0,128,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287224,"Twilight Gladiator's Silk Armbands",4,11,0,0,128,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287225,"Twilight Gladiator's Silk Robe",4,11,0,0,16,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287226,"Twilight Gladiator's Silk Slippers",4,11,0,0,16,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287227,"Twilight Gladiator's Silk Handwraps",4,11,0,0,16,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287228,"Twilight Gladiator's Silk Guise",4,11,0,0,16,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287229,"Twilight Gladiator's Silk Leggings",4,11,0,0,16,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287230,"Twilight Gladiator's Silk Mantle",4,11,0,0,16,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287231,"Twilight Gladiator's Silk Belt",4,11,0,0,16,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287232,"Twilight Gladiator's Silk Armbands",4,11,0,0,16,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287233,"Twilight Gladiator's Silk Raiment",4,11,0,0,256,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287234,"Twilight Gladiator's Silk Slippers",4,11,0,0,256,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287235,"Twilight Gladiator's Silk Handwraps",4,11,0,0,256,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287236,"Twilight Gladiator's Silk Guise",4,11,0,0,256,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287237,"Twilight Gladiator's Silk Leggings",4,11,0,0,256,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287238,"Twilight Gladiator's Silk Mantle",4,11,0,0,256,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287239,"Twilight Gladiator's Silk Belt",4,11,0,0,256,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287240,"Twilight Gladiator's Silk Armbands",4,11,0,0,256,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287241,"Twilight Gladiator's Leather Vest",4,11,0,0,2048,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287242,"Twilight Gladiator's Leather Boots",4,11,0,0,2048,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287243,"Twilight Gladiator's Leather Grips",4,11,0,0,2048,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287244,"Twilight Gladiator's Leather Mask",4,11,0,0,2048,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287245,"Twilight Gladiator's Leather Breeches",4,11,0,0,2048,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287246,"Twilight Gladiator's Leather Spaulders",4,11,0,0,2048,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287247,"Twilight Gladiator's Leather Strap",4,11,0,0,2048,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287248,"Twilight Gladiator's Leather Wristguards",4,11,0,0,2048,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287249,"Twilight Gladiator's Leather Vest",4,11,0,0,1024,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287250,"Twilight Gladiator's Leather Boots",4,11,0,0,1024,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287251,"Twilight Gladiator's Leather Grips",4,11,0,0,1024,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287252,"Twilight Gladiator's Leather Mask",4,11,0,0,1024,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287253,"Twilight Gladiator's Leather Breeches",4,11,0,0,1024,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287254,"Twilight Gladiator's Leather Spaulders",4,11,0,0,1024,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287255,"Twilight Gladiator's Leather Strap",4,11,0,0,1024,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287256,"Twilight Gladiator's Leather Wristguards",4,11,0,0,1024,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287257,"Twilight Gladiator's Leather Vest",4,11,0,0,512,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287258,"Twilight Gladiator's Leather Boots",4,11,0,0,512,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287259,"Twilight Gladiator's Leather Grips",4,11,0,0,512,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287260,"Twilight Gladiator's Leather Mask",4,11,0,0,512,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287261,"Twilight Gladiator's Leather Breeches",4,11,0,0,512,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287262,"Twilight Gladiator's Leather Spaulders",4,11,0,0,512,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287263,"Twilight Gladiator's Leather Strap",4,11,0,0,512,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287264,"Twilight Gladiator's Leather Wristguards",4,11,0,0,512,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287265,"Twilight Gladiator's Leather Vest",4,11,0,0,8,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287266,"Twilight Gladiator's Leather Boots",4,11,0,0,8,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287267,"Twilight Gladiator's Leather Grips",4,11,0,0,8,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287268,"Twilight Gladiator's Leather Mask",4,11,0,0,8,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287269,"Twilight Gladiator's Leather Breeches",4,11,0,0,8,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287270,"Twilight Gladiator's Leather Spaulders",4,11,0,0,8,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287271,"Twilight Gladiator's Leather Strap",4,11,0,0,8,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287272,"Twilight Gladiator's Leather Wristguards",4,11,0,0,8,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287273,"Twilight Gladiator's Armored Scales",4,11,0,0,4096,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287274,"Twilight Gladiator's Chain Sabatons",4,11,0,0,4096,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287275,"Twilight Gladiator's Chain Handguards",4,11,0,0,4096,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287276,"Twilight Gladiator's Chain Faceguard",4,11,0,0,4096,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287277,"Twilight Gladiator's Chain Leggings",4,11,0,0,4096,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287278,"Twilight Gladiator's Chain Monnion",4,11,0,0,4096,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287279,"Twilight Gladiator's Chain Girdle",4,11,0,0,4096,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287280,"Twilight Gladiator's Chain Bracers",4,11,0,0,4096,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287281,"Twilight Gladiator's Chain Vest",4,11,0,0,4,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287282,"Twilight Gladiator's Chain Sabatons",4,11,0,0,4,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287283,"Twilight Gladiator's Chain Handguards",4,11,0,0,4,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287284,"Twilight Gladiator's Chain Faceguard",4,11,0,0,4,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287285,"Twilight Gladiator's Chain Leggings",4,11,0,0,4,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287286,"Twilight Gladiator's Chain Monnion",4,11,0,0,4,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287287,"Twilight Gladiator's Chain Girdle",4,11,0,0,4,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287288,"Twilight Gladiator's Chain Bracers",4,11,0,0,4,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287289,"Twilight Gladiator's Chain Vest",4,11,0,0,64,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287291,"Twilight Gladiator's Chain Sabatons",4,11,0,0,64,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287292,"Twilight Gladiator's Chain Handguards",4,11,0,0,64,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287293,"Twilight Gladiator's Chain Faceguard",4,11,0,0,64,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287294,"Twilight Gladiator's Chain Leggings",4,11,0,0,64,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287295,"Twilight Gladiator's Chain Monnion",4,11,0,0,64,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287296,"Twilight Gladiator's Chain Girdle",4,11,0,0,64,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287297,"Twilight Gladiator's Chain Bracers",4,11,0,0,64,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287298,"Twilight Gladiator's Chestguard",4,11,0,0,32,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287299,"Twilight Gladiator's Plate Warboots",4,11,0,0,32,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287300,"Twilight Gladiator's Plate Handguards",4,11,0,0,32,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287301,"Twilight Gladiator's Plate Helmet",4,11,0,0,32,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287302,"Twilight Gladiator's Plate Legguards",4,11,0,0,32,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287303,"Twilight Gladiator's Plate Shoulders",4,11,0,0,32,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287304,"Twilight Gladiator's Plate Greatbelt",4,11,0,0,32,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287305,"Twilight Gladiator's Plate Vambraces",4,11,0,0,32,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287306,"Twilight Gladiator's Chestguard",4,11,0,0,2,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287307,"Twilight Gladiator's Plate Warboots",4,11,0,0,2,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287308,"Twilight Gladiator's Plate Handguards",4,11,0,0,2,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287309,"Twilight Gladiator's Plate Helmet",4,11,0,0,2,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287310,"Twilight Gladiator's Plate Legguards",4,11,0,0,2,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287311,"Twilight Gladiator's Plate Shoulders",4,11,0,0,2,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287312,"Twilight Gladiator's Plate Greatbelt",4,11,0,0,2,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287313,"Twilight Gladiator's Plate Vambraces",4,11,0,0,2,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287314,"Twilight Gladiator's Chestguard",4,11,0,0,1,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287315,"Twilight Gladiator's Plate Warboots",4,11,0,0,1,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287316,"Twilight Gladiator's Plate Handguards",4,11,0,0,1,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287317,"Twilight Gladiator's Plate Helmet",4,11,0,0,1,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287318,"Twilight Gladiator's Plate Legguards",4,11,0,0,1,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287319,"Twilight Gladiator's Plate Shoulders",4,11,0,0,1,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287320,"Twilight Gladiator's Plate Greatbelt",4,11,0,0,1,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287321,"Twilight Gladiator's Plate Vambraces",4,11,0,0,1,90,0,0,0,1,4128,16789504,0,65536,0,-1,-1
+287400,"Oathsworn Attendant's Buckler",3,11,0,0,-1,90,0,0,0,1,65536,8192,0,65536,0,-1,-1
+287401,"Oathsworn Attendant's Battleaxe",3,11,0,0,-1,90,0,0,0,1,65536,8192,0,65536,0,-1,-1
+287402,"Oathsworn Attendant's Longbow",3,11,0,0,-1,90,0,0,0,1,65536,8192,0,65536,0,-1,-1
+287405,"Oathsworn Attendant's Stiletto",3,11,0,0,-1,90,0,0,0,1,65536,8192,0,65536,0,-1,-1
+287406,"Oathsworn Attendant's Brawlers",3,11,0,0,-1,90,0,0,0,1,65536,8192,0,65536,0,-1,-1
+287407,"Oathsworn Attendant's Repeater",3,11,0,0,-1,90,0,0,0,1,65536,8192,0,65536,0,-1,-1
+287408,"Oathsworn Attendant's War Mace",3,11,0,0,-1,90,0,0,0,1,65536,8192,0,65536,0,-1,-1
+287410,"Oathsworn Attendant's Lance",3,11,0,0,-1,90,0,0,0,1,65536,8192,0,65536,0,-1,-1
+287411,"Oathsworn Attendant's Staff",3,11,0,0,-1,90,0,0,0,1,65536,8704,0,65536,0,-1,-1
+287412,"Oathsworn Attendant's Broadsword",3,11,0,0,-1,90,0,0,0,1,65536,8192,0,65536,0,-1,-1
+287413,"Oathsworn Attendant's Shortsword",3,11,0,0,-1,90,0,0,0,1,65536,8192,0,65536,0,-1,-1
 287420,"Slayer's Carbine",3,-3,0,0,-1,10,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 287421,"Slayer's Top Hat",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+287547,"Blood of the Accursed",3,11,0,0,-1,32,0,0,0,37,524288,24592,0,0,0,-1,-1
+287548,"Soulflayer's Relic",3,11,0,0,-1,78,0,0,0,108,524352,8192,0,0,0,-1,-1
+287549,"Stonevault Resonator",3,11,0,0,-1,58,0,0,0,250,524288,8192,0,0,0,-1,-1
+287563,"Crystal-Fringed Frock",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287564,"Crystal-Fringed Slippers",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287565,"Crystal-Fringed Gloves",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287566,"Crystal-Fringed Cowl",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287567,"Crystal-Fringed Chausses",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287568,"Crystal-Fringed Epaulets",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287569,"Crystal-Fringed Cord",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287570,"Crystal-Fringed Wristwraps",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287571,"Ancient Machinist's Forge Apron",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287572,"Ancient Machinist's Steel-Toed Boots",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287573,"Ancient Machinist's Mitts",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287574,"Ancient Machinist's Facecover",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287575,"Ancient Machinist's Chaps",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287576,"Ancient Machinist's Shoulderguards",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287577,"Ancient Machinist's Cord",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287578,"Ancient Machinist's Bracers",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287579,"Mantle Soldier's Tunic",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287580,"Mantle Soldier's Boots",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287581,"Mantle Soldier's Linked Gloves",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287582,"Mantle Soldier's Helmet",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287583,"Mantle Soldier's Legguards",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287584,"Mantle Soldier's Chainmail Pauldrons",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287585,"Mantle Soldier's Chain Belt",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287586,"Mantle Soldier's Ringwraps",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287587,"Vault Guard's Chestplate",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287588,"Vault Guard's Greaves",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287589,"Vault Guard's Gauntlets",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287590,"Vault Guard's Helm",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287591,"Vault Guard's Legplates",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287592,"Vault Guard's Pauldrons",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287593,"Vault Guard's Belt",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287594,"Vault Guard's Bracers",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287600,"Vault Warden's Cape",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287601,"Deepdweller's Shroud",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287602,"Vault Labrys",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287603,"Worldcore Labrys",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287604,"Buried Guardian's Stabber",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287605,"Azerite-Coated Ritual Dagger",2,11,0,0,-1,90,0,0,0,250,0,8704,0,0,0,-1,-1
+287606,"Vault Warden's Ceremonial Virge",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287607,"Vault Warden's Practical Smasher",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287608,"Luminous Shortsword",2,11,0,0,-1,90,0,0,0,250,0,8704,0,0,0,-1,-1
+287609,"Radiant Broadsword",2,11,0,0,-1,90,0,0,0,250,0,8704,0,0,0,-1,-1
+287610,"Worldsoul Blaster",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287611,"Worldsoul Guardian's Bludgeon",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287612,"Shimmering Azerite-Tipped Spear",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287613,"Worldsoul Spire",2,11,0,0,-1,90,0,0,0,250,0,8704,0,0,0,-1,-1
+287614,"Shimmering Claymore",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287615,"Crystalline Chipper",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287616,"Azerite-Coated Claw",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287617,"Suspended Azerite Focus",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287618,"Mantle Guardian's Wall",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+287619,"Glaive of the Core",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
 287703,"Red-and-Greench Sweatpants",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 287704,"Red-and-Greench Sweatshirt",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+288052,"Machineguard's Pauldrons",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
+288053,"Machineguard's Cloak",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
+288054,"Machineguard's Tabard",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
+288068,"Machine Speaker's Apparatus",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
+288070,"Pauldrons of the Thraegar",3,11,0,0,-1,1,0,0,0,1,36864,8192,0,65536,0,-1,-1
+288116,"Radiant Azerite Shield",3,11,0,0,-1,90,0,0,0,1,0,8192,0,65536,0,-1,-1
+288117,"Radiant Azerite Focus",3,11,0,0,-1,90,0,0,0,1,0,8192,0,65536,0,-1,-1
+288118,"Radiant Azerite Staff",3,11,0,0,-1,90,0,0,0,1,0,8192,0,65536,0,-1,-1
+288119,"Radiant Azerite Sword",3,11,0,0,-1,90,0,0,0,1,0,8192,0,65536,0,-1,-1
+288120,"Radiant Azerite Mace",3,11,0,0,-1,90,0,0,0,1,0,8192,0,65536,0,-1,-1
+288121,"Radiant Azerite Dagger",3,11,0,0,-1,90,0,0,0,1,0,8192,0,65536,0,-1,-1
+288122,"Radiant Azerite Greatsword",3,11,0,0,-1,90,0,0,0,1,0,8192,0,65536,0,-1,-1
+288123,"Radiant Azerite Spear",3,11,0,0,-1,90,0,0,0,1,0,8192,0,65536,0,-1,-1
+288124,"Radiant Azerite Rifle",3,11,0,0,-1,90,0,0,0,1,0,8192,0,65536,0,-1,-1
+288125,"Radiant Azerite Warglaive",3,11,0,0,-1,90,0,0,0,1,0,8192,0,65536,0,-1,-1
+288126,"Radiant Azerite Axe",3,11,0,0,-1,90,0,0,0,1,0,8192,0,65536,0,-1,-1
+288127,"Radiant Azerite Fist",3,11,0,0,-1,90,0,0,0,1,0,8192,0,65536,0,-1,-1
+288128,"Radiant Azerite Greathammer",3,11,0,0,-1,90,0,0,0,1,0,8192,0,65536,0,-1,-1
 288157,"Windcarved Primal Blade",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 288158,"Massive Primal Blade",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 288159,"Junglestalker's Primal Blade",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -100940,7 +102034,80 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 288207,"Undulating Spine",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 288212,"Ancient Bone Sledge",1,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 288217,"Trapper's Tan Slippers",1,-3,0,0,-1,1,0,0,0,1,134250496,159744,8388608,65536,0,-1,-1
+288249,"Syndil's Weavercloth Cloak",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+288258,"Cowl of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288259,"Mantle of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288260,"Vestments of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288261,"Shawl of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288262,"Bindings of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288263,"Gloves of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288264,"Sash of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288265,"Pantaloons of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288266,"Slippers of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288267,"Mask of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288268,"Spaulders of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288269,"Tunic of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288270,"Cloak of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288271,"Wristwraps of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288272,"Grips of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288273,"Belt of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288274,"Breeches of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288275,"Boots of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288276,"Helmet of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288277,"Shoulderguards of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288278,"Hauberk of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288279,"Cape of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288280,"Bracers of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288281,"Handguards of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288282,"Girdle of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288283,"Leggings of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288284,"Sabatons of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288285,"Greathelm of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288286,"Pauldrons of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288287,"Chestplate of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288288,"Greatcloak of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288289,"Vambraces of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288290,"Gauntlets of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288291,"Greatbelt of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288292,"Greaves of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+288293,"Greatboots of the Radiant Core",3,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
 288333,"Noble's Ruby-Shades Cap",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+288631,"Drape of the Worldcore Wanderer",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288634,"Lenticle's Distorted Robes",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288635,"Shimmering Nightcap",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288636,"Azerite-Soaked Shoulderpads",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288637,"Decorated Wristwraps",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288638,"Slabstone-Studded Tunic",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288639,"Glowworm Galoshes",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288640,"Flayerhide Epaulets",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288641,"Studded Bracers of Maragaz",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288642,"Mantleglass Chainrobe",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288643,"Riftwatcher's Mail Spaulders",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288644,"Crystal-Gorger's Bracelets",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288645,"Azerite Giant's Stompers",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288646,"Infinitely Captivating Gauntlets",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288647,"Riftbender's Plate Wristguards",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288648,"Lenticle's Right Hand",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288649,"Mantleglass Labrys",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288650,"Mantleglass Stiletto",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288651,"Infinitely Captivating Bludgeon",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288652,"Ruined Maragaz Shortsword",2,11,0,0,-1,90,0,0,0,250,134217728,139776,0,0,0,-1,-1
+288653,"Titan Attendant's Enforcer",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288654,"Crystalline Halberd",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288655,"Sleepless Crag's Toothpick",2,11,0,0,-1,90,0,0,0,250,134217728,139776,0,0,0,-1,-1
+288656,"Riftwatcher's Focus",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288657,"Quarrysire Carapace",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288658,"Warglaive of Pain",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+288773,"Starbound Slippers",4,11,0,0,-1,90,0,0,0,219,32768,12352,0,0,0,-1,-1
+288774,"Robes of Celestial Wisdom",4,11,0,0,-1,90,0,0,0,219,32768,12352,0,0,0,-1,-1
+288775,"Eternal Dreamer's Clasp",4,11,0,0,-1,90,0,0,0,219,32768,12352,0,0,0,-1,-1
+288776,"Tights of the Titanic Vigil",4,11,0,0,-1,90,0,0,0,219,32768,12352,0,0,0,-1,-1
+288777,"Blooming Life Mantle",4,11,0,0,-1,90,0,0,0,219,32768,12352,0,0,0,-1,-1
+288778,"Gaze of the Cosmic Watch",4,11,0,0,-1,90,0,0,0,219,32768,12352,0,0,0,-1,-1
+288779,"Grasps of the Shaper",4,11,0,0,-1,90,0,0,0,219,32832,12352,0,0,0,-1,-1
+288780,"Protocloak of Thulian Order",4,11,0,0,-1,90,0,0,0,219,32768,12352,0,0,0,-1,-1
+288813,"Resplendent Fabled Ember",4,11,0,0,-1,90,0,0,0,389,64,8256,0,2,129,-1,-1
+288999,"Fabled Titan Framework",4,11,0,0,-1,90,0,0,0,389,64,8192,0,2,129,-1,-1
 289504,"Brutal Silver Axe",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,0,65536,0,-1,-1
 289505,"Brutal Golden Axe",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,0,65536,0,-1,-1
 289506,"Brutal Iron Axe",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,0,65536,0,-1,-1
@@ -100957,6 +102124,14 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 289517,"Brutal Gold Backpack",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 289518,"Brutal Iron Backpack",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 289519,"Brutal Steel Backpack",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+289520,"Golden Filigreed Fist",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+289521,"Brass Filigreed Fist",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+289522,"Bronze Filigreed Fist",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+289523,"Platinum Filigreed Fist",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+289524,"Golden Filigreed Crossbow",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
+289525,"Brass Filigreed Crossbow",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
+289526,"Bronze Filigreed Crossbow",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
+289527,"Platinum Filigreed Crossbow",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 289547,"Brutal Silver Polearm",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 289548,"Brutal Gold Polearm",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 289549,"Brutal Iron Polearm",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
@@ -100965,6 +102140,11 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 289552,"Brutal Gold Staff",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 289553,"Brutal Iron Staff",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 289554,"Brutal Steel Staff",3,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
+289655,"Rusty Grips",1,0,0,0,-1,0,0,0,0,2,0,8192,0,0,0,-1,-1
+289656,"Stompers of Brill",1,0,0,0,-1,0,0,0,0,4,0,8192,0,0,0,-1,-1
+289657,"Sen'jin Sword",1,0,0,0,-1,0,0,0,0,3,0,8192,0,0,0,-1,-1
+289658,"Brute's Gloves",2,0,0,0,-1,0,0,0,0,5,0,8192,0,0,0,-1,-1
+289659,"Feral Vambraces",1,0,0,0,-1,0,0,0,0,2,0,8192,0,0,0,-1,-1
 289688,"Inevitable Doom",1,-3,0,0,-1,1,0,0,0,1,134250496,143360,8388608,65536,0,-1,-1
 289690,"Crude Ogre Cleaver",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 289691,"The Temple's Dark Bow",1,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
@@ -101004,60 +102184,141 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 289730,"Brutal Steel Treads",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 289731,"Brutal Steel Gauntlets",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 289733,"Brutal Steel Cloak",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+289761,"Twilight Hacker",3,11,0,0,-1,80,0,0,0,1,32768,24576,0,65536,0,-1,-1
+289762,"Twilight Slicer",3,11,0,0,-1,80,0,0,0,1,32768,24576,0,65536,0,-1,-1
+289764,"Twilight Geargavel",4,11,0,0,-1,80,0,0,0,1,36864,24576,0,65536,0,-1,-1
+289765,"Coreway Wall",3,10,0,0,-1,1,0,0,0,1,134254592,155648,8389632,65536,0,-1,-1
+289766,"Rotund Pulverizer",4,11,0,0,-1,80,0,0,0,1,36864,24576,0,65536,0,-1,-1
+289768,"Twilight Legend's Pennant",3,11,0,0,-1,90,0,0,0,1,0,8192,0,0,0,-1,-1
+290267,"Shattered Graft of the Host",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+290290,"Riftbender's Cowl",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290291,"Riftbender's Crescents",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290292,"Riftbender's Cloak",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290293,"Riftbender's Cord",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290294,"Riftbender's Leggings",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290295,"Riftbender's Augments",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290296,"Riftwatcher's Pants",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290297,"Riftwatcher's Pauldrons",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290298,"Riftwatcher's Faceplate",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290299,"Riftwatcher's Waistguard",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290300,"Riftwatcher's Cape",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290347,"Vanguard of Light's Tabard",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290371,"Filigreed Gold Belt",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290372,"Filigreed Gold Helm",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290373,"Filigreed Gold Pauldrons",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290374,"Filigreed Gold Chestpiece",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290375,"Filigreed Gold Legguards",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290376,"Filigreed Gold Treads",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290377,"Filigreed Gold Gauntlets",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290378,"Filigreed Gold Cloak",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290380,"Filigreed Brass Belt",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290381,"Filigreed Brass Helm",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290382,"Filigreed Brass Pauldrons",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290383,"Filigreed Brass Chestpiece",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290384,"Filigreed Brass Legguards",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290385,"Filigreed Brass Treads",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290386,"Filigreed Brass Gauntlets",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290387,"Filigreed Brass Cloak",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290389,"Filigreed Bronze Belt",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290390,"Filigreed Bronze Helm",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290391,"Filigreed Bronze Pauldrons",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290392,"Filigreed Bronze Chestpiece",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290393,"Filigreed Bronze Legguards",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290394,"Filigreed Bronze Treads",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290395,"Filigreed Bronze Gauntlets",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290396,"Filigreed Bronze Cloak",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290398,"Filigreed Platinum Belt",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290399,"Filigreed Platinum Helm",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290400,"Filigreed Platinum Pauldrons",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290401,"Filigreed Platinum Chestpiece",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290402,"Filigreed Platinum Legguards",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290403,"Filigreed Platinum Treads",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290404,"Filigreed Platinum Gauntlets",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290405,"Filigreed Platinum Cloak",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+290407,"Oathsworn Cape",2,11,0,0,-1,90,0,0,0,250,0,8192,0,0,0,-1,-1
+290448,"Twilight Voidbound Hood",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290449,"Dusky Voidbound Hood",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290450,"Silver Voidbound Hood",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290451,"Twilight Voidbound Scarf",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290452,"Dusky Voidbound Scarf",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290453,"Silver Voidbound Scarf",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290581,"Carnelian Delving Keg",4,11,0,0,-1,1,0,0,0,1,134320128,139264,0,65536,0,-1,-1
+290582,"Azurite Delving Keg",4,11,0,0,-1,1,0,0,0,1,134320128,139264,0,65536,0,-1,-1
+290583,"Depth-Seeker's Delving Keg",4,11,0,0,-1,1,0,0,0,1,134320128,139264,0,65536,0,-1,-1
+290584,"Anguish-Touched Delving Keg",4,11,0,0,-1,1,0,0,0,1,134320128,139264,0,65536,0,-1,-1
+290632,"Shadowlord's Cowl",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290634,"Shadowlord's Crescents",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290635,"Shadowlord's Cloak",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290636,"Shadowlord's Cord",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290637,"Shadowlord's Leggings",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290638,"Shadowlord's Augments",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290639,"Annihilator's Faceplate",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290649,"Annihilator's Pauldrons",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290650,"Annihilator's Cape",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290651,"Annihilator's Waistguard",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290652,"Annihilator's Pants",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290858,"Liminal Cowl",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290859,"Liminal Crescents",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290860,"Liminal Cloak",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290861,"Liminal Cord",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290862,"Liminal Leggings",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290863,"Liminal Augments",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290992,"Radiant Needle",4,11,0,0,-1,78,0,0,0,206,4096,8712,0,0,0,-1,-1
+290993,"Bronze Domanaar Mantle",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290994,"Silver Domanaar Mantle",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290995,"Dark Domanaar Mantle",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290996,"Bronze Domanaar Pauldrons",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290997,"Silver Domanaar Pauldrons",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290998,"Dark Domanaar Pauldrons",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+290999,"Bronze Domanaar Epaulets",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+291000,"Silver Domanaar Epaulets",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+291001,"Dark Domanaar Epaulets",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+291002,"Bronze Domanaar Spaulders",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+291003,"Silver Domanaar Spaulders",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+291004,"Dark Domanaar Spaulders",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+291060,"Scavenged Slayer's Faceplate",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+291061,"Scavenged Slayer's Pauldrons",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+291062,"Scavenged Slayer's Cape",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+291063,"Scavenged Slayer's Waistguard",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+291064,"Scavenged Slayer's Pants",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+291361,"[DNT] (2) Waist",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+291362,"[DNT] (2) Boots",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+291363,"[DNT] (2) Wrist",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+291364,"[DNT] (3) Waist",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+291365,"[DNT] (3) Boots",4,11,0,0,-1,78,0,0,0,206,0,8192,0,0,0,-1,-1
+291366,"[DNT] (1) Wrist",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+291367,"[DNT] (1) Waist",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+291368,"[DNT] (1) Boots",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+291369,"[DNT] (3) Wrist",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+291370,"[DNT] (4) Wrist",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+291371,"[DNT] (4) Waist",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+291372,"[DNT] (4) Boots",4,11,0,0,-1,78,0,0,0,206,4096,8192,0,0,0,-1,-1
+291386,"Golden Filigreed Greatsword",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+291387,"Brass Filigreed Greatsword",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+291388,"Bronze Filigreed Greatsword",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+291389,"Platinum Filigreed Greatsword",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+291390,"Golden Filigreed Sword",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+291391,"Brass Filigreed Sword",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+291392,"Bronze Filigreed Sword",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+291393,"Platinum Filigreed Sword",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+291492,"Annihilator's Wristguards",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+291493,"Riftwatcher's Wristguards",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+291494,"Scavenged Slayer's Wristguards",3,11,0,0,-1,1,0,0,0,1,32768,8192,0,65536,0,-1,-1
+291851,"Wandering Drake's Boots",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+291852,"Crystalline Dragon Girdle",2,11,0,0,-1,90,0,0,0,250,134217728,139264,0,0,0,-1,-1
+292052,"Golden Helm of Righteousness",2,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
+292506,"Eccutus' Executing Eyeglasses",4,11,0,0,-1,1,0,0,0,1,0,8192,0,65536,0,-1,-1
+293001,"Vase of the Keepers",2,-3,0,0,-1,1,0,0,0,1,134283328,139392,0,0,0,-1,-1
+293004,"Bloodwax Candle Cluster",2,-3,0,0,-1,1,0,0,0,1,134283328,139392,0,0,0,-1,-1
+293007,"Decaying Sporebush",2,-3,0,0,-1,1,0,0,0,1,134283328,139392,0,0,0,-1,-1
+293010,"Twilight Ritual Lamp",2,-3,0,0,-1,1,0,0,0,1,134283328,139392,0,0,0,-1,-1
 280457,"Shark Attack Pack",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
 274934,"Blade of the Blood Knight Matriarch",4,11,0,0,-1,90,0,0,0,1,134250496,159744,8388608,65536,0,-1,-1
 274937,"Shield of the Blood Knight Matriarch",4,11,0,0,-1,90,0,0,0,1,134250496,159744,8388608,65536,0,-1,-1
 275999,"Flowering Mantle",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-279173,"Veteran Adventurer's Chestpiece",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-279174,"Veteran Adventurer's Belt",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-279175,"Veteran Adventurer's Legguards",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-279176,"Veteran Adventurer's Boots",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-279177,"Veteran Adventurer's Bracer",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-279178,"Veteran Adventurer's Gloves",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-279179,"Veteran Adventurer's Cloak",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-279180,"Veteran Adventurer's Hood",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-279181,"Veteran Adventurer's Shoulderpads",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-271722,"Shen'dorei Magister's Belt",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271723,"Shen'dorei Magister's Boots",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271724,"Shen'dorei Magister's Cloak",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271725,"Shen'dorei Magister's Robe",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271726,"Shen'dorei Magister's Gloves",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271727,"Shen'dorei Magister's Helm",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271728,"Shen'dorei Magister's Leggings",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271729,"Shen'dorei Magister's Vest",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271730,"Shen'dorei Magister's Pauldrons",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271733,"Shen'dorei Peacekeeper's Belt",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271734,"Shen'dorei Peacekeeper's Boots",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271735,"Shen'dorei Peacekeeper's Cloak",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271736,"Shen'dorei Peacekeeper's Robe",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271737,"Shen'dorei Peacekeeper's Gloves",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271738,"Shen'dorei Peacekeeper's Helm",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271739,"Shen'dorei Peacekeeper's Leggings",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271742,"Shen'dorei Peacekeeper's Vest",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271743,"Shen'dorei Peacekeeper's Pauldrons",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271746,"Shen'dorei Skyseer's Belt",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271747,"Shen'dorei Skyseer's Boots",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271748,"Shen'dorei Skyseer's Cloak",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271749,"Shen'dorei Skyseer's Robe",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271750,"Shen'dorei Skyseer's Gloves",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271751,"Shen'dorei Skyseer's Helm",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271752,"Shen'dorei Skyseer's Leggings",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271753,"Shen'dorei Skyseer's Vest",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271754,"Shen'dorei Skyseer's Pauldrons",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271756,"Al'Aketh Zealot's Belt",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271757,"Al'Aketh Zealot's Boots",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271758,"Al'Aketh Zealot's Cloak",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271759,"Al'Aketh Zealot's Robe",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271760,"Al'Aketh Zealot's Gloves",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271761,"Al'Aketh Zealot's Helm",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271762,"Al'Aketh Zealot's Leggings",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271763,"Al'Aketh Zealot's Vest",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
-271764,"Al'Aketh Zealot's Pauldrons",4,-3,0,0,-1,1,0,0,0,1,134250496,155648,8388608,65536,0,-1,-1
 276625,"Puffin Pack",4,-3,0,0,-1,0,0,0,0,1,134250496,8531968,8388608,0,0,-1,-1
-270272,"Lordaeron Forever",1,11,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
+287419,"Lavaborn Great Blade",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 279006,"Fisher's Pack",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
-280623,"Veteran Adventurer's Rucksack",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
-280545,"Shen'dorei Tabard",1,11,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
 6121,"Recruit's Pants",1,0,0,0,-1,1,0,0,0,1,0,8192,0,0,0,-1,-1
 20902,"Recruit's Pants",1,0,0,0,-1,1,0,0,0,1,0,8192,0,0,0,-1,-1
 23474,"Recruit's Pants",1,0,0,0,-1,1,0,0,0,1,0,8192,0,0,0,-1,-1
@@ -102176,7 +103437,6 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 91571,"Malevolent Gladiator's Sabatons of Alacrity",4,4,0,0,4164,35,0,0,0,39,4096,8192,0,0,0,-1,-1
 91539,"Malevolent Gladiator's Footguards of Alacrity",4,4,0,0,1536,35,0,0,0,39,4096,8192,0,0,0,-1,-1
 91705,"Malevolent Gladiator's Footguards of Alacrity",4,4,0,0,64,35,0,0,0,39,4096,8192,0,0,0,-1,-1
-87036,"Soulgrasp Choker",4,4,0,0,-1,35,0,0,0,39,0,1073766400,0,0,0,-1,-1
 91707,"Malevolent Gladiator's Footguards of Meditation",4,4,0,0,64,35,0,0,0,39,4096,8192,0,0,0,-1,-1
 91695,"Malevolent Gladiator's Leather Gloves",4,4,0,0,8,35,0,0,0,39,4096,8192,0,0,0,-1,-1
 91642,"Malevolent Gladiator's Ornamented Gloves",4,4,0,0,2,35,0,0,0,39,4096,8192,0,0,0,-1,-1
@@ -102253,7 +103513,6 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 85125,"Malevolent Gladiator's Barrier",4,4,0,0,-1,35,0,0,0,39,4096,8192,8388608,0,0,-1,-1
 85126,"Malevolent Gladiator's Redoubt",4,4,0,0,-1,35,0,0,0,39,4096,8192,8388608,0,0,-1,-1
 91701,"Malevolent Gladiator's Leather Spaulders",4,4,0,0,8,35,0,0,0,39,4096,8192,0,0,0,-1,-1
-99980,"Tyrannical Gladiator's Pike",4,4,0,0,-1,35,0,0,0,39,4096,8193,8388608,0,0,1309324210,-1440044374
 91648,"Malevolent Gladiator's Ornamented Spaulders",4,4,0,0,2,35,0,0,0,39,4096,8192,0,0,0,-1,-1
 91628,"Malevolent Gladiator's Scaled Shoulders",4,4,0,0,2,35,0,0,0,39,4096,8192,0,0,0,-1,-1
 91518,"Malevolent Gladiator's Dragonhide Spaulders",4,4,0,0,1024,35,0,0,0,39,4096,8192,0,0,0,-1,-1
@@ -102332,6 +103591,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 87031,"Legplates of Sagacious Shadows",4,4,0,0,-1,35,0,0,0,39,0,1073750016,0,0,0,-1,-1
 87029,"Hood of Cursed Dreams",4,4,0,0,-1,35,0,0,0,39,4096,1073750016,0,0,0,-1,-1
 87027,"Imperial Ghostbinder's Robes",4,4,0,0,-1,35,0,0,0,39,4096,1073750016,0,0,0,-1,-1
+87036,"Soulgrasp Choker",4,4,0,0,-1,35,0,0,0,39,0,1073766400,0,0,0,-1,-1
 87035,"Sollerets of Spirit Splitting",4,4,0,0,-1,35,0,0,0,39,0,1073750016,0,0,0,-1,-1
 87034,"Fetters of Death",4,4,0,0,-1,35,0,0,0,39,0,1073750016,0,0,0,-1,-1
 87032,"Gara'kal, Fist of the Spiritbinder",4,4,0,0,-1,35,0,0,0,39,4096,1073750016,0,0,0,-1,-1
@@ -102607,6 +103867,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 99964,"Tyrannical Gladiator's Longbow",4,4,0,0,-1,35,0,0,0,39,4096,8193,8388608,0,0,1309324210,-1440044374
 99970,"Tyrannical Gladiator's Rifle",4,4,0,0,-1,35,0,0,0,39,4096,8193,8388608,0,0,1309324210,-1440044374
 99975,"Tyrannical Gladiator's Fleshslicer",4,4,0,0,-1,35,0,0,0,39,4096,8193,8388608,0,0,1309324210,-1440044374
+99980,"Tyrannical Gladiator's Pike",4,4,0,0,-1,35,0,0,0,39,4096,8193,8388608,0,0,1309324210,-1440044374
 99985,"Tyrannical Gladiator's Bonegrinder",4,4,0,0,-1,35,0,0,0,39,4096,8193,8388608,0,0,1309324210,-1440044374
 99988,"Tyrannical Gladiator's Wyrmhide Robes",4,4,0,0,1024,35,0,0,0,39,4096,8193,0,0,0,1309324210,-1440044374
 99989,"Tyrannical Gladiator's Mooncloth Gloves",4,4,0,0,16,35,0,0,0,39,4096,8193,0,0,0,1309324210,-1440044374
@@ -102633,6 +103894,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 100025,"Tyrannical Gladiator's Cape of Prowess",4,4,0,0,1612,35,0,0,0,39,4096,8193,0,0,0,1309324210,-1440044374
 100028,"Tyrannical Gladiator's Links of Accuracy",4,4,0,5,4164,35,0,0,0,39,4096,8193,0,0,0,1309324210,-1440044374
 100029,"Tyrannical Gladiator's Sabatons of Alacrity",4,4,0,0,4164,35,0,0,0,39,4096,8193,0,0,0,1309324210,-1440044374
+97079,"Silentflame Sandals",4,4,0,0,-1,35,0,0,0,41,65536,8192,8388608,0,0,-1,-1
 100030,"Tyrannical Gladiator's Waistband of Cruelty",4,4,0,5,1544,35,0,0,0,39,4096,8193,0,0,0,1309324210,-1440044374
 100032,"Tyrannical Gladiator's Silk Trousers",4,4,0,0,128,35,0,0,0,39,4096,8193,0,0,0,1309324210,-1440044374
 100034,"Tyrannical Gladiator's Dreadplate Gauntlets",4,4,0,0,32,35,0,0,0,39,4096,8193,0,0,0,1309324210,-1440044374
@@ -102747,7 +104009,6 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 97076,"Scalehide Spurs",4,4,0,0,-1,35,0,0,0,41,65536,8192,8388608,0,0,-1,-1
 97077,"Abandoned Zandalari Firecord",4,4,0,0,-1,35,0,0,0,41,4096,8192,8388608,0,0,-1,-1
 97078,"Abandoned Zandalari Shadowgirdle",4,4,0,0,-1,35,0,0,0,41,4096,8192,8388608,0,0,-1,-1
-97079,"Silentflame Sandals",4,4,0,0,-1,35,0,0,0,41,65536,8192,8388608,0,0,-1,-1
 97081,"Home-Warding Slippers",4,4,0,0,-1,35,0,0,0,41,65536,8192,8388608,0,0,-1,-1
 97082,"Deeproot Treads",4,4,0,0,-1,35,0,0,0,41,65536,8192,8388608,0,0,-1,-1
 97083,"Spiritbound Boots",4,4,0,0,-1,35,0,0,0,41,65536,8192,8388608,0,0,-1,-1
@@ -103064,6 +104325,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 103280,"Grievous Gladiator's Leather Helm",4,4,0,0,8,35,0,0,0,40,4096,8194,0,0,0,-1321907123,1427461461
 103281,"Grievous Gladiator's Leather Legguards",4,4,0,0,8,35,0,0,0,40,4096,8194,0,0,0,-1321907123,1427461461
 103282,"Grievous Gladiator's Leather Spaulders",4,4,0,0,8,35,0,0,0,40,4096,8194,0,0,0,-1321907123,1427461461
+105304,"Ravager's Pathwalkers",4,4,0,0,-1,35,0,0,0,42,0,1073750016,8388608,0,0,-1,-1
 103283,"Grievous Gladiator's Waistguard of Meditation",4,4,0,5,64,35,0,0,0,40,4096,8194,0,0,0,-1321907123,1427461461
 103284,"Grievous Gladiator's Footguards of Alacrity",4,4,0,0,64,35,0,0,0,40,4096,8194,0,0,0,-1321907123,1427461461
 103285,"Grievous Gladiator's Footguards of Meditation",4,4,0,0,64,35,0,0,0,40,4096,8194,0,0,0,-1321907123,1427461461
@@ -103076,7 +104338,6 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 103292,"Grievous Gladiator's Ringmail Spaulders",4,4,0,0,64,35,0,0,0,40,4096,8194,0,0,0,-1321907123,1427461461
 103293,"Grievous Gladiator's Linked Armor",4,4,0,0,64,35,0,0,0,40,4096,8194,0,0,0,-1321907123,1427461461
 103294,"Grievous Gladiator's Linked Gauntlets",4,4,0,0,64,35,0,0,0,40,4096,8194,0,0,0,-1321907123,1427461461
-104423,"Ichor-Dripping Shoulderpads",4,4,0,0,-1,35,0,0,0,42,4096,1073750016,8388608,0,0,-1,-1
 103295,"Grievous Gladiator's Linked Helm",4,4,0,0,64,35,0,0,0,40,4096,8194,0,0,0,-1321907123,1427461461
 103296,"Grievous Gladiator's Linked Leggings",4,4,0,0,64,35,0,0,0,40,4096,8194,0,0,0,-1321907123,1427461461
 103297,"Grievous Gladiator's Linked Spaulders",4,4,0,0,64,35,0,0,0,40,4096,8194,0,0,0,-1321907123,1427461461
@@ -103259,7 +104520,6 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 105258,"Minelayer's Padded Boots",4,4,0,0,-1,35,0,0,0,42,0,1073750016,8388608,0,0,-1,-1
 105507,"Minelayer's Padded Boots",4,4,0,0,-1,35,0,0,0,42,0,1073750016,8388608,0,0,-1,-1
 104557,"Ravager's Pathwalkers",4,4,0,0,-1,35,0,0,0,42,0,1073750016,8388608,0,0,-1,-1
-105304,"Ravager's Pathwalkers",4,4,0,0,-1,35,0,0,0,42,0,1073750016,8388608,0,0,-1,-1
 105553,"Ravager's Pathwalkers",4,4,0,0,-1,35,0,0,0,42,0,1073750016,8388608,0,0,-1,-1
 104417,"Corruption-Rotted Gauntlets",4,4,0,0,-1,35,0,0,0,42,0,1073750016,8388608,0,0,-1,-1
 105164,"Corruption-Rotted Gauntlets",4,4,0,0,-1,35,0,0,0,42,0,1073750016,8388608,0,0,-1,-1
@@ -103312,6 +104572,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 104522,"Earthripper Gloves",4,4,0,0,-1,35,0,0,0,42,0,1073750016,8388608,0,0,-1,-1
 105269,"Earthripper Gloves",4,4,0,0,-1,35,0,0,0,42,0,1073750016,8388608,0,0,-1,-1
 105518,"Earthripper Gloves",4,4,0,0,-1,35,0,0,0,42,0,1073750016,8388608,0,0,-1,-1
+104423,"Ichor-Dripping Shoulderpads",4,4,0,0,-1,35,0,0,0,42,4096,1073750016,8388608,0,0,-1,-1
 105170,"Ichor-Dripping Shoulderpads",4,4,0,0,-1,35,0,0,0,42,4096,1073750016,8388608,0,0,-1,-1
 105419,"Ichor-Dripping Shoulderpads",4,4,0,0,-1,35,0,0,0,42,4096,1073750016,8388608,0,0,-1,-1
 104501,"Shoulderpads of Pulsing Protection",4,4,0,0,-1,35,0,0,0,42,4096,1073750016,8388608,0,0,-1,-1
@@ -104166,9 +105427,11 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 239072,"Loa Betrayer's Vestments",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239047,"Headdress of the First Empire",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239038,"Mantle of Void-Touched Waters",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
+286681,"Blood-Drenched Robes",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239039,"Stormlurker's Cowl",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239031,"Brood Cleanser's Amice",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239032,"Robes of the Reborn Serpent",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
+286680,"Pauldrons of Vile Corruption",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239023,"Amice of the Returned",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239024,"Soulfuel Headdress",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239057,"Gold-Tasseled Epaulets",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
@@ -104176,6 +105439,8 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 239048,"Vest of Reverent Adoration",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239041,"Tentacle-Laced Spaulders",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239033,"Hood of the Slithering Loa",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
+286683,"Shoulders of the Sanguine Monstrosity",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
+286682,"Gore-Splattered Vest",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239025,"Raiment of the Blighted Tribe",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239026,"Gorak Tul's Mantle",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239058,"Gaping Maw Shoulderguard",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
@@ -104184,6 +105449,8 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 239049,"Spaulders of Prime Emperor",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239034,"Corrupted Hexxer's Vestments",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239035,"Sethraliss' Fanged Helm",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
+286684,"Visage of Bloody Horrors",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
+286685,"Amalgamated Abomination Spaulders",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239027,"Deathslaver's Hauberk",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239028,"Soulscarred Headgear",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239059,"Lockjaw Shoulderplate",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
@@ -104192,7 +105459,9 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 239051,"Pauldrons of the Great Unifier",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239036,"Desert Guardian's Breastplate",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239044,"Helm of Abyssal Malevolence",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
+286686,"Breastplate of Arterial Protection",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239037,"C'thraxxi Binders Pauldrons",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
+286687,"Greathelm of the Putrid Path",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239029,"Breastplate of the Vengeful",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 239030,"Pauldrons of the Horned Horror",3,7,0,0,-1,50,0,0,0,59,4096,8192,0,32,0,-1,-1
 162639,"Wooden Toy Helm",2,0,0,0,-1,0,0,0,0,1,64,8192,8388608,0,0,-1,-1
@@ -104277,6 +105546,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 179841,"Ardenweald Covenant Mail Legs",3,8,0,0,-1,50,0,0,0,155,0,8192,0,0,0,-1,-1
 179849,"Ardenweald Covenant Mail Legs",3,8,0,0,-1,50,0,0,0,155,0,8192,0,0,0,-1,-1
 179857,"Ardenweald Covenant Mail Legs",3,8,0,0,-1,50,0,0,0,155,0,8192,0,0,0,-1,-1
+203157,"Lionguard Greathelm",4,0,0,0,-1,0,0,0,0,1,134217728,8531968,8388608,128,0,1,0
 179840,"Ardenweald Covenant Mail Shoulder",3,8,0,0,-1,50,0,0,0,155,0,8192,0,0,0,-1,-1
 179848,"Ardenweald Covenant Mail Shoulder",3,8,0,0,-1,50,0,0,0,155,0,8192,0,0,0,-1,-1
 179856,"Ardenweald Covenant Mail Shoulder",3,8,0,0,-1,50,0,0,0,155,0,8192,0,0,0,-1,-1
@@ -104318,7 +105588,6 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 203155,"Lionguard Pauldrons",4,0,0,0,-1,0,0,0,0,1,134217728,8531968,8388608,128,0,1,0
 203156,"Lionguard Pauldrons",4,0,0,0,-1,0,0,0,0,1,134217728,8531968,8388608,128,0,1,0
 203154,"Lionguard Greathelm",4,0,0,0,-1,0,0,0,0,1,134217728,8531968,8388608,128,0,1,0
-203157,"Lionguard Greathelm",4,0,0,0,-1,0,0,0,0,1,134217728,8531968,8388608,128,0,1,0
 204820,"Lionguard Greathelm",4,0,0,0,-1,0,0,0,0,1,134217728,8531968,8388608,128,0,1,0
 204821,"Lionguard Greathelm",4,0,0,0,-1,0,0,0,0,1,134217728,8531968,8388608,128,0,1,0
 204822,"Lionguard Greathelm",4,0,0,0,-1,0,0,0,0,1,134217728,8531968,8388608,128,0,1,0
@@ -105070,3 +106339,11 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 273866,"Righteous Lawbringer's Tunic",3,-3,0,0,-1,1,0,0,0,1,134250496,139264,8388608,65536,0,-1,-1
 284862,"Varian's Azure Dragon Pauldron",4,-3,0,0,-1,1,0,0,0,1,134250496,139264,0,65536,0,-1,-1
 280315,"Phalanx Shield",4,11,0,0,-1,1,0,0,0,1,134217728,143360,0,589824,0,-1,-1
+289786,"Cowl of the Forgotten Depths",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+289787,"Handwraps of Threaded Darkness",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+289788,"Gloaming Deeprunner's Sandals",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+289789,"Soul Savior's Tunic",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+289790,"Pauldrons of the World's Hymn",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+289791,"Perpetual Midnight Handguards",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+289792,"Corrupted Titansteel Greatbelt",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
+289793,"Greathelm of Grand Designs",4,11,0,0,-1,90,0,0,0,219,0,8192,0,0,0,-1,-1
