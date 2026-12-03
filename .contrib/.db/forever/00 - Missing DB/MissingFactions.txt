@@ -190,8 +190,6 @@ faction(2761),	-- Fenwick
 faction(2768),	-- The Blackthorne Pact
 faction(2769),	-- Gelkis Outcasts
 faction(2777),	-- Beast - Predatory Stag
-faction(2778),	-- Windshapers
-faction(2779),	-- High Order
 faction(2785),	-- Cenarion Circle (Legendary Event)
 faction(2786),	-- Replace
 faction(2788),	-- Ashen Reign

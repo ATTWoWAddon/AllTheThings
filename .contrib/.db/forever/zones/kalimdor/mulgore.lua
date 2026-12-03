@@ -487,7 +487,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				qg = 276171,	-- Oura Stormspinner <Windshapers Cloth Quartermaster>
 				coord = { 34.2, 22.4, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				maxReputation = { 2778, EXALTED },	-- Windshapers
+				maxReputation = { FACTION_WINDSHAPERS, EXALTED },
 				cost = {{ "i", 14047, 20 }},	-- Runecloth
 				races = HORDE_ONLY,
 				repeatable = true,

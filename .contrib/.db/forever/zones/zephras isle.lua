@@ -31,6 +31,10 @@ maproot(MAP.ZEPHRAS_ISLE, {
 			exploration(17676),	-- Windsong Standing Stones
 		}),
 		n(FACTIONS, {
+			faction(FACTION_HIGH_ORDER, {	-- High Order
+				OnTooltip = [[_.OnTooltipDB.RuneclothTurnIns]],
+				races = ALLIANCE_ONLY,
+			}),
 			faction(FACTION_NIGHTCLAW_DRUIDS, {	-- Nightclaw Druids
 				icon = 132115,
 				groups = {
@@ -38,6 +42,10 @@ maproot(MAP.ZEPHRAS_ISLE, {
 						description = "Awarded automatically upon reaching Exalted with the Nightclaw Druids.",
 					}),
 				},
+			}),
+			faction(FACTION_WINDSHAPERS, {	-- Windshapers
+				OnTooltip = [[_.OnTooltipDB.RuneclothTurnIns]],
+				races = HORDE_ONLY,
 			}),
 		}),
 		n(PROFESSIONS, {
