@@ -361,10 +361,8 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/1 Benevolent Bouquet
-						provider = { "i", 260244 },	-- Benevolent Bouquet
-					}),
-					objective(2, {	-- 0/5 Vibrant Flower
 						providers = {
+							{ "i", 260244 },	-- Benevolent Bouquet
 							{ "i", 260245 },	-- Vibrant Flower
 							{ "o", 649374 },	-- Vibrant Flower
 						},
