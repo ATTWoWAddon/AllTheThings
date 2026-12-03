@@ -20048,7 +20048,8 @@ q(5224,{coords={
 h(-46,{
 i(12843,{b=1,description="Can drop from any Undead rare mob or boss in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets."}),
 n(1843,{coords={
-[1422]={{44.6,19},{45.6,9.4},{47.6,13.8},{48,21.6}}}}),
+[1422]={{44.6,19},{45.6,9.4},{47.6,13.8},{48,21.6}}},g={
+s(316048,284091,{awp=16001,b=1,f=7,loc=43,lvl=59})}}),
 n(1844,{coords={
 [1422]={{44.4,34.4},{48.4,34.6}}},g={
 r(16992,{itemID=12836,learnedAt=300,requireSkill=17039,skillID=2938})}}),

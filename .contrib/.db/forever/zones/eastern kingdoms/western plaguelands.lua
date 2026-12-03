@@ -950,6 +950,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 					{ 44.6, 19.0, MAP.WESTERN_PLAGUELANDS },
 					{ 48.0, 21.6, MAP.WESTERN_PLAGUELANDS },
 				},
+				groups = {
+					i(284091, {	-- Scarlet Forgemaster's Bindings
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(1844, {	-- Foreman Marcrid
 				coords = {
