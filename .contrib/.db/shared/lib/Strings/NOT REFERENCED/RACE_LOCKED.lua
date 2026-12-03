@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Race Locked",
 		de = "Rasse Gesperrt",
-		es = "Bloqueo de raza",
-		es = "Limitado a un(as) raza(s)",
+		-- TODO: es = "Bloqueo de raza",
+		-- TODO: es = "Limitado a un(as) raza(s)",
 		-- TODO: mx = "",
 		fr = "Race bloquée",
 		-- TODO: it = "",
