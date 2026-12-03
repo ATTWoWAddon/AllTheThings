@@ -1169,6 +1169,8 @@ i(280794, 5154);	-- Brown Ground Squirrel
 i(282637, 5167);	-- Condor Hatchling
 i(280803, 5158);	-- Eagle Owl
 i(275682, 5075);	-- Excitable Slime
+i(249897, 5203);	-- Flowery Lashling Bud
+i(249895, 5201);	-- Frosty Lashling Bud
 i(280703, 5153);	-- Jungle Boa
 i(281168, 5161);	-- Mini Diablo
 i(268109, 5005);	-- Musical Gustjumper
@@ -1180,13 +1182,11 @@ i(280795, 5155);	-- Red Ground Squirrel
 i(277714, 5122);	-- Spectral Bear Cub
 i(284176, 5172);	-- Tallstrider Hatchling
 i(280699, 5152);	-- Undercity Cockroach
+i(249896, 5200);	-- Viridian Lashling Bud
 i(280456, 5136);	-- Weevil K. Neevil
 i(274956, 5069);	-- Wild Chicken
 i(249898, 5202);	-- Wilted Lashling Bud
 i(281167, 5160);	-- Zergling
-i(249897, 0);	-- Flowery Lashling Bud [TODO: Find the speciesID]
-i(249895, 0);	-- Frosty Lashling Bud [TODO: Find the speciesID]
-i(249896, 0);	-- Viridian Lashling Bud [TODO: Find the speciesID]
 -- #if FOREVER
 i(11903, 5006);		-- Corrupted Kitten
 i(13342, 0);		-- Pet Fish [TODO: Find the speciesID]

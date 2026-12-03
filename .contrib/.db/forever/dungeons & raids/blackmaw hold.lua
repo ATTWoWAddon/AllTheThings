@@ -120,6 +120,7 @@ instanceroot(2974, {	-- Blackmaw Hold
 						provider = { "i", 249695 },	-- Fel-Tainted Flesh
 					}),
 					i(249900, {	-- Regurgitated Seed Pod
+						i(249895),	-- Frosty Lashling Bud (PET!)
 						i(249898),	-- Wilted Lashling Bud (PET!)
 					}),
 				},
