@@ -691,6 +691,20 @@ profession(HERBALISM, {
 			},
 			sym = gather(765),	-- Silverleaf
 		}),
+		o(657380, {	-- Silverleaf
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.ZEPHRAS_ISLE,
+				MAP.MULGORE,
+				MAP.TIRISFAL_GLADES,
+				MAP.DUROTAR,
+				MAP.SILVERPINE_FOREST,
+			},
+			sym = gather(
+				765,	-- Silverleaf
+				268415	-- Commonplace Herb Seeds
+			),
+		}),
 		o(566786, {	-- Demonsage
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = { MAP.MOUNT_HYJAL },

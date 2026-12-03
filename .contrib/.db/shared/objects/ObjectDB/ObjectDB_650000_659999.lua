@@ -6844,6 +6844,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[657380] = {
+		readable = "Silverleaf",
+		model = 219487,
+		text = {
+			en = "Silverleaf",
+			de = "Silberblatt",
+			es = "Hojaplata",
+			mx = "Hojaplata",
+			fr = "Feuillargent",
+			it = "Fogliargenta",
+			ko = "은엽수 덤불",
+			pt = "Folha-prata",
+			ru = "Сребролист",
+			cn = "银叶草",
+			tw = "銀葉草",
+		},
+	},
 [657746] = {
 		readable = "Pepe",
 		model = 7959391,

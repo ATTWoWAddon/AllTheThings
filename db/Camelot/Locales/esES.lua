@@ -2331,6 +2331,7 @@ localize(ObjectNames, {
 	[656366] = "Fragmento de cristal de Naxxramas",
 	[656405] = "Alijo de Anastasia",
 	[656789] = "Cajón de transporte perdido",
+	[657380] = "Hojaplata",
 	[658115] = "Cajón de transporte perdido",
 	[658116] = "Cajón de transporte perdido",
 	[658117] = "Cajón de transporte perdido",
