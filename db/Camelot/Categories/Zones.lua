@@ -5734,7 +5734,7 @@ qo(1,{coords={
 q(1656,{coords={
 [1412]={{38.6,81.6}}},qgs={6775},qis={7626},r=1}),
 q(99200,{awp=16001,coords={
-[1412]={{34.2,22.4}}},cost={{"i",14047,20}},lvl=50,qgs={276171},r=1,sourceQuests={99199}}),
+[1412]={{34.2,22.4}}},cost={{"i",14047,20}},lvl=50,qgs={276171},r=1,repeatable=1,sourceQuests={99199}}),
 q(97927,{altQuests={96045,97899,97915,97938,97951,97963},awp=16001,coords={
 [1412]={{46.2,67.2}}},lc={1,"spellID",1230564},lvl=4,maps={1456},qgs={265810},r=1,requireSkill=171,sourceQuests={96605},g={
 r(1230564,{learnedAt=20,requireSkill=171,skillID=2937})}}),

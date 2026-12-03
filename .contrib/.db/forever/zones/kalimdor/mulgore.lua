@@ -489,6 +489,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				cost = {{ "i", 14047, 20 }},	-- Runecloth
 				races = HORDE_ONLY,
+				repeatable = true,
 				lvl = 50,
 			}),
 			q(97927, {	-- Camping 101: Alchemy [Mulgore]
