@@ -1588,385 +1588,8 @@ root(ROOTS.Craftables, {
 	prof(HERBALISM, {
 		description = "It is beneficial to gather all herbs in the area even if you only need specific herbs because the node spawns are often connected.",
 		groups = {
-			header(HEADERS.Spell, 2366, appendAllGroups(sharedData({ requireSkill = HERBALISM, }, {	-- Herb Gathering
-				-- Nodes:
-				o(142141, {	-- Arthas' Tears (Scourge)
-					learnedAt = 220,
-					maps = {
-						EASTERN_PLAGUELANDS,
-						RAZORFEN_DOWNS,
-						STRATHOLME,
-						WESTERN_PLAGUELANDS,
-					},
-				}),
-				o(176642, {	-- Arthas' Tears (Felwood)
-					learnedAt = 220,
-					maps = { FELWOOD },
-				}),
-				o(176589, {	-- Black Lotus
-					description = "Black Lotus is a rare spawn, and can spawn in place of other herbs.",
-					learnedAt = 300,
-					maps = {
-						SILITHUS,
-						BURNING_STEPPES,
-						EASTERN_PLAGUELANDS,
-						WINTERSPRING,
-					},
-				}),
-				o(142143, {	-- Blindweed
-					maps = { SWAMP_OF_SORROWS },
-					learnedAt = 235,
-				}),
-				o(1621, {	-- Briarthorn
-					learnedAt = 70,
-					maps = {
-						DARKSHORE,
-						DUSKWOOD,
-						HILLSBRAD_FOOTHILLS,
-						STONETALON_MOUNTAINS,
-						WETLANDS,
-						ASHENVALE,
-						REDRIDGE_MOUNTAINS,
-						SILVERPINE_FOREST,
-					},
-				}),
-				o(3729, {	-- Briarthorn (The Barrens)
-					-- Note: This node get replaced by o(1621) at an unknown point between MOP and TWW.
-					learnedAt = 70,
-					maps = {
-						THE_BARRENS
-					},
-				}),
-				o(1622, {	-- Bruiseweed
-					learnedAt = 100,
-					maps = {
-						ASHENVALE,
-						DUSKWOOD,
-						HILLSBRAD_FOOTHILLS,
-						STONETALON_MOUNTAINS,
-						REDRIDGE_MOUNTAINS,
-						THOUSAND_NEEDLES,
-						WETLANDS,
-					},
-				}),
-				o(3730, {	-- Bruiseweed (The Barrens/Stonetalon Mountains)
-					-- Note: This node get replaced by o(1622) at an unknown point between MOP and TWW.
-					learnedAt = 100,
-					maps = {
-						THE_BARRENS
-					},
-				}),
-				o(2044, {	-- Dragon's Teeth [CATA+] / Wintersbite
-					maps = { ALTERAC_MOUNTAINS },
-					learnedAt = 195,
-				}),
-				o(176584, {	-- Dreamfoil
-					learnedAt = 270,
-					maps = {
-						BURNING_STEPPES,
-						SILITHUS,
-						AZSHARA,
-						EASTERN_PLAGUELANDS,
-						UNGORO_CRATER,
-						WESTERN_PLAGUELANDS,
-					},
-				}),
-				o(176693, {	-- Dreamfoil (Felwood)
-					learnedAt = 270,
-					maps = { FELWOOD },
-				}),
-				o(1619, {	-- Earthroot
-					learnedAt = 15,
-					maps = {
-						DUN_MOROGH,
-						DUROTAR,
-						ELWYNN_FOREST,
-						MULGORE,
-						SILVERPINE_FOREST,
-						TELDRASSIL,
-						TIRISFAL_GLADES,
-						WESTFALL,
-						DARKSHORE,
-						REDRIDGE_MOUNTAINS,
-					},
-				}),
-				o(3726, {	-- Earthroot (The Barrens)
-					-- Note: This node get replaced by o(1619) at an unknown point between MOP and TWW.
-					maps = { THE_BARRENS },
-					learnedAt = 15,
-				}),
-				o(2042, {	-- Fadeleaf
-					learnedAt = 160,
-					maps = {
-						ALTERAC_MOUNTAINS,
-						ARATHI_HIGHLANDS,
-						DUSTWALLOW_MARSH,
-						STRANGLETHORN_VALE,
-					},
-				}),
-				o(2866, {	-- Firebloom
-					learnedAt = 205,
-					maps = {
-						BADLANDS,
-						SEARING_GORGE,
-						TANARIS,
-						BLASTED_LANDS,
-					},
-				}),
-				o(142144, {	-- Ghost Mushroom
-					coords = {
-						{ 58.0, 41.2, THE_HINTERLANDS },
-						{ 55.8, 68.1, THE_HINTERLANDS },
-						{ 57.0, 81.0, THE_HINTERLANDS },
-					},
-					learnedAt = 245,
-				}),
-				o(176583, {	-- Golden Sansam
-					learnedAt = 260,
-					maps = {
-						SILITHUS,
-						UNGORO_CRATER,
-						AZSHARA,
-						BURNING_STEPPES,
-						EASTERN_PLAGUELANDS,
-						FERALAS,
-						THE_HINTERLANDS,
-					},
-				}),
-				o(176638, {	-- Golden Sansam (Felwood)
-					learnedAt = 260,
-					maps = { FELWOOD },
-				}),
-				o(2046, {	-- Goldthorn
-					learnedAt = 170,
-					maps = {
-						ARATHI_HIGHLANDS,
-						DUSTWALLOW_MARSH,
-						FERALAS,
-						THE_HINTERLANDS,
-						ALTERAC_MOUNTAINS,
-						STRANGLETHORN_VALE,
-						SWAMP_OF_SORROWS,
-					},
-				}),
-				o(1628, {	-- Grave Moss
-					coords = {
-						{ 20.0, 40.0, DUSKWOOD },	-- Raven Hill Cemetery
-						{ 50.0, 58.0, DESOLACE },
-						{ 80.0, 71.0, DUSKWOOD },
-					},
-					learnedAt = 120,
-				}),
-				o(142145, {	-- Gromsblood
-					coords = {
-						{ 84.1, 71.65, ASHENVALE },	-- Felfire Hill
-						{ 53.5, 46.5, BLASTED_LANDS },
-						{ 50.0, 80.0, DESOLACE },
-					},
-					learnedAt = 250,
-				}),
-				o(176637, {	-- Gromsblood (Felwood)
-					learnedAt = 250,
-					maps = { FELWOOD },
-				}),
-				o(176588, {	-- Icecap
-					learnedAt = 290,
-					maps = { WINTERSPRING },
-				}),
-				o(2043, {	-- Khadgar's Whisker
-					learnedAt = 185,
-					maps = {
-						ARATHI_HIGHLANDS,
-						DUSTWALLOW_MARSH,
-						FERALAS,
-						ALTERAC_MOUNTAINS,
-						AZSHARA,
-						BADLANDS,
-						STRANGLETHORN_VALE,
-						SWAMP_OF_SORROWS,
-					},
-				}),
-				o(1624, {	-- Kingsblood
-					learnedAt = 125,
-					maps = {
-						ARATHI_HIGHLANDS,
-						DUSKWOOD,
-						WETLANDS,
-						ALTERAC_MOUNTAINS,
-						ASHENVALE,
-						BADLANDS,
-						DESOLACE,
-						DUSTWALLOW_MARSH,
-						HILLSBRAD_FOOTHILLS,
-						STONETALON_MOUNTAINS,
-						STRANGLETHORN_VALE,
-						SWAMP_OF_SORROWS,
-						THOUSAND_NEEDLES,
-					},
-				}),
-				o(2041, {	-- Liferoot
-					learnedAt = 150,
-					maps = {
-						ARATHI_HIGHLANDS,
-						DUSTWALLOW_MARSH,
-						THE_HINTERLANDS,
-						WETLANDS,
-						ALTERAC_MOUNTAINS,
-						DESOLACE,
-						FERALAS,
-						HILLSBRAD_FOOTHILLS,
-						STRANGLETHORN_VALE,
-						SWAMP_OF_SORROWS,
-						WESTERN_PLAGUELANDS,
-					},
-				}),
-				o(1620, {	-- Mageroyal
-					learnedAt = 50,
-					maps = {
-						DARKSHORE,
-						LOCH_MODAN,
-						SILVERPINE_FOREST,
-						TELDRASSIL,
-						WESTFALL,
-						WETLANDS,
-						ASHENVALE,
-						REDRIDGE_MOUNTAINS,
-					},
-				}),
-				o(3727, {	-- Mageroyal (The Barrens)
-					-- Note: This node get replaced by o(1620) at an unknown point between MOP and TWW.
-					learnedAt = 50,
-					maps = {
-						THE_BARRENS
-					},
-				}),
-				o(176586, {	-- Mountain Silversage
-					learnedAt = 280,
-					maps = {
-						AZSHARA,
-						BURNING_STEPPES,
-						EASTERN_PLAGUELANDS,
-						SILITHUS,
-						UNGORO_CRATER,
-						WINTERSPRING,
-					},
-				}),
-				o(176640, {	-- Mountain Silversage (Felwood)
-					learnedAt = 280,
-					maps = { FELWOOD },
-				}),
-				o(1618, {	-- Peacebloom
-					maps = {
-						DARKSHORE,
-						DUN_MOROGH,
-						DUROTAR,
-						ELWYNN_FOREST,
-						LOCH_MODAN,
-						MULGORE,
-						SILVERPINE_FOREST,
-						TELDRASSIL,
-						TIRISFAL_GLADES,
-						WESTFALL,
-					},
-				}),
-				o(3724, {	-- Peacebloom (The Barrens)
-					-- Note: This node get replaced by o(1618) at an unknown point between MOP and TWW.
-					maps = {
-						THE_BARRENS
-					},
-				}),
-				o(142140, {	-- Purple Lotus
-					maps = {
-						AZSHARA,
-						FERALAS,
-						STRANGLETHORN_VALE,
-						TANARIS,
-						THE_HINTERLANDS,
-					},
-					learnedAt = 210,
-				}),
-				o(1617, {	-- Silverleaf
-					maps = {
-						DARKSHORE,
-						DUN_MOROGH,
-						DUROTAR,
-						ELWYNN_FOREST,
-						LOCH_MODAN,
-						MULGORE,
-						SILVERPINE_FOREST,
-						TELDRASSIL,
-						TIRISFAL_GLADES,
-						WESTFALL,
-					},
-				}),
-				o(3725, {	-- Silverleaf (The Barrens)
-					-- Note: This node get replaced by o(1617) at an unknown point between MOP and TWW.
-					maps = {
-						THE_BARRENS
-					},
-				}),
-				o(176587, {	-- Sorrowmoss [CATA+] / Plaguebloom
-					learnedAt = 285,
-					maps = {
-						EASTERN_PLAGUELANDS,
-						WESTERN_PLAGUELANDS,
-					},
-				}),
-				o(176641, {	-- Plaguebloom (Felwood)
-					learnedAt = 285,
-					maps = { FELWOOD },
-				}),
-				o(2045, {	-- Stranglekelp
-					learnedAt = 85,
-					maps = {
-						ASHENVALE,
-						DARKSHORE,
-						DUSTWALLOW_MARSH,
-						HILLSBRAD_FOOTHILLS,
-						SILVERPINE_FOREST,
-						SWAMP_OF_SORROWS,
-						THE_HINTERLANDS,
-						WESTFALL,
-						WETLANDS,
-						AZSHARA,
-						DESOLACE,
-						STRANGLETHORN_VALE,
-						THE_BARRENS,
-					},
-				}),
-				o(142142, {	-- Sungrass
-					learnedAt = 230,
-					maps = {
-						AZSHARA,
-						BLASTED_LANDS,
-						FERALAS,
-						THE_HINTERLANDS,
-						UNGORO_CRATER,
-						WESTERN_PLAGUELANDS,
-						EASTERN_PLAGUELANDS,
-					},
-				}),
-				o(176636, {	-- Sungrass (Felwood)
-					learnedAt = 230,
-					maps = { FELWOOD },
-				}),
-				o(1623, {	-- Wild Steelbloom
-					learnedAt = 115,
-					maps = {
-						STRANGLETHORN_VALE,
-						THOUSAND_NEEDLES,
-						ARATHI_HIGHLANDS,
-						STONETALON_MOUNTAINS,
-						WETLANDS,
-					},
-				}),
-			}),
-			{	-- Herbs:
+			header(HEADERS.Spell, 2366, {	-- Herb Gathering
 				i(8836, {	-- Arthas' Tears
-					providers = {
-						{ "o", 142141 },	-- Arthas' Tears (Scourge)
-						{ "o", 176642 },	-- Arthas' Tears (Felwood)
-					},
 				}),
 				i(13468, {	-- Black Lotus
 					maps_disp = {
@@ -1976,7 +1599,6 @@ root(ROOTS.Craftables, {
 						WINTERSPRING,
 					},
 					providers = {
-						{ "o", 176589 },	-- Black Lotus
 						{ "o", 253069 },	-- Blacker Lotus
 					},
 				}),
@@ -1984,7 +1606,6 @@ root(ROOTS.Craftables, {
 					maps_disp = {
 						SWAMP_OF_SORROWS,
 					},
-					provider = { "o", 142143 },	-- Blindweed
 				}),
 				i(2450, {	-- Briarthorn
 					maps_disp = {
@@ -1998,10 +1619,6 @@ root(ROOTS.Craftables, {
 						SILVERPINE_FOREST,
 						THE_BARRENS,
 					},
-					providers = {
-						{ "o", 1621 },	-- Briarthorn
-						{ "o", 3729 },	-- Briarthorn (The Barrens)
-					},
 				}),
 				i(2453, {	-- Bruiseweed
 					maps_disp = {
@@ -2013,16 +1630,11 @@ root(ROOTS.Craftables, {
 						THOUSAND_NEEDLES,
 						WETLANDS,
 					},
-					providers = {
-						{ "o", 1622 },	-- Bruiseweed
-						{ "o", 3730 },	-- Bruiseweed (The Barrens/Stonetalon Mountains)
-					},
 				}),
 				i(3819, {	-- Dragon's Teeth [CATA+] / Wintersbite
 					maps_disp = {
 						ALTERAC_MOUNTAINS,
 					},
-					provider = { "o", 2044 },	-- Dragon's Teeth [CATA+] / Wintersbite
 				}),
 				i(13463, {	-- Dreamfoil
 					maps_disp = {
@@ -2036,8 +1648,6 @@ root(ROOTS.Craftables, {
 						ZULGURUB,
 					},
 					providers = {
-						{ "o", 176584 },	-- Dreamfoil
-						{ "o", 176693 },	-- Dreamfoil (Felwood)
 						{ "o", 180168 },	-- Dreamfoil (Zul'Gurub)
 					},
 				}),
@@ -2055,10 +1665,6 @@ root(ROOTS.Craftables, {
 						REDRIDGE_MOUNTAINS,
 						THE_BARRENS,
 					},
-					providers = {
-						{ "o", 1619 },	-- Earthroot
-						{ "o", 3726 },	-- Earthroot (The Barrens)
-					},
 				}),
 				i(3818, {	-- Fadeleaf
 					maps_disp = {
@@ -2067,7 +1673,6 @@ root(ROOTS.Craftables, {
 						DUSTWALLOW_MARSH,
 						STRANGLETHORN_VALE,
 					},
-					provider = { "o", 2042 },	-- Fadeleaf
 				}),
 				i(4625, {	-- Firebloom
 					maps_disp = {
@@ -2076,13 +1681,11 @@ root(ROOTS.Craftables, {
 						TANARIS,
 						BLASTED_LANDS,
 					},
-					provider = { "o", 2866 },	-- Firebloom
 				}),
 				i(8845, {	-- Ghost Mushroom
 					maps_disp = {
 						THE_HINTERLANDS,
 					},
-					provider = { "o", 142144 },	-- Ghost Mushroom
 				}),
 				i(13464, {	-- Golden Sansam
 					maps_disp = {
@@ -2097,8 +1700,6 @@ root(ROOTS.Craftables, {
 						ZULGURUB,
 					},
 					providers = {
-						{ "o", 176583 },	-- Golden Sansam
-						{ "o", 176638 },	-- Golden Sansam (Felwood)
 						{ "o", 180167 },	-- Golden Sansam (Zul'Gurub)
 					},
 				}),
@@ -2112,14 +1713,12 @@ root(ROOTS.Craftables, {
 						STRANGLETHORN_VALE,
 						SWAMP_OF_SORROWS,
 					},
-					provider = { "o", 2046 },	-- Goldthorn
 				}),
 				i(3369, {	-- Grave Moss
 					maps_disp = {
 						DESOLACE,
 						DUSKWOOD,
 					},
-					provider = { "o", 1628 },	-- Grave Moss
 				}),
 				i(8846, {	-- Gromsblood
 					maps_disp = {
@@ -2127,23 +1726,11 @@ root(ROOTS.Craftables, {
 						BLASTED_LANDS,
 						DESOLACE,
 					},
-					providers = {
-						{ "o", 142145 },	-- Gromsblood
-						{ "o", 176637 },	-- Gromsblood
-					},
 				}),
 				applyclassicphase(SOD_PHASE_SIX, i(234012, {	-- Hive Thistle
-					providers = {
-						{ "o", 176589 },	-- Black Lotus
-						{ "o", 176584 },	-- Dreamfoil
-						{ "o", 176583 },	-- Golden Sansam
-						{ "o", 176586 },	-- Mountain Silversage
-						{ "o", 142142 },	-- Sungrass
-					},
 				})),
 				i(13467, {	-- Icecap
 					maps_disp = { WINTERSPRING },
-					provider = { "o", 176588 },	-- Icecap
 				}),
 				i(3358, {	-- Khadgar's Whisker
 					maps_disp = {
@@ -2156,7 +1743,6 @@ root(ROOTS.Craftables, {
 						STRANGLETHORN_VALE,
 						SWAMP_OF_SORROWS,
 					},
-					provider = { "o", 2043 },	-- Khadgar's Whisker
 				}),
 				i(3356, {	-- Kingsblood
 					maps_disp = {
@@ -2174,7 +1760,6 @@ root(ROOTS.Craftables, {
 						SWAMP_OF_SORROWS,
 						THOUSAND_NEEDLES,
 					},
-					provider = { "o", 1624 },	-- Kingsblood
 				}),
 				i(3357, {	-- Liferoot
 					maps_disp = {
@@ -2190,7 +1775,6 @@ root(ROOTS.Craftables, {
 						SWAMP_OF_SORROWS,
 						WESTERN_PLAGUELANDS,
 					},
-					provider = { "o", 2041 },	-- Liferoot
 				}),
 				i(785, {	-- Mageroyal
 					maps_disp = {
@@ -2202,10 +1786,6 @@ root(ROOTS.Craftables, {
 						WETLANDS,
 						ASHENVALE,
 						REDRIDGE_MOUNTAINS,
-					},
-					providers = {
-						{ "o", 1620 },	-- Mageroyal
-						{ "o", 3727 },	-- Mageroyal (The Barrens)
 					},
 				}),
 				i(13465, {	-- Mountain Silversage
@@ -2220,8 +1800,6 @@ root(ROOTS.Craftables, {
 						WINTERSPRING,
 					},
 					providers = {
-						{ "o", 176586 },	-- Mountain Silversage
-						{ "o", 176640 },	-- Mountain Silversage (Felwood)
 						{ "o", 180166 },	-- Mountain Silversage (Zul'Gurub)
 					},
 				}),
@@ -2238,10 +1816,6 @@ root(ROOTS.Craftables, {
 						TIRISFAL_GLADES,
 						WESTFALL,
 					},
-					providers = {
-						{ "o", 1618 },	-- Peacebloom
-						{ "o", 3724 },	-- Peacebloom (The Barrens)
-					},
 				}),
 				i(8831, {	-- Purple Lotus
 					maps_disp = {
@@ -2253,7 +1827,6 @@ root(ROOTS.Craftables, {
 						ZULGURUB,
 					},
 					providers = {
-						{ "o", 142140 },	-- Purple Lotus
 						{ "o", 180165 },	-- Purple Lotus (Zul'Gurub)
 					},
 				}),
@@ -2270,20 +1843,12 @@ root(ROOTS.Craftables, {
 						TIRISFAL_GLADES,
 						WESTFALL,
 					},
-					providers = {
-						{ "o", 1617 },	-- Silverleaf
-						{ "o", 3725 },	-- Silverleaf (The Barrens)
-					},
 				}),
 				i(13466, {	-- Sorrowmoss [CATA+] / Plaguebloom
 					maps_disp = {
 						EASTERN_PLAGUELANDS,
 						FELWOOD,
 						WESTERN_PLAGUELANDS,
-					},
-					providers = {
-						{ "o", 176587 },	-- Sorrowmoss [CATA+] / Plaguebloom
-						{ "o", 176641 },	-- Plaguebloom (Felwood)
 					},
 				}),
 				i(3820, {	-- Stranglekelp
@@ -2302,7 +1867,6 @@ root(ROOTS.Craftables, {
 						STRANGLETHORN_VALE,
 						THE_BARRENS,
 					},
-					provider = { "o", 2045 },	-- Stranglekelp
 				}),
 				i(8838, {	-- Sungrass
 					maps_disp = {
@@ -2315,8 +1879,6 @@ root(ROOTS.Craftables, {
 						EASTERN_PLAGUELANDS,
 					},
 					providers = {
-						{ "o", 142142 },	-- Sungrass
-						{ "o", 176636 },	-- Sungrass (Felwood)
 						{ "o", 180164 },	-- Sungrass (Zul'Gurub)
 					},
 				}),
@@ -2335,12 +1897,6 @@ root(ROOTS.Craftables, {
 						REDRIDGE_MOUNTAINS,
 						THE_BARRENS,
 					},
-					providers = {
-						{ "o", 1621 },	-- Briarthorn
-						{ "o", 1620 },	-- Mageroyal
-						{ "o", 3729 },	-- Briarthorn (The Barrens)
-						{ "o", 3727 },	-- Mageroyal (The Barrens)
-					},
 				}),
 				i(3355, {	-- Wild Steelbloom
 					maps_disp = {
@@ -2350,12 +1906,10 @@ root(ROOTS.Craftables, {
 						STONETALON_MOUNTAINS,
 						WETLANDS,
 					},
-					provider = { "o", 1623 },	-- Wild Steelbloom
 				}),
 				i(8153, {	-- Wildvine
-					provider = { "o", 142140 },	-- Purple Lotus
 				}),
-			})),
+			}),
 			filter(MISC, {
 				i(11020, {	-- Evergreen Pouch
 					cost = {
@@ -2786,296 +2340,6 @@ root(ROOTS.Craftables, {
 		groups = {
 			spell(2575, {	-- Mining
 				groups = appendAllGroups(
-					sharedData({ requireSkill = MINING, }, {	-- Nodes:
-						-- Copper
-						o(1731, {	-- Copper Vein
-							maps = {
-								DARKSHORE,
-								DUN_MOROGH,
-								DUROTAR,
-								ELWYNN_FOREST,
-								LOCH_MODAN,
-								MULGORE,
-								SILVERPINE_FOREST,
-								TIRISFAL_GLADES,
-								WESTFALL,
-								THE_BARRENS,
-							},
-						}),
-						o(2055, {	-- Copper Vein (Redridge Mountains - Rethban Ore)
-						-- Note: This node reportedly was replaced by o(1731) with Cata during retail, but the same is not happening on classic Cata+
-							coord = { 20.7, 27.0, REDRIDGE_MOUNTAINS },	-- Rethban Caverns
-						}),
-						o(103713, {	-- Copper Vein (The Barrens - Horde only)
-							-- Note: This node get removed at an unknown point between MOP and TWW.
-							coord = { 47.9, 87.2, THE_BARRENS },	-- Bael Modan Excavation
-							races = HORDE_ONLY,
-						}),
-						o(3763, {	-- Copper Vein (The Barrens - Blood Shard)
-							-- Note: This node get replaced by o(1731) at an unknown point between MOP and TWW.
-							maps = {
-								THE_BARRENS,
-							},
-						}),
-						-- Dark Iron Ore
-						o(165658, {	-- Dark Iron Deposit
-							learnedAt = 230,
-							maps = {
-								BLACKROCK_DEPTHS,
-								MOLTEN_CORE,
-								BURNING_STEPPES,
-								SEARING_GORGE,
-							},
-						}),
-						-- ____________________________________________
-						-- Gold
-						o(1734, {	-- Gold Vein
-							description = "Gold Vein is a rare spawn in place of Iron Deposits and Mithril Deposits.",
-							learnedAt = 155,
-							maps = {
-								ARATHI_HIGHLANDS,
-								BADLANDS,
-								BURNING_STEPPES,
-								DESOLACE,
-								FERALAS,
-								SEARING_GORGE,
-								TANARIS,
-								ALTERAC_MOUNTAINS,
-								AZSHARA,
-								FELWOOD,
-								STRANGLETHORN_VALE,
-								THOUSAND_NEEDLES,
-							},
-						}),
-						o(150080, {	-- Gold Vein (Blasted Lands - Horde only)
-							-- Note: This node get removed at an unknown point between MOP and TWW.
-							coord = { 50.4, 10.3, BLASTED_LANDS },	-- Nethergarde Mine
-							learnedAt = 155,
-							races = HORDE_ONLY,
-						}),
-						o(181109, {	-- Gold Vein (Felwood)
-							-- Note: This node get replaced by o(1734) at an unknown point between MOP and TWW.
-							learnedAt = 155,
-							maps = { FELWOOD },
-						}),
-						o(73941, {	-- Ooze Covered Gold Vein
-							coords = {
-								{ 76.8, 61.5, FERALAS },	-- The Writhing Deep - west
-								{ 73.5, 63.5, FERALAS },	-- The Writhing Deep - east
-								{ 66.1, 86.2, THOUSAND_NEEDLES },	-- Sunken Dig Site.
-							},
-							learnedAt = 155,
-						}),
-						-- ____________________________________________
-						-- Iron
-						o(1735, {	-- Iron Deposit
-							learnedAt = 125,
-							maps = {
-								ARATHI_HIGHLANDS,
-								BADLANDS,
-								DESOLACE,
-								ALTERAC_MOUNTAINS,
-								STRANGLETHORN_VALE,
-								THOUSAND_NEEDLES,
-							},
-						}),
-						-- ____________________________________________
-						-- Mithril
-						o(2040, {	-- Mithril Deposit
-							learnedAt = 175,
-							maps = {
-								ARATHI_HIGHLANDS,
-								BADLANDS,
-								BURNING_STEPPES,
-								FERALAS,
-								SEARING_GORGE,
-								TANARIS,
-								AZSHARA,
-							},
-						}),
-						o(150079, {	-- Mithril Deposit (Blasted Lands - Horde only)
-							-- Note: This node get removed at an unknown point between MOP and TWW.
-							coord = { 50.4, 10.3, BLASTED_LANDS },	-- Nethergarde Mine
-							learnedAt = 175,
-							races = HORDE_ONLY,
-						}),
-						o(176645, {	-- Mithril Deposit (Felwood)
-							-- Note: This node get replaced by o(2040) at an unknown point between MOP and TWW.
-							learnedAt = 175,
-							maps = { FELWOOD },
-						}),
-						o(123310, {	-- Ooze Covered Mithril Deposit
-							coords = {
-								{ 76.8, 61.5, FERALAS },	-- The Writhing Deep - west
-								{ 73.5, 63.5, FERALAS },	-- The Writhing Deep - east
-								{ 66.1, 86.2, THOUSAND_NEEDLES },	-- Sunken Dig Site.
-							},
-							learnedAt = 175,
-						}),
-						-- ____________________________________________
-						-- Obsidian Chunk
-						o(181069, {	-- Large Obsidian Chunk
-							learnedAt = 305,
-							maps = {
-								RUINS_OF_AHNQIRAJ,
-								TEMPLE_OF_AHNQIRAJ,
-								SILITHUS,
-							},
-						}),
-						o(181068, {	-- Small Obsidian Chunk
-							learnedAt = 305,
-							maps = {
-								RUINS_OF_AHNQIRAJ,
-								TEMPLE_OF_AHNQIRAJ,
-								SILITHUS,
-							},
-						}),
-						-- ____________________________________________
-						-- Silver
-						o(73940, {	-- Ooze Covered Silver Vein
-							learnedAt = 75,
-							coord = { 66.1, 86.2, THOUSAND_NEEDLES },	-- Sunken Dig Site.
-						}),
-						o(1733, {	-- Silver Vein
-							learnedAt = 75,
-							maps = {
-								ARATHI_HIGHLANDS,
-								ASHENVALE,
-								BADLANDS,
-								DESOLACE,
-								DUSKWOOD,
-								HILLSBRAD_FOOTHILLS,
-								STONETALON_MOUNTAINS,
-								WETLANDS,
-								ALTERAC_MOUNTAINS,
-								REDRIDGE_MOUNTAINS,
-								STRANGLETHORN_VALE,
-								THOUSAND_NEEDLES,
-							},
-						}),
-						o(105569, {	-- Silver Vein (The Barrens/Hillsbrad Foothills - Horde only)
-							-- Note: This node get removed at an unknown point between MOP and TWW.
-							coords = {
-								{ 27.5, 57.5, HILLSBRAD_FOOTHILLS },	-- Azureload Mine
-								{ 47.9, 87.2, THE_BARRENS },	-- Bael Modan Excavation
-							},
-							learnedAt = 75,
-							races = HORDE_ONLY,
-						}),
-						-- ____________________________________________
-						-- Thorium
-						o(177388, {	-- Ooze Covered Rich Thorium Vein
-							learnedAt = 275,
-							maps = { SILITHUS },
-						}),
-						o(123848, {	-- Ooze Covered Thorium Vein
-							learnedAt = 245,
-							coord = { 50.0, 81.2, UNGORO_CRATER },	-- The Slithering Scar
-						}),
-						o(175404, {	-- Rich Thorium Vein
-							learnedAt = 275,
-							maps = {
-								UNGORO_CRATER,
-								WINTERSPRING,
-								AZSHARA,
-								BURNING_STEPPES,
-								EASTERN_PLAGUELANDS,
-							},
-						}),
-						o(324, {	-- Small Thorium Vein
-							learnedAt = 245,
-							maps = {
-								SILITHUS,
-								UNGORO_CRATER,
-								WINTERSPRING,
-								AZSHARA,
-								BURNING_STEPPES,
-								EASTERN_PLAGUELANDS,
-								WESTERN_PLAGUELANDS,
-							},
-						}),
-						o(150082, {	-- Small Thorium Vein (Blasted Lands - Horde only)
-							-- Note: This node get replaced by o(324) at an unknown point between MOP and TWW.
-							learnedAt = 245,
-							maps = { BLASTED_LANDS },
-							races = HORDE_ONLY,
-						}),
-						o(176643, {	-- Small Thorium Vein (Felwood)
-							-- Note: This node get removed at an unknown point between MOP and TWW.
-							learnedAt = 245,
-							maps = { FELWOOD },
-						}),
-						-- ____________________________________________
-						-- Tin
-						o(1732, {	-- Tin Vein
-							learnedAt = 65,
-							maps = {
-								ASHENVALE,
-								HILLSBRAD_FOOTHILLS,
-								STONETALON_MOUNTAINS,
-								REDRIDGE_MOUNTAINS,
-								THOUSAND_NEEDLES,
-								WETLANDS,
-							},
-						}),
-						o(103711, {	-- Tin Vein (The Barrens/Hillsbrad Foothills - Horde only)
-							-- Note: This node get removed at an unknown point between MOP and TWW.
-							coords = {
-								{ 27.5, 57.5, HILLSBRAD_FOOTHILLS },	-- Azureload Mine
-								{ 47.9, 87.2, THE_BARRENS },	-- Bael Modan Excavation
-							},
-							learnedAt = 65,
-							races = HORDE_ONLY,
-						}),
-						o(2054, {	-- Tin Vein (Redridge Mountains - Rethban Ore)
-							-- Note: This node get replaced by o(1732) at an unknown point between MOP and TWW.
-							coord = { 20.7, 27.0, REDRIDGE_MOUNTAINS },	-- Rethban Caverns
-							learnedAt = 65,
-						}),
-						o(3764, {	-- Tin Vein (The Barrens - Blood Shard)
-							-- Note: This node get replaced by o(1732) at an unknown point between MOP and TWW.
-							learnedAt = 65,
-							maps = {
-								THE_BARRENS,
-							},
-						}),
-						-- ____________________________________________
-						-- Truesilver
-						o(123309, {	-- Ooze Covered Truesilver Deposit
-							coords = {
-								{ 76.8, 61.5, FERALAS },	-- The Writhing Deep - west
-								{ 73.5, 63.5, FERALAS },	-- The Writhing Deep - east
-								{ 50.0, 81.2, UNGORO_CRATER },	-- The Slithering Scar
-							},
-							learnedAt = 230,
-							maps = { SILITHUS },
-						}),
-						o(2047, {	-- Truesilver Deposit
-							learnedAt = 230,
-							maps = {
-								BADLANDS,
-								BURNING_STEPPES,
-								EASTERN_PLAGUELANDS,
-								FERALAS,
-								SEARING_GORGE,
-								TANARIS,
-								UNGORO_CRATER,
-								WINTERSPRING,
-								AZSHARA,
-							},
-						}),
-						o(150081, {	-- Truesilver Deposit (Blasted Lands - Horde only)
-							-- Note: This node get removed at an unknown point between MOP and TWW.
-							coord = { 50.4, 10.3, BLASTED_LANDS },	-- Nethergarde Mine
-							learnedAt = 230,
-							races = HORDE_ONLY,
-						}),
-						o(181108, {	-- Truesilver Deposit (Felwood)
-							-- Note: This node get replaced by o(2047) at an unknown point between MOP and TWW.
-							learnedAt = 230,
-							maps = { FELWOOD },
-						}),
-					}),
 					{
 						-- ____________________________________________
 						-- Ores
@@ -3092,7 +2356,6 @@ root(ROOTS.Craftables, {
 								WESTFALL,
 								THE_BARRENS,
 							},
-							provider = { "o", 1731 },	-- Copper Vein
 						}),
 						i(11370, {	-- Dark Iron Ore
 							maps_disp = {
@@ -3101,7 +2364,6 @@ root(ROOTS.Craftables, {
 								BURNING_STEPPES,
 								SEARING_GORGE,
 							},
-							provider = { "o", 165658 },	-- Dark Iron Deposit
 						}),
 						i(2776, {	-- Gold Ore
 							maps_disp = {
@@ -3118,10 +2380,6 @@ root(ROOTS.Craftables, {
 								AZSHARA,
 								STRANGLETHORN_VALE,
 							},
-							providers = {
-								{ "o", 1734 },	-- Gold Vein
-								{ "o", 73941 },	-- Ooze Covered Gold Vein
-							},
 						}),
 						i(2772, {	-- Iron Ore
 							maps_disp = {
@@ -3132,17 +2390,12 @@ root(ROOTS.Craftables, {
 								STRANGLETHORN_VALE,
 								THOUSAND_NEEDLES,
 							},
-							provider = { "o", 1735 },	-- Iron Deposit
 						}),
 						applyclassicphase(PHASE_FIVE, i(22203, {	-- Large Obsidian Shard
 							maps_disp = {
 								RUINS_OF_AHNQIRAJ,
 								TEMPLE_OF_AHNQIRAJ,
 								SILITHUS,
-							},
-							providers = {
-								{ "o", 181069 },	-- Large Obsidian Chunk
-								{ "o", 181068 },	-- Small Obsidian Chunk
 							},
 						})),
 						i(3858, {	-- Mithril Ore
@@ -3155,7 +2408,6 @@ root(ROOTS.Craftables, {
 								TANARIS,
 								AZSHARA,
 							},
-							provider = { "o", 2040 },	-- Mithril Deposit
 						}),
 						i(2775, {	-- Silver Ore
 							description = "Silver Veins is a rare spawn in place of Tin Veins and Iron Deposits.",
@@ -3173,20 +2425,12 @@ root(ROOTS.Craftables, {
 								STRANGLETHORN_VALE,
 								THOUSAND_NEEDLES,
 							},
-							providers = {
-								{ "o", 73940 },	-- Ooze Covered Silver Vein
-								{ "o", 1733 },	-- Silver Vein
-							},
 						}),
 						applyclassicphase(PHASE_FIVE, i(22202, {	-- Small Obsidian Shard
 							maps_disp = {
 								RUINS_OF_AHNQIRAJ,
 								TEMPLE_OF_AHNQIRAJ,
 								SILITHUS,
-							},
-							providers = {
-								{ "o", 181069 },	-- Large Obsidian Chunk
-								{ "o", 181068 },	-- Small Obsidian Chunk
 							},
 						})),
 						i(10620, {	-- Thorium Ore
@@ -3201,10 +2445,6 @@ root(ROOTS.Craftables, {
 							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
 							},
 						}),
 						i(2771, {	-- Tin Ore
@@ -3216,7 +2456,6 @@ root(ROOTS.Craftables, {
 								THOUSAND_NEEDLES,
 								WETLANDS,
 							},
-							provider = { "o", 1732 },	-- Tin Vein
 						}),
 						i(7911, {	-- Truesilver Ore
 							description = "Truesilver Deposits is a rare spawn in place of Mithril Deposits and Thorium Veins.",
@@ -3232,10 +2471,6 @@ root(ROOTS.Craftables, {
 								WINTERSPRING,
 								AZSHARA,
 							},
-							providers = {
-								{ "o", 123309 },	-- Ooze Covered Truesilver Deposit
-								{ "o", 2047 },	-- Truesilver Deposit
-							},
 						}),
 						-- ____________________________________________
 						-- Stones:
@@ -3249,7 +2484,6 @@ root(ROOTS.Craftables, {
 								THOUSAND_NEEDLES,
 								WETLANDS,
 							},
-							provider = { "o", 1732 },	-- Tin Vein
 						}),
 						i(12365, {	-- Dense Stone
 							maps_disp = {
@@ -3263,10 +2497,6 @@ root(ROOTS.Craftables, {
 							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
 							},
 						}),
 						i(2838, {	-- Heavy Stone
@@ -3278,7 +2508,6 @@ root(ROOTS.Craftables, {
 								STRANGLETHORN_VALE,
 								THOUSAND_NEEDLES,
 							},
-							provider = { "o", 1735 },	-- Iron Deposit
 						}),
 						i(2835, {	-- Rough Stone
 							maps_disp = {
@@ -3293,7 +2522,6 @@ root(ROOTS.Craftables, {
 								WESTFALL,
 								THE_BARRENS,
 							},
-							provider = { "o", 1731 },	-- Copper Vein
 						}),
 						i(7912, {	-- Solid Stone
 							maps_disp = {
@@ -3305,7 +2533,6 @@ root(ROOTS.Craftables, {
 								FELWOOD,
 								ZULGURUB,
 							},
-							provider = { "o", 2040 },	-- Mithril Deposit
 						}),
 						-- ____________________________________________
 						--
@@ -3328,17 +2555,10 @@ root(ROOTS.Craftables, {
 							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
 							},
 						}),
 						i(9262, {	-- Black Vitriol
 							description = "This gem is most reliably obtained from mining veins, although the droprate is 1%.",
-							providers = {
-								{ "o", 2040 },	-- Mithril Deposit
-								{ "o", 324 },	-- Small Thorium Vein
-							},
 						}),
 						i(11382, {	-- Blood of the Mountain
 							maps_disp = {
@@ -3347,7 +2567,6 @@ root(ROOTS.Craftables, {
 								BURNING_STEPPES,
 								SEARING_GORGE,
 							},
-							provider = { "o", 165658 },	-- Dark Iron Deposit
 						}),
 						i(8150, {	-- Deeprock Salt
 							description = "Can drop from any highlevel earth elemental and construct creatures, and miners can get additional yield from mining the corpse.",
@@ -3377,10 +2596,6 @@ root(ROOTS.Craftables, {
 								TANARIS,
 								AZSHARA,
 							},
-							providers = {
-								{ "o", 2040 },	-- Mithril Deposit
-								{ "o", 2047 },	-- Truesilver Deposit
-							},
 						}),
 						i(12800, {	-- Azerothian Diamond
 							maps_disp = {
@@ -3394,10 +2609,6 @@ root(ROOTS.Craftables, {
 							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
 							},
 						}),
 						i(12361, {	-- Blue Sapphire
@@ -3412,10 +2623,6 @@ root(ROOTS.Craftables, {
 							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
 							},
 						}),
 						i(3864, {	-- Citrine
@@ -3433,12 +2640,6 @@ root(ROOTS.Craftables, {
 								AZSHARA,
 								STRANGLETHORN_VALE,
 							},
-							providers = {
-								{ "o", 1735 },	-- Iron Deposit
-								{ "o", 2040 },	-- Mithril Deposit
-								{ "o", 1734 },	-- Gold Vein
-								{ "o", 2047 },	-- Truesilver Deposit
-							},
 						}),
 						i(12364, {	-- Huge Emerald
 							maps_disp = {
@@ -3452,10 +2653,6 @@ root(ROOTS.Craftables, {
 							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
 							},
 						}),
 						i(1529, {	-- Jade
@@ -3466,10 +2663,6 @@ root(ROOTS.Craftables, {
 								ALTERAC_MOUNTAINS,
 								STRANGLETHORN_VALE,
 								THOUSAND_NEEDLES,
-							},
-							providers = {
-								{ "o", 1735 },	-- Iron Deposit
-								{ "o", 1734 },	-- Gold Vein
 							},
 						}),
 						i(12799, {	-- Large Opal
@@ -3484,10 +2677,6 @@ root(ROOTS.Craftables, {
 							},
 							providers = {
 								{ "o", 180215 },	-- Hakkari Thorium Vein
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
 							},
 						}),
 						i(1705, {	-- Lesser Moonstone
@@ -3505,12 +2694,6 @@ root(ROOTS.Craftables, {
 								STRANGLETHORN_VALE,
 								THOUSAND_NEEDLES,
 							},
-							providers = {
-								{ "o", 1732 },	-- Tin Vein
-								{ "o", 1735 },	-- Iron Deposit
-								{ "o", 1733 },	-- Silver Vein
-								{ "o", 1734 },	-- Gold Vein
-							},
 						}),
 						i(774, {	-- Malachite
 							maps_disp = {
@@ -3525,7 +2708,6 @@ root(ROOTS.Craftables, {
 								WESTFALL,
 								THE_BARRENS,
 							},
-							provider = { "o", 1731 },	-- Copper Vein
 						}),
 						i(1206, {	-- Moss Agate
 							maps_disp = {
@@ -3536,10 +2718,6 @@ root(ROOTS.Craftables, {
 								REDRIDGE_MOUNTAINS,
 								THOUSAND_NEEDLES,
 								WETLANDS,
-							},
-							providers = {
-								{ "o", 1732 },	-- Tin Vein
-								{ "o", 1733 },	-- Silver Vein
 							},
 						}),
 						i(1210, {	-- Shadowgem
@@ -3562,11 +2740,6 @@ root(ROOTS.Craftables, {
 								THOUSAND_NEEDLES,
 								WETLANDS,
 							},
-							providers = {
-								{ "o", 1731 },	-- Copper Vein
-								{ "o", 1732 },	-- Tin Vein
-								{ "o", 1733 },	-- Silver Vein
-							},
 						}),
 						i(7910, {	-- Star Ruby
 							maps_disp = {
@@ -3583,13 +2756,7 @@ root(ROOTS.Craftables, {
 								ZULGURUB,
 							},
 							providers = {
-								{ "o", 2040 },	-- Mithril Deposit
 								{ "o", 180215 },	-- Hakkari Thorium Vein
-								{ "o", 177388 },	-- Ooze Covered Rich Thorium Vein
-								{ "o", 123848 },	-- Ooze Covered Thorium Vein
-								{ "o", 175404 },	-- Rich Thorium Vein
-								{ "o", 324 },	-- Small Thorium Vein
-								{ "o", 2047 },	-- Truesilver Deposit
 							},
 						}),
 						i(818, {	-- Tigerseye
@@ -3605,7 +2772,6 @@ root(ROOTS.Craftables, {
 								WESTFALL,
 								THE_BARRENS,
 							},
-							provider = { "o", 1731 },	-- Copper Vein
 						}),
 					})
 				),
