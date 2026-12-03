@@ -514,6 +514,8 @@ L.FOLLOWERS_CHECKBOX = "|T" .. _.asset("Expansion_WOD") .. ":0|t 추종자 및 �
 L.FOLLOWERS_CHECKBOX_TOOLTIP = "추종자와 용사를 추적하려면 이 옵션을 활성화하세요.\n\n예: 주둔지 추종자, 군단 직업 전당 용사, 격전의 아제로스 전쟁 활동 부하, 어둠땅 모험가."
 L.FOR_CREATURES_CHECKBOX = "몬스터"
 L.FOR_CREATURES_CHECKBOX_TOOLTIP = "몬스터의 획득처를 보려면 이 옵션을 활성화하세요."
+L.FOR_GATHERING_NODES_CHECKBOX = "채집 지점"
+L.FOR_GATHERING_NODES_CHECKBOX_TOOLTIP = "아이템을 주는 약초, 광맥, 낚시 지점을 획득처로 보려면 이 옵션을 활성화하세요."
 L.FOR_THINGS_CHECKBOX = "항목"
 L.FOR_THINGS_CHECKBOX_TOOLTIP = "항목의 획득처를 보려면 이 옵션을 활성화하세요."
 L.FOR_UNSORTED_CHECKBOX = "미분류"
@@ -1268,6 +1270,7 @@ localize(L.HEADER_NAMES, {
 	[-634] = "층 1",
 	[-635] = "층 2",
 	[-636] = "층 3",
+	[-647] = "채집",
 	[-724] = "동부 왕국의 장로",
 	[-725] = "칼림도어의 장로",
 	[-726] = "얼라이언스의 장로",

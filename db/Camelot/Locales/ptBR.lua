@@ -515,6 +515,8 @@ L.FOLLOWERS_CHECKBOX = "|T" .. _.asset("Expansion_WOD") .. ":0|t Seguidores & Co
 L.FOLLOWERS_CHECKBOX_TOOLTIP = "Ative esta opção para acompanhar seguidores e campeões.\n\nEx.: Seguidores da Guarnição, Campeões do Salão da Classe de Legion, Lacaios de Campanha de BFA e Aventureiros de SL."
 L.FOR_CREATURES_CHECKBOX = "Para Criaturas"
 L.FOR_CREATURES_CHECKBOX_TOOLTIP = "Ative esta opção se quiser ver os Locais de Origem de Criaturas."
+L.FOR_GATHERING_NODES_CHECKBOX = "Para Pontos de Coleta"
+L.FOR_GATHERING_NODES_CHECKBOX_TOOLTIP = "Ative esta opção se quiser ver como Locais de Origem as ervas, os veios de minério e os cardumes que fornecem um item."
 L.FOR_THINGS_CHECKBOX = "Para Coisas"
 L.FOR_THINGS_CHECKBOX_TOOLTIP = "Ative esta opção se quiser ver os Locais de Origem de Coisas."
 L.FOR_UNSORTED_CHECKBOX = "Para Não Classificados"
@@ -1270,6 +1272,7 @@ localize(L.HEADER_NAMES, {
 	[-634] = "Nível 1",
 	[-635] = "Nível 2",
 	[-636] = "Nível 3",
+	[-647] = "Coleta",
 	[-724] = "Anciãos dos Reinos do Leste",
 	[-725] = "Anciãos de Kalimdor",
 	[-726] = "Anciãos da Aliança",

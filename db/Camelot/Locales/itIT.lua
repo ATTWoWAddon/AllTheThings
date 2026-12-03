@@ -513,6 +513,8 @@ L.FOLLOWERS_CHECKBOX = "|T" .. _.asset("Expansion_WOD") .. ":0|t Seguaci & Avven
 L.FOLLOWERS_CHECKBOX_TOOLTIP = "Attiva questa opzione per tracciare seguaci e campioni.\n\nAd es.: seguaci della Guarnigione, campioni delle Sale di Classe di Legion, seguaci della campagna di BFA e avventurieri di SL."
 L.FOR_CREATURES_CHECKBOX = "Per le creature"
 L.FOR_CREATURES_CHECKBOX_TOOLTIP = "Attiva questa opzione se vuoi vedere le posizioni delle fonti per le creature."
+L.FOR_GATHERING_NODES_CHECKBOX = "Per i punti di raccolta"
+L.FOR_GATHERING_NODES_CHECKBOX_TOOLTIP = "Attiva questa opzione se vuoi vedere tra le posizioni delle fonti le erbe, i filoni e i banchi di pesci che danno un oggetto."
 L.FOR_THINGS_CHECKBOX = "Per le Cose"
 L.FOR_THINGS_CHECKBOX_TOOLTIP = "Attiva questa opzione se vuoi vedere le posizioni delle fonti per le Cose."
 L.FOR_UNSORTED_CHECKBOX = "Per i non ordinati"
@@ -1250,6 +1252,7 @@ localize(L.HEADER_NAMES, {
 	[-634] = "Livello 1",
 	[-635] = "Livello 2",
 	[-636] = "Livello 3",
+	[-647] = "Raccolta",
 	[-724] = "Anziani dei Regni Orientali",
 	[-725] = "Anziani di Kalimdor",
 	[-726] = "Anziani dell'Alleanza",

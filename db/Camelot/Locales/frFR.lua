@@ -515,6 +515,8 @@ L.FOLLOWERS_CHECKBOX = "|T" .. _.asset("Expansion_WOD") .. ":0|t Sujets & Compag
 L.FOLLOWERS_CHECKBOX_TOOLTIP = "Activez cette option pour suivre les sujets et les champions.\n\nPar ex. : sujets du fief, champions des domaines de classe de Legion, serviteurs de campagne de BFA et aventuriers de SL."
 L.FOR_CREATURES_CHECKBOX = "Pour les créatures"
 L.FOR_CREATURES_CHECKBOX_TOOLTIP = "Activez cette option si vous voulez voir l'emplacement des sources pour les créatures."
+L.FOR_GATHERING_NODES_CHECKBOX = "Pour les points de récolte"
+L.FOR_GATHERING_NODES_CHECKBOX_TOOLTIP = "Activez cette option si vous voulez voir parmi les emplacements des sources les herbes, gisements et bancs de poissons qui donnent un objet."
 L.FOR_THINGS_CHECKBOX = "Pour les choses"
 L.FOR_THINGS_CHECKBOX_TOOLTIP = "Activez cette option si vous voulez voir l'emplacement des sources pour les choses."
 L.FOR_UNSORTED_CHECKBOX = "Pour les non triés"
@@ -1298,6 +1300,7 @@ localize(L.HEADER_NAMES, {
 	[-634] = "Étage 1",
 	[-635] = "Étage 2",
 	[-636] = "Étage 3",
+	[-647] = "Collecte",
 	[-724] = "Les Anciens des royaumes de l'Est",
 	[-725] = "Les Anciens de Kalimdor",
 	[-726] = "Les Anciens de l'Alliance",

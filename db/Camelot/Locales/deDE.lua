@@ -518,6 +518,8 @@ L.FOLLOWERS_CHECKBOX = "|T" .. _.asset("Expansion_WOD") .. ":0|t Anhänger & Gef
 L.FOLLOWERS_CHECKBOX_TOOLTIP = "Aktiviere diese Option, um Anhänger und Champions zu verfolgen.\n\nZ. B.: Anhänger der Garnison, Champions der Klassenhallen in Legion, Kampagnengefolge in BfA und Abenteurer in SL."
 L.FOR_CREATURES_CHECKBOX = "Für Kreaturen"
 L.FOR_CREATURES_CHECKBOX_TOOLTIP = "Aktiviere diese Option, um Fundorte für Kreaturen zu sehen."
+L.FOR_GATHERING_NODES_CHECKBOX = "Für Sammelpunkte"
+L.FOR_GATHERING_NODES_CHECKBOX_TOOLTIP = "Aktiviere diese Option, um die Kräuter-, Erz- und Fischvorkommen, die einen Gegenstand liefern, als Fundorte zu sehen."
 L.FOR_THINGS_CHECKBOX = "Für Dinge"
 L.FOR_THINGS_CHECKBOX_TOOLTIP = "Aktiviere diese Option, um Fundorte für Dinge zu sehen."
 L.FOR_UNSORTED_CHECKBOX = "Für Unsortiert"
@@ -1292,6 +1294,7 @@ localize(L.HEADER_NAMES, {
 	[-634] = "Stufe 1",
 	[-635] = "Stufe 2",
 	[-636] = "Stufe 3",
+	[-647] = "Sammeln",
 	[-724] = "Die Urahnen der Östlichen Königreiche",
 	[-725] = "Die Urahnen von Kalimdor",
 	[-726] = "Die Urahnen der Allianz",
