@@ -12,11 +12,7 @@ local i = function(itemID, spellID)
 		MountDB[spellID] = itemID == 0 and item or Items[itemID]
 	end
 end
--- If the mount is obtained from an item, use i(itemID, mountID);
--- Otherwise use i(0, mountID); example if the mount is obtained from store.
--- At the end the comment should contain the mount name not item name.
--- To acquire itemID and mountID one can use wowhead. If you want mountID from wowhead it can be found in "teaches" tab as spellID
--- MissingIDs also host mountIDs that are still missing in our database. For a full list of mountID see Database Harvester > Raw > Mounts.txt
+-- For registration examples and ID lookups, see ../../../../docs/registering-pets-and-mounts.md.
 
 -- #if ANYCLASSIC
 -----------------

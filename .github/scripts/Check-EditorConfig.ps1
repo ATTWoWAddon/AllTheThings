@@ -43,7 +43,7 @@ $groups = @{
 	'documentation' = @{
 		Pathspecs = @(
 			'AGENTS.md', 'CLAUDE.md', 'README.md', 'docs/deprecated-wow-api-audit.md',
-			'docs/lorewalking-ptr.md', 'docs/settings-pages.md',
+			'docs/lorewalking-ptr.md', 'docs/registering-pets-and-mounts.md', 'docs/settings-pages.md',
 			'.contrib/Harvesters/Database Harvester/README.md',
 			':(glob).contrib/.db/**/*.md'
 		)

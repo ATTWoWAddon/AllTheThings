@@ -149,6 +149,7 @@ docs export-ignore
 /docs/deprecated-wow-api-audit.md text eol=lf
 /docs/lorewalking-ptr.md text eol=lf
 /docs/objectdb.md text eol=lf
+/docs/registering-pets-and-mounts.md text eol=lf
 /docs/settings-pages.md text eol=lf
 
 # VS Code workspace configuration

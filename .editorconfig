@@ -116,7 +116,7 @@ trim_trailing_whitespace = true
 insert_final_newline = true
 
 # Markdown documentation
-[/{AGENTS.md,CLAUDE.md,README.md,docs/deprecated-wow-api-audit.md,docs/objectdb.md,docs/lorewalking-ptr.md,docs/settings-pages.md,.contrib/Harvesters/Database Harvester/README.md,.contrib/.db/**.md}]
+[/{AGENTS.md,CLAUDE.md,README.md,docs/deprecated-wow-api-audit.md,docs/objectdb.md,docs/lorewalking-ptr.md,docs/registering-pets-and-mounts.md,docs/settings-pages.md,.contrib/Harvesters/Database Harvester/README.md,.contrib/.db/**.md}]
 charset = utf-8
 end_of_line = lf
 indent_style = space
