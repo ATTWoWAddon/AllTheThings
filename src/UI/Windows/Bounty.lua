@@ -35,16 +35,22 @@ app:CreateWindow("Bounty", {
 		}));
 	end,
 	OnUpdate = function(self, ...)
-		-- Force Debug Mode
+		-- Force Debug Mode and show completed/collected content, so every Bounty is always listed
 		local rawSettings = app.Settings:GetRawSettings("General");
-		local debugMode = app.MODE_DEBUG;
-		if not debugMode then
+		local debugMode, completedGroups, collectedThings
+			= rawSettings.DebugMode, rawSettings["Show:CompletedGroups"], rawSettings["Show:CollectedThings"];
+		local forced = not (app.MODE_DEBUG and completedGroups and collectedThings);
+		if forced then
 			rawSettings.DebugMode = true;
+			rawSettings["Show:CompletedGroups"] = true;
+			rawSettings["Show:CollectedThings"] = true;
 			app.Settings:UpdateMode();
 		end
 		self:DefaultUpdate(...);
-		if not debugMode then
+		if forced then
 			rawSettings.DebugMode = debugMode;
+			rawSettings["Show:CompletedGroups"] = completedGroups;
+			rawSettings["Show:CollectedThings"] = collectedThings;
 			app.Settings:UpdateMode();
 		end
 		return true;
