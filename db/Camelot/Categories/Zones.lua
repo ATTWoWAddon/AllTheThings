@@ -4962,10 +4962,10 @@ qo(1,{providers={{"i",253239}}})}}),
 q(92593,{awp=16001,coords={
 [2482]={{43.8,37.8}}},lvl=54,qgs={249234},r=2,sourceQuests={96992}}),
 q(92189,{awp=16001,coords={
-[2482]={{15.6,50.4}}},lvl=54,qgs={265866},r=2,g={
-qo(1,{providers={{"i",12404}}}),
-qo(2,{providers={{"i",12644}}}),
-s(308959,274718,{b=1,f=7,loc=47}),
+[2482]={{15.6,50.4}}},lvl=54,qgs={265866},r=2,requireSkill=164,g={
+qo(1,{providers={{"i",12404}},requireSkill=164}),
+qo(2,{providers={{"i",12644}},requireSkill=164}),
+s(308959,274718,{b=1,f=7,loc=47,requireSkill=164}),
 r(1252365,{b=1,itemID=251468,learnedAt=270,requireSkill=164,skillID=2938})}}),
 q(93444,{awp=16001,coords={
 [2482]={{68.6,44}}},lvl=56,qgs={41861},g={

@@ -280,6 +280,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				qg = 265866,	-- Trigg Ironhand <Repairs>
 				coord = { 15.6, 50.4, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				requireSkill = BLACKSMITHING,
 				races = ALLIANCE_ONLY,
 				lvl = 54,
 				groups = {
