@@ -271,24 +271,18 @@ root(ROOTS.Housing, {
 			isWeekly = true,
 			timeline = { ADDED_12_0_1_LAUNCH },
 			groups = {	-- All quests given by Vaeli offer 'Essence of Lumber' as a reward
-				i(280734, {	-- Warbound Pack of Champion Mistcrests
-					timeline = { ADDED_12_1_0 },
-				}),
-				i(280732, {	-- Warbound Pack of Hero Mistcrests
-					timeline = { ADDED_12_1_0 },
-				}),
-				i(280737, {	-- Warbound Pack of Veteran Mistcrests
-					timeline = { ADDED_12_1_0 },
-				}),
-				i(274070, {	-- Warbound Pack of Champion Dawncrests
-					timeline = { REMOVED_12_1_0 },
-				}),
-				i(274069, {	-- Warbound Pack of Hero Dawncrests
-					timeline = { REMOVED_12_1_0 },
-				}),
-				i(274071, {	-- Warbound Pack of Veteran Dawncrests
-					timeline = { REMOVED_12_1_0 },
-				}),
+				-- Season 3
+				i(290661, { timeline = { ADDED_12_2_0, REMOVED_13_0_0 } }),	-- Warbound Pack of Champion Prismcrests
+				i(290660, { timeline = { ADDED_12_2_0, REMOVED_13_0_0 } }),	-- Warbound Pack of Hero Prismcrests
+				i(290662, { timeline = { ADDED_12_2_0, REMOVED_13_0_0 } }),	-- Warbound Pack of Veteran Prismcrests
+				-- Season 2
+				i(280734, { timeline = { ADDED_12_1_0, REMOVED_12_2_0 } }),	-- Warbound Pack of Champion Mistcrests
+				i(280732, { timeline = { ADDED_12_1_0, REMOVED_12_2_0 } }),	-- Warbound Pack of Hero Mistcrests
+				i(280737, { timeline = { ADDED_12_1_0, REMOVED_12_2_0 } }),	-- Warbound Pack of Veteran Mistcrests
+				-- Season 1
+				i(274070, { timeline = { REMOVED_12_1_0 } }),	-- Warbound Pack of Champion Dawncrests
+				i(274069, { timeline = { REMOVED_12_1_0 } }),	-- Warbound Pack of Hero Dawncrests
+				i(274071, { timeline = { REMOVED_12_1_0 } }),	-- Warbound Pack of Veteran Dawncrests
 				-- Maybe do this better somehow. Technically this item should be a 'cost' on a symlink group attached to the respective Housing Lumberjack NPCs in both neighborhoods...  then could have proper coords on the NPC and cost indicator
 				i(269010, {	-- Essence of Lumber
 					description =

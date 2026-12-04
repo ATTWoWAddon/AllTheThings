@@ -8,7 +8,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 		groups = {
 			i(258556, {timeline = { ADDED_12_0_1_SEASONSTART, REMOVED_12_1_0 }}),	-- Thalassian Token of Merit (S1)
 			i(269862, {timeline = { ADDED_12_1_0, REMOVED_12_2_0 }}),	-- Thalassian Token of Merit (S2)
-			--i(XXXXX, {timeline = { ADDED_12_2_0_SEASONSTART, REMOVED_13_0_X_LAUNCH }}),	-- Thalassian Token of Merit (S3)
+			i(284394, {timeline = { ADDED_12_2_0, REMOVED_13_0_0 }}),	-- Thalassian Token of Merit (S3)
 		},
 	}),
 });

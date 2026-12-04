@@ -4,6 +4,7 @@
 
 local THALASSIAN_TOKEN_OF_MERIT_S1 = 258556;
 local THALASSIAN_TOKEN_OF_MERIT_S2 = 269862;
+local THALASSIAN_TOKEN_OF_MERIT_S3 = 284394;
 
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 	n(VENDORS, {
@@ -640,7 +641,15 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 			groups = {
 				-- All seasons
 				i(263934, {	-- Chest of Gold
-					cost = { { "i", THALASSIAN_TOKEN_OF_MERIT_S1, 2 } },
+					cost = { { "i",
+						-- #if AFTER 12.2.0
+						THALASSIAN_TOKEN_OF_MERIT_S3,
+						-- #elseif AFTER 12.1.0
+						THALASSIAN_TOKEN_OF_MERIT_S2,
+						-- #else
+						THALASSIAN_TOKEN_OF_MERIT_S1,
+						-- #endif
+					2 } },
 				}),
 				-- Season 1
 				i(246752, {	-- Celebratory Pack of Hero Dawncrests
@@ -673,6 +682,18 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 					timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 				}),
 				-- Season 3
+				i(284396, {	-- Celebratory Pack of Hero Prismcrests
+					cost = { { "i", THALASSIAN_TOKEN_OF_MERIT_S3, 2 } },
+					timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
+				}),
+				i(284395, {	-- Triumphant Satchel of Champion Prismcrests
+					cost = { { "i", THALASSIAN_TOKEN_OF_MERIT_S3, 1 } },
+					timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
+				}),
+				i(289896, {	-- Worldcore Jewelbinder
+					cost = { { "i", THALASSIAN_TOKEN_OF_MERIT_S3, 6 } },
+					timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
+				}),
 			},
 		}),
 		n(243160, {	-- Zalle <Reagents>
