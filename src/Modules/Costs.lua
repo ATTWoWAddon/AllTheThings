@@ -608,7 +608,9 @@ local function SendUpdatesToNextCostLinks(c, refresh)
 		costs, providers, qss = c.cost, c.providers, c.qss
 		-- update quest starter items: they count as a cost of the quest they start (see DoCollectibleCheckForItemRef)
 		if qss and type(qss) == "table" then
+			local Timing = app.Timing
 			for i=1,#qss do
+				if Timing and Timing.Enabled then Timing.Count("cost update asked for a quest starter item") end
 				QueueCostTypeUpdate("i", qss[i], refresh, true)
 				sentUpdates = true
 			end

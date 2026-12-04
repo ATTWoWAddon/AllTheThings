@@ -4,9 +4,10 @@
 --   /run AllTheThings.Timing.Start()		starts (or restarts) a recording
 --   /run AllTheThings.Timing.Report()		prints the largest totals so far (pass a number for more rows)
 --   /run AllTheThings.Timing.Stop()		stops recording; the totals stay for Report
+--   /run AllTheThings.Timing.StartOnNextLoad()	records from the next login or /reload on, to see the startup work
 -- Totals overlap: e.g. a Window update which runs from a Callback counts in both.
 -- Callbacks are named after the file and line which scheduled them.
-local _, app = ...;
+local appName, app = ...;
 
 local debugprofilestop, debugstack, GetTime, pairs, table_sort, math_min
 	= debugprofilestop, debugstack, GetTime, pairs, table.sort, math.min
@@ -66,6 +67,22 @@ Timing.Stop = function()
 	ApplyEventHook()
 	app.print("Timing stopped.")
 end
+-- Starts a recording as soon as the addon's saved variables are available on the next load (once)
+Timing.StartOnNextLoad = function()
+	AllTheThingsSavedVariables.TimingOnNextLoad = true
+	app.print("Timing will start on the next login or /reload.")
+end
+local loader = CreateFrame("Frame")
+loader:RegisterEvent("ADDON_LOADED")
+loader:SetScript("OnEvent", function(self, _, addonName)
+	if addonName ~= appName then return end
+	self:UnregisterEvent("ADDON_LOADED")
+	local saved = AllTheThingsSavedVariables
+	if saved and saved.TimingOnNextLoad then
+		saved.TimingOnNextLoad = nil
+		Timing.Start()
+	end
+end)
 Timing.Report = function(rows)
 	if not StartedAt then
 		app.print("Timing has not been started: '/run AllTheThings.Timing.Start()'")
