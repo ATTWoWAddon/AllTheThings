@@ -4,13 +4,9 @@
 
 [`Lua/normalize.js`](Lua/normalize.js) normalizes localization tables in a Lua data file. It is intended for contributors who edit `text`, `description`, or `lore` tables in the parser data.
 
-The tool:
+The tool orders contiguous locale fields as `en`, `de`, `es`, `mx`, `fr`, `it`, `ko`, `pt`, `ru`, `cn`, `tw`. It follows nested and consecutive ATT `-- #if` blocks, including `#elseif`, `#elif`, and `#else`. A condition that selects the value of a single field moves with that field.
 
-- processes every `text`, `description`, and `lore` table in the selected file;
-- orders locale keys as `en`, `de`, `es`, `mx`, `fr`, `it`, `ko`, `pt`, `ru`, `cn`, and `tw`;
-- adds a commented `TODO` entry for each missing locale;
-- preserves existing locale values and existing commented locale entries; and
-- leaves an English-only table English-only instead of adding `TODO` entries.
+For each branch with translations, missing locales receive commented TODOs. Existing commented entries count as slots. English-only branches stay compact. Fields shared by several branches stay in their original scope.
 
 ### Requirements
 
@@ -89,7 +85,15 @@ text = {
 
 The tool edits the selected file in place and does not create a backup. Commit or stash unrelated work first, then review the complete diff after it runs.
 
-Use it only on localization tables containing one locale assignment per line, for example `de = "..."`, `-- de = "..."`, or `-- TODO: de = "..."`. Blank lines and content that is not recognized as a locale assignment are not retained inside a matched table.
+The tool preserves comments and blank lines. It skips tables containing Lua long-bracket locale values (such as `[[...]]`) and reports unsupported table shapes. When two entries for a locale could appear together, the tool reports both line numbers, identifies active and commented entries, and leaves the table intact. It recognizes repeated tests, `NOT`, and complementary `BEFORE`/`AFTER` tests at the same threshold. It treats other conditions, including different thresholds, as potentially overlapping.
+
+If a missing TODO would require a new conditional branch, the tool reports the locale for manual review. Check these messages alongside the diff.
+
+Run the synthetic cases and the Dragonriding Cup and Blackrock Spire regressions from the repository root:
+
+```sh
+node --test .contrib/.tools/Lua/tests/normalize.test.cjs
+```
 
 To inspect the result:
 
