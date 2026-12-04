@@ -1324,8 +1324,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 			}),
 			q(5482, {	-- Doom Weed
 				sourceQuest = 5481,	-- Gordo's Task
-				qg = 10665,	-- Junior Apothecary Holland
-				coord = { 57.5, 49.0, MAP.TIRISFAL_GLADES },
+				qg = 10665,	-- Junior Apothecary Holland <Royal Apothecary Society>
+				coord = { 58.2, 49.8, MAP.TIRISFAL_GLADES },
 				races = HORDE_ONLY,
 				lvl = 5,
 				groups = {
@@ -2060,7 +2060,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 			q(99142, {	-- Tomb Weed
 				sourceQuest = 5482,	-- Doom Weed
 				qg = 10665,	-- Junior Apothecary Holland <Royal Apothecary Society>
-				coord = { 57.5, 49.0, MAP.TIRISFAL_GLADES },
+				coord = { 58.2, 49.8, MAP.TIRISFAL_GLADES },
 				races = HORDE_ONLY,
 				lvl = 5,
 				timeline = { TIMELINE.ADDED_1_60_1 },
