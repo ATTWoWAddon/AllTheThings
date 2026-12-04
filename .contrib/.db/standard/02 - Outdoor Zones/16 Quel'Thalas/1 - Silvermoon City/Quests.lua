@@ -17,76 +17,85 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 		-- Battle Pet
 		q(94012, {	-- Lost Lil' Strider
 			--sourceQuests = { ??? },	-- ??
-			provider = { "n", 257039 },	-- Hawkrancher Saman
+			qg = 257039,	-- Hawkrancher Saman
 			coord = { 41.8, 76.4, MAP.MIDNIGHT.SILVERMOON_CITY },
 			qi = 264165,	-- Tiff (QI!)
 		}),
 		q(93965, {	-- Pet Wranglin'
-			sourceQuests = { 94012 },	-- Lost Lil' Strider
-			provider = { "n", 257039 },	-- Hawkrancher Saman
+			sourceQuest = 94012,	-- Lost Lil' Strider
+			qg = 257039,	-- Hawkrancher Saman
 			coord = { 41.8, 76.4, MAP.MIDNIGHT.SILVERMOON_CITY },
 			qi = 263871,	-- Holy Pet Leash (QI!)
 		}),
 		-- Catalyst
 		q(93687, {	-- Taste True Power
-			--sourceQuests = { ??? },	-- ??
-			provider = { "n", 243229 },	-- Eldara Dawnrunner
+			qg = 243229,	-- Eldara Dawnrunner
 			timeline = { ADDED_12_0_1_SEASONSTART, REMOVED_12_1_0 },
 			coord = { 40.2, 64.8, MAP.MIDNIGHT.SILVERMOON_CITY },
 		}),
 		q(96614, {	-- Forged Through Fire
-			--sourceQuests = { ??? },	-- ??
-			provider = { "n", 243229 },	-- Eldara Dawnrunner
+			qg = 243229,	-- Eldara Dawnrunner
 			timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 			coord = { 40.2, 64.8, MAP.MIDNIGHT.SILVERMOON_CITY },
 		}),
 		-- Crests, Season 1
 		q(94430, {	-- Adventuring Gear
-			--sourceQuests = { ??? },	-- ??
-			provider = { "n", 239676 },	-- Vaskarn
+			qg = 239676,	-- Vaskarn
 			timeline = { ADDED_12_0_1_SEASONSTART, REMOVED_12_1_0 },
 			coord = { 48.6, 62.0, MAP.MIDNIGHT.SILVERMOON_CITY },
 		}),
 		q(94417, {	-- Crests of the Dawn
-			sourceQuests = { 94430 },	-- Adventuring Gear
-			provider = { "n", 239676 },	-- Vaskarn
+			sourceQuest = 94430,	-- Adventuring Gear
+			qg = 239676,	-- Vaskarn
 			timeline = { ADDED_12_0_1_SEASONSTART, REMOVED_12_1_0 },
 			coord = { 48.6, 62.0, MAP.MIDNIGHT.SILVERMOON_CITY },
 		}),
 		q(94432, {	-- Veteran Equipment
-			sourceQuests = { 94417 },	-- Crests of the Dawn
-			provider = { "n", 239676 },	-- Vaskarn
+			sourceQuest = 94417,	-- Crests of the Dawn
+			qg = 239676,	-- Vaskarn
 			timeline = { ADDED_12_0_1_SEASONSTART, REMOVED_12_1_0 },
 			coord = { 48.6, 62.0, MAP.MIDNIGHT.SILVERMOON_CITY },
 		}),
 		q(94418, {	-- Crest Transmutation
-			sourceQuests = { 94432 },	-- Veteran Equipment
-			provider = { "n", 239676 },	-- Vaskarn
+			sourceQuest = 94432,	-- Veteran Equipment
+			qg = 239676,	-- Vaskarn
 			timeline = { ADDED_12_0_1_SEASONSTART, REMOVED_12_1_0 },
 			coord = { 48.6, 62.0, MAP.MIDNIGHT.SILVERMOON_CITY },
 		}),
 		-- Crests, Season 2
 		q(96633, {	-- Equipment Seminar
-			provider = { "n", 239676 },	-- Vaskarn
+			qg = 239676,	-- Vaskarn
 			timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 			coord = { 48.6, 62.0, MAP.MIDNIGHT.SILVERMOON_CITY },
 		}),
 		q(96635, {	-- Upgrade Practicum
-			sourceQuests = { 96633 },	-- Equipment Seminar
-			provider = { "n", 239676 },	-- Vaskarn
+			sourceQuest = 96633,	-- Equipment Seminar
+			qg = 239676,	-- Vaskarn
 			timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 			coord = { 48.6, 62.0, MAP.MIDNIGHT.SILVERMOON_CITY },
 		}),
 		q(96637, {	-- Veteran Symposium
-			sourceQuests = { 96635 },	-- Upgrade Practicum
-			provider = { "n", 239676 },	-- Vaskarn
+			sourceQuest = 96635,	-- Upgrade Practicum
+			qg = 239676,	-- Vaskarn
 			timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 			coord = { 48.6, 62.0, MAP.MIDNIGHT.SILVERMOON_CITY },
 		}),
 		q(96649, {	-- Mistcrest Capstone
-			sourceQuests = { 96637 },	-- Veteran Symposium
-			provider = { "n", 239676 },	-- Vaskarn
+			sourceQuest = 96637,	-- Veteran Symposium
+			qg = 239676,	-- Vaskarn
 			timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
+			coord = { 48.6, 62.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+		}),
+		-- Crests, Season 3
+		q(99496, {	-- Adventuring Forth
+			qg = 239676,	-- Vaskarn
+			timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
+			coord = { 48.6, 62.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+		}),
+		q(99497, {	-- Prismatic Upgrades
+			sourceQuest = 99496,	-- Adventuring Forth
+			qg = 239676,	-- Vaskarn
+			timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
 			coord = { 48.6, 62.0, MAP.MIDNIGHT.SILVERMOON_CITY },
 		}),
 		-- Sparks
@@ -107,7 +116,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 			qi = 265039,	-- Silvermoon Splendor (QI!)
 		}),
 		q(95245, {	-- Midnight: World Tour
-			provider = { "n", 235787 },	-- Lor'themar Theron
+			qg = 235787,	-- Lor'themar Theron
 			coord = { 45.4, 70.3, MAP.MIDNIGHT.SILVERMOON_CITY },
 			lvl = 90,
 		}),
@@ -123,14 +132,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 		}),
 		-- Hunt for Xal'atath
 		q(98172, {	-- Trailing Xal'atath
-			provider = { "n", 270645 },	-- Vereesa Windrunner
+			qg = 270645,	-- Vereesa Windrunner
 			coord = { 49.1, 64.6, MAP.MIDNIGHT.SILVERMOON_CITY },
 			isWeekly = true,
 			timeline = { ADDED_12_1_0 },
 			qi = 279573,	-- Fading Voidwhisper (QI!)
-			groups = {
-				i(279576),	-- Void Vestige
-			},
+			groups = { i(279576) },	-- Void Vestige
 		}),
 		-- Nebulous Voidcores
 		q(97945, {	-- In the Catalyst's Shadow
@@ -187,7 +194,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 	}),
 	-- PVP 4 Part Quest
 	n(QUESTS, sharedData({
-		provider = { "n", 256212 },	-- Archmage Aethas Sunreaver
+		qg = 256212,	-- Archmage Aethas Sunreaver
 		coord = { 48.9, 64.6, MAP.MIDNIGHT.SILVERMOON_CITY },
 	}, {
 		-- Season 1
@@ -230,7 +237,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 	})),
 	-- Dungeons
 	n(QUESTS, sharedData({
-		provider = { "n", 256210 },	-- Halduron Brightwing
+		qg = 256210,	-- Halduron Brightwing
 		coord = { 49.1, 64.6, MAP.MIDNIGHT.SILVERMOON_CITY },
 		isWeekly = true,
 	}, {
@@ -243,7 +250,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 		q(93757),	-- Voidscar Arena
 		q(93751),	-- Windrunner Spire
 	})),
-	-- Unity Against the Void (unsure if worth separate file)
+	-- Unity Against the Void
 	n(QUESTS, sharedData({
 		--provider = { "n", 256203 },	-- Lady Liadrin
 		coord = { 49.0, 64.6, MAP.MIDNIGHT.SILVERMOON_CITY },
@@ -261,9 +268,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 				timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 				sym = SYM.MIDNIGHT.QUELTHALAS_ZONE_REWARDS,
 			}),
-			i(279575, {	-- Silvermoon Citizen's Emblem
-				timeline = { ADDED_12_1_0 },	-- Exo Note: Unsure if it will be removed at 12.2.0 Launch.
-			}),
+			i(279575, { timeline = { ADDED_12_1_0 } }),	-- Silvermoon Citizen's Emblem
 		},
 	}, {
 		q(93744),	-- Unity Against the Void (fire in addition to player choose quest)
@@ -302,13 +307,13 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 		m(MAP.MIDNIGHT.SILVERMOON_CITY, {
 			n(QUESTS, {
 				q(93067),	-- "Stay a while and listen" objectID 551501 (In Memoriam) @ 35.2, 70.3
-				q(93275, name(HEADERS.Item,232875,{isWeekly=true,timeline={ADDED_12_0_1_SEASONSTART,REMOVED_12_1_0}})),	-- Weekly lockout for Spark of Radiance
-				q(96447, name(HEADERS.Item,274476,{isWeekly=true,timeline={ADDED_12_1_0}})),	-- Weekly lockout for Spark of Tides
+				q(93275, name(HEADERS.Item, 232875, { isWeekly = true, timeline = { ADDED_12_0_1_SEASONSTART, REMOVED_12_1_0 } })),	-- Weekly lockout for Spark of Radiance
+				q(96447, name(HEADERS.Item, 274476, { isWeekly = true, timeline = { ADDED_12_1_0 } })),	-- Weekly lockout for Spark of Tides
 				q(93789),	-- Apex Cache (season 1) was opened / bonus roll for something?
-				q(94419, {timeline={ADDED_12_0_1_SEASONSTART,REMOVED_12_1_0}}),	-- player receive 10x Veteran Dawncrest during questID 94418 (Crest Transmutation)
+				q(94419, { timeline = { ADDED_12_0_1_SEASONSTART, REMOVED_12_1_0 } }),	-- player receive 10x Veteran Dawncrest during questID 94418 (Crest Transmutation)
 				q(94410),	-- After turning in Unity Against the Void? Spark lockout?
-				q(93742, name(HEADERS.Currency, 3378, {timeline = { ADDED_12_0_1_SEASONSTART }})),	-- Looted Dawnlight Manaflux after Midnight Season 1: Catalyst Unbound
-				q(96662, {timeline = { ADDED_12_1_0 }}),	-- Accepting 96649 to do crest downgrade
+				q(93742, name(HEADERS.Currency, 3378, { timeline = { ADDED_12_0_1_SEASONSTART } })),	-- Looted Dawnlight Manaflux after Midnight Season 1: Catalyst Unbound
+				q(96662, { timeline = { ADDED_12_1_0 } }),	-- Accepting 96649 to do crest downgrade
 				q(98541, { timeline = { ADDED_12_1_0 } }),	-- Triggered when choosing to skip 'Legacy of the Amani' at Orweyna after 'The Preparations Are Complete' (92897); also completes every quest in the chapter
 				q(96493, name(HEADERS.Currency, 3465)),	-- first loot of Venomblight Manaflux
 			}),

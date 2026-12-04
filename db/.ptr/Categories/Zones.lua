@@ -162055,6 +162055,10 @@ q(96637,{awp=120100,coords={
 [2393]={{48.6,62}}},qgs={239676},rwp=120200,sourceQuests={96635},u=2}),
 q(96649,{awp=120100,coords={
 [2393]={{48.6,62}}},qgs={239676},rwp=120200,sourceQuests={96637},u=2}),
+q(99496,{awp=120200,coords={
+[2393]={{48.6,62}}},qgs={239676},rwp=130000}),
+q(99497,{awp=120200,coords={
+[2393]={{48.6,62}}},qgs={239676},rwp=130000,sourceQuests={99496}}),
 q(93942,{coords={
 [2393]={{40.2,64.8}}},lvl=78,qss={232875},rwp=120100,u=2}),
 q(96446,{awp=120100,coords={
@@ -162526,7 +162530,11 @@ i(269858,{awp=120100,cost={{"c",3446,10}},description="\n|cffff0000 -- DOWNGRADE
 i(269867,{awp=120100,cost={{"c",3442,30}},description="\n|cff4caf50 -- UPGRADE --|r\n\nCost: Adventurer Crest\nReceive: LFR Crest",rwp=120200,u=2}),
 i(269864,{awp=120100,cost={{"c",3443,30}},description="\n|cff4caf50 -- UPGRADE --|r\n\nCost: LFR Crest\nReceive: Normal Crest",rwp=120200,u=2}),
 i(269865,{awp=120100,cost={{"c",3444,30}},description="\n|cff4caf50 -- UPGRADE --|r\n\nCost: Normal Crest\nReceive: Hero Crest",rwp=120200,u=2}),
-i(269866,{awp=120100,cost={{"c",3445,30}},description="\n|cff4caf50 -- UPGRADE --|r\n\nCost: Hero Crest\nReceive: Myth Crest",rwp=120200,u=2})}}),
+i(269866,{awp=120100,cost={{"c",3445,30}},description="\n|cff4caf50 -- UPGRADE --|r\n\nCost: Hero Crest\nReceive: Myth Crest",rwp=120200,u=2}),
+i(284390,{awp=120200,cost={{"c",3604,10}},description="\n|cffff0000 -- DOWNGRADE --|r\n\nCost: LFR Crest\nReceive: Adventurer Crest",rwp=130000,spellID=1316069}),
+i(284393,{awp=120200,cost={{"c",3598,10}},description="\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Normal Crest\nReceive: LFR Crest",rwp=130000,spellID=1316072}),
+i(284391,{awp=120200,cost={{"c",3600,10}},description="\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Heroic Crest\nReceive: Normal Crest",rwp=130000,spellID=1316070}),
+i(284392,{awp=120200,cost={{"c",3602,10}},description="\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Mythic Crest\nReceive: Heroic Crest",rwp=130000,spellID=1316071})}}),
 n(239670,{coords={
 [2393]={{50.4,64.9}}},g={
 i(263934,{b=1,cost={{"i",258556,2}}}),

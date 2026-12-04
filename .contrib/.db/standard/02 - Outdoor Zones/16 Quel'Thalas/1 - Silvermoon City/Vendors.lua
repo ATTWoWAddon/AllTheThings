@@ -611,6 +611,28 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 					cost = { { "c", HERO_MISTCREST, 30 } },
 					timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 				}),
+				-- Season 3
+				--- Trade DOWN
+				i(284390, {	-- Bundle of Adventurer Prismcrests
+					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: LFR Crest\nReceive: Adventurer Crest",
+					cost = { { "c", VETERAN_PRISMCREST, 10 } },
+					timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
+				}),
+				i(284393, {	-- Pouch of Veteran Prismcrests
+					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Normal Crest\nReceive: LFR Crest",
+					cost = { { "c", CHAMPION_PRISMCREST, 10 } },
+					timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
+				}),
+				i(284391, {	-- Satchel of Champion Prismcrests
+					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Heroic Crest\nReceive: Normal Crest",
+					cost = { { "c", HERO_PRISMCREST, 10 } },
+					timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
+				}),
+				i(284392, {	-- Pack of Hero Prismcrests
+					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Mythic Crest\nReceive: Heroic Crest",
+					cost = { { "c", MYTH_PRISMCREST, 10 } },
+					timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
+				}),
 			},
 		}),
 		n(239670, {	-- Vaultkeeper Elysa <Token of Merit Exchange>
