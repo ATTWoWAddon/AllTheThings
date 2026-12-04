@@ -325,7 +325,9 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 15,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = { THE_BARRENS },
+				-- #endif
 				sym = gather(
 					2449,	-- Earthroot
 					5056	-- Root Sample
@@ -411,7 +413,9 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				learnedAt = 245,
 				-- #endif
 				maps = {
+					-- #if AFTER CATA
 					THE_HINTERLANDS,
+					-- #endif
 					DESOLACE,
 				},
 				sym = gather({
@@ -510,9 +514,6 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					SCARLET_MONASTERY,
 					ARATHI_HIGHLANDS,
 					-- #endif
-					-- #if BEFORE CATA
-					DESOLACE,
-					-- #endif
 				},
 				sym = gather({
 					3369,	-- Grave Moss
@@ -530,15 +531,12 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 250,
 				-- #endif
+				-- #if AFTER CATA
 				maps = {
-					-- #if AFTER CATA
 					FELWOOD,
 					DIRE_MAUL,
-					-- #endif
-					-- #if BEFORE CATA
-					ASHENVALE,
-					-- #endif
 				},
+				-- #endif
 				sym = gather({
 					8846,	-- Gromsblood
 					-- #if AFTER CATA

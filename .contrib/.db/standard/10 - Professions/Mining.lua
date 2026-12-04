@@ -67,7 +67,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			o(2055, {	-- Copper Vein (Redridge Mountains - Rethban Ore)
 			-- Note: This node reportedly was replaced by o(1731) with Cata during retail, but the same is not happening on classic Cata+
 				coord = { 20.7, 27.0, REDRIDGE_MOUNTAINS },	-- Rethban Caverns
-				maps = { REDRIDGE_MOUNTAINS },
 				sym = gather(
 					2770,	-- Copper Ore
 					2835,	-- Rough Stone
@@ -83,7 +82,9 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				coord = { 47.9, 87.2, THE_BARRENS },	-- Bael Modan Excavation
 				-- #endif
 				races = HORDE_ONLY,
+				-- #if AFTER CATA
 				maps = { THE_BARRENS },
+				-- #endif
 				sym = gather(
 					2770,	-- Copper Ore
 					2835,	-- Rough Stone
@@ -200,7 +201,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 155,
 				-- #endif
 				races = HORDE_ONLY,
-				maps = { BLASTED_LANDS },
 				sym = gather(2776),	-- Gold Ore
 			}),
 			o(181109, {	-- Gold Vein (Felwood)
@@ -232,12 +232,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				},
 				-- #if BEFORE 6.0.0
 				learnedAt = 155,
-				-- #endif
-				-- #if BEFORE CATA
-				maps = {
-					FERALAS,
-					THOUSAND_NEEDLES,
-				},
 				-- #endif
 				-- #if BEFORE CATA
 				sym = gather(2776),	-- Gold Ore
@@ -340,7 +334,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 175,
 				-- #endif
 				races = HORDE_ONLY,
-				maps = { BLASTED_LANDS },
 				sym = gather({
 					3858,	-- Mithril Ore
 					7912,	-- Solid Stone
@@ -441,9 +434,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #endif
 				coord = { 66.1, 86.2, THOUSAND_NEEDLES },	-- Sunken Dig Site.
 				-- #if BEFORE CATA
-				maps = { THOUSAND_NEEDLES },
-				-- #endif
-				-- #if BEFORE CATA
 				sym = gather(2775),	-- Silver Ore
 				-- #endif
 			}),
@@ -506,10 +496,9 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 75,
 				-- #endif
 				races = HORDE_ONLY,
-				maps = {
-					HILLSBRAD_FOOTHILLS,
-					THE_BARRENS,
-				},
+				-- #if AFTER CATA
+				maps = { THE_BARRENS },
+				-- #endif
 				sym = gather({
 					2775,	-- Silver Ore
 					1206,	-- Moss Agate
@@ -746,10 +735,9 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 65,
 				-- #endif
 				races = HORDE_ONLY,
-				maps = {
-					HILLSBRAD_FOOTHILLS,
-					THE_BARRENS,
-				},
+				-- #if AFTER CATA
+				maps = { THE_BARRENS },
+				-- #endif
 				sym = gather(
 					2771,	-- Tin Ore
 					2836,	-- Coarse Stone
@@ -764,7 +752,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 65,
 				-- #endif
-				maps = { REDRIDGE_MOUNTAINS },
 				sym = gather(
 					2771,	-- Tin Ore
 					2836,	-- Coarse Stone
@@ -822,9 +809,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #endif
 				maps = {
 					SILITHUS,
-					-- #if BEFORE CATA
-					FERALAS,
-					-- #endif
 				},
 				sym = gather(
 					7911,	-- Truesilver Ore
@@ -882,7 +866,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 230,
 				-- #endif
 				races = HORDE_ONLY,
-				maps = { BLASTED_LANDS },
 				sym = gather(7911),	-- Truesilver Ore
 			}),
 			o(181108, {	-- Truesilver Deposit (Felwood)
