@@ -7053,6 +7053,24 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_BATTLE_
 							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
 						}),
 					}),
+					n(DECOR, {
+						i(287720, {	-- Azsh'ari Treasure Chest (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+						i(287739, {	-- Coralvine Nazjatari Lamppost (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+						i(287736, {	-- Eternal Palace Library Pillar (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 150 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+						i(287734, {	-- Eternal Palace Serving Platter (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+					}),
 					filter(MISC, {
 						i(238804, {	-- Commendation of Proudmoore Admiralty
 							cost = { { "c", TIMEWARPED_BADGE, 50 } },
