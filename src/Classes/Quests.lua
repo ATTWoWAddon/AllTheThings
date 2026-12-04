@@ -2389,6 +2389,12 @@ end;
 app.AddEventRegistration("CRITERIA_UPDATE", RefreshAllQuestInfo)
 app.AddEventRegistration("BAG_NEW_ITEMS_UPDATED", softRefresh)
 app.AddEventRegistration("QUEST_WATCH_UPDATE", softRefresh)
+-- QUEST_WATCH_UPDATE can arrive before the client has the new objective counts; QUEST_LOG_UPDATE follows once the quest log
+-- data has really changed. Without this, a result re-updated in between kept the old count until the next quest event.
+local function MarkSearchResultsAfterQuestLogUpdate()
+	app.CallbackHandlers.DelayedCallback(app.MarkSearchResultsForUpdate, 0.25)
+end
+app.AddEventRegistration("QUEST_LOG_UPDATE", MarkSearchResultsAfterQuestLogUpdate)
 -- Objectives need to be updated, whereas without them the Quest group itself can just be redrawn
 local QuestEventUpdateFunction = app.SupportsObjectives and app.DirectGroupUpdate or app.DirectGroupRedraw
 app.AddEventRegistration("QUEST_ACCEPTED", function(questLogIndex, questID)
