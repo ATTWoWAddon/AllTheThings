@@ -44,8 +44,8 @@ local chunk = assert(loadfile(root .. "/src/Modules/Fill.lua"))
 chunk("AllTheThings", app)
 local Fill = app.Modules.Fill
 local function noop() end
-Fill.AddFiller("SYMLINK", noop)
-Fill.AddFiller("GATHERING_NODES", noop, { SettingsParent = "SYMLINK" })
+Fill.AddFiller("PARENT_FILLER", noop)
+Fill.AddFiller("SUB_FILLER", noop, { SettingsParent = "PARENT_FILLER" })
 Fill.AddFiller("NPC", noop)
 for _,func in ipairs(handlers.OnStartup) do func() end
 
@@ -56,21 +56,21 @@ local function check(condition, message)
 end
 local row, position = Fill.Settings.Row, {}
 for i=1,#row do position[row[i]] = i end
-check(position.GATHERING_NODES == position.SYMLINK + 1, "a Sub-Filler is listed right after its parent Filler")
+check(position.SUB_FILLER == position.PARENT_FILLER + 1, "a Sub-Filler is listed right after its parent Filler")
 check(#row == 5, "every Filler has one row, plus the header row")
-check(active["LIST:GATHERING_NODES"], "a Sub-Filler is active when it and its parent are enabled")
+check(active["LIST:SUB_FILLER"], "a Sub-Filler is active when it and its parent are enabled")
 
 local function set(key, value)
 	values[key] = value
 	for _,func in ipairs(handlers["Settings.OnSet"]) do func("Fillers", key, value) end
 end
-set("LIST:SYMLINK", false)
-check(active["LIST:GATHERING_NODES"] == false, "turning the parent Filler off turns its Sub-Filler off")
-check(active["TOOLTIP:GATHERING_NODES"], "other scopes are not affected")
-set("LIST:GATHERING_NODES", true)
-check(active["LIST:GATHERING_NODES"] == false, "a Sub-Filler stays off while its parent Filler is off")
-set("LIST:SYMLINK", true)
-check(active["LIST:GATHERING_NODES"], "turning the parent Filler back on restores its Sub-Filler")
-set("TOOLTIP:GATHERING_NODES", false)
-check(active["TOOLTIP:GATHERING_NODES"] == false and active["TOOLTIP:SYMLINK"], "a Sub-Filler can be turned off alone")
+set("LIST:PARENT_FILLER", false)
+check(active["LIST:SUB_FILLER"] == false, "turning the parent Filler off turns its Sub-Filler off")
+check(active["TOOLTIP:SUB_FILLER"], "other scopes are not affected")
+set("LIST:SUB_FILLER", true)
+check(active["LIST:SUB_FILLER"] == false, "a Sub-Filler stays off while its parent Filler is off")
+set("LIST:PARENT_FILLER", true)
+check(active["LIST:SUB_FILLER"], "turning the parent Filler back on restores its Sub-Filler")
+set("TOOLTIP:SUB_FILLER", false)
+check(active["TOOLTIP:SUB_FILLER"] == false and active["TOOLTIP:PARENT_FILLER"], "a Sub-Filler can be turned off alone")
 print("fill-sub-fillers: " .. count .. " assertions passed")

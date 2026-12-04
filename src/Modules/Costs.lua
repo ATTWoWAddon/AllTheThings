@@ -768,7 +768,6 @@ app.AddEventHandler("OnLoad", function()
 	local getFiller = app.Modules.Fill.GetFiller
 	fillers[#fillers + 1] = getFiller("NPC")
 	fillers[#fillers + 1] = getFiller("SYMLINK")
-	fillers[#fillers + 1] = getFiller("GATHERING_NODES")
 	-- UpdateRunner.ToggleDebugFrameTime()
 end)
 app.AddEventHandler("OnAfterSavedVariablesAvailable", function(currentCharacter, accountWideData)

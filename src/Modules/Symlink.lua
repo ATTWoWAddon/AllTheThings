@@ -1049,7 +1049,8 @@ app.AddEventHandler("OnLoad", function()
 		-- SettingsIcon = ,
 		SettingsTooltip = app.L.FILL_SYMLINK_DATA_CHECKBOX_TOOLTIP:format(app.Modules.Color.Colorize(app.L.SYM_ROW_INFORMATION, app.Colors.SymLink)),
 	})
-	-- Gathering nodes fill what they give through their own Sub-Filler, so they can be turned off on their own
+	-- Gathering nodes fill what they give through their own Filler, apart from Sym-Link (it only shares how the
+	-- filling is done)
 	Fill.AddFiller("GATHERING_NODES",
 	function(group, FillData)
 		local sym = group.sym
@@ -1058,7 +1059,6 @@ app.AddEventHandler("OnLoad", function()
 		end
 	end,
 	{
-		SettingsParent = "SYMLINK",
 		SettingsTooltip = app.L.FILL_GATHERING_NODES_CHECKBOX_TOOLTIP,
 	})
 
