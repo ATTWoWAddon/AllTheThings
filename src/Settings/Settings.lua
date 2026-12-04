@@ -419,6 +419,7 @@ local TooltipSettingsBase = {
 		["Show:Percentage"] = true,
 		["Show:TooltipHelp"] = true,
 		["UseMoreColors"] = true,
+		["Feature:RareMacro"] = false,
 		["Skip:Cutscenes"] = false,
 		["Skip:Cutscenes:SeenOnly"] = false,
 		["SourceLocations"] = true,
