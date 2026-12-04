@@ -179,10 +179,18 @@ function api:GetActiveSounds(soundType)
 	end
 	return sounds, sources;
 end
--- Types of sounds can be turned off
+-- Types of sounds can be turned off. Only the ones which differ from their default are saved.
+local DefaultMutedSoundTypes = {
+	DEATH = true,
+};
+function api:IsSoundTypeMutedByDefault(soundType)
+	return DefaultMutedSoundTypes[soundType] or false;
+end
 function api:IsSoundTypeMuted(soundType)
 	local muted = AllTheThingsSavedVariables and AllTheThingsSavedVariables.MutedSoundTypes;
-	return muted and muted[soundType] or false;
+	local isMuted = muted and muted[soundType];
+	if isMuted == nil then return DefaultMutedSoundTypes[soundType] or false; end
+	return isMuted;
 end
 function api:SetSoundTypeMuted(soundType, isMuted)
 	if not DefaultSoundPack[soundType] then
@@ -193,7 +201,12 @@ function api:SetSoundTypeMuted(soundType, isMuted)
 		muted = {};
 		AllTheThingsSavedVariables.MutedSoundTypes = muted;
 	end
-	muted[soundType] = isMuted and true or nil;
+	isMuted = isMuted and true or false;
+	if isMuted == (DefaultMutedSoundTypes[soundType] or false) then
+		muted[soundType] = nil;
+	else
+		muted[soundType] = isMuted;
+	end
 end
 -- Plays a sound to test it, regardless of the settings, and stops the one which was tested before
 local testHandle;
@@ -232,29 +245,27 @@ local function PlayAudio(soundType, setting)
 	end
 end
 function api:PlayCompleteSound()
-	PlayAudio("COMPLETE", "Celebrate");
+	PlayAudio("COMPLETE");
 end
 function api:PlayDeathSound()
-	PlayAudio("DEATH", "PlayDeathSound");
+	PlayAudio("DEATH");
 end
 function api:PlayFanfare()
-	PlayAudio("FANFARE", "Celebrate");
+	PlayAudio("FANFARE");
 end
 function api:PlayMountFanfare()
-	if not PlayAudio("MOUNTFANFARE", "Celebrate") and not api:IsSoundTypeMuted("MOUNTFANFARE") then
-		PlayAudio("FANFARE", "Celebrate")
+	if not PlayAudio("MOUNTFANFARE") and not api:IsSoundTypeMuted("MOUNTFANFARE") then
+		PlayAudio("FANFARE")
 	end
 end
 function api:PlayRareFindSound()
 	PlayAudio("RAREFIND", "RareFind");
 end
 function api:PlayRemoveSound()
-	PlayAudio("REMOVE", "Warn:Removed");
+	PlayAudio("REMOVE");
 end
 function api:PlayReportSound()
-	if app.Settings:GetTooltipSetting("Warn:Removed") or app.Settings:GetTooltipSetting("Celebrate") or app.Contributor then
-		PlayAudio("REPORT");
-	end
+	PlayAudio("REPORT");
 end
 
 -- Deprecated functions (they will still work for now)

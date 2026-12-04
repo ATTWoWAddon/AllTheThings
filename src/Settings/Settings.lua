@@ -368,7 +368,6 @@ local TooltipSettingsBase = {
 		["Auto:ProfessionList"] = true,
 		["Show:AuctionTab"] = true,
 		["Show:ProfessionTab"] = true,
-		["Celebrate"] = true,
 		["Channel"] = "Master",
 		["Cost"] = true,
 		["Screenshot"] = false,
@@ -407,7 +406,6 @@ local TooltipSettingsBase = {
 		["Objectives"] = app.GameBuildVersion < 80000,
 		["Owned Pets"] = true,
 		["Precision"] = 2,
-		["PlayDeathSound"] = false,
 		["Progress"] = true,
 		["Repeatables"] = true,
 		["ShowIconOnly"] = false,
@@ -430,7 +428,6 @@ local TooltipSettingsBase = {
 		["SourceLocations:Unsorted"] = false,
 		["SpecializationRequirements"] = true,
 		["SummarizeThings"] = true,
-		["Warn:Removed"] = true,
 		["Currencies"] = true,
 		["QuestChain:Nested"] = true,
 		["Popout:AvailableFrom"] = true,
@@ -2408,3 +2405,25 @@ local function ConvertAutoOpenSettings()
 	end
 end
 app.AddEventHandlerOnce("OnLoad", ConvertAutoOpenSettings)
+
+-- One-time conversion of the old sound settings into the matching per-type sound toggles (Features > Audio)
+local function ConvertAudioSettings()
+	local tooltips, audio = RawSettings.Tooltips, app.Audio
+	if rawget(tooltips, "Celebrate") == false then
+		audio:SetSoundTypeMuted("COMPLETE", true)
+		audio:SetSoundTypeMuted("FANFARE", true)
+		audio:SetSoundTypeMuted("MOUNTFANFARE", true)
+	end
+	if rawget(tooltips, "Warn:Removed") == false then
+		audio:SetSoundTypeMuted("REMOVE", true)
+	end
+	-- the death sound used to be off unless turned on, which is now the default of its toggle
+	local muted = AllTheThingsSavedVariables.MutedSoundTypes
+	if rawget(tooltips, "PlayDeathSound") and not (muted and muted.DEATH) then
+		audio:SetSoundTypeMuted("DEATH", false)
+	end
+	tooltips.Celebrate = nil
+	tooltips["Warn:Removed"] = nil
+	tooltips.PlayDeathSound = nil
+end
+app.AddEventHandlerOnce("OnLoad", ConvertAudioSettings)
