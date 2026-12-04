@@ -1103,15 +1103,15 @@ do
 	-- Adds the block of whichever candidate's name matches the secret unit name. Returns true if anything was added.
 	SecretUnitTooltip.TryAttach = function(tooltip, unitName)
 		-- Test for nil only after ruling out a secret: a secret name is never nil.
-		if not issecretvalue(unitName) and not unitName then app.PrintDebug("SecretUnitTooltip: no unit name") return end
-		if not CanSelect() then app.PrintDebug("SecretUnitTooltip: secret-safe APIs unavailable") return end
+		if not issecretvalue(unitName) and not unitName then return end
+		if not CanSelect() then return end
 		-- Skip Mythic+ keys: tooltips there should stay light, and every hover would compare against the whole map
 		if (C_ChallengeMode and C_ChallengeMode.IsChallengeModeActive and C_ChallengeMode.IsChallengeModeActive())
 			or select(3, GetInstanceInfo()) == 8 then
 			return
 		end
 		local mapID = app.CurrentMapID
-		if not mapID then app.PrintDebug("SecretUnitTooltip: no current map") return end
+		if not mapID then return end
 		local candidates, working = CandidatesByMapID[mapID], false
 		if not candidates then candidates, working = BuildCandidates(mapID) end
 		-- No delayed redraw while the text is still loading: redrawing a tooltip of secret data from addon code
@@ -1122,7 +1122,7 @@ do
 			-- The client only compares secret values in untainted execution; when this tooltip is drawn from a tainted
 			-- path the comparison errors, so skip the block for this hover (nothing has been added to the tooltip yet).
 			local ok, gate = pcall(AnyNameMatches, unitName, candidate.names)
-			if not ok then app.PrintDebug("SecretUnitTooltip: comparison refused", gate) return end
+			if not ok then return end
 			if candidate.left then
 				anyText = true
 				leftOutput = leftOutput .. DisplayFragment(gate, candidate.separator .. candidate.left)
@@ -1159,7 +1159,8 @@ local function TryShowUnitTooltipInfo(self, guid, unitName)
 
 	-- Account for Blizzard Shenanigans
 	if issecretvalue(guid) then
-		if InCombatLockdown() and app.Settings:GetTooltipSetting("DisplayInCombatExceptNPCs") then return true end
+		-- In combat, NPC info only shows when combat tooltips are on and NPCs aren't excluded
+		if InCombatLockdown() and (not app.Settings:GetTooltipSetting("DisplayInCombat") or app.Settings:GetTooltipSetting("DisplayInCombatExceptNPCs")) then return true end
 		if SecretUnitTooltip.TryAttach(self, unitName) then return true end
 		if app.Settings:GetTooltipSetting("creatureID") then
 			if InCombatLockdown() and app.Settings:GetTooltipSetting("DisplayInCombatExceptNPCs") then return end
