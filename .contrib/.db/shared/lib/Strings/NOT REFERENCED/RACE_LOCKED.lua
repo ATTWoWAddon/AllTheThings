@@ -5,8 +5,7 @@ createLocalizationString({
 	text = {
 		en = "Race Locked",
 		de = "Rasse Gesperrt",
-		-- TODO: es = "Bloqueo de raza",
-		-- TODO: es = "Limitado a un(as) raza(s)",
+		-- TODO: es = "",
 		-- TODO: mx = "",
 		fr = "Race bloquée",
 		-- TODO: it = "",
@@ -17,3 +16,7 @@ createLocalizationString({
 		tw = "種族限定",
 	},
 })
+
+-- Confirm the intended locales before restoring these translations.
+-- es = "Bloqueo de raza",
+-- es = "Limitado a un(as) raza(s)",
