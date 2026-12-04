@@ -1413,10 +1413,17 @@ if TooltipDataProcessor and (app.GameBuildVersion > 60000 or app.IsForever) then
 				target, _, id = SafelyCheckTooltipForUnitInfo(self)
 			end
 			if target then
-				if self.AllTheThingsProcessing and self.AllTheThingsProcessing == target then
+				-- Inside instances the unit can be secret. A secret can't be compared, so one kept from the previous call
+				-- errored here on the next call; track those tooltips by their data instance instead.
+				local processing = target
+				if issecretvalue(target) then
+					local dataInstanceID = ttdata and ttdata.dataInstanceID
+					processing = "secret:" .. ((dataInstanceID and not issecretvalue(dataInstanceID)) and dataInstanceID or "")
+				end
+				if self.AllTheThingsProcessing and self.AllTheThingsProcessing == processing then
 					return true;
 				else
-					self.AllTheThingsProcessing = target;
+					self.AllTheThingsProcessing = processing;
 				end
 			elseif SafeGetName(self) == "ItemRefTooltip" then
 				-- only allow spell info to attach to chat-link standalone ItemRefTooltip
