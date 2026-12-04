@@ -979,15 +979,38 @@ local function RefreshQuestCompletionState(questID)
 	else
 		-- Batch processing will ignore all the per-instance collection etc. built into CompletedQuests
 		-- because that is a huge overhead. Instead capture the values and assign them all at once
+		-- Debug: '/run AllTheThings.QuestSweepTiming = true' prints how long each sweep takes
+		local started = app.QuestSweepTiming and debugprofilestop()
 		QueryCompletedQuests();
+		if started then
+			app.print(("Quest sweep: %.2f ms"):format(debugprofilestop() - started))
+		end
 	end
 
 	Register_CRITERIA_UPDATE()
 	-- app.PrintDebugPrior("RefreshedQuestCompletionState")
 end
+-- A sweep is one C_QuestLog.GetAllCompletedQuestIDs call, a fixed cost (about 2.6 ms measured on a fast machine,
+-- with 1,200 or 9,700 completed quests alike) which is nearly the whole sweep. Looting triggers one, and Retail's
+-- CRITERIA_UPDATE (distance travelled, ...) asks for one about every second. Sweeps are kept this many seconds apart:
+-- triggers inside the cooldown fold into one sweep at its end, so every change is still found, a little later.
+local SWEEP_COOLDOWN = 5
+local LastSweepTime = 0
+local SweepQuestCompletionState
+SweepQuestCompletionState = function()
+	-- Only still inside the cooldown here when combat ended early, since that runs waiting callbacks right away
+	local remaining = LastSweepTime + SWEEP_COOLDOWN - GetTime()
+	if remaining > 0 then
+		app.CallbackHandlers.DelayedCallback(SweepQuestCompletionState, remaining)
+		return
+	end
+	LastSweepTime = GetTime()
+	RefreshQuestCompletionState()
+end
 local RefreshAllQuestInfo = function()
 	app:UnregisterEvent("CRITERIA_UPDATE");
-	app.CallbackHandlers.AfterCombatOrDelayedCallback(RefreshQuestCompletionState, 1);
+	local delay = math.max(1, LastSweepTime + SWEEP_COOLDOWN - GetTime())
+	app.CallbackHandlers.AfterCombatOrDelayedCallback(SweepQuestCompletionState, delay);
 end
 local RefreshQuestInfo = function(questID)
 	app:UnregisterEvent("CRITERIA_UPDATE");
