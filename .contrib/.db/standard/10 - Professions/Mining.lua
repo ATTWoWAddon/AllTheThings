@@ -108,7 +108,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			o(181248, {	-- Copper Vein (Ghostlands - Underlight Ore)
 				coord = { 30.0, 50.0, GHOSTLANDS },
 				timeline = { ADDED_2_0_1 },
-				maps = { GHOSTLANDS },
 				sym = gather({
 					2770,	-- Copper Ore
 					2835,	-- Rough Stone
@@ -151,7 +150,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				coord = { 44.1, 37.2, THOUSAND_NEEDLES },	-- Splithoof Hold cave
 				-- #endif
 				maps = {
-					THOUSAND_NEEDLES,
 					FERALAS,
 					BURNING_STEPPES,
 					BADLANDS,
@@ -169,6 +167,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 					NORTHERN_STRANGLETHORN,
 					-- #endif
 					-- #if BEFORE CATA
+					THOUSAND_NEEDLES,
 					HILLSBRAD_FOOTHILLS,
 					SWAMP_OF_SORROWS,
 					AZSHARA,
@@ -383,10 +382,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 175,
 				-- #endif
-				maps = {
-					THOUSAND_NEEDLES,
-					FERALAS,
-				},
 				sym = gather({
 					3858,	-- Mithril Ore
 					7912,	-- Solid Stone
@@ -551,7 +546,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #endif
 				coord = { 50.0, 81.2, UNGORO_CRATER },	-- The Slithering Scar
 				maps = {
-					UNGORO_CRATER,
 					FERALAS,
 				},
 				sym = gather({
@@ -802,7 +796,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				-- #if BEFORE 6.0.0
 				learnedAt = 65,
 				-- #endif
-				maps = { GHOSTLANDS },
 				sym = gather({
 					2771,	-- Tin Ore
 					2836,	-- Coarse Stone
@@ -828,7 +821,6 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				learnedAt = 230,
 				-- #endif
 				maps = {
-					UNGORO_CRATER,
 					SILITHUS,
 					-- #if BEFORE CATA
 					FERALAS,

@@ -97,7 +97,6 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				learnedAt = 300,
 				-- #endif
 				timeline = { ADDED_7_0_3 },
-				maps = { EASTERN_PLAGUELANDS },
 				sym = gather(13468),	-- Black Lotus
 			}),
 			o(142143, {	-- Blindweed
@@ -123,7 +122,6 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					UNGORO_CRATER,
 					SWAMP_OF_SORROWS,
 					-- #if AFTER CATA
-					FERALAS,
 					ZANGARMARSH,
 					WESTERN_PLAGUELANDS,
 					THE_HINTERLANDS,
@@ -233,14 +231,11 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 195,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					-- #if AFTER CATA
-					BADLANDS,
-					-- #endif
-					-- #if BEFORE CATA
 					HILLSBRAD_FOOTHILLS,
-					-- #endif
 				},
+				-- #endif
 				sym = gather({
 					3819,	-- Dragon's Teeth
 					-- #if AFTER CATA
@@ -392,7 +387,6 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				learnedAt = 125,
 				-- #endif
 				timeline = { ADDED_4_0_3 },
-				maps = { HILLSBRAD_FOOTHILLS },
 				sym = gather(
 					2450,	-- Briarthorn
 					2453,	-- Bruiseweed
@@ -419,10 +413,6 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				maps = {
 					THE_HINTERLANDS,
 					DESOLACE,
-					-- #if AFTER CATA
-					UNGORO_CRATER,
-					ZANGARMARSH,
-					-- #endif
 				},
 				sym = gather({
 					8845,	-- Ghost Mushroom
@@ -515,7 +505,6 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				learnedAt = 120,
 				-- #endif
 				maps = {
-					DUSKWOOD,
 					WETLANDS,
 					-- #if AFTER CATA
 					SCARLET_MONASTERY,
@@ -542,8 +531,6 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				learnedAt = 250,
 				-- #endif
 				maps = {
-					BLASTED_LANDS,
-					DESOLACE,
 					-- #if AFTER CATA
 					FELWOOD,
 					DIRE_MAUL,
@@ -819,19 +806,16 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 210,
 				-- #endif
+				-- #if BEFORE CATA
 				maps = {
-					-- #if AFTER CATA
-					FELWOOD,
-					-- #endif
-					-- #if BEFORE CATA
 					AZSHARA,
 					THE_HINTERLANDS,
 					FERALAS,
 					TANARIS,
 					STRANGLETHORN_VALE,
 					ASHENVALE,
-					-- #endif
 				},
+				-- #endif
 				sym = gather({
 					8831,	-- Purple Lotus
 					8153,	-- Wildvine
@@ -1190,10 +1174,6 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				maps = SHADOWMOON_VALLEY,
 				maps = {
 					SHADOWMOON_VALLEY,
-					-- #if AFTER CATA
-					BLADES_EDGE_MOUNTAINS,
-					HELLFIRE_PENINSULA,
-					-- #endif
 				},
 				sym = gather({
 					22792,	-- Nightmare Vine
@@ -1251,7 +1231,6 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #endif
 				maps = {
 					TEROKKAR_FOREST,
-					SHADOWMOON_VALLEY,
 				},
 				sym = gather({
 					22789,	-- Terocone
@@ -1293,7 +1272,6 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 360,
 				-- #endif
-				maps = { BOREAN_TUNDRA },
 				sym = gather({
 					39970,	-- Fire Leaf
 					37704,	-- Crystallized Life
@@ -1369,7 +1347,6 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					-- #if AFTER CATA
 					AZJOL_NERUB,
 					AHNKAHET_THE_OLD_KINGDOM,
-					DRAGONBLIGHT,
 					ULDUAR,
 					-- #endif
 				},
@@ -1430,15 +1407,14 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 385,
 				-- #endif
+				-- #if AFTER CATA
 				maps = {
-					ZULDRAK,
-					-- #if AFTER CATA
 					ULDUAR,
 					DRAKTHARON_KEEP,
 					GUNDRAK,
 					AHNKAHET_THE_OLD_KINGDOM,
-					-- #endif
 				},
+				-- #endif
 				sym = gather({
 					36907,	-- Talandra's Rose
 					37921,	-- Deadnettle
@@ -1459,7 +1435,6 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					SHOLAZAR_BASIN,
 					GRIZZLY_HILLS,
 					HOWLING_FJORD,
-					BOREAN_TUNDRA,
 					-- #if AFTER CATA
 					AZJOL_NERUB,
 					AHNKAHET_THE_OLD_KINGDOM,
@@ -1566,8 +1541,6 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				learnedAt = 500,
 				-- #endif
 				maps = {
-					ULDUM,
-					TOL_BARAD,
 					DUN_MOROGH,
 				},
 				sym = gather(
