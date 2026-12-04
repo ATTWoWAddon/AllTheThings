@@ -215,6 +215,7 @@ instanceroot(3039, {	-- Krol'dok Stronghold
 			i(287007),	-- Stretched Footpads
 			i(287008),	-- Ogre Magi's Mantle
 			i(287009),	-- Twilight Enforcer's Legs
+			i(287010),	-- Outrider's Gloves
 			i(287011),	-- Guise of Battle
 			i(287012),	-- Krol'dok Warplate Gauntlets
 			i(287013),	-- Krol'dok Warplate Legplates

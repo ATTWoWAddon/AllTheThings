@@ -262,6 +262,7 @@ L.RAID_ASSISTANT_MASTER_LOOTER_DESC = "Esta opción te permite seleccionar un nu
 L.RAID_DESC = "Haz click en este botón para seleccionar una banda aleatoria basado en lo que te falta."
 L.RAID_DIFF_DESC = "Ajuste de dificultad para bandas.\n\n¡Haz click aquí para cambiarla ahora!"
 L.RAID_DIFF_DESC_2 = "Este ajuste te permite personalizar la dificultad de una banda.\n\nHaz click en esta línea para volver al Asistente de Banda."
+L.RARE_MACRO_CHECKBOX_TOOLTIP = "Activa esta opción para mantener una macro de cuenta llamada 'ATT Rares' con una línea /tar por cada raro que ATT muestra en tu zona actual. Se actualiza al cambiar de zona; arrástrala desde la ventana de macros a una barra de acción. Las macros admiten 255 caracteres, así que los nombres se acortan cuando hace falta y los raros que no has completado van primero. Si aun así no caben, el resto va a una segunda macro, 'ATT Rares 2'. Al desactivarla, las macros se mantienen."
 L.REAGENT = "Material"
 L.RECENTLY_MADE_OBTAINABLE = "|cFFFF0000Si conseguiste esto (cualquier sitio excepto de Cajones\nde rescate), por favor avisa en nuestro Discord dónde lo conseguiste!|r"
 L.REFRESHING_COLLECTION = "Actualizando colección ..."
