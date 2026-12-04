@@ -83,6 +83,52 @@ local function AfterCombatOrDelayedCallback(method, delaySec, ...)
 		DelayedCallback(method, delaySec, ...);
 	end
 end
+
+-- Throttled callbacks: per method, whether a run was requested (its params, or true) and whether a run is locked out
+local __throttled = {};
+-- Triggers a timer callback method to run after the provided delay, or when current combat ends unless 'allowInCombat',
+-- and then not again until 'throttleSec' seconds after it has run. Calls while it is waiting or locked out are merged
+-- into one further run once the throttle ends (with the params and throttle of the first of those calls), so the
+-- method always runs after the last call. A repeated call only sets one field and tests another
+local function CallbackThrottled(method, delaySec, throttleSec, allowInCombat, ...)
+	local state = __throttled[method];
+	if not state then
+		state = {};
+		__throttled[method] = state;
+		-- the throttle starts when the method actually runs: a run waiting for combat to end happens late, and a call
+		-- right after it would otherwise get its own run a moment later
+		state.run = function()
+			local args = state.requested;
+			state.requested = nil;
+			state.locked = true;
+			DelayedCallback(state.unlock, state.throttle);
+			if args ~= true then
+				method(unpack(args));
+			else
+				method();
+			end
+		end
+		state.unlock = function()
+			state.locked = nil;
+			if not state.requested then return; end
+			if state.inCombat then
+				Callback(state.run);
+			else
+				AfterCombatCallback(state.run);
+			end
+		end
+	end
+	if not state.requested then
+		state.requested = select("#", ...) > 0 and {...} or true;
+		state.throttle, state.inCombat = throttleSec, allowInCombat;
+	end
+	if state.locked then return; end
+	if allowInCombat then
+		DelayedCallback(state.run, delaySec);
+	else
+		AfterCombatOrDelayedCallback(state.run, delaySec);
+	end
+end
 app:RegisterFuncEvent("PLAYER_REGEN_ENABLED", function()
 	app:UnregisterEvent("PLAYER_REGEN_ENABLED");
 	-- app.PrintDebug("PLAYER_REGEN_ENABLED:Begin")
@@ -103,5 +149,6 @@ app.CallbackHandlers = {
 	Callback = Callback,
 	DelayedCallback = DelayedCallback,
 	AfterCombatCallback = AfterCombatCallback,
-	AfterCombatOrDelayedCallback = AfterCombatOrDelayedCallback
+	AfterCombatOrDelayedCallback = AfterCombatOrDelayedCallback,
+	CallbackThrottled = CallbackThrottled
 };

@@ -995,31 +995,13 @@ end
 -- A sweep is one C_QuestLog.GetAllCompletedQuestIDs call, a fixed cost (about 2.6 ms measured on a fast machine,
 -- with 1,200 or 9,700 completed quests alike) which is nearly the whole sweep. Looting triggers one, and Retail's
 -- CRITERIA_UPDATE (distance travelled, ...) asks for one about every second. Sweeps are kept this many seconds apart:
--- triggers inside the cooldown fold into one sweep at its end, so every change is still found, a little later.
--- A sweep locks further ones out and schedules its own unlock, so a trigger only sets a flag and tests another:
---   SweepRequested: something asked for a sweep since the last one ran
---   SweepLocked: a sweep ran less than SWEEP_COOLDOWN seconds ago
--- The cooldown starts when a sweep runs, not when it is scheduled: one waiting for combat to end runs late, and a
--- trigger right after it (the loot) would otherwise get a second sweep a moment later.
+-- triggers inside the cooldown fold into one sweep at its end, so every change is still found, a little later
+-- (see CallbackThrottled: the first sweep comes 1 second after a trigger, or when combat ends).
 local SWEEP_COOLDOWN = 5
-local AfterCombatCallback, AfterCombatOrDelayedCallback, DelayedCallback
-	= app.CallbackHandlers.AfterCombatCallback, app.CallbackHandlers.AfterCombatOrDelayedCallback, app.CallbackHandlers.DelayedCallback
-local SweepRequested, SweepLocked
-local SweepQuestCompletionState
-local function UnlockSweep()
-	SweepLocked = nil
-	if SweepRequested then AfterCombatCallback(SweepQuestCompletionState) end
-end
-SweepQuestCompletionState = function()
-	SweepRequested = nil
-	SweepLocked = true
-	DelayedCallback(UnlockSweep, SWEEP_COOLDOWN)
-	RefreshQuestCompletionState()
-end
+local CallbackThrottled = app.CallbackHandlers.CallbackThrottled
 local RefreshAllQuestInfo = function()
 	app:UnregisterEvent("CRITERIA_UPDATE");
-	SweepRequested = true
-	if not SweepLocked then AfterCombatOrDelayedCallback(SweepQuestCompletionState, 1) end
+	CallbackThrottled(RefreshQuestCompletionState, 1, SWEEP_COOLDOWN)
 end
 local RefreshQuestInfo = function(questID)
 	app:UnregisterEvent("CRITERIA_UPDATE");
