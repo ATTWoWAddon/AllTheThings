@@ -2623,7 +2623,7 @@ i(291497, 1332375);	-- Fractalite Flyer
 i(284388, 1316061);	-- Fragment of Midnight
 i(281138, 1310212);	-- Frost Drake
 i(277521, 1302230);	-- Gleaming Prismadrake
-i(0, 346718);	-- Gold Wilderling
+i(291991, 346718);	-- Gold Wilderling
 i(277522, 1302226);	-- Kyanaxx
 i(0, 1299651);	-- Luminar Nightsaber
 i(284387, 1316059);	-- Midnight Singularity
@@ -2638,7 +2638,7 @@ i(276461, 1299727);	-- Radiant Woundshard
 i(276463, 1299729);	-- Raging Bloodshard
 i(287533, 1299728);	-- Remade Crystalline Elemental
 i(0, 1299731);	-- Sanctified Bonewarden
-i(0, 1299648);	-- Soulfire Pegasus
+i(276422, 1299648);	-- Soulfire Pegasus
 i(288956, 1327233);	-- Spawn of Quicksilver
 i(0, 1328057);	-- Sunblessed War Raptor
 i(260362, 1266216);	-- Twilight Gladiator's Goredrake

@@ -362,6 +362,14 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 		n(219318, {	-- Jorid <General Goods>
 			coord = { 57.3, 60.6, DORNOGAL },
 			groups = {
+				i(281399, {	-- Ancient Uldaman Tome (DECOR!)
+					timeline = { ADDED_12_1_7 },
+					cost = { { "c", RESONANCE_CRYSTALS, 350 } },
+				}),
+				i(281401, {	-- Broken Uldaman Statue (DECOR!)
+					timeline = { ADDED_12_1_7 },
+					cost = { { "c", RESONANCE_CRYSTALS, 350 } },
+				}),
 				i(246867, {	-- Tome of Earthen Directives (DECOR!)
 					timeline = { ADDED_11_2_7 },
 					cost = { { "c", RESONANCE_CRYSTALS, 750 } },
