@@ -411,9 +411,20 @@ local function AddSourceLinesForTooltip(tooltipInfo, paramA, paramB)
 	-- using a second return, directSources, to indicate the SourceSearcher has returned the Sources rather than the Things
 	local allReferences, directSources = SourceSearcher[paramA](paramA,paramB)
 	allReferences = allReferences or app.EmptyTable
-	-- Gathering nodes which give this Thing (their sym is marked by gather()) are Sources too
-	local rawRefs = settings:GetTooltipSetting("SourceLocations:Gathering")
-		and app.GetRawField(paramA .. "Ref", paramA == "itemID" and (app.GetItemIDAndModID(paramB)) or paramB)
+	-- Groups whose sym is a lone 'select' of this Thing are Sources too, and so are the gathering nodes which give it
+	-- (their sym is marked by gather()) unless those are turned off
+	local refID = paramA == "itemID" and (app.GetItemIDAndModID(paramB)) or paramB
+	local rawRefs = app.GetRawField(paramA .. "Ref", refID)
+	if settings:GetTooltipSetting("SourceLocations:Gathering") then
+		local gatherRefs = app.GetRawField(paramA .. "GatherRef", refID)
+		if gatherRefs and #gatherRefs > 0 then
+			if rawRefs and #rawRefs > 0 then
+				rawRefs = app.ArrayAppend({}, rawRefs, gatherRefs)
+			else
+				rawRefs = gatherRefs
+			end
+		end
+	end
 	local referenceCount = #allReferences
 	local j
 	-- app.PrintDebug(directSources and "Source count" or "Search count",#allReferences,paramA,paramB,app.GetItemIDAndModID(paramB))

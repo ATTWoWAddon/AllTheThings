@@ -1249,14 +1249,27 @@ do
 	api.GetSymSelectorReferences = GetSymSelectorReferences
 
 	-- Returns the unique groups which select a symselector on the given group, its Sourced copies, or their parents,
-	-- or which are gathering nodes of the group itself (or nil)
+	-- or whose sym is a lone 'select' of the group itself, or which are gathering nodes of it (or nil)
 	local function GetReferencesForGroup(group)
 		local objects = { group }
 		local key = group.key
-		-- Headers share their ID with many unrelated headers, so only Things use the gathering node references
-		local rawRefs = key and app.ThingKeys[key] and group[key] and GetRawField(key .. "Ref", group[key])
+		-- Headers share their ID with many unrelated headers, so only Things use the lone-'select' and gathering
+		-- node references
+		local refKey, refID
+		if key and app.ThingKeys[key] and group[key] then
+			refKey, refID = key, group[key]
+		end
+		local rawRefs = refKey and GetRawField(refKey .. "Ref", refID)
 		if not rawRefs and key ~= "itemID" and group.itemID then
-			rawRefs = GetRawField("itemIDRef", group.itemID)
+			refKey, refID = "itemID", group.itemID
+			rawRefs = GetRawField("itemIDRef", refID)
+		end
+		local gatherRefs = refKey and GetRawField(refKey .. "GatherRef", refID)
+		if not gatherRefs and key ~= "itemID" and group.itemID then
+			gatherRefs = GetRawField("itemIDGatherRef", group.itemID)
+		end
+		if gatherRefs and #gatherRefs > 0 then
+			rawRefs = rawRefs and #rawRefs > 0 and app.ArrayAppend({}, rawRefs, gatherRefs) or gatherRefs
 		end
 		-- Headers (e.g. 'Weapons') share their ID with many unrelated headers, so only Things use their other Sources
 		if key and app.ThingKeys[key] and group[key] then
