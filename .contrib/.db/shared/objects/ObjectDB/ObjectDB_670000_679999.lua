@@ -442,6 +442,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[672518] = {
+		readable = "Damaged Blue Crystal",
+		model = 202748,
+		text = {
+			en = "Damaged Blue Crystal",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [672624] = {
 		readable = "Fiery Hexmask",
 		text = {

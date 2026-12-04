@@ -710,8 +710,11 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 				lvl = 50,
 				groups = {
 					objective(1, {	-- 0/1 Damaged Blue Crystal
-						provider = { "i", 280417 },	-- Damaged Blue Crystal
-						-- TODO: Wowhead doesn't list where the crystal is yet ("not far from" Torwa).
+						providers = {
+							{ "i", 280417 },	-- Damaged Blue Crystal
+							{ "o", 672518 },	-- Damaged Blue Crystal
+						},
+						coord = { 66.3, 75.2, MAP.UNGORO_CRATER },
 					}),
 				},
 			}),

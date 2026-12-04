@@ -210,7 +210,6 @@ L.MODE_EXPLAIN_LABEL = "|cffFFFFFFLo que coleccionas se resume en un modo espec�
 L.MOP_REMIX_BRONZE_DESC = "El bronce debe visualizarse en una ventana emergente para ver todo el contenido normal de \"Contiene\".\n(Escribe '/att ' en el chat entonces " .. SHIFT_KEY_TEXT .. " click para linkear la moneda)\n\n|cFFfe040fDespués de comprar y usar un conjunto, vuelve a iniciar sesión y realizar una actualización forzada de ATT (en este orden)\npuede ser necesario para registrar todos los artículos correctamente.|r"
 L.MOUNT_DESC = "Haz click en este botón para seleccionar una montura aleatoria basado en lo que te falta."
 L.MOUNT_ID = "ID de Montura"
-L.MOUNTMODS_CHECKBOX = "|T" .. _.asset("Expansion_DF") .. ":0|t Modificaciones de montura"
 L.MUSIC_ROLL_ID = "ID de rollo musical"
 L.MUSIC_ROLLS_DESC = "Estos se desbloquean por personaje y actualmente no se comparten entre cuentas. Si alguien de Blizzard está leyendo esto, sería genial que los hicieran accesibles para toda la cuenta.\n\nDebes actualizar manualmente el addon " .. SHIFT_KEY_TEXT .. " click en el encabezado para que esto se detecte."
 L.MUSIC_ROLLS_DESC_2 = "\n\nPrimero debes desbloquear los Rollos musicales completando la misión Poniendo el ritmo en tu fortaleza para que aparezca este objeto.\n\nSelfies requieren el juguete S.E.L.F.I.E."
