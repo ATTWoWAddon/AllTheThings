@@ -1782,7 +1782,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 			}),
 			q(86784, {	-- Sticks and Bones
 				qg = 1742,	-- Deathguard Bartholomew
-				coord = { 58.3, 50.4, MAP.TIRISFAL_GLADES },
+				coords = {
+					{ 58.3, 50.4, MAP.TIRISFAL_GLADES },
+					{ 58.4, 51.4, MAP.TIRISFAL_GLADES },
+				},
 				races = HORDE_ONLY,
 				lvl = 4,
 				timeline = { TIMELINE.ADDED_1_60_1 },
