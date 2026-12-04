@@ -267,7 +267,8 @@ local Things = {
 local GeneralSettingsBase = {
 	__index = {
 		["AccountMode"] = false,
-		-- Types of sounds which play (Features > Audio)
+		-- Sound Packs and types of sounds which play (Features > Audio)
+		["Audio:EnabledSoundPacks"] = { "Default" },
 		["Audio:COMPLETE"] = true,
 		["Audio:DEATH"] = false,
 		["Audio:FANFARE"] = true,

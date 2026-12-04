@@ -17,16 +17,28 @@ local function SendEvent(event, soundPack)
 		pcall(handler, event, soundPack);
 	end
 end
--- The names of the enabled Sound Packs, including the ones which aren't available at the moment
+-- The enabled Sound Packs are saved per Profile in the 'Audio:EnabledSoundPacks' setting (a list of names, default
+-- { "Default" }), which is only available once the Settings are loaded. A Sound Pack activated before then (e.g. by
+-- another addon while loading) is applied once they are.
+local SettingsReady, PendingSoundPackNames;
+-- The names of the enabled Sound Packs as a set, including the ones which aren't available at the moment
 local function GetEnabledNames()
-	local saved = AllTheThingsSavedVariables;
-	local names = saved.EnabledSoundPacks;
-	if not names then
-		-- There could only be one before
-		names = { [saved.CurrentSoundPack or "Default"] = true };
-		saved.EnabledSoundPacks = names;
-	end
+	local list = SettingsReady and app.Settings:Get("Audio:EnabledSoundPacks") or PendingSoundPackNames;
+	local names = {};
+	for _,name in ipairs(list or app.EmptyTable) do names[name] = true; end
+	if next(names) == nil then names.Default = true; end
 	return names;
+end
+-- Saves the given set of Sound Pack names, always as a new list, since Profiles copied from another can share it
+local function SetEnabledNames(names)
+	local list = {};
+	for name in pairs(names) do list[#list + 1] = name; end
+	table.sort(list);
+	if SettingsReady then
+		app.Settings:Set("Audio:EnabledSoundPacks", list);
+	else
+		PendingSoundPackNames = list;
+	end
 end
 -- Activates only the given Sound Pack
 function api:ActivateSoundPack(name, noerror)
@@ -49,8 +61,7 @@ function api:ActivateSoundPack(name, noerror)
 		error("SoundPack '" .. tostring(name) .. "' is invalid!");
 	end
 	OverrideSoundPack = nil;
-	AllTheThingsSavedVariables.CurrentSoundPack = CurrentSoundPack.name;
-	AllTheThingsSavedVariables.EnabledSoundPacks = { [CurrentSoundPack.name] = true };
+	SetEnabledNames({ [CurrentSoundPack.name] = true });
 	SendEvent("Activated", CurrentSoundPack);
 	return CurrentSoundPack;
 end
@@ -69,12 +80,12 @@ function api:SetSoundPackEnabled(name, enabled)
 	names[name] = enabled and true or nil;
 	-- There is always at least one
 	if next(names) == nil then names.Default = true; end
+	SetEnabledNames(names);
 	if enabled then
 		CurrentSoundPack = soundPack;
 	elseif CurrentSoundPack == soundPack then
 		CurrentSoundPack = api:GetEnabledSoundPacks()[1];
 	end
-	AllTheThingsSavedVariables.CurrentSoundPack = CurrentSoundPack.name;
 	SendEvent("Activated", CurrentSoundPack);
 end
 function api:CreateSoundPack(name, sounds)
@@ -108,7 +119,7 @@ function api:RegisterForSoundPackEvents(handler)
 	EventHandlers[#EventHandlers+1] = handler
 end
 function api:ReloadSoundPack()
-	CurrentSoundPack = SoundPacks[AllTheThingsSavedVariables.CurrentSoundPack or "Default"] or CurrentSoundPack;
+	CurrentSoundPack = api:GetEnabledSoundPacks()[1] or CurrentSoundPack;
 	SendEvent("Activated", api:GetActiveSoundPack());
 end
 DefaultSoundPack = api:CreateSoundPack("Default", {
@@ -330,6 +341,13 @@ end
 app.AddEventHandler("OnReady", function()
 	-- Prepare the Sound Pack!
 	AllTheThingsSavedVariables.SoundPackByType = nil;	-- was only used while testing
+	SettingsReady = true;
+	if PendingSoundPackNames then
+		app.Settings:Set("Audio:EnabledSoundPacks", PendingSoundPackNames);
+		PendingSoundPackNames = nil;
+	end
 	OverrideSoundPack = StartupSpecialSoundPack;
 	api:ReloadSoundPack();
+	-- Each Profile has its own Sound Packs
+	app.AddEventHandler("Settings.OnApplyProfile", function() api:ReloadSoundPack(); end);
 end);

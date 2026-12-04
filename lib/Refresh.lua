@@ -354,6 +354,48 @@ OneTimeFixFunctions.ConvertSoundSettingsToProfiles = function()
 	end
 	if type(savedVariables) == "table" then savedVariables.MutedSoundTypes = nil end
 end
+-- ref. the enabled Sound Packs were saved account-wide (EnabledSoundPacks, or CurrentSoundPack before several could be
+-- combined) and are now the Profile setting 'Audio:EnabledSoundPacks' (a list of names, default { "Default" }).
+-- Copies them onto each Profile which has no value yet, then removes the account-wide ones.
+OneTimeFixFunctions.MoveSoundPacksToProfiles = function()
+	local savedVariables = AllTheThingsSavedVariables
+	if type(savedVariables) ~= "table" then return end
+	local list = {}
+	if type(savedVariables.EnabledSoundPacks) == "table" then
+		for name,enabled in pairs(savedVariables.EnabledSoundPacks) do
+			if enabled and type(name) == "string" then list[#list + 1] = name end
+		end
+	elseif type(savedVariables.CurrentSoundPack) == "string" then
+		list[1] = savedVariables.CurrentSoundPack
+	end
+	table.sort(list)
+	savedVariables.EnabledSoundPacks = nil
+	savedVariables.CurrentSoundPack = nil
+	-- the default needs no value
+	if #list == 0 or (#list == 1 and list[1] == "Default") then return end
+
+	local function CopySoundPacks(raw)
+		if type(raw) ~= "table" then return end
+		local general = raw.General
+		if type(general) ~= "table" then
+			general = {}
+			raw.General = general
+		end
+		if general["Audio:EnabledSoundPacks"] == nil then
+			-- each Profile gets its own list
+			local copy = {}
+			for i,name in ipairs(list) do copy[i] = name end
+			general["Audio:EnabledSoundPacks"] = copy
+		end
+	end
+	CopySoundPacks(AllTheThingsSettings)
+	local profiles = AllTheThingsProfiles and AllTheThingsProfiles.Profiles
+	if type(profiles) == "table" then
+		for _,profile in pairs(profiles) do
+			CopySoundPacks(profile)
+		end
+	end
+end
 local function OneTimeFixes(currentCharacter, accountWideData, characterData)
 	if not accountWideData.OneTimeFixes then accountWideData.OneTimeFixes = {} end
 	local appliedFixes = accountWideData.OneTimeFixes
