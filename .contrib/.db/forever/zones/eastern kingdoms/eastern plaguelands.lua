@@ -1166,12 +1166,22 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 		n(RARES, {
 			n(10824, {	-- Death-Hunter Hawkspear [CATA+] / Ranger Lord Hawkspear
 				coord = { 53.4, 16.0, MAP.EASTERN_PLAGUELANDS },
+				groups = {
+					i(284157, {	-- Ranger Lord's Longsword
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(10827, {	-- Deathspeaker Selendre <Cult of the Damned>
 				coords = {
 					{ 41.4, 49.2, MAP.EASTERN_PLAGUELANDS },
 					{ 82.8, 40.0, MAP.EASTERN_PLAGUELANDS },
 					{ 85.8, 46.2, MAP.EASTERN_PLAGUELANDS },
+				},
+				groups = {
+					i(284104, {	-- Cultist's Cuffs
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(10817, {	-- Duggan Wildhammer
@@ -1184,6 +1194,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					{ 15.8, 79.2, MAP.EASTERN_PLAGUELANDS },
 				},
 				races = HORDE_ONLY,
+				groups = {
+					i(284105, {	-- Wildhammer Soldier's Spaulders
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(10825, {	-- Gish the Unmoving
 				coords = {
@@ -1195,12 +1210,22 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					{ 67.0, 57.0, MAP.EASTERN_PLAGUELANDS },
 					{ 72.6, 56.8, MAP.EASTERN_PLAGUELANDS },
 				},
+				groups = {
+					i(284154, {	-- Unmovable Sabatons
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(10821, {	-- Hed'mush the Rotting
 				coords = {
 					{ 55.6, 25.4, MAP.EASTERN_PLAGUELANDS },
 					{ 67.4, 50.2, MAP.EASTERN_PLAGUELANDS },
 					{ 39.0, 74.6, MAP.EASTERN_PLAGUELANDS },
+				},
+				groups = {
+					i(284161, {	-- Treads of Rotting Flesh
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(10828, {	-- Lynnia Abbendis <The Fallen Hope> [CATA+] / High General Abbendis
@@ -1243,6 +1268,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					{ 70.8, 19.8, MAP.EASTERN_PLAGUELANDS },
 					{ 72.4, 13.0, MAP.EASTERN_PLAGUELANDS },
 				},
+				groups = {
+					i(284158, {	-- Mossflayer Warlord's Girdle
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(10823, {	-- Zul'Brin Warpbranch
 				coords = {
@@ -1250,6 +1280,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					{ 69.4, 16.4, MAP.EASTERN_PLAGUELANDS },
 					{ 72.6, 18.8, MAP.EASTERN_PLAGUELANDS },
 					{ 72.6, 13.4, MAP.EASTERN_PLAGUELANDS },
+				},
+				groups = {
+					i(284162, {	-- Mossflayer Witchdoctor's Robe
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 		}),

@@ -759,6 +759,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 		n(RARES, {
 			n(14273, {	-- Boulderheart
 				coord = { 88.8, 67.0, MAP.REDRIDGE_MOUNTAINS },
+				groups = {
+					i(281927, {	-- Boulderheart Band
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(616, {	-- Chatter
 				coords = {

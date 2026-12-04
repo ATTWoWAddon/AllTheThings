@@ -459,6 +459,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 					{ 59.8, 46.4, MAP.BLASTED_LANDS },
 				},
 				groups = {
+					i(282019, {	-- Braided Seer Stones
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 					i(19260),	-- Three of Warlords
 				},
 			}),
@@ -475,6 +478,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 					{ 47.8, 19.6, MAP.BLASTED_LANDS },
 					{ 45.4, 26.4, MAP.BLASTED_LANDS },
 				},
+				groups = {
+					i(282020, {	-- Stonegaze Wand
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8304, {	-- Dreadscorn
 				coords = {
@@ -482,11 +490,21 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 					{ 44.8, 39.2, MAP.BLASTED_LANDS },
 					{ 42.6, 43.0, MAP.BLASTED_LANDS },
 				},
+				groups = {
+					i(282021, {	-- Dreadscorn's Spaulders
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8303, {	-- Grunter
 				coords = {
 					{ 56.2, 31.4, MAP.BLASTED_LANDS },
 					{ 61.6, 27.4, MAP.BLASTED_LANDS },
+				},
+				groups = {
+					i(282010, {	-- Tusk of Grunter
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(8297, {	-- Magronos the Unyielding
@@ -494,17 +512,32 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 					{ 44.6, 43.8, MAP.BLASTED_LANDS },
 					{ 49.6, 39.6, MAP.BLASTED_LANDS },
 				},
+				groups = {
+					i(282026, {	-- Unyielding Battle Signet
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8296, {	-- Mojo the Twisted
 				coords = {
 					{ 41.8, 11.4, MAP.BLASTED_LANDS },
 					{ 45.2, 17.2, MAP.BLASTED_LANDS },
 				},
+				groups = {
+					i(282014, {	-- Twisted Shadow Staff
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8300, {	-- Ravage
 				coords = {
 					{ 48.8, 35.8, MAP.BLASTED_LANDS },
 					{ 59.8, 35.4, MAP.BLASTED_LANDS },
+				},
+				groups = {
+					i(282009, {	-- Ravaged Leather Leggings
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(8299, {	-- Spiteflayer

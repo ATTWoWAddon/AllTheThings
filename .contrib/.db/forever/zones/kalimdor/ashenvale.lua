@@ -1331,6 +1331,11 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 					{ 54.2, 62.4, MAP.ASHENVALE },
 					{ 56.6, 62.8, MAP.ASHENVALE },
 				},
+				groups = {
+					i(284696, {	-- Carved Furbolg Tooth
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(10647, {	-- Prince Raze
 				coords = {

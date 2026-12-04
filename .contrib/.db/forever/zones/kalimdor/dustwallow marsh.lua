@@ -1083,6 +1083,11 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					{ 43.6, 77.4, MAP.DUSTWALLOW_MARSH },
 					{ 45.2, 81.8, MAP.DUSTWALLOW_MARSH },
 				},
+				groups = {
+					i(285063, {	-- Black Brood Battleguards
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(14230, {	-- Burgle Eye
 				coords = {
@@ -1092,15 +1097,30 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					{ 62.8, 18.4, MAP.DUSTWALLOW_MARSH },
 					{ 64.4, 28.6, MAP.DUSTWALLOW_MARSH },
 				},
+				groups = {
+					i(285095, {	-- Twitching Eye
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(4380, {	-- Darkmist Widow
 				coords = {
 					{ 31.0, 20.6, MAP.DUSTWALLOW_MARSH },
 				},
+				groups = {
+					i(285102, {	-- Darkmist Dirk
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(14232, {	-- Dart
 				coords = {
 					{ 47.6, 18.6, MAP.DUSTWALLOW_MARSH },
+				},
+				groups = {
+					i(285100, {	-- Serrated Raptor Teeth
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(14231, {	-- Drogoth the Roamer
@@ -1110,6 +1130,11 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					{ 39.6, 21.2, MAP.DUSTWALLOW_MARSH },
 					{ 42.2, 18.8, MAP.DUSTWALLOW_MARSH },
 					{ 42.8, 22.0, MAP.DUSTWALLOW_MARSH },
+				},
+				groups = {
+					i(285089, {	-- Swamp Roamer's Band
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(14234, {	-- Hayoc
@@ -1132,6 +1157,11 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					{ 36.6, 62.6, MAP.DUSTWALLOW_MARSH },
 					{ 36.0, 68.4, MAP.DUSTWALLOW_MARSH },
 				},
+				groups = {
+					i(285088, {	-- Ooze Dripping Robes
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(14233, {	-- Ripscale
 				coords = {
@@ -1149,6 +1179,11 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					{ 53.6, 54.2, MAP.DUSTWALLOW_MARSH },
 					{ 52.2, 57.4, MAP.DUSTWALLOW_MARSH },
 					{ 52.0, 60.4, MAP.DUSTWALLOW_MARSH },
+				},
+				groups = {
+					i(285101, {	-- Rot-Fused Greaves
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 		}),

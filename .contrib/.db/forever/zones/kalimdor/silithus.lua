@@ -1802,6 +1802,11 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					{ 48.6, 67.2, MAP.SILITHUS },
 					{ 44.8, 80.2, MAP.SILITHUS },
 				},
+				groups = {
+					i(286604, {	-- Spawn of Grubthor
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(14478, {	-- Huricanian
 				coords = {
@@ -1815,6 +1820,11 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					{ 22.2, 26.2, MAP.SILITHUS },
 					{ 23.0, 28.8, MAP.SILITHUS },
 					{ 26.0, 26.8, MAP.SILITHUS },
+				},
+				groups = {
+					i(286597, {	-- Calm Air Band
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(14476, {	-- Krellack
@@ -1848,6 +1858,11 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					{ 47.6, 26.6, MAP.SILITHUS },
 					{ 46.0, 28.4, MAP.SILITHUS },
 				},
+				groups = {
+					i(285066, {	-- Ooze Rummagers
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(14471, {	-- Setis
 				coords = {
@@ -1873,6 +1888,11 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					{ 23.6, 61.8, MAP.SILITHUS },
 					{ 17.6, 65.8, MAP.SILITHUS },
 					{ 24.0, 71.2, MAP.SILITHUS },
+				},
+				groups = {
+					i(286590, {	-- Silithid Queen's Husk
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 		}),

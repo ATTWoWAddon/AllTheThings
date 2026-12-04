@@ -1017,6 +1017,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 			n(2447, {	-- Narillasanz
 				description = "Patrols around the entire zone, but can usually be found along the river to the east.\n\nThis particular rare was used in the original World of Warcraft game packaging facing off against heroes wielding Teebu's Blazing Longsword.",
 				coord = { 79.2, 47.0, MAP.ALTERAC_MOUNTAINS },
+				groups = {
+					i(282778, {	-- Mark of the Red Flight
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(2452, {	-- Skhowl
 				coords = {

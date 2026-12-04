@@ -752,6 +752,11 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 					{ 31.8, 72.2, MAP.UNGORO_CRATER },
 					{ 31.6, 79.6, MAP.UNGORO_CRATER },
 				},
+				groups = {
+					i(286614, {	-- Gruff's Tough Tongue
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(6584, {	-- King Mosh
 				coords = {
@@ -763,12 +768,22 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 					{ 35.1, 30.3, MAP.UNGORO_CRATER },
 					{ 37.9, 43.5, MAP.UNGORO_CRATER },
 				},
+				groups = {
+					i(286613, {	-- King Mosh's Tooth
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(6581, {	-- Ravasaur Matriarch
 				coord = { 62.4, 66.0, MAP.UNGORO_CRATER },
 			}),
 			n(6585, {	-- Uhk'loc
 				coord = { 68.5, 12.7, MAP.UNGORO_CRATER },
+				groups = {
+					i(286619, {	-- Big Basher's Belt
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 		}),
 		n(SPECIAL, {

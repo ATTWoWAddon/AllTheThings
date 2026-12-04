@@ -7142,7 +7142,6 @@ i(281730),	-- Restored Bauble
 i(281731),	-- Restored Buckler
 i(281732),	-- Restored Bow
 i(281733),	-- Restored Wand
-i(281927),	-- Boulderheart Band
 i(282006),	-- Crumbling Hearthstone
 i(282011),	-- Restored Healing Potion
 i(282013),	-- Restored Mana Potion
@@ -7150,9 +7149,7 @@ i(282015),	-- Restored Small Brown Pouch
 i(282016),	-- Restored Brown Leather Satchel
 i(282017),	-- Restored Heavy Brown Bag
 i(282018),	-- Restorative Bread
-i(282026),	-- Unyielding Battle Signet
 i(282046),	-- Gnome Skull
-i(282080),	-- Flame Seared Signet
 i(282294),	-- Guild Tabard
 i(282559),	-- Fallen Adventurer's Femur
 i(282719),	-- Monster - Bow, Skyborne (Gray)

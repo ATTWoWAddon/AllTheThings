@@ -604,11 +604,21 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 					{ 48.6, 67.6, MAP.SEARING_GORGE },
 					{ 60.0, 57.8, MAP.SEARING_GORGE },
 				},
+				groups = {
+					i(282097, {	-- Unbreakable Golem Grips
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8282, {	-- Highlord Mastrogonde
 				coords = {
 					{ 14.6, 39.4, MAP.SEARING_GORGE },
 					{ 30.6, 26.8, MAP.SEARING_GORGE },
+				},
+				groups = {
+					i(282633, {	-- Mastrogonde's Sinister Gown
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(8277, {	-- Rekk'tilac
@@ -620,6 +630,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 					{ 62.8, 71.6, MAP.SEARING_GORGE },
 					{ 70.6, 75.6, MAP.SEARING_GORGE },
 				},
+				groups = {
+					i(282568, {	-- Fireflare Handwraps
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8281, {	-- Scald
 				coords = {
@@ -630,6 +645,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 					{ 57.2, 44.6, MAP.SEARING_GORGE },
 					{ 59.4, 41.4, MAP.SEARING_GORGE },
 				},
+				groups = {
+					i(282632, {	-- Scalding Staff
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8280, {	-- Shleipnarr
 				coords = {
@@ -639,6 +659,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 					{ 58.4, 52.0, MAP.SEARING_GORGE },
 					{ 55.6, 58.8, MAP.SEARING_GORGE },
 					{ 50.6, 61.4, MAP.SEARING_GORGE },
+				},
+				groups = {
+					i(282631, {	-- Xorothian Footwraps
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(8283, {	-- Slave Master Blackheart
@@ -659,6 +684,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 				coords = {
 					{ 30.0, 50.8, MAP.SEARING_GORGE },
 					{ 29.2, 60.8, MAP.SEARING_GORGE },
+				},
+				groups = {
+					i(282088, {	-- Heart of Smoldar
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 		}),

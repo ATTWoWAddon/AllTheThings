@@ -1248,6 +1248,11 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 					{ 54.0, 25.8, MAP.AZSHARA },
 					{ 56.6, 19.4, MAP.AZSHARA },
 				},
+				groups = {
+					i(284283, {	-- Horn of Antilos
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(6651, {	-- Gatekeeper Rageroar
 				description = "Killing him will reduce your Timbermaw reputation. (DON'T DO IT!)",
@@ -1311,6 +1316,11 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 					{ 18.8, 66.0, MAP.AZSHARA },
 					{ 23.4, 55.0, MAP.AZSHARA },
 				},
+				groups = {
+					i(284272, {	-- Chimaera Hide Legs
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(6118, {	-- Varo'then's Ghost
 				coords = {
@@ -1318,6 +1328,11 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 					{ 16.6, 72.8, MAP.AZSHARA },
 					{ 17.2, 66.2, MAP.AZSHARA },
 					{ 19.0, 68.0, MAP.AZSHARA },
+				},
+				groups = {
+					i(284282, {	-- Queen Guard's Royal Seal
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 		}),

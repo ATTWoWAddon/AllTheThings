@@ -373,11 +373,21 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 					{ 87.6, 50.6, MAP.BURNING_STEPPES },
 					{ 81.2, 59.2, MAP.BURNING_STEPPES },
 				},
+				groups = {
+					i(282049, {	-- Deathmaw's Guise
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(9604, {	-- Gorgon'och
 				coords = {
 					{ 77.2, 43.0, MAP.BURNING_STEPPES },
 					{ 80.8, 44.8, MAP.BURNING_STEPPES },
+				},
+				groups = {
+					i(282074, {	-- Ogre Sorcerer Belt
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(8979, {	-- Gruklash
@@ -400,6 +410,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 					{ 80.8, 48.6, MAP.BURNING_STEPPES },
 					{ 82.8, 42.8, MAP.BURNING_STEPPES },
 				},
+				groups = {
+					i(282071, {	-- Shin Slicers
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8976, {	-- Hematos
 				coords = {
@@ -408,6 +423,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 					{ 24.8, 58.6, MAP.BURNING_STEPPES },
 					{ 34.2, 53.4, MAP.BURNING_STEPPES },
 				},
+				groups = {
+					i(282085, {	-- Dragonblood Greatsword
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8981, {	-- Malfunctioning Reaver
 				coords = {
@@ -415,6 +435,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 					{ 87.4, 31.0, MAP.BURNING_STEPPES },
 					{ 90.6, 46.8, MAP.BURNING_STEPPES },
 					{ 86.2, 57.4, MAP.BURNING_STEPPES },
+				},
+				groups = {
+					i(282029, {	-- Reaver's Repeater
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(10078, {	-- Terrorspark
@@ -426,6 +451,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 					{ 63.6, 37.6, MAP.BURNING_STEPPES },
 					{ 69.4, 32.6, MAP.BURNING_STEPPES },
 				},
+				groups = {
+					i(282080, {	-- Flame Seared Signet
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8978, {	-- Thauris Balgarr
 				coords = {
@@ -435,6 +465,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 					{ 61.8, 37.6, MAP.BURNING_STEPPES },
 					{ 66.6, 44.8, MAP.BURNING_STEPPES },
 					{ 71.8, 36.4, MAP.BURNING_STEPPES },
+				},
+				groups = {
+					i(282048, {	-- Ragged Dark Iron Cuffs
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(10119, {	-- Volchan

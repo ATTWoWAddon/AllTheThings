@@ -973,6 +973,11 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 					{ 26.0, 39.6, MAP.THOUSAND_NEEDLES },
 					{ 25.2, 36.8, MAP.THOUSAND_NEEDLES },
 				},
+				groups = {
+					i(285191, {	-- Banished Centaur's Pauldrons
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(14427, {	-- Gibblesnik
 				coords = {
@@ -980,6 +985,11 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 					{ 55.6, 49.6, MAP.THOUSAND_NEEDLES },
 					{ 59.6, 47.6, MAP.THOUSAND_NEEDLES },
 					{ 60.6, 58.6, MAP.THOUSAND_NEEDLES },
+				},
+				groups = {
+					i(285192, {	-- Kobold Firestarter
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(14426, {	-- Harb Foulmountain
@@ -1040,6 +1050,11 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 					{ 72.8, 72.0, MAP.THOUSAND_NEEDLES },
 					{ 71.8, 72.4, MAP.THOUSAND_NEEDLES },
 					{ 74.2, 76.8, MAP.THOUSAND_NEEDLES },
+				},
+				groups = {
+					i(285177, {	-- Nature's Sting Legguards
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 		}),

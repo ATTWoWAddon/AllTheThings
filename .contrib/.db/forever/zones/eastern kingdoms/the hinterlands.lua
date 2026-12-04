@@ -783,6 +783,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 					{ 74.6, 50.0, MAP.THE_HINTERLANDS },
 					{ 75.0, 56.0, MAP.THE_HINTERLANDS },
 				},
+				groups = {
+					i(284064, {	-- Cliffbreaker's Pauldrons
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8213, {	-- Ironback
 				coords = {
@@ -795,6 +800,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 					{ 75.0, 88.8, MAP.THE_HINTERLANDS },
 					{ 73.4, 91.4, MAP.THE_HINTERLANDS },
 				},
+				groups = {
+					i(284041, {	-- Ironback Signet
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8214, {	-- Jalinde Summerdrake
 				coords = {
@@ -805,6 +815,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 					{ 32.8, 44.6, MAP.THE_HINTERLANDS },
 				},
 				races = HORDE_ONLY,
+				groups = {
+					i(284050, {	-- High Elf's Recurve
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8217, {	-- Mith'rethis the Enchanter
 				coords = {
@@ -857,6 +872,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 					{ 49.4, 53.0, MAP.THE_HINTERLANDS },
 					{ 58.0, 41.6, MAP.THE_HINTERLANDS },
 				},
+				groups = {
+					i(284043, {	-- Dissolved Link Legguards
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8218, {	-- Witherheart the Stalker
 				coords = {
@@ -865,6 +885,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 					{ 34.0, 75.6, MAP.THE_HINTERLANDS },
 					{ 35.0, 74.0, MAP.THE_HINTERLANDS },
 					{ 33.8, 73.2, MAP.THE_HINTERLANDS },
+				},
+				groups = {
+					i(284046, {	-- Witherheart's Stabber
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(8219, {	-- Zul'arek Hatefowler

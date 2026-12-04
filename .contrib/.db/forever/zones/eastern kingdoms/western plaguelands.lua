@@ -972,6 +972,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 					{ 48.0, 54.6, MAP.WESTERN_PLAGUELANDS },
 					{ 46.2, 54.2, MAP.WESTERN_PLAGUELANDS },
 				},
+				groups = {
+					i(284067, {	-- Rusted Family Memento
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(1848, {	-- Lord Maldazzar
 				coords = {
@@ -979,6 +984,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 					{ 50.2, 75.6, MAP.WESTERN_PLAGUELANDS },
 					{ 54.5, 80.8, MAP.WESTERN_PLAGUELANDS },
 					{ 50.4, 80.2, MAP.WESTERN_PLAGUELANDS },
+				},
+				groups = {
+					i(284065, {	-- Crown of Maldazzar
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(1850, {	-- Putridius
@@ -990,6 +1000,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 					{ 45.6, 72.8, MAP.WESTERN_PLAGUELANDS },
 					{ 49.2, 70.6, MAP.WESTERN_PLAGUELANDS },
 				},
+				groups = {
+					i(284097, {	-- Everstaring Abomination Eye
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(1841, {	-- Scarlet Executioner
 				coords = {
@@ -997,9 +1012,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 					{ 45.8, 21.0, MAP.WESTERN_PLAGUELANDS },
 					{ 44.2, 18.6, MAP.WESTERN_PLAGUELANDS },
 				},
+				groups = {
+					i(284086, {	-- Scarlet Executioner's Guise
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(1839, {	-- Scarlet High Clerist
 				coord = { 55.0, 23.6, MAP.WESTERN_PLAGUELANDS },
+				groups = {
+					i(284079, {	-- High Clerist's Seal
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(1838, {	-- Scarlet Interrogator
 				coords = {
@@ -1007,6 +1032,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 					{ 44.2, 18.6, MAP.WESTERN_PLAGUELANDS },
 					{ 47.6, 13.8, MAP.WESTERN_PLAGUELANDS },
 					{ 47.8, 18.8, MAP.WESTERN_PLAGUELANDS },
+				},
+				groups = {
+					i(278570, {	-- Mardenholde Armbands
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(1837, {	-- Scarlet Judge

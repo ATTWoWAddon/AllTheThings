@@ -663,6 +663,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 					{ 61.0, 85.6, MAP.SWAMP_OF_SORROWS },
 					{ 64.4, 82.6, MAP.SWAMP_OF_SORROWS },
 				},
+				groups = {
+					i(282005, {	-- Saltwater Shawl
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(14447, {	-- Gilmorian
 				coords = {
@@ -684,6 +689,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 			}),
 			n(1063, {	-- Jade <Victim of the Nightmare>
 				description = "Spawns outside of the entrance to the Sunken Temple.",
+				groups = {
+					i(282007, {	-- Emerald Watcher's Dreamstaff
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(14445, {	-- Lord Captain Wyrmak / Captain Wyrmak <Victim of the Nightmare> [CATA+]
 				coords = {

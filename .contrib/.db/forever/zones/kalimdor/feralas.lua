@@ -1465,6 +1465,11 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 					{ 57.2, 74.6, MAP.FERALAS },
 					{ 59.8, 73.4, MAP.FERALAS },
 				},
+				groups = {
+					i(284847, {	-- Hippogryph Down Leggings
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(5349, {	-- Arash-ethis
 				coords = {
@@ -1472,9 +1477,19 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 					{ 46.0, 23.8, MAP.FERALAS },
 					{ 46.2, 25.4, MAP.FERALAS },
 				},
+				groups = {
+					i(284866, {	-- Windserpent Scaled Cloak
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(5346, {	-- Bloodroar the Stalker
 				coord = { 52.6, 60.6, MAP.FERALAS },
+				groups = {
+					i(285047, {	-- Yeti Hide Stompers
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(5345, {	-- Diamond Head
 				coords = {
@@ -1500,9 +1515,19 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 					{ 27.8, 68.6, MAP.FERALAS },
 					{ 24.8, 72.8, MAP.FERALAS },
 				},
+				groups = {
+					i(284850, {	-- Naga Caster's Staff
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(11447, {	-- Mushgog
 				description = "Spawns in the Dire Maul Arena.",
+				groups = {
+					i(277558, {	-- Mushgog's Crown of Thorns
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(5352, {	-- Old Grizzlegut
 				coords = {
@@ -1512,6 +1537,11 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 					{ 66.2, 47.4, MAP.FERALAS },
 					{ 68.2, 48.6, MAP.FERALAS },
 					{ 69.4, 45.0, MAP.FERALAS },
+				},
+				groups = {
+					i(284843, {	-- Sturdy Bearhide Legguards
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(5350, {	-- Qirot

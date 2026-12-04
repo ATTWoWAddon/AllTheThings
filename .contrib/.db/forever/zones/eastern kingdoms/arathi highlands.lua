@@ -1213,12 +1213,22 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 					{ 27.0, 65.2, MAP.ARATHI_HIGHLANDS },
 					{ 27.8, 66.4, MAP.ARATHI_HIGHLANDS },
 				},
+				groups = {
+					i(282704, {	-- Shadow Council Apprentice's Mantle
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(2601, {	-- Foulbelly
 				coords = {
 					{ 19.4, 64.0, MAP.ARATHI_HIGHLANDS },
 					{ 20.0, 66.6, MAP.ARATHI_HIGHLANDS },
 					{ 21.6, 65.4, MAP.ARATHI_HIGHLANDS },
+				},
+				groups = {
+					i(282706, {	-- Rotting Meat
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(2609, {	-- Geomancer Flintdagger
@@ -1236,6 +1246,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 			}),
 			n(2604, {	-- Molok the Crusher
 				coord = { 54.6, 79.0, MAP.ARATHI_HIGHLANDS },
+				groups = {
+					i(282702, {	-- Molok's Masher
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(217836, {	-- Needletooth
 				coords = {
@@ -1277,6 +1292,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 			}),
 			n(2602, {	-- Ruul Onestone
 				coord = { 18.2, 68.6, MAP.ARATHI_HIGHLANDS },
+				groups = {
+					i(282705, {	-- Ruul's Secondstone
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(2600, {	-- Singer
 				coords = {

@@ -1226,6 +1226,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 					{ 50.8, 50.6, MAP.WETLANDS },
 					{ 53.0, 53.6, MAP.WETLANDS },
 				},
+				groups = {
+					i(282658, {	-- Dragonmaw Battle Shroud
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(2108, {	-- Garneg Charskull
 				coords = {
@@ -1290,6 +1295,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 				coords = {
 					{ 14.8, 67.2, MAP.WETLANDS },
 					{ 12.0, 70.6, MAP.WETLANDS },
+				},
+				groups = {
+					i(282653, {	-- Dissolved Locket
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 		}),

@@ -855,6 +855,11 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					{ 66.4, 45.6, MAP.WINTERSPRING },
 					{ 66.6, 53.4, MAP.WINTERSPRING },
 				},
+				groups = {
+					i(284261, {	-- Magically Fortified Legguards
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(10196, {	-- General Colbatann
 				coords = {
@@ -862,6 +867,11 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					{ 57.6, 50.0, MAP.WINTERSPRING },
 					{ 59.6, 49.2, MAP.WINTERSPRING },
 					{ 61.2, 49.4, MAP.WINTERSPRING },
+				},
+				groups = {
+					i(284257, {	-- Icesworn Decapitator
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(10199, {	-- Grizzle Snowpaw
@@ -871,11 +881,21 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					{ 68.6, 36.0, MAP.WINTERSPRING },
 					{ 69.2, 38.6, MAP.WINTERSPRING },
 				},
+				groups = {
+					i(284268, {	-- Furbolg Shaman's Girdle
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(10198, {	-- Kashoch the Reaver
 				coords = {
 					{ 62.0, 69.2, MAP.WINTERSPRING },
 					{ 63.6, 69.8, MAP.WINTERSPRING },
+				},
+				groups = {
+					i(284253, {	-- Eternally Frozen Band
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(10201, {	-- Lady Hederine
@@ -883,6 +903,11 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					{ 65.0, 80.2, MAP.WINTERSPRING },
 					{ 51.6, 84.4, MAP.WINTERSPRING },
 					{ 54.6, 87.4, MAP.WINTERSPRING },
+				},
+				groups = {
+					i(284231, {	-- Sayaad Charm
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(10197, {	-- Mezzir the Howler
@@ -908,6 +933,11 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					{ 50.4, 20.4, MAP.WINTERSPRING },
 					{ 51.8, 17.2, MAP.WINTERSPRING },
 					{ 55.6, 14.0, MAP.WINTERSPRING },
+				},
+				groups = {
+					i(284266, {	-- Wintersaber Hide Lined Gloves
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 		}),

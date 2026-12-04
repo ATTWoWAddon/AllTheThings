@@ -2299,17 +2299,32 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 		n(RARES, {
 			n(14487, {	-- Gluggl [CATA+] / Gluggle
 				coord = { 34.4, 22.4, MAP.STRANGLETHORN_VALE },
+				groups = {
+					i(281750, {	-- Murloc Oracle's Dagger
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(11383, {	-- High Priestess Hai'watna
 				coords = {
 					{ 51.4, 16.6, MAP.STRANGLETHORN_VALE },
 					{ 51.6, 18.6, MAP.STRANGLETHORN_VALE },
 				},
+				groups = {
+					i(286640, {	-- High Priestess's Kilt
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(14491, {	-- Kurmokk
 				coords = {
 					{ 31.8, 68.2, MAP.STRANGLETHORN_VALE },
 					{ 35.8, 63.8, MAP.STRANGLETHORN_VALE },
+				},
+				groups = {
+					i(281746, {	-- Kurmokk's Pelt
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(2541, {	-- Lord Sakrasis
@@ -2334,6 +2349,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 					{ 34.0, 83.6, MAP.STRANGLETHORN_VALE },
 					{ 35.6, 74.8, MAP.STRANGLETHORN_VALE },
 				},
+				groups = {
+					i(281891, {	-- Fishscale Hauberk
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(14488, {	-- Roloch
 				coords = {
@@ -2350,6 +2370,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 			}),
 			n(14492, {	-- Verifonix <The Surveyor>
 				coord = { 36.8, 56.0, MAP.STRANGLETHORN_VALE },
+				groups = {
+					i(281896, {	-- Surveyor's Gloves
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 		}),
 		n(TREASURES, {

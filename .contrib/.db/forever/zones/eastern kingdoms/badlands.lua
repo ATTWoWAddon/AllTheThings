@@ -823,6 +823,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 					{ 35.4, 58.0, MAP.BADLANDS },
 					{ 43.0, 54.2, MAP.BADLANDS },
 				},
+				groups = {
+					i(282560, {	-- Earth-Infused Rockguards
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(2753, {	-- Barnabus
 				coords = {
@@ -838,15 +843,30 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 					{ 45.4, 36.8, MAP.BADLANDS },
 					{ 62.0, 32.8, MAP.BADLANDS },
 				},
+				groups = {
+					i(282557, {	-- Broken Tooth's Flayed Hide
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(2752, {	-- Rumbler
 				coords = {
 					{ 3.4, 78.8, MAP.BADLANDS },
 					{ 15.6, 89.0, MAP.BADLANDS },
 				},
+				groups = {
+					i(282556, {	-- Groundshaker's Bindings
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(2744, {	-- Shadowforge Commander
 				coord = { 41.2, 26.2, MAP.BADLANDS },
+				groups = {
+					i(282555, {	-- Shadowforge Shield
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(2749, {	-- Siege Golem
 				coords = {
@@ -857,12 +877,22 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 					{ 35.6, 43.6, MAP.BADLANDS },
 					{ 43.0, 39.0, MAP.BADLANDS },
 				},
+				groups = {
+					i(282561, {	-- Siegebreaker's Blaster
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(2751, {	-- War Golem
 				coords = {
 					{ 47.8, 13.2, MAP.BADLANDS },
 					{ 52.0, 28.2, MAP.BADLANDS },
 					{ 45.6, 33.2, MAP.BADLANDS },
+				},
+				groups = {
+					i(282551, {	-- Golem Fist
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(2931, {	-- Zaricotl
@@ -872,6 +902,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 					{ 37.2, 68.0, MAP.BADLANDS },
 					{ 56.0, 57.4, MAP.BADLANDS },
 					{ 55.8, 64.6, MAP.BADLANDS },
+				},
+				groups = {
+					i(282558, {	-- Firebird's Cowl
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 		}),

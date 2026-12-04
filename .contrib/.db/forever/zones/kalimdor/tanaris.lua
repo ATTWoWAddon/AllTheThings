@@ -1284,6 +1284,11 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 					{ 46.0, 66.2, MAP.TANARIS },
 					{ 40.6, 72.8, MAP.TANARIS },
 				},
+				groups = {
+					i(286572, {	-- Ogre Casting Cloak
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8207, {	-- Emberwing [CATA+] / Greater Firebird
 				coords = {
@@ -1310,12 +1315,22 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 					{ 57.0, 71.4, MAP.TANARIS },
 					{ 57.0, 68.8, MAP.TANARIS },
 				},
+				groups = {
+					i(286570, {	-- Silithid Flesh Bindings
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(8200, {	-- Jin'Zallah the Sandbringer
 				coords = {
 					{ 37.8, 24.8, MAP.TANARIS },
 					{ 42.2, 22.6, MAP.TANARIS },
 					{ 40.0, 28.6, MAP.TANARIS },
+				},
+				groups = {
+					i(286552, {	-- Sandcaster's Mantle
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(8203, {	-- Kregg Keelhaul
@@ -1364,6 +1379,11 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 					{ 32.6, 44.2, MAP.TANARIS },
 					{ 34.8, 43.2, MAP.TANARIS },
 					{ 34.8, 46.0, MAP.TANARIS },
+				},
+				groups = {
+					i(286571, {	-- Silithid Hauberk
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(8199, {	-- Warleader Krazzilak

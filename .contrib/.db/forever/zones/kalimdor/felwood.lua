@@ -1303,6 +1303,11 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 					{ 40.2, 86.0, MAP.FELWOOD },
 					{ 43.0, 88.0, MAP.FELWOOD },
 				},
+				groups = {
+					i(284228, {	-- Vial of Vile Liquid
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(14339, {	-- Death Howl
 				coords = {
@@ -1310,12 +1315,22 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 					{ 49.8, 77.2, MAP.FELWOOD },
 					{ 56.8, 90.0, MAP.FELWOOD },
 				},
+				groups = {
+					i(284199, {	-- Death Howl's Guise
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(7104, {	-- Dessecus
 				coords = {
 					{ 57.4, 22.4, MAP.FELWOOD },
 					{ 58.0, 17.4, MAP.FELWOOD },
 					{ 58.6, 19.6, MAP.FELWOOD },
+				},
+				groups = {
+					i(284215, {	-- Ancient Lichen Vestments
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(7137, {	-- Immolatus
@@ -1325,11 +1340,21 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 					{ 44.6, 42.2, MAP.FELWOOD },
 					{ 41.2, 42.6, MAP.FELWOOD },
 				},
+				groups = {
+					i(284214, {	-- Minfernal
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(14344, {	-- Mongress
 				coords = {
 					{ 43.6, 77.6, MAP.FELWOOD },
 					{ 46.8, 83.0, MAP.FELWOOD },
+				},
+				groups = {
+					i(284197, {	-- Hide of Mongress
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(14343, {	-- Olm the Wise
@@ -1346,12 +1371,22 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 					{ 49.0, 92.8, MAP.FELWOOD },
 					{ 48.4, 91.2, MAP.FELWOOD },
 				},
+				groups = {
+					i(284230, {	-- Rage Paw
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(14345, {	-- The Ongar
 				coords = {
 					{ 39.0, 48.4, MAP.FELWOOD },
 					{ 42.8, 47.6, MAP.FELWOOD },
 					{ 43.8, 49.6, MAP.FELWOOD },
+				},
+				groups = {
+					i(284218, {	-- Slime-Coated Gloves
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 		}),
