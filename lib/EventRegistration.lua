@@ -24,12 +24,20 @@ local function OnEvent_Debugging(self, e, ...)
 	app.PrintDebugPrior(e);
 end
 local function OnEvent(self, e, ...) events[e](...) end
+local Timing = app.Timing
+local function OnEvent_Timing(self, e, ...)
+	local started = debugprofilestop()
+	events[e](...)
+	Timing.Add("event: " .. e, debugprofilestop() - started)
+end
 frame:SetPoint("BOTTOMLEFT", UIParent, "TOPLEFT", 0, 0);
 frame:SetSize(1, 1);
 frame:Show();
 app.frame = frame;
 app.events = events;
-app.events.__ToggleOnEventFunc = function() frame:SetScript("OnEvent", app.DebuggingEvents and OnEvent_Debugging or OnEvent) end
+app.events.__ToggleOnEventFunc = function()
+	frame:SetScript("OnEvent", app.DebuggingEvents and OnEvent_Debugging or (Timing and Timing.Enabled) and OnEvent_Timing or OnEvent)
+end
 app.events.__ToggleOnEventFunc()
 app.RegisterEvent = function(self, ...)
 	frame:RegisterEvent(...);

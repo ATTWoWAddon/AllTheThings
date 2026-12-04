@@ -2168,6 +2168,8 @@ local FieldDefaults = {
 				wipearray(rowData)
 			end
 
+			local Timing = app.Timing
+			local started = Timing and Timing.Enabled and debugprofilestop()
 			local didUpdate
 			data.expanded = true;
 			if not self.doesOwnUpdate and force then
@@ -2215,6 +2217,9 @@ local FieldDefaults = {
 			end
 
 			-- app.PrintDebugPrior("Update:Done")
+			if started then
+				Timing.Add((didUpdate and "window full update: " or "window rows: ") .. self.Suffix, debugprofilestop() - started)
+			end
 			app.HandleEvent("OnWindowUpdated", self, self.Suffix, didUpdate)
 			return true;
 		end
@@ -2326,6 +2331,8 @@ local FieldDefaults = {
 		local container = self.Container;
 		local rows = container.rows;
 
+		local Timing = app.Timing
+		local started = Timing and Timing.Enabled and debugprofilestop()
 		-- Ensure that the first row doesn't move out of position.
 		SetRowData(self, rows[1], rowData[1]);
 
@@ -2341,6 +2348,7 @@ local FieldDefaults = {
 			SetRowData(self, rows[i], rowData[current]);
 			current = current + 1;
 		end
+		if started then Timing.Add("window redraw: " .. self.Suffix, debugprofilestop() - started) end
 		-- app.PrintDebugPrior(app.Modules.Color.Colorize("Redraw:", app.DefaultColors.TooltipLore),self.Suffix)
 	end,
 	OnInactiveAlphaChanged = function(self, value)

@@ -800,7 +800,10 @@ local TooltipInfoCache = setmetatable({}, { __mode = "k", __index = function(t,g
 	tooltipInfo = {}
 	group.working = nil
 	-- app.PrintDebug("TIC.__index",app:SearchLink(group))
+	local Timing = app.Timing
+	local started = Timing and Timing.Enabled and debugprofilestop()
 	app.ProcessInformationTypesForExternalTooltips(tooltipInfo, group)
+	if started then Timing.Add("tooltip: build text", debugprofilestop() - started) end
 	-- only save the cached tooltip info for this group if it is not working
 	if not group.working then
 		-- app.PrintDebug("TIC.__index.cached")
@@ -1543,7 +1546,15 @@ if TooltipDataProcessor and (app.GameBuildVersion > 60000 or app.IsForever) then
 		app.ReshowGametooltip()
 	end);
 	app.AddEventHandler("OnReady", function()
-		TooltipDataProcessor.AddTooltipPostCall(TooltipDataProcessor.AllTypes, AttachTooltip)
+		-- The registered function also feeds app.Timing while a recording runs
+		TooltipDataProcessor.AddTooltipPostCall(TooltipDataProcessor.AllTypes, function(self, ttdata)
+			local Timing = app.Timing
+			if not (Timing and Timing.Enabled) then return AttachTooltip(self, ttdata) end
+			local started = debugprofilestop()
+			local result = AttachTooltip(self, ttdata)
+			Timing.Add("tooltip: attach (all)", debugprofilestop() - started)
+			return result
+		end)
 		-- TooltipDataProcessor.AddTooltipPostCall(Enum_TooltipDataType.Item, OnTooltipSetItem)
 	end);
 	app.ForceAttachTooltip = AttachTooltip

@@ -16,6 +16,13 @@ local CallbackMethodCache = setmetatable({}, { __mode = "kv",
 		local callbackMethod = function()
 			local args = __callbacks[method];
 			__callbacks[method] = nil;
+			local Timing = app.Timing
+			if Timing and Timing.Enabled then
+				local started = debugprofilestop()
+				if args ~= true then method(unpack(args)) else method() end
+				Timing.Add("callback: " .. Timing.GetCallbackName(method), debugprofilestop() - started)
+				return
+			end
 			-- callback with args/void
 			if args ~= true then
 				-- app.PrintDebug("CB:Run/args",method,unpack(args))
@@ -31,8 +38,14 @@ local CallbackMethodCache = setmetatable({}, { __mode = "kv",
 	end
 });
 -- Triggers a timer callback method to run on the next game frame with the provided params; the method can only be set to run once per frame
+-- While a Timing recording runs, a callback is named after the place which schedules it
+local function NameForTiming(method)
+	local Timing = app.Timing
+	if Timing and Timing.Enabled then Timing.NameCallback(method) end
+end
 local function Callback(method, ...)
 	if not __callbacks[method] then
+		NameForTiming(method)
 		__callbacks[method] = select("#", ...) > 0 and {...} or true;
 		C_Timer_After(0, CallbackMethodCache[method]);
 	-- else app.PrintDebug("CB:Skip",method)
@@ -41,6 +54,7 @@ end
 -- Triggers a timer callback method to run after the provided number of seconds with the provided params; the method can only be set to run once per delay
 local function DelayedCallback(method, delaySec, ...)
 	if not __callbacks[method] then
+		NameForTiming(method)
 		__callbacks[method] = select("#", ...) > 0 and {...} or true;
 		C_Timer_After(math_max(0, delaySec or 0), CallbackMethodCache[method]);
 	-- else app.PrintDebug("DCB:Skip",method)
@@ -53,6 +67,7 @@ local __combatcallbacks = {};
 local function AfterCombatCallback(method, ...)
 	if not InCombatLockdown() then Callback(method, ...); return; end
 	if not __callbacks[method] then
+		NameForTiming(method)
 		__callbacks[method] = select("#", ...) > 0 and {...} or true;
 		-- TODO: convert to a CallbackRunner?
 		__combatcallbacks[#__combatcallbacks + 1] = CallbackMethodCache[method];

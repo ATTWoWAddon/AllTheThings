@@ -275,7 +275,10 @@ local function CreateRunner(name)
 	local function StackRun()
 		-- app.PrintDebug("Stack.Run",Name)
 		if c_status(RunnerCoroutine) == "dead" then SetRunnerCoroutine() end
+		local Timing = app.Timing
+		local started = Timing and Timing.Enabled and debugprofilestop()
 		local ok, err = c_resume(RunnerCoroutine);
+		if started then Timing.Add("runner frame: " .. name, debugprofilestop() - started) end
 		if ok then
 			if err == false then
 				-- app.PrintDebug("Stack.Run.Complete",Name)

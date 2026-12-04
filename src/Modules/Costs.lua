@@ -519,6 +519,8 @@ local function CostCalcComplete()
 end
 
 local function UpdateCosts()
+	local Timing = app.Timing
+	if Timing and Timing.Enabled then Timing.Count("UpdateCosts (full)") end
 	CacheFilters();
 	ExtraFilters = app.Settings:GetTooltipSetting("Filter:MiniList:Timerunning") and { Timerunning = true } or nil
 	local refresh = app._SettingsRefresh;
@@ -577,6 +579,8 @@ local function QueueCostTypeUpdate(type, id, refresh, doUpdate, refs)
 		return
 	end
 	QueuedCostTypeUpdates[costkey] = true
+	local Timing = app.Timing
+	if Timing and Timing.Enabled then Timing.Count("cost update queued: " .. type) end
 	UpdateRunner.Run(UpdateCostTypeFunc[type], id, refresh, doUpdate, refs)
 end
 -- When a 'parent' receives an update, re-verify if any child costs have now become blocked, without re-evaluating the entire cost chains
@@ -645,6 +649,8 @@ UpdateCostGroup = function(c)
 		return
 	end
 	local refresh = app._SettingsRefresh;
+	local Timing = app.Timing
+	if Timing and Timing.Enabled then Timing.Count("cost chain from a " .. tostring(c.key)) end
 	ReVerifyBlockedParent(c)
 	SendUpdatesToNextCostLinks(c, refresh)
 	-- app.PrintDebug("UCG:Done",c.hash,app._SettingsRefresh)

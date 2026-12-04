@@ -689,6 +689,8 @@ end
 local function UpdateRawID(field, id, updateFunc, keepSearchCache)
 	-- app.PrintDebug("UpdateRawID",field,id)
 	if field and id then
+		local Timing = app.Timing
+		if Timing and Timing.Enabled then Timing.Count("UpdateRawID: " .. tostring(field) .. (updateFunc and updateFunc ~= DirectGroupUpdate and " (redraw only)" or "")) end
 		local searchRefs = app.SearchForFieldInAllCaches(field, id)
 		if #searchRefs == 0 then return end
 
@@ -711,6 +713,8 @@ app.UpdateRawID = UpdateRawID
 local function UpdateRawIDs(field, ids, updateFunc)
 	-- app.PrintDebug("UpdateRawIDs",field,ids and #ids)
 	if field and ids and #ids > 0 then
+		local Timing = app.Timing
+		if Timing and Timing.Enabled then Timing.Count("UpdateRawIDs: " .. tostring(field)) end
 		local searchRefs = app.SearchForManyInAllCaches(field, ids)
 		if #searchRefs == 0 then return end
 
@@ -737,6 +741,8 @@ app.UpdateRawIDs = UpdateRawIDs
 -- Pulls all cached fields for the field/ids and passes the results into UpdateSearchResults
 local function UpdateRawGroups(groups, updateFunc)
 	-- app.PrintDebug("UpdateRawGroups",groups and #groups)
+	local Timing = app.Timing
+	if Timing and Timing.Enabled then Timing.Count("UpdateRawGroups") end
 	if groups and #groups > 0 then
 		UpdateSearchResults(groups, updateFunc)
 	end
