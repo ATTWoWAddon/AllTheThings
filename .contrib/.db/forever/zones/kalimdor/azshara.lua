@@ -1262,7 +1262,6 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				},
 			}),
 			n(6650, {	-- General Fangferror
-				isBounty = true,
 				coords = {
 					{ 41.6, 51.8, MAP.AZSHARA },
 				},

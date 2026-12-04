@@ -1859,7 +1859,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 		}),
 		n(RARES, {
 			n(1130, {	-- Bjarn
-				isBounty = true,
 				coords = {
 					{ 52.8, 58.4, MAP.DUN_MOROGH },
 					{ 56.8, 56.8, MAP.DUN_MOROGH },
@@ -1871,7 +1870,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 				},
 			}),
 			n(1137, {	-- Edan the Howler
-				isBounty = true,
 				description = "Located in The Grizzled Den.",
 				coords = {
 					{ 43.6, 49.6, MAP.DUN_MOROGH },
@@ -1891,7 +1889,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 				},
 			}),
 			n(8503, {	-- Gibblewilt
-				isBounty = true,
 				coords = {
 					{ 27.2, 36.6, MAP.DUN_MOROGH },
 					{ 25.0, 44.6, MAP.DUN_MOROGH },
@@ -1902,7 +1899,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 				},
 			}),
 			n(1260, {	-- Great Father Arctikus
-				isBounty = true,
 				coords = {
 					{ 23.8, 53.4, MAP.DUN_MOROGH },
 					{ 22.0, 51.0, MAP.DUN_MOROGH },
@@ -1913,7 +1909,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 				},
 			}),
 			n(1119, {	-- Hammerspine
-				isBounty = true,
 				coords = {
 					{ 71.8, 51.4, MAP.DUN_MOROGH },
 					{ 72.8, 53.8, MAP.DUN_MOROGH },
@@ -1924,14 +1919,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 				},
 			}),
 			n(1271, {	-- Old Icebeard
-				isBounty = true,
 				coord = { 38.4, 54.0, MAP.DUN_MOROGH },
 				groups = {
 					i(2899),	-- Wengido Collar
 				},
 			}),
 			n(1132, {	-- Timber
-				isBounty = true,
 				coords = {
 					{ 36.0, 37.8, MAP.DUN_MOROGH },
 					{ 35.6, 42.8, MAP.DUN_MOROGH },

@@ -1183,7 +1183,6 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 				},
 			}),
 			n(7016, {	-- Lady Vespira
-				isBounty = true,
 				coords = {
 					{ 59.8, 15.6, MAP.DARKSHORE },
 					{ 58.0, 18.4, MAP.DARKSHORE },

@@ -1820,7 +1820,6 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 				},
 			}),
 			n(14431, {	-- Fury Shelda
-				isBounty = true,
 				coords = {
 					{ 34.8, 34.4, MAP.TELDRASSIL },
 					{ 38.2, 34.8, MAP.TELDRASSIL },
@@ -1856,7 +1855,6 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 				},
 			}),
 			n(14432, {	-- Threggil
-				isBounty = true,
 				coords = {
 					{ 51.2, 50.8, MAP.TELDRASSIL },
 					{ 52.0, 50.6, MAP.TELDRASSIL },
@@ -1867,7 +1865,6 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 				},
 			}),
 			n(14428, {	-- Uruson
-				isBounty = true,
 				coords = {
 					{ 63.8, 57.2, MAP.TELDRASSIL },
 					{ 65.4, 57.8, MAP.TELDRASSIL },

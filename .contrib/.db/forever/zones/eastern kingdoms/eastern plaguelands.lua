@@ -1240,7 +1240,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				},
 			}),
 			n(10826, {	-- Lord Darkscythe
-				isBounty = true,
 				coords = {
 					{ 26.0, 33.4, MAP.EASTERN_PLAGUELANDS },
 					{ 35.0, 24.8, MAP.EASTERN_PLAGUELANDS },

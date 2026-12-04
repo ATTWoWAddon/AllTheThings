@@ -822,7 +822,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 				},
 			}),
 			n(8217, {	-- Mith'rethis the Enchanter
-				isBounty = true,
 				coords = {
 					{ 58.8, 71.2, MAP.THE_HINTERLANDS },
 					{ 59.8, 77.4, MAP.THE_HINTERLANDS },

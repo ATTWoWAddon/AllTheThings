@@ -1233,7 +1233,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 				},
 			}),
 			n(2108, {	-- Garneg Charskull
-				isBounty = true,
 				coords = {
 					{ 38.6, 46.2, MAP.WETLANDS },
 					{ 43.2, 44.2, MAP.WETLANDS },
@@ -1258,7 +1257,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 				},
 			}),
 			n(1112, {	-- Leech Widow
-				isBounty = true,
 				coord = { 46.8, 61.4, MAP.WETLANDS },
 				groups = {
 					i(4444),	-- Black Husk Shield
@@ -1266,7 +1264,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 				},
 			}),
 			n(2090, {	-- Ma'ruk Wyrmscale <Dragonmaw Warlord>
-				isBounty = true,
 				coord = { 47.8, 76.8, MAP.WETLANDS },
 				groups = {
 					i(5749),	-- Scythe Axe
@@ -1288,7 +1285,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 				},
 			}),
 			n(1140, {	-- Razormaw Matriarch
-				isBounty = true,
 				coord = { 70.8, 30.4, MAP.WETLANDS },
 				groups = {
 					i(4463),	-- Beaded Raptor Collar

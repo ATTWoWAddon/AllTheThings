@@ -1353,7 +1353,6 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				},
 			}),
 			n(8201, {	-- Omgorn the Lost
-				isBounty = true,
 				coords = {
 					{ 38.4, 54.2, MAP.TANARIS },
 					{ 38.8, 50.6, MAP.TANARIS },

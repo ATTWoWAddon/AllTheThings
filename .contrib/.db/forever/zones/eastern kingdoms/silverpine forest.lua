@@ -968,7 +968,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 		}),
 		n(RARES, {
 			n(1920, {	-- Dalaran Spellscribe / Ambermill Spellscribe [CATA+]
-				isBounty = true,
 				coord = { 63.4, 65.2, MAP.SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				groups = {
@@ -1016,7 +1015,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				},
 			}),
 			n(2283, {	-- Ravenclaw Regent
-				isBounty = true,
 				coord = { 57.6, 69.8, MAP.SILVERPINE_FOREST },
 				groups = {
 					i(6628),	-- Raven's Claws
@@ -1024,7 +1022,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				},
 			}),
 			n(1944, {	-- Rot Hide Bruiser
-				isBounty = true,
 				-- Moved to Tirisfall in 10.1.7
 				coord = { 67.6, 24.4, MAP.SILVERPINE_FOREST },
 				groups = {
@@ -1033,7 +1030,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				},
 			}),
 			n(1948, {	-- Snarlmane
-				isBounty = true,
 				coord = { 66.2, 25.0, MAP.SILVERPINE_FOREST },
 				groups = {
 					i(4445),	-- Flesh Carver

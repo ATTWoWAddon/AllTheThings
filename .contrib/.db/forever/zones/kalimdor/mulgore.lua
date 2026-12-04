@@ -1647,7 +1647,6 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				},
 			}),
 			n(3056, {	-- Ghost Howl
-				isBounty = true,
 				description = "For this rare mob to appear at one of its random spawn points, you must first speak to Skorn Whitecloud in Bloodhoof Village. It will then appear within 5 to 30 minutes.",
 				coords = {
 					{ 39.5, 23.9, MAP.MULGORE },
@@ -1679,7 +1678,6 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				},
 			}),
 			n(5785, {	-- Sister Hatelash
-				isBounty = true,
 				coords = {
 					{ 29.2, 20.6, MAP.MULGORE },
 					{ 29.2, 22.8, MAP.MULGORE },
@@ -1737,7 +1735,6 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				},
 			}),
 			n(5807, {	-- The Rake
-				isBounty = true,
 				coords = {
 					{ 48.4, 17.0, MAP.MULGORE },
 					{ 49.4, 15.0, MAP.MULGORE },

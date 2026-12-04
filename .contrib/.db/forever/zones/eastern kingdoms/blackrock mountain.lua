@@ -20,7 +20,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLACKROCK_MOUNTAIN, {
 				},
 			}),
 			n(9046, {	-- Scarshield Quartermaster <Scarshield Legion>
-				isBounty = true,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- Not spawning in Forever yet (Blackwing Lair isn't out)
 				groups = {
 					i(13254),	-- Astral Guard
@@ -29,7 +28,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLACKROCK_MOUNTAIN, {
 				},
 			}),
 			n(8924, {	-- The Behemoth
-				isBounty = true,
 				coords = {
 					{ 37.8, 61.3, MAP.BLACKROCK_MOUNTAIN_LEVEL3 },
 					{ 47.6, 62.0, MAP.BLACKROCK_MOUNTAIN_LEVEL3 },

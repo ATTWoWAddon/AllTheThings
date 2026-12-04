@@ -1876,7 +1876,6 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			n(14479, {	-- Twilight Lord Everun <Twilight's Hammer>
-				isBounty = true,
 				coords = {
 					{ 25.6, 33.4, MAP.SILITHUS },
 					{ 40.2, 44.6, MAP.SILITHUS },

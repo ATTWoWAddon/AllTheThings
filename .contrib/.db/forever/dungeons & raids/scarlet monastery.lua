@@ -251,28 +251,19 @@ instanceroot(316, {	-- Scarlet Monastery
 				}),
 				n(RARES, {
 					n(6488, {	-- Fallen Champion
-						isBounty = true,
-						groups = {
-							i(7690),	-- Ebon Vise
-							i(7691),	-- Embalmed Shroud
-							i(7689),	-- Morbid Dawn
-						},
+						i(7690),	-- Ebon Vise
+						i(7691),	-- Embalmed Shroud
+						i(7689),	-- Morbid Dawn
 					}),
 					n(6490, {	-- Azshir the Sleepless
-						isBounty = true,
-						groups = {
-							i(7709),	-- Blighted Leggings
-							i(7731),	-- Ghostshard Talisman
-							i(7708),	-- Necrotic Wand
-						},
+						i(7709),	-- Blighted Leggings
+						i(7731),	-- Ghostshard Talisman
+						i(7708),	-- Necrotic Wand
 					}),
 					n(6489, {	-- Ironspine
-						isBounty = true,
-						groups = {
-							i(7687),	-- Ironspine's Fist
-							i(7688),	-- Ironspine's Ribcage
-							i(7686),	-- Ironspine's Eye
-						},
+						i(7687),	-- Ironspine's Fist
+						i(7688),	-- Ironspine's Ribcage
+						i(7686),	-- Ironspine's Eye
 					}),
 				}),
 				n(TREASURES, {

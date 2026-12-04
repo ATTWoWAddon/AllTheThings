@@ -210,7 +210,6 @@ instanceroot(234, {	-- Razorfen Kraul
 		}),
 		n(RARES, {
 			n(4842, {	-- Earthcaller Halmgar
-				isBounty = true,
 				description = "After you kill Overlord Ramtusk, go west over a bridge to a plateau.",
 				groups = {
 					i(6689),	-- Wind Spirit Staff

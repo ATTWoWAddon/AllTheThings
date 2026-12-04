@@ -201,7 +201,6 @@ instanceroot(2999, {	-- Ruins of Lordaeron
 		n(RARES, {
 			e(3408, {	-- Lordaeron Captain
 				creatureID = 255699,	-- Lordaeron Captain
-				isBounty = true,
 				groups = {
 					i(6641),	-- Haunting Blade
 					i(6642),	-- Phantom Armor

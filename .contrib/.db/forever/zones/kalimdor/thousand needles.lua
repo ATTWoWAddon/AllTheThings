@@ -1017,7 +1017,6 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 				},
 			}),
 			n(5935, {	-- Ironeye the Invincible
-				isBounty = true,
 				coords = {
 					{ 76.4, 60.2, MAP.THOUSAND_NEEDLES },
 					{ 82.0, 58.0, MAP.THOUSAND_NEEDLES },
@@ -1033,7 +1032,6 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 				},
 			}),
 			n(4132, {	-- Silithid Ravager
-				isBounty = true,
 				coords = {
 					{ 68.8, 83.0, MAP.THOUSAND_NEEDLES },
 					{ 72.6, 84.6, MAP.THOUSAND_NEEDLES },

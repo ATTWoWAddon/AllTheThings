@@ -526,7 +526,6 @@ instanceroot(239, {	-- Uldaman
 		}),
 		n(RARES, {
 			n(7057, {	-- Digmaster Shovelphlange
-				isBounty = true,
 				description =
 					"This guy spawns outside of the instance in the cave leading to the instance.",
 				groups = {

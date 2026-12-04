@@ -3004,7 +3004,6 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 			}),
 			n(3672, {	-- Boahn <Druid of the Fang>
-				isBounty = true,
 				coord = { 49.1, 33.9, MAP.THE_BARRENS },
 				description = "Roams around the waterfall just outside the Wailing Caverns dungeon portal.",
 				groups = {
@@ -3013,7 +3012,6 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 			}),
 			n(5838, {	-- Brokespear
-				isBounty = true,
 				coords = {
 					{ 53.6, 40.0, MAP.THE_BARRENS },
 					{ 53.0, 44.6, MAP.THE_BARRENS },
@@ -3054,7 +3052,6 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 			}),
 			n(5849, {	-- Digger Flameforge <Excavation Specialist>
-				isBounty = true,
 				coord = { 47.6, 85.6, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
 				groups = {
@@ -3077,7 +3074,6 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 			}),
 			n(3270, {	-- Elder Mystic Razorsnout
-				isBounty = true,
 				coords = {
 					{ 58.6, 26.8, MAP.THE_BARRENS },
 					{ 59.0, 24.6, MAP.THE_BARRENS },
@@ -3107,7 +3103,6 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 			}),
 			n(5863, {	-- Geopriest Gukk'rok
-				isBounty = true,
 				coords = {
 					{ 41.2, 45.6, MAP.THE_BARRENS },
 					{ 42.6, 47.2, MAP.THE_BARRENS },
@@ -3120,7 +3115,6 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 			}),
 			n(3398, {	-- Gesharahan
-				isBounty = true,
 				coord = { 46.6, 39.6, MAP.THE_BARRENS },
 				groups = {
 					i(5183),	-- Pulsating Hydra Heart
@@ -3142,7 +3136,6 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 			}),
 			n(5847, {	-- Heggin Stonewhisker <Bael'dun Chief Engineer>
-				isBounty = true,
 				coord = { 47.0, 83.8, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
 				groups = {
@@ -3176,7 +3169,6 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 			}),
 			n(3470, {	-- Rathorian
-				isBounty = true,
 				coord = { 47.6, 19.2, MAP.THE_BARRENS },
 				groups = {
 					i(5111),	-- Rathorian's Cape
@@ -3254,7 +3246,6 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 			}),
 			n(5837, {	-- Stonearm
-				isBounty = true,
 				coords = {
 					{ 46.6, 23.0, MAP.THE_BARRENS },
 					{ 42.2, 24.6, MAP.THE_BARRENS },
@@ -3312,7 +3303,6 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 			}),
 			n(3652, {	-- Trigore the Lasher
-				isBounty = true,
 				description = "Inside the pool of water outside the Wailing Caverns dungeon portal.",
 				coord = { 52.0, 54.0, MAP.THE_BARRENS },
 				groups = {

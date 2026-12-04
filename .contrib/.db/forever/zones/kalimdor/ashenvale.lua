@@ -1359,7 +1359,6 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 				},
 			}),
 			n(3792, {	-- Terrowulf Packlord
-				isBounty = true,
 				coords = {
 					{ 50.6, 39.0, MAP.ASHENVALE },
 				},
