@@ -672,7 +672,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 			q(4494, {	-- March of the Silithid (H)
 				sourceQuest = 32,	-- Rise of the Silithid (H)
 				qg = 7010,	-- Zilzibin Drumlore
-				coord = { 55.2, 55.8, MAP.ORGRIMMAR },
+				coord = { 56.4, 46.6, MAP.ORGRIMMAR },
 				maps = { MAP.TANARIS },
 				races = HORDE_ONLY,
 				lvl = 50,
