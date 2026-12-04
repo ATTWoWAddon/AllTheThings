@@ -5190,9 +5190,9 @@ q(95569,{awp=16001,coords={
 [2482]={{73.2,81.8}}},lvl=54,qgs={256222},g={
 qo(1,{providers={{"i",269920}}})}}),
 q(91564,{awp=16001,coords={
-[2482]={{15.6,50.2}}},lvl=54,qgs={249968},r=2,sym={{"select","itemID",15993}},g={
-qo(1,{providers={{"i",10561}}}),
-qo(2,{providers={{"i",11590}}}),
+[2482]={{15.6,50.2}}},lvl=54,qgs={249968},r=2,requireSkill=202,sym={{"select","itemID",15993}},g={
+qo(1,{providers={{"i",10561}},requireSkill=202}),
+qo(2,{providers={{"i",11590}},requireSkill=202}),
 r(1266936,{b=1,itemID=264233,learnedAt=300,requireSkill=202,skillID=2941})}}),
 q(92594,{awp=16001,coords={
 [2482]={{60.2,61.4}}},lvl=54,qgs={249235},g={

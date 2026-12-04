@@ -935,6 +935,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				qg = 249968,	-- Hnaz Blunderflame
 				coord = { 15.6, 50.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				requireSkill = ENGINEERING,
 				races = ALLIANCE_ONLY,
 				lvl = 54,
 				sym = {{ "select", "itemID", 15993 }},	-- Thorium Grenade
