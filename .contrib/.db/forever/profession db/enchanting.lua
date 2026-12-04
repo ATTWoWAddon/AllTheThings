@@ -67,7 +67,6 @@ i(0, 17181);		-- Enchanted Leather
 i(0, 17180);		-- Enchanted Thorium Bar
 i(0, 14807);		-- Greater Magic Wand
 i(0, 14810);		-- Greater Mystic Wand
-i(0, 439134);		-- Greater Mystic Wand
 i(0, 14293);		-- Lesser Magic Wand
 i(0, 14809);		-- Lesser Mystic Wand
 i(0, 1245321);		-- Novice's Practice Wand

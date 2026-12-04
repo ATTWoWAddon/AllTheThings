@@ -109,7 +109,9 @@ profession(ENCHANTING, {
 			}),
 			n(WEAPONS, {
 				r(14810),	-- Greater Mystic Wand
-				r(439134),	-- Greater Mystic Wand (SOD??)
+				r(439134, {	-- Greater Mystic Wand (Season of Discovery version)
+					timeline = { TIMELINE.CREATED_1_60_1 },
+				}),
 				r(14809),	-- Lesser Mystic Wand
 			}),
 			n(WEAPON_ENCHANTMENTS, {

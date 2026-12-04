@@ -497,7 +497,9 @@ root(ROOTS.Craftables, {
 		n(WEAPONS, {
 			i(11288),	-- Greater Magic Wand
 			i(11290),	-- Greater Mystic Wand (Does not load?)
-			i(217287),	-- Greater Mystic Wand (SOD?)
+			i(217287, {	-- Greater Mystic Wand (Season of Discovery version)
+				timeline = { TIMELINE.CREATED_1_60_1 },
+			}),
 			i(11287),	-- Lesser Magic Wand
 			i(11289),	-- Lesser Mystic Wand
 		}),
