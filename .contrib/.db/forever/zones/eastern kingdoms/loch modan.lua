@@ -900,6 +900,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 		}),
 		n(RARES, {
 			n(1398, {	-- Boss Galgosh <Stonesplinter Chieftain>
+				isBounty = true,
 				coords = {
 					{ 68.4, 66.0, MAP.LOCH_MODAN },
 					{ 65.8, 68.0, MAP.LOCH_MODAN },
@@ -927,6 +928,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 				},
 			}),
 			n(1425, {	-- Grizlak
+				isBounty = true,
 				coord = { 35.4, 27.8, MAP.LOCH_MODAN },
 				groups = {
 					i(2284),	-- Rat Cloth Cloak
@@ -934,6 +936,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 				},
 			}),
 			n(2476, {	-- Large Loch Crocolisk
+				isBounty = true,
 				coords = {
 					{ 58.8, 28.2, MAP.LOCH_MODAN },
 					{ 59.8, 31.8, MAP.LOCH_MODAN },
@@ -958,6 +961,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 				},
 			}),
 			n(1399, {	-- Magosh <Stonesplinter Tribal Shaman>
+				isBounty = true,
 				coord = { 70.0, 66.2, MAP.LOCH_MODAN },
 				groups = {
 					i(2241),	-- Desperado Cape

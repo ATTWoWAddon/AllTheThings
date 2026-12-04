@@ -1232,6 +1232,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 				},
 			}),
 			n(2609, {	-- Geomancer Flintdagger
+				isBounty = true,
 				coord = { 84.6, 28.6, MAP.ARATHI_HIGHLANDS },
 				groups = {
 					i(5742),	-- Gemstone Dagger
@@ -1239,6 +1240,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 				},
 			}),
 			n(2603, {	-- Kovork
+				isBounty = true,
 				coord = { 31.6, 45.8, MAP.ARATHI_HIGHLANDS },
 				groups = {
 					i(5256),	-- Kovork's Rattle
@@ -1265,6 +1267,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 				},
 			}),
 			n(2606, {	-- Nimar the Slayer <Warband Leader>
+				isBounty = true,
 				coords = {
 					{ 66.0, 60.2, MAP.ARATHI_HIGHLANDS },
 					{ 72.8, 64.8, MAP.ARATHI_HIGHLANDS },
@@ -1280,6 +1283,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 				},
 			}),
 			n(2779, {	-- Prince Nazjak
+				isBounty = true,
 				coords = {
 					{ 21.6, 82.8, MAP.ARATHI_HIGHLANDS },
 					{ 23.6, 83.8, MAP.ARATHI_HIGHLANDS },
@@ -1299,6 +1303,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 				},
 			}),
 			n(2600, {	-- Singer
+				isBounty = true,
 				coords = {
 					{ 31.4, 26.6, MAP.ARATHI_HIGHLANDS },
 					{ 33.6, 27.8, MAP.ARATHI_HIGHLANDS },
@@ -1311,6 +1316,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 				},
 			}),
 			n(2605, {	-- Zalas Witherbark <Warband Leader>
+				isBounty = true,
 				coord = { 69.2, 79.6, MAP.ARATHI_HIGHLANDS },
 			}),
 		}),

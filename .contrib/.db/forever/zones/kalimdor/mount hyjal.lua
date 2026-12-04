@@ -1881,6 +1881,66 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 		}),
+		n(RARES, {
+			n(256830, {	-- Bannerwing Survivor
+				isBounty = true,
+				coords = {
+					{ 39.4, 37.0, MAP.MOUNT_HYJAL },
+					{ 40.6, 37.4, MAP.MOUNT_HYJAL },
+					{ 40.8, 38.0, MAP.MOUNT_HYJAL },
+					{ 41.4, 36.4, MAP.MOUNT_HYJAL },
+				},
+			}),
+			n(249226, {	-- Death Wailer
+				coords = {
+					{ 22.4, 49.2, MAP.MOUNT_HYJAL },
+					{ 22.5, 49.4, MAP.MOUNT_HYJAL },
+					{ 22.7, 53.2, MAP.MOUNT_HYJAL },
+					{ 22.9, 48.3, MAP.MOUNT_HYJAL },
+				},
+				groups = {
+					i(281600),	-- Wail of Death
+				},
+			}),
+			n(255183, {	-- Jezerelle the Swaying
+				isBounty = true,
+				coords = {
+					{ 46.6, 30.8, MAP.MOUNT_HYJAL },
+					{ 46.8, 31.6, MAP.MOUNT_HYJAL },
+					{ 47.2, 30.2, MAP.MOUNT_HYJAL },
+					{ 48.0, 31.6, MAP.MOUNT_HYJAL },
+				},
+			}),
+			n(249238, {	-- Legion Hulk
+				isBounty = true,
+				coords = {
+					{ 61.4, 31.9, MAP.MOUNT_HYJAL },
+					{ 61.9, 32.0, MAP.MOUNT_HYJAL },
+					{ 62.4, 40.9, MAP.MOUNT_HYJAL },
+					{ 62.8, 32.3, MAP.MOUNT_HYJAL },
+				},
+			}),
+			n(263935, {	-- Old Rusthowl
+				coords = {
+					{ 51.4, 68.8, MAP.MOUNT_HYJAL },
+					{ 51.6, 69.2, MAP.MOUNT_HYJAL },
+					{ 52.6, 71.4, MAP.MOUNT_HYJAL },
+					{ 54.0, 68.2, MAP.MOUNT_HYJAL },
+				},
+				groups = {
+					i(281598),	-- Rusthowl's Worn Collar
+				},
+			}),
+			n(260823, {	-- Overseer Myoleth <Cult of the Ashen Reign>
+				isBounty = true,
+				coords = {
+					{ 51.3, 72.2, MAP.MOUNT_HYJAL },
+					{ 51.4, 72.6, MAP.MOUNT_HYJAL },
+					{ 51.5, 72.5, MAP.MOUNT_HYJAL },
+					{ 52.0, 72.2, MAP.MOUNT_HYJAL },
+				},
+			}),
+		}),
 		n(VENDORS, {
 			n(264797, {	-- Aisarra Nightmeadow <Keeper of Knowledge>
 				coord = { 71.0, 51.2, MAP.MOUNT_HYJAL },

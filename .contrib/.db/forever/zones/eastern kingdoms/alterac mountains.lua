@@ -978,6 +978,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				},
 			}),
 			n(14223, {	-- Cranky Benj
+				isBounty = true,
 				coords = {
 					{ 14.2, 54.2, MAP.ALTERAC_MOUNTAINS },
 					{ 27.6, 41.0, MAP.ALTERAC_MOUNTAINS },
@@ -1004,6 +1005,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				},
 			}),
 			n(2453, {	-- Lo'Grosh
+				isBounty = true,
 				coords = {
 					{ 48.0, 34.2, MAP.ALTERAC_MOUNTAINS },
 					{ 52.6, 46.2, MAP.ALTERAC_MOUNTAINS },
@@ -1024,6 +1026,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				},
 			}),
 			n(2452, {	-- Skhowl
+				isBounty = true,
 				coords = {
 					{ 30.6, 59.4, MAP.ALTERAC_MOUNTAINS },
 					{ 31.6, 51.6, MAP.ALTERAC_MOUNTAINS },

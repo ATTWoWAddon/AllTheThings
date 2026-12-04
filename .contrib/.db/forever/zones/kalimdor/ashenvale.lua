@@ -1243,6 +1243,7 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 		}),
 		n(RARES, {
 			n(3773, {	-- Akkrilus
+				isBounty = true,
 				coords = {
 					{ 25.4, 60.8, MAP.ASHENVALE },
 					{ 28.6, 61.4, MAP.ASHENVALE },
@@ -1272,6 +1273,7 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 				},
 			}),
 			n(3736, {	-- Darkslayer Mordenthal
+				isBounty = true,
 				coords = {
 					{ 75.0, 69.8, MAP.ASHENVALE },
 					{ 74.4, 73.4, MAP.ASHENVALE },
@@ -1280,6 +1282,7 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 				races = ALLIANCE_ONLY,
 			}),
 			n(10642, {	-- Eck'alom
+				isBounty = true,
 				coords = {
 					{ 45.6, 71.2, MAP.ASHENVALE },
 					{ 48.6, 69.8, MAP.ASHENVALE },
@@ -1350,11 +1353,13 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 				},
 			}),
 			n(10639, {	-- Rorgish Jowl
+				isBounty = true,
 				coords = {
 					{ 36.6, 35.4, MAP.ASHENVALE },
 				},
 			}),
 			n(3792, {	-- Terrowulf Packlord
+				isBounty = true,
 				coords = {
 					{ 50.6, 39.0, MAP.ASHENVALE },
 				},
@@ -1364,6 +1369,7 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 				},
 			}),
 			n(12037, {	-- Ursol'lok
+				isBounty = true,
 				coords = {
 					{ 83.0, 49.0, MAP.ASHENVALE },
 					{ 83.4, 60.4, MAP.ASHENVALE },

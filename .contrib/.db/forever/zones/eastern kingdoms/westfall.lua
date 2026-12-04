@@ -808,6 +808,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 		}),
 		n(RARES, {
 			n(520, {	-- Brack
+				isBounty = true,
 				description = "Brack is running up and down the beach.",
 				coords = {
 					{ 26.2, 65.6, MAP.WESTFALL },
@@ -831,6 +832,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				},
 			}),
 			n(573, {	-- Foe Reaper 4000
+				isBounty = true,
 				coords = {
 					{ 38.6, 51.6, MAP.WESTFALL },
 					{ 45.5, 36.0, MAP.WESTFALL },
@@ -844,6 +846,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				},
 			}),
 			n(572, {	-- Leprithus
+				isBounty = true,
 				description =
 					"Spawns at BOTH the northern and west-most southern spawn points at approximately 20:00/8 PM server time. If you are quick, you could probably snag both.",
 				coords = {
@@ -857,6 +860,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				},
 			}),
 			n(1424, {	-- Master Digger
+				isBounty = true,
 				description =
 					"Spawns inside Jangolode Mine.",
 				coord = { 46.2, 18.6, MAP.WESTFALL },
@@ -866,6 +870,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				},
 			}),
 			n(506, {	-- Sergeant Brashclaw
+				isBounty = true,
 				coords = {
 					{ 37.6, 32.8, MAP.WESTFALL },
 				},
@@ -875,6 +880,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				},
 			}),
 			n(519, {	-- Slark
+				isBounty = true,
 				description = "Slark is running around the beach.",
 				coords = {
 					{ 26.2, 65.6, MAP.WESTFALL },
@@ -900,6 +906,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				},
 			}),
 			n(462, {	-- Vultros
+				isBounty = true,
 				coords = {
 					{ 51.8, 24.6, MAP.WESTFALL },
 					{ 45.5, 44.6, MAP.WESTFALL },

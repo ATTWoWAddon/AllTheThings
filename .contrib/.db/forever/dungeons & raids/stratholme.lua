@@ -458,9 +458,12 @@ instanceroot(236, {	-- Stratholme
 				}),
 				n(RARES, {
 					n(10393, {	-- Skul
-						i(13396),	-- Skul's Ghastly Touch
-						i(13394),	-- Skul's Cold Embrace
-						i(13395),	-- Skul's Fingerbone Claws
+						isBounty = true,
+						groups = {
+							i(13396),	-- Skul's Ghastly Touch
+							i(13394),	-- Skul's Cold Embrace
+							i(13395),	-- Skul's Fingerbone Claws
+						},
 					}),
 				}),
 				n(11058, {	-- Fras Siabi / Ezra Grimm
@@ -687,9 +690,12 @@ instanceroot(236, {	-- Stratholme
 				}),
 				n(RARES, {
 					n(10809, {	-- Stonespine
-						i(13399),	-- Gargoyle Shredder Talons
-						i(13397),	-- Stoneskin Gargoyle Cape
-						i(13954),	-- Verdant Footpads
+						isBounty = true,
+						groups = {
+							i(13399),	-- Gargoyle Shredder Talons
+							i(13397),	-- Stoneskin Gargoyle Cape
+							i(13954),	-- Verdant Footpads
+						},
 					}),
 				}),
 				e(452, {	-- Nerub'enkan

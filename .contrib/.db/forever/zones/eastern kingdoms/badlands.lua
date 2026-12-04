@@ -800,6 +800,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 		}),
 		n(RARES, {
 			n(14224, {	-- 7:XT <Long Distance Recovery Unit>
+				isBounty = true,
 				coords = {
 					{ 24.0, 52.6, MAP.BADLANDS },
 					{ 12.8, 67.0, MAP.BADLANDS },
@@ -830,6 +831,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 				},
 			}),
 			n(2753, {	-- Barnabus
+				isBounty = true,
 				coords = {
 					{ 57.2, 57.0, MAP.BADLANDS },
 					{ 54.0, 68.6, MAP.BADLANDS },

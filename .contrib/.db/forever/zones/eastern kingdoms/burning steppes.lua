@@ -473,6 +473,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 				},
 			}),
 			n(10119, {	-- Volchan
+				isBounty = true,
 				coords = {
 					{ 77.0, 31.2, MAP.BURNING_STEPPES },
 					{ 91.2, 33.4, MAP.BURNING_STEPPES },

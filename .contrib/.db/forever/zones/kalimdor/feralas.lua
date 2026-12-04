@@ -1492,6 +1492,7 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				},
 			}),
 			n(5345, {	-- Diamond Head
+				isBounty = true,
 				coords = {
 					{ 21.6, 50.0, MAP.FERALAS },
 					{ 21.6, 55.2, MAP.FERALAS },
@@ -1501,6 +1502,7 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				},
 			}),
 			n(5354, {	-- Gnarl Leafbrother
+				isBounty = true,
 				coords = {
 					{ 68.6, 57.2, MAP.FERALAS },
 					{ 72.0, 58.0, MAP.FERALAS },

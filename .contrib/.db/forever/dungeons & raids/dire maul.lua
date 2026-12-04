@@ -1149,9 +1149,12 @@ instanceroot(230, {	-- Dire Maul
 				}),
 				n(RARES, {
 					n(11467, {	-- Tsu'zee
-						i(18387),	-- Brightspark Gloves
-						i(18345),	-- Murmuring Ring
-						i(18346),	-- Threadbare Trousers
+						isBounty = true,
+						groups = {
+							i(18387),	-- Brightspark Gloves
+							i(18345),	-- Murmuring Ring
+							i(18346),	-- Threadbare Trousers
+						},
 					}),
 				}),
 				e(407, {	-- Illyanna Ravenoak

@@ -1788,6 +1788,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			n(14472, {	-- Gretheer
+				isBounty = true,
 				coords = {
 					{ 28.8, 42.2, MAP.SILITHUS },
 					{ 39.8, 55.2, MAP.SILITHUS },
@@ -1828,6 +1829,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			n(14476, {	-- Krellack
+				isBounty = true,
 				coords = {
 					{ 59.8, 19.6, MAP.SILITHUS },
 					{ 65.8, 30.0, MAP.SILITHUS },
@@ -1865,6 +1867,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			n(14471, {	-- Setis
+				isBounty = true,
 				coords = {
 					{ 48.0, 82.6, MAP.SILITHUS },
 					{ 22.2, 80.6, MAP.SILITHUS },
@@ -1873,6 +1876,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			n(14479, {	-- Twilight Lord Everun <Twilight's Hammer>
+				isBounty = true,
 				coords = {
 					{ 25.6, 33.4, MAP.SILITHUS },
 					{ 40.2, 44.6, MAP.SILITHUS },

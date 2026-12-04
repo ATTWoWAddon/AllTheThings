@@ -1138,6 +1138,7 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				},
 			}),
 			n(14234, {	-- Hayoc
+				isBounty = true,
 				coords = {
 					{ 54.8, 60.0, MAP.DUSTWALLOW_MARSH },
 					{ 52.0, 63.6, MAP.DUSTWALLOW_MARSH },
@@ -1164,6 +1165,7 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				},
 			}),
 			n(14233, {	-- Ripscale
+				isBounty = true,
 				coords = {
 					{ 37.8, 50.4, MAP.DUSTWALLOW_MARSH },
 					{ 43.8, 50.2, MAP.DUSTWALLOW_MARSH },

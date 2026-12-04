@@ -822,6 +822,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 				},
 			}),
 			n(8217, {	-- Mith'rethis the Enchanter
+				isBounty = true,
 				coords = {
 					{ 58.8, 71.2, MAP.THE_HINTERLANDS },
 					{ 59.8, 77.4, MAP.THE_HINTERLANDS },
@@ -832,6 +833,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 				},
 			}),
 			n(8211, {	-- Old Cliff Jumper
+				isBounty = true,
 				coords = {
 					{ 17.0, 54.6, MAP.THE_HINTERLANDS },
 					{ 19.0, 50.6, MAP.THE_HINTERLANDS },

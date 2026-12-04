@@ -957,6 +957,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 			}),
 			n(1844, {	-- Foreman Marcrid
+				isBounty = true,
 				coords = {
 					{ 44.4, 34.4, MAP.WESTERN_PLAGUELANDS },
 					{ 48.4, 34.6, MAP.WESTERN_PLAGUELANDS },
@@ -1048,6 +1049,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 			}),
 			n(1885, {	-- Scarlet Smith
+				isBounty = true,
 				coords = {
 					{ 43.0, 12.8, MAP.WESTERN_PLAGUELANDS },
 					{ 46.8, 12.0, MAP.WESTERN_PLAGUELANDS },
@@ -1059,6 +1061,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 			}),
 			n(1851, {	-- The Husk
+				isBounty = true,
 				coords = {
 					{ 66.6, 42.6, MAP.WESTERN_PLAGUELANDS },
 					{ 65.0, 38.6, MAP.WESTERN_PLAGUELANDS },

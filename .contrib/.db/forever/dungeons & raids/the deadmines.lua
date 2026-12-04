@@ -134,6 +134,7 @@ instanceroot(63, {	-- Deadmines
 		}),
 		n(RARES, {
 			n(596, {	-- Brainwashed Noble
+				isBounty = true,
 				description = "Located in the cavern before the instance.",
 				coord = { 44.0, 78.3, MAP.WESTFALL },
 				groups = {
@@ -142,6 +143,7 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			n(626, {	-- Foreman Thistlenettle
+				isBounty = true,
 				description = "Located in the cavern before the instance.",
 				coord = { 42.2, 82.6, MAP.WESTFALL },
 				groups = {
@@ -152,6 +154,7 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			n(599, {	-- Marisa du'Paige
+				isBounty = true,
 				description = "Located in the cavern before the instance.",
 				coord = { 42.2, 79.9, MAP.WESTFALL },
 				groups = {
@@ -160,8 +163,11 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			n(3586, {	-- Miner Johnson
-				i(5443),	-- Gold-plated Buckler
-				i(5444),	-- Miner's Cape
+				isBounty = true,
+				groups = {
+					i(5443),	-- Gold-plated Buckler
+					i(5444),	-- Miner's Cape
+				},
 			}),
 		}),
 		n(ZONE_DROPS, {

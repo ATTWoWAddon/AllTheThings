@@ -1829,6 +1829,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			n(472, {	-- Fedfennel
+				isBounty = true,
 				coord = { 68.0, 40.6, MAP.ELWYNN_FOREST },
 				groups = {
 					i(3233),	-- Gnoll Hide Sack
@@ -1855,6 +1856,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				},
 			}),
 			n(99, {	-- Morgaine the Sly
+				isBounty = true,
 				coord = { 31.8, 65.6, MAP.ELWYNN_FOREST },
 				groups = {
 					i(1917),	-- Jeweled Dagger
@@ -1870,6 +1872,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				},
 			}),
 			n(79, {	-- Narg the Taskmaster
+				isBounty = true,
 				coord = { 41.2, 78.8, MAP.ELWYNN_FOREST },
 				groups = {
 					i(6147),	-- Ratty Old Belt
@@ -1877,6 +1880,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				},
 			}),
 			n(61, {	-- Thuros Lightfingers
+				isBounty = true,
 				coords = {
 					{ 30.0, 59.6, MAP.ELWYNN_FOREST },
 					{ 51.4, 60.8, MAP.ELWYNN_FOREST },

@@ -1334,6 +1334,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				},
 			}),
 			n(8203, {	-- Kregg Keelhaul
+				isBounty = true,
 				coords = {
 					{ 72.8, 46.6, MAP.TANARIS },
 					{ 74.8, 47.6, MAP.TANARIS },
@@ -1341,6 +1342,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				},
 			}),
 			n(8208, {	-- Murderous Blisterpaw
+				isBounty = true,
 				coords = {
 					{ 48.0, 27.0, MAP.TANARIS },
 					{ 48.6, 31.6, MAP.TANARIS },
@@ -1351,6 +1353,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				},
 			}),
 			n(8201, {	-- Omgorn the Lost
+				isBounty = true,
 				coords = {
 					{ 38.4, 54.2, MAP.TANARIS },
 					{ 38.8, 50.6, MAP.TANARIS },

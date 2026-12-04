@@ -2448,6 +2448,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 					i(281648),	-- Gul'gash's Greathammer
 				},
 			}),
+			n(256892, {	-- Kargra the Blind <Mistress of the Old Ones>
+				coord = { 26.6, 47.8, MAP.RIVERGLADES },
+				groups = {
+					i(281666),	-- Robes of the Blind Cultist
+				},
+			}),
 			n(257034, {	-- Mad Marrius
 				coords = {
 					{ 45.4, 56.0, MAP.RIVERGLADES },
@@ -2461,6 +2467,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				coord = { 62.5, 36.0, MAP.RIVERGLADES },
 				groups = {
 					i(281676),	-- Rog'mar Trainee Shoulderpads
+				},
+			}),
+			n(256410, {	-- Reginald Holmsby <Stablemaster>
+				coords = {
+					{ 46.2, 81.4, MAP.RIVERGLADES },
+					{ 46.2, 82.2, MAP.RIVERGLADES },
+				},
+				groups = {
+					i(281661),	-- Well-Worn Pitchfork
 				},
 			}),
 			n(263141, {	-- Scaldaron

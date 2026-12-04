@@ -1240,6 +1240,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				},
 			}),
 			n(10826, {	-- Lord Darkscythe
+				isBounty = true,
 				coords = {
 					{ 26.0, 33.4, MAP.EASTERN_PLAGUELANDS },
 					{ 35.0, 24.8, MAP.EASTERN_PLAGUELANDS },
@@ -1253,6 +1254,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			--[=[ Naxxramas patch, not in Forever yet
 			n(16184, {	-- Nerubian Overseer
+				isBounty = true,
 				coords = {
 					{ 7.4, 43.6, MAP.EASTERN_PLAGUELANDS },
 					{ 9.6, 37.8, MAP.EASTERN_PLAGUELANDS },

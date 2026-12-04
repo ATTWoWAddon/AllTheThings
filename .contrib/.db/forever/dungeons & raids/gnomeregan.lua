@@ -594,10 +594,13 @@ instanceroot(231, {	-- Gnomeregan
 		}),
 		n(RARES, {
 			n(6228, {	-- Dark Iron Ambassador
-				i(5108),	-- Dark Iron Leather
-				i(9456),	-- Glass Shooter
-				i(9457),	-- Royal Diplomatic Scepter
-				i(9455),	-- Emissary Cuffs
+				isBounty = true,
+				groups = {
+					i(5108),	-- Dark Iron Leather
+					i(9456),	-- Glass Shooter
+					i(9457),	-- Royal Diplomatic Scepter
+					i(9455),	-- Emissary Cuffs
+				},
 			}),
 		}),
 		e(422, {	-- Mekgineer Thermaplugg

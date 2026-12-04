@@ -168,9 +168,25 @@ instanceroot(2974, {	-- Blackmaw Hold
 			}),
 		}),
 		n(RARES, {
+			n(269111, {	-- Gortek the Apprentice
+				i(280077),	-- Fist of Revelation
+				i(280078),	-- Apprentice's Protective Treads
+			}),
 			n(269104, {	-- Moontouched Wanderer
 				i(280080),	-- Claymore of Two Moons
 				i(280079),	-- Lunarlight Robe
+			}),
+			n(247412, {	-- Mopes
+				i(280082),	-- Staff of Sorrow
+				i(280081),	-- Sad-Sack Sandals
+			}),
+			n(269151, {	-- Sabella No-Eyes
+				i(280083),	-- Truesight Rifle
+				i(280084),	-- Furbolg Rib Protector
+			}),
+			n(250034, {	-- Tunnelweb Matriarch
+				i(280086),	-- Octofinger Gauntlets
+				i(280085),	-- Tunnelweb Pincer
 			}),
 		}),
 		n(ZONE_DROPS, {

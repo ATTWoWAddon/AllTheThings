@@ -738,6 +738,7 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 		}),
 		n(RARES, {
 			n(6582, {	-- Clutchmother Zavas
+				isBounty = true,
 				coords = {
 					{ 44.6, 81.6, MAP.UNGORO_CRATER },
 					{ 46.8, 86.0, MAP.UNGORO_CRATER },
@@ -775,6 +776,7 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 				},
 			}),
 			n(6581, {	-- Ravasaur Matriarch
+				isBounty = true,
 				coord = { 62.4, 66.0, MAP.UNGORO_CRATER },
 			}),
 			n(6585, {	-- Uhk'loc

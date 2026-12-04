@@ -2168,6 +2168,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				},
 			}),
 			n(274300, {	-- Coldrasp
+				isBounty = true,
 				coords = {
 					{ 16.0, 67.2, MAP.TIRISFAL_GLADES },
 					{ 17.4, 68.8, MAP.TIRISFAL_GLADES },
@@ -2187,6 +2188,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			n(1911, {	-- Deeb
+				isBounty = true,
 				coords = {
 					{ 58.8, 27.2, MAP.TIRISFAL_GLADES },
 					{ 62.6, 28.6, MAP.TIRISFAL_GLADES },
@@ -2196,6 +2198,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				},
 			}),
 			n(1936, {	-- Farmer Solliden
+				isBounty = true,
 				coords = {
 					{ 34.2, 52.6, MAP.TIRISFAL_GLADES },
 					{ 38.0, 49.8, MAP.TIRISFAL_GLADES },
@@ -2221,6 +2224,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				},
 			}),
 			n(1531, {	-- Lost Soul
+				isBounty = true,
 				coords = {
 					{ 48.6, 36.2, MAP.TIRISFAL_GLADES },
 					{ 53.6, 48.6, MAP.TIRISFAL_GLADES },
@@ -2230,6 +2234,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				},
 			}),
 			n(1910, {	-- Muad
+				isBounty = true,
 				coord = { 35.8, 43.0, MAP.TIRISFAL_GLADES },
 				groups = {
 					i(4302),	-- Small Green Dagger
@@ -2275,6 +2280,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				},
 			}),
 			n(1533, {	-- Tormented Spirit
+				isBounty = true,
 				coord = { 46.0, 35.4, MAP.TIRISFAL_GLADES },
 				groups = {
 					i(3323),	-- Ghostly Bracers

@@ -205,6 +205,12 @@ instanceroot(3039, {	-- Krol'dok Stronghold
 				},
 			}),
 		}),
+		n(RARES, {
+			n(262716, {	-- Kroog
+				i(279863),	-- Black Horn Necklace
+				i(279857),	-- Kroog's Backscratcher
+			}),
+		}),
 		n(ZONE_DROPS, {
 			i(287007),	-- Stretched Footpads
 			i(287008),	-- Ogre Magi's Mantle

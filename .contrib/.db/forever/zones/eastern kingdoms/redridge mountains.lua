@@ -766,6 +766,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			n(616, {	-- Chatter
+				isBounty = true,
 				coords = {
 					{ 51.2, 37.2, MAP.REDRIDGE_MOUNTAINS },
 					{ 56.0, 41.4, MAP.REDRIDGE_MOUNTAINS },
@@ -790,6 +791,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			n(584, {	-- Kazon
+				isBounty = true,
 				coords = {
 					{ 33.0,  6.6, MAP.REDRIDGE_MOUNTAINS },
 					{ 36.0,  8.6, MAP.REDRIDGE_MOUNTAINS },
@@ -803,6 +805,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			n(14271, {	-- Ribchaser
+				isBounty = true,
 				coords = {
 					{ 16.2, 60.6, MAP.REDRIDGE_MOUNTAINS },
 					{ 14.0, 64.2, MAP.REDRIDGE_MOUNTAINS },
@@ -814,6 +817,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			n(947, {	-- Rohh the Silent
+				isBounty = true,
 				coords = {
 					{ 76.0, 29.4, MAP.REDRIDGE_MOUNTAINS },
 					{ 76.0, 34.2, MAP.REDRIDGE_MOUNTAINS },
@@ -861,6 +865,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			n(14270, {	-- Squiddic
+				isBounty = true,
 				coords = {
 					{ 42.8, 52.8, MAP.REDRIDGE_MOUNTAINS },
 					{ 39.0, 60.8, MAP.REDRIDGE_MOUNTAINS },

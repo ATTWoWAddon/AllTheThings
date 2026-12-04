@@ -1003,33 +1003,51 @@ instanceroot(229, {	-- Blackrock Spire
 			}),
 			n(RARES, {
 				n(9218, {	-- Spirestone Battle Lord (Rare)
-					i(13285),	-- The Blackrock Slicer
-					i(13284),	-- Swiftdart Battleboots
+					isBounty = true,
+					groups = {
+						i(13285),	-- The Blackrock Slicer
+						i(13284),	-- Swiftdart Battleboots
+					},
 				}),
 				n(9219, {	-- Spirestone Butcher (Rare)
-					i(13286),	-- Rivenspike
-					i(12608),	-- Butcher's Apron
+					isBounty = true,
+					groups = {
+						i(13286),	-- Rivenspike
+						i(12608),	-- Butcher's Apron
+					},
 				}),
 				n(9217, {	-- Spirestone Lord Magus (Rare)
-					i(13261),	-- Globe of D'sak
-					i(13282),	-- Ogreseer Tower Boots
-					i(13283),	-- Magus Ring
+					isBounty = true,
+					groups = {
+						i(13261),	-- Globe of D'sak
+						i(13282),	-- Ogreseer Tower Boots
+						i(13283),	-- Magus Ring
+					},
 				}),
 				n(9596, {	-- Bannok Grimaxe (Rare)
-					i(12838),	-- Plans: Arcanite Reaper (RECIPE!)
-					i(12621),	-- Demonfork
-					i(12637),	-- Backusarian Gauntlets
-					i(12634),	-- Chiselbrand Girdle
+					isBounty = true,
+					groups = {
+						i(12838),	-- Plans: Arcanite Reaper (RECIPE!)
+						i(12621),	-- Demonfork
+						i(12637),	-- Backusarian Gauntlets
+						i(12634),	-- Chiselbrand Girdle
+					},
 				}),
 				n(10376, {	-- Crystal Fang (Rare)
-					i(13218),	-- Fang of the Crystal Spider
-					i(13185),	-- Sunderseer Mantle
-					i(13184),	-- Fallbrush Handgrips
+					isBounty = true,
+					groups = {
+						i(13218),	-- Fang of the Crystal Spider
+						i(13185),	-- Sunderseer Mantle
+						i(13184),	-- Fallbrush Handgrips
+					},
 				}),
 				n(9718, {	-- Ghok Bashguud <Bloodaxe Champion> (Rare)
-					i(13204),	-- Bashguuder
-					i(13198),	-- Hurd Smasher
-					i(13203),	-- Armswake Cloak
+					isBounty = true,
+					groups = {
+						i(13204),	-- Bashguuder
+						i(13198),	-- Hurd Smasher
+						i(13203),	-- Armswake Cloak
+					},
 				}),
 			}),
 			e(388, {	-- Highlord Omokk
@@ -1243,9 +1261,12 @@ instanceroot(229, {	-- Blackrock Spire
 				}),
 				n(RARES, {
 					n(10509, {	-- Jed Runewatcher
-						i(12605),	-- Serpentine Skuller
-						i(12604),	-- Starfire Tiara
-						i(12930),	-- Briarwood Reed
+						isBounty = true,
+						groups = {
+							i(12605),	-- Serpentine Skuller
+							i(12604),	-- Starfire Tiara
+							i(12930),	-- Briarwood Reed
+						},
 					}),
 				}),
 				n(10899, {	-- Goraluk Anvilcrack

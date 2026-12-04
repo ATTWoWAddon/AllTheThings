@@ -1232,10 +1232,13 @@ instanceroot(228, {	-- Blackrock Depths
 			}),
 			n(RARES, {
 				n(8923, {	-- Panzor the Invincible
-					i(11785),	-- Rock Golem Bulwark
-					i(11787),	-- Shalehusk Boots
-					i(22245),	-- Soot Encrusted Footwear
-					i(11786),	-- Stone of the Earth
+					isBounty = true,
+					groups = {
+						i(11785),	-- Rock Golem Bulwark
+						i(11787),	-- Shalehusk Boots
+						i(22245),	-- Soot Encrusted Footwear
+						i(11786),	-- Stone of the Earth
+					},
 				}),
 			}),
 			e(385, {	-- The Seven

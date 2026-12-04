@@ -2328,6 +2328,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 				},
 			}),
 			n(2541, {	-- Lord Sakrasis
+				isBounty = true,
 				coord = { 28.6, 62.2, MAP.STRANGLETHORN_VALE },
 				groups = {
 					i(5028),	-- Lord Sakrasis' Scepter
@@ -2335,6 +2336,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 				},
 			}),
 			n(723, {	-- Mosh'Ogg Butcher
+				isBounty = true,
 				coord = { 51.0, 31.8, MAP.STRANGLETHORN_VALE },
 				groups = {
 					i(1680),	-- Headchopper
@@ -2362,6 +2364,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 				},
 			}),
 			n(1552, {	-- Scale Belly
+				isBounty = true,
 				coord = { 44.0, 48.2, MAP.STRANGLETHORN_VALE },
 				groups = {
 					i(1604),	-- Chromatic Sword

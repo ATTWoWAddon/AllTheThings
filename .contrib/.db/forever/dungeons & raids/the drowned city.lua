@@ -215,6 +215,12 @@ instanceroot(2970, {	-- The Drowned City
 				},
 			}),
 		}),
+		n(RARES, {
+			n(260468, {	-- "Pyromancer" Braxton
+				i(286650),	-- Pyromancer's Baton
+				i(286651),	-- Flamestarter's Signet
+			}),
+		}),
 		n(COMMON_BOSS_DROPS, {
 			crs = {
 				258905,	-- Zul'Alai

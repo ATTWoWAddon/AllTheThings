@@ -1358,6 +1358,7 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 				},
 			}),
 			n(14343, {	-- Olm the Wise
+				isBounty = true,
 				coords = {
 					{ 54.6, 26.6, MAP.FELWOOD },
 					{ 57.2, 21.4, MAP.FELWOOD },

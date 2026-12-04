@@ -466,6 +466,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				},
 			}),
 			n(8301, {	-- Clack the Reaver
+				isBounty = true,
 				coords = {
 					{ 51.0, 24.8, MAP.BLASTED_LANDS },
 					{ 47.0, 40.2, MAP.BLASTED_LANDS },
@@ -541,6 +542,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				},
 			}),
 			n(8299, {	-- Spiteflayer
+				isBounty = true,
 				coords = {
 					{ 60.8, 35.2, MAP.BLASTED_LANDS },
 					{ 59.2, 40.6, MAP.BLASTED_LANDS },
@@ -548,6 +550,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				},
 			}),
 			n(7846, {	-- Teremus the Devourer
+				isBounty = true,
 				description = "Patrols all over the zone. You may even find him in Stormwind thanks to clever kiting by a Hunter.",
 			}),
 		}),

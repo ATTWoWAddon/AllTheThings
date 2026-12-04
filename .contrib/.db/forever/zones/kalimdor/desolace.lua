@@ -1452,6 +1452,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				},
 			}),
 			n(11688, {	-- Cursed Centaur
+				isBounty = true,
 				coords = {
 					{ 29.8, 62.6, MAP.DESOLACE },
 				},

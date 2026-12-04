@@ -1055,6 +1055,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 		}),
 		n(RARES, {
 			n(771, {	-- Commander Felstrom
+				isBounty = true,
 				description =
 					"Spawns in the Dawning Wood Catacombs.",
 				coord = { 18.0, 38.0, MAP.DUSKWOOD },
@@ -1064,6 +1065,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				},
 			}),
 			n(507, {	-- Fenros
+				isBounty = true,
 				description =
 					"Patrols between the coordinates.",
 				coords = {
@@ -1076,6 +1078,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				},
 			}),
 			n(503, {	-- Lord Malathrom
+				isBounty = true,
 				description =
 					"Spawns in the Dawning Wood Catacombs.",
 				coord = { 25.6, 30.2, MAP.DUSKWOOD },
@@ -1085,6 +1088,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				},
 			}),
 			n(521, {	-- Lupos
+				isBounty = true,
 				description =
 					"Spawns randomly in the north-east area of the zone.",
 				coords = {
@@ -1099,6 +1103,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				},
 			}),
 			n(574, {	-- Naraxis
+				isBounty = true,
 				coord = { 86.6, 49.6, MAP.DUSKWOOD },
 				groups = {
 					i(4448),	-- Husk of Naraxis
@@ -1106,6 +1111,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				},
 			}),
 			n(534, {	-- Nefaru
+				isBounty = true,
 				description = "Spawns randomly in the south and south-eastern part of the zone.",
 				coord = { 63.6, 82.4, MAP.DUSKWOOD },
 				groups = {
