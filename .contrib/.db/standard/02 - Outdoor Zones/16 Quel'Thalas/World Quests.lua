@@ -11,7 +11,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 			timeline = { ADDED_12_0_1_LAUNCH },
 			cost = { { "c",
 				-- #if AFTER 12.2
-				-- ,
+				3310,
 				-- #elseif AFTER 12.1
 				3310,
 				-- ,
