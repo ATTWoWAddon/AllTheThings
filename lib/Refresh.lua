@@ -300,54 +300,59 @@ app.AddEventHandler("OnAfterSavedVariablesAvailable", function()
 		end
 	end
 end)
--- ref. the Celebrate, Warn:Removed and PlayDeathSound settings were replaced by the per-type sound toggles
--- (Features > Audio, saved account-wide in MutedSoundTypes). Copies the old values of the character's Profile onto
--- the sound types which have no value yet, then removes the old settings from every Profile.
--- (A sound type with no saved value uses its default: Death is muted, everything else plays.)
-OneTimeFixFunctions.ConvertSoundSettingsToSoundTypes = function()
-	local profiles = AllTheThingsProfiles and AllTheThingsProfiles.Profiles
-	local settings
-	if type(profiles) == "table" then
-		local key = AllTheThingsProfiles.Assignments and AllTheThingsProfiles.Assignments[app.GUID] or "Default"
-		settings = profiles[key]
-	else
-		settings = AllTheThingsSettings
-	end
-	local tooltips = type(settings) == "table" and settings.Tooltips
-	if type(tooltips) == "table" then
-		local savedVariables = AllTheThingsSavedVariables
-		if not savedVariables then
-			savedVariables = {}
-			AllTheThingsSavedVariables = savedVariables
-		end
-		local muted = savedVariables.MutedSoundTypes or {}
-		if tooltips.Celebrate == false then
-			for _,soundType in ipairs({ "COMPLETE", "FANFARE", "MOUNTFANFARE" }) do
-				if muted[soundType] == nil then muted[soundType] = true end
+-- ref. the Celebrate, Warn:Removed and PlayDeathSound settings were replaced by the per-type sound settings
+-- ('Audio:<TYPE>', Features > Audio). For a few days those types were toggled account-wide (MutedSoundTypes).
+-- Copies both onto each Profile's 'Audio:<TYPE>' settings which have no value yet (a type played only when both
+-- allowed it), then removes the old settings.
+local OldSoundSettings = {
+	COMPLETE = "Celebrate",
+	FANFARE = "Celebrate",
+	MOUNTFANFARE = "Celebrate",
+	REMOVE = "Warn:Removed",
+	DEATH = "PlayDeathSound",
+	RAREFIND = false,
+	REPORT = false,
+}
+local function ConvertSoundSettings(raw, muted)
+	if type(raw) ~= "table" then return end
+	local tooltips = type(raw.Tooltips) == "table" and raw.Tooltips or {}
+	local general = raw.General
+	local key, old, isMuted, enabled
+	for soundType,oldKey in pairs(OldSoundSettings) do
+		key = "Audio:" .. soundType
+		if not general or general[key] == nil then
+			old = nil
+			if oldKey then old = tooltips[oldKey] end
+			isMuted = muted[soundType]
+			if soundType == "DEATH" then
+				-- the death sound was off unless turned on, which is still its default
+				enabled = (old == true or isMuted == false) and isMuted ~= true
+				if enabled then
+					if not general then general = {}; raw.General = general end
+					general[key] = true
+				end
+			elseif old == false or isMuted == true then
+				if not general then general = {}; raw.General = general end
+				general[key] = false
 			end
 		end
-		if tooltips["Warn:Removed"] == false and muted.REMOVE == nil then
-			muted.REMOVE = true
-		end
-		if tooltips.PlayDeathSound and muted.DEATH == nil then
-			muted.DEATH = false
-		end
-		if next(muted) then savedVariables.MutedSoundTypes = muted end
 	end
-
-	local function RemoveOldSettings(raw)
-		local old = type(raw) == "table" and raw.Tooltips
-		if type(old) ~= "table" then return end
-		old.Celebrate = nil
-		old["Warn:Removed"] = nil
-		old.PlayDeathSound = nil
-	end
-	RemoveOldSettings(AllTheThingsSettings)
+	tooltips.Celebrate = nil
+	tooltips["Warn:Removed"] = nil
+	tooltips.PlayDeathSound = nil
+end
+OneTimeFixFunctions.ConvertSoundSettingsToProfiles = function()
+	local savedVariables = AllTheThingsSavedVariables
+	local muted = type(savedVariables) == "table" and type(savedVariables.MutedSoundTypes) == "table"
+		and savedVariables.MutedSoundTypes or {}
+	ConvertSoundSettings(AllTheThingsSettings, muted)
+	local profiles = AllTheThingsProfiles and AllTheThingsProfiles.Profiles
 	if type(profiles) == "table" then
 		for _,profile in pairs(profiles) do
-			RemoveOldSettings(profile)
+			ConvertSoundSettings(profile, muted)
 		end
 	end
+	if type(savedVariables) == "table" then savedVariables.MutedSoundTypes = nil end
 end
 local function OneTimeFixes(currentCharacter, accountWideData, characterData)
 	if not accountWideData.OneTimeFixes then accountWideData.OneTimeFixes = {} end

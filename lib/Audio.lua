@@ -179,34 +179,15 @@ function api:GetActiveSounds(soundType)
 	end
 	return sounds, sources;
 end
--- Types of sounds can be turned off. Only the ones which differ from their default are saved.
-local DefaultMutedSoundTypes = {
-	DEATH = true,
-};
-function api:IsSoundTypeMutedByDefault(soundType)
-	return DefaultMutedSoundTypes[soundType] or false;
-end
+-- Types of sounds can be turned off, per Profile, with the 'Audio:<TYPE>' settings (see Settings.lua for defaults)
 function api:IsSoundTypeMuted(soundType)
-	local muted = AllTheThingsSavedVariables and AllTheThingsSavedVariables.MutedSoundTypes;
-	local isMuted = muted and muted[soundType];
-	if isMuted == nil then return DefaultMutedSoundTypes[soundType] or false; end
-	return isMuted;
+	return not app.Settings:Get("Audio:" .. soundType);
 end
 function api:SetSoundTypeMuted(soundType, isMuted)
 	if not DefaultSoundPack[soundType] then
 		error("Sound type '" .. tostring(soundType) .. "' is not valid");
 	end
-	local muted = AllTheThingsSavedVariables.MutedSoundTypes;
-	if not muted then
-		muted = {};
-		AllTheThingsSavedVariables.MutedSoundTypes = muted;
-	end
-	isMuted = isMuted and true or false;
-	if isMuted == (DefaultMutedSoundTypes[soundType] or false) then
-		muted[soundType] = nil;
-	else
-		muted[soundType] = isMuted;
-	end
+	app.Settings:Set("Audio:" .. soundType, not isMuted);
 end
 -- Plays a sound to test it, regardless of the settings, and stops the one which was tested before
 local testHandle;

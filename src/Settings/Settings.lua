@@ -267,6 +267,14 @@ local Things = {
 local GeneralSettingsBase = {
 	__index = {
 		["AccountMode"] = false,
+		-- Types of sounds which play (Features > Audio)
+		["Audio:COMPLETE"] = true,
+		["Audio:DEATH"] = false,
+		["Audio:FANFARE"] = true,
+		["Audio:MOUNTFANFARE"] = true,
+		["Audio:RAREFIND"] = true,
+		["Audio:REMOVE"] = true,
+		["Audio:REPORT"] = true,
 		["Completionist"] = true,
 		["LootMode"] = false,
 		["MainOnly"] = false,

@@ -61,15 +61,7 @@ local function RefreshTests(row, soundType)
 	UpdateTestText(row, soundType);
 end
 local function CreateSoundOption(soundType, text)
-	local function SetEnabled(enabled)
-		app.Audio:SetSoundTypeMuted(soundType, not enabled);
-		settings:Refresh();
-	end
-	return { type = "check", text = text, tooltip = L.AUDIO_SOUND_TOOLTIP,
-		get = function() return not app.Audio:IsSoundTypeMuted(soundType); end,
-		set = SetEnabled,
-		isChanged = function() return app.Audio:IsSoundTypeMuted(soundType) ~= app.Audio:IsSoundTypeMutedByDefault(soundType); end,
-		reset = function() SetEnabled(not app.Audio:IsSoundTypeMutedByDefault(soundType)); end,
+	return { type = "check", setting = "Audio:" .. soundType, text = text, tooltip = L.AUDIO_SOUND_TOOLTIP,
 		OnRefresh = function(self)
 			SoundRows[soundType] = self;
 			RefreshTests(self, soundType);
