@@ -368,6 +368,7 @@ i(252866, 1255041);	-- Blue Suede Gloves
 i(252859, 1255048);	-- Blue Suede Shoes
 i(252942, 1254965);	-- Forceful Rugged Armor Kit
 i(252928, 1254979);	-- Heavy Scorpid Boots
+i(252929, 1254978);	-- Supple Scorpid Belt
 i(252871, 1255036);	-- Mender's Leather Gauntlets
 i(252847, 1255060);	-- Mender's Leather Shoes
 i(252899, 1255008);	-- Mender's Mail Boots
@@ -426,12 +427,10 @@ r(1306527),	-- Outlaw's Collar
 i(252938),	-- Pattern: Blue Dragonscale Helm
 i(252917),	-- Pattern: Charged Scorpid Shoulder
 i(279302),	-- Pattern: Outlaw's Collar
-i(252929),	-- Pattern: Supple Scorpid Belt
 i(252882),	-- Pattern: Tooled Leather Crown
 i(252887),	-- Pattern: Tooled Leather Epaulets
 i(252884),	-- Pattern: Wicked Leather Shoulder
 i(279307),	-- Pattern: Wild Leather Armor Kit
-r(1254978),	-- Supple Scorpid Belt
 r(1255025),	-- Tooled Leather Crown
 r(1255020),	-- Tooled Leather Epaulets
 r(1255023),	-- Wicked Leather Shoulder

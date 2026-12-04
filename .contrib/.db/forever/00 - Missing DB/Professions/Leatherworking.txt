@@ -138,7 +138,6 @@ r(1252998),	-- Dinomender's Adaptive Tunic
 r(1252999),	-- Dinomender's Adaptive Wrists
 r(1253000),	-- Dinomender's Adaptive Chain
 r(1254969),	-- Blue Dragonscale Helm
-r(1254978),	-- Supple Scorpid Belt
 r(1254990),	-- Charged Scorpid Shoulders \\ Charged Scorpid Shoulder
 r(1255015),	-- Dawn Armor
 r(1255020),	-- Tooled Leather Epaulets
@@ -273,7 +272,6 @@ r(1252998),	-- Dinomender's Adaptive Tunic
 r(1252999),	-- Dinomender's Adaptive Wrists
 r(1253000),	-- Dinomender's Adaptive Chain
 r(1254969),	-- Blue Dragonscale Helm
-r(1254978),	-- Supple Scorpid Belt
 r(1254990),	-- Charged Scorpid Shoulders \\ Charged Scorpid Shoulder
 r(1255015),	-- Dawn Armor
 r(1255020),	-- Tooled Leather Epaulets

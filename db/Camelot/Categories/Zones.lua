@@ -1866,6 +1866,7 @@ r(1257462,{awp=16001,crs={6126},itemID=254074,learnedAt=215,requireSkill=197,ski
 r(18413,{crs={7864},itemID=14477,learnedAt=225,requireSkill=197,skillID=2948}),
 r(19079,{crs={6138},itemID=15753,learnedAt=260,requireSkill=10658,skillID=2945}),
 r(19090,{crs={6144},itemID=15764,learnedAt=270,requireSkill=10658,skillID=2945}),
+r(1254978,{awp=16001,crs={6198,6199,8581},itemID=252929,learnedAt=255,requireSkill=165,skillID=2945}),
 r(1255049,{awp=16001,crs={6116},itemID=252858,learnedAt=235,requireSkill=165,skillID=2945}),
 r(19052,{crs={6201},itemID=15728,learnedAt=240,requireSkill=165,skillID=2945}),
 r(1252335,{awp=16001,b=1,crs={6117},itemID=251438,learnedAt=240,requireSkill=164,skillID=2938}),

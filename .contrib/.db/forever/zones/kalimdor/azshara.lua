@@ -1466,6 +1466,14 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 			i(15764, {	-- Pattern: Stormshroud Shoulders (RECIPE!)
 				cr = 6144,	-- Son of Arkkoroc
 			}),
+			i(252929, {	-- Pattern: Supple Scorpid Belt (RECIPE!)
+				crs = {
+					6198,	-- Blood Elf Surveyor
+					6199,	-- Blood Elf Reclaimer
+					8581,	-- Blood Elf Defender
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(252858, {	-- Pattern: Tooled Leather Belt (RECIPE!)
 				cr = 6116,	-- Highborne Apparition
 				timeline = { TIMELINE.ADDED_1_60_1 },
