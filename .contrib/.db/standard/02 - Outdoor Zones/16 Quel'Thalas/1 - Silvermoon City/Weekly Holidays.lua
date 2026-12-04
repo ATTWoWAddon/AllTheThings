@@ -9,11 +9,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 			coord = { 48.9, 64.6, MAP.MIDNIGHT.SILVERMOON_CITY },
 			isWeekly = true,
 			groups = {
-				i(250116, {	-- Cache of Quel'Thalas Treasures (N)
+				i(250116, {	-- Cache of Quel'Thalas Treasures
 					timeline = { ADDED_12_0_1_SEASONSTART, REMOVED_12_1_0 },
 				}),
 				i(274714, {	-- Cache of Amani Treasures
 					timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
+				}),
+				i(288232, {	-- Cache of Worldcore Treasures
+					timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
 				}),
 			},
 		}, {

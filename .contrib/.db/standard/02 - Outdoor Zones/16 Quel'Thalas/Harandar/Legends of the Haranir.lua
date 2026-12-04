@@ -49,6 +49,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 				timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 				sym = SYM.MIDNIGHT.QUELTHALAS_ZONE_REWARDS,
 			}),
+			i(288934, {	-- Avid Learner's Supply Pack (Season 3)
+				timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
+				sym = SYM.MIDNIGHT.QUELTHALAS_ZONE_REWARDS,
+			}),
 		}),
 		n(QUESTS, {	-- Legends Never Die
 			header(HEADERS.AchCriteria, 61574.01, {	-- Wey'nan's Ward

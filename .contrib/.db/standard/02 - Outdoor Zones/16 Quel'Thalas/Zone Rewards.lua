@@ -118,6 +118,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 			timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 			sym = SYM.MIDNIGHT.QUELTHALAS_ZONE_REWARDS,
 		}),
+		i(288626, {	-- Fabled Veteran's Cache (Season 3)
+			timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
+			sym = SYM.MIDNIGHT.QUELTHALAS_ZONE_REWARDS,
+		}),
 	}),
 });
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {

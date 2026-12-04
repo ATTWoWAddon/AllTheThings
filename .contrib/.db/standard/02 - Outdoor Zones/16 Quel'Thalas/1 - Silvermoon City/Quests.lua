@@ -268,6 +268,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 				timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 				sym = SYM.MIDNIGHT.QUELTHALAS_ZONE_REWARDS,
 			}),
+			i(287137, {	-- Apex Cache (Season 3)
+				timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
+				sym = SYM.MIDNIGHT.QUELTHALAS_ZONE_REWARDS,
+			}),
 			i(279575, { timeline = { ADDED_12_1_0 } }),	-- Silvermoon Citizen's Emblem
 		},
 	}, {
