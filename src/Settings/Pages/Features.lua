@@ -67,7 +67,7 @@ settings.CreateOptionSections(child, {
 		-- Note: rawget avoids the Localization table's MISSING LOCALE fallback until the strings are exported
 		{ type = "check", key = "Feature:RareMacro",
 			text = rawget(L, "RARE_MACRO_CHECKBOX") or "Rare Target Macro",
-			tooltip = rawget(L, "RARE_MACRO_CHECKBOX_TOOLTIP") or "Enable this option to keep an account macro named 'ATT Rares' with a /tar line for each Rare that ATT lists in your current zone. It updates when you change zones; drag it from the macro window to an action bar. Macros hold 255 characters, so names are shortened, Rares you haven't finished come first, and any that don't fit are left out. Turning this off leaves the macro in place.",
+			tooltip = rawget(L, "RARE_MACRO_CHECKBOX_TOOLTIP") or "Enable this option to keep an account macro named 'ATT Rares' with a /tar line for each Rare that ATT lists in your current zone. It updates when you change zones; drag it from the macro window to an action bar. Macros hold 255 characters, so names are shortened when needed and Rares you haven't finished come first. If they still don't fit, the rest go into a second macro, 'ATT Rares 2'. Turning this off leaves the macros in place.",
 			OnChanged = function()
 				if app.UpdateRareMacro then app.UpdateRareMacro(); end
 			end,
