@@ -2877,7 +2877,7 @@ local function BuildWindow(suffix)
 	-- Events which only matter while the window is shown. They're registered in OnShow and dropped in OnHide,
 	-- since the Update in OnShow already catches the window up on anything it missed while hidden.
 	local shownOnlyEvents
-	if not definition.IgnoreQuestUpdates and (app.IsClassic or app.IsForever) then
+	if not definition.IgnoreQuestUpdates and app.SupportsObjectives then
 		shownOnlyEvents = { "BAG_UPDATE_DELAYED", "QUEST_WATCH_UPDATE", "QUEST_ITEM_UPDATE", "QUEST_LOG_UPDATE" };
 		-- Delayed calls run the window method after 'delay' seconds, or once combat ends if the player is in combat then.
 		-- Further calls for the same method are merged into the pending one until it runs.

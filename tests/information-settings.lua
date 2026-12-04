@@ -143,6 +143,7 @@ local function makeFixture(build, debugging)
 	}
 	app.IsRetail = build >= 110000
 	app.IsClassic = not (app.IsRetail or app.IsForever)
+	app.SupportsObjectives = not app.IsRetail
 	-- Mirrors WoW API Wrappers.lua: spawn GUID fields are obfuscated on Forever and retail 12.1.7+.
 	app.SpawnGUIDsObfuscated = app.IsForever or build >= 120107
 	function app.AddEventHandler(event, handler)

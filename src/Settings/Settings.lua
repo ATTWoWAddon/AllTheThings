@@ -317,7 +317,7 @@ local GeneralSettingsBase = {
 		["Thing:ProfessionNodes"] = app.GameBuildVersion >= 100000,
 		["Thing:Quests"] = true,
 		["Thing:QuestsLocked"] = false,
-		["Thing:QuestObjectives"] = app.IsClassic or app.IsForever,
+		["Thing:QuestObjectives"] = app.SupportsObjectives,
 		["Thing:QuestsHidden"] = false,
 		["Thing:Recipes"] = true,
 		["Thing:Reputations"] = true,

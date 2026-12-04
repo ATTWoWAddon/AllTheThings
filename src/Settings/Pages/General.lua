@@ -46,7 +46,7 @@ local Groups = {
 		{ "QUESTS", "Quests", extras = {
 			{ "QUESTS_LOCKED", "QuestsLocked" },
 			{ "QUESTS_HIDDEN_TRACKER", "QuestsHidden" },
-			(app.IsClassic or app.IsForever) and { "OBJECTIVES", "QuestObjectives", parent = "Quests" },
+			app.SupportsObjectives and { "OBJECTIVES", "QuestObjectives", parent = "Quests" },
 		} },
 		{ "RECIPES", "Recipes", extras = {
 			GameBuildVersion >= 100000 and { "FIRST_CRAFTS", "FirstCrafts", icon = "Expansion_DF", iconBuild = 100000 },
