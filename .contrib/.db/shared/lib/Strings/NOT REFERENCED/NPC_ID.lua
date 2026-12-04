@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "NPC ID",
 		-- TODO: de = "",
-		es = "Pnj ID",
-		mx = "ID de Pnj",
+		es = "PNJ ID",
+		mx = "ID de PNJ",
 		-- TODO: fr = "",
 		-- TODO: it = "",
 		-- TODO: ko = "",

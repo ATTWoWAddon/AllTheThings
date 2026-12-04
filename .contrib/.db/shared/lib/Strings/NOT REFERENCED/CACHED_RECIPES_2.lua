@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = " known recipes!",
 		de = " bekannte Rezepte!",
-		es = " ¡Recetas conocidas!",
-		mx = " ¡Recetas conocidas!",
+		es = " ¡recetas conocidas!",
+		mx = " ¡recetas conocidas!",
 		fr = " recettes connues !",
 		-- TODO: it = "",
 		-- TODO: ko = "",
