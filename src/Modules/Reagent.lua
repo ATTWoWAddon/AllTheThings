@@ -166,6 +166,18 @@ do
 	local function EndUpdating(Collector)
 		local group = Collector.InfoGroup
 		group.text = group.__text
+		-- Estimate the cost of all reagents from the last Auction House scan
+		local GetAuctionPrice = app.GetAuctionPrice
+		if GetAuctionPrice then
+			local total, price = 0
+			for id,amount in pairs(Collector.Data.Reagents) do
+				price = GetAuctionPrice(tonumber(id))
+				if price then total = total + price * amount end
+			end
+			if total > 0 then
+				group.text = group.__text.."  "..app.WOWAPI.GetCoinTextureString(total)
+			end
+		end
 		-- app.PrintDebug("AGC:End",Collector,Collector.WindowGroup.text)
 		-- app.PrintTable(Collector.Data)
 
@@ -306,3 +318,30 @@ do
 end	-- Reagent Collector Handling
 
 app.AddEventHandler("OnNewPopoutGroup", BuildReagents)
+
+-- Information Types
+app.AddEventHandler("OnLoad", function()
+	app.Settings.CreateInformationType("AuctionPrice", {
+		text = rawget(app.L, "AUCTION_PRICE") or "Auction Price",
+		priority = 2.92,
+		SettingsGroup = "Details",
+		Process = function(t, reference, tooltipInfo)
+			local itemID = reference.itemID
+			-- any item seen in the last Auction House scan (not every flavour has a ReagentsDB to limit this to reagents)
+			if not itemID or not app.GetAuctionPrice then return end
+
+			local price = app.GetAuctionPrice(itemID)
+			if not price then return end
+
+			local GetCoinTextureString = app.WOWAPI.GetCoinTextureString
+			local text = GetCoinTextureString(price)
+			-- reagent rows with an amount (e.g. Total Reagents) also show the price of that amount
+			local row = app.ActiveRowReference
+			local count = row and row.itemID == itemID and tonumber(row.count)
+			if count and count > 1 then
+				text = text.." (x"..count..": "..GetCoinTextureString(price * count)..")"
+			end
+			tooltipInfo[#tooltipInfo + 1] = { left = t.text, right = text }
+		end
+	})
+end)

@@ -20,6 +20,59 @@ local function SortByPrice(a,b)
 		return priceA < priceB;
 	end
 end
+-- Auction prices cover the whole stack: return the price of one unit (rounded up so it never reads as free)
+local function GetUnitPrice(price, count)
+	if count and count > 1 then
+		return math.ceil(price / count);
+	end
+	return price;
+end
+-- Market prices: the cheapest auction is often bait (a unit or two posted far below value),
+-- so the market price is the unit price you'd pay for the Nth cheapest unit instead, where N is
+-- MARKET_UNITS, or half of everything listed when fewer units are up (so tiny markets still get a price).
+local MARKET_UNITS = 10;
+local marketData = {};
+local function SortListings(a,b)
+	return a[1] < b[1];
+end
+-- Adds a buyout auction (unit price, quantity) of itemID to the listings of the current scan
+local function AddListing(listings, itemID, unitPrice, count)
+	local itemListings = listings[itemID];
+	if not itemListings then
+		itemListings = {};
+		listings[itemID] = itemListings;
+	end
+	itemListings[#itemListings + 1] = { unitPrice, count and count > 0 and count or 1 };
+end
+-- Turns the listings of a scan into market prices and stores them in AllTheThingsAuctionMarketData
+local function ComputeMarketPrices(listings)
+	marketData = {};
+	local total, target, cumulative;
+	for itemID,itemListings in pairs(listings) do
+		table.sort(itemListings, SortListings);
+		total = 0;
+		for i=1,#itemListings do total = total + itemListings[i][2]; end
+		target = math_min(MARKET_UNITS, math.ceil(total / 2));
+		cumulative = 0;
+		for i=1,#itemListings do
+			cumulative = cumulative + itemListings[i][2];
+			if cumulative >= target then
+				marketData[itemID] = itemListings[i][1];
+				break;
+			end
+		end
+	end
+	AllTheThingsAuctionMarketData = marketData;
+end
+-- Returns the market price per unit (copper) for the itemID from the last Auction House scan,
+-- or its cheapest per-unit price if the scan predates market prices
+app.GetAuctionPrice = function(itemID)
+	if not itemID then return; end
+	local price = (AllTheThingsAuctionMarketData or marketData)[itemID] or (AllTheThingsAuctionData or auctionData)[itemID];
+	if price and price > 0 and price < GoldCap then
+		return price;
+	end
+end
 
 -- API Differences
 local CanFullScan, ReceiveAuctions, RunFullScan, OnClickForAuctionItem;
@@ -76,6 +129,7 @@ if C_AuctionHouse then
 		if numItems > 0 then
 			app.PrintDebug("Received data for", numItems, "auctions");
 			local auction, price;
+			local listings = {};
 			for i=0,numItems-1 do
 				auction = {C_AuctionHouse_GetReplicateItemInfo(i)};
 				local itemID = auction[17]
@@ -85,14 +139,20 @@ if C_AuctionHouse then
 				-- end
 				-- buyoutPrice, then bidAmount, then minBid (an auction without a buyout reports a buyoutPrice of 0)
 				price = auction[10]
-				if not price or price <= 0 then
+				if price and price > 0 then
+					-- only buyouts count toward the market price
+					AddListing(listings, itemID, GetUnitPrice(price, auction[3]), auction[3])
+				else
 					price = auction[11]
 					if not price or price <= 0 then
 						price = auction[8] or GoldCap
 					end
 				end
+				-- keep the price of a single unit, so stacks compare fairly
+				price = GetUnitPrice(price, auction[3])
 				auctionData[itemID] = math_min(lowestPrice, price)
 			end
+			ComputeMarketPrices(listings);
 			callback(numItems);
 		end
 	end
@@ -123,6 +183,7 @@ else
 		if numItems > 0 then
 			local index = 1;
 			local auction, itemID, price, lowest;
+			local listings = {};
 			repeat
 				-- Process the Auction
 				auction = {GetAuctionItemInfo("list", index)};
@@ -131,12 +192,17 @@ else
 					if itemID and itemID > 0 then
 						-- buyoutPrice, then bidAmount, then minBid (an auction without a buyout reports a buyoutPrice of 0)
 						price = auction[10];
-						if not price or price <= 0 then
+						if price and price > 0 then
+							-- only buyouts count toward the market price
+							AddListing(listings, itemID, GetUnitPrice(price, auction[3]), auction[3]);
+						else
 							price = auction[11];
 							if not price or price <= 0 then
 								price = auction[8] or 0;
 							end
 						end
+						-- keep the price of a single unit, so stacks compare fairly
+						price = GetUnitPrice(price, auction[3]);
 						-- keep the cheapest auction of each item
 						lowest = auctionData[itemID];
 						if not lowest or price < lowest then
@@ -146,6 +212,7 @@ else
 				end
 				index = index + 1;
 			until index > numItems;
+			ComputeMarketPrices(listings);
 			callback(numItems);
 		end
 	end

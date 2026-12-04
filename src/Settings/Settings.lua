@@ -484,6 +484,7 @@ local TooltipSettingsBase = {
 		["r"] = true,
 		["u"] = true,
 		["phase"] = true,
+		["AuctionPrice"] = true,
 
 		-- TEMPORARY
 		["achID"] = true,
