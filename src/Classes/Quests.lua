@@ -15,6 +15,8 @@ local Search = app.SearchForObject
 ---@type function,function,function,function,function,function,function,function,function,function,function,function,function,function
 local ipairs, pairs, rawset, rawget, tinsert, math_floor, RETRIEVING_DATA, wipe, select, tonumber,type,unpack,tostring,next
 	= ipairs, pairs, rawset, rawget, tinsert, math.floor, RETRIEVING_DATA, wipe, select, tonumber,type,unpack,tostring,next
+---@type function,function,function
+local math_max, GetTime, debugprofilestop = math.max, GetTime, debugprofilestop
 ---@type function,function
 local C_QuestLog_GetAllCompletedQuestIDs, C_QuestLog_GetQuestObjectives = C_QuestLog.GetAllCompletedQuestIDs, C_QuestLog.GetQuestObjectives;
 ---@diagnostic disable-next-line: undefined-global
@@ -1009,7 +1011,7 @@ SweepQuestCompletionState = function()
 end
 local RefreshAllQuestInfo = function()
 	app:UnregisterEvent("CRITERIA_UPDATE");
-	local delay = math.max(1, LastSweepTime + SWEEP_COOLDOWN - GetTime())
+	local delay = math_max(1, LastSweepTime + SWEEP_COOLDOWN - GetTime())
 	app.CallbackHandlers.AfterCombatOrDelayedCallback(SweepQuestCompletionState, delay);
 end
 local RefreshQuestInfo = function(questID)
