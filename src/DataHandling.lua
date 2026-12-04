@@ -623,7 +623,9 @@ end
 app.DirectGroupRedraw = DirectGroupRedraw
 local LIMIT_UPDATE_SEARCH_RESULTS = 10
 -- Performs an individual Update pass (either by the provided updateFunc or DirectGroupUpdate) against all search results (e.g. Main list) as well as any hash-matching groups within any other visible ATT windows
-local function UpdateSearchResults(searchResults, updateFunc)
+-- 'keepSearchCache' is for changes which only alter the Update outcome of cached search results (e.g. the quest log):
+-- those results are re-updated on their next use instead of being rebuilt
+local function UpdateSearchResults(searchResults, updateFunc, keepSearchCache)
 	-- app.PrintDebug("UpdateSearchResults",searchResults and #searchResults)
 	if not searchResults or #searchResults == 0 then return end
 	-- in extreme cases of tons of search results to update all at once, we will split up the updates to remove the apparent stutter
@@ -632,11 +634,11 @@ local function UpdateSearchResults(searchResults, updateFunc)
 		for i=1,#searchResults do
 			subresults[#subresults + 1] = searchResults[i]
 			if i % LIMIT_UPDATE_SEARCH_RESULTS == 0 then
-				Runner.Run(UpdateSearchResults, subresults, updateFunc)
+				Runner.Run(UpdateSearchResults, subresults, updateFunc, keepSearchCache)
 				subresults = {}
 			end
 		end
-		Runner.Run(UpdateSearchResults, subresults, updateFunc)
+		Runner.Run(UpdateSearchResults, subresults, updateFunc, keepSearchCache)
 		return
 	end
 	-- Update all the results within visible windows
@@ -675,12 +677,16 @@ local function UpdateSearchResults(searchResults, updateFunc)
 			HandleEvent("OnSearchResultUpdate", found[i])
 		end
 		-- TODO: use event
-		app.WipeSearchCache()
+		if keepSearchCache then
+			app.MarkSearchResultsForUpdate()
+		else
+			app.WipeSearchCache()
+		end
 	end
 	-- app.PrintDebug("UpdateSearchResults Done",#searchResults,"=>",#found)
 end
 -- Pulls all cached fields for the field/id and passes the results into UpdateSearchResults
-local function UpdateRawID(field, id, updateFunc)
+local function UpdateRawID(field, id, updateFunc, keepSearchCache)
 	-- app.PrintDebug("UpdateRawID",field,id)
 	if field and id then
 		local searchRefs = app.SearchForFieldInAllCaches(field, id)
@@ -697,7 +703,7 @@ local function UpdateRawID(field, id, updateFunc)
 			-- else app.PrintDebug("exclude",app:SearchLink(ref))
 			end
 		end
-		UpdateSearchResults(searchObjs, updateFunc)
+		UpdateSearchResults(searchObjs, updateFunc, keepSearchCache)
 	end
 end
 app.UpdateRawID = UpdateRawID

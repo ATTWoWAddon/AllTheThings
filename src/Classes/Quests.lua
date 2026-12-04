@@ -2377,11 +2377,11 @@ end);
 
 -- Game Events that trigger visual updates, but no computation updates.
 -- Quest log changes only change the Update outcome of cached search results (progress, locks), so those are re-updated
--- on their next use instead of being rebuilt
+-- on their next use instead of being rebuilt. That mark is cheap, so it doesn't wait for combat to end
 local softRefresh = function()
 	wipe(LockedQuestCache)
 	wipe(LockedBreadcrumbCache)
-	app.CallbackHandlers.AfterCombatOrDelayedCallback(app.MarkSearchResultsForUpdate, 1)
+	app.CallbackHandlers.DelayedCallback(app.MarkSearchResultsForUpdate, 0.25)
 end;
 -- New bag items can change which Costs are owned, which changes what search results are filled with, so those are rebuilt
 local bagRefresh = function()
@@ -2402,13 +2402,13 @@ app.AddEventRegistration("QUEST_ACCEPTED", function(questLogIndex, questID)
 	ResetQuestName(questID)
 	PrintQuestInfoViaCallback(questID, true);
 	CheckFollowupQuests(questID);
-	app.UpdateRawID("questID", questID, QuestEventUpdateFunction)
+	app.UpdateRawID("questID", questID, QuestEventUpdateFunction, true)
 end)
 app.AddEventRegistration("QUEST_REMOVED", function(questID)
 	if not questID then return end
 	softRefresh();
 	-- app.PrintDebug("QUEST_REMOVED",questID)
-	app.UpdateRawID("questID", questID, QuestEventUpdateFunction)
+	app.UpdateRawID("questID", questID, QuestEventUpdateFunction, true)
 end)
 app.AddEventRegistration("QUEST_TURNED_IN", function(questID)
 	if not questID then return end
