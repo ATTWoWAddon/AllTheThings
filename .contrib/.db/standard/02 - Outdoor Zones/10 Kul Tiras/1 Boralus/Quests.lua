@@ -866,7 +866,6 @@ maproot(KUL_TIRAS, BORALUS, {
 				coord = { 67.8, 26.2, BORALUS },
 				races = ALLIANCE_ONLY,
 			}),
-			-- TODO: Once Per Account
 			q(75877, {	-- Time to Fly
 				description = "Reaching Level 30 will make this quest pop up.",
 				lvl = 30,

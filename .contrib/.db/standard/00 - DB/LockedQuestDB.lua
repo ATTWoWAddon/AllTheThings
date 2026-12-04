@@ -160,6 +160,10 @@ ExportDB.OPAQDB = {
 	71199,	-- To Tame A Thunderspine
 	71209,	-- Beast of the Plains
 
+	-- Time to Fly mount quests (BFA, level 30)
+	75877,	-- Time to Fly [A]
+	75874,	-- Time to Fly [H]
+
 	-- Heritage
 	51483,	-- Heritage o' the Dark Iron
 	49783,	-- Heritage of Highmountain

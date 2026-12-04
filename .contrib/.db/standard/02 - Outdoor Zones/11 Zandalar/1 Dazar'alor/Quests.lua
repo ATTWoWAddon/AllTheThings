@@ -1029,7 +1029,6 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				coord = { 58.5, 62.6, THE_GREAT_SEAL },
 				races = HORDE_ONLY,
 			}),
-			-- TODO: Once Per Account
 			q(75874, {	-- Time to Fly
 				description = "Reaching Level 30 will make this quest pop up.",
 				lvl = 30,
