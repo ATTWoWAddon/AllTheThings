@@ -20,7 +20,7 @@ local DRAGONRIDING_CUP_ROOT = createHeader({
 		ru = "Кубок полётов на драконе",
 		cn = "驭龙术杯赛",
 		tw = "飛龍騎術競速",
-		-- #ENDIF
+		-- #else
 		en = "Skyriding Cup",
 		-- TODO: de = "",
 		es = "Copa de Surcacielos",
@@ -32,6 +32,7 @@ local DRAGONRIDING_CUP_ROOT = createHeader({
 		ru = "Кубок полётов на Высший пилотаж",
 		cn = "驭空术杯赛",
 		tw = "天空騎術競速",
+		-- #endif
 	},
 });
 local BROKEN_ISLES_CUP_HEADER = createHeader({
