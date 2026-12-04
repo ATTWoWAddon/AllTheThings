@@ -707,7 +707,6 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 				qg = 9619,	-- Torwa Pathfinder
 				coord = { 71.6, 76.0, MAP.UNGORO_CRATER },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = ALLIANCE_ONLY,
 				lvl = 50,
 				groups = {
 					objective(1, {	-- 0/1 Damaged Blue Crystal
