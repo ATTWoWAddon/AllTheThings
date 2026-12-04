@@ -1,0 +1,37 @@
+name: Lua Localization Normalizer Tests
+
+on:
+  push:
+    branches: ['**']
+    tags-ignore: ['**']
+    paths:
+      - '.contrib/.tools/Lua/*.js'
+      - '.contrib/.tools/Lua/tests/normalize.test.cjs'
+      - '.contrib/.db/standard/21 - Holidays/Dragonriding Cup.lua'
+      - '.contrib/.db/standard/01 - Dungeons Raids/01 - Classic/Blackrock Spire.lua'
+      - '.github/workflows/NormalizeLuaTests.yml'
+  pull_request:
+    paths:
+      - '.contrib/.tools/Lua/*.js'
+      - '.contrib/.tools/Lua/tests/normalize.test.cjs'
+      - '.contrib/.db/standard/21 - Holidays/Dragonriding Cup.lua'
+      - '.contrib/.db/standard/01 - Dungeons Raids/01 - Classic/Blackrock Spire.lua'
+      - '.github/workflows/NormalizeLuaTests.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  normalize:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: node --test .contrib/.tools/Lua/tests/normalize.test.cjs
