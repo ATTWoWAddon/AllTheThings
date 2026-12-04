@@ -1685,10 +1685,15 @@ else
 
 	-- Wrath has a really dumb thing that pulses tooltip updates.
 	if app.IsClassic and app.GameBuildVersion > 11403 then
+		-- The tooltip for whatever changed the cursor shows within a frame or two. If it hasn't after this many seconds,
+		-- stop waiting rather than checking every frame until some later tooltip shows.
+		local MaxWaitSeconds = 1
 		app:RegisterEvent("CURSOR_CHANGED");
 		app.events.CURSOR_CHANGED = function()
 			app:StartATTCoroutine("UpdateTooltip", function()
+				local giveUpAt = GetTime() + MaxWaitSeconds
 				while not GameTooltip:IsShown() do
+					if GetTime() > giveUpAt then return false end
 					coroutine.yield();
 				end
 				AttachTooltip(GameTooltip);
