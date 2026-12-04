@@ -270,7 +270,7 @@ app:CreateWindow("ItemFinder", {
 	end,
 	--[[
 	OnRefresh = function(self, ...)
-		self:DelayedCall("Update", 5);
+		self:DelayedCall("Update", 0.1);
 		return true;
 
 	end,
@@ -373,7 +373,7 @@ app:CreateWindow("QuestFinder", {
 		return true
 	end,
 	OnRefresh = function(self, ...)
-		self:DelayedCall("Update", 5);
+		self:DelayedCall("Update", 0.1);
 		return true;
 	end,
 });
@@ -451,7 +451,7 @@ app:CreateWindow("SpellFinder", {
 		return true
 	end,
 	OnRefresh = function(self, ...)
-		self:DelayedCall("Update", 5);
+		self:DelayedCall("Update", 0.1);
 		return true;
 	end,
 });

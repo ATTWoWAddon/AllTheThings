@@ -2879,21 +2879,27 @@ local function BuildWindow(suffix)
 	local shownOnlyEvents
 	if not definition.IgnoreQuestUpdates and (app.IsClassic or app.IsForever) then
 		shownOnlyEvents = { "BAG_UPDATE_DELAYED", "QUEST_WATCH_UPDATE", "QUEST_ITEM_UPDATE", "QUEST_LOG_UPDATE" };
-		-- Delayed call starts two nested coroutines so that calls can chain, if necessary.
-		-- The delay is refreshed to its full duration if multiple calls are made in the same frame.
-		local delays = {};
-		window.DelayedCall = function(self, method, delay, force)
-			delays[method] = delay or 60;
-			window:StartATTCoroutine("DelayedCall::" .. method, function()
-				while delays[method] > 0 or InCombatLockdown() do
-					delays[method] = delays[method] - 1;
-					coroutine.yield();
-				end
-				window:StartATTCoroutine("DelayedCall::" .. method .. "PT2", function()
-					coroutine.yield();
+		-- Delayed calls run the window method after 'delay' seconds, or once combat ends if the player is in combat then.
+		-- Further calls for the same method are merged into the pending one until it runs.
+		local AfterCombatCallback = app.CallbackHandlers.AfterCombatCallback
+		local AfterCombatOrDelayedCallback = app.CallbackHandlers.AfterCombatOrDelayedCallback
+		local delayedMethods = {};
+		local function GetDelayedMethod(method)
+			local func = delayedMethods[method]
+			if not func then
+				func = function(force)
+					if InCombatLockdown() then
+						AfterCombatCallback(func, force)
+						return
+					end
 					window[method](window, force);
-				end);
-			end);
+				end
+				delayedMethods[method] = func
+			end
+			return func
+		end
+		window.DelayedCall = function(self, method, delay, force)
+			AfterCombatOrDelayedCallback(GetDelayedMethod(method), delay or 1, force)
 		end
 		function window:DelayedRebuild()
 			self:DelayedCall("Rebuild", 0);
@@ -2902,7 +2908,7 @@ local function BuildWindow(suffix)
 			self:DelayedCall("Refresh", 0);
 		end
 		function window:DelayedUpdate(force)
-			self:DelayedCall("Update", 10, force);
+			self:DelayedCall("Update", 0.2, force);
 		end
 		local delayedRefresh = function()
 			window:DelayedRefresh();
