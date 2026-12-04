@@ -2874,7 +2874,11 @@ local function BuildWindow(suffix)
 		end,
 	});
 
+	-- Events which only matter while the window is shown. They're registered in OnShow and dropped in OnHide,
+	-- since the Update in OnShow already catches the window up on anything it missed while hidden.
+	local shownOnlyEvents
 	if not definition.IgnoreQuestUpdates and (app.IsClassic or app.IsForever) then
+		shownOnlyEvents = { "BAG_UPDATE_DELAYED", "QUEST_WATCH_UPDATE", "QUEST_ITEM_UPDATE", "QUEST_LOG_UPDATE" };
 		-- Delayed call starts two nested coroutines so that calls can chain, if necessary.
 		-- The delay is refreshed to its full duration if multiple calls are made in the same frame.
 		local delays = {};
@@ -2948,8 +2952,28 @@ local function BuildWindow(suffix)
 	end
 	-- register the default handlers for the window
 	local registerEvent = window.RegisterEvent
+	local isShownOnly = {}
+	if shownOnlyEvents then
+		for i=1,#shownOnlyEvents do
+			isShownOnly[shownOnlyEvents[i]] = true
+		end
+		local unregisterEvent = window.UnregisterEvent
+		window:HookScript("OnShow", function(self)
+			for i=1,#shownOnlyEvents do
+				pcall(registerEvent, self, shownOnlyEvents[i])
+			end
+		end)
+		window:HookScript("OnHide", function(self)
+			for i=1,#shownOnlyEvents do
+				pcall(unregisterEvent, self, shownOnlyEvents[i])
+			end
+		end)
+	end
+	local isShown = window:IsShown()
 	for event in pairs(handlers) do
-		pcall(registerEvent, window, event)
+		if isShown or not isShownOnly[event] then
+			pcall(registerEvent, window, event)
+		end
 	end
 	if definition.OnInit then
 		definition.OnInit(window, handlers);
