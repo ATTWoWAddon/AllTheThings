@@ -15,8 +15,8 @@ local Search = app.SearchForObject
 ---@type function,function,function,function,function,function,function,function,function,function,function,function,function,function
 local ipairs, pairs, rawset, rawget, tinsert, math_floor, RETRIEVING_DATA, wipe, select, tonumber,type,unpack,tostring,next
 	= ipairs, pairs, rawset, rawget, tinsert, math.floor, RETRIEVING_DATA, wipe, select, tonumber,type,unpack,tostring,next
----@type function,function,function
-local math_max, GetTime, debugprofilestop = math.max, GetTime, debugprofilestop
+---@type function
+local debugprofilestop = debugprofilestop
 ---@type function,function
 local C_QuestLog_GetAllCompletedQuestIDs, C_QuestLog_GetQuestObjectives = C_QuestLog.GetAllCompletedQuestIDs, C_QuestLog.GetQuestObjectives;
 ---@diagnostic disable-next-line: undefined-global
@@ -996,23 +996,30 @@ end
 -- with 1,200 or 9,700 completed quests alike) which is nearly the whole sweep. Looting triggers one, and Retail's
 -- CRITERIA_UPDATE (distance travelled, ...) asks for one about every second. Sweeps are kept this many seconds apart:
 -- triggers inside the cooldown fold into one sweep at its end, so every change is still found, a little later.
+-- A sweep locks further ones out and schedules its own unlock, so a trigger only sets a flag and tests another:
+--   SweepRequested: something asked for a sweep since the last one ran
+--   SweepLocked: a sweep ran less than SWEEP_COOLDOWN seconds ago
+-- The cooldown starts when a sweep runs, not when it is scheduled: one waiting for combat to end runs late, and a
+-- trigger right after it (the loot) would otherwise get a second sweep a moment later.
 local SWEEP_COOLDOWN = 5
-local LastSweepTime = 0
+local AfterCombatCallback, AfterCombatOrDelayedCallback, DelayedCallback
+	= app.CallbackHandlers.AfterCombatCallback, app.CallbackHandlers.AfterCombatOrDelayedCallback, app.CallbackHandlers.DelayedCallback
+local SweepRequested, SweepLocked
 local SweepQuestCompletionState
+local function UnlockSweep()
+	SweepLocked = nil
+	if SweepRequested then AfterCombatCallback(SweepQuestCompletionState) end
+end
 SweepQuestCompletionState = function()
-	-- Only still inside the cooldown here when combat ended early, since that runs waiting callbacks right away
-	local remaining = LastSweepTime + SWEEP_COOLDOWN - GetTime()
-	if remaining > 0 then
-		app.CallbackHandlers.DelayedCallback(SweepQuestCompletionState, remaining)
-		return
-	end
-	LastSweepTime = GetTime()
+	SweepRequested = nil
+	SweepLocked = true
+	DelayedCallback(UnlockSweep, SWEEP_COOLDOWN)
 	RefreshQuestCompletionState()
 end
 local RefreshAllQuestInfo = function()
 	app:UnregisterEvent("CRITERIA_UPDATE");
-	local delay = math_max(1, LastSweepTime + SWEEP_COOLDOWN - GetTime())
-	app.CallbackHandlers.AfterCombatOrDelayedCallback(SweepQuestCompletionState, delay);
+	SweepRequested = true
+	if not SweepLocked then AfterCombatOrDelayedCallback(SweepQuestCompletionState, 1) end
 end
 local RefreshQuestInfo = function(questID)
 	app:UnregisterEvent("CRITERIA_UPDATE");
