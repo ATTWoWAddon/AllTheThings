@@ -315,8 +315,8 @@ local function DoCollectibleCheckForItemRef(ref, itemID, itemUnbound)
 		for i=1,#refqss do
 			c = refqss[i]
 			if c == itemID then
-				-- add the total item cost amount from this ref to our tracker
-				CostTotals.AddItem(itemID, c, ref)
+				-- a quest is started with a single one of its starter item
+				CostTotals.AddItem(itemID, 1, ref)
 				break
 			end
 		end
