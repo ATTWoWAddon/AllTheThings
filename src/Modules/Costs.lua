@@ -599,9 +599,16 @@ local function ReVerifyBlockedParent(parent)
 	end
 end
 local function SendUpdatesToNextCostLinks(c, refresh)
-	local sentUpdates, costs, providers
+	local sentUpdates, costs, providers, qss
 	while c do
-		costs, providers = c.cost, c.providers
+		costs, providers, qss = c.cost, c.providers, c.qss
+		-- update quest starter items: they count as a cost of the quest they start (see DoCollectibleCheckForItemRef)
+		if qss and type(qss) == "table" then
+			for i=1,#qss do
+				QueueCostTypeUpdate("i", qss[i], refresh, true)
+				sentUpdates = true
+			end
+		end
 		-- update cost
 		if costs and type(costs) == "table" then
 			-- app.PrintDebug("UCG:cost",#costs)
