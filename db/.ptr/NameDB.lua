@@ -978,6 +978,7 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-721] = "Contains content which is available in the current Zone, but is directly Sourced in another Zone.",
 	[-722] = "Granted to owners of Diablo II: Resurrected - Reign of Warlock.",
 	[-723] = "Reports of elemental incursions in different parts of Kalimdor are increasing. Every few days, a new wave of elementals blasts its way into the regions of Silithus, Un'Goro Crater, Azshara, and Winterspring - ostensibly, for the sole reason of seeing just how far into these territories they can penetrate before being beaten back by the forces of the Horde or the Alliance. Investigate these regions and aid your allies in countering these mysterious invasions.",
+	[-730] = "Abyss Anglers are an organization of fishers, wherein adventurers are enlisted by Depthdiver Jeju to delve deeply into the waters of the Strait of Hexx'alor, wearing a Diving Suit that provides oxygen for a period of time, battle creatures and retrieve treasures, armed with their trusty harpoon!",
 	[-735] = "This section is for systems introduced during an expansion that involve several zones.\nIf an expansion feature is exclusive to a single zone, then it can be found within that zone in ATT, otherwise for the sake of reducing database duplication and bloat, it can be found below.",
 	[-736] = "This section is for real world promotions that seeped extremely rare content into the game prior to some of them appearing within the In-Game Shop.",
 	[-748] = "Go to https://www.coca-cola.com/us/en/offerings/fanta/wanta-fanta/come-get-it, play a short game and get 1 reward per week. Sweepstakes starts on April 1, 2026 and ends at 11:59 pm ET on July 30, 2026 or once all rewards have been claimed, whichever occurs first. 2392 of each reward available per week. Resets at 12:00 am ET weekly. No purchase necessary.",
@@ -4304,6 +4305,7 @@ _.GlyphDB = {
 	[1472] = 1213567,
 	[1473] = 1234337,
 	[1476] = 1315210,
+	[1477] = 1324480,
 }
 -- Object Database Module
 local ObjectNames = {

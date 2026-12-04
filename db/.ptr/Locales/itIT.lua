@@ -1374,6 +1374,7 @@ localize(L.HEADER_NAMES, {
 	[-696] = "Portale Fatuo",
 	[-709] = [[|cffFF0000Ogom the Mangler sembra apparire solo quando stai eseguendo l'"Assalto alle officine d'assedio di ferro" giornaliero. Questa missione non era attiva dall'inizio di Legion e neanche la missione acquistabile "Missiva: Assalto alle officine d'assedio di ferro" funziona.|r]],
 	[-729] = "Abbondanza",
+	[-730] = "Pescatori dell'Abisso",
 	[-738] = "Leggende degli Haranir",
 	[-741] = "Assalti del Vuoto",
 	[-742] = "Siti Rituali",

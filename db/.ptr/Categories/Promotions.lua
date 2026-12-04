@@ -1947,7 +1947,7 @@ mnt(1299156,{itemID=276245,u=3})}}),
 h(-781,{awp=120100,rwp=120107,u=2,g={
 mnt(1271549,{itemID=264273,lvl=10,u=2}),
 mnt(127158,{b=1,itemID=87771,lvl=10,u=2}),
-mnt(1244247,{b=1,description="Rewarded from completing the quiz.",itemID=246917,u=2}),
+mnt(1244247,{b=1,itemID=246917,u=2}),
 en(272335,{questID=96144,spellID=1290952,tmogSetID=5705,u=2,g={
 s(307929,272326,{f=2,loc=40}),
 s(307934,272331,{f=2,loc=41}),

@@ -1394,6 +1394,7 @@ localize(L.HEADER_NAMES, {
 	[-696] = "Portal Etéreo",
 	[-709] = "|cffFF0000Ogom, o Mangler, parece surgir apenas quando você está fazendo o 'Assalto ao Cerco de Ferro' diário. Esta missão não estava ativa desde o início de Legion e a missão comprável 'Missiva: Assault on the Iron Siegeworks' também não funciona.|r",
 	[-729] = "Abundância",
+	[-730] = "Pescadores do abismo",
 	[-738] = "Lendas dos Haranir",
 	[-741] = "Investidas do Caos",
 	[-742] = "Sítios Ritualísticos",

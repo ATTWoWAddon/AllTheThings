@@ -1477,6 +1477,7 @@ localize(L.HEADER_NAMES, {
 	[-696] = "Portail de Néant",
 	[-709] = "|cffFF0000Ogom le Mangler semble apparaître lorsque vous effectuez l'« Assaut quotidien sur les usines de siège de fer ». Cette quête n'était plus active depuis le début de Legion et la quête achetable « Missive : Assaut sur les usines de siège de fer » ne fonctionne pas non plus.|r",
 	[-729] = "Abondance",
+	[-730] = "Pêche des abysses",
 	[-738] = "Légendes des Haranir",
 	[-741] = "Assauts du Vide",
 	[-742] = "Sites rituels",

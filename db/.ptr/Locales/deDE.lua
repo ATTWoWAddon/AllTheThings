@@ -1434,6 +1434,7 @@ localize(L.HEADER_NAMES, {
 	[-696] = "Netherportal",
 	[-709] = "|cffFF0000Ogom der Mangler scheint gerade dann zu erscheinen, wenn Sie den täglichen „Angriff auf das Eiserne Belagerungswerk“ durchführen. Diese Quest war seit Beginn von Legion nicht mehr aktiv und die käufliche Quest „Missive: Angriff auf das Eiserne Belagerungswerk“ funktioniert auch nicht.|r",
 	[-729] = "Überfluss",
+	[-730] = "Abgrundfischen",
 	[-738] = "Legenden der Haranir",
 	[-741] = "Angriffe der Leere",
 	[-742] = "Ritualstätten",

@@ -1628,6 +1628,7 @@ localize(L.HEADER_NAMES, {
 	[-713] = "Personajes de nivel máximo",
 	[-723] = "Incursiones elementales",
 	[-729] = "Abundancia",
+	[-730] = "Pescadores del abismo",
 	[-738] = "Leyendas de los haranir",
 	[-741] = "Asaltos del Vacío",
 	[-742] = "Lugares de ritual",

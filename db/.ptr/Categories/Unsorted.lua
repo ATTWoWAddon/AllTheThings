@@ -570,7 +570,7 @@ i(263392,{b=1,c={5},f=55,lvl=90,spellID=1271254,tmogSetID=5593}),
 i(263393,{b=1,c={4},f=55,lvl=90,spellID=1271255,tmogSetID=5594}),
 i(263394,{b=1,c={7},f=55,lvl=90,spellID=1271256,tmogSetID=5595}),
 i(263395,{b=1,c={9},f=55,lvl=90,spellID=1271257,tmogSetID=5596}),
-i(263396,{b=1,c={1},f=55,lvl=90,spellID=1271258,tmogSetID=5596}),
+i(263396,{b=1,c={1},f=55,lvl=90,spellID=1271258,tmogSetID=5597}),
 i(263397,{b=1,f=55,lvl=90,spellID=1271259,tmogSetID=5599})})}})}}),
 x(8,{awp=80001,g={
 x(8.0001,{
