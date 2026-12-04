@@ -2,6 +2,8 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Previous zhTW text:
+-- tw = "Phase Conduits",
 local PHASE_CONDUITS = createHeader({
 	readable = "Phase Conduits",
 	icon = 6654410,
@@ -16,7 +18,6 @@ local PHASE_CONDUITS = createHeader({
 		--pt = "Phase Conduits",
 		--ru = "Phase Conduits",
 		cn = "相位导管",
-		--tw = "Phase Conduits",
 		tw = "Phase Conduits",	-- TODO: verify it.
 	},
 	description = {

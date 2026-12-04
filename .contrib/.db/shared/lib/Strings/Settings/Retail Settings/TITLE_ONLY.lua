@@ -11,7 +11,7 @@ createLocalizationString({
 		it = " Solo ",	-- TODO: verify it.
 		ko = " 전용 ",	-- TODO: verify it.
 		pt = " Apenas ",
-		ru = "",
+		ru = "",	-- TODO: Verify whether the Russian suffix should be empty.
 		cn = " 仅 ",
 		tw = " 僅 ",
 	},

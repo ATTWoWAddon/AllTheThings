@@ -26,6 +26,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						ach(62881),	-- Showdown Slugger: Val
 						ach(62880),	-- Showdown Success: Val
 					}),
+					-- Previous zhTW text:
+					-- tw = "Portal Bridges",
 					n(createHeader({
 						readable = "Portal Bridges",
 						icon = 6994475,
@@ -40,7 +42,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							--pt = "Portal Bridges",
 							--ru = "Portal Bridges",
 							cn = "传送门桥梁",
-							--tw = "Portal Bridges",
 							tw = "Portal Bridges",	-- TODO: verify it.
 						},
 						description = {

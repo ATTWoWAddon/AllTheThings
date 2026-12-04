@@ -2,6 +2,8 @@
 --        P R O M O T I O N S   M O D U L E        --
 -----------------------------------------------------
 
+-- Previous zhTW text:
+-- tw = "《至暗之夜》季節性促銷",
 local TITANFORGED_PROMOTIONS = createHeader({
 	readable = "Titanforged Promotions",
 	icon = [[~_.asset("Expansion_MN")]],
@@ -16,7 +18,6 @@ local TITANFORGED_PROMOTIONS = createHeader({
 		-- TODO: pt = "",
 	--	ru = "Промо Midnight",
 		cn = "泰坦重铸促销",
-	--	tw = "《至暗之夜》季節性促銷",
 		tw = "Titanforged 促銷活動",	-- TODO: verify it.
 	},
 	--description = {

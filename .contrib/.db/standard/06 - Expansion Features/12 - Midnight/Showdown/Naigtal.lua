@@ -21,6 +21,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						ach(62883),	-- Showdown Slugger: Naigtal
 						ach(62882),	-- Showdown Success: Naigtal
 					}),
+					-- Previous zhTW text:
+					-- tw = "Manaforge Translocators",
 					n(createHeader({
 						readable = "Manaforge Translocators",
 						icon = 6654410,
@@ -35,7 +37,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							--pt = "Manaforge Translocators",
 							--ru = "Manaforge Translocators",
 							cn = "法力熔炉传送器",
-							--tw = "Manaforge Translocators",
 							tw = "法力熔爐移位裝置",
 						},
 						description = {

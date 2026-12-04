@@ -33,14 +33,16 @@ OverrideObject(176344, {
 	model = 196976,
 	text = {
 		en = "Document Chest",
-		es = "Cofre de documentos",
 		de = "Dokumententruhe",
+		es = "Cofre de documentos",
+		-- TODO: mx = "",
 		fr = "Coffre de documents",
 		-- TODO: it = "",
+		ko = "문서함",
 		pt = "Baú de Documentos",
 		ru = "Ящик с документами",
-		ko = "문서함",
 		cn = "文件箱",
+		-- TODO: tw = "",
 	},
 });
 OverrideObject(190483, {
@@ -49,14 +51,16 @@ OverrideObject(190483, {
 	model = 196976,
 	text = {
 		en = "Document Chest",
-		es = "Cofre de documentos",
 		de = "Dokumententruhe",
+		es = "Cofre de documentos",
+		-- TODO: mx = "",
 		fr = "Coffre de documents",
 		-- TODO: it = "",
+		ko = "문서함",
 		pt = "Baú de Documentos",
 		ru = "Ящик с документами",
-		ko = "문서함",
 		cn = "文件箱",
+		-- TODO: tw = "",
 	},
 });
 OverrideObject(190484, {
@@ -65,14 +69,16 @@ OverrideObject(190484, {
 	model = 196976,
 	text = {
 		en = "Document Chest",
-		es = "Cofre de documentos",
 		de = "Dokumententruhe",
+		es = "Cofre de documentos",
+		-- TODO: mx = "",
 		fr = "Coffre de documents",
 		-- TODO: it = "",
+		ko = "문서함",
 		pt = "Baú de Documentos",
 		ru = "Ящик с документами",
-		ko = "문서함",
 		cn = "文件箱",
+		-- TODO: tw = "",
 	},
 });
 -- #endif
@@ -92,14 +98,16 @@ OverrideObject(256, {
 	model = 199424,
 	text = {
 		en = "WANTED",
-		es = "SE BUSCA",
 		de = "GESUCHT",
+		es = "SE BUSCA",
+		-- TODO: mx = "",
 		fr = "AVIS DE RECHERCHE",
 		it = "RICERCATO",
+		ko = "현상 수배!",
 		pt = "PROCURA-SE",
 		ru = "РАЗЫСКИВАЕТСЯ",
-		ko = "현상 수배!",
 		cn = "通缉",
+		-- TODO: tw = "",
 	},
 });
 -- #endif
@@ -112,14 +120,16 @@ OverrideObject(206293, {
 	model = 201023,
 	text = {
 		en = "A. I. D.A. Terminal",
-		es = "Terminal A. I. D.A.",
 		de = "A. I. D.A.-Terminal",
+		es = "Terminal A. I. D.A.",
+		-- TODO: mx = "",
 		fr = "Terminal A. I. D.A.",
 		it = "Terminale A. I. D.A.",
+		ko = "인공지능 단말기",
 		pt = "Terminal A. I. D.A.",
 		ru = "Терминал АИДА",
-		ko = "인공지능 단말기",
 		cn = "A. I. D.A.终端",
+		-- TODO: tw = "",
 	},
 });
 -- #endif
