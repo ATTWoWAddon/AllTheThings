@@ -509,7 +509,7 @@ qo(3,{coords={
 [1420]={{59.8,52.6}}},providers={{"n",276796}}}),
 i(265840,{b=1,f=100,lvl=60,requireSkill=554,spellID=1277336})}}),
 q(95511,{awp=16001,coords={
-[1457]={{38.4,15.6}}},lvl=40,qgs={4730},races={4},sym={{"select","itemID",8632,274706,8631,8629}},g={
+[1457]={{38.4,15.6}}},lc={1,"spellID",33391},lvl=40,qgs={4730},races={4},sym={{"select","itemID",8632,274706,8631,8629}},g={
 qo(1,{coords={
 [1457]={{38.6,15.6}}},providers={{"n",261529}}}),
 qo(2,{coords={
@@ -519,7 +519,7 @@ qo(3,{coords={
 qo(4,{coords={
 [1457]={{38.8,15.6}}},providers={{"n",265472}}})}}),
 q(97045,{awp=16001,coords={
-[1429]={{84,65.4}}},lvl=40,qgs={384},races={1},sym={{"select","itemID",5656,5655,2414}},g={
+[1429]={{84,65.4}}},lc={1,"spellID",33391},lvl=40,qgs={384},races={1},sourceQuests={97170},sym={{"select","itemID",5656,5655,2414}},g={
 qo(1,{coords={
 [1429]={{84,64.8}}},providers={{"n",267678}}}),
 qo(2,{coords={
@@ -527,7 +527,7 @@ qo(2,{coords={
 qo(3,{coords={
 [1429]={{84.8,64.8}}},providers={{"n",267677}}})}}),
 q(97171,{awp=16001,coords={
-[1437]={{8.6,54.4}}},lvl=40,qgs={1460},races={1},sym={{"select","itemID",2411,5656,5655,2414}},g={
+[1437]={{8.6,54.4}}},lc={1,"spellID",33391},lvl=40,qgs={1460},races={1},sourceQuests={97170},sym={{"select","itemID",2411,5656,5655,2414}},g={
 qo(1,{coords={
 [1437]={{8.2,54.4}}},providers={{"n",268318}}}),
 qo(2,{coords={
@@ -536,14 +536,14 @@ qo(3,{coords={
 [1437]={{8,54.2}}},providers={{"n",268316}}}),
 qo(4,{coords={
 [1437]={{8,54}}},providers={{"n",268313}}})}}),
-q(98166,{awp=16001,lvl=40,races={1},sym={{"select","itemID",5656,5655,2414}},g={
+q(98166,{awp=16001,lc={1,"spellID",33391},lvl=40,races={1},sourceQuests={97170},sym={{"select","itemID",5656,5655,2414}},g={
 qo(1,{coords={
 [1445]={{65.2,51.8}}},providers={{"n",270544}}}),
 qo(2,{coords={
 [1445]={{65.2,51.4}}},providers={{"n",270542}}}),
 qo(3,{coords={
 [1445]={{65.2,51.8}}},providers={{"n",270543}}})}}),
-q(99326,{awp=16001,lvl=40,races={1},sym={{"select","itemID",5656,5655,2414}},g={
+q(99326,{awp=16001,lc={1,"spellID",33391},lvl=40,races={1},sourceQuests={97170},sym={{"select","itemID",5656,5655,2414}},g={
 qo(1,{coords={
 [1424]={{52.2,55.2}}},providers={{"n",276789}}}),
 qo(2,{coords={
@@ -551,7 +551,7 @@ qo(2,{coords={
 qo(3,{coords={
 [1424]={{52.2,55.4}}},providers={{"n",276790}}})}}),
 q(97046,{awp=16001,coords={
-[1426]={{49.2,48}}},lvl=40,qgs={7955},races={7},sym={{"select","itemID",8595,13321,8563,13322}},g={
+[1426]={{49.2,48}}},lc={1,"spellID",33391},lvl=40,qgs={7955},races={7},sym={{"select","itemID",8595,13321,8563,13322}},g={
 qo(1,{coords={
 [1426]={{49,48}}},providers={{"n",267688}}}),
 qo(2,{coords={
@@ -561,7 +561,7 @@ qo(3,{coords={
 qo(4,{coords={
 [1426]={{49.2,48.2}}},providers={{"n",267683}}})}}),
 q(96996,{awp=16001,coords={
-[2521]={{53.8,81.2}}},lvl=40,qgs={265756},races={96},sym={{"select","itemID",269681,269683,274930}},g={
+[2521]={{53.8,81.2}}},lc={1,"spellID",33391},lvl=40,qgs={265756},races={96},sym={{"select","itemID",269681,269683,274930}},g={
 qo(1,{coords={
 [2521]={{53.6,81.2}}},providers={{"n",267304}}}),
 qo(2,{coords={
@@ -569,14 +569,14 @@ qo(2,{coords={
 qo(3,{coords={
 [2521]={{53.8,81.2}}},providers={{"n",267306}}})}}),
 q(96982,{awp=16001,coords={
-[1412]={{47.4,58.4}}},lvl=40,qgs={3685},races={6},sym={{"select","itemID",15290,15277,275993}},g={
+[1412]={{47.4,58.4}}},lc={1,"spellID",33391},lvl=40,qgs={3685},races={6},sym={{"select","itemID",15290,15277,275993}},g={
 qo(1,{coords={
 [1412]={{46.8,62}}},providers={{"n",267226}}}),
 qo(2,{coords={
 [1412]={{46.8,62}}},providers={{"n",267227}}}),
 qo(3,{coords={
 [1412]={{46.8,62}}},providers={{"n",267216}}})}}),
-q(97446,{awp=16001,lvl=40,qgs={269152},races={6},sym={{"select","itemID",15290,15277,277960,275993}},g={
+q(97446,{awp=16001,lc={1,"spellID",33391},lvl=40,qgs={269152},races={6},sym={{"select","itemID",15290,15277,277960,275993}},g={
 qo(1,{coords={
 [1442]={{46.2,59.8}}},providers={{"n",269139}}}),
 qo(2,{coords={
@@ -586,7 +586,7 @@ qo(3,{coords={
 qo(4,{coords={
 [1442]={{46.2,59.8}}},providers={{"n",269141}}})}}),
 q(97017,{awp=16001,coords={
-[1426]={{63.4,50.6}}},lvl=40,qgs={1261},races={3},sym={{"select","itemID",5872,5864,5873}},g={
+[1426]={{63.4,50.6}}},lc={1,"spellID",33391},lvl=40,qgs={1261},races={3},sym={{"select","itemID",5872,5864,5873}},g={
 qo(1,{coords={
 [1426]={{64.2,50.2}}},providers={{"n",267474}}}),
 qo(2,{coords={
@@ -594,7 +594,7 @@ qo(2,{coords={
 qo(3,{coords={
 [1426]={{64,50.4}}},providers={{"n",267475}}})}}),
 q(96989,{awp=16001,coords={
-[1411]={{55.2,75.6}}},lvl=40,qgs={7952},races={8},sym={{"select","itemID",8588,8591,8592}},g={
+[1411]={{55.2,75.6}}},lc={1,"spellID",33391},lvl=40,qgs={7952},races={8},sym={{"select","itemID",8588,8591,8592}},g={
 qo(1,{coords={
 [1411]={{55.2,75.6}}},providers={{"n",267291}}}),
 qo(2,{coords={
@@ -602,7 +602,7 @@ qo(2,{coords={
 qo(3,{coords={
 [1411]={{55.2,75.6}}},providers={{"n",267298}}})}}),
 q(96994,{awp=16001,coords={
-[1454]={{69.2,12.6}}},lvl=40,qgs={3362},races={2},sym={{"select","itemID",1041,5668,5665,1132}},g={
+[1454]={{69.2,12.6}}},lc={1,"spellID",33391},lvl=40,qgs={3362},races={2},sym={{"select","itemID",1041,5668,5665,1132}},g={
 qo(1,{coords={
 [1454]={{69.6,12.4}}},providers={{"n",267299}}}),
 qo(2,{coords={

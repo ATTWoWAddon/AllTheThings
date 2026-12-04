@@ -291,6 +291,7 @@ root(ROOTS.Character, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { NIGHTELF },
 			lvl = 40,
+			lockCriteria = { 1, "spellID", 33391 },	-- Journeyman Riding
 			sym = {{"select","itemID",
 				8632,	-- Reins of the Spotted Frostsaber (MOUNT!)
 				274706,	-- Reins of the Striped Dawnsaber (MOUNT!)
@@ -317,11 +318,13 @@ root(ROOTS.Character, {
 			},
 		}),
 		q(97045, {	-- Your First Horse (Elwynn Forest)
+			sourceQuest = 97170,	-- Learning to Ride
 			qg = 384,	-- Katie Hunter <Horse Breeder>
 			coord = { 84.0, 65.4, MAP.ELWYNN_FOREST },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { HUMAN },
 			lvl = 40,
+			lockCriteria = { 1, "spellID", 33391 },	-- Journeyman Riding
 			sym = {{"select","itemID",
 				5656,	-- Brown Horse Bridle (MOUNT!)
 				5655,	-- Chestnut Mare Bridle (MOUNT!)
@@ -343,11 +346,13 @@ root(ROOTS.Character, {
 			},
 		}),
 		q(97171, {	-- Your First Horse (Wetlands)
+			sourceQuest = 97170,	-- Learning to Ride
 			qg = 1460,	-- Unger Statforth <Horse Breeder>
 			coord = { 8.6, 54.4, MAP.WETLANDS },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { HUMAN },
 			lvl = 40,
+			lockCriteria = { 1, "spellID", 33391 },	-- Journeyman Riding
 			sym = {{"select","itemID",
 				2411,	-- Black Stallion Bridle (MOUNT!)
 				5656,	-- Brown Horse Bridle (MOUNT!)
@@ -374,10 +379,12 @@ root(ROOTS.Character, {
 			},
 		}),
 		q(98166, {	-- Your First Horse (Dustwallow Marsh)
+			sourceQuest = 97170,	-- Learning to Ride
 			-- TODO: giver not on Wowhead yet; the horses stand around 65.2, 51.6 in Dustwallow Marsh.
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { HUMAN },
 			lvl = 40,
+			lockCriteria = { 1, "spellID", 33391 },	-- Journeyman Riding
 			sym = {{"select","itemID",
 				5656,	-- Brown Horse Bridle (MOUNT!)
 				5655,	-- Chestnut Mare Bridle (MOUNT!)
@@ -399,10 +406,12 @@ root(ROOTS.Character, {
 			},
 		}),
 		q(99326, {	-- Your First Horse (Hillsbrad Foothills)
+			sourceQuest = 97170,	-- Learning to Ride
 			-- TODO: giver not on Wowhead yet; the horses stand around 52.2, 55.4 in Hillsbrad Foothills.
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { HUMAN },
 			lvl = 40,
+			lockCriteria = { 1, "spellID", 33391 },	-- Journeyman Riding
 			sym = {{"select","itemID",
 				5656,	-- Brown Horse Bridle (MOUNT!)
 				5655,	-- Chestnut Mare Bridle (MOUNT!)
@@ -429,6 +438,7 @@ root(ROOTS.Character, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { GNOME },
 			lvl = 40,
+			lockCriteria = { 1, "spellID", 33391 },	-- Journeyman Riding
 			sym = {{"select","itemID",
 				8595,	-- Blue Mechanostrider (MOUNT!)
 				13321,	-- Green Mechanostrider (MOUNT!)
@@ -460,6 +470,7 @@ root(ROOTS.Character, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { SKYBORNE_HORDE },
 			lvl = 40,
+			lockCriteria = { 1, "spellID", 33391 },	-- Journeyman Riding
 			sym = {{"select","itemID",
 				269681,	-- Empyrean Galestrider (MOUNT!)
 				269683,	-- Stormy Galestrider (MOUNT!)
@@ -486,6 +497,7 @@ root(ROOTS.Character, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { TAUREN },
 			lvl = 40,
+			lockCriteria = { 1, "spellID", 33391 },	-- Journeyman Riding
 			sym = {{"select","itemID",
 				15290,	-- Brown Kodo (MOUNT!)
 				15277,	-- Gray Kodo (MOUNT!)
@@ -512,6 +524,7 @@ root(ROOTS.Character, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { TAUREN },
 			lvl = 40,
+			lockCriteria = { 1, "spellID", 33391 },	-- Journeyman Riding
 			sym = {{"select","itemID",
 				15290,	-- Brown Kodo (MOUNT!)
 				15277,	-- Gray Kodo (MOUNT!)
@@ -543,6 +556,7 @@ root(ROOTS.Character, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { DWARF },
 			lvl = 40,
+			lockCriteria = { 1, "spellID", 33391 },	-- Journeyman Riding
 			sym = {{"select","itemID",
 				5872,	-- Brown Ram (MOUNT!)
 				5864,	-- Gray Ram (MOUNT!)
@@ -569,6 +583,7 @@ root(ROOTS.Character, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { TROLL },
 			lvl = 40,
+			lockCriteria = { 1, "spellID", 33391 },	-- Journeyman Riding
 			sym = {{"select","itemID",
 				8588,	-- Whistle of the Emerald Raptor (MOUNT!)
 				8591,	-- Whistle of the Turquoise Raptor (MOUNT!)
@@ -595,6 +610,7 @@ root(ROOTS.Character, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = { ORC },
 			lvl = 40,
+			lockCriteria = { 1, "spellID", 33391 },	-- Journeyman Riding
 			sym = {{"select","itemID",
 				1041,	-- Horn of the Black Wolf (MOUNT!)
 				5668,	-- Horn of the Brown Wolf (MOUNT!)
