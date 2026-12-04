@@ -692,7 +692,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(93567, {	-- Ends Meet
-				sourceQuest = 92102,	-- Praise
+				sourceQuests = {
+					92102,	-- Praise [Kalimdor]
+					93551,	-- Praise [Eastern Kingdoms]
+				},
+				sourceQuestNumRequired = 1,
 				qg = 265375,	-- Veteran of the Third War
 				qi = 274795,	-- Embroidered Scabbard (PQI!)
 				coord = { 27.6, 50.8, MAP.MOUNT_HYJAL },
@@ -1008,10 +1012,12 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(92101, {	-- Lifted by Legacy
+				sourceQuest = 96550,	-- Battle Recall
 				qg = 255038,	-- Veteran of the Third War
 				qi = 274795,	-- Embroidered Scabbard (PQI!)
 				coord = { 8.8, 46.4, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = { NIGHTELF, ORC, TAUREN, TROLL, SKYBORNE_HORDE },
 				lvl = 54,
 			}),
 			q(97009, {	-- Maerion's Misery
@@ -1182,21 +1188,25 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					}),
 				},
 			}),
-			q(92102, {	-- Praise
+			q(92102, {	-- Praise [Kalimdor]
+				sourceQuest = 92101,	-- Lifted by Legacy
 				qg = 255191,	-- Veteran of the Third War
 				qi = 274795,	-- Embroidered Scabbard (PQI!)
 				coord = { 31.8, 24.4, MAP.THOUSAND_NEEDLES },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = { NIGHTELF, ORC, TAUREN, TROLL, SKYBORNE_HORDE },
 				lvl = 54,
 				groups = {
 					objective(1),	-- 0/1 Veteran of the Third War met in Mount Hyjal
 				},
 			}),
-			q(93551, {	-- Praise
+			q(93551, {	-- Praise [Eastern Kingdoms]
+				sourceQuest = 93510,	-- Wake Memories
 				qg = 255305,	-- Veteran of the Third War
 				qi = 274795,	-- Embroidered Scabbard (PQI!)
 				coord = { 30.4, 56.8, MAP.REDRIDGE_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = { HUMAN, DWARF, GNOME, UNDEAD, SKYBORNE_ALLIANCE },
 				lvl = 54,
 				groups = {
 					objective(1),	-- 0/1 Veteran of the Third War met in Mount Hyjal
@@ -1752,10 +1762,12 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(93510, {	-- Wake Memories
+				sourceQuest = 96550,	-- Battle Recall
 				qg = 255038,	-- Veteran of the Third War
 				qi = 274795,	-- Embroidered Scabbard (PQI!)
 				coord = { 8.8, 46.4, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = { HUMAN, DWARF, GNOME, UNDEAD, SKYBORNE_ALLIANCE },
 				lvl = 54,
 			}),
 			q(93830, {	-- Water of Hyjal
