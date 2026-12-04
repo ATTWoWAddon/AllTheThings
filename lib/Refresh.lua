@@ -300,6 +300,55 @@ app.AddEventHandler("OnAfterSavedVariablesAvailable", function()
 		end
 	end
 end)
+-- ref. the Celebrate, Warn:Removed and PlayDeathSound settings were replaced by the per-type sound toggles
+-- (Features > Audio, saved account-wide in MutedSoundTypes). Copies the old values of the character's Profile onto
+-- the sound types which have no value yet, then removes the old settings from every Profile.
+-- (A sound type with no saved value uses its default: Death is muted, everything else plays.)
+OneTimeFixFunctions.ConvertSoundSettingsToSoundTypes = function()
+	local profiles = AllTheThingsProfiles and AllTheThingsProfiles.Profiles
+	local settings
+	if type(profiles) == "table" then
+		local key = AllTheThingsProfiles.Assignments and AllTheThingsProfiles.Assignments[app.GUID] or "Default"
+		settings = profiles[key]
+	else
+		settings = AllTheThingsSettings
+	end
+	local tooltips = type(settings) == "table" and settings.Tooltips
+	if type(tooltips) == "table" then
+		local savedVariables = AllTheThingsSavedVariables
+		if not savedVariables then
+			savedVariables = {}
+			AllTheThingsSavedVariables = savedVariables
+		end
+		local muted = savedVariables.MutedSoundTypes or {}
+		if tooltips.Celebrate == false then
+			for _,soundType in ipairs({ "COMPLETE", "FANFARE", "MOUNTFANFARE" }) do
+				if muted[soundType] == nil then muted[soundType] = true end
+			end
+		end
+		if tooltips["Warn:Removed"] == false and muted.REMOVE == nil then
+			muted.REMOVE = true
+		end
+		if tooltips.PlayDeathSound and muted.DEATH == nil then
+			muted.DEATH = false
+		end
+		if next(muted) then savedVariables.MutedSoundTypes = muted end
+	end
+
+	local function RemoveOldSettings(raw)
+		local old = type(raw) == "table" and raw.Tooltips
+		if type(old) ~= "table" then return end
+		old.Celebrate = nil
+		old["Warn:Removed"] = nil
+		old.PlayDeathSound = nil
+	end
+	RemoveOldSettings(AllTheThingsSettings)
+	if type(profiles) == "table" then
+		for _,profile in pairs(profiles) do
+			RemoveOldSettings(profile)
+		end
+	end
+end
 local function OneTimeFixes(currentCharacter, accountWideData, characterData)
 	if not accountWideData.OneTimeFixes then accountWideData.OneTimeFixes = {} end
 	local appliedFixes = accountWideData.OneTimeFixes
