@@ -601,6 +601,23 @@ app.AddEventHandler("OnLoad", function()
 end)
 
 local unpack = unpack
+-- Some game state changes (quest objectives, accepting/removing quests) only change the Update outcome of a search result
+-- (progress, visibility, locks), not which groups it contains. Those bump this generation instead of wiping the search cache,
+-- and a cached result is re-updated on its next use rather than searched, cloned and filled again.
+local SearchUpdateGeneration = 0
+local UpdatedAtGeneration = setmetatable({}, { __mode = "k" })
+app.MarkSearchResultsForUpdate = function()
+	SearchUpdateGeneration = SearchUpdateGeneration + 1
+	app.WipeTooltipInfoCache()
+end
+local function EnsureCurrentUpdate(group, working)
+	if group and UpdatedAtGeneration[group] ~= SearchUpdateGeneration then
+		app.TopLevelUpdateGroup(group, true)
+		UpdatedAtGeneration[group] = SearchUpdateGeneration
+		working = working or group.working
+	end
+	return group, working
+end
 local function GetSearchResults(method, paramA, paramB, options)
 	-- app.PrintDebug("GetSearchResults",method,paramA,paramB)
 	if not method then
@@ -977,6 +994,7 @@ local function GetSearchResults(method, paramA, paramB, options)
 	end
 
 	app.TopLevelUpdateGroup(group, true);
+	UpdatedAtGeneration[group] = SearchUpdateGeneration
 
 	group.isBaseSearchResult = true;
 
@@ -1010,7 +1028,7 @@ app.GetCachedSearchResults = function(method, paramA, paramB, options)
 		if options and options.IgnoreCache then
 			return GetSearchResults(method, paramA, paramB, options)
 		end
-		return app.GetCachedData(key, GetSearchResults, method, paramA, paramB, options);
+		return EnsureCurrentUpdate(app.GetCachedData(key, GetSearchResults, method, paramA, paramB, options));
 	end
 	if options then
 		if options.IgnoreCache then
@@ -1020,10 +1038,10 @@ app.GetCachedSearchResults = function(method, paramA, paramB, options)
 		-- probably long enough that any repeated use is smoother, but short enough that user actions would typically result in fresh lookups
 		if options.ShortCache then
 			local time = math_floor(GetTime() / 10)
-			return app.GetCachedData((paramB and paramA..":"..paramB or paramA)..time..modifier, GetSearchResults, method, paramA, paramB, options);
+			return EnsureCurrentUpdate(app.GetCachedData((paramB and paramA..":"..paramB or paramA)..time..modifier, GetSearchResults, method, paramA, paramB, options));
 		end
 	end
-	return app.GetCachedData((paramB and paramA..":"..paramB or paramA)..modifier, GetSearchResults, method, paramA, paramB, options);
+	return EnsureCurrentUpdate(app.GetCachedData((paramB and paramA..":"..paramB or paramA)..modifier, GetSearchResults, method, paramA, paramB, options));
 end
 end	-- Search results Lib
 

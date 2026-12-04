@@ -782,13 +782,10 @@ app.AddEventHandler("OnRefreshComplete", function()
 end);
 
 -- Stores a cache of the 'tooltipInfo' for a given group
--- TODO: this isn't too effective right now since we have to clear the search cache as well
--- basically constantly. some tooltip information types rely on the 'Update' outcome of a group
--- which is cached with the cached group
--- perhaps will need to link the Update logic separately from the Search logic and use that
--- when needing to re-render a tooltip for an existing Group
--- but otherwise, Search cache would only need to be cleared when changing something that affects Search
--- outcome, and Tooltip cache cleared when changing Tooltip-related settings
+-- Some tooltip information types rely on the 'Update' outcome of a group. Quest log changes now only re-update
+-- cached search results (app.MarkSearchResultsForUpdate) and clear this cache, instead of wiping the search cache.
+-- TODO: other Update-only state changes could do the same; the Search cache only needs a wipe when something changes
+-- which groups a search result contains, and this cache when Tooltip-related settings change
 local TooltipInfoCache = setmetatable({}, { __mode = "k", __index = function(t,group)
 	-- Blizzard tries accessing ToDebugString on every table randomly because no one knows why
 	if group == "ToDebugString" then return end

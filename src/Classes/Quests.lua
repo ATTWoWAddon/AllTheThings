@@ -2376,13 +2376,21 @@ app.AddEventHandler("OnLoad", function()
 end);
 
 -- Game Events that trigger visual updates, but no computation updates.
+-- Quest log changes only change the Update outcome of cached search results (progress, locks), so those are re-updated
+-- on their next use instead of being rebuilt
 local softRefresh = function()
+	wipe(LockedQuestCache)
+	wipe(LockedBreadcrumbCache)
+	app.CallbackHandlers.AfterCombatOrDelayedCallback(app.MarkSearchResultsForUpdate, 1)
+end;
+-- New bag items can change which Costs are owned, which changes what search results are filled with, so those are rebuilt
+local bagRefresh = function()
 	wipe(LockedQuestCache)
 	wipe(LockedBreadcrumbCache)
 	app.CallbackHandlers.AfterCombatOrDelayedCallback(app.WipeSearchCache, 1)
 end;
 app.AddEventRegistration("CRITERIA_UPDATE", RefreshAllQuestInfo)
-app.AddEventRegistration("BAG_NEW_ITEMS_UPDATED", softRefresh)
+app.AddEventRegistration("BAG_NEW_ITEMS_UPDATED", bagRefresh)
 app.AddEventRegistration("QUEST_WATCH_UPDATE", softRefresh)
 -- Classic has Objectives that need to be updated whereas Retail can just redraw the Quest group itself
 local QuestEventUpdateFunction = (app.IsClassic or app.IsForever) and app.DirectGroupUpdate or app.DirectGroupRedraw
