@@ -2383,14 +2383,11 @@ local softRefresh = function()
 	wipe(LockedBreadcrumbCache)
 	app.CallbackHandlers.DelayedCallback(app.MarkSearchResultsForUpdate, 0.25)
 end;
--- New bag items can change which Costs are owned, which changes what search results are filled with, so those are rebuilt
-local bagRefresh = function()
-	wipe(LockedQuestCache)
-	wipe(LockedBreadcrumbCache)
-	app.CallbackHandlers.AfterCombatOrDelayedCallback(app.WipeSearchCache, 1)
-end;
+-- New bag items are the same: item counts (Cost progress, quest items) are read during the Update and when the
+-- tooltip text is built. Which Costs count as owned is only recalculated with the Costs themselves, never from a bag
+-- event, so what a result is filled with doesn't change here.
 app.AddEventRegistration("CRITERIA_UPDATE", RefreshAllQuestInfo)
-app.AddEventRegistration("BAG_NEW_ITEMS_UPDATED", bagRefresh)
+app.AddEventRegistration("BAG_NEW_ITEMS_UPDATED", softRefresh)
 app.AddEventRegistration("QUEST_WATCH_UPDATE", softRefresh)
 -- Classic has Objectives that need to be updated whereas Retail can just redraw the Quest group itself
 local QuestEventUpdateFunction = (app.IsClassic or app.IsForever) and app.DirectGroupUpdate or app.DirectGroupRedraw
