@@ -449,14 +449,14 @@ local function HandleEvent(eventName, ...)
 		-- DebugEventTriggered(eventName, ...)
 		-- DebugEventStart(eventName, handlerCount, ...)
 		local Timing = app.Timing
-		local started = Timing and Timing.Enabled and debugprofilestop()
+		local started = Timing and Timing.Enabled and Timing.Begin()
 		for i=1,handlerCount do
 			-- DebugStartHandler("Handler",i)
 			handlers[i](...)
 			-- DebugEndHandler("Handler",i,"Done")
 		end
 		-- DebugEventDone(eventName)
-		if started then Timing.Add("ATT event: " .. eventName, debugprofilestop() - started) end
+		if started then Timing.End("ATT event: " .. eventName, started) end
 		if AwaitedEvents then
 			CheckAwaitedEvents(eventName)
 		end

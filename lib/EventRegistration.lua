@@ -26,9 +26,9 @@ end
 local function OnEvent(self, e, ...) events[e](...) end
 local Timing = app.Timing
 local function OnEvent_Timing(self, e, ...)
-	local started = debugprofilestop()
+	local started = Timing.Begin()
 	events[e](...)
-	Timing.Add("event: " .. e, debugprofilestop() - started)
+	Timing.End("event: " .. e, started)
 end
 frame:SetPoint("BOTTOMLEFT", UIParent, "TOPLEFT", 0, 0);
 frame:SetSize(1, 1);

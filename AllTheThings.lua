@@ -613,9 +613,9 @@ end
 local function EnsureCurrentUpdate(group, working)
 	if group and UpdatedAtGeneration[group] ~= SearchUpdateGeneration then
 		local Timing = app.Timing
-		local started = Timing and Timing.Enabled and debugprofilestop()
+		local started = Timing and Timing.Enabled and Timing.Begin()
 		app.TopLevelUpdateGroup(group, true)
-		if started then Timing.Add("search: re-update result", debugprofilestop() - started) end
+		if started then Timing.End("search: re-update result", started) end
 		UpdatedAtGeneration[group] = SearchUpdateGeneration
 		working = working or group.working
 	end

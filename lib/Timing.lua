@@ -3,14 +3,17 @@
 -- Costs one boolean check per entry point while it is off.
 --   /run AllTheThings.Timing.Start()		starts (or restarts) a recording
 --   /run AllTheThings.Timing.Report()		prints the largest totals so far (pass a number for more rows)
+--   /run AllTheThings.Timing.Report(15, "memory")	the same, sorted by memory allocated instead of time
 --   /run AllTheThings.Timing.Stop()		stops recording; the totals stay for Report
 --   /run AllTheThings.Timing.StartOnNextLoad()	records from the next login or /reload on, to see the startup work
 -- Totals overlap: e.g. a Window update which runs from a Callback counts in both.
 -- Callbacks are named after the file and line which scheduled them.
+-- Memory is the growth of the Lua heap while an entry point ran. The collector also runs meanwhile,
+-- so it is a lower bound; a run in which the heap shrank counts as 0 kB.
 local appName, app = ...;
 
-local debugprofilestop, debugstack, GetTime, pairs, table_sort, math_min
-	= debugprofilestop, debugstack, GetTime, pairs, table.sort, math.min
+local debugprofilestop, debugstack, GetTime, pairs, table_sort, math_min, collectgarbage
+	= debugprofilestop, debugstack, GetTime, pairs, table.sort, math.min, collectgarbage
 
 local Stats, Counts, StartedAt, StoppedAt = {}, {}, nil, nil
 local Timing = { Enabled = false }
@@ -20,12 +23,39 @@ app.Timing = Timing
 Timing.Add = function(name, ms)
 	local stat = Stats[name]
 	if not stat then
-		stat = { name = name, count = 0, total = 0, max = 0 }
+		stat = { name = name, count = 0, total = 0, max = 0, kb = 0 }
 		Stats[name] = stat
 	end
 	stat.count = stat.count + 1
 	stat.total = stat.total + ms
 	if ms > stat.max then stat.max = ms end
+end
+-- Begin/End measure one run of an entry point: time and memory allocated
+-- Runs can be nested, and a run which errors never reaches End, so End looks its own start up in the stack
+local StackTime, StackMemory, Depth = {}, {}, 0
+Timing.Begin = function()
+	if Depth >= 50 then Depth = 0 end
+	Depth = Depth + 1
+	local started = debugprofilestop()
+	StackTime[Depth] = started
+	StackMemory[Depth] = collectgarbage("count")
+	return started
+end
+Timing.End = function(name, started)
+	local ms = debugprofilestop() - started
+	local memory = collectgarbage("count")
+	Timing.Add(name, ms)
+	for i=Depth,1,-1 do
+		if StackTime[i] == started then
+			Depth = i - 1
+			local kb = memory - StackMemory[i]
+			if kb > 0 then
+				local stat = Stats[name]
+				stat.kb = stat.kb + kb
+			end
+			return
+		end
+	end
 end
 -- Counts one occurrence of 'name' (for things which are only worth counting, like what started a chain of updates)
 Timing.Count = function(name)
@@ -54,7 +84,7 @@ local function ApplyEventHook()
 	if toggle then toggle() end
 end
 Timing.Start = function()
-	Stats, Counts = {}, {}
+	Stats, Counts, Depth = {}, {}, 0
 	StartedAt, StoppedAt = GetTime(), nil
 	Timing.Enabled = true
 	ApplyEventHook()
@@ -83,19 +113,23 @@ loader:SetScript("OnEvent", function(self, _, addonName)
 		Timing.Start()
 	end
 end)
-Timing.Report = function(rows)
+Timing.Report = function(rows, sortBy)
 	if not StartedAt then
 		app.print("Timing has not been started: '/run AllTheThings.Timing.Start()'")
 		return
 	end
 	local list = {}
 	for _,stat in pairs(Stats) do list[#list + 1] = stat end
-	table_sort(list, function(a, b) return a.total > b.total end)
+	if sortBy == "memory" then
+		table_sort(list, function(a, b) return a.kb > b.kb end)
+	else
+		table_sort(list, function(a, b) return a.total > b.total end)
+	end
 	local seconds = (StoppedAt or GetTime()) - StartedAt
-	app.print(("Timing over %.0f s (total ms | runs | average ms | longest ms):"):format(seconds))
+	app.print(("Timing over %.0f s (total ms | runs | average ms | longest ms | kB allocated):"):format(seconds))
 	for i=1,math_min(#list, rows or 15) do
 		local stat = list[i]
-		app.print(("%8.1f | %5d | %6.2f | %6.2f | %s"):format(stat.total, stat.count, stat.total / stat.count, stat.max, stat.name))
+		app.print(("%8.1f | %5d | %6.2f | %6.2f | %8.1f | %s"):format(stat.total, stat.count, stat.total / stat.count, stat.max, stat.kb, stat.name))
 	end
 	if #list == 0 then app.print("Nothing recorded yet.") end
 	local counted = {}

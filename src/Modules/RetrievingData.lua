@@ -62,9 +62,9 @@ app.GetCachedData = function(cacheKey, method, ...)
 	-- app.PrintDebug("GetCachedData",cacheKey,cache and "CACHE-HIT" or "CACHE-MISS")
 	if not cache then
 		local Timing = app.Timing
-		local started = Timing and Timing.Enabled and debugprofilestop()
+		local started = Timing and Timing.Enabled and Timing.Begin()
 		cache, working = method(...);
-		if started then Timing.Add("search: build result", debugprofilestop() - started) end
+		if started then Timing.End("search: build result", started) end
 		if not working then
 			-- Only cache if the tooltip if no additional work is needed.
 			-- app.PrintDebug("CACHED-DATA",cache.hash,cache.working)

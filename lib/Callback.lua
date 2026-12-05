@@ -18,9 +18,9 @@ local CallbackMethodCache = setmetatable({}, { __mode = "kv",
 			__callbacks[method] = nil;
 			local Timing = app.Timing
 			if Timing and Timing.Enabled then
-				local started = debugprofilestop()
+				local started = Timing.Begin()
 				if args ~= true then method(unpack(args)) else method() end
-				Timing.Add("callback: " .. Timing.GetCallbackName(method), debugprofilestop() - started)
+				Timing.End("callback: " .. Timing.GetCallbackName(method), started)
 				return
 			end
 			-- callback with args/void

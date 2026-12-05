@@ -2171,7 +2171,7 @@ local FieldDefaults = {
 			end
 
 			local Timing = app.Timing
-			local started = Timing and Timing.Enabled and debugprofilestop()
+			local started = Timing and Timing.Enabled and Timing.Begin()
 			local didUpdate
 			data.expanded = true;
 			if not self.doesOwnUpdate and force then
@@ -2220,7 +2220,7 @@ local FieldDefaults = {
 
 			-- app.PrintDebugPrior("Update:Done")
 			if started then
-				Timing.Add((didUpdate and "window full update: " or "window rows: ") .. self.Suffix, debugprofilestop() - started)
+				Timing.End((didUpdate and "window full update: " or "window rows: ") .. self.Suffix, started)
 			end
 			app.HandleEvent("OnWindowUpdated", self, self.Suffix, didUpdate)
 			return true;
@@ -2334,7 +2334,7 @@ local FieldDefaults = {
 		local rows = container.rows;
 
 		local Timing = app.Timing
-		local started = Timing and Timing.Enabled and debugprofilestop()
+		local started = Timing and Timing.Enabled and Timing.Begin()
 		-- Ensure that the first row doesn't move out of position.
 		SetRowData(self, rows[1], rowData[1]);
 
@@ -2350,7 +2350,7 @@ local FieldDefaults = {
 			SetRowData(self, rows[i], rowData[current]);
 			current = current + 1;
 		end
-		if started then Timing.Add("window redraw: " .. self.Suffix, debugprofilestop() - started) end
+		if started then Timing.End("window redraw: " .. self.Suffix, started) end
 		-- app.PrintDebugPrior(app.Modules.Color.Colorize("Redraw:", app.DefaultColors.TooltipLore),self.Suffix)
 	end,
 	OnInactiveAlphaChanged = function(self, value)
