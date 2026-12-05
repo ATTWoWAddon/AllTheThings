@@ -1,0 +1,1727 @@
+ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerConditionID,Field_10_2_7_54171_005
+1,"Premiers pas sur une terre inconnue",,0,8,0,0,0
+18,"Siège de la citadelle de Flèchelame",,0,8,0,0,0
+19,"Défense de Wor’gol",,0,8,0,0,0
+20,"La vengeance de Ga’nar",,0,8,0,0,0
+21,"La chute du tonnerre",,0,8,0,0,0
+22,"La bataille du passage du Tonnerre",,0,8,0,0,0
+23,"Établir votre avant-poste",,0,8,0,0,0
+24,"La bataille de Shattrath",,0,8,0,0,0
+25,"Des arakkoa en crise",,0,8,0,0,0
+26,"Dans les ombres d’Auchindoun",,0,8,0,0,0
+27,"Contre les Chanteguerres",,0,8,0,0,0
+29,"Le Trône des éléments",,0,8,0,0,0
+34,"Les ombres se rassemblent",,0,8,0,0,0
+35,"Fief de l’amiral Taylor",,0,8,0,0,0
+37,"Les secrets des prêtres de la Serre",,0,8,0,0,0
+38,"Les dieux d’Arak",,0,8,0,0,0
+40,"L’éveil des ombres",,0,8,0,0,0
+41,"Le Conseil des exarques",,0,8,0,0,0
+42,"La flore des botani",,0,8,0,0,0
+43,"La face cachée de la lune",,0,8,0,0,0
+44,"La lumière de Karabor",,0,8,0,0,0
+45,"La fin des ténèbres",,0,8,0,0,0
+46,"Héritage de l’apogide",,0,8,0,0,0
+47,"La légende de Terokk",,0,8,0,0,0
+48,"Installation de Tombe-Hache",,0,8,0,0,0
+49,"Maîtres de Port-Austral",,0,8,0,0,0
+50,"La boulonnerie de Sifflepince",,0,8,0,0,0
+51,"Quand le corbeau dévore le soleil",,0,8,0,0,0
+52,"Il nous faut un avant-poste",,0,8,0,0,0
+53,"Soutenez votre fief",,0,8,0,0,0
+55,"Sur la terre des géants",,0,8,0,0,0
+57,"Établir une tête de pont",,0,8,0,0,0
+58,"Sur la piste de l’ombre",,0,8,0,0,0
+60,"Porte des ténèbres",,0,8,0,0,0
+61,L’Orbite-Sanglante,,0,8,0,0,0
+62,"La Main-Brisée",,0,8,0,0,0
+63,"Les Ombrelunes",,0,8,0,0,0
+64,"Les Rochenoires",,0,8,0,0,0
+65,"Évasion de Tanaan",,0,8,0,0,0
+68,"La marche de Fer",,0,8,0,0,0
+70,"Campagne du fief",,0,8,0,0,0
+86,"La Main d’argent",,137038,8,0,0,0
+87,Porte-Cendres,,0,8,0,0,0
+89,Courbe-Rive,,0,8,0,0,0
+90,"La clé pour vaincre la Légion",,0,24,0,0,0
+93,"Tribu Corne-Céleste",,0,8,0,0,0
+94,"Forge de Legion",,0,8,0,0,0
+95,"Minage de Legion",,0,8,0,0,0
+96,"Couture de Legion",,0,8,0,0,0
+97,"Alchimie de Legion",,0,8,0,0,0
+121,Fielsang,,0,8,0,0,0
+123,"À la recherche d’Iskar",,0,8,0,0,0
+124,"La fin de Gul’dan",,0,8,0,0,0
+127,"La flotte réprouvée",,0,8,0,0,0
+128,"Épave du Brûleciel",,0,8,0,0,0
+129,"L’épreuve de la puissance",,0,8,0,0,0
+130,"Le stratagème de Grisetête",,0,8,0,0,0
+132,"L’épreuve de la volonté",,0,8,0,0,0
+134,"L’épreuve du courage",,143525,8,0,0,0
+135,"Aller-retour pour Helheim",,0,8,0,0,0
+136,"Le secret des vierges guerrières",,0,8,0,0,0
+138,"Le champion de Tornheim",,136387,8,0,0,0
+139,"Docks Intro and Shipyard Tutorial - Horde",,0,8,0,0,0
+140,"Docks Intro and Shipyard Tutorial - Alliance",,0,8,0,0,0
+141,"Invasion de Tanaan - Horde",,0,8,0,0,0
+142,"Invasion de Tanaan - Alliance",,0,8,0,0,0
+143,"Mesa du Voile blanc",,0,8,0,0,0
+144,"Tribu Crin-de-Rive",,0,8,0,0,0
+145,"La tribu Totem-de-Sang",,0,8,0,0,0
+146,"La guerre de Huln",,0,8,0,0,0
+148,"Les secrets de Haut-Roc",,0,8,0,0,0
+150,"Caveau des Gardiennes",,0,24,0,0,0
+152,Tombe-nuit,,0,8,0,139398,0
+153,"L’héritage de Kel’danath",,0,8,0,0,0
+154,"Le télémancien",,0,8,0,0,0
+155,"L’alimentation de Shal’Aran",,0,8,0,0,0
+156,Mascarade,,0,8,0,0,0
+158,"Un cadeau ancien",,0,8,0,0,0
+159,"Les lames jumelles du Trompeur",,137215,8,0,0,0
+160,"Les Lames de guerre des Aldrachi",,137214,8,0,0,0
+161,Illidari,,0,8,0,0,0
+162,"Les lames d’effroi",,0,8,0,0,0
+163,"Les crocs du Dévoreur",,0,8,0,0,0
+164,"G’Hanir, l’Arbre-Mère",,0,8,0,0,0
+165,"Choc des Titans",,0,8,0,0,0
+166,"Aluneth, grand bâton de la magna",,0,8,0,0,0
+167,"Les Griffes d’Ursoc",,0,8,0,0,0
+168,"Les lames du prince déchu",,0,8,0,0,0
+169,Gueule-du-Damné,,0,8,0,0,0
+170,"La Lame d’ébène",,0,8,0,0,0
+173,"Héritage des Coursevent",,137173,8,0,0,0
+174,"Le Sentier invisible",,0,8,0,0,0
+175,"Enchantement de Legion",,0,8,0,0,0
+176,"Ingénierie de Legion",,0,8,0,0,0
+177,"Calligraphie de Legion",,0,8,0,0,0
+178,"Joaillerie de Legion",,0,8,0,0,0
+179,"Travail du cuir de Legion",,0,8,0,0,0
+180,"Herboristerie de Legion",,0,8,0,0,0
+181,"Dépeçage de Legion",,0,8,0,0,0
+182,"Archéologie de Legion",,0,8,0,0,0
+183,"Les Régicides",,137180,8,0,0,0
+184,"L’appel de la nature",,0,8,0,0,0
+185,"L’archidruide du Val",,0,8,0,0,0
+186,"L’archidruidesse de la Griffe",,0,8,0,0,0
+187,"L’archidruide du Savoir",,0,8,0,0,0
+188,"Dans le Cauchemar",,0,8,0,0,0
+189,"Jusqu’au bout du Cauchemar",,136349,8,0,0,0
+191,Ruissecôte,,0,8,0,0,0
+192,"Le bastion du Freux",,0,8,0,0,0
+193,"Les Crocs d’Ashamane",,0,8,0,0,0
+194,"Fu Zan, compagnon de l’explorateur",,0,8,0,0,0
+195,"Les Poings des cieux",,0,8,0,0,0
+198,"Champion de l’Alliance",,0,8,0,0,0
+199,"Champion de la Horde",,0,8,0,0,0
+200,"La Lune descendante",,145308,8,0,0,0
+201,"Sang et vin",,0,8,0,0,0
+202,"Science politique",,0,8,0,0,0
+203,"Une crise croissante",,0,8,0,0,0
+204,"Changement de saison",,145313,8,0,0,0
+205,"L’équilibre de la puissance",,0,40,0,0,0
+206,"Les Origines",,137059,8,0,0,0
+208,"Ulthalesh, la faux de Deuillevent",,147210,8,0,0,0
+209,Apocalypse,,137220,8,0,0,0
+210,"La faux d’Élune",,0,8,0,0,0
+211,"Recherches sur les armes prodigieuses",,0,8,0,0,0
+213,"Devenir un Valarjar",,135538,8,0,0,0
+215,"Chasseur de héros",,0,8,0,0,0
+216,"L’épée des rois",,0,8,0,0,0
+217,"Héritage du Brise-Glace",,0,8,0,0,0
+219,"Lame crépusculaire",,0,8,0,0,0
+220,Griffe-Serre,,0,8,0,0,0
+221,Garde-Vérité,,0,8,0,0,0
+222,"La Main d’argent",,0,8,0,0,0
+223,Frissébène,,0,8,0,0,0
+224,"Sceptre de Sargeras",,0,8,0,0,0
+236,"Voie de la Lumière I",,0,8,0,0,0
+238,"Chroniques du Séjour céleste I",,0,8,0,0,0
+239,Courroux-de-Lumière,,0,8,0,0,0
+240,"Évènements du lancement de Legion - Semaine 1",,0,8,0,0,0
+241,"Évènements du lancement de Legion - Semaine 2",,0,8,0,0,0
+242,"Évènements du lancement de Legion - Semaine 3",,0,8,0,0,0
+243,T’uure,,0,8,0,0,0
+244,Felo’melorn,,0,8,0,0,0
+245,"Le crâne du Man’ari",,0,8,0,0,0
+246,"Bâton des brumes",,0,8,0,0,0
+247,"Des armes de légende",,0,8,0,0,0
+259,"Évènements du lancement de Legion - Semaine 1",,0,24,0,0,0
+265,"Appel de Marteau-du-Destin",,0,8,0,0,0
+266,"La voix du tonnerre",,0,8,0,0,0
+267,"La puissance d’Azshara",,0,8,0,0,0
+271,"Voie du chasseur",,0,8,0,0,0
+274,"Le grimoire des reliques interdites",,0,8,0,0,0
+275,"Expéditions de la 7.0",,0,8,0,0,0
+278,"Le défi du Conseil",,0,8,0,0,0
+279,"La riposte d’Élisande",,0,8,0,0,0
+280,"Digne de rejoindre les élus",,0,8,0,139398,0
+282,"Un problème elfique",,145317,8,0,0,0
+283,"Artisans de la guerre",,145319,8,0,0,0
+284,"L’assaut de Suramar",,0,8,0,0,0
+285,"État d’alerte",,0,8,0,0,0
+286,"Portés disparus",,0,8,0,0,0
+287,"Lune ascendante",,0,8,0,0,0
+288,"Force de volonté",,0,8,0,0,0
+289,"Dompteurs de mascottes de combat",,0,8,0,0,0
+291,"Des munitions suspectes",,0,8,0,0,0
+292,"La prise du palais Sacrenuit",,0,8,0,0,0
+293,"Le retour du généralissime",,0,8,0,0,0
+294,"Retour à Karazhan",,0,8,0,0,0
+295,"Innovation titanesque",,0,8,0,139398,0
+296,"La menace des vers gangrenés",,0,8,0,0,0
+297,"Monture de classe : mage",,0,8,0,0,0
+302,"Monture de classe : paladin",,142412,8,0,0,0
+303,"Monture de classe : guerrier",,0,8,0,0,0
+304,"La menace du Freux",,0,8,0,0,0
+305,"Assaut de la Légion : Tornheim",,0,8,0,0,0
+306,"Assaut de la Légion : Azsuna",,0,8,0,0,0
+307,"Assaut de la Légion : Haut-Roc",,0,8,0,0,0
+308,"Assaut de la Légion : Val’sharah",,0,8,0,0,0
+309,"Campagne du Déclin de la Légion",,137311,8,0,0,0
+310,"Défi de la Déesse-Reine",,0,8,0,0,0
+311,"Défi de la mère des diablotins",,0,8,0,0,0
+312,"Défi des jumeaux",,0,8,0,0,0
+313,"Défi de Xylem",,0,8,0,0,0
+314,"Champion : Akazamzarak",,0,8,0,0,0
+315,"Monture de classe : démoniste",,151030,8,0,0,0
+316,"Monture de classe : moine",,0,8,0,0,0
+318,"Bienvenue à Zandalar","Nouer un partenariat avec le royaume insulaire de Zandalar nous permettrait de disposer de sa flotte légendaire… et de prendre un avantage militaire sur l’Alliance.",0,8,0,0,0
+319,Excavations,,0,72,0,0,0
+320,"Nazmir, la jungle sombre",,0,8,0,0,0
+334,"Des prophéties et des prophètes",,0,8,0,0,0
+335,"Un pacte avec la mort",,0,8,0,0,0
+336,"La traque d’Illidan Hurlorage",,0,8,0,0,0
+338,"Le conseil zanchuli",,0,8,0,0,0
+339,"La purification de Tel’anor",,0,8,0,0,0
+340,"Briser le Brise-Lumière",,0,8,0,0,0
+341,"Le jarl de Jandvik",,0,8,0,0,0
+342,"Bastion de la garde de la Lune",,0,8,0,0,0
+343,"Et puits, la croissance",,0,8,0,0,0
+344,"Halte de la Délivrance",,0,8,0,0,0
+345,"L’assaut d’Argus",,0,8,0,0,0
+346,"Cap sur Argus",,0,8,0,0,0
+347,"Le chemin du roi",,0,72,0,0,0
+348,"La mère de la Lumière",,0,8,0,0,0
+349,"Au sein du peuple",,0,8,0,0,0
+350,"L’avertissement d’Azeroth",,0,8,0,0,0
+351,"Monture de classe : chevalier de la mort",,0,8,0,0,0
+352,"Les morts de Chromie",,0,8,0,0,0
+353,"Assaut de Nath’raxas",,0,8,0,0,0
+354,"Une livraison explosive",,0,8,0,0,0
+355,"L’évasion de la Légion",,0,72,0,0,0
+365,"Forêt Pétrifiée",,0,8,0,0,0
+366,"La couronne du triumvirat",,0,8,0,0,0
+367,"Aux confins de l’univers",,0,8,0,0,0
+368,"L’ombre d’Érédath",,0,8,0,0,0
+369,"Failles d’invasion",,0,8,0,0,0
+370,"Balise sancteforge : centre",,0,8,0,0,0
+371,"Le cœur d’Argus",,137952,8,0,0,0
+373,"Le port de guerre Rastari",,0,8,0,0,0
+374,"Le Loa des chauve-souris",,0,8,0,0,0
+375,"Va vers l’est, vieux Tortollan",,0,8,0,0,0
+376,"Test Durotar",,0,8,0,0,0
+377,"Alliés de la Horde : Haut-Roc",,0,8,0,0,0
+381,Havrebrune,,0,8,0,0,0
+382,"Pointe du Gibet",,0,8,0,0,0
+383,Val-Archer,,0,8,0,0,0
+384,"Cime Enneigée",,0,8,0,0,0
+386,"Gorge des Vents brûlants",,0,8,0,0,0
+390,"Hautes-terres Arathies",,0,8,0,0,0
+396,"Terres Ingrates",,0,8,0,0,0
+398,"Terres Foudroyées",,0,8,0,0,0
+402,"Steppes Ardentes",,0,8,0,0,0
+403,"Cap Strangleronce",,0,8,0,0,0
+406,"Maleterres de l’Est",,0,8,0,0,0
+409,"Contreforts de Hautebrande",,0,8,0,0,0
+414,"Strangleronce septentrionale",,0,8,0,0,0
+418,"Maleterres de l’Ouest",,0,8,0,0,0
+421,"Marche de l’Ouest",,0,8,0,0,0
+425,"Bois de la Pénombre",,0,8,0,0,0
+426,"Marais des Chagrins",,0,8,0,0,0
+432,"Forêt des Pins-Argentés",,0,8,0,0,0
+433,Carmines,,0,8,0,0,0
+434,"Les Hinterlands",,0,8,0,0,0
+440,"Moments de réflexion",,0,8,0,0,0
+441,"Loch Modan",,0,8,0,0,0
+442,"Une maison en péril",,0,8,0,144564,0
+443,"Les Paluns",,0,8,0,0,0
+444,"Terres Fantômes",,0,8,0,0,0
+447,"Le Grand Prix de Gnomeregan",,0,8,0,0,0
+448,"Péninsule des Flammes infernales",,0,8,0,0,0
+463,"Marécage de Zangar",,0,8,0,0,0
+473,"Forêt de Terokkar",,0,8,0,0,0
+474,"Les Tranchantes",,0,8,0,0,0
+486,Nagrand,,0,8,0,136137,0
+488,Raz-de-Néant,,0,8,0,0,0
+493,"Vallée d’Ombrelune",,0,8,0,0,0
+500,Azshara,,0,8,0,0,0
+504,"Île de Brume-Sang",,0,8,0,0,0
+506,Silithus,,0,8,0,0,0
+507,Gangrebois,,0,8,0,0,0
+508,Berceau-de-l’Hiver,,0,8,0,0,0
+509,"Tarides du Nord",,0,8,0,0,0
+510,Sombrivage,,0,8,0,0,0
+511,Tanaris,,0,8,0,0,0
+512,"Cratère d’Un’Goro",,0,8,0,0,0
+514,"Orneval, Alliance",,0,8,0,0,0
+515,"Orneval, général",,0,8,0,0,0
+516,"Orneval, Horde",,0,8,0,0,0
+517,"Les Serres-Rocheuses, Alliance",,0,8,0,0,0
+518,"Les Serres-Rocheuses, Horde",,0,8,0,0,0
+519,"Tarides du Sud",,0,8,0,0,0
+520,Désolace,,0,8,0,0,0
+521,"Mille pointes",,0,8,0,0,0
+522,"Le seigneur des grenouilles",,0,8,0,0,0
+523,"Révélations titanesques",,0,8,0,0,0
+524,"Saigner les Trolls de sang",,0,8,0,0,0
+525,Féralas,,0,8,0,0,0
+526,"Marécage d’Âprefange",,0,8,0,0,0
+527,"La marche des Loas",,0,8,0,0,0
+528,"Fjord Hurlant",,0,8,0,0,0
+529,"Désolation des dragons",,0,8,0,0,0
+530,"Toundra Boréenne",,0,8,0,0,0
+531,"Alliés de la Horde : Sacrenuit",,0,8,0,0,0
+532,"Alliés de l’Alliance : Elfes du Vide",,0,8,0,0,0
+533,"Alliés de l’Alliance : Draeneï sancteforge",,0,8,0,0,0
+534,"Bassin de Sholazar",,0,8,0,0,0
+535,"Pics Foudroyés",,0,8,0,0,0
+536,Zul’Drak,,0,8,0,0,0
+537,"Les Grisonnes",,0,8,0,0,0
+538,"Couronne de glace",,0,8,0,0,0
+539,"Vashj’ir, forêt de Varech’thar et étendues Chatoyantes",,0,8,0,0,0
+541,"Vashj’ir, profondeurs Abyssales",,0,8,0,0,0
+542,"Mont Hyjal",,0,8,0,0,0
+543,"Le Tréfonds, navires de guerre et canonnières",,0,8,0,0,0
+544,"Le Tréfonds, le trône de pierre",,0,8,0,0,0
+545,Uldum,,0,8,0,0,0
+546,"Hautes-terres du Crépuscule",,0,8,0,0,0
+547,"Forêt de Jade, Pao’don",,0,8,0,0,0
+548,"Forêt de Jade, cérémonie de l’eauracle",,0,8,0,0,0
+549,"Forêt de Jade, le Pion blanc et Nageperle",,0,8,0,0,0
+550,"Forêt de Jade, débris du Poing de Hurlenfer",,0,8,0,0,0
+551,"Forêt de Jade, premier contact",,0,8,0,0,0
+552,"Forêt de Jade, Étrange association et tertre des Groukards",,0,8,0,0,0
+553,"Forêt de Jade, Fleur-de-l’Aurore, monastère de Tian et Brise-de-Nectar",,0,8,0,0,0
+554,"Forêt de Jade, carrière de Pierre-Verte, terrasse des Cent tonnerres et Serpent de jade",,0,8,0,0,0
+555,"Vallée des Quatre vents, champs Pied de Foudre",,0,8,0,0,0
+556,"Vallée des Quatre vents, maison de Gueule de Boue",,0,8,0,0,0
+557,"Vallée des Quatre vents, chef-d’œuvre de Chen",,0,8,0,0,0
+558,"Vallée des Quatre vents, brasserie Brune d’Orage, Le maître caché et safari de Nesingwary",,0,8,0,0,0
+559,"Étendues sauvages de Krasarang",,0,8,0,0,0
+560,"Sommet de Kun-Lai",,0,8,0,0,0
+561,"Steppes de Tanglong",,0,8,0,0,0
+562,"Terres de l’Angoisse",,0,8,0,0,0
+563,Durotar,,0,8,0,0,0
+564,Mulgore,,0,8,0,0,0
+565,"Clairières de Tirisfal",,0,8,0,0,0
+566,"Forêt d’Elwynn",,0,8,0,0,0
+567,"Dun Morogh",,0,8,0,0,0
+568,Teldrassil,,0,8,0,0,0
+569,"Bois des Chants éternels",,0,8,0,0,0
+570,"Île de Brume-Azur",,0,8,0,0,0
+571,"Îles Perdues",,0,8,0,0,0
+572,Gilnéas,,0,8,0,0,0
+573,"L’île Vagabonde",,0,8,0,0,0
+574,"Alliés de la Horde",,0,8,0,0,0
+575,"Alliés de l’Alliance",,0,8,0,0,0
+576,"Silithus : la Plaie",,0,8,0,0,0
+577,"La crique Oubliée",,0,8,0,144564,0
+582,"Reprendre Brennadam",,0,8,0,144564,0
+583,"L’assaut du kraal",,0,8,0,144564,0
+584,"Ordre du chef de guerre",,0,8,0,0,0
+585,"La compagnie marchande Corsandre",,0,8,0,0,0
+586,"Naufragés et rejetés",,0,8,0,0,0
+587,Port-Liberté,,0,8,0,0,0
+588,"Les défenseurs de la porte de Daelin",,0,8,0,0,0
+589,"Une nation divisée","Nouer un partenariat avec la nation insulaire de Kul Tiras nous permettrait de disposer de sa flotte légendaire… et de prendre un avantage militaire sur la Horde.",0,8,0,0,0
+590,"Des ennemis parmi nous",,0,8,0,0,0
+591,"Le domaine Norwington",,0,8,0,0,0
+592,"Le cauchemar du Trident",,0,8,0,0,0
+593,"Expédition Boutefeu",,0,8,0,0,0
+594,"Le port de Zandalar",,0,8,0,0,0
+595,"Toile de mensonges",,0,8,0,0,0
+596,"Les esprits de Zo’bal",,0,8,0,0,0
+597,Ferté-d’Arom,,0,8,0,0,0
+598,Corlain,,0,8,0,0,0
+599,"Hauts de Corlain",,0,8,0,0,0
+600,"Gol Osigr",,0,8,0,0,0
+602,"Forêt Cramoisie",,0,8,0,0,0
+603,"Au cœur des ténèbres","Aidez Brann Barbe-de-Bronze à mener une expédition dans les forêts obscures de Nazmir, à la recherche du capitaine Conrad qui a disparu. Prenez garde aux Trolls de sang.",0,8,52013,0,0
+604,"Une tête de pont en Drustvar","Le prince marchand Gallywix est en possession de rapports indiquant l’emplacement d’un important gisement d’azérite en Drustvar. Vous êtes son escorte.",0,8,51987,0,0
+605,"Des alliés improbables",,0,8,0,0,0
+606,"Dangers dans le désert",,0,8,0,0,0
+607,"Le destin du garde de guerre",,0,8,0,0,0
+608,"Une ville pleine de secrets",,0,8,0,0,0
+609,"Les trois gardiens",,0,8,0,0,0
+610,"À l’assaut de la Flèche",,0,8,0,0,0
+611,Atul’Aman,,0,8,0,0,0
+612,"L’extraction de Hurlevent","S’ils sont capables de prendre Fossoyeuse d’assaut, alors nous pouvons attaquer Hurlevent. Il est temps de regrouper nos soldats.",0,8,0,0,0
+613,"Les sables de Vol’dun","Le désert de Vol’dun héberge un port prometteur pour notre flotte. Mais pour y accéder, nous allons devoir en découdre avec le peuple d’indigènes reptiliens connus sous le nom de Sephraks.",0,8,52008,0,0
+614,"Assaut féroce","Rexxar a déjà établi un avant-poste dans la vallée Chantorage, mais ses forces ont été encerclées.",0,8,51753,0,0
+615,"Mission royale","Vous avez besoin d’aide pour gagner cette guerre. Rassemblez des alliés qui pourront vous prêter main-forte dans la bataille contre la Horde.",0,8,0,0,0
+616,"L’union de Kul Tiras","Avant de pouvoir réellement nous attaquer à la Horde, nous devons renforcer notre partenariat avec les Kultirassiens.",0,8,51918,0,0
+617,"L’union de Zandalar","Avant de pouvoir réellement nous attaquer à l’Alliance, nous devons renforcer notre partenariat avec les Zandalari.",0,8,51916,0,0
+618,"Mission du chef de guerre","Vous avez besoin d’aide pour gagner cette guerre. Rassemblez des partisans qui pourront vous prêter main-forte dans la bataille contre l’Alliance.",0,8,0,0,0
+619,"Exploration des îles","Nous avons découvert d’immenses quantités d’azérite en mer ! Le capitaine Flynn Bellebrise peut vous emmener jusque là-bas à bord de son navire, le Goémon.",0,8,51904,0,0
+620,"Exploration des îles","Nous avons découvert d’immenses quantités d’azérite en mer ! Le capitaine Rez’okun peut vous emmener jusque là-bas à bord de son navire, le Souffle de Pa’ku.",0,8,51888,0,0
+621,"Les machinations des taupes","Les Nains sombrefer ont établi leur camp à Zuldazar, près de la capitale zandalari. Ils ont découvert de l’azérite et ont besoin de votre aide pour sécuriser la zone.",0,8,52003,0,0
+622,"Notre vie de pirates","Le chasseur des ombres Ty’jin est entré en contact avec un équipage de pirates mutinés à la rade de Tiragarde. Ce pourrait être notre première étape vers le cœur de Kul Tiras.",0,8,51975,0,0
+623,"La campagne de Kul Tiras","Notre partenariat avec les Zandalari évolue dans la bonne direction. De son côté, l’Alliance développe son propre partenariat avec Kul Tiras et son immense armée. Nous ne pouvons la laisser faire.",0,8,0,0,0
+624,"La campagne zandalari","Notre partenariat avec Kul Tiras évolue dans la bonne direction. De son côté, la Horde développe son propre partenariat avec les Zandalari et leur immense armée. Nous ne pouvons la laisser faire.",0,8,0,0,0
+625,"Premier assaut","Rejoignez Nathanos le Flétrisseur et Lilian Voss, qui avancent au cœur de la rade de Tiragarde.",0,8,51601,0,0
+626,"La tombe du maréchal","Les cimetières de Drustvar sont pleins à craquer de corps de héros kultirassiens déchus. Nous pourrions les utiliser… à des fins stratégiques.",0,8,51789,0,0
+627,"Mort d’un eaugure","Les eaugures de la vallée Chantorage ont un pouvoir extraordinaire sur les mers. Il nous faut ce pouvoir.",0,8,52122,0,0
+773,"8.0 Professions - Gathering - Skinnin - Kul Tiras - Leather - SCS",,0,8,0,0,0
+980,"Du rififi à Mécagone",,0,8,0,0,0
+628,"Du sang sur le sable","Notre première cible importante de la Horde est Arlethal Guette-Soleil, un haut dignitaire du Reliquaire. L’anéantir montrera à la Horde que personne n’est à l’abri de l’Alliance, même de l’autre côté d’un océan.",0,8,52146,0,0
+629,"L’assaut de Boralus","Nous avons l’appât idéal pour attirer les troupes de Kul Tiras hors des murs de Boralus. Nous gagnerons ainsi un temps précieux en vue de mettre la main sur notre objectif ultime, le sceptre abyssal.",0,8,53003,0,0
+630,"L’autel de la Putréfaction",,0,8,0,0,0
+631,"Test Quest Line",,95789,8,52262,0,403592
+632,"À la poursuite des ténèbres","Notre seconde cible privilégiée de la Horde est le capitaine des forestiers Areiel, l’un des plus fidèles forestiers-sombres du chef de guerre Sylvanas.",0,8,52219,0,0
+633,"Une occasion en or","Séparons-nous. Shandris traquera le prince de sang Dreven, pendant que vous et le magistère Umbric vous occuperez de notre troisième cible privilégiée de la Horde : le prince marchand Gallywix.",0,8,52261,0,0
+634,"La carte du bac",,0,8,0,0,0
+635,"La bataille de Lordaeron","Nous devons mettre un terme à l’occupation de Fossoyeuse par la Horde ! Aujourd’hui, nous reprenons Lordaeron. Pour l’Alliance !",0,8,0,0,0
+636,"La bataille de Lordaeron","L’armée de l’Alliance marche sur Fossoyeuse ! Mettons un terme à leur incursion et écrasons leur armée. Pour la Horde !",0,8,0,0,0
+638,"Du sang dans l’eau","En interceptant une missive de la Horde, nous avons découvert que Dreven, le prince de sang honni, est à bord d’un navire de la Horde, sur la Grande mer. Il est temps de prendre notre revanche.",0,8,52496,0,0
+734,"Le chef perdu",,0,8,0,0,0
+735,"Justice pour les morts",,0,8,0,0,0
+736,"Au fond de la mer","Le corps d’un célèbre capitaine de Kul Tiras repose depuis bien longtemps au fond de la Grande mer. Allons voir ce qu’il en est.",0,8,52978,0,0
+737,"L’assaut de Zuldazar","La Horde est acculée. Ses crocs sont émoussés, et elle est déboussolée depuis notre campagne d’assassinats ciblés sur l’île de Zandalar. L’heure est venue de frapper au cœur même de l’empire zandalari.",0,8,52790,0,0
+738,"La guerre d’Orchamp",,0,8,0,144564,0
+739,"Une crise qui dégénère",,0,8,0,0,0
+740,"L’épopée du Reflux mort",,0,8,0,144564,0
+741,"Test Questline",,0,9,0,0,0
+742,"Kul Tiras",,0,8,0,0,0
+743,"Le Cœur d’Azeroth","Magni nous fait un cadeau, mais nous apporte aussi une terrible nouvelle : Azeroth est en train de mourir.",0,8,51211,0,0
+744,"Cycle de haine",,0,8,0,144564,0
+745,"La Fierté de Kul Tiras",,0,8,0,0,0
+746,"La bataille de Stromgarde","La Horde menace la forteresse de Stromgarde. Préparez-vous à livrer bataille à Lordaeron !",0,8,53198,0,0
+747,"La bataille de Stromgarde","Les troupes de l’Alliance se sont éparpillées, et la forteresse de Stromgarde n’attend que nous. Préparez-vous à livrer bataille à Lordaeron !",0,8,53212,0,0
+748,"8.0 Professions - Gathering - Herbalism - Kul Tiras - Akunda's Bite - SCS",,0,8,0,0,0
+749,"8.0 Professions - Gathering - Herbalism - Zandalar - Akunda's Bite - SCS",,0,8,0,0,0
+750,"8.0 Professions - Gathering - Herbalism - Kul Tiras - Anchor Weed  - SCS",,0,8,0,0,0
+751,"8.0 Professions - Gathering - Herbalism - Zandalar - Anchor Weed  - SCS",,0,8,0,0,0
+752,"8.0 Professions - Gathering - Herbalism - Kul Tiras - Riverbud - SCS",,0,8,0,0,0
+753,"8.0 Professions - Gathering - Herbalism - Kul Tiras - Sea Stalk - SCS",,0,8,0,0,0
+754,"8.0 Professions - Gathering - Herbalism - Kul Tiras - Siren's Pollen - SCS",,0,8,0,0,0
+755,"8.0 Professions - Gathering - Herbalism - Kul Tiras - Star Moss - SCS",,0,8,0,0,0
+756,"8.0 Professions - Gathering - Herbalism - Kul Tiras - Winter's Kiss - SCS",,0,8,0,0,0
+757,"8.0 Professions - Gathering - Herbalism - Zandalar - Riverbud - SCS",,0,8,0,0,0
+758,"8.0 Professions - Gathering - Herbalism - Zandalar - Sea Stalk - SCS",,0,8,0,0,0
+759,"8.0 Professions - Gathering - Herbalism - Zandalar - Siren's Pollen - SCS",,0,8,0,0,0
+760,"8.0 Professions - Gathering - Herbalism - Zandalar - Star Moss - SCS",,0,8,0,0,0
+761,"8.0 Professions - Gathering - Herbalism - Zandalar - Winter's Kiss - SCS",,0,8,0,0,0
+762,"8.0 Professions - Gathering - Mining - Zandalar - Monelite Deposit - SCS",,0,8,0,0,0
+763,"8.0 Professions - Gathering - Mining - Zandalar - Monelite Seam - SCS",,0,8,0,0,0
+764,"8.0 Professions - Gathering - Mining - Zandalar - Platinum Deposit - SCS",,0,8,0,0,0
+765,"8.0 Professions - Gathering - Mining - Zandalar - Storm Silver Deposit - SCS",,0,8,0,0,0
+766,"8.0 Professions - Gathering - Mining - Zandalar - Storm Silver Seam - SCS",,0,8,0,0,0
+767,"8.0 Professions - Gathering - Mining - Kul Tiras - Monelite Deposit - SCS",,0,8,0,0,0
+768,"8.0 Professions - Gathering - Mining - Kul Tiras - Monelite Seam - SCS",,0,8,0,0,0
+769,"8.0 Professions - Gathering - Mining - Kul Tiras - Platinum Deposit - SCS",,0,8,0,0,0
+770,"8.0 Professions - Gathering - Mining - Kul Tiras - Storm Silver Deposit - SCS",,0,8,0,0,0
+771,"8.0 Professions - Gathering - Mining - Kul Tiras - Storm Silver Seam - SCS",,0,8,0,0,0
+772,"8.0 Professions - Gathering - Skinnin - Kul Tiras - Bone - SCS",,0,8,0,0,0
+774,"8.0 Professions - Gathering - Skinnin - Kul Tiras - Scale - SCS",,0,8,0,0,0
+775,"8.0 Professions - Gathering - Skinnin - Zandalar - Bone - SCS",,0,8,0,0,0
+776,"8.0 Professions - Gathering - Skinnin - Zandalar - Leather - SCS",,0,8,0,0,0
+777,"8.0 Professions - Gathering - Skinnin - Zandalar - Scale - SCS",,0,8,0,0,0
+779,"Zandalar pour toujours !",,0,8,0,0,0
+780,"Alliés de la Horde : Orcs mag’har",,0,8,0,0,0
+781,"Alliés de l’Alliance : Nains sombrefer",,0,8,0,0,0
+782,"Récompenses de conquête",,0,15,0,0,0
+787,"Monture de classe : chasseur de démons",,0,8,0,0,0
+788,"Monture de classe : chaman",,0,8,0,0,0
+789,"Monture de classe : prêtre",,0,8,0,0,0
+790,"Monture de classe : druide",,0,8,0,0,0
+791,"Monture de classe : chasseur",,0,8,0,0,0
+792,"Monture de classe : voleur",,0,8,0,0,0
+793,"Choix de zone - Zandalar",,0,8,0,0,0
+794,"La défense de Fort Daelin",,0,8,0,144564,0
+795,"Porte de Sang",,0,8,0,0,0
+796,"Alliés de la Horde : Vulpérins",,0,8,0,0,0
+797,"Au plus noir de la nuit",,0,8,0,0,0
+802,"Honneur perdu","Découvrez le sort de Saurcroc après la bataille de Lordaeron.",0,8,0,0,0
+803,"Une voix dans les ténèbres",,0,8,0,0,0
+804,"Armure ancestrale des Nains",,0,8,0,0,0
+805,"Le Chasseur des ombres",,0,8,0,0,0
+810,"Singeries stratégiques","L’Alliance prépare son assaut contre les Zandalari en enrôlant des ingénieurs gnomes et un courageux gorille.",0,8,54206,0,0
+811,"Armure ancestrale des Elfes de sang",,0,8,0,0,0
+815,"Monture cotée",,0,8,0,0,0
+838,"L’assaut de Norwington","L’Alliance et les Kultirassiens ont entreposé leurs armes à azérite dans le domaine Norwington. Il suffirait de s’en emparer pour inverser le cours de la guerre.",0,8,53981,0,0
+839,"Les aventures de M.E.Gallywix","Gallywix a besoin d’aide pour combattre l’Alliance avec le M.E.G.A., son mécanisme exterminateur.",0,8,54094,0,0
+841,"La fureur des Zandalari","L’Alliance se lance à l’assaut de Zandalar ! Ses troupes traversent Nazmir sous le couvert d’un mystérieux brouillard.",0,8,54282,0,0
+842,"Des chemins divergents","Le roi Rastakhan est mort, et la flotte zandalari en piteux état. Dame Sylvanas Coursevent semble avoir un plan pour sauver la Horde d’une cuisante défaite.",0,8,54165,0,0
+843,"Craignez la fille du vent salé","Récemment nommée amiral suprême de Kul Tiras, dame Jaina Portvaillant a besoin d’aide pour protéger sa terre natale menacée par la Horde.",0,8,53887,0,0
+845,"Brouillard de guerre","La flotte de Kul Tiras s’apprête à attaquer Zuldazar. Pour s’assurer la victoire, l’Alliance doit faire diversion en Nazmir et détourner l’attention des armées de la Horde et des Zandalari.",0,8,54485,0,0
+847,"Le prix de la victoire","L’Alliance a décimé la flotte zandalari et tué le roi Rastakhan, mais cette victoire lui a coûté très cher.",0,8,54183,0,0
+848,"Évasion de Tol Dagor","Sylvanas Coursevent entend organiser l’évasion de Priscilla Corsandre, retenue captive à Tol Dagor. Elle pense que la prisonnière détient des informations indispensables au bon déroulement de ses plans. Il y a aussi des ressources à la clé.",0,8,54179,0,0
+849,"Le coup du trésor","La Horde a dérobé le sceptre abyssal, un artéfact capable d’anéantir la flotte de Kul Tiras. L’Alliance doit à tout prix s’en emparer, sans quoi l’assaut contre Zuldazar est voué à l’échec.",0,8,54510,0,0
+851,"Creuset des Tempêtes",,0,8,0,0,0
+858,"Armure ancestrale des Gnomes",,0,8,0,0,0
+860,"Armure ancestrale des Taurens",,0,8,0,0,0
+862,"On ne chasse jamais seul",,0,8,0,0,0
+863,"Francesco Test Quest Line",,0,8,0,0,0
+868,"Outils de travail : la sup3r clé",,0,8,0,0,0
+870,"8.1.5 War Campaign - Horde - Chapter 01 - TSH",,0,8,0,0,0
+873,"Preuves de loyauté","Baine Sabot-de-Sang refuse que Derek Portvaillant soit utilisé comme une arme contre l’Alliance et demande votre aide pour le libérer.",0,8,54999,0,0
+880,"La résolution de l’orateur",,0,8,0,0,0
+881,"Sombres conséquences","Sylvanas organise un sommet de la Horde au camp Croc-de-Guerre, et vous avez pour mission de sécuriser la région avant son arrivée.",0,8,55051,0,0
+884,"Souvenirs des forestiers-sombres",,0,8,0,0,0
+886,"Le piège d’Azshara",,0,8,0,0,0
+887,"Joaillerie 8.1.5 - Alliance",,0,8,0,0,0
+888,"Joaillerie 8.1.5 - Horde",,0,8,0,0,0
+889,"Joaillerie 8.1.5 - Sanctuaire de la Mer",,0,8,0,0,0
+890,"Joaillerie 8.1.5 - Sanctuaire du Brunant",,0,8,0,0,0
+892,"Joaillerie 8.1.5 - Sanctuaire des Sables",,0,8,0,0,0
+893,"Joaillerie 8.1.5 - Sanctuaire de la Nature",,0,8,0,0,0
+894,"Joaillerie 8.1.5 - Sanctuaire des Tempêtes",,0,8,0,0,0
+895,"Joaillerie 8.1.5 - Sanctuaire de l’Aube",,0,8,0,0,0
+896,"Forge 8.1.5 - Alliance",,0,8,0,0,0
+897,"Forge 8.1.5 - Horde",,0,8,0,0,0
+898,"Forge 8.1.5 - Alliance / Horde",,0,8,0,0,0
+899,"Alchimie 8.1.5 - Alliance",,0,8,0,0,0
+900,"Alchimie 8.1.5 - Horde",,0,8,0,0,0
+901,"Calligraphie 8.1.5 - Alliance",,0,8,0,0,0
+902,"Calligraphie 8.1.5 - Horde",,0,8,0,0,0
+903,"Calligraphie 8.1.5 - Alliance / Horde",,0,8,0,0,0
+904,"Couture 8.1.5 - Alliance",,0,8,0,0,0
+905,"Couture 8.1.5 - Horde",,0,8,0,0,0
+906,"Couture 8.1.5 - Alliance / Horde",,0,8,0,0,0
+907,"8.1.5 Leatherworking - Alliance",,0,8,0,0,0
+908,"8.1.5 Leatherworking - Horde",,0,8,0,0,0
+909,"8.1.5 Enchanting - Alliance",,0,8,0,0,0
+910,"8.1.5 Enchanting - Horde",,0,8,0,0,0
+911,"8.1.5 Enchanting - Alliance/Horde",,0,8,0,0,0
+912,"Un rêve devenu réalité",,0,8,0,0,0
+916,"Alliés de l’Alliance : Kultirassiens",,0,8,0,0,0
+919,"Alliés de la Horde : Zandalari",,0,8,0,0,0
+920,"8.2 Heart - HoA Progression - Level I",,0,8,0,0,0
+921,"Le frère perdu","Alors qu’il lui reste quelques problèmes à résoudre au sujet de dame Corsandre, Jaina Portvaillant reçoit un message inattendu de Baine Sabot-de-Sang.",0,8,55045,0,0
+922,"La tempête menace","L’activité grandissante de la Horde dans la vallée Chantorage semble indiquer qu’un évènement important y aura bientôt lieu. Des espions de l’Alliance ont été envoyés découvrir la nature de cette nouvelle menace.",0,8,55090,0,0
+923,"Renforcement du Cœur",,0,8,0,0,0
+924,"Pêche mécagonienne",,0,8,0,0,0
+925,"Fabrication d’une monture",,0,8,0,0,0
+926,"L’expédition disparue",,0,8,0,0,0
+929,"Travail du cuir 8.1.5 - Alliance - Contenu classique",,0,8,0,0,0
+930,"Travail du cuir 8.1.5 - Alliance - Contenu de Legion",,0,8,0,0,0
+931,"Travail du cuir 8.1.5 - Horde - Contenu classique",,0,8,0,0,0
+932,"Travail du cuir 8.1.5 - Horde - Contenu de Legion",,0,8,0,0,0
+933,"8.2 Heart - Blue Gem",,0,8,0,0,0
+934,"8.2 Heart - HoA Progression - Level II",,0,8,0,0,0
+935,"L’art d’élever un navrecorne",,0,8,0,0,0
+938,"Marée changeante",,0,8,0,0,0
+939,"Les profondeurs de Nazjatar",,0,8,0,0,0
+940,"Expédition à Mécagone",,0,8,0,0,0
+942,"Les secrets des flots",,0,8,0,0,0
+944,"Pacte d’amitié",,0,8,0,0,0
+945,"Rédemption sans ailes",,0,8,0,0,0
+947,"Sur les traces du prince noir",,0,8,0,0,0
+948,"Kelya Tombelune",,0,8,0,0,0
+949,"Bienvenue à Nazjatar",,0,8,0,0,0
+950,"La forge des Origines",,0,8,0,0,0
+951,"Des alliés dans les ombres",,0,8,0,0,0
+952,"Améliorations pour tous",,0,8,0,0,0
+953,"L’énergie de Mécarouille",,0,8,0,0,0
+954,"Bricoleur de la casse",,0,8,0,0,0
+955,"8.2 Professions - Tier Gear Spell Focus - (A)",,0,8,0,0,0
+956,"8.2 Professions - Tier Gear Spell Focus - (H)",,0,8,0,0,0
+957,"Armure ancestrale des Worgens",,0,8,0,0,0
+958,"À l’ombre d’ailes cramoisies",,0,8,0,0,0
+959,"Les expériences des Chargéclair",,0,8,0,0,0
+960,"Projets de construction",,0,8,0,0,0
+961,"Un soupçon de bleu",,0,8,0,0,0
+962,"La visite de Mylune",,0,8,0,0,0
+963,"La visite de Moxie",,0,8,0,0,0
+964,"La visite de la Ligue des explorateurs",,0,8,0,0,0
+965,"La visite de B.O.U.M.",,0,8,0,0,0
+966,"La visite des Routiers de Razak",,0,8,0,0,0
+967,"La visite de Walton Frénécrou",,0,8,0,0,0
+968,"La visite de Chromie",,0,8,0,0,0
+969,"La visite de Penny Fourbidubas",,0,8,0,0,0
+970,"La visite du capitaine de l’effroi DeMeza",,0,8,0,0,0
+971,"La visite de l’archiviste Mégaoctet",,0,8,0,0,0
+972,"Sursis à l’exécution","Dès qu’il a appris que Baine Sabot-de-Sang allait être exécuté, le roi Anduin Wrynn vous a demandé de rejoindre une équipe pour pénétrer dans Orgrimmar et lui sauver la vie.",0,8,0,0,0
+973,"Sursis à l’exécution","Dès qu’il a appris que Baine Sabot-de-Sang allait être exécuté, Lor’themar vous a demandé de rejoindre une équipe pour pénétrer dans Orgrimmar et lui sauver la vie, au mépris des ordres du chef de guerre.",0,8,0,0,0
+974,"La visite des Tortollans",,0,8,0,0,0
+976,"8.2 Heart - HoA Progression - Level III",,0,8,0,0,0
+977,"8.3 Heart - HoA Progression - Level IV",,0,8,0,0,0
+978,"Apôtre des apis",,0,8,0,0,0
+979,"La visite d’Orguignard",,0,8,0,0,0
+981,"La visite de Jepetto Mizanjoie",,0,8,0,0,0
+983,"Le moteur de Nalak’sha",,0,8,0,0,0
+984,"Essence des marcheurs du temps",,0,8,0,0,0
+985,"Bienvenue en Revendreth",,0,8,0,0,0
+992,"Des Mogu à nos portes",,0,8,0,0,0
+994,"Le Maître",,0,8,0,0,0
+995,L’Accusatrice,,0,8,0,0,0
+996,"La chasse d’abnégation",,0,8,0,0,0
+997,"Armure ancestrale des Gobelins",,0,8,0,0,0
+998,"Le duc fou",,0,8,0,0,0
+1000,"Alliés de l’Alliance : Mécagnomes",,0,8,0,0,0
+1001,"Appel de l’éternité",,0,8,0,0,0
+1002,"Bienvenue en Sylvarden",,0,8,0,0,0
+1003,"Briser la spirale","La Horde vit une période difficile. Face à l’ascension de N’Zoth, le chef de guerre Sylvanas Coursevent fait appel à tous ceux qui adhèrent à sa vision de la Horde tandis que le haut seigneur Saurcroc fait de même de son côté.",0,8,0,0,0
+1004,"Briser la spirale","Face à l’ascension de N’Zoth, le roi Wrynn vous demande de mettre de côté vos différends avec la Horde pour le bien d’Azeroth, et de combattre aux côtés du haut seigneur Saurcroc contre Sylvanas Coursevent.",0,8,0,0,0
+1005,"Prince Rénathal",,0,8,0,0,0
+1006,"Au secours des Stipes",,0,8,0,0,0
+1008,"Aider Tirna Vaal",,0,8,0,0,0
+1009,"La menace mantide",,0,8,0,0,0
+1010,"Introduction du domaine de congrégation",,0,8,0,0,0
+1011,"Le vallon aux Esprits",,0,8,0,0,0
+1012,"Dans les ténèbres",,0,8,0,0,0
+1014,"Parmi les Kyrians",,0,8,0,0,0
+1015,"8.3 Pet Dungeon",,0,8,0,0,0
+1016,"Offensive aqir",,0,8,0,0,0
+1017,"Face au vice",,0,8,0,0,0
+1018,Domination,,0,8,0,0,0
+1024,Avarice,"La Conservatrice, moissonneuse de l’avarice et dame de la province des catacombes",0,8,0,0,0
+1025,"L’Arbre abattu",,0,8,0,0,0
+1026,"Le prince couronné",,0,8,0,0,0
+1027,"Les visions de la Rêveuse",,0,8,0,0,0
+1028,"Murmures dans les ténèbres",,0,8,0,0,0
+1029,"Le mystère des Amathet",,0,8,0,0,0
+1030,"Le retour du prince noir",,0,8,0,0,0
+1031,"8.3 Professions - Tier Gear Spell Focus - (A)",,0,8,0,0,0
+1032,"8.3 Professions - Tier Gear Spell Focus - (H)",,0,8,0,0,0
+1033,"Le réveil de la Rêveuse",,0,8,0,0,0
+1035,"Le pouvoir grandissant de la mort",,0,8,0,0,0
+1036,"Pour qui sonne le bourdon",,0,8,0,0,0
+1038,"Le maître des mensonges",,0,8,0,0,0
+1039,Désir,"La comtesse, moissonneuse du désir et dame de la province du château",0,8,0,0,0
+1040,"Le réseau des miroirs",,0,8,0,0,0
+1041,Envie,"Le grand régisseur, moissonneur de l’envie, seigneur de la province du village",0,8,0,0,0
+1055,"Le Creuset de l’aspirant",,0,8,0,0,0
+1056,"Temple de la Pureté",,0,8,0,0,0
+1057,"Champion de la Souffrance",,0,8,0,0,0
+1058,"Maison des Élus",,0,8,0,0,0
+1059,"Matrone des espions",,0,8,0,0,0
+1060,"Maison des Assemblages",,0,8,0,0,0
+1061,"Maison de la Peste",,0,8,0,0,0
+1062,"Rituel des damnés",,0,8,0,0,0
+1063,"Le trône vide",,0,8,0,0,0
+1064,"Fille de la guerrière de la Nuit",,0,8,0,0,0
+1065,Tombe-Vice,"Tombe-Vice, intro du domaine de congrégation des Venthyrs",0,8,0,0,0
+1066,"Le temple du Courage",,0,8,0,0,0
+1068,"Par la volonté de l’Archonte",,0,8,0,0,0
+1069,"La cour des Moissonneurs",,0,8,0,0,0
+1071,"Horripilantes Harpies",,0,8,0,0,0
+1072,"Ce qui rôde en dessous",,0,8,0,0,0
+1073,"Apprentissage classique",,0,8,0,0,0
+1083,"Vers Cognenuit",,0,8,0,0,0
+1087,"Fidèle au Primat",,0,8,0,0,0
+1088,"La maison des Yeux",,0,8,0,0,0
+1089,"Âmes en sursis",,0,8,0,0,0
+1090,"L’épreuve de l’ascension",,0,8,0,0,0
+1091,"Phaïstos, genèse des éons",,0,8,0,0,0
+1092,"Le sceau de Contrition",,0,8,0,0,0
+1093,"Un réceptacle de Sylvarden",,0,8,0,0,0
+1094,"Le piège se referme",,0,8,0,0,0
+1096,"Une juste vindicte",,0,8,0,0,0
+1098,"Pour la reine et le bosquet",,0,8,0,0,0
+1099,"La malédiction de la guerrière de la Nuit",,0,8,0,0,0
+1100,"Le chasseur cornu",,0,8,0,0,0
+1101,"Le Boss",,0,8,0,0,0
+1102,"Pacte pour un Loa",,0,8,0,0,0
+1103,"De Drust et de cendres",,0,8,0,0,0
+1104,Drustruction,,0,8,0,0,0
+1108,"Par-delà le ciel brisé","Suite de quêtes de Shadowlands (jour 1)",0,0,0,0,0
+1109,"Chasse aux souvenirs",,0,8,0,0,0
+1112,"Maison des Rituels",,0,8,0,0,0
+1113,"La demi-liche",,0,8,0,0,0
+1114,"Une liche voleuse",,0,8,0,0,0
+1115,"La maison des Rituels",,0,8,0,0,0
+1116,"Les espauliers du Primat",,0,8,0,0,0
+1117,"Requêtes particulières de Balmedar",,0,8,0,0,0
+1118,"Assaut de la maison des Rituels",,0,8,0,0,0
+1119,"Devoir de mémoire",,0,8,0,0,0
+1120,"Une aube dorée",,0,8,0,0,0
+1121,"Les salaires du vice",,0,8,0,0,0
+1123,"Retour dans l’Antre",,0,8,0,0,0
+1125,"Bosquet Déclinant",,0,8,0,0,0
+1126,"Hauts de Tombe-Lueur",,0,8,0,0,0
+1127,"Ainsi va la voie",,0,8,0,0,0
+1128,"Un sort incertain",,0,8,0,0,0
+1130,"Retour du Fléau",,0,8,0,0,0
+1131,"9.0 Bastion - World Quests (For Broadcast Text Linkage) - GJC",,0,8,0,0,0
+1132,"Voie de l’Ascension",,0,8,0,0,0
+1133,"Des nouvelles de la guerre",,0,8,0,0,0
+1134,"Vol à la nécropole",,0,8,0,0,0
+1135,"Arrivée en Ombreterre",,0,8,0,0,0
+1136,Tourment,,0,8,0,0,0
+1137,"Choix de la congrégation",,0,8,0,0,0
+1138,"Contemplation des ténèbres",,0,8,0,0,0
+1139,"Le jardin d’hiver de la reine",,0,8,0,0,0
+1140,"Une vision fatidique",,0,8,0,0,0
+1141,"De sales boulots",,0,8,0,86994,0
+1142,"La dette de la duelliste",,0,8,0,86994,0
+1143,"Le marais des Affres",,0,8,0,86994,0
+1144,"L’expiation ultime",,0,8,0,86994,0
+1145,"Les contributions de Sombrehavre",,0,8,0,86994,0
+1146,"Le concepteur de miroirs du Maître",,0,8,0,86994,0
+1147,"Révélations de la Lumière",,0,8,0,86994,0
+1148,"En souvenir d’Agthia",,0,8,0,86994,0
+1149,"La lance de Kalliope",,0,8,0,86994,0
+1150,"Troupe ou unité",,0,8,0,86994,0
+1151,"Au service d’autrui",,0,8,0,86994,0
+1152,"AVIS DE RECHERCHE : Sombraile",,0,8,0,86994,0
+1153,"AVIS DE RECHERCHE : Goinfre-Bec",,0,8,0,86994,0
+1154,"AVIS DE RECHERCHE : sentinelle altérée",,0,8,0,86994,0
+1155,"À la rescousse du Bastion",,0,8,0,0,0
+1156,"Théâtre de la Souffrance",,0,8,0,86994,0
+1157,"Protection archivistique",,0,8,0,86994,0
+1158,"Brassage de monstruosités",,0,8,0,86994,0
+1159,"Labeur dans le désert",,0,8,0,86994,0
+1160,"Le soutien à Maldraxxus",,0,8,0,0,0
+1161,"Quand un gorm dévore un dieu",,0,8,0,86994,0
+1162,"Règlement de compte chez les gormelins",,0,8,0,86994,0
+1163,"Spriggans farceurs",,0,8,0,86994,0
+1164,"Une pierre inquiétante",,0,8,0,86994,0
+1165,"Plan pernicieux",,0,8,0,86994,0
+1167,"À court de fournitures",,0,8,0,86994,0
+1168,"Au secours de Sylvarden",,0,8,0,0,0
+1169,"Théâtre de la Souffrance : aide requise",,0,8,0,86994,0
+1170,"AVIS DE RECHERCHE : clé des Yeux",,0,8,0,5703,0
+1171,"AVIS DE RECHERCHE : expert Vix",,0,8,0,86994,0
+1172,"Le renforcement de Revendreth",,0,8,0,0,0
+1174,"Bond temporel",,0,8,0,0,0
+1175,"Aider l’Ombreterre",,0,8,0,87734,0
+1176,"Animation à animatière",,0,8,0,86994,0
+1177,"Le pouvoir des mots",,0,8,0,86994,0
+1178,"Chasse aux trophées",,0,8,0,86994,0
+1180,"AVIS DE RECHERCHE : Fléau blafard",,0,8,0,86994,0
+1181,"AVIS DE RECHERCHE : invocateur Marcélis",,0,8,0,86994,0
+1182,"AVIS DE RECHERCHE : massacreur Kristof",,0,8,0,86994,0
+1183,"AVIS DE RECHERCHE : seigneur Darion",,0,8,0,86994,0
+1184,"AVIS DE RECHERCHE : duc Anton",,0,8,0,86994,0
+1185,"Le marché Nocturne",,0,8,0,86994,0
+1186,"Une introspection inspirée",,0,8,0,86994,0
+1187,"Sillage nécrotique : Un parangon en détresse",,0,8,0,86994,0
+1188,"Tirna Scithe : un avertissement silencieux",,0,8,0,86994,0
+1189,"Le sort d’Abel",,0,8,0,86994,0
+1190,"Démantèlement de l’inquisition",,0,8,0,86994,0
+1191,"AVIS DE RECHERCHE : concrétion de fatalité",,0,8,0,86994,0
+1192,"Régulation de la faune",,0,8,0,86994,0
+1193,"La cloche du souvenir",,0,8,0,86994,0
+1194,"Bassins de la Tranquillité",,0,8,0,86994,0
+1195,"Lectures recommandées",,0,8,0,86994,0
+1196,"Cour des Braises",,0,8,0,86994,0
+1197,"Choosing Your Purpose (DNT)",,0,8,0,0,0
+1199,"Île de Haut-Soleil",,0,8,0,0,0
+1200,"Nouvelles règles",,0,8,0,0,0
+1206,"Réseau de transport",,0,8,0,0,0
+1207,Aventures,,0,8,0,0,0
+1208,"Conducteur d’anima",,0,8,0,0,0
+1209,"La voie de l’Ascension",,0,8,0,0,0
+1211,"Combattant de Tombe-Vice",,0,8,0,0,0
+1212,"Combattant des nécro-seigneurs",,0,8,0,0,0
+1213,"Combattant des Kyrians",,0,8,0,0,0
+1214,"Combattant des Faë nocturnes",,0,8,0,0,0
+1216,"Chevaliers de sang",,0,8,0,0,0
+1217,"Tour de farce",,0,8,0,0,0
+1218,"Une nouvelle voie",,0,8,0,0,0
+1219,"La bataille de Sylvarden",,0,8,0,0,0
+1220,"Les hôtes invisibles","Seigneurs de l’effroi contre Venthyrs",0,8,0,0,0
+1221,"Le pouvoir de la nuit",,0,8,0,0,0
+1222,"Le dernier cachet",,0,8,0,0,0
+1223,"Le concepteur de miroirs du Maître",,0,8,0,0,0
+1224,"Une armée d’os et d’acier",,0,8,0,0,0
+1225,Sans-Entraves,,0,8,0,0,0
+1226,Comté-du-Nord,,0,8,0,0,0
+1227,"Vallée des Épreuves",,0,8,0,0,0
+1228,"Ennemis anonymes",,0,8,0,0,0
+1234,Trompe-l’œil,,0,8,0,0,0
+1235,"Tazavesh : le marché dissimulé",,0,8,0,0,0
+1236,"Les archivistes de Korthia",,0,8,0,0,0
+1237,Rattrapage,,0,8,0,5703,0
+1238,L’Antre,,0,8,0,5703,0
+1242,Tourment,,0,8,0,5703,0
+1246,"Intro de la mise à jour",,0,8,0,5703,0
+1247,"Campagne de la mise à jour",,0,8,0,5703,0
+1248,"Un avenir incertain",,0,8,0,0,0
+1250,"Compréhension mutuelle",,0,8,0,0,0
+1251,"Fournitures pour mascottes volées",,0,8,0,0,0
+1252,"Le médaillon de la colère","Le médaillon de la colère",0,8,0,0,0
+1254,"Combattant des Nécro-seigneurs",,0,8,0,0,0
+1258,"Couronne des volontés",,0,8,0,0,0
+1259,"La boîte aux mille tours",,0,8,0,0,0
+1260,"Nouveau départ",,0,8,0,0,0
+1261,"Le couvoir Martial",,0,24,0,0,0
+1262,"Tracer une nouvelle voie",,0,8,0,0,0
+1264,"Un moyen pour une fin",,0,8,0,0,0
+1265,"Saut dans l’inconnu",,0,8,0,0,0
+1266,"La bataille continue",,0,8,0,0,0
+1267,"Intro de l’Antre",,0,8,0,5703,0
+1268,"Observation de la victoire",,0,8,0,0,0
+1269,"Traversée de Tourment",,0,8,0,0,0
+1270,"L’ancien territoire des Weyrns",,0,24,0,0,0
+1271,"Les Écailles d’ébène",,0,24,0,0,0
+1272,"Les Caducées",,0,24,0,0,0
+1274,"Caveau Givre-Pierre",,0,24,0,0,0
+1275,"Courroux de la Mange-tempêtes",,0,24,0,0,0
+1276,"Les gardes d’obsidienne",,0,24,0,0,0
+1277,"De Jiro à héros",,0,8,0,0,0
+1284,"Épilogue : le jugement",,0,8,0,0,0
+1285,"Le dernier chant",,0,8,0,0,0
+1286,"Le don de la reine",,0,8,0,0,0
+1287,"Intro de la mise à jour",,0,8,0,0,0
+1288,"Cryptogrammes des Fondateurs",,0,8,0,0,0
+1289,"L’expédition du Dracaret","Suite de quêtes du jour 1 aux îles aux Dragons",123544,24,0,0,0
+1290,"Qui sème le vent…",,0,8,0,0,0
+1291,"Cartel est pris qui croyait prendre",,0,8,0,0,0
+1293,"Un nouvel architecte",,0,8,0,0,0
+1294,"Retour à Lordaeron",,0,8,0,0,0
+1296,"Problèmes de petite mascotte",,0,8,0,0,0
+1297,"La grâce des eaux",,0,8,0,0,0
+1299,"Dragons en détresse",,0,24,0,0,0
+1300,"La défense de la vie",,0,24,0,0,0
+1301,"Le stratagème d’Irion",,0,24,0,0,0
+1302,"Un sens retrouvé",,0,24,0,0,0
+1303,"Incursion dans les plaines",,0,24,0,0,0
+1304,Maruukaï,,0,24,0,0,0
+1305,"Bénédiction d’Ohn’ahra",,0,24,0,0,0
+1306,"Liens renouvelés",,0,24,0,0,0
+1308,"Le jardin des Secrets",,0,24,0,112734,0
+1309,"La Rêveuse",,0,24,0,112734,0
+1310,"Valdrakken, cité des Dragons",,0,24,0,0,0
+1311,"Les Serres-Noires",,0,24,0,0,0
+1314,"Dans les archives",,0,24,0,0,0
+1315,Vakthros,,0,24,0,0,0
+1316,"Racines putréfiées",,0,24,0,0,0
+1317,"Roharts en détresse",,0,24,0,0,0
+1323,"Aventures temporelles",,0,24,0,0,0
+1324,"Gestion du temps",,0,24,0,0,0
+1325,"Le dessein argenté",,0,24,0,112740,0
+1331,"Un mystère scellé","Renom auprès de l’expédition du Dracaret – Chapitre 1",0,24,0,112732,0
+1333,"La pierre de vœu originelle",,0,8,0,0,0
+1358,"Présentation du vol à dos de Dragon",,0,0,0,0,0
+1359,[DEPRECATED],,0,8,0,0,0
+1362,"Le devoir d’un chef",,0,24,0,112733,0
+1363,"Portails d’accès antiques","Réseau de transport",0,0,0,0,0
+1364,Rattrapage,,0,0,0,5703,0
+1366,"Sauvagerie innée",,0,0,0,0,0
+1367,"Émissaire des îles aux Dragons",,0,24,0,0,0
+1368,"Étincelle d’ingéniosité",,0,8,0,0,0
+1370,"Deuxième défi de Tyr",,0,0,0,0,0
+1371,"Troisième défi de Tyr",,0,0,0,0,0
+1372,"Quatrième défi de Tyr",,0,0,0,0,0
+1373,"Libération d’ingéniosité",,0,0,0,0,0
+1374,"Dans les salles des Titans","Renom auprès de l’expédition du Dracaret – Chapitre 2",0,24,0,112732,0
+1375,"Quête de métier",,0,0,0,0,0
+1376,"Ignorer la citadelle d’Obsidienne",,0,0,0,0,0
+1377,"Trépas de Tyr",,0,24,0,112740,0
+1378,Adamanthia,,0,8,0,0,0
+1379,"Armure ancestrale des Humains",,0,8,0,0,0
+1380,"Renom auprès de l’expédition du Dracaret",,0,0,0,0,0
+1381,"Renom auprès des Centaures maruuks",,0,0,0,0,0
+1382,"Renom auprès des Roharts iskaariens",,0,0,0,0,0
+1383,"Renom auprès du concordat de Valdrakken",,0,0,0,0,0
+1384,"Dans les salles des Titans","Renom de l’expédition du Dracaret – Chapitre 2",0,0,0,0,0
+1385,"Le devoir d’un chef",,0,0,0,0,0
+1386,"Un mystère scellé","Renom de l’expédition du Dracaret – Chapitre 1",0,0,0,0,0
+1387,"Le jardin des Secrets",,0,0,0,0,0
+1388,"La Rêveuse",,0,0,0,0,0
+1389,"Le dessein argenté",,0,0,0,0,0
+1390,"L’étincelle d’ingéniosité",,0,0,0,0,0
+1391,"Armure ancestrale des Réprouvés",,0,8,0,0,0
+1392,Excavation,,0,24,0,0,0
+1393,"Héritage fracturé",,0,24,0,0,0
+1394,"Le vieux marché",,0,24,0,0,0
+1395,"Péché hérité",,0,24,0,0,0
+1396,"Confrontation inéluctable",,0,24,0,0,0
+1397,"Une flamme… éteinte",,0,24,0,0,0
+1398,"L’ossuaire Voilé",,0,24,0,0,0
+1399,"Chapitre 2A : La forêt du Chant de cristal",,0,24,0,112736,0
+1400,"Chapitre 2B : Theramore",,0,24,0,112736,0
+1401,"Chapitre 3A : Baie-du-Butin",,0,24,0,112736,0
+1402,"Chapitre 3B : La forêt de Jade",,0,24,0,112736,0
+1403,"Chapitre 3C : Berceau-de-l’Hiver",,0,24,0,112736,0
+1404,Réunion,,0,24,0,112736,0
+1405,"10.0 Pre-Patch [DNT]",,0,0,0,0,0
+1406,"10.0 Faction Swap Protection [DNT]",,0,0,0,0,0
+1407,"De vieilles rancœurs",,0,0,0,0,0
+1408,"Tablette d’évocation",,0,0,0,5703,0
+1409,"Artéfacts draconiques",,0,0,0,5703,0
+1410,"Jetons de bénédiction",,0,0,0,0,0
+1411,"Poisson merveilleux",,0,0,0,5703,0
+1412,"Écrits mystérieux",,0,0,0,5703,0
+1413,"Un couvoir divisé",,0,24,0,0,0
+1416,"Évènement bonus : quêtes des fêtes",,0,8,0,0,0
+1418,"La Fureur de l’orage",,0,0,0,5703,0
+5348,"Le Repos de Tarecgosa",,0,0,0,0,0
+5349,"Campagne du Dragon bleu",,0,0,0,0,0
+5352,"Nasz’uro, l’héritage délié",,0,0,0,0,0
+5353,"Les Dragons et l’expédition du Dracaret","Un groupe de l’expédition du Dracaret a été attaqué. Aidez-le ainsi que deux Dragons qui se sont arrêtés pour l’assister.",0,0,0,0,0
+5354,"Retour dans les confins – ignorer la suite de quêtes (pas une vraie suite de quêtes, permet simplement de passer à la suite)",,0,0,0,0,0
+5355,"Travée d’Azur, chapitre 1",,0,0,0,0,0
+5356,"Un couvoir divisé – ignorer la suite de quêtes (pas une vraie suite de quêtes, permet simplement de passer à la suite)",,0,0,0,0,0
+5357,"Armure ancestrale des Orcs",,0,8,0,0,0
+5358,"11.0 Delves - AI Companion - Season 1",,0,8,0,0,0
+5359,"Caveaux de Zskera",,0,0,0,0,0
+5360,"10.1 Upgrade System Tutorial",,0,0,0,0,0
+5366,"L'expédition disparue",,110289,8,0,0,0
+5367,"Un rituel des ténèbres",,110288,8,0,0,0
+5368,"Résurgence rebelle",,0,8,0,112738,0
+5369,"L'expédition disparue",,110301,8,0,0,0
+5370,"Un rituel des ténèbres",,110302,8,0,0,0
+5371,"Secrets de la vallée Chantorage",,0,8,0,144564,0
+5372,"Problèmes dans la rade de Tiragarde","Nouer un partenariat avec la nation insulaire de Kul Tiras nous permettrait de disposer de sa flotte légendaire… et de prendre un avantage militaire sur la Horde.",0,8,0,0,0
+5373,"Ténèbres de Drustvar",,0,8,0,0,0
+5376,"Bienvenue à Mécagone",,0,8,0,0,0
+5377,"Visions de N’Zoth",,0,8,0,0,0
+5378,Ancrage,"Notre partenariat avec Kul Tiras évolue dans la bonne direction. De son côté, la Horde développe son propre partenariat avec les Zandalari et leur immense armée. Nous ne pouvons la laisser faire.",0,8,0,0,0
+5381,"La coalition des flammes",,0,24,0,0,0
+5382,"Briser la spirale","Face à l’ascension de N’Zoth, le roi Wrynn vous demande de mettre de côté vos différends avec la Horde pour le bien d’Azeroth, et de combattre aux côtés du haut seigneur Saurcroc contre Sylvanas Coursevent.",0,8,0,144564,0
+5383,"De mauvaises choses",,0,8,0,0,0
+5387,"Briser la spirale","La Horde vit une période difficile. Face à l’ascension de N’Zoth, le chef de guerre Sylvanas Coursevent fait appel à tous ceux qui adhèrent à sa vision de la Horde tandis que le haut seigneur Saurcroc fait de même de son côté.",110189,8,0,144564,0
+5388,Ancrage,,0,8,0,0,0
+5389,"Troubles à Zuldazar",,109925,8,0,0,0
+5390,"Perdus en Nazmir",,109924,8,0,0,0
+5391,"Dunes de Vol’dun",,0,8,0,0,0
+5394,"Pierres de Vol",,0,0,0,0,0
+5395,"Vallée des Frigères",,0,8,0,0,0
+5396,Sombrevallon,,0,8,0,0,0
+5397,"Étincelle de l’ombreflamme",,0,0,0,0,0
+5398,Gnomeregan,,0,8,0,0,0
+5399,"Armure ancestrale des Elfes de la nuit",,0,8,0,0,0
+5400,Gorillesque,,0,8,0,0,0
+5401,"Le dernier de son espèce",,0,8,0,0,0
+5402,"Kraal des Bêtes de guerre",,0,8,0,0,0
+5403,"Extraction fossile",,0,8,0,0,0
+5404,"Val d’Ammen",,0,8,0,0,0
+5406,"Le Glas",,0,8,0,0,0
+5407,"Mesa de Nuage rouge",,0,8,0,0,0
+5408,"Aube de l’Infini",,0,0,0,0,0
+5409,"Nouvelles de la Perle-Maudite",,0,8,0,0,0
+5410,"La cité engloutie",,0,8,0,0,0
+5411,"Chasse avec Nesingwary",,0,8,0,0,0
+5413,"Un repas sanglant",,0,8,0,0,0
+5414,Bwonsamdi,,0,8,0,0,0
+5416,"L’offre de Zardax",,0,8,0,0,0
+5417,"Urok, la Terreur de la mangrove",,0,8,0,0,0
+5418,"Cuisiner avec les Sephraks",,0,8,0,0,0
+5419,"Voici les fosses",,0,8,0,0,0
+5420,"Problème du jeune crogg",,0,8,0,0,0
+5421,"But lucratif",,0,8,0,0,0
+5422,"Nourrir les affamés",,0,8,0,0,0
+5423,"Simagrées de Corsandre",,0,8,0,0,0
+5424,"Champion de l’arène",,0,8,0,0,0
+5425,"Cour de Zak’rajan",,0,8,0,0,0
+5426,"La Défense d’or",,0,8,0,0,0
+5427,"Port de Zem’lan",,0,8,0,0,0
+5428,"Forteresse sephrak",,0,8,0,0,0
+5429,"Courroux de Kimbul",,0,8,0,0,0
+5430,"Îles de l’Écho",,0,8,0,0,0
+5431,"Donjon Pierre-Grise",,0,8,0,0,0
+5432,"Plongée caverneuse",,0,8,0,0,0
+5433,"Retraite montagnarde",,0,8,0,0,0
+5434,"À moi",,0,8,0,0,0
+5435,"Une montagne de glace",,0,8,0,0,0
+5436,"Pagaille de taille",,0,8,0,0,0
+5437,"Un chant de sirène",,0,8,0,0,0
+5439,"Port Baille-Fonds",,0,8,0,0,0
+5440,"Port du Désosseur",,0,8,0,0,0
+5441,"Ruines de Drustvar",,0,8,0,0,0
+5442,Butte-du-Faucon,,0,8,0,0,0
+5443,"Grottes des Troggs",,0,8,0,0,0
+5444,"Chapelle de Drustvar",,0,8,0,0,0
+5445,"S’occuper de Corlain",,0,8,0,0,0
+5446,"Cabane de pêche",,0,8,0,0,0
+5447,"L’heure du thé",,0,8,0,0,0
+5448,"Rituels maccarbres",,0,8,0,0,0
+5449,"Crique du Contrebandier",,0,8,0,0,0
+5450,"Cache mortelle",,0,8,0,144564,0
+5451,"Pas les abeilles !",,0,8,0,144564,0
+5452,"Hameau du Meunier",,0,8,0,144564,0
+5453,"L’enclave écarlate",,0,8,0,0,0
+5454,"La 5e essence","Les évocateurs et évocatrices ont débloqué leur troisième spécialisation et, ce faisant, ont libéré une future alliée… ou ennemie.",0,8,0,0,0
+5455,"Reforger la Garde de Tyr",,0,24,0,0,0
+5456,"Entrer dans le Rêve",,0,24,0,0,0
+5458,"Les îles aux Dragons",,111460,8,0,0,0
+5459,"Les îles aux Dragons",,111463,8,0,0,0
+5460,"L’Œil d’Ysera",,0,24,0,0,0
+5461,"Campagne du Rêve d’émeraude",,0,8,0,0,0
+5462,"Fyr’alath, Pourfendeur de rêve",,0,8,0,0,0
+5464,Réconciliation,,0,0,0,0,0
+5465,"Un Rêve de nature et de flammes",,0,24,0,0,0
+5466,"Archives d’Azeroth : apprentissage",,0,0,0,5703,0
+5467,"Test réplique de campagne triviale",,0,8,0,0,0
+5468,"Archives d’Azeroth : sites de fouilles",,0,0,0,5703,0
+5469,"Archives d’Azeroth : sites de bidulodivination",,0,0,0,5703,0
+5470,"Archives d’Azeroth : site de recherche et conclusion",,0,0,0,5703,0
+5471,"Druides de la Flamme",,0,24,0,0,0
+5472,"La glace et le feu",,0,24,0,0,0
+5473,"Un nouveau commencement",,0,24,0,0,0
+5474,"Dragons marginaux",,0,0,0,0,0
+5475,"L’épreuve d’Azj-Kahet",,0,0,0,0,0
+5476,"Le retour de Tyr",,0,24,0,112740,0
+5477,"Espoir, empathie, patience",,0,0,0,0,0
+5478,"Camp de suffusion",,0,0,0,0,0
+5480,"Précommande 11.0",,0,0,0,0,0
+5482,Emportement,,0,8,0,113552,0
+5483,"Poigne de spores lumineuses symbiotiques",,0,0,0,0,0
+5484,"Vélin sophique concentré",,0,0,0,0,0
+5485,"Rune d’ombrelien",,0,0,0,0,0
+5487,"11.0 Delves - Fungarian 01 - (STM)",,0,8,0,0,0
+5488,"Forêt de Jade",,0,8,0,0,0
+5489,"Vallée des Quatre vents",,0,8,0,0,0
+5493,"Terres de l’Angoisse",,120393,8,0,0,0
+5497,"Opération Bouclier",,0,8,0,0,0
+5498,"Reforger la Garde de Tyr",,0,0,0,0,0
+5499,"Offensive Domination",,0,8,0,0,0
+5500,"Assaut des Saccage-Soleil",,0,8,0,0,0
+5501,"Offensive du Kirin Tor",,0,8,0,0,0
+5502,Embrasement,,0,8,0,0,0
+5503,"Le siège d’Orgrimmar",,0,8,0,0,0
+5504,"Armure ancestrale des Trolls sombrelances",,0,8,0,0,0
+5505,"10.2 Upgrade System Tutorial",,0,0,0,0,0
+5506,"Des plans dans les plans",,0,24,0,0,0
+5508,"Réconciliation de bronze",,0,0,0,0,0
+5509,Randonneraie,"Histoire locale pour la Randonneraie POI",0,72,0,0,0
+5510,"L’étincelle des rêves",,0,0,0,0,0
+5511,"La reconquête de Gilnéas","Aidez les Gilnéens à reprendre leur ville en chassant la Croisade écarlate !",0,8,0,0,0
+5512,"La Boscracine du problème",,0,72,0,0,0
+5513,"Visions d’Azeroth",,0,24,0,0,0
+5514,"Archives d’Azeroth : expéditions répétables","Container for all the WQs associated with Azerothian Archives in 10.2.5",0,0,0,0,0
+5515,"Bidulodivination : observatoire du Concordat","Ceci comprend les quêtes de bidulodivination à l’observatoire du Concordat.",0,0,0,0,0
+5516,"Bidulodivination : guet d’Igira","Ceci comprend les quêtes de bidulodivination au guet d’Igira.",0,0,0,0,0
+5517,"Bidulodivination : île du Crâne-de-Dragon","Ceci comprend les quêtes de bidulodivination de l’île du Crâne-de-Dragon.",0,0,0,0,0
+5519,"Chasse à la messagère",,121895,24,0,0,0
+5520,"Amitié dans l’obscurité",,0,24,0,0,0
+5521,"Libérer les victimes d’un piège",,0,24,0,0,0
+5522,"Amener la Lumière dans la Prétention de Velhan",,0,72,0,0,0
+5523,"Les liens qui nous rapprochent","Max level chapter1 for zone 1",0,24,0,0,0
+5524,"Sept soldats",,0,72,0,0,0
+5525,"Fissures terrestres",,0,24,0,0,0
+5526,"Espoir et solidarité",,0,24,0,0,0
+5527,"Un dilemme d’orphelin",,0,72,0,0,0
+5528,"Archives d’Azeroth",,0,0,0,0,0
+5529,"L’étoile directrice",,0,24,0,0,0
+5530,"Accumulation ombreuse",,0,24,0,0,0
+5531,"Les machines vont à la guerre","This Questline holds Chapter 3 (Zone 2) of the Max Level Campaign.",0,24,0,0,0
+5532,"Le ciel est la seule limite",,0,72,0,0,0
+5533,"À la bougie",,0,24,0,0,0
+5534,"De sombres révélations",,0,24,0,0,0
+5535,"Le monstre et la machine",,0,24,0,0,0
+5536,"Cours du temps : Mists of Pandaria",,117532,24,0,0,0
+5537,"10.2.6 Upgrade System Tutorial",,0,0,0,0,0
+5538,"La reconquête de Gilnéas","Aidez les Gilnéens et Gilnéennes à reprendre leur ville en chassant la Croisade écarlate !",0,8,0,0,0
+5539,"Point de rupture",,0,24,0,0,0
+5540,"Le premier coup",,0,24,0,0,0
+5541,"Marchander avec Mmarl",,0,72,0,144569,0
+5542,"Le repos, enfin",,0,72,0,0,0
+5543,"L’égout et les couleurs",,0,72,0,144569,0
+5544,"Des nouvelles d’en bas","This is the 2nd chapter of the max level campaign, in Zone 5.",0,24,0,0,0
+5545,"Le petit nid du pilier des horreurs",,0,72,0,0,0
+5546,"Présentation du vol dynamique",,139414,16,0,0,0
+5547,"Les péchés d’une sœur",,0,0,0,0,0
+5548,"Peter's Test Questline","Une suite de quêtes de base pour tester !",0,0,0,0,0
+5549,"Ordre du Serpent-nuage",,0,0,0,0,0
+5550,"Une lumière dans l’ombre",,0,24,0,0,0
+5551,"À contre-courant",,0,24,0,0,0
+5552,"L’ultime mage de Sainte-Chute",,0,72,0,0,0
+5556,"Quêtes journalières des Klaxxi",,0,0,0,0,0
+5558,"Agent du monde souterrain",,0,8,0,0,0
+5559,"Le second front","L’armée arathie crée un second front là où le zeppelin s’est empêtré dans les toiles d’araignée.",0,72,0,144569,0
+5560,"11.0 Gouffre – Systèmes",,0,8,0,0,0
+5561,"11.0 Upgrade System Tutorial",,0,16,0,0,0
+5562,"Toutes les bonnes choses…","Rejoignez Faerin Lothar et Monte Gazleu, et ensemble, empêchez les troupes de la reine d’envahir Sainte-Chute.",0,72,0,144569,0
+5563,"Heurter l’acier",,0,72,0,0,0
+5564,"Azj-Kahet – Expéditions/Répétables",,0,0,0,0,0
+5565,"Les Terrevers",,0,72,0,144569,0
+5566,"Travée d’Azur",,122650,24,0,0,0
+5567,"Héritage fracturé d’Anub’azal","Quêtes liées à la progression de notoriété auprès du général.",0,0,0,0,0
+5568,"Les rivages de l’Éveil",,122657,24,0,0,0
+5569,"Les plaines d’Ohn’ahra",,122661,24,0,0,0
+5570,Thaldraszus,,122662,24,0,0,0
+5571,"Confrérie dans le bois de Skolzgal",,0,0,0,0,0
+5572,"Émissaire de Khaz Algar",,0,8,0,152383,0
+5573,"Les Fils tranchés",,0,0,0,0,0
+5574,"Une séparation utile",,0,72,0,0,0
+5575,"Sainte-Chute – Expéditions/Répétables",,0,0,0,0,0
+5576,"Approche temporelle de Chromie dans Burning Crusade",,0,0,0,0,0
+5578,"Approche temporelle de Chromie dans Wrath of the Lich King",,0,0,0,0,0
+5580,"Approche temporelle de Chromie dans Cataclysm",,0,0,0,0,0
+5582,"Approche temporelle de Chromie dans Mists of Pandaria",,0,0,0,0,0
+5584,"Approche temporelle de Chromie dans Warlords of Draenor",,0,0,0,0,0
+5586,"Approche temporelle de Chromie dans Legion",,0,0,0,0,0
+5588,"Abîmes Retentissants – Expéditions/Répétables",,0,0,0,0,0
+5589,"Île de Dorn – Expéditions",,0,0,0,0,0
+5590,"La vie trouve toujours son chemin","Histoire locale du POI des Trois-Boucliers",0,72,0,0,0
+5591,Opalecreg,"Histoire locale pour l’Opalecreg POI",0,72,0,0,0
+5592,Épilogue,"Finale for 11.0",0,0,0,0,0
+5593,"Nouveaux éveils","Quêtes d’intro pour Terrestres",0,16,0,0,0
+5594,"11.0 Delves - zzOLD",,0,8,0,0,0
+5595,"11.0 Delves - Kobolds",,0,8,0,0,0
+5596,"Soins élémentaires",,0,72,0,0,0
+5597,"Outils cassés",,0,72,0,0,0
+5598,Brise-peur,,0,72,0,0,0
+5600,"Soyeux subterfuge","Histoire locale de sériculture",0,72,0,144569,0
+5601,"L’espoir, une anomalie",,0,72,0,0,0
+5602,"Profondeurs écrasantes",,0,72,0,0,0
+5603,"Ce qui grandit dans l’obscurité",,0,72,0,0,0
+5605,"Merrix et Veinacier",,0,72,0,0,0
+5606,"Cime Éplorée",,0,72,0,0,0
+5607,"Le poids des responsabilités",,0,72,0,0,0
+5608,"Égarement dans les Ténèbres",,0,72,0,0,0
+5609,"Les souvenirs du ciel",,0,72,0,0,0
+5610,"Le prieuré",,0,72,0,0,0
+5611,"Entretien de routine",,0,72,0,0,0
+5612,"Thérapie de M. Tournesol",,0,72,0,144569,0
+5613,"Pions et pantins",,0,72,0,0,0
+5614,"Découvrir la vérité",,0,24,0,0,0
+5615,"Briser les entraves",,0,24,0,0,0
+5617,"Problèmes de confiance",,0,24,0,0,0
+5618,"Mélodie de la folie",,0,72,0,144569,0
+5619,"Saccage à la mine de Nibelgaz",,0,72,0,0,0
+5620,"La gardienne de la terrasse de Brunwin",,0,72,0,0,0
+5621,"Vengeance au désert Grondant",,0,72,0,0,0
+5622,"Batifolage dans la grotte Fétide",,0,72,0,0,0
+5623,"Extraction abyssale",,0,72,0,0,0
+5624,"Effroi dans l’antre",,0,72,0,0,0
+5625,"Invasion envenimée",,0,72,0,0,0
+5626,"La fatigue du repos",,0,72,0,0,0
+5627,"Culture et intégration des Kobolds",,0,72,0,0,0
+5628,"Voisins louches",,0,72,0,0,0
+5630,"Ombres persistantes",,0,24,0,0,0
+5631,Rat-é !,,0,72,0,136064,0
+5632,"Batailler ensemble",,0,0,0,0,0
+5633,"Gouffres – Saison 1",,0,0,0,0,0
+5634,"Édits cachés",,0,72,0,0,0
+5635,"Menaces sur l’île de Dorn",,0,0,0,0,0
+5636,"Prototype : PNJ des logis",,0,0,0,0,0
+5637,"Tournoi de pêche de Sainte-Chute",,0,0,0,0,0
+5638,"Intro de Dalaran",,0,0,0,0,0
+5639,"(DNT) Campaign",,0,8,0,0,0
+5640,"(DNT) Legendary",,0,0,0,0,0
+5641,"Ça chauffe au Gallagio",,0,72,0,136064,0
+5642,"Le mariage parfait",,0,72,0,136064,0
+5643,"Liste de tâches de FF",,0,0,0,0,0
+5644,"Le campement sauvage",,0,72,0,144569,0
+5645,"La mystérieuse cheffe",,0,72,0,0,0
+5646,"Quartier Soyeux",,0,72,0,144569,0
+5647,"Nid du pilier Vosh",,0,72,0,144569,0
+5648,Rak-Ush,,0,72,0,144569,0
+5649,"Larmes et fils",,0,72,0,144569,0
+5650,"Gouffres 11.0 – Conseils relatifs au gain de niveau – (STM)",,0,0,0,0,0
+5651,"Cœur de pierre",,0,72,0,0,0
+5652,"Une aventure titanesque",,0,72,0,0,0
+5653,"À propos des fongiciens",,0,72,0,0,0
+5654,Magma-nificence,,0,72,0,0,0
+5655,"Dans le brouillard",,0,72,0,0,0
+5656,"L’exploration de Gundargaz",,0,0,0,0,0
+5657,"Mists of Pandaria",,125592,0,0,0,0
+5658,"[DNT] Weaver Treasure Quests - Zone Map",,0,0,0,0,0
+5659,"Les périls du gélanautisme",,0,72,0,136064,0
+5660,"Infraction à la propriété intellectuelle",,0,72,0,136064,0
+5661,"Terremine vous attend",,0,24,0,0,0
+5662,Attention !,,0,72,0,136064,0
+5663,"Un haut vol",,0,72,0,136064,0
+5664,"Désolation des arcanes",,0,8,0,0,0
+5666,"La force au cœur des ruines",,0,8,0,0,0
+5668,"L’étincelle du changement",,0,24,0,0,0
+5669,Kajamité,,0,72,0,136064,0
+5670,"Zone 3 Cou 1",,0,16,0,0,0
+5671,"Zone 3 Cou 2",,0,16,0,0,0
+5672,"Zone 3 Cou 3",,0,16,0,0,0
+5673,"Chroniques : Xal’atath",,0,136,0,0,0
+5674,"[DNT] General Treasure Quests - Zone Map",,0,0,0,0,0
+5675,"[DNT] Vizier Treasure Quests - Zone Map",,0,0,0,0,0
+5676,"L’aventure vous attend",,0,16,0,0,0
+5677,"Trésors du pacte hebdomadaires",,0,0,0,0,0
+5678,"Le Chevalier Vert-de-gras",,0,72,0,136064,0
+5679,"[DNT] Notoriety Tracking Quests - Weaver Tiers",,0,0,0,0,0
+5680,"[DNT] Notoriety Tracking Quests - General Tiers",,0,0,0,0,0
+5681,"[DNT] Notoriety Tracking Quests - Vizier Tiers",,0,0,0,0,0
+5682,"Armure ancestrale des Pandarens",,0,8,0,0,0
+5683,"Des branches et des liens",,0,72,0,0,0
+5684,"L’Aube rouge se lève",,0,8,0,0,0
+5685,"Propriété dévaluée",,0,72,0,136064,0
+5686,SgPA,"Ceci contient les quêtes de la SgPA.",0,72,0,136064,0
+5687,"Azj-Kahet – Expéditions/répétables",,0,0,0,0,0
+5688,Écodôme,,0,0,0,0,0
+5689,"Quêtes de prototype de quartier",,0,16,0,0,0
+5690,"Une invitation ombreuse",,0,24,0,0,0
+5691,"Chroniques : les Éthériens",,0,128,0,0,0
+5692,"11.0 Gouffres – compagnon IA – saison 2",,0,8,0,0,0
+5693,"Belles abeilles",,0,24,0,0,0
+5694,Terreminus,,0,24,0,0,0
+5695,"Rangement des objets trouvés",,0,72,0,0,0
+5696,"Ombres en garde",,0,8,0,0,0
+5697,"Chroniques : les Elfes",,0,128,0,0,0
+5698,"Gouffres – saison 2",,0,0,0,0,0
+5699,"La saveur de Tazavesh",,0,72,0,0,0
+5700,"Course de vol",,0,0,0,0,0
+5703,"D’un point de vue technique",,0,72,0,0,0
+5704,"Quêtes répétables de l’écodôme",,0,0,0,0,0
+5705,"Culture nomade",,0,24,0,0,0
+5706,"Les voies à suivre",,0,8,0,0,0
+5796,"La bataille du pont","Marchez avec les Elfes pour reprendre le plateau du Puits de soleil.",0,8,0,0,0
+5707,"Visions radieuses","Accompagnez Arator et Vereesa Coursevent sur l’île d’Oztan, au large de l’île de Dorn, et aidez-les à régler la question des inquiétantes visions du chant radieux reçues par Vereesa.",0,8,0,0,0
+5708,"Rencontre avec Minn’da",,0,8,0,0,0
+5709,"Quêtes importantes",,0,8,0,0,0
+5710,"À chaque jour suffit son snif",,0,8,0,117222,0
+5711,"Abîmes Retentissants – Quêtes hebdomadaires",,0,8,0,127836,0
+5712,"[DNT] Notoriety/Pacts - Tracking Quests",,0,0,0,0,0
+5715,"Un don anonyme",,0,72,0,0,0
+5716,"Tuer une reine",,0,88,0,0,0
+5717,"Puissance désertique",,0,8,0,0,0
+5718,"Chroniques : Arthas",,0,192,0,0,0
+5719,"Murmures crépusculaires",,0,8,0,0,0
+5720,"Chute de l’ombre",,0,8,0,0,0
+5721,"Effet de ricochet",,0,8,0,0,0
+5722,"C’était notre terre",,0,8,0,0,0
+5723,"La voie des hash’ey",,0,8,0,0,0
+5724,"Les Amani ne meurent jamais",,0,8,0,0,0
+5725,"De grottes et de berceaux",,0,8,0,0,0
+5726,"L’appel de la déesse","Hagar pense que la solution se cache dans la faille d’Aln… le seul endroit interdit aux Haranir.",0,8,0,0,0
+5727,Émergence,,0,8,0,0,0
+5728,"Dans les abysses",,144790,8,0,0,0
+5729,"Le voile de la nuit",,0,8,0,0,0
+5730,"L’aube du jugement",,0,8,0,0,0
+5731,"11.1 Gouffre – systèmes",,0,8,0,0,0
+5732,"Une chanson de secrets",,0,8,0,0,0
+5733,"Alliance du Vide",,0,8,0,0,0
+5734,"La lumière de K’aresh",,132303,8,0,0,0
+5735,"Mon merveilleux pare-feu",,0,72,0,0,0
+5736,"Repos mental",,0,72,0,136064,0
+5737,"K’aresh – Expéditions/répétables",,0,0,0,0,0
+5738,"Peuple éthérien",,0,0,0,0,0
+5740,"11.1.7 Lorewalking - Training (LAS)",,0,136,0,0,0
+5741,"Le G.O.L.E.M. du progrès","Histoire locale de G.O.L.E.M.",0,72,0,136064,0
+5742,"C’est la danse des renards",,0,24,0,0,0
+5744,"Le strict minimum de Nesingwary",,0,24,0,0,0
+5745,"11.0.7 Île aux sirènes – Quête finale (MDE)",,0,0,0,0,0
+5747,"Derrière les lignes de la Légion",,32517,8,0,139398,0
+5748,"Défense du repos Aile-d’Azur",,132566,8,0,0,0
+5749,"Azsuna contre Azshara",,132567,8,0,0,0
+5750,"La voie de la Lumière",,0,0,0,0,0
+5751,"Les regrets du passé",,0,0,0,0,0
+5752,"Reconnaissance du Kirin Tor",,0,72,0,0,0
+5753,"Une bien longue promenade",,0,72,0,0,0
+5754,"Contre les géants",,132574,8,0,0,0
+5755,"Gouffres surchargés",,0,0,0,0,0
+5756,"Mak’rana et le destin du Représailles de la reine",,132579,8,0,0,0
+5757,"Un service pour M. Menottes",,0,72,0,0,0
+5758,"Les vignerons de Challiane",,0,72,0,0,0
+5760,"Cocktails du palais Croulant",,0,72,0,0,0
+5761,"La Gueule du Brasier infernal",,132617,72,0,0,0
+5762,"Au service d’un serviteur",,0,72,0,0,0
+5763,"Rayons de soleil",,0,24,0,0,0
+5764,"Chagrins d’Ombrefange",,0,72,0,0,0
+5765,"Feux folâtres",,0,72,0,0,0
+5766,"Purification de Tel’anor",,0,72,0,0,0
+5767,"Quêtes hebdomadaires de l’île aux Sirènes",,0,0,0,0,0
+5768,"Visions horrifiques redécouvertes",,0,0,0,0,0
+5769,"11.1.7 OCD - Delves - Event",,0,8,0,0,0
+5770,"En quête de ténèbres",,0,72,0,0,0
+5771,DEPRECATED,"Plus qu’une chose maintenant",0,8,0,0,0
+5772,"Expédition ? Expédiée.",,0,24,0,136064,0
+5775,"Tâches du C.H.E.T.T.",,0,0,0,0,0
+5776,"Affaire salissante",,0,24,0,136064,0
+5777,"12.0 Prelaunch - WQs",,0,0,0,0,0
+5778,"Soigner l’esprit",,0,72,0,0,0
+5779,"P’tites genouillées",,0,24,0,0,0
+5780,L’Oasis,,0,24,0,0,0
+5781,"Apprentissage académique",,0,72,0,0,0
+5782,"Kalroc dur",,0,24,0,0,0
+5784,"Une dette à éponger",,0,72,0,0,0
+5791,"Ça rampe sur K’aresh",,0,24,0,0,0
+5792,"Tête de pont","L’avant-garde de la Lumière se rallie à la flèche du Vide.",0,8,0,0,0
+5793,"La flèche du Vide","Lancez l’assaut sur la flèche du Vide !",0,8,0,0,0
+5794,"Rappels de l’Arcantina","Retourner à l’Arcantina",0,64,0,0,0
+5795,"Le rassemblement des Elfes","Rassemblez la puissance des Elfes.",0,8,0,0,0
+5895,"Les quatre cavaliers III",,0,8,0,0,0
+5797,"Marche sur Quel’Danas","Repoussez le Vide du Puits de ténèbres.",0,8,0,0,0
+5798,"L’aube d’un nouveau Puits","Combinez la puissance des Elfes pour guérir le Puits de ténèbres.",0,8,0,0,0
+5799,"11.0 Didacticiel de mise à niveau système",,0,16,0,0,0
+5800,"Le rassemblement des Elfes",,0,0,0,0,0
+5803,"Un écosystème prospère",,0,24,0,0,0
+5804,"Suivi de vol",,0,72,0,0,0
+5805,"Détective portuaire",,0,72,0,0,0
+5806,"Chroniques du Séjour céleste II",,143524,8,0,0,0
+5807,"Chroniques du Séjour céleste III",,0,8,0,0,0
+5808,"Chroniques du Séjour céleste IV",,0,8,0,0,0
+5809,Plongée,,0,0,0,0,0
+5810,Abondance,"Didacticiel, quêtes hebdomadaires et évènements",0,0,0,0,0
+5811,"Les invocations de la Lumière",,0,24,0,0,0
+5812,"Un moindre mal",,0,72,0,0,0
+5813,Brandolf,,0,72,0,0,0
+5814,Brytag,,0,72,0,0,0
+5815,"Mglrgrs de nos grmlgrlr",,0,72,0,0,0
+5816,Absolon,,0,72,0,0,0
+5817,"À la recherche de Brambley",,0,72,0,0,0
+5818,"Recherches gangrenées",,0,72,0,0,0
+5819,"La chasse aux chasseurs",,0,72,0,0,0
+5820,"Le voyage du dernier espoir",,0,72,0,0,0
+5821,"Protection de Jandvik",,0,72,0,0,0
+5822,"Le maître joaillier",,0,72,0,0,0
+5823,"Les fruits de la colère",,0,72,0,0,0
+5824,"11.2 Delves - Systems",,0,8,0,0,0
+5826,"Voie de la Lumière II",,0,8,0,0,0
+5827,"Voie de la Lumière III",,142413,8,0,0,0
+5828,"Voie de la Lumière IV",,0,8,0,0,0
+5839,"Des armes de légende",,137037,8,0,0,0
+5841,"Le havre de Saltheril",,0,0,0,0,0
+5848,"Les guetteurs des grands espaces I",,143665,8,0,0,0
+5849,"Les guetteurs des grands espaces II",,137174,8,0,0,0
+5850,"Les guetteurs des grands espaces III",,142411,8,0,0,0
+5851,"Les guetteurs des grands espaces IV",,0,8,0,0,0
+5852,"Les Sans-Couronne",,0,8,0,0,0
+5853,"Saga de la Lame-de-l’ombre I",,142414,8,0,0,0
+5854,"Saga de la Lame-de-l’ombre II",,0,8,0,0,0
+5855,"Saga de la Lame-de-l’ombre III",,0,8,0,0,0
+5856,"Saga de la Lame-de-l’ombre IV",,137182,8,0,0,0
+5857,"La Lumière et le Vide",,0,8,0,0,0
+5858,"Accomplir la prophétie I",,0,8,0,0,0
+5859,"Accomplir la prophétie II",,0,8,0,0,0
+5860,"Accomplir la prophétie III",,137197,8,0,0,0
+5861,"Accomplir la prophétie IV",,0,8,0,0,0
+5862,"Un cercle toujours vaillant",,144082,8,0,0,0
+5863,"Les seigneurs élémentaires I",,0,8,0,0,0
+5864,"Les seigneurs élémentaires II",,137198,8,0,0,0
+5865,"Les seigneurs élémentaires III",,137200,8,0,0,0
+5866,"Les seigneurs élémentaires IV",,0,8,0,0,0
+5867,"Le retour de la Tirisgarde",,0,8,0,0,0
+5868,"Ascension de la Tirisgarde I",,0,8,0,0,0
+5869,"Ascension de la Tirisgarde II",,0,8,0,0,0
+5870,"Ascension de la Tirisgarde III",,0,8,0,0,0
+5871,"Ascension de la Tirisgarde IV",,0,8,0,0,0
+5872,"Conseil de la Moisson noire",,0,8,0,0,0
+5873,"La reconstitution du conseil I",,0,8,0,0,0
+5874,"La reconstitution du conseil II",,0,8,0,0,0
+5875,"La reconstitution du conseil III",,0,8,0,0,0
+5876,"La reconstitution du conseil IV",,137202,8,0,0,0
+5877,"Le temple Brisé",,140341,8,0,0,0
+5878,"Voyage du grand maître I",,0,8,0,0,0
+5879,"Voyage du grand maître II",,137204,8,0,0,0
+5880,"Voyage du grand maître III",,0,8,0,0,0
+5881,"Voyage du grand maître IV",,0,8,0,0,0
+5882,"La Sylverêve",,0,8,0,0,0
+5883,"Le rêve éternel I",,0,8,0,0,0
+5884,"Le rêve éternel II",,137211,8,0,0,0
+5885,"Le rêve éternel III",,137212,8,0,0,0
+5886,"Le rêve éternel IV",,137213,8,0,0,0
+5887,"Les Illidari",,137216,8,0,0,0
+5888,"Le destin des Illidari I",,137217,8,0,0,0
+5889,"Le destin des Illidari II",,137218,8,0,0,0
+5890,"Le destin des Illidari III",,137219,8,0,0,0
+5891,"Le destin des Illidari IV",,0,8,0,0,0
+5893,"Les quatre cavaliers I",,137221,8,0,0,0
+5894,"Les quatre cavaliers II",,142409,8,0,0,0
+5896,"Les quatre cavaliers IV",,0,8,0,0,0
+5897,"11.0 Delves - AI Companion - Season 3",,0,8,0,0,0
+5898,"L’oisillon aventurier",,0,72,0,0,0
+5899,"Legion : Infiniment différent","La suite de quête permettant de présenter Legion Remix aux personnages-joueurs.",0,8,0,0,0
+5900,"Quêtes répétables de Terremine",,0,24,0,136064,0
+5901,"Famille endeuillée",,0,72,0,0,0
+5902,"Recherches infinies",,0,8,0,0,0
+5903,"En phase avec la plongée phasique","Quêtes didacticielles pour la plongée phasique",0,8,0,0,0
+5905,"Amitié improbable",,0,72,0,0,0
+5906,"Avidité du Vide",,0,72,0,0,0
+5907,"Un Gobelin en Harandar",,0,72,0,0,0
+5908,"Paladins en détresse",,0,72,0,0,0
+5909,"Légende d’Aln’sharan",,0,8,0,0,0
+5910,"La fosse de la Rancœur",,0,72,0,0,0
+5911,"Grotte Éteinte",,0,72,0,0,0
+5912,"Creux Sélénaile",,0,72,0,0,0
+5913,Grisbois,,0,72,0,0,0
+5914,"La réunion de famille de Mousi",,0,72,0,0,0
+5915,"Troubles à Totem-du-Tonnerre",,0,72,0,0,0
+5916,"Calamité cristalline",,0,72,0,0,0
+5917,"Grotte Sombre-Pierre : les épreuves de Lèvebrouf",,0,72,0,0,0
+5918,"Retraite de Nesingwary",,0,72,0,0,0
+5919,"Halte Glace-Pin",,0,72,0,0,0
+5920,"Eaux troubles",,0,72,0,0,0
+5921,"Donner des ordres aux ciruléens",,0,72,0,0,0
+5922,"Tanière des Museaux-Bourbeux",,0,72,0,0,0
+5923,"Gouffre Ramperoche",,0,72,0,0,0
+5924,"Le destin du port des Mörgestran",,0,72,0,0,0
+5925,"Le mystère de Dreyrgrot",,0,72,0,0,0
+5926,"Les corvursidés plumes-noires",,0,72,0,0,0
+5927,"Arnaques, crimes, et gros tas de fric",,0,72,0,0,0
+5928,"Expériences de la Société royale des apothicaires",,0,72,0,0,0
+5929,"Le Berceau vide",,0,72,0,0,0
+5930,"La secte infiltrée",,0,24,0,0,0
+5931,"Craintes gangrénées",,0,72,0,0,0
+5932,"Les épreuves des Shul’ka",,0,72,0,0,0
+5933,"Les Émissaires du Néant","Les Domanaar capturent des créatures mortelles en provenance d’innombrables royaumes pour leur divertissement. Aidez-les à rentrer chez elles.",0,72,0,152280,0
+5934,"Siège des hautes-terres Arathies",,0,136,0,0,0
+5935,"Floraison tardive",,0,72,0,0,0
+5936,"Danse avec le diable",,0,72,0,143113,0
+5937,"L’art d’entraîner son protégé",,0,72,0,0,0
+5938,"Là où la guerre sommeille",,0,8,0,0,0
+5939,"Vengeance pour Tolbani",,0,72,0,0,0
+5940,"Retour à la carte de reconnaissance",,0,8,0,0,0
+5941,"La requête de Ba’eth","Aidez Ba’eth à récupérer des marchandises volées.",0,0,0,0,0
+5942,"L’héritage de T’uure","Une suite de quêtes résumant le lien entre Dimensius et T’uure",0,0,0,0,0
+5943,"Marionnettes des ombres",,0,72,0,0,0
+5944,"Périls et pétales",,0,72,0,0,0
+5945,Traque,,0,0,0,0,0
+5947,"L’Aube rouge se lève",,0,0,0,0,0
+5949,"J’t’emmène au Hâle",,0,72,0,0,0
+5950,"Une histoire venimeuse",,0,72,0,0,0
+5951,"Les vestiges du trône Brisé",,0,8,0,141979,0
+5952,"Veille de la parle-nature",,0,72,0,0,0
+5953,"Potentiel détaché","Local story for Phase Diving",0,72,0,0,0
+5954,"Expéditions de traque",,0,0,0,0,0
+5955,"Les Dragons bleus",,0,24,0,0,0
+5956,"Les Dragons verts",,0,24,0,0,0
+5957,"Grotte de Zaralek",,0,0,0,0,0
+5958,"Aire des Daguéchines",,0,72,0,0,0
+5959,"Épilogues infinis",,142297,72,0,0,0
+5960,"Les Haranir n’abandonnent jamais",,0,72,0,0,0
+5961,"Changement à venir",,0,72,0,149550,0
+5962,"La Brise-Nuit","La tempête du Vide est un terrain de jeu pour ceux et celles qui vivent dans les ténèbres.",0,72,0,152281,0
+5964,"Briser la triade",,0,72,0,152280,0
+5965,"Le Rêve d’émeraude",,0,0,0,0,0
+5966,"La cuisine d’Harandar",,0,72,0,0,0
+5968,"Hypothèse de la puissance infinie",,0,8,0,0,0
+5969,Pérégrinations,,0,72,0,0,0
+5970,"Prêtre des voies ancestrales",,0,0,0,0,0
+5971,"La voix de Nalorakk",,0,72,0,0,0
+5972,"Derniers adieux","Bavarde et s’attarde avec l’Infini pendant l’ultime surtension/les cérémonies de clôture de Legion Remix.",0,72,0,0,0
+5973,"Gouffres – saison 3",,0,0,0,0,0
+5974,"La voleuse cramoisie",,0,72,0,0,0
+5975,"Il vient par ici quelque chose de vil",,0,72,0,0,0
+5976,"Rattrapage : The War Within",,0,136,0,0,0
+5977,"Cultiver l’espoir",,0,72,0,0,0
+5978,"Zul’Aman – Expéditions/répétables",,0,0,0,0,0
+5979,"Cieux assombris",,0,0,0,0,0
+5981,"Entre deux Trolls",,0,72,0,0,0
+5982,L’Arcantina,"Suite de quête pour les personnes visitant l’Arcantina.",0,72,0,0,0
+5983,"Harandar – Expéditions/répétables",,0,0,0,0,0
+5984,"Didacticiels des éléments de décoration",,0,0,0,0,0
+5985,"Siège des hautes-terres Arathies – quêtes secondaires",,0,128,0,0,0
+5986,"Eversong Woods - World Quests/Repeatables",,0,0,0,0,0
+5987,"Ombre de l’Ombre-Garde",,0,72,0,152280,0
+5988,"Le Loa des Murlocs",,0,72,0,0,0
+5989,"Troubles couturiers",,0,72,0,0,0
+5990,"12.0 Z3 - Moth Hunt - Group A",,0,0,0,0,0
+5991,"12.0 Z3 - Moth Hunt - Group B",,0,0,0,0,0
+5992,"12.0 Z3 - Moth Hunt - Group C",,0,0,0,0,0
+5993,"Les grondements de la pierre runique",,0,72,0,0,0
+5994,"Potions de l’Arcantina",,0,0,0,0,0
+5995,"Décorations de l’Arcantina",,0,0,0,0,0
+5996,"Enraciné dans les traditions","Suite de quêtes de la race alliée haranir",0,0,0,0,0
+5997,"12.0 - Housing - Endeavors - Forbidden Reach - (POC)",,0,0,0,0,0
+5998,"Chasse aux phalènes",,0,0,0,0,0
+5999,"Même pas peur","This is the container for Local Story 11",0,72,0,0,0
+6000,"Didacticiel d’achat de maison",,0,0,0,0,0
+6001,"Adversaire en puissance","Cette suite de quête comprend l’histoire de Léona Marchobscure qui devient la première chasseuse de démons Dévoration.",0,72,0,0,0
+6004,"12.0 Testing - RPE - Delete Me - (STM)",,0,0,0,0,0
+6006,"Rattrapage : The War Within – Résumé 3",,0,128,0,0,0
+6007,"Rattrapage : The War Within – Résumé 1",,0,128,0,0,0
+6008,"Rattrapage : The War Within – Résumé 2",,0,128,0,0,0
+6009,"Rattrapage : The War Within – Résumé 4",,0,128,0,0,0
+6010,"Quand le Vide répond à votre regard","Deux individus se dévouant à l’étude des ombres tentent de comprendre les liens entre le Vide et la faune vivant dans la tempête du Vide.",0,72,0,152281,0
+6011,"Honneur retrouvé","Vous accompagnez Lilaju jusqu’au village des Vengebroches envahi afin de récupérer les souvenirs appartenant à son cher mentor.",0,72,0,140165,0
+6012,"Le meilleur ami d’une Domanaar","Une Domanaar a besoin d’aide pour élever la bête la plus terrifiante de toute la tempête du Vide.",0,72,0,152280,0
+6013,"Une voix intérieure","Un marcheur du Vide inhabituellement passif prétend entendre des voix d’Elfes du Vide disparus et a besoin d’aide pour les retrouver.",0,72,0,152281,0
+6014,"Serments familiaux","Un Éthérien a retrouvé la trace de sa sœur disparue dans la tempête du Vide. Il la croit victime de l’ombre, mais souhaite récupérer un bijou de famille en sa possession.",0,72,0,152280,0
+6015,"Reliques des légendes",,0,0,0,0,0
+6016,"Chroniques : Thrall",,0,128,0,0,0
+6017,"Secrets dans l’obscurité",,0,72,0,152281,0
+6018,"Soleil aveuglant",,0,72,0,0,0
+6019,"Un présent, offert librement",,0,72,0,152280,0
+6020,"Des fleurs pour Amalthéa",,0,72,0,0,0
+6021,"Quêtes d’introduction de la capitale des îles aux Dragons","Utilisé pour la progression nouvelle recrue/év. JDR",0,24,0,0,0
+6022,"Frappe dans les tréfonds",,0,72,0,152344,0
+6023,"Chroniques : les Loas",,0,136,0,0,0
+6024,"Bienvenue aux rivages de l’Éveil",,0,8,0,0,0
+6027,The War Within,,0,0,0,0,0
+6028,"Problème pathogène",,0,72,0,152281,0
+6029,"[PH] 12.1 Max Level Campaign Chp 1",,0,72,0,0,0
+6030,"Filer à travers les rues de Lune-d’Argent",,0,72,0,0,0
+6031,"Les fantômes du passé","Faites face à l’histoire des Amani et découvrez les horreurs qui ont amené leur civilisation au bord de l’extinction.",0,8,0,0,0
+6032,Projecteur,,0,72,0,0,0
+6035,Traque,,0,8,0,0,0
+6036,"Le silence de Fongara",,0,72,0,0,0
+6038,"Une palette de sentiments",,0,72,0,0,0
+6039,"Le rite du chasseur",,0,72,0,0,0
+6040,"Réintroduction de prédateurs",,0,72,0,0,0
+6041,"Les tentations d’Astalor","Astalor mène des expériences arcaniques utilisant l’angoisse. Il espère accumuler assez de puissance en s’appropriant cette nouvelle source d’énergie.",0,8,0,0,0
+6042,"Honneur amer",,0,72,0,0,0
+6043,"La colère des Ren’dorei",,0,24,0,0,0
+6044,"Au-delà des murs",,0,64,0,0,0
+6045,"Marche-rivière de la Maraude",,0,72,0,0,0
+6046,"12.0 Delves - Systems",,0,0,0,0,0
+6048,"Du bois à la sciure",,0,72,0,0,0
+6050,"L’héritage des Amani","Accompagnez Zul’jan dans sa découverte de troublantes révélations sur l’histoire des Amani.",0,8,0,0,0
+6051,"Appel du Gouffre : Midnight",,0,0,0,0,0
+6052,"Taches de sang",,0,64,0,0,0
+6053,"Logis – réactions du personnage-joueur",,0,0,0,0,0
+6054,"Tempête du Vide – Expéditions/répétables",,0,0,0,0,0
+6055,"Le son de sa voix",,0,72,0,0,0
+6056,"Liste de tâches de la bénédiction",,0,0,0,0,0
+6057,"Affichage de la race alliée",,0,8,0,148525,0
+6058,"Affichage de la race alliée",,0,8,0,148527,0
+6059,"Quêtes de chasseur ou chasseuse de démons elfe du Vide",,0,0,0,0,0
+6060,"Intro de Mécagone",,0,0,0,0,0
+6062,"Intro de Mécagone : sur l’Île",,0,0,0,0,0
+6063,"Didacticiel d’achat de maison – Première acquisition",,0,0,0,0,0
+6086,"Les Amani disparus",,0,8,0,0,0
+6087,"Une île de crochets",,0,8,0,0,0
+6089,"Le péché originel","Zul’jarra se meurt. Cherchez le remède dans les marais, au cœur des ruines d’une grande bataille.",0,8,0,0,0
+6090,"La bataille d’Atal’Utek",,0,8,0,0,0
+6114,"Jusqu’à l’os",,0,72,0,0,0
+6115,"Renom de Midnight",,0,24,0,0,0
+6116,"Retraite des Ailerons-d’hiver",,0,0,0,0,0
+6117,"Didacticiel d’achat de maison – Pour terminer",,0,0,0,0,0
+6118,"Les ennuis du Mrrglécage",,0,72,0,0,0
+6119,"Didacticiel d’amélioration d’objets",,0,0,0,0,0
+6120,"Dressage de mascotte",,0,72,0,0,0
+6121,"L’appel du Vide",,0,8,0,0,0
+6122,"12.0 - Endeavor - Niffen - Deliver Mail - Cleanup - Founders Point - (POC)","Listes d’escarlettres du cap Fondateur",0,0,0,0,0
+6123,"N’ayez crainte",,0,72,0,0,0
+6124,"12.0 - Endeavor - Niffen - Deliver Mail - Cleanup - Razorwind - (POC)","Listes d’escarlettres du cap Fondateur",0,0,0,0,0
+6128,"Une explosion venue du passé",,0,72,0,0,0
+6130,"Introduction des Chants éternels",,0,0,0,0,0
+6131,"Carte de reconnaissance de Midnight",,0,0,0,0,0
+6179,"TEST - Testing Criteria Tree Quest Clear",,0,0,0,0,0
+6209,"Légendes des Haranir",,0,0,0,0,0
+6210,"Avancée vers la galerie Primaire",,0,8,0,0,0
+6211,"12.1 - Endeavors - (POC)",,0,0,0,0,0
+6212,"Chroniques : Jaina",,0,136,0,0,0
+6213,"Bienvenue aux rivages de l’Éveil",,0,0,0,0,0
+6215,"À l’assaut du Noyau-monde",,0,24,0,0,0
+6216,"À la recherche des Thraegars",,0,24,0,0,0
+6217,"Notre cause",,0,24,0,0,0
+6218,"Dans la nuit noire",,0,24,0,0,0
+6219,"L’aurore de l’Âme-monde",,0,24,0,0,0
+6220,"Chroniques : Tyr","Suite de quêtes des chroniques de Tyr",0,128,0,0,0
+6221,"Les péchés du passé",,0,8,0,0,0
+6222,"Chroniques : Titans",,0,136,0,0,0
+6223,"L’espoir surgit des ténèbres",,0,24,0,0,0
+6224,"Il vient par ici quelque chose de vil",,0,8,0,0,0
+6225,"Négociations en profondeur",,0,72,0,0,0
+6226,"Vide de sens",,0,72,0,0,0
+6227,"Honorables Med’jai","Cette suite de quêtes inclut les environs des gardiens inhumés du temple d’Ula’tek.",0,72,0,0,0
+6228,"L’île Annelée – Expéditions/répétables",,0,0,0,0,0
+6230,"Les fantômes du passé",,0,8,0,0,0
+6231,"Le péché originel",,0,8,0,0,0
+6233,"Ce qui dormait dans les profondeurs",,0,8,0,0,0
+6234,SJD,,0,0,0,0,0
+6235,"Souvenirs profonds","Après le sacrifice du dernier des Thraegars, Brinthe cherche à mieux comprendre leur relation.",0,72,0,153122,0
+6236,"12.0.5 Sites – systèmes",,0,8,0,0,0
+6237,"L’ordre du martyr",,0,8,0,0,0
+6238,"La guerre des pierres","Les élémentaires de terre sont en désaccord.",0,72,0,0,0
+6239,"Course aux rochers","Apportez des rochers à Pierrefaîte pour le rendre heureux.",0,64,0,0,0
+6245,"Aux fidèles","Epilogue for 12.1.5",0,8,0,0,0
+6262,"12.1-  Housing - Local Local Story 01 - (POC)",,0,0,0,0,0
+6263,"Attentes explosives","Aidez un maître d’armes à imprégner une lame d’azérite pure.",0,72,0,0,0
+6264,"Un mal qui ronge de l’intérieur",,0,72,0,0,0
+6265,"Une nature ordonnée",,0,72,0,0,0
+6266,"Un frère d’une autre mère",,0,72,0,0,0
+6267,"La flamme qui nous anime","Exécutez les dernières volontés d’un paladin décédé.",0,72,0,0,0
+6268,"La Plaie de la terre",,0,72,0,0,0
+6269,Porty,"Quêtes de suivi des trésors de Porty",0,0,0,0,0
+5375,"Bienvenue à Nazjatar",,0,8,0,0,0
+6270,"Assauts du Vide","Plusieurs forces du Vide rivalisent pour s’imposer alors que leurs attaques se multiplient sur le bois des Chants éternels et Zul’Aman.",0,8,0,0,0
+6271,"L’équipage de Tokka",,0,72,0,0,0
+6272,"Blitz ombreux",,0,8,0,0,0
+6274,"La mère du monstre",,0,72,0,160871,0
+6275,"L’Omnium de Haut-Soleil",,0,8,0,0,0
+6276,"Des amitiés inattendues",,0,72,0,0,0
+6277,"Anthropologie antique",,0,72,0,0,0
+6279,"[DNT] PvP Bucket",,0,8,0,148424,0
+6282,"Assaut et riposte",,0,8,0,0,0
+6286,"L’appel de la Lumière",,0,8,0,0,0
+6289,"Études avancées",,0,8,0,0,0
+6291,"Envisager une alternative",,0,8,0,0,0
+6295,"Noyau-monde – Expéditions/répétables",,0,0,0,0,0
+6296,"Traque : île aux Crochets","Aidez Astalor et ses serviteurs à découvrir le pouvoir d’Atal’Utek.",0,0,0,0,0
+6297,"Danser avec les Domanaar",,0,8,0,0,0
+6300,"Les dossiers hal’hadar",,0,8,0,0,0
+6301,"Dans le labyrinthe","Suite de quêtes d’introduction au labyrinthe",0,0,0,0,0
+6302,"Légende vivante",,0,72,0,0,0
+6307,"Le feuillet renforcé",,0,8,0,0,0
+6309,"Assaut et riposte : Val",,0,0,0,0,0
+6310,"Assaut et riposte : Naigtal",,0,0,0,0,0
+6329,"Un lien fraternel","Aidez deux vétérans trolls à trouver et secourir une recrue en quête de vengeance",0,72,0,160871,0
+6343,"Une longue route sanglante",,0,8,0,0,0
+6352,"Les caveaux d’Atal’Utek",,0,72,0,0,0
+6355,"Radiant Screams",,0,0,0,0,0
+6385,"Le labyrinthe de Kindo’jan","Suite de quêtes hebdomadaires en 6 étapes à débloquer pour obtenir 2 pièces d’armure mythiques de votre choix.",0,0,0,0,0
+6392,"Par le sang et l’honneur nous servons",,0,72,0,0,0
+6395,"Introduction de la Horde à Nazjatar",,0,0,0,0,0
+6396,"Introduction de l’Alliance à Nazjatar",,0,0,0,0,0
+6397,"Histoires de Magni de Nazjatar",,0,0,0,0,0
+6401,Azerite,,0,0,0,0,0
+6407,"Déblocage des expéditions des îles Brisées",,0,0,0,0,0
+39,"Premiers pas sur une terre inconnue",,0,8,0,0,0
+33,"Établir votre avant-poste",,0,8,0,0,0
+32,"La bataille de Shattrath",,0,8,0,0,0
+31,"Dans les ombres d’Auchindoun",,0,8,0,0,0
+28,"Contre les Chanteguerres",,0,8,0,0,0
+30,"Le Trône des éléments",,0,8,0,0,0
+36,"Fief de l’amiral Taylor",,0,8,0,0,0
+54,"Soutenez votre fief",,0,8,0,0,0
+56,"Sur la terre des géants",,0,8,0,0,0
+59,"Sur la piste de l’ombre",,0,8,0,0,0
+84,L’Orbite-Sanglante,,0,8,0,0,0
+85,L’Orbite-Sanglante,,0,8,0,0,0
+69,"La marche de Fer",,0,8,0,0,0
+71,"Campagne du fief",,0,8,0,0,0
+99,"Campagne du fief",,0,8,0,0,0
+100,"Campagne du fief",,0,8,0,0,0
+101,"Campagne du fief",,0,8,0,0,0
+102,"Campagne du fief",,0,8,0,0,0
+103,"Campagne du fief",,0,8,0,0,0
+104,"Campagne du fief",,0,8,0,0,0
+105,"Campagne du fief",,0,8,0,0,0
+106,"Campagne du fief",,0,8,0,0,0
+107,"Campagne du fief",,0,8,0,0,0
+108,"Campagne du fief",,0,8,0,0,0
+109,"Campagne du fief",,0,8,0,0,0
+110,"Campagne du fief",,0,8,0,0,0
+111,"Campagne du fief",,0,8,0,0,0
+112,"Campagne du fief",,0,8,0,0,0
+113,"Campagne du fief",,0,8,0,0,0
+114,"Campagne du fief",,0,8,0,0,0
+115,"Campagne du fief",,0,8,0,0,0
+116,"Campagne du fief",,0,8,0,0,0
+117,"Campagne du fief",,0,8,0,0,0
+118,"Campagne du fief",,0,8,0,0,0
+119,"Campagne du fief",,0,8,0,0,0
+120,"Campagne du fief",,0,8,0,0,0
+358,"Forge de Legion",,0,8,0,0,0
+360,"Forge de Legion",,0,8,0,0,0
+364,"Forge de Legion",,0,8,0,0,0
+249,"Minage de Legion",,0,8,0,0,0
+250,"Minage de Legion",,0,8,0,0,0
+276,"Couture de Legion",,0,8,0,0,0
+363,"Couture de Legion",,0,8,0,0,0
+357,"Alchimie de Legion",,0,8,0,0,0
+122,Fielsang,,0,8,0,0,0
+125,"À la recherche d’Iskar",,0,8,0,0,0
+126,"La fin de Gul’dan",,0,8,0,0,0
+131,"Le stratagème de Grisetête",,0,8,0,0,0
+133,"L’épreuve de la volonté",,0,8,0,0,0
+137,"Le secret des vierges guerrières",,0,8,0,0,0
+5892,"La Lame d’ébène",,0,8,0,0,0
+5847,"Le Sentier invisible",,0,8,0,0,0
+359,"Ingénierie de Legion",,0,8,0,0,0
+361,"Joaillerie de Legion",,0,8,0,0,0
+362,"Travail du cuir de Legion",,0,8,0,0,0
+253,"Herboristerie de Legion",,0,8,0,0,0
+254,"Herboristerie de Legion",,0,8,0,0,0
+255,"Herboristerie de Legion",,0,8,0,0,0
+256,"Herboristerie de Legion",,0,8,0,0,0
+257,"Herboristerie de Legion",,0,8,0,0,0
+251,"Dépeçage de Legion",,0,8,0,0,0
+252,"Dépeçage de Legion",,0,8,0,0,0
+321,"Archéologie de Legion",,0,8,0,0,0
+322,"Archéologie de Legion",,0,8,0,0,0
+323,"Archéologie de Legion",,0,8,0,0,0
+324,"Archéologie de Legion",,0,8,0,0,0
+325,"Archéologie de Legion",,0,8,0,0,0
+326,"Archéologie de Legion",,0,8,0,0,0
+327,"Archéologie de Legion",,0,8,0,0,0
+328,"Archéologie de Legion",,0,8,0,0,0
+329,"Archéologie de Legion",,0,8,0,0,0
+330,"Archéologie de Legion",,0,8,0,0,0
+331,"Archéologie de Legion",,0,8,0,0,0
+332,"Archéologie de Legion",,0,8,0,0,0
+333,"Archéologie de Legion",,0,8,0,0,0
+190,"Jusqu’au bout du Cauchemar",,136349,8,0,0,0
+260,"Évènements du lancement de Legion - Semaine 1",,0,8,0,0,0
+262,"Évènements du lancement de Legion - Semaine 1",,0,8,0,0,0
+263,"Évènements du lancement de Legion - Semaine 1",,0,8,0,0,0
+258,"Évènements du lancement de Legion - Semaine 2",,0,8,0,0,0
+5825,"Des armes de légende",,0,8,0,0,0
+5830,"Des armes de légende",,0,8,0,0,0
+5831,"Des armes de légende",,0,8,0,0,0
+5832,"Des armes de légende",,0,8,0,0,0
+5833,"Des armes de légende",,0,8,0,0,0
+5834,"Des armes de légende",,0,8,0,0,0
+5835,"Des armes de légende",,0,8,0,0,0
+5836,"Des armes de légende",,0,8,0,0,0
+5837,"Des armes de légende",,0,8,0,0,0
+5838,"Des armes de légende",,0,8,0,0,0
+5840,"Des armes de légende",,0,8,0,0,0
+261,"Évènements du lancement de Legion - Semaine 1",,0,24,0,0,0
+290,"Dompteurs de mascottes de combat",,0,8,0,0,0
+300,"Dompteurs de mascottes de combat",,0,8,0,0,0
+5490,"Étendues sauvages de Krasarang",,0,8,0,0,0
+5495,"Étendues sauvages de Krasarang",,0,8,0,0,0
+5491,"Sommet de Kun-Lai",,0,8,0,0,0
+5496,"Sommet de Kun-Lai",,0,8,0,0,0
+5492,"Steppes de Tanglong",,0,8,0,0,0
+580,"Alliés de la Horde",,0,8,0,0,0
+581,"Alliés de la Horde",,0,8,0,0,0
+784,"Alliés de la Horde",,0,8,0,0,0
+918,"Alliés de la Horde",,0,8,0,0,0
+1042,"Alliés de la Horde",,0,8,0,0,0
+578,"Alliés de l’Alliance",,0,8,0,0,0
+579,"Alliés de l’Alliance",,0,8,0,0,0
+783,"Alliés de l’Alliance",,0,8,0,0,0
+917,"Alliés de l’Alliance",,0,8,0,0,0
+5405,"Alliés de l’Alliance",,0,8,0,0,0
+637,"Ordre du chef de guerre",,0,8,0,0,0
+5374,"La campagne zandalari","Notre partenariat avec Kul Tiras évolue dans la bonne direction. De son côté, la Horde développe son propre partenariat avec les Zandalari et leur immense armée. Nous ne pouvons la laisser faire.",0,8,0,0,0
+785,"Le Cœur d’Azeroth","Magni nous fait un cadeau, mais nous apporte aussi une terrible nouvelle : Azeroth est en train de mourir.",0,8,51211,0,0
+5379,"Le Cœur d’Azeroth","Magni nous fait un cadeau, mais nous apporte aussi une terrible nouvelle : Azeroth est en train de mourir.",0,8,51211,0,0
+864,"Porte de Sang",,0,8,0,0,0
+856,"Au plus noir de la nuit",,0,8,0,0,0
+869,"Outils de travail : la sup3r clé",,0,8,0,0,0
+1023,"Le piège d’Azshara",,0,8,0,0,0
+1070,"L’expédition disparue",,0,8,0,0,0
+1107,"L’expédition disparue",,0,8,0,0,0
+975,"Marée changeante",,0,8,0,0,0
+941,"Expédition à Mécagone",,0,8,0,0,0
+943,"Les secrets des flots",,0,8,0,0,0
+1022,"Bienvenue à Nazjatar",,0,8,0,0,0
+5385,"Bienvenue à Nazjatar",,0,8,0,0,0
+982,"Du rififi à Mécagone",,0,8,0,0,0
+1202,"Introduction du domaine de congrégation",,0,8,0,0,0
+1201,"Parmi les Kyrians",,0,8,0,0,0
+1204,Tombe-Vice,"Tombe-Vice, intro du domaine de congrégation des Venthyrs",0,8,0,0,0
+1074,"Apprentissage classique",,0,8,0,0,0
+1075,"Apprentissage classique",,0,8,0,0,0
+1076,"Apprentissage classique",,0,8,0,0,0
+1077,"Apprentissage classique",,0,8,0,0,0
+1078,"Apprentissage classique",,0,8,0,0,0
+1079,"Apprentissage classique",,0,8,0,0,0
+1080,"Apprentissage classique",,0,8,0,0,0
+1081,"Apprentissage classique",,0,8,0,0,0
+1082,"Apprentissage classique",,0,8,0,0,0
+1203,"Pour la reine et le bosquet",,0,8,0,0,0
+1205,"Pour la reine et le bosquet",,0,8,0,0,0
+1129,"Un sort incertain",,0,8,0,0,0
+1210,Tourment,,0,8,0,0,0
+1257,"Bond temporel",,0,8,0,0,0
+1256,"Combattant de Tombe-Vice",,0,8,0,0,0
+1253,"Combattant des Kyrians",,0,8,0,0,0
+1255,"Combattant des Faë nocturnes",,0,8,0,0,0
+1239,Rattrapage,,0,8,0,5703,0
+1240,Rattrapage,,0,8,0,5703,0
+1241,Rattrapage,,0,8,0,5703,0
+1243,Tourment,,0,8,0,5703,0
+1244,Tourment,,0,8,0,5703,0
+1245,Tourment,,0,8,0,5703,0
+1295,"Retour à Lordaeron",,0,8,0,0,0
+5384,"Bienvenue à Mécagone",,0,8,0,0,0
+5386,"Visions de N’Zoth",,0,8,0,0,0
+5380,Ancrage,"Notre partenariat avec Kul Tiras évolue dans la bonne direction. De son côté, la Horde développe son propre partenariat avec les Zandalari et leur immense armée. Nous ne pouvons la laisser faire.",0,8,0,0,0
+5494,"Forêt de Jade",,0,8,0,0,0
+5557,"Le siège d’Orgrimmar",,0,8,0,0,0
+5604,"Les Fils tranchés",,0,0,0,0,0
+5577,"Approche temporelle de Chromie dans Burning Crusade",,0,0,0,0,0
+5579,"Approche temporelle de Chromie dans Wrath of the Lich King",,0,0,0,0,0
+5581,"Approche temporelle de Chromie dans Cataclysm",,0,0,0,0,0
+5583,"Approche temporelle de Chromie dans Mists of Pandaria",,0,0,0,0,0
+5585,"Approche temporelle de Chromie dans Warlords of Draenor",,0,0,0,0,0
+5587,"Approche temporelle de Chromie dans Legion",,0,0,0,0,0
+5801,"Le rassemblement des Elfes",,0,0,0,0,0
+5802,"Le rassemblement des Elfes",,0,0,0,0,0
+5967,"Le havre de Saltheril",,0,0,0,0,0
+6428,Traque,,0,0,0,0,0
+5948,"L’Aube rouge se lève",,0,0,0,0,0
+6025,"Bienvenue aux rivages de l’Éveil",,0,8,0,0,0
+6125,"Bienvenue aux rivages de l’Éveil",,0,8,0,0,0
+6061,"Intro de Mécagone",,0,0,0,0,0
+6229,"Une île de crochets",,0,8,0,0,0
+6232,"La bataille d’Atal’Utek",,0,8,0,0,0
+6405,"Didacticiel d’amélioration d’objets",,0,0,0,0,0
+6214,"Bienvenue aux rivages de l’Éveil",,0,0,0,0,0
