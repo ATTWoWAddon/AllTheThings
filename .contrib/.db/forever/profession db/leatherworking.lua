@@ -103,6 +103,9 @@ i(8390, 10562);		-- Big Voodoo Cloak
 i(8387, 10531);		-- Big Voodoo Mask
 i(8389, 10560);		-- Big Voodoo Pants
 i(8386, 10520);		-- Big Voodoo Robe
+i(275588, 1297128);	-- Bileblister Boots
+i(275586, 1297126);	-- Bileblister Claws
+i(275587, 1297127);	-- Bileblister Girdle
 i(7289, 9070);		-- Black Whelp Cloak
 i(252761, 1255146);	-- Black Whelp Slippers
 i(20576, 24940);	-- Black Whelp Tunic
@@ -115,6 +118,9 @@ i(252798, 1255109);	-- Brawler's Leather Hood
 i(252820, 1255087);	-- Brawler's Leather Legguards
 i(252792, 1255115);	-- Brawler's Leather Pants
 i(252805, 1255102);	-- Brawler's Leather Tunic
+i(275596, 1297136);	-- Broodwatcher's Belt
+i(275595, 1297135);	-- Broodwatcher's Clenchers
+i(275597, 1297137);	-- Broodwatcher's Treaders
 i(274491, 1294289);	-- Centaur Hoofwarmers
 i(276937, 1301430);	-- Cloudy Gustwoven Belt
 i(276939, 1301432);	-- Cloudy Gustwoven Boots
@@ -200,6 +206,9 @@ i(7361, 9146);		-- Herbalist's Gloves
 i(4294, 3767);		-- Hillman's Belt
 i(252804, 1255103);	-- Hillman's Leather Boots
 i(4293, 3762);		-- Hillman's Leather Vest
+i(275591, 1297131);	-- Hivethrasher's Boots
+i(275589, 1297129);	-- Hivethrasher's Claws
+i(275590, 1297130);	-- Hivethrasher's Girdle
 i(5083, 5244);		-- Kodo Hide Bag
 i(277716, 1302604);	-- Light Leather Reagent Bag
 i(252832, 1255075);	-- Mender's Leather Belt
@@ -243,6 +252,9 @@ i(15731, 19055);	-- Runic Leather Gauntlets
 i(15756, 19082);	-- Runic Leather Headband
 i(15765, 19091);	-- Runic Leather Pants
 i(15777, 19103);	-- Runic Leather Shoulders
+i(275593, 1297133);	-- Scalegut Belt
+i(275592, 1297132);	-- Scalegut Clenchers
+i(275594, 1297134);	-- Scalegut Treaders
 i(18239, 22711);	-- Shadowskin Gloves
 i(252830, 1255077);	-- Skirmisher's Leather Belt
 i(252840, 1255067);	-- Skirmisher's Leather Gloves
@@ -435,31 +447,6 @@ r(1255025),	-- Tooled Leather Crown
 r(1255020),	-- Tooled Leather Epaulets
 r(1255023),	-- Wicked Leather Shoulder
 r(1306532),	-- Wild Leather Armor Kit
---cenario rep
-r(1297128),	-- Bileblister Boots
-r(1297126),	-- Bileblister Claws
-r(1297127),	-- Bileblister Girdle
-r(1297136),	-- Broodwatcher's Belt
-r(1297135),	-- Broodwatcher's Clenchers
-r(1297137),	-- Broodwatcher's Treaders
-r(1297131),	-- Hivethrasher's Boots
-r(1297129),	-- Hivethrasher's Claws
-r(1297130),	-- Hivethrasher's Girdle
-i(275588),	-- Pattern: Bileblister Boots
-i(275586),	-- Pattern: Bileblister Claws
-i(275587),	-- Pattern: Bileblister Girdle
-i(275596),	-- Pattern: Broodwatcher's Belt
-i(275595),	-- Pattern: Broodwatcher's Clenchers
-i(275597),	-- Pattern: Broodwatcher's Treaders
-i(275591),	-- Pattern: Hivethrasher's Boots
-i(275589),	-- Pattern: Hivethrasher's Claws
-i(275590),	-- Pattern: Hivethrasher's Girdle
-i(275593),	-- Pattern: Scalegut Belt
-i(275592),	-- Pattern: Scalegut Clenchers
-i(275594),	-- Pattern: Scalegut Treaders
-r(1297133),	-- Scalegut Belt
-r(1297132),	-- Scalegut Clenchers
-r(1297134),	-- Scalegut Treaders
 -- new raid
 r(1306528),	-- Elderwild Pants
 r(1306526),	-- Elderwild Waistcord

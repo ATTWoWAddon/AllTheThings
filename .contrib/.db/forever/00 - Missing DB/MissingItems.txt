@@ -6893,18 +6893,6 @@ i(274978),	-- Leafre's Ring of Great Resistance
 i(275067),	-- Scroll of Imbue Chillknife
 i(275069),	-- Scroll of Rat Familiar
 i(275478),	-- Monster - Mace, Barrow Deeps
-i(275586),	-- Pattern: Bileblister Claws
-i(275587),	-- Pattern: Bileblister Girdle
-i(275588),	-- Pattern: Bileblister Boots
-i(275589),	-- Pattern: Hivethrasher's Claws
-i(275590),	-- Pattern: Hivethrasher's Girdle
-i(275591),	-- Pattern: Hivethrasher's Boots
-i(275592),	-- Pattern: Scalegut Clenchers
-i(275593),	-- Pattern: Scalegut Belt
-i(275594),	-- Pattern: Scalegut Treaders
-i(275595),	-- Pattern: Broodwatcher's Clenchers
-i(275596),	-- Pattern: Broodwatcher's Belt
-i(275597),	-- Pattern: Broodwatcher's Treaders
 i(275642),	-- Waylaid Herbs
 i(275723),	-- Halikor's Hoof
 i(275824),	-- Wardcleaver

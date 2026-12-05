@@ -2098,6 +2098,27 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 		n(VENDORS, {
 			n(15293, {	-- Aendel Windspear
 				coord = { 62.6, 49.8, MAP.SILITHUS },
+				groups = bubbleDownClassicRep(FACTION_CENARION_CIRCLE, {
+					{		-- Neutral
+					}, {	-- Friendly
+						i(275586, {timeline = {TIMELINE.ADDED_1_60_1}}),	-- Pattern: Bileblister Claws (RECIPE!)
+						i(275595, {timeline = {TIMELINE.ADDED_1_60_1}}),	-- Pattern: Broodwatcher's Clenchers (RECIPE!)
+						i(275589, {timeline = {TIMELINE.ADDED_1_60_1}}),	-- Pattern: Hivethrasher's Claws (RECIPE!)
+						i(275592, {timeline = {TIMELINE.ADDED_1_60_1}}),	-- Pattern: Scalegut Clenchers (RECIPE!)
+					}, {	-- Honored
+						i(275588, {timeline = {TIMELINE.ADDED_1_60_1}}),	-- Pattern: Bileblister Boots (RECIPE!)
+						i(275587, {timeline = {TIMELINE.ADDED_1_60_1}}),	-- Pattern: Bileblister Girdle (RECIPE!)
+						i(275596, {timeline = {TIMELINE.ADDED_1_60_1}}),	-- Pattern: Broodwatcher's Belt (RECIPE!)
+						i(275597, {timeline = {TIMELINE.ADDED_1_60_1}}),	-- Pattern: Broodwatcher's Treaders (RECIPE!)
+						i(275591, {timeline = {TIMELINE.ADDED_1_60_1}}),	-- Pattern: Hivethrasher's Boots (RECIPE!)
+						i(275590, {timeline = {TIMELINE.ADDED_1_60_1}}),	-- Pattern: Hivethrasher's Girdle (RECIPE!)
+						i(275593, {timeline = {TIMELINE.ADDED_1_60_1}}),	-- Pattern: Scalegut Belt (RECIPE!)
+						i(275594, {timeline = {TIMELINE.ADDED_1_60_1}}),	-- Pattern: Scalegut Treaders (RECIPE!)
+					}, {	-- Revered
+					}, {	-- Exalted
+					},
+				}),
+				-- Classic patterns: not listed on her Wowhead Forever page yet
 				--[[
 				groups = bubbleDownClassicRep(FACTION_CENARION_CIRCLE, {
 					{		-- Neutral
