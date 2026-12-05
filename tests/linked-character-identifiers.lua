@@ -180,6 +180,15 @@ check("Forever non-ASCII display fullname", {"玩家 星辰-銀月 伺服器"}, 
 assert(forever("First Last", "Moon Guard") == forever("First Last-Moon Guard"), "Native fullname lookup must match saved metadata");
 tests = tests + 1;
 
+-- Forever clients report an empty realm name; the complete name alone identifies the character.
+---@type ATTIdentifierTestNormalizer
+local foreverNoRealm = chunk({IsForever=true}, {realm=""});
+check("Forever empty current realm", {"maggo crispytree"}, "Maggo Crispytree", "Maggo Crispytree", foreverNoRealm);
+check("Forever empty saved realm", {"Maggo Crispytree", ""}, "Maggo Crispytree", "Maggo Crispytree", foreverNoRealm);
+check("Forever empty realm keeps explicit realm", {"maggo crispytree-Moon Guard"}, "Maggo Crispytree-MoonGuard", "Maggo Crispytree", foreverNoRealm);
+check("Forever missing current character", {"Alice"}, nil, nil, chunk({IsForever=true}, nil));
+check("Non-Forever empty current realm", {"Alice"}, nil, nil, chunk(normalApp, {realm=""}));
+
 -- Capture actual Account Management startup behavior without loading the full addon.
 local initSource = assert(source:match('(app.AddEventHandler%("OnSavedVariablesAvailable".-\nend%))'), "Cannot locate account SavedVariables initialization");
 local initProgram = [[

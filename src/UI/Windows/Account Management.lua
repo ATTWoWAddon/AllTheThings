@@ -359,7 +359,11 @@ local function NormalizeLinkedCharacterIdentifier(identifier, ...)
 	end
 	if type(realm) ~= "string" then return; end
 	realm = CamelCaseName(realm);
-	if realm == "" then return; end
+	if realm == "" then
+		-- Forever reports no realm name, so its characters are identified by their complete name alone.
+		if app.IsForever then return name, name; end
+		return;
+	end
 	return name .. "-" .. realm:gsub("%s+", ""), name;
 end
 --- Maps logical identifiers to regionally unique native full names, preserving native spelling.
