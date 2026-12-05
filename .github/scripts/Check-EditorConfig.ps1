@@ -7,7 +7,7 @@ param(
 		'github-yaml', 'github-python', 'powershell', 'parser-test-sources',
 		'csharp-sources',
 		'db-sync', 'contributor-tools',
-		'harvesters', 'dotnet-projects', 'database-scripts', 'codegraph',
+		'harvesters', 'dotnet-projects', 'database-scripts',
 		'standard-addon', 'raw-itemdb', 'forever-database', 'sod-database',
 		'standard-database-core', 'standard-dungeons', 'standard-delves',
 		'standard-zones', 'standard-expansion-features', 'standard-other',
@@ -157,10 +157,6 @@ $groups = @{
 			':(glob).contrib/.db/**/*.py'
 		)
 		Minimum = 1
-	}
-	'codegraph' = @{
-		Pathspecs = @('.codegraph/.gitignore')
-		Required = @('.codegraph/.gitignore')
 	}
 	'standard-addon' = @{
 		Pathspecs = @('.contrib/Standard.md')

@@ -153,12 +153,6 @@ jobs:
         run: |
           & ./.github/scripts/Check-EditorConfig.ps1 -Group database-scripts -VerboseChecker
 
-      - name: Check CodeGraph configuration
-        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
-        shell: pwsh
-        run: |
-          & ./.github/scripts/Check-EditorConfig.ps1 -Group codegraph -VerboseChecker
-
       - name: Check database style guide
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         shell: pwsh

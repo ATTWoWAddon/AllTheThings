@@ -128,7 +128,6 @@ docs export-ignore
 /.editorconfig text eol=lf
 /.gitattributes text eol=lf
 /.gitignore text eol=lf
-/.codegraph/.gitignore text eol=lf
 /.luarc.json text eol=lf
 /.pkgmeta text eol=lf
 /.pre-commit-config.yaml text eol=lf
