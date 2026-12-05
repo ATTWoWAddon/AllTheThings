@@ -13,8 +13,8 @@ end
 -- Global locals
 local ipairs, pairs, rawget, tinsert, table_concat, table_remove, InCombatLockdown, C_Timer_After
 	= ipairs, pairs, rawget, tinsert, table.concat, table.remove, InCombatLockdown, C_Timer.After;
-local UnitExists, UnitIsPlayer, UnitPlayerControlled, UnitName
-	= UnitExists, UnitIsPlayer, UnitPlayerControlled, UnitName;
+local UnitExists, UnitIsPlayer, UnitPlayerControlled, UnitName, IsInInstance
+	= UnitExists, UnitIsPlayer, UnitPlayerControlled, UnitName, IsInInstance;
 local GetMacroIndexByName, CreateMacro, EditMacro, GetMacroBody, GetNumMacros
 	= GetMacroIndexByName, CreateMacro, EditMacro, GetMacroBody, GetNumMacros;
 
@@ -157,13 +157,90 @@ local function GetSeenNames(mapID)
 	return seenNames and seenNames[mapID];
 end
 
+-- Inside instances the client only hands out secret NPC names, which can't go into a macro.
+-- So every Rare name read while it's readable is kept (ATTAccountWideData.RareMacroNames) and used there instead.
+local function GetRareName(npcID, NPCNameFromID, IsRetrievingData)
+	local name = NPCNameFromID[npcID];
+	local issecretvalue = app.WOWAPI.issecretvalue;
+	local secret = name and issecretvalue and issecretvalue(name);
+	local savedNames = AccountWideData and AccountWideData.RareMacroNames;
+	-- (the placeholder ATT shows for a name that never loaded is no name either)
+	if name and not secret and not IsRetrievingData(name) and name ~= AUCTION_MAIL_ITEM_STACK:format("NPC", npcID) then
+		if AccountWideData and not (savedNames and savedNames[npcID] == name) then
+			if not savedNames then
+				savedNames = {};
+				AccountWideData.RareMacroNames = savedNames;
+			end
+			savedNames[npcID] = name;
+		end
+		return name;
+	end
+	-- returns the saved name, or nil plus whether the name is hidden (rather than still loading)
+	local saved = savedNames and savedNames[npcID];
+	if saved then return saved; end
+	return nil, secret;
+end
+
+-- A zone header for this map, or an instance/zone that also covers it through maps
+-- (e.g. Uldaman's outdoor caves, which belong to the instance)
+local function CoversMap(result, mapID)
+	local key = result.key;
+	if key ~= "mapID" and key ~= "instanceID" then return false end
+	if result.mapID == mapID then return true end
+	local maps = result.maps;
+	if maps then
+		for _,id in ipairs(maps) do
+			if id == mapID then return true end
+		end
+	end
+	return false;
+end
+
+-- Outside instances, reads and keeps the names of the Rares that ATT lists inside instances,
+-- a few per frame, so the macro has their names once the player is in there
+local Prefetching;
+local function PrefetchInstanceRareNames()
+	if Prefetching or not AccountWideData or IsInInstance() then return end
+	RARES = RARES or app.HeaderConstants.RARES;
+	local headers = app.SearchForField("headerID", RARES);
+	if not headers then return end
+	local savedNames, queue, queued = AccountWideData.RareMacroNames, {}, {};
+	for _,header in ipairs(headers) do
+		if header.g and app.GetRelativeValue(header, "instanceID") then
+			for _,o in ipairs(header.g) do
+				local npcID = o.npcID;
+				if npcID and npcID > 0 and not queued[npcID] and not (savedNames and savedNames[npcID]) then
+					queued[npcID] = true;
+					tinsert(queue, npcID);
+				end
+			end
+		end
+	end
+	if #queue == 0 then return end
+	Prefetching = true;
+	local NPCNameFromID, IsRetrievingData = app.NPCNameFromID, app.Modules.RetrievingData.IsRetrievingData;
+	local i = 0;
+	local function Step()
+		-- names that haven't loaded yet are picked up on a later pass
+		if IsInInstance() then Prefetching = nil; return end
+		for _=1,10 do
+			i = i + 1;
+			local npcID = queue[i];
+			if not npcID then Prefetching = nil; return end
+			GetRareName(npcID, NPCNameFromID, IsRetrievingData);
+		end
+		C_Timer_After(0.2, Step);
+	end
+	Step();
+end
+
 local function GetRaresForMap(mapID)
 	RARES = RARES or app.HeaderConstants.RARES;
 	local rares, seen, others = {}, {}, {};
 	local results = app.SearchForField("mapID", mapID);
 	if not results then return rares, others end
 	for _,result in ipairs(results) do
-		if result.key == "mapID" and result.mapID == mapID then
+		if CoversMap(result, mapID) then
 			CollectRares(result, mapID, rares, seen, others, false);
 		end
 	end
@@ -204,12 +281,17 @@ local function BuildMacroBody(mapID)
 	for _,o in ipairs(rares) do
 		tinsert(IsDone(o) and done or todo, o);
 	end
-	local names, added, missingName = {}, {}, false;
+	local names, added, missingName, hidden = {}, {}, false, 0;
 	for _,list in ipairs({ todo, done }) do
 		for _,o in ipairs(list) do
-			local name = NPCNameFromID[o.npcID];
-			if not name or IsRetrievingData(name) then
-				missingName = true;
+			local name, secret = GetRareName(o.npcID, NPCNameFromID, IsRetrievingData);
+			if not name then
+				-- a hidden name won't load by waiting, so only retry the ones still loading
+				if secret then
+					hidden = hidden + 1;
+				else
+					missingName = true;
+				end
 			elseif not added[name] then
 				added[name] = true;
 				tinsert(names, name);
@@ -229,8 +311,13 @@ local function BuildMacroBody(mapID)
 	end
 	if count == 0 then
 		local info = C_Map.GetMapInfo(mapID);
+		local mapName = info and info.name or ("map " .. mapID);
 		-- lines starting with # (other than #show/#showtooltip) are ignored when the macro runs
-		bodies[1] = "#ATT: no Rares in " .. (info and info.name or ("map " .. mapID));
+		if hidden > 0 then
+			bodies[1] = "#ATT: " .. hidden .. " Rares in " .. mapName .. ", names hidden here";
+		else
+			bodies[1] = "#ATT: no Rares in " .. mapName;
+		end
 	end
 	return bodies, count, skipped, missingName;
 end
@@ -376,6 +463,7 @@ local function OnMapChanged()
 	if not (settings and settings:GetTooltipSetting(SETTING)) then return end
 	-- a short delay lets the zone settle and NPC names start loading
 	C_Timer_After(1, UpdateMacro);
+	C_Timer_After(5, PrefetchInstanceRareNames);
 end
 app.AddEventHandler("OnReady", function()
 	RefreshEvents();
