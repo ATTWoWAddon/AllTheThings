@@ -2629,6 +2629,7 @@ crit(111293,{achID=61906,id=3})}),
 ach(61741,{
 crit(115869,{achID=61741,id=11}),
 crit(115870,{achID=61741,id=12}),
+crit(119442,{achID=61741,id=13}),
 crit(111290,{achID=61906,id=1})}),
 ach(61707,{
 crit(110842,{achID=61707,id=1}),
@@ -2830,6 +2831,7 @@ ach(61901,{
 title(691),
 crit(114797,{achID=61901,id=11}),
 crit(114801,{achID=61901,id=12}),
+crit(119444,{achID=61901,id=13}),
 crit(111291,{achID=61906,id=2})})}),
 h(-24,{maps={2502,2503,2505,2506,2510,2525,2528,2535,2545,2547},symselector=5,g={
 flt(101,{
@@ -3093,6 +3095,7 @@ crit(111000,{achID=61729,id=1}),
 crit(111001,{achID=61729,id=2}),
 crit(111002,{achID=61729,id=3}),
 crit(116107,{achID=61729,id=4}),
+crit(119437,{achID=61729,id=5}),
 crit(111026,{achID=61741,id=6})})}),
 h(-45,{
 q(93409,{coords={
@@ -3119,6 +3122,7 @@ crit(110994,{achID=61726,id=1}),
 crit(110995,{achID=61726,id=2}),
 crit(110996,{achID=61726,id=3}),
 crit(116104,{achID=61726,id=4}),
+crit(119436,{achID=61726,id=5}),
 crit(111023,{achID=61741,id=3})})}),
 h(-45,{
 q(93384,{coords={
@@ -3144,6 +3148,7 @@ crit(110985,{achID=61725,id=1}),
 crit(110986,{achID=61725,id=2}),
 crit(110987,{achID=61725,id=3}),
 crit(116106,{achID=61725,id=4}),
+crit(119434,{achID=61725,id=5}),
 crit(111022,{achID=61741,id=2})})}),
 h(-45,{
 q(93386,{coords={
@@ -3199,6 +3204,7 @@ ach(61732,{
 crit(110988,{achID=61732,id=1}),
 crit(110989,{achID=61732,id=2}),
 crit(110990,{achID=61732,id=3}),
+crit(119435,{achID=61732,id=4}),
 crit(111029,{achID=61741,id=9})})}),
 h(-32,{
 fp(3169),
@@ -3228,6 +3234,7 @@ ach(61728,{
 crit(111009,{achID=61728,id=1}),
 crit(111010,{achID=61728,id=2}),
 crit(111011,{achID=61728,id=3}),
+crit(119439,{achID=61728,id=4}),
 crit(111025,{achID=61741,id=5})})}),
 h(-45,{
 q(93385,{coords={
@@ -3252,6 +3259,7 @@ ach(61731,{
 crit(110997,{achID=61731,id=1}),
 crit(110998,{achID=61731,id=2}),
 crit(110999,{achID=61731,id=3}),
+crit(119125,{achID=61731,id=4}),
 crit(111028,{achID=61741,id=8})})}),
 h(-45,{
 q(93416,{coords={
@@ -3349,6 +3357,7 @@ crit(111006,{achID=61730,id=1}),
 crit(111007,{achID=61730,id=2}),
 crit(111008,{achID=61730,id=3}),
 crit(116108,{achID=61730,id=4}),
+crit(119438,{achID=61730,id=5}),
 crit(111027,{achID=61741,id=7})})}),
 h(-45,{
 q(93410,{coords={

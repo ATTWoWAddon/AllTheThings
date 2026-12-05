@@ -3719,9 +3719,12 @@ h(-12,{
 ach(64039,{rwp=120105,u=2,g={
 title(801,{u=2})}}),
 ach(63720,{coords={
-[2647]={{18.8,18.2},{50.3,82.6},{56.8,17.8},{58.5,21.7},{88.5,51.5}}},description="Each run randomly selects three out of five special rooms as spawn points for Hexmasks and one for the special 'Locked Room'. The final room will be empty.",providers={{"o",672624},{"o",672785},{"o",672788}}}),
+[2647]={{18.8,18.2},{50.3,82.6},{56.8,17.8},{58.5,21.7},{88.5,51.5}}},description="Each run randomly selects three out of five special rooms as spawn points for Hexmasks and one for the special 'Locked Room'. The final room will be empty.",providers={{"o",672624},{"o",672785},{"o",672788}},g={
+crit(119574,{achID=64483,awp=120200,id=4})}}),
+ach(64483,{awp=120200}),
 ach(63717,{
-title(797)}),
+title(797),
+crit(119575,{achID=64483,awp=120200,id=5})}),
 ach(63724,{providers={{"s",1315026}}}),
 ach(63715,{rwp=120200,u=2,g={
 mnt(1314715,{itemID=283363,u=2})}}),
@@ -3729,15 +3732,19 @@ ach(63718,{coords={
 [2647]={{18.8,18.2},{50.3,82.6},{56.8,17.8},{58.5,21.7},{88.5,51.5}}},cost={{"i",282402,1}},description="Each run randomly selects one out of five special rooms to be a 'Locked Room' and three of them as spawn points for Hexmasks. The final room will be empty."}),
 ach(63719,{coords={
 [2647]={{18.8,18.2},{50.3,82.6},{56.8,17.8},{58.5,21.7},{88.5,51.5}}},cost={{"i",282402,20}},description="Each run randomly selects one out of five special rooms to be a 'Locked Room' and three of them as spawn points for Hexmasks. The final room will be empty.",g={
-title(798)}}),
-ach(63723),
+title(798),
+crit(119573,{achID=64483,awp=120200,id=3})}}),
+ach(63723,{
+crit(119572,{achID=64483,awp=120200,id=2})}),
 ach(63716,{
 title(796)}),
-ach(63721,{providers={{"s",1314979}}}),
+ach(63721,{providers={{"s",1314979}},g={
+crit(119571,{achID=64483,awp=120200,id=1})}}),
 ach(64118,{rwp=120107,u=2,g={
 title(802,{u=2})}}),
 ach(63727,{providers={{"s",1314984}}}),
-ach(63728,{providers={{"s",1314984}}}),
+ach(63728,{providers={{"s",1314984}},g={
+crit(119576,{achID=64483,awp=120200,id=6})}}),
 ach(63722,{providers={{"s",1314979}},g={
 title(799)}})}),
 n(266500,{questID=98967}),

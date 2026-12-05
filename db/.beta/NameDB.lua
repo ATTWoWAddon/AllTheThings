@@ -4181,6 +4181,7 @@ _.GlyphDB = {
 	[1472] = 1213567,
 	[1473] = 1234337,
 	[1476] = 1315210,
+	[1477] = 1324480,
 }
 -- Object Database Module
 local ObjectNames = {
