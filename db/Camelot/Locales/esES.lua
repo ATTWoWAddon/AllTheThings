@@ -1375,8 +1375,8 @@ localize(L.HEADER_NAMES, {
 	[-726] = "Ancestros de la Alianza",
 	[-727] = "Ancestros de las mazmorras",
 	[-728] = "Ancestros de la Horda",
-})
 	[-840] = "Viaje de temporada de JcJ",
+})
 localize(L.HEADER_DESCRIPTIONS, {
 	[-25] = "Los brujos pueden enseñar nuevos trucos a sus demonios. Algunos grimorios de nivel superior solo se pueden comprar al Instructor de Demonios en las capitales de tu facción.",
 	[-36] = "Es posible que deba estar activo un día festivo específico para que pueda completar las cosas referenciadas en esta sección.",
