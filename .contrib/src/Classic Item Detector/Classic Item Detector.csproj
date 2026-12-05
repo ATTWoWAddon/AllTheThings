@@ -23,4 +23,7 @@
     <Reference Include="System.Net.Http" />
   </ItemGroup>
   <Import Project="..\Shared\ToolJson.props" />
+  <ItemGroup>
+    <Compile Include="..\TextFile.cs" Link="TextFile.cs" />
+  </ItemGroup>
 </Project>
