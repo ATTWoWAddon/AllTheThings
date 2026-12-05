@@ -846,7 +846,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WOD, applyclassicphase(WOD_PHASE_ONE,
 			i(127765, {timeline = {ADDED_6_2_0}}),	-- Immaculate Stamina Taladite
 			i(127764, {timeline = {ADDED_6_2_0}}),	-- Immaculate Versatility Taladite
 			i(115805),	-- Mastery Taladite
-			i(115806, {timeline = {ADDED_6_0_3_LAUNCH, REMOVED_7_0_3}}),	-- Multistrike Taladite
+			i(115806, {timeline = {ADDED_6_0_3_LAUNCH}}),	-- Multistrike Taladite
 			i(115808),	-- Stamina Taladite
 			i(115807),	-- Versatility Taladite
 		}),

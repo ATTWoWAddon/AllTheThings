@@ -1156,7 +1156,10 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 				q(57487, {	-- Someone Who Can Help
 					sourceQuests = { 57486 },	-- Waning Energy
 					provider = { "n", 157997 },	-- Kelsey Steelspark
-					coord = { 36.8, 62.5, BORALUS },
+					coords = {
+						{ 36.8, 62.5, BORALUS },
+						{ 59.3, 56.1, MECHAGON },
+					},
 					races = ALLIANCE_ONLY,
 				}),
 				q(57488, {	-- The Current Schematic
@@ -1164,9 +1167,9 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 					provider = { "n", 150555 },	-- Waren Gearhart
 					coord = { 73.1, 33.3, MECHAGON },
 					races = ALLIANCE_ONLY,
-					groups = {
-						i(172521),	-- Acquisitioned Machine Part (QI!)
-						i(172522),	-- Heat Tolerant Ooze (QI!)
+					qis = {
+						172521,	-- Acquisitioned Machine Part (QI!)
+						172522,	-- Heat Tolerant Ooze (QI!)
 					},
 				}),
 				q(57490, {	-- Voyage to Safety
@@ -1180,10 +1183,10 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 					provider = { "n", 160232 },	-- Christy Punchcog
 					coord = { 73.1, 33.4, MECHAGON },
 					races = ALLIANCE_ONLY,
-					groups = {
-						i(173028),	-- Flux Energized Servos (QI!)
-						i(172511),	-- Neural Accelerator (QI!)
-						i(173026),	-- Omni Electromagnetic Amplifier (QI!)
+					qis = {
+						173028,	-- Flux Energized Servos (QI!)
+						172511,	-- Neural Accelerator (QI!)
+						173026,	-- Omni Electromagnetic Amplifier (QI!)
 					},
 				}),
 				q(57492, {	-- Him?
@@ -1203,9 +1206,7 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 					provider = { "n", 160232 },	-- Christy Punchcog
 					coord = { 73.5, 31.8, MECHAGON },
 					races = ALLIANCE_ONLY,
-					groups = {
-						i(173302),	-- Spark Reactor (QI!)
-					},
+					qi = 173302,	-- Spark Reactor (QI!)
 				}),
 				q(57496, {	-- Ascension
 					sourceQuests = { 57494 },	-- A Strong Heart
@@ -1231,14 +1232,12 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 				}),
 				-- Mechagnome Starter Quests
 				q(58146, {	-- For the Alliance
-					provider = { "n", 159587 },	-- Gelbin Mekkatorque
+					qg = 159587,	-- Gelbin Mekkatorque
 					coord = { 34.0, 57.5, MECHAGON_CITY },
 					races = { MECHAGNOME },
 					lvl = 20,
-					groups = {
-						i(174068),	-- Mechagonian Tabard
-						i(157022),	-- Letter from King Anduin Wrynn (QI!)
-					},
+					qi = 157022,	-- Letter from King Anduin Wrynn (QI!)
+					groups = { i(174068) },	-- Mechagonian Tabard
 				}),
 				q(58147, {	-- Stranger in a Strange Land
 					sourceQuests = { 58146 },	-- For the Alliance

@@ -620,6 +620,7 @@ maproot(KHAZ_ALGAR, {
 				sourceQuest = 82702,	-- Found Friends
 				provider = { "n", 227499 },	-- Orweyna
 				coord = { 42.2, 27.3, DORNOGAL },
+				isBreadcrumb = true,
 			}),
 		})),
 		header(HEADERS.Achievement, 40791, timelineSelf({ timeline = { ADDED_11_0_7 } }, {	-- Fate of the Kirin Tor

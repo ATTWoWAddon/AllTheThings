@@ -438,7 +438,9 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 				},
 			}),
 			filter(MISC, {
-				i(81054),	-- Kafa'kota Berry
+				o(536207, {	-- Kafa'kota Berries
+					i(81054),	-- Kafa'kota Berry
+				}),
 				i(242693),	-- Kafaccino
 				i(253750),	-- Luckydo
 			}),

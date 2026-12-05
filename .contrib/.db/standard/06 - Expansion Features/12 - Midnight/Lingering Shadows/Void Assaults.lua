@@ -552,6 +552,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 									qs = 288355,	-- Runic Archive Orb (QS!)
 									timeline = { ADDED_12_1_7 },
 								}),
+								q(99508, {	-- Seeking Knowledge: Memories and Tales
+									timeline = { ADDED_12_1_7 },
+									qi = 288441,	-- Imprinted Tales (QI!)
+								}),
 							},
 						}),
 					}),
