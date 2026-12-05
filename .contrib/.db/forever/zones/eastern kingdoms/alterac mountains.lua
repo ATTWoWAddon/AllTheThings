@@ -561,7 +561,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					}),
 				},
 			}),
-			q(8249, {	-- Junkboxes Needed
+			q(8249, {	-- Junkboxes Needed (1/2)
 				qg = 6707,	-- Fahrad <Grand Master Rogue>
 				coord = { 84.4, 80.3, MAP.ALTERAC_MOUNTAINS },
 				maxReputation = { FACTION_RAVENHOLDT, EXALTED },
@@ -570,6 +570,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				groups = {
 					i(20086),	-- Dusksteel Throwing Knife
 				},
+			}),
+			q(98529, {	-- Junkboxes Needed (2/2)
+				qg = 6707,	-- Fahrad <Grand Master Rogue>
+				coord = { 84.4, 80.3, MAP.ALTERAC_MOUNTAINS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				maxReputation = { FACTION_RAVENHOLDT, EXALTED },
+				cost = {{ "i", 16885, 5 }},	-- Heavy Junkbox
+				repeatable = true,
+				lvl = 50,
 			}),
 			q(514, {	-- Letter to Stormpike
 				sourceQuest = 511,	-- Encrypted Letter

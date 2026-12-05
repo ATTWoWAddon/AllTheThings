@@ -11947,8 +11947,10 @@ q(533,{coords={
 [1424]={{63.24,20.68}}},lvl=29,qgs={2229},r=1,sourceQuests={498},g={
 qo(1,{crs={2240,2241},description="You can choose to bring Valik a drink or kill Syndicates until you get a missive to drop. Your choice.",providers={{"i",3601}}})}}),
 q(8249,{coords={
-[1416]={{84.4,80.3}}},cost={{"i",16885,5}},lvl=50,maxReputation={349,42000},qgs={6707},repeatable=1,g={
+[1416]={{84.4,80.3}}},cost={{"i",16885,5}},lvl=50,maxReputation={349,42000},qgs={6707},g={
 s(164139,20086,{b=1,f=36})}}),
+q(98529,{awp=16001,coords={
+[1416]={{84.4,80.3}}},cost={{"i",16885,5}},lvl=50,maxReputation={349,42000},qgs={6707},repeatable=1}),
 q(514,{coords={
 [1424]={{50.4,57}}},lvl=30,qgs={2277},qis={3521},r=2,sourceQuests={511}}),
 q(507,{coords={
@@ -19676,8 +19678,8 @@ q(362,{coords={
 [1420]={{61.73,52.3}}},lvl=7,qgs={1500},r=1,g={
 qo(1,{coords={
 [1420]={{47.6,40.2}}},crs={1657},providers={{"i",2831}}})}}),
-q(93030,{awp=16001,coords={
-[1420]={{17.6,67.4}}},lvl=50,qgs={276110},r=1,g={
+q(93030,{awp=16001,c={2},coords={
+[1420]={{17.6,67.4}}},lvl=50,qgs={276110},races={5},g={
 qo(1)}}),
 q(357,{coords={
 [1458]={{84.2,17.4}}},lvl=5,qgs={1498},r=1,sourceQuests={405},g={
