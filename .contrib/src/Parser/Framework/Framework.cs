@@ -2370,6 +2370,32 @@ namespace ATT
 										}
 									}
 								}
+
+								// Name the header from a Quest Line ("Storyline"), in every locale Wago has.
+								// Wago names replace the same locales of any hand-written text, which stays as a fallback.
+								if (header.TryGetValue("questLineID", out value))
+								{
+									long questLineID = Convert.ToInt64(value);
+									var localizedQuestLineNames = WagoData.GetLocalizedData<QuestLine>(questLineID);
+									if (localizedQuestLineNames != null && localizedQuestLineNames.TryGetValue("Name_lang", out var questLineNames))
+									{
+										var text = new Dictionary<string, object>();
+										if (header.TryGetValue("text", out object existingText))
+										{
+											if (existingText is IDictionary<string, object> existingLocales)
+											{
+												foreach (var locale in existingLocales) text[locale.Key] = locale.Value;
+											}
+											else text["en"] = existingText;
+										}
+										foreach (var locale in questLineNames) text[locale.Key] = locale.Value;
+										header["text"] = text;
+									}
+									else if (!header.ContainsKey("text"))
+									{
+										LogError($"Custom Header '{(header.TryGetValue("readable", out object readable) ? readable : key)}' uses questLineID {questLineID}, which has no QuestLine data for this flavour, and has no 'text' to fall back on.");
+									}
+								}
 								if (header.TryGetValue("icon", out value))
 								{
 									icons[key] = value.ToString().Replace("\\", "/");

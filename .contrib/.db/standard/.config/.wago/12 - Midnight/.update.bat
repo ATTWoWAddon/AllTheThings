@@ -25,6 +25,7 @@ call "%SHARED%" download ItemModifiedAppearance
 call "%SHARED%" download ItemXItemEffect
 call "%SHARED%" download ItemSearchName
 call "%SHARED%" download ModifierTree
+call "%SHARED%" download QuestLineXQuest
 call "%SHARED%" download SkillLineAbility
 call "%SHARED%" download SpellEffect
 call "%SHARED%" download TaxiNodes

@@ -464,7 +464,8 @@
 ---@class ATTHeaderDefinitionBase: ATTObjectMetadata
 ---@field lore? string|ATTLocalizationStringTable # Header lore as plain text or localized text with English.
 ---@field readable string # Human-readable parser label.
----@field text string|ATTLocalizationStringTable # Localized header text.
+---@field text? string|ATTLocalizationStringTable # Localized header text. Optional when `questLineID` is set.
+---@field questLineID? integer # QuestLine ("Storyline") ID; the Parser fills `text` from its localized Wago name.
 ---@field constant? string # Unique header constant.
 ---@field icon? string|FileID # Header icon texture path or file ID.
 ---@field sort? number # Header child-sorting setting.
@@ -3809,7 +3810,8 @@ createHeader = function(data)
 		print("INVALID HEADER: You must pass data into the createHeader function.");
 	elseif not data.readable then
 		print("INVALID HEADER (missing 'readable')", data.readable or (type(data.text) == "table" and data.text.en) or data.text);
-	elseif not (data.text and (type(data.text) == "string" or (type(data.text) == "table" and data.text.en))) then
+	elseif not (data.questLineID or (data.text and (type(data.text) == "string" or (type(data.text) == "table" and data.text.en)))) then
+		-- A header with a 'questLineID' gets its text from the QuestLine Wago data in the Parser.
 		print("INVALID HEADER", data.readable, data.text);
 	else
 		if data.constant then
@@ -3818,13 +3820,13 @@ createHeader = function(data)
 				data.constant = "_" .. data.constant;
 			end
 			if customHeadersByConstant[data.constant] then
-				error("ERROR: HEADER CONSTANT " .. data.constant .. " ALREADY ASSIGNED TO " .. customHeadersByConstant[data.constant].text.en .. ". Please double check that the header definitions are unique or reuse the same header.");
+				error("ERROR: HEADER CONSTANT " .. data.constant .. " ALREADY ASSIGNED TO " .. customHeadersByConstant[data.constant].readable .. ". Please double check that the header definitions are unique or reuse the same header.");
 			else
 				customHeadersByConstant[data.constant] = data;
 			end
 		end
 		if customHeadersByReadable[data.readable] then
-			error("ERROR: HEADER READABLE " .. data.readable .. " ALREADY ASSIGNED TO " .. customHeadersByReadable[data.readable].text.en .. ". Please double check that the header definitions are unique or reuse the same header.");
+			error("ERROR: HEADER READABLE " .. data.readable .. " ALREADY ASSIGNED TO " .. customHeadersByReadable[data.readable].readable .. ". Please double check that the header definitions are unique or reuse the same header.");
 		else
 			customHeadersByReadable[data.readable] = data;
 		end
@@ -4257,6 +4259,14 @@ CRIEVES_SUPER_COOL_HEADER = createHeader({
 	description = {
 		en = "This is just an example!",
 	},
+});
+
+-- A header named after a Quest Line ("Storyline" on Wowhead). The Parser fills its text
+-- from the QuestLine Wago table in every locale, so no hand-written text is needed.
+SOME_STORYLINE_HEADER = createHeader({
+	readable = "Some Storyline",
+	icon = 12345,
+	questLineID = 5359,	-- Zskera Vaults
 });
 ]]--
 local temporaryHeaderAssignments = {};

@@ -25,6 +25,7 @@ call "%SHARED%" download ItemModifiedAppearance
 call "%SHARED%" download ItemXItemEffect
 call "%SHARED%" download ItemSearchName
 call "%SHARED%" download ModifierTree
+call "%SHARED%" download QuestLineXQuest
 call "%SHARED%" download SkillLineAbility
 call "%SHARED%" download SpellEffect
 call "%SHARED%" download TaxiNodes
@@ -35,6 +36,7 @@ call "%SHARED%" download UiMapAssignment
 call "%SHARED%" download WorldMapOverlay
 
 call :downloadlocalized HolidayNames
+call :downloadlocalized QuestLine
 
 exit /b
 

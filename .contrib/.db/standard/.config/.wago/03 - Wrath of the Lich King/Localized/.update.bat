@@ -4,6 +4,7 @@ SET BUILD=%~1
 set "FORCE_OVERWRITE="
 if /i "%~2"=="force_overwrite" set "FORCE_OVERWRITE=1"
 call :downloadlocalized HolidayNames
+@REM call :downloadlocalized QuestLine
 exit /b
 
 :downloadlocalized
