@@ -1,5 +1,4 @@
 using ATT.DB.Types;
-using Csv;
 using System;
 using System.Collections;
 using System.Collections.Concurrent;
@@ -1086,14 +1085,6 @@ namespace ATT.DB
 		#endregion
 		#region Cache Helper
 		/// <summary>
-		/// The default CSV Options to use for Wago Data Modules.
-		/// </summary>
-		private static readonly CsvOptions DEFAULT_CSV_OPTIONS = new CsvOptions
-		{
-			AllowNewLineInEnclosedFieldValues = true
-		};
-
-		/// <summary>
 		/// The Cache class retains useful Type-specific data to ensure that the fastest parsing and data storage methods are utilized.
 		/// </summary>
 		/// <typeparam name="T">The subtype.</typeparam>
@@ -1102,7 +1093,6 @@ namespace ATT.DB
 			private static readonly object _lock = new object();
 			public static readonly Type ParseType = typeof(T);
 			public static readonly PropertyInfo[] AllProperties = ParseType.GetProperties();
-			public static readonly Dictionary<string, PropertyInfo> AllPropertiesByName = new Dictionary<string, PropertyInfo>();
 			public static readonly Dictionary<string, PropertyInfo> ExportableDataProperties;
 			public static readonly List<PropertyInfo> LocalizedProperties;
 			static Cache()
@@ -1119,7 +1109,6 @@ namespace ATT.DB
 					var localizedProperties = new List<PropertyInfo>();
 					foreach (var property in AllProperties)
 					{
-						AllPropertiesByName[property.Name] = property;
 						var dataAttribute = property.GetCustomAttribute<ExportableDataAttribute>();
 						if (dataAttribute != null)
 						{
@@ -1191,46 +1180,40 @@ namespace ATT.DB
 			/// </summary>
 			/// <param name="content">The content of the CSV.</param>
 			/// <param name="locale">The locale of the content within the CSV.</param>
-			/// <returns>The data contained within the CSV.</returns>
-			/// <exception cref="InvalidProgramException"></exception>
+			/// <exception cref="InvalidDataException">The CSV header or a record is malformed.</exception>
+			/// <exception cref="InvalidProgramException">A value cannot be converted to its table property type.</exception>
 			public static void LoadFromCSV(string content, string locale)
 			{
-				foreach (var line in CsvReader.ReadFromText(content, DEFAULT_CSV_OPTIONS))
+				using (var input = new StringReader(content))
 				{
-					T obj = (T)Activator.CreateInstance(ParseType);
-					foreach (var header in line.Headers)
+					var records = new CsvRecordReader(input, wago: true);
+					// Bind once per file. Like CSVCleaner, use the first exact header
+					// match and ignore columns absent from this version of the table.
+					var columns = new List<(int Index, PropertyInfo Property)>();
+					foreach (var property in AllProperties)
 					{
-						if (AllPropertiesByName.TryGetValue(header, out var property))
+						int index = records.Headers.IndexOf(property.Name);
+						if (index >= 0) columns.Add((index, property));
+					}
+
+					while (records.Read())
+					{
+						T obj = (T)Activator.CreateInstance(ParseType);
+						foreach (var (index, property) in columns)
 						{
-							if (line.HasColumn(header))
+							var value = records.Fields[index];
+							try
 							{
-								var value = line[header];
-								try
-								{
-									property.SetValue(obj, Convert.ChangeType(value, property.PropertyType, System.Globalization.CultureInfo.InvariantCulture));
-								}
-								catch (Exception ex)
-								{
-									throw new InvalidProgramException($"Failed converting property {ParseType.Name}.{property.Name} [{property.PropertyType.Name}] from: '{value}' [{value.GetType().Name}]", ex);
-								}
+								property.SetValue(obj, Convert.ChangeType(value, property.PropertyType, System.Globalization.CultureInfo.InvariantCulture));
+							}
+							catch (Exception ex)
+							{
+								throw new InvalidProgramException($"Failed converting property {ParseType.Name}.{property.Name} [{property.PropertyType.Name}] from: '{value}' [{value.GetType().Name}]", ex);
 							}
 						}
-						/*
-						else
-						{
-							Trace.WriteLine($"WAGO {ParseType.Name}: Missing property '{header}' in class.");
-						}
-						*/
+						CachedData.TryAdd(obj.ID, obj);
+						StoreLocalizedData(obj, locale);
 					}
-					if (CachedData.TryAdd(obj.ID, obj))
-					{
-						//Framework.LogWarn($"WagoData.Load.{ParseType.Name}.Add: {obj.ID}", line.Values);
-					}
-					else
-					{
-						//Framework.LogWarn($"WagoData.Load.{ParseType.Name}.Skip: {obj.ID}", line.Values);
-					}
-					StoreLocalizedData(obj, locale);
 				}
 
 				Framework.LogDebug($"INFO: Wago Type {ParseType.Name} Loaded with {CachedData.Count} entries");

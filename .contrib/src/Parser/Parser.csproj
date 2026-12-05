@@ -21,10 +21,10 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Remove="tests\**\*.cs" />
+    <Compile Include="..\Shared\CsvRecordReader.cs" Link="Shared\CsvRecordReader.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="System.Net.Http" />
-    <PackageReference Include="Csv" Version="[2.0.245]" />
     <PackageReference Include="KeraLua" Version="[1.4.11]" />
     <PackageReference Include="NLua" Version="[1.7.9]" />
   </ItemGroup>
