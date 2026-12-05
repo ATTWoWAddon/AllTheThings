@@ -11950,7 +11950,7 @@ q(8249,{coords={
 [1416]={{84.4,80.3}}},cost={{"i",16885,5}},lvl=50,maxReputation={349,42000},qgs={6707},g={
 s(164139,20086,{b=1,f=36})}}),
 q(98529,{awp=16001,coords={
-[1416]={{84.4,80.3}}},cost={{"i",16885,5}},lvl=50,maxReputation={349,42000},qgs={6707},repeatable=1}),
+[1416]={{84.4,80.3}}},cost={{"i",16885,5}},lvl=50,maxReputation={349,42000},qgs={6707},repeatable=1,sourceQuests={8249}}),
 q(514,{coords={
 [1424]={{50.4,57}}},lvl=30,qgs={2277},qis={3521},r=2,sourceQuests={511}}),
 q(507,{coords={
