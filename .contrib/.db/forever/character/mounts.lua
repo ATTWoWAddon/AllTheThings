@@ -638,3 +638,12 @@ root(ROOTS.Character, {
 		}),
 	}),
 });
+
+root(ROOTS.HiddenQuestTriggers, {
+	q(99366, {	-- Completed when turning in An Epic Ride (Night Elf)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(99367, {	-- Completed when turning in An Epic Ride (Night Elf)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+});
