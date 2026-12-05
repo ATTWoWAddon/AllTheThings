@@ -119,6 +119,8 @@ i(16242, 20028);	-- Enchant Chest - Major Intellect
 i(16221, 20026);	-- Enchant Chest - Major Stamina
 i(6342, 7443);		-- Enchant Chest - Minor Intellect
 i(274399, 1219587);	-- Enchant Cloak - Agility
+i(20732, 25081);	-- Enchant Cloak - Greater Fire Resistance
+i(20733, 25082);	-- Enchant Cloak - Greater Nature Resistance
 i(16216, 20014);	-- Enchant Cloak - Greater Resistance
 i(11206, 13882);	-- Enchant Cloak - Lesser Agility
 i(11098, 13522);	-- Enchant Cloak - Lesser Shadow Resistance
@@ -164,6 +166,7 @@ i(249482, 1248703);	-- Glimmering Staff
 i(16223, 20029);	-- Icy Chill
 i(249529, 1249128);	-- Idol of the Dream
 i(11165, 13655);	-- Lesser Elemental Slayer
+i(20754, 25127);	-- Lesser Mana Oil
 i(20753, 25126);	-- Lesser Wizard Oil
 i(249530, 1249152);	-- Libram of Holy Alacrity
 i(249494, 1249006);	-- Libram of Invocation
@@ -185,6 +188,7 @@ i(249532, 1249154);	-- Totem of Thunder
 i(249508, 1249069);	-- Truesilver Conduit
 i(249509, 1249070);	-- Twisting Essence Jar
 i(17725, 21931);	-- Winter's Might
+i(20755, 25128);	-- Wizard Oil
 i(274393, 1219579);	-- Enchant Off-Hand - Wisdom
 i(274394, 1219580);	-- Enchant 2H Weapon - Spellblasting
 i(249475, 1248459);	-- Enchant Bracer - Minor Healing Power
@@ -255,15 +259,11 @@ i(18259, 22749);	-- Enchant Weapon - Spell Power
 i(19446, 23801);	-- Enchant Bracer - Mana Regeneration
 i(19447, 23802);	-- Enchant Bracer - Healing Power
 -- Silithus P4
-i(20754, 25127);	-- Lesser Mana Oil
-i(20755, 25128);	-- Wizard Oil
 -- ZG
 i(20757, 25130);	-- Brilliant Mana Oil
 i(20756, 25129);	-- Brilliant Wizard Oil
 -- AQ
 i(20736, 25086);	-- Enchant Cloak - Dodge
-i(20732, 25081);	-- Enchant Cloak - Greater Fire Resistance
-i(20733, 25082);	-- Enchant Cloak - Greater Nature Resistance
 i(20734, 25083);	-- Enchant Cloak - Stealth
 i(20735, 25084);	-- Enchant Cloak - Subtlety
 i(20729, 25078);	-- Enchant Gloves - Fire Power

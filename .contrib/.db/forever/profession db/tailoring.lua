@@ -154,6 +154,7 @@ i(274008, 1292977);	-- Demonheart Leggings
 i(274010, 1292979);	-- Demonheart Spaulders
 i(7086, 8797);		-- Earthen Silk Belt
 i(22307, 27658);	-- Enchanted Mageweave Pouch
+i(22308, 27659);	-- Enchanted Runecloth Bag
 i(14630, 3857);		-- Enchanter's Cowl
 i(14492, 18437);	-- Felcloth Boots
 i(14496, 18442);	-- Felcloth Hood
@@ -425,7 +426,6 @@ i(0, 22813);		-- Gordok Ogre Suit
 -- Silithus P4
 i(22309, 27660);	-- Big Bag of Enchantment
 i(22310, 27724);	-- Cenarion Herb Bag
-i(22308, 27659);	-- Enchanted Runecloth Bag
 i(22312, 27725);	-- Satchel of Cenarius
 -- BRD
 i(17018, 20849);	-- Flarecore Gloves
