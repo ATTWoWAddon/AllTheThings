@@ -2,7 +2,7 @@
 param(
 	[Parameter(Mandatory = $true)]
 	[ValidateSet(
-		'runtime-lua', 'lua-tests', 'lua-locales', 'xml', 'documentation',
+		'runtime-lua', 'lua-tests', 'lua-locales', 'xml', 'xml-documentation', 'documentation',
 		'root-metadata', 'root-policy', 'root-scripts', 'editor-and-hooks',
 		'github-yaml', 'github-python', 'powershell', 'parser-test-sources',
 		'csharp-sources',
@@ -37,8 +37,25 @@ $groups = @{
 		Minimum = 1
 	}
 	'xml' = @{
-		Pathspecs = @('Bindings.xml', 'src/Settings/Settings.xml', 'src/UI/Windows/Windows.xml')
+		Pathspecs = @(
+			':(glob)**/*.xml',
+			':(glob)**/*.props',
+			':(glob)**/*.targets',
+			':(glob)**/*.resx',
+			':(glob)**/*.settings',
+			':(glob)**/App.config',
+			':(glob)**/app.config',
+			':(glob)**/*.exe.config',
+			':(glob)**/*.dll.config',
+			':(exclude,literal).contrib/.tools/Csv.xml',
+			':(exclude,literal).contrib/.tools/Database.xml',
+			':(exclude,literal).contrib/.tools/KeraLua.xml'
+		)
 		Required = @('Bindings.xml', 'src/Settings/Settings.xml', 'src/UI/Windows/Windows.xml')
+	}
+	'xml-documentation' = @{
+		Pathspecs = @('.contrib/.tools/Csv.xml', '.contrib/.tools/Database.xml', '.contrib/.tools/KeraLua.xml')
+		Required = @('.contrib/.tools/Csv.xml', '.contrib/.tools/Database.xml', '.contrib/.tools/KeraLua.xml')
 	}
 	'documentation' = @{
 		Pathspecs = @('AGENTS.md', 'CLAUDE.md', 'README.md', 'docs/deprecated-wow-api-audit.md')
@@ -482,6 +499,10 @@ try {
 	$failed = $false
 	for ($index = 0; $index -lt $batches.Count; $index++) {
 		$arguments = @('-ignore-defaults', '-no-color')
+		if ($Group -eq 'xml-documentation') {
+			# The formatter indents XML elements. The checker also sees literal text lines.
+			$arguments += '-disable-indent-size'
+		}
 		if ($VerboseChecker) { $arguments += '-verbose' }
 		if (-not [string]::IsNullOrEmpty($checkerConfigPath)) {
 			$arguments += @('-config', $checkerConfigPath)

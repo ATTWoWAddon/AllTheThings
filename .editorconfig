@@ -56,12 +56,13 @@ tab_width = unset
 trim_trailing_whitespace = unset
 insert_final_newline = unset
 
-[/{Bindings.xml,src/Settings/Settings.xml,src/UI/Windows/Windows.xml}]
+# XML documents and MSBuild files
+[{*.xml,*.csproj,*.props,*.targets,*.resx,*.settings,*.slnx,App.config,app.config,*.exe.config,*.dll.config}]
 charset = utf-8
 end_of_line = lf
-indent_style = tab
-indent_size = 4
-tab_width = 4
+indent_style = space
+indent_size = 2
+tab_width = 2
 trim_trailing_whitespace = true
 insert_final_newline = true
 
@@ -345,30 +346,12 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-[*.csproj]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 2
-tab_width = 2
-trim_trailing_whitespace = true
-insert_final_newline = true
-
 [*.sln]
 charset = utf-8-bom
 end_of_line = crlf
 indent_style = tab
 indent_size = 4
 tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-[*.slnx]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 2
-tab_width = 2
 trim_trailing_whitespace = true
 insert_final_newline = true
 
