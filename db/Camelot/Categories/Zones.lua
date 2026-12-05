@@ -11947,7 +11947,7 @@ q(533,{coords={
 [1424]={{63.24,20.68}}},lvl=29,qgs={2229},r=1,sourceQuests={498},g={
 qo(1,{crs={2240,2241},description="You can choose to bring Valik a drink or kill Syndicates until you get a missive to drop. Your choice.",providers={{"i",3601}}})}}),
 q(8249,{coords={
-[1416]={{84.4,80.3}}},cost={{"i",16885,5}},lvl=50,maxReputation={349,42000},qgs={6707},g={
+[1416]={{84.4,80.3}}},cost={{"i",16885,5}},lvl=50,qgs={6707},g={
 s(164139,20086,{b=1,f=36})}}),
 q(98529,{awp=16001,coords={
 [1416]={{84.4,80.3}}},cost={{"i",16885,5}},lvl=50,maxReputation={349,42000},qgs={6707},repeatable=1,sourceQuests={8249}}),

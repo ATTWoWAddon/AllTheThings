@@ -564,7 +564,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 			q(8249, {	-- Junkboxes Needed (1/2)
 				qg = 6707,	-- Fahrad <Grand Master Rogue>
 				coord = { 84.4, 80.3, MAP.ALTERAC_MOUNTAINS },
-				maxReputation = { FACTION_RAVENHOLDT, EXALTED },
 				cost = {{ "i", 16885, 5 }},	-- Heavy Junkbox
 				lvl = 50,
 				groups = {
