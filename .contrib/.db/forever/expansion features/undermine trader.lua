@@ -107,6 +107,23 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 							hqt(83958, name(HEADERS.NPC, 10363)),	-- General Drakkisath
 						}),
 					}),
+					inst(246, {	-- Scholomance
+						mapID = MAP.SCHOLOMANCE,
+						groups = sharedData({
+							isDaily = true,
+						},{
+							hqt(83974),	-- Vectus or Marduk Blackpool (TODO: which one)
+							hqt(83975),	-- Vectus or Marduk Blackpool (TODO: which one)
+							hqt(83976, name(HEADERS.NPC, 10508)),	-- Ras Frostwhisper
+							hqt(83977, name(HEADERS.NPC, 10505)),	-- Instructor Malicia
+							hqt(83978, name(HEADERS.NPC, 11261)),	-- Doctor Theolen Krastinov <The Butcher>
+							hqt(83979, name(HEADERS.NPC, 10901)),	-- Lorekeeper Polkelt
+							hqt(83980, name(HEADERS.NPC, 10507)),	-- The Ravenian
+							hqt(83981, name(HEADERS.NPC, 10504)),	-- Lord Alexei Barov
+							hqt(83982, name(HEADERS.NPC, 10502)),	-- Lady Illucia Barov
+							hqt(83983, name(HEADERS.NPC, 1853)),	-- Darkmaster Gandling
+						}),
+					}),
 					inst(236, {	-- Stratholme
 						mapID = MAP.STRATHOLME,
 						groups = sharedData({
