@@ -5,32 +5,7 @@ local L, settings = app.L, app.Settings;
 local ipairs, pairs, type, math_ceil, math_floor, math_max, math_min
 	= ipairs, pairs, type, math.ceil, math.floor, math.max, math.min;
 
--- Builds a settings page from a list of sections, with a live preview or notes beside them.
--- Each section is { title = "", options = { ... } } and each option is one of:
---	{ type = "check", key = "", text = "", tooltip = "" }
---	{ type = "slider", key = "", text = nil or "", tooltip = "", min = 0, max = 1, step = 1, format = "%.0f" }
---	{ type = "dropdown", key = "", text = "", choices = { { value = "", text = "" }, ... }, width = 90, labelWidth = nil }
---	{ type = "text", text = "" } for an explanation inside a section (not found by the settings search)
---		or with several choices: multi = true, isSelected = function(value) end, toggle = function(value) end, getText = function() end
---	{ type = "color", text = "", tooltip = "", get = function() return r, g, b, a end, OnClick = function() end }
---	{ type = "buttons", buttons = { { text = "", tooltip = "", OnClick = function() end, isActive = nil or function() end, usable = nil or function() end }, ... }, perRow = 3 }
--- Options can also have:
---	indent: number of indentation steps
---	requires: tooltip settings which must all be enabled for the option to be usable
---	requiresAny: tooltip settings of which at least one must be enabled
---	usable: function which must return true for the option to be usable
---	setting: a general setting, used instead of the tooltip setting 'key' (not for sliders)
---	inverse: the general setting is disabled while the check is enabled
---	get / set: used instead of the tooltip setting 'key' (not for sliders)
---	isChanged / reset: for options which have their own defaults
---	OnChanged: called after the option changed
---	OnRefresh: called whenever the option refreshes (checks and dropdowns), with the option's frame
---	advanced: only shown in the Advanced view, or while it's changed from the default
---	wip: marks a check as being worked on
---	search: text which the settings search uses for a slider without a text
--- Options with a tooltip setting show a dot while they differ from the default, which resets them.
--- The choices of a dropdown can also be a function which returns them.
--- A false option or section is skipped, so they can be written as 'condition and { ... } or false'.
+-- See docs/settings-pages.md for option types, settings bindings and page examples.
 
 -- Layout
 local COLUMN_WIDTH, SCROLLBAR_WIDTH, ASIDE_X = 366, 28, 384;
@@ -600,7 +575,7 @@ local function CreateNotes(page, notes)
 end
 
 ---@param page table # Settings page which receives the sections.
----@param sections table # Section and option definitions, see above.
+---@param sections table # Section and option definitions, see docs/settings-pages.md.
 ---@param aside? table # Shown beside the sections: { preview = title, Update = function(preview) } to add lines with preview:AddLine(left, right, options), or { notes = { { title = "", text = "" }, ... } }.
 ---@param column? table # Where the sections are when they share the page with something else: { left = 0, right = 0, top = 0, bottom = nil }.
 settings.CreateOptionSections = function(page, sections, aside, column)
