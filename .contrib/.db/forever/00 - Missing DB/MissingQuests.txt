@@ -942,9 +942,7 @@ q(84326),	-- CLASSIC:Diplomat Ring	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84327),	-- CLASSIC:A Diplomatic Mission	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84328),	-- CLASSIC:Repairing the Shard	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84329),	-- CLASSIC:The Convocation Assembles	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84330),	-- 	 CLASSIC:A Wee Bit O' Necromancy	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84331),	-- CLASSIC:The Miracle	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84332),	-- 	 CLASSIC:A Thane's Gratitude	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84338),	-- 	 CLASSIC:A Binding Contract	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84348),	-- 	 CLASSIC:Priority Target: Duke Tectonis	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84349),	-- 	 CLASSIC:Priority Target: Duke Searbrand	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -969,7 +967,6 @@ q(84410),	-- CLASSIC:Shrine of Cooperation	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84411),	-- CLASSIC:Diplomat Ring	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84412),	-- CLASSIC:A Diplomatic Mission	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84413),	-- CLASSIC:Repairing the Shard	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84414),	-- 	 CLASSIC:Send Me On Me Way!	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84415),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(84416),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(84417),	-- TBC:	 WOTLK:	 CATA:	 MOP:

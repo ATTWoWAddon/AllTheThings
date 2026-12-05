@@ -2232,6 +2232,7 @@ localize(ObjectNames, {
 	[442688] = "Cajón viejo",
 	[456814] = "Muestrario para terreno compuesto verticalmente",
 	[456815] = "Brida forrada de latón",
+	[462236] = "Arcón misterioso",
 	[463206] = "Libro",
 	[463209] = "Libro",
 	[463214] = "Libro",

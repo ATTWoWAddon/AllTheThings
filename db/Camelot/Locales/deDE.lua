@@ -2157,6 +2157,7 @@ localize(ObjectNames, {
 	[456682] = "Halbvergrabener Mech",
 	[456814] = "Vertikal zusammengesetzter Flickkorb",
 	[456815] = "Messingbeschlagener Falschmalschflansch",
+	[462236] = "Mysteriöse Truhe",
 	[463206] = "Buch",
 	[463207] = "Buch",
 	[463208] = "Buch",

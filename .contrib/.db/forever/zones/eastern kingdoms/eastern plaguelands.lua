@@ -104,11 +104,37 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 		}),
 		n(QUESTS, {
+			q(84332, {	-- A Thane's Gratitude
+				sourceQuest = 84414,	-- Send Me On Me Way
+				provider = { "o", 462236 },	-- Mysterious Chest
+				coord = { 27.4, 85.8, MAP.EASTERN_PLAGUELANDS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { PALADIN },
+				lvl = 54,
+				groups = {
+					i(227935),	-- Hammer of the Fallen Thane
+				},
+			}),
 			q(7621, {	-- A Warning
 				qg = 14494,	-- Eris Havenfire
 				coord = { 20.8, 18.4, MAP.EASTERN_PLAGUELANDS },
 				classes = { PRIEST },
 				lvl = 60,
+			}),
+			q(84330, {	-- A Wee Bit O' Necromancy
+				sourceQuest = 84319,	-- Oh No Ye Don't!
+				qg = 228619,	-- Orthas <Dwarven Spirit>
+				-- TODO: coord
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				maps = { MAP.STRATHOLME },
+				classes = { PALADIN },
+				lvl = 54,
+				groups = {
+					objective(1, {	-- 0/1 Necrotic Runestone
+						provider = { "i", 227690 },	-- Necrotic Runestone
+						cr = 10438,	-- Maleki the Pallid
+					}),
+				},
 			}),
 			q(97986, {	-- Argent Arbiter
 				sourceQuest = 8152,	-- Rapid Escape
@@ -649,7 +675,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				coord = { 61.3, 69.2, MAP.EASTERN_PLAGUELANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				classes = { PALADIN },
-				lvl = 50,
+				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Partially-Digested Plate Armor
 						provider = { "i", 227689 },	-- Partially-Digested Plate Armor
@@ -667,7 +693,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				coord = { 39.6, 66.3, MAP.EASTERN_PLAGUELANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				classes = { PALADIN },
-				lvl = 50,
+				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Ornate Warhammer
 						providers = {
@@ -756,6 +782,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				},
 			}),
 			--]=]
+			q(84414, {	-- Send Me On Me Way
+				sourceQuest = 84330,	-- A Wee Bit O' Necromancy
+				qg = 229018,	-- Rotting Dwarf Corpse
+				coord = { 27.4, 85.8, MAP.EASTERN_PLAGUELANDS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { PALADIN },
+				lvl = 54,
+				groups = {
+					objective(1, {	-- 0/1 Send Orthas' Spirit On His Way
+						provider = { "o", 462236 },	-- Mysterious Chest
+						coord = { 27.4, 85.8, MAP.EASTERN_PLAGUELANDS },
+					}),
+				},
+			}),
 			q(97987, {	-- Stormwind's High Order
 				sourceQuest = 98109,	-- Bleeding Edge
 				qg = 11706,	-- Adon

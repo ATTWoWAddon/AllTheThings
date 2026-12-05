@@ -14414,8 +14414,13 @@ prof(633,{c={4},g={
 o(179498,{coords={
 [1423]={{80.8,85.2},{83.8,80.1},{87.9,82.3}}},learnedAt=250,requireSkill=633})}}),
 h(-45,{
+q(84332,{awp=16001,c={2},coords={
+[1423]={{27.4,85.8}}},lvl=54,providers={{"o",462236}},sourceQuests={84414},g={
+s(224170,227935,{b=1,f=23})}}),
 q(7621,{c={5},coords={
 [1423]={{20.8,18.4}}},lvl=60,qgs={14494}}),
+q(84330,{awp=16001,c={2},lvl=54,maps={317},qgs={228619},sourceQuests={84319},g={
+qo(1,{crs={10438},providers={{"i",227690}}})}}),
 q(97986,{awp=16001,coords={
 [1423]={{80.6,57.8}}},lvl=53,qgs={16284},sourceQuests={8152}}),
 q(5503,{coords={
@@ -14518,10 +14523,10 @@ i(15876,{
 i(15875,{spellID=19690}),
 i(13852)})}}),
 q(84319,{awp=16001,c={2},coords={
-[1423]={{61.3,69.2}}},lvl=50,qgs={228619},sourceQuests={84318},g={
+[1423]={{61.3,69.2}}},lvl=54,qgs={228619},sourceQuests={84318},g={
 qo(1,{crs={8543,8545},providers={{"i",227689}}})}}),
 q(84318,{awp=16001,c={2},coords={
-[1423]={{39.6,66.3}}},description="Orthas appears after you kill a Slack-Jawed Ghoul, a dwarf-sized ghoul that wanders the zone.",lvl=50,qgs={228619},qis={227687},g={
+[1423]={{39.6,66.3}}},description="Orthas appears after you kill a Slack-Jawed Ghoul, a dwarf-sized ghoul that wanders the zone.",lvl=54,qgs={228619},qis={227687},g={
 qo(1,{coords={
 [1423]={{61.3,69.2}}},providers={{"i",227686},{"o",461639}}})}}),
 q(97988,{awp=16001,coords={
@@ -14537,6 +14542,10 @@ q(5941,{coords={
 [1423]={{81.4,59.8}}},lvl=50,qgs={11063},qis={15314},sourceQuests={5206}}),
 q(6147,{coords={
 [1423]={{88.2,86.2}}},lvl=56,qgs={11898},r=1,sourceQuests={6146}}),
+q(84414,{awp=16001,c={2},coords={
+[1423]={{27.4,85.8}}},lvl=54,qgs={229018},sourceQuests={84330},g={
+qo(1,{coords={
+[1423]={{27.4,85.8}}},providers={{"o",462236}}})}}),
 q(97987,{awp=16001,coords={
 [1423]={{58.4,17.2}}},lvl=53,qgs={11706},r=2,sourceQuests={98109},g={
 i(281286,{b=1,f=51}),

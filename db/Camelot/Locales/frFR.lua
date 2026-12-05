@@ -2160,6 +2160,7 @@ localize(ObjectNames, {
 	[456682] = "Méca à moitié enterré",
 	[456814] = "Bougies à disposition verticales",
 	[456815] = "Pan de protection thermique en airain",
+	[462236] = "Coffre mystérieux",
 	[463206] = "Livre",
 	[463207] = "Livre",
 	[463208] = "Livre",
