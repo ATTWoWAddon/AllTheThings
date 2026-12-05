@@ -85,6 +85,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				minReputation = { FACTION_CENARION_CIRCLE, HONORED },
 				cost = { { "i", 20515, 1 } },	-- Abyssal Scepter
 				lvl = 58,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					i(22725),	-- Band of Cenarius
 				},
@@ -182,6 +183,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 			}),
 			q(8382, {	-- Armaments of War [DRUID]
 				sourceQuest = 8315,	-- The Calling
@@ -280,6 +282,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_A,
@@ -294,6 +297,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_H,
@@ -305,6 +309,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_A,
@@ -316,6 +321,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_H,
@@ -332,6 +338,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 21245,	-- Tactical Task Briefing I (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Azure Templar slain
 						provider = { "n", 15211 },	-- Azure Templar <Abyssal Council>
@@ -350,6 +357,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_A,
@@ -365,6 +373,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_H,
@@ -376,6 +385,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_A,
@@ -387,6 +397,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_H,
@@ -480,6 +491,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qg = 15540,	-- Windcaller Kaldon
 				coord = { 50.0, 36.4, MAP.SILITHUS },
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 			}),
 			q(8573, {	-- Champion's Battlegear
 				sourceQuest = 8800,	-- Cenarion Battlegear
@@ -494,6 +506,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					i(21188),	-- Fist of Cenarius
 					i(21190),	-- Wrath of Cenarius
@@ -504,6 +517,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 20945,	-- Tactical Task Briefing II (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Crimson Templar slain
 						provider = { "n", 15209 },	-- Crimson Templar <Abyssal Council>
@@ -559,6 +573,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_A,
@@ -573,6 +588,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_A,
@@ -588,6 +604,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 55,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_H,
@@ -614,6 +631,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Earthen Templar slain
 						provider = { "n", 15307 },	-- Earthen Templar <Abyssal Council>
@@ -640,6 +658,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_A,
@@ -654,6 +673,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_H,
@@ -665,12 +685,14 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					q(8508, {	-- Field Duty Papers (A)
 						qg = 15440,	-- Captain Blackanvil <Ironforge Brigade Captain>
 						coord = { 33.2, 52.1, MAP.SILITHUS },
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 						groups = {
 							objective(1, {	-- 0/1 Signed Field Duty Papers
 								questID = 8507,	-- Field Duty (A)
@@ -693,6 +715,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					q(8732, {	-- Field Duty Papers (H)
 						qg = 15612,	-- Krug Skullsplit
@@ -700,6 +723,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 54,
+						timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 						groups = {
 							objective(1, {	-- 0/1 Signed Field Duty Papers
 								questID = 8731,	-- Field Duty (H)
@@ -762,6 +786,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_A,
@@ -776,6 +801,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_H,
@@ -802,6 +828,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 21167,	-- Tactical Task Briefing VIII (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Hive'Ashi Scout Report
 						provider = { "i", 21161 },	-- Hive'Ashi Scout Report
@@ -816,6 +843,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 21166,	-- Tactical Task Briefing VII (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Hive'Regal Scout Report
 						provider = { "i", 21160 },	-- Hive'Regal Scout Report
@@ -830,6 +858,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 21165,	-- Tactical Task Briefing VI (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Hive'Zora Scout Report
 						provider = { "i", 21158 },	-- Hive'Zora Scout Report
@@ -844,6 +873,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 20947,	-- Tactical Task Briefing IV (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Hoary Templar slain
 						provider = { "n", 15212 },	-- Hoary Templar <Abyssal Council>
@@ -1019,6 +1049,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_A,
@@ -1033,6 +1064,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_H,
@@ -1103,6 +1135,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					i(21184),	-- Deeprock Bracers
 					i(21185),	-- Earthcalm Orb
@@ -1150,6 +1183,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/30 Hive'Ashi Defender slain
 						provider = { "n", 11722 },	-- Hive'Ashi Defender
@@ -1164,6 +1198,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/30 Hive'Ashi Sandstalker slain
 						provider = { "n", 11723 },	-- Hive'Ashi Sandstalker
@@ -1175,6 +1210,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 20941,	-- Combat Task Briefing XII (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/30 Hive'Ashi Stinger slain
 						provider = { "n", 11698 },	-- Hive'Ashi Stinger
@@ -1186,6 +1222,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 20942,	-- Combat Task Briefing III (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/30 Hive'Ashi Worker slain
 						provider = { "n", 11721 },	-- Hive'Ashi Worker
@@ -1197,6 +1234,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 21252,	-- Combat Task Briefing VIII (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/30 Hive'Regal Ambusher slain
 						provider = { "n", 11730 },	-- Hive'Regal Ambusher
@@ -1208,6 +1246,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 21256,	-- Combat Task Briefing XI (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/30 Hive'Regal Burrower slain
 						provider = { "n", 11731 },	-- Hive'Regal Burrower
@@ -1219,6 +1258,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 21255,	-- Combat Task Briefing X (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/30 Hive'Regal Slavemaker slain
 						provider = { "n", 11733 },	-- Hive'Regal Slavemaker
@@ -1230,6 +1270,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 21253,	-- Combat Task Briefing IX (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/30 Hive'Regal Spitfire slain
 						provider = { "n", 11732 },	-- Hive'Regal Spitfire
@@ -1241,6 +1282,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 21249,	-- Combat Task Briefing V (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/30 Hive'Zora Hive Sister slain
 						provider = { "n", 11729 },	-- Hive'Zora Hive Sister
@@ -1252,6 +1294,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 21248,	-- Combat Task Briefing IV (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/30 Hive'Zora Reaver slain
 						provider = { "n", 11728 },	-- Hive'Zora Reaver
@@ -1263,6 +1306,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 21251,	-- Combat Task Briefing VII (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/30 Hive'Zora Tunneler slain
 						provider = { "n", 11726 },	-- Hive'Zora Tunneler
@@ -1274,6 +1318,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 21250,	-- Combat Task Briefing VI (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/30 Hive'Zora Waywatcher slain
 						provider = { "n", 11725 },	-- Hive'Zora Waywatcher
@@ -1308,6 +1353,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 20948,	-- Tactical Task Briefing V (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/1 The Duke of Cynders slain
 						provider = { "n", 15206 },	-- The Duke of Cynders <Abyssal Council>
@@ -1334,6 +1380,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_A,
@@ -1349,6 +1396,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_H,
@@ -1359,6 +1407,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				coord = { 52.1, 39.1, MAP.SILITHUS },
 				maps = { MAP.RUINS_OF_AHNQIRAJ, MAP.ZULGURUB },
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Venoxis's Venom Sac
 						provider = { "i", 22216 },	-- Venoxis's Venom Sac
@@ -1435,6 +1484,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					i(21515),	-- Mark of Remulos
 				},
@@ -1450,6 +1500,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 20943,	-- Tactical Task Briefing X (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Twilight Battle Orders
 						provider = { "i", 20803 },	-- Twilight Battle Orders
@@ -1473,6 +1524,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qs = 20944,	-- Tactical Task Briefing IX (QS!)
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Twilight Marauder Morna slain
 						provider = { "n", 15541 },	-- Twilight Marauder Morna <Twilight's Hammer>
@@ -1516,6 +1568,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_A,
@@ -1530,6 +1583,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_H,
@@ -1557,6 +1611,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					i(21181),	-- Grace of Earth
 					i(21182),	-- Band of Earthen Might
@@ -1575,6 +1630,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 				repeatable = true,
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
 					i(21178),	-- Gloves of Earthen Power
 					i(21179),	-- Band of Earthen Wrath
