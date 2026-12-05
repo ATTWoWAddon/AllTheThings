@@ -2279,6 +2279,7 @@ localize(ObjectNames, {
 	[656789] = "Verlorene Transportkiste",
 	[656815] = "Alter Kleiderschrank",
 	[657380] = "Silberblatt",
+	[657383] = "Erdwurzel",
 	[658115] = "Verlorene Transportkiste",
 	[658116] = "Verlorene Transportkiste",
 	[658117] = "Verlorene Transportkiste",

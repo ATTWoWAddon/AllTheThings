@@ -1680,6 +1680,7 @@ localize(ObjectNames, {
 	[181672] = "Effige dell'Uomo di Paglia",
 	[201579] = "Frammento a Incastro",
 	[657380] = "Fogliargenta",
+	[657383] = "Bulboterro",
 })
 for key,value in pairs({
 	[3] = "Saldo Battle.net",
