@@ -1,5 +1,5 @@
 @echo off
-SET BUILD=3.80.2.70522
+SET BUILD=3.80.2.71312
 @REM Pass "force_overwrite" to refresh files already downloaded for this build.
 set "FORCE_OVERWRITE="
 if /i "%~1"=="force_overwrite" set "FORCE_OVERWRITE=1"

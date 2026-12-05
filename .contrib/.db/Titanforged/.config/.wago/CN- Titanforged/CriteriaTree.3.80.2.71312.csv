@@ -4062,42 +4062,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 121675,,0,1,8,0,0,0
 121676,Zul'jin,121675,1,0,3255,0,2
 121677,"Blood of the Warlord",121675,1,0,4492,0,2
-121678,,0,1,8,0,0,0
+121678,"Kill Magtheridon",0,1,8,0,0,2
 121679,Magtheridon,121678,1,0,3257,0,2
-121680,"The Fall of Magtheridon",121678,1,0,4496,0,2
-121681,"Aegis of the Vindicator",121678,1,0,4879,0,2
-121682,"Cloak of the Pit Stalker",121678,1,0,4880,0,2
-121683,"Pit Lord's Satchel",121678,1,0,4907,0,2
-121684,"Eye of Magtheridon",121678,1,0,4883,0,2
-121685,"Glaive of the Pit",121678,1,0,4884,0,2
-121686,"Cyclone Breastplate",121678,1,0,4890,0,2
-121687,"Cyclone Chestguard",121678,1,0,4891,0,2
-121688,"Cyclone Hauberk",121678,1,0,4892,0,2
-121689,"Justicar Breastplate",121678,1,0,4893,0,2
-121690,"Justicar Chestpiece",121678,1,0,4895,0,2
-121691,"Girdle of the Endless Pit",121678,1,0,4942,0,2
-121692,"Chestguard of Malorne",121678,1,0,4898,0,2
-121693,"Warbringer Breastplate",121678,1,0,4902,0,2
-121694,"Demon Stalker Harness",121678,1,0,4904,0,2
-121695,"Voidheart Robe",121678,1,0,4906,0,2
-121696,"Liar's Tongue Gloves",121678,1,0,4886,0,2
-121697,"Breastplate of Malorne",121678,1,0,4897,0,2
-121698,"Vestments of the Aldor",121678,1,0,4905,0,2
-121699,"Trial of the Naaru: Magtheridon",121678,1,0,4939,0,2
-121700,"Shroud of the Incarnate",121678,1,0,4901,0,2
-121701,"Trial of the Naaru: Magtheridon",121678,1,0,4494,0,2
-121702,"The Fall of Magtheridon",121678,1,0,4495,0,2
-121703,"Crystalheart Pulse-Staff",121678,1,0,4881,0,2
-121704,"Eredar Wand of Obliteration",121678,1,0,4882,0,2
-121705,"Karaborian Talisman",121678,1,0,4885,0,2
-121706,"Justicar Chestguard",121678,1,0,4894,0,2
-121707,"Soul-Eater's Handwraps",121678,1,0,4887,0,2
-121708,"Chestpiece of Malorne",121678,1,0,4899,0,2
-121709,"Robes of the Incarnate",121678,1,0,4900,0,2
-121710,"Thundering Greathelm",121678,1,0,4889,0,2
-121711,"Netherblade Chestpiece",121678,1,0,4896,0,2
-121712,"Terror Pit Girdle",121678,1,0,4888,0,2
-121713,"Warbringer Chestguard",121678,1,0,4903,0,2
 121714,,0,0,4,0,0,0
 121715,"Win Eye of the Storm.",121714,1,0,5745,0,2
 121716,,0,0,4,0,0,0
@@ -6258,40 +6224,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 123871,"Master Sergeant",123870,0,0,723,0,2
 123872,,0,0,4,0,0,0
 123873,"Level to 80",123872,80,0,5218,0,2
-123874,,0,1,8,0,0,0
+123874,"Kill Gruul",0,1,8,0,0,2
 123875,"Gruul the Dragonkiller",123874,1,0,3256,0,2
-123876,"Gauntlets of Martial Perfection",123874,1,0,4915,0,2
-123877,"Gauntlets of the Dragonslayer",123874,1,0,4916,0,2
-123878,"Cowl of Nature's Breath",123874,1,0,4912,0,2
-123879,"Dragonspine Trophy",123874,1,0,4913,0,2
-123880,"Eye of Gruul",123874,1,0,4914,0,2
-123881,"Gronn-Stitched Girdle",123874,1,0,4917,0,2
-123882,"Shuriken of Negation",123874,1,0,4918,0,2
-123883,"Teeth of Gruul",123874,1,0,4919,0,2
-123884,"Windshear Boots",123874,1,0,4920,0,2
-123885,"Cyclone Kilt",123874,1,0,4921,0,2
-123886,"Cyclone Legguards",123874,1,0,4922,0,2
-123887,"Cyclone War-Kilt",123874,1,0,4923,0,2
-123888,"Justicar Leggings",123874,1,0,4925,0,2
-123889,"Justicar Legguards",123874,1,0,4926,0,2
-123890,"Netherblade Breeches",123874,1,0,4927,0,2
-123891,"Collar of Cho'gall",123874,1,0,4911,0,2
-123892,"Britches of Malorne",123874,1,0,4928,0,2
-123893,"The Cudgel of Kar'desh",123874,1,0,4493,0,2
-123894,"Greaves of Malorne",123874,1,0,4929,0,2
-123895,"Legguards of Malorne",123874,1,0,4930,0,2
-123896,"Trousers of the Incarnate",123874,1,0,4932,0,2
-123897,"Warbringer Greaves",123874,1,0,4933,0,2
-123898,"Warbringer Legguards",123874,1,0,4934,0,2
-123899,"Demon Stalker Greaves",123874,1,0,4935,0,2
-123900,"Voidheart Leggings",123874,1,0,4937,0,2
-123901,"Earthen Signet",123874,1,0,9079,0,2
-123902,"Aldori Legacy Defender",123874,1,0,4908,0,2
-123903,"Bloodmaw Magus-Blade",123874,1,0,4910,0,2
-123904,"Justicar Greaves",123874,1,0,4924,0,2
-123905,"Leggings of the Incarnate",123874,1,0,4931,0,2
-123906,"Legwraps of the Aldor",123874,1,0,4936,0,2
-123907,"Axe of the Gronn Lords",123874,1,0,4909,0,2
 123908,,0,0,4,0,0,0
 123909,"Expert Riding",123908,3,0,1872,0,2
 123910,,0,0,4,0,0,0
