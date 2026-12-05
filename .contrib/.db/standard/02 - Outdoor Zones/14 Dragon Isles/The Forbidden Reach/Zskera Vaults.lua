@@ -5,19 +5,7 @@
 local ZSKERA_VAULTS = createHeader({
 	readable = "Zskera Vaults",
 	icon = 4638590,
-	text = {
-		en = "Zskera Vaults",
-		de = "Gewölbe von Zskera",
-		es = "Cámaras de Zskera",
-		-- TODO: mx = "",
-		fr = "Caveaux de Zskera",
-		it = "Cripte di Zskera",
-		ko = "지스케라 금고",
-		pt = "Câmaras de Zskera",
-		ru = "Зкерские хранилища",
-		cn = "兹斯克拉宝库",
-		tw = "澤斯克拉密庫",
-	},
+	questLineID = 5359,	-- Zskera Vaults
 });
 
 maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
