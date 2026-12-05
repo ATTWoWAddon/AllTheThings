@@ -230,6 +230,8 @@ local function CreateRunner(name)
 				while func do
 					perFrame = perFrame - 1;
 					params = ParameterBucketQueue[RunIndex];
+					local Timing = app.Timing
+					local started = Timing and Timing.Enabled and Timing.Begin()
 					if params then
 						-- app.PrintDebug("FRC.Run.N."..name,RunIndex,unpack(params))
 						xpcall(func, err, unpack(params));
@@ -237,6 +239,7 @@ local function CreateRunner(name)
 						-- app.PrintDebug("FRC.Run.1."..name,RunIndex,ParameterSingleQueue[RunIndex])
 						xpcall(func, err, ParameterSingleQueue[RunIndex]);
 					end
+					if started then Timing.End(Timing.GetStepName(name, func), started) end
 					-- app.PrintDebug("FRC.Done."..name,RunIndex)
 					if perFrame <= 0 then
 						-- app.PrintDebug("FRC.Yield."..name,"Qi",QueueIndex,"Ri",RunIndex,"@",Config.PerFrame)
@@ -300,6 +303,8 @@ local function CreateRunner(name)
 					error("Must be a 'function' type!")
 				end
 				FunctionQueue[QueueIndex] = func;
+				local Timing = app.Timing
+				if Timing and Timing.Enabled then Timing.NameCallback(func) end
 				-- app.PrintDebug("FR.Run."..name,QueueIndex,...)
 				local arrs = select("#", ...);
 				if arrs == 1 then
@@ -320,6 +325,8 @@ local function CreateRunner(name)
 				error("Must be a 'function' type!")
 			end
 			FunctionQueue[QueueIndex] = func;
+			local Timing = app.Timing
+			if Timing and Timing.Enabled then Timing.NameCallback(func) end
 			-- app.PrintDebug("FR.Queue."..name,QueueIndex,...)
 			local arrs = select("#", ...);
 			if arrs == 1 then

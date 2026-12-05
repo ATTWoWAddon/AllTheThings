@@ -7,7 +7,8 @@
 --   /run AllTheThings.Timing.Stop()		stops recording; the totals stay for Report
 --   /run AllTheThings.Timing.StartOnNextLoad()	records from the next login or /reload on, to see the startup work
 -- Totals overlap: e.g. a Window update which runs from a Callback counts in both.
--- Callbacks are named after the file and line which scheduled them.
+-- Callbacks and runner steps are named after the file and line which scheduled them.
+-- Event handlers are named 'Event #n': the n-th handler registered for that event, in load order.
 -- Memory is the growth of the Lua heap while an entry point ran. The collector also runs meanwhile,
 -- so it is a lower bound; a run in which the heap shrank counts as 0 kB.
 local appName, app = ...;
@@ -68,7 +69,7 @@ Timing.NameCallback = function(method)
 	local name = "unknown"
 	for line in (debugstack(3, 6, 0) or ""):gmatch("[^\n]+") do
 		local file, lineNumber = line:match("([^/\\%[%]\"]+%.lua)[%]\"]*:(%d+)")
-		if file and file ~= "Callback.lua" and file ~= "Timing.lua" then
+		if file and file ~= "Callback.lua" and file ~= "Timing.lua" and file ~= "Runner.lua" then
 			name = file .. ":" .. lineNumber
 			break
 		end
@@ -77,6 +78,35 @@ Timing.NameCallback = function(method)
 end
 Timing.GetCallbackName = function(method)
 	return CallbackNames[method] or "unknown"
+end
+-- Gives a function a known name, unless it already has one
+Timing.SetCallbackName = function(method, name)
+	if not CallbackNames[method] then CallbackNames[method] = name end
+end
+-- The row names are cached, so that a step which runs thousands of times builds its name once
+local HandlerNames = setmetatable({}, { __index = function(t, eventName)
+	local names = setmetatable({}, { __index = function(names, i)
+		local name = "handler: " .. eventName .. " #" .. i
+		names[i] = name
+		return name
+	end })
+	t[eventName] = names
+	return names
+end })
+Timing.GetHandlerName = function(eventName, i)
+	return HandlerNames[eventName][i]
+end
+local StepNames = setmetatable({}, { __index = function(t, runnerName)
+	local names = setmetatable({}, { __mode = "k", __index = function(names, method)
+		local name = "runner step: " .. runnerName .. " > " .. (CallbackNames[method] or "unknown")
+		names[method] = name
+		return name
+	end })
+	t[runnerName] = names
+	return names
+end })
+Timing.GetStepName = function(runnerName, method)
+	return StepNames[runnerName][method]
 end
 local function ApplyEventHook()
 	-- lib/EventRegistration picks its OnEvent function from this state

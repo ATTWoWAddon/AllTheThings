@@ -438,6 +438,13 @@ local function HandleEvent(eventName, ...)
 		QueuedEvents[eventName] = true
 		-- DebugStartRunnerEvent(eventName,...)
 		-- Run(DebugRunnerEventStart, eventName, handlerCount, ...)
+		local Timing = app.Timing
+		if Timing and Timing.Enabled then
+			-- name the handlers for the recording, since they are all queued from here
+			for i=1,handlerCount do
+				Timing.SetCallbackName(handlers[i], Timing.GetHandlerName(eventName, i))
+			end
+		end
 		for i=1,handlerCount do
 			-- Debug ONLY
 			-- Run(function(...) DebugStartHandler(eventName,"Handler",i) handlers[i](...) DebugEndHandler(eventName,"Handler",i,"Done") end, ...)
@@ -450,10 +457,19 @@ local function HandleEvent(eventName, ...)
 		-- DebugEventStart(eventName, handlerCount, ...)
 		local Timing = app.Timing
 		local started = Timing and Timing.Enabled and Timing.Begin()
-		for i=1,handlerCount do
-			-- DebugStartHandler("Handler",i)
-			handlers[i](...)
-			-- DebugEndHandler("Handler",i,"Done")
+		if started then
+			-- while recording, each handler is timed as well
+			for i=1,handlerCount do
+				local handlerStarted = Timing.Begin()
+				handlers[i](...)
+				Timing.End(Timing.GetHandlerName(eventName, i), handlerStarted)
+			end
+		else
+			for i=1,handlerCount do
+				-- DebugStartHandler("Handler",i)
+				handlers[i](...)
+				-- DebugEndHandler("Handler",i,"Done")
+			end
 		end
 		-- DebugEventDone(eventName)
 		if started then Timing.End("ATT event: " .. eventName, started) end
