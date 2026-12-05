@@ -142,9 +142,14 @@ docs export-ignore
 /setup.cfg text eol=lf
 
 # Documentation
+/.contrib/.db/**/*.md text eol=lf
+"/.contrib/Harvesters/Database Harvester/README.md" text eol=lf
 /.contrib/Standard.md text eol=lf
 /docs/deprecated-wow-api-audit.md text eol=lf
+/docs/lorewalking-ptr.md text eol=lf
 /docs/objectdb.md text eol=lf
+/docs/registering-pets-and-mounts.md text eol=lf
+/docs/settings-pages.md text eol=lf
 
 # VS Code workspace configuration
 /.vscode/*.json text eol=lf

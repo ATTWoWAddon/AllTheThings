@@ -1044,17 +1044,7 @@ local n = function(creatureID, speciesID)
 	return pet;
 end
 
--- If the pet is obtained from an item, use i(itemID, speciesID);
--- If the pet can be caught through pet battle use n(creatureID, speciesID);
--- Otherwise use i(0, speciesID);	example if the pet is obtained from store.
--- At the end the comment should contain the pet name not npc or item name.
--- To acquire itemID, creatureID and speciesID one can use wowhead. If you want speciesID from wowhead it can be found in "Summoned by" tab.
--- To manually collect the speciesID in-game (live or PTR):
-	-- /dump C_PetJournal.FindPetIDByName("Cypress")
--- The speciesID can also be found via various addons
-	-- In the Rematch options, make sure "Show Species ID & Ability ID" is checked.
-	-- The speciesID is the number by the icon that looks like a cogwheel on the card that pops up when you hover over a pet.
--- MissingIDs also host speciesIDs that are still missing in our database. For a full list of speciesID see Database Harvester > Raw > Pets.txt
+-- For registration examples and ID lookups, see ../../../../docs/registering-pets-and-mounts.md.
 
 -- #if ANYCLASSIC
 -----------------

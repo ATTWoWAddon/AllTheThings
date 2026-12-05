@@ -5,20 +5,8 @@ local settings = app.Settings;
 local ipairs, math_ceil, math_floor, math_max
 	= ipairs, math.ceil, math.floor, math.max;
 
--- Builds a page with a list of checkboxes in collapsible groups. Each group's header can toggle everything in it.
---	list.text: shown above the groups
---	list.top: height to leave free at the top of the page, e.g. for buttons
---	list.columns: number of columns, 1 by default
---	list.usable: function which must return true for the checkboxes to be usable
---	list.groups: { { title = "", text = nil or "", collapsed = false, items = { ... } }, ... }
--- Each item has a text, tooltip, get and set, and optionally:
---	description: shown beside it, for a list with a single column
---	indent: number of indentation steps
---	usable: function which must return true for the item to be usable
---	isDefault: function, colors the text of what's enabled by default
---	isChanged: function, whether it differs from the default
---	fixed: function, the group's header leaves it alone while it returns true
--- A false group or item is skipped.
+-- See docs/settings-pages.md for check list groups, item fields and bulk toggles.
+
 local PAGE_WIDTH, ROW_HEIGHT, HEADER_HEIGHT, SECTION_GAP, INDENT, DESCRIPTION_X = 656, 20, 21, 8, 14, 230;
 
 local function IsUsable(list, item)
