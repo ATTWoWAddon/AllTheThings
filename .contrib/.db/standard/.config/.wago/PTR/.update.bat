@@ -1,56 +1,91 @@
 @echo off
-
-@REM Delete all other files first
-del /Q "%1*.csv"
-
-@REM Download new file versions
-call :download Achievement
-call :download AreaTable
-call :download ArtifactAppearance
-call :download BattlePetSpecies
-call :download ContentTuning
-call :download Criteria
-call :download CriteriaTree
-call :download GlyphProperties
-call :downloadrenamed Holiday Holidays
-call :download HouseDecor
-call :download Item
-call :downloadcleaned ItemBonus
-call :download ItemEffect
-call :download ItemModifiedAppearance
-call :download ItemXItemEffect
-call :download ItemSearchName
-call :download ModifierTree
+setlocal EnableExtensions DisableDelayedExpansion
+set "DOWNLOAD_FAILED="
+pushd "%~dp0"
+if errorlevel 1 goto :cannot_enter
+set "SHARED=%~dp0..\..\..\..\..\.tools\.wago.update.bat"
+set "LOCALES=deDE esES esMX frFR itIT koKR ptBR ruRU zhCN zhTW"
+@REM Refresh current PTR CSVs and remove stale matches only after every download succeeds.
+call "%SHARED%" downloadptr Achievement
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr AreaTable
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr ArtifactAppearance
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr BattlePetSpecies
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr ContentTuning
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr Criteria
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr CriteriaTree
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr GlyphProperties
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptrrenamed Holiday Holidays
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr HouseDecor
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr Item
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptrcleaned ItemBonus
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr ItemEffect
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr ItemModifiedAppearance
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr ItemXItemEffect
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr ItemSearchName
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr ModifierTree
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
 call :downloadlocalized QuestLine
-call :download QuestLineXQuest
-call :download SkillLineAbility
-call :downloadcleaned SpellEffect
-call :download TaxiNodes
-call :download TransmogSet
-call :download TransmogSetItem
-call :download UiMap
-call :download UiMapAssignment
-call :download WorldMapOverlay
-
-exit /b
-
-:download
-curl -o "%1.csv" "https://wago.tools/db2/%1/csv?useHotfixes"
-exit /b
-
+call "%SHARED%" downloadptr QuestLineXQuest
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr SkillLineAbility
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptrcleaned SpellEffect
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr TaxiNodes
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr TransmogSet
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr TransmogSetItem
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr UiMap
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr UiMapAssignment
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadptr WorldMapOverlay
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+if defined DOWNLOAD_FAILED goto :download_failed
+call :remove_obsolete "%~1"
+popd
+endlocal & exit /b 0
+:download_failed
+popd
+endlocal & exit /b 1
+:cannot_enter
+endlocal & exit /b 1
 :downloadlocalized
-call :download %1
-for %%L in (deDE esES esMX frFR itIT koKR ptBR ruRU zhCN zhTW) do curl -o "%1.%%L.csv" "https://wago.tools/db2/%1/csv?locale=%%L&useHotfixes"
-exit /b
-
-:downloadrenamed
-curl -o "%1.csv" "https://wago.tools/db2/%2/csv?useHotfixes"
-exit /b
-
-:downloadcleaned
-call :download %1
-echo Cleaning %1...
-cd "..\..\..\..\..\.tools\"
-call "CSVCleaner.exe" "%~dp0\%1.csv" "%1.regex"
-cd /d "%~dp0"
-exit /b
+call "%SHARED%" downloadptr %~1
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+for %%L in (%LOCALES%) do (
+	call "%SHARED%" downloadptrlocale %~1 %%L
+	if errorlevel 1 set "DOWNLOAD_FAILED=1"
+)
+exit /b 0
+:remove_obsolete
+set "DELETE_PREFIX=%~1"
+if defined DELETE_PREFIX goto :remove_matching
+for %%F in (*.csv) do if exist "%%~fF" call :delete_if_stale "%%~fF"
+exit /b 0
+:remove_matching
+for %%F in ("%DELETE_PREFIX%*.csv") do if exist "%%~fF" call :delete_if_stale "%%~fF"
+exit /b 0
+:delete_if_stale
+for %%K in (Achievement.csv AreaTable.csv ArtifactAppearance.csv BattlePetSpecies.csv ContentTuning.csv Criteria.csv CriteriaTree.csv GlyphProperties.csv Holiday.csv HouseDecor.csv Item.csv ItemBonus.csv ItemEffect.csv ItemModifiedAppearance.csv ItemXItemEffect.csv ItemSearchName.csv ModifierTree.csv QuestLine.csv QuestLineXQuest.csv SkillLineAbility.csv SpellEffect.csv TaxiNodes.csv TransmogSet.csv TransmogSetItem.csv UiMap.csv UiMapAssignment.csv WorldMapOverlay.csv) do if /I "%~nx1"=="%%K" exit /b 0
+for %%L in (%LOCALES%) do if /I "%~nx1"=="QuestLine.%%L.csv" exit /b 0
+del /Q "%~1" >nul 2>nul
+exit /b 0

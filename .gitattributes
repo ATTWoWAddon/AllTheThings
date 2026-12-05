@@ -2,6 +2,8 @@
 # Set default behavior to automatically normalize line endings.
 ###############################################################################
 * text=auto
+# Preserve CSV source bytes and field whitespace.
+*.csv -text whitespace=cr-at-eol,-blank-at-eol
 # executable developer tooling
 .githooks/* text eol=lf
 .contrib/db-sync/*.py text eol=lf

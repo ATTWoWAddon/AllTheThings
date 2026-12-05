@@ -1,49 +1,22 @@
 @echo off
-
+setlocal EnableExtensions DisableDelayedExpansion
+set "DOWNLOAD_FAILED="
+pushd "%~dp0"
+if errorlevel 1 goto :cannot_enter
+set "BUILD=10.2.7.55664"
+set "SHARED=%~dp0..\..\..\..\..\..\.tools\.wago.update.bat"
 @REM Download Dragonflight Classic database
-SET BUILD=10.2.7.55664
-call :downloadlocalized HolidayNames
-exit /b
-
-:downloadlocalized
-call :downloadbaselocale %1
-call :downloadlocale %1 deDE
-call :downloadlocale %1 esES
-call :downloadlocale %1 esMX
-call :downloadlocale %1 frFR
-call :downloadlocale %1 itIT
-call :downloadlocale %1 koKR
-call :downloadlocale %1 ptBR
-call :downloadlocale %1 ruRU
-call :downloadlocale %1 zhCN
-call :downloadlocale %1 zhTW
-exit /b
-
-:downloadbaselocale
-if not exist "%1.%BUILD%.csv" (
-	if "%1" == "AchievementCategory" (
-		curl -o "%1.%BUILD%.csv" "https://wago.tools/db2/Achievement_Category/csv?build=%BUILD%"
-	) else (
-		curl -o "%1.%BUILD%.csv" "https://wago.tools/db2/%1/csv?build=%BUILD%"
-	)
+call "%SHARED%" downloadrawkeep HolidayNames
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+for %%L in (deDE esES esMX frFR itIT koKR ptBR ruRU zhCN zhTW) do (
+	call "%SHARED%" downloadrawlocale HolidayNames %%L
+	if errorlevel 1 set "DOWNLOAD_FAILED=1"
 )
-exit /b
-
-:downloadlocale
-if not exist "%1.%2.%BUILD%.csv" (
-	if "%1" == "AchievementCategory" (
-		curl -o "%1.%2.%BUILD%.csv" "https://wago.tools/db2/Achievement_Category/csv?build=%BUILD%&locale=%2"
-	) else (
-		curl -o "%1.%2.%BUILD%.csv" "https://wago.tools/db2/%1/csv?build=%BUILD%&locale=%2"
-	)
-)
-exit /b
-
-:downloadrenamed
-if not exist "%1.%BUILD%.csv" (
-	if exist "%1*.csv" (
-		del /Q "%1*.csv"
-	)
-	curl -o "%1.%BUILD%.csv" "https://wago.tools/db2/%2/csv?build=%BUILD%"
-)
-exit /b
+if defined DOWNLOAD_FAILED goto :download_failed
+popd
+endlocal & exit /b 0
+:download_failed
+popd
+endlocal & exit /b 1
+:cannot_enter
+endlocal & exit /b 1

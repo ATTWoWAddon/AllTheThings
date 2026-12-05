@@ -153,6 +153,12 @@ jobs:
         run: |
           & ./.github/scripts/Check-EditorConfig.ps1 -Group database-scripts -VerboseChecker
 
+      - name: Check CSV inputs and reports
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        shell: pwsh
+        run: |
+          & ./.github/scripts/Check-EditorConfig.ps1 -Group database-csv -VerboseChecker
+
       - name: Check database style guide
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         shell: pwsh

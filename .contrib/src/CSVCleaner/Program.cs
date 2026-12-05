@@ -2,101 +2,88 @@ using System.Diagnostics;
 using System.Text;
 using System.Text.RegularExpressions;
 
-if (args.Length == 0)
+bool formatOnly = args.Length > 0 && args[0] == "--format-only";
+if (args.Length == 0 || (formatOnly && args.Length != 2))
 {
-	Trace.WriteLine("[0] => CSV File to Clean | [1] (optional) => File containing Regex line(s) for allowed CSV lines");
-	Console.ReadKey();
-	return -1;
+	Console.Error.WriteLine("Usage: CSVCleaner <csv> [regex-file] | CSVCleaner --format-only <csv>");
+	return 1;
 }
 
-foreach (var arg in args)
-{
-	Trace.WriteLine($"Argument={arg}");
-}
-
-string filepath = args[0];
-string regexFile = args.Length > 1 ? args[1] : null;
-
-if (!File.Exists(filepath))
-{
-	Trace.WriteLine($"CSV file not found: {filepath}");
-	return -1;
-}
-
-Regex[] regexes = [];
-
-if (regexFile != null && File.Exists(regexFile))
-{
-	regexes = File.ReadAllLines(regexFile)
+string filepath = Path.GetFullPath(args[formatOnly ? 1 : 0]);
+string regexFile = !formatOnly && args.Length > 1 ? args[1] : null;
+Regex[] regexes = File.Exists(regexFile)
+	? File.ReadAllLines(regexFile)
 		.Where(l => !string.IsNullOrWhiteSpace(l))
 		.Select(l => new Regex(l, RegexOptions.Compiled))
-		.ToArray();
-}
-else
+		.ToArray()
+	: [];
+
+// Write next to the original so a failed read or write leaves the input intact.
+string temporaryPath = Path.Combine(Path.GetDirectoryName(filepath), $".csv-{Guid.NewGuid():N}.tmp");
+try
 {
-	Trace.WriteLine("Regex file not provided or not found; Regex cleaning skipped.");
-}
-
-string header;
-List<string> lines = [];
-
-using (StreamReader sr = new(filepath))
-{
-	header = ReadRecord(sr);
-
-	string record;
-	while ((record = ReadRecord(sr)) != null)
+	// Accept an optional UTF-8 BOM and reject invalid UTF-8, including after a BOM.
+	using (StreamReader reader = new(filepath, new UTF8Encoding(true, true), detectEncodingFromByteOrderMarks: false))
+	using (var records = ReadRecords(reader).GetEnumerator())
 	{
-		if (regexes.Length == 0 || regexes.Any(r => r.IsMatch(record)))
+		if (!records.MoveNext()) throw new InvalidDataException("CSV file is empty.");
+		string header = records.Current;
+		using var output = new FileStream(temporaryPath, FileMode.CreateNew, FileAccess.Write);
+		const string csvNewLine = "\r\n";
+		Regex fieldLineEndings = new(@"(?<!\r)\n|\r(?!\n)");
+		using StreamWriter writer = new(output, new UTF8Encoding(false, true)) { NewLine = csvNewLine };
+		writer.WriteLine(fieldLineEndings.Replace(header, csvNewLine));
+		var data = RemainingRecords(records);
+		foreach (var record in formatOnly ? data : CleanRecords(header, data, regexes))
 		{
-			lines.Add(record);
+			writer.WriteLine(fieldLineEndings.Replace(record, csvNewLine));
 		}
 	}
+
+	File.Move(temporaryPath, filepath, overwrite: true);
+	return 0;
+}
+catch (Exception ex) when (ex is IOException or InvalidDataException or UnauthorizedAccessException or DecoderFallbackException)
+{
+	Console.Error.WriteLine($"{filepath}: {ex.Message}");
+	return 1;
+}
+finally
+{
+	if (File.Exists(temporaryPath)) File.Delete(temporaryPath);
 }
 
-if (header == null)
+static IEnumerable<string> RemainingRecords(IEnumerator<string> records)
 {
-	Trace.WriteLine("CSV file is empty.");
-	return -1;
+	while (records.MoveNext()) yield return records.Current;
 }
 
-int idIndex = SplitCsv(header)
-	.FindIndex(h => h.Trim().Equals("ID", StringComparison.OrdinalIgnoreCase));
-
-IEnumerable<string> sorted = lines;
-
-if (idIndex < 0)
+static IEnumerable<string> CleanRecords(string header, IEnumerable<string> records, Regex[] regexes)
 {
-	Trace.WriteLine("No 'ID' column found in header; sorting skipped.");
-}
-else
-{
-	// OrderBy is stable; lines with a missing/non-numeric ID go last
-	sorted = lines
-		.Select(l =>
+	if (regexes.Length > 0) records = records.Where(record => regexes.Any(regex => regex.IsMatch(record)));
+
+	int idIndex = SplitCsv(header)
+		.FindIndex(h => h.Trim().Equals("ID", StringComparison.OrdinalIgnoreCase));
+	if (idIndex < 0)
+	{
+		Trace.WriteLine("No 'ID' column found in header; sorting skipped.");
+		return records;
+	}
+
+	// OrderBy is stable; records with a missing/non-numeric ID go last.
+	return records.Select(record =>
 		{
-			var fields = SplitCsv(l);
-			long id = idIndex < fields.Count && long.TryParse(fields[idIndex].Trim(), out long v)
-				? v
+			var fields = SplitCsv(record);
+			long id = idIndex < fields.Count && long.TryParse(fields[idIndex].Trim(), out long value)
+				? value
 				: long.MaxValue;
-			return (Line: l, Id: id);
+			return (Record: record, Id: id);
 		})
-		.OrderBy(x => x.Id)
-		.Select(x => x.Line);
+		.OrderBy(entry => entry.Id)
+		.Select(entry => entry.Record);
 }
 
-StringBuilder sb = new();
-sb.AppendLine(header);
-foreach (string l in sorted)
-{
-	sb.AppendLine(l);
-}
-
-File.WriteAllText(filepath, sb.ToString());
-
-return 0;
-
-// Splits one CSV line, respecting quoted fields and "" escapes
+// Splits one CSV record, respecting quoted fields and "" escapes.
 static List<string> SplitCsv(string line)
 {
 	List<string> fields = [];
@@ -112,7 +99,7 @@ static List<string> SplitCsv(string line)
 			else if (c == '"') inQuotes = false;
 			else cur.Append(c);
 		}
-		else if (c == '"') inQuotes = true;
+		else if (c == '"' && (i == 0 || line[i - 1] == ',')) inQuotes = true;
 		else if (c == ',') { fields.Add(cur.ToString()); cur.Clear(); }
 		else cur.Append(c);
 	}
@@ -120,20 +107,40 @@ static List<string> SplitCsv(string line)
 	return fields;
 }
 
-// Reads one CSV record, joining physical lines while inside an open quoted value
-static string ReadRecord(StreamReader sr)
+// Read logical records without changing line endings or whitespace inside fields.
+static IEnumerable<string> ReadRecords(TextReader reader)
 {
-	string line = sr.ReadLine();
-	if (line == null) return null;
+	StringBuilder record = new();
+	bool inQuotes = false;
+	bool atFieldStart = true;
+	int next;
 
-	StringBuilder sb = new(line);
-	int quotes = line.Count(c => c == '"');
-
-	// Odd quote count => still inside a quoted value
-	while (quotes % 2 != 0 && (line = sr.ReadLine()) != null)
+	while ((next = reader.Read()) != -1)
 	{
-		sb.Append(Environment.NewLine).Append(line);
-		quotes += line.Count(c => c == '"');
+		char c = (char)next;
+		if (inQuotes)
+		{
+			record.Append(c);
+			if (c != '"') continue;
+			if (reader.Peek() == '"') record.Append((char)reader.Read());
+			else inQuotes = false;
+			continue;
+		}
+
+		if (c is '\r' or '\n')
+		{
+			if (c == '\r' && reader.Peek() == '\n') reader.Read();
+			yield return record.ToString();
+			record.Clear();
+			atFieldStart = true;
+			continue;
+		}
+
+		record.Append(c);
+		inQuotes = atFieldStart && c == '"';
+		atFieldStart = c == ',';
 	}
-	return sb.ToString();
+
+	if (inQuotes) throw new InvalidDataException("CSV file ends inside a quoted field.");
+	if (record.Length > 0) yield return record.ToString();
 }

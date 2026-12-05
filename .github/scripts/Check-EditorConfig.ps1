@@ -7,7 +7,7 @@ param(
 		'github-yaml', 'github-python', 'powershell', 'parser-test-sources',
 		'csharp-sources',
 		'db-sync', 'contributor-tools',
-		'harvesters', 'dotnet-projects', 'database-scripts',
+		'harvesters', 'dotnet-projects', 'database-scripts', 'database-csv',
 		'standard-addon', 'raw-itemdb', 'forever-database', 'sod-database',
 		'standard-database-core', 'standard-dungeons', 'standard-delves',
 		'standard-zones', 'standard-expansion-features', 'standard-other',
@@ -152,6 +152,13 @@ $groups = @{
 			':(glob).contrib/.db/**/*.py'
 		)
 		Minimum = 1
+	}
+	'database-csv' = @{
+		Pathspecs = @(':(glob)**/*.csv')
+		Required = @(
+			'.contrib/.db/standard/.config/.wago/PTR/Item.csv',
+			'.contrib/.db/standard/00 - Item DB/Conduits/chrspecialization.csv'
+		)
 	}
 	'standard-addon' = @{
 		Pathspecs = @('.contrib/Standard.md')

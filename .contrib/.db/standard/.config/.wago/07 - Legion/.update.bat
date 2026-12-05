@@ -1,53 +1,58 @@
 @echo off
-SET BUILD=7.3.5.26972
-
+setlocal EnableExtensions DisableDelayedExpansion
+set "DOWNLOAD_FAILED="
+pushd "%~dp0"
+if errorlevel 1 goto :cannot_enter
+set "BUILD=7.3.5.26972"
+set "SHARED=%~dp0..\..\..\..\..\.tools\.wago.update.bat"
 @REM Download new file versions
-call :download Achievement
-call :downloadrenamed AreaTable areatable
-call :download ArtifactAppearance
-call :downloadrenamed BattlePetSpecies battlepetspecies
-call :download ContentTuning
-call :download Criteria
-call :download CriteriaTree
-call :download GlyphProperties
-call :downloadrenamed Holiday Holidays
-call :download Item
-call :download ItemEffect
-call :download ItemModifiedAppearance
-call :download ItemSearchName
-call :download ModifierTree
-call :downloadcleaned SpellEffect
-call :download TaxiNodes
-call :download TransmogSet
-call :download TransmogSetItem
-call :download UiMap
-call :download UiMapAssignment
-call :downloadrenamed WorldMapOverlay worldmapoverlay
-
-exit /b
-
-:download
-if not exist "%1.%BUILD%.csv" (
-	if exist "%1*.csv" (
-		del /Q "%1*.csv"
-	)
-	curl -o "%1.%BUILD%.csv" "https://wago.tools/db2/%1/csv?build=%BUILD%"
-)
-exit /b
-
-:downloadrenamed
-if not exist "%1.%BUILD%.csv" (
-	if exist "%1*.csv" (
-		del /Q "%1*.csv"
-	)
-	curl -o "%1.%BUILD%.csv" "https://wago.tools/db2/%2/csv?build=%BUILD%"
-)
-exit /b
-
-:downloadcleaned
-call :download %1
-echo Cleaning %1...
-cd "..\..\..\..\..\.tools\"
-call "CSVCleaner.exe" "%~dp0\%1.%BUILD%.csv" "%1.regex"
-cd /d "%~dp0"
-exit /b
+call "%SHARED%" downloadraw Achievement
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadrawrenamed AreaTable areatable
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw ArtifactAppearance
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadrawrenamed BattlePetSpecies battlepetspecies
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw ContentTuning
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw Criteria
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw CriteriaTree
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw GlyphProperties
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadrawrenamed Holiday Holidays
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw Item
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw ItemEffect
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw ItemModifiedAppearance
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw ItemSearchName
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw ModifierTree
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadcleaned SpellEffect
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw TaxiNodes
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw TransmogSet
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw TransmogSetItem
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw UiMap
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadraw UiMapAssignment
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+call "%SHARED%" downloadrawrenamed WorldMapOverlay worldmapoverlay
+if errorlevel 1 set "DOWNLOAD_FAILED=1"
+if defined DOWNLOAD_FAILED goto :download_failed
+popd
+endlocal & exit /b 0
+:download_failed
+popd
+endlocal & exit /b 1
+:cannot_enter
+endlocal & exit /b 1
