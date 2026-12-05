@@ -1515,6 +1515,7 @@ hqt(83943,{an="n:9033",isDaily=1}),
 hqt(83942,{an="n:8983",isDaily=1}),
 hqt(83941,{an="n:9502",isDaily=1}),
 hqt(83940,{an="n:9017",isDaily=1}),
+hqt(83939,{an="n:9156",isDaily=1}),
 hqt(83938,{an="n:9938",isDaily=1}),
 hqt(83937,{an="n:9019",isDaily=1})}}),
 inst(229,{mapID=250,g={

@@ -84,6 +84,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 							hqt(83942, name(HEADERS.NPC, 8983)),	-- Golem Lord Argelmach
 							hqt(83941, name(HEADERS.NPC, 9502)),	-- Phalanx
 							hqt(83940, name(HEADERS.NPC, 9017)),	-- Lord Incendius
+							hqt(83939, name(HEADERS.NPC, 9156)),	-- Ambassador Flamelash
 							hqt(83938, name(HEADERS.NPC, 9938)),	-- Magmus
 							hqt(83937, name(HEADERS.NPC, 9019)),	-- Emperor Dagran Thaurissan
 						}),
