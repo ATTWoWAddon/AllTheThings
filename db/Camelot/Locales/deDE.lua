@@ -1307,6 +1307,7 @@ localize(L.HEADER_NAMES, {
 	[-726] = "Die Urahnen der Allianz",
 	[-727] = "Die Urahnen der Dungeons",
 	[-728] = "Die Urahnen der Horde",
+	[-840] = "PvP-Saisonreise",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-36] = "Es muss möglicherweise ein bestimmter Feiertag aktiv sein, um hier genannte Dinge abschließen zu können.",

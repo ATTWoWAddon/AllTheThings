@@ -517,6 +517,7 @@ HeaderAssignments = {
 	["Protocol Twilight"] = -67,
 	["Proving Grounds"] = -419,
 	["PvP"] = -303,
+	["PvP Season Journey"] = -840,
 	["Queen's Conservatory"] = -168,
 	["Quests"] = -45,
 	["Quicksand Secret Treasure Vault"] = -778,
@@ -819,4 +820,4 @@ HeaderAssignments = {
 	["Zskera Vaults"] = -403,
 	["Zul'Gurub Hakkar Hardmode"] = -697,
 }
-NextHeaderID = -840
+NextHeaderID = -841

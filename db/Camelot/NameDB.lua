@@ -174,6 +174,7 @@ localize(L.HEADER_NAMES, {
 	[-837] = "Shadoweave Tailoring",
 	[-838] = "Discolored Potions",
 	[-839] = "Trainer Recipes",
+	[-840] = "PvP Season Journey",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-25] = "Warlocks can teach their demons new tricks. Some of the higher level grimoires can only be purchased from the Demon Trainer in your faction's capital cities.",

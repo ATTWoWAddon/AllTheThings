@@ -1285,6 +1285,7 @@ localize(L.HEADER_NAMES, {
 	[-726] = "Anciãos da Aliança",
 	[-727] = "Anciãos das Masmorras",
 	[-728] = "Anciãos da Horda",
+	[-840] = "Jornada da série JxJ",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-59] = "Um mestre de armas é um NPC que oferece aos personagens a oportunidade de aprender habilidades específicas com armas, cuja disponibilidade varia de um mestre de armas para outro. Todas as habilidades com armas podem ser treinadas no nível 1, exceto as armas de haste, que exigem nível 20.\n\nO treinamento com um mestre de armas tornou-se obsoleto no Patch 4.0.1, já que todas as proficiências de armas apropriadas à classe agora são aprendidas por cada classe após a criação. Os mestres de armas foram removidos do jogo logo depois.",

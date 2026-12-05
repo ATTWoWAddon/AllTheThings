@@ -53,4 +53,79 @@ root(ROOTS.PVP, {
 			lvl = 51,
 		}),
 	}),
+	n(PVP_SEASON_JOURNEY, {
+		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			q(96912, {	-- Field of Honor: Week 1
+				qg = 267525,	-- Wizzik Dustfizz
+				coord = { 51.8, 27.0, MAP.TANARIS },
+				lvl = 60,
+				groups = {
+					objective(1),	-- 0/1 Win 10 duels
+				},
+			}),
+			q(96913, {	-- Field of Honor: Week 2
+				qg = 267525,	-- Wizzik Dustfizz
+				coord = { 51.8, 27.2, MAP.TANARIS },
+				maps = { MAP.WARSONG_GULCH },
+				lvl = 60,
+				groups = {
+					objective(1),	-- 0/1 Complete 3 Warsong Gulch Battlegrounds
+				},
+			}),
+			q(96914, {	-- Field of Honor: Week 3
+				qg = 267525,	-- Wizzik Dustfizz
+				coord = { 51.8, 27.2, MAP.TANARIS },
+				maps = { MAP.WARSONG_GULCH },
+				lvl = 60,
+				groups = {
+					objective(1),	-- 0/1 Kill 25 players in Warsong Gulch
+				},
+			}),
+			q(96915, {	-- Field of Honor: Week 4
+				qg = 267525,	-- Wizzik Dustfizz
+				coord = { 51.8, 27.2, MAP.TANARIS },
+				maps = { MAP.ARATHI_BASIN },
+				lvl = 60,
+				groups = {
+					objective(1),	-- 0/1 Complete 3 Arathi Basin Battlegrounds
+				},
+			}),
+			q(96916, {	-- Field of Honor: Week 5
+				qg = 267525,	-- Wizzik Dustfizz
+				coord = { 51.8, 27.2, MAP.TANARIS },
+				maps = { MAP.ARATHI_BASIN },
+				lvl = 60,
+				groups = {
+					objective(1),	-- 0/1 Kill 25 players in Arathi Basin
+				},
+			}),
+			-- Weeks 6-10 are the rest of QuestLine 6293 (QuestLineXQuest order 5-9) but aren't on Wowhead yet.
+			q(96917, {	-- Field of Honor: Week 6
+				-- TODO: confirm the name; giver (likely Wizzik Dustfizz), objectives
+				timeline = { TIMELINE.CREATED_1_60_1 },
+				lvl = 60,
+			}),
+			q(96918, {	-- Field of Honor: Week 7
+				-- TODO: confirm the name; giver (likely Wizzik Dustfizz), objectives
+				timeline = { TIMELINE.CREATED_1_60_1 },
+				lvl = 60,
+			}),
+			q(96919, {	-- Field of Honor: Week 8
+				-- TODO: confirm the name; giver (likely Wizzik Dustfizz), objectives
+				timeline = { TIMELINE.CREATED_1_60_1 },
+				lvl = 60,
+			}),
+			q(96920, {	-- Field of Honor: Week 9
+				-- TODO: confirm the name; giver (likely Wizzik Dustfizz), objectives
+				timeline = { TIMELINE.CREATED_1_60_1 },
+				lvl = 60,
+			}),
+			q(96921, {	-- Field of Honor: Week 10
+				-- TODO: confirm the name; giver (likely Wizzik Dustfizz), objectives
+				timeline = { TIMELINE.CREATED_1_60_1 },
+				lvl = 60,
+			}),
+		},
+	}),
 });

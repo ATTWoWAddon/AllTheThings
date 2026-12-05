@@ -7433,15 +7433,6 @@ q(97530,{awp=16001,coords={
 [1446]={{67,23.8}}},lvl=40,qgs={7882},g={
 qo(1,{crs={5471,5472,5473,5474,5475},providers={{"i",278186}}}),
 i(281282,{f=55,spellID=11629})}}),
-q(96912,{awp=16001,coords={
-[1446]={{51.8,27}}},lvl=60,qgs={267525},g={
-qo(1)}}),
-q(96913,{awp=16001,coords={
-[1446]={{51.8,27.2}}},lvl=60,maps={1460},qgs={267525},g={
-qo(1)}}),
-q(96914,{awp=16001,coords={
-[1446]={{51.8,27.2}}},lvl=60,maps={1460},qgs={267525},g={
-qo(1)}}),
 q(351,{description="The item that starts this quest can be found as a zone drop in Tanaris or in Zul'Farrak.",lvl=43,qss={8623}}),
 q(84138,{awp=16001,coords={
 [1414]={{59.2,99.6}}},lvl=55,maps={1452},qgs={228956},sourceQuests={84137}}),

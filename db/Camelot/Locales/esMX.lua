@@ -364,6 +364,7 @@ localize(L.HEADER_NAMES, {
 	[-367] = "Defensores de Atal'ai",
 	[-727] = "Ancestros de los calabozos",
 })
+	[-840] = "Travesía de temporada de JcJ",
 localize(L.HEADER_DESCRIPTIONS, {
 	[-44] = "Esta sección solo mostrará las profesiones de tu personaje actual fuera del modo Cuenta y Debug.",
 	[-50] = "Los buscamentes son un enigmático culto de arquitectos de meta-acertijos que ponen a prueba a los aventureros mediante pistas oscuras ocultas en rincones olvidados del mundo. No son ni benevolentes ni malévolos; más bien, parecen obtener sustento del esfuerzo colectivo, la frustración y el eventual triunfo de aquellos que persiguen sus acertijos. Resolver sus elaborados desafíos demuestra el dominio de los secretos más profundos de Azeroth. Aquí encontrarás registros de los acertijos disponibles actualmente que han dispersado por todo Azeroth, desafiando a los habitantes a resolverlos y, con el tiempo, unirse a sus filas.",

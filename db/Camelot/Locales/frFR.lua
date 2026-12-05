@@ -1313,6 +1313,7 @@ localize(L.HEADER_NAMES, {
 	[-726] = "Les Anciens de l'Alliance",
 	[-727] = "Les Anciens des donjons",
 	[-728] = "Les Anciens de la Horde",
+	[-840] = "Voyage de saison JcJ",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-47] = "Contient des objets de récompenses ou disponibles dans d’autres contenus de la section qui les contient.\nIls sont regroupés ici dans le but de réduire la duplication de nombreuses sources possibles.",

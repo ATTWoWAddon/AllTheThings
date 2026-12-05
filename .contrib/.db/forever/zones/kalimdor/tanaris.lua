@@ -358,35 +358,6 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 					i(281282),	-- A Little Somethin'
 				},
 			}),
-			q(96912, {	-- Field of Honor: Week 1
-				qg = 267525,	-- Wizzik Dustfizz
-				coord = { 51.8, 27.0, MAP.TANARIS },
-				timeline = { TIMELINE.ADDED_1_60_1 },
-				lvl = 60,
-				groups = {
-					objective(1),	-- 0/1 Win 10 duels
-				},
-			}),
-			q(96913, {	-- Field of Honor: Week 2
-				qg = 267525,	-- Wizzik Dustfizz
-				coord = { 51.8, 27.2, MAP.TANARIS },
-				timeline = { TIMELINE.ADDED_1_60_1 },
-				maps = { MAP.WARSONG_GULCH },
-				lvl = 60,
-				groups = {
-					objective(1),	-- 0/1 Complete 3 Warsong Gulch Battlegrounds
-				},
-			}),
-			q(96914, {	-- Field of Honor: Week 3
-				qg = 267525,	-- Wizzik Dustfizz
-				coord = { 51.8, 27.2, MAP.TANARIS },
-				timeline = { TIMELINE.ADDED_1_60_1 },
-				maps = { MAP.WARSONG_GULCH },
-				lvl = 60,
-				groups = {
-					objective(1),	-- 0/1 Kill 25 players in Warsong Gulch
-				},
-			}),
 			q(351, {	-- Find OOX-17/TN!
 				description = "The item that starts this quest can be found as a zone drop in Tanaris or in Zul'Farrak.",
 				qs = 8623,	-- OOX-17/TN Distress Beacon (QS!)
