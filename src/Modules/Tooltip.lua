@@ -184,7 +184,31 @@ else
 				]]--
 				return objects[1].objectID;
 			elseif #o == 1 then
-				return o[1];
+				-- The only object with this name is a match unless ATT places it somewhere else:
+				-- a same-named object on another map is a different object (e.g. Torn Scroll in BRD vs. Eastern Plaguelands)
+				local objectID = o[1];
+				searchResults = SearchForField("objectID", objectID);
+				if searchResults and #searchResults > 0 then
+					local located;
+					for _,searchResult in ipairs(searchResults) do
+						if searchResult.coords then
+							if searchResult.coords[mapID] then return objectID; end
+							located = true;
+						end
+						local relativeMapID = GetRelativeValue(searchResult, "mapID");
+						if relativeMapID then
+							if relativeMapID == mapID then return objectID; end
+							located = true;
+						end
+						local relativeMaps = GetRelativeValue(searchResult, "maps");
+						if relativeMaps then
+							if app.contains(relativeMaps, mapID) then return objectID; end
+							located = true;
+						end
+					end
+					if located then return; end
+				end
+				return objectID;
 			end
 		end
 	end
