@@ -1940,7 +1940,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				qg = 276110,	-- Knight of Mourning
 				coord = { 17.6, 67.4, MAP.TIRISFAL_GLADES },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = HORDE_ONLY,
+				classes = { PALADIN },
+				races = HORDE_PALADINS,
 				lvl = 50,
 				groups = {
 					objective(1),	-- 0/1 Listen to the Knight's Tale
