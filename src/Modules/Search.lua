@@ -421,6 +421,9 @@ local function MatchOrCloneParentInHierarchy(group)
 		end
 	end
 end
+-- Filter flags which the Parser places on a header for all of its content. Cloned headers drop them,
+-- so each cloned Thing takes them from its original parents to stay filtered like in the main list
+local InheritedFilterFields = { "pvp", "pb", "sr" }
 -- Builds ClonedHierarchyGroups from an array of Sourced groups
 local function BuildClonedHierarchy(sources)
 	-- app.PrintDebug("BSR:Sourced",sources and #sources)
@@ -439,6 +442,12 @@ local function BuildClonedHierarchy(sources)
 				-- don't copy in any extra data for the thing which can pull things into groups, or reference other groups
 				if DropFields.sym then thing.sym = nil; end
 				thing.sourceParent = nil;
+				for f=1,#InheritedFilterFields do
+					local field = InheritedFilterFields[f]
+					if thing[field] == nil then
+						thing[field] = GetRelativeRawWithField(source.parent, field)
+					end
+				end
 				-- need to map the cloned Thing also since it may end up being a parent of another Thing
 				ClonedHierarachyMapping[source] = thing;
 				NestObject(parent, thing);
