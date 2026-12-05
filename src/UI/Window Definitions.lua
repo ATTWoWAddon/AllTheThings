@@ -19,6 +19,7 @@ local IsRetrieving = app.Modules.RetrievingData.IsRetrieving;
 local issecretvalue = app.WOWAPI.issecretvalue
 local debugprofilestop = debugprofilestop;
 local Callback = app.CallbackHandlers.Callback
+local DelayedCallback = app.CallbackHandlers.DelayedCallback
 
 -- Some common UI functions (TBD)
 app.UI = {
@@ -1551,7 +1552,8 @@ local function RowOnEnter(self)
 	tooltip.ATT_AttachComplete = not working and tooltip.ATT_AttachComplete ~= false
 	-- app.PrintDebug("RowOnEnter.Complete",reference.hash,tooltip.ATT_AttachComplete,working)
 	if not tooltip.ATT_AttachComplete then
-		Callback(RedrawRowTooltip)
+		-- data is still loading: retry shortly instead of rebuilding the tooltip every frame
+		DelayedCallback(RedrawRowTooltip, 0.1)
 	end
 end
 local function RowOnLeave(self)
@@ -3337,7 +3339,6 @@ app.CreatePopoutForSearch = function(search)
 	end
 end
 
-local DelayedCallback = app.CallbackHandlers.DelayedCallback
 OnInitForPopout = function(self, group)
 	if not group or type(group) ~= "table" then
 		app.PrintDebug("OnInitForPopout received invalid group",self.Suffix,tostring(group))
