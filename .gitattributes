@@ -243,6 +243,9 @@ MiniJSON.cs text eol=crlf
 /.contrib/.db/*.config text eol=lf
 /.contrib/.db/**/*.config text eol=lf
 
+/.contrib/.tools/ItemBonus.regex text eol=lf
+/.contrib/.tools/SpellEffect.regex text eol=lf
+
 # JSON exports and SDK deployment metadata
 "/.contrib/.db/standard/00 - Item DB/itemDB.json" text eol=lf
 "/.contrib/.db/standard/00 - Item DB/questDB.json" text eol=lf

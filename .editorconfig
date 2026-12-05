@@ -558,6 +558,16 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
+# CSVCleaner compiles each nonblank line as written.
+[/.contrib/.tools/{ItemBonus,SpellEffect}.regex]
+charset = utf-8
+end_of_line = lf
+indent_style = unset
+indent_size = unset
+tab_width = unset
+trim_trailing_whitespace = false
+insert_final_newline = true
+
 # JSON data exports and snapshots
 [/.contrib/{.db/standard/00 - Item DB/{itemDB,questDB}.json,Harvesters/{RAW_classicItemDB,classicItemDB,classicItemIDs}.json}]
 charset = utf-8
