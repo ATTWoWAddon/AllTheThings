@@ -1,4 +1,4 @@
-[CmdletBinding()]
+﻿[CmdletBinding()]
 param(
 	[Parameter(Mandatory)]
 	[ValidateSet('Parser', 'Blizzard API Harvester', 'Classic Item Detector', 'Item DB Compare Tool', 'AssetDB Builder', 'Database')]
