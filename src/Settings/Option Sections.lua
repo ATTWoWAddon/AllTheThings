@@ -13,7 +13,7 @@ local ipairs, pairs, type, math_ceil, math_floor, math_max, math_min
 --	{ type = "text", text = "" } for an explanation inside a section (not found by the settings search)
 --		or with several choices: multi = true, isSelected = function(value) end, toggle = function(value) end, getText = function() end
 --	{ type = "color", text = "", tooltip = "", get = function() return r, g, b, a end, OnClick = function() end }
---	{ type = "buttons", buttons = { { text = "", tooltip = "", OnClick = function() end, isActive = nil or function() end, usable = nil or function() end }, ... }, perRow = 3 }
+--	{ type = "buttons", buttons = { { text = "", tooltip = "", OnClick = function() end, isActive = nil or function() end, usable = nil or function() end, OnTooltip = nil or function(self, tooltipInfo) end }, ... }, perRow = 3 }
 -- Options can also have:
 --	indent: number of indentation steps
 --	requires: tooltip settings which must all be enabled for the option to be usable
@@ -302,6 +302,8 @@ local Builders = {
 			local button = content:CreateButton({ text = info.text, tooltip = info.tooltip, width = width - 4 }, { OnClick = info.OnClick });
 			button:SetPoint("TOPLEFT", content, "TOPLEFT", x + ((i - 1) % perRow) * width, y - math_floor((i - 1) / perRow) * 26);
 			button:SetMotionScriptsWhileDisabled(true);
+			-- extra tooltip lines worked out when the tooltip shows (e.g. a current count)
+			if info.OnTooltip then button.OnTooltip = info.OnTooltip; end
 			button.OnRefresh = function(self)
 				self:SetEnabled(not info.usable or info.usable() and true or false);
 				if info.isActive and info.isActive() then

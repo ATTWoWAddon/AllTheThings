@@ -149,27 +149,31 @@ local function FitLines(names, knownNames, macroCount)
 end
 app.Modules.RareMacro = { ShortestUniquePrefix = ShortestUniquePrefix, FitLines = FitLines };
 
+-- The names below are saved in AllTheThingsAD, with ATT's other name caches, not with the account's collection data.
+-- Both tables are only created once the option is on, and the settings can clear them (ClearNameCache).
+local NameCache;
+local CacheKeys = { "RareMacroSeenNames", "RareMacroNames" };
+
 -- NPC names seen in each zone (nameplates, target, mouseover), so shortened names avoid mobs ATT has no data for
--- (ATTAccountWideData.RareMacroSeenNames, only created once the option is on and a name is seen)
-local AccountWideData;
+-- (AllTheThingsAD.RareMacroSeenNames)
 local function GetSeenNames(mapID)
-	local seenNames = AccountWideData and AccountWideData.RareMacroSeenNames;
+	local seenNames = NameCache and NameCache.RareMacroSeenNames;
 	return seenNames and seenNames[mapID];
 end
 
 -- Inside instances the client only hands out secret NPC names, which can't go into a macro.
--- So every Rare name read while it's readable is kept (ATTAccountWideData.RareMacroNames) and used there instead.
+-- So every Rare name read while it's readable is kept (AllTheThingsAD.RareMacroNames) and used there instead.
 local function GetRareName(npcID, NPCNameFromID, IsRetrievingData)
 	local name = NPCNameFromID[npcID];
 	local issecretvalue = app.WOWAPI.issecretvalue;
 	local secret = name and issecretvalue and issecretvalue(name);
-	local savedNames = AccountWideData and AccountWideData.RareMacroNames;
+	local savedNames = NameCache and NameCache.RareMacroNames;
 	-- (the placeholder ATT shows for a name that never loaded is no name either)
 	if name and not secret and not IsRetrievingData(name) and name ~= AUCTION_MAIL_ITEM_STACK:format("NPC", npcID) then
-		if AccountWideData and not (savedNames and savedNames[npcID] == name) then
+		if NameCache and not (savedNames and savedNames[npcID] == name) then
 			if not savedNames then
 				savedNames = {};
-				AccountWideData.RareMacroNames = savedNames;
+				NameCache.RareMacroNames = savedNames;
 			end
 			savedNames[npcID] = name;
 		end
@@ -200,11 +204,11 @@ end
 -- a few per frame, so the macro has their names once the player is in there
 local Prefetching;
 local function PrefetchInstanceRareNames()
-	if Prefetching or not AccountWideData or IsInInstance() then return end
+	if Prefetching or not NameCache or IsInInstance() then return end
 	RARES = RARES or app.HeaderConstants.RARES;
 	local headers = app.SearchForField("headerID", RARES);
 	if not headers then return end
-	local savedNames, queue, queued = AccountWideData.RareMacroNames, {}, {};
+	local savedNames, queue, queued = NameCache.RareMacroNames, {}, {};
 	for _,header in ipairs(headers) do
 		if header.g and app.GetRelativeValue(header, "instanceID") then
 			for _,o in ipairs(header.g) do
@@ -389,16 +393,16 @@ end
 
 -- Remembers the name of an NPC the player sees, per zone
 local function LearnUnitName(unit)
-	if not AccountWideData or not unit or not UnitExists(unit) or UnitIsPlayer(unit) or UnitPlayerControlled(unit) then return end
+	if not NameCache or not unit or not UnitExists(unit) or UnitIsPlayer(unit) or UnitPlayerControlled(unit) then return end
 	local name = UnitName(unit);
 	local issecretvalue = app.WOWAPI.issecretvalue;
 	if not name or (issecretvalue and issecretvalue(name)) or name == "" then return end
 	local mapID = app.CurrentMapID;
 	if not mapID or mapID <= 0 then return end
-	local seenNames = AccountWideData.RareMacroSeenNames;
+	local seenNames = NameCache.RareMacroSeenNames;
 	if not seenNames then
 		seenNames = {};
-		AccountWideData.RareMacroSeenNames = seenNames;
+		NameCache.RareMacroSeenNames = seenNames;
 	end
 	local names = seenNames[mapID];
 	if not names then
@@ -454,8 +458,53 @@ local function RefreshEvents()
 end
 
 app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, accountWideData)
-	AccountWideData = accountWideData;
+	NameCache = app.LocalizeGlobalIfAllowed("AllTheThingsAD", true);
+	-- 5.5.1 saved these with the account's collection data: move them over once
+	for _,key in ipairs(CacheKeys) do
+		local old = accountWideData[key];
+		if old then
+			if not NameCache[key] then NameCache[key] = old; end
+			accountWideData[key] = nil;
+		end
+	end
 end);
+
+-- How many names are saved (zones with seen names, seen names, Rare names) and roughly how many kB they take
+local function GetNameCacheSize()
+	local zones, seen, rares, bytes = 0, 0, 0, 0;
+	-- a rough guess per table entry on top of the string itself
+	local ENTRY = 40;
+	local seenNames = NameCache and NameCache.RareMacroSeenNames;
+	if seenNames then
+		for _,names in pairs(seenNames) do
+			zones = zones + 1;
+			bytes = bytes + ENTRY;
+			for name in pairs(names) do
+				seen = seen + 1;
+				bytes = bytes + ENTRY + #name;
+			end
+		end
+	end
+	local rareNames = NameCache and NameCache.RareMacroNames;
+	if rareNames then
+		for _,name in pairs(rareNames) do
+			rares = rares + 1;
+			bytes = bytes + ENTRY + #name;
+		end
+	end
+	return zones, seen, rares, bytes / 1024;
+end
+
+-- Forgets every saved name; the current zone's are learned again as the player sees them
+local function ClearNameCache()
+	if not NameCache then return end
+	for _,key in ipairs(CacheKeys) do
+		NameCache[key] = nil;
+	end
+	UpdateMacro();
+end
+app.Modules.RareMacro.GetNameCacheSize = GetNameCacheSize;
+app.Modules.RareMacro.ClearNameCache = ClearNameCache;
 
 local function OnMapChanged()
 	-- nothing to schedule while the option is off
