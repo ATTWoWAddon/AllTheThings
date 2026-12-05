@@ -155,13 +155,9 @@ docs export-ignore
 
 # GitHub Actions workflows
 /.github/workflows/*.yml text eol=lf
-/.github/scripts/Check-EditorConfig.ps1 text eol=lf
-/.github/scripts/Check-CSharpFormatting.ps1 text eol=lf
 
 # Windows PowerShell 5.1 scripts
-/.contrib/.tools/GameObjectCache-to-ObjectDB.ps1 text eol=lf
-/.contrib/src/Parser/tests/CostMerge.Tests.ps1 text eol=lf
-/.contrib/src/Parser/tests/LocalizationFallback.Tests.ps1 text eol=lf
+*.ps1 text eol=lf
 # Parser test sources
 /.contrib/src/Parser/tests/*.cs text eol=lf
 # Preserve native third-party and generated C# line endings
@@ -246,4 +242,3 @@ MiniJSON.cs text eol=crlf
 # Normalize Parser input configuration files to LF.
 /.contrib/.db/*.config text eol=lf
 /.contrib/.db/**/*.config text eol=lf
-/.github/scripts/Check-MiniJsonNotice.ps1 text eol=lf

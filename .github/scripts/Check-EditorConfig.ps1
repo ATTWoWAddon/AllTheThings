@@ -73,14 +73,7 @@ $groups = @{
 		Minimum = 1
 	}
 	'powershell' = @{
-		Pathspecs = @(
-			'.contrib/.tools/GameObjectCache-to-ObjectDB.ps1',
-			'.contrib/src/Parser/tests/CostMerge.Tests.ps1',
-			'.contrib/src/Parser/tests/LocalizationFallback.Tests.ps1',
-			'.github/scripts/Check-EditorConfig.ps1',
-			'.github/scripts/Check-CSharpFormatting.ps1',
-			'.github/scripts/Check-MiniJsonNotice.ps1'
-		)
+		Pathspecs = @(':(glob)**/*.ps1')
 		Required = @(
 			'.contrib/.tools/GameObjectCache-to-ObjectDB.ps1',
 			'.contrib/src/Parser/tests/CostMerge.Tests.ps1',
