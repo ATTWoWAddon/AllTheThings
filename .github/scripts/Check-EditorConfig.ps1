@@ -41,8 +41,8 @@ $groups = @{
 		Required = @('Bindings.xml', 'src/Settings/Settings.xml', 'src/UI/Windows/Windows.xml')
 	}
 	'documentation' = @{
-		Pathspecs = @('AGENTS.md', 'CLAUDE.md', 'README.md', 'docs/deprecated-wow-api-audit.md')
-		Required = @('AGENTS.md', 'CLAUDE.md', 'README.md', 'docs/deprecated-wow-api-audit.md')
+		Pathspecs = @('AGENTS.md', 'CLAUDE.md', 'README.md', 'docs/deprecated-wow-api-audit.md', 'docs/wow-api-wrapper-design.md')
+		Required = @('AGENTS.md', 'CLAUDE.md', 'README.md', 'docs/deprecated-wow-api-audit.md', 'docs/wow-api-wrapper-design.md')
 	}
 	'root-metadata' = @{
 		Pathspecs = @('.coderabbit.yaml', '.pre-commit-config.yaml', '_config.yml', '.pkgmeta')

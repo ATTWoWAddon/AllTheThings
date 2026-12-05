@@ -125,6 +125,16 @@ tab_width = 4
 trim_trailing_whitespace = false
 insert_final_newline = true
 
+# Markdown list continuation indentation follows the width of the list marker.
+[/docs/wow-api-wrapper-design.md]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = unset
+tab_width = 4
+trim_trailing_whitespace = false
+insert_final_newline = true
+
 # Root license and configuration files
 [/LICENSE]
 charset = utf-8
