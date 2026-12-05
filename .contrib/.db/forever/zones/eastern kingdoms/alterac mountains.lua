@@ -566,7 +566,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				coord = { 84.4, 80.3, MAP.ALTERAC_MOUNTAINS },
 				maxReputation = { FACTION_RAVENHOLDT, EXALTED },
 				cost = {{ "i", 16885, 5 }},	-- Heavy Junkbox
-				repeatable = true,
 				lvl = 50,
 				groups = {
 					i(20086),	-- Dusksteel Throwing Knife
