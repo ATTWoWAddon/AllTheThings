@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 -----------------------------------------------------------------
 --           N A M E   D A T A B A S E   M O D U L E           --
 -----------------------------------------------------------------
@@ -5959,20 +5959,20 @@ L.QUEST_NAMES = {
 }
 -- Add a Header & Filter debugger
 setmetatable(_.FilterConstants, {
-    __index = function(t, key)
-	    if key == "ToDebugString" then return end
-        _.print("MISSING FilterConstant:", key);
-        rawset(t, key, -9999999999);
-        return -9999999999;
-    end
+	__index = function(t, key)
+		if key == "ToDebugString" then return end
+		_.print("MISSING FilterConstant:", key);
+		rawset(t, key, -9999999999);
+		return -9999999999;
+	end
 })
 setmetatable(_.HeaderConstants, {
-    __index = function(t, key)
-	    if key == "ToDebugString" then return end
-        _.print("MISSING HeaderConstant:", key);
-        rawset(t, key, -9999999999);
-        return -9999999999;
-    end
+	__index = function(t, key)
+		if key == "ToDebugString" then return end
+		_.print("MISSING HeaderConstant:", key);
+		rawset(t, key, -9999999999);
+		return -9999999999;
+	end
 })
 -- Tables which the language files (Locales) add their translations to
 _.LocalizationTables = { ObjectNames = ObjectNames, phases = phases, achievements = achievements, achievementCategories = achievementCategories, achievementCriterias = achievementCriterias, ALLIANCE_BONFIRES = ALLIANCE_BONFIRES, CANDY_BUCKETS = CANDY_BUCKETS, HORDE_BONFIRES = HORDE_BONFIRES }

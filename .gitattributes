@@ -10,6 +10,7 @@
 # lua script
 *.lua       text eol=crlf
 /AllTheThings.lua text eol=lf
+/db/**/*.lua text eol=lf
 /lib/**/*.lua  text eol=lf
 /src/**/*.lua  text eol=lf
 /tests/*.lua     text eol=lf

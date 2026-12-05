@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 -----------------------------------------------------------------
 --   L O C A L I Z A T I O N :   esMX
 -----------------------------------------------------------------

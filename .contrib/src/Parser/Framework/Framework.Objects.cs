@@ -1385,7 +1385,7 @@ namespace ATT
 					var filename = Path.Combine(categoryFolder, $"{containerPair.Key}.lua");
 					var content = containerPair.Value.ToString();
 					if (!string.IsNullOrEmpty(DATA_REQUIREMENTS)) content = $"if not ({DATA_REQUIREMENTS}) then return end\n{content}";
-					WriteIfDifferent(filename, content);
+					WriteReleaseLuaIfDifferent(filename, content);
 				});
 			}
 
