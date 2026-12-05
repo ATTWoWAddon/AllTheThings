@@ -15,8 +15,8 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 		groups = {
 			n(ACHIEVEMENTS, {
 				ach(64039, {	-- Fabled Let Me Solo Him: Kindo'jan
-				timeline = { "removed 12.1.5.70575" },
-				groups = { title(801) },	-- <Name>, Fabled Vanquisher of Kindo'jan
+					timeline = { "removed 12.1.5.70575" },
+					groups = { title(801) },	-- <Name>, Fabled Vanquisher of Kindo'jan
 				}),
 				ach(63720, {	-- Happy Hexmask Collector
 					description = "Each run randomly selects three out of five special rooms as spawn points for Hexmasks and one for the special 'Locked Room'. The final room will be empty.",
@@ -33,6 +33,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 						{ 88.5, 51.5, LABYRINTH_KINDOJAN },	-- The Cave Towers
 					},
 				}),
+				ach(64483, { timeline = { ADDED_12_2_0 } }),	-- It's All Kindo'ver
 				ach(63717, {	-- Kindo'jan's Labyrinth Discoveries
 					title(797),	-- Treasure Hound <Name>
 				}),

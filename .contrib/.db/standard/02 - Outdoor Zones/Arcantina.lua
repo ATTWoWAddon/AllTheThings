@@ -7,18 +7,17 @@ maproot(ARCANTINA, {
 	timeline = { ADDED_12_0_1_LAUNCH },
 	groups = {
 		n(ACHIEVEMENTS, {
+			ach(64477, { timeline = { ADDED_12_2_0 } }),	-- Bonds Forged
 			ach(61083),	-- Highly Decorated
-			ach(63619, {	-- New Friends
-				timeline = { ADDED_12_1_0 },
-			}),
+			ach(64480, { timeline = { ADDED_12_2_0 } }),	-- Last Call at the Arcantina
+			ach(64479, { timeline = { ADDED_12_2_0 } }),	-- Lavishly Decorated
+			ach(63619, { timeline = { ADDED_12_1_0 } }),	-- New Friends
 			ach(61082),	-- Old Soldiers
 			ach(61081, {	-- Share a Drink
 				description = "NOTE: You currently also get credit for YOUR character's Race when sharing a drink!",
 				cost = { { "i", 251039, 26 } },	-- 26x Toasting Brew
 			}),
-			ach(63620, {	-- Well Decorated
-				timeline = { ADDED_12_1_0 },
-			}),
+			ach(63620, { timeline = { ADDED_12_1_0 } }),	-- Well Decorated
 		}),
 		n(QUESTS, {	-- TODO: same source for all, sourceQuests = { 86903 },	-- The Arcantina
 			q(92319, {	-- A Favor to Axe
