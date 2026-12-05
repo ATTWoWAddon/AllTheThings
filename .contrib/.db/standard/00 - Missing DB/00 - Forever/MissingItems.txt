@@ -188,12 +188,10 @@ i(248713),	-- Waylaid Crate: Artisan Parts
 i(248765),	-- Sealed Apprentice Crate
 i(248766),	-- Sealed Journeyman Crate
 i(248767),	-- Sealed Expert Crate
-i(248768),	-- Sealed Artisan Crate
 i(248769),	-- Sealed Elite Crate
 i(248770),	-- Sealed Apprentice Crate
 i(248771),	-- Sealed Journeyman Crate
 i(248772),	-- Sealed Expert Crate
-i(248773),	-- Sealed Artisan Crate
 i(248774),	-- Sealed Elite Crate
 i(248775),	-- Sealed Apprentice Crate
 i(248776),	-- Sealed Journeyman Crate

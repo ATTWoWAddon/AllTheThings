@@ -1262,6 +1262,13 @@ q(91901,_.ResolveQuestData({aqd=
 [1413]={{50.15,29.35}}},qgs={256386}},repeatable=1,g={
 qo(1,{providers={{"i",248767}}}),
 cu(3402)}})),
+q(91902,_.ResolveQuestData({aqd=
+{coords={
+[1433]={{9.75,71.02}}},qgs={256390}},hqd=
+{coords={
+[1413]={{50.15,29.35}}},qgs={256386}},repeatable=1,g={
+qo(1,{providers={{"i",248768}}}),
+cu(3402)}})),
 q(91904,_.ResolveQuestData({aqd=
 {coords={
 [1433]={{9.75,71.02}}},qgs={256390}},hqd=
@@ -1282,6 +1289,13 @@ q(91906,_.ResolveQuestData({aqd=
 {coords={
 [1413]={{50.15,29.35}}},qgs={256386}},repeatable=1,g={
 qo(1,{providers={{"i",248772}}}),
+cu(3402)}})),
+q(91907,_.ResolveQuestData({aqd=
+{coords={
+[1433]={{9.75,71.02}}},qgs={256390}},hqd=
+{coords={
+[1413]={{50.15,29.35}}},qgs={256386}},repeatable=1,g={
+qo(1,{providers={{"i",248773}}}),
 cu(3402)}})),
 q(93862,{description="Use a Forged Delivery Receipt from an Uncertified Scribe on an empty Waylaid Crate to make a Notarized Shipping Container, then return it to your faction's trade representatives.",repeatable=1,u=1,g={
 qo(1,{providers={{"i",262917}}})}}),

@@ -88,6 +88,23 @@ root(ROOTS.ExpansionFeatures, {
 							currency(3402),	-- Merchant's Favor x15
 						},
 					}),
+					q(91902, {	-- A Sealed Crate
+						aqd = {
+							qg = 256390,	-- Marcy Baker <Inventory Intake>
+							coord = { 9.75, 71.02, MAP.REDRIDGE_MOUNTAINS },
+						},
+						hqd = {
+							qg = 256386,	-- Dokimi <Inventory Intake>
+							coord = { 50.15, 29.35, MAP.THE_BARRENS },
+						},
+						repeatable = true,
+						groups = {
+							objective(1, {	-- Sealed Artisan Crate
+								provider = { "i", 248768 },	-- Sealed Artisan Crate (QI!)
+							}),
+							currency(3402),	-- Merchant's Favor x20
+						},
+					}),
 					q(91904, {	-- A Sealed Crate
 						aqd = {
 							qg = 256390,	-- Marcy Baker <Inventory Intake>
@@ -137,6 +154,23 @@ root(ROOTS.ExpansionFeatures, {
 								provider = { "i", 248772 },	-- Sealed Expert Crate (QI!)
 							}),
 							currency(3402),	-- Merchant's Favor x30
+						},
+					}),
+					q(91907, {	-- A Sealed Crate
+						aqd = {
+							qg = 256390,	-- Marcy Baker <Inventory Intake>
+							coord = { 9.75, 71.02, MAP.REDRIDGE_MOUNTAINS },
+						},
+						hqd = {
+							qg = 256386,	-- Dokimi <Inventory Intake>
+							coord = { 50.15, 29.35, MAP.THE_BARRENS },
+						},
+						repeatable = true,
+						groups = {
+							objective(1, {	-- Sealed Artisan Crate
+								provider = { "i", 248773 },	-- Sealed Artisan Crate (QI!)
+							}),
+							currency(3402),	-- Merchant's Favor x40
 						},
 					}),
 					q(93862, {	-- Crate Return
