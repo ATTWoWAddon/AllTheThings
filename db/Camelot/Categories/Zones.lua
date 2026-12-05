@@ -22411,7 +22411,7 @@ r(1301445,{b=1,itemID=276952,learnedAt=60,minReputation={2758,9000},requireSkill
 r(1301449,{b=1,itemID=276956,learnedAt=60,minReputation={2758,9000},requireSkill=164,skillID=2938}),
 r(1301421,{b=1,itemID=276928,learnedAt=60,minReputation={2758,9000},requireSkill=164,skillID=2938}),
 r(1301425,{b=1,itemID=276932,learnedAt=60,minReputation={2758,9000},requireSkill=164,skillID=2938}),
-i(280347,{b=1,f=101,minReputation={2758,21000},spellID=1308283}),
+p(5135,{b=1,itemID=280347,minReputation={2758,21000},npcID=271368,spellID=1308283}),
 s(311474,280363,{b=1,f=2,loc=41,lvl=15,minReputation={2758,42000}})}}),
 n(251905,{coords={
 [2521]={{43.9,43.8}}},sym={{"select","itemID",2692,2678,21219,21099,159,4536,10284,4470,3713,11291,272941}}})}),

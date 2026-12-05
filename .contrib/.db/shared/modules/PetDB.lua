@@ -1179,6 +1179,7 @@ i(281166, 5159);	-- Panda Cub
 i(280697, 5151);	-- Plagued Cockroach
 i(277508, 5121);	-- Prairie Wolf Pup
 i(280795, 5155);	-- Red Ground Squirrel
+i(280347, 5135);	-- Shadowgale Squirrel
 i(277714, 5122);	-- Spectral Bear Cub
 i(284176, 5172);	-- Tallstrider Hatchling
 i(280699, 5152);	-- Undercity Cockroach

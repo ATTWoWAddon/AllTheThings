@@ -20,7 +20,6 @@ pet(4185),	-- Elven Wisp
 pet(5008),	-- Mini Uber Diablo
 pet(5018),	-- Snowy Wolf Pup
 pet(5047),	-- Child of By'zaali
-pet(5135),	-- Shadowgale Squirrel
 pet(5139),	-- Galestrider Chick
 pet(5140),	-- Black Furbolg Pet
 pet(5141),	-- Brown Furbolg Pet
@@ -64,7 +63,6 @@ pet(4185),	-- Elven Wisp
 pet(5008),	-- Mini Uber Diablo
 pet(5018),	-- Snowy Wolf Pup
 pet(5047),	-- Child of By'zaali
-pet(5135),	-- Shadowgale Squirrel
 pet(5139),	-- Galestrider Chick
 pet(5140),	-- Black Furbolg Pet
 pet(5141),	-- Brown Furbolg Pet
