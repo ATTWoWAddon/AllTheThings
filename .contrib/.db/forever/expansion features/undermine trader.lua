@@ -116,6 +116,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 							isDaily = true,
 						},{
 							hqt(83959, name(HEADERS.NPC, 14354)),	-- Pusillin
+							hqt(83960, name(HEADERS.NPC, 14327)),	-- Lethtendris
 						}),
 					}),
 					inst(246, {	-- Scholomance
