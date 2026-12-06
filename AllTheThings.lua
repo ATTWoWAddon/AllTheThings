@@ -1402,13 +1402,10 @@ app.AddEventHandler("OnHiddenDataCached", function(categories)
 		-- hidden data fields are only cached when hooked to a Window
 	end
 end)
--- Caching the whole database at once freezes the game for a second or more, so each category under the root
--- is cached in its own step on the Event Runner. 'OnDataCached' fires once all of them are done.
-local function CacheRootCategory(category, rootData)
-	category.parent = rootData;
-	app.AssignChildren(category);
-	app.CacheFields(category);
-end
+-- Caching the whole database at once freezes the game for a second or more, so it runs inside a coroutine which
+-- pauses whenever it has used the time budget of a frame. One step on the Event Runner resumes it each frame.
+-- 'OnDataCached' fires once everything is cached.
+local CACHE_FRAME_BUDGET_MS = 20
 local function CacheRootCategories(categories, rootData)
 	-- the categories are only complete once the 'OnBuildDataCache' handlers have run
 	for key,category in pairs(categories) do
@@ -1416,14 +1413,63 @@ local function CacheRootCategories(categories, rootData)
 		category.RootCategory = key;
 		NestObject(rootData, category)
 	end
-	-- categories can merge while nesting, so the steps use what ended up under the root
-	local Run = app.Runners.events.Run
-	local g = rootData.g
-	for i=1,#g do
-		Run(CacheRootCategory, g[i], rootData)
+
+	local debugprofilestop, yield = debugprofilestop, coroutine.yield
+	local frameStarted, groups = 0, 0
+	-- called for every group: looks at the clock once per 50 groups
+	local function PauseCheck()
+		groups = groups + 1
+		if groups >= 50 then
+			groups = 0
+			if debugprofilestop() - frameStarted >= CACHE_FRAME_BUDGET_MS then yield() end
+		end
 	end
-	-- the Event Runner is running, so these handlers are queued behind the steps above
-	app.HandleEvent("OnDataCached", categories, rootData)
+	local function AssignChildren(parent)
+		local g = parent.g
+		if g then
+			local group
+			for i=1,#g do
+				PauseCheck()
+				group = g[i]
+				group.parent = parent
+				AssignChildren(group)
+			end
+		end
+	end
+	local CacheFieldsPausable = app.CacheFieldsPausable
+	local caching = coroutine.create(function()
+		-- app.PrintMemoryUsage()
+		-- app.PrintDebug("Begin Cache Prime")
+		-- categories can merge while nesting, so this uses what ended up under the root
+		local g = rootData.g
+		local category
+		for i=1,#g do
+			category = g[i]
+			category.parent = rootData
+			AssignChildren(category)
+			CacheFieldsPausable(category, PauseCheck)
+		end
+		-- app.PrintDebugPrior("Ended Cache Prime")
+		-- app.PrintMemoryUsage()
+	end)
+	local Runner = app.Runners.events
+	local function ContinueCaching()
+		-- (it is already done if something else had to cache fields meanwhile, which finishes this caching first)
+		if coroutine.status(caching) ~= "dead" then
+			frameStarted = debugprofilestop()
+			local ok, err = coroutine.resume(caching)
+			if not ok then
+				app.PrintError(err, "CacheRootCategories", caching)
+			elseif coroutine.status(caching) ~= "dead" then
+				-- not done: this same step continues next frame, ahead of anything queued behind it
+				Runner.RepeatNextFrame()
+				return
+			end
+		end
+		-- the Event Runner is running, so these handlers are queued behind this step
+		app.HandleEvent("OnDataCached", categories, rootData)
+	end
+	Runner.Run(ContinueCaching)
 end
 
 function app:GetDatabaseRoot()

@@ -186,7 +186,7 @@ local function CreateRunner(name)
 	local OnStart, OnReset
 	local Name = "Runner:"..name;
 	local QueueIndex, RunIndex = 1, 1
-	local Pushed, perFrame
+	local Pushed, perFrame, RepeatStep
 	local function SetPerFrame(count)
 		Config.PerFrame = math_max(1, tonumber(count) or 1);
 		-- app.PrintDebug("FR.PerFrame."..name,Config.PerFrame)
@@ -240,6 +240,12 @@ local function CreateRunner(name)
 						xpcall(func, err, ParameterSingleQueue[RunIndex]);
 					end
 					if started then Timing.End(Timing.GetStepName(name, func), started) end
+					if RepeatStep then
+						-- the function asked to run again: stay on it and continue next frame
+						RepeatStep = nil
+						RunIndex = RunIndex - 1
+						perFrame = 0
+					end
 					-- app.PrintDebug("FRC.Done."..name,RunIndex)
 					if perFrame <= 0 then
 						-- app.PrintDebug("FRC.Yield."..name,"Qi",QueueIndex,"Ri",RunIndex,"@",Config.PerFrame)
@@ -350,6 +356,10 @@ local function CreateRunner(name)
 		DefaultOnReset = function(func)
 			OnReset = func
 		end,
+		-- Can be called by a function while the Runner is running it: the same function with the same parameters
+		-- runs again on the next frame, before anything else in the queue. For work which takes many frames
+		-- but has to finish before the functions queued behind it.
+		RepeatNextFrame = function() RepeatStep = true end,
 		-- Return the current PerFrame of the Runner
 		GetPerFrame = function() return Config.PerFrame end,
 		-- Return if the Runner is currently Running

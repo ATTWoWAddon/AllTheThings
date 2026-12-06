@@ -6,6 +6,8 @@ local next, rawget
 
 -- CRIEVE NOTE: This might look weird, but keeping this out of the scope made it run really quite fast.
 local CacheFields;
+-- Finishes a pausable CacheFields which is currently paused (see app.CacheFieldsPausable)
+local FinishPausedCacheFields;
 
 -- Cache a given group into the current cache for the provided field and value
 local currentCache;
@@ -18,6 +20,8 @@ local AllCaches = setmetatable({}, {
 			c[#c + 1] = group
 		end
 		cache.CacheFields = function(groups, skipMapCaching)
+			-- a paused caching belongs to the cache which was current when it paused
+			FinishPausedCacheFields()
 			local oldCache = currentCache;
 			currentCache = cache;
 			CacheFields(groups, skipMapCaching or cache.skipMapCaching);
@@ -345,7 +349,10 @@ local function CacheField(group, field, value)
 end
 local fieldConverters, runners = {}, {};
 local mapKeyUncachers;
+-- Only assigned while a pausable CacheFields is running: called for each group, and may yield
+local PauseCheck
 local function _CacheFields(group)
+	if PauseCheck then PauseCheck() end
 	local mapKeys
 	local hasG = rawget(group, "g")
 	for key,value in next,group do
@@ -682,10 +689,13 @@ CacheFields = function(group, skipMapCaching, cacheName)
 		return AllCaches[cacheName].CacheFields(group, skipMapCaching)
 	end
 
+	-- caching keeps state between groups, so a paused caching has to be finished before another one starts
+	FinishPausedCacheFields()
 	--local start = GetTimePreciseSec();
 	allowMapCaching = not skipMapCaching
 	_CacheFields(group);
 	for i=1,#runners do
+		if PauseCheck then PauseCheck() end
 		runners[i]()
 	end
 	app.wipearray(runners);
@@ -696,6 +706,7 @@ CacheFields = function(group, skipMapCaching, cacheName)
 		local modItemID,group
 		-- app.PrintDebug("caching for modItemID",#cacheGroupForModItemID)
 		for i=1,#cacheGroupForModItemID do
+			if PauseCheck then PauseCheck() end
 			group = cacheGroupForModItemID[i]
 			modItemID = group.modItemID
 			if modItemID then
@@ -712,6 +723,44 @@ CacheFields = function(group, skipMapCaching, cacheName)
 	return group;
 end
 app.CacheFields = CacheFields;
+
+-- Pausable CacheFields, to spread the caching of a lot of data over many frames.
+-- Must be called inside a coroutine. 'check' is called once for each group about to be cached and may yield that
+-- coroutine; resuming it continues the caching where it paused.
+-- If anything else needs to cache fields while this is paused, the paused caching is finished first (without pausing).
+local c_running, c_resume, c_status = coroutine.running, coroutine.resume, coroutine.status
+local PausableCoroutine, PausableCheck
+app.CacheFieldsPausable = function(group, check)
+	local co = c_running()
+	if not co then
+		-- not in a coroutine, so it cannot pause
+		return CacheFields(group)
+	end
+	-- (when this coroutine is being finished early, nothing is allowed to pause anymore)
+	if PausableCoroutine ~= co then
+		PausableCoroutine, PausableCheck = co, check
+	end
+	PauseCheck = PausableCheck
+	CacheFields(group)
+	PauseCheck = nil
+	if PausableCheck then PausableCoroutine = nil end
+	return group
+end
+FinishPausedCacheFields = function()
+	local co = PausableCoroutine
+	if not co or co == c_running() then return end
+	-- app.PrintDebug("CacheFields: finishing the paused caching first")
+	-- no check anymore: the rest of what that coroutine caches runs straight through
+	PausableCheck, PauseCheck = nil, nil
+	while PausableCoroutine == co and c_status(co) == "suspended" do
+		local ok, err = c_resume(co)
+		if not ok then
+			PausableCoroutine = nil
+			app.PrintError(err, "CacheFieldsPausable", co)
+		end
+	end
+	PausableCoroutine = nil
+end
 end
 do	-- FactionID Key Cache
 local function cacheFactionID(group, id)
