@@ -5,7 +5,7 @@ createLocalizationString({
 	text = {
 		en = "Mini List",
 		de = "Mini Liste",
-		es = "Mini Lista",
+		es = "Minilista",
 		mx = "Mini lista",
 		fr = "Mini Liste",
 		it = "Mini Lista",	-- TODO: verify it.

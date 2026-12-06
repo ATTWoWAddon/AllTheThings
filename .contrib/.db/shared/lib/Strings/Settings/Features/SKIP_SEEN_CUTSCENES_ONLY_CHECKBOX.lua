@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Only Skip Movies You've Seen",
 		de = "Nur bereits gesehene Filme überspringen",	-- TODO: verify it.
-		es = "Saltar solo cinemáticas ya vistas",	-- TODO: verify it.
-		mx = "Omitir solo cinemáticas ya vistas",	-- TODO: verify it.
+		es = "Saltar solo cinemáticas ya vistas",
+		mx = "Omitir solo cinemáticas ya vistas",
 		fr = "Ne passer que les vidéos déjà vues",	-- TODO: verify it.
 		it = "Salta solo i filmati già visti",	-- TODO: verify it.
 		ko = "이미 본 동영상만 건너뛰기",	-- TODO: verify it.

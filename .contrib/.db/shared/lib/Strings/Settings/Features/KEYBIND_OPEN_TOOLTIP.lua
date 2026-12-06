@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Opens the keybindings in the game's options, where ATT's keybindings are in the AddOns section.",
 		de = "Öffnet die Tastenbelegung in den Spieloptionen. Die Tastenbelegungen von ATT findet Ihr im Abschnitt AddOns.",	-- TODO: verify it.
-		es = "Abre los atajos de teclado en las opciones del juego, donde los atajos de ATT están en la sección AddOns.",	-- TODO: verify it.
-		mx = "Abre los atajos de teclado en las opciones del juego, donde los atajos de ATT están en la sección AddOns.",	-- TODO: verify it.
+		es = "Abre los atajos de teclado en las opciones del juego, donde los atajos de ATT están en la sección AddOns.",
+		mx = "Abre los atajos de teclado en las opciones del juego, donde los atajos de ATT están en la sección AddOns.",
 		fr = "Ouvre les raccourcis dans les options du jeu ; ceux d'ATT se trouvent dans la section AddOns.",	-- TODO: verify it.
 		it = "Apre l'assegnazione tasti nelle opzioni di gioco; i tasti di ATT si trovano nella sezione AddOn.",	-- TODO: verify it.
 		ko = "게임 설정의 단축키 화면을 엽니다. ATT의 단축키는 애드온 항목에 있습니다.",	-- TODO: verify it.

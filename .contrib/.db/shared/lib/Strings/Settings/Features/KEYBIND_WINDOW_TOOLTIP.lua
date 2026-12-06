@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The window which this keybinding opens and closes.",
 		de = "Das Fenster, das diese Tastenbelegung öffnet und schließt.",	-- TODO: verify it.
-		es = "La ventana que abre y cierra este atajo.",	-- TODO: verify it.
-		mx = "La ventana que abre y cierra este atajo.",	-- TODO: verify it.
+		es = "La ventana que abre y cierra este atajo.",
+		mx = "La ventana que abre y cierra este atajo.",
 		fr = "La fenêtre que ce raccourci ouvre et ferme.",	-- TODO: verify it.
 		it = "La finestra che questo tasto apre e chiude.",	-- TODO: verify it.
 		ko = "이 단축키로 열고 닫는 창입니다.",	-- TODO: verify it.

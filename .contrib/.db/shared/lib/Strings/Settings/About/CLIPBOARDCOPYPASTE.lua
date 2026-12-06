@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Ctrl+C to copy to your clipboard.",
 		de = "Strg+C zum Kopieren in die Zwischenablage.",	-- TODO: verify it.
-		es = "Ctrl+C para Copiar a tu Portapapeles.",
-		mx = "Ctrl+C para Copiar a tu Portapapeles.",
+		es = "Ctrl+C para Copiar a tu portapapeles.",
+		mx = "Ctrl+C para Copiar a tu portapapeles.",
 		fr = "Ctrl+C pour copier dans le presse-papiers.",	-- TODO: verify it.
 		it = "Ctrl+C per copiare negli appunti.",	-- TODO: verify it.
 		ko = "Ctrl+C를 눌러 클립보드에 복사하세요.",	-- TODO: verify it.

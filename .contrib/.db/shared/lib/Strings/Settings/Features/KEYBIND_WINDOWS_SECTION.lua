@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Window Keybindings",
 		de = "Fenster-Tastenbelegungen",	-- TODO: verify it.
-		es = "Atajos de ventanas",	-- TODO: verify it.
-		mx = "Atajos de ventanas",	-- TODO: verify it.
+		es = "Atajos de ventanas",
+		mx = "Atajos de ventanas",
 		fr = "Raccourcis des fenêtres",	-- TODO: verify it.
 		it = "Tasti delle finestre",	-- TODO: verify it.
 		ko = "창 단축키",	-- TODO: verify it.
