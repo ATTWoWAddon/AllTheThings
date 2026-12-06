@@ -390,10 +390,13 @@ The same algorithm and parameters give the same public-key size for SSH login an
 | --- | ---: | ---: | ---: | ---: |
 | RSA-3072 | 128 | 407 | 404 | 850 |
 | RSA-4096 | 152 | 535 | 532 | 1,106 |
-| ECDSA P-256 | 128 | 104 | ≤101 | ≤244 |
+| ECDSA P-256 (note 1) | 128 | 104 | ≤101 | ≤244 |
 | ECDSA P-384 | 192 | 136 | ≤133 | ≤308 |
 | ECDSA P-521 | 256 | 172 | ≤167 | ≤378 |
-| Ed25519 | 128 | 51 | 83 | 173 |
+| Ed25519 (note 2) | 128 | 51 | 83 | 173 |
+
+1. **ECDSA P-256.** The 128-bit figure is a historical classical estimate. The [5 December 2026 disclosure](https://openai.com/index/joint-statement-recent-advances-cryptography/) did not identify P-256 or publish a revised estimate. For a new long-lived local ECDSA key, this guide favors P-384 where supported. P-384 is also a classical option.
+2. **Standalone Ed25519.** The same disclosure did not name Ed25519 or revise its historical 128-bit estimate. An ordinary `ssh-ed25519` key has no post-quantum component. For new GitHub keys in 1Password, this guide recommends separate RSA-4096 keys for authentication and signing while hybrid signature support is pending.
 
 The RSA rows cover the sizes offered by 1Password that meet [GitHub's minimum for new SSH authentication and signing keys](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/). The local checks used OpenSSH 10.6p2 and keys without certificates. The Git envelopes used the `git` namespace and SHA-512. RSA used public exponent 65537 and `rsa-sha2-512`. ECDSA public keys used uncompressed points.
 
@@ -401,7 +404,7 @@ The two integers in each ECDSA signature vary in encoded length, so those signat
 
 ### Choosing a key size
 
-The guide targets at least 128 bits of classical security for new keys. The strength column uses published estimates from [NIST's RSA modulus table](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-56Br2.pdf#page=48) and [elliptic-curve table](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-186.pdf#page=18). The December disclosures gave no revised estimate for P-256 or Ed25519. All six options are classical. See the [PQC appendix](#appendix--post-quantum-cryptography-pqc) when choosing long-lived keys.
+The guide targets at least 128 bits of classical security for new keys. The strength column uses published estimates from [NIST's RSA modulus table](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-56Br2.pdf#page=48) and [elliptic-curve table](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-186.pdf#page=18). All six options are classical. See the [PQC appendix](#appendix--post-quantum-cryptography-pqc) when choosing long-lived keys.
 
 Moving from RSA-3072 to RSA-4096 adds 256 bytes to each binary Git SSHSIG. For a local ECDSA key, `ssh-keygen -t ecdsa` accepts `-b 256`, `-b 384`, or `-b 521`. Ed25519 has a fixed size. See the [OpenSSH key size options](https://man.openbsd.org/ssh-keygen.1#b).
 
