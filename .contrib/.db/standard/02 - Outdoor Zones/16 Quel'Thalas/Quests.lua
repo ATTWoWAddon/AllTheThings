@@ -2,6 +2,25 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+local BY_BLOOD_AND_HONOR_WE_SERVE = createHeader({
+    readable = "By Blood and Honor We Serve",
+    icon = 7967298,
+    questLineID = 6392,
+	lore = {
+		en = "Completion of this questline will unlock Paladins as a class for Night Elves for this account.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		-- TODO: cn = "",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, {
 	timeline = { ADDED_12_0_1_LAUNCH },
 	groups = {
@@ -1196,6 +1215,57 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 							coord = { 27.6, 10.9, MAP.MIDNIGHT.SILVERMOON_CITY },
 							groups = { i(274934) },	-- Blade of the Blood Knight Matriarch (COSMETIC!)
 						}),
+					}),
+				},
+			}),
+			n(BY_BLOOD_AND_HONOR_WE_SERVE, {	-- By Blood and Honor We Serve
+				timeline = { ADDED_12_2_0 },
+				groups = {
+					q(99284, {	-- The Moon Casts No Light
+						qg = 276522,	-- Amara Nightwalker
+						coord = { 47.1, 72.3, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+					q(99286, {	-- Impatience Is Not a Virtue
+						sourceQuest = 99284,	-- The Moon Casts No Light
+						qg = 276516,	-- Delas Moonfang
+						coord = { 47.0, 72.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+					q(99287, {	-- Retribution Is Mine!
+						sourceQuest = 99286,	-- Impatience Is Not a Virtue
+						qgs = {
+							276644,	-- Amara Nightwalker
+							276724,	-- Amara Nightwalker (mobileNPC)
+						},
+						coord = { 22.4, 61.0, MAP.MIDNIGHT.ZULAMAN },
+					}),
+					q(99288, {	-- A More Reasoned Approach
+						sourceQuest = 99286,	-- Impatience Is Not a Virtue
+						qg = 276677,	-- Delas Moonfang
+						coord = { 22.4, 61.0, MAP.MIDNIGHT.ZULAMAN },
+					}),
+					q(99289, {	-- Deatholme Bound
+						sourceQuests = {
+							99287,	-- Retribution Is Mine!
+							99288,	-- A More Reasoned Approach
+						},
+						qg = 276677,	-- Delas Moonfang
+						coord = { 22.4, 61.0, MAP.MIDNIGHT.ZULAMAN },
+					}),
+					q(99290, {	-- Relationships Are Hard
+						sourceQuest = 99289,	-- Deatholme Bound
+						qg = 276906,	-- Amara Nightwalker
+						coord = { 44.8, 83.3, MAP.MIDNIGHT.EVERSONG_WOODS },
+					}),
+					q(99291, {	-- Dark Mirror
+						sourceQuest = 99290,	-- Relationships Are Hard
+						qg = 277078,	-- Amara Nightwalker
+						coord = { 41.8, 85.9, MAP.MIDNIGHT.EVERSONG_WOODS },
+					}),
+					q(99292, {	-- By Blood and Honor We Serve
+						sourceQuest = 99291,	-- Dark Mirror
+						qg = 276516,	-- Delas Moonfang
+						coord = { 47.0, 72.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+						groups = { i(289770) },	-- Silver Hand Standard (DECOR!)
 					}),
 				},
 			}),

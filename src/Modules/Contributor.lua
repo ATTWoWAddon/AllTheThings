@@ -935,6 +935,7 @@ MobileDB.Creature = {
 	[256674] = true,	-- Ja'bonu
 	[269313] = true,	-- Three-Eyed Fish
 	[272109] = true,	-- Hawkeye Socho
+	[276724] = true,	-- Amara Nightwalker
 }
 -- These should be GameObjects which are mobile in that they can have completely variable coordinates in game
 -- either by following the player or having player-based decisions that cause them to have any coordinates
