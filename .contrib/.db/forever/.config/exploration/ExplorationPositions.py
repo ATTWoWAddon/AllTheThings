@@ -246,7 +246,7 @@ def main():
 
     # --- Report -----------------------------------------------------------
     report_path = os.path.join(args.out, "ExplorationPositions_Report.txt")
-    with open(report_path, "w", encoding="utf-8", newline="\r\n") as f:
+    with open(report_path, "w", encoding="utf-8", newline="\n") as f:
         f.write(f"ExplorationPositions report  (build {build})\n\n")
         f.write(f"Overlay areas: {len(pieces)}\n")
         f.write(f"Area/map pairs already harvested (used for validation): {len(comparisons)}\n")
