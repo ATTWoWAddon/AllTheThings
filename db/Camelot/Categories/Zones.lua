@@ -10990,7 +10990,7 @@ q(3630,{altQuests={3526,3629,3632,3633,3634,3635,3637,4181},coords={
 q(3629,{altQuests={3526,3630,3632,3633,3634,3635,3637,4181},coords={
 [1453]={{55,8.6}}},learnedAt=200,lvl=30,qgs={5518},qis={10789},r=2,requireSkill=202}),
 q(1700,{c={1},coords={
-[1453]={{64.6,37.2}}},isBreadcrumb=1,lvl=20,nextQuests={1705},qgs={5413},qis={6926},r=2,sourceQuests={1701}}),
+[1453]={{64.6,37.2}}},isBreadcrumb=1,lvl=20,nextQuests={1705},qgs={5413},qis={6926},races={1},sourceQuests={1701}}),
 q(1706,{c={1},coords={
 [1453]={{59.7,33.8}}},lvl=20,qgs={1416},r=2,sourceQuests={1705},g={
 s(158730,6971,{b=1,c={1},f=6,loc=40})}}),

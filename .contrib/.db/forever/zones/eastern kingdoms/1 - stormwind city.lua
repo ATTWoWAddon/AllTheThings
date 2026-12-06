@@ -1025,7 +1025,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				qg = 5413,	-- Furen Longbeard
 				qi = 6926,	-- Furen's Notes
 				coord = { 64.6, 37.2, MAP.STORMWIND_CITY },
-				races = ALLIANCE_ONLY,
+				races = { HUMAN },
 				classes = { WARRIOR },
 				isBreadcrumb = true,
 				lvl = 20,
