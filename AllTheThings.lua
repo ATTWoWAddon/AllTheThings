@@ -1402,20 +1402,29 @@ app.AddEventHandler("OnHiddenDataCached", function(categories)
 		-- hidden data fields are only cached when hooked to a Window
 	end
 end)
-app.AddEventHandler("OnDataCached", function(categories, rootData)
+-- Caching the whole database at once freezes the game for a second or more, so each category under the root
+-- is cached in its own step on the Event Runner. 'OnDataCached' fires once all of them are done.
+local function CacheRootCategory(category, rootData)
+	category.parent = rootData;
+	app.AssignChildren(category);
+	app.CacheFields(category);
+end
+local function CacheRootCategories(categories, rootData)
+	-- the categories are only complete once the 'OnBuildDataCache' handlers have run
 	for key,category in pairs(categories) do
 		--print("Found Category:", key);
 		category.RootCategory = key;
 		NestObject(rootData, category)
 	end
-
-	-- app.PrintMemoryUsage()
-	-- app.PrintDebug("Begin Cache Prime")
-	app.AssignChildren(rootData);
-	app.CacheFields(rootData);
-	-- app.PrintDebugPrior("Ended Cache Prime")
-	-- app.PrintMemoryUsage()
-end)
+	-- categories can merge while nesting, so the steps use what ended up under the root
+	local Run = app.Runners.events.Run
+	local g = rootData.g
+	for i=1,#g do
+		Run(CacheRootCategory, g[i], rootData)
+	end
+	-- the Event Runner is running, so these handlers are queued behind the steps above
+	app.HandleEvent("OnDataCached", categories, rootData)
+end
 
 function app:GetDatabaseRoot()
 	-- app.PrintMemoryUsage("app:GetDatabaseRoot init")
@@ -1673,7 +1682,7 @@ app:RegisterFuncEvent("PLAYER_LOGIN", function(addonName)
 	app.HandleEvent("OnBuildDataCache", AllCategories)
 	-- Cache the data for the first time
 	app.HandleEvent("OnHiddenDataCached", AllHiddenCategories)
-	app.HandleEvent("OnDataCached", AllCategories, app:GetDatabaseRoot())
+	app.Runners.events.Run(CacheRootCategories, AllCategories, app:GetDatabaseRoot())
 	AllHiddenCategories = nil
 	AllCategories = nil
 
