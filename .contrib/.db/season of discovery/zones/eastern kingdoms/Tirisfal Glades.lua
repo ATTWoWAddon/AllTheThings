@@ -1381,6 +1381,20 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 					i(6326),	-- Recipe: Slitherskin Mackerel (RECIPE!)
 				},
 			}),
+			n(2136, {	-- Oliver Dwor <Apprentice Weaponsmith>
+				coord = { 60.2, 53.3, TIRISFAL_GLADES },
+				races = HORDE_ONLY,
+				groups = {
+					i(2492),	-- Cudgel
+					i(2488),	-- Gladius
+					i(2491),	-- Large Axe
+					i(2494),	-- Stiletto
+					i(2490),	-- Tomahawk
+					i(2489),	-- Two-handed Sword
+					i(2495),	-- Walking Stick
+					i(2493),	-- Wooden Mallet
+				},
+			}),
 			n(2127, {	-- Rupert Boch <Warlock Trainer>
 				coord = { 61.6, 52.4, TIRISFAL_GLADES },
 				races = HORDE_ONLY,

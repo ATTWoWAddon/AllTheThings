@@ -2511,6 +2511,26 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 					i(6326),	-- Recipe: Slitherskin Mackerel (RECIPE!)
 				},
 			}),
+			n(2136, {	-- Oliver Dwor <Apprentice Weaponsmith>
+				coords = {
+					-- #if AFTER CATA
+					{ 62.4, 51.4, TIRISFAL_GLADES },
+					-- #else
+					{ 60.2, 53.3, TIRISFAL_GLADES },
+					-- #endif
+				},
+				races = HORDE_ONLY,
+				groups = {
+					i(2492),	-- Cudgel
+					i(2488),	-- Gladius
+					i(2491),	-- Large Axe
+					i(2494),	-- Stiletto
+					i(2490),	-- Tomahawk
+					i(2489),	-- Two-handed Sword
+					i(2495),	-- Walking Stick
+					i(2493),	-- Wooden Mallet
+				},
+			}),
 			n(3548, {	-- Selina Weston <Alchemy & Herbalism Supplies>
 				coords = {
 					-- #if AFTER CATA

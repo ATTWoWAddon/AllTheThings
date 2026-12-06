@@ -19821,6 +19821,8 @@ n(3550,{coords={
 [1420]={{65.8,59.6}}},r=1,g={
 r(7751,{itemID=6325,requireSkill=185,skillID=2939}),
 r(7752,{itemID=6326,requireSkill=185,skillID=2939})}}),
+n(2136,{coords={
+[1420]={{60.2,53.3}}},r=1,sym={{"select","itemID",2492,2488,2491,2494,2490,2489,2495,2493}}}),
 n(3548,{coords={
 [1420]={{61.8,50}}},r=1,sym={{"select","itemID",22250}}}),
 n(12943,{coords={
