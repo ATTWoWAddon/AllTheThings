@@ -666,14 +666,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 					}),
 				},
 			}),
-			q(95771, {	-- A Taste of Darkness
-				-- Not yet available in game.
-				timeline = { TIMELINE.CREATED_1_60_1 },
-				lvl = 6,
-				groups = {
-					i(270298),	-- Unholy Icon
-				},
-			}),
 			q(91738, {	-- An Apple Treat
 				sourceQuest = 91736,	-- Applejack Still
 				qg = 955,	-- Sergeant De Vries <Morale Officer>

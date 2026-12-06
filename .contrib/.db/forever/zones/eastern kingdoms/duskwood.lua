@@ -86,6 +86,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 					}),
 				},
 			}),
+			q(95771, {	-- A Taste of Darkness
+				qg = 205153,	-- Ada Gelhardt
+				coord = { 4.4, 28.4, MAP.DUSKWOOD },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = ALLIANCE_ONLY,
+				lvl = 6,
+				groups = {
+					i(270298),	-- Unholy Icon
+				},
+			}),
 			q(337, {	-- An Old History Book
 				qs = 2794,	-- An Old History Book (QS!)
 				maps = { MAP.STORMWIND_CITY },
