@@ -1019,6 +1019,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "墮落長劍",
 		},
 	},
+[525677] = {
+		readable = "Mark of the Queen",
+		model = 189802,
+		text = {
+			en = "Mark of the Queen",
+		},
+	},
 [525823] = {
 		readable = "Sureki Shadecaster",
 		model = 5516443,

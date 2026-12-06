@@ -104,8 +104,11 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				lvl = 47,
 				groups = {
 					objective(1, {	-- 0/1 Mark of the Queen
-						provider = { "i", 238517 },	-- Mark of the Queen
-						-- TODO: Wowhead doesn't list where the Mark of the Queen is yet (among the ruins of the Ravencrest Monument).
+						providers = {
+							{ "i", 238517 },	-- Mark of the Queen
+							{ "o", 525677 },	-- Mark of the Queen
+						},
+						coord = { 71.2, 89.4, MAP.AZSHARA },
 					}),
 				},
 			}),
@@ -119,6 +122,8 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				groups = {
 					objective(1, {	-- 0/1 Head of Magus Rimtori
 						provider = { "i", 10597 },	-- Head of Magus Rimtori
+						coord = { 59.6, 31.4, MAP.AZSHARA },
+						cr = 8578,	-- Magus Rimtori
 					}),
 				},
 			}),
@@ -266,6 +271,15 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				groups = {
 					objective(1, {	-- 0/1 Mammoth Shark Steak
 						provider = { "i", 238507 },	-- Mammoth Shark Steak
+						coords = {
+							{ 79.6, 72.4, MAP.AZSHARA },
+							{ 81.9, 56.4, MAP.AZSHARA },
+							{ 82.3, 68.3, MAP.AZSHARA },
+							{ 81.9, 80.8, MAP.AZSHARA },
+							{ 82.6, 84.0, MAP.AZSHARA },
+							{ 81.9, 89.9, MAP.AZSHARA },
+						},
+						cr = 12125,	-- Mammoth Shark
 					}),
 					i(260210),	-- A Bigger Shield
 					i(260211),	-- Panic Hands
@@ -281,6 +295,15 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				groups = {
 					objective(1, {	-- 0/1 Mammoth Shark Steak
 						provider = { "i", 238507 },	-- Mammoth Shark Steak
+						coords = {
+							{ 79.6, 72.4, MAP.AZSHARA },
+							{ 81.9, 56.4, MAP.AZSHARA },
+							{ 82.3, 68.3, MAP.AZSHARA },
+							{ 81.9, 80.8, MAP.AZSHARA },
+							{ 82.6, 84.0, MAP.AZSHARA },
+							{ 81.9, 89.9, MAP.AZSHARA },
+						},
+						cr = 12125,	-- Mammoth Shark
 					}),
 					i(260210),	-- A Bigger Shield
 					i(260211),	-- Panic Hands
@@ -339,10 +362,18 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				lvl = 47,
 				groups = {
 					objective(1, {	-- 0/5 Satyrweed
-						provider = { "i", 235470 },	-- Satyrweed
+						providers = {
+							{ "i", 235470 },	-- Satyrweed
+							{ "o", 507746 },	-- Satyrweed Bramble
+						},
+						coord = { 58.8, 22.6, MAP.AZSHARA },
 					}),
 					objective(2, {	-- 0/1 Fel Mote
-						provider = { "i", 235471 },	-- Fel Mote
+						providers = {
+							{ "i", 235471 },	-- Fel Mote
+							{ "o", 507731 },	-- Fel Mote
+						},
+						coord = { 61.4, 25.1, MAP.AZSHARA },
 					}),
 				},
 			}),
@@ -446,6 +477,11 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				groups = {
 					objective(1, {	-- 0/5 Mosshoof Hide
 						provider = { "i", 238463 },	-- Mosshoof Hide
+						crs = {
+							8761,	-- Mosshoof Courser
+							8759,	-- Mosshoof Runner
+							8760,	-- Mosshoof Stag
+						},
 					}),
 				},
 			}),
@@ -458,6 +494,11 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				groups = {
 					objective(1, {	-- 0/5 Mosshoof Hide
 						provider = { "i", 238463 },	-- Mosshoof Hide
+						crs = {
+							8761,	-- Mosshoof Courser
+							8759,	-- Mosshoof Runner
+							8760,	-- Mosshoof Stag
+						},
 					}),
 				},
 			}),
@@ -566,6 +607,8 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				groups = {
 					objective(1, {	-- 0/1 Tear of Mennar
 						provider = { "i", 246938 },	-- Tear of Mennar
+						coord = { 40.4, 79.8, MAP.AZSHARA },
+						cr = 247972,	-- Celegosa
 					}),
 					i(260172),	-- Assassin's Dagger
 					i(260178),	-- Honor Guard's Plate
@@ -581,7 +624,12 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/10 Highborne Treasure Fragment
-						provider = { "i", 246684 },	-- Highborne Treasure Fragment
+						providers = {
+							{ "i", 246684 },	-- Highborne Treasure Fragment
+							{ "o", 556367 },	-- Loose Sand
+						},
+						coord = { 46.6, 53.8, MAP.AZSHARA },
+						cr = 247470,	-- Makrinni Burrower
 					}),
 				},
 			}),
@@ -662,6 +710,8 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				groups = {
 					objective(1, {	-- 0/1 Feardred's Amulet
 						provider = { "i", 235334 },	-- Feardred's Amulet
+						coord = { 61.8, 25.6, MAP.AZSHARA },
+						cr = 236496,	-- Master Feardred
 					}),
 					i(259892),	-- Feardred's Cleansed Amulet
 					i(260166),	-- Rageroar's Best Club
@@ -847,6 +897,8 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				groups = {
 					objective(1, {	-- 0/1 Prismatic Shell
 						provider = { "i", 23250 },	-- Prismatic Shell
+						coord = { 53.0, 48.4, MAP.AZSHARA },
+						cr = 244188,	-- Scalebeard
 					}),
 				},
 			}),
@@ -859,12 +911,18 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				groups = {
 					objective(1, {	-- 0/1 Seal of the Warden
 						provider = { "i", 246725 },	-- Seal of the Warden
+						coord = { 66.8, 28.8, MAP.AZSHARA },
+						cr = 247006,	-- Lieutenant Suncrest
 					}),
 					objective(2, {	-- 0/1 Seal of the Warrior
 						provider = { "i", 246721 },	-- Seal of the Warrior
+						coord = { 56.8, 28.7, MAP.AZSHARA },
+						cr = 246991,	-- Magister Hawkhelm
 					}),
 					objective(3, {	-- 0/1 Seal of the Ranger
 						provider = { "i", 246722 },	-- Seal of the Ranger
+						coord = { 69.8, 29.4, MAP.AZSHARA },
+						cr = 247013,	-- Ranger Lydrea
 					}),
 				},
 			}),
@@ -1143,6 +1201,14 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				groups = {
 					objective(1, {	-- 0/1 Legashi Firewater Recipe
 						provider = { "i", 235645 },	-- Legashi Firewater Recipe
+						crs = {
+							236876,	-- Legashi Blackguard
+							6202,	-- Legashi Hellcaller
+							236874,	-- Legashi Hellraiser
+							6201,	-- Legashi Rogue
+							6200,	-- Legashi Satyr
+							236867,	-- Legashi Soulstealer
+						},
 					}),
 				},
 			}),

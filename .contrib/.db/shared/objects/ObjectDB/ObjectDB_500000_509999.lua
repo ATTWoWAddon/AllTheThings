@@ -2242,6 +2242,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "工具架",
 		},
 	},
+[507731] = {
+		readable = "Fel Mote",
+		model = 123344,
+		text = {
+			en = "Fel Mote",
+		},
+	},
+[507746] = {
+		readable = "Satyrweed Bramble",
+		model = 201087,
+		text = {
+			en = "Satyrweed Bramble",
+		},
+	},
 [507768] = {
 		readable = "Jettisoned Pile of Goblin-Bucks",
 		model = 200137,
