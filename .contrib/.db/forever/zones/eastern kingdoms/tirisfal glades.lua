@@ -1474,7 +1474,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 			q(97558, {	-- Hides for the Forsaken
 				qg = 3549,	-- Shelene Rhobart <Journeyman Leatherworker>
 				coord = { 65.4, 60.0, MAP.TIRISFAL_GLADES },
-				races = { ORC, UNDEAD },
+				races = HORDE_ONLY,
 				lvl = 6,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
