@@ -345,12 +345,34 @@ do
 	function(t) return t.itemID end);
 	-- onrefresh handled by Spell
 	-- Recipes the character never knows directly (e.g. Hunter Beast Training ranks) carry the spell which teaches them
-	local function GetRecipesKnownByTeachSpell()
-		local known = {}
+	-- Only a few recipes have one (none at all in most flavours), so they are collected once instead of
+	-- searching every recipe each time: recipeID -> { teachSpellID, ... }
+	local TeachSpellsByRecipe, IsLoaded
+	local function GetTeachSpellsByRecipe()
+		if TeachSpellsByRecipe then return TeachSpellsByRecipe end
+		local recipes = {}
 		for id,groups in pairs(app.GetRawFieldContainer(KEY) or app.EmptyTable) do
 			for i=1,#groups do
 				local teachSpellID = groups[i].teachSpellID
-				if teachSpellID and IsSpellKnownHelper(teachSpellID) then
+				if teachSpellID then
+					local teachSpells = recipes[id]
+					if teachSpells then
+						teachSpells[#teachSpells + 1] = teachSpellID
+					else
+						recipes[id] = { teachSpellID }
+					end
+				end
+			end
+		end
+		-- the list is only complete once all of the data has been cached
+		if IsLoaded then TeachSpellsByRecipe = recipes end
+		return recipes
+	end
+	local function GetRecipesKnownByTeachSpell()
+		local known = {}
+		for id,teachSpells in pairs(GetTeachSpellsByRecipe()) do
+			for i=1,#teachSpells do
+				if IsSpellKnownHelper(teachSpells[i]) then
 					known[id] = true
 					break
 				end
@@ -362,12 +384,17 @@ do
 		app.SetBatchCached(CACHE, GetRecipesKnownByTeachSpell(), 1)
 	end);
 	-- Learning a teaching spell (e.g. taming a beast with a new ability rank) doesn't fire NEW_RECIPE_LEARNED for the recipe
-	app.AddEventRegistration("SPELLS_CHANGED", function()
-		for id in pairs(GetRecipesKnownByTeachSpell()) do
-			if not app.IsCached(CACHE, id) then
-				app.SetThingCollected("spellID", id, false, true)
+	app.AddEventHandler("OnLoad", function()
+		IsLoaded = true
+		-- nothing to watch for in a flavour without such recipes
+		if not next(GetTeachSpellsByRecipe()) then return end
+		app.AddEventRegistration("SPELLS_CHANGED", function()
+			for id in pairs(GetRecipesKnownByTeachSpell()) do
+				if not app.IsCached(CACHE, id) then
+					app.SetThingCollected("spellID", id, false, true)
+				end
 			end
-		end
+		end);
 	end);
 	-- saved vars handled by Spell
 	app.AddEventRegistration("NEW_RECIPE_LEARNED", function(spellID, rank, previousSpellID)
