@@ -5,7 +5,8 @@ profession(POISONS, {
 	n(TRAINER_RECIPES, {
 		symselector = SymSelector.POISONS_RECIPES,
 		classes = { ROGUE },
-		groups = {
+		-- trainers pop these recipes out of this header, so each one needs the class too
+		groups = bubbleDown({ classes = { ROGUE } }, {
 			r(6510),	-- Blinding Powder
 			r(3420),	-- Crippling Poison
 			r(3421),	-- Crippling Poison II
@@ -25,6 +26,6 @@ profession(POISONS, {
 			r(13228),	-- Wound Poison II
 			r(13229),	-- Wound Poison III
 			r(13230),	-- Wound Poison IV
-		},
+		}),
 	}),
 });
