@@ -494,9 +494,18 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				groups = {
 					objective(1, {	-- 0/5 Chillwind Chimaera Fur
 						provider = { "i", 281241 },	-- Chillwind Chimaera Fur
+						crs = {
+							7448,	-- Chillwind Chimaera
+							7449,	-- Chillwind Ravager
+							7447,	-- Fledgling Chillwind
+						},
 					}),
 					objective(2, {	-- 0/5 Winterspring Owl Feather
 						provider = { "i", 281242 },	-- Winterspring Owl Feather
+						crs = {
+							7455,	-- Winterspring Owl
+							7456,	-- Winterspring Screecher
+						},
 					}),
 					i(281234),	-- Potion of Winterspring Shrouding
 				},
@@ -511,9 +520,18 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				groups = {
 					objective(1, {	-- 0/5 Chillwind Chimaera Fur
 						provider = { "i", 281241 },	-- Chillwind Chimaera Fur
+						crs = {
+							7448,	-- Chillwind Chimaera
+							7449,	-- Chillwind Ravager
+							7447,	-- Fledgling Chillwind
+						},
 					}),
 					objective(2, {	-- 0/5 Winterspring Owl Feather
 						provider = { "i", 281242 },	-- Winterspring Owl Feather
+						crs = {
+							7455,	-- Winterspring Owl
+							7456,	-- Winterspring Screecher
+						},
 					}),
 					i(281234),	-- Potion of Winterspring Shrouding
 				},
@@ -686,9 +704,13 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				groups = {
 					objective(1, {	-- 0/1 Kuroma's Head
 						provider = { "i", 278097 },	-- Kuroma's Head
+						coord = { 59.4, 11.0, MAP.WINTERSPRING },
+						cr = 269275,	-- Kuroma
 					}),
 					objective(2, {	-- 0/1 Kamuro's Head
 						provider = { "i", 278098 },	-- Kamuro's Head
+						coord = { 59.4, 11.0, MAP.WINTERSPRING },
+						cr = 269276,	-- Kamuro
 					}),
 					i(281539),	-- Bear Fur Cowl
 					i(281538),	-- Matriarch's Mantle
