@@ -1423,7 +1423,6 @@ root(ROOTS.Unsorted, {
 				i(155592),	-- Stolen Candy
 				i(158466),	-- Fort Victory Sausage
 				i(158926),	-- Fried Turtle Bits
-				i(159867),	-- Rockskip Mineral Water
 				i(159868),	-- Free-Range Goat's Milk
 				i(159869),	-- Goldfield Sweet Yams
 				i(159870),	-- Spiced Drustvar Rutabaga
@@ -1474,7 +1473,6 @@ root(ROOTS.Unsorted, {
 				i(162583),	-- Swamp Spice P'terrorwings
 				i(163049),	-- Dark Bean Hash
 				i(163050),	-- Sea-Bone Soup
-				i(163051),	-- Seafarer's Biscuit
 				i(163053),	-- Southsea Breadfruit
 				i(163054),	-- Stranglethorn Prickly Pear
 				i(163056),	-- Greatstag Flank Steak
@@ -1504,7 +1502,6 @@ root(ROOTS.Unsorted, {
 				i(163140),	-- Viscous Ooze
 				i(163145),	-- Throatkiller
 				i(163147),	-- Rum Fatigue
-				i(163149),	-- Anchor Drop
 				i(163150),	-- Oil Drum
 				i(163151),	-- Salvaged Flagon
 				i(163152),	-- Te'kill'u
@@ -1683,7 +1680,6 @@ root(ROOTS.Unsorted, {
 				i(163686),	-- A Double Eyepatch
 				i(163687),	-- Poorly Written Sea Shanty
 				i(163688),	-- A Peg Hand
-				i(163692),	-- Scroll of Subsistence
 				i(163694),	-- Scroll of Luxurious Recall
 				i(163734),	-- Bulging Coin Purse
 				i(163751),	-- Demolisher Controller

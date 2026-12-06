@@ -39,6 +39,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				{ 69.26, 29.82, BORALUS },	-- Ruddy the Rat
 			},
 		}),
+		i(163149, {	-- Anchor Drop
+			crs = {
+				142824,	-- Coraline <Master Talekeep>
+				143000,	-- Coto <Master Talekeep>
+				143226,	-- Damak <Master Talekeep>
+				131902,	-- Gersho <Master Talekeep>
+				193275,	-- Kajiki <Master Talekeep>
+				143093,	-- Kaloah <Master Talekeep>
+				150344,	-- Maedin <Master Talekeep>
+				194432,	-- Meehran Highlock <Innkeeper>
+				142720,	-- Nata <Master Talekeep>
+				143029,	-- Nikto <Master Talekeep>
+				135216,	-- Ron Mahogany <The Anchor Man>
+				142750,	-- Syzslack <Master Talekeep>
+				199709,	-- The Drifter
+			},
+		}),
 		i(163639, {	-- Arathor Single Cask
 			crs = {
 				143487,	-- Nicolas Moal
@@ -361,12 +378,86 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				{ 35.42, 16.66, DAZARALOR },	-- Zuaba Sonja
 			},
 		}),
+		i(159867, {	-- Rockskip Mineral Water
+			crs = {
+				136655,	-- Alisha Darkwater <Innkeeper>
+				126600,	-- Arthur Seville <Caterer>
+				139638,	-- Barkeep Cotner <Bartender>
+				153393,	-- Barry <Beekeeper>
+				141600,	-- Benedict Kells <Innkeeper>
+				143328,	-- Carol Netley <Innkeeper>
+				140640,	-- Commander Langton
+				133214,	-- Dandy Jones <Innkeeper>
+				149721,	-- Davis Bradley <Food & Drink>
+				144115,	-- Diana Seafinch <Food & Drink>
+				129159,	-- Egert Tominson <Innkeeper>
+				141205,	-- Erdi Bloodtooth <Innkeeper>
+				134968,	-- Felicity Noel <Food & Drink>
+				136138,	-- Fixi Slyshiv <Innkeeper>
+				141304,	-- Gahla Grimfang <Innkeeper>
+				148532,	-- Galley Chef Sevensun <The Black Arrow>
+				143246,	-- Garrett Elmendorf <South Seas Merchant>
+				136482,	-- Gordon Fine <Innkeeper>
+				136437,	-- Heather Morgan <Innkeeper>
+				135525,	-- Jaela Billman <Tavernkeep>
+				137031,	-- Jake Storm <Food & Drink>
+				136479,	-- Jill McHoonigan <Innkeeper>
+				140565,	-- Kez'rasda Gravespirit <Innkeeper>
+				15125,	-- Kosco Copperpinch <Smokywood Pastures>
+				144698,	-- Kosco Copperpinch <Smokywood Pastures>
+				135874,	-- Lea Martinel <Supplies>
+				136468,	-- Lidia Plank <Innkeeper>
+				133877,	-- Luma Noss <Food & Drink>
+				141084,	-- Mahku <Innkeeper>
+				129044,	-- Martha Mae <Grub & Grog>
+				138221,	-- "Nasty" Buck <Innkeeper>
+				144438,	-- Nathanial Cumberbatch <Innkeeper>
+				134967,	-- Odd Pete <General Goods>
+				137624,	-- Oliva <Innkeeper>
+				145901,	-- Oliver Hopewell <Provisions>
+				137455,	-- Quartermaster Rickard <Waycrest Guard>
+				141853,	-- Rebecca Barnes <Fruits and Vegetables>
+				138096,	-- Sanya Wraithschilde <Innkeeper>
+				149759,	-- Sarah Gardner <Food & Drink>
+				142634,	-- Sister Alison <Innkeeper>
+				138210,	-- Staff Sergeant Cotner <Innkeeper>
+				140782,	-- Tala Rockwind <Innkeeper>
+				136459,	-- Terry Rigglesmith <Innkeeper>
+				136465,	-- Tom Fishbury <Innkeeper>
+				135153,	-- Wesley Rockhold <Innkeeper>
+				140960,	-- Yuwija <Innkeeper>
+			},
+		}),
 		i(163651, {	-- Sausage Martini
 			crs = {
 				139638,	-- Barkeep Cotner
 			},
 			coords = {
 				{ 21.04, 66.14, DRUSTVAR },	-- Barkeep Cotner
+			},
+		}),
+		i(163692, {	-- Scroll of Subsistence
+			crs = {
+				150841,	-- Brock <Apprentice Talekeep>
+				189551,	-- Historian Jum'Flitmo <Historical Texts Scholar>
+				136210,	-- Kogu <Scrolls and Scrolls>
+				142803,	-- Professor Augustine <Scrolls and Sundry>
+				142160,	-- Scrollmaster Uro <Spells & Scrolls>
+				138919,	-- Tukuku <Ancient Scrolls>
+			},
+		}),
+		i(163051, {	-- Seafarer's Biscuit
+			crs = {
+				153393,	-- Barry <Beekeeper>
+				137042,	-- Beatrice Rupert <Baker>
+				134968,	-- Felicity Noel <Food & Drink>
+				136138,	-- Fixi Slyshiv <Innkeeper>
+				143246,	-- Garrett Elmendorf <South Seas Merchant>
+				137415,	-- Janice Penia <Bread Vendor>
+				135874,	-- Lea Martinel <Supplies>
+				129044,	-- Martha Mae <Grub & Grog>
+				142602,	-- Rebecca Carmine
+				196805,	-- Ryen Levenson <Baker>
 			},
 		}),
 		i(163094, {	-- Snowberry Berliner
