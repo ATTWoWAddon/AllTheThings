@@ -54,88 +54,52 @@ root(ROOTS.WorldEvents, {
 			n(ACHIEVEMENTS, {
 				-- Main Achievements
 				ach(63819),	-- A Puzzling Tale
-				ach(64446, {	-- A Puzzling Tale Reward
-					i(288966, { questID = 100340 }),	-- Voidlight Marl Prism
-				}),
+				ach(64446),	-- A Puzzling Tale Reward
 				ach(64417),	-- Delving into a Tale
-				ach(64464, {	-- Stories Shared
-					i(288899),	-- Hexed Tiny Tome (TOY!)
-				}),
+				ach(64464),	-- Stories Shared
 				ach(64139, {	-- Stories to Share
 					title(813),	-- Listener <Name>
 				}),
 				ach(64416, {	-- Tapping at the Trader's Door
-					provider = { "n", 278794 },	-- Traveling Raven
-					--coord = { XX.X, YY.Y, MAP.MIDNIGHT.SILVERMOON_CITY },
+					cr = 277080,	-- Traveling Raven
+					coord = { 49.6, 65.4, MAP.MIDNIGHT.SILVERMOON_CITY },
 				}),
 				ach(63826),	-- The Antiquarian's Chapter
-				ach(64440, {	-- The Antiquarian's Chapter Complete
-					i(288969, { questID = 100342 }),	-- Voidlight Marl Crystal
-				}),
+				ach(64440),	-- The Antiquarian's Chapter Complete
 				ach(63825),	-- The Arcanist's Account
-				ach(64442, {	-- The Arcanist's Account Complete
-					i(288973),	-- Packed Alchemy Crate
-				}),
+				ach(64442),	-- The Arcanist's Account Complete
 				ach(64229),	-- The Eldritch Puzzlemaster
-				ach(64421, {	-- The Eldrich Puzzlemaster's Reward
-					i(288971),	-- Greywake's Wisdom
-				}),
+				ach(64421),	-- The Eldrich Puzzlemaster's Reward
 				ach(64230),	-- The Fae Puzzlemaster
-				ach(64422, {	-- The Fae Puzzlemaster's Reward
-					i(288972),	-- Court of Night Wisdom
-				}),
+				ach(64422),	-- The Fae Puzzlemaster's Reward
 				ach(64228),	-- The Hexed Puzzlemaster
-				ach(64420, {	-- The Hexed Puzzlemaster's Reward
-					i(288970),	-- Greenthistle Wisdom
-				}),
+				ach(64420),	-- The Hexed Puzzlemaster's Reward
 				ach(63823),	-- The Inquisitor and the Scribe
-				ach(64443, {	-- The Inquisitor and the Scribe Complete
-					i(288961),	-- Nebulous Voidcache
-				}),
+				ach(64443),	-- The Inquisitor and the Scribe Complete
 				ach(63824),	-- The Outfitter's Story
-				ach(64441, {	-- The Outfitter's Story Complete
-					i(288974),	-- Outfitter's Crate
-				}),
+				ach(64441),	-- The Outfitter's Story Complete
 				ach(64227),	-- The Sanguine Puzzlemaster
-				ach(64419, {	-- The Sanguine Puzzlemaster's Reward
-					i(288957),	-- Darkhaven Wisdom
-				}),
+				ach(64419),	-- The Sanguine Puzzlemaster's Reward
 				ach(63821),	-- The Slayer and the Scribe
-				ach(64444, {	-- The Slayer and the Scribe Complete
-					i(288961),	-- Nebulous Voidcache
-				}),
+				ach(64444),	-- The Slayer and the Scribe Complete
 				ach(64135),	-- The Stories of Greenthistle Wood
 				ach(64136),	-- The Story of Darkhaven
 				ach(64138),	-- The Story of Greywake's Expedition
 				ach(63820),	-- The Tale of the Puzzle Master
-				ach(64418, {	-- The Tale of the Puzzle Master Rewarded
-					i(288969),	-- Voidlight Marl Crystal
-				}),
+				ach(64418),	-- The Tale of the Puzzle Master Rewarded
 				ach(63822),	-- The Witch and the Scribe
-				ach(64445, {	-- The Witch and the Scribe Complete
-					i(288961),	-- Nebulous Voidcache
-				}),
+				ach(64445),	-- The Witch and the Scribe Complete
 				ach(64137),	-- The Verses of the Court of Night
 				ach(63814),	-- Traveler's Coin (20000 Ducats)
-				ach(64435, {	-- Traveler's Coin Exchanged
-					i(288979),	-- Champion Mistcrest Pouch
-				}),
+				ach(64435),	-- Traveler's Coin Exchanged
 				ach(63815),	-- Traveler's Purse (40000 Ducats)
-				ach(64436, {	-- Traveler's Purse Exchanged
-					i(288978),	-- Hero Mistcrest Pouch
-				}),
+				ach(64436),	-- Traveler's Purse Exchanged
 				ach(63816),	-- Traveler's Cache (60000 Ducats)
-				ach(64437, {	-- Traveler's Cache Exchanged (60000 Ducats)
-					i(288978),	-- Hero Mistcrest Pouch
-				}),
+				ach(64437),	-- Traveler's Cache Exchanged (60000 Ducats)
 				ach(63817),	-- Traveler's Trove (80000 Ducats)
-				ach(64438, {	-- Traveler's Trove Exchanged (80000 Ducats)
-					i(288976),	-- Myth Mistcrest Pouch
-				}),
+				ach(64438),	-- Traveler's Trove Exchanged (80000 Ducats)
 				ach(63818),	-- Traveler's Fortune (100000 Ducats)
-				ach(64439, {	-- Traveler's Fortune Exchanged
-					i(288976),	-- Myth Mistcrest Pouch
-				}),
+				ach(64439),	-- Traveler's Fortune Exchanged
 
 				-- Bosses
 				ach(63760),	-- The Fairy Queen
@@ -185,39 +149,18 @@ root(ROOTS.WorldEvents, {
 				ach(63808, {	-- Heroic: The Witch's Final Confrontation
 					title(811),	-- <Name> of the Crooked Path
 				}),
-				ach(64427, {	-- The Final Confrontation's Conclusion
-					i(288965),	-- Venomstone Cache
-					i(288962, { questID = 100336 }),	-- Venomstone Cache [N]
-				}),
-				ach(64428, {	-- Veteran: The Final Confrontation's Conclusion
-					i(288965),	-- Venomstone Cache
-					i(288963),	-- Venomstone Cache [V]
-				}),
-				ach(64429, {	-- Heroic: The Final Confrontation's Conclusion
-					i(288965),	-- Venomstone Cache
-					i(288964),	-- Venomstone Cache [H]
-				}),
-				ach(64431, {	-- The Comprehensive Final Confrontation
-					i(288987),	-- Cache of Heroic Treasures
-				}),
-				ach(64432, {	-- Veteran: The Comprehensive Final Confrontation
-					i(288987),	-- Cache of Heroic Treasures
-				}),
-				ach(64433, {	-- Heroic: The Comprehensive Final Confrontation
-					i(288987),	-- Cache of Heroic Treasures
-				}),
+				ach(64427),	-- The Final Confrontation's Conclusion
+				ach(64428),	-- Veteran: The Final Confrontation's Conclusion
+				ach(64429),	-- Heroic: The Final Confrontation's Conclusion
+				ach(64431),	-- The Comprehensive Final Confrontation
+				ach(64432),	-- Veteran: The Comprehensive Final Confrontation
+				ach(64433),	-- Heroic: The Comprehensive Final Confrontation
 
 				-- Levels
 				ach(63798),	-- The Complete Tale
-				ach(64465, {	-- The Tale Complete
-					i(288912),	-- Wood-Cursed Hearthstone (TOY!)
-				}),
-				ach(64424, {	-- Starting Down a Veteran's Tale
-					i(288987),	-- Cache of Heroic Treasures
-				}),
-				ach(64425, {	-- Stepping up to a Heroic Tale
-					i(288987),	-- Cache of Heroic Treasures
-				}),
+				ach(64465),	-- The Tale Complete
+				ach(64424),	-- Starting Down a Veteran's Tale
+				ach(64425),	-- Stepping up to a Heroic Tale
 				ach(63799),	-- Veteran: The Complete Tale
 				ach(63800),	-- Heroic: The Complete Tale
 				ach(63786),	-- The Tale of Darkhaven
@@ -232,9 +175,7 @@ root(ROOTS.WorldEvents, {
 				ach(63790),	-- The Tale of the Court of Night
 				ach(63791),	-- Veteran: The Tale of the Court of Night
 				ach(63792),	-- Heroic: The Tale of the Court of Night
-				ach(64423, {	-- It's Just a Normal Tale
-					i(288984),	-- Cache of Champion Treasures
-				}),
+				ach(64423),	-- It's Just a Normal Tale
 				n(REWARDS, {
 					currency(BOUND_SILVER),
 				}),
@@ -447,6 +388,102 @@ root(ROOTS.WorldEvents, {
 					i(236403, { cost = { { "c", BOUND_SILVER, 1000 } } }),	-- Wicker-Sage's Rune Crook
 					i(237181, { cost = { { "c", BOUND_SILVER, 1000 } } }),	-- Wicker-Sage's Rune Fetish
 					i(236628, { cost = { { "c", BOUND_SILVER, 1000 } } }),	-- Wicker-Sage's Rune Slasher
+				}),
+			}),
+			n(VENDORS, {
+				n(277080, {	-- Traveling Raven
+					coord = { 49.6, 65.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+					groups = {
+						i(288984, {	-- Cache of Champion Treasures
+							sourceAchievement = 64423,	-- It's Just a Normal Tale
+							questID = 100327,
+						}),
+						i(288986, {	-- Cache of Heroic Treasures
+							sourceAchievement = 64431,	-- The Comprehensive Final Confrontation
+						}),
+						i(288987, {	-- Cache of Heroic Treasures
+							sourceAchievement = 64432,	-- Veteran: The Comprehensive Final Confrontation
+						}),
+						i(288981, {	-- Cache of Heroic Treasures
+							sourceAchievement = 64424,	-- Starting Down a Veteran's Tale
+						}),
+						i(288957, {	-- Darkhaven Wisdom
+							sourceAchievement = 64419,	-- The Sanguine Puzzlemaster's Reward
+						}),
+						i(288980, {	-- Cache of Heroic Treasures
+							sourceAchievement = 64425,	-- Stepping up to a Heroic Tale
+						}),
+						i(288982, {	-- Cache of Mythic Treasures
+							sourceAchievement = 64433,	-- Heroic: The Comprehensive Final Confrontation
+						}),
+						i(288979, {	-- Champion Mistcrest Pouch
+							sourceAchievement = 64435,	-- Traveler's Coin Exchanged
+						}),
+						i(288972, {	-- Court of Night Wisdom
+							sourceAchievement = 64422,	-- The Fae Puzzlemaster's Reward
+						}),
+						i(288970, {	-- Greenthistle Wisdom
+							sourceAchievement = 64420,	-- The Hexed Puzzlemaster's Reward
+						}),
+						i(288971, {	-- Greywake's Wisdom
+							sourceAchievement = 64421,	-- The Eldrich Puzzlemaster's Reward
+						}),
+						i(288977, {	-- Hero Mistcrest Pouch
+							sourceAchievement = 64436,	-- Traveler's Purse Exchanged
+						}),
+						i(288978, {	-- Hero Mistcrest Pouch
+							sourceAchievement = 64437,	-- Traveler's Cache Exchanged (60000 Ducats)
+						}),
+						i(288899, {	-- Hexed Tiny Tome (TOY!)
+							sourceAchievement = 64464,	-- Stories Shared
+						}),
+						i(288975, {	-- Myth Mistcrest Pouch
+							sourceAchievement = 64438,	-- Traveler's Trove Exchanged (80000 Ducats)
+						}),
+						i(288976, {	-- Myth Mistcrest Pouch
+							sourceAchievement = 64439,	-- Traveler's Fortune Exchanged
+						}),
+						i(288959, {	-- Nebulous Voidcache
+							sourceAchievement = 64443,	-- The Inquisitor and the Scribe Complete
+						}),
+						i(288960, {	-- Nebulous Voidcache
+							sourceAchievement = 64444,	-- The Slayer and the Scribe Complete
+						}),
+						i(288961, {	-- Nebulous Voidcache
+							sourceAchievement = 64445,	-- The Witch and the Scribe Complete
+						}),
+						i(288974, {	-- Outfitter's Crate
+							sourceAchievement = 64441,	-- The Outfitter's Story Complete
+						}),
+						i(288973, {	-- Packed Alchemy Crate
+							sourceAchievement = 64442,	-- The Arcanist's Account Complete
+						}),
+						i(288965),	-- Venomstone Cache
+						i(288964, {	-- Venomstone Cache
+							sourceAchievement = 64429,	-- Heroic: The Final Confrontation's Conclusion
+						}),
+						i(288962, {	-- Venomstone Cache
+							sourceAchievement = 64427,	-- The Final Confrontation's Conclusion
+							--questID = 100336,
+						}),
+						i(288963, {	-- Venomstone Cache
+							sourceAchievement = 64428,	-- Veteran: The Final Confrontation's Conclusion
+						}),
+						i(288968, {	-- Voidlight Marl Crystal
+							sourceAchievement = 64440,	-- The Antiquarian's Chapter Complete
+						}),
+						i(288969, {	-- Voidlight Marl Crystal
+							sourceAchievement = 64418,	-- The Tale of the Puzzle Master Rewarded
+							--questID = 100342,
+						}),
+						i(288966, {	-- Voidlight Marl Prism
+							sourceAchievement = 64446,	-- A Puzzling Tale Reward
+							questID = 100340,
+						}),
+						i(288912, {	-- Wood-Cursed Hearthstone (TOY!)
+							sourceAchievement = 64465,	-- The Tale Complete
+						}),
+					},
 				}),
 			}),
 			n(ZONE_REWARDS, {

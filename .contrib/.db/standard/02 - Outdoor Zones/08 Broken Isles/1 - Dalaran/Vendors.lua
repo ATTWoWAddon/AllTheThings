@@ -1265,19 +1265,14 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 		}),
 		n(97332, {	-- Richard Hatstock <Haberdasher>
 			coord = { 37.2, 55.6, LEGION_DALARAN },
-			sym = {
-				{"sub", "common_vendor", 29702},	-- Chameli Banaphash <Haberdasher> (Dalaran Northrend)
-			},
+			sym = { { "sub", "common_vendor", 29702 } },	-- Chameli Banaphash <Haberdasher> (Dalaran Northrend)
 		}),
 		n(97342, {	-- Salan Sunthread <Clothier>
 			coord = { 37.7, 55.6, LEGION_DALARAN },
-			sym = {
-				{"sub", "common_vendor", 29491},	-- Karandonna <Clothier>
-			},
+			sym = { { "sub", "common_vendor", 29491 } },	-- Karandonna <Clothier>
 		}),
 		n(275126, {	-- Sellemental
-			-- TODO: coord 38.1, 41.5 on The Postmaster's Office map; its UiMap ID isn't in the 12.1.7 data yet
-			description = "Click the Mail Tube at 33, 32 to enter the hidden post room.",
+			coord = { 38.1, 41.5, LEGION_DALARAN },
 			timeline = { ADDED_12_1_7 },
 			groups = {
 				i(284863, {	-- Premium Parcel, Postage Paid (DECOR!)
@@ -1292,7 +1287,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			coord = { 39.6, 35.1, LEGION_DALARAN },
 			groups = {
 				i(139599, {	-- Empowered Ring of the Kirin Tor
-					-- cost = 2500000000,	-- 250,000g
+					cost = 2500000000,	-- 250,000g
 				}),
 			},
 		}),
@@ -1415,15 +1410,11 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 		}),
 		n(97011, {	-- Valaden Silverblade <Sword Merchant>
 			coord = { 54.1, 63.2, LEGION_DALARAN },
-			sym = {
-				{"sub", "common_vendor", 28991},	-- Valaden Silverblade <Sword Merchant> (Dalaran Northrend)
-			},
+			sym = { { "sub", "common_vendor", 28991 } },	-- Valaden Silverblade <Sword Merchant> (Dalaran Northrend)
 		}),
 		n(96977, {	-- Valerie Langrom <Leather Armor Merchant>
 			coord = { 51.1, 72.7, LEGION_DALARAN },
-			sym = {
-				{"sub", "common_vendor", 28992},	-- Valerie Langrom <Leather Armor Merchant> (Dalaran Northrend)
-			},
+			sym = { { "sub", "common_vendor", 28992 } },	-- Valerie Langrom <Leather Armor Merchant> (Dalaran Northrend)
 		}),
 		n(120687, {	-- Violet Shadowmend <Gladiator Quartermaster>	-- Horde
 			races = HORDE_ONLY,
