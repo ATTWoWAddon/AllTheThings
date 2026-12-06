@@ -1398,6 +1398,8 @@ localize(L.HEADER_NAMES, {
 	[-770] = "Scariche di Maledizione",
 	[-790] = "Invasioni degli Aqir",
 	[-817] = "Negozio dei Racconti del Terrore",
+	[-841] = "Noi serviamo per il sangue e l'onore",
+	[-842] = "Richiamo della Luce",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-106] = "Ottieni esperienza e reputazione bonus nel corso delle tue avventure ad Azeroth, e trova tesori misteriosi sulle Isole dei Draghi e a Khaz Algar!",

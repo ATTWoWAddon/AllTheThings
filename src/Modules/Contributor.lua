@@ -933,6 +933,7 @@ MobileDB.Creature = {
 	[263327] = true,	-- Ofi the Sly
 	[265166] = true,	-- Baraat the Longshot
 	[256674] = true,	-- Ja'bonu
+	[268185] = true,	-- Blood Knight Trainee (Keeta)
 	[269313] = true,	-- Three-Eyed Fish
 	[272109] = true,	-- Hawkeye Socho
 	[276724] = true,	-- Amara Nightwalker

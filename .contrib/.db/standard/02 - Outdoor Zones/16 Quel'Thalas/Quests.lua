@@ -20,6 +20,24 @@ local BY_BLOOD_AND_HONOR_WE_SERVE = createHeader({
 		-- TODO: tw = "",
 	},
 });
+local CALL_OF_LIGHT = createHeader({
+    readable = "Call of Light",
+    icon = 7845016,
+    questLineID = 6286,
+	lore = {
+		en = "Completion of this questline will unlock Paladins as a class for Darkspear Trolls for this account.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		-- TODO: cn = "",
+		-- TODO: tw = "",
+	},
+});
 
 maproot(MAP.MIDNIGHT.QUELTHALAS, {
 	timeline = { ADDED_12_0_1_LAUNCH },
@@ -1266,6 +1284,78 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						qg = 276516,	-- Delas Moonfang
 						coord = { 47.0, 72.4, MAP.MIDNIGHT.SILVERMOON_CITY },
 						groups = { i(289770) },	-- Silver Hand Standard (DECOR!)
+					}),
+				},
+			}),
+			n(CALL_OF_LIGHT, {	-- Call of Light
+				timeline = { ADDED_12_2_0 },
+				groups = {
+					q(96736, {	-- It Just Takes One
+						qg = 266066,	-- Keeta
+						coord = { 54.3, 62.9, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+					q(96737, {	-- Surges of Light
+						sourceQuest = 96736,	-- It Just Takes One
+						qg = 266096,	-- Knight-Lord Vitallaen
+						coord = { 32.4, 76.1, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+					q(96738, {	-- Simple Lessons
+						sourceQuest = 96737,	-- Surges of Light
+						qg = 266223,	-- Knight-Lord Vitallaen
+						coord = { 58.3, 52.1, MAP.MIDNIGHT.EVERSONG_WOODS },
+						groups = {
+							o_repeated({	-- Giant Growth Potion
+								i(276878),	-- Training Dummy Part (QI!)
+								o(660287, { coord = { 58.0, 51.8, MAP.MIDNIGHT.EVERSONG_WOODS } }),	-- Training Crate
+								o(659382, { coord = { 58.2, 51.9, MAP.MIDNIGHT.EVERSONG_WOODS } }),	-- Training Dummy Torso
+								o(660291, { coord = { 58.2, 51.2, MAP.MIDNIGHT.EVERSONG_WOODS } }),	-- Training Shield
+								o(660289, { coord = { 58.0, 52.5, MAP.MIDNIGHT.EVERSONG_WOODS } }),	-- Training Spear
+							}),
+						},
+					}),
+					q(97135, {	-- Intense Training
+						sourceQuest = 96738,	-- Simple Lessons
+						qg = 266129,	-- Keeta
+						coord = { 62.8, 50.5, MAP.MIDNIGHT.EVERSONG_WOODS },
+					}),
+					q(96740, {	-- Cauterization
+						sourceQuest = 97135,	-- Intense Training
+						qg = 266129,	-- Keeta
+						coord = { 62.8, 50.5, MAP.MIDNIGHT.EVERSONG_WOODS },
+					}),
+					q(96739, {	-- Practical Application
+						sourceQuest = 97135,	-- Intense Training
+						qg = 266129,	-- Keeta
+						coord = { 62.8, 50.5, MAP.MIDNIGHT.EVERSONG_WOODS },
+					}),
+					q(96741, {	-- Take a Breath
+						sourceQuests = {
+							96740,	-- Cauterization
+							96739,	-- Practical Application
+						},
+						qg = 268185,	-- Blood Knight Trainee (Keeta) (mobileNPC)
+						coord = { 61.7, 59.0, MAP.MIDNIGHT.EVERSONG_WOODS },	-- Coordinate depends on where you turn in previous quests. QuestPOI points here.
+					}),
+					q(96993, {	-- Intent and Ignorance
+						sourceQuest = 96741,	-- Take a Breath
+						qg = 266224,	-- Salandria
+						coord = { 58.2, 60.6, MAP.MIDNIGHT.EVERSONG_WOODS },
+					}),
+					q(96742, {	-- Unworthy
+						sourceQuest = 96993,	-- Intent and Ignorance
+						qg = 268260,	-- Keeta
+						coord = { 62.6, 62.9, MAP.MIDNIGHT.EVERSONG_WOODS },
+					}),
+					q(96743, {	-- Believe
+						sourceQuest = 96742,	-- Unworthy
+						qg = 268295,	-- Salandria
+						coord = { 62.0, 62.8, MAP.MIDNIGHT.EVERSONG_WOODS },
+					}),
+					q(97468, {	-- Sharing Light
+						sourceQuest = 96743,	-- Believe
+						qg = 268306,	-- Keeta
+						coord = { 62.1, 62.8, MAP.MIDNIGHT.EVERSONG_WOODS },
+						groups = { i(253483) },	-- Blood Knight Marker (DECOR!)
 					}),
 				},
 			}),

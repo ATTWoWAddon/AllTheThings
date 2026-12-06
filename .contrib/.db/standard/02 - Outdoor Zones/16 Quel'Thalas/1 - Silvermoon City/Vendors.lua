@@ -474,6 +474,17 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 				i(273307),	-- Vial of Intrepid Lemonade
 			}),
 		}),
+		n(279771, {	-- Lady Montisar <Silver Hand Decor>
+			coord = { 32.8, 83.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+			timeline = { ADDED_12_2_0 },
+			groups = sharedData({
+				cost = { { "g", 10000000 } },	-- 1.000g
+			}, {
+				i(253483),	-- Blood Knight Marker (DECOR!)
+				i(289772),	-- Silver Hand Candelabra (DECOR!)
+				i(289770),	-- Silver Hand Standard (DECOR!)
+			}),
+		}),
 		n(251091, {	-- Nael Silvertongue <"Bookseller">
 			coord = { 50.7, 56.1, MAP.MIDNIGHT.SILVERMOON_CITY },
 			groups = {

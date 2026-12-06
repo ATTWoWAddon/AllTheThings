@@ -1652,6 +1652,8 @@ localize(L.HEADER_NAMES, {
 	[-770] = "Oleadas Malditas",
 	[-790] = "Invasiones aqir",
 	[-817] = "Tienda de Historias de leyenda",
+	[-841] = "Servimos por sangre y honor",
+	[-842] = "Llamada de la Luz",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-24] = "Contiene recompensas que dan al completar el evento.",

@@ -99,8 +99,10 @@ HeaderAssignments = {
 	["Buildings"] = -115,
 	["Burden of Eternity"] = -389,
 	["Burly Brawl"] = -316,
+	["By Blood and Honor We Serve"] = -841,
 	["C.H.E.T.T."] = -410,
 	["Cache of Madness"] = -372,
+	["Call of Light"] = -842,
 	["Call of the Scarab"] = -558,
 	["Campsites"] = -513,
 	["Capital Gardens"] = -357,
@@ -820,4 +822,4 @@ HeaderAssignments = {
 	["Zskera Vaults"] = -403,
 	["Zul'Gurub Hakkar Hardmode"] = -697,
 }
-NextHeaderID = -841
+NextHeaderID = -843

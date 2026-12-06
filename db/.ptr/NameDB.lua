@@ -864,6 +864,8 @@ localize(L.HEADER_NAMES, {
 	[-817] = "Talebound Store",
 	[-819] = "Dungeons & Dragons",
 	[-823] = "Moonwell",
+	[-841] = "By Blood and Honor We Serve",
+	[-842] = "Call of Light",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-24] = "Contains things that are rewarded upon completing that event.",
@@ -1014,6 +1016,8 @@ localize(L.HEADER_LORE, {
 	[-415] = "Empowered by the Zandalari's offer the Gurubashi launched on all-out attack to claim Stranglethorn Vale for themselves. In Northern Stranglethorn Bambala, Fort Livingston, Nesingwary's Expedition, Grom'gol Base Camp, and the Rebel Camp came under attack by serpents sent by High Priest Venoxis. High Priestess Kilnara sent panthers to attack the Rebel Camp and Grom'gol while the panther Mauti attacked the hunters at Nesingwary's Expedition. Both Grom'gol and the Rebel Camp later came under attack by Gurubashi trolls led by Bloodlord Mandokir. After heroes of the Horde and Alliance beat back the Gurubashi attack, they were sent to the Cape of Stranglethorn which faced its own troubles.",
 	[-423] = "The Iron Horde have activated their Dark Portal and have begun streaming through it in the Blasted Lands. They've made it all the way to Blackrock Spire and have designs on the rest of Azeroth. In the Blasted Lands, Nethergarde Keep has fallen, Okril'lon Hold (previously Dreadmaul Hold) has been taken over, and the Dreadmaul tribe have taken up with the Iron Horde as endless numbers of orcs stream from the Dark Portal.",
 	[-759] = "The worlds of Naigtal and Val are distant frontiers caught in the widening shadow of the Void. Reached only through unstable portals deep within Voidstorm, these realms have become strongholds for powerful enemies directing attacks against Azeroth.",
+	[-841] = "Completion of this questline will unlock Paladins as a class for Night Elves for this account.",
+	[-842] = "Completion of this questline will unlock Paladins as a class for Darkspear Trolls for this account.",
 })
 localize(L.HEADER_ICONS, {
 	[-2] = 450908,
@@ -1656,6 +1660,8 @@ localize(L.HEADER_ICONS, {
 	[-817] = 2744751,
 	[-819] = 134153,
 	[-823] = 134754,
+	[-841] = 7967298,
+	[-842] = 7845016,
 })
 localize(L.HEADER_EVENTS, {
 	[-37] = 1,
@@ -1871,7 +1877,6 @@ _.Modules.Events.SetEventInformation(242, {
 	_.Modules.Events.CreateSchedule({hour=10,minute=0,month=11,monthDay=16,weekday=3,year=2027},{hour=10,minute=0,month=12,monthDay=7,weekday=3,year=2027})
 })
 _.Modules.Events.SetEventInformation(133900, {
-	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=29,weekday=1,year=2026},{hour=23,month=11,monthDay=29,weekday=1,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=6,weekday=1,year=2026},{hour=23,month=12,monthDay=6,weekday=1,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=13,weekday=1,year=2026},{hour=23,month=12,monthDay=13,weekday=1,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=20,weekday=1,year=2026},{hour=23,month=12,monthDay=20,weekday=1,year=2026}),
@@ -1923,7 +1928,8 @@ _.Modules.Events.SetEventInformation(133900, {
 	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=7,weekday=1,year=2027},{hour=23,month=11,monthDay=7,weekday=1,year=2027}),
 	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=14,weekday=1,year=2027},{hour=23,month=11,monthDay=14,weekday=1,year=2027}),
 	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=21,weekday=1,year=2027},{hour=23,month=11,monthDay=21,weekday=1,year=2027}),
-	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=28,weekday=1,year=2027},{hour=23,month=11,monthDay=28,weekday=1,year=2027})
+	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=28,weekday=1,year=2027},{hour=23,month=11,monthDay=28,weekday=1,year=2027}),
+	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=5,weekday=1,year=2027},{hour=23,month=12,monthDay=5,weekday=1,year=2027})
 })
 _.Modules.Events.SetEventInformation(133899, {
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=9,monthDay=23,weekday=3,year=2025},{hour=23,minute=59,month=3,monthDay=19,weekday=5,year=2026}),

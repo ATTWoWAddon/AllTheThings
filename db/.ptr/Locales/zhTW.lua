@@ -1678,6 +1678,8 @@ localize(L.HEADER_NAMES, {
 	[-797] = "魔獸世界：永恆",
 	[-800] = "Alliance Outrunners",
 	[-817] = "魔咒奇譚商店",
+	[-841] = "為了鮮血與榮耀",
+	[-842] = "聖光召喚",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-24] = "包含完成探究時獎勵的東西。",

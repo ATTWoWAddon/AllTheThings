@@ -1418,6 +1418,8 @@ localize(L.HEADER_NAMES, {
 	[-770] = "Surtos Malditos",
 	[-790] = "Invasões Aqir",
 	[-817] = "Loja de Rumo às Lendas",
+	[-841] = "Servimos por sangue e honra",
+	[-842] = "Chamado da luz",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-106] = "Ganhe bônus de experiência e reputação em suas aventuras em Azeroth e ache fortuitos mistérios nas Ilhas do Dragão e em Khaz Algar!",
