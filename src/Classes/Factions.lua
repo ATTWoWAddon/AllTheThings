@@ -391,27 +391,49 @@ app.AddEventHandler("OnRefreshCollections", function()
 	app.SetBatchCached(CACHE, saved, 1)
 	app.SetBatchCached(CACHE, none)
 end);
+-- The scan runs each time any reputation changes, so for each Faction which isn't collected yet it keeps the object
+-- to ask and the standing to reach: searching for the object again each time was most of its cost
+local ScanFactions, ScanMaxStandings = {}, {}
+local function WipeScanFactions()
+	wipe(ScanFactions)
+	wipe(ScanMaxStandings)
+end
 local function ScanForNewCollectedFactions()
 	-- app.PrintDebug("Scan uncollected factions")
-	local faction
-	local IsCached, SearchForObject = app.IsCached, app.SearchForObject
-	for id,_ in pairs(app.GetRawFieldContainer(KEY)) do
+	local container = app.GetRawFieldContainer(KEY)
+	if not container then return end
+	local faction, maxstanding
+	local IsCached = app.IsCached
+	for id,_ in pairs(container) do
 		if not IsCached(CACHE, id) then
 			-- app.PrintDebug("Check Uncached Faction",id)
-			faction = SearchForObject(KEY, id, "key")
+			faction = ScanFactions[id]
+			if faction == nil then
+				faction = app.SearchForObject(KEY, id, "key") or false
+				ScanFactions[id] = faction
+				if not faction then PrintMissingFaction(id) end
+			end
 			if faction then
+				maxstanding = ScanMaxStandings[id]
+				if not maxstanding then
+					maxstanding = faction.maxstanding
+					-- (not while the game has yet to provide it)
+					if maxstanding > 0 then ScanMaxStandings[id] = maxstanding end
+				end
 				-- factions can dynamically be during the 'UPDATE_FACTION' event (thanks Blizzard not telling us which Faction got rep...)
-				if faction.standing >= faction.maxstanding then
+				if faction.standing >= maxstanding then
 					-- Character Cache
 					-- TODO: collect as accountWide if this Faction is account-wide
 					app.SetThingCollected(KEY, id, false, true)
 				end
-			else PrintMissingFaction(id)
 			end
 		end
 	end
 	-- app.PrintDebug("Scan uncollected factions:Done")
 end
+-- which object represents a Faction can depend on the settings
+app.AddEventHandler("OnRefreshCollections", WipeScanFactions)
+app.AddEventHandler("OnRecalculate_NewSettings", WipeScanFactions)
 app.AddEventRegistration("UPDATE_FACTION", function()
 	app.CallbackHandlers.AfterCombatOrDelayedCallback(ScanForNewCollectedFactions, 2)
 end);
