@@ -3327,7 +3327,12 @@ function app:CreateWindowForAddon(addonName, definition)
 	if builtInSuffix then
 		-- Note: rawget avoids the Localization table's MISSING LOCALE fallback until the string is exported
 		local text = rawget(L, "ADDON_NOW_BUILT_IN") or "%s is now built into ATT. You can disable or uninstall it.";
-		app.print(text:format(addonName));
+		-- wait until ATT is ready, plus a few seconds, so the other login messages don't bury it
+		app.AddEventHandler("OnReady", function()
+			C_Timer.After(3, function()
+				app.print(text:format(addonName));
+			end);
+		end);
 		return;
 	end
 	local title = GetAddOnMetadata(addonName, "Title");
