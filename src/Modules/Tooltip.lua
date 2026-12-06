@@ -845,10 +845,32 @@ app.WipeTooltipInfoCache = WipeTooltipInfoCache
 -- app.AddEventHandler("OnThingCollected", WipeTooltipInfoCache);
 -- app.AddEventHandler("OnThingRemoved", WipeTooltipInfoCache);
 -- app.AddEventHandler("OnSettingsRefreshed", WipeTooltipInfoCache);
+-- The tooltips which show a search result whose contents are still being put together (see the Background Search Results)
+-- Not every tooltip asks again by itself (e.g. one for a link, or one shown by a script), so they are told once it is done
+local TooltipsLoadingContents = setmetatable({}, { __mode = "k" })
+app.RefreshTooltipsLoadingContents = function()
+	-- (refreshing one can put it back into the table)
+	local tooltips = {}
+	for tooltip in pairs(TooltipsLoadingContents) do
+		tooltips[#tooltips + 1] = tooltip
+	end
+	wipe(TooltipsLoadingContents)
+	for _,tooltip in ipairs(tooltips) do
+		if tooltip:IsVisible() then
+			tooltip.ATT_AttachComplete = nil
+			if tooltip.RefreshData then
+				-- has the game put together what the tooltip shows again, which attaches the result anew
+				tooltip:RefreshData()
+			else
+				app.ReshowGametooltip(tooltip)
+			end
+		end
+	end
+end
 local function AttachTooltipSearchResults(tooltip, method, ...)
 	-- app.PrintDebug("AttachTooltipSearchResults",SafeGetName(tooltip),...)
 	app.SetSkipLevel(1);
-	local status, group, working = pcall(app.GetCachedSearchResults, method, ...)
+	local status, group, working = pcall(app.GetCachedSearchResultsForTooltip, method, ...)
 	app.SetSkipLevel(0);
 	if status then
 		if group then
@@ -861,6 +883,11 @@ local function AttachTooltipSearchResults(tooltip, method, ...)
 
 			-- If there was info text generated for this search result, then display that first.
 			AttachTooltipInformation(tooltip, tooltipInfo);
+			-- what it contains is still being put together (see the Background Search Results)
+			if group.isLoadingContents then
+				tooltip:AddLine(SEARCH_LOADING_TEXT or RETRIEVING_DATA, 0.6, 0.6, 0.6);
+				TooltipsLoadingContents[tooltip] = true
+			end
 		end
 	else
 		app.print(status, group);

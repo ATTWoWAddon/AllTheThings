@@ -1232,6 +1232,9 @@ local SkipPurchases = {
 -- Also check in-instance and any skips for any scope should also remove the Cost filler automatically
 -- i.e. if filling MoH or Bronze, we would just remove the PURCHASE Filler from ActiveFillers, and not need to check this for every group
 local function ShouldFillPurchases(group, FillData)
+	-- These are skipped for how long they take to Fill in one go. What is being Filled over many frames
+	-- (a tooltip's search result built in the background) can afford its own purchases
+	if FillData.Pause and group == FillData.Root then return true end
 	local val
 	for key,values in pairs(SkipPurchases) do
 		val = group[key]
@@ -1280,6 +1283,7 @@ app.AddEventHandler("OnLoad", function()
 			-- if FillData.Debug then app.PrintDebug("DeterminePurchaseGroups",app:SearchLink(group),"-collectibles",collectibles and #collectibles) end
 			local groups = {};
 			local clone, o
+			local pause = FillData.Pause
 			for i=1,#collectibles do
 				o = collectibles[i]
 				if o.hash ~= groupHash then
@@ -1287,6 +1291,7 @@ app.AddEventHandler("OnLoad", function()
 					clone = CreateObject(o);
 					clone.filledType = "COST"
 					groups[#groups + 1] = clone
+					if pause then pause("clone") end
 				end
 			end
 			-- if FillData.Debug then app.PrintDebug("DeterminePurchaseGroups-final",groups and #groups) end

@@ -497,7 +497,11 @@ local function FillGroupDirect(group, FillData, doDGU)
 	end
 
 	-- Adding the groups normally based on available-source priority
-	PriorityNestObjects(group, groups, nil, RecursiveCharacterRequirementsFilter, RecursiveGroupRequirementsFilter);
+	if FillData.Pause then
+		app.PriorityNestObjectsPausable(FillData.Pause, group, groups, nil, RecursiveCharacterRequirementsFilter, RecursiveGroupRequirementsFilter);
+	else
+		PriorityNestObjects(group, groups, nil, RecursiveCharacterRequirementsFilter, RecursiveGroupRequirementsFilter);
+	end
 
 	-- if FillData.Debug then
 	-- 	app.PrintDebug("FG-MergeResults",app:SearchLink(group),#groups,"=>",#group.g)
@@ -683,6 +687,8 @@ local function FillGroups(group, options)
 		-- i.e. provided the Root/Window/Instance/Combat -- the Filler may return that it should not be included
 		Fillers = fillers,
 		SkipLevel = app.GetSkipLevel(),
+		-- (a Fill inside a coroutine can give this function, which is called often and may yield. Not for Fills in a window)
+		Pause = options and options.Pause,
 		Root = group,
 		FillRecipes = group.recipeID or app.ReagentsDB[group.itemID or 0],
 		-- Debug = group.itemID == 24368
@@ -719,6 +725,7 @@ local function FillGroups(group, options)
 		-- which should ideally have less nesting in total
 		local FillLayer = {group}
 		local NextLayer
+		local pause = FillData.Pause
 		while #FillLayer > 0 do
 			NextLayer = {}
 			-- for i=1,#FillLayer do
@@ -726,6 +733,7 @@ local function FillGroups(group, options)
 			-- end
 			for i=1,#FillLayer do
 				NextLayer[#NextLayer + 1] = FillGroupsLayered(FillLayer[i], FillData)
+				if pause then pause("layer") end
 			end
 			wipearray(FillLayer)
 			FillLayer = app.ArrayAppend(FillLayer, unpack(NextLayer))

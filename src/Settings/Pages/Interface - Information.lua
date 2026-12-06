@@ -1700,7 +1700,8 @@ local InformationTypes = {
 				-- TODO: maybe access 'SkipPurchases' directly via Module access to check
 				-- all items/currencies which exclude filling in tooltips
 				-- Mark of Honor
-				if itemID == 137642 then
+				-- (not when its purchases are in the tooltip after all: a search result built in the background)
+				if itemID == 137642 and not reference.builtInBackground and not reference.isLoadingContents then
 					if app.Settings:GetTooltipSetting("SummarizeThings") then
 						tinsert(tooltipInfo, 1, { left = L.MARKS_OF_HONOR_DESC, color = app.Colors.SourceIgnored });
 					end
@@ -1709,7 +1710,7 @@ local InformationTypes = {
 			local currencyID = reference.currencyID
 			if currencyID then
 				-- Bronze [MoP Timerunning]
-				if currencyID == 2778 then
+				if currencyID == 2778 and not reference.builtInBackground and not reference.isLoadingContents then
 					if app.Settings:GetTooltipSetting("SummarizeThings") then
 						tinsert(tooltipInfo, 1, { left = L.MOP_REMIX_BRONZE_DESC, color = app.Colors.SourceIgnored });
 					end
@@ -1874,8 +1875,19 @@ end
 app.ProcessInformationTypesForExternalTooltips = function(tooltipInfo, reference)
 	-- app.PrintDebug("PITFET",#tooltipInfo,app.ActiveRowReference and true)
 	-- local workingChanged
+	-- (while a recording runs: the Information Types which take long, by name)
+	local Timing = app.Timing
+	Timing = Timing and Timing.Enabled and Timing
+	local started
 	for _,informationType in ipairs(app.ActiveRowReference and ActiveInformationTypes or ActiveInformationTypesForExternalTooltips) do
+		if Timing then started = debugprofilestop() end
 		informationType:Process(reference, tooltipInfo);
+		if Timing then
+			started = debugprofilestop() - started
+			if started > 2 then
+				Timing.Add("tooltip info type: " .. tostring(informationType.informationTypeID or informationType.text), started)
+			end
+		end
 		-- if not workingChanged and reference.working then
 		-- 	app.PrintDebug("PITFET.working.set",informationType.textLower)
 		-- 	workingChanged = true

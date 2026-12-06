@@ -172,7 +172,8 @@ local function AddContainsData(group, tooltipInfo)
 
 	local working = group.working
 	-- Sort by the hierarchy of the group if not the raw group of an ATT list
-	if not working and not app.ActiveRowReference then
+	-- (a search result which was built in the background has been sorted there)
+	if not working and not app.ActiveRowReference and not group.sortedForTooltip then
 		app.Sort(group.g, app.SortDefaults.Hierarchy, true);
 	end
 	-- app.PrintDebug("SummarizeThings",app:SearchLink(group),group.g and #group.g,working)
@@ -625,7 +626,9 @@ local function EnsureCurrentUpdate(group, working)
 	end
 	return group, working
 end
-local function GetSearchResults(method, paramA, paramB, options)
+-- 'background' is only given when this runs inside a coroutine (see the Background Search Results): its functions
+-- let the parts which take long yield
+local function GetSearchResults(method, paramA, paramB, options, background)
 	-- app.PrintDebug("GetSearchResults",method,paramA,paramB)
 	if not method then
 		print("GetSearchResults: Invalid method: nil");
@@ -990,17 +993,34 @@ local function GetSearchResults(method, paramA, paramB, options)
 		-- Fill the search result but not if the search itself was skipped (Mark of Honor) or indicated to skip
 		if not options or not options.SkipFill then
 			-- Fill up the group
-			app.FillGroups(group)
+			if background then
+				background.Pause("search")
+				background.SetPhase("fill")
+				app.FillGroups(group, { Pause = background.Pause })
+				background.SetPhase("parents")
+			else
+				app.FillGroups(group)
+			end
 		end
 
 		-- Only need to build groups from the top level
-		app.AssignChildren(group);
+		if background then
+			background.AssignChildren(group);
+		else
+			app.AssignChildren(group);
+		end
 	-- delete sub-groups if there are none
 	elseif #group.g == 0 then
 		group.g = nil;
 	end
 
-	app.TopLevelUpdateGroup(group, true);
+	if background then
+		background.Pause("parents")
+		background.SetPhase("update")
+		app.TopLevelUpdateGroupPausable(group, true, background.IsDue);
+	else
+		app.TopLevelUpdateGroup(group, true);
+	end
 	UpdatedAtGeneration[group] = SearchUpdateGeneration
 
 	group.isBaseSearchResult = true;
@@ -1049,6 +1069,236 @@ app.GetCachedSearchResults = function(method, paramA, paramB, options)
 		end
 	end
 	return EnsureCurrentUpdate(app.GetCachedData((paramB and paramA..":"..paramB or paramA)..modifier, GetSearchResults, method, paramA, paramB, options));
+end
+
+-- Background Search Results
+-- The search result of a Currency or Item which buys a huge number of Things (Honor: 1,500+, Mark of Honor: 9,900+)
+-- takes hundreds of milliseconds to clone, Fill, Update and sort, for a tooltip which lists 25 of them. The worst of them
+-- had their purchases left out of tooltips for that reason (SkipPurchases). For a tooltip, such a result is built inside
+-- a coroutine over many frames instead. Until it is done the tooltip gets the result without its purchases
+-- ('isLoadingContents'), and since that one is 'working' the tooltip keeps asking until the full one is there.
+local BACKGROUND_SEARCH_MIN_PURCHASES, BACKGROUND_SEARCH_BUDGET_MS, BACKGROUND_SEARCH_REBUILDS = 100, 10, 2
+local BackgroundSearches, BackgroundSearchRunner = {}, nil
+local c_create, c_resume, c_status, c_yield = coroutine.create, coroutine.resume, coroutine.status, coroutine.yield
+local debugprofilestop = debugprofilestop
+local SliceStarted, LastPauseCheck, Phase = 0, 0, "search"
+-- Allows changing how long a background search may run each frame, mainly for testing
+-- (with a huge budget the result is built in one go, to compare it with one built over many frames)
+app.SetBackgroundSearchBudget = function(ms)
+	BACKGROUND_SEARCH_BUDGET_MS = math.max(1, tonumber(ms) or 10)
+end
+-- While a recording runs: the stretches without a pause which are too long for a frame, by where they ended
+local function NoteTimeWithoutPause(now, site)
+	local gap = now - LastPauseCheck
+	LastPauseCheck = now
+	if gap > 4 then
+		local Timing = app.Timing
+		if Timing and Timing.Enabled then
+			Timing.Add("search-background: no pause before " .. Phase .. (site and ("/" .. site) or ""), gap)
+		end
+	end
+end
+local function IsBackgroundSearchDue()
+	local now = debugprofilestop()
+	NoteTimeWithoutPause(now, "update")
+	return now - SliceStarted >= BACKGROUND_SEARCH_BUDGET_MS
+end
+local function PauseBackgroundSearch(site)
+	local now = debugprofilestop()
+	NoteTimeWithoutPause(now, site)
+	if now - SliceStarted >= BACKGROUND_SEARCH_BUDGET_MS then c_yield() end
+end
+-- (app.AssignChildren, which can pause)
+local function AssignChildrenPausable(parent)
+	local g = parent.g
+	if g then
+		local group
+		for i=1,#g do
+			group = g[i]
+			group.parent = parent
+			AssignChildrenPausable(group)
+		end
+		PauseBackgroundSearch("parents")
+	end
+end
+-- A stable sort which can pause (table.sort can't: no yield across a C function)
+local function SortPausable(t, compare)
+	local n = #t
+	if n < 2 then return end
+	local src, dst, width = t, {}, 1
+	local i, a, b, k, mid, hi
+	local steps = 0
+	while width < n do
+		i = 1
+		while i <= n do
+			mid = i + width - 1
+			if mid > n then mid = n end
+			hi = mid + width
+			if hi > n then hi = n end
+			a, b, k = i, mid + 1, i
+			while a <= mid and b <= hi do
+				if compare(src[b], src[a]) then
+					dst[k] = src[b]
+					b = b + 1
+				else
+					dst[k] = src[a]
+					a = a + 1
+				end
+				k = k + 1
+				-- (the last merges are as long as the whole table)
+				steps = steps + 1
+				if steps >= 50 then
+					steps = 0
+					PauseBackgroundSearch()
+				end
+			end
+			while a <= mid do dst[k] = src[a]; a = a + 1; k = k + 1 end
+			while b <= hi do dst[k] = src[b]; b = b + 1; k = k + 1 end
+			i = hi + 1
+			PauseBackgroundSearch()
+		end
+		src, dst, width = dst, src, width * 2
+	end
+	if src ~= t then
+		for j=1,n do t[j] = src[j] end
+	end
+end
+local function SortForTooltipPausable(g, compare)
+	if not g then return end
+	SortPausable(g, compare)
+	for i=1,#g do
+		SortForTooltipPausable(g[i].g, compare)
+	end
+	PauseBackgroundSearch()
+end
+local BackgroundSearchFunctions = {
+	Pause = PauseBackgroundSearch,
+	IsDue = IsBackgroundSearchDue,
+	AssignChildren = AssignChildrenPausable,
+	SetPhase = function(phase) Phase = phase end,
+}
+local function BuildSearchResultsInBackground(method, paramA, paramB, options)
+	Phase = "search"
+	local group, working = GetSearchResults(method, paramA, paramB, options, BackgroundSearchFunctions)
+	Phase = "sort"
+	-- The tooltip sorts the whole result by its hierarchy: do that here already, where it can pause
+	if group then
+		group.builtInBackground = true
+		if group.g then
+			SortForTooltipPausable(group.g, app.SortDefaults.Hierarchy)
+			group.sortedForTooltip = true
+		end
+	end
+	return group, working
+end
+local function ContinueBackgroundSearch(job)
+	-- replaced, or the search cache was wiped: what it has so far is out of date
+	if BackgroundSearches[job.key] ~= job then return end
+	if job.generation ~= app.GetSearchCacheGeneration() then
+		BackgroundSearches[job.key] = nil
+		return
+	end
+	-- nobody has asked for it in a while and it didn't begin yet
+	if not job.started and GetTime() - job.asked > 2 then
+		BackgroundSearches[job.key] = nil
+		return
+	end
+	job.started = true
+	local skipLevel = app.GetSkipLevel()
+	app.SetSkipLevel(1)
+	SliceStarted = debugprofilestop()
+	LastPauseCheck = SliceStarted
+	local ok, group, working = c_resume(job.co)
+	app.SetSkipLevel(skipLevel)
+	if not ok then
+		-- the next one who asks gets it built in one go
+		job.failed = true
+		app.ClearCoroutinePauses()
+		app.PrintError(group, "BackgroundSearch", job.co)
+	elseif c_status(job.co) ~= "dead" then
+		BackgroundSearchRunner.RepeatNextFrame()
+	else
+		job.co = nil
+		job.result = group
+		job.working = working
+		app.RefreshTooltipsLoadingContents()
+	end
+end
+local function StartBackgroundSearch(job)
+	job.started = nil
+	job.generation = app.GetSearchCacheGeneration()
+	local method, paramA, paramB, options = job.method, job.paramA, job.paramB, job.options
+	job.co = c_create(function() return BuildSearchResultsInBackground(method, paramA, paramB, options) end)
+	if not BackgroundSearchRunner then BackgroundSearchRunner = app.CreateRunner("search-background") end
+	BackgroundSearchRunner.Run(ContinueBackgroundSearch, job)
+end
+-- The 'method' for GetCachedData: what it returns is only cached once it isn't 'working'
+local function GetSearchResultsInBackground(key, method, paramA, paramB, options)
+	local job = BackgroundSearches[key]
+	if job and (job.failed or job.generation ~= app.GetSearchCacheGeneration()) then
+		BackgroundSearches[key] = nil
+		if job.failed then return GetSearchResults(method, paramA, paramB, options) end
+		job = nil
+	end
+	if not job then
+		-- what is shown meanwhile: the Currency itself and where it comes from
+		local placeholderOptions = { SkipFill = true }
+		if options then
+			for k,v in pairs(options) do placeholderOptions[k] = v end
+		end
+		local placeholder = GetSearchResults(method, paramA, paramB, placeholderOptions)
+		placeholder.isLoadingContents = true
+		job = { key = key, method = method, paramA = paramA, paramB = paramB, options = options, placeholder = placeholder, rebuilds = 0 }
+		BackgroundSearches[key] = job
+		job.asked = GetTime()
+		StartBackgroundSearch(job)
+		return placeholder, true
+	end
+	job.asked = GetTime()
+	local result = job.result
+	if not result then return job.placeholder, true end
+	if job.co then
+		-- (being built again, see below)
+		return result, true
+	end
+	if job.working and job.rebuilds < BACKGROUND_SEARCH_REBUILDS then
+		-- Something in it wasn't loaded by the game yet. A result like that is not cached but built again
+		-- the next time: do the same here, a few times at most
+		job.rebuilds = job.rebuilds + 1
+		StartBackgroundSearch(job)
+		return result, true
+	end
+	BackgroundSearches[key] = nil
+	return result
+end
+-- Like GetCachedSearchResults, for a tooltip which asks again while the result is 'working'
+app.GetCachedSearchResultsForTooltip = function(method, paramA, paramB, options)
+	-- How many Things does it buy?
+	local purchases
+	-- (options which change how a result is cached or Filled keep the usual way)
+	if not (options and (options.IgnoreCache or options.ShortCache or options.SkipFill)) then
+		if paramB then
+			if type(paramB) == "number" then
+				if paramA == "currencyID" then
+					purchases = SearchForField("currencyIDAsCost", paramB)
+				elseif paramA == "itemID" then
+					purchases = app.GetRawField("itemIDAsCost", paramB)
+				end
+			end
+		elseif type(paramA) == "string" and not app.WOWAPI.issecretvalue(paramA) then
+			-- an Item link
+			local itemID = tonumber(paramA:match("item:(%d+)"))
+			if itemID then purchases = app.GetRawField("itemIDAsCost", itemID) end
+		end
+	end
+	if not purchases or #purchases < BACKGROUND_SEARCH_MIN_PURCHASES then
+		return app.GetCachedSearchResults(method, paramA, paramB, options)
+	end
+	local key = paramB and paramA..":"..paramB or paramA
+	local merchantNPCID = app.CurrentMerchantNPCID
+	if merchantNPCID then key = key .. "@" .. merchantNPCID end
+	key = key .. (IsModifierKeyDown() and "+mod" or "")
+	return EnsureCurrentUpdate(app.GetCachedData(key, GetSearchResultsInBackground, key, method, paramA, paramB, options))
 end
 end	-- Search results Lib
 

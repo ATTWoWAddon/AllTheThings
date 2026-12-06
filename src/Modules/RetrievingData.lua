@@ -75,7 +75,11 @@ app.GetCachedData = function(cacheKey, method, ...)
 	end
 	return cache;
 end
+-- (what is being built for the cache over many frames compares this to know that it has been wiped meanwhile)
+local searchCacheGeneration = 0
+app.GetSearchCacheGeneration = function() return searchCacheGeneration end
 local function WipeSearchCache()
+	searchCacheGeneration = searchCacheGeneration + 1
 	wipe(searchCache);
 	app.WipeTooltipInfoCache()
 end

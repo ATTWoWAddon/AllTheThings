@@ -37,6 +37,9 @@ local UpdateGroups
 -- Only assigned while a pausable Update is running (see StartPausableUpdate). It is called for each group
 -- and returns true when the Update is being cancelled
 local PauseCheck
+-- Whether the PauseCheck puts the BoE filter back before it pauses (then it may also pause inside of a BoE Item),
+-- and whether the Update is inside of a BoE Item right now
+local PauseRestoresFilters, InsideUnboundItem
 local RecursiveGroupRequirementsFilter, GroupFilter, GroupVisibilityFilter, ThingVisibilityFilter, TrackableFilter
 local FilterSet, FilterGet, Filters_ItemUnbound, ItemUnboundSetting
 --- @type function,function,function,function
@@ -267,10 +270,13 @@ local function UpdateGroup(group, parent)
 				FilterSet.ItemUnbound(nil, true)
 				-- app.PrintDebug("Within BoE",group.hash,group.link)
 				-- Update the subgroups recursively...
-				-- (never pause in here: the changed filter would be seen by everything else which runs meanwhile)
+				-- (only pause in here if the pause puts the filter back meanwhile: otherwise the changed filter would be
+				-- seen by everything else which runs until it continues)
 				local pause = PauseCheck
-				PauseCheck = nil
+				if not PauseRestoresFilters then PauseCheck = nil end
+				InsideUnboundItem = true
 				UpdateGroups(group, g)
+				InsideUnboundItem = nil
 				PauseCheck = pause
 				-- reapply the previous BoE filter
 				-- app.PrintDebug("Leaving BoE",group.hash,group.link)
@@ -652,6 +658,44 @@ app.CancelPausableUpdate = CancelPausableUpdate
 -- Whether the Update which is running right now can pause. A group's OnUpdate which has a lot to do
 -- should then leave that for later instead (see RunAfterPausedUpdates), since it cannot be paused itself
 app.IsUpdatePausable = function() return PauseCheck ~= nil end
+-- A full Update of the group which yields the coroutine it is running in (not from inside a pcall) each time
+-- 'isDue' returns true, e.g. a search result built in the background. 'isDue' is called for each group it reaches
+app.TopLevelUpdateGroupPausable = function(group, forceShow, isDue)
+	if PauseCheck or not isDue then
+		return TopLevelUpdateGroup(group, forceShow)
+	end
+	local function check()
+		if not isDue() then return end
+		-- Nothing else which Updates while this is paused may use this pause, or see the BoE filter as it is inside of a BoE Item
+		PauseCheck, PauseRestoresFilters = nil, nil
+		local unbound = InsideUnboundItem
+		if unbound then
+			InsideUnboundItem = nil
+			FilterSet.ItemUnbound(true)
+			ItemUnboundSetting = true
+		end
+		c_yield()
+		if unbound then
+			ItemUnboundSetting = nil
+			FilterSet.ItemUnbound(nil, true)
+			InsideUnboundItem = true
+		end
+		PauseCheck, PauseRestoresFilters = check, true
+	end
+	PauseCheck, PauseRestoresFilters = check, true
+	TopLevelUpdateGroup(group, forceShow)
+	PauseCheck, PauseRestoresFilters = nil, nil
+end
+-- For whoever runs such a coroutine: when it ended with an error, what it had set is still there
+app.ClearCoroutinePauses = function()
+	PauseCheck, PauseRestoresFilters = nil, nil
+	NestPause = nil
+	if InsideUnboundItem then
+		InsideUnboundItem = nil
+		FilterSet.ItemUnbound(true)
+		ItemUnboundSetting = true
+	end
+end
 -- Prepares a pausable Update of the top-level data group of a window. Nothing runs until ContinuePausableUpdate
 app.StartPausableUpdate = function(group)
 	local window = group.window or group
@@ -1196,6 +1240,8 @@ local function GetHash(t)
 	return hash;
 end
 local NestObjects
+-- Set while a nest of many Objects runs inside a coroutine which may pause during it (see PriorityNestObjectsPausable)
+local NestPause
 -- Merges an Object into an existing set of Objects so as to not duplicate any incoming Objects
 local function MergeObject(g, t, index, newCreate)
 	if g and t then
@@ -1254,6 +1300,7 @@ local function MergeObjects(g, g2, newCreate)
 		end
 		if newCreate then
 			for i=1,#g2 do
+				if NestPause then NestPause() end
 				o = g2[i]
 				hash = o.hash or GetHash(o);
 				-- print("_",hash);
@@ -1273,6 +1320,7 @@ local function MergeObjects(g, g2, newCreate)
 			end
 		else
 			for i=1,#g2 do
+				if NestPause then NestPause() end
 				o = g2[i]
 				hash = o.hash or GetHash(o);
 				-- print("_",hash);
@@ -1324,6 +1372,7 @@ local function PriorityNestObjects(p, g, newCreate, ...)
 		-- check each object
 		local o
 		for i=1,#g do
+			if NestPause then NestPause() end
 			o = g[i]
 			-- check each priority function
 			for i=1,#pFuncs do
@@ -1379,3 +1428,19 @@ app.MergeObjects = MergeObjects
 app.NestObject = NestObject
 app.NestObjects = NestObjects
 app.PriorityNestObjects = PriorityNestObjects
+-- PriorityNestObjects which calls 'pause' for each Object. 'pause' may yield the coroutine this is running in
+-- (it must not be called from inside a pcall), e.g. a search result built in the background
+app.PriorityNestObjectsPausable = function(pause, p, g, newCreate, ...)
+	if NestPause or not pause then
+		return PriorityNestObjects(p, g, newCreate, ...)
+	end
+	local function check()
+		-- (nothing else which nests while this is paused may use this pause)
+		NestPause = nil
+		pause("nest")
+		NestPause = check
+	end
+	NestPause = check
+	PriorityNestObjects(p, g, newCreate, ...)
+	NestPause = nil
+end
