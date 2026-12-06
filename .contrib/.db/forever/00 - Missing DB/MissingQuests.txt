@@ -884,7 +884,6 @@ q(82313),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(82314),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(82315),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(82316),	-- CLASSIC:Seven Eyes I Seek...	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(82657),	-- CLASSIC:Wild Leather Vest	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(82662),	-- 	 CLASSIC:The Way of the Weaponsmith	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(82665),	-- 	 CLASSIC:The Way of the Weaponsmith	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(82850),	-- CLASSIC:Fish Oil	 TBC:	 WOTLK:	 CATA:	 MOP:
