@@ -261,6 +261,7 @@ root(ROOTS.Zones, n(COMMON_VENDOR_ITEMS, {
 			header(HEADERS.Item, 2372, {	-- Battered Leather Pants
 				symselector = SymSelector.VENDOR_BATTERED_LEATHER,
 				groups = {
+					i(2370),	-- Battered Leather Harness
 					i(2374),	-- Battered Leather Bracers
 					i(2375),	-- Battered Leather Gloves
 					i(2371),	-- Battered Leather Belt

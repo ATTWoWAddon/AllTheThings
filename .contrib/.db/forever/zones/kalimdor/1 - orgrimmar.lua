@@ -1457,9 +1457,6 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 					},
 					{ "pop" },
 				},
-				groups = {
-					i(2370),	-- Battered Leather Harness
-				},
 			}),
 			n(3330, {	-- Muragus
 				coord = { 46.0, 57.8, MAP.ORGRIMMAR },

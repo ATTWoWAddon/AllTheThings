@@ -785,9 +785,6 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 						SymSelector.VENDOR_TANNED_LEATHER,	-- Tanned Leather
 					},
 					{ "pop" },
-					{ "select", "itemID",
-						2370,	-- Battered Leather Harness
-					},
 				},
 			}),
 			n(8401, {	-- Halpa <Prairie Dog Vendor>

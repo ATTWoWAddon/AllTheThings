@@ -641,8 +641,7 @@ n(268745,{awp=16001,coords={
 [1454]={{37,29}}},g={
 p(5121,{isLimited=1,itemID=277508,npcID=268707,spellID=1302196})}}),
 n(3321,{coords={
-[1454]={{56,73.2}}},r=1,sym={{"select","symselector",23,26,31},{"pop"}},g={
-s(156779,2370,{f=5,loc=42,lvl=5})}}),
+[1454]={{56,73.2}}},r=1,sym={{"select","symselector",23,26,31},{"pop"}}}),
 n(3330,{coords={
 [1454]={{46,57.8}}},r=1,sym={{"select","itemID",2527,2535}}}),(function(t)if _.RaceIndex==2 then	t.minReputation=nil end	return t end)(
 n(3362,{coords={
@@ -905,7 +904,7 @@ n(3095,{coords={
 n(3003,{coords={
 [1456]={{41.4,53.2}}},r=1,sym={{"select","symselector",21},{"pop"}}}),
 n(3093,{coords={
-[1456]={{42.4,43.2}}},r=1,sym={{"select","symselector",23,26,31},{"pop"},{"select","itemID",2370}}}),
+[1456]={{42.4,43.2}}},r=1,sym={{"select","symselector",23,26,31},{"pop"}}}),
 n(8401,{coords={
 [1456]={{62.2,58.6}}},r=1,g={
 p(5154,{awp=16001,itemID=280794,npcID=271979,spellID=1309730}),
@@ -11736,7 +11735,7 @@ r(9202,{b=1,isLimited=1,itemID=7451,learnedAt=165,requireSkill=165,skillID=2945}
 n(4615,{coords={
 [1458]={{54.73,48.9}}},r=1,sym={{"select","itemID",22250}}}),
 n(4558,{coords={
-[1458]={{64,38}}},r=1,sym={{"select","symselector",23,27,7,31,12,15},{"pop"},{"select","itemID",2370,16059,3428,16060}}}),
+[1458]={{64,38}}},r=1,sym={{"select","symselector",23,27,7,31,12,15},{"pop"},{"select","itemID",16059,3428,16060}}}),
 n(4574,{coords={
 [1458]={{81,30.8}}},r=1,g={
 r(7751,{itemID=6325,requireSkill=185,skillID=2939}),
@@ -21298,6 +21297,7 @@ i(7342,{f=52}),
 i(7337,{f=52})}),
 flt(5,{
 ah(2372,{symselector=23,type="i",g={
+s(156779,2370,{f=5,loc=42,lvl=5}),
 s(156783,2374,{f=5,loc=43,lvl=5}),
 s(156784,2375,{f=5,loc=44,lvl=5}),
 s(156780,2371,{f=5,loc=45,lvl=5}),

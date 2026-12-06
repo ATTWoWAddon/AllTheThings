@@ -1436,7 +1436,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 					},
 					{ "pop" },
 					{ "select", "itemID",
-						2370,	-- Battered Leather Harness
 						16059,	-- Common Brown Shirt
 						3428,	-- Common Gray Shirt
 						16060,	-- Common White Shirt
