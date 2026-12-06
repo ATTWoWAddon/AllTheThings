@@ -283,7 +283,7 @@ namespace ATT
 				MinItemID = itemIDs[0];
 				MaxItemID = itemIDs[1];
 			}
-			else File.WriteAllText(ItemIDsFileName, $"{MinItemID},{MaxItemID}");
+			else File.WriteAllText(ItemIDsFileName, $"{MinItemID},{MaxItemID}\n");
 			UseFastThrottle = MaxItemID - MinItemID < 36000;
 			RawDirectoryFormat = rawDataDirectory.FullName + "/{0}.raw";
 		}
@@ -302,7 +302,7 @@ namespace ATT
 				MinQuestID = questIDs[0];
 				MaxQuestID = questIDs[1];
 			}
-			else File.WriteAllText(QuestIDsFileName, $"{MinItemID},{MaxItemID}");
+			else File.WriteAllText(QuestIDsFileName, $"{MinItemID},{MaxItemID}\n");
 			UseFastThrottle = MaxQuestID - MinQuestID < 36000;
 			RawDirectoryFormat = rawDataDirectory.FullName + "/{0}.raw";
 		}

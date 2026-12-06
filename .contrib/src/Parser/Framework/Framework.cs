@@ -3791,7 +3791,7 @@ namespace ATT
 				foreach (KeyValuePair<string, ConcurrentDictionary<decimal, IDictionary<string, object>>> dbKeyDatas in DebugDBs)
 				{
 					File.WriteAllText(Path.Combine(debugFolder.FullName, dbKeyDatas.Key + "_DebugDB.json"),
-						ToJSON(new SortedDictionary<decimal, IDictionary<string, object>>(dbKeyDatas.Value)), Encoding.UTF8);
+						ToJSON(new SortedDictionary<decimal, IDictionary<string, object>>(dbKeyDatas.Value)));
 				}
 				Thread.CurrentThread.CurrentCulture = culture;
 

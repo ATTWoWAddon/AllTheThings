@@ -77,7 +77,7 @@ def create_dict_from_raw_retail(file_name: str, n: int) -> dict[str, list[str]]:
     """This function creates a dict of raw files"""
     raw_path = Path("Raw", file_name)
     item_dict: dict[str, list[str]] = {}
-    with open(raw_path, "r+") as raw_file:
+    with open(raw_path, "r", encoding="utf-8") as raw_file:
         lines = raw_file.readlines()
         for line in lines:
             try:
@@ -97,7 +97,7 @@ def create_dict_from_raw_forever(file_name: str, n: int) -> dict[str, list[str]]
     """This function creates a dict of raw files"""
     raw_path = Path("Raw - Forever", file_name)
     item_dict: dict[str, list[str]] = {}
-    with open(raw_path, "r+") as raw_file:
+    with open(raw_path, "r", encoding="utf-8") as raw_file:
         lines = raw_file.readlines()
         for line in lines:
             try:
@@ -123,7 +123,7 @@ def create_patch_dict_from_raw(thing: type[Thing], flavor: str) -> dict[str, lis
     else:
         raw_patch = Path("Raw", f"{thing.__name__}.txt")
 
-    with open(raw_patch, "r", encoding="utf-8-sig") as file:
+    with open(raw_patch, "r", encoding="utf-8") as file:
         for line in file:
             line = line.strip()
             if DELIMITER in line or line.isdigit():
@@ -147,7 +147,7 @@ def create_patch_dict_from_raw_recipes(profession: str, flavor: str) -> dict[str
     else:
         raw_patch = Path("Raw", "Professions", f"{profession}.txt")
 
-    with open(raw_patch, "r", encoding="utf-8-sig") as file:
+    with open(raw_patch, "r", encoding="utf-8") as file:
         for line in file:
             line = line.strip()
             if DELIMITER in line or line.isdigit():
@@ -225,18 +225,17 @@ def get_difference(patch_data: dict[str, list[dict[str, Optional[str]]]], raw_id
     return filtered_patch_data
 
 
-def extract_nth_column(csv_path: Path, n: int) -> list[str]:
-    """Extract nth column from CSV file."""
-    csv_list: list[str] = []
-    with open(csv_path) as csv_file:
-        for line in csv_file:
+def extract_nth_column(path: Path, n: int) -> list[str]:
+    """Read one column from a Harvester text file."""
+    values: list[str] = []
+    with open(path, encoding="utf-8") as source:
+        for line in source:
             try:
                 element: str = line.split(DELIMITER)[n].strip() + "\n"
-                csv_list.append(element)
+                values.append(element)
             except IndexError:
-                empty_line: str = ""
-                csv_list.append(empty_line)
-    return csv_list
+                values.append("")
+    return values
 
 
 def remove_empty_builds(lines: list[str]) -> list[str]:
@@ -258,7 +257,7 @@ def get_other_skilllines(flavor: str) -> list[str]:
         exclusion_path = Path("Exclusion - Forever", "SkillLineOther.txt")
     else:
         exclusion_path = Path("Exclusion", "SkillLineOther.txt")
-    with open(exclusion_path) as skilllineother_file:
+    with open(exclusion_path, encoding="utf-8") as skilllineother_file:
         for line in skilllineother_file:
             skillline_id = remove_non_digits(line.split(DELIMITER)[0])
             other_skilllines.append(skillline_id)
@@ -330,8 +329,8 @@ def get_thing_table(thing: type[Thing], build: str) -> list[str]:
 def add_latest_build(build: str) -> list[str]:
     """Append the latest build to Builds.txt"""
     next_builds: list[str] = []
-    with open("Builds.txt", "r") as build_list:
-        build_lines: list[str] = build_list.readlines()
+    with open("Builds.txt", "r", encoding="utf-8") as build_list:
+        build_lines = [line.rstrip("\n") + "\n" for line in build_list]
         for n, build_line in enumerate(build_lines):
             if version.parse(build) < version.parse(build_line):
                 build_lines.insert(n, build + "\n")
@@ -340,7 +339,7 @@ def add_latest_build(build: str) -> list[str]:
         if version.parse(build) > version.parse(build_lines[-1]):
             build_lines.append(build + "\n")
             next_builds.append(build + "\n")
-    with open("Builds.txt", "w") as build_list:
+    with open("Builds.txt", "w", encoding="utf-8", newline="\n") as build_list:
         build_list.writelines(build_lines)
     return next_builds
 
@@ -377,21 +376,21 @@ def sort_raw_file_recipes(flavor: str) -> None:
             profession: Path("Raw", "Professions", f"{profession}.txt")
             for profession in profession_dict
         }
-    with open(recipe_path) as raw_file:
+    with open(recipe_path, encoding="utf-8") as raw_file:
         raw_lines = raw_file.readlines()
         for profession in profession_dict:
             print(profession)
             recipe_list = list[str]()
-            with open(raw_path_dict[profession], "r+") as sorted_file:
-                for line in raw_lines:
-                    if DELIMITER not in line:
-                        recipe_list.append(line)
-                        continue
-                    spell, skill_line = line.split(DELIMITER)
-                    if skill_line.strip() in profession_dict[profession]:
-                        recipe_list.append(spell + "\n")
-                recipe_list = remove_empty_builds(recipe_list)
-                sorted_file.writelines(recipe_list)
+            for line in raw_lines:
+                if DELIMITER not in line:
+                    recipe_list.append(line)
+                    continue
+                spell, skill_line = line.split(DELIMITER)
+                if skill_line.strip() in profession_dict[profession]:
+                    recipe_list.append(spell + "\n")
+            recipe_list = remove_empty_builds(recipe_list)
+            with open(raw_path_dict[profession], "w", encoding="utf-8", newline="\n") as sorted_file:
+                sorted_file.writelines(line.rstrip("\n") + "\n" for line in recipe_list)
 
 
 def get_itemdb_difference(profession: str, flavor: str) -> list[str]:
@@ -428,8 +427,8 @@ def get_existing_ids(thing: type[Thing]) -> list[str]:
     """Get existing IDs from debug"""
     existing_ids = list[str]()
     debug_path = Path(DEBUGGING_FOLDER, f"{thing.debugDB_prefix()}ID_DebugDB.json")
-    with open(debug_path, encoding="utf-8-sig") as debugDB_file:
-        json_file = json.loads(debugDB_file.readlines()[0])
+    with open(debug_path, encoding="utf-8") as debugDB_file:
+        json_file = json.load(debugDB_file)
         if thing != Quests:
             for key in json_file.keys():
                 existing_ids.append(f"{key}\n")
@@ -441,6 +440,15 @@ def get_existing_ids(thing: type[Thing]) -> list[str]:
                 except:
                     continue
     return existing_ids
+
+
+def write_processed_missing_file(path: Path, lines: list[str]) -> None:
+    """Write a processed missing-data report using the repository text format."""
+    report = re.sub(r"[ \t]+(?=\n|\Z)", "", "".join(lines))
+    if report and not report.endswith("\n"):
+        report += "\n"
+    with path.open("w", encoding="utf-8", newline="\n") as missing_file:
+        missing_file.write(report)
 
 
 def write_missing_file(
@@ -457,7 +465,7 @@ def write_missing_file(
     filtered_patch_data = get_difference(patch_data, raw_ids, existing_ids, excluded_ids)
     filtered_patch_data_db = get_difference(patch_data, raw_ids, db_ids, excluded_ids) if db_ids else {}
 
-    with open(output_path, "w", encoding="utf-8") as missing_file:
+    with open(output_path, "w", encoding="utf-8", newline="\n") as missing_file:
         for patch, entries in filtered_patch_data.items():
             missing_file.write(f"{patch.strip()}\n")
             for entry in entries:
@@ -474,7 +482,7 @@ def write_missing_file(
                         line = DELIMITER.join(values)
                         missing_file.write(f"{line}\n")
             else:
-                missing_file.write(f"\n\nNothing is Missing in {db_label}! Good Work!")
+                missing_file.write(f"\n\nNothing is Missing in {db_label}! Good Work!\n")
 
     if not filtered_patch_data and not filtered_patch_data_db and output_path.exists():
         output_path.unlink()
@@ -571,8 +579,7 @@ def post_process_recipes(flavor: str) -> None:
                     missing_lines[index] += " " + " \\\\ ".join(name_list) + "\n"
                 else:
                     missing_lines[index] += "\n"
-        with open(missing_path_dict[profession], "w") as missing_file:
-            missing_file.writelines(missing_lines)
+        write_processed_missing_file(missing_path_dict[profession], missing_lines)
     return
 
 
@@ -624,8 +631,7 @@ def post_process(thing: type[Thing], flavor: str) -> None:
                     missing_lines[index] += " " + " \\\\ ".join(name_list) + "\n"
                 else:
                     missing_lines[index] += "\n"
-        with open(missing_path, "w") as missing_file:
-            missing_file.writelines(missing_lines)
+        write_processed_missing_file(missing_path, missing_lines)
         return
     elif thing == Followers:
         follower_horde_dict: dict[str, list[str]] = create_dict_from_raw("Followers.txt", 1)
@@ -660,8 +666,7 @@ def post_process(thing: type[Thing], flavor: str) -> None:
                         missing_lines[index] += " " + " \\\\ ".join(name_list) + "\n"
                     else:
                         missing_lines[index] += "\n"
-        with open(missing_path, "w") as missing_file:
-            missing_file.writelines(missing_lines)
+        write_processed_missing_file(missing_path, missing_lines)
         return
     elif thing == Illusions:
         spellitem_dict: dict[str, list[str]] = create_dict_from_raw("SpellItems.txt", 1)
@@ -675,8 +680,7 @@ def post_process(thing: type[Thing], flavor: str) -> None:
                     missing_lines[index] += " " + " \\\\ ".join(name_list) + "\n"
                 else:
                     missing_lines[index] += "\n"
-        with open(missing_path, "w") as missing_file:
-            missing_file.writelines(missing_lines)
+        write_processed_missing_file(missing_path, missing_lines)
         return
     elif thing == Quests:
         get_quest_names(flavor)
@@ -694,8 +698,7 @@ def post_process(thing: type[Thing], flavor: str) -> None:
                     missing_lines[index] += " " + " \\\\ ".join(name_list) + "\n"
                 else:
                     missing_lines[index] += "\n"
-        with open(missing_path, "w") as missing_file:
-            missing_file.writelines(missing_lines)
+        write_processed_missing_file(missing_path, missing_lines)
         return
     elif thing == Toys:
         item_dict: dict[str, list[str]] = create_dict_from_raw("Items.txt", 1)
@@ -709,8 +712,7 @@ def post_process(thing: type[Thing], flavor: str) -> None:
                     missing_lines[index] += " " + " \\\\ ".join(name_list) + "\n"
                 else:
                     missing_lines[index] += "\n"
-        with open(missing_path, "w") as missing_file:
-            missing_file.writelines(missing_lines)
+        write_processed_missing_file(missing_path, missing_lines)
         return
     elif thing == Transmog:
         item_dict = create_dict_from_raw("Items.txt", 1)
@@ -726,8 +728,7 @@ def post_process(thing: type[Thing], flavor: str) -> None:
                     missing_lines[index] += " " + " \\\\ ".join(name_list) + "\n"
                 else:
                     missing_lines[index] += "\n"
-        with open(missing_path, "w") as missing_file:
-            missing_file.writelines(missing_lines)
+        write_processed_missing_file(missing_path, missing_lines)
         return
 
 
@@ -747,7 +748,7 @@ def add_latest_data(build: str) -> None:
             raw_path = Path("Raw", f"{thing.__name__}.txt")
         thing_list = get_thing_data(thing, build.strip())
         with open(raw_path, "r", encoding="utf-8") as raw_file:
-            old_lines = raw_file.readlines()
+            old_lines = [line.rstrip("\n") + "\n" for line in raw_file]
             for next_build in next_builds:
                 if next_build in old_lines:
                     index = old_lines.index(next_build)
@@ -768,7 +769,7 @@ def add_latest_data(build: str) -> None:
                 print("Nothing New")
             before_list.extend(after_list)
             before_list = list(dict.fromkeys(before_list))
-        with open(raw_path, "w", encoding="utf-8") as raw_file:
+        with open(raw_path, "w", encoding="utf-8", newline="\n") as raw_file:
             raw_file.writelines(before_list)
         if difference and thing == Items:
             with open("FastItem.txt", "w", encoding="utf-8") as item_file:

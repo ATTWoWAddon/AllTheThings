@@ -2,7 +2,7 @@
 param(
 	[Parameter(Mandatory = $true)]
 	[ValidateSet(
-		'runtime-lua', 'lua-tests', 'lua-locales', 'xml', 'documentation',
+		'runtime-lua', 'lua-tests', 'lua-locales', 'xml', 'documentation', 'text-files',
 		'root-metadata', 'root-policy', 'root-scripts', 'editor-and-hooks',
 		'github-yaml', 'github-python', 'powershell', 'parser-test-sources',
 		'csharp-sources',
@@ -43,6 +43,10 @@ $groups = @{
 	'documentation' = @{
 		Pathspecs = @('AGENTS.md', 'CLAUDE.md', 'README.md', 'docs/deprecated-wow-api-audit.md')
 		Required = @('AGENTS.md', 'CLAUDE.md', 'README.md', 'docs/deprecated-wow-api-audit.md')
+	}
+	'text-files' = @{
+		Pathspecs = @(':(glob)**/*.txt')
+		Minimum = 1
 	}
 	'root-metadata' = @{
 		Pathspecs = @('.coderabbit.yaml', '.pre-commit-config.yaml', '_config.yml', '.pkgmeta')

@@ -165,7 +165,7 @@ def exploration_mapping(build):
     total_count = map_count + children_count
 
     # Write output with header
-    with open("ExplorationMapping.txt", "w", encoding="utf-8") as output_file:
+    with open("ExplorationMapping.txt", "w", encoding="utf-8", newline="\n") as output_file:
         write_log_header(output_file, build, map_count, children_count, total_count)
         for _, _, line in all_lines:
             output_file.write(line + "\n")

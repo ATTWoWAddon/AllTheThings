@@ -36,6 +36,30 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
+# Plain-text inputs and reports
+[*.txt]
+charset = utf-8
+end_of_line = lf
+indent_style = unset
+indent_size = unset
+tab_width = unset
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Harvester cache and exclusions can contain significant label whitespace.
+[/.contrib/Harvesters/Database Harvester/{Raw,Raw - Forever,Exclusion,Exclusion - Forever}/**.txt]
+trim_trailing_whitespace = false
+
+[/.contrib/Harvesters/Exploration Mapping/ExplorationMapping.txt]
+trim_trailing_whitespace = false
+
+# Preserve archived console output and the exact embedded license bytes.
+[/{.contrib/Harvesters/DBs/Compared_*.txt,.contrib/src/MiniJSON/MiniJSON-LICENSE.txt}]
+charset = unset
+end_of_line = unset
+trim_trailing_whitespace = false
+insert_final_newline = unset
+
 # Binary assets (BLP, OGG, WAV)
 [assets/**]
 charset = unset
