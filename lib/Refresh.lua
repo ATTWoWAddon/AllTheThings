@@ -254,12 +254,10 @@ local function MergeProfileWindowSettings(windowSettings, oldSuffix, newSuffix)
 	end
 	windowSettings[oldSuffix] = nil
 end
---- Runs once from the SavedVariables-available handler, before Settings initialization and window OnInit.
---- The runner records its persistent one-time marker before calling this migration.
---- The callback ignores the runner's character and account arguments.
-OneTimeFixFunctions.RenameWhiteAndGrayTransmogWindow = function()
-	local oldSuffix = "White Collectible Transmog"
-	local newSuffix = "White and Gray Transmog"
+--- Move a window's saved global and profile settings (and anchors to its frame) from an old suffix to a new one.
+---@param oldSuffix string # Previously persisted window suffix.
+---@param newSuffix string # Canonical window suffix.
+local function RenameSavedWindow(oldSuffix, newSuffix)
 	local oldFrameName = "ATTWindow" .. oldSuffix
 	local newFrameName = "ATTWindow" .. newSuffix
 	---@type table<string, ATTWhiteGrayTransmogGlobalWindowSettings>?
@@ -283,7 +281,16 @@ OneTimeFixFunctions.RenameWhiteAndGrayTransmogWindow = function()
 			end
 		end
 	end
-
+end
+--- Runs once from the SavedVariables-available handler, before Settings initialization and window OnInit.
+--- The runner records its persistent one-time marker before calling this migration.
+--- The callback ignores the runner's character and account arguments.
+OneTimeFixFunctions.RenameWhiteAndGrayTransmogWindow = function()
+	RenameSavedWindow("White Collectible Transmog", "White and Gray Transmog")
+end
+--- The Battle Pets window came from the ATT-Window-Battle-Pets extension, which saved it under its X-Suffix.
+OneTimeFixFunctions.MoveBattlePetsExtensionWindow = function()
+	RenameSavedWindow("/attbattlepets", "Battle Pets")
 end
 --- Run on every login after saved settings load; prebuild the lazy target before dependent windows apply anchors.
 --- GetWindow constructs the frame without showing it; this also covers logins after the one-time migration marker is set.

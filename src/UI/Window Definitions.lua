@@ -3317,7 +3317,19 @@ function app:CreateWindow(suffix, definition)
 
 	SetupCommandsForDefinition(definition)
 end
+-- Extension addons whose window is now built into ATT, by the suffix of the built-in window.
+-- If one is still installed, its window and commands are skipped so they don't replace ATT's.
+local BuiltInAddonWindows = {
+	["ATT-Window-Battle-Pets"] = "Battle Pets",
+};
 function app:CreateWindowForAddon(addonName, definition)
+	local builtInSuffix = BuiltInAddonWindows[addonName];
+	if builtInSuffix then
+		-- Note: rawget avoids the Localization table's MISSING LOCALE fallback until the string is exported
+		local text = rawget(L, "ADDON_NOW_BUILT_IN") or "%s is now built into ATT. You can disable or uninstall it.";
+		app.print(text:format(addonName));
+		return;
+	end
 	local title = GetAddOnMetadata(addonName, "Title");
 	if title then
 		local titleSplit = { (":"):split(title) };

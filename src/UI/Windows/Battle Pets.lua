@@ -1,0 +1,163 @@
+-- Battle Pets: every battle pet species in the ATT database, listed under its pet family.
+-- (Formerly the ATT-Window-Battle-Pets extension addon.)
+
+-- App locals
+local _, app = ...;
+local L = app.L;
+
+-- Global locals
+local ipairs, pairs, rawget, tinsert, tonumber, unpack
+	= ipairs, pairs, rawget, tinsert, tonumber, unpack;
+
+-- ATT locals
+local contains = app.contains;
+local CloneArray = app.CloneArray;
+local GetRelativeValue = app.GetRelativeValue;
+
+-- Note: rawget avoids the Localization table's MISSING LOCALE fallback until the strings are exported
+local function Text(key, fallback)
+	return rawget(L, key) or fallback;
+end
+
+-- Pet families in the order of the Pet Journal's filter
+local PetTypeOrder = { 9, 8, 5, 2, 7, 3, 1, 6, 10, 4 };
+local BattlePetTypeNameByID = setmetatable({}, {
+	__index = function(t, id)
+		local name = _G["BATTLE_PET_NAME_" .. id];
+		t[id] = name;
+		return name;
+	end,
+});
+local BattlePetTypeIconByID = setmetatable({}, {
+	__index = function(t, id)
+		local suffix = PET_TYPE_SUFFIX and PET_TYPE_SUFFIX[id];
+		local icon = suffix and app.asset("Icon_PetFamily_" .. suffix);
+		t[id] = icon;
+		return icon;
+	end,
+});
+local CreatePetType = app.CreateClass("PetType", "petTypeID", {
+	["name"] = function(t)
+		return BattlePetTypeNameByID[t.petTypeID];
+	end,
+	["icon"] = function(t)
+		return BattlePetTypeIconByID[t.petTypeID];
+	end,
+});
+local function MergeClone(g, o)
+	local clone = app.CloneClassInstance(o);
+	local u = GetRelativeValue(o, "u");
+	if u then clone.u = u; end
+	local e = GetRelativeValue(o, "e");
+	if e then clone.e = e; end
+	local lvl = GetRelativeValue(o, "lvl");
+	if lvl then clone.lvl = lvl; end
+	if not o.itemID or o.b == 1 then
+		local races = o.races;
+		if races then
+			clone.races = CloneArray(races);
+		else
+			local r = GetRelativeValue(o, "r");
+			if r then
+				clone.r = r;
+				clone.races = nil;
+			else
+				races = GetRelativeValue(o, "races");
+				if races then clone.races = CloneArray(races); end
+			end
+		end
+		local c = GetRelativeValue(o, "c");
+		if c then clone.c = CloneArray(c); end
+	end
+	return app.MergeObject(g, clone);
+end
+local function AddSourceQuest(battlepet, questID)
+	local sourceQuests = battlepet.sourceQuests;
+	if not sourceQuests then
+		battlepet.sourceQuests = { questID };
+	elseif not contains(sourceQuests, questID) then
+		tinsert(sourceQuests, questID);
+	end
+end
+local function BuildBattlePets(data)
+	local g = data.g;
+	local petTypes = {};
+	for _,petTypeID in ipairs(PetTypeOrder) do
+		local petType = CreatePetType(petTypeID, { g = {} });
+		petTypes[petTypeID] = petType;
+		petType.SortType = "name";
+		petType.parent = data;
+		tinsert(g, petType);
+	end
+	for speciesID,sourceObjects in pairs(app.SearchForFieldContainer("speciesID")) do
+		local battlepet = app.CreateSpecies(tonumber(speciesID));
+		local sources = {};
+		for _,o in ipairs(sourceObjects) do
+			MergeClone(sources, o);
+			local coords = GetRelativeValue(o, "coords");
+			if coords then
+				if not battlepet.coords then
+					battlepet.coords = { unpack(coords) };
+				elseif battlepet.coords ~= coords then
+					for _,coord in ipairs(coords) do
+						tinsert(battlepet.coords, coord);
+					end
+				end
+			end
+			if o.parent and not o.sourceQuests then
+				local questID = GetRelativeValue(o, "questID");
+				if questID then
+					AddSourceQuest(battlepet, questID);
+				else
+					local sourceQuests = GetRelativeValue(o, "sourceQuests");
+					if sourceQuests then
+						for _,sourceQuestID in ipairs(sourceQuests) do
+							AddSourceQuest(battlepet, sourceQuestID);
+						end
+					end
+				end
+			end
+		end
+		if #sources > 1 then
+			-- Find the most accessible version of the thing.
+			app.Sort(sources, app.SortDefaults.Accessibility);
+		end
+		if sources[1] then
+			for key,value in pairs(sources[1]) do
+				battlepet[key] = value;
+			end
+		end
+		battlepet.progress = nil;
+		battlepet.total = nil;
+		battlepet.g = nil;
+		battlepet.parent = battlepet.petTypeID and petTypes[battlepet.petTypeID] or data;
+		if not battlepet.u or battlepet.u ~= 1 then
+			tinsert(battlepet.parent.g, battlepet);
+		end
+	end
+	data.SortType = "name";
+end
+
+-- Implementation
+app:CreateWindow("Battle Pets", {
+	SettingsName = AUCTION_CATEGORY_BATTLE_PETS,
+	SettingsGroup = "Collections",
+	AllowCompleteSound = true,
+	IsDynamicCategory = true,
+	Commands = { "attbattlepets", "attpets" },
+	OnInit = function(self, handlers)
+		self:SetData(app.CreateRawText(AUCTION_CATEGORY_BATTLE_PETS, {
+			icon = app.asset("Category_PetJournal"),
+			description = Text("BATTLE_PETS_TOOLTIP", "This list shows you all of the battle pets that you can collect, listed by type."),
+			visible = true,
+			expanded = true,
+			back = 1,
+			g = {},
+			OnUpdate = function(data)
+				if #data.g < 1 then
+					BuildBattlePets(data);
+				end
+			end,
+		}));
+	end,
+});

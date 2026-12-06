@@ -295,4 +295,24 @@ check("old runtime file is gone", io.open(root .. "/src/UI/Windows/White Collect
 local windowDefinitions = readFile("src/UI/Window Definitions.lua")
 check("localized window mapping uses canonical suffix and new constant", windowDefinitions:find('["White and Gray Transmog"] = "WHITE_GRAY_TRANSMOG"', 1, true) ~= nil)
 
+-- The Battle Pets window moved into ATT from the ATT-Window-Battle-Pets extension, which saved it as "/attbattlepets".
+local petSettings = { visible = true, x = 5, y = -7 }
+local petAnchored = { relativeTo = "ATTWindow/attbattlepets" }
+local petProfilePoints = { { "CENTER" }, width = 300 }
+local petSaved = { Windows = { ["/attbattlepets"] = petSettings, Anchored = petAnchored } }
+local petProfiles = { Profiles = { Default = { Windows = { ["/attbattlepets"] = petProfilePoints } } } }
+runOneTimeFixes(petSaved, petProfiles, {})
+check("extension window settings move to Battle Pets", petSaved.Windows["Battle Pets"] == petSettings and petSaved.Windows["/attbattlepets"] == nil)
+check("anchors to the extension frame follow the move", petAnchored.relativeTo == "ATTWindowBattle Pets")
+check("profile layouts move to Battle Pets", petProfiles.Profiles.Default.Windows["Battle Pets"] == petProfilePoints and petProfiles.Profiles.Default.Windows["/attbattlepets"] == nil)
+capturedSuffix, capturedDefinition = nil, nil
+runtimeApp.L = {}
+runtimeApp.asset = function(path) return path end
+runtimeApp.CreateClass = function() return function() end end
+assert(loadfile(root .. "/src/UI/Windows/Battle Pets.lua"))("AllTheThings", runtimeApp)
+check("Battle Pets window uses its built-in suffix", capturedSuffix == "Battle Pets")
+check("extension slash commands remain available", contains(capturedDefinition.Commands, "attbattlepets") and contains(capturedDefinition.Commands, "attpets"))
+check("Windows.xml loads the Battle Pets window", windowsXml:find('<Script file="Battle Pets.lua"/>', 1, true) ~= nil)
+check("an installed extension doesn't replace the built-in window", windowDefinitions:find('["ATT-Window-Battle-Pets"] = "Battle Pets"', 1, true) ~= nil)
+
 print("Passed " .. tests .. " window suffix migration checks")
