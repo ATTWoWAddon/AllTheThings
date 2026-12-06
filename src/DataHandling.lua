@@ -15,6 +15,9 @@ local DelayedCallback = app.CallbackHandlers.DelayedCallback
 local Callback = app.CallbackHandlers.Callback
 local Runner = app.CreateRunner("update")
 app.UpdateRunner = Runner
+--- @type function,function,function,function,function,function
+local c_create, c_resume, c_status, c_yield, c_running, debugprofilestop
+	= coroutine.create, coroutine.resume, coroutine.status, coroutine.yield, coroutine.running, debugprofilestop
 
 -- Module Locals
 local L,Colorize
@@ -31,6 +34,9 @@ end)
 
 local DefaultGroupVisibility, DefaultThingVisibility
 local UpdateGroups
+-- Only assigned while a pausable Update is running (see StartPausableUpdate). It is called for each group
+-- and returns true when the Update is being cancelled
+local PauseCheck
 local RecursiveGroupRequirementsFilter, GroupFilter, GroupVisibilityFilter, ThingVisibilityFilter, TrackableFilter
 local FilterSet, FilterGet, Filters_ItemUnbound, ItemUnboundSetting
 --- @type function,function,function,function
@@ -261,7 +267,11 @@ local function UpdateGroup(group, parent)
 				FilterSet.ItemUnbound(nil, true)
 				-- app.PrintDebug("Within BoE",group.hash,group.link)
 				-- Update the subgroups recursively...
+				-- (never pause in here: the changed filter would be seen by everything else which runs meanwhile)
+				local pause = PauseCheck
+				PauseCheck = nil
 				UpdateGroups(group, g)
+				PauseCheck = pause
 				-- reapply the previous BoE filter
 				-- app.PrintDebug("Leaving BoE",group.hash,group.link)
 				FilterSet.ItemUnbound(true)
@@ -296,7 +306,10 @@ UpdateGroups = function(parent, g)
 	if g then
 		local group, onUpdate
 		for i=1,#g do
+			if PauseCheck and PauseCheck() then return end
 			group = g[i]
+			-- (groups can be removed while an Update is paused)
+			if not group then return end
 			onUpdate = group.OnUpdate
 			if onUpdate then
 				if not onUpdate(group, parent, UpdateGroup) then
@@ -497,6 +510,8 @@ local function TopLevelUpdateGroup(group, forceShow)
 	-- app.PrintDebugPrior("TLUG",group.hash,group.visible)
 end
 app.TopLevelUpdateGroup = TopLevelUpdateGroup
+-- The pausable Updates which are not yet complete, by the window of their group
+local PausedUpdates, PausedUpdateCount = {}, 0
 local DGUDelay = 0.5
 -- Allows changing the Delayed group update frequency between 0 - 2 seconds, mainly for testing
 app.SetDGUDelay = function(delay)
@@ -506,6 +521,24 @@ end
 -- then triggering a delayed soft-update of the Window containing the group if any. 'got' indicates that this group was 'gotten'
 -- and was the cause for the update
 local function DirectGroupUpdate(group)
+	-- A paused Update of the whole window has stale totals in the groups it has yet to reach, so a change
+	-- inside of it cannot be applied until that Update is done
+	if PausedUpdateCount > 0 then
+		local window = app.GetRelativeRawWithField(group, "window")
+		local update = window and PausedUpdates[window]
+		if update then
+			local deferred = update.deferred
+			if not deferred then
+				deferred = {}
+				update.deferred = deferred
+			end
+			if not deferred[group] then
+				deferred[group] = true
+				deferred[#deferred + 1] = group
+			end
+			return
+		end
+	end
 	-- DGU OnUpdate needs to run regardless of filtering
 	if group.DGUOnUpdate then
 		-- app.PrintDebug("DGU:OnUpdate",group.hash)
@@ -566,6 +599,84 @@ local function DirectGroupUpdate(group)
 	end
 end
 app.DirectGroupUpdate = DirectGroupUpdate
+
+-- Pausable Updates
+-- A full Update of a huge group (the Main list) takes far longer than a frame, so it can be run inside a coroutine
+-- which gives control back each time it has used its share of a frame. Until it is done:
+--   * the totals and visibility inside the group are incomplete
+--   * a DirectGroupUpdate inside the group's window is kept in 'update.deferred' for the caller to run afterwards
+local SliceStarted, SliceBudget, SliceCalls, CancellingUpdate = 0, 0, 0, nil
+local function CheckPause()
+	if CancellingUpdate then return true end
+	-- only look at the clock every so often
+	SliceCalls = SliceCalls + 1
+	if SliceCalls >= 50 then
+		SliceCalls = 0
+		if debugprofilestop() - SliceStarted >= SliceBudget then
+			c_yield()
+			return CancellingUpdate
+		end
+	end
+end
+local function ResumeUpdate(update, check)
+	local co = update.co
+	-- only this coroutine may pause: whatever else runs an Update while it is paused does it in one go
+	PauseCheck = check
+	local ok, err = c_resume(co)
+	PauseCheck = nil
+	if not ok then app.PrintError(err, "PausableUpdate", co) end
+	return not ok or c_status(co) == "dead"
+end
+local function ReleaseUpdate(update)
+	update.done = true
+	if PausedUpdates[update.window] == update then
+		PausedUpdates[update.window] = nil
+		PausedUpdateCount = PausedUpdateCount - 1
+	end
+end
+-- Stops a pausable Update. The groups it was inside of are left with incomplete totals, so it has to be
+-- followed by another Update of the same group
+local function CancelPausableUpdate(update)
+	if update.done then return end
+	if c_running() ~= update.co then
+		-- let it leave every group it is inside of, so that none of them keeps a 'forceShow' meant for this Update
+		CancellingUpdate = true
+		ResumeUpdate(update, CheckPause)
+		CancellingUpdate = nil
+	end
+	update.deferred = nil
+	ReleaseUpdate(update)
+end
+app.CancelPausableUpdate = CancelPausableUpdate
+-- Prepares a pausable Update of the top-level data group of a window. Nothing runs until ContinuePausableUpdate
+app.StartPausableUpdate = function(group)
+	local window = group.window or group
+	local existing = PausedUpdates[window]
+	if existing then CancelPausableUpdate(existing) end
+	local update = {
+		window = window,
+		co = c_create(function() TopLevelUpdateGroup(group) end),
+	}
+	PausedUpdates[window] = update
+	PausedUpdateCount = PausedUpdateCount + 1
+	return update
+end
+-- Runs a pausable Update for 'budgetMs' milliseconds, or to its end without a budget.
+-- Returns true once the Update is complete
+app.ContinuePausableUpdate = function(update, budgetMs)
+	if update.done then return true end
+	-- (asked to continue by something the Update itself is running)
+	if c_running() == update.co then return end
+	local check
+	if budgetMs then
+		SliceStarted, SliceBudget, SliceCalls = debugprofilestop(), budgetMs, 0
+		check = CheckPause
+	end
+	if ResumeUpdate(update, check) then
+		ReleaseUpdate(update)
+		return true
+	end
+end
 -- Trigger a soft-Update of the window containing the specific group, regardless of Filtering/Visibility of the group
 local function DirectGroupRefresh(group, immediate)
 	local isForceShown = group.forceShow

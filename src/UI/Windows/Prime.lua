@@ -12,6 +12,8 @@ app:CreateWindow("Prime", {
 	SettingsName = L.MAIN_LIST,
 	Preload = true,
 	IsTopLevel = true,
+	-- The full Update of the whole database is done over many frames
+	PausableUpdate = true,
 	Defaults = {
 		["y"] = 20,
 		["x"] = 0,
@@ -34,6 +36,9 @@ app:CreateWindow("Prime", {
 	OnUpdate = function(self, ...)
 		self:DefaultUpdate(...);
 
+		-- The totals are incomplete while the Update is still being done
+		if self.__pausedUpdate then return true end
+
 		-- Write the current character's progress.
 		local rootData = self.data;
 		if rootData and rootData.total and rootData.total > 0 then
@@ -46,6 +51,10 @@ app:CreateWindow("Prime", {
 		return true
 	end,
 	EventHandlers = {
+		-- Once the costs are known after logging in, do the first Update while the list is still closed
+		OnCostCalcComplete = function(self)
+			self:UpdateInBackground()
+		end,
 		["Settings.OnSet"] = function(self,container,setting,value)
 			if container ~= "Tooltips" then return end
 

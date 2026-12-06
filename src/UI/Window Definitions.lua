@@ -1913,6 +1913,60 @@ local function ProcessGroup(data, object)
 		ProcessGroup(data, g[i]);
 	end
 end
+-- Pausable Updates (windows with 'PausableUpdate', i.e. the Main list)
+-- The full Update of the window's data is spread over many frames, see StartPausableUpdate in DataHandling
+local PAUSED_UPDATE_BUDGET_MS, PAUSED_UPDATE_BUDGET_HIDDEN_MS = 20, 8
+local PausedUpdateRunner
+local function ReplayDeferredUpdates(deferred, from)
+	local DirectGroupUpdate = app.DirectGroupUpdate
+	for i=from,math.min(#deferred, from + 9) do
+		DirectGroupUpdate(deferred[i])
+	end
+end
+local function CompletePausedUpdate(self, update)
+	self.__pausedUpdate = nil
+	-- the remaining part of the Update (rows, events, OnUpdate of the window) happens as usual
+	self.__pausedUpdateDone = true
+	self:ForceUpdate(true)
+	self.__pausedUpdateDone = nil
+	-- then apply the changes which happened inside the window in the meantime, a few each frame
+	local deferred = update.deferred
+	if deferred then
+		update.deferred = nil
+		for i=1,#deferred,10 do
+			PausedUpdateRunner.Run(ReplayDeferredUpdates, deferred, i)
+		end
+	end
+end
+local function ContinuePausedUpdate(self, update)
+	-- replaced or finished in the meantime
+	if self.__pausedUpdate ~= update then return end
+	local budget = PAUSED_UPDATE_BUDGET_MS
+	if not self:IsShown() then
+		-- nobody is waiting for it
+		if InCombatLockdown() then
+			PausedUpdateRunner.RepeatNextFrame()
+			return
+		end
+		budget = PAUSED_UPDATE_BUDGET_HIDDEN_MS
+	end
+	self:ToggleExtraFilters(true)
+	local done = app.ContinuePausableUpdate(update, budget)
+	self:ToggleExtraFilters()
+	if done then
+		CompletePausedUpdate(self, update)
+	else
+		PausedUpdateRunner.RepeatNextFrame()
+	end
+end
+local function StartPausedUpdate(self)
+	if not PausedUpdateRunner then PausedUpdateRunner = app.CreateRunner("window-update") end
+	-- (this also cancels a previous one for the window)
+	local update = app.StartPausableUpdate(self.data)
+	self.__pausedUpdate = update
+	self.HasPendingUpdate = true
+	PausedUpdateRunner.Run(ContinuePausedUpdate, self, update)
+end
 local function ApplyAlphaForWindow(self)
 	if self:IsMouseOver() then
 		self:SetAlpha(1.0);
@@ -2152,10 +2206,20 @@ local FieldDefaults = {
 	AssignChildren = function(self)
 		app.AssignChildren(self.data);
 	end,
+	-- Completes the Update of the window now when it is being done over many frames
+	FinishUpdate = function(self)
+		local update = self.__pausedUpdate
+		if not update then return end
+		self:ToggleExtraFilters(true)
+		local done = app.ContinuePausableUpdate(update)
+		self:ToggleExtraFilters()
+		if done then CompletePausedUpdate(self, update) end
+	end,
 	DefaultUpdate = function(self, force)
 		local data = self.data;
 		if not data then return; end
 		local visible = self:IsShown();
+		local forced = force
 		force = force or self.HasPendingUpdate;
 		-- app.PrintDebug(app.Modules.Color.Colorize("Update:", app.DefaultColors.ATT),self.Suffix,
 		-- 	force and "FORCE" or "SOFT",
@@ -2163,6 +2227,25 @@ local FieldDefaults = {
 		-- 	self.HasPendingUpdate and "PENDING" or "")
 		if force or visible then
 			local rowData = self.rowData
+			local pausedUpdateDone = self.__pausedUpdateDone
+			if not pausedUpdateDone and not self.doesOwnUpdate and force then
+				if self.PausableUpdate and not self.__syncUpdate then
+					-- The full Update is done over many frames: start it, unless there's one in progress which is still good
+					data.expanded = true;
+					if forced or not self.__pausedUpdate then StartPausedUpdate(self) end
+					-- Keep the current rows until it is done
+					if not rowData then
+						rowData = {}
+						self.rowData = rowData
+					end
+					if #rowData < 1 then rowData[1] = data end
+					return true
+				elseif self.__pausedUpdate then
+					-- being updated in one go instead
+					app.CancelPausableUpdate(self.__pausedUpdate)
+					self.__pausedUpdate = nil
+				end
+			end
 			if not rowData then
 				rowData = {};
 				self.rowData = rowData
@@ -2174,7 +2257,12 @@ local FieldDefaults = {
 			local started = Timing and Timing.Enabled and Timing.Begin()
 			local didUpdate
 			data.expanded = true;
-			if not self.doesOwnUpdate and force then
+			if pausedUpdateDone then
+				-- (a new stamp, so that what reacted to the Update when it began does so again now that it is complete)
+				data.TLUG = GetTimePreciseSec()
+				self.HasPendingUpdate = nil;
+				didUpdate = true
+			elseif not self.doesOwnUpdate and force then
 				self:ToggleExtraFilters(true)
 				-- app.PrintDebug(app.Modules.Color.Colorize("TLUG", app.Colors.Time),self.Suffix)
 				app.TopLevelUpdateGroup(data);
@@ -2220,7 +2308,7 @@ local FieldDefaults = {
 
 			-- app.PrintDebugPrior("Update:Done")
 			if started then
-				Timing.End((didUpdate and "window full update: " or "window rows: ") .. self.Suffix, started)
+				Timing.End((pausedUpdateDone and "window paused update end: " or didUpdate and "window full update: " or "window rows: ") .. self.Suffix, started)
 			end
 			app.HandleEvent("OnWindowUpdated", self, self.Suffix, didUpdate)
 			return true;
@@ -2789,6 +2877,30 @@ local function BuildWindow(suffix)
 				else
 					self.HasPendingUpdate = self.HasPendingUpdate or force or (trigger and not self.IsTopLevel)
 				end
+			end
+		end
+	end
+
+	if definition.PausableUpdate then
+		-- ForceUpdate is for callers which need the result at once
+		local forceUpdate, update = window.ForceUpdate, window.Update
+		function window:ForceUpdate(...)
+			self.__syncUpdate = true
+			local result = forceUpdate(self, ...)
+			self.__syncUpdate = nil
+			return result
+		end
+		function window:Update(force, trigger)
+			-- a forced Update of the hidden window only marks it as pending, which a paused Update already in progress wouldn't notice
+			if force and self.__pausedUpdate and not self:IsShown() then
+				StartPausedUpdate(self)
+			end
+			return update(self, force, trigger)
+		end
+		-- Does the pending Update of the window while it is hidden, so that it is ready by the time it is shown
+		function window:UpdateInBackground()
+			if self.data and self.HasPendingUpdate and not self.__pausedUpdate and not self:IsShown() then
+				self:DefaultUpdate()
 			end
 		end
 	end

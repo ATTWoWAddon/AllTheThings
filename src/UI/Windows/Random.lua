@@ -188,7 +188,7 @@ app:CreateWindow("Random", {
 
 		-- For this window's options to work, Prime needs to be fully initialized.
 		local prime = app:GetWindow("Prime");
-		if not prime.data.TLUG then prime:ForceUpdate(); end
+		if not prime.data.TLUG then prime:ForceUpdate(); else prime:FinishUpdate(); end
 		self:Reroll();
 	end,
 	OnSave = function(self, settings)

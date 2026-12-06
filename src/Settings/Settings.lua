@@ -1359,6 +1359,8 @@ settings.GetProfileString = function(self)
 	-- The main list only knows its totals once it has been updated, which doesn't happen while it was never shown
 	local prime = app:GetWindow("Prime");
 	local data = prime and prime.data;
+	-- (or are incomplete while its Update is being done over many frames)
+	if data and prime.FinishUpdate then prime:FinishUpdate(); end
 	if data and (not data.TLUG or not data.total) and prime.ForceUpdate then
 		prime:ForceUpdate(true);
 		data = prime.data;
