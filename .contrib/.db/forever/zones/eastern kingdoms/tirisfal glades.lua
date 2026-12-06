@@ -981,7 +981,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 			q(96899, {	-- Bandarion Keep
 				qg = 267009,	-- Hadric Harlson <The Argent Dawn>
 				coord = { 65.8, 61.0, MAP.TIRISFAL_GLADES },
-				races = { ORC, UNDEAD },
+				races = HORDE_ONLY,
 				lvl = 10,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
