@@ -507,10 +507,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				lvl = 50,
 			}),
 			q(5059, {	-- Locked Away
-				providers = {
-					{ "o", 175925 },	-- Outhouse
-					{ "i",  12738 },	-- Dalson Outhouse Key
-				},
+				provider = { "o", 175925 },	-- Outhouse
+				-- the key must be a quest starter: as an item provider ATT doesn't show it's needed for the quest
+				qs = 12738,	-- Dalson Outhouse Key (QS!)
 				coord = { 48.2, 49.6, MAP.WESTERN_PLAGUELANDS },
 				repeatable = true,
 				lvl = 52,
@@ -522,10 +521,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 			}),
 			q(5060, {	-- Locked Away
-				providers = {
-					{ "o", 175924 },	-- Locked Cabinet
-					{ "i",  12739 },	-- Dalson Cabinet Key
-				},
+				provider = { "o", 175924 },	-- Locked Cabinet
+				-- the key must be a quest starter: as an item provider ATT doesn't show it's needed for the quest
+				qs = 12739,	-- Dalson Cabinet Key (QS!)
 				coord = { 47.4, 49.7, MAP.WESTERN_PLAGUELANDS },
 				lvl = 52,
 				groups = {
