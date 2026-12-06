@@ -482,6 +482,13 @@ local classesByKey = setmetatable({}, {
 		rawset(t, key, value);
 	end,
 });
+-- Returns the constructor for an already defined class with the given name and key, if there is one
+-- (e.g. a class which an extension addon may have defined before ATT needs it)
+app.GetClassConstructor = function(className, classKey)
+	if classDefinitions[className] then
+		return rawget(classesByKey, classKey);
+	end
+end
 local ClassPriorityLookup = {
 "mapID",
 "explorationID",

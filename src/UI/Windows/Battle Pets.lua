@@ -30,20 +30,28 @@ local BattlePetTypeNameByID = setmetatable({}, {
 });
 local BattlePetTypeIconByID = setmetatable({}, {
 	__index = function(t, id)
-		local suffix = PET_TYPE_SUFFIX and PET_TYPE_SUFFIX[id];
-		local icon = suffix and app.asset("Icon_PetFamily_" .. suffix);
+		local icon = app.asset("Icon_PetFamily_" .. PET_TYPE_SUFFIX[id]);
 		t[id] = icon;
 		return icon;
 	end,
 });
-local CreatePetType = app.CreateClass("PetType", "petTypeID", {
-	["name"] = function(t)
-		return BattlePetTypeNameByID[t.petTypeID];
-	end,
-	["icon"] = function(t)
-		return BattlePetTypeIconByID[t.petTypeID];
-	end,
-});
+-- The old ATT-Window-Battle-Pets extension defines this same class when it loads (after ATT),
+-- so only define it once the window is built, and reuse the extension's class if it exists.
+local CreatePetType;
+local function GetPetTypeConstructor()
+	if not CreatePetType then
+		CreatePetType = app.GetClassConstructor("PetType", "petTypeID")
+			or app.CreateClass("PetType", "petTypeID", {
+				["name"] = function(t)
+					return BattlePetTypeNameByID[t.petTypeID];
+				end,
+				["icon"] = function(t)
+					return BattlePetTypeIconByID[t.petTypeID];
+				end,
+			});
+	end
+	return CreatePetType;
+end
 local function MergeClone(g, o)
 	local clone = app.CloneClassInstance(o);
 	local u = GetRelativeValue(o, "u");
@@ -82,6 +90,7 @@ end
 local function BuildBattlePets(data)
 	local g = data.g;
 	local petTypes = {};
+	local CreatePetType = GetPetTypeConstructor();
 	for _,petTypeID in ipairs(PetTypeOrder) do
 		local petType = CreatePetType(petTypeID, { g = {} });
 		petTypes[petTypeID] = petType;

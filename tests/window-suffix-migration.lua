@@ -308,10 +308,53 @@ check("profile layouts move to Battle Pets", petProfiles.Profiles.Default.Window
 capturedSuffix, capturedDefinition = nil, nil
 runtimeApp.L = {}
 runtimeApp.asset = function(path) return path end
-runtimeApp.CreateClass = function() return function() end end
+-- The old extension defines its own "PetType" class when it loads (after ATT), so the built-in window
+-- must not define a class while its file loads; it does so when the window is built.
+runtimeApp.CreateClass = function(_, className) error("Battle Pets window must not define a class at load: " .. tostring(className)) end
 assert(loadfile(root .. "/src/UI/Windows/Battle Pets.lua"))("AllTheThings", runtimeApp)
 check("Battle Pets window uses its built-in suffix", capturedSuffix == "Battle Pets")
 check("extension slash commands remain available", contains(capturedDefinition.Commands, "attbattlepets") and contains(capturedDefinition.Commands, "attpets"))
+--- Build the Battle Pets list once with the given class lookups and report which PetType constructor was used.
+---@param existing function? # Constructor returned by GetClassConstructor (the extension's class), if any.
+---@return string? used # "existing" or "defined"; nil if no pet family was created.
+---@return integer defines # Number of CreateClass calls made while building.
+local function buildBattlePets(existing)
+	local used, defines
+	defines = 0
+	local makeConstructor = function(label)
+		return function(id, t) used = label; t.petTypeID = id; return t end
+	end
+	local definition
+	local petApp = {
+		L = {},
+		asset = function(path) return path end,
+		CreateWindow = function(_, _, def) definition = def end,
+		GetClassConstructor = function(_, className, classKey)
+			if className == "PetType" and classKey == "petTypeID" and existing then return makeConstructor("existing") end
+		end,
+		CreateClass = function()
+			defines = defines + 1
+			return makeConstructor("defined")
+		end,
+		CreateRawText = function(name, t) t.name = name; return t end,
+		SearchForFieldContainer = function() return {} end,
+	}
+	-- the window file calls app.GetClassConstructor/app.CreateClass with '.', not ':'
+	local getter, creator = petApp.GetClassConstructor, petApp.CreateClass
+	petApp.GetClassConstructor = function(...) return getter(nil, ...) end
+	petApp.CreateClass = function(...) return creator(nil, ...) end
+	_G.tinsert = _G.tinsert or table.insert -- WoW global
+	assert(loadfile(root .. "/src/UI/Windows/Battle Pets.lua"))("AllTheThings", petApp)
+	local window = { SetData = function(self, data) self.data = data end }
+	definition.OnInit(window)
+	window.data.OnUpdate(window.data)
+	check("each pet family gets a header", #window.data.g == 10)
+	return used, defines
+end
+local usedExisting, definesWithExtension = buildBattlePets(true)
+check("the extension's PetType class is reused", usedExisting == "existing" and definesWithExtension == 0)
+local usedDefined, definesWithoutExtension = buildBattlePets(nil)
+check("ATT defines PetType itself without the extension", usedDefined == "defined" and definesWithoutExtension == 1)
 check("Windows.xml loads the Battle Pets window", windowsXml:find('<Script file="Battle Pets.lua"/>', 1, true) ~= nil)
 check("an installed extension doesn't replace the built-in window", windowDefinitions:find('["ATT-Window-Battle-Pets"] = "Battle Pets"', 1, true) ~= nil)
 
