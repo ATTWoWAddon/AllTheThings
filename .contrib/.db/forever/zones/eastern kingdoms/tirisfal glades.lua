@@ -1515,7 +1515,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				sourceQuest = 96896,	-- A Righteous Cause
 				qg = 267008,	-- Leonid Barthalomew the Revered <The Argent Dawn>
 				coord = { 22.0, 44.8, MAP.TIRISFAL_GLADES },
-				races = { ORC, UNDEAD },
+				races = HORDE_ONLY,
 				lvl = 10,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				qi = 282065,	-- Sealed Letter (QI!)
