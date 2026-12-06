@@ -344,13 +344,13 @@ namespace Classic_Item_Detector
 				}
 			}
 			Console.WriteLine("Done parsing the raw data.");
-			File.WriteAllText("RAW_classicItemDB.json", ToolJson.Data.Serialize(rawClassicData));
+			ToolJson.WriteRecordsById("RAW_classicItemDB.json", rawClassicData);
 			Console.WriteLine("Done exporting the raw data.");
 
 			// Convert the data into a more meaningful format structure.
 			var keys = rawClassicData.Keys.ToList();
 			keys.Sort();
-			File.WriteAllText("classicItemIDs.json", ToolJson.Data.Serialize(keys));
+			File.WriteAllText("classicItemIDs.json", ToolJson.Data.Serialize(keys) + "\n");
 			Console.WriteLine("Done exporting the data.");
 			var itemData = new Dictionary<int, Dictionary<string, object>>();
 			foreach (var itemID in keys)
@@ -545,7 +545,7 @@ namespace Classic_Item_Detector
 					if (retailData.TryGetValue("spellID", out r)) data["spellID"] = r;
 				}
 			}
-			File.WriteAllText("classicItemDB.json", ToolJson.Data.Serialize(new Dictionary<string, object> { { "items", itemData.Values.ToList() } }));
+			ToolJson.WriteRecordArray("classicItemDB.json", "items", itemData.Values);
 		}
 	}
 }

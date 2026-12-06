@@ -558,6 +558,26 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
+# JSON data exports and snapshots
+[/.contrib/{.db/standard/00 - Item DB/{itemDB,questDB}.json,Harvesters/{RAW_classicItemDB,classicItemDB,classicItemIDs}.json}]
+charset = utf-8
+end_of_line = lf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# SDK-generated deployment metadata
+[/.contrib/.tools/{*.deps.json,*.runtimeconfig.json}]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+tab_width = 2
+trim_trailing_whitespace = true
+insert_final_newline = false
+
 # Canonical ObjectDB manifest
 [/.contrib/.db/shared/objects/ObjectDB/manifest.json]
 charset = utf-8

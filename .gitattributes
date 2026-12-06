@@ -242,3 +242,12 @@ MiniJSON.cs text eol=crlf
 # Normalize Parser input configuration files to LF.
 /.contrib/.db/*.config text eol=lf
 /.contrib/.db/**/*.config text eol=lf
+
+# JSON exports and SDK deployment metadata
+"/.contrib/.db/standard/00 - Item DB/itemDB.json" text eol=lf
+"/.contrib/.db/standard/00 - Item DB/questDB.json" text eol=lf
+/.contrib/Harvesters/RAW_classicItemDB.json text eol=lf
+/.contrib/Harvesters/classicItemDB.json text eol=lf
+/.contrib/Harvesters/classicItemIDs.json text eol=lf
+/.contrib/.tools/*.deps.json text eol=lf
+/.contrib/.tools/*.runtimeconfig.json text eol=lf

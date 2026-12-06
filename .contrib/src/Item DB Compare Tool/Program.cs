@@ -158,7 +158,7 @@ namespace ATT
 
 			// save the cumulative set of things
 			List<Dictionary<string, object>> fullObjs = ConvertDBtoList(source, objectKey);
-			File.WriteAllText(dbFilter + FullSuffix + DBSuffix, ToolJson.Data.Serialize(new Dictionary<string, object>() { { compareType, fullObjs } }));
+			ToolJson.WriteRecordArray(dbFilter + FullSuffix + DBSuffix, compareType, fullObjs);
 
 			// report all the per-ID/per-DB differences
 			Console.WriteLine();
