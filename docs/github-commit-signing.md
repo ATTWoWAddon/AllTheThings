@@ -47,7 +47,7 @@ For SSH, choose exactly one key source: new local key, existing local key, or ex
 
 **Recommendation — Use separate SSH key pairs (linked public and private keys) for authentication/login and commit signing.** Separate keys let you revoke and rotate each independently and manage permissions and intended uses separately. This is a recommendation, not a GitHub requirement. The examples use `id_ed25519_github` for authentication and `id_ed25519_signing` for signing; apply the same separation when choosing existing keys or manager-held keys. GitHub also allows the same public key for both purposes, but register it separately as an **Authentication key** and a **Signing key** ([GitHub key registration](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)).
 
-The SSH setup below uses Ed25519 as a compatibility example. If you are avoiding standalone Ed25519 and ECDSA P-256 while planning migration, the [SSH key reference](#ssh-key-types-and-sizes) includes an RSA 4096 example and ECDSA P-384 parameters for compatible tools. Both are interim classical options for signing.
+For a new [1Password signing key](#path-a-manager--use-1password), this guide recommends RSA-4096 and a separate RSA-4096 key for authentication. The local-file setup uses Ed25519 as a compatibility example. If you are avoiding standalone Ed25519 and ECDSA P-256 while planning migration, the [SSH key reference](#ssh-key-types-and-sizes) includes an RSA 4096 example and ECDSA P-384 parameters for compatible tools. Both are interim classical options for signing.
 
 ### Step A1 — Check tools and commit identity
 
@@ -147,10 +147,16 @@ Sources: [Git user.signingKey](https://git-scm.com/docs/git-config#Documentation
 
 ### Path A-manager — Use 1Password
 
-This integration signs with supported SSH keys; it does not manage OpenPGP private keys. Its supported integration is required for this path.
+1Password signs Git commits with SSH keys. You may keep using a suitable existing signing item. For a new setup, generate two independent RSA-4096 key pairs if you use 1Password for both roles. Follow the [login guide](github-ssh-login.md#route-c--1password) for the authentication item and the steps below for the signing item. RSA 4096 is an interim classical choice.
 
-1. Open and unlock the desktop app. Select an existing supported Ed25519 or RSA SSH Key item, or create a supported SSH Key item. For the Ed25519 compatibility example, use **New Item → SSH Key → Add Private Key → Generate a New Key → choose Ed25519 → Generate → Save**. Keep the private key in the manager. Generation options and official import support are documented separately in the [SSH key reference](#ssh-key-types-and-sizes); no import was tested for this guide.
-2. Copy the item's **public key** and record its fingerprint. If it is already a **Signing key** on the intended account, confirm that fingerprint and skip uploading it again. Otherwise, open **GitHub Settings → SSH and GPG keys → New SSH key**, select **Signing key**, and register the public key with a useful title. New RSA uploads must be at least 3072 bits, even if 1Password can store a smaller key. Keep the public key for local verification; no private-key export is needed.
+1. Unlock the desktop app and select your existing signing item or create a new SSH Key item titled **GitHub signing**. In the app, choose **Add Private Key → Generate a New Key**. If the app offers **RSA 4096**, select it, generate the key and save the item. If it does not show the size, use the [1Password CLI](https://www.1password.dev/cli/ssh-keys#generate-an-ssh-key) to create the item instead.
+
+   ```sh
+   op item create --category ssh --title "GitHub signing" --ssh-generate-key "RSA,4096"
+   ```
+
+   Use only one generation method. Keep the private key in 1Password.
+2. Copy the signing item's **public key** and record its fingerprint. For the two-key setup, confirm that it differs from the authentication item's fingerprint. If it is already a **Signing key** on the intended account, confirm that fingerprint and skip uploading it again. Otherwise, open **GitHub Settings → SSH and GPG keys → New SSH key**, select **Signing key**, and register the public key with a useful title. New RSA uploads must be at least 3072 bits, even if 1Password can store a smaller key. Keep the public key for local verification; no private-key export is needed.
 3. Enable the supported 1Password SSH integration. Open the selected SSH Key item → **Configure Commit Signing** → **Copy Snippet**. Apply its signer, format, and key selection to the intended repository. Keep the `op-ssh-sign` integration and manager-held key selection. The snippet's `commit.gpgsign=true` is an optional automatic-signing default; the explicit `-S` command below does not require it.
 
 **Expected result:** Git invokes the 1Password signer for the registered key. Continue with [SSH completion](#ssh-completion--sign-and-verify), approving the signing request through 1Password when prompted. Global automatic editing is covered under [optional defaults](#optional-c2--automatic-signing-and-global-defaults).
@@ -210,16 +216,16 @@ Source: [GitHub verification](https://docs.github.com/en/authentication/managing
 
 | Key type | Guidance for commit signing |
 | --- | --- |
-| Ed25519 | Supported classical option used in the setup examples. |
-| RSA | Classical alternative. The RSA example uses 4096 bits. |
+| Ed25519 | Supported classical option used in the local-file examples. |
+| RSA | Use 4096 bits for new signing keys generated in 1Password. |
 | ECDSA | P-384 is a classical alternative for local keys with compatible tools. 1Password does not support ECDSA SSH keys. |
 | ~~DSA~~ (`ssh-dss`) | DSA SSH keys are unsupported by GitHub; do not generate them for SSH use. |
 
 Sources: [GitHub SSH key guidance](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent), [supported RSA/ECDSA keys](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/).
 
-**1Password generation (checked 11 November 2026):** 1Password CLI documents Ed25519 or RSA **2048-, 3072-, or 4096-bit** SSH keys; desktop generation menus may differ. RSA 4096 is an option if you need a manager-held key and are avoiding standalone Ed25519. [Official key-generation options](https://www.1password.dev/cli/ssh-keys#generate-an-ssh-key).
+For [1Password generation](https://www.1password.dev/cli/ssh-keys#generate-an-ssh-key), specify RSA 4096 explicitly. A registered RSA-3072 signing key can stay in use if it meets your policy. Prioritize release-signing keys when planning Ed25519 rotation. Verify a new signed commit locally and on GitHub before retiring the previous signer.
 
-**1Password import (official documented support; not tested for this guide):** The [official key-import guidance](https://www.1password.dev/ssh/manage-keys#key-import-errors) lists Ed25519 or RSA **2048-, 3072-, or 4096-bit** keys as supported; other RSA lengths, DSA, and ECDSA are unsupported. RSA imports also require a public exponent of at least 65537. This import scope comes from the import documentation, not from the generation options; it does not establish GitHub upload eligibility.
+For an existing key, check [1Password’s SSH key import requirements](https://www.1password.dev/ssh/manage-keys#key-import-errors). RSA-3072 and RSA-4096 imports require a public exponent of at least 65537. Its import rules and GitHub’s upload rules apply separately. No import was tested for this guide.
 
 SHA-2 (Secure Hash Algorithm 2) is a family of hash functions; SHA-1 (Secure Hash Algorithm 1) is an older hash function.
 
@@ -239,17 +245,7 @@ Use this instead of the Ed25519 generation command. Replace `id_ed25519_signing`
 
 #### Choosing an SSH key size
 
-This guide targets at least 128 bits of classical security for new keys. Follow any stricter organization policy. The table gives estimates published before the December 2026 disclosures. The 256 in P-256 describes a curve parameter. The historical estimate for both P-256 and Ed25519 was about 128 bits of classical security. The disclosures do not quantify any change to those estimates. See the [PQC appendix](#appendix--post-quantum-cryptography-pqc).
-
-| SSH key type | Size or curve choice | Historical classical strength estimate |
-| --- | --- | --- |
-| RSA | At least 3072 bits for a new key; the example above uses 4096. | 3072 bits provides about 128 bits of security; 4096 adds margin. |
-| ECDSA | P-256, P-384, or P-521; with `-t ecdsa`, select `-b 256`, `-b 384`, or `-b 521`, respectively. | About 128, 192, or 256 bits, respectively. |
-| Ed25519 | Fixed parameters; there is no larger Ed25519 key-size option. | About 128 bits. |
-
-Strength estimates: [NIST SP 800-57 Part 1 Rev. 5, §5.6 and Table 2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf), [FIPS 186-5, §7.1 for Ed25519](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5.pdf).
-
-OpenSSH accepts only the three listed ECDSA sizes and ignores `-b` for Ed25519. Keep the dedicated filenames and subsequent path substitutions in your selected generation route. [OpenSSH size options](https://man.openbsd.org/ssh-keygen.1#b).
+Compare the [SSH public key, authentication signature, and Git SSHSIG sizes](github-ssh-login.md#ssh-public-key-and-signature-sizes) for RSA-3072, RSA-4096, ECDSA P-256/P-384/P-521, and Ed25519. The table includes historical classical strength estimates. For the December disclosures and the limits of those estimates, see the [PQC appendix](#appendix--post-quantum-cryptography-pqc).
 
 ## Route B — GPG signing
 
@@ -576,7 +572,7 @@ The [2 December NSA advisory](https://www.nsa.gov/Press-Room/Press-Releases-Stat
 
 **SSH transport.** A key-encapsulation mechanism such as ML-KEM establishes a shared secret. GitHub announced [`sntrup761x25519-sha512` in September 2025](https://github.blog/engineering/platform-security/post-quantum-security-for-ssh-access-on-github/) and [scheduled `mlkem768x25519-sha256` for 14 October 2026](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/) on github.com and non-US data-residency endpoints. Check the negotiated key exchange in the SSH client's verbose output and keep host-key verification enabled. Even with hybrid key exchange, host and user authentication and Git commit signatures can still use classical keys.
 
-**Signature support.** [OpenSSH 10.6](https://www.openssh.org/txt/release-10.6) supports `ssh-mldsa44-ed25519`, a hybrid signature combining ML-DSA with Ed25519. An ordinary `ssh-ed25519` key has no ML-DSA component. Use a patched client. [OpenSSH 10.6p2](https://www.openssh.org/txt/release-10.6p2) added support for its use in CA signatures. [GitHub's SSH signing documentation](https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification#ssh-commit-signature-verification) does not confirm acceptance of this hybrid key for commit verification.
+**Signature support.** [OpenSSH 10.6](https://www.openssh.org/txt/release-10.6) supports `ssh-mldsa44-ed25519`, a hybrid signature combining ML-DSA with Ed25519. An ordinary `ssh-ed25519` key has no ML-DSA component. Use a patched client. [OpenSSH 10.6p2](https://www.openssh.org/txt/release-10.6p2) added support for its use in CA signatures. [1Password’s 4 December update](https://1password.com/blog/what-nsas-post-quantum-guidance-means-for-1password-customers) targets Q1 2027 for hybrid SSH signatures. On the same day, [GitHub’s Git Systems team](https://github.com/orgs/community/discussions/214623#discussioncomment-20144230) said it was working toward support for SSH authentication and Git signing without announcing a rollout date. Confirm both products support your signing workflow before switching.
 
 **Migration.** Review release-signing keys first. When a supported PQ or hybrid signing key is available, register it and sign a test commit. Verify the test commit locally and on GitHub. Check recovery and keep the public verification material for older releases before retiring the old signer.
 
