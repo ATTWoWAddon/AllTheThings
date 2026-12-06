@@ -2615,9 +2615,10 @@ i(287092, 1321944);	-- Winterrrgl's Pine-Powered Candy Cane Contraption
 ------------------
 -- PATCH 12.2.0 --
 ------------------
+i(277523, 1302222);	-- Azerite-Infused Drake
+i(221852, 447466);	-- Pinky the Mole
 --- UNSORTED ---
 i(0, 1329673);	-- Azerite Comet
-i(277523, 1302222);	-- Azerite-Infused Drake
 i(289794, 1329679);	-- Crystalwing Screecher
 i(291497, 1332375);	-- Fractalite Flyer
 i(284388, 1316061);	-- Fragment of Midnight
@@ -2627,7 +2628,6 @@ i(291991, 346718);	-- Gold Wilderling
 i(277522, 1302226);	-- Kyanaxx
 i(0, 1299651);	-- Luminar Nightsaber
 i(284387, 1316059);	-- Midnight Singularity
-i(221852, 447466);	-- Pinky the Mole
 i(286143, 1319277);	-- Preystalker's Agony
 i(286105, 1319118);	-- Preystalker's Ire
 i(286142, 1319276);	-- Preystalker's Rage

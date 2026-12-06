@@ -562,7 +562,6 @@ root(ROOTS.NeverImplemented, n(DECOR, {
 			rawdecor(15760),	-- [DNT] [AUTOGEN] 12XP_Generic_ElementalFloatingRocks01.m2
 			rawdecor(15763),	-- [DNT] [AUTOGEN] 12XP_Prey_Special_Map01.m2
 			rawdecor(15770),	-- [DNT] [AUTOGEN] 12VE_VoidElf_Special_SingularityAnchor01_Base01.m2
-			rawdecor(15771),	-- [DNT] [AUTOGEN] 12VE_VoidElf_Special_SingularityAnchor01_Bomb01.m2
 			rawdecor(15893),	-- [DNT] [AUTOGEN] 12VE_VoidElf_Storage_Crate04.m2
 			rawdecor(15896),	-- [DNT] [AUTOGEN] 12VE_VoidElf_Structure_Tent02.m2
 			rawdecor(15339),	-- DO NOT USE - new asset coming - Well-Lit Incontinental Couch

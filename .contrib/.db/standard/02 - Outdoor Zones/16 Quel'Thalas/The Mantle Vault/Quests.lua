@@ -67,6 +67,38 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 						i(286068),	-- Mantle Vault Warglaive
 					},
 				}),
+				q(95725, {	-- Secure the Area!
+					sourceQuest = 95724,	-- Shadow Strings
+					qg = 262411,	-- High Speaker Brinthe
+					coord = { 52.7, 80.9, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					groups = { i(291354) },	-- Earthen Defense Artillery (DECOR!)
+				}),
+				q(95777, {	-- These Are Earthen Resources
+					sourceQuest = 95724,	-- Shadow Strings
+					qg = 262411,	-- High Speaker Brinthe
+					coord = { 52.7, 80.9, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					qi = 275758,	-- Earthen Demo-Charge (PQI!)
+					groups = {
+						i(286172),	-- Bindings of Buried Memories
+						i(286170),	-- Bracers of the Lost Edict
+						i(286171),	-- Coredweller's Bands
+						i(286169),	-- Unearthed Sentinel's Wristguards
+					},
+				}),
+				------ Stay awhile and listen ------
+				--hqt(??, {	-- Stay awhile and listen: Alleria and Turalyon
+				--	name = "Stay awhile and listen: Alleria and Turalyon",
+				--	description = "Dialogue becomes available after accepting 'These Are Earthen Resources' (95777).",
+				--	sourceQuest = 95724,	-- Shadow Strings
+				--	qg = 262498,	-- High Exarch Turalyon
+				--	coord = { 53.2, 82.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				--}),
+				--
+				q(98130, {	-- Blood from the Soul
+					sourceQuest = 95724,	-- Shadow Strings
+					qg = 262415,	-- Orweyna
+					coord = { 52.9, 81.0, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
 			}),
 			--header(HEADERS.AchCriteria, 62397.02, { }),	-- Search for the Thraegar
 			--header(HEADERS.AchCriteria, 62397.03, { }),	-- Why We Fight
@@ -74,11 +106,23 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 			--header(HEADERS.AchCriteria, 62397.05, { }),	-- Dawn of the Worldsoul
 		}),
 		header(HEADERS.Achievement, 62515, {	-- Sojourner of the Mantle Vault
-			--header(HEADERS.AchCriteria, 62515.01, { }),	-- Explosive Expectations
+			header(HEADERS.AchCriteria, 62515.01, {	-- Explosive Expectations
+				q(95837, {	-- Pure Abundance
+					sourceQuest = 98130,	-- Blood from the Soul
+					qg = 262859,	-- Daonan Hael
+					coord = { 51.6, 80.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+			}),
 			--header(HEADERS.AchCriteria, 62515.02, { }),	-- A Brother from Another Mother
 			--header(HEADERS.AchCriteria, 62515.03, { }),	-- Core Memories
 			--header(HEADERS.AchCriteria, 62515.04, { }),	-- An Orderly Nature
-			--header(HEADERS.AchCriteria, 62515.05, { }),	-- The Flame Which Keeps Us Going
+			header(HEADERS.AchCriteria, 62515.05, {	-- The Flame Which Keeps Us Going
+				q(96234, {	-- Fading Light
+					sourceQuest = 98130,	-- Blood from the Soul
+					qg = 264116,	-- Lamplighter Pauldrons
+					coord = { 84.1, 18.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+			}),
 			--header(HEADERS.AchCriteria, 62515.06, { }),	-- The Earthwound
 			header(HEADERS.AchCriteria, 62515.07, {	-- Null and Void
 				q(95474, {	-- Fuel for the Void

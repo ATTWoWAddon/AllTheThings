@@ -32,5 +32,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				{ 44.6, 22.1, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 			},
 		}),
+		i(277184, {	-- Worldsoul Spirit (PET!)
+			crs = { 268529 },	-- Worldblood Breath
+			coords = {
+				{ 44.0, 72.3, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			},
+		}),
 	}),
 });

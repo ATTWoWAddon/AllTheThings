@@ -2,7 +2,15 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
---maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
---	n(VENDORS, {
---	}),
---});
+maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
+	n(VENDORS, {
+		n(279927, {	-- Barnadaz <Decor Specialist>
+			sourceQuest = 95777,	-- These Are Earthen Resources
+			coord = { 52.1, 83.2, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			groups = {
+				i(291354, { cost = { { "c", VOIDLIGHT_MARL, 150 } } }),	-- Earthen Defense Artillery (DECOR!)
+				i(264511, { cost = { { "c", VOIDLIGHT_MARL, 150 } } }),	-- Singularity Core (DECOR!)
+			},
+		}),
+	}),
+});

@@ -886,9 +886,6 @@ root(ROOTS.NeverImplemented, filter(MOUNTS, {
 			i(223500, {	-- [PH] MoleMount (Gray Skin, Purple Saddle, Teeth Tusks, Nose Base) (MOUNT!)
 				displayID = 119684,
 			}),
-			i(221852, {	-- [PH] MoleMount (Pink Skin, Blue Saddle, Teeth Rodent, Nose Large Pointed) (MOUNT!)
-				displayID = 119287,
-			}),
 			i(223503, {	-- [PH] MoleMountBasic (Blue Skin, Purple Saddle, Teeth Tusks, Nose Base) (MOUNT!)
 				displayID = 119688,
 			}),

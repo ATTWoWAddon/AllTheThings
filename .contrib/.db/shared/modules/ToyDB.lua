@@ -1684,13 +1684,13 @@ i(286660);	-- Throw Bow
 -- PATCH 12.2.0 --
 ------------------
 i(286718);	-- Peculiar Pocket Portal
+i(288332);	-- Resonant Azerite Matrix
 --- UNSORTED ---
 i(288349);	-- Anguished Victory
 i(289563);	-- Astalor's Personal Crystal
 i(288298);	-- Azerite Embracer
 i(288359);	-- Delver's Harrowing Portal
 i(289218);	-- Hacked Titan Scanner
-i(288332);	-- Resonant Azerite Matrix
 i(286763);	-- Reusable Azerite Geode
 i(291979);	-- Rocky's Secret Handshake
 i(286474);	-- Shan Hai Hearthstone

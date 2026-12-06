@@ -256,6 +256,7 @@ L.AZERITE_ESSENCES_CHECKBOX_TOOLTIP = "Activer cette option pour suivre les esse
 L.BACKGROUND_TOOLTIP = "Définit la couleur d’arrière-plan de toutes les fenêtres d’ATT."
 L.BATTLE_PETS_CHECKBOX = "Mascottes de combat"
 L.BATTLE_PETS_CHECKBOX_TOOLTIP = "Activer cette option pour suivre les mascottes de combat et les compagnons. Ils peuvent être trouvés dans le monde ouvert ou par l’intermédiaire des boss dans divers donjons et raids, ainsi que par l’intermédiaire des vendeurs et de la réputation."
+L.BATTLE_PETS_TOOLTIP = "Cette liste affiche tous les familiers de combat que vous pouvez collectionner, classés par type."
 L.BEHAVIOR_LABEL = "Comportement de la liste"
 L.BEST_BONUS_ROLL_CHANCE = "Meilleure chance de jet de bonus"
 L.BEST_PERSONAL_LOOT_CHANCE = "Meilleure chance de butin personnel"
