@@ -1674,10 +1674,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 					objective(1),	-- 0/1 Learn: Journeyman Riding
 				},
 			}),
-			q(94792, {	-- Taming the Beast
+			q(94792, {	-- Taming the Beast (1/3)
 				qg = 251507,	-- Josephine Carson <Hunter Trainer>
 				coord = { 41.14, 66.32, MAP.ELWYNN_FOREST },
-				races = ALLIANCE_ONLY,
+				races = { HUMAN },
 				classes = { HUNTER },
 				lvl = 10,
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1688,11 +1688,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 					}),
 				},
 			}),
-			q(94863, {	-- Taming the Beast
-				sourceQuest = 94792,	-- Taming the Beast
+			q(94863, {	-- Taming the Beast (2/3)
+				sourceQuest = 94792,	-- Taming the Beast (1/3)
 				qg = 251507,	-- Josephine Carson <Hunter Trainer>
 				coord = { 41.14, 66.32, MAP.ELWYNN_FOREST },
-				races = ALLIANCE_ONLY,
+				races = { HUMAN },
 				classes = { HUNTER },
 				lvl = 10,
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1703,11 +1703,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 					}),
 				},
 			}),
-			q(94864, {	-- Taming the Beast
-				sourceQuest = 94863,	-- Taming the Beast
+			q(94864, {	-- Taming the Beast (3/3)
+				sourceQuest = 94863,	-- Taming the Beast (2/3)
 				qg = 251507,	-- Josephine Carson <Hunter Trainer>
 				coord = { 41.14, 66.32, MAP.ELWYNN_FOREST },
-				races = ALLIANCE_ONLY,
+				races = { HUMAN },
 				classes = { HUNTER },
 				lvl = 10,
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1762,10 +1762,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				lvl = 4,
 			}),
 			q(94793, {	-- Training the Beast
-				sourceQuest = 94864,	-- Taming the Beast
+				sourceQuest = 94864,	-- Taming the Beast (3/3)
 				qg = 251507,	-- Josephine Carson <Hunter Trainer>
 				coord = { 41.14, 66.32, MAP.ELWYNN_FOREST },
-				races = ALLIANCE_ONLY,
+				races = { HUMAN },
 				classes = { HUNTER },
 				lvl = 10,
 				timeline = { TIMELINE.ADDED_1_60_1 },
