@@ -469,6 +469,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							qg = 261308,	-- Li Li Stormstout
 							coord = { 55.3, 43.8, VALDRAKKEN },
 							isRepeatable = true,
+							qi = 289332,	-- The Silver Hand (QI!)
 						}),
 						q(95443, {	-- Lorewalking: Tyr's Fall
 							sourceQuest = 95442,	-- Lorewalking: The Silver Hand

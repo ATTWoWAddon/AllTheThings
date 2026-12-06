@@ -2329,7 +2329,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 					},
 				}),
 				ach(40985, { maps = { TANARIS } }),	-- I Have That One!
-				ach(40986, { maps = { TANARIS } }),	-- Mount Master
+				ach(40986, {	-- Mount Master
+					maps = { TANARIS },
+					cr = 224220,	-- Abigail Cyrildotr
+				}),
 				ach(40992, { maps = { TANARIS } }),	-- Peanut Gallery
 				ach(40989, {	-- Pet Mischief
 					provider = { "i", 224157 },	-- Pet Mirror
@@ -3291,7 +3294,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 								o(456041, {	-- Folded Paper
 									description = "Next to the outhouse behind the Fashion Show platform.",
 									coord = { 63.6, 47.8, TANARIS },
-									groups = { i(226236) },	-- Green Hills of Stranglethorn - Page 21 (QI!)
+									qi = 226236,	-- Green Hills of Stranglethorn - Page 21 (QI!)
 								}),
 								i(226232, {	-- Green Hills of Stranglethorn - Page 6 (QI!)
 									description = "Drops from any of the Anniversary World Bosses.",

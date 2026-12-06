@@ -258,7 +258,11 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 					},
 				}),
 				filter(MISC, {
-					i(271156),	-- Stolen Artifact
+					o_repeated({	-- Stolen Artifact
+						o(644835),	-- Stolen Artifact
+						o(674213),	-- Stolen Artifact
+						i(271156),	-- Stolen Artifact
+					}),
 				}),
 			}),
 			n(REWARDS, {

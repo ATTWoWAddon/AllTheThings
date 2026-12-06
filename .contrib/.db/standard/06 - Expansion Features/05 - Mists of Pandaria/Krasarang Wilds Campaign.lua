@@ -404,6 +404,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						sourceQuests = { 32416 },	-- Jaina's Resolution
 						qg = 68687,	-- Vereesa Windrunner
 						coord = { 34.5, 48.7, 501 },
+						qi = 93159,	-- Enchanted Sleeping Dust (QI!)
 						groups = {
 							objective(1, {	-- 0/5 Sunreaver Dragonhawk subdued
 								provider = { "i", 93159 },	-- Enchanted Sleeping Dust (QI!)
