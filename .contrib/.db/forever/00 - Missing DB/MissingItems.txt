@@ -3343,7 +3343,6 @@ i(19198),	-- 3400 Test 2h Axe 63 blue
 i(19199),	-- 3500 Test 2h Axe 63 blue
 i(19200),	-- 3600 Test 2h Axe 63 blue
 i(19201),	-- 3700 Test 2h Axe 63 blue
-i(19203),	-- Plans: Girdle of the Dawn
 i(19206),	-- Plans: Dark Iron Helm
 i(19207),	-- Plans: Dark Iron Gauntlets
 i(19208),	-- Plans: Black Amnesty
@@ -3353,7 +3352,6 @@ i(19211),	-- Plans: Blackguard
 i(19212),	-- Plans: Nightfall
 i(19213),	-- Silverwing Talisman of Merit
 i(19214),	-- Monster - Staff, Wooden Handle Spiral Head Dark
-i(19216),	-- Pattern: Argent Boots
 i(19219),	-- Pattern: Flarecore Robe
 i(19220),	-- Pattern: Flarecore Leggings
 i(19226),	-- Fast Test Fist
@@ -3396,9 +3394,7 @@ i(19428),	-- 2900 Test sword 63 blue
 i(19431),	-- Styleen's Impeding Scarab
 i(19432),	-- Circle of Applied Force
 i(19434),	-- Band of Dark Dominion
-i(19442),	-- Formula: Powerful Anti-Venom
 i(19444),	-- Formula: Enchant Weapon - Strength
-i(19446),	-- Formula: Enchant Bracer - Mana Regeneration
 i(19448),	-- Formula: Enchant Weapon - Mighty Spirit
 i(19449),	-- Formula: Enchant Weapon - Mighty Intellect
 i(19455),	-- 3500 Test 2h Axe 70 purple

@@ -14712,6 +14712,10 @@ r(19082,{b=1,isLimited=1,itemID=15756,learnedAt=265,requireSkill=165,skillID=294
 n(11536,{coords={
 [1423]={{81.6,60}}},g={
 i(13724,{f=55,lvl=45,minReputation={529,3000},spellID=1226814}),
+r(23801,{b=1,itemID=19446,minReputation={529,9000},requireSkill=333}),
+r(23664,{b=1,itemID=19216,learnedAt=255,minReputation={529,9000},requireSkill=197,skillID=2948}),
+r(23632,{b=1,itemID=19203,learnedAt=265,minReputation={529,9000},requireSkill=164,skillID=2938}),
+r(23787,{b=1,itemID=19442,learnedAt=300,minReputation={529,9000},requireSkill=129,skillID=2942}),
 r(23705,{b=1,itemID=19328,learnedAt=265,minReputation={529,9000},requireSkill=165,skillID=2945}),
 r(17559,{b=1,itemID=13482,learnedAt=275,minReputation={529,9000},requireSkill=171,skillID=2937}),
 i(22014,{b=1,cost=1500000,minReputation={529,9000}}),
