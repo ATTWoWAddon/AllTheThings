@@ -2,7 +2,7 @@
 
 This guide helps you sign Git commits so others can verify the signing key and identity, and check that the commit content has not changed since signing. A valid signature does not establish that the code is safe or correct.
 
-**Quantum computing (QC) risk notice.** A sufficiently large, fault-tolerant quantum computer could break RSA, DSA, ECDSA, and Ed25519 signatures; this does not mean they are currently broken ([NIST analysis, draft](https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8547.ipd.pdf)). Hybrid post-quantum (PQ) key exchange does not make authentication or commit signing post-quantum. Keep platform-compatible keys until a supported migration is verified; see the [post-quantum cryptography (PQC) appendix](#appendix--post-quantum-cryptography-pqc).
+**Post-quantum cryptography (PQC) advisory · 7 December 2026.** Inventory standalone Ed25519 and ECDSA P-256 keys used for commit signing. Plan to replace high-impact keys first. Avoid new long-lived dependencies on either scheme where a supported alternative exists. The [5 December research statement](https://openai.com/index/joint-statement-recent-advances-cryptography/) disclosed mathematical weaknesses in some deployed cryptography without identifying the affected algorithms or giving revised security estimates. See the [PQC appendix](#appendix--post-quantum-cryptography-pqc) before choosing a new key or retiring an existing one.
 
 **Step-by-step draft · macOS and Windows 11 · Setup and SSH policy sources rechecked November 11, 2026**
 
@@ -47,7 +47,7 @@ For SSH, choose exactly one key source: new local key, existing local key, or ex
 
 **Recommendation — Use separate SSH key pairs (linked public and private keys) for authentication/login and commit signing.** Separate keys let you revoke and rotate each independently and manage permissions and intended uses separately. This is a recommendation, not a GitHub requirement. The examples use `id_ed25519_github` for authentication and `id_ed25519_signing` for signing; apply the same separation when choosing existing keys or manager-held keys. GitHub also allows the same public key for both purposes, but register it separately as an **Authentication key** and a **Signing key** ([GitHub key registration](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)).
 
-For a new SSH signing key, prefer Ed25519 with compatible tools; use RSA 4096 as the compatibility fallback. This guide recommends at least 128 bits of classical security for new keys. Suitable existing keys do not automatically need replacement. Key size and security strength describe different things: compare strength across algorithms, not raw bit counts. The [SSH key types and sizes reference](#ssh-key-types-and-sizes) explains other choices and the separate 1Password generation and documented import limits.
+The SSH setup below uses Ed25519 as a compatibility example. If you are avoiding standalone Ed25519 and ECDSA P-256 while planning migration, the [SSH key reference](#ssh-key-types-and-sizes) includes an RSA 4096 example and ECDSA P-384 parameters for compatible tools. Both are interim classical options for signing.
 
 ### Step A1 — Check tools and commit identity
 
@@ -88,7 +88,7 @@ mkdir -p "$HOME/.ssh"
 New-Item -ItemType Directory -Force "$HOME/.ssh" | Out-Null
 ```
 
-Then, in either shell:
+For the Ed25519 compatibility example, run the following in either shell. To use RSA 4096, start with the [alternative command and filename](#ssh-key-types-and-sizes).
 
 ```sh
 ssh-keygen -t ed25519 -C "YOUR_EMAIL_OR_LABEL" -f "$HOME/.ssh/id_ed25519_signing"
@@ -103,7 +103,7 @@ Sources: [key generation](https://docs.github.com/en/authentication/connecting-t
 
 ### Path A-existing — Reuse a local SSH key
 
-Confirm the private-file path, matching public file, fingerprint, user-only permissions, and passphrase availability. Keep the existing identity unchanged. If the key is not already registered for signing on the intended GitHub account, current upload rules require RSA keys to be at least 3072 bits. An existing RSA 2048 key registered only for authentication cannot be newly added for signing; prefer Ed25519, with RSA 4096 as the compatibility fallback. See the [SSH policy appendix](#appendix--github-ssh-key-policy-and-migration-dates). Substitute these real paths for `id_ed25519_signing` and its `.pub` counterpart in the following local-file steps. Continue with [local-file setup](#local-file-setup--register-and-configure).
+Confirm the private-file path, matching public file, fingerprint, user-only permissions, and passphrase availability. Keep the existing identity unchanged. If the key is not already registered for signing on the intended GitHub account, current upload rules require RSA keys to be at least 3072 bits. An existing RSA 2048 key registered only for authentication cannot be newly added for signing. Register a separate supported signing key. See the [SSH policy appendix](#appendix--github-ssh-key-policy-and-migration-dates). Substitute these real paths for `id_ed25519_signing` and its `.pub` counterpart in the following local-file steps. Continue with [local-file setup](#local-file-setup--register-and-configure).
 
 ### Local-file setup — Register and configure
 
@@ -149,7 +149,7 @@ Sources: [Git user.signingKey](https://git-scm.com/docs/git-config#Documentation
 
 This integration signs with supported SSH keys; it does not manage OpenPGP private keys. Its supported integration is required for this path.
 
-1. Open and unlock the desktop app. Select an existing supported Ed25519 or RSA SSH Key item, or create an Ed25519 item with **New Item → SSH Key → Add Private Key → Generate a New Key → choose Ed25519 → Generate → Save**. Keep the private key in the manager. Generation options and official import support are documented separately in the [SSH key reference](#ssh-key-types-and-sizes); no import was tested for this guide.
+1. Open and unlock the desktop app. Select an existing supported Ed25519 or RSA SSH Key item, or create a supported SSH Key item. For the Ed25519 compatibility example, use **New Item → SSH Key → Add Private Key → Generate a New Key → choose Ed25519 → Generate → Save**. Keep the private key in the manager. Generation options and official import support are documented separately in the [SSH key reference](#ssh-key-types-and-sizes); no import was tested for this guide.
 2. Copy the item's **public key** and record its fingerprint. If it is already a **Signing key** on the intended account, confirm that fingerprint and skip uploading it again. Otherwise, open **GitHub Settings → SSH and GPG keys → New SSH key**, select **Signing key**, and register the public key with a useful title. New RSA uploads must be at least 3072 bits, even if 1Password can store a smaller key. Keep the public key for local verification; no private-key export is needed.
 3. Enable the supported 1Password SSH integration. Open the selected SSH Key item → **Configure Commit Signing** → **Copy Snippet**. Apply its signer, format, and key selection to the intended repository. Keep the `op-ssh-sign` integration and manager-held key selection. The snippet's `commit.gpgsign=true` is an optional automatic-signing default; the explicit `-S` command below does not require it.
 
@@ -206,18 +206,18 @@ Source: [GitHub verification](https://docs.github.com/en/authentication/managing
 
 ### SSH key types and sizes
 
-**Checked 11 November 2026.**
+**Platform sources checked 11 November 2026. Selection guidance updated 7 December 2026.**
 
 | Key type | Guidance for commit signing |
 | --- | --- |
-| Ed25519 | Preferred for new keys with compatible tools. |
-| RSA | Compatibility fallback; use 4096 bits for a new key. |
-| ECDSA | Available for local-file use with compatible tools; unsupported by 1Password. |
+| Ed25519 | Supported classical option used in the setup examples. |
+| RSA | Classical alternative. The RSA example uses 4096 bits. |
+| ECDSA | P-384 is a classical alternative for local keys with compatible tools. 1Password does not support ECDSA SSH keys. |
 | ~~DSA~~ (`ssh-dss`) | DSA SSH keys are unsupported by GitHub; do not generate them for SSH use. |
 
 Sources: [GitHub SSH key guidance](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent), [supported RSA/ECDSA keys](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/).
 
-**1Password generation (checked 11 November 2026):** 1Password CLI documents Ed25519 or RSA **2048-, 3072-, or 4096-bit** SSH keys; desktop generation menus may differ. For new manager-held keys, prefer Ed25519; use RSA 4096 as the compatibility fallback. [Official key-generation options](https://www.1password.dev/cli/ssh-keys#generate-an-ssh-key).
+**1Password generation (checked 11 November 2026):** 1Password CLI documents Ed25519 or RSA **2048-, 3072-, or 4096-bit** SSH keys; desktop generation menus may differ. RSA 4096 is an option if you need a manager-held key and are avoiding standalone Ed25519. [Official key-generation options](https://www.1password.dev/cli/ssh-keys#generate-an-ssh-key).
 
 **1Password import (official documented support; not tested for this guide):** The [official key-import guidance](https://www.1password.dev/ssh/manage-keys#key-import-errors) lists Ed25519 or RSA **2048-, 3072-, or 4096-bit** keys as supported; other RSA lengths, DSA, and ECDSA are unsupported. RSA imports also require a public exponent of at least 65537. This import scope comes from the import documentation, not from the generation options; it does not establish GitHub upload eligibility.
 
@@ -239,11 +239,9 @@ Use this instead of the Ed25519 generation command. Replace `id_ed25519_signing`
 
 #### Choosing an SSH key size
 
-**For new keys, this guide recommends at least 128 bits of classical security.** Follow a stricter organization policy where applicable. This is the guide's recommendation, not a universal GitHub requirement or a claim that existing RSA 2048 keys are immediately unsafe. Existing-key and 1Password routes still reuse suitable keys without a generation step.
+This guide targets at least 128 bits of classical security for new keys. Follow any stricter organization policy. The table gives estimates published before the December 2026 disclosures. The 256 in P-256 describes a curve parameter. The historical estimate for both P-256 and Ed25519 was about 128 bits of classical security. The disclosures do not quantify any change to those estimates. See the [PQC appendix](#appendix--post-quantum-cryptography-pqc).
 
-Key size measures an algorithm's parameters; security strength estimates resistance to attacks. Compare strength across algorithms, not raw bit counts.
-
-| SSH key type | Size or curve choice | Approximate classical security |
+| SSH key type | Size or curve choice | Historical classical strength estimate |
 | --- | --- | --- |
 | RSA | At least 3072 bits for a new key; the example above uses 4096. | 3072 bits provides about 128 bits of security; 4096 adds margin. |
 | ECDSA | P-256, P-384, or P-521; with `-t ecdsa`, select `-b 256`, `-b 384`, or `-b 521`, respectively. | About 128, 192, or 256 bits, respectively. |
@@ -251,7 +249,7 @@ Key size measures an algorithm's parameters; security strength estimates resista
 
 Strength estimates: [NIST SP 800-57 Part 1 Rev. 5, §5.6 and Table 2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf), [FIPS 186-5, §7.1 for Ed25519](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5.pdf).
 
-RSA 4096 offers additional classical margin at the cost of larger keys and slower key operations. Choose ECDSA P-256 when its baseline strength meets your needs; choose P-384 or P-521 for a higher required strength and compatible tools. OpenSSH accepts only the three listed ECDSA sizes and ignores `-b` for Ed25519. Keep the dedicated filenames and subsequent path substitutions in your selected generation route. [OpenSSH size options](https://man.openbsd.org/ssh-keygen.1#b).
+OpenSSH accepts only the three listed ECDSA sizes and ignores `-b` for Ed25519. Keep the dedicated filenames and subsequent path substitutions in your selected generation route. [OpenSSH size options](https://man.openbsd.org/ssh-keygen.1#b).
 
 ## Route B — GPG signing
 
@@ -259,13 +257,13 @@ The `gpg` tool belongs to GNU Privacy Guard (GnuPG), an implementation of the Op
 
 GPG provides an alternative signing method. Modern GnuPG uses **gpg-agent (its background key service) as part of its architecture**, normally started automatically. This is distinct from the optional ssh-agent used for SSH keys.
 
-For a new OpenPGP signing key, **prefer Ed25519 for signing**, with **RSA 4096 as the compatibility fallback** when required tools or policy cannot use Ed25519. Use a maintained GnuPG release and a GitHub-compatible key format. These are this guide's choices, not a claim about every GnuPG version's defaults. This guide recommends at least 128 bits of classical security; follow a stricter team policy where applicable. The [OpenPGP key reference](#openpgp-signing-key-types-and-sizes) explains sizes, curves, and signing capability.
+Choose an OpenPGP signing key that your organization permits and your GnuPG installation and GitHub can verify. The commands below cover Ed25519 and, where compatibility requires it, RSA 4096. If you need a classical alternative to Ed25519 or P-256, the [October verification test](#appendix--gpg-verification-matrix) also covered ECDSA P-384 (`nistp384` in GnuPG). All three options are classical. See the [OpenPGP key reference](#openpgp-signing-key-types-and-sizes) for other curves and key formats.
 
 **Tested compatibility:** RSA, NIST ECDSA, and Ed25519 signatures passed GitHub API verification in the 11 October 2026 experiment. DSA also passed as a legacy case; do not generate it for new signing keys. See the [dated GPG matrix](#appendix--gpg-verification-matrix) for the exact sizes, signing subkeys, and Ed448 format result.
 
 ### Step B1 — Check GPG and your repository identity
 
-Install a supported release via [GnuPG](https://www.gnupg.org/download/) or [Gpg4win for Windows](https://www.gpg4win.org/). Use a maintained version that supports `--quick-generate-key` with the explicit algorithm (`ed25519` or `rsa4096`) and `sign` arguments; do not rely on version-dependent generation defaults. The RSA fallback addresses interoperability requirements, not a reason to keep unsupported software.
+Install a supported release via [GnuPG](https://www.gnupg.org/download/) or [Gpg4win for Windows](https://www.gpg4win.org/). Use a maintained version that supports `--quick-generate-key` with the explicit algorithm (`ed25519` or `rsa4096`) and `sign` arguments shown below.
 
 ```sh
 git --version
@@ -282,13 +280,13 @@ Sources: [GPG email matching](https://docs.github.com/en/authentication/troubles
 
 Replace the identity and `YOUR_EXPIRY` before running **one** of the following commands. For example, `1y` means one year; choose the lifetime required by your policy.
 
-**Preferred: Ed25519 signing key.**
+**Ed25519 signing key (compatibility example)**
 
 ```sh
 gpg --quick-generate-key "YOUR_NAME <YOUR_VERIFIED_EMAIL>" ed25519 sign "YOUR_EXPIRY"
 ```
 
-**Compatibility fallback: RSA 4096 signing key.** Use this instead when required tools or policy cannot use Ed25519; do not generate both keys for the same setup.
+**RSA 4096 signing key (classical option where compatibility requires it)**
 
 ```sh
 gpg --quick-generate-key "YOUR_NAME <YOUR_VERIFIED_EMAIL>" rsa4096 sign "YOUR_EXPIRY"
@@ -375,12 +373,12 @@ Source: [verification](https://git-scm.com/docs/git-verify-commit).
 
 ### OpenPGP signing key types and sizes
 
-For a new OpenPGP signing key, **Ed25519 is preferred, with RSA 4096 as the compatibility fallback**, targeting at least 128 bits of classical security. Key sizes and encoded public-key lengths do not compare algorithms directly. Suitable existing keys do not automatically need replacement.
+The table gives classical strength estimates published before the December 2026 disclosures. No revised estimate for Ed25519 or ECDSA P-256 was published in those statements. See the [PQC appendix](#appendix--post-quantum-cryptography-pqc) when evaluating long-lived signing keys.
 
 | Signing algorithm | Size or curve | Strength and selection guidance |
 | --- | --- | --- |
-| RSA | 2048, 3072, or 4096 bits | About 112 bits of security at 2048; about 128 at 3072. RSA 4096 adds margin, not 256-bit security. RFC 9580 discourages new RSA keys and requires at least 3072 bits when generating them; use the RSA 4096 fallback only for a required compatibility constraint, rather than as the preferred signing algorithm. |
-| EdDSA with Ed25519 | Fixed parameters; 32-byte encoded public-key value | About 128 bits of security; preferred for new GPG signing keys with compatible tools and key formats. There is no larger Ed25519 key-size setting. |
+| RSA | 2048, 3072, or 4096 bits | About 112 bits at 2048 and 128 bits at 3072. RFC 9580 discourages generating new RSA keys and requires at least 3072 bits if one is generated. Reserve RSA 4096 for workflows that require it. |
+| EdDSA with Ed25519 | Fixed parameters; 32-byte encoded public-key value | About 128 bits. Ed25519 has no larger key-size setting. |
 | EdDSA with ~~Ed448~~ | Fixed parameters; 57-byte encoded public-key value | About 224 bits of security. GitHub rejected the tested GnuPG 2.5.24 certificate using algorithm ID 22 and v5 packets; see the [dated matrix](#appendix--gpg-verification-matrix). This result does not cover all Ed448 formats. |
 | ECDSA | NIST P-256, P-384, or P-521; GnuPG names `nistp256`, `nistp384`, `nistp521` | About 128, 192, or 256 bits of security, respectively. Other curves, such as Brainpool or secp256k1, depend on the build; do not assume GitHub accepts every curve. |
 | ~~DSA~~ (legacy) | Historical 1024-, 2048-, or 3072-bit parameters | RFC 9580 forbids DSA key generation, signing, and verification; FIPS 186-5 retains DSA only for verifying old signatures. GitHub still lists DSA for OpenPGP; this is distinct from its retired DSA SSH keys. |
@@ -570,17 +568,17 @@ Do not apply old SSH authentication exceptions to commit signing.
 
 ## Appendix — Post-quantum cryptography (PQC)
 
-**Checked 11 November 2026.** This is a policy recommendation, not an extra required workflow step.
+**Advisory reviewed 7 December 2026.**
 
-Distinguish SSH transport **key exchange**, SSH **host/user authentication signatures**, and **Git commit signatures**. Hybrid PQ key exchange protects transport; it does not make RSA, ECDSA, or Ed25519 signatures post-quantum. Ed25519 is the current compatibility recommendation, not a quantum-resistance claim.
+The [2 December NSA advisory](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) asks US national security system operators to inventory SSH and code signing, with particular attention to EdDSA and to ECDSA curves other than P-384 and P-521. This covers Ed25519 (an EdDSA signature scheme) and ECDSA on P-256. [Filippo Valsorda's assessment](https://words.filippo.io/nsa-advisory/) interprets that advice as a warning that these schemes may be weaker than previously estimated. The [researchers' 5 December statement](https://openai.com/index/joint-statement-recent-advances-cryptography/) gives no curve names, attack costs, or demonstration of key recovery for either scheme. The roughly 128 bits in [NIST's earlier table](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-186.pdf#page=18) describe the historical classical estimate for both.
 
-A key-encapsulation mechanism (KEM) establishes a shared secret. Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM) is a post-quantum KEM; Module-Lattice-Based Digital Signature Algorithm (ML-DSA) creates post-quantum signatures, a different task.
+[NIST's 3 December statement](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) urges faster PQC migration, starting with critical systems. The [final NIST transition report](https://csrc.nist.gov/pubs/ir/8547/final) explains the separate threat from a future quantum computer capable of breaking RSA, ECDSA, and EdDSA signatures. GitHub sets its own [SSH key policy](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/). Its published schedule gives no retirement date for Ed25519 or P-256.
 
-GitHub announced `sntrup761x25519-sha512` hybrid KEX for github.com and non-US data-residency regions, effective 17 September 2025 ([rollout](https://github.blog/engineering/platform-security/post-quantum-security-for-ssh-access-on-github/)). The published `mlkem768x25519-sha256` enablement date was **14 October 2026** on these endpoints ([schedule](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/)). That date is now past; no endpoint negotiation was tested for this guide, so verify the actual connection rather than inferring its algorithm from the schedule.
+**SSH transport.** A key-encapsulation mechanism such as ML-KEM establishes a shared secret. GitHub announced [`sntrup761x25519-sha512` in September 2025](https://github.blog/engineering/platform-security/post-quantum-security-for-ssh-access-on-github/) and [scheduled `mlkem768x25519-sha256` for 14 October 2026](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/) on github.com and non-US data-residency endpoints. Check the negotiated key exchange in the SSH client's verbose output and keep host-key verification enabled. Even with hybrid key exchange, host and user authentication and Git commit signatures can still use classical keys.
 
-[OpenSSH 10.6](https://www.openssh.org/txt/release-10.6), released 6 October 2026, enables hybrid `ssh-mldsa44-ed25519` signatures. Use a maintained, patched release; [10.6p2](https://www.openssh.org/releasenotes.html), released 5 November 2026, also fixes this algorithm's use for CA signatures. The sources checked here do not establish GitHub acceptance of that key type for authentication or commit signing; client capability alone is insufficient evidence.
+**Signature support.** [OpenSSH 10.6](https://www.openssh.org/txt/release-10.6) supports `ssh-mldsa44-ed25519`, a hybrid signature combining ML-DSA with Ed25519. An ordinary `ssh-ed25519` key has no ML-DSA component. Use a patched client. [OpenSSH 10.6p2](https://www.openssh.org/txt/release-10.6p2) added support for its use in CA signatures. [GitHub's SSH signing documentation](https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification#ssh-commit-signature-verification) does not confirm acceptance of this hybrid key for commit verification.
 
-**Recommended policy:** use maintained SSH/Git clients, prefer compatible hybrid PQ KEX defaults, and confirm the actual endpoint's negotiated algorithm. Keep host-key verification and signature checks; do not globally suppress PQ warnings. Manage transport, authentication, and signing migrations separately. Before adopting PQ signatures, require explicit support from GitHub, clients, agents/hardware, and verifiers, then test recovery, revocation, and historical-signature verification.
+**Migration.** Review release-signing keys first. When a supported PQ or hybrid signing key is available, register it and sign a test commit. Verify the test commit locally and on GitHub. Check recovery and keep the public verification material for older releases before retiring the old signer.
 
 ## Appendix — Commit signing terminology
 
@@ -623,7 +621,7 @@ This reference explains terms used in this commit signing guide. It adds no requ
 | RFC | Request for Comments: a technical specification series. RFC 9580 specifies the current OpenPGP protocol. |
 | SHA-1 / SHA-2 | Secure Hash Algorithm 1 is a hash algorithm; Secure Hash Algorithm 2 is a family. RSA/SHA-2 uses SHA-256/512; SSHSIG excludes RSA/SHA-1. |
 | SSHSIG | OpenSSH's signature format, used by Git's SSH signing route. It is separate from SSH transport authentication. |
-| QC | Quantum computing: computation using quantum-mechanical effects. The opening notice concerns sufficiently capable future quantum computers. |
+| QC | Quantum computing: computation using quantum-mechanical effects. A sufficiently capable fault-tolerant quantum computer could forge classical RSA, ECDSA, and EdDSA signatures. |
 | PQ / PQC | Post-quantum / post-quantum cryptography: methods designed to resist quantum-computer attacks, without requiring a quantum computer to use them. |
 | Hybrid | A combination of classical and post-quantum methods. Hybrid key exchange and hybrid signatures serve different purposes. |
 | KEX | Key exchange: the SSH process that establishes session secrets to protect a connection. It does not sign Git commits. |
