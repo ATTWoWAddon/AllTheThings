@@ -1967,6 +1967,19 @@ local function StartPausedUpdate(self)
 	self.HasPendingUpdate = true
 	PausedUpdateRunner.Run(ContinuePausedUpdate, self, update)
 end
+-- Runs the function (with up to 2 parameters) in a frame of its own, once the pausable Updates which are in progress are done
+-- 'window' is who it is for: while that is hidden, the function waits until combat is over
+local function RunAfterPausedUpdatesStep(window, func, a, b)
+	if window and InCombatLockdown() and not window:IsShown() then
+		PausedUpdateRunner.RepeatNextFrame()
+		return
+	end
+	func(a, b)
+end
+app.RunAfterPausedUpdates = function(window, func, a, b)
+	if not PausedUpdateRunner then PausedUpdateRunner = app.CreateRunner("window-update") end
+	PausedUpdateRunner.Run(RunAfterPausedUpdatesStep, window, func, a, b)
+end
 local function ApplyAlphaForWindow(self)
 	if self:IsMouseOver() then
 		self:SetAlpha(1.0);

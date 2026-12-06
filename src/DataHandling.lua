@@ -599,6 +599,7 @@ local function DirectGroupUpdate(group)
 	end
 end
 app.DirectGroupUpdate = DirectGroupUpdate
+app.AdjustParentProgress = AdjustParentProgress
 
 -- Pausable Updates
 -- A full Update of a huge group (the Main list) takes far longer than a frame, so it can be run inside a coroutine
@@ -648,6 +649,9 @@ local function CancelPausableUpdate(update)
 	ReleaseUpdate(update)
 end
 app.CancelPausableUpdate = CancelPausableUpdate
+-- Whether the Update which is running right now can pause. A group's OnUpdate which has a lot to do
+-- should then leave that for later instead (see RunAfterPausedUpdates), since it cannot be paused itself
+app.IsUpdatePausable = function() return PauseCheck ~= nil end
 -- Prepares a pausable Update of the top-level data group of a window. Nothing runs until ContinuePausableUpdate
 app.StartPausableUpdate = function(group)
 	local window = group.window or group

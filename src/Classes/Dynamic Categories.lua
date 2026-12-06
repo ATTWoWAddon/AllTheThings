@@ -16,6 +16,26 @@ local onClickForDynamicCategory = function(row, button)
 		end
 	end
 end
+-- Rebuilds the window of a Dynamic Category whose totals were taken as they were (see below),
+-- then applies what changed to the category and the groups it is inside of
+local function RebuildDynamicCategoryWindow(o, window)
+	o.__rebuildQueued = nil;
+	local data = window.data;
+	if not data then return; end
+	local progress, total = o.progress or 0, o.total or 0;
+	if window.HasPendingUpdate or not data.TLUG then
+		window:ForceRebuild();
+	end
+	o.progress = data.progress or 0;
+	o.total = data.total or 0;
+	o.visible = app.GroupVisibilityFilter(data);
+	progress, total = o.progress - progress, o.total - total;
+	if progress ~= 0 or total ~= 0 then
+		app.AdjustParentProgress(o, progress, total, 0, 0);
+	end
+	local w = app.GetRelativeValue(o, "window");
+	if w then app.CallbackHandlers.DelayedCallback(w.Update, 0.1, w); end
+end
 local onUpdateForDynamicCategory = function(o)
 	local window = o.dynamicWindow;
 	o.progress = nil;
@@ -26,7 +46,14 @@ local onUpdateForDynamicCategory = function(o)
 			if o.g then
 				return false;
 			else
-				window:ForceRebuild();
+				if not app.IsUpdatePausable() then
+					window:ForceRebuild();
+				elseif (window.HasPendingUpdate or not data.TLUG) and not o.__rebuildQueued then
+					-- A window's Rebuild can't pause, so one inside of an Update which is spread over many frames
+					-- would make its frame too long: use what the window has for now, and Rebuild it afterwards
+					o.__rebuildQueued = true;
+					app.RunAfterPausedUpdates(app.GetRelativeValue(o, "window"), RebuildDynamicCategoryWindow, o, window);
+				end
 				o.progress = data.progress or 0;
 				o.total = data.total or 0;
 
