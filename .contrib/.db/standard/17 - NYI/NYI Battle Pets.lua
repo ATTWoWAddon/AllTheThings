@@ -1532,10 +1532,6 @@ root(ROOTS.NeverImplemented, filter(BATTLE_PETS, {
 
 		-- 11.0.7
 		expansion(EXPANSION.TWW, patch(0,7), {
-			-- Only SpeciesID
-			pet(4725, {	-- Titan Orb (PET!)
-				displayID = 124606,
-			}),
 			-- With SpeciesID Attached
 			i(234905, {	-- Mech-Friend Maya (PET!)
 				displayID = 125160,

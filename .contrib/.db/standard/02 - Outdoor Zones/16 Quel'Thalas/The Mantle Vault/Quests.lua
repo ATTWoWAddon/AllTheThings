@@ -1,0 +1,152 @@
+---------------------------------------------------
+--          Z O N E S        M O D U L E         --
+---------------------------------------------------
+
+maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
+	n(QUESTS, {
+		--n(BONUS_OBJECTIVES, { }),
+		header(HEADERS.Achievement, 62397, {	-- Eclipsed
+			header(HEADERS.AchCriteria, 62397.01, {	-- Storming the Worldcore
+				q(95717, {	-- Storming the Core
+					qg = 262260,	-- Dagran Thaurissan II (mobileNPC)
+					coord = { 45.7, 73.0, MAP.MIDNIGHT.SILVERMOON_CITY },	-- Wanders around this point
+				}),
+				q(95718, {	-- What Happened to Arator?
+					sourceQuest = 95717,	-- Storming the Core
+					qg = 262260,	-- Dagran Thaurissan II (mobileNPC)
+					coord = { 45.7, 73.0, MAP.MIDNIGHT.SILVERMOON_CITY },	-- Wanders around this point
+				}),
+				q(95719, {	-- Keep Your Feet Underground
+					sourceQuest = 95718,	-- What Happened to Arator?
+					qg = 262273,	-- Dagran Thaurissan II
+					coord = { 78.0, 44.8, HALLOWFALL },
+					groups = { i(288061) },	-- World Soul's Fleeting Splinter
+				}),
+				q(95720, {	-- Smiting the Air
+					sourceQuest = 95719,	-- Keep Your Feet Underground
+					qg = 262277,	-- Arator
+					coord = { 52.6, 83.0, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+				q(95721, {	-- Shot in the Dark
+					sourceQuest = 95720,	-- Smiting the Air
+					qg = 262291,	-- Arator
+					coord = { 52.7, 45.9, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					groups = {
+						i(286033),	-- Coredweller's Tunic
+						i(286040),	-- Frock of Buried Memories
+						i(286026),	-- Ringmail of the Lost Edict
+						i(286051),	-- Unearthed Sentinel's Breastplate
+					},
+				}),
+				q(95723, {	-- Trick in the Light
+					sourceQuest = 95721,	-- Shot in the Dark
+					qg = 271240,	-- Arator
+					coord = { 62.6, 35.9, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+				q(95722, {	-- The One Who Knocks
+					sourceQuest = 95723,	-- Trick in the Light
+					qg = 271269,	-- Arator
+					coord = { 63.8, 25.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+				q(98290, {	-- Proof of Faith
+					sourceQuest = 95722,	-- The One Who Knocks
+					qg = 271384,	-- Arator
+					coord = { 40.3, 21.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+				q(95724, {	-- Shadow Strings
+					sourceQuest = 98290,	-- Proof of Faith
+					qg = 271384,	-- Arator
+					coord = { 41.5, 18.7, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					groups = {
+						i(286056),	-- Mantle Vault Halberd
+						i(286062),	-- Mantle Vault Knife
+						i(286181),	-- Mantle Vault Pillar
+						i(286057),	-- Mantle Vault Shooter
+						i(286061),	-- Mantle Vault Spellblade
+						i(286059),	-- Mantle Vault Thrasher
+						i(286068),	-- Mantle Vault Warglaive
+					},
+				}),
+			}),
+			--header(HEADERS.AchCriteria, 62397.02, { }),	-- Search for the Thraegar
+			--header(HEADERS.AchCriteria, 62397.03, { }),	-- Why We Fight
+			--header(HEADERS.AchCriteria, 62397.04, { }),	-- Darkest Night
+			--header(HEADERS.AchCriteria, 62397.05, { }),	-- Dawn of the Worldsoul
+		}),
+		header(HEADERS.Achievement, 62515, {	-- Sojourner of the Mantle Vault
+			--header(HEADERS.AchCriteria, 62515.01, { }),	-- Explosive Expectations
+			--header(HEADERS.AchCriteria, 62515.02, { }),	-- A Brother from Another Mother
+			--header(HEADERS.AchCriteria, 62515.03, { }),	-- Core Memories
+			--header(HEADERS.AchCriteria, 62515.04, { }),	-- An Orderly Nature
+			--header(HEADERS.AchCriteria, 62515.05, { }),	-- The Flame Which Keeps Us Going
+			--header(HEADERS.AchCriteria, 62515.06, { }),	-- The Earthwound
+			header(HEADERS.AchCriteria, 62515.07, {	-- Null and Void
+				q(95474, {	-- Fuel for the Void
+					sourceQuest = 95718,	-- What Happened to Arator?
+					qg = 261290,	-- Riftblade Maella
+					coord = { 45.7, 73.0, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+				q(95475, {	-- Tools of the Void
+					sourceQuest = 95718,	-- What Happened to Arator?
+					qg = 261290,	-- Riftblade Maella
+					coord = { 45.7, 73.0, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					groups = {
+						o(642806, {	-- Voidglass Crystal
+							i(269815),	-- Voidglass Nullcrystal Shards (QI!)
+						}),
+					},
+				}),
+				q(95476, {	-- Void and Null
+					sourceQuests = {
+						95474,	-- Fuel for the Void
+						95475,	-- Tools of the Void
+					},
+					qg = 261291,	-- Riftblade Maella
+					coord = { 82.3, 47.6, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					qis = {
+						269814,	-- Nullification Shard (PQI!)
+						269816,	-- Voidglass Husk (QI!)
+					},
+				}),
+				q(95477, {	-- Broken Anywhere
+					sourceQuest = 95476,	-- Void and Null
+					qg = 261291,	-- Riftblade Maella
+					coord = { 82.3, 47.6, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					qi = 270140,	-- Nullification Shard (PQI!)
+				}),
+				q(95478, {	-- Broken Everywhere
+					sourceQuest = 95476,	-- Void and Null
+					qg = 261291,	-- Riftblade Maella
+					coord = { 82.3, 47.6, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+				q(95479, {	-- Breach from Above
+					sourceQuests = {
+						95477,	-- Broken Anywhere
+						95478,	-- Broken Everywhere
+					},
+					qg = 261292,	-- Riftblade Maella
+					coord = { 73.8, 43.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+				q(95480, {	-- Void Against Void
+					sourceQuest = 95479,	-- Breach from Above
+					qg = 261292,	-- Riftblade Maella
+					coord = { 73.8, 43.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					qi = 270141,	-- Nullification Shard (PQI!)
+					groups = { iensemble(290433) },	-- Ensemble: Egressa's Headwear (COSMETIC!)
+				}),
+			}),
+			--header(HEADERS.AchCriteria, 62515.08, { }),	-- Deep Negotiation
+			--header(HEADERS.AchCriteria, 62515.09, { }),	-- Stonewar
+		}),
+	}),
+});
+
+--[[root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
+	m(MAP.MIDNIGHT.QUELTHALAS, {
+		m(MAP.MIDNIGHT.THE_MANTLE_VAULT, {
+			n(QUESTS, {
+				
+			}),
+		}),
+	}),
+}));--]]

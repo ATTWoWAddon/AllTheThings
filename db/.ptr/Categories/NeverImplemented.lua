@@ -9003,7 +9003,6 @@ p(4556),
 p(4549),
 p(4560)}),
 x(11.0007,{awp=110007,g={
-p(4725,{displayID=124606}),
 p(4730,{displayID=125160,itemID=234905,spellID=1215317}),
 p(4709,{b=1,displayID=124374,itemID=233057,spellID=473127}),
 i(235988,{displayID=124174,f=101,spellID=471798})}}),

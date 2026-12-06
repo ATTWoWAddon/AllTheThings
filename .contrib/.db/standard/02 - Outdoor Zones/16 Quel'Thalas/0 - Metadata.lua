@@ -69,6 +69,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 				},
 			}),
 		}),
+		m(MAP.MIDNIGHT.THE_MANTLE_VAULT, {
+			icon = 8452459,
+			lore = "An expansive zone hidden eons ago by the Titans, where Azeroth’s champions and their new allies, the Thraegar, an ancient race of crystalline, dwarflike creatures, make a stand against the Devouring Host.",
+			timeline = { ADDED_12_2_0 },
+			--maps = { },
+		}),
 		m(MAP.MIDNIGHT.VOIDSTORM, {
 			icon = 5927657,
 			lore = "It is a world shaped by the Void where predation reigns supreme, and serves as Xal'atath's launching point for her attack on the Sunwell.",
