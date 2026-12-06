@@ -39,13 +39,13 @@ Local-file routes use the private file directly and require no agent. Route C re
 
 ### Key choice for this workflow
 
-**For new GitHub keys held in 1Password, this guide recommends a dedicated RSA-4096 key for authentication.** If you also sign commits with 1Password, generate a second RSA-4096 key for signing. Separate keys let you rotate or revoke either role independently. RSA-4096 is the largest RSA option that 1Password currently documents. It is a classical choice while hybrid signature support is pending. [Route C](#route-c--1password) shows how to select it, and the [size comparison](#ssh-public-key-and-signature-sizes) shows the cost in bytes.
+**For new GitHub SSH keys, this guide recommends RSA-3072 with SHA-2 for both local files and 1Password.** It meets [GitHub’s minimum for new RSA SSH keys](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/) and provides about 128 bits of estimated classical security. Use a dedicated key for authentication and a separate key for commit signing so you can rotate or revoke either independently. The local examples use `id_rsa_github` for authentication and `id_rsa_signing` for signing. [Route C](#route-c--1password) explains how to create separate 1Password items.
 
-The local-file examples use Ed25519 for compatibility. If you are avoiding standalone Ed25519 and ECDSA P-256 while planning migration, the [SSH key reference](#appendix--ssh-key-types-and-sizes) includes an RSA 4096 example and ECDSA P-384 parameters for compatible tools. Both are interim classical options for authentication.
+RSA-4096 remains an option if your policy calls for a larger key. Existing registered RSA-4096 keys can stay in use. See the [size comparison](#ssh-public-key-and-signature-sizes) for the difference in bytes. Both RSA choices are classical. Keep suitable registered keys, including Ed25519, while planning any [PQC migration](#appendix--post-quantum-cryptography-pqc).
 
-ECDSA is available for local-file use with compatible tools; 1Password does not support it. ~~DSA~~ (`ssh-dss`) is unsupported by GitHub; do not generate it for SSH use. See the [key reference](#appendix--ssh-key-types-and-sizes) for sizes, strength comparisons, and the RSA generation command.
+ECDSA P-384 is another classical option for local files with compatible tools. 1Password does not support ECDSA SSH keys. GitHub does not accept DSA (`ssh-dss`) keys. See the [key reference](#appendix--ssh-key-types-and-sizes) for sizes and strength estimates.
 
-An `ssh-rsa` public-key prefix identifies RSA, not SHA-1. Use `rsa-sha2-256` or `rsa-sha2-512` for authentication ([RSA distinction](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/)). Policy history and future dates are in the [SSH policy appendix](#appendix--github-ssh-key-policy-and-migration-dates).
+An `ssh-rsa` public-key prefix identifies the RSA key format. A current OpenSSH client negotiates a SHA-2 signature (`rsa-sha2-256` or `rsa-sha2-512`) with GitHub. Leave the legacy SHA-1 signature algorithm disabled ([RSA distinction](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/)). Policy history and future dates are in the [SSH policy appendix](#appendix--github-ssh-key-policy-and-migration-dates).
 
 ### Install or confirm the SSH client
 
@@ -146,18 +146,18 @@ Get-ChildItem -Force "$HOME/.ssh"
 New-Item -ItemType Directory -Force "$HOME/.ssh" | Out-Null
 ```
 
-For the Ed25519 compatibility example, generate the pair and view its public fingerprint in either shell. For RSA 4096, use the [alternative command and filename](#appendix--ssh-key-types-and-sizes).
+Generate a dedicated RSA-3072 authentication key and check the bit length and fingerprint of its public key in either shell.
 
 ```sh
-ssh-keygen -t ed25519 -C "YOUR_EMAIL_OR_LABEL" -f "$HOME/.ssh/id_ed25519_github"
-ssh-keygen -lf "$HOME/.ssh/id_ed25519_github.pub"
+ssh-keygen -t rsa -b 3072 -C "YOUR_EMAIL_OR_LABEL" -f "$HOME/.ssh/id_rsa_github"
+ssh-keygen -lf "$HOME/.ssh/id_rsa_github.pub"
 ```
 
-Choose a strong passphrase and cancel any overwrite prompt. `id_ed25519_github` is private; `.pub` is public. Protect the private file from other users; do not weaken permissions to silence an error. `-C` is only a label; it need not be a verified GitHub email. Commit email is a separate setting.
+Choose a strong passphrase. If you see an overwrite prompt, cancel and choose an unused filename. Keep `id_rsa_github` private and restrict it to your user account. The `-C` option adds a label to the public key. You can configure your commit email separately.
 
-**Expected result:** a usable protected private file and its matching public file.
+For the new public key, `ssh-keygen -lf` reports `3072`, the public-key fingerprint, and `(RSA)`. Only the public file will be uploaded to GitHub.
 
-Source: [GitHub key generation](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
+See the [OpenSSH key generation options](https://man.openbsd.org/ssh-keygen.1#b) and [GitHub’s RSA upload policy](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/).
 
 ### A2 — Register the public Authentication key
 
@@ -165,12 +165,12 @@ Copy only the public key:
 
 ```sh
 # macOS: PUBLIC key only
-pbcopy < "$HOME/.ssh/id_ed25519_github.pub"
+pbcopy < "$HOME/.ssh/id_rsa_github.pub"
 ```
 
 ```powershell
 # PowerShell: PUBLIC key only
-Get-Content "$HOME/.ssh/id_ed25519_github.pub" | Set-Clipboard
+Get-Content "$HOME/.ssh/id_rsa_github.pub" | Set-Clipboard
 ```
 
 Open [GitHub SSH key settings](https://github.com/settings/keys), choose **New SSH key**, give it a device/purpose title, select **Authentication key**, and paste the whole public-key line. Never upload the private file.
@@ -187,7 +187,7 @@ Merge this into `~/.ssh/config` on macOS or `$HOME\.ssh\config` in PowerShell. T
 Host github.com
   HostName github.com
   User git
-  IdentityFile ~/.ssh/id_ed25519_github
+  IdentityFile ~/.ssh/id_rsa_github
   IdentitiesOnly yes
   IdentityAgent none
 ```
@@ -202,7 +202,7 @@ Source: [SSH configuration](https://man.openbsd.org/ssh_config).
 
 ### B1 — Confirm the existing key pair
 
-Confirm the private path, matching public key and fingerprint, safe permissions, and available passphrase. Do not generate or overwrite a key. In every example in this route, replace `id_ed25519_github` and its `.pub` path with your actual existing paths; the examples do not rename your files.
+Confirm the private path, matching public key and fingerprint, safe permissions, and available passphrase. Do not generate or overwrite a key. In every example in this route, replace `id_rsa_github` and its `.pub` path with your actual existing paths. Leave the existing files in place.
 
 macOS:
 
@@ -221,7 +221,7 @@ Get-ChildItem -Force "$HOME/.ssh"
 View the public fingerprint after replacing the example path:
 
 ```sh
-ssh-keygen -lf "$HOME/.ssh/id_ed25519_github.pub"
+ssh-keygen -lf "$HOME/.ssh/id_rsa_github.pub"
 ```
 
 Do not print private-key contents or weaken permissions to silence an error.
@@ -234,12 +234,12 @@ Copy only the public key, using its actual path:
 
 ```sh
 # macOS: PUBLIC key only
-pbcopy < "$HOME/.ssh/id_ed25519_github.pub"
+pbcopy < "$HOME/.ssh/id_rsa_github.pub"
 ```
 
 ```powershell
 # PowerShell: PUBLIC key only
-Get-Content "$HOME/.ssh/id_ed25519_github.pub" | Set-Clipboard
+Get-Content "$HOME/.ssh/id_rsa_github.pub" | Set-Clipboard
 ```
 
 If this public key is already an **Authentication key** on the intended account, confirm its fingerprint and skip uploading it again. Otherwise, open [GitHub SSH key settings](https://github.com/settings/keys), choose **New SSH key**, give it a device/purpose title, select **Authentication key**, and paste the whole public-key line. Never upload the private file.
@@ -256,7 +256,7 @@ Merge this into `~/.ssh/config` on macOS or `$HOME\.ssh\config` in PowerShell, s
 Host github.com
   HostName github.com
   User git
-  IdentityFile ~/.ssh/id_ed25519_github
+  IdentityFile ~/.ssh/id_rsa_github
   IdentitiesOnly yes
   IdentityAgent none
 ```
@@ -271,15 +271,15 @@ Source: [SSH configuration](https://man.openbsd.org/ssh_config).
 
 ### C1 — Select or create the manager-held key
 
-**New authentication key.** In the unlocked [1Password desktop app](https://www.1password.dev/ssh/manage-keys#generate-an-ssh-key), open an agent-enabled vault and select **New Item → SSH Key → Add Private Key → Generate a New Key**. If your version offers **RSA, 4096 bits**, choose it, generate the key, and save the item as `GitHub authentication`. If the size is unclear, the following [1Password CLI command](https://www.1password.dev/cli/ssh-keys#generate-an-ssh-key) selects it explicitly (version 2.20.0 or later).
+**New authentication key.** In the unlocked [1Password desktop app](https://www.1password.dev/ssh/manage-keys#generate-an-ssh-key), open an agent-enabled vault and select **New Item → SSH Key → Add Private Key → Generate a New Key**. If your version offers **RSA, 3072 bits**, choose it, generate the key, and save the item as `GitHub authentication`. If the size is unclear, the following [1Password CLI command](https://www.1password.dev/cli/ssh-keys#generate-an-ssh-key) selects it explicitly (version 2.20.0 or later).
 
 ```sh
-op item create --category ssh --title "GitHub authentication" --ssh-generate-key "RSA,4096"
+op item create --category ssh --title "GitHub authentication" --ssh-generate-key "RSA,3072"
 ```
 
-Use one generation method per item. Record the authentication item's public fingerprint. For commit signing, create a separate RSA-4096 item named `GitHub signing` using the [signing guide](github-commit-signing.md#path-a-manager--use-1password). Confirm that the two fingerprints differ and keep both private keys in 1Password.
+Use one generation method per item. Record the authentication item's public fingerprint. For commit signing, create a separate RSA-3072 item named `GitHub signing` using the [signing guide](github-commit-signing.md#path-a-manager--use-1password). Confirm that the two fingerprints differ and keep both private keys in 1Password.
 
-**Existing authentication key.** You can continue using a registered RSA-3072 key with SHA-2 if your policy permits. GitHub's 3072-bit minimum applies to new RSA uploads in either role. For a registered Ed25519 key, prioritize rotation of keys that can write or deploy. Keep a working login while you register and test its replacement. See the [PQC migration guidance](#appendix--post-quantum-cryptography-pqc) and the [supported import formats](#appendix--ssh-key-types-and-sizes) if you already have an SSH key outside 1Password.
+**Existing authentication key.** You can continue using a registered RSA-3072 or RSA-4096 key with SHA-2 if your policy permits. GitHub's 3072-bit minimum applies to new RSA uploads in either role. For a registered Ed25519 key, prioritize rotation of keys that can write or deploy. Keep a working login while you register and test its replacement. See the [PQC migration guidance](#appendix--post-quantum-cryptography-pqc) and the [supported import formats](#appendix--ssh-key-types-and-sizes) if you already have an SSH key outside 1Password.
 
 ### C2 — Register the public Authentication key
 
@@ -371,8 +371,8 @@ Sources: [push](https://git-scm.com/docs/git-push), [protected branches](https:/
 
 | Key type | Guidance for authentication |
 | --- | --- |
-| Ed25519 | Supported classical option used in the setup examples. |
-| RSA | Use a dedicated RSA-4096 authentication key when creating a new 1Password item for GitHub. Create a separate RSA-4096 key for commit signing. |
+| Ed25519 | Existing compatible keys can remain in use according to your rotation plan. |
+| RSA | Use a dedicated RSA-3072 key with SHA-2 for new local or 1Password-managed authentication. Create a separate RSA-3072 key for commit signing. RSA-4096 is optional. |
 | ECDSA | P-384 is a classical alternative for local keys with compatible tools. 1Password does not support ECDSA SSH keys. |
 | ~~DSA~~ (`ssh-dss`) | DSA SSH keys are unsupported by GitHub; do not generate them for SSH use. |
 
@@ -396,7 +396,7 @@ The same algorithm and parameters give the same public-key size for SSH login an
 | Ed25519 (note 2) | 128 | 51 | 83 | 173 |
 
 1. **ECDSA P-256.** The clearest public signal about P-256 is the browser trust decision. [Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) and [Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/) plan to stop trusting HTTPS certificate chains containing a P-256 certification authority (CA) key by 15 March 2027. The announcements give no attack cost or revised security strength for P-256. For a new long-lived local SSH key that must use ECDSA, prefer P-384 where supported.
-2. **Standalone Ed25519.** The evidence here is indirect. Ed25519 uses [edwards25519](https://www.rfc-editor.org/rfc/rfc8032.html#section-5.1), a different curve from P-256. Both had a [historical classical strength estimate of about 128 bits](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-186.pdf#page=18). That shared estimate alone cannot tell us whether a weakness in one applies to the other. The [5 December disclosure](https://openai.com/index/joint-statement-recent-advances-cryptography/) leaves open which curves, if any, are affected and whether the weakness extends to elliptic-curve cryptography (ECC) more broadly. As a precaution, use separate RSA-4096 authentication and signing keys for new GitHub setups in 1Password.
+2. **Standalone Ed25519.** The evidence here is indirect. Ed25519 uses [edwards25519](https://www.rfc-editor.org/rfc/rfc8032.html#section-5.1), a different curve from P-256. Both had a [historical classical strength estimate of about 128 bits](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-186.pdf#page=18). That shared estimate alone cannot tell us whether a weakness in one applies to the other. The [5 December disclosure](https://openai.com/index/joint-statement-recent-advances-cryptography/) leaves open which curves, if any, are affected and whether the weakness extends to elliptic-curve cryptography (ECC) more broadly. As a precaution, this guide recommends separate RSA-3072 authentication and signing keys for new GitHub setups, whether stored locally or in 1Password.
 
 The RSA rows cover the sizes offered by 1Password that meet [GitHub's minimum for new SSH authentication and signing keys](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/). The local checks used OpenSSH 10.6p2 and keys without certificates. The Git envelopes used the `git` namespace and SHA-512. RSA used public exponent 65537 and `rsa-sha2-512`. ECDSA public keys used uncompressed points.
 
@@ -408,13 +408,7 @@ The guide targets at least 128 bits of classical security for new keys. The stre
 
 Moving from RSA-3072 to RSA-4096 adds 256 bytes to each binary Git SSHSIG. For a local ECDSA key, `ssh-keygen -t ecdsa` accepts `-b 256`, `-b 384`, or `-b 521`. Ed25519 has a fixed size. See the [OpenSSH key size options](https://man.openbsd.org/ssh-keygen.1#b).
 
-For the RSA alternative in Route A:
-
-```sh
-ssh-keygen -t rsa -b 4096 -C "YOUR_EMAIL_OR_LABEL" -f "$HOME/.ssh/id_rsa_github"
-```
-
-Use this instead of the Ed25519 generation command. Replace `id_ed25519_github` with `id_rsa_github` throughout Route A, including `.pub` paths.
+[Route A](#a1--prepare-the-key-pair) shows how to generate the local RSA-3072 key.
 
 ## Appendix — Client compatibility and organization access
 
@@ -433,10 +427,10 @@ Check `hostname`, `user`, `identityfile`, `identitiesonly`, and `identityagent`.
 Instead of a host entry, you can pass equivalent SSH options through `git -c core.sshCommand=...`; use one consistent selection method. To test a local private file explicitly in an interactive terminal:
 
 ```sh
-ssh -o IdentityAgent=none -o IdentitiesOnly=yes -i "$HOME/.ssh/id_ed25519_github" -T git@github.com
+ssh -o IdentityAgent=none -o IdentitiesOnly=yes -i "$HOME/.ssh/id_rsa_github" -T git@github.com
 ```
 
-The `-i` path is the private file, not `.pub`. Use the actual path for an existing key or RSA key. Keep the host-fingerprint checks from shared Step 1.
+Pass the private-file path to `-i`. Substitute the actual path if you selected an existing key or a different filename. Keep the host-fingerprint checks from shared Step 1.
 
 If Git for Windows selects a different SSH binary, inspect its configuration and use a verified executable where necessary, for example:
 
@@ -477,14 +471,14 @@ eval "$(ssh-agent -s)"
 Load the key without storing its passphrase in Keychain:
 
 ```sh
-/usr/bin/ssh-add "$HOME/.ssh/id_ed25519_github"
+/usr/bin/ssh-add "$HOME/.ssh/id_rsa_github"
 ssh-add -l
 ```
 
 If you also want Keychain to save the passphrase, use this alternative instead:
 
 ```sh
-/usr/bin/ssh-add --apple-use-keychain "$HOME/.ssh/id_ed25519_github"
+/usr/bin/ssh-add --apple-use-keychain "$HOME/.ssh/id_rsa_github"
 ```
 
 For that choice, add `AddKeysToAgent yes` and `UseKeychain yes` to the host entry. Use Apple's tools; Monterey 12+ uses `--apple-use-keychain`, while older macOS used `-K`. `UseKeychain` is Apple-specific; another client may require `IgnoreUnknown UseKeychain` before it or use the intended Apple client.
@@ -507,7 +501,7 @@ Start-Service ssh-agent
 Normal PowerShell:
 
 ```powershell
-ssh-add "$HOME/.ssh/id_ed25519_github"
+ssh-add "$HOME/.ssh/id_rsa_github"
 ssh-add -l
 ```
 
@@ -574,7 +568,7 @@ This reference explains terms used in this SSH login guide. It adds no required 
 | RSA | Rivest–Shamir–Adleman: a public-key algorithm usable for authentication and signing. Its key format does not determine its signature hash. |
 | ~~DSA~~ | Digital Signature Algorithm: a legacy signature scheme. GitHub stopped supporting DSA SSH keys on 15 March 2022. |
 | ECDSA | Elliptic Curve Digital Signature Algorithm: a classical signature scheme whose curve determines its parameters, distinct from Ed25519. |
-| Ed25519 | A signature scheme in the Edwards-curve Digital Signature Algorithm family; the example key type in this guide. |
+| Ed25519 | A classical signature scheme in the Edwards-curve Digital Signature Algorithm family. GitHub accepts existing Ed25519 SSH keys. |
 | SHA-1 / SHA-2 | Secure Hash Algorithm 1 is a hash algorithm; Secure Hash Algorithm 2 is a family. RSA/SHA-2 uses SHA-256/512; an `ssh-rsa` public-key prefix alone does not imply SHA-1. |
 | QC | Quantum computing: computation using quantum-mechanical effects. A sufficiently capable fault-tolerant quantum computer could forge classical RSA, ECDSA, and EdDSA signatures. |
 | PQ / PQC | Post-quantum / post-quantum cryptography: methods designed to resist quantum-computer attacks, without requiring a quantum computer to use them. |

@@ -56,7 +56,7 @@ Sources: [Sourcetree Windows release notes](https://product-downloads.atlassian.
 
 ### macOS — Local key
 
-1. Locate the existing private file and its matching `.pub` file. Complete [Route B](github-ssh-login.md#route-b--existing-local-key) to check the fingerprint and register the **public** key as a GitHub **Authentication key**. Use Route A only if creating a new key.
+1. Locate the existing private file and its matching `.pub` file. Complete [Route B](github-ssh-login.md#route-b--existing-local-key) to check the fingerprint and register the **public** key as a GitHub **Authentication key**. For a new key, [Route A](github-ssh-login.md#a1--prepare-the-key-pair) creates a dedicated RSA-3072 authentication key. Use your separate signing key only for signing commits or tags.
 2. Add this specific host entry to `~/.ssh/config`, replacing the placeholder with the actual private-file path. Place it before broad matching entries such as `Host *`, and reconcile any existing entry for the same alias. The alias lets this key coexist with a different identity for ordinary `github.com` connections.
 
 ```sshconfig
@@ -111,7 +111,7 @@ Sources: [1Password SSH setup](https://www.1password.dev/ssh/get-started), [sele
 
 ### Windows — Local key
 
-Select OpenSSH in Sourcetree. Use the `Host github-local` configuration above in `$HOME\.ssh\config`, replacing the private-file placeholder with its Windows path, such as `C:/Users/YOU/.ssh/id_ed25519_github`. Keep the path quoted if it contains spaces. When using the Windows native agent, follow the [optional agent setup](github-ssh-login.md#optional-b--windows-native-ssh-agent) and remove `IdentityAgent none` for that route.
+Select OpenSSH in Sourcetree. Use the `Host github-local` configuration above in `$HOME\.ssh\config`, replacing the private-file placeholder with its Windows path, such as `C:/Users/YOU/.ssh/id_rsa_github`. Keep the path quoted if it contains spaces. When using the Windows native agent, follow the [optional agent setup](github-ssh-login.md#optional-b--windows-native-ssh-agent) and remove `IdentityAgent none` for that route.
 
 Ensure Git uses the matching Windows SSH executable. After checking the installed path and any existing override, run inside the intended existing repository:
 

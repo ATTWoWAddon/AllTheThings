@@ -45,9 +45,9 @@ The required steps end when your signed commit verifies. Native ssh-agent, macOS
 
 For SSH, choose exactly one key source: new local key, existing local key, or external manager such as 1Password (an app that stores keys and authorizes their use). Local private files can be used without ssh-agent (a background program that handles key-use requests). The manager path instead requires its supported integration. Optional convenience defaults are kept separate.
 
-**Recommendation — Use separate SSH key pairs (linked public and private keys) for authentication/login and commit signing.** Separate keys let you revoke and rotate each independently and manage permissions and intended uses separately. This is a recommendation, not a GitHub requirement. The examples use `id_ed25519_github` for authentication and `id_ed25519_signing` for signing; apply the same separation when choosing existing keys or manager-held keys. GitHub also allows the same public key for both purposes, but register it separately as an **Authentication key** and a **Signing key** ([GitHub key registration](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)).
+**Recommendation — Use separate SSH key pairs (linked public and private keys) for authentication/login and commit signing.** You can revoke or rotate either key independently. The examples use `id_rsa_github` for authentication and `id_rsa_signing` for signing. Use separate keys for these roles in 1Password as well. GitHub also allows the same public key for both purposes, but register it separately as an **Authentication key** and a **Signing key** ([GitHub key registration](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)).
 
-For a new [1Password signing key](#path-a-manager--use-1password), this guide recommends RSA-4096 and a separate RSA-4096 key for authentication. The local-file setup uses Ed25519 as a compatibility example. If you are avoiding standalone Ed25519 and ECDSA P-256 while planning migration, the [SSH key reference](#ssh-key-types-and-sizes) includes an RSA 4096 example and ECDSA P-384 parameters for compatible tools. Both are interim classical options for signing.
+Use RSA-3072 for a new SSH signing key, whether you keep its private file locally or use [1Password](#path-a-manager--use-1password). Generate a separate key pair for authentication. RSA is an interim classical choice while post-quantum signing support develops.
 
 ### Step A1 — Check tools and commit identity
 
@@ -88,22 +88,22 @@ mkdir -p "$HOME/.ssh"
 New-Item -ItemType Directory -Force "$HOME/.ssh" | Out-Null
 ```
 
-For the Ed25519 compatibility example, run the following in either shell. To use RSA 4096, start with the [alternative command and filename](#ssh-key-types-and-sizes).
+Generate the RSA-3072 signing key and check its public fingerprint in either shell.
 
 ```sh
-ssh-keygen -t ed25519 -C "YOUR_EMAIL_OR_LABEL" -f "$HOME/.ssh/id_ed25519_signing"
-ssh-keygen -lf "$HOME/.ssh/id_ed25519_signing.pub"
+ssh-keygen -t rsa -b 3072 -C "YOUR_EMAIL_OR_LABEL" -f "$HOME/.ssh/id_rsa_signing"
+ssh-keygen -lf "$HOME/.ssh/id_rsa_signing.pub"
 ```
 
 Choose a strong passphrase. Cancel any overwrite prompt and choose a new filename. Protect the private file with user-only access; do not relax its permissions to fix an error. macOS files normally live under `/Users/YOU/.ssh`; PowerShell uses `$HOME/.ssh`, normally under `C:/Users/YOU`.
 
-**Expected result:** a protected private key named `id_ed25519_signing` and its public `.pub` counterpart. No `ssh-add` or SSH agent is required. Continue with [local-file setup](#local-file-setup--register-and-configure).
+The fingerprint output should show `3072` and `(RSA)` for `id_rsa_signing.pub`. Keep `id_rsa_signing` private. No `ssh-add` or SSH agent is required. Continue with [local-file setup](#local-file-setup--register-and-configure).
 
 Sources: [key generation](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent), [OpenSSH key files](https://man.openbsd.org/ssh-keygen).
 
 ### Path A-existing — Reuse a local SSH key
 
-Confirm the private-file path, matching public file, fingerprint, user-only permissions, and passphrase availability. Keep the existing identity unchanged. If the key is not already registered for signing on the intended GitHub account, current upload rules require RSA keys to be at least 3072 bits. An existing RSA 2048 key registered only for authentication cannot be newly added for signing. Register a separate supported signing key. See the [SSH policy appendix](#appendix--github-ssh-key-policy-and-migration-dates). Substitute these real paths for `id_ed25519_signing` and its `.pub` counterpart in the following local-file steps. Continue with [local-file setup](#local-file-setup--register-and-configure).
+Confirm the private-file path, matching public file, fingerprint, user-only permissions, and passphrase availability. Keep the existing identity unchanged. If the key is not already registered for signing on the intended GitHub account, current upload rules require RSA keys to be at least 3072 bits. An existing RSA 2048 key registered only for authentication cannot be newly added for signing. Register a separate supported signing key. See the [SSH policy appendix](#appendix--github-ssh-key-policy-and-migration-dates). Substitute these real paths for `id_rsa_signing` and its `.pub` counterpart in the following local-file steps. Continue with [local-file setup](#local-file-setup--register-and-configure).
 
 ### Local-file setup — Register and configure
 
@@ -115,12 +115,12 @@ Copy the complete public-key line using your platform's command:
 
 ```sh
 # macOS: copy PUBLIC key
-pbcopy < "$HOME/.ssh/id_ed25519_signing.pub"
+pbcopy < "$HOME/.ssh/id_rsa_signing.pub"
 ```
 
 ```powershell
 # PowerShell: copy PUBLIC key
-Get-Content "$HOME/.ssh/id_ed25519_signing.pub" | Set-Clipboard
+Get-Content "$HOME/.ssh/id_rsa_signing.pub" | Set-Clipboard
 ```
 
 If the public key is already registered as a **Signing key** on the intended account, confirm its fingerprint and skip uploading it again. Otherwise, open **GitHub Settings → SSH and GPG keys → New SSH key**, select **Signing key**, give it a useful title, and paste the public key. Never upload the private file. Keep this public key and its fingerprint available for local verification.
@@ -136,7 +136,7 @@ Inside the intended repository, select native OpenSSH and the private-file path 
 ```sh
 git config --local gpg.format ssh
 git config --local gpg.ssh.program ssh-keygen
-git config --local user.signingkey "$HOME/.ssh/id_ed25519_signing"
+git config --local user.signingkey "$HOME/.ssh/id_rsa_signing"
 ```
 
 **There is no `.pub` suffix in `user.signingkey` here.** Git accepts the private-key path directly, without an SSH agent. Start in an interactive terminal so the encrypted key can request its passphrase. It may ask again for each signing operation. Keep the passphrase protection.
@@ -147,12 +147,12 @@ Sources: [Git user.signingKey](https://git-scm.com/docs/git-config#Documentation
 
 ### Path A-manager — Use 1Password
 
-1Password signs Git commits with SSH keys. You may keep using a suitable existing signing item. For a new setup, generate two independent RSA-4096 key pairs if you use 1Password for both roles. Follow the [login guide](github-ssh-login.md#route-c--1password) for the authentication item and the steps below for the signing item. RSA 4096 is an interim classical choice.
+1Password signs Git commits with SSH keys. You may keep using a suitable existing signing item. For a new setup, generate two independent RSA-3072 key pairs if you use 1Password for both roles. Follow the [login guide](github-ssh-login.md#route-c--1password) for the authentication item and the steps below for the signing item. RSA-3072 is an interim classical choice.
 
-1. Unlock the desktop app and select your existing signing item or create a new SSH Key item titled **GitHub signing**. In the app, choose **Add Private Key → Generate a New Key**. If the app offers **RSA 4096**, select it, generate the key and save the item. If it does not show the size, use the [1Password CLI](https://www.1password.dev/cli/ssh-keys#generate-an-ssh-key) to create the item instead.
+1. If you already have a suitable signing item, select it and continue to step 2. For a new key, unlock the desktop app, create an SSH Key item titled **GitHub signing**, and choose **Add Private Key → Generate a New Key**. If the app offers **RSA 3072**, select it, generate the key and save the item. If it does not show the size, use the [1Password CLI](https://www.1password.dev/cli/ssh-keys#generate-an-ssh-key) to create the item instead.
 
    ```sh
-   op item create --category ssh --title "GitHub signing" --ssh-generate-key "RSA,4096"
+   op item create --category ssh --title "GitHub signing" --ssh-generate-key "RSA,3072"
    ```
 
    Use only one generation method. Keep the private key in 1Password.
@@ -169,13 +169,13 @@ The following steps use the signer and public key you selected above.
 
 #### Step A2 — Prepare trusted local verification
 
-Create/edit `~/.ssh/allowed_signers` as plain UTF-8 text, preserving existing entries. Add one trusted entry using your registered public key:
+Create or edit `~/.ssh/allowed_signers` as plain UTF-8 text, preserving existing entries. For the RSA-3072 example, add an entry in this form using your registered public key.
 
 ```text
-YOUR_VERIFIED_EMAIL namespaces="git" PUBLIC_KEY_TYPE PUBLIC_KEY_BASE64
+YOUR_VERIFIED_EMAIL namespaces="git" ssh-rsa PUBLIC_KEY_BASE64
 ```
 
-Copy `PUBLIC_KEY_TYPE` and the complete `PUBLIC_KEY_BASE64` from the first two fields of that public-key text, and omit its trailing comment. The key's fingerprint must be the one you recorded. Verify other people's fingerprints through a trusted channel before adding them. Set the trust-file path in the intended repository:
+Copy the key type and complete Base64 field from the first two fields of your public key. The RSA type is `ssh-rsa` for both 3072- and 4096-bit keys. SSHSIG uses SHA-2 for RSA signatures. If your existing key uses another algorithm, copy its key type as shown. Omit the trailing comment and check the fingerprint against your record. Verify other people’s fingerprints through a trusted channel before adding them. Set the trust-file path in the intended repository.
 
 ```sh
 git config --local gpg.ssh.allowedSignersFile "$HOME/.ssh/allowed_signers"
@@ -216,14 +216,14 @@ Source: [GitHub verification](https://docs.github.com/en/authentication/managing
 
 | Key type | Guidance for commit signing |
 | --- | --- |
-| Ed25519 | Supported classical option used in the local-file examples. |
-| RSA | Use 4096 bits for new signing keys generated in 1Password. |
+| Ed25519 | Supported classical option for existing compatible keys. |
+| RSA | The guide uses RSA-3072 for new local and 1Password signing keys. RSA-4096 is a larger compatible option. |
 | ECDSA | P-384 is a classical alternative for local keys with compatible tools. 1Password does not support ECDSA SSH keys. |
 | ~~DSA~~ (`ssh-dss`) | DSA SSH keys are unsupported by GitHub; do not generate them for SSH use. |
 
 Sources: [GitHub SSH key guidance](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent), [supported RSA/ECDSA keys](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/).
 
-For [1Password generation](https://www.1password.dev/cli/ssh-keys#generate-an-ssh-key), specify RSA 4096 explicitly. A registered RSA-3072 signing key can stay in use if it meets your policy. Prioritize release-signing keys when planning Ed25519 rotation. Verify a new signed commit locally and on GitHub before retiring the previous signer.
+For [1Password generation](https://www.1password.dev/cli/ssh-keys#generate-an-ssh-key), specify RSA-3072 explicitly. Existing RSA-4096 keys can stay in use if they meet your policy. Prioritize release-signing keys when planning Ed25519 rotation. Verify a new signed commit locally and on GitHub before retiring the previous signer.
 
 For an existing key, check [1Password’s SSH key import requirements](https://www.1password.dev/ssh/manage-keys#key-import-errors). RSA-3072 and RSA-4096 imports require a public exponent of at least 65537. Its import rules and GitHub’s upload rules apply separately. No import was tested for this guide.
 
@@ -235,14 +235,6 @@ SSH transport authentication and commit signing have separate algorithm and veri
 
 For GitHub policy changes and dates, see the [SSH policy appendix](#appendix--github-ssh-key-policy-and-migration-dates).
 
-For the RSA alternative in your selected new-local-key path:
-
-```sh
-ssh-keygen -t rsa -b 4096 -C "YOUR_EMAIL_OR_LABEL" -f "$HOME/.ssh/id_rsa_signing"
-```
-
-Use this instead of the Ed25519 generation command. Replace `id_ed25519_signing` with `id_rsa_signing` in subsequent local-file examples, including `.pub` paths.
-
 #### Choosing an SSH key size
 
 Compare the [SSH public key, authentication signature, and Git SSHSIG sizes](github-ssh-login.md#ssh-public-key-and-signature-sizes) for RSA-3072, RSA-4096, ECDSA P-256/P-384/P-521, and Ed25519. The table includes historical classical strength estimates. For the December disclosures and the limits of those estimates, see the [PQC appendix](#appendix--post-quantum-cryptography-pqc).
@@ -253,13 +245,13 @@ The `gpg` tool belongs to GNU Privacy Guard (GnuPG), an implementation of the Op
 
 GPG provides an alternative signing method. Modern GnuPG uses **gpg-agent (its background key service) as part of its architecture**, normally started automatically. This is distinct from the optional ssh-agent used for SSH keys.
 
-Choose an OpenPGP signing key that your organization permits and your GnuPG installation and GitHub can verify. The commands below cover Ed25519 and, where compatibility requires it, RSA 4096. If you need a classical alternative to Ed25519 or P-256, the [October verification test](#appendix--gpg-verification-matrix) also covered ECDSA P-384 (`nistp384` in GnuPG). All three options are classical. See the [OpenPGP key reference](#openpgp-signing-key-types-and-sizes) for other curves and key formats.
+Choose an OpenPGP signing key that your organization permits and your GnuPG installation and GitHub can verify. The first example uses RSA-3072 for workflows that require RSA. Ed25519 is an optional compatibility example. If you need a classical alternative to Ed25519 or P-256, the [October verification test](#appendix--gpg-verification-matrix) also covered ECDSA P-384 (`nistp384` in GnuPG). All three options are classical. See the [OpenPGP key reference](#openpgp-signing-key-types-and-sizes) for other curves and key formats.
 
 **Tested compatibility:** RSA, NIST ECDSA, and Ed25519 signatures passed GitHub API verification in the 11 October 2026 experiment. DSA also passed as a legacy case; do not generate it for new signing keys. See the [dated GPG matrix](#appendix--gpg-verification-matrix) for the exact sizes, signing subkeys, and Ed448 format result.
 
 ### Step B1 — Check GPG and your repository identity
 
-Install a supported release via [GnuPG](https://www.gnupg.org/download/) or [Gpg4win for Windows](https://www.gpg4win.org/). Use a maintained version that supports `--quick-generate-key` with the explicit algorithm (`ed25519` or `rsa4096`) and `sign` arguments shown below.
+Install a supported release via [GnuPG](https://www.gnupg.org/download/) or [Gpg4win for Windows](https://www.gpg4win.org/). Use a maintained version that supports `--quick-generate-key` with the explicit algorithm (`rsa3072` or `ed25519`) and `sign` arguments shown below.
 
 ```sh
 git --version
@@ -276,19 +268,19 @@ Sources: [GPG email matching](https://docs.github.com/en/authentication/troubles
 
 Replace the identity and `YOUR_EXPIRY` before running **one** of the following commands. For example, `1y` means one year; choose the lifetime required by your policy.
 
-**Ed25519 signing key (compatibility example)**
+**RSA-3072 signing key for workflows that require RSA.** [RFC 9580 §12.4](https://www.rfc-editor.org/rfc/rfc9580.html#section-12.4) discourages generating new RSA keys. When compatibility requires a new one, the minimum is 3072 bits.
+
+```sh
+gpg --quick-generate-key "YOUR_NAME <YOUR_VERIFIED_EMAIL>" rsa3072 sign "YOUR_EXPIRY"
+```
+
+**Optional Ed25519 compatibility example**
 
 ```sh
 gpg --quick-generate-key "YOUR_NAME <YOUR_VERIFIED_EMAIL>" ed25519 sign "YOUR_EXPIRY"
 ```
 
-**RSA 4096 signing key (classical option where compatibility requires it)**
-
-```sh
-gpg --quick-generate-key "YOUR_NAME <YOUR_VERIFIED_EMAIL>" rsa4096 sign "YOUR_EXPIRY"
-```
-
-Both commands create a primary key for signing; certification capability is included for a primary key. Neither creates an encryption subkey. Ed25519 has fixed parameters, while `rsa4096` explicitly selects a 4096-bit RSA key. The `sign` argument selects signing rather than encryption or authentication use. These commands do not change GnuPG's global generation defaults.
+Each command creates a signing-capable primary key with certification capability. Neither adds an encryption subkey or changes GnuPG’s global defaults.
 
 Use GnuPG's interactive prompt to set a strong passphrase. Secure an encrypted backup and revocation certificate. Record the full signing-key fingerprint:
 
@@ -373,7 +365,7 @@ The table gives classical strength estimates published before the December 2026 
 
 | Signing algorithm | Size or curve | Strength and selection guidance |
 | --- | --- | --- |
-| RSA | 2048, 3072, or 4096 bits | About 112 bits at 2048 and 128 bits at 3072. RFC 9580 discourages generating new RSA keys and requires at least 3072 bits if one is generated. Reserve RSA 4096 for workflows that require it. |
+| RSA | 2048, 3072, or 4096 bits | About 112 bits at 2048 and 128 bits at 3072. RFC 9580 discourages generating new RSA keys and requires at least 3072 bits if one is generated. The compatibility example uses RSA-3072. |
 | EdDSA with Ed25519 | Fixed parameters; 32-byte encoded public-key value | About 128 bits. Ed25519 has no larger key-size setting. |
 | EdDSA with ~~Ed448~~ | Fixed parameters; 57-byte encoded public-key value | About 224 bits of security. GitHub rejected the tested GnuPG 2.5.24 certificate using algorithm ID 22 and v5 packets; see the [dated matrix](#appendix--gpg-verification-matrix). This result does not cover all Ed448 formats. |
 | ECDSA | NIST P-256, P-384, or P-521; GnuPG names `nistp256`, `nistp384`, `nistp521` | About 128, 192, or 256 bits of security, respectively. Other curves, such as Brainpool or secp256k1, depend on the build; do not assume GitHub accepts every curve. |
@@ -398,9 +390,9 @@ These are **not prerequisites** for the minimum native SSH signing route above.
 After choosing an agent and ensuring it is running, load the signing private key:
 
 ```sh
-ssh-add "$HOME/.ssh/id_ed25519_signing"
+ssh-add "$HOME/.ssh/id_rsa_signing"
 ssh-add -l
-git config --local user.signingkey "$HOME/.ssh/id_ed25519_signing.pub"
+git config --local user.signingkey "$HOME/.ssh/id_rsa_signing.pub"
 ```
 
 The `.pub` setting is intentional **only in this agent-backed variant**. The matching private key must be available through that agent. The agent can reduce repeated unlocking. macOS Keychain passphrase storage is another optional choice; Windows has a native ssh-agent service. Follow the companion [GitHub SSH Login Guide](github-ssh-login.md) for optional platform instructions, substituting the signing key filename.
@@ -611,7 +603,7 @@ This reference explains terms used in this commit signing guide. It adds no requ
 | RSA | Rivest–Shamir–Adleman: a public-key algorithm usable for authentication and signing. Its key format does not determine its signature hash. |
 | DSA | Digital Signature Algorithm: a legacy signature scheme. GitHub does not support DSA SSH keys; this SSH restriction is distinct from its GPG-key support. |
 | ECDSA | Elliptic Curve Digital Signature Algorithm: a classical signature scheme whose curve determines its parameters, distinct from Ed25519. |
-| Ed25519 | A signature scheme in the Edwards-curve Digital Signature Algorithm family; the example key type in these guides. |
+| Ed25519 | A signature scheme in the Edwards-curve Digital Signature Algorithm family. It uses fixed parameters. |
 | EdDSA / Ed448 | Edwards-curve Digital Signature Algorithm is a signature family. Ed448 is a fixed-parameter scheme in that family; tool support does not establish GitHub format compatibility. |
 | ECDH / cv25519 / cv448 | Elliptic Curve Diffie–Hellman is key agreement. The named GnuPG encryption curves do not provide commit-signing capability. |
 | ElGamal | A legacy encryption algorithm. RFC 9580 prohibits generating new OpenPGP ElGamal keys. |
