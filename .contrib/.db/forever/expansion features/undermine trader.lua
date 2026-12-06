@@ -117,6 +117,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 						},{
 							hqt(83959, name(HEADERS.NPC, 14354)),	-- Pusillin
 							hqt(83960, name(HEADERS.NPC, 14327)),	-- Lethtendris
+							hqt(83961, name(HEADERS.NPC, 13280)),	-- Hydrospawn
 						}),
 					}),
 					inst(246, {	-- Scholomance
