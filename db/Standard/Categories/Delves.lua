@@ -3810,7 +3810,10 @@ q(98566,{repeatable=1}),
 q(97241,{coords={
 [2647]={{77.9,62.7},{78,51.4},{79.7,55.2},{82.9,65.6},{84.3,54.1}}},providers={{"o",649924},{"o",649937},{"o",649938},{"o",649939},{"o",649940}}}),
 flt(50,{
-i(271156,{spellID=1288723})})}),
+o(644835,{type="AsGenericObjectContainer",g={
+o(644835,{type="AsSubGenericObject"}),
+o(674213,{type="AsSubGenericObject"}),
+i(271156,{spellID=1288723})}})})}),
 h(-47,{
 i(285801,{spellID=1318437,sym={{"select","symselector",3,4},{"exclude","itemID",251884,251935,251885}}})}),
 h(-56,{

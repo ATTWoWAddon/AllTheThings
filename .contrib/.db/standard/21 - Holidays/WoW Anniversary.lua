@@ -4234,7 +4234,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 	n(WOW_ANNIVERSARY_TWENTYTWO, {
 		timeline = { ADDED_12_1_5 },
 		groups = appendAllGroups({}, sharedData({
-			timeline = { ADDED_12_1_5, REMOVED_12_1_7 },
+			timeline = { ADDED_12_1_5, "removed 12.1.7.99999" },
 		}, {	-- One-Time Content
 			ach(63714),	-- WoW's 22nd Anniversary
 		}), {	-- Recurring Content

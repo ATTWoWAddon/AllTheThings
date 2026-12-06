@@ -38797,7 +38797,7 @@ q(95441,{coords={
 [2339]={{49.5,31.6}},
 [2393]={{58.7,70.8}}},qgs={230246},repeatable=1}),
 q(95442,{coords={
-[2112]={{55.3,43.8}}},qgs={261308},repeatable=1,sourceQuests={95441}}),
+[2112]={{55.3,43.8}}},qgs={261308},qis={289332},repeatable=1,sourceQuests={95441}}),
 q(95443,{coords={
 [18]={{13.8,56.5}}},qgs={261308},repeatable=1,sourceQuests={95442}}),
 q(95444,{coords={

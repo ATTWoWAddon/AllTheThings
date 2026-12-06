@@ -17000,7 +17000,7 @@ crit(70548,{achID=40991,e=242,id=1,providers={{"n",225252}}}),
 crit(70551,{achID=40991,e=242,id=4,providers={{"n",228530}}})}}),
 ach(40985,{e=242,maps={71},g={
 crit(70582,{achID=40976,e=242,id=1})}}),
-ach(40986,{e=242,maps={71}}),
+ach(40986,{crs={224220},e=242,maps={71}}),
 ach(40992,{e=242,maps={71},g={
 crit(70586,{achID=40976,e=242,id=5})}}),
 ach(40989,{e=242,maps={71},providers={{"i",224157}},g={
@@ -17620,8 +17620,7 @@ o(456032,{coords={
 [71]={{63.2,52}}},description="Right by Farmer Yoon, near the Mount Mania.",e=242,questID=83833,g={
 i(226361,{b=1,e=242})}}),
 o(456041,{coords={
-[71]={{63.6,47.8}}},description="Next to the outhouse behind the Fashion Show platform.",e=242,g={
-i(226236,{e=242})}}),
+[71]={{63.6,47.8}}},description="Next to the outhouse behind the Fashion Show platform.",e=242,qis={226236}}),
 i(226232,{description="Drops from any of the Anniversary World Bosses.",e=242}),
 i(226233,{description="Drops from any of the Anniversary World Bosses.",e=242}),
 o(456036,{coords={
@@ -18222,5 +18221,5 @@ s(298626,253160,{cost={{"c",1166,50}},e=242,f=2,loc=40}),
 s(298625,253159,{cost={{"c",1166,50}},e=242,f=2,loc=41}),
 s(298623,253157,{cost={{"c",1166,30}},e=242,f=2,loc=46})}})}})}}),
 h(-798,{awp=120105,e=242,g={
-ach(63714,{e=242,rwp=120107,u=2})}})}})}})
+ach(63714,{e=242,rwp=120107})}})}})}})
 end)
