@@ -1,0 +1,166 @@
+name: Parser Distribution
+
+on:
+  push:
+    branches: [master, CI-test]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+    inputs:
+      target_sha:
+        description: Full commit SHA on master to rebuild (defaults to the current tip)
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  source:
+    # A manual run always takes its workflow and build tools from master.
+    if: github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.select.outputs.sha }}
+      trusted: ${{ steps.select.outputs.trusted }}
+    steps:
+      - name: Select source commit
+        id: select
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          TARGET_SHA: ${{ inputs.target_sha }}
+          TRUSTED: >-
+            ${{ github.repository == 'ATTWoWAddon/AllTheThings' &&
+                ((github.event_name == 'push' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/CI-test')) ||
+                 (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master')) }}
+        run: |
+          sha=${TARGET_SHA:-$HEAD_SHA}
+          if [[ ! $sha =~ ^[0-9a-f]{40}$ ]]; then
+            echo 'Expected a full lowercase Git SHA-1.' >&2
+            exit 1
+          fi
+          if [[ -n $TARGET_SHA ]]; then
+            status=$(gh api "repos/$GITHUB_REPOSITORY/compare/$sha...$GITHUB_SHA?per_page=1" --jq .status)
+            if [[ $status != ahead && $status != identical ]]; then
+              echo 'The requested commit must be reachable from master.' >&2
+              exit 1
+            fi
+          fi
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "trusted=$TRUSTED" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: source
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out source data and Parser
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.source.outputs.sha }}
+          path: source
+          persist-credentials: false
+      - name: Check out build tools from the workflow revision
+        uses: actions/checkout@v7
+        with:
+          path: tools
+          sparse-checkout: .contrib/db-sync
+          persist-credentials: false
+      - name: Build and verify the DB bundle
+        shell: pwsh
+        env:
+          SOURCE_SHA: ${{ needs.source.outputs.sha }}
+        run: |
+          $options = @()
+          if ($env:GITHUB_EVENT_NAME -eq 'pull_request') { $options += '--allow-drift' }
+          python tools/.contrib/db-sync/build_bundle.py --repo source --output "$env:RUNNER_TEMP/db-assets" --commit $env:SOURCE_SHA @options
+      - name: Upload the commit-matched pair
+        uses: actions/upload-artifact@v7
+        with:
+          name: db-bundle-sha1-${{ needs.source.outputs.sha }}
+          path: |
+            ${{ runner.temp }}/db-assets/db-sha1-${{ needs.source.outputs.sha }}.zip
+            ${{ runner.temp }}/db-assets/db-sha1-${{ needs.source.outputs.sha }}.sha256
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 7
+      - name: Record both verified file hashes
+        id: proof
+        if: needs.source.outputs.trusted == 'true'
+        shell: pwsh
+        env:
+          SOURCE_SHA: ${{ needs.source.outputs.sha }}
+        run: |
+          $base = Join-Path $env:RUNNER_TEMP "db-assets/db-sha1-$env:SOURCE_SHA"
+          $zip = (Get-FileHash -Algorithm SHA256 -LiteralPath "$base.zip").Hash.ToLowerInvariant()
+          $manifest = (Get-FileHash -Algorithm SHA256 -LiteralPath "$base.sha256").Hash.ToLowerInvariant()
+          "name=db-proof-sha1-$env:SOURCE_SHA-$zip-$manifest" >> $env:GITHUB_OUTPUT
+      - name: Upload the public receipt for the DB repository
+        if: steps.proof.outputs.name != ''
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ steps.proof.outputs.name }}
+          path: ${{ runner.temp }}/db-assets/db-sha1-${{ needs.source.outputs.sha }}.sha256
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 7
+
+  verify:
+    needs: [source, build]
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - name: Check out the commit being verified
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.source.outputs.sha }}
+          path: source
+          persist-credentials: false
+      - name: Check out sync and test tools from the workflow revision
+        uses: actions/checkout@v7
+        with:
+          path: tools
+          sparse-checkout: |
+            .contrib/db-sync
+            .githooks
+            tests/db_sync
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Run DB sync tests
+        working-directory: tools
+        run: python -m unittest discover -s tests/db_sync -p "test_*.py"
+      - name: Switch between live distribution channels
+        working-directory: source
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TRUSTED: ${{ needs.source.outputs.trusted }}
+          SOURCE_SHA: ${{ needs.source.outputs.sha }}
+        run: |
+          channels=(repo actions)
+          if [[ $TRUSTED == true ]]; then
+            tag="db-$SOURCE_SHA"
+            prefix="db-sha1-$SOURCE_SHA"
+            if gh api "repos/ATTWoWAddon/AllTheThings-DB/releases/tags/$tag" > "$RUNNER_TEMP/db-release.json" &&
+              jq -e --arg tag "$tag" --arg prefix "$prefix" '
+                .tag_name == $tag and .draft == false and
+                ([.assets[] | select(.state == "uploaded") | .name] |
+                  (index($prefix + ".zip") != null and index($prefix + ".sha256") != null))
+              ' "$RUNNER_TEMP/db-release.json" > /dev/null; then
+              channels+=(release)
+            else
+              echo "Public DB release verification pending for $tag. Checking repo and Actions." >> "$GITHUB_STEP_SUMMARY"
+            fi
+          fi
+          python ../tools/tests/db_sync/verify_distribution.py --channels "${channels[@]}"
