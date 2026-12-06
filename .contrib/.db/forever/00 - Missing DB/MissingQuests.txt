@@ -901,7 +901,6 @@ q(83822),	-- 	 CLASSIC:The Fallen Knight	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(83823),	-- CLASSIC:A Lesson in Violence	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(83935),	-- 	 CLASSIC:Clearing the Path	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(83936),	-- 	 CLASSIC:Dalton's Quest	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(83959),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(83960),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(83961),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(83962),	-- TBC:	 WOTLK:	 CATA:	 MOP:

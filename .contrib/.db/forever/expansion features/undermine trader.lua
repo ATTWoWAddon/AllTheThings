@@ -108,6 +108,16 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 							hqt(83958, name(HEADERS.NPC, 10363)),	-- General Drakkisath
 						}),
 					}),
+					inst(230, {	-- Dire Maul
+						maps = {
+							MAP.DIRE_MAUL_WARPWOOD_QUARTER,
+						},
+						groups = sharedData({
+							isDaily = true,
+						},{
+							hqt(83959, name(HEADERS.NPC, 14354)),	-- Pusillin
+						}),
+					}),
 					inst(246, {	-- Scholomance
 						mapID = MAP.SCHOLOMANCE,
 						groups = sharedData({

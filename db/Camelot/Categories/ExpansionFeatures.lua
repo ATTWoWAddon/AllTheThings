@@ -1531,6 +1531,8 @@ hqt(83955,{an="n:9816",isDaily=1}),
 hqt(83956,{an="n:10429",isDaily=1}),
 hqt(83957,{an="n:10430",isDaily=1}),
 hqt(83958,{an="n:10363",isDaily=1})}}),
+inst(230,{mapID=239,g={
+hqt(83959,{an="n:14354",isDaily=1})}}),
 inst(246,{mapID=476,g={
 hqt(83971,{an="n:10506",isDaily=1}),
 hqt(83972,{an="n:10503",isDaily=1}),
