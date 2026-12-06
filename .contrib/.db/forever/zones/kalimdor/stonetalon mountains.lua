@@ -881,6 +881,7 @@ maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 					{ 36.2, 18.8, MAP.STONETALON_MOUNTAINS },
 					{ 36.6, 14.6, MAP.STONETALON_MOUNTAINS },
 				},
+				races = HORDE_ONLY,
 				groups = {
 					i(284403, {	-- Shapeshifting Sentinel's Strides
 						timeline = { TIMELINE.ADDED_1_60_1 },
