@@ -408,7 +408,8 @@ local function TrySwapFromCache(self)
 		-- never built, allow rebuild
 		-- app.PrintDebug("newData:rebuild")
 		return
-	elseif header._lastshown < expired then
+	elseif header._lastshown < expired or not header.TLUG then
+		-- (no TLUG: its Update was still in progress when it was swapped out)
 		-- app.PrintDebug("Do update for cached map",mapID,header._lastshown,expired)
 		-- we don't necessarily need to wipe the data, it would just need a force update if used again
 		self.HasPendingUpdate = true
@@ -450,6 +451,8 @@ app:CreateWindow("MiniList", {
 	SettingsOrder = 2,
 	AllowCompleteSound = true,
 	SettingsName = L.MINI_LIST,
+	-- The full Update of a big zone or instance is spread over a few frames
+	PausableUpdate = true,
 	-- IsTopLevel = true,
 	-- Preload = true,
 	-- Debugging = true,

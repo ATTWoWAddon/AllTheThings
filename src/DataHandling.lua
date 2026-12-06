@@ -653,6 +653,8 @@ local function CancelPausableUpdate(update)
 	end
 	update.deferred = nil
 	ReleaseUpdate(update)
+	-- (as if it was never Updated, for whoever looks at the group later, e.g. a Mini List's data which is shown again)
+	update.group.TLUG = nil
 end
 app.CancelPausableUpdate = CancelPausableUpdate
 -- Whether the Update which is running right now can pause. A group's OnUpdate which has a lot to do
@@ -703,6 +705,7 @@ app.StartPausableUpdate = function(group)
 	if existing then CancelPausableUpdate(existing) end
 	local update = {
 		window = window,
+		group = group,
 		co = c_create(function() TopLevelUpdateGroup(group) end),
 	}
 	PausedUpdates[window] = update

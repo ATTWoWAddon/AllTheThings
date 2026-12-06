@@ -1941,6 +1941,12 @@ end
 local function ContinuePausedUpdate(self, update)
 	-- replaced or finished in the meantime
 	if self.__pausedUpdate ~= update then return end
+	-- the window got other data in the meantime (a Mini List in another zone): that one has yet to be Updated
+	if update.group ~= self.data then
+		app.CancelPausableUpdate(update)
+		self.__pausedUpdate = nil
+		return
+	end
 	local budget = PAUSED_UPDATE_BUDGET_MS
 	if not self:IsShown() then
 		-- nobody is waiting for it
@@ -1950,14 +1956,16 @@ local function ContinuePausedUpdate(self, update)
 		end
 		budget = PAUSED_UPDATE_BUDGET_HIDDEN_MS
 	end
+	-- (the rows are built in a frame of their own: together with the last part of the Update that frame would be too long)
+	if update.walked then
+		CompletePausedUpdate(self, update)
+		return
+	end
 	self:ToggleExtraFilters(true)
 	local done = app.ContinuePausableUpdate(update, budget)
 	self:ToggleExtraFilters()
-	if done then
-		CompletePausedUpdate(self, update)
-	else
-		PausedUpdateRunner.RepeatNextFrame()
-	end
+	if done then update.walked = true end
+	PausedUpdateRunner.RepeatNextFrame()
 end
 local function StartPausedUpdate(self)
 	if not PausedUpdateRunner then PausedUpdateRunner = app.CreateRunner("window-update") end
@@ -2245,11 +2253,15 @@ local FieldDefaults = {
 				if self.PausableUpdate and not self.__syncUpdate then
 					-- The full Update is done over many frames: start it, unless there's one in progress which is still good
 					data.expanded = true;
-					if forced or not self.__pausedUpdate then StartPausedUpdate(self) end
-					-- Keep the current rows until it is done
+					local pausedUpdate = self.__pausedUpdate
+					local otherData = pausedUpdate and pausedUpdate.group ~= data
+					if forced or not pausedUpdate or otherData then StartPausedUpdate(self) end
+					-- Keep the current rows until it is done, unless they are of other data
 					if not rowData then
 						rowData = {}
 						self.rowData = rowData
+					elseif #rowData > 0 and (otherData or rowData[1] ~= data) then
+						wipearray(rowData)
 					end
 					if #rowData < 1 then rowData[1] = data end
 					return true
