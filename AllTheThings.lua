@@ -1654,15 +1654,20 @@ app:RegisterFuncEvent("PLAYER_LOGIN", function(addonName)
 	app.HandleEvent("OnAfterSavedVariablesAvailable", currentCharacter, accountWideData, characterData);
 
 	-- Determine the load style for ATT data
-	if AllTheThingsSavedVariables.LoadStyle == 1 then
+	-- Progressive is the default: each handler which builds or caches data runs in its own frame, instead of all
+	-- of them freezing the game in the login frame. LoadStyle 0 (Instant) is only used when chosen via the command
+	local loadStyle = AllTheThingsSavedVariables.LoadStyle
+	if loadStyle ~= 0 then
 		app.DesignateRunnerEvent("OnBuildDataCache")
 		app.DesignateRunnerEvent("OnBuildHiddenDataCache")
 		app.DesignateRunnerEvent("OnDataCached")
 		app.DesignateRunnerEvent("OnHiddenDataCached")
+	end
+	if loadStyle == 1 then
 		app.AddEventHandler("OnStartup", function()
 			app.print((LFG_LIST_LOADING or "Loading..."),DONE)
 		end)
-		-- reminder in chat if using progressive loading
+		-- reminder in chat if progressive loading was chosen via the command
 		app.print((UNIT_NAMEPLATES_THREAT_DISPLAY_PROGRESSIVE or "Progressive"),(LFG_LIST_LOADING or "Loading..."),"Toggle via /att use-progressive-loading")
 	end
 

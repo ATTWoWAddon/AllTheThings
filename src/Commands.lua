@@ -259,7 +259,8 @@ end, {
 })
 -- Add a Command that lets players toggle how ATT loads to potentially facilitate script timeout restrictions
 app.ChatCommands.Add("use-progressive-loading", function(args)
-	local newLoadStyle = AllTheThingsSavedVariables.LoadStyle == 1 and 0 or 1
+	-- Progressive is the default, so anything other than Instant (0) switches to Instant
+	local newLoadStyle = AllTheThingsSavedVariables.LoadStyle == 0 and 1 or 0
 	AllTheThingsSavedVariables.LoadStyle = newLoadStyle
 	-- ATT Loading Style : [Progressive/Instant]
 	app.print(newLoadStyle == 1 and (UNIT_NAMEPLATES_THREAT_DISPLAY_PROGRESSIVE or "Progressive") or (SPELL_CAST_TIME_INSTANT_NO_MANA or "Instant"),(LFG_LIST_LOADING or "Loading..."))
