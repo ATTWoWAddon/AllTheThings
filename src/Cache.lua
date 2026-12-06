@@ -730,18 +730,18 @@ app.CacheFields = CacheFields;
 -- If anything else needs to cache fields while this is paused, the paused caching is finished first (without pausing).
 local c_running, c_resume, c_status = coroutine.running, coroutine.resume, coroutine.status
 local PausableCoroutine, PausableCheck
-app.CacheFieldsPausable = function(group, check)
+app.CacheFieldsPausable = function(group, check, skipMapCaching)
 	local co = c_running()
 	if not co then
 		-- not in a coroutine, so it cannot pause
-		return CacheFields(group)
+		return CacheFields(group, skipMapCaching)
 	end
 	-- (when this coroutine is being finished early, nothing is allowed to pause anymore)
 	if PausableCoroutine ~= co then
 		PausableCoroutine, PausableCheck = co, check
 	end
 	PauseCheck = PausableCheck
-	CacheFields(group)
+	CacheFields(group, skipMapCaching)
 	PauseCheck = nil
 	if PausableCheck then PausableCoroutine = nil end
 	return group

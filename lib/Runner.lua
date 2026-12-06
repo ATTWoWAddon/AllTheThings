@@ -10,6 +10,7 @@ local _, app = ...;
 --- @type function,function,function,function,function,function,function,function,function,function,function,
 local math_max, tonumber, unpack, coroutine, type, select, tremove, pcall,xpcall, C_Timer_After,GetTimePreciseSec
 	= math.max, tonumber, unpack, coroutine, type, select, tremove, pcall,xpcall, C_Timer.After,GetTimePreciseSec
+local debugprofilestop = debugprofilestop
 --- @type function,function,function,function,
 local c_create, c_yield, c_resume, c_status
 	= coroutine.create, coroutine.yield, coroutine.resume, coroutine.status;
@@ -376,6 +377,36 @@ local function CreateRunner(name)
 		else
 			Runner.Run(SetPerFrame, count);
 		end
+	end
+
+	-- Adds a function whose work may take many frames. It runs inside a coroutine and is called with a 'pause'
+	-- function followed by the given parameters. It should call pause() often (e.g. for each item of a loop):
+	-- once the function has used 'budgetMs' milliseconds of a frame, that call returns on the next frame.
+	-- The functions queued behind it wait until it is done.
+	Runner.RunPausable = function(func, budgetMs, ...)
+		if type(func) ~= "function" then
+			error("Must be a 'function' type!")
+		end
+		local started, calls = 0, 0
+		local function pause()
+			-- only look at the clock every so often, so that pause() is cheap to call
+			calls = calls + 1
+			if calls >= 50 then
+				calls = 0
+				if debugprofilestop() - started >= budgetMs then c_yield() end
+			end
+		end
+		local co = c_create(func)
+		Runner.Run(function(...)
+			started = debugprofilestop()
+			-- (the parameters are only received by the function the first time)
+			local ok, msg = c_resume(co, pause, ...)
+			if not ok then
+				err(msg)
+			elseif c_status(co) ~= "dead" then
+				RepeatStep = true
+			end
+		end, ...)
 	end
 
 	Runner.Reset = Reset -- for testing
