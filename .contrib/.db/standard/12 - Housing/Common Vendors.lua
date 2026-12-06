@@ -605,6 +605,7 @@ root(ROOTS.Housing, {
 			257257,	-- Merki <Decor Vendor> [Razorwind Shores]
 		},
 		groups = {
+			i(287521, {timeline = { ADDED_12_1_7 }}),	-- Counterspiral Wooden Stairs (DECOR!)
 			i(280148),	-- Large Triangular Wooden Tile (DECOR!)
 			i(280144),	-- Large Wooden Floor Tile (DECOR!)
 			i(280160),	-- Large Wooden Wall Tile (DECOR!)

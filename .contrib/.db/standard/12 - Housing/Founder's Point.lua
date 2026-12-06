@@ -296,7 +296,7 @@ root(ROOTS.Housing, m(FOUNDERS_POINT, {
 			n(255216, {	-- Balen Starfinder <Decor Vendor>
 				coord = { 52.2, 37.8, FOUNDERS_POINT },
 			}),
-			n(257321, {	-- Devin Slatesmith <Decor Vendor>
+			n(257332, {	-- Devin Slatesmith <Decor Vendor>
 				coord = { 52.0, 38.6, FOUNDERS_POINT },
 			}),
 			n(255213, {	-- Faarden the Builder <Decor Vendor>
