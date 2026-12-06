@@ -2175,6 +2175,7 @@ localize(ObjectNames, {
 	[656405] = "Tesouro de Anastácia",
 	[656789] = "Caixote de Entrega Perdido",
 	[657380] = "Folha-prata",
+	[657382] = "Botão-da-paz",
 	[657383] = "Raiz-telúrica",
 	[658115] = "Caixote de Entrega Perdido",
 	[658116] = "Caixote de Entrega Perdido",

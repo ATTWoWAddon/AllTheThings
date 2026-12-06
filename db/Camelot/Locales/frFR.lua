@@ -2285,6 +2285,7 @@ localize(ObjectNames, {
 	[656789] = "Caisse perdue",
 	[656815] = "Vieille penderie",
 	[657380] = "Feuillargent",
+	[657382] = "Pacifique",
 	[657383] = "Terrestrine",
 	[658115] = "Caisse perdue",
 	[658116] = "Caisse perdue",

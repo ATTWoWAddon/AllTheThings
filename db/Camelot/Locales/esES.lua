@@ -2340,6 +2340,7 @@ localize(ObjectNames, {
 	[656405] = "Alijo de Anastasia",
 	[656789] = "Cajón de transporte perdido",
 	[657380] = "Hojaplata",
+	[657382] = "Flor de paz",
 	[657383] = "Raíz de tierra",
 	[658115] = "Cajón de transporte perdido",
 	[658116] = "Cajón de transporte perdido",

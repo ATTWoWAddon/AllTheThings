@@ -566,6 +566,7 @@ o(1623,{learnedAt=115,maps={1413,1417,1418,1424,1431,1434,1437,1440,1441,1442,14
 o(656160,{awp=16001,maps={1411,1412,1420,1426,1429,1438},requireSkill=182,sym={{"gather","itemID",2447}}}),
 o(656161,{awp=16001,maps={1411,1412,1420,1426,1429,1438},requireSkill=182,sym={{"gather","itemID",765}}}),
 o(657380,{awp=16001,maps={1411,1412,1420,1421,2521},requireSkill=182,sym={{"gather","itemID",765,268415}}}),
+o(657382,{awp=16001,maps={1411,1412,1420,1421,2521},requireSkill=182,sym={{"gather","itemID",2447,268415}}}),
 o(657383,{awp=16001,maps={1411,1412,1420,1421,2521},requireSkill=182,sym={{"gather","itemID",2449}}}),
 o(566786,{awp=16001,maps={2482},requireSkill=182,sym={{"gather","itemID",248821,13465,249274,248822}}}),
 o(566788,{awp=16001,maps={2482},requireSkill=182,sym={{"gather","itemID",248823,13463,249274,248822}}})}})}),

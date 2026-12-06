@@ -705,6 +705,20 @@ profession(HERBALISM, {
 				268415	-- Commonplace Herb Seeds
 			),
 		}),
+		o(657382, {	-- Peacebloom
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.ZEPHRAS_ISLE,
+				MAP.MULGORE,
+				MAP.DUROTAR,
+				MAP.TIRISFAL_GLADES,
+				MAP.SILVERPINE_FOREST,
+			},
+			sym = gather(
+				2447,	-- Peacebloom
+				268415	-- Commonplace Herb Seeds
+			),
+		}),
 		o(657383, {	-- Earthroot
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = {
