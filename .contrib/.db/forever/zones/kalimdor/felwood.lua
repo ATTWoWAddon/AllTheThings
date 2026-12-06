@@ -116,9 +116,19 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 				groups = {
 					objective(1, {	-- 0/8 Putrescent Bear Organs
 						provider = { "i", 277958 },	-- Putrescent Bear Organs
+						crs = {
+							8956,	-- Angerclaw Bear
+							8957,	-- Angerclaw Grizzly
+							8958,	-- Angerclaw Mauler
+						},
 					}),
 					objective(2, {	-- 0/10 Putrescent Wolf Organs
 						provider = { "i", 277959 },	-- Putrescent Wolf Organs
+						crs = {
+							8961,	-- Felpaw Ravager
+							8960,	-- Felpaw Scavenger
+							8959,	-- Felpaw Wolf
+						},
 					}),
 				},
 			}),
@@ -211,6 +221,8 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 				groups = {
 					objective(1, {	-- 0/1 Bloodmaw's Basher
 						provider = { "i", 236631 },	-- Bloodmaw's Basher
+						coord = { 62.5, 7.5, MAP.FELWOOD },
+						cr = 9462,	-- Chieftain Bloodmaw
 					}),
 				},
 			}),
