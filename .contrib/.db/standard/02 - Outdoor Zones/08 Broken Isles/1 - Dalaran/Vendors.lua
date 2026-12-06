@@ -1275,6 +1275,19 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				{"sub", "common_vendor", 29491},	-- Karandonna <Clothier>
 			},
 		}),
+		n(275126, {	-- Sellemental
+			-- TODO: coord 38.1, 41.5 on The Postmaster's Office map; its UiMap ID isn't in the 12.1.7 data yet
+			description = "Click the Mail Tube at 33, 32 to enter the hidden post room.",
+			timeline = { ADDED_12_1_7 },
+			groups = {
+				i(284863, {	-- Premium Parcel, Postage Paid (DECOR!)
+					cost = {
+						{ "c", ORDER_RESOURCES, 200 },
+						{ "g", 5000000 },	-- 500g
+					},
+				}),
+			},
+		}),
 		n(93543, {	-- Sminx Glasseye
 			coord = { 39.6, 35.1, LEGION_DALARAN },
 			groups = {
