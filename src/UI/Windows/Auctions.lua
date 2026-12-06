@@ -69,7 +69,8 @@ end
 app.GetAuctionPrice = function(itemID)
 	if not itemID then return; end
 	local price = (AllTheThingsAuctionMarketData or marketData)[itemID] or (AllTheThingsAuctionData or auctionData)[itemID];
-	if price and price > 0 and price < GoldCap then
+	-- older scans stored item links here instead of prices
+	if type(price) == "number" and price > 0 and price < GoldCap then
 		return price;
 	end
 end

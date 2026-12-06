@@ -544,12 +544,16 @@ app.AddEventHandler("OnLoad", function()
 		local FilterCharacter = app.Modules.Filter.Filters.RecursiveCharacterRequirementsFilter
 		local showAll = app.MODE_DEBUG_OR_ACCOUNT
 		local texts = {}
+		local issecretvalue = app.WOWAPI.issecretvalue
 		local ref, text
 		for i=1,#refs do
 			ref = refs[i]
 			if ref.parent then
 				text = GenerateSourcePath(ref, 1)
-				if not FilterCharacter(ref) then
+				-- names the game marks secret (e.g. during combat) can't be sorted or abbreviated
+				if not text or issecretvalue(text) then
+					-- skip it
+				elseif not FilterCharacter(ref) then
 					-- another race/faction: only listed when showing everything (Account/Debug mode)
 					if showAll then texts[#texts + 1] = text..NotCurrentCharacterTexture end
 				else
