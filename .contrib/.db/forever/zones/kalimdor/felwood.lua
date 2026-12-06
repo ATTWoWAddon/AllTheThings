@@ -1427,6 +1427,22 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 			}),
 		}),
 		n(VENDORS, {
+			n(10379, {	-- Altsoba Ragetotem <Weapon Merchant>
+				coord = { 34.8, 53.0, MAP.FELWOOD },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2527,	-- Battle Staff
+					2523,	-- Bullova
+					2522,	-- Crescent Axe
+					2530,	-- Francisca
+					2531,	-- Great Axe
+					2532,	-- Morning Star
+					2524,	-- Truncheon
+					2525,	-- War Hammer
+					2533,	-- War Maul
+					2535,	-- War Staff
+				}},
+			}),
 			n(2806, {	-- Bale <General Goods>
 				coord = { 34.8, 53.2, MAP.FELWOOD },
 				races = HORDE_ONLY,
