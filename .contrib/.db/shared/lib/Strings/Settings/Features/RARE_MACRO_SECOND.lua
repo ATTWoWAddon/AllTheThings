@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Not every Rare fits in one macro, so the rest are in the 'ATT Rares 2' macro.",
 		de = "Nicht alle seltenen Gegner passen in ein Makro, daher steht der Rest im Makro 'ATT Rares 2'.",	-- TODO: verify it.
-		es = "No todos los raros caben en una macro, así que el resto está en la macro 'ATT Rares 2'.",	-- TODO: verify it.
-		mx = "No todos los raros caben en una macro, así que el resto está en la macro 'ATT Rares 2'.",	-- TODO: verify it.
+		es = "No todos los raros caben en una macro, así que el resto está en la macro 'ATT Rares 2'.",
+		mx = "No todos los raros caben en una macro, así que el resto está en la macro 'ATT Rares 2'.",
 		fr = "Tous les rares ne tiennent pas dans une macro : le reste est dans la macro 'ATT Rares 2'.",	-- TODO: verify it.
 		it = "Non tutti i rari entrano in una macro, quindi il resto è nella macro 'ATT Rares 2'.",	-- TODO: verify it.
 		ko = "모든 희귀 몬스터가 매크로 하나에 들어가지 않아 나머지는 'ATT Rares 2' 매크로에 있습니다.",	-- TODO: verify it.

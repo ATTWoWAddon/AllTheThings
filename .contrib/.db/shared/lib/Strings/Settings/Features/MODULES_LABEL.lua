@@ -5,7 +5,7 @@ createLocalizationString({
 	text = {
 		en = "Modules & Mini Lists",
 		de = "Module & Mini Listen",	-- TODO: verify it.
-		es = "Módulos y Mini Listas",
+		es = "Módulos y Minilistas",
 		mx = "Módulos y Mini Listas",
 		fr = "Modules & mini-listes",
 		it = "Moduli e Mini Liste",	-- TODO: verify it.

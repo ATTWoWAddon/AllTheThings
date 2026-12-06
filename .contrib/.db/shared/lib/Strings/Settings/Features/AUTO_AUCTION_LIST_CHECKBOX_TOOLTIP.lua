@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Enable this option if you want to automatically open the Auction List when you open the auction house.\n\nShortcut Command: /attauctions",
 		de = "Aktiviere diese Option, um die Auktionsliste automatisch zu öffnen, wenn Ihr das Auktionshaus öffnet.\n\nKurzbefehl: /attauctions",	-- TODO: verify it.
-		es = "Activa esta opción si quieres que la lista de subastas se abra automáticamente al abrir la casa de subastas.\n\nComando de acceso directo: /attauctions",	-- TODO: verify it.
-		mx = "Activa esta opción si quieres que la lista de subastas se abra automáticamente al abrir la casa de subastas.\n\nComando de acceso directo: /attauctions",	-- TODO: verify it.
+		es = "Activa esta opción si quieres que la lista de subastas se abra automáticamente al abrir la casa de subastas.\n\nComando de acceso directo: /attauctions",
+		mx = "Activa esta opción si quieres que la lista de subastas se abra automáticamente al abrir la casa de subastas.\n\nComando de acceso directo: /attauctions",
 		fr = "Activer cette option si vous souhaitez ouvrir automatiquement la liste des enchères lorsque vous ouvrez l'hôtel des ventes.\n\nCommande raccourcie : /attauctions",	-- TODO: verify it.
 		it = "Attiva questa opzione se vuoi aprire automaticamente la lista delle aste quando apri la casa d'aste.\n\nComando rapido: /attauctions",	-- TODO: verify it.
 		ko = "경매장을 열 때 경매 목록을 자동으로 열려면 이 옵션을 활성화하세요.\n\n단축 명령어: /attauctions",	-- TODO: verify it.

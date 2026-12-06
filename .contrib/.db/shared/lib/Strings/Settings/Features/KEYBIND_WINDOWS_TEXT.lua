@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "The keybindings Window 1 to 6 open the windows which you choose here. Bind keys to them in the game's keybindings.",
 		de = "Die Tastenbelegungen Fenster 1 bis 6 öffnen die Fenster, die Ihr hier auswählt. Weist ihnen in der Tastenbelegung des Spiels Tasten zu.",	-- TODO: verify it.
-		es = "Los atajos Ventana 1 a 6 abren las ventanas que elijas aquí. Asígnales teclas en los atajos de teclado del juego.",	-- TODO: verify it.
-		mx = "Los atajos Ventana 1 a 6 abren las ventanas que elijas aquí. Asígnales teclas en los atajos de teclado del juego.",	-- TODO: verify it.
+		es = "Los atajos de ventana del 1 a 6 abren las ventanas que elijas aquí. Asígnales teclas en los atajos de teclado del juego.",
+		mx = "Los atajos de ventana del 1 a 6 abren las ventanas que elijas aquí. Asígnales teclas en los atajos de teclado del juego.",
 		fr = "Les raccourcis Fenêtre 1 à 6 ouvrent les fenêtres choisies ici. Assignez-leur des touches dans les raccourcis du jeu.",	-- TODO: verify it.
 		it = "I tasti Finestra 1-6 aprono le finestre scelte qui. Assegna loro dei tasti nell'assegnazione tasti del gioco.",	-- TODO: verify it.
 		ko = "Window 1~6 단축키는 여기에서 선택한 창을 엽니다. 게임의 단축키 설정에서 키를 지정하세요.",	-- TODO: verify it.

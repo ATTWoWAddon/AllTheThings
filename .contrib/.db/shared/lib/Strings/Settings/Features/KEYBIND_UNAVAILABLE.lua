@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "N/A",
 		de = "N/V",	-- TODO: verify it.
-		es = "N/D",	-- TODO: verify it.
-		mx = "N/D",	-- TODO: verify it.
+		es = "N/D",
+		mx = "N/D",
 		fr = "N/D",	-- TODO: verify it.
 		it = "N/D",	-- TODO: verify it.
 		ko = "없음",	-- TODO: verify it.

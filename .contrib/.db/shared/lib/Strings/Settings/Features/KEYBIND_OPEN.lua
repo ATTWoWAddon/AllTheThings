@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Open Keybindings",
 		de = "Tastenbelegung öffnen",	-- TODO: verify it.
-		es = "Abrir atajos de teclado",	-- TODO: verify it.
-		mx = "Abrir atajos de teclado",	-- TODO: verify it.
+		es = "Abrir atajos de teclado",
+		mx = "Abrir atajos de teclado",
 		fr = "Ouvrir les raccourcis",	-- TODO: verify it.
 		it = "Apri assegnazione tasti",	-- TODO: verify it.
 		ko = "단축키 설정 열기",	-- TODO: verify it.

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Target or point at an NPC first.",
 		de = "Zuerst einen NSC anvisieren oder mit der Maus darauf zeigen.",	-- TODO: verify it.
-		es = "Selecciona o señala primero a un PNJ.",	-- TODO: verify it.
-		mx = "Selecciona o señala primero a un PNJ.",	-- TODO: verify it.
+		es = "Selecciona o señala primero a un PNJ.",
+		mx = "Selecciona o señala primero a un PNJ.",
 		fr = "Ciblez ou survolez d'abord un PNJ.",	-- TODO: verify it.
 		it = "Seleziona o punta prima un PNG.",	-- TODO: verify it.
 		ko = "먼저 NPC를 대상으로 지정하거나 마우스를 올리세요.",	-- TODO: verify it.

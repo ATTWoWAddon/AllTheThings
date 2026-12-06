@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "No free account macro slot.",
 		de = "Kein freier accountweiter Makroplatz.",	-- TODO: verify it.
-		es = "No hay ningún espacio libre para macros de cuenta.",	-- TODO: verify it.
-		mx = "No hay ningún espacio libre para macros de cuenta.",	-- TODO: verify it.
+		es = "No hay ningún espacio libre para macros de cuenta.",
+		mx = "No hay ningún espacio libre para macros de cuenta.",
 		fr = "Aucun emplacement de macro de compte libre.",	-- TODO: verify it.
 		it = "Nessuno spazio libero per le macro dell'account.",	-- TODO: verify it.
 		ko = "빈 계정 매크로 칸이 없습니다.",	-- TODO: verify it.

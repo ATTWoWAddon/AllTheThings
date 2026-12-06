@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "%d Rares fit in the two macros, %d did not (255 characters each).",
 		de = "%d seltene Gegner passen in die beiden Makros, %d nicht (je 255 Zeichen).",	-- TODO: verify it.
-		es = "%d raros caben en las dos macros y %d no (255 caracteres cada una).",	-- TODO: verify it.
-		mx = "%d raros caben en las dos macros y %d no (255 caracteres cada una).",	-- TODO: verify it.
+		es = "%d raros caben en las dos macros y %d no (255 caracteres cada una).",
+		mx = "%d raros caben en las dos macros y %d no (255 caracteres cada una).",
 		fr = "%d rares tiennent dans les deux macros, %d non (255 caractères chacune).",	-- TODO: verify it.
 		it = "%d rari entrano nelle due macro, %d no (255 caratteri ciascuna).",	-- TODO: verify it.
 		ko = "희귀 몬스터 %d개가 두 매크로에 들어갔고, %d개는 들어가지 않았습니다(각 255자).",	-- TODO: verify it.

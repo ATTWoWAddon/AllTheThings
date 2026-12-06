@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Rare Target Macro",
 		de = "Makro zum Anvisieren seltener Gegner",	-- TODO: verify it.
-		es = "Macro para seleccionar raros",	-- TODO: verify it.
-		mx = "Macro para seleccionar raros",	-- TODO: verify it.
+		es = "Macro para seleccionar raros",
+		mx = "Macro para seleccionar raros",
 		fr = "Macro de ciblage des rares",	-- TODO: verify it.
 		it = "Macro per bersagliare i rari",	-- TODO: verify it.
 		ko = "희귀 대상 지정 매크로",	-- TODO: verify it.

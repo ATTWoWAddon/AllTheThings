@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Click this button to copy the URL to get to the All The Things Patreon page.\n\nHere you can see how you can support the AddOn financially!",
 		de = "Klicke auf diese Schaltfläche, um den Link für das ATT Patreon zu kopieren.\n\nHier könnt Ihr sehen, wie Ihr das Addon Finanziell unterstützen könnt!",
-		es = "Haz clic en este botón para copiar el enlace a la página de Patreon de All The Things.\n\nAquí puedes ver cómo dar soporte financiero al Addon!",
-		mx = "Haz click en este botón para copiar el enlace a la página de Patreon de All The Things.\n\nAquí puedes ver cómo dar soporte financiero al Addon!",
+		es = "Haz clic en este botón para copiar el enlace a la página de Patreon de All The Things.\n\n¡Aquí puedes ver cómo dar soporte financiero al Addon!",
+		mx = "Haz click en este botón para copiar el enlace a la página de Patreon de All The Things.\n\n¡Aquí puedes ver cómo dar soporte financiero al Addon!",
 		fr = "Cliquez sur ce bouton pour copier le lien de la page Patreon d'All The Things.\n\nVous y verrez comment soutenir financièrement l'addon !",	-- TODO: verify it.
 		it = "Clicca su questo pulsante per copiare il link alla pagina Patreon di All The Things.\n\nQui puoi vedere come sostenere economicamente l'addon!",	-- TODO: verify it.
 		ko = "이 버튼을 클릭하면 All The Things Patreon 페이지의 URL을 복사합니다.\n\n애드온을 금전적으로 후원하는 방법을 확인할 수 있습니다!",	-- TODO: verify it.
