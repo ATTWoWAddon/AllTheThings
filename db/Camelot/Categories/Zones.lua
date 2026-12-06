@@ -12719,7 +12719,7 @@ q(2203,{coords={
 qo(1,{cost={{"i",7866,1}},crs={2726},providers={{"i",7867}},requireSkill=171}),
 i(7870,{requireSkill=171,g={
 i(7866,{b=1,requireSkill=171,spellID=9712})}}),
-r(11452,{learnedAt=225,requireSkill=171,skillID=2937})}}),
+r(1251744,{learnedAt=180,requireSkill=171,skillID=2937})}}),
 q(703,{coords={
 [1418]={{42.39,52.93}}},cost={{"i",3404,4}},lvl=33,qgs={2817},sym={{"select","itemID",4457}},g={
 r(4094,{b=1,itemID=4609,learnedAt=175,requireSkill=185,skillID=2939})}}),
@@ -15848,7 +15848,7 @@ q(2501,{coords={
 qo(1,{cost={{"i",7866,1}},crs={2726},providers={{"i",7867}},requireSkill=171}),
 i(7870,{requireSkill=171,g={
 i(7866,{b=1,requireSkill=171,spellID=9712})}}),
-r(11452,{learnedAt=225,requireSkill=171,skillID=2937})}}),
+r(1251744,{learnedAt=180,requireSkill=171,skillID=2937})}}),
 q(86585,{awp=16001,coords={
 [1432]={{31.8,86.2}}},lvl=10,qgs={269153},qis={253247},r=2,g={
 qo(1,{providers={{"n",269185}}}),

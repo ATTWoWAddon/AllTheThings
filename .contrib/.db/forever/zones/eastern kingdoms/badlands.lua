@@ -182,7 +182,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 					i(7870, {	-- Thaumaturgy Vessel Lockbox
 						i(7866),	-- Empty Thaumaturgy Vessel
 					}),
-					r(11452),	-- Restorative Potion
+					r(1251744),	-- Greater Mender's Potion
 				},
 			}),
 			q(703, {	-- Barbecued Buzzard Wings

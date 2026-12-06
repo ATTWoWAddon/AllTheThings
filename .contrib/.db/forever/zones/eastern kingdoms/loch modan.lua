@@ -291,7 +291,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 					i(7870, {	-- Thaumaturgy Vessel Lockbox
 						i(7866),	-- Empty Thaumaturgy Vessel
 					}),
-					r(11452),	-- Restorative Potion
+					r(1251744),	-- Greater Mender's Potion
 				},
 			}),
 			q(86585, {	-- Banner of the Fallen
