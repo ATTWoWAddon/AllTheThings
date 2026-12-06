@@ -1695,7 +1695,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				sourceQuest = 356,	-- Rear Guard Patrol
 				qg = 1495,	-- Deathguard Linnea
 				coord = { 65.4, 60.2, MAP.TIRISFAL_GLADES },
-				races = { ORC, UNDEAD },
+				races = HORDE_ONLY,
 				lvl = 6,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
