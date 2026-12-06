@@ -1145,6 +1145,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 					3026,	-- Reinforced Bow
 					11306,	-- Sturdy Recurve
 				}},
+				groups = {
+					i(287063, {	-- Serrated Knife
+						isLimited = true,
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(4610, {	-- Algernon <Alchemy Supplies>
 				coord = { 51.8, 74.6, MAP.UNDERCITY },
