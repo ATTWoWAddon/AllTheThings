@@ -218,15 +218,25 @@ RebuildDynamicCategoryWindow = function(o, window)
 	if window.HasPendingUpdate or not data.TLUG then
 		if not window.PausableUpdate then
 			window:ForceRebuild();
-		elseif not o.__rebuildSliced then
-			-- That window spreads its Update over many frames: have it do so, and come back when it is done
-			-- (once: if it is pending again by then, what it has will do until the list asks the next time)
-			o.__rebuildSliced = true;
-			o.__rebuildQueued = true;
-			-- (without assigning its children anew: for a list of that size, that is a long frame by itself)
-			if window:IsShown() then window:Update(true); else window:UpdateInBackground(); end
-			app.RunAfterPausedUpdates(app.GetRelativeValue(o, "window"), RebuildDynamicCategoryWindow, o, window);
-			return;
+		else
+			-- That window spreads its Update over many frames: have it do so, and come back when it is done.
+			-- One which is in progress is waited for, however often that is: it was started over while this waited
+			-- (everything refreshes a few times after login), and taking its totals before it is done leaves the
+			-- category with the zeroes of a list which has only begun, i.e. hidden.
+			-- One which has to be started is started a few times at most: then what it has will do until the
+			-- list asks the next time.
+			local inProgress = window.__pausedUpdate;
+			local started = o.__rebuildSliced or 0;
+			if inProgress or started < 3 then
+				o.__rebuildSliced = inProgress and started or started + 1;
+				o.__rebuildQueued = true;
+				-- (without assigning its children anew: for a list of that size, that is a long frame by itself)
+				if not inProgress then
+					if window:IsShown() then window:Update(true); else window:UpdateInBackground(); end
+				end
+				app.RunAfterPausedUpdates(app.GetRelativeValue(o, "window"), RebuildDynamicCategoryWindow, o, window);
+				return;
+			end
 		end
 	end
 	o.__rebuildSliced = nil;
@@ -259,6 +269,12 @@ local onUpdateForDynamicCategory = function(o)
 		local data = window.data;
 		if data then
 			if o.g then
+				-- (expanded: it counts the copies it lists. Those show what its window has, so a window which spreads
+				-- its Update over many frames and has yet to do so is asked to here as well, see below)
+				if window.PausableUpdate and (window.HasPendingUpdate or not data.TLUG) and not o.__rebuildQueued then
+					o.__rebuildQueued = true;
+					app.RunAfterPausedUpdates(app.GetRelativeValue(o, "window"), RebuildDynamicCategoryWindow, o, window);
+				end
 				return false;
 			else
 				if not app.IsUpdatePausable() and not window.PausableUpdate then
@@ -466,4 +482,26 @@ app.CreateDynamicCategory = function(suffix, t)
 	categories[#categories + 1] = o;
 	return o;
 end
+-- A window which is hidden doesn't Refresh, so its categories aren't told when its Update is done (see dynamicWindow
+-- above). Whenever a window has been Updated, the categories of it which show something else take its totals:
+-- whatever the order in which the list and that window were Updated, they end up the same. (An expanded one gets
+-- new copies of what the window lists the next time its rows are drawn, see 'g' above.)
+app.AddEventHandler("OnWindowUpdated", function(window, suffix, didUpdate)
+	if not didUpdate then return; end
+	local categories = Categories[suffix];
+	local data = categories and window.data;
+	if not data or not window.PausableUpdate or window.HasPendingUpdate or window.__pausedUpdate then return; end
+	local progress, total = data.progress or 0, data.total or 0;
+	local visible = app.GroupVisibilityFilter(data) and true or false;
+	local o
+	for i=1,#categories do
+		o = categories[i];
+		if not o.lazy and not o.__rebuildQueued and rawget(o, "dynamicWindow") == window
+			and ((o.progress or 0) ~= progress or (o.total or 0) ~= total or (o.visible and true or false) ~= visible) then
+			-- (not right now: this can be in the middle of an Update of the list the category is in)
+			o.__rebuildQueued = true;
+			app.RunAfterPausedUpdates(app.GetRelativeValue(o, "window"), RebuildDynamicCategoryWindow, o, window);
+		end
+	end
+end);
 end
