@@ -1,3 +1,23 @@
+-- #if FOREVER
+createLocalizationString({
+	readable = "When realm names are hidden, group characters by ruleset. Enable Show Character Region to also group them by region.",
+	constant = "GROUP_BY_REALM_CHECKBOX_TOOLTIP",
+	export = true,
+	text = {
+		en = "When realm names are hidden, group characters by ruleset. Enable Show Character Region to also group them by region.",
+		de = "Sind die Realmnamen verborgen, werden Charaktere nach Regelwerk gruppiert. Aktiviere „Charakterregion anzeigen“, um sie zusätzlich nach Region zu gruppieren.",	-- TODO: verify it.
+		es = "Si los nombres de los reinos están ocultos, agrupa los personajes por conjunto de reglas. Activa «Mostrar la región del personaje» para agruparlos también por región.",	-- TODO: verify it.
+		mx = "Si los nombres de los reinos están ocultos, agrupa los personajes por conjunto de reglas. Activa «Mostrar la región del personaje» para agruparlos también por región.",	-- TODO: verify it.
+		fr = "Quand les noms des royaumes sont masqués, regroupe les personnages par règles de jeu. Activez « Afficher la région du personnage » pour les regrouper également par région.",	-- TODO: verify it.
+		it = "Quando i nomi dei reami sono nascosti, raggruppa i personaggi per regole di gioco. Attiva «Mostra la regione del personaggio» per raggrupparli anche per regione.",	-- TODO: verify it.
+		ko = "서버 이름이 숨겨져 있으면 게임 규칙별로 캐릭터를 묶습니다. ‘캐릭터 지역 표시’를 켜면 지역별로도 구분합니다.",	-- TODO: verify it.
+		pt = "Quando os nomes dos reinos estiverem ocultos, agrupa os personagens por conjunto de regras. Ative “Mostrar a região do personagem” para agrupá-los também por região.",	-- TODO: verify it.
+		ru = "Когда названия игровых миров скрыты, персонажи группируются по правилам игры. Включите «Показывать регион персонажа», чтобы также группировать их по регионам.",	-- TODO: verify it.
+		cn = "服务器名称被隐藏时，按游戏规则分组角色。启用“显示角色地区”后，还会按地区分组。",	-- TODO: verify it.
+		tw = "伺服器名稱隱藏時，依遊戲規則分組角色。啟用「顯示角色地區」後，也會依地區分組。",	-- TODO: verify it.
+	},
+})
+-- #else
 createLocalizationString({
 	readable = "Group character lists in Known By, Completed By, Owned By, and Useful For tooltip information by realm. This option can be used together with Group Characters by Faction.",
 	constant = "GROUP_BY_REALM_CHECKBOX_TOOLTIP",
@@ -16,3 +36,4 @@ createLocalizationString({
 		tw = "將指標提示中「已知」、「已完成」、「已擁有」和「適用角色」的角色列表依伺服器分組。此選項可與「依陣營分組角色」同時啟用。",
 	},
 })
+-- #endif
