@@ -228,7 +228,7 @@ local function SafeGetName(tooltip)
 end
 
 -- Server GUID
-local ServerUID = select(2, ("-"):split(app.GUID));
+local ServerUID = not app.SpawnGUIDsObfuscated and select(2, ("-"):split(app.GUID));
 
 -- Player Tooltip Functions
 local PLAYER_TOOLTIPS = {

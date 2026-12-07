@@ -1,18 +1,18 @@
 -- Exercises actual ATT code for player identity and unit-name caching.
--- Run from the repository root: lua tests/player-names.lua [repository-root]
+-- Run from the repository root: lua5.1 tests/player-names.lua [repository-root]
 --
 -- Test architecture:
 -- Code under test:
---   src/WoW API Wrappers.lua supplies client-build flags and API bindings.
+--   src/WoW API Wrappers.lua supplies the client naming mode and native API bindings.
 --   src/base.lua builds app.Me, the class-colored complete name and realm.
 --   AllTheThings.lua's login storage block updates the existing saved player.
---   src/Classes/CharacterClass.lua supplies feature detection and the cache helper.
+--   src/Classes/CharacterClass.lua handles saved character data and supplies the unit cache and display fields.
 --
 -- Setup: initialize(opts) creates fake name, realm, build, GUID, class and race APIs.
 -- Inputs distinguish the complete GetUnitName result from tuple first/second values,
 -- where the second value is a Forever surname or a Retail/Classic realm.
 -- Saved spell/profession data starts intact; the saved name and realm may be stale.
--- Execution: compile() runs the wrapper module and extracted base/login blocks.
+-- Execution: compile() loads the wrappers, initializes login storage, then dispatches OnSavedVariablesAvailable.
 -- checkIdentity() checks their outputs; unitCache() loads the real cache helper,
 -- together with its actual module-level name selection. Cases call player, party1,
 -- raid3 and GUID inputs, with regional names absent, disabled or enabled.
@@ -36,15 +36,19 @@
 ---@field savedName? string # Existing saved name used to verify login refresh.
 ---@field savedRealm? string # Existing saved realm used to verify login refresh.
 ---@field savedIdentifier? string # Existing derived identifier left for Account Management to refresh.
+---@field savedRegion? string # Last observed account region.
+---@field savedRuleset? string # Last observed ruleset.
+---@field showRegion? boolean # Show the recorded region alongside the ruleset.
+---@field partitionAPIs? table # Game API overrides for region and ruleset observations.
 ---@field remoteUnit? string # Additional permitted unit token, such as party1 or raid3.
 ---@field remoteFull? string # Remote GetUnitName result, including a Forever surname or Retail/Classic realm suffix.
 ---@field remoteFirst? string # Remote UnitName first result, separate from the UnitFullName name.
 ---@field remoteName? string # Remote UnitFullName name result.
 ---@field remoteRealm? string # Remote UnitFullName surname or realm result.
----@field regionalNames? boolean # Feature API result; nil omits RegionalUniqueNamesEnabled entirely.
+---@field regionalNames? boolean # Forever feature API result, enabled by default.
 ---@field secretGuid? boolean # Whether unit-token GUIDs must be discarded as secret.
 
---- Native API call counts and the server-name flags passed to GetUnitName.
+--- Native API call counts.
 ---@class ATTPlayerNameTestCalls
 ---@field complete integer # GetUnitName call count.
 ---@field realm integer # GetRealmName call count.
@@ -58,7 +62,6 @@
 ---@field class integer # UnitClass call count.
 ---@field race integer # UnitRace call count.
 ---@field secret integer # Secret-GUID guard call count.
----@field flags (boolean|"default")[] # GetUnitName flags in call order; omitted flags are recorded as "default".
 
 --- Saved collection data that must survive identity initialization.
 ---@class ATTPlayerNameTestSavedCharacter: ATTNameTestCharacter
@@ -66,6 +69,13 @@
 ---@field ActiveSkills table<integer, ATTNameTestSkillRank> # Profession rank and maximum pairs retained by login.
 ---@field CustomCollects? table<string, boolean> # Custom collection flags initialized by login.
 ---@field Professions? table<integer, boolean> # Known profession spells initialized by login.
+---@field FlightPaths? table<integer, boolean> # Learned flight paths retained during duplicate cleanup.
+
+--- Native wrappers bound when the production API module loads in the fixture.
+---@class ATTPlayerNameTestWoWAPI
+---@field issecretvalue fun(value: string): boolean
+---@field GetPlayerRegion? fun(guid: string): string? # Game-account or client region on Forever.
+---@field GetPlayerRuleset? fun(): string? # Current character’s observed game rules on Forever.
 
 --- App fields populated or consumed by the extracted identity source.
 ---@class ATTPlayerNameTestApp
@@ -83,9 +93,19 @@
 ---@field ClassName string # Class-colored localized class name.
 ---@field ClassIndex integer # Current player class ID.
 ---@field Class string # Current player class token.
----@field WOWAPI { issecretvalue: fun(value: string): boolean } # Secret-GUID guard used by the unit cache.
+---@field HasRegionalUniqueNames? boolean # Whether character names are regionally unique.
+---@field WOWAPI ATTPlayerNameTestWoWAPI
+---@field GetCharacterPartitionLabel fun(character: ATTCharacterIdentity?): string?
+---@field ChatCommands? { Add: fun(command: string, handler: function, help: table) }
+---@field FunctionRunner? { Run: fun(clean: fun(guid: string), guid: string) }
+---@field AddEventHandler? fun(event: string, handler: fun())
 ---@field print fun(...: string) # Silent sink for wrapper-availability messages.
 ---@field LocalizeGlobalIfAllowed fun(key: string, initialize?: boolean): table<string, ATTPlayerNameTestSavedCharacter> # Saved-character table lookup.
+
+--- The Hardcore probe can also be supplied independently of rule IDs.
+---@class ATTPlayerNameTestGameRules
+---@field IsGameRuleActive fun(rule: integer): boolean?
+---@field IsHardcoreActive? fun(): boolean
 
 --- Mock native APIs and supporting metadata supplied to compiled source.
 ---@class ATTPlayerNameTestEnvironment
@@ -102,13 +122,16 @@
 ---@field UnitRace fun(unit?: string): string, string, integer # Localized race, race token and race ID.
 ---@field UnitGUID fun(unit: string): string # GUID for an allowed unit.
 ---@field RegionalUniqueNamesEnabled? fun(): boolean # Whether complete regional names are available.
+---@field GetCurrentRegionName? fun(): string
+---@field C_BattleNet? { GetGameAccountInfoByGUID: fun(guid: string): { regionID: integer }? }
+---@field C_GameRules? ATTPlayerNameTestGameRules
 ---@field GetPlayerInfoByGUID fun(guid: string): string, string, string, string, integer, string # GUID class/race metadata and native name.
 ---@field issecretvalue fun(value: string): boolean # Whether a GUID must be hidden from the cache.
 ---@field C_CreatureInfo { GetRaceInfo: fun(raceID?: integer): { raceName: string } } # Localized race metadata.
 ---@field RAID_CLASS_COLORS table<string, { colorStr: string }> # Class-color lookup by class token.
 
 --- Exported fixture initializer used by other character-name regression suites.
----@alias ATTPlayerNameTestInitializer fun(opts: ATTPlayerNameTestOptions): ATTPlayerNameTestApp, ATTPlayerNameTestCalls, ATTPlayerNameTestEnvironment
+---@alias ATTPlayerNameTestInitializer fun(opts: ATTPlayerNameTestOptions): ATTPlayerNameTestApp, ATTPlayerNameTestCalls, ATTPlayerNameTestEnvironment, table<string, fun()>
 --- Actual unit-cache callable extracted from CharacterClass.lua.
 ---@alias ATTPlayerNameTestUnitCache fun(record: ATTUnitIdentityCache, unit: string)
 
@@ -134,8 +157,12 @@ local base=read("src/base.lua")
 local startup=read("AllTheThings.lua")
 local nameSetup=assert(base:match("(%-%- Determine the player's name and class information.-)%-%- Determine the player's race information"))
 local characterSource=read("src/Classes/CharacterClass.lua")
-local unitNameSetup=assert(characterSource:match("(local RegionalUniqueNamesEnabled = RegionalUniqueNamesEnabled;.-)local math_floor"),"Cannot locate module-level native name selection")
+local characterEvents=assert(characterSource:match("(local CharacterData%s+.-)%-%- Class Info Helpers"))
+local unitNameSetup=assert(characterSource:match("(local NativeUnitName = [^\r\n]+)"))
+local partitionLabel=assert(characterSource:match("(function app%.GetCharacterPartitionLabel.-\nend)"))
+local unitFields=assert(characterSource:match("(local UnitFields = {.-)\r?\n%-%- Assign Cache%-Info Fields"))
 local unitSetup=assert(characterSource:match("(local function CacheCharacterDataFromAPIs.-)local cache = app.CreateCache"))
+local duplicateCleanup=assert(startup:match("(%-%- Clean up other matching Characters.-)%-%- Initialize Settings"))
 local characterSetup=assert(startup:match("(%-%- Character Data Storage.-app%.CurrentCharacter = currentCharacter;)"))
 --- Assert equality while retaining a caller-supplied failure explanation.
 ---@generic T
@@ -145,19 +172,6 @@ local characterSetup=assert(startup:match("(%-%- Character Data Storage.-app%.Cu
 local function equal(actual,expected,message)
 	assert(actual==expected,(message or "Values differ")..": expected "..tostring(expected)..", got "..tostring(actual))
 end
-local unpackValues=table.unpack or unpack
---- Supply WoW's literal string splitter for the actual unit-token/GUID detection code.
----@param separator string # Nonempty delimiter searched literally.
----@param value string # String to split into consecutive fields.
----@return string ... # Fields in their original order, including empty fields.
-function string.split(separator,value)
-	local values,start={},1
-	while true do
-		local found=value:find(separator,start,true)
-		if not found then values[#values+1]=value:sub(start); return unpackValues(values) end
-		values[#values+1]=value:sub(start,found-1); start=found+#separator
-	end
-end
 local color="ffaabbcc"
 local rawRealm,normalizedRealm="Winter And Rivers","WinterAndRivers"
 --- Execute base and login identity initialization against native-name API fixtures.
@@ -166,33 +180,42 @@ local rawRealm,normalizedRealm="Winter And Rivers","WinterAndRivers"
 ---@return ATTPlayerNameTestApp app # Initialized addon fields and saved player record.
 ---@return ATTPlayerNameTestCalls calls # Native API usage recorded during initialization.
 ---@return ATTPlayerNameTestEnvironment env # Mock APIs available to later source snippets.
+---@return table<string, fun()> events # Game events registered at login.
 local function initialize(opts)
+	local build=opts.build or 16001
 	---@type table<integer, ATTNameTestSkillRank>
 	local oldSkills={[2259]={50,100}}
 	local savedName,savedRealm=opts.savedName or "OldFirst",opts.savedRealm or "OldSurname"
 	---@type ATTPlayerNameTestSavedCharacter
 	local saved={name=savedName,realm=savedRealm,text="|c"..color..savedName.."-"..savedRealm.."|r",Identifier=opts.savedIdentifier or "OldFirst-OldSurname",Spells={[10]=true},ActiveSkills=oldSkills}
+	saved.region,saved.ruleset=opts.savedRegion,opts.savedRuleset
 	---@type table<string, ATTPlayerNameTestSavedCharacter>
 	local data={current=saved}
 	local realm=opts.raw
 	if realm==nil then realm=rawRealm end
 	---@type ATTPlayerNameTestCalls
-	local calls={complete=0,realm=0,unit=0,unmodified=0,native=0,nameutil=0,regional=0,guidInfo=0,guid=0,class=0,race=0,secret=0,flags={}}
+	local calls={complete=0,realm=0,unit=0,unmodified=0,native=0,nameutil=0,regional=0,guidInfo=0,guid=0,class=0,race=0,secret=0}
 	--- Reject API calls to unit tokens that this fixture does not define.
 	---@param unit string # Requested player or configured remote unit token.
 	local function expectUnit(unit)
 		assert(unit=="player" or unit==opts.remoteUnit,"Unexpected unit: "..tostring(unit))
 	end
 	local app={GUID="current",Level=70,FactionID=2,RaceIndex=1,Race="Human",print=function() end}
+	app.Settings={GetTooltipSetting=function(_,key)
+		equal(key,"Show:CharacterRegion"); return opts.showRegion
+	end}
+	local events,handlers={},{}
+	app.AddEventRegistration=function(event,handler) events[event]=handler end
+	app.AddEventHandler=function(event,handler) handlers[event]=handler end
 	--- Expose the saved character table to the extracted login initialization.
 	---@type fun(key: string, initialize?: boolean): table<string, ATTPlayerNameTestSavedCharacter>
 	app.LocalizeGlobalIfAllowed=function(key) equal(key,"ATTCharacterData"); return data end
 	local env=setmetatable({
-		GetBuildInfo=function() return "test","1","date",opts.build or 16001 end,
+		GetBuildInfo=function() return "test","1","date",build end,
 		GetRealmName=function() calls.realm=calls.realm+1; return realm end,
 		GetNormalizedRealmName=function() return normalizedRealm end,
-		GetUnitName=function(unit,showServer)
-			expectUnit(unit); calls.complete=calls.complete+1; calls.flags[#calls.flags+1]=showServer==nil and "default" or showServer
+		GetUnitName=function(unit)
+			expectUnit(unit); calls.complete=calls.complete+1
 			return unit=="player" and opts.full or opts.remoteFull
 		end,
 		UnitName=function(unit)
@@ -221,33 +244,36 @@ local function initialize(opts)
 		RAID_CLASS_COLORS={MAGE={colorStr=color}},
 	},{__index=_G})
 	---@cast env ATTPlayerNameTestEnvironment
-	if opts.regionalNames~=nil then
+	if build==16001 then
 		--- Record module-level feature detection independently from unit lookups.
 		---@return boolean enabled # Whether native names include regional name components.
-		env.RegionalUniqueNamesEnabled=function() calls.regional=calls.regional+1; return not not opts.regionalNames end
+		env.RegionalUniqueNamesEnabled=function() calls.regional=calls.regional+1; return opts.regionalNames~=false end
 	end
+	for key,value in pairs(opts.partitionAPIs or {}) do env[key]=value end
 	compile(wrappers,"@src/WoW API Wrappers.lua",env)("AllTheThings",app)
+	compile("local app=...\n"..characterEvents..partitionLabel,"@src/Classes/CharacterClass.lua",env)(app)
 	compile("local _,app=...\n"..nameSetup,"@src/base.lua",env)("AllTheThings",app)
 	compile("local _,app=...\n"..characterSetup,"@AllTheThings.lua",env)("AllTheThings",app)
+	handlers.OnSavedVariablesAvailable(app.CurrentCharacter,{},data)
 	---@cast app ATTPlayerNameTestApp
 	equal(app.CurrentCharacter,saved,"Login repairs the existing character")
 	equal(saved.ActiveSkills,oldSkills,"Cached profession data survives login")
 	equal(saved.Spells[10],true,"Cached spell data survives login")
-	equal(saved.build,opts.build or 16001,"The current client build is saved")
+	equal(saved.build,build,"The current client build is saved")
 	assert(calls.complete>=2,"Both initialization paths use the native complete-name API")
 	assert(calls.realm>=2,"Both initialization paths read the realm independently")
 	equal(calls.unit,0,"UnitName's second return is not used as a realm")
 	equal(calls.unmodified,0,"UnitNameUnmodified's second return is not used as a realm")
 	equal(calls.native,0,"UnitFullName's second return is not used as a realm")
 	equal(calls.nameutil,0,"Complete names are not reconstructed")
-	return app,calls,env
+	return app,calls,env,events
 end
 if mode=="fixtures" then return initialize end
 --- Verify that base UI text and the saved login record contain the same complete identity.
 ---@param opts ATTPlayerNameTestOptions # Player APIs and preexisting saved identity.
 ---@param name string # Expected complete native player name.
 ---@param realm string # Expected actual realm, retaining its original spaces.
----@return ATTPlayerNameTestCalls calls # Initialization API counts and recorded flags.
+---@return ATTPlayerNameTestCalls calls # Initialization API counts.
 local function checkIdentity(opts,name,realm)
 	local app,calls=initialize(opts)
 	equal(app.CurrentCharacter.name,name,"Saved complete name")
@@ -319,6 +345,143 @@ test("Forever keeps first and surname while repairing the saved surname realm",f
 	checkIdentity({full="Milo River",first="Milo",second="River",savedName="Milo",savedRealm="River"},"Milo River",rawRealm)
 end)
 
+--- Run the login cleanup synchronously so the caller can inspect the saved characters and backups.
+---@param app ATTPlayerNameTestApp
+---@param env ATTPlayerNameTestEnvironment
+---@param data table<string, ATTNameTestCharacter> # Saved records keyed by fixture GUID.
+---@param account { _CharacterBackups: table<string, ATTNameTestCharacter>? } # Receives any records removed by cleanup.
+local function runDuplicateCleanup(app,env,data,account)
+	app.ChatCommands={Add=function() end}
+	app.FunctionRunner={Run=function(f,guid) f(guid) end}
+	app.AddEventHandler=function(_,handler) handler() end
+	compile("local app,currentCharacter,characterData,accountWideData=...\n"..duplicateCleanup,
+		"@AllTheThings.lua",env)(app,data.current,data,account)
+end
+
+test("a realm-less regional login repairs only the current GUID on repeated loads",function()
+	local app,_,env=initialize({full="Milo River",first="Milo",second="River",raw="",
+		savedName="Milo",savedRealm="River"})
+	local data=app.LocalizeGlobalIfAllowed("ATTCharacterData")
+	local current=data.current
+	local legacy={name="Milo River",realm="Winter",text="Milo River-Winter"}
+	local ambiguous={name="Milo River",realm="",text="|cff112233Milo River-|r"}
+	local sibling={name="Milo Stone",realm=""}
+	data.legacy,data.ambiguous,data.sibling=legacy,ambiguous,sibling
+	local account={}
+	local login=compile("local _,app=...\n"..characterSetup,"@AllTheThings.lua",env)
+	for _=1,2 do
+		login("AllTheThings",app)
+		runDuplicateCleanup(app,env,data,account)
+		equal(data.current,current); equal(current.Spells[10],true); equal(current.ActiveSkills[2259][1],50)
+		equal(current.name,"Milo River"); equal(current.realm,"")
+		equal(app.Me,"|c"..color.."Milo River|r"); equal(current.text,app.Me)
+		equal(data.legacy,legacy); equal(data.ambiguous,ambiguous); equal(data.sibling,sibling)
+		equal(account._CharacterBackups,nil)
+	end
+end)
+
+test("Forever saves the game account region and both RP-PvP rules without changing identity",function()
+	local accountRegion
+	local gameRules={HardcoreRuleset=10,PvPRuleset=213,RPRuleset=214}
+	local flags={[10]=false,[213]=true,[214]=true}
+	---@type ATTPlayerNameTestOptions
+	local opts={full="Milo River",first="Milo",second="River",raw="",partitionAPIs={
+		C_BattleNet={GetGameAccountInfoByGUID=function(guid)
+			equal(guid,"current"); return accountRegion and {regionID=accountRegion,realmID=0} end},
+		GetCurrentRegionName=function() return "kr" end,
+		Enum={GameRule=gameRules}, C_GameRules={IsGameRuleActive=function(rule) return flags[rule] end},
+	}}
+	local app,_,env,events=initialize(opts)
+	local me=app.CurrentCharacter
+	equal(me.region,"KR"); equal(me.ruleset,"RP-PvP"); equal(me.realm,"")
+	accountRegion=4; events.BN_CONNECTED()
+	equal(me.region,"TW"); equal(app.GetCharacterPartitionLabel(me),"RP-PvP")
+	equal(me.text,"|c"..color.."Milo River|r"); equal(me.Identifier,"OldFirst-OldSurname")
+	local alt={name="Milo Stone",region="EU"}
+	local fields=compile("local app,CharacterData=...\n"..unitFields.."\nreturn UnitFields","unit-fields",env)(app,{alt=alt})
+	local player={unit="player",realm="",name=me.name}
+	local other={unit="alt",realm="",name=alt.name}
+	equal(fields.classText(player),"Milo River - RP-PvP")
+	equal(fields.classText(other),"Milo Stone")
+	opts.showRegion=true
+	equal(fields.classText(player),"Milo River - TW / RP-PvP")
+	equal(fields.classText(other),"Milo Stone - EU")
+	equal(fields.classText({unit="party1",realm="",name="Other"}),"Other")
+	opts.showRegion=false
+	equal(fields.classText(player),"Milo River - RP-PvP")
+	equal(fields.classText(other),"Milo Stone")
+	equal(me.region,"TW"); equal(alt.region,"EU")
+end)
+
+test("Forever keeps saved region and ruleset when login and reconnect yield no data",function()
+	local app,_,_,events=initialize({full="Milo River",first="Milo",second="River",raw="",
+		savedRegion="TW",savedRuleset="Hardcore"})
+	local me=app.CurrentCharacter
+	equal(me.region,"TW"); equal(me.ruleset,"Hardcore")
+	events.BN_CONNECTED()
+	equal(me.region,"TW"); equal(me.ruleset,"Hardcore")
+end)
+
+test("region and ruleset APIs distinguish incomplete data, beta IDs, and inactive rules",function()
+	local id=3
+	local rule={HardcoreRuleset=1,PvPRuleset=2,RPRuleset=3}
+	local flags={false,false,false}
+	local app,_,env=initialize({full="Milo River",first="Milo",second="River",raw="",partitionAPIs={
+		GetCurrentRegionName=function() return "" end, GetCurrentRegion=function() return id end,
+		Enum={GameRule=rule}, C_GameRules={IsGameRuleActive=function(k) return flags[k] end},
+	}})
+	local getRegion=assert(app.WOWAPI.GetPlayerRegion)
+	local getRuleset=assert(app.WOWAPI.GetPlayerRuleset)
+	equal(app.CurrentCharacter.region,"EU"); equal(app.CurrentCharacter.ruleset,"PvE")
+	flags[2]=true; equal(getRuleset(),"PvP")
+	flags[2],flags[3]=false,true; equal(getRuleset(),"RP")
+	flags[1]=true; equal(getRuleset(),"Hardcore")
+	local gameRules=assert(env.C_GameRules)
+	rule.HardcoreRuleset=nil; gameRules.IsHardcoreActive=function() return true end
+	equal(getRuleset(),"Hardcore")
+	gameRules.IsHardcoreActive=nil; equal(getRuleset(),nil)
+	rule.HardcoreRuleset=1; flags[1]=false; rule.PvPRuleset=nil; equal(getRuleset(),nil)
+	env.C_GameRules=nil; equal(getRuleset(),nil)
+	id=110; equal(getRegion(app.GUID),"ID 110")
+	env.C_BattleNet={GetGameAccountInfoByGUID=function() return {regionID=110} end}
+	env.GetCurrentRegionName=function() return "TEST" end
+	equal(getRegion(app.GUID),"TEST")
+	id=2; equal(getRegion(app.GUID),"ID 110","A different game's portal cannot name the account region")
+	env.C_BattleNet=nil; env.GetCurrentRegionName=nil
+	id=0; equal(getRegion(app.GUID),nil)
+	equal(app.GetCharacterPartitionLabel({region="TW"}),nil)
+	equal(app.GetCharacterPartitionLabel({ruleset="RP"}),"RP")
+	equal(app.GetCharacterPartitionLabel({}),nil)
+end)
+
+test("other flavors keep their real realm without reading partition APIs",function()
+	for _,build in ipairs({30400,120000}) do
+		local app,_,_,events=initialize({full="Milo",first="Milo",second="Moon Guard",raw="Moon Guard",build=build,
+			partitionAPIs={GetCurrentRegionName=function() error("unexpected partition lookup") end}})
+		equal(app.CurrentCharacter.region,nil); equal(app.CurrentCharacter.ruleset,nil)
+		equal(app.CurrentCharacter.realm,"Moon Guard"); equal(events.BN_CONNECTED,nil)
+	end
+end)
+
+test("traditional cleanup compares the name and realm in colored text literally",function()
+	local app,_,env=initialize({build=30400,full="Milo",first="Milo",second="Realm.EU",raw="Realm.EU"})
+	local data=app.LocalizeGlobalIfAllowed("ATTCharacterData")
+	local duplicate={text="|cff112233Milo-Realm.EU|r",FlightPaths={[7]=true}}
+	local foreign={text="|cff112233Milo-RealmXEU|r"}
+	data.duplicate,data.foreign=duplicate,foreign
+	local account={}
+	runDuplicateCleanup(app,env,data,account)
+	equal(data.duplicate,nil); equal(account._CharacterBackups.duplicate,duplicate)
+	equal(assert(data.current.FlightPaths)[7],true); equal(data.foreign,foreign)
+end)
+
+test("a regional unit with no realm displays only the complete name",function()
+	local app,_,env=initialize({full="Milo River",first="Milo",second="River",raw=""})
+	local record={}; unitCache(app,env)(record,"player")
+	local fields=compile("local _,app=...\n"..unitFields.."\nreturn UnitFields","@src/Classes/CharacterClass.lua",env)("AllTheThings",app)
+	equal(fields.classText(record),"|c"..color.."Milo River|r")
+end)
+
 test("Forever keeps the complete native name without duplicate surname parts",function()
 	checkIdentity({full="Milo von River",first="Milo",second="River"},"Milo von River",rawRealm)
 end)
@@ -331,13 +494,6 @@ test("a native complete name without surname remains unchanged",function()
 	checkIdentity({full="Milo",first="Milo",second=""},"Milo",rawRealm)
 end)
 
-test("native GetUnitName keeps complete names for both server-name flags",function()
-	local _,calls,env=initialize({full="Milo River",first="Milo",second="River"})
-	equal(env.GetUnitName("player",true),"Milo River")
-	equal(env.GetUnitName("player",false),"Milo River")
-	equal(calls.flags[#calls.flags-1],true); equal(calls.flags[#calls.flags],false)
-end)
-
 test("Retail keeps native names and independently reads the spaced realm",function()
 	checkIdentity({build=120000,full="RetailName",first="RetailName",second=normalizedRealm},"RetailName",rawRealm)
 end)
@@ -348,7 +504,7 @@ end)
 
 for _,flavor in ipairs({{name="Forever",build=16001,first="Milo",second="River",expected="Milo River",realm=rawRealm},{name="Retail",build=120000,first="RetailName",second=normalizedRealm,expected="RetailName",realm=rawRealm},{name="Classic",build=30400,first="ClassicName",second=normalizedRealm,expected="ClassicName",realm=rawRealm}}) do
 	test(flavor.name.." unit cache uses the client name and realm semantics",function()
-		local app,calls,env=initialize({build=flavor.build,full=flavor.expected,first=flavor.first,second=flavor.second,regionalNames=flavor.name=="Forever"})
+		local app,calls,env=initialize({build=flavor.build,full=flavor.expected,first=flavor.first,second=flavor.second})
 		local cache=unitCache(app,env)
 		---@type ATTUnitIdentityCache
 		local record={}; cache(record,"player")
@@ -356,7 +512,7 @@ for _,flavor in ipairs({{name="Forever",build=16001,first="Milo",second="River",
 		equal(calls.complete,flavor.name=="Forever" and 3 or 2,"Only regional unit names use GetUnitName")
 		equal(calls.realm,3,"Player realm comes from GetRealmName in both modes")
 		equal(calls.unit,flavor.name=="Forever" and 0 or 1,"Traditional names use UnitName exactly once")
-		equal(calls.regional,1,"Feature detection runs once at module initialization")
+		equal(calls.regional,flavor.name=="Forever" and 1 or 0,"Only Forever exposes the feature API")
 		equal(calls.unmodified,0); equal(calls.native,0,"Player lookups never use UnitFullName")
 	end)
 end
@@ -369,8 +525,7 @@ for _,flavor in ipairs({
 	for _,unit in ipairs({"party1","raid3"}) do
 		test(flavor.name.." preserves the client identity for "..unit,function()
 			local app,calls,env=initialize({build=flavor.build,full=flavor.full,first=flavor.first,second=flavor.second,
-				remoteUnit=unit,remoteFull=flavor.remoteFull,remoteFirst=flavor.remoteFirst,remoteName=flavor.remoteName,remoteRealm=flavor.remoteRealm,
-				regionalNames=flavor.name=="Forever"})
+				remoteUnit=unit,remoteFull=flavor.remoteFull,remoteFirst=flavor.remoteFirst,remoteName=flavor.remoteName,remoteRealm=flavor.remoteRealm})
 			---@type ATTUnitIdentityCache
 			local record={}; unitCache(app,env)(record,unit)
 			equal(record.name,flavor.expected); equal(record.realm,flavor.realm); equal(record.guid,"remote")
@@ -379,7 +534,7 @@ for _,flavor in ipairs({
 			equal(calls.realm,3,"Each unit lookup initializes the local realm")
 			equal(calls.native,flavor.nativeCalls,"Traditional remote lookups read only UnitFullName's realm")
 			equal(calls.unit,flavor.nativeCalls,"Traditional remote names use UnitName exactly once")
-			equal(calls.regional,1,"Feature detection runs once at module initialization")
+			equal(calls.regional,flavor.name=="Forever" and 1 or 0,"Only Forever exposes the feature API")
 			equal(calls.unmodified,0); equal(calls.nameutil,0)
 			equal(app.CurrentCharacter.name,flavor.full); equal(app.CurrentCharacter.realm,rawRealm,"Remote lookups retain the current player's identity")
 		end)
@@ -397,7 +552,7 @@ end)
 
 test("a traditional remote unit without a realm retains the local realm",function()
 	local app,calls,env=initialize({build=120000,full="PlayerName",first="PlayerName",second=normalizedRealm,
-		regionalNames=false,remoteUnit="party1",remoteFull="Visitor-RealmSuffix",remoteFirst="Visitor",remoteName="IgnoredVisitor"})
+		remoteUnit="party1",remoteFull="Visitor-RealmSuffix",remoteFirst="Visitor",remoteName="IgnoredVisitor"})
 	---@type ATTUnitIdentityCache
 	local record={}; unitCache(app,env)(record,"party1")
 	equal(record.name,"Visitor","UnitFullName cannot overwrite the selected native name")
@@ -405,18 +560,16 @@ test("a traditional remote unit without a realm retains the local realm",functio
 	equal(calls.complete,2); equal(calls.unit,1); equal(calls.native,1); equal(calls.realm,3)
 end)
 
-test("regional names on a non-Forever client keep the complete remote name",function()
-	local app,calls,env=initialize({build=120000,full="PlayerName",first="PlayerName",second=normalizedRealm,
-		regionalNames=true,remoteUnit="party1",remoteFull="Visitor Stone",remoteFirst="Visitor",remoteName="IgnoredVisitor",remoteRealm="Stone"})
-	equal(app.IsForever,false,"This case must not rely on a Forever build")
-	---@type ATTUnitIdentityCache
+test("Forever uses the realm-qualified unit APIs when regional names are disabled",function()
+	local app,calls,env=initialize({regionalNames=false,full="LocalName",first="LocalName",second=rawRealm,
+		remoteUnit="party1",remoteFull="Visitor-OtherRealm",remoteFirst="Visitor",remoteRealm="Other Realm"})
 	local record={}; unitCache(app,env)(record,"party1")
-	equal(record.name,"Visitor Stone"); equal(record.realm,rawRealm,"Surname is never treated as a realm")
-	equal(calls.complete,3); equal(calls.unit,0); equal(calls.native,0); equal(calls.realm,3)
+	equal(record.name,"Visitor"); equal(record.realm,"Other Realm")
+	equal(calls.regional,1); equal(calls.unit,1); equal(calls.native,1)
 end)
 
 test("regional-name selection is cached across repeated unit lookups",function()
-	local app,calls,env=initialize({full="Milo River",first="Milo",second="River",regionalNames=true})
+	local app,calls,env=initialize({full="Milo River",first="Milo",second="River"})
 	local cache=unitCache(app,env)
 	equal(calls.regional,1,"The feature API runs while the module locals initialize")
 	--- Fail if a lookup rechecks feature availability after module initialization.
@@ -424,9 +577,8 @@ test("regional-name selection is cached across repeated unit lookups",function()
 	env.RegionalUniqueNamesEnabled=function() error("Feature selection must remain cached") end
 	--- Fail if a lookup resolves the name API again instead of using the selected local.
 	---@param unit string # Unit token passed to an incorrectly reselected API.
-	---@param showServer? boolean # Optional realm-display flag; unused by this sentinel.
 	---@return string? name # This sentinel never returns normally.
-	env.GetUnitName=function(unit,showServer) error("Name API selection must remain cached: "..unit) end
+	env.GetUnitName=function(unit) error("Name API selection must remain cached: "..unit) end
 	for _=1,2 do
 		---@type ATTUnitIdentityCache
 		local record={}; cache(record,"player")
@@ -436,8 +588,15 @@ test("regional-name selection is cached across repeated unit lookups",function()
 	equal(calls.unit,0); equal(calls.native,0); equal(calls.realm,4)
 end)
 
+test("a roster name with multiple hyphens is never queried as a player GUID",function()
+	local name="Asha River-Moon-Song"
+	local app,calls,env=initialize({full="Milo River",first="Milo",second="River",remoteUnit=name})
+	local record={}; unitCache(app,env)(record,name)
+	equal(record.name,name); equal(calls.guidInfo,0)
+end)
+
 test("GUID input retains the GUID metadata path without unit-token APIs",function()
-	local app,calls,env=initialize({full="Milo River",first="Milo",second="River",regionalNames=true})
+	local app,calls,env=initialize({full="Milo River",first="Milo",second="River"})
 	local classCalls,raceCalls=calls.class,calls.race
 	---@type ATTUnitIdentityCache
 	local record={}; unitCache(app,env)(record,"Player-1-Test")
@@ -450,7 +609,7 @@ test("GUID input retains the GUID metadata path without unit-token APIs",functio
 end)
 
 test("unit-token lookups discard a secret GUID while retaining class and race",function()
-	local app,calls,env=initialize({full="Milo River",first="Milo",second="River",regionalNames=true,secretGuid=true})
+	local app,calls,env=initialize({full="Milo River",first="Milo",second="River",secretGuid=true})
 	local classCalls,raceCalls=calls.class,calls.race
 	---@type ATTUnitIdentityCache
 	local record={}; unitCache(app,env)(record,"player")

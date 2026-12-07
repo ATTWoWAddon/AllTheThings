@@ -57,6 +57,48 @@ end
 -- System Level APIs
 AssignAPIWrapper("issecretvalue", issecretvalue, function() return false; end);
 
+app.HasRegionalUniqueNames = RegionalUniqueNamesEnabled and RegionalUniqueNamesEnabled();
+
+-- Forever exposes the player's region and ruleset separately from the hidden realm.
+if app.IsForever then
+	local regionCodes = { "US", "KR", "EU", "TW", "CN" };
+	--- Prefer the game account's region when available, then fall back to the client region.
+	---@param guid string? # Player GUID for the Battle.net game-account lookup.
+	---@return string? region # Region code or "ID <number>" for an unmapped ID. Returns nil if the region is unavailable.
+	function lib.GetPlayerRegion(guid)
+		-- The login portal may report KR for a Taiwanese game account.
+		local account = guid and C_BattleNet and C_BattleNet.GetGameAccountInfoByGUID and C_BattleNet.GetGameAccountInfoByGUID(guid);
+		local accountID = account and account.regionID;
+		if regionCodes[accountID] then return regionCodes[accountID]; end
+		local clientID = GetCurrentRegion and GetCurrentRegion();
+		if type(accountID) == "number" and accountID > 0 and accountID ~= clientID then
+			return "ID " .. accountID;
+		end
+		local region = GetCurrentRegionName and GetCurrentRegionName();
+		if type(region) == "string" and region ~= "" then return region:upper(); end
+		if type(clientID) == "number" and clientID > 0 then return regionCodes[clientID] or ("ID " .. clientID); end
+	end
+	--- Report Hardcore first, then combine the roleplay and PvP rules for the current character.
+	---@return "Hardcore"|"RP-PvP"|"RP"|"PvP"|"PvE"|nil ruleset # Nil when the client cannot identify the active rules.
+	function lib.GetPlayerRuleset()
+		---@type { HardcoreRuleset: Enum.GameRule?, RPRuleset: Enum.GameRule?, PvPRuleset: Enum.GameRule? }?
+		local rules = Enum and Enum.GameRule;
+		local active = C_GameRules and C_GameRules.IsGameRuleActive;
+		local hardcore;
+		if active and rules and rules.HardcoreRuleset then
+			hardcore = active(rules.HardcoreRuleset);
+		elseif C_GameRules and C_GameRules.IsHardcoreActive then
+			hardcore = C_GameRules.IsHardcoreActive();
+		end
+		if hardcore == true then return "Hardcore"; end
+		if hardcore ~= false or not (active and rules and rules.RPRuleset and rules.PvPRuleset) then return; end
+		local rp, pvp = active(rules.RPRuleset), active(rules.PvPRuleset);
+		if type(rp) ~= "boolean" or type(pvp) ~= "boolean" then return; end
+		if rp then return pvp and "RP-PvP" or "RP"; end
+		return pvp and "PvP" or "PvE";
+	end
+end
+
 -- Battle.net APIs
 local C_BattleNet = C_BattleNet;
 lib.SendGameData = false; -- Optional when the client has no game-data transport.

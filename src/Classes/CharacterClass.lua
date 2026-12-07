@@ -7,23 +7,26 @@ local Colorize = app.Modules.Color.Colorize;
 local C_CreatureInfo = C_CreatureInfo;
 local RAID_CLASS_COLORS, GetPlayerInfoByGUID, UnitClass, UnitGUID, UnitIsGroupLeader, UnitRace
 	= RAID_CLASS_COLORS, GetPlayerInfoByGUID, UnitClass, UnitGUID, UnitIsGroupLeader, UnitRace;
-local RegionalUniqueNamesEnabled = RegionalUniqueNamesEnabled;
--- Select native name semantics once for this module.
-local HasRegionalUniqueNames = RegionalUniqueNamesEnabled and RegionalUniqueNamesEnabled() or false;
-local NativeUnitName = HasRegionalUniqueNames and GetUnitName or UnitName;
---- Returns the native character name using the API selected at module initialization.
---- Regional names retain surnames through GetUnitName; traditional names use UnitName's first result.
----@param unit string # Unit token such as "player", "party1", or "raid3"; GUIDs are handled separately.
----@return string? name # Character name without a realm suffix, or nil when the unit cannot be resolved. Realm is obtained separately.
-local function GetNativeUnitName(unit)
-	return (NativeUnitName(unit));
-end
+local NativeUnitName = app.HasRegionalUniqueNames and GetUnitName or UnitName;
 local math_floor, rawget, rawset, setmetatable, ipairs
 	= math.floor, rawget, rawset, setmetatable, ipairs
 
 local CharacterData
+
+--- Refresh the saved region at login and when Battle.net connects. Keep the last known region if the lookup fails.
+---@type fun()
+local function UpdatePlayerRegion()
+	local currentCharacter = app.CurrentCharacter;
+	currentCharacter.region = app.WOWAPI.GetPlayerRegion(app.GUID) or currentCharacter.region;
+end
+
 app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, accountWideData, characterData)
 	CharacterData = characterData
+	if not app.IsForever then return; end
+
+	UpdatePlayerRegion();
+	currentCharacter.ruleset = app.WOWAPI.GetPlayerRuleset() or currentCharacter.ruleset;
+	app.AddEventRegistration("BN_CONNECTED", UpdatePlayerRegion);
 end);
 
 -- Class Info Helpers
@@ -227,6 +230,8 @@ end
 ---@class ATTCharacterIdentity
 ---@field name? string # Complete native character name, including Forever surnames, without a realm suffix.
 ---@field realm? string # Actual realm reported by the client, stored separately from the name.
+---@field region? string # Last reported game-account or client region for this Forever character.
+---@field ruleset? string # Last observed Forever ruleset, stored independently from the realm.
 ---@field guid? string # Character GUID when available.
 ---@field text? string # Saved UI display text, normally the complete name and realm with optional class colors.
 ---@field build? integer # Client build that last populated the saved identity.
@@ -247,16 +252,14 @@ end
 ---@param unit string # GUID or unit token to query.
 local function CacheCharacterDataFromAPIs(_t, unit)
 	local name, realm, guid, className, classFile, classID, raceName, raceFile, raceID;
-	local _,_,s3 = ("-"):split(unit)
-	if s3 then
-		-- It's a GUID.
+	if unit:sub(1, 7) == "Player-" then
 		guid = unit;
 		className, classFile, raceName, raceFile, raceID, name = GetPlayerInfoByGUID(guid);
 		if classFile then classID = ClassInfoByClassFile[classFile].classID; end
 	else
-		name = GetNativeUnitName(unit);
+		name = NativeUnitName(unit);
 		realm = GetRealmName();
-		if unit ~= "player" and not HasRegionalUniqueNames then
+		if unit ~= "player" and not app.HasRegionalUniqueNames then
 			realm = select(2, UnitFullName(unit)) or realm;
 		end
 		if name then
@@ -291,6 +294,19 @@ local function CacheInfo(t, field)
 	if CacheCharacterDataFromATTCache(_t, unit) or CacheCharacterDataFromAPIs(_t, unit) then end
 	if field then return _t[field] end
 end
+--- Format the saved ruleset for character names and tooltip groups, including the region when enabled.
+---@param character ATTCharacterIdentity? # Character record to label.
+---@return string? label # Visible fields joined by " / ", or nil if neither can be shown.
+function app.GetCharacterPartitionLabel(character)
+	if not character then return; end
+	local region = app.Settings:GetTooltipSetting("Show:CharacterRegion") and character.region;
+	local ruleset = character.ruleset;
+	if type(region) ~= "string" or region == "" then region = nil; end
+	if type(ruleset) ~= "string" or ruleset == "" then ruleset = nil; end
+	if region and ruleset then return region .. " / " .. ruleset; end
+	return region or ruleset;
+end
+
 local UnitFields = {
 	["text"] = function(t)
 		return t.classText;
@@ -306,7 +322,17 @@ local UnitFields = {
 	end,
 	["classText"] = function(t)
 		local classFile = t.classFile;
-		local fullName = (t.name or UNKNOWN) .. " - " .. (t.realm or UNKNOWN)
+		local fullName = t.name or UNKNOWN;
+		local realm = t.realm;
+		if app.IsForever and (not realm or realm == "") then
+			local character = t.unit == "player" and app.CurrentCharacter or (CharacterData and CharacterData[t.unit]);
+			realm = app.GetCharacterPartitionLabel(character);
+		end
+		if realm and realm ~= "" then
+			fullName = fullName .. " - " .. realm;
+		elseif not app.HasRegionalUniqueNames then
+			fullName = fullName .. " - " .. UNKNOWN;
+		end
 		if classFile then return "|c" .. RAID_CLASS_COLORS[classFile].colorStr .. fullName .. "|r"; end
 		return fullName
 	end,
@@ -348,6 +374,41 @@ app.AddEventHandler("OnBuildDataCache", function(categories)
 		end
 	});
 end);
+
+--- Shortens local or realm-grouped character names while preserving colors and quantities.
+---@param character ATTCharacterIdentity? # Saved UI text and actual realm to format; nil yields "???".
+---@param realmName string # Exact local realm name returned by GetRealmName.
+---@param normalizedRealmName string # Normalized local realm name returned by GetNormalizedRealmName.
+---@param stripRealm boolean? # Also remove a remote saved realm when it is already shown by a group heading.
+---@return string displayName # Saved UI text with the matching realm suffix omitted, retaining colors and quantities.
+function app.GetCharacterDisplayName(character, realmName, normalizedRealmName, stripRealm)
+	if not character then return "???"; end
+	local text = character.text or "???";
+	local realm = character.realm;
+	if not realm then return text; end
+	if stripRealm and realm ~= realmName and realm ~= normalizedRealmName then
+		realmName, normalizedRealmName = realm, realm;
+	end
+	if realm ~= "" and realm ~= realmName and realm ~= normalizedRealmName then return text; end
+	local ending = text:match(" %(x%d+%)$") or "";
+	local display = text:sub(1, #text - #ending);
+	if display:sub(-2) == "|r" then
+		display = display:sub(1, -3);
+		ending = "|r" .. ending;
+	end
+	-- Older realmless records may still have a trailing realm separator.
+	if realm == "" then
+		if display:sub(-1) == "-" then return display:sub(1, -2) .. ending; end
+		return text;
+	end
+	-- Compare suffixes literally so spaces and realm punctuation retain their meaning.
+	local suffix = "-" .. realmName;
+	if display:sub(-#suffix) ~= suffix then suffix = "-" .. normalizedRealmName; end
+	if suffix ~= "-" and display:sub(-#suffix) == suffix then
+		return display:sub(1, -#suffix - 1) .. ending;
+	end
+	return text;
+end
 
 -- External API
 app.ClassInfoByClassFile = ClassInfoByClassFile;

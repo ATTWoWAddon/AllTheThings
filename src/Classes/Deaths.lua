@@ -22,9 +22,10 @@ local function OnTooltipForDeathTracker(t, tooltipInfo)
 		app.Sort(c, function(a, b)
 			return a.Deaths > b.Deaths;
 		end);
+		local realmName, normalizedRealmName = GetRealmName(), GetNormalizedRealmName();
 		for i,character in ipairs(c) do
 			tooltipInfo[#tooltipInfo + 1] = {
-				left = "  " .. character.text:gsub("-" .. GetRealmName(), ""),
+				left = "  " .. app.GetCharacterDisplayName(character, realmName, normalizedRealmName),
 				right = character.Deaths,
 				r = 1, g = 1, b = 1,
 			};
@@ -56,7 +57,7 @@ local fields = {
 		return OnTooltipForDeathTracker;
 	end,
 };
-if app.GameBuildVersion <= 40000 and C_GameRules and C_GameRules.IsHardcoreActive() then
+if app.GameBuildVersion <= 40000 and C_GameRules and C_GameRules.IsHardcoreActive and C_GameRules.IsHardcoreActive() then
 	fields.description = function(t)
 		return L.DEATH_TRACKER_HARDCORE_DESC;
 	end;

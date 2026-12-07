@@ -24,6 +24,9 @@ local skillDBSource = assert(referenceDB:match("(_%.SkillDB=.-)_%.TW_EventIDs=")
 local skillDB = assert(loadChunk("local _ = {}\n" .. skillDBSource .. "\nreturn _.SkillDB", "actual-SkillDB"))()
 -- WoW's Enum.FlightPathFaction values are also reflected in src/base.lua quest faction data.
 local ALLIANCE, HORDE = 2, 1
+local characterSource = read(root .. "/src/Classes/CharacterClass.lua")
+local formatName = assert(characterSource:match("(function app%.GetCharacterDisplayName.-\nend)"))
+local partitionLabel = assert(characterSource:match("(function app%.GetCharacterPartitionLabel.-\nend)"))
 local section = assert(source:match("(%-%- Known By / Completed By.-)%-%- Specialization Requirements"), "Cannot locate tooltip processor section")
 local program = [[
 local _, app = ...
@@ -36,7 +39,7 @@ local GetRealmName, GetNormalizedRealmName = GetRealmName, GetNormalizedRealmNam
 local IsQuestFlaggedCompletedOnAccount = app.WOWAPI.IsQuestFlaggedCompletedOnAccount
 local GetItemCount = app.WOWAPI.GetItemCount
 local GetProfessionInfoByRecipeID = app.WOWAPI.GetProfessionInfoByRecipeID
-]] .. section .. [[
+]] .. partitionLabel .. "\n" .. formatName .. "\n" .. section .. [[
 return { known = ProcessForKnownBy, completed = ProcessForCompletedBy, useful = ProcessForUsefulFor, builder = BuildKnownByInfoForKind }
 ]]
 local tests, failures = 0, {}
@@ -80,6 +83,7 @@ end
 ---@class ATTTooltipFeatureOptions
 ---@field realm? boolean # Enable realm headers; false preserves a flat or faction-only list.
 ---@field faction? boolean # Enable faction headers independently of realm grouping.
+---@field realmless? boolean # Regional names with hidden realms.
 ---@field classic? boolean # Use Classic profession and ownership processing.
 ---@field build? integer # Client build selecting pre-Wrath and pre-Warlords collection behavior.
 
@@ -131,6 +135,7 @@ end
 ---@class ATTTooltipFeatureSettings
 ---@field GroupByRealm boolean # Whether realm grouping is enabled.
 ---@field GroupByFaction boolean # Whether faction grouping is enabled.
+---@field ["Show:CharacterRegion"] boolean? # Include each saved region in Forever group headings.
 ---@field KnownBy? boolean # Independent KnownBy information switch used by one isolation scenario.
 ---@field GetTooltipSetting fun(self: ATTTooltipFeatureSettings, key: string): boolean? # Returns a fixture tooltip switch.
 ---@field Get fun(self: ATTTooltipFeatureSettings, key: string): boolean? # Returns a fixture setting.
@@ -154,6 +159,8 @@ end
 ---@field IsForever boolean # Allows Forever's single base-profession rank semantics.
 ---@field GameBuildVersion integer # Simulated client build used by ownership dispatch.
 ---@field GUID string # Key of the simulated current character.
+---@field CurrentCharacter? ATTTooltipFeatureCharacter # Set in the hidden-realm grouping scenario.
+---@field GetCharacterPartitionLabel? fun(character: ATTTooltipFeatureCharacter): string? # Label supplied for Forever groups.
 ---@field AccountWideQuestsDB table<integer, boolean> # Quests with account-wide completion semantics.
 ---@field SkillDB {SkillToSpell: table<integer, integer>, Conversion: table<integer, integer>, SpecializationSpells: table<integer, integer>, SpellToSkill: table<integer, integer>} # Actual generated profession mappings.
 ---@field WOWAPI ATTTooltipFeatureWoWAPI # Configured recipe, quest, and inventory responses.
@@ -198,7 +205,7 @@ local function fixture(opts)
 	function settings:Get(key) return self[key] end
 	local app = {
 		Settings = settings, L = { KNOWN_BY = "Known by %s", COMPLETED_BY = "Completed by %s", OWNED_BY = "Owned by %s", USEFUL_FOR = "Useful for %s", TITLE_NEUTRAL = "Neutral", UNKNOWN = "Unknown", UNKNOWN_REALM = "Unknown Realm" },
-		IsClassic = opts.classic or false, IsRetail = not opts.classic, IsForever = false,
+		IsClassic = opts.classic or false, IsRetail = not opts.classic, IsForever = opts.realmless or false,
 		GameBuildVersion = opts.build or (opts.classic and 20000 or 120000), GUID = "current",
 		Colors = { TooltipDescription = "description", Alliance = "ff0088ff", Horde = "ffff0000" },
 		AccountWideQuestsDB = {}, EmptyTable = {},
@@ -223,7 +230,7 @@ local function fixture(opts)
 	local data = {}
 	local env = setmetatable({
 		ATTCharacterData = data, ATTAccountWideData = { Sources = {} },
-		GetRealmName = function() return currentRealm end, GetNormalizedRealmName = function() return normalizedRealm end,
+		GetRealmName = function() return opts.realmless and "" or currentRealm end, GetNormalizedRealmName = function() return opts.realmless and "" or normalizedRealm end,
 		FACTION_ALLIANCE = "Alliance", FACTION_HORDE = "Horde", FACTION_NEUTRAL = "Neutral", UNKNOWN = "Unknown",
 		ITEM_UPGRADE_DISCOUNT_TOOLTIP_ACCOUNT_WIDE = "Account-Wide", ACCOUNT_COMPLETED_QUEST_NOTICE = "Previously completed on your Account",
 		Enum = { FlightPathFaction = { Alliance = ALLIANCE, Horde = HORDE, Neutral = 0 } },
@@ -378,6 +385,31 @@ test("faction-only grouping distinguishes identical names on different realms",f
 	f.data.foreign=character("Twin","FarRealm",ALLIANCE,"ff00cc00",{Spells={[10]=true}})
 	local rows=f:run("known",{spellID=10}); equal(#groups(rows),1)
 	contains(text(rows),"|cffaabbccTwin|r"); contains(text(rows),"|cff00cc00Twin-FarRealm|r"); equal(groups(rows)[1].count,2)
+end)
+
+test("hidden realms group each character by its own region and ruleset, preserving historical surnames",function()
+	for _,byFaction in ipairs({false,true}) do
+		local f=fixture({realm=true,faction=byFaction,realmless=true})
+		f.data.legacy=character("Asha","Brightvale",ALLIANCE,"ffaabbcc",{Spells={[10]=true}})
+		f.data.current=character("Asha Moon-Star","",ALLIANCE,"ffaabbcc",{Spells={[10]=true},region="TW",ruleset="RP-PvP"})
+		f.data.alt=character("Asha Stone","",ALLIANCE,nil,{Spells={[10]=true},region="TW",ruleset="PvE"})
+		f.data.other=character("Milo Stone","",HORDE,nil,{Spells={[10]=true},region="EU",ruleset="PvE"})
+		f.app.CurrentCharacter=f.data.current
+		local suffix=byFaction and ", Alliance" or ""
+		local rows=f:run("known",{spellID=10})
+		equal(#groups(rows),byFaction and 4 or 3)
+		contains(groupContaining(rows,"RP-PvP"..suffix).names,"Asha Moon-Star")
+		contains(groupContaining(rows,"PvE"..suffix).names,"Asha Stone")
+		contains(groupContaining(rows,byFaction and "PvE, Horde" or "PvE").names,"Milo Stone")
+		excludes(text(rows),"TW / "); excludes(text(rows),"EU / ")
+		f.settings["Show:CharacterRegion"]=true
+		rows=f:run("known",{spellID=10})
+		equal(#groups(rows),4)
+		contains(groupContaining(rows,"Unknown"..suffix).names,"|cffaabbccAsha-Brightvale|r")
+		contains(groupContaining(rows,"TW / RP-PvP"..suffix).names,"|cffaabbccAsha Moon-Star|r")
+		contains(groupContaining(rows,"TW / PvE"..suffix).names,"Asha Stone")
+		contains(groupContaining(rows,byFaction and "EU / PvE, Horde" or "EU / PvE").names,"Milo Stone")
+	end
 end)
 
 for _,mode in ipairs(modes) do

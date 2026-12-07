@@ -35,6 +35,7 @@
 
 --- Client flavor exposed to the extracted identifier helper closures.
 ---@class ATTIdentifierTestApp
+---@field HasRegionalUniqueNames? boolean # Whether the client uses native regional names.
 ---@field IsForever boolean # Whether the fixture represents a Forever client.
 
 --- Current-realm context, allowing malformed cached realm values for rejection tests.
@@ -73,7 +74,7 @@
 ---@class ATTIdentifierTestWindowSettings
 ---@field AutoSync boolean # Whether window loading starts automatic synchronization.
 ---@field EnableBattleNet boolean # Whether the window enables Battle.net transport.
----@field LinkedCharacters? table<ATTAccountTransportKey, boolean> # Allowed saved transport recipients.
+---@field LinkedCharacters? table<ATTAccountTransportKey, boolean|string> # Allowed saved transport recipients.
 
 --- Window methods needed to exercise its real startup callback.
 ---@class ATTIdentifierTestAccountWindow
@@ -182,10 +183,12 @@ tests = tests + 1;
 
 -- Forever clients report an empty realm name; the complete name alone identifies the character.
 ---@type ATTIdentifierTestNormalizer
-local foreverNoRealm = chunk({IsForever=true}, {realm=""});
-check("Forever empty current realm", {"maggo crispytree"}, "Maggo Crispytree", "Maggo Crispytree", foreverNoRealm);
+local foreverNoRealm = chunk({IsForever=true,HasRegionalUniqueNames=true}, {realm=""});
+check("Forever empty current realm", {"Maggo Crispytree"}, "Maggo Crispytree", "Maggo Crispytree", foreverNoRealm);
 check("Forever empty saved realm", {"Maggo Crispytree", ""}, "Maggo Crispytree", "Maggo Crispytree", foreverNoRealm);
-check("Forever empty realm keeps explicit realm", {"maggo crispytree-Moon Guard"}, "Maggo Crispytree-MoonGuard", "Maggo Crispytree", foreverNoRealm);
+check("Forever empty realm keeps explicit realm", {"maggo crispytree","Moon Guard"}, "Maggo Crispytree-MoonGuard", "Maggo Crispytree", foreverNoRealm);
+check("Forever native surname retains punctuation and spelling", {" Émily River-Song "}, "ÉMily River-Song", "Émily River-Song", foreverNoRealm);
+check("Forever different native surname", {"Émily River-Stone"}, "ÉMily River-Stone", "Émily River-Stone", foreverNoRealm);
 check("Forever missing current character", {"Alice"}, nil, nil, chunk({IsForever=true}, nil));
 check("Non-Forever empty current realm", {"Alice"}, nil, nil, chunk(normalApp, {realm=""}));
 
