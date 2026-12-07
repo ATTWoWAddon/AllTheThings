@@ -481,7 +481,6 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(92702, {	-- Branch Out
-				sourceQuest = 92094,	-- Rocket Gnomes
 				qg = 249549,	-- Fenwick Togglespring
 				coord = { 25.2, 76.0, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
