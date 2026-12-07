@@ -265,6 +265,60 @@ local function PlaceWindowCategories(header, rootData)
 		end
 	end
 end
+-- Activate All
+-- A row at the top of the header which activates every lazy Dynamic Category of a window listed under it, as a click
+-- on each of them would. One each frame: activating one creates its window.
+local function CollectLazyCategories(header, suffixes)
+	local g = rawget(header, "g")
+	if not g then return suffixes end
+	local o
+	for i=1,#g do
+		o = g[i]
+		if o.__type == "DynamicCategory" then
+			if o.lazy then suffixes[#suffixes + 1] = o.suffix end
+		elseif rawget(o, "g") then
+			CollectLazyCategories(o, suffixes)
+		end
+	end
+	return suffixes
+end
+-- (only there while there is something for it to activate)
+local function OnUpdateActivateAll(o)
+	local header = rawget(o, "parent")
+	o.visible = header and #CollectLazyCategories(header, {}) > 0 or false
+	return true
+end
+local function ActivateWindowCategory(suffix, row)
+	-- (it may have been activated by a click meanwhile)
+	if not app.IsDynamicCategoryEnabled(suffix) then
+		app.SetDynamicCategoryEnabled(suffix, true)
+		app.ApplyDynamicCategoryState(suffix)
+		-- (the Windows page of the Settings shows whether it is)
+		app.HandleEvent("OnDynamicCategoryActivated", suffix)
+	end
+	-- (the list only draws its rows anew for this, which doesn't ask the row whether it still has something to do)
+	OnUpdateActivateAll(row)
+end
+local function OnClickActivateAll(row, button)
+	local header = row.ref and rawget(row.ref, "parent")
+	if header and button ~= "RightButton" then
+		local suffixes = CollectLazyCategories(header, {})
+		for i=1,#suffixes do
+			app.RunAfterPausedUpdates(nil, ActivateWindowCategory, suffixes[i], row.ref)
+		end
+	end
+	return true
+end
+local function CreateActivateAllRow()
+	return app.CreateRawText(rawget(L, "DYNAMIC_CATEGORY_ACTIVATE_ALL") or "Activate All", {
+		icon = app.asset("Interface_CreateDynamic"),
+		description = rawget(L, "DYNAMIC_CATEGORY_ACTIVATE_ALL_TOOLTIP")
+			or "Click to activate every Dynamic Category listed below at once. Each one moves to the top level of the list and is kept up to date from then on.\n\nA single one can be turned off again in Settings > Features > Windows.",
+		OnClick = OnClickActivateAll,
+		OnUpdate = OnUpdateActivateAll,
+		sourceIgnored = true,
+	})
+end
 -- Whether there is anything a dynamic header of this field could ever list in this version of the game
 -- (only asked outside of Retail, where every field has content)
 local function HasContentForField(field)
@@ -546,6 +600,7 @@ do
 	dynamicHeader.parent = rootData;
 	LazyHeader = dynamicHeader
 	PlaceWindowCategories(dynamicHeader, rootData)
+	if app.CreateDynamicCategory then table.insert(dynamicHeader.g, 1, CreateActivateAllRow()) end
 	app.AssignChildren(dynamicHeader);
 	end)
 end
