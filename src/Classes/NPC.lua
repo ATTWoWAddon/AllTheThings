@@ -304,6 +304,10 @@ do
 		lore = function(t)
 			return L.HEADER_LORE[t[KEY]]
 		end,
+		-- the header's OnTooltip from createHeader (e.g. the Decor Storage of the Decor header)
+		OnTooltip = function(t)
+			return L.HEADER_TOOLTIPS[t[KEY]]
+		end,
 	},
 	"WithQuest", {
 		trackable = function(t)

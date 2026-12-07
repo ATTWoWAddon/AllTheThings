@@ -430,6 +430,11 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 		if IsUnloaded(t) then return; end
 		return t.dynamicWindowData.description;
 	end,
+	-- (the extra tooltip lines of its window's data, such as the Decor Storage)
+	OnTooltip = function(t)
+		if IsUnloaded(t) then return; end
+		return t.dynamicWindowData.OnTooltip;
+	end,
 	g = function(t)
 		-- (nor does expanding everything)
 		if IsUnloaded(t) then return; end

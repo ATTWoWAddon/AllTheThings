@@ -2315,6 +2315,7 @@ namespace ATT
 					var eventSchedules = new Dictionary<long, string>();
 					var timerunningSeasonIDs = new Dictionary<long, long>();
 					var icons = new Dictionary<long, string>();
+					var tooltips = new Dictionary<long, string>();
 					var constants = new Dictionary<string, long>();
 					var localizationForText = new Dictionary<string, Dictionary<long, string>>();
 					var localizationForLore = new Dictionary<string, Dictionary<long, string>>();
@@ -2404,6 +2405,19 @@ namespace ATT
 								if (header.TryGetValue("constant", out value))
 								{
 									constants[value.ToString()] = key;
+								}
+								// OnTooltip: a [[~...]] function (or a reference to one) which adds lines to the header's tooltip
+								if (header.TryGetValue("OnTooltip", out value))
+								{
+									var onTooltip = value.ToString();
+									if (onTooltip.StartsWith("~"))
+									{
+										tooltips[key] = onTooltip;
+									}
+									else
+									{
+										LogError($"Custom Header '{(header.TryGetValue("readable", out object readableName) ? readableName : key)}' has an OnTooltip which is not a [[~...]] function string.");
+									}
 								}
 								CleanLocalizedField(key, "text", header, localizationForText);
 								CleanLocalizedField(key, "description", header, localizationForDescriptions);
@@ -2501,6 +2515,20 @@ namespace ATT
 						}
 					}
 					builder.AppendLine("})");
+
+					// Write the tooltip functions
+					if (tooltips.Any())
+					{
+						builder.AppendLine("localize(L.HEADER_TOOLTIPS, {");
+						foreach (var key in keys)
+						{
+							if (tooltips.TryGetValue(key, out string tooltip))
+							{
+								ExportStringKeyValue(builder, key, tooltip).AppendLine();
+							}
+						}
+						builder.AppendLine("})");
+					}
 
 					// Write the event information!
 					if (eventIDs.Any())

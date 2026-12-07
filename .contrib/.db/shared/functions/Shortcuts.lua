@@ -474,6 +474,7 @@
 ---@field eventIDs? EventID[] # Additional event IDs remapped to this header's `eventID`.
 ---@field export? boolean # Whether this header definition is exported to generated addon data.
 ---@field npcfill? boolean # Whether sourced Things may be filled into matching NPC sources.
+---@field OnTooltip? string # `[[~...]]` Lua function string `function(t, tooltipInfo)`, exported to `L.HEADER_TOOLTIPS`, which adds tooltip lines.
 
 --- Mutable header while its schedule and standalone flag are normalized.
 ---@class ATTHeaderProcessingDefinition: ATTHeaderDefinitionBase
