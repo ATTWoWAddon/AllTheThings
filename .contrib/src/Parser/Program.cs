@@ -669,11 +669,13 @@ namespace ATT
 					var symSelectors = lua.GetTable("SymSelector");
 					if (symSelectors != null)
 					{
-						foreach (var pair in Framework.ParseAsDictionary<string>(symSelectors))
+						// Read the raw values: the table also holds the 'select' helper function, which ParseAsDictionary would warn about
+						foreach (var key in symSelectors.Keys)
 						{
-							if (pair.Value is long || pair.Value is double || pair.Value is int)
+							var value = symSelectors[key];
+							if (key is string selectorKey && (value is long || value is double || value is int))
 							{
-								Framework.SymSelectorIDsByKey[pair.Key] = Convert.ToInt64(pair.Value);
+								Framework.SymSelectorIDsByKey[selectorKey] = Convert.ToInt64(value);
 							}
 						}
 					}
