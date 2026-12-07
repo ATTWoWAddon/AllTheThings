@@ -13,6 +13,8 @@ end
 
 local C_HousingCatalog_GetCatalogEntryInfo,C_HouseEditor_IsHouseEditorActive,C_TooltipInfo_GetOwnedItemByID
 	= C_HousingCatalog.GetCatalogEntryInfo,C_HouseEditor.IsHouseEditorActive,C_TooltipInfo.GetOwnedItemByID
+local C_HousingCatalog_GetDecorTotalOwnedCount,C_HousingCatalog_GetDecorMaxOwnedCount
+	= C_HousingCatalog.GetDecorTotalOwnedCount,C_HousingCatalog.GetDecorMaxOwnedCount
 
 -- TODO: test other APIs
 -- this is non-parameterized, returns the max decor that can be owned
@@ -60,6 +62,23 @@ local function HowManyDecor(entryInfo, checkItemFallback)
 	end
 	return sum
 end
+
+-- Shows how full the decor storage is: the decor which counts against the limit, out of the limit
+local function OnTooltipForDecorStorage(t, tooltipInfo)
+	if not C_HousingCatalog_GetDecorTotalOwnedCount or not C_HousingCatalog_GetDecorMaxOwnedCount then return end
+	local total, exempt = C_HousingCatalog_GetDecorTotalOwnedCount()
+	local max = C_HousingCatalog_GetDecorMaxOwnedCount()
+	if not total or not max or max <= 0 then return end
+	local used = total - (exempt or 0)
+	-- red once the storage is 95% full
+	local full = used >= max * 0.95
+	tooltipInfo[#tooltipInfo + 1] = {
+		left = rawget(app.L, "DECOR_STORAGE") or "Decor Storage",
+		right = BreakUpLargeNumbers(used) .. " / " .. BreakUpLargeNumbers(max),
+		r = 1, g = full and 0.2 or 1, b = full and 0.2 or 1,
+	}
+end
+app.OnTooltipForDecorStorage = OnTooltipForDecorStorage
 
 -- Decor Lib [STUB -- WIP]
 do
@@ -166,7 +185,7 @@ do
 	end)
 
 	app.AddEventHandler("OnLoad", function()
-		app.AddDynamicCategoryHeader({ id = "decorID", name = CATALOG_SHOP_TYPE_DECOR, icon = app.asset("Category_Housing") });
+		app.AddDynamicCategoryHeader({ id = "decorID", name = CATALOG_SHOP_TYPE_DECOR, icon = app.asset("Category_Housing"), OnTooltip = OnTooltipForDecorStorage });
 		app.AddRandomSearchCategory("Decor", "decorID", app.L.DECOR, app.L.DECOR_DESC, app.asset("Category_Housing"));
 	end);
 end

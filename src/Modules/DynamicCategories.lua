@@ -373,7 +373,12 @@ do
 			WindowCategory("Decor", app.CreateDynamicHeader("decorID", {
 				minBuild = 110207,
 				name = CATALOG_SHOP_TYPE_DECOR,
-				icon = app.asset("Category_Housing")
+				icon = app.asset("Category_Housing"),
+				-- Decor Storage: owned / max (Decor.lua)
+				OnTooltip = function(t, tooltipInfo)
+					local OnTooltip = app.OnTooltipForDecorStorage
+					if OnTooltip then OnTooltip(t, tooltipInfo) end
+				end,
 			})),
 
 			-- Exploration
