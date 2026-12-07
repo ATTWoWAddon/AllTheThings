@@ -11,6 +11,7 @@ local L = {
 	HEADER_ICONS = {};
 	HEADER_LORE = {};
 	HEADER_NAMES = {};
+	HEADER_TOOLTIPS = {};
 	QUEST_NAMES = {};
 	MAP_ID_TO_ZONE_TEXT = {};
 

@@ -304,12 +304,9 @@ do
 		lore = function(t)
 			return L.HEADER_LORE[t[KEY]]
 		end,
-		-- Decor headers show how full the decor storage is (Decor.lua, Retail only)
+		-- the header's OnTooltip from createHeader (e.g. the Decor Storage of the Decor header)
 		OnTooltip = function(t)
-			local decor = rawget(app.HeaderConstants, "DECOR")
-			if decor and t[KEY] == decor then
-				return app.OnTooltipForDecorStorage
-			end
+			return L.HEADER_TOOLTIPS[t[KEY]]
 		end,
 	},
 	"WithQuest", {
