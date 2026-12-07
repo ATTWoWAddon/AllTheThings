@@ -40399,6 +40399,16 @@ n(3550,{coords={
 [18]={{65.8,59.6}}},r=1,g={
 r(7751,{itemID=6325,requireSkill=185,skillID=2548}),
 r(7752,{itemID=6326,requireSkill=185,skillID=2548})}}),
+n(2136,{coords={
+[18]={{62.4,51.4}}},r=1,g={
+s(825,2492,{f=23,lvl=2}),
+s(821,2488,{f=25,lvl=2}),
+s(824,2491,{f=22,lvl=2}),
+s(827,2494,{f=20,lvl=2}),
+s(823,2490,{f=21,lvl=2}),
+s(822,2489,{f=26,lvl=2}),
+s(828,2495,{f=28,lvl=2}),
+s(826,2493,{f=24,lvl=2})}}),
 n(3548,{coords={
 [18]={{59.64,52.25}}},r=1}),
 n(12943,{coords={
@@ -42745,11 +42755,11 @@ q(27087,{awp=40003,coords={
 q(5142,{altQuests={5601},coords={
 [22]={{49.2,78.4}}},maps={23},qgs={10927},rwp=40003,u=2}),
 q(5059,{coords={
-[22]={{48.2,49.6}}},providers={{"o",175925}},qis={12738},repeatable=1,rwp=40003,u=2,g={
+[22]={{48.2,49.6}}},providers={{"o",175925}},qss={12738},repeatable=1,rwp=40003,u=2,g={
 i(12739,{b=1,coords={
 [22]={{48.2,49.6}}},crs={10836},u=2})}}),
 q(5060,{coords={
-[22]={{47.4,49.7}}},providers={{"o",175924}},qis={12739},rwp=40003,u=2,g={
+[22]={{47.4,49.7}}},providers={{"o",175924}},qss={12739},rwp=40003,u=2,g={
 s(4888,13474,{b=1,f=31,u=2}),
 i(13475,{b=1,f=52,u=2})}}),
 q(26936,{awp=40003,coords={
@@ -86971,12 +86981,9 @@ q(46278,{coords={
 q(41397,{coords={
 [627]={{38.6,40.8}}},lvl=10,qgs={103976},sourceQuests={46278}}),
 q(41367,{coords={
-[627]={{38.6,40.8}}},lvl=10,maps={701},qgs={103976},sourceQuests={41397},g={
-i(134857)}}),
+[627]={{38.6,40.8}}},lvl=10,maps={701},qgs={103976},qis={134857},sourceQuests={41397}}),
 q(41394,{coords={
-[69]={{68.6,73.1}}},lvl=10,qgs={52562},sourceQuests={41367},g={
-i(135464),
-i(135463)}}),
+[69]={{68.6,73.1}}},lvl=10,qgs={52562},qis={135463,135464},sourceQuests={41367}}),
 q(41395,{coords={
 [69]={{68.6,73.1}}},lvl=10,qgs={52562},sourceQuests={41394}}),
 q(50247,{awp=70305,description="After you finish performing menial tasks for Johnny Awesome, you'll receive another letter from the Postmaster requesting your presence in the mail room.",lvl=10,qgs={103976},sourceQuests={41395},g={
@@ -88551,7 +88558,7 @@ n(97342,{coords={
 [627]={{37.7,55.6}}},sym={{"sub","common_vendor",29491}}}),
 n(93543,{coords={
 [627]={{39.6,35.1}}},g={
-i(139599,{b=1,f=52,lvl=40,spellID=220989})}}),
+i(139599,{b=1,cost=2500000000,f=52,lvl=40,spellID=220989})}}),
 n(97529,{description="Wanders around the city.",g={
 r(28272,{c={8}})}}),
 n(108468,{coords={

@@ -256,6 +256,7 @@ L.AZERITE_ESSENCES_CHECKBOX_TOOLTIP = "아제로스의 심장 정수를 추적�
 L.BACKGROUND_TOOLTIP = "모든 ATT 창의 배경색을 설정합니다."
 L.BATTLE_PETS_CHECKBOX = "전투 애완동물"
 L.BATTLE_PETS_CHECKBOX_TOOLTIP = "전투 애완동물과 동료를 추적하려면 이 옵션을 활성화하세요. 이들은 야외 필드나 여러 던전 및 공격대의 우두머리 전리품, 상인과 평판을 통해 얻을 수 있습니다."
+L.BATTLE_PETS_TOOLTIP = "이 목록에는 수집 가능한 모든 전투 애완동물이 종류별로 표시됩니다."
 L.BEHAVIOR_LABEL = "목록 동작"
 L.BEST_BONUS_ROLL_CHANCE = "최고 보너스 주사위 확률"
 L.BEST_PERSONAL_LOOT_CHANCE = "최고 개인 전리품 확률"

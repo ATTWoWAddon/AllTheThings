@@ -257,6 +257,7 @@ L.AZERITE_ESSENCES_CHECKBOX_TOOLTIP = "Aktiviere diese Option, um Herzensessenze
 L.BACKGROUND_TOOLTIP = "Legt die Hintergrundfarbe aller ATT Fenster fest."
 L.BATTLE_PETS_CHECKBOX = "Kampfhaustiere"
 L.BATTLE_PETS_CHECKBOX_TOOLTIP = "Aktiviere diese Option, um Kampfhaustiere und Haustiere zu verfolgen. Diese findet Ihr in der offenen Welt, als Beute von Bossen in verschiedenen Dungeons und Schlachtzügen sowie bei Händlern und über Ruf."
+L.BATTLE_PETS_TOOLTIP = "Diese Liste zeigt dir alle Kampfhaustiere, die du sammeln kannst, sortiert nach Typ."
 L.BEHAVIOR_LABEL = "Listenverhalten"
 L.BEST_BONUS_ROLL_CHANCE = "Beste Zusätzliche Beute Chance"
 L.BEST_PERSONAL_LOOT_CHANCE = "Beste Persönliche Beute Chance"

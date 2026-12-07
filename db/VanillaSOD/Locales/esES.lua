@@ -265,6 +265,7 @@ L.AZERITE_ESSENCES_CHECKBOX_TOOLTIP = "Activa esta opción para rastrear Esencia
 L.BACKGROUND_TOOLTIP = "Define el color de fondo de todas las ventanas de ATT."
 L.BATTLE_PETS_CHECKBOX = "Mascotas de duelo"
 L.BATTLE_PETS_CHECKBOX_TOOLTIP = "Activa esta opción para rastrear Mascotas de duelo y de compañía. Pueden ser encontrados en el mundo abierto o a través de botín de jefe en varias mazmorras y bandas así como vendedores y reputaciones."
+L.BATTLE_PETS_TOOLTIP = "Esta lista te muestra todas las mascotas de duelo que puedes coleccionar, ordenadas por tipo."
 L.BEHAVIOR_LABEL = "Comportamiento de lista"
 L.BEST_BONUS_ROLL_CHANCE = "Mejor probabilidad de tirada de bonificación"
 L.BEST_PERSONAL_LOOT_CHANCE = "Mejor probabilidad de botín personal"

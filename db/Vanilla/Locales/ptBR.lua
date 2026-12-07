@@ -257,6 +257,7 @@ L.AZERITE_ESSENCES_CHECKBOX_TOOLTIP = "Ative esta opção para acompanhar as Ess
 L.BACKGROUND_TOOLTIP = "Define a cor de fundo de todas as janelas do ATT."
 L.BATTLE_PETS_CHECKBOX = "Mascotes de Batalha"
 L.BATTLE_PETS_CHECKBOX_TOOLTIP = "Ative esta opção para acompanhar mascotes de batalha e companheiros. Eles podem ser encontrados no mundo aberto, em saques de chefes em várias Masmorras e Raides, além de Vendedores e Reputação."
+L.BATTLE_PETS_TOOLTIP = "Esta lista mostra todos os mascotes de batalha que você pode colecionar, listados por tipo."
 L.BEHAVIOR_LABEL = "Comportamento da Lista"
 L.BEST_BONUS_ROLL_CHANCE = "Melhor Chance de Rolagem Bônus"
 L.BEST_PERSONAL_LOOT_CHANCE = "Melhor Chance de Saque Pessoal"

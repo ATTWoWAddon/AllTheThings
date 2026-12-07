@@ -251,6 +251,7 @@ L.AZERITE_ESSENCES_CHECKBOX_TOOLTIP = "啟用此選項以追蹤艾澤拉斯精�
 L.BACKGROUND_TOOLTIP = "設定所有 ATT 視窗的背景顏色和透明度。"
 L.BATTLE_PETS_CHECKBOX = "戰鬥寵物"
 L.BATTLE_PETS_CHECKBOX_TOOLTIP = "啟用此選項可追蹤戰鬥寵物和同伴。這些可以在開放的世界中找到，也可以通過各種地城和團隊中的首領掉落，以及從供應商和聲望獲得。"
+L.BATTLE_PETS_TOOLTIP = "此清單顯示所有可收集的戰寵，並按類型列出。"
 L.BEHAVIOR_LABEL = "列表行為"
 L.BEST_BONUS_ROLL_CHANCE = "最佳額外投骰機率"
 L.BEST_PERSONAL_LOOT_CHANCE = "最佳個人拾取機率"
