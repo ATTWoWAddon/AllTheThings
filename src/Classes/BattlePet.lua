@@ -92,6 +92,12 @@ local function GetCopyProgressText(owned, limit)
 	local Color = app.Modules.Color
 	return Color.Colorize(owned .. "/" .. limit, Color.GetProgressColor(owned / limit))
 end
+-- A copy count changed without changing what is collected: update the windows fully, since a direct update of
+-- the species would hide it once its last copy is owned, but leave the headers it kept visible behind
+local function RefreshCopyCounts()
+	app.WipeSearchCache()
+	app.HandleEvent("OnUpdateWindows", true)
+end
 -- Keeps species which are owned, but not to their limit, visible while Collected Things are hidden
 local function OnSetVisibilityForMissingCopies(t)
 	local owned, limit = GetCopyProgress(t[KEY])
@@ -259,7 +265,7 @@ app.AddEventRegistration("NEW_PET_ADDED", function(petID, speciesID)
 			app.SetThingCollected(KEY, speciesID, not PerCharacterSpecies[speciesID], true)
 		elseif IsTrackingMaxCopies() then
 			-- another copy: only the owned count changed
-			app.UpdateRawID(KEY, speciesID)
+			app.CallbackHandlers.Callback(RefreshCopyCounts)
 		end
 	end
 end)
@@ -276,7 +282,7 @@ app.AddEventRegistration("PET_JOURNAL_PET_DELETED", function(petID, speciesID)
 			app.SetThingCollected(KEY, speciesID, not PerCharacterSpecies[speciesID])
 		elseif IsTrackingMaxCopies() then
 			-- one copy fewer: only the owned count changed
-			app.UpdateRawID(KEY, speciesID)
+			app.CallbackHandlers.Callback(RefreshCopyCounts)
 		end
 	end
 end)
