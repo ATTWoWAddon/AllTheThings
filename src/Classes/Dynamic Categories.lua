@@ -182,6 +182,8 @@ end
 local onClickForDynamicCategory = function(row, button)
 	local o = row.ref;
 	local activated = o.lazy;
+	-- (one which is listed with the other lazy ones moves to the top level of the list when it is activated)
+	local moved = activated and o.activateToRoot;
 	if activated then
 		ActivateDynamicCategory(o);
 		-- (the Windows page of the Settings shows whether it is)
@@ -207,6 +209,9 @@ local onClickForDynamicCategory = function(row, button)
 			end
 		end
 	end
+	-- The click which activates such a category only moves it: expanded as well, it would push the rest of the
+	-- list down and the next lazy one out from under the cursor. (One which is activated where it is expands.)
+	if moved then return true; end
 end
 -- Rebuilds the window of a Dynamic Category whose totals were taken as they were (see below),
 -- then applies what changed to the category and the groups it is inside of
