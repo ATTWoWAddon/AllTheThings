@@ -257,6 +257,42 @@ end, {
 	"Usage : /att debug-events",
 	"Allows toggling the debug printing and monitoring of all game events that ATT handles.",
 })
+-- Allows a user to use /att timing [start|stop|report|reload]
+-- to record where ATT spends its time (see lib/Timing.lua)
+app.ChatCommands.Add("timing", function(args)
+	local Timing = app.Timing
+	local action = args[1] and args[1]:lower()
+	if action == "start" then
+		Timing.Start()
+	elseif action == "stop" then
+		Timing.Stop()
+	elseif action == "report" then
+		-- A number is how many rows to show, and 'memory' sorts by memory allocated instead of time
+		local rows, sortBy
+		for i=2,#args do
+			local arg = args[i]:lower()
+			if arg == "memory" then
+				sortBy = arg
+			else
+				rows = tonumber(arg) or rows
+			end
+		end
+		Timing.Report(rows, sortBy)
+	elseif action == "reload" then
+		Timing.StartOnNextLoad()
+		ReloadUI()
+	else
+		return app.ChatCommands.PrintHelp("timing")
+	end
+	return true
+end, {
+	Category = "Debugging",
+	"Usage : /att timing [start|stop|report [rows] [memory]|reload]",
+	"Records where ATT spends its time, to help find what makes the game stutter.",
+	"start: starts (or restarts) a recording. stop: stops it.",
+	"report: prints the largest totals. Add a number for more rows, and 'memory' to sort by memory allocated.",
+	"reload: reloads the UI and records from the start of loading.",
+})
 -- Add a Command that lets players toggle how ATT loads to potentially facilitate script timeout restrictions
 app.ChatCommands.Add("use-progressive-loading", function(args)
 	-- Progressive is the default, so anything other than Instant (0) switches to Instant

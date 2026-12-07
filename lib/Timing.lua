@@ -1,11 +1,12 @@
 -- Timing Lib
 -- A switchable stopwatch for ATT's main entry points, to see where time goes during play.
 -- Costs one boolean check per entry point while it is off.
---   /run AllTheThings.Timing.Start()		starts (or restarts) a recording
---   /run AllTheThings.Timing.Report()		prints the largest totals so far (pass a number for more rows)
---   /run AllTheThings.Timing.Report(15, "memory")	the same, sorted by memory allocated instead of time
---   /run AllTheThings.Timing.Stop()		stops recording; the totals stay for Report
---   /run AllTheThings.Timing.StartOnNextLoad()	records from the next login or /reload on, to see the startup work
+--   /att timing start			starts (or restarts) a recording
+--   /att timing report			prints the largest totals so far (add a number for more rows)
+--   /att timing report 15 memory	the same, sorted by memory allocated instead of time
+--   /att timing stop			stops recording; the totals stay for report
+--   /att timing reload			reloads the UI and records from the start of loading
+-- The same from code: AllTheThings.Timing.Start(), .Report(rows, "memory"), .Stop(), .StartOnNextLoad()
 -- Totals overlap: e.g. a Window update which runs from a Callback counts in both.
 -- Callbacks and runner steps are named after the file and line which scheduled them.
 -- Event handlers are named 'Event #n': the n-th handler registered for that event, in load order.
@@ -121,7 +122,7 @@ Timing.Start = function()
 	StartedAt, StoppedAt = GetTime(), nil
 	Timing.Enabled = true
 	ApplyEventHook()
-	app.print("Timing started. '/run AllTheThings.Timing.Report()' shows the totals.")
+	app.print("Timing started. '/att timing report' shows the totals.")
 end
 Timing.Stop = function()
 	if not Timing.Enabled then return end
@@ -148,7 +149,7 @@ loader:SetScript("OnEvent", function(self, _, addonName)
 end)
 Timing.Report = function(rows, sortBy)
 	if not StartedAt then
-		app.print("Timing has not been started: '/run AllTheThings.Timing.Start()'")
+		app.print("Timing has not been started: '/att timing start'")
 		return
 	end
 	local list = {}
@@ -166,7 +167,7 @@ Timing.Report = function(rows, sortBy)
 	local version, build = GetBuildInfo()
 	app.print(("Timing: ATT %s | WoW %s (%s)"):format(tostring(app.Version), tostring(version), tostring(build)))
 	if StoppedAt then
-		app.print(("This recording was stopped %.0f s ago: nothing was recorded since. '/run AllTheThings.Timing.Start()' starts a new one."):format(now - StoppedAt))
+		app.print(("This recording was stopped %.0f s ago: nothing was recorded since. '/att timing start' starts a new one."):format(now - StoppedAt))
 	elseif ReportedStartedAt == StartedAt and ReportedRuns == runs then
 		app.print("Nothing new was recorded since the last report.")
 	end
