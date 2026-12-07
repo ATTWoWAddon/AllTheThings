@@ -143,6 +143,8 @@ local function BuildStep(self, build)
 				end
 			end
 			group.g[#group.g + 1] = o;
+			-- (here, so that the last step doesn't have to go through all of them for it)
+			o.parent = group;
 			o = nil;
 		end
 		if debugprofilestop() - start > BUILD_MS_PER_FRAME then break; end
@@ -153,6 +155,10 @@ local function BuildStep(self, build)
 	else
 		Runner.Run(Finish, self, build);
 	end
+end
+local function RefreshCategories(self, build)
+	if self.AppearanceBuild ~= build then return; end
+	if app.RefreshDynamicCategories then app.RefreshDynamicCategories(self.Suffix); end
 end
 -- Puts the groups into the list, and has whoever shows it (the window, its Dynamic Categories) see them
 Finish = function(self, build)
@@ -177,9 +183,11 @@ Finish = function(self, build)
 				end
 				for j=1,#order do
 					group.g[#group.g + 1] = slotTypes[order[j]];
+					slotTypes[order[j]].parent = group;
 				end
 			end
 			g[#g + 1] = group;
+			group.parent = data;
 		end
 	end
 	if #g < 1 then
@@ -187,12 +195,14 @@ Finish = function(self, build)
 			OnUpdate = app.AlwaysShowUpdate,
 			IgnorePopouts = true,
 		});
+		g[1].parent = data;
 	end
 	data.g = g;
-	app.AssignChildren(data);
+	-- The first Update of all of them, over many frames ('PausableUpdate'), and then the Dynamic Categories of the
+	-- window take what it has
 	self.HasPendingUpdate = true;
-	if self:IsShown() then self:Update(true); end
-	if app.RefreshDynamicCategories then app.RefreshDynamicCategories(self.Suffix); end
+	if self:IsShown() then self:Update(true); else self:UpdateInBackground(); end
+	app.RunAfterPausedUpdates(self, RefreshCategories, self, build);
 end
 
 app:CreateWindow("Appearances", {
@@ -200,6 +210,8 @@ app:CreateWindow("Appearances", {
 	SettingsGroup = "Collections",
 	AllowCompleteSound = true,
 	IsDynamicCategory = true,
+	-- The full Update of the list is spread over many frames
+	PausableUpdate = true,
 	-- (a long list to build: it waits to be asked for in every version of the game)
 	DynamicCategoryLazy = true,
 	Commands = { "attappearances" },

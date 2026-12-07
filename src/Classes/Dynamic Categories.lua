@@ -107,13 +107,29 @@ local function DeactivateDynamicCategory(o)
 	local window = root and app.GetRelativeValue(root, "window");
 	if window then app.CallbackHandlers.Callback(window.Update, window); end
 end
+-- Has the window of the Dynamic Category list and count what it has now, in one go.
+-- Not a window whose own Update is spread over many frames for its size ('PausableUpdate'): for a list that long,
+-- one go is a frame of a few hundred milliseconds. The category takes what that window has, and where that is out
+-- of date the window Updates its own way and the category follows (see RebuildDynamicCategoryWindow)
+local RebuildDynamicCategoryWindow;
+local function RebuildWindowNow(o, window)
+	if not window.PausableUpdate then
+		window:ForceRebuild();
+		return;
+	end
+	local data = window.data;
+	if data and (window.HasPendingUpdate or not data.TLUG) and not o.__rebuildQueued then
+		o.__rebuildQueued = true;
+		app.RunAfterPausedUpdates(app.GetRelativeValue(o, "window"), RebuildDynamicCategoryWindow, o, window);
+	end
+end
 -- Builds the window of a Dynamic Category which is collapsed, and takes its totals
 local function LoadDynamicCategory(o)
 	local window = o.dynamicWindow;
 	if not window or not window.data then return window; end
 	-- (one which is open is up to date already)
-	if not window:IsShown() then window:ForceRebuild(); end
-	SetTotals(o, window.data.progress, window.data.total);
+	if not window:IsShown() then RebuildWindowNow(o, window); end
+	SetTotals(o, window.data.progress or 0, window.data.total or 0);
 	o.visible = app.GroupVisibilityFilter(window.data);
 	return window;
 end
@@ -178,30 +194,42 @@ local onClickForDynamicCategory = function(row, button)
 			return true;
 		elseif not o.g or #o.g < 1 then
 			if not window:IsShown() then
-				window:ForceRebuild();
+				RebuildWindowNow(o, window);
 				if activated then
-					SetTotals(o, window.data.progress, window.data.total);
+					SetTotals(o, window.data.progress or 0, window.data.total or 0);
 				else
-					o.progress = window.data.progress;
-					o.total = window.data.total;
+					o.progress = window.data.progress or 0;
+					o.total = window.data.total or 0;
 				end
 				o.visible = app.GroupVisibilityFilter(window.data);
 			elseif activated and window.data then
-				SetTotals(o, window.data.progress, window.data.total);
+				SetTotals(o, window.data.progress or 0, window.data.total or 0);
 			end
 		end
 	end
 end
 -- Rebuilds the window of a Dynamic Category whose totals were taken as they were (see below),
 -- then applies what changed to the category and the groups it is inside of
-local function RebuildDynamicCategoryWindow(o, window)
+RebuildDynamicCategoryWindow = function(o, window)
 	o.__rebuildQueued = nil;
 	local data = window.data;
 	if not data then return; end
 	local progress, total = o.progress or 0, o.total or 0;
 	if window.HasPendingUpdate or not data.TLUG then
-		window:ForceRebuild();
+		if not window.PausableUpdate then
+			window:ForceRebuild();
+		elseif not o.__rebuildSliced then
+			-- That window spreads its Update over many frames: have it do so, and come back when it is done
+			-- (once: if it is pending again by then, what it has will do until the list asks the next time)
+			o.__rebuildSliced = true;
+			o.__rebuildQueued = true;
+			-- (without assigning its children anew: for a list of that size, that is a long frame by itself)
+			if window:IsShown() then window:Update(true); else window:UpdateInBackground(); end
+			app.RunAfterPausedUpdates(app.GetRelativeValue(o, "window"), RebuildDynamicCategoryWindow, o, window);
+			return;
+		end
 	end
+	o.__rebuildSliced = nil;
 	o.progress = data.progress or 0;
 	o.total = data.total or 0;
 	o.visible = app.GroupVisibilityFilter(data);
@@ -233,7 +261,7 @@ local onUpdateForDynamicCategory = function(o)
 			if o.g then
 				return false;
 			else
-				if not app.IsUpdatePausable() then
+				if not app.IsUpdatePausable() and not window.PausableUpdate then
 					window:ForceRebuild();
 				elseif (window.HasPendingUpdate or not data.TLUG) and not o.__rebuildQueued then
 					-- A window's Rebuild can't pause, so one inside of an Update which is spread over many frames
@@ -259,6 +287,94 @@ local onUpdateForDynamicCategory = function(o)
 	end
 	o.visible = false;
 	return true;
+end
+-- Lazy Copies
+-- An expanded Dynamic Category lists copies of what its window lists. For a window with a very long list (the ones
+-- which spread their own Update over many frames, 'PausableUpdate') copying all of it at once is a frame of most of
+-- a second, and it is copied anew whenever that window has been Updated. Such a window is copied one group at a
+-- time: a group which hasn't been expanded is a copy without its content which shows the totals of the original,
+-- and gets its own copies of the content when it is expanded (or popped out).
+local LazyCopyOnUpdate, LazyCopyOnClick;
+local function LazyCopy(source, parent)
+	local g = rawget(source, "g");
+	local o;
+	if g and #g > 0 and not rawget(source, "OnUpdate") and not rawget(source, "OnClick") then
+		o = app.CloneClassInstance(source, true);
+		o.expanded = nil;
+		o.__lazySource = source;
+		o.__copyOf = source;
+		o.OnUpdate = LazyCopyOnUpdate;
+		o.OnClick = LazyCopyOnClick;
+	else
+		o = app.CloneClassInstance(source);
+	end
+	o.parent = parent;
+	return o;
+end
+-- The lazy copies of the groups 'g', as expanded as the copies 'old' they take the place of were
+local FillLazyCopy;
+local function LazyCopies(g, parent, old)
+	local copies = {};
+	local o, was;
+	-- (by what they are a copy of: each list is sorted by itself, so not by their place)
+	local expanded;
+	if old then
+		for i=1,#old do
+			was = old[i];
+			if rawget(was, "expanded") and rawget(was, "g") and was.__copyOf then
+				if not expanded then expanded = {}; end
+				expanded[was.__copyOf] = was;
+			end
+		end
+	end
+	for i=1,#g do
+		o = LazyCopy(g[i], parent);
+		was = expanded and expanded[g[i]];
+		if was and o.__lazySource then
+			FillLazyCopy(o, nil, was.g);
+			o.expanded = true;
+		end
+		copies[i] = o;
+	end
+	return copies;
+end
+-- Gives the copy its content: lazy copies again, or ('deep', for a popout) all of it
+FillLazyCopy = function(o, deep, old)
+	local source = o.__lazySource;
+	if not source then return; end
+	o.__lazySource = nil;
+	o.OnUpdate = nil;
+	o.OnClick = nil;
+	local g;
+	if deep then
+		g = app.CloneClassInstance(source.g);
+		for i=1,#g do g[i].parent = o; end
+	else
+		g = LazyCopies(source.g, o, old);
+	end
+	o.g = g;
+end
+LazyCopyOnUpdate = function(o, parent)
+	local source = o.__lazySource;
+	if not source then return false; end
+	if o.expanded then
+		-- (expanded without a click, e.g. along with everything else)
+		FillLazyCopy(o);
+		return false;
+	end
+	o.progress = source.progress or 0;
+	o.total = source.total or 0;
+	if parent and not o.sourceIgnored then
+		parent.total = (parent.total or 0) + o.total;
+		parent.progress = (parent.progress or 0) + o.progress;
+	end
+	o.visible = app.GroupVisibilityFilter(source);
+	return true;
+end
+LazyCopyOnClick = function(row, button)
+	local o = row.ref;
+	if o then FillLazyCopy(o, button == "RightButton"); end
+	-- (and then whatever a click on a row does)
 end
 app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 	dynamicWindow = function(t)
@@ -305,7 +421,12 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 			local g = t.dynamicWindowData.g;
 			if g and t.__lastTLUG ~= t.dynamicWindowData.TLUG then
 				t.__lastTLUG = t.dynamicWindowData.TLUG
-				local newG = app.CloneClassInstance(g);
+				local newG;
+				if t.dynamicWindow.PausableUpdate then
+					newG = LazyCopies(g, t, t.__clonedG);
+				else
+					newG = app.CloneClassInstance(g);
+				end
 				if newG and #newG > 0 then
 					for i,o in ipairs(newG) do
 						o.parent = t;
