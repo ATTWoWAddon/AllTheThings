@@ -1,7 +1,9 @@
 createLocalizationString({
 	readable = "Decor Storage",
 	constant = "DECOR_STORAGE",
+	-- #if AFTER 11.2.7
 	export = true,
+	-- #endif
 	text = {
 		en = "Decor Storage",
 		de = "Dekorlager",	-- TODO: verify it.
