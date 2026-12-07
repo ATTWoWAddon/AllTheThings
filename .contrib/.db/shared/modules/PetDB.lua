@@ -4769,6 +4769,7 @@ i(288313, 5199);	-- Azerite Rockflayer
 i(289629, 5210);	-- Diggy
 i(277170, 4725);	-- Faulty Datacore
 i(277185, 5103);	-- Infused Shalecrawler
+i(289499, 5208);	-- Ruby Rockborer
 i(277173, 5101);	-- Voidglass Fragment
 i(277186, 5104);	-- Worldblood Droplet
 i(277184, 5102);	-- Worldsoul Spirit
@@ -4788,7 +4789,6 @@ i(284598, 5175);	-- Glimmerwing
 i(277141, 5109);	-- Ke-Ai
 i(287424, 5193);	-- Lost Ramolith
 i(277188, 5106);	-- Radiant Burrower
-i(289499, 5208);	-- Ruby Rockborer
 i(289483, 5207);	-- Screaming Shalebat
 i(0, 5108);	-- Squisher
 i(277189, 5107);	-- Voidglass Swooper

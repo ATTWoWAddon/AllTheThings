@@ -523,6 +523,7 @@ HeaderAssignments = {
 	["Queen's Conservatory"] = -168,
 	["Quests"] = -45,
 	["Quicksand Secret Treasure Vault"] = -778,
+	["Radiant Screams"] = -843,
 	["Raid Finder Vendor"] = -344,
 	["Raid Gear Conversion"] = -687,
 	["Raids"] = -77,
@@ -822,4 +823,4 @@ HeaderAssignments = {
 	["Zskera Vaults"] = -403,
 	["Zul'Gurub Hakkar Hardmode"] = -697,
 }
-NextHeaderID = -843
+NextHeaderID = -844

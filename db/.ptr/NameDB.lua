@@ -866,6 +866,7 @@ localize(L.HEADER_NAMES, {
 	[-823] = "Moonwell",
 	[-841] = "By Blood and Honor We Serve",
 	[-842] = "Call of Light",
+	[-843] = "Radiant Screams",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-24] = "Contains things that are rewarded upon completing that event.",
@@ -1662,6 +1663,7 @@ localize(L.HEADER_ICONS, {
 	[-823] = 134754,
 	[-841] = 7967298,
 	[-842] = 7845016,
+	[-843] = 5788297,
 })
 localize(L.HEADER_EVENTS, {
 	[-37] = 1,
