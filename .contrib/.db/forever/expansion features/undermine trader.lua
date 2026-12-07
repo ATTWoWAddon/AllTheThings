@@ -120,6 +120,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 							hqt(83961, name(HEADERS.NPC, 13280)),	-- Hydrospawn
 							hqt(83962, name(HEADERS.NPC, 11490)),	-- Zevrim Thornhoof
 							hqt(83963, name(HEADERS.NPC, 11492)),	-- Alzzin the Wildshaper
+							hqt(83964, name(HEADERS.NPC, 11501)),	-- King Gordok
 						}),
 					}),
 					inst(246, {	-- Scholomance
