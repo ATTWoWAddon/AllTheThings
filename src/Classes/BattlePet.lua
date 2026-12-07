@@ -92,8 +92,9 @@ local function GetCopyProgressText(owned, limit)
 	local Color = app.Modules.Color
 	return Color.Colorize(owned .. "/" .. limit, Color.GetProgressColor(owned / limit))
 end
--- A copy count changed without changing what is collected: update the windows fully, since a direct update of
--- the species would hide it once its last copy is owned, but leave the headers it kept visible behind
+-- With Max Copies on, any copy count change updates the windows fully: a direct update of the species only
+-- re-checks its headers by their progress, so it would leave a header behind once the last copy is owned,
+-- or hide the header (and with it the species) when its first copy is learned
 local function RefreshCopyCounts()
 	app.WipeSearchCache()
 	app.HandleEvent("OnUpdateWindows", true)
@@ -263,8 +264,8 @@ app.AddEventRegistration("NEW_PET_ADDED", function(petID, speciesID)
 		-- if the CollectedSpeciesHelper is exactly 1, then this is newly collected
 		if CollectedSpeciesHelper[speciesID] == 1 then
 			app.SetThingCollected(KEY, speciesID, not PerCharacterSpecies[speciesID], true)
-		elseif IsTrackingMaxCopies() then
-			-- another copy: only the owned count changed
+		end
+		if IsTrackingMaxCopies() then
 			app.CallbackHandlers.Callback(RefreshCopyCounts)
 		end
 	end
@@ -280,8 +281,8 @@ app.AddEventRegistration("PET_JOURNAL_PET_DELETED", function(petID, speciesID)
 		if CollectedSpeciesHelper[speciesID] == 0 then
 			-- app.PrintDebug("Pet Missing",speciesID);
 			app.SetThingCollected(KEY, speciesID, not PerCharacterSpecies[speciesID])
-		elseif IsTrackingMaxCopies() then
-			-- one copy fewer: only the owned count changed
+		end
+		if IsTrackingMaxCopies() then
 			app.CallbackHandlers.Callback(RefreshCopyCounts)
 		end
 	end
