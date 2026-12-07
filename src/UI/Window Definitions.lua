@@ -1937,6 +1937,78 @@ end
 -- Pausable Updates (windows with 'PausableUpdate', i.e. the Main list)
 -- The full Update of the window's data is spread over many frames, see StartPausableUpdate in DataHandling
 local PAUSED_UPDATE_BUDGET_MS, PAUSED_UPDATE_BUDGET_HIDDEN_MS = 20, 8
+-- (while a window which is shown has nothing but early rows to show: whoever opened it is waiting for it)
+local PAUSED_UPDATE_BUDGET_EARLY_MS = 40
+-- Early Rows (windows with 'GetEarlyRow', i.e. the Main list)
+-- A window whose full Update is spread over many frames has no rows to show until that is done the first time.
+-- Such a window can show its top-level groups right away instead: each as a stand-in row the window provides
+-- (GetEarlyRow(group): a row of its own with what it remembers of the group, or false to leave it out) until the
+-- Update is done with that group, and as the group itself from then on.
+-- The Update goes through the groups in order, and a group it has yet to start is marked: its 'visible' is this
+-- value, which the Update replaces when it starts on the group. The last group which isn't marked is the one being
+-- Updated, and everything ahead of it is done. (A group which Updates itself without touching 'visible' keeps the
+-- mark, and gets back what it had once the Update is over.)
+local EARLY_ROW_PENDING = {}
+local function GetLastStartedEarlyRow(g)
+	for i=#g,1,-1 do
+		if g[i].visible ~= EARLY_ROW_PENDING then return i end
+	end
+	return 0
+end
+local function MarkEarlyRows(self)
+	local prior = self.__earlyRowsPrior
+	if not prior then
+		prior = {}
+		self.__earlyRowsPrior = prior
+	end
+	self.__earlyRows = self.__earlyRows or {}
+	self.__earlyRowsLast = nil
+	local g = self.data.g
+	if not g then return end
+	local o, visible
+	for i=1,#g do
+		o = g[i]
+		visible = o.visible
+		if visible ~= EARLY_ROW_PENDING then
+			-- (false for nothing: a group which is new here has none to get back either)
+			prior[o] = visible or false
+			o.visible = EARLY_ROW_PENDING
+		end
+	end
+end
+local function EndEarlyRows(self)
+	self.__earlyRows = nil
+	local prior = self.__earlyRowsPrior
+	if not prior then return end
+	self.__earlyRowsPrior = nil
+	for o,visible in pairs(prior) do
+		if o.visible == EARLY_ROW_PENDING then o.visible = visible or nil end
+	end
+end
+local function BuildEarlyRows(self, rowData, data)
+	wipearray(rowData)
+	rowData[1] = data
+	local g = data.g
+	if not g then return end
+	local standIns = self.__earlyRows
+	local last = GetLastStartedEarlyRow(g)
+	self.__earlyRowsLast = last
+	VisibilityFilter, SortGroup = self.VisibilityFilter or app.VisibilityFilter, app.SortGroup
+	local o, row
+	for i=1,#g do
+		o = g[i]
+		if i < last then
+			ProcessGroup(rowData, o)
+		else
+			row = standIns[o]
+			if row == nil then
+				row = self:GetEarlyRow(o) or false
+				standIns[o] = row
+			end
+			if row then rowData[#rowData + 1] = row end
+		end
+	end
+end
 local PausedUpdateRunner
 local function ReplayDeferredUpdates(deferred, from)
 	local DirectGroupUpdate = app.DirectGroupUpdate
@@ -1946,6 +2018,7 @@ local function ReplayDeferredUpdates(deferred, from)
 end
 local function CompletePausedUpdate(self, update)
 	self.__pausedUpdate = nil
+	EndEarlyRows(self)
 	-- the remaining part of the Update (rows, events, OnUpdate of the window) happens as usual
 	self.__pausedUpdateDone = true
 	self:ForceUpdate(true)
@@ -1967,9 +2040,10 @@ ContinuePausedUpdate = function(self, update)
 	if update.group ~= self.data then
 		app.CancelPausableUpdate(update)
 		self.__pausedUpdate = nil
+		EndEarlyRows(self)
 		return
 	end
-	local budget = PAUSED_UPDATE_BUDGET_MS
+	local budget = self.__earlyRows and PAUSED_UPDATE_BUDGET_EARLY_MS or PAUSED_UPDATE_BUDGET_MS
 	if not self:IsShown() then
 		-- nobody is waiting for it
 		if InCombatLockdown() then
@@ -1992,7 +2066,13 @@ ContinuePausedUpdate = function(self, update)
 	self:ToggleExtraFilters()
 	-- (which window a long step belongs to: one which builds what it lists in one go shows up here)
 	if started then Timing.End("window sliced update: " .. tostring(self.Suffix), started) end
-	if done then update.walked = true end
+	if done then
+		update.walked = true
+	elseif self.__earlyRows and self:IsShown() then
+		-- the Update is done with another of the groups which are shown as early rows: show that group itself now
+		local g = update.group.g
+		if g and GetLastStartedEarlyRow(g) ~= self.__earlyRowsLast then self:Update() end
+	end
 	PausedUpdateRunner.RepeatNextFrame()
 end
 local function StartPausedUpdate(self)
@@ -2001,6 +2081,13 @@ local function StartPausedUpdate(self)
 	local update = app.StartPausableUpdate(self.data)
 	self.__pausedUpdate = update
 	self.HasPendingUpdate = true
+	-- Early rows, where the window has them and no rows of an earlier Update to keep showing meanwhile
+	local rowData = self.rowData
+	if self.GetEarlyRow and (self.__earlyRows or not rowData or #rowData <= 1) then
+		MarkEarlyRows(self)
+	else
+		EndEarlyRows(self)
+	end
 	PausedUpdateRunner.Run(ContinuePausedUpdate, self, update)
 end
 -- Runs the function (with up to 2 parameters) in a frame of its own, once the pausable Updates which are in progress are done
@@ -2291,12 +2378,18 @@ local FieldDefaults = {
 					elseif #rowData > 0 and (otherData or rowData[1] ~= data) then
 						wipearray(rowData)
 					end
-					if #rowData < 1 then rowData[1] = data end
+					if self.__earlyRows and visible then
+						-- nothing to keep: its top-level groups, as far as the Update is with them (see Early Rows)
+						BuildEarlyRows(self, rowData, data)
+					elseif #rowData < 1 then
+						rowData[1] = data
+					end
 					return true
 				elseif self.__pausedUpdate then
 					-- being updated in one go instead
 					app.CancelPausableUpdate(self.__pausedUpdate)
 					self.__pausedUpdate = nil
+					EndEarlyRows(self)
 				end
 			end
 			if not rowData then
