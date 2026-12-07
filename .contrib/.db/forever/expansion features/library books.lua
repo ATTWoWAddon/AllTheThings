@@ -127,9 +127,6 @@ root(ROOTS.ExpansionFeatures, {
 			q(81955, {	-- A Mind of Metal
 				qs = 220352,	-- A Mind of Metal (QS!)
 				maps = { SEARING_GORGE },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(84398, {	-- A Study of the Light
 				provider = { "i", 228135 },	-- A Study of the Light
@@ -142,124 +139,73 @@ root(ROOTS.ExpansionFeatures, {
 					coord = { 73.3, 32.4, UNDERCITY },
 				},
 				maps = { EASTERN_PLAGUELANDS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(79949, {	-- A Web of Lies: Debunking Myths and Legends
 				provider = { "i", 215816 },	-- A Web of Lies: Debunking Myths and Legends
 				maps = { ARATHI_HIGHLANDS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(78145, {	-- Arcanic Systems Manual
 				provider = { "i", 209847 },	-- Arcanic Systems Manual
 				maps = { THE_BARRENS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(79091, {	-- Archmage Antonidas: The Unabridged Autobiography
 				provider = { "i", 203754 },	-- Archmage Antonidas: The Unabridged Autobiography
 				maps = { IRONFORGE },
 				races = ALLIANCE_ONLY,
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(79092, {	-- Archmage Theocritus's Research Journal
 				provider = { "i", 203755 },	-- Archmage Theocritus' Research Journal
 				maps = { ELWYNN_FOREST },
 				races = ALLIANCE_ONLY,
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(79096, {	-- Ataeric: On Arcane Curiosities
 				provider = { "i", 210177 },	-- Ataeric: On Arcane Curiosities
 				maps = { SILVERPINE_FOREST },
 				races = HORDE_ONLY,
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(79535, {	-- Basilisks: Should Petrification be Feared?
 				provider = { "i", 213165 },	-- Basilisks: Should Petrification be Feared?
 				maps = { STRANGLETHORN_VALE },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(79097, {	-- Baxtan: On Destructive Magics
 				provider = { "i", 208800 },	-- Baxtan: On Destructive Magics
 				maps = { THE_BARRENS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(78142, {	-- Bewitchments and Glamours
 				provider = { "i", 209845 },	-- Bewitchments and Glamours
 				maps = { WESTFALL },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(81956, {	-- Conjurer's Codex
 				provider = { "i", 220353 },	-- Conjurer's Codex
 				maps = { BLASTED_LANDS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(78147, {	-- Crimes Against Anatomy
 				provider = { "i", 209849 },	-- Crimes Against Anatomy
 				maps = { DUSKWOOD },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(79948, {	-- Defensive Magics 101
 				provider = { "i", 215815 },	-- Defensive Magics 101
 				maps = { ALTERAC_MOUNTAINS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(79950, {	-- Demons and You
 				provider = { "i", 215817 },	-- Demons and You
 				maps = { DESOLACE },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(81952, {	-- Everyday Etiquette
 				provider = { "i", 220348 },	-- Everyday Etiquette
 				maps = { AZSHARA },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(78149, {	-- Fury of the Land
 				provider = { "i", 209851 },	-- Fury of the Land
 				maps = { STONETALON_MOUNTAINS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(79947, {	-- Geomancy: The Stone-Cold Truth
 				provider = { "i", 215683 },	-- Geomancy: The Stone-Cold Truth
 				maps = { THOUSAND_NEEDLES },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(78146, {	-- Goaz Scrolls
 				provider = { "i", 209848 },	-- Goaz Scrolls
 				maps = { WETLANDS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(84399, {	-- Ka-Boom!
 				provider = { "i", 228136 },	-- Ka-Boom!
@@ -272,16 +218,10 @@ root(ROOTS.ExpansionFeatures, {
 					coord = { 73.3, 32.4, UNDERCITY },
 				},
 				maps = { WINTERSPRING },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(81949, {	-- Legends of the Tidesages
 				provider = { "i", 220346 },	-- Legends of the Tidesages
 				maps = { TANARIS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(84396, {	-- Magma or Lava?
 				provider = { "i", 228133 },	-- Magma or Lava?
@@ -294,23 +234,14 @@ root(ROOTS.ExpansionFeatures, {
 					coord = { 73.3, 32.4, UNDERCITY },
 				},
 				maps = { BURNING_STEPPES },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(79951, {	-- Mummies: A Guide to the Unsavory Undead
 				provider = { "i", 215820 },	-- Mummies: A Guide to the Unsavory Undead
 				maps = { BADLANDS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(78124, {	-- Nar'thalas Almanac
 				provider = { "i", 209843 },	-- Nar'thalas Almanac, Vol. 74
 				maps = { DARKSHORE },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(84402, {	-- Necromancy 101
 				provider = { "i", 228141 },	-- Necromancy 101
@@ -323,9 +254,6 @@ root(ROOTS.ExpansionFeatures, {
 					coord = { 73.3, 32.4, UNDERCITY },
 				},
 				maps = { WESTERN_PLAGUELANDS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(84397, {	-- Northern Kalimdor - A Comprehensive Guide
 				provider = { "i", 228134 },	-- Northern Kalimdor - A Comprehensive Guide
@@ -338,9 +266,6 @@ root(ROOTS.ExpansionFeatures, {
 					coord = { 73.3, 32.4, UNDERCITY },
 				},
 				maps = { FELWOOD },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(97286, {	-- Research Access
 				classes = { MAGE },
@@ -350,31 +275,19 @@ root(ROOTS.ExpansionFeatures, {
 				provider = { "i", 208860 },	-- Rumi of Gnomeregan: The Collected Works
 				maps = { WESTFALL, LOCH_MODAN },
 				races = ALLIANCE_ONLY,
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(78148, {	-- Runes of the Sorceror-Kings
 				provider = { "i", 209850 },	-- Runes of the Sorcerer-Kings
 				maps = { LOCH_MODAN },
 				races = ALLIANCE_ONLY,
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(79952, {	-- RwlRwlRwlRwl!
 				provider = { "i", 215822 },	-- RwlRwlRwlRwl!
 				maps = { DUSTWALLOW_MARSH },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(81947, {	-- Sanguine Sorcery
 				provider = { "i", 220345 },	-- Sanguine Sorcery
 				maps = { SWAMP_OF_SORROWS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(84401, {	-- Scourge: Undead Menace or Misunderstood?
 				provider = { "i", 228140 },	-- Scourge: Undead Menace or Misunderstood?
@@ -387,38 +300,23 @@ root(ROOTS.ExpansionFeatures, {
 					coord = { 73.3, 32.4, UNDERCITY },
 				},
 				maps = { EASTERN_PLAGUELANDS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(78143, {	-- Secrets of the Dreamers
 				provider = { "i", 209846 },	-- Secrets of the Dreamers
 				maps = { WAILING_CAVERNS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(81953, {	-- Stonewrought Design
 				provider = { "i", 220349 },	-- Stonewrought Design
 				maps = { BURNING_STEPPES },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(79095, {	-- The Apothecary's Metaphysical Primer
 				provider = { "i", 208185 },	-- The Apothecary's Metaphysical Primer
 				maps = { TIRISFAL_GLADES },
 				races = HORDE_ONLY,
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(78127, {	-- The Dalaran Digest
 				provider = { "i", 209844 },	-- The Dalaran Digest, Vol. 23
 				maps = { SILVERPINE_FOREST },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(84400, {	-- The Knight and the Lady
 				provider = { "i", 228138 },	-- The Knight and the Lady
@@ -431,17 +329,11 @@ root(ROOTS.ExpansionFeatures, {
 					coord = { 73.3, 32.4, UNDERCITY },
 				},
 				maps = { EASTERN_PLAGUELANDS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(79094, {	-- The Lessons of Ta'zo
 				provider = { "i", 207972 },	-- The Lessons of Ta'zo
 				maps = { ORGRIMMAR },
 				races = HORDE_ONLY,
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(84395, {	-- Undead Potatoes
 				provider = { "i", 228132 },	-- Undead Potatoes
@@ -454,16 +346,10 @@ root(ROOTS.ExpansionFeatures, {
 					coord = { 73.3, 32.4, UNDERCITY },
 				},
 				maps = { WESTERN_PLAGUELANDS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 			q(81954, {	-- Venomous Journeys
 				provider = { "i", 220350 },	-- Venomous Journeys
 				maps = { THE_HINTERLANDS },
-				groups = {
-					i(211779),	-- Comprehension Charm
-				},
 			}),
 		},
 	}),
