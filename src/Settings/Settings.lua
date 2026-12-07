@@ -325,6 +325,8 @@ local GeneralSettingsBase = {
 		["Thing:Titles"] = true,
 		["Thing:Toys"] = true,
 		["Thing:Transmog"] = app.GameBuildVersion >= 40000 or app.IsForever,
+		-- Battle Pets are only 'saved' once the most copies the game allows are owned (doesn't change what counts as collected)
+		["Track:BattlePetMaxCopies"] = false,
 		["Skip:AutoRefresh"] = false,
 		["Show:CompletedGroups"] = false,
 		["Show:CollectedThings"] = false,

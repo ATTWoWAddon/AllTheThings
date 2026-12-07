@@ -2,7 +2,7 @@ local appName, app = ...;
 local L, settings = app.L, app.Settings;
 
 -- Global locals
-local ipairs = ipairs;
+local ipairs, rawget = ipairs, rawget;
 
 -- Settings: General Page
 -- A table of every Thing which can be collected: whether it's tracked, whether it counts for the
@@ -27,7 +27,7 @@ local Groups = {
 		-- Illusions were added with the Transmog API during Legion
 		C_TransmogCollection and GameBuildVersion >= 70000 and { "ILLUSIONS", "Illusions", icon = "Expansion_LEGION", iconBuild = 70000 } or false,
 		{ "MOUNTS", "Mounts", unofficial = not HasNativeCollections },
-		{ "BATTLE_PETS", "BattlePets", unofficial = not HasNativeCollections },
+		{ "BATTLE_PETS", "BattlePets", unofficial = not HasNativeCollections, isBattlePets = C_PetJournal and C_PetJournal.GetNumCollectedInfo and true },
 		{ "TOYS", "Toys", unofficial = not HasNativeCollections },
 		-- Campsites were added during The War Within
 		GameBuildVersion >= 110100 and { "CAMPSITES", "Campsites", icon = "Expansion_TWW", iconBuild = 110000 },
@@ -182,6 +182,30 @@ local function CreateTransmogExtras(previous)
 	AlignAfter(checkboxMainOnlyMode, checkboxSources);
 end
 
+-- Battle Pets can optionally be tracked up to the most copies the game allows of each species.
+-- This is a bonus view only: a species still counts once, so it isn't part of any mode.
+local function CreateBattlePetExtras(previous)
+	local setting = "Track:BattlePetMaxCopies";
+	-- Note: rawget avoids the Localization table's MISSING LOCALE fallback until the strings are exported
+	local label = rawget(L, "BATTLE_PETS_MAX_COPIES_CHECKBOX") or "Max Copies";
+	local tooltip = rawget(L, "BATTLE_PETS_MAX_COPIES_CHECKBOX_TOOLTIP")
+		or "Enable this to also track how many copies of each battle pet species you own, up to the most the game allows (usually 3).\n\nA species still counts once toward your progress as soon as you own one copy, so your totals and mode don't change. With this on, a species you own fewer copies of than allowed shows its count (e.g. 2/3) and stays listed until you own the maximum.";
+	local cb = content:CreateCheckBox(label,
+	function(self)
+		self:SetChecked(settings:Get(setting))
+		settings.SetUsable(self, settings:Get("Thing:BattlePets") or app.MODE_DEBUG)
+	end,
+	function(self)
+		settings:Set(setting, self:GetChecked())
+		settings:UpdateMode(1)
+	end)
+	settings.StyleCheckBox(cb, LABEL_WIDTH);
+	cb:SetATTTooltip(tooltip)
+	cb.SettingsOption.tooltip = tooltip;
+	cb.SettingsOption.IsChanged = function() return settings.IsSettingChanged(setting) end
+	AlignAfter(cb, previous);
+end
+
 local function DimInDebugMode(self)
 	self:SetAlpha(app.MODE_DEBUG and 0.4 or 1);
 end
@@ -294,6 +318,7 @@ for _,group in ipairs(Groups) do
 				local cb = CreateTrackingCheckbox(thing);
 				cb:SetPoint("TOPLEFT", content, "TOPLEFT", TRACK_X, y);
 				if thing.isTransmog then CreateTransmogExtras(cb); end
+				if thing.isBattlePets then CreateBattlePetExtras(cb); end
 				if thing.extras then
 					for _,extra in ipairs(thing.extras) do
 						if extra then
