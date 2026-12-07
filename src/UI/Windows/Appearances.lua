@@ -44,6 +44,13 @@ local function SortTypes(a, b)
 	return a < b;
 end
 
+-- The appearances of a group are listed in the order they were added to the game (their ID).
+-- Not by name: a name has to be asked of the game for every single item, and sorting a group would ask for all of
+-- them at once (GetItemInfo for thousands of items, each answered by the server later with a refresh of its own).
+local function BySourceID(a, b)
+	return (a.sourceID or 0) < (b.sourceID or 0);
+end
+
 -- Returns the group and the type within it which the appearance is listed under (no type: in the group itself)
 local function Classify(o)
 	local f, loc = o.f, o.loc;
@@ -56,7 +63,7 @@ local function Classify(o)
 	return OTHER;
 end
 
--- A copy of the most accessible of the sources of an appearance, for the list
+-- A copy of the most accessible of the sources of an appearance, for the list. Nothing for one without an item
 local function CloneMostAccessibleSource(sources)
 	local things;
 	if #sources > 1 then
@@ -69,9 +76,21 @@ local function CloneMostAccessibleSource(sources)
 		if #things < 1 then
 			for i=1,#sources do things[i] = sources[i]; end
 		end
+		if #things > 1 then
+			-- (one with a known item before one without, see below)
+			local withItem = {};
+			for i=1,#things do
+				if rawget(things[i], "itemID") ~= nil then withItem[#withItem + 1] = things[i]; end
+			end
+			if #withItem > 0 then things = withItem; end
+		end
 		if #things > 1 then app.Sort(things, app.SortDefaults.Accessibility); end
 	end
 	local __o = things and things[1] or sources[1];
+	-- An appearance whose item isn't known (the ones of Never Implemented with an itemID of 0) isn't listed: such a
+	-- Thing works out its item from the appearance the first time anything asks for its itemID, which takes the
+	-- game a long time for every one of them (a copy would do that again, the costs ask for it right away)
+	if rawget(__o, "itemID") == nil then return; end
 	local o = app.CloneClassInstance(__o);
 	o.sourceParent = __o.parent;
 	o.__o = __o;	-- the original source object, for popouts
@@ -86,7 +105,7 @@ local function CreateSlotGroup(slot)
 			g = {},
 		});
 	end
-	return app.CreateFilter(slot, { SortType = "name", g = {} });
+	return app.CreateFilter(slot, { SortType = BySourceID, g = {} });
 end
 
 -- One step of building the list: as many appearances as there is time for in a frame
@@ -103,6 +122,8 @@ local function BuildStep(self, build)
 		index = index + 1;
 		if sources and #sources > 0 then
 			o = CloneMostAccessibleSource(sources);
+		end
+		if o then
 			slot, f = Classify(o);
 			group = slots[slot];
 			if not group then
@@ -117,11 +138,12 @@ local function BuildStep(self, build)
 				end
 				group = slotTypes[f];
 				if not group then
-					group = app.CreateFilter(f, { SortType = "name", g = {} });
+					group = app.CreateFilter(f, { SortType = BySourceID, g = {} });
 					slotTypes[f] = group;
 				end
 			end
 			group.g[#group.g + 1] = o;
+			o = nil;
 		end
 		if debugprofilestop() - start > BUILD_MS_PER_FRAME then break; end
 	end
@@ -147,7 +169,7 @@ Finish = function(self, build)
 				order = {};
 				for f in pairs(slotTypes) do order[#order + 1] = f; end
 				if slot == WEAPONS then
-					-- (by name)
+					-- (the types by name: those are known without asking)
 					group.SortType = "name";
 				else
 					table.sort(order, SortTypes);
