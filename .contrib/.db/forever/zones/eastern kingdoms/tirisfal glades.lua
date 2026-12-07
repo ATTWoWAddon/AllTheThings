@@ -900,7 +900,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				sourceQuest = 96896,	-- A Righteous Cause
 				qg = 246389,	-- Hilda the Breaker <Paladin Trainer>
 				coord = { 22.0, 47.2, MAP.TIRISFAL_GLADES },
-				races = { ORC, UNDEAD },
+				races = HORDE_ONLY,
 				lvl = 10,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
