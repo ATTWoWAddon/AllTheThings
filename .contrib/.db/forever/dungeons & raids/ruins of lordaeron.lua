@@ -4,7 +4,10 @@
 instanceroot(2999, {	-- Ruins of Lordaeron
 	lore = "The Forsaken are working to reclaim the shattered remains of Lordaeron, where treasured keepsakes and memories still lie among ruins haunted by the Scourge. With reports of a necromancer gathering power, adventurers are called to help secure the city and face the danger taking root within its walls.",
 	icon = [[~_.asset("ruinsoflordaeron")]],
-	zoneTextAreaID = 16611,	-- Ruins of Lordaeron
+	zoneTextAreaIDs = {
+				153,	-- Ruins of Lordaeron
+				16611,	-- Ruins of Lordaeron
+			},
 	coord = { 63.2, 67.5, MAP.TIRISFAL_GLADES },
 	timeline = { TIMELINE.ADDED_1_60_1 },
 	lvl = 15,
