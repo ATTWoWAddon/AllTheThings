@@ -212,6 +212,10 @@ local function WindowCategory(suffix, header, isNew, noTemplate)
 	local definition = app.WindowDefinitions[suffix] or app.Windows[suffix]
 	if not definition or not app.CreateDynamicCategory then return not isNew and header end
 	PlacedWindows[suffix] = true
+	-- (its full Update is spread over many frames, as for the windows made to be a Dynamic Category. Only where it
+	-- has yet to be created: that is when a window is set up for it)
+	local stillToCreate = app.WindowDefinitions[suffix]
+	if stillToCreate then stillToCreate.PausableUpdate = true end
 	WindowTemplates[suffix] = not noTemplate and header or nil
 	WindowsWithoutLegacy[suffix] = isNew
 	-- (one which exists already was asked about its layout before it had this)

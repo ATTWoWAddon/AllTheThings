@@ -1820,10 +1820,22 @@ function app:BuildFlatSearchResponseForField(groups, field, t)
 	end, t);
 end
 
+-- A search through every group for the data of a window pauses along with an Update of that window which is spread
+-- over many frames (see app.PauseUpdateIfDue). When that Update is cancelled while it is paused, nothing is returned
+local SearchCalls, SearchCancelled = 0, nil
 local function InternalBuildSearchFilteredResponse(groups, filter)
 	if groups then
 		local t;
 		for i,group in ipairs(groups) do
+			if SearchCancelled then return; end
+			SearchCalls = SearchCalls + 1;
+			if SearchCalls >= 64 then
+				SearchCalls = 0;
+				if app.PauseUpdateIfDue() then
+					SearchCancelled = true;
+					return;
+				end
+			end
 			if not group.IgnoreBuildRequests then
 				if filter(group) then
 					if not t then t = {}; end
@@ -1842,23 +1854,32 @@ local function InternalBuildSearchFilteredResponse(groups, filter)
 		return t;
 	end
 end
+local function BuildSearchFilteredResponse(groups, filter)
+	SearchCancelled = nil;
+	local t = InternalBuildSearchFilteredResponse(groups, filter);
+	if SearchCancelled then
+		SearchCancelled = nil;
+		return;
+	end
+	return t;
+end
 function app:BuildSearchFilteredResponse(...)
-	return InternalBuildSearchFilteredResponse(...);
+	return BuildSearchFilteredResponse(...);
 end
 function app:BuildSearchResponse(groups, field, value)
 	if field == "requireSkill" then
-		return InternalBuildSearchFilteredResponse(groups, function(group)
+		return BuildSearchFilteredResponse(groups, function(group)
 			local v = group[field];
 			return v and (v == value or app.SkillDB.SpellToSkill[app.SkillDB.SpecializationSpells[v] or 0] == value);
 		end);
 	else
-		return InternalBuildSearchFilteredResponse(groups, function(group)
+		return BuildSearchFilteredResponse(groups, function(group)
 			return group[field] == value;
 		end);
 	end
 end
 function app:BuildSearchResponseForField(groups, field)
-	return InternalBuildSearchFilteredResponse(groups, function(group)
+	return BuildSearchFilteredResponse(groups, function(group)
 		return group[field];
 	end);
 end
@@ -1938,7 +1959,8 @@ local function CompletePausedUpdate(self, update)
 		end
 	end
 end
-local function ContinuePausedUpdate(self, update)
+local ContinuePausedUpdate
+ContinuePausedUpdate = function(self, update)
 	-- replaced or finished in the meantime
 	if self.__pausedUpdate ~= update then return end
 	-- the window got other data in the meantime (a Mini List in another zone): that one has yet to be Updated
@@ -1951,7 +1973,9 @@ local function ContinuePausedUpdate(self, update)
 	if not self:IsShown() then
 		-- nobody is waiting for it
 		if InCombatLockdown() then
-			PausedUpdateRunner.RepeatNextFrame()
+			-- (to the back of the queue: there can be many hidden windows waiting, and a window which is shown
+			-- must not wait behind them until combat is over)
+			PausedUpdateRunner.Run(ContinuePausedUpdate, self, update)
 			return
 		end
 		budget = PAUSED_UPDATE_BUDGET_HIDDEN_MS
@@ -1961,9 +1985,13 @@ local function ContinuePausedUpdate(self, update)
 		CompletePausedUpdate(self, update)
 		return
 	end
+	local Timing = app.Timing
+	local started = Timing and Timing.Enabled and Timing.Begin()
 	self:ToggleExtraFilters(true)
 	local done = app.ContinuePausableUpdate(update, budget)
 	self:ToggleExtraFilters()
+	-- (which window a long step belongs to: one which builds what it lists in one go shows up here)
+	if started then Timing.End("window sliced update: " .. tostring(self.Suffix), started) end
 	if done then update.walked = true end
 	PausedUpdateRunner.RepeatNextFrame()
 end
@@ -3304,6 +3332,9 @@ function app:CreateWindow(suffix, definition)
 		app.report("Window re-using Definition from another Window",suffix,"==>",definition.Suffix)
 	end
 	definition.Suffix = suffix
+	-- A window which can be a Dynamic Category of the Main list is Updated for it while hidden, and there can be
+	-- many of them: their full Update is spread over many frames, like the one of the Main list itself
+	if definition.IsDynamicCategory then definition.PausableUpdate = true; end
 	-- Dynamic Categories are neat, but currently only a Classic Feature (for now?)
 	if definition.IsDynamicCategory and (app.IsClassic or app.IsForever) then
 		definition.SupportsDynamicCategory = true;
@@ -3964,8 +3995,16 @@ api.BuildCategorizedAndFlatSearchFunctionsForField = function(self, key, fallbac
 				categories = {};
 				data.categories = categories;
 			end
+			-- (during an Update which is spread over many frames this pauses along with it, see PauseUpdateIfDue.
+			-- Nothing is in the list before the end: one which is cancelled meanwhile starts over the next time)
+			local PauseIfDue, sincePause = app.PauseUpdateIfDue, 0;
 			for _,sources in pairs(CollectSourcesForField(key, groupBy)) do
 				AssignCategoryForResult(data, categories, CloneMostAccessibleSource(sources));
+				sincePause = sincePause + 1;
+				if sincePause >= 16 then
+					sincePause = 0;
+					if PauseIfDue() then return; end
+				end
 			end
 			for _,category in pairs(categories) do
 				g[#g + 1] = category;
@@ -3978,11 +4017,18 @@ api.BuildCategorizedAndFlatSearchFunctionsForField = function(self, key, fallbac
 		end
 	end
 	self.OnUpdateFlat = function(data)
-		local g = data.g;
-		if #g < 1 then
+		if #data.g < 1 then
+			local g = {};
+			local PauseIfDue, sincePause = app.PauseUpdateIfDue, 0;
 			for _,sources in pairs(CollectSourcesForField(key, groupBy)) do
 				g[#g + 1] = CloneMostAccessibleSource(sources);
+				sincePause = sincePause + 1;
+				if sincePause >= 16 then
+					sincePause = 0;
+					if PauseIfDue() then return; end
+				end
 			end
+			data.g = g;
 			AddFallbackRow(g, fallbackText);
 			app.AssignChildren(data);
 			data.SortType = "name";

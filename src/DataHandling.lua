@@ -660,6 +660,18 @@ app.CancelPausableUpdate = CancelPausableUpdate
 -- Whether the Update which is running right now can pause. A group's OnUpdate which has a lot to do
 -- should then leave that for later instead (see RunAfterPausedUpdates), since it cannot be paused itself
 app.IsUpdatePausable = function() return PauseCheck ~= nil end
+-- For the OnUpdate of a group which has a lot to do before the Update can go on (building what it lists): pauses
+-- the Update right here once its time for this frame is up. Not from inside a pcall.
+-- Returns true when the Update was cancelled in the meantime: whatever was being built is to be dropped then, the
+-- next Update asks for it again. Does nothing in an Update which is done in one go.
+app.PauseUpdateIfDue = function()
+	if PauseCheck ~= CheckPause then return end
+	if CancellingUpdate then return true end
+	if debugprofilestop() - SliceStarted >= SliceBudget then
+		c_yield()
+		return CancellingUpdate
+	end
+end
 -- A full Update of the group which yields the coroutine it is running in (not from inside a pcall) each time
 -- 'isDue' returns true, e.g. a search result built in the background. 'isDue' is called for each group it reaches
 app.TopLevelUpdateGroupPausable = function(group, forceShow, isDue)

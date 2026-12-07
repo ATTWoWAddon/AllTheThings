@@ -170,8 +170,11 @@ app:CreateWindow("Future Unobtainables", {
 			OnUpdate = function(t)
 				local g = t.g;
 				if #g < 1 then
+					-- (pauses along with an Update which is spread over many frames, and gives nothing when that was
+					-- cancelled meanwhile: the next one asks again)
+					local results = app:BuildSearchResponseRetailStyle(SearchInfo.field, SearchInfo.value, SearchInfo.drops, SearchInfo.searchcriteria, app.PauseUpdateIfDue)
+					if not results then return; end
 					app.NestObjects(t, options);
-					local results = app:BuildSearchResponseRetailStyle(SearchInfo.field, SearchInfo.value, SearchInfo.drops, SearchInfo.searchcriteria)
 					app.NestObjects(t, results);
 					t.SortType = "Global";
 					-- sort children of top level groups

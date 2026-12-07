@@ -50,7 +50,11 @@ end
 local DynamicCategory_Nested = function(self, skipUpdate)
 	-- app.PrintDebug("DC:N",self.dynamic,self.dynamic_value,self.dynamic_withsubgroups,self.dynamic_searchcriteria)
 	-- pull out all Things which should go into this category based on field & value
-	local groups = app:BuildSearchResponseRetailStyle(self.dynamic, self.dynamic_value, {g=not self.dynamic_withsubgroups}, self.dynamic_searchcriteria);
+	-- (filling the data of a window during its Update, which may be spread over many frames: then the search
+	-- pauses along with it, and gives nothing when the Update is cancelled meanwhile. The next one asks again)
+	local pause = skipUpdate and app.PauseUpdateIfDue or nil;
+	local groups = app:BuildSearchResponseRetailStyle(self.dynamic, self.dynamic_value, {g=not self.dynamic_withsubgroups}, self.dynamic_searchcriteria, pause);
+	if pause and not groups then return; end
 	NestObjects(self, groups);
 	-- reset indents and such
 	AssignChildren(self);
@@ -109,45 +113,52 @@ local DynamicCategory_Simple = function(self, skipUpdate)
 		else
 			searchcriteria = nil
 		end
+		-- The lists of sources to go through (their own table: this can take more than one frame, see below)
+		local sourceLists = {};
 		if dynamicValue then
-			local dynamicValueCache, thingKeys = dynamicCache[dynamicValue], app.ThingKeys;
+			local dynamicValueCache = dynamicCache[dynamicValue];
 			if dynamicValueCache then
 				-- app.PrintDebug("DC:S",self.dynamic,self.dynamic_value,self.dynamic_withsubgroups)
-				for _,source in pairs(dynamicValueCache) do
-					-- only pull in actual 'Things' to the simple dynamic group
-					if thingKeys[source.key] and (not searchcriteria or searchcriteria(source)) then
-						-- find the top-level parent of the Thing
-						top = topHeaders[RecursiveParentMapper(source, "parent", rootATT)]
-						if top then
-							-- put a copy of the Thing into the matching top category (no uniques since only 1 per cached Thing)
-							-- remove it from being considered a cost within the dynamic category
-							thing = CreateObject(source, clearSubgroups);
-							thing.collectibleAsCost = false;
-							NestObject(top, thing);
-						end
-					end
-				end
-				-- app.PrintDebugPrior("Complete")
+				sourceLists[1] = dynamicValueCache;
 				-- dynamic groups for Things within a specific Value of a Type are expected to be collected under a Header of the Type itself
 			else
 				-- instead of trying to do Simple if the cache doesn't exist, just put a Nested Dynamic group
 				return DynamicCategory_Nested(self, skipUpdate);
 			end
 		else
-			local thingKeys = app.ThingKeys
 			for id,sources in pairs(dynamicCache) do
-				for _,source in pairs(sources) do
-					-- only pull in actual 'Things' to the simple dynamic group
-					if thingKeys[source.key] and (not searchcriteria or searchcriteria(source)) then
-						-- find the top-level parent of the Thing
-						top = topHeaders[RecursiveParentMapper(source, "parent", rootATT)]
-						if top then
-							-- put a copy of the Thing into the matching top category (no uniques since only 1 per cached Thing)
-							-- remove it from being considered a cost within the dynamic category
-							thing = CreateObject(source, clearSubgroups);
-							thing.collectibleAsCost = false;
-							NestObject(top, thing);
-						end
+				sourceLists[#sourceLists + 1] = sources;
+			end
+		end
+		-- Filling the data of a window during its Update, which may be one that is spread over many frames: then
+		-- this pauses along with it. Nothing is put into the group before the end, so one which is cancelled
+		-- while it is paused leaves the group as it was
+		local PauseIfDue = skipUpdate and app.PauseUpdateIfDue or nil;
+		local thingKeys = app.ThingKeys;
+		local sources, source;
+		local sincePause = 0;
+		for i=1,#sourceLists do
+			sources = sourceLists[i];
+			-- (by index: the cache may be given more sources while this is paused)
+			for j=1,#sources do
+				source = sources[j];
+				-- only pull in actual 'Things' to the simple dynamic group
+				if thingKeys[source.key] and (not searchcriteria or searchcriteria(source)) then
+					-- find the top-level parent of the Thing
+					top = topHeaders[RecursiveParentMapper(source, "parent", rootATT)]
+					if top then
+						-- put a copy of the Thing into the matching top category (no uniques since only 1 per cached Thing)
+						-- remove it from being considered a cost within the dynamic category
+						thing = CreateObject(source, clearSubgroups);
+						thing.collectibleAsCost = false;
+						NestObject(top, thing);
+					end
+				end
+				if PauseIfDue then
+					sincePause = sincePause + 1;
+					if sincePause >= 16 then
+						sincePause = 0;
+						if PauseIfDue() then return; end
 					end
 				end
 			end
