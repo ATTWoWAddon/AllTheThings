@@ -1759,6 +1759,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 });
 
 root(ROOTS.HiddenQuestTriggers, {
+	q(79972, {	-- Complete Harold Riggs Tracking Quest (spell 436419); completed around Aeonas's Secret Refuge (96449) from Harold Riggs
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
 	q(98224, {	-- Completed at 59.9, 39.0 in the Wetlands (Contributor Report, trigger unknown)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),

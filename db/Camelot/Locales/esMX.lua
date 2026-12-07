@@ -528,8 +528,7 @@ localize(ObjectNames, {
 	[673497] = [[Un "Gerenzo", de Espolón]],
 	[673515] = "Memoria de los Valor",
 	[693669] = "Parte de arma",
-	[694855] = "Overgrown Duskweed",
-	[694895] = "Glowing Crystal Fragment",
+	[694855] = "Floraocaso sobrecrecida",
 	[695277] = "Rifle de Yunque de Piedra",
 	[697118] = "Formación de piedra de viento",
 })

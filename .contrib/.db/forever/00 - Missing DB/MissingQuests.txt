@@ -679,7 +679,6 @@ q(79905),	-- CLASSIC:A Taste of Knowledge	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79942),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(79953),	-- CLASSIC:A Ludite's Guide to Caring for Your Demonic Pet	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79961),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(79972),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79973),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(79977),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(79978),	-- TBC:	 WOTLK:	 CATA:	 MOP:
