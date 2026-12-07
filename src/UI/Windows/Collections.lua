@@ -69,6 +69,7 @@ local function CreateCollectionWindow(suffix, info)
 			self:SetData(app.CreateRawText(text, {
 				icon = icon,
 				description = info.description,
+				OnTooltip = info.OnTooltip,
 				visible = true,
 				back = 1,
 				g = {},
@@ -119,7 +120,13 @@ CreateCollectionWindow("Azerite Essences", { key = "azeriteessenceID", header = 
 CreateCollectionWindow("Buildings", { key = "garrisonbuildingID", header = "BUILDINGS", minBuild = 60000, commands = { "attbuildings" } });
 CreateCollectionWindow("Campsites", { key = "campsiteID", text = WARBAND_SCENES, icon = app.asset("Category_Campsites"), minBuild = 110100, commands = { "attcampsites" } });
 CreateCollectionWindow("Conduits", { key = "conduitID", header = "CONDUITS", minBuild = 90000, commands = { "attconduits" } });
-CreateCollectionWindow("Decor", { key = "decorID", text = CATALOG_SHOP_TYPE_DECOR, icon = app.asset("Category_Housing"), minBuild = 110207, commands = { "attdecor" } });
+CreateCollectionWindow("Decor", { key = "decorID", text = CATALOG_SHOP_TYPE_DECOR, icon = app.asset("Category_Housing"), minBuild = 110207, commands = { "attdecor" },
+	-- Decor Storage: used / max (Decor.lua)
+	OnTooltip = function(t, tooltipInfo)
+		local OnTooltip = app.OnTooltipForDecorStorage
+		if OnTooltip then OnTooltip(t, tooltipInfo) end
+	end,
+});
 CreateCollectionWindow("First Crafts", { key = "firstcraftID", text = rawget(L, "FIRST_CRAFTS_CHECKBOX"), icon = app.asset("Category_Professions"), minBuild = 100000, commands = { "attfirstcrafts" } });
 CreateCollectionWindow("Followers", { key = "followerID", header = "FOLLOWERS", minBuild = 60000, commands = { "attfollowers" } });
 CreateCollectionWindow("Mount Mods", { key = "mountmodID", header = "MOUNT_MODS", minBuild = 100000, commands = { "attmountmods" } });
