@@ -131,12 +131,135 @@ local function UpdateMissingAchievements(self)
 	self:Update(true);
 end
 
+-- Lists every achievement in the database: under its category of the game, or ('flat') right under the data
+local function BuildAchievements(data, flat)
+	local categories = data.categories;
+	categories[-1] = data;
+	if not flat then
+		if GetCategoryList then
+			for _,categoryID in ipairs(GetCategoryList()) do
+				getAchievementCategory(categories, categoryID);
+			end
+		end
+		if GetGuildCategoryList then
+			for _,categoryID in ipairs(GetGuildCategoryList()) do
+				getAchievementCategory(categories, categoryID);
+			end
+		end
+	end
+	cacheAchievementData(data, categories, data.g);
+	for i,matches in next,app.GetFieldContainer("achievementID") do
+		if not data.achievements[i] then
+			local mostAccessibleSource;
+			for j,o in ipairs(matches) do
+				if o.key == "achievementID" or o.key == "guildAchievementID" then
+					if GetRelativeValue(o, "_hqt") or GetRelativeValue(o, "u") == 1 or o.isStatistic then
+						data.achievements[i] = true;
+					else
+						mostAccessibleSource = o;
+					end
+					break;
+				end
+			end
+			if mostAccessibleSource then
+				local achievement = (mostAccessibleSource.isGuild and app.CreateGuildAchievement or app.CreateAchievement)(tonumber(i));
+				for key,value in pairs(mostAccessibleSource) do
+					achievement[key] = value;
+				end
+				if mostAccessibleSource.parent then
+					achievement.sourceParent = mostAccessibleSource.parent;
+					if not mostAccessibleSource.sourceQuests then
+						local questID = GetRelativeValue(mostAccessibleSource, "questID");
+						if questID then
+							if not achievement.sourceQuests then
+								achievement.sourceQuests = {};
+							end
+							if not contains(achievement.sourceQuests, questID) then
+								achievement.sourceQuests[#achievement.sourceQuests+1] = questID
+							end
+						else
+							local sourceQuests = GetRelativeValue(mostAccessibleSource, "sourceQuests");
+							if sourceQuests then
+								if not achievement.sourceQuests then
+									achievement.sourceQuests = {};
+									for k,questID in ipairs(sourceQuests) do
+										achievement.sourceQuests[#achievement.sourceQuests+1] = questID
+									end
+								else
+									for k,questID in ipairs(sourceQuests) do
+										if not contains(achievement.sourceQuests, questID) then
+											achievement.sourceQuests[#achievement.sourceQuests+1] = questID
+										end
+									end
+								end
+							end
+						end
+					end
+				end
+				achievement.progress = nil;
+				achievement.total = nil;
+				achievement.g = nil;
+				achievement.parent = flat and data or getAchievementCategory(categories, achievement.parentCategoryID);
+				achievement.parent.g[#achievement.parent.g+1] = achievement
+				data.achievements[i] = achievement;
+			end
+		end
+	end
+	app.Sort(data.g, achievementSort, true);
+	tinsert(data.g, 1, data.CheckForMissingButton);
+	data.CheckForMissingButton.parent = data;
+	data.OnUpdate = nil;
+end
+local function OnUpdateCategorized(data)
+	BuildAchievements(data);
+end
+local function OnUpdateFlat(data)
+	BuildAchievements(data, true);
+end
+
+-- Private Variables
+local Flat;
+
 -- Implementation
 app:CreateWindow("Achievements", {
 	SettingsGroup = "Collections",
 	AllowCompleteSound = true,
 	IsDynamicCategory = true,
 	Commands = { "attachievements", "attach" },
+	Defaults = {
+		Flat = false,
+	},
+	-- (the same Flat option as the other collection windows have, see Mounts)
+	OnUpdateCategorized = OnUpdateCategorized,
+	OnUpdateFlat = OnUpdateFlat,
+	GetFlat = function(self)
+		return Flat;
+	end,
+	SetFlat = function(self, flat)
+		flat = flat and true or false;
+		if Flat ~= flat then
+			Flat = flat;
+			local data = self.data;
+			data.OnUpdate = flat and OnUpdateFlat or OnUpdateCategorized;
+			-- (it is listed anew, so what it remembers of having listed goes too)
+			data.g = {};
+			data.achievements = {};
+			data.categories = {};
+			self:Rebuild();
+			if self.IsDynamicCategory and self:IsShown() then
+				app:GetWindow("Prime"):Update();
+			end
+		end
+	end,
+	ToggleFlat = function(self)
+		self:SetFlat(not self:GetFlat());
+	end,
+	OnLoad = function(self, settings)
+		self:SetFlat(settings.Flat);
+	end,
+	OnSave = function(self, settings)
+		settings.Flat = Flat;
+	end,
 	OnInit = function(self, handlers)
 		self:SetData(app.CreateCustomHeader(app.HeaderConstants.ACHIEVEMENTS, {
 			description = L.ACHIEVEMENTS_TOOLTIP,
@@ -166,82 +289,7 @@ app:CreateWindow("Achievements", {
 					return true;
 				end,
 			}),
-			OnUpdate = function(data)
-				local categories = data.categories;
-				categories[-1] = data;
-				if GetCategoryList then
-					for _,categoryID in ipairs(GetCategoryList()) do
-						getAchievementCategory(categories, categoryID);
-					end
-				end
-				if GetGuildCategoryList then
-					for _,categoryID in ipairs(GetGuildCategoryList()) do
-						getAchievementCategory(categories, categoryID);
-					end
-				end
-				cacheAchievementData(data, categories, data.g);
-				for i,matches in next,app.GetFieldContainer("achievementID") do
-					if not data.achievements[i] then
-						local mostAccessibleSource;
-						for j,o in ipairs(matches) do
-							if o.key == "achievementID" or o.key == "guildAchievementID" then
-								if GetRelativeValue(o, "_hqt") or GetRelativeValue(o, "u") == 1 or o.isStatistic then
-									data.achievements[i] = true;
-								else
-									mostAccessibleSource = o;
-								end
-								break;
-							end
-						end
-						if mostAccessibleSource then
-							local achievement = (mostAccessibleSource.isGuild and app.CreateGuildAchievement or app.CreateAchievement)(tonumber(i));
-							for key,value in pairs(mostAccessibleSource) do
-								achievement[key] = value;
-							end
-							if mostAccessibleSource.parent then
-								achievement.sourceParent = mostAccessibleSource.parent;
-								if not mostAccessibleSource.sourceQuests then
-									local questID = GetRelativeValue(mostAccessibleSource, "questID");
-									if questID then
-										if not achievement.sourceQuests then
-											achievement.sourceQuests = {};
-										end
-										if not contains(achievement.sourceQuests, questID) then
-											achievement.sourceQuests[#achievement.sourceQuests+1] = questID
-										end
-									else
-										local sourceQuests = GetRelativeValue(mostAccessibleSource, "sourceQuests");
-										if sourceQuests then
-											if not achievement.sourceQuests then
-												achievement.sourceQuests = {};
-												for k,questID in ipairs(sourceQuests) do
-													achievement.sourceQuests[#achievement.sourceQuests+1] = questID
-												end
-											else
-												for k,questID in ipairs(sourceQuests) do
-													if not contains(achievement.sourceQuests, questID) then
-														achievement.sourceQuests[#achievement.sourceQuests+1] = questID
-													end
-												end
-											end
-										end
-									end
-								end
-							end
-							achievement.progress = nil;
-							achievement.total = nil;
-							achievement.g = nil;
-							achievement.parent = getAchievementCategory(categories, achievement.parentCategoryID);
-							achievement.parent.g[#achievement.parent.g+1] = achievement
-							data.achievements[i] = achievement;
-						end
-					end
-				end
-				app.Sort(data.g, achievementSort, true);
-				tinsert(data.g, 1, data.CheckForMissingButton);
-				data.CheckForMissingButton.parent = data;
-				data.OnUpdate = nil;
-			end
+			OnUpdate = OnUpdateCategorized,
 		}));
 		if not (GetCategoryInfo and GetCategoryInfo(92) ~= "") then
 			self.data.description = L.ACHIEVEMENTS_WRATH_SECTION_DESC;

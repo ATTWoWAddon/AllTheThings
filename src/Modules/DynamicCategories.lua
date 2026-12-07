@@ -3,15 +3,22 @@ local _, app = ...
 local L = app.L
 
 
+-- The ID of the header with this name, if this version of the game has it
+-- (asking the constants for one they don't have prints that it is missing)
+local function HeaderID(name)
+	return rawget(app.HeaderConstants, name)
+end
+
 -- Returns {name,icon} for a known HeaderConstants NPCID
 local function SimpleHeaderGroup(npcID, t)
 	if t then
 		t.name = L.HEADER_NAMES[npcID]
 		t.icon = L.HEADER_ICONS[npcID]
-		if t.suffix then
+		-- (a header which this version of the game doesn't have has no name)
+		if t.suffix and t.name then
 			t.name = t.name .. " (".. t.suffix ..")"
-			t.suffix = nil
 		end
+		t.suffix = nil
 	else
 		t = {
 				name = L.HEADER_NAMES[npcID],
@@ -22,10 +29,249 @@ local function SimpleHeaderGroup(npcID, t)
 end
 
 
--- General Dynamic Categories (Retail only -- Classic uses Dynamic Window injection where certain Windows are directly added & loaded immediately)
-if app.IsRetail then
+-- The header which the lazy Dynamic Categories of windows are listed under (see Classes/Dynamic Categories)
+local LazyHeader
+app.GetLazyDynamicCategoryHeader = function()
+	return LazyHeader
+end
+-- The windows which have been given their place under the header
+local PlacedWindows = {}
+-- The dynamic header each of those windows stands in for.
+local WindowTemplates = {}
+-- The ones which never had such a header before they were a Dynamic Category: the Simple and Nested layouts are
+-- there for them, but nobody knows them that way, so by default they list their own way whatever the style is
+local WindowsWithoutLegacy = {}
+
+-- Window Layouts
+-- How a window lists its content:
+--   "simple", "nested"    what the dynamic header it stands in for would list, built the same way (see the
+--                         'Dynamic:Style' setting). Only for the windows which have such a header.
+--   "categorized", "flat" what the window lists by itself. "flat" only for the windows with that option.
+-- Each window can be given one (Settings > Features > Windows). Without one it follows 'Dynamic:Style':
+-- Simple and Nested where it has a header to stand in for, and otherwise its own way, Flat or not as it was left.
+local function GetEffectiveLayout(window)
+	local layout = app.GetWindowLayout(window.Suffix)
+	local template = WindowTemplates[window.Suffix] and app.FillGroupLikeDynamicHeader
+	if layout == "simple" or layout == "nested" then
+		if template then return layout end
+		layout = nil
+	end
+	if layout == "flat" then
+		if window.SetFlat then return layout end
+		layout = "categorized"
+	end
+	if layout == "categorized" then return layout end
+	if template and not WindowsWithoutLegacy[window.Suffix] then
+		local style = app.GetDynamicStyle()
+		if style == 1 then return "simple" end
+		if style == 2 then return "nested" end
+	end
+	return "own"
+end
+-- The layouts the window can be given, in the order they are offered. Nothing for one without a choice
+app.GetWindowLayoutOptions = function(window)
+	local template = WindowTemplates[window.Suffix] and app.FillGroupLikeDynamicHeader
+	local flat = window.SetFlat and window.GetFlat
+	if not template and not flat then return end
+	local options = { "default" }
+	if template then
+		options[#options + 1] = "simple"
+		options[#options + 1] = "nested"
+	end
+	options[#options + 1] = "categorized"
+	if flat then options[#options + 1] = "flat" end
+	return options
+end
+-- Lists what the dynamic header of the window would, in the Simple (1) or Nested (2) style
+local function UseTemplate(window, style)
+	local template = WindowTemplates[window.Suffix]
+	local data = window.data
+	data.g = {}
+	data.OnUpdate = function(data)
+		if #data.g < 1 then app.FillGroupLikeDynamicHeader(data, template, style) end
+	end
+	window.DynamicTemplateStyle = style
+end
+-- Lists what the window does by itself again
+local function UseOwnLayout(window)
+	local data = window.data
+	window.DynamicTemplateStyle = nil
+	data.g = {}
+	-- what the header's way of listing left behind
+	data.dynamic, data.dynamic_value, data.dynamic_withsubgroups, data.dynamic_searchcriteria = nil, nil, nil, nil
+	data.dynamicValueID, data.dynamic_valueField = nil, nil
+	data.skipFull, data.SortType = nil, nil
+	-- what a window remembers of having listed before (Achievements)
+	if type(rawget(data, "achievements")) == "table" then wipe(data.achievements) end
+	if type(rawget(data, "categories")) == "table" then wipe(data.categories) end
+	if window.OnUpdateCategorized then
+		data.OnUpdate = window:GetFlat() and window.OnUpdateFlat or window.OnUpdateCategorized
+	else
+		data.OnUpdate = window.OwnDataOnUpdate
+	end
+end
+local function ApplyWindowLayout(window)
+	local data = window.data
+	if not data then return end
+	local layout = GetEffectiveLayout(window)
+	if layout == "simple" or layout == "nested" then
+		local style = layout == "nested" and 2 or 1
+		if window.DynamicTemplateStyle ~= style then
+			UseTemplate(window, style)
+			return true
+		end
+		return
+	end
+	local changed
+	if layout ~= "own" and window.OwnSetFlat then
+		local flat = layout == "flat"
+		if (window:GetFlat() and true or false) ~= flat then
+			window.OwnSetFlat(window, flat)
+			-- (it is saved with the window on logout; record it now too so it isn't lost on a crash)
+			if window.Settings and window.OnSave then window:OnSave(window.Settings) end
+			changed = true
+		end
+	end
+	if window.DynamicTemplateStyle then
+		UseOwnLayout(window)
+		changed = true
+	end
+	return changed
+end
+-- Has the window and its Dynamic Categories show what its layout is now
+local function RefreshWindowLayout(window)
+	window.HasPendingUpdate = true
+	if window:IsShown() then window:Update(true) end
+	if app.RefreshDynamicCategories then app.RefreshDynamicCategories(window.Suffix) end
+end
+-- Gives the window a layout of its own ("default" or nothing: none, it follows the setting)
+app.SetWindowLayout = function(window, layout)
+	if layout == "default" then layout = nil end
+	app.SaveWindowLayout(window.Suffix, layout)
+	if ApplyWindowLayout(window) then RefreshWindowLayout(window) end
+end
+-- The layout the window has been given, or "default"
+app.GetWindowLayoutChoice = function(window)
+	local layout = app.GetWindowLayout(window.Suffix)
+	local options = app.GetWindowLayoutOptions(window)
+	if layout and options then
+		for i=1,#options do
+			if options[i] == layout then return layout end
+		end
+	end
+	return "default"
+end
+app.AddEventHandler("OnWindowCreated", function(window)
+	local data = window.data
+	if not data then return end
+	-- A window builds its content when its data is first Updated, and some forget how once they did
+	if window.OwnDataOnUpdate == nil then window.OwnDataOnUpdate = rawget(data, "OnUpdate") or false end
+	-- A window with the Flat option puts its own way of listing back whenever that is set (e.g. as its settings
+	-- load), and that option may be changed from elsewhere
+	local SetFlat = window.SetFlat
+	if SetFlat and not window.OwnSetFlat then
+		window.OwnSetFlat = SetFlat
+		window.SetFlat = function(self, flat)
+			SetFlat(self, flat)
+			local layout = app.GetWindowLayout(self.Suffix)
+			if layout == "flat" or layout == "categorized" then
+				app.SaveWindowLayout(self.Suffix, self:GetFlat() and "flat" or "categorized")
+			end
+			if self.DynamicTemplateStyle then UseTemplate(self, self.DynamicTemplateStyle) end
+		end
+	end
+	ApplyWindowLayout(window)
+end)
+-- The windows which follow the 'Dynamic:Style' setting do so right away
+app.AddEventHandler("Settings.OnSet", function(container, key)
+	if key ~= "Dynamic:Style" then return end
+	for suffix in pairs(WindowTemplates) do
+		local window = app.Windows[suffix]
+		if window and ApplyWindowLayout(window) then RefreshWindowLayout(window) end
+	end
+end)
+local function CreateLazyWindowCategory(suffix, name, icon, ownName)
+	return app.CreateDynamicCategory(suffix, {
+		name = name,
+		icon = icon,
+		ownName = ownName,
+		lazy = true,
+		back = 0.3,
+		activateToRoot = true,
+		sourceIgnored = 1,
+	})
+end
+-- Returns the Dynamic Category of the window in place of the given dynamic header. While it is lazy, its window is
+-- neither created nor built: clicking it activates it and moves it to the top level of the list.
+-- One which is activated already (Settings > Features > Windows) is moved there by PlaceWindowCategories, unless
+-- its window puts it there by itself (Classic, Forever: see CreateWindow), in which case 'false' is returned.
+-- 'isNew': there was no such dynamic header before, so without its window there is nothing to list here
+local function WindowCategory(suffix, header, isNew)
+	-- (a window which has been created is no longer among the definitions, and has the fields of its own)
+	local definition = app.WindowDefinitions[suffix] or app.Windows[suffix]
+	if not definition or not app.CreateDynamicCategory then return not isNew and header end
+	PlacedWindows[suffix] = true
+	WindowTemplates[suffix] = header
+	WindowsWithoutLegacy[suffix] = isNew
+	-- (one which exists already was asked about its layout before it had this)
+	local created = app.Windows[suffix]
+	if created and ApplyWindowLayout(created) then RefreshWindowLayout(created) end
+	local activated = app.IsDynamicCategoryEnabled(suffix)
+	if definition.SupportsDynamicCategory then
+		-- (a window of that kind)
+		if activated then return false end
+	else
+		-- (lets the Windows page offer the checkbox for it)
+		definition.SupportsDynamicCategory = true
+		local window = app.Windows[suffix]
+		if window then window.SupportsDynamicCategory = true end
+		local stillDefined = app.WindowDefinitions[suffix]
+		if stillDefined then stillDefined.SupportsDynamicCategory = true end
+	end
+	local category = CreateLazyWindowCategory(suffix, rawget(header, "name"), rawget(header, "icon"), true)
+	if activated then
+		category.lazy = nil
+		category.back = nil
+		category.activateToRoot = nil
+	end
+	return category
+end
+-- Gives the groups of the header their order among each other, for a category which comes back to it later, and
+-- moves the Dynamic Categories of windows which are activated to the top level of the list
+local function PlaceWindowCategories(header, rootData)
+	local g = header.g
+	local o
+	for i=#g,1,-1 do
+		if not g[i] then table.remove(g, i) end
+	end
+	for i=1,#g do g[i].lazyOrder = i end
+	for i=#g,1,-1 do
+		o = g[i]
+		if o.__type == "DynamicCategory" then
+			if not o.lazy then
+				table.remove(g, i)
+				o.lazyParent = header
+				o.parent = rootData
+				o.SortPriority = 100
+				rootData.g[#rootData.g + 1] = o
+			end
+		elseif rawget(o, "g") then
+			PlaceWindowCategories(o, rootData)
+		end
+	end
+end
+-- Whether there is anything a dynamic header of this field could ever list in this version of the game
+-- (only asked outside of Retail, where every field has content)
+local function HasContentForField(field)
+	if type(field) ~= "string" or field:sub(-2) ~= "ID" then return true end
+	local container = app.GetRawFieldContainer(field)
+	return container and next(container) ~= nil
+end
+
+-- General Dynamic Categories: a header at the end of the list whose groups fill themselves when they are clicked.
+-- The ones which have a window are the Dynamic Category of that window instead (see WindowCategory)
+do
 	app.AddEventHandler("OnLoad", function()
-	-- CRIEVE NOTE: This needs to be versioned at the very least before it can be enabled in classic land
 	-- Create Dynamic Groups Button
 	local dynamicHeader = app.CreateRawText(L.CLICK_TO_CREATE_FORMAT:format(L.DYNAMIC_CATEGORY_LABEL), {
 		icon = app.asset("Interface_CreateDynamic"),
@@ -66,29 +312,29 @@ if app.IsRetail then
 			}),
 
 			-- Achievements
-			app.CreateDynamicHeader("achievementID", SimpleHeaderGroup(app.HeaderConstants.ACHIEVEMENTS, {
+			WindowCategory("Achievements", app.CreateDynamicHeader("achievementID", SimpleHeaderGroup(HeaderID("ACHIEVEMENTS"), {
 				dynamic_searchcriteria = {
 					SearchCriteria = {
 						-- don't include Criteria
 						function(o) return not o.criteriaID end
 					}
 				},
-			})),
+			}))),
 
 			-- Artifacts
-			app.CreateDynamicHeader("artifactID", SimpleHeaderGroup(app.HeaderConstants.ARTIFACTS)),
+			app.CreateDynamicHeader("artifactID", SimpleHeaderGroup(HeaderID("ARTIFACTS"), { minBuild = 70000 })),
 
 			-- Azerite Essences
-			app.CreateDynamicHeader("azeriteessenceID", SimpleHeaderGroup(app.HeaderConstants.AZERITE_ESSENCES, { minBuild = 80200 })),
+			app.CreateDynamicHeader("azeriteessenceID", SimpleHeaderGroup(HeaderID("AZERITE_ESSENCES"), { minBuild = 80200 })),
 
 			-- Battle Pets
-			app.CreateDynamicHeader("speciesID", {
+			WindowCategory("Battle Pets", app.CreateDynamicHeader("speciesID", {
 				name = AUCTION_CATEGORY_BATTLE_PETS,
 				icon = app.asset("Category_PetJournal")
-			}),
+			})),
 
 			-- Buildings
-			app.CreateDynamicHeader("garrisonbuildingID", SimpleHeaderGroup(app.HeaderConstants.BUILDINGS)),
+			app.CreateDynamicHeader("garrisonbuildingID", SimpleHeaderGroup(HeaderID("BUILDINGS"), { minBuild = 60000 })),
 
 			-- Campsites
 			app.CreateDynamicHeader("campsiteID", {
@@ -99,12 +345,13 @@ if app.IsRetail then
 
 			-- Character Unlocks
 			app.CreateDynamicHeader("characterUnlock", {
+				minBuild = 60000,
 				name = L.CHARACTERUNLOCKS_CHECKBOX,
 				icon = app.asset("Category_ItemSets")
 			}),
 
 			-- Conduits
-			app.CreateDynamicHeader("conduitID", SimpleHeaderGroup(app.HeaderConstants.CONDUITS, {minBuild = 90000, suffix=EXPANSION_NAME8})),
+			app.CreateDynamicHeader("conduitID", SimpleHeaderGroup(HeaderID("CONDUITS"), {minBuild = 90000, suffix=EXPANSION_NAME8})),
 
 			-- Currencies
 			app.CreateDynamicHeaderByValue("currencyID", {
@@ -120,49 +367,53 @@ if app.IsRetail then
 				icon = app.asset("Category_Housing")
 			}),
 
+			-- Exploration
+			WindowCategory("Exploration", app.CreateDynamicHeader("explorationID", SimpleHeaderGroup(HeaderID("EXPLORATION"))), true),
+
 			-- Factions
-			app.CreateDynamicHeaderByValue("factionID", {
+			WindowCategory("Factions", app.CreateDynamicHeaderByValue("factionID", {
 				dynamic_withsubgroups = true,
 				name = L.FACTIONS,
 				icon = app.asset("Category_Factions")
-			}),
+			})),
 
 			-- First Crafts
 			app.CreateDynamicHeader("firstcraftID", {
 				minBuild = 100000,
-				name = L.FIRST_CRAFTS_CHECKBOX,
+				name = rawget(L, "FIRST_CRAFTS_CHECKBOX"),	-- (only in the locales of the versions which have them)
 				icon = app.asset("Category_Professions")	-- TODO: Make a new icon
 			}),
 
 			-- Flight Paths
-			app.CreateDynamicHeader("flightpathID", {
+			WindowCategory("Flight Paths", app.CreateDynamicHeader("flightpathID", {
 				name = L.FLIGHT_PATHS,
 				icon = app.asset("Category_FlightPaths")
-			}),
+			})),
 
 			-- Followers
-			app.CreateDynamicHeader("followerID", SimpleHeaderGroup(app.HeaderConstants.FOLLOWERS)),
+			app.CreateDynamicHeader("followerID", SimpleHeaderGroup(HeaderID("FOLLOWERS"), { minBuild = 60000 })),
 
 			-- Heirlooms
-			app.CreateDynamicHeader("heirloomID", SimpleHeaderGroup(app.HeaderConstants.HEIRLOOMS)),
+			WindowCategory("Heirlooms", app.CreateDynamicHeader("heirloomID", SimpleHeaderGroup(HeaderID("HEIRLOOMS"), { minBuild = 30000 }))),
 
 			-- Illusions
-			app.CreateDynamicHeader("illusionID", {
+			WindowCategory("Illusions", app.CreateDynamicHeader("illusionID", {
+				minBuild = 70000,
 				name = L.FILTER_ID_TYPES[103],
 				icon = app.asset("Category_Illusions")
-			}),
+			})),
 
 			-- Mounts
-			app.CreateDynamicHeader("mountID", {
+			WindowCategory("Mounts", app.CreateDynamicHeader("mountID", {
 				name = MOUNTS,
 				icon = app.asset("Category_Mounts")
-			}),
+			})),
 
 			-- Mount Mods
-			app.CreateDynamicHeader("mountmodID", SimpleHeaderGroup(app.HeaderConstants.MOUNT_MODS, { minBuild = 100000 })),
+			app.CreateDynamicHeader("mountmodID", SimpleHeaderGroup(HeaderID("MOUNT_MODS"), { minBuild = 100000 })),
 
 			-- Pet Battles
-			app.CreateDynamicHeader("pb", SimpleHeaderGroup(app.HeaderConstants.PET_BATTLES, {dynamic_withsubgroups = true})),
+			WindowCategory("Pet Battles", app.CreateDynamicHeader("pb", SimpleHeaderGroup(HeaderID("PET_BATTLES"), {dynamic_withsubgroups = true, minBuild = 50004}))),
 
 			-- Professions
 			app.CreateDynamicHeaderByValue("professionID", {
@@ -180,36 +431,36 @@ if app.IsRetail then
 			}),
 
 			-- Runeforge Powers
-			app.CreateDynamicHeader("runeforgepowerID", SimpleHeaderGroup(app.HeaderConstants.LEGENDARIES, {minBuild = 90000, suffix=EXPANSION_NAME8})),
+			app.CreateDynamicHeader("runeforgepowerID", SimpleHeaderGroup(HeaderID("LEGENDARIES"), {minBuild = 90000, suffix=EXPANSION_NAME8})),
 
 			-- Titles
-			app.CreateDynamicHeader("titleID", {
+			WindowCategory("Titles", app.CreateDynamicHeader("titleID", {
 				name = PAPERDOLL_SIDEBAR_TITLES,
 				icon = app.asset("Category_Titles")
-			}),
+			})),
 
 			-- Toys
-			app.CreateDynamicHeader("toyID", {
+			WindowCategory("Toys", app.CreateDynamicHeader("toyID", {
 				name = TOY_BOX,
 				icon = app.asset("Category_ToyBox")
-			}),
+			})),
 
 			-- Various Quest groups
-			app.CreateCustomHeader(app.HeaderConstants.QUESTS, {
+			app.CreateCustomHeader(HeaderID("QUESTS"), {
 				visible = true,
 				OnUpdate = app.AlwaysShowUpdate,
 				g = {
 					-- Breadcrumbs
-					app.CreateDynamicHeader("isBreadcrumb", {
+					WindowCategory("Breadcrumbs", app.CreateDynamicHeader("isBreadcrumb", {
 						name = L.BREADCRUMBS,
 						icon = 134051
-					}),
+					})),
 
 					-- Dailies
-					app.CreateDynamicHeader("isDaily", {
+					WindowCategory("Dailies", app.CreateDynamicHeader("isDaily", {
 						name = DAILY,
 						icon = app.asset("Interface_Questd")
-					}),
+					})),
 
 					-- Weeklies
 					app.CreateDynamicHeader("isWeekly", {
@@ -235,15 +486,52 @@ if app.IsRetail then
 
 		},
 	});
-	for i = #dynamicHeader.g, 1, -1 do
-		local minBuild = dynamicHeader.g[i].minBuild;
-		if minBuild and app.GameBuildVersion < minBuild then
-			table.remove(dynamicHeader.g, i);
+	local dynamicGroups = dynamicHeader.g
+	local group
+	for i = #dynamicGroups, 1, -1 do
+		group = dynamicGroups[i]
+		if group then
+			-- what isn't in this version of the game, by its patch or (outside of Retail) for having nothing to list
+			local minBuild = group.minBuild;
+			if (minBuild and app.GameBuildVersion < minBuild)
+				or (not app.IsRetail and group.__type ~= "DynamicCategory"
+					and not HasContentForField(rawget(group, "dynamicID") or rawget(group, "dynamicValueID"))) then
+				table.remove(dynamicGroups, i);
+			end
 		end
 	end
-	local rootData = app.GetDatabaseRoot()
+	-- The windows which are a Dynamic Category but have no place of their own above (Classic, Forever) come after
+	-- the ones for patches, by name, while they are lazy
+	if app.CreateDynamicCategory then
+		local rows = {}
+		local function AddRow(suffix, definition)
+			if not PlacedWindows[suffix] and definition.IsDynamicCategory and definition.SupportsDynamicCategory
+				and not definition.DynamicCategoryHeader and not app.IsDynamicCategoryEnabled(suffix) then
+				PlacedWindows[suffix] = true
+				rows[#rows + 1] = CreateLazyWindowCategory(suffix, definition.SettingsName or suffix, app.asset("Interface_CreateDynamic"))
+			end
+		end
+		for suffix,definition in pairs(app.WindowDefinitions) do AddRow(suffix, definition) end
+		-- (and the ones which have been created already)
+		for suffix,window in pairs(app.Windows) do AddRow(suffix, window) end
+		table.sort(rows, function(a, b) return a.name < b.name end)
+		for _,row in ipairs(rows) do
+			local name, index = row.name:lower(), #dynamicGroups + 1
+			for i=3,#dynamicGroups do
+				group = dynamicGroups[i]
+				if group and (rawget(group, "g") or tostring(group.name or ""):lower() > name) then
+					index = i
+					break
+				end
+			end
+			table.insert(dynamicGroups, index, row)
+		end
+	end
+	local rootData = app:GetDatabaseRoot()
 	app.NestObject(rootData, dynamicHeader)
 	dynamicHeader.parent = rootData;
+	LazyHeader = dynamicHeader
+	PlaceWindowCategories(dynamicHeader, rootData)
 	app.AssignChildren(dynamicHeader);
 	end)
 end
@@ -282,7 +570,7 @@ if app.IsRetail then
 		-- Find the D&R category
 		local rootData = app.GetDatabaseRoot()
 		local drcat
-		local drheaderID = app.HeaderConstants.DUNGEONS_AND_RAIDS
+		local drheaderID = HeaderID("DUNGEONS_AND_RAIDS")
 		local rootg = rootData.g
 		for i=1,#rootg do
 			drcat = rootg[i]
@@ -293,7 +581,7 @@ if app.IsRetail then
 		end
 
 		-- TODO: maybe an option to trim headers from the search, i.e. the D&R group here
-		local dynamicHeader = app.CreateDynamicHeader(SearchInfo.field, SimpleHeaderGroup(app.HeaderConstants.CURRENT_SEASON, {
+		local dynamicHeader = app.CreateDynamicHeader(SearchInfo.field, SimpleHeaderGroup(HeaderID("CURRENT_SEASON"), {
 			dynamic_value = SearchInfo.value,
 			dynamic_withsubgroups = true,
 			dynamic_searchcriteria = SearchInfo.searchcriteria,

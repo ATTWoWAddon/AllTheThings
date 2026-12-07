@@ -87,16 +87,19 @@ local function AddSourceQuest(battlepet, questID)
 		tinsert(sourceQuests, questID);
 	end
 end
-local function BuildBattlePets(data)
+-- ('flat': every species right under the data, instead of under its pet family)
+local function BuildBattlePets(data, flat)
 	local g = data.g;
 	local petTypes = {};
-	local CreatePetType = GetPetTypeConstructor();
-	for _,petTypeID in ipairs(PetTypeOrder) do
-		local petType = CreatePetType(petTypeID, { g = {} });
-		petTypes[petTypeID] = petType;
-		petType.SortType = "name";
-		petType.parent = data;
-		tinsert(g, petType);
+	if not flat then
+		local CreatePetType = GetPetTypeConstructor();
+		for _,petTypeID in ipairs(PetTypeOrder) do
+			local petType = CreatePetType(petTypeID, { g = {} });
+			petTypes[petTypeID] = petType;
+			petType.SortType = "name";
+			petType.parent = data;
+			tinsert(g, petType);
+		end
 	end
 	for speciesID,sourceObjects in pairs(app.SearchForFieldContainer("speciesID")) do
 		local battlepet = app.CreateSpecies(tonumber(speciesID));
@@ -147,6 +150,20 @@ local function BuildBattlePets(data)
 	data.SortType = "name";
 end
 
+local function OnUpdateCategorized(data)
+	if #data.g < 1 then
+		BuildBattlePets(data);
+	end
+end
+local function OnUpdateFlat(data)
+	if #data.g < 1 then
+		BuildBattlePets(data, true);
+	end
+end
+
+-- Private Variables
+local Flat;
+
 -- Implementation
 app:CreateWindow("Battle Pets", {
 	SettingsName = AUCTION_CATEGORY_BATTLE_PETS,
@@ -154,6 +171,36 @@ app:CreateWindow("Battle Pets", {
 	AllowCompleteSound = true,
 	IsDynamicCategory = true,
 	Commands = { "attbattlepets", "attpets" },
+	Defaults = {
+		Flat = false,
+	},
+	-- (the same Flat option as the other collection windows have, see Mounts)
+	OnUpdateCategorized = OnUpdateCategorized,
+	OnUpdateFlat = OnUpdateFlat,
+	GetFlat = function(self)
+		return Flat;
+	end,
+	SetFlat = function(self, flat)
+		flat = flat and true or false;
+		if Flat ~= flat then
+			Flat = flat;
+			self.data.OnUpdate = flat and OnUpdateFlat or OnUpdateCategorized;
+			self.data.g = {};
+			self:Rebuild();
+			if self.IsDynamicCategory and self:IsShown() then
+				app:GetWindow("Prime"):Update();
+			end
+		end
+	end,
+	ToggleFlat = function(self)
+		self:SetFlat(not self:GetFlat());
+	end,
+	OnLoad = function(self, settings)
+		self:SetFlat(settings.Flat);
+	end,
+	OnSave = function(self, settings)
+		settings.Flat = Flat;
+	end,
 	OnInit = function(self, handlers)
 		self:SetData(app.CreateRawText(AUCTION_CATEGORY_BATTLE_PETS, {
 			icon = app.asset("Category_PetJournal"),
@@ -162,11 +209,7 @@ app:CreateWindow("Battle Pets", {
 			expanded = true,
 			back = 1,
 			g = {},
-			OnUpdate = function(data)
-				if #data.g < 1 then
-					BuildBattlePets(data);
-				end
-			end,
+			OnUpdate = OnUpdateCategorized,
 		}));
 	end,
 });

@@ -32,9 +32,32 @@ local RELOAD_NEEDED = L.WINDOWS_RELOAD_NEEDED;
 
 -- Layout (scroll content coordinates)
 local ROW_HEIGHT, HEADER_HEIGHT, SECTION_GAP = 22, 21, 8;
-local BUTTON_WIDTH, PROGRESS_X, PROGRESS_WIDTH, COMMAND_X, COMMAND_WIDTH = 200, 210, 160, 380, 130;
+local BUTTON_WIDTH, PROGRESS_X, PROGRESS_WIDTH, COMMAND_X, COMMAND_WIDTH = 200, 210, 160, 380, 112;
 local BUTTON_TEXT_PADDING = 8;	-- keeps longer (localized) names inside the button
-local FLAT_X, DYNAMIC_X = 530, 594;	-- column centers
+-- (the scroll area ends a little right of the Main List column: nothing may go further right than that one)
+local FLAT_X, DYNAMIC_X = 535, 594;	-- column centers
+local LAYOUT_WIDTH = 80;
+
+-- The layouts a window can be given (see Modules/DynamicCategories), by the value they are saved as.
+-- (the new strings are read with a fallback until every version's localization has been rebuilt with them)
+local function Text(key, fallback)
+	return rawget(L, key) or fallback;
+end
+local LAYOUT_LABEL = Text("WINDOWS_LAYOUT_LABEL", "Layout");
+local LayoutNames = {
+	default = DEFAULT or "Default",
+	simple = L.DYNAMIC_CATEGORY_SIMPLE,
+	nested = L.DYNAMIC_CATEGORY_NESTED,
+	categorized = Text("WINDOWS_LAYOUT_CATEGORIZED", "Categorized"),
+	flat = FLAT_LABEL,
+};
+local LayoutTooltips = {
+	default = Text("WINDOWS_LAYOUT_DEFAULT_TOOLTIP", "Follows the Dynamic Categories style in the Interface settings."),
+	simple = L.DYNAMIC_CATEGORY_SIMPLE_TOOLTIP,
+	nested = L.DYNAMIC_CATEGORY_NESTED_TOOLTIP,
+	categorized = Text("WINDOWS_LAYOUT_CATEGORIZED_TOOLTIP", "One row for each Thing, grouped into categories."),
+	flat = FLAT_TOOLTIP,
+};
 
 -- Window Button Helpers
 local function OnClickForWindowButton(self)
@@ -157,20 +180,51 @@ local function CreateRowCheckBox(onClick, tooltip)
 	cb:SetATTTooltip(tooltip);
 	return cb;
 end
-local function OnClickFlat(self)
+-- The Layout button: shows the layout the window has been given, and each click gives it the next one it can have
+-- (right click: the one before)
+local function UpdateLayoutButton(self)
 	local window = self.Window;
-	if not window then return; end
-	local flat = self:GetChecked() and true or false;
-	if window.GetFlat and window:GetFlat() ~= flat then
-		window:SetFlat(flat);
-		-- Flat is saved with the window on logout; record it now too so it isn't lost on a crash
-		if window.Settings and window.OnSave then window:OnSave(window.Settings); end
+	self:SetText(LayoutNames[window and app.GetWindowLayoutChoice(window) or "default"] or "");
+end
+local function OnClickLayout(self, mouseButton)
+	local window = self.Window;
+	local options = window and app.GetWindowLayoutOptions(window);
+	if not options then return; end
+	local current, index = app.GetWindowLayoutChoice(window), 1;
+	for i=1,#options do
+		if options[i] == current then
+			index = i;
+			break;
+		end
+	end
+	index = index + (mouseButton == "RightButton" and -1 or 1);
+	if index > #options then index = 1; elseif index < 1 then index = #options; end
+	app.SetWindowLayout(window, options[index]);
+	UpdateLayoutButton(self);
+end
+local function OnTooltipForLayoutButton(self, tooltipInfo)
+	local window = self.Window;
+	local options = window and app.GetWindowLayoutOptions(window);
+	if not options then return; end
+	local current = app.GetWindowLayoutChoice(window);
+	tooltipInfo[#tooltipInfo+1] = { left = LAYOUT_LABEL }
+	for i=1,#options do
+		local option = options[i];
+		tooltipInfo[#tooltipInfo+1] = {
+			left = (option == current and "|cff00ff00" or "|cffffffff") .. LayoutNames[option] .. "|r: " .. LayoutTooltips[option],
+			wrap = true,
+		}
 	end
 end
 local function OnClickDynamic(self)
 	local window = self.Window;
 	if not window then return; end
 	app.SetDynamicCategoryEnabled(window.Suffix, self:GetChecked() and true or false);
+	-- The Main list follows right away where it can, and then no reload is needed
+	if app.ApplyDynamicCategoryState then
+		app.ApplyDynamicCategoryState(window.Suffix);
+		LoadedDynamicState[window.Suffix] = app.IsDynamicCategoryEnabled(window.Suffix);
+	end
 	UpdateReloadBar();
 end
 
@@ -208,7 +262,20 @@ local function GetRow(index)
 	command:SetWordWrap(false);
 	row.Command = command;
 
-	row.Flat = CreateRowCheckBox(OnClickFlat, FLAT_TOOLTIP);
+	local layout = CreateFrame("Button", nil, content, "UIPanelButtonTemplate");
+	layout:RegisterForClicks("AnyUp");
+	layout:SetScript("OnClick", OnClickLayout);
+	layout.OnTooltip = OnTooltipForLayoutButton;
+	layout:SetATTTooltip();
+	layout:SetSize(LAYOUT_WIDTH, ROW_HEIGHT - 2);
+	local layoutLabel = layout:GetFontString();
+	if layoutLabel then
+		layoutLabel:ClearAllPoints();
+		layoutLabel:SetPoint("LEFT", layout, "LEFT", 4, 0);
+		layoutLabel:SetPoint("RIGHT", layout, "RIGHT", -4, 0);
+		layoutLabel:SetWordWrap(false);
+	end
+	row.Flat = layout;
 	row.Dynamic = CreateRowCheckBox(OnClickDynamic, DYNAMIC_TOOLTIP);
 	Rows[index] = row;
 	return row;
@@ -228,7 +295,7 @@ local function GetHeader(index)
 	header.Title:SetJustifyH("LEFT");
 	header.FlatLabel = content:CreateFontString(nil, "ARTWORK", "GameFontNormalSmall");
 	header.DynamicLabel = content:CreateFontString(nil, "ARTWORK", "GameFontNormalSmall");
-	header.FlatLabel:SetText(FLAT_LABEL);
+	header.FlatLabel:SetText(LAYOUT_LABEL);
 	header.DynamicLabel:SetText(DYNAMIC_LABEL);
 	header.Line = content:CreateTexture(nil, "ARTWORK");
 	header.Line:SetColorTexture(1, 1, 1, 0.2);
@@ -287,7 +354,7 @@ local function RefreshWindowManager()
 			-- Section header, with column labels when any window in it has a toggle
 			local anyFlat, anyDynamic;
 			for _,window in ipairs(list) do
-				if window.SetFlat then anyFlat = true; end
+				if app.GetWindowLayoutOptions(window) then anyFlat = true; end
 				if window.SupportsDynamicCategory then anyDynamic = true; end
 			end
 			headerIndex = headerIndex + 1;
@@ -335,10 +402,10 @@ local function RefreshWindowManager()
 
 				local flat = row.Flat;
 				flat.Window = window;
-				if window.SetFlat and window.GetFlat then
+				if app.GetWindowLayoutOptions(window) then
 					flat:ClearAllPoints();
-					flat:SetPoint("TOPLEFT", content, "TOPLEFT", FLAT_X - 11, y + 1);
-					flat:SetChecked(window:GetFlat() and true or false);
+					flat:SetPoint("TOPLEFT", content, "TOPLEFT", FLAT_X - LAYOUT_WIDTH / 2, y);
+					UpdateLayoutButton(flat);
 					flat:Show();
 				else
 					flat:Hide();
@@ -369,6 +436,12 @@ child.OnRefresh = function(self)
 	if self:IsVisible() then RefreshWindowManager(); end
 end
 child:HookScript("OnShow", RefreshWindowManager);
+-- A Dynamic Category which is activated in the Main list itself (by clicking it) shows here right away
+app.AddEventHandler("OnDynamicCategoryActivated", function(suffix)
+	LoadedDynamicState[suffix] = app.IsDynamicCategoryEnabled(suffix);
+	UpdateReloadBar();
+	if child:IsVisible() then RefreshWindowManager(); end
+end);
 
 -- Let the settings search find the windows
 settings.AddOptionProvider(function(add)

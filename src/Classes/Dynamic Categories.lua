@@ -1,17 +1,193 @@
 do
 local ipairs, app = ipairs, select(2, ...);
+-- Gives the category these totals, and the groups it is inside of what that changes for them
+-- (only one which counts for those: the recipes of a profession, not the ones at the top level)
+local function SetTotals(o, progress, total)
+	progress, total = progress or 0, total or 0;
+	local progressChange, totalChange = progress - (o.progress or 0), total - (o.total or 0);
+	o.progress = progress;
+	o.total = total;
+	if progressChange ~= 0 or totalChange ~= 0 then
+		local parent = rawget(o, "parent");
+		if parent and parent.total and parent.costTotal and not o.sourceIgnored then
+			app.AdjustParentProgress(o, progressChange, totalChange, 0, 0);
+		end
+	end
+end
+-- Makes a lazy Dynamic Category a proper one, for good (until it is turned off in Settings > Features > Windows)
+-- One which was listed with the other lazy ones moves to the top level of the list
+local function ActivateDynamicCategory(o)
+	o.lazy = nil;
+	o.back = nil;
+	app.SetDynamicCategoryEnabled(o.suffix, true);
+	-- (from here on its window says what it is called)
+	if not o.ownName then
+		o.name = nil;
+		o.icon = nil;
+	end
+	if o.activateToRoot then
+		o.activateToRoot = nil;
+		local parent, root = rawget(o, "parent"), app:GetDatabaseRoot();
+		local g = parent and parent.g;
+		if g and root and root.g and parent ~= root then
+			for i=#g,1,-1 do
+				if g[i] == o then
+					tremove(g, i);
+					break;
+				end
+			end
+			-- (where it goes back to when it is turned off)
+			o.lazyParent = parent;
+			o.parent = root;
+			o.SortPriority = 100;
+			-- It goes where it would be after a reload: behind the regular categories, among the other Dynamic Categories
+			-- by name, and ahead of what sorts after those (Total Deaths)
+			local rootg, name = root.g, tostring(o.name or ""):lower();
+			local index, other, priority = #rootg + 1, nil, nil;
+			for i=1,#rootg do
+				other = rootg[i];
+				priority = other.SortPriority or 0;
+				if priority > 100 or (priority == 100 and tostring(other.name or ""):lower() > name) then
+					index = i;
+					break;
+				end
+			end
+			tinsert(rootg, index, o);
+			local window = app.GetRelativeValue(root, "window");
+			if window then app.CallbackHandlers.Callback(window.Update, window); end
+		end
+	end
+end
+-- Makes a proper Dynamic Category a lazy one again. One at the top level of the list moves back to the other lazy ones
+local function DeactivateDynamicCategory(o)
+	if o.lazy then return; end
+	o.lazy = true;
+	o.back = 0.3;
+	o.expanded = false;
+	o.__clonedG = nil;
+	o.__lastTLUG = nil;
+	o.__rebuildQueued = nil;
+	-- (what it counted for is gone with it)
+	SetTotals(o, 0, 0);
+	o.visible = true;
+	app.SetDynamicCategoryEnabled(o.suffix, false);
+	local root = app:GetDatabaseRoot();
+	if root and rawget(o, "parent") == root then
+		local header = o.lazyParent or (app.GetLazyDynamicCategoryHeader and app.GetLazyDynamicCategoryHeader());
+		local g = header and header.g;
+		if g then
+			local rootg = root.g;
+			for i=#rootg,1,-1 do
+				if rootg[i] == o then
+					tremove(rootg, i);
+					break;
+				end
+			end
+			o.parent = header;
+			o.SortPriority = nil;
+			o.activateToRoot = true;
+			-- back to where it was among them: in the order they were made in, or by name where they have none
+			local order, name = o.lazyOrder, tostring(o.name or ""):lower();
+			local index, other = #g + 1, nil;
+			for i=1,#g do
+				other = g[i];
+				if order and other.lazyOrder then
+					if other.lazyOrder > order then
+						index = i;
+						break;
+					end
+				elseif not order and tostring(other.name or ""):lower() > name then
+					index = i;
+					break;
+				end
+			end
+			tinsert(g, index, o);
+		end
+	end
+	local window = root and app.GetRelativeValue(root, "window");
+	if window then app.CallbackHandlers.Callback(window.Update, window); end
+end
+-- Builds the window of a Dynamic Category which is collapsed, and takes its totals
+local function LoadDynamicCategory(o)
+	local window = o.dynamicWindow;
+	if not window or not window.data then return window; end
+	-- (one which is open is up to date already)
+	if not window:IsShown() then window:ForceRebuild(); end
+	SetTotals(o, window.data.progress, window.data.total);
+	o.visible = app.GroupVisibilityFilter(window.data);
+	return window;
+end
+-- The Dynamic Categories there are of each window (the recipes of a profession: one for each place it is listed)
+local Categories = {};
+-- Makes the Dynamic Categories of the window what its setting says now (Settings > Features > Windows)
+app.ApplyDynamicCategoryState = function(suffix)
+	local categories = Categories[suffix];
+	if not categories then return; end
+	local activated = app.IsDynamicCategoryEnabled(suffix);
+	local o
+	for i=1,#categories do
+		o = categories[i];
+		if activated then
+			if o.lazy then
+				ActivateDynamicCategory(o);
+				if not rawget(o, "__clonedG") then LoadDynamicCategory(o); end
+			end
+		else
+			DeactivateDynamicCategory(o);
+		end
+	end
+	local root = app:GetDatabaseRoot();
+	local window = root and app.GetRelativeValue(root, "window");
+	if window then app.CallbackHandlers.Callback(window.Update, window); end
+end
+-- For when the window of the Dynamic Categories lists its content in another way now: the activated ones take its
+-- totals anew, and show its new content the next time they are expanded
+app.RefreshDynamicCategories = function(suffix)
+	local categories = Categories[suffix];
+	if not categories then return; end
+	local o, any, expanded
+	for i=1,#categories do
+		o = categories[i];
+		if not o.lazy then
+			o.__clonedG = nil;
+			o.__lastTLUG = nil;
+			LoadDynamicCategory(o);
+			any = true;
+			if o.expanded then expanded = true; end
+		end
+	end
+	if not any then return; end
+	local root = app:GetDatabaseRoot();
+	local window = root and app.GetRelativeValue(root, "window");
+	-- One which is expanded lists copies of what its window does, and new copies have yet to be Updated: that takes
+	-- a full Update of the list, as it does when the window refreshes by itself (see dynamicWindow below)
+	if window then app.CallbackHandlers.Callback(window.Update, window, expanded); end
+end
 local onClickForDynamicCategory = function(row, button)
-	local window = row.ref.dynamicWindow;
+	local o = row.ref;
+	local activated = o.lazy;
+	if activated then
+		ActivateDynamicCategory(o);
+		-- (the Windows page of the Settings shows whether it is)
+		app.HandleEvent("OnDynamicCategoryActivated", o.suffix);
+	end
+	local window = o.dynamicWindow;
 	if window then
 		if button == "RightButton" then
 			window:Toggle();
 			return true;
-		elseif not row.ref.g or #row.ref.g < 1 then
+		elseif not o.g or #o.g < 1 then
 			if not window:IsShown() then
 				window:ForceRebuild();
-				row.ref.progress = window.data.progress;
-				row.ref.total = window.data.total;
-				row.ref.visible = app.GroupVisibilityFilter(window.data);
+				if activated then
+					SetTotals(o, window.data.progress, window.data.total);
+				else
+					o.progress = window.data.progress;
+					o.total = window.data.total;
+				end
+				o.visible = app.GroupVisibilityFilter(window.data);
+			elseif activated and window.data then
+				SetTotals(o, window.data.progress, window.data.total);
 			end
 		end
 	end
@@ -36,7 +212,18 @@ local function RebuildDynamicCategoryWindow(o, window)
 	local w = app.GetRelativeValue(o, "window");
 	if w then app.CallbackHandlers.DelayedCallback(w.Update, 0.1, w); end
 end
+-- A 'lazy' Dynamic Category is one which hasn't been activated: it doesn't create or build its window,
+-- and only says that clicking it activates it (see ActivateDynamicCategory)
+local function IsUnloaded(o)
+	return o.lazy;
+end
 local onUpdateForDynamicCategory = function(o)
+	if IsUnloaded(o) then
+		o.progress = 0;
+		o.total = 0;
+		o.visible = true;
+		return true;
+	end
 	local window = o.dynamicWindow;
 	o.progress = nil;
 	o.total = nil;
@@ -94,6 +281,12 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 		return t.dynamicWindow.data or app.EmptyTable;
 	end,
 	IgnoreBuildRequests = app.ReturnTrue,
+	-- Until a lazy one is clicked, say that clicking it is what fills it
+	title = function(t)
+		if IsUnloaded(t) then
+			return app.L.CLICK_TO_CREATE_FORMAT:format((t.name or UNKNOWN) .. " " .. app.L.DYNAMIC_CATEGORY_LABEL);
+		end
+	end,
 	name = function(t)
 		return t.dynamicWindowData.text or ("Dynamic Category: " .. t.suffix);
 	end,
@@ -101,9 +294,13 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 		return t.dynamicWindowData.icon or 134064;
 	end,
 	description = function(t)
+		-- (looking at a lazy one doesn't create its window)
+		if IsUnloaded(t) then return; end
 		return t.dynamicWindowData.description;
 	end,
 	g = function(t)
+		-- (nor does expanding everything)
+		if IsUnloaded(t) then return; end
 		if t.expanded then
 			local g = t.dynamicWindowData.g;
 			if g and t.__lastTLUG ~= t.dynamicWindowData.TLUG then
@@ -114,6 +311,15 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 						o.parent = t;
 					end
 					t.__clonedG = newG;
+					-- These copies have yet to be Updated, without which nothing of them shows. An Update of the
+					-- list which is asking for them is about to do that; anything else (the rows being drawn after
+					-- the category was expanded, or its window lists something else now) is not
+					if app.UpdateGroups and not app.IsUpdatePausable() then
+						local progress, total, cost, upgrade = t.progress, t.total, rawget(t, "costTotal"), rawget(t, "upgradeTotal");
+						t.progress, t.total, t.costTotal, t.upgradeTotal = 0, 0, 0, 0;
+						app.UpdateGroups(t, newG);
+						t.progress, t.total, t.costTotal, t.upgradeTotal = progress, total, cost, upgrade;
+					end
 				end
 				return newG;
 			end
@@ -127,4 +333,16 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 		return onUpdateForDynamicCategory;
 	end,
 });
+-- (keeps track of them by window, see ApplyDynamicCategoryState)
+local CreateDynamicCategory = app.CreateDynamicCategory;
+app.CreateDynamicCategory = function(suffix, t)
+	local o = CreateDynamicCategory(suffix, t);
+	local categories = Categories[suffix];
+	if not categories then
+		categories = {};
+		Categories[suffix] = categories;
+	end
+	categories[#categories + 1] = o;
+	return o;
+end
 end

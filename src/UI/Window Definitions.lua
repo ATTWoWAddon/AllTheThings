@@ -3242,15 +3242,28 @@ local function GetSavedWindowSettings(suffix, create)
 	end
 	return windowSettings;
 end
+-- Whether the window's Dynamic Category is activated: a category of the Main list which is built and kept up to date.
+-- One which isn't activated is a 'lazy' row, which does nothing until it is clicked; that click activates it.
+-- Where these lists are small (Classic, Forever) the windows made to be one ('IsDynamicCategory') are activated unless
+-- turned off. Everything else starts out lazy: all of them in Retail, and other windows which are offered as one.
+local function IsDynamicCategoryActivatedByDefault(suffix)
+	if not (app.IsClassic or app.IsForever) then return false; end
+	-- (a window which has been created is no longer among the definitions, and has the fields of its own)
+	local definition = app.WindowDefinitions[suffix] or app.Windows[suffix];
+	return definition and definition.IsDynamicCategory and true or false;
+end
 local function IsDynamicCategoryEnabled(suffix)
 	local windowSettings = GetSavedWindowSettings(suffix);
-	return not (windowSettings and windowSettings.DynamicCategory == false);
+	local value = windowSettings and windowSettings.DynamicCategory;
+	if value == nil then return IsDynamicCategoryActivatedByDefault(suffix); end
+	return value and true or false;
 end
 app.IsDynamicCategoryEnabled = IsDynamicCategoryEnabled;
 app.SetDynamicCategoryEnabled = function(suffix, enabled)
 	-- only store the non-default value (note: 'x and false or nil' would always give nil)
 	local value;
-	if not enabled then value = false; end
+	enabled = enabled and true or false;
+	if enabled ~= IsDynamicCategoryActivatedByDefault(suffix) then value = enabled; end
 	local windowSettings = GetSavedWindowSettings(suffix, true);
 	if windowSettings then
 		windowSettings.DynamicCategory = value;
@@ -3259,6 +3272,24 @@ app.SetDynamicCategoryEnabled = function(suffix, enabled)
 	local window = app.Windows[suffix];
 	if window and window.Settings and window.Settings ~= windowSettings then
 		window.Settings.DynamicCategory = value;
+	end
+end
+-- How the window lists its content, where the user chose that for this window (Settings > Features > Windows):
+-- "simple", "nested", "categorized" or "flat". Without one it follows the 'Dynamic:Style' setting.
+-- (what each means and which windows have which: see Modules/DynamicCategories)
+app.GetWindowLayout = function(suffix)
+	local windowSettings = GetSavedWindowSettings(suffix);
+	return windowSettings and windowSettings.Layout or nil;
+end
+app.SaveWindowLayout = function(suffix, layout)
+	local windowSettings = GetSavedWindowSettings(suffix, true);
+	if windowSettings then
+		windowSettings.Layout = layout;
+	end
+	-- keep the window's own Settings table in step, in case it isn't the saved one
+	local window = app.Windows[suffix];
+	if window and window.Settings and window.Settings ~= windowSettings then
+		window.Settings.Layout = layout;
 	end
 end
 function app:CreateWindow(suffix, definition)
@@ -3277,12 +3308,15 @@ function app:CreateWindow(suffix, definition)
 		definition.SupportsDynamicCategory = true;
 		if definition.DynamicCategoryHeader then
 			app.AddEventHandler("OnDataCached", function(categories)
-				if not IsDynamicCategoryEnabled(suffix) then return; end
+				-- (one which isn't activated is a lazy row in the same place)
+				local lazy = not IsDynamicCategoryEnabled(suffix) or nil;
 				local category = categories.Professions;
 				if category then
 					for i,group in ipairs(category.g) do
 						if group.requireSkill == definition.DynamicProfessionID then
 							local recipesList = app.CreateDynamicCategory(suffix);
+							recipesList.lazy = lazy;
+							recipesList.ownName = true;
 							recipesList.requireSkill = group.requireSkill;
 							recipesList.IgnoreBuildRequests = true;
 							recipesList.name = L.ALL_RECIPES;
@@ -3300,6 +3334,7 @@ function app:CreateWindow(suffix, definition)
 			end);
 		else
 			app.AddEventHandler("OnBuildDataCache", function(categories)
+				-- (one which isn't activated is a lazy row instead, see Modules/DynamicCategories)
 				if not IsDynamicCategoryEnabled(suffix) then return; end
 				categories["Dynamic" .. suffix] = app.CreateDynamicCategory(suffix, {
 					SortPriority = 100,
