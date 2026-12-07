@@ -3898,6 +3898,97 @@ api.BuildCategorizedAndFlatSearchFunctionsForClassTypes = function(self, key, fa
 	self.OnUpdateFlat = BuildFlatSearchFunctionForClassTypes(key, fallbackText, ...);
 end
 
+-- Field Search Function Templates
+-- The same two lists as above for the Things which have the field 'key', taken from the field cache instead of a
+-- search through the whole database for class types. One row for each ID, or for each value 'groupBy' returns for a
+-- source (the ranks of an Azerite Essence are Things of their own with the same ID)
+local function CollectSourcesForField(key, groupBy)
+	local sourcesByID = {};
+	local container = app.GetRawFieldContainer(key);
+	if not container then return sourcesByID; end
+	local source, id, list, things
+	for cacheID,sources in pairs(container) do
+		-- The Things themselves, where there are any among what is cached for the ID
+		things = nil;
+		for i=1,#sources do
+			source = sources[i];
+			if source.key == key then
+				if things then things[#things + 1] = source; else things = { source }; end
+			end
+		end
+		if not things then
+			-- (a copy: the lists of the cache aren't ours to sort)
+			things = {};
+			for i=1,#sources do things[i] = sources[i]; end
+		end
+		for i=1,#things do
+			source = things[i];
+			id = groupBy and groupBy(source) or cacheID;
+			if id ~= nil then
+				list = sourcesByID[id];
+				if list then list[#list + 1] = source; else sourcesByID[id] = { source }; end
+			end
+		end
+	end
+	return sourcesByID;
+end
+-- A copy of the most accessible of the sources, for the list
+local function CloneMostAccessibleSource(sources)
+	if #sources > 1 then app.Sort(sources, app.SortDefaults.Accessibility); end
+	local __o = sources[1];	-- This will be marked as the original source object for future popouts
+	local o = app.CloneClassInstance(__o);
+	o.sourceParent = __o.parent;
+	o.__o = __o;
+	return o;
+end
+local function AddFallbackRow(g, fallbackText)
+	if #g < 1 then
+		tinsert(g, app.CreateRawText(fallbackText or UNKNOWN, {
+			OnUpdate = app.AlwaysShowUpdate,
+			IgnorePopouts = true
+		}));
+	end
+end
+api.BuildCategorizedAndFlatSearchFunctionsForField = function(self, key, fallbackText, groupBy)
+	self.OnUpdateCategorized = function(data)
+		local g = data.g;
+		if #g < 1 then
+			-- If this object previously had categories, clear them out for reuse.
+			local categories = data.categories;
+			if categories then
+				for _,category in pairs(categories) do
+					wipe(category.g);
+				end
+			else
+				categories = {};
+				data.categories = categories;
+			end
+			for _,sources in pairs(CollectSourcesForField(key, groupBy)) do
+				AssignCategoryForResult(data, categories, CloneMostAccessibleSource(sources));
+			end
+			for _,category in pairs(categories) do
+				g[#g + 1] = category;
+				category.SortType = "name";
+				category.parent = data;
+			end
+			data.SortType = "name";
+			AddFallbackRow(g, fallbackText);
+			app.AssignChildren(data);
+		end
+	end
+	self.OnUpdateFlat = function(data)
+		local g = data.g;
+		if #g < 1 then
+			for _,sources in pairs(CollectSourcesForField(key, groupBy)) do
+				g[#g + 1] = CloneMostAccessibleSource(sources);
+			end
+			AddFallbackRow(g, fallbackText);
+			app.AssignChildren(data);
+			data.SortType = "name";
+		end
+	end
+end
+
 
 -- Dynamic Categories (Delayed)
 local DynamicCategoryHeaders = {

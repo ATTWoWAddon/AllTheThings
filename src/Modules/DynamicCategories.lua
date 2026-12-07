@@ -322,10 +322,10 @@ do
 			}))),
 
 			-- Artifacts
-			app.CreateDynamicHeader("artifactID", SimpleHeaderGroup(HeaderID("ARTIFACTS"), { minBuild = 70000 })),
+			WindowCategory("Artifacts", app.CreateDynamicHeader("artifactID", SimpleHeaderGroup(HeaderID("ARTIFACTS"), { minBuild = 70000 }))),
 
 			-- Azerite Essences
-			app.CreateDynamicHeader("azeriteessenceID", SimpleHeaderGroup(HeaderID("AZERITE_ESSENCES"), { minBuild = 80200 })),
+			WindowCategory("Azerite Essences", app.CreateDynamicHeader("azeriteessenceID", SimpleHeaderGroup(HeaderID("AZERITE_ESSENCES"), { minBuild = 80200 }))),
 
 			-- Battle Pets
 			WindowCategory("Battle Pets", app.CreateDynamicHeader("speciesID", {
@@ -334,24 +334,24 @@ do
 			})),
 
 			-- Buildings
-			app.CreateDynamicHeader("garrisonbuildingID", SimpleHeaderGroup(HeaderID("BUILDINGS"), { minBuild = 60000 })),
+			WindowCategory("Buildings", app.CreateDynamicHeader("garrisonbuildingID", SimpleHeaderGroup(HeaderID("BUILDINGS"), { minBuild = 60000 }))),
 
 			-- Campsites
-			app.CreateDynamicHeader("campsiteID", {
+			WindowCategory("Campsites", app.CreateDynamicHeader("campsiteID", {
 				minBuild = 110100,
 				name = WARBAND_SCENES,
 				icon = app.asset("Category_Campsites")
-			}),
+			})),
 
 			-- Character Unlocks
-			app.CreateDynamicHeader("characterUnlock", {
+			WindowCategory("Character Unlocks", app.CreateDynamicHeader("characterUnlock", {
 				minBuild = 60000,
 				name = L.CHARACTERUNLOCKS_CHECKBOX,
 				icon = app.asset("Category_ItemSets")
-			}),
+			})),
 
 			-- Conduits
-			app.CreateDynamicHeader("conduitID", SimpleHeaderGroup(HeaderID("CONDUITS"), {minBuild = 90000, suffix=EXPANSION_NAME8})),
+			WindowCategory("Conduits", app.CreateDynamicHeader("conduitID", SimpleHeaderGroup(HeaderID("CONDUITS"), {minBuild = 90000, suffix=EXPANSION_NAME8}))),
 
 			-- Currencies
 			app.CreateDynamicHeaderByValue("currencyID", {
@@ -361,11 +361,11 @@ do
 			}),
 
 			-- Decor
-			app.CreateDynamicHeader("decorID", {
+			WindowCategory("Decor", app.CreateDynamicHeader("decorID", {
 				minBuild = 110207,
 				name = CATALOG_SHOP_TYPE_DECOR,
 				icon = app.asset("Category_Housing")
-			}),
+			})),
 
 			-- Exploration
 			WindowCategory("Exploration", app.CreateDynamicHeader("explorationID", SimpleHeaderGroup(HeaderID("EXPLORATION"))), true),
@@ -378,11 +378,11 @@ do
 			})),
 
 			-- First Crafts
-			app.CreateDynamicHeader("firstcraftID", {
+			WindowCategory("First Crafts", app.CreateDynamicHeader("firstcraftID", {
 				minBuild = 100000,
 				name = rawget(L, "FIRST_CRAFTS_CHECKBOX"),	-- (only in the locales of the versions which have them)
 				icon = app.asset("Category_Professions")	-- TODO: Make a new icon
-			}),
+			})),
 
 			-- Flight Paths
 			WindowCategory("Flight Paths", app.CreateDynamicHeader("flightpathID", {
@@ -391,7 +391,7 @@ do
 			})),
 
 			-- Followers
-			app.CreateDynamicHeader("followerID", SimpleHeaderGroup(HeaderID("FOLLOWERS"), { minBuild = 60000 })),
+			WindowCategory("Followers", app.CreateDynamicHeader("followerID", SimpleHeaderGroup(HeaderID("FOLLOWERS"), { minBuild = 60000 }))),
 
 			-- Heirlooms
 			WindowCategory("Heirlooms", app.CreateDynamicHeader("heirloomID", SimpleHeaderGroup(HeaderID("HEIRLOOMS"), { minBuild = 30000 }))),
@@ -410,7 +410,7 @@ do
 			})),
 
 			-- Mount Mods
-			app.CreateDynamicHeader("mountmodID", SimpleHeaderGroup(HeaderID("MOUNT_MODS"), { minBuild = 100000 })),
+			WindowCategory("Mount Mods", app.CreateDynamicHeader("mountmodID", SimpleHeaderGroup(HeaderID("MOUNT_MODS"), { minBuild = 100000 }))),
 
 			-- Pet Battles
 			WindowCategory("Pet Battles", app.CreateDynamicHeader("pb", SimpleHeaderGroup(HeaderID("PET_BATTLES"), {dynamic_withsubgroups = true, minBuild = 50004}))),
@@ -424,14 +424,14 @@ do
 			}),
 
 			-- Profession Nodes
-			app.CreateDynamicHeader("professionnodeID", {
+			WindowCategory("Profession Nodes", app.CreateDynamicHeader("professionnodeID", {
 				minBuild = 100000,
 				name = L.PROFESSION_NODES_CHECKBOX,
 				icon = app.asset("Category_Professions")	-- TODO: Make a new icon
-			}),
+			})),
 
 			-- Runeforge Powers
-			app.CreateDynamicHeader("runeforgepowerID", SimpleHeaderGroup(HeaderID("LEGENDARIES"), {minBuild = 90000, suffix=EXPANSION_NAME8})),
+			WindowCategory("Runeforge Powers", app.CreateDynamicHeader("runeforgepowerID", SimpleHeaderGroup(HeaderID("LEGENDARIES"), {minBuild = 90000, suffix=EXPANSION_NAME8}))),
 
 			-- Titles
 			WindowCategory("Titles", app.CreateDynamicHeader("titleID", {
@@ -463,10 +463,10 @@ do
 					})),
 
 					-- Weeklies
-					app.CreateDynamicHeader("isWeekly", {
+					WindowCategory("Weeklies", app.CreateDynamicHeader("isWeekly", {
 						name = CALENDAR_REPEAT_WEEKLY,
 						icon = app.asset("Interface_Questw")
-					}),
+					})),
 
 					-- HQTs
 					app.CreateDynamicHeader("isHQT", {
