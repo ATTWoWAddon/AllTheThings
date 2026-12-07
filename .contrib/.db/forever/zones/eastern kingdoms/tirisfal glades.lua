@@ -1989,7 +1989,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				sourceQuest = 96896,	-- A Righteous Cause
 				qg = 259190,	-- Ephram Barbaro <Stable Master>
 				coord = { 20.2, 46.4, MAP.TIRISFAL_GLADES },
-				races = { ORC, UNDEAD },
+				races = HORDE_ONLY,
 				lvl = 10,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
