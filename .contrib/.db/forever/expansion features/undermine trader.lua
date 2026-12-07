@@ -131,8 +131,8 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 							hqt(83971, name(HEADERS.NPC, 10506)),	-- Kirtonos the Herald
 							hqt(83972, name(HEADERS.NPC, 10503)),	-- Jandice Barov
 							hqt(83973, name(HEADERS.NPC, 11622)),	-- Rattlegore
-							hqt(83974),	-- Vectus or Marduk Blackpool (TODO: which one)
-							hqt(83975),	-- Vectus or Marduk Blackpool (TODO: which one)
+							hqt(83974, name(HEADERS.NPC, 10433)),	-- Marduk Blackpool
+							hqt(83975, name(HEADERS.NPC, 10432)),	-- Vectus
 							hqt(83976, name(HEADERS.NPC, 10508)),	-- Ras Frostwhisper
 							hqt(83977, name(HEADERS.NPC, 10505)),	-- Instructor Malicia
 							hqt(83978, name(HEADERS.NPC, 11261)),	-- Doctor Theolen Krastinov <The Butcher>
