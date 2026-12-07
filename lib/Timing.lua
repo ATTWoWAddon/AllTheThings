@@ -15,8 +15,11 @@ local appName, app = ...;
 
 local debugprofilestop, debugstack, GetTime, pairs, table_sort, math_min, collectgarbage
 	= debugprofilestop, debugstack, GetTime, pairs, table.sort, math.min, collectgarbage
+local GetBuildInfo, tostring = GetBuildInfo, tostring
 
 local Stats, Counts, StartedAt, StoppedAt = {}, {}, nil, nil
+-- What the last Report showed, to tell when a later one has nothing new
+local ReportedStartedAt, ReportedRuns
 local Timing = { Enabled = false }
 app.Timing = Timing
 
@@ -155,7 +158,19 @@ Timing.Report = function(rows, sortBy)
 	else
 		table_sort(list, function(a, b) return a.total > b.total end)
 	end
-	local seconds = (StoppedAt or GetTime()) - StartedAt
+	local now = GetTime()
+	local seconds = (StoppedAt or now) - StartedAt
+	local runs = 0
+	for i=1,#list do runs = runs + list[i].count end
+	-- Says which version and game client the numbers are from, so that reports can be compared
+	local version, build = GetBuildInfo()
+	app.print(("Timing: ATT %s | WoW %s (%s)"):format(tostring(app.Version), tostring(version), tostring(build)))
+	if StoppedAt then
+		app.print(("This recording was stopped %.0f s ago: nothing was recorded since. '/run AllTheThings.Timing.Start()' starts a new one."):format(now - StoppedAt))
+	elseif ReportedStartedAt == StartedAt and ReportedRuns == runs then
+		app.print("Nothing new was recorded since the last report.")
+	end
+	ReportedStartedAt, ReportedRuns = StartedAt, runs
 	app.print(("Timing over %.0f s (total ms | runs | average ms | longest ms | kB allocated):"):format(seconds))
 	for i=1,math_min(#list, rows or 15) do
 		local stat = list[i]
