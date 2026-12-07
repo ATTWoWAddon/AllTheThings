@@ -413,6 +413,8 @@ local TooltipSettingsBase = {
 		["CompletedBy"] = true,
 		["KnownBy"] = true,
 		["Show:CharacterRegion"] = app.IsForever,
+		-- Forever hides saved realm suffixes by default, independently of region and ruleset labels.
+		["ShowRealmNames"] = not app.IsForever,
 		["GroupByRealm"] = false,
 		["GroupByFaction"] = false,
 		["UsefulFor"] = true,
