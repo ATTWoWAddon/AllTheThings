@@ -79,11 +79,12 @@ local function GetOwnedAndLimit(speciesID)
 	local owned = CollectedSpeciesHelper[speciesID]
 	return owned, MaxCopyExceptions[speciesID] or SpeciesLimitHelper[speciesID] or 1
 end
--- Returns the owned count and limit only when max copies are tracked and the species allows more than one copy
+-- Returns the owned count and limit only when max copies are tracked and the species allows more than one copy,
+-- or more copies are owned than the limit allows (a lowered limit or an old character can leave e.g. 3/1)
 local function GetCopyProgress(speciesID)
 	if not speciesID or not IsTrackingMaxCopies() then return end
 	local owned, limit = GetOwnedAndLimit(speciesID)
-	if limit > 1 then
+	if limit > 1 or owned > limit then
 		return owned, limit
 	end
 end
