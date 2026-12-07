@@ -15,6 +15,7 @@ instanceroot(2970, {	-- The Drowned City
 			i(287002, {	-- Risen Sentry's Links
 				cr = 258792,	-- Risen Sentry
 			}),
+			i(287004),	-- Touch of the Depths
 			i(287006),	-- Resurged Axe
 		}),
 		n(QUESTS, {
