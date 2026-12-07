@@ -845,7 +845,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				groups = {
 					objective(1, {	-- 0/25 Terrordale Spirit slain
 						provider = { "n", 14564 },	-- Terrordale Spirit
-						coord = { 16.4, 31.8, MAP.EASTERN_PLAGUELANDS },
+						coord = { 13.1, 24.9, MAP.EASTERN_PLAGUELANDS },
 					}),
 				},
 			}),
@@ -1340,7 +1340,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				groups = {
 					objective(1, {	-- 0/1 Nathanos Blightcaller slain
 						provider = { "n", 11878 },	-- Nathanos Blightcaller <Champion of the Banshee Queen>
-						coord = { 26.6, 74.8, MAP.EASTERN_PLAGUELANDS },
+						coord = { 22.3, 63.6, MAP.EASTERN_PLAGUELANDS },
 					}),
 					i(16996),	-- Gorewood Bow
 					i(16997),	-- Stormrager

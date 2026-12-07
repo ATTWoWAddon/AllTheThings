@@ -366,7 +366,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(createHeader({
 						coord = { 54.4, 31.8, MAP.BLASTED_LANDS },
 					}),
 					objective(2, {	-- Flame of the Plaguelands
-						coord = { 57.6, 73.2, MAP.EASTERN_PLAGUELANDS },
+						coord = { 50.2, 62.1, MAP.EASTERN_PLAGUELANDS },
 					}),
 					objective(3, {	-- Flame of the Hinterlands
 						coord = { 62.2, 53.5, MAP.THE_HINTERLANDS },

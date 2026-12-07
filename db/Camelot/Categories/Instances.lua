@@ -23,7 +23,7 @@ s(223286,226788,{b=1,c={11},f=5,loc=43}),
 s(223280,226782,{b=1,c={11},f=5,loc=43}),
 s(223273,226775,{b=1,c={11},f=5,loc=43})}}),
 q(84179,{awp=16001,c={11},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16718,1},{"i",16719,1},{"i",16715,1}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16718,1},{"i",16719,1},{"i",16715,1}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
 i(227359,{b=1,g={
 s(223292,226794,{b=1,c={11},f=5,loc=47}),
 s(223289,226791,{b=1,c={11},f=5,loc=46}),
@@ -41,7 +41,7 @@ s(223279,226781,{b=1,c={11},f=5,loc=47}),
 s(223285,226787,{b=1,c={11},f=5,loc=46}),
 s(223283,226785,{b=1,c={11},f=5,loc=41})}})}}),
 q(84187,{awp=16001,c={11},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16718,1},{"i",16719,1},{"i",16715,1}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16718,1},{"i",16719,1},{"i",16715,1}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
 i(227359,{b=1,g={
 s(223292,226794,{b=1,c={11},f=5,loc=47}),
 s(223289,226791,{b=1,c={11},f=5,loc=46}),
@@ -126,13 +126,13 @@ q(84156,{awp=16001,c={3},coords={
 qo(1,{crs={11735,11736,11737,11738,11739},providers={{"i",22381}}}),
 s(223368,226885,{b=1,c={3},f=6,loc=43})}}),
 q(84180,{awp=16001,c={3},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16679,1},{"i",16678,1},{"i",16675,1}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16679,1},{"i",16678,1},{"i",16675,1}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
 i(227366,{b=1,g={
 s(223364,226881,{b=1,c={3},f=6,loc=47,spellID=27206}),
 s(223365,226882,{b=1,c={3},f=6,loc=46}),
 s(223367,226884,{b=1,c={3},f=6,loc=41})}})}}),
 q(84188,{awp=16001,c={3},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16679,1},{"i",16678,1},{"i",16675,1}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16679,1},{"i",16678,1},{"i",16675,1}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
 i(227366,{b=1,g={
 s(223364,226881,{b=1,c={3},f=6,loc=47,spellID=27206}),
 s(223365,226882,{b=1,c={3},f=6,loc=46}),
@@ -169,12 +169,12 @@ q(84157,{awp=16001,c={8},coords={
 qo(1,{crs={11735,11736,11737,11738,11739},providers={{"i",22381}}}),
 s(223412,226929,{b=1,c={8},f=4,loc=43})}}),
 q(84181,{awp=16001,c={8},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16689,1},{"i",16687,1},{"i",16682,1}},lvl=58,maps={317,476},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16689,1},{"i",16687,1},{"i",16682,1}},lvl=58,maps={317,476},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
 s(223414,226931,{b=1,c={8},f=4,loc=47}),
 s(223416,226933,{b=1,c={8},f=4,loc=46}),
 s(223419,226936,{b=1,c={8},f=4,loc=41})}}),
 q(84189,{awp=16001,c={8},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16689,1},{"i",16687,1},{"i",16682,1}},lvl=58,maps={317,476},qgs={16016},qis={21986},r=1,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16689,1},{"i",16687,1},{"i",16682,1}},lvl=58,maps={317,476},qgs={16016},qis={21986},r=1,sourceQuests={9015},g={
 s(223414,226931,{b=1,c={8},f=4,loc=47}),
 s(223416,226933,{b=1,c={8},f=4,loc=46}),
 s(223419,226936,{b=1,c={8},f=4,loc=41})}}),
@@ -211,7 +211,7 @@ s(223468,226985,{b=1,c={2},f=7,loc=43}),
 s(223460,226977,{b=1,c={2},f=7,loc=43}),
 s(223453,226970,{b=1,c={2},f=7,loc=43})}}),
 q(84182,{awp=16001,c={2},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16729,1},{"i",16728,1},{"i",16725,1}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16729,1},{"i",16728,1},{"i",16725,1}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
 i(227368,{b=1,g={
 s(223466,226983,{b=1,c={2},f=7,loc=47}),
 s(223463,226980,{b=1,c={2},f=7,loc=46}),
@@ -303,7 +303,7 @@ qo(1,{crs={11735,11736,11737,11738,11739},providers={{"i",22381}}}),
 s(223436,226953,{b=1,c={5},f=4,loc=43}),
 s(223432,226949,{b=1,c={5},f=4,loc=43})}}),
 q(84183,{awp=16001,c={5},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16695,1},{"i",16694,1},{"i",16691,1}},lvl=58,maps={250,317,476},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16695,1},{"i",16694,1},{"i",16691,1}},lvl=58,maps={250,317,476},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
 i(227371,{b=1,g={
 s(223435,226952,{b=1,c={5},f=4,loc=47}),
 s(223429,226946,{b=1,c={5},f=4,loc=46}),
@@ -313,7 +313,7 @@ s(223442,226959,{b=1,c={5},f=4,loc=47}),
 s(223439,226956,{b=1,c={5},f=4,loc=46}),
 s(223438,226955,{b=1,c={5},f=4,loc=41})}})}}),
 q(84190,{awp=16001,c={5},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16695,1},{"i",16694,1},{"i",16691,1}},lvl=58,maps={250,317,476},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16695,1},{"i",16694,1},{"i",16691,1}},lvl=58,maps={250,317,476},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
 i(227371,{b=1,g={
 s(223435,226952,{b=1,c={5},f=4,loc=47}),
 s(223429,226946,{b=1,c={5},f=4,loc=46}),
@@ -366,13 +366,13 @@ q(84159,{awp=16001,c={4},coords={
 qo(1,{crs={11735,11736,11737,11738,11739},providers={{"i",22381}}}),
 s(223316,226830,{b=1,c={4},f=5,loc=43})}}),
 q(84184,{awp=16001,c={4},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16708,1},{"i",16709,1},{"i",16711,1}},lvl=58,maps={317,476},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16708,1},{"i",16709,1},{"i",16711,1}},lvl=58,maps={317,476},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
 i(227373,{b=1,g={
 s(223317,226831,{b=1,c={4},f=5,loc=47,spellID=1293068}),
 s(223313,226827,{b=1,c={4},f=5,loc=46}),
 s(223312,226826,{b=1,c={4},f=5,loc=41})}})}}),
 q(84191,{awp=16001,c={4},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16708,1},{"i",16709,1},{"i",16711,1}},lvl=58,maps={317,476},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16708,1},{"i",16709,1},{"i",16711,1}},lvl=58,maps={317,476},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
 i(227373,{b=1,g={
 s(223317,226831,{b=1,c={4},f=5,loc=47,spellID=1293068}),
 s(223313,226827,{b=1,c={4},f=5,loc=46}),
@@ -431,7 +431,7 @@ s(223506,227023,{b=1,c={7},f=6,loc=47}),
 s(223503,227020,{b=1,c={7},f=6,loc=46}),
 s(223502,227019,{b=1,c={7},f=6,loc=41})}})}}),
 q(84192,{awp=16001,c={7},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16669,1},{"i",16668,1},{"i",16670,1}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16669,1},{"i",16668,1},{"i",16670,1}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
 i(227375,{b=1,g={
 s(223498,227015,{b=1,c={7},f=6,loc=47}),
 s(223495,227012,{b=1,c={7},f=6,loc=46}),
@@ -504,13 +504,13 @@ q(84161,{awp=16001,c={9},coords={
 qo(1,{crs={11735,11736,11737,11738,11739},providers={{"i",22381}}}),
 s(223390,226907,{b=1,c={9},f=4,loc=43})}}),
 q(84185,{awp=16001,c={9},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16701,1},{"i",16699,1},{"i",16704,1}},lvl=58,maps={317,476},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16701,1},{"i",16699,1},{"i",16704,1}},lvl=58,maps={317,476},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
 i(227379,{b=1,g={
 s(223391,226908,{b=1,c={9},f=4,loc=47}),
 s(223393,226910,{b=1,c={9},f=4,loc=46}),
 s(223395,226912,{b=1,c={9},f=4,loc=41})}})}}),
 q(84193,{awp=16001,c={9},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16701,1},{"i",16699,1},{"i",16704,1}},lvl=58,maps={317,476},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16701,1},{"i",16699,1},{"i",16704,1}},lvl=58,maps={317,476},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
 i(227379,{b=1,g={
 s(223391,226908,{b=1,c={9},f=4,loc=47}),
 s(223393,226910,{b=1,c={9},f=4,loc=46}),
@@ -551,7 +551,7 @@ qo(1,{crs={11735,11736,11737,11738,11739},providers={{"i",22381}}}),
 s(223348,226865,{b=1,c={1},f=7,loc=43}),
 s(223346,226863,{b=1,c={1},f=7,loc=43})}}),
 q(84186,{awp=16001,c={1},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16733,1},{"i",16732,1},{"i",16734,1}},lvl=58,maps={250,317,476},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16733,1},{"i",16732,1},{"i",16734,1}},lvl=58,maps={250,317,476},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
 i(227381,{b=1,g={
 s(223354,226871,{b=1,c={1},f=7,loc=47}),
 s(223351,226868,{b=1,c={1},f=7,loc=46}),
@@ -561,7 +561,7 @@ s(223340,226857,{b=1,c={1},f=7,loc=47}),
 s(223342,226859,{b=1,c={1},f=7,loc=46}),
 s(223341,226858,{b=1,c={1},f=7,loc=41})}})}}),
 q(84194,{awp=16001,c={1},coords={
-[1423]={{30.9,16.8}}},cost={{"i",16733,1},{"i",16732,1},{"i",16734,1}},lvl=58,maps={250,317,476},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},cost={{"i",16733,1},{"i",16732,1},{"i",16734,1}},lvl=58,maps={250,317,476},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
 i(227381,{b=1,g={
 s(223354,226871,{b=1,c={1},f=7,loc=47}),
 s(223351,226868,{b=1,c={1},f=7,loc=46}),
@@ -616,9 +616,9 @@ q(8922,{coords={
 q(8923,{coords={
 [1454]={{35,38.3}}},lvl=58,maps={1446},qgs={16012},qis={22382},r=1,sourceQuests={84155,84156,84157,84158,84159,84160,84161,84162,97411}}),
 q(8948,{coords={
-[1423]={{30.9,16.8}}},lvl=58,maps={234,235,236,237,238},qgs={16016},qis={21983},sourceQuests={8947}}),
+[1423]={{26.2,11.3}}},lvl=58,maps={234,235,236,237,238},qgs={16016},qis={21983},sourceQuests={8947}}),
 q(8947,{coords={
-[1423]={{30.9,16.8}}},cost={{"i",15407,4},{"i",14342,3},{"i",12810,20},{"i",11371,3}},lvl=58,qgs={16016},sourceQuests={8946}}),
+[1423]={{26.2,11.3}}},cost={{"i",15407,4},{"i",14342,3},{"i",12810,20},{"i",11371,3}},lvl=58,qgs={16016},sourceQuests={8946}}),
 q(8997,{lvl=58,maps={33,1455},qgs={16033},r=2,sourceQuests={8996}}),
 q(8998,{lvl=58,maps={33,1454},qgs={16033},r=1,sourceQuests={8996}}),
 q(8960,{coords={
@@ -634,7 +634,7 @@ qo(1,{crs={7428,7429},providers={{"i",22227}}})}}),
 q(8962,{c={1,8},cost={{"i",22115,1}},lvl=58,maps={33,1451},qgs={16033},sourceQuests={8961},g={
 qo(1,{crs={11730,11731,11732,11733,11734},providers={{"i",22226}}})}}),
 q(8945,{coords={
-[1423]={{30.85,16.75}}},lvl=58,maps={317},qgs={16016},sourceQuests={8929,8930},g={
+[1423]={{26.11,11.3}}},lvl=58,maps={317},qgs={16016},sourceQuests={8929,8930},g={
 i(22137,{b=1})}}),
 q(8949,{lvl=58,maps={234,235,236,237,238,250},qgs={16032},sourceQuests={8948},g={
 qo(1,{providers={{"i",21982}}}),
@@ -1724,9 +1724,9 @@ q(8182,{coords={
 q(5065,{coords={
 [1446]={{66.8,24}}},lvl=40,maps={1423},qgs={10460},sourceQuests={3528},g={
 qo(1,{coords={
-[1423]={{72.4,13}}},providers={{"i",12411},{"o",175487}}}),
+[1423]={{63.5,7.9}}},providers={{"i",12411},{"o",175487}}}),
 qo(2,{coords={
-[1423]={{72.7,15.7}}},providers={{"i",12412},{"o",175488}}})}}),
+[1423]={{63.8,10.4}}},providers={{"i",12412},{"o",175488}}})}}),
 q(5160,{description="Speak with Awbee in UBRS to accept this quest. Most tanks skip the two mobs near Awbee, so you should mention it to them.",lvl=57,maps={1452},qgs={10740},qis={12923}}),
 q(4724,{coords={
 [1418]={{5.8,47.6}}},lvl=55,qgs={9081},r=1,g={
@@ -3537,9 +3537,9 @@ qo(2,{description="Can be found right next to Alexi Barov.",providers={{"i",1344
 qo(3,{description="Can be found in the very back of the first room hidden behind some bookshelves.",providers={{"i",13450},{"o",176486}}}),
 qo(4,{description="Can be found on the table in the back corner just before you enter the dragon whelpling room or travel downstairs to fight Jandice Barov.",providers={{"i",13451},{"o",176487}}})}}),
 q(5531,{coords={
-[1423]={{81.73,57.83}}},lvl=57,qgs={11036},qis={13761},sourceQuests={5522}}),
+[1423]={{71.89,48.29}}},lvl=57,qgs={11036},qis={13761},sourceQuests={5522}}),
 q(4771,{coords={
-[1423]={{81.5,59.7}}},description="After completing this quest, you can return to Betina to have her give you another Gambit.",lvl=57,qgs={11035},sourceQuests={5531},g={
+[1423]={{71.7,50}}},description="After completing this quest, you can return to Betina to have her give you another Gambit.",lvl=57,qgs={11035},sourceQuests={5531},g={
 qo(1,{providers={{"n",10432}}}),
 qo(2,{description="This will significantly reduce all of the nearby student's health and damage. As soon as the component opens, you should have your tank or plate/rogue dps aggro the room other than the 2 bosses and get ready to AOE.",providers={{"i",12368}}}),
 s(162619,15854,{f=28}),
@@ -3584,14 +3584,14 @@ q(5522,{coords={
 q(7667,{c={7},coords={
 [1454]={{39.2,48.4}}},cost={{"i",18335,1},{"i",12800,1}},lvl=58,qgs={13417},races={2,6,8,96}}),
 q(5463,{coords={
-[1423]={{81.7,57.8}}},description="Take the Keepsake to the symbol on the floor in Baron Rivendare's room in Stratholme.",lvl=57,maps={317},qgs={11036},qis={13585},sourceQuests={5462}}),
+[1423]={{71.9,48.3}}},description="Take the Keepsake to the symbol on the floor in Baron Rivendare's room in Stratholme.",lvl=57,maps={317},qgs={11036},qis={13585},sourceQuests={5462}}),
 q(5464,{lvl=57,maps={317},providers={{"o",176631}},qis={13624},sourceQuests={5463}}),
 q(5538,{coords={
 [1422]={{42.66,83.77}}},cost={{"i",14628,1},{"g",150000}},lvl=55,qgs={11056},r=2,sourceQuests={5537}}),
 q(5514,{coords={
 [1420]={{83.3,69.2}}},cost={{"i",14628,1},{"g",150000}},lvl=55,maps={1422},qgs={11057},r=1,sourceQuests={964}}),
 q(5529,{coords={
-[1423]={{81.47,59.66}}},lvl=55,qgs={11035},g={
+[1423]={{71.66,49.94}}},lvl=55,qgs={11035},g={
 qo(1,{providers={{"n",10678}}})}}),
 q(5533,{coords={
 [1422]={{42.7,84}}},lvl=55,qgs={10838},r=2,sourceQuests={5097}}),
@@ -3604,7 +3604,7 @@ q(964,{coords={
 [1420]={{83.3,69.2}}},lvl=55,maps={1422},qgs={11057},r=1,sourceQuests={838},g={
 qo(1,{crs={1783,1784,1785,1787,1788,1789},providers={{"i",14619}}})}}),
 q(5465,{coords={
-[1423]={{81.7,57.8}}},lvl=57,qgs={11036},qis={13624},sourceQuests={5464}}),
+[1423]={{71.9,48.3}}},lvl=57,qgs={11036},qis={13624},sourceQuests={5464}}),
 q(7668,{c={7},coords={
 [1454]={{38.7,35.9}}},lvl=55,qgs={13417},races={2,6,8,96},sourceQuests={7667},g={
 qo(1,{crs={14516},providers={{"i",18880}}}),
@@ -3909,15 +3909,15 @@ crit(3263,{achID=62031,awp=16001,id=5})})}}),
 inst(236,{icon=136359,lore="Once the jewel of northern Lordaeron, the city of Stratholme is where Prince Arthas turned against his mentor, Uther Lightbringer, and slaughtered hundreds of his own subjects who were believed to have contracted the dreaded plague of undeath. Arthas' downward spiral and ultimate surrender to the Lich King soon followed. The broken city is now inhabited by the undead Scourge	-- led by the powerful lich, Kel'Thuzad. A contingent of Scarlet Crusaders, led by Grand Crusader Dathrohan, also holds a portion of the ravaged city. The two sides are locked in constant, violent combat. Those adventurers brave (or foolish) enough to enter Stratholme will be forced to contend with both factions before long. It is said that the city is guarded by three massive watchtowers, as well as powerful necromancers, banshees and abominations. There have also been reports of a malefic Death Knight riding atop an unholy steed, dispensing indiscriminate wrath on all those who venture within the realm of the Scourge.",lvl=48,mapID=317,maps={318},zoneTextAreaID=2017,g={
 h(-45,{
 q(5263,{coords={
-[1423]={{81.4,59.8}}},lvl=55,qgs={11039},sourceQuests={5262},g={
+[1423]={{71.6,50.1}}},lvl=55,qgs={11039},sourceQuests={5262},g={
 qo(1,{providers={{"i",13251}}})}}),
 q(5125,{cost={{"i",12845,1}},qgs={10917},sourceQuests={5122},g={
 i(17044,{f=51}),
 i(17045,{f=52})}}),
 q(5861,{coords={
-[1423]={{7.6,43.6}}},lvl=52,qgs={1855},qis={14872},sourceQuests={5848}}),
+[1423]={{5.2,35.5}}},lvl=52,qgs={1855},qis={14872},sourceQuests={5848}}),
 q(5243,{coords={
-[1423]={{81.6,57.8}}},cost={{"i",13180,5}},description="When mousing over the crates, look for 'Requires: Disarm Trap'. If you see this, it's a trap and shouldn't be touched.\n\nIf you are a dwarf, use find treasure and on the mini map it will show a dot for the holy water in the crate. It will only show crates with items in it on the mini map and not bad crates.",lvl=55,qgs={11036},sym={{"select","itemID",6149,3928}},g={
+[1423]={{71.8,48.3}}},cost={{"i",13180,5}},description="When mousing over the crates, look for 'Requires: Disarm Trap'. If you see this, it's a trap and shouldn't be touched.\n\nIf you are a dwarf, use find treasure and on the mini map it will show a dot for the holy water in the crate. It will only show crates with items in it on the mini map and not bad crates.",lvl=55,qgs={11036},sym={{"select","itemID",6149,3928}},g={
 s(160898,13216,{f=4,loc=40}),
 i(13217,{f=52})}}),
 q(5944,{coords={
@@ -3928,55 +3928,55 @@ s(162315,15421,{f=3}),
 s(162313,15413,{f=7,loc=42}),
 i(16058,{f=52})}}),
 q(5264,{coords={
-[1423]={{81.4,59.8}}},lvl=55,qgs={11039},sourceQuests={5263}}),
+[1423]={{71.6,50.1}}},lvl=55,qgs={11039},sourceQuests={5263}}),
 q(5781,{coords={
-[1423]={{7.4,43.6}}},lvl=52,qgs={1855},sourceQuests={5742},g={
+[1423]={{5,35.5}}},lvl=52,qgs={1855},sourceQuests={5742},g={
 qo(1,{coords={
-[1423]={{29.8,85.6}}},crs={11886},providers={{"i",14613},{"o",177240}}})}}),
+[1423]={{25.2,73.3}}},crs={11886},providers={{"i",14613},{"o",177240}}})}}),
 q(5845,{coords={
-[1423]={{7.4,43.6}}},lvl=52,qgs={1855},sourceQuests={5781},g={
+[1423]={{5,35.5}}},lvl=52,qgs={1855},sourceQuests={5781},g={
 qo(1,{coords={
-[1423]={{71.3,33.9}}},providers={{"i",14625},{"o",177264}}})}}),
+[1423]={{62.5,26.7}}},providers={{"i",14625},{"o",177264}}})}}),
 q(5846,{coords={
-[1423]={{7.4,43.6}}},lvl=52,qgs={1855},sourceQuests={5845}}),
+[1423]={{5,35.5}}},lvl=52,qgs={1855},sourceQuests={5845}}),
 q(5848,{coords={
 [1422]={{65.6,75.4}}},lvl=52,qgs={11936},sourceQuests={5846},g={
 qo(1,{providers={{"i",14679},{"o",177287}}})}}),
 q(6163,{coords={
-[1423]={{26.6,74.8}}},lvl=55,qgs={11878},r=1,sourceQuests={6135},g={
+[1423]={{22.3,63.6}}},lvl=55,qgs={11878},r=1,sourceQuests={6135},g={
 qo(1,{crs={10439},providers={{"i",15880}}}),
 i(18022,{f=52}),
 i(17001,{f=52})}}),
 q(5742,{coords={
-[1423]={{7.4,43.6}}},lvl=52,qgs={1855},sourceQuests={5542,5543,5544}}),
+[1423]={{5,35.5}}},lvl=52,qgs={1855},sourceQuests={5542,5543,5544}}),
 q(5862,{coords={
 [1422]={{50.8,77.8}}},lvl=52,qgs={11872},qis={14872},sourceQuests={5861}}),
 q(5213,{coords={
-[1423]={{81.4,59.6}}},lvl=55,qgs={11035},sourceQuests={5212},g={
+[1423]={{71.6,49.9}}},lvl=55,qgs={11035},sourceQuests={5212},g={
 qo(1,{providers={{"i",13176},{"o",176249}}}),
 i(19812,{f=53,spellID=24198}),
 i(13209,{f=53,spellID=23930})}}),
 q(5251,{coords={
-[1423]={{81.4,59.8}}},lvl=55,qgs={11039},g={
+[1423]={{71.6,50.1}}},lvl=55,qgs={11039},g={
 qo(1,{providers={{"n",10811}}}),
 qo(2,{providers={{"o",176245}}})}}),
 q(5265,{coords={
-[1423]={{81.6,58}}},lvl=55,providers={{"o",176317}},qgs={11034},sourceQuests={5264},g={
+[1423]={{71.8,48.4}}},lvl=55,providers={{"o",176317}},qgs={11034},sourceQuests={5264},g={
 s(160907,13246,{f=25}),
 s(160909,13249,{f=28}),
 s(160904,13243,{f=8,spellID=17350})}}),
 q(5212,{coords={
-[1423]={{81.4,59.6}}},lvl=55,qgs={11035},g={
+[1423]={{71.6,49.9}}},lvl=55,qgs={11035},g={
 qo(1,{providers={{"i",13174}}})}}),
 q(5214,{coords={
-[1423]={{81.6,58}}},lvl=55,qgs={11033},g={
+[1423]={{71.8,48.4}}},lvl=55,qgs={11033},g={
 qo(1,{crs={11058},providers={{"i",13172}}}),
 i(13171,{f=53,spellID=17283})}}),
 q(5122,{cost={{"i",12845,1}},qgs={10917},repeatable=1}),
 q(5281,{coords={
-[1423]={{79.6,63.8}}},lvl=55,qgs={11038}}),
+[1423]={{70,53.7}}},lvl=55,qgs={11038}}),
 q(5282,{coords={
-[1423]={{14.4,33.6}}},lvl=55,qgs={11140},sourceQuests={5281},g={
+[1423]={{11.3,26.5}}},lvl=55,qgs={11140},sourceQuests={5281},g={
 qo(1,{crs={10384,10385,11122},providers={{"i",13289}}}),
 s(160925,13289,{collectible=false,f=104,spellID=17368}),
 s(160933,13315,{f=1,spellID=17448})}}),
@@ -4011,7 +4011,7 @@ s(163038,16723,{crs={10408,10409,10418,10424},f=7,loc=45,lvl=53}),
 s(163000,16685,{crs={10398,10400,10419,10422,10425},f=4,loc=45,lvl=53}),
 s(163029,16714,{crs={10426,10463,10464},f=5,loc=43,lvl=52})}),
 h(-365,{coords={
-[1423]={{30.9,16.6}}},g={
+[1423]={{26.2,11.2}}},g={
 h(-63,{
 i(12811,{description="Can drop from any Scarlet Crusade member in Stratholme in addition to the Scarlet Oracle and the Crimson Elite in the Plaguelands."}),
 i(12734,{b=1,description="These can be found in 4 places in the Scarlet Enclave.\n\n1&2: Malor's Room on the Table\n3: In the next room before you split to Cannon Master or Archivist.\n4: In Archivist's room on a box in the back.",providers={{"o",175966}}}),
@@ -4123,7 +4123,7 @@ i(22334,{b=1,f=52,lvl=57})}}),
 n(16387,{description="Summoned and defeated as part of the Atiesh quest chain to get the Greatstaff of the Guardian.",g={
 s(165056,22736,{collectible=false,description="He drops this midway through the encounter and one lucky DPS can wield this. However, it is a conjured item and will disappear after a few minutes.",f=25,spellID=28347})}})}}),
 h(-366,{attunement={{"i",12382}},coords={
-[1423]={{48.18,21.9}}},providers={{"o",175369}},g={
+[1423]={{41.7,15.94}}},providers={{"o",175369}},g={
 h(-63,{
 r(20033,{crs={10398},itemID=16248,learnedAt=295,requireSkill=333,skillID=2940}),
 r(19092,{crs={10406},itemID=15768,learnedAt=275,requireSkill=165,skillID=2945}),

@@ -704,14 +704,14 @@ instanceroot(229, {	-- Blackrock Spire
 							{ "i",  12411 },	-- Third Mosh'aru Tablet
 							{ "o", 175487 },	-- Third Mosh'aru Tablet
 						},
-						coord = { 72.4, 13.0, MAP.EASTERN_PLAGUELANDS },
+						coord = { 63.5, 7.9, MAP.EASTERN_PLAGUELANDS },
 					}),
 					objective(2, {	-- 0/1 Fourth Mosh'aru Tablet
 						providers = {
 							{ "i",  12412 },	-- Fourth Mosh'aru Tablet
 							{ "o", 175488 },	-- Fourth Mosh'aru Tablet
 						},
-						coord = { 72.7, 15.7, MAP.EASTERN_PLAGUELANDS },
+						coord = { 63.8, 10.4, MAP.EASTERN_PLAGUELANDS },
 					}),
 				},
 			}),

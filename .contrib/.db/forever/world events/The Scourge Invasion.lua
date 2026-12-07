@@ -41,7 +41,7 @@ root(ROOTS.WorldEvents, {
 							{ 54.7, 62.2, MAP.STORMWIND_CITY },
 							{ 34.0, 66.4, MAP.IRONFORGE },
 							{ 64.3, 44.5, MAP.DARNASSUS },
-							{ 81.0, 59.8, MAP.EASTERN_PLAGUELANDS },
+							{ 71.2, 50.1, MAP.EASTERN_PLAGUELANDS },
 						},
 					}),
 					hordeQuestData = q(9333, {	-- Argent Dawn Gloves [H]
@@ -50,7 +50,7 @@ root(ROOTS.WorldEvents, {
 							{ 43.7, 52.6, MAP.THUNDER_BLUFF },
 							{ 52.5, 73.7, MAP.ORGRIMMAR },
 							{ 49.9, 29.4, MAP.UNDERCITY },
-							{ 80.8, 59.6, MAP.EASTERN_PLAGUELANDS },
+							{ 71.1, 49.9, MAP.EASTERN_PLAGUELANDS },
 						},
 					}),
 					sourceQuest = 9153,	-- Under the Shadow
@@ -71,7 +71,7 @@ root(ROOTS.WorldEvents, {
 							{ 54.7, 62.2, MAP.STORMWIND_CITY },
 							{ 34.0, 66.4, MAP.IRONFORGE },
 							{ 64.3, 44.5, MAP.DARNASSUS },
-							{ 81.0, 59.8, MAP.EASTERN_PLAGUELANDS },
+							{ 71.2, 50.1, MAP.EASTERN_PLAGUELANDS },
 						},
 					}),
 					hordeQuestData = q(9334, {	-- Blessed Wizard Oil [H]
@@ -80,7 +80,7 @@ root(ROOTS.WorldEvents, {
 							{ 43.7, 52.6, MAP.THUNDER_BLUFF },
 							{ 52.5, 73.7, MAP.ORGRIMMAR },
 							{ 49.9, 29.4, MAP.UNDERCITY },
-							{ 80.8, 59.6, MAP.EASTERN_PLAGUELANDS },
+							{ 71.1, 49.9, MAP.EASTERN_PLAGUELANDS },
 						},
 					}),
 					sourceQuest = 9153,	-- Under the Shadow
@@ -98,7 +98,7 @@ root(ROOTS.WorldEvents, {
 							{ 54.7, 62.2, MAP.STORMWIND_CITY },
 							{ 34.0, 66.4, MAP.IRONFORGE },
 							{ 64.3, 44.5, MAP.DARNASSUS },
-							{ 81.0, 59.8, MAP.EASTERN_PLAGUELANDS },
+							{ 71.2, 50.1, MAP.EASTERN_PLAGUELANDS },
 						},
 					}),
 					hordeQuestData = q(9335, {	-- Consecrated Sharpening Stones [H]
@@ -107,7 +107,7 @@ root(ROOTS.WorldEvents, {
 							{ 43.7, 52.6, MAP.THUNDER_BLUFF },
 							{ 52.5, 73.7, MAP.ORGRIMMAR },
 							{ 49.9, 29.4, MAP.UNDERCITY },
-							{ 80.8, 59.6, MAP.EASTERN_PLAGUELANDS },
+							{ 71.1, 49.9, MAP.EASTERN_PLAGUELANDS },
 						},
 					}),
 					sourceQuest = 9153,	-- Under the Shadow
@@ -299,7 +299,7 @@ root(ROOTS.WorldEvents, {
 							{ 54.7, 62.2, MAP.STORMWIND_CITY },
 							{ 34.0, 66.4, MAP.IRONFORGE },
 							{ 64.3, 44.5, MAP.DARNASSUS },
-							{ 81.0, 59.8, MAP.EASTERN_PLAGUELANDS },
+							{ 71.2, 50.1, MAP.EASTERN_PLAGUELANDS },
 						},
 					}),
 					hordeQuestData = q(9336, {	-- Major Healing Potion [H]
@@ -308,7 +308,7 @@ root(ROOTS.WorldEvents, {
 							{ 43.7, 52.6, MAP.THUNDER_BLUFF },
 							{ 52.5, 73.7, MAP.ORGRIMMAR },
 							{ 49.9, 29.4, MAP.UNDERCITY },
-							{ 80.8, 59.6, MAP.EASTERN_PLAGUELANDS },
+							{ 71.1, 49.9, MAP.EASTERN_PLAGUELANDS },
 						},
 					}),
 					sourceQuest = 153,	-- Under the Shadow
@@ -326,7 +326,7 @@ root(ROOTS.WorldEvents, {
 							{ 54.7, 62.2, MAP.STORMWIND_CITY },
 							{ 34.0, 66.4, MAP.IRONFORGE },
 							{ 64.3, 44.5, MAP.DARNASSUS },
-							{ 81.0, 59.8, MAP.EASTERN_PLAGUELANDS },
+							{ 71.2, 50.1, MAP.EASTERN_PLAGUELANDS },
 						},
 					}),
 					hordeQuestData = q(9320, {	-- Major Mana Potion [H]
@@ -335,7 +335,7 @@ root(ROOTS.WorldEvents, {
 							{ 43.7, 52.6, MAP.THUNDER_BLUFF },
 							{ 52.5, 73.7, MAP.ORGRIMMAR },
 							{ 49.9, 29.4, MAP.UNDERCITY },
-							{ 80.8, 59.6, MAP.EASTERN_PLAGUELANDS },
+							{ 71.1, 49.9, MAP.EASTERN_PLAGUELANDS },
 						},
 					}),
 					sourceQuest = 9153,	-- Under the Shadow
@@ -363,7 +363,7 @@ root(ROOTS.WorldEvents, {
 				}),
 				q(9085, {	-- Shadows of Doom
 					qg = 16361,	-- Commander Thomas Helleran <The Argent Dawn>
-					coord = { 81.1, 60.6, MAP.EASTERN_PLAGUELANDS },
+					coord = { 71.3, 50.8, MAP.EASTERN_PLAGUELANDS },
 					isYearly = true,
 					lvl = 50,
 					groups = {
@@ -381,7 +381,7 @@ root(ROOTS.WorldEvents, {
 							{ 54.7, 62.2, MAP.STORMWIND_CITY },
 							{ 34.0, 66.4, MAP.IRONFORGE },
 							{ 64.3, 44.5, MAP.DARNASSUS },
-							{ 81.0, 59.8, MAP.EASTERN_PLAGUELANDS },
+							{ 71.2, 50.1, MAP.EASTERN_PLAGUELANDS },
 						},
 					}),
 					hordeQuestData = q(9343, {	-- Tabard of the Argent Dawn [H]
@@ -390,7 +390,7 @@ root(ROOTS.WorldEvents, {
 							{ 43.7, 52.6, MAP.THUNDER_BLUFF },
 							{ 52.5, 73.7, MAP.ORGRIMMAR },
 							{ 49.9, 29.4, MAP.UNDERCITY },
-							{ 80.8, 59.6, MAP.EASTERN_PLAGUELANDS },
+							{ 71.1, 49.9, MAP.EASTERN_PLAGUELANDS },
 						},
 					}),
 					sourceQuest = 9153,	-- Under the Shadow
@@ -405,7 +405,7 @@ root(ROOTS.WorldEvents, {
 					description = "You should receive this in the mail at level 60.",
 					qg = 16281,	-- Keeper of the Rolls <The Argent Dawn>
 					qs = 22723,	-- A Letter from the Keeper of the Rolls [You get this in the mail.] (QS!)
-					coord = { 81.1, 60.5, MAP.EASTERN_PLAGUELANDS },
+					coord = { 71.3, 50.7, MAP.EASTERN_PLAGUELANDS },
 					isYearly = true,
 					lvl = 60,
 					groups = {
@@ -415,7 +415,7 @@ root(ROOTS.WorldEvents, {
 				}),
 				q(9153, {	-- Under the Shadow
 					qg = 16361,	-- Commander Thomas Helleran <The Argent Dawn>
-					coord = { 81.1, 60.6, MAP.EASTERN_PLAGUELANDS },
+					coord = { 71.3, 50.8, MAP.EASTERN_PLAGUELANDS },
 					cost = { { "i", 22484, 10 } },	-- Necrotic Rune
 					isYearly = true,
 					lvl = 50,

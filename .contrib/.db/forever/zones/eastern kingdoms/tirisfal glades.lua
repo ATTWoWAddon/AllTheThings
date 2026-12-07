@@ -1364,7 +1364,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				groups = {
 					objective(1, {	-- 0/25 Terrordale Spirit slain
 						provider = { "n", 14564 },	-- Terrordale Spirit
-						coord = { 13.8, 32.2, MAP.EASTERN_PLAGUELANDS },
+						coord = { 10.8, 25.2, MAP.EASTERN_PLAGUELANDS },
 					}),
 				},
 			}),

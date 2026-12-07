@@ -4613,9 +4613,9 @@ root(ROOTS.WorldDrops, {
 		i(7070, {	-- Elemental Water
 			coords = {
 				{ 66.0, 29.0, MAP.ARATHI_HIGHLANDS },	-- Circle of East Binding
-				{ 51.0, 50.0, MAP.EASTERN_PLAGUELANDS },	-- Blackwood Lake
-				{ 62.0, 81.0, MAP.EASTERN_PLAGUELANDS },	-- Lake Mereldar
-				{ 71.0, 34.0, MAP.EASTERN_PLAGUELANDS },	-- Northdale
+				{ 44.2, 41.2, MAP.EASTERN_PLAGUELANDS },	-- Blackwood Lake
+				{ 54.1, 69.2, MAP.EASTERN_PLAGUELANDS },	-- Lake Mereldar
+				{ 62.2, 26.8, MAP.EASTERN_PLAGUELANDS },	-- Northdale
 				{ 56.0, 17.0, MAP.FELWOOD },	-- Irontree Woods
 				{ 54.0, 40.0, MAP.WINTERSPRING },	-- Lake Kal'Theril
 				{ 49.1, 70.2, MAP.ASHENVALE },	-- Mystral Lake
@@ -4637,9 +4637,9 @@ root(ROOTS.WorldDrops, {
 		}),
 		i(7079, {	-- Globe of Water
 			coords = {
-				{ 51.0, 50.0, MAP.EASTERN_PLAGUELANDS },	-- Blackwood Lake
-				{ 62.0, 81.0, MAP.EASTERN_PLAGUELANDS },	-- Lake Mereldar
-				{ 71.0, 34.0, MAP.EASTERN_PLAGUELANDS },	-- Northdale
+				{ 44.2, 41.2, MAP.EASTERN_PLAGUELANDS },	-- Blackwood Lake
+				{ 54.1, 69.2, MAP.EASTERN_PLAGUELANDS },	-- Lake Mereldar
+				{ 62.2, 26.8, MAP.EASTERN_PLAGUELANDS },	-- Northdale
 				{ 56.0, 17.0, MAP.FELWOOD },	-- Irontree Woods
 				{ 54.0, 40.0, MAP.WINTERSPRING },	-- Lake Kal'Theril
 				{ 38.5, 35.4, MAP.FERALAS },	-- The Forgotten Coast, north
@@ -4658,9 +4658,9 @@ root(ROOTS.WorldDrops, {
 		}),
 		i(7080, {	-- Essence of Water
 			coords = {
-				{ 51.0, 50.0, MAP.EASTERN_PLAGUELANDS },	-- Blackwood Lake
-				{ 62.0, 81.0, MAP.EASTERN_PLAGUELANDS },	-- Lake Mereldar
-				{ 71.0, 34.0, MAP.EASTERN_PLAGUELANDS },	-- Northdale
+				{ 44.2, 41.2, MAP.EASTERN_PLAGUELANDS },	-- Blackwood Lake
+				{ 54.1, 69.2, MAP.EASTERN_PLAGUELANDS },	-- Lake Mereldar
+				{ 62.2, 26.8, MAP.EASTERN_PLAGUELANDS },	-- Northdale
 				{ 56.0, 17.0, MAP.FELWOOD },	-- Irontree Woods
 				{ 54.0, 40.0, MAP.WINTERSPRING },	-- Lake Kal'Theril
 			},
@@ -5356,7 +5356,7 @@ root(ROOTS.WorldDrops, {
 			},
 		}),
 		i(12804, {	-- Powerful Mojo
-			coord = { 72.0, 15.0, MAP.EASTERN_PLAGUELANDS },	-- Zul'mashar
+			coord = { 63.1, 9.7, MAP.EASTERN_PLAGUELANDS },	-- Zul'mashar
 			maps = {
 				MAP.BLACKROCK_SPIRE,
 				MAP.ZULGURUB,

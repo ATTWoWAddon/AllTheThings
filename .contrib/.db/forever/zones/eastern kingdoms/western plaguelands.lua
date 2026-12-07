@@ -115,7 +115,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 							{ "i",  15042 },	-- Empty Termite Jar
 							{ "o", 177464 },	-- Large Termite Mound
 						},
-						coord = { 42.0, 38.0, MAP.EASTERN_PLAGUELANDS },
+						coord = { 36.1, 30.4, MAP.EASTERN_PLAGUELANDS },
 					}),
 				},
 			},
@@ -800,25 +800,25 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 							{ "i",  16003 },	-- SI:7 Insignia (Rutger)
 							{ "o", 177806 },	-- Mangled Human Remains
 						},
-						coord = { 28.8, 79.8, MAP.EASTERN_PLAGUELANDS },
+						coord = { 24.3, 68.1, MAP.EASTERN_PLAGUELANDS },
 					}),
 					objective(2, {	-- 0/1 SI:7 Insignia (Fredo)
 						providers = {
 							{ "i",  16001 },	-- SI:7 Insignia (Fredo)
 							{ "o", 177804 },	-- Mangled Human Remains
 						},
-						coord = { 27.3, 75.0, MAP.EASTERN_PLAGUELANDS },
+						coord = { 22.9, 63.8, MAP.EASTERN_PLAGUELANDS },
 					}),
 					objective(3, {	-- 0/1 SI:7 Insignia (Turyen)
 						providers = {
 							{ "i",  16002 },	-- SI:7 Insignia (Turyen)
 							{ "o", 177805 },	-- Mangled Human Remains
 						},
-						coord = { 28.8, 74.9, MAP.EASTERN_PLAGUELANDS },
+						coord = { 24.3, 63.7, MAP.EASTERN_PLAGUELANDS },
 					}),
 					objective(4, {	-- The Blightcaller Uncovered
 						provider = { "n", 11878 },	-- Nathanos Blightcaller <Champion of the Banshee Queen>
-						coord = { 26.6, 74.8, MAP.EASTERN_PLAGUELANDS },
+						coord = { 22.3, 63.6, MAP.EASTERN_PLAGUELANDS },
 					}),
 				},
 			}),

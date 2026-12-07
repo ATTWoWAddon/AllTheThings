@@ -754,7 +754,7 @@ q(8675,_.ResolveQuestData({aqd=
 {maxReputation={67,42000}},isYearly=1,qgs={15577}})),
 q(8650,_.ResolveQuestData({aqd=
 {maxReputation={469,42000}},coords={
-[1423]={{81.5,60.5}}},e=18,hqd=
+[1423]={{71.7,50.7}}},e=18,hqd=
 {maxReputation={67,42000}},isYearly=1,qgs={15566}})),
 q(8716,_.ResolveQuestData({aqd=
 {maxReputation={469,42000}},coords={
@@ -766,7 +766,7 @@ q(8649,_.ResolveQuestData({aqd=
 {maxReputation={67,42000}},isYearly=1,qgs={15565}})),
 q(8688,_.ResolveQuestData({aqd=
 {maxReputation={469,42000}},coords={
-[1423]={{39.7,75.4}}},e=18,hqd=
+[1423]={{34.1,64.1}}},e=18,hqd=
 {maxReputation={67,42000}},isYearly=1,qgs={15592}})),
 q(8674,_.ResolveQuestData({aqd=
 {maxReputation={469,42000}},coords={
@@ -873,7 +873,7 @@ q(8646,_.ResolveQuestData({aqd=
 h(-727,{e=18,g={
 q(8727,_.ResolveQuestData({aqd=
 {maxReputation={469,42000}},coords={
-[1423]={{48.1,21.9}}},description="Located inside of Stratholme in Festival Lane. Fastest route to him is from the Service Entrance and then head towards The Unforgiven on Live side.",e=18,hqd=
+[1423]={{41.6,15.9}}},description="Located inside of Stratholme in Festival Lane. Fastest route to him is from the Service Entrance and then head towards The Unforgiven on Live side.",e=18,hqd=
 {maxReputation={67,42000}},isYearly=1,maps={317},qgs={15607}})),
 q(8619,_.ResolveQuestData({aqd=
 {maxReputation={469,42000}},coords={
@@ -1146,7 +1146,7 @@ q(9323,{coords={
 qo(1,{coords={
 [1419]={{54.4,31.8}}},e=11}),
 qo(2,{coords={
-[1423]={{57.6,73.2}}},e=11}),
+[1423]={{50.2,62.1}}},e=11}),
 qo(3,{coords={
 [1425]={{62.2,53.5}}},e=11}),
 qo(4,{coords={

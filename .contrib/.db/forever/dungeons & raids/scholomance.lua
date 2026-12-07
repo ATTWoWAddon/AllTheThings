@@ -120,7 +120,7 @@ instanceroot(246, {	-- Scholomance
 			q(5531, {	-- Betina Bigglezink
 				sourceQuest = 5522,	-- Leonid Barthalomew
 				qg = 11036,	-- Leonid Barthalomew the Revered <The Argent Dawn>
-				coord = { 81.73, 57.83, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.89, 48.29, MAP.EASTERN_PLAGUELANDS },
 				lvl = 57,
 				qi = 13761,	-- Frozen Eggs (QI!)
 			}),
@@ -128,7 +128,7 @@ instanceroot(246, {	-- Scholomance
 				description = "After completing this quest, you can return to Betina to have her give you another Gambit.",
 				sourceQuest = 5531,	-- Betina Bigglezink
 				qg = 11035,	-- Betina Bigglezink <The Argent Dawn>
-				coord = { 81.5, 59.7, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.7, 50.0, MAP.EASTERN_PLAGUELANDS },
 				lvl = 57,
 				groups = {
 					objective(1, {	-- 0/1 Vectus slain
@@ -295,7 +295,7 @@ instanceroot(246, {	-- Scholomance
 					{ "n", 11036 },	-- Leonid Barthalomew the Revered <The Argent Dawn>
 					{ "i", 13585 },	-- Keepsake of Remembrance
 				},
-				coord = { 81.7, 57.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.9, 48.3, MAP.EASTERN_PLAGUELANDS },
 				maps = { MAP.STRATHOLME },
 				lvl = 57,
 			}),
@@ -328,7 +328,7 @@ instanceroot(246, {	-- Scholomance
 			},
 			q(5529, {	-- Plagued Hatchlings
 				qg = 11035,	-- Betina Bigglezink <The Argent Dawn>
-				coord = { 81.47, 59.66, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.66, 49.94, MAP.EASTERN_PLAGUELANDS },
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/20 Plagued Hatchling slain
@@ -383,7 +383,7 @@ instanceroot(246, {	-- Scholomance
 					{ "n", 11036 },	-- Leonid Barthalomew the Revered <The Argent Dawn>
 					{ "i", 13624 },	-- Soulbound Keepsake
 				},
-				coord = { 81.7, 57.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.9, 48.3, MAP.EASTERN_PLAGUELANDS },
 				lvl = 57,
 			}),
 			q(7668, {	-- The Darkreaver Menace (Original: 1.4 till 1.7 only)

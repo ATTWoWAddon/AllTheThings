@@ -76,7 +76,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			qg = 16016,	-- Anthion Harmon
 			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
-			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
+			coord = { 26.2, 11.3, MAP.EASTERN_PLAGUELANDS },
 			maps = {
 				MAP.STRATHOLME,
 				MAP.BLACKROCK_SPIRE,
@@ -253,7 +253,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			qg = 16016,	-- Anthion Harmon
 			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
-			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
+			coord = { 26.2, 11.3, MAP.EASTERN_PLAGUELANDS },
 			maps = {
 				MAP.STRATHOLME,
 				MAP.BLACKROCK_SPIRE,
@@ -384,7 +384,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			}),
 			qg = 16016,	-- Anthion Harmon
 			sourceQuest = 9015,	-- The Challenge
-			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
+			coord = { 26.2, 11.3, MAP.EASTERN_PLAGUELANDS },
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { MAGE },
@@ -501,7 +501,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			qg = 16016,	-- Anthion Harmon
 			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
-			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
+			coord = { 26.2, 11.3, MAP.EASTERN_PLAGUELANDS },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = {
 				MAP.STRATHOLME,
@@ -755,7 +755,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			qg = 16016,	-- Anthion Harmon
 			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
-			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
+			coord = { 26.2, 11.3, MAP.EASTERN_PLAGUELANDS },
 			maps = {
 				MAP.SCHOLOMANCE,
 				MAP.STRATHOLME,
@@ -901,7 +901,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			qg = 16016,	-- Anthion Harmon
 			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
-			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
+			coord = { 26.2, 11.3, MAP.EASTERN_PLAGUELANDS },
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { ROGUE },
@@ -1073,7 +1073,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			qg = 16016,	-- Anthion Harmon
 			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
-			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
+			coord = { 26.2, 11.3, MAP.EASTERN_PLAGUELANDS },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = {
 				MAP.STRATHOLME,
@@ -1287,7 +1287,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			qg = 16016,	-- Anthion Harmon
 			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
-			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
+			coord = { 26.2, 11.3, MAP.EASTERN_PLAGUELANDS },
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARLOCK },
@@ -1412,7 +1412,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			qg = 16016,	-- Anthion Harmon
 			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 			sourceQuest = 9015,	-- The Challenge
-			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
+			coord = { 26.2, 11.3, MAP.EASTERN_PLAGUELANDS },
 			maps = {
 				MAP.SCHOLOMANCE,
 				MAP.STRATHOLME,
@@ -1575,7 +1575,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			sourceQuest = 8947,	-- Anthion's Strange Request
 			qg = 16016,	-- Anthion Harmon
 			qi = 21983,	-- Incomplete Banner of Provocation
-			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
+			coord = { 26.2, 11.3, MAP.EASTERN_PLAGUELANDS },
 			maps = {
 				MAP.DIRE_MAUL,
 				235,	-- Gordok Commons
@@ -1588,7 +1588,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 		q(8947, {	-- Anthion's Strange Request
 			sourceQuest = 8946,	-- Proof of Life
 			qg = 16016,	-- Anthion Harmon
-			coord = { 30.9, 16.8, MAP.EASTERN_PLAGUELANDS },
+			coord = { 26.2, 11.3, MAP.EASTERN_PLAGUELANDS },
 			cost = {
 				{ "i", 11371, 3 },	-- Dark Iron Bar
 				{ "i", 12810, 20 },	-- Enchanted Leather
@@ -1717,7 +1717,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				8930,	-- In Search of Anthion [HORDE]
 			},
 			qg = 16016,	-- Anthion Harmon
-			coord = { 30.85, 16.75, MAP.EASTERN_PLAGUELANDS },
+			coord = { 26.11, 11.30, MAP.EASTERN_PLAGUELANDS },
 			maps = { MAP.STRATHOLME },
 			lvl = 58,
 			groups = { i(22137) },	-- Ysida's Satchel

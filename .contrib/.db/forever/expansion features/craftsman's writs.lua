@@ -573,7 +573,7 @@ root(ROOTS.ExpansionFeatures, {
 						q(94338, {	-- Craftsman's Writ: Goblin Jumper Cables XL [Artisan]
 							qs = 264138,	-- Craftsman's Writ: Goblin Jumper Cables XL (QS!)
 							cr = 11038,	-- Caretaker Alen <The Argent Dawn>
-							coord = { 79.4, 63.8, MAP.EASTERN_PLAGUELANDS },
+							coord = { 69.8, 53.7, MAP.EASTERN_PLAGUELANDS },
 							cost = { { "i", 18587, 1 } },	-- Goblin Jumper Cables XL
 							isDaily = true,
 						}),
@@ -891,7 +891,7 @@ root(ROOTS.ExpansionFeatures, {
 						q(94347, {	-- Craftsman's Writ: Wicked Leather Bracers [Artisan]
 							qs = 264147,	-- Craftsman's Writ: Wicked Leather Bracers (QS!)
 							cr = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
-							coord = { 81.4, 60.0, MAP.EASTERN_PLAGUELANDS },
+							coord = { 71.6, 50.2, MAP.EASTERN_PLAGUELANDS },
 							cost = { { "i", 15084, 1 } },	-- Wicked Leather Bracers
 							isDaily = true,
 						}),

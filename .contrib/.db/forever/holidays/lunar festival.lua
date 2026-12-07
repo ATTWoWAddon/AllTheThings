@@ -209,7 +209,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(createHeader({
 				}),
 				q(8650, {	-- Snowcrown the Elder
 					qg = 15566,	-- Elder Snowcrown
-					coord = { 81.5, 60.5, MAP.EASTERN_PLAGUELANDS },
+					coord = { 71.7, 50.7, MAP.EASTERN_PLAGUELANDS },
 				}),
 				q(8716, {	-- Starglade the Elder
 					qg = 15596,	-- Elder Starglade
@@ -221,7 +221,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(createHeader({
 				}),
 				q(8688, {	-- Windrun the Elder
 					qg = 15592,	-- Elder Windrun
-					coord = { 39.7, 75.4, MAP.EASTERN_PLAGUELANDS },
+					coord = { 34.1, 64.1, MAP.EASTERN_PLAGUELANDS },
 				}),
 				q(8674, {	-- Winterhoof the Elder
 					qg = 15576,	-- Elder Winterhoof
@@ -331,7 +331,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(createHeader({
 			preWrathEldersHeader(ELDERS_OF_THE_DUNGEONS, {	-- Elders of the Dungeons
 				q(8727, {	-- Farwhisper the Elder
 					description = "Located inside of Stratholme in Festival Lane. Fastest route to him is from the Service Entrance and then head towards The Unforgiven on Live side.",
-					coord = { 48.1, 21.9, MAP.EASTERN_PLAGUELANDS },	-- Stratholme [Service Gate]
+					coord = { 41.6, 15.9, MAP.EASTERN_PLAGUELANDS },	-- Stratholme [Service Gate]
 					qg = 15607,	-- Elder Farwhisper
 					maps = { MAP.STRATHOLME },
 				}),

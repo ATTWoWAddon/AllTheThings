@@ -74,7 +74,7 @@ instanceroot(236, {	-- Stratholme
 			q(5263, {	-- Above and Beyond
 				sourceQuest = 5262,	-- The Truth Comes Crashing Down
 				qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
-				coord = { 81.4, 59.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Head of Baron Rivendare
@@ -97,13 +97,13 @@ instanceroot(236, {	-- Stratholme
 					{ "n", 1855 },	-- Tirion Fordring
 					{ "i", 14872 },	-- Tirion's Gift
 				},
-				coord = { 7.6, 43.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 5.2, 35.5, MAP.EASTERN_PLAGUELANDS },
 				lvl = 52,
 			}),
 			q(5243, {	-- Houses of the Holy
 				description = "When mousing over the crates, look for 'Requires: Disarm Trap'. If you see this, it's a trap and shouldn't be touched.\n\nIf you are a dwarf, use find treasure and on the mini map it will show a dot for the holy water in the crate. It will only show crates with items in it on the mini map and not bad crates.",
 				qg = 11036,	-- Leonid Barthalomew the Revered <The Argent Dawn>
-				coord = { 81.6, 57.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 48.3, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 13180, 5 } },	-- Stratholme Holy Water
 				lvl = 55,
 				sym = {{ "select", "itemID",
@@ -131,13 +131,13 @@ instanceroot(236, {	-- Stratholme
 			q(5264, {	-- Lord Maxwell Tyrosus
 				sourceQuest = 5263,	-- Above and Beyond
 				qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
-				coord = { 81.4, 59.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
 				lvl = 55,
 			}),
 			q(5781, {	-- Of Forgotten Memories
 				sourceQuest = 5742,	-- Redemption
 				qg = 1855,	-- Tirion Fordring
-				coord = { 7.4, 43.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 5.0, 35.5, MAP.EASTERN_PLAGUELANDS },
 				lvl = 52,
 				groups = {
 					objective(1, {	-- 0/1 Taelan's Hammer
@@ -145,7 +145,7 @@ instanceroot(236, {	-- Stratholme
 							{ "i",  14613 },	-- Taelan's Hammer
 							{ "o", 177240 },	-- Loose Dirt Mound
 						},
-						coord = { 29.8, 85.6, MAP.EASTERN_PLAGUELANDS },
+						coord = { 25.2, 73.3, MAP.EASTERN_PLAGUELANDS },
 						cr = 11886,	-- Mercutio Filthgorger
 					}),
 				},
@@ -153,7 +153,7 @@ instanceroot(236, {	-- Stratholme
 			q(5845, {	-- Of Lost Honor
 				sourceQuest = 5781,	-- Of Forgotten Memories
 				qg = 1855,	-- Tirion Fordring
-				coord = { 7.4, 43.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 5.0, 35.5, MAP.EASTERN_PLAGUELANDS },
 				lvl = 52,
 				groups = {
 					objective(1, {	-- 0/1 Symbol of Lost Honor
@@ -161,14 +161,14 @@ instanceroot(236, {	-- Stratholme
 							{ "i",  14625 },	-- Symbol of Lost Honor
 							{ "o", 177264 },	-- Symbol of Lost Honor
 						},
-						coord = { 71.3, 33.9, MAP.EASTERN_PLAGUELANDS },
+						coord = { 62.5, 26.7, MAP.EASTERN_PLAGUELANDS },
 					}),
 				},
 			}),
 			q(5846, {	-- Of Love and Family (1/2)
 				sourceQuest = 5845,	-- Of Lost Honor
 				qg = 1855,	-- Tirion Fordring
-				coord = { 7.4, 43.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 5.0, 35.5, MAP.EASTERN_PLAGUELANDS },
 				lvl = 52,
 			}),
 			q(5848, {	-- Of Love and Family (2/2)
@@ -188,7 +188,7 @@ instanceroot(236, {	-- Stratholme
 			q(6163, {	-- Ramstein
 				sourceQuest = 6135,	-- Duskwing, Oh How I Hate Thee...
 				qg = 11878,	-- Nathanos Blightcaller <Champion of the Banshee Queen>
-				coord = { 26.6, 74.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 22.3, 63.6, MAP.EASTERN_PLAGUELANDS },
 				races = HORDE_ONLY,
 				lvl = 55,
 				groups = {
@@ -207,7 +207,7 @@ instanceroot(236, {	-- Stratholme
 					5542,	-- Demon Dogs
 				},
 				qg = 1855,	-- Tirion Fordring
-				coord = { 7.4, 43.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 5.0, 35.5, MAP.EASTERN_PLAGUELANDS },
 				lvl = 52,
 			}),
 			q(5862, {	-- Scarlet Subterfuge
@@ -222,7 +222,7 @@ instanceroot(236, {	-- Stratholme
 			q(5213, {	-- The Active Agent
 				sourceQuest = 5212,	-- The Flesh Does Not Lie
 				qg = 11035,	-- Betina Bigglezink <The Argent Dawn>
-				coord = { 81.4, 59.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 49.9, MAP.EASTERN_PLAGUELANDS },
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Scourge Data
@@ -237,7 +237,7 @@ instanceroot(236, {	-- Stratholme
 			}),
 			q(5251, {	-- The Archivist
 				qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
-				coord = { 81.4, 59.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Archivist Galford slain
@@ -254,7 +254,7 @@ instanceroot(236, {	-- Stratholme
 					{ "n",  11034 },	-- Lord Maxwell Tyrosus <The Argent Dawn>
 					{ "o", 176317 },	-- The Argent Hold
 				},
-				coord = { 81.6, 58.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 48.4, MAP.EASTERN_PLAGUELANDS },
 				lvl = 55,
 				groups = {
 					i(13246),	-- Argent Avenger
@@ -264,7 +264,7 @@ instanceroot(236, {	-- Stratholme
 			}),
 			q(5212, {	-- The Flesh Does Not Lie
 				qg = 11035,	-- Betina Bigglezink <The Argent Dawn>
-				coord = { 81.4, 59.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 49.9, MAP.EASTERN_PLAGUELANDS },
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/10 Plagued Flesh Sample (20 in Classic)
@@ -274,7 +274,7 @@ instanceroot(236, {	-- Stratholme
 			}),
 			q(5214, {	-- The Great Ezra Grimm
 				qg = 11033,	-- Smokey LaRue
-				coord = { 81.6, 58.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 48.4, MAP.EASTERN_PLAGUELANDS },
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Grimm's Premium Tobacco
@@ -291,13 +291,13 @@ instanceroot(236, {	-- Stratholme
 			}),
 			q(5281, {	-- The Restless Souls (1/2)
 				qg = 11038,	-- Caretaker Alen <The Argent Dawn>
-				coord = { 79.6, 63.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 70.0, 53.7, MAP.EASTERN_PLAGUELANDS },
 				lvl = 55,
 			}),
 			q(5282, {	-- The Restless Souls (2/2)
 				sourceQuest = 5281,	-- The Restless Souls (1/2)
 				qg = 11140,	-- Egan
-				coord = { 14.4, 33.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 11.3, 26.5, MAP.EASTERN_PLAGUELANDS },
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/15 Souls Freed
@@ -430,7 +430,7 @@ instanceroot(236, {	-- Stratholme
 			}),
 		}),
 		n(MAIN_GATE, {
-			coord = { 30.9, 16.6, MAP.EASTERN_PLAGUELANDS },	-- Stratholme [Main Gate]
+			coord = { 26.2, 11.2, MAP.EASTERN_PLAGUELANDS },	-- Stratholme [Main Gate]
 			groups = {
 				n(ZONE_DROPS, {
 					i(12811, {	-- Righteous Orb
@@ -670,7 +670,7 @@ instanceroot(236, {	-- Stratholme
 		n(SERVICE_ENTRANCE, {
 			provider = { "o", 175369 },	-- Elders' Square Service Entrance
 			coords = {
-				{ 48.18, 21.90, MAP.EASTERN_PLAGUELANDS },	-- Stratholme [Undead Side]
+				{ 41.70, 15.94, MAP.EASTERN_PLAGUELANDS },	-- Stratholme [Undead Side]
 			},
 			attunement = { { "i", 12382 } },	-- Key to the City
 			groups = {

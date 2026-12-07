@@ -71,12 +71,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			fp(67, {	-- Light's Hope Chapel, Eastern Plaguelands
 				cr = 12617,	-- Khaelyn Steelwing <Gryphon Master>
-				coord = { 81.6, 59.2, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 49.5, MAP.EASTERN_PLAGUELANDS },
 				races = ALLIANCE_ONLY,
 			}),
 			fp(68, {	-- Light's Hope Chapel, Eastern Plaguelands
 				cr = 12636,	-- Georgia <Bat Handler>
-				coord = { 80.2, 57.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 70.5, 47.5, MAP.EASTERN_PLAGUELANDS },
 				races = HORDE_ONLY,
 			}),
 			fp(85, {	-- Northpass Tower, Eastern Plaguelands
@@ -87,7 +87,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				crs = {
 					17209,	-- William Kielar <Spectral Gryphon Master>
 				},
-				coord = { 22.2, 31.4, MAP.EASTERN_PLAGUELANDS },
+				coord = { 18.3, 24.5, MAP.EASTERN_PLAGUELANDS },
 				description = "If this tower is controlled by your faction, you can fly from this tower to the other towers your faction controls.",
 				collectible = false,
 			}),
@@ -95,9 +95,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 		lockpicking({
 			o(179498, {	-- Scarlet Footlocker
 				coords = {
-					{ 80.8, 85.2, MAP.EASTERN_PLAGUELANDS },
-					{ 83.8, 80.1, MAP.EASTERN_PLAGUELANDS },
-					{ 87.9, 82.3, MAP.EASTERN_PLAGUELANDS },
+					{ 71.1, 72.9, MAP.EASTERN_PLAGUELANDS },
+					{ 73.8, 68.3, MAP.EASTERN_PLAGUELANDS },
+					{ 77.4, 70.3, MAP.EASTERN_PLAGUELANDS },
 				},
 				requireSkill = LOCKPICKING,
 				learnedAt = 250,
@@ -107,7 +107,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(84332, {	-- A Thane's Gratitude
 				sourceQuest = 84414,	-- Send Me On Me Way
 				provider = { "o", 462236 },	-- Mysterious Chest
-				coord = { 27.4, 85.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 23.0, 73.5, MAP.EASTERN_PLAGUELANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				classes = { PALADIN },
 				lvl = 54,
@@ -117,7 +117,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			q(7621, {	-- A Warning
 				qg = 14494,	-- Eris Havenfire
-				coord = { 20.8, 18.4, MAP.EASTERN_PLAGUELANDS },
+				coord = { 17.1, 12.8, MAP.EASTERN_PLAGUELANDS },
 				classes = { PRIEST },
 				lvl = 60,
 			}),
@@ -139,13 +139,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(97986, {	-- Argent Arbiter
 				sourceQuest = 8152,	-- Rapid Escape
 				qg = 16284,	-- Argent Medic
-				coord = { 80.6, 57.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 70.9, 48.3, MAP.EASTERN_PLAGUELANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 53,
 			}),
 			q(5503, {	-- Argent Dawn Commission
 				qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
-				coord = { 81.4, 59.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
 				lvl = 50,
 				groups = {
 					i(12846),	-- Argent Dawn Commission
@@ -153,7 +153,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			q(6164, {	-- Augustus' Receipt Book
 				qg = 12384,	-- Augustus the Touched
-				coord = { 14.4, 33.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 11.3, 26.5, MAP.EASTERN_PLAGUELANDS },
 				lvl = 50,
 				groups = {
 					objective(1, {	-- 0/1 Augustus' Receipt Book
@@ -161,20 +161,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 							{ "i",  15884 },	-- Augustus' Receipt Book
 							{ "o", 177789 },	-- Augustus' Receipt Book
 						},
-						coord = { 17.5, 31.2, MAP.EASTERN_PLAGUELANDS },
+						coord = { 14.1, 24.3, MAP.EASTERN_PLAGUELANDS },
 					}),
 				},
 			}),
 			q(5152, {	-- Auntie Marlene
 				sourceQuest = 5149,	-- Pamela's Doll
 				qg = 10926,	-- Pamela Redpath
-				coord = { 36.4, 90.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 31.1, 78.0, MAP.EASTERN_PLAGUELANDS },
 				lvl = 50,
 			}),
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9131, {	-- Binding the Dreadnaught
 				qg = 16112,	-- Korfax, Champion of the Light
-				coord = { 81.8, 58.1, MAP.EASTERN_PLAGUELANDS },
+				coord = { 72.0, 48.5, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 22528, 30 } },	-- Dark Iron Scraps
 				lvl = 55,
 				groups = {
@@ -191,7 +191,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			q(5543, {	-- Blood Tinged Skies
 				qg = 1855,	-- Tirion Fordring
-				coord = { 7.6, 43.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 5.2, 35.5, MAP.EASTERN_PLAGUELANDS },
 				lvl = 52,
 				groups = {
 					objective(1, {	-- 0/30 Plaguebat slain
@@ -201,21 +201,21 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			q(9665, {	-- Bolstering Our Defenses
 				qg = 17072,	-- Emmisary Gormok
-				coord = { 80.0, 57.4, MAP.EASTERN_PLAGUELANDS },
+				coord = { 70.3, 47.9, MAP.EASTERN_PLAGUELANDS },
 				races = HORDE_ONLY,
 				lvl = 55,
 				groups = {
 					objective(1, {	-- Capture Crown Guard Tower
-						coord = { 39.7, 75.4, MAP.EASTERN_PLAGUELANDS },
+						coord = { 34.1, 64.1, MAP.EASTERN_PLAGUELANDS },
 					}),
 					objective(2, {	-- Capture Eastwall Tower
-						coord = { 67.4, 48.0, MAP.EASTERN_PLAGUELANDS },
+						coord = { 59.0, 39.4, MAP.EASTERN_PLAGUELANDS },
 					}),
 					objective(3, {	-- Capture Northpass Tower
-						coord = { 56.6, 24.4, MAP.EASTERN_PLAGUELANDS },
+						coord = { 49.3, 18.2, MAP.EASTERN_PLAGUELANDS },
 					}),
 					objective(4, {	-- Capture Plaguewood Tower
-						coord = { 22.0, 32.0, MAP.EASTERN_PLAGUELANDS },
+						coord = { 18.1, 25.0, MAP.EASTERN_PLAGUELANDS },
 					}),
 				},
 			}),
@@ -223,7 +223,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(9127, {	-- Bone Fragments
 				sourceQuest = 9126,	-- Bonescythe Digs
 				qg = 16131,	-- Rohan the Assassin
-				coord = { 81.4, 58.5, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 48.9, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 22526, 30 } },	-- Bone Fragments
 				repeatable = true,
 				lvl = 55,
@@ -235,7 +235,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9126, {	-- Bonescythe Digs
 				qg = 16131,	-- Rohan the Assassin
-				coord = { 81.4, 58.5, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 48.9, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 22526, 30 } },	-- Bone Fragments
 				lvl = 55,
 				groups = {
@@ -245,7 +245,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--]=]
 			q(5544, {	-- Carrion Grubbage
 				qg = 1855,	-- Tirion Fordring
-				coord = { 7.6, 43.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 5.2, 35.5, MAP.EASTERN_PLAGUELANDS },
 				lvl = 52,
 				groups = {
 					objective(1, {	-- 0/15 Slab of Carrion Worm Meat
@@ -265,7 +265,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					5524,	-- Chromatic Mantle of the Dawn
 				},
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
-				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
 				cost = { { "i", 12844, 25 } },	-- Argent Dawn Valor Token
 				lvl = 55,
@@ -277,7 +277,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(9129, {	-- Core of Elements
 				sourceQuest = 9128,	-- The Elemental Equation
 				qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
-				coord = { 81.5, 58.3, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 22527, 30 } },	-- Core of Elements
 				repeatable = true,
 				lvl = 55,
@@ -288,7 +288,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--]=]
 			q(5508, {	-- Corruptor's Scourgestones
 				qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
-				coord = { 81.4, 59.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 12843, 1 } },	-- Corruptor's Scourgestone
 				repeatable = true,
 				lvl = 50,
@@ -300,7 +300,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(9142, {	-- Craftsman's Writ
 				sourceQuest = 9141,	-- They Call Me "The Rooster"
 				qg = 16212,	-- Dispatch Commander Metz <The Argent Dawn>
-				coord = { 81.1, 57.5, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.3, 48.0, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 12844, 1 } },	-- Argent Dawn Valor Token
 				repeatable = true,
 				lvl = 55,
@@ -313,7 +313,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(9125, {	-- Crypt Fiend Parts
 				sourceQuest = 9124,	-- Cryptstalker Armor Doesn't Make Itself...
 				qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
-				coord = { 82.5, 58.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 72.6, 49.0, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 22525, 30 } },	-- Crypt Fiend Parts
 				repeatable = true,
 				lvl = 55,
@@ -325,7 +325,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9124, {	-- Cryptstalker Armor Doesn't Make Itself...
 				qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
-				coord = { 82.5, 58.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 72.6, 49.0, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 22525, 30 } },	-- Crypt Fiend Parts
 				lvl = 55,
 				groups = {
@@ -337,7 +337,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(9132, {	-- Dark Iron Scraps
 				sourceQuest = 9131,	-- Binding the Dreadnaught
 				qg = 16112,	-- Korfax, Champion of the Light
-				coord = { 81.8, 58.1, MAP.EASTERN_PLAGUELANDS },
+				coord = { 72.0, 48.5, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 22528, 30 } },	-- Dark Iron Scraps
 				repeatable = true,
 				lvl = 55,
@@ -349,7 +349,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(5211, {	-- Defenders of Darrowshire
 				sourceQuest = 5241,	-- Uncle Carlin
 				qg = 11063,	-- Carlin Redpath
-				coord = { 81.4, 59.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
 				lvl = 50,
 				groups = {
 					objective(1, {	-- 0/15 Darrowshire Spirits Freed
@@ -364,7 +364,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			q(5542, {	-- Demon Dogs
 				qg = 1855,	-- Tirion Fordring
-				coord = { 7.6, 43.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 5.2, 35.5, MAP.EASTERN_PLAGUELANDS },
 				lvl = 52,
 				groups = {
 					objective(1, {	-- 0/20 Plaguehound Runt slain
@@ -385,7 +385,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					6042,	-- Un-Life's Little Annoyances
 				},
 				qg = 11878,	-- Nathanos Blightcaller <Champion of the Banshee Queen>
-				coord = { 26.6, 74.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 22.3, 63.6, MAP.EASTERN_PLAGUELANDS },
 				races = HORDE_ONLY,
 				lvl = 56,
 				groups = {
@@ -400,7 +400,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9228, {	-- Epic Armaments of Battle - Exalted Amongst the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
-				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
 				cost = {
 					{ "i", 22524, 27 },	-- Insignia of the Crusade
@@ -421,7 +421,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9222, {	-- Epic Armaments of Battle - Friend of the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
-				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, FRIENDLY },	-- Argent Dawn
 				maxReputation = { FACTION_ARGENT_DAWN, HONORED },	-- Argent Dawn
 				cost = {
@@ -443,7 +443,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9224, {	-- Epic Armaments of Battle - Honored Amongst the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
-				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, HONORED },	-- Argent Dawn
 				maxReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
 				cost = {
@@ -465,7 +465,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9225, {	-- Epic Armaments of Battle - Revered Amongst the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
-				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
 				maxReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
 				cost = {
@@ -486,28 +486,28 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--]=]
 			q(9664, {	-- Establishing New Outposts
 				qg = 17069,	-- Emissary Whitebeard
-				coord = { 81.3, 59.4, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.5, 49.7, MAP.EASTERN_PLAGUELANDS },
 				races = ALLIANCE_ONLY,
 				lvl = 55,
 				groups = {
 					objective(1, {	-- Capture Crown Guard Tower
-						coord = { 39.7, 75.4, MAP.EASTERN_PLAGUELANDS },
+						coord = { 34.1, 64.1, MAP.EASTERN_PLAGUELANDS },
 					}),
 					objective(2, {	-- Capture Eastwall Tower
-						coord = { 67.4, 48.0, MAP.EASTERN_PLAGUELANDS },
+						coord = { 59.0, 39.4, MAP.EASTERN_PLAGUELANDS },
 					}),
 					objective(3, {	-- Capture Northpass Tower
-						coord = { 56.6, 24.4, MAP.EASTERN_PLAGUELANDS },
+						coord = { 49.3, 18.2, MAP.EASTERN_PLAGUELANDS },
 					}),
 					objective(4, {	-- Capture Plaguewood Tower
-						coord = { 22.0, 32.0, MAP.EASTERN_PLAGUELANDS },
+						coord = { 18.1, 25.0, MAP.EASTERN_PLAGUELANDS },
 					}),
 				},
 			}),
 			q(5246, {	-- Fragments of the Past (1/2)
 				sourceQuest = 5245,	-- Troubled Spirits of Kel'Theril
 				qg = 10304,	-- Aurora Skycaller
-				coord = { 53.4, 22.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 46.4, 16.0, MAP.EASTERN_PLAGUELANDS },
 				maps = { MAP.AZSHARA },
 				races = ALLIANCE_ONLY,
 				lvl = 53,
@@ -524,7 +524,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(5247, {	-- Fragments of the Past (2/2)
 				sourceQuest = 5246,	-- Fragments of the Past (1/2)
 				qg = 10304,	-- Aurora Skycaller
-				coord = { 53.4, 22.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 46.4, 16.0, MAP.EASTERN_PLAGUELANDS },
 				maps = { MAP.DIRE_MAUL, MAP.FERALAS, MAP.UNGORO_CRATER },
 				cost = {
 					{ "i", 12655, 1 },	-- Enchanted Thorium Bar
@@ -549,14 +549,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					{ "o", 177675 },	-- Mound of Dirt
 				},
 				coords = {
-					{ 27.3, 85.3, MAP.EASTERN_PLAGUELANDS },
-					{ 28.1, 86.1, MAP.EASTERN_PLAGUELANDS },
+					{ 22.9, 73.0, MAP.EASTERN_PLAGUELANDS },
+					{ 23.6, 73.7, MAP.EASTERN_PLAGUELANDS },
 				},
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Hameya's Key
 						provider = { "i", 15767 },	-- Hameya's Key
-						coord = { 70.6, 18.8, MAP.EASTERN_PLAGUELANDS },
+						coord = { 61.9, 13.1, MAP.EASTERN_PLAGUELANDS },
 						cr = 12248,	-- Infiltrator Hameya
 					}),
 					i(15814),	-- Hameya's Slayer
@@ -566,7 +566,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(5168, {	-- Heroes of Darrowshire
 				sourceQuest = 5210,	-- Brother Carlin
 				qg = 11063,	-- Carlin Redpath
-				coord = { 81.4, 59.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
 				maps = { MAP.WESTERN_PLAGUELANDS },
 				lvl = 50,
 				groups = {
@@ -593,7 +593,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					{ "o", 177544 },	-- Joseph's Chest
 					{ "i",  15328 },	-- Joseph's Key
 				},
-				coord = { 36.4, 90.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 31.1, 78.0, MAP.EASTERN_PLAGUELANDS },
 				lvl = 50,
 				groups = {
 					i(15855),	-- Ring of Protection
@@ -603,7 +603,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			q(5509, {	-- Invader's Scourgestones
 				qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
-				coord = { 81.4, 59.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 12841, 10 } },	-- Invader's Scourgestone
 				repeatable = true,
 				lvl = 50,
@@ -613,7 +613,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			q(5513, {	-- Mantles of the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
-				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
 				cost = { { "i", 12844, 10 } },	-- Argent Dawn Valor Token
 				lvl = 55,
@@ -625,7 +625,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					5154,	-- The Annals of Darrowshire
 				},
 				qg = 11063,	-- Carlin Redpath
-				coord = { 81.4, 59.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
 				lvl = 50,
 				groups = {
 					objective(1, {	-- 0/5 Resonating Skull
@@ -641,7 +641,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			q(5510, {	-- Minion's Scourgestones
 				qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
-				coord = { 81.4, 59.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 12840, 20 } },	-- Minion's Scourgestone
 				repeatable = true,
 				lvl = 50,
@@ -654,7 +654,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					6145,	-- The Crimson Courier
 				},
 				qg = 11878,	-- Nathanos Blightcaller <Champion of the Banshee Queen>
-				coord = { 26.6, 74.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 22.3, 63.6, MAP.EASTERN_PLAGUELANDS },
 				races = HORDE_ONLY,
 				lvl = 56,
 				groups = {
@@ -672,7 +672,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(84319, {	-- Oh No Ye Don't!
 				sourceQuest = 84318,	-- Oi!
 				qg = 228619,	-- Orthas <Dwarven Spirit>
-				coord = { 61.3, 69.2, MAP.EASTERN_PLAGUELANDS },
+				coord = { 53.5, 58.5, MAP.EASTERN_PLAGUELANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				classes = { PALADIN },
 				lvl = 54,
@@ -690,7 +690,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				description = "Orthas appears after you kill a Slack-Jawed Ghoul, a dwarf-sized ghoul that wanders the zone.",
 				qg = 228619,	-- Orthas <Dwarven Spirit>
 				qi = 227687,	-- Orthas' Favorite Gold Tooth (PQI!)
-				coord = { 39.6, 66.3, MAP.EASTERN_PLAGUELANDS },
+				coord = { 34.0, 55.9, MAP.EASTERN_PLAGUELANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				classes = { PALADIN },
 				lvl = 54,
@@ -700,13 +700,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 							{ "i", 227686 },	-- Ornate Warhammer
 							{ "o", 461639 },	-- Orthas' Hammer
 						},
-						coord = { 61.3, 69.2, MAP.EASTERN_PLAGUELANDS },
+						coord = { 53.5, 58.5, MAP.EASTERN_PLAGUELANDS },
 					}),
 				},
 			}),
 			q(97988, {	-- Orgrimmar's Windshapers
 				qg = 11706,	-- Adon
-				coord = { 58.4, 17.2, MAP.EASTERN_PLAGUELANDS },
+				coord = { 50.9, 11.7, MAP.EASTERN_PLAGUELANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 53,
@@ -721,7 +721,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					5601,	-- Sister Pamela
 				},
 				qg = 10926,	-- Pamela Redpath
-				coord = { 36.4, 90.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 31.1, 78.0, MAP.EASTERN_PLAGUELANDS },
 				lvl = 50,
 				groups = {
 					objective(1, {	-- 0/1 Pamela's Doll
@@ -746,20 +746,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				sourceQuest = 5206,	-- Marauders of Darrowshire
 				qg = 11063,	-- Carlin Redpath
 				qi = 15314,	-- Bundle of Relics
-				coord = { 81.4, 59.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
 				lvl = 50,
 			}),
 			q(6147, {	-- Return to Nathanos
 				sourceQuest = 6146,	-- Nathanos' Ruse
 				qg = 11898,	-- Crusader Lord Valdelmar
-				coord = { 88.2, 86.2, MAP.EASTERN_PLAGUELANDS },
+				coord = { 77.7, 73.8, MAP.EASTERN_PLAGUELANDS },
 				races = HORDE_ONLY,
 				lvl = 56,
 			}),
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9136, {	-- Savage Flora
 				qg = 16135,	-- Rayne <Cenarion Circle>
-				coord = { 81.2, 59.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.4, 49.3, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 22529, 30 } },	-- Savage Frond
 				lvl = 55,
 				groups = {
@@ -772,7 +772,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(9137, {	-- Savage Fronds
 				sourceQuest = 9136,	-- Savage Flora
 				qg = 16135,	-- Rayne <Cenarion Circle>
-				coord = { 81.2, 59.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.4, 49.3, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 22529, 30 } },	-- Savage Frond
 				repeatable = true,
 				lvl = 55,
@@ -785,21 +785,21 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(84414, {	-- Send Me On Me Way
 				sourceQuest = 84330,	-- A Wee Bit O' Necromancy
 				qg = 229018,	-- Rotting Dwarf Corpse
-				coord = { 27.4, 85.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 23.0, 73.5, MAP.EASTERN_PLAGUELANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				classes = { PALADIN },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Send Orthas' Spirit On His Way
 						provider = { "o", 462236 },	-- Mysterious Chest
-						coord = { 27.4, 85.8, MAP.EASTERN_PLAGUELANDS },
+						coord = { 23.0, 73.5, MAP.EASTERN_PLAGUELANDS },
 					}),
 				},
 			}),
 			q(97987, {	-- Stormwind's High Order
 				sourceQuest = 98109,	-- Bleeding Edge
 				qg = 11706,	-- Adon
-				coord = { 58.4, 17.2, MAP.EASTERN_PLAGUELANDS },
+				coord = { 50.9, 11.7, MAP.EASTERN_PLAGUELANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 53,
@@ -811,7 +811,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9227, {	-- Superior Armaments of Battle - Exalted Amongst the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
-				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
 				cost = {
 					{ "i", 22524, 6 },	-- Insignia of the Crusade
@@ -832,7 +832,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9221, {	-- Superior Armaments of Battle - Friend of the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
-				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, FRIENDLY },	-- Argent Dawn
 				maxReputation = { FACTION_ARGENT_DAWN, HONORED },	-- Argent Dawn
 				cost = {
@@ -854,7 +854,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9223, {	-- Superior Armaments of Battle - Honored Amongst the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
-				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, HONORED },	-- Argent Dawn
 				maxReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
 				cost = {
@@ -876,7 +876,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9226, {	-- Superior Armaments of Battle - Revered Amongst the Dawn
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
-				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
 				maxReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
 				cost = {
@@ -897,7 +897,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--]=]
 			q(6026, {	-- That's Asking A Lot
 				qg = 11033,	-- Smokey LaRue
-				coord = { 80.6, 58.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 70.9, 48.4, MAP.EASTERN_PLAGUELANDS },
 				cost = {
 					{ "i", 10562, 8 },	-- Hi-Explosive Bomb
 					{ "i", 10560, 8 },	-- Unstable Trigger
@@ -910,7 +910,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				sourceQuest = 7621,	-- A Warning
 				qg = 14494,	-- Eris Havenfire
 				qi = 18659,	-- Splinter of Nordrassil
-				coord = { 20.8, 18.4, MAP.EASTERN_PLAGUELANDS },
+				coord = { 17.1, 12.8, MAP.EASTERN_PLAGUELANDS },
 				cost = {
 					{ "i", 18646, 1 },	-- The Eye of Divinity
 					{ "i", 18665, 1 },	-- The Eye of Shadow
@@ -933,7 +933,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 							{ "n", 10936 },	-- Joseph Redpath
 							{ "i", 15209 },	-- Relic Bundle
 						},
-						coord = { 39.0, 91.2, MAP.EASTERN_PLAGUELANDS },
+						coord = { 33.4, 78.3, MAP.EASTERN_PLAGUELANDS },
 					}),
 					i(15723),	-- Tea with Sugar
 				},
@@ -944,7 +944,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					6136,	-- The Corpulent One
 				},
 				qg = 11878,	-- Nathanos Blightcaller <Champion of the Banshee Queen>
-				coord = { 26.6, 74.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 22.3, 63.6, MAP.EASTERN_PLAGUELANDS },
 				maps = { MAP.UNDERCITY },
 				races = HORDE_ONLY,
 				lvl = 56,
@@ -958,7 +958,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(6136, {	-- The Corpulent One
 				qg = 11878,	-- Nathanos Blightcaller <Champion of the Banshee Queen>
 				sourceQuest = 6133,	-- The Ranger Lord's Behest
-				coord = { 26.6, 74.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 22.3, 63.6, MAP.EASTERN_PLAGUELANDS },
 				races = HORDE_ONLY,
 				lvl = 56,
 				groups = {
@@ -988,7 +988,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9128, {	-- The Elemental Equation
 				qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
-				coord = { 81.5, 58.3, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 22527, 30 } },	-- Core of Elements
 				lvl = 55,
 				groups = {
@@ -999,7 +999,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9211, {	-- The Ice Guard
 				qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
-				coord = { 81.4, 58.2, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 48.6, MAP.EASTERN_PLAGUELANDS },
 				cost = {
 					{ "i", 22524, 10 },	-- Insignia of the Crusade
 					{ "g", 300000 },	-- 30g
@@ -1013,7 +1013,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--]=]
 			q(6133, {	-- The Ranger Lord's Behest
 				qg = 11878,	-- Nathanos Blightcaller <Champion of the Banshee Queen>
-				coord = { 26.6, 74.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 22.3, 63.6, MAP.EASTERN_PLAGUELANDS },
 				races = HORDE_ONLY,
 				lvl = 54,
 				groups = {
@@ -1031,14 +1031,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 							{ "i",  15847 },	-- Quel'Thalas Registry
 							{ "o", 177747 },	-- Quel'Thalas Registry
 						},
-						coord = { 52.1, 18.5, MAP.EASTERN_PLAGUELANDS },
+						coord = { 45.2, 12.9, MAP.EASTERN_PLAGUELANDS },
 					}),
 				},
 			}),
 			q(6148, {	-- The Scarlet Oracle, Demetria
 				sourceQuest = 6147,	-- Return to Nathanos
 				qg = 11878,	-- Nathanos Blightcaller <Champion of the Banshee Queen>
-				coord = { 26.6, 74.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 22.3, 63.6, MAP.EASTERN_PLAGUELANDS },
 				races = HORDE_ONLY,
 				lvl = 56,
 				groups = {
@@ -1053,7 +1053,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9213, {	-- The Shadow Guard
 				qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
-				coord = { 81.4, 58.2, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 48.6, MAP.EASTERN_PLAGUELANDS },
 				cost = {
 					{ "i", 22524, 10 },	-- Insignia of the Crusade
 					{ "g", 300000 },	-- 30g
@@ -1068,7 +1068,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--[=[ Naxxramas patch, not in Forever yet
 			q(9141, {	-- They Call Me "The Rooster"
 				qg = 16212,	-- Dispatch Commander Metz <The Argent Dawn>
-				coord = { 81.1, 57.5, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.3, 48.0, MAP.EASTERN_PLAGUELANDS },
 				cost = { { "i", 12844, 1 } },	-- Argent Dawn Valor Token
 				lvl = 55,
 				groups = {
@@ -1078,7 +1078,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--]=]
 			q(6022, {	-- To Kill With Purpose
 				qg = 11878,	-- Nathanos Blightcaller <Champion of the Banshee Queen>
-				coord = { 26.6, 74.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 22.3, 63.6, MAP.EASTERN_PLAGUELANDS },
 				races = HORDE_ONLY,
 				lvl = 54,
 				groups = {
@@ -1110,13 +1110,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				sourceQuest = 5247,	-- Fragments of the Past
 				qg = 10304,	-- Aurora Skycaller
 				qi = 13347,	-- Crystal of Zin-Malor
-				coord = { 53.4, 22.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 46.4, 16.0, MAP.EASTERN_PLAGUELANDS },
 				races = ALLIANCE_ONLY,
 				lvl = 53,
 			}),
 			q(6042, {	-- Un-Life's Little Annoyances
 				qg = 11878,	-- Nathanos Blightcaller <Champion of the Banshee Queen>
-				coord = { 26.6, 74.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 22.3, 63.6, MAP.EASTERN_PLAGUELANDS },
 				races = HORDE_ONLY,
 				lvl = 54,
 				groups = {
@@ -1131,13 +1131,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(5241, {	-- Uncle Carlin
 				sourceQuest = 5149,	-- Pamela's Doll
 				qg = 10926,	-- Pamela Redpath
-				coord = { 36.4, 90.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 31.1, 78.0, MAP.EASTERN_PLAGUELANDS },
 				lvl = 50,
 			}),
 			q(5181, {	-- Villains of Darrowshire
 				sourceQuest = 5210,	-- Brother Carlin
 				qg = 11063,	-- Carlin Redpath
-				coord = { 81.4, 59.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
 				lvl = 50,
 				groups = {
 					objective(1, {	-- 0/1 Skull of Horgus
@@ -1145,21 +1145,21 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 							{ "i",  12956 },	-- Skull of Horgus
 							{ "o", 176208 },	-- Horgus' Skull
 						},
-						coord = { 51.1, 49.9, MAP.EASTERN_PLAGUELANDS },
+						coord = { 44.3, 41.2, MAP.EASTERN_PLAGUELANDS },
 					}),
 					objective(2, {	-- 0/1 Shattered Sword of Marduk
 						providers = {
 							{ "i",  12957 },	-- Shattered Sword of Marduk
 							{ "o", 176209 },	-- Shattered Sword of Marduk
 						},
-						coord = { 53.9, 65.8, MAP.EASTERN_PLAGUELANDS },
+						coord = { 46.9, 55.5, MAP.EASTERN_PLAGUELANDS },
 					}),
 				},
 			}),
 			q(6041, {	-- When Smokey Sings, I Get Violent
 				sourceQuest = 6026,	-- That's Asking A Lot
 				qg = 11033,	-- Smokey LaRue
-				coord = { 80.6, 58.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 70.9, 48.4, MAP.EASTERN_PLAGUELANDS },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/8 Scourge Structures Destroyed
@@ -1178,7 +1178,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(9165, {	-- Writ of Safe Passage
 				description = "Twice per day, Guard Didier starts a caravan westward. Simply protect him and the mules, but if any of them die, it's over. After the caravan arrives at its destination, he will offer this quest.",
 				qg = 16226,	-- Guard Didier <Brotherhood of the Light>
-				coord = { 80.0, 58.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 70.3, 48.4, MAP.EASTERN_PLAGUELANDS },
 				repeatable = true,
 				lvl = 55,
 				groups = {
@@ -1192,12 +1192,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			--]=]
 			q(6021, {	-- Zaeldarr the Outcast
 				qg = 11038,	-- Caretaker Alen <The Argent Dawn>
-				coord = { 79.4, 63.8, MAP.EASTERN_PLAGUELANDS },
+				coord = { 69.8, 53.7, MAP.EASTERN_PLAGUELANDS },
 				lvl = 50,
 				groups = {
 					objective(1, {	-- 0/1 Zaeldarr's Head
 						provider = { "i", 15785 },	-- Zaeldarr's Head
-						coord = { 27.6, 85.2, MAP.EASTERN_PLAGUELANDS },
+						coord = { 23.2, 72.9, MAP.EASTERN_PLAGUELANDS },
 						cr = 12250,	-- Zaeldarr the Outcast
 					}),
 				},
@@ -1205,7 +1205,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 		}),
 		n(RARES, {
 			n(10824, {	-- Death-Hunter Hawkspear [CATA+] / Ranger Lord Hawkspear
-				coord = { 53.4, 16.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 46.4, 10.6, MAP.EASTERN_PLAGUELANDS },
 				groups = {
 					i(284157, {	-- Ranger Lord's Longsword
 						timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1214,9 +1214,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			n(10827, {	-- Deathspeaker Selendre <Cult of the Damned>
 				coords = {
-					{ 41.4, 49.2, MAP.EASTERN_PLAGUELANDS },
-					{ 82.8, 40.0, MAP.EASTERN_PLAGUELANDS },
-					{ 85.8, 46.2, MAP.EASTERN_PLAGUELANDS },
+					{ 35.6, 40.5, MAP.EASTERN_PLAGUELANDS },
+					{ 72.9, 32.2, MAP.EASTERN_PLAGUELANDS },
+					{ 75.6, 37.8, MAP.EASTERN_PLAGUELANDS },
 				},
 				groups = {
 					i(284104, {	-- Cultist's Cuffs
@@ -1226,12 +1226,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			n(10817, {	-- Duggan Wildhammer
 				coords = {
-					{ 49.4, 63.2, MAP.EASTERN_PLAGUELANDS },
-					{ 41.8, 69.8, MAP.EASTERN_PLAGUELANDS },
-					{ 32.8, 83.0, MAP.EASTERN_PLAGUELANDS },
-					{ 25.8, 88.6, MAP.EASTERN_PLAGUELANDS },
-					{ 19.8, 64.4, MAP.EASTERN_PLAGUELANDS },
-					{ 15.8, 79.2, MAP.EASTERN_PLAGUELANDS },
+					{ 42.8, 53.1, MAP.EASTERN_PLAGUELANDS },
+					{ 36.0, 59.1, MAP.EASTERN_PLAGUELANDS },
+					{ 27.9, 71.0, MAP.EASTERN_PLAGUELANDS },
+					{ 21.6, 76.0, MAP.EASTERN_PLAGUELANDS },
+					{ 16.2, 54.2, MAP.EASTERN_PLAGUELANDS },
+					{ 12.6, 67.5, MAP.EASTERN_PLAGUELANDS },
 				},
 				races = HORDE_ONLY,
 				groups = {
@@ -1242,13 +1242,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			n(10825, {	-- Gish the Unmoving
 				coords = {
-					{ 51.6, 43.8, MAP.EASTERN_PLAGUELANDS },
-					{ 53.6, 44.6, MAP.EASTERN_PLAGUELANDS },
-					{ 54.8, 50.6, MAP.EASTERN_PLAGUELANDS },
-					{ 57.0, 53.8, MAP.EASTERN_PLAGUELANDS },
-					{ 63.0, 55.6, MAP.EASTERN_PLAGUELANDS },
-					{ 67.0, 57.0, MAP.EASTERN_PLAGUELANDS },
-					{ 72.6, 56.8, MAP.EASTERN_PLAGUELANDS },
+					{ 44.8, 35.7, MAP.EASTERN_PLAGUELANDS },
+					{ 46.6, 36.4, MAP.EASTERN_PLAGUELANDS },
+					{ 47.7, 41.8, MAP.EASTERN_PLAGUELANDS },
+					{ 49.6, 44.7, MAP.EASTERN_PLAGUELANDS },
+					{ 55.0, 46.3, MAP.EASTERN_PLAGUELANDS },
+					{ 58.6, 47.5, MAP.EASTERN_PLAGUELANDS },
+					{ 63.7, 47.4, MAP.EASTERN_PLAGUELANDS },
 				},
 				groups = {
 					i(284154, {	-- Unmovable Sabatons
@@ -1258,9 +1258,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			n(10821, {	-- Hed'mush the Rotting
 				coords = {
-					{ 55.6, 25.4, MAP.EASTERN_PLAGUELANDS },
-					{ 67.4, 50.2, MAP.EASTERN_PLAGUELANDS },
-					{ 39.0, 74.6, MAP.EASTERN_PLAGUELANDS },
+					{ 48.4, 19.1, MAP.EASTERN_PLAGUELANDS },
+					{ 59.0, 41.4, MAP.EASTERN_PLAGUELANDS },
+					{ 33.4, 63.4, MAP.EASTERN_PLAGUELANDS },
 				},
 				groups = {
 					i(284161, {	-- Treads of Rotting Flesh
@@ -1270,8 +1270,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			n(10828, {	-- Lynnia Abbendis <The Fallen Hope> [CATA+] / High General Abbendis
 				coords = {
-					{ 80.6, 85.6, MAP.EASTERN_PLAGUELANDS },
-					{ 88.4, 86.6, MAP.EASTERN_PLAGUELANDS },
+					{ 70.9, 73.3, MAP.EASTERN_PLAGUELANDS },
+					{ 77.9, 74.2, MAP.EASTERN_PLAGUELANDS },
 				},
 				groups = {
 					i(284164, {	-- Scarlet Hearthstone (TOY!)
@@ -1281,11 +1281,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			n(10826, {	-- Lord Darkscythe
 				coords = {
-					{ 26.0, 33.4, MAP.EASTERN_PLAGUELANDS },
-					{ 35.0, 24.8, MAP.EASTERN_PLAGUELANDS },
-					{ 39.2, 27.0, MAP.EASTERN_PLAGUELANDS },
-					{ 43.6, 28.8, MAP.EASTERN_PLAGUELANDS },
-					{ 40.0, 36.4, MAP.EASTERN_PLAGUELANDS },
+					{ 21.7, 26.3, MAP.EASTERN_PLAGUELANDS },
+					{ 29.8, 18.6, MAP.EASTERN_PLAGUELANDS },
+					{ 33.6, 20.5, MAP.EASTERN_PLAGUELANDS },
+					{ 37.6, 22.2, MAP.EASTERN_PLAGUELANDS },
+					{ 34.3, 29.0, MAP.EASTERN_PLAGUELANDS },
 				},
 				groups = {
 					i(16039),	-- Ta'Kierthan Songblade
@@ -1295,19 +1295,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			n(16184, {	-- Nerubian Overseer
 				isBounty = true,
 				coords = {
-					{ 7.4, 43.6, MAP.EASTERN_PLAGUELANDS },
-					{ 9.6, 37.8, MAP.EASTERN_PLAGUELANDS },
-					{ 15.2, 32.6, MAP.EASTERN_PLAGUELANDS },
-					{ 20.2, 31.6, MAP.EASTERN_PLAGUELANDS },
+					{ 5.0, 35.5, MAP.EASTERN_PLAGUELANDS },
+					{ 7.0, 30.3, MAP.EASTERN_PLAGUELANDS },
+					{ 12.0, 25.6, MAP.EASTERN_PLAGUELANDS },
+					{ 16.5, 24.7, MAP.EASTERN_PLAGUELANDS },
 				},
 			}),
 			--]=]
 			n(10822, {	-- Warlord Thresh'jin
 				coords = {
-					{ 65.6, 21.8, MAP.EASTERN_PLAGUELANDS },
-					{ 68.8, 20.8, MAP.EASTERN_PLAGUELANDS },
-					{ 70.8, 19.8, MAP.EASTERN_PLAGUELANDS },
-					{ 72.4, 13.0, MAP.EASTERN_PLAGUELANDS },
+					{ 57.4, 15.9, MAP.EASTERN_PLAGUELANDS },
+					{ 60.3, 15.0, MAP.EASTERN_PLAGUELANDS },
+					{ 62.1, 14.0, MAP.EASTERN_PLAGUELANDS },
+					{ 63.5, 7.9, MAP.EASTERN_PLAGUELANDS },
 				},
 				groups = {
 					i(284158, {	-- Mossflayer Warlord's Girdle
@@ -1317,10 +1317,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			n(10823, {	-- Zul'Brin Warpbranch
 				coords = {
-					{ 68.2, 21.2, MAP.EASTERN_PLAGUELANDS },
-					{ 69.4, 16.4, MAP.EASTERN_PLAGUELANDS },
-					{ 72.6, 18.8, MAP.EASTERN_PLAGUELANDS },
-					{ 72.6, 13.4, MAP.EASTERN_PLAGUELANDS },
+					{ 59.7, 15.3, MAP.EASTERN_PLAGUELANDS },
+					{ 60.8, 11.0, MAP.EASTERN_PLAGUELANDS },
+					{ 63.7, 13.1, MAP.EASTERN_PLAGUELANDS },
+					{ 63.7, 8.3, MAP.EASTERN_PLAGUELANDS },
 				},
 				groups = {
 					i(284162, {	-- Mossflayer Witchdoctor's Robe
@@ -1391,139 +1391,133 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				description = "This item can be found sporatically on the ground in the Plaguelands.",
 				coords = {
 					-- Plaguewood
-					{ 34.5, 25.8, MAP.EASTERN_PLAGUELANDS },
-					{ 38.8, 26.7, MAP.EASTERN_PLAGUELANDS },
-					{ 33.6, 32.6, MAP.EASTERN_PLAGUELANDS },
-					{ 38.5, 31.1, MAP.EASTERN_PLAGUELANDS },
-					{ 36.7, 38.1, MAP.EASTERN_PLAGUELANDS },
-					{ 38.9, 36.1, MAP.EASTERN_PLAGUELANDS },
-					{ 44.9, 32.9, MAP.EASTERN_PLAGUELANDS },
-					{ 49.1, 35.5, MAP.EASTERN_PLAGUELANDS },
+					{ 29.4, 19.5, MAP.EASTERN_PLAGUELANDS },
+					{ 33.3, 20.3, MAP.EASTERN_PLAGUELANDS },
+					{ 28.6, 25.6, MAP.EASTERN_PLAGUELANDS },
+					{ 33.0, 24.2, MAP.EASTERN_PLAGUELANDS },
+					{ 31.4, 30.5, MAP.EASTERN_PLAGUELANDS },
+					{ 33.4, 28.7, MAP.EASTERN_PLAGUELANDS },
+					{ 38.8, 25.8, MAP.EASTERN_PLAGUELANDS },
+					{ 42.5, 28.2, MAP.EASTERN_PLAGUELANDS },
 
 					-- Blackwood Lake
-					{ 47.5, 40.8, MAP.EASTERN_PLAGUELANDS },
-					{ 50.3, 45.5, MAP.EASTERN_PLAGUELANDS },
-					{ 53.5, 50.7, MAP.EASTERN_PLAGUELANDS },
+					{ 41.1, 33.0, MAP.EASTERN_PLAGUELANDS },
+					{ 43.6, 37.2, MAP.EASTERN_PLAGUELANDS },
+					{ 46.5, 41.9, MAP.EASTERN_PLAGUELANDS },
 
 					-- Light's Hope
-					{ 66.1, 53.1, MAP.EASTERN_PLAGUELANDS },
-					{ 73.8, 51.1, MAP.EASTERN_PLAGUELANDS },
-					{ 76.2, 50.7, MAP.EASTERN_PLAGUELANDS },
-					{ 75.6, 55.3, MAP.EASTERN_PLAGUELANDS },
-					{ 74.7, 58.7, MAP.EASTERN_PLAGUELANDS },
-					{ 78.5, 57.5, MAP.EASTERN_PLAGUELANDS },
-					{ 80.5, 59.6, MAP.EASTERN_PLAGUELANDS },
-					{ 78.7, 67.3, MAP.EASTERN_PLAGUELANDS },
+					{ 57.8, 44.0, MAP.EASTERN_PLAGUELANDS },
+					{ 64.8, 42.2, MAP.EASTERN_PLAGUELANDS },
+					{ 66.9, 41.9, MAP.EASTERN_PLAGUELANDS },
+					{ 66.4, 46.0, MAP.EASTERN_PLAGUELANDS },
+					{ 65.6, 49.1, MAP.EASTERN_PLAGUELANDS },
+					{ 69.0, 48.0, MAP.EASTERN_PLAGUELANDS },
+					{ 70.8, 49.9, MAP.EASTERN_PLAGUELANDS },
+					{ 69.2, 56.8, MAP.EASTERN_PLAGUELANDS },
 
 					-- Tirion's House
-					{ 7.1, 50.7, MAP.EASTERN_PLAGUELANDS },
-					{ 8.1, 54.4, MAP.EASTERN_PLAGUELANDS },
-					{ 14.2, 64.7, MAP.EASTERN_PLAGUELANDS },
-					{ 20.0, 60.9, MAP.EASTERN_PLAGUELANDS },
-					{ 20.5, 66.9, MAP.EASTERN_PLAGUELANDS },
+					{ 4.7, 41.9, MAP.EASTERN_PLAGUELANDS },
+					{ 5.6, 45.2, MAP.EASTERN_PLAGUELANDS },
+					{ 11.1, 54.5, MAP.EASTERN_PLAGUELANDS },
+					{ 16.3, 51.1, MAP.EASTERN_PLAGUELANDS },
+					{ 16.8, 56.5, MAP.EASTERN_PLAGUELANDS },
 
 					-- Crypt
-					{ 22.1, 85.0, MAP.EASTERN_PLAGUELANDS },
-					{ 24.3, 88.2, MAP.EASTERN_PLAGUELANDS },
-					{ 28.8, 85.9, MAP.EASTERN_PLAGUELANDS },
+					{ 18.2, 72.8, MAP.EASTERN_PLAGUELANDS },
+					{ 20.2, 75.6, MAP.EASTERN_PLAGUELANDS },
+					{ 24.3, 73.6, MAP.EASTERN_PLAGUELANDS },
 
 					-- Nathanos's House
-					{ 31.5, 73.9, MAP.EASTERN_PLAGUELANDS },
-					{ 27.3, 64.0, MAP.EASTERN_PLAGUELANDS },
-					{ 30.9, 65.5, MAP.EASTERN_PLAGUELANDS },
-					{ 26.7, 69.5, MAP.EASTERN_PLAGUELANDS },
-					{ 26.3, 70.5, MAP.EASTERN_PLAGUELANDS },
-					{ 26.0, 74.7, MAP.EASTERN_PLAGUELANDS },
-					{ 27.1, 75.5, MAP.EASTERN_PLAGUELANDS },
-					{ 32.0, 71.0, MAP.EASTERN_PLAGUELANDS },
-					{ 34.3, 67.8, MAP.EASTERN_PLAGUELANDS },
-					{ 29.2, 78.8, MAP.EASTERN_PLAGUELANDS },
-					{ 37.1, 65.7, MAP.EASTERN_PLAGUELANDS },
-					{ 37.6, 68.5, MAP.EASTERN_PLAGUELANDS },
-					{ 36.9, 70.6, MAP.EASTERN_PLAGUELANDS },
-					{ 35.9, 75.8, MAP.EASTERN_PLAGUELANDS },
-					{ 24.5, 76.9, MAP.EASTERN_PLAGUELANDS },
-					{ 34.0, 80.2, MAP.EASTERN_PLAGUELANDS },
+					{ 26.7, 62.8, MAP.EASTERN_PLAGUELANDS },
+					{ 22.9, 53.8, MAP.EASTERN_PLAGUELANDS },
+					{ 26.2, 55.2, MAP.EASTERN_PLAGUELANDS },
+					{ 22.4, 58.8, MAP.EASTERN_PLAGUELANDS },
+					{ 22.0, 59.7, MAP.EASTERN_PLAGUELANDS },
+					{ 21.7, 63.5, MAP.EASTERN_PLAGUELANDS },
+					{ 22.7, 64.2, MAP.EASTERN_PLAGUELANDS },
+					{ 27.1, 60.2, MAP.EASTERN_PLAGUELANDS },
+					{ 29.2, 57.3, MAP.EASTERN_PLAGUELANDS },
+					{ 24.6, 67.2, MAP.EASTERN_PLAGUELANDS },
+					{ 31.7, 55.4, MAP.EASTERN_PLAGUELANDS },
+					{ 32.2, 57.9, MAP.EASTERN_PLAGUELANDS },
+					{ 31.6, 59.8, MAP.EASTERN_PLAGUELANDS },
+					{ 30.7, 64.5, MAP.EASTERN_PLAGUELANDS },
+					{ 20.4, 65.5, MAP.EASTERN_PLAGUELANDS },
+					{ 28.9, 68.4, MAP.EASTERN_PLAGUELANDS },
 
 					-- Mushroom Kingdom
-					{ 40.0, 49.9, MAP.EASTERN_PLAGUELANDS },
-					{ 38.5, 54.0, MAP.EASTERN_PLAGUELANDS },
+					{ 34.3, 41.2, MAP.EASTERN_PLAGUELANDS },
+					{ 33.0, 44.8, MAP.EASTERN_PLAGUELANDS },
 
 					-- The Infectis Scar
-					{ 41.5, 65.7, MAP.EASTERN_PLAGUELANDS },
-					{ 46.3, 64.0, MAP.EASTERN_PLAGUELANDS },
-					{ 55.5, 58.7, MAP.EASTERN_PLAGUELANDS },
-					{ 41.5, 79.7, MAP.EASTERN_PLAGUELANDS },
-					{ 42.5, 75.7, MAP.EASTERN_PLAGUELANDS },
-					{ 48.9, 67.2, MAP.EASTERN_PLAGUELANDS },
-					{ 46.2, 70.8, MAP.EASTERN_PLAGUELANDS },
-					{ 46.5, 74.8, MAP.EASTERN_PLAGUELANDS },
-					{ 47.9, 80.0, MAP.EASTERN_PLAGUELANDS },
-					{ 50.5, 77.3, MAP.EASTERN_PLAGUELANDS },
-					{ 51.8, 70.3, MAP.EASTERN_PLAGUELANDS },
-					{ 56.2, 63.9, MAP.EASTERN_PLAGUELANDS },
-					{ 59.3, 62.2, MAP.EASTERN_PLAGUELANDS },
-					{ 58.5, 64.9, MAP.EASTERN_PLAGUELANDS },
-					{ 59.9, 67.5, MAP.EASTERN_PLAGUELANDS },
-					{ 57.5, 72.0, MAP.EASTERN_PLAGUELANDS },
-					{ 61.8, 70.2, MAP.EASTERN_PLAGUELANDS },
-					{ 63.6, 67.7, MAP.EASTERN_PLAGUELANDS },
-					{ 67.6, 66.8, MAP.EASTERN_PLAGUELANDS },
+					{ 35.7, 55.4, MAP.EASTERN_PLAGUELANDS },
+					{ 40.0, 53.8, MAP.EASTERN_PLAGUELANDS },
+					{ 48.3, 49.1, MAP.EASTERN_PLAGUELANDS },
+					{ 35.7, 68.0, MAP.EASTERN_PLAGUELANDS },
+					{ 36.6, 64.4, MAP.EASTERN_PLAGUELANDS },
+					{ 42.4, 56.7, MAP.EASTERN_PLAGUELANDS },
+					{ 39.9, 60.0, MAP.EASTERN_PLAGUELANDS },
+					{ 40.2, 63.6, MAP.EASTERN_PLAGUELANDS },
+					{ 41.5, 68.3, MAP.EASTERN_PLAGUELANDS },
+					{ 43.8, 65.8, MAP.EASTERN_PLAGUELANDS },
+					{ 45.0, 59.5, MAP.EASTERN_PLAGUELANDS },
+					{ 48.9, 53.8, MAP.EASTERN_PLAGUELANDS },
+					{ 51.7, 52.2, MAP.EASTERN_PLAGUELANDS },
+					{ 51.0, 54.7, MAP.EASTERN_PLAGUELANDS },
+					{ 52.2, 57.0, MAP.EASTERN_PLAGUELANDS },
+					{ 50.1, 61.1, MAP.EASTERN_PLAGUELANDS },
+					{ 54.0, 59.4, MAP.EASTERN_PLAGUELANDS },
+					{ 55.6, 57.2, MAP.EASTERN_PLAGUELANDS },
+					{ 59.2, 56.4, MAP.EASTERN_PLAGUELANDS },
 
 					-- Lake Mereldar
-					{ 56.5, 76.1, MAP.EASTERN_PLAGUELANDS },
-					{ 57.8, 76.2, MAP.EASTERN_PLAGUELANDS },
-					{ 59.5, 76.0, MAP.EASTERN_PLAGUELANDS },
-					{ 59.2, 80.8, MAP.EASTERN_PLAGUELANDS },
-					{ 57.1, 81.9, MAP.EASTERN_PLAGUELANDS },
-					{ 59.2, 80.8, MAP.EASTERN_PLAGUELANDS },
-					{ 64.7, 81.0, MAP.EASTERN_PLAGUELANDS },
+					{ 49.2, 64.7, MAP.EASTERN_PLAGUELANDS },
+					{ 50.4, 64.8, MAP.EASTERN_PLAGUELANDS },
+					{ 51.9, 64.7, MAP.EASTERN_PLAGUELANDS },
+					{ 51.6, 69.0, MAP.EASTERN_PLAGUELANDS },
+					{ 49.7, 70.0, MAP.EASTERN_PLAGUELANDS },
+					{ 51.6, 69.0, MAP.EASTERN_PLAGUELANDS },
+					{ 56.6, 69.2, MAP.EASTERN_PLAGUELANDS },
 
 					-- Tyr's Hand
-					{ 68.2, 70.6, MAP.EASTERN_PLAGUELANDS },
-					{ 70.7, 69.5, MAP.EASTERN_PLAGUELANDS },
-					{ 73.4, 69.8, MAP.EASTERN_PLAGUELANDS },
-					{ 76.6, 72.5, MAP.EASTERN_PLAGUELANDS },
-					{ 69.0, 71.5, MAP.EASTERN_PLAGUELANDS },
-					{ 68.3, 74.6, MAP.EASTERN_PLAGUELANDS },
-					{ 68.6, 78.5, MAP.EASTERN_PLAGUELANDS },
-					{ 68.8, 80.6, MAP.EASTERN_PLAGUELANDS },
-					{ 69.0, 83.5, MAP.EASTERN_PLAGUELANDS },
-					{ 70.6, 80.8, MAP.EASTERN_PLAGUELANDS },
-					{ 71.1, 75.3, MAP.EASTERN_PLAGUELANDS },
-					{ 73.6, 76.9, MAP.EASTERN_PLAGUELANDS },
-					{ 72.3, 78.5, MAP.EASTERN_PLAGUELANDS },
-					{ 76.1, 78.2, MAP.EASTERN_PLAGUELANDS },
-					{ 73.3, 82.2, MAP.EASTERN_PLAGUELANDS },
-					{ 74.1, 83.8, MAP.EASTERN_PLAGUELANDS },
-					{ 74.8, 83.5, MAP.EASTERN_PLAGUELANDS },
+					{ 59.7, 59.8, MAP.EASTERN_PLAGUELANDS },
+					{ 62.0, 58.8, MAP.EASTERN_PLAGUELANDS },
+					{ 64.4, 59.1, MAP.EASTERN_PLAGUELANDS },
+					{ 67.3, 61.5, MAP.EASTERN_PLAGUELANDS },
+					{ 60.4, 60.6, MAP.EASTERN_PLAGUELANDS },
+					{ 59.8, 63.4, MAP.EASTERN_PLAGUELANDS },
+					{ 60.1, 66.9, MAP.EASTERN_PLAGUELANDS },
+					{ 60.3, 68.8, MAP.EASTERN_PLAGUELANDS },
+					{ 60.4, 71.4, MAP.EASTERN_PLAGUELANDS },
+					{ 61.9, 69.0, MAP.EASTERN_PLAGUELANDS },
+					{ 62.3, 64.0, MAP.EASTERN_PLAGUELANDS },
+					{ 64.6, 65.5, MAP.EASTERN_PLAGUELANDS },
+					{ 63.4, 66.9, MAP.EASTERN_PLAGUELANDS },
+					{ 66.8, 66.6, MAP.EASTERN_PLAGUELANDS },
+					{ 64.3, 70.2, MAP.EASTERN_PLAGUELANDS },
+					{ 65.0, 71.7, MAP.EASTERN_PLAGUELANDS },
+					{ 65.7, 71.4, MAP.EASTERN_PLAGUELANDS },
 				},
 				groups = {
 					i(12938),	-- Blood of Heroes
 				},
 			}),
 			o(463207, {	-- Book
-				coords = {
-					{ 71.8, 48.3, MAP.EASTERN_PLAGUELANDS },
-					{ 81.7, 57.8, MAP.EASTERN_PLAGUELANDS },
-				},
+				coord = { 71.8, 48.3, MAP.EASTERN_PLAGUELANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
 					i(228135),	-- A Study of the Light
 				},
 			}),
 			o(463212, {	-- Book
-				coord = { 31.2, 21.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 26.4, 15.1, MAP.EASTERN_PLAGUELANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
 					i(228140),	-- Scourge: Undead Menace or Misunderstood?
 				},
 			}),
 			o(463208, {	-- Book
-				coords = {
-					{ 47.2, 42.3, MAP.EASTERN_PLAGUELANDS },
-					{ 54.4, 51.1, MAP.EASTERN_PLAGUELANDS },
-				},
+				coord = { 47.2, 42.3, MAP.EASTERN_PLAGUELANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
 					i(228138),	-- The Knight and the Lady
@@ -1534,9 +1528,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					5149,	-- Pamela's Doll
 				},
 				coords = {
-					{ 39.6, 90.1, MAP.EASTERN_PLAGUELANDS },
-					{ 38.1, 92.5, MAP.EASTERN_PLAGUELANDS },
-					{ 39.6, 92.5, MAP.EASTERN_PLAGUELANDS },
+					{ 34.0, 77.4, MAP.EASTERN_PLAGUELANDS },
+					{ 32.6, 79.5, MAP.EASTERN_PLAGUELANDS },
+					{ 34.0, 79.5, MAP.EASTERN_PLAGUELANDS },
 				},
 				groups = { i(12886) },	-- Pamela's Doll's Head (QI!)
 			}),
@@ -1545,9 +1539,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					5149,	-- Pamela's Doll
 				},
 				coords = {
-					{ 38.2, 92.1, MAP.EASTERN_PLAGUELANDS },
-					{ 29.6, 90.2, MAP.EASTERN_PLAGUELANDS },
-					{ 39.6, 92.7, MAP.EASTERN_PLAGUELANDS },
+					{ 32.7, 79.2, MAP.EASTERN_PLAGUELANDS },
+					{ 25.0, 77.4, MAP.EASTERN_PLAGUELANDS },
+					{ 34.0, 79.7, MAP.EASTERN_PLAGUELANDS },
 				},
 				groups = { i(12887) },	-- Pamela's Doll's Left Side (QI!)
 			}),
@@ -1556,9 +1550,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					5149,	-- Pamela's Doll
 				},
 				coords = {
-					{ 38.6, 92.7, MAP.EASTERN_PLAGUELANDS },
-					{ 39.5, 92.5, MAP.EASTERN_PLAGUELANDS },
-					{ 39.6, 90.0, MAP.EASTERN_PLAGUELANDS },
+					{ 33.1, 79.7, MAP.EASTERN_PLAGUELANDS },
+					{ 33.9, 79.5, MAP.EASTERN_PLAGUELANDS },
+					{ 34.0, 77.3, MAP.EASTERN_PLAGUELANDS },
 				},
 				groups = { i(12888) },	-- Pamela's Doll's Right Side (QI!)
 			}),
@@ -1569,7 +1563,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				sourceQuests = {
 					6164,	-- Augustus' Receipt Book
 				},
-				coord = { 14.4, 33.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 11.3, 26.5, MAP.EASTERN_PLAGUELANDS },
 				sym = {
 					SymSelector.select("VENDOR_FOOD_MUSHROOM"),	-- Mushroom
 					{ "pop" },
@@ -1590,7 +1584,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				}},
 			}),
 			n(12941, {	-- Jase Farlane <Trade Supplies>
-				coord = { 80.6, 57.6, MAP.EASTERN_PLAGUELANDS },
+				coord = { 70.9, 48.1, MAP.EASTERN_PLAGUELANDS },
 				groups = {
 					i(15756, {	-- Pattern: Runic Leather Headband (RECIPE!)
 						isLimited = true,
@@ -1598,7 +1592,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				},
 			}),
 			n(11536, {	-- Quartermaster Miranda Breechlock <The Argent Crusade>
-				coord = { 81.6, 60.0, MAP.EASTERN_PLAGUELANDS },
+				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				groups = bubbleDownClassicRep(FACTION_ARGENT_DAWN, {
 					{	-- Neutral
 					},
@@ -1755,9 +1749,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			i(13499, {	-- Recipe: Greater Shadow Protection Potion (RECIPE!)
 				coords = {
-					{ 41.0, 50.2, MAP.EASTERN_PLAGUELANDS },
-					{ 67.8, 39.8, MAP.EASTERN_PLAGUELANDS },
-					{ 83.6, 44.0, MAP.EASTERN_PLAGUELANDS },
+					{ 35.2, 41.4, MAP.EASTERN_PLAGUELANDS },
+					{ 59.4, 32.1, MAP.EASTERN_PLAGUELANDS },
+					{ 73.6, 35.8, MAP.EASTERN_PLAGUELANDS },
 				},
 				crs = {
 					8546,	-- Dark Adept <Cult of the Damned>
@@ -1775,9 +1769,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			i(16056, {	-- Schematic: Flawless Arcanite Rifle (RECIPE!)
 				description = "Can kill Mossflayer Scout and Mossflayer Cannibal to get Shadowhunters.",
 				coords = {
-					{ 72.8, 15.2, MAP.EASTERN_PLAGUELANDS },
-					{ 68.8, 20.6, MAP.EASTERN_PLAGUELANDS },
-					{ 65.4, 22.6, MAP.EASTERN_PLAGUELANDS },
+					{ 63.9, 9.9, MAP.EASTERN_PLAGUELANDS },
+					{ 60.3, 14.8, MAP.EASTERN_PLAGUELANDS },
+					{ 57.2, 16.6, MAP.EASTERN_PLAGUELANDS },
 				},
 				cr = 8561,	-- Mossflayer Shadowhunter
 			}),
