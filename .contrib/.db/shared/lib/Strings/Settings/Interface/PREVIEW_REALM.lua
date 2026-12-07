@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "예시 서버",	-- TODO: verify it.
 		pt = "Reino de Exemplo",	-- TODO: verify it.
 		ru = "Пример игрового мира",	-- TODO: verify it.
-		cn = "示例服务器",
-		tw = "範例伺服器",
+		cn = "示例服务器",	-- TODO: verify it.
+		tw = "範例伺服器",	-- TODO: verify it.
 	},
 })
