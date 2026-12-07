@@ -480,6 +480,22 @@ do
 	check(controls.EarlyFixture ~= nil, "Early registration must appear during initial UI build")
 end
 
+local function verifyRealmNameDefault(fixture, flavor)
+	local settings, key = fixture.settings, "ShowRealmNames"
+	local default = flavor ~= "Forever"
+	equal(rawget(fixture.profiles.A.Tooltips, key), nil, "A new profile has no realm-name override")
+	equal(settings:GetTooltipSetting(key), default, flavor .. " realm-name default")
+	settings:SetTooltipSetting(key, not default)
+	equal(rawget(fixture.profiles.A.Tooltips, key), not default, "Changing realm names saves the override")
+	fixture:SwitchProfile("B")
+	equal(settings:GetTooltipSetting(key), default, "Another profile uses the flavor default")
+	fixture:SwitchProfile("A")
+	equal(settings:GetTooltipSetting(key), not default, "The profile retains its realm-name preference")
+	settings:SetTooltipSetting(key, nil)
+	equal(rawget(fixture.profiles.A.Tooltips, key), nil, "Reset removes the realm-name override")
+	equal(settings:GetTooltipSetting(key), default, "Reset restores the flavor default")
+end
+
 local profiles = {
 	{"Vanilla",11509}, {"VanillaSOD",11509}, {"TBC",20506}, {"Wrath",38002},
 	{"Mists",50504}, {"Forever",16001}, {"Standard",120105}, {"Retail PTR",120107},
@@ -506,6 +522,7 @@ for _,profile in ipairs(profiles) do
 		local label = profile[1] .. (debugging and " debug" or " normal")
 		local count = verifyEveryCheckbox(fixture, label)
 		verifyPresetsAndProfiles(fixture)
+		verifyRealmNameDefault(fixture, profile[1])
 		print(label .. ": " .. count .. " visible Information options passed")
 	end
 end

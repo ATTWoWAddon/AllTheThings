@@ -129,6 +129,7 @@ end
 
 --- Mutable tooltip switches read by the actual grouping and eligibility code.
 ---@class ATTTooltipFeatureSettings
+---@field ShowRealmNames boolean # Whether to show other realms after character names.
 ---@field GroupByRealm boolean # Whether realm grouping is enabled.
 ---@field GroupByFaction boolean # Whether faction grouping is enabled.
 ---@field KnownBy? boolean # Independent KnownBy information switch used by one isolation scenario.
@@ -193,7 +194,8 @@ end
 ---@return ATTTooltipFeatureFixture fixture # Independent mutable inputs and a run method returning actual tooltip rows.
 local function fixture(opts)
 	opts = opts or {}
-	local settings = { GroupByRealm = opts.realm or false, GroupByFaction = opts.faction or false }
+	-- Opt in to realm suffixes for cases that check their spelling and grouping.
+	local settings = { ShowRealmNames = true, GroupByRealm = opts.realm or false, GroupByFaction = opts.faction or false }
 	function settings:GetTooltipSetting(key) return self[key] end
 	function settings:Get(key) return self[key] end
 	local app = {
@@ -300,6 +302,30 @@ local function mixedCharacters(f)
 end
 
 for _,mode in ipairs(modes) do
+	test("Completed by toggles realm suffixes with "..mode.name,function()
+		local f=fixture(mode)
+		local realm="CAMWOW US 1 Realm 3 PvE"
+		local reference={explorationID=30}
+		f.data.home=character("Twin",normalizedRealm,ALLIANCE,"ffaabbcc",{Exploration={[30]=true}})
+		f.data.away=character("Twin",realm,ALLIANCE,"ff112233",{Exploration={[30]=true}})
+		f.settings.ShowRealmNames=false
+		local rows=f:run("completed",reference); local rendered=text(rows)
+		contains(rendered,"|cffaabbccTwin|r"); contains(rendered,"|cff112233Twin|r")
+		if mode.realm then
+			equal(groupContaining(rows,realm).count,1)
+			excludes(groupContaining(rows,realm).names,realm)
+		else
+			excludes(rendered,realm)
+			if mode.faction then equal(groupContaining(rows,"Alliance").count,2) else equal(#rows,1) end
+		end
+
+		f.settings.ShowRealmNames=true
+		local shown=text(f:run("completed",reference))
+		if mode.realm then equal(shown,rendered) else contains(shown,"|cff112233Twin-"..realm.."|r") end
+		f.settings.ShowRealmNames=false
+		equal(text(f:run("completed",reference)),rendered,"Unchecking hides suffixes again")
+	end)
+
 	test("Known by supports "..mode.name.." independently with colors and exact counts",function()
 		local f=fixture(mode); mixedCharacters(f)
 		local rows=f:run("known",{spellID=10}); local rendered=text(rows)
@@ -319,10 +345,13 @@ for _,mode in ipairs(modes) do
 		local f=fixture(mode); mixedCharacters(f)
 		f.data.known=character("Known","ZuluRealm",ALLIANCE,nil,{Spells={[101]=true},Professions={[171]=true},ProfessionRanks={[2485]=100}})
 		f.data.low=character("Low","ZuluRealm",ALLIANCE,nil,{Spells={},Professions={[171]=true},ProfessionRanks={[2485]=49}})
-		local rows=f:run("useful",{recipeID=101,skillID=2485,requireSkill=171,learnedAt=50}); local rendered=text(rows)
+		local reference={recipeID=101,skillID=2485,requireSkill=171,learnedAt=50}
+		local rows=f:run("useful",reference); local rendered=text(rows)
 		contains(rendered,"Useful for"); equal(#groups(rows),mode.groups)
 		contains(rendered,"Gamma|r"); excludes(rendered,"Known"); excludes(rendered,"Low"); excludes(rendered,"Ignored")
 		if mode.realm then contains(rendered,"|cfffffff1Alpha|r") else contains(rendered,"|cfffffff1Alpha-ZuluRealm|r") end
+		f.settings.ShowRealmNames=false
+		contains(text(f:run("useful",reference)),"|cfffffff1Alpha|r")
 	end)
 
 	test("Completed by keeps account notices flat with "..mode.name,function()
@@ -337,9 +366,13 @@ for _,mode in ipairs(modes) do
 		f.data.current=character("Owner",nil,ALLIANCE,"ffaabbcc",{Mounts={[30]=true}})
 		f.data.other=character("Visitor","Aegwynn (EU).+-East",ALLIANCE,"ff00cc00",{Mounts={[30]=true}})
 		f.data.ignored=character("Ignored",nil,ALLIANCE,nil,{Mounts={[30]=true},ignored=true})
-		local rendered=text(f:run("completed",{key="mountID",mountID=30,itemID=90}))
+		local reference={key="mountID",mountID=30,itemID=90}
+		local rendered=text(f:run("completed",reference))
 		contains(rendered,"|cffaabbccOwner|r (x3)"); excludes(rendered,"Owner-"..currentRealm); excludes(rendered,"Ignored")
 		if mode.realm then contains(rendered,"|cff00cc00Visitor|r") else contains(rendered,"|cff00cc00Visitor-Aegwynn (EU).+-East|r") end
+		f.settings.ShowRealmNames=false
+		rendered=text(f:run("completed",reference))
+		contains(rendered,"|cff00cc00Visitor|r"); contains(rendered,"|cffaabbccOwner|r (x3)")
 	end)
 end
 
@@ -522,12 +555,16 @@ end
 
 test("Classic profession Known by preserves descending rank rows",function()
 	local f=fixture({classic=true,realm=true,faction=true})
-	f.data.a=character("Lower",nil,1,nil,{ActiveSkills={[2259]={50,150}}})
+	f.data.a=character("Lower","Far Realm",1,nil,{ActiveSkills={[2259]={50,150}}})
 	f.data.b=character("Higher",nil,1,nil,{ActiveSkills={[2259]={100,150}}})
 	f.data.i=character("Ignored",nil,1,nil,{ActiveSkills={[2259]={150,150}},ignored=true})
-	local rows=f:run("known",{key="professionID",professionID=171,knownByID=2259})
-	equal(#rows,3); contains(rows[2].left,"Higher"); equal(rows[2].right,"100 / 150"); contains(rows[3].left,"Lower")
+	local reference={key="professionID",professionID=171,knownByID=2259}
+	local rows=f:run("known",reference)
+	equal(#rows,3); contains(rows[2].left,"Higher"); equal(rows[2].right,"100 / 150"); contains(rows[3].left,"Lower-Far Realm")
 	excludes(text(rows),"Ignored"); excludes(text(rows),"Higher-"..currentRealm)
+	f.settings.ShowRealmNames=false
+	rows=f:run("known",reference)
+	contains(rows[3].left,"|cffffffffLower|r"); equal(rows[3].right,"50 / 150")
 end)
 
 test("Useful for Retail requires exact expansion rank and profession ownership",function()

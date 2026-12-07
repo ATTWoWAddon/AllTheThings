@@ -390,6 +390,7 @@ local TooltipSettingsBase = {
 		["Fill:SimpleZoneDrops"] = false,
 		["CompletedBy"] = true,
 		["KnownBy"] = true,
+		["ShowRealmNames"] = not app.IsForever,
 		["GroupByRealm"] = false,
 		["GroupByFaction"] = false,
 		["UsefulFor"] = true,
