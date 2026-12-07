@@ -1175,6 +1175,11 @@ app.MergeProperties = MergeProperties
 -- The base logic for turning a Table of data into an 'object' that provides dynamic information concerning the type of object which was identified
 -- based on the priority of possible key values
 -- TODO: this priority-based object creation will move to Classes/base.lua -- CloneClassInstance does not suffice in its current state
+-- A caller which creates a lot of objects inside of a coroutine (the Mini List building a zone) can set a function
+-- which is called for each group whose content is being created, to yield from once its time for the frame is up.
+-- It has to take itself away again before it yields: whatever else creates objects meanwhile isn't in that coroutine
+local CreateObjectPause
+app.SetCreateObjectPause = function(pause) CreateObjectPause = pause end
 local function CreateObject(t, rootOnly)
 	-- app.PrintDebug("CO",t);
 	if not t then return {}; end
@@ -1213,6 +1218,7 @@ local function CreateObject(t, rootOnly)
 		-- if g, then replace each object in all sub groups with an object version of the table
 		local g = t.g;
 		if g then
+			if CreateObjectPause then CreateObjectPause() end
 			local gNew = {};
 			for i=1,#g do
 				gNew[i] = CreateObject(g[i])

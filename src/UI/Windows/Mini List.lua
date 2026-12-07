@@ -54,6 +54,14 @@ end
 -- local C_Map_GetMapChildrenInfo = C_Map.GetMapChildrenInfo;
 -- Wraps a given object such that it can act as an unfiltered Header of the base group
 local CreateWrapVisualHeader = app.CreateVisualHeaderWithGroups
+-- Timing (see lib/Timing): which part of showing another zone takes how long
+local function TimingBegin()
+	local Timing = app.Timing
+	return Timing and Timing.Enabled and Timing.Begin()
+end
+local function TimingEnd(name, started)
+	if started then app.Timing.End(name, started) end
+end
 -- Returns the consolidated data format for the next header level
 -- Headers are forced not collectible, and will have their content sorted, and can be copied from the existing Source header
 local function CreateHeaderData(mapID, group, header)
@@ -105,9 +113,22 @@ local rootGroups, mapGroups = {}, {};
 -- but CloneClassInstance doesn't properly clone the data in a way that cleanly represents the desired Minilist data
 -- Hopefully can reconcile this more after Phase 1 of window consolidation
 local DataCloner = (app.IsRetail or app.IsForever) and app.__CreateObject or app.CloneClassInstance
+-- Building the data of a zone takes a while (most of it creating the objects), so the Mini List builds it inside of
+-- a coroutine which is continued each frame (see StartBuild). 'AsyncPause' is only set while that coroutine is
+-- running: it yields once its time for the frame is up. (true: now, whatever the time: a long step follows)
+local AsyncPause
+local BuildMapData
 local RetailMapDataStyleMetatable = {
 	__mode = "kv",
 	__index = function(cachedMapData, mapID)
+		-- Asked for in one go (e.g. by another addon) while one is being built over frames: both use the same
+		-- locals of this file, so that one is dropped, and started over by its next step
+		if app.DropMiniListBuild then app.DropMiniListBuild() end
+		return BuildMapData(cachedMapData, mapID)
+	end,
+};
+BuildMapData = function(cachedMapData, mapID)
+	do
 		if not mapID then
 			app.print("Invalid mapID for MiniList cache!",mapID)
 			return
@@ -176,6 +197,7 @@ local RetailMapDataStyleMetatable = {
 			local group, groupmapID, groupmaps
 			-- split search results by whether they represent the 'root' of the minilist or some other mapped content
 			for i=1,#results do
+				if AsyncPause then AsyncPause() end
 				-- do not use any raw Source groups in the final list
 				group = DataCloner(results[i])
 				groupmapID = group.mapID
@@ -217,6 +239,7 @@ local RetailMapDataStyleMetatable = {
 			local externalMaps = {}
 			-- then merge all mapped groups into the list
 			for i=1,#mapGroups do
+				if AsyncPause then AsyncPause() end
 				group = mapGroups[i]
 				-- app.PrintDebug("Mapping:",app:SearchLink(group))
 				nested = nil;
@@ -375,13 +398,14 @@ local RetailMapDataStyleMetatable = {
 			});
 			cachedMapData[mapID] = mapData;
 		end
+		if AsyncPause then AsyncPause(true) end
 		app.AssignChildren(mapData);
 		mapData._lastshown = GetTimePreciseSec()
 		mapData._firstshow = true
 		-- app.PrintDebug("Built new map data for",mapID)
 		return mapData;
-	end,
-};
+	end
+end
 
 -- Shared Mini List Behaviours
 -- CRIEVE NOTE: I want to do some fancy Settings Menu Style thing to make it configurable,
@@ -424,9 +448,11 @@ local function TrySwapFromCache(self)
 		-- Reset the minilist Runner before filling again
 		self:GetRunner().Reset()
 		-- app.PrintDebug("Re-fill cached Map",mapID)
+		local timed = TimingBegin()
 		app.SetSkipLevel(2);
 		app.FillGroups(header);
 		app.SetSkipLevel(0);
+		TimingEnd("minilist: start fill", timed)
 	end
 	-- If the new minilist is meant to be expanded, cache the expand info.
 	if newData then
@@ -434,6 +460,73 @@ local function TrySwapFromCache(self)
 	end
 	app.CallbackHandlers.Callback(self.Update, self)
 	return true
+end
+-- Building over frames
+-- The data of a zone which isn't cached is built inside of a coroutine, a few milliseconds each frame, and shown once
+-- it is complete. Until then the list keeps showing what it had.
+local BUILD_BUDGET_MS = 8
+local BuildRunner, ActiveBuild
+local BuildStarted, BuildCalls = 0, 0
+local function BuildPause(now)
+	if not now then
+		-- only look at the clock every so often
+		BuildCalls = BuildCalls + 1
+		if BuildCalls < 16 then return end
+		BuildCalls = 0
+		if debugprofilestop() - BuildStarted < BUILD_BUDGET_MS then return end
+	end
+	-- (nothing else which runs until this continues may pause)
+	AsyncPause = nil
+	app.SetCreateObjectPause(nil)
+	coroutine.yield()
+end
+local function NewBuildCoroutine(mapID)
+	return coroutine.create(function() return BuildMapData(CachedMapData, mapID) end)
+end
+local function ContinueBuild(self, build)
+	-- replaced or cancelled in the meantime
+	if ActiveBuild ~= build then return end
+	if build.dropped then
+		-- (something else built map data in one go meanwhile, with the same locals: see the metatable)
+		build.dropped = nil
+		build.co = NewBuildCoroutine(build.mapID)
+	end
+	local timed = TimingBegin()
+	BuildStarted, BuildCalls = debugprofilestop(), 0
+	AsyncPause = BuildPause
+	app.SetCreateObjectPause(BuildPause)
+	local ok, mapData = coroutine.resume(build.co)
+	AsyncPause = nil
+	app.SetCreateObjectPause(nil)
+	TimingEnd("minilist build step", timed)
+	if ok and coroutine.status(build.co) ~= "dead" then
+		BuildRunner.RepeatNextFrame()
+		return
+	end
+	ActiveBuild = nil
+	if self.mapID ~= build.mapID then return end
+	if not ok then
+		-- It couldn't pause where it was asked to (inside of something which can't be yielded from): in one go then
+		app.PrintDebug("MiniList build over frames failed:", mapData)
+		timed = TimingBegin()
+		mapData = BuildMapData(CachedMapData, build.mapID)
+		TimingEnd("minilist build in one go", timed)
+	end
+	if mapData then
+		-- (the cache doesn't keep what nothing else refers to)
+		rawset(CachedMapData, build.mapID, mapData)
+		self:ShowMapData(build.mapID)
+	end
+end
+local function StartBuild(self, mapID)
+	if not BuildRunner then BuildRunner = app.CreateRunner("minilist-build") end
+	local build = { mapID = mapID, co = NewBuildCoroutine(mapID) }
+	ActiveBuild = build
+	BuildRunner.Run(ContinueBuild, self, build)
+end
+-- Asked for map data in one go while one is being built over frames: that one starts over with its next step
+app.DropMiniListBuild = function()
+	if ActiveBuild then ActiveBuild.dropped = true end
 end
 local function TryAddAutoExpand(self)
 	if not self.fullCollapsed then
@@ -476,6 +569,11 @@ app:CreateWindow("MiniList", {
 		end
 		-- don't allow bad values
 		mapID = tonumber(mapID) or 0
+		-- (already being built from scratch for this map: showing the window while it has no data asks for that)
+		if ActiveBuild and ActiveBuild.mapID == mapID and self.mapID == mapID then
+			self:Show();
+			return
+		end
 		-- app.PrintDebug("SetMapID",mapID,force)
 		if force and mapID ~= 0 then
 			CachedMapData[mapID] = nil
@@ -488,6 +586,16 @@ app:CreateWindow("MiniList", {
 		-- app.PrintDebug("new map",self.mapID,"=>",mapID);
 		self.mapID = mapID;
 
+		-- Not built yet (or no longer kept): build it over a few frames first, see ShowMapData
+		ActiveBuild = nil
+		if mapID ~= 0 and rawget(CachedMapData, mapID) == nil then
+			StartBuild(self, mapID)
+			return
+		end
+		self:ShowMapData(mapID)
+	end,
+	-- Shows the data of the map, which is built by now
+	ShowMapData = function(self, mapID)
 		-- Swap will simply swap the data into the minilist and allow it to Refresh only, since it has already been Updated recently
 		if self:TrySwapFromCache() then return end
 
@@ -500,7 +608,9 @@ app:CreateWindow("MiniList", {
 
 		-- Assign the fresh data to the Window
 		local mapData = CachedMapData[mapID];
+		local timed = TimingBegin()
 		self:SetData(mapData);
+		TimingEnd("minilist: set data", timed)
 		self.HasPendingUpdate = true
 
 		-- If on a valid mapID, then expand and fill
@@ -510,9 +620,11 @@ app:CreateWindow("MiniList", {
 
 			-- Fill up the groups that need to be filled!
 			mapData._fillcomplete = nil
+			timed = TimingBegin()
 			app.SetSkipLevel(2);
 			app.FillGroups(mapData);
 			app.SetSkipLevel(0);
+			TimingEnd("minilist: start fill", timed)
 		end
 
 		-- Make sure to scroll to the top when being rebuilt
@@ -538,6 +650,7 @@ app:CreateWindow("MiniList", {
 		self:SetMapID(mapID);
 	end,
 	TrySwapFromCache = TrySwapFromCache,
+	CancelBuild = function(self) ActiveBuild = nil end,
 	TryAddAutoExpand = TryAddAutoExpand,
 	OnInit = function(self, handlers)
 		self:AddEventHandler("OnCurrentDifficultiesChanged", function(difficulties)
@@ -598,6 +711,7 @@ app.LocationTrigger = function(forceNewMap)
 		window:GetRunner().Reset()
 		window.mapID = nil
 		window.data = nil
+		window:CancelBuild()
 	end
 end
 app.ToggleMiniListForCurrentZone = function(mapID)
