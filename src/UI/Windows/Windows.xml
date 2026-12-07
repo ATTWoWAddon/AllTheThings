@@ -14,6 +14,7 @@
 	<Script file="Achievements.lua"/>
 	<Script file="Account Management.lua"/>
 	<Script file="Added With Patch.lua"/>
+	<Script file="Appearances.lua"/>
 	<Script file="Attunements.lua"/>
 	<Script file="Auctions.lua"/>
 	<Script file="Battle Pets.lua"/>

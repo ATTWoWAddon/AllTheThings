@@ -206,12 +206,13 @@ end
 -- One which is activated already (Settings > Features > Windows) is moved there by PlaceWindowCategories, unless
 -- its window puts it there by itself (Classic, Forever: see CreateWindow), in which case 'false' is returned.
 -- 'isNew': there was no such dynamic header before, so without its window there is nothing to list here
-local function WindowCategory(suffix, header, isNew)
+-- 'noTemplate': 'header' only says what it is called, and is not something the window could list like
+local function WindowCategory(suffix, header, isNew, noTemplate)
 	-- (a window which has been created is no longer among the definitions, and has the fields of its own)
 	local definition = app.WindowDefinitions[suffix] or app.Windows[suffix]
 	if not definition or not app.CreateDynamicCategory then return not isNew and header end
 	PlacedWindows[suffix] = true
-	WindowTemplates[suffix] = header
+	WindowTemplates[suffix] = not noTemplate and header or nil
 	WindowsWithoutLegacy[suffix] = isNew
 	-- (one which exists already was asked about its layout before it had this)
 	local created = app.Windows[suffix]
@@ -284,7 +285,7 @@ do
 		-- Top-Level Dynamic Categories
 		g = {
 			-- Future Unobtainable
-			app.CreateDynamicHeader("rwp", {
+			WindowCategory("Future Unobtainables", app.CreateDynamicHeader("rwp", {
 				dynamic_withsubgroups = true,
 				dynamic_value = app.GameBuildVersion,
 				dynamic_searchcriteria = {
@@ -300,16 +301,16 @@ do
 				name = L.FUTURE_UNOBTAINABLE,
 				description = L.FUTURE_UNOBTAINABLE_TOOLTIP,
 				icon = app.asset("Interface_Future_Unobtainable")
-			}),
+			})),
 
 			-- Recently Added
-			app.CreateDynamicHeader("awp", {
+			WindowCategory("New With Patch", app.CreateDynamicHeader("awp", {
 				dynamic_value = app.GameBuildVersion,
 				dynamic_withsubgroups = true,
 				name = L.NEW_WITH_PATCH,
 				description = L.NEW_WITH_PATCH_TOOLTIP,
 				icon = app.asset("Interface_Newly_Added")
-			}),
+			})),
 
 			-- Achievements
 			WindowCategory("Achievements", app.CreateDynamicHeader("achievementID", SimpleHeaderGroup(HeaderID("ACHIEVEMENTS"), {
@@ -320,6 +321,10 @@ do
 					}
 				},
 			}))),
+
+			-- Appearances
+			-- (by slot. There was no header for these: far too many to list in one go)
+			WindowCategory("Appearances", { name = L.APPEARANCES, icon = 135276 }, true, true),
 
 			-- Artifacts
 			WindowCategory("Artifacts", app.CreateDynamicHeader("artifactID", SimpleHeaderGroup(HeaderID("ARTIFACTS"), { minBuild = 70000 }))),

@@ -16,7 +16,8 @@ app:CreateWindow("New With Patch", {
 	SettingsGroup = "Progress",
 	Commands = { "attnwp" },
 	RootCommands = { "nwp" },
-	OnLoad = function(self, settings)
+	-- (in OnInit: its data is there as soon as it is created, for whoever lays it out as a Dynamic Category)
+	OnInit = function(self, handlers)
 		self:SetData(app.CreateRawText(L.NEW_WITH_PATCH, {
 			icon = app.asset("Interface_Newly_Added"),
 			description = L.NEW_WITH_PATCH_TOOLTIP,

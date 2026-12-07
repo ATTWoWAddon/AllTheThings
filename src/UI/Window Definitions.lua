@@ -3250,7 +3250,8 @@ local function IsDynamicCategoryActivatedByDefault(suffix)
 	if not (app.IsClassic or app.IsForever) then return false; end
 	-- (a window which has been created is no longer among the definitions, and has the fields of its own)
 	local definition = app.WindowDefinitions[suffix] or app.Windows[suffix];
-	return definition and definition.IsDynamicCategory and true or false;
+	-- ('DynamicCategoryLazy': one made to be a Dynamic Category which still waits to be asked for)
+	return definition and definition.IsDynamicCategory and not definition.DynamicCategoryLazy and true or false;
 end
 local function IsDynamicCategoryEnabled(suffix)
 	local windowSettings = GetSavedWindowSettings(suffix);
