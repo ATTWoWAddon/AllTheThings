@@ -447,6 +447,7 @@ L.DECOR_CHECKBOX = CATALOG_SHOP_TYPE_DECOR
 L.DECOR_CHECKBOX_TOOLTIP = "Enable this option to track warband decor completion."
 L.DECOR_DESC = "Click this button to select a random decor based on what you're missing."
 L.DECOR_ID = "Decor ID"
+L.DECOR_STORAGE = "Decor Storage"
 L.DELETE_CHARACTER = "Right Click to Delete this Character"
 L.DELETE_LINKED_ACCOUNT = "Right Click to Delete this Linked Account"
 L.DELETE_LINKED_CHARACTER = "Right Click to Delete this Linked Character"

@@ -398,6 +398,7 @@ L.DEBUG_MODE_TOOLTIP = "말 그대로 ... 게임 속 모든 것. 끝. 마침표.
 L.DECOR_CHECKBOX_TOOLTIP = "전투부대 장식품 수집을 추적하려면 이 옵션을 활성화하세요."
 L.DECOR_DESC = "이 버튼을 클릭하면 부족한 항목을 기준으로 장식품을 무작위로 선택합니다."
 L.DECOR_ID = "장식품 ID"
+L.DECOR_STORAGE = "장식품 보관함"
 L.DELETE_CHARACTER = "오른쪽 클릭하여 이 캐릭터 삭제"
 L.DELETE_LINKED_ACCOUNT = "오른쪽 클릭하여 이 연결된 계정 삭제"
 L.DELETE_LINKED_CHARACTER = "오른쪽 클릭하여 이 연결된 캐릭터 삭제"

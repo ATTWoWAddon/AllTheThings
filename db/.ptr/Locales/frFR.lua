@@ -398,6 +398,7 @@ L.DEBUG_MODE_TOOLTIP = "Littéralement ... TOUTES LES CHOSES DU JEU. POINT. FINA
 L.DECOR_CHECKBOX_TOOLTIP = "Activez cette option pour suivre les décorations du bataillon."
 L.DECOR_DESC = "Cliquez sur ce bouton pour sélectionner une décoration aléatoire basée sur ce qu’il vous manque."
 L.DECOR_ID = "ID de décoration"
+L.DECOR_STORAGE = "Stockage de décoration"
 L.DELETE_CHARACTER = "Clic droit pour supprimer ce personnage"
 L.DELETE_LINKED_ACCOUNT = "Clic droit pour supprimer ce compte lié"
 L.DELETE_LINKED_CHARACTER = "Clic droit pour supprimer ce personnage lié"

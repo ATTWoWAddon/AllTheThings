@@ -397,6 +397,7 @@ L.DEBUG_MODE_TOOLTIP = "Literalmente ... TODAS AS COISAS DO JOGO. PONTO. FINAL. 
 L.DECOR_CHECKBOX_TOOLTIP = "Ative esta opção para acompanhar a conclusão de decorações do bando de guerra."
 L.DECOR_DESC = "Clique neste botão para selecionar uma decoração aleatória com base no que está faltando."
 L.DECOR_ID = "ID da Decoração"
+L.DECOR_STORAGE = "Armazenamento de decoração"
 L.DELETE_CHARACTER = "Clique com o botão direito para excluir este personagem"
 L.DELETE_LINKED_ACCOUNT = "Clique com o botão direito para excluir esta conta vinculada"
 L.DELETE_LINKED_CHARACTER = "Clique com o botão direito para excluir este personagem vinculado"

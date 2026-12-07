@@ -397,6 +397,7 @@ L.DEBUG_MODE_TOOLTIP = "Letteralmente ... TUTTE LE COSE DEL GIOCO. PUNTO. FINE. 
 L.DECOR_CHECKBOX_TOOLTIP = "Attiva questa opzione per tracciare le decorazioni della brigata."
 L.DECOR_DESC = "Clicca questo pulsante per selezionare una decorazione casuale in base a ciò che ti manca."
 L.DECOR_ID = "ID decorazione"
+L.DECOR_STORAGE = "Deposito decorazioni"
 L.DELETE_CHARACTER = "Clic destro per eliminare questo personaggio"
 L.DELETE_LINKED_ACCOUNT = "Clic destro per eliminare questo account collegato"
 L.DELETE_LINKED_CHARACTER = "Clic destro per eliminare questo personaggio collegato"

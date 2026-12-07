@@ -420,6 +420,7 @@ L.DEBUG_MODE_TOOLTIP = "就字面意思…游戏中的所有事情。时间。�
 L.DECOR_CHECKBOX_TOOLTIP = "启用此选项以跟踪战团装饰完成情况。"
 L.DECOR_DESC = "点击此按钮以根据缺少的内容随机选择一个装饰。"
 L.DECOR_ID = "装饰 ID"
+L.DECOR_STORAGE = "装饰储藏"
 L.DELETE_CHARACTER = "右击删除此角色"
 L.DELETE_LINKED_ACCOUNT = "右击删除此链接帐号"
 L.DELETE_LINKED_CHARACTER = "右击删除此链接角色"

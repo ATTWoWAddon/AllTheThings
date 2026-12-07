@@ -397,6 +397,7 @@ L.DEBUG_MODE_TOOLTIP = "就字面意思…遊戲中的所有事情。時間。�
 L.DECOR_CHECKBOX_TOOLTIP = "啟用此選項已追蹤戰隊房屋裝飾完成情況。"
 L.DECOR_DESC = "點擊此按鈕，依照尚未收集的內容隨機選擇一件裝飾。"
 L.DECOR_ID = "裝飾 ID"
+L.DECOR_STORAGE = "裝飾儲藏"
 L.DELETE_CHARACTER = "右擊刪除此角色"
 L.DELETE_LINKED_ACCOUNT = "右擊刪除此連接帳號"
 L.DELETE_LINKED_CHARACTER = "右擊刪除此連接角色"

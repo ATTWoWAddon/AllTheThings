@@ -400,6 +400,7 @@ L.DEBUG_MODE_TOOLTIP = "Ganz wörtlich ... ALLE DINGE IM SPIEL. PUNKT. SCHLUSS. 
 L.DECOR_CHECKBOX_TOOLTIP = "Aktiviere diese Option, um die Dekorationen der Kriegsmeute zu verfolgen."
 L.DECOR_DESC = "Klick diesen Knopf um eine zufällige Dekoration auszuwählen, die Euch noch fehlt."
 L.DECOR_ID = "Dekor-ID"
+L.DECOR_STORAGE = "Dekorlager"
 L.DELETE_CHARACTER = "Rechtsklick um diesen Charakter zu löschen"
 L.DELETE_LINKED_ACCOUNT = "Rechtsklick zum Löschen dieses verknüpften Accounts"
 L.DELETE_LINKED_CHARACTER = "Rechtsklick zum Löschen dieses verknüpften Charakters"

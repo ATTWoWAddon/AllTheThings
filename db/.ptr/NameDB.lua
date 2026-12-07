@@ -1665,6 +1665,9 @@ localize(L.HEADER_ICONS, {
 	[-842] = 7845016,
 	[-843] = 5788297,
 })
+localize(L.HEADER_TOOLTIPS, {
+	[-679] = function(t, tooltipInfo) local f = _.OnTooltipForDecorStorage; if f then f(t, tooltipInfo); end end,
+})
 localize(L.HEADER_EVENTS, {
 	[-37] = 1,
 	[-38] = 258,

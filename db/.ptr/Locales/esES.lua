@@ -414,6 +414,7 @@ L.DEBUG_MODE_TOOLTIP = "Literalmente ... TODAS LAS COSAS EN EL JUEGO. PUNTO. SI,
 L.DECOR_CHECKBOX_TOOLTIP = "Activa esta opción para rastrear el completado de decoraciones de la banda guerrera."
 L.DECOR_DESC = "Haz clic en este botón para seleccionar una decoración aleatoria basada en lo que te falta."
 L.DECOR_ID = "ID de decoración"
+L.DECOR_STORAGE = "Almacén de decoración"
 L.DELETE_CHARACTER = "Botón derecho para eliminar este personaje"
 L.DELETE_LINKED_ACCOUNT = "Botón derecho para eliminar esta cuenta conectada"
 L.DELETE_LINKED_CHARACTER = "Botón derecho para eliminar este personaje conectado"
