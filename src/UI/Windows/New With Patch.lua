@@ -16,7 +16,8 @@ app:CreateWindow("New With Patch", {
 	SettingsGroup = "Progress",
 	Commands = { "attnwp" },
 	RootCommands = { "nwp" },
-	OnLoad = function(self, settings)
+	-- (in OnInit: its data is there as soon as it is created, for whoever lays it out as a Dynamic Category)
+	OnInit = function(self, handlers)
 		self:SetData(app.CreateRawText(L.NEW_WITH_PATCH, {
 			icon = app.asset("Interface_Newly_Added"),
 			description = L.NEW_WITH_PATCH_TOOLTIP,
@@ -29,7 +30,10 @@ app:CreateWindow("New With Patch", {
 			OnUpdate = (app.IsRetail or app.IsForever) and function(t)
 				local g = t.g;
 				if #g < 1 then
-					local results = app:BuildSearchResponseRetailStyle(SearchInfo.field, SearchInfo.value, SearchInfo.drops, SearchInfo.searchcriteria)
+					-- (pauses along with an Update which is spread over many frames, and gives nothing when that was
+					-- cancelled meanwhile: the next one asks again)
+					local results = app:BuildSearchResponseRetailStyle(SearchInfo.field, SearchInfo.value, SearchInfo.drops, SearchInfo.searchcriteria, app.PauseUpdateIfDue)
+					if not results then return; end
 					app.NestObjects(t, results);
 					t.SortType = "Global";
 					-- sort children of top level groups

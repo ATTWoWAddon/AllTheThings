@@ -514,18 +514,80 @@ local function BuildSearchResponseViaCacheContainer(cacheContainer, value)
 		end
 	end
 end
+-- Collects what AddSearchGroupsByField / AddSearchGroupsByFieldValue would, for a search which may pause: into a
+-- list of its own and with its own copy of the value criteria, since another search can run while it is paused.
+-- 'pause' is called every so often and may pause; when it returns true the search was cancelled: nothing is returned
+local function CollectSearchGroupsPausable(groups, field, hasValue, value, valueCriteria, pause)
+	local found, calls, cancelled = {}, 0, nil
+	local criteriaCount = #valueCriteria
+	local function Collect(groups)
+		local group, match
+		for i=1,#groups do
+			if cancelled then return end
+			group = groups[i]
+			-- (groups can change while it is paused)
+			if not group then return end
+			calls = calls + 1
+			if calls >= 64 then
+				calls = 0
+				if pause() then
+					cancelled = true
+					return
+				end
+			end
+			if hasValue then
+				match = true
+				for c=1,criteriaCount do
+					if not valueCriteria[c](group, field, value) then
+						match = false
+						break
+					end
+				end
+			else
+				match = group[field] ~= nil
+			end
+			if match then
+				found[#found + 1] = group
+			else
+				local g = group.g
+				if g then Collect(g) end
+			end
+		end
+	end
+	Collect(groups)
+	if cancelled then return end
+	return found
+end
 -- Collects a cloned hierarchy of groups which have the field and/or value within the given field
-function app:BuildSearchResponseRetailStyle(field, value, drop, criteria)
-	return app:BuildTargettedSearchResponse(app:GetDatabaseRoot(), field, value, drop, criteria)
+-- ('pause': see BuildTargettedSearchResponse)
+function app:BuildSearchResponseRetailStyle(field, value, drop, criteria, pause)
+	return app:BuildTargettedSearchResponse(app:GetDatabaseRoot(), field, value, drop, criteria, pause)
 end
 -- Collects a cloned hierarchy of groups within the given target 'groups' which have the field and/or value within the given field
-function app:BuildTargettedSearchResponse(groups, field, value, drop, criteria)
+-- 'pause': for a search inside of an Update which is spread over many frames (see app.PauseUpdateIfDue). Going
+-- through all of the groups for the ones which match is then paused along with it. Returns nothing when the Update
+-- was cancelled while it was paused
+function app:BuildTargettedSearchResponse(groups, field, value, drop, criteria, pause)
 	if not groups then return end
 	MainRoot = app:GetDatabaseRoot()
 	if not MainRoot then app.PrintDebug("BuildTargettedSearchResponse.FAIL - No MainRoot available") return end
 	local UseCached = groups == MainRoot
 	if groups.g then groups = groups.g end
 	if #groups == 0 then app.PrintDebug("BuildTargettedSearchResponse.FAIL - No groups available") return end
+	-- The part which goes through every group, where it can pause: before anything of this search is in the
+	-- variables every search shares
+	local collected
+	if pause and not (not criteria and UseCached and app.GetRawFieldContainer(field)) then
+		local valueCriteria = {}
+		local svc = criteria and criteria.SearchValueCriteria or __SearchValueCriteria
+		for i=1,#svc do valueCriteria[i] = svc[i] end
+		local searchValue = value
+		if searchValue == api.SearchNil then searchValue = nil end
+		collected = CollectSearchGroupsPausable(groups, field, value ~= nil, searchValue, valueCriteria, pause)
+		if not collected then return end
+		-- (it may have been paused: another search has had its own MainRoot since)
+		MainRoot = app:GetDatabaseRoot()
+	end
 	-- make sure each set of search results goes into a new container
 	-- otherwise two searches within the same window will replace the first set
 	ClonedHierarchyGroups = {}
@@ -550,7 +612,9 @@ function app:BuildTargettedSearchResponse(groups, field, value, drop, criteria)
 	-- app.PrintTable(SearchValueCriteria)
 	-- can only do cache searches if there isn't custom criteria provided if we are actually searching MainRoot
 	local cacheContainer = not criteria and UseCached and app.GetRawFieldContainer(field)
-	if cacheContainer then
+	if collected then
+		BuildClonedHierarchy(collected);
+	elseif cacheContainer then
 		BuildSearchResponseViaCacheContainer(cacheContainer, value);
 	elseif value ~= nil then
 		-- allow searching specifically for a nil field

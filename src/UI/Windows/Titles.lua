@@ -3,7 +3,8 @@ local _, app = ...;
 local L = app.L;
 
 -- Window Definition
-if app.GameBuildVersion >= 20000 then
+-- (Titles came with The Burning Crusade, and Forever has them as well. Without them there are only the PvP Ranks)
+if app.GameBuildVersion >= 20000 or app.IsForever then
 	-- Private Variables
 	local Flat;
 

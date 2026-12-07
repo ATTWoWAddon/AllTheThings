@@ -1820,10 +1820,22 @@ function app:BuildFlatSearchResponseForField(groups, field, t)
 	end, t);
 end
 
+-- A search through every group for the data of a window pauses along with an Update of that window which is spread
+-- over many frames (see app.PauseUpdateIfDue). When that Update is cancelled while it is paused, nothing is returned
+local SearchCalls, SearchCancelled = 0, nil
 local function InternalBuildSearchFilteredResponse(groups, filter)
 	if groups then
 		local t;
 		for i,group in ipairs(groups) do
+			if SearchCancelled then return; end
+			SearchCalls = SearchCalls + 1;
+			if SearchCalls >= 64 then
+				SearchCalls = 0;
+				if app.PauseUpdateIfDue() then
+					SearchCancelled = true;
+					return;
+				end
+			end
 			if not group.IgnoreBuildRequests then
 				if filter(group) then
 					if not t then t = {}; end
@@ -1842,23 +1854,32 @@ local function InternalBuildSearchFilteredResponse(groups, filter)
 		return t;
 	end
 end
+local function BuildSearchFilteredResponse(groups, filter)
+	SearchCancelled = nil;
+	local t = InternalBuildSearchFilteredResponse(groups, filter);
+	if SearchCancelled then
+		SearchCancelled = nil;
+		return;
+	end
+	return t;
+end
 function app:BuildSearchFilteredResponse(...)
-	return InternalBuildSearchFilteredResponse(...);
+	return BuildSearchFilteredResponse(...);
 end
 function app:BuildSearchResponse(groups, field, value)
 	if field == "requireSkill" then
-		return InternalBuildSearchFilteredResponse(groups, function(group)
+		return BuildSearchFilteredResponse(groups, function(group)
 			local v = group[field];
 			return v and (v == value or app.SkillDB.SpellToSkill[app.SkillDB.SpecializationSpells[v] or 0] == value);
 		end);
 	else
-		return InternalBuildSearchFilteredResponse(groups, function(group)
+		return BuildSearchFilteredResponse(groups, function(group)
 			return group[field] == value;
 		end);
 	end
 end
 function app:BuildSearchResponseForField(groups, field)
-	return InternalBuildSearchFilteredResponse(groups, function(group)
+	return BuildSearchFilteredResponse(groups, function(group)
 		return group[field];
 	end);
 end
@@ -1938,7 +1959,8 @@ local function CompletePausedUpdate(self, update)
 		end
 	end
 end
-local function ContinuePausedUpdate(self, update)
+local ContinuePausedUpdate
+ContinuePausedUpdate = function(self, update)
 	-- replaced or finished in the meantime
 	if self.__pausedUpdate ~= update then return end
 	-- the window got other data in the meantime (a Mini List in another zone): that one has yet to be Updated
@@ -1951,7 +1973,9 @@ local function ContinuePausedUpdate(self, update)
 	if not self:IsShown() then
 		-- nobody is waiting for it
 		if InCombatLockdown() then
-			PausedUpdateRunner.RepeatNextFrame()
+			-- (to the back of the queue: there can be many hidden windows waiting, and a window which is shown
+			-- must not wait behind them until combat is over)
+			PausedUpdateRunner.Run(ContinuePausedUpdate, self, update)
 			return
 		end
 		budget = PAUSED_UPDATE_BUDGET_HIDDEN_MS
@@ -1961,9 +1985,13 @@ local function ContinuePausedUpdate(self, update)
 		CompletePausedUpdate(self, update)
 		return
 	end
+	local Timing = app.Timing
+	local started = Timing and Timing.Enabled and Timing.Begin()
 	self:ToggleExtraFilters(true)
 	local done = app.ContinuePausableUpdate(update, budget)
 	self:ToggleExtraFilters()
+	-- (which window a long step belongs to: one which builds what it lists in one go shows up here)
+	if started then Timing.End("window sliced update: " .. tostring(self.Suffix), started) end
 	if done then update.walked = true end
 	PausedUpdateRunner.RepeatNextFrame()
 end
@@ -3242,15 +3270,29 @@ local function GetSavedWindowSettings(suffix, create)
 	end
 	return windowSettings;
 end
+-- Whether the window's Dynamic Category is activated: a category of the Main list which is built and kept up to date.
+-- One which isn't activated is a 'lazy' row, which does nothing until it is clicked; that click activates it.
+-- Where these lists are small (Classic, Forever) the windows made to be one ('IsDynamicCategory') are activated unless
+-- turned off. Everything else starts out lazy: all of them in Retail, and other windows which are offered as one.
+local function IsDynamicCategoryActivatedByDefault(suffix)
+	if not (app.IsClassic or app.IsForever) then return false; end
+	-- (a window which has been created is no longer among the definitions, and has the fields of its own)
+	local definition = app.WindowDefinitions[suffix] or app.Windows[suffix];
+	-- ('DynamicCategoryLazy': one made to be a Dynamic Category which still waits to be asked for)
+	return definition and definition.IsDynamicCategory and not definition.DynamicCategoryLazy and true or false;
+end
 local function IsDynamicCategoryEnabled(suffix)
 	local windowSettings = GetSavedWindowSettings(suffix);
-	return not (windowSettings and windowSettings.DynamicCategory == false);
+	local value = windowSettings and windowSettings.DynamicCategory;
+	if value == nil then return IsDynamicCategoryActivatedByDefault(suffix); end
+	return value and true or false;
 end
 app.IsDynamicCategoryEnabled = IsDynamicCategoryEnabled;
 app.SetDynamicCategoryEnabled = function(suffix, enabled)
 	-- only store the non-default value (note: 'x and false or nil' would always give nil)
 	local value;
-	if not enabled then value = false; end
+	enabled = enabled and true or false;
+	if enabled ~= IsDynamicCategoryActivatedByDefault(suffix) then value = enabled; end
 	local windowSettings = GetSavedWindowSettings(suffix, true);
 	if windowSettings then
 		windowSettings.DynamicCategory = value;
@@ -3259,6 +3301,24 @@ app.SetDynamicCategoryEnabled = function(suffix, enabled)
 	local window = app.Windows[suffix];
 	if window and window.Settings and window.Settings ~= windowSettings then
 		window.Settings.DynamicCategory = value;
+	end
+end
+-- How the window lists its content, where the user chose that for this window (Settings > Features > Windows):
+-- "simple", "nested", "categorized" or "flat". Without one it follows the 'Dynamic:Style' setting.
+-- (what each means and which windows have which: see Modules/DynamicCategories)
+app.GetWindowLayout = function(suffix)
+	local windowSettings = GetSavedWindowSettings(suffix);
+	return windowSettings and windowSettings.Layout or nil;
+end
+app.SaveWindowLayout = function(suffix, layout)
+	local windowSettings = GetSavedWindowSettings(suffix, true);
+	if windowSettings then
+		windowSettings.Layout = layout;
+	end
+	-- keep the window's own Settings table in step, in case it isn't the saved one
+	local window = app.Windows[suffix];
+	if window and window.Settings and window.Settings ~= windowSettings then
+		window.Settings.Layout = layout;
 	end
 end
 function app:CreateWindow(suffix, definition)
@@ -3272,17 +3332,23 @@ function app:CreateWindow(suffix, definition)
 		app.report("Window re-using Definition from another Window",suffix,"==>",definition.Suffix)
 	end
 	definition.Suffix = suffix
+	-- A window which can be a Dynamic Category of the Main list is Updated for it while hidden, and there can be
+	-- many of them: their full Update is spread over many frames, like the one of the Main list itself
+	if definition.IsDynamicCategory then definition.PausableUpdate = true; end
 	-- Dynamic Categories are neat, but currently only a Classic Feature (for now?)
 	if definition.IsDynamicCategory and (app.IsClassic or app.IsForever) then
 		definition.SupportsDynamicCategory = true;
 		if definition.DynamicCategoryHeader then
 			app.AddEventHandler("OnDataCached", function(categories)
-				if not IsDynamicCategoryEnabled(suffix) then return; end
+				-- (one which isn't activated is a lazy row in the same place)
+				local lazy = not IsDynamicCategoryEnabled(suffix) or nil;
 				local category = categories.Professions;
 				if category then
 					for i,group in ipairs(category.g) do
 						if group.requireSkill == definition.DynamicProfessionID then
 							local recipesList = app.CreateDynamicCategory(suffix);
+							recipesList.lazy = lazy;
+							recipesList.ownName = true;
 							recipesList.requireSkill = group.requireSkill;
 							recipesList.IgnoreBuildRequests = true;
 							recipesList.name = L.ALL_RECIPES;
@@ -3300,6 +3366,7 @@ function app:CreateWindow(suffix, definition)
 			end);
 		else
 			app.AddEventHandler("OnBuildDataCache", function(categories)
+				-- (one which isn't activated is a lazy row instead, see Modules/DynamicCategories)
 				if not IsDynamicCategoryEnabled(suffix) then return; end
 				categories["Dynamic" .. suffix] = app.CreateDynamicCategory(suffix, {
 					SortPriority = 100,
@@ -3861,6 +3928,112 @@ api.BuildFlatSearchFunctionForClassTypes = BuildFlatSearchFunctionForClassTypes;
 api.BuildCategorizedAndFlatSearchFunctionsForClassTypes = function(self, key, fallbackText, ...)
 	self.OnUpdateCategorized = BuildCategorizedSearchFunctionForClassTypes(key, fallbackText, ...);
 	self.OnUpdateFlat = BuildFlatSearchFunctionForClassTypes(key, fallbackText, ...);
+end
+
+-- Field Search Function Templates
+-- The same two lists as above for the Things which have the field 'key', taken from the field cache instead of a
+-- search through the whole database for class types. One row for each ID, or for each value 'groupBy' returns for a
+-- source (the ranks of an Azerite Essence are Things of their own with the same ID)
+local function CollectSourcesForField(key, groupBy)
+	local sourcesByID = {};
+	local container = app.GetRawFieldContainer(key);
+	if not container then return sourcesByID; end
+	local source, id, list, things
+	for cacheID,sources in pairs(container) do
+		-- The Things themselves, where there are any among what is cached for the ID
+		things = nil;
+		for i=1,#sources do
+			source = sources[i];
+			if source.key == key then
+				if things then things[#things + 1] = source; else things = { source }; end
+			end
+		end
+		if not things then
+			-- (a copy: the lists of the cache aren't ours to sort)
+			things = {};
+			for i=1,#sources do things[i] = sources[i]; end
+		end
+		for i=1,#things do
+			source = things[i];
+			id = groupBy and groupBy(source) or cacheID;
+			if id ~= nil then
+				list = sourcesByID[id];
+				if list then list[#list + 1] = source; else sourcesByID[id] = { source }; end
+			end
+		end
+	end
+	return sourcesByID;
+end
+-- A copy of the most accessible of the sources, for the list
+local function CloneMostAccessibleSource(sources)
+	if #sources > 1 then app.Sort(sources, app.SortDefaults.Accessibility); end
+	local __o = sources[1];	-- This will be marked as the original source object for future popouts
+	local o = app.CloneClassInstance(__o);
+	o.sourceParent = __o.parent;
+	o.__o = __o;
+	return o;
+end
+local function AddFallbackRow(g, fallbackText)
+	if #g < 1 then
+		tinsert(g, app.CreateRawText(fallbackText or UNKNOWN, {
+			OnUpdate = app.AlwaysShowUpdate,
+			IgnorePopouts = true
+		}));
+	end
+end
+api.BuildCategorizedAndFlatSearchFunctionsForField = function(self, key, fallbackText, groupBy)
+	self.OnUpdateCategorized = function(data)
+		local g = data.g;
+		if #g < 1 then
+			-- If this object previously had categories, clear them out for reuse.
+			local categories = data.categories;
+			if categories then
+				for _,category in pairs(categories) do
+					wipe(category.g);
+				end
+			else
+				categories = {};
+				data.categories = categories;
+			end
+			-- (during an Update which is spread over many frames this pauses along with it, see PauseUpdateIfDue.
+			-- Nothing is in the list before the end: one which is cancelled meanwhile starts over the next time)
+			local PauseIfDue, sincePause = app.PauseUpdateIfDue, 0;
+			for _,sources in pairs(CollectSourcesForField(key, groupBy)) do
+				AssignCategoryForResult(data, categories, CloneMostAccessibleSource(sources));
+				sincePause = sincePause + 1;
+				if sincePause >= 16 then
+					sincePause = 0;
+					if PauseIfDue() then return; end
+				end
+			end
+			for _,category in pairs(categories) do
+				g[#g + 1] = category;
+				category.SortType = "name";
+				category.parent = data;
+			end
+			data.SortType = "name";
+			AddFallbackRow(g, fallbackText);
+			app.AssignChildren(data);
+		end
+	end
+	self.OnUpdateFlat = function(data)
+		if #data.g < 1 then
+			local g = {};
+			local PauseIfDue, sincePause = app.PauseUpdateIfDue, 0;
+			for _,sources in pairs(CollectSourcesForField(key, groupBy)) do
+				g[#g + 1] = CloneMostAccessibleSource(sources);
+				sincePause = sincePause + 1;
+				if sincePause >= 16 then
+					sincePause = 0;
+					if PauseIfDue() then return; end
+				end
+			end
+			data.g = g;
+			AddFallbackRow(g, fallbackText);
+			app.AssignChildren(data);
+			data.SortType = "name";
+		end
+	end
 end
 
 
