@@ -3242,7 +3242,7 @@ s(158649,6694,{f=8}),
 i(6693,{f=52,spellID=1293199}),
 crit(18528,{achID=62032,awp=16001,id=9})}})}}),
 inst(2999,{awp=16001,coords={
-[1420]={{63.2,67.5}}},icon=_.asset("ruinsoflordaeron"),lore="The Forsaken are working to reclaim the shattered remains of Lordaeron, where treasured keepsakes and memories still lie among ruins haunted by the Scourge. With reports of a necromancer gathering power, adventurers are called to help secure the city and face the danger taking root within its walls.",lvl=15,zoneTextAreaID=16611,g={
+[1420]={{63.2,67.5}}},icon=_.asset("ruinsoflordaeron"),lore="The Forsaken are working to reclaim the shattered remains of Lordaeron, where treasured keepsakes and memories still lie among ruins haunted by the Scourge. With reports of a necromancer gathering power, adventurers are called to help secure the city and face the danger taking root within its walls.",lvl=15,zoneTextAreaIDs={153,16611},g={
 h(-45,{
 q(92401,{coords={
 [1421]={{44.4,43}}},lvl=15,qgs={250686},r=1,g={
