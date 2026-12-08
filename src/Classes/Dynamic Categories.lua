@@ -460,6 +460,31 @@ local function LazyCopy(source, parent)
 	o.parent = parent;
 	return o;
 end
+-- The copies 'new' take the place of the copies 'old' whenever the window they are copies of has been Updated: each
+-- one which takes the place of another (the same Thing) is as expanded as that one was, and so on inside of it.
+-- Without that, a group expanded in the list snaps back to what its window has as soon as that window is Updated.
+-- (Not the lazy copies: LazyCopies takes care of those, and of what they were given.)
+local function KeepExpanded(old, new)
+	if not old or not new or #old < 1 or #new < 1 then return; end
+	local was = {};
+	local o, hash;
+	for i=1,#old do
+		o = old[i];
+		hash = rawget(o, "hash");
+		if hash then was[hash] = o; end
+	end
+	for i=1,#new do
+		o = new[i];
+		if not rawget(o, "__copyOf") then
+			hash = rawget(o, "hash");
+			local before = hash and was[hash];
+			if before then
+				o.expanded = rawget(before, "expanded");
+				KeepExpanded(rawget(before, "g"), rawget(o, "g"));
+			end
+		end
+	end
+end
 -- The lazy copies of the groups 'g', as expanded as the copies 'old' they take the place of were
 local function LazyCopies(g, parent, old)
 	local copies = {};
@@ -489,6 +514,8 @@ local function LazyCopies(g, parent, old)
 			copies[count] = o;
 		end
 	end
+	-- (the ones which are copied whole)
+	KeepExpanded(old, copies);
 	return copies;
 end
 -- Gives the copy its content: lazy copies again, or ('deep', for a popout) all of it
@@ -633,6 +660,7 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 						end
 					end
 					newG = app.CloneClassInstance(shared);
+					KeepExpanded(t.__clonedG, newG);
 				end
 				if newG and #newG > 0 then
 					for i,o in ipairs(newG) do
