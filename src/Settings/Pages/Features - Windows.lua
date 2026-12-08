@@ -52,7 +52,9 @@ local LayoutNames = {
 	flat = FLAT_LABEL,
 };
 local LayoutTooltips = {
-	default = Text("WINDOWS_LAYOUT_DEFAULT_TOOLTIP", "Follows the Dynamic Categories style in the Interface settings."),
+	default = Text("WINDOWS_LAYOUT_DEFAULT_TOOLTIP", "Follows the Dynamic Categories style at the bottom of this page."),
+	-- (Default, for a window which has no style to follow: it lists its own way)
+	defaultOwn = Text("WINDOWS_LAYOUT_DEFAULT_OWN_TOOLTIP", "Lists what the window itself lists, Categorized or Flat as it was left."),
 	simple = L.DYNAMIC_CATEGORY_SIMPLE_TOOLTIP,
 	nested = L.DYNAMIC_CATEGORY_NESTED_TOOLTIP,
 	categorized = Text("WINDOWS_LAYOUT_CATEGORIZED_TOOLTIP", "One row for each Thing, grouped into categories."),
@@ -157,6 +159,66 @@ reloadText:SetPoint("RIGHT", reloadButton, "LEFT", -8, 0);
 reloadText:SetText(RELOAD_NEEDED);
 reloadText:Hide();
 
+-- The Dynamic Categories style ('Dynamic:Style'), at the top right above the line under the title: what the Dynamic Categories which follow it
+-- list (the ones without a window, and the windows whose Layout is Default), Simple or Nested
+local StyleChoices = {
+	{ value = 1, text = L.DYNAMIC_CATEGORY_SIMPLE, tooltip = L.DYNAMIC_CATEGORY_SIMPLE_TOOLTIP },
+	{ value = 2, text = L.DYNAMIC_CATEGORY_NESTED, tooltip = L.DYNAMIC_CATEGORY_NESTED_TOOLTIP },
+};
+local styleDropdown = CreateFrame("Frame", child:GetName() .. "-DynamicStyle", child, "UIDropDownMenuTemplate");
+-- (the template has some empty space on either side of what it draws)
+styleDropdown:SetPoint("BOTTOMRIGHT", child.separator, "TOPRIGHT", 14, -2);
+UIDropDownMenu_SetWidth(styleDropdown, 90);
+local styleLabel = child:CreateFontString(nil, "ARTWORK", "GameFontNormalSmall");
+styleLabel:SetPoint("RIGHT", styleDropdown, "LEFT", 14, 2);
+styleLabel:SetText(L.DYNAMIC_CATEGORY_LABEL);
+local function UpdateStyleDropdown()
+	local style = app.GetDynamicStyle and app.GetDynamicStyle() or 1;
+	for _,choice in ipairs(StyleChoices) do
+		if choice.value == style then UIDropDownMenu_SetText(styleDropdown, choice.text); end
+	end
+end
+local styleInitialized;
+local function InitializeStyleDropdown()
+	-- (initializing runs the menu function right away, which needs the settings to be loaded)
+	if styleInitialized then return; end
+	styleInitialized = true;
+	UIDropDownMenu_Initialize(styleDropdown, function(_, level)
+		local style = app.GetDynamicStyle();
+		for _,choice in ipairs(StyleChoices) do
+			local info = UIDropDownMenu_CreateInfo();
+			info.text = choice.text;
+			info.checked = style == choice.value;
+			info.func = function()
+				settings:Set("Dynamic:Style", choice.value);
+				UpdateStyleDropdown();
+				CloseDropDownMenus();
+				-- (the Layout buttons say what Default means now)
+				if child:IsVisible() and child.OnRefresh then child:OnRefresh(); end
+			end
+			UIDropDownMenu_AddButton(info, level);
+		end
+	end);
+end
+local function OnEnterStyleDropdown(self)
+	GameTooltip:SetOwner(self, "ANCHOR_TOPLEFT");
+	GameTooltip:SetText(L.DYNAMIC_CATEGORY_LABEL, 1, 1, 1);
+	for _,choice in ipairs(StyleChoices) do
+		GameTooltip:AddLine(" ");
+		GameTooltip:AddLine(choice.text .. ": " .. choice.tooltip, nil, nil, nil, true);
+	end
+	GameTooltip:AddLine(L.DYNAMIC_CATEGORY_TOOLTIP_NOTE, nil, nil, nil, true);
+	GameTooltip:Show();
+end
+local function OnLeaveStyleDropdown() GameTooltip:Hide(); end
+styleDropdown:SetScript("OnEnter", OnEnterStyleDropdown);
+styleDropdown:SetScript("OnLeave", OnLeaveStyleDropdown);
+local styleButton = styleDropdown.Button or _G[styleDropdown:GetName() .. "Button"];
+if styleButton then
+	styleButton:HookScript("OnEnter", function() OnEnterStyleDropdown(styleDropdown); end);
+	styleButton:HookScript("OnLeave", OnLeaveStyleDropdown);
+end
+
 -- The Dynamic Category state each window loaded with this session.
 local LoadedDynamicState = {};
 local function UpdateReloadBar()
@@ -210,8 +272,18 @@ local function OnTooltipForLayoutButton(self, tooltipInfo)
 	tooltipInfo[#tooltipInfo+1] = { left = LAYOUT_LABEL }
 	for i=1,#options do
 		local option = options[i];
+		local text = LayoutTooltips[option];
+		if option == "default" then
+			-- (what that means for this window right now)
+			local default = app.GetDefaultWindowLayout and app.GetDefaultWindowLayout(window);
+			if default == "own" then
+				text = LayoutTooltips.defaultOwn;
+			elseif default and LayoutNames[default] then
+				text = text .. " (" .. LayoutNames[default] .. ")";
+			end
+		end
 		tooltipInfo[#tooltipInfo+1] = {
-			left = (option == current and "|cff00ff00" or "|cffffffff") .. LayoutNames[option] .. "|r: " .. LayoutTooltips[option],
+			left = (option == current and "|cff00ff00" or "|cffffffff") .. LayoutNames[option] .. "|r: " .. text,
 			wrap = true,
 		}
 	end
@@ -435,7 +507,11 @@ end
 child.OnRefresh = function(self)
 	if self:IsVisible() then RefreshWindowManager(); end
 end
-child:HookScript("OnShow", RefreshWindowManager);
+child:HookScript("OnShow", function()
+	InitializeStyleDropdown();
+	UpdateStyleDropdown();
+	RefreshWindowManager();
+end);
 -- A Dynamic Category which is activated or deactivated in the Main list itself (a click, Activate All, Deactivate All)
 -- shows here right away. 'OnDynamicCategoryActivated' (suffix, enabled): 'enabled' is whether it is activated now
 app.AddEventHandler("OnDynamicCategoryActivated", function(suffix, enabled)

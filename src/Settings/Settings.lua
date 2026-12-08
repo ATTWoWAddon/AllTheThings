@@ -338,7 +338,7 @@ local GeneralSettingsBase = {
 		["Hide:ChallengeMaster"] = app.GameBuildVersion < 50000 or app.GameBuildVersion > 70000,
 		-- 1 = Simple, 2 = Nested, 3 = Window: what Retail knows from its dynamic headers, and what the windows which
 		-- are Dynamic Categories elsewhere have always listed
-		["Dynamic:Style"] = app.IsRetail and 1 or 3,
+		["Dynamic:Style"] = 1,
 		["CC:SL_COV_KYR"] = false,
 		["CC:SL_COV_VEN"] = false,
 		["CC:SL_COV_NFA"] = false,

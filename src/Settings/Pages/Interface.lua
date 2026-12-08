@@ -38,17 +38,7 @@ settings.CreateOptionSections(child, {
 		{ type = "check", key = "QuestChain:Nested", advanced = true, text = L.NESTED_QUEST_CHAIN_CHECKBOX, tooltip = L.NESTED_QUEST_CHAIN_CHECKBOX_TOOLTIP },
 		{ type = "check", key = "Popout:AvailableFrom", advanced = true, text = L.POPOUT_AVAILABLE_FROM_CHECKBOX, tooltip = L.POPOUT_AVAILABLE_FROM_CHECKBOX_TOOLTIP, OnChanged = UpdatePopouts },
 		{ type = "check", key = "Sort:Progress", advanced = true, text = L.SORT_BY_PROGRESS_CHECKBOX, tooltip = L.SORT_BY_PROGRESS_CHECKBOX_TOOLTIP },
-		-- (the 'Window' strings are read with a fallback until every version's localization has been rebuilt with them)
-		{ type = "dropdown", setting = "Dynamic:Style", advanced = true, text = L.DYNAMIC_CATEGORY_LABEL,
-			tooltip = L.DYNAMIC_CATEGORY_SIMPLE .. ": " .. L.DYNAMIC_CATEGORY_SIMPLE_TOOLTIP .. "\n\n" .. L.DYNAMIC_CATEGORY_NESTED .. ": " .. L.DYNAMIC_CATEGORY_NESTED_TOOLTIP
-				.. "\n\n" .. (rawget(L, "DYNAMIC_CATEGORY_WINDOW") or "Window") .. ": " .. (rawget(L, "DYNAMIC_CATEGORY_WINDOW_TOOLTIP") or "The Dynamic Categories which have a window of their own list what that window does. All others are generated the Simple way.")
-				.. L.DYNAMIC_CATEGORY_TOOLTIP_NOTE,
-			choices = {
-				{ value = 1, text = L.DYNAMIC_CATEGORY_SIMPLE },
-				{ value = 2, text = L.DYNAMIC_CATEGORY_NESTED },
-				{ value = 3, text = rawget(L, "DYNAMIC_CATEGORY_WINDOW") or "Window" },
-			},
-		},
+		-- (the Dynamic Categories style is on the Windows page, next to the layout of each window)
 	} },
 },
 -- Preview: a fixed sample of a list.

@@ -240,10 +240,10 @@ local DynamicCategory_Simple = function(self, skipUpdate)
 end
 
 local Filler
--- The 'Dynamic:Style' setting: 1 = Simple, 2 = Nested, 3 = Window (a window which is a Dynamic Category builds
--- its own way; what has no window is built the Simple way)
+-- The 'Dynamic:Style' setting: 1 = Simple, 2 = Nested. (A 3, 'Window', saved before that choice was removed counts
+-- as Simple: how a window lists its content is chosen for each window, see Settings > Features > Windows)
 app.GetDynamicStyle = function()
-	return app.Settings:Get("Dynamic:Style") or 1;
+	return app.Settings:Get("Dynamic:Style") == 2 and 2 or 1;
 end
 local function RecalculateFiller()
 	local dynamicSetting = app.GetDynamicStyle();

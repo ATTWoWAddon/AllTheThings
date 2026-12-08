@@ -49,8 +49,19 @@ local WindowsWithoutLegacy = {}
 --   "simple", "nested"    what the dynamic header it stands in for would list, built the same way (see the
 --                         'Dynamic:Style' setting). Only for the windows which have such a header.
 --   "categorized", "flat" what the window lists by itself. "flat" only for the windows with that option.
--- Each window can be given one (Settings > Features > Windows). Without one it follows 'Dynamic:Style':
--- Simple and Nested where it has a header to stand in for, and otherwise its own way, Flat or not as it was left.
+-- Each window can be given one (Settings > Features > Windows). Without one ("Default"), see GetDefaultLayout.
+-- What a window lists without a layout of its own: where it has a header to stand in for, what that header lists in
+-- the 'Dynamic:Style' (Simple or Nested), except in Classic and Forever, where the windows always listed their own
+-- way; everything else lists its own way, Flat or not as it was left.
+local function GetDefaultLayout(window, template)
+	if template and not WindowsWithoutLegacy[window.Suffix] and not (app.IsClassic or app.IsForever) then
+		return app.GetDynamicStyle() == 2 and "nested" or "simple"
+	end
+	return "own"
+end
+app.GetDefaultWindowLayout = function(window)
+	return GetDefaultLayout(window, WindowTemplates[window.Suffix] and app.FillGroupLikeDynamicHeader)
+end
 local function GetEffectiveLayout(window)
 	local layout = app.GetWindowLayout(window.Suffix)
 	local template = WindowTemplates[window.Suffix] and app.FillGroupLikeDynamicHeader
@@ -63,12 +74,7 @@ local function GetEffectiveLayout(window)
 		layout = "categorized"
 	end
 	if layout == "categorized" then return layout end
-	if template and not WindowsWithoutLegacy[window.Suffix] then
-		local style = app.GetDynamicStyle()
-		if style == 1 then return "simple" end
-		if style == 2 then return "nested" end
-	end
-	return "own"
+	return GetDefaultLayout(window, template)
 end
 -- The layouts the window can be given, in the order they are offered. Nothing for one without a choice
 app.GetWindowLayoutOptions = function(window)
