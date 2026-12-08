@@ -37,6 +37,7 @@ root(ROOTS.Promotions, n(FOREVER_SEASONAL_PROMOTIONS, {
 	i(289439, {	-- Pouch of Violet Dust (TOY!)
 		description = "Obtained through watching any eligible World of Warcraft stream on Twitch with Drops enabled for at least 4 hours between November 4th, 4:30 p.m. & November 12th, 4:29 a.m. PST. It first appeared as a surprise drop at the end of the launch-day Legendary crafting stream.\n\nYour Twitch account has to be connected with your Battle.net Account & you have to redeem the drop on Twitch before receiving it in your in-game collection as gift.\n\nThis toy was ephemeral: it only worked during the WoW: Forever Launch Celebration, and it was removed from the game when that event ended in early December. A week-long, Twitch-only window for an item that was taken away a month later is exactly the kind of FOMO that disheartens collectors: it couldn't be earned by playing the game at all, and even those who got it didn't get to keep it.",
 		timeline = { TIMELINE.ADDED_1_60_1, TIMELINE.REMOVED_1_60_1_71309 },	-- Twitch drop ended November 12th, 4:29 a.m. PST; removed when the Launch Celebration ended (early December)
+		collectible = false,	-- taken away from every collection, so nobody can keep it
 	}),
 	-- China Launch Event
 	cnONLY(i(287960, {	-- Portable Wormhole Generator
