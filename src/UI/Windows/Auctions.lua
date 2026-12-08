@@ -77,6 +77,8 @@ end
 
 -- API Differences
 local CanFullScan, ReceiveAuctions, RunFullScan, OnClickForAuctionItem;
+-- When the current full scan was sent (time()), until its data arrives
+local ScanStartedAt;
 if C_AuctionHouse then
 	local C_AuctionHouse_ReplicateItems, C_AuctionHouse_GetNumReplicateItems, C_AuctionHouse_GetReplicateItemInfo
 		= C_AuctionHouse.ReplicateItems, C_AuctionHouse.GetNumReplicateItems, C_AuctionHouse.GetReplicateItemInfo
@@ -302,12 +304,32 @@ local function ParseAboveVendorCommand(self, cmd)
 		self:Update(true);
 	end
 end
+-- Items which aren't in the item cache yet have no vendor price, so the Maximum Above Vendor Price can't be
+-- applied to them until they load: the window refreshes once they have.
+local AuctionsWindow;
+local PendingVendorPrices, VendorPriceRefreshQueued = {}, nil;
+local VendorPriceFrame = CreateFrame("Frame");
+VendorPriceFrame:RegisterEvent("GET_ITEM_INFO_RECEIVED");
+VendorPriceFrame:SetScript("OnEvent", function(_, _, itemID)
+	if not itemID or not PendingVendorPrices[itemID] then return end
+	PendingVendorPrices[itemID] = nil;
+	if VendorPriceRefreshQueued or not AuctionsWindow then return end
+	VendorPriceRefreshQueued = true;
+	C_Timer.After(0.5, function()
+		VendorPriceRefreshQueued = nil;
+		AuctionsWindow:Update(true);
+	end);
+end);
 -- Returns the highest buyout allowed for an item, from both the Maximum Price and the
--- Maximum Above Vendor Price. Items without a vendor price count their full price.
+-- Maximum Above Vendor Price, and whether that limit is known. Items without a vendor price count their full price.
 local function GetMaximumPriceForItem(itemID)
-	if MaximumAboveVendor >= GoldCap or not itemID then return MaximumPrice; end
-	local vendorPrice = select(11, GetItemInfo(itemID)) or 0;
-	return math_min(MaximumPrice, vendorPrice + MaximumAboveVendor);
+	if MaximumAboveVendor >= GoldCap or not itemID then return MaximumPrice, true; end
+	local vendorPrice = select(11, GetItemInfo(itemID));
+	if not vendorPrice then
+		PendingVendorPrices[itemID] = true;
+		return math_min(MaximumPrice, MaximumAboveVendor), false;
+	end
+	return math_min(MaximumPrice, vendorPrice + MaximumAboveVendor), true;
 end
 
 -- Buy All
@@ -317,6 +339,17 @@ end
 -- which some Classic-era clients (e.g. Forever) use as well.
 local StartBuyAll;
 local BuyAllBackend;
+-- The modern Auction House sells stackable items (e.g. ammo) as commodities: they have their own search results,
+-- and are bought by quantity through a price quote (Start/ConfirmCommoditiesPurchase) instead of by auction.
+-- Takes an item key from the browse results (GetItemCommodityStatus only accepts an item location).
+local IsCommodity = app.ReturnFalse;
+if C_AuctionHouse and C_AuctionHouse.GetItemKeyInfo then
+	local GetItemKeyInfo = C_AuctionHouse.GetItemKeyInfo;
+	IsCommodity = function(itemKey)
+		local info = GetItemKeyInfo(itemKey);
+		return info and info.isCommodity;
+	end
+end
 if QueryAuctionItems and PlaceAuctionBid and GetAuctionItemInfo and GetNumAuctionItems then
 	-- Classic Auction House: search by name (not exact, so random-suffix variants match), keep only this itemID,
 	-- page through the results, buy by list index.
@@ -390,8 +423,23 @@ elseif C_AuctionHouse and C_AuctionHouse.SendBrowseQuery and C_AuctionHouse.Send
 	local C_AuctionHouse = C_AuctionHouse;
 	local PRICE_SORT = { { sortOrder = Enum.AuctionHouseSortOrder and Enum.AuctionHouseSortOrder.Price or 0, reverseSort = false } };
 	local MAX_MORE = 10;
+	-- One unit of a commodity is enough to learn its appearance.
+	local COMMODITY_QUANTITY = 1;
+	-- The price quote of the pending commodity purchase: { unit, total }, or false when the server had none.
+	local commodityQuote;
+	local quoteFrame = CreateFrame("Frame");
+	pcall(quoteFrame.RegisterEvent, quoteFrame, "COMMODITY_PRICE_UPDATED");
+	pcall(quoteFrame.RegisterEvent, quoteFrame, "COMMODITY_PRICE_UNAVAILABLE");
+	quoteFrame:SetScript("OnEvent", function(_, event, unitPrice, totalPrice)
+		if event == "COMMODITY_PRICE_UPDATED" then
+			commodityQuote = { unitPrice, totalPrice };
+		else
+			commodityQuote = false;
+		end
+	end);
 	BuyAllBackend = {
-		Events = { "AUCTION_HOUSE_BROWSE_RESULTS_UPDATED", "ITEM_SEARCH_RESULTS_UPDATED" },
+		Events = { "AUCTION_HOUSE_BROWSE_RESULTS_UPDATED", "ITEM_SEARCH_RESULTS_UPDATED", "COMMODITY_SEARCH_RESULTS_UPDATED",
+			"COMMODITY_PRICE_UPDATED", "COMMODITY_PRICE_UNAVAILABLE" },
 		IsOpen = function()
 			return AuctionHouseFrame and AuctionHouseFrame:IsShown();
 		end,
@@ -410,6 +458,12 @@ elseif C_AuctionHouse and C_AuctionHouse.SendBrowseQuery and C_AuctionHouse.Send
 				job.keys = {};
 				for _,browse in ipairs(C_AuctionHouse.GetBrowseResults() or app.EmptyTable) do
 					if browse.itemKey and browse.itemKey.itemID == itemID then
+						if IsCommodity(browse.itemKey) then
+							if browse.minPrice and browse.minPrice > maxPrice then return "done" end
+							job.commodity, job.stage, job.more = true, "commodity", 0;
+							local itemKey = browse.itemKey;
+							return "query", function() C_AuctionHouse.SendSearchQuery(itemKey, PRICE_SORT, true); end;
+						end
 						job.keys[#job.keys + 1] = { itemKey = browse.itemKey, minPrice = browse.minPrice or 0 };
 					end
 				end
@@ -418,6 +472,39 @@ elseif C_AuctionHouse and C_AuctionHouse.SendBrowseQuery and C_AuctionHouse.Send
 				job.keyIndex = 0;
 				job.stage = "search";
 				return BuyAllBackend.NextKey(job, maxPrice);
+			end
+			if job.stage == "commodity" then
+				-- Commodity results are sorted by unit price: offer the cheapest that isn't only our own units.
+				-- Its price is an estimate until the server quotes it, which needs a click (see Buy).
+				local info, unitPrice;
+				for index=1,C_AuctionHouse.GetNumCommoditySearchResults(itemID) do
+					info = C_AuctionHouse.GetCommoditySearchResultInfo(itemID, index);
+					if info and info.unitPrice and (info.quantity or 0) > (info.numOwnerItems or 0) then
+						unitPrice = info.unitPrice;
+						break;
+					end
+				end
+				if not unitPrice and not C_AuctionHouse.HasFullCommoditySearchResults(itemID) and job.more < MAX_MORE then
+					job.more = job.more + 1;
+					return "query", function() C_AuctionHouse.RequestMoreCommoditySearchResults(itemID); end;
+				end
+				if unitPrice and unitPrice <= maxPrice then
+					job.result = { commodity = true, estimate = true, buyout = unitPrice * COMMODITY_QUANTITY };
+				end
+				return "done";
+			end
+			if job.stage == "quote" then
+				-- The server's price quote for the commodity purchase started by the first Buyout click
+				local quote = commodityQuote;
+				-- other results can settle first: keep waiting for the quote
+				if quote == nil then return "query", app.EmptyFunction end
+				if quote and quote[2] and quote[2] > 0 and quote[1] <= maxPrice then
+					job.result.buyout, job.result.estimate = quote[2], nil;
+				else
+					C_AuctionHouse.CancelCommoditiesPurchase();
+					job.result = nil;
+				end
+				return "done";
 			end
 			-- Item search results for the current variant: keep the cheapest buyout that isn't ours.
 			local itemKey = job.itemKey;
@@ -447,9 +534,27 @@ elseif C_AuctionHouse and C_AuctionHouse.SendBrowseQuery and C_AuctionHouse.Send
 			job.itemKey, job.more, job.foundOnKey = key.itemKey, 0, nil;
 			return "query", function() C_AuctionHouse.SendSearchQuery(key.itemKey, PRICE_SORT, true); end;
 		end,
+		-- Returns true once bought, or "pending" while a commodity's price quote is on its way. Starting and
+		-- confirming a commodity purchase both need a click, so commodities take two Buyout clicks.
 		Buy = function(job)
-			C_AuctionHouse.PlaceBid(job.result.auctionID, job.result.buyout);
+			if job.result.commodity then
+				if job.result.estimate then
+					job.stage = "quote";
+					commodityQuote = nil;
+					C_AuctionHouse.StartCommoditiesPurchase(job.itemID, COMMODITY_QUANTITY);
+					return "pending";
+				end
+				C_AuctionHouse.ConfirmCommoditiesPurchase(job.itemID, COMMODITY_QUANTITY);
+			else
+				C_AuctionHouse.PlaceBid(job.result.auctionID, job.result.buyout);
+			end
 			return true;
+		end,
+		-- Releases the price quote of a commodity that won't be bought.
+		Cancel = function(job)
+			if job and job.result and job.result.commodity then
+				C_AuctionHouse.CancelCommoditiesPurchase();
+			end
 		end,
 	};
 end
@@ -460,7 +565,11 @@ if BuyAllBackend then
 
 	local queue, current, bought, total, running, token = {}, nil, 0, 0, false, 0;
 	local eventFrame = CreateFrame("Frame");
-	local ProcessNext;
+	local ProcessNext, SearchJob;
+	-- Retries of an unanswered query, and how long (seconds) to wait for an answer
+	local MAX_RETRIES, WATCHDOG = 2, 6;
+	-- A buyout this many times the scanned price gets a warning in the popup
+	local PRICE_UP_RATIO = 1.5;
 
 	local listening, lastQuery, waitToken = false, nil, 0;
 	local function SetListening(listen)
@@ -485,9 +594,11 @@ if BuyAllBackend then
 		C_Timer_After(0.3, ProcessNext);
 	end
 	local function ShowConfirm()
+		current.handled = nil;
 		local buyout = current.result.buyout;
 		if buyout > GetMoney() then
 			app.print((L.AUCTIONS_BUY_ALL_TOO_EXPENSIVE or "Not enough money to buy %s for %s, skipping."):format(current.link, GetCoinTextureString(buyout)));
+			if Backend.Cancel then Backend.Cancel(current); end
 			return Next();
 		end
 		local popup = StaticPopupDialogs[POPUP];
@@ -503,7 +614,21 @@ if BuyAllBackend then
 				OnAccept = function(self, job)
 					job.handled = true;
 					-- The click on Buyout is the hardware event the purchase needs.
-					if running and Backend.IsOpen() and Backend.Buy(job) then
+					local result = running and Backend.IsOpen() and Backend.Buy(job);
+					if result == "pending" then
+						-- Wait for the price quote, which shows the popup again with the quoted price.
+						SetListening(true);
+						C_Timer_After(WATCHDOG, function()
+							if running and listening and current == job and job.stage == "quote" then
+								SetListening(false);
+								if Backend.Cancel then Backend.Cancel(job); end
+								app.print((L.AUCTIONS_BUY_ALL_NO_BUYOUT or "No buyout within your Maximum Price found for %s, skipping."):format(job.link));
+								Next();
+							end
+						end);
+						return;
+					end
+					if result then
 						bought = bought + 1;
 						-- Mark the row as bought (green check) and skip it on later runs.
 						local row = job.row;
@@ -518,23 +643,43 @@ if BuyAllBackend then
 				end,
 				OnCancel = function(self, job)
 					job.handled = true;
+					if Backend.Cancel then Backend.Cancel(job); end
 					Next();
 				end,
 				OnAlt = function(self, job)
 					job.handled = true;
+					if Backend.Cancel then Backend.Cancel(job); end
 					Finish();
 				end,
 				OnHide = function(self)
 					-- Escape counts as Skip (OnCancel). Hidden without any button (e.g. replaced by another popup): stop Buy All.
 					local job = self.data;
 					if job and not job.handled and running then
+						if Backend.Cancel then Backend.Cancel(job); end
 						Finish();
 					end
 				end,
 			};
 			StaticPopupDialogs[POPUP] = popup;
 		end
-		popup.text = (L.AUCTIONS_BUY_ALL_CONFIRM or "Buy %s\nfor %s?\n(%d of %d)"):format(current.link, GetCoinTextureString(buyout), total - #queue, total);
+		-- Commodities take two popups: the first gets the server's price quote (that click starts the purchase),
+		-- the second buys at the quoted price. Word both so the second one doesn't look like a repeat.
+		local result, text = current.result;
+		if result.estimate then
+			popup.button1 = L.AUCTIONS_BUY_ALL_QUOTE_BUTTON or "Get Price";
+			text = L.AUCTIONS_BUY_ALL_QUOTE or "%s is a commodity: the server has to confirm its price before you can buy it.\nCheapest: %s\n(%d of %d)";
+		else
+			popup.button1 = BUYOUT;
+			text = result.commodity and (L.AUCTIONS_BUY_ALL_CONFIRM_QUOTED or "Price confirmed by the server.\nBuy %s\nfor %s?\n(%d of %d)")
+				or L.AUCTIONS_BUY_ALL_CONFIRM or "Buy %s\nfor %s?\n(%d of %d)";
+		end
+		text = text:format(current.link, GetCoinTextureString(buyout), total - #queue, total);
+		-- The scan can be old: the cheapest auction may be gone and the live price much higher, so call it out.
+		local scanned = current.price;
+		if scanned and scanned > 0 and buyout > scanned * PRICE_UP_RATIO then
+			text = text .. "\n\n|cffff3333" .. (L.AUCTIONS_BUY_ALL_PRICE_UP or "Price went up: it was %s at the last scan."):format(GetCoinTextureString(scanned)) .. "|r";
+		end
+		popup.text = text;
 		StaticPopup_Hide(POPUP);
 		local dialog = StaticPopup_Show(POPUP, nil, nil, current);
 		if not dialog then
@@ -548,7 +693,6 @@ if BuyAllBackend then
 	local Query;
 	-- A query can go unanswered (the server dropped it for being too soon, or the search failed).
 	-- Resend it, and after a few tries skip the item so the run never stalls.
-	local MAX_RETRIES, WATCHDOG = 2, 6;
 	local function Retry()
 		local job = current;
 		if not running or not job or not lastQuery then return end
@@ -609,6 +753,14 @@ if BuyAllBackend then
 			if myToken == token then OnSettled(); end
 		end);
 	end);
+	-- Searches for the job's item, unless it turns out to be over its price limit once loaded
+	SearchJob = function(job)
+		if job.checkLimit and job.price > GetMaximumPriceForItem(job.itemID) then
+			total = total - 1;
+			return Next();
+		end
+		Query(function() Backend.Search(job) end);
+	end
 	ProcessNext = function()
 		if not running then return end
 		if not Backend.IsOpen() then return Finish() end
@@ -625,7 +777,7 @@ if BuyAllBackend then
 		end
 		if name then
 			job.name = name;
-			return Query(function() Backend.Search(job) end);
+			return SearchJob(job);
 		end
 		if not (Item and Item.CreateFromItemID) then
 			return Next();
@@ -638,7 +790,7 @@ if BuyAllBackend then
 			job.name = item:GetItemName();
 			job.link = item:GetItemLink() or job.link;
 			if job.name then
-				Query(function() Backend.Search(job) end);
+				SearchJob(job);
 			else
 				Next();
 			end
@@ -663,14 +815,19 @@ if BuyAllBackend then
 		end
 		wipe(queue);
 		local seen = {};
+		local maxPrice, known;
 		for _,o in ipairs(group.g or app.EmptyTable) do
 			local itemID, price = o.itemID, o.price;
 			-- Only things ATT tracks as collectible and still missing (some items have an appearance
 			-- but aren't collectible, e.g. profession tools like the Arclight Spanner).
-			if itemID and price and price > 0 and price <= GetMaximumPriceForItem(itemID) and o.collectible and not o.collected
-				and not o.saved and o.visible ~= false and not seen[itemID] then
-				seen[itemID] = true;
-				queue[#queue + 1] = { itemID = itemID, link = o.link, row = o };
+			-- Items whose vendor price isn't loaded yet are checked against their limit once they load.
+			if itemID and price and price > 0 then
+				maxPrice, known = GetMaximumPriceForItem(itemID);
+				if (price <= maxPrice or (not known and price <= MaximumPrice)) and o.collectible and not o.collected
+					and not o.saved and (o.visible ~= false or not known) and not seen[itemID] then
+					seen[itemID] = true;
+					queue[#queue + 1] = { itemID = itemID, link = o.link, row = o, price = price, checkLimit = not known };
+				end
 			end
 		end
 		total, bought = #queue, 0;
@@ -743,7 +900,9 @@ app:CreateWindow("Auctions", {
 		movable = false,
 	},
 	OnInit = function(self, handlers)
+		AuctionsWindow = self;
 		local function ProcessAuctions()
+			ScanStartedAt = nil;
 			pcall(self.UnregisterEvent, self, "AUCTION_ITEM_LIST_UPDATE");
 			pcall(self.UnregisterEvent, self, "REPLICATE_ITEM_LIST_UPDATE");
 			local beginTime = debugprofilestop();
@@ -758,6 +917,16 @@ app:CreateWindow("Auctions", {
 		end
 		handlers.AUCTION_ITEM_LIST_UPDATE = ProcessAuctions;
 		handlers.REPLICATE_ITEM_LIST_UPDATE = ProcessAuctions;
+		-- Closing the Auction House before the scan data arrives loses the scan (and its cooldown): say so
+		local scanCloser = CreateFrame("Frame");
+		pcall(scanCloser.RegisterEvent, scanCloser, "AUCTION_HOUSE_CLOSED");
+		scanCloser:SetScript("OnEvent", function()
+			if ScanStartedAt then
+				ScanStartedAt = nil;
+				app.print(L.AUCTIONS_SCAN_INTERRUPTED or "The Auction House was closed before the scan data arrived, so the scan may not finish. A new Full Scan is only allowed 15 minutes later.");
+				self:Refresh();
+			end
+		end);
 		handlers.ADDON_LOADED = function(self, addonName)
 			if addonName == "Blizzard_AuctionUI" or addonName == "Blizzard_AuctionHouseUI" then
 				self:SetParent(AuctionHouseFrame or AuctionFrame);
@@ -931,13 +1100,14 @@ app:CreateWindow("Auctions", {
 
 						if CanFullScan() then
 							-- Clear out the old scan data.
-							app.print("Full Scan Initiated... Please Wait!");
+							app.print(L.AUCTIONS_SCAN_STARTED or "Full Scan started: retrieving the scan data from the server can take a minute. Keep the Auction House open until it finishes!");
 							wipe(self.data.g);
 							wipe(auctionData);
 							self:Update(true);
 
 							-- Register for the event and send the query.
 							RunFullScan(self);
+							ScanStartedAt = time();
 
 							-- Update the Scan Button State
 							row:StartATTCoroutine("UpdateScanButton", function()
@@ -949,7 +1119,8 @@ app:CreateWindow("Auctions", {
 										end
 										return true;
 									else
-										if not ref.scanning then
+										if not ref.scanning or ScanStartedAt then
+											-- keeps the elapsed time ticking while the scan data is on its way
 											ref.scanning = true;
 											self:Refresh();
 										end
@@ -964,7 +1135,13 @@ app:CreateWindow("Auctions", {
 					OnSetVisibility = app.ReturnTrue,
 				}, { __index = function(t, key)
 					if key == "info" then
-						if CanFullScan() then
+						if ScanStartedAt then
+							return app.CreateRawText((L.AUCTIONS_SCAN_IN_PROGRESS_TEXT or "Retrieving Scan Data... %ds"):format(time() - ScanStartedAt), {
+								description = L.AUCTIONS_SCAN_IN_PROGRESS_DESC or "The server is sending the Full Scan. Keep the Auction House open until it finishes: closing it cancels the scan, and a new Full Scan is only allowed 15 minutes later.",
+								trackable = true,
+								saved = false,
+							});
+						elseif CanFullScan() then
 							return app.CreateRawText(t.clickText, {
 								description = t.clickDescription,
 								trackable = nil,
@@ -1144,7 +1321,7 @@ app:CreateWindow("Auctions", {
 				}),
 				app.CreateRawText(INVTYPE_PROFESSION_GEAR, {
 					Metas = { "ProfessionGear" },
-					icon = 7427775,
+					icon = app.IsRetail and 7427775 or 136241,	-- the retail icon is missing from older clients
 					SortPriority = 2,
 				}),
 				app.CreateCustomHeader(app.HeaderConstants.QUESTS, {	-- Quest
