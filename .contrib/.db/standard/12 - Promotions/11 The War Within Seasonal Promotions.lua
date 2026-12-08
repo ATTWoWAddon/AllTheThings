@@ -257,9 +257,13 @@ root(ROOTS.Promotions, {
 				u = REAL_MONEY,
 			}),
 			i(229366, {	-- Brrrgl (PET!)
+				-- #if AFTER 11.0.5
+				-- #if BEFORE 12.0.0
 				description = "Available with the purchase of an Ice Murloc Funko Pop from the Blizzard Gear Store to a US/UK mailing address. The code will be emailed and can be redeemed on Battle.net or the launcher.",
+				-- #endif
+				-- #endif
 				timeline = { ADDED_11_0_5 },
-				u = REAL_MONEY,
+				u = REMOVED_FROM_GAME,	-- The last report was on Jan 6, 2025.
 			}),
 			i(223459, {	-- Blackrock Warsaber (MOUNT!)
 				description = "Obtained through watching the official Warcraft 30th Anniversary Direct on Tiktok for 3 Minutes or Twitch/YouTube for 20 minutes between November 13th, 10:00 a.m. & December 11th, 10:00 a.m. PST.\n\nTikTok has a bar along the bottom of the screen that indicates that Game Rewards are live and that you’re earning progress. Once you watched enough on Tiktok, you will receive a code that can be claimed on Battle.Net or on the Battle.Net App.\n\nOn Twitch you have to claim your Reward under Drops & Rewards after watching for 20 minutes.\n\nOn YouTube your account has to say 'connected' and will automatically sent out the rewards after 20 minutes.\n\nYour Twitch/YouTube Account has to be connected with your Battle.net Account.",
