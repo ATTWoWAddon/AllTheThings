@@ -4128,24 +4128,40 @@ end
 -- The same two lists as above for the Things which have the field 'key', taken from the field cache instead of a
 -- search through the whole database for class types. One row for each ID, or for each value 'groupBy' returns for a
 -- source (the ranks of an Azerite Essence are Things of their own with the same ID)
+-- Only what is in the database itself: not what is in Never Implemented, Unsorted or the other hidden lists, which
+-- are cached as well
 local function CollectSourcesForField(key, groupBy)
 	local sourcesByID = {};
 	local container = app.GetRawFieldContainer(key);
 	if not container then return sourcesByID; end
+	-- whether each group is in the database, by the groups which were looked at (they share most of their parents)
+	local root = app:GetDatabaseRoot();
+	local inDatabase = { [root] = true };
+	local function IsInDatabase(group)
+		local known = inDatabase[group];
+		if known ~= nil then return known; end
+		local parent = rawget(group, "parent");
+		known = parent and IsInDatabase(parent) or false;
+		inDatabase[group] = known;
+		return known;
+	end
 	local source, id, list, things
 	for cacheID,sources in pairs(container) do
 		-- The Things themselves, where there are any among what is cached for the ID
 		things = nil;
 		for i=1,#sources do
 			source = sources[i];
-			if source.key == key then
+			if source.key == key and IsInDatabase(source) then
 				if things then things[#things + 1] = source; else things = { source }; end
 			end
 		end
 		if not things then
 			-- (a copy: the lists of the cache aren't ours to sort)
 			things = {};
-			for i=1,#sources do things[i] = sources[i]; end
+			for i=1,#sources do
+				source = sources[i];
+				if IsInDatabase(source) then things[#things + 1] = source; end
+			end
 		end
 		for i=1,#things do
 			source = things[i];

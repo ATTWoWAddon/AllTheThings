@@ -663,7 +663,11 @@ local function cacheItemID(group, value)
 end
 fieldConverters.itemID = cacheItemID;
 fieldConverters.otherItemID = cacheItemID;
-fieldConverters.mountmodID = cacheItemID;
+-- (also by its own field, like Toys: the Mount Mods window and its Dynamic Category list them by it)
+fieldConverters.mountmodID = function(group, value)
+	CacheField(group, "mountmodID", value);
+	cacheItemID(group, value);
+end
 fieldConverters.heirloomID = cacheItemID;
 fieldConverters.toyID = function(group, value)
 	CacheField(group, "toyID", value);

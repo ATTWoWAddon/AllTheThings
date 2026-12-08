@@ -518,6 +518,18 @@ local function LazyCopies(g, parent, old)
 	KeepExpanded(old, copies);
 	return copies;
 end
+-- Says what each of the copies 'copies' (all of their content too) is a copy of, as the lazy copies do: when the
+-- window is Updated and the category copies it anew, the new copies are as expanded as these were (see LazyCopies).
+-- A copy whose content isn't the one of its source (no longer the same shape) is left as it is.
+local function MarkCopiesOf(copies, sources)
+	if not copies or not sources or #copies ~= #sources then return; end
+	local copy;
+	for i=1,#copies do
+		copy = copies[i];
+		copy.__copyOf = sources[i];
+		MarkCopiesOf(rawget(copy, "g"), rawget(sources[i], "g"));
+	end
+end
 -- Gives the copy its content: lazy copies again, or ('deep', for a popout) all of it
 FillLazyCopy = function(o, deep, old)
 	local source = o.__lazySource;
@@ -529,6 +541,7 @@ FillLazyCopy = function(o, deep, old)
 	if deep then
 		g = app.CloneClassInstance(source.g);
 		for i=1,#g do g[i].parent = o; end
+		MarkCopiesOf(g, source.g);
 	else
 		g = LazyCopies(source.g, o, old);
 	end
