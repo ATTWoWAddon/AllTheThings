@@ -423,6 +423,21 @@ instanceroot(230, {	-- Dire Maul
 					}),
 				},
 			}),
+			q(98685, {	-- Libram of Binding
+				qg = 14368,	-- Lorekeeper Lydros
+				maps = CAPITAL_GARDENS_MAPS,
+				cost = {
+					{ "i", 282712, 1 },	-- Libram of Binding
+					{ "i", 18335, 1 },	-- Pristine Black Diamond
+					{ "i", 14344, 2 },	-- Large Brilliant Shard
+					{ "i", 12363, 1 },	-- Arcane Crystal
+				},
+				lvl = 54,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				groups = {
+					i(282707),	-- Arcanum of Binding
+				},
+			}),
 			q(7484, {	-- Libram of Focus
 				sourceQuests = {
 					7481,	-- Elven Legends
@@ -1260,6 +1275,9 @@ root(ROOTS.HiddenQuestTriggers, {
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
 	q(83970, {	-- Completed when killing Prince Tortheldrin
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(98715, {	-- Completed with Libram of Binding (98685), by spell 1314699
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
 });
