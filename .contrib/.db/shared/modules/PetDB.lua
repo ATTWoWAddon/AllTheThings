@@ -4765,22 +4765,23 @@ i(286661, 5188);	-- Petite Snow Buddy
 ------------------
 -- PATCH 12.2.0 --
 ------------------
+i(287053, 5189);	-- Adopted Azerite
 i(288313, 5199);	-- Azerite Rockflayer
+i(277187, 5105);	-- Bedrock Corecrawler
 i(289629, 5210);	-- Diggy
 i(277170, 4725);	-- Faulty Datacore
 i(277185, 5103);	-- Infused Shalecrawler
 i(289499, 5208);	-- Ruby Rockborer
 i(277173, 5101);	-- Voidglass Fragment
+i(277189, 5107);	-- Voidglass Swooper
 i(277186, 5104);	-- Worldblood Droplet
 i(277184, 5102);	-- Worldsoul Spirit
 --- UNSORTED ---
-i(287053, 5189);	-- Adopted Azerite
 i(288174, 5195);	-- Amethyst Rockflayer
 i(285361, 5180);	-- Amiculus
 i(288187, 5196);	-- Azerite Geode
 i(285303, 5177);	-- Azeritius
 i(290289, 5181);	-- Azerocky
-i(277187, 5105);	-- Bedrock Corecrawler
 i(288753, 5204);	-- Cerulean Rockborer
 i(289561, 5209);	-- Cragmore
 i(286557, 5182);	-- Crush
@@ -4791,4 +4792,3 @@ i(287424, 5193);	-- Lost Ramolith
 i(277188, 5106);	-- Radiant Burrower
 i(289483, 5207);	-- Screaming Shalebat
 i(0, 5108);	-- Squisher
-i(277189, 5107);	-- Voidglass Swooper

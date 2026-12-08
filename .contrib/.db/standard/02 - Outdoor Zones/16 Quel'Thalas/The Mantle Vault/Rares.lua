@@ -11,6 +11,41 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 			groups = {
 			},
 		}),--]]
+		-- Aurak the Earthen-Bane
+		--n(XXXXXX, {	-- Deep-Lost Captive	// Currently bugged. Requires 25 skill of Midnight Mining, Mine is maxed
+		--	coord = { 84.6, 63.3, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+		--	questID = XXXXX,
+		--	groups = {
+		--		i(XXXXX),	-- 
+		--		hqt_bonusRenown(XXXXX, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Deep-Lost Captive
+		--	},
+		--}),
+		n(262579, {	-- Famished of Maragaz
+			coord = { 58.1, 71.6, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			cr = 262640,	-- Famished of Maragaz
+			questID = 99302,
+			groups = {
+				i(288652),	-- Ruined Maragaz Shortsword
+				hqt_bonusRenown(99767, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Famished of Maragaz
+			},
+		}),
+		n(262569, {	-- Fractzhon <The Quarrysire>
+			coord = { 67.0, 67.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			questID = 98211,
+			groups = {
+				i(288639),	-- Glowworm Galoshes
+				hqt_bonusRenown(99725, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Fractzhon
+			},
+		}),
+		n(262573, {	-- Gloog
+			description = "Jump on him 10 times.",
+			coord = { 18.7, 74.9, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			questID = 99315,
+			groups = {
+				i(288658),	-- Warglaive of Pain
+				hqt_bonusRenown(99761, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Gloog
+			},
+		}),
 		n(262567, {	-- Lenticle, the Manifest Abyss
 			coord = { 81.1, 50.1, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 			questID = 98207,
@@ -19,12 +54,49 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				hqt_bonusRenown(99716, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Lenticle
 			},
 		}),
+		-- Lombercrysh
+		n(262570, {	-- Obsid the Fractured
+			coord = { 71.5, 85.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			questID = 99314,
+			groups = {
+				i(288644),	-- Crystal-Gorger's Bracelets
+				hqt_bonusRenown(99732, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Obsid the Fractured
+			},
+		}),
+		-- Pressurewrought
+		n(262571, {	-- Protocrystallis <Mother of Quartz>
+			description = "Attack nearby Protoshards in order to provoke the Mother into attacking you.",
+			coord = { 55.9, 67.6, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			questID = 98214,
+			groups = {
+				i(286642),	-- Mantleglass Chainrobe
+				hqt_bonusRenown(99736, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Mother of Quartz
+			},
+		}),
+		-- Riftbender Tozhae
 		n(262575, {	-- Riftwatcher Chorlius
 			coord = { 66.9, 30.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 			questID = 99297,
 			groups = {
 				i(288643),	-- Riftwatcher's Mail Spaulders
 				hqt_bonusRenown(99763, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Riftwatcher Chorlius
+			},
+		}),
+		n(262578, {	-- Slabslate
+			coord = { 30.4, 22.3, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			questID = 99316,
+			groups = {
+				i(288631),	-- Drape of the Worldcore Wanderer
+				hqt_bonusRenown(99766, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Slabslate
+			},
+		}),
+		-- The Kai-Maea-Ragh
+		n(262572, {	-- The Unsleeping Crag
+			coord = { 37.7, 70.7, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			questID = 99285,
+			groups = {
+				i(288655),	-- Sleepless Crag's Toothpick
+				hqt_bonusRenown(99760, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: The Unsleeping Crag
 			},
 		}),
 	})),

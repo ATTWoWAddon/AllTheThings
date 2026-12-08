@@ -26755,6 +26755,7 @@ L.QUEST_NAMES = {
 	[95960] = "Stay awhile and listen: Arator",
 	[96001] = "Nacretta has taken the Luminescent Pearl",
 	[96002] = "Nacretta has Dropped the Key",
+	[96613] = "Pebble returned to Sinter",
 	[97091] = "Feed the Sleepy Mandrake a Highland Redcap",
 	[97092] = "Feed the Sleepy Mandrake a Dusty Redcap",
 	[97093] = "Feed the Sleepy Mandrake a Marshy Redcap",
@@ -26769,6 +26770,7 @@ L.QUEST_NAMES = {
 	[98484] = "First Captain Tokka rare fished up (Weekly)",
 	[98485] = "Second Captain Tokka rare fished up (Weekly)",
 	[98486] = "Third Captain Tokka rare fished up (Weekly)",
+	[98820] = "Stay awhile and listen: Arator",
 }
 L.SOURCE_NAMES = {
 	[90628] = "Monel-Hardened Breastplate",

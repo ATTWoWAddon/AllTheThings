@@ -2619,6 +2619,7 @@ i(277523, 1302222);	-- Azerite-Infused Drake
 i(289794, 1329679);	-- Crystalwing Screecher
 i(221852, 447466);	-- Pinky the Mole
 i(276461, 1299727);	-- Radiant Woundshard
+i(223500, 449260);	-- Waxter
 --- UNSORTED ---
 i(0, 1329673);	-- Azerite Comet
 i(291497, 1332375);	-- Fractalite Flyer
@@ -2645,4 +2646,3 @@ i(260362, 1266216);	-- Twilight Gladiator's Goredrake
 i(0, 1329206);	-- Unmarred Crystal Golem
 i(277516, 1302214);	-- Vicious Geode Worm [H]
 i(277517, 1302215);	-- Vicious Geode Worm [H]
-i(223500, 449260);	-- Waxter

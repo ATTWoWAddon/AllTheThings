@@ -99,6 +99,46 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 					qg = 262415,	-- Orweyna
 					coord = { 52.9, 81.0, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				}),
+				q(96827, {	-- Required Update
+					sourceQuests = {
+						95725,	-- Secure the Area!
+						95777,	-- These Are Earthen Resources
+						98130,	-- Blood from the Soul
+					},
+					qg = 262411,	-- High Speaker Brinthe
+					coord = { 52.7, 80.9, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+				q(95752, {	-- Hardware Maintenance
+					sourceQuest = 96827,	-- Required Update
+					qg = 262607,	-- Dagran Thaurissan II
+					coord = { 52.7, 74.2, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					groups = {
+						i(286030),	-- Coredweller's Cover
+						i(286023),	-- Coif of the Lost Edict
+						i(286048),	-- Unearthed Sentinel's Helm
+						i(286037),	-- Hood of Buried Memories
+					},
+				}),
+				q(95756, {	-- Disrupt the Matrix
+					sourceQuest = 95752,	-- Hardware Maintenance
+					qg = 262603,	-- Alleria Windrunner
+					coord = { 52.7, 74.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					qi = 271426,	-- Void Lure (QI!)
+				}),
+				q(95754, {	-- Scavenged Shiny Scraps
+					sourceQuest = 95752,	-- Hardware Maintenance
+					qg = 262604,	-- High Exarch Turalyon
+					coord = { 52.7, 74.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+				------ Stay awhile and listen ------
+				hqt(98820, {	-- Stay awhile and listen: Arator
+					name = "Stay awhile and listen: Arator",
+					description = "Dialogue becomes available after accepting 'Scavenged Shiny Scraps' (95754).",
+					sourceQuest = 95754,	-- Scavenged Shiny Scraps
+					qg = 262602,	-- Arator
+					coord = { 52.6, 74.2, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+				--
 			}),
 			--header(HEADERS.AchCriteria, 62397.02, { }),	-- Search for the Thraegar
 			--header(HEADERS.AchCriteria, 62397.03, { }),	-- Why We Fight

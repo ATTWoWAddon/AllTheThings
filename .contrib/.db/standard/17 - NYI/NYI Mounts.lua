@@ -883,9 +883,6 @@ root(ROOTS.NeverImplemented, filter(MOUNTS, {
 			i(223271, {	-- [PH] Gryphon_Air_Mount (White Skin, Gold Saddle) (MOUNT!)
 				displayID = 119484,
 			}),
-			i(223500, {	-- [PH] MoleMount (Gray Skin, Purple Saddle, Teeth Tusks, Nose Base) (MOUNT!)
-				displayID = 119684,
-			}),
 			i(223503, {	-- [PH] MoleMountBasic (Blue Skin, Purple Saddle, Teeth Tusks, Nose Base) (MOUNT!)
 				displayID = 119688,
 			}),
