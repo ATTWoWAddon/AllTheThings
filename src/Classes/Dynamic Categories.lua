@@ -1,7 +1,7 @@
 do
 local ipairs, app = ipairs, select(2, ...);
 local rawget, tostring, tinsert, tremove = rawget, tostring, tinsert, tremove;
-local IsAltKeyDown, IsShiftKeyDown = IsAltKeyDown, IsShiftKeyDown;
+local IsAltKeyDown, IsShiftKeyDown, IsControlKeyDown = IsAltKeyDown, IsShiftKeyDown, IsControlKeyDown;
 -- Gives the category these totals, and the groups it is inside of what that changes for them
 -- (only one which counts for those: the recipes of a profession, not the ones at the top level)
 local function SetTotals(o, progress, total)
@@ -186,8 +186,44 @@ local function GetWindowOfRow(row)
 	local container = row.GetParent and row:GetParent();
 	return container and container:GetParent();
 end
+-- Ctrl + Click: expands the category and everything in it.
+-- The list's own way of doing that only expands what a group has, and a category which was never expanded has
+-- nothing yet, while one of a window with a very long list has copies without their content (see Lazy Copies below).
+-- Those are given all of their content first, one each frame: for a long list that is a lot to copy.
+local ExpandLazyCopyFully;
+local function UpdateListOfCategory(o)
+	-- (the new copies have yet to be Updated, without which nothing of them shows)
+	local list = app.GetRelativeValue(o, "window");
+	if list then list:Update(true); end
+end
+local function ExpandCategoryFully(o)
+	o.expanded = true;
+	local g = o.g;
+	if not g then return; end
+	local copy, lazy;
+	for i=1,#g do
+		copy = g[i];
+		if copy.__lazySource then
+			lazy = true;
+			app.RunAfterPausedUpdates(nil, ExpandLazyCopyFully, copy);
+		else
+			app.ExpandGroupsRecursively(copy, true, true);
+		end
+	end
+	if lazy then
+		app.RunAfterPausedUpdates(nil, UpdateListOfCategory, o);
+	else
+		UpdateListOfCategory(o);
+	end
+end
 local onClickForDynamicCategory = function(row, button)
 	local o = row.ref;
+	if not o.lazy and button == "LeftButton" and IsControlKeyDown() and not IsShiftKeyDown() and not IsAltKeyDown()
+		and not o.expanded and o.dynamicWindow and o.dynamicWindow.data then
+		-- (collapsing it again is what the list does by itself)
+		ExpandCategoryFully(o);
+		return true;
+	end
 	if not o.lazy and button == "RightButton" then
 		if IsAltKeyDown() then
 			-- Alt + Right Click: turns it off again, as its checkbox in Settings > Features > Windows does
@@ -436,6 +472,10 @@ FillLazyCopy = function(o, deep, old)
 		g = LazyCopies(source.g, o, old);
 	end
 	o.g = g;
+end
+ExpandLazyCopyFully = function(o)
+	if o.__lazySource then FillLazyCopy(o, true); end
+	app.ExpandGroupsRecursively(o, true, true);
 end
 LazyCopyOnUpdate = function(o, parent)
 	local source = o.__lazySource;

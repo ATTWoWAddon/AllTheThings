@@ -2781,6 +2781,32 @@ local function SetupCommandsForDefinition(definition)
 			app.ChatCommands.Add(commands[i], windowCmdHandler, help)
 		end
 	end
+	-- Whatever works as /att[name] also works as /att [name]: for each direct command which no command of
+	-- /att has the name of yet (one which is added later takes its place)
+	if definition.Commands then
+		local toggleHandler = function(args, params)
+			local window = app:GetWindow(suffix)
+			if args and #args > 0 then
+				window:ProcessCommand(args, params)
+			else
+				window:Toggle()
+			end
+		end
+		local commands = definition.Commands
+		local command, name
+		for i=1,#commands do
+			command = commands[i]
+			name = type(command) == "string" and command:lower():match("^att(.+)$")
+			if name and not app.ChatCommands[name] then
+				local help = {
+					"Usage: /att " .. name,
+					definition.HelpText or ("Toggles the " .. (definition.SettingsName or suffix) .. " Window"),
+				}
+				if not definition.HelpText then help.SettingsName = definition.SettingsName or suffix end
+				app.ChatCommands.Add(name, toggleHandler, help)
+			end
+		end
+	end
 end
 local function BuildWindow(suffix)
 	local definition = app.WindowDefinitions[suffix];
