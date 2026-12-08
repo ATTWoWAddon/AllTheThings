@@ -7,6 +7,7 @@ local L = app.L;
 
 -- Global locals
 local rawget, pairs = rawget, pairs;
+local IsShiftKeyDown = IsShiftKeyDown;
 
 -- App locals
 local CloneClassInstance, PauseUpdateIfDue = app.CloneClassInstance, app.PauseUpdateIfDue;
@@ -38,6 +39,19 @@ local function SortByCompletion(a, b)
 	if ac ~= bc then return ac < bc; end
 	return app.SortDefaults.name(a, b);
 end
+-- The other way around: the most complete first. (The ones with nothing to collect still come last)
+local function SortByCompletionDescending(a, b)
+	local ac, bc = Completion(a), Completion(b);
+	if ac ~= bc then
+		if ac == 2 then return false; end
+		if bc == 2 then return true; end
+		return ac > bc;
+	end
+	return app.SortDefaults.name(a, b);
+end
+
+-- Private Variables
+local Descending;
 
 -- Implementation
 app:CreateWindow("Instances", {
@@ -48,6 +62,35 @@ app:CreateWindow("Instances", {
 	-- (a copy of every instance: it waits to be asked for in every version of the game)
 	DynamicCategoryLazy = true,
 	Commands = { "attinstances" },
+	Defaults = {
+		Descending = false,
+	},
+	-- Which end of the list comes first: the least complete instance, or ('descending') the most complete one.
+	-- Shift + Right Click on the top row of the window, or on its Dynamic Category, switches between the two
+	GetDescending = function(self)
+		return Descending;
+	end,
+	SetDescending = function(self, descending)
+		descending = descending and true or false;
+		if Descending ~= descending then
+			Descending = descending;
+			self.data.SortType = descending and SortByCompletionDescending or SortByCompletion;
+			-- (the rows are sorted as they are listed anew: here, and in the list its Dynamic Category is in)
+			if self:IsShown() then self:Update(); end
+			local prime = app.Windows and app.Windows.Prime;
+			if prime and prime:IsShown() then prime:Update(); end
+		end
+	end,
+	ToggleSortOrder = function(self)
+		self:SetDescending(not Descending);
+		if self.Settings and self.OnSave then self:OnSave(self.Settings); end
+	end,
+	OnLoad = function(self, settings)
+		self:SetDescending(settings.Descending);
+	end,
+	OnSave = function(self, settings)
+		settings.Descending = Descending;
+	end,
 	OnInit = function(self, handlers)
 		self:SetData(app.CreateRawText(NAME, {
 			icon = app.asset("Category_D&R"),
@@ -59,6 +102,20 @@ app:CreateWindow("Instances", {
 			-- (sorted anew whenever its rows are: the order follows what has been collected since)
 			SortType = SortByCompletion,
 			PersistSortType = true,
+			OnClick = function(row, button)
+				if button == "RightButton" and IsShiftKeyDown() then
+					self:ToggleSortOrder();
+					return true;
+				end
+			end,
+			OnTooltip = function(t, tooltipInfo)
+				if not app.Settings:GetTooltipSetting("Show:TooltipHelp") then return; end
+				tooltipInfo[#tooltipInfo + 1] = {
+					left = Descending
+						and (rawget(L, "ALL_INSTANCES_SORT_LEAST_HELP") or "Shift + Right Click to list the least complete first")
+						or (rawget(L, "ALL_INSTANCES_SORT_MOST_HELP") or "Shift + Right Click to list the most complete first"),
+				};
+			end,
 			-- Inside of an Update which is spread over many frames this pauses along with it (see
 			-- app.PauseUpdateIfDue). Nothing is listed before all of it is there: one which is cancelled while it is
 			-- paused starts over the next time

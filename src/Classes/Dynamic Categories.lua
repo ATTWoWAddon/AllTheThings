@@ -201,6 +201,11 @@ local onClickForDynamicCategory = function(row, button)
 			if window and window.SetFlat and app.ToggleWindowFlat and app.ToggleWindowFlat(window) then
 				return true;
 			end
+			-- or the other way around, where its window keeps its list in an order of its own (All Instances)
+			if window and window.ToggleSortOrder then
+				window:ToggleSortOrder();
+				return true;
+			end
 		end
 	end
 	local activated = o.lazy;
