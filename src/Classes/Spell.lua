@@ -205,33 +205,35 @@ do
 	end
 	-- Classic flavours and Forever teach professions and other spells in ranks
 	local UsesSpellRanks = app.IsClassic or app.IsForever
-	app.AddEventHandler("OnRefreshCollections", function()
-		local state
-		local saved, none = {}, {}
-		local IsAccountCached = app.IsAccountCached
-		for id,g in pairs(app.GetRawFieldContainer(KEY)) do
-			if UsesSpellRanks then
-				-- Cache Spell Names
-				for i=1,#g do
-					CacheRankForSpell(id, g[i].rank)
-				end
-			end
-
-			-- Don't cache other cached spells within Spells, they're handled separately
-			if not IsAccountCached("Mounts", id) then
-				state = IsSpellKnownHelper(id)
-				if state ~= nil then
-					saved[id] = true
-				else
-					-- for now, don't uncache learned Spells for the character...
-					-- Recipes are weird, and can only properly be refreshed via a TradeSkill window (without crashing the game anyway...)
-					-- none[id] = true
-				end
-			else
-				-- Remove other Spells
-				none[id] = true
+	-- Asks the game about every spell in the database (tens of thousands of recipes in Retail), so it is done over
+	-- as many frames as that takes (see app.CreateSlicedHandler). What comes after the list is one last step.
+	local saved, none, IsAccountCached
+	app.AddEventHandler("OnRefreshCollections", app.CreateSlicedHandler(function()
+		saved, none = {}, {}
+		IsAccountCached = app.IsAccountCached
+		return app.GetRawFieldContainer(KEY)
+	end, function(id, g)
+		if UsesSpellRanks then
+			-- Cache Spell Names
+			for i=1,#g do
+				CacheRankForSpell(id, g[i].rank)
 			end
 		end
+
+		-- Don't cache other cached spells within Spells, they're handled separately
+		if not IsAccountCached("Mounts", id) then
+			if IsSpellKnownHelper(id) ~= nil then
+				saved[id] = true
+			else
+				-- for now, don't uncache learned Spells for the character...
+				-- Recipes are weird, and can only properly be refreshed via a TradeSkill window (without crashing the game anyway...)
+				-- none[id] = true
+			end
+		else
+			-- Remove other Spells
+			none[id] = true
+		end
+	end, function()
 		for _,spellID in pairs(app.SkillDB.SkillToSpell) do
 			GetSpellName(spellID);
 		end
@@ -295,7 +297,8 @@ do
 		-- Character Cache
 		app.SetBatchCached(CACHE, saved, 1)
 		app.SetBatchCached(CACHE, none)
-	end);
+		saved, none = nil, nil
+	end));
 	app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, accountWideData)
 		if not currentCharacter[CACHE] then currentCharacter[CACHE] = {} end
 		if not accountWideData[CACHE] then accountWideData[CACHE] = {} end

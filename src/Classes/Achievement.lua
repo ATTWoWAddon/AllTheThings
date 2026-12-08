@@ -235,27 +235,54 @@ do
 		end,
 	})
 
-	app.AddEventHandler("OnRefreshCollections", function()
-		local me, completed
+	-- Asks the game about every achievement there is, so it is done over as many frames as that takes
+	-- (see app.CreateSlicedHandler).
+	-- The first time, which achievements there are and which of them are account-wide isn't known yet. Finding
+	-- that out asks the game about every ID up to the highest one, twice over, which is most of the time this
+	-- takes: so the first time goes through every ID itself, and notes both along the way.
+	local mine, acct, shared, none
+	local scannedIDs, scannedAccountWide, accountWide
+	local FlagsUtil_IsSet, FLAG_AccountWide
+	app.AddEventHandler("OnRefreshCollections", app.CreateSlicedHandler(function()
 		-- app.PrintDebug("OnRefreshCollections.Achievement")
-		local mine, acct, shared, none = {}, {}, {}, {}
-		local allIds = CollectionCache.RealAchievementIDs
-		local id
-		for i=1,#allIds do
-			id = allIds[i]
-			completed, _, _, _, _, _, _, _, _, me = select(4, GetAchievementInfo(id))
-			if completed then
-				if CollectionCache.AccountWideAchievements[id] then
-					acct[id] = true
-				elseif me then
-					mine[id] = true
-				else
-					shared[id] = true
-				end
-			else
-				none[id] = true
+		mine, acct, shared, none = {}, {}, {}, {}
+		if rawget(CollectionCache, "RealAchievementIDs") then
+			scannedIDs = nil
+			accountWide = CollectionCache.AccountWideAchievements
+			return CollectionCache.RealAchievementIDs, true
+		end
+		scannedIDs, scannedAccountWide = {}, {}
+		accountWide = scannedAccountWide
+		FlagsUtil_IsSet, FLAG_AccountWide = FlagsUtil.IsSet, ACHIEVEMENT_FLAGS_ACCOUNT
+		return CollectionCache.MaxAchievementID
+	end, function(i, id)
+		local exists, _, _, completed, _, _, _, _, flags, _, _, _, me = GetAchievementInfo(id)
+		if scannedIDs then
+			if not exists then return end
+			scannedIDs[#scannedIDs + 1] = id
+			if FlagsUtil_IsSet and FlagsUtil_IsSet(tonumber(flags) or 0, FLAG_AccountWide) then
+				scannedAccountWide[id] = true
 			end
 		end
+		if completed then
+			if accountWide[id] then
+				acct[id] = true
+			elseif me then
+				mine[id] = true
+			else
+				shared[id] = true
+			end
+		else
+			none[id] = true
+		end
+	end, function()
+		-- (what the first time found out, for everything else which asks for it)
+		if scannedIDs then
+			if not rawget(CollectionCache, "RealAchievementIDs") then CollectionCache.RealAchievementIDs = scannedIDs end
+			if not rawget(CollectionCache, "AccountWideAchievements") then CollectionCache.AccountWideAchievements = scannedAccountWide end
+			scannedIDs, scannedAccountWide = nil, nil
+		end
+		accountWide = nil
 		-- Character Cache
 		app.SetBatchCached(CACHE, mine, 1)
 		app.SetBatchCached(CACHE, acct)	-- remove acct achieves from character cache
@@ -263,8 +290,9 @@ do
 		-- Account Cache
 		app.SetBatchAccountCached(CACHE, acct, 1)
 		app.SetBatchAccountCached(CACHE, shared, 3)	-- Dual-Faction achievements, completed for Account, but not any specific character
+		mine, acct, shared, none = nil, nil, nil, nil
 		-- app.PrintDebugPrior("OnRefreshCollections.Achievement")
-	end);
+	end));
 	app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, accountWideData)
 		if not currentCharacter[CACHE] then currentCharacter[CACHE] = {} end
 		if not accountWideData[CACHE] then accountWideData[CACHE] = {} end
@@ -273,6 +301,8 @@ do
 		id = tonumber(id)
 		local completed, _, _, _, _, _, _, _, _, me = select(4, GetAchievementInfo(id))
 		if completed then
+			-- (earned while a refresh is going through them, which may have seen it as not earned a moment ago)
+			if none then none[id] = nil end
 			if CollectionCache.AccountWideAchievements[id] then
 				app.SetThingCollected(KEY, id, true, true)
 			elseif me then

@@ -489,39 +489,65 @@ app.HandleEvent = HandleEvent
 -- Event Runner) which asks the game about every entry of a long list. Such a handler takes as long as the game takes
 -- to answer, which for some accounts is a second and more in one frame. This returns a handler which does the same
 -- over as many frames as it needs, a few milliseconds each, before the handlers queued behind it:
---   start()            returns the table to go through (its pairs), or nothing when there is nothing to do
---   step(key, value)   is called for each entry
---   finish()           is called once all of them are done
+--   start()            returns what to go through, or nothing when there is nothing to do:
+--                        a table: each of its entries (the ones it has by then: their keys are noted first)
+--                        a table and true: an array, by index (it must not get shorter meanwhile)
+--                        a number N: 1 to N
+--   step(key, value)   is called for each entry (for a number: with that number twice)
+--   finish()           is called once all of them are done, in a frame of its own unless there is time left
 local SLICED_HANDLER_BUDGET_MS = 10
 app.CreateSlicedHandler = function(start, step, finish, budgetMs)
 	budgetMs = budgetMs or SLICED_HANDLER_BUDGET_MS
-	local keys, values, index, count, touched
+	-- 'keys': the noted keys of a table, false for an array or a number. 'source': the table or array, if any
+	local keys, source, index, count, touched
 	return function()
 		local now = GetTimePreciseSec()
 		-- (one which was left unfinished long ago, e.g. by a Reset of the Runner, starts over)
-		if keys and now - touched > 5 then keys = nil end
-		if not keys then
-			local list = start()
+		if count and now - touched > 5 then count = nil end
+		touched = now
+		-- (what 'start' takes counts as well: it may have a lot to prepare)
+		local started = debugprofilestop()
+		if not count then
+			local list, isArray = start()
 			if not list then return end
-			keys, values, count = {}, {}, 0
-			for key,value in pairs(list) do
-				count = count + 1
-				keys[count], values[count] = key, value
+			if type(list) == "number" then
+				keys, source, count = false, nil, list
+			elseif isArray then
+				keys, source, count = false, list, #list
+			else
+				keys, source, count = {}, list, 0
+				for key in pairs(list) do
+					count = count + 1
+					keys[count] = key
+				end
 			end
 			index = 1
 		end
-		touched = now
-		local started = debugprofilestop()
+		local key, value
 		while index <= count do
-			step(keys[index], values[index])
-			index = index + 1
 			if debugprofilestop() - started >= budgetMs then break end
+			if keys then
+				key = keys[index]
+				value = source[key]
+				-- (one which is gone by now is left out)
+				if value ~= nil then step(key, value) end
+			elseif source then
+				step(index, source[index])
+			else
+				step(index, index)
+			end
+			index = index + 1
 		end
 		if index <= count then
 			Runner.RepeatNextFrame()
 			return
 		end
-		keys, values = nil, nil
+		-- (what comes after the list can take a while as well: not on top of a frame which is used up already)
+		if finish and debugprofilestop() - started >= budgetMs * 0.5 then
+			Runner.RepeatNextFrame()
+			return
+		end
+		keys, source, count = nil, nil, nil
 		if finish then finish() end
 	end
 end
