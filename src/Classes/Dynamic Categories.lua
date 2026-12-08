@@ -249,15 +249,18 @@ local onClickForDynamicCategory = function(row, button)
 		ExpandCategoryFully(o);
 		return true;
 	end
+	-- The clicks of a category of its own are on Ctrl + Right Click, which nothing else in the list uses: Shift + Right
+	-- Click sorts and Alt + Right Click plots waypoints, as on every other row
 	if not o.lazy and button == "RightButton" then
-		if IsAltKeyDown() then
-			-- Alt + Right Click: turns it off again, as its checkbox in Settings > Features > Windows does
-			app.SetDynamicCategoryEnabled(o.suffix, false);
-			app.ApplyDynamicCategoryState(o.suffix);
-			app.HandleEvent("OnDynamicCategoryActivated", o.suffix);
-			return true;
-		elseif IsShiftKeyDown() then
-			-- Shift + Right Click: lists it Flat or Categorized, where its window has that option
+		if IsControlKeyDown() then
+			if IsShiftKeyDown() then
+				-- Ctrl + Shift + Right Click: turns it off again, as its checkbox in Settings > Features > Windows does
+				app.SetDynamicCategoryEnabled(o.suffix, false);
+				app.ApplyDynamicCategoryState(o.suffix);
+				app.HandleEvent("OnDynamicCategoryActivated", o.suffix);
+				return true;
+			end
+			-- Ctrl + Right Click: lists it Flat or Categorized, where its window has that option
 			local window = o.dynamicWindow;
 			if window and window.SetFlat and app.ToggleWindowFlat and app.ToggleWindowFlat(window) then
 				return true;
@@ -265,8 +268,11 @@ local onClickForDynamicCategory = function(row, button)
 			-- or the other way around, where its window keeps its list in an order of its own (All Instances)
 			if window and window.ToggleSortOrder then
 				window:ToggleSortOrder();
-				return true;
 			end
+			return true;
+		elseif IsShiftKeyDown() or IsAltKeyDown() then
+			-- (sorts, or plots waypoints, as on every other row)
+			return;
 		end
 	end
 	local activated = o.lazy;
@@ -332,11 +338,15 @@ local function OnTooltipForDynamicCategory(t, tooltipInfo)
 	local L = app.L;
 	if window and window.SetFlat and app.ToggleWindowFlat then
 		tooltipInfo[#tooltipInfo + 1] = {
-			left = rawget(L, "DYNAMIC_CATEGORY_TOGGLE_FLAT_HELP") or "Shift + Right Click to switch between Flat and Categorized",
+			left = rawget(L, "DYNAMIC_CATEGORY_TOGGLE_FLAT_HELP") or "Ctrl + Right Click to switch between Flat and Categorized",
+		};
+	elseif window and window.ToggleSortOrder then
+		tooltipInfo[#tooltipInfo + 1] = {
+			left = rawget(L, "DYNAMIC_CATEGORY_TOGGLE_SORT_HELP") or "Ctrl + Right Click to reverse the order",
 		};
 	end
 	tooltipInfo[#tooltipInfo + 1] = {
-		left = rawget(L, "DYNAMIC_CATEGORY_DEACTIVATE_HELP") or "Alt + Right Click to deactivate this Dynamic Category",
+		left = rawget(L, "DYNAMIC_CATEGORY_DEACTIVATE_HELP") or "Ctrl + Shift + Right Click to deactivate this Dynamic Category",
 	};
 end
 -- Rebuilds the window of a Dynamic Category whose totals were taken as they were (see below),
@@ -621,6 +631,8 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 		return t.dynamicWindow.data or app.EmptyTable;
 	end,
 	IgnoreBuildRequests = app.ReturnTrue,
+	-- (its tooltip says which clicks it has: not the ones of every other row, some of which it doesn't do)
+	HideRowInstructions = app.ReturnTrue,
 	-- A window which keeps its list in an order of its own (All Instances: by how complete they are) has the copies
 	-- an expanded category lists kept in that order too. That window only sorts its own list while it is shown
 	SortType = function(t)

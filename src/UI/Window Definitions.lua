@@ -1428,7 +1428,7 @@ local function RowOnEnter(self)
 	-- Further conditional texts that can be displayed
 
 	if app.Settings:GetTooltipSetting("Show:TooltipHelp") then
-		if reference.g then
+		if reference.g and not reference.HideRowInstructions then
 			-- If we're at the Auction House
 			if (AuctionFrame and AuctionFrame:IsShown()) or (AuctionHouseFrame and AuctionHouseFrame:IsShown()) then
 				tooltipInfo[#tooltipInfo + 1] = {

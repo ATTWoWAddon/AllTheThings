@@ -333,7 +333,7 @@ local function CreateActivateAllRow()
 	return app.CreateRawText(rawget(L, "DYNAMIC_CATEGORY_ACTIVATE_ALL") or "Activate All", {
 		icon = app.asset("Interface_CreateDynamic"),
 		description = rawget(L, "DYNAMIC_CATEGORY_ACTIVATE_ALL_TOOLTIP")
-			or "Click to activate every Dynamic Category listed below at once. Each one moves to the top level of the list and is kept up to date from then on.\n\nA single one can be turned off again with Alt + Right Click, or in Settings > Features > Windows.",
+			or "Click to activate every Dynamic Category listed below at once. Each one moves to the top level of the list and is kept up to date from then on.\n\nA single one can be turned off again with Ctrl + Shift + Right Click, or in Settings > Features > Windows.",
 		OnClick = OnClickActivateAll,
 		OnUpdate = OnUpdateActivateAll,
 		sourceIgnored = true,
@@ -375,7 +375,7 @@ local function CreateDeactivateAllRow()
 	return app.CreateRawText(rawget(L, "DYNAMIC_CATEGORY_DEACTIVATE_ALL") or "Deactivate All", {
 		icon = app.asset("Interface_CreateDynamic"),
 		description = rawget(L, "DYNAMIC_CATEGORY_DEACTIVATE_ALL_TOOLTIP")
-			or "Click to deactivate every Dynamic Category at the top level of the list at once. Each one moves back here and is no longer built or kept up to date until it is activated again.\n\nA single one can be deactivated with Alt + Right Click.",
+			or "Click to deactivate every Dynamic Category at the top level of the list at once. Each one moves back here and is no longer built or kept up to date until it is activated again.\n\nA single one can be deactivated with Ctrl + Shift + Right Click.",
 		OnClick = OnClickDeactivateAll,
 		OnUpdate = OnUpdateDeactivateAll,
 		sourceIgnored = true,

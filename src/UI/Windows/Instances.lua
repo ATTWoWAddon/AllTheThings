@@ -7,7 +7,7 @@ local L = app.L;
 
 -- Global locals
 local rawget, pairs = rawget, pairs;
-local IsShiftKeyDown = IsShiftKeyDown;
+local IsShiftKeyDown, IsControlKeyDown = IsShiftKeyDown, IsControlKeyDown;
 
 -- App locals
 local CloneClassInstance, PauseUpdateIfDue = app.CloneClassInstance, app.PauseUpdateIfDue;
@@ -66,7 +66,7 @@ app:CreateWindow("Instances", {
 		Descending = false,
 	},
 	-- Which end of the list comes first: the least complete instance, or ('descending') the most complete one.
-	-- Shift + Right Click on the top row of the window, or on its Dynamic Category, switches between the two
+	-- Ctrl + Right Click on the top row of the window, or on its Dynamic Category, switches between the two
 	GetDescending = function(self)
 		return Descending;
 	end,
@@ -103,7 +103,7 @@ app:CreateWindow("Instances", {
 			SortType = SortByCompletion,
 			PersistSortType = true,
 			OnClick = function(row, button)
-				if button == "RightButton" and IsShiftKeyDown() then
+				if button == "RightButton" and IsControlKeyDown() and not IsShiftKeyDown() then
 					self:ToggleSortOrder();
 					return true;
 				end
@@ -112,8 +112,8 @@ app:CreateWindow("Instances", {
 				if not app.Settings:GetTooltipSetting("Show:TooltipHelp") then return; end
 				tooltipInfo[#tooltipInfo + 1] = {
 					left = Descending
-						and (rawget(L, "ALL_INSTANCES_SORT_LEAST_HELP") or "Shift + Right Click to list the least complete first")
-						or (rawget(L, "ALL_INSTANCES_SORT_MOST_HELP") or "Shift + Right Click to list the most complete first"),
+						and (rawget(L, "ALL_INSTANCES_SORT_LEAST_HELP") or "Ctrl + Right Click to list the least complete first")
+						or (rawget(L, "ALL_INSTANCES_SORT_MOST_HELP") or "Ctrl + Right Click to list the most complete first"),
 				};
 			end,
 			-- Inside of an Update which is spread over many frames this pauses along with it (see

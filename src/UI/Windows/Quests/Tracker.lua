@@ -16,7 +16,7 @@ local C_QuestLog_GetQuestWatchType = C_QuestLog and C_QuestLog.GetQuestWatchType
 local C_QuestLog_GetQuestObjectives = C_QuestLog and C_QuestLog.GetQuestObjectives;
 local IsQuestReady = (C_QuestLog and C_QuestLog.IsComplete) or IsQuestComplete;
 local GetQuestLogTitle, IsQuestWatched = GetQuestLogTitle, IsQuestWatched;
-local IsShiftKeyDown, IsAltKeyDown = IsShiftKeyDown, IsAltKeyDown;
+local IsShiftKeyDown, IsControlKeyDown = IsShiftKeyDown, IsControlKeyDown;
 
 -- App locals
 local CloneClassInstance = app.CloneClassInstance;
@@ -264,7 +264,7 @@ app:CreateWindow("Tracker", {
 		ByProgress = false,
 	},
 	-- Whether only the quests which are tracked in the quest log are listed.
-	-- Shift + Right Click on the top row of the window switches between that and all of them
+	-- Ctrl + Right Click on the top row of the window switches between that and all of them
 	GetTrackedOnly = function(self)
 		return TrackedOnly;
 	end,
@@ -281,7 +281,7 @@ app:CreateWindow("Tracker", {
 	end,
 	-- Whether the quests under each header are listed by how near to done they are: the ones which are ready to be
 	-- turned in first, then by how much of their objectives is done. Otherwise by name.
-	-- Alt + Right Click on the top row of the window switches between the two
+	-- Ctrl + Shift + Right Click on the top row of the window switches between the two
 	GetByProgress = function(self)
 		return ByProgress;
 	end,
@@ -321,27 +321,26 @@ app:CreateWindow("Tracker", {
 			g = {},
 			dirty = true,
 			OnClick = function(row, button)
-				if button == "RightButton" then
+				if button == "RightButton" and IsControlKeyDown() then
 					if IsShiftKeyDown() then
-						self:ToggleTrackedOnly();
-						return true;
-					elseif IsAltKeyDown() then
 						self:ToggleByProgress();
-						return true;
+					else
+						self:ToggleTrackedOnly();
 					end
+					return true;
 				end
 			end,
 			OnTooltip = function(t, tooltipInfo)
 				if not app.Settings:GetTooltipSetting("Show:TooltipHelp") then return; end
 				tooltipInfo[#tooltipInfo + 1] = {
 					left = TrackedOnly
-						and (rawget(L, "QUEST_TRACKER_ALL_HELP") or "Shift + Right Click to list every quest in your quest log")
-						or (rawget(L, "QUEST_TRACKER_TRACKED_HELP") or "Shift + Right Click to list only the quests you are tracking"),
+						and (rawget(L, "QUEST_TRACKER_ALL_HELP") or "Ctrl + Right Click to list every quest in your quest log")
+						or (rawget(L, "QUEST_TRACKER_TRACKED_HELP") or "Ctrl + Right Click to list only the quests you are tracking"),
 				};
 				tooltipInfo[#tooltipInfo + 1] = {
 					left = ByProgress
-						and (rawget(L, "QUEST_TRACKER_BY_NAME_HELP") or "Alt + Right Click to list the quests by name")
-						or (rawget(L, "QUEST_TRACKER_BY_PROGRESS_HELP") or "Alt + Right Click to list the quests nearest to done first"),
+						and (rawget(L, "QUEST_TRACKER_BY_NAME_HELP") or "Ctrl + Shift + Right Click to list the quests by name")
+						or (rawget(L, "QUEST_TRACKER_BY_PROGRESS_HELP") or "Ctrl + Shift + Right Click to list the quests nearest to done first"),
 				};
 			end,
 			OnUpdate = function(data)
