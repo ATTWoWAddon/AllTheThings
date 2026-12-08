@@ -128,11 +128,18 @@ local function PlotCachedCoords()
 						for i=2,#root,1 do sourcePath = sourcePath .. ";" .. app.GenerateSourceHash(root[i]); end
 						-- app.PrintDebug("plot.sourcePath",sourcePath,app.WOWAPI.issecretvalue(sourcePath))
 						-- app.PrintDebug("plot.title",first.text,app.WOWAPI.issecretvalue(first.text))
+						-- The Things plotted at this spot (not their NPC/Object roots), so the waypoint can be removed once
+						-- they are all done; saved with the waypoint like sourcePath, so it works after a reload too
+						local thingPaths;
+						for _,group in pairs(datas) do
+							thingPaths = (thingPaths and (thingPaths .. ";") or "") .. app.GenerateSourceHash(group);
+						end
 						local isSecret = app.WOWAPI.issecretvalue(first.text)
 						TomTom:AddWaypoint(mapID, xnormal, y / 1000, {
 							from = "ATT",
 							persistent = true,
 							sourcePath = sourcePath,
+							thingPaths = thingPaths,
 							title = (isSecret and EVENTTRACE_SECRET_FMT:format(NAME)) or first.text or RETRIEVING_DATA
 						}, root);
 					end
@@ -338,6 +345,37 @@ app.AddTomTomWaypoint = function(group)
 	-- actually send the coords now that every coord has been cached
 	WaypointRunner.OnEnd(PlotCachedCoords);
 end
+-- Turns ";"-separated source hashes (as saved with ATT's TomTom waypoints) back into groups
+local function ResolveSourcePaths(sourceString)
+	local groups = {};
+	---@diagnostic disable-next-line: undefined-field
+	local sourceStrings = { (";"):split(sourceString) };
+	for i,sourcePath in ipairs(sourceStrings) do
+		---@diagnostic disable-next-line: undefined-field
+		local hashes = { (">"):split(sourcePath) };
+		local ref = app.SearchForSourcePath(app:GetDatabaseRoot().g, hashes, 2, #hashes);
+		if ref then
+			groups[#groups+1] = ref
+		else
+			---@diagnostic disable-next-line: undefined-field
+			hashes = { ("ID"):split(sourcePath) };
+			if #hashes == 3 then
+				ref = app.CreateClassInstance(hashes[1] .. "ID", tonumber(hashes[3]));
+				if ref then groups[#groups+1] = ref end
+			end
+		end
+	end
+	return groups;
+end
+-- Whether a plotted Thing no longer needs visiting: collected, saved (completed), or all of its content done.
+-- Anything without progress to check (e.g. a vendor with nothing left listed) keeps its waypoint.
+local function IsThingDone(o)
+	if o.collectible then return o.collected and true or false end
+	if o.trackable then return o.saved and true or false end
+	local total = o.total;
+	if total and total > 0 then return (o.progress or 0) >= total end
+	return false;
+end
 app.AddEventHandler("OnReady", function()
 	local tomTom = TomTom;
 	if tomTom then
@@ -347,24 +385,7 @@ app.AddEventHandler("OnReady", function()
 				local sourceString = opts.sourcePath;
 				if sourceString then
 					if not root then
-						root = {};
-						---@diagnostic disable-next-line: undefined-field
-						local sourceStrings = { (";"):split(sourceString) };
-						for i,sourcePath in ipairs(sourceStrings) do
-							---@diagnostic disable-next-line: undefined-field
-							local hashes = { (">"):split(sourcePath) };
-							local ref = app.SearchForSourcePath(app:GetDatabaseRoot().g, hashes, 2, #hashes);
-							if ref then
-								root[#root+1] = ref
-							else
-								---@diagnostic disable-next-line: undefined-field
-								hashes = { ("ID"):split(sourcePath) };
-								if #hashes == 3 then
-									ref = app.CreateClassInstance(hashes[1] .. "ID", tonumber(hashes[3]));
-									if ref then root[#root+1] = ref end
-								end
-							end
-						end
+						root = ResolveSourcePaths(sourceString);
 					end
 					if #root > 0 then
 						local first = root[1];
@@ -434,6 +455,58 @@ app.AddEventHandler("OnReady", function()
 			return false;
 		end
 		if AreAnyATTWaypointsPersisted() then tomTom:ReloadWaypoints(); end
+
+		-- Remove ATT's waypoints once every Thing plotted at them is done (e.g. the area was explored).
+		-- Waypoints plotted before this existed carry no thingPaths and are left alone.
+		if tomTom.RemoveWaypoint then
+			local ThingsByPaths = {};
+			local function RemoveCompletedWaypoints()
+				local waypointsByMapID = tomTom.waypoints;
+				if not waypointsByMapID then return end
+				local done;
+				for _,waypointsByMap in pairs(waypointsByMapID) do
+					for _,waypoint in pairs(waypointsByMap) do
+						local thingPaths = waypoint.from == "ATT" and waypoint.thingPaths;
+						if thingPaths then
+							local things = ThingsByPaths[thingPaths];
+							if not things then
+								things = ResolveSourcePaths(thingPaths);
+								ThingsByPaths[thingPaths] = things;
+							end
+							if #things > 0 then
+								local complete = true;
+								for i=1,#things do
+									if not IsThingDone(things[i]) then complete = false; break; end
+								end
+								if complete then
+									done = done or {};
+									done[#done + 1] = waypoint;
+								end
+							end
+						end
+					end
+				end
+				-- removing changes the tables iterated above, so remove afterwards
+				if done then
+					for i=1,#done do tomTom:RemoveWaypoint(done[i]); end
+				end
+			end
+			-- Collection changes come in bursts: check once things settle
+			local queued;
+			local function QueueRemoveCompletedWaypoints()
+				if queued then return end
+				queued = true;
+				C_Timer.After(1, function()
+					queued = nil;
+					RemoveCompletedWaypoints();
+				end);
+			end
+			app.AddEventHandler("OnSearchResultUpdate", QueueRemoveCompletedWaypoints);
+			app.AddEventHandler("OnThingCollected", QueueRemoveCompletedWaypoints);
+			app.AddEventHandler("OnUpdateWindows", QueueRemoveCompletedWaypoints);
+			app.AddEventHandler("OnSavesUpdated", QueueRemoveCompletedWaypoints);
+			app.AddEventHandler("OnRefreshCollectionsDone", QueueRemoveCompletedWaypoints);
+		end
 	end
 end);
 end	-- Map Information Lib
