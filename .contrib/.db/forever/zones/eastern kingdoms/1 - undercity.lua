@@ -1530,16 +1530,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 					},
 				},
 			}),
-			n(4592, {	-- Nathaniel Steenwick
+			n(4592, {	-- Nathaniel Steenwick <Thrown Weapons Merchant>
 				coord = { 77.2, 50.2, MAP.UNDERCITY },
 				races = HORDE_ONLY,
 				sym = {{"select","itemID",
-					3027,	-- Heavy Recurve Bow
-					2506,	-- Hornwood Recurve Bow
-					2507,	-- Laminated Recurve Bow
-					2505,	-- Polished Shortbow
-					3026,	-- Reinforced Bow
-					2504,	-- Worn Shortbow
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
 				}},
 			}),
 			n(4603, {	-- Nicholas Atwood
