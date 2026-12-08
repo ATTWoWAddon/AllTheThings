@@ -3368,14 +3368,11 @@ local function BuildWindow(suffix)
 		handlers.QUEST_WATCH_UPDATE = delayedRefresh;
 		handlers.QUEST_ITEM_UPDATE = delayedRefresh;
 
-		-- this is horrid, essentially ANY interaction with the quest log (clicking a quest, etc.) causes a
-		-- spam of coroutine creation across many ATT windows
-		-- in order to simply perform updates against the windows to ensure we update Objective groups for active Quests
-		-- since QUEST_LOG_UPDATE does not specify any payload
-		local delayedUpdate = function()
-			window:DelayedUpdate();
-		end;
-		handlers.QUEST_LOG_UPDATE = delayedUpdate;
+		-- QUEST_LOG_UPDATE does not specify any payload and comes with ANY interaction with the quest log (clicking a
+		-- quest, etc.). Objectives are not counted by the list (see OnSetVisibilityForObjective in Classes/Quests), so
+		-- what a row shows of one only has to be drawn anew. The quests whose Objectives were finished meanwhile have
+		-- their groups Updated from there (CheckObjectiveStates), once for all windows.
+		handlers.QUEST_LOG_UPDATE = delayedRefresh;
 	end
 	if not definition.IgnorePetBattleEvents and (app.GameBuildVersion >= 50004 or app.IsForever) then
 		-- Pet Battles were added with MOP and we want all of our windows to hide when participating.

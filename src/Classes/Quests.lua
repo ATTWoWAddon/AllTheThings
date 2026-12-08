@@ -1958,6 +1958,19 @@ local function ObjectiveHasCreature(t)
 		end
 	end
 end
+-- Objectives are shown, never counted: an Objective is not a collectible Thing, so accepting or abandoning a quest
+-- and finishing an Objective change no totals anywhere above it. What a row shows of it comes from what the list
+-- never counts with (the same way the copies of a Battle Pet are shown, see BattlePet): its name carries the
+-- progress ("3/8 ..."), 'saved' is its checkmark, and this keeps it (and what it is inside of) in the list while its
+-- quest is in the quest log. A finished one is listed as other completed Things are.
+local function OnSetVisibilityForObjective(t)
+	local Collectibles = app.Settings.Collectibles;
+	if not (Collectibles.Quests and Collectibles.QuestObjectives) then return; end
+	local questID = t.questID;
+	if questID and C_QuestLog_IsOnQuest(questID) and (not t.saved or app.CollectedItemVisibilityFilter(t)) then
+		return 2;
+	end
+end
 app.CreateQuestObjective = app.CreateClass("Objective", "objectiveID", {
 	name = function(t)
 		local questID = t.questID;
@@ -2007,14 +2020,8 @@ app.CreateQuestObjective = app.CreateClass("Objective", "objectiveID", {
 		return idealParent.questID
 	end,
 	RefreshCollectionOnly = true,
-	collectible = function(t)
-		if app.Settings.Collectibles.Quests and t.questID then
-			if not app.Settings.Collectibles.QuestObjectives then
-				return false;
-			end
-			return C_QuestLog_IsOnQuest(t.questID);
-		end
-		return false;
+	OnSetVisibility = function(t)
+		return OnSetVisibilityForObjective;
 	end,
 	trackable = function(t)
 		if not t.questID then
@@ -2405,8 +2412,68 @@ app.AddEventRegistration("BAG_NEW_ITEMS_UPDATED", softRefresh)
 app.AddEventRegistration("QUEST_WATCH_UPDATE", softRefresh)
 -- QUEST_WATCH_UPDATE can arrive before the client has the new objective counts; QUEST_LOG_UPDATE follows once the quest log
 -- data has really changed. Without this, a result re-updated in between kept the old count until the next quest event.
+-- An Objective which is finished may leave the list (see OnSetVisibilityForObjective), and the game doesn't say
+-- which quest a quest log update is about. So this keeps how many Objectives of each quest in the quest log are
+-- finished, and only the quests where that changed have their groups Updated: the windows themselves only draw their
+-- rows anew for a quest log update (see Window Definitions).
+local CheckObjectiveStates
+if app.SupportsObjectives then
+	local GetNumQuestLogEntries = C_QuestLog.GetNumQuestLogEntries or GetNumQuestLogEntries;
+	local C_QuestLog_GetInfo = C_QuestLog.GetInfo;
+	local GetQuestLogTitle = GetQuestLogTitle;
+	-- The number of finished Objectives of the quest: -1 when all of it is done
+	local function GetObjectiveState(questID)
+		if C_QuestLog_IsComplete(questID) then return -1; end
+		local objectives = C_QuestLog_GetQuestObjectives(questID);
+		local finished = 0;
+		if objectives then
+			for i=1,#objectives do
+				if objectives[i].finished then finished = finished + 1; end
+			end
+		end
+		return finished;
+	end
+	local ObjectiveStates, InLog = {}, {};
+	CheckObjectiveStates = function()
+		local count = GetNumQuestLogEntries and GetNumQuestLogEntries() or 0;
+		local questID, state, isHeader, info, _;
+		local changed;
+		wipe(InLog);
+		for i=1,count do
+			questID = nil;
+			if C_QuestLog_GetInfo then
+				info = C_QuestLog_GetInfo(i);
+				if info and not info.isHeader then questID = info.questID; end
+			elseif GetQuestLogTitle then
+				_, _, _, isHeader, _, _, _, questID = GetQuestLogTitle(i);
+				if isHeader then questID = nil; end
+			end
+			if questID and questID > 0 then
+				InLog[questID] = true;
+				state = GetObjectiveState(questID);
+				if ObjectiveStates[questID] ~= state then
+					-- (one which is new to the quest log is Updated for that already, see QUEST_ACCEPTED)
+					if ObjectiveStates[questID] ~= nil then
+						if not changed then changed = {}; end
+						changed[#changed + 1] = questID;
+					end
+					ObjectiveStates[questID] = state;
+				end
+			end
+		end
+		for id in pairs(ObjectiveStates) do
+			if not InLog[id] then ObjectiveStates[id] = nil; end
+		end
+		if changed then
+			for i=1,#changed do
+				app.UpdateRawID("questID", changed[i], app.DirectGroupUpdate, true);
+			end
+		end
+	end
+end
 local function MarkSearchResultsAfterQuestLogUpdate()
 	app.CallbackHandlers.DelayedCallback(app.MarkSearchResultsForUpdate, 0.25)
+	if CheckObjectiveStates then app.CallbackHandlers.DelayedCallback(CheckObjectiveStates, 0.3) end
 end
 app.AddEventRegistration("QUEST_LOG_UPDATE", MarkSearchResultsAfterQuestLogUpdate)
 -- Objectives need to be updated, whereas without them the Quest group itself can just be redrawn
