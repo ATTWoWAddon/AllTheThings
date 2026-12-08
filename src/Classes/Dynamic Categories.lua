@@ -524,12 +524,37 @@ LazyCopyOnUpdate = function(o, parent)
 	o.visible = app.GroupVisibilityFilter(source);
 	return true;
 end
+-- Gives the copies in 'o' which have exactly 'remaining' left to collect their content, and so on inside of them:
+-- the ones a click on 'o' expands along with it (see HandleExpandSelfAndMatchingSubGroups in Window Definitions)
+local function FillMatchingCopies(o, remaining)
+	local g = rawget(o, "g");
+	if not g then return; end
+	local copy;
+	for i=1,#g do
+		copy = g[i];
+		if copy.__lazySource and ((copy.total or 0) - (copy.progress or 0)) == remaining then
+			FillLazyCopy(copy);
+			UpdateNewCopies(copy, rawget(copy, "g"));
+			FillMatchingCopies(copy, remaining);
+		end
+	end
+end
 LazyCopyOnClick = function(row, button)
 	local o = row.ref;
 	if o then
+		local wasLazy = o.__lazySource;
 		FillLazyCopy(o, button == "RightButton");
 		-- (so that what it was just given shows with this click, and not with the next full Update of the list)
 		UpdateNewCopies(o, rawget(o, "g"));
+		if wasLazy and button ~= "RightButton" then
+			-- A click on its parent may have marked it as expanded along with that one (the list does that for a
+			-- group which has all of what its parent is missing) while it had nothing to list: this click is the
+			-- one which expands it then, and would otherwise collapse what never showed
+			o.expanded = nil;
+			-- and the groups in it which the list is about to expand along with it get their content now
+			local remaining = (o.total or 0) - (o.progress or 0);
+			if remaining > 0 then FillMatchingCopies(o, remaining); end
+		end
 	end
 	-- (and then whatever a click on a row does)
 end
