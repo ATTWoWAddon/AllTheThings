@@ -6,8 +6,8 @@ local _, app = ...;
 local L = app.L;
 
 -- Global locals
-local pairs, type, ipairs, select, math_min
-	= pairs, type, ipairs, select, math.min
+local pairs, type, ipairs, select, math_min, wipe, GetTimePreciseSec
+	= pairs, type, ipairs, select, math.min, wipe, GetTimePreciseSec
 
 -- App locals
 local DESCRIPTION_SEPARATOR = app.DESCRIPTION_SEPARATOR;
@@ -392,42 +392,68 @@ app.AddEventHandler("OnRefreshCollections", function()
 	app.SetBatchCached(CACHE, none)
 end);
 -- The scan runs each time any reputation changes, so for each Faction which isn't collected yet it keeps the object
--- to ask and the standing to reach: searching for the object again each time was most of its cost
-local ScanFactions, ScanMaxStandings = {}, {}
+-- to ask and the standing to reach: searching for the object again each time was most of its cost.
+-- Asking a Faction for its standing has the game make a table each time, and the game doesn't say which Faction
+-- changed: asking all of them was about 1 MB of garbage for each reputation gain. So only the ones which were one
+-- step from their maximum (or have yet to be asked) are asked each time, and all of them at most once every
+-- FULL_SCAN_COOLDOWN seconds. A Faction which gains more than one standing at once is found by that scan, which
+-- also comes that long after the last one when anything was left out.
+local FULL_SCAN_COOLDOWN = 60
+local ScanFactions, ScanMaxStandings, ScanStandings = {}, {}, {}
+local LastFullScan
 local function WipeScanFactions()
 	wipe(ScanFactions)
 	wipe(ScanMaxStandings)
+	wipe(ScanStandings)
+	LastFullScan = nil
 end
-local function ScanForNewCollectedFactions()
+local ScanForNewCollectedFactions
+local function ScanSkippedFactions()
+	app.CallbackHandlers.AfterCombatOrDelayedCallback(ScanForNewCollectedFactions, 0)
+end
+ScanForNewCollectedFactions = function()
 	-- app.PrintDebug("Scan uncollected factions")
 	local container = app.GetRawFieldContainer(KEY)
 	if not container then return end
-	local faction, maxstanding
+	local now = GetTimePreciseSec()
+	local full = not LastFullScan or now - LastFullScan >= FULL_SCAN_COOLDOWN
+	if full then LastFullScan = now end
+	local faction, maxstanding, standing, skipped
 	local IsCached = app.IsCached
 	for id,_ in pairs(container) do
 		if not IsCached(CACHE, id) then
 			-- app.PrintDebug("Check Uncached Faction",id)
-			faction = ScanFactions[id]
-			if faction == nil then
-				faction = app.SearchForObject(KEY, id, "key") or false
-				ScanFactions[id] = faction
-				if not faction then PrintMissingFaction(id) end
-			end
-			if faction then
-				maxstanding = ScanMaxStandings[id]
-				if not maxstanding then
-					maxstanding = faction.maxstanding
-					-- (not while the game has yet to provide it)
-					if maxstanding > 0 then ScanMaxStandings[id] = maxstanding end
+			standing, maxstanding = ScanStandings[id], ScanMaxStandings[id]
+			if full or not standing or not maxstanding or standing >= maxstanding - 1 then
+				faction = ScanFactions[id]
+				if faction == nil then
+					faction = app.SearchForObject(KEY, id, "key") or false
+					ScanFactions[id] = faction
+					if not faction then PrintMissingFaction(id) end
 				end
-				-- factions can dynamically be during the 'UPDATE_FACTION' event (thanks Blizzard not telling us which Faction got rep...)
-				if faction.standing >= maxstanding then
-					-- Character Cache
-					-- TODO: collect as accountWide if this Faction is account-wide
-					app.SetThingCollected(KEY, id, false, true)
+				if faction then
+					if not maxstanding then
+						maxstanding = faction.maxstanding
+						-- (not while the game has yet to provide it)
+						if maxstanding > 0 then ScanMaxStandings[id] = maxstanding end
+					end
+					-- factions can dynamically be during the 'UPDATE_FACTION' event (thanks Blizzard not telling us which Faction got rep...)
+					standing = faction.standing
+					ScanStandings[id] = standing
+					if standing >= maxstanding then
+						-- Character Cache
+						-- TODO: collect as accountWide if this Faction is account-wide
+						app.SetThingCollected(KEY, id, false, true)
+					end
 				end
+			else
+				skipped = true
 			end
 		end
+	end
+	-- (the ones which were left out are asked once all of them may be again, whether or not reputation changes by then)
+	if skipped then
+		app.CallbackHandlers.DelayedCallback(ScanSkippedFactions, FULL_SCAN_COOLDOWN - (now - LastFullScan) + 0.1)
 	end
 	-- app.PrintDebug("Scan uncollected factions:Done")
 end
