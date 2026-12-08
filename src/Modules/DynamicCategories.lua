@@ -163,6 +163,21 @@ app.GetWindowLayoutChoice = function(window)
 	end
 	return "default"
 end
+-- Switches the window between listing Flat and Categorized, for the ones with that option, and has its Dynamic
+-- Categories show it. One which lists what a dynamic header would (Simple, Nested) lists Flat from then on.
+app.ToggleWindowFlat = function(window)
+	if not (window.SetFlat and window.GetFlat) then return end
+	local layout = GetEffectiveLayout(window)
+	if layout == "own" then
+		-- (follows no layout of its own: its Flat option is all there is to change)
+		window:SetFlat(not window:GetFlat())
+		if window.Settings and window.OnSave then window:OnSave(window.Settings) end
+		RefreshWindowLayout(window)
+	else
+		app.SetWindowLayout(window, layout == "flat" and "categorized" or "flat")
+	end
+	return true
+end
 app.AddEventHandler("OnWindowCreated", function(window)
 	local data = window.data
 	if not data then return end
@@ -293,6 +308,9 @@ end
 local function ActivateWindowCategory(suffix, row)
 	-- (it may have been activated by a click meanwhile)
 	if not app.IsDynamicCategoryEnabled(suffix) then
+		-- (the row stays where it is on screen while the categories move to above it)
+		local window = app.GetRelativeValue(row, "window")
+		if window and window.PinRow then window:PinRow(row) end
 		app.SetDynamicCategoryEnabled(suffix, true)
 		app.ApplyDynamicCategoryState(suffix)
 		-- (the Windows page of the Settings shows whether it is)
@@ -315,12 +333,61 @@ local function CreateActivateAllRow()
 	return app.CreateRawText(rawget(L, "DYNAMIC_CATEGORY_ACTIVATE_ALL") or "Activate All", {
 		icon = app.asset("Interface_CreateDynamic"),
 		description = rawget(L, "DYNAMIC_CATEGORY_ACTIVATE_ALL_TOOLTIP")
-			or "Click to activate every Dynamic Category listed below at once. Each one moves to the top level of the list and is kept up to date from then on.\n\nA single one can be turned off again in Settings > Features > Windows.",
+			or "Click to activate every Dynamic Category listed below at once. Each one moves to the top level of the list and is kept up to date from then on.\n\nA single one can be turned off again with Alt + Right Click, or in Settings > Features > Windows.",
 		OnClick = OnClickActivateAll,
 		OnUpdate = OnUpdateActivateAll,
 		sourceIgnored = true,
 	})
 end
+-- Deactivate All
+-- A row below that one which turns every activated Dynamic Category at the top level of the list into a lazy one
+-- again, as unchecking each of them in Settings > Features > Windows would
+local function CollectActivatedCategories(suffixes)
+	local root = app:GetDatabaseRoot()
+	local g = root and root.g
+	if not g then return suffixes end
+	local o
+	for i=1,#g do
+		o = g[i]
+		if o.__type == "DynamicCategory" and not o.lazy then suffixes[#suffixes + 1] = o.suffix end
+	end
+	return suffixes
+end
+-- (only there while there is something for it to deactivate)
+local function OnUpdateDeactivateAll(o)
+	o.visible = #CollectActivatedCategories({}) > 0
+	return true
+end
+local function OnClickDeactivateAll(row, button)
+	if button ~= "RightButton" then
+		local suffixes = CollectActivatedCategories({})
+		local suffix
+		for i=1,#suffixes do
+			suffix = suffixes[i]
+			app.SetDynamicCategoryEnabled(suffix, false)
+			app.ApplyDynamicCategoryState(suffix)
+			app.HandleEvent("OnDynamicCategoryActivated", suffix)
+		end
+	end
+	return true
+end
+local function CreateDeactivateAllRow()
+	return app.CreateRawText(rawget(L, "DYNAMIC_CATEGORY_DEACTIVATE_ALL") or "Deactivate All", {
+		icon = app.asset("Interface_CreateDynamic"),
+		description = rawget(L, "DYNAMIC_CATEGORY_DEACTIVATE_ALL_TOOLTIP")
+			or "Click to deactivate every Dynamic Category at the top level of the list at once. Each one moves back here and is no longer built or kept up to date until it is activated again.\n\nA single one can be deactivated with Alt + Right Click.",
+		OnClick = OnClickDeactivateAll,
+		OnUpdate = OnUpdateDeactivateAll,
+		sourceIgnored = true,
+	})
+end
+-- Both rows are there or not by what there is for them to do, whichever way a category was activated or deactivated
+-- (the list only draws its rows anew for that, which doesn't ask them)
+local ActivateAllRow, DeactivateAllRow
+app.AddEventHandler("OnDynamicCategoryActivated", function()
+	if ActivateAllRow then OnUpdateActivateAll(ActivateAllRow) end
+	if DeactivateAllRow then OnUpdateDeactivateAll(DeactivateAllRow) end
+end)
 -- Whether there is anything a dynamic header of this field could ever list in this version of the game
 -- (only asked outside of Retail, where every field has content)
 local function HasContentForField(field)
@@ -602,7 +669,11 @@ do
 	dynamicHeader.parent = rootData;
 	LazyHeader = dynamicHeader
 	PlaceWindowCategories(dynamicHeader, rootData)
-	if app.CreateDynamicCategory then tinsert(dynamicHeader.g, 1, CreateActivateAllRow()) end
+	if app.CreateDynamicCategory then
+		ActivateAllRow, DeactivateAllRow = CreateActivateAllRow(), CreateDeactivateAllRow()
+		tinsert(dynamicHeader.g, 1, ActivateAllRow)
+		tinsert(dynamicHeader.g, 2, DeactivateAllRow)
+	end
 	app.AssignChildren(dynamicHeader);
 	end)
 end

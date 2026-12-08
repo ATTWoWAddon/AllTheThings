@@ -309,6 +309,8 @@ app:CreateWindow("Achievements", {
 			CheckForMissingButton = app.CreateRawText(L.ACHIEVEMENTS_CHECK_MISSING, {
 				description = L.ACHIEVEMENTS_MISSING_DESC,
 				icon = 132089,
+				-- (not listed by the Dynamic Category of this window in the Main list)
+				windowOnly = true,
 				OnClick = function(row, button)
 					-- Only run this once per session.
 					local uma = UpdateMissingAchievements;

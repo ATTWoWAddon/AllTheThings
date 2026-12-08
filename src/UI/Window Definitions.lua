@@ -1911,6 +1911,8 @@ local function OnMouseWheelForWindow(self, delta)
 		delta = delta * (self.ScrollBar.VisibleRows or 1)
 	end
 	-- app.PrintDebug("MouseScroll",delta,"from",self.ScrollBar.CurrentIndex)
+	-- (scrolling by hand wins over a row which was to be kept in place, see PinRow)
+	self.PinInfo = nil
 	self.ScrollBar:SetValue(self.ScrollBar.CurrentIndex - delta);
 end
 local function OnScrollBarValueChanged(self, value)
@@ -2309,6 +2311,30 @@ local FieldDefaults = {
 			self.ScrollBar.VisibleRows = rowCount - 1
 		end
 	end,
+	-- Keeps the row of 'ref' where it is on screen through the next Update of the list, by scrolling to wherever
+	-- that Update moved it. With 'at': puts it where the row of 'at' is now (the row which takes the place of one
+	-- that is about to move away). Nothing happens when that place isn't on screen or the row is gone afterwards.
+	PinRow = function(self, ref, at)
+		local pin = self.PinInfo
+		-- (pinned again before the Update came: where it was pinned first is where it stays)
+		if pin and pin.ref == ref then
+			pin.time = GetTimePreciseSec()
+			return
+		end
+		local rowData = self.rowData
+		if not rowData then return end
+		at = at or ref
+		local current = self.ScrollBar.CurrentIndex
+		for i=2,#rowData do
+			if rowData[i] == at then
+				local row = i - current + 1
+				if row >= 2 and row <= (self.rowCount or 0) then
+					self.PinInfo = { ref = ref, row = row, time = GetTimePreciseSec() }
+				end
+				return
+			end
+		end
+	end,
 	ScrollTo = function(self, field, value)
 		self.ScrollInfo = { field, value }
 	end,
@@ -2456,6 +2482,8 @@ local FieldDefaults = {
 			if started then
 				Timing.End((pausedUpdateDone and "window paused update end: " or didUpdate and "window full update: " or "window rows: ") .. self.Suffix, started)
 			end
+			-- (the rows are what they will be: a row which was to be kept in place can be, see DefaultRefresh)
+			if self.PinInfo then self.PinInfo.ready = true end
 			app.HandleEvent("OnWindowUpdated", self, self.Suffix, didUpdate)
 			return true;
 		end
@@ -2516,6 +2544,27 @@ local FieldDefaults = {
 					if currentScroll ~= scrollIndex then
 						self.ScrollBar:SetValue(scrollIndex)
 						return
+					end
+				end
+			end
+
+			-- Is there a row to keep where it was on screen? (see PinRow)
+			local pin = self.PinInfo
+			if pin and pin.ready then
+				self.PinInfo = nil
+				-- (not one from long ago whose Update never came)
+				if GetTimePreciseSec() - pin.time < 5 then
+					local pinned = pin.ref
+					for i=2,totalRowCount do
+						if rowData[i] == pinned then
+							local _, maxValue = self.ScrollBar:GetMinMaxValues()
+							local scrollIndex = math.max(1, math.min(i - pin.row + 1, maxValue or 1))
+							if self.ScrollBar.CurrentIndex ~= scrollIndex then
+								self.ScrollBar:SetValue(scrollIndex)
+								return
+							end
+							break
+						end
 					end
 				end
 			end

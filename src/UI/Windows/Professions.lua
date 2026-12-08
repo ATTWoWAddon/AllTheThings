@@ -3,14 +3,16 @@ local _, app = ...;
 local L = app.L;
 
 -- Global locals
-local ipairs, pairs, floor, tinsert
-	= ipairs, pairs, floor, tinsert
+local ipairs, pairs, floor, tinsert, tonumber, setmetatable
+	= ipairs, pairs, floor, tinsert, tonumber, setmetatable
 
 -- App locals
 local GetRelativeValue, GetDeepestRelativeFunc = app.GetRelativeValue, app.GetDeepestRelativeFunc;
+local CloneClassInstance, PauseUpdateIfDue = app.CloneClassInstance, app.PauseUpdateIfDue;
 
 -- Implementation
-local AnyProfessionRecipeGroups = {};
+-- Every recipe of any profession in the database (shared between all profession windows), once it has been collected
+local AnyProfessionRecipeGroups;
 local WhiteListedClassTypeForSpells = setmetatable({
 	Recipe = true,
 	RecipeWithItem = true,
@@ -24,6 +26,28 @@ local WhiteListedClassTypeForSpells = setmetatable({
 local function AnyProfessionRecipeFilter(group)
 	if group.requireSkill and group.spellID and not group.g and WhiteListedClassTypeForSpells[group.__type] then
 		return true;
+	end
+end
+-- app:BuildFlatSearchFilteredResponse, which pauses along with an Update that is spread over many frames (see
+-- app.PauseUpdateIfDue): that is the whole database for the first profession window. 'state' counts the groups since
+-- the last time it asked. Returns true when that Update was cancelled meanwhile
+local function CollectGroupsPausing(groups, filter, t, state)
+	local group, g
+	for i=1,#groups do
+		group = groups[i];
+		if group and not group.IgnoreBuildRequests then
+			if filter(group) then
+				t[#t+1] = CloneClassInstance(group);
+			else
+				g = group.g;
+				if g and CollectGroupsPausing(g, filter, t, state) then return true; end
+			end
+		end
+		state.count = state.count + 1;
+		if state.count >= 256 then
+			state.count = 0;
+			if PauseUpdateIfDue() then return true; end
+		end
 	end
 end
 function app:CreateDynamicProfessionCategory(name, commands, professionID, specializationProfessionIDs)
@@ -49,24 +73,35 @@ function app:CreateDynamicProfessionCategory(name, commands, professionID, speci
 				back = 1,
 				g = {},
 				OnUpdate = function(data)
+					-- Inside of an Update which is spread over many frames this pauses along with it. What it lists is
+					-- only given to the data once all of it is there: one which is cancelled while it is paused leaves
+					-- nothing behind, and the next Update builds it anew
 					local g = data.g;
 					if #g < 1 then
-						if #AnyProfessionRecipeGroups < 1 then
+						local state = { count = 0 };
+						local all = AnyProfessionRecipeGroups;
+						if not all then
 							-- Build the base lookup table matching most of the filter requirements. (This is shared between all profession windows)
-							app:BuildFlatSearchFilteredResponse(app:GetDatabaseRoot().g, AnyProfessionRecipeFilter, AnyProfessionRecipeGroups);
+							all = {};
+							if CollectGroupsPausing(app:GetDatabaseRoot().g, AnyProfessionRecipeFilter, all, state) then return; end
+							AnyProfessionRecipeGroups = all;
 						end
 						local results = {};
-						app:BuildFlatSearchFilteredResponse(AnyProfessionRecipeGroups, ProfessionFilter, results);
+						if CollectGroupsPausing(all, ProfessionFilter, results, state) then return; end
 						if #results > 0 then
 							-- Find all associated spellIDs
-							local associatedSpellIDs = {};
+							local associatedSpellIDs, spellIDs, spellCount = {}, {}, 0;
 							for i,result in ipairs(results) do
-								if result.spellID then
-									associatedSpellIDs[result.spellID] = true;
+								local spellID = result.spellID;
+								if spellID and not associatedSpellIDs[spellID] then
+									associatedSpellIDs[spellID] = true;
+									spellCount = spellCount + 1;
+									spellIDs[spellCount] = spellID;
 								end
 							end
 
 							-- Build specialization headers
+							local built = {};
 							local specializations = {};
 							if specializationProfessionIDs then
 								for i,spellID in ipairs(specializationProfessionIDs) do
@@ -74,7 +109,7 @@ function app:CreateDynamicProfessionCategory(name, commands, professionID, speci
 									specialization.SortType = "name";
 									specialization.parent = data;
 									specialization.g = {};
-									data.g[#data.g+1] = specialization
+									built[#built+1] = specialization
 									specializations[spellID] = specialization;
 								end
 							end
@@ -91,8 +126,18 @@ function app:CreateDynamicProfessionCategory(name, commands, professionID, speci
 							});
 							local events = {};
 							local recipes = {};
-							for spellID,sources in pairs(app.GetFieldContainer("spellID")) do
-								if associatedSpellIDs[spellID] and not recipes[spellID] then
+							-- (by the recipes which were found, not by every spell there is)
+							local container = app.GetFieldContainer("spellID");
+							local sincePause = 0;
+							for index=1,spellCount do
+								local spellID = spellIDs[index];
+								local sources = container[spellID];
+								sincePause = sincePause + 1;
+								if sincePause >= 16 then
+									sincePause = 0;
+									if PauseUpdateIfDue() then return; end
+								end
+								if sources and not recipes[spellID] then
 									local count = #sources;
 									if count > 0 then
 										if count > 1 then
@@ -155,7 +200,7 @@ function app:CreateDynamicProfessionCategory(name, commands, professionID, speci
 															event.parent = data;
 															event.e = e;
 															event.g = {};
-															data.g[#data.g+1] = event
+															built[#built+1] = event
 														end
 														recipe.parent = event;
 													end
@@ -170,9 +215,10 @@ function app:CreateDynamicProfessionCategory(name, commands, professionID, speci
 
 							for expansionID,expansion in pairs(expansions) do
 								if #expansion.g > 0 then
-									data.g[#data.g+1] = expansion
+									built[#built+1] = expansion
 								end
 							end
+							for i=1,#built do g[#g+1] = built[i]; end
 
 							data.OnUpdate = nil;
 							self:AssignChildren();

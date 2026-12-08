@@ -1,6 +1,7 @@
 do
 local ipairs, app = ipairs, select(2, ...);
 local rawget, tostring, tinsert, tremove = rawget, tostring, tinsert, tremove;
+local IsAltKeyDown, IsShiftKeyDown = IsAltKeyDown, IsShiftKeyDown;
 -- Gives the category these totals, and the groups it is inside of what that changes for them
 -- (only one which counts for those: the recipes of a profession, not the ones at the top level)
 local function SetTotals(o, progress, total)
@@ -180,8 +181,28 @@ app.RefreshDynamicCategories = function(suffix)
 	-- a full Update of the list, as it does when the window refreshes by itself (see dynamicWindow below)
 	if window then app.CallbackHandlers.Callback(window.Update, window, expanded); end
 end
+-- The window whose list the row is a part of
+local function GetWindowOfRow(row)
+	local container = row.GetParent and row:GetParent();
+	return container and container:GetParent();
+end
 local onClickForDynamicCategory = function(row, button)
 	local o = row.ref;
+	if not o.lazy and button == "RightButton" then
+		if IsAltKeyDown() then
+			-- Alt + Right Click: turns it off again, as its checkbox in Settings > Features > Windows does
+			app.SetDynamicCategoryEnabled(o.suffix, false);
+			app.ApplyDynamicCategoryState(o.suffix);
+			app.HandleEvent("OnDynamicCategoryActivated", o.suffix);
+			return true;
+		elseif IsShiftKeyDown() then
+			-- Shift + Right Click: lists it Flat or Categorized, where its window has that option
+			local window = o.dynamicWindow;
+			if window and window.SetFlat and app.ToggleWindowFlat and app.ToggleWindowFlat(window) then
+				return true;
+			end
+		end
+	end
 	local activated = o.lazy;
 	-- (one which is listed with the other lazy ones moves to the top level of the list when it is activated)
 	local moved = activated and o.activateToRoot;
@@ -212,7 +233,37 @@ local onClickForDynamicCategory = function(row, button)
 	end
 	-- The click which activates such a category only moves it: expanded as well, it would push the rest of the
 	-- list down and the next lazy one out from under the cursor. (One which is activated where it is expands.)
-	if moved then return true; end
+	if moved then
+		-- The row which comes after it takes its place under the cursor, wherever the category went: the next lazy
+		-- one can be clicked without moving the mouse
+		local list = GetWindowOfRow(row);
+		local rowData = list and list.PinRow and list.rowData;
+		if rowData then
+			for i=2,#rowData do
+				if rowData[i] == o then
+					if rowData[i + 1] then list:PinRow(rowData[i + 1], o); end
+					break;
+				end
+			end
+		end
+		return true;
+	end
+end
+-- The clicks an activated one has of its own
+local function OnTooltipForDynamicCategory(t, tooltipInfo)
+	local window = t.dynamicWindow;
+	local OnTooltip = t.dynamicWindowData.OnTooltip;
+	if OnTooltip then OnTooltip(t, tooltipInfo); end
+	if not app.Settings:GetTooltipSetting("Show:TooltipHelp") then return; end
+	local L = app.L;
+	if window and window.SetFlat and app.ToggleWindowFlat then
+		tooltipInfo[#tooltipInfo + 1] = {
+			left = rawget(L, "DYNAMIC_CATEGORY_TOGGLE_FLAT_HELP") or "Shift + Right Click to switch between Flat and Categorized",
+		};
+	end
+	tooltipInfo[#tooltipInfo + 1] = {
+		left = rawget(L, "DYNAMIC_CATEGORY_DEACTIVATE_HELP") or "Alt + Right Click to deactivate this Dynamic Category",
+	};
 end
 -- Rebuilds the window of a Dynamic Category whose totals were taken as they were (see below),
 -- then applies what changed to the category and the groups it is inside of
@@ -349,14 +400,19 @@ local function LazyCopies(g, parent, old)
 			end
 		end
 	end
+	local count = 0;
 	for i=1,#g do
-		o = LazyCopy(g[i], parent);
-		was = expanded and expanded[g[i]];
-		if was and o.__lazySource then
-			FillLazyCopy(o, nil, was.g);
-			o.expanded = true;
+		-- (not what only makes sense in the window itself)
+		if not rawget(g[i], "windowOnly") then
+			o = LazyCopy(g[i], parent);
+			was = expanded and expanded[g[i]];
+			if was and o.__lazySource then
+				FillLazyCopy(o, nil, was.g);
+				o.expanded = true;
+			end
+			count = count + 1;
+			copies[count] = o;
 		end
-		copies[i] = o;
 	end
 	return copies;
 end
@@ -439,7 +495,7 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 	-- (the extra tooltip lines of its window's data, such as the Decor Storage)
 	OnTooltip = function(t)
 		if IsUnloaded(t) then return; end
-		return t.dynamicWindowData.OnTooltip;
+		return OnTooltipForDynamicCategory;
 	end,
 	g = function(t)
 		-- (nor does expanding everything)
@@ -452,7 +508,17 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 				if t.dynamicWindow.PausableUpdate then
 					newG = LazyCopies(g, t, t.__clonedG);
 				else
-					newG = app.CloneClassInstance(g);
+					local shared = g;
+					for i=1,#g do
+						if rawget(g[i], "windowOnly") then
+							shared = {};
+							for j=1,#g do
+								if not rawget(g[j], "windowOnly") then shared[#shared + 1] = g[j]; end
+							end
+							break;
+						end
+					end
+					newG = app.CloneClassInstance(shared);
 				end
 				if newG and #newG > 0 then
 					for i,o in ipairs(newG) do
