@@ -4089,16 +4089,6 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			}),
 		}),
 		n(RARES, {
-			n(130828, {	-- Gordon MacKellar
-				coord = { 43.0, 78.0, STORMWIND_CITY },
-				timeline = { ADDED_7_3_5 },
-				races = HORDE_ONLY,
-				groups = {
-					i(134831, {	-- Doomsayer's Robes (TOY!)
-						timeline = { ADDED_7_0_3 },
-					}),
-				},
-			}),
 			n(3581, {	-- Sewer Beast
 				coords = {
 					-- #if AFTER CATA
@@ -4137,6 +4127,16 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					i(117573, {	-- Wayfarer's Bonfire (TOY!)
 						timeline = { ADDED_6_0_2 },
 					}),
+				},
+			}),
+		}),
+		n(SPECIAL, {
+			n(130828, {	-- Gordon MacKellar
+				coord = { 43.0, 78.0, STORMWIND_CITY },
+				timeline = { ADDED_7_3_5 },
+				races = HORDE_ONLY,
+				groups = {
+					i(134831),	-- Doomsayer's Robes (TOY!)
 				},
 			}),
 		}),
