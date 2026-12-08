@@ -14,7 +14,13 @@ local GameTooltip = GameTooltip;
 
 -- Minimap Button
 local MinimapButton, UseLDI
+-- The button registers at login, but the lists need the database, which can still be loading then
+local DataLoaded
 function AllTheThings_MinimapButtonOnClick(self, button)
+	if not DataLoaded then
+		app.print(LFG_LIST_LOADING or "Loading...");
+		return;
+	end
 	if button == "RightButton" then
 		-- Right Button opens the Options menu.
 		app.Settings:Open();
@@ -33,7 +39,8 @@ function AllTheThings_MinimapButtonOnEnter(self, button)
 	GameTooltip:SetOwner(type(self) ~= "string" and self or button, "ANCHOR_LEFT");
 	GameTooltip:ClearLines();
 	GameTooltip:ClearATTReferenceTexture();
-	local reference = app:GetDatabaseRoot();
+	-- the first GetDatabaseRoot call builds the root, so leave it to the database load
+	local reference = DataLoaded and app:GetDatabaseRoot();
 	if reference then
 		GameTooltip:SetATTReferenceForTexture(reference);
 
@@ -48,7 +55,7 @@ function AllTheThings_MinimapButtonOnEnter(self, button)
 			GameTooltip:AddLine(reference.description, 0.4, 0.8, 1, 1);
 		end
 	else
-		GameTooltip:AddDoubleLine(L["TITLE"], L["MAIN_LIST_REQUIRES_REFRESH"], 1, 1, 1);
+		GameTooltip:AddDoubleLine(L["TITLE"], DataLoaded and L["MAIN_LIST_REQUIRES_REFRESH"] or (LFG_LIST_LOADING or "Loading..."), 1, 1, 1);
 	end
 	-- The profile, once there's more than one to switch between
 	local profiles = AllTheThingsProfiles and AllTheThingsProfiles.Profiles;
@@ -237,8 +244,13 @@ local function RegisterDataBrokers()
 		end
 	end
 end
-app.AddEventHandler("OnLoad", function()
+-- Register at login instead of OnLoad: OnLoad waits for the progressive database load, and button
+-- collectors (e.g. EllesmereUI) gather the LibDBIcon buttons before it finishes
+app.AddEventHandler("OnAfterSavedVariablesAvailable", function()
 	-- use a callback so that any error in registration does not propagate to the event sequencing
 	app.CallbackHandlers.Callback(RegisterDataBrokers)
+end)
+app.AddEventHandler("OnLoad", function()
+	DataLoaded = true
 end)
 end
