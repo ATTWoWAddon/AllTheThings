@@ -1280,7 +1280,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(92094, {	-- Rocket Gnomes
-				-- TODO: Wowhead doesn't list the quest giver yet.
+				qg = 249550,	-- Wennzut Togglespring <Rocket Scientist>
+				coord = { 27.6, 44.0, MAP.WINTERSPRING },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 52,
