@@ -1164,7 +1164,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 					}),
 				},
 			}),
-			n(4602, {	-- Benijah Fenner
+			n(4602, {	-- Benijah Fenner <Weapon Merchant>
 				coord = { 58.6, 32.6, MAP.UNDERCITY },
 				races = HORDE_ONLY,
 				sym = {{"select","itemID",
@@ -1174,12 +1174,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 					2030,	-- Gnarled Staff
 					2028,	-- Hammer
 					15809,	-- Heavy Crossbow
+					7371,	-- Heavy Quiver
 					15807,	-- Light Crossbow
+					2101,	-- Light Quiver
 					928,	-- Long Staff
 					852,	-- Mace
 					924,	-- Maul
+					11362,	-- Medium Quiver
 					854,	-- Quarter Staff
+					3030,	-- Razor Arrow
 					2026,	-- Rock Hammer
+					2512,	-- Rough Arrow
+					2515,	-- Sharp Arrow
 				}},
 			}),
 			n(4612, {	-- Boyle <Sludge Seller>
