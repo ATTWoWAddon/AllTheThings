@@ -101,9 +101,17 @@ local function RebuildArray(arr, filters)
 	return n
 end
 
+-- Results of the Recursive Filters kept for a while (see Cached Recursive Filters below)
+local ChainCache = {}
+local function WipeFilterCache()
+	wipe(ChainCache)
+end
+
 local function RebuildFilterArrays()
 	nAccount = RebuildArray(AccountArr, AccountFilters)
 	nCharacter = RebuildArray(CharacterArr, CharacterFilters)
+	-- (other filters, other results)
+	WipeFilterCache()
 end
 
 local FilterNameOf = {}
@@ -743,8 +751,87 @@ local function GetRecursiveFilterRequirement(group, extraFilters)
 end
 api.Filters.GetRecursiveFilterRequirement = GetRecursiveFilterRequirement
 
+-- Cached Recursive Filters
+-- The Recursive Filters above check a group and every group above it. During an Update, the groups which are checked
+-- that way (the ones with a 'sourceParent': search results in a popout or the Mini list, symlinks, fills) are often
+-- many in the same few places, and each of them checked all of the same groups above it again. These keep what the
+-- check of each group and everything above it gave, so that the next one only checks itself and takes the answer of
+-- the group above it.
+-- The results are kept for one Update or one Cost calculation: cleared when either of those starts (WipeCache), and
+-- whenever the active filters change.
+local NoExtraFilters = {}
+local WeakKeys = { __mode = "k" }
+-- The results for the filter (with those extra filters), by group. 'raw': the way up is the 'sourceParent' the group
+-- has itself (rawget), instead of any it is given (GetRecursiveFilterRequirement goes up that way)
+local function GetChainCache(filter, extraFilters, raw)
+	local byFilter = ChainCache[filter]
+	if not byFilter then
+		byFilter = {}
+		ChainCache[filter] = byFilter
+	end
+	local key = extraFilters or NoExtraFilters
+	local byExtra = byFilter[key]
+	if not byExtra then
+		byExtra = {}
+		byFilter[key] = byExtra
+	end
+	raw = raw and true or false
+	local cache = byExtra[raw]
+	if not cache then
+		cache = setmetatable({}, WeakKeys)
+		byExtra[raw] = cache
+	end
+	return cache
+end
+-- Whether the group and every group above it pass the filter
+local function PassesChain(group, filter, extraFilters, raw, cache)
+	local result = cache[group]
+	if result ~= nil then return result end
+	result = filter(group, extraFilters) and true or false
+	if result then
+		local up
+		if raw then
+			up = rawget(group, "sourceParent") or group.parent
+		else
+			up = group.sourceParent or group.parent
+		end
+		if up then result = PassesChain(up, filter, extraFilters, raw, cache) end
+	end
+	cache[group] = result
+	return result
+end
+-- RecursiveGroupRequirementsFilter, with the results kept
+local function CachedRecursiveGroupRequirementsFilter(group)
+	if not group then return true end
+	local Filter = app.GroupFilter
+	return PassesChain(group, Filter, nil, false, GetChainCache(Filter)) or nil
+end
+api.Filters.CachedRecursiveGroupRequirementsFilter = CachedRecursiveGroupRequirementsFilter
+-- RecursiveGroupRequirementsExtraFilter, with the results kept
+local function CachedRecursiveGroupRequirementsExtraFilter(group, extraFilters)
+	if not group then return true end
+	local Filter = app.GroupExtraFilter
+	return PassesChain(group, Filter, extraFilters, false, GetChainCache(Filter, extraFilters)) or nil
+end
+api.Filters.CachedRecursiveGroupRequirementsExtraFilter = CachedRecursiveGroupRequirementsExtraFilter
+-- GetRecursiveFilterRequirement, with the results kept.
+-- (A group which passes the full filters passes the account ones too, so 'the account filters from where the full ones
+-- failed on up' is the same as 'the account filters from the group up')
+local function CachedGetRecursiveFilterRequirement(group, extraFilters)
+	if not group then return 1 end
+	local Full = app.GroupExtraFilter
+	if PassesChain(group, Full, extraFilters, true, GetChainCache(Full, extraFilters, true)) then return 1 end
+	local Acct = SettingsFilters_Account
+	if PassesChain(group, Acct, nil, true, GetChainCache(Acct, nil, true)) then return 2 end
+	return 3
+end
+api.Filters.CachedGetRecursiveFilterRequirement = CachedGetRecursiveFilterRequirement
+api.WipeCache = WipeFilterCache
+
 -- Caching Helpers
 local function CacheSettingsData()
+	-- (what the filters give depends on these)
+	WipeFilterCache()
 	SettingsUnobtainable = app.Settings:GetRawSettings("Unobtainable");
 	wipe(SettingsFilterIDs)
 	local rawFilters = app.Settings:GetRawSettings("Filters");

@@ -164,8 +164,9 @@ local CollectibleAcceptible = {
 local function CacheFilters()
 	-- Cache repeat-used functions/values
 	local filterModule = app.Modules.Filter
-	RecursiveGroupRequirementsFilter = filterModule.Filters.RecursiveGroupRequirementsExtraFilter
-	GetRecursiveFilterRequirement = filterModule.Filters.GetRecursiveFilterRequirement
+	-- (many of the Things checked share the groups above them: those are checked once, see Cached Recursive Filters)
+	RecursiveGroupRequirementsFilter = filterModule.Filters.CachedRecursiveGroupRequirementsExtraFilter
+	GetRecursiveFilterRequirement = filterModule.Filters.CachedGetRecursiveFilterRequirement
 	Filters_ItemUnbound = filterModule.Filters.ItemUnbound
 	ItemUnboundSetting = filterModule.Get.ItemUnbound()
 	if ItemUnboundSetting then
@@ -503,6 +504,7 @@ local function CostCalcStart()
 		app.print("Cost Updates Starting...")
 	end
 	wipe(GroupFilledWithMissingCollectibles)
+	app.Modules.Filter.WipeCache()
 end
 local function CostCalcComplete()
 	if app.Debugging then

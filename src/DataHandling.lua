@@ -41,6 +41,7 @@ local PauseCheck
 -- and whether the Update is inside of a BoE Item right now
 local PauseRestoresFilters, InsideUnboundItem
 local RecursiveGroupRequirementsFilter, GroupFilter, GroupVisibilityFilter, ThingVisibilityFilter, TrackableFilter
+local WipeFilterCache
 local FilterSet, FilterGet, Filters_ItemUnbound, ItemUnboundSetting
 --- @type function,function,function,function
 local SetGroupVisibility, SetThingVisibility, BaseSetGroupVisibility, BaseSetThingVisibility
@@ -138,7 +139,9 @@ local function CacheFilterFunctions()
 	FilterGet = FilterApi.Get
 	Filters_ItemUnbound = FilterApi.Filters.ItemUnbound
 	ItemUnboundSetting = FilterGet.ItemUnbound()
-	RecursiveGroupRequirementsFilter = app.RecursiveGroupRequirementsFilter
+	-- (the walk up from each group is kept for the rest of the Update, see Cached Recursive Filters in Filter)
+	RecursiveGroupRequirementsFilter = FilterApi.Filters.CachedRecursiveGroupRequirementsFilter
+	WipeFilterCache = FilterApi.WipeCache
 	GroupFilter = app.GroupFilter
 	GroupVisibilityFilter, ThingVisibilityFilter = app.GroupVisibilityFilter, app.CollectedItemVisibilityFilter
 	TrackableFilter = app.ShowTrackableThings
@@ -491,6 +494,8 @@ end
 -- For directly applying the full Update operation for the top-level data group within a window
 local function TopLevelUpdateGroup(group, forceShow)
 	group.TLUG = GetTimePreciseSec()
+	-- (results of the filters from before this Update may be out of date by now)
+	if WipeFilterCache then WipeFilterCache() end
 	group.progress = 0;
 	group.total = 0;
 	group.costTotal = nil
