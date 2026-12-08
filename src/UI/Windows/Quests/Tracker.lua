@@ -258,7 +258,7 @@ end
 app:CreateWindow("Tracker", {
 	SettingsName = NAME,
 	SettingsGroup = "Progress",
-	Commands = { "atttracker" },
+	Commands = { "atttracker", "attqt" },
 	Defaults = {
 		TrackedOnly = false,
 		ByProgress = false,
