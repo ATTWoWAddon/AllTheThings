@@ -4,6 +4,7 @@
 -- App locals
 local _, app = ...;
 local L = app.L;
+local rawget = rawget;
 
 -- Global locals
 local rawget = rawget;

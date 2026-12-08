@@ -4,6 +4,7 @@
 --   /att timing start			starts (or restarts) a recording
 --   /att timing report			prints the largest totals so far (add a number for more rows)
 --   /att timing report 15 memory	the same, sorted by memory allocated instead of time
+--   /att timing report 30 refresh	only the rows with that text in their name (any other word is such a text)
 --   /att timing stop			stops recording; the totals stay for report
 --   /att timing reload			reloads the UI and records from the start of loading
 -- The same from code: AllTheThings.Timing.Start(), .Report(rows, "memory"), .Stop(), .StartOnNextLoad()
@@ -14,8 +15,8 @@
 -- so it is a lower bound; a run in which the heap shrank counts as 0 kB.
 local appName, app = ...;
 
-local debugprofilestop, debugstack, GetTime, pairs, table_sort, math_min, collectgarbage
-	= debugprofilestop, debugstack, GetTime, pairs, table.sort, math.min, collectgarbage
+local debugprofilestop, debugstack, GetTime, pairs, table_sort, math_min, collectgarbage, setmetatable
+	= debugprofilestop, debugstack, GetTime, pairs, table.sort, math.min, collectgarbage, setmetatable
 local GetBuildInfo, tostring = GetBuildInfo, tostring
 
 local Stats, Counts, StartedAt, StoppedAt = {}, {}, nil, nil
@@ -87,18 +88,41 @@ end
 Timing.SetCallbackName = function(method, name)
 	if not CallbackNames[method] then CallbackNames[method] = name end
 end
+-- Handlers have no names either. Their number alone (the n-th of the event) says little: it differs between the
+-- versions of the game, and changes when a handler is removed. So where each was registered is noted as well.
+-- This is done for every handler while the addon loads, recording or not, so it only keeps what debugstack gives
+-- and leaves finding the file in it for when a name is asked for.
+local HandlerStacks = setmetatable({}, { __mode = "k" })
+Timing.NoteHandlerSource = function(handler)
+	-- (3: whoever called app.AddEventHandler. A few frames, since some register through a function of their own)
+	HandlerStacks[handler] = debugstack(3, 3, 0)
+end
+local function GetHandlerSource(handler)
+	local stack = handler and HandlerStacks[handler]
+	if not stack then return end
+	for line in stack:gmatch("[^\n]+") do
+		local file, lineNumber = line:match("([^/\\%[%]\"]+%.lua)[%]\"]*:(%d+)")
+		if file and file ~= "Events.lua" and file ~= "Timing.lua" then
+			return file .. ":" .. lineNumber
+		end
+	end
+end
 -- The row names are cached, so that a step which runs thousands of times builds its name once
 local HandlerNames = setmetatable({}, { __index = function(t, eventName)
-	local names = setmetatable({}, { __index = function(names, i)
-		local name = "handler: " .. eventName .. " #" .. i
-		names[i] = name
-		return name
-	end })
+	local names = setmetatable({}, { __mode = "k" })
 	t[eventName] = names
 	return names
 end })
-Timing.GetHandlerName = function(eventName, i)
-	return HandlerNames[eventName][i]
+Timing.GetHandlerName = function(eventName, i, handler)
+	local names = HandlerNames[eventName]
+	local key = handler or i
+	local name = names[key]
+	if not name then
+		local source = GetHandlerSource(handler)
+		name = "handler: " .. eventName .. " #" .. i .. (source and (" (" .. source .. ")") or "")
+		names[key] = name
+	end
+	return name
 end
 local StepNames = setmetatable({}, { __index = function(t, runnerName)
 	local names = setmetatable({}, { __mode = "k", __index = function(names, method)
@@ -147,7 +171,7 @@ loader:SetScript("OnEvent", function(self, _, addonName)
 		Timing.Start()
 	end
 end)
-Timing.Report = function(rows, sortBy)
+Timing.Report = function(rows, sortBy, filter)
 	if not StartedAt then
 		app.print("Timing has not been started: '/att timing start'")
 		return
@@ -172,6 +196,23 @@ Timing.Report = function(rows, sortBy)
 		app.print("Nothing new was recorded since the last report.")
 	end
 	ReportedStartedAt, ReportedRuns = StartedAt, runs
+	-- Only the rows whose name has the given text in it, for what the largest ones leave no room for
+	-- (the chat only keeps so many lines)
+	if filter and filter ~= "" then
+		filter = filter:lower()
+		local matching = {}
+		for i=1,#list do
+			if list[i].name:lower():find(filter, 1, true) then matching[#matching + 1] = list[i] end
+		end
+		list = matching
+		app.print(("Timing over %.0f s, rows with '%s' (total ms | runs | average ms | longest ms | kB allocated):"):format(seconds, filter))
+		for i=1,math_min(#list, rows or 15) do
+			local stat = list[i]
+			app.print(("%8.1f | %5d | %6.2f | %6.2f | %8.1f | %s"):format(stat.total, stat.count, stat.total / stat.count, stat.max, stat.kb, stat.name))
+		end
+		if #list == 0 then app.print("No rows with that in their name.") end
+		return
+	end
 	app.print(("Timing over %.0f s (total ms | runs | average ms | longest ms | kB allocated):"):format(seconds))
 	for i=1,math_min(#list, rows or 15) do
 		local stat = list[i]

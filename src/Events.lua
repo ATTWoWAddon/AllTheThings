@@ -1,6 +1,7 @@
 local _, app = ...;
 
 --- @type function,function,function,function,function,function
+local debugprofilestop, GetTimePreciseSec = debugprofilestop, GetTimePreciseSec
 local pairs, setmetatable, print, type, pcall, tinsert
 	= pairs, setmetatable, print, type, pcall, tinsert
 
@@ -20,6 +21,9 @@ app.AddEventHandler = function(eventName, handler, forceStart)
 		return
 	end
 	local handlers = EventHandlers[eventName]
+	-- (where it is registered from, for the names in a Timing report)
+	local Timing = app.Timing
+	if Timing then Timing.NoteHandlerSource(handler) end
 	if forceStart then
 		tinsert(handlers, 1, handler)
 	else
@@ -442,7 +446,7 @@ local function HandleEvent(eventName, ...)
 		if Timing and Timing.Enabled then
 			-- name the handlers for the recording, since they are all queued from here
 			for i=1,handlerCount do
-				Timing.SetCallbackName(handlers[i], Timing.GetHandlerName(eventName, i))
+				Timing.SetCallbackName(handlers[i], Timing.GetHandlerName(eventName, i, handlers[i]))
 			end
 		end
 		for i=1,handlerCount do
@@ -462,7 +466,7 @@ local function HandleEvent(eventName, ...)
 			for i=1,handlerCount do
 				local handlerStarted = Timing.Begin()
 				handlers[i](...)
-				Timing.End(Timing.GetHandlerName(eventName, i), handlerStarted)
+				Timing.End(Timing.GetHandlerName(eventName, i, handlers[i]), handlerStarted)
 			end
 		else
 			for i=1,handlerCount do
@@ -480,6 +484,47 @@ local function HandleEvent(eventName, ...)
 	QueueSequenceEvents(eventName, useRunner)
 end
 app.HandleEvent = HandleEvent
+-- Sliced Handlers
+-- For the handler of a Runner Event (OnRefreshCollections, OnRecalculate: each of their handlers is a step of the
+-- Event Runner) which asks the game about every entry of a long list. Such a handler takes as long as the game takes
+-- to answer, which for some accounts is a second and more in one frame. This returns a handler which does the same
+-- over as many frames as it needs, a few milliseconds each, before the handlers queued behind it:
+--   start()            returns the table to go through (its pairs), or nothing when there is nothing to do
+--   step(key, value)   is called for each entry
+--   finish()           is called once all of them are done
+local SLICED_HANDLER_BUDGET_MS = 10
+app.CreateSlicedHandler = function(start, step, finish, budgetMs)
+	budgetMs = budgetMs or SLICED_HANDLER_BUDGET_MS
+	local keys, values, index, count, touched
+	return function()
+		local now = GetTimePreciseSec()
+		-- (one which was left unfinished long ago, e.g. by a Reset of the Runner, starts over)
+		if keys and now - touched > 5 then keys = nil end
+		if not keys then
+			local list = start()
+			if not list then return end
+			keys, values, count = {}, {}, 0
+			for key,value in pairs(list) do
+				count = count + 1
+				keys[count], values[count] = key, value
+			end
+			index = 1
+		end
+		touched = now
+		local started = debugprofilestop()
+		while index <= count do
+			step(keys[index], values[index])
+			index = index + 1
+			if debugprofilestop() - started >= budgetMs then break end
+		end
+		if index <= count then
+			Runner.RepeatNextFrame()
+			return
+		end
+		keys, values = nil, nil
+		if finish then finish() end
+	end
+end
 -- Provides a unique function per EventName which can be used in a Callback without interfering with other Callback Events
 local CallbackEventFunctions = setmetatable({}, { __index = function(t, eventName)
 	local callback = function(eventName)

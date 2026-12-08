@@ -714,6 +714,8 @@ local function FillGroups(group, options)
 		end
 		-- 1 is way too low as it then takes 1 frame per individual row in the minilist... i.e. Valdrakken took 14,000 frames
 		Runner.SetPerFrame(25);
+		-- ...and some rows take milliseconds to fill: 25 of those in a row made frames of 70 ms and more
+		Runner.SetFrameBudget(8)
 
 		-- Layered Fill
 		Runner.Run(FillGroupsLayeredAsync, group, FillData)

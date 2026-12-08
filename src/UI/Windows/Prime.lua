@@ -1,8 +1,8 @@
 -- App locals
 local _, app = ...;
 local L = app.L;
-local ipairs, pairs
-	= ipairs, pairs
+local ipairs, pairs, tostring
+	= ipairs, pairs, tostring
 
 -- Early Rows
 -- The list has no rows to show until its first full Update is done, which takes a while when it is opened right

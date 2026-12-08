@@ -205,28 +205,33 @@ app.CreateArtifact = app.CreateClass(CLASSNAME, KEY, {
 });
 
 app.AddGenericFieldConverter(KEY);
-app.AddEventHandler("OnRefreshCollections", function()
-	-- app.PrintDebug("OnRefreshCollections.Artifact")
-	local info, class
-	local ClassIndex = app.ClassIndex
-	local saved, none = {}, {}
-	for id,_ in pairs(app.GetRawFieldContainer(KEY)) do
-		info = ArtifactInfoStatic[id]
-		class = info.class
+-- Asking the game about each Artifact appearance is quick for a character which never had one, and takes about a
+-- millisecond each for one with many unlocked: a second and more for all of them, so this is done over many frames
+do
+	local saved, none
+	app.AddEventHandler("OnRefreshCollections", app.CreateSlicedHandler(function()
+		-- app.PrintDebug("OnRefreshCollections.Artifact")
+		saved, none = {}, {}
+		return app.GetRawFieldContainer(KEY)
+	end, function(id)
+		local info = ArtifactInfoStatic[id]
+		local class = info.class
 		-- This artifact is listed for the current class
-		if not class or class == ClassIndex then
+		if not class or class == app.ClassIndex then
 			if info[5] then
 				saved[id] = true
 			else
 				none[id] = true
 			end
 		end
-	end
-	-- Character Cache
-	app.SetBatchCached(CACHE, saved, 1)
-	app.SetBatchCached(CACHE, none)
-	-- app.PrintDebugPrior("---- Done")
-end)
+	end, function()
+		-- Character Cache
+		app.SetBatchCached(CACHE, saved, 1)
+		app.SetBatchCached(CACHE, none)
+		saved, none = nil, nil
+		-- app.PrintDebugPrior("---- Done")
+	end))
+end
 app.AddEventHandlerOnce("OnRefreshCollections", function()
 	-- app.PrintDebug("OnRefreshCollections.Artifact.FRESH")
 	for key,value in pairs(ArtifactInfoStatic) do

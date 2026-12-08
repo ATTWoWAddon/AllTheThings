@@ -1,6 +1,8 @@
 -- Contains logic for injection of various 'dynamic' groups into the Main ATT list
 local _, app = ...
 local L = app.L
+local rawget, type, pairs, ipairs, next, tostring, wipe, tinsert, tremove, table_sort
+	= rawget, type, pairs, ipairs, next, tostring, wipe, table.insert, table.remove, table.sort
 
 
 -- The ID of the header with this name, if this version of the game has it
@@ -247,14 +249,14 @@ local function PlaceWindowCategories(header, rootData)
 	local g = header.g
 	local o
 	for i=#g,1,-1 do
-		if not g[i] then table.remove(g, i) end
+		if not g[i] then tremove(g, i) end
 	end
 	for i=1,#g do g[i].lazyOrder = i end
 	for i=#g,1,-1 do
 		o = g[i]
 		if o.__type == "DynamicCategory" then
 			if not o.lazy then
-				table.remove(g, i)
+				tremove(g, i)
 				o.lazyParent = header
 				o.parent = rootData
 				o.SortPriority = 100
@@ -564,7 +566,7 @@ do
 			if (minBuild and app.GameBuildVersion < minBuild)
 				or (not app.IsRetail and group.__type ~= "DynamicCategory"
 					and not HasContentForField(rawget(group, "dynamicID") or rawget(group, "dynamicValueID"))) then
-				table.remove(dynamicGroups, i);
+				tremove(dynamicGroups, i);
 			end
 		end
 	end
@@ -582,7 +584,7 @@ do
 		for suffix,definition in pairs(app.WindowDefinitions) do AddRow(suffix, definition) end
 		-- (and the ones which have been created already)
 		for suffix,window in pairs(app.Windows) do AddRow(suffix, window) end
-		table.sort(rows, function(a, b) return a.name < b.name end)
+		table_sort(rows, function(a, b) return a.name < b.name end)
 		for _,row in ipairs(rows) do
 			local name, index = row.name:lower(), #dynamicGroups + 1
 			for i=3,#dynamicGroups do
@@ -592,7 +594,7 @@ do
 					break
 				end
 			end
-			table.insert(dynamicGroups, index, row)
+			tinsert(dynamicGroups, index, row)
 		end
 	end
 	local rootData = app:GetDatabaseRoot()
@@ -600,7 +602,7 @@ do
 	dynamicHeader.parent = rootData;
 	LazyHeader = dynamicHeader
 	PlaceWindowCategories(dynamicHeader, rootData)
-	if app.CreateDynamicCategory then table.insert(dynamicHeader.g, 1, CreateActivateAllRow()) end
+	if app.CreateDynamicCategory then tinsert(dynamicHeader.g, 1, CreateActivateAllRow()) end
 	app.AssignChildren(dynamicHeader);
 	end)
 end

@@ -1,5 +1,6 @@
 do
 local ipairs, app = ipairs, select(2, ...);
+local rawget, tostring, tinsert, tremove = rawget, tostring, tinsert, tremove;
 -- Gives the category these totals, and the groups it is inside of what that changes for them
 -- (only one which counts for those: the recipes of a profession, not the ones at the top level)
 local function SetTotals(o, progress, total)

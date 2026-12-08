@@ -7,6 +7,10 @@ local ipairs, pairs, setmetatable, tinsert, math_floor, wipe
 	= ipairs, pairs, setmetatable, tinsert, math.floor, wipe;
 local C_Map_GetMapInfo,GetRealZoneText, GetSubZoneText, IsInInstance
 	= C_Map.GetMapInfo,GetRealZoneText, GetSubZoneText, IsInInstance;
+local rawget, rawset, tonumber, debugprofilestop, GetTimePreciseSec
+	= rawget, rawset, tonumber, debugprofilestop, GetTimePreciseSec
+local c_create, c_yield, c_resume, c_status
+	= coroutine.create, coroutine.yield, coroutine.resume, coroutine.status
 local contains = app.contains
 local wipearray, CreateObject, MergeObject, MergeProperties, NestObjects, IsQuestFlaggedCompleted
 	= app.wipearray, app.__CreateObject, app.MergeObject, app.MergeProperties, app.NestObjects, app.IsQuestFlaggedCompleted
@@ -478,10 +482,10 @@ local function BuildPause(now)
 	-- (nothing else which runs until this continues may pause)
 	AsyncPause = nil
 	app.SetCreateObjectPause(nil)
-	coroutine.yield()
+	c_yield()
 end
 local function NewBuildCoroutine(mapID)
-	return coroutine.create(function() return BuildMapData(CachedMapData, mapID) end)
+	return c_create(function() return BuildMapData(CachedMapData, mapID) end)
 end
 local function ContinueBuild(self, build)
 	-- replaced or cancelled in the meantime
@@ -495,11 +499,11 @@ local function ContinueBuild(self, build)
 	BuildStarted, BuildCalls = debugprofilestop(), 0
 	AsyncPause = BuildPause
 	app.SetCreateObjectPause(BuildPause)
-	local ok, mapData = coroutine.resume(build.co)
+	local ok, mapData = c_resume(build.co)
 	AsyncPause = nil
 	app.SetCreateObjectPause(nil)
 	TimingEnd("minilist build step", timed)
-	if ok and coroutine.status(build.co) ~= "dead" then
+	if ok and c_status(build.co) ~= "dead" then
 		BuildRunner.RepeatNextFrame()
 		return
 	end

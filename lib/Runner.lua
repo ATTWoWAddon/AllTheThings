@@ -224,6 +224,9 @@ local function CreateRunner(name)
 			while true do
 				local frameStartTime = Config.DebugFrameTime and GetTimePreciseSec() or nil
 				perFrame = Config.PerFrame
+				-- (a Runner with a time limit for its frames, see SetFrameBudget)
+				local budget = Config.FrameBudget
+				local budgetStarted = budget and debugprofilestop()
 				local params;
 				local func = FunctionQueue[RunIndex];
 				-- app.PrintDebug("FRC.Running."..name,"@",perFrame)
@@ -246,6 +249,9 @@ local function CreateRunner(name)
 						RepeatStep = nil
 						RunIndex = RunIndex - 1
 						perFrame = 0
+					elseif budget and perFrame > 0 and debugprofilestop() - budgetStarted >= budget then
+						-- out of time for this frame, however many functions it has left
+						perFrame = 0
 					end
 					-- app.PrintDebug("FRC.Done."..name,RunIndex)
 					if perFrame <= 0 then
@@ -257,6 +263,8 @@ local function CreateRunner(name)
 						c_yield();
 						frameStartTime = Config.DebugFrameTime and GetTimePreciseSec() or nil
 						perFrame = Config.PerFrame;
+						budget = Config.FrameBudget
+						budgetStarted = budget and debugprofilestop()
 					end
 					RunIndex = RunIndex + 1;
 					func = FunctionQueue[RunIndex];
@@ -363,6 +371,10 @@ local function CreateRunner(name)
 		RepeatNextFrame = function() RepeatStep = true end,
 		-- Return the current PerFrame of the Runner
 		GetPerFrame = function() return Config.PerFrame end,
+		-- Gives the frames of the Runner a time limit in milliseconds (nil: none). PerFrame is how many functions it
+		-- runs each frame at most; with a limit it also stops for the frame once that much time has gone by, so that
+		-- a few slow functions in a row don't add up to a long frame. It always runs at least one.
+		SetFrameBudget = function(ms) Config.FrameBudget = tonumber(ms) end,
 		-- Return if the Runner is currently Running
 		IsRunning = function() return Pushed end,
 		-- Allows defining the default PerFrame for this Runner (i.e. when Reset)

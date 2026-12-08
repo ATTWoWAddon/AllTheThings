@@ -7,8 +7,8 @@ local _, app = ...;
 -- Encapsulates the functionality for determining whether a value is to be considered 'retrieving'
 
 -- Global locals
-local wipe,RETRIEVING_DATA
-	= wipe,RETRIEVING_DATA
+local wipe,RETRIEVING_DATA,tostring,debugprofilestop
+	= wipe,RETRIEVING_DATA,tostring,debugprofilestop
 
 -- App locals
 local issecretvalue = app.WOWAPI.issecretvalue
@@ -64,7 +64,12 @@ app.GetCachedData = function(cacheKey, method, ...)
 		local Timing = app.Timing
 		local started = Timing and Timing.Enabled and Timing.Begin()
 		cache, working = method(...);
-		if started then Timing.End("search: build result", started) end
+		if started then
+			Timing.End("search: build result", started)
+			-- (a long one gets a row of its own which says what was searched for)
+			local ms = debugprofilestop() - started
+			if ms >= 50 then Timing.Add("search: slow build: " .. tostring(cacheKey):sub(1, 60), ms) end
+		end
 		if not working then
 			-- Only cache if the tooltip if no additional work is needed.
 			-- app.PrintDebug("CACHED-DATA",cache.hash,cache.working)
