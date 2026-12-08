@@ -132,7 +132,7 @@ local function LoadDynamicCategory(o)
 	-- (one which is open is up to date already)
 	if not window:IsShown() then RebuildWindowNow(o, window); end
 	SetTotals(o, window.data.progress or 0, window.data.total or 0);
-	o.visible = app.GroupVisibilityFilter(window.data);
+	o.visible = true;
 	return window;
 end
 -- The Dynamic Categories there are of each window (the recipes of a profession: one for each place it is listed)
@@ -270,8 +270,17 @@ local onClickForDynamicCategory = function(row, button)
 				window:ToggleSortOrder();
 			end
 			return true;
-		elseif IsShiftKeyDown() or IsAltKeyDown() then
-			-- (sorts, or plots waypoints, as on every other row)
+		elseif IsAltKeyDown() then
+			-- Alt + Right Click plots the waypoints of everything in it, as on every other row. A category lists
+			-- nothing before it is expanded, so they are taken from its window, which has all of it
+			local data = o.dynamicWindow and o.dynamicWindow.data;
+			if data and data.g and #data.g > 0 then
+				app.AddTomTomWaypoint(data);
+				return true;
+			end
+			return;
+		elseif IsShiftKeyDown() then
+			-- (sorts, as on every other row)
 			return;
 		end
 	end
@@ -305,7 +314,7 @@ local onClickForDynamicCategory = function(row, button)
 					o.progress = window.data.progress or 0;
 					o.total = window.data.total or 0;
 				end
-				o.visible = app.GroupVisibilityFilter(window.data);
+				o.visible = true;
 			elseif activated and window.data then
 				SetTotals(o, window.data.progress or 0, window.data.total or 0);
 			end
@@ -385,7 +394,7 @@ RebuildDynamicCategoryWindow = function(o, window)
 	o.__rebuildSliced = nil;
 	o.progress = data.progress or 0;
 	o.total = data.total or 0;
-	o.visible = app.GroupVisibilityFilter(data);
+	o.visible = true;
 	progress, total = o.progress - progress, o.total - total;
 	if progress ~= 0 or total ~= 0 then
 		app.AdjustParentProgress(o, progress, total, 0, 0);
@@ -439,7 +448,7 @@ local onUpdateForDynamicCategory = function(o)
 						parent.progress = parent.progress + o.progress
 					end
 				end
-				o.visible = app.GroupVisibilityFilter(data);
+				o.visible = true;
 				return true;
 			end
 		end
@@ -618,7 +627,7 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 				if t.__lastTLUG ~= TLUG then
 					local w = app.GetRelativeValue(t, "window");
 					t.progress = window.data.progress; t.total = window.data.total;
-					t.visible = app.GroupVisibilityFilter(window.data);
+					t.visible = true;
 					app.CallbackHandlers.DelayedCallback(t.expanded and w.Update or w.Redraw, 0.1, w, true);
 				end
 			end);
@@ -633,6 +642,11 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 	IgnoreBuildRequests = app.ReturnTrue,
 	-- (its tooltip says which clicks it has: not the ones of every other row, some of which it doesn't do)
 	HideRowInstructions = app.ReturnTrue,
+	-- One which has been activated is always listed, also once it is complete while completed groups are hidden:
+	-- it doesn't disappear right after it was activated, and stays there to be deactivated again
+	OnSetVisibility = function(t)
+		if not IsUnloaded(t) then return app.ReturnTrue; end
+	end,
 	-- A window which keeps its list in an order of its own (All Instances: by how complete they are) has the copies
 	-- an expanded category lists kept in that order too. That window only sorts its own list while it is shown
 	SortType = function(t)
@@ -758,7 +772,7 @@ app.AddEventHandler("OnWindowUpdated", function(window, suffix, didUpdate)
 		return;
 	end
 	local progress, total = data.progress or 0, data.total or 0;
-	local visible = app.GroupVisibilityFilter(data) and true or false;
+	local visible = true;
 	local o
 	for i=1,#categories do
 		o = categories[i];

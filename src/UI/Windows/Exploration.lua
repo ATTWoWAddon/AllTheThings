@@ -13,6 +13,8 @@ local function CreateHarvestButton()
 	return app.CreateRawText(L.EXPLORATION_HARVEST, {	-- Harvest Exploration
 		icon = 132331,
 		description = L.EXPLORATION_HARVEST_DESC,
+		-- (not listed by the Dynamic Category of this window in the Main list)
+		windowOnly = true,
 		OnClick = function(row, button)
 			app.HarvestExploration();
 			return true;
