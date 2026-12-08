@@ -551,45 +551,62 @@ local function CreateColumn(page, left, right, top, bottom)
 	content:SetWidth(content.SectionWidth);
 	return content;
 end
-local function CreateSectionHeader(content, title, y)
+-- (after = { frame, x, gap } hangs the header below that frame instead, for text whose drawn height can differ from its measured one)
+local function CreateSectionHeader(content, title, y, after)
 	local header = content:CreateHeaderLabel(title);
 	header:SetFontObject(GameFontNormal);
-	header:SetPoint("TOPLEFT", content, "TOPLEFT", 8, y);
+	if after then
+		header:SetPoint("TOPLEFT", after[1], "BOTTOMLEFT", 8 - after[2], -after[3]);
+	else
+		header:SetPoint("TOPLEFT", content, "TOPLEFT", 8, y);
+	end
 	local line = content:CreateTexture(nil, "ARTWORK");
 	line:SetColorTexture(1, 1, 1, 0.2);
 	line:SetHeight(1);
-	line:SetPoint("TOPLEFT", content, "TOPLEFT", 8, y - HEADER_HEIGHT + 5);
+	line:SetPoint("TOPLEFT", header, "TOPLEFT", 0, 5 - HEADER_HEIGHT);
 	line:SetPoint("RIGHT", content, "LEFT", content.SectionWidth, 0);
 	return HEADER_HEIGHT, header;
 end
 settings.CreatePageColumn = CreateColumn;
 settings.CreatePageSectionHeader = CreateSectionHeader;
 -- Lines which start with an icon (like the legends) keep their wrapped text beside the icon
+-- Each line hangs below the previous one, so a line that wraps when it's drawn (but measured as one line) can't overlap the next
 local NOTE_ICON_WIDTH, NOTE_LINE_GAP = 20, 4;
 local function CreateNoteLines(content, text, y)
+	local previous, previousX;
 	for line in (text .. "\n"):gmatch("(.-)\n") do
 		local icon, rest = line:match("^(|T.-|t)%s*(.*)$");
+		local x = 8 + (icon and NOTE_ICON_WIDTH or 0);
 		local label = content:CreateTextLabel(icon and rest or line);
 		label:SetJustifyH("LEFT");
 		label:SetWordWrap(true);
 		label:SetSpacing(2);
-		label:SetWidth(content.SectionWidth - 8 - (icon and NOTE_ICON_WIDTH or 0));
-		label:SetPoint("TOPLEFT", content, "TOPLEFT", 8 + (icon and NOTE_ICON_WIDTH or 0), y);
+		label:SetWidth(content.SectionWidth - x);
+		if previous then
+			label:SetPoint("TOPLEFT", previous, "BOTTOMLEFT", x - previousX, -NOTE_LINE_GAP);
+		else
+			label:SetPoint("TOPLEFT", content, "TOPLEFT", x, y);
+		end
 		if icon then
 			local iconLabel = content:CreateTextLabel(icon);
-			iconLabel:SetPoint("TOPLEFT", content, "TOPLEFT", 8, y);
+			iconLabel:SetPoint("TOPLEFT", label, "TOPLEFT", -NOTE_ICON_WIDTH, 0);
 		end
+		previous, previousX = label, x;
 		y = y - math_max(label:GetStringHeight(), 12) - NOTE_LINE_GAP;
 	end
-	return y;
+	return y, previous, previousX;
 end
 local function CreateNotes(page, notes)
 	local content = CreateColumn(page, ASIDE_X - 8, FULL_WIDTH + 16);
-	local y = -4;
+	local y, after = -4, nil;
 	for _,note in ipairs(notes) do
-		y = y - CreateSectionHeader(content, note.title, y);
+		y = y - CreateSectionHeader(content, note.title, y, after);
+		after = nil;
 		if note.text:find("^|T") or note.text:find("\n|T") then
-			y = CreateNoteLines(content, note.text, y) + NOTE_LINE_GAP - SECTION_GAP;
+			local last, lastX;
+			y, last, lastX = CreateNoteLines(content, note.text, y);
+			y = y + NOTE_LINE_GAP - SECTION_GAP;
+			if last then after = { last, lastX, SECTION_GAP }; end
 		else
 			local text = content:CreateTextLabel(note.text);
 			text:SetWidth(content.SectionWidth - 8);
