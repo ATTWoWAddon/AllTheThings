@@ -1659,13 +1659,22 @@ end)
 -- Caching the whole database at once freezes the game for a second or more, so it runs inside a coroutine which
 -- pauses whenever it has used the time budget of a frame. One step on the Event Runner resumes it each frame.
 -- 'OnDataCached' fires once everything is cached.
+-- 'instant' (the Instant load style, see /att use-progressive-loading): all of it right here instead, in the frame
+-- of PLAYER_LOGIN. That frame is inside of the loading screen, so its length shows as a longer loading screen and
+-- not as a frozen game, and ATT is complete by the time the player (and any other addon) can ask it for anything.
 local CACHE_FRAME_BUDGET_MS = 20
-local function CacheRootCategories(categories, rootData)
+local function CacheRootCategories(categories, rootData, instant)
 	-- the categories are only complete once the 'OnBuildDataCache' handlers have run
 	for key,category in pairs(categories) do
 		--print("Found Category:", key);
 		category.RootCategory = key;
 		NestObject(rootData, category)
+	end
+	if instant then
+		app.AssignChildren(rootData)
+		app.CacheFields(rootData)
+		app.HandleEvent("OnDataCached", categories, rootData)
+		return
 	end
 
 	local debugprofilestop, yield = debugprofilestop, coroutine.yield
@@ -1987,7 +1996,12 @@ app:RegisterFuncEvent("PLAYER_LOGIN", function(addonName)
 	app.HandleEvent("OnBuildDataCache", AllCategories)
 	-- Cache the data for the first time
 	app.HandleEvent("OnHiddenDataCached", AllHiddenCategories)
-	app.Runners.events.Run(CacheRootCategories, AllCategories, app:GetDatabaseRoot())
+	if loadStyle == 0 then
+		-- Instant: the handlers above have run already, and the caching does so now (see CacheRootCategories)
+		CacheRootCategories(AllCategories, app:GetDatabaseRoot(), true)
+	else
+		app.Runners.events.Run(CacheRootCategories, AllCategories, app:GetDatabaseRoot())
+	end
 	AllHiddenCategories = nil
 	AllCategories = nil
 
