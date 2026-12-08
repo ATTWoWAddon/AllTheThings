@@ -2,6 +2,20 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+local OnTooltipForRavasaurTrainers = [[function(t, tooltipInfo)
+	local reputation = t.reputation;
+	if reputation < 42000 then
+		local addRepInfo = _.Modules.FactionData.AddReputationTooltipInfo;
+		local repPerTurnIn = 50;
+		if reputation < 1500 then
+			addRepInfo(tooltipInfo, reputation, "Complete Ravasaur Provisions (to 1500)", repPerTurnIn, 1500);
+		else
+			addRepInfo(tooltipInfo, reputation, "Complete Silithid Intrusion", repPerTurnIn, 42000);
+			addRepInfo(tooltipInfo, reputation, "Complete Ravasaur Provisions", repPerTurnIn, 42000);
+		end
+	end
+end]];
+
 maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 	lore = "Un'Goro Crater is a lush jungle in southern Kalimdor, isolated from the source as it shares borders with the deserts of Feralas and Silithus. Although its borders make Un'Goro Crater a rather isolated area, many challenges await players here as they explore the wide range of exotic fauna, from aggressive plant mobs to the mighty devilsaurs.\n\nMarshal's Refuge, the main questing hub in Un'Goro, is also a cradle of references to TV Show Land of the Lost: The last names of the main characters were Marshal, Williden Marshal and Hol'anyee Marshal are clear references to main characters Will and Holly Marshal, and Un'Goro's plot revolves around massive pylons scattered across the zone, also a central part of the plot in Land of the Lost.",
 	icon = 236850,
@@ -17,6 +31,13 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 			exploration(539),	-- Terror Run
 			exploration(1942),	-- The Marshlands
 			exploration(540),	-- The Slithering Scar
+		}),
+		n(FACTIONS, {
+			faction(FACTION_RAVASAUR_TRAINERS, {	-- Ravasaur Trainers
+				OnTooltip = OnTooltipForRavasaurTrainers,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = HORDE_ONLY,
+			}),
 		}),
 		n(FLIGHT_PATHS, {
 			fp(79, {	-- Marshal's Refuge, Un'Goro Crater
@@ -480,8 +501,10 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 			q(94399, {	-- Ravasaur Provisions
 				qg = 11701,	-- Mor'vek <Ravasaur Trainers>
 				coord = { 71.4, 73.8, MAP.UNGORO_CRATER },
+				maxReputation = { FACTION_RAVASAUR_TRAINERS, EXALTED },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
+				repeatable = true,
 				lvl = 58,
 				groups = {
 					objective(1, {	-- 0/5 Diemetradon Meat
@@ -549,6 +572,24 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 					i(11915),	-- Shizzle's Drizzle Blocker
 					i(11916),	-- Shizzle's Muzzle
 					i(11917),	-- Shizzle's Nozzle Wiper
+				},
+			}),
+			q(94400, {	-- Silithid Intrusion
+				qg = 11701,	-- Mor'vek <Ravasaur Trainers>
+				coord = { 71.4, 73.8, MAP.UNGORO_CRATER },
+				minReputation = { FACTION_RAVASAUR_TRAINERS, NEUTRAL + 1500 },
+				maxReputation = { FACTION_RAVASAUR_TRAINERS, EXALTED },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = HORDE_ONLY,
+				repeatable = true,
+				lvl = 58,
+				groups = {
+					objective(1, {	-- 0/5 Gorishi Wasp slain
+						provider = { "n", 6551 },	-- Gorishi Wasp
+					}),
+					objective(2, {	-- 0/5 Gorishi Tunneler slain
+						provider = { "n", 6555 },	-- Gorishi Tunneler
+					}),
 				},
 			}),
 			q(4289, {	-- The Apes of Un'Goro
@@ -881,6 +922,15 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 					2535,	-- War Staff
 					2529,	-- Zweihander
 				}},
+			}),
+			n(11701, {	-- Mor'vek <Ravasaur Trainers>
+				minReputation = { FACTION_RAVASAUR_TRAINERS, EXALTED },
+				coord = { 71.4, 73.8, MAP.UNGORO_CRATER },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = HORDE_ONLY,
+				groups = {
+					i(46102),	-- Venomhide Ravasaur (MOUNT!)
+				},
 			}),
 			n(12959, {	-- Nergal <General Goods Vendor>
 				coord = { 43.2, 7.8, MAP.UNGORO_CRATER },

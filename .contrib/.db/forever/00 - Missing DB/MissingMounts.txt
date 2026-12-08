@@ -30,7 +30,6 @@ mount(26055),	-- Summon Yellow Qiraji Battle Tank
 mount(26056),	-- Summon Green Qiraji Battle Tank
 mount(26655),	-- Summon Black Qiraji Battle Tank
 mount(30174),	-- Riding Turtle
-mount(64659),	-- Venomhide Ravasaur
 mount(436329),	-- Golden Sabercat
 mount(1277329),	-- Green Skeletal Horse
 mount(1277330),	-- Dark Skeletal Horse

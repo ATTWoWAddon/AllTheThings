@@ -4728,7 +4728,6 @@ i(24283),	-- An Antique Gun
 i(24358),	-- QATest +1000 Spell Dmg Ring
 i(33154),	-- Sinister Squashling
 i(44803),	-- Spring Circlet
-i(46102),	-- Whistle of the Venomhide Ravasaur
 i(46362),	-- Venomhide Hatchling
 i(49311),	-- Monster - Staff, Jeweled D01 Blue (Med Blue Glow)
 i(49715),	-- Forever-Lovely Rose

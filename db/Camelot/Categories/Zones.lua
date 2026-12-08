@@ -9735,6 +9735,8 @@ exp(1942,{
 crit(1457,{achID=854,id=1})}),
 exp(540,{
 crit(1456,{achID=854,id=1})})}),
+h(-31,{
+faction(630,{awp=16001,OnTooltip=function(t,tooltipInfo)local reputation=t.reputation if reputation<42000 then	local addRepInfo=_.Modules.FactionData.AddReputationTooltipInfo local repPerTurnIn=50 if reputation<1500 then	addRepInfo(tooltipInfo,reputation,"Complete Ravasaur Provisions (to 1500)",repPerTurnIn,1500)else	addRepInfo(tooltipInfo,reputation,"Complete Silithid Intrusion",repPerTurnIn,42000)addRepInfo(tooltipInfo,reputation,"Complete Ravasaur Provisions",repPerTurnIn,42000)end	end	end,r=1})}),
 h(-32,{
 fp(79,{coords={
 [1449]={{45.2,5.8}}},crs={10583}})}),
@@ -9861,7 +9863,7 @@ q(4141,{coords={
 [1449]={{42.9,9.6}}},lvl=47,qgs={9119},r=2,g={
 qo(1,{crs={6509,6510,6511,6512},providers={{"i",11316}}})}}),
 q(94399,{awp=16001,coords={
-[1449]={{71.4,73.8}}},lvl=58,qgs={11701},r=1,g={
+[1449]={{71.4,73.8}}},lvl=58,maxReputation={630,42000},qgs={11701},r=1,repeatable=1,g={
 qo(1,{crs={9162,9163,9164},providers={{"i",264360}}}),
 qo(2,{crs={9165,9166,9167},providers={{"i",264361}}})}}),
 q(3882,{coords={
@@ -9876,6 +9878,10 @@ qo(2,{crs={9165,9166,9167},providers={{"i",11831}}}),
 s(160398,11915,{b=1,f=8}),
 s(160399,11916,{b=1,f=5,loc=41}),
 s(160400,11917,{b=1,f=4,loc=43})}}),
+q(94400,{awp=16001,coords={
+[1449]={{71.4,73.8}}},lvl=58,maxReputation={630,42000},minReputation={630,1500},qgs={11701},r=1,repeatable=1,g={
+qo(1,{providers={{"n",6551}}}),
+qo(2,{providers={{"n",6555}}})}}),
 q(4289,{coords={
 [1449]={{71.6,76}}},lvl=47,qgs={9619},g={
 qo(1,{crs={6514},providers={{"i",11478}}}),
@@ -9962,6 +9968,9 @@ i(11188,{providers={{"o",164661},{"o",164781}}})}),
 h(-58,{
 n(3000,{coords={
 [1449]={{44,7.2}}},sym={{"select","itemID",2527,2520,2523,2522,2528,2521,2530,2531,2526,2532,2534,2524,2525,2533,2535,2529}}}),
+n(11701,{awp=16001,coords={
+[1449]={{71.4,73.8}}},minReputation={630,42000},r=1,g={
+mnt(64659,{b=1,itemID=46102,lvl=60})}}),
 n(12959,{coords={
 [1449]={{43.2,7.8}}},sym={{"select","symselector",18,22},{"pop"},{"select","itemID",11284,4498,3137,15326,4497,2519,11285,3107,3030,2515,3135,4470,3033,11291,15327}},g={
 r(19084,{isLimited=1,itemID=15758,learnedAt=265,requireSkill=10660,skillID=2945})}})}),
