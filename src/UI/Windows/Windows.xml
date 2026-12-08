@@ -33,6 +33,7 @@
 	<Script file="Heirlooms.lua"/>
 	<Script file="Illusions.lua"/>
 	<Script file="Import.lua"/>
+	<Script file="Instances.lua"/>
 	<Script file="Item Filter.lua"/>
 	<Script file="List.lua"/>
 	<Script file="Local List.lua"/>

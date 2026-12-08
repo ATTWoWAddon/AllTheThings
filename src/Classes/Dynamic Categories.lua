@@ -475,6 +475,14 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 		return t.dynamicWindow.data or app.EmptyTable;
 	end,
 	IgnoreBuildRequests = app.ReturnTrue,
+	-- A window which keeps its list in an order of its own (All Instances: by how complete they are) has the copies
+	-- an expanded category lists kept in that order too. That window only sorts its own list while it is shown
+	SortType = function(t)
+		if IsUnloaded(t) then return; end
+		local data = t.dynamicWindowData;
+		return rawget(data, "PersistSortType") and rawget(data, "SortType") or nil;
+	end,
+	PersistSortType = app.ReturnTrue,
 	-- Until a lazy one is clicked, say that clicking it is what fills it
 	title = function(t)
 		if IsUnloaded(t) then

@@ -540,6 +540,10 @@ do
 				icon = app.asset("Category_Illusions")
 			})),
 
+			-- Instances
+			-- (every dungeon and raid in one list, by how complete it is. There was no header for these)
+			WindowCategory("Instances", { name = rawget(L, "ALL_INSTANCES") or "All Instances", icon = app.asset("Category_D&R") }, true, true),
+
 			-- Mounts
 			WindowCategory("Mounts", app.CreateDynamicHeader("mountID", {
 				name = MOUNTS,
