@@ -11,6 +11,7 @@
 	<Script file="Quests/Quests.lua"/>
 	<Script file="Quests/Breadcrumbs.lua"/>
 	<Script file="Quests/Dailies.lua"/>
+	<Script file="Quests/Tracker.lua"/>
 	<Script file="Achievements.lua"/>
 	<Script file="Account Management.lua"/>
 	<Script file="Added With Patch.lua"/>
