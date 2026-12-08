@@ -1,7 +1,9 @@
 -- App locals
 local _,app = ...;
 
-local pairs, PlayerHasToy = pairs, PlayerHasToy;
+local pairs = pairs;
+-- (clients without a Toy Box may not have PlayerHasToy)
+local PlayerHasToy = PlayerHasToy or app.ReturnFalse;
 local GetItemCount = app.WOWAPI.GetItemCount;
 
 -- Helper Functions
@@ -56,12 +58,18 @@ app.AddEventRegistration("TOYS_UPDATED", function(itemID, new)
 	end
 end)
 app.AddEventHandler("OnRefreshCollections", function()
-	local account, char, none = {}, {}, {}
+	local account, notAccount, char, none = {}, {}, {}, {}
 	for id,_ in pairs(app.GetFieldContainer("toyID")) do
+		-- The account cache only ever comes from PlayerHasToy, so clear it whenever the game says the toy isn't owned.
+		-- This also covers toys taken away from collections, which the Toy Box may stop returning info for
+		-- (e.g. the Pouch of Violet Dust after the Forever Launch Celebration), so they'd never reach 'none' below.
+		if PlayerHasToy(id) then
+			account[id] = true
+		else
+			notAccount[id] = true
+		end
 		if IsToyBNETCollectible[id] then
-			if PlayerHasToy(id) then
-				account[id] = true
-			else
+			if not account[id] then
 				none[id] = true
 			end
 		elseif GetItemCount(id, true) > 0 then
@@ -71,7 +79,7 @@ app.AddEventHandler("OnRefreshCollections", function()
 
 	-- Account Cache
 	app.SetBatchAccountCached(CACHE, account, 1)
-	app.SetBatchAccountCached(CACHE, none)
+	app.SetBatchAccountCached(CACHE, notAccount)
 	app.SetBatchCached(CACHE, char, 1)
 	app.SetBatchCached(CACHE, none)
 end)
