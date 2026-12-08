@@ -16,6 +16,7 @@ instanceroot(760, {	-- Onyxia's Lair
 	lvl = 60,
 	groups = {
 		n(QUESTS, {
+			--[[ Requires An Introduction (7633) from Molten Core
 			q(7635, {	-- A Proper String
 				--sourceQuest = 7633,	-- An Introduction (requires Molten Core)
 				qg = 14525,	-- Stoma the Ancient
@@ -39,6 +40,7 @@ instanceroot(760, {	-- Onyxia's Lair
 					i(18714),	-- Ancient Sinew Wrapped Lamina
 				},
 			}),
+			--]]
 			q(7496, {	-- Celebrating Good Times
 				sourceQuest = 7495,	-- Victory for the Alliance
 				qg = 1748,	-- Highlord Bolvar Fordragon
@@ -73,6 +75,7 @@ instanceroot(760, {	-- Onyxia's Lair
 					i(18513),	-- A Dull and Flat Elven Blade
 				},
 			}),
+			--[[ Requires An Introduction (7633) from Molten Core
 			q(7636, {	-- Stave of the Ancients
 				description = "You must defeat the 4 demons listed below by yourself with no pet in order to complete this quest.",
 				--sourceQuest = 7633,	-- An Introduction (requires Molten Core)
@@ -138,6 +141,7 @@ instanceroot(760, {	-- Onyxia's Lair
 					}),
 				},
 			}),
+			--]]
 			q(7508, {	-- The Forging of Quel'Serrar
 				sourceQuest = 7507,	-- Nostro's Compendium
 				qg = 14368,	-- Lorekeeper Lydros
@@ -218,10 +222,12 @@ instanceroot(760, {	-- Onyxia's Lair
 			i(18422, {	-- Head of Onyxia (H)
 				races = HORDE_ONLY,
 			}),
+			--[[ Requires An Introduction (7633) from Molten Core
 			i(18705, {	-- Mature Black Dragon Sinew
 				classes = { HUNTER },
 				lvl = 60,
 			}),
+			--]]
 			i(17966),	-- Onyxia Hide Backpack (Bag)
 			--[[ Unclear what the lootable will be
 			i(17068),	-- Deathbringer

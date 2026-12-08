@@ -1198,6 +1198,7 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					7457,	-- Rogue Ice Thistle
 				},
 			}),
+			--[[ Used by Ancient Sinew Wrapped Lamina (7634), which requires Molten Core
 			i(18704, {	-- Mature Blue Dragon Sinew
 				crs = {
 					7435,	-- Cobalt Wyrmkin
@@ -1208,6 +1209,7 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					10664,	-- Scryer
 				},
 			}),
+			--]]
 			i(252890, {	-- Pattern: Blue Suede Hat (RECIPE!)
 				cr = 7440,	-- Winterfall Den Watcher
 				timeline = { TIMELINE.ADDED_1_60_1 },

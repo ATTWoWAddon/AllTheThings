@@ -10301,7 +10301,6 @@ r(20029,{crs={7524},itemID=16223,learnedAt=285,requireSkill=333,skillID=2940}),
 i(12436,{crs={7428,7429},providers={{"i",12384}}}),
 i(12430,{crs={7430,7431,7432,7433,7434},providers={{"i",12384}}}),
 i(12435,{crs={7457,7458,7459,7460},providers={{"i",12384}}}),
-i(18704,{crs={7435,7436,7437,10196,10663,10664},lvl=60}),
 r(1255017,{awp=16001,crs={7440},itemID=252890,learnedAt=280,requireSkill=165,skillID=2945}),
 r(1257486,{awp=16001,crs={7523},itemID=254122,learnedAt=250,requireSkill=197,skillID=2948}),
 r(19087,{coords={
