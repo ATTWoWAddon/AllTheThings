@@ -32,9 +32,9 @@ local GetItemInfoInstant = app.WOWAPI.GetItemInfoInstant;
 
 -- Transmog is supported!
 -- Global locals
----@type function,function,function,function,function
-local ipairs, select, pairs, rawget,rawset
-	= ipairs, select, pairs, rawget,rawset
+---@type function,function,function,function,function,function
+local ipairs, select, pairs, rawget,rawset,wipe
+	= ipairs, select, pairs, rawget,rawset,wipe
 ---@type function,function
 local C_Item_IsDressableItemByID, GetSlotForInventoryType
 ---@diagnostic disable-next-line: deprecated
@@ -784,24 +784,31 @@ local function DetermineMaxATTSourceID()
 	app.MaxSourceID = maxSourceID;
 	-- app.PrintDebug("MaxSourceID",maxSourceID)
 end
-local function CollectUniqueAppearances()
-	-- Additionally, for Unique Mode we can grant collection of Appearances which match the Visual of explicitly known SourceIDs if other criteria (Race/Faction/Class) match as well using ATT info
+-- The two below go through every SourceID there is (a few hundred thousand), which the game stopped as a script which
+-- ran too long (e.g. zoning into a Timewalking dungeon). Each is spread over as many frames as that takes instead,
+-- see app.CreateSlicedHandler. Meanwhile AccountSources holds what has been gone through so far.
+local CurrentCharacterOnly
+-- For Unique Mode: grants collection of Appearances which match the Visual of explicitly known SourceIDs if other
+-- criteria (Race/Faction/Class) match as well using ATT info
+local CollectUniqueAppearances = app.CreateSlicedHandler(function()
+	if app.Settings:Get("Completionist") then return; end
 	-- app.PrintDebug("Unique Refresh",app.MaxSourceID)
 	wipe(AccountUniqueSources);
-	local currentCharacterOnly = app.Settings:Get("MainOnly");
-	local ItemSourceFilter = app.ItemSourceFilter;
+	CurrentCharacterOnly = app.Settings:Get("MainOnly");
 	-- Simply determine the max known SourceID from ATT cached sources
 	if not app.MaxSourceID then DetermineMaxATTSourceID() end
 	CurrentCharacterFilterIDSet = app.Presets[app.Class]
-	for sourceID=1,app.MaxSourceID do
-		-- for each known source
-		if AccountSources[sourceID] == 1 then
-			-- collect shared visual sources
-			MarkUniqueCollectedSourcesBySource(sourceID, currentCharacterOnly)
-		end
+	return app.MaxSourceID;
+end, function(sourceID)
+	-- for each known source
+	if AccountSources[sourceID] == 1 then
+		-- collect shared visual sources
+		MarkUniqueCollectedSourcesBySource(sourceID, CurrentCharacterOnly)
 	end
+end, function()
 	local brokenUniqueSources = ATTAccountWideData.BrokenUniqueSources;
 	if brokenUniqueSources then
+		local ItemSourceFilter = app.ItemSourceFilter;
 		for sourceID,_ in pairs(brokenUniqueSources) do
 			-- special reverse-check-logic for unknown SourceID's whose VisualID does not return
 			-- the SourceID from C_TransmogCollection_GetAllAppearanceSources(VisualID)
@@ -816,23 +823,25 @@ local function CollectUniqueAppearances()
 		end
 	end
 	-- app.PrintDebug("Unique Refresh done")
-end
-local function RefreshAppearanceSources()
+end);
+-- Every SourceID which is known explicitly
+-- (C_TransmogCollection.PlayerKnowsSource is slower and provides less known sources...)
+local RefreshAppearanceSources = app.CreateSlicedHandler(function()
+	if not (app.MODE_DEBUG or app.Settings:Get("Thing:Transmog")) then return; end
 	-- app.PrintDebug("RefreshAppearanceSources")
 	wipe(AccountSources);
-	-- C_TransmogCollection.PlayerKnowsSource is slower and provides less known sources...
 	-- Simply determine the max known SourceID from ATT cached sources
 	if not app.MaxSourceID then DetermineMaxATTSourceID() end
-	-- Then evaluate all SourceIDs under the maximum which are known explicitly
-	-- app.PrintDebug("Completionist Refresh")
-	for sourceID=1,app.MaxSourceID do
-		-- don't need to check for existing value... everything is cleared beforehand
-		if C_TransmogCollection_PlayerHasTransmogItemModifiedAppearance(sourceID) then
-			AccountSources[sourceID] = 1;
-		end
+	return app.MaxSourceID;
+end, function(sourceID)
+	-- don't need to check for existing value... everything is cleared beforehand
+	if C_TransmogCollection_PlayerHasTransmogItemModifiedAppearance(sourceID) then
+		AccountSources[sourceID] = 1;
 	end
+end, function()
 	-- app.PrintDebugPrior("Completionist Refresh done")
-end
+	app.HandleEvent("OnSourcesCollected")
+end);
 -- These events are technically 'refresh' of collections, but they also cause different results on
 -- 'new settings' since they literally change the cached collection state of SourceIDs based on current
 -- settings... maybe in future we can revise how these work so that changing settings doesn't require
@@ -840,17 +849,8 @@ end
 -- for instance, Data.Sources would only change in refresh, with nil or 1 being stored
 -- and a separate storage for Unique-collected Sources, then adjusting Transmog class logic to allow referencing
 -- the Unique table when in Unique mode? maybe once events are all good it won't really matter
-app.AddEventHandler("OnRecalculate", function()
-	if app.MODE_DEBUG or app.Settings:Get("Thing:Transmog") then
-		RefreshAppearanceSources();
-		app.HandleEvent("OnSourcesCollected")
-	end
-end)
-app.AddEventHandler("OnSourcesCollected", function()
-	if not app.Settings:Get("Completionist") then
-		CollectUniqueAppearances();
-	end
-end)
+app.AddEventHandler("OnRecalculate", RefreshAppearanceSources)
+app.AddEventHandler("OnSourcesCollected", CollectUniqueAppearances)
 
 -- Adds necessary SourceID information for Item data into the Harvest variable
 app.SaveHarvestSource = function(data)
