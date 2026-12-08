@@ -363,6 +363,16 @@ local KEY, CACHE, CLASSNAME = "explorationID", "Exploration", "Exploration"
 -- Parser nests under the exploration (g). That gives a second way to see the area as explored when the map exploration
 -- API never reports it (e.g. Undercity). This is only a display check; nothing is saved to the Exploration cache.
 if (app.GameBuildVersion >= 30000 or app.IsForever) and GetAchievementCriteriaInfoByID then
+	local GetAchievementInfo, FlagsUtil_IsSet, FLAG_AccountWide = GetAchievementInfo, FlagsUtil and FlagsUtil.IsSet, ACHIEVEMENT_FLAGS_ACCOUNT
+	-- Whether the criteria progress of this achievement belongs to the current character: not an account-wide
+	-- achievement, and not completed by another character
+	local function IsCharacterAchievementProgress(achievementID)
+		if not achievementID then return end
+		local exists, _, _, completed, _, _, _, _, flags, _, _, _, me = GetAchievementInfo(achievementID)
+		if not exists then return end
+		if FlagsUtil_IsSet and FLAG_AccountWide and FlagsUtil_IsSet(tonumber(flags) or 0, FLAG_AccountWide) then return end
+		return not completed or me
+	end
 	local function collected_ViaAchievementCriteria(t)
 		local collected = app.TypicalCharacterCollected(CACHE, t[KEY])
 		if collected then return collected end
@@ -377,11 +387,26 @@ if (app.GameBuildVersion >= 30000 or app.IsForever) and GetAchievementCriteriaIn
 			end
 		end
 	end
+	-- Per-character tracking only trusts the criteria when the achievement progress is this character's own
+	local function collected_ViaCharacterAchievementCriteria(t)
+		local collected = app.TypicalCharacterCollected(CACHE, t[KEY])
+		if collected then return collected end
+
+		local g = t.g
+		if not g then return end
+		for i=1,#g do
+			local o = g[i]
+			local criteriaID = o.criteriaID
+			if criteriaID then
+				return o.saved and IsCharacterAchievementProgress(o.achievementID) and 1 or nil
+			end
+		end
+	end
 	local function SwapCollectedForExploration()
 		if app.Settings.AccountWide.Exploration then
 			app.SwapClassDefinitionMethod(CLASSNAME, "collected", collected_ViaAchievementCriteria)
 		else
-			app.SwapClassDefinitionMethod(CLASSNAME, "collected")
+			app.SwapClassDefinitionMethod(CLASSNAME, "collected", collected_ViaCharacterAchievementCriteria)
 		end
 	end
 	app.AddEventHandler("OnSettingsNeedsRefresh", SwapCollectedForExploration)
