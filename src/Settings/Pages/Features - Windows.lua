@@ -436,8 +436,9 @@ child.OnRefresh = function(self)
 	if self:IsVisible() then RefreshWindowManager(); end
 end
 child:HookScript("OnShow", RefreshWindowManager);
--- A Dynamic Category which is activated in the Main list itself (by clicking it) shows here right away
-app.AddEventHandler("OnDynamicCategoryActivated", function(suffix)
+-- A Dynamic Category which is activated or deactivated in the Main list itself (a click, Activate All, Deactivate All)
+-- shows here right away. 'OnDynamicCategoryActivated' (suffix, enabled): 'enabled' is whether it is activated now
+app.AddEventHandler("OnDynamicCategoryActivated", function(suffix, enabled)
 	LoadedDynamicState[suffix] = app.IsDynamicCategoryEnabled(suffix);
 	UpdateReloadBar();
 	if child:IsVisible() then RefreshWindowManager(); end

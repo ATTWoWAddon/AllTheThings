@@ -257,7 +257,7 @@ local onClickForDynamicCategory = function(row, button)
 				-- Ctrl + Shift + Right Click: turns it off again, as its checkbox in Settings > Features > Windows does
 				app.SetDynamicCategoryEnabled(o.suffix, false);
 				app.ApplyDynamicCategoryState(o.suffix);
-				app.HandleEvent("OnDynamicCategoryActivated", o.suffix);
+				app.HandleEvent("OnDynamicCategoryActivated", o.suffix, false);
 				return true;
 			end
 			-- Ctrl + Right Click: lists it Flat or Categorized, where its window has that option
@@ -281,7 +281,7 @@ local onClickForDynamicCategory = function(row, button)
 	if activated then
 		ActivateDynamicCategory(o);
 		-- (the Windows page of the Settings shows whether it is)
-		app.HandleEvent("OnDynamicCategoryActivated", o.suffix);
+		app.HandleEvent("OnDynamicCategoryActivated", o.suffix, true);
 	end
 	local window = o.dynamicWindow;
 	if window then

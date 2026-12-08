@@ -314,7 +314,7 @@ local function ActivateWindowCategory(suffix, row)
 		app.SetDynamicCategoryEnabled(suffix, true)
 		app.ApplyDynamicCategoryState(suffix)
 		-- (the Windows page of the Settings shows whether it is)
-		app.HandleEvent("OnDynamicCategoryActivated", suffix)
+		app.HandleEvent("OnDynamicCategoryActivated", suffix, true)
 	end
 	-- (the list only draws its rows anew for this, which doesn't ask the row whether it still has something to do)
 	OnUpdateActivateAll(row)
@@ -366,7 +366,7 @@ local function OnClickDeactivateAll(row, button)
 			suffix = suffixes[i]
 			app.SetDynamicCategoryEnabled(suffix, false)
 			app.ApplyDynamicCategoryState(suffix)
-			app.HandleEvent("OnDynamicCategoryActivated", suffix)
+			app.HandleEvent("OnDynamicCategoryActivated", suffix, false)
 		end
 	end
 	return true
