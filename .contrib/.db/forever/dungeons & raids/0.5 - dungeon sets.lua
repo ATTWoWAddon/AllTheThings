@@ -539,6 +539,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 		q(97413, {	-- Anthion's Parting Words [H]
 			qg = 230317,	-- Mokvar
 			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
+			sourceQuest = 9015,	-- The Challenge
 			coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = {
@@ -609,6 +610,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 		}),
 		q(97412, {	-- Just Compensation [H]
+			sourceQuest = 8978,	-- Return to Mokvar
 			qg = 230317,	-- Mokvar
 			coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			timeline = { TIMELINE.ADDED_1_60_1 },
@@ -674,6 +676,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 		}),
 		q(97414, {	-- Saving the Best for Last [H]
+			sourceQuest = 8998,	-- Back to the Beginning [HORDE]
 			qg = 230317,	-- Mokvar
 			coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1031,6 +1034,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 		q(97449, {	-- Anthion's Parting Words [A]
 			qg = 230319,	-- Deliana
 			qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
+			sourceQuest = 9015,	-- The Challenge
 			coord = { 42.4, 52.2, MAP.IRONFORGE },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = {
@@ -1109,6 +1113,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 		}),
 		q(97448, {	-- Just Compensation [A]
+			sourceQuest = 8977,	-- Return to Deliana
 			qg = 230319,	-- Deliana
 			coord = { 42.4, 52.2, MAP.IRONFORGE },
 			timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1173,6 +1178,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 		}),
 		q(97450, {	-- Saving the Best for Last [A]
+			sourceQuest = 8997,	-- Back to the Beginning [ALLIANCE]
 			qg = 230319,	-- Deliana
 			coord = { 42.4, 52.2, MAP.IRONFORGE },
 			timeline = { TIMELINE.ADDED_1_60_1 },
