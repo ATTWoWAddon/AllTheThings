@@ -1457,8 +1457,8 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6222,"Cammino della Storia: Titani",,0,136,0,0,0
 6223,"Speranza nei luoghi più oscuri",,0,24,0,0,0
 6224,"Vile in arrivo",,0,8,0,0,0
-6225,"Negoziati profondi",,0,72,0,0,0
-6226,"Vuoto totale",,0,72,0,0,0
+6225,"Negoziati profondi",,0,72,0,157182,0
+6226,"Vuoto totale",,0,72,0,157182,0
 6227,"Gli onevoli Med'jai","Questa serie di missioni include la breve vicenda locale che ruota attorno ai guardiani sepolti del Tempio di Ula'tek.",0,72,0,0,0
 6228,"Isola Serpeggiante - Missioni mondiali/Ripetibili",,0,0,0,0,0
 6230,"Fantasmi del passato",,0,8,0,0,0
@@ -1468,16 +1468,16 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6235,"Ricordi centrali","Dopo il sacrificio dell'ultimo Thraegar, Brinthe vuole saperne di più sulla loro storia.",0,72,0,153122,0
 6236,"12.0.5 Siti - Sistemi",,0,8,0,0,0
 6237,"Ordine del Martire",,0,8,0,0,0
-6238,"Guerra di pietra","Gli Elementali della Terra soffrono per via della discordanza.",0,72,0,0,0
+6238,"Guerra di pietra","Gli Elementali della Terra soffrono per via della discordanza.",0,72,0,157182,0
 6239,"Corsa dei Macigni","Porta i macigni a Miliaris. Fallo felice.",0,64,0,0,0
 6245,"Per i fedeli","Epilogue for 12.1.5",0,8,0,0,0
 6262,"12.1-  Housing - Local Local Story 01 - (POC)",,0,0,0,0,0
-6263,"Aspettative esplosive","Aiuta un maestro d'armi a infondere una lama di Azerite pura.",0,72,0,0,0
+6263,"Aspettative esplosive","Aiuta un maestro d'armi a infondere una lama di Azerite pura.",0,72,0,157182,0
 6264,"Qualcosa di brutto dentro",,0,72,0,0,0
-6265,"L'ordine naturale",,0,72,0,0,0
-6266,"Fratello da un'altra madre",,0,72,0,0,0
-6267,"La Fiamma che ci fa andare avanti","Un Paladino morto ha un'ultima richiesta.",0,72,0,0,0
-6268,"La Ferita Terrestre",,0,72,0,0,0
+6265,"L'ordine naturale",,0,72,0,157182,0
+6266,"Fratello da un'altra madre",,0,72,0,157182,0
+6267,"La Fiamma che ci fa andare avanti","Un Paladino morto ha un'ultima richiesta.",0,72,0,157182,0
+6268,"La Ferita Terrestre",,0,72,0,157182,0
 6269,Porty,"Missioni di tracciamento dei tesori di Porty.",0,0,0,0,0
 6270,"Assalti del Vuoto","Diverse forze del Vuoto stanno lottando per il predominio e intensificano gli attacchi contro i Boschi di Cantoeterno e Zul'aman.",0,8,0,0,0
 6271,"Ciurma di Tokka",,0,72,0,0,0

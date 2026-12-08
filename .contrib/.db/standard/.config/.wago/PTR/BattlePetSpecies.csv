@@ -2734,7 +2734,7 @@ PREFERRED HERO: BIG.","|cFFFFD200Promotion|r |n",4617,229890,463242,5869666,9,16
 RELAXATION LEVEL: MAXIMUM.
 INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,5869665,9,16450,7,254,7,0
 "These small krolusks seem to prefer the sandy shoals and high humidity of the isles' many beaches.","|cFFFFD200Pet Battle: |rSiren Isle",4628,230394,0,1573605,7,26,4,6,7,0
-"A master of distractions, Brrrgl can steal your heart with a dance, a fish or some friends.","|cFFFFD200Promotion|r |n",4629,198987,464798,4693217,0,16402,7,6,7,0
+"A master of distractions, Brrrgl can steal your heart with a dance, a fish or some friends.","|cFFFFD200Promotion|r |n",4629,198987,464798,4693217,0,16466,7,6,7,0
 "Gill'el stepped down from leading Frostfin clan to commune with the elements. His return has sparked excitement in all.",|cFFFFD200Promotion|r,4630,230834,464808,5834819,0,16466,7,939,940,0
 "Eagerly attends every cookout. He just wants to grill for gob's sake!","|cFFFFD200Achievement: |rFamily Battler of Undermine|n|cFFFFD200Category: |rBattle",4631,231469,471902,5928915,7,82,5,6,7,0
 "He's just a bit tuckered out. He's just a little guy.","|cFFFFD200Vendor: |rLab Assistant Laszly|n|cFFFFD200Zone: |rUndermine|n|cFFFFD200Cost: |r6500|Hcurrency:2815|h|TInterface\ICONS\SPELL_AZERITE_ESSENCE14.BLP:0|t|h",4632,231468,471904,5928912,7,2,2,6,7,0
@@ -3047,10 +3047,10 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "Infused with a raging spirit and a combination of pristine ritual ingredients.","|cFFFFD200Discovery: |rOfi's Offerings",5134,271163,1307902,7558868,5,138,0,6,7,0
 "Big Mon was all alone until he found an injured snakebiter. He nursed the snakebiter back to health and named him Lil' Mon. Big Mon may have been undead, but he wasn't heartless. He loved Lil' Mon and would do anything to protect his only friend.","|cFFFFD200Drop:|r Big Mon|n|cFFFFD200Zone:|r The Coiled Isle|n",5137,271772,1309175,2027894,7,210,0,6,7,0
 "Got into a spot of trouble digging through magical garbage in Silvermoon. Luckily, you were there to help him out!","|cFFFFD200Discovery:|r Silvermoon City|n",5164,273775,1313813,8284165,4,82,10,6,7,0
-"Oh faithful friend, here at my side, through darkened tales to track and guide.","|cFFFFD200Vendor: Talebound|r ",5168,273980,1314164,5279603,7,82,2,6,7,0
-"On wings of white with torch to bear; a feathered friend by spoken prayer.","|cFFFFD200Vendor: Talebound|r |n",5169,273981,1314175,5547301,2,2,2,6,7,0
-"In blackened woods, where foes do dare, even the dark needs friends to care.","|cFFFFD200Vendor: Talebound|r ",5170,274233,1315041,2030683,5,16386,2,6,7,0
-"From fog and salt, where waters flow, in blackened depths small shadows grow.","|cFFFFD200Vendor: Talebound|r",5171,274252,1315373,5788266,0,16386,2,6,7,0
+"Oh faithful friend, here at my side, through darkened tales to track and guide.","|cFFFFD200Vendor: Talebound|r ",5168,273980,1314164,5279603,7,16466,2,6,7,0
+"On wings of white with torch to bear; a feathered friend by spoken prayer.","|cFFFFD200Vendor: Talebound|r |n",5169,273981,1314175,5547301,2,16466,2,6,7,0
+"In blackened woods, where foes do dare, even the dark needs friends to care.","|cFFFFD200Vendor: Talebound|r ",5170,274233,1315041,2030683,5,16466,2,6,7,0
+"From fog and salt, where waters flow, in blackened depths small shadows grow.","|cFFFFD200Vendor: Talebound|r",5171,274252,1315373,5788266,0,16466,2,6,7,0
 "After being tragically orphaned following Screechmaw's defeat in the Gearhold, this young bat was lucky enough to be taken in by an adventurer like you. Critics might question the circumstances of this adoption, but it'd be best to just move past it.","|cFFFFD200Drop:|r Screechmaw|n|cFFFFD200Zone:|r The Gearhold",5175,274774,1316527,8186659,6,210,4,6,7,0
 "Azeritius's favorite activities include eating succulent minerals and traversing the deepest passages of the world.","|cFFFFD200Achievement: |rPrey: Agony Mode I|n|cFFFFD200Category: |rPrey",5177,275383,1318066,8152469,5,210,5,6,7,0
 "Astalor Bloodsworn's trusty familiar. Amiculus has seen, and taken part in, countless of Astalor's experiments.","|cFFFFD200Vendor: |rConstruct V'anore|n|cFFFFD200Zone: |rThe Mantle Vault|n|cFFFFD200Cost: |r800|Hcurrency:3392|h|TInterface\ICONS\INV_10_ElementalCombinedFoozles_Blood.BLP:0|t|h|n|n|cFFFFD200Vendor: |rConstruct V'anore|n|cFFFFD200Zone: |rSilvermoon City|n|cFFFFD200Cost: |r800|Hcurrency:3392|h|TInterface\ICONS\INV_10_ElementalCombinedFoozles_Blood.BLP:0|t|h",5180,275505,1318339,6351953,4,210,2,6,7,0
@@ -3072,6 +3072,7 @@ INTERNAL TEMPERATURE: LOW.","|cFFFFD200Promotion|r |n",4618,229901,463251,586966
 "This worm gets its distinct color from devouring rubies. Talk about expensive taste!","|cFFFFD200Vendor: |rSurveyor Drazein|n|cFFFFD200Zone: |rThe Mantle Vault|n|cFFFFD200Cost: |r1000|Hcurrency:3316|h|TInterface\ICONS\INV_112_RaidTrinkets_VoidPrism.BLP:0|t|h",5208,279083,1328746,8147685,6,146,2,6,7,0
 "He is a beryl of laughs.","|cFFFFD200Achievement:|r The Mantle Vault Safari",5209,279150,1328997,7938543,6,210,5,6,7,0
 "Diggy likes to dig.","|cFFFFD200Achievement:|r Treasures of the Mantle Vault",5210,279198,1329129,6129766,0,210,5,6,7,0
+[PH],"|cFFFFD200Promotion|r ",5216,280743,1334996,8125455,1,2,7,6,7,0
 "Pinky just hatched and is ready for adventure. But naptime may take precedence.",|cFFFFD200Promotion|r|n,5080,266912,1297823,7889090,1,16466,9,6,7,0
 "This creature is always watching you. It is a bit unsettling.",|cFFFFD200Promotion|r,5173,274350,1315275,8284180,5,16466,7,6,7,0
 ,"|cFFFFD200In-Game Shop|r|n",5067,265748,1295658,7864628,7,16466,9,6,7,0

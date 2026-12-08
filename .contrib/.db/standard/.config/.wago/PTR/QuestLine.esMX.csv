@@ -1495,8 +1495,8 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6222,"Cronoleyenda: Titanes",,0,136,0,0,0
 6223,"Esperanza en los lugares más oscuros",,0,24,0,0,0
 6224,"Se acerca algo vil",,0,8,0,0,0
-6225,"Negociación profunda",,0,72,0,0,0
-6226,"Nulidad y Vacío",,0,72,0,0,0
+6225,"Negociación profunda",,0,72,0,157182,0
+6226,"Nulidad y Vacío",,0,72,0,157182,0
 6227,"Los honorables med'jai","Esta serie de misiones transcurre en la pequeña zona local cerca de los guardianes sepultados del Templo de Ula'tek.",0,72,0,0,0
 6228,"La Isla Serpenteante - Misiones de mundo/repetibles",,0,0,0,0,0
 6230,"Fantasmas del pasado",,0,8,0,0,0
@@ -1506,16 +1506,16 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6235,"Recuerdos del núcleo","Luego del último sacrificio de los thraegar, Brinthe intenta comprender mejor su historia juntos.",0,72,0,153122,0
 6236,"12.0.5 - Sitios - Sistemas",,0,8,0,0,0
 6237,"Orden del mártir",,0,8,0,0,0
-6238,"Guerra pétrea","Los elementales de tierra sufren por la discordancia",0,72,0,0,0
+6238,"Guerra pétrea","Los elementales de tierra sufren por la discordancia",0,72,0,157182,0
 6239,"Carrera de rocas","Llévale rocas a Pedrangular y hazlo feliz.",0,64,0,0,0
 6245,"Palabras a los fieles","Epilogue for 12.1.5",0,8,0,0,0
 6262,"12.1-  Housing - Local Local Story 01 - (POC)",,0,0,0,0,0
-6263,"Expectativas explosivas","Ayuda a un maestro de armas a imbuir una espada con azerita pura.",0,72,0,0,0
+6263,"Expectativas explosivas","Ayuda a un maestro de armas a imbuir una espada con azerita pura.",0,72,0,157182,0
 6264,"Hay algo malo adentro",,0,72,0,0,0
-6265,"Una naturaleza organizada",,0,72,0,0,0
-6266,"Un hermano del alma",,0,72,0,0,0
-6267,"La llama que nos mantiene de pie","Un paladín muerto tiene un último deseo.",0,72,0,0,0
-6268,"La Terraherida",,0,72,0,0,0
+6265,"Una naturaleza organizada",,0,72,0,157182,0
+6266,"Un hermano del alma",,0,72,0,157182,0
+6267,"La llama que nos mantiene de pie","Un paladín muerto tiene un último deseo.",0,72,0,157182,0
+6268,"La Terraherida",,0,72,0,157182,0
 6269,Porty,"Misiones de seguimiento de tesoros de Porty",0,0,0,0,0
 6270,"Asaltos del Vacío","Varias fuerzas del Vacío se disputan la supremacía a medida que aumentan sus ataques contra Bosque Canción Eterna y Zul'Aman.",0,8,0,0,0
 6271,"La tripulación de Tokka",,0,72,0,0,0

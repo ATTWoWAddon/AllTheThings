@@ -1492,8 +1492,8 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6222,"Lorewalking: Titans",,0,136,0,0,0
 6223,"Hope in The Darkest Corners",,0,24,0,0,0
 6224,"Something Vile This Way Comes",,0,8,0,0,0
-6225,"Deep Negotiation",,0,72,0,0,0
-6226,"Null and Void",,0,72,0,0,0
+6225,"Deep Negotiation",,0,72,0,157182,0
+6226,"Null and Void",,0,72,0,157182,0
 6227,"The Honored Med'jai","This Questline contains the small local around the entombed guardians of the Temple of Ula'tek.",0,72,0,0,0
 6228,"The Coiled Isle - World Quests/Repeatables",,0,0,0,0,0
 6230,"Ghosts of the Past",,0,8,0,0,0
@@ -1503,16 +1503,16 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6235,"Core Memories","After the last Thraegar's sacrifice, Brinthe seeks to better understand their history together.",0,72,0,153122,0
 6236,"12.0.5 Sites - Systems",,0,8,0,0,0
 6237,"Order of the Martyr",,0,8,0,0,0
-6238,Stonewar,"Earth Elementals are suffering from discordance",0,72,0,0,0
+6238,Stonewar,"Earth Elementals are suffering from discordance",0,72,0,157182,0
 6239,"Boulder Dash","Carry boulders to Capstone. Make him happy.",0,64,0,0,0
 6245,"To the Faithful","Epilogue for 12.1.5",0,8,0,0,0
 6262,"12.1-  Housing - Local Local Story 01 - (POC)",,0,0,0,0,0
-6263,"Explosive Expectations","Help a weapon master imbue a blade with pure azerite.",0,72,0,0,0
+6263,"Explosive Expectations","Help a weapon master imbue a blade with pure azerite.",0,72,0,157182,0
 6264,"Somethin' Bad Inside",,0,72,0,0,0
-6265,"An Orderly Nature",,0,72,0,0,0
-6266,"A Brother from Another Mother",,0,72,0,0,0
-6267,"The Flame Which Keeps Us Going","A dead paladin has a final request.",0,72,0,0,0
-6268,"The Earthwound",,0,72,0,0,0
+6265,"An Orderly Nature",,0,72,0,157182,0
+6266,"A Brother from Another Mother",,0,72,0,157182,0
+6267,"The Flame Which Keeps Us Going","A dead paladin has a final request.",0,72,0,157182,0
+6268,"The Earthwound",,0,72,0,157182,0
 6269,Porty,"Porty Treasures Tracking Quests",0,0,0,0,0
 6270,"Void Assaults","Various void forces are vying for prominence as they increase their attacks on Eversong Woods and Zul'Aman.",0,8,0,0,0
 6271,"Tokka's Crew",,0,72,0,0,0

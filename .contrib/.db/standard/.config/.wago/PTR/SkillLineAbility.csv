@@ -1,4 +1,4 @@
-AbilityVerb_lang,AbilityAllVerb_lang,ID,SkillLine,Spell,MinSkillLineRank,ClassMask,SupercedesSpell,AcquireMethod,TrivialSkillLineRankHigh,TrivialSkillLineRankLow,Flags,NumSkillUps,UniqueBit,TradeSkillCategoryID,SkillupSkillLineID,Field_5_5_4_67090_014_0,Field_5_5_4_67090_014_1,RaceMasks_0,RaceMasks_1
+AbilityVerb_lang,AbilityAllVerb_lang,ID,SkillLine,Spell,MinSkillLineRank,ClassMask,SupercedesSpell,AcquireMethod,TrivialSkillLineRankHigh,TrivialSkillLineRankLow,Flags,NumSkillUps,UniqueBit,TradeSkillCategoryID,SkillupSkillLineID,CharacterPoints_0,CharacterPoints_1,RaceMasks_0,RaceMasks_1
 ,,246,45,264,1,16397,0,2,0,0,0,1,0,0,0,0,0,0,0
 ,,248,44,196,1,23151,0,2,0,0,0,1,0,0,0,0,0,0,0
 ,,251,46,266,1,16397,0,2,0,0,0,1,0,0,0,0,0,0,0
@@ -18219,6 +18219,7 @@ Cook,,58519,185,1296450,1,0,0,1,35,15,0,1,0,2666,2908,0,0,0,0
 ,,60324,2929,1249385,1,16384,0,0,0,0,0,0,0,0,0,0,0,0,0
 ,,60325,2929,1328989,1,16384,0,0,0,0,0,0,0,0,0,0,0,0,0
 ,,60399,2929,1286337,1,16384,0,4,0,0,0,0,0,0,0,0,0,0,0
+,,60405,778,1334996,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 ,,58397,777,1293028,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 ,,56799,777,1266982,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 ,,58618,778,1297823,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0

@@ -1498,8 +1498,8 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6222,"Trilha das Lendas: Titãs",,0,136,0,0,0
 6223,"Esperança nos cantos mais escuros",,0,24,0,0,0
 6224,"Algo vil vem chegando",,0,8,0,0,0
-6225,"Negociação profunda",,0,72,0,0,0
-6226,"Nulidade e Caos",,0,72,0,0,0
+6225,"Negociação profunda",,0,72,0,157182,0
+6226,"Nulidade e Caos",,0,72,0,157182,0
 6227,"Os honrados Med'jai","Esta série de missões abarca o pequeno local ao redor dos guardiões sepultados no Templo de Ula'tek.",0,72,0,0,0
 6228,"A Ilha Enrolada - Missões mundiais/Repetíveis",,0,0,0,0,0
 6230,"Fantasmas do passado",,0,8,0,0,0
@@ -1509,16 +1509,16 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6235,"Lembranças nucleares","Após do sacrifício do último thraegar, Brinthe busca compreender melhor a história deles.",0,72,0,153122,0
 6236,"Sítios do 12.0.5 - Sistemas",,0,8,0,0,0
 6237,"Ordem do mártir",,0,8,0,0,0
-6238,"Guerra pétrea","Elementais da Terra sofrem com a discordância",0,72,0,0,0
+6238,"Guerra pétrea","Elementais da Terra sofrem com a discordância",0,72,0,157182,0
 6239,"Corrida de pedregulhos","Leve pedregulhos até o Chapim. Deixe-o feliz.",0,64,0,0,0
 6245,"Aos fiéis","Epilogue for 12.1.5",0,8,0,0,0
 6262,"12.1-  Housing - Local Local Story 01 - (POC)",,0,0,0,0,0
-6263,"Expectativas explosivas","Ajude um mestre de armas a imbuir uma lâmina com azerita pura.",0,72,0,0,0
+6263,"Expectativas explosivas","Ajude um mestre de armas a imbuir uma lâmina com azerita pura.",0,72,0,157182,0
 6264,"Tem coisa ruim lá dentro",,0,72,0,0,0
-6265,"Uma natureza em ordem",,0,72,0,0,0
-6266,"Um irmão de outra mãe",,0,72,0,0,0
-6267,"A chama que nos move","O último pedido de um paladino morto.",0,72,0,0,0
-6268,"A ferida da terra",,0,72,0,0,0
+6265,"Uma natureza em ordem",,0,72,0,157182,0
+6266,"Um irmão de outra mãe",,0,72,0,157182,0
+6267,"A chama que nos move","O último pedido de um paladino morto.",0,72,0,157182,0
+6268,"A ferida da terra",,0,72,0,157182,0
 6269,Porty,"Missões de Rastreamento de Tesouros do Porty",0,0,0,0,0
 6270,"Investidas do Caos","Várias forças do Caos disputam a supremacia enquanto intensificam seus ataques à Floresta do Canto Eterno e a Zul'man.",0,8,0,0,0
 6271,"A tripulação de Tokka",,0,72,0,0,0

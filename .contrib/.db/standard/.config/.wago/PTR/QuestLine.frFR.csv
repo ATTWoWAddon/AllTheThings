@@ -1494,8 +1494,8 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6222,"Chroniques : Titans",,0,136,0,0,0
 6223,"L’espoir surgit des ténèbres",,0,24,0,0,0
 6224,"Il vient par ici quelque chose de vil",,0,8,0,0,0
-6225,"Négociations en profondeur",,0,72,0,0,0
-6226,"Vide de sens",,0,72,0,0,0
+6225,"Négociations en profondeur",,0,72,0,157182,0
+6226,"Vide de sens",,0,72,0,157182,0
 6227,"Honorables Med’jai","Cette suite de quêtes inclut les environs des gardiens inhumés du temple d’Ula’tek.",0,72,0,0,0
 6228,"L’île Annelée – Expéditions/répétables",,0,0,0,0,0
 6230,"Les fantômes du passé",,0,8,0,0,0
@@ -1505,16 +1505,16 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6235,"Souvenirs profonds","Après le sacrifice du dernier des Thraegars, Brinthe cherche à mieux comprendre leur relation.",0,72,0,153122,0
 6236,"12.0.5 Sites – systèmes",,0,8,0,0,0
 6237,"L’ordre du martyr",,0,8,0,0,0
-6238,"La guerre des pierres","Les élémentaires de terre sont en désaccord.",0,72,0,0,0
+6238,"La guerre des pierres","Les élémentaires de terre sont en désaccord.",0,72,0,157182,0
 6239,"Course aux rochers","Apportez des rochers à Pierrefaîte pour le rendre heureux.",0,64,0,0,0
 6245,"Aux fidèles","Epilogue for 12.1.5",0,8,0,0,0
 6262,"12.1-  Housing - Local Local Story 01 - (POC)",,0,0,0,0,0
-6263,"Attentes explosives","Aidez un maître d’armes à imprégner une lame d’azérite pure.",0,72,0,0,0
+6263,"Attentes explosives","Aidez un maître d’armes à imprégner une lame d’azérite pure.",0,72,0,157182,0
 6264,"Un mal qui ronge de l’intérieur",,0,72,0,0,0
-6265,"Une nature ordonnée",,0,72,0,0,0
-6266,"Un frère d’une autre mère",,0,72,0,0,0
-6267,"La flamme qui nous anime","Exécutez les dernières volontés d’un paladin décédé.",0,72,0,0,0
-6268,"La Plaie de la terre",,0,72,0,0,0
+6265,"Une nature ordonnée",,0,72,0,157182,0
+6266,"Un frère d’une autre mère",,0,72,0,157182,0
+6267,"La flamme qui nous anime","Exécutez les dernières volontés d’un paladin décédé.",0,72,0,157182,0
+6268,"La Plaie de la terre",,0,72,0,157182,0
 6269,Porty,"Quêtes de suivi des trésors de Porty",0,0,0,0,0
 5375,"Bienvenue à Nazjatar",,0,8,0,0,0
 6270,"Assauts du Vide","Plusieurs forces du Vide rivalisent pour s’imposer alors que leurs attaques se multiplient sur le bois des Chants éternels et Zul’Aman.",0,8,0,0,0

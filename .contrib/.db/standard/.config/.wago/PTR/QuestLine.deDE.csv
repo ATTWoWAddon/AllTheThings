@@ -1495,8 +1495,8 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6222,"Lehrensuche: Titanen",,0,136,0,0,0
 6223,"Hoffnung in dunkelsten Winkeln",,0,24,0,0,0
 6224,"Es braut sich Übles zusammen",,0,8,0,0,0
-6225,"Verhandlungen in der Tiefe",,0,72,0,0,0
-6226,"Leer und nichtig",,0,72,0,0,0
+6225,"Verhandlungen in der Tiefe",,0,72,0,157182,0
+6226,"Leer und nichtig",,0,72,0,157182,0
 6227,"Die verehrten Med'jai","Diese Questreihe umfasst das kleine Gebiet um die eingeschlossenen Wächter des Tempels von Ula'tek.",0,72,0,0,0
 6228,"Die Gewundene Insel – Weltquests/Wiederholbare Quests",,0,0,0,0,0
 6230,"Geister der Vergangenheit",,0,8,0,0,0
@@ -1506,16 +1506,16 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6235,Kernerinnerungen,"Nach dem Opfer des letzten Thraegar möchte Brinthe ihre gemeinsame Geschichte besser verstehen.",0,72,0,153122,0
 6236,"12.0.5 Stätten - Systeme",,0,8,0,0,0
 6237,"Orden des Märtyrers",,0,8,0,0,0
-6238,Steinkrieg,"Erdelementare leiden unter Dissonanz",0,72,0,0,0
+6238,Steinkrieg,"Erdelementare leiden unter Dissonanz",0,72,0,157182,0
 6239,Brockenhetze,"Tragt Felsbrocken zum Deckstein. Macht ihn glücklich.",0,64,0,0,0
 6245,"An die Treuen","Epilogue for 12.1.5",0,8,0,0,0
 6262,"12.1-  Housing - Local Local Story 01 - (POC)",,0,0,0,0,0
-6263,"Explosive Erwartungen","Helft einem Waffenmeister, eine Klinge mit reinem Azerit zu erfüllen.",0,72,0,0,0
+6263,"Explosive Erwartungen","Helft einem Waffenmeister, eine Klinge mit reinem Azerit zu erfüllen.",0,72,0,157182,0
 6264,"Was Übles im Inneren",,0,72,0,0,0
-6265,"Eine ordentliche Natur",,0,72,0,0,0
-6266,"Ein Bruder im Geiste",,0,72,0,0,0
-6267,"Die Flamme, die uns antreibt","Ein toter Paladin hat eine letzte Bitte.",0,72,0,0,0
-6268,"Die Erdwunde",,0,72,0,0,0
+6265,"Eine ordentliche Natur",,0,72,0,157182,0
+6266,"Ein Bruder im Geiste",,0,72,0,157182,0
+6267,"Die Flamme, die uns antreibt","Ein toter Paladin hat eine letzte Bitte.",0,72,0,157182,0
+6268,"Die Erdwunde",,0,72,0,157182,0
 6269,Porty,"Verfolgungsquests für Portys Schätze",0,0,0,0,0
 6270,"Angriffe der Leere","Verschiedene Streitkräfte der Leere wetteifern durch verstärkte Angriffe auf den Immersangwald und Zul'Aman um die Vorherrschaft.",0,8,0,0,0
 6271,"Tokkas Mannschaft",,0,72,0,0,0

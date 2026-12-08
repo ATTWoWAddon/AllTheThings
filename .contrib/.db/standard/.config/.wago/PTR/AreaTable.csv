@@ -10129,5 +10129,6 @@ ID,ZoneName,AreaName_lang,ContinentID,ParentAreaID,AreaBit,SoundProviderPref,Sou
 17912,DurotarDreggHousingSHW,"Runetotem's Bounty",3233,17906,0,0,0,3319,2978,0,0,0,0,0,6,0,15,-1,0,0,0,0,1073760296,128,0,0,0,0
 17913,DurotarCoastalHousingSHW,"Saltfang Shoals",3233,17906,0,0,0,2965,2978,0,0,0,0,0,6,0,15,-1,0,0,0,0,1073760296,128,0,0,0,0
 17914,RazorwindHotspringSHW,"Ragewater Springs",3233,17906,0,0,0,0,0,0,0,0,0,0,6,0,15,-1,0,0,0,0,1073760296,128,0,0,0,0
-17929,FractaliteExcavation,"Fractalite Excavation",3062,17204,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,-805306368,136,0,0,0,0
+17929,FractaliteExcavation,"Fractalite Excavation",3062,17204,0,0,0,0,0,0,0,0,0,0,0,0,13,-1,0,0,0,0,-805306368,136,0,0,0,0
 17930,TheGlimmeringBleed,"The Glimmering Bleed",3062,17204,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,-805306368,136,0,0,0,0
+17931,ShowcaseInterior,"Showcase Interior",3235,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,20576,128,0,0,0,0

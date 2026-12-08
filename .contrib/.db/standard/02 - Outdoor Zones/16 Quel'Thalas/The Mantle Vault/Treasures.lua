@@ -151,6 +151,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				groups = {
 					o(716347, {	-- Teleported Treasures
 						coord = { 82.4, 2.4, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+						--questID = XXXXXX,	-- I missed it somehow... Will re-do on an alt
 						groups = { i(287532) },	-- Lustrous Glass Shard
 					}),
 				},
@@ -161,6 +162,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				groups = {
 					o(716350, {	-- Teleported Treasures
 						coord = { 73.2, 75.4, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+						--questID = XXXXXX,	-- I missed it somehow... Will re-do on an alt
 						groups = { i(287532) },	-- Lustrous Glass Shard
 					}),
 				},
