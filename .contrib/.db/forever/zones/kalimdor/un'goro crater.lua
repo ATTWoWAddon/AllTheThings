@@ -477,6 +477,31 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 					}),
 				},
 			}),
+			q(94399, {	-- Ravasaur Provisions
+				qg = 11701,	-- Mor'vek <Ravasaur Trainers>
+				coord = { 71.4, 73.8, MAP.UNGORO_CRATER },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = HORDE_ONLY,
+				lvl = 58,
+				groups = {
+					objective(1, {	-- 0/5 Diemetradon Meat
+						provider = { "i", 264360 },	-- Diemetradon Meat
+						crs = {
+							9162,	-- Young Diemetradon
+							9163,	-- Diemetradon
+							9164,	-- Elder Diemetradon
+						},
+					}),
+					objective(2, {	-- 0/5 Pterrordax Meat
+						provider = { "i", 264361 },	-- Pterrordax Meat
+						crs = {
+							9165,	-- Fledgling Pterrordax
+							9166,	-- Pterrordax
+							9167,	-- Frenzied Pterrordax
+						},
+					}),
+				},
+			}),
 			q(3882, {	-- Roll the Bones
 				qg = 9272,	-- Spark Nilminer
 				coord = { 43.6, 7.4, MAP.UNGORO_CRATER },
