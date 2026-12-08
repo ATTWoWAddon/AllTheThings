@@ -6,8 +6,8 @@ local InsertChatLink = app.WOWAPI.InsertChatLink;
 -- Global locals
 local coroutine,ipairs,pairs,pcall,math,rawget,select,tostring,type,tremove,wipe,tonumber
 	= coroutine,ipairs,pairs,pcall,math,rawget,select,tostring,type,tremove,wipe,tonumber
-local CreateFrame,GetCursorPosition,IsModifierKeyDown
-	= CreateFrame,GetCursorPosition,IsModifierKeyDown;
+local CreateFrame,GetCursorPosition,IsModifierKeyDown,GetTimePreciseSec
+	= CreateFrame,GetCursorPosition,IsModifierKeyDown,GetTimePreciseSec;
 local GetAddOnMetadata = app.WOWAPI.GetAddOnMetadata;
 local wipearray = app.wipearray
 
@@ -2041,17 +2041,16 @@ end
 -- awaited goes first, whoever's turn it is, with the budget of a window which is shown.
 local AwaitedWindow, AwaitedUntil = nil, 0
 local AWAITED_SECONDS = 15
+-- (each window has these as window:IsAwaited() and window:AwaitUpdate(), see FieldDefaults)
 local function IsWindowAwaited(window)
 	return AwaitedWindow == window and GetTimePreciseSec() < AwaitedUntil
 end
-app.IsWindowAwaited = IsWindowAwaited
 -- Says that someone is waiting for the Update of the window, and starts the one it has pending
-app.AwaitWindowUpdate = function(window)
+local function AwaitWindowUpdate(window)
 	AwaitedWindow, AwaitedUntil = window, GetTimePreciseSec() + AWAITED_SECONDS
 	if window.UpdateInBackground then window:UpdateInBackground() end
 end
-local ContinuePausedUpdate
-ContinuePausedUpdate = function(self, update)
+local function ContinuePausedUpdate(self, update)
 	-- replaced or finished in the meantime
 	if self.__pausedUpdate ~= update then return end
 	-- the window got other data in the meantime (a Mini List in another zone): that one has yet to be Updated
@@ -3835,6 +3834,9 @@ local table_concat
 	= table.concat
 local api = {};
 FieldDefaults.SearchAPI = api;
+-- The Awaited Window (see there)
+FieldDefaults.IsAwaited = IsWindowAwaited;
+FieldDefaults.AwaitUpdate = AwaitWindowUpdate;
 
 -- Search Filter Function Templates
 -- This table stores uniquely keyed filter functions and allows users

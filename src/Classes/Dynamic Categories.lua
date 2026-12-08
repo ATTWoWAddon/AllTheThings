@@ -242,9 +242,8 @@ local onClickForDynamicCategory = function(row, button)
 		and not o.expanded and o.dynamicWindow and o.dynamicWindow.data then
 		-- (collapsing it again is what the list does by itself)
 		local window = o.dynamicWindow;
-		if window.PausableUpdate and app.AwaitWindowUpdate
-			and (window.HasPendingUpdate or window.__pausedUpdate or not window.data.TLUG) then
-			app.AwaitWindowUpdate(window);
+		if window.PausableUpdate and (window.HasPendingUpdate or window.__pausedUpdate or not window.data.TLUG) then
+			window:AwaitUpdate();
 		end
 		ExpandCategoryFully(o);
 		return true;
@@ -301,9 +300,8 @@ local onClickForDynamicCategory = function(row, button)
 		-- Someone is waiting for what this window lists now: its Update goes ahead of the ones of other windows
 		-- (see the Awaited Window in Window Definitions)
 		local data = window.data;
-		if data and window.PausableUpdate and app.AwaitWindowUpdate
-			and (window.HasPendingUpdate or window.__pausedUpdate or not data.TLUG) then
-			app.AwaitWindowUpdate(window);
+		if data and window.PausableUpdate and (window.HasPendingUpdate or window.__pausedUpdate or not data.TLUG) then
+			window:AwaitUpdate();
 		end
 		if not o.g or #o.g < 1 then
 			if not window:IsShown() then
@@ -759,7 +757,7 @@ app.AddEventHandler("OnWindowUpdated", function(window, suffix, didUpdate)
 	local categories = Categories[suffix];
 	local data = categories and window.data;
 	if not data or not window.PausableUpdate or window.HasPendingUpdate or window.__pausedUpdate then return; end
-	if app.IsWindowAwaited and app.IsWindowAwaited(window) then
+	if window:IsAwaited() then
 		local o
 		for i=1,#categories do
 			o = categories[i];
