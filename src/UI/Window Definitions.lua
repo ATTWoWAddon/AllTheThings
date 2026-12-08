@@ -38,6 +38,77 @@ app.UI = {
 	}
 }
 
+-- Expand States
+-- What 'expanded' of a group in a window means:
+--   nil: collapsed, unless the group above it passes its state down (see 2): then as that one
+--   false: collapsed, whatever the group above it is
+--   1 (or true): expanded, and nothing more: the groups in it are as expanded as they are themselves
+--   2: expanded along with everything below it. A group below it which is left at nil takes on this state (and passes
+--      it on in turn), so content which is added or copied anew later on shows expanded as well, and expanding
+--      everything is no walk through every group.
+-- A group which is given 2 (or everything in it collapsed) has the states of the groups below it cleared first, so
+-- that all of them take on its state again (see SetExpandedAll).
+-- A group marked 'collapsedByDefault' and left at nil doesn't take on a 2 from above it.
+local EXPAND_ALL = 2
+app.EXPAND_ALL = EXPAND_ALL
+-- Whether the group takes on a 2 from the groups above it
+local function InheritsExpandAll(group)
+	local parent = group.parent
+	local e
+	while parent do
+		e = parent.expanded
+		if e == EXPAND_ALL then return true end
+		-- (anything else stops it: 1 passes nothing down, and a collapsed one shows nothing below it)
+		if e ~= nil or parent.collapsedByDefault then return false end
+		parent = parent.parent
+	end
+	return false
+end
+-- The state of a group as it shows: nil (collapsed), 1 or true (expanded), or 2 (expanded, as is all of its content).
+-- 'inherited': whether the group above it passes down a 2, when the caller knows that already.
+local function GetExpandedState(group, inherited)
+	local e = group.expanded
+	if e == nil then
+		if group.collapsedByDefault then return end
+		if inherited == nil then inherited = InheritsExpandAll(group) end
+		return inherited and EXPAND_ALL or nil
+	end
+	return e or nil
+end
+app.GetExpandedState = GetExpandedState
+-- Clears the states of what is in the group, so that it takes on the group's state again.
+-- 'expanding': a group marked 'collapsedByDefault' stays collapsed through the first time everything around it is
+-- expanded (e.g. in a new popout), and takes it on from then on.
+local function ClearExpandedBelow(group, expanding, visited)
+	local g = group.g
+	if not g then return end
+	local o
+	for i=1,#g do
+		o = g[i]
+		-- (a group which is listed in more than one place is cleared once)
+		if not visited[o] then
+			visited[o] = true
+			if expanding and o.collapsedByDefault then
+				o.collapsedByDefault = nil
+				o.expanded = false
+			else
+				o.expanded = nil
+				ClearExpandedBelow(o, expanding, visited)
+			end
+		end
+	end
+end
+-- Expands the group along with everything in it (2), or collapses it and everything in it
+local function SetExpandedAll(group, expanded)
+	if expanded then
+		group.expanded = EXPAND_ALL
+	else
+		group.expanded = false
+	end
+	ClearExpandedBelow(group, expanded, {})
+end
+app.SetExpandedAll = SetExpandedAll
+
 local GetProgressColorText = app.Modules.Color.GetProgressColorText;
 local function GetPhaseTexture(group, id)
 	if not id then return; end
@@ -196,7 +267,7 @@ local function GetProgressTextForRow(data, forceTracking)
 		local g = data.g;
 		if g and #g > 0 then
 			local headerText;
-			if data.expanded then
+			if GetExpandedState(data) then
 				headerText = "---";
 			else
 				headerText = "+++";
@@ -655,42 +726,33 @@ local function HasExpandedSubgroup(group)
 	local g = group.g
 	if not g then return end
 
+	-- (all of them take on a 2 of the group itself)
+	if GetExpandedState(group) == EXPAND_ALL then return true end
 	for i=1,#g do
 		-- dont need recursion since a group has to be expanded for a subgroup to be visible within it
-		if g[i].expanded then
+		if GetExpandedState(g[i], false) then
 			return true;
 		end
 	end
 end
-local function HandleExpandSelfAndMatchingSubGroups(group, expanded, remaining)
+-- Expands the sub-group which has all of what the expanded group is missing, and so on inside of it
+local function HandleExpandSelfAndMatchingSubGroups(group, remaining)
 	local g = group.g
-	local expanded = expanded or group.expanded
-	if not g or not expanded or app.IsComplete(group) then return end
+	if not g or app.IsComplete(group) then return end
+	local state = GetExpandedState(group)
+	-- (one which expands everything below it shows those already)
+	if not state or state == EXPAND_ALL then return end
 
 	remaining = remaining or (group.total - group.progress)
 	local o
 	for i=1,#g do
 		o = g[i]
 		if remaining == (o.total - o.progress) then
-			o.expanded = expanded
-			HandleExpandSelfAndMatchingSubGroups(o, expanded, remaining)
+			-- (one which is expanded already keeps how it is)
+			if not o.expanded then o.expanded = 1 end
+			HandleExpandSelfAndMatchingSubGroups(o, remaining)
 			break
 		end
-	end
-end
-local function ForceExpandGroupsRecursively(group, expanded)
-	local g = group.g
-	-- app.PrintDebug("EGR.F",app:SearchLink(group),expanded)
-	if not g then return end
-	-- groups marked 'collapsedByDefault' stay collapsed through the first forced expansion only (e.g. a new popout)
-	if expanded and group.collapsedByDefault then
-		group.collapsedByDefault = nil
-		group.expanded = nil
-		return
-	end
-	group.expanded = expanded
-	for i=1,#g do
-		ForceExpandGroupsRecursively(g[i], expanded);
 	end
 end
 local IgnoreSavedExpansionTypes = {
@@ -748,7 +810,7 @@ local function ExpandGroupsRecursively(group, expanded, force)
 	expanded = expanded and true or nil
 	-- app.PrintDebug("EGR",app:SearchLink(group),expanded,force)
 	if force then
-		ForceExpandGroupsRecursively(group, expanded);
+		SetExpandedAll(group, expanded);
 	else
 		ConditionallyExpandGroupsRecursively(group, expanded);
 	end
@@ -1091,13 +1153,22 @@ end
 
 local function HandleLeftClickDefault(self, reference, window)
 	if self.index > 0 then
-		reference.expanded = not reference.expanded;
-		HandleExpandSelfAndMatchingSubGroups(reference, reference.expanded)
+		if GetExpandedState(reference) then
+			reference.expanded = false;
+		else
+			-- One in a group which expands everything below it takes that on again, otherwise it is expanded by itself
+			if InheritsExpandAll(reference) and not reference.collapsedByDefault then
+				reference.expanded = nil;
+			else
+				reference.expanded = 1;
+			end
+			HandleExpandSelfAndMatchingSubGroups(reference)
+		end
 		window:Update();
 	else
-		if not reference.expanded then
-			reference.expanded = true;
-			HandleExpandSelfAndMatchingSubGroups(reference, reference.expanded)
+		if not GetExpandedState(reference) then
+			reference.expanded = 1;
+			HandleExpandSelfAndMatchingSubGroups(reference)
 			window:Update();
 		end
 		if window:IsMovable() then
@@ -1244,8 +1315,15 @@ local function HandleLeftClickControl(self, reference, window)
 		if self.index < 1 then
 			window.fullCollapsed = HasExpandedSubgroup(reference);
 		end
-		-- always expand if collapsed or if clicked the header and all immediate subgroups are collapsed, otherwise collapse
-		ExpandGroupsRecursively(reference, not reference.expanded or (self.index < 1 and not window.fullCollapsed), true);
+		-- the header: expand if all immediate subgroups are collapsed, otherwise collapse.
+		-- any other group: expand everything unless that is what it does already, otherwise collapse
+		local expand
+		if self.index < 1 then
+			expand = not window.fullCollapsed
+		else
+			expand = GetExpandedState(reference) ~= EXPAND_ALL
+		end
+		ExpandGroupsRecursively(reference, expand, true);
 		window:Update();
 		return true;
 	end
@@ -1924,16 +2002,19 @@ local function OnScrollBarValueChanged(self, value)
 	end
 end
 local VisibilityFilter, SortGroup
-local function ProcessGroup(data, object)
+-- 'inherited': whether the group above it passes down a 2 (see Expand States), when that is known already
+local function ProcessGroup(data, object, inherited)
 	if not VisibilityFilter(object) then return end
 	data[#data + 1] = object;
-	local g = object.expanded and object.g
+	local state = GetExpandedState(object, inherited)
+	local g = state and object.g
 	if not g then return; end
 	-- Delayed sort operation for this group prior to being shown
 	local sortType = object.SortType;
 	if sortType then SortGroup(object, sortType); end
+	inherited = state == EXPAND_ALL
 	for i=1,#g do
-		ProcessGroup(data, g[i]);
+		ProcessGroup(data, g[i], inherited);
 	end
 end
 -- Pausable Updates (windows with 'PausableUpdate', i.e. the Main list)
@@ -1997,10 +2078,11 @@ local function BuildEarlyRows(self, rowData, data)
 	self.__earlyRowsLast = last
 	VisibilityFilter, SortGroup = self.VisibilityFilter or app.VisibilityFilter, app.SortGroup
 	local o, row
+	local inherited = GetExpandedState(data) == EXPAND_ALL
 	for i=1,#g do
 		o = g[i]
 		if i < last then
-			ProcessGroup(rowData, o)
+			ProcessGroup(rowData, o, inherited)
 		else
 			row = standIns[o]
 			if row == nil then
@@ -2418,7 +2500,8 @@ local FieldDefaults = {
 			if not pausedUpdateDone and not self.doesOwnUpdate and force then
 				if self.PausableUpdate and not self.__syncUpdate then
 					-- The full Update is done over many frames: start it, unless there's one in progress which is still good
-					data.expanded = true;
+					-- (the root of a window is always expanded, as everything in it is when it was given a 2)
+					if not data.expanded then data.expanded = true; end
 					local pausedUpdate = self.__pausedUpdate
 					local otherData = pausedUpdate and pausedUpdate.group ~= data
 					if forced or not pausedUpdate or otherData then StartPausedUpdate(self) end
@@ -2453,7 +2536,7 @@ local FieldDefaults = {
 			local Timing = app.Timing
 			local started = Timing and Timing.Enabled and Timing.Begin()
 			local didUpdate
-			data.expanded = true;
+			if not data.expanded then data.expanded = true; end
 			if pausedUpdateDone then
 				-- (a new stamp, so that what reacted to the Update when it began does so again now that it is complete)
 				data.TLUG = GetTimePreciseSec()

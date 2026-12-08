@@ -767,17 +767,20 @@ end, {
 
 do
 	local FilterBind = app.Modules.Filter.Filters.Bind
-	local function SearchForMissingItemsRecursively(group, listing)
+	-- 'inherited': whether the group above it expands everything below it (see Expand States in Window Definitions)
+	local function SearchForMissingItemsRecursively(group, listing, inherited)
 		-- app.PrintDebug("SearchForMissingItemsRecursively",app:SearchLink(group))
 		if group.visible then
 			if group.itemID and not FilterBind(group) then
 				listing[#listing + 1] = group
 			end
 			local g = group.g
-			if g and group.expanded then
+			local state = g and app.GetExpandedState(group, inherited)
+			if state then
+				inherited = state == app.EXPAND_ALL
 				-- Go through the sub groups and determine if any of them have a response.
 				for i=1,#g do
-					SearchForMissingItemsRecursively(g[i], listing)
+					SearchForMissingItemsRecursively(g[i], listing, inherited)
 				end
 			end
 		end

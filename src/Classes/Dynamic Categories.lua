@@ -171,7 +171,7 @@ app.RefreshDynamicCategories = function(suffix)
 			o.__lastTLUG = nil;
 			LoadDynamicCategory(o);
 			any = true;
-			if o.expanded then expanded = true; end
+			if app.GetExpandedState(o) then expanded = true; end
 		end
 	end
 	if not any then return; end
@@ -214,8 +214,16 @@ local function ExpandCopyFully(o, copy)
 	app.ExpandGroupsRecursively(copy, true, true);
 	UpdateNewCopies(o, { copy });
 end
+-- Once all of its copies are expanded, the category is as well (see Expand States in Window Definitions): what it lists
+-- after its window has been Updated, which are new copies, shows expanded too
+local function FinishExpandCategoryFully(o)
+	-- (unless it was collapsed in the meantime)
+	if o.expanded then o.expanded = app.EXPAND_ALL; end
+	RedrawListOf(o);
+end
 local function ExpandCategoryFully(o)
-	o.expanded = true;
+	-- (expanded only by itself until then: a copy which expands along with it fills itself all at once)
+	o.expanded = 1;
 	local g = o.g;
 	if not g then return; end
 	if not ExpandRunner then
@@ -232,14 +240,14 @@ local function ExpandCategoryFully(o)
 			app.ExpandGroupsRecursively(copy, true, true);
 		end
 	end
-	ExpandRunner.Run(RedrawListOf, o);
+	ExpandRunner.Run(FinishExpandCategoryFully, o);
 	-- (the category itself is expanded right away)
 	RedrawListOf(o);
 end
 local onClickForDynamicCategory = function(row, button)
 	local o = row.ref;
 	if not o.lazy and button == "LeftButton" and IsControlKeyDown() and not IsShiftKeyDown() and not IsAltKeyDown()
-		and not o.expanded and o.dynamicWindow and o.dynamicWindow.data then
+		and app.GetExpandedState(o) ~= app.EXPAND_ALL and o.dynamicWindow and o.dynamicWindow.data then
 		-- (collapsing it again is what the list does by itself)
 		local window = o.dynamicWindow;
 		if window.PausableUpdate and (window.HasPendingUpdate or window.__pausedUpdate or not window.data.TLUG) then
@@ -525,7 +533,7 @@ local function LazyCopies(g, parent, old)
 			was = expanded and expanded[g[i]];
 			if was and o.__lazySource then
 				FillLazyCopy(o, nil, was.g);
-				o.expanded = true;
+				o.expanded = rawget(was, "expanded");
 			end
 			count = count + 1;
 			copies[count] = o;
@@ -567,8 +575,8 @@ end
 LazyCopyOnUpdate = function(o, parent)
 	local source = o.__lazySource;
 	if not source then return false; end
-	if o.expanded then
-		-- (expanded without a click, e.g. along with everything else)
+	if app.GetExpandedState(o) then
+		-- (expanded without a click, e.g. along with everything else, or below a group which expands all of it)
 		FillLazyCopy(o);
 		return false;
 	end
@@ -607,7 +615,7 @@ LazyCopyOnClick = function(row, button)
 			-- A click on its parent may have marked it as expanded along with that one (the list does that for a
 			-- group which has all of what its parent is missing) while it had nothing to list: this click is the
 			-- one which expands it then, and would otherwise collapse what never showed
-			o.expanded = nil;
+			o.expanded = false;
 			-- and the groups in it which the list is about to expand along with it get their content now
 			local remaining = (o.total or 0) - (o.progress or 0);
 			if remaining > 0 then FillMatchingCopies(o, remaining); end
@@ -626,7 +634,7 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 					local w = app.GetRelativeValue(t, "window");
 					t.progress = window.data.progress; t.total = window.data.total;
 					t.visible = true;
-					app.CallbackHandlers.DelayedCallback(t.expanded and w.Update or w.Redraw, 0.1, w, true);
+					app.CallbackHandlers.DelayedCallback(app.GetExpandedState(t) and w.Update or w.Redraw, 0.1, w, true);
 				end
 			end);
 			t.dynamicWindow = window;
@@ -653,6 +661,9 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 		return rawget(data, "PersistSortType") and rawget(data, "SortType") or nil;
 	end,
 	PersistSortType = app.ReturnTrue,
+	-- Expanding everything in the list (Ctrl + Click on its header) leaves it as it is: expanded, it copies all of what
+	-- its window lists, which is a lot for some. Ctrl + Click on the category itself does that (see ExpandCategoryFully)
+	collapsedByDefault = app.ReturnTrue,
 	-- Until a lazy one is clicked, say that clicking it is what fills it
 	title = function(t)
 		if IsUnloaded(t) then
@@ -678,7 +689,7 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 	g = function(t)
 		-- (nor does expanding everything)
 		if IsUnloaded(t) then return; end
-		if t.expanded then
+		if app.GetExpandedState(t) then
 			local g = t.dynamicWindowData.g;
 			if g and t.__lastTLUG ~= t.dynamicWindowData.TLUG then
 				t.__lastTLUG = t.dynamicWindowData.TLUG
