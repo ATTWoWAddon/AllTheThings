@@ -2247,23 +2247,21 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				lvl = 16,
 			}),
 		}),
-		-- #if AFTER 7.0.3.22248
-		n(RARES, {
+		n(SPECIAL, {
 			n(130911, {	-- Charles Gastly
 				coord = { 50.8, 55.1, ORGRIMMAR },
 				timeline = { ADDED_7_3_5 },
-				races = ALLIANCE_ONLY,
+				races = HORDE_ONLY,
 				groups = {
 					i(155909),	-- Bottled Stillwater
 					i(134831, {	-- Doomsayer's Robes (TOY!)
-						timeline = { ADDED_7_0_3 },
+						races = ALLIANCE_ONLY,
 					}),
 					i(155907),	-- Undercity "Skull Shocker"
 					i(155910),	-- Tirisfal Sourdough
 				},
 			}),
 		}),
-		-- #endif
 		-- #if BEFORE TBC
 		n(RIDING_TRAINER, {
 			n(4752, {	-- Kildar <Wolf Riding Instructor>
