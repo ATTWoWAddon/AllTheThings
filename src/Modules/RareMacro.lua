@@ -238,6 +238,16 @@ local function PrefetchInstanceRareNames()
 	Step();
 end
 
+-- Whether the NPC is listed under a RARES header (of whichever zone it belongs to)
+local function IsListedAsRare(o)
+	local parent = o.parent;
+	while parent do
+		if parent.headerID == RARES then return true end
+		parent = parent.parent;
+	end
+	return false;
+end
+
 local function GetRaresForMap(mapID)
 	RARES = RARES or app.HeaderConstants.RARES;
 	local rares, seen, others = {}, {}, {};
@@ -246,6 +256,16 @@ local function GetRaresForMap(mapID)
 	for _,result in ipairs(results) do
 		if CoversMap(result, mapID) then
 			CollectRares(result, mapID, rares, seen, others, false);
+		end
+	end
+	-- Rares sourced in another zone which also appear here (their maps or coords list this map),
+	-- e.g. Ghost Howl, a Mulgore Rare which can also spawn in Thunder Bluff
+	for _,result in ipairs(results) do
+		local npcID = result.key == "npcID" and result.npcID;
+		if npcID and npcID > 0 and not seen[npcID] and IsListedAsRare(result) then
+			seen[npcID] = true;
+			tinsert(rares, result);
+			AddCreatures(result, others);
 		end
 	end
 	-- skip Rares hidden by the Unobtainable / Phase / Event filters
