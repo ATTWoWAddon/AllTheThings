@@ -216,6 +216,9 @@ end
 
 local function SearchForLink(link)
 	if not link then return end
+	-- (another addon can ask for a link before ATT has finished loading, see app.GetLinkReference: nothing can be
+	-- searched for until then)
+	if not CleanLink then return end
 	local cleanlink = CleanLink(link)
 
 	-- real item links we should use the search by item link

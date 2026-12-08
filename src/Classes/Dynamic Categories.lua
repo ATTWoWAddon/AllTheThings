@@ -186,35 +186,55 @@ local function GetWindowOfRow(row)
 	local container = row.GetParent and row:GetParent();
 	return container and container:GetParent();
 end
+-- Updates the copies 'g' which the group 'o' was just given, so that they show right away: nothing of a group shows
+-- before it was Updated, and the list only does that with its next full Update, which can be seconds away.
+-- (The totals of 'o' itself stay what they are: it counted these before, by what they are copies of.)
+-- Not from inside of an Update of the list, which is about to do it.
+local function UpdateNewCopies(o, g)
+	if not g or not app.UpdateGroups or app.IsUpdatePausable() then return; end
+	local progress, total, cost, upgrade = o.progress, o.total, rawget(o, "costTotal"), rawget(o, "upgradeTotal");
+	o.progress, o.total, o.costTotal, o.upgradeTotal = 0, 0, 0, 0;
+	app.UpdateGroups(o, g);
+	o.progress, o.total, o.costTotal, o.upgradeTotal = progress, total, cost, upgrade;
+end
+-- Has the list the group is in draw its rows anew
+local function RedrawListOf(o)
+	local list = app.GetRelativeValue(o, "window");
+	if list then list:Update(); end
+end
 -- Ctrl + Click: expands the category and everything in it.
 -- The list's own way of doing that only expands what a group has, and a category which was never expanded has
 -- nothing yet, while one of a window with a very long list has copies without their content (see Lazy Copies below).
--- Those are given all of their content first, one each frame: for a long list that is a lot to copy.
-local ExpandLazyCopyFully;
-local function UpdateListOfCategory(o)
-	-- (the new copies have yet to be Updated, without which nothing of them shows)
-	local list = app.GetRelativeValue(o, "window");
-	if list then list:Update(true); end
+-- Those are given all of their content and Updated here, as many each frame as there is time for: the first of
+-- them show with the next frame, and for a very long list the rest follows over the frames after it.
+local FillLazyCopy;
+local ExpandRunner;
+local function ExpandCopyFully(o, copy)
+	if copy.__lazySource then FillLazyCopy(copy, true); end
+	app.ExpandGroupsRecursively(copy, true, true);
+	UpdateNewCopies(o, { copy });
 end
 local function ExpandCategoryFully(o)
 	o.expanded = true;
 	local g = o.g;
 	if not g then return; end
-	local copy, lazy;
+	if not ExpandRunner then
+		ExpandRunner = app.CreateRunner("dynamic-expand");
+		ExpandRunner.SetPerFrameDefault(1000);
+		ExpandRunner.SetFrameBudget(25);
+	end
+	local copy;
 	for i=1,#g do
 		copy = g[i];
 		if copy.__lazySource then
-			lazy = true;
-			app.RunAfterPausedUpdates(nil, ExpandLazyCopyFully, copy);
+			ExpandRunner.Run(ExpandCopyFully, o, copy);
 		else
 			app.ExpandGroupsRecursively(copy, true, true);
 		end
 	end
-	if lazy then
-		app.RunAfterPausedUpdates(nil, UpdateListOfCategory, o);
-	else
-		UpdateListOfCategory(o);
-	end
+	ExpandRunner.Run(RedrawListOf, o);
+	-- (the category itself is expanded right away)
+	RedrawListOf(o);
 end
 local onClickForDynamicCategory = function(row, button)
 	local o = row.ref;
@@ -310,6 +330,8 @@ end
 -- then applies what changed to the category and the groups it is inside of
 RebuildDynamicCategoryWindow = function(o, window)
 	o.__rebuildQueued = nil;
+	-- (deactivated while this waited: a lazy one shows nothing of its window)
+	if o.lazy then return; end
 	local data = window.data;
 	if not data then return; end
 	local progress, total = o.progress or 0, o.total or 0;
@@ -426,7 +448,6 @@ local function LazyCopy(source, parent)
 	return o;
 end
 -- The lazy copies of the groups 'g', as expanded as the copies 'old' they take the place of were
-local FillLazyCopy;
 local function LazyCopies(g, parent, old)
 	local copies = {};
 	local o, was;
@@ -473,10 +494,6 @@ FillLazyCopy = function(o, deep, old)
 	end
 	o.g = g;
 end
-ExpandLazyCopyFully = function(o)
-	if o.__lazySource then FillLazyCopy(o, true); end
-	app.ExpandGroupsRecursively(o, true, true);
-end
 LazyCopyOnUpdate = function(o, parent)
 	local source = o.__lazySource;
 	if not source then return false; end
@@ -496,7 +513,11 @@ LazyCopyOnUpdate = function(o, parent)
 end
 LazyCopyOnClick = function(row, button)
 	local o = row.ref;
-	if o then FillLazyCopy(o, button == "RightButton"); end
+	if o then
+		FillLazyCopy(o, button == "RightButton");
+		-- (so that what it was just given shows with this click, and not with the next full Update of the list)
+		UpdateNewCopies(o, rawget(o, "g"));
+	end
 	-- (and then whatever a click on a row does)
 end
 app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
@@ -504,6 +525,8 @@ app.CreateDynamicCategory = app.CreateClass("DynamicCategory", "suffix", {
 		local window = app:GetWindow(t.suffix);
 		if window then
 			window:RegisterRefreshCallback(function(TLUG)
+				-- (a lazy one shows nothing of its window)
+				if t.lazy then return; end
 				if t.__lastTLUG ~= TLUG then
 					local w = app.GetRelativeValue(t, "window");
 					t.progress = window.data.progress; t.total = window.data.total;
