@@ -3,7 +3,7 @@
 local _, app = ...;
 
 -- Global locals
-local pairs, ipairs = pairs, ipairs;
+local pairs, ipairs, rawget = pairs, ipairs, rawget;
 
 -- App locals
 local AssignChildren, GetRelativeValue = app.AssignChildren, app.GetRelativeValue
@@ -47,6 +47,30 @@ end
 -- Common function set as the OnClick for a group which will build itself a 'nested' version of the
 -- content which matches the specified .dynamic 'field' and .dynamic_value of the group
 -- ('skipUpdate': for a group which is being Updated right now, e.g. the data of a window)
+-- AssignChildren(self) for a group which is being filled inside of an Update that is spread over many frames:
+-- pauses between the groups two levels down (a long list is mostly inside of a few groups at the top).
+-- Returns true when the Update was cancelled while it was paused
+local function AssignChildrenPausing(self, pause)
+	local g = self.g
+	if not g then return end
+	local group, gg, sub
+	for i=1,#g do
+		group = g[i]
+		-- (groups can change while it is paused)
+		if not group then return end
+		group.parent = self
+		gg = group.g
+		if gg then
+			for j=1,#gg do
+				sub = gg[j]
+				if not sub then break end
+				sub.parent = group
+				AssignChildren(sub)
+				if pause() then return true end
+			end
+		end
+	end
+end
 local DynamicCategory_Nested = function(self, skipUpdate)
 	-- app.PrintDebug("DC:N",self.dynamic,self.dynamic_value,self.dynamic_withsubgroups,self.dynamic_searchcriteria)
 	-- pull out all Things which should go into this category based on field & value
@@ -55,9 +79,23 @@ local DynamicCategory_Nested = function(self, skipUpdate)
 	local pause = skipUpdate and app.PauseUpdateIfDue or nil;
 	local groups = app:BuildSearchResponseRetailStyle(self.dynamic, self.dynamic_value, {g=not self.dynamic_withsubgroups}, self.dynamic_searchcriteria, pause);
 	if pause and not groups then return; end
+	-- (each of these takes a while for a long list: not in the same frame as each other, or as the search)
+	if pause and pause() then return; end
 	NestObjects(self, groups);
+	if pause and pause() then
+		-- (cancelled: what is listed so far is dropped, the next Update asks again)
+		self.g = {};
+		return;
+	end
 	-- reset indents and such
-	AssignChildren(self);
+	if pause then
+		if AssignChildrenPausing(self, pause) then
+			self.g = {};
+			return;
+		end
+	else
+		AssignChildren(self);
+	end
 	-- delay-sort the top level groups
 	self.SortType = "Global";
 	-- sort children of top level groups
@@ -163,14 +201,30 @@ local DynamicCategory_Simple = function(self, skipUpdate)
 				end
 			end
 		end
+		-- (what follows takes a while for a long list: not in the same frame as the last of the above)
+		if PauseIfDue and PauseIfDue() then return; end
 		-- sort all of the Things by name in each top header and put it under the dynamic group
+		-- (each header once: it is in there by its name and by each of the groups with that name, and nesting it
+		-- again merges all of its content into itself)
+		local nested = {};
 		for _,header in pairs(topHeaders) do
-			-- delay-sort the groups in each categorized header
-			header.SortType = "Global";
-			NestObject(self, header);
+			if not nested[header] then
+				nested[header] = true;
+				-- delay-sort the groups in each categorized header
+				header.SortType = "Global";
+				NestObject(self, header);
+			end
 		end
 		-- reset indents and such
-		AssignChildren(self);
+		if PauseIfDue then
+			if AssignChildrenPausing(self, PauseIfDue) then
+				-- (cancelled: what is listed so far is dropped, the next Update asks again)
+				self.g = {};
+				return;
+			end
+		else
+			AssignChildren(self);
+		end
 		-- delay-sort the top level groups
 		self.SortType = "Global";
 		-- don't fill into dynamic groups if they are popped out

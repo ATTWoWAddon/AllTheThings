@@ -4,8 +4,8 @@ local L = app.L;
 local contains = app.contains
 
 -- Global locals
-local ipairs, next, pairs, select, tonumber, tinsert
-	= ipairs, next, pairs, select, tonumber, tinsert;
+local ipairs, next, pairs, select, tonumber, tinsert, tremove, rawget
+	= ipairs, next, pairs, select, tonumber, tinsert, tremove, rawget;
 local GetAchievementCriteriaInfo, GetAchievementNumCriteria, GetAchievementInfo, GetCategoryInfo, GetCategoryList, GetGuildCategoryList, GetCategoryNumAchievements
 	= GetAchievementCriteriaInfo, GetAchievementNumCriteria, GetAchievementInfo, GetCategoryInfo, GetCategoryList, GetGuildCategoryList, GetCategoryNumAchievements;
 
@@ -131,7 +131,20 @@ local function UpdateMissingAchievements(self)
 	self:Update(true);
 end
 
--- Lists every achievement in the database: under its category of the game, or ('flat') right under the data
+-- app.Sort(g, achievementSort, true) which pauses between the groups it sorts when this is inside of an Update that
+-- is spread over many frames (see app.PauseUpdateIfDue). Returns true when that Update was cancelled meanwhile
+local function SortAchievementsPausing(g)
+	if not g then return; end
+	app.Sort(g, achievementSort);
+	if app.PauseUpdateIfDue() then return true; end
+	for i=#g,1,-1 do
+		local o = g[i];
+		if o and SortAchievementsPausing(rawget(o, "g")) then return true; end
+	end
+end
+-- Lists every achievement in the database: under its category of the game, or ('flat') right under the data.
+-- Inside of an Update which is spread over many frames this pauses along with it. One which is cancelled while it
+-- is paused leaves what it has listed so far, and the next Update goes on from there
 local function BuildAchievements(data, flat)
 	local categories = data.categories;
 	categories[-1] = data;
@@ -148,8 +161,26 @@ local function BuildAchievements(data, flat)
 		end
 	end
 	cacheAchievementData(data, categories, data.g);
-	for i,matches in next,app.GetFieldContainer("achievementID") do
-		if not data.achievements[i] then
+	-- (by a list of its own: the container may be given more while this is paused)
+	local container = app.GetFieldContainer("achievementID");
+	local ids, count = {}, 0;
+	for i in next,container do
+		count = count + 1;
+		ids[count] = i;
+	end
+	local PauseIfDue = app.PauseUpdateIfDue;
+	local sincePause = 0;
+	for index=1,count do
+		local i = ids[index];
+		local matches = container[i];
+		if matches and not data.achievements[i] then
+			-- (only for the ones which are still to do: after a build which was cancelled, the ones it had done
+			-- are gone through in no time)
+			sincePause = sincePause + 1;
+			if sincePause >= 16 then
+				sincePause = 0;
+				if PauseIfDue() then return; end
+			end
 			local mostAccessibleSource;
 			for j,o in ipairs(matches) do
 				if o.key == "achievementID" or o.key == "guildAchievementID" then
@@ -205,9 +236,14 @@ local function BuildAchievements(data, flat)
 			end
 		end
 	end
-	app.Sort(data.g, achievementSort, true);
-	tinsert(data.g, 1, data.CheckForMissingButton);
-	data.CheckForMissingButton.parent = data;
+	-- (the button goes back to the top once everything is sorted: it may be there from a build which was cancelled)
+	local button = data.CheckForMissingButton;
+	for index=#data.g,1,-1 do
+		if data.g[index] == button then tremove(data.g, index); end
+	end
+	if SortAchievementsPausing(data.g) then return; end
+	tinsert(data.g, 1, button);
+	button.parent = data;
 	data.OnUpdate = nil;
 end
 local function OnUpdateCategorized(data)

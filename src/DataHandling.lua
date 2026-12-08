@@ -672,6 +672,12 @@ app.PauseUpdateIfDue = function()
 		return CancellingUpdate
 	end
 end
+-- Whether PauseUpdateIfDue would pause (or say that the Update was cancelled) right now. For what has to put
+-- something away before it can pause, and doesn't want to do that for nothing.
+app.IsUpdatePauseDue = function()
+	if PauseCheck ~= CheckPause then return end
+	return CancellingUpdate or debugprofilestop() - SliceStarted >= SliceBudget
+end
 -- A full Update of the group which yields the coroutine it is running in (not from inside a pcall) each time
 -- 'isDue' returns true, e.g. a search result built in the background. 'isDue' is called for each group it reaches
 app.TopLevelUpdateGroupPausable = function(group, forceShow, isDue)

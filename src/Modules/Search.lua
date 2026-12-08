@@ -424,40 +424,72 @@ end
 -- Filter flags which the Parser places on a header for all of its content. Cloned headers drop them,
 -- so each cloned Thing takes them from its original parents to stay filtered like in the main list
 local InheritedFilterFields = { "pvp", "pb", "sr" }
+-- Adds one Sourced group to ClonedHierarchyGroups
+local function BuildClonedHierarchySource(source)
+	if Eval_SearchCriteria(source) then
+		-- find/clone the expected parent group in hierarchy
+		local parent = MatchOrCloneParentInHierarchy(source.parent);
+		if parent then
+			-- clone the Thing into the cloned parent
+			local thing = DropFields.g and CreateObject(source, true) or CreateObject(source);
+			-- don't copy in any extra data for the thing which can pull things into groups, or reference other groups
+			if DropFields.sym then thing.sym = nil; end
+			thing.sourceParent = nil;
+			for f=1,#InheritedFilterFields do
+				local field = InheritedFilterFields[f]
+				if thing[field] == nil then
+					thing[field] = GetRelativeRawWithField(source.parent, field)
+				end
+			end
+			-- need to map the cloned Thing also since it may end up being a parent of another Thing
+			ClonedHierarachyMapping[source] = thing;
+			NestObject(parent, thing);
+		elseif parent == nil then
+			-- app.PrintDebug("CloneHierarchy-Fail",source.parent,app:SearchLink(source))
+			app.PrintDebug("Search results are missing expected hierarchy (parent). Ensure searches are performed against hierarchical datasets. ==>",app:SearchLink(source))
+		end
+	-- else app.PrintDebug("Criteria-Fail:",app:SearchLink(source))
+	end
+end
 -- Builds ClonedHierarchyGroups from an array of Sourced groups
 local function BuildClonedHierarchy(sources)
 	-- app.PrintDebug("BSR:Sourced",sources and #sources)
 	if not sources or #sources == 0 then return end
-	local parent, thing;
 	-- for each source of each Thing with the value
-	local source
 	for i=1,#sources do
-		source = sources[i]
-		if Eval_SearchCriteria(source) then
-			-- find/clone the expected parent group in hierarchy
-			parent = MatchOrCloneParentInHierarchy(source.parent);
-			if parent then
-				-- clone the Thing into the cloned parent
-				thing = DropFields.g and CreateObject(source, true) or CreateObject(source);
-				-- don't copy in any extra data for the thing which can pull things into groups, or reference other groups
-				if DropFields.sym then thing.sym = nil; end
-				thing.sourceParent = nil;
-				for f=1,#InheritedFilterFields do
-					local field = InheritedFilterFields[f]
-					if thing[field] == nil then
-						thing[field] = GetRelativeRawWithField(source.parent, field)
-					end
-				end
-				-- need to map the cloned Thing also since it may end up being a parent of another Thing
-				ClonedHierarachyMapping[source] = thing;
-				NestObject(parent, thing);
-			elseif parent == nil then
-				-- app.PrintDebug("CloneHierarchy-Fail",source.parent,app:SearchLink(source))
-				app.PrintDebug("Search results are missing expected hierarchy (parent). Ensure searches are performed against hierarchical datasets. ==>",app:SearchLink(source))
+		BuildClonedHierarchySource(sources[i])
+	end
+end
+-- The same for a search which may pause (see BuildTargettedSearchResponse): building the hierarchy is most of the
+-- time of a search with many results, so it pauses here as well.
+-- Everything a search works with is shared by all searches, and another one can run while this one is paused. So
+-- before it pauses it puts what it has away and leaves empty tables in its place, and takes it back afterwards.
+-- Returns true once it is complete, and nothing when the search was cancelled while it was paused
+local function BuildClonedHierarchyPausable(sources, pause)
+	if not sources or #sources == 0 then return true end
+	local IsDue = app.IsUpdatePauseDue
+	local built = 0
+	for i=1,#sources do
+		BuildClonedHierarchySource(sources[i])
+		built = built + 1
+		if built >= 16 then
+			built = 0
+			if not IsDue or IsDue() then
+				local mainRoot, groups, mapping, drop = MainRoot, ClonedHierarchyGroups, ClonedHierarachyMapping, DropFields
+				local sc, svc, pic, rfc = SearchCriteria, SearchValueCriteria, ParentInclusionCriteria, RecursiveFilterCriteria
+				local esc, esvc, epic, erfc = Eval_SearchCriteria, Eval_SearchValueCriteria, Eval_ParentInclusionCriteria, Eval_RecursiveFilterCriteria
+				local recipes, boe = IncludeUnavailableRecipes, IgnoreBoEFilter
+				ClonedHierarchyGroups, ClonedHierarachyMapping, DropFields = {}, {}, {}
+				SearchCriteria, SearchValueCriteria, ParentInclusionCriteria, RecursiveFilterCriteria = {}, {}, {}, {}
+				if pause() then return end
+				MainRoot, ClonedHierarchyGroups, ClonedHierarachyMapping, DropFields = mainRoot, groups, mapping, drop
+				SearchCriteria, SearchValueCriteria, ParentInclusionCriteria, RecursiveFilterCriteria = sc, svc, pic, rfc
+				Eval_SearchCriteria, Eval_SearchValueCriteria, Eval_ParentInclusionCriteria, Eval_RecursiveFilterCriteria = esc, esvc, epic, erfc
+				IncludeUnavailableRecipes, IgnoreBoEFilter = recipes, boe
 			end
-		-- else app.PrintDebug("Criteria-Fail:",app:SearchLink(source))
 		end
 	end
+	return true
 end
 -- Recursively collects all groups which have the specified field existing
 local function AddSearchGroupsByField(groups, field)
@@ -587,6 +619,20 @@ function app:BuildTargettedSearchResponse(groups, field, value, drop, criteria, 
 		if not collected then return end
 		-- (it may have been paused: another search has had its own MainRoot since)
 		MainRoot = app:GetDatabaseRoot()
+	elseif pause then
+		-- (the Sources are known already. As one list, so that building their hierarchy can pause)
+		local cacheContainer = app.GetRawFieldContainer(field)
+		collected = {}
+		if value then
+			local sources = cacheContainer[value]
+			if sources then
+				for i=1,#sources do collected[#collected + 1] = sources[i] end
+			end
+		else
+			for _,sources in pairs(cacheContainer) do
+				for i=1,#sources do collected[#collected + 1] = sources[i] end
+			end
+		end
 	end
 	-- make sure each set of search results goes into a new container
 	-- otherwise two searches within the same window will replace the first set
@@ -613,7 +659,11 @@ function app:BuildTargettedSearchResponse(groups, field, value, drop, criteria, 
 	-- can only do cache searches if there isn't custom criteria provided if we are actually searching MainRoot
 	local cacheContainer = not criteria and UseCached and app.GetRawFieldContainer(field)
 	if collected then
-		BuildClonedHierarchy(collected);
+		if pause then
+			if not BuildClonedHierarchyPausable(collected, pause) then return end
+		else
+			BuildClonedHierarchy(collected);
+		end
 	elseif cacheContainer then
 		BuildSearchResponseViaCacheContainer(cacheContainer, value);
 	elseif value ~= nil then
