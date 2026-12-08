@@ -2034,6 +2034,22 @@ local function CompletePausedUpdate(self, update)
 		end
 	end
 end
+-- The Awaited Window
+-- The pausable Updates of the windows run one after the other, and the one of a hidden window with a small budget:
+-- nobody is waiting for it. Unless somebody is: a Dynamic Category which was just clicked shows what its window
+-- lists, and without this that click did nothing until every window ahead of it was done. The window which is
+-- awaited goes first, whoever's turn it is, with the budget of a window which is shown.
+local AwaitedWindow, AwaitedUntil = nil, 0
+local AWAITED_SECONDS = 15
+local function IsWindowAwaited(window)
+	return AwaitedWindow == window and GetTimePreciseSec() < AwaitedUntil
+end
+app.IsWindowAwaited = IsWindowAwaited
+-- Says that someone is waiting for the Update of the window, and starts the one it has pending
+app.AwaitWindowUpdate = function(window)
+	AwaitedWindow, AwaitedUntil = window, GetTimePreciseSec() + AWAITED_SECONDS
+	if window.UpdateInBackground then window:UpdateInBackground() end
+end
 local ContinuePausedUpdate
 ContinuePausedUpdate = function(self, update)
 	-- replaced or finished in the meantime
@@ -2045,8 +2061,18 @@ ContinuePausedUpdate = function(self, update)
 		EndEarlyRows(self)
 		return
 	end
+	-- Is someone waiting for another window? Then this frame goes to that one, and this one keeps its turn
+	local awaited = AwaitedWindow
+	if awaited and awaited ~= self then
+		local awaitedUpdate = awaited.__pausedUpdate
+		if awaitedUpdate and IsWindowAwaited(awaited) then
+			ContinuePausedUpdate(awaited, awaitedUpdate)
+			PausedUpdateRunner.RepeatNextFrame()
+			return
+		end
+	end
 	local budget = self.__earlyRows and PAUSED_UPDATE_BUDGET_EARLY_MS or PAUSED_UPDATE_BUDGET_MS
-	if not self:IsShown() then
+	if not self:IsShown() and not IsWindowAwaited(self) then
 		-- nobody is waiting for it
 		if InCombatLockdown() then
 			-- (to the back of the queue: there can be many hidden windows waiting, and a window which is shown

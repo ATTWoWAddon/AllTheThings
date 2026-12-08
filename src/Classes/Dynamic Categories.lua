@@ -241,6 +241,11 @@ local onClickForDynamicCategory = function(row, button)
 	if not o.lazy and button == "LeftButton" and IsControlKeyDown() and not IsShiftKeyDown() and not IsAltKeyDown()
 		and not o.expanded and o.dynamicWindow and o.dynamicWindow.data then
 		-- (collapsing it again is what the list does by itself)
+		local window = o.dynamicWindow;
+		if window.PausableUpdate and app.AwaitWindowUpdate
+			and (window.HasPendingUpdate or window.__pausedUpdate or not window.data.TLUG) then
+			app.AwaitWindowUpdate(window);
+		end
 		ExpandCategoryFully(o);
 		return true;
 	end
@@ -277,7 +282,15 @@ local onClickForDynamicCategory = function(row, button)
 		if button == "RightButton" then
 			window:Toggle();
 			return true;
-		elseif not o.g or #o.g < 1 then
+		end
+		-- Someone is waiting for what this window lists now: its Update goes ahead of the ones of other windows
+		-- (see the Awaited Window in Window Definitions)
+		local data = window.data;
+		if data and window.PausableUpdate and app.AwaitWindowUpdate
+			and (window.HasPendingUpdate or window.__pausedUpdate or not data.TLUG) then
+			app.AwaitWindowUpdate(window);
+		end
+		if not o.g or #o.g < 1 then
 			if not window:IsShown() then
 				RebuildWindowNow(o, window);
 				if activated then
@@ -639,11 +652,33 @@ end
 -- above). Whenever a window has been Updated, the categories of it which show something else take its totals:
 -- whatever the order in which the list and that window were Updated, they end up the same. (An expanded one gets
 -- new copies of what the window lists the next time its rows are drawn, see 'g' above.)
+-- The categories of a window which someone is waiting for take what it has with the next frame: the usual way
+-- (below) has them wait their turn behind the Updates of every other window
+local AwaitedCategories = {};
+local function RebuildAwaitedCategories()
+	local pending = AwaitedCategories;
+	AwaitedCategories = {};
+	for i=1,#pending,2 do
+		RebuildDynamicCategoryWindow(pending[i], pending[i + 1]);
+	end
+end
 app.AddEventHandler("OnWindowUpdated", function(window, suffix, didUpdate)
 	if not didUpdate then return; end
 	local categories = Categories[suffix];
 	local data = categories and window.data;
 	if not data or not window.PausableUpdate or window.HasPendingUpdate or window.__pausedUpdate then return; end
+	if app.IsWindowAwaited and app.IsWindowAwaited(window) then
+		local o
+		for i=1,#categories do
+			o = categories[i];
+			if not o.lazy and rawget(o, "dynamicWindow") == window then
+				AwaitedCategories[#AwaitedCategories + 1] = o;
+				AwaitedCategories[#AwaitedCategories + 1] = window;
+			end
+		end
+		if #AwaitedCategories > 0 then app.CallbackHandlers.Callback(RebuildAwaitedCategories); end
+		return;
+	end
 	local progress, total = data.progress or 0, data.total or 0;
 	local visible = app.GroupVisibilityFilter(data) and true or false;
 	local o
