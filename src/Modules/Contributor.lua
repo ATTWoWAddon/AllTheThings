@@ -976,6 +976,7 @@ MobileDB.GameObject = {
 	  [2844] = true,	-- Tattered Chest
 	  [2845] = true,	-- Tattered Chest
 	  [2849] = true,	-- Battered Chest
+	  [2857] = true,	-- Solid Chest
 	  [2866] = true,	-- Firebloom
 	  [3659] = true,	-- Barrel of Melon Juice
 	  [3662] = true,	-- Food Crate
