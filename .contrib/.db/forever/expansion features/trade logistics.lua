@@ -2,7 +2,7 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 -- The Craftsman's Writ quests by rank (see craftsman's writs.lua), with the reputation each one gives (Dec 8, 2026 hotfixes).
--- Writs are one-time quests, so the tooltip also counts how many of each rank are done and the reputation still left in them.
+-- Writs are one-time quests: the tooltip shows what's done and left per rank and per one-time quest, and the fewest writs to Exalted.
 local JOURNEYMAN_WRITS = {
 	94004, 94212, 94213, 94214, 94215, 94216, 94217, 94218, 94219, 94220, 94221, 94222, 94223, 94224, 94225,
 	94226, 94227, 94228, 94229, 94230, 94231, 94232, 94233, 94234, 94235, 94236, 94237, 94238, 94239, 94240,
@@ -25,36 +25,62 @@ end
 ExportDB.OnTooltipDB.ForTradeLogistics = [[~function(t, tooltipInfo)
 	local reputation = t.reputation or 0;
 	local IsQuestFlaggedCompleted = C_QuestLog.IsQuestFlaggedCompleted;
-	local addRepInfo = _.Modules.FactionData.AddReputationTooltipInfo;
+	local fmt = BreakUpLargeNumbers or tostring;
+	local bonus = _.RaceIndex == 1 and 1.1 or 1;
 	local ranks = {
 		{ "Journeyman", 175, ]] .. WritList(JOURNEYMAN_WRITS) .. [[ },
 		{ "Expert", 225, ]] .. WritList(EXPERT_WRITS) .. [[ },
 		{ "Artisan", 300, ]] .. WritList(ARTISAN_WRITS) .. [[ },
 	};
-	local left = 0;
+	local quests = t.factionID == 2586
+		and { { 98247, "Shipping Label", 2000 }, { 100360, "You're Hired!", 3000 }, { 100362, "Special Deliveries", 4000 } }
+		or { { 98248, "Shipping Label", 2000 }, { 100361, "You're Hired!", 3000 }, { 100363, "Special Deliveries", 4000 } };
+	local exalted = reputation >= 42000;
+	local left, questsLeft = 0, 0;
 	for i=1,#ranks do
 		local rank = ranks[i];
-		local name, rep, ids = rank[1], rank[2], rank[3];
+		local name, ids = rank[1], rank[3];
+		local rep = math.floor(rank[2] * bonus);
 		local done = 0;
 		for j=1,#ids do
 			if IsQuestFlaggedCompleted(ids[j]) then done = done + 1; end
 		end
-		left = left + (#ids - done) * rep;
-		if reputation < 42000 then
-			addRepInfo(tooltipInfo, reputation, "Complete " .. name .. " Writs", rep, 42000);
-		end
-		tooltipInfo[#tooltipInfo + 1] = { left = "   " .. name .. " Writs completed", right = done .. " / " .. #ids, r = 0.8, g = 0.8, b = 0.8 };
+		rank.rep, rank.open = rep, #ids - done;
+		left = left + rank.open * rep;
+		tooltipInfo[#tooltipInfo + 1] = { left = name .. " Writs", right = done .. " / " .. #ids .. ((exalted or rank.open == 0) and "" or ("   +" .. fmt(rank.open * rep))), r = 1, g = 1, b = 1 };
 	end
-	local quests = t.factionID == 2586
-		and { { 98247, "Shipping Label", 2000 }, { 100360, "You're Hired!", 3000 }, { 100362, "Special Deliveries", 4000 } }
-		or { { 98248, "Shipping Label", 2000 }, { 100361, "You're Hired!", 3000 }, { 100363, "Special Deliveries", 4000 } };
 	for i=1,#quests do
 		local quest = quests[i];
 		local done = IsQuestFlaggedCompleted(quest[1]);
-		if not done then left = left + quest[3]; end
-		tooltipInfo[#tooltipInfo + 1] = { left = "Complete " .. quest[2], right = quest[3] .. " " .. _.GetCompletionIcon(done), r = 1, g = 1, b = 1 };
+		local rep = math.floor(quest[3] * bonus);
+		if not done then questsLeft = questsLeft + rep; end
+		tooltipInfo[#tooltipInfo + 1] = { left = quest[2], right = fmt(rep) .. " " .. _.GetCompletionIcon(done), r = 1, g = 1, b = 1 };
 	end
-	tooltipInfo[#tooltipInfo + 1] = { left = "Reputation left in one-time quests", right = tostring(left), r = 1, g = 1, b = 1 };
+	if exalted then return; end
+	left = left + questsLeft;
+	local need = 42000 - reputation;
+	tooltipInfo[#tooltipInfo + 1] = { left = "Reputation left", right = fmt(left), r = 1, g = 1, b = 1 };
+	tooltipInfo[#tooltipInfo + 1] = { left = "Reputation to Exalted", right = fmt(need), r = 1, g = 1, b = 1 };
+	if left < need then
+		tooltipInfo[#tooltipInfo + 1] = { left = "Writs and quests fall " .. fmt(need - left) .. " short of Exalted", r = 1, g = 0.4, b = 0.4 };
+		return;
+	end
+	need = need - questsLeft;
+	if need <= 0 then
+		tooltipInfo[#tooltipInfo + 1] = { left = "Fewest writs to Exalted", right = "none, finish the quests", r = 1, g = 1, b = 1 };
+		return;
+	end
+	local parts, count = {}, 0;
+	for i=#ranks,1,-1 do
+		local rank = ranks[i];
+		if need > 0 and rank.open > 0 then
+			local take = math.min(rank.open, math.ceil(need / rank.rep));
+			need = need - take * rank.rep;
+			count = count + take;
+			parts[#parts + 1] = take .. " " .. rank[1];
+		end
+	end
+	tooltipInfo[#tooltipInfo + 1] = { left = "Fewest writs to Exalted", right = table.concat(parts, ", ") .. " (" .. count .. ")", r = 1, g = 1, b = 1 };
 end]];
 root(ROOTS.ExpansionFeatures, {
 	n(TRADE_LOGISTICS, {
