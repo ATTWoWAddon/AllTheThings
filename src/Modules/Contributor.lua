@@ -1073,6 +1073,7 @@ MobileDB.GameObject = {
 	[177928] = true,	-- Onyxia's Gate
 	[178144] = true,	-- Troll Chest (q:13874 [A], q:6462 [H])
 	[178609] = true,	-- Holiday Snow
+	[178784] = true,	-- Coldtooth Supplies (q:6982 [A], q:5893 [H])
 	[179513] = true,	-- Door
 	[179528] = true,	-- Warpwood Pod
 	[179550] = true,	-- Door

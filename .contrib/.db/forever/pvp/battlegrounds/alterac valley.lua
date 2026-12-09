@@ -475,7 +475,6 @@ battleground(MAP.ALTERAC_VALLEY, {
 				sourceQuest = 8375,	-- Remember Alterac Valley!
 				qg = 15351,	-- Alliance Brigadier General
 				coord = ALLIANCE_BRIGADIER_COORDS,
-				maxReputation = { FACTION_STORMPIKE_GUARD, EXALTED },
 				cost = { { "i", 20560, 3 } },	-- Alterac Valley Mark of Honor
 				races = ALLIANCE_ONLY,
 				repeatable = true,
