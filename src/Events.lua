@@ -502,6 +502,7 @@ app.HandleEvent = HandleEvent
 -- already against one which asks the game, and that many slow steps in a row can go past the budget once)
 local SLICED_HANDLER_BUDGET_MS = 10
 local STRIDE_TARGET_MS, MAX_STRIDE, SLOWEST_DECAY = 1, 16, 0.9
+local math_floor = math.floor
 app.CreateSlicedHandler = function(start, step, finish, budgetMs)
 	budgetMs = budgetMs or SLICED_HANDLER_BUDGET_MS
 	-- 'keys': the noted keys of a table, false for an array or a number. 'source': the table or array, if any
@@ -533,6 +534,7 @@ app.CreateSlicedHandler = function(start, step, finish, budgetMs)
 		end
 		local key, value
 		local checkAt, checked, checkedIndex = index, started, index
+		local stopAt = started + budgetMs
 		local clock, perStep
 		while index <= count do
 			if index >= checkAt then
@@ -542,10 +544,10 @@ app.CreateSlicedHandler = function(start, step, finish, budgetMs)
 					perStep = (clock - checked) / (index - checkedIndex)
 					slowest = slowest * SLOWEST_DECAY
 					if perStep > slowest then slowest = perStep end
-					stride = slowest > 0 and math.floor(STRIDE_TARGET_MS / slowest) or MAX_STRIDE
+					stride = slowest > 0 and math_floor(STRIDE_TARGET_MS / slowest) or MAX_STRIDE
 					if stride > MAX_STRIDE then stride = MAX_STRIDE elseif stride < 1 then stride = 1 end
 				end
-				if clock - started >= budgetMs then break end
+				if clock >= stopAt then break end
 				checked, checkedIndex = clock, index
 				checkAt = index + stride
 			end
