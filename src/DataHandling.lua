@@ -438,6 +438,7 @@ app.UpdateGroups = UpdateGroups;
 local GetTimePreciseSec = GetTimePreciseSec;
 local TopLevelUpdateGroup = function(group, forceShow)
 	-- TODO: Switch to using the DataHandling function "TopLevelUpdateGroup"
+	if not SetThingVisibility then return end	-- filters aren't cached before OnStartup (see below)
 	group.TLUG = GetTimePreciseSec()
 	group.progress = 0;
 	group.total = 0;
@@ -493,6 +494,9 @@ end
 
 -- For directly applying the full Update operation for the top-level data group within a window
 local function TopLevelUpdateGroup(group, forceShow)
+	-- The filters are only cached on OnStartup, which waits for the database to load (progressively by default).
+	-- Other addons can search through ATT before that (e.g. item overlays at login): leave the group as it is until then
+	if not SetThingVisibility then return end
 	group.TLUG = GetTimePreciseSec()
 	-- (results of the filters from before this Update may be out of date by now)
 	if WipeFilterCache then WipeFilterCache() end
