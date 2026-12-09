@@ -495,11 +495,17 @@ app.HandleEvent = HandleEvent
 --                        a number N: 1 to N
 --   step(key, value)   is called for each entry (for a number: with that number twice)
 --   finish()           is called once all of them are done, in a frame of its own unless there is time left
+-- The clock is read every so many steps, not before each one: a step which only asks the game about one SourceID takes
+-- less time than reading the clock does. How many steps go between two readings adjusts to how long the steps take
+-- (STRIDE_MIN_MS to STRIDE_MAX_MS of work between them), up to MAX_STRIDE: hundreds of SourceIDs, or one Artifact.
 local SLICED_HANDLER_BUDGET_MS = 10
+local STRIDE_MIN_MS, STRIDE_MAX_MS, MAX_STRIDE = 0.5, 2, 4096
 app.CreateSlicedHandler = function(start, step, finish, budgetMs)
 	budgetMs = budgetMs or SLICED_HANDLER_BUDGET_MS
 	-- 'keys': the noted keys of a table, false for an array or a number. 'source': the table or array, if any
 	local keys, source, index, count, touched
+	-- (kept from one call to the next: the steps of a handler take about as long each time)
+	local stride = 1
 	return function()
 		local now = GetTimePreciseSec()
 		-- (one which was left unfinished long ago, e.g. by a Reset of the Runner, starts over)
@@ -524,8 +530,24 @@ app.CreateSlicedHandler = function(start, step, finish, budgetMs)
 			index = 1
 		end
 		local key, value
+		local firstIndex, checkAt, checked = index, index, started
+		local clock, since
 		while index <= count do
-			if debugprofilestop() - started >= budgetMs then break end
+			if index >= checkAt then
+				clock = debugprofilestop()
+				-- (the first reading of a frame has no steps behind it to go by)
+				if index > firstIndex then
+					since = clock - checked
+					if since < STRIDE_MIN_MS then
+						if stride < MAX_STRIDE then stride = stride * 2 end
+					elseif since > STRIDE_MAX_MS and stride > 1 then
+						stride = math.floor(stride / 2)
+					end
+				end
+				if clock - started >= budgetMs then break end
+				checked = clock
+				checkAt = index + stride
+			end
 			if keys then
 				key = keys[index]
 				value = source[key]
