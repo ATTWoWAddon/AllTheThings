@@ -500,15 +500,17 @@ app.HandleEvent = HandleEvent
 -- lately (about STRIDE_TARGET_MS of them between two readings), up to MAX_STRIDE: a few SourceIDs, or one Artifact.
 -- (MAX_STRIDE stays small: the steps of one handler can take very different times, e.g. an Artifact which is known
 -- already against one which asks the game, and that many slow steps in a row can go past the budget once)
+-- A handler whose steps all take about as long (e.g. one SourceID each) passes 'batch' instead: the clock is then read
+-- every 'batch' steps, and nothing adjusts.
 local SLICED_HANDLER_BUDGET_MS = 10
 local STRIDE_TARGET_MS, MAX_STRIDE, SLOWEST_DECAY = 1, 16, 0.9
 local math_floor = math.floor
-app.CreateSlicedHandler = function(start, step, finish, budgetMs)
+app.CreateSlicedHandler = function(start, step, finish, budgetMs, batch)
 	budgetMs = budgetMs or SLICED_HANDLER_BUDGET_MS
 	-- 'keys': the noted keys of a table, false for an array or a number. 'source': the table or array, if any
 	local keys, source, index, count, touched
 	-- (kept from one call to the next: the steps of a handler take about as long each time)
-	local stride, slowest = 1, 0
+	local stride, slowest = batch or 1, 0
 	return function()
 		local now = GetTimePreciseSec()
 		-- (one which was left unfinished long ago, e.g. by a Reset of the Runner, starts over)
@@ -540,7 +542,7 @@ app.CreateSlicedHandler = function(start, step, finish, budgetMs)
 			if index >= checkAt then
 				clock = debugprofilestop()
 				-- (the first reading of a frame has no steps behind it to go by)
-				if index > checkedIndex then
+				if not batch and index > checkedIndex then
 					perStep = (clock - checked) / (index - checkedIndex)
 					slowest = slowest * SLOWEST_DECAY
 					if perStep > slowest then slowest = perStep end

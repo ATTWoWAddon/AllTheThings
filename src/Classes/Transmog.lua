@@ -799,13 +799,22 @@ end
 -- until the pass has been through all of them (AccountSources is saved, so a pass which is cut short, by a logout or
 -- an error, would otherwise leave the account's Appearances uncollected until the next full refresh)
 local CurrentCharacterOnly
+-- When the passes are needed: the SourceID pass at login, on a refresh of the collections, and once Appearances are
+-- tracked after not being so; the Unique pass after it, and whenever Completionist or Main Only changes. A change of any
+-- other setting needs neither (what is learned meanwhile updates both tables as it happens)
+local SourcesScanned, SourcesDirty, UniqueModeDone, UniqueModePass
+local function GetUniqueMode()
+	return app.Settings:Get("Completionist") and "Completionist" or (app.Settings:Get("MainOnly") and "MainOnly" or "Unique")
+end
 -- For Unique Mode: grants collection of Appearances which match the Visual of explicitly known SourceIDs if other
 -- criteria (Race/Faction/Class) match as well using ATT info
 local CollectUniqueAppearances = app.CreateSlicedHandler(function()
-	if app.Settings:Get("Completionist") then
+	UniqueModePass = GetUniqueMode()
+	if UniqueModePass == "Completionist" then
 		-- (nothing is unique-collected then)
 		UniqueStaging = nil;
 		wipe(AccountUniqueSources);
+		UniqueModeDone = UniqueModePass
 		return;
 	end
 	-- app.PrintDebug("Unique Refresh",app.MaxSourceID)
@@ -851,6 +860,7 @@ end, function()
 			AccountUniqueSources[sourceID] = count;
 		end
 	end
+	UniqueModeDone = UniqueModePass
 	-- app.PrintDebug("Unique Refresh done")
 end);
 -- Every SourceID which is known explicitly
@@ -870,16 +880,25 @@ end, function(sourceID)
 	end
 end, function()
 	-- app.PrintDebugPrior("Completionist Refresh done")
+	SourcesScanned, SourcesDirty = true, nil
+	-- (the Unique pass follows, as a step of its own)
+	UniqueModeDone = nil
 	app.HandleEvent("OnSourcesCollected")
-end);
--- These events are technically 'refresh' of collections, but they also cause different results on
--- 'new settings' since they literally change the cached collection state of SourceIDs based on current
--- settings... maybe in future we can revise how these work so that changing settings doesn't require
--- a full refresh of all SourceID data when we simply want to adjust which SourceIDs we consider collected
--- for instance, Data.Sources would only change in refresh, with nil or 1 being stored
--- and a separate storage for Unique-collected Sources, then adjusting Transmog class logic to allow referencing
--- the Unique table when in Unique mode? maybe once events are all good it won't really matter
-app.AddEventHandler("OnRecalculate", RefreshAppearanceSources)
+end, nil, 1000);
+-- Runs whichever of the two passes is needed (see SourcesScanned above)
+local function RecalculateAppearances()
+	if not (app.MODE_DEBUG or app.Settings:Get("Thing:Transmog")) then return end
+	if SourcesDirty or not SourcesScanned then
+		RefreshAppearanceSources()
+	elseif UniqueModeDone ~= GetUniqueMode() then
+		CollectUniqueAppearances()
+	end
+end
+-- Data.Sources only holds what the game says is learned (1 or nil), and Unique-collected Sources have a table of their
+-- own (AccountUniqueSources) which the Transmog class reads in Unique mode. So a change of settings only redoes the
+-- Unique pass, and only when the mode changed.
+app.AddEventHandler("OnRefreshCollections", function() SourcesDirty = true end)
+app.AddEventHandler("OnRecalculate", RecalculateAppearances)
 app.AddEventHandler("OnSourcesCollected", CollectUniqueAppearances)
 
 -- Adds necessary SourceID information for Item data into the Harvest variable
