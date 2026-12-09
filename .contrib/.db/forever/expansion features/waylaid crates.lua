@@ -159,7 +159,14 @@ root(ROOTS.ExpansionFeatures, {
 					}),
 					q(93862, {	-- Crate Return
 						description = "Use a Forged Delivery Receipt from an Uncertified Scribe on an empty Waylaid Crate to make a Notarized Shipping Container, then return it to your faction's trade representatives.",
-						timeline = { TIMELINE.CREATED_1_60_1 },
+						aqd = {
+							qg = 256390,	-- Marcy Baker <Inventory Intake>
+							coord = { 9.75, 71.02, MAP.REDRIDGE_MOUNTAINS },
+						},
+						hqd = {
+							qg = 256386,	-- Dokimi <Inventory Intake>
+							coord = { 50.15, 29.35, MAP.THE_BARRENS },
+						},
 						repeatable = true,
 						groups = {
 							objective(1, {	-- Notarized Shipping Container

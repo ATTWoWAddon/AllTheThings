@@ -57,12 +57,15 @@ ExportDB.OnTooltipDB.ForTradeLogistics = [[~function(t, tooltipInfo)
 		tooltipInfo[#tooltipInfo + 1] = { left = quest[2], right = fmt(rep) .. " " .. _.GetCompletionIcon(done), r = 1, g = 1, b = 1 };
 	end
 	if exalted then return; end
+	local crateRep = math.floor(50 * bonus);
+	tooltipInfo[#tooltipInfo + 1] = { left = "Crate Return (repeatable, Friendly+)", right = "+" .. crateRep .. " each", r = 1, g = 1, b = 1 };
 	left = left + questsLeft;
 	local need = 42000 - reputation;
 	tooltipInfo[#tooltipInfo + 1] = { left = "Reputation left", right = fmt(left), r = 1, g = 1, b = 1 };
 	tooltipInfo[#tooltipInfo + 1] = { left = "Reputation to Exalted", right = fmt(need), r = 1, g = 1, b = 1 };
 	if left < need then
 		tooltipInfo[#tooltipInfo + 1] = { left = "Writs and quests fall " .. fmt(need - left) .. " short of Exalted", r = 1, g = 0.4, b = 0.4 };
+		tooltipInfo[#tooltipInfo + 1] = { left = "Crate Returns to make up the rest", right = fmt(math.ceil((need - left) / crateRep)), r = 1, g = 1, b = 1 };
 		return;
 	end
 	need = need - questsLeft;
