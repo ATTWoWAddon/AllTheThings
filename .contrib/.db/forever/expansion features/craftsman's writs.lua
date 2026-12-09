@@ -1103,8 +1103,6 @@ root(ROOTS.ExpansionFeatures, {
 							}),
 						}),
 					}),
-					-- TODO: No Apprentice writs are known yet.
-					i(262887),	-- Sealed Apprentice's Writ
 					i(262888, {	-- Sealed Journeyman's Writ
 						i(264049),	-- Craftsman's Writ: Azure Silk Hood (QS!)
 						i(264045),	-- Craftsman's Writ: Barbaric Gloves (QS!)

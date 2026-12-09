@@ -139,6 +139,7 @@ fp(3206,{collectible=false}),
 fp(3207,{collectible=false}),
 fp(3208,{collectible=false})}),
 s(302227,260704,{b=1,f=4,loc=40}),
+i(262887,{f=55,lvl=10,spellID=1269670}),
 s(313005,281693,{b=1,f=5,loc=40}),
 h(-210,{r=2,g={
 h(-101,{
