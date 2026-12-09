@@ -1665,7 +1665,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 			}),
 			q(99435, {	-- The Great Masquerade
 				qg = 17804,	-- Squire Rowe
-				coord = { 70.2, 85.2, MAP.STORMWIND_CITY },
+				coord = { 74.0, 90.4, MAP.STORMWIND_CITY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 50,
