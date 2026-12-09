@@ -756,9 +756,7 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 						isLimited = true,
 					}),
 					i(16243),	-- Formula: Runed Arcanite Rod (RECIPE!)
-					i(14483, {	-- Pattern: Felcloth Pants (RECIPE!)
-						isLimited = true,
-					}),
+					i(14483),	-- Pattern: Felcloth Pants (RECIPE!)
 				},
 			}),
 			n(12024, {	-- Meliri <Weaponsmith>

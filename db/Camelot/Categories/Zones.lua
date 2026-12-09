@@ -4893,7 +4893,7 @@ n(12022,{coords={
 [1450]={{48.2,40}}},g={
 r(20015,{isLimited=1,itemID=16224,learnedAt=285,requireSkill=333,skillID=2940}),
 r(20051,{b=1,itemID=16243,learnedAt=290,requireSkill=333,skillID=2940}),
-r(18419,{b=1,isLimited=1,itemID=14483,learnedAt=230,requireSkill=197,skillID=2948})}}),
+r(18419,{b=1,itemID=14483,learnedAt=230,requireSkill=197,skillID=2948})}}),
 n(12024,{coords={
 [1450]={{51.2,42.2},{51.2,42.6}}},sym={{"select","itemID",2528,2530,2531,2532,2534,2533,2535,2529}}}),
 n(12029,{coords={
