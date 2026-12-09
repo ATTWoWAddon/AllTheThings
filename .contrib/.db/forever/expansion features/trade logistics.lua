@@ -1,10 +1,66 @@
 -------------------------------------------------------------------
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
+-- The Craftsman's Writ quests by rank (see craftsman's writs.lua), with the reputation each one gives (Dec 8, 2026 hotfixes).
+-- Writs are one-time quests, so the tooltip also counts how many of each rank are done and the reputation still left in them.
+local JOURNEYMAN_WRITS = {
+	94004, 94212, 94213, 94214, 94215, 94216, 94217, 94218, 94219, 94220, 94221, 94222, 94223, 94224, 94225,
+	94226, 94227, 94228, 94229, 94230, 94231, 94232, 94233, 94234, 94235, 94236, 94237, 94238, 94239, 94240,
+	94241, 94242, 94243, 94244, 94245, 94246, 94247, 94248, 94249, 94250, 94251, 94252, 94253, 94254, 94255,
+};
+local EXPERT_WRITS = {
+	94256, 94257, 94258, 94259, 94260, 94261, 94262, 94263, 94264, 94265, 94266, 94267, 94268, 94269, 94270,
+	94271, 94272, 94273, 94274, 94275, 94276, 94277, 94278, 94279, 94280, 94281, 94282, 94283, 94284, 94285,
+	94286, 94287, 94288, 94289, 94290, 94291, 94292, 94293, 94294, 94295, 94296, 94297, 94298, 94299, 94300,
+	94301, 94302, 94303, 94304, 94305, 94306, 94307, 94308, 94309, 94310, 94311, 94312, 94313, 94314, 94315,
+};
+local ARTISAN_WRITS = {
+	94316, 94317, 94318, 94319, 94320, 94321, 94322, 94323, 94324, 94325, 94326, 94327, 94328, 94329, 94330,
+	94331, 94332, 94333, 94334, 94335, 94336, 94337, 94338, 94339, 94340, 94341, 94342, 94343, 94344, 94345,
+	94346, 94347, 94348, 94349, 94350, 94351, 94352, 94353, 94354, 94355, 94356, 94357, 94358, 94359, 94360,
+};
+local function WritList(ids)
+	return "{" .. table.concat(ids, ",") .. "}";
+end
+ExportDB.OnTooltipDB.ForTradeLogistics = [[~function(t, tooltipInfo)
+	local reputation = t.reputation or 0;
+	local IsQuestFlaggedCompleted = C_QuestLog.IsQuestFlaggedCompleted;
+	local addRepInfo = _.Modules.FactionData.AddReputationTooltipInfo;
+	local ranks = {
+		{ "Journeyman", 175, ]] .. WritList(JOURNEYMAN_WRITS) .. [[ },
+		{ "Expert", 225, ]] .. WritList(EXPERT_WRITS) .. [[ },
+		{ "Artisan", 300, ]] .. WritList(ARTISAN_WRITS) .. [[ },
+	};
+	local left = 0;
+	for i=1,#ranks do
+		local rank = ranks[i];
+		local name, rep, ids = rank[1], rank[2], rank[3];
+		local done = 0;
+		for j=1,#ids do
+			if IsQuestFlaggedCompleted(ids[j]) then done = done + 1; end
+		end
+		left = left + (#ids - done) * rep;
+		if reputation < 42000 then
+			addRepInfo(tooltipInfo, reputation, "Complete " .. name .. " Writs", rep, 42000);
+		end
+		tooltipInfo[#tooltipInfo + 1] = { left = "   " .. name .. " Writs completed", right = done .. " / " .. #ids, r = 0.8, g = 0.8, b = 0.8 };
+	end
+	tooltipInfo[#tooltipInfo + 1] = { left = "Reputation left in Craftsman's Writs", right = tostring(left), r = 1, g = 1, b = 1 };
+end]];
 root(ROOTS.ExpansionFeatures, {
 	n(TRADE_LOGISTICS, {
 		timeline = { TIMELINE.ADDED_1_60_1 },
 		groups = {
+			n(FACTIONS, {
+				faction(AZEROTH_COMMERCE_AUTHORITY, {	-- Azeroth Commerce Authority
+					OnTooltip = [[_.OnTooltipDB.ForTradeLogistics]],
+					races = ALLIANCE_ONLY,
+				}),
+				faction(DUROTAR_SUPPLY_AND_LOGISTICS, {	-- Durotar Supply and Logistics
+					OnTooltip = [[_.OnTooltipDB.ForTradeLogistics]],
+					races = HORDE_ONLY,
+				}),
+			}),
 			n(QUESTS, {
 				q(95820, {	-- Karolek
 					sourceQuest = 95819,	-- Sign Me Up! [H]

@@ -158,7 +158,6 @@ faction(1041),	-- Frenzy
 faction(2402),	-- CTF - Flag - Horde
 faction(2403),	-- CTF - Flag - Alliance
 faction(2505),	-- Dragonflight, Chromatic
-faction(2587),	-- Durotar Supply and Logistics
 faction(2588),	-- S03 - Scarlet Crusade Disguise
 faction(2634),	-- Blood Moon
 faction(2641),	-- Emerald Wardens

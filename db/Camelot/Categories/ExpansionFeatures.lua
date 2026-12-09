@@ -1,7 +1,7 @@
 ﻿---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
-local cu,flt,h,hqt,i,inst,n,p,prof,q,qo,r,s,title=_.CreateCurrencyClass,_.CreateFilter,_.CreateCustomHeader,_.CreateHQT,_.CreateItem,_.CreateInstance,_.CreateNPC,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateTitle;
+local cu,faction,flt,h,hqt,i,inst,n,p,prof,q,qo,r,s,title=_.CreateCurrencyClass,_.CreateFaction,_.CreateFilter,_.CreateCustomHeader,_.CreateHQT,_.CreateItem,_.CreateInstance,_.CreateNPC,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateTitle;
 categories.ExpansionFeatures=
 h(-735,{SortPriority=35,g={
 h(-554,{symselector=67,u=3,g={
@@ -538,6 +538,9 @@ i(264145,{f=55,lvl=10}),
 i(264147,{f=55,lvl=10}),
 i(264143,{f=55,lvl=10}),
 i(264152,{f=55,lvl=10})}})}}),
+h(-31,{
+faction(2586,{OnTooltip=_.OnTooltipDB.ForTradeLogistics,r=2}),
+faction(2587,{OnTooltip=_.OnTooltipDB.ForTradeLogistics,r=1})}),
 h(-45,{
 q(95820,{coords={
 [1413]={{49.8,29.4}}},maps={1454},qgs={256388},r=1,sourceQuests={95819}}),

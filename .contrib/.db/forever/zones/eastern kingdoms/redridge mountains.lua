@@ -28,6 +28,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 		}),
 		n(FACTIONS, {
 			faction(2586, {	-- Azeroth Commerce Authority
+				OnTooltip = [[_.OnTooltipDB.ForTradeLogistics]],
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 			}),
