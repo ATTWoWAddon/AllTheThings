@@ -1009,6 +1009,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 				maps = { MAP.HILLSBRAD_FOOTHILLS },
 				races = ALLIANCE_ONLY,
 				lvl = 20,
+				isBreadcrumb = true,
 			}),
 			q(631, {	-- The Thandol Span (1/3)
 				qg = 1075,	-- Rhag Garmason

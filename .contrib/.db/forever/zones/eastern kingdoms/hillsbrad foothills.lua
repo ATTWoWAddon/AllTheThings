@@ -412,6 +412,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 				},
 			}),
 			q(536, {	-- Down the Coast
+				sourceQuests = { 98219 },	-- The Shamed Lieutenant
 				qg = 2228,	-- Lieutenant Farren Orinelle
 				coord = { 51.4, 58.4, MAP.HILLSBRAD_FOOTHILLS },
 				races = ALLIANCE_ONLY,
