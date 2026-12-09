@@ -376,6 +376,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				coord = { 20.6, 71.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/8 Deadwood Tribal Beads
 						provider = { "i", 263439 },	-- Deadwood Tribal Beads
