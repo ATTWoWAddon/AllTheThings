@@ -90,7 +90,8 @@ local function ClearExpandedBelow(group, expanding, visited)
 			visited[o] = true
 			if expanding and o.collapsedByDefault then
 				o.collapsedByDefault = nil
-				o.expanded = false
+				-- (one which was opened by itself stays open, as does what is in it)
+				if not o.expanded then o.expanded = false end
 			else
 				o.expanded = nil
 				ClearExpandedBelow(o, expanding, visited)
@@ -747,7 +748,8 @@ local function HandleExpandSelfAndMatchingSubGroups(group, remaining)
 	local o
 	for i=1,#g do
 		o = g[i]
-		if remaining == (o.total - o.progress) then
+		-- (not one which is only opened by itself: a Dynamic Category lists again what is next to it, e.g. All Recipes)
+		if remaining == (o.total - o.progress) and not o.collapsedByDefault then
 			-- (one which is expanded already keeps how it is)
 			if not o.expanded then o.expanded = 1 end
 			HandleExpandSelfAndMatchingSubGroups(o, remaining)
