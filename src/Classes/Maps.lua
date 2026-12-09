@@ -78,23 +78,8 @@ local function GetCurrentInstanceMapID()
 		end
 	end
 end
-
-local function IsValidRemappedMapID(mapID, inInstance)
-	if not mapID then return false; end
-	local groups = app.GetRawField("mapID", mapID);
-	if groups then
-		for i = 1, #groups do
-			if groups[i].instanceID then
-				return inInstance;
-			end
-		end
-	end
-	return not inInstance;
-end
-
 local CurrentMapID;
 local function CalculateCurrentMapID()
-	local inInstance = IsInInstance();
 	local originalMapID = C_Map_GetBestMapForUnit("player");
 	app.RealMapID = originalMapID
 	-- app.PrintDebug("RealMapID",originalMapID)
@@ -139,7 +124,7 @@ local function CalculateCurrentMapID()
 		if substitutions then
 			for areaID,mapID in pairs(substitutions) do
 				local info = C_Map_GetAreaInfo(areaID);
-				if info and zoneTexts[info] and IsValidRemappedMapID(mapID, inInstance) then
+				if info and zoneTexts[info] then
 					-- app.PrintDebug(" SUBBED (areaID): ", areaID, info, mapID);
 					return mapID;
 				end
@@ -167,7 +152,7 @@ local function CalculateCurrentMapID()
 		end
 		if substitutions then
 			for name,mapID in pairs(substitutions) do
-				if zoneTexts[name] and IsValidRemappedMapID(mapID, inInstance) then
+				if zoneTexts[name] then
 					-- app.PrintDebug(" SUBBED (name): ", name, info, mapID);
 					return mapID;
 				end
@@ -227,13 +212,13 @@ local function CalculateCurrentMapID()
 		for _,remap in pairs(app.MapRemapping) do
 			for areaID,mapID in pairs(remap.areaIDs) do
 				local info = C_Map_GetAreaInfo(areaID);
-				if info and zoneTexts[info] and IsValidRemappedMapID(mapID, inInstance) then
+				if info and zoneTexts[info] then
 					-- app.PrintDebug(" SUBBED (areaID): ", areaID, info, mapID);
 					return mapID;
 				end
 			end
 			for name,mapID in pairs(remap.names) do
-				if zoneTexts[name] and IsValidRemappedMapID(mapID, inInstance) then
+				if zoneTexts[name] then
 					-- app.PrintDebug(" SUBBED (name): ", name, info, mapID);
 					return mapID;
 				end
