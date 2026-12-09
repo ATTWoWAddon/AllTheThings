@@ -1097,6 +1097,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				qg = 1497,	-- Gunther Arcanus
 				qi = 3081,	-- Nether Gem
 				coord = { 68.2, 42.0, TIRISFAL_GLADES },
+				maps = { MAP.UNDERCITY },
 				races = HORDE_ONLY,
 				lvl = 5,
 				groups = {

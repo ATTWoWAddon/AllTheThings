@@ -2014,6 +2014,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				qg = 1497,	-- Gunther Arcanus
 				qi = 3081,	-- Nether Gem
 				coord = { 68.2, 42.0, MAP.TIRISFAL_GLADES },
+				maps = { MAP.UNDERCITY },
 				races = HORDE_ONLY,
 				lvl = 5,
 				groups = {
@@ -2137,6 +2138,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				qs = 268812,	-- Whispering Horror Residue (QS!)
 				cr = 260396,	-- Whispering Horror
 				coord = { 8.6, 60.2, MAP.TIRISFAL_GLADES },
+				maps = { MAP.UNDERCITY },
 				races = HORDE_ONLY,
 				lvl = 7,
 				timeline = { TIMELINE.ADDED_1_60_1 },
