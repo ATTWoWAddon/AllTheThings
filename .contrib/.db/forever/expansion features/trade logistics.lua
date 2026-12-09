@@ -293,9 +293,36 @@ root(ROOTS.ExpansionFeatures, {
 					coord = { 49.6, 29.2, MAP.THE_BARRENS },
 					races = HORDE_ONLY,
 					sym = {{ "select", "itemID",
+						2692,	-- Hot Spices
+						2678,	-- Mild Spices
 						21219,	-- Recipe: Sagefish Delight (RECIPE!)
 						21099,	-- Recipe: Smoked Sagefish (RECIPE!)
+						159,	-- Refreshing Spring Water
+						3713,	-- Soothing Spices
 					}},
+					groups = {
+						i(249888, {	-- Recipe: Calcified Smoothie (RECIPE!)
+							minReputation = { 2587, FRIENDLY },	-- Durotar Supply and Logistics, Friendly.
+							cost = { { "c", 3402, 60 } },	-- x60 Merchant's Favor
+						}),
+						i(249887, {	-- Recipe: Mrrggl Smrrthle (RECIPE!)
+							cost = { { "c", 3402, 30 } },	-- x30 Merchant's Favor
+						}),
+						i(249886, {	-- Recipe: Slimy Smoothie (RECIPE!)
+							cost = { { "c", 3402, 30 } },	-- x30 Merchant's Favor
+						}),
+						i(249889, {	-- Recipe: Spicy Smoothie (RECIPE!)
+							minReputation = { 2587, FRIENDLY },	-- Durotar Supply and Logistics, Friendly.
+							cost = { { "c", 3402, 60 } },	-- x60 Merchant's Favor
+						}),
+						i(249885, {	-- Recipe: Venomous Smoothie (RECIPE!)
+							cost = { { "c", 3402, 30 } },	-- x30 Merchant's Favor
+						}),
+						i(249890, {	-- Recipe: Wicked Smoothie (RECIPE!)
+							minReputation = { 2587, HONORED },	-- Durotar Supply and Logistics, Honored.
+							cost = { { "c", 3402, 90 } },	-- x90 Merchant's Favor
+						}),
+					},
 				}),
 				n(248199, {	-- Beneris <Enchanting>
 					coord = { 49.6, 29.8, MAP.THE_BARRENS },

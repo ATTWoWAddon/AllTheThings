@@ -628,7 +628,13 @@ r(1251734,{b=1,cost={{"c",3402,180}},itemID=250981,learnedAt=285,minReputation={
 r(1251752,{b=1,cost={{"c",3402,180}},itemID=250998,learnedAt=280,minReputation={2587,9000},requireSkill=171,skillID=2937}),
 r(1251748,{b=1,cost={{"c",3402,180}},itemID=250994,learnedAt=275,minReputation={2587,9000},requireSkill=171,skillID=2937})}}),
 n(248198,{coords={
-[1413]={{49.6,29.2}}},r=1,sym={{"select","itemID",21219,21099}}}),
+[1413]={{49.6,29.2}}},r=1,sym={{"select","itemID",2692,2678,21219,21099,159,3713}},g={
+r(1249966,{b=1,cost={{"c",3402,60}},itemID=249888,learnedAt=180,minReputation={2587,3000},requireSkill=185,skillID=2939}),
+r(1249965,{b=1,cost={{"c",3402,30}},itemID=249887,learnedAt=125,requireSkill=185,skillID=2939}),
+r(1249964,{b=1,cost={{"c",3402,30}},itemID=249886,learnedAt=100,requireSkill=185,skillID=2939}),
+r(1249967,{b=1,cost={{"c",3402,60}},itemID=249889,learnedAt=200,minReputation={2587,3000},requireSkill=185,skillID=2939}),
+r(1249963,{b=1,cost={{"c",3402,30}},itemID=249885,learnedAt=25,requireSkill=185,skillID=2939}),
+r(1249968,{b=1,cost={{"c",3402,90}},itemID=249890,learnedAt=250,minReputation={2587,9000},requireSkill=185,skillID=2939})}}),
 n(248199,{coords={
 [1413]={{49.6,29.8}}},r=1,g={
 i(271624,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95946,requireSkill=333,spellID=1289197,g={
