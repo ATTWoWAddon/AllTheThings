@@ -13235,6 +13235,9 @@ q(3822,{coords={
 [1428]={{79.8,45.4}}},lvl=48,qgs={9136},r=1,sourceQuests={3821},g={
 qo(1,{crs={8977},providers={{"i",11058}}}),
 i(11869,{b=1,f=52})}}),
+q(84124,{awp=16001,c={1},coords={
+[1428]={{39.6,28}}},description="Kill orcs around Blackrock Stronghold until you gain Rhythm of War, then /salute at the Altar of Reverence to summon the Revered Champion. Defeating him offers this quest.",lvl=55,qgs={208841},g={
+s(189612,208222,{b=1,c={1},f=22,spellID=418509})}}),
 q(4481,{coords={
 [1428]={{65,23.6}}},cost={{"i",11952,4},{"i",11733,1},{"i",8411,1},{"i",11754,1},{"g",300000}},lvl=50,qgs={9836},repeatable=1,g={
 i(11642,{spellID=15389})}}),

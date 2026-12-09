@@ -904,7 +904,6 @@ q(83986),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(84004),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84008),	-- CLASSIC:A Lesson in Grace	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84017),	-- CLASSIC:A Time to Kill	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84124),	-- CLASSIC:Legacy of Valor	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84125),	-- CLASSIC:Close Enough To Touch	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84126),	-- CLASSIC:Finish the Fight	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84136),	-- CLASSIC:The Beast Master of Moonglade	 TBC:	 WOTLK:	 CATA:	 MOP:

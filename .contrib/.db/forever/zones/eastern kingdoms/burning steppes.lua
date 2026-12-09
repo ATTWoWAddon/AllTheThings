@@ -174,6 +174,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 					i(11869),	-- Sha'ni's Ring
 				},
 			}),
+			q(84124, {	-- Legacy of Valor
+				description = "Kill orcs around Blackrock Stronghold until you gain Rhythm of War, then /salute at the Altar of Reverence to summon the Revered Champion. Defeating him offers this quest.",
+				qg = 208841,	-- Revered Champion
+				coord = { 39.6, 28.0, MAP.BURNING_STEPPES },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				classes = { WARRIOR },
+				lvl = 55,
+				groups = {
+					i(208222),	-- Old Guard Retaliator
+				},
+			}),
 			q(4481, {	-- Libram of Constitution
 				qg = 9836,	-- Mathredis Firestar
 				coord = { 65.0, 23.6, MAP.BURNING_STEPPES },
