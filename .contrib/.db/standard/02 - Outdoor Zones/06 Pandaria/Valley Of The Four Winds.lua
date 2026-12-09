@@ -195,7 +195,32 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 						coord = { 52.7, 52.0, VALLEY_OF_THE_FOUR_WINDS },
 						isDaily = true,
 						groups = {
-							i(79864),	-- Cindergut Pepper (QI!)
+							objective(1, {	-- 0/4 Cindergut Pepper
+								providers = {
+									{ "i", 79864 },	-- Cindergut Pepper
+									{ "o", 210955 },	-- Kunzen Ritual Candle
+								},
+								coord = { 31.6, 39.4, VALLEY_OF_THE_FOUR_WINDS },
+								crs = {
+									59119,	-- Kunzen Ravager
+									59120,	-- Kunzen Rockflinger
+									59121,	-- Kunzen Hunter
+									59122,	-- Kunzen Herdskeeper
+									59123,	-- Kunzen Ritualist
+									59124,	-- Kunzen Collector
+									59125,	-- Kunzen Soupmaster
+									59126,	-- Jokka-Jokka <Hunter-Chief>
+									59127,	-- Kon-Kon <Hunter-Chief>
+									59128,	-- Jim-Jim <Hunter-Chief>
+									59129,	-- Maaka <Hunter-Chief>
+									59130,	-- Teeku <Hunter-Chief>
+									59131,	-- Lor-Lor <Legend-Chief>
+									59132,	-- Rit-Rit <Legend-Chief>
+									59133,	-- Buk-Buk <Legend-Chief>
+									59134,	-- Yammo <Legend-Chief>
+									59135,	-- Bimba <Legend-Chief>
+								},
+							}),
 						},
 					}),
 					q(31486, {	-- Everything I Know About Cooking (A)
@@ -203,14 +228,12 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 							56707,	-- Chin
 							62872,	-- Cranfur the Noodler
 						},
+						qi = 86392,	-- Letter to Sungshin Ironpaw (PQI!)
 						coords = {
 							{ 46.2, 45.4, THE_JADE_FOREST },	-- Chin
 							{ 53.5, 76.4, KRASARANG_WILDS },	-- Cranfur the Noodler
 						},
 						-- this had SQs listed, but it was available to me on an alliance character that had done 0 quests in jade forest, not even the intro, so i think it was an oversight.
-						groups = {
-							i(86392),	-- Letter to Sungshin Ironpaw (QI!)
-						},
 					}),
 					q(31279, {	-- Everything I Know About Cooking (H)
 						qgs = {
@@ -218,13 +241,11 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 							59405,	-- Li Goldendraft
 							65528,	-- Nan Thunderfoot
 						},
+						qi = 86392,	-- Letter to Sungshin Ironpaw (PQI!)
 						coords = {
 							{ 48.1, 34.5, THE_JADE_FOREST },	-- Graceful Swan
 							{ 83.6, 20.2, VALLEY_OF_THE_FOUR_WINDS },	-- Nan Thunderfoot
 							{ 64.2, 61.3, KUN_LAI_SUMMIT },	-- Li Goldendraft
-						},
-						groups = {
-							i(86392),	-- Letter to Sungshin Ironpaw (QI!)
 						},
 					}),
 					q(30332, {	-- Fatty Goatsteak
@@ -233,7 +254,11 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 						coord = { 53.0, 51.3, VALLEY_OF_THE_FOUR_WINDS },
 						isDaily = true,
 						groups = {
-							i(79867),	-- Fatty Goatsteak (QI!)
+							objective(1, {	-- 0/4 Fatty Goatsteak
+								provider = { "i", 79867 },	-- Fatty Goatsteak
+								coord = { 30.2, 44.4, VALLEY_OF_THE_FOUR_WINDS },
+								cr = 59139,	-- Stout Shaghorn
+							}),
 						},
 					}),
 					q(33146, {	-- Noodle Time
@@ -252,7 +277,9 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 						coord = { 53.5, 51.2, VALLEY_OF_THE_FOUR_WINDS },
 						repeatable = true,
 						groups = {
-							i(87557),	-- Bundle of Groceries (QI!)
+							objective(1, {	-- 0/1 Bundle of Groceries
+								provider = { "i", 87557 },	-- Bundle of Groceries
+							}),
 						},
 					}),
 					q(30331, {	-- The Mile-High Grub
@@ -260,8 +287,12 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 						coord = { 52.5, 51.6, VALLEY_OF_THE_FOUR_WINDS },
 						isDaily = true,
 						groups = {
-							i(79895),	-- Master's Pot (QI!)
-							i(79894),	-- Mushan Tail Stew (QI!)
+							objective(1, {	-- 0/20 Mushan Tail Stew
+								providers = {
+									{ "i", 79894 },	-- Mushan Tail Stew
+									{ "i", 79895 },	-- Master's Pot
+								},
+							}),
 						},
 					}),
 					q(30328, {	-- The Thousand-Year Dumpling
@@ -269,7 +300,14 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 						coord = { 52.6, 51.7, VALLEY_OF_THE_FOUR_WINDS },
 						isDaily = true,
 						groups = {
-							i(80133),	-- Preserved Vegetables (QI!)
+							objective(1, {	-- 0/7 Preserved Vegetables
+								providers = {
+									{ "i", 80133 },	-- Preserved Vegetables
+									{ "o", 210956 },	-- Preserved Vegetables
+									{ "o", 210957 },	-- Preserved Vegetables
+								},
+								coord = { 48.5, 18.3, VALLEY_OF_THE_FOUR_WINDS },
+							}),
 						},
 					}),
 					q(30330, {	-- The Truffle Shuffle
@@ -278,8 +316,17 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 						coord = { 53.4, 51.6, VALLEY_OF_THE_FOUR_WINDS },
 						isDaily = true,
 						groups = {
-							i(79833),	-- Shadelight Truffle (QI!)
-							i(80127),	-- Shadelight Truffle Spores (QI!)
+							objective(1, {	-- 0/8 Shadelight Spore planted
+								provider = { "i", 80127 },	-- Shadelight Truffle Spores
+							}),
+							objective(2, {	-- 0/8 Shadelight Truffle
+								providers = {
+									{ "i", 79833 },	-- Shadelight Truffle
+									{ "o", 210810 },	-- Shadelight Truffle
+									{ "o", 210811 },	-- Shadelight Truffle
+									{ "o", 210812 },	-- Shadelight Truffle
+								},
+							}),
 						},
 					}),
 					q(31521, {	-- To Be a Master
@@ -287,6 +334,26 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 						sourceAchievement = 7306,	-- Master of Pandaren Cooking
 						qg = 64231,	-- Sungshin Ironpaw
 						coord = { 53.6, 51.2, VALLEY_OF_THE_FOUR_WINDS },
+						groups = {
+							objective(1, {	-- 0/1 Black Pepper Ribs and Shrimp
+								provider = { "i", 74646 },	-- Black Pepper Ribs and Shrimp
+							}),
+							objective(2, {	-- 0/1 Sea Mist Rice Noodles
+								provider = { "i", 74648 },	-- Sea Mist Rice Noodles
+							}),
+							objective(3, {	-- 0/1 Mogu Fish Stew
+								provider = { "i", 74650 },	-- Mogu Fish Stew
+							}),
+							objective(4, {	-- 0/1 Steamed Crab Surprise
+								provider = { "i", 74653 },	-- Steamed Crab Surprise
+							}),
+							objective(5, {	-- 0/1 Chun Tian Spring Rolls
+								provider = { "i", 74656 },	-- Chun Tian Spring Rolls
+							}),
+							objective(6, {	-- 0/1 Mad Brewer's Breakfast
+								provider = { "i", 75038 },	-- Mad Brewer's Breakfast
+							}),
+						},
 					}),
 				},
 			}),
@@ -298,9 +365,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 					58754,	-- Manglemaw
 					58755,	-- Manglemaw's Mother
 				},
-				groups = {
-					i(79237),	-- Enormous Crocolisk Tail (QI!)
-				},
+				qi = 79237,	-- Enormous Crocolisk Tail (PQI!)
 			}),
 			q(29918, {	-- A Lesson in Bravery
 				sourceQuests = {
@@ -310,7 +375,13 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56312,	-- Shang Thunderfoot
 				coord = { 78.2, 32.8, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(75208),	-- Rancher's Lariat (QI!)
+					objective(1, {	-- 0/1 Great White Plainshawk slain
+						providers = {
+							{ "n", 56171 },	-- Great White Plainshawk
+							{ "i", 75208 },	-- Rancher's Lariat
+						},
+						coord = { 79.4, 30.0, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					i(81824),	-- Hawk Feather Band
 					i(81825),	-- Lariat Loop
 					i(81826),	-- Shepherd's Loop
@@ -324,16 +395,24 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 					29913,	-- The Meat They'll Eat
 				},
 				qg = 56205,	-- Liang Thunderfoot
+				qi = 76100,	-- Wayward Lamb (PQI!)
 				coord = { 75.2, 24.1, VALLEY_OF_THE_FOUR_WINDS },
-				groups = {
-					i(76100),	-- Wayward Lamb (QI!)
-				},
 			}),
 			q(29877, {	-- A Poor Grasp of the Basics
 				sourceQuest = 29907,	-- Chen and Li Li
 				qg = 56440,	-- Muno the Farmhand
 				coord = { 82.7, 21.2, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
+					objective(1, {	-- 0/7 Buried farm equipment found
+						providers = {
+							{ "n", 56146 },	-- Barrow Bush
+							{ "n", 56278 },	-- Barrow Bush
+							{ "n", 56280 },	-- Hoe Tree
+							{ "n", 56151 },	-- Plow Plant
+							{ "n", 56281 },	-- Plow Plant
+							{ "n", 56279 },	-- Rake Tree
+						},
+					}),
 					i(88371),	-- Watermelon Bomb
 				},
 			}),
@@ -342,6 +421,21 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56204,	-- Pang Thunderfoot
 				coord = { 83.7, 21.1, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
+					objective(1, {	-- 0/8 Large virmen slain
+						providers = {
+							{ "n", 55873 },	-- Snagtooth Troublemaker
+							{ "n", 56184 },	-- Snagtooth Virmen
+							{ "n", 56185 },	-- Snagtooth Tool-Grabber
+						},
+						coord = { 83.8, 18.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(2, {	-- 0/18 Virmen Pesterer slain
+						providers = {
+							{ "n", 65504 },	-- Snagtooth Pesterling
+							{ "n", 65508 },	-- Snagtooth Pesterling
+						},
+						coord = { 82.4, 19.2, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					i(81769),	-- Silkmasters' Satin Leggings
 					i(81770),	-- Sunsoaked Legguards
 					i(81771),	-- Huangtze Scale Leggings
@@ -358,14 +452,24 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56714,	-- Master Bruised Paw
 				coord = { 18.3, 31.3, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					o(209953, {	-- Emperor Tern Egg
-						i(76501),	-- Emperor Tern Egg (QI!)
+					objective(1, {	-- 0/10 Emperor Tern Egg
+						providers = {
+							{ "i", 76501 },	-- Emperor Tern Egg
+							{ "o", 209953 },	-- Emperor Tern Egg
+						},
+						coord = { 24.9, 40.0, VALLEY_OF_THE_FOUR_WINDS },
 					}),
-					o(209954, {	-- Whitefisher Crane Egg
-						i(76503),	-- Whitefisher Crane Egg (QI!)
+					objective(2, {	-- 0/4 Whitefisher Crane Egg
+						providers = {
+							{ "i", 76503 },	-- Whitefisher Crane Egg
+							{ "o", 209954 },	-- Whitefisher Crane Egg
+						},
 					}),
-					o(209955, {	-- Hornbill Strider Egg
-						i(76516),	-- Hornbill Strider Egg (QI!)
+					objective(3, {	-- 0/1 Hornbill Strider Egg
+						providers = {
+							{ "i", 76516 },	-- Hornbill Strider Egg
+							{ "o", 209955 },	-- Hornbill Strider Egg
+						},
 					}),
 				},
 			}),
@@ -373,15 +477,27 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				sourceQuest = 29871,	-- Clever Ashyo
 				qg = 56113,	-- Clever Ashyo
 				coord = { 61.2, 34.2, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/1 Ashyo's Vision
+						provider = { "n", 56113 },	-- Clever Ashyo
+						coord = { 61.2, 34.2, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(29914, {	-- Back to the Sty
 				sourceQuest = 29912,	-- The Fabular Miss Fanny
 				qg = 56205,	-- Liang Thunderfoot
 				coord = { 75.2, 24.0, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(75271),	-- Jian (QI!)
-					i(75272),	-- Ling (QI!)
-					i(75273),	-- Smelly (QI!)
+					objective(1, {	-- 0/1 Jian
+						provider = { "i", 75271 },	-- Jian
+					}),
+					objective(2, {	-- 0/1 Ling
+						provider = { "i", 75272 },	-- Ling
+					}),
+					objective(3, {	-- 0/1 Smelly
+						provider = { "i", 75273 },	-- Smelly
+					}),
 				},
 			}),
 			q(30172, {	-- Barreling Along
@@ -390,23 +506,41 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 					56474,	-- Mudmug
 					58785,
 				},
+				groups = {
+					objective(1, {	-- 0/1 Lead Mudmug back to Halfhill
+						provider = { "n", 58341 },	-- Mudmug
+					}),
+				},
 			}),
 			q(30077, {	-- Barrels, Man
 				sourceQuest = 30074,	-- Knocking on the Door
 				qg = 56138,	-- Li Li
 				coord = { 32.3, 68.5, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/7 Barreled Pandaren freed
+						provider = { "n", 57662 },	-- Barreled Pandaren
+						coord = { 32.8, 67.2, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(29757, {	-- Bottletoads
 				qg = 56773,	-- Yan
 				coord = { 60.6, 33.7, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(76727),	-- Slimy Bottle (QI!)
+					objective(1, {	-- 0/8 Toad Eggs Scooped
+						provider = { "i", 76727 },	-- Slimy Bottle
+					}),
 				},
 			}),
 			q(29952, {	-- Broken Dreams
 				sourceQuest = 29950,	-- Li Li's Day Off
 				qg = 56133,	-- Chen Stormstout
 				coord = { 68.8, 43.4, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/1 Listen to Chen's story
+						provider = { "n", 56680 },	-- Uncle Gao
+					}),
+				},
 			}),
 			q(29907, {	-- Chen and Li Li
 				sourceQuests = {
@@ -422,6 +556,14 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				},
 				qg = 56133,	-- Chen Stormstout
 				coord = { 86.0, 22.2, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/1 Follow Chen and Li Li to Pang's Stead
+						providers = {
+							{ "n", 56343 },	-- Chen Stormstout
+							{ "n", 56344 },	-- Li Li
+						},
+					}),
+				},
 			}),
 			q(30046, {	-- Chen's Resolution
 				sourceQuests = {
@@ -435,6 +577,20 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 			q(32045, {	-- Children of the Water
 				qg = 64315,	-- Stonecarver Mac
 				coord = { 55.1, 47.4, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/1 Kracor slain
+						provider = { "n", 67128 },	-- Kracor <Songstress of the Glade>
+						coord = { 55.8, 33.8, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(2, {	-- 0/1 Thundergill slain
+						provider = { "n", 67125 },	-- Thundergill
+						coord = { 54.6, 25.6, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(3, {	-- 0/1 Succula slain
+						provider = { "n", 67099 },	-- Succula <Waterbite Widow>
+						coord = { 51.2, 26.8, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(30078, {	-- Cleaning House
 				sourceQuests = {
@@ -445,6 +601,18 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56133,	-- Chen Stormstout
 				coord = { 83.6, 21.5, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
+					objective(1, {	-- 0/1 Eddy slain
+						provider = { "n", 58014 },	-- Eddy
+						coord = { 34.0, 70.6, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(2, {	-- 0/1 Jooga slain
+						provider = { "n", 58015 },	-- Jooga
+						coord = { 34.4, 70.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(3, {	-- 0/1 Fizzy Yellow Alemental slain
+						provider = { "n", 58017 },	-- Fizzy Yellow Alemental
+						coord = { 38.8, 69.6, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					i(81742),	-- Silkmasters' Satin Hood
 					i(81743),	-- Sunsoaked Helm
 					i(81744),	-- Huangtze Scale Helm
@@ -461,6 +629,13 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56133,	-- Chen Stormstout
 				coord = { 32.1, 68.3, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
+					objective(1, {	-- 0/10 Ale-Addled Hozen or Mischievous Virmen slain
+						providers = {
+							{ "n", 57672 },	-- Ale-Addled Hozen
+							{ "n", 57671 },	-- Mischievous Virmen
+						},
+						coord = { 32.2, 67.6, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					i(81834),	-- Silkspawn Wing
 					i(81835),	-- Plainshawk Feather
 					i(81836),	-- Lucky "Rabbit's" Foot
@@ -477,7 +652,9 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56138,	-- Li Li
 				coord = { 68.9, 43.3, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(76370),	-- Orange-Painted Turnip (QI!)
+					objective(1, {	-- 0/12 Virmen tricked with Orange-Painted Turnip
+						provider = { "i", 76370 },	-- Orange-Painted Turnip
+					}),
 					i(88376),	-- Orange Painted Turnip (TOY!)
 				},
 			}),
@@ -492,13 +669,47 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 57401,	-- Mung-Mung
 				coord = { 44.2, 34.2, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(77379),	-- Virmen Tooth (QI!)
+					objective(1, {	-- 0/100 Virmen Tooth
+						provider = { "i", 77379 },	-- Virmen Tooth
+						coord = { 43.6, 35.0, VALLEY_OF_THE_FOUR_WINDS },
+						crs = {
+							57413,	-- Springtail Gnasher
+							57415,	-- Springtail Leaper
+							66229,	-- Springtail Thumper
+							66264,	-- Springtail Digger
+						},
+					}),
 				},
 			}),
 			q(29982, {	-- Evacuation Orders
 				qg = 56720,	-- Loon Mai
 				coord = { 19.5, 56.9, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
+					objective(1, {	-- 0/1 Evacuate the Blacksoil family
+						provider = { "n", 57120 },	-- Wei Blacksoil
+						coord = { 7.2, 54.8, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(2, {	-- 0/1 Evacuate the Spadepaw family
+						providers = {
+							{ "n", 57121 },	-- Feng Spadepaw
+							{ "n", 57122 },	-- Shu-Li Spadepaw
+						},
+						coord = { 12.8, 55.6, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(3, {	-- 0/1 Evacuate the Greentill family
+						providers = {
+							{ "n", 57123 },	-- Haiyun Greentill
+							{ "n", 57124 },	-- Ying Greentill
+						},
+						coord = { 15.8, 56.2, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(4, {	-- 0/1 Evacuate the Marlfur family
+						providers = {
+							{ "n", 57126 },	-- Zhang Marlfur
+							{ "n", 57127 },	-- Mia Marlfur
+						},
+						coord = { 15.4, 54.8, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					i(88027),	-- Silkmasters' Satin Pauldrons
 					i(88026),	-- Sunsoaked Pauldron
 					i(88025),	-- Huangtze Scale Pauldrons
@@ -526,6 +737,15 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				sourceQuest = 30183,	-- Stalker Mastery
 				qg = 63822,	-- Tani
 				coord = { 16.2, 82.5, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/15 Sly Fox slain
+						providers = {
+							{ "n", 58548 },	-- Sly Fox
+							{ "n", 58549 },	-- Sly Pup
+						},
+						coord = { 19.8, 77.6, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(32035, {	-- Got Silk?
 				qg = 59585,	-- Lolo Lio
@@ -538,7 +758,9 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 62377,	-- Gardener Fran
 				coord = { 48.3, 33.4, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(77281),	-- Fran's Watering Can (QI!)
+					objective(1, {	-- 0/60 Vegetable watered
+						provider = { "i", 77281 },	-- Fran's Watering Can
+					}),
 					i(81844),	-- Gardener's Sickle
 					i(81845),	-- Gardener's Wand
 					i(81846),	-- Fran's Spear
@@ -560,10 +782,12 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 57211,	-- Grainlord Kai
 				coord = { 52.7, 62.9, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					o_repeated({
-						i(77033),	-- Sack of Grain (QI!)
-						o(210001),	-- Stolen Malt Sack
-						o(210002),	-- Stolen Barley Sack
+					objective(1, {	-- 0/8 Sack of Grain
+						providers = {
+							{ "i", 77033 },	-- Sack of Grain
+							{ "o", 210001 },	-- Stolen Malt Sack
+							{ "o", 210002 },	-- Stolen Barley Sack
+						},
 					}),
 				},
 			}),
@@ -571,6 +795,14 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				sourceQuest = 29918,	-- A Lesson in Bravery
 				qg = 56133,	-- Chen Stormstout
 				coord = { 75.3, 35.5, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/1 Escort Chen and Li Li
+						providers = {
+							{ "n", 56571 },	-- Chen Stormstout
+							{ "n", 56572 },	-- Li Li
+						},
+					}),
+				},
 			}),
 			q(29758, {	-- Guess Whose Back
 				provider = { "i", 83767 },	-- Krosh's Back
@@ -598,6 +830,20 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				sourceQuest = 30046,	-- Chen's Resolution
 				qg = 56133,	-- Chen Stormstout
 				coord = { 55.9, 49.4, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/1 Speak with Gardener Fran
+						provider = { "n", 62377 },	-- Gardener Fran
+						coord = { 48.2, 33.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(2, {	-- 0/1 Speak with Gai Lan
+						provider = { "n", 57385 },	-- Gai Lan
+						coord = { 38.6, 51.6, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(3, {	-- 0/1 Speak with Den Mudclaw
+						provider = { "n", 62385 },	-- Den Mudclaw
+						coord = { 44.2, 34.2, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(30653, {	-- It Does You No Good In The Keg
 				sourceQuest = 29990,	-- Training and Discipline
@@ -638,6 +884,18 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56133,	-- Chen Stormstout
 				coord = { 68.9, 43.2, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
+					objective(1, {	-- 0/1 Aiyu the Skillet slain
+						provider = { "n", 56520 },	-- Aiyu the Skillet
+						coord = { 68.2, 38.0, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(2, {	-- 0/1 Jinanya the Clawblade slain
+						provider = { "n", 56513 },	-- Jinanya the Clawblade
+						coord = { 66.6, 38.6, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(3, {	-- 0/1 Frenzyhop slain
+						provider = { "n", 56514 },	-- Frenzyhop
+						coord = { 64.4, 40.8, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					i(88375),	-- Turnip Punching Bag (TOY!)
 				},
 			}),
@@ -660,7 +918,15 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56138,	-- Li Li
 				coord = { 68.8, 43.4, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(76350),	-- Li Li's Wishing-Stone (QI!)
+					objective(1, {	-- 0/1 Bring Li Li to the Silken Fields
+						provider = { "i", 76350 },	-- Li Li's Wishing-Stone
+					}),
+					objective(2, {	-- 0/1 Bring Li Li to New Cifera
+						provider = { "i", 76350 },	-- Li Li's Wishing-Stone
+					}),
+					objective(3, {	-- 0/1 Bring Li Li to Huangtze Falls
+						provider = { "i", 76350 },	-- Li Li's Wishing-Stone
+					}),
 				},
 			}),
 			q(29872, {	-- Lin Tenderpaw
@@ -680,6 +946,12 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				sourceQuest = 29915,	-- A Neighbor's Duty
 				qg = 56208,	-- Francis the Shepherd Boy
 				coord = { 78.2, 32.9, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/1 Lupello slain
+						provider = { "n", 56357 },	-- Lupello
+						coord = { 81.6, 39.8, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(30058, {	-- Mothallus!
 				sourceQuests = {
@@ -689,6 +961,10 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 57407,	-- Master Goh
 				coord = { 63.6, 58.5, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
+					objective(1, {	-- 0/1 Bait and Kill Mothallus
+						provider = { "n", 57421 },	-- Mothallus
+						coord = { 64.4, 57.8, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					i(88034),	-- Sunsoaked Vest
 					i(88033),	-- Huangtze Scale Vest
 					i(88032),	-- Paoquan Vest
@@ -703,9 +979,12 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56474,	-- Mudmug
 				coord = { 68.7, 43.1, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(76362),	-- Mudmug's Vial (QI!)
-					o(209921, {	-- Muddy Water
-						i(76356),	-- Stoppered Vial of Muddy Water (QI!)
+					objective(1, {	-- 0/1 Stoppered Vial of Muddy Water
+						providers = {
+							{ "i", 76356 },	-- Stoppered Vial of Muddy Water
+							{ "i", 76362 },	-- Mudmug's Vial
+							{ "o", 209921 },	-- Muddy Water
+						},
 					}),
 					i(81778),	-- Silkmasters' Satin Treads
 					i(81779),	-- Sunsoaked Footguards
@@ -721,13 +1000,26 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 			q(30181, {	-- Mushan Mastery
 				qg = 58422,	-- Hemet Nesingwary Jr.
 				coord = { 16.1, 82.6, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/15 Dustback Mushan slain
+						providers = {
+							{ "n", 58424 },	-- Dustback Mushan
+							{ "n", 58427 },	-- Young Dustback Mushan
+						},
+						coord = { 14.4, 76.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(30184, {	-- Mushan Mastery: Darkhide
 				sourceQuest = 30181,	-- Mushan Mastery
 				qg = 58421,	-- Hemet Nesingwary
 				coord = { 16.0, 82.5, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(79058),	-- Darkhide's Head (QI!)
+					objective(1, {	-- 0/1 Darkhide's Head
+						provider = { "i", 79058 },	-- Darkhide's Head
+						coord = { 26.0, 75.6, VALLEY_OF_THE_FOUR_WINDS },
+						cr = 58435,	-- Darkhide
+					}),
 					i(81854),	-- Mushan Chopper
 					i(81855),	-- Darkhide Blade
 					i(81856),	-- Safari Defender
@@ -744,18 +1036,33 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				timeline = { ADDED_5_2_0 },
 				requireSkill = FISHING,
 				groups = {
-					i(74866),	-- Golden Carp
+					objective(1, {	-- 0/5 Golden Carp
+						provider = { "i", 74866 },	-- Golden Carp
+					}),
 				},
 			})),
 			q(30030, {	-- Out of Sprite
 				sourceQuest = 30048,	-- Li Li and the Grain
 				qg = 57209,	-- Grainer Pan
+				groups = {
+					objective(1, {	-- 0/1 Cornan slain
+						provider = { "n", 57213 },	-- Cornan <The Barley Barbarian>
+						coord = { 51.4, 64.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(30186, {	-- Parental Mastery
 				sourceQuest = 30185,	-- Tortoise Mastery
 				qg = 58422,	-- Hemet Nesingwary Jr.
 				coord = { 19.9, 75.6, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
+					objective(1, {	-- 0/1 Rescue Hemet Nesingwary Jr.
+						providers = {
+							{ "n", 58439 },	-- Torjar's Bane
+							{ "n", 58461 },	-- Hemet Nesingwary Jr.
+						},
+						coord = { 24.4, 74.6, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					i(81819),	-- Band of the Big Thing o' the Deep
 					i(81820),	-- Band of the Dance Ritual
 					i(81821),	-- Nesingwary's Signet
@@ -767,20 +1074,35 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				sourceQuest = 29915,	-- A Neighbor's Duty
 				qg = 56208,	-- Francis the Shepherd Boy
 				coord = { 78.2, 32.9, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/5 Thieving Plainshawk slain
+						provider = { "n", 56034 },	-- Thieving Plainshawk
+						coord = { 77.6, 32.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(2, {	-- 0/6 Thieving Wolf slain
+						providers = {
+							{ "n", 56106 },	-- Thieving Wolf
+							{ "n", 56357 },	-- Lupello
+						},
+						coord = { 80.6, 34.8, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(29911, {	-- Practically Perfect Produce
 				sourceQuest = 29940,	-- Taking a Crop
 				qg = 56207,	-- Ang Thunderfoot
+				qi = 76110,	-- Crate of Fresh Produce (PQI!)
 				coord = { 81.4, 24.9, VALLEY_OF_THE_FOUR_WINDS },
-				groups = {
-					i(76110),	-- Crate of Fresh Produce (QI!)
-				},
 			}),
 			q(29910, {	-- Rampaging Rodents
 				sourceQuest = 29909,	-- Low Turnip Turnout
 				qg = 56465,	-- Ana Thunderfoot
 				coord = { 82.6, 26.2, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
+					objective(2, {	-- 0/6 Marmot Hole filled
+						provider = { "o", 209835 },	-- Marmot Hole
+						coord = { 82.5, 26.1, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					i(88370),	-- Puntable Marmot (TOY!)
 				},
 			}),
@@ -794,6 +1116,13 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 57408,	-- Mina Mudclaw
 				coord = { 41.3, 38.2, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
+					objective(1, {	-- 0/1 Bring Mina Mudclaw home to her father
+						providers = {
+							{ "n", 57408 },	-- Mina Mudclaw
+							{ "n", 57423 },	-- Mina Mudclaw
+						},
+						coord = { 41.2, 38.2, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					i(81751),	-- Silkmasters' Satin Mantle
 					i(81752),	-- Sunsoaked Spaulder
 					i(81753),	-- Huangtze Scale Spaulders
@@ -809,6 +1138,10 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56802,	-- Zhang Yue
 				coord = { 59.8, 27.8, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
+					objective(1, {	-- 0/16 Razorback Snapper slain
+						provider = { "n", 56832 },	-- Razorback Snapper
+						coord = { 62.8, 27.6, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					i(81805),	-- Silkmasters' Satin Cuffs
 					i(81806),	-- Sunsoaked Bindings
 					i(81807),	-- Huangtze Scale Armbands
@@ -824,6 +1157,10 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 63822,	-- Tani
 				coord = { 16.2, 82.5, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
+					objective(1, {	-- 0/15 Gorge Stalker slain
+						provider = { "n", 58432 },	-- Gorge Stalker
+						coord = { 14.8, 79.6, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					i(84320),	-- Hemet's Satin Leggings
 					i(84321),	-- Hemet's Hide Legguards
 					i(84322),	-- Hemet's Ringmail Leggings
@@ -842,19 +1179,35 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				},
 				qg = 58434,	-- Matt "Lucky" Gotcher
 				coord = { 15.9, 82.2, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/10 Wilderland Stag slain
+						providers = {
+							{ "n", 58489 },	-- Wilderland Stag
+							{ "n", 58490 },	-- Wilderland Doe
+						},
+						coord = { 24.4, 81.2, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(29981, {	-- Stemming the Swarm
 				sourceQuest = 29872,	-- Lin Tenderpaw
 				qg = 56111,	-- Lin Tenderpaw
 				coord = { 19.9, 56.9, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/14 Ik'thik mantid slain
+						providers = {
+							{ "n", 57195 },	-- Ik'thik Swiftclaw
+							{ "n", 57196 },	-- Ik'thik Wingblade
+						},
+						coord = { 10.8, 56.6, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(30117, {	-- Stoneplow Thirsts
 				sourceQuest = 30078,	-- Cleaning House
 				qg = 61026,	-- Emmi
+				qi = 81393,	-- Chen's Full Keg (PQI!)
 				coord = { 36.2, 68.4, VALLEY_OF_THE_FOUR_WINDS },
-				groups = {
-					i(81393),	-- Chen's Full Keg (QI!)
-				},
 			}),
 			q(30055, {	-- Stormstout's Hops
 				sourceQuests = {
@@ -873,17 +1226,41 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				},
 				qg = 57198,	-- Guard Captain Oakenshield
 				coord = { 11.6, 49.5, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/1 Ik'thik Bloodrager slain
+						provider = { "n", 59887 },	-- Ik'thik Bloodrager
+						coord = { 9.0, 54.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(2, {	-- 0/1 Ik'thik Incubator slain
+						provider = { "n", 59890 },	-- Ik'thik Incubator
+						coord = { 8.8, 51.2, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(3, {	-- 0/1 Ik'thik Tendon-Slicer slain
+						provider = { "n", 59888 },	-- Ik'thik Tendon-Slicer
+						coord = { 9.6, 53.8, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(4, {	-- 0/1 Ik'thik Fearmonger slain
+						provider = { "n", 59889 },	-- Ik'thik Fearmonger
+						coord = { 9.4, 58.0, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(29940, {	-- Taking a Crop
 				sourceQuest = 29909,	-- Low Turnip Turnout
 				qg = 56207,	-- Ang Thunderfoot
 				coord = { 81.4, 24.9, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					o(209891, {	-- Stolen Turnip
-						i(76297),	-- Stolen Turnip (QI!)
+					objective(1, {	-- 0/5 Stolen Turnip
+						providers = {
+							{ "i", 76297 },	-- Stolen Turnip
+							{ "o", 209891 },	-- Stolen Turnip
+						},
 					}),
-					o(209892, {	-- Stolen Watermelon
-						i(76298),	-- Stolen Watermelon (QI!)
+					objective(2, {	-- 0/5 Stolen Watermelon
+						providers = {
+							{ "i", 76298 },	-- Stolen Watermelon
+							{ "o", 209892 },	-- Stolen Watermelon
+						},
 					}),
 					i(81796),	-- Silkmasters' Satin Gloves
 					i(81797),	-- Sunsoaked Gloves
@@ -900,14 +1277,35 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				sourceQuest = 30048,	-- Li Li and the Grain
 				qg = 56138,	-- Li Li
 				coord = { 52.7, 62.8, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/1 Aged Grain
+						provider = { "o", 210021 },	-- Aged Grain
+						coord = { 51.2, 60.9, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(2, {	-- 0/1 Light Grain
+						provider = { "o", 210024 },	-- Light Grain
+						coord = { 53.7, 63.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(3, {	-- 0/1 Malted Grain
+						provider = { "o", 210023 },	-- Malted Grain
+						coord = { 50.8, 62.0, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(4, {	-- 0/1 Fresh Grain
+						provider = { "o", 210022 },	-- Fresh Grain
+						coord = { 53.6, 64.5, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(29992, {	-- Tenderpaw By Name, Tender Paw By Reputation
 				sourceQuest = 29984,	-- Unyielding Fists: Trial of Bamboo
 				qg = 56111,	-- Lin Tenderpaw
 				coord = { 18.1, 31.1, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					o(209952, {	-- Jademoon
-						i(76499),	-- Jademoon Leaf (QI!)
+					objective(1, {	-- 0/18 Jademoon Leaf
+						providers = {
+							{ "i", 76499 },	-- Jademoon Leaf
+							{ "o", 209952 },	-- Jademoon
+						},
 					}),
 				},
 			}),
@@ -930,14 +1328,23 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56204,	-- Pang Thunderfoot
 				coord = { 83.7, 21.0, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					o(209844, {	-- Ang's Giant Pink Turnip
-						i(75259),	-- Ang's Giant Pink Turnip (QI!)
+					objective(1, {	-- 0/1 Launch a pink turnip
+						providers = {
+							{ "i", 75259 },	-- Ang's Giant Pink Turnip
+							{ "o", 209844 },	-- Ang's Giant Pink Turnip
+						},
 					}),
-					o(209843, {	-- Ang's Summer Watermelon
-						i(75258),	-- Ang's Summer Watermelon (QI!)
+					objective(2, {	-- 0/1 Launch a watermelon
+						providers = {
+							{ "i", 75258 },	-- Ang's Summer Watermelon
+							{ "o", 209843 },	-- Ang's Summer Watermelon
+						},
 					}),
-					o(209842, {	-- Pang's Extra-Spicy Tofu
-						i(75256),	-- Pang's Extra-Spicy Tofu (QI!)
+					objective(3, {	-- 0/1 Launch the Extra-Spicy Tofu
+						providers = {
+							{ "i", 75256 },	-- Pang's Extra-Spicy Tofu
+							{ "o", 209842 },	-- Pang's Extra-Spicy Tofu
+						},
 					}),
 				},
 			}),
@@ -946,7 +1353,11 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56474,	-- Mudmug
 				coord = { 32.3, 68.3, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(77471),	-- Spritewater Essence (QI!)
+					objective(1, {	-- 0/3 Spritewater Essence
+						provider = { "i", 77471 },	-- Spritewater Essence
+						coord = { 36.8, 68.8, VALLEY_OF_THE_FOUR_WINDS },
+						cr = 57673,	-- Curious Water Sprite
+					}),
 				},
 			}),
 			q(30056, {	-- The Farmer's Daughter
@@ -959,7 +1370,9 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				sourceQuest = 29577,	-- Ashyo's Vision
 				qg = 56802,	-- Zhang Yue
 				groups = {
-					i(76973),	-- Sprig of Dreamleaf (QI!)
+					objective(1, {	-- 0/1 Sprig of Dreamleaf
+						provider = { "i", 76973 },	-- Sprig of Dreamleaf
+					}),
 				},
 			}),
 			q(30628, {	-- The Gratitude of Stoneplow
@@ -981,6 +1394,10 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				sourceQuest = 30049,	-- Doesn't Hold Water
 				qg = 56474,	-- Mudmug
 				groups = {
+					objective(1, {	-- 0/1 Speak to Mudmug
+						provider = { "n", 56474 },	-- Mudmug
+						coord = { 68.6, 43.2, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					i(81839),	-- Embrace of Trees
 					i(81840),	-- Dustback Cloak
 					i(81841),	-- Tawnyhide Cape
@@ -1005,7 +1422,9 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 59855,	-- Mei Barrelbottom
 				coord = { 18.0, 56.5, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(80337),	-- Ken-Ken's Mask (QI!)
+					objective(1, {	-- 0/5 Use Ken-Ken's Mask on Ik'thik Wing Commander
+						provider = { "i", 80337 },	-- Ken-Ken's Mask
+					}),
 				},
 			}),
 			q(29913, {	-- The Meat They'll Eat
@@ -1013,8 +1432,16 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56205,	-- Liang Thunderfoot
 				coord = { 75.2, 24.0, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(75275),	-- Mushan Shoulder Steak (QI!)
-					i(75276),	-- Turtle Meat Scrap (QI!)
+					objective(1, {	-- 0/4 Mushan Shoulder Steak
+						provider = { "i", 75275 },	-- Mushan Shoulder Steak
+						coord = { 70.8, 24.2, VALLEY_OF_THE_FOUR_WINDS },
+						cr = 56239,	-- Adolescent Mushan
+					}),
+					objective(2, {	-- 0/80 Turtle Meat Scrap
+						provider = { "i", 75276 },	-- Turtle Meat Scrap
+						coord = { 67.8, 28.6, VALLEY_OF_THE_FOUR_WINDS },
+						cr = 56256,	-- Wyrmhorn Turtle
+					}),
 					i(88018),	-- Thunderfoot Heavy Cap
 					i(88017),	-- Sunsong Armored Cap
 					i(88016),	-- Paoquan Burnished Cap
@@ -1029,6 +1456,16 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 			q(30059, {	-- The Moth Rebellion
 				qg = 57424,	-- Journeyman Chu
 				coord = { 63.5, 58.4, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/6 Mutated Silkmoth slain
+						provider = { "n", 57422 },	-- Mutated Silkmoth <Brood of Mothallus>
+						coord = { 64.6, 56.6, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(2, {	-- 0/8 Tiny Mutated Silkmoth slain
+						provider = { "n", 65984 },	-- Tiny Mutated Silkmoth <Brood of Mothallus>
+						coord = { 64.0, 56.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(30032, {	-- The Quest for Better Barley
 				sourceQuests = {
@@ -1039,7 +1476,13 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 57211,	-- Grainlord Kai
 				coord = { 52.7, 63.0, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(77034),	-- Malted Cave Barley (QI!)
+					objective(1, {	-- 0/1 Use the Cliff Harness
+						provider = { "o", 210039 },	-- Rappelling Rope
+						coord = { 51.3, 77.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(2, {	-- 0/1 Malted Cave Barley
+						provider = { "i", 77034 },	-- Malted Cave Barley
+					}),
 					i(81787),	-- Silkmasters' Satin Cord
 					i(81788),	-- Sunsoaked Belt
 					i(81789),	-- Huangtze Scale Waistguard
@@ -1056,6 +1499,13 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 59856,	-- Master Bruised Paw
 				coord = { 17.9, 55.7, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
+					objective(1, {	-- 0/1 Ik'thik Colossus slain
+						providers = {
+							{ "n", 56703 },	-- Ik'thik Colossus
+							{ "n", 60071 },	-- Ik'thik Colossus
+						},
+						coord = { 6.4, 55.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					ach(7502),	-- Savior of Stoneplow
 				},
 			}),
@@ -1079,11 +1529,26 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				},
 				qg = 56720,	-- Loon Mai
 				coord = { 19.5, 56.9, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/15 Ik'thik Infestor or Warrior slain
+						providers = {
+							{ "n", 56721 },	-- Ik'thik Infestor
+							{ "n", 56722 },	-- Ik'thik Warrior
+						},
+						coord = { 9.4, 56.0, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(29946, {	-- The Warren-Mother
 				sourceQuest = 29944,	-- Leaders Among Breeders
 				qg = 56133,	-- Chen Stormstout
 				coord = { 68.9, 43.2, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/1 Chufa slain
+						provider = { "n", 56537 },	-- Chufa <Twitchheel Warren-Mother>
+						coord = { 67.8, 37.2, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(32019, {	-- They Call Him... Stormstout
 				description = "Only available before completion of |cFFFFD700The Jade Serpent|r.",
@@ -1095,6 +1560,12 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				sourceQuest = 29984,	-- Unyielding Fists: Trial of Bamboo
 				qg = 56714,	-- Master Bruised Paw
 				coord = { 18.3, 31.2, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/12 Mist Incarnation slain
+						provider = { "n", 56740 },	-- Mist Incarnation
+						coord = { 18.0, 41.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+				},
 			}),
 			q(29948, {	-- Thieves to the Core
 				sourceQuests = {
@@ -1104,8 +1575,11 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56474,	-- Mudmug
 				coord = { 68.7, 43.2, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					o(211696, {	-- Stolen Sack of Hops
-						i(76337),	-- Stolen Sack of Hops (QI!)
+					objective(1, {	-- 0/6 Stolen Sack of Hops
+						providers = {
+							{ "i", 76337 },	-- Stolen Sack of Hops
+							{ "o", 211696 },	-- Stolen Sack of Hops
+						},
 					}),
 				},
 			}),
@@ -1118,7 +1592,11 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 58422,	-- Hemet Nesingwary Jr.
 				coord = { 16.1, 82.6, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(79059),	-- Intact Tortoise Shell (QI!)
+					objective(1, {	-- 0/5 Intact Tortoise Shell
+						provider = { "i", 79059 },	-- Intact Tortoise Shell
+						coord = { 20.0, 72.6, VALLEY_OF_THE_FOUR_WINDS },
+						cr = 58431,	-- Bulgeback Tortoise
+					}),
 				},
 			}),
 			q(29990, {	-- Training and Discipline
@@ -1167,8 +1645,17 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 58736,	-- Gladecaster Lang
 				coord = { 61.0, 32.9, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(79197),	-- Glade Glimmer (QI!)
-					i(79198),	-- Spindly Bloodfeather (QI!)
+					objective(1, {	-- 0/18 Glade Glimmer
+						provider = { "i", 79197 },	-- Glade Glimmer
+					}),
+					objective(2, {	-- 0/5 Spindly Bloodfeather
+						provider = { "i", 79198 },	-- Spindly Bloodfeather
+						coord = { 57.8, 32.6, VALLEY_OF_THE_FOUR_WINDS },
+						crs = {
+							57299,	-- Glade Hunter
+							58741,	-- Glade Sprinter
+						},
+					}),
 				},
 			}),
 			q(30029, {	-- Wee Little Shenanigans
@@ -1176,6 +1663,14 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 57211,	-- Grainlord Kai
 				coord = { 52.7, 63.0, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
+					objective(1, {	-- 0/8 Tricky Maizer slain
+						providers = {
+							{ "n", 57223 },	-- Tricky Maizer
+							{ "n", 57267 },	-- Maizerly Thief
+							{ "n", 66205 },	-- Granary Vandal
+						},
+						coord = { 53.6, 63.2, VALLEY_OF_THE_FOUR_WINDS },
+					}),
 					i(84333),	-- Grainlord's Amulet
 					i(84332),	-- Grainlord's Pendant
 					i(84331),	-- Grainlord's Necklace
@@ -1203,8 +1698,19 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 57405,	-- Silkmaster Tsai
 				coord = { 62.7, 59.7, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					i(77455),	-- Mulberry Leaves (QI!)
-					i(77456),	-- Raw Silk (QI!)
+					objective(1, {	-- 0/1 Mulberry Leaves
+						provider = { "i", 77455 },	-- Mulberry Leaves
+					}),
+					objective(2, {	-- 0/5 Hungry Silkworm Fed
+						provider = { "n", 57403 },	-- Hungry Silkworm
+						coord = { 61.8, 56.6, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(3, {	-- 0/1 Raw Silk
+						providers = {
+							{ "i", 77456 },	-- Raw Silk
+							{ "o", 210088 },	-- Silk Cocoon Bucket
+						},
+					}),
 					i(84343),	-- Silkmaster's Cloak
 					i(84342),	-- Silkmaster's Manteau
 					i(84341),	-- Silkmaster's Cape
@@ -1217,10 +1723,22 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				qg = 56138,	-- Li Li
 				coord = { 68.9, 43.3, VALLEY_OF_THE_FOUR_WINDS },
 				groups = {
-					o(209907, {	-- Meadow Marigold
-						i(76334),	-- Meadow Marigold (QI!)
+					objective(1, {	-- 0/10 Meadow Marigold
+						providers = {
+							{ "i", 76334 },	-- Meadow Marigold
+							{ "o", 209907 },	-- Meadow Marigold
+						},
 					}),
-					i(76335),	-- Vial of Animal Blood (QI!)
+					objective(2, {	-- 0/40 Vial of Animal Blood
+						provider = { "i", 76335 },	-- Vial of Animal Blood
+						crs = {
+							56523,	-- Mushan Nomad
+							56524,	-- Longfang Howler
+							56526,	-- Tawnyhide Fawn
+							56531,	-- Tawnyhide Doe
+							56532,	-- Tawnyhide Stag
+						},
+					}),
 					i(88377),	-- Turnip Paint "Gun" (TOY!)
 				},
 			}),
