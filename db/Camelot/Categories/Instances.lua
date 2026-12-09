@@ -1958,7 +1958,7 @@ i(18103,{f=52}),
 i(285808,{awp=16001})}),
 n(10430,{
 r(1262982,{awp=16001,itemID=273109,learnedAt=300,requireSkill=393,skillID=2947}),
-i(12731,{cost={{"i",19901,1},{"i",12709,1}},description="This can only be accomplished with the Zulian Slicer or Pip's Skinner.",isBounty=1,learnedAt=315,requireSkill=393,u=1}),
+i(12731,{cost={{"i",19901,1},{"i",12709,1}},description="Skinning The Beast needs more than 300 skill: equip Pip's Skinner or the Zulian Slicer, or use Enchant Gloves - Advanced Skinning.",learnedAt=315,requireSkill=393}),
 r(31018,{c={11},itemID=24101,lvl=60,rank=5}),
 s(160606,12709,{f=20}),
 s(160713,12969,{f=24}),

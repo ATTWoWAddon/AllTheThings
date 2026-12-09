@@ -1301,9 +1301,7 @@ instanceroot(229, {	-- Blackrock Spire
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 					i(12731, {	-- Pristine Hide of the Beast
-						isBounty = true,
-						timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen on Wowhead Forever
-						description = "This can only be accomplished with the Zulian Slicer or Pip's Skinner.",
+						description = "Skinning The Beast needs more than 300 skill: equip Pip's Skinner or the Zulian Slicer, or use Enchant Gloves - Advanced Skinning.",
 						requireSkill = SKINNING,
 						learnedAt = 315,
 						cost = {
