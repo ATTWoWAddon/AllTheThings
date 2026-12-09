@@ -768,6 +768,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 					q(619, {	-- Enticing Negolash
 						description = "This quest is repeatable, but can only be completed while you have the quest \"Facing Negolash\" in your quest log.",
 						provider = { "o", 2289 },	-- Ruined Lifeboat
+						coord = { 32.5, 81.9, MAP.STRANGLETHORN_VALE },
 						cost = {
 							{ "i", 4457, 10 },	-- Barbecued Buzzard Wing
 							{ "i", 4595, 5 },	-- Junglevine Wine

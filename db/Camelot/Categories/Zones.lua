@@ -18052,7 +18052,8 @@ i(8703,{b=1,f=53,requireSkill=164,spellID=11209,g={
 s(159282,8708,{b=1,collectible=false,f=23,lvl=40,requireSkill=164})}})}}),
 q(8554,{altQuests={618},coords={
 [1434]={{26.7,73.6}}},lvl=35,qgs={2594},sourceQuests={8553},g={
-q(619,{cost={{"i",4595,5},{"i",4457,10}},description="This quest is repeatable, but can only be completed while you have the quest \"Facing Negolash\" in your quest log.",providers={{"o",2289}},repeatable=1,g={
+q(619,{coords={
+[1434]={{32.5,81.9}}},cost={{"i",4595,5},{"i",4457,10}},description="This quest is repeatable, but can only be completed while you have the quest \"Facing Negolash\" in your quest log.",providers={{"o",2289}},repeatable=1,g={
 qo(1,{coords={
 [1434]={{32.5,81.9}}},crs={1494},providers={{"i",3935}},questID=8554}),
 s(157522,3935,{f=25,lvl=20})}}),
