@@ -140,7 +140,7 @@ local function RestoreSettings()
 		settings:Set(key, stored[key]);
 	end
 	for filterID=1,MAX_FILTER_ID do
-		if stored[filterID] ~= nil then settings:SetFilter(filterID, stored[filterID]); end
+		if stored[filterID] ~= nil then settings:SetFilter(filterID, stored[filterID], true); end
 	end
 	settings:Set("PresetRestore", {});
 	settings:UpdateMode(1);
@@ -158,7 +158,7 @@ local function ApplyPreset(preset)
 		for key,value in pairs(preset.other) do settings:Set(key, value); end
 	end
 	if preset.filters == "all" then
-		for filterID=1,MAX_FILTER_ID do settings:SetFilter(filterID, true); end
+		for filterID=1,MAX_FILTER_ID do settings:SetFilter(filterID, true, true); end
 	elseif preset.filters == "reset" then
 		settings:ResetFilters();
 	end

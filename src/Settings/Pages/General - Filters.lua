@@ -163,7 +163,7 @@ local function CreateFilterButton(text, tooltip, OnClick)
 end
 local buttonNone = CreateFilterButton(L.UNCHECK_ALL_BUTTON, L.UNCHECK_ALL_BUTTON_TOOLTIP, function()
 	for filterID in pairs(app.EquipmentFilters) do
-		settings:SetFilter(filterID, false)
+		settings:SetFilter(filterID, false, true)
 		ProfileFilters[filterID] = false
 	end
 	settings:UpdateMode(1)
@@ -171,7 +171,7 @@ end)
 buttonNone:SetPoint("TOPRIGHT", child.separator, "BOTTOMRIGHT", -8, -8)
 local buttonAll = CreateFilterButton(L.ALL_BUTTON, L.ALL_BUTTON_TOOLTIP, function()
 	for filterID = 1, 113 do	-- 113 = Bags, highest filterID in our Settings
-		settings:SetFilter(filterID, true)
+		settings:SetFilter(filterID, true, true)
 		ProfileFilters[filterID] = true
 	end
 	settings:UpdateMode(1)

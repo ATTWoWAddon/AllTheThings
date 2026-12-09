@@ -1169,9 +1169,12 @@ end
 settings.GetFilter = function(self, filterID)
 	return RawFilters[filterID];
 end
-settings.SetFilter = function(self, filterID, value)
+-- skipUpdate: for callers changing many filters at once, which call UpdateMode themselves once they're done
+settings.SetFilter = function(self, filterID, value, skipUpdate)
 	RawFilters[filterID] = value;
-	settings:UpdateMode(1);
+	if not skipUpdate then
+		settings:UpdateMode(1);
+	end
 end
 settings.GetRawSettings = function(self, name)
 	return RawSettings[name];
