@@ -163,6 +163,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 36.4, 38.0, MAP.MULGORE },
 				},
 				maxReputation = DECK_MAX_REPUTATION,
+				timeline = { TIMELINE.ADDED_1_60_1_71346 },
 				repeatable = true,
 				groups = {
 					i(19288),	-- Darkmoon Card: Blue Dragon
@@ -175,6 +176,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 36.4, 38.0, MAP.MULGORE },
 				},
 				maxReputation = DECK_MAX_REPUTATION,
+				timeline = { TIMELINE.ADDED_1_60_1_71346 },
 				repeatable = true,
 				groups = {
 					i(19289),	-- Darkmoon Card: Maelstrom
@@ -187,6 +189,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 36.4, 38.0, MAP.MULGORE },
 				},
 				maxReputation = DECK_MAX_REPUTATION,
+				timeline = { TIMELINE.ADDED_1_60_1_71346 },
 				repeatable = true,
 				groups = {
 					i(19290),	-- Darkmoon Card: Twisting Nether
@@ -199,6 +202,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 36.4, 38.0, MAP.MULGORE },
 				},
 				maxReputation = DECK_MAX_REPUTATION,
+				timeline = { TIMELINE.ADDED_1_60_1_71346 },
 				repeatable = true,
 				groups = {
 					i(19287),	-- Darkmoon Card: Heroism
