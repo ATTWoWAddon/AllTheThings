@@ -57,7 +57,16 @@ local ATTAccountWideData, AccountSources, CharacterData
 -- Stores the SourceID's which are considered collected via Unique logic per Session
 -- Each SourceID value represents how many 'learned' SourceIDs grant Unique-collection for itself
 local AccountUniqueSources = {}
+-- While the Unique pass (CollectUniqueAppearances below) goes through every SourceID over many frames, it collects into
+-- a table of its own, 'UniqueStaging', which takes the place of what AccountUniqueSources has once it is done: until
+-- then everything still shows as collected as it was. 'UniqueCollecting': what is added comes from the pass itself.
+-- What is collected meanwhile goes into both.
+local UniqueStaging, UniqueCollecting
 local function AccountUniqueSources_ADD(sourceID)
+	if UniqueStaging then
+		UniqueStaging[sourceID] = (UniqueStaging[sourceID] or 0) + 1
+		if UniqueCollecting then return end
+	end
 	AccountUniqueSources[sourceID] = (AccountUniqueSources[sourceID] or 0) + 1
 	-- app.PrintDebug("+UniqueSource",sourceID,AccountUniqueSources[sourceID])
 end
@@ -786,14 +795,21 @@ local function DetermineMaxATTSourceID()
 end
 -- The two below go through every SourceID there is (a few hundred thousand), which the game stopped as a script which
 -- ran too long (e.g. zoning into a Timewalking dungeon). Each is spread over as many frames as that takes instead,
--- see app.CreateSlicedHandler. Meanwhile AccountSources holds what has been gone through so far.
+-- see app.CreateSlicedHandler. Neither empties what it fills before it starts: what is collected shows as it was
+-- until the pass has been through all of them (AccountSources is saved, so a pass which is cut short, by a logout or
+-- an error, would otherwise leave the account's Appearances uncollected until the next full refresh)
 local CurrentCharacterOnly
 -- For Unique Mode: grants collection of Appearances which match the Visual of explicitly known SourceIDs if other
 -- criteria (Race/Faction/Class) match as well using ATT info
 local CollectUniqueAppearances = app.CreateSlicedHandler(function()
-	if app.Settings:Get("Completionist") then return; end
+	if app.Settings:Get("Completionist") then
+		-- (nothing is unique-collected then)
+		UniqueStaging = nil;
+		wipe(AccountUniqueSources);
+		return;
+	end
 	-- app.PrintDebug("Unique Refresh",app.MaxSourceID)
-	wipe(AccountUniqueSources);
+	UniqueStaging = {};
 	CurrentCharacterOnly = app.Settings:Get("MainOnly");
 	-- Simply determine the max known SourceID from ATT cached sources
 	if not app.MaxSourceID then DetermineMaxATTSourceID() end
@@ -803,9 +819,12 @@ end, function(sourceID)
 	-- for each known source
 	if AccountSources[sourceID] == 1 then
 		-- collect shared visual sources
+		UniqueCollecting = true;
 		MarkUniqueCollectedSourcesBySource(sourceID, CurrentCharacterOnly)
+		UniqueCollecting = nil;
 	end
 end, function()
+	UniqueCollecting = true;
 	local brokenUniqueSources = ATTAccountWideData.BrokenUniqueSources;
 	if brokenUniqueSources then
 		local ItemSourceFilter = app.ItemSourceFilter;
@@ -822,6 +841,16 @@ end, function()
 			end
 		end
 	end
+	UniqueCollecting = nil;
+	-- (what the pass found takes the place of what was there, in the same table)
+	local found = UniqueStaging;
+	UniqueStaging = nil;
+	if found then
+		wipe(AccountUniqueSources);
+		for sourceID,count in pairs(found) do
+			AccountUniqueSources[sourceID] = count;
+		end
+	end
 	-- app.PrintDebug("Unique Refresh done")
 end);
 -- Every SourceID which is known explicitly
@@ -829,14 +858,15 @@ end);
 local RefreshAppearanceSources = app.CreateSlicedHandler(function()
 	if not (app.MODE_DEBUG or app.Settings:Get("Thing:Transmog")) then return; end
 	-- app.PrintDebug("RefreshAppearanceSources")
-	wipe(AccountSources);
 	-- Simply determine the max known SourceID from ATT cached sources
 	if not app.MaxSourceID then DetermineMaxATTSourceID() end
 	return app.MaxSourceID;
 end, function(sourceID)
-	-- don't need to check for existing value... everything is cleared beforehand
+	-- (each one is set to what it is now, collected or not: nothing is emptied beforehand)
 	if C_TransmogCollection_PlayerHasTransmogItemModifiedAppearance(sourceID) then
 		AccountSources[sourceID] = 1;
+	elseif AccountSources[sourceID] then
+		AccountSources[sourceID] = nil;
 	end
 end, function()
 	-- app.PrintDebugPrior("Completionist Refresh done")
