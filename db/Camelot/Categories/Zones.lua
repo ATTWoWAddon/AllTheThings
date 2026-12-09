@@ -14651,7 +14651,7 @@ q(6042,{coords={
 qo(1,{providers={{"n",8601}}}),
 qo(2,{providers={{"n",8602}}})}}),
 q(5241,{coords={
-[1423]={{31.1,78}}},lvl=50,qgs={10926},sourceQuests={5149}}),
+[1423]={{31.1,78}}},isBreadcrumb=1,lvl=50,nextQuests={5211},qgs={10926},sourceQuests={5149}}),
 q(5181,{coords={
 [1423]={{71.6,50.1}}},lvl=50,qgs={11063},sourceQuests={5210},g={
 qo(1,{coords={
