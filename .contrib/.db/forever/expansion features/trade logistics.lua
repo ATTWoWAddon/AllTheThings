@@ -45,7 +45,16 @@ ExportDB.OnTooltipDB.ForTradeLogistics = [[~function(t, tooltipInfo)
 		end
 		tooltipInfo[#tooltipInfo + 1] = { left = "   " .. name .. " Writs completed", right = done .. " / " .. #ids, r = 0.8, g = 0.8, b = 0.8 };
 	end
-	tooltipInfo[#tooltipInfo + 1] = { left = "Reputation left in Craftsman's Writs", right = tostring(left), r = 1, g = 1, b = 1 };
+	local quests = t.factionID == 2586
+		and { { 98247, "Shipping Label", 2000 }, { 100360, "You're Hired!", 3000 }, { 100362, "Special Deliveries", 4000 } }
+		or { { 98248, "Shipping Label", 2000 }, { 100361, "You're Hired!", 3000 }, { 100363, "Special Deliveries", 4000 } };
+	for i=1,#quests do
+		local quest = quests[i];
+		local done = IsQuestFlaggedCompleted(quest[1]);
+		if not done then left = left + quest[3]; end
+		tooltipInfo[#tooltipInfo + 1] = { left = "Complete " .. quest[2], right = quest[3] .. " " .. _.GetCompletionIcon(done), r = 1, g = 1, b = 1 };
+	end
+	tooltipInfo[#tooltipInfo + 1] = { left = "Reputation left in one-time quests", right = tostring(left), r = 1, g = 1, b = 1 };
 end]];
 root(ROOTS.ExpansionFeatures, {
 	n(TRADE_LOGISTICS, {
