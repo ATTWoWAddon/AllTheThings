@@ -536,8 +536,6 @@ q(66318),	--
 q(73193),	--
 q(74584),	--
 q(75300),	--
-q(75939),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(75940),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(77568),	-- CLASSIC:A Hunter's Strength	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(77571),	-- CLASSIC:Relics of the Kaldorei	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(77573),	-- CLASSIC:Second-Story Work	 TBC:	 WOTLK:	 CATA:	 MOP:

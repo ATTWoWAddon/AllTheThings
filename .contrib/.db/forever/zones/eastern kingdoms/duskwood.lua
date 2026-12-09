@@ -1559,5 +1559,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 });
 
 root(ROOTS.HiddenQuestTriggers, {
+	q(75939),	-- Brother Romulus, a Season of Discovery leftover; completed with A Taste of Darkness (95771) from Ada Gelhardt (205153)
+	q(75940),	-- Charred Note, a Season of Discovery leftover; completed with A Taste of Darkness (95771) from Ada Gelhardt (205153)
 	q(75969),	-- Killing Ada Gelhardt (205153), a Season of Discovery leftover
 });
