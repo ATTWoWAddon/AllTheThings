@@ -247,7 +247,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63071,	-- Skeer the Bloodseeker
 				coord = { 25.7, 50.2, DREAD_WASTES },
 				groups = {
-					i(85229),	-- Volatile Blood (QI!)
+					objective(1, {	-- 0/100 Volatile Blood
+						provider = { "i", 85229 },	-- Volatile Blood
+						coord = { 25.4, 57.0, DREAD_WASTES },
+						cr = 63353,	-- Dread Remora
+					}),
 				},
 			}),
 			q(31066, {	-- A Cry From Darkness
@@ -259,6 +263,10 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 64815,	-- Kor'ik
 				coord = { 54.7, 34.0, DREAD_WASTES },
 				groups = {
+					objective(1, {	-- 0/1 Qi'tar the Deathcaller slain
+						provider = { "n", 62863 },	-- Qi'tar the Deathcaller
+						coord = { 59.2, 18.2, DREAD_WASTES },
+					}),
 					i(84060),	-- Band of Channeled Whispers
 					i(84061),	-- Ring of Unspeakable Nightmares
 					i(84062),	-- Band of Sudden Dreams
@@ -275,8 +283,14 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 54.3, 35.8, DREAD_WASTES },
 				isDaily = true,
 				groups = {
-					i(85885),	-- Amber-Encrusted Brain (QI!)
-					i(85884),	-- Sonic Emitter (QI!)
+					objective(1, {	-- 0/3 Amber-Encrusted Brain
+						providers = {
+							{ "i", 85885 },	-- Amber-Encrusted Brain
+							{ "i", 85884 },	-- Sonic Emitter
+						},
+						coord = { 64.4, 67.2, DREAD_WASTES },
+						cr = 63728,	-- Ik'thik Amberstinger
+					}),
 				},
 			}),
 			q(31730, {	-- A Not So Friendly Request
@@ -290,14 +304,18 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62151,	-- Xaril the Poisoned Mind
 				coord = { 28.6, 42.1, DREAD_WASTES },
 				groups = {
-					o(213267, {	-- Dreadshade
-						i(85573),	-- Dreadshade (QI!)
+					objective(1, {	-- 0/8 Dreadshade
+						providers = {
+							{ "i", 85573 },	-- Dreadshade
+							{ "o", 213267 },	-- Dreadshade
+						},
 					}),
 				},
 			}),
 			q(31661, {	-- A Source of Terrifying Power
 				sourceQuest = 31006,	-- The Klaxxi Council
 				provider = { "o", 214562 },	-- Sha-Haunted Crystal
+				qi = 88538,	-- Sha-Haunted Crystal (PQI!)
 				coord = { 44.5, 41.3, DREAD_WASTES },
 			}),
 			q(31176, {	-- A Strange Appetite
@@ -305,10 +323,12 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63071,	-- Skeer the Bloodseeker
 				coord = { 25.7, 50.2, DREAD_WASTES },
 				groups = {
-					o_repeated({
-						i(85211),	-- Starfish Meat (QI!)
-						o(212987),	-- Spiny Starfish
-						o(212988),	-- Spiny Starfish
+					objective(1, {	-- 0/12 Starfish Meat
+						providers = {
+							{ "i", 85211 },	-- Starfish Meat
+							{ "o", 212987 },	-- Spiny Starfish
+							{ "o", 212988 },	-- Spiny Starfish
+						},
 					}),
 				},
 			}),
@@ -329,7 +349,15 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 64599,	-- Ambersmith Zikk
 				coord = { 55.0, 35.5, DREAD_WASTES },
 				groups = {
-					i(83135),	-- Amber Blade (QI!)
+					objective(1, {	-- 0/6 Amber Blade
+						provider = { "i", 83135 },	-- Amber Blade
+						coord = { 39.0, 40.4, DREAD_WASTES },
+						crs = {
+							62563,	-- Shek'zeer Bladesworn
+							62749,	-- Shek'zeer Bladesworn
+							65995,	-- Shek'zeer Bladesworn
+						},
+					}),
 					i(88122),	-- Motherseed Shoes
 					i(88121),	-- Sapfly Shoes
 					i(88120),	-- Withered Wood Shoes
@@ -345,6 +373,16 @@ maproot(PANDARIA, DREAD_WASTES, {
 				sourceQuest = 31066,	-- A Cry From Darkness
 				qg = 62538,	-- Kil'ruk the Wind-Reaver
 				coord = { 55.0, 35.8, DREAD_WASTES },
+				groups = {
+					objective(1, {	-- 0/7 Mistblade Ripper slain
+						provider = { "n", 61970 },	-- Mistblade Ripper
+						coord = { 66.8, 63.6, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/1 Mistblade Scale-Lord slain
+						provider = { "n", 63179 },	-- Mistblade Scale-Lord
+						coord = { 66.4, 65.8, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(56580, {	-- Amber Secrets
 				sourceQuests = {
@@ -356,9 +394,8 @@ maproot(PANDARIA, DREAD_WASTES, {
 				timeline = { ADDED_8_3_0 },
 				lvl = 120,
 				groups = {
-					i(169866),	-- Corrupted Amber Chunk (QI!)
 					objective(1, {	-- 0/8 Corrupted Amber Chunk
-						provider = { "i", 169866 },	-- Corrupted Amber Chunk (QI!)
+						provider = { "i", 169866 },	-- Corrupted Amber Chunk
 						crs = {
 							155542,	-- Zara'thik Ambersinger
 							155544,	-- Zara'thik Rootguard
@@ -373,13 +410,21 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 54.3, 36.0, DREAD_WASTES },
 				isDaily = true,
 				groups = {
-					i(85634),	-- Gurthani Tablet (QI!)
+					objective(1, {	-- 0/8 Gurthani Tablet
+						provider = { "i", 85634 },	-- Gurthani Tablet
+					}),
 				},
 			}),
 			q(31676, {	-- Ancient Vengeance
 				sourceQuest = 31004,	-- Preserved in Amber
 				qg = 62202,	-- Kil'ruk the Wind-Reaver
 				coord = { 70.1, 25.6, DREAD_WASTES },
+				groups = {
+					objective(1, {	-- 0/6 Vengeful Gurthani Spirit slain
+						provider = { "n", 65452 },	-- Vengeful Gurthani Spirit
+						coord = { 71.8, 36.2, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31271, {	-- Bad Genes
 				sourceQuest = 31606,	-- The Dissector Wakens
@@ -389,11 +434,42 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 				coord = { 54.4, 35.9, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/3 Ik'thik Genemancer slain
+						provider = { "n", 63257 },	-- Ik'thik Genemancer
+						coord = { 63.8, 72.0, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/6 Ik'thik Egg-Drone slain
+						provider = { "n", 63176 },	-- Ik'thik Egg-Drone
+						coord = { 62.2, 65.4, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31018, {	-- Beneath the Heart of Fear
 				qg = 62538,	-- Kil'ruk the Wind-Reaver
 				coord = { 55.0, 35.8, DREAD_WASTES },
 				minReputation = { FACTION_THE_KLAXXI, REVERED },
+				groups = {
+					objective(1, {	-- 0/1 Adjunct Ek'vem slain
+						provider = { "n", 62073 },	-- Adjunct Ek'vem <Hand of Shek'zeer>
+						coord = { 30.8, 40.4, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/1 Adjunct Ikkess slain
+						provider = { "n", 62074 },	-- Adjunct Ikkess <Hand of Shek'zeer>
+						coord = { 33.2, 40.4, DREAD_WASTES },
+					}),
+					objective(3, {	-- 0/1 Adjunct Suruz slain
+						provider = { "n", 62075 },	-- Adjunct Suruz <Hand of Shek'zeer>
+						coord = { 33.2, 44.2, DREAD_WASTES },
+					}),
+					objective(4, {	-- 0/1 Adjunct Tzikzi slain
+						provider = { "n", 62076 },	-- Adjunct Tzikzi <Hand of Shek'zeer>
+						coord = { 30.8, 44.2, DREAD_WASTES },
+					}),
+					objective(5, {	-- 0/1 Xaril the Poisoned Mind awakened
+						provider = { "n", 63606 },	-- Xaril the Poisoned Mind
+					}),
+				},
 			}),
 			q(31090, {	-- Better With Age
 				description = "This version is available if Kor'ik has not been killed yet.",
@@ -402,6 +478,12 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 65365,	-- Kor'ik
 				coord = { 48.1, 49.6, DREAD_WASTES },
 				groups = {
+					objective(1, {	-- 0/7 Amber-Filled Jar
+						providers = {
+							{ "i", 85159 },	-- Amber-Filled Jar
+							{ "o", 212923 },	-- Amber Collector
+						},
+					}),
 					i(84635),	-- Amberglow Locket
 					i(84636),	-- Amberglow Choker
 					i(84637),	-- Amberglow Necklace
@@ -416,8 +498,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 65975,	-- Zer'ik
 				coord = { 48.1, 49.6, DREAD_WASTES },
 				groups = {
-					o(212923, {	-- Amber Collector
-						i(85159),	-- Amber-Filled Jar (QI!)
+					objective(1, {	-- 0/7 Amber-Filled Jar
+						providers = {
+							{ "i", 85159 },	-- Amber-Filled Jar
+							{ "o", 212923 },	-- Amber Collector
+						},
 					}),
 					i(84635),	-- Amberglow Locket
 					i(84636),	-- Amberglow Choker
@@ -441,8 +526,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62666,	-- Sapmaster Vu
 				coord = { 38.1, 17.1, DREAD_WASTES },
 				groups = {
-					o(212902, {	-- Solidified Amber
-						i(84779),	-- Chunk of Solidified Amber (QI!)
+					objective(1, {	-- 0/1 Chunk of Solidified Amber
+						providers = {
+							{ "i", 84779 },	-- Chunk of Solidified Amber
+							{ "o", 212902 },	-- Solidified Amber
+						},
 					}),
 				},
 			}),
@@ -466,7 +554,9 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62666,	-- Sapmaster Vu
 				coord = { 51.2, 11.3, DREAD_WASTES },
 				groups = {
-					i(84118),	-- Fragrant Corewood (QI!)
+					objective(1, {	-- 0/8 Fragrant Corewood
+						provider = { "i", 84118 },	-- Fragrant Corewood
+					}),
 				},
 			}),
 			q(31238, {	-- Brain Food
@@ -478,7 +568,14 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 54.3, 35.8, DREAD_WASTES },
 				isDaily = true,
 				groups = {
-					i(85665),	-- Mushan Tongue (QI!)
+					objective(1, {	-- 0/4 Mushan Tongue
+						provider = { "i", 85665 },	-- Mushan Tongue
+						coord = { 60.0, 23.0, DREAD_WASTES },
+						crs = {
+							62029,	-- Greatback Mushan
+							66599,	-- Greatback Calf
+						},
+					}),
 				},
 			}),
 			q(31682, {	-- By the Sea, Nevermore
@@ -492,6 +589,14 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 48.1, 49.6, DREAD_WASTES },
 				timeline = { ADDED_5_0_4, REMOVED_10_2_7 },
 				DisablePartySync = true,
+				groups = {
+					objective(1, {	-- 0/1 Awaken Kaz'tik the Manipulator
+						providers = {
+							{ "n", 62540 },	-- Kaz'tik the Manipulator
+							{ "i", 84119 },	-- Klaxxi Tuning Fork
+						},
+					}),
+				},
 			}),
 			q(31089, {	-- By the Sea, Nevermore
 				description = "This version is available if Kor'ik has not been killed yet.",
@@ -505,7 +610,12 @@ maproot(PANDARIA, DREAD_WASTES, {
 				-- #if BEFORE 10.2.7
 				-- #endif
 				groups = {
-					i(84119),	-- Klaxxi Tuning Fork (QI!)
+					objective(1, {	-- 0/1 Awaken Kaz'tik the Manipulator
+						providers = {
+							{ "n", 62540 },	-- Kaz'tik the Manipulator
+							{ "i", 84119 },	-- Klaxxi Tuning Fork
+						},
+					}),
 				},
 			}),
 			q(31107, {	-- Citizens of a New Empire
@@ -517,8 +627,12 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62774,	-- Malik the Unscathed
 				coord = { 55.0, 35.4, DREAD_WASTES },
 				groups = {
-					o(214170, {	-- Vor'thik Egg
-						i(86598),	-- Vor'thik Eggs (QI!)
+					objective(1, {	-- 0/10 Vor'thik Eggs
+						providers = {
+							{ "i", 86598 },	-- Vor'thik Eggs
+							{ "o", 214170 },	-- Vor'thik Egg
+						},
+						coord = { 60.1, 19.0, DREAD_WASTES },
 					}),
 				},
 			}),
@@ -527,7 +641,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 64599,	-- Ambersmith Zikk
 				coord = { 55.0, 35.5, DREAD_WASTES },
 				groups = {
-					i(86616),	-- Dread Amber Focus (QI!)
+					objective(1, {	-- 0/4 Dread Amber Focus
+						provider = { "i", 86616 },	-- Dread Amber Focus
+						coord = { 58.6, 14.8, DREAD_WASTES },
+						cr = 62814,	-- Vor'thik Fear-Shaper
+					}),
 				},
 			}),
 			q(31441, {	-- Corruption Runs Deep
@@ -537,18 +655,36 @@ maproot(PANDARIA, DREAD_WASTES, {
 					64672,	-- Hisek the Swarmkeeper
 				},
 				coord = { 56.2, 58.2, DREAD_WASTES },
+				groups = {
+					objective(1, {	-- 0/1 Defeat the traitor in the Duskroot Fen
+						provider = { "n", 64583 },	-- Klaxxi Traitor
+						coord = { 56.2, 57.8, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31680, {	-- Crime and Punishment
 				description = "This version is available if Kor'ik has been killed.",
 				sourceQuest = 31679,	-- Extending Our Coverage
 				altQuests = { 31088 },	-- Crime and Punishment
 				qg = 65975,	-- Zer'ik
+				groups = {
+					objective(1, {	-- 0/8 Ik'thik Harvester slain
+						provider = { "n", 63206 },	-- Ik'thik Harvester
+						coord = { 37.2, 51.8, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31088, {	-- Crime and Punishment
 				description = "This version is available if Kor'ik has not been killed yet.",
 				sourceQuest = 31087,	-- Extending Our Coverage
 				altQuests = { 31680 },	-- Crime and Punishment
 				qg = 65365,	-- Kor'ik
+				groups = {
+					objective(1, {	-- 0/8 Ik'thik Harvester slain
+						provider = { "n", 63206 },	-- Ik'thik Harvester
+						coord = { 37.2, 51.8, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(56577, {	-- Crippling the Hive
 				description = "Must be on or have completed |cFFFFD700Once More Into Kor'vess|r to get this quest.",
@@ -557,19 +693,49 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 44.8, 19.1, DREAD_WASTES },
 				timeline = { ADDED_8_3_0 },
 				lvl = 120,
+				groups = {
+					objective(1, {	-- 0/12 Kor'thik mantid slain
+						providers = {
+							{ "n", 155554 },	-- Kor'thik Wingguard
+							{ "n", 155555 },	-- Kor'thik Deepblade
+							{ "n", 155556 },	-- Kor'thik Saptender
+						},
+						coord = { 44.6, 19.0, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31109, {	-- Culling the Swarm
 				sourceQuest = 31066,	-- A Cry From Darkness
 				qg = 62538,	-- Kil'ruk the Wind-Reaver
 				coord = { 55.0, 35.8, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/40 Shek'zeer Mantid Slain
+						providers = {
+							{ "n", 62563 },	-- Shek'zeer Bladesworn
+							{ "n", 62582 },	-- Shek'zeer Swarmborn
+							{ "n", 62749 },	-- Shek'zeer Bladesworn
+							{ "n", 64559 },	-- Shek'zeer Clutch-Keeper
+							{ "n", 64714 },	-- Shek'zeer Needler
+							{ "n", 64720 },	-- Shek'zeer Manipulator
+							{ "n", 65516 },	-- Shek'zeer Clutch-Warden
+							{ "n", 65995 },	-- Shek'zeer Bladesworn
+							{ "n", 69085 },	-- Shek'zeer Bladesworn
+						},
+						coord = { 44.6, 41.6, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31070, {	-- Daggers of the Great Ones
 				sourceQuest = 31068,	-- Sacred Recipe
 				qg = 62668,	-- Olon
 				coord = { 51.1, 11.2, DREAD_WASTES },
 				groups = {
-					i(84107),	-- Large Mushan Tooth (QI!)
+					objective(1, {	-- 0/3 Large Mushan Tooth
+						provider = { "i", 84107 },	-- Large Mushan Tooth
+						coord = { 56.0, 19.4, DREAD_WASTES },
+						cr = 62760,	-- Frightened Mushan
+					}),
 				},
 			}),
 			q(31458, {	-- Damage Control
@@ -580,7 +746,13 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 				coord = { 56.2, 58.2, DREAD_WASTES },
 				groups = {
-					i(87269),	-- Kypari Ik Resonating Crystal (QI!)
+					objective(1, {	-- 0/5 Ik'thik Whisperer slain
+						provider = { "n", 64622 },	-- Ik'thik Whisperer
+						coord = { 51.2, 46.2, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/1 Kypari Ik Resonating Crystal
+						provider = { "i", 87269 },	-- Kypari Ik Resonating Crystal
+					}),
 				},
 			}),
 			q(31216, {	-- Dark Skies
@@ -588,13 +760,41 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62151,	-- Xaril the Poisoned Mind
 				coord = { 54.9, 36.1, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Speak to Xaril the Poisoned Mind
+						provider = { "n", 62151 },	-- Xaril the Poisoned Mind
+						coord = { 54.8, 36.0, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/200 Mantid slain
+						providers = {
+							{ "n", 63613 },	-- Krik'thik Wingguard
+							{ "n", 63615 },	-- Krik'thik Wingleader
+							{ "n", 63635 },	-- Ik'thik Warrior
+							{ "n", 63636 },	-- Ik'thik Slayer
+							{ "n", 65455 },	-- Krik'thik Wingguard
+						},
+						coord = { 43.8, 26.8, DREAD_WASTES },
+					}),
+					objective(3, {	-- 0/3 Kunchong or Dread Behemoths slain
+						providers = {
+							{ "n", 63625 },	-- Krik'thik Battletank
+							{ "n", 63637 },	-- Ik'thik Kunchong
+							{ "n", 65513 },	-- Dread Behemoth
+						},
+						coord = { 43.6, 27.0, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31209, {	-- Dark Wings, Dark Things
 				sourceQuest = 31018,	-- Beneath the Heart of Fear
 				qg = 62151,	-- Xaril the Poisoned Mind
 				coord = { 28.6, 42.1, DREAD_WASTES },
 				groups = {
-					i(85572),	-- Scarab Wing (QI!)
+					objective(1, {	-- 0/150 Scarab Wing
+						provider = { "i", 85572 },	-- Scarab Wing
+						coord = { 28.6, 43.0, DREAD_WASTES },
+						cr = 63587,	-- Dread Scarab
+					}),
 				},
 			}),
 			q(31009, {	-- Dead Zone
@@ -602,7 +802,9 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 64815,	-- Kor'ik
 				coord = { 54.7, 34.0, DREAD_WASTES },
 				groups = {
-					i(83276),	-- Klaxxi Resonating Crystal (QI!)
+					objective(1, {	-- 0/1 Sonic Relay Activated
+						provider = { "i", 83276 },	-- Klaxxi Resonating Crystal
+					}),
 				},
 			}),
 			q(31237, {	-- Debugging the Terrace
@@ -613,6 +815,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63785,	-- Hisek the Swarmkeeper
 				coord = { 54.8, 36.2, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/6 Eye of the Empress slain
+						provider = { "n", 63783 },	-- Eye of the Empress
+					}),
+				},
 			}),
 			q(31186, {	-- Dog Food
 				sourceQuest = 31183,	-- Meet the Cap'n
@@ -634,6 +841,12 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62538,	-- Kil'ruk the Wind-Reaver
 				coord = { 55.0, 35.8, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/8 Dreadspinner Tender slain
+						provider = { "n", 61981 },	-- Dreadspinner Tender
+						coord = { 74.0, 22.4, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31439, {	-- Dropping Our Signal
 				sourceQuest = 31066,	-- A Cry From Darkness
@@ -641,7 +854,12 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 54.7, 34.0, DREAD_WASTES },
 				minReputation = { FACTION_THE_KLAXXI, REVERED },
 				groups = {
-					i(87202),	-- Klaxxi Tuning Fork (QI!)
+					objective(1, {	-- 0/1 Awaken Hisek the Swarmkeeper
+						providers = {
+							{ "n", 64645 },	-- Hisek the Swarmkeeper
+							{ "i", 87202 },	-- Klaxxi Tuning Fork
+						},
+					}),
 				},
 			}),
 			q(31111, {	-- Eradicating the Zan'thik
@@ -649,6 +867,16 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62538,	-- Kil'ruk the Wind-Reaver
 				coord = { 55.0, 35.8, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/6 Zan'thik Impaler slain
+						provider = { "n", 64971 },	-- Zan'thik Impaler
+						coord = { 28.4, 74.6, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/6 Zan'thik Manipulator slain
+						provider = { "n", 64973 },	-- Zan'thik Manipulator
+						coord = { 29.2, 87.8, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31077, {	-- Evie Stormstout
 				sourceQuests = {
@@ -665,7 +893,17 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 64815,	-- Kor'ik
 				coord = { 54.7, 34.0, DREAD_WASTES },
 				groups = {
-					i(86009),	-- Resonating Crystal (QI!)
+					objective(2, {	-- 0/1 Adjunct Zet'uk slain
+						provider = { "n", 65478 },	-- Adjunct Zet'uk <Hand of Shek'zeer>
+						coord = { 48.0, 50.0, DREAD_WASTES },
+					}),
+					objective(3, {	-- 0/1 Use the Resonating Crystal on the Silent Beacon
+						providers = {
+							{ "o", 213250 },	-- Silent Beacon
+							{ "i", 86009 },	-- Resonating Crystal
+						},
+						coord = { 48.1, 49.8, DREAD_WASTES },
+					}),
 				},
 			}),
 			q(31679, {	-- Extending Our Coverage
@@ -675,7 +913,17 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 65975,	-- Zer'ik
 				coord = { 48.0, 49.6, DREAD_WASTES },
 				groups = {
-					i(86009),	-- Resonating Crystal (QI!)
+					objective(2, {	-- 0/1 Adjunct Zet'uk slain
+						provider = { "n", 65478 },	-- Adjunct Zet'uk <Hand of Shek'zeer>
+						coord = { 48.0, 50.0, DREAD_WASTES },
+					}),
+					objective(3, {	-- 0/1 Use the Resonating Crystal on the Silent Beacon
+						providers = {
+							{ "o", 213250 },	-- Silent Beacon
+							{ "i", 86009 },	-- Resonating Crystal
+						},
+						coord = { 48.1, 49.8, DREAD_WASTES },
+					}),
 				},
 			}),
 			q(31465, {	-- Extracting Answers
@@ -686,7 +934,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 				coord = { 56.2, 58.2, DREAD_WASTES },
 				groups = {
-					i(87263),	-- Venom-Coated Mandible (QI!)
+					objective(1, {	-- 0/6 Venom-Coated Mandible
+						provider = { "i", 87263 },	-- Venom-Coated Mandible
+						coord = { 52.0, 52.0, DREAD_WASTES },
+						cr = 64831,	-- Ik'thik Swarmborn
+					}),
 					i(88140),	-- Motherseed Wristwraps
 					i(88139),	-- Sapfly Wristwraps
 					i(88138),	-- Withered Wood Wristwraps
@@ -717,13 +969,19 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 				qg = 62112,	-- Bowmistress Li
 				coord = { 14.1, 76.9, VALE_OF_ETERNAL_BLOSSOMS },
+				groups = {
+					objective(1, {	-- 0/1 Find Marksman Lann
+						provider = { "n", 62166 },	-- Marksman Lann
+						coord = { 72.4, 28.6, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31398, {	-- Falling to Pieces
 				sourceQuest = 31091,	-- Reunited
 				provider = { "o", 214062 },	-- Glowing Amber
+				qi = 86533,	-- Glowing Amber (PQI!)
 				coord = { 41.8, 63.7, DREAD_WASTES },
 				groups = {
-					i(86533),	-- Glowing Amber (QI!)
 					i(84626),	-- Sunset Satin Robe
 					i(84627),	-- Sunset Hide Robes
 					i(84628),	-- Withered Wood Breastplate
@@ -754,7 +1012,17 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 64344,	-- Kaz'tik the Manipulator
 				coord = { 41.7, 72.0, DREAD_WASTES },
 				groups = {
-					i(86489),	-- Succulent Turtle Filet (QI!)
+					objective(1, {	-- 0/6 Succulent Turtle Filets fed to Kovok
+						provider = { "n", 64485 },	-- Young Kunchong
+					}),
+					objective(2, {	-- 0/6 Succulent Turtle Filet
+						provider = { "i", 86489 },	-- Succulent Turtle Filet
+						coord = { 40.0, 60.6, DREAD_WASTES },
+						crs = {
+							63981,	-- Brineshell Snapper
+							65330,	-- Trained Brineshell Snapper
+						},
+					}),
 				},
 			}),
 			q(31020, {	-- Feeding the Beast
@@ -764,13 +1032,21 @@ maproot(PANDARIA, DREAD_WASTES, {
 					63328,	-- Korven the Prime
 				},
 				coord = { 66.8, 65.3, DREAD_WASTES },
+				groups = {
+					objective(1, {	-- 0/8 Coldbite Crocolisk slain
+						provider = { "n", 62023 },	-- Coldbite Crocolisk
+						coord = { 65.4, 61.0, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31080, {	-- Fiery Wings
 				sourceQuest = 31075,	-- Sunset Kings
 				qg = 62668,	-- Olon
 				coord = { 38.1, 17.1, DREAD_WASTES },
 				groups = {
-					i(84239),	-- Flitterling Dust (QI!)
+					objective(1, {	-- 0/88 Flitterling Dust
+						provider = { "i", 84239 },	-- Flitterling Dust
+					}),
 				},
 			}),
 			q(31177, {	-- Fine Dining
@@ -778,7 +1054,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63071,	-- Skeer the Bloodseeker
 				coord = { 25.7, 50.2, DREAD_WASTES },
 				groups = {
-					i(85212),	-- Clacker Tail (QI!)
+					objective(1, {	-- 0/8 Clacker Tail
+						provider = { "i", 85212 },	-- Clacker Tail
+						coord = { 25.8, 54.6, DREAD_WASTES },
+						cr = 63348,	-- Briny Clacker
+					}),
 				},
 			}),
 			q(31085, {	-- Fires and Fears of Old
@@ -786,7 +1066,9 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62667,	-- Lya of Ten Songs
 				coord = { 38.2, 17.1, DREAD_WASTES },
 				groups = {
-					i(84771),	-- Ruining Fork (QI!)
+					objective(1, {	-- 0/1 Use Ruining Fork on Iyyokuk the Lucid
+						provider = { "i", 84771 },	-- Ruining Fork
+					}),
 					i(84019),	-- Motherseed Treads
 					i(84020),	-- Sapfly Footguards
 					i(84021),	-- Withered Wood Sabatons
@@ -806,13 +1088,23 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63758,	-- Kaz'tik the Manipulator
 				coord = { 54.2, 35.7, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/8 Kunchong Hatchling released
+						provider = { "n", 64849 },	-- Kunchong Hatchling
+						coord = { 47.0, 30.0, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31181, {	-- Fresh Pots
 				sourceQuest = 31265,	-- Mazu's Breath
 				qg = 63349,	-- Deck Boss Arie
 				coord = { 54.7, 72.1, DREAD_WASTES },
 				groups = {
-					i(85230),	-- Sea Monarch Chunks (QI!)
+					objective(3, {	-- 0/20 Sea Monarch Chunks
+						provider = { "i", 85230 },	-- Sea Monarch Chunks
+						coord = { 58.4, 82.0, DREAD_WASTES },
+						cr = 63470,	-- Sea Monarch
+					}),
 					i(84001),	-- Motherseed Robe
 					i(84002),	-- Sapfly Tunic
 					i(84003),	-- Withered Wood Armor
@@ -836,13 +1128,25 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62771,	-- Chief Rikkitun
 				coord = { 38.6, 17.2, DREAD_WASTES },
 				groups = {
-					i(84267),	-- Rikkitun Bell (QI!)
+					objective(1, {	-- 0/3 Bring Motherseed back to the Motherseed Pit
+						providers = {
+							{ "n", 62601 },	-- Motherseed
+							{ "i", 84267 },	-- Rikkitun Bell
+						},
+						coord = { 37.0, 20.4, DREAD_WASTES },
+					}),
 				},
 			}),
 			q(31078, {	-- Han Stormstout
 				sourceQuest = 31077,	-- Evie Stormstout
 				qg = 67138,	-- Chen Stormstout
 				coord = { 50.1, 10.2, DREAD_WASTES },
+				groups = {
+					objective(1, {	-- 0/1 Find Han Stormstout
+						provider = { "n", 62776 },	-- Han Stormstout
+						coord = { 43.6, 16.6, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(56645, {	-- Heart of the Swarm
 				sourceQuest = 56617,	-- A Unified Swarm
@@ -850,6 +1154,12 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 53.2, 39.5, DREAD_WASTES },
 				timeline = { ADDED_8_3_0 },
 				lvl = 120,
+				groups = {
+					objective(1, {	-- 0/1 Ride the Shado-Pan Kite
+						provider = { "n", 155494 },	-- Shado-Pan Kite
+						coord = { 53.2, 39.4, DREAD_WASTES },
+					}),
+				},
 			}),
 			heroscall(q(49561, {	-- Hero's Call: Dread Wastes!
 				timeline = { ADDED_7_3_5 },
@@ -862,14 +1172,23 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62859,	-- Thirsty Missho
 				coord = { 51.1, 11.1, DREAD_WASTES },
 				groups = {
-					o(212540, {	-- Lost Keg
-						i(83781),	-- Lost Keg (QI!)
+					objective(1, {	-- 0/1 Lost Mugs
+						providers = {
+							{ "i", 83782 },	-- Lost Mugs
+							{ "o", 212541 },	-- Lost Mug
+						},
 					}),
-					o(212541, {	-- Lost Mugs
-						i(83782),	-- Lost Mugs (QI!)
+					objective(2, {	-- 0/1 Lost Keg
+						providers = {
+							{ "i", 83781 },	-- Lost Keg
+							{ "o", 212540 },	-- Lost Keg
+						},
 					}),
-					o(212553, {	-- Lost Picnic Supplies
-						i(83783),	-- Lost Picnic Supplies (QI!)
+					objective(3, {	-- 0/1 Lost Picnic Supplies
+						providers = {
+							{ "i", 83783 },	-- Lost Picnic Supplies
+							{ "o", 212553 },	-- Lost Picnic Supplies
+						},
 					}),
 				},
 			}),
@@ -877,11 +1196,27 @@ maproot(PANDARIA, DREAD_WASTES, {
 				sourceQuest = 31009,	-- Dead Zone
 				provider = { "o", 213973 },	-- Klaxxi Sonic Relay
 				coord = { 40.0, 39.0, DREAD_WASTES },
+				groups = {
+					objective(1, {	-- 0/1 Paragon Wakened
+						provider = { "n", 62752 },	-- Malik the Unscathed
+						coord = { 44.6, 41.6, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31081, {	-- Incantations Fae and Primal
 				sourceQuest = 31075,	-- Sunset Kings
 				qg = 62667,	-- Lya of Ten Songs
 				coord = { 38.2, 17.1, DREAD_WASTES },
+				groups = {
+					objective(1, {	-- 0/1 Ahgunoss slain
+						provider = { "n", 62765 },	-- Ahgunoss
+						coord = { 32.2, 17.4, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/1 Mygoness slain
+						provider = { "n", 62766 },	-- Mygoness
+						coord = { 33.0, 19.2, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31272, {	-- Infection
 				sourceQuests = {
@@ -900,6 +1235,14 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63218,	-- Defender Azzo
 				coord = { 50.1, 12.4, DREAD_WASTES },
 				groups = {
+					objective(1, {	-- 0/17 Kor'thik Mantid slain
+						providers = {
+							{ "n", 62756 },	-- Kor'thik Chitinel
+							{ "n", 62757 },	-- Kor'thik Havoc
+							{ "n", 62758 },	-- Kor'thik Battlesinger
+						},
+						coord = { 43.0, 14.6, DREAD_WASTES },
+					}),
 					i(84617),	-- Sunset Satin Hood
 					i(84618),	-- Sunset Hide Helm
 					i(84619),	-- Withered Wood Cap
@@ -920,7 +1263,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 54.3, 35.8, DREAD_WASTES },
 				isDaily = true,
 				groups = {
-					i(82869),	-- Meaty Turtle Haunch (QI!)
+					objective(1, {	-- 0/4 Meaty Turtle Haunch
+						provider = { "i", 82869 },	-- Meaty Turtle Haunch
+						coord = { 59.6, 51.2, DREAD_WASTES },
+						cr = 62160,	-- Chillwater Turtle
+					}),
 				},
 			}),
 			q(31598, {	-- Kypa'rak's Core
@@ -948,8 +1295,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 				coord = { 66.8, 65.3, DREAD_WASTES },
 				groups = {
-					o(212009, {	-- Amber Fragment
-						i(82864),	-- Living Amber (QI!)
+					objective(2, {	-- 0/9 Living Amber
+						providers = {
+							{ "i", 82864 },	-- Living Amber
+							{ "o", 212009 },	-- Amber Fragment
+						},
 					}),
 				},
 			}),
@@ -966,7 +1316,9 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63349,	-- Deck Boss Arie
 				coord = { 54.7, 72.1, DREAD_WASTES },
 				groups = {
-					i(85869),	-- Potion of Mazu's Breath (QI!)
+					objective(1, {	-- 0/1 Drink the Potion of Mazu's Breath
+						provider = { "i", 85869 },	-- Potion of Mazu's Breath
+					}),
 				},
 			}),
 			q(31183, {	-- Meet the Cap'n
@@ -983,7 +1335,13 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 54.3, 36.0, DREAD_WASTES },
 				isDaily = true,
 				groups  = {
-					i(87841),	-- Korven's Experimental Grenades (QI!)
+					objective(1, {	-- 0/6 Zan'thik Amberhusk slain
+						providers = {
+							{ "n", 64982 },	-- Zan'thik Amberhusk
+							{ "i", 87841 },	-- Korven's Experimental Grenades
+						},
+						coord = { 23.4, 74.0, DREAD_WASTES },
+					}),
 				},
 			}),
 			q(31267, {	-- Mistblade Destruction
@@ -991,12 +1349,30 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62538,	-- Kil'ruk the Wind-Reaver
 				coord = { 55.0, 35.8, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/6 Mistblade Ripper slain
+						providers = {
+							{ "n", 61970 },	-- Mistblade Ripper
+							{ "n", 63179 },	-- Mistblade Scale-Lord
+						},
+						coord = { 66.8, 63.6, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31002, {	-- Nope
 				qg = 62112,	-- Bowmistress Li
 				coord = { 14.1, 76.9, VALE_OF_ETERNAL_BLOSSOMS },
 				groups = {
-					i(82807),	-- Shado-Pan Dragon Gun (QI!)
+					objective(1, {	-- 0/20 Dreadspinner Eggs destroyed
+						providers = {
+							{ "n", 62077 },	-- Dreadspinner Egg
+							{ "i", 82807 },	-- Shado-Pan Dragon Gun
+						},
+					}),
+					objective(2, {	-- 0/6 Dreadspinner Tender slain
+						provider = { "n", 61981 },	-- Dreadspinner Tender
+						coord = { 74.0, 22.4, DREAD_WASTES },
+					}),
 					i(84037),	-- Motherseed Gloves
 					i(84038),	-- Sapfly Gloves
 					i(84039),	-- Withered Wood Gauntlets
@@ -1013,19 +1389,40 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62538,	-- Kil'ruk the Wind-Reaver
 				coord = { 55.0, 35.8, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Dreadspinner Egg slain
+						providers = {
+							{ "n", 62077 },	-- Dreadspinner Egg
+							{ "i", 82807 },	-- Shado-Pan Dragon Gun
+						},
+					}),
+				},
 			}),
 			q(31660, {	-- Not Fit to Swarm
 				sourceQuest = 31006,	-- The Klaxxi Council
 				qg = 62538,	-- Kil'ruk the Wind-Reaver
 				coord = { 54.9, 34.0, DREAD_WASTES },
+				groups = {
+					objective(1, {	-- 0/30 Shek'zeer Swarmborn slain
+						providers = {
+							{ "n", 62582 },	-- Shek'zeer Swarmborn
+							{ "n", 62748 },	-- Shek'zeer Swarmborn
+							{ "n", 65486 },	-- Shek'zeer Wingblade
+						},
+						coord = { 44.6, 41.6, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31184, {	-- Old Age and Treachery
 				sourceQuest = 31183,	-- Meet the Cap'n
 				qg = 63317,	-- Captain "Soggy" Su-Dao
 				coord = { 55.6, 72.4, DREAD_WASTES },
 				groups = {
-					o(213454, {	-- Soggy's Footlocker
-						i(85886),	-- Sealed Charter Tube (QI!)
+					objective(1, {	-- 0/1 Sealed Charter Tube
+						providers = {
+							{ "i", 85886 },	-- Sealed Charter Tube
+							{ "o", 213454 },	-- Soggy's Footlocker
+						},
 					}),
 				},
 			}),
@@ -1034,7 +1431,9 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63349,	-- Deck Boss Arie
 				coord = { 54.7, 72.1, DREAD_WASTES },
 				groups = {
-					i(85972),	-- Mist-Hopper Emergency Buoy (QI!)
+					objective(1, {	-- 0/8 Full Crab Pots Sent to Surface
+						provider = { "i", 85972 },	-- Mist-Hopper Emergency Buoy
+					}),
 				},
 			}),
 			q(56616, {	-- Old Faces, New Problems
@@ -1046,6 +1445,12 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 45.3, 16.4, DREAD_WASTES },
 				timeline = { ADDED_8_3_0 },
 				lvl = 120,
+				groups = {
+					objective(1, {	-- 0/1 Watcher Vl'thax slain
+						provider = { "n", 155471 },	-- Watcher Vl'thax
+						coord = { 47.8, 17.0, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(32030, {	-- Once in a Hundred Lifetimes
 				sourceQuests = {
@@ -1071,6 +1476,12 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63785,	-- Hisek the Swarmkeeper
 				coord = { 54.8, 36.2, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/8 Pheromone Mine
+						provider = { "o", 214341 },	-- Pheromone Mine
+						coord = { 46.7, 31.1, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31782, {	-- Overthrone
 				sourceQuest = 32030,	-- Once in a Hundred Lifetimes
@@ -1093,7 +1504,12 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62203,	-- Klaxxi'va Tik
 				coord = { 73.6, 27.5, DREAD_WASTES },
 				groups = {
-					i(83062),	-- Klaxxi Tuning Fork (QI!)
+					objective(1, {	-- 0/1 Klaxxi Tuning Fork used on Amber
+						providers = {
+							{ "n", 62357 },	-- Kil'ruk the Wind-Reaver
+							{ "i", 83062 },	-- Klaxxi Tuning Fork
+						},
+					}),
 				},
 			}),
 			q(31083, {	-- Promises of Gold
@@ -1110,6 +1526,12 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 				qg = 62166,	-- Marksman Lann
 				coord = { 72.5, 28.6, DREAD_WASTES },
+				groups = {
+					objective(1, {	-- 0/1 Adjunct Kree'zot slain
+						provider = { "n", 62301 },	-- Adjunct Kree'zot <Hand of Shek'zeer>
+						coord = { 73.4, 27.6, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31234, {	-- Putting An Eye Out
 				sourceQuest = 31606,	-- The Dissector Wakens
@@ -1120,7 +1542,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 54.4, 35.9, DREAD_WASTES },
 				isDaily = true,
 				groups = {
-					i(85635),	-- Pristine Mire Beast Eye (QI!)
+					objective(1, {	-- 0/1 Pristine Mire Beast Eye
+						provider = { "i", 85635 },	-- Pristine Mire Beast Eye
+						coord = { 68.2, 34.0, DREAD_WASTES },
+						cr = 63731,	-- Mire Beast
+					}),
 				},
 			}),
 			q(31510, {	-- Quiet Now
@@ -1131,6 +1557,12 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63785,	-- Hisek the Swarmkeeper
 				coord = { 54.8, 36.2, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Adjunct Sek'ot slain
+						provider = { "n", 64995 },	-- Adjunct Sek'ot <Hand of Shek'zeer>
+						coord = { 24.2, 86.2, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31808, {	-- Rampage Against the Machine
 				sourceQuests = {
@@ -1140,6 +1572,24 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63758,	-- Kaz'tik the Manipulator
 				coord = { 54.3, 35.8, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Locate Kovok near the Clutches of Shek'zeer
+						provider = { "n", 63765 },	-- Kovok
+						coord = { 50.8, 41.2, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/200 Mantid slain
+						providers = {
+							{ "n", 67030 },	-- Krik'thik Wingguard
+							{ "n", 67033 },	-- Krik'thik Battletank
+							{ "n", 67034 },	-- Ik'thik Warrior
+							{ "n", 67035 },	-- Ik'thik Slayer
+							{ "n", 67036 },	-- Ik'thik Kunchong
+							{ "n", 67037 },	-- Krik'thik Wingleader
+							{ "n", 67039 },	-- Dread Behemoth
+						},
+						coord = { 50.6, 45.0, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31189, {	-- Reeltime Strategy
 				sourceQuests = {
@@ -1149,14 +1599,23 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 				qg = 63349,	-- Deck Boss Arie
 				coord = { 54.7, 72.1, DREAD_WASTES },
+				groups = {
+					objective(1, {	-- 0/1 Speak with Master Angler Ju Lien
+						provider = { "n", 64259 },	-- Master Angler Ju Lien <Crew of the Mist-Hopper>
+						coord = { 53.6, 76.0, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31023, {	-- Relics of the Swarm
 				provider = { "i", 82870 },	-- Strange Relic
 				coord = { 62.9, 57.8, DREAD_WASTES },
 				cr = 61970,	-- Mistblade Ripper
 				groups = {
-					o(212079, {	-- Mantid Relic
-						i(82867),	-- Mantid Relic (QI!)
+					objective(1, {	-- 0/8 Mantid Relic
+						providers = {
+							{ "i", 82867 },	-- Mantid Relic
+							{ "o", 212079 },	-- Mantid Relic
+						},
 					}),
 				},
 			}),
@@ -1165,8 +1624,16 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62667,	-- Lya of Ten Songs
 				coord = { 50.7, 11.7, DREAD_WASTES },
 				groups = {
-					i(84111),	-- Blade of Kz'Kzik (QI!)
-					i(84112),	-- Blade of Ilikkax (QI!)
+					objective(1, {	-- 0/1 Blade of Kz'Kzik
+						provider = { "i", 84111 },	-- Blade of Kz'Kzik
+						coord = { 53.2, 20.0, DREAD_WASTES },
+						cr = 62832,	-- Kz'Kzik
+					}),
+					objective(2, {	-- 0/1 Blade of Ilikkax
+						provider = { "i", 84112 },	-- Blade of Ilikkax
+						coord = { 50.8, 20.8, DREAD_WASTES },
+						cr = 62833,	-- Ilikkax
+					}),
 					i(88131),	-- Motherseed Handwraps
 					i(88130),	-- Sapfly Handwraps
 					i(88129),	-- Withered Wood Handguards
@@ -1186,6 +1653,14 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63876,	-- Kaz'tik the Manipulator
 				coord = { 43.3, 63.4, DREAD_WASTES },
 				groups = {
+					objective(1, {	-- 0/1 Escort Kaz'tik the Manipulator to the Undisturbed Dirt
+						provider = { "n", 64013 },	-- Kaz'tik the Manipulator
+						coord = { 43.4, 63.4, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/1 Find Kaz'tik's greatest weapon
+						provider = { "n", 62542 },	-- Kovok
+						coord = { 41.6, 72.0, DREAD_WASTES },
+					}),
 					i(83983),	-- Motherseed Hood
 					i(83984),	-- Sapfly Helm
 					i(83985),	-- Withered Wood Helm
@@ -1206,14 +1681,32 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 43.1, 13.0, DREAD_WASTES },	-- can really be picked up anywhere
 				timeline = { ADDED_8_3_0 },
 				lvl = 120,
+				groups = {
+					objective(1, {	-- 0/1 Shal'xik the Nameless slain
+						provider = { "n", 155551 },	-- Shal'xik the Nameless
+						coord = { 45.4, 14.8, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/1 Binder Zz'jalix slain
+						provider = { "n", 155547 },	-- Binder Zz'jalix
+						coord = { 45.2, 18.8, DREAD_WASTES },
+					}),
+					objective(3, {	-- 0/1 Ri'lij the Dreamer slain
+						provider = { "n", 155550 },	-- Ri'lij the Dreamer
+						coord = { 42.6, 14.8, DREAD_WASTES },
+					}),
+					objective(4, {	-- 0/1 Caller Vzj'ax slain
+						provider = { "n", 155548 },	-- Caller Vzj'ax
+						coord = { 42.6, 18.6, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31068, {	-- Sacred Recipe
 				description = "Must be on or have completed |cFFFFD700The Heavens Hum With War|r.",
 				sourceQuest = 31398,	-- Falling to Pieces
 				provider = { "o", 212389 },	-- Scroll of Auspice
+				qi = 84586,	-- Scroll of Auspice (PQI!)
 				coord = { 53.1, 12.4, DREAD_WASTES },
 				groups = {
-					i(84586),	-- Scroll of Auspice (QI!)
 					i(84071),	-- Charm of Ten Songs
 					i(84072),	-- Braid of Ten Songs
 					i(84073),	-- Knot of Ten Songs
@@ -1225,7 +1718,34 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 54.3, 36.0, DREAD_WASTES },
 				isDaily = true,
 				groups = {
-					i(87400),	-- Sap Jar (QI!)
+					objective(1, {	-- 0/1 Central Feeder
+						providers = {
+							{ "o", 215762 },	-- Central Feeder
+							{ "i", 87400 },	-- Sap Jar
+						},
+						coord = { 37.4, 29.1, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/1 East Feeder
+						providers = {
+							{ "o", 215761 },	-- East Feeder
+							{ "i", 87400 },	-- Sap Jar
+						},
+						coord = { 37.9, 32.9, DREAD_WASTES },
+					}),
+					objective(3, {	-- 0/1 North Feeder
+						providers = {
+							{ "o", 215703 },	-- North Feeder
+							{ "i", 87400 },	-- Sap Jar
+						},
+						coord = { 37.0, 32.8, DREAD_WASTES },
+					}),
+					objective(4, {	-- 0/1 Northeast Feeder
+						providers = {
+							{ "o", 215700 },	-- Northeast Feeder
+							{ "i", 87400 },	-- Sap Jar
+						},
+						coord = { 39.1, 30.4, DREAD_WASTES },
+					}),
 				},
 			}),
 			q(31233, {	-- Sap Tapping
@@ -1234,7 +1754,9 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 54.3, 36.0, DREAD_WASTES },
 				isDaily = true,
 				groups = {
-					i(85664),	-- Amber Sap (QI!)
+					objective(1, {	-- 0/6 Amber Sap
+						provider = { "i", 85664 },	-- Amber Sap
+					}),
 				},
 			}),
 			q(31603, {	-- Seeds of Fear
@@ -1243,7 +1765,9 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 55.0, 35.6, DREAD_WASTES },
 				repeatable = true,
 				groups = {
-					i(87903),	-- Dread Amber Shards (QI!)
+					objective(1, {	-- 0/5 Dread Amber Shards
+						provider = { "i", 87903 },	-- Dread Amber Shards
+					}),
 				},
 			}),
 			q(31506, {	-- Shackles of Manipulation
@@ -1255,7 +1779,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 54.3, 35.8, DREAD_WASTES },
 				isDaily = true,
 				groups = {
-					i(87813),	-- Zan'thik Shackles (QI!)
+					objective(1, {	-- 0/6 Zan'thik Shackles
+						provider = { "i", 87813 },	-- Zan'thik Shackles
+						coord = { 32.0, 75.0, DREAD_WASTES },
+						cr = 64970,	-- Thought-Bound Miner
+					}),
 				},
 			}),
 			q(31612, {	-- Shadow of the Empire
@@ -1264,6 +1792,10 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 55.1, 35.9, DREAD_WASTES },
 				minReputation = { FACTION_THE_KLAXXI, EXALTED },
 				groups = {
+					objective(1, {	-- 0/1 Walk with Kil'ruk
+						provider = { "n", 66800 },	-- Kil'ruk the Wind-Reaver
+						coord = { 55.0, 35.8, DREAD_WASTES },
+					}),
 					i(90859),	-- Seal of the Lucid
 					i(90860),	-- Seal of the Unscathed
 					i(90862),	-- Seal of the Bloodseeker
@@ -1279,8 +1811,13 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 				coord = { 54.7, 72.1, DREAD_WASTES },
 				groups = {
-					i(85998, {	-- Thresher Jaw (QI!)
-						i(85999),	-- Thresher Teeth (QI!)
+					objective(1, {	-- 0/200 Thresher Teeth
+						provider = { "i", 85999 },	-- Thresher Teeth
+					}),
+					objective(2, {	-- 0/10 Thresher Jaw
+						provider = { "i", 85998 },	-- Thresher Jaw
+						coord = { 46.8, 77.4, DREAD_WASTES },
+						cr = 63944,	-- Longfin Thresher
 					}),
 				},
 			}),
@@ -1295,12 +1832,24 @@ maproot(PANDARIA, DREAD_WASTES, {
 					{ 54.4, 35.9, DREAD_WASTES },
 				},
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Vess-Guard Na'kal slain
+						provider = { "n", 64890 },	-- Vess-Guard Na'kal
+						coord = { 39.2, 30.6, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31175, {	-- Skeer the Bloodseeker
 				sourceQuest = 31066,	-- A Cry From Darkness
 				qg = 62538,	-- Kil'ruk the Wind-Reaver
 				coord = { 55.0, 35.8, DREAD_WASTES },
 				minReputation = { FACTION_THE_KLAXXI, HONORED },
+				groups = {
+					objective(1, {	-- 0/1 Skeer the Bloodseeker awakened
+						provider = { "n", 63359 },	-- Skeer the Bloodseeker
+						coord = { 25.6, 50.4, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31487, {	-- Sonic Disruption
 				sourceQuests = {
@@ -1311,7 +1860,17 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 54.2, 35.7, DREAD_WASTES },
 				isDaily = true,
 				groups = {
-					i(87394),	-- Sonic Disruption Fork (QI!)
+					objective(1, {	-- 0/4 Dread Kunchong slain
+						providers = {
+							{ "n", 64717 },	-- Dread Kunchong
+							{ "i", 87394 },	-- Sonic Disruption Fork
+						},
+						coord = { 48.6, 29.6, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/6 Shek'zeer Manipulator slain
+						provider = { "n", 64720 },	-- Shek'zeer Manipulator
+						coord = { 48.4, 32.8, DREAD_WASTES },
+					}),
 				},
 			}),
 			q(31508, {	-- Specimen Request
@@ -1323,7 +1882,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 54.4, 35.9, DREAD_WASTES },
 				isDaily = true,
 				groups = {
-					i(87874),	-- Kyparite Shards (QI!)
+					objective(1, {	-- 0/6 Kyparite Shards
+						provider = { "i", 87874 },	-- Kyparite Shards
+						coord = { 36.2, 73.8, DREAD_WASTES },
+						cr = 65231,	-- Kypari Crawler
+					}),
 				},
 			}),
 			q(31075, {	-- Sunset Kings
@@ -1343,6 +1906,10 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 65253,	-- Rik'kal the Dissector
 				coord = { 31.8, 88.9, DREAD_WASTES },
 				groups = {
+					objective(1, {	-- 0/1 Paragon Wakened
+						provider = { "n", 65253 },	-- Rik'kal the Dissector
+						coord = { 31.8, 89.0, DREAD_WASTES },
+					}),
 					i(84046),	-- Motherseed Cuffs
 					i(84047),	-- Sapfly Bindings
 					i(84048),	-- Withered Wood Armbands
@@ -1358,23 +1925,47 @@ maproot(PANDARIA, DREAD_WASTES, {
 				sourceQuest = 31006,	-- The Klaxxi Council
 				qg = 62538,	-- Kil'ruk the Wind-Reaver
 				coord = { 54.9, 34.0, DREAD_WASTES },
+				groups = {
+					objective(1, {	-- 0/6 Shek'zeer Clutch-Keeper slain
+						provider = { "n", 64559 },	-- Shek'zeer Clutch-Keeper
+						coord = { 44.6, 41.4, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31689, {	-- The Dreadsworn
 				sourceQuest = 31661,	-- A Source of Terrifying Power
 				qg = 62774,	-- Malik the Unscathed
 				coord = { 55.0, 35.4, DREAD_WASTES },
+				groups = {
+					objective(1, {	-- 0/6 Vor'thik Dreadsworn slain
+						provider = { "n", 62813 },	-- Vor'thik Dreadsworn
+						coord = { 58.8, 14.2, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31959, {	-- The Empress' Gambit
 				description = "Must also have completed the |cFFFFD700Amber is the Color of My Energy|r achievement.",
 				qg = 62774,	-- Malik the Unscathed
 				coord = { 55.1, 35.5, DREAD_WASTES },
 				minReputation = { FACTION_THE_KLAXXI, EXALTED },
+				groups = {
+					objective(1, {	-- 0/1 Report to Malik the Unscathed
+						provider = { "n", 66776 },	-- Malik the Unscathed
+						coord = { 40.4, 34.6, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31270, {	-- The Fight Against Fear
 				sourceQuest = 31026,	-- The Root of the Problem
 				qg = 62180,	-- Korven the Prime
 				coord = { 54.3, 36.0, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/15 Horrorscale Scorpid slain
+						provider = { "n", 62162 },	-- Horrorscale Scorpid
+						coord = { 67.2, 52.6, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31067, {	-- The Heavens Hum With War
 				sourceQuests = {
@@ -1383,12 +1974,26 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 				qg = 62666,	-- Sapmaster Vu
 				coord = { 51.2, 11.3, DREAD_WASTES },
+				groups = {
+					objective(1, {	-- 0/1 Azzix K'tai slain
+						provider = { "n", 62843 },	-- Azzix K'tai
+						coord = { 52.6, 10.2, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31079, {	-- The Horror Comes A-Rising
 				sourceQuest = 31075,	-- Sunset Kings
 				qg = 62772,	-- Boggeo
 				coord = { 38.1, 17.3, DREAD_WASTES },
 				groups = {
+					objective(1, {	-- 0/7 Shuffling Mistlurker slain
+						provider = { "n", 65404 },	-- Shuffling Mistlurker
+						coord = { 32.8, 18.4, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/2 Kyparite slain
+						provider = { "n", 63007 },	-- Kyparite
+						coord = { 35.4, 17.6, DREAD_WASTES },
+					}),
 					i(84087),	-- Kyparitic Staff
 					i(84088),	-- Kyparitic Clawmace
 					i(84089),	-- Axe of the Rikkitun
@@ -1421,6 +2026,10 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62202,	-- Kil'ruk the Wind-Reaver
 				coord = { 70.1, 25.6, DREAD_WASTES },
 				groups = {
+					objective(1, {	-- 0/1 Travel to Klaxxi'vess
+						provider = { "n", 62538 },	-- Kil'ruk the Wind-Reaver
+						coord = { 55.0, 35.8, DREAD_WASTES },
+					}),
 					i(84055),	-- Gurthan Locket
 					i(84056),	-- Council Choker
 					i(84057),	-- Swarmborn Necklace
@@ -1432,6 +2041,22 @@ maproot(PANDARIA, DREAD_WASTES, {
 				sourceQuest = 31091,	-- Reunited
 				qg = 64344,	-- Kaz'tik the Manipulator
 				coord = { 41.7, 72.0, DREAD_WASTES },
+				groups = {
+					objective(1, {	-- 0/1 Oracle Hiss'ir slain
+						provider = { "n", 63998 },	-- Oracle Hiss'ir
+						coord = { 41.8, 63.8, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/10 Muckscale Tribe slain
+						providers = {
+							{ "n", 63993 },	-- Muckscale Ripper
+							{ "n", 63997 },	-- Muckscale Flesh-Hunter
+							{ "n", 63999 },	-- Muckscale Slayer
+							{ "n", 64000 },	-- Muckscale Serpentus
+							{ "n", 64008 },	-- Muckscale Shaman
+						},
+						coord = { 42.2, 66.8, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31190, {	-- The Mariner's Revenge
 				sourceQuest = 31189,	-- Reeltime Strategy
@@ -1468,6 +2093,28 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62151,	-- Xaril the Poisoned Mind
 				coord = { 28.6, 42.1, DREAD_WASTES },
 				groups = {
+					objective(1, {	-- 0/1 Speak to Xaril the Poisoned Mind
+						provider = { "n", 62151 },	-- Xaril the Poisoned Mind
+						coord = { 54.8, 36.0, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/200 Mantid slain
+						providers = {
+							{ "n", 63613 },	-- Krik'thik Wingguard
+							{ "n", 63615 },	-- Krik'thik Wingleader
+							{ "n", 63635 },	-- Ik'thik Warrior
+							{ "n", 63636 },	-- Ik'thik Slayer
+							{ "n", 65455 },	-- Krik'thik Wingguard
+						},
+						coord = { 43.8, 26.8, DREAD_WASTES },
+					}),
+					objective(3, {	-- 0/3 Kunchong slain
+						providers = {
+							{ "n", 63625 },	-- Krik'thik Battletank
+							{ "n", 63637 },	-- Ik'thik Kunchong
+							{ "n", 65513 },	-- Dread Behemoth
+						},
+						coord = { 43.6, 27.0, DREAD_WASTES },
+					}),
 					i(84065),	-- Krik'thik Band
 					i(84066),	-- Loop of the Poisoned Mind
 					i(84067),	-- Xaril's Ring
@@ -1483,6 +2130,10 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 				coord = { 59.8, 59.4, DREAD_WASTES },
 				groups = {
+					objective(1, {	-- 0/1 Coldbite Matriarch slain
+						provider = { "n", 62008 },	-- Coldbite Matriarch
+						coord = { 57.4, 57.8, DREAD_WASTES },
+					}),
 					i(84075),	-- Relic of Kypari Zar
 					i(84076),	-- Sigil of Kypari Zar
 					i(84077),	-- Emblem of Kypari Zar
@@ -1495,6 +2146,12 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62180,	-- Korven the Prime
 				coord = { 54.3, 36.0, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Mistblade Scale-Lord slain
+						provider = { "n", 63179 },	-- Mistblade Scale-Lord
+						coord = { 66.4, 65.8, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31179, {	-- The Scent of Blood
 				sourceQuests = {
@@ -1505,6 +2162,14 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63071,	-- Skeer the Bloodseeker
 				coord = { 25.7, 50.6, DREAD_WASTES },
 				groups = {
+					objective(1, {	-- 0/12 Muckscale Flesheater slain
+						provider = { "n", 63465 },	-- Muckscale Flesheater
+						coord = { 25.6, 50.8, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/1 Muckscale Serpentus slain
+						provider = { "n", 63466 },	-- Muckscale Serpentus
+						coord = { 25.6, 50.6, DREAD_WASTES },
+					}),
 					i(84095),	-- Bloodseeker's Axe
 					i(84096),	-- Bloodseeker's Mace
 					i(84097),	-- Shield of the Wakener
@@ -1527,6 +2192,28 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 64599,	-- Ambersmith Zikk
 				coord = { 55.0, 35.6, DREAD_WASTES },
 				minReputation = { FACTION_THE_KLAXXI, EXALTED },
+				groups = {
+					objective(1, {	-- 0/1 Akkolon slain
+						provider = { "n", 66783 },	-- Akkolon <Spawn of Garalon>
+						coord = { 44.4, 35.0, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/1 Shox'tik slain
+						provider = { "n", 66784 },	-- Shox'tik
+						coord = { 41.4, 39.8, DREAD_WASTES },
+					}),
+					objective(3, {	-- 0/1 Manifestation of Terror slain
+						provider = { "n", 66785 },	-- Manifestation of Terror
+						coord = { 43.8, 29.6, DREAD_WASTES },
+					}),
+					objective(4, {	-- 0/25 Mantid subjugate slain
+						providers = {
+							{ "n", 66788 },	-- Sra'thik Subjugate
+							{ "n", 66789 },	-- Krik'thik Subjugate
+							{ "n", 66790 },	-- Zan'thik Subjugate
+						},
+						coord = { 40.8, 34.4, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31605, {	-- The Zan'thik Dig
 				sourceQuest = 31066,	-- A Cry From Darkness
@@ -1540,7 +2227,14 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62151,	-- Xaril the Poisoned Mind
 				coord = { 28.6, 42.1, DREAD_WASTES },
 				groups = {
-					i(85571),	-- Venomous Stinger (QI!)
+					objective(1, {	-- 0/8 Venomous Stinger
+						provider = { "i", 85571 },	-- Venomous Stinger
+						coord = { 27.0, 42.6, DREAD_WASTES },
+						crs = {
+							63586,	-- Onyx Venomtail
+							63588,	-- Ruby Venomtail
+						},
+					}),
 				},
 			}),
 			q(31505, {	-- Vess-Guard Duty
@@ -1548,13 +2242,23 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 62538,	-- Kil'ruk the Wind-Reaver
 				coord = { 55.0, 35.8, DREAD_WASTES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Vess-Guard Vik'az slain
+						provider = { "n", 64979 },	-- Vess-Guard Vik'az
+						coord = { 29.4, 74.6, DREAD_WASTES },
+					}),
+				},
 			}),
 			q(31005, {	-- Wakening Sickness
 				sourceQuest = 31004,	-- Preserved in Amber
 				qg = 62202,	-- Kil'ruk the Wind-Reaver
 				coord = { 70.1, 25.6, DREAD_WASTES },
 				groups = {
-					i(83075),	-- Sapfly Bits (QI!)
+					objective(1, {	-- 0/100 Sapfly Bits
+						provider = { "i", 83075 },	-- Sapfly Bits
+						coord = { 70.8, 29.2, DREAD_WASTES },
+						cr = 62386,	-- Sapfly
+					}),
 				},
 			}),
 			q(31185, {	-- Walking Dog
@@ -1562,7 +2266,15 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63317,	-- Captain "Soggy" Su-Dao
 				coord = { 55.6, 72.4, DREAD_WASTES },
 				groups = {
-					i(85955),	-- Dog's Whistle (QI!)
+					objective(1, {	-- 0/1 Bring Dog to the Silt Vents
+						provider = { "i", 85955 },	-- Dog's Whistle
+					}),
+					objective(2, {	-- 0/1 Bring Dog to the Wreck of the Mist-Hopper
+						provider = { "i", 85955 },	-- Dog's Whistle
+					}),
+					objective(3, {	-- 0/1 Bring Dog to the Whale Corpse
+						provider = { "i", 85955 },	-- Dog's Whistle
+					}),
 					i(84010),	-- Motherseed Leggings
 					i(84011),	-- Sapfly Legguards
 					i(84012),	-- Withered Wood Kilt
@@ -1591,7 +2303,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 				isDaily = true,
 				groups = {
-					i(87401),	-- Needler Wings (QI!)
+					objective(1, {	-- 0/24 Needler Wings
+						provider = { "i", 87401 },	-- Needler Wings
+						coord = { 36.8, 32.6, DREAD_WASTES },
+						cr = 64714,	-- Shek'zeer Needler
+					}),
 				},
 			}),
 			q(31074, {	-- Wood and Shade
@@ -1604,7 +2320,13 @@ maproot(PANDARIA, DREAD_WASTES, {
 				qg = 63349,	-- Deck Boss Arie
 				coord = { 54.7, 72.1, DREAD_WASTES },
 				groups = {
-					i(85231),	-- Bag of Clams (QI!)
+					objective(1, {	-- 0/8 Coldwhisker Otter fed
+						providers = {
+							{ "n", 63376 },	-- Coldwhisker Otter
+							{ "i", 85231 },	-- Bag of Clams
+						},
+						coord = { 60.8, 84.8, DREAD_WASTES },
+					}),
 				},
 			}),
 		}),

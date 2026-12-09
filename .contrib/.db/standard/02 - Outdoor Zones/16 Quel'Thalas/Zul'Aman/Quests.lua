@@ -728,21 +728,34 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 242391 },	-- Seeker Crikkash
 					coord = { 47.3, 24.4, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(572498, {	-- Lost Amani Trinket
-							coord = { 49.5, 27.8, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(241615) },	-- Lost Amani Trinket (QI!)
-						}),
-						o(572428, {	-- Lost Amani Bolt
+						objective(1, {	-- 0/1 Lost Amani Bolt
+							providers = {
+								{ "i", 251075 },	-- Lost Amani Bolt
+								{ "o", 572428 },	-- Lost Amani Bolt
+							},
 							coord = { 48.9, 28.4, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(251075) },	-- Lost Amani Bolt (QI!)
 						}),
-						o(531227, {	-- Lost Amani Oar
+						objective(2, {	-- 0/1 Lost Amani Oar
+							providers = {
+								{ "i", 251272 },	-- Lost Amani Oar
+								{ "o", 531227 },	-- Lost Amani Oar
+							},
 							coord = { 48.4, 28.3, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(251272) },	-- Lost Amani Oar (QI!)
 						}),
-						o(531213, {	-- Old Amani Pot
+						objective(3, {	-- 0/1 Lost Amani Trinket
+							providers = {
+								{ "i", 241615 },	-- Lost Amani Trinket
+								{ "o", 572498 },	-- Lost Amani Trinket
+							},
+							coord = { 49.5, 27.8, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(4),	-- 0/1 Rubble cleared
+						objective(5, {	-- 0/1 Old Amani Pot
+							providers = {
+								{ "i", 241614 },	-- Old Amani Pot
+								{ "o", 531213 },	-- Old Amani Pot
+							},
 							coord = { 48.7, 28.7, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(241614) },	-- Old Amani Pot (QI!)
 						}),
 					},
 				}),
