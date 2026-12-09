@@ -71,8 +71,12 @@ end
 local CallbackNames = setmetatable({}, { __mode = "k" })
 Timing.NameCallback = function(method)
 	if CallbackNames[method] then return end
+	local stack = debugstack(3, 6, 0)
+	-- (the game keeps the stack secret while ATT runs restricted, e.g. in combat: such a Callback is named the next
+	-- time it is scheduled)
+	if not stack or app.WOWAPI.issecretvalue(stack) then return end
 	local name = "unknown"
-	for line in (debugstack(3, 6, 0) or ""):gmatch("[^\n]+") do
+	for line in stack:gmatch("[^\n]+") do
 		local file, lineNumber = line:match("([^/\\%[%]\"]+%.lua)[%]\"]*:(%d+)")
 		if file and file ~= "Callback.lua" and file ~= "Timing.lua" and file ~= "Runner.lua" then
 			name = file .. ":" .. lineNumber
@@ -95,7 +99,8 @@ end
 local HandlerStacks = setmetatable({}, { __mode = "k" })
 Timing.NoteHandlerSource = function(handler)
 	-- (3: whoever called app.AddEventHandler. A few frames, since some register through a function of their own)
-	HandlerStacks[handler] = debugstack(3, 3, 0)
+	local stack = debugstack(3, 3, 0)
+	if stack and not app.WOWAPI.issecretvalue(stack) then HandlerStacks[handler] = stack end
 end
 local function GetHandlerSource(handler)
 	local stack = handler and HandlerStacks[handler]
