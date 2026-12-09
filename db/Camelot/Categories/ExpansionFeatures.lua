@@ -539,8 +539,8 @@ i(264147,{f=55,lvl=10}),
 i(264143,{f=55,lvl=10}),
 i(264152,{f=55,lvl=10})}})}}),
 h(-31,{
-faction(2586,{OnTooltip=_.OnTooltipDB.ForTradeLogistics,r=2}),
-faction(2587,{OnTooltip=_.OnTooltipDB.ForTradeLogistics,r=1})}),
+faction(2586,{icon=7941108,OnTooltip=_.OnTooltipDB.ForTradeLogistics,r=2}),
+faction(2587,{icon=7941397,OnTooltip=_.OnTooltipDB.ForTradeLogistics,r=1})}),
 h(-45,{
 q(95820,{coords={
 [1413]={{49.8,29.4}}},maps={1454},qgs={256388},r=1,sourceQuests={95819}}),

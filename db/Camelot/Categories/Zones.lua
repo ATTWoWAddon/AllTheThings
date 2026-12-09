@@ -16169,7 +16169,7 @@ exp(1002,{
 crit(1186,{achID=780,id=1})}),
 exp(96)}),
 h(-31,{
-faction(2586,{awp=16001,OnTooltip=_.OnTooltipDB.ForTradeLogistics,r=2})}),
+faction(2586,{awp=16001,icon=7941108,OnTooltip=_.OnTooltipDB.ForTradeLogistics,r=2})}),
 h(-32,{
 fp(5,{coords={
 [1433]={{25.5,59.4}}},crs={931},r=2})}),

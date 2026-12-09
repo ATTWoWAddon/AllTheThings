@@ -62,10 +62,12 @@ root(ROOTS.ExpansionFeatures, {
 		groups = {
 			n(FACTIONS, {
 				faction(AZEROTH_COMMERCE_AUTHORITY, {	-- Azeroth Commerce Authority
+					icon = 7941108,	-- Azeroth Commerce Authority Tabard
 					OnTooltip = [[_.OnTooltipDB.ForTradeLogistics]],
 					races = ALLIANCE_ONLY,
 				}),
 				faction(DUROTAR_SUPPLY_AND_LOGISTICS, {	-- Durotar Supply and Logistics
+					icon = 7941397,	-- Durotar Supply and Logistics Tabard
 					OnTooltip = [[_.OnTooltipDB.ForTradeLogistics]],
 					races = HORDE_ONLY,
 				}),
