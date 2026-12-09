@@ -2297,7 +2297,3 @@ for key,value in pairs({
 	[7] = "교역소",
 })
 do phases[key].name = value; end
-for key,value in pairs({
-	[13] = "|cFFAAFFAAPhase 3(WoW Classic)까지 사용할 수 없습니다.|r",
-})
-do phases[key].description = value; end

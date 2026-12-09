@@ -3178,14 +3178,6 @@ local phases = {
 		description = "|cFFAAFFAAThis Thing is available in the Trading Post.|r",
 		state = 3,
 	},
-	[13] = {
-		name = "Phase 3",
-		description = "|cFFAAFFAAThis was not available until Phase 3 of WoW Classic.|r",
-		lore = "|cFFFFAAAAIncluded Blackwing Lair and the completion for Thunderfury.|r",
-		minimumBuildVersion = 11301,
-		buildVersion = 11303,
-		state = 2,
-	},
 } L.PHASES = phases
 -- Automatic Types
 L.QUEST_NAMES = {

@@ -2439,7 +2439,6 @@ for key,value in pairs({
 	[4] = "PvP Elite/Gladiador",
 	[5] = "No aprendible",
 	[7] = "Puesto comercial",
-	[13] = "Fase 3",
 })
 do phases[key].name = value; end
 for key,value in pairs({
@@ -2449,11 +2448,9 @@ for key,value in pairs({
 	[4] = "|cFFFFAAAAEsto ya no se puede comprar ni desbloquear como transfiguración a menos que tengas el título PvP requerido, la calificación PvP requerida o estés en el porcentaje superior de esa temporada.|r",
 	[5] = "|cFFFFAAAAEsto no se puede recolectar, aprender ni usar para transfiguración de forma permanente.|r",
 	[7] = "|cFFAAFFAAEste artículo está disponible en el puesto comercial.|r",
-	[13] = "|cFFAAFFAAEsto no estuvo disponible hasta Fase 3 de WoW Classic.|r",
 })
 do phases[key].description = value; end
 for key,value in pairs({
 	[3] = "|cFFFFAAAAFomentar el uso de dinero real en cualquier versión del juego está ampliamente mal visto. Participa en este contenido bajo tu propia responsabilidad.|r",
-	[13] = "|cFFFFAAAAIncluidos Guarida de Alanegra y la finalización de Trueno furioso|r",
 })
 do phases[key].lore = value; end

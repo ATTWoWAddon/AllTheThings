@@ -156,7 +156,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
-			applyclassicphase(PHASE_THREE_DMF_CARDS, q(7907, {	-- Darkmoon Beast Deck
+			q(7907, {	-- Darkmoon Beast Deck
 				qs = 19228,	-- Beasts Deck (QS!)
 				coords = {
 					{ 41.2, 69.8, MAP.ELWYNN_FOREST },
@@ -167,8 +167,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				groups = {
 					i(19288),	-- Darkmoon Card: Blue Dragon
 				},
-			})),
-			applyclassicphase(PHASE_THREE_DMF_CARDS, q(7929, {	-- Darkmoon Elementals Deck
+			}),
+			q(7929, {	-- Darkmoon Elementals Deck
 				qs = 19267,	-- Elementals Deck (QS!)
 				coords = {
 					{ 41.2, 69.8, MAP.ELWYNN_FOREST },
@@ -179,8 +179,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				groups = {
 					i(19289),	-- Darkmoon Card: Maelstrom
 				},
-			})),
-			applyclassicphase(PHASE_THREE_DMF_CARDS, q(7927, {	-- Darkmoon Portals Deck
+			}),
+			q(7927, {	-- Darkmoon Portals Deck
 				qs = 19277,	-- Portals Deck (QS!)
 				coords = {
 					{ 41.2, 69.8, MAP.ELWYNN_FOREST },
@@ -191,8 +191,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				groups = {
 					i(19290),	-- Darkmoon Card: Twisting Nether
 				},
-			})),
-			applyclassicphase(PHASE_THREE_DMF_CARDS, q(7928, {	-- Darkmoon Warlords Deck
+			}),
+			q(7928, {	-- Darkmoon Warlords Deck
 				qs = 19257,	-- Warlords Deck (QS!)
 				coords = {
 					{ 41.2, 69.8, MAP.ELWYNN_FOREST },
@@ -203,7 +203,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				groups = {
 					i(19287),	-- Darkmoon Card: Heroism
 				},
-			})),
+			}),
 			q(7903, {	-- Evil Bat Eyes [Tier 5]
 				qg = 14829,	-- Yebb Neblegear
 				coords = {
@@ -693,7 +693,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 			}),
 		}),
 		category(3, {	-- Tarot Decks
-			applyclassicphase(PHASE_THREE_DMF_CARDS, i(19228, {	-- Beasts Deck
+			i(19228, {	-- Beasts Deck
 				cost = {
 					{ "i", 19227, 1 },	-- Ace of Beasts
 					{ "i", 19230, 1 },	-- Two of Beasts
@@ -704,8 +704,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ "i", 19235, 1 },	-- Seven of Beasts
 					{ "i", 19236, 1 },	-- Eight of Beasts
 				},
-			})),
-			applyclassicphase(PHASE_THREE_DMF_CARDS, i(19267, {	-- Elementals Deck
+			}),
+			i(19267, {	-- Elementals Deck
 				cost = {
 					{ "i", 19268, 1 },	-- Ace of Elementals
 					{ "i", 19269, 1 },	-- Two of Elementals
@@ -716,8 +716,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ "i", 19274, 1 },	-- Seven of Elementals
 					{ "i", 19275, 1 },	-- Eight of Elementals
 				},
-			})),
-			applyclassicphase(PHASE_THREE_DMF_CARDS, i(19277, {	-- Portals Deck
+			}),
+			i(19277, {	-- Portals Deck
 				cost = {
 					{ "i", 19276, 1 },	-- Ace of Portals
 					{ "i", 19278, 1 },	-- Two of Portals
@@ -728,8 +728,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ "i", 19283, 1 },	-- Seven of Portals
 					{ "i", 19284, 1 },	-- Eight of Portals
 				},
-			})),
-			applyclassicphase(PHASE_THREE_DMF_CARDS, i(19257, {	-- Warlords Deck
+			}),
+			i(19257, {	-- Warlords Deck
 				cost = {
 					{ "i", 19258, 1 },	-- Ace of Warlords
 					{ "i", 19259, 1 },	-- Two of Warlords
@@ -740,7 +740,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ "i", 19264, 1 },	-- Seven of Warlords
 					{ "i", 19265, 1 },	-- Eight of Warlords
 				},
-			})),
+			}),
 		}),
 	},
 })));

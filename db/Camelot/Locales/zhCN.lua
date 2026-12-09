@@ -2439,7 +2439,6 @@ for key,value in pairs({
 	[4] = "PvP 精良/角斗士",
 	[5] = "不可学",
 	[7] = "商栈",
-	[13] = "阶段3",
 })
 do phases[key].name = value; end
 for key,value in pairs({
@@ -2449,11 +2448,9 @@ for key,value in pairs({
 	[4] = "|cFFFFAAAA除非您拥有所需的 PvP 头衔、所需的 PvP 等级或处于该赛季的前 %，否则无法再购买或解锁幻化。|r",
 	[5] = "|cFFFFAAAA这不能永久收集、学习或用于幻化。|r",
 	[7] = "|cFFAAFFAA该物品可在商栈购买。|r",
-	[13] = "|cFFAAFFAA该功能直到 阶段3 的 经典旧世 才可用。|r",
 })
 do phases[key].description = value; end
 for key,value in pairs({
 	[3] = "|cFFFFAAAA在游戏的任何版本中，鼓励使用真实货币的行为均不受认可。参与此类内容需自行承担风险。|r",
-	[13] = "|cFFFFAAAA包含黑翼之巢和完成的雷霆之怒。|r",
 })
 do phases[key].lore = value; end

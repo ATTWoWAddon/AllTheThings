@@ -2395,7 +2395,3 @@ for key,value in pairs({
 	[7] = "Comptoir",
 })
 do phases[key].name = value; end
-for key,value in pairs({
-	[13] = "|cFFAAFFAACeci n'était pas disponible avant le Phase 3 du WoW Classic.|r",
-})
-do phases[key].description = value; end
