@@ -3345,10 +3345,6 @@ i(19219),	-- Pattern: Flarecore Robe
 i(19220),	-- Pattern: Flarecore Leggings
 i(19226),	-- Fast Test Fist
 i(19286),	-- Fast Test Ammo
-i(19287),	-- Darkmoon Card: Heroism
-i(19288),	-- Darkmoon Card: Blue Dragon
-i(19289),	-- Darkmoon Card: Maelstrom
-i(19290),	-- Darkmoon Card: Twisting Nether
 i(19313),	-- 1300 Test Dagger 63 blue
 i(19314),	-- 2000 Test Dagger 63 blue
 i(19322),	-- Warsong Mark of Honor

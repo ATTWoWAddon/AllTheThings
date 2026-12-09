@@ -7,6 +7,7 @@ local TIER_TWO_MAX_REPUTATION = { 909, NEUTRAL + 1050 };	-- Darkmoon Faire, must
 local TIER_THREE_MAX_REPUTATION = { 909, NEUTRAL + 1700 };	-- Darkmoon Faire, must be less than 1700 over Neutral
 local TIER_FOUR_MAX_REPUTATION = { 909, NEUTRAL + 2500 };	-- Darkmoon Faire, must be less than 2500 over Neutral
 local TIER_FIVE_MAX_REPUTATION = { 909, FRIENDLY + 2001 };	-- Darkmoon Faire, must be less than 2001 over Friendly
+local DECK_MAX_REPUTATION = { 909, EXALTED };	-- Darkmoon Faire, must be less than Exalted
 
 -- This is what every online guide ever says, but they're incorrect.
 -- The "More" quests appear to be infinitely repeatable, with 0 reputation gains.
@@ -155,6 +156,54 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
+			applyclassicphase(PHASE_THREE_DMF_CARDS, q(7907, {	-- Darkmoon Beast Deck
+				qs = 19228,	-- Beasts Deck (QS!)
+				coords = {
+					{ 41.2, 69.8, MAP.ELWYNN_FOREST },
+					{ 36.4, 38.0, MAP.MULGORE },
+				},
+				maxReputation = DECK_MAX_REPUTATION,
+				repeatable = true,
+				groups = {
+					i(19288),	-- Darkmoon Card: Blue Dragon
+				},
+			})),
+			applyclassicphase(PHASE_THREE_DMF_CARDS, q(7929, {	-- Darkmoon Elementals Deck
+				qs = 19267,	-- Elementals Deck (QS!)
+				coords = {
+					{ 41.2, 69.8, MAP.ELWYNN_FOREST },
+					{ 36.4, 38.0, MAP.MULGORE },
+				},
+				maxReputation = DECK_MAX_REPUTATION,
+				repeatable = true,
+				groups = {
+					i(19289),	-- Darkmoon Card: Maelstrom
+				},
+			})),
+			applyclassicphase(PHASE_THREE_DMF_CARDS, q(7927, {	-- Darkmoon Portals Deck
+				qs = 19277,	-- Portals Deck (QS!)
+				coords = {
+					{ 41.2, 69.8, MAP.ELWYNN_FOREST },
+					{ 36.4, 38.0, MAP.MULGORE },
+				},
+				maxReputation = DECK_MAX_REPUTATION,
+				repeatable = true,
+				groups = {
+					i(19290),	-- Darkmoon Card: Twisting Nether
+				},
+			})),
+			applyclassicphase(PHASE_THREE_DMF_CARDS, q(7928, {	-- Darkmoon Warlords Deck
+				qs = 19257,	-- Warlords Deck (QS!)
+				coords = {
+					{ 41.2, 69.8, MAP.ELWYNN_FOREST },
+					{ 36.4, 38.0, MAP.MULGORE },
+				},
+				maxReputation = DECK_MAX_REPUTATION,
+				repeatable = true,
+				groups = {
+					i(19287),	-- Darkmoon Card: Heroism
+				},
+			})),
 			q(7903, {	-- Evil Bat Eyes [Tier 5]
 				qg = 14829,	-- Yebb Neblegear
 				coords = {
