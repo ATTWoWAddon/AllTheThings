@@ -1554,7 +1554,10 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					84153,	-- An Earnest Proposition [WARLOCK]
 					84154,	-- An Earnest Proposition [WARRIOR]
 				},
-				qg = 16013,	-- Deliana
+				qgs = {
+					16013,	-- Deliana
+					230319,	-- Deliana
+				},
 				qi = 21985,	-- Sealed Blood Container
 				coord = { 43.5, 52.6, MAP.IRONFORGE },
 			}),
@@ -1570,7 +1573,10 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					84161,	-- An Earnest Proposition [WARLOCK]
 					84162,	-- An Earnest Proposition [WARRIOR]
 				},
-				qg = 16012,	-- Mokvar
+				qgs = {
+					16012,	-- Mokvar
+					230317,	-- Mokvar
+				},
 				qi = 22382,	-- Sealed Venom Container
 				coord = { 35.0, 38.3, MAP.ORGRIMMAR },
 			}),
@@ -2304,3 +2310,30 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 		}),
 	}),
 }));
+
+root(ROOTS.HiddenQuestTriggers, {
+	q(8905, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8906, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8907, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8908, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8909, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8910, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8911, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8912, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+});
