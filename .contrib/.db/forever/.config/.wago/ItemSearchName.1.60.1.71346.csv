@@ -4509,8 +4509,11 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 12749,"Monster - Item, Scepter - Gold Offhand",0,0,0,0,-1,1,0,0,0,1,0,24580,0,0,0,-1,-1
 12750,"Monster - Item, Book - Black Skull Glowing",0,0,0,0,-1,1,0,0,0,1,0,24580,0,0,0,-1,-1
 12751,"Monster - Item, Book - Blue",0,0,0,0,-1,1,0,0,0,1,0,24580,0,0,0,-1,-1
+12752,"Cap of the Scarlet Savant",4,0,0,0,1488,0,0,0,0,62,0,4,0,32,0,-1,-1
 12754,"Monster - Axe, 2H War Green - Mulgore Protector",0,0,0,0,-1,1,0,0,0,1,0,24580,0,0,0,-1,-1
 12755,"Monster - Sword2H, Blackblade of Shahram",1,0,0,0,-1,1,0,0,0,1,0,24580,0,0,0,-1,-1
+12756,"Leggings of Arcana",4,0,0,0,-1,0,0,0,0,62,0,4,0,32,0,-1,-1
+12757,"Breastplate of Bloodthirst",4,0,0,0,-1,0,0,0,0,62,0,4,0,32,0,-1,-1
 12764,"Thorium Greatsword",2,0,0,0,-1,47,0,0,0,52,0,24580,0,0,0,-1,-1
 12769,"Bleakwood Hew",3,0,0,0,-1,49,0,0,0,54,0,24580,0,0,0,-1,-1
 12772,"Inlaid Thorium Hammer",2,0,0,0,-1,49,0,0,0,54,0,24580,0,0,0,-1,-1
@@ -6199,7 +6202,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 15450,"Dredgemire Leggings",2,0,0,0,-1,0,0,0,0,18,0,4,0,32,0,-1,-1
 15451,"Gargoyle Leggings",2,0,0,0,-1,0,0,0,0,18,0,4,0,32,0,-1,-1
 15452,"Featherbead Bracers",2,0,0,0,-1,0,0,0,0,18,0,4,0,32,0,-1,-1
-15453,"Savannah Bracers",2,0,0,0,-1,0,0,0,0,18,0,4,0,32,0,-1,-1
+15453,"Savannah Bracers",3,0,0,0,-1,0,0,0,0,18,0,4,0,32,0,-1,-1
 15455,"Dustfall Robes",2,0,0,0,-1,0,0,0,0,37,0,24580,0,32,0,-1,-1
 15456,"Lightstep Leggings",2,0,0,0,-1,0,0,0,0,37,0,24580,0,32,0,-1,-1
 15457,"Desert Shoulders",2,0,0,0,-1,0,0,0,0,28,0,24580,0,32,0,-1,-1
@@ -6912,7 +6915,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 17039,Skullbreaker,2,0,0,0,-1,0,0,0,0,38,0,4,0,0,768,-1,-1
 17040,"Monster - Mace, Frying Pan",0,0,0,0,-1,1,0,0,0,1,0,24580,0,0,0,-1,-1
 17041,"Monster - Mace, Frying Pan w/ Eggs",0,0,0,0,-1,1,0,0,0,1,0,24580,0,0,0,-1,-1
-17042,"Nail Spitter",2,0,0,0,-1,0,0,0,0,38,0,4,0,0,0,-1,-1
+17042,"Nail Spitter",3,0,0,0,-1,0,0,0,0,38,0,4,0,0,0,-1,-1
 17043,"Zealot's Robe",2,0,0,0,-1,0,0,0,0,38,0,4,0,32,0,-1,-1
 17046,Gutterblade,2,0,0,0,-1,0,0,0,0,31,0,24580,0,0,0,-1,-1
 17047,"Luminescent Amice",2,0,0,0,-1,0,0,0,0,30,0,24580,0,32,0,-1,-1
@@ -10130,7 +10133,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 265360,"Novice's Pants",0,0,0,0,-1,1,0,0,0,1,0,24580,0,32,0,-1,-1
 267369,Wolfsbane,3,0,0,0,2,0,0,0,0,31,0,16388,0,0,0,-1,-1
 268312,"Monster - Mace1H, Basic Stone Hammer (Large)",0,0,0,0,-1,1,0,0,0,1,0,24580,0,0,0,-1,-1
-268484,"Moonsilver Blade",2,0,0,0,2,0,0,0,0,31,0,24580,0,0,0,-1,-1
+268484,"Moonsilver Blade",2,0,0,0,2,0,0,0,0,31,32768,28676,0,0,0,-1,-1
 268829,"Chef's Hat",0,0,0,0,-1,1,0,0,0,1,65536,8192,0,524288,0,-1,-1
 268873,"Defender of the Barkskin",4,0,0,0,-1,55,0,0,0,62,557056,8192,0,8388608,0,-1,-1
 269327,"Edge of Oblivion",0,0,0,0,-1,1,0,0,0,1,65536,8192,0,524288,0,-1,-1

@@ -5733,14 +5733,14 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 221563,"1.60.0 - Complete Dungeon Upgrade Questline - Saving the Best for Last - BAD DATA",0,0,4,0,0,4096
 221564,,221563,1,0,111555,0,0
 221565,"Exalted with Alterac Valley",0,1,8,0,0,0
-221566,"Reach exalted reputation with the Frostwolf Clan",221565,42000,0,111556,0,1024
-221567,"Reach exalted reputation with the Stormpike Guard",221565,42000,0,111557,1,512
+221566,"Reach exalted reputation with the Frostwolf Clan",221565,42000,0,5320,0,1024
+221567,"Reach exalted reputation with the Stormpike Guard",221565,42000,0,5335,1,512
 221568,"Exalted with Arathi Basin",0,1,8,0,0,0
-221569,"Reach exalted reputation with The Defilers",221568,42000,0,111558,0,1024
-221570,"Reach exalted reputation with the League of Arathor",221568,42000,0,111559,1,512
+221569,"Reach exalted reputation with The Defilers",221568,42000,0,5318,0,1024
+221570,"Reach exalted reputation with the League of Arathor",221568,42000,0,5333,1,512
 221571,"Exalted with Warsong Gulch",0,1,8,0,0,0
-221572,"Reach exalted reputation with the Warsong Outriders",221571,42000,0,111560,0,1024
-221573,"Reach exalted reputation with the Silverwing Sentinels",221571,42000,0,111561,1,512
+221572,"Reach exalted reputation with the Warsong Outriders",221571,42000,0,5319,0,1024
+221573,"Reach exalted reputation with the Silverwing Sentinels",221571,42000,0,5334,1,512
 222668,"Take Dalaran Portal (Skyborne)",0,0,4,0,0,4096
 222669,,222668,1,0,112210,0,0
 222670,"Take Dalaran Portal (Skyborne)",0,0,4,0,0,4096
@@ -5974,8 +5974,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 229489,"Win in Alterac Valley",0,1,5,0,0,6144
 229490,,229489,1,0,115149,0,2048
 230736,"Exalted with Darkspear Islands",0,1,8,0,0,0
-230737,"Reach exalted reputation with the Darkspear Raiders",230736,42000,0,116035,0,1024
-230738,"Reach exalted reputation with the Theramore Expeditionary Force",230736,42000,0,116034,1,512
+230737,"Reach exalted reputation with the Darkspear Raiders",230736,42000,0,120304,0,1024
+230738,"Reach exalted reputation with the Theramore Expeditionary Force",230736,42000,0,120305,1,512
 230739,"Rank 3",0,0,4,0,0,0
 230740,,230739,3,0,116036,0,0
 230741,"Rank 7",0,0,4,0,0,0

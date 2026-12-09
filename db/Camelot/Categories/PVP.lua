@@ -1,7 +1,7 @@
 ﻿---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
-local ach,cl,exp,faction,h,i,m,mnt,n,pvprank,q,qo,s,title=_.CreateAchievement,_.CreateCharacterClass,_.CreateExploration,_.CreateFaction,_.CreateCustomHeader,_.CreateItem,_.CreateMap,_.CreateMount,_.CreateNPC,_.CreatePVPRank,_.CreateQuest,_.CreateQuestObjective,_.CreateItemSource,_.CreateTitle;
+local ach,cl,crit,exp,faction,h,i,m,mnt,n,pvprank,q,qo,s,title=_.CreateAchievement,_.CreateCharacterClass,_.CreateAchievementCriteria,_.CreateExploration,_.CreateFaction,_.CreateCustomHeader,_.CreateItem,_.CreateMap,_.CreateMount,_.CreateNPC,_.CreatePVPRank,_.CreateQuest,_.CreateQuestObjective,_.CreateItemSource,_.CreateTitle;
 categories.PVP=
 h(-303,{pvp=1,SortPriority=55,g={
 h(-12,{
@@ -48,8 +48,10 @@ exp(2978),
 exp(3318),
 exp(2977)}),
 h(-31,{
-faction(729,{icon=133287,OnTooltip=_.OnTooltipDB.ForAlteracValley,r=1}),
-faction(730,{icon=133433,OnTooltip=_.OnTooltipDB.ForAlteracValley,r=2})}),
+faction(729,{icon=133287,OnTooltip=_.OnTooltipDB.ForAlteracValley,r=1,g={
+crit(5320,{achID=62046,id=1})}}),
+faction(730,{icon=133433,OnTooltip=_.OnTooltipDB.ForAlteracValley,r=2,g={
+crit(5335,{achID=62046,id=2})}})}),
 h(-45,{
 q(7385,{coords={
 [1459]={{50.1,85.1}}},cost={{"i",17306,5}},maxReputation={729,42000},qgs={13236},r=1,repeatable=1}),
@@ -330,8 +332,10 @@ h(-12,{
 ach(62047),
 ach(64027)}),
 h(-31,{
-faction(510,{icon=237568,OnTooltip=_.OnTooltipDB.ForArathiBasin,r=1}),
-faction(509,{icon=132351,OnTooltip=_.OnTooltipDB.ForArathiBasin,r=2})}),
+faction(510,{icon=237568,OnTooltip=_.OnTooltipDB.ForArathiBasin,r=1,g={
+crit(5318,{achID=62047,id=1})}}),
+faction(509,{icon=132351,OnTooltip=_.OnTooltipDB.ForArathiBasin,r=2,g={
+crit(5333,{achID=62047,id=2})}})}),
 h(-45,{
 q(8262,{coords={
 [1417]={{46,45.2}}},lvl=45,minReputation={509,3000},qgs={15127},r=2,g={
@@ -669,8 +673,10 @@ h(-12,{
 ach(62049,{r=1}),
 ach(64029,{r=2})}),
 h(-31,{
-faction(2798,{icon=132485,r=1}),
-faction(2799,{icon=132486,r=2})}),
+faction(2798,{icon=132485,r=1,g={
+crit(120304,{achID=62049,id=1,r=1})}}),
+faction(2799,{icon=132486,r=2,g={
+crit(120305,{achID=62049,id=2,r=1})}})}),
 h(-45,{
 q(98887,{coords={
 [1413]={{46.6,8.6}},
@@ -930,8 +936,10 @@ h(-12,{
 ach(62048),
 ach(64028)}),
 h(-31,{
-faction(890,{icon=132279,maps={1440},OnTooltip=_.OnTooltipDB.ForWarsongGulch,r=2}),
-faction(889,{icon=132366,maps={1440},OnTooltip=_.OnTooltipDB.ForWarsongGulch,r=1})}),
+faction(890,{icon=132279,maps={1440},OnTooltip=_.OnTooltipDB.ForWarsongGulch,r=2,g={
+crit(5334,{achID=62048,id=2})}}),
+faction(889,{icon=132366,maps={1440},OnTooltip=_.OnTooltipDB.ForWarsongGulch,r=1,g={
+crit(5319,{achID=62048,id=1})}})}),
 h(-45,{
 q(8368,{altQuests={8426,8427,8428,8429,8430},coords={
 [1413]={{46.6,8.6}},
