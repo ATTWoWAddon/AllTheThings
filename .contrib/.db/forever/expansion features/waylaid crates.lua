@@ -205,6 +205,18 @@ root(ROOTS.ExpansionFeatures, {
 							currency(3402),	-- Merchant's Favor x50
 						},
 					}),
+					-- TODO: You're Hired! (A) from Marcy Baker, and Special Deliveries (A and H), from the Dec 8, 2026 hotfixes: no quest IDs on Wowhead Forever yet
+					q(100361, {	-- You're Hired! (H)
+						description = "Turn in 3 more stocked Waylaid Crates.",
+						sourceQuest = 98248,	-- Shipping Label (H)
+						qg = 256386,	-- Dokimi <Inventory Intake>
+						coord = { 50.0, 29.2, MAP.THE_BARRENS },
+						races = HORDE_ONLY,
+						groups = {
+							currency(3402),	-- Merchant's Favor x25
+							i(262888),	-- Sealed Journeyman's Writ
+						},
+					}),
 				}),
 				i(248549),	-- Waylaid Crate
 				n(GATHERING_HEADER, {
