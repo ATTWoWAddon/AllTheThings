@@ -271,7 +271,6 @@ root(ROOTS.NeverImplemented, n(DECOR, {
 			i(263242),	-- Cuddly Saffron Grrgle (DECOR!)
 			i(263243),	-- Cuddly Sage Grrgle (DECOR!)
 			i(264683),	-- Cuddly Sanguine Grrgle (DECOR!)
-			i(264689),	-- Cuddly Sapphire Grrgle (DECOR!)
 			i(264680),	-- Cuddly Sea Green Grrgle (DECOR!)
 			i(265547),	-- Cuddly Spectral Grrgle (DECOR!)
 			i(265392),	-- Cuddly Sunset Grrgle (DECOR!)
