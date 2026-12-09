@@ -53,6 +53,9 @@ root(ROOTS.ExpansionFeatures, {
 						{	-- Neutral
 							i(271624, {	-- Enchanting Certification
 								cost = {{ "c", MERCHANTS_FAVOR, 1000 }},
+								groups = {
+									title(4),	-- <Name> the Enchanter
+								},
 							}),
 							i(249479, {	-- Formula: Enchant Weapon - Insight (RECIPE!)
 								cost = {{ "c", MERCHANTS_FAVOR, 45 }},
@@ -188,6 +191,9 @@ root(ROOTS.ExpansionFeatures, {
 						{	-- Neutral
 							i(271621, {	-- Alchemy Certification
 								cost = {{ "c", MERCHANTS_FAVOR, 1000 }},
+								groups = {
+									title(3),	-- <Name> the Alchemist
+								},
 							}),
 							i(250388, {	-- Recipe: Elixir of Lesser Intellect (RECIPE!)
 								cost = {{ "c", MERCHANTS_FAVOR, 45 }},
@@ -298,6 +304,9 @@ root(ROOTS.ExpansionFeatures, {
 						{	-- Neutral
 							i(271624, {	-- Enchanting Certification
 								cost = {{ "c", MERCHANTS_FAVOR, 1000 }},
+								groups = {
+									title(4),	-- <Name> the Enchanter
+								},
 							}),
 							i(249479, {	-- Formula: Enchant Weapon - Insight (RECIPE!)
 								cost = {{ "c", MERCHANTS_FAVOR, 45 }},
@@ -433,6 +442,9 @@ root(ROOTS.ExpansionFeatures, {
 						{	-- Neutral
 							i(271626, {	-- Leatherworking Certification
 								cost = {{ "c", MERCHANTS_FAVOR, 1000 }},
+								groups = {
+									title(6),	-- <Name> the Leatherworker
+								},
 							}),
 							i(252765, {	-- Pattern: Brawler's Leather Belt (RECIPE!)
 								cost = {{ "c", MERCHANTS_FAVOR, 30 }},
@@ -707,6 +719,9 @@ root(ROOTS.ExpansionFeatures, {
 								{	-- Neutral
 							i(271625, {	-- Engineering Certification
 								cost = {{ "c", MERCHANTS_FAVOR, 1000 }},
+								groups = {
+									title(5),	-- <Name> the Engineer
+								},
 							}),
 							i(264205, {	-- Schematic: EZ-Thro Copper Bomb XL (RECIPE!)
 								cost = {{ "c", MERCHANTS_FAVOR, 45 }},
@@ -806,6 +821,9 @@ root(ROOTS.ExpansionFeatures, {
 						{	-- Neutral
 							i(271625, {	-- Engineering Certification
 								cost = {{ "c", MERCHANTS_FAVOR, 1000 }},
+								groups = {
+									title(5),	-- <Name> the Engineer
+								},
 							}),
 							i(264205, {	-- Schematic: EZ-Thro Copper Bomb XL (RECIPE!)
 								cost = {{ "c", MERCHANTS_FAVOR, 45 }},
@@ -923,6 +941,9 @@ root(ROOTS.ExpansionFeatures, {
 						{	-- Neutral
 							i(271622, {	-- Blacksmithing Certification
 								cost = {{ "c", MERCHANTS_FAVOR, 1000 }},
+								groups = {
+									title(40),	-- <Name> the Blacksmith
+								},
 							}),
 							i(251358, {	-- Plans: Acolyte's Boots (RECIPE!)
 								cost = {{ "c", MERCHANTS_FAVOR, 30 }},
@@ -1248,6 +1269,9 @@ root(ROOTS.ExpansionFeatures, {
 							}),
 							i(271627, {	-- Tailoring Certification
 								cost = {{ "c", MERCHANTS_FAVOR, 1000 }},
+								groups = {
+									title(7),	-- <Name> the Tailor
+								},
 							}),
 						}, {	-- Friendly
 							i(254028, {	-- Pattern: Black Handwraps (RECIPE!)
@@ -1520,6 +1544,9 @@ root(ROOTS.ExpansionFeatures, {
 							}),
 							i(271627, {	-- Tailoring Certification
 								cost = {{ "c", MERCHANTS_FAVOR, 1000 }},
+								groups = {
+									title(7),	-- <Name> the Tailor
+								},
 							}),
 						}, {	-- Friendly
 							i(254028, {	-- Pattern: Black Handwraps (RECIPE!)
@@ -1628,6 +1655,9 @@ root(ROOTS.ExpansionFeatures, {
 						{	-- Neutral
 							i(271621, {	-- Alchemy Certification
 								cost = {{ "c", MERCHANTS_FAVOR, 1000 }},
+								groups = {
+									title(3),	-- <Name> the Alchemist
+								},
 							}),
 							i(250388, {	-- Recipe: Elixir of Lesser Intellect (RECIPE!)
 								cost = {{ "c", MERCHANTS_FAVOR, 45 }},
@@ -1740,6 +1770,9 @@ root(ROOTS.ExpansionFeatures, {
 						{	-- Neutral
 							i(271626, {	-- Leatherworking Certification
 								cost = {{ "c", MERCHANTS_FAVOR, 1000 }},
+								groups = {
+									title(6),	-- <Name> the Leatherworker
+								},
 							}),
 							i(252765, {	-- Pattern: Brawler's Leather Belt (RECIPE!)
 								cost = {{ "c", MERCHANTS_FAVOR, 30 }},
@@ -1995,6 +2028,9 @@ root(ROOTS.ExpansionFeatures, {
 						{	-- Neutral
 							i(271622, {	-- Blacksmithing Certification
 								cost = {{ "c", MERCHANTS_FAVOR, 1000 }},
+								groups = {
+									title(40),	-- <Name> the Blacksmith
+								},
 							}),
 							i(251358, {	-- Plans: Acolyte's Boots (RECIPE!)
 								cost = {{ "c", MERCHANTS_FAVOR, 30 }},

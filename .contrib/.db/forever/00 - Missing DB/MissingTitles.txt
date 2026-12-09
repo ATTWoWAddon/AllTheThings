@@ -1,12 +1,6 @@
 1.60.1.69876
 title(0),	-- %s the Blacksmith
-title(3),	-- %s the Alchemist
-title(4),	-- %s the Enchanter
-title(5),	-- %s the Engineer
-title(6),	-- %s the Leatherworker
-title(7),	-- %s the Tailor
 title(36),	-- [DNT] Test %s
 title(39),	-- %s the Harbinger of Darkness
 title(111),	-- Bloodsail Admiral %s
 1.60.1.70862
-title(40),	-- %s the Blacksmith

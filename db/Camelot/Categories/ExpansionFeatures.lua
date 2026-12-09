@@ -1,7 +1,7 @@
 ﻿---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
-local cu,flt,h,hqt,i,inst,n,p,prof,q,qo,r,s=_.CreateCurrencyClass,_.CreateFilter,_.CreateCustomHeader,_.CreateHQT,_.CreateItem,_.CreateInstance,_.CreateNPC,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource;
+local cu,flt,h,hqt,i,inst,n,p,prof,q,qo,r,s,title=_.CreateCurrencyClass,_.CreateFilter,_.CreateCustomHeader,_.CreateHQT,_.CreateItem,_.CreateInstance,_.CreateNPC,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateTitle;
 categories.ExpansionFeatures=
 h(-735,{SortPriority=35,g={
 h(-554,{symselector=67,u=3,g={
@@ -552,7 +552,8 @@ qo(2,{providers={{"i",270897}}})}})}),
 h(-58,{
 n(256732,{coords={
 [1433]={{11.1,71.6}}},r=2,g={
-i(271624,{b=1,cost={{"c",3402,1000}},minReputation={2586,0},questID=95946,requireSkill=333,spellID=1289197}),
+i(271624,{b=1,cost={{"c",3402,1000}},minReputation={2586,0},questID=95946,requireSkill=333,spellID=1289197,g={
+title(4,{minReputation={2586,0}})}}),
 r(1248757,{b=1,cost={{"c",3402,45}},itemID=249479,learnedAt=140,minReputation={2586,0},requireSkill=333,skillID=2940}),
 r(1248760,{b=1,cost={{"c",3402,45}},itemID=249480,learnedAt=140,minReputation={2586,0},requireSkill=333,skillID=2940}),
 r(1248805,{b=1,cost={{"c",3402,45}},itemID=249481,learnedAt=140,minReputation={2586,0},requireSkill=333,skillID=2940}),
@@ -595,7 +596,8 @@ r(1249152,{b=1,cost={{"c",3402,240}},itemID=249530,learnedAt=300,minReputation={
 r(1249154,{b=1,cost={{"c",3402,240}},itemID=249532,learnedAt=300,minReputation={2586,9000},requireSkill=333,skillID=2940})}}),
 n(248196,{coords={
 [1413]={{49.8,29.6}}},r=1,g={
-i(271621,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95944,requireSkill=171,spellID=1289195}),
+i(271621,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95944,requireSkill=171,spellID=1289195,g={
+title(3,{minReputation={2587,0}})}}),
 r(1250801,{b=1,cost={{"c",3402,45}},itemID=250388,learnedAt=95,minReputation={2587,0},requireSkill=171,skillID=2937}),
 r(1250794,{b=1,cost={{"c",3402,45}},itemID=250381,learnedAt=65,minReputation={2587,0},requireSkill=171,skillID=2937}),
 r(1251737,{b=1,cost={{"c",3402,45}},itemID=250984,learnedAt=140,minReputation={2587,0},requireSkill=171,skillID=2937}),
@@ -629,7 +631,8 @@ n(248198,{coords={
 [1413]={{49.6,29.2}}},r=1,sym={{"select","itemID",21219,21099}}}),
 n(248199,{coords={
 [1413]={{49.6,29.8}}},r=1,g={
-i(271624,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95946,requireSkill=333,spellID=1289197}),
+i(271624,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95946,requireSkill=333,spellID=1289197,g={
+title(4,{minReputation={2587,0}})}}),
 r(1248757,{b=1,cost={{"c",3402,45}},itemID=249479,learnedAt=140,minReputation={2587,0},requireSkill=333,skillID=2940}),
 r(1248760,{b=1,cost={{"c",3402,45}},itemID=249480,learnedAt=140,minReputation={2587,0},requireSkill=333,skillID=2940}),
 r(1248805,{b=1,cost={{"c",3402,45}},itemID=249481,learnedAt=140,minReputation={2587,0},requireSkill=333,skillID=2940}),
@@ -672,7 +675,8 @@ r(1249152,{b=1,cost={{"c",3402,240}},itemID=249530,learnedAt=300,minReputation={
 r(1249154,{b=1,cost={{"c",3402,240}},itemID=249532,learnedAt=300,minReputation={2587,9000},requireSkill=333,skillID=2940})}}),
 n(256734,{coords={
 [1433]={{10,72.6}}},r=2,g={
-i(271626,{b=1,cost={{"c",3402,1000}},minReputation={2586,0},questID=95948,requireSkill=165,spellID=1289199}),
+i(271626,{b=1,cost={{"c",3402,1000}},minReputation={2586,0},questID=95948,requireSkill=165,spellID=1289199,g={
+title(6,{minReputation={2586,0}})}}),
 r(1255142,{b=1,cost={{"c",3402,30}},itemID=252765,learnedAt=60,minReputation={2586,0},requireSkill=165,skillID=2945}),
 r(1255121,{b=1,cost={{"c",3402,30}},itemID=252786,learnedAt=85,minReputation={2586,0},requireSkill=165,skillID=2945}),
 r(1255130,{b=1,cost={{"c",3402,30}},itemID=252777,learnedAt=75,minReputation={2586,0},requireSkill=165,skillID=2945}),
@@ -761,7 +765,8 @@ i(262917,{b=1})}}),
 i(262896,{b=1,cost={{"c",3402,15}},minReputation={2586,9000},spellID=1271421})}}),
 n(248200,{coords={
 [1413]={{49.8,29.6}}},r=1,g={
-i(271625,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95947,requireSkill=202,spellID=1289198}),
+i(271625,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95947,requireSkill=202,spellID=1289198,g={
+title(5,{minReputation={2587,0}})}}),
 r(1266908,{cost={{"c",3402,45}},itemID=264205,learnedAt=130,minReputation={2587,0},requireSkill=202,skillID=2941}),
 r(1266907,{cost={{"c",3402,45}},itemID=264204,learnedAt=100,minReputation={2587,0},requireSkill=202,skillID=2941}),
 r(1266909,{cost={{"c",3402,45}},itemID=264206,learnedAt=145,minReputation={2587,0},requireSkill=202,skillID=2941}),
@@ -792,7 +797,8 @@ r(1266938,{b=1,cost={{"c",3402,360}},itemID=264235,learnedAt=300,minReputation={
 r(1266935,{b=1,cost={{"c",3402,360}},itemID=264232,learnedAt=300,minReputation={2587,9000},requireSkill=202,skillID=2941})}}),
 n(256733,{coords={
 [1433]={{10.4,74.4}}},r=2,g={
-i(271625,{b=1,cost={{"c",3402,1000}},minReputation={2586,0},questID=95947,requireSkill=202,spellID=1289198}),
+i(271625,{b=1,cost={{"c",3402,1000}},minReputation={2586,0},questID=95947,requireSkill=202,spellID=1289198,g={
+title(5,{minReputation={2586,0}})}}),
 r(1266908,{cost={{"c",3402,45}},itemID=264205,learnedAt=130,minReputation={2586,0},requireSkill=202,skillID=2941}),
 r(1266907,{cost={{"c",3402,45}},itemID=264204,learnedAt=100,minReputation={2586,0},requireSkill=202,skillID=2941}),
 r(1266909,{cost={{"c",3402,45}},itemID=264206,learnedAt=145,minReputation={2586,0},requireSkill=202,skillID=2941}),
@@ -828,7 +834,8 @@ s(302501,262764,{b=1,cost={{"c",3402,200}},f=9,minReputation={2587,42000},r=1}),
 i(284664,{b=1,cost={{"c",3402,1500}},f=101,minReputation={2587,21000},spellID=1316778})}}),
 n(248197,{coords={
 [1413]={{49.8,29.6}}},r=1,g={
-i(271622,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95945,requireSkill=164,spellID=1289196}),
+i(271622,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95945,requireSkill=164,spellID=1289196,g={
+title(40,{minReputation={2587,0}})}}),
 r(1252255,{b=1,cost={{"c",3402,30}},itemID=251358,learnedAt=85,minReputation={2587,0},requireSkill=164,skillID=2938}),
 r(1252265,{b=1,cost={{"c",3402,30}},itemID=251368,learnedAt=45,minReputation={2587,0},requireSkill=164,skillID=2938}),
 r(1252260,{b=1,cost={{"c",3402,30}},itemID=251363,learnedAt=80,minReputation={2587,0},requireSkill=164,skillID=2938}),
@@ -934,7 +941,8 @@ r(1257383,{b=1,cost={{"c",3402,30}},itemID=253916,learnedAt=75,minReputation={25
 r(1257407,{b=1,cost={{"c",3402,30}},itemID=253964,learnedAt=110,minReputation={2587,0},requireSkill=197,skillID=2948}),
 r(1257420,{b=1,cost={{"c",3402,30}},itemID=253990,learnedAt=125,minReputation={2587,0},requireSkill=197,skillID=2948}),
 r(1257389,{b=1,cost={{"c",3402,30}},itemID=253928,learnedAt=85,minReputation={2587,0},requireSkill=197,skillID=2948}),
-i(271627,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95949,requireSkill=197,spellID=1289200}),
+i(271627,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95949,requireSkill=197,spellID=1289200,g={
+title(7,{minReputation={2587,0}})}}),
 r(1257439,{b=1,cost={{"c",3402,60}},itemID=254028,learnedAt=165,minReputation={2587,3000},requireSkill=197,skillID=2948}),
 r(1257469,{b=1,cost={{"c",3402,60}},itemID=254088,learnedAt=215,minReputation={2587,3000},requireSkill=197,skillID=2948}),
 r(1257438,{b=1,cost={{"c",3402,60}},itemID=254026,learnedAt=165,minReputation={2587,3000},requireSkill=197,skillID=2948}),
@@ -1017,7 +1025,8 @@ r(1257383,{b=1,cost={{"c",3402,30}},itemID=253916,learnedAt=75,minReputation={25
 r(1257407,{b=1,cost={{"c",3402,30}},itemID=253964,learnedAt=110,minReputation={2586,0},requireSkill=197,skillID=2948}),
 r(1257420,{b=1,cost={{"c",3402,30}},itemID=253990,learnedAt=125,minReputation={2586,0},requireSkill=197,skillID=2948}),
 r(1257389,{b=1,cost={{"c",3402,30}},itemID=253928,learnedAt=85,minReputation={2586,0},requireSkill=197,skillID=2948}),
-i(271627,{b=1,cost={{"c",3402,1000}},minReputation={2586,0},questID=95949,requireSkill=197,spellID=1289200}),
+i(271627,{b=1,cost={{"c",3402,1000}},minReputation={2586,0},questID=95949,requireSkill=197,spellID=1289200,g={
+title(7,{minReputation={2586,0}})}}),
 r(1257439,{b=1,cost={{"c",3402,60}},itemID=254028,learnedAt=165,minReputation={2586,3000},requireSkill=197,skillID=2948}),
 r(1257469,{b=1,cost={{"c",3402,60}},itemID=254088,learnedAt=215,minReputation={2586,3000},requireSkill=197,skillID=2948}),
 r(1257438,{b=1,cost={{"c",3402,60}},itemID=254026,learnedAt=165,minReputation={2586,3000},requireSkill=197,skillID=2948}),
@@ -1051,7 +1060,8 @@ r(1257483,{b=1,cost={{"c",3402,90}},itemID=254116,learnedAt=235,minReputation={2
 r(1257484,{b=1,cost={{"c",3402,90}},itemID=254118,learnedAt=235,minReputation={2586,9000},requireSkill=197,skillID=2948})}}),
 n(256729,{coords={
 [1433]={{10.8,72.6}}},r=2,g={
-i(271621,{b=1,cost={{"c",3402,1000}},minReputation={2586,0},questID=95944,requireSkill=171,spellID=1289195}),
+i(271621,{b=1,cost={{"c",3402,1000}},minReputation={2586,0},questID=95944,requireSkill=171,spellID=1289195,g={
+title(3,{minReputation={2586,0}})}}),
 r(1250801,{b=1,cost={{"c",3402,45}},itemID=250388,learnedAt=95,minReputation={2586,0},requireSkill=171,skillID=2937}),
 r(1250794,{b=1,cost={{"c",3402,45}},itemID=250381,learnedAt=65,minReputation={2586,0},requireSkill=171,skillID=2937}),
 r(1251737,{b=1,cost={{"c",3402,45}},itemID=250984,learnedAt=140,minReputation={2586,0},requireSkill=171,skillID=2937}),
@@ -1086,7 +1096,8 @@ n(256400,{coords={
 i(262766,{b=1,cost={{"c",3402,6000}},f=100,lvl=60,minReputation={2587,42000},spellID=1301636})}}),
 n(248201,{coords={
 [1413]={{49.6,29.6}}},r=1,g={
-i(271626,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95948,requireSkill=165,spellID=1289199}),
+i(271626,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95948,requireSkill=165,spellID=1289199,g={
+title(6,{minReputation={2587,0}})}}),
 r(1255142,{b=1,cost={{"c",3402,30}},itemID=252765,learnedAt=60,minReputation={2587,0},requireSkill=165,skillID=2945}),
 r(1255121,{b=1,cost={{"c",3402,30}},itemID=252786,learnedAt=85,minReputation={2587,0},requireSkill=165,skillID=2945}),
 r(1255130,{b=1,cost={{"c",3402,30}},itemID=252777,learnedAt=75,minReputation={2587,0},requireSkill=165,skillID=2945}),
@@ -1169,7 +1180,8 @@ r(1255052,{b=1,cost={{"c",3402,90}},itemID=252855,learnedAt=225,minReputation={2
 r(1255033,{b=1,cost={{"c",3402,90}},itemID=252874,learnedAt=250,minReputation={2587,9000},requireSkill=165,skillID=2945})}}),
 n(256730,{coords={
 [1433]={{10.4,74.6}}},r=2,g={
-i(271622,{b=1,cost={{"c",3402,1000}},minReputation={2586,0},questID=95945,requireSkill=164,spellID=1289196}),
+i(271622,{b=1,cost={{"c",3402,1000}},minReputation={2586,0},questID=95945,requireSkill=164,spellID=1289196,g={
+title(40,{minReputation={2586,0}})}}),
 r(1252255,{b=1,cost={{"c",3402,30}},itemID=251358,learnedAt=85,minReputation={2586,0},requireSkill=164,skillID=2938}),
 r(1252265,{b=1,cost={{"c",3402,30}},itemID=251368,learnedAt=45,minReputation={2586,0},requireSkill=164,skillID=2938}),
 r(1252260,{b=1,cost={{"c",3402,30}},itemID=251363,learnedAt=80,minReputation={2586,0},requireSkill=164,skillID=2938}),
