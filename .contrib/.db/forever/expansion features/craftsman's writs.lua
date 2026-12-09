@@ -86,7 +86,6 @@ root(ROOTS.ExpansionFeatures, {
 								cr = 4720,	-- Rizzle Brassbolts
 								coord = { 77.2, 77.4, MAP.THOUSAND_NEEDLES },
 								cost = { { "i", 8951, 1 } },	-- Elixir of Defense
-								races = HORDE_ONLY,
 							}),
 							q(94216, {	-- Craftsman's Writ: Elixir of Lesser Agility [Journeyman]
 								qs = 264016,	-- Craftsman's Writ: Elixir of Lesser Agility (QS!)
@@ -396,7 +395,6 @@ root(ROOTS.ExpansionFeatures, {
 								cr = 257282,	-- Alan Sneeks
 								coord = { 30.4, 61.2, MAP.ALTERAC_MOUNTAINS },
 								cost = { { "i", 5540, 1 } },	-- Pearl-handled Dagger
-								races = HORDE_ONLY,
 							}),
 							q(94326, {	-- Craftsman's Writ: Radiant Belt [Artisan]
 								qs = 264126,	-- Craftsman's Writ: Radiant Belt (QS!)
@@ -926,7 +924,6 @@ root(ROOTS.ExpansionFeatures, {
 								cr = 261961,	-- Hekshi <Zandalar Infiltrator>
 								coord = { 50.4, 19.2, MAP.STRANGLETHORN_VALE },
 								cost = { { "i", 10048, 1 } },	-- Colorful Kilt
-								races = HORDE_ONLY,
 							}),
 							q(94306, {	-- Craftsman's Writ: Crimson Silk Robe [Expert]
 								qs = 264106,	-- Craftsman's Writ: Crimson Silk Robe (QS!)
@@ -1000,9 +997,8 @@ root(ROOTS.ExpansionFeatures, {
 							q(94251, {	-- Craftsman's Writ: Phoenix Pants [Journeyman]
 								qs = 264051,	-- Craftsman's Writ: Phoenix Pants (QS!)
 								cr = 6176,	-- Bath'rah the Windwatcher
-								coord = { 80.2, 62.6, MAP.ALTERAC_MOUNTAINS },
+								coord = { 80.4, 66.8, MAP.ALTERAC_MOUNTAINS },
 								cost = { { "i", 4317, 1 } },	-- Phoenix Pants
-								races = HORDE_ONLY,
 							}),
 							q(94311, {	-- Craftsman's Writ: Red Mageweave Pants [Expert]
 								qs = 264111,	-- Craftsman's Writ: Red Mageweave Pants (QS!)
@@ -1016,7 +1012,6 @@ root(ROOTS.ExpansionFeatures, {
 								cr = 4201,	-- Ziz Fizziks
 								coord = { 59.0, 62.4, MAP.STONETALON_MOUNTAINS },
 								cost = { { "i", 4313, 1 } },	-- Red Woolen Boots
-								races = ALLIANCE_ONLY,
 							}),
 							q(94353, {	-- Craftsman's Writ: Runecloth Bag [Artisan]
 								qs = 264153,	-- Craftsman's Writ: Runecloth Bag (QS!)
@@ -1074,7 +1069,6 @@ root(ROOTS.ExpansionFeatures, {
 								cr = 8305,	-- Kixxle <Potions & Herbs>
 								coord = { 50.2, 37.8, MAP.WETLANDS },
 								cost = { { "i", 4321, 1 } },	-- Spider Silk Slippers
-								races = HORDE_ONLY,
 								groups = {
 									i(284584),	-- Coin Pouch
 								},

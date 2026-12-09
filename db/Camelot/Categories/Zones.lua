@@ -11714,7 +11714,8 @@ r(2652,{rank=1})}}),
 q(1841,{c={1},coords={
 [1413]={{57.2,30.2}}},lvl=20,qgs={5878},r=1,sourceQuests={1838}}),
 q(97583,{awp=16001,coords={
-[1458]={{53.2,29.4},{57.6,63.4},{64.6,65},{74.6,23.2},{83.4,45.4}}},cost={{"i",278265,1}},description="Spam /dance at the excitable slimes that patrol around the Undercity.",qgs={269452},r=1,repeatable=1,g={
+[1458]={{53.2,29.4},{57.6,63.4},{64.6,65},{74.6,23.2},{83.4,45.4}}},description="Spam /dance at the excitable slimes that patrol around the Undercity.",qgs={269452},r=1,repeatable=1,g={
+qo(1,{cost={{"i",278265,1}}}),
 p(5075,{itemID=275682,npcID=266735,spellID=1297608})}})}),
 h(-56,{
 o(180666,{coords={
