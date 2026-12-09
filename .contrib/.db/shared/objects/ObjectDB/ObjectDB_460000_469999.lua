@@ -2035,6 +2035,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "足跡",
 		},
 	},
+[469720] = {
+		readable = "Earthen Pylon",
+		model = 4903094,
+		text = {
+			en = "Earthen Pylon",
+		},
+	},
+[469721] = {
+		readable = "Earthen Pylon",
+		model = 4903094,
+		text = {
+			en = "Earthen Pylon",
+		},
+	},
+[469722] = {
+		readable = "Earthen Pylon",
+		model = 4903094,
+		text = {
+			en = "Earthen Pylon",
+		},
+	},
 [469724] = {
 		readable = "Damaged Echo Surveyor",
 		model = 4079148,

@@ -17,6 +17,12 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					provider = { "n", 233139 },	-- Machinist Kromleg
 					coord = { 51.4, 48.2, SIREN_ISLE },
 					isWeekly = true,
+					groups = {
+						objective(2, {	-- 0/1 Inhyldir the Cursed slain
+							provider = { "n", 233137 },	-- Inhyldir the Cursed <The Broken Shade>
+							coord = { 53.6, 37.4, SIREN_ISLE },
+						}),
+					},
 				}),
 				q(83932, {	-- Historical Documents
 					sourceQuests = { 84725 },	-- The Circlet Calls
@@ -24,9 +30,14 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					coord = { 71.0, 39.6, SIREN_ISLE },
 					isWeekly = true,
 					groups = {
-						i(227405),	-- Research Journal (QI!)
-						o(457181,{	-- Interesting Notes
-							i(227406),	-- Interesting Notes (QI!)
+						objective(1, {	-- 0/12 Interesting Notes added to the Research Journal
+							provider = { "i", 227405 },	-- Research Journal
+						}),
+						objective(2, {	-- 0/1 Interesting Notes
+							providers = {
+								{ "i", 227406 },	-- Interesting Notes
+								{ "o", 457181 },	-- Interesting Notes
+							},
 						}),
 					},
 				}),
@@ -54,7 +65,17 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					},
 					isWeekly = true,
 					groups = {
-						i(228988),	-- Rock Reviver (QI!)
+						objective(1, {	-- 0/8 Restless Stones and Pebbles animated
+							provider = { "i", 228988 },	-- Rock Reviver
+						}),
+						objective(2, {	-- 0/8 Bloodbrine Horror slain
+							provider = { "n", 229973 },	-- Bloodbrine Horror
+							coord = { 50.4, 76.6, SIREN_ISLE },
+						}),
+						objective(3, {	-- 0/1 Brined Monstrosity slain
+							provider = { "n", 230263 },	-- Brined Monstrosity
+							coord = { 39.0, 73.4, SIREN_ISLE },
+						}),
 					},
 				}),
 			}),

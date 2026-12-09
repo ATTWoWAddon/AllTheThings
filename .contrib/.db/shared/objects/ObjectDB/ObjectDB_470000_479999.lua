@@ -437,6 +437,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "蜂蜜罐",
 		},
 	},
+[475252] = {
+		readable = "Survey Device",
+		model = 314504,
+		text = {
+			en = "Survey Device",
+		},
+	},
 [475284] = {
 		readable = "Earthen Prototype",
 		model = 5205857,
@@ -469,6 +476,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Перегруженная батарея",
 			cn = "超充能电池",
 			tw = "超載的電池",
+		},
+	},
+[475290] = {
+		readable = "Survey Device",
+		model = 309721,
+		text = {
+			en = "Survey Device",
+		},
+	},
+[475292] = {
+		readable = "Survey Device",
+		model = 315224,
+		text = {
+			en = "Survey Device",
 		},
 	},
 [475314] = {

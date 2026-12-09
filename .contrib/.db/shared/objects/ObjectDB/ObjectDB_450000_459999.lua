@@ -5780,6 +5780,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "催化器",
 		},
 	},
+[456290] = {
+		readable = "Crashed Ore Cart",
+		model = 984853,
+		text = {
+			en = "Crashed Ore Cart",
+		},
+	},
+[456482] = {
+		readable = "Crashed Ore Cart",
+		model = 984853,
+		text = {
+			en = "Crashed Ore Cart",
+		},
+	},
 [456581] = {
 		readable = "Egg Clutch",
 		model = 199225,

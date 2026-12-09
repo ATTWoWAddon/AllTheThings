@@ -8,54 +8,126 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			q(84836, {	-- Shuddering Hollow
 				coord = { 45.5, 41.6, SIREN_ISLE },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Stalagnarok slain
+						provider = { "n", 229992 },	-- Stalagnarok
+						coord = { 39.6, 56.2, SIREN_ISLE },
+					}),
+				},
 			}),
 			q(85763, {	-- Shuddering Hollow
 				coord = { 45.5, 41.6, SIREN_ISLE },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Stalagnarok slain
+						provider = { "n", 229992 },	-- Stalagnarok
+						coord = { 39.6, 56.2, SIREN_ISLE },
+					}),
+				},
 			}),
 			q(85764, {	-- Shuddering Hollow
 				coord = { 45.5, 41.6, SIREN_ISLE },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Stalagnarok slain
+						provider = { "n", 229992 },	-- Stalagnarok
+						coord = { 39.6, 56.2, SIREN_ISLE },
+					}),
+				},
 				-- TODO: I'm not sure which one of them is 'first'
 			}),
 			q(85765, {	-- Shuddering Hollow
 				coord = { 45.5, 41.6, SIREN_ISLE },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Stalagnarok slain
+						provider = { "n", 229992 },	-- Stalagnarok
+						coord = { 39.6, 56.2, SIREN_ISLE },
+					}),
+				},
 			}),
 			q(84787, {	-- The Drain
 				coord = { 57.9, 69.3, SIREN_ISLE },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Gravesludge slain
+						provider = { "n", 228201 },	-- Gravesludge
+						coord = { 58.4, 68.6, SIREN_ISLE },
+					}),
+				},
 			}),
 			q(85755, {	-- The Drain
 				coord = { 56.5, 66.3, SIREN_ISLE },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Gravesludge slain
+						provider = { "n", 228201 },	-- Gravesludge
+						coord = { 58.4, 68.6, SIREN_ISLE },
+					}),
+				},
 				-- TODO: available one every time after 85753 version is completed
 			}),
 			q(85753, {	-- The Drain
 				coord = { 56.5, 66.3, SIREN_ISLE },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Gravesludge slain
+						provider = { "n", 228201 },	-- Gravesludge
+						coord = { 58.4, 68.6, SIREN_ISLE },
+					}),
+				},
 				-- TODO: seems like this is first per week version
 			}),
 			q(85754, {	-- The Drain
 				coord = { 57.9, 69.3, SIREN_ISLE },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Gravesludge slain
+						provider = { "n", 228201 },	-- Gravesludge
+						coord = { 58.4, 68.6, SIREN_ISLE },
+					}),
+				},
 			}),
 			q(84835, {	-- The Drowned Lair
 				coord = { 27.4, 62.5, SIREN_ISLE },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Nerathor slain
+						provider = { "n", 229982 },	-- Nerathor <The Storm Drowned>
+						coord = { 26.8, 65.4, SIREN_ISLE },
+					}),
+				},
 			}),
 			q(85761, {	-- The Drowned Lair
 				coord = { 27.4, 62.5, SIREN_ISLE },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Nerathor slain
+						provider = { "n", 229982 },	-- Nerathor <The Storm Drowned>
+						coord = { 26.8, 65.4, SIREN_ISLE },
+					}),
+				},
 			}),
 			q(85760, {	-- The Drowned Lair
 				coord = { 27.3, 65.5, SIREN_ISLE },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Nerathor slain
+						provider = { "n", 229982 },	-- Nerathor <The Storm Drowned>
+						coord = { 26.8, 65.4, SIREN_ISLE },
+					}),
+				},
 				-- TODO: seems like this is first per week version
 			}),
 			q(85762, {	-- The Drowned Lair
 				coord = { 27.3, 65.5, SIREN_ISLE },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Nerathor slain
+						provider = { "n", 229982 },	-- Nerathor <The Storm Drowned>
+						coord = { 26.8, 65.4, SIREN_ISLE },
+					}),
+				},
 				-- TODO: available one every time after 85760 version is completed
 			}),
 			-- Citrines
@@ -90,6 +162,16 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			sourceQuests = { 84719 },	-- The Expedition Awaits
 			provider = { "n", 230235 },	-- Skaggit
 			coord = { 73.3, 6.2, DORNOGAL },
+			groups = {
+				objective(1, {	-- 0/1 Talk to Skaggit to depart from Dornogal
+					provider = { "n", 230235 },	-- Skaggit
+					coord = { 73.2, 6.0, DORNOGAL },
+				}),
+				objective(2, {	-- 0/1 Skaggit Jumps
+					provider = { "n", 230238 },	-- Skaggit
+					coord = { 69.4, 48.2, SIREN_ISLE },
+				}),
+			},
 		}),
 		q(84940, {	-- Friendly Competition
 			sourceQuests = { 84720 },	-- To the Siren Isle!
@@ -100,16 +182,24 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			sourceQuests = { 84940 },	-- Friendly Competition
 			provider = { "n", 230242 },	-- Bargus
 			coord = { 67.5, 41.9, SIREN_ISLE },
+			qi = 230770,	-- Sturdy Toolbox (PQI!)
 			groups = {
-				i(230851),	-- Ornate Arathi Box (QI!)
-				i(230770),	-- Sturdy Toolbox (QI!)
-				o(475284, {	-- Earthen Prototype
+				objective(4, {	-- 0/1 Earthen Prototype
+					providers = {
+						{ "i", 230771 },	-- Earthen Prototype
+						{ "o", 475284 },	-- Earthen Prototype
+					},
 					coord = { 67.9, 40.8, SIREN_ISLE },
-					groups = { i(230771) },	-- Earthen Prototype (QI!)
 				}),
-				o(475286, {	-- Overcharged Battery
+				objective(5, {	-- 0/1 Ornate Arathi Box
+					provider = { "i", 230851 },	-- Ornate Arathi Box
+				}),
+				objective(6, {	-- 0/1 Overcharged Battery
+					providers = {
+						{ "i", 230773 },	-- Overcharged Battery
+						{ "o", 475286 },	-- Overcharged Battery
+					},
 					coord = { 71.2, 46.0, SIREN_ISLE },
-					groups = { i(230773) },	-- Overcharged Battery (QI!)
 				}),
 			},
 		}),
@@ -117,6 +207,20 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			sourceQuests = { 84721 },	-- To Scan a Crystal
 			provider = { "n", 230242 },	-- Bargus
 			coord = { 67.4, 41.9, SIREN_ISLE },
+			groups = {
+				objective(1, {	-- 0/1 Meet up with Bargus
+					provider = { "o", 469720 },	-- Earthen Pylon
+					coord = { 49.0, 44.7, SIREN_ISLE },
+				}),
+				objective(2, {	-- 0/1 First Earthen Pylon Activated
+					provider = { "o", 469721 },	-- Earthen Pylon
+					coord = { 45.7, 41.9, SIREN_ISLE },
+				}),
+				objective(3, {	-- 0/1 Second Earthen Pylon Activated
+					provider = { "o", 469722 },	-- Earthen Pylon
+					coord = { 45.1, 43.6, SIREN_ISLE },
+				}),
+			},
 		}),
 		q(84727, {	-- The Second Signal
 			sourceQuests = { 84722 },	-- Facet-nating Signals
@@ -133,14 +237,34 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			provider = { "n", 230271 },	-- Bargus
 			coord = { 48.8, 18.4, SIREN_ISLE },
 			maps = { 2375 },	-- The Forgotten Vault (TODO: possibly gonna make it into separate map or just sub-map?)
+			groups = {
+				objective(2, {	-- 0/1 Crystalsworn Memory slain
+					provider = { "n", 231438 },	-- Crystalsworn Memory
+					coord = { 59.8, 21.2, 2375 },	-- The Forgotten Vault
+				}),
+			},
 		}),
 		q(84724, {	-- The Radiant Vault
 			sourceQuests = { 84723 },	-- Buried Secrets
 			provider = { "n", 231143 },	-- Bargus
 			coord = { 40.1, 70.7, 2375 },	-- The Forgotten Vault
 			groups = {
-				i(229002),	-- Cracked Citrine (QI!)
-				i(229001),	-- Rune Carved Band (QI!)
+				objective(2, {	-- 0/1 Skeletal Remains inspected
+					provider = { "n", 230320 },	-- Skeletal Remains
+					coord = { 37.6, 77.2, 2375 },	-- The Forgotten Vault
+				}),
+				objective(3, {	-- 0/1 Rune-Carved Ring
+					provider = { "i", 229001 },	-- Rune-Carved Ring
+				}),
+				objective(4, {	-- 0/1 Vault Guardian defeated
+					provider = { "n", 230313 },	-- Vault Guardian
+					coord = { 43.8, 73.2, 2375 },	-- The Forgotten Vault
+				}),
+				objective(5, {	-- 0/1 Cracked Citrine
+					provider = { "i", 229002 },	-- Cracked Citrine
+					coord = { 43.8, 73.2, 2375 },	-- The Forgotten Vault
+					cr = 230313,	-- Vault Guardian
+				}),
 				i(228411),	-- Cyrce's Circlet
 			},
 		}),
@@ -163,17 +287,26 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			provider = { "n", 228074 },	-- Angorla
 			coord = { 71.0, 44.1, SIREN_ISLE },
 			groups = {
-				o(499620, {	-- Runed Storm Cache
+				objective(2, {	-- 0/1 Singing Fragments
+					providers = {
+						{ "i", 232860 },	-- Singing Fragments
+						{ "o", 499620 },	-- Runed Storm Cache
+					},
 					coord = { 68.3, 73.6, SIREN_ISLE },
-					groups = { i(232860) },	-- Singing Fragments (QI!)
 				}),
-				o(499862, {	-- Runed Storm Cache
+				objective(4, {	-- 0/1 Singing Fragments
+					providers = {
+						{ "i", 232861 },	-- Singing Fragments
+						{ "o", 499862 },	-- Runed Storm Cache
+					},
 					coord = { 32.4, 69.3, SIREN_ISLE },
-					groups = { i(232861) },	-- Singing Fragments (QI!)
 				}),
-				o(499863, {	-- Runed Storm Cache
+				objective(6, {	-- 0/1 Singing Fragments
+					providers = {
+						{ "i", 232862 },	-- Singing Fragments
+						{ "o", 499863 },	-- Runed Storm Cache
+					},
 					coord = { 39.3, 20.1, SIREN_ISLE },
-					groups = { i(232862) },	-- Singing Fragments (QI!)
 				}),
 				-- spell(472051),	-- Runecaster's Eye
 				--
@@ -187,7 +320,9 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			races = { DARKIRON, DWARF, EARTHEN_ALLIANCE, EARTHEN_HORDE },
 			-- TODO: I am not sure with this source quest because I used the alt skip
 			groups = {
-				i(234455),	-- Storm-flecked Debris (QI!)
+				objective(1, {	-- 0/50 Storm-Flecked Debris
+					provider = { "i", 234455 },	-- Storm-Flecked Debris
+				}),
 				sensemble(1215408),	-- Ensemble: Stonebound Earthen Regalia
 			},
 		}),
@@ -197,7 +332,9 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			coord = { 67.5, 42.0, SIREN_ISLE },
 			races = { DARKIRON, DWARF, EARTHEN_ALLIANCE, EARTHEN_HORDE },
 			groups = {
-				i(234456),	-- Crystal-splintered Rubble (QI!)
+				objective(1, {	-- 0/50 Crystal-Splintered Rubble
+					provider = { "i", 234456 },	-- Crystal-Splintered Rubble
+				}),
 				sensemble(1215407),	-- Ensemble: Awakened Earthen Regalia
 			},
 		}),
@@ -206,23 +343,46 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			provider = { "n", 230242 },	-- Bargus
 			coord = { 67.5, 42.0, SIREN_ISLE },
 			-- TODO: I'm still not sure what exactly trigger it. It could be first filled bar for special assignment?
+			groups = {
+				objective(2, {	-- 0/1 Fury of Thrayir examined
+					provider = { "o", 499315 },	-- Fury of Thrayir
+					coord = { 32.7, 29.5, 2375 },	-- The Forgotten Vault
+				}),
+				objective(3, {	-- 0/1 Keys of Thrayir examined
+					provider = { "o", 499318 },	-- Keys of Thrayir
+					coord = { 73.4, 63.8, 2375 },	-- The Forgotten Vault
+				}),
+				objective(4, {	-- 0/1 Cyrce and the Galeorn examined
+					provider = { "o", 499319 },	-- Cyrce and the Galeorn
+					coord = { 33.5, 83.4, 2375 },	-- The Forgotten Vault
+				}),
+			},
 		}),
 		q(85653, {	-- Dipping a Toe
 			sourceQuests = { 84726 },	-- Uncovered Mysteries
 			provider = { "n", 231536 },	-- Apprentice Tanmar
 			coord = { 72.3, 42.9, SIREN_ISLE },
 			groups = {
-				o(500688, {	-- Seafarer's Cache
+				objective(1, {	-- 0/1 Singing Fragments
+					providers = {
+						{ "i", 232860 },	-- Singing Fragments
+						{ "o", 500688 },	-- Seafarer's Cache
+					},
 					coord = { 73.6, 52.4, SIREN_ISLE },
-					groups = { i(232860) },	-- Singing Fragments (QI!)
 				}),
-				o(500689, {	-- Seafarer's Cache
-					coord = { 33.4, 20.4, SIREN_ISLE },
-					groups = { i(232862) },	-- Singing Fragments (QI!)
-				}),
-				o(500690, {	-- Seafarer's Cache
+				objective(2, {	-- 0/1 Singing Fragments
+					providers = {
+						{ "i", 232861 },	-- Singing Fragments
+						{ "o", 500690 },	-- Seafarer's Cache
+					},
 					coord = { 46.2, 87.8, SIREN_ISLE },
-					groups = { i(232861) },	-- Singing Fragments (QI!)
+				}),
+				objective(3, {	-- 0/1 Singing Fragments
+					providers = {
+						{ "i", 232862 },	-- Singing Fragments
+						{ "o", 500689 },	-- Seafarer's Cache
+					},
+					coord = { 33.4, 20.4, SIREN_ISLE },
 				}),
 				-- spell(470197),	-- Blessing of the Seadweller
 				--
@@ -234,6 +394,10 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			provider = { "n", 231997 },	-- Didi the Wrench
 			coord = { 71.3, 45.9, SIREN_ISLE },
 			groups = {
+				objective(2, {	-- 0/1 Talk to Suzie Boltwrench to enter Storm Mode
+					provider = { "n", 227815 },	-- Suzie Boltwrench <Mechanical Specialist>
+					coord = { 69.2, 49.0, SIREN_ISLE },
+				}),
 				-- spell(470167),	-- Superjuiced
 				--
 				i(229365),	-- Raw Singing Citrine
@@ -254,9 +418,15 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			provider = { "n", 231536 },	-- Apprentice Tanmar
 			coord = { 72.1, 42.9, SIREN_ISLE },
 			groups = {
-				i(232860),	-- Singing Fragments (QI!)
-				i(232861),	-- Singing Fragments (QI!)
-				i(232862),	-- Singing Fragments (QI!)
+				objective(1, {	-- 0/1 Singing Fragments
+					provider = { "i", 232860 },	-- Singing Fragments
+				}),
+				objective(2, {	-- 0/1 Singing Fragments
+					provider = { "i", 232862 },	-- Singing Fragments
+				}),
+				objective(3, {	-- 0/1 Singing Fragments
+					provider = { "i", 232861 },	-- Singing Fragments
+				}),
 				-- spell(470169),	-- Thieves of the Siren
 				--
 				i(229365),	-- Raw Singing Citrine
@@ -267,6 +437,10 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			provider = { "n", 231997 },	-- Didi the Wrench
 			coord = { 71.2, 45.8, SIREN_ISLE },
 			groups = {
+				objective(1, {	-- 0/1 Survive a ride in the Skypiercer
+					provider = { "n", 234501 },	-- The Skypiercer
+					coord = { 72.0, 44.8, SIREN_ISLE },
+				}),
 				-- spell(470170),	-- Wings of the Siren
 				i(235041),	-- Cyrce's Circlet (TOY!)
 			},
@@ -278,7 +452,21 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			coord = { 42.3, 49.1, SIREN_ISLE },
 			-- TODO: it look like SHOULD BE same as all weekly quests but it is not marked as such in-game
 			groups = {
-				i(230795),	-- Experimental Go-Pack (QI!)
+				objective(1, {	-- 0/6 Survey Machines activated
+					provider = { "o", 475252 },	-- Survey Device
+					coord = { 42.5, 51.6, SIREN_ISLE },
+				}),
+				objective(2, {	-- 0/6 Survey Machines activated
+					provider = { "o", 475290 },	-- Survey Device
+					coord = { 32.4, 53.7, SIREN_ISLE },
+				}),
+				objective(3, {	-- 0/6 Survey Machines activated
+					provider = { "o", 475292 },	-- Survey Device
+					coord = { 40.1, 79.0, SIREN_ISLE },
+				}),
+				objective(5, {	-- 0/1 Go-Pack activated
+					provider = { "i", 230795 },	-- Experimental Go-Pack
+				}),
 			},
 		}),
 		-- Teaching to use donation system
@@ -291,6 +479,21 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			sourceQuests = { 85059 },	-- A Piece of the Action
 			provider = { "n", 227817 },	-- Jack the Hammer
 			coord = { 69.3, 43.7, SIREN_ISLE },
+			groups = {
+				objective(2, {	-- 0/1 Complete an event triggered by the Siren Isle Command Map
+					providers = {
+						{ "n", 228201 },	-- Gravesludge
+						{ "n", 229982 },	-- Nerathor <The Storm Drowned>
+						{ "n", 229992 },	-- Stalagnarok
+						{ "n", 248461 },	-- The Many-Broken
+					},
+					coords = {
+						{ 58.4, 68.6, SIREN_ISLE },
+						{ 26.8, 65.4, SIREN_ISLE },
+						{ 39.6, 56.2, SIREN_ISLE },
+					},
+				}),
+			},
 		}),
 		-- Random open world object with quest?
 		q(84547, {	-- Redemption Guaranteed
@@ -307,20 +510,28 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			-- sourceQuests = { ??? },	-- ???
 			provider = { "o", 494923 },	-- Tattered Journal
 			coord = { 37.1, 77.2, 2375 },	-- The Forgotten Vault
-			groups = {
-				i(232643),	-- Mysterious Tattered Journal (QI!)
-			},
+			qi = 232643,	-- Mysterious Tattered Journal (PQI!)
 		}),
 		q(85571, {	-- Scattered To The Winds
 			sourceQuests = { 85570 },	-- The Tattered Journal
 			provider = { "n", 229716 },	-- Stellin Verasa
 			coord = { 71.0, 39.6, SIREN_ISLE },
 			groups = {
-				i(235543),	-- Faded Journal Page (QI!)
-				i(235545),	-- Stained Journal Page (QI!)
-				i(235544),	-- Soggy Journal Page (QI!)
-				i(235546),	-- Torn Journal Page (QI!)
-				i(235547),	-- Weathered Journal Page (QI!)
+				objective(1, {	-- 0/1 Faded Journal Page
+					provider = { "i", 235543 },	-- Faded Journal Page
+				}),
+				objective(2, {	-- 0/1 Soggy Journal Page
+					provider = { "i", 235544 },	-- Soggy Journal Page
+				}),
+				objective(3, {	-- 0/1 Torn Journal Page
+					provider = { "i", 235546 },	-- Torn Journal Page
+				}),
+				objective(4, {	-- 0/1 Weathered Journal Page
+					provider = { "i", 235547 },	-- Weathered Journal Page
+				}),
+				objective(5, {	-- 0/1 Stained Journal Page
+					provider = { "i", 235545 },	-- Stained Journal Page
+				}),
 				-- o(499443, {	-- Faded Journal Page
 				-- 	i(232651),	-- Faded Journal Page (QI!)
 				-- 	changed for some reason?
@@ -337,10 +548,11 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			provider = { "n", 229716 },	-- Stellin Verasa
 			coord = { 71.0, 39.6, SIREN_ISLE },
 			groups = {
-				o(499466, {	-- Tattered Kul Tiran Journal
+				objective(1, {	-- 0/1 Tattered Kul Tiran Journal
+					provider = { "o", 499466 },	-- Tattered Kul Tiran Journal
 					coord = { 38.9, 54.8, SIREN_ISLE },
-					groups = { i(232694) },	-- Transcribed Kul Tiran Journal (QI!)
 				}),
+				i(232694),	-- Transcribed Kul Tiran Journal
 			},
 		}),
 		-- Snapdragon
@@ -349,7 +561,9 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			provider = { "n", 235216 },	-- Starving Snapdragon Runt
 			coord = { 70.9, 48.6, SIREN_ISLE },
 			groups = {
-				i(234426),	-- Kaja'Cola-Braised Meat (QI!)
+				objective(2, {	-- 0/1 Kaja'Cola-Braised Meat
+					provider = { "i", 234426 },	-- Kaja'Cola-Braised Meat
+				}),
 			},
 		}),
 		q(86483, {	-- Snap To It
@@ -357,7 +571,9 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			provider = { "n", 235237 },	-- Growing Snapdragon Runt
 			coord = { 70.9, 48.6, SIREN_ISLE },
 			groups = {
-				i(234443),	-- Meaty Ration (QI!)
+				objective(1, {	-- 0/5 Meaty Ration
+					provider = { "i", 234443 },	-- Meaty Ration
+				}),
 			},
 		}),
 		q(86484, {	-- Temper Like A Tempest
@@ -365,7 +581,23 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			provider = { "n", 235243 },	-- Maturing Prismatic Snapdragon
 			coord = { 70.9, 48.6, SIREN_ISLE },
 			groups = {
-				i(234592),	-- Storminfused Mystery Meat (QI!)
+				objective(1, {	-- 0/5 Storminfused Mystery Meat
+					provider = { "i", 234592 },	-- Storminfused Mystery Meat
+					crs = {
+						227569,	-- Storm-Touched Clawfiend
+						227571,	-- Shadowtide Horror
+						227625,	-- Seafury Spiker
+						227626,	-- Storm-Touched Dreadshell
+						229532,	-- Infused Stormfeather
+						230827,	-- Stormtouched Pridetalon
+						230830,	-- Storm-Infused Skittersong
+						231280,	-- Shadowtide Watcher
+						231353,	-- Tempest Talon
+						231986,	-- Deepwater Matriarch
+						232080,	-- Deepwater Eggtender
+						235338,	-- Shadowtide Horror
+					},
+				}),
 			},
 		}),
 		q(86485, {	-- A Loyal Friend
@@ -390,7 +622,9 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			-- available after 24hrs (not on next day!) of turn in previous quest
 			-- require 2 time per growing phase to do it
 			groups = {
-				i(235368),	-- Mystery Meat Snack (QI!)
+				objective(1, {	-- 0/8 Mystery Meat Snack
+					provider = { "i", 235368 },	-- Mystery Meat Snack
+				}),
 			},
 		}),
 		-- Marmaduke (move to special?)
@@ -400,6 +634,13 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			provider = { "n", 234357 },	-- Marmaduke
 			coord = { 68.3, 44.9, SIREN_ISLE },
 			groups = {
+				objective(1, {	-- 0/1 Pet Marmaduke
+					provider = { "n", 234357 },	-- Marmaduke
+					coord = { 68.2, 44.8, SIREN_ISLE },
+				}),
+				objective(2, {	-- 0/1 Well Loved Squeaky Toy
+					provider = { "i", 233027 },	-- Well Loved Squeaky Toy
+				}),
 				i(233056),	-- Marmaduke (PET!)
 			},
 		}),

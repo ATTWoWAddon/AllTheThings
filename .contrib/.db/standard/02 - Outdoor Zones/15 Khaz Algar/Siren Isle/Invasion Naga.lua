@@ -18,13 +18,15 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					coord = { 41.9, 68.0, SIREN_ISLE },
 					isWeekly = true,
 					groups = {
-						o_repeated({
-							i(229967),	-- Salvageable Scrap (QI!)
-							o(473943),	-- Salvageable Scrap
-							o(474030),	-- Salvageable Scrap
-							o(474033),	-- Salvageable Scrap
-							o(474084),	-- Salvageable Scrap
-							o(474086),	-- Salvageable Scrap
+						objective(2, {	-- 0/24 Salvageable Scrap
+							providers = {
+								{ "i", 229967 },	-- Salvageable Scrap
+								{ "o", 473943 },	-- Salvageable Scrap
+								{ "o", 474030 },	-- Salvageable Scrap
+								{ "o", 474033 },	-- Salvageable Scrap
+								{ "o", 474084 },	-- Salvageable Scrap
+								{ "o", 474086 },	-- Salvageable Scrap
+							},
 						}),
 					},
 				}),
@@ -34,10 +36,26 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					coord = { 69.4, 42.8, SIREN_ISLE },
 					isWeekly = true,
 					groups = {
-						o(465208, {	-- Crystal Chunk
-							i(228780),	-- Crystal Chunk (QI!)
+						objective(1, {	-- 0/10 Crystal Chunk
+							providers = {
+								{ "i", 228780 },	-- Crystal Chunk
+								{ "o", 465208 },	-- Crystal Chunk
+							},
 						}),
-						i(228787),	-- Crystal Fragment (QI!)
+						objective(2, {	-- 0/30 Crystal Fragment
+							provider = { "i", 228787 },	-- Crystal Fragment
+							crs = {
+								227653,	-- Darktide Punisher
+								227654,	-- Nereu of the Silent Wave
+								227655,	-- Darktide Conqueror
+								227656,	-- Darktide Oracle
+								229848,	-- Lesser Zoatroid
+								229851,	-- Darktide Aggressor
+								229852,	-- Coralweaver Calliso
+								229870,	-- Extractor Silisai
+								229877,	-- Warlord Thresh
+							},
+						}),
 					},
 				}),
 				q(85589, {	-- Ruffled Pages
@@ -46,8 +64,16 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					coord = { 71.0, 39.6, SIREN_ISLE },
 					isWeekly = true,
 					groups = {
-						o(487825, {	-- Ruffled Pages
-							i(232361),	-- Ruffled Pages (QI!)
+						objective(1, {	-- 0/15 Ruffled Pages
+							providers = {
+								{ "i", 232361 },	-- Ruffled Pages
+								{ "o", 487825 },	-- Ruffled Pages
+							},
+							coord = { 43.3, 63.3, SIREN_ISLE },
+							crs = {
+								229522,	-- Cliffreach Pridetalon
+								233254,	-- Cliffreach Pridetalon
+							},
 						}),
 					},
 				}),
@@ -56,6 +82,20 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					provider = { "n", 227796 },	-- Sky-Captain Elaena Lancekat
 					coord = { 69.4, 42.8, SIREN_ISLE },
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/1 Warlord Thresh slain
+							provider = { "n", 229877 },	-- Warlord Thresh
+							coord = { 67.4, 62.6, SIREN_ISLE },
+						}),
+						objective(2, {	-- 0/1 Extractor Silisai slain
+							provider = { "n", 229870 },	-- Extractor Silisai
+							coord = { 48.8, 74.6, SIREN_ISLE },
+						}),
+						objective(3, {	-- 0/1 Nereu of the Silent Wave slain
+							provider = { "n", 227654 },	-- Nereu of the Silent Wave
+							coord = { 61.4, 67.6, SIREN_ISLE },
+						}),
+					},
 				}),
 			}),
 			n(RARES, sharedData({

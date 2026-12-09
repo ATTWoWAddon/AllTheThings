@@ -674,6 +674,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "祖傳凱瑞西聖物",
 		},
 	},
+[499315] = {
+		readable = "Fury of Thrayir",
+		model = 1355115,
+		text = {
+			en = "Fury of Thrayir",
+		},
+	},
+[499318] = {
+		readable = "Keys of Thrayir",
+		model = 1355115,
+		text = {
+			en = "Keys of Thrayir",
+		},
+	},
+[499319] = {
+		readable = "Cyrce and the Galeorn",
+		model = 1355115,
+		text = {
+			en = "Cyrce and the Galeorn",
+		},
+	},
 [499334] = {
 		readable = "Flickering Lantern",
 		model = 3258516,
