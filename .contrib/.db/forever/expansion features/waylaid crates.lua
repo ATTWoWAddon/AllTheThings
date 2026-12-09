@@ -162,10 +162,12 @@ root(ROOTS.ExpansionFeatures, {
 						aqd = {
 							qg = 256390,	-- Marcy Baker <Inventory Intake>
 							coord = { 9.75, 71.02, MAP.REDRIDGE_MOUNTAINS },
+							maxReputation = { AZEROTH_COMMERCE_AUTHORITY, EXALTED },
 						},
 						hqd = {
 							qg = 256386,	-- Dokimi <Inventory Intake>
 							coord = { 50.15, 29.35, MAP.THE_BARRENS },
+							maxReputation = { DUROTAR_SUPPLY_AND_LOGISTICS, EXALTED },
 						},
 						repeatable = true,
 						groups = {

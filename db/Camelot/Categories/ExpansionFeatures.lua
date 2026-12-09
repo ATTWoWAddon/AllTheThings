@@ -1312,9 +1312,9 @@ q(91907,_.ResolveQuestData({aqd=
 cu(3402)}})),
 q(93862,_.ResolveQuestData({aqd=
 {coords={
-[1433]={{9.75,71.02}}},qgs={256390}},description="Use a Forged Delivery Receipt from an Uncertified Scribe on an empty Waylaid Crate to make a Notarized Shipping Container, then return it to your faction's trade representatives.",hqd=
+[1433]={{9.75,71.02}}},maxReputation={2586,42000},qgs={256390}},description="Use a Forged Delivery Receipt from an Uncertified Scribe on an empty Waylaid Crate to make a Notarized Shipping Container, then return it to your faction's trade representatives.",hqd=
 {coords={
-[1413]={{50.15,29.35}}},qgs={256386}},repeatable=1,g={
+[1413]={{50.15,29.35}}},maxReputation={2587,42000},qgs={256386}},repeatable=1,g={
 qo(1,{providers={{"i",262917}}})}})),
 q(98247,{coords={
 [1433]={{9.6,71}}},description="The shipping label appears in your inventory once you seal a waylaid crate for the first time.",lvl=10,qgs={256390},qss={280179},r=2,g={
