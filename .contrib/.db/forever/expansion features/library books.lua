@@ -161,7 +161,6 @@ root(ROOTS.ExpansionFeatures, {
 			q(79096, {	-- Ataeric: On Arcane Curiosities
 				provider = { "i", 210177 },	-- Ataeric: On Arcane Curiosities
 				maps = { SILVERPINE_FOREST },
-				races = HORDE_ONLY,
 			}),
 			q(79535, {	-- Basilisks: Should Petrification be Feared?
 				provider = { "i", 213165 },	-- Basilisks: Should Petrification be Feared?
@@ -312,7 +311,6 @@ root(ROOTS.ExpansionFeatures, {
 			q(79095, {	-- The Apothecary's Metaphysical Primer
 				provider = { "i", 208185 },	-- The Apothecary's Metaphysical Primer
 				maps = { TIRISFAL_GLADES },
-				races = HORDE_ONLY,
 			}),
 			q(78127, {	-- The Dalaran Digest
 				provider = { "i", 209844 },	-- The Dalaran Digest, Vol. 23
