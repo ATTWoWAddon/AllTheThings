@@ -496,16 +496,18 @@ app.HandleEvent = HandleEvent
 --   step(key, value)   is called for each entry (for a number: with that number twice)
 --   finish()           is called once all of them are done, in a frame of its own unless there is time left
 -- The clock is read every so many steps, not before each one: a step which only asks the game about one SourceID takes
--- less time than reading the clock does. How many steps go between two readings adjusts to how long the steps take
--- (STRIDE_MIN_MS to STRIDE_MAX_MS of work between them), up to MAX_STRIDE: hundreds of SourceIDs, or one Artifact.
+-- less time than reading the clock does. How many steps go between two readings adjusts to the slowest steps seen
+-- lately (about STRIDE_TARGET_MS of them between two readings), up to MAX_STRIDE: a few SourceIDs, or one Artifact.
+-- (MAX_STRIDE stays small: the steps of one handler can take very different times, e.g. an Artifact which is known
+-- already against one which asks the game, and that many slow steps in a row can go past the budget once)
 local SLICED_HANDLER_BUDGET_MS = 10
-local STRIDE_MIN_MS, STRIDE_MAX_MS, MAX_STRIDE = 0.5, 2, 4096
+local STRIDE_TARGET_MS, MAX_STRIDE, SLOWEST_DECAY = 1, 16, 0.9
 app.CreateSlicedHandler = function(start, step, finish, budgetMs)
 	budgetMs = budgetMs or SLICED_HANDLER_BUDGET_MS
 	-- 'keys': the noted keys of a table, false for an array or a number. 'source': the table or array, if any
 	local keys, source, index, count, touched
 	-- (kept from one call to the next: the steps of a handler take about as long each time)
-	local stride = 1
+	local stride, slowest = 1, 0
 	return function()
 		local now = GetTimePreciseSec()
 		-- (one which was left unfinished long ago, e.g. by a Reset of the Runner, starts over)
@@ -530,22 +532,21 @@ app.CreateSlicedHandler = function(start, step, finish, budgetMs)
 			index = 1
 		end
 		local key, value
-		local firstIndex, checkAt, checked = index, index, started
-		local clock, since
+		local checkAt, checked, checkedIndex = index, started, index
+		local clock, perStep
 		while index <= count do
 			if index >= checkAt then
 				clock = debugprofilestop()
 				-- (the first reading of a frame has no steps behind it to go by)
-				if index > firstIndex then
-					since = clock - checked
-					if since < STRIDE_MIN_MS then
-						if stride < MAX_STRIDE then stride = stride * 2 end
-					elseif since > STRIDE_MAX_MS and stride > 1 then
-						stride = math.floor(stride / 2)
-					end
+				if index > checkedIndex then
+					perStep = (clock - checked) / (index - checkedIndex)
+					slowest = slowest * SLOWEST_DECAY
+					if perStep > slowest then slowest = perStep end
+					stride = slowest > 0 and math.floor(STRIDE_TARGET_MS / slowest) or MAX_STRIDE
+					if stride > MAX_STRIDE then stride = MAX_STRIDE elseif stride < 1 then stride = 1 end
 				end
 				if clock - started >= budgetMs then break end
-				checked = clock
+				checked, checkedIndex = clock, index
 				checkAt = index + stride
 			end
 			if keys then
