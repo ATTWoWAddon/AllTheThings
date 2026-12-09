@@ -1443,6 +1443,16 @@ local function GetCraftingOutputRecipes(thing)
 	return recipeIDs
 end
 
+-- Whether the group lists the given Object as one of its providers
+local function IsObjectProvider(group, objectID)
+	local providers = group.providers
+	if not providers then return end
+	local p
+	for i=1,#providers do
+		p = providers[i]
+		if p[1] == "o" and p[2] == objectID then return true end
+	end
+end
 -- Builds a 'Source' group from the parent of the group (or other listings of this group) and lists it under the group itself for
 local function BuildSourceParent(group)
 	-- only show sources for Things or specific of other types
@@ -1487,6 +1497,18 @@ local function BuildSourceParent(group)
 		for _,thing in ipairs(things) do
 			if isDirectSources then
 				parents[#parents + 1] = CreateObject(thing)
+			elseif groupKey == "objectID" and thing.objectiveID and IsObjectProvider(thing, keyValue) then
+				-- an Object which is only a provider on a quest objective is Sourced by that objective's quest
+				-- (only the quest: the objective's own providers are this Object and what it gives)
+				parent = thing.parent
+				while parent do
+					parentKey = parent.key
+					if parentKey and parent[parentKey] and parent.hash ~= groupHash and thingKeys[parentKey] then
+						parents[#parents + 1] = CreateObject(parent, true)
+						break
+					end
+					parent = parent.parent
+				end
 			elseif isAchievement or GroupMatchesParams(thing, groupKey, keyValue) then
 				--- Ancestor object inspected when building a list of sources for a collectible.
 				---@class ATTTempParentObject
