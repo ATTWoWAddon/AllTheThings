@@ -189,7 +189,20 @@ root(ROOTS.ExpansionFeatures, {
 							currency(3402),	-- Merchant's Favor x50
 						},
 					}),
-					-- TODO: Special Deliveries (A and H), from the Dec 8, 2026 hotfixes: no quest IDs yet
+					q(100362, {	-- Special Deliveries (A)
+						description = "Fulfill 3 Craftsman's Writs. Writs fulfilled after the Dec 8, 2026 hotfix count even before you're on this quest.",
+						sourceQuest = 100360,	-- You're Hired! (A)
+						qg = 256390,	-- Marcy Baker <Inventory Intake>
+						coord = { 9.6, 71.0, MAP.REDRIDGE_MOUNTAINS },
+						races = ALLIANCE_ONLY,
+						groups = {
+							currency(3402),	-- Merchant's Favor x30
+							i(262888),	-- Sealed Journeyman's Writ
+							i(262889),	-- Sealed Expert's Writ
+							i(262890),	-- Sealed Artisan's Writ
+						},
+					}),
+					-- TODO: Special Deliveries (H) from Dokimi, after You're Hired! (H) (100361): quest ID not known yet
 					q(100360, {	-- You're Hired! (A)
 						description = "Turn in 3 more stocked Waylaid Crates.",
 						sourceQuest = 98247,	-- Shipping Label (A)
