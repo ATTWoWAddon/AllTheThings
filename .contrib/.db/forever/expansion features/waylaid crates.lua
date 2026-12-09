@@ -202,7 +202,19 @@ root(ROOTS.ExpansionFeatures, {
 							i(262890),	-- Sealed Artisan's Writ
 						},
 					}),
-					-- TODO: Special Deliveries (H) from Dokimi, after You're Hired! (H) (100361): quest ID not known yet
+					q(100363, {	-- Special Deliveries (H)
+						description = "Fulfill 3 Craftsman's Writs. Writs fulfilled after the Dec 8, 2026 hotfix count even before you're on this quest.",
+						sourceQuest = 100361,	-- You're Hired! (H)
+						qg = 256386,	-- Dokimi <Inventory Intake>
+						coord = { 50.0, 29.2, MAP.THE_BARRENS },
+						races = HORDE_ONLY,
+						groups = {
+							currency(3402),	-- Merchant's Favor x30
+							i(262888),	-- Sealed Journeyman's Writ
+							i(262889),	-- Sealed Expert's Writ
+							i(262890),	-- Sealed Artisan's Writ
+						},
+					}),
 					q(100360, {	-- You're Hired! (A)
 						description = "Turn in 3 more stocked Waylaid Crates.",
 						sourceQuest = 98247,	-- Shipping Label (A)

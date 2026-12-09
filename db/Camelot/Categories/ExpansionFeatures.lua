@@ -1303,6 +1303,12 @@ cu(3402),
 i(262888,{f=55,lvl=10,spellID=1269671}),
 i(262889,{f=55,lvl=10,spellID=1269673}),
 i(262890,{f=55,lvl=10,spellID=1269675})}}),
+q(100363,{coords={
+[1413]={{50,29.2}}},description="Fulfill 3 Craftsman's Writs. Writs fulfilled after the Dec 8, 2026 hotfix count even before you're on this quest.",qgs={256386},r=1,sourceQuests={100361},g={
+cu(3402),
+i(262888,{f=55,lvl=10,spellID=1269671}),
+i(262889,{f=55,lvl=10,spellID=1269673}),
+i(262890,{f=55,lvl=10,spellID=1269675})}}),
 q(100360,{coords={
 [1433]={{9.6,71}}},description="Turn in 3 more stocked Waylaid Crates.",qgs={256390},r=2,sourceQuests={98247},g={
 cu(3402),
