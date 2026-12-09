@@ -865,18 +865,26 @@ end, function()
 end);
 -- Every SourceID which is known explicitly
 -- (C_TransmogCollection.PlayerKnowsSource is slower and provides less known sources...)
+-- Each step checks a block of SOURCES_PER_STEP SourceIDs: one check is far too cheap to be a step of its own
+local SOURCES_PER_STEP, ScanMaxSourceID = 1000
 local RefreshAppearanceSources = app.CreateSlicedHandler(function()
 	if not (app.MODE_DEBUG or app.Settings:Get("Thing:Transmog")) then return; end
 	-- app.PrintDebug("RefreshAppearanceSources")
 	-- Simply determine the max known SourceID from ATT cached sources
 	if not app.MaxSourceID then DetermineMaxATTSourceID() end
-	return app.MaxSourceID;
-end, function(sourceID)
+	ScanMaxSourceID = app.MaxSourceID
+	if not ScanMaxSourceID then return; end
+	return math.ceil(ScanMaxSourceID / SOURCES_PER_STEP);
+end, function(block)
+	local last = block * SOURCES_PER_STEP
+	if last > ScanMaxSourceID then last = ScanMaxSourceID end
 	-- (each one is set to what it is now, collected or not: nothing is emptied beforehand)
-	if C_TransmogCollection_PlayerHasTransmogItemModifiedAppearance(sourceID) then
-		AccountSources[sourceID] = 1;
-	elseif AccountSources[sourceID] then
-		AccountSources[sourceID] = nil;
+	for sourceID=(block - 1) * SOURCES_PER_STEP + 1,last do
+		if C_TransmogCollection_PlayerHasTransmogItemModifiedAppearance(sourceID) then
+			AccountSources[sourceID] = 1;
+		elseif AccountSources[sourceID] then
+			AccountSources[sourceID] = nil;
+		end
 	end
 end, function()
 	-- app.PrintDebugPrior("Completionist Refresh done")
@@ -884,7 +892,7 @@ end, function()
 	-- (the Unique pass follows, as a step of its own)
 	UniqueModeDone = nil
 	app.HandleEvent("OnSourcesCollected")
-end, nil, 1000);
+end, nil, 1);
 -- Runs whichever of the two passes is needed (see SourcesScanned above)
 local function RecalculateAppearances()
 	if not (app.MODE_DEBUG or app.Settings:Get("Thing:Transmog")) then return end
