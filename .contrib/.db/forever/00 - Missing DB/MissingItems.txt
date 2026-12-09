@@ -3203,11 +3203,6 @@ i(18408),	-- Inferno Gloves
 i(18409),	-- Mooncloth Gloves
 i(18412),	-- Core Fragment
 i(18413),	-- Cloak of Warding
-i(18414),	-- Pattern: Belt of the Archmage
-i(18415),	-- Pattern: Felcloth Gloves
-i(18416),	-- Pattern: Inferno Gloves
-i(18417),	-- Pattern: Mooncloth Gloves
-i(18418),	-- Pattern: Cloak of Warding
 i(18419),	-- Monster - Axe, 2H Horde Red War Axe
 i(18486),	-- Mooncloth Robe
 i(18487),	-- Pattern: Mooncloth Robe
@@ -3217,12 +3212,6 @@ i(18508),	-- Swift Flight Bracers
 i(18509),	-- Chromatic Cloak
 i(18510),	-- Hide of the Wild
 i(18511),	-- Shifting Cloak
-i(18514),	-- Pattern: Girdle of Insight
-i(18515),	-- Pattern: Mongoose Boots
-i(18516),	-- Pattern: Swift Flight Bracers
-i(18517),	-- Pattern: Chromatic Cloak
-i(18518),	-- Pattern: Hide of the Wild
-i(18519),	-- Pattern: Shifting Cloak
 i(18539),	-- Reliquary of Purity
 i(18543),	-- Ring of Entropy
 i(18562),	-- Elementium Ore

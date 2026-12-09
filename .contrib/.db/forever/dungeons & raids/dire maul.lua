@@ -980,7 +980,6 @@ instanceroot(230, {	-- Dire Maul
 					cost = {{ "i", 18250, 1 }},	-- Gordok Shackle Key
 					groups = {
 						i(18240),	-- Ogre Tannin
-						--[[ Commented out until confirmed
 						i(18414),	-- Pattern: Belt of the Archmage (RECIPE!)
 						i(18517),	-- Pattern: Chromatic Cloak (RECIPE!)
 						i(18418),	-- Pattern: Cloak of Warding (RECIPE!)
@@ -992,7 +991,6 @@ instanceroot(230, {	-- Dire Maul
 						i(18417),	-- Pattern: Mooncloth Gloves (RECIPE!)
 						i(18519),	-- Pattern: Shifting Cloak (RECIPE!)
 						i(18516),	-- Pattern: Swift Flight Bracers (RECIPE!)
-						--]]
 					},
 				}),
 				o(179499, {	-- Ogre Tannin Basket
