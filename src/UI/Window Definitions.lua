@@ -1069,8 +1069,10 @@ local function RedrawRowTooltip()
 			-- force tooltip to refresh since the scroll has changed but the tooltip is still visible
 			local OnLeave = row:GetScript("OnLeave")
 			local OnEnter = row:GetScript("OnEnter")
-			OnLeave(row)
+			-- rebuild in place: hiding the tooltip would blank its model preview for a frame
+			OnLeave(row, "redraw")
 			OnEnter(row)
+			GameTooltip.ATT_RedrawReference = nil
 		end
 	end
 end
@@ -1442,7 +1444,7 @@ local function RowOnEnter(self)
 	else
 		tooltip.ATT_IsModifierKeyDown = modifier;
 		tooltip.ATT_IsRefreshing = true;
-		tooltip:ClearATTReferenceTexture();
+		tooltip:ClearATTReferenceTexture(tooltip.ATT_RedrawReference == reference);
 	end
 
 	-- Always display tooltip data when viewing information from our windows.
@@ -1636,13 +1638,19 @@ local function RowOnEnter(self)
 		DelayedCallback(RedrawRowTooltip, 0.1)
 	end
 end
-local function RowOnLeave(self)
+local function RowOnLeave(self, redraw)
 	local reference = self.ref;
 	if reference then reference.working = nil; end
 	app.ActiveRowReference = nil;
 	GameTooltip.ATT_AttachComplete = nil;
 	GameTooltip.ATT_IsRefreshing = nil;
 	GameTooltip.ATT_IsModifierKeyDown = nil;
+	-- RedrawRowTooltip enters the row again right away, so leave the tooltip shown
+	if redraw == "redraw" then
+		GameTooltip.ATT_RedrawReference = reference;
+		return;
+	end
+	GameTooltip.ATT_RedrawReference = nil;
 	GameTooltip:ClearATTReferenceTexture();
 	GameTooltip:ClearLines();
 	GameTooltip:Hide();
