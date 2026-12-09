@@ -172,6 +172,12 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 59138,	-- Koro Mistwalker
 				coord = { 41.8, 29.6, KRASARANG_WILDS },
 				groups = {
+					objective(1, {	-- 0/1 West Pagoda Cleansed
+						provider = { "n", 59315 },	-- Maw of Despair
+					}),
+					objective(2, {	-- 0/1 East Pagoda Cleansed
+						provider = { "n", 59237 },	-- Maw of Despair
+					}),
 					i(81552),	-- Red Crane Sword
 					i(81553),	-- Crane Temple Blade
 					i(81554),	-- Ward of Despair
@@ -187,7 +193,9 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 56115,	-- Ken-Ken
 				coord = { 80.1, 0.98, KRASARANG_WILDS },
 				groups = {
-					i(79021),	-- Ken-Ken's Mask (QI!)
+					objective(1, {	-- 0/8 Despondent Wardens of Zhu Cured
+						provider = { "i", 79021 },	-- Ken-Ken's Mask
+					}),
 					i(81467),	-- Nayeli Leggings
 					i(81468),	-- Mortbreath Legguards
 					i(81469),	-- Deepwild Legguards
@@ -207,6 +215,9 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 60139,	-- Wise Ana Wu
 				coord = { 47.6, 78.2, KRASARANG_WILDS },
 				groups = {
+					objective(1, {	-- 0/10 Unga Fish-Getter slain
+						provider = { "n", 60299 },	-- Unga Fish-Getter
+					}),
 					i(81542),	-- Fishmonger's Blade
 					i(81543),	-- Waterkeeper's Wand
 					i(81544),	-- Marista Halberd
@@ -226,30 +237,58 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 					30671,	-- Wisdom Has A Price
 				},
 				coord = { 46.9, 84.8, KRASARANG_WILDS },
+				groups = {
+					objective(1, {	-- 0/6 Throw Flailing Carp back into the water
+						provider = { "n", 60367 },	-- Flailing Carp
+					}),
+				},
 			}),
 			q(30384, {	-- Blind Them! (A)
 				sourceQuests = { 30274 },	-- The Arcanic Oubliette
 				qg = 58735,	-- Lyalia
 				coord = { 70.6, 28.5, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Sunwalker Scout slain
+						provider = { "n", 58850 },	-- Sunwalker Scout
+					}),
+				},
 			}),
 			q(30124, {	-- Blind Them! (H)
 				sourceQuests = { 30179 },	-- Poisoned!
 				qg = 58114,	-- Kor Bloodtusk
 				coord = { 62.6, 20.1, KRASARANG_WILDS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Darnassian Outrider slain
+						provider = { "n", 58857 },	-- Darnassian Outrider
+					}),
+				},
 			}),
 			q(30270, {	-- Blinding the Riverblades
 				sourceQuests = { 30269 },	-- Unsafe Passage
 				qg = 59138,	-- Koro Mistwalker
 				coord = { 41.8, 29.6, KRASARANG_WILDS },
+				groups = {
+					objective(1, {	-- 0/8 Riverblade Pathstalker slain
+						provider = { "n", 58858 },	-- Riverblade Pathstalker
+					}),
+				},
 			}),
 			q(30084, {	-- Borderlands
 				sourceQuests = { 30091 },	-- Tears of Pandaria
 				qg = 57744,	-- Mei Barrelbottom
 				coord = { 79.7, 1.56, KRASARANG_WILDS },
 				groups = {
-					i(78928),	-- Flame of Zhu's Watch (QI!)
+					objective(1, {	-- 0/1 Memorial Flame of Zhu
+						provider = { "i", 78928 },	-- Flame of Zhu's Watch
+					}),
+					objective(2, {	-- 0/1 Memorial Flame of Po
+						provider = { "i", 78928 },	-- Flame of Zhu's Watch
+					}),
+					objective(3, {	-- 0/1 Memorial Flame of Rin
+						provider = { "i", 78928 },	-- Flame of Zhu's Watch
+					}),
 				},
 			}),
 			q(30668, {	-- Build Your Own Raft
@@ -257,11 +296,17 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 60173,	-- Jay Cloudfall
 				coord = { 51.6, 76.8, KRASARANG_WILDS },
 				groups = {
-					o(211379, {	-- Spare Plank
-						i(80685),	-- Spare Plank (QI!)
+					objective(1, {	-- 0/4 Spare Plank
+						providers = {
+							{ "i", 80685 },	-- Spare Plank
+							{ "o", 211379 },	-- Spare Plank
+						},
 					}),
-					o(211382, {	-- Tough Kelp
-						i(80804),	-- Tough Kelp (QI!)
+					objective(2, {	-- 0/1 Tough Kelp
+						providers = {
+							{ "i", 80804 },	-- Tough Kelp
+							{ "o", 211382 },	-- Tough Kelp
+						},
 					}),
 				},
 			}),
@@ -274,8 +319,11 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 					60358,	-- Unga Villager
 				},
 				groups = {
-					o(211420, {	-- Lump of Sand
-						i(80817),	-- Buried Hozen Treasure (QI!)
+					objective(1, {	-- 0/1 Buried Hozen Treasure
+						providers = {
+							{ "i", 80817 },	-- Buried Hozen Treasure
+							{ "o", 211420 },	-- Lump of Sand
+						},
 					}),
 					i(80822),	-- The Golden Banana (TOY!)
 				},
@@ -285,6 +333,9 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 58376,	-- Yi-Mo Longbrow
 				coord = { 85.5, 0.74, KRASARANG_WILDS },
 				groups = {
+					objective(1, {	-- 0/1 Yi-Mo Brought to Zhu's Watch
+						provider = { "n", 57310 },	-- Yi-Mo Longbrow
+					}),
 					i(81440),	-- Nayeli Hood
 					i(81441),	-- Mortbreath Helm
 					i(81442),	-- Deepwild Helm
@@ -299,6 +350,11 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 			q(30352, {	-- Crane Mastery
 				qg = 58779,	-- Daggle Bombstrider
 				coord = { 67.6, 25.6, KRASARANG_WILDS },
+				groups = {
+					objective(1, {	-- 0/12 Carp Hunter slain
+						provider = { "n", 58116 },	-- Carp Hunter
+					}),
+				},
 			}),
 			q(30126, {	-- Crane Mastery
 				u = REMOVED_FROM_GAME,	-- triggers when turning in the version above
@@ -308,7 +364,10 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 58779,	-- Daggle Bombstrider
 				coord = { 67.6, 25.6, KRASARANG_WILDS },
 				groups = {
-					i(85854),	-- The Needlebeak (QI!)
+					objective(1, {	-- 0/1 The Needlebeak
+						provider = { "i", 85854 },	-- The Needlebeak
+						cr = 63796,	-- Needlebeak <Lord of the Flock>
+					}),
 					i(88052),	-- Nayeli Waistband
 					i(88051),	-- Mortbreath Waistband
 					i(88050),	-- Deepwild Belt
@@ -323,6 +382,11 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 			q(30080, {	-- Finding Yi-Mo
 				qg = 57744,	-- Mei Barrelbottom
 				coord = { 79.7, 1.57, KRASARANG_WILDS },
+				groups = {
+					objective(1, {	-- 0/1 Find Yi-Mo Longbrow
+						provider = { "n", 57745 },	-- Yi-Mo Longbrow
+					}),
+				},
 			}),
 			q(30174, {	-- For Family
 				sourceQuests = {
@@ -333,6 +397,9 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 15.3, 36.2, KRASARANG_WILDS },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Groundbreaker Brojai slain
+						provider = { "n", 58224 },	-- Groundbreaker Brojai <Lord Reclaimer>
+					}),
 					i(81449),	-- Nayeli Mantle
 					i(81450),	-- Mortbreath Spaulder
 					i(81451),	-- Deepwild Pauldrons
@@ -349,6 +416,14 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 58114,	-- Kor Bloodtusk
 				coord = { 29.0, 48.1, KRASARANG_WILDS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Captive Rescued
+						providers = {
+							{ "n", 58608 },	-- Dawnchaser Captive
+							{ "n", 58720 },	-- Captive Traveller <Stoneplow Envoy>
+						},
+					}),
+				},
 			}),
 			q(30363, {	-- Going on the Offensive
 				sourceQuests = { 30348 },	-- Immortality?
@@ -357,7 +432,10 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				races = ALLIANCE_ONLY,
 				-- does this also require "Lotus Tea" (30351) and "Threats from Dojan" (30349)?
 				groups = {
-					i(79332),	-- Sentinel Scout's Report (QI!)
+					objective(1, {	-- 0/1 Sentinel Scout's Report
+						provider = { "i", 79332 },	-- Sentinel Scout's Report
+						cr = 59137,	-- Incursion Sentinel
+					}),
 				},
 			}),
 			q(30465, {	-- Going on the Offensive
@@ -374,7 +452,10 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				races = HORDE_ONLY,
 				lockCriteria = { 1, "questID", 30273 },	-- In the House of the Red Crane
 				groups = {
-					i(79745),	-- Sunwalker Scout's Report (QI!)
+					objective(1, {	-- 0/1 Sunwalker Scout's Report
+						provider = { "i", 79745 },	-- Sunwalker Scout's Report
+						cr = 59136,	-- Sunwalker Scout
+					}),
 				},
 			}),
 			q(30464, {	-- Going West
@@ -395,8 +476,11 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 62.6, 20.0, KRASARANG_WILDS },
 				races = HORDE_ONLY,
 				groups = {
-					o(210209, {	-- Imperial Lotus
-						i(78918),	-- Imperial Lotus Leaves (QI!)
+					objective(1, {	-- 0/20 Imperial Lotus Leaves
+						providers = {
+							{ "i", 78918 },	-- Imperial Lotus Leaves
+							{ "o", 210209 },	-- Imperial Lotus
+						},
 					}),
 					i(88532),	-- Lotus Water
 				},
@@ -433,6 +517,11 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 58745,	-- Lorekeeper Vaeldrin
 				coord = { 70.7, 28.4, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Observe Lorekeeper Vaeldrin's Ritual
+						provider = { "n", 58894 },	-- Lorekeeper Vaeldrin
+					}),
+				},
 			}),
 			q(30273, {	-- In the House of the Red Crane
 				sourceQuests = {
@@ -443,6 +532,9 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 59608,	-- Anduin Wrynn
 				-- Anduin seems to follow you constantly even if you abandon this, so coords appear to be unnecessary
 				groups = {
+					objective(1, {	-- 0/1 Sha of Despair slain
+						provider = { "n", 59651 },	-- Sha of Despair
+					}),
 					i(81493),	-- Dojani Girdle
 					i(81492),	-- Korjan Girdle
 					i(81491),	-- Sarjun Waistguard
@@ -475,7 +567,12 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				races = HORDE_ONLY,
 				isBreadcrumb = true,
 				groups = {
-					i(79825),	-- Zhu's Watch Supplies (QI!)
+					objective(1, {	-- 0/1 Zhu's Watch Courier Found
+						provider = { "n", 59151 },	-- Zhu's Watch Courier
+					}),
+					objective(2, {	-- 0/1 Zhu's Watch Supplies
+						provider = { "i", 79825 },	-- Zhu's Watch Supplies
+					}),
 				},
 			}),
 			q(30461, {	-- Into the Wilds
@@ -493,6 +590,11 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 58113,	-- Sunwalker Dezco
 				coord = { 62.6, 19.9, KRASARANG_WILDS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Stand by Dezco's side
+						provider = { "n", 58113 },	-- Sunwalker Dezco
+					}),
+				},
 			}),
 			q(30351, {	-- Lotus Tea
 				sourceQuests = {
@@ -504,7 +606,12 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 70.6, 28.5, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(78918),	-- Imperial Lotus Leaves (QI!)
+					objective(1, {	-- 0/20 Imperial Lotus Leaves
+						providers = {
+							{ "i", 78918 },	-- Imperial Lotus Leaves
+							{ "o", 210209 },	-- Imperial Lotus
+						},
+					}),
 					i(88532),	-- Lotus Water
 				},
 			}),
@@ -516,15 +623,23 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 56115,	-- Ken-Ken
 				coord = { 80.2, 1.00, KRASARANG_WILDS },
 				groups = {
-					o_repeated({
-						i(78877),	-- Slick Mudfish (QI!)
-						o(210184),	-- Slick Mudfish
-						o(210186),	-- Slick Mudfish
+					objective(1, {	-- 0/4 Salty Core
+						provider = { "i", 78880 },	-- Salty Core
+						cr = 57649,	-- Weeping Horror
 					}),
-					o(210188, {	-- Chunk of Honeycomb
-						i(78881),	-- Chunk of Honeycomb (QI!)
+					objective(2, {	-- 0/4 Slick Mudfish
+						providers = {
+							{ "i", 78877 },	-- Slick Mudfish
+							{ "o", 210184 },	-- Slick Mudfish
+							{ "o", 210186 },	-- Slick Mudfish
+						},
 					}),
-					i(78880),	-- Salty Core (QI!)
+					objective(3, {	-- 0/4 Chunk of Honeycomb
+						providers = {
+							{ "i", 78881 },	-- Chunk of Honeycomb
+							{ "o", 210188 },	-- Rain-Slick Honeycomb
+						},
+					}),
 				},
 			}),
 			applyclassicphase(MOP_PHASE_LANDFALL, q(32246, {	-- Meet the Scout (A)
@@ -545,20 +660,42 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				sourceQuests = { 30669 },	-- The Lorewalker on the Lake
 				qg = 60139,	-- Wise Ana Wu
 				coord = { 47.6, 78.1, KRASARANG_WILDS },
+				groups = {
+					objective(1, {	-- 0/1 Put Nahassa out of his misery
+						provider = { "n", 60203 },	-- Nahassa <Mortbreath Patriarch>
+					}),
+				},
 			}),
 			q(30354, {	-- No Sister Left Behind
 				sourceQuests = { 30363, 30465 },	-- Going on the Offensive
 				qg = 58821,	-- Lyalia
 				coord = { 24.7, 29.9, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Captives Freed
+						providers = {
+							{ "n", 58639 },	-- Captive Sentinel
+							{ "n", 58720 },	-- Captive Traveller <Stoneplow Envoy>
+						},
+					}),
+				},
 			}),
 			q(30667, {	-- Particular Plumage
 				qg = 60182,	-- Tony Tuna
 				coord = { 53.7, 74.4, KRASARANG_WILDS },
 				groups = {
-					i(80677),	-- Emerald Tailfeather (QI!)
-					i(80678),	-- Crimson Tailfeather (QI!)
-					i(80679),	-- Dusky Tailfeather (QI!)
+					objective(1, {	-- 0/6 Emerald Tailfeather
+						provider = { "i", 80677 },	-- Emerald Tailfeather
+						cr = 60200,	-- Emerald Lory
+					}),
+					objective(2, {	-- 0/6 Crimson Tailfeather
+						provider = { "i", 80678 },	-- Crimson Tailfeather
+						cr = 60198,	-- Crimson Lory
+					}),
+					objective(3, {	-- 0/6 Dusky Tailfeather
+						provider = { "i", 80679 },	-- Dusky Tailfeather
+						cr = 60196,	-- Dusky Lory
+					}),
 				},
 			}),
 			q(30179, {	-- Poisoned!
@@ -569,7 +706,13 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 60.4, 25.4, KRASARANG_WILDS },
 				races = HORDE_ONLY,
 				groups = {
-					i(79252),	-- Mogu Poisoned Blade (QI!)
+					objective(1, {	-- 0/5 Mogu Poisoned Blade
+						provider = { "i", 79252 },	-- Mogu Poisoned Blade
+						crs = {
+							58377,	-- Krasari Tormentor
+							65598,	-- Krasari Runekeeper
+						},
+					}),
 					i(81522),	-- Ring of the Pools of Youth
 					i(81523),	-- Ring of Tears
 					i(81524),	-- Toothrow Band
@@ -581,7 +724,13 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 58779,	-- Daggle Bombstrider
 				coord = { 67.6, 25.6, KRASARANG_WILDS },
 				groups = {
-					i(78914),	-- Vial of Tiger Blood (QI!)
+					objective(1, {	-- 0/12 Vial of Tiger Blood
+						provider = { "i", 78914 },	-- Vial of Tiger Blood
+						crs = {
+							58070,	-- Krasari Huntress
+							59116,	-- Krasari Huntress
+						},
+					}),
 					i(81494),	-- Nayeli Gloves
 					i(81495),	-- Mortbreath Gloves
 					i(81496),	-- Deepwild Gauntlets
@@ -601,13 +750,19 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 58779,	-- Daggle Bombstrider
 				coord = { 67.6, 25.6, KRASARANG_WILDS },
 				groups = {
-					i(85774),	-- Ancient Tiger's Blood (QI!)
+					objective(1, {	-- 0/1 Ancient Tiger's Blood
+						provider = { "i", 85774 },	-- Ancient Tiger's Blood
+						cr = 63767,	-- Chasheen <Queen of the Deepwild>
+					}),
 				},
 			}),
 			q(30169, {	-- Raid Leader Slovan
 				qg = 58278,	-- Tired Shushen <Waterspeaker>
 				coord = { 29.7, 39.0, KRASARANG_WILDS },
 				groups = {
+					objective(1, {	-- 0/1 Slovan slain
+						provider = { "n", 58285 },	-- Slovan <Raid Leader>
+					}),
 					i(88387),	-- Shushen's Spittoon (TOY!)
 				},
 			}),
@@ -617,6 +772,14 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 25.2, 30.5, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/10 Mogu Artifact
+						providers = {
+							{ "i", 79120 },	-- Mogu Artifact
+							{ "o", 210416 },	-- Mogu Artifact
+							{ "o", 210417 },	-- Mogu Artifact
+							{ "o", 210418 },	-- Mogu Artifact
+						},
+					}),
 					i(81503),	-- Nayeli Cuffs
 					i(81504),	-- Mortbreath Bindings
 					i(81505),	-- Deepwild Armguards
@@ -633,11 +796,13 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 56112,	-- Kang Bramblestaff
 				races = HORDE_ONLY,
 				groups = {
-					o_repeated({
-						i(79120),	-- Mogu Artifact (QI!)
-						o(210416),	-- Mogu Artifact
-						o(210417),	-- Mogu Artifact
-						o(210418),	-- Mogu Artifact
+					objective(1, {	-- 0/10 Mogu Artifact
+						providers = {
+							{ "i", 79120 },	-- Mogu Artifact
+							{ "o", 210416 },	-- Mogu Artifact
+							{ "o", 210417 },	-- Mogu Artifact
+							{ "o", 210418 },	-- Mogu Artifact
+						},
 					}),
 					i(81503),	-- Nayeli Cuffs
 					i(81504),	-- Mortbreath Bindings
@@ -664,6 +829,12 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 57744,	-- Mei Barrelbottom
 				coord = { 79.7, 1.56, KRASARANG_WILDS },
 				groups = {
+					objective(1, {	-- 0/10 Wildscale Saurok slain
+						providers = {
+							{ "n", 58215 },	-- Wildscale Saurok
+							{ "n", 58216 },	-- Wildscale Herbalist
+						},
+					}),
 					i(81512),	-- Sha-Haunted Locket
 					i(81513),	-- Choker of Despair
 					i(81514),	-- Wildscale Amulet
@@ -676,6 +847,11 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 58821,	-- Lyalia
 				coord = { 24.7, 29.9, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Korjan Reclaimer slain
+						provider = { "n", 58614 },	-- Korjan Reclaimer
+					}),
+				},
 			}),
 			q(30271, {	-- Sha Can Awe
 				sourceQuests = {
@@ -689,6 +865,14 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 					59608,	-- Anduin Wrynn
 				},
 				coord = { 41.8, 29.6, KRASARANG_WILDS },
+				groups = {
+					objective(1, {	-- 0/10 Hopeless Crane Wing Defenders Inspired
+						providers = {
+							{ "n", 58968 },	-- Hopeless Monk
+							{ "n", 58969 },	-- Hopeless Acolyte
+						},
+					}),
+				},
 			}),
 			q(30123, {	-- Skitterer Stew
 				sourceQuests = { 30179 },	-- Poisoned!
@@ -696,7 +880,10 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 62.7, 20.3, KRASARANG_WILDS },
 				races = HORDE_ONLY,
 				groups = {
-					i(78911),	-- Intact Skitterer Glands (QI!)
+					objective(1, {	-- 0/5 Intact Skitterer Glands
+						provider = { "i", 78911 },	-- Intact Skitterer Glands
+						cr = 58067,	-- Jungle Skitterer
+					}),
 				},
 			}),
 			q(30350, {	-- Squirmy Delight
@@ -705,7 +892,10 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 70.6, 28.5, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(78911),	-- Intact Skitterer Glands (QI!)
+					objective(1, {	-- 0/5 Intact Skitterer Glands
+						provider = { "i", 78911 },	-- Intact Skitterer Glands
+						cr = 58067,	-- Jungle Skitterer
+					}),
 					i(88388),	-- Squirmy Delight
 				},
 			}),
@@ -717,25 +907,65 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				},
 				qg = 59138,	-- Koro Mistwalker
 				coord = { 41.8, 29.6, KRASARANG_WILDS },
+				groups = {
+					objective(1, {	-- 0/18 Sha manifestations slain
+						providers = {
+							{ "n", 59236 },	-- Haunt of Despair
+							{ "n", 59542 },	-- Haunt of Despair
+							{ "n", 59558 },	-- Haunt of Despair
+							{ "n", 65872 },	-- Incarnation of Despair
+							{ "n", 65873 },	-- Source of Despair
+						},
+					}),
+				},
 			}),
 			q(30666, {	-- Sudden, Unexpected Crocolisk Aggression
 				qg = 60173,	-- Jay Cloudfall
 				coord = { 51.6, 76.8, KRASARANG_WILDS },
+				groups = {
+					objective(1, {	-- 0/8 Mortbreath crocolisk slain
+						providers = {
+							{ "n", 60201 },	-- Mortbreath Snapper
+							{ "n", 60202 },	-- Mortbreath Skulker
+						},
+					}),
+				},
 			}),
 			q(30091, {	-- Tears of Pandaria
 				sourceQuests = { 30082 },	-- Cheer Up, Yi-Mo
 				qg = 57744,	-- Mei Barrelbottom
 				coord = { 79.7, 1.57, KRASARANG_WILDS },
+				groups = {
+					objective(1, {	-- 0/12 Weeping Horror slain
+						provider = { "n", 57649 },	-- Weeping Horror
+					}),
+				},
 			}),
 			q(30274, {	-- The Arcanic Oubliette
 				coord = { 70.6, 28.4, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Northeast Oubliette Shackle destroyed
+						provider = { "o", 210527 },	-- Northeast Oubliette Shackle
+					}),
+					objective(2, {	-- 0/1 Northwest Oubliette Shackle destroyed
+						provider = { "o", 210533 },	-- Northwest Oubliette Shackle
+					}),
+					objective(3, {	-- 0/1 Southwest Oubliette Shackle destroyed
+						provider = { "o", 210535 },	-- Southwest Oubliette Shackle
+					}),
+				},
 			}),
 			q(30229, {	-- The Greater Danger
 				sourceQuests = { 30132, 30464 },	-- Going West (two versions)
 				qg = 58114,	-- Kor Bloodtusk
 				coord = { 29.0, 48.1, KRASARANG_WILDS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Korjan Reclaimer slain
+						provider = { "n", 58614 },	-- Korjan Reclaimer
+					}),
+				},
 			}),
 			q(30359, {	-- The Lord Reclaimer
 				sourceQuests = {
@@ -745,11 +975,21 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 58745,	-- Lorekeeper Vaeldrin
 				coord = { 14.3, 35.7, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Groundbreaker Brojai slain
+						provider = { "n", 58224 },	-- Groundbreaker Brojai <Lord Reclaimer>
+					}),
+				},
 			}),
 			q(30669, {	-- The Lorewalker on the Lake
 				sourceQuests = { 30668 },	-- Build Your Own Raft
 				qg = 60173,	-- Jay Cloudfall
 				coord = { 51.6, 76.8, KRASARANG_WILDS },
+				groups = {
+					objective(1, {	-- 0/1 Pick up your raft
+						provider = { "o", 211392 },	-- Your Raft
+					}),
+				},
 			}),
 			q(30344, {	-- The Lost Dynasty
 				sourceQuests = { 30274 },	-- The Arcanic Oubliette
@@ -757,7 +997,14 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 50.9, 31.7, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(79713),	-- Dynastic Tablet (QI!)
+					objective(1, {	-- 0/6 Dynastic Tablet
+						providers = {
+							{ "i", 79713 },	-- Dynastic Tablet
+							{ "o", 210618 },	-- Ancient Dynastic Tablet
+							{ "o", 210619 },	-- Ancient Dynastic Tablet
+							{ "o", 210620 },	-- Ancient Dynastic Tablet
+						},
+					}),
 					i(81522),	-- Ring of the Pools of Youth
 					i(81523),	-- Ring of Tears
 					i(81524),	-- Toothrow Band
@@ -775,6 +1022,12 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 24.9, 30.2, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/10 Ik'thik Mantid slain
+						providers = {
+							{ "n", 58367 },	-- Ik'thik Precursor
+							{ "n", 58368 },	-- Ik'thik Vanguard
+						},
+					}),
 					i(81458),	-- Nayeli Robe
 					i(81459),	-- Mortbreath Robes
 					i(81460),	-- Deepwild Armor
@@ -796,6 +1049,12 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 29.3, 48.4, KRASARANG_WILDS },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/10 Ik'thik Mantid slain
+						providers = {
+							{ "n", 58367 },	-- Ik'thik Precursor
+							{ "n", 58368 },	-- Ik'thik Vanguard
+						},
+					}),
 					i(81458),	-- Nayeli Robe
 					i(81459),	-- Mortbreath Robes
 					i(81460),	-- Deepwild Armor
@@ -816,7 +1075,10 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 62.7, 20.1, KRASARANG_WILDS },
 				races = HORDE_ONLY,
 				groups = {
-					i(78917),	-- Dojani Orders (QI!)
+					objective(1, {	-- 0/1 Dojani Orders
+						provider = { "i", 78917 },	-- Dojani Orders
+						cr = 58165,	-- Dojani Dominator
+					}),
 				},
 			}),
 			q(30268, {	-- The Murksweats
@@ -824,7 +1086,10 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 58609,	-- Anduin Wrynn
 				coord = { 41.6, 30.5, KRASARANG_WILDS },
 				groups = {
-					i(79199),	-- Murkscale Head (QI!)
+					objective(1, {	-- 0/6 Murkscale Head
+						provider = { "i", 79199 },	-- Murkscale Head
+						cr = 58631,	-- Murkscale Striker
+					}),
 					i(81517),	-- Murksweat Ward
 					i(81518),	-- Lory Feather Band
 					i(81519),	-- Snakejaw Band
@@ -838,6 +1103,12 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 70.6, 28.4, KRASARANG_WILDS },	-- automatically offered, but this is where it's picked up if you abandon it
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 The Water of Youth
+						providers = {
+							{ "i", 78934 },	-- The Water of Youth
+							{ "o", 210229 },	-- Water of Youth
+						},
+					}),
 					i(81537),	-- Drape of the Lagoon
 					i(81538),	-- Waterfall Drape
 					i(81539),	-- Canopy Drape
@@ -850,8 +1121,11 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 58206,	-- Kang Bramblestaff
 				races = HORDE_ONLY,
 				groups = {
-					o(210229, {	-- Water of Youth
-						i(78934),	-- The Water of Youth (QI!)
+					objective(1, {	-- 0/1 The Water of Youth
+						providers = {
+							{ "i", 78934 },	-- The Water of Youth
+							{ "o", 210229 },	-- Water of Youth
+						},
 					}),
 					i(81537),	-- Drape of the Lagoon
 					i(81538),	-- Waterfall Drape
@@ -870,6 +1144,12 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 14.3, 35.7, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/7 Stoneplow Envoy Saved
+						providers = {
+							{ "n", 58955 },	-- Stoneplow Envoy
+							{ "i", 79163 },	-- Imperial Lotus Poultice
+						},
+					}),
 					i(84291),	-- Imperial Lotus Shawl
 					i(84292),	-- Imperial Lotus Drape
 					i(84293),	-- Imperial Lotus Cape
@@ -887,7 +1167,12 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 15.2, 36.1, KRASARANG_WILDS },
 				races = HORDE_ONLY,
 				groups = {
-					i(79163),	-- Imperial Lotus Poultice (QI!)
+					objective(1, {	-- 0/7 Stoneplow Envoy saved
+						providers = {
+							{ "n", 58955 },	-- Stoneplow Envoy
+							{ "i", 79163 },	-- Imperial Lotus Poultice
+						},
+					}),
 				},
 			}),
 			q(30445, {	-- The Waters of Youth
@@ -896,6 +1181,9 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 24.8, 29.8, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Observe Vaeldrin's ritual
+						provider = { "n", 58970 },	-- Lorekeeper Vaeldrin
+					}),
 					i(81449),	-- Nayeli Mantle
 					i(81450),	-- Mortbreath Spaulder
 					i(81451),	-- Deepwild Pauldrons
@@ -911,7 +1199,13 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 58278,	-- Tired Shushen
 				coord = { 29.7, 39.0, KRASARANG_WILDS },
 				groups = {
-					i(78958),	-- Pillaged Jinyu Loot (QI!)
+					objective(1, {	-- 0/5 Pillaged Jinyu Loot
+						provider = { "i", 78958 },	-- Pillaged Jinyu Loot
+						crs = {
+							58273,	-- Riverblade Slayer
+							58274,	-- Riverblade Flesh-hunter
+						},
+					}),
 					i(81532),	-- Silkspawn Carving
 					i(81534),	-- Carp Hunter Feather
 					i(81535),	-- Glade Pincher Feather
@@ -928,6 +1222,15 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 70.6, 28.5, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/8 Dojani Surveyor slain
+						provider = { "n", 58068 },	-- Dojani Surveyor
+					}),
+					objective(2, {	-- 0/6 Dojani Reclaimer slain
+						provider = { "n", 58117 },	-- Dojani Reclaimer
+					}),
+					objective(3, {	-- 0/4 Dojani Enforcer slain
+						provider = { "n", 65626 },	-- Dojani Enforcer
+					}),
 					i(84281),	-- Bramble Locket
 					i(84282),	-- Bramble Choker
 					i(84283),	-- Bramble Necklace
@@ -943,13 +1246,26 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 58114,	-- Kor Bloodtusk
 				coord = { 62.6, 20.0, KRASARANG_WILDS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Dojani Reclaimer slain
+						provider = { "n", 58117 },	-- Dojani Reclaimer
+					}),
+					objective(2, {	-- 0/8 Dojani Surveyor slain
+						provider = { "n", 58068 },	-- Dojani Surveyor
+					}),
+					objective(3, {	-- 0/4 Dojani Enforcer slain
+						provider = { "n", 65626 },	-- Dojani Enforcer
+					}),
+				},
 			}),
 			q(30694, {	-- Tread Lightly
 				sourceQuests = { 30269 },	-- Unsafe Passage
 				qg = 59138,	-- Koro Mistwalker
 				coord = { 41.8, 29.6, KRASARANG_WILDS },
 				groups = {
-					i(80828),	-- "Scrutiny" (QI!)
+					objective(1, {	-- 0/10 Traps Poked
+						provider = { "i", 80828 },	-- "Scrutiny"
+					}),
 					i(84272),	-- Mistwalker Satin Leggings
 					i(84273),	-- Mistwalker Hide Legguards
 					i(84274),	-- Deepwild Leg Armor
@@ -1018,6 +1334,20 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				},
 				qg = 56115,	-- Ken-Ken
 				coord = { 80.2, 1.02, KRASARANG_WILDS },
+				groups = {
+					objective(1, {	-- 0/1 Speak with Despondent Warden of Zhu
+						provider = { "n", 57457 },	-- Despondent Warden of Zhu
+					}),
+					objective(2, {	-- 0/1 Speak with Sunni
+						provider = { "n", 57830 },	-- Sunni
+					}),
+					objective(3, {	-- 0/1 Speak with Yun
+						provider = { "n", 57825 },	-- Yun
+					}),
+					objective(4, {	-- 0/1 Speak with Mei
+						provider = { "n", 57744 },	-- Mei Barrelbottom
+					}),
+				},
 			}),
 			q(30346, {	-- Where are the Pools
 				sourceQuests = {
@@ -1028,15 +1358,27 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 58745,	-- Lorekeeper Vaeldrin
 				coord = { 70.6, 28.5, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Dojani Orders
+						provider = { "i", 78917 },	-- Dojani Orders
+						cr = 58165,	-- Dojani Dominator
+					}),
+				},
 			}),
 			q(30088, {	-- Why So Serious?
 				sourceQuests = { 30081 },	-- Materia Medica
 				qg = 56115,	-- Ken-Ken
 				coord = { 80.2, 0.94, KRASARANG_WILDS },
 				groups = {
-					i(78941),	-- Huge Panther Fang (QI!)
-					o(210228, {	-- Jar of Pigment
-						i(78942),	-- Jar of Pigment (QI!)
+					objective(1, {	-- 0/18 Huge Panther Fang
+						provider = { "i", 78941 },	-- Huge Panther Fang
+						cr = 58221,	-- Krasari Stalker
+					}),
+					objective(2, {	-- 0/1 Jar of Pigment
+						providers = {
+							{ "i", 78942 },	-- Jar of Pigment
+							{ "o", 210228 },	-- Jar of Pigment
+						},
 					}),
 					i(88061),	-- Nayeli Handwraps
 					i(88060),	-- Mortbreath Handwraps
@@ -1054,7 +1396,13 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 60139,	-- Wise Ana Wu
 				coord = { 47.6, 78.1, KRASARANG_WILDS },
 				groups = {
-					i(80810),	-- Shark Fillet (QI!)
+					objective(1, {	-- 0/5 Shark Fillet
+						provider = { "i", 80810 },	-- Shark Fillet
+						crs = {
+							60204,	-- Great Grey Shark
+							60432,	-- Nayeli Hammerhead
+						},
+					}),
 					i(88043),	-- Nayeli Shoes
 					i(88042),	-- Mortbreath Shoes
 					i(88041),	-- Deepwild Greaves
@@ -1071,7 +1419,15 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				qg = 56115,	-- Ken-Ken
 				coord = { 80.2, 1.00, KRASARANG_WILDS },
 				groups = {
-					i(79057),	-- Ken'Ken's Mask (QI!)
+					objective(1, {	-- 0/8 Essence of Despair slain
+						provider = { "n", 58409 },	-- Essence of Despair
+					}),
+					objective(2, {	-- 0/1 Yi-Mo Cured
+						providers = {
+							{ "n", 58410 },	-- Yi-Mo Longbrow
+							{ "i", 79057 },	-- Ken-Ken's Mask
+						},
+					}),
 					i(88580),	-- Ken-Ken's Mask (TOY!)
 				},
 			}),
