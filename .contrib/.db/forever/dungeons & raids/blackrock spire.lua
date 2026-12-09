@@ -511,6 +511,7 @@ instanceroot(229, {	-- Blackrock Spire
 				coord = { 74.0, 30.0, MAP.STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 57,
+				isBreadcrumb = true,
 			}),
 			q(5002, {	-- Message to Maxwell
 				sourceQuest = 5001,	-- Bijou's Belongings (A)
