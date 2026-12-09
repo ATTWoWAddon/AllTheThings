@@ -133,7 +133,10 @@ instanceroot(2974, {	-- Blackmaw Hold
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/10 Nordrassil Root Cap
-						provider = { "i", 250773 },	-- Nordrassil Root Cap
+						providers = {
+							{ "i", 250773 },	-- Nordrassil Root Cap
+							{ "o", 571511 },	-- Nordrassil Root Cap
+						},
 					}),
 				},
 			}),
@@ -146,7 +149,10 @@ instanceroot(2974, {	-- Blackmaw Hold
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/10 Nordrassil Root Cap
-						provider = { "i", 250773 },	-- Nordrassil Root Cap
+						providers = {
+							{ "i", 250773 },	-- Nordrassil Root Cap
+							{ "o", 571511 },	-- Nordrassil Root Cap
+						},
 					}),
 				},
 			}),

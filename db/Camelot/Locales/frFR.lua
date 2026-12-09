@@ -2196,6 +2196,7 @@ localize(ObjectNames, {
 	[562131] = "Alambic à calva",
 	[563442] = "Empreintes kobold",
 	[566037] = "Restes carbonisés",
+	[571511] = "Coiffe racinaire de Nordrassil",
 	[576179] = "Cache de fournitures",
 	[577959] = "Pylône shen’dralar",
 	[578937] = "Pomme d’orage mûre",

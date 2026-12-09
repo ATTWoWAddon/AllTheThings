@@ -2193,6 +2193,7 @@ localize(ObjectNames, {
 	[562131] = "Apfelschnapsbrenner",
 	[563442] = "Koboldspuren",
 	[566037] = "Verkohlte Überreste",
+	[571511] = "Wurzelkappe von Nordrassil",
 	[576179] = "Vorratskiste",
 	[577959] = "Pylon der Shen'dralar",
 	[578937] = "Reifer Sturmapfel",

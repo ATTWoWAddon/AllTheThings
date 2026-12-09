@@ -2328,6 +2328,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "反射稜石",
 		},
 	},
+[571511] = {
+		readable = "Nordrassil Root Cap",
+		model = 326873,
+		text = {
+			en = "Nordrassil Root Cap",
+			de = "Wurzelkappe von Nordrassil",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			fr = "Coiffe racinaire de Nordrassil",
+			-- TODO: it = "",
+			ko = "놀드랏실 뿌리 버섯",
+			-- TODO: pt = "",
+			ru = "Апекс корня Нордрассила",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [571554] = {
 		readable = "Giant Growth Potion",
 		model = 3036713,
