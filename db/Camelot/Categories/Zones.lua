@@ -5744,7 +5744,7 @@ crit(913,{achID=736,id=1})}),
 exp(396,{
 crit(905,{achID=736,id=1})})}),
 h(-31,{
-faction(2787,{awp=16001,icon=456567})}),
+faction(2787,{awp=16001,icon=456567,r=1})}),
 h(-44,{
 prof(185,{
 n(3067,{coords={
@@ -6099,7 +6099,7 @@ n(5940,{coords={
 r(7751,{itemID=6325,requireSkill=185,skillID=2939}),
 r(7753,{itemID=6328,learnedAt=50,requireSkill=185,skillID=2939})}}),
 n(264078,{awp=16001,coords={
-[1412]={{34.6,22.8}}},g={
+[1412]={{34.6,22.8}}},r=1,g={
 r(1301528,{b=1,itemID=276978,learnedAt=175,minReputation={2787,3000},requireSkill=165,skillID=2945}),
 r(1301529,{b=1,itemID=276979,learnedAt=175,minReputation={2787,3000},requireSkill=165,skillID=2945}),
 r(1301532,{b=1,itemID=276982,learnedAt=175,minReputation={2787,3000},requireSkill=197,skillID=2948}),

@@ -322,6 +322,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 			faction(FACTION_FOREVER_EARTHEN_RING, {	-- Earthen Ring
 				icon = 456567,
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = HORDE_ONLY,
 			}),
 		}),
 		n(PROFESSIONS, {
@@ -1840,6 +1841,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 			n(264078, {	-- Sutara Plainstalker <Quartermaster>
 				coord = { 34.6, 22.8, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = HORDE_ONLY,
 				groups = bubbleDownClassicRep(FACTION_FOREVER_EARTHEN_RING, {
 					{	-- Neutral
 					}, {	-- Friendly
