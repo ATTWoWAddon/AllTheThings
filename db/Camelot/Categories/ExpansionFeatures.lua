@@ -628,7 +628,7 @@ r(1251734,{b=1,cost={{"c",3402,180}},itemID=250981,learnedAt=285,minReputation={
 r(1251752,{b=1,cost={{"c",3402,180}},itemID=250998,learnedAt=280,minReputation={2587,9000},requireSkill=171,skillID=2937}),
 r(1251748,{b=1,cost={{"c",3402,180}},itemID=250994,learnedAt=275,minReputation={2587,9000},requireSkill=171,skillID=2937})}}),
 n(248198,{coords={
-[1413]={{49.6,29.2}}},r=1,sym={{"select","itemID",2692,2678,21219,21099,159,3713}},g={
+[1413]={{49.6,29.2}}},r=1,sym={{"select","itemID",21219,21099}},g={
 r(1249966,{b=1,cost={{"c",3402,60}},itemID=249888,learnedAt=180,minReputation={2587,3000},requireSkill=185,skillID=2939}),
 r(1249965,{b=1,cost={{"c",3402,30}},itemID=249887,learnedAt=125,requireSkill=185,skillID=2939}),
 r(1249964,{b=1,cost={{"c",3402,30}},itemID=249886,learnedAt=100,requireSkill=185,skillID=2939}),

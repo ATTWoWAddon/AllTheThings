@@ -293,12 +293,8 @@ root(ROOTS.ExpansionFeatures, {
 					coord = { 49.6, 29.2, MAP.THE_BARRENS },
 					races = HORDE_ONLY,
 					sym = {{ "select", "itemID",
-						2692,	-- Hot Spices
-						2678,	-- Mild Spices
 						21219,	-- Recipe: Sagefish Delight (RECIPE!)
 						21099,	-- Recipe: Smoked Sagefish (RECIPE!)
-						159,	-- Refreshing Spring Water
-						3713,	-- Soothing Spices
 					}},
 					groups = {
 						i(249888, {	-- Recipe: Calcified Smoothie (RECIPE!)
