@@ -1829,6 +1829,12 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				cr = 5254,	-- Woodpaw Mystic
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
+			i(11474, {	-- Sprite Darter Egg (PET!)
+				crs = {
+					7997,	-- Captured Sprite Darter
+					5278,	-- Sprite Darter
+				},
+			}),
 		}),
 	},
 });

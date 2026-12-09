@@ -4680,7 +4680,8 @@ r(1254991,{awp=16001,crs={5262},itemID=252916,learnedAt=250,requireSkill=165,ski
 r(1252361,{awp=16001,b=1,crs={5232},itemID=251464,learnedAt=215,requireSkill=164,skillID=2938}),
 r(1252359,{awp=16001,b=1,crs={5249},itemID=251462,learnedAt=195,requireSkill=164,skillID=2938}),
 r(1251739,{awp=16001,crs={5363},itemID=250986,learnedAt=240,requireSkill=171,skillID=2937}),
-r(1249960,{awp=16001,b=1,crs={5254},itemID=249882,learnedAt=180,requireSkill=185,skillID=2939})})}}),
+r(1249960,{awp=16001,b=1,crs={5254},itemID=249882,learnedAt=180,requireSkill=185,skillID=2939}),
+p(87,{crs={5278,7997},itemID=11474,npcID=9662,spellID=15067})})}}),
 m(1450,{icon=135758,lore="Moonglade is both home of the Cenarion Circle and a haven for all druids. It is an uncorrupted neutral zone, protected by mountains and shrouded in green light, without any hostile mobs or gathering resources. The main village of Nighthaven is maintained by the Cenarion Circle and features druid trainers and a rare robe vendor, Geenia Sunshadow, who sells items like Formal Dangui.",g={
 h(-12,{
 ach(855,{
