@@ -935,6 +935,7 @@ MobileDB.Creature = {
 	[256674] = true,	-- Ja'bonu
 	[268185] = true,	-- Blood Knight Trainee (Keeta)
 	[269313] = true,	-- Three-Eyed Fish
+	[269452] = true,	-- Excitable Slime
 	[272109] = true,	-- Hawkeye Socho
 	[276724] = true,	-- Amara Nightwalker
 }
