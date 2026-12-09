@@ -1305,6 +1305,10 @@ cu(3402)}}),
 q(98248,{coords={
 [1413]={{50,29.2}}},description="The shipping label appears in your inventory once you seal a waylaid crate for the first time.",lvl=10,qgs={256386},qss={280180},r=1,g={
 cu(3402)}}),
+q(100360,{coords={
+[1433]={{9.6,71}}},description="Turn in 3 more stocked Waylaid Crates.",qgs={256390},r=2,sourceQuests={98247},g={
+cu(3402),
+i(262888,{f=55,lvl=10,spellID=1269671})}}),
 q(100361,{coords={
 [1413]={{50,29.2}}},description="Turn in 3 more stocked Waylaid Crates.",qgs={256386},r=1,sourceQuests={98248},g={
 cu(3402),
