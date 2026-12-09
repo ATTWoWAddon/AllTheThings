@@ -1231,7 +1231,7 @@ q(4286,{coords={
 qo(1,{providers={{"i",11468}}}),
 i(11883,{b=1})}}),
 q(6403,{coords={
-[1453]={{64.7,76.8}}},description="This quest can be solo'd. Do NOT touch anything and let Bolvar take care of the dragons. They do heavy AOE, you will likely die unless you're in a raid group of 20+.",lvl=50,qgs={12580},r=2,sourceQuests={6402}}),
+[1453]={{73.4,90.7}}},description="This quest can be solo'd. Do NOT touch anything and let Bolvar take care of the dragons. They do heavy AOE, you will likely die unless you're in a raid group of 20+.",lvl=50,qgs={12580},r=2,sourceQuests={6402}}),
 q(4123,{coords={
 [1428]={{65.2,23.9}}},lvl=50,qgs={9536},g={
 qo(1,{providers={{"i",11309}}})}}),

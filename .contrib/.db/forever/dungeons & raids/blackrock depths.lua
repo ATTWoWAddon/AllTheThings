@@ -522,7 +522,7 @@ instanceroot(228, {	-- Blackrock Depths
 				description = "This quest can be solo'd. Do NOT touch anything and let Bolvar take care of the dragons. They do heavy AOE, you will likely die unless you're in a raid group of 20+.",
 				sourceQuest = 6402,	-- Stormwind Rendezvous
 				qg = 12580,	-- Reginald Windsor
-				coord = { 64.7, 76.8, MAP.STORMWIND_CITY },
+				coord = { 73.4, 90.7, MAP.STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
