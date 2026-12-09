@@ -3949,6 +3949,19 @@ local function OnPLAYER_SOFT_INTERACT_CHANGED(previousGuid, newGuid)
 	-- commenting out the fallback search for now
 	-- don't really see a reason this logic should run on 'items' or anything else marked with an object provider
 	local objRef = SearchForObject("objectID", id, "field") -- or SearchForObject("objectID", id)
+	-- an Object only listed as a provider on quest objectives is checked by the coords of those objectives
+	if not objRef then
+		local refs, objectives = app.SearchForField("objectID", id)
+		if refs then
+			for i=1,#refs do
+				if refs[i].objectiveID then
+					objectives = objectives or {}
+					objectives[#objectives + 1] = refs[i]
+				end
+			end
+		end
+		objRef = objectives and app.CreateObjectFromProviderReferences(id, objectives)
+	end
 	-- only check sourced objects
 	if not objRef then return end
 	-- app.PrintDebug("GameObject",app:SearchLink(objRef))
@@ -3959,7 +3972,7 @@ local function OnPLAYER_SOFT_INTERACT_CHANGED(previousGuid, newGuid)
 	if not mapsNoCoords and not IgnoredChecksByType[guidtype].coord(id) then
 		-- if this is a quest object, i.e. directly within a Quest object, we will be a bit more lenient on the distance
 		-- as long as the coords are relatively nearby
-		local objParent = objRef.parent
+		local objParent = objRef.parent or objRef.sourceParent
 		local checkDistanceOverride
 		if objParent and objParent.__type and objParent.__type == "Quest" then
 			checkDistanceOverride = 3

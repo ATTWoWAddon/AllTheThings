@@ -626,6 +626,59 @@ local function EnsureCurrentUpdate(group, working)
 	end
 	return group, working
 end
+-- An Object which is only listed as a provider (e.g. { "o", id } on a quest objective) has no group of its own,
+-- so its search root is built from the groups which use it: their coords and maps, the Items they provide with it,
+-- and their parent as its source
+local function CreateObjectFromProviderReferences(objectID, refs)
+	if not refs then return end
+	local root, coords, hasCoords, maps, items, seenItems, sourceParent
+	local o, providers, p, refCoords, refMaps
+	for i=1,#refs do
+		o = refs[i]
+		providers = o.providers
+		if providers then
+			for k=1,#providers do
+				p = providers[k]
+				if p[1] == "o" and p[2] == objectID then
+					if not root then
+						root = CreateObject({ objectID = objectID })
+						coords, maps, items, seenItems = {}, {}, {}, {}
+						sourceParent = o.sourceParent or o.parent
+					elseif sourceParent ~= (o.sourceParent or o.parent) then
+						-- used in more than one place: no single source to show
+						sourceParent = false
+					end
+					-- (coords are kept by map: { [mapID] = { { x, y }, ... } })
+					refCoords = o.coords
+					if refCoords then
+						for mapID,coordsForMap in pairs(refCoords) do
+							coords[mapID] = app.ArrayAppend(coords[mapID] or {}, coordsForMap)
+							hasCoords = true
+						end
+					end
+					refMaps = o.maps
+					if refMaps then app.ArrayAppend(maps, refMaps) end
+					for m=1,#providers do
+						p = providers[m]
+						if p[1] == "i" and not seenItems[p[2]] then
+							seenItems[p[2]] = true
+							items[#items + 1] = CreateObject({ itemID = p[2] })
+						end
+					end
+					break
+				end
+			end
+		end
+	end
+	if not root then return end
+	if hasCoords then root.coords = coords end
+	if #maps > 0 then root.maps = maps end
+	-- (the Items come first, so the Object takes its icon from them)
+	if #items > 0 then root.g = items end
+	if sourceParent then root.sourceParent = sourceParent end
+	return root
+end
+app.CreateObjectFromProviderReferences = CreateObjectFromProviderReferences
 -- 'background' is only given when this runs inside a coroutine (see the Background Search Results): its functions
 -- let the parts which take long yield
 local function GetSearchResults(method, paramA, paramB, options, background)
@@ -875,6 +928,9 @@ local function GetSearchResults(method, paramA, paramB, options, background)
 					nested[#nested + 1] = o
 				end
 			end
+		end
+		if not root and paramA == "objectID" then
+			root = CreateObjectFromProviderReferences(paramB, nested)
 		end
 		if not root then
 			-- app.PrintDebug("Create New Root",paramA,paramB)
