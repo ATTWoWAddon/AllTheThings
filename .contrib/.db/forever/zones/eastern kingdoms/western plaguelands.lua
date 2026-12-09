@@ -1184,9 +1184,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				coord = { 43.0, 84.3, MAP.WESTERN_PLAGUELANDS },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(15741, {	-- Pattern: Stormshroud Pants (RECIPE!)
-						isLimited = true,
-					}),
+					i(15741),	-- Pattern: Stormshroud Pants (RECIPE!)
 					i(15725, {	-- Pattern: Wicked Leather Gauntlets (RECIPE!)
 						isLimited = true,
 					}),

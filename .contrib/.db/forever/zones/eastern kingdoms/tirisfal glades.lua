@@ -2474,9 +2474,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				coord = { 83.2, 69.6, MAP.TIRISFAL_GLADES },
 				races = HORDE_ONLY,
 				groups = {
-					i(15741, {	-- Pattern: Stormshroud Pants (RECIPE!)
-						isLimited = true,
-					}),
+					i(15741),	-- Pattern: Stormshroud Pants (RECIPE!)
 					i(15725, {	-- Pattern: Wicked Leather Gauntlets (RECIPE!)
 						isLimited = true,
 					}),

@@ -19864,7 +19864,7 @@ n(3548,{coords={
 [1420]={{61.8,50}}},r=1,sym={{"select","itemID",22250}}}),
 n(12943,{coords={
 [1420]={{83.2,69.6}}},r=1,g={
-r(19067,{isLimited=1,itemID=15741,learnedAt=250,requireSkill=10658,skillID=2945}),
+r(19067,{itemID=15741,learnedAt=250,requireSkill=10658,skillID=2945}),
 r(19049,{b=1,isLimited=1,itemID=15725,learnedAt=235,requireSkill=165,skillID=2945})}}),(function(t)if _.RaceIndex==5 then	t.minReputation=nil end	return t end)(
 n(4731,{coords={
 [1420]={{59.8,52.6}}},minReputation={68,42000},r=1,g={
@@ -20276,7 +20276,7 @@ i(184937,{f=55,sourceQuests={4972},spellID=349858,g={
 i(184938,{b=1,f=55,spellID=349863})}})}}),
 n(12942,{coords={
 [1422]={{43,84.3}}},r=2,g={
-r(19067,{isLimited=1,itemID=15741,learnedAt=250,requireSkill=10658,skillID=2945}),
+r(19067,{itemID=15741,learnedAt=250,requireSkill=10658,skillID=2945}),
 r(19049,{b=1,isLimited=1,itemID=15725,learnedAt=235,requireSkill=165,skillID=2945})}}),
 n(11278,{coords={
 [1422]={{68,77.6}}},cost={{"i",13544,1}},description="Only visible if you have the Spectral Essence equipped.",g={
