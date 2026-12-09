@@ -38,6 +38,7 @@ root(ROOTS.ExpansionFeatures, {
 			n(WAYLAID_CRATES_HEADER, {
 				n(QUESTS, {
 					q(91899, {	-- A Sealed Crate
+						qs = 248765,	-- Sealed Apprentice Crate (QS!)
 						aqd = {
 							qg = 256390,	-- Marcy Baker <Inventory Intake>
 							coord = { 9.75, 71.02, MAP.REDRIDGE_MOUNTAINS },
@@ -48,13 +49,11 @@ root(ROOTS.ExpansionFeatures, {
 						},
 						repeatable = true,
 						groups = {
-							objective(1, {	-- Sealed Apprentice Crate
-								provider = { "i", 248765 },	-- Sealed Apprentice Crate (QI!)
-							}),
 							currency(3402),	-- Merchant's Favor x5
 						},
 					}),
 					q(91900, {	-- A Sealed Crate
+						qs = 248766,	-- Sealed Journeyman Crate (QS!)
 						aqd = {
 							qg = 256390,	-- Marcy Baker <Inventory Intake>
 							coord = { 9.75, 71.02, MAP.REDRIDGE_MOUNTAINS },
@@ -65,13 +64,11 @@ root(ROOTS.ExpansionFeatures, {
 						},
 						repeatable = true,
 						groups = {
-							objective(1, {	-- Sealed Journeyman Crate
-								provider = { "i", 248766 },	-- Sealed Journeyman Crate (QI!)
-							}),
 							currency(3402),	-- Merchant's Favor x10
 						},
 					}),
 					q(91901, {	-- A Sealed Crate
+						qs = 248767,	-- Sealed Expert Crate (QS!)
 						aqd = {
 							qg = 256390,	-- Marcy Baker <Inventory Intake>
 							coord = { 9.75, 71.02, MAP.REDRIDGE_MOUNTAINS },
@@ -82,13 +79,11 @@ root(ROOTS.ExpansionFeatures, {
 						},
 						repeatable = true,
 						groups = {
-							objective(1, {	-- Sealed Expert Crate
-								provider = { "i", 248767 },	-- Sealed Expert Crate (QI!)
-							}),
 							currency(3402),	-- Merchant's Favor x15
 						},
 					}),
 					q(91902, {	-- A Sealed Crate
+						qs = 248768,	-- Sealed Artisan Crate (QS!)
 						aqd = {
 							qg = 256390,	-- Marcy Baker <Inventory Intake>
 							coord = { 9.75, 71.02, MAP.REDRIDGE_MOUNTAINS },
@@ -99,13 +94,11 @@ root(ROOTS.ExpansionFeatures, {
 						},
 						repeatable = true,
 						groups = {
-							objective(1, {	-- Sealed Artisan Crate
-								provider = { "i", 248768 },	-- Sealed Artisan Crate (QI!)
-							}),
 							currency(3402),	-- Merchant's Favor x20
 						},
 					}),
 					q(91904, {	-- A Sealed Crate
+						qs = 248770,	-- Sealed Apprentice Crate (QS!)
 						aqd = {
 							qg = 256390,	-- Marcy Baker <Inventory Intake>
 							coord = { 9.75, 71.02, MAP.REDRIDGE_MOUNTAINS },
@@ -116,13 +109,11 @@ root(ROOTS.ExpansionFeatures, {
 						},
 						repeatable = true,
 						groups = {
-							objective(1, {	-- Sealed Apprentice Crate
-								provider = { "i", 248770 },	-- Sealed Apprentice Crate (QI!)
-							}),
 							currency(3402),	-- Merchant's Favor x10
 						},
 					}),
 					q(91905, {	-- A Sealed Crate
+						qs = 248771,	-- Sealed Journeyman Crate (QS!)
 						aqd = {
 							qg = 256390,	-- Marcy Baker <Inventory Intake>
 							coord = { 9.75, 71.02, MAP.REDRIDGE_MOUNTAINS },
@@ -133,13 +124,11 @@ root(ROOTS.ExpansionFeatures, {
 						},
 						repeatable = true,
 						groups = {
-							objective(1, {	-- Sealed Journeyman Crate
-								provider = { "i", 248771 },	-- Sealed Journeyman Crate (QI!)
-							}),
 							currency(3402),	-- Merchant's Favor x20
 						},
 					}),
 					q(91906, {	-- A Sealed Crate
+						qs = 248772,	-- Sealed Expert Crate (QS!)
 						aqd = {
 							qg = 256390,	-- Marcy Baker <Inventory Intake>
 							coord = { 9.75, 71.02, MAP.REDRIDGE_MOUNTAINS },
@@ -150,13 +139,11 @@ root(ROOTS.ExpansionFeatures, {
 						},
 						repeatable = true,
 						groups = {
-							objective(1, {	-- Sealed Expert Crate
-								provider = { "i", 248772 },	-- Sealed Expert Crate (QI!)
-							}),
 							currency(3402),	-- Merchant's Favor x30
 						},
 					}),
 					q(91907, {	-- A Sealed Crate
+						qs = 248773,	-- Sealed Artisan Crate (QS!)
 						aqd = {
 							qg = 256390,	-- Marcy Baker <Inventory Intake>
 							coord = { 9.75, 71.02, MAP.REDRIDGE_MOUNTAINS },
@@ -167,9 +154,6 @@ root(ROOTS.ExpansionFeatures, {
 						},
 						repeatable = true,
 						groups = {
-							objective(1, {	-- Sealed Artisan Crate
-								provider = { "i", 248773 },	-- Sealed Artisan Crate (QI!)
-							}),
 							currency(3402),	-- Merchant's Favor x40
 						},
 					}),
