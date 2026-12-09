@@ -1220,7 +1220,7 @@ q(6402,{coords={
 [1428]={{84.7,69}}},lvl=50,qgs={9560},r=2,sourceQuests={4322}}),
 q(4361,{lvl=50,qgs={9021},r=2,sourceQuests={4342}}),
 q(6501,{coords={
-[1453]={{78.2,18.1}}},description="Go to Haleh in Winterspring. Use the blue rune on the ground inside the cave to reach her. Don't bother going to Dustwallow Marsh.",lvl=50,qgs={1748},qis={16662},r=2,sourceQuests={6403}}),
+[1453]={{79.8,38.6}}},description="Go to Haleh in Winterspring. Use the blue rune on the ground inside the cave to reach her. Don't bother going to Dustwallow Marsh.",lvl=50,qgs={1748},qis={16662},r=2,sourceQuests={6403}}),
 q(4002,{coords={
 [1454]={{31.61,37.83}}},lvl=48,qgs={4949},r=1,sourceQuests={4001}}),
 q(4362,{coords={
@@ -1284,10 +1284,10 @@ q(4183,{coords={
 q(4184,{coords={
 [1433]={{24.9,44.4}}},lvl=48,qgs={344},qis={11367},r=2,sourceQuests={4183}}),
 q(4185,{coords={
-[1453]={{78.2,18.1}}},lvl=48,qgs={1748},r=2,sourceQuests={4184},g={
+[1453]={{79.8,38.6}}},lvl=48,qgs={1748},r=2,sourceQuests={4184},g={
 qo(1,{providers={{"n",1749}}})}}),
 q(4186,{coords={
-[1453]={{78.2,18.1}}},lvl=48,qgs={1748},qis={11368},r=2,sourceQuests={4185}}),
+[1453]={{79.8,38.6}}},lvl=48,qgs={1748},qis={11368},r=2,sourceQuests={4185}}),
 q(4223,{coords={
 [1433]={{24.9,44.4}}},lvl=48,qgs={344},r=2,sourceQuests={4186}}),
 q(4224,{coords={

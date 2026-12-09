@@ -483,7 +483,7 @@ instanceroot(228, {	-- Blackrock Depths
 					{ "n", 1748 },	-- Highlord Bolvar Fordragon
 					{ "i", 16662 },	-- Fragment of the Dragon's Eye
 				},
-				coord = { 78.2, 18.1, MAP.STORMWIND_CITY },
+				coord = { 79.8, 38.6, MAP.STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
@@ -728,7 +728,7 @@ instanceroot(228, {	-- Blackrock Depths
 			q(4185, {	-- The True Masters (3/6)
 				sourceQuest = 4184,	-- The True Masters (2/6)
 				qg = 1748,	-- Highlord Bolvar Fordragon
-				coord = { 78.2, 18.1, MAP.STORMWIND_CITY },
+				coord = { 79.8, 38.6, MAP.STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 48,
 				groups = {
@@ -743,7 +743,7 @@ instanceroot(228, {	-- Blackrock Depths
 					{ "n", 1748 },	-- Highlord Bolvar Fordragon
 					{ "i", 11368 },	-- Bolvar's Decree
 				},
-				coord = { 78.2, 18.1, MAP.STORMWIND_CITY },
+				coord = { 79.8, 38.6, MAP.STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 48,
 			}),
