@@ -203,6 +203,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				},
 				qg = 60688,	-- Taran Zhu
 				coord = { 71.1, 56.6, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/8 Osul Charger slain
+						provider = { "n", 60713 },	-- Osul Charger
+						coord = { 70.6, 54.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31198, {	-- A Morale Victory
 				qg = 63614,	-- Ling of the Six Pools
@@ -212,16 +218,33 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 			q(30964, {	-- A Proper Poultice
 				qg = 61625,	-- Provisioner Bamfu
 				coord = { 49.1, 71.3, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/11 Mao-Willow
+						provider = { "i", 82389 },	-- Mao-Willow
+					}),
+				},
 			}),
 			q(30786, {	-- A Spear Through My Side, A Chain Through My Soul
 				sourceQuest = 31894,	-- A Delicate Balance
 				qg = 60857,	-- Orbiss
 				coord = { 67.9, 67.6, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/1 Dmong Naruuk slain
+						provider = { "n", 60683 },	-- Dmong Naruuk
+						coord = { 68.4, 71.6, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30928, {	-- A Trail of Fear
 				sourceQuest = 30925,	-- Niuzao's Price
 				qg = 61585,	-- Yak-Keeper Kyana
 				coord = { 39.1, 62.0, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/12 Dreadling slain
+						provider = { "n", 62306 },	-- Dreadling
+						coord = { 33.2, 61.4, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30901, {	-- Along the Southern Front
 				sourceQuest = 30900,	-- Terror of the Dread Wastes
@@ -233,7 +256,13 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60857,	-- Orbiss
 				coord = { 67.9, 67.6, TOWNLONG_STEPPES },
 				groups = {
-					i(81319),	-- Stack of Torches (QI!)
+					objective(1, {	-- 0/1 Summon Arconiss
+						providers = {
+							{ "n", 60764 },	-- Arconiss
+							{ "i", 81319 },	-- Stack of Torches
+						},
+						coord = { 71.4, 72.8, TOWNLONG_STEPPES },
+					}),
 				},
 			}),
 			q(30791, {	-- Arconiss Thirsts
@@ -241,25 +270,55 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60857,	-- Orbiss
 				coord = { 67.9, 67.6, TOWNLONG_STEPPES },
 				groups = {
-					i(81260),	-- Clotted Rodent's Blood (QI!)
+					objective(1, {	-- 0/4 Clotted Rodent's Blood
+						provider = { "i", 81260 },	-- Clotted Rodent's Blood
+						coord = { 70.2, 69.6, TOWNLONG_STEPPES },
+						cr = 60733,	-- Swamp Rodent
+					}),
 				},
 			}),
 			q(31114, {	-- Assault Deadtalker's Plateau
 				qg = 63009,	-- Master Snowdrift
 				coord = { 49.5, 70.5, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/8 Deadtalker Corpsedefiler slain
+						provider = { "n", 62677 },	-- Deadtalker Corpsedefiler
+						coord = { 52.8, 51.6, TOWNLONG_STEPPES },
+					}),
+					objective(2, {	-- 0/1 Deadtalker Crusher slain
+						provider = { "n", 62844 },	-- Deadtalker Crusher
+						coord = { 51.6, 53.8, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31113, {	-- Assault Fire Camp Gai-Cho
 				qg = 63009,	-- Master Snowdrift
 				coord = { 49.5, 70.5, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/16 Gai-Cho Yaungol, Earthtalkers, or Pitchthrowers Slain
+						providers = {
+							{ "n", 62552 },	-- Gai-Cho Yaungol
+							{ "n", 62553 },	-- Gai-Cho Earthtalker
+							{ "n", 62608 },	-- Gai-Cho Pitchthrower
+						},
+						coord = { 61.4, 43.2, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30892, {	-- Back on Their Feet
 				sourceQuest = 30891,	-- Treatment for the Troops
 				qg = 61470,	-- Septi the Herbalist
 				coord = { 75.8, 83.1, TOWNLONG_STEPPES },
 				groups = {
-					i(82787),	-- Citron-Infused Bandages (QI!)
+					objective(1, {	-- 0/8 Heal Injured Gao-ran Blackguards
+						providers = {
+							{ "n", 61692 },	-- Injured Gao-Ran Blackguard
+							{ "i", 82787 },	-- Citron-Infused Bandages
+						},
+						coord = { 73.6, 87.8, TOWNLONG_STEPPES },
+					}),
 				},
 			}),
 			q(30929, {	-- Bad Yak
@@ -284,13 +343,25 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 62304,	-- Ban Bearheart
 				coord = { 49.0, 70.6, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/6 Wild Cloudriders freed
+						provider = { "n", 62267 },	-- Wild Cloudrunner
+						coord = { 28.6, 19.2, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30888, {	-- Breach in the Defenses
 				sourceQuest = 30887,	-- Unwelcome Intruders
 				qg = 61468,	-- Taoshi
 				coord = { 79.4, 84.4, TOWNLONG_STEPPES },
 				groups = {
-					i(81925),	-- Shado-Pan Flare (QI!)
+					objective(1, {	-- 0/10 Krik'thik Scentlayer slain
+						providers = {
+							{ "n", 61373 },	-- Krik'thik Scentlayer
+							{ "i", 81925 },	-- Shado-Pan Flare
+						},
+						coord = { 80.8, 86.0, TOWNLONG_STEPPES },
+					}),
 				},
 			}),
 			q(31044, {	-- Bronze Claws
@@ -298,25 +369,43 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				coord = { 49.0, 70.6, TOWNLONG_STEPPES },
 				isDaily = true,
 				groups = {
-					i(83153),	-- Bronze Claw (QI!)
+					objective(1, {	-- 0/20 Bronze Claw
+						provider = { "i", 83153 },	-- Bronze Claw
+						coord = { 29.6, 22.4, TOWNLONG_STEPPES },
+						cr = 62266,	-- Bronze Quilen
+					}),
 				},
 			}),
 			q(31065, {	-- Buried Beneath
 				sourceQuests = { 30980 },	-- Heroes of the Shado-Pan
 				qg = 62274,	-- Taran Zhu
 				coord = { 54.0, 77.8, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/1 Look through Taoshi's Spyglass
+						provider = { "o", 212538 },	-- Wu Kao Spyglass
+						coord = { 53.5, 77.4, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31120, {	-- Cheng Bo!
 				qg = 63009,	-- Master Snowdrift
 				coord = { 49.5, 70.5, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Cheng Bo slain
+						provider = { "n", 62554 },	-- Cheng Bo <Lord of Gai-Cho>
+						coord = { 60.8, 42.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31032, {	-- Choking the Skies
 				sourceQuest = 30976,	-- Joining the Hunt
 				qg = 62573,	-- Marksman Ye
 				coord = { 51.2, 83.0, TOWNLONG_STEPPES },
 				groups = {
-					i(83768),	-- Wu Kao Torch (QI!)
+					objective(1, {	-- 0/10 Burn Kor'thik Fleetwing corpses
+						provider = { "i", 83768 },	-- Wu Kao Torch
+					}),
 					i(88589),	-- Cremating Torch (TOY!)
 				},
 			}),
@@ -325,11 +414,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61066,	-- Taran Zhu
 				coord = { 76.4, 82.4, TOWNLONG_STEPPES },
 				groups = {
-					o_repeated({
-						i(82723),	-- Volatile Dread Orb (QI!)
-						o(211871),	-- Dread Orb
-						o(211872),	-- Dread Orb
-						o(211873),	-- Dread Orb
+					objective(1, {	-- 0/50 Krik'thik Drone slain
+						providers = {
+							{ "n", 61960 },	-- Krik'thik Drone
+							{ "n", 62014 },	-- Krik'thik Acidslinger
+						},
+						coord = { 74.4, 86.2, TOWNLONG_STEPPES },
 					}),
 				},
 			}),
@@ -338,10 +428,19 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				isDaily = true,
 				groups = {
-					o_repeated({
-						i(83130),	-- Shan'ze Tablet (QI!)
-						o(212318),	-- Shan'ze Tablet
-						o(212319),	-- Shan'ze Tablet
+					objective(1, {	-- 0/8 Shan'ze Tablet
+						providers = {
+							{ "i", 83130 },	-- Shan'ze Tablet
+							{ "o", 212318 },	-- Shan'ze Tablet
+							{ "o", 212319 },	-- Shan'ze Tablet
+						},
+						coord = { 28.7, 21.4, TOWNLONG_STEPPES },
+						crs = {
+							62293,	-- Shan'ze Serpentbinder
+							62440,	-- Shan'ze Illusionist
+							62515,	-- Shan'ze Beastmaster
+							62530,	-- Shan'ze Beastmaster
+						},
 					}),
 				},
 			}),
@@ -355,6 +454,10 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61020,	-- Hawkmaster Nurong
 				coord = { 51.6, 87.2, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/1 Voress'thalik slain
+						provider = { "n", 62270 },	-- Voress'thalik
+						coord = { 54.0, 87.4, TOWNLONG_STEPPES },
+					}),
 					i(84587),	-- Farwatch Satin Hood
 					i(84588),	-- Farwatch Hide Helm
 					i(84589),	-- Earthmover Cap
@@ -370,13 +473,32 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				sourceQuest = 30777,	-- In Search of Suna
 				qg = 61261,	-- Ban Bearheart
 				coord = { 82.6, 73.0, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/20 Palewind Villagers burned
+						providers = {
+							{ "n", 60925 },	-- Palewind Villager
+							{ "i", 81356 },	-- Shado-Pan Torch
+						},
+						coord = { 83.4, 74.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31041, {	-- Egg Rescue!
 				qg = 62304,	-- Ban Bearheart
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				isDaily = true,
 				groups = {
-					i(83129),	-- Cloudrunner Egg (QI!)
+					objective(1, {	-- 0/8 Cloudrunner Egg
+						providers = {
+							{ "i", 83129 },	-- Cloudrunner Egg
+							{ "o", 212230 },	-- Shiny Egg
+							{ "o", 214479 },	-- Shiny Egg
+							{ "o", 214480 },	-- Shiny Egg
+							{ "o", 214481 },	-- Shiny Egg
+						},
+						coord = { 31.2, 26.2, TOWNLONG_STEPPES },
+						cr = 62268,	-- Darkwoods Pixie
+					}),
 				},
 			}),
 			q(30970, {	-- Enraged By Hatred
@@ -384,6 +506,10 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 62436,	-- Taoshi
 				coord = { 67.3, 80.8, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/9 Seething Fleshripper slain
+						provider = { "n", 61299 },	-- Seething Fleshripper
+						coord = { 66.8, 81.0, TOWNLONG_STEPPES },
+					}),
 					i(83741),	-- Cloak of the Hollow
 					i(83742),	-- Cloak of Seething Hatred
 					i(83743),	-- Scorpion Drape
@@ -395,12 +521,34 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				sourceQuest = 30931,	-- My Father's Crossbow
 				qg = 61584,	-- Sentinel Commander Qipan
 				coord = { 39.4, 61.9, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/1 Find Ha-Cha
+						provider = { "n", 61685 },	-- Ha-Cha
+						coord = { 37.6, 63.8, TOWNLONG_STEPPES },
+					}),
+					objective(2, {	-- 0/1 Find Sentinel Yalo
+						provider = { "n", 61683 },	-- Sentinel Yalo
+						coord = { 39.2, 61.2, TOWNLONG_STEPPES },
+					}),
+					objective(3, {	-- 0/1 Find Father's Bedroll
+						provider = { "o", 211837 },	-- Father's Bedroll
+						coord = { 37.4, 60.9, TOWNLONG_STEPPES },
+					}),
+					objective(4, {	-- 0/1 Find Father's Shield
+						provider = { "o", 211836 },	-- Father's Shield
+						coord = { 37.6, 61.4, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30769, {	-- First Assault
 				sourceQuest = 30814,	-- A Foot in the Door
 				qg = 60688,	-- Taran Zhu
 				coord = { 71.1, 56.6, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/6 Osul Sharphorn slain
+						provider = { "n", 60647 },	-- Osul Sharphorn
+						coord = { 68.0, 54.6, TOWNLONG_STEPPES },
+					}),
 					i(88095),	-- Mistborne Pauldrons
 					i(88094),	-- Mistlurker Pauldrons
 					i(88093),	-- Earthmover Pauldron
@@ -416,13 +564,41 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 63614,	-- Ling of the Six Pools
 				coord = { 49.0, 71.3, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Shado-Pan Trainee at Northern Feeding Pit freed
+						provider = { "n", 64461 },	-- Shado-Pan Trainee
+						coord = { 18.0, 53.4, TOWNLONG_STEPPES },
+					}),
+					objective(2, {	-- 0/1 Shado-Pan Trainee at Central Feeding Pit freed
+						provider = { "n", 64460 },	-- Shado-Pan Trainee
+						coord = { 17.4, 56.8, TOWNLONG_STEPPES },
+					}),
+					objective(3, {	-- 0/1 Shado-Pan Trainee at Southern Feeding Pit freed
+						provider = { "n", 64459 },	-- Shado-Pan Trainee
+						coord = { 17.6, 58.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31200, {	-- Fumigation
 				qg = 63614,	-- Ling of the Six Pools
 				coord = { 49.0, 71.3, TOWNLONG_STEPPES },
 				isDaily = true,
 				groups = {
-					i(86532),	-- Bag of Shado-Pan Gas Bombs (QI!)
+					objective(1, {	-- 0/1 Amber Vault bombed
+						provider = { "i", 86532 },	-- Bag of Shado-Pan Gas Bombs
+					}),
+					objective(2, {	-- 0/1 Nutriment Cell bombed
+						provider = { "i", 86532 },	-- Bag of Shado-Pan Gas Bombs
+					}),
+					objective(3, {	-- 0/1 Egg Chamber bombed
+						provider = { "i", 86532 },	-- Bag of Shado-Pan Gas Bombs
+					}),
+					objective(4, {	-- 0/1 Torture Cell bombed
+						provider = { "i", 86532 },	-- Bag of Shado-Pan Gas Bombs
+					}),
+					objective(5, {	-- 0/1 Slaughtering Pit bombed
+						provider = { "i", 86532 },	-- Bag of Shado-Pan Gas Bombs
+					}),
 				},
 			}),
 			q(30785, {	-- Gao-Ran Battlefront
@@ -441,7 +617,13 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60857,	-- Orbiss
 				coord = { 67.9, 67.6, TOWNLONG_STEPPES },
 				groups = {
-					i(81319),	-- Stack of Torches (QI!)
+					objective(1, {	-- 0/1 Summon Golgoss
+						providers = {
+							{ "n", 60734 },	-- Golgoss
+							{ "i", 81319 },	-- Stack of Torches
+						},
+						coord = { 70.6, 69.6, TOWNLONG_STEPPES },
+					}),
 				},
 			}),
 			q(30790, {	-- Golgoss Hungers
@@ -449,10 +631,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60857,	-- Orbiss
 				coord = { 67.9, 67.6, TOWNLONG_STEPPES },
 				groups = {
-					o_repeated({
-						i(81250),	-- Snarlvine (QI!)
-						o(211517),	-- Snarlvine
-						o(211518),	-- Snarlvine
+					objective(1, {	-- 0/10 Snarlvine
+						providers = {
+							{ "i", 81250 },	-- Snarlvine
+							{ "o", 211517 },	-- Snarlvine
+							{ "o", 211518 },	-- Snarlvine
+						},
 					}),
 				},
 			}),
@@ -460,12 +644,22 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 62304,	-- Ban Bearheart
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/24 Shan'ze Ancestor slain
+						provider = { "n", 62285 },	-- Shan'ze Ancestor
+						coord = { 29.0, 20.8, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30977, {	-- Grounded Welcome
 				sourceQuest = 30976,	-- Joining the Hunt
 				qg = 62278,	-- Rensai Oakhide
 				coord = { 53.9, 78.1, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/12 Kor'thik Fleetwing slain
+						provider = { "n", 62128 },	-- Kor'thik Fleetwing
+						coord = { 51.2, 83.0, TOWNLONG_STEPPES },
+					}),
 					i(84596),	-- Farwatch Satin Robe
 					i(84597),	-- Farwatch Hide Robes
 					i(84598),	-- Earthmover Breastplate
@@ -482,7 +676,13 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60864,	-- Yalia Sagewhisper
 				coord = { 82.5, 73.0, TOWNLONG_STEPPES },
 				groups = {
-					i(81417),	-- Totem of Harmony (QI!)
+					objective(1, {	-- 0/8 Crazed Shado-Pan Rangers purified
+						providers = {
+							{ "n", 61054 },	-- Seething Hatred
+							{ "i", 81417 },	-- Totem of Harmony
+						},
+						coord = { 83.0, 72.6, TOWNLONG_STEPPES },
+					}),
 					i(88584),	-- Totem of Harmony (TOY!)
 				},
 			}),
@@ -502,6 +702,14 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61020,	-- Hawkmaster Nurong
 				coord = { 51.6, 87.2, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/50 Kor'thik Swarmers shot down
+						provider = { "n", 62300 },	-- Kor'thik Swarmer
+						coord = { 51.6, 87.2, TOWNLONG_STEPPES },
+					}),
+					objective(2, {	-- 0/1 Voress'thalik shot down
+						provider = { "n", 62269 },	-- Voress'thalik
+						coord = { 53.2, 87.4, TOWNLONG_STEPPES },
+					}),
 					i(88590),	-- Nurong's Gun
 				},
 			}),
@@ -509,6 +717,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 62304,	-- Ban Bearheart
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/3 Shan'ze Illusionist slain
+						provider = { "n", 62440 },	-- Shan'ze Illusionist
+						coord = { 28.8, 20.6, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30895, {	-- Improvised Ammunition
 				sourceQuests = {
@@ -519,8 +733,18 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61066,	-- Taran Zhu
 				coord = { 76.4, 82.4, TOWNLONG_STEPPES },
 				groups = {
-					o(211863, {
-						i(82722),	-- Krik'thik Limb (QI!)
+					objective(1, {	-- 0/16 Volatile Dread Orb
+						providers = {
+							{ "i", 82723 },	-- Volatile Dread Orb
+							{ "o", 211871 },	-- Dread Orb
+							{ "o", 211872 },	-- Dread Orb
+							{ "o", 211873 },	-- Dread Orb
+						},
+						coord = { 68.3, 89.1, TOWNLONG_STEPPES },
+						crs = {
+							61302,	-- Agitated Seedstealer
+							61811,	-- Agitated Nettleskin
+						},
 					}),
 					i(88104),	-- Mistborne Pantaloons
 					i(88103),	-- Mistlurker Pantaloons
@@ -537,6 +761,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61583,	-- High Adept Paosha
 				coord = { 38.9, 62.5, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/10 Loose Brick
+						provider = { "o", 211752 },	-- Loose Brick
+						coord = { 39.4, 58.9, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30777, {	-- In Search of Suna
 				sourceQuests = { 30776 },	-- Jung Duk
@@ -546,10 +776,8 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 			q(30899, {	-- In Skilled Hands
 				sourceQuests = { 30976 },	-- Joining the Hunt
 				qg = 62274,	-- Taran Zhu
+				qi = 83023,	-- Shado-Pan Crossbow Bolt Bundle (PQI!)
 				coord = { 54.0, 78.0, TOWNLONG_STEPPES },
-				groups = {
-					i(83023),	-- Shado-Pan Crossbow Bolt Bundle (QI!)
-				},
 			}),
 			q(31049, {	-- In Sprite Of Everything
 				qgs = {
@@ -560,13 +788,23 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				},
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Darkwoods Faerie slain
+						provider = { "n", 62522 },	-- Darkwoods Faerie
+						coord = { 19.6, 14.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30897, {	-- In the Wrong Hands
 				sourceQuest = 30891,	-- Treatment for the Troops
 				qg = 61880,	-- Initiate Chao
 				coord = { 70.3, 86.6, TOWNLONG_STEPPES },
 				groups = {
-					i(82783),	-- Initiate Chao's Sword (QI!)
+					objective(1, {	-- 0/1 Initiate Chao's Sword
+						provider = { "i", 82783 },	-- Initiate Chao's Sword
+						coord = { 63.2, 87.6, TOWNLONG_STEPPES },
+						cr = 61818,	-- Needlebottom
+					}),
 					i(88586),	-- Chao Cookies
 				},
 			}),
@@ -576,6 +814,7 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 					30971,	-- Taking Stock
 				},
 				qg = 62124,	-- Initiate Pao-Me
+				qi = 83136,	-- Quiver of Shado-Pan Fire Arrows (PQI!)
 				coord = { 67.3, 80.6, TOWNLONG_STEPPES },
 			}),
 			q(30976, {	-- Joining the Hunt
@@ -592,6 +831,10 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60684,	-- Suna Silentstrike
 				coord = { 67.2, 52.2, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/1 Jung Duk slain
+						provider = { "n", 60801 },	-- Jung Duk <Osul Chief>
+						coord = { 66.6, 51.0, TOWNLONG_STEPPES },
+					}),
 					i(83689),	-- Mistborne Cord
 					i(83690),	-- Mistlurker Belt
 					i(83691),	-- Earthmover Waistguard
@@ -607,6 +850,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				sourceQuest = 31065,	-- Buried Beneath
 				qg = 62274,	-- Taran Zhu
 				coord = { 54.0, 77.8, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/1 Serevex slain
+						provider = { "n", 62580 },	-- Serevex
+						coord = { 45.2, 77.4, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30781, {	-- Last Toll of the Yaungol
 				sourceQuest = 30777,	-- In Search of Suna
@@ -629,6 +878,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 62304,	-- Ban Bearheart
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Cloudrunner Hatchlings freed
+						provider = { "n", 62567 },	-- Cloudrunner Hatchling
+						coord = { 32.0, 25.2, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30793, {	-- Mists' Opportunity
 				sourceQuests = {
@@ -639,6 +894,10 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60857,	-- Orbiss
 				coord = { 67.9, 67.6, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/1 Jahesh of Osul slain
+						provider = { "n", 60802 },	-- Jahesh of Osul
+						coord = { 76.6, 72.8, TOWNLONG_STEPPES },
+					}),
 					i(83653),	-- Mistborne Mantle
 					i(83654),	-- Mistlurker Spaulders
 					i(83655),	-- Earthmover Spaulder
@@ -654,6 +913,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 63009,	-- Master Snowdrift
 				coord = { 49.5, 70.5, TOWNLONG_STEPPES },
 				minReputation = { FACTION_SHADO_PAN, EXALTED },
+				groups = {
+					objective(1, {	-- 0/1 Shan'ze Spymaster slain
+						provider = { "n", 63888 },	-- Shan'ze Spymaster
+						coord = { 48.8, 58.6, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30931, {	-- My Father's Crossbow
 				sourceQuests = {	-- [Discord 2023-8-2]
@@ -664,12 +929,26 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				coord = { 43.8, 65.7, TOWNLONG_STEPPES },
 				-- Note: this may be more dependent on phasing than sourceQuest, but this reliably made Ku-mo show up
 				groups = {
-					i(81891),	-- Gunpowder Casks (QI!)
+					objective(1, {	-- 0/1 Father's Crossbow
+						provider = { "i", 82332 },	-- Father's Crossbow
+						coord = { 38.6, 65.4, TOWNLONG_STEPPES },
+						cr = 61540,	-- Et'kil
+					}),
 				},
 			}),
 			q(30922, {	-- Natural Antiseptic
 				qg = 61625,	-- Provisioner Bamfu
 				coord = { 49.1, 71.3, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/5 Full Mushan Bladder
+						provider = { "i", 82387 },	-- Full Mushan Bladder
+						coord = { 50.8, 71.0, TOWNLONG_STEPPES },
+						crs = {
+							61618,	-- Longshadow Mushan
+							66463,	-- Longshadow Bull
+						},
+					}),
+				},
 			}),
 			q(30925, {	-- Niuzao's Price
 				sourceQuests = { 30924 },	-- The Wisdom of Niuzao
@@ -687,13 +966,23 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				sourceQuest = 31065,	-- Buried Beneath
 				qg = 62274,	-- Taran Zhu
 				coord = { 54.0, 77.8, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/1 Rothek slain
+						provider = { "n", 62581 },	-- Rothek
+						coord = { 39.8, 75.8, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31042, {	-- Onyx Hearts
 				qg = 62304,	-- Ban Bearheart
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				isDaily = true,
 				groups = {
-					i(83138),	-- Onyx Heart (QI!)
+					objective(1, {	-- 0/4 Onyx Heart
+						provider = { "i", 83138 },	-- Onyx Heart
+						coord = { 27.4, 14.2, TOWNLONG_STEPPES },
+						cr = 62448,	-- Onyx Stormclaw
+					}),
 				},
 			}),
 			q(30792, {	-- Orbiss Fades
@@ -706,10 +995,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60688,	-- Taran Zhu
 				coord = { 71.1, 56.6, TOWNLONG_STEPPES },
 				groups = {
-					o_repeated({
-						i(81174),	-- Dark Pitch (QI!)
-						o(211506),	-- Pitch Pot
-						o(211507),	-- Pitch Pot
+					objective(1, {	-- 0/8 Dark Pitch
+						providers = {
+							{ "i", 81174 },	-- Dark Pitch
+							{ "o", 211506 },	-- Pitch Pot
+							{ "o", 211507 },	-- Pitch Pot
+						},
 					}),
 				},
 			}),
@@ -718,8 +1009,10 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61161,	-- Bluesaddle
 				coord = { 35.4, 56.7, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/1 Suitable Yak Found
+						provider = { "i", 82468 },	-- Yak Lasso
+					}),
 					i(82467),	-- Ruthers' Harness (TOY!)
-					i(82468),	-- Yak Lasso (QI!)
 				},
 			}),
 			q(30773, {	-- Pitching In
@@ -731,7 +1024,9 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60687,	-- Ban Bearheart
 				coord = { 67.2, 52.2, TOWNLONG_STEPPES },
 				groups = {
-					i(81193),	-- Ban's Explosives (QI!)
+					objective(1, {	-- 0/6 Osul Ballistas destroyed
+						provider = { "i", 81193 },	-- Ban's Explosives
+					}),
 					i(88583),	-- Ban's Bag of Bombs
 				},
 			}),
@@ -744,7 +1039,17 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60684,	-- Suna Silentstrike
 				coord = { 67.2, 52.2, TOWNLONG_STEPPES },
 				groups = {
-					i(81178),	-- Stone Key (QI!)
+					objective(1, {	-- 0/4 Longying Ranger rescued
+						provider = { "n", 60730 },	-- Longying Ranger
+						coord = { 64.8, 50.4, TOWNLONG_STEPPES },
+					}),
+					objective(2, {	-- 0/1 Free Lin Silentstrike
+						provider = { "n", 60899 },	-- Lin Silentstrike <Suna's Husband>
+						coord = { 66.4, 49.2, TOWNLONG_STEPPES },
+					}),
+					objective(3, {	-- 0/1 Stone Key
+						provider = { "i", 81178 },	-- Stone Key
+					}),
 				},
 			}),
 			q(30960, {	-- Returning from the Pass
@@ -765,7 +1070,9 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				isDaily = true,
 				groups = {
-					i(83134),	-- Bronze Claws (QI!)
+					objective(1, {	-- 0/8 Shan'ze Cloudrider saved
+						provider = { "i", 83134 },	-- Bronze Claws
+					}),
 				},
 			}),
 			q(30894, {	-- Rummaging Through the Remains
@@ -773,6 +1080,14 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61470,	-- Septi the Herbalist
 				coord = { 75.8, 83.1, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/20 Krik'thik Limb
+						providers = {
+							{ "i", 82722 },	-- Krik'thik Limb
+							{ "o", 211863 },	-- Krik'thik Limb
+							{ "o", 214820 },	-- Krik'thik Limb
+						},
+						coord = { 74.7, 87.8, TOWNLONG_STEPPES },
+					}),
 					i(88585),	-- Dislodged Stinger
 				},
 			}),
@@ -780,6 +1095,15 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				sourceQuest = 30814,	-- A Foot in the Door
 				qg = 60688,	-- Taran Zhu
 				coord = { 71.1, 56.6, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/8 Yaks or Steppebeasts freed
+						providers = {
+							{ "n", 60669 },	-- Long-Haired Yak
+							{ "n", 60739 },	-- Steppebeast
+						},
+						coord = { 68.8, 53.2, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30772, {	-- Seeing Red
 				sourceQuests = {
@@ -790,6 +1114,13 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60684,	-- Suna Silentstrike
 				coord = { 67.2, 52.2, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/8 Osul Marauder slain
+						providers = {
+							{ "n", 60692 },	-- Osul Marauder
+							{ "n", 66289 },	-- Osul Spitfire
+						},
+						coord = { 67.2, 52.2, TOWNLONG_STEPPES },
+					}),
 					i(83671),	-- Mistborne Leggings
 					i(83672),	-- Mistlurker Legguards
 					i(83673),	-- Earthmover Leggings
@@ -806,38 +1137,95 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				sourceQuest = 30932,	-- Father's Footsteps
 				qg = 65341,	-- Ku-Mo
 				coord = { 48.6, 71.0, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/1 Search for Sentinel Ku-Yao
+						provider = { "n", 61694 },	-- Sentinel Ku-Yao
+						coord = { 17.4, 57.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30923, {	-- Set the Mantid Back
 				qg = 61482,	-- Tai Ho
 				coord = { 49.1, 71.2, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/1 Kri'thik Weapons Exploded
+						provider = { "i", 81891 },	-- Gunpowder Casks
+					}),
+					objective(2, {	-- 0/1 Kri'thik Supplies Exploded
+						provider = { "i", 81891 },	-- Gunpowder Casks
+					}),
+				},
 			}),
 			q(30779, {	-- Slaying the Scavengers
 				sourceQuest = 30777,	-- In Search of Suna
 				qg = 61261,	-- Ban Bearheart
 				coord = { 82.6, 73.0, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/8 Ashfang Hyena slain
+						provider = { "n", 60932 },	-- Ashfang Hyena
+						coord = { 82.6, 73.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31116, {	-- Spirit Dust
 				qg = 63009,	-- Master Snowdrift
 				coord = { 49.5, 70.5, TOWNLONG_STEPPES },
 				isDaily = true,
 				groups = {
-					i(84727),	-- Ancient Spirit Dust (QI!)
+					objective(2, {	-- 0/32 Ancient Spirit Dust
+						provider = { "i", 84727 },	-- Ancient Spirit Dust
+						coord = { 51.2, 53.0, TOWNLONG_STEPPES },
+						cr = 62679,	-- Defiled Spirit
+					}),
 				},
 			}),
 			q(30782, {	-- Spiteful Spirits
 				sourceQuest = 30827,	-- What Lies Beneath
 				qg = 61261,	-- Ban Bearheart
 				coord = { 82.6, 73.0, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/10 Spiteful Spirit slain
+						providers = {
+							{ "n", 61025 },	-- Spiteful Spirit
+							{ "n", 63839 },	-- Spiteful Spirit
+							{ "n", 63840 },	-- Spiteful Spirit
+						},
+						coord = { 83.0, 73.2, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31040, {	-- Spiteful Sprites (daily)
 				qg = 62304,	-- Ban Bearheart
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/30 Darkwoods Pixies or Darkwoods Charmers slain
+						providers = {
+							{ "n", 62268 },	-- Darkwoods Pixie
+							{ "n", 62457 },	-- Darkwoods Charmer
+							{ "n", 62520 },	-- Darkwoods Charmer
+						},
+						coord = { 20.4, 15.8, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31196, {	-- Sra'vess Wetwork
 				qg = 63614,	-- Ling of the Six Pools
 				coord = { 49.0, 71.3, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/15 Lesser Sra'thik mantid slain
+						providers = {
+							{ "n", 63677 },	-- Sra'thik Drone
+							{ "n", 63678 },	-- Sra'thik Mutilator
+							{ "n", 63679 },	-- The Skybag
+							{ "n", 63680 },	-- Sra'thik Cacophyte
+							{ "n", 63681 },	-- Sra'thik Regenerator
+							{ "n", 63683 },	-- Sra'thik Swiftwing
+						},
+						coord = { 23.8, 47.2, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31277, {	-- Surprise Attack!
 				sourceQuests = { 31266 },	-- Mogu Incursions
@@ -845,6 +1233,10 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				coord = { 49.5, 70.5, TOWNLONG_STEPPES },
 				minReputation = { FACTION_SHADO_PAN, EXALTED },
 				groups = {
+					objective(2, {	-- 0/1 Defeat the Mogu Invasion
+						provider = { "n", 63920 },	-- Hei Feng
+						coord = { 40.8, 60.0, TOWNLONG_STEPPES },
+					}),
 					i(87768),	-- Onyx Cloud Serpent (MOUNT!)
 				},
 			}),
@@ -853,10 +1245,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 62124,	-- Initiate Pao-Me
 				coord = { 67.3, 80.6, TOWNLONG_STEPPES },
 				groups = {
-					o_repeated({
-						i(83024),	-- Shado-Pan Fire Arrows (QI!)
-						o(212135),	-- Shado-Pan Fire Arrows
-						o(212136),	-- Shado-Pan Fire Arrows
+					objective(1, {	-- 0/120 Shado-Pan Fire Arrows
+						providers = {
+							{ "i", 83024 },	-- Shado-Pan Fire Arrows
+							{ "o", 212135 },	-- Shado-Pan Fire Arrows
+							{ "o", 212136 },	-- Shado-Pan Fire Arrows
+						},
 					}),
 				},
 			}),
@@ -864,6 +1258,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				sourceQuest = 31065,	-- Buried Beneath
 				qg = 62274,	-- Taran Zhu
 				coord = { 54.0, 77.8, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/1 Korvexxis slain
+						provider = { "n", 62579 },	-- Korvexxis
+						coord = { 46.6, 83.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31204, {	-- Target of Opportunity: Sra'thik Hivelord
 				qgs = {
@@ -874,6 +1274,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				},
 				coord = { 49.0, 71.3, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Sra'thik Hivelord slain
+						provider = { "n", 63694 },	-- Sra'thik Hivelord
+						coord = { 24.4, 44.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31203, {	-- Target of Opportunity: Sra'thik Swarmlord
 				qgs = {
@@ -885,8 +1291,16 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				coord = { 49.0, 71.3, TOWNLONG_STEPPES },
 				isDaily = true,
 				groups = {
-					i(86534),	-- Shiny Shado-Pan Coin (QI!)
-					i(86536),	-- Wu Kao Dart of Lethargy (QI!)
+					objective(1, {	-- 0/1 Sra'thik Swarmlord slain
+						provider = { "n", 63693 },	-- Sra'thik Swarmlord
+						coord = { 16.4, 41.0, TOWNLONG_STEPPES },
+					}),
+					objective(2, {	-- 0/6 Wu Kao Dart of Lethargy
+						provider = { "i", 86536 },	-- Wu Kao Dart of Lethargy
+					}),
+					objective(3, {	-- 0/10 Shiny Shado-Pan Coin
+						provider = { "i", 86534 },	-- Shiny Shado-Pan Coin
+					}),
 				},
 			}),
 			q(30900, {	-- Terror of the Dread Wastes
@@ -894,6 +1308,10 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61021,	-- Taoshi
 				coord = { 74.2, 85.0, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/1 Norvakess slain
+						provider = { "n", 62324 },	-- Norvakess <Terror of the Dread Wastes>
+						coord = { 74.2, 87.2, TOWNLONG_STEPPES },
+					}),
 					i(83726),	-- Gao-Ran Ring
 					i(83727),	-- Band of Terror
 					i(83728),	-- Seal of Taran Zhu
@@ -905,11 +1323,31 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61581,	-- Ogo the Younger
 				coord = { 39.3, 62.2, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/3 Sra'thik War Wagon exploded
+						providers = {
+							{ "n", 61510 },	-- Sra'thik War Wagon
+							{ "i", 82346 },	-- Pot of Fire
+						},
+						coord = { 40.8, 64.6, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31197, {	-- The Bigger They Come...
 				qg = 63614,	-- Ling of the Six Pools
 				coord = { 49.0, 71.3, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/4 Greater Sra'thik mantid slain
+						providers = {
+							{ "n", 63684 },	-- Sra'thik Will-Breaker
+							{ "n", 63685 },	-- Sra'thik Swarm-Leader
+							{ "n", 63686 },	-- Sra'thik Vessguard
+							{ "n", 63688 },	-- Sra'thik Deathmixer
+						},
+						coord = { 24.8, 55.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31127, {	-- The Challenger's Ring: Chao the Voice
 				description = "Only available when |cFFFFD700Yaungol|r themed dailies are available.",
@@ -934,6 +1372,16 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 62304,	-- Ban Bearheart
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				minReputation = { FACTION_SHADO_PAN, HONORED },
+				groups = {
+					objective(1, {	-- 0/1 Challenge Snow Blossom
+						provider = { "n", 62782 },	-- Snow Blossom
+						coord = { 48.8, 70.2, TOWNLONG_STEPPES },
+					}),
+					objective(2, {	-- 0/1 Defeat Snow Blossom
+						provider = { "n", 62781 },	-- Snow Blossom
+						coord = { 50.2, 68.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31221, {	-- The Challenger's Ring: Tenwu of the Red Smoke
 				description = "Only available when |cFFFFD700Mantid|r themed dailies are available.",
@@ -946,13 +1394,31 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 62304,	-- Ban Bearheart
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				minReputation = { FACTION_SHADO_PAN, REVERED },
+				groups = {
+					objective(1, {	-- 0/1 Challenge Yalia Sagewhisper
+						provider = { "n", 62828 },	-- Yalia Sagewhisper
+						coord = { 48.8, 70.0, TOWNLONG_STEPPES },
+					}),
+					objective(2, {	-- 0/1 Defeat Yalia Sagewhisper
+						provider = { "n", 62825 },	-- Yalia Sagewhisper
+						coord = { 50.4, 67.8, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31118, {	-- The Deadtalker Cipher
 				qg = 63009,	-- Master Snowdrift
 				coord = { 49.5, 70.5, TOWNLONG_STEPPES },
 				isDaily = true,
 				groups = {
-					i(84759),	-- Ciphered Scroll (QI!)
+					objective(1, {	-- 0/1 Ciphered Scroll
+						provider = { "i", 84759 },	-- Ciphered Scroll
+						coord = { 52.8, 51.6, TOWNLONG_STEPPES },
+						crs = {
+							62613,	-- Uruk <The Deadtalker>
+							62677,	-- Deadtalker Corpsedefiler
+							62844,	-- Deadtalker Crusher
+						},
+					}),
 				},
 			}),
 			q(30815, {	-- The Death of Me
@@ -963,6 +1429,10 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60857,	-- Orbiss
 				coord = { 67.9, 67.6, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/1 Remove the spear from Orbiss
+						provider = { "n", 60857 },	-- Orbiss
+						coord = { 67.8, 67.6, TOWNLONG_STEPPES },
+					}),
 					i(83756),	-- Sumprush Mace
 					i(83757),	-- Halcyon Death
 					i(83758),	-- Shield of Orbiss
@@ -976,6 +1446,13 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61066,	-- Taran Zhu
 				coord = { 76.4, 82.4, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/12 Krik'thik attackers slain
+						providers = {
+							{ "n", 61181 },	-- Krik'thik Limbpincer
+							{ "n", 61365 },	-- Krik'thik Locust-Guard
+						},
+						coord = { 74.4, 86.0, TOWNLONG_STEPPES },
+					}),
 					i(83698),	-- Mistborne Gloves
 					i(83699),	-- Mistlurker Gloves
 					i(83700),	-- Earthmover Gauntlets
@@ -992,7 +1469,21 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				coord = { 49.5, 70.5, TOWNLONG_STEPPES },
 				isDaily = true,
 				groups = {
-					o(212877, {	-- Highly Explosive Yaungol Oil Barrel
+					objective(1, {	-- 0/100 Gai-Cho Battlefield Combatants slain
+						providers = {
+							{ "n", 62568 },	-- Gai-Cho Gatewatcher
+							{ "n", 62572 },	-- Kri'thik Aggressor
+							{ "n", 62577 },	-- Gai-Cho Cauterizer
+							{ "n", 62589 },	-- Gai-Cho Boltshooter
+							{ "n", 62602 },	-- Kri'thik Screecher
+						},
+						coord = { 60.2, 48.2, TOWNLONG_STEPPES },
+					}),
+					objective(2, {	-- 0/10 Highly Explosive Yaungol Oil
+						providers = {
+							{ "i", 84762 },	-- Highly Explosive Yaungol Oil
+							{ "o", 212877 },	-- Highly Explosive Yaungol Oil Barrel
+						},
 						coords = {
 							{ 61.4, 41.0, TOWNLONG_STEPPES },
 							{ 61.4, 42.4, TOWNLONG_STEPPES },
@@ -1008,7 +1499,6 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 							{ 63.5, 43.5, TOWNLONG_STEPPES },
 							{ 63.8, 41.9, TOWNLONG_STEPPES },
 						},
-						groups = { i(84762) },	-- Highly Explosive Yaungol Oil (QI!)
 					}),
 				},
 			}),
@@ -1020,11 +1510,33 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				},
 				qg = 60735,	-- Katak the Defeated
 				coord = { 66.9, 51.4, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/1 Battat slain
+						provider = { "n", 60728 },	-- Battat <Osul Champion>
+						coord = { 65.8, 51.4, TOWNLONG_STEPPES },
+					}),
+					objective(2, {	-- 0/1 Urang slain
+						provider = { "n", 60725 },	-- Urang <Osul Champion>
+						coord = { 64.8, 50.2, TOWNLONG_STEPPES },
+					}),
+					objective(3, {	-- 0/1 Ku-Tong slain
+						provider = { "n", 60726 },	-- Ku-Tong <Osul Champion>
+						coord = { 67.0, 48.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30963, {	-- The Field Armorer
 				qg = 61625,	-- Provisioner Bamfu
 				coord = { 49.1, 71.3, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/120 Rankbite Shell Fragment
+						provider = { "i", 82388 },	-- Rankbite Shell Fragment
+						coord = { 51.8, 67.0, TOWNLONG_STEPPES },
+						crs = {
+							61619,	-- Rankbite Tortoise
+							66462,	-- Rankbite Ancient
+						},
+					}),
 					i(83680),	-- Mistborne Treads
 					i(83681),	-- Mistlurker Footguards
 					i(83682),	-- Earthmover Sabatons
@@ -1040,16 +1552,46 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 62304,	-- Ban Bearheart
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/12 Shan'ze Serpentbinders or Beastmasters slain
+						providers = {
+							{ "n", 62293 },	-- Shan'ze Serpentbinder
+							{ "n", 62515 },	-- Shan'ze Beastmaster
+							{ "n", 62530 },	-- Shan'ze Beastmaster
+						},
+						coord = { 33.2, 27.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31106, {	-- The Mogu Menace
 				qg = 62304,	-- Ban Bearheart
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/12 Shan'ze Serpentbinders or Beastmasters slain
+						providers = {
+							{ "n", 62293 },	-- Shan'ze Serpentbinder
+							{ "n", 62515 },	-- Shan'ze Beastmaster
+							{ "n", 62530 },	-- Shan'ze Beastmaster
+						},
+						coord = { 33.2, 27.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(31105, {	-- The Mogu Menace
 				qg = 62304,	-- Ban Bearheart
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/12 Shan'ze Serpentbinders or Beastmasters slain
+						providers = {
+							{ "n", 62293 },	-- Shan'ze Serpentbinder
+							{ "n", 62515 },	-- Shan'ze Beastmaster
+							{ "n", 62530 },	-- Shan'ze Beastmaster
+						},
+						coord = { 33.2, 27.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30921, {	-- The Motives of the Mantid
 				qg = 61482,	-- Tai Ho
@@ -1070,6 +1612,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61584,	-- Sentinel Commander Qipan
 				coord = { 39.4, 61.9, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/4 Sra'thik Kunchong slain
+						provider = { "n", 61509 },	-- Sra'thik Kunchong
+						coord = { 40.2, 60.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30784, {	-- The Point of No Return
 				sourceQuests = {
@@ -1079,7 +1627,13 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61261,	-- Ban Bearheart
 				coord = { 82.6, 73.0, TOWNLONG_STEPPES },
 				groups = {
-					i(81430),	-- Totem of Harmony (QI!)
+					objective(1, {	-- 0/1 Find Suna Silentstrike
+						providers = {
+							{ "n", 61055 },	-- Suna Silentstrike
+							{ "i", 81430 },	-- Totem of Harmony
+						},
+						coord = { 84.2, 70.8, TOWNLONG_STEPPES },
+					}),
 					i(83662),	-- Mistborne Robe
 					i(83663),	-- Mistlurker Tunic
 					i(83664),	-- Earthmover Armor
@@ -1096,6 +1650,22 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61468,	-- Taoshi
 				coord = { 79.4, 84.4, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/1 Deliver Orders to Scout Wei-chin
+						provider = { "n", 61378 },	-- Scout Wei-Chin
+						coord = { 82.2, 84.0, TOWNLONG_STEPPES },
+					}),
+					objective(2, {	-- 0/1 Deliver Orders to Scout Long
+						provider = { "n", 61395 },	-- Scout Long
+						coord = { 81.2, 86.2, TOWNLONG_STEPPES },
+					}),
+					objective(3, {	-- 0/1 Deliver Orders to Scout Ying
+						provider = { "n", 61396 },	-- Scout Ying
+						coord = { 82.4, 89.4, TOWNLONG_STEPPES },
+					}),
+					objective(4, {	-- 0/1 Deliver Orders to Scout Jai-gan
+						provider = { "n", 61397 },	-- Scout Jai-gan
+						coord = { 79.0, 90.0, TOWNLONG_STEPPES },
+					}),
 					i(84610),	-- Ring of Shallowstep Pass
 					i(84611),	-- Ring of the Watchful Eye
 					i(84612),	-- Band of the Faithful Scout
@@ -1107,6 +1677,15 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				sourceQuest = 31065,	-- Buried Beneath
 				qg = 62278,	-- Rensai Oakhide
 				coord = { 53.9, 78.1, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/1 Find Restless Leng
+						provider = { "n", 65586 },	-- Restless Leng
+					}),
+					objective(2, {	-- 0/8 Sik'thik Cages searched
+						provider = { "o", 214734 },	-- Sik'thik Cage
+						coord = { 46.5, 82.7, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30968, {	-- The Sha of Hatred
 				sourceQuests = {
@@ -1117,6 +1696,10 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 62275,	-- Taran Zhu
 				coord = { 47.4, 78.8, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/1 Defeat the Sha of Hatred
+						provider = { "n", 62541 },	-- Sha of Hatred
+						coord = { 46.0, 82.6, TOWNLONG_STEPPES },
+					}),
 					i(83644),	-- Mistborne Hood
 					i(83645),	-- Mistlurker Helm
 					i(83646),	-- Earthmover Helm
@@ -1144,6 +1727,16 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61580,	-- Ogo the Elder
 				coord = { 39.3, 62.2, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/25 Sra'thik attacker slain
+						providers = {
+							{ "n", 61502 },	-- Sra'thik Warcaller
+							{ "n", 61508 },	-- Sra'thik Swiftclaw
+							{ "n", 61514 },	-- Sra'thik Fleshrender
+						},
+						coord = { 42.0, 57.8, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING, q(32681, {	-- The Storm Gathers (A)
 				sourceQuest = 32679,	-- Thunder Calls (A)
@@ -1170,6 +1763,14 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61016,	-- Lao-Chin the Iron Belly
 				coord = { 61.5, 79.3, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/12 Kor'thik Bloodletter slain
+						provider = { "n", 62680 },	-- Kor'thik Bloodletter
+						coord = { 44.8, 9.8, DREAD_WASTES },
+					}),
+					objective(2, {	-- 0/1 Hulking Kor'thik Fleshrender slain
+						provider = { "n", 62686 },	-- Hulking Kor'thik Fleshrender
+						coord = { 44.8, 9.8, DREAD_WASTES },
+					}),
 					i(83721),	-- Bloodletter Band
 					i(83722),	-- Dusklight Band
 					i(83723),	-- Lao-Chin's Ring
@@ -1182,6 +1783,10 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61580,	-- Ogo the Elder
 				coord = { 39.3, 62.2, TOWNLONG_STEPPES },
 				groups = {
+					objective(3, {	-- 0/1 Dread Shadow slain
+						provider = { "n", 62307 },	-- Dread Shadow
+						coord = { 36.0, 58.0, TOWNLONG_STEPPES },
+					}),
 					i(83731),	-- Mark of the Catacombs
 					i(83732),	-- Sigil of the Catacombs
 					i(83733),	-- Emblem of the Catacombs
@@ -1200,7 +1805,9 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60857,	-- Orbiss
 				coord = { 67.9, 67.6, TOWNLONG_STEPPES },
 				groups = {
-					i(81176),	-- Mist-Shaman's Torch (QI!)
+					objective(1, {	-- 0/6 Mist-Shaman's Torch
+						provider = { "i", 81176 },	-- Mist-Shaman's Torch
+					}),
 					i(84605),	-- Mist-Shaman Necklace
 					i(84606),	-- Pendant of Orbiss
 					i(84607),	-- Locket of the Sumprushes
@@ -1221,10 +1828,13 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 61881,	-- Initiate Feng
 				coord = { 70.4, 86.3, TOWNLONG_STEPPES },
 				groups = {
-					o_repeated({
-						i(82342),	-- Violet Citron (QI!)
-						o(211719),	-- Violet Citron
-						o(211721),	-- Violet Citron
+					objective(1, {	-- 0/10 Agitated Nettleskins slain
+						providers = {
+							{ "n", 61302 },	-- Agitated Seedstealer
+							{ "n", 61811 },	-- Agitated Nettleskin
+							{ "n", 61818 },	-- Needlebottom
+						},
+						coord = { 70.4, 86.4, TOWNLONG_STEPPES },
 					}),
 					i(88487),	-- Volatile Orb
 				},
@@ -1234,6 +1844,14 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 62278,	-- Rensai Oakhide
 				coord = { 53.9, 78.1, TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/12 Sik'thik mantid slain
+						providers = {
+							{ "n", 61354 },	-- Sik'thik Vess-Guard
+							{ "n", 62575 },	-- Sik'thik Venomspitter
+							{ "n", 62576 },	-- Sik'thik Drone
+						},
+						coord = { 47.8, 84.0, TOWNLONG_STEPPES },
+					}),
 					i(83716),	-- Sik'thik Locket
 					i(83717),	-- Oakhide Choker
 					i(83718),	-- Rensai's Necklace
@@ -1245,7 +1863,9 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 62810,	-- Moshu the Arcane
 				coord = { 28.8, 22.5, TOWNLONG_STEPPES },
 				groups = {
-					i(84102),	-- Ancient Arcane Powder (QI!)
+					objective(1, {	-- 0/1000 Ancient Arcane Powder
+						provider = { "i", 84102 },	-- Ancient Arcane Powder
+					}),
 				},
 			}),
 			applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING, q(32679, {	-- Thunder Calls (A)
@@ -1267,8 +1887,11 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60864,	-- Yalia Sagewhisper
 				coord = { 82.5, 73.0, TOWNLONG_STEPPES },
 				groups = {
-					o(211566, {	-- Palewind Totem
-						i(81355),	-- Palewind Totem (QI!)
+					objective(1, {	-- 0/9 Palewind Totem
+						providers = {
+							{ "i", 81355 },	-- Palewind Totem
+							{ "o", 211566 },	-- Palewind Totem
+						},
 					}),
 				},
 			}),
@@ -1276,22 +1899,45 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				sourceQuest = 30887,	-- Unwelcome Intruders
 				qg = 61467,	-- Mao the Lookout
 				coord = { 79.3, 84.4, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/8 Rearm Shado-Pan Spike Traps
+						provider = { "n", 61426 },	-- Shado-Pan Spike Trap
+					}),
+				},
 			}),
 			q(30891, {	-- Treatment for the Troops
 				qg = 61470,	-- Septi the Herbalist
 				coord = { 75.8, 83.1, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/10 Violet Citron
+						providers = {
+							{ "i", 82342 },	-- Violet Citron
+							{ "o", 211719 },	-- Violet Citron
+							{ "o", 211721 },	-- Violet Citron
+						},
+					}),
+				},
 			}),
 			q(30887, {	-- Unwelcome Intruders
 				sourceQuests = { 30884 },	-- Behind the Battlefront
 				qg = 61469,	-- Taoshi
 				coord = { 76.9, 78.7, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/12 Krik'thik Deep-Scout slain
+						provider = { "n", 61374 },	-- Krik'thik Deep-Scout
+						coord = { 76.8, 77.4, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			q(30973, {	-- Up In Flames
 				sourceQuest = 30972,	-- Joining the Fight
 				qg = 62273,	-- Taran Zhu
 				coord = { 61.6, 79.3, TOWNLONG_STEPPES },
 				groups = {
-					i(83136),	-- Quiver of Shado-Pan Fire Arrows (QI!)
+					objective(1, {	-- 0/10 Kor'thik Timberhusk slain
+						provider = { "n", 61355 },	-- Kor'thik Timberhusk
+						coord = { 61.6, 79.4, TOWNLONG_STEPPES },
+					}),
 					i(88113),	-- Mistborne Waistband
 					i(88112),	-- Mistlurker Waistband
 					i(88111),	-- Earthmover Belt
@@ -1307,6 +1953,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 63009,	-- Master Snowdrift
 				coord = { 49.5, 70.5, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Uruk slain
+						provider = { "n", 62613 },	-- Uruk <The Deadtalker>
+						coord = { 50.4, 49.0, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			warchiefscommand(q(49542, {	-- Warchief's Command: Townlong Steppes!
 				timeline = { ADDED_7_3_5 },
@@ -1324,7 +1976,21 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				qg = 60864,	-- Yalia Sagewhisper
 				coord = { 82.5, 73.0, TOWNLONG_STEPPES },
 				groups = {
-					i(81356),	-- Shadow-Pan Torch (QI!)
+					objective(2, {	-- 0/1 Totem of Kindness activated
+						provider = { "n", 60933 },	-- Totem of Kindness
+						coord = { 82.6, 73.2, TOWNLONG_STEPPES },
+					}),
+					objective(3, {	-- 0/1 Totem of Tranquility activated
+						provider = { "n", 60990 },	-- Totem of Tranquility
+						coord = { 82.4, 73.4, TOWNLONG_STEPPES },
+					}),
+					objective(4, {	-- 0/1 Totem of Serenity activated
+						provider = { "n", 60991 },	-- Totem of Serenity
+						coord = { 82.6, 73.6, TOWNLONG_STEPPES },
+					}),
+					objective(5, {	-- 0/1 Ritual completed
+						provider = { "n", 61015 },	-- Yalia Sagewhisper
+					}),
 				},
 			}),
 			q(31062, {	-- When The Dead Speak
@@ -1336,6 +2002,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				},
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Shan'ze Deathspeaker slain
+						provider = { "n", 62559 },	-- Shan'ze Deathspeaker
+						coord = { 32.2, 9.6, TOWNLONG_STEPPES },
+					}),
+				},
 			}),
 			o(214175, {	-- Bag of Wu Kao Supplies
 				questID = 31466,
