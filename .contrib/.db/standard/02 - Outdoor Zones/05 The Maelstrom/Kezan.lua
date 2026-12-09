@@ -34,20 +34,20 @@ maproot(THE_MAELSTROM, KEZAN, {
 				qg = 34668,	-- Sassy Hardwrench
 				coord = { 59.6, 77.0, KEZAN },
 				groups = {
-					objective(1, {	-- 0/1 Overload the Defective Generator
+					objective(1, {	-- 0/1 KTC Headquarters Set Ablaze with Gasbot!
+						provider = { "n", 37598 },	-- Gasbot
+					}),
+					objective(2, {	-- 0/1 Overload the Defective Generator
 						provider = { "o", 201735 },	-- Defective Generator
 						coord = { 56.2, 76.8, KEZAN },
 					}),
-					objective(2, {	-- 0/1 Activate the Leaky Stove
+					objective(3, {	-- 0/1 Activate the Leaky Stove
 						provider = { "o", 201733 },	-- Leaky Stove
 						coord = { 56.2, 74.9, KEZAN },
 					}),
-					objective(3, {	-- 0/1 Drop a Cigar on the Flammable Bed
+					objective(4, {	-- 0/1 Drop a Cigar on the Flammable Bed
 						provider = { "o", 201734 },	-- Flammable Bed
 						coord = { 56.6, 75.3, KEZAN },
-					}),
-					objective(4, {	-- 0/1 KTC Headquarters Set Ablaze with Gasbot!
-						provider = { "n", 37598 },	-- Gasbot
 					}),
 					i(54307),	-- Flame-Retardant Pajama Sleeves
 					i(54309),	-- Gas Soaked Boots
