@@ -1496,7 +1496,19 @@ local function BuildSourceParent(group)
 		-- collect all possible parent groups for all instances of this Thing
 		for _,thing in ipairs(things) do
 			if isDirectSources then
-				parents[#parents + 1] = CreateObject(thing)
+				-- a quest objective is shown inside its quest, so both are listed
+				local questRef = thing.objectiveID and thing.parent
+				while questRef and not questRef.questID do questRef = questRef.parent end
+				if questRef then
+					local pRef = CreateObject(questRef, true)
+					local objectiveRef = CreateObject(thing)
+					objectiveRef.OnSetVisibility = app.AlwaysShowUpdate
+					pRef._showAsSource = true
+					NestObject(pRef, objectiveRef)
+					parents[#parents + 1] = pRef
+				else
+					parents[#parents + 1] = CreateObject(thing)
+				end
 			elseif groupKey == "objectID" and thing.objectiveID and IsObjectProvider(thing, keyValue) then
 				-- an Object which is only a provider on a quest objective is Sourced by that objective's quest
 				-- (only the quest: the objective's own providers are this Object and what it gives)
