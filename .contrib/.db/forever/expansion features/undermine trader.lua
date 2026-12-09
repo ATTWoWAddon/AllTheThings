@@ -196,6 +196,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 				qg = 227853,	-- Pix Xizzix <Undermine Trader>
 				coord = { 28.4, 75.8, MAP.STRANGLETHORN_VALE },
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Felvine Seed
 						provider = { "i", 272020 },	-- Felvine Seed
@@ -215,6 +216,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 				maps = { MAP.BLACKROCK_SPIRE, MAP.BLACKROCK_DEPTHS },
 				races = ALLIANCE_ONLY,
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Nefarion's Remit
 						provider = { "i", 272017 },	-- Nefarion's Remit
@@ -236,6 +238,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 				coord = { 28.4, 75.8, MAP.STRANGLETHORN_VALE },
 				maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Headmaster's Records
 						provider = { "i", 272023 },	-- Headmaster's Records
@@ -256,6 +259,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 				qg = 227853,	-- Pix Xizzix <Undermine Trader>
 				coord = { 28.4, 75.8, MAP.STRANGLETHORN_VALE },
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Ysera's Tear
 						provider = { "i", 272026 },	-- Ysera's Tear
