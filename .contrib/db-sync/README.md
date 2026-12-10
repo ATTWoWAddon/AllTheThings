@@ -39,7 +39,15 @@ commit built by that run.
 The **Parser Distribution** workflow rebuilds all eight supported game versions
 from source on Windows. The bundle also carries that commit's tracked `.beta`
 and `.ptr` preview snapshots. The build uses the contributor format and US
-Central time for phase dates. For pre-Wrath achievements, Parser assigns some
+Central time for phase dates. To reproduce rolling in-game event calendars
+such as the Wanderer's Festival, the distribution build evaluates the calendar
+at the committer time of the last change to that flavor's tracked
+`db/<flavor>/NameDB.lua`. A shallow CI checkout obtains that revision's date
+from the source commit's file history. A later rebuild must still match the
+tracked DB byte for byte. The weekly Release tag uses the source commit's own
+date, so several builds can share a calendar snapshot.
+
+For pre-Wrath achievements, Parser assigns some
 internal criterion IDs in traversal order. The build reuses their Git numbering
 only after matching the generated criteria, references and translations.
 Build logs list differences from the tracked checkout. During Phase 1, contributors continue to update the repository DB.

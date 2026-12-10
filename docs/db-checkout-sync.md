@@ -123,8 +123,26 @@ records on Windows, macOS and Linux. [Upstream CI](https://github.com/ATTWoWAddo
 
 ## Verify a weekly download
 
-Install the updated hook from a checkout that supports weekly Releases. Switch
-to a commit with a published build and inspect this worktree's sync record.
+The calendar dates inside a DB can be older than its Release. The build
+reproduces rolling game events at the last update to each flavor's tracked
+`NameDB.lua`. The tag is determined separately by the source commit's UTC
+committer time. For example, the commit below belongs to `db-2026-W50` even
+though it reproduces Wanderer's Festival from the December 1 DB snapshot.
+
+In the experiment clone above, fetch the weekly build by its full source ID.
+Install its client and switch away and back to exercise the hook.
+
+```sh
+weekly=d8802891fb541ee9568b3f6abcd43a41960a06f9
+git fetch --depth=1 --filter=blob:none --no-tags origin "$weekly"
+git switch --detach "$weekly"
+.contrib/db-sync/sync-db.sh --install-hook
+git switch --detach "$fixed"
+git switch --detach "$weekly"
+```
+
+Inspect this worktree's sync record. The repository, tag and object ID together
+identify the exact pair the hook downloaded.
 
 ```sh
 python3 - "$(git rev-parse --git-path att-db-sync.json)" <<'PYTHON'
