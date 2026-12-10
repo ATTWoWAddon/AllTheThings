@@ -1022,7 +1022,7 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				groups = {
 					i(280579, {	-- Gray Warden Saber Mount (MOUNT!)
 						minReputation = { FACTION_FOREVER_THE_WATCHERS, EXALTED },
-						cost = 1900000,
+						cost = 2000000,
 					}),
 					i(275969, {	-- Initiate's Signet of Brilliance
 						minReputation = { FACTION_FOREVER_THE_WATCHERS, FRIENDLY },
@@ -1054,7 +1054,7 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					}),
 					i(277153, {	-- Intricate Filigree
 						minReputation = { FACTION_FOREVER_THE_WATCHERS, HONORED },
-						cost = 1900000,
+						cost = 2000000,
 					}),
 				},
 			}),
