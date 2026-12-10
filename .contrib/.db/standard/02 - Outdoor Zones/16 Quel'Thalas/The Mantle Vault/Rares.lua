@@ -68,7 +68,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				hqt_bonusRenown(99716, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Lenticle
 			},
 		}),
-		-- Lombercrysh
+		n(262577, {	-- Lombercrysh
+			coord = { 31.4, 55.1, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			questID = 99299,
+			groups = {
+				i(288633),	-- Remains of Lombercrysh
+				hqt_bonusRenown(99765, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Lombercrysh
+			},
+		}),
 		n(262570, {	-- Obsid the Fractured
 			coord = { 71.5, 85.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 			questID = 99314,
@@ -87,7 +94,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				hqt_bonusRenown(99736, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Mother of Quartz
 			},
 		}),
-		-- Riftbender Tozhae
+		n(262576, {	-- Riftbender Tozhae
+			coord = { 38.3, 30.6, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			questID = 99298,
+			groups = {
+				i(288647),	-- Riftbender's Plate Wristguards
+				hqt_bonusRenown(99764, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Riftbender Tozhae
+			},
+		}),
 		n(262575, {	-- Riftwatcher Chorlius
 			coord = { 66.9, 30.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 			questID = 99297,
