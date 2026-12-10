@@ -51,8 +51,12 @@ local RepeatableQuestIcon = app.asset("Interface_Questd");
 local OneTimeQuests, ATTCharacterData
 local AccountWideLockedQuestsCache = {}
 local Runner = app.CreateRunner("quests")
--- there's some limit to quest data checking that causes d/c... not entirely sure what or how much
-Runner.SetPerFrameDefault(10)
+-- Quest data requests are paced by time: each frame runs them until 1 ms has gone by. A request is a quick call, so a
+-- frame fits many, and a list full of quests that aren't loaded yet gets its names in a few frames instead of seconds.
+-- There's some limit to quest data checking that causes d/c (not entirely sure what or how much), so a frame still
+-- runs at most 100 of them (formerly a fixed 10 a frame).
+Runner.SetPerFrameDefault(100)
+Runner.SetFrameBudget(1)
 
 -- Quest Name Lib
 ---@type function,function
@@ -186,9 +190,47 @@ if C_QuestLog_RequestLoadQuestByID and pcall(app.RegisterEvent, app, "QUEST_DATA
 	-- Passing in a Callback Function for when the questID is returned from Server
 	-- will be called with the QuestID and Success of the data lookup event. Additional params will be provided as a
 	-- 3rd parameter table to the callback
+	-- Quests waiting for their request to be sent: the newest go first, so what was just shown on screen loads before a
+	-- long queue of older requests (which may no longer be shown). A quest that's asked for again while it waits goes
+	-- back on top (it's pushed again; the older copy further down is skipped since it was sent by then).
+	local PendingLoads, PendingLoadCount, QuestLoadPending, PendingQuestCount = {}, 0, {}, 0
+	-- Each pending quest queues one Runner step, and each step sends the newest one still waiting
+	local function SendNewestQuestLoad()
+		while PendingLoadCount > 0 do
+			local questID = PendingLoads[PendingLoadCount]
+			PendingLoads[PendingLoadCount] = nil
+			PendingLoadCount = PendingLoadCount - 1
+			if QuestLoadPending[questID] then
+				QuestLoadPending[questID] = nil
+				PendingQuestCount = PendingQuestCount - 1
+				-- nothing else waits: the rest of the stack is copies of quests sent already
+				if PendingQuestCount == 0 then
+					wipe(PendingLoads)
+					PendingLoadCount = 0
+				end
+				-- one request per Runner step, so the Runner's frame budget paces them
+				C_QuestLog_RequestLoadQuestByID(questID)
+				return
+			end
+		end
+	end
+	local function QueueQuestLoad(questID)
+		PendingLoadCount = PendingLoadCount + 1
+		PendingLoads[PendingLoadCount] = questID
+		if not QuestLoadPending[questID] then
+			QuestLoadPending[questID] = true
+			PendingQuestCount = PendingQuestCount + 1
+			Runner.Run(SendNewestQuestLoad)
+		end
+	end
+
 	RequestLoadQuestByID = function(questID, questObjectRef, ...)
 		-- only allow requests once per questID until received
-		if QuestsRequested[questID] then return end
+		if QuestsRequested[questID] then
+			-- still waiting to be sent: move it to the front
+			if QuestLoadPending[questID] then QueueQuestLoad(questID) end
+			return
+		end
 
 		QuestsRequested[questID] = true;
 		-- app.PrintDebug("RequestLoadQuestByID",questID,"Data/CB:",type(questObjectRef) == "table" and "Data" or "CB",...)
@@ -205,7 +247,7 @@ if C_QuestLog_RequestLoadQuestByID and pcall(app.RegisterEvent, app, "QUEST_DATA
 
 		-- since ATT is specifically requesting a questID, we will make sure not to ignore it in the event handler
 		ValidQuestDataLoads[questID] = nil
-		Runner.Run(C_QuestLog_RequestLoadQuestByID, questID)
+		QueueQuestLoad(questID)
 	end
 	if app.Debugging then
 		app.RequestLoadQuestByID = RequestLoadQuestByID
