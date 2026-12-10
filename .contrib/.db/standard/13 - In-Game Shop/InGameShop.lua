@@ -213,6 +213,12 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		i(160587, { timeline = { ADDED_8_0_1_LAUNCH } }),	-- Whomper (PET!)
 		i(223498, { timeline = { ADDED_11_1_5 } }),	-- Whoopy (PET!)
 		cnONLY(i(233190, { timeline = { ADDED_11_0_7 } })),	-- Wanderer Liu/Xiao Liu
+
+		------ World of Warcraft Celebration Bundle ------
+		-- Battle.net 30th Anniversary bundle of old Recruit-a-Friend rewards, available until January 5th
+		-- (https://www.wowhead.com/news/384142)
+		i(46894, { timeline = { ADDED_12_1_7 } }),	-- Jade Tiger (PET!)
+		i(173296, { timeline = { ADDED_12_1_7 } }),	-- Rikki (PET!)
 	}),
 	filter(BATTLE_PETS, bubbleDown({ u = REMOVED_FROM_GAME }, {	-- REMOVED --
 		pet(156, { timeline = { ADDED_9_0_5, REMOVED_9_1_5 } }),	-- Bananas (PET!)
@@ -516,6 +522,13 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		-- #if ANYCLASSIC
 		i(23705, { timeline = { ADDED_5_5_0 } }),	-- Tabard of Flame
 		-- #endif
+
+		------ World of Warcraft Celebration Bundle ------
+		-- Battle.net 30th Anniversary bundle of old Recruit-a-Friend rewards, available until January 5th
+		-- (https://www.wowhead.com/news/384142)
+		iensemble(173300, { timeline = { ADDED_12_1_7 } }),	-- Ensemble: Renowned Explorer's Attire
+		i(171333, { timeline = { ADDED_12_1_7 } }),	-- Renowned Explorer's Rucksack
+		i(171361, { timeline = { ADDED_12_1_7 } }),	-- Renowned Explorer's Tabard
 	}),
 	filter(COSMETIC, bubbleDown({ u = REMOVED_FROM_GAME }, {	-- REMOVED --
 		-- Black Tropical
@@ -843,6 +856,12 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		i(206167, { timeline = { ADDED_10_1_0 } }),	-- Wonderous Wavewhisker (MOUNT!)
 		i(268833, { timeline = { ADDED_12_1_0 } }),	-- Zothwing Darkseeker (MOUNT!)
 		i(268834, { timeline = { ADDED_12_1_0 } }),	-- Zothwing Deepseeker (MOUNT!)
+
+		------ World of Warcraft Celebration Bundle ------
+		-- Battle.net 30th Anniversary bundle of old Recruit-a-Friend rewards, available until January 5th
+		-- (https://www.wowhead.com/news/384142)
+		i(173297, { timeline = { ADDED_12_1_7 } }),	-- Explorer's Dunetrekker (MOUNT!)
+		i(173299, { timeline = { ADDED_12_1_7 } }),	-- Explorer's Jungle Hopper (MOUNT!)
 	}),
 	filter(MOUNTS, bubbleDown({ u = REMOVED_FROM_GAME }, {	-- REMOVED --
 		i(207964, {	-- Alabaster Stormtalon (MOUNT!)
