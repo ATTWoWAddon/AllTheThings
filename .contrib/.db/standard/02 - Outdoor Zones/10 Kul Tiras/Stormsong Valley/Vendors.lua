@@ -150,7 +150,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 						cost = { { "c", WAR_RESOURCES, 350 } },
 					}),
 					i(284654, {	-- Stormsong Kraken Sconce (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 200 } }
+						cost = { { "c", WAR_RESOURCES, 200 } },
 						timeline = { ADDED_12_1_7 },
 					}),
 					i(252398, {	-- Stormsong Water Pump (DECOR!)
