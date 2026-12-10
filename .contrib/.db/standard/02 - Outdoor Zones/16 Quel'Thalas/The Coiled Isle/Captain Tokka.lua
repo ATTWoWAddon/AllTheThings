@@ -33,30 +33,53 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 				}, {
 					q(94804),	-- A Collection of Rot
 					q(94800, {	-- Crushed Crabs
-						i(277992),	-- Crab Trap Pieces (QI!)
+						objective(1, {	-- 0/8 Crab Trap Pieces
+							provider = { "i", 277992 },	-- Crab Trap Pieces
+						}),
+						objective(2, {	-- 0/8 Undamaged Trap Needle
+							provider = { "i", 274579 },	-- Undamaged Trap Needle
+						}),
+						objective(3, {	-- 0/8 Untouched Crab Lure
+							provider = { "i", 277848 },	-- Untouched Crab Lure
+						}),
 						i(277847),	-- Unbroken Trap Hinge (QI!)
-						i(274579),	-- Undamaged Trap Needle (QI!)
-						i(277848),	-- Untouched Crab Lure (QI!)
 						--
 						i(277849),	-- Mushed Crab
 					}),
 					q(94796, {	-- Curing Curse Resistance
-						i(278094),	-- Whole Uncursed Liver (QI!)
+						objective(1, {	-- 0/6 Whole Uncursed Liver
+							provider = { "i", 278094 },	-- Whole Uncursed Liver
+							crs = {
+								265338,	-- Healthy Finnow
+								265339,	-- Uncursed Grouper
+							},
+						}),
 						--
 						i(278095),	-- Liver Pulp
 					}),
 					q(94802, {	-- Death from the Dead
-						o(661548, {	-- Shimmering Vase
-							i(277955),	-- Ethereal Bead Strand (QI!)
+						objective(1, {	-- 0/8 Ethereal Bead Strand
+							providers = {
+								{ "i", 277955 },	-- Ethereal Bead Strand
+								{ "o", 661548 },	-- Shimmering Vase
+							},
 						}),
 					}),
 					q(94803, {	-- Going for the Crown
-						i(277920),	-- Vibrant Crownfeather (QI!)
+						objective(1, {	-- 0/7 Vibrant Crownfeather
+							provider = { "i", 277920 },	-- Vibrant Crownfeather
+						}),
 					}),
 					q(94798),	-- Ssak'mozek's Desire
 					q(94805),	-- The New Hoard, Poached
 					q(94806, {	-- Wriggling and Wet
-						i(277935),	-- Pungent Leech Leg (QI!)
+						objective(1, {	-- 0/36 Pungent Leech Leg
+							provider = { "i", 277935 },	-- Pungent Leech Leg
+							crs = {
+								265336,	-- Sludgeback Leech
+								265337,	-- Sludgling
+							},
+						}),
 					}),
 				})),
 				n(QUESTS, sharedDataSelf({	-- Brinedrinker Gills
@@ -72,18 +95,42 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 					q(97535, {	-- A Bargain You Won't Refuse
 						qg = 269313,	-- Three-Eyed Fish
 						provider = { "i", 278391 },	-- Eerie Bauble
-						qi = 278193,	-- Aqiri Mandible (QI!)
+						groups = {
+							objective(1, {	-- 0/12 Aqiri Mandible
+								provider = { "i", 278193 },	-- Aqiri Mandible
+								crs = {
+									256868,	-- Blisterfang Bone-Melter
+									265262,	-- Hisstara <The Raiser>
+									265963,	-- Blisterfang Courser
+									265964,	-- Blisterfang Bone-Harvester
+									270103,	-- Blisterfang Boneguard
+									270255,	-- Blisterfang Bone-Melter
+									270258,	-- Blisterfang Bone-Harvester
+									270259,	-- Blisterfang Courser
+								},
+							}),
+						},
 					}),
 					q(97559, {	-- The Familiar Taste of Poison
 						sourceQuest = 97535,	-- A Bargain You Won't Refuse
 						qg = 269313,	-- Three-Eyed Fish
 						provider = { "i", 278391 },	-- Eerie Bauble
-						qis = {
-							279479,	-- Leviathan's Eye (QI!)
-							279475,	-- Mutagenitor's Feather (QI!)
-							279478,	-- Ori'kassi's Barbed Tail (QI!)
-							279477,	-- Ss'akrithos's Forked Tongue (QI!)
-							279476,	-- Vassti's Claw (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Mutagenitor's Feather
+								provider = { "i", 279475 },	-- Mutagenitor's Feather
+							}),
+							objective(2, {	-- 0/1 Vassti's Claw
+								provider = { "i", 279476 },	-- Vassti's Claw
+							}),
+							objective(3, {	-- 0/1 Ss'akrithos's Forked Tongue
+								provider = { "i", 279477 },	-- Ss'akrithos's Forked Tongue
+							}),
+							objective(4, {	-- 0/1 Ori'kassi's Barbed Tail
+								provider = { "i", 279478 },	-- Ori'kassi's Barbed Tail
+							}),
+							objective(5, {	-- 0/1 Leviathan's Eye
+								provider = { "i", 279479 },	-- Leviathan's Eye
+							}),
 						},
 					}),
 					q(97565, {	-- Tipping the Scaled
@@ -91,8 +138,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 						qg = 269313,	-- Three-Eyed Fish
 						provider = { "i", 278391 },	-- Eerie Bauble
 						maps = { MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
-						qi = 280446,	-- Unnerving Bait (QI!)
-						groups = { i(279483) },	-- Three-Eyed Fish (PET!)
+						qi = 280446,	-- Unnerving Bait (PQI!)
+						groups = {
+							objective(3, {	-- 0/1 Blightfang slain
+								provider = { "n", 269450 },	-- Blightfang
+								coord = { 46.2, 48.6, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+							}),
+							i(279483),	-- Three-Eyed Fish (PET!)
+						},
 					}),
 					q(97464, {	-- A Dash of Poison
 						qs = 278000	-- Sealed Vial of Mysterious Green Liquid (QS!)
