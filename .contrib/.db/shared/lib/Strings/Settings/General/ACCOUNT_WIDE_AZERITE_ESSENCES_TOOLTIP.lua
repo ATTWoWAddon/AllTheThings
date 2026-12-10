@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Tecnicamente, as Essências do Coração de Azeroth não podem ser coletadas e usadas em toda a conta, mas se você só se importa em coletá-las no seu personagem principal, talvez prefira acompanhá-las em toda a conta.",	-- TODO: verify it.
 		ru = "Азеритовые Сущности технически не могут быть собраны и использованы на всю учётную запись, но если Вам важно только собрать их на основном персонаже, то Вам предпочтительнее отслеживать их на всю учётную запись.",
 		cn = "艾泽里特精华在技术上不能在整个战网内收藏和使用，但如果你只关心收藏你的主角色那么你可能更喜欢在整个战网上追踪它们。",
-		tw = "艾澤拉斯精華在技術上不能在整個戰隊內收藏和使用，但如果你只關心收藏你的主要角色那麼你可能更喜歡在整個戰隊上追蹤它們。",
+		tw = "艾澤萊精華實際上無法由整個帳號共同收集與使用，但如果你只在意主要角色收集的精華，或許會偏好以帳號為單位追蹤。",
 	},
 })

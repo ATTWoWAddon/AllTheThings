@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ignorar Filtros de Itens BoE/Vinculados ao Bando",	-- TODO: verify it.
 		ru = "Игнорировать Фильтры БоЕ/БоА",
 		cn = "忽略装备绑定/战团绑定的筛选",
-		tw = "忽略裝備綁定/拾取綁定的篩選",
+		tw = "忽略裝備綁定／戰隊綁定物品篩選",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção para acompanhar se você desbloqueou uma Herança e seus respectivos Níveis de Aprimoramento.\n\nHeranças que têm uma Aparência associada são filtradas pelo filtro de Aparências. (desativar as aparências ainda mostrará a própria Herança)\n\nAlguns itens que aparecem com qualidade de herança também ajudam a aumentar reputações e podem ser filtrados pelo filtro de Reputações.",	-- TODO: verify it.
 		ru = "Включите для отслеживания разблокирования Наследства и его соответствующих Уровней Улучшения.\n\nНаследство, которое ассоциируется с Облком, фильтруется фильтром Обликов. (отключение обликов всё также отобразит Наследство)\n\nНекоторые предметы, имеющие качество Наследства, также помогают улучшать репутации и могут быть отфильтрованы фильтром Репутации.",
 		cn = "启用此选项可追踪你是否已解锁传家宝及其各自的升级级别。\n\n具有相关外观的传家宝将通过外观过滤进行过滤。（关闭外观仍将显示传家宝本身）\n\n一些出现史诗品质的商品也有助于提升声望，可以通过声望过滤进行过滤。",
-		tw = "啟用此選項可追蹤你是否已解鎖傳家寶及其各自的升級級別。\n\n具有相關外觀的傳家寶將通過外觀篩選進行篩選。（關閉外觀仍將顯示傳家寶本身）\n\n一些出現史詩品質的商品也有助於提升聲望，可以通過聲望篩選進行篩選。",
+		tw = "啟用此選項以追蹤你是否已解鎖傳家寶及其各級升級。\n\n具有對應外觀的傳家寶會由外觀篩選條件處理。（關閉外觀追蹤仍會顯示傳家寶本身。）\n\n某些顯示為傳家寶品質的物品也能提高聲望，可使用聲望篩選條件篩選。",
 	},
 })

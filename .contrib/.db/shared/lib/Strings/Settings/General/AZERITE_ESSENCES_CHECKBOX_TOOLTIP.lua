@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção para acompanhar as Essências do Coração de Azeroth.\n\nAcompanhadas por personagem por padrão.",	-- TODO: verify it.
 		ru = "Включите для отслеживания Азеритовых Сущностей.\n\nПо умолчанию отслеживается на каждом персонаже отдельно.",
 		cn = "启用此选项以追踪艾泽里特精华。\n\n默认情况下每个角色都会被追踪。",
-		tw = "啟用此選項以追蹤艾澤拉斯精華。\n\n預設情況下每個角色都會被追蹤。",
+		tw = "啟用此選項以追蹤艾澤萊精華。\n\n預設按角色追蹤。",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção para acompanhar também quantas cópias de cada espécie de mascote de batalha você possui, até o máximo permitido pelo jogo (normalmente 3).\n\nUma espécie continua contando uma única vez para o seu progresso assim que você possui uma cópia, então seus totais e seu modo não mudam. Com isto ativado, uma espécie da qual você possui menos cópias do que o permitido mostra a contagem (ex.: 2/3) e continua listada até você possuir o máximo.",	-- TODO: verify it.
 		ru = "Включите, чтобы также отслеживать, сколько экземпляров каждого вида боевых питомцев у Вас есть, вплоть до максимума, разрешённого игрой (обычно 3).\n\nВид по-прежнему засчитывается в прогресс один раз, как только у Вас есть один экземпляр, поэтому итоги и режим не меняются. При включении вид, экземпляров которого у Вас меньше разрешённого, показывает их количество (например, 2/3) и остаётся в списке, пока Вы не соберёте максимум.",	-- TODO: verify it.
 		cn = "启用此选项可额外追踪你拥有的每种战斗宠物的数量，直到游戏允许的上限（通常为3）。\n\n只要拥有一只，该物种仍只计入一次进度，因此你的总数和模式不会改变。启用后，拥有数量少于上限的物种会显示其数量（例如 2/3），并会一直列出，直到你拥有上限数量。",	-- TODO: verify it.
-		tw = "啟用此選項可額外追蹤你擁有的每種戰鬥寵物的數量，直到遊戲允許的上限（通常為3）。\n\n只要擁有一隻，該物種仍只計入一次進度，因此你的總數和模式不會改變。啟用後，擁有數量少於上限的物種會顯示其數量（例如 2/3），並會一直列出，直到你擁有上限數量。",	-- TODO: verify it.
+		tw = "啟用此選項可額外追蹤你擁有的每種戰鬥寵物的數量，直到遊戲允許的上限（通常為3）。\n\n只要擁有一隻，該物種仍只計入一次進度，因此你的總數和模式不會改變。啟用後，擁有數量少於上限的物種會顯示其數量（例如 2/3），並會一直列出，直到你擁有上限數量。",
 	},
 })

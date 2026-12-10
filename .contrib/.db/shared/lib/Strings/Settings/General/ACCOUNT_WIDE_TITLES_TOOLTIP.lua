@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "A maioria dos títulos é acompanhada em toda a conta, mas alguns títulos prestigiosos no WoW ficam presos ao personagem que os conquistou.\n\nAtive isto se você não se importa com isso e quer ver esses títulos marcados como Coletados nos seus alts.",	-- TODO: verify it.
 		ru = "Большинство званий отслеживается на всю учётную запись, но некоторые престижные звания в WoW закреплены за персонажем, получившим их.\n\nПереключите эту опцию, если они Вам не важны, и Вы хотите видеть эти звания Собранными на Ваших альтах.",
 		cn = "大多数头衔都是在账号通用内进行追踪，但是魔兽世界中一些著名的头衔被锁定在赢得他们的角色上。\n\n如果你不关心这个并希望看到那些标记为收藏的头衔是你的小号，请切换此选项。",
-		tw = "大多數頭銜都是在整個帳號內進行追蹤，但是魔獸世界中一些著名的頭銜被綁定在贏得他們的角色上。\n\n如果你不關心這個並希望看到那些標記為收藏的頭銜是你的分身，請切換此選項。",
+		tw = "大多數頭銜都以帳號為單位追蹤，但《魔獸世界》中部分殊榮頭銜僅限取得它們的角色使用。\n\n如果你不在意這項限制，並想讓分身也將這些頭銜標記為已收集，請切換此選項。",
 	},
 })

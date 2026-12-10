@@ -16,7 +16,7 @@ createLocalizationString({
 		ru = "Полеты на драконах",	-- TODO: verify it.
 		ko = "용조련",	-- TODO: verify it.
 		cn = "驭空术",
-		tw = "天空騎術",
+		tw = "飛龍騎術",
 		-- #endif
 	},
 })

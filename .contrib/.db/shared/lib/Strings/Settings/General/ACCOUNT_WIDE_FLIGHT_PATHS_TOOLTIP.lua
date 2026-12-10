@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "O acompanhamento de rotas de voo só é realmente útil por personagem, mas você quer mesmo coletar todas em todos os seus 50 personagens?",	-- TODO: verify it.
 		ru = "Отслеживание Путей Полётов отдельное на каждого персонажа, но Вы действительно хотите собирать их на всех Ваших 50 персонажах?",
 		cn = "飞行路径追踪对每个角色都非常有用，但是你真的想要在所有50个角色上收藏它们吗？",
-		tw = "飛行路線追蹤對每個角色都非常有用，但是你真的想要在所有50個角色上收藏它們嗎？",
+		tw = "飛行路線其實只有按角色追蹤才有用，但你真的想用全部 50 個角色各自收集一遍嗎？",
 	},
 })

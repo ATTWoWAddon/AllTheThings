@@ -10,6 +10,6 @@ createLocalizationString({
 		fr = [[~"Ce contenu est toujours affiché s’il est disponible pour votre personnage actuel ou si vous vous trouvez dans la section |c" .. _.DefaultColors.Account .. "Mode Compte|r."]],
 		ru = [[~"Эти Штучки всегда показываются, если они доступны текущему персонажу или в |c" .. _.DefaultColors.Account .. "Режиме Аккаунта|r."]],
 		cn = [[~"如果当前角色可以使用此内容，或者位于 |c" .. _.DefaultColors.Account .. "账号模式|r。"]],
-		tw = [[~"如果當前角色可以使用此內容，或者位於 |c" .. _.DefaultColors.Account .. "帳號模式|r。"]],
+		tw = [[~"當目前角色可以取得此內容，或你處於 |c" .. _.DefaultColors.Account .. "帳號模式|r 時，此內容一律顯示。"]],
 	},
 })

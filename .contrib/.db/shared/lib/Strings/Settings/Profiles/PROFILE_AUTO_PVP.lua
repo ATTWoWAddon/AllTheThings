@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "JxJ",	-- TODO: verify it.
 		ru = "PvP",	-- TODO: verify it.
 		-- TODO: cn = "",
-		-- TODO: tw = "",
+		tw = "PvP",
 	},
 })

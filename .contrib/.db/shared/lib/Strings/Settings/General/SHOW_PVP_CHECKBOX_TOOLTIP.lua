@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta configuração se quiser mostrar conteúdo que 'pode' exigir interações Jogador vs. Jogador no jogo.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите отслеживать весь контент, который 'может' требовать ПвП.",
 		cn = "如果你想隐藏任何'可能'需要在游戏中进行 PvP 互动的内容，请启用此设置。",
-		tw = "如果你想隱藏任何'可能'需要在遊戲中進行 PvP 互動的內容，請啟用此設定。",
+		tw = "啟用此設定可顯示遊戲中「可能」需要玩家對戰互動的內容。",
 	},
 })

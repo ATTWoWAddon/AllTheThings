@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta configuração se quiser mostrar itens Vinculados ao Equipar/à Conta.\n\nDesativar esta configuração é útil quando você está tentando concluir uma Masmorra Clássica com um personagem e não quer farmar especificamente itens que podem ser farmados em alts ou na Casa de Leilões.\n\nOu seja: não enlouqueça farmando o Pêndulo da Perdição.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите отслеживать Персональные при Надевании/Привязанные к аккаунту предметы.\n\nПолезно выключить, когда Вы пытаетесь закончить Классические Подземелья для персонажа и не хотите специально фармить предметы, которые могут быть получены на альтах или Аукционе.\n\nТо есть: Не лишитесь рассудка во время гринда Маятника Рока.",
 		cn = "启用此选项以显示装备绑定/战团绑定物品。\n\n如果你在为某个角色刷一些经典地下城，而且不想在那些之后能用其他小号刷，或者在拍卖行获取的物品，禁用此选项会很有用。\n\n即：别在刷厄运钟摆时磨失了智。",
-		tw = "如果要隱藏裝備綁定/拾取綁定物品，請啟用此設定。\n\n當你嘗試為角色完成經典舊世並且不想專門用於可以在分身或拍賣行上放置的物品時，停用此設定非常有用。\n\n即：不要因為毀滅之錘而擾亂你的思緒。",
+		tw = "啟用此設定可顯示裝備後綁定／帳號綁定的物品。\n\n如果你想為角色完成經典地城，又不想特地刷取可以用分身取得或從拍賣場購買的物品，停用此設定會很有用。\n\n例如：別為了刷厄運之錘而抓狂。",
 	},
 })

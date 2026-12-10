@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção para acompanhar rotas de voo e estações de balsa.\n\nPara coletá-las, abra o diálogo com o mestre de voo / de balsa em cada continente.\n\nOBSERVAÇÃO: Devido à tecnologia de fases, talvez você precise trocar de fase para as outras versões de uma zona para receber o crédito desses pontos de interesse.",	-- TODO: verify it.
 		ru = "Включите для отслеживания путей полётов и паромных станций.\n\nЧтобы *собрать* их, начните разговор с распорядителем полётов/паромной станции на каждом континенте.\n\nПримечание: Из-за технологии фазирования, Вам может потребоваться перейти в другую версию локации, чтобы засчитать эти достопримечательности.",
 		cn = "启用此选项以追踪飞行路径和飞艇。\n\n要收藏这些信息，请与每个大陆的飞行点/飞艇船长对话。\n\n注意：由于分阶段技术，你可能必须分阶段到区域的其他敌方，以获得这些兴趣点的开启。",
-		tw = "啟用此選項以追蹤飛行路線和飛艇。\n\n要收藏這些資訊，請與每個大陸的飛行點/飛艇船長對話。\n\n注意：由於分階段技術，你可能必須分階段到區域的其他敵方，以獲得這些興趣點的開啟。",
+		tw = "啟用此選項以追蹤飛行路線和渡船站。\n\n要收集這些項目，請在各大陸與飛行管理員或渡船管理員對話。\n\n注意：由於區域分階段機制，你可能需要切換到該區域的其他版本，才能取得這些地點的完成紀錄。",
 	},
 })

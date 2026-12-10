@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Literalmente ... TODAS AS COISAS DO JOGO. PONTO. FINAL. SIM, TUDO MESMO. Até coisas Não Colecionáveis como bolsas, consumíveis, reagentes etc. aparecerão nas listas. (Até você mesmo! Sério. Olhe.)\n\nIsto serve apenas para Depuração. Não foi feito para acompanhar o progresso.\n\nEste modo ignora todos os filtros, incluindo os Inobteníveis.",	-- TODO: verify it.
 		ru = "Буквально ... ВСЕ ШТУКИ В ИГРЕ. ОКОНЧАТЕЛЬНО. ТОЧКА. АГА, ВСЕ ОНИ. Даже Несобираемые штуки, как сумки, расходуемые, реагенты и прочие, появятся в списках. (Даже Вы сами! Нет, серьёзно. Смотрите.)\n\nДанный режим только для отладки. Не предназначен для отслеживания выполнения.\n\nЭтот режим игнорирует все фильтры, включая Несобираемые.",
 		cn = "就字面意思…游戏中的所有事情。时间。点滴。是的，所有的一切。即使是不可收藏的事物，如袋子、消耗品、试剂等也会出现在列表中。（甚至你自己！不，是真的。看。）\n\n这仅用于调试目的。不用于完成追踪。\n\n此模式绕过所有过滤，包括不可获得的。",
-		tw = "就字面意思…遊戲中的所有事情。時間。點滴。是的，所有的一切。即使是不可收藏的事物，如袋子、消耗品、試劑等也會出現在列表中。（甚至你自己！不，是真的。看。）\n\n這僅用於偵錯目的。不用於完成追蹤。\n\n此模式將忽略所有篩選，包括無法獲得的。",
+		tw = "顧名思義……遊戲中的所有東西，就是全部！連背包、消耗品、材料等無法收集的內容都會出現在清單中。（甚至包括你自己！真的，看看吧。）\n\n此模式僅供除錯，不適合用來追蹤完成進度。\n\n此模式會忽略所有篩選條件，包括無法取得的內容。",
 	},
 })

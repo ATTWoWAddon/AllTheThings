@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção para mostrar o saque de todas as fontes. Isso pode incluir itens como Anéis, Berloques, Colares e afins. Se algo é colecionável ou não é irrelevante neste modo. Não é recomendado o tempo todo, mas se você quiser ver os itens que podem vir de uma fonte como no AtlasLoot, pode ativar isto para ver essa informação.\n\nVocê pode alterar que tipo de saque é exibido para você na aba Filtros.\n\nPadrão: Padrões da Classe, Desativado.",	-- TODO: verify it.
 		ru = "Включите данную настройку, если Вы хотите отслеживать весь лут.\n\nВы можете отрегулировать отображаемый лут на вкладке Фильтры.",
 		cn = "启用此选项可以显示来自所有来源的战利品。\n\n您可以根据“过滤器”标签更改显示的战利品类型。",
-		tw = "啟用此選項可以顯示來自所有來源的戰利品。\n\n您可以依據“篩選器”標籤更改顯示的戰利品類型。",
+		tw = "啟用此選項以顯示所有來源的戰利品，包括戒指、飾品、項鍊等。此模式不考慮項目是否可收藏。不建議一直使用；如果你想像 AtlasLoot 一樣查看某個來源可能掉落的物品，可以啟用此模式。\n\n你可以在「篩選條件」分頁中變更顯示的戰利品類型。\n\n預設：職業預設值，停用。",
 	},
 })

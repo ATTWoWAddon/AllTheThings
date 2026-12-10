@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta configuração se quiser ver o conteúdo disponível independentemente do nível do jogador.\n\nOBSERVAÇÃO: Desativar isto é especialmente útil em Contas Iniciais.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите видеть контент, который может быть недоступен Вам по уровню.\n\nПримечание: Особенно полезно выключать на пробных учётных записях.",
 		cn = "启用此选项会忽略玩家等级限制显示内容。\n\n\n\n注意：对于新账号，禁用此项特别有用。",
-		tw = "如果只想查看當前級別角色可用的事物，請啟用此設定。\n\n注意：這對新戰隊特別有用。",
+		tw = "啟用此設定可顯示內容，無論角色等級是否符合要求。\n\n注意：停用此設定對新手試玩帳號特別有用。",
 	},
 })
