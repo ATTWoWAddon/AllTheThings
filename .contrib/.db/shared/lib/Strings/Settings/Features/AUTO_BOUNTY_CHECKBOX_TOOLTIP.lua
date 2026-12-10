@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "수집 현상금이 걸린 아이템을 보려면 이 옵션을 활성화하세요. 이 목록에 있는 아이템을 손에 넣으면 꽤 많은 골드를 벌 수도 있습니다.\n\n단축 명령어: /attbounty",	-- TODO: verify it.
 		pt = "Ative esta opção se quiser ver os itens que têm uma recompensa de coleção em aberto. Se você conseguir pegar um dos itens desta lista, pode ganhar um bom dinheiro em ouro.\n\nComando de Atalho: /attbounty",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите, чтобы ATT автоматически открывал список предметов, которые считаются крайне важными для нахождения. Если у Вас получится стащить один из перечисленных здесь предметов, Вы можете сделать получить хорошую сумку золотых.\n\nБыстрая Команда: /attbounty",
-		cn = "如果想查看具有杰出收藏奖励的物品，请启用此选项。如果设法抓住显示在此列表中的物品之一，可以赚到一笔不错的金币。\n\n快捷命令：/attbounty",
+		cn = "启用此选项以查看仍有收藏悬赏的物品。如果你设法取得列表上的物品，就可能赚到一笔可观的金币。\n\n快捷命令：/attbounty",
 		tw = "如果想查看具有傑出收藏獎勵的物品，請啟用此選項。如果設法抓住顯示在此列表中的物品之一，可以賺到一筆不錯的金幣。\n\n快捷命令：/attbounty",
 	},
 })
