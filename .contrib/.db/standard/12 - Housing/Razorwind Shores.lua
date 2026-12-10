@@ -322,6 +322,9 @@ root(ROOTS.Housing, m(RAZORWIND_SHORES, {
 			n(255297, {	-- Shon'ja <Decor Vendor>
 				coord = { 54.1, 59.0, RAZORWIND_SHORES },
 			}),
+			n(255949, {	-- Zin'nin <Mixologist & Theater Decor Specialist>
+				coord = { 41.2, 79.0, RAZORWIND_SHORES },
+			}),
 			n(255520, {	-- Xiz'ro <Lumberjack>
 				coord = { 54.2, 58.0, RAZORWIND_SHORES },
 			}),

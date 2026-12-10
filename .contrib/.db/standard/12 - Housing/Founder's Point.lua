@@ -324,6 +324,9 @@ root(ROOTS.Housing, m(FOUNDERS_POINT, {
 				coord = { 53.8, 41.7, FOUNDERS_POINT },
 				timeline = { ADDED_12_1_0 },
 			}),
+			n(255943, {	-- Torm Swindel <Clothing Vendor & Theater Decor Specialist>
+				coord = { 56.2, 41.0, FOUNDERS_POINT },
+			}),
 			n(255221, {	-- Trevor Grenner <Decor Vendor>
 				coord = { 53.5, 40.9, FOUNDERS_POINT },
 			}),
