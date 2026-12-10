@@ -47,7 +47,7 @@ local DUSKWOOD_ACTIVE = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		ru = "Сумеречный лес - активен",
-		cn = "激活",
+		cn = [[~DUNGEON_FLOOR_NIGHTMARERAID8.." "..]] .. WOWAPI_GetSpellName(133137),
 		tw = [[~DUNGEON_FLOOR_NIGHTMARERAID8.." "..]] .. WOWAPI_GetSpellName(133137),	-- TODO: verify it.
 	},
 	description = {
@@ -78,7 +78,7 @@ local FERALAS_ACTIVE = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		ru = "Фералас - активен",
-		cn = "激活",
+		cn = [[~DUNGEON_FLOOR_NIGHTMARERAID9.." "..]] .. WOWAPI_GetSpellName(133137),
 		tw = [[~DUNGEON_FLOOR_NIGHTMARERAID9.." "..]] .. WOWAPI_GetSpellName(133137),	-- TODO: verify it.
 	},
 	description = {
@@ -109,7 +109,7 @@ local THE_HINTERLANDS_ACTIVE = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		ru = "Внутренние земли - активен",
-		cn = "激活",
+		cn = [[~DUNGEON_FLOOR_NIGHTMARERAID7.." "..]] .. WOWAPI_GetSpellName(133137),
 		tw = [[~DUNGEON_FLOOR_NIGHTMARERAID7.." "..]] .. WOWAPI_GetSpellName(133137),	-- TODO: verify it.
 	},
 	description = {
@@ -140,7 +140,7 @@ local DUSKWOOD_ACTIVATED = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		ru = "Сумеречный лес - активирован",
-		cn = "已激活",
+		cn = [[~DUNGEON_FLOOR_NIGHTMARERAID8.." "..]] .. WOWAPI_GetSpellName(78741),
 		tw = [[~DUNGEON_FLOOR_NIGHTMARERAID8.." "..]] .. WOWAPI_GetSpellName(78741),	-- TODO: verify it.
 	},
 	description = {
@@ -171,7 +171,7 @@ local FERALAS_ACTIVATED = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		ru = "Фералас - активирован",
-		cn = "已激活",
+		cn = [[~DUNGEON_FLOOR_NIGHTMARERAID9.." "..]] .. WOWAPI_GetSpellName(78741),
 		tw = [[~DUNGEON_FLOOR_NIGHTMARERAID9.." "..]] .. WOWAPI_GetSpellName(78741),	-- TODO: verify it.
 	},
 	description = {
@@ -202,7 +202,7 @@ local THE_HINTERLANDS_ACTIVATED = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		ru = "Внутренние земли - активирован",
-		cn = "已激活",
+		cn = [[~DUNGEON_FLOOR_NIGHTMARERAID7.." "..]] .. WOWAPI_GetSpellName(78741),
 		tw = [[~DUNGEON_FLOOR_NIGHTMARERAID7.." "..]] .. WOWAPI_GetSpellName(78741),	-- TODO: verify it.
 	},
 	description = {

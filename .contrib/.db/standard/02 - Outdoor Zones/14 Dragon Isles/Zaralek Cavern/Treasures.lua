@@ -127,6 +127,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						readable = "Fifth Rock Mouse",
 						text = {
 							en = "Fifth Rock Mouse",
+							cn = "第五只岩石鼠",
 						},
 					}), {
 						provider = { "n", 204289 },
