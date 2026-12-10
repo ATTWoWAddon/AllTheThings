@@ -684,9 +684,25 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 			q(2933, {	-- Venom Bottles
 				providers = {
 					{ "o", 142702 },	-- Venom Bottle
-					{ "i", 9321 },	-- Venom Bottle
+					{ "o", 142703 },	-- Venom Bottle
+					{ "o", 142704 },	-- Venom Bottle
+					{ "o", 142705 },	-- Venom Bottle
+					{ "o", 142706 },	-- Venom Bottle
+					{ "o", 142707 },	-- Venom Bottle
+					{ "o", 142708 },	-- Venom Bottle
+					{ "o", 142709 },	-- Venom Bottle
+					{ "o", 142710 },	-- Venom Bottle
+					{ "o", 142711 },	-- Venom Bottle
+					{ "o", 142712 },	-- Venom Bottle
+					{ "o", 142713 },	-- Venom Bottle
+					{ "o", 142714 },	-- Venom Bottle
+					{ "i",   9321 },	-- Venom Bottle
 				},
-				coord = { 23.6, 58.7, MAP.THE_HINTERLANDS },
+				coords = {
+					{ 22.9, 57.8, MAP.THE_HINTERLANDS },
+					{ 23.6, 58.7, MAP.THE_HINTERLANDS },
+					{ 31.6, 57.8, MAP.THE_HINTERLANDS },
+				},
 				maps = { MAP.HILLSBRAD_FOOTHILLS },
 				races = HORDE_ONLY,
 				lvl = 40,
