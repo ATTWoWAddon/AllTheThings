@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Varredura completa iniciada: obter os dados do servidor pode levar um minuto. Mantenha a Casa de Leilões aberta até terminar!",	-- TODO: verify it.
 		ru = "Полное сканирование начато: получение данных с сервера может занять минуту. Не закрывайте аукцион до завершения!",	-- TODO: verify it.
 		cn = "完整扫描已开始：从服务器获取扫描数据可能需要一分钟。完成前请保持拍卖行打开！",	-- TODO: verify it.
-		tw = "完整掃描已開始：從伺服器取得掃描資料可能需要一分鐘。完成前請保持拍賣場開啟！",	-- TODO: verify it.
+		tw = "完整掃描已開始：從伺服器取得掃描資料可能需要一分鐘。完成前請保持拍賣場開啟！",
 	},
 })

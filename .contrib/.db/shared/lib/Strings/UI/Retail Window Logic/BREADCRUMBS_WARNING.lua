@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Há missões introdutórias que podem não ser obtidas depois de concluir isto:",	-- TODO: verify it.
 		ru = "Есть задания-\"хлебные крохи\", которые могут быть недоступны после выполнения:",
 		cn = "完成此任务后，部分线索任务将无法再接取：",
-		tw = "完成此任務後可能無法獲得無關緊要的任務：",
+		tw = "完成此任務後，以下引導任務可能無法再接取：",
 	},
 })

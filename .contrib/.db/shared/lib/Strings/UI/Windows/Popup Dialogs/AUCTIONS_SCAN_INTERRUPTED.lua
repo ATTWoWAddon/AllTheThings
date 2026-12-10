@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "A Casa de Leilões foi fechada antes de os dados chegarem, então a varredura pode não terminar. Uma nova varredura completa só é permitida 15 minutos depois.",	-- TODO: verify it.
 		ru = "Аукцион был закрыт до получения данных, поэтому сканирование может не завершиться. Новое полное сканирование возможно только через 15 минут.",	-- TODO: verify it.
 		cn = "拍卖行在扫描数据到达前被关闭，扫描可能无法完成。15分钟后才能再次进行完整扫描。",	-- TODO: verify it.
-		tw = "拍賣場在掃描資料到達前被關閉，掃描可能無法完成。15分鐘後才能再次進行完整掃描。",	-- TODO: verify it.
+		tw = "拍賣場在掃描資料到達前被關閉，掃描可能無法完成。15分鐘後才能再次進行完整掃描。",
 	},
 })

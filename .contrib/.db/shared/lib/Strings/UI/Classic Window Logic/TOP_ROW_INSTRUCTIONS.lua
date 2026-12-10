@@ -10,6 +10,6 @@ createLocalizationString({
 		fr = [[~"Clic gauche et faites glisser pour déplacer la fenêtre\nClic droit pour ouvrir le menu des options\n" .. SHIFT_KEY_TEXT .. " + clic pour rafraîchir les collections\n" .. CTRL_KEY_TEXT .. " + clic pour afficher / masquer toutes les listes\n" .. SHIFT_KEY_TEXT .. " + clic droit pour trier les listes de A à Z"]],
 		ru = [[~"Зажатая Левая кнопка - Перемещение\nПравый клик - Меню Настроек\n" .. SHIFT_KEY_TEXT .. " клик - Обновить Коллекцию\n" .. CTRL_KEY_TEXT .. " клик - Свернуть/Развернуть Рекурсивно\n" .. SHIFT_KEY_TEXT .. " правый клик - Отсортировать список"]],
 		cn = [[~"按住并拖拽左键移动\n右键打开设置\n" .. SHIFT_KEY_TEXT .. "左键刷新收藏\n" .. CTRL_KEY_TEXT .. "左键展开/折叠列表\n" .. SHIFT_KEY_TEXT .. "右键单击排序组/弹出列表"]],
-		tw = [[~"按住左鍵並拖拽移動\n右鍵打開設定\n" .. SHIFT_KEY_TEXT .. "左鍵刷新收藏\n" .. CTRL_KEY_TEXT .. "左鍵展開/折疊列表\n" .. SHIFT_KEY_TEXT .. "點擊右鍵排序組/彈出列表"]],
+		tw = [[~"按住左鍵並拖拽移動\n右鍵打開設定\n" .. SHIFT_KEY_TEXT .. "左鍵刷新收藏\n" .. CTRL_KEY_TEXT .. "左鍵遞迴展開/折疊\n" .. SHIFT_KEY_TEXT .. "點擊右鍵排序組/彈出列表"]],
 	},
 })

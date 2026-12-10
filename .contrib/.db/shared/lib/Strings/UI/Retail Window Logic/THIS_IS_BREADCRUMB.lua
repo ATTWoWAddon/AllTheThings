@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Esta é uma missão introdutória.",	-- TODO: verify it.
 		ru = "Это задание-\"хлебная кроха\".",
 		cn = "这是个线索任务。",
-		tw = "這是個無關緊要的任務。",
+		tw = "這是一個引導任務。",
 	},
 })

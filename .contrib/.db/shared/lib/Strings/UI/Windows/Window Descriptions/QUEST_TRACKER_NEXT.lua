@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Next in Chain",
+		tw = "任務鏈中的後續任務",
 	},
 })

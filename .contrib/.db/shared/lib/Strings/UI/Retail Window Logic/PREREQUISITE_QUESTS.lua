@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Há missões pré-requisito que devem ser aceitas ou concluídas antes que isto possa ser obtido:",	-- TODO: verify it.
 		ru = "Есть предшествующие задания, которые должны быть выполнены перед получением:",
 		cn = "必须先完成一些前置任务才有可能获得：",
-		tw = "必須先完成一些前置任務才有可能獲得：",
+		tw = "取得此項目之前，必須先接取或完成以下前置任務：",
 	},
 })

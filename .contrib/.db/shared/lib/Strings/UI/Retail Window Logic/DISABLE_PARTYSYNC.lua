@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Provavelmente isto não pode ser concluído por este personagem, nem mesmo usando a Sincronização de Grupo. Se você conseguir, conte para nós no Discord!",	-- TODO: verify it.
 		ru = "Скорее всего это Задание невозможно выполнить на данном персонаже даже с Синхронизацией группы. Если Вам всё же удастся, пожалуйста, сообщите нам в Discord!",
 		cn = "即使使用小队同步，这个角色也可能无法完成。如果您以其他方式管理，请在 Discord 上告诉我们！",
-		tw = "即使使用隊伍同步，這個角色也可能無法完成。如果您以其他方式管理，請在 Discord 上告訴我們！",
+		tw = "即使使用隊伍同步，這個角色很可能仍無法完成此內容。如果你成功完成，請到 Discord 告訴我們！",
 	},
 })

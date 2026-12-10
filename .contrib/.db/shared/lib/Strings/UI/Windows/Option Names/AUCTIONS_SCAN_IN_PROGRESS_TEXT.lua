@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Obtendo dados da varredura... %ds",	-- TODO: verify it.
 		ru = "Получение данных сканирования... %d с",	-- TODO: verify it.
 		cn = "正在获取扫描数据……%d秒",	-- TODO: verify it.
-		tw = "正在取得掃描資料……%d秒",	-- TODO: verify it.
+		tw = "正在取得掃描資料……%d秒",
 	},
 })

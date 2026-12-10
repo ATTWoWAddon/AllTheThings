@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Executar este comando pode destruir suas configurações atuais do TSM, reatribuindo itens para ",	-- TODO: verify it.
 		ru = "Использование данной команды может сломать Ваши существующие настройки TSM при перераспределении предметов к ",
 		cn = "运行此命令可能会通过将物品重新分配到 ",
-		tw = "執行此命令可能會通過將物品重新分配到 ",
+		tw = "執行此指令可能破壞現有的 TSM 設定，因為它會將物品重新分配至 ",
 	},
 })

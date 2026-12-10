@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "All Instances",
+		tw = "所有副本",
 	},
 })

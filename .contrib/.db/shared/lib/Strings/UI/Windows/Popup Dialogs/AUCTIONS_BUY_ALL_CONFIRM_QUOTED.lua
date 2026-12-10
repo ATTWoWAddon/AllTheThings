@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Preço confirmado pelo servidor.\nComprar %s\npor %s?\n(%d de %d)",	-- TODO: verify it.
 		ru = "Цена подтверждена сервером.\nКупить %s\nза %s?\n(%d из %d)",	-- TODO: verify it.
 		cn = "服务器已确认价格。\n购买 %s\n价格为 %s？\n（%d/%d）",	-- TODO: verify it.
-		tw = "伺服器已確認價格。\n要購買 %s 嗎？\n價格：%s\n（第 %d 件，共 %d 件）",	-- TODO: verify it.
+		tw = "伺服器已確認價格。\n要購買 %s 嗎？\n價格：%s\n（第 %d 件，共 %d 件）",
 	},
 })

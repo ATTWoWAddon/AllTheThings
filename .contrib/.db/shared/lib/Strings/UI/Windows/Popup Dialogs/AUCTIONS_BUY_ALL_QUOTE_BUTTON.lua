@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Obter preço",	-- TODO: verify it.
 		ru = "Узнать цену",	-- TODO: verify it.
 		cn = "获取价格",	-- TODO: verify it.
-		tw = "取得價格",	-- TODO: verify it.
+		tw = "取得價格",
 	},
 })

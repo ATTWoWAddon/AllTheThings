@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "The quests which require this quest to be completed.",
+		tw = "需要先完成此任務的任務。",
 	},
 })

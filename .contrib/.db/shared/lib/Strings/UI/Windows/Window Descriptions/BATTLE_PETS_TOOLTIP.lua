@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Esta lista mostra todos os mascotes de batalha que você pode colecionar, listados por tipo.",	-- TODO: verify it.
 		ru = "В этом списке показаны все боевые питомцы, которых Вы можете собрать, по типам.",	-- TODO: verify it.
 		cn = "此列表显示所有可收集的战斗宠物，并按类型列出。",	-- TODO: verify it.
-		tw = "此清單顯示所有可收集的戰寵，並按類型列出。",	-- TODO: verify it.
+		tw = "此清單顯示所有可收集的戰寵，並按類型列出。",
 	},
 })

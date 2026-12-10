@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "O servidor está enviando a varredura completa. Mantenha a Casa de Leilões aberta até terminar: fechá-la cancela a varredura, e uma nova varredura completa só é permitida 15 minutos depois.",	-- TODO: verify it.
 		ru = "Сервер отправляет полное сканирование. Не закрывайте аукцион, пока оно не завершится: закрытие отменяет сканирование, а новое полное сканирование возможно только через 15 минут.",	-- TODO: verify it.
 		cn = "服务器正在发送完整扫描。请在完成前保持拍卖行打开：关闭会取消扫描，且15分钟后才能再次进行完整扫描。",	-- TODO: verify it.
-		tw = "伺服器正在傳送完整掃描。請在完成前保持拍賣場開啟：關閉會取消掃描，且15分鐘後才能再次進行完整掃描。",	-- TODO: verify it.
+		tw = "伺服器正在傳送完整掃描。請在完成前保持拍賣場開啟：關閉會取消掃描，且15分鐘後才能再次進行完整掃描。",
 	},
 })
