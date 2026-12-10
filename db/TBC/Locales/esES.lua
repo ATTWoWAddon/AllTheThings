@@ -2168,6 +2168,7 @@ localize(ObjectNames, {
 	[179832] = "Almohada ornamentada de Pilaprieta",
 	[179879] = "Orbe de orden",
 	[179880] = "Enseña de Drakkisath",
+	[179908] = "Herramientas perdidas de Esco",
 	[179910] = "Cesta de merienda de Lard",
 	[179913] = "¡A las armas!",
 	[179914] = "Montón de huesos",

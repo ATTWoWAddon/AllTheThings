@@ -1638,6 +1638,7 @@ localize(ObjectNames, {
 	[179565] = "Reliquiario Polveroso",
 	[179697] = "Cassa del Tesoro dell'Arena",
 	[179880] = "Marchio di Drakkisath",
+	[179908] = "Utensili Dispersi di Selvarotta",
 	[179910] = "Cestino da Picnic di Lard",
 	[179914] = "Pila d'Ossa",
 	[179915] = "Pila di Teschi",

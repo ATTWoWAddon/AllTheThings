@@ -2070,6 +2070,7 @@ localize(ObjectNames, {
 	[179827] = "Gesucht/Vermisst/Verloren & Gefunden",
 	[179879] = "Befehlskugel",
 	[179880] = "Drakkisaths Brandzeichen",
+	[179908] = "Aschenbaums verlorene Werkzeuge",
 	[179910] = "Lards Picknickkorb",
 	[179913] = "Zu den Waffen!",
 	[179914] = "Knochenhaufen",

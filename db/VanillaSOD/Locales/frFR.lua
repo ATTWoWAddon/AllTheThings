@@ -2076,6 +2076,7 @@ localize(ObjectNames, {
 	[179827] = "Avis de recherche / Disparu / Trouvé & Perdu",
 	[179879] = "Orbe de commandement",
 	[179880] = "Marque de Drakkisath",
+	[179908] = "Outils perdus de Boiscorie",
 	[179910] = "Panier à pique-nique de Lard",
 	[179913] = "Aux armes !",
 	[179914] = "Pile d'ossements",

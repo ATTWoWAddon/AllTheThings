@@ -1661,6 +1661,7 @@ localize(ObjectNames, {
 	[179703] = "Cassa del Signore del Fuoco",
 	[179879] = "Globo del Comando",
 	[179880] = "Marchio di Drakkisath",
+	[179908] = "Utensili Dispersi di Selvarotta",
 	[179910] = "Cestino da Picnic di Lard",
 	[179914] = "Pila d'Ossa",
 	[179915] = "Pila di Teschi",

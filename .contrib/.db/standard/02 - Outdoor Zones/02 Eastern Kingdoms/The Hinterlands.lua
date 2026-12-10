@@ -1817,7 +1817,10 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				lvl = 44,
 				groups = {
 					objective(1, {	-- 0/1 Slagtree's Lost Tools
-						provider = { "i", 19033 },	-- Slagtree's Lost Tools
+						providers = {
+							{ "i", 19033 },	-- Slagtree's Lost Tools
+							{ "o", 179908 },	-- Slagtree's Lost Tools
+						},
 						coords = {
 							{ 53.3, 38.8, THE_HINTERLANDS },
 							{ 57.5, 42.6, THE_HINTERLANDS },

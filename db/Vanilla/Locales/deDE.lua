@@ -2042,6 +2042,7 @@ localize(ObjectNames, {
 	[179832] = "Verziertes Kissen von Kissenquetscher",
 	[179879] = "Befehlskugel",
 	[179880] = "Drakkisaths Brandzeichen",
+	[179908] = "Aschenbaums verlorene Werkzeuge",
 	[179910] = "Lards Picknickkorb",
 	[179913] = "Zu den Waffen!",
 	[179914] = "Knochenhaufen",

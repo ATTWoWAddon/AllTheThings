@@ -1990,6 +1990,7 @@ localize(ObjectNames, {
 	[179827] = "Procurados/Desaparecidos/Achados e Perdidos",
 	[179879] = "Orbe de Comando",
 	[179880] = "Marca de Drakkisath",
+	[179908] = "Ferramentas Perdidas de Escoriárvore",
 	[179910] = "Cesta de Piquenique do Banha",
 	[179913] = "Chamado às armas!",
 	[179914] = "Pilha de Ossos",
