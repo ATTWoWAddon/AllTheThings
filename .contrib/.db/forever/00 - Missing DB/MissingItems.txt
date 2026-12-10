@@ -6905,7 +6905,6 @@ i(276909),	-- Corrupted Cat Figurine
 i(277136),	-- Brooch of the Wardens
 i(277153),	-- Intricate Filigree
 i(277154),	-- Corrupted Gemstone
-i(277172),	-- Corrupted Chillhowl Shard \\ Yeti Shard
 i(277190),	-- Fang of Githyiss
 i(277212),	-- Soulwoven Epaulets
 i(277217),	-- Patchy Pants

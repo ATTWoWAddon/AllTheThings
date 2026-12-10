@@ -45,6 +45,15 @@ instanceroot(78790, {	-- Barrow Deeps
 			i(278931),	-- Breastplate of the Drowned Moon
 			i(277178),	-- Corrupted Sorrowful Shard
 		}),
+		n(259867, {	-- Chillhowl
+			i(277172),	-- Corrupted Chillhowl Shard
+			i(278666),	-- Crystalstring Hornbow
+			i(278657),	-- Deepwell Armguards
+			i(18204),	-- Eskhandar's Pelt
+			i(278611),	-- Legguards of Bitter Cold
+			i(278656),	-- Snowrunners
+			i(278616),	-- Winterhide Cinch
+		}),
 		--[[
 		e(, {	--
 			creatureID = ,	--
