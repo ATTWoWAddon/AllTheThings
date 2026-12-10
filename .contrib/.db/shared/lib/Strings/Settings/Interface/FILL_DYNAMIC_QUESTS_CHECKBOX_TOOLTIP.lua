@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "자동으로 채워지는 퀘스트 아래에서, 수집 가능한 항목 구매에 쓰이는 아이템/화폐를 해당 구매 품목으로 채우려면 이 옵션을 활성화하세요.\n\n예를 들어 [전역 퀘스트] 창이 비용 표시에서 주 목록이 아니라 미니 목록처럼 동작하게 됩니다.\n대부분의 경우 창에 보이는 내용이 크게 늘어납니다.",	-- TODO: verify it.
 		pt = "Ative esta opção se quiser permitir que Itens/Moedas usados para comprar Coisas colecionáveis sejam preenchidos com essas compras quando estiverem sob Missões preenchidas automaticamente.\n\nPor exemplo, isso fará a janela [Missões Mundiais] se comportar como a minilista em vez da Lista Principal quanto à exibição de Custo.\nNote que, na maioria dos casos, isso aumentará drasticamente o conteúdo aparente na janela.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите считать валюту/предметы, которые можно использовать для получения собираемых Штучек, тоже считать собираемыми в наградах Заданий.",
-		cn = "如果您想让用于购买收藏品的物品/货币被视为收藏品并显示在动态填充的任务下，请启用此选项。 ",
+		cn = "启用此选项后，在自动填充的任务下，用于购买收藏品的物品或货币会列出可购买的项目。\n\n例如，“世界任务”窗口显示花费的方式会更像小列表，而非主列表。\n注意：在大多数情况下，这会大幅增加窗口中显示的内容。",
 		tw = "如果您想讓用於購買收藏品的物品/貨幣被視為收藏品並顯示在動態填充的任務下，請啟用此選項。 ",
 	},
 })

@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "채집 지점",	-- TODO: verify it.
 		pt = "Para Pontos de Coleta",	-- TODO: verify it.
 		ru = "Для Точек Сбора",	-- TODO: verify it.
-		cn = "对采集点",	-- TODO: verify it.
+		cn = "显示采集点",
 		tw = "對採集點",	-- TODO: verify it.
 	},
 })
