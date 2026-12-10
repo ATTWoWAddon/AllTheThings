@@ -19,6 +19,9 @@ instanceroot(78789, {	-- Hyjal Summit
 		n(249790, {	-- Bandalar
 			i(278509),	-- Vest of the Lightless Sky
 		}),
+		n(250070, {	-- Old Gloomlurker
+			i(278416),	-- Belt of Faded Steps
+		}),
 		n(250077, {	-- Kathris the Haunted
 			i(279030),	-- Corrupted Pauldrons of the Harbinger
 			i(279029),	-- Corrupted Pauldrons of the Sentinel
