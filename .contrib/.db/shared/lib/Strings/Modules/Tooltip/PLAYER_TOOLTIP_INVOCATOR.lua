@@ -5,5 +5,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Ask me to summon removed bosses!",
+		cn = "来找我召唤已移除的首领吧！",
 	},
 })

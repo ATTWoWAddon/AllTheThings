@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "완료 시",	-- TODO: verify it.
 		pt = "Ao Concluir",	-- TODO: verify it.
 		ru = "По выполнении",
-		cn = "前置条件",
+		cn = "完成后",
 		tw = "前置條件",
 	},
 })

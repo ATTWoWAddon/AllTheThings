@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "평판 등급이 %s에서 %s 사이여야 합니다: %s",	-- TODO: verify it.
 		pt = "Requer uma posição entre %s e %s com %s.",	-- TODO: verify it.
 		ru = "Требуется отношение между %s и %s с %s.",
-		cn = "阵营声望等级在 %s 與 %s 之间，和 %s。",
+		cn = "需要介于 %s 和 %s 之间的 %s 声望。",
 		tw = "陣營聲望等級在 %s 與 %s 之間，和 %s。",
 	},
 })

@@ -12,7 +12,7 @@ createLocalizationString({
 		pt = [[~"Preenche qualquer aprimoramento |T".._.asset("Interface_Upgrade")..":0|t disponível para o item\n\nEm uma lista do ATT, normalmente aparece se estiver disponível para o estado padrão do item conforme registrado; nas dicas, baseia-se nos dados brutos do item exibido."]],	-- TODO: verify it.
 		ru = [[~"Заполняет любое Улучшение |T" .. _.asset("Interface_Upgrade") .. ":0|t, которое доступно для данного Предмета\n\nДля Списка ATT это обычно показывается, если Улучшение доступно для базового Известного Предмета, в то время как в Подсказках это основано на конкретной версии Предмета."]],
 		ko = [[~"해당 아이템에 사용할 수 있는 강화 |T".._.asset("Interface_Upgrade")..":0|t를 표시합니다\n\nATT 목록에서는 보통 등록된 아이템의 기본 상태에 강화가 가능할 때 표시되고, 툴팁에서는 표시된 아이템의 원본 데이터를 기준으로 합니다."]],	-- TODO: verify it.
-		cn = [[~"填入适用于指定物品的所有升级选项 |T".._.asset("Interface_Upgrade")..":0|t。n\n在 ATT 列表中，这通常显示物品在默认来源状态下可用的升级；而在悬浮提示中，它基于显示的原始物品数据。"]],
+		cn = [[~"填入适用于指定物品的所有升级选项 |T".._.asset("Interface_Upgrade")..":0|t。\n\n在 ATT 列表中，这通常显示物品在默认来源状态下可用的升级；而在悬浮提示中，它基于显示的原始物品数据。"]],
 		tw = [[~"填入指定物品可用的所有升級選項 |T".._.asset("Interface_Upgrade")..":0|t\n\n在 ATT 列表中，通常會依物品的預設來源狀態顯示可用升級；在工具提示中，則會依顯示物品的原始資料判定。"]],
 	},
 })
