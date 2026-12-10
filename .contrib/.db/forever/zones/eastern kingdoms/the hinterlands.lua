@@ -768,6 +768,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Ti'ik's Head
 						provider = { "i", 279913 },	-- Ti'ik's Head
+						coord = { 24.6, 65.5, MAP.THE_HINTERLANDS },
+						cr = 270772,	-- Witch Doctor Ti'ik
 					}),
 					i(281298),	-- Ti'ik's Tattered Trousers
 					i(281299),	-- Profane Ritual Robes
