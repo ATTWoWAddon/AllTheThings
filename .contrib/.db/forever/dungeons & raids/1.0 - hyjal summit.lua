@@ -255,9 +255,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278434),	-- Specterskin Bracers
 				i(279491),	-- Stagspeaker Sash
 				i(278442),	-- Sunken Spaulders
-				i(278440, {	-- Totem of The Undergrove
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278440),	-- Totem of The Undergrove
 			},
 		}),
 		e(3346, {	-- Kathris the Haunted
