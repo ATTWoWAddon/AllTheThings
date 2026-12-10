@@ -70,6 +70,7 @@ i(276063, 1298496);	-- Black Skeletal Horse
 i(277718, 1302661);	-- Reins of the Spectral Bear
 i(277960, 1303075);	-- Lavender Kodo
 i(280544, 1309208);	-- Cerulean Prideclaw
+i(280579, 1309271);	-- Gray Warden Saber Mount
 i(280611, 1309405);	-- Veteran Adventurer's Loyal Companion
 -- #endif
 

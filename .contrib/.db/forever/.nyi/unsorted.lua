@@ -6,10 +6,6 @@ root(ROOTS.Unsorted, {
 	-- 1.60.1.70862 (Database Harvester FastItem.txt)
 	i(7190),	-- Scorched Rocket Boots
 	i(249519),	-- Formula: Frozen Heart of the Mountain
-	i(275968),	-- Initiate's Signet of Ferocity
-	i(275969),	-- Initiate's Signet of Brilliance
-	i(275970),	-- Initiate's Signet of Resolve
-	i(275971),	-- Initiate's Signet of Vigilance
 	i(275972),	-- Tracker's Signet of Ferocity
 	i(275973),	-- Tracker's Signet of Brilliance
 	i(275974),	-- Tracker's Signet of Resolve

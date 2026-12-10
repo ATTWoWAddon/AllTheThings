@@ -1016,6 +1016,48 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					{ "pop" },
 				},
 			}),
+			n(266861, {	-- Nelanna Keeneye <Quartermaster>
+				coord = { 52.8, 40.4, MAP.WINTERSPRING },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				groups = {
+					i(280579, {	-- Gray Warden Saber Mount (MOUNT!)
+						minReputation = { FACTION_FOREVER_THE_WATCHERS, EXALTED },
+						cost = 1900000,
+					}),
+					i(275969, {	-- Initiate's Signet of Brilliance
+						minReputation = { FACTION_FOREVER_THE_WATCHERS, FRIENDLY },
+						cost = {
+							{ "i", 12655, 8 },	-- Enchanted Thorium Bar
+							{ "i", 12800, 1 },	-- Azerothian Diamond
+						},
+					}),
+					i(275968, {	-- Initiate's Signet of Ferocity
+						minReputation = { FACTION_FOREVER_THE_WATCHERS, FRIENDLY },
+						cost = {
+							{ "i", 12655, 8 },	-- Enchanted Thorium Bar
+							{ "i", 12800, 1 },	-- Azerothian Diamond
+						},
+					}),
+					i(275970, {	-- Initiate's Signet of Resolve
+						minReputation = { FACTION_FOREVER_THE_WATCHERS, FRIENDLY },
+						cost = {
+							{ "i", 12655, 8 },	-- Enchanted Thorium Bar
+							{ "i", 12800, 1 },	-- Azerothian Diamond
+						},
+					}),
+					i(275971, {	-- Initiate's Signet of Vigilance
+						minReputation = { FACTION_FOREVER_THE_WATCHERS, FRIENDLY },
+						cost = {
+							{ "i", 12655, 8 },	-- Enchanted Thorium Bar
+							{ "i", 12800, 1 },	-- Azerothian Diamond
+						},
+					}),
+					i(277153, {	-- Intricate Filigree
+						minReputation = { FACTION_FOREVER_THE_WATCHERS, HONORED },
+						cost = 1900000,
+					}),
+				},
+			}),
 			n(11182, {	-- Nixxrak <Heavy Armor Merchant>
 				coord = { 61.6, 37.8, MAP.WINTERSPRING },
 				races = HORDE_ONLY,

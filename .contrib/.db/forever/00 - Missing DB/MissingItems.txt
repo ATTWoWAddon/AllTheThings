@@ -6902,7 +6902,6 @@ i(276765),	-- Leafre's Ring of Precise Spell Power
 i(276897),	-- A Lesson in Destruction
 i(276909),	-- Corrupted Cat Figurine
 i(277136),	-- Brooch of the Wardens
-i(277153),	-- Intricate Filigree
 i(277154),	-- Corrupted Gemstone
 i(277190),	-- Fang of Githyiss
 i(277212),	-- Soulwoven Epaulets

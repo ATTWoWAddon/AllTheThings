@@ -10296,6 +10296,14 @@ n(11187,{coords={
 r(15933,{itemID=16110,learnedAt=225,requireSkill=185,skillID=2939})}}),
 n(2303,{coords={
 [1452]={{52,29.2}}},r=2,sym={{"select","symselector",18},{"pop"}}}),
+n(266861,{awp=16001,coords={
+[1452]={{52.8,40.4}}},g={
+mnt(1309271,{cost=1900000,itemID=280579,minReputation={2819,42000}}),
+i(275969,{b=1,cost={{"i",12800,1},{"i",12655,8}},f=52,lvl=60,minReputation={2819,3000}}),
+i(275968,{b=1,cost={{"i",12800,1},{"i",12655,8}},f=52,lvl=60,minReputation={2819,3000}}),
+i(275970,{b=1,cost={{"i",12800,1},{"i",12655,8}},f=52,lvl=60,minReputation={2819,3000}}),
+i(275971,{b=1,cost={{"i",12800,1},{"i",12655,8}},f=52,lvl=60,minReputation={2819,3000}}),
+i(277153,{cost=1900000,minReputation={2819,9000}})}}),
 n(11182,{coords={
 [1452]={{61.6,37.8}}},r=1,sym={{"select","symselector",33,44},{"pop"},{"select","itemID",2451,17190}}}),
 n(11189,{coords={
