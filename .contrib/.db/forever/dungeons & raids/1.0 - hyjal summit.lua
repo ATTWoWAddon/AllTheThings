@@ -16,12 +16,82 @@ instanceroot(78789, {	-- Hyjal Summit
 		n(QUESTS, {
 
 		}),
-		n(249790, {	-- Bandalar
+		n(249790, {	-- Bandalar, Summit Guardian
+			i(278209),	-- Bandalar's Grasp
+			i(278513),	-- Belt of Fallen Kingdoms
+			i(278215),	-- Drape of the Black Thorn
+			i(278206),	-- Dreamcaller's Visage
+			i(278202),	-- Dreampiercer
+			i(18202),	-- Eskhandar's Left Claw
+			i(278211),	-- Grovewalker Treads
+			i(278207),	-- Ironoak Breastplate
+			i(278205),	-- Longwatch Handguards
+			i(278212),	-- Mantle of the Greatstag
+			i(278210),	-- Moonwake Bands
+			i(278203),	-- Moonwoven Leggings
+			i(278214),	-- Rootbreaker Boots
+			i(278208),	-- Seed of Eternity
+			i(278213),	-- Stormroot Bindings
 			i(278509),	-- Vest of the Lightless Sky
+			i(278519),	-- Votive Ring
+			i(278204),	-- Wildkeeper's Cord
+		}),
+		n(250076, {	-- Ancient of Decay
+			i(278251),	-- Blightbark Hauberk
+			i(278270),	-- Decayer's Drape
+			i(279486),	-- Dynastic Breastplate
+			i(278253),	-- Fallen Grove Sabatons
+			i(279485),	-- Gloves of Unbound Thought
+			i(278247),	-- Hood of Twisted Renewal
+			i(278511),	-- Kaldorei Resistance Leggings
+			i(278248),	-- Leggings of Forgotten Duty
+			i(278236),	-- Robe of Withered Boughs
+			i(278240),	-- Rootbound Girdle
+			i(278271),	-- Seed of Unreason
+			i(279484),	-- Shawl of the Seventh Vision
+			i(278238),	-- Thornrot Treads
+			i(272403),	-- Valiant's Waistguard
+		}),
+		n(263564, {	-- Time-Lost Battalion Controller (Time-Lost Battalion)
+			i(278254),	-- Footwraps of the Fallen Watch
+			i(278266),	-- Legionstriders
+			i(278520),	-- Moonscribe Trousers
+		}),
+		n(257638, {	-- Sylvestris Dusksong
+			i(278275),	-- Cuirass of the Broken Oath
+			i(18203),	-- Eskhandar's Right Claw
+			i(278219),	-- Featherstorm Longbow
+			i(278546),	-- Shockseed Amulet
+			i(278220),	-- Stormwraith's Talon
+			i(278280),	-- Tempestwing Circlet
 		}),
 		n(250070, {	-- Old Gloomlurker
 			i(278416),	-- Belt of Faded Steps
+			i(278503),	-- Boots of Hidden Tracks
+			i(278227),	-- Dreadmire Hatchet
+			i(278424),	-- Girdle of the Drowned
+			i(278426),	-- Gloomrunner's Ring
+			i(278417),	-- Helm of the Murkwatch
+			i(278508),	-- Last Seer's Handwraps
+			i(278413),	-- Mirewoven Mitts
+			i(278414),	-- Miststalker Leggings
+			i(278419),	-- Old Gloomlurker Eye
+			i(278425),	-- Patient Terror Pauldrons
+			i(278420),	-- Robe of Unseen Whispers
 			i(278514),	-- Shroud of Bygone Thrones
+			i(278421),	-- Spaulders of Lost Paths
+			i(278418),	-- Suffocating Gauntlets
+			i(278510),	-- Thunderwake Handguards
+		}),
+		n(250075, {	-- Gharalis the Abyssal
+			i(280206),	-- Abysswalker Greathammer
+			i(278435),	-- Bands of the Abyss
+			i(278428),	-- Cincture of Possession
+			i(278228),	-- Halberd of Regret
+			i(278432),	-- Helm of the Empty Vessel
+			i(278436),	-- Leggings of Borrowed Flesh
+			i(279491),	-- Stagspeaker Sash
+			i(278442),	-- Sunken Spaulders
 		}),
 		n(250077, {	-- Kathris the Haunted
 			i(279030),	-- Corrupted Pauldrons of the Harbinger

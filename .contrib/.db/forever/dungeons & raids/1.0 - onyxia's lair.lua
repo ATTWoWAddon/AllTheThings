@@ -238,10 +238,31 @@ instanceroot(760, {	-- Onyxia's Lair
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(17966),	-- Onyxia Hide Backpack (Bag)
+			i(279047, {	-- Black Court Bindings
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
+			i(278549, {	-- Bracers of Royal Authority
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
+			i(228162, {	-- Deceit
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
+			i(228165, {	-- Dragonslayer's Javelin
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
+			i(278552, {	-- Grips of Influence
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
+			i(228166, {	-- Key to the Kingdom
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(278551, {	-- Matron's Call
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(278550, {	-- Regent's Veil
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
+			i(278548, {	-- Sash of the Broodmother
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(17068),	-- Deathbringer
