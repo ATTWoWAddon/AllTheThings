@@ -641,8 +641,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							coord = { 54.9, 33.6, NAIGTAL },
 						}),
 						q(95575, {	-- Forest Mana Spores
-							--TODO["coord"] = { 54.9, 33.6, NAIGTAL },
-							groups = { i(269934) },	-- Mana Spore (QI!)
+							coord = { 48.0, 65.3, NAIGTAL },
+							qi = 269934,	-- Mana Spore (PQI!)
 						}),
 						q(96695, {	-- Holding Pens Tendril Sling (Bonus Objective)
 							coord = { 34.0, 60.3, NAIGTAL },
@@ -652,7 +652,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						}),
 						q(96268, {	-- Marsh Mana Spores
 							coord = { 63.1, 55.0, NAIGTAL },
-							groups = { i(276276) },	-- Mana Spore (QI!)
+							qi = 276276,	-- Mana Spore (PQI!)
 						}),
 						q(96272, {	-- Mashing Mushroom Mana Machines
 							coord = { 29.8, 53.2, NAIGTAL },
@@ -744,6 +744,14 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 				q(96681),	-- Completes with 'The Grappler' (questID 96845)
 				q(95888),	-- Completes with 'Marsh Mana Spores' (questID 95888)
 				q(95889),	-- Completes with 'Forest Mana Spores' (questID 95575)
+				q(95893),	-- Completes with 'Marsh Mana Spores' (questID 96268)
+				q(95894),	-- Completes with 'Marsh Mana Spores' (questID 96268)
+				q(95895),	-- Completes with 'Forest Mana Spores' (questID 95575)
+				q(95896),	-- Completes with 'Marsh Mana Spores' (questID 96268)
+				q(95897),	-- Completes with 'Forest Mana Spores' (questID 95575)
+				q(95898),	-- Completes with 'Marsh Mana Spores' (questID 96268)
+				q(95899),	-- Completes with 'Marsh Mana Spores' (questID 96268)
+				q(95902),	-- Completes with 'Marsh Mana Spores' (questID 96268)
 				q(97473),	-- Looting 1st 'Void Commander's Emblem' (itemID 277554) for 'Knocking Off the Top' (questID 97256)
 				q(97474),	-- Looting 2nd 'Void Commander's Emblem' (itemID 277554) for 'Knocking Off the Top' (questID 97256)
 				q(97475),	-- Looting 3rd 'Void Commander's Emblem' (itemID 277554) for 'Knocking Off the Top' (questID 97256)
