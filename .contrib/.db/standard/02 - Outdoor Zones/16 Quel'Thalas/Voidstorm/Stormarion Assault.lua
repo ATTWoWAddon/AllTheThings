@@ -77,11 +77,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 					{ 26.8, 68.0, MAP.MIDNIGHT.VOIDSTORM },
 				},
 				groups = {
-					o(571718, {	-- Selune's Stormarion Cores
-						coord = { 25.8, 68.7, MAP.MIDNIGHT.VOIDSTORM },
-						groups = {
-							i(250807),	-- Selune's Stormarion Core (QI!)
+					objective(1, {	-- 0/20 Selune's Stormarion Core
+						providers = {
+							{ "i", 250807 },	-- Selune's Stormarion Core
+							{ "o", 571718 },	-- Selune's Stormarion Cores
 						},
+						coord = { 25.8, 68.7, MAP.MIDNIGHT.VOIDSTORM },
 					}),
 				},
 			}),
@@ -99,6 +100,17 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 				qg = 244749,	-- Xy'dax <Shadowtrade Imports>
 				isWeekly = true,
 				coord = { 26.4, 67.5, MAP.MIDNIGHT.VOIDSTORM },
+				groups = {
+					objective(1, {	-- 0/2 Rare creatures slain
+						providers = {
+							{ "n", 248068 },	-- Nullspiral
+							{ "n", 248459 },	-- The Many-Broken
+							{ "n", 248791 },	-- Voidseer Orivane <Architect of Nothing>
+							{ "n", 248700 },	-- Abysslick
+							{ "n", 248823 },	-- Blackcore
+						},
+					}),
+				},
 			}),
 			q(92407, {	-- Hidey-Hole
 				--sourceQuests = { 86810 },	-- Harvesting the Void (TODO: ???)
@@ -108,26 +120,92 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 					{ 26.4, 67.5, MAP.MIDNIGHT.VOIDSTORM },
 					{ 26.8, 68.0, MAP.MIDNIGHT.VOIDSTORM },
 				},
-				qi = 251284,	-- Anomaly Inverter (QI!)
+				qi = 251284,	-- Anomaly Inverter (PQI!)
+				groups = {
+					objective(1, {	-- 0/1 Hidey-Holes collapsed
+						provider = { "n", 250845 },	-- Hidey-Hole
+						coord = { 25.6, 65.4, MAP.MIDNIGHT.VOIDSTORM },
+					}),
+					objective(2, {	-- 0/1 Hidey-Holes collapsed
+						provider = { "n", 250858 },	-- Hidey-Hole
+						coord = { 24.8, 68.8, MAP.MIDNIGHT.VOIDSTORM },
+					}),
+					objective(3, {	-- 0/1 Hidey-Holes collapsed
+						provider = { "n", 250859 },	-- Hidey-Hole
+						coord = { 25.8, 66.8, MAP.MIDNIGHT.VOIDSTORM },
+					}),
+					objective(4, {	-- 0/1 Hidey-Holes collapsed
+						provider = { "n", 250867 },	-- Hidey-Hole
+						coord = { 27.4, 70.0, MAP.MIDNIGHT.VOIDSTORM },
+					}),
+					objective(5, {	-- 0/1 Hidey-Holes collapsed
+						provider = { "n", 250870 },	-- Hidey-Hole
+						coord = { 28.2, 67.8, MAP.MIDNIGHT.VOIDSTORM },
+					}),
+					objective(6, {	-- 0/5 Hidey-Holes collapsed
+						provider = { "n", 250871 },	-- {DNT} Hidey-Hole
+					}),
+					objective(7, {	-- 0/1 Hidey-Hole slain
+						provider = { "n", 260816 },	-- Hidey-Hole
+						coord = { 27.2, 65.4, MAP.MIDNIGHT.VOIDSTORM },
+					}),
+					objective(8, {	-- 0/1 Hidey-Hole slain
+						provider = { "n", 260817 },	-- Hidey-Hole
+						coord = { 25.2, 70.2, MAP.MIDNIGHT.VOIDSTORM },
+					}),
+				},
 			}),
 			q(91928, {	-- What's For Lunch?
 				qg = 244749,	-- Xy'dax <Shadowtrade Imports>
 				coord = { 26.4, 67.9, MAP.MIDNIGHT.VOIDSTORM },
-				qi = 248826,	-- Trigore Flank (QI!)
 				_drop = { "races", "r" },	-- Blizzard bug - bad API data, marked as alliance only
+				groups = {
+					objective(1, {	-- 0/3 Trigore Flank
+						provider = { "i", 248826 },	-- Trigore Flank
+						crs = {
+							248906,	-- Trigore Shard-Breaker
+							249172,	-- Trigore Shard-Breaker
+						},
+					}),
+					objective(2, {	-- 0/20 Shadow-Grown Berries
+						provider = { "n", 248992 },	-- Shadow-Grown Berries
+						coord = { 27.0, 65.4, MAP.MIDNIGHT.VOIDSTORM },
+					}),
+				},
 			}),
 			q(91929, {	-- What's For Lunch?
 				qg = 244749,	-- Xy'dax <Shadowtrade Imports>
 				coord = { 26.4, 67.6, MAP.MIDNIGHT.VOIDSTORM },
-				qi = 248905,	-- Void Malgrease (QI!)
 				_drop = { "races", "r" },	-- Blizzard bug - bad API data, marked as alliance only
+				groups = {
+					objective(1, {	-- 0/12 Void Malgrease
+						provider = { "i", 248905 },	-- Void Malgrease
+						crs = {
+							248145,	-- Unstable Oozeling
+							248700,	-- Abysslick
+							248716,	-- Unstable Oozeling
+						},
+					}),
+					objective(2, {	-- 0/3 Domanaar Microwell
+						provider = { "n", 249005 },	-- Domanaar Microwell
+						coord = { 27.0, 66.2, MAP.MIDNIGHT.VOIDSTORM },
+					}),
+				},
 			}),
 			q(54781, {	-- What's For Lunch?
 				qg = 244749,	-- Xy'dax <Shadowtrade Imports>
 				coord = { 26.4, 67.6, MAP.MIDNIGHT.VOIDSTORM },
-				qi = 248927,	-- Stormray Fin (QI!)
 				groups = {
-					o(567209, {
+					objective(1, {	-- 0/6 Stormray Fin
+						provider = { "i", 248927 },	-- Stormray Fin
+						coord = { 25.2, 70.4, MAP.MIDNIGHT.VOIDSTORM },
+						cr = 249039,	-- Lurking Stormray
+					}),
+					objective(2, {	-- 0/6 Domanaar Snack Pack
+						providers = {
+							{ "i", 248929 },	-- Domanaar Snack Pack
+							{ "o", 567209 },	-- 
+						},
 						coords = {
 							{ 24.2, 68.1, MAP.MIDNIGHT.VOIDSTORM },
 							{ 25.2, 66.0, MAP.MIDNIGHT.VOIDSTORM },
@@ -137,12 +215,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 							{ 27.0, 66.1, MAP.MIDNIGHT.VOIDSTORM },
 							{ 27.1, 69.0, MAP.MIDNIGHT.VOIDSTORM },
 							{ 27.4, 69.8, MAP.MIDNIGHT.VOIDSTORM },
-							{ 28.2, 70.2, MAP.MIDNIGHT.VOIDSTORM },
-							{ 29.0, 67.4, MAP.MIDNIGHT.VOIDSTORM },
-							{ 29.9, 68.6, MAP.MIDNIGHT.VOIDSTORM },
-							{ 30.4, 66.9, MAP.MIDNIGHT.VOIDSTORM },
 						},
-						groups = { i(248929) },	-- Domanaar Snack Pack (QI!)
 					}),
 				},
 				_drop = { "races" },	-- Blizzard bug - bad API data, marked as alliance only

@@ -36,7 +36,9 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 					}, {	-- RENOWN 7 --
 					}, {	-- RENOWN 8 --
 						q(97383, {	-- Spirit Corrosion
-							i(278048),	-- Corrosive Relic (QI!)
+							objective(1, {	-- 0/1 Corrosive Relic (Provided)
+								provider = { "i", 278048 },	-- Corrosive Relic (Provided)
+							}),
 						}),
 					}, {	-- RENOWN 9 --
 						q(97141, {	-- Spoils of the Vaults
@@ -49,8 +51,30 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 						q(96267, {	-- Ancestral Gems (Day 1)
 							qg = 264611,	-- Du'gal
 							coord = { 50.6, 63.8, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
-							qi = 274416,	-- Warded Key
 							groups = {
+								objective(1, {	-- 0/30 Ritual Gem
+									providers = {
+										{ "i", 273303 },	-- Ritual Gem
+										{ "o", 651045 },	-- Reliquary Stash
+										{ "o", 651085 },	-- Ritual Gem
+									},
+									coords = {
+										{ 39.9, 13.7, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+										{ 46.4, 9.7, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+									},
+									crs = {
+										262772,	-- Jarza the Cursed
+										264392,	-- Shadowblade of Nek'zali
+									},
+								}),
+								objective(2, {	-- 0/1 Warded Key
+									provider = { "i", 274416 },	-- Warded Key
+									crs = {
+										261376,	-- Soulcoiler Revenant
+										261404,	-- Risen Sycophant
+										261405,	-- Risen Watcher
+									},
+								}),
 								o(652477, {	-- Warded Lockbox
 									questID = 96436,
 									coord = { 78.4, 72.9, 2638 },	-- Profaned Mausoleum
@@ -80,23 +104,84 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 							sourceQuest = 96273,	-- A Balance Paid in Blood (Day 3)
 							qg = 264611,	-- Du'gal
 							coord = { 50.6, 63.8, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+							groups = {
+								objective(1, {	-- 0/8 Spirit Guardians placed
+									provider = { "n", 264747 },	-- Spirit Protector
+								}),
+							},
 						}),
 						q(96271, {	-- Cursed Existence (Day 5)
 							sourceQuest = 96275,	-- Wading In (Day 4)
 							qg = 264611,	-- Du'gal
 							coord = { 50.6, 63.8, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+							groups = {
+								objective(1, {	-- 0/1 Jarza the Cursed slain
+									provider = { "n", 262772 },	-- Jarza the Cursed
+									coord = { 58.2, 46.1, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+								}),
+								objective(2, {	-- 0/1 Venom Revenant Zal'kir slain
+									provider = { "n", 264393 },	-- Venom Revenant Zal'kir
+									coord = { 35.9, 30.8, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+								}),
+								objective(3, {	-- 0/1 Min'zu the Fangbound slain
+									provider = { "n", 264351 },	-- Min'zu the Fangbound
+									coord = { 45.6, 2.4, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+								}),
+								objective(4, {	-- 0/1 Coil-Cursed Vok'tara slain
+									provider = { "n", 264377 },	-- Coil-Cursed Vok'tara
+									coord = { 54.7, 16.7, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+								}),
+								objective(5, {	-- 0/1 Shadowblade of Nek'zali slain
+									provider = { "n", 264392 },	-- Shadowblade of Nek'zali
+									coord = { 41.3, 13.4, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+								}),
+								objective(6, {	-- 0/10 Nek'zali's Ensnared slain
+									providers = {
+										{ "n", 262765 },	-- Nek'zali's Ensnared
+										{ "n", 263672 },	-- Lost Sycophant
+										{ "n", 263748 },	-- Nek'zali's Ensnared
+									},
+									coords = {
+										{ 42.9, 10.4, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+										{ 59.2, 32.3, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+										{ 58.4, 32.5, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+									},
+								}),
+							},
 						}),
 						q(96305, {	-- The Innocent Essence (Day 6)
 							sourceQuest = 96271,	-- Cursed Existence (Day 5)
 							qg = 264611,	-- Du'gal
 							coord = { 50.6, 63.8, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 							g = { i(273838) },	-- Spirit of Tok'jara (MOUNT!)
+							groups = {
+								objective(2, {	-- 0/15 Essence of Tok'jara recovered
+									provider = { "n", 264799 },	-- Essence of Tok'jara
+								}),
+							},
 						}),
 						q(96349, {	-- Ancestral Gems (Daily)
 							sourceQuest = 96305,	-- The Innocent Essence (Day 6)
 							qg = 264611,	-- Du'gal
 							coord = { 50.6, 63.8, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/30 Ritual Gem
+									providers = {
+										{ "i", 273303 },	-- Ritual Gem
+										{ "o", 651045 },	-- Reliquary Stash
+										{ "o", 651085 },	-- Ritual Gem
+									},
+									coords = {
+										{ 39.9, 13.7, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+										{ 46.4, 9.7, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+									},
+									crs = {
+										262772,	-- Jarza the Cursed
+										264392,	-- Shadowblade of Nek'zali
+									},
+								}),
+							},
 						}),
 						q(96352, {	-- Dark Charms (Daily)
 							sourceQuest = 96305,	-- The Innocent Essence (Day 6)
@@ -115,12 +200,51 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 							qg = 264611,	-- Du'gal
 							coord = { 50.6, 63.8, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/8 Spirit Guardians placed
+									provider = { "n", 264747 },	-- Spirit Protector
+								}),
+							},
 						}),
 						q(96361, {	-- Cursed Existence (Daily)
 							sourceQuest = 96305,	-- The Innocent Essence (Day 6)
 							qg = 264611,	-- Du'gal
 							coord = { 50.6, 63.8, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Jarza the Cursed slain
+									provider = { "n", 262772 },	-- Jarza the Cursed
+									coord = { 58.2, 46.1, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+								}),
+								objective(2, {	-- 0/1 Venom Revenant Zal'kir slain
+									provider = { "n", 264393 },	-- Venom Revenant Zal'kir
+									coord = { 35.9, 30.8, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+								}),
+								objective(3, {	-- 0/1 Min'zu the Fangbound slain
+									provider = { "n", 264351 },	-- Min'zu the Fangbound
+									coord = { 45.6, 2.4, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+								}),
+								objective(4, {	-- 0/1 Coil-Cursed Vok'tara slain
+									provider = { "n", 264377 },	-- Coil-Cursed Vok'tara
+									coord = { 54.7, 16.7, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+								}),
+								objective(5, {	-- 0/1 Shadowblade of Nek'zali slain
+									provider = { "n", 264392 },	-- Shadowblade of Nek'zali
+									coord = { 41.3, 13.4, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+								}),
+								objective(6, {	-- 0/10 Nek'zali's Ensnared slain
+									providers = {
+										{ "n", 262765 },	-- Nek'zali's Ensnared
+										{ "n", 263672 },	-- Lost Sycophant
+										{ "n", 263748 },	-- Nek'zali's Ensnared
+									},
+									coords = {
+										{ 42.9, 10.4, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+										{ 59.2, 32.3, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+										{ 58.4, 32.5, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+									},
+								}),
+							},
 						}),
 					}, {	-- RENOWN 11 --
 					}, {	-- RENOWN 12 --
@@ -128,7 +252,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 					}, {	-- RENOWN 13 --
 					}, {	-- RENOWN 14 --
 						q(97384, {	-- More Spirit Corrosion
-							qi = 278050,	-- Corrosive Bijou (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Corrosive Bijou (Provided)
+									provider = { "i", 278050 },	-- Corrosive Bijou (Provided)
+								}),
+							},
 						}),
 					}, {	-- RENOWN 15 --
 					}, {	-- RENOWN 16 --
