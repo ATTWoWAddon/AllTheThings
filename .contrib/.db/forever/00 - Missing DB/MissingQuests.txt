@@ -942,7 +942,6 @@ q(84410),	-- CLASSIC:Shrine of Cooperation	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84411),	-- CLASSIC:Diplomat Ring	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84412),	-- CLASSIC:A Diplomatic Mission	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84413),	-- CLASSIC:Repairing the Shard	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84415),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(84416),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(84417),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(84418),	-- 	 CLASSIC:The Missing Knight	 TBC:	 WOTLK:	 CATA:	 MOP:

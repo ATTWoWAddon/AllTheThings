@@ -1656,3 +1656,9 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 		}),
 	},
 });
+
+root(ROOTS.HiddenQuestTriggers, {
+	q(84415, {	-- Completed with Poacher's Den (84211), by spell 461322 or 461323
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+});
