@@ -159,6 +159,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 		}, {
 			q(93723, {	-- Crafters Needed
 				groups = {
+					objective(1, {	-- 0/1 Talk to Mar'nah
+						provider = { "n", 243279 },	-- Mar'nah <Crafting Orders>
+						coord = { 45.0, 55.6, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
 					i(251324),	-- Basket of Eversong Herbs
 					i(251321),	-- Collection of Eversong Minerals
 					i(251322),	-- Thalassian Leatherworker's Duffel
@@ -169,30 +173,72 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 			q(93724, {	-- Crafting Orders: Alchemy
 				sourceQuests = { 93723 },	-- Crafters Needed
 				requireSkill = ALCHEMY,
+				groups = {
+					objective(1, {	-- 0/1 Use the Alchemist's Lab Bench
+						provider = { "o", 616384 },	-- Alchemist's Lab Bench
+						coord = { 47.0, 52.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+				},
 			}),
 			q(93726, {	-- Crafting Orders: Blacksmithing
 				sourceQuests = { 93723 },	-- Crafters Needed
 				requireSkill = BLACKSMITHING,
+				groups = {
+					objective(1, {	-- 0/1 Use the Blacksmith's Table
+						provider = { "o", 616260 },	-- Blacksmith's Table
+						coord = { 43.8, 51.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+				},
 			}),
 			q(93727, {	-- Crafting Orders: Engineering
 				sourceQuests = { 93723 },	-- Crafters Needed
 				requireSkill = ENGINEERING,
+				groups = {
+					objective(1, {	-- 0/1 Use the Tinker's Workbench
+						provider = { "o", 616381 },	-- Tinker's Workbench
+						coord = { 43.6, 53.9, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+				},
 			}),
 			q(93728, {	-- Crafting Orders: Inscription
 				sourceQuests = { 93723 },	-- Crafters Needed
 				requireSkill = INSCRIPTION,
+				groups = {
+					objective(1, {	-- 0/1 Use the Scribe's Drafting Table
+						provider = { "o", 616382 },	-- Scribe's Drafting Table
+						coord = { 46.7, 51.6, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+				},
 			}),
 			q(93729, {	-- Crafting Orders: Jewelcrafting
 				sourceQuests = { 93723 },	-- Crafters Needed
 				requireSkill = JEWELCRAFTING,
+				groups = {
+					objective(1, {	-- 0/1 Use the Jeweler's Bench
+						provider = { "o", 556767 },	-- Jeweler's Bench
+						coord = { 47.9, 55.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+				},
 			}),
 			q(93731, {	-- Crafting Orders: Leatherworking
 				sourceQuests = { 93723 },	-- Crafters Needed
 				requireSkill = LEATHERWORKING,
+				groups = {
+					objective(1, {	-- 0/1 Use the Leatherworker's Tool Bench
+						provider = { "o", 616383 },	-- Leatherworker's Tool Bench
+						coord = { 43.2, 55.9, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+				},
 			}),
 			q(93730, {	-- Crafting Orders: Tailoring
 				sourceQuests = { 93723 },	-- Crafters Needed
 				requireSkill = TAILORING,
+				groups = {
+					objective(1, {	-- 0/1 Use the Tailor's Work Table
+						provider = { "o", 556766 },	-- Tailor's Work Table
+						coord = { 48.1, 54.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+				},
 			}),
 		})),
 		prof(ALCHEMY, {
