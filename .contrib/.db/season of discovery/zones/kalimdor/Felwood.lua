@@ -105,6 +105,7 @@ maproot(KALIMDOR, FELWOOD, {
 				icon = 131039,
 				text = {
 					en = "Aeonas: Journey to Felwood",
+					cn = "艾奥纳斯：前往费伍德森林",
 				},
 			}), {
 				qg = 218160,	-- Aeonas the Vindicated <Former Paladin of the Silver Hand>
@@ -120,6 +121,7 @@ maproot(KALIMDOR, FELWOOD, {
 				icon = 131038,
 				text = {
 					en = "Aeonas: Trust in a Friend",
+					cn = "艾奥纳斯：信任朋友",
 				},
 			}), {
 				qg = 221587,	-- Aeonas the Vindicated <Former Paladin of the Silver Hand>
@@ -642,6 +644,7 @@ maproot(KALIMDOR, FELWOOD, {
 				icon = 131038,
 				text = {
 					en = "Gregory: You Can Trust Me... Probably.",
+					cn = "格里高利：你可以相信我……大概吧。",
 				},
 			}), {
 				qg = 221636,	-- Gregory <Truthbearer>

@@ -389,6 +389,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				icon = 131038,
 				text = {
 					en = "Speak to Harold",
+					cn = "与哈洛德交谈",
 				},
 			}), {
 				qg = 3179,	-- Harold Riggs
