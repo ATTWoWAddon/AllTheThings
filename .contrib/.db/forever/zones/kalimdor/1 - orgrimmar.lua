@@ -1125,6 +1125,33 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 			}),
 		}),
 		n(VENDORS, {
+			n(3350, {	-- Asoran <General Goods>
+				coord = { 46.1, 40.6, MAP.ORGRIMMAR },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					11284,	-- Accurate Slugs
+					4498,	-- Brown Leather Satchel
+					3137,	-- Deadly Throwing Axe
+					4471,	-- Flint and Tinder
+					15326,	-- Gleaming Throwing Axe
+					4497,	-- Heavy Brown Bag
+					2519,	-- Heavy Shot
+					3108,	-- Heavy Throwing Dagger
+					11285,	-- Jagged Arrow
+					3107,	-- Keen Throwing Knife
+					1205,	-- Melon Juice
+					1645,	-- Moonberry Juice
+					3030,	-- Razor Arrow
+					159,	-- Refreshing Spring Water
+					2515,	-- Sharp Arrow
+					3135,	-- Sharp Throwing Axe
+					4470,	-- Simple Wood
+					3033,	-- Solid Shot
+					11291,	-- Star Wood
+					1708,	-- Sweet Nectar
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(5611, {	-- Barkeep Morag
 				coord = { 54.0, 67.0, MAP.ORGRIMMAR },	-- The Broken Tusk
 				races = HORDE_ONLY,
