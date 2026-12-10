@@ -1625,7 +1625,6 @@ i(8146),	-- Wicked Claw
 i(8147),	-- Tiny Copper Key
 i(8148),	-- Tiny Silver Key
 i(8151),	-- Flask of Mojo
-i(8152),	-- Flask of Big Mojo
 i(8164),	-- Test Stationery
 i(8195),	-- Nightscape Cloak
 i(8243),	-- Scooby Snack
