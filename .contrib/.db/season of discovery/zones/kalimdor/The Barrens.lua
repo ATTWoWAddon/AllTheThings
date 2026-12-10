@@ -2174,7 +2174,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 					pt = "Fale com o Grizzby",
 					ru = "Поговорите с Grizzby",
 					cn = "与灰熊交谈",
-					tw = "與 Grizzby 交談",	-- TODO: verify it.
+					tw = "與格里茲比交談",
 				},
 			}), {
 				questID = 78284,	-- Grizzby HQT

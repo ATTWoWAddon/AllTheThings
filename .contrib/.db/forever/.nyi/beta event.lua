@@ -6,9 +6,11 @@ local BETA_EVENT = createHeader({
 	icon = 133066,	-- Sulfuras, Hand of Ragnaros
 	text = {
 		en = "Beta Event",
+		tw = "測試服活動",
 	},
 	description = {
 		en = "On the last day of the WoW: Forever Beta, low level creatures dropped epic items resembling Molten Core loot. These items were added to the client's Item table but are not obtainable in the live game.",
+		tw = "《魔獸世界：永恆》測試的最後一天，低等級生物曾掉落類似熔火之心戰利品的史詩物品。這些物品已加入遊戲客戶端的 Item 資料表，正式上線後無法取得。",
 	},
 });
 root(ROOTS.NeverImplemented, n(BETA_EVENT, {
