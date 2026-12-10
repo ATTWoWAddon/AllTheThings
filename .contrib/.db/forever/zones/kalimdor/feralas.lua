@@ -1037,7 +1037,8 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 			}),
 			q(95599, {	-- The Old Key
 				description = "Use the key on the Old Chest at 79.2, 49.5.",
-				qs = 287992,	-- Old Key (QS!)
+				qs = 221497,	-- Old Key (QS!)
+				qi = 287992,	-- Old Key (PQI!)
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 35,
 			}),
@@ -1598,7 +1599,7 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				coord = { 76.6, 48.0, MAP.FERALAS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
-					i(287992),	-- Old Key (QS!)
+					i(221497),	-- Old Key (QS!)
 				},
 			}),
 		}),

@@ -5728,7 +5728,6 @@ i(221488),	-- Resolute Epiphany
 i(221489),	-- Rune of Vengeance
 i(221490),	-- Rune of Riptide
 i(221491),	-- Shadowtooth Bag
-i(221497),	-- Old Key
 i(221499),	-- Rune of the Felguard
 i(221510),	-- Rune of the Knight
 i(221511),	-- Rune of the Protector

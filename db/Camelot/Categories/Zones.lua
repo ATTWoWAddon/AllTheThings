@@ -4477,7 +4477,7 @@ q(2980,{coords={
 qo(1,{providers={{"n",5236}}}),
 qo(2,{providers={{"n",5240}}}),
 qo(3,{providers={{"n",5234}}})}}),
-q(95599,{awp=16001,description="Use the key on the Old Chest at 79.2, 49.5.",lvl=35,qss={287992}}),
+q(95599,{awp=16001,description="Use the key on the Old Chest at 79.2, 49.5.",lvl=35,qis={287992},qss={221497}}),
 q(2866,{coords={
 [1444]={{30.2,46}}},lvl=40,qgs={3936},r=2}),
 q(2879,{coords={
@@ -4624,7 +4624,7 @@ o(141931,{coords={
 i(8564,{b=1})}}),
 o(442688,{awp=16001,coords={
 [1444]={{76.6,48}}},g={
-i(287992,{lvl=35})}})}),
+i(221497,{b=1,lvl=35})}})}),
 h(-58,{
 n(6576,{coords={
 [1444]={{89,45.8}}},r=2,g={
