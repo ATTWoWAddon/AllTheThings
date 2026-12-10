@@ -5281,6 +5281,18 @@ namespace ATT
 			return true;
 		}
 
+		/// <summary>
+		/// Carries an objective's '_nocoordshift' to the provider created from it,
+		/// so DoShiftCoords leaves the copied coords alone like it does on the objective
+		/// </summary>
+		private static void CopyCoordShiftContext(IDictionary<string, object> objectiveData, IDictionary<string, object> providerData)
+		{
+			if (objectiveData.TryGetValue("_nocoordshift", out object noShift))
+			{
+				providerData["_nocoordshift"] = noShift;
+			}
+		}
+
 		private static void Validate_objectiveID(IDictionary<string, object> data)
 		{
 			if (!data.TryGetValue("__parent", out IDictionary<string, object> parentData))
@@ -5327,6 +5339,7 @@ namespace ATT
 								if (coords != null)
 								{
 									providerData[Coords.Field] = coords;
+									CopyCoordShiftContext(data, providerData);
 								}
 								parentg.Add(providerData);
 							}
@@ -5345,6 +5358,7 @@ namespace ATT
 								if (!parentData.ContainsKey("u"))
 								{
 									providerData = new Dictionary<string, object> { { "npcID", pID }, { Coords.Field, coords }, { "_ignoreSourced", true } };
+									CopyCoordShiftContext(data, providerData);
 									parentg.Add(providerData);
 								}
 							}
