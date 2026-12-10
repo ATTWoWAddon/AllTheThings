@@ -635,7 +635,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 					coord = { 43.7, 30.1, 2579 },	-- Wartha'nan Crypts
 					groups = {
 						objective(2, {	-- 0/1 Amani Riddle inspected
-							provider = { "o", 544004 },	-- Amani Riddle inspected
+							provider = { "o", 544004 },	-- Embossed Tablet
 						}),
 						objective(4, {	-- 0/1 Bonecarapace Fangs
 							provider = { "i", 244143 },	-- Bonecarapace Fangs
@@ -691,35 +691,35 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 					coord = { 55.1, 81.4, MAP.MIDNIGHT.EVERSONG_WOODS },
 					groups = {
 						objective(4, {	-- 0/1 Amani banner 1
-							provider = { "o", 547669 },	-- Amani banner 1
+							provider = { "o", 547669 },	-- Amani Banner
 							coord = { 57.7, 81.4, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						objective(5, {	-- 0/1 Amani banner 2
-							provider = { "o", 547826 },	-- Amani banner 2
+							provider = { "o", 547826 },	-- Amani Banner
 							coord = { 58.1, 81.5, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						objective(6, {	-- 0/1 Amani banner 3
-							provider = { "o", 547827 },	-- Amani banner 3
+							provider = { "o", 547827 },	-- Amani Banner
 							coord = { 58.9, 81.4, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						objective(7, {	-- 0/1 Amani banner 4
-							provider = { "o", 547828 },	-- Amani banner 4
+							provider = { "o", 547828 },	-- Amani Banner
 							coord = { 59.2, 81.5, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						objective(8, {	-- 0/1 Elf banner 1
-							provider = { "o", 547689 },	-- Elf banner 1
+							provider = { "o", 547689 },	-- Sin'dorei Banner
 							coord = { 56.5, 81.4, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						objective(9, {	-- 0/1 Elf banner 2
-							provider = { "o", 547706 },	-- Elf banner 2
+							provider = { "o", 547706 },	-- Sin'dorei Banner
 							coord = { 56.5, 81.5, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						objective(10, {	-- 0/1 Elf banner 3
-							provider = { "o", 547707 },	-- Elf banner 3
+							provider = { "o", 547707 },	-- Sin'dorei Banner
 							coord = { 57.3, 81.4, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						objective(11, {	-- 0/1 Elf banner 4
-							provider = { "o", 547708 },	-- Elf banner 4
+							provider = { "o", 547708 },	-- Sin'dorei Banner
 							coord = { 57.3, 81.5, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						i(248027),	-- Eversong Defender's Crown
@@ -911,19 +911,19 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 					coord = { 37.4, 72.1, MAP.MIDNIGHT.EVERSONG_WOODS },
 					groups = {
 						objective(1, {	-- 0/1 Candle 1 lit
-							provider = { "o", 580119 },	-- Candle 1 lit
+							provider = { "o", 580119 },	-- Gravewax Candle
 							coord = { 32.8, 78.9, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						objective(2, {	-- 0/1 Candle 2 lit
-							provider = { "o", 581638 },	-- Candle 2 lit
+							provider = { "o", 581638 },	-- Gravewax Candle
 							coord = { 32.8, 78.9, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						objective(3, {	-- 0/1 Candle 3 lit
-							provider = { "o", 581639 },	-- Candle 3 lit
+							provider = { "o", 581639 },	-- Gravewax Candle
 							coord = { 32.8, 78.8, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						objective(4, {	-- 0/1 Candle 4 lit
-							provider = { "o", 581640 },	-- Candle 4 lit
+							provider = { "o", 581640 },	-- Gravewax Candle
 							coord = { 32.9, 78.8, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						i(257418),	-- Ornate Sin'dorei Sconce (DECOR!)
@@ -1064,7 +1064,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 					coord = { 35.8, 43.8, MAP.MIDNIGHT.EVERSONG_WOODS },
 					groups = {
 						objective(1, {	-- 0/5 Smuggled Cargo destroyed
-							provider = { "o", 520359 },	-- Smuggled Cargo destroyed
+							provider = { "o", 520359 },	-- Smuggled Cargo
 							coord = { 35.1, 43.9, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 					},
@@ -1097,7 +1097,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 					coord = { 35.8, 43.8, MAP.MIDNIGHT.EVERSONG_WOODS },
 					groups = {
 						objective(1, {	-- 0/1 Use Grappling Hook to board ship
-							provider = { "o", 544167 },	-- Use Grappling Hook to board ship
+							provider = { "o", 544167 },	-- Grappling Hook Rope
 							coord = { 36.8, 43.4, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						objective(2, {	-- 0/1 Captain Dorynth Bloodwake slain
@@ -1203,7 +1203,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 					coord = { 50.8, 61.1, MAP.MIDNIGHT.SILVERMOON_CITY },
 					groups = {
 						objective(1, {	-- 0/1 Place the Wardbreaker
-							provider = { "o", 531507 },	-- Place the Wardbreaker
+							provider = { "o", 531507 },	-- Depleted Wardbreaker
 							coord = { 50.7, 61.1, MAP.MIDNIGHT.SILVERMOON_CITY },
 						}),
 						objective(2, {	-- 0/1 Thrumming Amulet disenchanted
@@ -1230,7 +1230,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 					coord = { 54.3, 33.8, MAP.MIDNIGHT.SILVERMOON_CITY },
 					groups = {
 						objective(1, {	-- 0/100% Fel ward destroyed
-							provider = { "o", 527392 },	-- 
+							provider = { "o", 527392 },	-- Coalescing Soul Shard
 							coord = { 54.3, 33.8, MAP.MIDNIGHT.SILVERMOON_CITY },
 						}),
 					},
@@ -1348,7 +1348,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 							coord = { 56.9, 43.1, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						objective(5, {	-- 0/1 Examine Taemin's favorite book
-							provider = { "o", 555878 },	-- Examine Taemin's favorite book
+							provider = { "o", 555878 },	-- Thalassian Legends
 							coord = { 56.7, 41.0, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 					},
@@ -2171,21 +2171,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 								{ "n", 247551 },	-- Daggerspine Myrmidon
 								{ "n", 256785 },	-- Deeplurk Ritualist
 								{ "n", 256794 },	-- Deeplurk Siphoner
+								{ "n", 258827 },	-- Deeplurk Overseer
 								{ "n", 256786 },	-- Deeplurk Myrmidon
+								{ "n", 258825 },	-- Deeplurk Siren
+								{ "n", 258828 },	-- Deeplurk Myrmidon
+								{ "n", 247966 },	-- Daggerspine Infuser
+								{ "n", 256789 },	-- Deeplurk Emissary
+								{ "n", 258826 },	-- Merciless Extractor
 							},
-							coords = {
-								{ 36.8, 60.6, MAP.MIDNIGHT.EVERSONG_WOODS },
-								{ 37.2, 62.2, MAP.MIDNIGHT.EVERSONG_WOODS },
-								{ 37.6, 63.5, MAP.MIDNIGHT.EVERSONG_WOODS },
-							},
-						}),
-						objective(4, {	-- 0/1 Daggerspine Infuser
-							provider = { "n", 247966 },	-- Daggerspine Infuser
-							coord = { 35.6, 68.0, MAP.MIDNIGHT.EVERSONG_WOODS },
-						}),
-						objective(5, {	-- 0/1 Deeplurk Emissary
-							provider = { "n", 256789 },	-- Deeplurk Emissary
-							coord = { 37.0, 65.3, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 					},
 				}),
