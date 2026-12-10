@@ -85,28 +85,44 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 					249413,	-- Previously Loved Earring (QI!)
 					249412,	-- Smelly Left Shoe (QI!)
 					249415,	-- Throk's Scroll of Doom (QI!)
-					249411,	-- Twilight Tokens (QI!)
+				},
+				groups = {
+					objective(1, {	-- 0/6 Twilight Tokens
+						provider = { "i", 249411 },	-- Twilight Tokens
+					}),
 				},
 			}),
 			q(91972),	-- Hold the Watch
 			q(91977),	-- Less Lawless
 			q(91976),	-- Lightbloom Dimmed
 			q(91973, {	-- Naga Blade
-				o(568483, {	-- Naga Scimitar
+				objective(1, {	-- 0/7 Naga Scimitar
+					providers = {
+						{ "i", 249499 },	-- Naga Scimitar
+						{ "o", 568483 },	-- Naga Scimitar
+					},
 					coords = {
 						{ 35.0, 68.2, MAP.MIDNIGHT.EVERSONG_WOODS },
 						{ 36.0, 68.1, MAP.MIDNIGHT.EVERSONG_WOODS },
 						{ 36.6, 68.3, MAP.MIDNIGHT.EVERSONG_WOODS },
 						{ 37.2, 68.7, MAP.MIDNIGHT.EVERSONG_WOODS },
 					},
-					groups = { i(249499) },	-- Naga Scimitar (QI!)
 				}),
 			}),
 			q(91974, {	-- Sunfire to the Blade
-				qi = 249691,	-- Holy Sunfire (QI!)
+				groups = {
+					objective(1, {	-- 0/10 Twilight intruders purged
+						provider = { "i", 249691 },	-- Holy Sunfire
+					}),
+				},
 			}),
 			q(91978, {	-- Taxing the Tideborne
-				o_repeated({
+				objective(1, {	-- 0/50 Tideborne Doubloon
+					providers = {
+						{ "i", 249686 },	-- Tideborne Doubloon
+						{ "o", 568550 },	-- Sack of Coins
+						{ "o", 629446 },	-- Smuggler's Satchel
+					},
 					coords = {
 						{ 37.7, 44.9, MAP.MIDNIGHT.SILVERMOON_CITY },
 						{ 37.4, 45.2, MAP.MIDNIGHT.SILVERMOON_CITY },
@@ -116,15 +132,20 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 						{ 40.2, 45.0, MAP.MIDNIGHT.SILVERMOON_CITY },
 						{ 40.6, 43.9, MAP.MIDNIGHT.SILVERMOON_CITY },
 					},
-					groups = {
-						o(568550),	-- Sack of Coins
-						o(629446),	-- Smuggler's Satchel
-						i(249686),	-- Tideborne Dubloon (QI!)
-					},
 				}),
 			}),
 			q(91975, {	-- That's Our Wood
-				qi = 249407,	-- Harvested Lightwood (QI!)
+				groups = {
+					objective(1, {	-- 0/5 Harvested Lightwood
+						provider = { "i", 249407 },	-- Harvested Lightwood
+						crs = {
+							236372,	-- Amani Feller
+							236374,	-- Amani Enforcer
+							237344,	-- Amani Watcher
+							252521,	-- Amani Watcher
+						},
+					}),
+				},
 			}),
 		})),
 		-- Farstriders weekly
@@ -135,43 +156,86 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 			isWeekly = true,
 		}, {
 			q(91991, {	-- A Little Errand
-				o(568943, {	-- Vintner's Golden
+				objective(1, {	-- 0/1 Vintner's Golden
+					providers = {
+						{ "i", 249732 },	-- Vintner's Golden
+						{ "o", 568943 },	-- Vintner's Golden
+					},
 					coord = { 39.9, 60.8, MAP.MIDNIGHT.EVERSONG_WOODS },
-					groups = { i(249732), },	-- Vintner's Golden (QI!)
 				}),
 			}),
 			q(91988, {	-- Brightwing Conservation
-				qi = 249775,	-- Bright Berry (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Lure Cerul
+						provider = { "i", 249775 },	-- Bright Berry
+					}),
+					objective(2, {	-- 0/1 Lead Cerul home
+						provider = { "n", 249605 },	-- Cerul
+					}),
+				},
 			}),
 			q(90575),	-- Fortify the Runestones: Farstriders
 			q(91989, {	-- Ghostland Peppers
-				o(568477, {	-- Ghostland Pepper
-					i(249497),	-- Ghostland Pepper (QI!)
+				objective(1, {	-- 0/12 Ghostland Pepper
+					providers = {
+						{ "i", 249497 },	-- Ghostland Pepper
+						{ "o", 568477 },	-- Ghostland Pepper
+					},
 				}),
 			}),
 			q(91983, {	-- Lovely Plumage
+				objective(1, {	-- 0/8 Bright Feather
+					providers = {
+						{ "i", 249439 },	-- Bright Feather
+						{ "o", 568241 },	-- Bright Feather
+					},
+				}),
 				o(568241, {	-- Bright Feather
 					groups = {
-						i(249439),	-- Bright Feather (QI!)
 						i(249440),	-- Bright Feather (QI!)
 					},
 				}),
 			}),
 			q(91987, {	-- Potted Lashers
-				qi = 249418,	-- Lightblooming Bulb (QI!)
+				groups = {
+					objective(1, {	-- 0/8 Lightblooming Bulb
+						provider = { "i", 249418 },	-- Lightblooming Bulb
+						crs = {
+							237395,	-- Lightbloom Lasher
+							241580,	-- Irradiant Overgrowth
+							244924,	-- Invasive Prismonia
+						},
+					}),
+				},
 			}),
 			q(91986, {	-- Put a Little Snap in Their Step
-				qi = 249779,	-- Discordant Tune (QI!)
+				groups = {
+					objective(1, {	-- 0/8 Daggerspine Snapdragons driven mad
+						provider = { "i", 249779 },	-- Discordant Tune
+					}),
+				},
 			}),
 			q(91984, {	-- Sungrub Silk
-				qi = 249422,	-- Sunsilk (QI!)
+				groups = {
+					objective(1, {	-- 0/3 Sunsilk
+						provider = { "i", 249422 },	-- Sunsilk
+						coord = { 48.2, 76.2, MAP.MIDNIGHT.EVERSONG_WOODS },
+						cr = 246574,	-- Sungrub
+					}),
+				},
 			}),
 			q(91990, {	-- Sunset to Sea
-				qi = 267040,	-- Sea Caller (QI!)
+				groups = {
+					objective(1, {	-- 0/7 Sea Slugs freed
+						provider = { "i", 267040 },	-- Sea Caller
+					}),
+				},
 			}),
 			q(91985, {	-- Windrunner Memorabilia
-				qi = 249542,	-- Partially Used Memento (QI!)
 				groups = {
+					objective(1, {	-- 0/5 Partially-Used Memento
+						provider = { "i", 249542 },	-- Partially-Used Memento
+					}),
 					o(568507, {	-- Relocation Crate
 						coords = {
 							{ 36.3, 73.0, MAP.MIDNIGHT.EVERSONG_WOODS },
@@ -205,25 +269,50 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 			isWeekly = true,
 		}, {
 			q(91993, {	-- Diminutive Demand
-				qi = 249437,	-- Wand of Diminutive Proportions (QI!)
+				groups = {
+					objective(1, {	-- 0/4 Toads shrunk and captured
+						provider = { "i", 249437 },	-- Wand of Diminutive Proportions
+					}),
+				},
 			}),
 			q(91996, {	-- Fit for a Magister
-				o(568276, {	-- Unoccupied Mana Loom
+				objective(1, {	-- 0/5 Iridescent Mana Silk collected
+					provider = { "o", 568256 },	-- Iridescent Mana Silk
+					coord = { 46.4, 35.6, MAP.MIDNIGHT.EVERSONG_WOODS },
+				}),
+				objective(2, {	-- 0/1 Bolt of Mana Silk Cloth
+					providers = {
+						{ "i", 249445 },	-- Bolt of Mana Silk Cloth
+						{ "o", 568276 },	-- Unoccupied Mana Loom
+					},
 					coord = { 47.0, 36.2, MAP.MIDNIGHT.EVERSONG_WOODS },
-					groups = { i(249445) },	-- Bolt of Mana Silk Cloth (QI!)
 				}),
 			}),
 			q(90573),	-- Fortify the Runestones: Magisters
 			q(89277, {	-- Illuminate the Space
-				qi = 239067,	-- Luminous Fibers
+				groups = {
+					objective(1, {	-- 0/8 Luminous Fibers
+						provider = { "i", 239067 },	-- Luminous Fibers
+					}),
+				},
 			}),
 			q(89276),	-- Light Snacks
 			q(89278),	-- Minding Our Duty
 			q(91997, {	-- Power Clean
-				qi = 249452,	-- Inanimate Broom (QI!)
+				groups = {
+					objective(1, {	-- 0/5 Inanimate Broom
+						provider = { "i", 249452 },	-- Inanimate Broom
+						coord = { 57.0, 40.2, MAP.MIDNIGHT.EVERSONG_WOODS },
+						cr = 247199,	-- Ornery Sweeper
+					}),
+				},
 			}),
 			q(91994, {	-- Pyrepetal Purposes
-				qi = 249444,	-- Eversong Pyrepetal (QI!)
+				groups = {
+					objective(1, {	-- 0/5 Eversong Pyrepetal
+						provider = { "i", 249444 },	-- Eversong Pyrepetal
+					}),
+				},
 			}),
 			q(91995),	-- What Horrible Magic
 			q(91992, {	-- Where Has the Wine Gone?
@@ -245,24 +334,48 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 			isWeekly = true,
 		}, {
 			q(91999, {	-- A Bit of Bloodthistle
-				qi = 249472,	-- Fragrant Bloodthistle (QI!)
+				groups = {
+					objective(1, {	-- 0/5 Fragrant Bloodthistle
+						provider = { "i", 249472 },	-- Fragrant Bloodthistle
+					}),
+				},
 			}),
 			q(92003, {	-- Artisanal Replicas
-				qi = 249688,	-- Felo'melorn Replica (QI!)
+				groups = {
+					objective(1, {	-- 0/5 Felo'melorn Replica tested
+						provider = { "i", 249688 },	-- Felo'melorn Replica
+					}),
+				},
 			}),
 			q(92007, {	-- Begged, Borrowed or Stolen
-				o(568519, {	-- Chest of Stolen Valuables
+				objective(3, {	-- 0/1 Chest of Stolen Valuables
+					providers = {
+						{ "i", 249544 },	-- Chest of Stolen Valuables
+						{ "o", 568519 },	-- Chest of Stolen Valuables
+					},
 					coord = { 57.4, 35.3, MAP.MIDNIGHT.EVERSONG_WOODS },
-					groups = { i(249544) },	-- Chest of Stolen Valuables (QI!)
 				}),
 			}),
 			q(92000),	-- Bring the Ruckus
 			q(92002, {	-- Dangerous Showpieces
-				qi = 249528,	-- Twilight Weaponry (QI!)
+				groups = {
+					objective(1, {	-- 0/6 Twilight Weaponry
+						provider = { "i", 249528 },	-- Twilight Weaponry
+						crs = {
+							242970,	-- Twilight Blade
+							242971,	-- Twilight Shadecaster
+							242972,	-- Twilight Heavyweight
+						},
+					}),
+				},
 			}),
 			q(90576),	-- Fortify the Runestones: Shades of the Row
 			q(92001, {	-- One Smuggler to Another
-				o(568506, {	-- Smuggled Goods
+				objective(1, {	-- 0/5 Smuggled Goods
+					providers = {
+						{ "i", 249517 },	-- Smuggled Goods
+						{ "o", 568506 },	-- Smuggled Goods
+					},
 					coords = {
 						{ 36.8, 43.7, MAP.MIDNIGHT.EVERSONG_WOODS },
 						{ 36.9, 44.8, MAP.MIDNIGHT.EVERSONG_WOODS },
@@ -273,20 +386,39 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 						{ 40.6, 44.9, MAP.MIDNIGHT.EVERSONG_WOODS },
 						{ 40.7, 44.6, MAP.MIDNIGHT.EVERSONG_WOODS },
 					},
-					groups = { i(249517) },	-- Smuggled Goods (QI!)
 				}),
 			}),
 			q(92004, {	-- Shady Dealings
-				qi = 249687,	-- Poisonous Frog Secretions (QI!)
+				groups = {
+					objective(1, {	-- 0/6 Poisonous Frog Secretions
+						provider = { "i", 249687 },	-- Poisonous Frog Secretions
+						coord = { 56.4, 77.4, MAP.MIDNIGHT.EVERSONG_WOODS },
+						cr = 249358,	-- Poisonous Passhopper
+					}),
+				},
 			}),
 			q(92005, {	-- Throw The Dice
-				qi = 249541,	-- Naga Fang (QI!)
+				groups = {
+					objective(1, {	-- 0/12 Naga Fang
+						provider = { "i", 249541 },	-- Naga Fang
+						crs = {
+							239519,	-- Tideborne Smuggler
+							239521,	-- Tideborne Freighter
+						},
+					}),
+				},
 			}),
 			q(92006, {	-- We Need a Refill
-				qis = {
-					249555,	-- Bloodthistle Brandy (QI!)
-					249556,	-- Mana Burner (QI!)
-					249557,	-- Sun-Kissed Tranquilla (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Bloodthistle Brandy
+						provider = { "i", 249555 },	-- Bloodthistle Brandy
+					}),
+					objective(2, {	-- 0/1 Mana Burner
+						provider = { "i", 249556 },	-- Mana Burner
+					}),
+					objective(3, {	-- 0/1 Sun-Kissed Tranquilla
+						provider = { "i", 249557 },	-- Sun-Kissed Tranquilla
+					}),
 				},
 			}),
 		})),
@@ -295,6 +427,27 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 				sourceQuests = { 89290 },	-- Saltheril's Soiree (AW weekly unlock)
 				coord = { 42.7, 47.3, MAP.MIDNIGHT.EVERSONG_WOODS },
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 Song chosen
+						providers = {
+							{ "o", 568038 },	-- Farstrider Arrow
+							{ "o", 568047 },	-- Marked Card
+							{ "o", 568299 },	-- Decorative Shield
+						},
+						coords = {
+							{ 43.0, 47.7, MAP.MIDNIGHT.EVERSONG_WOODS },
+							{ 42.8, 46.4, MAP.MIDNIGHT.EVERSONG_WOODS },
+							{ 43.4, 47.3, MAP.MIDNIGHT.EVERSONG_WOODS },
+						},
+					}),
+					objective(3, {	-- 0/5 Runaway Tome slain
+						provider = { "n", 249396 },	-- Runaway Tome
+						coord = { 42.4, 47.0, MAP.MIDNIGHT.EVERSONG_WOODS },
+					}),
+					objective(4, {	-- 0/5 Unlit Lantern slain
+						provider = { "n", 249457 },	-- Unlit Lantern
+					}),
+				},
 			}),
 		}),
 		n(REWARDS, {
