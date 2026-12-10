@@ -549,7 +549,10 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(11, 11, 1),
 					groups = {
 						objective(1, {	-- Night Elf Moon Crystal Deactivated
-							provider = { "i", 23191 },	-- Crystal Controlling Orb
+							providers = {
+								{ "o", 181359 },	-- Night Elf Moon Crystal
+								{ "i", 23191 },	-- Crystal Controlling Orb
+							},
 							coord = { 58.0, 65.0, GHOSTLANDS },
 							cr = 16333,	-- Sentinel Infiltrator
 						}),
