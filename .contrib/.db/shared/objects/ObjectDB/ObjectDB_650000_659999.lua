@@ -5286,6 +5286,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[652056] = {
+		readable = "Black-Venom Grouper",
+		model = 1994490,
+		text = {
+			en = "Black-Venom Grouper",
+		},
+	},
 [652228] = {
 		readable = "Dwarven Heirloom",
 		ignorewowhead = true,
@@ -5926,6 +5933,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Хал'хадарское мини-хранилище",
 			cn = "哈尔哈达尔口袋仓库",
 			tw = "赫哈達儲物口袋",
+		},
+	},
+[655349] = {
+		readable = "Forgotten Altar",
+		model = 6153808,
+		text = {
+			en = "Forgotten Altar",
+		},
+	},
+[655555] = {
+		readable = "Tyr's Security Disc",
+		model = 4391083,
+		text = {
+			en = "Tyr's Security Disc",
 		},
 	},
 [655738] = {
@@ -7370,6 +7391,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			cn = "糖罐",
 			tw = "糖果桶",
 		},
+[659962] = {
+		readable = "Wood Debris Pile",
+		model = 4329937,
+		text = {
+			en = "Wood Debris Pile",
+		},
+	},
 	},
 })
 do ObjectDB[objectID] = objectData; end

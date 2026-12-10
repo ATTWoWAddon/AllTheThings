@@ -50,6 +50,48 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "冷風木材",
 		},
 	},
+[570514] = {
+		readable = "Domanaar Scrystone",
+		model = 7119312,
+		text = {
+			en = "Domanaar Scrystone",
+		},
+	},
+[570515] = {
+		readable = "Domanaar Scrystone",
+		model = 7119312,
+		text = {
+			en = "Domanaar Scrystone",
+		},
+	},
+[570619] = {
+		readable = "Encroaching Roots",
+		model = 1513207,
+		text = {
+			en = "Encroaching Roots",
+		},
+	},
+[570643] = {
+		readable = "Whispering Chair",
+		model = 5916198,
+		text = {
+			en = "Whispering Chair",
+		},
+	},
+[570668] = {
+		readable = "Dark Horde Weapon Rack",
+		model = 903889,
+		text = {
+			en = "Dark Horde Weapon Rack",
+		},
+	},
+[570674] = {
+		readable = "Encroaching Bitterbloom",
+		model = 6437978,
+		text = {
+			en = "Encroaching Bitterbloom",
+		},
+	},
 [570882] = {
 		readable = "Inert Shadow Crystal",
 		model = 6856618,
@@ -101,6 +143,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "冷風木材",
 		},
 	},
+[571007] = {
+		readable = "Release Potadpoles",
+		model = 353152,
+		text = {
+			en = "Release Potadpoles",
+		},
+	},
 [571034] = {
 		readable = "Coldwind Lumber",
 		model = 6922313,
@@ -116,6 +165,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Морозная древесина",
 			cn = "冷风木料",
 			tw = "冷風木材",
+		},
+	},
+[571056] = {
+		readable = "Sinister Weapon Rack",
+		model = 5928057,
+		text = {
+			en = "Sinister Weapon Rack",
+		},
+	},
+[571058] = {
+		readable = "Strange Barrel",
+		model = 6320658,
+		text = {
+			en = "Strange Barrel",
 		},
 	},
 [571070] = {
@@ -150,6 +213,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Древесина Олембы",
 			cn = "奥雷巴木料",
 			tw = "奧萊姆貝木材",
+		},
+	},
+[571072] = {
+		readable = "Whispering Chair",
+		model = 5916198,
+		text = {
+			en = "Whispering Chair",
 		},
 	},
 [571099] = {
@@ -2753,6 +2823,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "奧萊姆貝木材",
 		},
 	},
+[572157] = {
+		readable = "Shackling Post",
+		model = 5975182,
+		text = {
+			en = "Shackling Post",
+		},
+	},
+[572158] = {
+		readable = "Shackling Post",
+		model = 5975182,
+		text = {
+			en = "Shackling Post",
+		},
+	},
+[572159] = {
+		readable = "Shackling Post",
+		model = 5975182,
+		text = {
+			en = "Shackling Post",
+		},
+	},
 [572254] = {
 		readable = "Ironwood Lumber",
 		model = 6922313,
@@ -3296,6 +3387,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "聖匣的失落油漆補給品",
 		},
 	},
+[573141] = {
+		readable = "Invasive Fungi",
+		model = 5413064,
+		text = {
+			en = "Invasive Fungi",
+		},
+	},
 [573307] = {
 		readable = "Kemet's Simmering Cauldron",
 		model = 6650902,
@@ -3311,6 +3409,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Кипящий котел Кемета",
 			cn = "科美特的炖煮大锅",
 			tw = "克梅特的悶燒大鍋",
+		},
+	},
+[573355] = {
+		readable = "Portal to Bel'ameth",
+		model = 5545934,
+		text = {
+			en = "Portal to Bel'ameth",
 		},
 	},
 [573368] = {
@@ -3447,6 +3552,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Зрелый кровавый лепесток",
 			cn = "成熟的血色花瓣",
 			tw = "成熟的血花瓣",
+		},
+	},
+[573838] = {
+		readable = "Ley Line Coil",
+		model = 1354951,
+		text = {
+			en = "Ley Line Coil",
 		},
 	},
 [573841] = {
@@ -3687,6 +3799,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "遭竊的補給品",
 		},
 	},
+[574751] = {
+		readable = "Ritual Component",
+		model = 5975156,
+		text = {
+			en = "Ritual Component",
+		},
+	},
+[574757] = {
+		readable = "Ritual Component",
+		model = 5975158,
+		text = {
+			en = "Ritual Component",
+		},
+	},
+[574758] = {
+		readable = "Ritual Component",
+		model = 5975154,
+		text = {
+			en = "Ritual Component",
+		},
+	},
 [574830] = {
 		readable = "Heartwisp Shrub",
 		model = 5770081,
@@ -3870,6 +4003,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Заколдованные ягоды",
 			-- TODO: cn = "",
 			tw = "施咒莓果",
+		},
+	},
+[576255] = {
+		readable = "Withered Root Segment",
+		model = 5163311,
+		text = {
+			en = "Withered Root Segment",
 		},
 	},
 [576282] = {
@@ -4175,6 +4315,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Тайник умельца",
 			cn = "工匠之箱",
 			tw = "工匠寶箱",
+		},
+	},
+[577802] = {
+		readable = "Void Portal",
+		model = 5045776,
+		text = {
+			en = "Void Portal",
 		},
 	},
 [577805] = {

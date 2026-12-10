@@ -135,6 +135,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "虛無狂熱",
 		},
 	},
+[580119] = {
+		readable = "Gravewax Candle",
+		model = 3067250,
+		text = {
+			en = "Gravewax Candle",
+		},
+	},
+[581638] = {
+		readable = "Gravewax Candle",
+		model = 3067250,
+		text = {
+			en = "Gravewax Candle",
+		},
+	},
+[581639] = {
+		readable = "Gravewax Candle",
+		model = 3067250,
+		text = {
+			en = "Gravewax Candle",
+		},
+	},
+[581640] = {
+		readable = "Gravewax Candle",
+		model = 3067250,
+		text = {
+			en = "Gravewax Candle",
+		},
+	},
 [581734] = {
 		readable = "Valley Bone",
 		model = 199754,
@@ -459,6 +487,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "石洗補給品",
 		},
 	},
+[584421] = {
+		readable = "Drink",
+		model = 5373467,
+		text = {
+			en = "Drink",
+		},
+	},
 [584445] = {
 		readable = "Ironwood Lumber",
 		model = 6922313,
@@ -491,6 +526,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Древесина железного дерева",
 			cn = "铁木木料",
 			tw = "鐵木木材",
+		},
+	},
+[584495] = {
+		readable = "Drifter Egg Sack",
+		model = 4208744,
+		text = {
+			en = "Drifter Egg Sack",
 		},
 	},
 [584503] = {
@@ -806,6 +848,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "儀式用品",
 		},
 	},
+[584805] = {
+		readable = "Profaned Remains",
+		model = 6153816,
+		text = {
+			en = "Profaned Remains",
+		},
+	},
+[586570] = {
+		readable = "Shattered Mound",
+		model = 6733840,
+		text = {
+			en = "Shattered Mound",
+		},
+	},
+[586572] = {
+		readable = "Defiled Shrine",
+		model = 6733835,
+		text = {
+			en = "Defiled Shrine",
+		},
+	},
+[586648] = {
+		readable = "Large Mossrock",
+		model = 5006773,
+		text = {
+			en = "Large Mossrock",
+		},
+	},
 [586651] = {
 		readable = "Ashwood Lumber",
 		model = 6922313,
@@ -821,6 +891,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Ясеневая древесина",
 			cn = "灰木木料",
 			tw = "灰木木材",
+		},
+	},
+[586733] = {
+		readable = "Ghostflower Tea",
+		model = 7412672,
+		text = {
+			en = "Ghostflower Tea",
+		},
+	},
+[586807] = {
+		readable = "Elven Cutlery",
+		model = 7014298,
+		text = {
+			en = "Elven Cutlery",
 		},
 	},
 [587126] = {
@@ -966,6 +1050,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "石缸",
 		},
 	},
+[587413] = {
+		readable = "Petalwing Nest",
+		model = 5199469,
+		text = {
+			en = "Petalwing Nest",
+		},
+	},
 [587443] = {
 		readable = "Ripe Grapes",
 		model = 996188,
@@ -1083,6 +1174,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Павший охотник",
 			cn = "堕落猎手",
 			tw = "獵人英靈",
+		},
+	},
+[588904] = {
+		readable = "Haunted Sarcophagus",
+		model = 6195750,
+		text = {
+			en = "Haunted Sarcophagus",
 		},
 	},
 [588950] = {

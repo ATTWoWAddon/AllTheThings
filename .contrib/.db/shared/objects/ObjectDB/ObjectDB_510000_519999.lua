@@ -264,6 +264,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "血草灌木",
 		},
 	},
+[516295] = {
+		readable = "Loa Incense",
+		model = 6654755,
+		text = {
+			en = "Loa Incense",
+		},
+	},
 [516296] = {
 		readable = "Sureki Cage",
 		model = 4996096,

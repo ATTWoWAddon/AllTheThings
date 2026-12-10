@@ -1851,6 +1851,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: cn = "",
 			-- TODO: tw = "",
 		},
+[679038] = {
+		readable = "Mural",
+		model = 7498516,
+		text = {
+			en = "Mural",
+		},
+[679039] = {
+		readable = "Mural",
+		model = 7498518,
+		text = {
+			en = "Mural",
+		},
+[679040] = {
+		readable = "Mural",
+		model = 7498517,
+		text = {
+			en = "Mural",
+		},
+	},
+	},
+	},
 	},
 })
 do ObjectDB[objectID] = objectData; end

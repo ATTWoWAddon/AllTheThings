@@ -696,6 +696,41 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "遭竊的工具",
 		},
 	},
+[625400] = {
+		readable = "Loa-Speaker's Mask",
+		model = 6163853,
+		text = {
+			en = "Loa-Speaker's Mask",
+		},
+	},
+[625401] = {
+		readable = "Damaged Amani Tablet",
+		model = 6733838,
+		text = {
+			en = "Damaged Amani Tablet",
+		},
+	},
+[625402] = {
+		readable = "Amani Chisel",
+		model = 6125159,
+		text = {
+			en = "Amani Chisel",
+		},
+	},
+[625556] = {
+		readable = "Snake Tunnel",
+		model = 7462424,
+		text = {
+			en = "Snake Tunnel",
+		},
+	},
+[625577] = {
+		readable = "Broken Picnic Basket",
+		model = 6733830,
+		text = {
+			en = "Broken Picnic Basket",
+		},
+	},
 [625582] = {
 		readable = "Fuzzle's Treasure",
 		model = 196979,
@@ -711,6 +746,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Сокровище Ероша",
 			cn = "法兹尔的财宝",
 			tw = "弗索的寶藏",
+		},
+	},
+[625642] = {
+		readable = "Shattered Teapot",
+		model = 6777601,
+		text = {
+			en = "Shattered Teapot",
 		},
 	},
 [625779] = {

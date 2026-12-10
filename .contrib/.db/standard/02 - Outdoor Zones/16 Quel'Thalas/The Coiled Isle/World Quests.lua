@@ -264,11 +264,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 			}),
 			q(95513, {	-- Rattlin' the Reptiles
 				coord = { 65.0, 38.4, MAP.MIDNIGHT.THE_COILED_ISLE },
-				groups = {
-					objective(2, {	-- 0/6 Weapon Racks Destroyed
-						provider = { "o", 641440 },	-- Weapon Racks Destroyed
-					}),
-				},
 			}),
 			q(93664, {	-- Rotten Fish
 				coord = { 61.0, 38.2, MAP.MIDNIGHT.THE_COILED_ISLE },

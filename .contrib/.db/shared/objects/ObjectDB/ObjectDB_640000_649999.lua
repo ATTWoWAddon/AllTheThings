@@ -66,6 +66,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "晦暗阿曼尼戰刃",
 		},
 	},
+[642041] = {
+		readable = "Ghastly Barricade",
+		model = 7277198,
+		text = {
+			en = "Ghastly Barricade",
+		},
+	},
+[642043] = {
+		readable = "Pillar of Ruin",
+		model = 7277152,
+		text = {
+			en = "Pillar of Ruin",
+		},
+	},
+[642044] = {
+		readable = "Depraved Effigy",
+		model = 7277153,
+		text = {
+			en = "Depraved Effigy",
+		},
+	},
 [642071] = {
 		readable = "Jaktu's Cursed Blade",
 		text = {
@@ -80,6 +101,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Jaktu's Cursed Blade",
 			cn = "Jaktu's Cursed Blade",
 			tw = "賈克圖的詛咒之刃",
+		},
+	},
+[642119] = {
+		readable = "Cliffdweller Corpse",
+		model = 3953480,
+		text = {
+			en = "Cliffdweller Corpse",
 		},
 	},
 [642203] = {
@@ -150,6 +178,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "被遺忘的面具",
 		},
 	},
+[642315] = {
+		readable = "Glimmering Bone Pile",
+		model = 1595248,
+		text = {
+			en = "Glimmering Bone Pile",
+		},
+	},
 [642316] = {
 		readable = "Cracked Skull",
 		model = 6153817,
@@ -181,6 +216,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Damaged Loa Trinket",
 			cn = "Damaged Loa Trinket",
 			tw = "受損的羅亞飾品",
+		},
+	},
+[642439] = {
+		readable = "Amani Banner",
+		model = 6212436,
+		text = {
+			en = "Amani Banner",
+		},
+	},
+[642441] = {
+		readable = "Forgotten Coin",
+		model = 2313815,
+		text = {
+			en = "Forgotten Coin",
 		},
 	},
 [642517] = {

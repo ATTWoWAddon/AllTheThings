@@ -254,6 +254,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "奈薩斯王的戰利品",
 		},
 	},
+[562369] = {
+		readable = "Void-Tainted Light",
+		model = 1249278,
+		text = {
+			en = "Void-Tainted Light",
+		},
+	},
 [562439] = {
 		readable = "Fel-Touched Lumber",
 		model = 6922313,
@@ -322,6 +329,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "霉塊",
 		},
 	},
+[563492] = {
+		readable = "Containment Ward",
+		model = 4732018,
+		text = {
+			en = "Containment Ward",
+		},
+	},
 [563508] = {
 		readable = "Kobold Tunneling",
 		model = 189528,
@@ -354,6 +368,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Указ об изъятии",
 			cn = "回收令状",
 			tw = "回收之令",
+		},
+	},
+[563603] = {
+		readable = "Void-Tainted Totem",
+		model = 4524204,
+		text = {
+			en = "Void-Tainted Totem",
+		},
+	},
+[563605] = {
+		readable = "Void-Tainted Training Stick",
+		model = 6683997,
+		text = {
+			en = "Void-Tainted Training Stick",
+		},
+	},
+[563606] = {
+		readable = "Void-Tainted Carving",
+		model = 1249274,
+		text = {
+			en = "Void-Tainted Carving",
 		},
 	},
 [564545] = {
@@ -407,6 +442,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "過剩源質",
 		},
 	},
+[564999] = {
+		readable = "Yu'relen's Elixir",
+		model = 243481,
+		text = {
+			en = "Yu'relen's Elixir",
+		},
+	},
 [565238] = {
 		readable = "Light Shard",
 		model = 1607561,
@@ -422,6 +464,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Осколок Света",
 			cn = "圣光碎片",
 			tw = "光之裂片",
+		},
+	},
+[565733] = {
+		readable = "Unsealed Letter",
+		model = 6025933,
+		text = {
+			en = "Unsealed Letter",
+		},
+	},
+[565735] = {
+		readable = "Dying Root",
+		model = 6010159,
+		text = {
+			en = "Dying Root",
+		},
+	},
+[565800] = {
+		readable = "Root Dash Delivery Crate",
+		model = 4198209,
+		text = {
+			en = "Root Dash Delivery Crate",
+		},
+	},
+[565928] = {
+		readable = "Communications Orb",
+		model = 5975132,
+		text = {
+			en = "Communications Orb",
 		},
 	},
 [566020] = {
@@ -509,6 +579,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "解鎖的保險箱",
 		},
 	},
+[566549] = {
+		readable = "Domanaar Scrystone",
+		model = 7119312,
+		text = {
+			en = "Domanaar Scrystone",
+		},
+	},
 [566765] = {
 		readable = "Stolen Twilight's Blade Stratagem",
 		model = 6005303,
@@ -594,6 +671,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[567168] = {
+		readable = "Shackling Post",
+		model = 5975182,
+		text = {
+			en = "Shackling Post",
+		},
+	},
 [567202] = {
 		readable = "Cult Orders",
 		model = 5975119,
@@ -626,6 +710,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Штормарионские припасы",
 			cn = "斯托玛兰补给品",
 			tw = "風瑪利昂補給品",
+		},
+	},
+[567396] = {
+		readable = "Echo of Burning Revenge",
+		model = 6759465,
+		text = {
+			en = "Echo of Burning Revenge",
+		},
+	},
+[567397] = {
+		readable = "Echo of Stolen Magic",
+		model = 6759465,
+		text = {
+			en = "Echo of Stolen Magic",
+		},
+	},
+[567398] = {
+		readable = "Echo of the Invading Rift",
+		model = 6759465,
+		text = {
+			en = "Echo of the Invading Rift",
 		},
 	},
 [567709] = {
@@ -713,6 +818,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "南方屏障產生器",
 		},
 	},
+[567738] = {
+		readable = "Echo of a Last Stand",
+		model = 6759465,
+		text = {
+			en = "Echo of a Last Stand",
+		},
+	},
 [567840] = {
 		readable = "Bamboo Lumber",
 		model = 6922313,
@@ -762,6 +874,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Перо орла",
 			cn = "鹰羽",
 			tw = "飛鷹的羽毛",
+		},
+	},
+[568036] = {
+		readable = "Amani War Drum",
+		model = 6153822,
+		text = {
+			en = "Amani War Drum",
+		},
+	},
+[568038] = {
+		readable = "Farstrider Arrow",
+		model = 6005297,
+		text = {
+			en = "Farstrider Arrow",
+		},
+	},
+[568047] = {
+		readable = "Marked Card",
+		model = 5334402,
+		text = {
+			en = "Marked Card",
 		},
 	},
 [568132] = {
@@ -883,6 +1016,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "散落的補給品",
 		},
 	},
+[568256] = {
+		readable = "Iridescent Mana Silk",
+		model = 7082120,
+		text = {
+			en = "Iridescent Mana Silk",
+		},
+	},
 [568276] = {
 		readable = "Unoccupied Mana Loom",
 		model = 7197584,
@@ -898,6 +1038,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Незанятый прядильный станок маны",
 			cn = "空闲的魔法织布机",
 			tw = "無人的法力織布機",
+		},
+	},
+[568299] = {
+		readable = "Decorative Shield",
+		model = 6005299,
+		text = {
+			en = "Decorative Shield",
 		},
 	},
 [568305] = {
@@ -949,6 +1096,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Древесина бамбука",
 			cn = "翠竹木料",
 			tw = "竹子木材",
+		},
+	},
+[568428] = {
+		readable = "Sky's Hope",
+		model = 6796713,
+		text = {
+			en = "Sky's Hope",
 		},
 	},
 [568439] = {
@@ -1119,6 +1273,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Мешок монет",
 			cn = "硬币袋",
 			-- TODO: tw = "",
+		},
+	},
+[568842] = {
+		readable = "Amani War Drum",
+		model = 6153822,
+		text = {
+			en = "Amani War Drum",
+		},
+	},
+[568843] = {
+		readable = "Amani War Drum",
+		model = 6153822,
+		text = {
+			en = "Amani War Drum",
 		},
 	},
 [568943] = {

@@ -237,6 +237,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[554493] = {
+		readable = "Dropped Weapon",
+		model = 192314,
+		text = {
+			en = "Dropped Weapon",
+		},
+	},
+[554498] = {
+		readable = "Dropped Shield",
+		model = 192183,
+		text = {
+			en = "Dropped Shield",
+		},
+	},
 [554501] = {
 		readable = "Dropped Shield",
 		model = 192182,
@@ -696,6 +710,69 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "餘留苦痛",
 		},
 	},
+[555773] = {
+		readable = "Umbric's Harmonial",
+		model = 6700988,
+		text = {
+			en = "Umbric's Harmonial",
+		},
+	},
+[555775] = {
+		readable = "Wildhammer Trophy",
+		model = 433609,
+		text = {
+			en = "Wildhammer Trophy",
+		},
+	},
+[555776] = {
+		readable = "Zun'watha Ritual Scroll",
+		model = 985170,
+		text = {
+			en = "Zun'watha Ritual Scroll",
+		},
+	},
+[555777] = {
+		readable = "Hinterlands Spear",
+		model = 6125176,
+		text = {
+			en = "Hinterlands Spear",
+		},
+	},
+[555781] = {
+		readable = "Umbric's Old Lab Bench",
+		model = 6700998,
+		text = {
+			en = "Umbric's Old Lab Bench",
+		},
+	},
+[555786] = {
+		readable = "Deed to the Umbral Atrium",
+		model = 6103389,
+		text = {
+			en = "Deed to the Umbral Atrium",
+		},
+	},
+[555816] = {
+		readable = "Egg of Shadra",
+		model = 4871099,
+		text = {
+			en = "Egg of Shadra",
+		},
+	},
+[555817] = {
+		readable = "Eye of Shadra",
+		model = 7354103,
+		text = {
+			en = "Eye of Shadra",
+		},
+	},
+[555818] = {
+		readable = "Fang of Shadra",
+		model = 202801,
+		text = {
+			en = "Fang of Shadra",
+		},
+	},
 [555823] = {
 		readable = "Herbalist's Handbook: Eversong Medicinals",
 		ignorewowhead = true,
@@ -747,6 +824,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "《白銀湧流之歌》",
 		},
 	},
+[555878] = {
+		readable = "Thalassian Legends",
+		model = 6081188,
+		text = {
+			en = "Thalassian Legends",
+		},
+	},
+[555910] = {
+		readable = "Flame of the Covenant",
+		model = 6017294,
+		text = {
+			en = "Flame of the Covenant",
+		},
+	},
+[555912] = {
+		readable = "Flame of the Sunreavers",
+		model = 6404171,
+		text = {
+			en = "Flame of the Sunreavers",
+		},
+	},
 [556076] = {
 		readable = "Darkpine Lumber",
 		model = 6922313,
@@ -779,6 +877,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Сияющая огнешляпка",
 			cn = "光耀亮顶蘑菇",
 			tw = "聖輝白閃菇",
+		},
+	},
+[556259] = {
+		readable = "Bonfire",
+		model = 6654746,
+		text = {
+			en = "Bonfire",
 		},
 	},
 [556367] = {
@@ -822,6 +927,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "暗松木材",
 		},
 	},
+[556449] = {
+		readable = "The Silversun Compact",
+		model = 6103388,
+		text = {
+			en = "The Silversun Compact",
+		},
+	},
+[556497] = {
+		readable = "Uncooked Void Meat",
+		model = 961977,
+		text = {
+			en = "Uncooked Void Meat",
+		},
+	},
+[556498] = {
+		readable = "Echo of a Wounded Retreat",
+		model = 6759465,
+		text = {
+			en = "Echo of a Wounded Retreat",
+		},
+	},
+[556499] = {
+		readable = "Unprepared Glowcaps",
+		model = 191746,
+		text = {
+			en = "Unprepared Glowcaps",
+		},
+	},
 [556511] = {
 		readable = "Sunfruit",
 		model = 5242777,
@@ -837,6 +970,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Солнцеплод",
 			cn = "太阳果",
 			tw = "太陽果",
+		},
+	},
+[556513] = {
+		readable = "Ghostflower Tea",
+		model = 7412672,
+		text = {
+			en = "Ghostflower Tea",
+		},
+	},
+[556532] = {
+		readable = "Nest",
+		model = 3159877,
+		text = {
+			en = "Nest",
+		},
+	},
+[556534] = {
+		readable = "Funeral Pyre",
+		model = 6697874,
+		text = {
+			en = "Funeral Pyre",
 		},
 	},
 [556670] = {
@@ -959,6 +1113,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "攔截的貨物",
 		},
 	},
+[556766] = {
+		readable = "Tailor's Work Table",
+		model = 4541198,
+		text = {
+			en = "Tailor's Work Table",
+		},
+	},
+[556767] = {
+		readable = "Jeweler's Bench",
+		model = 4541196,
+		text = {
+			en = "Jeweler's Bench",
+		},
+	},
+[557566] = {
+		readable = "Graftnode of Grief",
+		model = 6404236,
+		text = {
+			en = "Graftnode of Grief",
+		},
+	},
+[557567] = {
+		readable = "Graftnode of Hate",
+		model = 6404236,
+		text = {
+			en = "Graftnode of Hate",
+		},
+	},
 [557572] = {
 		readable = "Nutrient-Rich Dirt",
 		model = 189528,
@@ -1008,6 +1190,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Древесина темной сосны",
 			cn = "黑松木料",
 			tw = "暗松木材",
+		},
+	},
+[558059] = {
+		readable = "Campfire",
+		model = 4928309,
+		text = {
+			en = "Campfire",
+		},
+	},
+[558060] = {
+		readable = "Shadowgraft Energy Container",
+		model = 6795671,
+		text = {
+			en = "Shadowgraft Energy Container",
+		},
+	},
+[558065] = {
+		readable = "Wash Bed",
+		model = 6780544,
+		text = {
+			en = "Wash Bed",
+		},
+	},
+[558066] = {
+		readable = "Fillet Knife",
+		model = 6252855,
+		text = {
+			en = "Fillet Knife",
 		},
 	},
 [558090] = {
@@ -1144,6 +1354,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Я есть Бездна!",
 			cn = "我，即是虚空！",
 			tw = "我已化為虛無！",
+		},
+	},
+[558126] = {
+		readable = "Salad",
+		model = 1108841,
+		text = {
+			en = "Salad",
+		},
+	},
+[558129] = {
+		readable = "Fish Plate",
+		model = 984240,
+		text = {
+			en = "Fish Plate",
+		},
+	},
+[558135] = {
+		readable = "Ribs",
+		model = 946781,
+		text = {
+			en = "Ribs",
+		},
+	},
+[558146] = {
+		readable = "Nutrient-Rich Dirt",
+		model = 189528,
+		text = {
+			en = "Nutrient-Rich Dirt",
 		},
 	},
 [558184] = {

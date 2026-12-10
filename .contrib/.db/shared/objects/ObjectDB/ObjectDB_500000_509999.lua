@@ -1684,6 +1684,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "裂開的全息鑰匙",
 		},
 	},
+[504639] = {
+		readable = "Overcharged Manacell",
+		model = 5928068,
+		text = {
+			en = "Overcharged Manacell",
+		},
+	},
+[504645] = {
+		readable = "Vault Seal",
+		model = 6224354,
+		text = {
+			en = "Vault Seal",
+		},
+	},
 [504669] = {
 		readable = "Mouthwash Bottle",
 		text = {
@@ -1731,6 +1745,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Деревянная бочка",
 			cn = "木桶",
 			-- TODO: tw = "",
+		},
+	},
+[504769] = {
+		readable = "Void Gate",
+		model = 6224353,
+		text = {
+			en = "Void Gate",
 		},
 	},
 [504788] = {
@@ -1953,6 +1974,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "嵌滿藤壺的箱子",
 		},
 	},
+[505577] = {
+		readable = "Religious Leaflet",
+		model = 5975118,
+		text = {
+			en = "Religious Leaflet",
+		},
+	},
 [505680] = {
 		readable = "Animatronic Gear",
 		model = 2067157,
@@ -2004,6 +2032,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "鍍金儲物箱",
 		},
 	},
+[506504] = {
+		readable = "Hastily Packed Belongings",
+		model = 6075563,
+		text = {
+			en = "Hastily Packed Belongings",
+		},
+	},
 [506525] = {
 		readable = "Plundered Artifacts",
 		model = 5689833,
@@ -2019,6 +2054,41 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Награбленные артефакты",
 			cn = "掠夺的神器",
 			tw = "搜刮來的神器",
+		},
+	},
+[506539] = {
+		readable = "Weapon Rack",
+		model = 5975141,
+		text = {
+			en = "Weapon Rack",
+		},
+	},
+[506541] = {
+		readable = "Twilight Banner",
+		model = 5975114,
+		text = {
+			en = "Twilight Banner",
+		},
+	},
+[506592] = {
+		readable = "Abductor Gate",
+		model = 6210893,
+		text = {
+			en = "Abductor Gate",
+		},
+	},
+[506623] = {
+		readable = "Twilight's Blade Supplies",
+		model = 5975169,
+		text = {
+			en = "Twilight's Blade Supplies",
+		},
+	},
+[506624] = {
+		readable = "Profane Knowledge",
+		model = 5975146,
+		text = {
+			en = "Profane Knowledge",
 		},
 	},
 [506640] = {
@@ -2443,6 +2513,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "哈拉尼爾傳家寶",
 		},
 	},
+[508414] = {
+		readable = "Lightbloom Spreader",
+		model = 511490,
+		text = {
+			en = "Lightbloom Spreader",
+		},
+	},
 [508705] = {
 		readable = "Lena's Stein",
 		model = 2918348,
@@ -2508,6 +2585,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Выброшенная батарея",
 			cn = "丢弃的电池",
 			tw = "丟棄的電池",
+		},
+	},
+[508743] = {
+		readable = "Rotting Refuse",
+		model = 4238921,
+		text = {
+			en = "Rotting Refuse",
 		},
 	},
 [509426] = {
@@ -2611,6 +2695,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "下水道乳酪",
 		},
 	},
+[509555] = {
+		readable = "Lightfrenzy Spore-Pod",
+		model = 6055086,
+		text = {
+			en = "Lightfrenzy Spore-Pod",
+		},
+	},
 [509560] = {
 		readable = "Barrel of Fireworks",
 		model = 198273,
@@ -2644,6 +2735,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			cn = "安德麦正宗烹饪法指南",
 			tw = "道地幽坑城料理指南",
 		},
+[509568] = {
+		readable = "Unstable Collector",
+		model = 5928062,
+		text = {
+			en = "Unstable Collector",
+		},
+	},
 	},
 })
 do ObjectDB[objectID] = objectData; end

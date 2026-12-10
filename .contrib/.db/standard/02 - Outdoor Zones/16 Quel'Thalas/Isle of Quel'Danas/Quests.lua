@@ -94,9 +94,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ISLE_OF_QUELDANAS, {
 					objective(4, {	-- 0/1 Ballista C
 						provider = { "o", 519448 },	-- Sun-Blessed Ballista
 					}),
-					objective(5, {	-- 0/1 Ballista D
-						provider = { "o", 519449 },	-- Ballista D
-					}),
 					i(251116),	-- Clasp of the Voidslayer
 					i(251076),	-- Sunwell Defender's Brooch
 				},

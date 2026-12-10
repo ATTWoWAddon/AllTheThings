@@ -57,6 +57,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "鬧鬼的武器架",
 		},
 	},
+[605196] = {
+		readable = "Mature Blood Petal",
+		model = 6210875,
+		text = {
+			en = "Mature Blood Petal",
+		},
+	},
+[605198] = {
+		readable = "Specialized Liver",
+		model = 337613,
+		text = {
+			en = "Specialized Liver",
+		},
+	},
 [607115] = {
 		readable = "Loosened Sand",
 		model = 2059166,

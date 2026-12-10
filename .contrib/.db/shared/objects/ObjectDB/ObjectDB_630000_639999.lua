@@ -159,6 +159,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "一捆木柴",
 		},
 	},
+[631254] = {
+		readable = "Archaedas",
+		model = 511490,
+		text = {
+			en = "Archaedas",
+		},
+	},
 [633653] = {
 		readable = "Purified Egg",
 		model = 1658900,
@@ -327,6 +334,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Сфера транслокации",
 			cn = "传送宝珠",
 			tw = "傳送之門",
+		},
+	},
+[639242] = {
+		readable = "Tyr's Security Disc",
+		model = 4391083,
+		text = {
+			en = "Tyr's Security Disc",
 		},
 	},
 [639617] = {

@@ -33,6 +33,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "耐心寶藏",
 		},
 	},
+[541696] = {
+		readable = "Improvised Waygate",
+		model = 7390203,
+		text = {
+			en = "Improvised Waygate",
+		},
+	},
+[542832] = {
+		readable = "Crackling Energy Vessel",
+		model = 5916227,
+		text = {
+			en = "Crackling Energy Vessel",
+		},
+	},
 [542839] = {
 		readable = "K'areshi Keepsake",
 		model = 6320659,
@@ -101,6 +115,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "搞怪蠟燭",
 		},
 	},
+[543422] = {
+		readable = "Fragile Energy Piping",
+		model = 5916194,
+		text = {
+			en = "Fragile Energy Piping",
+		},
+	},
+[543427] = {
+		readable = "Fragile Energy Piping",
+		model = 6438277,
+		text = {
+			en = "Fragile Energy Piping",
+		},
+	},
+[543716] = {
+		readable = "Fragile Energy Piping",
+		model = 6438277,
+		text = {
+			en = "Fragile Energy Piping",
+		},
+	},
 [543723] = {
 		readable = "Dornic Fir Lumber",
 		model = 6922313,
@@ -116,6 +151,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Древесина дорнской ели",
 			cn = "多恩冷杉木料",
 			tw = "多尼克冷杉木材",
+		},
+	},
+[543725] = {
+		readable = "Volatile Energy Reservoir",
+		model = 5916228,
+		text = {
+			en = "Volatile Energy Reservoir",
 		},
 	},
 [543787] = {
@@ -135,6 +177,55 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "相位能量",
 		},
 	},
+[544004] = {
+		readable = "Embossed Tablet",
+		model = 6212412,
+		text = {
+			en = "Embossed Tablet",
+		},
+	},
+[544089] = {
+		readable = "Gnarldin Head",
+		model = 6212425,
+		text = {
+			en = "Gnarldin Head",
+		},
+	},
+[544139] = {
+		readable = "Clandestine Note",
+		model = 5975118,
+		text = {
+			en = "Clandestine Note",
+		},
+	},
+[544141] = {
+		readable = "Encouraging Poster",
+		model = 6103388,
+		text = {
+			en = "Encouraging Poster",
+		},
+	},
+[544143] = {
+		readable = "Sermon Book",
+		model = 6081188,
+		text = {
+			en = "Sermon Book",
+		},
+	},
+[544144] = {
+		readable = "Guard Schedule",
+		model = 6025931,
+		text = {
+			en = "Guard Schedule",
+		},
+	},
+[544145] = {
+		readable = "Scout Reports",
+		model = 6025929,
+		text = {
+			en = "Scout Reports",
+		},
+	},
 [544167] = {
 		readable = "Grappling Hook Rope",
 		model = 5516436,
@@ -150,6 +241,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Веревка для абордажного крюка",
 			cn = "抓钩绳索",
 			tw = "繩鉤繩索",
+		},
+	},
+[544373] = {
+		readable = "Lodestar of the Great Dark",
+		model = 6224354,
+		text = {
+			en = "Lodestar of the Great Dark",
 		},
 	},
 [544781] = {
@@ -254,6 +352,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "多尼克冷杉木材",
 		},
 	},
+[546885] = {
+		readable = "Gnarldin Head",
+		model = 6212425,
+		text = {
+			en = "Gnarldin Head",
+		},
+	},
 [546928] = {
 		readable = "Dornic Fir Lumber",
 		model = 6922313,
@@ -337,6 +442,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Сугроб",
 			cn = "雪堆",
 			tw = "雪堆",
+		},
+	},
+[547449] = {
+		readable = "Discarded Journal",
+		model = 5975117,
+		text = {
+			en = "Discarded Journal",
 		},
 	},
 [547473] = {
@@ -424,6 +536,48 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "奇維扎的以太儲物箱",
 		},
 	},
+[547669] = {
+		readable = "Amani Banner",
+		model = 6212436,
+		text = {
+			en = "Amani Banner",
+		},
+	},
+[547689] = {
+		readable = "Sin'dorei Banner",
+		model = 6009485,
+		text = {
+			en = "Sin'dorei Banner",
+		},
+	},
+[547694] = {
+		readable = "Rations Cauldron",
+		model = 6994813,
+		text = {
+			en = "Rations Cauldron",
+		},
+	},
+[547706] = {
+		readable = "Sin'dorei Banner",
+		model = 6009485,
+		text = {
+			en = "Sin'dorei Banner",
+		},
+	},
+[547707] = {
+		readable = "Sin'dorei Banner",
+		model = 6009485,
+		text = {
+			en = "Sin'dorei Banner",
+		},
+	},
+[547708] = {
+		readable = "Sin'dorei Banner",
+		model = 6009485,
+		text = {
+			en = "Sin'dorei Banner",
+		},
+	},
 [547740] = {
 		readable = "Dragonpine Lumber",
 		model = 6922313,
@@ -439,6 +593,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Древесина драконьей сосны",
 			cn = "龙松木料",
 			tw = "龍松木材",
+		},
+	},
+[547826] = {
+		readable = "Amani Banner",
+		model = 6212436,
+		text = {
+			en = "Amani Banner",
+		},
+	},
+[547827] = {
+		readable = "Amani Banner",
+		model = 6212436,
+		text = {
+			en = "Amani Banner",
+		},
+	},
+[547828] = {
+		readable = "Amani Banner",
+		model = 6212436,
+		text = {
+			en = "Amani Banner",
 		},
 	},
 [547829] = {
@@ -543,6 +718,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "紫晶花",
 		},
 	},
+[548660] = {
+		readable = "Forgotten Pendant",
+		model = 4551442,
+		text = {
+			en = "Forgotten Pendant",
+		},
+	},
 [548700] = {
 		readable = "Well-Worn Ladle",
 		model = 6326885,
@@ -575,6 +757,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Краденая дрель",
 			cn = "失窃的工艺钻头",
 			tw = "失竊製作鑽",
+		},
+	},
+[548725] = {
+		readable = "Amani Boat",
+		model = 6195764,
+		text = {
+			en = "Amani Boat",
+		},
+	},
+[548727] = {
+		readable = "Fragile Energy Piping",
+		model = 5916194,
+		text = {
+			en = "Fragile Energy Piping",
+		},
+	},
+[548730] = {
+		readable = "Fragile Energy Piping",
+		model = 5916194,
+		text = {
+			en = "Fragile Energy Piping",
 		},
 	},
 [548731] = {
