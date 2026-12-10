@@ -27,22 +27,61 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 					{ 53.5, 18.5, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 					{ 42.7, 12.5, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 				},
-				groups = { spell(1305107) },	-- Run of the Vaults
+				groups = {
+					objective(1, {	-- 0/1 Corroded Key
+						provider = { "i", 280004 },	-- Corroded Key
+					}),
+					objective(2, {	-- 0/1 Mummified Lynx's Paw
+						provider = { "i", 278536 },	-- Mummified Lynx's Paw
+					}),
+					spell(1305107),	-- Run of the Vaults
+				},
 			}),
 			q(97661, {	-- The Protection of the Med'jai
 				qs = 278517,	-- Lost Med'jai Amulet (QS!)
 				coord = { 36.26, 23.70, 2638 },	-- Profaned Mausoleum
-				groups = { spell(1305071) },	-- Spiritual Protection
+				groups = {
+					objective(1, {	-- 0/1 Dispelling Charm
+						provider = { "i", 280005 },	-- Dispelling Charm
+						coord = { 36.2, 50.5, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+						cr = 263253,	-- Spirit of Jin'tal
+					}),
+					objective(2, {	-- 0/1 Lost Med'jai Amulet
+						provider = { "i", 278517 },	-- Lost Med'jai Amulet
+					}),
+					spell(1305071),	-- Spiritual Protection
+				},
 			}),
 			q(97668, {	-- The Watchful Gaze of Szarith
 				qs = 278534,	-- Eye of Szarith (QS!)
 				coord = { 68.60, 15.66, MAP.MIDNIGHT.VAULTS_UNDERBELLY },
-				groups = { spell(1305084) },	-- Broodmaster
+				groups = {
+					objective(1, {	-- 0/1 Excising Knife
+						provider = { "i", 280003 },	-- Excising Knife
+					}),
+					objective(2, {	-- 0/1 Eye of Szarith
+						provider = { "i", 278534 },	-- Eye of Szarith
+					}),
+					spell(1305084),	-- Broodmaster
+				},
 			}),
 			q(97662, {	-- The Winds of Tok'jara
 				qs = 278523,	-- Feather of Tok'jara (QS!)
 				coord = { 48.50, 25.76, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
-				groups = { spell(1305075) },	-- Spectral Winds
+				groups = {
+					objective(1, {	-- 0/1 Feather of Tok'jara
+						provider = { "i", 278523 },	-- Feather of Tok'jara
+					}),
+					objective(2, {	-- 0/1 Spirit Loupe
+						provider = { "i", 280006 },	-- Spirit Loupe
+						crs = {
+							263014,	-- Congealed Malice
+							263015,	-- Khu'tulak <Blade of Nek'zali>
+							263016,	-- Susarikk <Spawn of the First Clutch>
+						},
+					}),
+					spell(1305075),	-- Spectral Winds
+				},
 			}),
 			q(98428, {	-- Vaults of Atal'Utek: The Altar of Corrosion
 				sourceQuest = 97640,	-- Vaults of Atal'Utek: One Coin Too Many
@@ -60,13 +99,21 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 				qg = 262880,	-- Er'inye
 				coord = { 51.2, 62.8, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 				isDaily = true,
-				qi = 278470,	-- Malefic Venom (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Malefic Venom
+						provider = { "i", 278470 },	-- Malefic Venom
+					}),
+				},
 			}),
 			q(96640, {	-- Bounty of the Cursed
 				qg = 262880,	-- Er'inye
 				coord = { 51.2, 62.8, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 				isDaily = true,
-				qi = 275060,	-- Forgotten Relic (QI!)
+				groups = {
+					objective(1, {	-- 0/4 Forgotten Relic
+						provider = { "i", 275060 },	-- Forgotten Relic
+					}),
+				},
 			}),
 		}),
 		q(98388, {	-- Into the Vaults of Atal'Utek
@@ -79,6 +126,25 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 				{ 53.9, 39.5, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },	-- Mok'sa the Stone @ Eastern Amani Outpost
 			},
 			groups = {
+				objective(1, {	-- 0/1 Ride a Spiritwing Gust
+					provider = { "n", 273290 },	-- Writhing Coiler
+					coord = { 46.6, 51.8, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+				}),
+				objective(5, {	-- 0/1 Ask a Windcaller to hide you from sight
+					provider = { "n", 271954 },	-- Hawkeye Socho
+					coord = { 50.4, 39.0, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+				}),
+				objective(6, {	-- 0/1 Rescue Hawkeye Socho
+					provider = { "n", 271954 },	-- Hawkeye Socho
+					coord = { 50.4, 39.0, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+				}),
+				objective(8, {	-- 0/1 Rescue Commander Gazba
+					provider = { "n", 271957 },	-- Commander Gazba
+					coord = { 42.2, 14.6, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+				}),
+				objective(9, {	-- 0/1 Noxious Corrosive Coin
+					provider = { "i", 278472 },	-- Noxious Corrosive Coin
+				}),
 				o(675629, {	-- Broken Urn
 					i(278472),	-- Noxious Corrosive Coin
 				}),
@@ -143,13 +209,22 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 				q(95972, {	-- Temple Patrol: Ash to Ash
 					qg = 263346,	-- Er'inye
 					coord = { 43.9, 30.1, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
+					groups = {
+						objective(1, {	-- 0/6 Slain warriors burned
+							provider = { "n", 263257 },	-- Slain Warrior
+						}),
+					},
 				}),
 				q(95952, {	-- Temple Patrol: Breath and Bile
 					qg = 263472,	-- Er'inye
 					coord = { 44.4, 53.1, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
-					qis = {
-						271864,	-- Rotten Pneuma (QI!)
-						271863,	-- Ophidian Bile (QI!)
+					groups = {
+						objective(1, {	-- 0/5 Rotten Pneuma
+							provider = { "i", 271864 },	-- Rotten Pneuma
+						}),
+						objective(2, {	-- 0/5 Ophidian Bile
+							provider = { "i", 271863 },	-- Ophidian Bile
+						}),
 					},
 				}),
 				q(95573, {	-- Temple Patrol: Broken Bonds
@@ -167,8 +242,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 					qg = 263333,	-- Er'inye
 					coord = { 44.1, 30.1, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 					groups = {
-						o(645579, {	-- Congealed Bile
-							i(271693),	-- Congealed Venom (QI!)
+						objective(1, {	-- 0/8 Congealed Venom
+							providers = {
+								{ "i", 271693 },	-- Congealed Venom
+								{ "o", 645579 },	-- Congealed Bile
+							},
 						}),
 					},
 				}),
@@ -195,12 +273,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 						{ 56.5, 32.1, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 					},
 					qis = {
-						271865,	-- Scavenged Weapon (QI!)
 						271868,	-- Splintering Spear (QI!)
 						271867,	-- Venom-Etched Sword (QI!)
 						271866,	-- Well-Worn Hatchet (QI!)
 					},
 					groups = {
+						objective(1, {	-- 0/8 Scavenged Weapon
+							provider = { "i", 271865 },	-- Scavenged Weapon
+						}),
 						o(649016, {	-- Venom-Etched Sword
 							i(271867),	-- Venom-Etched Sword (QI!)
 						}),
