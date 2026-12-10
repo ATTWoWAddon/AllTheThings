@@ -5,7 +5,7 @@ instanceroot(78789, {	-- Hyjal Summit
 	--lore = "",
 	icon = 409547,
 	--zoneTextAreaID = ,	-- Hyjal Summit
-	--coord = { , MAP.MOUNT_HYJAL },
+	coord = { 89.0, 32.0, MAP.MOUNT_HYJAL },
 	timeline = { TIMELINE.ADDED_1_60_1 },
 	isRaid = true,
 	lvl = 60,
