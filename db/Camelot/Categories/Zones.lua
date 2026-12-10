@@ -19025,7 +19025,7 @@ q(7845,{coords={
 q(7840,{coords={
 [1425]={{78.2,81.2}}},lvl=44,qgs={14731},r=1,g={
 qo(1,{coords={
-[1425]={{84.6,41.2}}},crs={14748},providers={{"i",19034}}}),
+[1425]={{84.6,41.2}}},crs={14748},providers={{"i",19034},{"o",179910}}}),
 s(317947,287074,{awp=16001,b=1,f=36}),
 i(19035,{b=1,description="Contains a random world drop and some consumables."})}}),
 q(7841,{coords={

@@ -2043,6 +2043,7 @@ localize(ObjectNames, {
 	[179826] = "Geheimpläne: Feuriger Fluxus",
 	[179827] = "Gesucht/Vermisst/Verloren & Gefunden",
 	[179880] = "Drakkisaths Brandzeichen",
+	[179910] = "Lards Picknickkorb",
 	[179913] = "Zu den Waffen!",
 	[179914] = "Knochenhaufen",
 	[179915] = "Schädelhaufen",

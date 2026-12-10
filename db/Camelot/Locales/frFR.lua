@@ -2046,6 +2046,7 @@ localize(ObjectNames, {
 	[179826] = "Plans secrets : Flux embrasé",
 	[179827] = "Avis de recherche / Disparu / Trouvé & Perdu",
 	[179880] = "Marque de Drakkisath",
+	[179910] = "Panier à pique-nique de Lard",
 	[179913] = "Aux armes !",
 	[179914] = "Pile d'ossements",
 	[179915] = "Pile de crânes",
