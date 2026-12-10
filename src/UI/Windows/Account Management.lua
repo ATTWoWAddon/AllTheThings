@@ -272,6 +272,8 @@ local function SendMessageChunks(method, target, detail, msg, chunksize)
 end
 --- Logical character identifier, native whisper name, or Battle.net game-account ID.
 ---@alias ATTAccountTransportKey string|number
+--- A boolean enables or disables a saved link. A string stores its confirmed native whisper address.
+---@alias ATTLinkedCharacters table<ATTAccountTransportKey, boolean|string>
 
 local GetCharacterWhisperTarget;
 local function _SendAddonMessage(target, msg)
@@ -395,10 +397,11 @@ local function GetLinkedCharacterAddress(identifier)
 	return identifier;
 end
 --- Save the native spelling for a confirmed link when the normalized key alone is ambiguous.
+---@param links ATTLinkedCharacters # Settings table to update.
 ---@param key string # Normalized lookup key.
 ---@param name string # Confirmed native whisper address.
-local function SaveNativeCharacterLink(key, name)
-	LinkedCharacters[key] = (key ~= name or key:find("-", 1, true)) and name or true;
+local function SaveNativeCharacterLink(links, key, name)
+	links[key] = (key ~= name or key:find("-", 1, true)) and name or true;
 end
 --- Derive a lookup key from a saved record, skipping a legacy first-name/realm pair when its full native name is unknown.
 ---@param character ATTAccountCharacter # Saved name and realm of the character being addressed.
@@ -413,26 +416,53 @@ local function GetSavedCharacterIdentifier(character)
 	end
 	return NormalizeLinkedCharacterIdentifier(character.name, character.realm);
 end
---- Move an enabled legacy link when the saved character identifies its native address.
----@param character ATTAccountCharacter # Saved record with its name, realm and previous identifier.
-local function RefreshLegacyCharacterLink(character)
-	if not UsesNativeCharacterIdentifiers() then return; end
+--- Match a full native name to its old realm-qualified key. After login clears the realm, the cached Identifier supplies that key.
+---@param character ATTAccountCharacter # Saved record containing the name, realm, and cached identifier.
+---@return string? nativeKey # Normalized full name. Both keys are returned together when the old address matches.
+---@return string? previousKey # Realm-qualified key to look up in the link settings.
+local function GetLegacyLinkKeys(character)
 	local name = character.name;
-	if type(name) ~= "string" or not name:find(" ", 1, true) then return; end
+	if type(name) ~= "string" or not name:find("%S%s+%S") then return; end
 	local key = CamelCaseName(name);
-	-- Native login may have refreshed the GUID's realm before this window loads.
 	local previous = character.Identifier;
-	if character.realm and character.realm ~= "" then
+	if type(character.realm) == "string" and character.realm:find("%S") then
 		previous = NormalizeLinkedCharacterIdentifier(name, character.realm);
 	end
-	if type(previous) ~= "string" or previous:sub(1, #key + 1) ~= key .. "-"
-		or #previous <= #key + 1 or rawget(LinkedCharacters, previous) ~= true then return; end
-	for _,other in pairs(CharacterData) do
-		if other ~= character and type(other.name) == "string" and other.name:lower() == previous:lower() then return; end
+	if type(previous) == "string" and previous:sub(1, #key + 1) == key .. "-"
+		and #previous > #key + 1 then return key, previous; end
+end
+--- Move a verified legacy link to its native key if both addresses are unambiguous across the saved characters.
+---@param character ATTAccountCharacter # Character whose link may need updating.
+---@param characters table<string, ATTAccountCharacter> # All saved records keyed by GUID, used to detect conflicting addresses.
+---@param links ATTLinkedCharacters # Explicit settings to update in place, preserving any existing destination value.
+local function RefreshLegacyCharacterLink(character, characters, links)
+	local key, previous = GetLegacyLinkKeys(character);
+	if not character.name or not key or not previous or rawget(links, previous) ~= true then return; end
+	-- Realm spaces were stripped after capitalization, so "Old Realm" and "Oldrealm"
+	-- can produce different casing for the same address.
+	local nativeAddress, oldAddress = key:lower(), previous:lower();
+	for _,other in pairs(characters) do
+		if other ~= character and type(other.name) == "string" then
+			local otherName = TrimString(other.name):lower();
+			if otherName == nativeAddress or otherName == oldAddress then return; end
+			local _, otherPrevious = GetLegacyLinkKeys(other);
+			if otherPrevious then
+				local otherAddress = otherPrevious:lower();
+				if otherAddress == oldAddress or otherAddress == nativeAddress then return; end
+			end
+		end
 	end
-	-- Preserve any explicit setting, including a disabled native link.
-	if rawget(LinkedCharacters, key) == nil then SaveNativeCharacterLink(key, name); end
-	LinkedCharacters[previous] = nil;
+	-- Preserve an explicit destination, including a disabled link.
+	if rawget(links, key) == nil then SaveNativeCharacterLink(links, key, character.name); end
+	links[previous] = nil;
+end
+--- Reconcile an account's saved sync links before the Account Management window opens.
+---@param characters table<string, ATTAccountCharacter> # GUID-keyed records supplied by the SavedVariables event.
+---@param links ATTLinkedCharacters # Account Management link settings to migrate in place.
+function app.MigrateForeverCharacterLinks(characters, links)
+	for _,character in pairs(characters) do
+		RefreshLegacyCharacterLink(character, characters, links);
+	end
 end
 --- Maps logical identifiers to regionally unique native full names, preserving native spelling.
 --- Without regional unique names, identifiers pass through unchanged; numeric IDs always pass through.
@@ -1825,12 +1855,13 @@ MESSAGE_HANDLERS.rawchar = function(self, sender, content, responses)
 
 	-- Now cache the character and update!
 	local character = CharacterData[guid];
-	if character then
-		-- Preserve an established link before Summary can clear the GUID's previous realm.
-		RefreshLegacyCharacterLink(character);
-	else
+	local nativeLinks = UsesNativeCharacterIdentifiers();
+	if not character then
 		character = {};
 		character.guid = guid;
+	elseif nativeLinks then
+		-- Summary can clear the realm that identified this link on an older peer.
+		RefreshLegacyCharacterLink(character, CharacterData, LinkedCharacters);
 	end
 
 	-- Parse each of the fields.
@@ -1854,7 +1885,7 @@ MESSAGE_HANDLERS.rawchar = function(self, sender, content, responses)
 
 	-- Notify the player.
 	CharacterData[guid] = character;
-	RefreshLegacyCharacterLink(character);
+	if nativeLinks then RefreshLegacyCharacterLink(character, CharacterData, LinkedCharacters); end
 
 	-- Cache some things related to BattleNet.
 	UpdateBattleTags();
@@ -2537,7 +2568,7 @@ app:CreateWindow("Account Management", {
 								local address = key;
 								if UsesNativeCharacterIdentifiers() then
 									address = GetLinkedCharacterAddress(key) or name;
-									SaveNativeCharacterLink(key, address);
+									SaveNativeCharacterLink(LinkedCharacters, key, address);
 								else
 									LinkedCharacters[key] = true;
 								end
@@ -2758,7 +2789,6 @@ app:CreateWindow("Account Management", {
 		-- Delete some things I thought were going to be useful but AREN'T THANKS BLIZZARD.
 		-- We do actually use gameAccountID, but its value changes between game sessions and is unreliable.
 		for guid,character in pairs(CharacterData) do
-			RefreshLegacyCharacterLink(character);
 			character.Identifier = GetSavedCharacterIdentifier(character);
 			character.bnetAccountID = nil;
 			character.gameAccountID = nil;

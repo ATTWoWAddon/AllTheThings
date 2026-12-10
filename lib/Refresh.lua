@@ -403,7 +403,23 @@ OneTimeFixFunctions.MoveSoundPacksToProfiles = function()
 		end
 	end
 end
+--- Migrate saved Account Management links when their settings already exist, before the window opens.
+---@param currentCharacter ATTAccountCharacter # Logged-in character supplied by the one-time fix runner.
+---@param accountWideData table # Account data supplied by the runner, which owns the completion marker.
+---@param characterData table<string, ATTAccountCharacter> # Saved character records keyed by GUID.
+local function MigrateForeverCharacterLinks(currentCharacter, accountWideData, characterData)
+	local windows = AllTheThingsSavedVariables and AllTheThingsSavedVariables.Windows
+	local settings = windows and windows["Account Management"]
+	local links = settings and settings.LinkedCharacters
+	if type(links) == "table" and next(links) then
+		app.MigrateForeverCharacterLinks(characterData, links)
+	end
+end
 local function OneTimeFixes(currentCharacter, accountWideData, characterData)
+	-- Register only once the login confirms Forever is using native names with a hidden realm.
+	if app.HasRegionalUniqueNames and currentCharacter.realm == "" then
+		OneTimeFixFunctions.MigrateForeverCharacterLinks = MigrateForeverCharacterLinks
+	end
 	if not accountWideData.OneTimeFixes then accountWideData.OneTimeFixes = {} end
 	local appliedFixes = accountWideData.OneTimeFixes
 

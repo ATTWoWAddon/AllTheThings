@@ -1,5 +1,5 @@
 -- Account whisper transport integration tests.
--- Run from the repository root: lua tests/character-whispers.lua [repository-root]
+-- Run from the repository root: lua5.1 tests/character-whispers.lua [repository-root]
 --
 -- Test architecture:
 -- Account Management supplies the production transport, check/ACK/event handlers,
@@ -118,8 +118,8 @@
 
 --- Production transport functions and queues exposed by the generated module.
 ---@class ATTWhisperTestAPI
----@field reload fun() # Rerun the actual window load callback against persistent fixtures.
----@field click fun(key: string) # Select a linked-character row by its saved key.
+---@field loadWindow fun() # Run the window load callback against the saved links.
+---@field click fun(key: ATTAccountTransportKey) # Select a linked-character row by its saved name or Battle.net ID.
 ---@field broadcast fun() # Issue the production account check to saved recipients.
 ---@field send fun(target: string, detail: string?, message: string|string[]) # Send a character whisper before or through chunking.
 ---@field bnet fun(target: number, detail: string?, message: string|string[]) # Send to a numeric Battle.net game-account ID.
@@ -163,6 +163,7 @@
 ---@field battleNet ATTWhisperTestBattleNetMessage[] # Captured Battle.net game-data messages.
 ---@field linked table<ATTAccountTransportKey, boolean|string> # Explicit allowed or disabled logical links.
 ---@field characters table<string, ATTNameTestCharacter> # Saved records keyed by fixture label or GUID.
+---@field login fun(realm?: string): table<string,integer> # Run the SavedVariables callbacks and return persistent one-time markers.
 ---@field rebuilds integer # Number of requested mock-window rebuilds.
 ---@field now number # Fixture clock returned to production cooldown logic.
 ---@field coroutine? thread # Current synchronization coroutine, cleared when it finishes.
@@ -173,7 +174,12 @@
 ---@field bn fun(self: ATTWhisperTestFixture, sender: number, message: string) # Deliver a Battle.net event with a numeric sender.
 ---@field row fun(self: ATTWhisperTestFixture, target: ATTAccountTransportKey): ATTWhisperTestParentedQueueItem # Build and select the actual queue item for a transport key.
 
+assert(_VERSION == "Lua 5.1", "These tests require Lua 5.1");
 local root = arg[1] or ".";
+local migration = "MigrateForeverCharacterLinks";
+local refreshFile = assert(io.open(root .. "/lib/Refresh.lua", "rb"));
+local refreshSource = refreshFile:read("*a");
+refreshFile:close();
 local file = assert(io.open(root .. "/src/UI/Windows/Account Management.lua", "rb"));
 local source = file:read("*a"):gsub("\r\n", "\n");
 file:close();
@@ -222,7 +228,7 @@ local link = ]] .. linkCallback .. "\n" .. [[
 return {
 	send = SendAddonMessage, bnet = SendBattleNetMessage, target = GetCharacterWhisperTarget, normalize = NormalizeLinkedCharacterIdentifier, link = link,
 	events = eventHandlers, handlers = MESSAGE_HANDLERS, queueOption = queueOption,
-	reload = function() loader:OnLoad({LinkedCharacters=LinkedCharacters}); end,
+	loadWindow = function() loader:OnLoad({LinkedCharacters=LinkedCharacters}); end,
 	broadcast = function() BroadcastMessage("test","check,current"); end,
 	click = function(key) OnClickForLinkedAccount({ref={datalink=key},GetParent=function() return self; end}, "LeftButton"); end,
 	sending = pendingSendChunksForUser, receiving = pendingReceiveChunksForUser, responses = pendingSendResponsesForUser,
@@ -299,6 +305,30 @@ local function fixture(mode, regionalNames, realm)
 		--- Read the fixture clock without advancing it during production cooldown checks.
 		---@return number now # Current simulated time.
 		function() return h.now; end);
+	-- Only the linked-character migration is pending. The account and settings persist across logins.
+	local applied = { ResetSavedCharacterIdentifiers = 1 };
+	for key in refreshSource:gmatch("OneTimeFixFunctions%.([%w_]+)%s*=") do
+		if key ~= migration then applied[key] = 1; end
+	end
+	local saved = { Windows = { ["Account Management"] = { LinkedCharacters = h.linked } } };
+	--- Start a fresh SavedVariables event cycle with the same account markers and linked characters.
+	---@param loginRealm? string # Override the current realm for this login.
+	---@return table<string,integer> applied # Account-wide one-time fix markers after login.
+	function h.login(loginRealm)
+		if loginRealm ~= nil then current.realm = loginRealm; end
+		local callbacks = {};
+		local refreshApp = setmetatable({
+			AddEventHandler = function(event, fn)
+				if event == "OnSavedVariablesAvailable" then callbacks[#callbacks+1] = fn; end
+			end,
+			GetWindow = function() error("the migration should run before windows load"); end,
+		}, { __index = app });
+		local refresh = assert(loadstring(refreshSource, "@lib/Refresh.lua"));
+		setfenv(refresh, setmetatable({AllTheThingsSavedVariables=saved}, {__index=_G}));
+		refresh("AllTheThings", refreshApp);
+		for _,callback in ipairs(callbacks) do callback(current, {OneTimeFixes=applied}, h.characters); end
+		return applied;
+	end
 	--- Resume one synchronization step and clear the handle when the coroutine ends.
 	---@param self ATTWhisperTestFixture # Fixture with an active synchronization coroutine.
 	function h:step()
@@ -454,11 +484,11 @@ test("Only verified legacy links survive a blank-realm Summary and reload as nat
 	h.characters.known={guid="known",name=native,realm="Old Realm",Identifier=oldKey,Spells=progress};
 	h.characters.legacy={guid="legacy",name="Milo",realm="Song"};
 	h.linked[oldKey]=true; h.linked["Milo-Song"]=true; h.linked["Uncached River-Song"]=true;
-	h.api.reload();
+	assert(h.login()[migration] == 1);
 	assert(h.linked[native] and not h.linked[oldKey] and h.linked["Milo-Song"]==true);
 	h:chat(native,"rawchar,known,Summary;TAG;Asha Brightvale;Asha Brightvale;;1;30;1;WARRIOR;1;45;0;16001");
 	assert(h.characters.known.realm=="" and h.characters.known.Spells==progress);
-	h.api.reload(); h.api.broadcast();
+	h.api.loadWindow(); h.api.broadcast();
 	assert(#h.outgoing==1 and h.outgoing[1].target==native);
 	for _,dormant in ipairs({"Milo-Song","Uncached River-Song"}) do
 		h.api.click(dormant); h:chat(dormant,"check,player,1");
@@ -471,18 +501,65 @@ test("Only verified legacy links survive a blank-realm Summary and reload as nat
 	h:chat("Uncached River-Song","check,player,1"); assert(h.api.responses["Uncached River-Song"]);
 end);
 
-test("A same-GUID cached identifier can restore a confirmed link after native login", function()
+test("The migration uses the same GUID's saved identifier once, before window load", function()
 	local h=fixture("forever",true,"");
 	local name,key="Asha Brightvale","Asha Brightvale-OldRealm";
 	h.characters.known={guid="known",name=name,realm="",Identifier=key};
 	h.linked[key]=true;
-	h.api.reload(); h.api.reload(); assert(h.linked[name] and h.linked[key]==nil);
-	h.linked[name]=false; h.linked[key]=true; h.characters.known.Identifier=key;
-	h.api.reload(); assert(h.linked[name]==false);
-	h.characters.known.Identifier=key; h.linked[key]=true; h.linked[name]=nil;
-	h.characters.collision={guid="other",name=key,realm=""};
-	h.api.reload(); h.api.broadcast();
-	assert(h.linked[key]==true and h.linked[name]==nil and #h.outgoing==0);
+	local applied=h.login();
+	assert(applied[migration]==1 and applied.ResetSavedCharacterIdentifiers==1);
+	assert(h.linked[name]==true and h.linked[key]==nil);
+
+	-- Reintroduce a valid old entry to distinguish the marker from an idempotent second pass.
+	h.linked[name]=nil; h.linked[key]=true;
+	h.login();
+	assert(h.linked[name]==nil and h.linked[key]==true);
+	h.api.loadWindow(); h.api.loadWindow();
+	assert(h.linked[name]==nil and h.linked[key]==true);
+end);
+
+test("The migration respects disabled links, native name collisions, and Battle.net IDs", function()
+	local h=fixture("forever",true,"");
+	h.characters.disabled={name="Asha Brightvale",realm="Old Realm"};
+	h.linked["Asha Brightvale"]=false; h.linked["Asha Brightvale-OldRealm"]=true;
+	local name,key="Milo Stone","Milo Stone-OldRealm";
+	h.characters.known={name=name,realm="Old Realm"};
+	h.characters.collision={name=key,realm=""};
+	h.linked[key]=true; h.linked[88]=true;
+	-- Two different full names and realms can produce the same old name-realm key.
+	h.characters.one={name="Tess Fox",realm="Moon-River"};
+	h.characters.two={name="Tess Fox-Moon",realm="River"};
+	h.linked["Tess Fox-Moon-River"]=true;
+	h.login();
+	assert(h.linked["Tess Fox-Moon-River"]==true and h.linked["Tess Fox"]==nil and h.linked["Tess Fox-Moon"]==nil);
+	assert(h.linked["Asha Brightvale"]==false, "an explicitly disabled destination must stay disabled");
+	assert(h.linked[key]==true and h.linked[name]==nil, "a native name matching the old link is ambiguous");
+	h.api.loadWindow(); h.api.click(88); h.api.broadcast();
+	assert(h.linked[88]==true, "preserve numeric Battle.net links");
+	assert(#h.outgoing==0, "character whispers must skip ambiguous names and numeric Battle.net IDs");
+end);
+
+test("Only realm-less Forever with regional names migrates saved links", function()
+	local name,key="Asha Brightvale","Asha Brightvale-OldRealm";
+	for _,mode in ipairs({{"retail"},{"classic"},{"forever",false,""},{"forever",true,"Named Realm"}}) do
+		local h=fixture(unpack(mode));
+		h.characters.known={name=name,realm="Old Realm"}; h.linked[key]=true;
+		assert(h.login()[migration]==nil, "an ineligible login must leave the migration pending");
+		assert(h.linked[key]==true and h.linked[name]==nil);
+		if mode[3]=="Named Realm" then
+			assert(h.login("")[migration]==1 and h.linked[name]==true and h.linked[key]==nil);
+		end
+	end
+end);
+
+test("A legacy Summary received after the migration can identify an outstanding link", function()
+	local h=fixture("forever",true,"");
+	local peer,name,key="Linked Peer","Asha Brightvale","Asha Brightvale-OldRealm";
+	h.linked[peer]=true; h.linked[key]=true;
+	h.login(); h.api.loadWindow();
+	assert(h.linked[key]==true and h.linked[name]==nil);
+	h:chat(peer,"rawchar,late,Summary;TAG;"..name..";"..name..";Old Realm;1;30;1;WARRIOR;1;45;0;16001");
+	assert(h.characters.late.guid=="late" and h.linked[name]==true and h.linked[key]==nil);
 end);
 
 test("First sync preserves an uncached accented native sender", function()
