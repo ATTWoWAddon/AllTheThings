@@ -56,6 +56,15 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 				description = "Available after completing one of the optional zones after Eversong's campaign.",
 				qg = 248631,	-- Commander Koruth Mountainfist
 				coord = { 45.4, 70.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+				groups = {
+					objective(3, {	-- 0/5 Doomsayers rebuffed
+						providers = {
+							{ "n", 248826 },	-- Doomsayer
+							{ "n", 249040 },	-- Twilight's Blade Cultist
+						},
+						coord = { 45.6, 58.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+				},
 			}),
 			header(HEADERS.Achievement, 41805, {	-- Arator's Journey
 				header(HEADERS.AchCriteria, 41805.01, {	-- The Path of Light
@@ -68,6 +77,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 89193,	-- Arator
 						qg = 237565,	-- Alonsus Faol
 						coord = { 45.8, 65.8, MAP.MIDNIGHT.SILVERMOON_CITY },
+						groups = {
+							objective(1, {	-- 0/1 Alonsus Faol slain
+								provider = { "n", 237565 },	-- Alonsus Faol <Bishop of Secrets>
+								coord = { 45.6, 65.8, MAP.MIDNIGHT.SILVERMOON_CITY },
+							}),
+							objective(2, {	-- 0/1 Speak with Arator
+								provider = { "n", 244644 },	-- Arator
+								coord = { 45.2, 60.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+							}),
+						},
 					}),
 					q(86838, {	-- Renewal for the Weary
 						sourceQuest = 89193,	-- Arator
@@ -75,6 +94,54 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						coord = { 52.9, 55.2, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
 						qi = 237811,	-- Faol's Benediction (QI!)
 						groups = {
+							objective(1, {	-- 0/10 Sunwell Channeler renewed
+								providers = {
+									{ "n", 237563 },	-- Sunwell Channeler
+									{ "n", 242609 },	-- Faerin Lothar <Lamplighter>
+									{ "n", 242614 },	-- Captain Fareeya
+									{ "n", 248317 },	-- Nolaki <Tyr's Guard>
+									{ "n", 248323 },	-- Taelia Fordragon
+									{ "n", 242606 },	-- Valunei <Tyr's Guard>
+									{ "n", 242610 },	-- Salandria
+									{ "n", 242615 },	-- Mariella Ward
+									{ "n", 248318 },	-- Captain Fareeya
+									{ "n", 248324 },	-- Tahu Sagewind
+									{ "n", 242607 },	-- Nolaki <Tyr's Guard>
+									{ "n", 242611 },	-- Mehlar Dawnblade
+								},
+							}),
+							objective(2, {	-- 0/2 Sunwell Channeler slain
+								providers = {
+									{ "n", 237563 },	-- Sunwell Channeler
+									{ "n", 242609 },	-- Faerin Lothar <Lamplighter>
+									{ "n", 242614 },	-- Captain Fareeya
+									{ "n", 248317 },	-- Nolaki <Tyr's Guard>
+									{ "n", 248323 },	-- Taelia Fordragon
+									{ "n", 242606 },	-- Valunei <Tyr's Guard>
+									{ "n", 242610 },	-- Salandria
+									{ "n", 242615 },	-- Mariella Ward
+									{ "n", 248318 },	-- Captain Fareeya
+									{ "n", 248324 },	-- Tahu Sagewind
+									{ "n", 242607 },	-- Nolaki <Tyr's Guard>
+									{ "n", 242611 },	-- Mehlar Dawnblade
+								},
+							}),
+							objective(3, {	-- 0/7 Sunwell Channeler slain
+								providers = {
+									{ "n", 237563 },	-- Sunwell Channeler
+									{ "n", 242609 },	-- Faerin Lothar <Lamplighter>
+									{ "n", 242614 },	-- Captain Fareeya
+									{ "n", 248317 },	-- Nolaki <Tyr's Guard>
+									{ "n", 248323 },	-- Taelia Fordragon
+									{ "n", 242606 },	-- Valunei <Tyr's Guard>
+									{ "n", 242610 },	-- Salandria
+									{ "n", 242615 },	-- Mariella Ward
+									{ "n", 248318 },	-- Captain Fareeya
+									{ "n", 248324 },	-- Tahu Sagewind
+									{ "n", 242607 },	-- Nolaki <Tyr's Guard>
+									{ "n", 242611 },	-- Mehlar Dawnblade
+								},
+							}),
 							i(251274),	-- Gloves of Renewal
 							i(251277),	-- Hands of Renewal
 							i(251276),	-- Touch of Renewal
@@ -85,6 +152,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 86838,	-- Renewal for the Weary
 						qg = 240240,	-- Alonsus Faol
 						coord = { 52.9, 55.2, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
+						groups = {
+							objective(2, {	-- 0/1 Speak with Alonsus Faol
+								provider = { "n", 240240 },	-- Alonsus Faol <Bishop of Secrets>
+								coord = { 52.8, 55.2, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
+							}),
+							objective(3, {	-- 0/1 Arator and Faol Depart
+								provider = { "n", 237273 },	-- Arator
+								coord = { 52.8, 55.2, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
+							}),
+						},
 					}),
 					------ Stay awhile and listen ------
 					--hqt(??, {	-- Stay awhile and listen: Alonsus Faol
@@ -100,6 +177,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						qg = 237594,	-- Lord Maxwell Tyrosus
 						coord = { 73.9, 53.6, EASTERN_PLAGUELANDS },
 						groups = {
+							objective(1, {	-- 0/100% Light's Hope defended
+								providers = {
+									{ "n", 237731 },	-- Ravaging Abomination
+									{ "n", 237739 },	-- Scourge Remnant
+								},
+							}),
 							i(251720),	-- Light's Hope Epaulets
 							i(251719),	-- Light's Hope Mantle
 							i(251722),	-- Light's Hope Shoulderpads
@@ -111,25 +194,43 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						qg = 237594,	-- Lord Maxwell Tyrosus
 						coord = { 73.9, 53.6, EASTERN_PLAGUELANDS },
 						groups = {
-							o(523388, {	-- Maraad's Meditation Crystal
-								coord = { 70.4, 42.5, LIGHTS_HOPE_CHAPEL },
-								groups = { i(237513) },	-- Krohm Dawnhammer's Smithing Hammer (QI!)
-							}),
-							o(523389, {	-- Krohm Dawnhammer's Smithing Hammer
-								coord = { 76.5, 32.6, LIGHTS_HOPE_CHAPEL },
-								groups = { i(237574) },	-- Krohm Dawnhammer's Smithing Hammer (QI!)
-							}),
-							o(508705, {	-- Lena Stormpike's Stein
+							objective(2, {	-- 0/1 Lena Stormpike's Stein
+								providers = {
+									{ "i", 237518 },	-- Lena Stormpike's Stein
+									{ "o", 508705 },	-- Lena Stormpike's Stein
+								},
 								coord = { 60.1, 27.6, LIGHTS_HOPE_CHAPEL },
-								groups = { i(237518) },	-- Lena Stormpike's Stein (QI!)
 							}),
-							o(523391, {	-- Uther's Healing Kit
+							objective(3, {	-- 0/1 Vindicator Maraad's Meditation Crystal
+								providers = {
+									{ "i", 237513 },	-- Vindicator Maraad's Meditation Crystal
+									{ "o", 523388 },	-- Maraad's Meditation Crystal
+								},
+								coord = { 70.4, 42.5, LIGHTS_HOPE_CHAPEL },
+							}),
+							objective(4, {	-- 0/1 Uther's Healing Kit
+								providers = {
+									{ "i", 237519 },	-- Uther's Healing Kit
+									{ "o", 523391 },	-- Uther's Healing Kit
+								},
 								coord = { 72.8, 14.7, LIGHTS_HOPE_CHAPEL },
-								groups = { i(237519) },	-- Uther's Healing Kit (QI!)
 							}),
-							o(523390, {	-- Mara Fordragon's Prayer Book
+							objective(5, {	-- 0/1 Krohm Dawnhammer's Smithing Hammer
+								providers = {
+									{ "i", 237574 },	-- Krohm Dawnhammer's Smithing Hammer
+									{ "o", 523389 },	-- Krohm Dawnhammer's Smithing Hammer
+								},
+								coord = { 76.5, 32.6, LIGHTS_HOPE_CHAPEL },
+							}),
+							objective(6, {	-- 0/1 Mara Fordragon's Prayer Book
+								providers = {
+									{ "i", 237573 },	-- Mara Fordragon's Prayer Book
+									{ "o", 523390 },	-- Mara Fordragon's Prayer Book
+								},
 								coord = { 79.2, 23.7, LIGHTS_HOPE_CHAPEL },
-								groups = { i(237573) },	-- Mara Fordragon's Prayer Book (QI!)
+							}),
+							objective(7, {	-- 0/1 Arator is Parked
+								provider = { "n", 241255 },	-- Arator
 							}),
 						},
 					}),
@@ -138,6 +239,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						qg = 237601,	-- Alonsus Faol
 						coord = { 73.8, 53.5, EASTERN_PLAGUELANDS },
 						maps = { 2438 },	-- Scarlet Halls
+						groups = {
+							objective(3, {	-- 0/1 Meet Faol inside the Monastery
+								provider = { "n", 240714 },	-- Alonsus Faol <Bishop of Secrets>
+							}),
+						},
 					}),
 					------ Stay awhile and listen ------
 					--hqt(??, {	-- Stay awhile and listen: Arator
@@ -152,17 +258,34 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 86842,	-- Scarlet Power
 						qg = 237602,	-- Alonsus Faol
 						coord = { 47.3, 90.8, 2438 },	-- Scarlet Halls
+						groups = {
+							objective(1, {	-- 0/100% Defeat Scarlet forces
+								providers = {
+									{ "n", 237801 },	-- Scarlet Footman
+									{ "n", 237802 },	-- Scarlet Cleric
+									{ "n", 237782 },	-- Scarlet Mage
+									{ "n", 237803 },	-- Champion Aelyse
+									{ "n", 237783 },	-- Instructor Meyer
+									{ "n", 238033 },	-- Abbot Benthar
+									{ "n", 237772 },	-- Scarlet Initiate
+								},
+							}),
+						},
 					}),
 					q(86844, {	-- Light Repurposed
 						sourceQuest = 86842,	-- Scarlet Power
 						qg = 237602,	-- Alonsus Faol
 						coord = { 47.3, 90.8, 2438 },	-- Scarlet Halls
-						qis = {
-							237761,	-- Aelyse's Gleaming Falchion (QI!)
-							237576,	-- Benthar's Scarlet Spire (QI!)
-							237579,	-- Meyer's Rod of Castigation (QI!)
-						},
 						groups = {
+							objective(1, {	-- 0/1 Meyer's Rod of Castigation
+								provider = { "i", 237579 },	-- Meyer's Rod of Castigation
+							}),
+							objective(3, {	-- 0/1 Aelyse's Gleaming Falchion
+								provider = { "i", 237761 },	-- Aelyse's Gleaming Falchion
+							}),
+							objective(4, {	-- 0/1 Benthar's Scarlet Spire
+								provider = { "i", 237576 },	-- Benthar's Scarlet Spire
+							}),
 							i(251725),	-- Repurposed Scarlet Axe
 							i(251732),	-- Repurposed Scarlet Battlestaff
 							i(251728),	-- Repurposed Scarlet Blade
@@ -186,6 +309,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 							{ 41.3, 28.8, 2438 },	-- Scarlet Halls
 							{ 47.3, 90.8, 2438 },	-- Scarlet Halls
 						},
+						groups = {
+							objective(1, {	-- 0/1 Tell Alonsus you're ready to depart
+								provider = { "n", 237602 },	-- Alonsus Faol <Bishop of Secrets>
+							}),
+						},
 					}),
 					q(86902, {	-- Relinquishing Relics
 						sourceQuest = 92136,	-- Relic Delivery
@@ -197,12 +325,33 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 86902,	-- Relinquishing Relics
 						qg = 251355,	-- Alonsus Faol
 						coord = { 52.6, 55.9, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
+						groups = {
+							objective(1, {	-- 0/1 Tell Alonsus you're ready to depart
+								provider = { "n", 237511 },	-- Alonsus Faol <Bishop of Secrets>
+								coord = { 45.6, 65.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+							}),
+						},
 					}),
 					q(91000, {	-- A Humble Servant
 						sourceQuest = 86845,	-- The Sunwalker Path
 						qg = 245186,	-- Sunwalker Dezco
 						coord = { 68.9, 37.7, 2372 },	-- Arathi Highlands
 						groups = {
+							objective(1, {	-- 0/100% Aid Hammerfall
+								providers = {
+									{ "o", 525458 },	-- Trash Pile
+									{ "o", 525459 },	-- Charred Rubble
+									{ "n", 240579 },	-- Hungry Rat
+									{ "n", 240581 },	-- Disgusting Cockroach
+									{ "n", 245257 },	-- Injured Peon
+								},
+							}),
+							objective(2, {	-- 0/1 Speak with Sunwalker Malu
+								provider = { "n", 238101 },	-- Sunwalker Malu
+							}),
+							objective(3, {	-- 0/1 Speak with Sunwalker Nadura
+								provider = { "n", 238081 },	-- Sunwalker Nadura
+							}),
 							i(251818),	-- Humble Servant's Briefs
 							i(251819),	-- Humble Servant's Leggings
 							i(251816),	-- Humble Servant's Pants
@@ -213,6 +362,26 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 86845,	-- The Sunwalker Path
 						qg = 245186,	-- Sunwalker Dezco
 						coord = { 68.9, 37.7, 2372 },	-- Arathi Highlands
+						groups = {
+							objective(1, {	-- 0/1 Tailoring supplies for Jun'ha
+								provider = { "n", 232033 },	-- Jun'ha <Tailoring Supplies>
+							}),
+							objective(2, {	-- 0/1 Butcher supplies for Slagg
+								provider = { "n", 232031 },	-- Slagg <Superior Butcher>
+							}),
+							objective(3, {	-- 0/1 Leatherworking supplies for Tunkk
+								provider = { "n", 232036 },	-- Tunkk <Leatherworking Supplies>
+							}),
+							objective(4, {	-- 0/1 Faol Walks Off
+								provider = { "n", 240747 },	-- Alonsus Faol <Bishop of Secrets>
+							}),
+							objective(5, {	-- 0/1 Bowyer supplies for Mu'uta
+								provider = { "n", 232037 },	-- Mu'uta <Bowyer>
+							}),
+							objective(6, {	-- 0/1 Trade goods for Keena
+								provider = { "n", 232035 },	-- Keena <Trade Goods>
+							}),
+						},
 					}),
 					q(89338, {	-- Gathering Plowshares
 						sourceQuests = {
@@ -222,28 +391,13 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						qg = 247299,	-- Sunwalker Dezco
 						coord = { 68.5, 32.2, 2372 },	-- Arathi Highlands
 						groups = {
-							o(525492, {	-- Forgotten Skullcleaver
-								coords = {
-									{ 64.0, 37.0, 2372 },	-- Arathi Highlands
-									{ 64.1, 39.2, 2372 },
-									{ 64.4, 42.7, 2372 },
-									{ 64.7, 34.8, 2372 },
-									{ 65.9, 33.9, 2372 },
-									{ 65.9, 36.8, 2372 },
-									{ 66.0, 40.4, 2372 },
-									{ 66.2, 45.2, 2372 },
-									{ 66.6, 47.7, 2372 },
-									{ 66.7, 39.3, 2372 },
-									{ 68.0, 40.2, 2372 },
-									{ 68.9, 42.0, 2372 },
-									{ 70.0, 44.4, 2372 },
-									{ 70.8, 41.2, 2372 },
+							objective(2, {	-- 0/4 Fallen Longsword
+								providers = {
+									{ "i", 238516 },	-- Fallen Longsword
+									{ "o", 525493 },	-- Fallen Longsword
 								},
-								groups = { i(238515) },	-- Forgotten Skullcleaver (QI!)
-							}),
-							o(525493, {	-- Fallen Longsword
-								coord = {
-									{ 64.4, 36.0, 2372 },	-- Arathi Highlands
+								coords = {
+									{ 64.4, 36.0, 2372 },
 									{ 64.4, 40.7, 2372 },
 									{ 65.3, 39.5, 2372 },
 									{ 65.6, 34.0, 2372 },
@@ -251,14 +405,23 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 									{ 65.7, 37.9, 2372 },
 									{ 65.8, 40.9, 2372 },
 									{ 66.1, 35.4, 2372 },
-									{ 66.8, 42.6, 2372 },
-									{ 68.0, 46.2, 2372 },
-									{ 68.7, 40.3, 2372 },
-									{ 69.3, 45.4, 2372 },
-									{ 70.0, 40.9, 2372 },
-									{ 70.9, 43.0, 2372 },
 								},
-								groups = { i(238516) },	-- Forgotten Longsword (QI!)
+							}),
+							objective(3, {	-- 0/4 Forgotten Skullcleaver
+								providers = {
+									{ "i", 238515 },	-- Forgotten Skullcleaver
+									{ "o", 525492 },	-- Forgotten Skullcleaver
+								},
+								coords = {
+									{ 64.0, 37.0, 2372 },
+									{ 64.1, 39.2, 2372 },
+									{ 64.4, 42.7, 2372 },
+									{ 64.7, 34.8, 2372 },
+									{ 65.9, 33.9, 2372 },
+									{ 65.9, 36.8, 2372 },
+									{ 66.0, 40.4, 2372 },
+									{ 66.2, 45.2, 2372 },
+								},
 							}),
 						},
 					}),
@@ -277,24 +440,58 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 89338,	-- Gathering Plowshares
 						qg = 240747,	-- Alonsus Faol
 						coord = { 68.6, 32.0, 2372 },	-- Arathi Highlands
+						groups = {
+							objective(1, {	-- 0/1 Let Alonsus know you are ready
+								provider = { "n", 240747 },	-- Alonsus Faol <Bishop of Secrets>
+							}),
+							objective(2, {	-- 0/1 Speak with Alonsus Faol
+								provider = { "n", 246863 },	-- Alonsus Faol <Bishop of Secrets>
+							}),
+						},
 					}),
 					q(86823, {	-- The Dark Horde
 						sourceQuest = 86822,	-- One Final Relic
 						qg = 237224,	-- Eitrigg
 						coord = { 33.5, 48.6, BURNING_STEPPES },
+						groups = {
+							objective(1, {	-- 0/12 Blackrock forces slain
+								providers = {
+									{ "n", 7025 },	-- Blackrock Soldier
+									{ "n", 48118 },	-- Smolderthorn Shaman
+									{ "n", 48121 },	-- Firegut Flamespeaker
+									{ "n", 248159 },	-- Firegut Apprentice
+									{ "n", 7026 },	-- Blackrock Sorcerer
+									{ "n", 48119 },	-- Smolderthorn Assassin
+									{ "n", 48201 },	-- Blackrock Sergeant
+									{ "n", 7027 },	-- Blackrock Slayer
+									{ "n", 48120 },	-- Firegut Reaver
+									{ "n", 248158 },	-- Smolderthorn Cadet
+								},
+							}),
+						},
 					}),
 					q(86824, {	-- None Left Standing
 						sourceQuest = 86822,	-- One Final Relic
 						qg = 237224,	-- Eitrigg
 						coord = { 33.5, 48.6, BURNING_STEPPES },
-						qi = 239130,	-- Torch (PQI!)
+						groups = {
+							objective(1, {	-- 0/2 Dark Horde Banners burned
+								provider = { "i", 239130 },	-- Torch
+							}),
+						},
 					}),
 					q(86825, {	-- Faithful Servant, Faithless Cause
 						sourceQuest = 86822,	-- One Final Relic
 						qg = 237224,	-- Eitrigg
 						coord = { 33.5, 48.6, BURNING_STEPPES },
-						qi = 246704,	-- Mar'kag's Buckle (QI!)
 						groups = {
+							objective(1, {	-- 0/1 Mar'kag slain
+								provider = { "n", 245718 },	-- Mar'kag
+							}),
+							objective(2, {	-- 0/1 Mar'kag's Buckle
+								provider = { "i", 246704 },	-- Mar'kag's Buckle
+								cr = 245718,	-- Mar'kag
+							}),
 							i(251832),	-- Mar'kag's Anklet
 							i(251831),	-- Mar'kag's Bracers
 							i(251829),	-- Mar'kag's Handless Gloves
@@ -314,14 +511,23 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 91391,	-- Still Scouting
 						qg = 237268,	-- Kurdran Wildhammer
 						coord = { 21.1, 39.8, BURNING_STEPPES },
-						qi = 247218,	-- Stone Guard's Badge (QI!)
+						groups = {
+							objective(2, {	-- 0/8 Stone Guard's Badge
+								provider = { "i", 247218 },	-- Stone Guard's Badge
+							}),
+						},
 					}),
 					q(86826, {	-- Nagosh the Scarred
 						sourceQuest = 91391,	-- Still Scouting
 						qg = 237268,	-- Kurdran Wildhammer
 						coord = { 21.1, 39.8, BURNING_STEPPES },
-						qi = 246699,	-- Nagosh' Relic Fragment (QI!)
 						groups = {
+							objective(1, {	-- 0/1 Nagosh the Scarred slain
+								provider = { "n", 245719 },	-- Nagosh the Scarred
+							}),
+							objective(2, {	-- 0/1 Nagosh's Relic Fragment
+								provider = { "i", 246699 },	-- Nagosh's Relic Fragment
+							}),
 							i(251826),	-- Medallion of the Dark Horde
 							i(251828),	-- Scarred Blackrock Choker
 						},
@@ -330,6 +536,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 91391,	-- Still Scouting
 						qg = 237268,	-- Kurdran Wildhammer
 						coord = { 21.1, 39.8, BURNING_STEPPES },
+						groups = {
+							objective(1, {	-- 0/8 Weapon Rack destroyed
+								provider = { "o", 570668 },	-- Dark Horde Weapon Rack
+							}),
+						},
 					}),
 					q(86828, {	-- Not Just a Troll's Bane
 						sourceQuests = {
@@ -339,13 +550,24 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						},
 						qg = 237268,	-- Kurdran Wildhammer
 						coord = { 21.1, 39.8, BURNING_STEPPES },
+						groups = {
+							objective(1, {	-- 0/1 Kurdran Departure
+								provider = { "n", 237268 },	-- Kurdran Wildhammer <Sons of Lothar>
+							}),
+						},
 					}),
 					q(86831, {	-- Warriors Without a Warlord
 						sourceQuest = 86828,	-- Not Just a Troll's Bane
 						qg = 242120,	-- Danath Trollbane
 						coord = { 31.6, 37.6, BURNING_STEPPES },
-						qi = 235625,	-- Grazla's Relic Fragment (QI!)
 						groups = {
+							objective(2, {	-- 0/1 Grazla's Relic Fragment
+								provider = { "i", 235625 },	-- Grazla's Relic Fragment
+								cr = 242343,	-- Warlord Grazla
+							}),
+							objective(3, {	-- 0/1 Arator is Parked
+								provider = { "n", 237507 },	-- Arator
+							}),
 							i(251822),	-- Dark Horde Circle
 							i(251824),	-- Dark Horde Cowl
 							i(251823),	-- Dark Horde Helm
@@ -356,6 +578,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 86828,	-- Not Just a Troll's Bane
 						qg = 242120,	-- Danath Trollbane
 						coord = { 31.6, 37.6, BURNING_STEPPES },
+						groups = {
+							objective(2, {	-- 0/3 Dark Horde Sergeants defeated
+								provider = { "n", 48201 },	-- Blackrock Sergeant
+							}),
+							objective(3, {	-- 0/1 Arator is Parked
+								provider = { "n", 237507 },	-- Arator
+							}),
+						},
 					}),
 					q(86829, {	-- A Landmark Moment
 						sourceQuests = {
@@ -379,17 +609,28 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 86832,	-- To Silvermoon
 						qg = 237511,	-- Alonsus Faol
 						coord = { 45.8, 65.5, MAP.MIDNIGHT.SILVERMOON_CITY },
+						groups = {
+							objective(2, {	-- 0/1 Speak with Arator
+								provider = { "n", 237510 },	-- Arator
+								coord = { 40.6, 66.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+							}),
+						},
 					}),
 					q(86903, {	-- The Arcantina
 						sourceQuest = 86833,	-- A Bulwark Remade
 						qg = 253125,	-- Kurdran Wildhammer
 						coord = { 40.6, 66.1, MAP.MIDNIGHT.SILVERMOON_CITY },
 						maps = { ARCANTINA },
-						qis = {
-							254838,	-- A Round of Drinks (QI!)
-							248131,	-- Key to the Arcantina (PQI!)
+						qi = 248131,	-- Key to the Arcantina (PQI!)
+						groups = {
+							objective(3, {	-- 0/1 A Round of Drinks
+								provider = { "i", 254838 },	-- A Round of Drinks
+							}),
+							objective(5, {	-- 0/4 Drinks served
+								provider = { "o", 584421 },	-- Drink
+							}),
+							i(253629),	-- Personal Key to the Arcantina (TOY!)
 						},
-						groups = { i(253629) },	-- Personal Key to the Arcantina (TOY!)
 					}),
 					q(91787, {	-- The Journey Ends
 						sourceQuest = 86903,	-- The Arcantina
@@ -409,18 +650,40 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 91822,	-- The Regent's Request
 						qg = 248750,	-- Valeera Sanguinar
 						coord = { 61.9, 68.3, MAP.MIDNIGHT.EVERSONG_WOODS },
+						groups = {
+							objective(1, {	-- 0/4 Communications Orb destroyed
+								provider = { "o", 565928 },	-- Communications Orb
+								coord = { 62.7, 69.7, MAP.MIDNIGHT.EVERSONG_WOODS },
+							}),
+						},
 					}),
 					q(91824, {	-- The Thieves' Trail
 						sourceQuest = 91822,	-- The Regent's Request
 						qg = 248750,	-- Valeera Sanguinar
 						coord = { 61.9, 68.3, MAP.MIDNIGHT.EVERSONG_WOODS },
-						qi = 248614,	-- Quel'dorel Artifact (QI!)
+						groups = {
+							objective(1, {	-- 0/10 Quel'dorei Artifact
+								provider = { "i", 248614 },	-- Quel'dorei Artifact
+								crs = {
+									248797,	-- Twilight Bonebreaker
+									248798,	-- Twilight Voidcaster
+									248800,	-- Twilight Crystal Seer
+									248801,	-- Twilight Agent
+								},
+							}),
+						},
 					}),
 					q(91825, {	-- Dead Men Keep No Secrets
 						sourceQuest = 91822,	-- The Regent's Request
 						qg = 248750,	-- Valeera Sanguinar
 						coord = { 61.9, 68.3, MAP.MIDNIGHT.EVERSONG_WOODS },
-						qi = 248615,	-- Infiltrator's Cache (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Infiltrator's Cache
+								provider = { "i", 248615 },	-- Infiltrator's Cache
+								coord = { 63.0, 70.6, MAP.MIDNIGHT.EVERSONG_WOODS },
+								cr = 248792,	-- Gareth the Listener <Twilight Spy>
+							}),
+						},
 					}),
 					q(91826, {	-- Tripwire Tango
 						sourceQuests = {
@@ -434,9 +697,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						},
 						coord = { 61.9, 68.3, MAP.MIDNIGHT.EVERSONG_WOODS },
 						groups = {
-							o(566101, {	-- Unlocked Strongbox
+							objective(2, {	-- 0/1 Stolen Documents
+								providers = {
+									{ "i", 248720 },	-- Stolen Documents
+									{ "o", 566101 },	-- Unlocked Strongbox
+								},
 								coord = { 61.9, 68.4, MAP.MIDNIGHT.EVERSONG_WOODS },
-								groups = { i(248720) },	-- Stolen Documents (QI!)
 							}),
 						},
 					}),
@@ -454,6 +720,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						},
 						qg = 242381,	-- Valeera Sanguinar
 						coord = { 52.5, 78.3, MAP.MIDNIGHT.SILVERMOON_CITY },
+						groups = {
+							objective(1, {	-- 0/1 Letter read
+								provider = { "o", 565733 },	-- Unsealed Letter
+								coord = { 52.7, 78.5, MAP.MIDNIGHT.SILVERMOON_CITY },
+							}),
+						},
 					}),
 					q(91829, {	-- One by One
 						sourceQuest = 91828,	-- A Favor for the Lion
@@ -462,6 +734,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 							250295,	-- Valeera Sanguinar (mobileNPC)
 						},
 						coord = { 40.4, 71.7, MAP.MIDNIGHT.ZULAMAN },
+						groups = {
+							objective(2, {	-- 0/1 Mordrag the Tainted slain
+								provider = { "n", 249048 },	-- Mordrag the Tainted <Voice of Twilight>
+								coord = { 38.2, 73.6, MAP.MIDNIGHT.ZULAMAN },
+							}),
+						},
 					}),
 					q(91830, {	-- Intercepted
 						sourceQuest = 91828,	-- A Favor for the Lion
@@ -471,7 +749,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						},
 						coord = { 40.4, 71.7, MAP.MIDNIGHT.ZULAMAN },
 						groups = {
-							o(567202, {	-- Cult Orders
+							objective(1, {	-- 0/6 Cult Orders
+								providers = {
+									{ "i", 248928 },	-- Cult Orders
+									{ "o", 567202 },	-- Cult Orders
+								},
 								coords = {
 									{ 35.6, 71.9, MAP.MIDNIGHT.ZULAMAN },
 									{ 35.7, 73.5, MAP.MIDNIGHT.ZULAMAN },
@@ -481,11 +763,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 									{ 38.1, 72.9, MAP.MIDNIGHT.ZULAMAN },
 									{ 38.2, 70.8, MAP.MIDNIGHT.ZULAMAN },
 									{ 38.8, 70.1, MAP.MIDNIGHT.ZULAMAN },
-									{ 38.8, 72.8, MAP.MIDNIGHT.ZULAMAN },
-									{ 39.0, 72.2, MAP.MIDNIGHT.ZULAMAN },
-									{ 39.8, 71.4, MAP.MIDNIGHT.ZULAMAN },
 								},
-								groups = { i(248928) },	-- Cult Orders (QI!)
 							}),
 						},
 					}),
@@ -496,6 +774,24 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 							250295,	-- Valeera Sanguinar (mobileNPC)
 						},
 						coord = { 40.4, 71.7, MAP.MIDNIGHT.ZULAMAN },
+						groups = {
+							objective(2, {	-- 0/1 1
+								provider = { "o", 567168 },	-- Shackling Post
+								coord = { 37.6, 71.1, MAP.MIDNIGHT.ZULAMAN },
+							}),
+							objective(3, {	-- 0/1 2
+								provider = { "o", 572157 },	-- Shackling Post
+								coord = { 36.3, 71.3, MAP.MIDNIGHT.ZULAMAN },
+							}),
+							objective(4, {	-- 0/1 3
+								provider = { "o", 572158 },	-- Shackling Post
+								coord = { 39.9, 71.8, MAP.MIDNIGHT.ZULAMAN },
+							}),
+							objective(5, {	-- 0/1 4
+								provider = { "o", 572159 },	-- Shackling Post
+								coord = { 36.6, 73.4, MAP.MIDNIGHT.ZULAMAN },
+							}),
+						},
 					}),
 					q(91918, {	-- Delves: Measure Once, Cut Twice
 						sourceQuests = {
@@ -530,6 +826,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						qg = 239828,	-- Magister Umbric
 						coord = { 45.4, 63.1, MAP.MIDNIGHT.VOIDSTORM },
 						groups = {
+							objective(1, {	-- 0/100% Overcroft forces weakened
+								providers = {
+									{ "n", 239422 },	-- Overcroft Militant
+									{ "n", 239441 },	-- Overcroft Technician
+									{ "n", 244836 },	-- Overcroft Inquisitor
+									{ "n", 239438 },	-- Overcroft Skypiercer
+									{ "n", 239439 },	-- Overcroft Automaton
+									{ "n", 239440 },	-- Overcroft Ascendant
+								},
+							}),
 							i(257165),	-- Voidbreaker's Casque
 							i(257164),	-- Voidbreaker's Diadem
 							i(257167),	-- Voidbreaker's Greathelm
@@ -575,8 +881,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						},
 						coord = { 46.0, 64.9, MAP.MIDNIGHT.VOIDSTORM },
 						groups = {
-							o(531891, {	-- Vanguard Scout
-								i(237827),	-- Fallen Vanguard's Memento (QI!)
+							objective(1, {	-- 0/8 Fallen Vanguard's Memento
+								providers = {
+									{ "i", 237827 },	-- Fallen Vanguard's Memento
+									{ "o", 531891 },	-- Vanguard Scout
+								},
 							}),
 							i(257208),	-- Voidbreaker's Clasp
 							i(257207),	-- Voidbreaker's Cord
@@ -692,6 +1001,33 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 90724,	-- The Broken Sky
 						qg = 235787,	-- Lor'themar Theron
 						coord = { 45.4, 70.3, MAP.MIDNIGHT.SILVERMOON_CITY },
+						groups = {
+							objective(1, {	-- 0/1 Anduin Wrynn recovered
+								provider = { "n", 251868 },	-- Anduin Wrynn
+								coord = { 49.6, 81.4, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
+							}),
+							objective(2, {	-- 0/1 Prophet Velen recovered
+								provider = { "n", 251869 },	-- Prophet Velen
+								coord = { 45.6, 68.6, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
+							}),
+							objective(3, {	-- 0/1 Faerin Lothar recovered
+								provider = { "n", 251870 },	-- Faerin Lothar <Lamplighter>
+								coord = { 45.2, 38.8, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
+							}),
+							objective(4, {	-- 0/4 Other survivors recovered
+								providers = {
+									{ "n", 251933 },	-- High Prelate Rata
+									{ "n", 251931 },	-- Taelia Fordragon
+									{ "n", 251932 },	-- Moira Thaurissan
+									{ "n", 251934 },	-- Calia Menethil <The Pallid Lady>
+									{ "n", 251939 },	-- Tahu Sagewind
+								},
+							}),
+							objective(5, {	-- 0/1 Calia Menethil slain
+								provider = { "n", 251934 },	-- Calia Menethil <The Pallid Lady>
+								coord = { 47.8, 61.6, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
+							}),
+						},
 					}),
 				}),
 				header(HEADERS.AchCriteria, 42117.03, {	-- Gathering of the Elves
@@ -702,23 +1038,57 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 							{ 45.9, 70.3, MAP.MIDNIGHT.SILVERMOON_CITY },
 							{ 45.3, 70.3, MAP.MIDNIGHT.SILVERMOON_CITY },
 						},
+						groups = {
+							objective(2, {	-- 0/1 Take the portal to Bel'ameth
+								provider = { "o", 573355 },	-- Portal to Bel'ameth
+								coord = { 47.1, 70.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+							}),
+						},
 					}),
 					q(88923, {	-- Children of the Stars
 						sourceQuest = 88920,	-- The Kaldorei
 						qg = 240334,	-- Shandris Feathermoon
 						coord = { 48.3, 70.7, AMIRDRASSIL },
+						groups = {
+							objective(1, {	-- 0/1 Hear Lor'themar's plea
+								provider = { "n", 240335 },	-- Lor'themar Theron <Regent Lord of Quel'Thalas>
+							}),
+							objective(2, {	-- 0/1 Hear Umbric's plea
+								provider = { "n", 253613 },	-- Magister Umbric
+							}),
+							objective(3, {	-- 0/1 Hear Thalyssra's plea
+								provider = { "n", 250853 },	-- First Arcanist Thalyssra
+							}),
+						},
 					}),
 					q(88925, {	-- Awaken the Ancient of War
 						sourceQuest = 88923,	-- Children of the Stars
 						qg = 240334,	-- Shandris Feathermoon
 						coord = { 48.3, 70.7, AMIRDRASSIL },
 						-- Rewards various trinkets. From Midnignt Zone Rewards to Quest Rewards
+						groups = {
+							objective(1, {	-- 0/1 Speak with Venlinal to learn how to awaken the Ancient of War
+								provider = { "n", 255711 },	-- Venlinal <Keeper of the Grove>
+							}),
+							objective(2, {	-- 0/3 Root of War severed
+								provider = { "o", 614650 },	-- Root of War
+							}),
+							objective(3, {	-- 0/1 Ancient of War freed
+								provider = { "o", 614672 },	-- Root of War
+							}),
+						},
 					}),
 					q(88927, {	-- Awaken the Ancient Protector
 						sourceQuest = 88923,	-- Children of the Stars
 						qg = 240334,	-- Shandris Feathermoon
 						coord = { 48.3, 70.7, AMIRDRASSIL },
 						groups = {
+							objective(1, {	-- 0/1 Speak with Uylian to learn how to awaken the Ancient Protector
+								provider = { "n", 255792 },	-- Uylian <Keeper of the Grove>
+							}),
+							objective(2, {	-- 0/4 Fetch Large Boulders
+								provider = { "o", 586648 },	-- Large Mossrock
+							}),
 							i(257252),	-- Voidbreaker's Bardiche
 							i(257238),	-- Voidbreaker's Dagger
 							i(257289),	-- Voidbreaker's Glaive
@@ -737,6 +1107,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						qg = 240334,	-- Shandris Feathermoon
 						coord = { 48.3, 70.7, AMIRDRASSIL },
 						groups = {
+							objective(1, {	-- 0/1 Speak with Malastral to learn how to awaken the Ancient of Lore
+								provider = { "n", 255687 },	-- Malastral <Keeper of the Grove>
+							}),
+							objective(2, {	-- 0/25 Wisps collected
+								provider = { "n", 255615 },	-- Angry Wisp
+							}),
 							i(257687),	-- Voidbreaker's Basher
 							i(257270),	-- Voidbreaker's Blade
 							i(257284),	-- Voidbreaker's Greatsword
@@ -774,14 +1150,25 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 88922,	-- The Quel'dorei
 						qg = 240295,	-- Vereesa Windrunner
 						coord = { 31.2, 91.4, MAP.MIDNIGHT.EVERSONG_WOODS },
-						qi = 258041,	-- Remains of the Fallen (QI!)
+						groups = {
+							objective(1, {	-- 0/10 Remains of the Fallen
+								provider = { "i", 258041 },	-- Remains of the Fallen
+								coord = { 31.0, 92.6, MAP.MIDNIGHT.EVERSONG_WOODS },
+								cr = 240300,	-- Purged of Dalaran <The Sunreavers>
+							}),
+						},
 					}),
 					q(88938, {	-- Symbols of the Past
 						sourceQuest = 88922,	-- The Quel'dorei
 						qg = 240295,	-- Vereesa Windrunner
 						coord = { 31.2, 91.4, MAP.MIDNIGHT.EVERSONG_WOODS },
-						qi = 251899,	-- Anasterian's Book of Law (QI!)
 						groups = {
+							objective(2, {	-- 0/1 Crown of the High King
+								provider = { "i", 251904 },	-- Crown of the High King
+							}),
+							objective(3, {	-- 0/1 Anasterian's Book of Law
+								provider = { "i", 251899 },	-- Anasterian's Book of Law
+							}),
 							o(573743, {	-- Crown of the High King
 								coord = { 30.2, 90.8, MAP.MIDNIGHT.EVERSONG_WOODS },
 								groups = {
@@ -822,12 +1209,24 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 88941,	-- For Quel'Thalas
 						qg = 240255,	-- First Arcanist Thalyssra
 						coord = { 45.7, 70.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+						groups = {
+							objective(1, {	-- 0/1 Oculeth's Suramar Portal used
+								provider = { "o", 524860 },	-- Portal to Suramar
+								coord = { 47.3, 69.9, MAP.MIDNIGHT.SILVERMOON_CITY },
+							}),
+						},
 					}),
 					q(88930, {	-- Drained Mana
 						sourceQuest = 88928,	-- The Shal'dorei
 						qg = 250958,	-- Seneschal Ulen
 						coord = { 70.5, 74.2, SURAMAR },
 						groups = {
+							objective(1, {	-- 0/1 Protector investigated
+								provider = { "n", 251509 },	-- Drained Protector
+							}),
+							objective(2, {	-- 0/1 Ley Line Coil investigated
+								provider = { "o", 573838 },	-- Ley Line Coil
+							}),
 							i(264287),	-- Voidbreaker's Circle
 							i(264288),	-- Voidbreaker's Ring
 						},
@@ -836,7 +1235,15 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 88928,	-- The Shal'dorei
 						qg = 240302,	-- First Arcanist Thalyssra
 						coord = { 70.6, 74.3, SURAMAR },
-						qi = 248920,	-- Nightwatch Mask (PQI!)
+						qi = 248920,	-- Nightwatch Mask (QI!)
+						groups = {
+							objective(1, {	-- 0/5 Imposters slain
+								providers = {
+									{ "n", 244079 },	-- Twilight Voidcaller
+									{ "n", 244080 },	-- Nighthold Citizen
+								},
+							}),
+						},
 					}),
 					q(88919, {	-- Into the Darkway
 						sourceQuests = {
@@ -845,6 +1252,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						},
 						qg = 256046,	-- First Arcanist Thalyssra
 						coord = { 70.6, 74.3, SURAMAR },
+						groups = {
+							objective(1, {	-- 0/100% Enter the Darkway
+								providers = {
+									{ "n", 251015 },	-- Infiltrator Gulkat
+									{ "n", 251600 },	-- Infiltrator Gulkat
+								},
+							}),
+						},
 					}),
 					q(88942, {	-- The Elves are Going to War
 						sourceQuest = 88919,	-- Into the Darkway
@@ -897,6 +1312,20 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 92689,	-- A Path Forward
 						qg = 244701,	-- Grand Magister Rommath
 						coord = { 53.4, 60.1, MAP.MIDNIGHT.SILVERMOON_CITY },
+						groups = {
+							objective(1, {	-- 0/1 Harmonial dusted
+								provider = { "o", 555773 },	-- Umbric's Harmonial
+								coord = { 54.2, 59.6, MAP.MIDNIGHT.SILVERMOON_CITY },
+							}),
+							objective(2, {	-- 0/1 Lab Bench cleaned off
+								provider = { "o", 555781 },	-- Umbric's Old Lab Bench
+								coord = { 53.9, 58.8, MAP.MIDNIGHT.SILVERMOON_CITY },
+							}),
+							objective(3, {	-- 0/1 Proclamation reviewed
+								provider = { "o", 555786 },	-- Deed to the Umbral Atrium
+								coord = { 54.3, 59.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+							}),
+						},
 					}),
 					q(90871, {	-- The Silversun Compact
 						description = "Becomes available after accepting 'A Path Forward' (92689).",
@@ -904,6 +1333,18 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						qg = 244699,	-- Vereesa Windrunner
 						coord = { 40.1, 89.5, MAP.MIDNIGHT.SILVERMOON_CITY },
 						groups = {
+							objective(1, {	-- 0/1 Flame of the Covenant lit
+								provider = { "o", 555910 },	-- Flame of the Covenant
+								coord = { 39.9, 87.5, MAP.MIDNIGHT.SILVERMOON_CITY },
+							}),
+							objective(2, {	-- 0/1 Flame of the Sunreavers lit
+								provider = { "o", 555912 },	-- Flame of the Sunreavers
+								coord = { 41.3, 86.3, MAP.MIDNIGHT.SILVERMOON_CITY },
+							}),
+							objective(3, {	-- 0/1 The Silversun Compact reviewed
+								provider = { "o", 556449 },	-- The Silversun Compact
+								coord = { 41.1, 88.7, MAP.MIDNIGHT.SILVERMOON_CITY },
+							}),
 							-- spell(1280609),	-- Silversun Compact Regalia, rewards following item appearances (not items themselves)
 							i(267466),	-- Silversun Compact Cape (COSMETIC!)
 							i(267467),	-- Silversun Compact Tabard (COSMETIC!)
@@ -928,6 +1369,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						qg = 244576,	-- Lady Liadrin
 						coord = { 52.6, 46.1, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
 						groups = {
+							objective(1, {	-- 0/1 Speak with Liadrin to begin the Ritual
+								provider = { "n", 244576 },	-- Lady Liadrin <Blood Knight Matriarch>
+								coord = { 52.6, 46.2, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
+							}),
 							i(265631),	-- Farstriders' Glory Statue (DECOR!)
 							i(265106),	-- Farstriders' Pride Statue (DECOR!)
 							i(257143),	-- Peridot Dragonhawk (MOUNT!)
@@ -979,11 +1424,24 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 95302,	-- To the Core of the Matter
 						qg = 260511,	-- Dagran Thaurissan II
 						coord = { 75.1, 46.1, HALLOWFALL },
+						groups = {
+							objective(1, {	-- 0/3 Damaged Power Suits patched
+								provider = { "n", 263233 },	-- Damaged Power Suit
+							}),
+							objective(2, {	-- 0/8 Overwhelmed Earthen reassured
+								provider = { "n", 262782 },	-- Overwhelmed Earthen
+							}),
+						},
 					}),
 					q(95292, {	-- Draw Its Ire
 						sourceQuest = 95302,	-- To the Core of the Matter
 						qg = 260511,	-- Dagran Thaurissan II
 						coord = { 75.1, 46.1, HALLOWFALL },
+						groups = {
+							objective(1, {	-- 0/1 Skardyn Behemoth slain
+								provider = { "n", 260526 },	-- Skardyn Behemoth
+							}),
+						},
 					}),
 					q(95289, {	-- No Stalling
 						sourceQuest = 95302,	-- To the Core of the Matter
@@ -1005,9 +1463,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						qg = 266226,	-- High Speaker Brinthe
 						coord = { 27.8, 68.5, ISLE_OF_DORN },
 						groups = {
-							o(655555, {	-- Tyr's Security Disc
+							objective(2, {	-- 0/1 Tyr's Security Disc
+								providers = {
+									{ "i", 275914 },	-- Tyr's Security Disc
+									{ "o", 655555 },	-- Tyr's Security Disc
+								},
 								coord = { 27.9, 68.7, ISLE_OF_DORN },
-								groups = { i(275914) },	-- Tyr's Security Disc (QI!)
 							}),
 						},
 					}),
@@ -1035,7 +1496,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 95299,	-- Family Road Trip
 						qg = 260665,	-- Dagran Thaurissan II
 						coord = { 19.7, 28.5, 2603 },	-- Hall of the Keepers, Uldaman
-						qi = 269266,	-- Security Disc Fragment (QI!)
+						groups = {
+							objective(1, {	-- 0/6 Security Disc Fragment
+								provider = { "i", 269266 },	-- Security Disc Fragment
+							}),
+						},
 					}),
 					q(95305, {	-- Synthesis Scrap
 						sourceQuests = {
@@ -1050,19 +1515,33 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						sourceQuest = 95305,	-- Synthesis Scrap
 						qg = 260667,	-- Dagran Thaurissan II
 						coord = { 32.8, 73.7, 2603 },	-- Hall of the Keepers, Uldaman
+						groups = {
+							objective(1, {	-- 0/6 Constructs activated
+								providers = {
+									{ "n", 261092 },	-- Inactive Custodian
+									{ "n", 265589 },	-- Inactive Protocol-Keeper
+								},
+							}),
+						},
 					}),
 					q(95306, {	-- Final Thoughts
 						sourceQuest = 95303,	-- Security Training
 						qg = 260668,	-- Brann Bronzebeard
 						coord = { 68.4, 62.5, 2603 },	-- Hall of the Keepers, Uldaman
 						groups = {
-							o(639242, {	-- Tyr's Security Disc
-								coord = { 69.5, 62.2, 2603 },	-- Hall of the Keepers, Uldaman
-								groups = { i(275924) },	-- Tyr's Security Disc (QI!)
+							objective(2, {	-- 0/1 Tyr's Security Disc
+								providers = {
+									{ "i", 275924 },	-- Tyr's Security Disc
+									{ "o", 639242 },	-- Tyr's Security Disc
+								},
+								coord = { 69.5, 62.2, 2603 },
 							}),
-							o(631254, {	-- Archaedas
-								coord = { 77.3, 63.3, 2603 },	-- Hall of the Keepers, Uldaman
-								groups = { i(275915) },	-- Archaedas's Security Disc (QI!)
+							objective(3, {	-- 0/1 Archaedas's Security Disc
+								providers = {
+									{ "i", 275915 },	-- Archaedas's Security Disc
+									{ "o", 631254 },	-- Archaedas
+								},
+								coord = { 77.3, 63.3, 2603 },
 							}),
 						},
 					}),
@@ -1084,7 +1563,13 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						q(95533, {	-- The Aqir Swarm
 							qg = 235787,	-- Lor'themar Theron
 							coord = { 45.4, 70.3, MAP.MIDNIGHT.SILVERMOON_CITY },
-							groups = { i(280050) },	-- Aqir Hunter's Trophy (DECOR!)
+							groups = {
+								objective(3, {	-- 0/1 Investigate aqir corpse within Silvermoon
+									provider = { "n", 261877 },	-- Aqir Scout
+									coord = { 31.6, 88.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+								i(280050),	-- Aqir Hunter's Trophy (DECOR!)
+							},
 						}),
 						q(95187, {	-- All Along the Watchtowers
 							sourceQuest = 95533,	-- The Aqir Swarm
@@ -1106,6 +1591,20 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 							sourceQuest = 95187,	-- All Along the Watchtowers
 							qg = 260160,	-- Lor'themar Theron
 							coord = { 62.5, 81.5, MAP.MIDNIGHT.EVERSONG_WOODS },
+							groups = {
+								objective(1, {	-- 0/12 Aqir Scarab slain
+									provider = { "n", 261715 },	-- Aqir Scarab
+									coord = { 60.6, 82.6, MAP.MIDNIGHT.EVERSONG_WOODS },
+								}),
+								objective(2, {	-- 0/6 Aqir Drone slain
+									provider = { "n", 261913 },	-- Aqir Drone
+									coord = { 61.0, 82.0, MAP.MIDNIGHT.EVERSONG_WOODS },
+								}),
+								objective(3, {	-- 0/3 Aqir Hivetender slain
+									provider = { "n", 261911 },	-- Aqir Hivetender
+									coord = { 61.2, 83.4, MAP.MIDNIGHT.EVERSONG_WOODS },
+								}),
+							},
 						}),
 						q(95193, {	-- The Amani Impasse
 							sourceQuests = {
@@ -1136,8 +1635,18 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 							sourceQuest = 95197,	-- The Long Way Around
 							qg = 260164,	-- Zul'jarra
 							coord = { 36.9, 17.9, MAP.MIDNIGHT.ZULAMAN },
-							qi = 269991,	-- Fresh Beast Heart (QI!)
-							groups = { i(279067) },	-- Symbol of Halazzi, Loa of the Hunt (DECOR!)
+							groups = {
+								objective(1, {	-- 0/6 Fresh Beast Heart
+									provider = { "i", 269991 },	-- Fresh Beast Heart
+									crs = {
+										261507,	-- Doridax
+										262935,	-- Cove Thresher
+										262936,	-- Cragspine Amazard
+										262937,	-- Stonemaw Amazard
+									},
+								}),
+								i(279067),	-- Symbol of Halazzi, Loa of the Hunt (DECOR!)
+							},
 						}),
 						q(95203, {	-- The Ties That Bind
 							sourceQuests = {
@@ -1157,6 +1666,24 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 							sourceQuest = 95203,	-- The Ties That Bind
 							qg = 261088,	-- Halduron Brightwing
 							coord = { 24.8, 58.2, MAP.MIDNIGHT.THE_COILED_ISLE },
+							groups = {
+								objective(1, {	-- 0/100% Twilight's Blade disrupted
+									providers = {
+										{ "n", 261132 },	-- Kith'ixi Blackguard
+										{ "n", 261162 },	-- Kith'ixi Drone
+										{ "n", 261171 },	-- Kith'ixi Harvester
+										{ "n", 275820 },	-- Swarming Drone
+										{ "n", 261135 },	-- Kith'ixi Doomsayer
+										{ "n", 261169 },	-- Engorged Kith'ixi Scarab
+										{ "n", 261134 },	-- Kith'ixi Iconoclast
+										{ "n", 261170 },	-- Kith'ixi Shadowflayer
+										{ "n", 263377 },	-- Kith'ixi Annihilator
+										{ "n", 275828 },	-- Kith'ixi Swarmsinger
+										{ "n", 261138 },	-- Kith'ixi Obliterator
+										{ "n", 265496 },	-- Kith'ixi Iconoclast
+									},
+								}),
+							},
 						}),
 						q(95209, {	-- The Unheard Voice
 							sourceQuests = {
@@ -1165,8 +1692,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 							},
 							qg = 261088,	-- Halduron Brightwing
 							coord = { 28.9, 64.9, MAP.MIDNIGHT.THE_COILED_ISLE },
-							qi = 270342,	-- Interlocked Twilight Runes (QI!)
 							groups = {
+								objective(1, {	-- 0/1 Interlocked Twilight Runes
+									provider = { "i", 270342 },	-- Interlocked Twilight Runes
+									coord = { 30.6, 64.8, MAP.MIDNIGHT.THE_COILED_ISLE },
+									cr = 261139,	-- Swarmservant Drez'kor
+								}),
 								i(277881),	-- Fetid Reliquary Greaves
 								i(280038),	-- Fetid Reliquary Sabatons
 								i(280040),	-- Fetid Reliquary Slippers
@@ -1188,6 +1719,9 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 							qg = 275672,	-- Lady Liadrin
 							coord = { 71.6, 7.7, MAP.MIDNIGHT.VAULTS_UNDERBELLY },
 							groups = {
+								objective(2, {	-- 0/1 Complete the Unbinding of Kith'ix raid on any difficulty
+									provider = { "n", 267861 },	-- Kith'ix
+								}),
 								i(277897),	-- Bloodmark Signet
 								i(281136),	-- Hiveborne Hearthstone (TOY!)
 								i(277886),	-- Pendant of Venomous Vigil
@@ -1209,7 +1743,13 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 							qg = 264992,	-- Lor'themar Theron
 							coord = { 63.8, 32.2, MAP.MIDNIGHT.VAULTS_UNDERBELLY },	-- Can be accepted here if not accepted inside the raid
 							maps = { 2669, 2670 },	-- The Unbinding of Kith'ix
-							groups = { i(274937) },	-- Shield of the Blood Knight Matriarch (COSMETIC!)
+							groups = {
+								objective(1, {	-- 0/1 Meet Lor'themar in the Gardens of Remembrance in Silvermoon
+									provider = { "n", 262755 },	-- Lor'themar Theron <Regent Lord of Quel'Thalas>
+									coord = { 30.6, 70.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+								i(274937),	-- Shield of the Blood Knight Matriarch (COSMETIC!)
+							},
 						}),
 						q(95808, {	-- To the Faithful
 							sourceQuest = 95811,	-- In Victory, Grief
@@ -1220,6 +1760,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 							sourceQuest = 95808,	-- To the Faithful
 							qg = 262758,	-- Zul'jarra
 							coord = { 32.0, 69.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+							groups = {
+								objective(2, {	-- 0/1 Meet Orweyna at Silvermoon Harbor
+									provider = { "n", 262877 },	-- Orweyna
+									coord = { 27.4, 10.8, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+							},
 						}),
 						hqt(98431, {	-- Stay awhile and listen: Memorial Wreath
 							name = "Stay awhile and listen: Memorial Wreath",
