@@ -1561,6 +1561,54 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					i(275833),	-- Bristlecone Cloak
 				},
 			}),
+			q(98969, {	-- The Eyes of the Spire (Harbinger)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Eye of Blackhand
+						provider = { "i", 285808 },	-- Eye of Blackhand
+					}),
+					objective(2, {	-- 0/1 Eye of Drakkisath
+						provider = { "i", 285868 },	-- Eye of Drakkisath
+					}),
+					objective(3, {	-- 0/1 Corrupted Helm of the Harbinger
+						provider = { "i", 279033 },	-- Corrupted Helm of the Harbinger
+					}),
+				},
+			}),
+			q(98974, {	-- The Eyes of the Spire (Sentinel)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Eye of Blackhand
+						provider = { "i", 285808 },	-- Eye of Blackhand
+					}),
+					objective(2, {	-- 0/1 Eye of Drakkisath
+						provider = { "i", 285868 },	-- Eye of Drakkisath
+					}),
+					objective(3, {	-- 0/1 Corrupted Helm of the Sentinel
+						provider = { "i", 279032 },	-- Corrupted Helm of the Sentinel
+					}),
+				},
+			}),
+			q(98970, {	-- The Eyes of the Spire (Warden)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Eye of Blackhand
+						provider = { "i", 285808 },	-- Eye of Blackhand
+					}),
+					objective(2, {	-- 0/1 Eye of Drakkisath
+						provider = { "i", 285868 },	-- Eye of Drakkisath
+					}),
+					objective(3, {	-- 0/1 Corrupted Helm of the Warden
+						provider = { "i", 279031 },	-- Corrupted Helm of the Warden
+					}),
+				},
+			}),
 			q(95378, {	-- The Hydra's Head
 				qg = 263757,	-- Felflick
 				coord = { 49.4, 77.2, MAP.MOUNT_HYJAL },
@@ -1591,6 +1639,40 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
+			}),
+			q(98979, {	-- The Weight of the World (Sentinel)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Mantle of the Grand Crusader
+						-- TODO: Mantle of the Grand Crusader's drop source in Stratholme
+						provider = { "i", 285872 },	-- Mantle of the Grand Crusader
+					}),
+					objective(2, {	-- 0/1 Shattered Pauldron of Rivendare
+						provider = { "i", 285873 },	-- Shattered Pauldron of Rivendare
+					}),
+					objective(3, {	-- 0/1 Corrupted Pauldrons of the Sentinel
+						provider = { "i", 279029 },	-- Corrupted Pauldrons of the Sentinel
+					}),
+				},
+			}),
+			q(99004, {	-- The Weight of the World (Warden)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Mantle of the Grand Crusader
+						-- TODO: Mantle of the Grand Crusader's drop source in Stratholme
+						provider = { "i", 285872 },	-- Mantle of the Grand Crusader
+					}),
+					objective(2, {	-- 0/1 Shattered Pauldron of Rivendare
+						provider = { "i", 285873 },	-- Shattered Pauldron of Rivendare
+					}),
+					objective(3, {	-- 0/1 Corrupted Pauldrons of the Warden
+						provider = { "i", 279028 },	-- Corrupted Pauldrons of the Warden
+					}),
+				},
 			}),
 			q(91881, {	-- The Western Post [A]
 				qg = 257753,	-- Curious Crow
