@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "이 창에는 레벨을 올리는 동안 놓친 모든 퀘스트와 기타 항목이 표시됩니다. (연결 퀘스트나 둘 중 하나를 선택해야 하는 퀘스트 등)\n\n참고: 파티 동기화를 사용하면 나중에 돌아가서 일부를 완료할 수 있습니다. (격전의 아제로스 8.2.5 패치에서 도입)",	-- TODO: verify it.
 		pt = "Esta janela mostra todas as missões e outras Coisas que você perdeu enquanto subia de nível. (Como missões introdutórias ou missões que oferecem a escolha entre uma e outra)\n\nOBSERVAÇÃO: Com a Sincronização de Grupo, você poderia voltar e fazer algumas delas depois. (Introduzida no patch 8.2.5 durante BFA)",	-- TODO: verify it.
 		ru = "В этом окне показаны все задания и другие штучки, пропущенные Вами при повышении уровня. (Например, задания-\"хлебные крохи\" или задания, где нужно выбрать одно из двух)\n\nПРИМЕЧАНИЕ: с помощью синхронизации группы некоторые из них можно выполнить позже. (Введена в обновлении 8.2.5 в BFA)",	-- TODO: verify it.
-		cn = "此窗口显示了你在升级过程中错过的所有任务和其他内容。（例如无关紧要的任务，或在两者之间只能二选一的任务）\n\n注意：使用小队同步，你可以稍后回去完成其中一些。（8.2.5 版本引入，BFA 时期）",
+		cn = "此窗口显示你升级过程中错过的所有任务和其他内容（例如引导任务，或只能二选一的任务）。\n\n注意：借助小队同步，你之后仍可返回完成其中一部分。（此功能于《争霸艾泽拉斯》8.2.5 补丁推出。）",
 		tw = "此視窗顯示你升級時錯過的所有任務和其他內容（例如引導任務，或只能二選一的任務）。\n\n注意：使用隊伍同步，之後仍可回頭完成其中部分內容。（於《決戰艾澤拉斯》8.2.5 版本推出）",
 	},
 })
