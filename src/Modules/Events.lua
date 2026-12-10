@@ -281,6 +281,8 @@ setmetatable(EventInformation, { __index = function(t, id)
 		return info;
 	else
 		local customEvent = CustomEventHelpers[id];
+		-- EVENTS.TIMEWALKING covers every Timewalking calendar event, which the DB lists in TW_EventIDs
+		if id == 239 and app.TW_EventIDs then customEvent = app.TW_EventIDs; end
 		if customEvent then
 			local times = {};
 			for i,eventID in ipairs(customEvent) do
