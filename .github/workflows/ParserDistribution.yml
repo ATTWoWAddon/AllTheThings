@@ -37,8 +37,8 @@ jobs:
                  (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master')) }}
         run: |
           sha=${TARGET_SHA:-$HEAD_SHA}
-          if [[ ! $sha =~ ^[0-9a-f]{40}$ ]]; then
-            echo 'Expected a full lowercase Git SHA-1.' >&2
+          if [[ ! $sha =~ ^([0-9a-f]{40}|[0-9a-f]{64})$ ]]; then
+            echo 'Expected a full lowercase SHA-1 or SHA-256 Git object ID.' >&2
             exit 1
           fi
           if [[ -n $TARGET_SHA ]]; then
@@ -69,41 +69,31 @@ jobs:
           sparse-checkout: .contrib/db-sync
           persist-credentials: false
       - name: Build and verify the DB bundle
+        id: bundle
         shell: pwsh
         env:
           SOURCE_SHA: ${{ needs.source.outputs.sha }}
         run: |
           $options = @()
           if ($env:GITHUB_EVENT_NAME -eq 'pull_request') { $options += '--allow-drift' }
-          python tools/.contrib/db-sync/build_bundle.py --repo source --output "$env:RUNNER_TEMP/db-assets" --commit $env:SOURCE_SHA @options
+          python tools/.contrib/db-sync/build_bundle.py --repo source --output "$env:RUNNER_TEMP/db-assets" --commit $env:SOURCE_SHA --github-output $env:GITHUB_OUTPUT @options
       - name: Upload the commit-matched pair
         uses: actions/upload-artifact@v7
         with:
-          name: db-bundle-sha1-${{ needs.source.outputs.sha }}
+          name: db-bundle-${{ steps.bundle.outputs.key }}
           path: |
-            ${{ runner.temp }}/db-assets/db-sha1-${{ needs.source.outputs.sha }}.zip
-            ${{ runner.temp }}/db-assets/db-sha1-${{ needs.source.outputs.sha }}.sha256
+            ${{ runner.temp }}/db-assets/db-${{ steps.bundle.outputs.key }}.zip
+            ${{ runner.temp }}/db-assets/db-${{ steps.bundle.outputs.key }}.sha256
           compression-level: 0
           if-no-files-found: error
           overwrite: true
           retention-days: 7
-      - name: Record both verified file hashes
-        id: proof
-        if: needs.source.outputs.trusted == 'true'
-        shell: pwsh
-        env:
-          SOURCE_SHA: ${{ needs.source.outputs.sha }}
-        run: |
-          $base = Join-Path $env:RUNNER_TEMP "db-assets/db-sha1-$env:SOURCE_SHA"
-          $zip = (Get-FileHash -Algorithm SHA256 -LiteralPath "$base.zip").Hash.ToLowerInvariant()
-          $manifest = (Get-FileHash -Algorithm SHA256 -LiteralPath "$base.sha256").Hash.ToLowerInvariant()
-          "name=db-proof-sha1-$env:SOURCE_SHA-$zip-$manifest" >> $env:GITHUB_OUTPUT
       - name: Upload the public receipt for the DB repository
-        if: steps.proof.outputs.name != ''
+        if: needs.source.outputs.trusted == 'true'
         uses: actions/upload-artifact@v7
         with:
-          name: ${{ steps.proof.outputs.name }}
-          path: ${{ runner.temp }}/db-assets/db-sha1-${{ needs.source.outputs.sha }}.sha256
+          name: ${{ steps.bundle.outputs.proof }}
+          path: ${{ runner.temp }}/db-assets/db-${{ steps.bundle.outputs.key }}.sha256
           if-no-files-found: error
           overwrite: true
           retention-days: 7
@@ -146,21 +136,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TRUSTED: ${{ needs.source.outputs.trusted }}
-          SOURCE_SHA: ${{ needs.source.outputs.sha }}
         run: |
-          channels=(repo actions)
+          options=(--channels repo actions)
           if [[ $TRUSTED == true ]]; then
-            tag="db-$SOURCE_SHA"
-            prefix="db-sha1-$SOURCE_SHA"
-            if gh api "repos/ATTWoWAddon/AllTheThings-DB/releases/tags/$tag" > "$RUNNER_TEMP/db-release.json" &&
-              jq -e --arg tag "$tag" --arg prefix "$prefix" '
-                .tag_name == $tag and .draft == false and
-                ([.assets[] | select(.state == "uploaded") | .name] |
-                  (index($prefix + ".zip") != null and index($prefix + ".sha256") != null))
-              ' "$RUNNER_TEMP/db-release.json" > /dev/null; then
-              channels+=(release)
-            else
-              echo "Public DB release verification pending for $tag. Checking repo and Actions." >> "$GITHUB_STEP_SUMMARY"
-            fi
+            options+=(--release-if-available)
           fi
-          python ../tools/tests/db_sync/verify_distribution.py --channels "${channels[@]}"
+          python ../tools/tests/db_sync/verify_distribution.py "${options[@]}"

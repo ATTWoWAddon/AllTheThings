@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 from contextlib import contextmanager
+from datetime import datetime, timezone
 import hashlib
 import json
 import os
@@ -26,6 +27,7 @@ CANONICAL_REPOSITORY = "ATTWoWAddon/AllTheThings"
 DEFAULT_RELEASE_REPOSITORY = "ATTWoWAddon/AllTheThings-DB"
 LEGACY_RELEASE_TAG = "db-artifacts"
 OBJECT_ID_RE = re.compile(r"^(?:[0-9a-f]{40}|[0-9a-f]{64})$")
+WEEKLY_TAG_RE = re.compile(r"db-[0-9]{4}-W(?:0[1-9]|[1-4][0-9]|5[0-3])")
 CHECKSUM_RE = re.compile(r"^([0-9a-fA-F]{64})  (.+)$")
 MINIMUM_PYTHON = (3, 8)
 
@@ -108,6 +110,34 @@ def current_identity(root: Path) -> Tuple[str, str]:
             f"Git returned an inconsistent {object_format} object ID: {commit}"
         )
     return object_format, commit
+
+
+def weekly_release_tag(root: Path, commit: str) -> str:
+    timestamp = git(root, "show", "-s", "--no-show-signature", "--no-notes", "--format=%ct", commit)
+    try:
+        utc = datetime.fromtimestamp(int(timestamp), timezone.utc)
+    except (OSError, OverflowError, ValueError) as error:
+        raise SyncError(f"Invalid Git committer timestamp for {commit}: {timestamp}") from error
+    year, week, _ = utc.isocalendar()
+    return f"db-{year:04}-W{week:02}"
+
+
+def artifact_identities(root: Path, object_format: str, commit: str) -> Iterable[Tuple[str, str]]:
+    yield object_format, commit
+    if object_format != "sha256":
+        return
+    if git(root, "config", "--local", "--get", "extensions.compatObjectFormat", check=False) != "sha1":
+        return
+    # Ask Git for both directions. Older Git may echo an unsupported option or
+    # return a storage OID, even when the command itself reports success.
+    def translate(target: str, oid: str) -> str:
+        result = run(["git", "rev-parse", f"--output-object-format={target}",
+                      "--verify", oid], root, check=False)
+        return result.stdout.strip() if result.returncode == 0 else ""
+
+    alias = translate("sha1", commit)
+    if re.fullmatch(r"[0-9a-f]{40}", alias) and translate("storage", alias) == commit:
+        yield "sha1", alias
 
 
 def stamp_path(root: Path) -> Path:
@@ -348,6 +378,8 @@ class Origin(NamedTuple):
     repository: Optional[str] = None
     run_id: Optional[int] = None
     release_tag: Optional[str] = None
+    artifact_object_format: Optional[str] = None
+    artifact_commit: Optional[str] = None
 
 
 def release_prefixes(repository: str, tag: str, object_format: str, commit: str) -> Iterable[str]:
@@ -470,66 +502,87 @@ def verify_db(directory: Path, manifest: Path) -> Dict[str, str]:
     return actual
 
 
-def fetch_db(root: Path, repositories: Iterable[str], object_format: str, commit: str,
+def fetch_db(root: Path, repositories: List[str], object_format: str, commit: str,
              source: str, temporary: Path, requested_run: Optional[int], release_repository: str):
-    artifact_key = f"{object_format}-{commit}"
     downloaded = temporary / "downloaded-db"
     downloaded.mkdir()
     checksums = temporary / "checksums"
     checksums.mkdir()
     manifest = checksums / "db.sha256"
+    identities = list(artifact_identities(root, object_format, commit))
     if source in ("auto", "release"):
-        locations = [(release_repository, f"db-{commit}")]
-        locations.extend((repo, LEGACY_RELEASE_TAG) for repo in repositories)
-        for repository, tag in locations:
-            try:
-                available = download_public_release(
-                    repository, tag, object_format, commit, temporary, downloaded, checksums
-                )
-            except DownloadUnavailable:
-                continue
-            if available:
-                origin = Origin("release", repository, release_tag=tag)
-                return downloaded, verify_db(downloaded, manifest), origin
+        week = weekly_release_tag(root, commit)
+        for fmt, oid in identities:
+            locations = [(release_repository, week), (release_repository, f"db-{oid}")]
+            locations.extend((repo, LEGACY_RELEASE_TAG) for repo in repositories)
+            for repository, tag in locations:
+                try:
+                    available = download_public_release(
+                        repository, tag, fmt, oid, temporary, downloaded, checksums
+                    )
+                except DownloadUnavailable:
+                    continue
+                if available:
+                    origin = Origin("release", repository, release_tag=tag,
+                                    artifact_object_format=fmt, artifact_commit=oid)
+                    return downloaded, verify_db(downloaded, manifest), origin
 
     if source in ("auto", "actions") and github_cli_authenticated(root):
-        name = f"db-bundle-{artifact_key}"
-        for repository in repositories:
-            if requested_run is not None:
-                if not trusted_bundle_run(root, repository, requested_run, commit, explicit=True):
-                    raise SyncError(f"Run {requested_run} does not match the distribution workflow and commit")
-                run_id = requested_run
-            else:
-                try:
-                    run_id = find_bundle_run(root, repository, name, commit)
-                except SyncError:
-                    continue
-            if run_id is None:
-                continue
-            bundle = temporary / "actions-bundle"
-            download_artifact(root, repository, run_id, name, bundle)
-            archives = list(bundle.rglob(f"db-{artifact_key}.zip"))
-            manifests = list(bundle.rglob(f"db-{artifact_key}.sha256"))
-            if len(archives) != 1 or len(manifests) != 1:
-                raise SyncError(f"Actions bundle for {artifact_key} is incomplete")
-            extract_zip_safely(archives[0], downloaded)
-            return downloaded, verify_db(downloaded, manifests[0]), Origin("actions", repository, run_id)
-
-        # Older Parser.yml runs published two separate artifacts.
-        if requested_run is None:
+        for fmt, oid in identities:
+            key = f"{fmt}-{oid}"
+            name = f"db-bundle-{key}"
             for repository in repositories:
-                try:
-                    run_id = find_run(root, repository, commit)
-                except SyncError:
+                if requested_run is None:
+                    try:
+                        run_id = find_bundle_run(root, repository, name, oid)
+                    except SyncError:
+                        continue
+                else:
+                    if not trusted_bundle_run(root, repository, requested_run, oid, explicit=True):
+                        continue
+                    # A master backfill can publish a different OID from the run
+                    # head. Resolve the exact filename before choosing an alias.
+                    if len(identities) > 1 and not run_has_bundle(root, repository, requested_run, name):
+                        continue
+                    run_id = requested_run
+                if run_id is None:
                     continue
-                if run_id is not None:
-                    name = f"db-{commit}"
-                    download_artifact(root, repository, run_id, name, downloaded)
-                    download_artifact(root, repository, run_id, f"{name}-checksums", checksums)
-                    return downloaded, verify_db(downloaded, manifest), Origin("actions-legacy", repository, run_id)
+                bundle = temporary / "actions-bundle"
+                download_artifact(root, repository, run_id, name, bundle)
+                archives = list(bundle.rglob(f"db-{key}.zip"))
+                manifests = list(bundle.rglob(f"db-{key}.sha256"))
+                if len(archives) != 1 or len(manifests) != 1:
+                    raise SyncError(f"Actions bundle for {key} is incomplete")
+                extract_zip_safely(archives[0], downloaded)
+                origin = Origin("actions", repository, run_id, artifact_object_format=fmt, artifact_commit=oid)
+                return downloaded, verify_db(downloaded, manifests[0]), origin
+
+            # Older Parser.yml runs published two separate artifacts.
+            if requested_run is None:
+                for repository in repositories:
+                    try:
+                        run_id = find_run(root, repository, oid)
+                    except SyncError:
+                        continue
+                    if run_id is not None:
+                        name = f"db-{oid}"
+                        download_artifact(root, repository, run_id, name, downloaded)
+                        download_artifact(root, repository, run_id, f"{name}-checksums", checksums)
+                        origin = Origin("actions-legacy", repository, run_id,
+                                        artifact_object_format=fmt, artifact_commit=oid)
+                        return downloaded, verify_db(downloaded, manifest), origin
 
     raise SyncError(f"No {source} artifact is available for {commit[:12]}. "
                     "Retry later or use --source repo for the tracked database.")
+
+
+def run_has_bundle(root: Path, repository: str, run_id: int, name: str) -> bool:
+    result = run(["gh", "api", f"repos/{repository}/actions/runs/{run_id}/artifacts?name={name}"],
+                 root, check=False)
+    if result.returncode:
+        raise SyncError(result.stderr.strip() or "Unable to check the requested Actions run")
+    return any(item["name"] == name and not item["expired"]
+               for item in json.loads(result.stdout)["artifacts"])
 
 
 def guard_staged(root: Path, commit: str) -> None:
@@ -544,18 +597,19 @@ def previous_manifest(root: Path, stamp: dict, temporary: Path) -> Dict[str, str
     # V1 stamps did not retain digests. Fetch only evidence from the recorded
     # source/run. Never trust an old SHA alone to discard an edited local file.
     repository = stamp.get("repository")
-    commit = stamp.get("commit")
-    object_format = stamp.get("git_object_format")
+    commit = stamp.get("artifact_commit", stamp.get("commit"))
+    object_format = stamp.get("artifact_object_format", stamp.get("git_object_format"))
     if (not isinstance(repository, str) or not re.fullmatch(r"[\w.-]+/[\w.-]+", repository)
             or not isinstance(commit, str) or not OBJECT_ID_RE.fullmatch(commit)
-            or object_format not in ("sha1", "sha256")):
+            or {"sha1": 40, "sha256": 64}.get(object_format) != len(commit)):
         return {}
     directory = temporary / "previous-manifest"
     directory.mkdir()
     manifest = directory / "previous.sha256"
     if stamp.get("channel") == "release":
         tag = stamp.get("release_tag", LEGACY_RELEASE_TAG)
-        if tag not in (LEGACY_RELEASE_TAG, f"db-{commit}"):
+        if (not isinstance(tag, str) or
+                (tag not in (LEGACY_RELEASE_TAG, f"db-{commit}") and not WEEKLY_TAG_RE.fullmatch(tag))):
             return {}
         for url in release_prefixes(repository, tag, object_format, commit):
             if download_public_file(f"{url}.sha256", manifest):
@@ -628,9 +682,11 @@ def synchronize_locked(root: Path, repositories: List[str], force: bool,
     same_channel = (installed == source or (source == "auto" and installed == "release")
                     or (source == "actions" and installed == "actions-legacy"))
     if installed == "release":
-        # A legacy copy may have since appeared in its per-commit release.
-        same_repo = (stamp.get("repository") == release_repository
-                     and stamp.get("release_tag") == f"db-{commit}")
+        # Both layouts on the dedicated release repository are immutable by OID.
+        # A fixed-tag legacy copy can still move to a dedicated release.
+        tag = stamp.get("release_tag")
+        same_repo = (stamp.get("repository") == release_repository and isinstance(tag, str)
+                     and (tag == f"db-{stamp.get('artifact_commit', commit)}" or WEEKLY_TAG_RE.fullmatch(tag)))
     else:
         same_repo = source == "repo" or stamp.get("repository") in repositories[:1]
     if (not force and stamp.get("commit") == commit and same_channel and same_repo
@@ -829,7 +885,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--release-repo", metavar="OWNER/REPO",
         default=os.environ.get("ATT_DB_RELEASE_REPOSITORY") or DEFAULT_RELEASE_REPOSITORY,
-        help="repository with per-commit DB releases (default: %(default)s)",
+        help="repository with weekly DB releases (default: %(default)s)",
     )
     parser.add_argument(
         "--force",

@@ -65,7 +65,8 @@ class InstalledHookTests(unittest.TestCase):
         )
         for name in ("ATT_DB_REPOSITORY", "ATT_DB_RELEASE_REPOSITORY"):
             self.env.pop(name, None)
-        self.git("init", "-q")
+        self.env["GIT_COMMITTER_DATE"] = "2021-01-04T00:30:00+08:00"
+        self.git("init", "-q", "--object-format=sha1")
         self.git("config", "core.autocrlf", "false")
         self.git("config", "core.fsmonitor", "false")
         db = self.repo / "db"
@@ -100,8 +101,8 @@ class InstalledHookTests(unittest.TestCase):
         ).strip()
 
     def publish(self, sha, edition):
-        tag = self.assets / f"db-{sha}"
-        tag.mkdir(parents=True)
+        tag = self.assets / "db-2020-W53"
+        tag.mkdir(parents=True, exist_ok=True)
         # The two commits change edition.lua. The external version changes
         # common.lua, whose Git blob is shared, so Git permits switching.
         files = {"common.lua": f"generated from {sha}\n".encode(), "edition.lua": edition}
@@ -128,7 +129,7 @@ class InstalledHookTests(unittest.TestCase):
         self.assertTrue(stamp.is_file(), f"No per-worktree stamp after checkout of {sha}")
         data = json.loads(stamp.read_text(encoding="utf-8"))
         self.assertEqual((data["commit"], data["channel"], data["release_tag"]),
-                         (sha, "release", f"db-{sha}"))
+                         (sha, "release", "db-2020-W53"))
         self.assertEqual((checkout / "db/common.lua").read_bytes(), f"generated from {sha}\n".encode())
         hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in (checkout / "db").iterdir()}
         self.assertEqual(hashes, data["files"])

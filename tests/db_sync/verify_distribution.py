@@ -7,9 +7,13 @@ import os
 from pathlib import Path
 import subprocess
 import sys
+import urllib.error
+import urllib.request
 
 
 TOOLS = Path(__file__).resolve().parents[2] / '.contrib' / 'db-sync'
+sys.path.insert(0, str(TOOLS))
+from sync_db import DEFAULT_RELEASE_REPOSITORY, current_identity, weekly_release_tag
 
 
 def git(*args):
@@ -22,16 +26,54 @@ def checksums():
             for p in root.rglob('*') if p.is_file()}
 
 
+def has_asset(url):
+    request = urllib.request.Request(url, method='HEAD')
+    try:
+        with urllib.request.urlopen(request, timeout=15):
+            return True
+    except urllib.error.HTTPError as error:
+        if error.code != 404:
+            print(f'Could not check {url}: {error}', file=sys.stderr)
+    except (urllib.error.URLError, TimeoutError) as error:
+        print(f'Could not check {url}: {error}', file=sys.stderr)
+    return False
+
+
+def available_release(root, object_format, commit):
+    # Probe this pair directly. A weekly release can contain many other commits.
+    for tag in (weekly_release_tag(root, commit), f'db-{commit}'):
+        base = f'https://github.com/{DEFAULT_RELEASE_REPOSITORY}/releases/download/{tag}'
+        prefix = f'{base}/db-{object_format}-{commit}'
+        if all(has_asset(f'{prefix}.{ext}') for ext in ('zip', 'sha256')):
+            return tag
+    return None
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--channels', choices=('repo', 'actions', 'release'), nargs='+', required=True)
-    channels = parser.parse_args().channels
+    parser.add_argument('--release-if-available', action='store_true',
+                        help='also verify the public release when this commit has both assets')
+    args = parser.parse_args()
+    channels = args.channels
     if channels not in (['repo', 'actions'], ['repo', 'actions', 'release']):
         parser.error('expected repo actions [release]')
     if os.environ.get('GITHUB_ACTIONS') != 'true' or git('status', '--porcelain', '--', 'db'):
         raise RuntimeError('Run in a clean, disposable Actions checkout')
 
-    commit = git('rev-parse', 'HEAD')
+    object_format, commit = current_identity(Path.cwd())
+    if args.release_if_available and 'release' not in channels:
+        tag = available_release(Path.cwd(), object_format, commit)
+        if tag:
+            channels.append('release')
+            print(f'Found the published {object_format}-{commit} pair in {tag}.', flush=True)
+        else:
+            pending = f'Public DB release verification pending for {object_format}-{commit}. Checking repo and Actions.'
+            print(pending, flush=True)
+            if os.environ.get('GITHUB_STEP_SUMMARY'):
+                with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as stream:
+                    print(pending, file=stream)
+
     state = Path(git('rev-parse', '--git-path', 'att-db-sync.json'))
     original = checksums()
     if not original or state.exists():
@@ -51,6 +93,10 @@ def main():
         actual = checksums()
         if (stamp['channel'], stamp['commit'], stamp['files']) != (channel, commit, actual):
             raise AssertionError(f'Incorrect source, commit, or installed file hashes after {channel}')
+        if stamp['git_object_format'] != object_format:
+            raise AssertionError('Installed DB stamp used a different Git object format')
+        if channel != 'repo' and (stamp['artifact_object_format'], stamp['artifact_commit']) != (object_format, commit):
+            raise AssertionError('Expected the artifact built for the checkout’s native Git identity')
         if channel == 'actions' and str(stamp['run_id']) != os.environ['GITHUB_RUN_ID']:
             raise AssertionError('Unexpected Actions run')
         if channel == 'repo' and actual != original:

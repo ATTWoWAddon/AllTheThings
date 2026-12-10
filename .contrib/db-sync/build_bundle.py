@@ -12,7 +12,7 @@ import zipfile
 from pathlib import Path
 
 from stabilize_criteria import stabilize_criteria
-from sync_db import current_identity
+from sync_db import current_identity, file_sha256
 
 
 BASE_CONFIG = "standard/.config/retail/retail.config"
@@ -123,12 +123,14 @@ def main():
     parser.add_argument("--repo", type=Path, required=True, help="Git checkout of the source commit")
     parser.add_argument("--commit", help="expected full source commit ID")
     parser.add_argument("--output", type=Path, required=True, help="directory for the ZIP and manifest")
+    parser.add_argument("--github-output", type=Path, help="GitHub Actions step output file for the verified artifact key")
     parser.add_argument("--allow-drift", action="store_true",
                         help="allow a read-only PR preview to differ from its tracked DB")
     args = parser.parse_args()
     repo = args.repo.resolve()
     object_format, commit = current_identity(repo)
-    if args.commit and commit != args.commit:
+    key = f"{object_format}-{commit}"
+    if args.commit is not None and commit != args.commit:
         parser.error(f"expected commit {args.commit}, checked out {commit}")
     with tempfile.TemporaryDirectory(prefix="att-db-") as temp:
         scratch = Path(temp)
@@ -151,12 +153,19 @@ def main():
         files = validate_db(db, tree / "AllTheThings.toc")
         args.output.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=args.output) as staging:
-            differences = write_bundle(db, baseline, files, Path(staging), f"{object_format}-{commit}")
+            differences = write_bundle(db, baseline, files, Path(staging), key)
             if differences and not args.allow_drift:
                 raise ValueError("Distribution stopped: the generated DB differs from the Git snapshot. "
                                  "Check the listed paths and rebuild the tracked DB as needed.")
             for asset in Path(staging).iterdir():
                 asset.replace(args.output / asset.name)
+    if args.github_output:
+        with args.github_output.open("a", encoding="utf-8") as stream:
+            print(f"key={key}", file=stream)
+            if not args.allow_drift:
+                archive_hash = file_sha256(args.output / f"db-{key}.zip")
+                manifest_hash = file_sha256(args.output / f"db-{key}.sha256")
+                print(f"proof=db-proof-{key}-{archive_hash}-{manifest_hash}", file=stream)
 
 
 if __name__ == "__main__":

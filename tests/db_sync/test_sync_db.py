@@ -27,7 +27,7 @@ class SourceSwitchTests(unittest.TestCase):
         temporary = tempfile.TemporaryDirectory()
         self.addCleanup(temporary.cleanup)
         self.root = Path(temporary.name)
-        self.git("init", "-q")
+        self.git("init", "-q", "--object-format=sha1")
         self.git("config", "user.name", "DB sync test")
         self.git("config", "user.email", "test@example.invalid")
         self.git("config", "core.autocrlf", "false")
@@ -39,9 +39,15 @@ class SourceSwitchTests(unittest.TestCase):
         (self.root / ".gitignore").write_bytes(b"*.ignored\n")
         (self.db / "data.lua").write_bytes(b"tracked\r\n")
         self.git("add", ".")
-        self.git("commit", "-qm", "db")
+        # Local Monday is UTC Sunday: January 3, 2021 is in ISO 2020-W53.
+        self.commit_dates = {"GIT_COMMITTER_DATE": "2021-01-04T00:30:00+08:00",
+                             "GIT_AUTHOR_DATE": "2024-08-01T02:00:00Z"}
+        self.week = "db-2020-W53"
+        with patch.dict(os.environ, self.commit_dates):
+            self.git("commit", "-qm", "db")
         self.repo = "ATTWoWAddon/AllTheThings"
         self.sha = self.git("rev-parse", "HEAD")
+        self.expected_bundle = f"db-bundle-sha1-{self.sha}"
         self.payload = {"data.lua": b"generated", "new.lua": b"extra"}
         self.release_available = True
         self.corrupt = False
@@ -78,7 +84,7 @@ class SourceSwitchTests(unittest.TestCase):
         return True
 
     def download_actions(self, root, repository, run, name, destination):
-        self.assertEqual(name, f"db-bundle-sha1-{self.git('rev-parse', 'HEAD')}")
+        self.assertEqual(name, self.expected_bundle)
         destination.mkdir()
         prefix = name.replace("db-bundle-", "db-")
         for extension in (".zip", ".sha256"):
@@ -192,9 +198,10 @@ class SourceSwitchTests(unittest.TestCase):
     def test_http_lookup_records_dedicated_release_and_legacy_fallback(self):
         root = "https://github.com"
         new_repo = "ATTWoWAddon/AllTheThings-DB"
-        tag = f"db-{self.sha}"
+        old_tag = f"db-{self.sha}"
         name = f"db-sha1-{self.sha}"
-        new = f"{root}/{new_repo}/releases/download/{tag}/{name}"
+        new = f"{root}/{new_repo}/releases/download/{self.week}/{name}"
+        per_commit = f"{root}/{new_repo}/releases/download/{old_tag}/{name}"
         fixed = f"{root}/{self.repo}/releases/download/db-artifacts/{name}"
         legacy = f"{root}/{self.repo}/releases/download/db-artifacts/db-{self.sha}"
         archive = self.root / "test.zip"
@@ -215,9 +222,10 @@ class SourceSwitchTests(unittest.TestCase):
             sync.urllib.request, "urlopen", side_effect=respond
         ):
             for prefix, repo, release_tag, earlier in (
-                (new, new_repo, tag, []),
-                (fixed, self.repo, "db-artifacts", [new]),
-                (legacy, self.repo, "db-artifacts", [new, fixed]),
+                (new, new_repo, self.week, []),
+                (per_commit, new_repo, old_tag, [new]),
+                (fixed, self.repo, "db-artifacts", [new, per_commit]),
+                (legacy, self.repo, "db-artifacts", [new, per_commit, fixed]),
             ):
                 with self.subTest(prefix=prefix):
                     assets.clear()
@@ -230,10 +238,18 @@ class SourceSwitchTests(unittest.TestCase):
                     stamp = sync.read_stamp(self.root)
                     self.assertEqual((stamp["repository"], stamp["release_tag"]), (repo, release_tag))
                     self.assertEqual((self.db / "data.lua").read_bytes(), b"generated")
-                    del stamp["files"]
+                    if release_tag != self.week:
+                        del stamp["artifact_object_format"]
+                        del stamp["artifact_commit"]
                     if release_tag == "db-artifacts":
                         # Stamps written before the dedicated repository had no tag field.
                         del stamp["release_tag"]
+                    if repo == new_repo:
+                        sync.stamp_path(self.root).write_text(json.dumps(stamp), encoding="utf-8")
+                        requests.clear()
+                        self.assertIn("already synchronized", self.install("release"))
+                        self.assertEqual(requests, [])
+                    del stamp["files"]
                     sync.stamp_path(self.root).write_text(json.dumps(stamp), encoding="utf-8")
                     requests.clear()
                     self.install("repo")
@@ -248,6 +264,118 @@ class SourceSwitchTests(unittest.TestCase):
                 self.install("release")
             self.assertEqual(sync.read_stamp(self.root)["channel"], "repo")
 
+    def make_sha256_repository(self, *, compat=False):
+        self.root = self.root / "sha256"
+        self.root.mkdir()
+        self.git("init", "-q", "--object-format=sha256")
+        self.git("config", "user.name", "DB sync test")
+        self.git("config", "user.email", "test@example.invalid")
+        self.git("config", "core.autocrlf", "false")
+        self.git("config", "core.hooksPath", str(self.root / "unused-hooks"))
+        self.git("config", "commit.gpgsign", "false")
+        if compat:
+            self.git("config", "extensions.compatObjectFormat", "sha1")
+            probe = subprocess.run(["git", "rev-parse", "--git-dir"], cwd=self.root,
+                                   capture_output=True, text=True)
+            if probe.returncode:
+                self.skipTest(f"Installed Git lacks compatibility hash support: {probe.stderr.strip()}")
+        self.db = self.root / "db"
+        self.db.mkdir()
+        (self.db / "data.lua").write_bytes(b"tracked\r\n")
+        self.git("add", "db")
+        with patch.dict(os.environ, self.commit_dates):
+            self.git("commit", "-qm", "db")
+        self.sha = self.git("rev-parse", "HEAD")
+
+    def test_sha256_repository_uses_full_native_id_for_both_channels(self):
+        self.make_sha256_repository()
+        self.assertEqual(len(self.sha), 64)
+        self.assertEqual(list(sync.artifact_identities(self.root, "sha256", self.sha)),
+                         [("sha256", self.sha)])
+        base = f"/{self.week}/db-sha256-{self.sha}"
+        self.expected_bundle = f"db-bundle-sha256-{self.sha}"
+        with patch.object(sync, "download_public_file", wraps=self.download_release) as download:
+            self.install("release")
+            self.assertTrue(download.call_args_list[0].args[0].endswith(base + ".zip"))
+            self.assertTrue(download.call_args_list[1].args[0].endswith(base + ".sha256"))
+        with patch.object(sync, "download_public_file", return_value=False) as missing:
+            with self.assertRaisesRegex(sync.SyncError, "No release artifact"):
+                self.install("release", force=True)
+            self.assertTrue(all("/db-sha256-" in call.args[0] for call in missing.call_args_list))
+        self.install("actions")
+        state = sync.read_stamp(self.root)
+        self.assertEqual((state["artifact_object_format"], state["artifact_commit"]), ("sha256", self.sha))
+        self.install("repo")
+        self.assertEqual(self.git("status", "--porcelain", "--", "db"), "")
+
+    def test_unsupported_rev_parse_and_noninvertible_alias_are_ignored(self):
+        native = "a" * 64
+        alias = "b" * 40
+        for result, reverse in (("--output-object-format=sha1\n" + native, ""), (native, ""),
+                                (alias, "c" * 64)):
+            def fake(args, *positional, **kwargs):
+                if args[1] == "config":
+                    value = "sha1"
+                elif "--output-object-format=sha1" in args:
+                    value = result
+                else:
+                    value = reverse
+                return subprocess.CompletedProcess(args, 0, value + "\n", "")
+            with self.subTest(result=result), patch.object(sync, "run", fake):
+                self.assertEqual(list(sync.artifact_identities(self.root, "sha256", native)),
+                                 [("sha256", native)])
+
+    def exercise_alias(self, alias):
+        def old_only(url, destination):
+            if not url.endswith((f"-{alias}.zip", f"-{alias}.sha256")):
+                return False
+            return self.download_release(url, destination)
+        with patch.object(sync, "download_public_file", side_effect=old_only) as download:
+            self.install("release")
+            requests = [call.args[0] for call in download.call_args_list]
+            self.assertTrue(requests[0].endswith(f"/{self.week}/db-sha256-{self.sha}.zip"))
+            self.assertIn(f"/db-{self.sha}/db-sha256-{self.sha}.zip", requests[1])
+            self.assertTrue(requests[-1].endswith(f"/{self.week}/db-sha1-{alias}.sha256"))
+            state = sync.read_stamp(self.root)
+            self.assertEqual((state["git_object_format"], state["commit"]), ("sha256", self.sha))
+            self.assertEqual((state["artifact_object_format"], state["artifact_commit"]), ("sha1", alias))
+            del state["files"]
+            sync.stamp_path(self.root).write_text(json.dumps(state), encoding="utf-8")
+            download.reset_mock()
+            self.install("repo")
+            self.assertEqual([call.args[0] for call in download.call_args_list], [requests[-1]])
+
+        self.expected_bundle = f"db-bundle-sha1-{alias}"
+        def locate(root, repo, name, oid):
+            return 100 if name == self.expected_bundle and oid == alias else None
+        with patch.object(sync, "find_bundle_run", locate), patch.object(sync, "find_run", return_value=None):
+            self.install("actions")
+            state = sync.read_stamp(self.root)
+            self.assertEqual((state["commit"], state["artifact_commit"], state["run_id"]),
+                             (self.sha, alias, 100))
+
+        with patch.object(sync, "trusted_bundle_run", return_value=True), patch.object(
+            sync, "run_has_bundle", side_effect=lambda root, repo, run, name: name == self.expected_bundle
+        ) as explicit:
+            sync.synchronize(self.root, [self.repo], False, "actions", requested_run=101)
+            self.assertEqual([call.args[-1] for call in explicit.call_args_list],
+                             [f"db-bundle-sha256-{self.sha}", f"db-bundle-sha1-{alias}"])
+            self.assertEqual(sync.read_stamp(self.root)["run_id"], 101)
+
+    def test_release_and_actions_lookup_with_verified_alias(self):
+        self.make_sha256_repository()
+        alias = "a" * 40
+        with patch.object(sync, "artifact_identities", return_value=[("sha256", self.sha), ("sha1", alias)]):
+            self.exercise_alias(alias)
+
+    def test_real_git_compatibility_mapping(self):
+        self.make_sha256_repository(compat=True)
+        alias = self.git("rev-parse", "--output-object-format=sha1", "--verify", "HEAD^{commit}")
+        self.assertRegex(alias, r"^[0-9a-f]{40}$")
+        self.assertEqual(list(sync.artifact_identities(self.root, "sha256", self.sha)),
+                         [("sha256", self.sha), ("sha1", alias)])
+        self.exercise_alias(alias)
+
     def test_fork_uses_explicit_release_repository_and_its_own_actions(self):
         fork = "example/AllTheThings"
         release_repo = "example/DB"
@@ -258,7 +386,7 @@ class SourceSwitchTests(unittest.TestCase):
                 args = sync.parse_args()
         with patch.object(sync, "download_public_file", wraps=self.download_release) as download:
             sync.synchronize(self.root, [args.repo], False, "release", release_repository=args.release_repo)
-            base = f"https://github.com/{release_repo}/releases/download/db-{self.sha}/db-sha1-{self.sha}"
+            base = f"https://github.com/{release_repo}/releases/download/{self.week}/db-sha1-{self.sha}"
             self.assertEqual([call.args[0] for call in download.call_args_list], [base + ".zip", base + ".sha256"])
             self.assertEqual(sync.read_stamp(self.root)["repository"], release_repo)
             download.reset_mock()
@@ -272,6 +400,8 @@ class SourceSwitchTests(unittest.TestCase):
         del stamp["files"]
         del stamp["release_tag"]
         stamp["repository"] = self.repo
+        del stamp["artifact_commit"]
+        del stamp["artifact_object_format"]
         stamp["commit"] = "1" * 40  # No such local commit object.
         sync.stamp_path(self.root).write_text(json.dumps(stamp), encoding="utf-8")
         with patch.object(sync, "download_public_file", wraps=self.download_release) as download:
