@@ -16,6 +16,9 @@ instanceroot(78789, {	-- Hyjal Summit
 		n(QUESTS, {
 
 		}),
+		n(249790, {	-- Bandalar
+			i(278509),	-- Vest of the Lightless Sky
+		}),
 		--[[
 		e(, {	--
 			creatureID = ,	--

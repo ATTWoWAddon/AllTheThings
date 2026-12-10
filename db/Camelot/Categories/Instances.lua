@@ -738,13 +738,15 @@ faction(2819,{icon=1394958})})}}),
 inst(78789,{awp=16001,icon=409547,isRaid=1,lvl=60,g={
 h(-12,{
 ach(62034,{
-crit(116081,{achID=62034,id=1,providers={{"n",249790}}}),
 crit(116079,{achID=62034,id=2,providers={{"n",250076}}}),
 crit(116076,{achID=62034,id=5,providers={{"n",250070}}}),
 crit(116073,{achID=62034,id=7,providers={{"n",250077}}}),
 crit(116078,{achID=62034,id=8,providers={{"n",249787}}}),
 crit(116080,{achID=62034,id=10,providers={{"n",250074}}}),
-crit(116070,{achID=62034,id=13,providers={{"n",250079}}})})})}}),
+crit(116070,{achID=62034,id=13,providers={{"n",250079}}})})}),
+n(249790,{
+s(310571,278509,{f=5,loc=42}),
+crit(116081,{achID=62034,id=1})})}}),
 inst(760,{attunement={{"i",16309}},coords={
 [1445]={{52.3,76.2}}},icon=329121,isRaid=1,lore="Onyxia is the daughter of the mighty dragon Deathwing, and sister of the scheming Nefarian, Lord of Blackrock Spire.\n\nIt is said that Onyxia delights in corrupting the mortal races by meddling in their political affairs. To this end it is believed that she takes on various humanoid forms and uses her charm and power to influence delicate matters between the different races. Some believe that Onyxia has even assumed an alias once used by her father - the title of the royal House Prestor. When not meddling in mortal concerns, Onyxia resides in a fiery cave below the Dragonmurk, a dismal swamp located within Dustwallow Marsh. There she is guarded by her kin, the remaining members of the insidious black dragonflight.",lvl=60,mapID=248,sourceQuests={6502,6602},zoneTextAreaID=2159,g={
 h(-45,{
