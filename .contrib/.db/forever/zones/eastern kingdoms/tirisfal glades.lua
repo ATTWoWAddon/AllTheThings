@@ -995,7 +995,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			q(97183, {	-- Blessed Arcanite Barding
-				-- TODO: Wowhead doesn't list the quest giver yet.
+				sourceQuest = 97182,	-- An Offering of Vengeance
+				qg = 14566,	-- Ancient Equine Spirit
 				qi = 18792,	-- Blessed Arcanite Barding (PQI!)
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				maps = { MAP.DIRE_MAUL },
