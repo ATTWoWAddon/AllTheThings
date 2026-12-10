@@ -15,11 +15,34 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 84956 },	-- A Shadowy Invitation
 					qg = 233603,	-- Locus-Walker
 					coord = { 42.1, 26.9, DORNOGAL },
+					groups = {
+						objective(2, {	-- 0/1 Take the Portal to Tazavesh
+							provider = { "n", 231212 },	-- Portal to K'aresh
+						}),
+					},
 				}),
 				q(85003, {	-- Restoring Operational Efficiency
 					sourceQuests = { 84957 },	-- Return to the Veiled Market TODO: 85111 if skip will be to this place?
 					qg = 230604,	-- Om'en
 					coord = { 59.5, 83.2, KARESH_TAZAVESH },
+					groups = {
+						objective(1, {	-- 0/1 Xy'bin assisted
+							provider = { "n", 231564 },	-- Xy'bin <Menagerie Steward>
+							coord = { 56.6, 72.8, KARESH_TAZAVESH },
+						}),
+						objective(2, {	-- 0/1 Ba'ver assisted
+							provider = { "n", 230955 },	-- Ba'ver
+							coord = { 53.2, 64.4, KARESH_TAZAVESH },
+						}),
+						objective(3, {	-- 0/1 Ta'ka assisted
+							provider = { "n", 230954 },	-- Ta'ka <Specimen Operations Overseer>
+							coord = { 56.8, 73.0, KARESH_TAZAVESH },
+						}),
+						objective(4, {	-- 0/1 Stay awhile and listen to Locus-Walker at the portal
+							provider = { "n", 233706 },	-- Locus-Walker
+							coord = { 59.6, 83.6, KARESH_TAZAVESH },
+						}),
+					},
 				}),
 				------ Stay awhile and listen ------
 				-- hqt(???, {	-- Stay awhile and listen: Locus-Walker
@@ -33,12 +56,53 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 84957 },	-- Return to the Veiled Market TODO: 85111 if skip will be to this place?
 					qg = 230954,	-- Ta'ka
 					coord = { 56.9, 73.0, KARESH_TAZAVESH },
+					groups = {
+						objective(2, {	-- 0/8 Escaped creatures recovered
+							providers = {
+								{ "n", 230956 },	-- Escaped Talbuk
+								{ "n", 230957 },	-- Escaped Fox
+								{ "n", 230958 },	-- Escaped Creature
+								{ "n", 242295 },	-- Escaped Creature
+							},
+							coords = {
+								{ 59.8, 61.6, KARESH_TAZAVESH },
+								{ 64.2, 62.6, KARESH_TAZAVESH },
+							},
+						}),
+						objective(3, {	-- 0/1 Escaped Creature slain
+							providers = {
+								{ "n", 230956 },	-- Escaped Talbuk
+								{ "n", 230957 },	-- Escaped Fox
+								{ "n", 230958 },	-- Escaped Creature
+								{ "n", 242295 },	-- Escaped Creature
+							},
+							coords = {
+								{ 59.8, 61.6, KARESH_TAZAVESH },
+								{ 64.2, 62.6, KARESH_TAZAVESH },
+							},
+						}),
+					},
 				}),
 				q(85039, {	-- Compromised Containment
 					sourceQuests = { 84957 },	-- Return to the Veiled Market TODO: 85111 if skip will be to this place?
 					qg = 231564,	-- Xy'bin
 					coord = { 56.6, 72.9, KARESH_TAZAVESH },
 					groups = {
+						objective(2, {	-- 0/1 Unstable Artifact sealed
+							provider = { "n", 234424 },	-- Unstable Artifact
+						}),
+						objective(3, {	-- 0/10 Unstable Manifestation slain
+							provider = { "n", 231558 },	-- Unstable Manifestation
+							coord = { 57.2, 51.2, KARESH_TAZAVESH },
+						}),
+						objective(4, {	-- 0/34 Unstable Mote slain
+							provider = { "n", 231553 },	-- Unstable Mote
+							coord = { 60.2, 57.0, KARESH_TAZAVESH },
+						}),
+						objective(5, {	-- 0/13 Enchanted Ledger slain
+							provider = { "n", 234300 },	-- Enchanted Ledger
+							coord = { 57.4, 57.2, KARESH_TAZAVESH },
+						}),
 						i(237891),	-- Menagerie's Lost Relic
 						i(237894),	-- Pendant of Arcane Havoc
 					},
@@ -48,8 +112,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 230955,	-- Ba'ver
 					coord = { 53.1, 64.5, KARESH_TAZAVESH },
 					groups = {
-						o(469475, {	-- Stolen Barrier Projector
-							i(235366),	-- Stolen Barrier Projector (QI!)
+						objective(1, {	-- 0/8 Stolen Barrier Projector
+							providers = {
+								{ "i", 235366 },	-- Stolen Barrier Projector
+								{ "o", 469475 },	-- Stolen Barrier Projector
+							},
 						}),
 						--
 						i(237887),	-- Tazavesh Guardian's Epaulets
@@ -63,6 +130,17 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 233706,	-- Locus-Walker
 					coord = { 59.7, 83.3, KARESH_TAZAVESH },
 					groups = {
+						objective(1, {	-- 0/1 Stay awhile and listen to Alleria at the Lap of Luxury
+							provider = { "n", 230609 },	-- Alleria Windrunner
+							coord = { 54.8, 66.8, KARESH_TAZAVESH },
+						}),
+						objective(2, {	-- 0/1 Investigate the Void Presence
+							provider = { "n", 234484 },	-- Void Presence
+						}),
+						objective(4, {	-- 0/1 Speak to Locus-Walker
+							provider = { "n", 231393 },	-- Locus-Walker
+							coord = { 47.4, 66.0, KARESH_TAZAVESH },
+						}),
 						o(502448, {	-- Void Presence
 							coord = { 54.8, 66.3, KARESH_TAZAVESH },
 						}),
@@ -84,7 +162,13 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 234601,	-- Om'en
 					coord = { 54.1, 63.7, KARESH_TAZAVESH },
 					groups = {
-						i(233199),	-- Saturated Entropic Core (QI!)
+						objective(1, {	-- 0/5 Saturated Entropic Core
+							providers = {
+								{ "i", 233199 },	-- Saturated Entropic Core
+								{ "o", 246494 },	-- Barrier Projector
+							},
+							coord = { 46.1, 51.2, KARESH_TAZAVESH },
+						}),
 						--
 						i(238055),	-- Entropic-Shadow Dagger
 						i(238059),	-- Entropic-Shadow Gavel
@@ -104,7 +188,8 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 234596,	-- Locus-Walker
 					coord = { 54.2, 63.1, KARESH_TAZAVESH },
 					groups = {
-						o(502525, {	-- Barrier Projector
+						objective(1, {	-- 0/8 Barrier Projector placed
+							provider = { "o", 502525 },	-- Barrier Projector
 							coords = {
 								{ 41.4, 49.0, KARESH_TAZAVESH },
 								{ 46.0, 51.4, KARESH_TAZAVESH },
@@ -123,6 +208,10 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 234602,	-- Alleria Windrunner
 					coord = { 53.8, 63.3, KARESH_TAZAVESH },
 					groups = {
+						objective(1, {	-- 0/8 Tazavesh Civilians rescued
+							provider = { "n", 230965 },	-- Tazavesh Civilian
+							coord = { 46.8, 36.0, KARESH_TAZAVESH },
+						}),
 						i(238193),	-- Blade of Unyielding Will
 						i(238194),	-- Blaster of Unyielding Will
 						i(238186),	-- Cudgel of Unyielding Will
@@ -147,6 +236,12 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 234483,	-- Alleria Windrunner (mobileNPC)
 					maps = { KARESH_TAZAVESH },
 					-- She is following you around. Coordinates depend on where you turned in previous cluster of quests
+					groups = {
+						objective(1, {	-- 0/5 Guardians activated
+							provider = { "n", 234477 },	-- Market Guardian
+							coord = { 51.4, 49.8, KARESH_TAZAVESH },
+						}),
+					},
 				}),
 				q(86835, {	-- Regroup!
 					sourceQuests = { 84965 },	-- Core Contributions
@@ -158,6 +253,12 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 86835 },	-- Regroup!
 					qg = 234620,	-- Locus-Walker
 					coord = { 40.5, 67.8, KARESH_TAZAVESH },
+					groups = {
+						objective(1, {	-- 0/1 Shadowlord Al'zar slain
+							provider = { "n", 230966 },	-- Shadowlord Al'zar
+							coord = { 36.4, 74.4, KARESH_TAZAVESH },
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.AchCriteria, 41970.02, {	-- Chapter 2: Void Alliance
@@ -165,6 +266,16 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 84967 },	-- The Shadowguard Shattered
 					qg = 231128,	-- Locus-Walker
 					coord = { 37.7, 74.8, KARESH_TAZAVESH },
+					groups = {
+						objective(2, {	-- 0/1 Stay awhile and listen to Xal'atath in the inn
+							provider = { "n", 235448 },	-- Xal'atath <The Harbinger>
+							coord = { 37.6, 74.6, KARESH_TAZAVESH },
+						}),
+						objective(5, {	-- 0/1 Stay awhile and listen to Alleria at the docks
+							provider = { "n", 240293 },	-- Alleria Windrunner
+							coord = { 34.2, 10.8, KARESH_TAZAVESH },
+						}),
+					},
 				}),
 				------ Stay awhile and listen ------
 				hqt(90600, {	-- Stay awhile and listen: Xal'atath
@@ -192,6 +303,18 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 230806,	-- Locus-Walker
 					coord = { 48.2, 36.7, KARESH },
 					groups = {
+						objective(1, {	-- 0/1 Scout Lo'shah found
+							provider = { "n", 233702 },	-- Lo'shah
+							coord = { 48.2, 39.2, KARESH },
+						}),
+						objective(2, {	-- 0/1 Scout Yanhal found
+							provider = { "n", 233703 },	-- Yanhal
+							coord = { 49.4, 36.6, KARESH },
+						}),
+						objective(3, {	-- 0/1 Scout Raz'ida found
+							provider = { "n", 233700 },	-- Raz'ida
+							coord = { 50.6, 35.0, KARESH },
+						}),
 						i(237861),	-- Cowl of the Lost Trust
 						i(237873),	-- Coif of the Lost Trust
 						i(237878),	-- Helm of the Lost Trust
@@ -216,6 +339,16 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 86495 },	-- The Reshii Ribbon
 					qg = 233946,	-- Xal'atath
 					coord = { 48.2, 36.7, KARESH },
+					groups = {
+						objective(1, {	-- 0/1 Talk to Xal'atath
+							provider = { "n", 233946 },	-- Xal'atath <The Harbinger>
+							coord = { 48.2, 36.6, KARESH },
+						}),
+						objective(3, {	-- 0/1 Conduit Monitor Station slain
+							provider = { "n", 235736 },	-- Conduit Monitor Station
+							coord = { 45.2, 20.0, KARESH },
+						}),
+					},
 				}),
 				q(84857, {	-- Eco-Dome: Primus
 					sourceQuests = { 84856 },	-- Where the Void Gathers
@@ -227,9 +360,36 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 230814,	-- Ve'nari
 					coord = { 47.1, 54.6, KARESH },
 					groups = {
-						o(500813, {	-- Rod of Analysis
+						objective(1, {	-- 0/1 Speak to Engineer Om'loof
+							provider = { "n", 230820 },	-- Engineer Om'loof
+							coord = { 46.2, 57.0, KARESH },
+						}),
+						objective(2, {	-- 0/1 Stay awhile and listen to Xal'atath
+							provider = { "n", 230825 },	-- Xal'atath <The Harbinger>
+							coord = { 47.0, 54.6, KARESH },
+						}),
+						objective(3, {	-- 0/1 Rod of Parameters used
+							provider = { "o", 495181 },	-- Rod of Parameters
+							coord = { 46.2, 57.2, KARESH },
+						}),
+						objective(4, {	-- 0/1 Rod of Analysis used
+							provider = { "o", 495171 },	-- Rod of Analysis
+							coord = { 46.3, 57.2, KARESH },
+						}),
+						objective(5, {	-- 0/1 Rod of Analysis
+							providers = {
+								{ "i", 233068 },	-- Rod of Analysis
+								{ "o", 500813 },	-- Rod of Analysis
+							},
 							coord = { 47.2, 58.6, KARESH },
-							groups = { i(233068) },	-- Rod of Analysis (QI!)
+						}),
+						objective(6, {	-- 0/1 Rod of Analysis replaced
+							provider = { "o", 500815 },	-- Rod of Analysis
+							coord = { 46.3, 57.2, KARESH },
+						}),
+						objective(7, {	-- 0/1 Rod of Restart used
+							provider = { "o", 495182 },	-- Rod of Restart
+							coord = { 46.3, 57.0, KARESH },
 						}),
 					},
 				}),
@@ -247,8 +407,28 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 230814,	-- Ve'nari
 					coord = { 47.1, 54.6, KARESH },
 					groups = {
-						i(233187),	-- Botanical Report (QI!)
-						i(233189),	-- Shield Technician Report (QI!)
+						objective(1, {	-- 0/1 Botanist Om'nittar found
+							provider = { "n", 230757 },	-- Om'nittar <Lead Botanist>
+							coord = { 48.4, 53.4, KARESH },
+						}),
+						objective(2, {	-- 0/6 Void Creepers dealt with
+							provider = { "n", 235344 },	-- Void Creeper
+							coord = { 48.4, 53.4, KARESH },
+						}),
+						objective(3, {	-- 0/1 Botanical Report
+							provider = { "i", 233187 },	-- Botanical Report
+						}),
+						objective(4, {	-- 0/1 Technician Om'door found
+							provider = { "n", 230760 },	-- Om'door <Lead Shield Technician>
+							coord = { 46.0, 58.6, KARESH },
+						}),
+						objective(5, {	-- 0/8 Void Spores collected
+							provider = { "n", 235343 },	-- Void Spore
+							coord = { 46.0, 58.4, KARESH },
+						}),
+						objective(6, {	-- 0/1 Shield Technician Report
+							provider = { "i", 233189 },	-- Shield Technician Report
+						}),
 					},
 				}),
 				q(84860, {	-- Eco-Stabilizing
@@ -256,10 +436,19 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 230814,	-- Ve'nari
 					coord = { 47.1, 54.6, KARESH },
 					groups = {
-						i(232517),	-- Biome Eco-Stabilizer (QI!)
-						o(502907, {	-- Rod of Activation
+						objective(3, {	-- 0/1 Rod of Activation
+							providers = {
+								{ "i", 233326 },	-- Rod of Activation
+								{ "o", 502907 },	-- Rod of Activation
+							},
 							coord = { 48.8, 59.0, KARESH },
-							groups = { i(233326) },	-- Rod of Activation (QI!)
+						}),
+						objective(4, {	-- 0/1 D-28 Rod of Activation - Interact
+							provider = { "o", 502901 },	-- Rod of Activation
+							coord = { 48.8, 59.0, KARESH },
+						}),
+						objective(6, {	-- 0/1 Biome Eco-Stabilizer
+							provider = { "i", 232517 },	-- Biome Eco-Stabilizer
 						}),
 						--
 						i(237876),	-- Eco-Stabilizer's Cinch
@@ -276,6 +465,15 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 230814,	-- Ve'nari
 					coord = { 47.1, 54.6, KARESH },
 					groups = {
+						objective(1, {	-- 0/7 Shadowguard forces slain
+							providers = {
+								{ "n", 230769 },	-- Shadowguard Scout
+								{ "n", 238073 },	-- Shadowguard Assassin
+								{ "n", 238105 },	-- Shadowguard Assassin
+								{ "n", 230772 },	-- Shadowguard Saboteur
+								{ "n", 238104 },	-- Shadowguard Assassin
+							},
+						}),
 						i(237867),	-- Oathsworn Defender's Breeches
 						i(237874),	-- Oathsworn Defender's Greaves
 						i(237862),	-- Oathsworn Defender's Leggings
@@ -289,6 +487,12 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 					qg = 230825,	-- Xal'atath
 					coord = { 47.1, 54.6, KARESH },
+					groups = {
+						objective(1, {	-- 0/4 Defense Matrices placed
+							provider = { "n", 238102 },	-- Defense Matrix Crystal
+							coord = { 50.2, 58.6, KARESH },
+						}),
+					},
 				}),
 				q(84863, {	-- Counter Measures
 					sourceQuests = {
@@ -300,6 +504,19 @@ maproot(KHAZ_ALGAR, KARESH, {
 						232642,	-- Void Elf Riftwalker
 					},
 					coord = { 47.1, 54.6, KARESH },
+					groups = {
+						objective(1, {	-- 0/12 Shadowguard forces eliminated
+							providers = {
+								{ "n", 230474 },	-- Shadowguard Riftcaller
+								{ "n", 230776 },	-- Shadowguard Speardancer
+								{ "n", 230777 },	-- Shadowguard Voidblade
+							},
+							coords = {
+								{ 54.0, 48.2, KARESH },
+								{ 52.2, 47.8, KARESH },
+							},
+						}),
+					},
 				}),
 				q(84865, {	-- Divide and Conquer
 					sourceQuests = {
@@ -308,7 +525,24 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 					qg = 230825,	-- Xal'atath
 					coord = { 47.1, 54.6, KARESH },
-					groups = { i(233222) },	-- Nullbomb (PQI!)
+					groups = {
+						objective(1, {	-- 0/3 Shadowguard Cannons destroyed
+							providers = {
+								{ "n", 232866 },	-- Shadowguard Balista
+								{ "n", 232874 },	-- Shadowguard Balista
+								{ "n", 232876 },	-- Shadowguard Balista
+							},
+							coords = {
+								{ 52.4, 49.8, KARESH },
+								{ 54.4, 50.4, KARESH },
+								{ 52.2, 48.0, KARESH },
+							},
+						}),
+						objective(2, {	-- 0/1 1 of 3
+							provider = { "i", 233222 },	-- Nullbomb
+						}),
+						i(233222),	-- Nullbomb (PQI!)
+					},
 				}),
 				q(84864, {	-- Her Dark Side
 					sourceQuests = {
@@ -317,6 +551,15 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 					qg = 230825,	-- Xal'atath
 					coord = { 47.1, 54.6, KARESH },
+					groups = {
+						objective(1, {	-- 0/1 Ethereal Siphon Barrier removed
+							provider = { "n", 232862 },	-- Ethereal Siphon
+						}),
+						objective(3, {	-- 0/1 Ethereal Siphon Console overloaded
+							provider = { "o", 476972 },	-- Ethereal Siphon Console
+							coord = { 54.1, 48.2, KARESH },
+						}),
+					},
 				}),
 				q(84866, {	-- To Purchase Safety
 					sourceQuests = {
@@ -328,6 +571,10 @@ maproot(KHAZ_ALGAR, KARESH, {
 					maps = { KARESH },
 					-- She is following you around. Coordinates depend on where you turned in previous cluster of quests
 					groups = {
+						objective(1, {	-- 0/1 Shadow-Captain Lakheesh slain
+							provider = { "n", 230781 },	-- Shadow-Captain Lakheesh
+							coord = { 54.4, 46.6, KARESH },
+						}),
 						i(238386),	-- Void-Touched Fragment
 					},
 				}),
@@ -335,11 +582,27 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 84866 },	-- To Purchase Safety
 					qg = 237705,	-- Xal'atath
 					coord = { 54.3, 45.5, KARESH },
+					groups = {
+						objective(1, {	-- 0/1 Find Alleria in Eco-Dome: Primus
+							provider = { "n", 234179 },	-- Alleria Windrunner
+							coord = { 47.0, 54.4, KARESH },
+						}),
+					},
 				}),
 				q(90517, {	-- My Part of the Deal
 					sourceQuests = { 86946 },	-- Unwrapped and Unraveled
 					qg = 242538,	-- Ve'nari
 					coord = { 47.1, 54.5, KARESH },
+					groups = {
+						objective(1, {	-- 0/1 Ve'nari's Reshii Ribbon acquired
+							provider = { "o", 529644 },	-- Ve'nari's Reshii Ribbon
+							coord = { 47.1, 54.5, KARESH },
+						}),
+						objective(2, {	-- 0/1 Stay awhile and listen to Locus-Walker
+							provider = { "n", 230811 },	-- Locus-Walker
+							coord = { 47.0, 54.4, KARESH },
+						}),
+					},
 				}),
 				------ Stay awhile and listen ------
 				hqt(90572, {	-- Stay awhile and listen: Locus-Walker
@@ -362,13 +625,23 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 230288,	-- Locus-Walker
 					coord = { 70.9, 58.1, KARESH },
 					groups = {
-						o(466983, {	-- Curved Dagger
-							coord = { 70.0, 53.1, KARESH },
-							groups = { i(229060) },	-- Curved Dagger (QI!)
-						}),
-						o(466978, {	-- Om'bera's Clipboard
+						objective(1, {	-- 0/1 Supply Crates Manifest
+							providers = {
+								{ "i", 229058 },	-- Supply Crates Manifest
+								{ "o", 466978 },	-- Om'bera's Clipboard
+							},
 							coord = { 70.9, 54.4, KARESH },
-							groups = { i(229058) },	-- Supply Crates Manifest (QI!)
+						}),
+						objective(2, {	-- 0/1 Om'bera found
+							provider = { "n", 230563 },	-- Om'bera
+							coord = { 70.0, 53.0, KARESH },
+						}),
+						objective(3, {	-- 0/1 Curved Dagger
+							providers = {
+								{ "i", 229060 },	-- Curved Dagger
+								{ "o", 466983 },	-- Curved Dagger
+							},
+							coord = { 70.0, 53.1, KARESH },
 						}),
 					},
 				}),
@@ -385,8 +658,27 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 230294,	-- Om'resh
 					coord = { 71.0, 58.0, KARESH },
 					groups = {
-						o(499949, {	-- Stolen Research Crate
-							i(232876),	-- Stolen Research Crate (QI!)
+						objective(1, {	-- 0/5 Stolen Research Crate
+							providers = {
+								{ "i", 232876 },	-- Stolen Research Crate
+								{ "o", 499949 },	-- Stolen Research Crate
+							},
+						}),
+						objective(2, {	-- 0/1 Stolen Crates returned
+							provider = { "o", 500161 },	-- Stolen Research Crates
+							coord = { 68.5, 54.0, KARESH },
+						}),
+						objective(3, {	-- 0/1 Talk to Locus-Walker
+							provider = { "n", 236836 },	-- Locus-Walker
+							coord = { 68.4, 53.8, KARESH },
+						}),
+						objective(4, {	-- 0/1 Om'resh slain
+							provider = { "n", 236835 },	-- Om'resh
+							coord = { 68.4, 53.8, KARESH },
+						}),
+						objective(5, {	-- 0/1 Talk to Xal'atath
+							provider = { "n", 230602 },	-- Xal'atath <The Harbinger>
+							coord = { 68.4, 52.0, KARESH },
 						}),
 						--
 						i(237879),	-- Encroaching Void Breastplate
@@ -399,6 +691,12 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 85730 },	-- Salvaging What's Left
 					qg = 230602,	-- Xal'atath
 					coord = { 68.4, 51.9, KARESH },
+					groups = {
+						objective(1, {	-- 0/1 Talk to Xal'atath
+							provider = { "n", 230602 },	-- Xal'atath <The Harbinger>
+							coord = { 68.4, 52.0, KARESH },
+						}),
+					},
 				}),
 				------ Stay awhile and listen ------
 				hqt(85774, {	-- Stay awhile and listen: Xal'atath
@@ -414,18 +712,43 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 86327 },	-- The Tempest Fields
 					qg = 233878,	-- Xal'atath
 					coord = { 64.1, 47.0, KARESH },
+					qi = 233018,	-- Essence Collector (PQI!)
 					groups = {
-						i(233018),	-- Essence Collector (PQI!)
-						--
-						o(466810, {	-- Void Cleft
-							i(229994),	-- Void Cleft Essence (QI!)
+						objective(1, {	-- 0/6 Void Cleft Essence
+							providers = {
+								{ "i", 229994 },	-- Void Cleft Essence
+								{ "o", 466810 },	-- Void Cleft
+							},
 						}),
+						--
 					},
 				}),
 				q(84869, {	-- Hunting on Glass
 					sourceQuests = { 86327 },	-- The Tempest Fields
 					qg = 233878,	-- Xal'atath
 					coord = { 64.1, 47.0, KARESH },
+					groups = {
+						objective(1, {	-- 0/4 Void Terror slain
+							providers = {
+								{ "n", 230427 },	-- Void Terror
+								{ "n", 231552 },	-- Void Terror
+							},
+							coords = {
+								{ 64.4, 44.2, KARESH },
+								{ 63.6, 43.0, KARESH },
+							},
+						}),
+						objective(2, {	-- 0/8 Unreal Observer slain
+							providers = {
+								{ "n", 230426 },	-- Unreal Observer
+								{ "n", 231551 },	-- Unreal Observer
+							},
+							coords = {
+								{ 64.8, 44.8, KARESH },
+								{ 63.6, 43.8, KARESH },
+							},
+						}),
+					},
 				}),
 				q(84838, {	-- Enemies of Enemies
 					sourceQuests = {
@@ -434,13 +757,37 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 					qg = 233878,	-- Xal'atath
 					coord = { 64.1, 47.0, KARESH },
-					groups = { i(230772) },	-- Coalesced Void Energy (PQI!)
+					qi = 230772,	-- Coalesced Void Energy (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Coalesced void energy placed
+							provider = { "o", 467175 },	-- Coalesced Void Energy
+							coord = { 61.1, 39.0, KARESH },
+						}),
+						objective(2, {	-- 0/1 Zagithav slain
+							provider = { "n", 230644 },	-- Zagithav <the Essence Gorger>
+							coord = { 61.0, 38.8, KARESH },
+						}),
+						objective(3, {	-- 0/1 Lash'ir slain
+							provider = { "n", 238187 },	-- Lash'ir
+						}),
+						objective(4, {	-- 0/1 Talk to Soul-Scribe
+							provider = { "n", 230645 },	-- Soul-Scribe
+							coord = { 61.2, 39.2, KARESH },
+						}),
+					},
 				}),
 				q(84848, {	-- Before the Void
 					sourceQuests = { 84838 },	-- Enemies of Enemies
 					qg = 230634,	-- Xal'atath
 					coord = { 61.3, 39.3, KARESH },
 					groups = {
+						objective(1, {	-- 0/1 Dagger returned
+							provider = { "i", 232599 },	-- Tabiqa Dagger
+						}),
+						objective(2, {	-- 0/1 Talk to Xal'atath
+							provider = { "n", 230634 },	-- Xal'atath <The Harbinger>
+							coord = { 61.2, 39.2, KARESH },
+						}),
 						i(232599),	-- Tabiqa Dagger (PQI!)
 						--
 						i(237881),	-- Wastelander's Worn Gauntlets
@@ -454,6 +801,14 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 230658,	-- Xal'atath
 					coord = { 63.1, 39.0, KARESH },
 					groups = {
+						objective(1, {	-- 0/1 Speak to Narathe
+							provider = { "n", 234190 },	-- Narathe
+							coord = { 61.0, 40.0, KARESH },
+						}),
+						objective(2, {	-- 0/1 Talk to Xal'atath
+							provider = { "n", 230658 },	-- Xal'atath <The Harbinger>
+							coord = { 63.0, 39.0, KARESH },
+						}),
 						i(237880),	-- Silent Huntsman's Sabatons
 						i(237859),	-- Silent Huntsman's Sandals
 						i(237871),	-- Silent Huntsman's Striders
@@ -475,7 +830,17 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 84848 },	-- Before the Void
 					qg = 234190,	-- Narathe
 					coord = { 61.0, 39.9, KARESH },
-					groups = { i(235051) },	-- Harvested Energy (QI!)
+					groups = {
+						objective(2, {	-- 0/4 Harvested Energy
+							provider = { "i", 235051 },	-- Harvested Energy
+							coord = { 60.8, 45.6, KARESH },
+							cr = 236191,	-- Crackling Wyrm
+						}),
+						objective(3, {	-- 0/4 Crates charged
+							provider = { "o", 502891 },	-- Empty Crate
+							coord = { 60.7, 43.1, KARESH },
+						}),
+					},
 				}),
 				q(84876, {	-- The Oasis
 					sourceQuests = {
@@ -484,12 +849,31 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 					qg = 230658,	-- Xal'atath
 					coord = { 63.1, 39.0, KARESH },
+					groups = {
+						objective(1, {	-- 0/1 Om'rajula slain
+							provider = { "n", 232716 },	-- Om'rajula <Cartel Om Custodian>
+							coord = { 73.6, 38.2, KARESH },
+						}),
+					},
 				}),
 				q(84879, {	-- Restoring Hope
 					sourceQuests = { 84876 },	-- The Oasis
 					qg = 230738,	-- Xal'atath
 					coord = { 75.9, 34.2, KARESH },
 					groups = {
+						objective(1, {	-- 0/100% Dome cleansed
+							providers = {
+								{ "o", 467357 },	-- Invasive Wurm Egg
+								{ "n", 230754 },	-- Invasive Wurm
+								{ "n", 232423 },	-- Void Rift
+								{ "n", 232806 },	-- Rift Mite
+							},
+							coords = {
+								{ 76.4, 34.6, KARESH },
+								{ 75.2, 30.4, KARESH },
+								{ 75.8, 29.0, KARESH },
+							},
+						}),
 						i(237885),	-- Armplates of the Riftsealer
 						i(237869),	-- Bindings of the Riftsealer
 						i(237877),	-- Bracers of the Riftsealer
@@ -501,12 +885,18 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 230739,	-- Soul-Scribe
 					coord = { 75.8, 34.3, KARESH },
 					groups = {
-						o(475872, {	-- Rippling Wellspring
-							coord = { 76.8, 30.1, KARESH },
-							groups = { i(230938) },	-- Heartspring Water (QI!)
+						objective(1, {	-- 0/6 Zaranit Bud
+							providers = {
+								{ "i", 229363 },	-- Zaranit Bud
+								{ "o", 467435 },	-- Zaranit Bud
+							},
 						}),
-						o(467435, {	-- Zaranit Bud
-							i(229363),	-- Zaranit Bud (QI!)
+						objective(2, {	-- 0/1 Heartspring Water
+							providers = {
+								{ "i", 230938 },	-- Heartspring Water
+								{ "o", 475872 },	-- Rippling Wellspring
+							},
+							coord = { 76.8, 30.1, KARESH },
 						}),
 					},
 				}),
@@ -518,6 +908,18 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 230739,	-- Soul-Scribe
 					coord = { 75.8, 34.3, KARESH },
 					groups = {
+						objective(1, {	-- 0/1 Meet Soul-Scribe by the water
+							provider = { "o", 477615 },	-- Petals and Pollen
+							coord = { 74.4, 30.4, KARESH },
+						}),
+						objective(2, {	-- 0/1 Petals and Pollen placed
+							provider = { "o", 467439 },	-- Vial
+							coord = { 74.4, 30.5, KARESH },
+						}),
+						objective(3, {	-- 0/1 Vial of water placed
+							provider = { "o", 477617 },	-- Tabiqa Dagger
+							coord = { 74.4, 30.5, KARESH },
+						}),
 						i(238039),	-- Chronomantic Fiber
 						i(238041),	-- Dexterous Fiber
 						i(238037),	-- Energizing Fiber
@@ -552,27 +954,71 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 84897 },	-- The Calm Before We Storm
 						qg = 230817,	-- Alleria Windrunner
 						coord = { 60.7, 27.9, KARESH },
-						groups = { i(238390) },	-- Soulbreaker's Sigil
+						groups = {
+							objective(1, {	-- 0/6 Shadowguard Phaseblade slain
+								providers = {
+									{ "n", 231449 },	-- Shadowguard Phaseblade
+									{ "n", 238463 },	-- Shadowguard Phaseblade
+								},
+								coords = {
+									{ 56.2, 21.4, KARESH },
+									{ 59.6, 28.2, KARESH },
+								},
+							}),
+							objective(2, {	-- 0/6 Shadowguard Adept slain
+								providers = {
+									{ "n", 231452 },	-- Shadowguard Adept
+									{ "n", 238466 },	-- Shadowguard Adept
+								},
+								coords = {
+									{ 56.2, 21.6, KARESH },
+									{ 59.0, 28.6, KARESH },
+								},
+							}),
+							objective(3, {	-- 0/3 Shadowguard Voidtamer slain
+								providers = {
+									{ "n", 234452 },	-- Shadowguard Voidtamer
+									{ "n", 238465 },	-- Shadowguard Voidtamer
+								},
+								coords = {
+									{ 59.0, 30.4, KARESH },
+									{ 59.0, 27.8, KARESH },
+								},
+							}),
+							i(238390),	-- Soulbreaker's Sigil
+						},
 					}),
 					q(84898, {	-- The Sands of K'aresh
 						sourceQuests = { 84897 },	-- The Calm Before We Storm
 						qg = 231443,	-- Soul-Scribe
 						coord = { 60.7, 28.0, KARESH },
 						groups = {
+							objective(1, {	-- 0/3 Shadowguard Weapons
+								provider = { "i", 237136 },	-- Wastes Scanner
+							}),
+							objective(2, {	-- 0/1 Shadowguard Weapon
+								providers = {
+									{ "i", 233192 },	-- Shadowguard Weapon
+									{ "o", 502375 },	-- Sand Pile
+								},
+								coord = { 59.1, 28.5, KARESH },
+							}),
+							objective(3, {	-- 0/1 Shadowguard Weapon
+								providers = {
+									{ "i", 233193 },	-- Shadowguard Weapon
+									{ "o", 502376 },	-- Sand Pile
+								},
+								coord = { 58.7, 29.5, KARESH },
+							}),
+							objective(4, {	-- 0/1 Shadowguard Weapon
+								providers = {
+									{ "i", 233194 },	-- Shadowguard Weapon
+									{ "o", 502377 },	-- Sand Pile
+								},
+								coord = { 58.3, 26.3, KARESH },
+							}),
 							i(237136),	-- Wastes Scanner (PQI!)
 							--
-							o(502375, {	-- Sand Pile
-								coord = { 59.1, 28.5, KARESH },
-								groups = { i(233192) },	-- Shadowguard Weapon (QI!)
-							}),
-							o(502376, {	-- Sand Pile
-								coord = { 58.7, 29.5, KARESH },
-								groups = { i(233193) },	-- Shadowguard Weapon (QI!)
-							}),
-							o(502377, {	-- Sand Pile
-								coord = { 58.3, 26.3, KARESH },
-								groups = { i(233194) },	-- Shadowguard Weapon (QI!)
-							}),
 						},
 					}),
 					q(84900, {	-- Like a Knife Through Aether
@@ -582,24 +1028,57 @@ maproot(KHAZ_ALGAR, KARESH, {
 						},
 						qg = 231445,	-- Xal'atath
 						coord = { 55.1, 30.4, KARESH },
-						groups = { i(233333) },	-- Forgecaster Wraps (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Forgecaster Wraps
+								provider = { "i", 233333 },	-- Forgecaster Wraps
+								crs = {
+									231484,	-- Shadowguard Forgecaster
+									238520,	-- Imperator Taz'rin
+								},
+							}),
+							objective(2, {	-- 0/4 Unwieldy Energy slain
+								provider = { "n", 234625 },	-- Unwieldy Energy
+							}),
+						},
 					}),
 					q(84902, {	-- Adverse Instantiation
 						sourceQuests = { 84900 },	-- Like a Knife Through Aether
 						qg = 231487,	-- Locus-Walker
 						coord = { 48.6, 26.7, KARESH },
+						groups = {
+							objective(1, {	-- 0/6 Power Pylon disabled
+								provider = { "o", 470362 },	-- Shadowguard Power Pylon
+								coord = { 46.4, 22.1, KARESH },
+							}),
+						},
 					}),
 					q(84904, {	-- And We Will Answer
 						sourceQuests = { 84900 },	-- Like a Knife Through Aether
 						qg = 231486,	-- Soul-Scribe
 						coord = { 48.6, 26.8, KARESH },
-						groups = { i(233334) },	-- Beacon of the Wastes (PQI!)
+						groups = {
+							objective(1, {	-- 0/6 Trapped Wastelanders rescued
+								provider = { "n", 231174 },	-- Captured Wastelander
+								coord = { 45.0, 21.0, KARESH },
+							}),
+							i(233334),	-- Beacon of the Wastes (PQI!)
+						},
 					}),
 					q(84903, {	-- Until the Sands Bleed Void
 						sourceQuests = { 84900 },	-- Like a Knife Through Aether
 						qg = 231488,	-- Alleria Windrunner
 						coord = { 48.6, 26.6, KARESH },
 						groups = {
+							objective(1, {	-- 0/100% Shadowguard extinguished
+								providers = {
+									{ "n", 230482 },	-- Observer
+									{ "n", 231584 },	-- Shadowguard Adept
+									{ "n", 231587 },	-- Shadowguard Phaseblade
+									{ "n", 231588 },	-- Shadowguard Voidcaller
+									{ "n", 231586 },	-- Shadowguard Bulwark
+									{ "n", 231585 },	-- Shadowguard Colossus
+								},
+							}),
 							i(237934),	-- Locket of the Final Purge
 							i(237935),	-- Void-Reckoning Necklace
 						},
@@ -612,12 +1091,26 @@ maproot(KHAZ_ALGAR, KARESH, {
 						},
 						qg = 231492,	-- Locus-Walker
 						coord = { 48.2, 19.4, KARESH },
+						groups = {
+							objective(1, {	-- 0/4 Follow Locus-Walker
+								provider = { "o", 502959 },	-- Unstable Energy Matrix
+								coord = { 49.0, 18.6, KARESH },
+							}),
+							objective(2, {	-- 0/4 Unstable Energy Matrix overloaded
+								provider = { "o", 502960 },	-- Shadowguard Energy Reserves
+								coord = { 48.8, 18.4, KARESH },
+							}),
+						},
 					}),
 					q(84906, {	-- Nexus Regicide
 						sourceQuests = { 84905 },	-- To Walk Among Shadow
 						qg = 231505,	-- Alleria Windrunner
 						coord = { 48.2, 19.1, KARESH },
 						groups = {
+							objective(1, {	-- 0/1 Follow Alleria to Shadow Point: Apotheosis
+								provider = { "o", 555841 },	-- Nexus-Prince Azir's Reshii Ribbon
+								coord = { 44.2, 16.8, KARESH },
+							}),
 							i(237936),	-- Fallen Prince's Crown
 							i(237938),	-- Fallen Prince's Headplate
 							i(237937),	-- Fallen Prince's Helm
@@ -628,6 +1121,12 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 84906 },	-- Nexus Regicide
 						qg = 231520,	-- Xal'atath
 						coord = { 44.2, 18.5, KARESH },
+						groups = {
+							objective(2, {	-- 0/1 Reshii Wraps
+								provider = { "o", 502991 },	-- Reshii Ribbons
+								coord = { 42.9, 21.6, KARESH },
+							}),
+						},
 					}),
 					------ Stay awhile and listen ------
 					hqt(90614, {	-- Stay awhile and listen: Locus-Walker
@@ -647,6 +1146,9 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 231522,	-- Alleria Windrunner
 						coord = { 42.9, 21.5, KARESH },
 						groups = {
+							objective(3, {	-- 0/1 Use Xal'atath's portal to escape the Dark Heart
+								provider = { "n", 249282 },	-- Exit Dark Heart
+							}),
 							i(260582, {	-- Cartel Collector's Cage (DECOR!)
 								timeline = { ADDED_11_2_7 },
 							}),
@@ -657,6 +1159,17 @@ maproot(KHAZ_ALGAR, KARESH, {
 					q(86456, {	-- An Elegy for a Silent World
 						sourceQuests = { 85037 },	-- That's a Wrap
 						qs = 234273,	-- A Dimmed Crystal (QS!)
+						qi = 234273,	-- A Dimmed Crystal (PQI!)
+						groups = {
+							objective(1, {	-- 0/1 Dimmed Crystal shown to Ve'nari
+								provider = { "n", 231820 },	-- Ve'nari <Founder of the Trust>
+								coord = { 75.8, 34.2, KARESH },
+							}),
+							objective(2, {	-- 0/1 Stay awhile and listen to Alleria at the Oasis
+								provider = { "n", 243653 },	-- Alleria Windrunner
+								coord = { 75.4, 33.6, KARESH },
+							}),
+						},
 					}),
 					------ Stay awhile and listen ------
 					hqt(90753, {	-- Stay awhile and listen: Alleria Windrunner
@@ -670,6 +1183,12 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuest = 86456,	-- An Elegy for a Silent World
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
+						groups = {
+							objective(1, {	-- 0/1 Interact with the Dimmed Crystal
+								provider = { "o", 503797 },	-- A Dimmed Crystal
+								coord = { 75.9, 34.2, KARESH },
+							}),
+						},
 					}),
 					q(86458, {	-- A Song for Our Future
 						sourceQuest = 86457,	-- A Lullaby of Hope
@@ -704,8 +1223,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 238209,	-- Cartel Om Custodian
 					coord = { 75.9, 34.3, KARESH },
 					groups = {
-						o(516700, {	-- Oasis Animal Leavings
-							i(236416),	-- Oasis Animal Leavings (QI!)
+						objective(2, {	-- 0/1 Oasis Animal Leavings
+							providers = {
+								{ "i", 236416 },	-- Oasis Animal Leavings
+								{ "o", 516700 },	-- Oasis Animal Leavings
+							},
 						}),
 					},
 				}),
@@ -713,15 +1235,28 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 87337 },	-- Custodian Duties
 					qg = 231820,	-- Ve'nari
 					coord = { 75.9, 34.2, KARESH },
+					groups = {
+						objective(1, {	-- 0/1 Meet the Thorntail Matriarch
+							provider = { "n", 233346 },	-- Thorntail Matriarch
+							coord = { 72.0, 30.8, KARESH },
+						}),
+						objective(2, {	-- 0/1 Meet the Slateback Alpha
+							provider = { "n", 232648 },	-- Slateback Alpha
+							coord = { 73.0, 32.6, KARESH },
+						}),
+					},
 				}),
 				q(87339, {	-- Ongoing Activities
 					sourceQuests = { 87337 },	-- Custodian Duties
 					qg = 231820,	-- Ve'nari
 					coord = { 75.9, 34.2, KARESH },
 					groups = {
-						o(516792, {	-- Watering Jug
+						objective(2, {	-- 0/1 Watering Jug
+							providers = {
+								{ "i", 236641 },	-- Watering Jug
+								{ "o", 516792 },	-- Watering Jug
+							},
 							coord = { 73.0, 33.0, KARESH },
-							groups = { i(236641) },	-- Watering Jug (QI!)
 						}),
 					},
 				}),
@@ -732,6 +1267,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 					qg = 231820,	-- Ve'nari
 					coord = { 75.9, 34.2, KARESH },
+					groups = {
+						objective(1, {	-- 0/100% Distribute advertising in Tazavesh
+							provider = { "n", 238317 },	-- KC: Pamphlet Delivered
+						}),
+					},
 				}),
 				-- Following headers are placed in order of completion
 				header(HEADERS.AchCriteria, 41808.01, {	-- The Bees Knees
@@ -739,18 +1279,41 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 87340 },	-- Junk Mail
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
-						groups = { i(230030) },	-- Cartel Ve Communicator (PQI!)
+						groups = {
+							objective(1, {	-- 0/1 Travel to Stormsong Valley
+								provider = { "i", 230030 },	-- Cartel Ve Communicator
+							}),
+							i(230030),	-- Cartel Ve Communicator (PQI!)
+						},
 					}),
 					q(85076, {	-- Don't Bee Crazy
 						sourceQuests = { 85075 },	-- To Stormsong
 						qg = 231919,	-- Botanist Alaenra
 						coord = { 72.4, 69.9, STORMSONG_VALLEY },
+						groups = {
+							objective(1, {	-- 0/10 Maulers slain
+								providers = {
+									{ "n", 131513 },	-- Highlands Mauler
+									{ "n", 131568 },	-- Honey-Crazed Mauler
+								},
+								coords = {
+									{ 69.2, 76.8, STORMSONG_VALLEY },
+									{ 69.0, 72.4, STORMSONG_VALLEY },
+								},
+							}),
+						},
 					}),
 					q(85077, {	-- Sticky Fingers
 						sourceQuests = { 85075 },	-- To Stormsong
 						qg = 231919,	-- Botanist Alaenra
 						coord = { 72.4, 69.9, STORMSONG_VALLEY },
-						groups = { i(230053) },	-- Honey Globule (QI!)
+						groups = {
+							objective(1, {	-- 0/7 Honey Globule
+								provider = { "i", 230053 },	-- Honey Globule
+								coord = { 69.8, 69.4, STORMSONG_VALLEY },
+								cr = 131663,	-- Flowing Honey
+							}),
+						},
 					}),
 					q(85078, {	-- Bee in the Bonnet
 						sourceQuests = {
@@ -759,6 +1322,24 @@ maproot(KHAZ_ALGAR, KARESH, {
 						},
 						qg = 231919,	-- Botanist Alaenra
 						coord = { 72.4, 69.9, STORMSONG_VALLEY },
+						groups = {
+							objective(1, {	-- 0/3 Bee Hives investigated
+								providers = {
+									{ "o", 474836 },	-- Bee Hive
+									{ "o", 474846 },	-- Bee Hive
+									{ "o", 474847 },	-- Bee Hive
+								},
+								coords = {
+									{ 74.3, 69.5, STORMSONG_VALLEY },
+									{ 73.1, 70.2, STORMSONG_VALLEY },
+									{ 73.7, 68.7, STORMSONG_VALLEY },
+								},
+							}),
+							objective(3, {	-- 0/1 Final Hive investigated
+								provider = { "o", 474848 },	-- Bee Hive
+								coord = { 72.6, 66.0, STORMSONG_VALLEY },
+							}),
+						},
 					}),
 					q(85079, {	-- Such a Sleebee-head
 						sourceQuests = {
@@ -768,6 +1349,19 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 231919,	-- Botanist Alaenra
 						coord = { 72.4, 69.9, STORMSONG_VALLEY },
 						groups = {
+							objective(2, {	-- 0/1 Tranquilizing Dart
+								provider = { "i", 230210 },	-- Tranquilizing Dart
+							}),
+							objective(3, {	-- 0/5 Hive Guardian tranquilized or slain
+								providers = {
+									{ "n", 131377 },	-- Hive Guardian
+									{ "n", 134519 },	-- Royal Guard
+								},
+								coords = {
+									{ 74.2, 69.6, STORMSONG_VALLEY },
+									{ 74.4, 70.4, STORMSONG_VALLEY },
+								},
+							}),
 							o(475164, {	-- Ve'nari's Package
 								coord = { 72.5, 69.8, STORMSONG_VALLEY },
 								groups = { i(230210) },	-- Tranquilizing Dart (PQI!)
@@ -782,6 +1376,9 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 231919,	-- Botanist Alaenra
 						coord = { 72.6, 65.8, STORMSONG_VALLEY },
 						groups = {
+							objective(2, {	-- 0/1 Anima Vacuum
+								provider = { "i", 229424 },	-- Anima Vacuum
+							}),
 							o(475213, {	-- Ve'nari's Package
 								coord = { 72.7, 65.8, STORMSONG_VALLEY },
 								groups = { i(229424) },	-- Anima Vacuum (PQI!)
@@ -796,9 +1393,16 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 231919,	-- Botanist Alaenra
 						coord = { 72.6, 65.8, STORMSONG_VALLEY },
 						groups = {
-							o(475207, {	-- Honey Pot
+							objective(1, {	-- 0/1 Honey Pot placed
+								provider = { "o", 475207 },	-- Honey Pot
 								coord = { 72.6, 66.0, STORMSONG_VALLEY },
-								groups = { i(230549) },	-- Queen Bee in a Jar (QI!)
+							}),
+							objective(2, {	-- 0/1 Queen Bee in a Jar
+								providers = {
+									{ "i", 230549 },	-- Queen Bee in a Jar
+									{ "o", 475207 },	-- Honey Pot
+								},
+								coord = { 72.6, 66.0, STORMSONG_VALLEY },
 							}),
 						},
 					}),
@@ -820,6 +1424,9 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 231919,	-- Botanist Alaenra
 						coord = { 48.4, 61.2, KARESH },
 						groups = {
+							objective(1, {	-- 0/1 Honey
+								provider = { "i", 230732 },	-- Honey
+							}),
 							o(475250, {	-- Honey Pot
 								coord = { 48.4, 61.2, KARESH },
 								groups = { i(230732) },	-- Honey (PQI!)
@@ -830,7 +1437,12 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 85249 },	-- A Bee Test
 						qg = 231919,	-- Botanist Alaenra
 						coord = { 48.4, 61.2, KARESH },
-						groups = { i(230729) },	-- Appropriated Azerothian Camera (PQI!)
+						groups = {
+							objective(1, {	-- 0/10 Honey Bees documented
+								provider = { "i", 230729 },	-- Appropriated Azerothian Camera
+							}),
+							i(230729),	-- Appropriated Azerothian Camera (PQI!)
+						},
 					}),
 					q(85257, {	-- Primus Buzzness
 						sourceQuests = {
@@ -844,19 +1456,26 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 85257 },	-- Primus Buzzness
 						qg = 231919,	-- Botanist Alaenra
 						coord = { 49.0, 57.2, KARESH },
-						groups = { i(230210) },	-- Tranquilizing Dart (PQI!)
+						groups = {
+							objective(1, {	-- 0/10 Honey Bees tranquilized and tagged
+								provider = { "i", 230210 },	-- Tranquilizing Dart
+							}),
+							i(230210),	-- Tranquilizing Dart (PQI!)
+						},
 					}),
 					q(85256, {	-- Botany, Finally
 						sourceQuests = { 85257 },	-- Primus Buzzness
 						qg = 231919,	-- Botanist Alaenra
 						coord = { 49.0, 57.2, KARESH },
 						groups = {
-							o_repeated({
-								i(230809),	-- K'aresh Flora Cutting (QI!)
-								o(475321),	-- Crystalbloom
-								o(475324),	-- Firebud
-								o(475317),	-- K'aresh Bellflower
-								o(475314),	-- Pricklebloom
+							objective(1, {	-- 0/10 K'aresh Flora Cutting
+								providers = {
+									{ "i", 230809 },	-- K'aresh Flora Cutting
+									{ "o", 475321 },	-- Crystalbloom
+									{ "o", 475324 },	-- Firebud
+									{ "o", 475317 },	-- K'aresh Bellflower
+									{ "o", 475314 },	-- Pricklebloom
+								},
 							}),
 						},
 					}),
@@ -873,17 +1492,21 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 232385,	-- Botanist Alaenra
 						coord = { 75.8, 33.9, KARESH },
 						groups = {
-							o_repeated({	-- Honeycomb
+							objective(1, {	-- 0/1 Talk to Alaenra
+								provider = { "n", 232385 },	-- Botanist Alaenra
+								coord = { 75.8, 33.8, KARESH },
+							}),
+							objective(2, {	-- 0/8 Honeycomb
+								providers = {
+									{ "i", 230907 },	-- Honeycomb
+									{ "o", 475391 },	-- Honeycomb
+									{ "o", 475392 },	-- Honeycomb
+									{ "o", 475393 },	-- Honeycomb
+								},
 								coords = {
 									{ 75.3, 29.0, KARESH },
 									{ 76.1, 29.4, KARESH },
 									{ 76.3, 30.4, KARESH },
-								},
-								groups = {
-									i(230907),	-- Honeycomb (QI!)
-									o(475391),	-- Honeycomb
-									o(475392),	-- Honeycomb
-									o(475393),	-- Honeycomb
 								},
 							}),
 						},
@@ -906,17 +1529,38 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 85259 },	-- Waggle Dance
 						qg = 232385,	-- Botanist Alaenra
 						coord = { 75.8, 33.9, KARESH },
+						groups = {
+							objective(1, {	-- 0/10 Overworked Honey Bees picked up
+								provider = { "n", 232487 },	-- Overworked Honey Bee
+								coord = { 73.2, 35.6, KARESH },
+							}),
+						},
 					}),
 					q(85261, {	-- Bee Roll
 						sourceQuests = { 85260 },	-- Hiving a Hard Day
 						qg = 232385,	-- Botanist Alaenra
 						coord = { 75.8, 33.9, KARESH },
-						groups = { i(231163) },	-- Appropriated Azerothian Camera (PQI!)
+						groups = {
+							objective(1, {	-- 0/10 Honey Bees documented
+								provider = { "i", 231163 },	-- Appropriated Azerothian Camera
+							}),
+							objective(2, {	-- 0/1 Queen Bee documented
+								provider = { "n", 232395 },	-- Queen Bee
+								coord = { 76.2, 29.6, KARESH },
+							}),
+							i(231163),	-- Appropriated Azerothian Camera (PQI!)
+						},
 					}),
 					q(85262, {	-- The Royal Procession
 						sourceQuests = { 85261 },	-- Bee Roll
 						qg = 232385,	-- Botanist Alaenra
 						coord = { 75.8, 33.9, KARESH },
+						groups = {
+							objective(1, {	-- 0/1 Queen Bee beckoned
+								provider = { "n", 232601 },	-- Queen Bee
+								coord = { 76.2, 29.6, KARESH },
+							}),
+						},
 					}),
 				}),
 				header(HEADERS.AchCriteria, 41808.06, {	-- Nesingwary Necessities
@@ -924,16 +1568,39 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 85262 },	-- The Royal Procession
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
+						groups = {
+							objective(2, {	-- 0/1 Hemet Nesingwary found
+								provider = { "n", 234745 },	-- Hemet Nesingwary
+								coord = { 18.8, 39.8, THE_AZURE_SPAN },
+							}),
+						},
 					}),
 					q(86353, {	-- Protecting the Young
 						sourceQuests = { 86352 },	-- Hunting for a Good Author
 						qg = 234745,	-- Hemet Nesingwary
 						coord = { 18.8, 39.9, THE_AZURE_SPAN },
+						groups = {
+							objective(1, {	-- 0/6 Tuskarr Child rescued
+								provider = { "n", 234859 },	-- Tuskarr Child
+								coord = { 17.6, 37.4, THE_AZURE_SPAN },
+							}),
+						},
 					}),
 					q(86354, {	-- A Percussive Antidote
 						sourceQuests = { 86352 },	-- Hunting for a Good Author
 						qg = 234745,	-- Hemet Nesingwary
 						coord = { 18.8, 39.9, THE_AZURE_SPAN },
+						groups = {
+							objective(1, {	-- 0/100% Cleanse the Brakenhide Brambles
+								providers = {
+									{ "n", 186359 },	-- Brackenhide Scrapper
+									{ "n", 186362 },	-- Brackenhide Rotflinger
+									{ "n", 191560 },	-- Oozing Decay
+									{ "n", 186361 },	-- Rotting Treant
+									{ "n", 205995 },	-- Decaymonger Rotpaw
+								},
+							}),
+						},
 					}),
 					q(84822, {	-- To Iskaara
 						sourceQuests = {
@@ -948,8 +1615,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 235290,	-- Hemet Nesingwary
 						coord = { 13.6, 49.1, THE_AZURE_SPAN },
 						groups = {
-							o(504181, {	-- Fallen Log
-								i(234452),	-- Chopped Wood (QI!)
+							objective(1, {	-- 0/12 Chopped Wood
+								providers = {
+									{ "i", 234452 },	-- Chopped Wood
+									{ "o", 504181 },	-- Fallen Log
+								},
 							}),
 						},
 					}),
@@ -957,10 +1627,14 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 84822 },	-- To Iskaara
 						qg = 235290,	-- Hemet Nesingwary
 						coord = { 13.6, 49.1, THE_AZURE_SPAN },
+						qi = 234457,	-- Butcher's Knife (PQI!)
 						groups = {
-							i(234457),	-- Butcher's Knife (PQI!)
+							objective(1, {	-- 0/20 Bruffalon Meat
+								provider = { "i", 234036 },	-- Bruffalon Meat
+								coord = { 16.6, 45.0, THE_AZURE_SPAN },
+								cr = 187727,	-- Rustpine Bruffalon
+							}),
 							--
-							i(234036),	-- Bruffalon Meat (QI!)
 						},
 					}),
 					q(86357, {	-- Time for Noms
@@ -971,7 +1645,8 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 235290,	-- Hemet Nesingwary
 						coord = { 13.6, 49.1, THE_AZURE_SPAN },
 						groups = {
-							o(504191, {	-- Pile of Meat
+							objective(1, {	-- 0/1 Pile of Meat placed
+								provider = { "o", 504191 },	-- Pile of Meat
 								coord = { 14.8, 48.3, THE_AZURE_SPAN },
 							}),
 						},
@@ -998,7 +1673,17 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 86359 },	-- Return to K'aresh
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
-						groups = { i(229395) },	-- Slateback Essence (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Speak with Hemet Nesingwary
+								provider = { "n", 235353 },	-- Hemet Nesingwary
+								coord = { 75.8, 34.0, KARESH },
+							}),
+							objective(3, {	-- 0/10 Slateback Essence
+								provider = { "i", 229395 },	-- Slateback Essence
+								coord = { 63.8, 46.8, KARESH },
+								cr = 239830,	-- Enraged Slateback Shade
+							}),
+						},
 					}),
 					------ Stay awhile and listen ------
 					hqt(89330, {	-- Stay awhile and listen: Hemet Nesingwary
@@ -1013,28 +1698,61 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 86182 },	-- Ghost Buster
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
+						groups = {
+							objective(2, {	-- 0/1 Slateback Roamer created
+								provider = { "n", 234506 },	-- Slateback Roamer
+							}),
+						},
 					}),
 					q(86184, {	-- Diminishing Returns
 						sourceQuests = { 86183 },	-- The Power of Gods
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
-						groups = { i(232432) },	-- Condenser Disc (PQI!)
+						groups = {
+							objective(1, {	-- 0/10 Slateback Roamers shrunk and collected
+								providers = {
+									{ "n", 230457 },	-- Slateback Roamer
+									{ "n", 230458 },	-- Strutting Slateback
+								},
+								coord = { 73.8, 33.6, KARESH },
+							}),
+							i(232432),	-- Condenser Disc (PQI!)
+						},
 					}),
 					q(86185, {	-- Running Free
 						sourceQuests = { 86184 },	-- Diminishing Returns
 						qg = 235353,	-- Hemet Nesingwary
 						coord = { 75.8, 34.0, KARESH },
+						groups = {
+							objective(1, {	-- 0/1 Slateback Alpha challenged
+								provider = { "n", 232780 },	-- Slateback Alpha
+								coord = { 73.6, 37.4, KARESH },
+							}),
+						},
 					}),
 					q(86186, {	-- The Super Sniffer
 						sourceQuests = { 86185 },	-- Running Free
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
+						groups = {
+							objective(2, {	-- 0/1 Convince Rhubarn to come with you
+								provider = { "n", 234272 },	-- Rhubarn <Grand Sniffmaster>
+								coord = { 77.6, 61.8, AZJ_KAHET },
+							}),
+						},
 					}),
 					q(86187, {	-- The Smallest Possible Effort
 						sourceQuests = { 86186 },	-- The Super Sniffer
 						qg = 234272,	-- Rhubarn
 						coord = { 77.6, 61.8, AZJ_KAHET },
 						groups = {
+							objective(1, {	-- 0/50 Bug Bits
+								providers = {
+									{ "i", 232990 },	-- Bug Bits
+									{ "o", 445231 },	-- Spiderling Cage
+								},
+								coord = { 73.6, 84.2, AZJ_KAHET },
+							}),
 							i(232992, {	-- Large Bug Bits (QI!)
 								i(232990),	-- Bug Bits (QI!)
 							}),
@@ -1045,8 +1763,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 234272,	-- Rhubarn
 						coord = { 77.6, 61.8, AZJ_KAHET },
 						groups = {
-							o(500744, {	-- Rak-ush Mushroom
-								i(233010),	-- Rak-ush Mushroom (QI!)
+							objective(1, {	-- 0/8 Rak-ush Mushroom
+								providers = {
+									{ "i", 233010 },	-- Rak-ush Mushroom
+									{ "o", 500744 },	-- Rak-ush Mushroom
+								},
 							}),
 						},
 					}),
@@ -1057,6 +1778,19 @@ maproot(KHAZ_ALGAR, KARESH, {
 						},
 						qg = 234272,	-- Rhubarn
 						coord = { 77.6, 61.8, AZJ_KAHET },
+						groups = {
+							objective(1, {	-- 0/10 Pillar-nest Vosh monsters slain
+								providers = {
+									{ "n", 215386 },	-- Spored Gnasher
+									{ "n", 215538 },	-- Invasive Sporemancer
+									{ "n", 216304 },	-- Invasive Fungalbruiser
+									{ "n", 239765 },	-- Pillar-nest Vosh monsters
+									{ "n", 215532 },	-- Spored Threadling
+									{ "n", 216300 },	-- Spored Stinger
+									{ "n", 216844 },	-- Spored Skitterer
+								},
+							}),
+						},
 					}),
 					q(86190, {	-- One Mushroom to Rule Them All
 						sourceQuests = {
@@ -1066,11 +1800,12 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 234272,	-- Rhubarn
 						coord = { 77.6, 61.8, AZJ_KAHET },
 						groups = {
-							o(500779, {	-- Voshshroom
-								coord = { 54.1, 16.5, AZJ_KAHET },
-								groups = {
-									i(233011),	-- Voshshroom (QI!)
+							objective(1, {	-- 0/1 Voshshroom
+								providers = {
+									{ "i", 233011 },	-- Voshshroom
+									{ "o", 500779 },	-- Voshshroom
 								},
+								coord = { 54.1, 16.5, AZJ_KAHET },
 							}),
 						},
 					}),
@@ -1086,15 +1821,23 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 86191 },	-- Smell Ya Later
 						qg = 234316,	-- Rhubarn
 						coord = { 75.9, 34.6, KARESH },
-						groups = { i(233195) },	-- Pheromone Disperser (PQI!)
+						groups = {
+							objective(1, {	-- 0/12 Slateback Roamer doused
+								provider = { "i", 233195 },	-- Pheromone Disperser
+							}),
+							i(233195),	-- Pheromone Disperser (PQI!)
+						},
 					}),
 					q(86192, {	-- On a Bed of Bones They Lie
 						sourceQuests = { 86194 },	-- The Scent of Love
 						qg = 234316,	-- Rhubarn
 						coord = { 75.9, 34.6, KARESH },
 						groups = {
-							i(233016),	-- Creature Bones (QI!)
-							o(502399, {	-- Pile of Bones
+							objective(1, {	-- 0/8 Creature Bones
+								provider = { "i", 233016 },	-- Creature Bones
+							}),
+							objective(2, {	-- 0/1 Pile of Bones placed
+								provider = { "o", 502399 },	-- Pile of Bones
 								coord = { 73.1, 32.5, KARESH },
 							}),
 						},
@@ -1103,7 +1846,16 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 86192 },	-- On a Bed of Bones They Lie
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
-						groups = { i(229420) },	-- Anima Orb (PQI!)
+						groups = {
+							objective(1, {	-- 0/1 Speak with Rhubarn
+								provider = { "n", 234272 },	-- Rhubarn <Grand Sniffmaster>
+								coord = { 77.6, 61.8, AZJ_KAHET },
+							}),
+							objective(2, {	-- 0/10 Ball caught
+								provider = { "i", 229420 },	-- Anima Orb
+							}),
+							i(229420),	-- Anima Orb (PQI!)
+						},
 					}),
 					------ Stay awhile and listen ------
 					hqt(89292, {	-- Stay awhile and listen: Rhubarn
@@ -1120,41 +1872,79 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 86195 },	-- Slateback Soccer
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
-						groups = { i(237896) },	-- Thorntail Essence (QI!)
+						groups = {
+							objective(2, {	-- 0/10 Thorntail Essence
+								provider = { "i", 237896 },	-- Thorntail Essence
+								coord = { 67.0, 53.2, KARESH },
+								cr = 239832,	-- Enraged Thorntail Shade
+							}),
+						},
 					}),
 					q(86350, {	-- Eau de Foxy
 						sourceQuests = { 86348 },	-- Fox Bane
 						qg = 234316,	-- Rhubarn
 						coord = { 75.9, 34.6, KARESH },
-						groups = { i(233487) },	-- Pheromone Disperser (PQI!)
+						groups = {
+							objective(1, {	-- 0/8 Regal Thorntails doused
+								provider = { "i", 233487 },	-- Pheromone Disperser
+							}),
+							i(233487),	-- Pheromone Disperser (PQI!)
+						},
 					}),
 					q(86362, {	-- What Does the Fox Dream?
 						sourceQuests = { 86350 },	-- Eau de Foxy
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
-						groups = { i(233552) },	-- Tranquilizing Dart (PQI!)
+						groups = {
+							objective(1, {	-- 0/5 Blood samples collected
+								provider = { "i", 233552 },	-- Tranquilizing Dart
+							}),
+							i(233552),	-- Tranquilizing Dart (PQI!)
+						},
 					}),
 					q(86351, {	-- Strike a Pose
 						sourceQuests = { 86362 },	-- What Does the Fox Dream?
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
-						groups = { i(233488) },	-- Appropriated Azerothian Camera (PQI!)
+						groups = {
+							objective(1, {	-- 0/10 Regal Thorntails documented
+								provider = { "i", 233488 },	-- Appropriated Azerothian Camera
+							}),
+							i(233488),	-- Appropriated Azerothian Camera (PQI!)
+						},
 					}),
 					q(86360, {	-- Fantastic Ms. Fox
 						sourceQuests = { 86351 },	-- Strike a Pose
 						qg = 235353,	-- Hemet Nesingwary
 						coord = { 75.8, 34.0, KARESH },
+						groups = {
+							objective(1, {	-- 0/1 Thorntail Matriarch retrieved
+								provider = { "n", 233346 },	-- Thorntail Matriarch
+								coord = { 72.0, 30.8, KARESH },
+							}),
+						},
 					}),
 					q(86361, {	-- Are You Kitting Me?
 						sourceQuests = { 86360 },	-- Fantastic Ms. Fox
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
-						groups = { i(229420) },	-- Anima Orb (PQI!)
+						groups = {
+							objective(1, {	-- 0/10 Ball caught
+								provider = { "i", 229420 },	-- Anima Orb
+							}),
+							i(229420),	-- Anima Orb (PQI!)
+						},
 					}),
 					q(86392, {	-- Foxy Footwork
 						sourceQuests = { 86361 },	-- Are You Kitting Me?
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
+						groups = {
+							objective(1, {	-- 0/1 Thorntail Matriarch defeated
+								provider = { "n", 233346 },	-- Thorntail Matriarch
+								coord = { 72.0, 30.8, KARESH },
+							}),
+						},
 					}),
 				}),
 				header(HEADERS.AchCriteria, 41808.04, {	-- Lil' Lapbugs
@@ -1162,12 +1952,24 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 86195 },	-- Slateback Soccer
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
-						groups = { i(229393) },	-- Lapbug Essence (QI!)
+						groups = {
+							objective(2, {	-- 0/10 Lapbug Essence
+								provider = { "i", 229393 },	-- Lapbug Essence
+								coord = { 54.8, 48.0, KARESH },
+								cr = 239835,	-- Enraged Lapbug Shade
+							}),
+						},
 					}),
 					q(87292, {	-- Rooting for Trouble
 						sourceQuests = { 86349 },	-- Lapbug Essence Hunter
 						qg = 232385,	-- Botanist Alaenra
 						coord = { 75.8, 33.9, KARESH },
+						groups = {
+							objective(1, {	-- 0/10 Stuck Lapbugs detangled
+								provider = { "n", 232728 },	-- Stuck Lapbug
+								coord = { 74.0, 31.6, KARESH },
+							}),
+						},
 					}),
 					q(87291, {	-- Salad Bar
 						sourceQuests = {
@@ -1177,10 +1979,24 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 232385,	-- Botanist Alaenra
 						coord = { 75.8, 33.9, KARESH },
 						groups = {
-							o_repeated({
-								i(235914),	-- Chopped Oasis Plants (QI!)
-								o(516304),	-- Lustrous Conker
-								o(516302),	-- Pricklebloom
+							objective(1, {	-- 0/7 Chopped Oasis Plants
+								providers = {
+									{ "i", 235914 },	-- Chopped Oasis Plants
+									{ "o", 516304 },	-- Lustrous Conker
+									{ "o", 516302 },	-- Pricklebloom
+								},
+							}),
+							objective(2, {	-- 0/3 Plant Platter placed
+								providers = {
+									{ "o", 516306 },	-- Plant Platter
+									{ "o", 523779 },	-- Plant Platter
+									{ "o", 523780 },	-- Plant Platter
+								},
+								coords = {
+									{ 73.0, 31.5, KARESH },
+									{ 72.0, 33.4, KARESH },
+									{ 72.9, 34.3, KARESH },
+								},
 							}),
 							-- Exo Note: Objective 2 is "Plant Platter placed". They don't trigger reports (currently?) so I don't know which is which.
 							-- Plant Platter ObjectID: 516306, 523779, 523780. Coords: 73.0, 31.5 / 72.0, 33.5 / 72.9, 34.4
@@ -1190,12 +2006,40 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 87291 },	-- Salad Bar
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
+						groups = {
+							objective(1, {	-- 0/1 Talk to Ba'eth to start advertising
+								provider = { "n", 238016 },	-- Ba'eth
+								coord = { 57.6, 57.8, KARESH_TAZAVESH },
+							}),
+						},
 					}),
 					q(87294, {	-- A Truth Universally Acknowledged
 						sourceQuests = { 87293 },	-- Shameless Hawking
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
-						groups = { i(236406) },	-- Appropriated S.E.L.F.I.E. Camera (PQI!)
+						qi = 236406,	-- Appropriated S.E.L.F.I.E. Camera (PQI!)
+						groups = {
+							objective(1, {	-- 0/1 Bosun photographed
+								provider = { "n", 238180 },	-- Bosun Bonny
+								coord = { 75.8, 32.8, KARESH },
+							}),
+							objective(2, {	-- 0/1 Myrtelle photographed
+								provider = { "n", 238174 },	-- Mysterious Myrtelle
+								coord = { 74.6, 29.4, KARESH },
+							}),
+							objective(3, {	-- 0/1 Chef photographed
+								provider = { "n", 238165 },	-- Le Chef
+								coord = { 74.2, 31.8, KARESH },
+							}),
+							objective(4, {	-- 0/1 Sir Cuteington photographed
+								provider = { "n", 238172 },	-- Sir Cuteington
+								coord = { 71.4, 33.8, KARESH },
+							}),
+							objective(5, {	-- 0/1 Speak with Ve'nari
+								provider = { "n", 231820 },	-- Ve'nari <Founder of the Trust>
+								coord = { 75.8, 34.2, KARESH },
+							}),
+						},
 					}),
 				}),
 				header(HEADERS.AchCriteria, 41808.05, {	-- Rays of Sunshine
@@ -1212,8 +2056,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 235860,	-- Plague Deviser Marileth
 						coord = { 69.0, 48.5, MALDRAXXUS },
 						groups = {
-							o(505258, {	-- Pestilential Necroray
-								i(234815),	-- Plague Sample (QI!)
+							objective(1, {	-- 0/6 Plague Sample
+								providers = {
+									{ "i", 234815 },	-- Plague Sample
+									{ "o", 505258 },	-- Pestilential Necroray
+								},
 							}),
 						},
 					}),
@@ -1221,12 +2068,26 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 86587 },	-- To Maldraxxus
 						qg = 235860,	-- Plague Deviser Marileth
 						coord = { 69.0, 48.5, MALDRAXXUS },
-						groups = { i(234944) },	-- Rancor Essence (QI!)
+						groups = {
+							objective(1, {	-- 0/15 Rancor Essence
+								provider = { "i", 234944 },	-- Rancor Essence
+								crs = {
+									169992,	-- Flawed Rancor
+									170002,	-- Consuming Rancor
+								},
+							}),
+						},
 					}),
 					q(86588, {	-- Ritualistic Murder
 						sourceQuests = { 86587 },	-- To Maldraxxus
 						qg = 235860,	-- Plague Deviser Marileth
 						coord = { 69.0, 48.5, MALDRAXXUS },
+						groups = {
+							objective(1, {	-- 0/13 Morbid Ritualist slain
+								provider = { "n", 164273 },	-- Morbid Ritualist
+								coord = { 72.0, 48.0, MALDRAXXUS },
+							}),
+						},
 					}),
 					q(86591, {	-- A Poor Imitation
 						sourceQuests = {
@@ -1236,16 +2097,32 @@ maproot(KHAZ_ALGAR, KARESH, {
 						},
 						qg = 235860,	-- Plague Deviser Marileth
 						coord = { 69.0, 48.5, MALDRAXXUS },
+						groups = {
+							objective(1, {	-- 0/1 Grand Ritualist Vorax slain
+								provider = { "n", 236023 },	-- Grand Ritualist Vorax
+								coord = { 74.4, 54.8, MALDRAXXUS },
+							}),
+						},
 					}),
 					q(86592, {	-- Get Your Jabs
 						sourceQuests = { 86591 },	-- A Poor Imitation
 						qg = 235860,	-- Plague Deviser Marileth
 						coord = { 69.0, 48.5, MALDRAXXUS },
+						groups = {
+							objective(2, {	-- 0/1 Cartel Ve Communicator
+								provider = { "i", 230030 },	-- Cartel Ve Communicator
+							}),
+						},
 					}),
 					q(86593, {	-- To the Oasis
 						sourceQuests = { 86592 },	-- Get Your Jabs
 						qg = 235860,	-- Plague Deviser Marileth
 						coord = { 69.0, 48.5, MALDRAXXUS },
+						groups = {
+							objective(3, {	-- 0/1 Cartel Ve Communicator
+								provider = { "i", 230030 },	-- Cartel Ve Communicator
+							}),
+						},
 					}),
 					q(86782, {	-- Atrium Hospital
 						sourceQuests = { 86593 },	-- To the Oasis
@@ -1257,17 +2134,25 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 236846,	-- Hemet Nesingwary
 						coord = { 48.5, 61.1, KARESH },
 						groups = {
-							o(507176, {	-- Crate of Food
+							objective(1, {	-- 0/1 Crate of Food
+								providers = {
+									{ "i", 235370 },	-- Crate of Food
+									{ "o", 507176 },	-- Crate of Food
+								},
 								coord = { 48.5, 61.3, KARESH },
-								groups = { i(235370) },	-- Crate of Food (QI!)
 							}),
-							o(507178, {	-- Bowl of Succulents
-								coord = { 47.6, 61.6, KARESH },
+							objective(2, {	-- 0/3 Food Items placed
+								providers = {
+									{ "o", 507178 },	-- Bowl of Succulents
+									{ "o", 507220 },	-- Chopped Plants
+								},
+								coords = {
+									{ 47.6, 61.6, KARESH },
+									{ 48.5, 62.5, KARESH },
+								},
 							}),
-							o(507220, {	-- Chopped Plants
-								coord = { 48.5, 62.5, KARESH },
-							}),
-							o(507219, {	-- Slab of Meat
+							objective(3, {	-- 0/1 Meat
+								provider = { "o", 507219 },	-- Slab of Meat
 								coord = { 48.0, 63.3, KARESH },
 							}),
 						},
@@ -1276,7 +2161,13 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 86782 },	-- Atrium Hospital
 						qg = 236846,	-- Hemet Nesingwary
 						coord = { 48.5, 61.1, KARESH },
-						groups = { i(235384) },	-- Anima Vacuum (PQI!)
+						qi = 235384,	-- Anima Vacuum (PQI!)
+						groups = {
+							objective(1, {	-- 0/18 Conglealed Lumps cleaned
+								provider = { "n", 236879 },	-- Congealed Lump
+								coord = { 48.0, 61.4, KARESH },
+							}),
+						},
 					}),
 					q(86783, {	-- Rays of Sunshine
 						sourceQuests = {
@@ -1285,12 +2176,29 @@ maproot(KHAZ_ALGAR, KARESH, {
 						},
 						qg = 236846,	-- Hemet Nesingwary
 						coord = { 48.5, 61.1, KARESH },
+						groups = {
+							objective(1, {	-- 0/1 Cartel Ve Communicator
+								provider = { "i", 230030 },	-- Cartel Ve Communicator
+							}),
+						},
 					}),
 					q(86602, {	-- Medical Checkup
 						sourceQuests = { 86783 },	-- Rays of Sunshine
 						qg = 236890,	-- Hemet Nesingwary
 						coord = { 49.0, 57.0, KARESH },
 						groups = {
+							objective(1, {	-- 0/2 Slateback Fur collected
+								provider = { "n", 233497 },	-- Slateback Roamer
+								coord = { 48.6, 56.0, KARESH },
+							}),
+							objective(2, {	-- 0/2 Thorntail Fur collected
+								provider = { "n", 232284 },	-- Regal Thorntail
+								coord = { 48.4, 54.4, KARESH },
+							}),
+							objective(3, {	-- 0/2 Lapbug Molting collected
+								provider = { "n", 232285 },	-- Lapbug Skitterer
+								coord = { 48.0, 58.4, KARESH },
+							}),
 							i(235410),	-- Lapbug Molting (QI!)
 							i(235408),	-- Slateback Fur (QI!)
 							i(235409),	-- Thorntail Fur (QI!)
@@ -1300,7 +2208,13 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 86783 },	-- Rays of Sunshine
 						qg = 236890,	-- Hemet Nesingwary
 						coord = { 49.0, 57.0, KARESH },
-						groups = { i(235411) },	-- Tagging Dart (PQI!)
+						qi = 235411,	-- Tagging Dart (PQI!)
+						groups = {
+							objective(1, {	-- 0/5 Curious Necrorays tagged
+								provider = { "n", 236900 },	-- Curious Necroray
+								coord = { 48.4, 53.6, KARESH },
+							}),
+						},
 					}),
 					q(86603, {	-- Ray-ket Ball
 						sourceQuests = {
@@ -1309,33 +2223,63 @@ maproot(KHAZ_ALGAR, KARESH, {
 						},
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
-						groups = { i(229420) },	-- Anima Orb (PQI!)
+						groups = {
+							objective(1, {	-- 0/10 Ball caught
+								provider = { "i", 229420 },	-- Anima Orb
+							}),
+							i(229420),	-- Anima Orb (PQI!)
+						},
 					}),
 					q(86604, {	-- Dubious Intent
 						sourceQuests = { 86603 },	-- Ray-ket Ball
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
+						qi = 235500,	-- Tranquilizing Dart (PQI!)
 						groups = {
-							i(235500),	-- Tranquilizing Dart (PQI!)
-							i(235501),	-- Necroray Gunk (QI!)
+							objective(1, {	-- 0/7 Necroray Gunk collected
+								provider = { "n", 236953 },	-- Tranquil Necroray
+								coord = { 74.2, 34.4, KARESH },
+							}),
+							objective(2, {	-- 0/7 Necroray Gunk
+								provider = { "i", 235501 },	-- Necroray Gunk
+							}),
 						},
 					}),
 					q(86605, {	-- Booster Shots
 						sourceQuests = { 86604 },	-- Dubious Intent
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
-						groups = { i(235851) },	-- Lasso (PQI!)
+						groups = {
+							objective(1, {	-- 0/6 Tranquil Necrorays lassoed
+								provider = { "i", 235851 },	-- Lasso
+							}),
+							objective(2, {	-- 0/6 Lassoed Necrorays delivered
+								provider = { "n", 237925 },	-- Lassoed Necroray
+							}),
+							i(235851),	-- Lasso (PQI!)
+						},
 					}),
 					q(86606, {	-- The Golden Ooze
 						sourceQuests = { 86605 },	-- Booster Shots
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
-						groups = { i(235384) },	-- Anima Vacuum (PQI!)
+						qi = 235384,	-- Anima Vacuum (PQI!)
+						groups = {
+							objective(1, {	-- 0/25 Congealed Lumps cleaned
+								provider = { "n", 237066 },	-- Congealed Lump
+							}),
+						},
 					}),
 					q(86607, {	-- The Freedom of Ray-cing
 						sourceQuests = { 86606 },	-- The Golden Ooze
 						qg = 235353,	-- Hemet Nesingwary
 						coord = { 75.8, 34.0, KARESH },
+						groups = {
+							objective(1, {	-- 0/1 Zooming Necroray challenged
+								provider = { "n", 237954 },	-- Zooming Necroray
+								coord = { 77.4, 33.0, KARESH },
+							}),
+						},
 					}),
 				}),
 				header(HEADERS.AchCriteria, 41808.07, {	-- Hard K'arroc
@@ -1343,27 +2287,55 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 86607 },	-- The Freedom of Ray-cing
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
-						groups = { i(229396) },	-- Flyer Essence (QI!)
+						groups = {
+							objective(2, {	-- 0/15 Flyer Essence
+								provider = { "i", 229396 },	-- Flyer Essence
+								coord = { 66.4, 48.2, KARESH },
+								cr = 238547,	-- Enraged K'arroc Shade
+							}),
+						},
 					}),
 					q(87409, {	-- From Death, Life
 						sourceQuests = { 87408 },	-- Being Spiritual
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
+						groups = {
+							objective(2, {	-- 0/1 K'arroc created
+								provider = { "n", 238553 },	-- K'arroc
+							}),
+						},
 					}),
 					q(87410, {	-- Percussive Negotiation
 						sourceQuests = { 87409 },	-- From Death, Life
 						qg = 235353,	-- Hemet Nesingwary
 						coord = { 75.8, 34.0, KARESH },
-						groups = { i(237010) },	-- Void Shielding Part (QI!)
+						groups = {
+							objective(1, {	-- 0/12 Void Shielding Part
+								provider = { "i", 237010 },	-- Void Shielding Part
+								crs = {
+									231584,	-- Shadowguard Adept
+									231586,	-- Shadowguard Bulwark
+									231587,	-- Shadowguard Phaseblade
+									231588,	-- Shadowguard Voidcaller
+								},
+							}),
+						},
 					}),
 					q(87411, {	-- Making Stuff to Look Tough
 						sourceQuests = { 87410 },	-- Percussive Negotiation
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
 						groups = {
-							o(517446, {	-- Void Shield
+							objective(1, {	-- 0/1 Speak with Ve'nari outside the Oasis
+								provider = { "n", 238577 },	-- Ve'nari
+								coord = { 79.8, 32.4, KARESH },
+							}),
+							objective(3, {	-- 0/1 Void Shield
+								providers = {
+									{ "i", 237021 },	-- Void Shield
+									{ "o", 517446 },	-- Void Shield
+								},
 								coord = { 79.9, 32.4, KARESH },
-								groups = { i(237021) },	-- Void Shield (QI!)
 							}),
 						},
 					}),
@@ -1371,24 +2343,45 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 87411 },	-- Making Stuff to Look Tough
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
-						groups = { i(237012) },	-- Appropriated Azerothian Camera (PQI!)
+						groups = {
+							objective(1, {	-- 0/7 Domineering K'arrocs documented
+								provider = { "i", 237012 },	-- Appropriated Azerothian Camera
+							}),
+							i(237012),	-- Appropriated Azerothian Camera (PQI!)
+						},
 					}),
 					q(87413, {	-- Bird Bath
 						sourceQuests = { 87412 },	-- K'arrocing Photos
 						qg = 234316,	-- Rhubarn
 						coord = { 75.9, 34.6, KARESH },
-						groups = { i(237013) },	-- Anima Vacuum (PQI!)
+						groups = {
+							objective(1, {	-- 0/7 Domineering K'arrocs washed
+								provider = { "i", 237013 },	-- Anima Vacuum
+							}),
+							i(237013),	-- Anima Vacuum (PQI!)
+						},
 					}),
 					q(87414, {	-- Medical Maneuvers
 						sourceQuests = { 87413 },	-- Bird Bath
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
-						groups = { i(237030) },	-- Condenser Disc (PQI!)
+						groups = {
+							objective(1, {	-- 0/8 Domineering K'arrocs shrunk and collected
+								provider = { "i", 237030 },	-- Condenser Disc
+							}),
+							i(237030),	-- Condenser Disc (PQI!)
+						},
 					}),
 					q(87415, {	-- The Skies of K'aresh
 						sourceQuests = { 87414 },	-- Medical Maneuvers
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
+						groups = {
+							objective(1, {	-- 0/1 Speak with Om'talad
+								provider = { "n", 230736 },	-- Om'talad
+								coord = { 75.8, 34.2, KARESH },
+							}),
+						},
 					}),
 				}),
 				header(HEADERS.AchCriteria, 41808.08, {	-- A Slither of Snakes
@@ -1401,18 +2394,33 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 88655 },	-- Outbound for Outland
 						qg = 18180,	-- Hemet Nesingwary
 						coord = { 71.5, 40.8, NAGRAND },
-						groups = { i(237572) },	-- Smooth Stone (QI!)
+						groups = {
+							objective(1, {	-- 0/20 Smooth Stone
+								provider = { "i", 237572 },	-- Smooth Stone
+								crs = {
+									17156,	-- Tortured Earth Spirit
+									17157,	-- Shattered Rumbler
+									18062,	-- Enraged Crusher
+								},
+							}),
+						},
 					}),
 					q(88658, {	-- Sneks and Things
 						sourceQuests = { 88655 },	-- Outbound for Outland
 						qg = 18180,	-- Hemet Nesingwary
 						coord = { 71.5, 40.8, NAGRAND },
 						groups = {
-							o(523415, {	-- Fragrant Dreaming Glory
-								i(237604),	-- Fragrant Dreaming Glory (QI!)
+							objective(1, {	-- 0/10 Nagrand Snake
+								providers = {
+									{ "i", 237601 },	-- Nagrand Snake
+									{ "o", 523414 },	-- Snake Nest
+								},
 							}),
-							o(523414, {	-- Snake Nest
-								i(237601),	-- Nagrand Snake (QI!)
+							objective(2, {	-- 0/20 Fragrant Dreaming Glory
+								providers = {
+									{ "i", 237604 },	-- Fragrant Dreaming Glory
+									{ "o", 523415 },	-- Fragrant Dreaming Glory
+								},
 							}),
 						},
 					}),
@@ -1424,8 +2432,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 18180,	-- Hemet Nesingwary
 						coord = { 71.5, 40.8, NAGRAND },
 						groups = {
-							o(523494, {	-- Marsh Moss
-								i(237757),	-- Marsh Moss (QI!)
+							objective(1, {	-- 0/15 Marsh Moss
+								providers = {
+									{ "i", 237757 },	-- Marsh Moss
+									{ "o", 523494 },	-- Marsh Moss
+								},
 							}),
 						},
 					}),
@@ -1433,6 +2444,14 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 88657 },	-- Zangarmoss
 						qg = 18180,	-- Hemet Nesingwary
 						coord = { 71.5, 40.8, NAGRAND },
+						groups = {
+							objective(1, {	-- 0/2 Snakes gathered
+								providers = {
+									{ "n", 239590 },	-- Snake
+									{ "n", 239593 },	-- Snake
+								},
+							}),
+						},
 					}),
 					q(88661, {	-- To the Atrium
 						sourceQuests = { 88660 },	-- Snakes on a Plane
@@ -1443,11 +2462,27 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 88661 },	-- To the Atrium
 						qg = 236846,	-- Hemet Nesingwary
 						coord = { 48.5, 61.1, KARESH },
+						groups = {
+							objective(1, {	-- 0/1 Female snake named
+								provider = { "n", 239624 },	-- Snake
+								coord = { 48.4, 61.0, KARESH },
+							}),
+							objective(2, {	-- 0/1 Male snake named
+								provider = { "n", 239626 },	-- Snake
+								coord = { 48.4, 61.0, KARESH },
+							}),
+						},
 					}),
 					q(88663, {	-- Scales and Measures
 						sourceQuests = { 88662 },	-- What's in a Name?
 						qg = 236846,	-- Hemet Nesingwary
 						coord = { 48.5, 61.1, KARESH },
+						groups = {
+							objective(1, {	-- 0/1 Data Analyis initiated
+								provider = { "n", 239662 },	-- Data Collection Drone
+								coord = { 48.4, 61.0, KARESH },
+							}),
+						},
 					}),
 					q(88664, {	-- Nagrandification
 						sourceQuests = { 88662 },	-- What's in a Name?
@@ -1472,7 +2507,13 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 88665 },	-- Follow Your Tongue
 						qg = 236890,	-- Hemet Nesingwary
 						coord = { 49.0, 57.0, KARESH },
-						groups = { i(237898) },	-- Hemet's Waterin' Can (PQI!)
+						qi = 237898,	-- Hemet's Waterin' Can (PQI!)
+						groups = {
+							objective(1, {	-- 0/10 Parched Snake watered
+								provider = { "n", 239841 },	-- Parched Snake
+								coord = { 48.2, 53.4, KARESH },
+							}),
+						},
 					}),
 					q(88668, {	-- Ophidian Portation
 						sourceQuests = {
@@ -1487,11 +2528,25 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 235353,	-- Hemet Nesingwary
 						coord = { 75.8, 34.0, KARESH },
 						groups = {
-							o(523827, {	-- Comfy Snake Bed
+							objective(1, {	-- 0/1 Comfy Snake Bed summoned
+								provider = { "o", 523827 },	-- Comfy Snake Bed
 								coord = { 74.5, 31.2, KARESH },
 							}),
-							o(523828, {	-- Extra Cushiony Moss
+							objective(2, {	-- 0/1 Cozy Heat Lamp summoned
+								provider = { "o", 523829 },	-- Cozy Heat Lamp
+								coord = { 74.6, 31.2, KARESH },
+							}),
+							objective(3, {	-- 0/1 Extra Cushiony Moss summoned
+								provider = { "o", 523828 },	-- Extra Cushiony Moss
 								coord = { 74.5, 31.2, KARESH },
+							}),
+							objective(4, {	-- 0/1 Fragrant Dreaming Glory summoned
+								provider = { "o", 525100 },	-- Fragrant Dreaming Glory
+								coord = { 74.6, 31.2, KARESH },
+							}),
+							objective(5, {	-- 0/1 Guardian Bot summoned
+								provider = { "n", 239957 },	-- Guardian Bot
+								coord = { 74.6, 31.2, KARESH },
 							}),
 						},
 					}),
@@ -1499,7 +2554,13 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 88668 },	-- Ophidian Portation
 						qg = 235353,	-- Hemet Nesingwary
 						coord = { 75.8, 34.0, KARESH },
-						groups = { i(238216) },	-- Hemet's Soothin' Flute (PQI!)
+						qi = 238216,	-- Hemet's Soothin' Flute (PQI!)
+						groups = {
+							objective(1, {	-- 0/15 Agitated Snake soothed
+								provider = { "n", 240011 },	-- Agitated Snake
+								coord = { 75.0, 32.8, KARESH },
+							}),
+						},
 					}),
 					q(88671, {	-- Eggstra Eggs
 						sourceQuests = {
@@ -1509,8 +2570,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 235353,	-- Hemet Nesingwary
 						coord = { 75.8, 34.0, KARESH },
 						groups = {
-							o(524223, {	-- K'arroc Egg
-								i(238242),	-- K'arroc Egg (QI!)
+							objective(1, {	-- 0/6 K'arroc Egg
+								providers = {
+									{ "i", 238242 },	-- K'arroc Egg
+									{ "o", 524223 },	-- K'arroc Egg
+								},
 							}),
 						},
 					}),
@@ -1518,6 +2582,16 @@ maproot(KHAZ_ALGAR, KARESH, {
 						sourceQuests = { 88671 },	-- Eggstra Eggs
 						qg = 235353,	-- Hemet Nesingwary
 						coord = { 75.8, 34.0, KARESH },
+						groups = {
+							objective(1, {	-- 0/1 Meet Hemet at the nest
+								provider = { "n", 240076 },	-- Hemet Nesingwary
+								coord = { 74.4, 31.2, KARESH },
+							}),
+							objective(2, {	-- 0/1 Help hatch the snakelets
+								provider = { "o", 524348 },	-- Snake Egg
+								coord = { 74.5, 31.2, KARESH },
+							}),
+						},
 					}),
 				}),
 				q(88974, {	-- Eco-Stability
@@ -1542,7 +2616,29 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceAchievement = 41811,	-- Ecological Stability
 					qg = 231820,	-- Ve'nari
 					coord = { 75.9, 34.2, KARESH },
-					groups = { i(242713) },	-- Resplendent K'arroc (MOUNT!)
+					groups = {
+						objective(1, {	-- 0/1 Speak with Hemet Nesingwary
+							provider = { "n", 235353 },	-- Hemet Nesingwary
+							coord = { 75.8, 34.0, KARESH },
+						}),
+						objective(2, {	-- 0/1 Speak with Botanist Alaenra
+							provider = { "n", 232385 },	-- Botanist Alaenra
+							coord = { 75.8, 33.8, KARESH },
+						}),
+						objective(3, {	-- 0/1 Speak with Rhubarn
+							provider = { "n", 234316 },	-- Rhubarn <Grand Sniffmaster>
+							coord = { 76.0, 34.4, KARESH },
+						}),
+						objective(4, {	-- 0/1 Speak with Om'talad
+							provider = { "n", 230736 },	-- Om'talad
+							coord = { 75.8, 34.2, KARESH },
+						}),
+						objective(5, {	-- 0/1 Speak with Ve'nari
+							provider = { "n", 231820 },	-- Ve'nari <Founder of the Trust>
+							coord = { 75.8, 34.2, KARESH },
+						}),
+						i(242713),	-- Resplendent K'arroc (MOUNT!)
+					},
 				}),
 			},
 		}),
@@ -1555,24 +2651,46 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(241352) },	-- Hydrobite (QI!)
+						groups = {
+							objective(1, {	-- 0/7 Hydrobite
+								provider = { "i", 241352 },	-- Hydrobite
+							}),
+						},
 					}),
 					q(85459, {	-- Anima Reclamation Program
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(229412) },	-- Devourer Anima (QI!)
+						groups = {
+							objective(1, {	-- 0/20 Devourer Anima
+								provider = { "i", 229412 },	-- Devourer Anima
+							}),
+						},
 					}),
 					q(89209, {	-- Bu-zzz
 						qg = 232385,	-- Botanist Alaenra
 						coord = { 75.8, 33.9, KARESH },
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/10 Overworked Honey Bees picked up
+								provider = { "n", 232487 },	-- Overworked Honey Bee
+								coord = { 73.2, 35.6, KARESH },
+							}),
+						},
 					}),
 					q(85461, {	-- Food Run
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(231508) },	-- Stolen Food Shipment (QI!)
+						groups = {
+							objective(1, {	-- 0/15 Stolen Food Shipment
+								providers = {
+									{ "i", 231508 },	-- Stolen Food Shipment
+									{ "o", 567735 },	-- Northwest Barrier Projector
+								},
+								coord = { 31.0, 63.1, KARESH_TAZAVESH },
+							}),
+						},
 					}),
 					q(89195, {	-- Funny Buzzness
 						qg = 232385,	-- Botanist Alaenra
@@ -1589,7 +2707,16 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 232385,	-- Botanist Alaenra
 						coord = { 75.8, 33.9, KARESH },
 						isWeekly = true,
-						groups = { i(238903) },	-- Appropriated Azerothian Camera (PQI!)
+						groups = {
+							objective(1, {	-- 0/15 Honey Bees documented
+								provider = { "i", 238903 },	-- Appropriated Azerothian Camera
+							}),
+							objective(2, {	-- 0/1 Queen Bee documented
+								provider = { "n", 232613 },	-- Queen Bee
+								coord = { 72.8, 36.6, KARESH },
+							}),
+							i(238903),	-- Appropriated Azerothian Camera (PQI!)
+						},
 					}),
 				}),
 				header(HEADERS.AchCriteria, 41809.02, {	-- Slatebacks
@@ -1597,23 +2724,50 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/1 Slateback Alpha challenged
+								provider = { "n", 232648 },	-- Slateback Alpha
+								coord = { 73.0, 32.6, KARESH },
+							}),
+						},
 					}),
 					q(85481, {	-- Ridge Racer
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/1 Slateback Alpha challenged
+								provider = { "n", 232780 },	-- Slateback Alpha
+								coord = { 73.6, 37.4, KARESH },
+							}),
+						},
 					}),
 					q(85710, {	-- Sizing Them Up
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(238905) },	-- Condenser Disc (PQI!)
+						groups = {
+							objective(1, {	-- 0/10 Slateback Roamers shrunk and collected
+								providers = {
+									{ "n", 230457 },	-- Slateback Roamer
+									{ "n", 230458 },	-- Strutting Slateback
+								},
+								coord = { 73.8, 33.6, KARESH },
+							}),
+							i(238905),	-- Condenser Disc (PQI!)
+						},
 					}),
 					q(88980, {	-- Who You Gonna Call?
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(229395) },	-- Slateback Essence (QI!)
+						groups = {
+							objective(2, {	-- 0/10 Slateback Essence
+								provider = { "i", 229395 },	-- Slateback Essence
+								coord = { 63.8, 46.8, KARESH },
+								cr = 239830,	-- Enraged Slateback Shade
+							}),
+						},
 					}),
 				}),
 				header(HEADERS.AchCriteria, 41809.03, {	-- Fox-strut
@@ -1621,30 +2775,56 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(238912) },	-- Tranquilizing Dart (PQI!)
+						groups = {
+							objective(1, {	-- 0/5 Blood samples collected
+								provider = { "i", 238912 },	-- Tranquilizing Dart
+							}),
+							i(238912),	-- Tranquilizing Dart (PQI!)
+						},
 					}),
 					q(89057, {	-- Pee-Yew de Foxy
 						qg = 234316,	-- Rhubarn
 						coord = { 75.9, 34.6, KARESH },
 						isWeekly = true,
-						groups = { i(238911) },	-- Pheromone Disperser (PQI!)
+						groups = {
+							objective(1, {	-- 0/8 Regal Thorntail doused
+								provider = { "i", 238911 },	-- Pheromone Disperser
+							}),
+							i(238911),	-- Pheromone Disperser (PQI!)
+						},
 					}),
 					q(89212, {	-- Royal Photographer
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(238906) },	-- Appropriated Azerothian Camera (PQI!)
+						groups = {
+							objective(1, {	-- 0/10 Regal Thorntails documented
+								provider = { "i", 238906 },	-- Appropriated Azerothian Camera
+							}),
+							i(238906),	-- Appropriated Azerothian Camera (PQI!)
+						},
 					}),
 					q(85465, {	-- Play Ball
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(238907) },	-- Anima Orb (QI!)
+						groups = {
+							objective(1, {	-- 0/10 Ball caught
+								provider = { "i", 238907 },	-- Anima Orb
+							}),
+							i(238907),	-- Anima Orb (QI!)
+						},
 					}),
 					q(85721, {	-- Killer Instinct
 						qg = 235353,	-- Hemet Nesingwary
 						coord = { 75.8, 34.0, KARESH },
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/1 Thorntail Matriarch retrieved
+								provider = { "n", 233346 },	-- Thorntail Matriarch
+								coord = { 72.0, 30.8, KARESH },
+							}),
+						},
 					}),
 				}),
 				header(HEADERS.AchCriteria, 41809.04, {	-- Lil' Lapbugs
@@ -1653,10 +2833,24 @@ maproot(KHAZ_ALGAR, KARESH, {
 						coord = { 75.8, 33.9, KARESH },
 						isWeekly = true,
 						groups = {
-							o_repeated({
-								i(235914),	-- Chopped Oasis Plants (QI!)
-								o(516304),	-- Lustrous Conker
-								o(516302),	-- Pricklebloom
+							objective(1, {	-- 0/7 Chopped Oasis Plants
+								providers = {
+									{ "i", 235914 },	-- Chopped Oasis Plants
+									{ "o", 516304 },	-- Lustrous Conker
+									{ "o", 516302 },	-- Pricklebloom
+								},
+							}),
+							objective(2, {	-- 0/3 Plant Platter placed
+								providers = {
+									{ "o", 516306 },	-- Plant Platter
+									{ "o", 523779 },	-- Plant Platter
+									{ "o", 523780 },	-- Plant Platter
+								},
+								coords = {
+									{ 73.0, 31.5, KARESH },
+									{ 72.0, 33.4, KARESH },
+									{ 72.9, 34.3, KARESH },
+								},
 							}),
 							-- Exo Note: Objective 2 is "Plant Platter placed". They don't trigger reports (currently?) so I don't know which is which.
 							-- Plant Platter ObjectID: 516306, 523779, 523780. Coords: 73.0, 31.5 / 72.0, 33.5 / 72.9, 34.4
@@ -1666,18 +2860,48 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(229393) },	-- Lapbug Essence (QI!)
+						groups = {
+							objective(2, {	-- 0/10 Lapbug Essence
+								provider = { "i", 229393 },	-- Lapbug Essence
+								coord = { 54.8, 48.0, KARESH },
+								cr = 239835,	-- Enraged Lapbug Shade
+							}),
+						},
 					}),
 					q(85470, {	-- Root Redux
 						qg = 232385,	-- Botanist Alaenra
 						coord = { 75.8, 33.9, KARESH },
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/10 Stuck Lapbugs detangled
+								provider = { "n", 232728 },	-- Stuck Lapbug
+								coord = { 74.0, 31.6, KARESH },
+							}),
+						},
 					}),
 					q(89254, {	-- Shutterbug
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(238933) },	-- Appropriated S.E.L.F.I.E. Camera (PQI!)
+						qi = 238933,	-- Appropriated S.E.L.F.I.E. Camera (PQI!)
+						groups = {
+							objective(1, {	-- 0/1 Bosun photographed
+								provider = { "n", 238180 },	-- Bosun Bonny
+								coord = { 75.8, 32.8, KARESH },
+							}),
+							objective(2, {	-- 0/1 Myrtelle photographed
+								provider = { "n", 238174 },	-- Mysterious Myrtelle
+								coord = { 74.6, 29.4, KARESH },
+							}),
+							objective(3, {	-- 0/1 Chef photographed
+								provider = { "n", 238165 },	-- Le Chef
+								coord = { 74.2, 31.8, KARESH },
+							}),
+							objective(4, {	-- 0/1 Sir Cuteington photographed
+								provider = { "n", 238172 },	-- Sir Cuteington
+								coord = { 71.4, 33.8, KARESH },
+							}),
+						},
 					}),
 				}),
 				header(HEADERS.AchCriteria, 41809.05, {	-- Rays of Sunshine
@@ -1685,24 +2909,48 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 231820,	-- Ve'nari
 						coord = { 75.9, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(238916) },	-- Anima Vacuum (PQI!)
+						qi = 238916,	-- Anima Vacuum (PQI!)
+						groups = {
+							objective(1, {	-- 0/25 Congealed Lumps cleaned
+								provider = { "n", 237066 },	-- Congealed Lump
+							}),
+						},
 					}),
 					q(89065, {	-- Ray-cing for the Future
 						qg = 235353,	-- Hemet Nesingwary
 						coord = { 75.8, 34.0, KARESH },
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/1 Zooming Necroray challenged
+								provider = { "n", 237954 },	-- Zooming Necroray
+								coord = { 77.4, 33.0, KARESH },
+							}),
+						},
 					}),
 					q(89056, {	-- Ray-ket Ball, Redux
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(238915) },	-- Anima Orb (PQI!)
+						groups = {
+							objective(1, {	-- 0/10 Ball caught
+								provider = { "i", 238915 },	-- Anima Orb
+							}),
+							i(238915),	-- Anima Orb (PQI!)
+						},
 					}),
 					q(89197, {	-- Ray Ranching
 						qg =  230736,	-- Om'talad
 						coord = { 75.9, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(238910) },	-- Lasso (QI!)
+						groups = {
+							objective(1, {	-- 0/6 Tranquil Necrorays lassoed
+								provider = { "i", 238910 },	-- Lasso
+							}),
+							objective(2, {	-- 0/6 Lassoed Necrorays delivered
+								provider = { "n", 237925 },	-- Lassoed Necroray
+							}),
+							i(238910),	-- Lasso (QI!)
+						},
 					}),
 				}),
 				header(HEADERS.AchCriteria, 41809.06, {	-- Hard K'arroc
@@ -1710,19 +2958,34 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 234316,	-- Rhubarn
 						coord = { 75.9, 34.6, KARESH },
 						isWeekly = true,
-						groups = { i(238909) },	-- Anima Vacuum (PQI!)
+						groups = {
+							objective(1, {	-- 0/10 Domineering K'arrocs washed
+								provider = { "i", 238909 },	-- Anima Vacuum
+							}),
+							i(238909),	-- Anima Vacuum (PQI!)
+						},
 					}),
 					q(89213, {	-- Flights of Fancy
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(238908) },	-- Appropriated Azerothian Camera (PQI!)
+						groups = {
+							objective(1, {	-- 0/7 Domineering K'arrocs documented
+								provider = { "i", 238908 },	-- Appropriated Azerothian Camera
+							}),
+							i(238908),	-- Appropriated Azerothian Camera (PQI!)
+						},
 					}),
 					q(89238, {	-- Follow-up Appointment
 						qg = 230736,	-- Om'talad
 						coord = { 75.8, 34.2, KARESH },
 						isWeekly = true,
-						groups = { i(238913) },	-- Condenser Disc (PQI!)
+						groups = {
+							objective(1, {	-- 0/8 Domineering K'arrocs shrunk and collected
+								provider = { "i", 238913 },	-- Condenser Disc
+							}),
+							i(238913),	-- Condenser Disc (PQI!)
+						},
 					}),
 					q(86342, {	-- Soaring over K'aresh
 						qg = 230736,	-- Om'talad
@@ -1733,6 +2996,15 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 231820,	-- Ve'nari
 						coord = { 75.8, 34.2, KARESH },
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Ve'nari outside the Oasis
+								provider = { "n", 238577 },	-- Ve'nari
+								coord = { 79.8, 32.4, KARESH },
+							}),
+							objective(3, {	-- 0/1 Void Shield
+								provider = { "i", 237021 },	-- Void Shield
+							}),
+						},
 					}),
 				}),
 				header(HEADERS.AchCriteria, 41809.07, {	-- A Slither of Snakes
@@ -1740,17 +3012,70 @@ maproot(KHAZ_ALGAR, KARESH, {
 						qg = 235353,	-- Hemet Nesingwary
 						coord = { 75.8, 34.0, KARESH },
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/10 Fragrant Dreaming Glory
+								provider = { "i", 237604 },	-- Fragrant Dreaming Glory
+							}),
+							objective(2, {	-- 0/10 Marsh Moss
+								providers = {
+									{ "i", 237757 },	-- Marsh Moss
+									{ "o", 523494 },	-- Marsh Moss
+									{ "o", 523499 },	-- Marsh Moss
+								},
+								coord = { 70.2, 77.5, ZANGARMARSH },
+								crs = {
+									19946,	-- Darkcrest Slaver
+									19947,	-- Darkcrest Sorceress
+								},
+							}),
+							objective(3, {	-- 0/10 Smooth Stone
+								provider = { "i", 237572 },	-- Smooth Stone
+								crs = {
+									17156,	-- Tortured Earth Spirit
+									17157,	-- Shattered Rumbler
+									18062,	-- Enraged Crusher
+								},
+							}),
+						},
 					}),
 					q(88981, {	-- Nesting Upkeep
 						qg = 235353,	-- Hemet Nesingwary
 						coord = { 75.8, 34.0, KARESH },
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/1 Fresh Fragrant Dreaming Glory summoned
+								provider = { "o", 525100 },	-- Fragrant Dreaming Glory
+								coord = { 74.6, 31.2, KARESH },
+							}),
+							objective(2, {	-- 0/1 More Extra Cushiony Moss summoned
+								provider = { "o", 523828 },	-- Extra Cushiony Moss
+								coord = { 74.6, 31.2, KARESH },
+							}),
+							objective(3, {	-- 0/1 Refueled Cozy Heat Lamp summoned
+								provider = { "o", 523829 },	-- Cozy Heat Lamp
+								coord = { 74.6, 31.2, KARESH },
+							}),
+							objective(4, {	-- 0/1 Replacement Guardian Bot summoned
+								provider = { "n", 239957 },	-- Guardian Bot
+								coord = { 74.6, 31.2, KARESH },
+							}),
+							objective(5, {	-- 0/1 For Alt Support
+								provider = { "o", 523827 },	-- Comfy Snake Bed
+								coord = { 74.6, 31.3, KARESH },
+							}),
+						},
 					}),
 					q(88975, {	-- Spooked Slitherin' Snakes
 						qg = 235353,	-- Hemet Nesingwary
 						coord = { 75.8, 34.0, KARESH },
 						isWeekly = true,
-						groups = { i(238914) },	-- Hemet's Soothin' Flute (QI!)
+						qi = 238914,	-- Hemet's Soothin' Flute (PQI!)
+						groups = {
+							objective(1, {	-- 0/15 Agitated Snake soothed
+								provider = { "n", 240011 },	-- Agitated Snake
+								coord = { 75.0, 32.8, KARESH },
+							}),
+						},
 					}),
 				}),
 			},
@@ -1783,9 +3108,16 @@ maproot(KHAZ_ALGAR, KARESH, {
 				qg = 241624,	-- Shad'anis
 				coord = { 50.4, 36.3, KARESH },
 				groups = {
-					o(543787, {	-- Phase Energy
+					objective(1, {	-- 0/4 Untethered Observers slain
+						provider = { "n", 241640 },	-- Untethered Observer
+						coord = { 49.4, 36.2, KARESH },
+					}),
+					objective(2, {	-- 0/1 Phase Energy
+						providers = {
+							{ "i", 244042 },	-- Phase Energy
+							{ "o", 543787 },	-- Phase Energy
+						},
 						coord = { 49.1, 37.8, KARESH },
-						groups = { i(244042) },	-- Phase Energy (QI!)
 					}),
 				},
 			}),
@@ -1793,6 +3125,12 @@ maproot(KHAZ_ALGAR, KARESH, {
 				sourceQuests = { 89344 },	-- What Doesn't See You
 				qg = 241624,	-- Shad'anis
 				coord = { 50.4, 36.3, KARESH },
+				groups = {
+					objective(1, {	-- 0/1 Netherdeath slain within Untethered Space
+						provider = { "n", 241673 },	-- Netherdeath <Untethered Horror>
+						coord = { 48.0, 40.4, KARESH },
+					}),
+				},
 			}),
 			q(91093, {	-- More Than Just a Phase
 				qgs = {
@@ -1805,6 +3143,22 @@ maproot(KHAZ_ALGAR, KARESH, {
 				},
 				isWeekly = true,
 				groups = {
+					objective(1, {	-- 0/100% Complete Phase Diving activities
+						providers = {
+							{ "n", 231229 },	-- Korgoth the Hungerer
+							{ "n", 232108 },	-- Morgil the Netherspawn
+							{ "n", 232182 },	-- Prototype Mk-V
+							{ "n", 232199 },	-- Xarran the Binder
+							{ "n", 235104 },	-- The Wallbreaker
+							{ "n", 232111 },	-- The Nightreaver
+							{ "n", 232189 },	-- Revenant of the Wasteland
+							{ "n", 234845 },	-- Sthaarbs <the Mindroiler>
+							{ "n", 240967 },	-- Soroth Miasmawrath
+							{ "n", 232006 },	-- Sha'ryth the Cursed
+							{ "n", 232127 },	-- Orith the Dreadful
+							{ "n", 234970 },	-- Miasmawrath
+						},
+					}),
 					-- The only observed source of this currency is this repeatable quest
 					currency(3303),	-- Untethered Coin
 					i(255676),	-- Phase Diver's Cache
@@ -1823,6 +3177,18 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 84967 },	-- The Shadowguard Shattered
 					qg = 230159,	-- Om'fennad
 					coord = { 54.4, 63.7, KARESH },
+					groups = {
+						objective(1, {	-- 0/8 Dunes cleared
+							providers = {
+								{ "n", 230293 },	-- Dustback Burrower
+								{ "n", 230906 },	-- Siltwing Hunter
+							},
+							coords = {
+								{ 53.8, 59.0, KARESH },
+								{ 59.6, 53.8, KARESH },
+							},
+						}),
+					},
 				}),
 				q(84741, {	-- Signs in the Sands
 					sourceQuests = {
@@ -1832,7 +3198,12 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 230159,	-- Om'fennad
 					coord = { 54.4, 63.7, KARESH },
 					groups = {
-						o(469681, {	-- Footprints
+						objective(1, {	-- 0/1 Catch up with Om'fennad
+							provider = { "n", 230159 },	-- Om'fennad
+							coord = { 54.4, 63.6, KARESH },
+						}),
+						objective(2, {	-- 0/1 Footprints investigated
+							provider = { "o", 469681 },	-- Footprints
 							coord = { 57.6, 54.0, KARESH },
 						}),
 					},
@@ -1847,8 +3218,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 230233,	-- Shahata
 					coord = { 76.4, 55.3, KARESH },
 					groups = {
-						o(477249, {	-- Stolen Supplies
-							i(237038),	-- Shahata's Supplies (QI!)
+						objective(1, {	-- 0/6 Shahata's Supplies
+							providers = {
+								{ "i", 237038 },	-- Shahata's Supplies
+								{ "o", 477249 },	-- Stolen Supplies
+							},
 						}),
 					},
 				}),
@@ -1856,6 +3230,16 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 84759 },	-- Ill-met in Starlight
 					qg = 230233,	-- Shahata
 					coord = { 76.4, 55.3, KARESH },
+					groups = {
+						objective(1, {	-- 0/1 Soulbinder Sabeel slain
+							provider = { "n", 230984 },	-- Soulbinder Sabeel
+							coord = { 76.6, 51.0, KARESH },
+						}),
+						objective(2, {	-- 0/1 Duelist Xaheen slain
+							provider = { "n", 230985 },	-- Duelist Xaheen
+							coord = { 75.8, 48.0, KARESH },
+						}),
+					},
 				}),
 				q(84762, {	-- We Are Our Words
 					sourceQuests = {
@@ -1865,9 +3249,12 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 230233,	-- Shahata
 					coord = { 76.3, 55.3, KARESH },
 					groups = {
-						o(469724, {	-- Damaged Echo Surveyor
+						objective(4, {	-- 0/1 Damaged Echo Surveyor
+							providers = {
+								{ "i", 237127 },	-- Damaged Echo Surveyor
+								{ "o", 469724 },	-- Damaged Echo Surveyor
+							},
 							coord = { 76.4, 55.2, KARESH },
-							groups = { i(237127) },	-- Damaged Echo Surveyor (QI!)
 						}),
 					},
 				}),
@@ -1875,12 +3262,20 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 84762 },	-- We Are Our Words
 					qg = 230233,	-- Shahata
 					coord = { 76.4, 55.2, KARESH },
+					groups = {
+						objective(1, {	-- 0/1 Commandeer Om'fennad's Barge
+							provider = { "n", 233194 },	-- Om'fennad's Barge
+						}),
+					},
 				}),
 				q(84765, {	-- Of Bonds and Boughs
 					sourceQuests = { 84820 },	-- By Oath and Blood
 					qg = 230159,	-- Om'fennad
 					coord = { 73.8, 53.3, KARESH },
 					groups = {
+						objective(1, {	-- 0/1 Incense lit
+							provider = { "n", 237799 },	-- Incense
+						}),
 						i(245715),	-- Cinch of the First Oath
 						i(245713),	-- Cord of the First Oath
 						i(245716),	-- Girdle of the First Oath
@@ -1893,11 +3288,23 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 84967 },	-- The Shadowguard Shattered
 					qg = 232498,	-- Associate Xy'nell
 					coord = { 50.5, 38.8, KARESH_TAZAVESH },
+					groups = {
+						objective(1, {	-- 0/8 Crates broken
+							provider = { "o", 476259 },	-- Broker Crate
+							coord = { 55.3, 37.7, KARESH_TAZAVESH },
+						}),
+					},
 				}),
 				q(85430, {	-- Mandatory Time Off
 					sourceQuests = { 84967 },	-- The Shadowguard Shattered
 					qg = 232498,	-- Associate Xy'nell
 					coord = { 50.5, 38.8, KARESH_TAZAVESH },
+					groups = {
+						objective(2, {	-- 0/7 Illusion Devices placed
+							provider = { "n", 232507 },	-- Illusion Device
+							coord = { 57.0, 37.2, KARESH_TAZAVESH },
+						}),
+					},
 				}),
 				q(85431, {	-- Drain Their Resources
 					sourceQuests = {
@@ -1906,7 +3313,13 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 					qg = 232498,	-- Associate Xy'nell
 					coord = { 50.5, 38.8, KARESH_TAZAVESH },
-					groups = { i(232609) },	-- Overflowing Anima Core (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Overflowing Anima Core
+							provider = { "i", 232609 },	-- Overflowing Anima Core
+							coord = { 23.2, 37.0, KARESH_TAZAVESH },
+							cr = 232500,	-- Respleth the Hungerer
+						}),
+					},
 				}),
 				q(85432, {	-- Confuse Their Contacts
 					sourceQuests = {
@@ -1924,12 +3337,26 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 					qg = 232498,	-- Associate Xy'nell
 					coord = { 50.5, 38.8, KARESH_TAZAVESH },
+					groups = {
+						objective(2, {	-- 0/1 Speak to Associate Xy'nell
+							provider = { "n", 232498 },	-- Associate Xy'nell
+							coord = { 50.4, 38.8, KARESH_TAZAVESH },
+						}),
+						objective(3, {	-- 0/1 Speak to Port Authority Zo'rau
+							provider = { "n", 232548 },	-- Port Authority Zo'rau
+							coord = { 34.8, 57.8, KARESH_TAZAVESH },
+						}),
+					},
 				}),
 				q(85434, {	-- On a Technicality
 					sourceQuests = { 85433 },	-- Eyes on Us
 					qg = 232498,	-- Associate Xy'nell
 					coord = { 50.5, 38.8, KARESH_TAZAVESH },
 					groups = {
+						objective(2, {	-- 0/1 Coordinator Xy'thir defeated
+							provider = { "n", 232508 },	-- Coordinator Xy'thir
+							coord = { 52.6, 38.0, KARESH_TAZAVESH },
+						}),
 						i(245718),	-- Breeches of the Auditbreaker
 						i(245719),	-- Greaves of the Auditbreaker
 						i(245720),	-- Legguards of the Auditbreaker
@@ -1947,7 +3374,13 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 90972 },	-- A Common Cause
 					qg = 240842,	-- Leona Darkstrider
 					coord = { 59.3, 24.2, KARESH },
-					groups = { i(239074) },	-- Void Lure (PQI!)
+					qi = 239074,	-- Void Lure (PQI!)
+					groups = {
+						objective(3, {	-- 0/1 Ramon'ta the Insatiable defeated
+							provider = { "n", 237750 },	-- Ramon'ta the Insatiable
+							coord = { 57.2, 18.4, KARESH },
+						}),
+					},
 				}),
 				q(89323, {	-- Wasted Lands
 					sourceQuests = { 86786 },	-- The Void Hunter
@@ -1959,9 +3392,25 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 242179,	-- Adarus Duskblaze
 					coord = { 79.0, 53.4, KARESH },
 					groups = {
-						i(239155),	-- Key of the Dark Sun (QI!)
-						i(239153),	-- Key of the Eternal Night (QI!)
-						i(239154),	-- Key of the Waning Moon (QI!)
+						objective(1, {	-- 0/1 Key of the Eternal Night
+							provider = { "i", 239153 },	-- Key of the Eternal Night
+							coord = { 79.6, 46.6, KARESH },
+							cr = 237788,	-- Relictor Lay'sha
+						}),
+						objective(2, {	-- 0/1 Key of the Waning Moon
+							provider = { "i", 239154 },	-- Key of the Waning Moon
+							coord = { 80.0, 51.4, KARESH },
+							cr = 237789,	-- Relictor Qunash'i
+						}),
+						objective(3, {	-- 0/1 Key of the Dark Sun
+							provider = { "i", 239155 },	-- Key of the Dark Sun
+							coord = { 77.0, 50.8, KARESH },
+							cr = 237790,	-- Relictor Efrat
+						}),
+						objective(8, {	-- 0/1 Pole 3 Deactivated
+							provider = { "o", 527744 },	-- K'areshi Fragment
+							coord = { 79.0, 53.4, KARESH },
+						}),
 					},
 				}),
 				q(89325, {	-- The Void Confluence
@@ -2003,11 +3452,27 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 84967 },	-- The Shadowguard Shattered
 					qg = 246601,	-- Researcher Essarae
 					coord = { 59.9, 29.1, KARESH },
-					groups = { i(246244) },	-- Phase-Altered Essence (QI!)
+					groups = {
+						objective(2, {	-- 0/5 Phase-Altered Essence
+							provider = { "i", 246244 },	-- Phase-Altered Essence
+							coord = { 56.6, 23.8, KARESH },
+							cr = 246608,	-- Phase-Lost Creeper
+						}),
+						objective(3, {	-- 0/1 Use the Phase Conduit to return to K'aresh
+							provider = { "n", 247428 },	-- Leaving Phase Diving
+						}),
+					},
 				}),
 				q(91454, {	-- Phase-Lost Adventurer
 					sourceQuests = { 84967 },	-- The Shadowguard Shattered
 					provider = { "i", 246589 },	-- Half-Digested Journal (QS!)
+					groups = {
+						objective(1, {	-- 0/1 Half-Digested Journal
+							provider = { "i", 246589 },	-- Half-Digested Journal
+							coord = { 56.6, 23.8, KARESH },
+							cr = 246608,	-- Phase-Lost Creeper
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.AchCriteria, 42739.05, {	-- Chasing Echoes
@@ -2015,21 +3480,32 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 84967 },	-- The Shadowguard Shattered
 					qg = 231314,	-- Om'dalan
 					coord = { 51.9, 64.8, KARESH },
-					groups = { i(229969) },	-- Flickering Essence (QI!)
+					groups = {
+						objective(1, {	-- 0/6 Flickering Essence
+							provider = { "i", 229969 },	-- Flickering Essence
+							crs = {
+								231164,	-- Entropic Soul
+								231167,	-- Hollow Reflection
+							},
+						}),
+					},
 				}),
 				q(85007, {	-- Extended Reach
 					sourceQuests = { 84967 },	-- The Shadowguard Shattered
 					qg = 231314,	-- Om'dalan
 					coord = { 51.9, 64.8, KARESH },
 					groups = {
-						o(467522, {	-- Nether Reader
-							coord = { 52.2, 69.5, KARESH },
-						}),
-						o(504074, {	-- Nether Reader
-							coord = { 52.0, 63.2, KARESH },
-						}),
-						o(504075, {	-- Nether Reader
-							coord = { 49.9, 64.8, KARESH },
+						objective(1, {	-- 0/3 Nether reading documented
+							providers = {
+								{ "o", 504074 },	-- Nether Reader
+								{ "o", 504075 },	-- Nether Reader
+								{ "o", 467522 },	-- Nether Reader
+							},
+							coords = {
+								{ 52.0, 63.2, KARESH },
+								{ 49.9, 64.8, KARESH },
+								{ 52.2, 69.5, KARESH },
+							},
 						}),
 					},
 				}),
@@ -2055,8 +3531,12 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 84967 },	-- The Shadowguard Shattered
 					qg = 231314,	-- Om'dalan
 					coord = { 51.0, 68.3, KARESH },
+					qi = 230730,	-- Nether Tuner (PQI!)
 					groups = {
-						i(230730),	-- Nether Tuner (PQI!)
+						objective(1, {	-- 0/6 Flickering Ephemera tested
+							provider = { "n", 230847 },	-- Flickering Ephemera
+							coord = { 51.4, 67.0, KARESH },
+						}),
 						--
 						i(245705),	-- Amulet of Final Charge
 						i(245706),	-- Echo Pendant of K'aresh
@@ -2069,8 +3549,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 231162,	-- Driruj
 					coord = { 76.7, 34.3, KARESH },
 					groups = {
-						o(469901, {	-- Void Glass Node
-							i(229892),	-- Void Glass Sample (QI!)
+						objective(1, {	-- 0/6 Void Glass Sample
+							providers = {
+								{ "i", 229892 },	-- Void Glass Sample
+								{ "o", 469901 },	-- Void Glass Node
+							},
 						}),
 					},
 				}),
@@ -2079,20 +3562,33 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 231162,	-- Driruj
 					coord = { 76.7, 34.3, KARESH },
 					groups = {
-						i(229901),	-- Krolusk Husk (QI!)
-						i(229900),	-- Softly Swirling Mote (QI!)
+						objective(1, {	-- 0/4 Softly Swirling Mote
+							provider = { "i", 229900 },	-- Softly Swirling Mote
+							coord = { 78.2, 33.6, KARESH },
+							cr = 231024,	-- Dune Wyrm
+						}),
+						objective(2, {	-- 0/6 Krolusk Husk
+							provider = { "i", 229901 },	-- Krolusk Husk
+							crs = {
+								230359,	-- Gritshell Krolusk
+								234858,	-- Sand Strider
+							},
+						}),
 					},
 				}),
 				q(84974, {	-- Shards of Hope
 					sourceQuests = { 84973 },	-- Of Motes and Husks
 					qg = 231162,	-- Driruj
 					coord = { 76.7, 34.3, KARESH },
+					qi = 236411,	-- Mana Matrix (PQI!)
 					groups = {
-						i(236411),	-- Mana Matrix (PQI!)
-						--
-						o(473920, {	-- Void-infused Shard
-							i(229959),	-- Void-Infused Shard (QI!)
+						objective(1, {	-- 0/20 Void-Infused Shard
+							providers = {
+								{ "i", 229959 },	-- Void-Infused Shard
+								{ "o", 473920 },	-- Void-infused Shard
+							},
 						}),
+						--
 					},
 				}),
 				q(85018, {	-- Packets of Promises
@@ -2100,9 +3596,16 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 231162,	-- Driruj
 					coord = { 76.7, 34.3, KARESH },
 					groups = {
-						o(470057, {	-- Satchel of Seeds
+						objective(1, {	-- 0/1 Talk to Driruj outside the eco-dome
+							provider = { "n", 231416 },	-- Driruj
+							coord = { 78.8, 32.4, KARESH },
+						}),
+						objective(2, {	-- 0/1 Satchel of Seeds
+							providers = {
+								{ "i", 229905 },	-- Satchel of Seeds
+								{ "o", 470057 },	-- Satchel of Seeds
+							},
 							coord = { 79.0, 32.5, KARESH },
-							groups = { i(229905) },	-- Satchel of Seeds (QI!)
 						}),
 						--
 						i(245722),	-- Iridescent Huskjerkin
@@ -2118,17 +3621,28 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 231422,	-- Outcast Hizfran
 					coord = { 77.7, 39.8, KARESH },
 					groups = {
-						o(469979, {	-- K'areshi Priest's Bowl
+						objective(1, {	-- 0/1 Ways of the Priesthood
+							providers = {
+								{ "i", 229893 },	-- Ways of the Priesthood
+								{ "o", 469911 },	-- Ways of the Priesthood
+							},
+							coord = { 81.0, 49.9, KARESH },
+						}),
+						objective(2, {	-- 0/1 Scepter of Priesthood
+							provider = { "i", 229895 },	-- Scepter of Priesthood
+							coord = { 79.4, 47.8, KARESH },
+							cr = 234847,	-- Oathspeaker Al'joul
+						}),
+						objective(3, {	-- 0/1 K'areshi Priest's Bowl
+							providers = {
+								{ "i", 229902 },	-- K'areshi Priest's Bowl
+								{ "o", 469979 },	-- K'areshi Priest's Bowl
+							},
 							coord = { 80.0, 47.6, KARESH },
-							groups = { i(229902) },	-- K'areshi Priest's Bowl (QI!)
 						}),
 						i(229895, {	-- Scepter of Priesthood (QI!)
 							coord = { 79.6, 48.0, KARESH },
 							cr = 234847,	-- Oathspeaker Al'joul
-						}),
-						o(469911, {	-- Ways of the Priesthood
-							coord = { 81.0, 49.9, KARESH },
-							groups = { i(229893) },	-- Ways of the Priesthood (QI!)
 						}),
 					},
 				}),
@@ -2137,6 +3651,14 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 231422,	-- Outcast Hizfran
 					coord = { 77.7, 39.8, KARESH },
 					groups = {
+						objective(1, {	-- 0/20 Blood of K'aresh Deposit
+							providers = {
+								{ "i", 229970 },	-- Blood of K'aresh Deposit
+								{ "o", 473973 },	-- Blood of K'aresh
+							},
+							coord = { 74.1, 41.0, KARESH },
+							cr = 234858,	-- Sand Strider
+						}),
 						o(473973, {	-- Blood of K'aresh
 							coords = {
 								{ 72.0, 41.7, KARESH },
@@ -2166,6 +3688,18 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 231699,	-- Outcast Hizfran
 					coord = { 77.9, 39.3, KARESH },
 					groups = {
+						objective(1, {	-- 0/1 Void of Shame slain
+							provider = { "n", 231735 },	-- Void of Shame
+							coord = { 77.6, 54.2, KARESH },
+						}),
+						objective(2, {	-- 0/1 Void of Doubt slain
+							provider = { "n", 231734 },	-- Void of Doubt
+							coord = { 81.0, 48.6, KARESH },
+						}),
+						objective(3, {	-- 0/1 Void of Falter slain
+							provider = { "n", 231736 },	-- Void of Falter
+							coord = { 80.6, 52.4, KARESH },
+						}),
 						i(245708),	-- Epaulets of the Exiled Vow
 						i(245710),	-- Mantle of the Exiled Vow
 						i(245709),	-- Shoulderguards of the Exiled Vow
@@ -2178,17 +3712,45 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 84967 },	-- The Shadowguard Shattered
 					qg = 232351,	-- Trader Ba'kril
 					coord = { 43.8, 52.3, KARESH_TAZAVESH },
+					groups = {
+						objective(1, {	-- 0/1 Azerite Powder infused
+							provider = { "o", 476306 },	-- Azerite Powder
+							coord = { 44.1, 52.4, KARESH_TAZAVESH },
+						}),
+						objective(2, {	-- 0/1 Mana Cell Energy infused
+							provider = { "o", 476302 },	-- Mana Cell Energy
+							coord = { 44.1, 52.4, KARESH_TAZAVESH },
+						}),
+						objective(3, {	-- 0/1 Void Essence infused
+							provider = { "o", 476313 },	-- Void Essence
+							coord = { 44.1, 52.4, KARESH_TAZAVESH },
+						}),
+					},
 				}),
 				q(85384, {	-- Market Research
 					sourceQuests = { 85383 },	-- Applied Mixology
 					qg = 232351,	-- Trader Ba'kril
 					coord = { 43.8, 52.3, KARESH_TAZAVESH },
+					groups = {
+						objective(2, {	-- 0/1 Riftwalker Ailaya tests drink
+							provider = { "n", 232733 },	-- Riftwalker Ailaya <Trainee>
+							coord = { 31.8, 44.0, KARESH_TAZAVESH },
+						}),
+						objective(3, {	-- 0/1 Drink tested on Bakishroth
+							provider = { "n", 232393 },	-- Bakishroth
+							coord = { 44.8, 63.0, KARESH_TAZAVESH },
+						}),
+					},
 				}),
 				q(85394, {	-- An Eye for Trouble
 					sourceQuests = { 85384 },	-- Market Research
 					qg = 232351,	-- Trader Ba'kril
 					coord = { 43.8, 52.3, KARESH_TAZAVESH },
 					groups = {
+						objective(1, {	-- 0/1 Bakishroth the Empowered slain
+							provider = { "n", 232394 },	-- Bakishroth the Empowered
+							coord = { 59.2, 46.6, KARESH_TAZAVESH },
+						}),
 						i(245736),	-- Unstable Sample Armplates
 						i(245734),	-- Unstable Sample Bindings
 						i(245735),	-- Unstable Sample Bracers
@@ -2211,13 +3773,33 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 85053 },	-- Obtaining Permits
 					qg = 232008,	-- Cartel Boss Xy'eolm
 					coord = { 50.2, 19.3, KARESH_TAZAVESH },
-					groups = { i(244847) },	-- Aftermarket Ledger (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Aftermarket Ledger (Provided)
+							provider = { "i", 244847 },	-- Aftermarket Ledger (Provided)
+						}),
+					},
 				}),
 				q(85055, {	-- Expired Goods
 					sourceQuests = { 85054 },	-- Articles of Acquisition
 					qg = 232057,	-- Vaultkeeper Xy'vez
 					coord = { 44.8, 35.7, KARESH_TAZAVESH },
 					groups = {
+						objective(1, {	-- 0/1 Return a mount
+							provider = { "o", 547551 },	-- Pile of Treasures
+							coord = { 45.0, 36.1, KARESH_TAZAVESH },
+						}),
+						objective(2, {	-- 0/1 Return a weapon
+							provider = { "o", 547550 },	-- Pile of Weapons
+							coord = { 44.9, 36.2, KARESH_TAZAVESH },
+						}),
+						objective(3, {	-- 0/1 Return a trinket
+							provider = { "o", 547552 },	-- Pile of Trash
+							coord = { 45.1, 35.8, KARESH_TAZAVESH },
+						}),
+						objective(4, {	-- 0/1 Return a weapon
+							provider = { "o", 547550 },	-- Pile of Weapons
+							coord = { 44.9, 36.2, KARESH_TAZAVESH },
+						}),
 						i(245728),	-- Voidmarket Negotiator's Gauntlets
 						i(245726),	-- Voidmarket Negotiator's Gloves
 						i(245727),	-- Voidmarket Negotiator's Grips
@@ -2231,8 +3813,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 234216,	-- Assistant Engineer Om'vek
 					coord = { 49.9, 57.5, KARESH },
 					groups = {
-						o(500591, {	-- Firebud
-							i(233009),	-- Firebud Pollen (QI!)
+						objective(1, {	-- 0/8 Firebud Pollen
+							providers = {
+								{ "i", 233009 },	-- Firebud Pollen
+								{ "o", 500591 },	-- Firebud
+							},
 						}),
 					},
 				}),
@@ -2245,8 +3830,12 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 86200 },	-- Give me Fire
 					qg = 234216,	-- Assistant Engineer Om'vek
 					coord = { 49.9, 57.5, KARESH },
+					qi = 233028,	-- Flamethrower (PQI!)
 					groups = {
-						i(233028),	-- Flamethrower (PQI!)
+						objective(1, {	-- 0/8 Glutted Creeper slain
+							provider = { "n", 234282 },	-- Glutted Creeper
+							coord = { 46.6, 63.6, KARESH },
+						}),
 						--
 						i(245711),	-- Ring of Blooming Flame
 						i(245712),	-- Terraformer's Seal
@@ -2258,11 +3847,22 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 84967 },	-- The Shadowguard Shattered
 					qg = 233500,	-- Om'taha
 					coord = { 57.0, 57.3, KARESH },
+					groups = {
+						objective(1, {	-- 0/1 Om'baladh found
+							provider = { "n", 234259 },	-- Om'baladh
+						}),
+					},
 				}),
 				q(85239, {	-- A New Devouring
 					sourceQuests = { 85238 },	-- Stranger on the Steps
 					qg = 233500,	-- Om'taha
 					coord = { 57.0, 57.3, KARESH },
+					groups = {
+						objective(1, {	-- 0/3 Siphoning Staves destroyed
+							provider = { "o", 500376 },	-- Siphoning Stave
+							coord = { 57.2, 59.7, KARESH },
+						}),
+					},
 				}),
 				q(85240, {	-- Only Hunger Remains
 					sourceQuests = { 85238 },	-- Stranger on the Steps
@@ -2276,12 +3876,26 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 					qg = 233500,	-- Om'taha
 					coord = { 59.5, 60.5, KARESH },
+					groups = {
+						objective(1, {	-- 0/1 Issam the Unraveler slain
+							provider = { "n", 233578 },	-- Issam the Unraveler
+							coord = { 60.4, 62.4, KARESH },
+						}),
+					},
 				}),
 				q(86193, {	-- Life for Life
 					sourceQuests = { 85241 },	-- A Once-Proud Priest
 					qg = 233500,	-- Om'taha
 					coord = { 59.5, 60.5, KARESH },
 					groups = {
+						objective(1, {	-- 0/1 Unbind Om'taha
+							provider = { "n", 234261 },	-- Om'taha
+							coord = { 59.4, 60.4, KARESH },
+						}),
+						objective(2, {	-- 0/3 Arcane Infuser destroyed
+							provider = { "o", 500234 },	-- Arcane Infuser
+							coord = { 59.6, 60.8, KARESH },
+						}),
 						i(245737),	-- Ritualbreaker's Band
 						i(245738),	-- Seal of the Shattered Dome
 					},
@@ -2293,13 +3907,36 @@ maproot(KHAZ_ALGAR, KARESH, {
 				sourceQuests = { 84967 },	-- The Shadowguard Shattered
 				qg = 238255,	-- Constable Zo'ardaz
 				coord = { 48.6, 57.8, KARESH_TAZAVESH },
+				groups = {
+					objective(1, {	-- 0/1 Use a warrant key and eliminate a warrant target
+						providers = {
+							{ "n", 238135 },	-- Shatterpulse
+							{ "n", 238536 },	-- Hollowbane
+							{ "n", 241956 },	-- Arcana-Monger So'zer
+							{ "n", 238384 },	-- Xy'vox the Twisted
+							{ "n", 238540 },	-- Grubber
+							{ "n", 241920 },	-- Purple Peat
+						},
+					}),
+				},
 			}),
 			header(HEADERS.Quest, 89490, {	-- Warrant: Arcana-Monger So'zer
 				q(89490, {	-- Warrant: Arcana-Monger So'zer
 					qg = 241951,	-- Warrant: Arcana-Monger So'zer
 					coord = { 48.4, 59.0, KARESH_TAZAVESH },
 					isMonthly = true,	-- unflagged after completing 4 warrants
-					groups = { i(239314) },	-- Arcane Lure (QS!)
+					groups = {
+						objective(1, {	-- 0/1 Charged Crystal
+							provider = { "i", 239607 },	-- Charged Crystal
+						}),
+						objective(2, {	-- 0/1 Smuggler's Mark
+							provider = { "i", 239484 },	-- Smuggler's Mark
+						}),
+						objective(3, {	-- 0/1 Arcane Runed Sigil
+							provider = { "i", 239564 },	-- Arcane Runed Sigil
+						}),
+						i(239314),	-- Arcane Lure (QS!)
+					},
 				}),
 				q(90081, {	-- Arcane Runed Sigil
 					description = "This quest is available during 'Warrant: Arcana-Monger So'zer'.",
@@ -2310,7 +3947,9 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 					repeatable = true,
 					groups = {
-						i(245740),	-- Etched Fragment (QI!)
+						objective(1, {	-- 0/24 Etched Fragment
+							provider = { "i", 245740 },	-- Etched Fragment
+						}),
 						--
 						i(239564),	-- Arcane Runed Sigil (QI!) (Reward, required for the Warrant)
 					},
@@ -2321,8 +3960,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 					coord = { 48.0, 57.4, KARESH },
 					repeatable = true,
 					groups = {
-						o(528358, {	-- Uncharged Crystal
-							i(239446),	-- Uncharged Crystal (QI!)
+						objective(3, {	-- 0/1 Uncharged Crystal
+							providers = {
+								{ "i", 239446 },	-- Uncharged Crystal
+								{ "o", 528358 },	-- Uncharged Crystal
+							},
 						}),
 						--
 						i(239607),	-- Charged Crystal (QI!) (Reward, required for the Warrant)
@@ -2346,6 +3988,15 @@ maproot(KHAZ_ALGAR, KARESH, {
 				q(90127, {	-- Eliminate Arcana-Monger So'zer
 					provider = { "i", 239314 },	-- Arcane Lure (QS!)
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/1 Eliminate Arana-Monger So'zer
+							provider = { "n", 241956 },	-- Arcana-Monger So'zer
+							coord = { 34.8, 36.4, KARESH_TAZAVESH },
+						}),
+						objective(2, {	-- 0/1 Arcane Lure
+							provider = { "i", 239314 },	-- Arcane Lure
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.Quest, 87405, {	-- Warrant: Grubber
@@ -2353,7 +4004,18 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 238548,	-- Warrant: Grubber
 					coord = { 48.5, 58.8, KARESH_TAZAVESH },
 					isMonthly = true,	-- unflagged after completing 4 warrants
-					groups = { i(236967) },	-- Grubber Lure (QS!)
+					groups = {
+						objective(1, {	-- 0/1 Basket of Zo'kita Fruit
+							provider = { "i", 236962 },	-- Basket of Zo'kita Fruit
+						}),
+						objective(2, {	-- 0/1 A Dozen Veilshards
+							provider = { "i", 237352 },	-- A Dozen Veilshards
+						}),
+						objective(3, {	-- 0/1 Flavorful Scraps
+							provider = { "i", 236966 },	-- Flavorful Scraps
+						}),
+						i(236967),	-- Grubber Lure (QS!)
+					},
 				}),
 				q(87548, {	-- A Dozen Veilshards
 					description = "This quest is available during 'Warrant: Grubber'.\nFind and prod a Thieving Scurrier so it will lead you to the stash of Stolen Veilshards.",
@@ -2362,8 +4024,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 					repeatable = true,
 					cr = 239005,	-- Thieving Scurrier
 					groups = {
-						o(519856, {	-- Stolen Veilshard
-							i(237266),	-- Stolen Veilshard (QI!)
+						objective(1, {	-- 0/12 Stolen Veilshard
+							providers = {
+								{ "i", 237266 },	-- Stolen Veilshard
+								{ "o", 519856 },	-- Stolen Veilshard
+							},
 						}),
 						--
 						i(237352),	-- A Dozen Veilshards (QI!) (Reward, required for the Warrant)
@@ -2374,10 +4039,13 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 238474,	-- Zo'kita
 					coord = { 52.4, 57.8, KARESH_TAZAVESH },
 					repeatable = true,
+					qi = 237009,	-- Zo'kita Safety Gear (PQI!)
 					groups = {
-						i(237009),	-- Zo'kita Safety Gear (PQI!)
-						o(517389, {	-- Zo'kita Fruit
-							i(236972),	-- Freshly Picked Zo'kita (QI!)
+						objective(1, {	-- 0/8 Freshly Picked Zo'kita
+							providers = {
+								{ "i", 236972 },	-- Freshly Picked Zo'kita
+								{ "o", 517389 },	-- Zo'kita Fruit
+							},
 						}),
 						--
 						i(236962),	-- Basket of Zo'kita Fruit (QI!) (Reward, required for the Warrant)
@@ -2389,12 +4057,17 @@ maproot(KHAZ_ALGAR, KARESH, {
 					coord = { 68.6, 42.5, KARESH_TAZAVESH },
 					repeatable = true,
 					groups = {
-						o_repeated({	-- Tazavesh Trash
-							i(237022),	-- Discarded Items (QI!)
-							o(517405),	-- Tazavesh Trash
-							o(517407),	-- Tazavesh Trash
-							o(517410),	-- Tazavesh Trash
-							o(517000),	-- Tazavesh Trash
+						objective(1, {	-- 0/24 Discarded Items
+							providers = {
+								{ "i", 237022 },	-- Discarded Items
+								{ "o", 517405 },	-- Tazavesh Trash
+								{ "o", 517407 },	-- Tazavesh Trash
+								{ "o", 517410 },	-- Tazavesh Trash
+								{ "o", 517000 },	-- Tazavesh Trash
+							},
+						}),
+						objective(2, {	-- 0/1 Essence Scanner
+							provider = { "i", 236766 },	-- Essence Scanner
 						}),
 						i(236966),	-- Flavorful Scraps (QI!) (Reward, required for the Warrant)
 					},
@@ -2402,6 +4075,15 @@ maproot(KHAZ_ALGAR, KARESH, {
 				q(90126, {	-- Eliminate Grubber
 					provider = { "i", 236967 },	-- Grubber Lure (QS!)
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/1 Eliminate Grubber
+							provider = { "n", 238540 },	-- Grubber
+							coord = { 70.6, 57.0, KARESH_TAZAVESH },
+						}),
+						objective(2, {	-- 0/1 Grubber Lure
+							provider = { "i", 236967 },	-- Grubber Lure
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.Quest, 87343, {	-- Warrant: Hollowbane
@@ -2409,18 +4091,32 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 238269,	-- Warrant: Hollowbane
 					coord = { 48.5, 58.1, KARESH_TAZAVESH },
 					isMonthly = true,	-- unflagged after completing 4 warrants
-					groups = { i(236957) },	-- Hollowbane Portal Key (QS!)
+					groups = {
+						objective(1, {	-- 0/1 Pile of Voidbane Gems
+							provider = { "i", 235917 },	-- Pile of Voidbane Gems
+						}),
+						objective(2, {	-- 0/1 Umbral Facade
+							provider = { "i", 236688 },	-- Umbral Facade
+						}),
+						objective(3, {	-- 0/1 A Bag of Veilshards
+							provider = { "i", 237354 },	-- A Bag of Veilshards
+						}),
+						i(236957),	-- Hollowbane Portal Key (QS!)
+					},
 				}),
 				q(87597, {	-- A Bag of Veilshards
 					description = "This quest is available during 'Warrant: Hollowbane'.\nFind and prod a Thieving Scurrier so it will lead you to the stash of Stolen Veilshards.",
 					qg = 238486,	-- Citizen Om'sto
 					coord = { 46.6, 50.3, KARESH_TAZAVESH },
 					repeatable = true,
+					qi = 237356,	-- Vermin Attuned Optic-Visualizer (PQI!)
 					groups = {
-						o(519856, {	-- Stolen Veilshard
-							i(237353),	-- Om'sto's Veilshards (QI!)
+						objective(1, {	-- 0/18 Om'sto's Veilshards
+							providers = {
+								{ "i", 237353 },	-- Om'sto's Veilshards
+								{ "o", 519856 },	-- Stolen Veilshard
+							},
 						}),
-						i(237356),	-- Vermin Attuned Optic-Visualizer (PQI!)
 						--
 						i(237354),	-- A Bag of Veilshards (QI!) (Reward, required for the Warrant)
 					},
@@ -2431,6 +4127,38 @@ maproot(KHAZ_ALGAR, KARESH, {
 					coord = { 53.9, 26.9, KARESH },
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/20 Voidbane Gem
+							providers = {
+								{ "i", 236407 },	-- Voidbane Gem
+								{ "o", 516757 },	-- Voidbane Stash
+								{ "o", 516836 },	-- Voidbane Gem
+							},
+							coords = {
+								{ 48.9, 26.3, KARESH },
+								{ 50.2, 26.7, KARESH },
+							},
+							crs = {
+								238298,	-- Cartel Xy Plunderer
+								238312,	-- Phaseblade Bandit
+								238318,	-- Cartel Xy Plunderer
+							},
+						}),
+						objective(2, {	-- 0/1 Pouch of Voidbane Gems
+							providers = {
+								{ "i", 236632 },	-- Pouch of Voidbane Gems
+								{ "o", 516757 },	-- Voidbane Stash
+								{ "o", 516836 },	-- Voidbane Gem
+							},
+							coords = {
+								{ 48.9, 26.3, KARESH },
+								{ 50.2, 26.7, KARESH },
+							},
+							crs = {
+								238298,	-- Cartel Xy Plunderer
+								238312,	-- Phaseblade Bandit
+								238318,	-- Cartel Xy Plunderer
+							},
+						}),
 						i(236632, {	-- Pouch of Voidbane Gems
 							description = "|cFFE50D12WARNING:|r Do not buy unless you are on a Warrant Quest.\nContains nothing but a fraction of spent gold otherwise.",
 							coord = { 50.6, 19.3, KARESH },
@@ -2457,6 +4185,15 @@ maproot(KHAZ_ALGAR, KARESH, {
 				q(90123, {	-- Eliminate Hollowbane
 					provider = { "i", 236957 },	-- Hollowbane Portal Key (QS!)
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/1 Eliminate Hollowbane
+							provider = { "n", 238536 },	-- Hollowbane
+							coord = { 48.4, 16.8, KARESH },
+						}),
+						objective(2, {	-- 0/1 Hollowbane Portal Key
+							provider = { "i", 236957 },	-- Hollowbane Portal Key
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.Quest, 87546, {	-- Warrant: Purple Peat
@@ -2464,7 +4201,18 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 238919,	-- Warrant: Purple Peat
 					coord = { 48.5, 58.3, KARESH_TAZAVESH },
 					isMonthly = true,	-- unflagged after completing 4 warrants
-					groups = { i(239276) },	-- Purple Peat Cell Key (QS!)
+					groups = {
+						objective(1, {	-- 0/1 Large Sticky Voidmass
+							provider = { "i", 236964 },	-- Large Sticky Voidmass
+						}),
+						objective(2, {	-- 0/1 Energy Encapsulation
+							provider = { "i", 236937 },	-- Energy Encapsulation
+						}),
+						objective(3, {	-- 0/1 Untethered Battery
+							provider = { "i", 239249 },	-- Untethered Battery
+						}),
+						i(239276),	-- Purple Peat Cell Key (QS!)
+					},
 				}),
 				q(87404, {	-- Energy Encapsulation
 					description = "This quest is available during 'Warrant: Purple Peat'.",
@@ -2472,7 +4220,19 @@ maproot(KHAZ_ALGAR, KARESH, {
 					coord = { 47.9, 57.4, KARESH },
 					repeatable = true,
 					groups = {
-						i(235051),	-- Harvested Energy (QI!)
+						objective(1, {	-- 0/10 Power Harvester slain
+							provider = { "n", 236174 },	-- Power Harvester
+							coord = { 60.4, 44.6, KARESH },
+						}),
+						objective(2, {	-- 0/12 Harvested Energy
+							provider = { "i", 235051 },	-- Harvested Energy
+							coord = { 60.8, 45.6, KARESH },
+							cr = 236191,	-- Crackling Wyrm
+						}),
+						objective(3, {	-- 0/8 Crackling Wyrm slain
+							provider = { "n", 236191 },	-- Crackling Wyrm
+							coord = { 60.8, 45.6, KARESH },
+						}),
 						--
 						i(236937),	-- Energy Encapsulation (QI!) (Reward, required for the Warrant)
 					},
@@ -2483,7 +4243,13 @@ maproot(KHAZ_ALGAR, KARESH, {
 					coord = { 49.4, 54.3, KARESH },
 					repeatable = true,
 					groups = {
-						i(237019),	-- Corrupted Sap (QI!)
+						objective(1, {	-- 0/5 Corrupted Sap
+							provider = { "i", 237019 },	-- Corrupted Sap
+							crs = {
+								238028,	-- Void Residue
+								238085,	-- Void Mass
+							},
+						}),
 						--
 						i(236964),	-- Large Sticky Voidmass (QI!) (Reward, required for the Warrant)
 					},
@@ -2494,12 +4260,28 @@ maproot(KHAZ_ALGAR, KARESH, {
 					coord = { 47.9, 57.4, KARESH },
 					repeatable = true,
 					groups = {
+						objective(2, {	-- 0/10 Untethered Energy Samples collected
+							providers = {
+								{ "n", 238050 },	-- Energy Leak
+								{ "n", 241863 },	-- Energy Leak
+							},
+							coord = { 52.0, 48.0, KARESH },
+						}),
 						i(239249),	-- Untethered Battery (QI!) (Reward, required for the Warrant)
 					},
 				}),
 				q(90125, {	-- Eliminate Purple Peat
 					provider = { "i", 239276 },	-- Purple Peat Cell Key (QS!)
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/1 Eliminate Purple Peat
+							provider = { "n", 241920 },	-- Purple Peat
+							coord = { 42.6, 57.4, KARESH },
+						}),
+						objective(2, {	-- 0/1 Purple Peat Cell Key
+							provider = { "i", 239276 },	-- Purple Peat Cell Key
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.Quest, 87001, {	-- Warrant: Shatterpulse
@@ -2507,7 +4289,18 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 238265,	-- Warrant: Shatterpulse
 					coord = { 48.5, 58.6, KARESH_TAZAVESH },
 					isMonthly = true,	-- unflagged after completing 4 warrants
-					groups = { i(236353) },	-- Shatterpulse Cell Key (QS!)
+					groups = {
+						objective(1, {	-- 0/1 Calculation Container
+							provider = { "i", 235866 },	-- Calculation Container
+						}),
+						objective(2, {	-- 0/1 Marking Matrix
+							provider = { "i", 235913 },	-- Marking Matrix
+						}),
+						objective(3, {	-- 0/1 Void Fused Resin
+							provider = { "i", 235982 },	-- Void Fused Resin
+						}),
+						i(236353),	-- Shatterpulse Cell Key (QS!)
+					},
 				}),
 				q(87010, {	-- Calculation Container
 					description = "This quest is available during 'Warrant: Shatterpulse'.",
@@ -2515,6 +4308,10 @@ maproot(KHAZ_ALGAR, KARESH, {
 					coord = { 47.9, 57.4, KARESH },
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/100% Weighty Variable Rods delivered back to Om'loof
+							provider = { "o", 510772 },	-- Weighty Variable Rod
+							coord = { 44.4, 57.6, KARESH },
+						}),
 						i(235866),	-- Calculation Container (QI!) (Reward, required for the Warrant)
 					},
 				}),
@@ -2524,6 +4321,9 @@ maproot(KHAZ_ALGAR, KARESH, {
 					coord = { 47.9, 57.4, KARESH },
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/8 Void Marking extracted
+							provider = { "i", 235898 },	-- Containment Trap
+						}),
 						i(235898),	-- Containment Trap (PQI!)
 						--
 						i(235913),	-- Marking Matrix (QI!) (Reward, required for the Warrant)
@@ -2535,7 +4335,13 @@ maproot(KHAZ_ALGAR, KARESH, {
 					coord = { 49.4, 54.3, KARESH },
 					repeatable = true,
 					groups = {
-						i(235918),	-- Corrupted Granules (QI!)
+						objective(1, {	-- 0/35 Corrupted Granules
+							provider = { "i", 235918 },	-- Corrupted Granules
+							crs = {
+								238028,	-- Void Residue
+								238085,	-- Void Mass
+							},
+						}),
 						--
 						i(235982),	-- Void Fused Resin (QI!) (Reward, required for the Warrant)
 					},
@@ -2543,6 +4349,15 @@ maproot(KHAZ_ALGAR, KARESH, {
 				q(90124, {	-- Eliminate Shatterpulse
 					provider = { "i", 236353 },	-- Shatterpulse Cell Key (QS!)
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/1 Eliminate Shatterpulse
+							provider = { "n", 238135 },	-- Shatterpulse
+							coord = { 49.0, 28.4, KARESH },
+						}),
+						objective(2, {	-- 0/1 Shatterpulse Cell Key
+							provider = { "i", 236353 },	-- Shatterpulse Cell Key
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.Quest, 87345, {	-- Warrant: Xy'vox the Twisted
@@ -2550,7 +4365,18 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 238271,	-- Warrant: Xy'vox the Twisted
 					coord = { 48.5, 58.4, KARESH_TAZAVESH },
 					isMonthly = true,	-- unflagged after completing 4 warrants
-					groups = { i(236753) },	-- Xy'vox Refuge Dampener (QS!)
+					groups = {
+						objective(1, {	-- 0/1 Tazavesh Facade
+							provider = { "i", 236762 },	-- Tazavesh Facade
+						}),
+						objective(2, {	-- 0/1 Ethereal Seal
+							provider = { "i", 236783 },	-- Ethereal Seal
+						}),
+						objective(3, {	-- 0/1 Zo'kita Fruit
+							provider = { "i", 236858 },	-- Zo'kita Fruit
+						}),
+						i(236753),	-- Xy'vox Refuge Dampener (QS!)
+					},
 				}),
 				q(87376, {	-- Ethereal Seal
 					description = "This quest is available during 'Warrant: Xy'vox the Twisted'.",
@@ -2558,11 +4384,13 @@ maproot(KHAZ_ALGAR, KARESH, {
 					coord = { 46.6, 50.3, KARESH_TAZAVESH },
 					repeatable = true,
 					groups = {
-						o_repeated({	-- Tazavesh Trash
-							i(236781),	-- Discarded Shadow Writ (QI!)
-							o(516994),	-- Tazavesh Trash
-							o(516995),	-- Tazavesh Trash
-							o(517000),	-- Tazavesh Trash
+						objective(1, {	-- 0/12 Discarded Shadow Writ
+							providers = {
+								{ "i", 236781 },	-- Discarded Shadow Writ
+								{ "o", 516994 },	-- Tazavesh Trash
+								{ "o", 516995 },	-- Tazavesh Trash
+								{ "o", 517000 },	-- Tazavesh Trash
+							},
 						}),
 						--
 						i(236783),	-- Ethereal Seal (QI!) (Reward, required for the Warrant)
@@ -2574,6 +4402,9 @@ maproot(KHAZ_ALGAR, KARESH, {
 					coord = { 46.9, 57.5, KARESH_TAZAVESH },
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/15 Shadowguard Essence scanned
+							provider = { "i", 236766 },	-- Essence Scanner
+						}),
 						i(236766),	-- Essence Scanner (PQI!)
 						--
 						i(236762),	-- Tazavesh Facade (QI!) (Reward, required for the Warrant)
@@ -2585,7 +4416,13 @@ maproot(KHAZ_ALGAR, KARESH, {
 					coord = { 52.4, 57.8, KARESH_TAZAVESH },
 					repeatable = true,
 					groups = {
-						i(236859),	-- Untethered Hide (QI!)
+						objective(1, {	-- 0/8 Untethered Hide
+							provider = { "i", 236859 },	-- Untethered Hide
+							crs = {
+								238478,	-- Untethered Jawhead
+								238479,	-- Untethered Bumpskull
+							},
+						}),
 						--
 						i(236858),	-- Zo'kita Fruit (QI!) (Reward, required for the Warrant)
 					},
@@ -2593,6 +4430,15 @@ maproot(KHAZ_ALGAR, KARESH, {
 				q(90122, {	-- Eliminate Xy'vox the Twisted
 					provider = { "i", 236753 },	-- Xy'vox Refuge Dampener (QS!)
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/1 Eliminate Xy'vox the Twisted
+							provider = { "n", 238384 },	-- Xy'vox the Twisted
+							coord = { 31.8, 58.0, KARESH_TAZAVESH },
+						}),
+						objective(2, {	-- 0/1 Xy'vox Refuge Dampener
+							provider = { "i", 236753 },	-- Xy'vox Refuge Dampener
+						}),
+					},
 				}),
 			}),
 		}),
@@ -2643,7 +4489,9 @@ maproot(KHAZ_ALGAR, KARESH, {
 					qg = 252617,	-- Allari the Souleater
 					coord = { 65.0, 40.6, KARESH },
 					groups = {
-						i(266128),	-- Aberration Part (QI!)
+						objective(1, {	-- 0/24 Aberration Part
+							provider = { "i", 266128 },	-- Aberration Part
+						}),
 						i(257715),	-- Dense Hide Scrap (QI!)
 						i(258295),	-- Jagged Fang (QI!)
 						i(257714),	-- Spiny Protrusion (QI!)
@@ -2654,6 +4502,12 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuest = 92631,	-- Abhorrent Gauntlet
 					qg = 252617,	-- Allari the Souleater
 					coord = { 65.0, 40.6, KARESH },
+					groups = {
+						objective(1, {	-- 0/1 Vraxik slain
+							provider = { "n", 252626 },	-- Vraxik <The Dimensional Wanderer>
+							coord = { 65.2, 49.6, KARESH },
+						}),
+					},
 				}),
 			},
 		}),
@@ -2664,15 +4518,39 @@ maproot(KHAZ_ALGAR, KARESH, {
 			}),
 			q(86447, {	-- Devourer Attack: Eco-dome: Primus
 				repeatable = true,
+				groups = {
+					objective(2, {	-- 0/1 Miasmawrath slain
+						provider = { "n", 234970 },	-- Miasmawrath
+						coord = { 50.6, 54.0, KARESH },
+					}),
+				},
 			}),
 			q(86465, {	-- Devourer Attack: Tazavesh
 				repeatable = true,
+				groups = {
+					objective(2, {	-- 0/1 The Wallbreaker slain
+						provider = { "n", 235104 },	-- The Wallbreaker
+						coord = { 28.4, 73.6, KARESH_TAZAVESH },
+					}),
+				},
 			}),
 			q(86464, {	-- Devourer Attack: The Atrium
 				repeatable = true,
+				groups = {
+					objective(2, {	-- 0/1 The Harvester slain
+						provider = { "n", 235087 },	-- The Harvester
+						coord = { 49.4, 64.2, KARESH },
+					}),
+				},
 			}),
 			q(84993, {	-- Devourer Attack: The Oasis
 				repeatable = true,
+				groups = {
+					objective(2, {	-- 0/1 Korgoth the Hungerer slain
+						provider = { "n", 231229 },	-- Korgoth the Hungerer
+						coord = { 71.4, 27.4, KARESH },
+					}),
+				},
 			}),
 		}),
 		-- Quest (item) obtained during Devourer Attack
