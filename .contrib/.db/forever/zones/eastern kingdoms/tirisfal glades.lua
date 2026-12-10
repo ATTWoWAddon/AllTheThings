@@ -815,8 +815,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				qi = 270436,	-- Rudolph Gelhardt's Head (QI!)
 			}),
 			q(97174, {	-- A Worthy Endeavor
-				qg = 246344,	-- Alodan the Hopeful
-				coord = { 21.8, 45.2, MAP.TIRISFAL_GLADES },
+				qgs = {
+					246344,	-- Alodan the Hopeful
+					246349,	-- Breton Samuels
+					260093,	-- Garen Largo
+				},
+				coords = {
+					{ 21.8, 45.2, MAP.TIRISFAL_GLADES },
+					{ 21.9, 45.3, MAP.TIRISFAL_GLADES },
+					{ 47.6, 14.8, MAP.UNDERCITY },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				classes = { PALADIN },
 				races = HORDE_PALADINS,
