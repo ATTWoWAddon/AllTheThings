@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "필터 ID",	-- TODO: verify it.
 		pt = "ID do Filtro",	-- TODO: verify it.
 		ru = "ID фильтра",	-- TODO: verify it.
-		cn = "滤镜 ID",
+		cn = "筛选类型 ID",
 		tw = "濾鏡 ID",
 	},
 })

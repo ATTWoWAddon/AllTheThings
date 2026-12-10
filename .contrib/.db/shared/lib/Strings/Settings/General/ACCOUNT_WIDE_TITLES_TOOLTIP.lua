@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "대부분의 칭호는 계정 공유로 추적되지만, WoW의 일부 명예로운 칭호는 획득한 캐릭터에게만 묶여 있습니다.\n\n그런 점이 상관없고 부캐릭터에서도 해당 칭호를 수집함으로 표시하려면 이 옵션을 켜세요.",	-- TODO: verify it.
 		pt = "A maioria dos títulos é acompanhada em toda a conta, mas alguns títulos prestigiosos no WoW ficam presos ao personagem que os conquistou.\n\nAtive isto se você não se importa com isso e quer ver esses títulos marcados como Coletados nos seus alts.",	-- TODO: verify it.
 		ru = "Большинство званий отслеживается на всю учётную запись, но некоторые престижные звания в WoW закреплены за персонажем, получившим их.\n\nПереключите эту опцию, если они Вам не важны, и Вы хотите видеть эти звания Собранными на Ваших альтах.",
-		cn = "大多数头衔都是在账号通用内进行追踪，但是魔兽世界中一些著名的头衔被锁定在赢得他们的角色上。\n\n如果你不关心这个并希望看到那些标记为收藏的头衔是你的小号，请切换此选项。",
+		cn = "大多数头衔以账号为单位追踪，但《魔兽世界》中部分殊荣头衔仅限获得它们的角色使用。\n\n如果你不在意这个限制，希望这些头衔在小号上也标记为已收集，请切换此选项。",
 		tw = "大多數頭銜都是在整個帳號內進行追蹤，但是魔獸世界中一些著名的頭銜被綁定在贏得他們的角色上。\n\n如果你不關心這個並希望看到那些標記為收藏的頭銜是你的分身，請切換此選項。",
 	},
 })
