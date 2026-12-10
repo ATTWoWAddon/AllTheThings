@@ -11,7 +11,7 @@ GROUP_FINDER = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "团队查找器",
+		cn = "队伍查找器",
 		tw = "團隊搜尋器",
 	},
 });

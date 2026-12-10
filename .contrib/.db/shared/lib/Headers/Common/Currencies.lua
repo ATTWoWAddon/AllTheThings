@@ -3,5 +3,6 @@ CURRENCIES = createHeader({
 	icon = 133784,
 	text = {
 		en = "Currencies",
+		cn = "货币",
 	},
 });

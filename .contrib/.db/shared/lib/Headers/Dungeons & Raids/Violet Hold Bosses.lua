@@ -45,7 +45,7 @@ VH_FINAL_WAVE_BOSS = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "最终首领",
+		cn = "最后一波的首领",
 		tw = "最後一波首領",
 	},
 });
