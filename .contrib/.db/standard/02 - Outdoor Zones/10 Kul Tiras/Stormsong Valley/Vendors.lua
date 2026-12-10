@@ -149,6 +149,10 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 						sourceQuest = 50783,	-- The Abyssal Council
 						cost = { { "c", WAR_RESOURCES, 350 } },
 					}),
+					i(284654, {	-- Stormsong Kraken Sconce (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 200 } }
+						timeline = { ADDED_12_1_7 },
+					}),
 					i(252398, {	-- Stormsong Water Pump (DECOR!)
 						minReputation = { FACTION_STORMS_WAKE, HONORED },
 						cost = { { "c", WAR_RESOURCES, 200 } },

@@ -127,7 +127,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							sourceQuest = 96053,	-- Surveying the Frozen Wastes
 							qg = 263987,	-- Belath Dawnblade
 							coord = { 41.7, 84.6, VAL },
-							groups = { i(276373) },	-- Lightveil Recall Beacon (QI!)
+							qi = 276373,	-- Lightveil Recall Beacon (QI!)
 						}),
 						q(96310, {	-- Disrupting the Order
 							sourceQuest = 96053,	-- Surveying the Frozen Wastes
@@ -156,7 +156,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						q(96382, {	-- A New Approach
 							qg = 264879,	-- Decimus
 							coord = { 59.8, 22.2, VAL },
-							groups = { i(275667) },	-- Veilcaster (QI!)
+							qi = 275667,	-- Veilcaster (QI!)
 						}),
 						q(96497, {	-- Spatial Reasoning
 							qg = 263482,	-- Riftblade Maella
@@ -180,7 +180,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						q(97034, {	-- Vanquish the Warmonger
 							qg = 264879,	-- Decimus
 							coord = { 59.8, 22.2, VAL },
-							groups = { i(277116) },	-- Warmonger's Voidplate (QI!)
+							qi = 277116,	-- Warmonger's Voidplate (QI!)
 						}),
 						q(97035, {	-- Depose the Deranged
 							sourceQuest = 97034,	-- Vanquish the Warmonger
@@ -409,10 +409,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 					}),
 					n(WORLD_QUESTS, bubbleDownFiltered({
 						isWorldQuest = true,
-					},FILTERFUNC_questID,{
-						q(95403, {	-- A Lingering Echo
-							coord = { 27.6, 75.1, VAL },
-						}),
+					}, FILTERFUNC_questID, {
+						q(95403, { coord = { 27.6, 75.1, VAL } }),	-- A Lingering Echo
 						q(96295, {	-- A Pertinent Punishment
 							coord = { 40.2, 77.5, 2618 },	-- Void Acropolis (Lower)
 							cr = { 261072 },	-- Imperator Pertinax
@@ -421,68 +419,34 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							coord = { 40.2, 77.5, 2618 },	-- Void Acropolis (Lower)
 							cr = { 261072 },	-- Imperator Pertinax
 						}),
-						q(95394, {	-- Aberration Liberation
-							coord = { 38.5, 39.2, VAL },
-						}),
-						q(95393, {	-- Caver Savior
-							coord = { 61.6, 78.8, VAL },
-						}),
-						q(95397, {	-- Cold Reception
-							coord = { 47.0, 28.8, VAL },
-						}),
-						q(95398, {	-- Dissent and Divide
-							coord = { 20.3, 41.7, VAL },
-						}),
-						q(95815, {	-- Downhill Jam (Bonus Objective)
-							coord = { 34.5, 74.5, VAL },
-						}),
-						q(95404, {	-- Freeze Range Eggs
-							coord = { 56.0, 49.6, VAL },
-						}),
-						q(95402, {	-- Ignoble Gas Collector
-							coord = { 41.6, 73.5, VAL },
-						}),
+						q(95394, { coord = { 38.5, 39.2, VAL } }),	-- Aberration Liberation
+						q(95393, { coord = { 61.6, 78.8, VAL } }),	-- Caver Savior
+						q(95397, { coord = { 47.0, 28.8, VAL } }),	-- Cold Reception
+						q(95398, { coord = { 20.3, 41.7, VAL } }),	-- Dissent and Divide
+						q(95815, { coord = { 34.5, 74.5, VAL } }),	-- Downhill Jam (Bonus Objective)
+						q(95404, { coord = { 56.0, 49.6, VAL } }),	-- Freeze Range Eggs
+						q(95402, { coord = { 41.6, 73.5, VAL } }),	-- Ignoble Gas Collector
+						q(95401, { coord = { 35.8, 74.3, VAL } }),	-- Junction Dysfunction
 						q(96400, {	-- Lingering Corruption
 							coord = { 68.6, 22.2, 2621 },	-- Forgotten Depths
 						}),
-						q(95401, {	-- Junction Dysfunction
-							coord = { 35.8, 74.3, VAL },
-						}),
-						q(96433, {	-- Not the Mama (Bonus Objective)
-							coord = { 41.8, 27.0, VAL },
-						}),
-						q(95392, {	-- One Friend is Plenty
-							coord = { 45.4, 52.3, VAL },
-						}),
+						q(96433, { coord = { 41.8, 27.0, VAL } }),	-- Not the Mama (Bonus Objective)
+						q(95392, { coord = { 45.4, 52.3, VAL } }),	-- One Friend is Plenty
 						q(95399, {	-- Shadowy Strategies
 							coord = { 79.4, 70.6, 2618 },	-- Void Acropolis (Lower)
 						}),
-						q(95400, {	-- Solid Cold
-							coord = { 46.8, 47.5, VAL },
-						}),
-						q(96611, {	-- Storm Mitigation (Bonus Objective)
-							coord = { 38.8, 65.2, VAL },
-						}),
-						q(96617, {	-- Storm Mitigation (Bonus Objective)
-							coord = { 47.8, 80.4, VAL },
-						}),
-						q(96618, {	-- Storm Mitigation (Bonus Objective)
-							coord = { 50.9, 56.2, VAL },
-						}),
-						q(95396, {	-- Tainted Ritual
-							coord = { 30.8, 38.9, VAL },
-						}),
+						q(95400, { coord = { 46.8, 47.5, VAL } }),	-- Solid Cold
+						q(96611, { coord = { 38.8, 65.2, VAL } }),	-- Storm Mitigation (Bonus Objective)
+						q(96617, { coord = { 47.8, 80.4, VAL } }),	-- Storm Mitigation (Bonus Objective)
+						q(96618, { coord = { 50.9, 56.2, VAL } }),	-- Storm Mitigation (Bonus Objective)
+						q(95396, { coord = { 30.8, 38.9, VAL } }),	-- Tainted Ritual
 						q(95572, {	-- Thunder Pains
 							coord = { 46.2, 49.5, VAL },
-							groups = {
-								ach(62842),	-- A Celestial Pain
-							},
+							groups = { ach(62842) },	-- A Celestial Pain
 						}),
 						q(95395, {	-- Until it is Done
 							coord = { 32.3, 50.1, VAL },
-							groups = {
-								ach(63349),	-- Ultradon Carnage
-							},
+							groups = { ach(63349) },	-- Ultradon Carnage
 						}),
 					})),
 					n(ZONE_DROPS, {

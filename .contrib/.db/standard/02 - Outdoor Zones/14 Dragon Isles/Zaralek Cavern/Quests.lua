@@ -588,22 +588,24 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 			}),
 			------ New System ------
 			q(76101, {	-- Tougher Down Under
-				sourceQuests = {
-					72973,	-- Smells Like Loamm
-					DF_ACCOUNT_ZC_UNLOCK_QUEST,
-				},
+				sourceQuests = { 72973, DF_ACCOUNT_ZC_UNLOCK_QUEST },	-- Smells Like Loamm
 				sourceQuestNumRequired = 1,
-				provider = { "n", 204522 },	-- Aurantia
-				coord = { 56.9, 55.6, ZARALEK_CAVERN },
+				qgs = {
+					204522,	-- Aurantia <High Redolence>
+					200052,	-- Aurantia <High Redolence>
+				},
+				coords = {
+					{ 54.6, 54.8, ZARALEK_CAVERN },
+					{ 55.8, 57.4, ZARALEK_CAVERN },
+					{ 58.0, 54.2, ZARALEK_CAVERN },
+				},
 			}),
 			q(72658, {	-- Flightstones
 				sourceQuests = { 76101 },	-- Tougher Down Under
 				provider = { "n", 203404 },	-- Vaskarn
 				coord = { 56.2, 56.2, ZARALEK_CAVERN },
 				timeline = { REMOVED_10_2_0 },
-				groups = {
-					i(202171),	-- Obsidian Flightstone
-				},
+				groups = { i(202171) },	-- Obsidian Flightstone
 			}),
 			q(75506, {	-- Shadowflame Crests
 				sourceQuests = { 72658 },	-- Flightstones

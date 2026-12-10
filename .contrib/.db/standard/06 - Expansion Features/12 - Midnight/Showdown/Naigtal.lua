@@ -128,11 +128,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							sourceQuest = 96054,	-- Surveying the Mana-Bog
 							qg = 264028,	-- Commander Tala'saan
 							coord = { 70.8, 62.2, NAIGTAL },
-							groups = {
-								i(276372),	-- Lightveil Recall Beacon (PQI!)
-								--
-								i(276371),	-- Lightveil Recall Beacon (TOY!)
-							},
+							qi = 276372,	-- Lightveil Recall Beacon (PQI!)
+							groups = { i(276371) },	-- Lightveil Recall Beacon (TOY!)
 						}),
 						hqt(97293, {	-- Stay awhile and listen: Riftblade Maella
 							sourceQuest = 96052,	-- Through the Mana Rift
@@ -144,7 +141,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							sourceQuest = 96054,	-- Surveying the Mana-Bog
 							qg = 265559,	-- Kifaan
 							coord = { 47.7, 81.2, NAIGTAL },
-							groups = { i(275256) },	-- Canopy Specimen (QI!)
+							qi = 275256,	-- Canopy Specimen (QI!)
 						}),
 						q(96745, {	-- Aerospores
 							sourceQuest = 96744,	-- Bouncy Mushrooms
@@ -175,11 +172,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							sourceQuest = 97072,	-- A Swampy Welcome to Naigtal
 							qg = 266034,	-- Archmage Y'mera
 							coord = { 47.8, 82.0, NAIGTAL },
-							groups = {
-								i(275391),	-- Lightveil Data Decrypter (PQI!)
-								--
-								i(275686),	-- Decrypted Intel Sphere (QI!)
-								i(275135),	-- Firewall Decryption Key (QI!)
+							qis = {
+								275686,	-- Decrypted Intel Sphere (QI!)
+								275135,	-- Firewall Decryption Key (QI!)
+								275391,	-- Lightveil Data Decrypter (PQI!)
 							},
 						}),
 						q(96568, {	-- Hal'hadon't You Dare!
@@ -218,8 +214,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							},
 							qg = 265950,	-- Commander Tala'saan
 							coord = { 47.5, 82.1, NAIGTAL },
+							qi = 274990,	-- Infantry's Data-Node (QI!)
 							groups = {
-								i(274990),	-- Infantry's Data-Node (QI!)
 								o(655738, {	-- Nullframe Holoprint
 									coord = { 65.8, 74.5, NAIGTAL },
 									groups = { i(275477) },	-- Nullframe Holoprint (QI!)
@@ -240,13 +236,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 								96568,	-- Hal'hadon't You Dare!
 								96569,	-- Conductive Crystals
 							},
-							provider = { "i", 275520 },	-- Technoseer's Communique (QS!)
+							qs = 275520,	-- Technoseer's Communique (QS!)
 							coord = { 74.2, 73.5, NAIGTAL },
 						}),
 						q(96573, {	-- Soul Lattice Revealed
 							qg = 265558,	-- Veraan
 							coord = { 48.1, 81.5, NAIGTAL },
-							groups = { i(275699) },	-- Veraan's Soul Lattice Report (QI!)
+							qi = 275699,	-- Veraan's Soul Lattice Report (QI!)
 						}),
 						q(96574, {	-- Cryptside Rendezvous
 							sourceQuest = 96573,	-- Soul Lattice Revealed
@@ -257,7 +253,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							sourceQuest = 96574,	-- Cryptside Rendezvous
 							qg = 266829,	-- Allari the Souleater
 							coord = { 75.5, 44.7, 2646 },	-- Vilaldoun
-							groups = { i(276255) },	-- Forgotten Memorial Tribute (QI!)
+							qi = 276255,	-- Forgotten Memorial Tribute (QI!)
 						}),
 						q(96575, {	-- Cages of the Soul
 							sourceQuest = 96574,	-- Cryptside Rendezvous
@@ -279,7 +275,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							},
 							qg = 266540,	-- Commander Tala'saan
 							coord = { 36.7, 73.1, 2646 },	-- Vilaldoun
-							groups = { i(276342) },	-- Fragmented Soul Lattice (QI!)
+							qi = 276342,	-- Fragmented Soul Lattice (QI!)
 						}),
 						q(96578, {	-- Cryptic Departure
 							sourceQuest = 96577,	-- The Soul Architect
@@ -545,27 +541,27 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						hqt(97091, {	-- Feed the Sleepy Mandrake a Highland Redcap
 							name = "Feed the Sleepy Mandrake a Highland Redcap",
 							coord = { 68.2, 51.6, NAIGTAL },
-							cost = { { "i", 276365, 1 } },	-- Highland Redcap
+							cost = { { "i", 276365, 1 } },	-- 1x Highland Redcap
 						}),
 						hqt(97092, {	-- Feed the Sleepy Mandrake a Dusty Redcap
 							name = "Feed the Sleepy Mandrake a Dusty Redcap",
 							coord = { 68.2, 51.6, NAIGTAL },
-							cost = { { "i", 276366, 1 } },	-- Dusty Redcap
+							cost = { { "i", 276366, 1 } },	-- 1x Dusty Redcap
 						}),
 						hqt(97093, {	-- Feed the Sleepy Mandrake a Marshy Redcap
 							name = "Feed the Sleepy Mandrake a Marshy Redcap",
 							coord = { 68.2, 51.6, NAIGTAL },
-							cost = { { "i", 276367, 1 } },	-- Marshy Redcap
+							cost = { { "i", 276367, 1 } },	-- 1x Marshy Redcap
 						}),
 						hqt(97094, {	-- Feed the Sleepy Mandrake a Partially-Digested Redcap
 							name = "Feed the Sleepy Mandrake a Partially-Digested Redcap",
 							coord = { 68.2, 51.6, NAIGTAL },
-							cost = { { "i", 276368, 1 } },	-- Partially-Digested Redcap
+							cost = { { "i", 276368, 1 } },	-- 1x Partially-Digested Redcap
 						}),
 						hqt(97095, {	-- Feed the Sleepy Mandrake an Airy Redcap
 							name = "Feed the Sleepy Mandrake an Airy Redcap",
 							coord = { 68.2, 51.6, NAIGTAL },
-							cost = { { "i", 276369, 1 } },	-- Airy Redcap
+							cost = { { "i", 276369, 1 } },	-- 1x Airy Redcap
 						}),
 					}),
 					n(TREASURES, {
@@ -621,54 +617,28 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 					}),
 					n(WORLD_QUESTS, bubbleDownFiltered({	-- Bonus Objectives in this case behave like (repeatable) World Quests
 						isWorldQuest = true,
-					},FILTERFUNC_questID,{
-						q(96696, {	-- Base Camp Tendril Sling (Bonus Objective)
-							coord = { 45.6, 78.9, NAIGTAL },
-						}),
-						q(96623, {	-- Capsized Compost
-							coord = { 63.5, 60.9, NAIGTAL },
-						}),
-						q(96691, {	-- Command Point Tendril Sling (Bonus Objective)
-							coord = { 72.5, 80.6, NAIGTAL },
-						}),
-						q(96600, {	-- Crypt Culling
-							coord = { 28.1, 50.6, NAIGTAL },
-						}),
-						q(96697, {	-- Extraction Coast Tendril Sling (Bonus Objective)
-							coord = { 29.0, 60.6, NAIGTAL },
-						}),
-						q(96557, {	-- Flying Debris
-							coord = { 54.9, 33.6, NAIGTAL },
-						}),
+					}, FILTERFUNC_questID, {
+						q(96696, { coord = { 45.6, 78.9, NAIGTAL } }),	-- Base Camp Tendril Sling (Bonus Objective)
+						q(96623, { coord = { 63.5, 60.9, NAIGTAL } }),	-- Capsized Compost
+						q(96691, { coord = { 72.5, 80.6, NAIGTAL } }),	-- Command Point Tendril Sling (Bonus Objective)
+						q(96600, { coord = { 28.1, 50.6, NAIGTAL } }),	-- Crypt Culling
+						q(96697, { coord = { 29.0, 60.6, NAIGTAL } }),	-- Extraction Coast Tendril Sling (Bonus Objective)
+						q(96557, { coord = { 54.9, 33.6, NAIGTAL } }),	-- Flying Debris
 						q(95575, {	-- Forest Mana Spores
 							coord = { 48.0, 65.3, NAIGTAL },
-							qi = 269934,	-- Mana Spore (PQI!)
+							qi = 269934,	-- Mana Spore (QI!)
 						}),
-						q(96695, {	-- Holding Pens Tendril Sling (Bonus Objective)
-							coord = { 34.0, 60.3, NAIGTAL },
-						}),
-						q(96548, {	-- High Spore (Bonus Objective)
-							coord = { 53.1, 67.0, NAIGTAL },
-						}),
+						q(96695, { coord = { 34.0, 60.3, NAIGTAL } }),	-- Holding Pens Tendril Sling (Bonus Objective)
+						q(96548, { coord = { 53.1, 67.0, NAIGTAL } }),	-- High Spore (Bonus Objective)
 						q(96268, {	-- Marsh Mana Spores
 							coord = { 63.1, 55.0, NAIGTAL },
-							qi = 276276,	-- Mana Spore (PQI!)
+							qi = 276276,	-- Mana Spore (QI!)
 						}),
-						q(96272, {	-- Mashing Mushroom Mana Machines
-							coord = { 29.8, 53.2, NAIGTAL },
-						}),
-						q(96293, {	-- Mush-Vroom!
-							coord = { 34.2, 45.9, NAIGTAL },
-						}),
-						q(96699, {	-- Mushroom Top Tendril Sling (Bonus Objective)
-							coord = { 47.5, 60.6, NAIGTAL },
-						}),
-						q(96698, {	-- Naigtal Tendril Sling
-							coord = { 58.9, 56.6, NAIGTAL },
-						}),
-						q(96693, {	-- Nexus Port Tendril Sling
-							coord = { 54.3, 69.8, NAIGTAL },
-						}),
+						q(96272, { coord = { 29.8, 53.2, NAIGTAL } }),	-- Mashing Mushroom Mana Machines
+						q(96293, { coord = { 34.2, 45.9, NAIGTAL } }),	-- Mush-Vroom!
+						q(96699, { coord = { 47.5, 60.6, NAIGTAL } }),	-- Mushroom Top Tendril Sling (Bonus Objective)
+						q(96698, { coord = { 58.9, 56.6, NAIGTAL } }),	-- Naigtal Tendril Sling
+						q(96693, { coord = { 54.3, 69.8, NAIGTAL } }),	-- Nexus Port Tendril Sling
 						q(96522, {	-- Oh Captain, Die Captain!
 							coord = { 77.0, 75.7, NAIGTAL },
 							crs = {
@@ -685,39 +655,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						}),
 						q(96432, {	-- Power Overload
 							coord = { 70.7, 44.2, NAIGTAL },
-							groups = { i(274407) },	-- Hal'hadar Automaton Fuel Cell (QI!)
+							qi = 274407,	-- Hal'hadar Automaton Fuel Cell (QI!)
 						}),
-						q(96210, {	-- Scrubbing Troubles
-							coord = { 41.8, 61.0, NAIGTAL },
-						}),
-						q(96000, {	-- Skiff Joyride
-							coord = { 62.1, 58.5, NAIGTAL },
-						}),
+						q(96210, { coord = { 41.8, 61.0, NAIGTAL } }),	-- Scrubbing Troubles
+						q(96000, { coord = { 62.1, 58.5, NAIGTAL } }),	-- Skiff Joyride
 						q(96217, {	-- Sporadic Power Drain
 							coord = { 84.1, 36.8, NAIGTAL },
-							groups = { i(272975) },	-- Hal'hadar Keeper Keycode (QI!)
+							qi = 272975,	-- Hal'hadar Keeper Keycode (QI!)
 						}),
-						q(96688, {	-- Sporeforge Tendril Sling
-							coord = { 85.9, 42.9, NAIGTAL },
-						}),
-						q(96689, {	-- Staging Grounds Tendril Sling
-							coord = { 65.2, 73.7, NAIGTAL },
-						}),
-						q(96650, {	-- Subdue the Spore Storm (Bonus Objective)
-							coord = { 51.6, 58.1, NAIGTAL },
-						}),
-						q(96651, {	-- Subdue the Spore Storm (Bonus Objective)
-							coord = { 32.2, 45.0, NAIGTAL },
-						}),
-						q(96668, {	-- Subdue the Spore Storm (Bonus Objective)
-							coord = { 78.9, 41.0, NAIGTAL },
-						}),
-						q(96547, {	-- Weaken Their Forces
-							coord = { 76.3, 75.9, NAIGTAL },
-						}),
-						q(96660, {	-- Wreckage Tendril Sling
-							coord = { 34.8, 31.6, NAIGTAL },
-						}),
+						q(96688, { coord = { 85.9, 42.9, NAIGTAL } }),	-- Sporeforge Tendril Sling
+						q(96689, { coord = { 65.2, 73.7, NAIGTAL } }),	-- Staging Grounds Tendril Sling
+						q(96650, { coord = { 51.6, 58.1, NAIGTAL } }),	-- Subdue the Spore Storm (Bonus Objective)
+						q(96651, { coord = { 32.2, 45.0, NAIGTAL } }),	-- Subdue the Spore Storm (Bonus Objective)
+						q(96668, { coord = { 78.9, 41.0, NAIGTAL } }),	-- Subdue the Spore Storm (Bonus Objective)
+						q(96547, { coord = { 76.3, 75.9, NAIGTAL } }),	-- Weaken Their Forces
+						q(96660, { coord = { 34.8, 31.6, NAIGTAL } }),	-- Wreckage Tendril Sling
 					})),
 					n(ZONE_DROPS, {
 						i(276288),	-- Forgotten Sword of Vilaldoun (COSMETIC!)
@@ -742,13 +694,18 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 				q(96679),	-- Completes with 'Bouncy Mushrooms' (questID 96744)
 				q(96680),	-- Completes with 'Aerospores' (questID 96745)
 				q(96681),	-- Completes with 'The Grappler' (questID 96845)
-				q(95888),	-- Completes with 'Marsh Mana Spores' (questID 95888)
 				q(95889),	-- Completes with 'Forest Mana Spores' (questID 95575)
+				q(95890),	-- Completes with 'Forest Mana Spores' (questID 95575)
+				q(95891),	-- Completes with 'Forest Mana Spores' (questID 95575)
+				q(95892),	-- Completes with 'Forest Mana Spores' (questID 95575)
+				q(95895),	-- Completes with 'Forest Mana Spores' (questID 95575)
+				q(95897),	-- Completes with 'Forest Mana Spores' (questID 95575)
+				q(95904),	-- Completes with 'Forest Mana Spores' (questID 95575)
+				q(95905),	-- Completes with 'Forest Mana Spores' (questID 95575)
+				q(95888),	-- Completes with 'Marsh Mana Spores' (questID 96268)
 				q(95893),	-- Completes with 'Marsh Mana Spores' (questID 96268)
 				q(95894),	-- Completes with 'Marsh Mana Spores' (questID 96268)
-				q(95895),	-- Completes with 'Forest Mana Spores' (questID 95575)
 				q(95896),	-- Completes with 'Marsh Mana Spores' (questID 96268)
-				q(95897),	-- Completes with 'Forest Mana Spores' (questID 95575)
 				q(95898),	-- Completes with 'Marsh Mana Spores' (questID 96268)
 				q(95899),	-- Completes with 'Marsh Mana Spores' (questID 96268)
 				q(95902),	-- Completes with 'Marsh Mana Spores' (questID 96268)

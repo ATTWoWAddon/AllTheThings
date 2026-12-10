@@ -278,8 +278,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						i(209944, {	-- Friendsurge Defenders (TOY!)
 							cost = { { "i", DREAMSURGE_COALESCENCE, 500 } },
 						}),
-						i(255673, {	-- Moonclasp Satchel (DEDOR!)
-							cost = { { "i", DREAMSURGE_COALESCENCE, 500 } },
+						i(255673, {	-- Moonclasp Satchel (DECOR!)
+							cost = { { "i", DREAMSURGE_COALESCENCE, 250 } },
 							timeline = { ADDED_11_2_7 },
 						}),
 					}),

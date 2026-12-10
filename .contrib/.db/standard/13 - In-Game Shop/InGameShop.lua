@@ -192,7 +192,7 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 			groups = {
 				ach(19030),	-- Squally
 				q(82809, {	-- Gryphons of a Feather
-					provider = { "n", 209681 },	-- Squally
+					qg = 209681,	-- Squally
 					groups = {
 						i(224259),	-- Flash (PET!)
 						i(224261),	-- Gale (PET!)
@@ -216,9 +216,8 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 
 		------ World of Warcraft Celebration Bundle ------
 		-- Battle.net 30th Anniversary bundle of old Recruit-a-Friend rewards, available until January 5th
-		-- (https://www.wowhead.com/news/384142)
-		i(46894, { timeline = { ADDED_12_1_7 } }),	-- Jade Tiger (PET!)
-		i(173296, { timeline = { ADDED_12_1_7 } }),	-- Rikki (PET!)
+		i(46894, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Jade Tiger (PET!)
+		i(173296, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Rikki (PET!)
 	}),
 	filter(BATTLE_PETS, bubbleDown({ u = REMOVED_FROM_GAME }, {	-- REMOVED --
 		pet(156, { timeline = { ADDED_9_0_5, REMOVED_9_1_5 } }),	-- Bananas (PET!)
@@ -525,10 +524,9 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 
 		------ World of Warcraft Celebration Bundle ------
 		-- Battle.net 30th Anniversary bundle of old Recruit-a-Friend rewards, available until January 5th
-		-- (https://www.wowhead.com/news/384142)
-		iensemble(173300, { timeline = { ADDED_12_1_7 } }),	-- Ensemble: Renowned Explorer's Attire
-		i(171333, { timeline = { ADDED_12_1_7 } }),	-- Renowned Explorer's Rucksack
-		i(171361, { timeline = { ADDED_12_1_7 } }),	-- Renowned Explorer's Tabard
+		iensemble(173300, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Ensemble: Renowned Explorer's Attire
+		i(171333, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Renowned Explorer's Rucksack
+		i(171361, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Renowned Explorer's Tabard
 	}),
 	filter(COSMETIC, bubbleDown({ u = REMOVED_FROM_GAME }, {	-- REMOVED --
 		-- Black Tropical
@@ -859,9 +857,8 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 
 		------ World of Warcraft Celebration Bundle ------
 		-- Battle.net 30th Anniversary bundle of old Recruit-a-Friend rewards, available until January 5th
-		-- (https://www.wowhead.com/news/384142)
-		i(173297, { timeline = { ADDED_12_1_7 } }),	-- Explorer's Dunetrekker (MOUNT!)
-		i(173299, { timeline = { ADDED_12_1_7 } }),	-- Explorer's Jungle Hopper (MOUNT!)
+		i(173297, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Explorer's Dunetrekker (MOUNT!)
+		i(173299, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Explorer's Jungle Hopper (MOUNT!)
 	}),
 	filter(MOUNTS, bubbleDown({ u = REMOVED_FROM_GAME }, {	-- REMOVED --
 		i(207964, {	-- Alabaster Stormtalon (MOUNT!)

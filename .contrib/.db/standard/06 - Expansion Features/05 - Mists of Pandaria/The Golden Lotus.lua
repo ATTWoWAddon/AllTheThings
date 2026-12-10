@@ -2020,6 +2020,10 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 							i(86309),	-- Pattern: Wildblood Vest (RECIPE!)
 						}, {	-- Revered
 							i(93215),	-- Grand Commendation of the Golden Lotus
+							i(285166, {	-- Zen Fountain of Pandaria (DECOR!)
+								cost = 8000000,	-- 800g
+								timeline = { ADDED_12_1_7 },
+							}),
 						}, {	-- Exalted
 							i(89797),	-- Golden Lotus Tabard
 							i(87781, {	-- Reins of the Azure Riding Crane (MOUNT!)

@@ -148,53 +148,25 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 					n(268228, {	-- Jan'sari the Watchful <Renown Quartermaster>
 						coord = { 58.8, 45.0, MAP.MIDNIGHT.THE_COILED_ISLE },
 						groups = bubbleDownRep(FACTION_ZULJARRAS_FORCES, {
-							{		-- RENOWN 1 --
+							{	-- RENOWN 1 --
 							}, {	-- RENOWN 2 --
-								i(276249, {	-- Cloak of the Hash'ura (COSMETIC!)
-									cost = { { "c", VOIDLIGHT_MARL, 3000 } },
-								}),
+								i(276249, { cost = { { "c", VOIDLIGHT_MARL, 3000 } } }),	-- Cloak of the Hash'ura (COSMETIC!)
 							}, {	-- RENOWN 3 --
-								i(263316, {	-- Amani Storage Crate (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 150 } },
-								}),
-								i(249765, {	-- Amani Supply Sack (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 150 } },
-								}),
-								i(264331, {	-- Amani Wayfarer's Torch (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 150 } },
-								}),
+								i(263316, { cost = { { "c", VOIDLIGHT_MARL, 150 } } }),	-- Amani Storage Crate (DECOR!)
+								i(249765, { cost = { { "c", VOIDLIGHT_MARL, 150 } } }),	-- Amani Supply Sack (DECOR!)
+								i(264331, { cost = { { "c", VOIDLIGHT_MARL, 150 } } }),	-- Amani Wayfarer's Torch (DECOR!)
 							}, {	-- RENOWN 4 --
 							}, {	-- RENOWN 5 --
-								i(275310, {	-- Formula: Keen Hex Mask (RECIPE!)
-									cost = { { "c", ARTISAN_MOXIE.ENCHANTING, 150 } },
-								}),
-								i(273073, {	-- Formula: Rite of the Hash'ey (RECIPE!)
-									cost = { { "c", ARTISAN_MOXIE.ENCHANTING, 150 } },
-								}),
-								i(275332, {	-- Pattern: Flat Snakeskin Canopy (RECIPE!)
-									cost = { { "c", ARTISAN_MOXIE.LEATHERWORKING, 150 } },
-								}),
-								i(275304, {	-- Plans: Amani Forgemaster's Workbench (RECIPE!)
-									cost = { { "c", ARTISAN_MOXIE.BLACKSMITHING, 150 } },
-								}),
-								i(271885, {	-- Recipe: Concentrated Silvermoon Health Potion (RECIPE!)
-									cost = { { "c", ARTISAN_MOXIE.ALCHEMY, 150 } },
-								}),
-								i(275300, {	-- Recipe: Loa's Gathering (RECIPE!)
-									cost = { { "c", VOIDLIGHT_MARL, 1500 } },
-								}),
-								i(277820, {	-- Recipe: Ula'tek Snakehead Lure (RECIPE!)
-									cost = { { "c", VOIDLIGHT_MARL, 1500 } },
-								}),
-								i(275316, {	-- Schematic: Coiled Hookshot (RECIPE!)
-									cost = { { "c", ARTISAN_MOXIE.ENGINEERING, 150 } },
-								}),
-								i(277967, {	-- Technique: Contract: Zul'jarra's Forces (RECIPE!)
-									cost = { { "c", ARTISAN_MOXIE.INSCRIPTION, 150 } },
-								}),
-								i(272196, {	-- Technique: Vantus Rune: Tides (RECIPE!)
-									cost = { { "c", ARTISAN_MOXIE.INSCRIPTION, 150 } },
-								}),
+								i(275310, { cost = { { "c", ARTISAN_MOXIE.ENCHANTING, 150 } } }),	-- Formula: Keen Hex Mask (RECIPE!)
+								i(273073, { cost = { { "c", ARTISAN_MOXIE.ENCHANTING, 150 } } }),	-- Formula: Rite of the Hash'ey (RECIPE!)
+								i(275332, { cost = { { "c", ARTISAN_MOXIE.LEATHERWORKING, 150 } } }),	-- Pattern: Flat Snakeskin Canopy (RECIPE!)
+								i(275304, { cost = { { "c", ARTISAN_MOXIE.BLACKSMITHING, 150 } } }),	-- Plans: Amani Forgemaster's Workbench (RECIPE!)
+								i(271885, { cost = { { "c", ARTISAN_MOXIE.ALCHEMY, 150 } } }),	-- Recipe: Concentrated Silvermoon Health Potion (RECIPE!)
+								i(275300, { cost = { { "c", VOIDLIGHT_MARL, 1500 } } }),	-- Recipe: Loa's Gathering (RECIPE!)
+								i(277820, { cost = { { "c", VOIDLIGHT_MARL, 1500 } } }),	-- Recipe: Ula'tek Snakehead Lure (RECIPE!)
+								i(275316, { cost = { { "c", ARTISAN_MOXIE.ENGINEERING, 150 } } }),	-- Schematic: Coiled Hookshot (RECIPE!)
+								i(277967, { cost = { { "c", ARTISAN_MOXIE.INSCRIPTION, 150 } } }),	-- Technique: Contract: Zul'jarra's Forces (RECIPE!)
+								i(272196, { cost = { { "c", ARTISAN_MOXIE.INSCRIPTION, 150 } } }),	-- Technique: Vantus Rune: Tides (RECIPE!)
 							}, {	-- RENOWN 6 --
 								i(274500, {	-- Demystifyin': Alchemy (CI!)
 									requireSkill = ALCHEMY,
@@ -274,94 +246,44 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 									},
 								}),
 							}, {	-- RENOWN 7 --
-								i(269779, {	-- Fanged Scaleskin Pouch (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 150 } },
-								}),
-								i(269778, {	-- Stitched Blisterfang Bag (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 150 } },
-								}),
-								i(277280, {	-- Vilescar Weapon Rack (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 250 } },
-								}),
+								i(269779, { cost = { { "c", VOIDLIGHT_MARL, 150 } } }),	-- Fanged Scaleskin Pouch (DECOR!)
+								i(269778, { cost = { { "c", VOIDLIGHT_MARL, 150 } } }),	-- Stitched Blisterfang Bag (DECOR!)
+								i(277280, { cost = { { "c", VOIDLIGHT_MARL, 250 } } }),	-- Vilescar Weapon Rack (DECOR!)
 							}, {	-- RENOWN 8 --
 							}, {	-- RENOWN 9 --
 							}, {	-- RENOWN 10 --
-								i(276250, {	-- Tabard of the Hash'ura (TABARD!)
-									cost = { { "c", VOIDLIGHT_MARL, 3000 } },
-								}),
+								i(276250, { cost = { { "c", VOIDLIGHT_MARL, 3000 } } }),	-- Tabard of the Hash'ura
 							}, {	-- RENOWN 11 --
-								i(277275, {	-- Charmed Blisterfang Urn (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 150 } },
-								}),
-								i(277273, {	-- Cracked Vilescar Urn (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 150 } },
-								}),
-								i(277271, {	-- Wrapped Scaleskin Urn (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 150 } },
-								}),
+								i(277275, { cost = { { "c", VOIDLIGHT_MARL, 150 } } }),	-- Charmed Blisterfang Urn (DECOR!)
+								i(277273, { cost = { { "c", VOIDLIGHT_MARL, 150 } } }),	-- Cracked Vilescar Urn (DECOR!)
+								i(277271, { cost = { { "c", VOIDLIGHT_MARL, 150 } } }),	-- Wrapped Scaleskin Urn (DECOR!)
 							}, {	-- RENOWN 12 --
-								i(276248, {	-- Snek'zali (PET!)
-									cost = { { "c", VOIDLIGHT_MARL, 2500 } },
-								}),
+								i(276248, { cost = { { "c", VOIDLIGHT_MARL, 2500 } } }),	-- Snek'zali (PET!)
 							}, {	-- RENOWN 13 --
-								i(276925, {	-- Idol of Ula'tek (TOY!)
-									cost = { { "c", VOIDLIGHT_MARL, 4000 } },
-								}),
+								i(276925, { cost = { { "c", VOIDLIGHT_MARL, 4000 } } }),	-- Idol of Ula'tek (TOY!)
 							}, {	-- RENOWN 14 --
 							}, {	-- RENOWN 15 --
-								i(276459, {	-- Amani Ritual Candles (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 150 } },
-								}),
-								i(264271, {	-- Amani Ritual Totem (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 250 } },
-								}),
-								i(276457, {	-- Amani Worship Candle (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 150 } },
-								}),
-								iensemble(276841, {	-- Arsenal: Armaments of the Loa (COSMETIC!)
-									cost = { { "c", VOIDLIGHT_MARL, 5000 } },
-								}),
+								i(276459, { cost = { { "c", VOIDLIGHT_MARL, 150 } } }),	-- Amani Ritual Candles (DECOR!)
+								i(264271, { cost = { { "c", VOIDLIGHT_MARL, 250 } } }),	-- Amani Ritual Totem (DECOR!)
+								i(276457, { cost = { { "c", VOIDLIGHT_MARL, 150 } } }),	-- Amani Worship Candle (DECOR!)
+								iensemble(276841, { cost = { { "c", VOIDLIGHT_MARL, 5000 } } }),	-- Arsenal: Armaments of the Loa (COSMETIC!)
 							}, {	-- RENOWN 16 --
-								i(276251, {	-- Shoulderguards of the Hash'ura (COSMETIC!)
-									cost = { { "c", VOIDLIGHT_MARL, 3000 } },
-								}),
+								i(276251, { cost = { { "c", VOIDLIGHT_MARL, 3000 } } }),	-- Shoulderguards of the Hash'ura (COSMETIC!)
 							}, {	-- RENOWN 17 --
-								i(276802, {	-- Indigo Coiled Horror (MOUNT!)
-									cost = { { "c", VOIDLIGHT_MARL, 6000 } },
-								}),
+								i(276802, { cost = { { "c", VOIDLIGHT_MARL, 6000 } } }),	-- Indigo Coiled Horror (MOUNT!)
 							}, {	-- RENOWN 18 --
-								i(271177, {	-- Opened Serpentine Reliquary (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 250 } },
-								}),
-								i(277323, {	-- Sealed Serpentine Reliquary (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 250 } },
-								}),
-								i(267377, {	-- Ula'tek Ritual Monolith (DECOR!)
-									cost = { { "c", VOIDLIGHT_MARL, 250 } },
-								}),
-								iensemble(276608, {	-- Ensemble: Battlegear of Halazzi's Chosen (COSMETIC!)
-									cost = { { "c", VOIDLIGHT_MARL, 5000 } },
-								}),
-								iensemble(276609, {	-- Ensemble: Chainmail of Jan'alai's Chosen (COSMETIC!)
-									cost = { { "c", VOIDLIGHT_MARL, 5000 } },
-								}),
-								iensemble(276607, {	-- Ensemble: Vestments of Akil'zon's Chosen (COSMETIC!)
-									cost = { { "c", VOIDLIGHT_MARL, 5000 } },
-								}),
-								iensemble(276610, {	-- Ensemble: Warplate of Nalorakk's Chosen (COSMETIC!)
-									cost = { { "c", VOIDLIGHT_MARL, 5000 } },
-								}),
+								i(271177, { cost = { { "c", VOIDLIGHT_MARL, 250 } } }),	-- Opened Serpentine Reliquary (DECOR!)
+								i(277323, { cost = { { "c", VOIDLIGHT_MARL, 250 } } }),	-- Sealed Serpentine Reliquary (DECOR!)
+								i(267377, { cost = { { "c", VOIDLIGHT_MARL, 250 } } }),	-- Ula'tek Ritual Monolith (DECOR!)
+								iensemble(276608, { cost = { { "c", VOIDLIGHT_MARL, 5000 } } }),	-- Ensemble: Battlegear of Halazzi's Chosen (COSMETIC!)
+								iensemble(276609, { cost = { { "c", VOIDLIGHT_MARL, 5000 } } }),	-- Ensemble: Chainmail of Jan'alai's Chosen (COSMETIC!)
+								iensemble(276607, { cost = { { "c", VOIDLIGHT_MARL, 5000 } } }),	-- Ensemble: Vestments of Akil'zon's Chosen (COSMETIC!)
+								iensemble(276610, { cost = { { "c", VOIDLIGHT_MARL, 5000 } } }),	-- Ensemble: Warplate of Nalorakk's Chosen (COSMETIC!)
 							}, {	-- RENOWN 19 --
-								i(276551, {	-- Violet-Backed Skyfang (MOUNT!)
-									cost = { { "c", VOIDLIGHT_MARL, 8000 } },
-								}),
+								i(276551, { cost = { { "c", VOIDLIGHT_MARL, 8000 } } }),	-- Violet-Backed Skyfang (MOUNT!)
 							}, {	-- RENOWN 20 --
-								i(277326, {	-- Axe of Akil'zon (COSMETIC!)
-									cost = { { "c", VOIDLIGHT_MARL, 5000 } },
-								}),
-								i(277327, {	-- Mantle of Nalorakk (COSMETIC!)
-									cost = { { "c", VOIDLIGHT_MARL, 5000 } },
-								}),
+								i(277326, { cost = { { "c", VOIDLIGHT_MARL, 5000 } } }),	-- Axe of Akil'zon (COSMETIC!)
+								i(277327, { cost = { { "c", VOIDLIGHT_MARL, 5000 } } }),	-- Mantle of Nalorakk (COSMETIC!)
 							},
 						}),
 					}),

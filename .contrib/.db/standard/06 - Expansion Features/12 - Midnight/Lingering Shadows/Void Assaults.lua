@@ -553,6 +553,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 									timeline = { ADDED_12_1_7 },
 								}),
 								q(99508, {	-- Seeking Knowledge: Memories and Tales
+									sourceQuests = {
+										96831,	-- Magister's Summons
+										99647,	-- Seeking Knowledge: Coreway Rune Fragment
+									},
+									qg = 264069,	-- Magister Umbric
+									coord = { 60.5, 11.4, 2649 },	-- The Lycaneum, Magister's Terrace
 									timeline = { ADDED_12_1_7 },
 									qi = 288441,	-- Imprinted Tales (QI!)
 								}),

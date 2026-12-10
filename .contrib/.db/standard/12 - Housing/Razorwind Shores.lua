@@ -267,19 +267,12 @@ root(ROOTS.Housing, m(RAZORWIND_SHORES, {
 				groups = { i(241621) },	-- Small Elegant End Table (DECOR!)
 			}),
 		}));
-		-- TODO: Instead of duplicate rewards on vendors + source quest, maybe we can link them via crs and rely on Filler? need to test...
 		n(VENDORS, {
-			n(257303, {	-- "Den" Nightshade <Westfall Decor Procurement Specialist>
-				coord = { 39.4, 70.2, RAZORWIND_SHORES },
-			}),
-			n(257295, {	-- "Fen" Rucket <Alliance Housing "Planner">
-				coord = { 39.4, 70.7, RAZORWIND_SHORES },
-			}),
+			n(257303, { coord = { 39.4, 70.2, RAZORWIND_SHORES } }),	-- "Den" Nightshade <Westfall Decor Procurement Specialist>
+			n(257295, { coord = { 39.4, 70.7, RAZORWIND_SHORES } }),	-- "Fen" Rucket <Alliance Housing "Planner">
 			n(255325, {	-- "High Tides" Ren <Decor Vendor>
 				coord = { 39.8, 72.8, RAZORWIND_SHORES },
-				groups = {
-					i(244778),	-- Sethraliss Priest's Pillow (DECOR!)
-				},
+				groups = { i(244778) },	-- Sethraliss Priest's Pillow (DECOR!)
 			}),
 			n(255326, {	-- "Len" Splinthoof <Decor Vendor>
 				description = "Inside the cave or outside fishing.",
@@ -288,46 +281,22 @@ root(ROOTS.Housing, m(RAZORWIND_SHORES, {
 					{ 39.9, 73.3, RAZORWIND_SHORES }
 				},
 			}),
-			n(255319, {	-- "Yen" Malone <Decor Vendor>
-				coord = { 40.1, 73.2, RAZORWIND_SHORES },
-			}),
+			n(255319, { coord = { 40.1, 73.2, RAZORWIND_SHORES } }),	-- "Yen" Malone <Decor Vendor>
 			n(267794, {	-- Agratha <Pet Decor Vendor>
 				coord = { 53.6, 54.4, RAZORWIND_SHORES },
 				timeline = { ADDED_12_1_0 },
 			}),
-			n(255301, {	-- Botanist Boh'an <Decor Vendor>
-				coord = { 53.6, 58.0, RAZORWIND_SHORES },
-			}),
-			n(255278, {	-- Gronthul <Decor Vendor>
-				coord = { 54.1, 59.1, RAZORWIND_SHORES },
-			}),
-			n(255298, {	-- Jehzar Starfall <Decor Vendor>
-				coord = { 53.5, 58.5, RAZORWIND_SHORES },
-			}),
-			n(271366, {	-- Jolli Maxiboom <Holiday Decor Vendor>
-				coord = { 52.4, 54.3, RAZORWIND_SHORES },
-			}),
-			n(255299, {	-- Lefton Farrer <Decor Vendor>
-				coord = { 53.5, 58.5, RAZORWIND_SHORES },
-			}),
-			n(240465, {	-- Lonomia <Cursed Goods>
-				coord = { 68.3, 75.5, RAZORWIND_SHORES },
-			}),
-			n(257257, {	-- Merki <Decor Vendor>
-				coord = { 54.0, 58.8, RAZORWIND_SHORES },
-			}),
-			n(254687, {	-- Rotha <General Contractor>
-				coord = { 53.5, 56.6, RAZORWIND_SHORES },
-			}),
-			n(255297, {	-- Shon'ja <Decor Vendor>
-				coord = { 54.1, 59.0, RAZORWIND_SHORES },
-			}),
-			n(255949, {	-- Zin'nin <Mixologist & Theater Decor Specialist>
-				coord = { 41.2, 79.0, RAZORWIND_SHORES },
-			}),
-			n(255520, {	-- Xiz'ro <Lumberjack>
-				coord = { 54.2, 58.0, RAZORWIND_SHORES },
-			}),
+			n(255301, { coord = { 53.6, 58.0, RAZORWIND_SHORES } }),	-- Botanist Boh'an <Decor Vendor>
+			n(255278, { coord = { 54.1, 59.1, RAZORWIND_SHORES } }),	-- Gronthul <Decor Vendor>
+			n(255298, { coord = { 53.5, 58.5, RAZORWIND_SHORES } }),	-- Jehzar Starfall <Decor Vendor>
+			n(271366, { coord = { 52.4, 54.3, RAZORWIND_SHORES } }),	-- Jolli Maxiboom <Holiday Decor Vendor>
+			n(255299, { coord = { 53.5, 58.5, RAZORWIND_SHORES } }),	-- Lefton Farrer <Decor Vendor>
+			n(240465, { coord = { 68.3, 75.5, RAZORWIND_SHORES } }),	-- Lonomia <Cursed Goods>
+			n(257257, { coord = { 54.0, 58.8, RAZORWIND_SHORES } }),	-- Merki <Decor Vendor>
+			n(254687, { coord = { 53.5, 56.6, RAZORWIND_SHORES } }),	-- Rotha <General Contractor>
+			n(255297, { coord = { 54.1, 59.0, RAZORWIND_SHORES } }),	-- Shon'ja <Decor Vendor>
+			n(255520, { coord = { 54.2, 58.0, RAZORWIND_SHORES } }),	-- Xiz'ro <Lumberjack>
+			n(255949, { coord = { 41.2, 79.0, RAZORWIND_SHORES } }),	-- Zin'nin <Mixologist & Theater Decor Specialist>
 		}),
 	},
 }));
