@@ -64,11 +64,13 @@ instanceroot(2981, {	-- Hyjal Summit
 			},
 		}),
 		e(3339, {	-- Time-Lost Battalion
-			creatureID = 263564,	-- Time-Lost Battalion Controller
+			crs = {
+				263564,	-- Time-Lost Battalion Controller
+				250081,	-- Vaelorian
+			},
 			groups = {
-				i(278256, {	-- Belt of Endless Marches
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278539),	-- Astral Veil
+				i(278256),	-- Belt of Endless Marches
 				i(278255, {	-- Echoesworn Brigandine
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
@@ -79,52 +81,33 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278258, {	-- Greathelm of the Colossus
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
-				i(278267, {	-- Legguards of the Last Stand
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278267),	-- Legguards of the Last Stand
 				i(278266),	-- Legionstriders
 				i(278520),	-- Moonscribe Trousers
-				i(278526, {	-- Pauldrons of Zin-Azshari
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
-				i(278218, {	-- Rumination
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
-				i(278257, {	-- Spiritbound Wristguards
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278526),	-- Pauldrons of Zin-Azshari
+				i(278218),	-- Rumination
+				i(278257),	-- Spiritbound Wristguards
 				i(278263, {	-- Spritewing Mantle
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
-				i(279489, {	-- Starcaller Cord
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
-				i(278264, {	-- Vaelorian's Clutches
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
-				i(278260, {	-- Wraithfang Knives
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(279489),	-- Starcaller Cord
+				i(278264),	-- Vaelorian's Clutches
+				i(278260),	-- Wraithfang Knives
 			},
 		}),
 		e(3340, {	-- Sylvestris and Stormwraith
 			creatureID = 257638,	-- Sylvestris Dusksong
 			groups = {
-				i(278296, {	-- Aerieguard Breastplate
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278296),	-- Aerieguard Breastplate
 				i(278272),	-- Belt of Restorative Gales
 				i(278275),	-- Cuirass of the Broken Oath
 				i(278294),	-- Dusksong Dungarees
 				i(18203),	-- Eskhandar's Right Claw
 				i(278219),	-- Featherstorm Longbow
-				i(278295, {	-- Girdle of Soothing Winds
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
-				i(278277, {	-- Huntmaster's Gauntlets
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278295),	-- Girdle of Soothing Winds
+				i(278277),	-- Huntmaster's Gauntlets
 				i(278278),	-- Libram of the Wild Sky
+				i(278547),	-- Nighthunt Signet
 				i(278273),	-- Roostkeeper's Visage
 				i(278546),	-- Shockseed Amulet
 				i(278220),	-- Stormwraith's Talon
@@ -207,6 +190,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			creatureID = 250076,
 			groups = {
 				i(278251),	-- Blightbark Hauberk
+				i(278216),	-- Bulwark of Lost Seasons
 				i(278270),	-- Decayer's Drape
 				i(279486),	-- Dynastic Breastplate
 				i(278253),	-- Fallen Grove Sabatons
@@ -264,6 +248,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(279030),	-- Corrupted Pauldrons of the Harbinger
 				i(279029),	-- Corrupted Pauldrons of the Sentinel
 				i(279028),	-- Corrupted Pauldrons of the Warden
+				i(278474),	-- Legplates of Mourning
 				i(278450),	-- Phantomspeaker Mask
 				i(278463, {	-- Shriekstep Slippers
 					timeline = { TIMELINE.CREATED_1_60_1 },
@@ -276,26 +261,20 @@ instanceroot(2981, {	-- Hyjal Summit
 		}),
 		e(3347, {	-- Council of Thorns
 			crs = {
+				250080,	-- Basaltus
+				250082,	-- Elder Sendariel
 				250084,	-- Baelin Ashleaf
 				263142,	-- Baelin Ashleaf
 				263143,	-- Baelin Ashleaf
 			},
 			groups = {
-				i(278269, {	-- Basaltus' Seal
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278269),	-- Basaltus' Seal
 				i(278455, {	-- Footwraps of Serenity
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
-				i(278443, {	-- Leggings of Ancient Council
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
-				i(278259, {	-- Phantom Commander Cloak
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
-				i(278456, {	-- Rootbinder's Boots
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278443),	-- Leggings of Ancient Council
+				i(278259),	-- Phantom Commander Cloak
+				i(278456),	-- Rootbinder's Boots
 			},
 		}),
 		e(3348, {	-- Nythus the Dreambound
@@ -309,9 +288,6 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278429),	-- Dreambound Husk
 				i(278464),	-- Gloves of Bitter Service
 				i(278475),	-- Gorget of Remorse
-				i(278474, {	-- Legplates of Mourning
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
 				i(278461, {	-- Secare'alas, Edge of Shattering Skies
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),

@@ -79,6 +79,22 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 			}),
 		}),
 		n(QUESTS, {
+			q(97235, {	-- A Ring of Gems
+				qg = 266861,	-- Nelanna Keeneye <Quartermaster>
+				coord = { 52.8, 40.4, MAP.WINTERSPRING },
+				minReputation = { FACTION_FOREVER_THE_WATCHERS, FRIENDLY },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/8 Enchanted Thorium Bar
+						provider = { "i", 12655 },	-- Enchanted Thorium Bar
+					}),
+					i(275969),	-- Initiate's Signet of Brilliance
+					i(275968),	-- Initiate's Signet of Ferocity
+					i(275970),	-- Initiate's Signet of Resolve
+					i(275971),	-- Initiate's Signet of Vigilance
+				},
+			}),
 			q(6605, {	-- A Strange One
 				qg = 11755,	-- Harlo Wigglesworth
 				coord = { 61.0, 38.4, MAP.WINTERSPRING },

@@ -10058,6 +10058,13 @@ fp(52,{coords={
 fp(53,{coords={
 [1452]={{60.4,36.4}}},crs={11139},r=1})}),
 h(-45,{
+q(97235,{awp=16001,coords={
+[1452]={{52.8,40.4}}},lvl=60,minReputation={2819,3000},qgs={266861},g={
+qo(1,{providers={{"i",12655}}}),
+i(275969,{b=1,f=52,lvl=60,minReputation={2819,3000}}),
+i(275968,{b=1,f=52,lvl=60,minReputation={2819,3000}}),
+i(275970,{b=1,f=52,lvl=60,minReputation={2819,3000}}),
+i(275971,{b=1,f=52,lvl=60,minReputation={2819,3000}})}}),
 q(6605,{coords={
 [1452]={{61,38.4}}},isBreadcrumb=1,lvl=49,nextQuests={4505},qgs={11755},r=1}),
 q(8798,{coords={

@@ -49,18 +49,22 @@ instanceroot(78790, {	-- Barrow Deeps
 			i(278659),	-- Webwoven Sash
 		}),
 		n(259907, {	-- Amethrax
+			i(278663),	-- Cabochon-Stitched Leggings
 			i(277179),	-- Corrupted Amethrax Shard
+			i(278914),	-- Crystalheart Skullcap
 			i(278658),	-- Crystalline Rampart
 			i(278662),	-- Garb of Endless Gleam
 			i(278918),	-- Gemcutter's Grips
 			i(278919),	-- Pulsewalker Boots
 			i(278921),	-- Ring of Violet Diamonds
 			i(278614),	-- Strataspike
+			i(279494),	-- Vambraces of Echoing Stone
 		}),
 		n(259866, {	-- Well of Sorrow
 			i(278931),	-- Breastplate of the Drowned Moon
 			i(277178),	-- Corrupted Sorrowful Shard
 			i(278661),	-- Hexcalibur
+			i(278927),	-- Purified Loop
 			i(278933),	-- Riptide Pendant
 		}),
 		n(259867, {	-- Chillhowl
