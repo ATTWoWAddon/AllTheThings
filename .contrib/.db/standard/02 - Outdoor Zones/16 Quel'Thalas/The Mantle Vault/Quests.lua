@@ -59,10 +59,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 					coord = { 41.5, 18.7, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 					groups = {
 						i(286056),	-- Mantle Vault Halberd
+						i(286066),	-- Mantle Vault Handaxe
 						i(286062),	-- Mantle Vault Knife
 						i(286181),	-- Mantle Vault Pillar
 						i(286057),	-- Mantle Vault Shooter
 						i(286061),	-- Mantle Vault Spellblade
+						i(286064),	-- Mantle Vault Stabber
 						i(286059),	-- Mantle Vault Thrasher
 						i(286068),	-- Mantle Vault Warglaive
 					},
@@ -272,12 +274,15 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 	}),
 });
 
---[[root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
+root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 	m(MAP.MIDNIGHT.QUELTHALAS, {
 		m(MAP.MIDNIGHT.THE_MANTLE_VAULT, {
-			n(QUESTS, {
-				
-			}),
+			timeline = { ADDED_12_2_0 },
+			groups = {
+				n(QUESTS, {
+					q(95565),	-- The Radiant Core faction unlocked, after turning in Shadow Strings (95724)
+				}),
+			},
 		}),
 	}),
-}));--]]
+}));
