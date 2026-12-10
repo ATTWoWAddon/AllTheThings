@@ -240,7 +240,7 @@ n(4730,{coords={
 mnt(10789,{itemID=8632,lvl=40}),
 mnt(10793,{itemID=8629,lvl=40}),
 mnt(8394,{itemID=8631,lvl=40}),
-i(274706,{awp=16001,b=1,f=100,lvl=40,spellID=1294897}),
+mnt(1294897,{awp=16001,b=1,itemID=274706,lvl=40}),
 mnt(23221,{itemID=18766,lvl=60}),
 mnt(23219,{itemID=18767,lvl=60}),
 mnt(23338,{itemID=18902,lvl=60})}})),
@@ -6113,7 +6113,7 @@ n(3685,{coords={
 [1412]={{47.6,58.4}}},minReputation={81,42000},r=1,g={
 mnt(18989,{itemID=15277,lvl=40}),
 mnt(18990,{itemID=15290,lvl=40}),
-i(275993,{awp=16001,b=1,f=100,lvl=40,spellID=1298450}),
+mnt(1298450,{awp=16001,b=1,itemID=275993,lvl=40}),
 mnt(23247,{itemID=18793,lvl=60}),
 mnt(23249,{itemID=18794,lvl=60}),
 mnt(23248,{itemID=18795,lvl=60})}})),
@@ -7340,7 +7340,7 @@ s(157936,4832,{f=5,loc=46,lvl=24}),
 s(157937,4833,{f=6,loc=41,lvl=23}),
 s(157938,4835,{f=6,loc=41,lvl=25})}}),
 n(269152,{awp=16001,r=1,g={
-i(277960,{b=1,f=100,lvl=40,spellID=1303075})}}),
+mnt(1303075,{b=1,itemID=277960,lvl=40})}}),
 n(4086,{coords={
 [1442]={{58.2,51.6}}},g={
 s(157923,4817,{f=26,lvl=17}),
@@ -19906,9 +19906,9 @@ n(4731,{coords={
 [1420]={{59.8,52.6}}},minReputation={68,42000},r=1,g={
 mnt(17463,{itemID=13332,lvl=40,requireSkill=554}),
 mnt(17464,{itemID=13333,lvl=40,requireSkill=554}),
-i(276063,{awp=16001,b=1,f=100,lvl=40,requireSkill=554,spellID=1298496}),
+mnt(1298496,{awp=16001,b=1,itemID=276063,lvl=40,requireSkill=554}),
 mnt(17465,{itemID=13334,lvl=60,requireSkill=554}),
-i(274799,{awp=16001,b=1,f=100,lvl=60,requireSkill=554,spellID=1295387}),
+mnt(1295387,{awp=16001,b=1,itemID=274799,lvl=60,requireSkill=554}),
 mnt(23246,{itemID=18791,lvl=60,requireSkill=554}),
 mnt(17462,{itemID=13331,lvl=40,requireSkill=554})}}))}),
 h(-63,{
@@ -22421,12 +22421,12 @@ n(251965,{coords={
 [2521]={{43.4,23.5}}},sym={{"select","symselector",41},{"pop"},{"select","itemID",2129,17184}}}),
 n(265756,{coords={
 [2521]={{53.8,81.2}}},g={
-i(269681,{b=1,f=100,lvl=40,spellID=1286024}),
-i(269683,{b=1,f=100,lvl=40,spellID=1286026}),
-i(269671,{b=1,f=100,lvl=60,spellID=1286011}),
-i(269678,{b=1,f=100,lvl=60,spellID=1286022}),
-i(274933,{b=1,f=100,lvl=60,spellID=1295683}),
-i(274930,{b=1,f=100,lvl=40,spellID=1295678})}}),
+mnt(1286024,{b=1,itemID=269681,lvl=40}),
+mnt(1286026,{b=1,itemID=269683,lvl=40}),
+mnt(1286011,{b=1,itemID=269671,lvl=60}),
+mnt(1286022,{b=1,itemID=269678,lvl=60}),
+mnt(1295683,{b=1,itemID=274933,lvl=60}),
+mnt(1295678,{b=1,itemID=274930,lvl=40})}}),
 n(251365,{coords={
 [2521]={{43.5,23.7}}},sym={{"select","symselector",24,14},{"pop"}}}),
 n(257020,{coords={

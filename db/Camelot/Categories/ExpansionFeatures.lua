@@ -1,7 +1,7 @@
 ﻿---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
-local cu,faction,flt,h,hqt,i,inst,n,p,prof,q,qo,r,s,title=_.CreateCurrencyClass,_.CreateFaction,_.CreateFilter,_.CreateCustomHeader,_.CreateHQT,_.CreateItem,_.CreateInstance,_.CreateNPC,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateTitle;
+local cu,faction,flt,h,hqt,i,inst,mnt,n,p,prof,q,qo,r,s,title=_.CreateCurrencyClass,_.CreateFaction,_.CreateFilter,_.CreateCustomHeader,_.CreateHQT,_.CreateItem,_.CreateInstance,_.CreateMount,_.CreateNPC,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateTitle;
 categories.ExpansionFeatures=
 h(-735,{SortPriority=35,g={
 h(-554,{symselector=67,u=3,g={
@@ -910,7 +910,7 @@ r(1252322,{b=1,cost={{"c",3402,90}},itemID=251425,learnedAt=250,minReputation={2
 r(1252332,{b=1,cost={{"c",3402,90}},itemID=251435,learnedAt=225,minReputation={2587,9000},requireSkill=164,skillID=2938})}}),
 n(256736,{coords={
 [1433]={{8.4,72}}},r=2,g={
-i(262766,{b=1,cost={{"c",3402,6000}},f=100,lvl=60,minReputation={2586,42000},spellID=1301636})}}),
+mnt(1301636,{b=1,cost={{"c",3402,6000}},itemID=262766,lvl=60,minReputation={2586,42000}})}}),
 n(248202,{coords={
 [1413]={{49.6,29.6}}},r=1,g={
 r(1257372,{b=1,cost={{"c",3402,30}},itemID=253894,learnedAt=60,minReputation={2587,0},requireSkill=197,skillID=2948}),
@@ -1101,7 +1101,7 @@ r(1251752,{b=1,cost={{"c",3402,180}},itemID=250998,learnedAt=280,minReputation={
 r(1251748,{b=1,cost={{"c",3402,180}},itemID=250994,learnedAt=275,minReputation={2586,9000},requireSkill=171,skillID=2937})}}),
 n(256400,{coords={
 [1413]={{49.6,28.8}}},r=1,g={
-i(262766,{b=1,cost={{"c",3402,6000}},f=100,lvl=60,minReputation={2587,42000},spellID=1301636})}}),
+mnt(1301636,{b=1,cost={{"c",3402,6000}},itemID=262766,lvl=60,minReputation={2587,42000}})}}),
 n(248201,{coords={
 [1413]={{49.6,29.6}}},r=1,g={
 i(271626,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95948,requireSkill=165,spellID=1289199,g={

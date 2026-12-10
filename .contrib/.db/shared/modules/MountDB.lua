@@ -55,6 +55,20 @@ i(239695, 1229308); -- Scarlet Steed
 
 -- FOREVER --
 -- #if FOREVER
+i(262766, 1301636);	-- Reins of the Pack Kodo
+i(265840, 1277336);	-- Purple Skeletal Horse
+i(269671, 1286011);	-- Swift Empyrean Galestrider
+i(269678, 1286022);	-- Swift Stormy Galestrider
+i(269681, 1286024);	-- Empyrean Galestrider
+i(269683, 1286026);	-- Stormy Galestrider
+i(274706, 1294897);	-- Reins of the Striped Dawnsaber
+i(274799, 1295387);	-- Ochre Skeletal Warhorse
+i(274930, 1295678);	-- Umber Galestrider
+i(274933, 1295683);	-- Swift Umber Galestrider
+i(275993, 1298450);	-- White Kodo
+i(276063, 1298496);	-- Black Skeletal Horse
+i(277718, 1302661);	-- Reins of the Spectral Bear
+i(277960, 1303075);	-- Lavender Kodo
 i(280544, 1309208);	-- Cerulean Prideclaw
 i(280611, 1309405);	-- Veteran Adventurer's Loyal Companion
 -- #endif
