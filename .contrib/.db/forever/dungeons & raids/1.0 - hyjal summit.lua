@@ -97,11 +97,40 @@ instanceroot(78789, {	-- Hyjal Summit
 			i(279030),	-- Corrupted Pauldrons of the Harbinger
 			i(279029),	-- Corrupted Pauldrons of the Sentinel
 			i(279028),	-- Corrupted Pauldrons of the Warden
+			i(278450),	-- Phantomspeaker Mask
+			i(278229),	-- Soulrip Staff
+			i(278449),	-- Tunic of the Restless
+		}),
+		n(249787, {	-- Anara Chillwind
+			i(278221),	-- Eventide Blade
+			i(278524),	-- Moon Guard Warhelm
+			i(278304),	-- Prism of Duality
+			i(278311),	-- Ring of Last Light
+			i(278299),	-- Robe of Veiled Stars
+			i(278303),	-- Shattering Star Girdle
+			i(278305),	-- Wand of Pale Light
+		}),
+		n(253861, {	-- Elder Minderel
+			i(278313),	-- Cowl of Winter's Grace
+			i(278480),	-- Foreststalker Treads
+			i(278312),	-- Frozen Shoulderpads
+			i(278319),	-- Leggings of the White Summit
+			i(278317),	-- Shroud of Vitality
+			i(278541),	-- Vest of Unshackled Beasts
 		}),
 		n(250074, {	-- Tracker Stillwind
+			i(278412),	-- Cloak of the Unerring
 			i(279042),	-- Corrupted Boots of the Harbinger
 			i(279041),	-- Corrupted Boots of the Sentinel
 			i(279040),	-- Corrupted Boots of the Warden
+			i(278390),	-- Godhunter Grips
+			i(16665),	-- Tome of Tranquilizing Shot
+		}),
+		n(250078, {	-- Nythus the Dreambound
+			i(278405),	-- Despair's End
+			i(278429),	-- Dreambound Husk
+			i(278475),	-- Gorget of Remorse
+			i(278473),	-- Sky-Shorn Bracers
 		}),
 		--[[
 		e(, {	--
