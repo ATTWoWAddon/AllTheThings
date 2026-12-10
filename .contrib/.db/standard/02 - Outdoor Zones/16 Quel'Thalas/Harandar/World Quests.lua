@@ -304,6 +304,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 							{ 40.4, 59.7, MAP.MIDNIGHT.HARANDAR },
 							{ 40.5, 54.6, MAP.MIDNIGHT.HARANDAR },
 							{ 40.5, 59.7, MAP.MIDNIGHT.HARANDAR },
+							{ 41.0, 52.2, MAP.MIDNIGHT.HARANDAR },
+							{ 41.0, 57.9, MAP.MIDNIGHT.HARANDAR },
+							{ 42.3, 52.4, MAP.MIDNIGHT.HARANDAR },
+							{ 42.3, 52.5, MAP.MIDNIGHT.HARANDAR },
+							{ 43.1, 54.2, MAP.MIDNIGHT.HARANDAR },
+							{ 44.7, 54.1, MAP.MIDNIGHT.HARANDAR },
 						},
 					}),
 					objective(2, {	-- 0/6 Phytogenic Poison Part
