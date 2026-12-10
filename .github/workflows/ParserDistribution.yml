@@ -73,6 +73,7 @@ jobs:
         shell: pwsh
         env:
           SOURCE_SHA: ${{ needs.source.outputs.sha }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           $options = @()
           if ($env:GITHUB_EVENT_NAME -eq 'pull_request') { $options += '--allow-drift' }

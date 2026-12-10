@@ -1,18 +1,23 @@
 """Build the commit-matched developer DB bundle using the Windows Parser."""
 
 import argparse
+from datetime import datetime
 import hashlib
+import json
 import os
 import posixpath
+import re
 import shutil
 import subprocess
 import tempfile
+import urllib.parse
+import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
 from pathlib import Path
 
 from stabilize_criteria import stabilize_criteria
-from sync_db import current_identity, file_sha256
+from sync_db import current_identity, file_sha256, git
 
 
 BASE_CONFIG = "standard/.config/retail/retail.config"
@@ -27,6 +32,10 @@ FLAVORS = {
     "Camelot": "forever/.config/forever.config",
 }
 PREVIEWS = (".beta", ".ptr")
+EVENT_CALENDAR_CLOCK = re.compile(
+    rb'(?m)^[ \t]*if data\.eventSchedule then\r?\n[ \t]*local schedule = "\{";\r?\n'
+    rb'[ \t]*local currentDate = os\.date\("\*t"(?=\);)'
+)
 
 
 def checkout(repo, commit, scratch):
@@ -43,13 +52,59 @@ def checkout(repo, commit, scratch):
     return tree
 
 
-def parse_flavors(tree):
+def calendar_epoch(repo, commit, flavor):
+    path = f"db/{flavor}/NameDB.lua"
+    if git(repo, "rev-parse", "--is-shallow-repository") == "false":
+        timestamp = git(repo, "log", "-1", "--no-show-signature", "--format=%ct", commit, "--", path)
+        if not timestamp:
+            raise ValueError(f"No Git history for {path} at {commit}")
+        return int(timestamp)
+
+    # At a shallow boundary Git reports the checkout itself as the last edit.
+    # Ask for the same path-limited history without downloading the full repo.
+    repository = os.environ.get("GITHUB_REPOSITORY", "")
+    if not re.fullmatch(r"[\w.-]+/[\w.-]+", repository):
+        raise ValueError(f"Set GITHUB_REPOSITORY=owner/repo or use a full clone to date {path} at {commit}")
+    query = urllib.parse.urlencode({"sha": commit, "path": path, "per_page": 1})
+    request = urllib.request.Request(f"https://api.github.com/repos/{repository}/commits?{query}",
+                                     headers={"Accept": "application/vnd.github+json"})
+    token = os.environ.get("GH_TOKEN")
+    if token:
+        request.add_header("Authorization", f"Bearer {token}")
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            date = json.load(response)[0]["commit"]["committer"]["date"]
+        if not isinstance(date, str):
+            raise ValueError(f"Invalid GitHub committer date {date!r}")
+        timestamp = datetime.fromisoformat(date.replace("Z", "+00:00"))
+        if timestamp.tzinfo is None:
+            raise ValueError(f"Missing timezone in {date!r}")
+        return int(timestamp.timestamp())
+    except (OSError, IndexError, KeyError, OverflowError, TypeError, ValueError) as error:
+        raise ValueError(f"Cannot date {path} at {commit} in {repository}: {error}. "
+                         "Check the GitHub repository and access, or use a full clone.") from error
+
+
+def parse_flavors(tree, repo, commit):
     tools = tree / ".contrib" / ".tools"
+    calendar = tree / ".contrib" / ".db" / "shared" / "functions" / "Shortcuts.lua"
+    source = calendar.read_bytes() if calendar.is_file() else b""
+    clocks = list(EVENT_CALENDAR_CLOCK.finditer(source))
+    if len(clocks) > 1:
+        raise ValueError("Multiple event schedule clocks found in Shortcuts.lua")
     # The development DB encodes Lua os.time() phase dates in US Central time.
     env = dict(os.environ, TZ="CST6CDT")
+    env.pop("GH_TOKEN", None)
     print(f"Parser time zone: {env['TZ']}", flush=True)
     for flavor, config in FLAVORS.items():
         print(f"Building {flavor}", flush=True)
+        if clocks:
+            # Only the relative event schedules depend on the date of export.
+            # Recompute them from the source rules at this NameDB's last edit.
+            epoch = calendar_epoch(repo, commit, flavor)
+            offset = clocks[0].end()
+            calendar.write_bytes(source[:offset] + f", {epoch}".encode("ascii") + source[offset:])
+            print(f"Event calendar reference for {flavor}: {epoch}", flush=True)
         # Contributor builds use the configured category line breaks. Passing
         # auto would suppress those line breaks on every generated category.
         command = [str(tools / "Parser.exe"), f"baseconfig=../.db/{BASE_CONFIG}"]
@@ -146,7 +201,7 @@ def main():
         # preview snapshots. Keep their exact checkout contents in the bundle.
         for preview in PREVIEWS:
             shutil.copytree(baseline / preview, db / preview)
-        parse_flavors(tree)
+        parse_flavors(tree, repo, commit)
         # Pre-Wrath exports use private, run-dependent IDs for some criteria.
         for flavor in ("Vanilla", "VanillaSOD", "TBC"):
             stabilize_criteria(db / flavor, baseline / flavor)
