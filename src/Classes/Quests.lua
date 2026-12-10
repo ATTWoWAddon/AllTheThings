@@ -2168,6 +2168,11 @@ app.CreateQuestObjective = app.CreateClass("Objective", "objectiveID", {
 		-- Check to see if the objective was completed.
 		local questID = t.questID;
 		if questID then
+			-- A quest which is ready to turn in has every objective done, even when the game still reports one as
+			-- unfinished (e.g. the event objective of Grim Message (2932): finished = false, numFulfilled = 0)
+			-- (GetQuestLogTitle gives -1 for a failed quest)
+			local complete = C_QuestLog_IsComplete(questID);
+			if complete and complete ~= -1 then return 1; end
 			local objectives = C_QuestLog_GetQuestObjectives(questID);
 			if objectives then
 				local objective = objectives[t.objectiveID];
@@ -2220,6 +2225,9 @@ app.AddEventHandler("OnLoad", function()
 				if not reference.saved then
 					local objectives = C_QuestLog_GetQuestObjectives(reference.questID);
 					if objectives and #objectives > 0 then
+						-- (a quest ready to turn in can still report an objective as unfinished, see the Objective's 'saved')
+						local questComplete = C_QuestLog_IsComplete(reference.questID);
+						questComplete = questComplete and questComplete ~= -1;
 						if not objectified then
 							tooltipInfo[#tooltipInfo+1] = {
 								left = REQUIREMENTS,
@@ -2246,7 +2254,7 @@ app.AddEventHandler("OnLoad", function()
 
 							tooltipInfo[#tooltipInfo+1] = {
 								left = "  " .. text,
-								right = app.GetCompletionIcon(objective.finished),
+								right = app.GetCompletionIcon(objective.finished or questComplete),
 								r = 1, g = 1, b = 1,
 								wrap = true,
 							}
