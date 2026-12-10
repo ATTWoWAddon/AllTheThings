@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção se quiser expandir automaticamente apenas o(s) cabeçalho(s) de dificuldade da minilista correspondente(s) à dificuldade ativa ao entrar em uma masmorra ou raide.\n\nExemplo: expandir apenas o cabeçalho Heroico ao entrar em uma masmorra na dificuldade Heroica.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите автоматически разворачивать заголовки текущей сложности в мини списке, когда Вы входите в подземелье или рейд.\n\nПример: Разворачивать только Героический заголовок, когда в Героической сложности подземелья.",
 		cn = "启用此选项后，在进入地下城或团队副本时，小列表中将仅自动展开与当前激活难度相匹配的难度标题。\n\n示例：当进入英雄难度地下城时，仅展开英雄难度标题。",
-		tw = "如果要在進入地城或團隊副本時自動最小化小列表中未啟動的難度標題，請啟用此選項。\n\n比如：在普通難度地城中最小化英雄標題。",
+		tw = "啟用此選項後，進入地城或團隊副本時，迷你清單會只自動展開與目前難度相符的難度標題。\n\n例如：進入英雄難度地城時，只展開英雄難度標題。",
 	},
 })

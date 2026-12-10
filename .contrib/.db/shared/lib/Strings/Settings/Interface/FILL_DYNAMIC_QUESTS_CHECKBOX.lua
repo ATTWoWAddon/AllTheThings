@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Preencher Missões Dinâmicas",	-- TODO: verify it.
 		ru = "Считать Валюту собираемой",
 		cn = "显示可回收成本组",
-		tw = "顯示可回收成本組",
+		tw = "填入動態任務內容",
 	},
 })

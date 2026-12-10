@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Missões de Ligação",	-- TODO: verify it.
 		ru = "Задания-\"хлебные крохи\"",
 		cn = "线索任务",
-		tw = "無關緊要",
+		tw = "引導任務",
 	},
 })

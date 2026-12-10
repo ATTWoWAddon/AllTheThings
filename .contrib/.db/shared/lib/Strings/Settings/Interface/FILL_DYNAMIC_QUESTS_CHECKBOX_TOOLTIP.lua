@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção se quiser permitir que Itens/Moedas usados para comprar Coisas colecionáveis sejam preenchidos com essas compras quando estiverem sob Missões preenchidas automaticamente.\n\nPor exemplo, isso fará a janela [Missões Mundiais] se comportar como a minilista em vez da Lista Principal quanto à exibição de Custo.\nNote que, na maioria dos casos, isso aumentará drasticamente o conteúdo aparente na janela.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите считать валюту/предметы, которые можно использовать для получения собираемых Штучек, тоже считать собираемыми в наградах Заданий.",
 		cn = "如果您想让用于购买收藏品的物品/货币被视为收藏品并显示在动态填充的任务下，请启用此选项。 ",
-		tw = "如果您想讓用於購買收藏品的物品/貨幣被視為收藏品並顯示在動態填充的任務下，請啟用此選項。 ",
+		tw = "啟用此選項後，在自動填入的任務下方，用來購買收藏品的物品或貨幣會列出可購買的項目。\n\n例如，「世界任務」視窗顯示成本的方式會更像迷你清單，而非主清單。\n注意：大多數情況下，這會大幅增加視窗中顯示的內容。",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "ID do Conduíte",	-- TODO: verify it.
 		ru = "ID проводника",	-- TODO: verify it.
 		cn = "导能 ID",
-		tw = "靈印 ID",
+		tw = "導靈器 ID",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção se quiser ver como Locais de Origem as ervas, os veios de minério e os cardumes que fornecem um item.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите видеть травы, рудные жилы и косяки рыб, дающие предмет, в Местонахождении Источников.",	-- TODO: verify it.
 		cn = "如果你想在来源位置中查看提供物品的草药、矿脉和鱼群，请启用此选项。",	-- TODO: verify it.
-		tw = "如果你想在來源位置中查看提供物品的草藥、礦脈和魚群，請啟用此選項。",	-- TODO: verify it.
+		tw = "如果你想在來源位置中查看提供物品的草藥、礦脈和魚群，請啟用此選項。",
 	},
 })

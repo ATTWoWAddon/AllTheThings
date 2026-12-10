@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção se quiser que a janela de Requisitos da Cadeia de Missões (clique com o botão direito na Missão) mostre as Missões necessárias como subgrupos das Missões seguintes, ou seja, elas devem ser concluídas de dentro para fora.\n\nIsso ajuda a não perder Missões Introdutórias e deve ser usado principalmente pensando em concluir Missões.\n\nCaso contrário, os Requisitos da Cadeia de Missões serão exibidos em uma lista de cima para baixo, com a primeira Missão disponível no topo.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите, чтобы окно Требования Цепочек Заданий (Правый Клик по Заданию) показывало требующиеся Задания как подгруппы их последующих заданий, то есть они должны быть выполнены изнутри наружу.\n\nЭто полезно, чтобы не пропустить Хлебные Крохи, и должно быть использовано по большей части для завершения Заданий как цель.\n\nВ противном случае, Требования Цепочек Заданий будет отображаться списком сверху-вниз, с самым ранним доступным Заданием на самом верху.",
 		cn = "如果你想让任务链要求（右键单击任务）窗口将所需任务显示为其后续任务的子组，即它们必须从内到外完成，请启用此选项。\n\n这一点很有用，不会错过个别任务，应该主要用于完成任务的考虑。\n\n否则任务链要求将以自上而下的方式显示，最早的任务在最上面。",
-		tw = "如果你想讓任務鏈要求（點擊右鍵任務）視窗將所需任務顯示為其後續任務的子組，即它們必須從內到外完成，請啟用此選項。\n\n這一點很有用，不會錯過個別任務，應該主要用於完成任務的考慮。\n\n否則任務鏈要求將以自上而下的方式顯示，最早的任務在最上面。",
+		tw = "啟用此選項後，「任務鏈需求」（在任務上按右鍵）視窗會將前置任務顯示為後續任務的子群組，因此需要由內向外完成。\n\n這有助於避免錯過引導任務，主要適合用來完成任務。\n\n停用時，任務鏈需求會以由上而下的清單顯示，最早可接取的任務位於頂端。",
 	},
 })
