@@ -328,7 +328,6 @@ root(ROOTS.ExpansionFeatures, {
 			q(79094, {	-- The Lessons of Ta'zo
 				provider = { "i", 207972 },	-- The Lessons of Ta'zo
 				maps = { ORGRIMMAR },
-				races = HORDE_ONLY,
 			}),
 			q(84395, {	-- Undead Potatoes
 				provider = { "i", 228132 },	-- Undead Potatoes
