@@ -627,11 +627,12 @@ local function EnsureCurrentUpdate(group, working)
 	return group, working
 end
 -- An Object which is only listed as a provider (e.g. { "o", id } on a quest objective) has no group of its own,
--- so its search root is built from the groups which use it: their coords and maps, the Items they provide with it,
--- and their parent as its source
+-- so its search root is built from the groups which use it: their coords and maps, the icon of an Item they provide
+-- with it, and their parent as its source. The Items themselves are not listed: the groups using the Object are, and
+-- an Item would list them a second time under itself (they use it as a cost)
 local function CreateObjectFromProviderReferences(objectID, refs)
 	if not refs then return end
-	local root, coords, hasCoords, maps, items, seenItems, sourceParent
+	local root, coords, hasCoords, maps, itemID, sourceParent
 	local o, providers, p, refCoords, refMaps
 	for i=1,#refs do
 		o = refs[i]
@@ -642,7 +643,7 @@ local function CreateObjectFromProviderReferences(objectID, refs)
 				if p[1] == "o" and p[2] == objectID then
 					if not root then
 						root = CreateObject({ objectID = objectID })
-						coords, maps, items, seenItems = {}, {}, {}, {}
+						coords, maps = {}, {}
 						sourceParent = o.sourceParent or o.parent
 					elseif sourceParent ~= (o.sourceParent or o.parent) then
 						-- used in more than one place: no single source to show
@@ -658,11 +659,13 @@ local function CreateObjectFromProviderReferences(objectID, refs)
 					end
 					refMaps = o.maps
 					if refMaps then app.ArrayAppend(maps, refMaps) end
-					for m=1,#providers do
-						p = providers[m]
-						if p[1] == "i" and not seenItems[p[2]] then
-							seenItems[p[2]] = true
-							items[#items + 1] = CreateObject({ itemID = p[2] })
+					if not itemID then
+						for m=1,#providers do
+							p = providers[m]
+							if p[1] == "i" then
+								itemID = p[2]
+								break
+							end
 						end
 					end
 					break
@@ -673,8 +676,9 @@ local function CreateObjectFromProviderReferences(objectID, refs)
 	if not root then return end
 	if hasCoords then root.coords = coords end
 	if #maps > 0 then root.maps = maps end
-	-- (the Items come first, so the Object takes its icon from them)
-	if #items > 0 then root.g = items end
+	if itemID and not app.ObjectIcons[objectID] then
+		root.icon = app.WOWAPI.GetItemIcon(itemID)
+	end
 	if sourceParent then root.sourceParent = sourceParent end
 	return root
 end
