@@ -19,7 +19,23 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 			--sourceQuests = { ??? },	-- ??
 			qg = 257039,	-- Hawkrancher Saman
 			coord = { 41.8, 76.4, MAP.MIDNIGHT.SILVERMOON_CITY },
-			qi = 264165,	-- Tiff (QI!)
+			groups = {
+				objective(1, {	-- 0/1 Tiff captured
+					provider = { "n", 257255 },	-- Tiff <Hawkrancher Saman's Companion>
+					coord = { 36.8, 70.6, MAP.MIDNIGHT.SILVERMOON_CITY },
+				}),
+				objective(2, {	-- 0/1 Tiff captured, again
+					provider = { "n", 257262 },	-- Tiff <Hawkrancher Saman's Companion>
+					coord = { 30.8, 67.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+				}),
+				objective(3, {	-- 0/1 Tiff captured, actually
+					provider = { "n", 257264 },	-- Tiff <Hawkrancher Saman's Companion>
+					coord = { 36.2, 66.6, MAP.MIDNIGHT.SILVERMOON_CITY },
+				}),
+				objective(4, {	-- 0/1 Tiff
+					provider = { "i", 264165 },	-- Tiff
+				}),
+			},
 		}),
 		q(93965, {	-- Pet Wranglin'
 			sourceQuest = 94012,	-- Lost Lil' Strider
@@ -113,7 +129,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 		q(94474, {	-- The Great Vault
 			qg = 239670,	-- Vaultkeeper Elysa
 			coord = { 50.4, 64.9, MAP.MIDNIGHT.SILVERMOON_CITY },
-			qi = 265039,	-- Silvermoon Splendor (QI!)
+			groups = {
+				objective(1, {	-- 0/1 Silvermoon Splendor
+					provider = { "i", 265039 },	-- Silvermoon Splendor
+				}),
+			},
 		}),
 		q(95245, {	-- Midnight: World Tour
 			qg = 235787,	-- Lor'themar Theron
@@ -129,6 +149,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 		q(96245, {	-- You've Seen it All Before
 			description = "Automatically acquired on reaching level 90 if you have another level 90 character who has completed the campaign.",
 			timeline = { ADDED_12_0_5 },
+			groups = {
+				objective(1, {	-- 0/1 Speak with Soridormi
+					provider = { "n", 259153 },	-- Soridormi
+					coord = { 55.6, 69.8, MAP.MIDNIGHT.SILVERMOON_CITY },
+				}),
+			},
 		}),
 		-- Hunt for Xal'atath
 		q(98172, {	-- Trailing Xal'atath
@@ -150,7 +176,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 			qg = 269987,	-- Orin Straylight
 			coord = { 40.0, 64.8, MAP.MIDNIGHT.SILVERMOON_CITY },
 			timeline = { ADDED_12_1_0 },
-			qi = 265695,	-- Elementary Voidcore Shard (QI!)
+			groups = {
+				objective(1, {	-- 0/10 Elementary Voidcore Shard
+					provider = { "i", 265695 },	-- Elementary Voidcore Shard
+				}),
+			},
 		}),
 		q(97981, {	-- Umbral Blessings of the Catalyst
 			sourceQuest = 97978,	-- Prismatic Potential
@@ -183,7 +213,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 			qg = 269987,	-- Orin Straylight
 			coord = { 40.0, 64.8, MAP.MIDNIGHT.SILVERMOON_CITY },
 			timeline = { ADDED_12_1_5 },
-			qi = 280678,	-- Primordial Venom Mote (QI!)
+			groups = {
+				objective(1, {	-- 0/3 Primordial Venom Mote
+					provider = { "i", 280678 },	-- Primordial Venom Mote
+				}),
+			},
 		}),
 		q(98390, {	-- Ascending with Venomstones
 			sourceQuest = 98379,	-- Ancient Depths, Ancient Venom
