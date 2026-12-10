@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção se quiser ver uma mensagem no chat detalhando quais itens você coletou ou removeu da sua coleção.\n\nOBSERVAÇÃO: Isto existe porque a Blizzard adiciona aparências e outros itens colecionáveis silenciosamente e deixa de avisar sobre os itens adicionais disponíveis para você.\n\nRecomendamos manter esta opção ativada. Você ainda ouvirá a fanfarra com ela desativada, desde que essa opção esteja ativada.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите видеть сообщение в чате, объясняющее, какие предметы Вы получили или удалили из коллекции.\n\nПримечание: Эта настройка присутствует потому, что Blizzard бесшумно добавляет облики и другие собираемые предметы и не считает нужным оповещать Вас о дополнительных предметах, доступных Вам.\n\nМы рекомендуем оставить эту опцию включенной. Вы будете всё также слышать фанфары, если отключите её, если они включены.",
 		cn = "如果想在聊天中看到一条消息，详细说明收藏了哪些物品或从收藏中删除了哪些物品，请启用此选项。\n\n注意：这是因为暴雪默默地添加了外观和其他收藏品并且忽略了通知你可用的其他物品。\n\n我们建议你保持此设置。如果你打开了这个选项，你会听到警告声。",
-		tw = "如果想在聊天中看到一條訊息，詳細說明收藏了哪些物品或從收藏中刪除了哪些物品，請啟用此選項。\n\n注意：這是因為暴雪默默的加入了外觀和其他收藏品並且忽略了通知你可用的其他物品。\n\n我們建議你保持此設定。如果你打開了這個選項，你會聽到警告聲。",
+		tw = "啟用此選項後，聊天視窗會顯示你收集或移出收藏的物品。\n\n注意：暴雪有時會悄悄加入外觀及其他收藏品，卻沒有通知你這些額外項目可以取得，因此 ATT 提供此功能。\n\n建議保持此設定開啟。即使關閉此選項，只要另外啟用了慶祝音效，仍然會播放音效。",
 	},
 })

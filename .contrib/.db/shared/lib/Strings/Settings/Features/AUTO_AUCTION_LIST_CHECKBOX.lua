@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Abrir o Módulo de Leilões Automaticamente",	-- TODO: verify it.
 		ru = "Авто Открывать Модуль Аукциона",	-- TODO: verify it.
 		cn = "自动打开拍卖模块",
-		-- TODO: tw = "",
+		tw = "自動打開拍賣模組",
 	},
 })

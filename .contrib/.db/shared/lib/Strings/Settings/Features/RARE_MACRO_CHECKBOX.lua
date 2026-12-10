@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Macro para alvejar raros",	-- TODO: verify it.
 		ru = "Макрос выбора редких целей",	-- TODO: verify it.
 		cn = "稀有目标宏",	-- TODO: verify it.
-		tw = "稀有目標巨集",	-- TODO: verify it.
+		tw = "稀有目標巨集",
 	},
 })

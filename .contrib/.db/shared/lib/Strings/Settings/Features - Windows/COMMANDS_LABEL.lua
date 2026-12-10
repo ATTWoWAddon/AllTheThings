@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Comandos:",	-- TODO: verify it.
 		ru = "Команды:",	-- TODO: verify it.
 		cn = "命令：",
-		-- TODO: tw = "",
+		tw = "命令：",
 	},
 })

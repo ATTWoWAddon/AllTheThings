@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Abrir a Lista de Recompensas Automaticamente",	-- TODO: verify it.
 		ru = "Авто Открывать Список Пропаж",
 		cn = "自动打开奖励列表",
-		tw = "自動打開獎勵列表",
+		tw = "自動開啟懸賞清單",
 	},
 })

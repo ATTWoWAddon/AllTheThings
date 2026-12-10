@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "One row for each Thing, grouped into categories.",
+		tw = "每個項目各佔一列，依分類分組。",
 	},
 })

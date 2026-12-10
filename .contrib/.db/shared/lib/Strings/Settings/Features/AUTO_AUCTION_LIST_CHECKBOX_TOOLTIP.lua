@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção se quiser abrir automaticamente a Lista de Leilões ao abrir a casa de leilões.\n\nComando de Atalho: /attauctions",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите автоматически открывать Список Аукциона при открытии аукциона.\n\nБыстрая Команда: /attauctions",	-- TODO: verify it.
 		cn = "如果你希望打开拍卖行时自动打开拍卖列表，请启用此选项。\n\n快捷命令：/attauctions",
-		-- TODO: tw = "",
+		tw = "如果你希望開啟拍賣場時自動打開拍賣列表，請啟用此選項。\n\n快捷命令：/attauctions",
 	},
 })

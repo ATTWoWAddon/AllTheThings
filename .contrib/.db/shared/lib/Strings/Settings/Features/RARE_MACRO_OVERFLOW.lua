@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "%d raros cabem nas duas macros e %d não (255 caracteres cada).",	-- TODO: verify it.
 		ru = "В два макроса поместилось редких существ: %d, не поместилось: %d (по 255 символов).",	-- TODO: verify it.
 		cn = "%d 个稀有怪物已放入两个宏，%d 个放不下（每个 255 个字符）。",	-- TODO: verify it.
-		tw = "%d 個稀有怪物已放入兩個巨集，%d 個放不下（每個 255 個字元）。",	-- TODO: verify it.
+		tw = "%d 個稀有怪物的名稱已放入兩個巨集，另有 %d 個放不下（每個巨集上限 255 個字元）。",
 	},
 })
