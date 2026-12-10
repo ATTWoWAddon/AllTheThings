@@ -21,6 +21,7 @@ instanceroot(78789, {	-- Hyjal Summit
 		}),
 		n(250070, {	-- Old Gloomlurker
 			i(278416),	-- Belt of Faded Steps
+			i(278514),	-- Shroud of Bygone Thrones
 		}),
 		n(250077, {	-- Kathris the Haunted
 			i(279030),	-- Corrupted Pauldrons of the Harbinger
