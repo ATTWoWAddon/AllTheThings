@@ -1587,9 +1587,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				},
 			}),
 			q(97178, {	-- Ott of Tarren Mill
+				sourceQuest = 97174,	-- A Worthy Endeavor
 				qg = 246378,	-- Danitha Morr
 				coord = { 22.0, 44.6, MAP.TIRISFAL_GLADES },
+				maps = { MAP.HILLSBRAD_FOOTHILLS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = HORDE_PALADINS,
 				classes = { PALADIN },
 				lvl = 60,
 			}),
