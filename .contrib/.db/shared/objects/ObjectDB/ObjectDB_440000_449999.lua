@@ -1052,6 +1052,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "守衛聖地",
 		},
 	},
+[442685] = {
+		readable = "Old Chest",
+		model = 196989,
+		text = {
+			en = "Old Chest",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [442688] = {
 		readable = "Old Crate",
 		model = 198167,

@@ -1602,6 +1602,12 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 					i(221497),	-- Old Key (QS!)
 				},
 			}),
+			o(442685, {	-- Old Chest
+				sourceQuest = 95599,	-- The Old Key
+				questID = 95600,
+				coord = { 79.2, 49.5, MAP.FERALAS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 		}),
 		n(VENDORS, {
 			-- NOTE: This NPC stopped being a vendor with Cata, still available as a quest giver though
@@ -1847,10 +1853,6 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.CLASSIC, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			q(82657, {	-- Wild Leather Vest [A] (SoD copy): completed together with Wild Leather Vest [A] (2849)
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			q(95600, {	-- completed when opening the Old Chest after The Old Key (95599)
-				name = "Opened the Old Chest",
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 		}),

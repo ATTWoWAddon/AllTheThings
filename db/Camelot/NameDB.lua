@@ -1486,6 +1486,7 @@ local ObjectNames = {
 	[441946] = "Shrine of the Moon",
 	[441947] = "Shrine of the Beast",
 	[441948] = "Shrine of the Warden",
+	[442685] = "Old Chest",
 	[442688] = "Old Crate",
 	[456682] = "Half-Buried Mech",
 	[456814] = "Vertically Composited Patch Hampler",
@@ -2918,6 +2919,7 @@ local ObjectModels = {
 	[441946] = 201267,
 	[441947] = 201267,
 	[441948] = 201267,
+	[442685] = 196989,
 	[442688] = 198167,
 	[456682] = 197718,
 	[456814] = 197740,
@@ -3228,7 +3230,6 @@ local phases = {
 -- Automatic Types
 L.QUEST_NAMES = {
 	[78682] = "S03 - Rogue 35 Quest Reward",
-	[95600] = "Opened the Old Chest",
 }
 -- Add a Header & Filter debugger
 setmetatable(_.FilterConstants, {
