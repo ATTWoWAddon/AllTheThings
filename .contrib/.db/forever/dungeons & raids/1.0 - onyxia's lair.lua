@@ -259,6 +259,9 @@ instanceroot(760, {	-- Onyxia's Lair
 			i(278551, {	-- Matron's Call
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
+			i(278553, {	-- Prestor's Stride
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(278550, {	-- Regent's Veil
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),

@@ -27,30 +27,49 @@ instanceroot(78790, {	-- Barrow Deeps
 		n(259904, {	-- Elder Tangleclaw
 			i(278669),	-- Blackmaw Chopper
 			i(277175),	-- Corrupted Tangleclaw Shard
+			i(278960),	-- Crown of the Blackmaw
 			i(278961),	-- Earthshaker Sabatons
+			i(278958),	-- Greatbear Legguards
 			i(278947),	-- Hands of the Ancestors
 			i(278962),	-- Omenfur Pelt
 			i(278668),	-- The Tangleclaw
 			i(278963),	-- Totem of Elders
+			i(279497),	-- Warbelt of the Wildlord
 		}),
 		n(259902, {	-- Khalith the Dreadspinner
 			i(279496),	-- Broodweaver's Sabatons
 			i(277174),	-- Corrupted Dreadspinner Shard
 			i(278934),	-- Dreadspun Legwraps
+			i(278664),	-- Gallowsbough
+			i(278942),	-- Gravesilk Mantle
+			i(278935),	-- Scarletfang Vest
+			i(278939),	-- The Hanging Thread
+			i(278660),	-- Twin Fang Mantle
 			i(278938),	-- Venomclasp Gauntlets
+			i(278659),	-- Webwoven Sash
 		}),
 		n(259907, {	-- Amethrax
 			i(277179),	-- Corrupted Amethrax Shard
+			i(278658),	-- Crystalline Rampart
 			i(278662),	-- Garb of Endless Gleam
+			i(278918),	-- Gemcutter's Grips
+			i(278919),	-- Pulsewalker Boots
 			i(278921),	-- Ring of Violet Diamonds
+			i(278614),	-- Strataspike
 		}),
 		n(259866, {	-- Well of Sorrow
 			i(278931),	-- Breastplate of the Drowned Moon
 			i(277178),	-- Corrupted Sorrowful Shard
+			i(278661),	-- Hexcalibur
+			i(278933),	-- Riptide Pendant
 		}),
 		n(259867, {	-- Chillhowl
+			i(278607),	-- Auroral Epaulets
+			i(279493),	-- Chillhowl's Dominion
 			i(277172),	-- Corrupted Chillhowl Shard
+			i(278615),	-- Crown of the Hollow Queen
 			i(278666),	-- Crystalstring Hornbow
+			i(278555),	-- Deepscar Knucklebreaker
 			i(278657),	-- Deepwell Armguards
 			i(18204),	-- Eskhandar's Pelt
 			i(278611),	-- Legguards of Bitter Cold
