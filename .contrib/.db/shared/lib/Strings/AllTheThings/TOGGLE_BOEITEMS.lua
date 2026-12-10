@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Itens VaE/VaC",	-- TODO: verify it.
 		ru = "Переключить БоЕ/БоА Предметы",
 		cn = "切换装备绑定/拾取绑定物品",
-		tw = "切換裝備綁定/拾取綁定物品",
+		tw = "切換裝備綁定／帳號綁定物品",
 	},
 })

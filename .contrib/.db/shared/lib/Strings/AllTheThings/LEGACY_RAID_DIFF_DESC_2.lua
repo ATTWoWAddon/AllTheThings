@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Esta configuração permite personalizar a dificuldade de uma raide antiga. (Antes do Cerco a Orgrimmar)\n\nClique nesta linha para voltar ao Assistente de Raide.",	-- TODO: verify it.
 		ru = "Данная настройка позволяет изменять сложность старинного рейда. (До Осады Оргримара)\n\nНажмите эту строку, чтобы вернуться к Рейдовому Помощнику.",
 		cn = "此设置允许自定义经典拾取团队难度。（围攻奥格瑞玛之前的）\n\n点击此行可返回团队助手。",
-		tw = "此設定允許自訂經典拾取團隊難度。（圍攻奧格瑪之前的）\n\n點擊此行可返回團隊助手。",
+		tw = "此設定可調整舊版團隊副本（圍攻奧格瑪之前）的難度。\n\n點擊此列返回團隊助手。",
 	},
 })

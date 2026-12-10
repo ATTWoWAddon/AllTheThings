@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Contém o detalhamento visual do que é necessário para obter ou comprar todas as Coisas dentro do grupo de nível superior.\n\nObs.: No momento não inclui requisitos de Reagentes/Receitas!",	-- TODO: verify it.
 		ru = "Содержит визуальную справку о предметах, необходимых для покупки или получения всех Штучек в группе.\n\nЗаметка: На данный момент без учёта Реагентов/Рецептов!",
 		cn = "其中包含获取或购买顶级分组内所有物品所需的直观分类。\n\n注意：目前不包括药剂/配方需求！",
-		tw = "其中包含獲得或購買頂級分組內所有物品所需的直觀分類。\n\n注意：目前不包括藥劑/配方需求！",
+		tw = "此處列出取得或購買最上層群組內所有項目所需的各種成本。\n\n注意：目前不包含材料或配方需求！",
 	},
 })

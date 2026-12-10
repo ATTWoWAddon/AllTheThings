@@ -11,6 +11,6 @@ createLocalizationString({
 		pt = [[~"Estes são desbloqueados por personagem e não são atualmente compartilhados pela conta. Se alguém da Blizzard está lendo isso, seria muito interessante se fizesse isso em toda a conta.\n\nVocê precisa manualmente atualizar o addon apertando " .. SHIFT_KEY_TEXT .. " e clicando no cabeçalho para isso ser detectado."]],
 		ru = [[~"Эти Штучки открываются на каждом персонаже отдельно и на данный момент не распределяются на Вашу учётную запись. Если кто-нибудь из Blizzard читает это, будет просто шикарно, если Вы сделаете их на весь аккаунт.\n\nВы должны вручную обновить коллекцию через " .. SHIFT_KEY_TEXT .. " клик по заголовку, чтобы засчитать эту Штучку."]],
 		cn = [[~"这些是按角色解锁且目前尚未在战网中共享。如果暴雪有人在看，如果能把这些战网共享的话那就太好了。\n\n必须通过 " .. SHIFT_KEY_TEXT .. "点击要检测的标题手动刷新插件。"]],
-		tw = [[~"這些是按角色解鎖且目前尚未在戰隊中共享。如果暴雪有人在看，如果能把這些戰隊共享的話那就太好了。\n\n必須通過 " .. SHIFT_KEY_TEXT .. "點擊要檢測的標題手動刷新插件。"]],
+		tw = [[~"這些項目按角色解鎖，目前不會在帳號內共用。如果暴雪有人看到，希望你們能讓它們帳號共通。\n\n你必須按住 " .. SHIFT_KEY_TEXT .. " 並點擊標題，手動重新整理插件，才能偵測到這些項目。"]],
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção se quiser preencher todos os dados relevantes de um determinado PNJ (Saques Comuns de Chefes, Saques etc.). Esta opção pode causar bastante duplicação, mas a ideia é que o PNJ continue visível se você precisar de algo disponível com ele.\n\nObs.: Muito do conteúdo ao ar livre de Dragonflight depende desta opção ativada para ser preciso, já que muitos Raros compartilham saques comuns.\n\nPadrão: Desativado",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите видеть все вложенные данные для существ (Общая добыча, Добыча, и т.п.) отображаемых в мини-списке. Эта опция может привести к значительному дублированию Штучек, но идея в том, чтоб существа оставались в мини-списке, как будто с них что-то ещё нужно.\n\nПо умолчанию: отключено",
 		cn = "如果希望在小列表中显示时将所有相关数据嵌套到给定的 NPC（常见首领掉落、掉落等），请启用此选项。此选项可能会导致大量重复，但其想法是该 NPC 将小列表中保持可见，就好像需要特定于该 NPC 的内容一样。\n\n默认：关闭",
-		tw = "如果希望在小列表中顯示時將所有相關資料嵌套到給定的 NPC（常見首領掉落、掉落等），請啟用此選項。此選項可能會導致大量重複，但其想法是該 NPC 將在小列表中保持可見，就好像需要特定於該 NPC 的內容一樣。\n\n預設：關閉",
+		tw = "啟用此選項後，會為指定 NPC 填入所有相關資料（共同首領掉落、掉落物等）。這可能導致大量重複項目，但只要你需要該 NPC 可提供的物品，NPC 就會保持可見。\n\n注意：《巨龍崛起》戶外區域的許多稀有怪物共用掉落物，因此許多戶外內容需要啟用此設定才能正確顯示。\n\n預設：關閉",
 	},
 })

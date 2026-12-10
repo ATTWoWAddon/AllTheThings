@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Se você trocar seus talentos, sua especialização de saque muda junto.",	-- TODO: verify it.
 		ru = "Если Вы меняете Вашу Специализацию, Ваша Специализация для добычи меняется вместе с Вами.",
 		cn = "如果你改变你的专精，你的战利品就会随之改变。",
-		tw = "如果你改變你的專精，你的戰利品就會隨之改變。",
+		tw = "切換天賦時，拾取專精也會隨之切換。",
 	},
 })

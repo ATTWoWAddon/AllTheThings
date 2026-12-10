@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Requer uma posição mínima de %s com %s.",	-- TODO: verify it.
 		ru = "Требуется отношение не менее, чем %s с %s.",
 		cn = "最低阵营声望等级 %s 和 %s。",
-		tw = "最低陣營聲望等級 %s 和 %s。",
+		tw = "需要至少達到 %s 的 %s 聲望。",
 	},
 })

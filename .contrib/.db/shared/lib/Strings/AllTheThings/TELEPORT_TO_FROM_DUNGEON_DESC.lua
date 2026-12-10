@@ -14,7 +14,7 @@ createLocalizationString({
 		pt = "Clique aqui para se teleportar para/de sua instância atual.\n\nVocê pode usar os Cenários de Mists of Pandaria para sair rapidamente da sua instância atual desta forma.",	-- TODO: verify it.
 		ru = "Нажмите здесь, чтобы телепортировать в/из Вашего текущего подземелья.\n\nВы можете использовать Сценарии Пандарии, чтобы таким образом быстро телепортироваться из текущего подземелья.",
 		cn = "点击此处传送到当前副本或从当前副本传送。\n\n潘达利亚之谜以这种方式快速传送到当前副本之外。",
-		tw = "點擊此處傳送到當前地城或從當前地城傳送出去。\n\n潘達利亞之謎可以這種方式快速傳送到當前副本之外。",
+		tw = "點擊此處傳送至目前的副本，或從副本傳送離開。\n\n你可以利用《潘達利亞之謎》的事件，以這種方式快速離開目前的副本。",
 		-- #else
 		en = "Click here to teleport to/from your current instance when using Dungeon Group Finder.",
 		de = "Klicke hier um Euch von/zu Eurer derzeitigen Instanz zu teleportieren.\n\nIhr könnt die Mists of Pandaria Szenarien nutzen, um Euch auf diese Weise schnell aus Eurer aktuellen Instanz zu teleportieren.",	-- TODO: verify it.

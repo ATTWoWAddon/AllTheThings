@@ -15,6 +15,6 @@ createLocalizationString({
 		pt = "Armazenamento de decoração",	-- TODO: verify it.
 		ru = "Хранилище предметов обстановки",	-- TODO: verify it.
 		cn = "装饰储藏",	-- TODO: verify it.
-		tw = "裝飾儲藏",	-- TODO: verify it.
+		tw = "裝飾存放數",
 	},
 })

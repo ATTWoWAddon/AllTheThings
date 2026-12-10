@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Preenche dados comuns fornecidos por um Objeto de origem (ex.: baús, cartazes de procurado e objetos de missão).",	-- TODO: verify it.
 		ru = "Заполняет общие данные, которые предоставляются Известным Объектом (например, сундуки, объявления о розыске и объекты заданий).",	-- TODO: verify it.
 		cn = "填入由源对象提供的通用数据（例如宝箱、通缉告示和任务物体）。",	-- TODO: verify it.
-		tw = "填入源自物件的通用資料（例如寶箱、通緝告示和任務物件）。",	-- TODO: verify it.
+		tw = "補上來源物件提供的共通資料，例如寶箱、通緝告示和任務物件的資料。",
 	},
 })

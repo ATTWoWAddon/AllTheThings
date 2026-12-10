@@ -14,6 +14,6 @@ createLocalizationString({
 		pt = "A missão '%s' %s impedirá a coleta de '%s' %s",	-- TODO: verify it.
 		ru = "Задание '%s' %s не позволит собрать '%s' %s",
 		cn = "任务「%s」%s 将阻止收藏任务「%s」%s",
-		tw = "任務 '%s' %s 將阻止收藏無關緊要的任務 '%s' %s",
+		tw = "任務「%s」%s 將阻止收集任務「%s」%s",
 	},
 })

@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Não havia nada colecionável (de acordo com as Configurações atuais) para selecionar aleatoriamente.",	-- TODO: verify it.
 		ru = "Не из чего делать случайный выбор. Если включена опция 'Обновлять только видимые окна', то предварительно нужно открыть Основной Список (/att).",
 		cn = "没有什么可以随意选择的。如果在“设置”中启用了“临时更新”，则必须在使用此窗口之前更新主列表（/att）。",
-		tw = "沒有什麼可以隨意選擇的。如果在“設定”中啟用了“臨時更新”，則必須在使用此視窗之前更新主列表（/att）。",
+		tw = "根據目前設定，沒有可供隨機選擇的收藏項目。",
 	},
 })

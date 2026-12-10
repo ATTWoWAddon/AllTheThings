@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Clique aqui para remover o grupo da lista. Se você estiver sozinho, sairá do grupo discretamente sem ser teleportado para fora da instância em que está.",	-- TODO: verify it.
 		ru = "Нажмите здесь, чтобы отписать группу. Если Вы сами по себе, то покинете группу без телепортации Вас из подземелья.",
 		cn = "点击此处将群组除名。如果您独自一人，它会轻松地离开该组，而不会将您从您所在的任何实例中移出。 ",
-		tw = "點擊此處將群組除名。如果您獨自一人，它會輕鬆地離開該群組，而不會將您從您所在的任何實例中移出。 ",
+		tw = "點擊此處取消隊伍招募。如果隊伍中只有你一人，會安全離開隊伍，而不會被傳送出目前所在的副本。",
 	},
 })

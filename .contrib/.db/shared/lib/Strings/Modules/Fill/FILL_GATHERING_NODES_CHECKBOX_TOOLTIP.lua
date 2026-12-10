@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Preenche ervas, veios de minério e cardumes com o que eles fornecem.",	-- TODO: verify it.
 		ru = "Заполняет травы, рудные жилы и косяки рыб тем, что они дают.",	-- TODO: verify it.
 		cn = "为草药、矿脉和鱼群填入它们提供的物品。",	-- TODO: verify it.
-		tw = "為草藥、礦脈和魚群填入它們提供的物品。",	-- TODO: verify it.
+		tw = "為草藥、礦脈和魚群填入它們提供的物品。",
 	},
 })
