@@ -5652,10 +5652,6 @@ i(221020),	-- Rune of the Moon Goddess
 i(221191),	-- Dreamstone
 i(221192),	-- Dream Journal
 i(221199),	-- Satyrweed Tincture
-i(221256),	-- Right Arm of the Obliterator
-i(221257),	-- Left Arm of the Obliterator
-i(221258),	-- Right Foot of the Obliterator
-i(221259),	-- Left Foot of the Obliterator
 i(221260),	-- Head of the Obliterator
 i(221261),	-- Wildwhisper Draught
 i(221262),	-- Wild Offering

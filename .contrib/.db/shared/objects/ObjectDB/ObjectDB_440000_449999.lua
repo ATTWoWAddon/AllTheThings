@@ -967,6 +967,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[441909] = {
+		readable = "Head of the Obliterator",
+		model = 203097,
+		text = {
+			en = "Head of the Obliterator",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [441946] = {
 		readable = "Shrine of the Moon",
 		model = 201267,
