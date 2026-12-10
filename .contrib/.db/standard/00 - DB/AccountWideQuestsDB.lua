@@ -3036,6 +3036,9 @@ local AccountWideQuestsDB = {
 	99251,	-- Second Weekly Warband Aqir Token
 	99306,	-- The Labyrinth of Kindo'jan
 	99312,	-- On the Trail of Kindo'jan
+	99424,	-- ??
+	100327,	-- Cache of Champion Treasures
+	100329,	-- Cache of Heroic Treasures
 
 	-- Weird partial cases... ??
 	-- 45237,	-- Ensemble: Funerary Plate of the Chosen Dead (Only flags complete for Plate characters)

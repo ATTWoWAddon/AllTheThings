@@ -38,6 +38,77 @@ end})
 app.NPCDisplayIDFromID = NPCDisplayIDFromID
 
 local NPCNameFromID, NPCTitlesFromID = {},{}
+
+-- Saved NPC Names
+-- NPC names and titles read from the creature tooltips are saved in AllTheThingsAD (NPCNames, NPCTitles), so later
+-- sessions show them right away without loading a tooltip per NPC or waiting on the server. Inside instances the
+-- client hides NPC names (secret values), so a name saved earlier is also the only readable one there.
+-- They're kept for one client locale and game version (NPCNamesVersion): a new patch can rename NPCs, so it
+-- starts over then. Secret values are never saved. The settings can clear them (app.ClearSavedNPCNames).
+local SavedNPCNames, SavedNPCTitles
+local issecretvalue = app.WOWAPI.issecretvalue
+local function IsSaveableText(text)
+	-- check for a secret first, before the text is compared or stored anywhere
+	return not issecretvalue(text) and type(text) == "string" and text ~= ""
+end
+local function SaveNPCName(id, name)
+	if SavedNPCNames and IsSaveableText(name) and SavedNPCNames[id] ~= name then
+		SavedNPCNames[id] = name
+	end
+end
+local function SaveNPCTitle(id, title)
+	if SavedNPCTitles and IsSaveableText(title) and SavedNPCTitles[id] ~= title then
+		SavedNPCTitles[id] = title
+	end
+end
+-- Returns the saved name of the NPC (and restores its saved title), if there is one
+local function GetSavedNPCName(t, id)
+	local name = SavedNPCNames and SavedNPCNames[id]
+	if name then
+		t[id] = name
+		local title = SavedNPCTitles[id]
+		if title then NPCTitlesFromID[id] = title end
+		return name
+	end
+end
+app.AddEventHandler("OnSavedVariablesAvailable", function()
+	local savedData = app.LocalizeGlobalIfAllowed("AllTheThingsAD", true)
+	local version = GetLocale() .. " " .. (GetBuildInfo())
+	if savedData.NPCNamesVersion ~= version then
+		savedData.NPCNames = nil
+		savedData.NPCTitles = nil
+		savedData.NPCNamesVersion = version
+	end
+	SavedNPCNames = savedData.NPCNames
+	if not SavedNPCNames then
+		SavedNPCNames = {}
+		savedData.NPCNames = SavedNPCNames
+	end
+	SavedNPCTitles = savedData.NPCTitles
+	if not SavedNPCTitles then
+		SavedNPCTitles = {}
+		savedData.NPCTitles = SavedNPCTitles
+	end
+end)
+-- How many NPC names and titles are saved and roughly how many kB they take
+app.GetSavedNPCNamesSize = function()
+	local names, titles, bytes = 0, 0, 0
+	-- (a rough guess per table entry on top of the string itself)
+	local ENTRY = 40
+	if SavedNPCNames then
+		for _,name in pairs(SavedNPCNames) do
+			names = names + 1
+			bytes = bytes + ENTRY + #name
+		end
+	end
+	if SavedNPCTitles then
+		for _,title in pairs(SavedNPCTitles) do
+			titles = titles + 1
+			bytes = bytes + ENTRY + #title
+		end
+	end
+	return names, titles, bytes / 1024
+end
 local C_TooltipInfo_GetHyperlink = C_TooltipInfo and C_TooltipInfo.GetHyperlink
 local blacklisted = {
 	[TOOLTIP_UNIT_LEVEL:format("??")] = true,
@@ -109,6 +180,8 @@ if C_TooltipInfo_GetHyperlink then
 		if not id then return end
 
 		if id > 0 then
+			local saved = GetSavedNPCName(t, id)
+			if saved then return saved end
 			if IsWaitingToRetry(id) then return end
 			local tooltipData = C_TooltipInfo_GetHyperlink(("unit:Creature-0-0-0-0-%d-0000000000"):format(id))
 			if tooltipData then
@@ -121,6 +194,7 @@ if C_TooltipInfo_GetHyperlink then
 						and not blacklisted[leftText]
 					then
 						NPCTitlesFromID[id] = leftText
+						SaveNPCTitle(id, leftText)
 					end
 				end
 				-- return a secret name but don't cache it for re-use
@@ -130,6 +204,7 @@ if C_TooltipInfo_GetHyperlink then
 				end
 				if not IsRetrievingData(title) then
 					t[id] = title
+					SaveNPCName(id, title)
 					RetryNames[id] = nil
 					FirstNameFailAt[id] = nil
 					return title
@@ -171,6 +246,8 @@ else
 		id = id and tonumber(id)
 		if not id then return end
 		if id > 0 then
+			local saved = GetSavedNPCName(t, id)
+			if saved then return saved end
 			if IsWaitingToRetry(id) then return end
 			ATTCNPCHarvester:SetOwner(UIParent,"ANCHOR_NONE")
 			ATTCNPCHarvester:SetHyperlink(("unit:Creature-0-0-0-0-%d-0000000000"):format(id))
@@ -179,11 +256,13 @@ else
 				local leftText = ATTCNPCHarvesterTextLeft2:GetText()
 				if leftText and not blacklisted[leftText] then
 					NPCTitlesFromID[id] = leftText
+					SaveNPCTitle(id, leftText)
 				end
 			end
 			ATTCNPCHarvester:Hide()
 			if not IsRetrievingData(title) then
 				t[id] = title
+				SaveNPCName(id, title)
 				return title
 			end
 			RetryNames[id] = RetryNames[id] + 1
@@ -200,6 +279,13 @@ app.AddEventHandler("OnCurrentMapIDChanged", function()
 end)
 app.NPCNameFromID = NPCNameFromID
 app.NPCTitlesFromID = NPCTitlesFromID
+-- Forgets every saved NPC name and title, and the ones read this session, so they're looked up again
+app.ClearSavedNPCNames = function()
+	if SavedNPCNames then wipe(SavedNPCNames) end
+	if SavedNPCTitles then wipe(SavedNPCTitles) end
+	wipe(NPCNameFromID)
+	wipe(NPCTitlesFromID)
+end
 
 -- NPC Lib
 local CreateNPC

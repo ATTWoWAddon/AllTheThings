@@ -1965,6 +1965,7 @@ localize(ObjectNames, {
 	[179697] = "Baú do Tesouro da Arena",
 	[179827] = "Procurados/Desaparecidos/Achados e Perdidos",
 	[179880] = "Marca de Drakkisath",
+	[179910] = "Cesta de Piquenique do Banha",
 	[179913] = "Chamado às armas!",
 	[179914] = "Pilha de Ossos",
 	[179915] = "Pilha de Crânios",

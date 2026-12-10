@@ -1553,6 +1553,7 @@ hqt(83983,{an="n:1853",isDaily=1})}}),
 inst(236,{mapID=317,maps={318},g={
 hqt(83984,{an="n:11058",isDaily=1}),
 hqt(83985,{an="n:10516",isDaily=1}),
+hqt(83986,{an="n:11143",isDaily=1}),
 hqt(83987,{an="n:10808",isDaily=1}),
 hqt(83988,{an="n:11032",isDaily=1}),
 hqt(83990,{an="n:10997",isDaily=1}),

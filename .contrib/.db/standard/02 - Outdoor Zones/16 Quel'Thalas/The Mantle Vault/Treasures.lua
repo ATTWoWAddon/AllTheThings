@@ -28,7 +28,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 			o(656195, {	-- Builder's Lost Towel
 				coord = { 84.1, 65.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				questID = 96870,
-				groups = { i(285654) },	-- Builder's Lost Towel (COSMETIC!)
+				groups = { i(286564) },	-- Builder's Lost Towel (COSMETIC!)
 			}),
 			-- Cracked Titan Orb
 			o(642616, {	-- Hidden Deepskar Hoard
@@ -42,7 +42,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				questID = 95879,
 				groups = { i(286769) },	-- Illuminated Signet
 			}),
-			-- Last Vow of the Fallen
+			o(656194, {	-- Last Vow of the Fallen
+				coord = { 88.9, 38.0, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				questID = 96869,
+				groups = { i(287048) },	-- Bulwark of the Last Vow (COSMETIC!)
+			}),
 			o(651719, {	-- Lone Azerite Vein
 				coord = { 34.5, 77.0, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				questID = 96331,
@@ -119,7 +123,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				coord = { 41.1, 18.1, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				questID = 99392,
 			}),
-			-- Consecrated Shovel
+			o(678375, {	-- Consecrated Shovel
+				coord = { 88.6, 38.2, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				questID = 99395,
+			}),
 			o(678378, {	-- Crumbling Recipe Sheet
 				coord = { 64.2, 65.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				questID = 99398,
@@ -188,6 +195,22 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 						groups = { i(287532) },	-- Lustrous Glass Shard
 					}),
 				},
+			}),
+			n(279559, {	-- Porty
+				coord = { 43.7, 47.3, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				questID = 100106,
+				groups = {
+					o(716349, {	-- Teleported Treasures
+						coord = { 39.5, 39.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+						questID = 100098,
+						groups = { i(287532) },	-- Lustrous Glass Shard
+					}),
+				},
+			}),
+			n(REWARDS, {
+				i(287533, {	-- Remade Crystalline Elemental (MOUNT!)
+					cost = { { "i", 287532, 5 } },	-- 5x Lustrous Glass Shard
+				}),
 			}),
 		}),
 		-- Repeatables

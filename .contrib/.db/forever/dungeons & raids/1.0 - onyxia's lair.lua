@@ -228,11 +228,30 @@ instanceroot(760, {	-- Onyxia's Lair
 				lvl = 60,
 			}),
 			--]]
+			i(279033, {	-- Corrupted Helm of the Harbinger
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
+			i(279032, {	-- Corrupted Helm of the Sentinel
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
+			i(279031, {	-- Corrupted Helm of the Warden
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(17966),	-- Onyxia Hide Backpack (Bag)
-			--[[ Unclear what the lootable will be
+			i(278551, {	-- Matron's Call
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
+			i(278550, {	-- Regent's Veil
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(17068),	-- Deathbringer
 			i(17075),	-- Vis'kag the Bloodletter
 			i(17067),	-- Ancient Cornerstone Grimoire
+			i(18205),	-- Eskhandar's Collar
+			i(17078),	-- Sapphiron Drape
+			i(18813),	-- Ring of Binding
+			i(17064),	-- Shard of the Scale
+			--[[ The Tier 2 helms are replaced by the Corrupted Helm tokens in Forever
 			i(16908),	-- Bloodfang Hood
 			i(16939),	-- Dragonstalker's Helm
 			i(16921),	-- Halo of Transcendence
@@ -242,10 +261,6 @@ instanceroot(760, {	-- Onyxia's Lair
 			i(16929),	-- Nemesis Skullcap
 			i(16914),	-- Netherwind Crown
 			i(16900),	-- Stormrage Cover
-			i(18205),	-- Eskhandar's Collar
-			i(17078),	-- Sapphiron Drape
-			i(18813),	-- Ring of Binding
-			i(17064),	-- Shard of the Scale
 			--]]
 		}),
 	},

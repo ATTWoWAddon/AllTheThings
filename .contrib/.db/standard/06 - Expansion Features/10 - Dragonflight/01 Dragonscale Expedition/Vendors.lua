@@ -502,9 +502,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					198741,	-- Dragonscale Expedition Legguards
 				}},
 			}),
-			n(188265, {	-- Rae'ana
+			n(188265, {	-- Rae'ana <Historian and Research Supplier>
 				coord = { 47.9, 82.1, THE_WAKING_SHORES },
-				sym = {{"select","itemID",
+				sym = { { "select", "itemID",
 					------ RENOWN 3 ------
 					198718,	-- Excavator's Chisel
 					198387,	-- Excavator's Mallet
@@ -547,7 +547,34 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					-- #if AFTER 10.1.0
 					203353,	-- Winding Slitherdrake: Red Scales (MM!)
 					-- #endif
-				}},
+				} },
+				groups = {
+					i(284624, {	-- Explorers' League Canteen (DECOR!)
+						cost = { { "c", DRAGON_SUPPLIES, 100 } },
+						minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 22 },
+						timeline = { ADDED_12_1_7 },
+					}),
+					i(284622, {	-- Explorers' League Coiled Rope (DECOR!)
+						cost = { { "c", DRAGON_SUPPLIES, 100 } },
+						minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 22 },
+						timeline = { ADDED_12_1_7 },
+					}),
+					i(284620, {	-- Explorers' League Inspection Lens (DECOR!)
+						cost = { { "c", DRAGON_SUPPLIES, 100 } },
+						minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 22 },
+						timeline = { ADDED_12_1_7 },
+					}),
+					i(284618, {	-- Explorers' League Globe (DECOR!)
+						cost = { { "c", DRAGON_SUPPLIES, 500 } },
+						minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 22 },
+						timeline = { ADDED_12_1_7 },
+					}),
+					i(284616, {	-- Explorers' League Supply Crates (DECOR!)
+						cost = { { "c", DRAGON_SUPPLIES, 200 } },
+						minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 22 },
+						timeline = { ADDED_12_1_7 },
+					}),
+				},
 			}),
 		}),
 	}),

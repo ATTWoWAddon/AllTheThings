@@ -1979,6 +1979,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					}),
 				}),
 				i(20419, {	-- Crest of Beckoning: Earth
+					timeline = { TIMELINE.CREATED_1_60_1 },
 					cost = {
 						{ "i", 20527, 1 },	-- Scroll: Create Crest of Beckoning (Earth)
 						{ "i", 8170, 1 },	-- Rugged Leather
@@ -1986,6 +1987,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					},
 				}),
 				i(20416, {	-- Crest of Beckoning: Fire
+					timeline = { TIMELINE.CREATED_1_60_1 },
 					cost = {
 						{ "i", 20518, 1 },	-- Scroll: Create Crest of Beckoning (Fire)
 						{ "i", 8170, 1 },	-- Rugged Leather
@@ -1993,6 +1995,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					},
 				}),
 				i(20418, {	-- Crest of Beckoning: Thunder
+					timeline = { TIMELINE.CREATED_1_60_1 },
 					cost = {
 						{ "i", 20526, 1 },	-- Scroll: Create Crest of Beckoning (Thunder)
 						{ "i", 8170, 1 },	-- Rugged Leather
@@ -2000,6 +2003,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					},
 				}),
 				i(20420, {	-- Crest of Beckoning: Water
+					timeline = { TIMELINE.CREATED_1_60_1 },
 					cost = {
 						{ "i", 20528, 1 },	-- Scroll: Create Crest of Beckoning (Water)
 						{ "i", 8170, 1 },	-- Rugged Leather
@@ -2007,6 +2011,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					},
 				}),
 				i(20449, {	-- Scepter of Beckoning: Stone
+					timeline = { TIMELINE.CREATED_1_60_1 },
 					cost = {
 						{ "i", 20543, 1 },	-- Scroll: Create Scepter of Beckoning (Earth)
 						{ "i", 11144, 1 },	-- Truesilver Rod
@@ -2014,6 +2019,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					},
 				}),
 				i(20447, {	-- Scepter of Beckoning: Fire
+					timeline = { TIMELINE.CREATED_1_60_1 },
 					cost = {
 						{ "i", 20540, 1 },	-- Scroll: Create Scepter of Beckoning (Fire)
 						{ "i", 11144, 1 },	-- Truesilver Rod
@@ -2021,6 +2027,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					},
 				}),
 				i(20448, {	-- Scepter of Beckoning: Thunder
+					timeline = { TIMELINE.CREATED_1_60_1 },
 					cost = {
 						{ "i", 20542, 1 },	-- Scroll: Create Scepter of Beckoning (Thunder)
 						{ "i", 11144, 1 },	-- Truesilver Rod
@@ -2028,6 +2035,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					},
 				}),
 				i(20450, {	-- Scepter of Beckoning: Water
+					timeline = { TIMELINE.CREATED_1_60_1 },
 					cost = {
 						{ "i", 20544, 1 },	-- Scroll: Create Scepter of Beckoning (Water)
 						{ "i", 11144, 1 },	-- Truesilver Rod
@@ -2035,6 +2043,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					},
 				}),
 				i(20435, {	-- Signet of Beckoning: Stone
+					timeline = { TIMELINE.CREATED_1_60_1 },
 					cost = {
 						{ "i", 20533, 1 },	-- Scroll: Create Signet of Beckoning (Earth)
 						{ "i", 20520, 1 },	-- Dark Rune
@@ -2042,6 +2051,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					},
 				}),
 				i(20432, {	-- Signet of Beckoning: Fire
+					timeline = { TIMELINE.CREATED_1_60_1 },
 					cost = {
 						{ "i", 20531, 1 },	-- Scroll: Create Signet of Beckoning (Fire)
 						{ "i", 20520, 1 },	-- Dark Rune
@@ -2049,6 +2059,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					},
 				}),
 				i(20433, {	-- Signet of Beckoning: Thunder
+					timeline = { TIMELINE.CREATED_1_60_1 },
 					cost = {
 						{ "i", 20532, 1 },	-- Scroll: Create Signet of Beckoning (Thunder)
 						{ "i", 20520, 1 },	-- Dark Rune
@@ -2056,6 +2067,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					},
 				}),
 				i(20436, {	-- Signet of Beckoning: Water
+					timeline = { TIMELINE.CREATED_1_60_1 },
 					cost = {
 						{ "i", 20535, 1 },	-- Scroll: Create Signet of Beckoning (Water)
 						{ "i", 20520, 1 },	-- Dark Rune
@@ -2078,18 +2090,42 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 						i(20553),	-- Plans: Darkrune Gauntlets (RECIPE!)
 						i(20555),	-- Plans: Darkrune Helm (RECIPE!)
 						--]]
-						i(20527),	-- Scroll: Create Crest of Beckoning (Earth)
-						i(20518),	-- Scroll: Create Crest of Beckoning (Fire)
-						i(20526),	-- Scroll: Create Crest of Beckoning (Thunder)
-						i(20528),	-- Scroll: Create Crest of Beckoning (Water)
-						i(20543),	-- Scroll: Create Scepter of Beckoning (Earth)
-						i(20540),	-- Scroll: Create Scepter of Beckoning (Fire)
-						i(20542),	-- Scroll: Create Scepter of Beckoning (Thunder)
-						i(20544),	-- Scroll: Create Scepter of Beckoning (Water)
-						i(20533),	-- Scroll: Create Signet of Beckoning (Earth)
-						i(20531),	-- Scroll: Create Signet of Beckoning (Fire)
-						i(20532),	-- Scroll: Create Signet of Beckoning (Thunder)
-						i(20535),	-- Scroll: Create Signet of Beckoning (Water)
+						i(20527, {	-- Scroll: Create Crest of Beckoning (Earth)
+							timeline = { TIMELINE.CREATED_1_60_1 },
+						}),
+						i(20518, {	-- Scroll: Create Crest of Beckoning (Fire)
+							timeline = { TIMELINE.CREATED_1_60_1 },
+						}),
+						i(20526, {	-- Scroll: Create Crest of Beckoning (Thunder)
+							timeline = { TIMELINE.CREATED_1_60_1 },
+						}),
+						i(20528, {	-- Scroll: Create Crest of Beckoning (Water)
+							timeline = { TIMELINE.CREATED_1_60_1 },
+						}),
+						i(20543, {	-- Scroll: Create Scepter of Beckoning (Earth)
+							timeline = { TIMELINE.CREATED_1_60_1 },
+						}),
+						i(20540, {	-- Scroll: Create Scepter of Beckoning (Fire)
+							timeline = { TIMELINE.CREATED_1_60_1 },
+						}),
+						i(20542, {	-- Scroll: Create Scepter of Beckoning (Thunder)
+							timeline = { TIMELINE.CREATED_1_60_1 },
+						}),
+						i(20544, {	-- Scroll: Create Scepter of Beckoning (Water)
+							timeline = { TIMELINE.CREATED_1_60_1 },
+						}),
+						i(20533, {	-- Scroll: Create Signet of Beckoning (Earth)
+							timeline = { TIMELINE.CREATED_1_60_1 },
+						}),
+						i(20531, {	-- Scroll: Create Signet of Beckoning (Fire)
+							timeline = { TIMELINE.CREATED_1_60_1 },
+						}),
+						i(20532, {	-- Scroll: Create Signet of Beckoning (Thunder)
+							timeline = { TIMELINE.CREATED_1_60_1 },
+						}),
+						i(20535, {	-- Scroll: Create Signet of Beckoning (Water)
+							timeline = { TIMELINE.CREATED_1_60_1 },
+						}),
 					},
 				}),
 				i(20805, {	-- Followup Logistics Assignment (A)

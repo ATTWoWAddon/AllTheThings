@@ -1133,6 +1133,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				qg = 10926,	-- Pamela Redpath
 				coord = { 31.1, 78.0, MAP.EASTERN_PLAGUELANDS },
 				lvl = 50,
+				isBreadcrumb = true,
 			}),
 			q(5181, {	-- Villains of Darrowshire
 				sourceQuest = 5210,	-- Brother Carlin

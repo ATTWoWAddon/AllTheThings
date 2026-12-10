@@ -46,6 +46,20 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				hqt_bonusRenown(99761, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Gloog
 			},
 		}),
+		n(262664, {	-- Kyanaxx
+			description = "Flies above the chasm between the Coreway Landing and The Archaedas Gate.",
+			coords = {
+				{ 39.9, 51.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				{ 52.7, 58.0, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				{ 64.2, 48.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			},
+			questID = 100135,
+			groups = {
+				i(290287),	-- Core of Kyanaxx (QS!)
+				i(291851),	-- Wandering Drake's Boots
+				hqt_bonusRenown(100220, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Kyanaxx
+			},
+		}),
 		n(262567, {	-- Lenticle, the Manifest Abyss
 			coord = { 81.1, 50.1, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 			questID = 98207,
@@ -69,7 +83,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 			coord = { 55.9, 67.6, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 			questID = 98214,
 			groups = {
-				i(286642),	-- Mantleglass Chainrobe
+				i(288642),	-- Mantleglass Chainrobe
 				hqt_bonusRenown(99736, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Mother of Quartz
 			},
 		}),

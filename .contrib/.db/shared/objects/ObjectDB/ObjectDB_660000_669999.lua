@@ -1550,6 +1550,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "蝕刻石",
 		},
 	},
+[668183] = {
+		readable = "Argent Wayfinder",
+		model = 7478494,
+		text = {
+			en = "Argent Wayfinder",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [668295] = {
 		readable = "Tremayne Family Blacksmithing Techniques",
 		model = 198022,

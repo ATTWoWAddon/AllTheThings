@@ -73,7 +73,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				qg = 7506,	-- Bloodmage Lynnore
 				coord = { 50.6, 14.2, MAP.BLASTED_LANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				classes = { WARRIOR, HUNTER, DRUID },
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/5 Infernal Chain Link

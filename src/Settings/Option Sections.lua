@@ -312,6 +312,12 @@ local Builders = {
 					self:UnlockHighlight();
 				end
 			end
+			-- 'usable' can change without a settings refresh (e.g. a cache filling up again after it was cleared),
+			-- so check it again whenever the button is shown or hovered (a disabled button still gets OnEnter)
+			if info.usable then
+				button:HookScript("OnShow", button.OnRefresh);
+				button:HookScript("OnEnter", button.OnRefresh);
+			end
 		end
 		return math_ceil(#option.buttons / perRow) * 26;
 	end,

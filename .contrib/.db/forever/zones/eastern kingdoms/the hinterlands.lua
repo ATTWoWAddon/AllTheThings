@@ -304,7 +304,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 				lvl = 44,
 				groups = {
 					objective(1, {	-- 0/1 Lard's Lunch
-						provider = { "i", 19034 },	-- Lard's Lunch
+						providers = {
+							{ "i", 19034 },	-- Lard's Lunch
+							{ "o", 179910 },	-- Lard's Picnic Basket
+						},
 						coord = { 84.6, 41.2, MAP.THE_HINTERLANDS },
 						cr = 14748,	-- Vilebranch Kidnapper
 					}),

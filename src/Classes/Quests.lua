@@ -51,8 +51,12 @@ local RepeatableQuestIcon = app.asset("Interface_Questd");
 local OneTimeQuests, ATTCharacterData
 local AccountWideLockedQuestsCache = {}
 local Runner = app.CreateRunner("quests")
--- there's some limit to quest data checking that causes d/c... not entirely sure what or how much
-Runner.SetPerFrameDefault(10)
+-- Quest data requests are paced by time: each frame runs them until 1 ms has gone by. A request is a quick call, so a
+-- frame fits many, and a list full of quests that aren't loaded yet gets its names in a few frames instead of seconds.
+-- There's some limit to quest data checking that causes d/c (not entirely sure what or how much), so a frame still
+-- runs at most 100 of them (formerly a fixed 10 a frame).
+Runner.SetPerFrameDefault(100)
+Runner.SetFrameBudget(1)
 
 -- Quest Name Lib
 ---@type function,function
@@ -73,9 +77,51 @@ else
 	GetTitleForQuestID = C_QuestLog_GetTitleForQuestID;
 end
 
+-- Saved Quest Names
+-- Quest names the server hands out are saved in AllTheThingsAD.QuestNames, so later sessions show them right away
+-- instead of waiting on the server again (it only answers a few requests a frame). They're kept for one client
+-- locale and game version (QuestNamesVersion): a new patch can rename quests, so it starts over then.
+-- The settings can clear them (app.ClearSavedQuestNames).
+local SavedQuestNames
+local issecretvalue = app.WOWAPI.issecretvalue
+local function SaveQuestName(questID, name)
+	-- never save a secret name: check that first, before the name is compared or stored anywhere
+	if not SavedQuestNames or issecretvalue(name) or type(name) ~= "string" or name == "" then return end
+	if SavedQuestNames[questID] ~= name then
+		SavedQuestNames[questID] = name
+	end
+end
+app.AddEventHandler("OnSavedVariablesAvailable", function()
+	local savedData = app.LocalizeGlobalIfAllowed("AllTheThingsAD", true)
+	local version = GetLocale() .. " " .. (GetBuildInfo())
+	if savedData.QuestNamesVersion ~= version then
+		savedData.QuestNames = nil
+		savedData.QuestNamesVersion = version
+	end
+	SavedQuestNames = savedData.QuestNames
+	if not SavedQuestNames then
+		SavedQuestNames = {}
+		savedData.QuestNames = SavedQuestNames
+	end
+end)
+-- How many quest names are saved and roughly how many kB they take
+app.GetSavedQuestNamesSize = function()
+	local count, bytes = 0, 0
+	if SavedQuestNames then
+		for _,name in pairs(SavedQuestNames) do
+			count = count + 1
+			-- (a rough guess per table entry on top of the string itself)
+			bytes = bytes + 40 + #name
+		end
+	end
+	return count, bytes / 1024
+end
+
 -- Load Quest Lib
 ---@type function,function,table
 local RequestLoadQuestByID, ResetQuestName, QuestNameFromID;
+-- Forgets the names read this session, so they're asked for again (see ClearSavedQuestNames)
+local ForgetSessionQuestNames
 local RefreshQuestIDs = {}
 local function QuestAsyncRefreshFunc(t)
 	RefreshQuestIDs[t.questID] = t
@@ -103,6 +149,14 @@ if C_QuestLog_RequestLoadQuestByID and pcall(app.RegisterEvent, app, "QUEST_DATA
 		local name = GetTitleForQuestID(id);
 		if not IsRetrieving(name) then
 			t[id] = name
+			SaveQuestName(id, name)
+			return name
+		end
+
+		-- a name saved in an earlier session needs no request
+		name = SavedQuestNames and SavedQuestNames[id]
+		if name then
+			t[id] = name
 			return name
 		end
 
@@ -122,6 +176,10 @@ if C_QuestLog_RequestLoadQuestByID and pcall(app.RegisterEvent, app, "QUEST_DATA
 		QuestNameFromServer[questID] = nil
 		QuestNameDefault[questID] = nil
 	end
+	ForgetSessionQuestNames = function()
+		wipe(QuestNameFromServer)
+		wipe(QuestNameDefault)
+	end
 
 	-- ATT is hooked into the QUEST_DATA_LOAD_RESULT event, and some addons LOVE to request the existing quest data a bazillion times
 	-- we can try our best to ignore IDs which have already successfully acquired a valid server name
@@ -132,9 +190,47 @@ if C_QuestLog_RequestLoadQuestByID and pcall(app.RegisterEvent, app, "QUEST_DATA
 	-- Passing in a Callback Function for when the questID is returned from Server
 	-- will be called with the QuestID and Success of the data lookup event. Additional params will be provided as a
 	-- 3rd parameter table to the callback
+	-- Quests waiting for their request to be sent: the newest go first, so what was just shown on screen loads before a
+	-- long queue of older requests (which may no longer be shown). A quest that's asked for again while it waits goes
+	-- back on top (it's pushed again; the older copy further down is skipped since it was sent by then).
+	local PendingLoads, PendingLoadCount, QuestLoadPending, PendingQuestCount = {}, 0, {}, 0
+	-- Each pending quest queues one Runner step, and each step sends the newest one still waiting
+	local function SendNewestQuestLoad()
+		while PendingLoadCount > 0 do
+			local questID = PendingLoads[PendingLoadCount]
+			PendingLoads[PendingLoadCount] = nil
+			PendingLoadCount = PendingLoadCount - 1
+			if QuestLoadPending[questID] then
+				QuestLoadPending[questID] = nil
+				PendingQuestCount = PendingQuestCount - 1
+				-- nothing else waits: the rest of the stack is copies of quests sent already
+				if PendingQuestCount == 0 then
+					wipe(PendingLoads)
+					PendingLoadCount = 0
+				end
+				-- one request per Runner step, so the Runner's frame budget paces them
+				C_QuestLog_RequestLoadQuestByID(questID)
+				return
+			end
+		end
+	end
+	local function QueueQuestLoad(questID)
+		PendingLoadCount = PendingLoadCount + 1
+		PendingLoads[PendingLoadCount] = questID
+		if not QuestLoadPending[questID] then
+			QuestLoadPending[questID] = true
+			PendingQuestCount = PendingQuestCount + 1
+			Runner.Run(SendNewestQuestLoad)
+		end
+	end
+
 	RequestLoadQuestByID = function(questID, questObjectRef, ...)
 		-- only allow requests once per questID until received
-		if QuestsRequested[questID] then return end
+		if QuestsRequested[questID] then
+			-- still waiting to be sent: move it to the front
+			if QuestLoadPending[questID] then QueueQuestLoad(questID) end
+			return
+		end
 
 		QuestsRequested[questID] = true;
 		-- app.PrintDebug("RequestLoadQuestByID",questID,"Data/CB:",type(questObjectRef) == "table" and "Data" or "CB",...)
@@ -151,7 +247,7 @@ if C_QuestLog_RequestLoadQuestByID and pcall(app.RegisterEvent, app, "QUEST_DATA
 
 		-- since ATT is specifically requesting a questID, we will make sure not to ignore it in the event handler
 		ValidQuestDataLoads[questID] = nil
-		Runner.Run(C_QuestLog_RequestLoadQuestByID, questID)
+		QueueQuestLoad(questID)
 	end
 	if app.Debugging then
 		app.RequestLoadQuestByID = RequestLoadQuestByID
@@ -216,6 +312,12 @@ else
 	QuestNameFromID = setmetatable(L.QUEST_NAMES, { __index = function(t, questID)
 		local title = GetTitleForQuestID(questID);
 		if IsRetrieving(title) then
+			-- a name saved in an earlier session needs no retries
+			title = SavedQuestNames and SavedQuestNames[questID]
+			if title then
+				rawset(t, questID, title);
+				return title;
+			end
 			local retries = QuestRetries[questID];
 			if retries > 120 then
 				title = "Quest #" .. questID .. "*";
@@ -228,12 +330,14 @@ else
 		else
 			rawset(QuestRetries, questID, nil);
 			rawset(t, questID, title);
+			SaveQuestName(questID, title)
 			return title;
 		end
 	end });
 	ResetQuestName = function(questID)
 		rawset(QuestNameFromID, questID, nil);
 	end
+	-- (QuestNameFromID is the locale's QUEST_NAMES table here, so only the saved names get cleared)
 	RequestLoadQuestByID = function(questID, questObjectRef, ...)
 		-- Function not available in this environment. :(
 		-- need to support callback attempts anyway by just immediately calling on the Runner
@@ -245,6 +349,12 @@ else
 			end
 		end
 	end
+end
+
+-- Forgets every saved quest name; they're saved again as the server hands them out
+app.ClearSavedQuestNames = function()
+	if SavedQuestNames then wipe(SavedQuestNames) end
+	if ForgetSessionQuestNames then ForgetSessionQuestNames() end
 end
 
 -- Quest Log Info

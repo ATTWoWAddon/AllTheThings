@@ -278,58 +278,29 @@ root(ROOTS.Housing, m(FOUNDERS_POINT, {
 			}),
 		}));
 		n(VENDORS, {
-			n(257297, {	-- "Fen" Rucket <Artisanal Room "Planner">
-				coord = { 63.6, 79.6, FOUNDERS_POINT },
-			}),
-			n(255222, {	-- "High Tides" Ren <Decor Vendor>
-				coord = { 62.4, 80.1, FOUNDERS_POINT },
-			}),
-			n(255228, {	-- "Len" Splinthoof <Decor Vendor>
-				coord = { 61.6, 79.0, FOUNDERS_POINT },
-			}),
-			n(255230, {	-- "Yen" Malone <Decor Vendor>
-				coord = { 62.2, 80.3, FOUNDERS_POINT },
-			}),
-			n(255218, {	-- Argan Hammerfist <Decor Vendor>
-				coord = { 52.2, 37.8, FOUNDERS_POINT },
-			}),
-			n(255216, {	-- Balen Starfinder <Decor Vendor>
-				coord = { 52.2, 37.8, FOUNDERS_POINT },
-			}),
-			n(257332, {	-- Devin Slatesmith <Decor Vendor>
-				coord = { 52.0, 38.6, FOUNDERS_POINT },
-			}),
-			n(255213, {	-- Faarden the Builder <Decor Vendor>
-				coord = { 52.0, 38.4, FOUNDERS_POINT },
-			}),
-			n(257321, {	-- Fel'orei Moonstrider <Westfall Decor Vendor>
-				coord = { 52.0, 38.5, FOUNDERS_POINT },
-			}),
-			n(271604, {	-- Holly Twinklebright <Holiday Decor Vendor>
-				coord = { 54.4, 32.8, FOUNDERS_POINT },
-			}),
+			n(257297, { coord = { 63.6, 79.6, FOUNDERS_POINT } }),	-- "Fen" Rucket <Artisanal Room "Planner">
+			n(255222, { coord = { 62.4, 80.1, FOUNDERS_POINT } }),	-- "High Tides" Ren <Decor Vendor>
+			n(255228, { coord = { 61.6, 79.0, FOUNDERS_POINT } }),	-- "Len" Splinthoof <Decor Vendor>
+			n(255230, { coord = { 62.2, 80.3, FOUNDERS_POINT } }),	-- "Yen" Malone <Decor Vendor>
+			n(255218, { coord = { 52.2, 37.8, FOUNDERS_POINT } }),	-- Argan Hammerfist <Decor Vendor>
+			n(255216, { coord = { 52.2, 37.8, FOUNDERS_POINT } }),	-- Balen Starfinder <Decor Vendor>
+			n(257332, { coord = { 52.0, 38.6, FOUNDERS_POINT } }),	-- Devin Slatesmith <Decor Vendor>
+			n(255213, { coord = { 52.0, 38.4, FOUNDERS_POINT } }),	-- Faarden the Builder <Decor Vendor>
+			n(257321, { coord = { 52.0, 38.5, FOUNDERS_POINT } }),	-- Fel'orei Moonstrider <Westfall Decor Vendor>
+			n(271604, { coord = { 54.4, 32.8, FOUNDERS_POINT } }),	-- Holly Twinklebright <Holiday Decor Vendor>
 			n(255942, {	-- Jendry Clockson <Donut Vendor>
 				groups = { i(260588) },	-- Jendry's Donut
 			}),
-			n(255104, {	-- Jorvan Longmoor <General Contractor>
-				coord = { 54.0, 39.6, FOUNDERS_POINT },
-			}),
-			n(256750, {	-- Klasa <Preowned Parts>
-				coord = { 58.3, 61.7, FOUNDERS_POINT },
-			}),
-			n(255519, {	-- Lestia Goldenstrike <Lumberjack>
-				coord = { 51.9, 38.7, FOUNDERS_POINT },
-			}),
+			n(255104, { coord = { 54.0, 39.6, FOUNDERS_POINT } }),	-- Jorvan Longmoor <General Contractor>
+			n(256750, { coord = { 58.3, 61.7, FOUNDERS_POINT } }),	-- Klasa <Preowned Parts>
+			n(255519, { coord = { 51.9, 38.7, FOUNDERS_POINT } }),	-- Lestia Goldenstrike <Lumberjack>
 			n(267795, {	-- Perry Winkles <Pet Decor Vendor>
 				coord = { 53.8, 41.7, FOUNDERS_POINT },
 				timeline = { ADDED_12_1_0 },
 			}),
-			n(255221, {	-- Trevor Grenner <Decor Vendor>
-				coord = { 53.5, 40.9, FOUNDERS_POINT },
-			}),
-			n(255203, {	-- Xiao Dan <Decor Vendor>
-				coord = { 52.0, 38.2, FOUNDERS_POINT },
-			}),
+			n(255943, { coord = { 56.2, 41.0, FOUNDERS_POINT } }),	-- Torm Swindel <Clothing Vendor & Theater Decor Specialist>
+			n(255221, { coord = { 53.5, 40.9, FOUNDERS_POINT } }),	-- Trevor Grenner <Decor Vendor>
+			n(255203, { coord = { 52.0, 38.2, FOUNDERS_POINT } }),	-- Xiao Dan <Decor Vendor>
 		}),
 	},
 }));

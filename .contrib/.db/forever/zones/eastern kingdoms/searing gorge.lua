@@ -160,6 +160,27 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 				lvl = 40,
 			}),
 			--]]
+			q(93162, {	-- Head of the Obliterator
+				provider = { "o", 441909 },	-- Head of the Obliterator
+				coord = { 66.3, 45.6, MAP.SEARING_GORGE },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 40,
+				groups = {
+					-- TODO: where the four parts come from (Wowhead Forever lists no drop source yet)
+					objective(1, {	-- 0/1 Left Arm of the Obliterator
+						provider = { "i", 221257 },	-- Left Arm of the Obliterator
+					}),
+					objective(2, {	-- 0/1 Right Arm of the Obliterator
+						provider = { "i", 221256 },	-- Right Arm of the Obliterator
+					}),
+					objective(3, {	-- 0/1 Left Foot of the Obliterator
+						provider = { "i", 221259 },	-- Left Foot of the Obliterator
+					}),
+					objective(4, {	-- 0/1 Right Foot of the Obliterator
+						provider = { "i", 221258 },	-- Right Foot of the Obliterator
+					}),
+				},
+			}),
 			q(93163, {	-- Heart of the Obliterator
 				-- TODO: Wowhead doesn't list the quest giver yet.
 				timeline = { TIMELINE.ADDED_1_60_1 },

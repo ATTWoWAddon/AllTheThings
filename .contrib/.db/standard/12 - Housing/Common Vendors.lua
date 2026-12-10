@@ -673,6 +673,25 @@ root(ROOTS.Housing, {
 			i(282083, { timeline = { ADDED_12_1_5 } }),	-- Unlit Smiling Jack-o'-Lantern (DECOR!)
 		},
 	}),
+	n_CommonVendorItems({
+		timeline = { ADDED_12_1_7 },
+		crs = {
+			255943,	-- Torm Swindel <Clothing Vendor & Theater Decor Specialist> [Founder's Point]
+			255949,	-- Zin'nin <Mixologist & Theater Decor Specialist> [Razorwind Shores]
+		},
+		groups = {
+			i_DecorCoupons(288021, 15),	-- Admiralty Theater Curtains (DECOR!)
+			i_DecorCoupons(288023, 15),	-- Glorious Theater Curtains (DECOR!)
+			i_DecorCoupons(288027, 15),	-- Improvised Theater Curtains (DECOR!)
+			i_DecorCoupons(288029, 15),	-- Light Theater Curtains (DECOR!)
+			i_DecorCoupons(288025, 15),	-- Regal Theater Curtains (DECOR!)
+			i_DecorCoupons(288037, 15),	-- Ruined Theater Curtains (DECOR!)
+			i_DecorCoupons(288035, 15),	-- Striped Theater Curtains (DECOR!)
+			i_DecorCoupons(288031, 15),	-- Student's Theater Curtains (DECOR!)
+			i_DecorCoupons(288039, 15),	-- Tattered Theater Curtains (DECOR!)
+			i_DecorCoupons(288033, 15),	-- Traditional Theater Curtains (DECOR!)
+		},
+	}),
 	n(VENDORS, {
 		n(263258, {	-- Cousin Shortkaf <Kafa Trader>
 			coords =  {

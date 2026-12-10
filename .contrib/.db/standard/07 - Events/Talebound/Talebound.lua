@@ -406,6 +406,7 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288981, {	-- Cache of Heroic Treasures
 							sourceAchievement = 64424,	-- Starting Down a Veteran's Tale
+							questID = 100329,
 						}),
 						i(288957, {	-- Darkhaven Wisdom
 							sourceAchievement = 64419,	-- The Sanguine Puzzlemaster's Reward
@@ -474,11 +475,11 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288969, {	-- Voidlight Marl Crystal
 							sourceAchievement = 64418,	-- The Tale of the Puzzle Master Rewarded
-							--questID = 100342,
+							questID = 100342,
 						}),
 						i(288966, {	-- Voidlight Marl Prism
 							sourceAchievement = 64446,	-- A Puzzling Tale Reward
-							questID = 100340,
+							--questID = 100340,
 						}),
 						i(288912, {	-- Wood-Cursed Hearthstone (TOY!)
 							sourceAchievement = 64465,	-- The Tale Complete

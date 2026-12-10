@@ -150,6 +150,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 						},{
 							hqt(83984, name(HEADERS.NPC, 11058)),	-- Ezra Grimm
 							hqt(83985, name(HEADERS.NPC, 10516)),	-- The Unforgiven
+							hqt(83986, name(HEADERS.NPC, 11143)),	-- Postmaster Malown
 							hqt(83987, name(HEADERS.NPC, 10808)),	-- Timmy the Cruel
 							hqt(83988, name(HEADERS.NPC, 11032)),	-- Malor the Zealous
 							hqt(83990, name(HEADERS.NPC, 10997)),	-- Cannon Master Willey

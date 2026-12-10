@@ -8,51 +8,27 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 		n(FACTIONS, {
 			n(ACHIEVEMENTS, {
 				ach(41349, {	-- In with the Cartels
-					crit(102751, {	-- Bilgewater Cartel
-						minReputation = { FACTION_TWW_BILGEWATER_CARTEL, HONORED },
-					}),
-					crit(102752, {	-- Blackwater Cartel
-						minReputation = { FACTION_TWW_BLACKWATER_CARTEL, HONORED },
-					}),
-					crit(102753, {	-- Steamwheedle Cartel
-						minReputation = { FACTION_TWW_STEAMWHEEDLE_CARTEL, HONORED },
-					}),
-					crit(102754, {	-- Venture Co
-						minReputation = { FACTION_TWW_VENTURE_CO, HONORED },
-					}),
+					crit(102751, { minReputation = { FACTION_TWW_BILGEWATER_CARTEL, HONORED } }),	-- Bilgewater Cartel
+					crit(102752, { minReputation = { FACTION_TWW_BLACKWATER_CARTEL, HONORED } }),	-- Blackwater Cartel
+					crit(102753, { minReputation = { FACTION_TWW_STEAMWHEEDLE_CARTEL, HONORED } }),	-- Steamwheedle Cartel
+					crit(102754, { minReputation = { FACTION_TWW_VENTURE_CO, HONORED } }),	-- Venture Co
 					i(232807),	-- Iron Chick (PET!)
 				}),
 				ach(41351, {	-- Cartels Bestie
-					crit(102751, {	-- Bilgewater Cartel
-						minReputation = { FACTION_TWW_BILGEWATER_CARTEL, REVERED },
-					}),
-					crit(102752, {	-- Blackwater Cartel
-						minReputation = { FACTION_TWW_BLACKWATER_CARTEL, REVERED },
-					}),
-					crit(102753, {	-- Steamwheedle Cartel
-						minReputation = { FACTION_TWW_STEAMWHEEDLE_CARTEL, REVERED },
-					}),
-					crit(102754, {	-- Venture Co
-						minReputation = { FACTION_TWW_VENTURE_CO, REVERED },
-					}),
+					crit(102751, { minReputation = { FACTION_TWW_BILGEWATER_CARTEL, REVERED } }),	-- Bilgewater Cartel
+					crit(102752, { minReputation = { FACTION_TWW_BLACKWATER_CARTEL, REVERED } }),	-- Blackwater Cartel
+					crit(102753, { minReputation = { FACTION_TWW_STEAMWHEEDLE_CARTEL, REVERED } }),	-- Steamwheedle Cartel
+					crit(102754, { minReputation = { FACTION_TWW_VENTURE_CO, REVERED } }),	-- Venture Co
 					-- Reward
 					i(231739),	-- Black Bruiser's Helm
 					i(231745),	-- Black Bruiser's Shoulderspikes
 					i(231733),	-- Black Bruiser's Tabard
 				}),
 				ach(41352, {	-- Trade-Duke
-					crit(102751, {	-- Bilgewater Cartel
-						minReputation = { FACTION_TWW_BILGEWATER_CARTEL, EXALTED },
-					}),
-					crit(102752, {	-- Blackwater Cartel
-						minReputation = { FACTION_TWW_BLACKWATER_CARTEL, EXALTED },
-					}),
-					crit(102753, {	-- Steamwheedle Cartel
-						minReputation = { FACTION_TWW_STEAMWHEEDLE_CARTEL, EXALTED },
-					}),
-					crit(102754, {	-- Venture Co
-						minReputation = { FACTION_TWW_VENTURE_CO, EXALTED },
-					}),
+					crit(102751, { minReputation = { FACTION_TWW_BILGEWATER_CARTEL, EXALTED } }),	-- Bilgewater Cartel
+					crit(102752, { minReputation = { FACTION_TWW_BLACKWATER_CARTEL, EXALTED } }),	-- Blackwater Cartel
+					crit(102753, { minReputation = { FACTION_TWW_STEAMWHEEDLE_CARTEL, EXALTED } }),	-- Steamwheedle Cartel
+					crit(102754, { minReputation = { FACTION_TWW_VENTURE_CO, EXALTED } }),	-- Venture Co
 					-- Reward
 					title(607),	-- Trade-Duke <Name>
 				}),
@@ -68,23 +44,15 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					n(231409, {	-- Smaks Topskimmer <Renown Quartermaster>
 						coord = { 43.6, 50.8, UNDERMINE },
 						groups = bubbleDownRep(FACTION_CARTELS_OF_UNDERMINE, {
-							{		-- RENOWN 1 --
+							{	-- RENOWN 1 --
 							}, {	-- RENOWN 2 --
 							}, {	-- RENOWN 3 --
 							}, {	-- RENOWN 4 --
 							}, {	-- RENOWN 5 --
-								i(235338, {	-- Pattern: Charged Armor Kit (RECIPE!)
-									cost = { { "i", ARTISANS_ACUITY, 150 } },
-								}),
-								i(234274, {	-- Schematic: 22H Slicks (RECIPE!)
-									cost = { { "i", ARTISANS_ACUITY, 150 } },
-								}),
-								i(232535, {	-- Technique: Contract: The Cartels of Undermine (RECIPE!)
-									cost = { { "i", ARTISANS_ACUITY, 150 } },
-								}),
-								i(233022, {	-- Technique: Vantus Rune: Undermine (RECIPE!)
-									cost = { { "i", ARTISANS_ACUITY, 150 } },
-								}),
+								i(235338, { cost = { { "i", ARTISANS_ACUITY, 150 } } }),	-- Pattern: Charged Armor Kit (RECIPE!)
+								i(234274, { cost = { { "i", ARTISANS_ACUITY, 150 } } }),	-- Schematic: 22H Slicks (RECIPE!)
+								i(232535, { cost = { { "i", ARTISANS_ACUITY, 150 } } }),	-- Technique: Contract: The Cartels of Undermine (RECIPE!)
+								i(233022, { cost = { { "i", ARTISANS_ACUITY, 150 } } }),	-- Technique: Vantus Rune: Undermine (RECIPE!)
 								i(245318, {	-- Undermine Fence (DECOR!)
 									timeline = { ADDED_11_2_7 },
 									cost = { { "c", RESONANCE_CRYSTALS, 450 } },
@@ -143,9 +111,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 									cost = { { "c", RESONANCE_CRYSTALS, 3900 } },
 								}),
 							}, {	-- RENOWN 15 --
-								i(229936, {	-- Violet Armored Growler (MOUNT!)
-									cost = { { "c", RESONANCE_CRYSTALS, 8125 } },
-								}),
+								i(229936, { cost = { { "c", RESONANCE_CRYSTALS, 8125 } } }),	-- Violet Armored Growler (MOUNT!)
 							}, {	-- RENOWN 16 --
 								i(232499, {	-- Undermine Treatise on Alchemy (CI!)
 									cost = { { "i", ARTISANS_ACUITY, 50 } },
@@ -192,51 +158,33 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 									requireSkill = TAILORING,
 								}),
 							}, {	-- RENOWN 17 --
-								i(231743, {	-- Undermine Enforcer's Helmet (COSMETIC!)
-									cost = { { "c", RESONANCE_CRYSTALS, 1625 } },
-								}),
-								i(231749, {	-- Undermine Enforcer's Spikes (COSMETIC!)
-									cost = { { "c", RESONANCE_CRYSTALS, 3250 } },
-								}),
+								i(231743, { cost = { { "c", RESONANCE_CRYSTALS, 1625 } } }),	-- Undermine Enforcer's Helmet (COSMETIC!)
+								i(231749, { cost = { { "c", RESONANCE_CRYSTALS, 3250 } } }),	-- Undermine Enforcer's Spikes (COSMETIC!)
 								-- NOTE: These 4 ensembles reference Dungeon-based Items and 1 Rep-based Item (from Smaks)
 								-- but these are not actually granted. I can find no logical way to distinguish this discrepancy
 								-- from the Wago data, so for now the only solution would be to have a manual-sourceID-removal field
 								-- I'd rather not need that...
-								iensemble(237034, {	-- Smartest in Town's Attire
-									cost = { { "c", RESONANCE_CRYSTALS, 9750 } },
-								}),
-								iensemble(237102, {	-- Slickest in Town's Attire
-									cost = { { "c", RESONANCE_CRYSTALS, 9750 } },
-								}),
-								iensemble(237112, {	-- Craftiest in Town's Attire
-									cost = { { "c", RESONANCE_CRYSTALS, 9750 } },
-								}),
-								iensemble(237122, {	-- Toughest in Town's Attire
-									cost = { { "c", RESONANCE_CRYSTALS, 9750 } },
-								}),
+								iensemble(237034, { cost = { { "c", RESONANCE_CRYSTALS, 9750 } } }),	-- Smartest in Town's Attire
+								iensemble(237102, { cost = { { "c", RESONANCE_CRYSTALS, 9750 } } }),	-- Slickest in Town's Attire
+								iensemble(237112, { cost = { { "c", RESONANCE_CRYSTALS, 9750 } } }),	-- Craftiest in Town's Attire
+								iensemble(237122, { cost = { { "c", RESONANCE_CRYSTALS, 9750 } } }),	-- Toughest in Town's Attire
 							}, {	-- RENOWN 18 --
-								i(232515, {	-- Experimental Goblin Jetpack (COSMETIC!)
-									cost = { { "c", RESONANCE_CRYSTALS, 3250 } },
-								}),
+								i(232515, { cost = { { "c", RESONANCE_CRYSTALS, 3250 } } }),	-- Experimental Goblin Jetpack (COSMETIC!)
 							}, {	-- RENOWN 19 --
-								i(229944, {	-- The Topskimmer Special (MOUNT!)
-									cost = { { "c", RESONANCE_CRYSTALS, 11375 } },
-								}),
-								i(232981, {	-- GNZ Airmaster 9000 (MM!)
-									cost = { { "c", RESONANCE_CRYSTALS, 2600 } },
-								}),
+								i(229944, { cost = { { "c", RESONANCE_CRYSTALS, 11375 } } }),	-- The Topskimmer Special (MOUNT!)
+								i(232981, { cost = { { "c", RESONANCE_CRYSTALS, 2600 } } }),	-- GNZ Airmaster 9000 (MM!)
 							}, {	-- RENOWN 20 --
 							},
 						}),
 					}),
 					n(QUESTS, sharedData({
-						provider = { "n", 231409 },	-- Smaks Topskimmer
+						qg = 231409,	-- Smaks Topskimmer
 						coord = { 43.8, 50.8, UNDERMINE },
-					},bubbleDownRep(FACTION_CARTELS_OF_UNDERMINE, {
-						{		-- RENOWN 1 --
+					}, bubbleDownRep(FACTION_CARTELS_OF_UNDERMINE, {
+						{	-- RENOWN 1 --
 						}, {	-- RENOWN 2 --
 						}, {	-- RENOWN 3 --
-							q(96114, {timeline = { ADDED_12_0_1_LAUNCH }}),	-- A Small Pouch of Crystals
+							q(96114, { timeline = { ADDED_12_0_1_LAUNCH } }),	-- A Small Pouch of Crystals
 							q(86934, {	-- Trash to Profit
 								provider = { "n", 237649 },	-- Renzi Boltcutter
 								coord = { 42.8, 50.4, UNDERMINE },
@@ -249,35 +197,35 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 						}, {	-- RENOWN 4 --
 							q(85815),	-- A Small Pouch of Crystals
 						}, {	-- RENOWN 5 --
-							q(85816, {timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH }}),	-- Valorstones
+							q(85816, { timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH } }),	-- Valorstones
 						}, {	-- RENOWN 6 --
-							q(85817, {timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH }}),	-- Weathered Crests
+							q(85817, { timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH } }),	-- Weathered Crests
 						}, {	-- RENOWN 7 --
 						}, {	-- RENOWN 8 --
 							q(85818),	-- A Small Pouch of Crystals
 						}, {	-- RENOWN 9 --
-							q(96115, {timeline = { ADDED_12_0_1_LAUNCH }}),	-- A Small Pouch of Crystals
-							q(85819, {timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH }}),	-- Weathered Crests
-							q(90557, {timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH }}),	-- Whose Key is This?
+							q(96115, { timeline = { ADDED_12_0_1_LAUNCH } }),	-- A Small Pouch of Crystals
+							q(85819, { timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH } }),	-- Weathered Crests
+							q(90557, { timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH } }),	-- Whose Key is This?
 						}, {	-- RENOWN 10 --
 							q(86555, {	-- Undermine Benefactor
 								i(231737),	-- Undermine Enforcer's Padding (COSMETIC!)
 							}),
 						}, {	-- RENOWN 11 --
 							-- TODO: missing Scrappy S.C.R.A.P.per II
-							q(85820, {timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH }}),	-- Valorstones
+							q(85820, { timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH } }),	-- Valorstones
 						}, {	-- RENOWN 12 --
 							-- TODO: missing Master Negotiator
-							q(85821, {timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH }}),	-- Valorstones
+							q(85821, { timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH } }),	-- Valorstones
 						}, {	-- RENOWN 13 --
 						}, {	-- RENOWN 14 --
 						}, {	-- RENOWN 15 --
-							q(85823, {timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH }}),	-- Carved Crests
+							q(85823, { timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH } }),	-- Carved Crests
 						}, {	-- RENOWN 16 --
 						}, {	-- RENOWN 17 --
-							q(85824, {timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH }}),	-- Valorstones
+							q(85824, { timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH } }),	-- Valorstones
 						}, {	-- RENOWN 18 --
-							q(85825, {timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH }}),	-- Carved Crests
+							q(85825, { timeline = { ADDED_11_1_0, REMOVED_12_0_1_LAUNCH } }),	-- Carved Crests
 						}, {	-- RENOWN 19 --
 						}, {	-- RENOWN 20 --
 							q(85827, {	-- Glinting and Gleaming
@@ -299,7 +247,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					groups = { title(606) },	-- Darkfuse Diplomat <Name>
 				}),
 				q(85808, {	-- Exalted with Darkfuse Solutions (Paragon)
-					provider = { "n", 231396 },	-- Sitch Lowdown <Darkfuse Solutions Quartermaster>
+					qg = 231396,	-- Sitch Lowdown <Darkfuse Solutions Quartermaster>
 					coord = { 30.8, 38.2, UNDERMINE },
 					minReputation = { FACTION_DARKFUSE_SOLUTIONS, EXALTED },	-- Darkfuse Solutions Exalted
 					isRepeatable = true,
@@ -313,47 +261,31 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					sourceQuest = 86961,	-- Diversified Investments
 					coord = { 30.8, 38.2, UNDERMINE },
 					groups = bubbleDownClassicRep(FACTION_DARKFUSE_SOLUTIONS, {
-						{		-- Neutral
+						{	-- Neutral
 							i(235558, {	-- Box of Darkfuse Miscellany
 								cost = { { "c", 3226, 100 } },	-- 100x Market Research
-								groups = {
-									currency(3177),	-- Darkfuse Solutions Commendation
-								},
+								groups = { currency(3177) },	-- Darkfuse Solutions Commendation
 							}),
-							i(235532, {	-- Experimental Goblin-FUEL Supplement
-								cost = { { "c", RESONANCE_CRYSTALS, 100 } },
-							}),
+							i(235532, { cost = { { "c", RESONANCE_CRYSTALS, 100 } } }),	-- Experimental Goblin-FUEL Supplement
 							i(237276),	-- Refurbished Rocket Glider
 						}, {	-- Friendly
-							i(229823, {	-- Canister of Darkfuse Solution
-								cost = { { "c", RESONANCE_CRYSTALS, 100 } },
-							}),
-							i(235533, {	-- Prototype Auto-Advertiser
-								cost = { { "c", RESONANCE_CRYSTALS, 100 } },
-							}),
+							i(229823, { cost = { { "c", RESONANCE_CRYSTALS, 100 } } }),	-- Canister of Darkfuse Solution
+							i(235533, { cost = { { "c", RESONANCE_CRYSTALS, 100 } } }),	-- Prototype Auto-Advertiser
 							i(256327, {	-- Open Rust-Plated Storage Crate (DECOR!)
 								cost = { { "c", RESONANCE_CRYSTALS, 450 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 						}, {	-- Honored
-							i(234950, {	-- Atomic Regoblinator
-								cost = { { "c", RESONANCE_CRYSTALS, 5000 } },
-							}),
-							i(235534, {	-- Electropuncture Test Model
-								cost = { { "c", RESONANCE_CRYSTALS, 100 } },
-							}),
+							i(234950, { cost = { { "c", RESONANCE_CRYSTALS, 5000 } } }),	-- Atomic Regoblinator
+							i(235534, { cost = { { "c", RESONANCE_CRYSTALS, 100 } } }),	-- Electropuncture Test Model
 							i(245307, {	-- Undermine Bookcase (DECOR!)
 								cost = { { "c", RESONANCE_CRYSTALS, 800 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 						}, {	-- Revered
-							i(229950, {	-- Darkfuse Demolisher (MOUNT!)
-								cost = { { "c", RESONANCE_CRYSTALS, 11375 } },
-							}),
+							i(229950, { cost = { { "c", RESONANCE_CRYSTALS, 11375 } } }),	-- Darkfuse Demolisher (MOUNT!)
 						}, {	-- Exalted
-							i(231550, {	-- Darkfuse Lowdown Coat
-								cost = { { "c", RESONANCE_CRYSTALS, 3250 } },
-							}),
+							i(231550, { cost = { { "c", RESONANCE_CRYSTALS, 3250 } } }),	-- Darkfuse Lowdown Coat
 						},
 					}),
 				}),
@@ -363,19 +295,19 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				n(231406, {	-- Rocco Razzboom <Bilgewater Quartermaster>
 					coord = { 39.2, 22.2, UNDERMINE },
 					groups = bubbleDownClassicRep(FACTION_TWW_BILGEWATER_CARTEL, {
-						{		-- Neutral
+						{	-- Neutral
+							i(284636, {	-- Illuminated Undermine Shield Sign (DECOR!)
+								cost = { { "c", RESONANCE_CRYSTALS, 300 } },
+								timeline = { ADDED_12_1_7 },
+							}),
 						}, {	-- Friendly
 							i(236764, {	-- Finder's Fee
 								sourceAchievement = 41627,	-- C.H.E.T.T.ing it Twice
 								cost = { { "i", 235053, 1 } },	-- Completed C.H.E.T.T. List
 							}),
 						}, {	-- Honored
-							i(236672, {	-- The Ol' Low-and-Slow (MM!)
-								cost = { { "c", RESONANCE_CRYSTALS, 975 } },
-							}),
-							i(235670, {	-- Bilgewater Cartel Banner (TOY!)
-								cost = { { "c", RESONANCE_CRYSTALS, 5000 } },
-							}),
+							i(236672, { cost = { { "c", RESONANCE_CRYSTALS, 975 } } }),	-- The Ol' Low-and-Slow (MM!)
+							i(235670, { cost = { { "c", RESONANCE_CRYSTALS, 5000 } } }),	-- Bilgewater Cartel Banner (TOY!)
 							i(255674, {	-- Incontinental Table Lamp (DECOR!)
 								cost = { { "c", RESONANCE_CRYSTALS, 450 } },
 								timeline = { ADDED_11_2_7 },
@@ -385,29 +317,19 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 								timeline = { ADDED_11_2_7 },
 							}),
 						}, {	-- Revered
-							i(232845, {	-- Bilgewater Junkhauler (PET!)
-								cost = { { "c", RESONANCE_CRYSTALS, 6500 } },
-							}),
-							i(235807, {	-- Storefront-in-a-Box (TOY!)
-								cost = { { "c", RESONANCE_CRYSTALS, 5000 } },
-							}),
+							i(232845, { cost = { { "c", RESONANCE_CRYSTALS, 6500 } } }),	-- Bilgewater Junkhauler (PET!)
+							i(235807, { cost = { { "c", RESONANCE_CRYSTALS, 5000 } } }),	-- Storefront-in-a-Box (TOY!)
 						}, {	-- Exalted
-							i(229935, {	-- Crimson Armored Growler (MOUNT!)
-								cost = { { "c", RESONANCE_CRYSTALS, 8125 } },
-							}),
-							i(231526, {	-- Bilgewater Undermine Tabard (COSMETIC!)
-								cost = { { "c", RESONANCE_CRYSTALS, 1625 } },
-							}),
-							i(235388, {	-- Paint: Redlining Red (MM!)
-								cost = { { "c", RESONANCE_CRYSTALS, 1350 } },
-							}),
+							i(229935, { cost = { { "c", RESONANCE_CRYSTALS, 8125 } } }),	-- Crimson Armored Growler (MOUNT!)
+							i(231526, { cost = { { "c", RESONANCE_CRYSTALS, 1625 } } }),	-- Bilgewater Undermine Tabard (COSMETIC!)
+							i(235388, { cost = { { "c", RESONANCE_CRYSTALS, 1350 } } }),	-- Paint: Redlining Red (MM!)
 						},
 					}),
 				}),
 				n(QUESTS, sharedData({
-					provider = { "n", 231406 },	-- Rocco Razzboom
+					qg = 231406,	-- Rocco Razzboom
 					coord = { 39.15, 22.19, UNDERMINE },
-				},{
+				}, {
 					q(88870, {	-- Honored with the Bilgewater Cartel
 						minReputation = { FACTION_TWW_BILGEWATER_CARTEL, HONORED },	-- Bilgewater Cartel Honored
 						groups = { i(234745) },	-- Bilgewater's Trove (CI!) (Green)
@@ -437,51 +359,45 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				n(231405, {	-- Boatswain Hardee <Blackwater Quartermaster>
 					coord = { 63.4, 16.7, UNDERMINE },
 					groups = bubbleDownClassicRep(FACTION_TWW_BLACKWATER_CARTEL, {
-						{		-- Neutral
+						{	-- Neutral
+							i(284630, {	-- Goblins & Grummles Dice Set (DECOR!)
+								cost = { { "c", RESONANCE_CRYSTALS, 100 } },
+								timeline = { ADDED_12_1_7 },
+							}),
+							i(284632, {	-- Goblins & Grummles Four-Sided Die (DECOR!)
+								cost = { { "c", RESONANCE_CRYSTALS, 100 } },
+								timeline = { ADDED_12_1_7 },
+							}),
 						}, {	-- Friendly
 							i(236763, {	-- Finder's Fee
 								sourceAchievement = 41627,	-- C.H.E.T.T.ing it Twice
-								cost = { { "i", 235053, 1 } },	-- Completed C.H.E.T.T. List
+								cost = { { "i", 235053, 1 } },	-- 1x Completed C.H.E.T.T. List
 							}),
 						}, {	-- Honored
-							i(236671, {	-- The Buzzer (MM!)
-								cost = { { "c", RESONANCE_CRYSTALS, 975 } },
-							}),
-							i(235671, {	-- Blackwater Cartel Banner (TOY!)
-								cost = { { "c", RESONANCE_CRYSTALS, 5000 } },
-							}),
+							i(236671, { cost = { { "c", RESONANCE_CRYSTALS, 975 } } }),	-- The Buzzer (MM!)
+							i(235671, { cost = { { "c", RESONANCE_CRYSTALS, 5000 } } }),	-- Blackwater Cartel Banner (TOY!)
 							i(255642, {	-- Undermine Alleyway Sconce (DECOR!)
 								cost = { { "c", RESONANCE_CRYSTALS, 475 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 						}, {	-- Revered
-							i(232839, {	-- Wavebreaker Mechasaur (PET!)
-								cost = { { "c", RESONANCE_CRYSTALS, 6500 } },
-							}),
-							i(235801, {	-- Personal Fishing Barge (TOY!)
-								cost = { { "c", RESONANCE_CRYSTALS, 5000 } },
-							}),
+							i(232839, { cost = { { "c", RESONANCE_CRYSTALS, 6500 } } }),	-- Wavebreaker Mechasaur (PET!)
+							i(235801, { cost = { { "c", RESONANCE_CRYSTALS, 5000 } } }),	-- Personal Fishing Barge (TOY!)
 							i(248758, {	-- Relaxing Goblin Beach Chair with Cup Gripper (DECOR!)
 								cost = { { "c", RESONANCE_CRYSTALS, 900 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 						}, {	-- Exalted
-							i(229948, {	-- Blackwater Shredder Deluxe Mk 2 (MOUNT!)
-								cost = { { "c", RESONANCE_CRYSTALS, 8125 } },
-							}),
-							i(231528, {	-- Blackwater Undermine Tabard (COSMETIC!)
-								cost = { { "c", RESONANCE_CRYSTALS, 1625 } },
-							}),
-							i(235390, {	-- Paint: Body Roll Blue (MM!)
-								cost = { { "c", RESONANCE_CRYSTALS, 1350 } },
-							}),
+							i(229948, { cost = { { "c", RESONANCE_CRYSTALS, 8125 } } }),	-- Blackwater Shredder Deluxe Mk 2 (MOUNT!)
+							i(231528, { cost = { { "c", RESONANCE_CRYSTALS, 1625 } } }),	-- Blackwater Undermine Tabard (COSMETIC!)
+							i(235390, { cost = { { "c", RESONANCE_CRYSTALS, 1350 } } }),	-- Paint: Body Roll Blue (MM!)
 						},
 					}),
 				}),
 				n(QUESTS, sharedData({
-					provider = { "n", 231405 },	-- Boatswain Hardee <Blackwater Quartermaster>
+					qg = 231405,	-- Boatswain Hardee <Blackwater Quartermaster>
 					coord = { 63.2, 17.2, UNDERMINE },
-				},{
+				}, {
 					q(88876, {	-- Honored with the Blackwater Cartel
 						minReputation = { FACTION_TWW_BLACKWATER_CARTEL, HONORED },	-- Blackwater Cartel Honored
 						groups = { i(234744) },	-- Blackwater's Trove (CI!) (Green)
@@ -511,7 +427,15 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				n(231408, {	-- Lab Assistant Laszly <Steamwheedle Quartermaster>
 					coord = { 27.5, 72.8, UNDERMINE },
 					groups = bubbleDownClassicRep(FACTION_TWW_STEAMWHEEDLE_CARTEL, {
-						{		-- Neutral
+						{	-- Neutral
+							i(284628, {	-- Gathering Goblins Game Deck (DECOR!)
+								cost = { { "c", RESONANCE_CRYSTALS, 150 } },
+								timeline = { ADDED_12_1_7 },
+							}),
+							i(284626, {	-- Gathering Goblins Game Spread (DECOR!)
+								cost = { { "c", RESONANCE_CRYSTALS, 150 } },
+								timeline = { ADDED_12_1_7 },
+							}),
 						}, {	-- Friendly
 							i(236689, {	-- Finder's Fee
 								sourceAchievement = 41627,	-- C.H.E.T.T.ing it Twice
@@ -522,40 +446,26 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 								timeline = { ADDED_11_2_7 },
 							}),
 						}, {	-- Honored
-							i(236670, {	-- Maniacal Melodies (MM!)
-								cost = { { "c", RESONANCE_CRYSTALS, 975 } },
-							}),
-							i(235669, {	-- Steamwheedle Cartel Banner (TOY!)
-								cost = { { "c", RESONANCE_CRYSTALS, 5000 } },
-							}),
+							i(236670, { cost = { { "c", RESONANCE_CRYSTALS, 975 } } }),	-- Maniacal Melodies (MM!)
+							i(235669, { cost = { { "c", RESONANCE_CRYSTALS, 5000 } } }),	-- Steamwheedle Cartel Banner (TOY!)
 							i(255641, {	-- Undermine Mechanic's Hanging Lamp (DECOR!)
 								cost = { { "c", RESONANCE_CRYSTALS, 500 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 						}, {	-- Revered
-							i(232853, {	-- Eepy (PET!)
-								cost = { { "c", RESONANCE_CRYSTALS, 6500 } },
-							}),
-							i(226373, {	-- Everlasting Noggenfogger Elixir (TOY!)
-								cost = { { "c", RESONANCE_CRYSTALS, 5000 } },
-							}),
+							i(232853, { cost = { { "c", RESONANCE_CRYSTALS, 6500 } } }),	-- Eepy (PET!)
+							i(226373, { cost = { { "c", RESONANCE_CRYSTALS, 5000 } } }),	-- Everlasting Noggenfogger Elixir (TOY!)
 						}, {	-- Exalted
-							i(229956, {	-- Mean Green Flying Machine (MOUNT!)
-								cost = { { "c", RESONANCE_CRYSTALS, 11375 } },
-							}),
-							i(231527, {	-- Steamwheedle Undermine Tabard (COSMETIC!)
-								cost = { { "c", RESONANCE_CRYSTALS, 1625 } },
-							}),
-							i(235389, {	-- Paint: Goblin Green (MM!)
-								cost = { { "c", RESONANCE_CRYSTALS, 1350 } },
-							}),
+							i(229956, { cost = { { "c", RESONANCE_CRYSTALS, 11375 } } }),	-- Mean Green Flying Machine (MOUNT!)
+							i(231527, { cost = { { "c", RESONANCE_CRYSTALS, 1625 } } }),	-- Steamwheedle Undermine Tabard (COSMETIC!)
+							i(235389, { cost = { { "c", RESONANCE_CRYSTALS, 1350 } } }),	-- Paint: Goblin Green (MM!)
 						},
 					}),
 				}),
 				n(QUESTS, sharedData({
-					provider = { "n", 231408 },	-- Lab Assistant Laszly <Steamwheedle Quartermaster>
+					qg = 231408,	-- Lab Assistant Laszly <Steamwheedle Quartermaster>
 					coord = { 27.6, 72.8, UNDERMINE },
-				},{
+				}, {
 					q(88873, {	-- Honored with the Steamwheedle Cartel
 						minReputation = { FACTION_TWW_STEAMWHEEDLE_CARTEL, HONORED },	-- Steamwheedle Cartel Honored
 						groups = { i(235262) },	-- Steamwheedle's Trove (CI!) (Green)
@@ -585,51 +495,41 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				n(231407, {	-- Shredz the Scrapper <Venture Quartermaster>
 					coord = { 53.3, 72.7, UNDERMINE },
 					groups = bubbleDownClassicRep(FACTION_TWW_VENTURE_CO, {
-						{		-- Neutral
+						{	-- Neutral
+							i(284634, {	-- Empty Cartel Supply Bin (DECOR!)
+								cost = { { "c", RESONANCE_CRYSTALS, 150 } },
+								timeline = { ADDED_12_1_7 },
+							}),
 						}, {	-- Friendly
 							i(236765, {	-- Finder's Fee
 								sourceAchievement = 41627,	-- C.H.E.T.T.ing it Twice
 								cost = { { "i", 235053, 1 } },	-- Completed C.H.E.T.T. List
 							}),
 						}, {	-- Honored
-							i(236669, {	-- The Whole Brass Band (MM!)
-								cost = { { "c", RESONANCE_CRYSTALS, 975 } },
-							}),
-							i(235672, {	-- Venture Co. Banner (TOY!)
-								cost = { { "c", RESONANCE_CRYSTALS, 5000 } },
-							}),
+							i(236669, { cost = { { "c", RESONANCE_CRYSTALS, 975 } } }),	-- The Whole Brass Band (MM!)
+							i(235672, { cost = { { "c", RESONANCE_CRYSTALS, 5000 } } }),	-- Venture Co. Banner (TOY!)
 							i(245311, {	-- Undermine Wall Shelf (DECOR!)
 								cost = { { "c", RESONANCE_CRYSTALS, 600 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 						}, {	-- Revered
-							i(232851, {	-- Rocketfist (PET!)
-								cost = { { "c", RESONANCE_CRYSTALS, 6500 } },
-							}),
-							i(235799, {	-- Throwin' Sawblade (TOY!)
-								cost = { { "c", RESONANCE_CRYSTALS, 5000 } },
-							}),
+							i(232851, { cost = { { "c", RESONANCE_CRYSTALS, 6500 } } }),	-- Rocketfist (PET!)
+							i(235799, { cost = { { "c", RESONANCE_CRYSTALS, 5000 } } }),	-- Throwin' Sawblade (TOY!)
 							i(255647, {	-- Spring-Powered Pointer (DECOR!)
 								cost = { { "c", RESONANCE_CRYSTALS, 650 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 						}, {	-- Exalted
-							i(229946, {	-- Ochre Delivery Rocket (MOUNT!)
-								cost = { { "c", RESONANCE_CRYSTALS, 11375 } },
-							}),
-							i(231542, {	-- Venture Co. Undermine Tabard (COSMETIC!)
-								cost = { { "c", RESONANCE_CRYSTALS, 1625 } },
-							}),
-							i(235391, {	-- Paint: Yellow Cake Yellow (MM!)
-								cost = { { "c", RESONANCE_CRYSTALS, 1350 } },
-							}),
+							i(229946, { cost = { { "c", RESONANCE_CRYSTALS, 11375 } } }),	-- Ochre Delivery Rocket (MOUNT!)
+							i(231542, { cost = { { "c", RESONANCE_CRYSTALS, 1625 } } }),	-- Venture Co. Undermine Tabard (COSMETIC!)
+							i(235391, { cost = { { "c", RESONANCE_CRYSTALS, 1350 } } }),	-- Paint: Yellow Cake Yellow (MM!)
 						},
 					}),
 				}),
 				n(QUESTS, sharedData({
-					provider = { "n", 231407 },	-- Shredz the Scrapper <Venture Quartermaster>
+					qg = 231407,	-- Shredz the Scrapper <Venture Quartermaster>
 					coord = { 53.2, 72.6, UNDERMINE },
-				},{
+				}, {
 					q(88879, {	-- Honored with the Venture Co
 						minReputation = { FACTION_TWW_VENTURE_CO, HONORED },	-- Venture Co Honored
 						groups = { i(234746) },	-- Venture Co.'s Trove (CI!) (Green)
