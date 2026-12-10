@@ -725,6 +725,16 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 						cost = 200000,
 						lvl = 40,
 					}),
+					recipe(33388, {	-- Apprentice Riding
+						cost = 1000000,
+						timeline = { TIMELINE.ADDED_1_60_1 },
+						lvl = 40,
+					}),
+					recipe(33391, {	-- Journeyman Riding
+						cost = 10000000,
+						timeline = { TIMELINE.ADDED_1_60_1 },
+						lvl = 60,
+					}),
 				},
 			}),
 		}),

@@ -198,7 +198,9 @@ s(158728,6969,{b=1,c={1},f=20})}})}),
 h(-48,{(function(t)if _.RaceIndex==4 then	t.minReputation=nil end	return t end)(
 n(4753,{coords={
 [1457]={{38.6,16}}},minReputation={69,42000},r=2,g={
-r(828,{cost=200000,lvl=40})}}))}),
+r(828,{cost=200000,lvl=40}),
+r(33388,{awp=16001,cost=1000000,lvl=40}),
+r(33391,{awp=16001,cost=10000000,learnedAt=150,lvl=60})}}))}),
 h(-58,{
 n(4234,{coords={
 [1457]={{54.6,83.2}}},r=2,sym={{"select","itemID",2527,2535}}}),
@@ -566,7 +568,9 @@ q(2379,{c={4},coords={
 h(-48,{(function(t)if _.RaceIndex==2 then	t.minReputation=nil end	return t end)(
 n(4752,{coords={
 [1454]={{69.2,13}}},minReputation={76,42000},r=1,g={
-r(825,{cost=200000,lvl=40})}}))}),
+r(825,{cost=200000,lvl=40}),
+r(33388,{awp=16001,cost=1000000,lvl=40}),
+r(33391,{awp=16001,cost=10000000,learnedAt=150,lvl=60})}}))}),
 h(-56,{
 o(405149,{awp=16001,coords={
 [1454]={{38.7,78.4}}},r=1,g={
@@ -3280,7 +3284,9 @@ s(316145,284322,{awp=16001,f=8,lvl=6})}})}),
 h(-48,{(function(t)if _.RaceIndex==8 then	t.minReputation=nil end	return t end)(
 n(7953,{coords={
 [1411]={{55.3,75.5}}},minReputation={530,42000},races={2,5,8},g={
-r(10861,{cost=200000,lvl=40})}}))}),
+r(10861,{cost=200000,lvl=40}),
+r(33388,{awp=16001,cost=1000000,lvl=40}),
+r(33391,{awp=16001,cost=10000000,learnedAt=150,lvl=60})}}))}),
 h(-56,{
 o(3239,{coords={
 [1411]={{59.3,57.7}}},cost={{"i",4882,1}},g={
@@ -6103,7 +6109,9 @@ s(317491,286752,{f=5,loc=46,lvl=9})}})}),
 h(-48,{(function(t)if _.RaceIndex==6 then	t.minReputation=nil end	return t end)(
 n(3690,{coords={
 [1412]={{47.6,58.4}}},minReputation={81,42000},r=1,g={
-r(18995,{cost=200000,lvl=40})}}))}),
+r(18995,{cost=200000,lvl=40}),
+r(33388,{awp=16001,cost=1000000,lvl=40}),
+r(33391,{awp=16001,cost=10000000,learnedAt=150,lvl=60})}}))}),
 h(-58,{
 n(3075,{coords={
 [1412]={{43.8,77.8},{44.2,77.4}}},r=1,sym={{"select","symselector",39},{"pop"},{"select","itemID",17183,1200}}}),
@@ -13911,7 +13919,9 @@ n(7954,{coords={
 r(10907,{cost=950000,lvl=40})}})),(function(t)if _.RaceIndex==3 then	t.minReputation=nil end	return t end)(
 n(4772,{coords={
 [1426]={{63.8,50.2}}},minReputation={47,42000},r=2,g={
-r(826,{cost=950000,lvl=40})}}))}),
+r(826,{cost=950000,lvl=40}),
+r(33388,{awp=16001,cost=1000000,lvl=40}),
+r(33391,{awp=16001,cost=10000000,learnedAt=150,lvl=60})}}))}),
 h(-58,{
 n(1240,{coords={
 [1426]={{45.2,51.8}}},r=2,sym={{"select","symselector",37},{"pop"}}}),
@@ -15300,7 +15310,9 @@ s(158365,6203,{f=8,lvl=8})}})}),
 h(-48,{(function(t)if _.RaceIndex==1 then	t.minReputation=nil end	return t end)(
 n(4732,{coords={
 [1429]={{84.2,65}}},minReputation={72,42000},r=2,g={
-r(824,{cost=200000,lvl=40})}}))}),
+r(824,{cost=200000,lvl=40}),
+r(33388,{awp=16001,cost=1000000,lvl=40}),
+r(33391,{awp=16001,cost=10000000,learnedAt=150,lvl=60})}}))}),
 h(-56,{
 o(386759,{awp=16001,coords={
 [1429]={{65.4,70.1}}},g={
@@ -19862,7 +19874,9 @@ s(157244,3323,{f=4,loc=43,lvl=5})}})}),
 h(-48,{(function(t)if _.RaceIndex==5 then	t.minReputation=nil end	return t end)(
 n(4773,{coords={
 [1420]={{60,52.6}}},minReputation={68,42000},races={2,5,8},g={
-r(10906,{cost=200000,lvl=40})}}))}),
+r(10906,{cost=200000,lvl=40}),
+r(33388,{awp=16001,cost=1000000,lvl=40}),
+r(33391,{awp=16001,cost=10000000,learnedAt=150,lvl=60})}}))}),
 h(-56,{
 o(405879,{awp=16001,coords={
 [1420]={{59.4,52.3}}},r=1,g={
