@@ -508,7 +508,7 @@ instanceroot(229, {	-- Blackrock Spire
 					4764,	-- Doomrigger's Clasp [NOT SURE, but this quest constantly resets to Not Complete on Blizzard's Side.]
 				},
 				qg = 2285,	-- Count Remington Ridgewell <House of Nobles>
-				coord = { 74.0, 30.0, MAP.STORMWIND_CITY },
+				coord = { 76.9, 47.8, MAP.STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 57,
 				isBreadcrumb = true,

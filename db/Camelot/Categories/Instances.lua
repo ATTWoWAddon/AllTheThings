@@ -1905,7 +1905,7 @@ s(161202,13963,{f=6,loc=44}),
 s(161199,13959,{f=7,loc=45,spellID=1298501}),
 s(161201,13962,{f=5,loc=45})}}),
 q(4766,{altQuests={4764},coords={
-[1453]={{74,30}}},isBreadcrumb=1,lvl=57,nextQuests={4764},qgs={2285},r=2}),
+[1453]={{76.9,47.8}}},isBreadcrumb=1,lvl=57,nextQuests={4764},qgs={2285},r=2}),
 q(5002,{lvl=55,maps={1428},qgs={10257},qis={12770},r=2,sourceQuests={5001}}),
 q(4866,{coords={
 [1428]={{65,23.6}}},description="You need to setup a coordinated group ONLY for this. If the healer or ANYONE removes the poison, you have to reset and try again.\n\nBefore the group starts, set your hearth to Stormwind or have a mage for a quick port to Stormwind after the group has gotten their bites.",lvl=55,qgs={9563},g={
