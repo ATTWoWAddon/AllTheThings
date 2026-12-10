@@ -25,6 +25,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 86708 },	-- The Gates of Zul'Aman
 					provider = { "n", 236436 },	-- Lady Liadrin
 					coord = { 60.1, 81.5, MAP.MIDNIGHT.EVERSONG_WOODS },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Zul'jan
+							provider = { "n", 249211 },	-- Zul'jan
+							coord = { 60.2, 81.4, MAP.MIDNIGHT.EVERSONG_WOODS },
+						}),
+						objective(3, {	-- 0/1 Void Beast slain
+							provider = { "n", 249083 },	-- Void Beast
+							coord = { 60.2, 81.4, MAP.MIDNIGHT.EVERSONG_WOODS },
+						}),
+					},
 				}),
 				q(90749, {	-- Our Mutual Enemy
 					sourceQuests = { 86710 },	-- The Line Must be Drawn Here
@@ -41,12 +51,32 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 						i(248553),	-- Twilightbreaker's Grips
 						i(248551),	-- Twilightbreaker's Handwraps
 					},
+					groups = {
+						objective(1, {	-- 0/10 Invading Shadow slain
+							provider = { "n", 244740 },	-- Invading Shadow
+							coord = { 10.0, 42.0, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
+					},
 				}),
 				q(86711, {	-- Amani Clarion Call
 					sourceQuests = { 90749 },	-- Our Mutual Enemy
 					provider = { "n", 236468 },	-- Zul'jarra
 					coord = { 5.7, 47.8, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
-					groups = { i(264334) },	-- Amani War Drum (DECOR!)
+					groups = {
+						objective(2, {	-- 0/1 Drum 1
+							provider = { "o", 568036 },	-- Amani War Drum
+							coord = { 16.3, 47.3, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
+						objective(3, {	-- 0/1 Drum 2
+							provider = { "o", 568842 },	-- Amani War Drum
+							coord = { 24.7, 48.1, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
+						objective(4, {	-- 0/1 Drum 3
+							provider = { "o", 568843 },	-- Amani War Drum
+							coord = { 35.5, 49.0, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
+						i(264334),	-- Amani War Drum (DECOR!)
+					},
 				}),
 				q(86717, {	-- Show Us Your Worth
 					sourceQuests = {
@@ -55,6 +85,20 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					},
 					provider = { "n", 236559 },	-- Zul'jarra
 					coord = { 46.3, 48.8, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+					groups = {
+						objective(1, {	-- 0/100% Disrupt Twilight forces
+							providers = {
+								{ "n", 236580 },	-- Twilight Acolyte
+								{ "n", 236579 },	-- Twilight Spellmaster
+								{ "n", 236581 },	-- Twilight Slasher
+								{ "n", 236578 },	-- Twilight Lynxskinner
+								{ "o", 506541 },	-- Twilight Banner
+								{ "o", 506539 },	-- Weapon Rack
+								{ "n", 236576 },	-- Untethered Shadow
+								{ "n", 245196 },	-- Injured Amani
+							},
+						}),
+					},
 				}),
 				q(86719, {	-- Important Amani
 					sourceQuests = {
@@ -64,9 +108,28 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 236558 },	-- Zul'jan
 					coord = { 46.3, 48.4, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
 					groups = {
-						o(539207, {	-- Hastily Packed Belongings
+						objective(1, {	-- 0/1 Tell Elder Doru to evacuate
+							provider = { "n", 236590 },	-- Elder Doru <Amani Elder>
+							coord = { 50.8, 19.8, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
+						objective(2, {	-- 0/1 Tell Torundo the Grizzled to evacuate
+							provider = { "n", 236591 },	-- Torundo the Grizzled <War Advisor>
+							coord = { 35.4, 24.6, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
+						objective(3, {	-- 0/1 Tell Kinduru to evacuate
+							provider = { "n", 237301 },	-- Loa Speaker Kinduru <Devout of Akil'zon>
+							coord = { 16.8, 20.8, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
+						objective(4, {	-- 0/2 Search for Hash'ey Staff
+							provider = { "o", 506504 },	-- Hastily Packed Belongings
+							coord = { 17.1, 20.2, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
+						objective(5, {	-- 0/1 Hash'ey Staff
+							providers = {
+								{ "i", 237768 },	-- Hash'ey Staff
+								{ "o", 539207 },	-- Hastily Packed Belongings
+							},
 							coord = { 16.5, 20.7, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
-							groups = { i(237768) },	-- Hash'ey Staff (QI!)
 						}),
 					},
 				}),
@@ -77,8 +140,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					},
 					provider = { "n", 236522 },	-- Zul'jan
 					coord = { 16.6, 20.5, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
-					qi = 237767,	-- Lightwood Weapon (QI!)
 					groups = {
+						objective(1, {	-- 0/8 Lightwood Weapon
+							provider = { "i", 237767 },	-- Lightwood Weapon
+							crs = {
+								236519,	-- Twilight Thief
+								244744,	-- Twilight Lightburner
+							},
+						}),
 						i(248560),	-- Stonebough Blade
 						i(248559),	-- Stonebough Bow
 						i(248557),	-- Stonebough Dagger
@@ -106,6 +175,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					coord = { 22.6, 79.9, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
 					qi = 237501,	-- Lightwood Weapon (PQI!)
 					groups = {
+						objective(1, {	-- 0/8 Demoralized Defender armed
+							provider = { "n", 236518 },	-- Demoralized Defender
+							coord = { 24.6, 75.6, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
 						i(264257),	-- Zul'Aman Armament Rest (DECOR!)
 					},
 				}),
@@ -116,6 +189,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					},
 					provider = { "n", 236542 },	-- Lady Liadrin
 					coord = { 23.1, 79.9, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+					groups = {
+						objective(1, {	-- 0/6 Twilight Ritualist slain
+							provider = { "n", 236546 },	-- Twilight Ritualist
+							coord = { 25.9, 80.1, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
+						objective(2, {	-- 0/6 Twilight Trollbreaker slain
+							provider = { "n", 236550 },	-- Twilight Trollbreaker
+							coord = { 31.5, 58.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(86718, {	-- Twilight Bled
 					sourceQuests = {
@@ -125,6 +208,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 236541 },	-- Zul'jarra
 					coord = { 22.9, 79.3, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
 					groups = {
+						objective(1, {	-- 0/1 Benvis Bladespatter slain
+							provider = { "n", 236562 },	-- Benvis Bladespatter
+							coord = { 34.6, 79.6, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
 						i(260470),	-- Bloodspattered Bindings
 						i(260469),	-- Bloodspattered Cuffs
 						i(260468),	-- Bloodspattered Shackles
@@ -140,6 +227,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 236587 },	-- Zul'jarra
 					coord = { 47.5, 46.8, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
 					groups = {
+						objective(1, {	-- 0/1 Lightwood Ballista used
+							provider = { "n", 241695 },	-- Lightwood Ballista
+							coord = { 48.8, 47.0, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
 						i(248563),	-- Zulguard's Shoes
 						i(248564),	-- Zulguard's Stompers
 						i(248565),	-- Zulguard's Striders
@@ -160,6 +251,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 86723 },	-- Isolation
 					provider = { "n", 236659 },	-- Zul'jarra
 					coord = { 45.7, 65.5, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/1 Go outside
+							provider = { "o", 547694 },	-- Rations Cauldron
+							coord = { 46.8, 67.3, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(4, {	-- 0/1 Loa Speaker Kinduru slain
+							provider = { "n", 244479 },	-- Loa Speaker Kinduru <Devout of Akil'zon>
+							coord = { 43.8, 68.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.AchCriteria, 41803.02, {	-- Path of de Hash'ey
@@ -167,6 +268,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 86723 },	-- Isolation
 					provider = { "n", 236126 },	-- Zul'jarra
 					coord = { 43.8, 68.3, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/1 Meet Zul'jarra at Akil'zon's Reach
+							provider = { "n", 236140 },	-- Zul'jarra
+							coord = { 51.6, 70.8, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				------ Stay awhile and listen ------
 				hqt(91060, {	-- Stay awhile and listen: Loa Speaker Kinduru
@@ -182,6 +289,24 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 236140 },	-- Zul'jarra
 					coord = { 51.6, 70.8, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
+						objective(1, {	-- 0/4 Eagle Hash'ey Shrine lit
+							providers = {
+								{ "n", 249321 },	-- Ancient Incense
+								{ "n", 249323 },	-- Ancient Incense
+								{ "n", 249326 },	-- Ancient Incense
+								{ "n", 249335 },	-- Ancient Incense
+							},
+							coords = {
+								{ 55.2, 70.8, MAP.MIDNIGHT.ZULAMAN },
+								{ 56.2, 73.8, MAP.MIDNIGHT.ZULAMAN },
+								{ 53.6, 73.0, MAP.MIDNIGHT.ZULAMAN },
+								{ 55.2, 76.2, MAP.MIDNIGHT.ZULAMAN },
+							},
+						}),
+						objective(2, {	-- 0/1 Final Eagle Hash'ey Shrine lit
+							provider = { "n", 249344 },	-- Ancient Incense
+							coord = { 51.8, 76.0, MAP.MIDNIGHT.ZULAMAN },
+						}),
 						i(248570),	-- Skyblessed Breastplate
 						i(248569),	-- Skyblessed Chainmail
 						i(248568),	-- Skyblessed Vest
@@ -192,12 +317,22 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 86653 },	-- The Path of the Amani
 					provider = { "n", 236140 },	-- Zul'jarra
 					coord = { 51.6, 70.8, MAP.MIDNIGHT.ZULAMAN },
-					qis = {
-						239083,	-- Head of Brulagh the Crusher (QI!)
-						243188,	-- Head of Cragward Gaahl (QI!)
-						243189,	-- Head of Pulverizer Helthra (QI!)
-					},
 					groups = {
+						objective(1, {	-- 0/1 Head of Brulagh the Crusher
+							provider = { "i", 239083 },	-- Head of Brulagh the Crusher
+							coord = { 56.0, 74.8, MAP.MIDNIGHT.ZULAMAN },
+							cr = 241422,	-- Brulagh the Crusher
+						}),
+						objective(2, {	-- 0/1 Head of Cragward Gaahl
+							provider = { "i", 243188 },	-- Head of Cragward Gaahl
+							coord = { 53.2, 74.2, MAP.MIDNIGHT.ZULAMAN },
+							cr = 241423,	-- Cragward Gaahl
+						}),
+						objective(3, {	-- 0/1 Head of Pulverizer Helthra
+							provider = { "i", 243189 },	-- Head of Pulverizer Helthra
+							coord = { 55.2, 77.8, MAP.MIDNIGHT.ZULAMAN },
+							cr = 241424,	-- Pulverizer Helthra
+						}),
 						i(260461),	-- Brulagh's Torque
 						i(260459),	-- Gaahl's Gorget
 						i(260458),	-- Helthra's Fetish
@@ -217,6 +352,20 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					},
 					provider = { "n", 236147 },	-- Zul'jarra
 					coord = { 51.9, 75.9, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(4, {	-- 0/3 Gnarldin Heads placed
+							providers = {
+								{ "o", 539214 },	-- Gnarldin Head
+								{ "o", 544089 },	-- Gnarldin Head
+								{ "o", 546885 },	-- Gnarldin Head
+							},
+							coords = {
+								{ 53.2, 81.0, MAP.MIDNIGHT.ZULAMAN },
+								{ 53.2, 80.7, MAP.MIDNIGHT.ZULAMAN },
+								{ 52.4, 82.3, MAP.MIDNIGHT.ZULAMAN },
+							},
+						}),
+					},
 				}),
 				------ Stay awhile and listen ------
 				--hqt(??, {	-- Stay awhile and listen: Lady Liadrin
@@ -255,6 +404,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 244438 },	-- Zul'jarra
 					coord = { 44.1, 34.5, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
+						objective(3, {	-- 0/1 Ritualist Zongha slain
+							provider = { "n", 245442 },	-- Ritualist Zongha
+							coord = { 37.4, 36.0, MAP.MIDNIGHT.ZULAMAN },
+						}),
 						i(248573),	-- Spiritwarden's Cinch
 						i(248571),	-- Spiritwarden's Cord
 						i(248572),	-- Spiritwarden's Sash
@@ -265,7 +418,13 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 86657 },	-- Shadebasin Watch
 					provider = { "n", 244438 },	-- Zul'jarra
 					coord = { 44.1, 34.5, MAP.MIDNIGHT.ZULAMAN },
-					groups = { i(253469) },	-- Ritual-Cursed Sarcophagus (DECOR!)
+					groups = {
+						objective(1, {	-- 0/8 Captured Witherbark rescued
+							provider = { "n", 236186 },	-- Captured Witherbark Lynx
+							coord = { 37.8, 37.2, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						i(253469),	-- Ritual-Cursed Sarcophagus (DECOR!)
+					},
 				}),
 				q(86659, {	-- Breaching the Mist
 					sourceQuests = {
@@ -275,6 +434,26 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 244588 },	-- Zul'jarra
 					coord = { 36.8, 35.0, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
+						objective(1, {	-- 0/1 First Hash'ey Shrine found
+							provider = { "n", 249371 },	-- Ancient Incense
+							coord = { 35.4, 36.2, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(2, {	-- 0/3 Lynx Hash'ey Shrine activated
+							providers = {
+								{ "n", 249372 },	-- Ancient Incense
+								{ "n", 249375 },	-- Ancient Incense
+								{ "n", 249377 },	-- Ancient Incense
+							},
+							coords = {
+								{ 33.4, 34.4, MAP.MIDNIGHT.ZULAMAN },
+								{ 34.8, 31.0, MAP.MIDNIGHT.ZULAMAN },
+								{ 33.8, 32.0, MAP.MIDNIGHT.ZULAMAN },
+							},
+						}),
+						objective(3, {	-- 0/1 Final Lynx Hash'ey Shrine activated
+							provider = { "n", 249379 },	-- Ancient Incense
+							coord = { 32.8, 32.6, MAP.MIDNIGHT.ZULAMAN },
+						}),
 						i(248576),	-- Prowlers Cloth
 						i(248575),	-- Prowlers Shawl
 					},
@@ -298,7 +477,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 86808 },	-- The Riddled Speaker
 					provider = { "n", 236162 },	-- Zul'jarra
 					coord = { 55.0, 18.3, MAP.MIDNIGHT.ZULAMAN },
-					groups = { i(264715) },	-- Zul'Aman Flame Cradle (DECOR!)
+					groups = {
+						objective(4, {	-- 0/100% [DNT] Coal of Jan'alai empowered
+							providers = {
+								{ "n", 236169 },	-- Cinderscale Amazard
+								{ "n", 236168 },	-- Cinderdig Amazard
+							},
+							coord = { 54.3, 22.5, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						i(264715),	-- Zul'Aman Flame Cradle (DECOR!)
+					},
 				}),
 				------ Stay awhile and listen ------
 				--hqt(??, {	-- Stay awhile and listen: Lady Liadrin
@@ -328,6 +516,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 86664 },	-- Seer or Sear
 					provider = { "n", 236162 },	-- Zul'jarra
 					coord = { 55.0, 18.3, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(2, {	-- 0/1 Final Manifestation slain
+							provider = { "n", 236171 },	-- Manifestation of Zul'jarra
+							coord = { 55.0, 18.2, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(90772, {	-- The Flames Rise Higher
 					sourceQuests = { 86665 },	-- Face in the Fire
@@ -387,6 +581,15 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 240033 },	-- Zul'jarra
 					coord = { 28.4, 77.4, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
+						objective(2, {	-- 0/3 Conduits near Jan'alai destroyed
+							provider = { "n", 244881 },	-- Void Conduit
+						}),
+						objective(3, {	-- 0/3 Conduits near Halazzi destroyed
+							provider = { "n", 244883 },	-- Void Conduit
+						}),
+						objective(4, {	-- 0/3 Conduits near Akil'zon destroyed
+							provider = { "n", 244882 },	-- Void Conduit
+						}),
 						i(248579),	-- Atalguard's Oath Mantle
 						i(248582),	-- Atalguard's Oath Pauldrons
 						i(248581),	-- Atalguard's Oath Shoulderguards
@@ -457,15 +660,30 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 91206 },	-- Loa Disturbance
 					provider = { "n", 237953 },	-- Loa Speaker Sij'ta
 					coord = { 40.5, 49.4, MAP.MIDNIGHT.ZULAMAN },
-					qi = 245982,	-- Large Pango Liver (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Large Pango Liver
+							provider = { "i", 245982 },	-- Large Pango Liver
+							crs = {
+								237958,	-- Shrine Pango
+								237960,	-- Pango Matriarch
+							},
+						}),
+						objective(2, {	-- 0/1 Give liver to Warlord Akutu
+							provider = { "n", 238063 },	-- Warlord Akutu
+							coord = { 40.4, 49.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(87256, {	-- Alternative Medicine
 					sourceQuests = { 91206 },	-- Loa Disturbance
 					provider = { "n", 237953 },	-- Loa Speaker Sij'ta
 					coord = { 40.5, 49.4, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(516293, {	-- Bloodweed Shrub
-							i(235912),	-- Bloodweed Branch (QI!)
+						objective(1, {	-- 0/15 Bloodweed Branch
+							providers = {
+								{ "i", 235912 },	-- Bloodweed Branch
+								{ "o", 516293 },	-- Bloodweed Shrub
+							},
 						}),
 					},
 				}),
@@ -477,9 +695,20 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 237953 },	-- Loa Speaker Sij'ta
 					coord = { 40.5, 49.4, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(554628, {	-- Forgotten Staff
+						objective(1, {	-- 0/1 Burn incense to summon Kulzi
+							provider = { "o", 516295 },	-- Loa Incense
+							coord = { 38.9, 44.9, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(2, {	-- 0/1 Speak with Kulzi
+							provider = { "n", 237956 },	-- Kulzi <Loa of Medicine>
+							coord = { 38.8, 44.8, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(3, {	-- 0/1 Shattered Staff
+							providers = {
+								{ "i", 246210 },	-- Shattered Staff
+								{ "o", 554628 },	-- Forgotten Staff
+							},
 							coord = { 39.4, 44.9, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(246210) },	-- Shattered Staff (QI!)
 						}),
 					},
 				}),
@@ -492,6 +721,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 87268 },	-- Required Repentance
 					provider = { "n", 237953 },	-- Loa Speaker Sij'ta
 					coord = { 40.5, 49.4, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/1 Staff shown to Warlord Akutu
+							provider = { "n", 246532 },	-- Warlord Akutu
+							coord = { 40.4, 49.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(92531, {	-- The Medicine Loa's Shrine
 					sourceQuests = { 87317 },	-- Denial Denied
@@ -511,14 +746,42 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 88985 },	-- Recuperating Returns
 					provider = { "n", 240521 },	-- Woodcrafter Azai
 					coord = { 28.4, 27.3, MAP.MIDNIGHT.ZULAMAN },
-					qi = 238962,	-- Lightwood Splinters (PQI!)
+					qi = 238962,	-- Lightwood Splinters (QI!)
+					groups = {
+						objective(2, {	-- 0/8 Lightwood Splinter used on Twilight's Blade cultists
+							providers = {
+								{ "n", 240491 },	-- Twilight Scout
+								{ "n", 240496 },	-- Twilight Saboteur
+								{ "n", 241572 },	-- Twilight Shrouder
+							},
+							coords = {
+								{ 29.2, 28.2, MAP.MIDNIGHT.ZULAMAN },
+								{ 30.6, 27.6, MAP.MIDNIGHT.ZULAMAN },
+							},
+						}),
+						objective(3, {	-- 0/4 Kill Twilight's Blade cultists
+							providers = {
+								{ "n", 240491 },	-- Twilight Scout
+								{ "n", 240496 },	-- Twilight Saboteur
+								{ "n", 241572 },	-- Twilight Shrouder
+							},
+							coords = {
+								{ 29.2, 28.2, MAP.MIDNIGHT.ZULAMAN },
+								{ 30.6, 27.6, MAP.MIDNIGHT.ZULAMAN },
+							},
+						}),
+					},
 				}),
 				q(88987, {	-- Salvaged Sabotage
 					sourceQuests = { 88985 },	-- Recuperating Returns
 					provider = { "n", 240521 },	-- Woodcrafter Azai
 					coord = { 28.4, 27.3, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(525374, {	-- Stolen Equipment
+						objective(1, {	-- 0/6 Stolen Equipment
+							providers = {
+								{ "i", 238964 },	-- Stolen Equipment
+								{ "o", 525374 },	-- Stolen Equipment
+							},
 							coords = {
 								{ 28.9, 29.7, MAP.MIDNIGHT.ZULAMAN },
 								{ 29.2, 30.5, MAP.MIDNIGHT.ZULAMAN },
@@ -528,14 +791,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 								{ 29.9, 31.0, MAP.MIDNIGHT.ZULAMAN },
 								{ 30.3, 28.4, MAP.MIDNIGHT.ZULAMAN },
 								{ 30.4, 27.3, MAP.MIDNIGHT.ZULAMAN },
-								{ 30.5, 27.3, MAP.MIDNIGHT.ZULAMAN },
-								{ 30.5, 29.8, MAP.MIDNIGHT.ZULAMAN },
-								{ 30.6, 30.8, MAP.MIDNIGHT.ZULAMAN },
-								{ 30.7, 27.6, MAP.MIDNIGHT.ZULAMAN },
-								{ 30.7, 29.1, MAP.MIDNIGHT.ZULAMAN },
-								{ 31.7, 29.8, MAP.MIDNIGHT.ZULAMAN },
 							},
-							groups = { i(238964) },	-- Stolen Equipment (QI!)
 						}),
 					},
 				}),
@@ -547,9 +803,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 241219 },	-- Woodcrafter Azai
 					coord = { 28.4, 27.5, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(527670, {	-- Lightwood Pile
+						objective(1, {	-- 0/1 Lightwood Chunk
+							providers = {
+								{ "i", 239138 },	-- Lightwood Chunk
+								{ "o", 527670 },	-- Lightwood Pile
+							},
 							coord = { 28.6, 27.6, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(239138) },	-- Lightwood Chunk (QI!)
 						}),
 					},
 				}),
@@ -558,9 +817,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 241219 },	-- Woodcrafter Azai
 					coord = { 28.4, 27.5, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(531204, {	-- Completed Javelin
+						objective(1, {	-- 0/1 Lightwood Javelin
+							providers = {
+								{ "i", 241612 },	-- Lightwood Javelin
+								{ "o", 531204 },	-- Completed Javelin
+							},
 							coord = { 28.5, 27.5, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(241612) },	-- Lightwood Javelin (QI!)
+						}),
+						objective(3, {	-- 0/1 Covert Commander Tofir slain
+							provider = { "n", 240530 },	-- Covert Commander Tofir <Twilight's Blade>
+							coord = { 31.6, 29.8, MAP.MIDNIGHT.ZULAMAN },
 						}),
 						--
 						i(264456),	-- Lightwood Carved Longbow
@@ -582,10 +848,15 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 91062 },	-- Broken Bridges
 					provider = { "n", 240977 },	-- Zak'kash
 					coord = { 43.9, 66.0, MAP.MIDNIGHT.ZULAMAN },
-					qi = 249236,	-- Amani Headdress (QI!)
 					groups = {
-						o(567976, {	-- Eagle Feather
-							i(249231),	-- Eagle Feather (QI!)
+						objective(1, {	-- 0/8 Eagle Feather
+							providers = {
+								{ "i", 249231 },	-- Eagle Feather
+								{ "o", 567976 },	-- Eagle Feather
+							},
+						}),
+						objective(3, {	-- 0/1 Amani Headdress
+							provider = { "i", 249236 },	-- Amani Headdress
 						}),
 					},
 				}),
@@ -593,7 +864,15 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 91062 },	-- Broken Bridges
 					provider = { "n", 240976 },	-- Kagara
 					coord = { 44.0, 66.2, MAP.MIDNIGHT.ZULAMAN },
-					qi = 249271,	-- Gnarldin Necklace (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Threshadon Tooth Necklace
+							provider = { "i", 249271 },	-- Threshadon Tooth Necklace
+							crs = {
+								236129,	-- Gnarldin Clubfist
+								236130,	-- Gnarldin Nestcrusher
+							},
+						}),
+					},
 				}),
 				q(89233, {	-- Love Triangle
 					sourceQuests = {
@@ -625,8 +904,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 247424 },	-- Chana
 					coord = { 45.9, 72.4, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(528004, {	-- Weeping Caps
-							i(239447),	-- Weeping Spores (QI!)
+						objective(1, {	-- 0/30 Weeping Spores
+							providers = {
+								{ "i", 239447 },	-- Weeping Spores
+								{ "o", 528004 },	-- Weeping Caps
+							},
 						}),
 					},
 				}),
@@ -637,7 +919,19 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 						256867,	-- Grieving Amani (mobileNPC)
 					},
 					coord = { 46.2, 74.8, MAP.MIDNIGHT.ZULAMAN },	-- General area where previous quest takes place
-					qi = 239480,	-- Resilient Sinew (QI!)
+					groups = {
+						objective(1, {	-- 0/3 Resilient Sinew
+							provider = { "i", 239480 },	-- Resilient Sinew
+							crs = {
+								241998,	-- Valley Giant
+								241999,	-- Solemn Watcher
+							},
+						}),
+						objective(2, {	-- 0/2 Valley Giant slain
+							provider = { "n", 241998 },	-- Valley Giant
+							coord = { 47.0, 81.0, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(89513, {	-- Kindling Aplenty
 					sourceQuests = { 89506 },	-- Strong Ties
@@ -647,12 +941,15 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					},
 					coord = { 46.7, 78.0, MAP.MIDNIGHT.ZULAMAN },	-- General area where previous quest takes place
 					groups = {
-						o(528034, {	-- Fallen Branch
+						objective(1, {	-- 0/4 Fallen Branch of Kan'sha
+							providers = {
+								{ "i", 239483 },	-- Fallen Branch of Kan'sha
+								{ "o", 528034 },	-- Fallen Branch
+							},
 							coords = {
 								{ 48.0, 84.7, MAP.MIDNIGHT.ZULAMAN },
 								{ 48.1, 85.5, MAP.MIDNIGHT.ZULAMAN },
 							},
-							groups = { i(239483) },	-- Fallen Branch (QI!)
 						}),
 					},
 				}),
@@ -664,9 +961,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					},
 					coord = { 48.5, 85.1, MAP.MIDNIGHT.ZULAMAN },	-- General area where previous quest takes place
 					groups = {
-						o(528071, {	-- Shrine Piece
+						objective(1, {	-- 0/1 Weathered Shrine Piece
+							providers = {
+								{ "i", 239494 },	-- Weathered Shrine Piece
+								{ "o", 528071 },	-- Shrine Piece
+							},
 							coord = { 47.3, 87.6, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(239494) },	-- Weathered Shrine Piece (QI!)
 						}),
 					},
 				}),
@@ -680,7 +980,29 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 						256867,	-- Grieving Amani (mobileNPC)
 					},
 					coord = { 47.3, 87.6, MAP.MIDNIGHT.ZULAMAN },	-- General area where previous quest takes place
-					groups = { i(264654) },	-- Emberwing Hatchling (PET!)
+					groups = {
+						objective(1, {	-- 0/1 Shrine Piece placed
+							provider = { "o", 619406 },	-- Weathered Shrine Piece
+							coord = { 46.3, 91.2, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(2, {	-- 0/6 Sinew arranged
+							provider = { "o", 619349 },	-- Rock Giant Sinew
+							coord = { 46.3, 91.3, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(3, {	-- 0/1 Branches placed
+							provider = { "o", 619345 },	-- Bonfire
+							coord = { 46.3, 91.3, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(4, {	-- 0/1 Fire lit
+							provider = { "o", 528072 },	-- Bonfire
+							coord = { 46.3, 91.3, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(5, {	-- 0/1 Pay your respects
+							provider = { "o", 556259 },	-- Bonfire
+							coord = { 46.3, 91.3, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						i(264654),	-- Emberwing Hatchling (PET!)
+					},
 				}),
 			}),
 			header(HEADERS.AchCriteria, 61452.05, {	-- Unlikely Friends
@@ -699,9 +1021,19 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 90481 },	-- I Have a Permit
 					provider = { "n", 242394 },	-- Amaxi
 					coord = { 47.2, 24.6, MAP.MIDNIGHT.ZULAMAN },
-					qi = 241013,	-- Zapgut Eel Stomach (QI!)
 					groups = {
-						o(529683, {	-- Blisterskin Kelp
+						objective(2, {	-- 0/6 Zapgut Eel Stomach
+							provider = { "i", 241013 },	-- Zapgut Eel Stomach
+							crs = {
+								242453,	-- Zapgut Eel
+								250687,	-- Zapgut Lunker
+							},
+						}),
+						objective(3, {	-- 0/60 Blisterskin Kelp
+							providers = {
+								{ "i", 241014 },	-- Blisterskin Kelp
+								{ "o", 529683 },	-- Blisterskin Kelp
+							},
 							coords = {
 								{ 48.0, 28.5, MAP.MIDNIGHT.ZULAMAN },
 								{ 48.4, 26.6, MAP.MIDNIGHT.ZULAMAN },
@@ -711,10 +1043,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 								{ 49.1, 28.1, MAP.MIDNIGHT.ZULAMAN },
 								{ 49.4, 27.6, MAP.MIDNIGHT.ZULAMAN },
 								{ 49.9, 25.3, MAP.MIDNIGHT.ZULAMAN },
-								{ 50.3, 27.9, MAP.MIDNIGHT.ZULAMAN },
-								{ 50.6, 26.1, MAP.MIDNIGHT.ZULAMAN },
 							},
-							groups = { i(241014) },	-- Blisterskin Kelp (QI!)
 						}),
 					},
 				}),
@@ -722,6 +1051,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 90481 },	-- I Have a Permit
 					provider = { "n", 242391 },	-- Seeker Crikkash
 					coord = { 47.3, 24.4, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/5 Witherbark stories reenacted
+							provider = { "n", 242392 },	-- Witherbark Visitor
+							coord = { 47.2, 26.0, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(90485, {	-- Afterthought Artifacts
 					sourceQuests = { 90481 },	-- I Have a Permit
@@ -763,6 +1098,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 90481 },	-- I Have a Permit
 					provider = { "n", 242393 },	-- Trishe
 					coord = { 47.3, 26.1, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/1 Hidegorger the Everburning slain
+							provider = { "n", 242397 },	-- Hidegorger the Everburning
+							coord = { 45.4, 23.8, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(90486, {	-- Dangerous Delicacies
 					sourceQuests = { 90482 },	-- Cuisine Connection
@@ -795,12 +1136,36 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 91813 },	-- The Spiritpaw
 					provider = { "n", 248121 },	-- Furgh
 					coord = { 41.4, 80.1, MAP.MIDNIGHT.ZULAMAN },
-					qi = 248300,	-- Nalorakk Trinket (QI!)
+					groups = {
+						objective(1, {	-- 0/8 Nalorakk Trinket
+							provider = { "i", 248300 },	-- Nalorakk Trinket
+							crs = {
+								248371,	-- Spiritpaw Chosen
+								248430,	-- Spiritpaw Den Watcher
+							},
+						}),
+					},
 				}),
 				q(91748, {	-- Too Much Twilight
 					sourceQuests = { 91813 },	-- The Spiritpaw
 					provider = { "n", 248123 },	-- Fleeg
 					coord = { 41.3, 80.1, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/4 Hidden corruption destroyed
+							providers = {
+								{ "o", 562369 },	-- Void-Tainted Light
+								{ "o", 563603 },	-- Void-Tainted Totem
+								{ "o", 563605 },	-- Void-Tainted Training Stick
+								{ "o", 563606 },	-- Void-Tainted Carving
+							},
+							coords = {
+								{ 42.4, 79.1, MAP.MIDNIGHT.ZULAMAN },
+								{ 42.9, 80.2, MAP.MIDNIGHT.ZULAMAN },
+								{ 41.7, 80.9, MAP.MIDNIGHT.ZULAMAN },
+								{ 43.0, 82.7, MAP.MIDNIGHT.ZULAMAN },
+							},
+						}),
+					},
 				}),
 				q(91749, {	-- It's Just Not Right
 					sourceQuests = {
@@ -810,9 +1175,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 248121 },	-- Furgh
 					coord = { 41.4, 80.1, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(566020 , {	-- Groffa's Hoard
+						objective(1, {	-- 0/1 Groffa the Guzzler slain
+							provider = { "n", 248349 },	-- Groffa the Guzzler <Spiritpaw Chieftan>
+							coord = { 44.4, 79.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(2, {	-- 0/1 Groffa's Treasures
+							providers = {
+								{ "i", 248659 },	-- Groffa's Treasures
+								{ "o", 566020 },	-- Groffa's Hoard
+							},
 							coord = { 44.5, 79.3, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(248659) },	-- Groffa's Treasures (QI!)
 						}),
 					},
 				}),
@@ -820,12 +1192,22 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 91749 },	-- It's Just Not Right
 					provider = { "n", 248121 },	-- Furgh
 					coord = { 41.4, 80.1, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/1 Carefully observe Furgh
+							provider = { "n", 256101 },	-- Furgh <Spiritpaw Tribe>
+							coord = { 41.4, 80.0, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(91750, {	-- Perils of Trust
 					sourceQuests = { 93734 },	-- Precious Trinkets
 					provider = { "n", 248123 },	-- Fleeg
 					coord = { 41.3, 80.1, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
+						objective(1, {	-- 0/1 Fake Voice of Nalorakk slain
+							provider = { "n", 248350 },	-- Voice of Nalorakk
+							coord = { 43.8, 82.2, MAP.MIDNIGHT.ZULAMAN },
+						}),
 						i(263274),	-- Furgh's Legguards
 						i(263275),	-- Furgh's Legplates
 						i(263273),	-- Fleeg's Hidewraps
@@ -844,17 +1226,26 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 251669 },	-- Lilaju
 					coord = { 26.1, 64.5, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(574585 , {	-- Idago's Banner
-							coord = { 23.4, 60.4, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(252135) },	-- Idago's Banner (QI!)
-						}),
-						o(574576 , {	-- Idago's Warspear
+						objective(1, {	-- 0/1 Idago's Warspear
+							providers = {
+								{ "i", 252134 },	-- Idago's Warspear
+								{ "o", 574576 },	-- Idago's Warspear
+							},
 							coord = { 25.0, 63.3, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(252134) },	-- Idago's Warspear (QI!)
 						}),
-						o(574587, {	-- Lilaju's Hiding Spot
+						objective(2, {	-- 0/1 Idago's Banner
+							providers = {
+								{ "i", 252135 },	-- Idago's Banner
+								{ "o", 574585 },	-- Idago's Banner
+							},
+							coord = { 23.4, 60.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(3, {	-- 0/1 Idago's Letter
+							providers = {
+								{ "i", 252136 },	-- Idago's Letter
+								{ "o", 574587 },	-- Lilaju's Hiding Spot
+							},
 							coord = { 24.1, 59.7, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(252136) },	-- Idago's Letter (QI!)
 						}),
 					},
 				}),
@@ -862,6 +1253,32 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 92492 },	-- Honorin' de Sacrifice
 					provider = { "n", 251669 },	-- Lilaju
 					coord = { 26.1, 64.5, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/7 Twilight Enforcer slain
+							providers = {
+								{ "n", 251688 },	-- Twilight Enforcer
+								{ "n", 263273 },	-- Twilight Enforcer
+							},
+							coords = {
+								{ 23.2, 61.6, MAP.MIDNIGHT.ZULAMAN },
+								{ 23.8, 62.9, MAP.MIDNIGHT.ZULAMAN },
+							},
+						}),
+						objective(2, {	-- 0/7 Twilight Shadowmage slain
+							providers = {
+								{ "n", 251687 },	-- Twilight Shadowmage
+								{ "n", 263275 },	-- Twilight Shadowmage
+							},
+							coords = {
+								{ 23.4, 61.6, MAP.MIDNIGHT.ZULAMAN },
+								{ 24.2, 60.2, MAP.MIDNIGHT.ZULAMAN },
+							},
+						}),
+						objective(3, {	-- 0/3 Baleful Darkspawn slain
+							provider = { "n", 251693 },	-- Baleful Darkspawn
+							coord = { 24.2, 59.8, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(92496, {	-- Spears Against de Shadow
 					sourceQuests = {
@@ -870,6 +1287,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					},
 					provider = { "n", 251669 },	-- Lilaju
 					coord = { 22.6, 63.9, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/1 Deathchanter Mish'mosh slain
+							provider = { "n", 251698 },	-- Deathchanter Mish'mosh
+							coord = { 21.0, 64.1, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(92497, {	-- Simply Magical
 					sourceQuests = {
@@ -882,13 +1305,25 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 						{ 61.2, 39.8, 2584 },	-- Revantusk Sedge
 					},
 					groups = {
-						o(580011, {	-- Tome of Pain
-							coord = { 35.7, 39.4, 2584 },	-- Revantusk Sedge
-							groups = { i(260406) },	-- Page of Pain (QI!)
+						objective(1, {	-- 0/1 Page of Binding
+							providers = {
+								{ "i", 260407 },	-- Page of Binding
+								{ "o", 580012 },	-- Tome of Binding
+							},
+							coord = { 46.8, 75.7, 2584 },
 						}),
-						o(580012, {	-- Tome of Binding
-							coord = { 46.8, 75.7, 2584 },	-- Revantusk Sedge
-							groups = { i(260407) },	-- Page of Binding (QI!)
+						objective(2, {	-- 0/1 Page of Pain
+							providers = {
+								{ "i", 260406 },	-- Page of Pain
+								{ "o", 580011 },	-- Tome of Pain
+							},
+							coord = { 35.7, 39.4, 2584 },
+						}),
+						objective(3, {	-- 0/2 Runic Bindings released
+							providers = {
+								{ "n", 253122 },	-- Runic Binding
+								{ "n", 253141 },	-- Runic Binding
+							},
 						}),
 					},
 				}),
@@ -922,7 +1357,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 245669 },	-- Jehnira
 					coord = { 53.1, 62.8, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(548731, {	-- Stolen Provisions
+						objective(1, {	-- 0/6 Food Provisions
+							providers = {
+								{ "i", 245588 },	-- Food Provisions
+								{ "o", 548731 },	-- Stolen Provisions
+							},
 							coords = {
 								{ 48.4, 67.2, MAP.MIDNIGHT.ZULAMAN },
 								{ 48.8, 64.0, MAP.MIDNIGHT.ZULAMAN },
@@ -931,7 +1370,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 								{ 52.6, 62.3, MAP.MIDNIGHT.ZULAMAN },
 								{ 54.0, 66.3, MAP.MIDNIGHT.ZULAMAN },
 							},
-							groups = { i(245588) },	-- Food Provisions (QI!)
 						}),
 					},
 				}),
@@ -939,6 +1377,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 94867 },	-- Lost in Atal'Abasi
 					provider = { "n", 245669 },	-- Jehnira
 					coord = { 53.1, 62.8, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/1 Mrruk the Musclefin slain
+							provider = { "n", 245676 },	-- Mrruk the Musclefin
+							coord = { 52.2, 65.8, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(91556, {	-- Loa's Flame
 					sourceQuests = {
@@ -948,7 +1392,17 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					},
 					provider = { "n", 245669 },	-- Jehnira
 					coord = { 53.1, 62.8, MAP.MIDNIGHT.ZULAMAN },
-					groups = { i(264470) },	-- Ash-Tied Offering
+					groups = {
+						objective(1, {	-- 0/1 Amani Boat salvaged
+							provider = { "o", 548725 },	-- Amani Boat
+							coord = { 53.1, 62.8, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(2, {	-- 0/1 Funeral bonfire built
+							provider = { "o", 556534 },	-- Funeral Pyre
+							coord = { 53.1, 62.8, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						i(264470),	-- Ash-Tied Offering
+					},
 				}),
 			}),
 			header(HEADERS.AchCriteria, 61452.09, {	-- The Loa of Murlocs
@@ -962,13 +1416,31 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 92163 },	-- The Loa of Murlocs	// Unlocked when "Paved in Ash" is completed in Eversong Campaign on Live realms. Leaving it as is because of breadcrumb
 					qg = 250196,	-- King Mrgl-Mrgl <"Loa of Murlocs">
 					coord = { 52.9, 60.2, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/15 Deepfin murlocs slain
+							providers = {
+								{ "n", 250237 },	-- Deepfin Snatcher
+								{ "n", 250239 },	-- Deepfin Invader
+								{ "n", 250286 },	-- Deepfin Necromancer
+							},
+							coords = {
+								{ 48.8, 59.2, MAP.MIDNIGHT.ZULAMAN },
+								{ 51.5, 62.6, MAP.MIDNIGHT.ZULAMAN },
+								{ 50.4, 62.4, MAP.MIDNIGHT.ZULAMAN },
+							},
+						}),
+					},
 				}),
 				q(92165, {	-- Fish Are Food, Not Friends
 					sourceQuests = { 92163 },	-- The Loa of Murlocs	// Unlocked when "Paved in Ash" is completed in Eversong Campaign on Live realms. Leaving it as is because of breadcrumb
 					qg = 250196,	-- King Mrgl-Mrgl <"Loa of Murlocs">
 					coord = { 52.9, 60.2, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(617375, {	-- Murloc-Skewered Lynxfish
+						objective(1, {	-- 0/30 Murloc-Skewered Lynxfish
+							providers = {
+								{ "i", 263202 },	-- Murloc-Skewered Lynxfish
+								{ "o", 617375 },	-- Murloc-Skewered Lynxfish
+							},
 							coords = {
 								{ 48.6, 58.5, MAP.MIDNIGHT.ZULAMAN },
 								{ 48.7, 59.5, MAP.MIDNIGHT.ZULAMAN },
@@ -978,14 +1450,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 								{ 49.9, 59.5, MAP.MIDNIGHT.ZULAMAN },
 								{ 49.9, 61.2, MAP.MIDNIGHT.ZULAMAN },
 								{ 50.4, 58.3, MAP.MIDNIGHT.ZULAMAN },
-								{ 50.5, 58.3, MAP.MIDNIGHT.ZULAMAN },
-								{ 51.9, 59.9, MAP.MIDNIGHT.ZULAMAN },
-								{ 52.0, 60.8, MAP.MIDNIGHT.ZULAMAN },
-								{ 52.4, 61.5, MAP.MIDNIGHT.ZULAMAN },
-								{ 52.5, 61.4, MAP.MIDNIGHT.ZULAMAN },
-								{ 52.5, 61.5, MAP.MIDNIGHT.ZULAMAN },
 							},
-							groups = { i(263202) },	-- Murloc-Skewered Lynxfish (QI!)
 						}),
 					},
 				}),
@@ -1004,6 +1469,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					coord = { 52.9, 60.1, MAP.MIDNIGHT.ZULAMAN },
 					qi = 263446,	-- Spare Murloc Suit (PQI!)
 					groups = {
+						objective(3, {	-- 0/1 Deepfin leader slain
+							provider = { "n", 250204 },	-- Lightwalker <"Loa of the Deep">
+							coord = { 57.2, 59.6, MAP.MIDNIGHT.ZULAMAN },
+						}),
 						i(264474),	-- Loa Impostor's Brinefists
 						i(264472),	-- Loa Impostor's Clawguards
 						i(264471),	-- Loa Impostor's Gloves
@@ -1027,17 +1496,26 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "o", 573714 },	-- Ani's Trinket Bag
 					coord = { 48.7, 66.1, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(587574 , {	-- Ani's Feathered Totem
+						objective(2, {	-- 0/1 Ani's Feathered Totem
+							providers = {
+								{ "i", 259345 },	-- Ani's Feathered Totem
+								{ "o", 587574 },	-- Ani's Feathered Totem
+							},
 							coord = { 47.4, 63.5, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(259345) },	-- Ani's Feathered Totem (QI!)
 						}),
-						o(587576 , {	-- Ani's Scented Strobilus
+						objective(3, {	-- 0/1 Ani's Scented Strobilus
+							providers = {
+								{ "i", 259348 },	-- Ani's Scented Strobilus
+								{ "o", 587576 },	-- Ani's Scented Strobilus
+							},
 							coord = { 46.0, 62.0, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(259348) },	-- Ani's Scented Strobilus (QI!)
 						}),
-						o(587577, {	-- Ani's Carved Effigy
+						objective(4, {	-- 0/1 Ani's Carved Effigy
+							providers = {
+								{ "i", 259350 },	-- Ani's Carved Effigy
+								{ "o", 587577 },	-- Ani's Carved Effigy
+							},
 							coord = { 45.3, 61.1, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(259350) },	-- Ani's Carved Effigy (QI!)
 						}),
 					},
 				}),
@@ -1054,6 +1532,9 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 253997 },	-- Kel'venko
 					coord = { 28.9, 33.5, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
+						objective(1, {	-- 0/35 Gnarldin Trophies
+							provider = { "i", 256672 },	-- Gnarldin Trophies
+						}),
 						i(256672, {	-- Gnarldin Trophies (QI!)
 							-- All of these count as i:256672 when looted
 							i(257084),	-- Bashed In Bark (QI!)
@@ -1072,16 +1553,23 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 253997 },	-- Kel'venko
 					coord = { 28.9, 33.5, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(588832, {	-- Fallen Hunter
+						objective(1, {	-- 0/6 Hunter's Tablet
+							providers = {
+								{ "i", 256685 },	-- Hunter's Tablet
+								{ "o", 588832 },	-- Fallen Hunter
+							},
 							coords = {
-								{ 26.8, 36.2, MAP.MIDNIGHT.ZULAMAN },	-- NPC:254239, faking being fallen
+								{ 26.8, 36.2, MAP.MIDNIGHT.ZULAMAN },
 								{ 27.6, 35.1, MAP.MIDNIGHT.ZULAMAN },
 								{ 28.1, 37.0, MAP.MIDNIGHT.ZULAMAN },
 								{ 28.4, 35.0, MAP.MIDNIGHT.ZULAMAN },
 								{ 28.5, 38.3, MAP.MIDNIGHT.ZULAMAN },
 								{ 29.0, 36.4, MAP.MIDNIGHT.ZULAMAN },
 							},
-							groups = { i(256685) },	-- Hunter's Tablet (QI!)
+						}),
+						objective(2, {	-- 0/1 Fallen Hunter slain
+							provider = { "n", 254239 },	-- Fallen Hunter
+							coord = { 26.7, 36.2, MAP.MIDNIGHT.ZULAMAN },
 						}),
 					},
 				}),
@@ -1092,6 +1580,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					},
 					provider = { "n", 253997 },	-- Kel'venko
 					coord = { 28.9, 33.5, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/1 Tusk Taker's Taken Tusk Trophy taken
+							provider = { "o", 588950 },	-- Tusk Taker's Taken Tusk Trophy
+							coord = { 25.7, 37.5, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(2, {	-- 0/1 Tusk Taker slain
+							provider = { "n", 254253 },	-- Tusk Taker
+							coord = { 25.8, 37.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(93096, {	-- Amani Honor
 					sourceQuests = { 93095 },	-- Gnarldin Fury
@@ -1115,6 +1613,20 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 86735 },	-- Paved in Ash	// I am sure this is a bug but this is currently accurate. -Exo
 					provider = { "n", 254716 },	-- Nerunda
 					coord = { 36.8, 25.1, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(3, {	-- 0/1 First Clue found
+							provider = { "o", 616491 },	-- Child-Sized Broken Dagger
+							coord = { 41.5, 31.5, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(4, {	-- 0/1 Second Clue found
+							provider = { "o", 625577 },	-- Broken Picnic Basket
+							coord = { 43.1, 32.5, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(5, {	-- 0/1 Third Clue found
+							provider = { "o", 625642 },	-- Shattered Teapot
+							coord = { 45.8, 33.9, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(93179, {	-- Child-like Devotion
 					sourceQuests = { 93178 },	-- A Quiet Walk Interrupted
@@ -1126,7 +1638,19 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 254719 },	-- Kanza
 					coord = { 52.3, 32.2, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(619616, {	-- Thorncap
+						objective(3, {	-- 0/6 Stinger Hatchling slain
+							provider = { "n", 257946 },	-- Stinger Hatchling
+							coord = { 51.8, 29.8, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(4, {	-- 0/4 Stinger Matriarch slain
+							provider = { "n", 257945 },	-- Stinger Matriarch
+							coord = { 52.6, 30.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(5, {	-- 0/20 Thorncap
+							providers = {
+								{ "i", 265341 },	-- Thorncap
+								{ "o", 619616 },	-- Thorncap
+							},
 							coords = {
 								{ 51.3, 30.4, MAP.MIDNIGHT.ZULAMAN },
 								{ 51.4, 30.6, MAP.MIDNIGHT.ZULAMAN },
@@ -1135,7 +1659,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 								{ 52.7, 29.8, MAP.MIDNIGHT.ZULAMAN },
 								{ 53.0, 30.6, MAP.MIDNIGHT.ZULAMAN },
 							},
-							groups = { i(265341) },	-- Thorncap (QI!)
 						}),
 					},
 				}),
@@ -1143,7 +1666,15 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 93180 },	-- Shrine Preparations
 					provider = { "n", 258014 },	-- Kanza
 					coord = { 51.4, 30.6, MAP.MIDNIGHT.ZULAMAN },
-					qi = 265401,	-- Antique Tuskarr Teapot (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Antique Tuskarr Teapot
+							provider = { "i", 265401 },	-- Antique Tuskarr Teapot
+						}),
+						objective(3, {	-- 0/1 Teapot placed
+							provider = { "o", 616629 },	-- Antique Tuskarr Teapot
+							coord = { 52.3, 32.1, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(93182, {	-- Healing Homeward
 					sourceQuests = { 93181 },	-- Temple and a Teapot
@@ -1156,6 +1687,20 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 92084 },	-- Halazzi's Guile
 					provider = { "n", 247014 },	-- Nija Torntusk
 					coord = { 36.1, 24.8, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/3 Hinterlands evidence found
+							providers = {
+								{ "o", 555775 },	-- Wildhammer Trophy
+								{ "o", 555777 },	-- Hinterlands Spear
+								{ "o", 555776 },	-- Zun'watha Ritual Scroll
+							},
+							coords = {
+								{ 38.1, 24.0, MAP.MIDNIGHT.ZULAMAN },
+								{ 37.1, 26.1, MAP.MIDNIGHT.ZULAMAN },
+								{ 37.2, 23.5, MAP.MIDNIGHT.ZULAMAN },
+							},
+						}),
+					},
 				}),
 				q(91407, {	-- The Eye of the Loa
 					sourceQuests = { 91406 },	-- Far from the Hinterlands
@@ -1171,16 +1716,29 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 91407 },	-- The Eye of the Loa
 					provider = { "n", 250068 },	-- Loa Speaker Tobui
 					coord = { 32.2, 31.6, MAP.MIDNIGHT.ZULAMAN },
-					qi = 246621,	-- Venomous Horn (QI!)
+					groups = {
+						objective(1, {	-- 0/8 Venomous Horn
+							provider = { "i", 246621 },	-- Venomous Horn
+							coord = { 39.2, 29.4, MAP.MIDNIGHT.ZULAMAN },
+							cr = 247011,	-- Horned Frog
+						}),
+					},
 				}),
 				q(91404, {	-- A Most Vile Venom
 					sourceQuests = { 91563 },	-- Halazzi's Hunt
 					provider = { "n", 250068 },	-- Loa Speaker Tobui
 					coord = { 32.2, 31.6, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(584793, {	-- Ritual Supplies
+						objective(1, {	-- 0/1 Venomhexxer Raxxis slain
+							provider = { "n", 236561 },	-- Venomhexxer Raxxis <Vilebranch Tribe>
+							coord = { 40.2, 35.6, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(2, {	-- 0/1 Ritual Fang
+							providers = {
+								{ "i", 246681 },	-- Ritual Fang
+								{ "o", 584793 },	-- Ritual Supplies
+							},
 							coord = { 40.4, 36.0, MAP.MIDNIGHT.ZULAMAN },
-							groups = { i(246681) },	-- Ritual Fang (QI!)
 						}),
 					},
 				}),
@@ -1191,6 +1749,20 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					},
 					provider = { "n", 250068 },	-- Loa Speaker Tobui
 					coord = { 32.2, 31.6, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Chief Vun'zarah
+							provider = { "n", 244591 },	-- Vun'zarah <Leader of the Witherbark>
+							coord = { 38.4, 22.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(2, {	-- 0/1 Speak to Mixer Jamanga
+							provider = { "n", 247201 },	-- Mixer Jamanga <Witherbark Tribe>
+							coord = { 37.2, 23.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(3, {	-- 0/1 Send Daki to Mixer Jamanga
+							provider = { "n", 253604 },	-- Daki <Witherbark Tribe>
+							coord = { 36.2, 25.0, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(91408, {	-- Seeking Shadra
 					sourceQuests = { 91405 },	-- Validating the Venom
@@ -1204,7 +1776,13 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 						{ 39.1, 22.3, MAP.MIDNIGHT.ZULAMAN },
 						{ 59.6, 57.2, 2583 },	-- Wit'Kalar Crypt
 					},
-					qi = 246744,	-- Eye of Shadra (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Eye of Shadra
+							provider = { "i", 246744 },	-- Eye of Shadra
+							coord = { 38.9, 21.7, MAP.MIDNIGHT.ZULAMAN },
+							cr = 247382,	-- Venomhexxer Iki <Vilebranch Tribe>
+						}),
+					},
 				}),
 				q(91409, {	-- Dreaming of Spiders
 					sourceQuests = { 91630 },	-- Stolen Sight
@@ -1212,6 +1790,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					coords = {
 						{ 39.1, 22.3, MAP.MIDNIGHT.ZULAMAN },
 						{ 59.6, 57.2, 2583 },	-- Wit'Kalar Crypt
+					},
+					groups = {
+						objective(1, {	-- 0/1 Fang of Shadra placed
+							provider = { "o", 555818 },	-- Fang of Shadra
+						}),
+						objective(2, {	-- 0/1 Eye of Shadra placed
+							provider = { "o", 555817 },	-- Eye of Shadra
+						}),
 					},
 				}),
 				q(91411, {	-- Maisara Caverns: Deep in Maisara
@@ -1221,7 +1807,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 						{ 38.8, 22.7, MAP.MIDNIGHT.ZULAMAN },
 						{ 46.2, 71.9, 2583 },	-- Wit'Kalar Crypt
 					},
-					qi = 246586,	-- Shell of Shadra (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Shell of Shadra
+							provider = { "i", 246586 },	-- Shell of Shadra
+							cr = 248595,	-- Vordaza
+						}),
+					},
 				}),
 				q(91412, {	-- Return of the Venom Queen
 					sourceQuests = { 91411 },	-- Maisara Caverns: Deep in Maisara
@@ -1229,6 +1820,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					coords = {
 						{ 38.7, 22.7, MAP.MIDNIGHT.ZULAMAN },
 						{ 43.0, 71.9, 2583 },	-- Wit'Kalar Crypt
+					},
+					groups = {
+						objective(2, {	-- 0/1 Egg of Shadra hatched
+							provider = { "o", 555816 },	-- Egg of Shadra
+						}),
 					},
 				}),
 				q(91410, {	-- Shared Loa
@@ -1246,7 +1842,19 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 86652 },	-- Left in the Shadows
 					provider = { "n", 241072 },	-- Gijaniji
 					coord = { 45.6, 69.4, MAP.MIDNIGHT.ZULAMAN },
-					qi = 258890,	-- Boar Carcass (QI!)
+					groups = {
+						objective(1, {	-- 0/10 Boar Carcass
+							provider = { "i", 258890 },	-- Boar Carcass
+							crs = {
+								242165,	-- Tearful Boar
+								242166,	-- Weeping Swine
+							},
+						}),
+						objective(2, {	-- 0/1 Boar Carcass placed
+							provider = { "n", 254134 },	-- Boar Carcass
+							coord = { 45.4, 69.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(93048, {	-- Got No Rhythm
 					sourceQuests = { 86652 },	-- Left in the Shadows
@@ -1258,28 +1866,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 254144 },	-- An'jali
 					coord = { 46.6, 68.0, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(613439, {	-- Dragonhawk Fern
-							coords = {
-								{ 43.4, 70.1, MAP.MIDNIGHT.ZULAMAN },
-								{ 43.5, 67.5, MAP.MIDNIGHT.ZULAMAN },
-								{ 43.6, 66.6, MAP.MIDNIGHT.ZULAMAN },
-								{ 44.3, 66.0, MAP.MIDNIGHT.ZULAMAN },
-								{ 44.5, 68.5, MAP.MIDNIGHT.ZULAMAN },
-								{ 44.6, 69.5, MAP.MIDNIGHT.ZULAMAN },
-								{ 44.6, 70.6, MAP.MIDNIGHT.ZULAMAN },
-								{ 44.9, 65.4, MAP.MIDNIGHT.ZULAMAN },
-								{ 45.0, 66.9, MAP.MIDNIGHT.ZULAMAN },
-								{ 45.4, 67.8, MAP.MIDNIGHT.ZULAMAN },
-								{ 45.6, 69.6, MAP.MIDNIGHT.ZULAMAN },
-								{ 45.9, 68.7, MAP.MIDNIGHT.ZULAMAN },
-								{ 46.2, 68.3, MAP.MIDNIGHT.ZULAMAN },
-								{ 46.4, 65.9, MAP.MIDNIGHT.ZULAMAN },
-								{ 46.5, 67.4, MAP.MIDNIGHT.ZULAMAN },
-								{ 47.6, 67.3, MAP.MIDNIGHT.ZULAMAN },
+						objective(1, {	-- 0/15 Pristine Shade Lily
+							providers = {
+								{ "i", 258891 },	-- Pristine Shade Lily
+								{ "o", 613438 },	-- Shade Lily Cluster
 							},
-							groups = { i(258892) },	-- Dragonhawk Fern Frond (QI!)
-						}),
-						o(613438, {	-- Shade Lily Cluster
 							coords = {
 								{ 42.1, 67.3, MAP.MIDNIGHT.ZULAMAN },
 								{ 42.9, 69.8, MAP.MIDNIGHT.ZULAMAN },
@@ -1289,9 +1880,23 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 								{ 45.4, 65.8, MAP.MIDNIGHT.ZULAMAN },
 								{ 46.6, 68.6, MAP.MIDNIGHT.ZULAMAN },
 								{ 46.9, 66.0, MAP.MIDNIGHT.ZULAMAN },
-								{ 46.9, 66.7, MAP.MIDNIGHT.ZULAMAN },
 							},
-							groups = { i(258891) },	-- Pristine Shade Lily (QI!)
+						}),
+						objective(2, {	-- 0/8 Dragonhawk Fern Frond
+							providers = {
+								{ "i", 258892 },	-- Dragonhawk Fern Frond
+								{ "o", 613439 },	-- Dragonhawk Fern
+							},
+							coords = {
+								{ 43.4, 70.1, MAP.MIDNIGHT.ZULAMAN },
+								{ 43.5, 67.5, MAP.MIDNIGHT.ZULAMAN },
+								{ 43.6, 66.6, MAP.MIDNIGHT.ZULAMAN },
+								{ 44.3, 66.0, MAP.MIDNIGHT.ZULAMAN },
+								{ 44.5, 68.5, MAP.MIDNIGHT.ZULAMAN },
+								{ 44.6, 69.5, MAP.MIDNIGHT.ZULAMAN },
+								{ 44.6, 70.6, MAP.MIDNIGHT.ZULAMAN },
+								{ 44.9, 65.4, MAP.MIDNIGHT.ZULAMAN },
+							},
 						}),
 					},
 				}),
@@ -1299,12 +1904,47 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 86652 },	-- Left in the Shadows
 					provider = { "n", 255406 },	-- Recruit Dar'rak
 					coord = { 43.1, 67.1, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(2, {	-- 0/1 Recruit Dar'rak sparred
+							provider = { "n", 254135 },	-- Recruit Dar'rak
+						}),
+					},
 				}),
 				q(93050, {	-- Altar History
 					sourceQuests = { 91062 },	-- Broken Bridges
 					provider = { "n", 254146 },	-- Rakan
 					coord = { 43.5, 68.84, MAP.MIDNIGHT.ZULAMAN },
-					qi = 267005,	-- Rakan's Totem (QI!)
+					qi = 267005,	-- Rakan's Totem (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Nalorakk Altar recharged
+							provider = { "n", 257776 },	-- Altar of Nalorakk
+						}),
+						objective(2, {	-- 0/1 Jan'alai Altar recharged
+							provider = { "n", 257779 },	-- Altar of Jan'alai
+						}),
+						objective(3, {	-- 0/1 Halazzi Altar recharged
+							provider = { "n", 257780 },	-- Altar of Halazzi
+						}),
+						objective(4, {	-- 0/1 Akil'zon Altar recharged
+							provider = { "n", 257781 },	-- Altar of Akil'zon
+						}),
+						objective(5, {	-- 0/1 Rakan slain
+							provider = { "n", 257797 },	-- Rakan <Student of Kinduru>
+							coord = { 43.4, 68.8, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(6, {	-- 0/1 Rul'ari slain
+							provider = { "n", 256319 },	-- Rul'ari <Student of Kinduru>
+							coord = { 43.0, 68.0, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(7, {	-- 0/1 Amala slain
+							provider = { "n", 256318 },	-- Amala <Student of Kinduru>
+							coord = { 44.0, 69.2, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(8, {	-- 0/1 Kaziil slain
+							provider = { "n", 256320 },	-- Kaziil <Student of Kinduru>
+							coord = { 43.0, 68.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.AchCriteria, 61452.15, {	-- Something Vile This Way Comes
@@ -1319,25 +1959,56 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					qg = 248838,	-- Dak'zor
 					coord = { 44.9, 36.5, MAP.MIDNIGHT.ZULAMAN },
 					qi = 248745,	-- Hex Breaker (PQI!)
+					groups = {
+						objective(1, {	-- 0/8 Witherbark Prisoner freed
+							provider = { "n", 248785 },	-- Witherbark Prisoner
+							coord = { 46.0, 39.2, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(91836, {	-- Respect de Totem
 					sourceQuests = { 91835 },	-- Send Dem Home
 					qg = 248838,	-- Dak'zor
 					coord = { 44.9, 36.6, MAP.MIDNIGHT.ZULAMAN },
-					qi = 254430,	-- Totem Remnant (QI!)
+					groups = {
+						objective(1, {	-- 0/40 Totem Remnant
+							provider = { "i", 254430 },	-- Totem Remnant
+							crs = {
+								248756,	-- Hex Guardian
+								248768,	-- Vilebranch Souleater
+								248771,	-- Vile Tormentor
+								248773,	-- Vile Boneguard
+								248774,	-- Vile Boneservant
+								248775,	-- Wild Guardian
+								248782,	-- Vile Boneservant
+								248803,	-- Vile Pathcarver
+							},
+						}),
+					},
 				}),
 				q(91838, {	-- De Vile Diminished
 					sourceQuests = { 91836 },	-- Respect de Totem
 					qg = 248787,	-- Tan'zin
 					coord = { 44.9, 36.5, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/5 Vile Orb destroyed
+							provider = { "n", 248852 },	-- Vile Orb
+						}),
+					},
 				}),
 				q(91840, {	-- One Will Not Rise
 					sourceQuests = { 91838 },	-- De Vile Diminished
 					qg = 249106,	-- Witherbark Scout (Dak'zor) (mobileNPC)
 					coord = { 47.1, 41.2, MAP.MIDNIGHT.ZULAMAN },
-					qis = {
-						254778,	-- Altered Totem (QI!)
-						250190,	-- Knife Priestess Hezzia's Head (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Knife Priestess Hezzia's Head
+							provider = { "i", 250190 },	-- Knife Priestess Hezzia's Head
+							coord = { 48.4, 43.0, MAP.MIDNIGHT.ZULAMAN },
+							cr = 248796,	-- Knife Priestess Hezzia
+						}),
+						objective(2, {	-- 0/1 Altered Totem
+							provider = { "i", 254778 },	-- Altered Totem
+						}),
 					},
 				}),
 				q(91839, {	-- Sacrifice Denied
@@ -1345,6 +2016,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					qg = 248838,	-- Dak'zor
 					coord = { 38.5, 22.3, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
+						objective(1, {	-- 0/1 Check on Bin'zin
+							provider = { "n", 253326 },	-- Bin'zin
+							coord = { 37.2, 25.0, MAP.MIDNIGHT.ZULAMAN },
+						}),
 						i(264665),	-- Defiant Loa Platebody
 						i(264664),	-- Hexbreaker Chain Hauberk
 						i(264662),	-- Robe of the Knife Priestess
@@ -1362,13 +2037,23 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 93257 },	-- Revantusk at Risk
 					provider = { "n", 254491 },	-- Kahanea
 					coord = { 40.2, 79.2, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(3, {	-- 0/1 Empty Basket investigated
+							provider = { "o", 612363 },	-- Empty Basket
+							coord = { 38.4, 79.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(93260, {	-- Caging Crawlers
 					sourceQuests = { 93258 },	-- Crab Clues
 					provider = { "n", 254491 },	-- Kahanea
 					coord = { 40.2, 79.2, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(614503, {	-- Crab Trap
+						objective(1, {	-- 0/6 Void Artifact Shard
+							providers = {
+								{ "i", 264166 },	-- Void Artifact Shard
+								{ "o", 614503 },	-- Crab Trap
+							},
 							coords = {
 								{ 32.3, 84.2, MAP.MIDNIGHT.ZULAMAN },
 								{ 33.3, 81.1, MAP.MIDNIGHT.ZULAMAN },
@@ -1378,7 +2063,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 								{ 36.3, 81.2, MAP.MIDNIGHT.ZULAMAN },
 								{ 37.5, 81.2, MAP.MIDNIGHT.ZULAMAN },
 							},
-							groups = { i(264166) },	-- Void Artifact Shard (QI!)
 						}),
 					},
 				}),
@@ -1386,8 +2070,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 93258 },	-- Crab Clues
 					provider = { "n", 254491 },	-- Kahanea
 					coord = { 40.2, 79.2, MAP.MIDNIGHT.ZULAMAN },
-					qi = {
-						259471,	-- Mouthwatering Crab Meat (QI!)
+					groups = {
+						objective(1, {	-- 0/10 Mouthwatering Crab Meat
+							provider = { "i", 259471 },	-- Mouthwatering Crab Meat
+							crs = {
+								248460,	-- Juvenile Crawler
+								254969,	-- Prowl Crawler
+							},
+						}),
 					},
 				}),
 				q(93261, {	-- A Crab of Unusual Size
@@ -1397,8 +2087,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					},
 					provider = { "n", 254491 },	-- Kahanea
 					coord = { 32.2, 83.8, MAP.MIDNIGHT.ZULAMAN },
-					qi = 260410,	-- Chipped Twilight's Blade Artifact (QI!)
 					groups = {
+						objective(1, {	-- 0/1 Mania-Crab slain
+							provider = { "n", 254805 },	-- Mania-Crab <A Crab of Unusual Size>
+							coord = { 33.4, 85.8, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(2, {	-- 0/1 Chipped Twilight's Blade Artifact
+							provider = { "i", 260410 },	-- Chipped Twilight's Blade Artifact
+							coord = { 33.4, 85.8, MAP.MIDNIGHT.ZULAMAN },
+							cr = 254805,	-- Mania-Crab <A Crab of Unusual Size>
+						}),
 						i(263280),	-- Tidewrought Coif
 						i(263281),	-- Tidewrought Greathelm
 						i(263279),	-- Tidewrought Mask
@@ -1425,7 +2123,23 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 93440 },	-- Personal History
 					provider = { "n", 254783 },	-- Torundo the Grizzled
 					coord = { 46.1, 47.5, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
-					qi = 259204,	-- Raider Ash Remains (QI!)
+					groups = {
+						objective(1, {	-- 0/20 Raider Ash Remains
+							provider = { "i", 259204 },	-- Raider Ash Remains
+							crs = {
+								254534,	-- Raiding Warrior
+								254731,	-- Raiding Rogue
+								254734,	-- Raiding Caster
+								254851,	-- Harrison Jones
+								255251,	-- Budd Nedreck
+								255254,	-- Prigmon
+								255255,	-- Zungam
+								255881,	-- Raiding Warrior
+								255882,	-- Raiding Rogue
+								255883,	-- Raiding Caster
+							},
+						}),
+					},
 				}),
 				q(93433, {	-- Shrine, Sealed, Delivered
 					sourceQuests = { 93440 },	-- Personal History
@@ -1439,6 +2153,24 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					},
 					provider = { "n", 254783 },	-- Torundo the Grizzled
 					coord = { 45.4, 44.7, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+					groups = {
+						objective(1, {	-- 0/1 Prigmon slain
+							provider = { "n", 255254 },	-- Prigmon
+							coord = { 34.6, 80.4, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
+						objective(2, {	-- 0/1 Zungam slain
+							provider = { "n", 255255 },	-- Zungam
+							coord = { 43.8, 31.6, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
+						objective(3, {	-- 0/1 Budd Nedreck slain
+							provider = { "n", 255251 },	-- Budd Nedreck
+							coord = { 10.4, 27.8, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
+						objective(4, {	-- 0/1 Harrison Jones slain
+							provider = { "n", 254851 },	-- Harrison Jones
+							coord = { 8.6, 40.6, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
+					},
 				}),
 				q(93436, {	-- Hex the Innocent, Disrupt the Guilty
 					sourceQuests = {
@@ -1457,6 +2189,20 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					provider = { "n", 254783 },	-- Torundo the Grizzled
 					coord = { 45.9, 47.4, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
 					groups = {
+						objective(2, {	-- 0/25 Slay Echoes
+							providers = {
+								{ "n", 254534 },	-- Raiding Warrior
+								{ "n", 254734 },	-- Raiding Caster
+								{ "n", 255881 },	-- Raiding Warrior
+								{ "n", 255883 },	-- Raiding Caster
+								{ "n", 254731 },	-- Raiding Rogue
+								{ "n", 255882 },	-- Raiding Rogue
+							},
+						}),
+						objective(4, {	-- 0/1 Raid Leader slain
+							provider = { "n", 254902 },	-- Raid Leader
+							coord = { 63.8, 47.2, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
+						}),
 						iensemble(264184, {	-- Arsenal: Heirlooms of Atal'Aman (COSMETIC!)
 							i(265072),	-- Amani Fangstitch Quiver (COSMETIC!)
 						}),
@@ -1521,6 +2267,18 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 						sourceQuest = 92900,	-- A Favor for Kinduru
 						qg = 253675,	-- Orweyna
 						coord = { 38.7, 46.8, MAP.MIDNIGHT.HARANDAR },
+						groups = {
+							objective(2, {	-- 0/100% Assist the Amani
+								providers = {
+									{ "n", 253770 },	-- Destroyer of the Amani
+									{ "n", 253769 },	-- Enemy of the Amani
+								},
+								coords = {
+									{ 35.2, 44.2, MAP.MIDNIGHT.HARANDAR },
+									{ 35.4, 43.6, MAP.MIDNIGHT.HARANDAR },
+								},
+							}),
+						},
 					}),
 					q(92904, {	-- Return to Zul'Aman
 						sourceQuest = 92901,	-- Revisionist History
@@ -1542,7 +2300,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 						qg = 253834,	-- Zul'jan
 						coord = { 39.0, 38.8, MAP.MIDNIGHT.ZULAMAN },
 						groups = {
-							o(616804, {	-- Ancient Amani Tablet
+							objective(1, {	-- 0/6 Amani Tablet Rubbing
+								providers = {
+									{ "i", 262654 },	-- Amani Tablet Rubbing
+									{ "o", 616804 },	-- Ancient Amani Tablet
+								},
 								coords = {
 									{ 36.7, 37.0, MAP.MIDNIGHT.ZULAMAN },
 									{ 36.9, 37.9, MAP.MIDNIGHT.ZULAMAN },
@@ -1552,11 +2314,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 									{ 37.8, 38.0, MAP.MIDNIGHT.ZULAMAN },
 									{ 38.0, 35.9, MAP.MIDNIGHT.ZULAMAN },
 									{ 38.0, 36.9, MAP.MIDNIGHT.ZULAMAN },
-									{ 38.2, 38.0, MAP.MIDNIGHT.ZULAMAN },
-									{ 38.5, 38.3, MAP.MIDNIGHT.ZULAMAN },
-									{ 38.6, 36.7, MAP.MIDNIGHT.ZULAMAN },
 								},
-								groups = { i(262654) },	-- Amani Tablet Rubbing (QI!)
 							}),
 						},
 					}),
@@ -1564,7 +2322,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 						sourceQuest = 92955,	-- The Tablets of Numazon
 						qg = 253833,	-- Befuddled Amani Mask
 						coord = { 39.0, 38.9, MAP.MIDNIGHT.ZULAMAN },
-						groups = { i(262659) },	-- Vilebranch Hex Fetish
+						groups = {
+							objective(1, {	-- 0/6 Vilebranch Hex Fetish
+								provider = { "i", 262659 },	-- Vilebranch Hex Fetish
+								crs = {
+									236184,	-- Vilebranch Siphoner
+									236185,	-- Vilebranch Hexwarder
+								},
+							}),
+							i(262659),	-- Vilebranch Hex Fetish
+						},
 					}),
 					q(92952, {	-- Mission to Maisara
 						sourceQuests = {
@@ -1599,8 +2366,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 						qg = 253806,	-- Zul'jan
 						coord = { 44.5, 36.6, MAP.MIDNIGHT.ZULAMAN },
 						groups = {
-							o(617077, {	-- Vilebranch Scroll
-								i(262752),	-- Vilebranch Scroll (QI!)
+							objective(1, {	-- 0/8 Vilebranch Scroll
+								providers = {
+									{ "i", 262752 },	-- Vilebranch Scroll
+									{ "o", 617077 },	-- Vilebranch Scroll
+								},
 							}),
 						},
 					}),
@@ -1611,7 +2381,15 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 						},
 						qg = 253806,	-- Zul'jan
 						coord = { 44.5, 36.6, MAP.MIDNIGHT.ZULAMAN },
-						qi = 262791,	-- Malacrass's Notes (QI!)
+						groups = {
+							objective(3, {	-- 0/1 Malacrass's Notes
+								provider = { "i", 262791 },	-- Malacrass's Notes
+								cr = 248595,	-- Vordaza
+							}),
+							objective(4, {	-- 0/1 Rak'tul slain
+								provider = { "n", 248605 },	-- Rak'tul <Vessel of Souls>
+							}),
+						},
 					}),
 					------ Stay awhile and listen ------
 					--hqt(XXXXX, {	-- Stay awhile and listen: Loa Speaker Kinduru
@@ -1686,7 +2464,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 				q(94868, {	-- It Takes Two
 					qg = 245512,	-- Loa Speaker Brek
 					coord = { 55.1, 18.3, MAP.MIDNIGHT.ZULAMAN },
-					qi = 273844,	-- Shaja's Cleansing Vial (PQI!)
+					groups = {
+						objective(5, {	-- 0/1 Shaja's Cleansing Vial
+							provider = { "i", 273844 },	-- Shaja's Cleansing Vial
+						}),
+					},
 				}),
 				q(94869, {	-- Hungry Hungry Hatchlings
 					qg = 245512,	-- Loa Speaker Brek
@@ -1701,8 +2483,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					qg = 245512,	-- Loa Speaker Brek
 					coord = { 55.1, 18.3, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
-						o(639875, {	-- Feather of Jan'alai
-							i(269666),	-- Feather of Jan'alai (QI!)
+						objective(1, {	-- 0/3 Feather of Jan'alai
+							providers = {
+								{ "i", 269666 },	-- Feather of Jan'alai
+								{ "o", 639875 },	-- Feather of Jan'alai
+							},
 						}),
 					},
 				}),
@@ -1710,12 +2495,44 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuest = 94870,	-- Eggstra Protection Never Hurts
 					qg = 245512,	-- Loa Speaker Brek
 					coord = { 55.1, 18.3, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/1 Accept Shaja's Protection Blessing
+							provider = { "n", 264710 },	-- Shaja
+							coord = { 55.0, 18.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(2, {	-- 0/1 Listen to Loa Speaker Brek's instructions
+							provider = { "n", 264718 },	-- Loa Speaker Brek <Devout of Jan'alai>
+							coord = { 55.0, 18.2, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(4, {	-- 0/1 Wait for Shaja to get in position
+							provider = { "n", 267982 },	-- Shaja
+							coord = { 55.0, 18.2, MAP.MIDNIGHT.ZULAMAN },
+						}),
+					},
 				}),
 				q(94883, {	-- Like Dragonhawks to a Flame
 					sourceQuest = 94882,	-- Perfect Timing
 					qg = 264710,	-- Shaja
 					coord = { 55.1, 18.4, MAP.MIDNIGHT.ZULAMAN },
-					groups = { i(271185) },	-- Emberlyn (PET!)
+					groups = {
+						objective(1, {	-- 0/1 Check on a hatchling
+							provider = { "n", 264507 },	-- Happy Hatchling
+							coord = { 55.2, 20.2, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(2, {	-- 0/1 Check on a second hatchling
+							provider = { "n", 265000 },	-- Enthralled Hatchling
+							coord = { 54.8, 21.4, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(4, {	-- 0/1 Speak to Shaja
+							provider = { "n", 265019 },	-- Shaja
+							coord = { 54.4, 22.0, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(5, {	-- 0/1 Cinderscale Patriarch slain
+							provider = { "n", 258656 },	-- Cinderscale Patriarch
+							coord = { 55.1, 22.3, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						i(271185),	-- Emberlyn (PET!)
+					},
 				}),
 			},
 		}),
@@ -1729,9 +2546,19 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 		--
 		q(94839, {	-- Blessings of Peril
 			qs = 263938,	-- Idol of Peril (QS!)
+			groups = {
+				objective(1, {	-- 0/1 Idol of Peril
+					provider = { "i", 263938 },	-- Idol of Peril
+				}),
+			},
 		}),
 		q(94910, {	-- Blessings of Growth
 			qs = 266440,	-- Idol of Growth (QS!)
+			groups = {
+				objective(1, {	-- 0/1 Idol of Growth
+					provider = { "i", 266440 },	-- Idol of Growth
+				}),
+			},
 		}),
 	}),
 });
