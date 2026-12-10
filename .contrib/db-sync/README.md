@@ -50,17 +50,36 @@ The developer bundle uses the standard Retail configuration. Player releases
 use the separate Release workflow and its simplified Retail configuration.
 
 Each upstream push to `master` or `CI-test` builds its tip. The same two files
-are available for seven days in `db-bundle-sha1-<full commit ID>` on Actions.
+are available for seven days in `db-bundle-<object-format>-<full-commit-ID>` on Actions.
 Trusted builds also publish the ZIP and manifest digests in the run's artifact
 metadata so the public publisher can verify both files independently.
 
 The [DB repository](https://github.com/ATTWoWAddon/AllTheThings-DB/releases)
-uses **one GitHub Release per source commit**. Its title is the full commit ID
-from `AllTheThings`, the tag is `db-<full commit ID>`, and its notes link to
-the source commit and build run. Each release contains two files.
+groups new builds in **one Release per UTC ISO week**, tagged `db-YYYY-Www`.
+The source commit's **committer timestamp** determines its week. A rebuild next
+month still belongs to its original week. Each new build adds two files as
+soon as it is ready. Builds from the same week share the Release.
 
-- `db-sha1-<full commit ID>.zip` contains the files inside `db/`.
-- `db-sha1-<full commit ID>.sha256` lists the SHA-256 digest of every file.
+- `db-<object-format>-<full-commit-ID>.zip` contains that commit's `db/`.
+- `db-<object-format>-<full-commit-ID>.sha256` contains a SHA-256 checksum for
+  each file. The sync tool checks both the file list and the file contents.
+
+For example, a SHA-256 source repository uses `db-sha256-<64-hex-ID>.zip`.
+A SHA-1 repository uses `db-sha1-<40-hex-ID>.zip`. The DB repository can use a
+different Git object format from the source repository. The sync client also
+reads the earlier `db-<commit-ID>` Releases and historical `db-artifacts`
+assets. Re-run `--install-hook` from the updated client once per clone so an
+already installed hook can find weekly Releases.
+
+### After a source repository changes object format
+
+New builds use the source checkout's native Git format and full commit ID.
+In a SHA-256 checkout, the client can also find a previously published SHA-1
+build if the local Git repository supplies a compatibility ID for the same
+commit. Git's object map establishes this relationship. A rewritten history
+without such a mapping needs a verified build for the new ID. The checksum of
+each downloaded file remains SHA-256 under either Git object format.
+[Git object format transition](https://git-scm.com/docs/hash-function-transition)
 
 Pull requests produce a test bundle. A delayed or missing public asset leaves
 the current DB available. Retry later, use the Actions bundle, or choose

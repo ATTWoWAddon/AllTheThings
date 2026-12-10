@@ -14,8 +14,10 @@ from your existing `post-checkout`. See the [DB sync guide](../.contrib/db-sync/
 ## Reproduce in a shallow clone
 
 Run the blocks in order in the same POSIX shell with Git, Python 3.8 or newer,
-and access to the public GitHub Releases. Use a fresh directory to keep the
-experiment's hook configuration separate from your working clone.
+an SSH key configured for GitHub and access to the public Releases. Use a
+fresh directory to keep the experiment separate from your working clone. The
+three pinned commits below exercise the archived per-commit Releases and the
+historical `db-artifacts` Release. Their original download URLs stay valid.
 
 ```sh
 historical=d2e28c57fbd06cfab422cf0e535f30c814a3be29
@@ -23,7 +25,7 @@ modern=63ec344005ec070207a93b8d0f14847479bfaa7b
 fixed=918b13c3a8e9b3bb901f8cb43dbf84706dce79e1
 
 git clone --depth=1 --filter=blob:none --no-checkout --no-tags \
-  https://github.com/ATTWoWAddon/AllTheThings.git att-db-lab
+  git@github.com:ATTWoWAddon/AllTheThings.git att-db-lab
 cd att-db-lab
 git fetch --depth=1 --filter=blob:none --no-tags origin "$historical" "$modern" "$fixed"
 git sparse-checkout set --no-cone '/db/' '/.githooks/' '/.contrib/db-sync/' '/.gitattributes'
@@ -118,3 +120,26 @@ Each of the three checkouts selected its own Release. All 323 files matched
 each time, there were zero extra files, and the final Git status was empty.
 The upstream tests also exercised hook installation and separate linked-worktree
 records on Windows, macOS and Linux. [Upstream CI](https://github.com/ATTWoWAddon/AllTheThings/actions/runs/46736252376)
+
+## Verify a weekly download
+
+Install the updated hook from a checkout that supports weekly Releases. Switch
+to a commit with a published build and inspect this worktree's sync record.
+
+```sh
+python3 - "$(git rev-parse --git-path att-db-sync.json)" <<'PYTHON'
+import json, subprocess, sys
+from pathlib import Path
+
+record = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+head = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+assert record["commit"] == head and record["channel"] == "release"
+print("Source commit:", record["git_object_format"], head)
+print("Downloaded from:", record["repository"], record["release_tag"])
+PYTHON
+```
+
+For two newly published commits from the same UTC ISO week, the Release tag
+will be identical. The archived ZIP and manifest names include the Git format
+and the full ID of the selected commit. For an older per-commit Release, the
+sync record still shows its original tag.
