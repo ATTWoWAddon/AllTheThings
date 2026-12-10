@@ -39604,7 +39604,9 @@ i(19120,{b=1,f=53,u=2})}}),
 q(7845,{awp=10500,coords={
 [26]={{78.2,81.2}}},qgs={14736},r=1,rwp=40003,u=2}),
 q(7840,{awp=10500,coords={
-[26]={{78.2,81.2}}},crs={14748},qgs={14731},qis={19034},r=1,rwp=40003,u=2}),
+[26]={{78.2,81.2}}},crs={14748},qgs={14731},qis={19034},r=1,rwp=40003,u=2,g={
+o(179910,{coords={
+[26]={{84.6,41.2}}}})}}),
 q(26212,{awp=40003,coords={
 [26]={{78.1,81.3}}},crs={14748},lvl=10,qgs={14731},qis={19034},r=1,g={
 i(19035,{b=1,description="Contains a random world drop and some consumables."}),
@@ -39820,7 +39822,7 @@ q(2881,{coords={
 q(2934,{coords={
 [25]={{61.4,19.2}}},crs={2686},qgs={2216},qis={9322},r=1,rwp=40003,sourceQuests={2933},u=2}),
 q(2933,{coords={
-[26]={{23.6,58.7}}},maps={25},providers={{"o",142702}},qis={9321},r=1,rwp=40003,u=2}),
+[26]={{22.9,57.8},{23.6,58.7},{31.6,57.8}}},maps={25},providers={{"o",142702},{"o",142703},{"o",142704},{"o",142705},{"o",142706},{"o",142707},{"o",142708},{"o",142709},{"o",142710},{"o",142711},{"o",142712},{"o",142713},{"o",142714}},qis={9321},r=1,rwp=40003,u=2}),
 q(2938,{coords={
 [25]={{61.4,19.2}}},maps={90},qgs={2216},qis={9436},r=1,rwp=40003,sourceQuests={2937},u=2,g={
 s(3375,9649,{b=1,f=4,loc=42,u=2}),
@@ -39833,7 +39835,9 @@ q(26368,{awp=40003,coords={
 [26]={{67.6,66.6}}},crs={42879},lvl=10,qgs={42622},qis={58239},r=1,sourceQuests={26309},g={
 crit(38388,{achID=4897,id=2,r=1})}}),
 q(7839,{awp=10500,coords={
-[26]={{77.6,80.2}}},qgs={14737},qis={19033},r=1,rwp=40003,u=2}),
+[26]={{77.6,80.2}}},qgs={14737},qis={19033},r=1,rwp=40003,u=2,g={
+o(179908,{coords={
+[26]={{53.3,38.8},{57.5,42.6},{66.4,44.8},{71,48.6},{72.6,53}}}})}}),
 q(26497,{awp=40003,coords={
 [26]={{63.8,59.8}}},crs={2640,2641},lvl=10,qgs={43157},r=2,sourceQuests={26496}}),
 q(7861,{awp=10500,coords={
@@ -107586,6 +107590,7 @@ de(9044,{cost={{"c",1560,450}},itemID=252395,sourceQuests={51401},spellID=125461
 de(9139,{cost={{"c",1560,800}},itemID=252652,minReputation={2162,21000},spellID=1254844}),
 de(9142,{cost={{"c",1560,175}},itemID=252655,sourceQuests={50611},spellID=1254848}),
 de(1900,{cost={{"c",1560,350}},itemID=245984,sourceQuests={50783},spellID=1240268}),
+de(27825,{awp=120107,cost={{"c",1560,200}},itemID=284654,spellID=1316674}),
 de(9047,{cost={{"c",1560,200}},itemID=252398,minReputation={2162,9000},spellID=1254614})}}),
 n(130786,{coords={
 [942]={{58.3,70.3}}},r=2,g={
@@ -143864,8 +143869,7 @@ q(66131,{coords={
 i(200069,{b=1,f=55,lvl=60}),
 crit(55861,{achID=16497,id=1})}}),
 q(67221,{coords={
-[2022]={{24.5,60.9}}},isWeekly=1,lvl=10,qgs={191194},sourceQuests={66359},g={
-i(194971),
+[2022]={{24.5,60.9}}},isWeekly=1,lvl=10,qgs={191194},qis={194971},sourceQuests={66359},g={
 r(367713,{itemID=194963,requireSkill=164,skillID=2822})}}),
 q(66419,{coords={
 [2022]={{25,56.2}}},isWeekly=1,isWorldQuest=1}),
@@ -143873,33 +143877,19 @@ q(66883,{isWeekly=1,lvl=10,qss={193611},sourceQuests={66805}}),
 q(70847,{isWeekly=1,lvl=10,qss={199915},sourceQuests={66419}}),
 q(66321,{isDaily=1,isWeekly=1,lvl=10,qgs={191193},sourceQuests={66419}}),
 q(66856,{coords={
-[2022]={{26.5,62.5}}},isDaily=1,lvl=10,qgs={191014},sourceQuests={66419},g={
-i(193625),
-i(193627),
-i(193626)}}),
+[2022]={{26.5,62.5}}},isDaily=1,lvl=10,qgs={191014},qis={193625,193626,193627},sourceQuests={66419}}),
 q(69926,{coords={
-[2022]={{26.4,62.3}}},isDaily=1,isWeekly=1,lvl=10,qgs={191014},sourceQuests={66419},g={
-i(197946),
-i(197959),
-i(197950)}}),
+[2022]={{26.4,62.3}}},isDaily=1,isWeekly=1,lvl=10,qgs={191014},qis={197946,197950,197959},sourceQuests={66419}}),
 q(65842,{coords={
-[2022]={{26.6,62.5}}},isDaily=1,lvl=10,qgs={190899},sourceQuests={66419},g={
-i(191057)}}),
+[2022]={{26.6,62.5}}},isDaily=1,lvl=10,qgs={190899},qis={191057},sourceQuests={66419}}),
 q(67051,{coords={
-[2022]={{27.6,56.3}}},isDaily=1,isWeekly=1,lvl=10,qgs={191193},sourceQuests={66419},g={
-i(194546),
-i(194559),
-i(194561)}}),
+[2022]={{27.6,56.3}}},isDaily=1,isWeekly=1,lvl=10,qgs={191193},qis={194546,194559,194561},sourceQuests={66419}}),
 q(67099,{coords={
-[2022]={{27.6,56.3}}},isDaily=1,isWeekly=1,lvl=10,qgs={191193},sourceQuests={66419},g={
-i(194716),
-i(194707),
-i(194713)}}),
+[2022]={{27.6,56.3}}},isDaily=1,isWeekly=1,lvl=10,qgs={191193},qis={194707,194713,194716},sourceQuests={66419}}),
 q(66103,{coords={
 [2022]={{26.6,62.4}}},isDaily=1,isWeekly=1,lvl=10,qgs={190899},sourceQuests={66419}}),
 q(66308,{coords={
-[2022]={{24.8,60.3}}},isDaily=1,isWeekly=1,lvl=10,qgs={188179},sourceQuests={66419},g={
-i(191659)}}),
+[2022]={{24.8,60.3}}},isDaily=1,isWeekly=1,lvl=10,qgs={188179},qis={191659},sourceQuests={66419}}),
 q(69983,{isWeekly=1,lvl=10,qss={198071},sourceQuests={66419}}),
 q(70848,{isDaily=1,lvl=10,qss={199831},sourceQuests={66419}}),
 q(69984,{isWeekly=1,lvl=10,qss={198072},sourceQuests={66419}}),
@@ -143908,13 +143898,9 @@ q(67004,{coords={
 q(72447,{coords={
 [2022]={{27.6,56.3}}},isWeekly=1,lvl=10,qgs={191193},sourceQuests={66419}}),
 q(66449,{coords={
-[2022]={{27.6,56.3}}},isDaily=1,isWeekly=1,lvl=10,qgs={191193},sourceQuests={66419},g={
-i(194519,{spellID=377178})}}),
+[2022]={{27.6,56.3}}},isDaily=1,isWeekly=1,lvl=10,qgs={191193},qis={194519},sourceQuests={66419}}),
 q(66445,{coords={
-[2022]={{27.6,56.3}}},isDaily=1,isWeekly=1,lvl=10,qgs={191193},sourceQuests={66419},g={
-i(194544),
-i(191902),
-i(191908)}}),
+[2022]={{27.6,56.3}}},isDaily=1,isWeekly=1,lvl=10,qgs={191193},qis={191902,191908,194544},sourceQuests={66419}}),
 q(66882,{isDaily=1,lvl=10,qss={193600},sourceQuests={66419}}),
 q(66633,{coords={
 [2022]={{26.6,62.4}}},isDaily=1,isWeekly=1,lvl=10,qgs={190899},sourceQuests={66419},g={
@@ -143933,18 +143919,11 @@ q(72448,{coords={
 q(69918,{coords={
 [2022]={{26.6,62.4}}},isDaily=1,isWeekly=1,lvl=10,qgs={190899},sourceQuests={66419}}),
 q(66326,{coords={
-[2022]={{24.8,60.3}}},isDaily=1,isWeekly=1,lvl=10,qgs={188179},sourceQuests={66419},g={
-i(191684),
-i(191686),
-i(191683),
-i(194336)}}),
+[2022]={{24.8,60.3}}},isDaily=1,isWeekly=1,lvl=10,qgs={188179},qis={191683,191684,191686,194336},sourceQuests={66419}}),
 q(72456,{coords={
-[2022]={{25,56.1}}},lvl=10,qgs={188344},sourceQuests={66419},g={
-i(201925)}}),
+[2022]={{25,56.1}}},lvl=10,qgs={188344},qis={201925},sourceQuests={66419}}),
 q(67142,{coords={
-[2022]={{27.6,56.7}}},isDaily=1,isWeekly=1,lvl=10,qgs={196518},sourceQuests={66419},g={
-i(194743,{spellID=377953}),
-i(194744)}}),
+[2022]={{27.6,56.7}}},isDaily=1,isWeekly=1,lvl=10,qgs={196518},qis={194743,194744},sourceQuests={66419}}),
 h(-14,{
 q(66901,{coords={
 [2022]={{32.8,52.5}}},qgs={187306},repeatable=1,g={
@@ -144014,7 +143993,7 @@ o(377534,{coords={
 [2022]={{24.8,60.5}}},isWeekly=1,questID=73223})}),
 h(-58,{
 n(199020,{coords={
-[2022]={{26.6,62.4}}}}),
+[2022]={{26.6,62.4}}},sym={{"sub","common_vendor",188625}}}),
 n(193310,{coords={
 [2022]={{34.8,46.6}}},g={
 i(197738,{b=1,f=55,spellID=11009}),
@@ -144026,7 +144005,7 @@ title(469,{collectible=false})}})}}),
 n(188625,{coords={
 [2022]={{25.2,55.8}}},g={
 toy(200707,{b=1,cost={{"i",193050,20},{"c",2003,100}},lvl=10,minReputation={2517,2}}),
-en(200952,{b=1,cost={{"i",190316,4},{"i",190321,4},{"c",2003,750}},description="To see this select All in filter",lvl=60,minReputation={2517,2},questID=72112,spellID=392707,sym={{"select","sourceID",181194}},tmogSetID=2670,g={
+en(200952,{b=1,cost={{"i",190316,4},{"i",190321,4},{"c",2003,750}},lvl=60,minReputation={2517,2},questID=72112,spellID=392707,sym={{"select","sourceID",181194}},tmogSetID=2670,g={
 s(169793,191802,{b=1,f=6,loc=45,lvl={58}}),
 s(169794,191803,{b=1,f=6,loc=43,lvl={58}}),
 s(169795,191804,{b=1,f=6,loc=47,lvl={58}}),
@@ -144046,6 +144025,7 @@ s(169808,191817,{b=1,f=6,loc=41,lvl={58}}),
 cl(3,{
 s(183081,200968,{b=1,c={3,7,13},f=3})})}}),
 p(3414,{b=1,cost={{"i",201399,3},{"i",201402,1},{"c",2003,100}},itemID=200930,minReputation={2517,3},npcID=198316,spellID=393330}),
+de(28585,{awp=120107,cost={{"c",2003,100}},itemID=284614,minReputation={2517,3},spellID=1316633}),
 s(183092,200996,{cost={{"i",190396,10},{"i",201404,5},{"c",2003,600}},f=34,minReputation={2517,4}}),
 s(183093,200997,{cost={{"i",188658,5},{"i",201404,5},{"c",2003,600}},f=25,minReputation={2517,4}}),
 s(183086,200987,{cost={{"i",190396,10},{"i",201404,5},{"c",2003,600}},f=28,minReputation={2517,4}}),
@@ -144078,7 +144058,7 @@ n(189604,{coords={
 i(198043,{f=55,spellID=11009})}}),
 n(188623,{coords={
 [2022]={{24.7,56.8}}},g={
-en(200952,{b=1,cost={{"i",190316,4},{"i",190321,4},{"c",2003,750}},description="To see this select All in filter",lvl=60,minReputation={2518,2},questID=72112,spellID=392707,sym={{"select","sourceID",181194}},tmogSetID=2670,g={
+en(200952,{b=1,cost={{"i",190316,4},{"i",190321,4},{"c",2003,750}},lvl=60,minReputation={2518,2},questID=72112,spellID=392707,sym={{"select","sourceID",181194}},tmogSetID=2670,g={
 s(169793,191802,{b=1,f=6,loc=45,lvl={58}}),
 s(169794,191803,{b=1,f=6,loc=43,lvl={58}}),
 s(169795,191804,{b=1,f=6,loc=47,lvl={58}}),
@@ -144107,6 +144087,7 @@ s(183074,200955,{f=2,loc=41,lvl={58}}),
 s(183073,200954,{f=2,loc=42,lvl={58}}),
 s(183075,200956,{f=2,loc=45,lvl={58}}),
 s(183080,200962,{f=2,loc=42,lvl={58}})}}),
+de(28585,{awp=120107,cost={{"c",2003,100}},itemID=284614,minReputation={2518,3},spellID=1316633}),
 s(183090,200993,{cost={{"i",193214,10},{"i",198397,1},{"c",2003,600}},f=8,minReputation={2518,4}}),
 s(183092,200996,{cost={{"i",190396,10},{"i",201404,5},{"c",2003,600}},f=34,minReputation={2518,4}}),
 s(183088,200990,{cost={{"i",190396,10},{"i",201406,1},{"c",2003,600}},f=25,minReputation={2518,4}}),
@@ -144133,7 +144114,7 @@ mm(197611,{b=1,cost={{"i",190316,1},{"c",2003,400}},minReputation={2518,6},quest
 crit(56294,{achID=16701,awp=100005,id=1,providers={{"i",197611}}})}}),
 i(201839,{b=1,minReputation={2518,6}})}}),
 n(199036,{coords={
-[2022]={{27.6,56.2}}}})}),
+[2022]={{27.6,56.2}}},sym={{"sub","common_vendor",188623}}})}),
 h(-63,{
 i(193611,{b=1,description="Drops from mobs around the Obsidian Citadel."}),
 i(199915,{b=1,description="Drops from mobs around the Obsidian Citadel."}),
@@ -145039,7 +145020,7 @@ q(91691,{awp=110207,coords={
 q(91695,{awp=110207,coords={
 [2112]={{60.8,39.2}}},lc={1,"questID",75918},lvl=10,qgs={187669},sourceQuests={91691}})}}),
 q(76101,{coords={
-[2133]={{56.9,55.6}}},lvl=70,qgs={204522},sourceQuests={72973,75658},sqreq=1}),
+[2133]={{54.6,54.8},{55.8,57.4},{58,54.2}}},lvl=70,qgs={200052,204522},sourceQuests={72973,75658},sqreq=1}),
 q(72658,{coords={
 [2133]={{56.2,56.2}}},lvl=70,qgs={203404},rwp=100200,sourceQuests={76101},u=2,g={
 i(202171,{b=1,u=2})}}),
@@ -159426,9 +159407,9 @@ h(-45,{
 q(96114,{awp=120001,coords={
 [2346]={{43.8,50.8}}},minReputation={2653,3},qgs={231409}}),
 q(86934,{coords={
-[2346]={{42.8,50.4}}},lvl=80,minReputation={2653,3},qgs={237649}}),
+[2346]={{42.8,50.4}}},lvl=80,minReputation={2653,3},qgs={231409,237649}}),
 q(86935,{coords={
-[2346]={{26.6,37.2}}},lvl=80,minReputation={2653,3},qgs={237659},sourceQuests={86934}}),
+[2346]={{26.6,37.2}}},lvl=80,minReputation={2653,3},qgs={231409,237659},sourceQuests={86934}}),
 q(85815,{coords={
 [2346]={{43.8,50.8}}},lvl=70,minReputation={2653,4},qgs={231409}}),
 q(85816,{coords={
@@ -159491,6 +159472,7 @@ crit(102751,{achID=41351,id=1,minReputation={2673,21000}}),
 crit(102751,{achID=41352,id=1,minReputation={2673,42000}})}),
 n(231406,{coords={
 [2346]={{39.2,22.2}}},g={
+de(27616,{awp=120107,cost={{"c",2815,300}},itemID=284636,minReputation={2673,0},spellID=1316656}),
 i(236764,{b=1,cost={{"i",235053,1}},factionID=2673,minReputation={2673,3000},repeatable=1,sourceAchievements={41627},spellID=1220838}),
 mm(236672,{b=1,cost={{"c",2815,975}},minReputation={2673,9000},questID=85785}),
 toy(235670,{b=1,cost={{"c",2815,5000}},minReputation={2673,9000}}),
@@ -159523,6 +159505,8 @@ crit(102752,{achID=41351,id=2,minReputation={2675,21000}}),
 crit(102752,{achID=41352,id=2,minReputation={2675,42000}})}),
 n(231405,{coords={
 [2346]={{63.4,16.7}}},g={
+de(28115,{awp=120107,cost={{"c",2815,100}},itemID=284630,minReputation={2675,0},spellID=1316650}),
+de(28114,{awp=120107,cost={{"c",2815,100}},itemID=284632,minReputation={2675,0},spellID=1316652}),
 i(236763,{b=1,cost={{"i",235053,1}},factionID=2675,minReputation={2675,3000},repeatable=1,sourceAchievements={41627},spellID=1220837}),
 mm(236671,{b=1,cost={{"c",2815,975}},minReputation={2675,9000},questID=85786}),
 toy(235671,{b=1,cost={{"c",2815,5000}},minReputation={2675,9000}}),
@@ -159555,6 +159539,8 @@ crit(102753,{achID=41351,id=3,minReputation={2677,21000}}),
 crit(102753,{achID=41352,id=3,minReputation={2677,42000}})}),
 n(231408,{coords={
 [2346]={{27.5,72.8}}},g={
+de(28113,{awp=120107,cost={{"c",2815,150}},itemID=284628,minReputation={2677,0},spellID=1316648}),
+i(284626,{awp=120107,cost={{"c",2815,150}},minReputation={2677,0},spellID=1316645}),
 i(236689,{b=1,cost={{"i",235053,1}},factionID=2677,minReputation={2677,3000},repeatable=1,sourceAchievements={41627},spellID=1220833}),
 de(1265,{awp=110207,cost={{"c",2815,400}},itemID=245321,minReputation={2677,3000},spellID=1238420}),
 mm(236670,{b=1,cost={{"c",2815,975}},minReputation={2677,9000},questID=85787}),
@@ -159587,6 +159573,7 @@ crit(102754,{achID=41351,id=4,minReputation={2671,21000}}),
 crit(102754,{achID=41352,id=4,minReputation={2671,42000}})}),
 n(231407,{coords={
 [2346]={{53.3,72.7}}},g={
+de(28586,{awp=120107,cost={{"c",2815,150}},itemID=284634,minReputation={2671,0},spellID=1316654}),
 i(236765,{b=1,cost={{"i",235053,1}},factionID=2671,minReputation={2671,3000},repeatable=1,sourceAchievements={41627},spellID=1220839}),
 mm(236669,{b=1,cost={{"c",2815,975}},minReputation={2671,9000},questID=85788}),
 toy(235672,{b=1,cost={{"c",2815,5000}},minReputation={2671,9000}}),
@@ -168304,8 +168291,6 @@ ach(63209,{
 de(21862,{itemID=272013}),
 crit(114828,{achID=63209,id=2,providers={{"n",262568}}}),
 crit(114834,{achID=63209,id=8,providers={{"n",262574}}}),
-crit(114836,{achID=63209,id=10,providers={{"n",262576}}}),
-crit(114837,{achID=63209,id=11,providers={{"n",262577}}}),
 crit(114845,{achID=63209,id=13,providers={{"n",262640}}}),
 crit(114846,{achID=63209,id=14,providers={{"n",262642}}}),
 crit(114847,{achID=63209,id=14,providers={{"n",262580}}}),
@@ -168413,10 +168398,12 @@ q(98290,{coords={
 q(95724,{coords={
 [2587]={{41.5,18.7}}},qgs={271384},sourceQuests={98290},g={
 s(317211,286056,{f=29}),
+s(317221,286066,{f=21}),
 s(317217,286062,{f=20}),
 s(317279,286181,{f=28}),
 s(317212,286057,{f=31}),
 s(317216,286061,{f=25}),
+s(317219,286064,{f=20}),
 s(317214,286059,{f=26}),
 s(317223,286068,{f=35})}}),
 q(95725,{coords={
@@ -168585,6 +168572,11 @@ n(262567,{coords={
 s(318021,288648,{f=21}),
 hqtbr(99716,{maxReputation={2810,20}}),
 crit(114827,{achID=63209,id=1})}}),
+n(262577,{coords={
+[2587]={{31.4,55.1}}},isDaily=1,questID=99299,g={
+i(288633,{f=51}),
+hqtbr(99765,{maxReputation={2810,20}}),
+crit(114837,{achID=63209,id=11})}}),
 n(262570,{coords={
 [2587]={{71.5,85.5}}},isDaily=1,questID=99314,g={
 s(318017,288644,{f=6,loc=43}),
@@ -168595,6 +168587,11 @@ n(262571,{coords={
 s(318015,288642,{f=6,loc=42}),
 hqtbr(99736,{maxReputation={2810,20}}),
 crit(114831,{achID=63209,id=5})}}),
+n(262576,{coords={
+[2587]={{38.3,30.6}}},isDaily=1,questID=99298,g={
+s(318020,288647,{f=7,loc=43}),
+hqtbr(99764,{maxReputation={2810,20}}),
+crit(114836,{achID=63209,id=10})}}),
 n(262575,{coords={
 [2587]={{66.9,30.5}}},isDaily=1,questID=99297,g={
 s(318016,288643,{f=6,loc=41}),
