@@ -118,6 +118,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "一罐黏液",
 		},
 	},
+[441061] = {
+		readable = "Weathered Etching",
+		model = 200640,
+		text = {
+			en = "Weathered Etching",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [441108] = {
 		readable = "Unbound Spoils",
 		model = 5128194,

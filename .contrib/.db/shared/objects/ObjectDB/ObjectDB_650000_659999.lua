@@ -5658,6 +5658,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "文件箱",
 		},
 	},
+[654509] = {
+		readable = "Especially Delicious Berry Bush",
+		model = 6043927,
+		text = {
+			en = "Especially Delicious Berry Bush",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [654586] = {
 		readable = "Worn Tablet",
 		model = 6212412,
