@@ -15,17 +15,70 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					sourceQuests = { 83137 },	-- When Opportunity Explodes
 					provider = { "n", 227531 },	-- Monte Gazlowe
 					coord = { 63.0, 78.4, THE_RINGING_DEEPS },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Tollbooth Entrepreneur
+							provider = { "n", 225536 },	-- Tollbooth Entrepreneur
+							coord = { 63.0, 78.2, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(2, {	-- 0/3 Locate Mining Camp
+							providers = {
+								{ "n", 225588 },	-- Aberee <Venture Engineer>
+								{ "n", 227711 },	-- Trella <Steamwheedle Admin>
+								{ "n", 229022 },	-- Stelliya <Gutterside Drill Operator>
+								{ "n", 227710 },	-- Ishqikle <Venture Engineer>
+								{ "n", 243037 },	-- Stelliya <Gutterside Drill Operator>
+							},
+						}),
+						objective(4, {	-- 0/1 Ishqikle slain
+							provider = { "n", 227710 },	-- Ishqikle <Venture Engineer>
+							coord = { 65.8, 75.2, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(5, {	-- 0/1 Trella slain
+							provider = { "n", 227711 },	-- Trella <Steamwheedle Admin>
+							coord = { 66.0, 75.4, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+					},
 				}),
 				q(83140, {	-- Hostile Work Environment
 					sourceQuests = { 83139 },	-- Mixed Messages
 					provider = { "n", 225587 },	-- Monte Gazlowe
 					coord = { 65.9, 75.5, THE_RINGING_DEEPS },
+					groups = {
+						objective(1, {	-- 0/5 Darkfuse Muscle slain
+							provider = { "n", 225681 },	-- Darkfuse Muscle
+							coord = { 72.0, 74.6, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(2, {	-- 0/5 Darkfuse Manager slain
+							provider = { "n", 225680 },	-- Darkfuse Manager
+							coord = { 70.6, 76.6, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(3, {	-- 0/2 Compliance Enforcer slain
+							provider = { "n", 225695 },	-- Compliance Enforcer
+							coord = { 70.6, 76.6, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+					},
 				}),
 				q(83141, {	-- Miner Investigations
 					sourceQuests = { 83139 },	-- Mixed Messages
 					provider = { "n", 227691 },	-- Orweyna
 					coord = { 65.9, 75.4, THE_RINGING_DEEPS },
 					groups = {
+						objective(1, {	-- 0/1 Ask about shipments
+							provider = { "o", 452686 },	-- Suspicious Canister
+							coord = { 70.8, 76.7, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(2, {	-- 0/1 Worker Timecard inspected
+							provider = { "o", 455813 },	-- Worker Timecard
+							coord = { 72.2, 78.6, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
 						i(232752),	-- Suspiciously Stained Greaves
 						i(232747),	-- Suspiciously Stained Legguards
 						i(232741),	-- Suspiciously Stained Shoulderguards
@@ -39,6 +92,11 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 						{ "o", 456062 },	-- Dirty Scroll
 					},
 					coord = { 72.1, 78.5, THE_RINGING_DEEPS },
+					groups = {
+						objective(1, {	-- 0/1 Bounty from Gallywix (Provided)
+							provider = { "i", 224772 },	-- Bounty from Gallywix (Provided)
+						}),
+					},
 				}),
 				q(83143, {	-- Good Honest Work
 					sourceQuests = {
@@ -48,12 +106,34 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					},
 					provider = { "n", 228017 },	-- Zirdo
 					coord = { 72.5, 79.1, THE_RINGING_DEEPS },
+					groups = {
+						objective(3, {	-- 0/1 Extractor Drill X-78 tested
+							provider = { "n", 230249 },	-- Extractor Drill X-78
+							coord = { 72.2, 80.2, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(4, {	-- 0/1 Continue Zirdo's tour
+							provider = { "n", 225590 },	-- Zirdo <Micromanager/Tour Guide>
+							coord = { 72.2, 80.4, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+					},
 				}),
 				q(83144, {	-- Bloodletting
 					sourceQuests = { 83143 },	-- Good Honest Work
 					provider = { "n", 225596 },	-- Orweyna
 					coord = { 71.9, 80.5, THE_RINGING_DEEPS },
 					groups = {
+						objective(4, {	-- 0/6 Forming Pusglob slain
+							provider = { "n", 225739 },	-- Forming Pusglob
+							coord = { 69.2, 83.0, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(5, {	-- 0/2 Giant Gorewalker slain
+							provider = { "n", 225740 },	-- Giant Gorewalker
+							coord = { 69.8, 81.8, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
 						i(232417),	-- Circle of Cleansing
 						i(232418),	-- Ring of Purification
 					},
@@ -67,12 +147,34 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					sourceQuests = { 84683 },	-- Into the Gutter
 					provider = { "n", 225597 },	-- Monte Gazlowe
 					coord = { 71.4, 83.5, THE_RINGING_DEEPS },
+					groups = {
+						objective(1, {	-- 0/1 Speak with Keeble
+							provider = { "n", 228138 },	-- Keeble <Bilgewater Blacksmith>
+							coord = { 71.8, 84.0, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(2, {	-- 0/1 Speak with "Conspiracy Theory" Binni
+							provider = { "n", 232473 },	-- "Conspiracy Theory" Binni
+							coord = { 72.2, 82.2, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(3, {	-- 0/1 Stop the drill
+							provider = { "n", 233331 },	-- Extractor Drill X-71
+							coord = { 72.2, 82.4, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+					},
 				}),
 				q(85409, {	-- Snitches Get Stitches
 					sourceQuests = { 84683 },	-- Into the Gutter
 					provider = { "n", 225772 },	-- Pamsy
 					coord = { 71.5, 83.5, THE_RINGING_DEEPS },
 					groups = {
+						objective(1, {	-- 0/6 Greedy Turncoat slain
+							provider = { "n", 225768 },	-- Greedy Turncoat <Venture Co.>
+							coord = { 72.0, 82.8, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
 						i(232353),	-- Silent Strike Chestguard
 						i(232398),	-- Silent Strike Gloves
 						i(232396),	-- Silent Strike Helmet
@@ -91,11 +193,42 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					sourceQuests = { 83146 },	-- Pamsy's Prized Pump
 					provider = { "n", 228894 },	-- Orweyna
 					coord = { 70.6, 88.7, THE_RINGING_DEEPS },
+					groups = {
+						objective(1, {	-- 0/100% Kill Blood Monstrosities
+							providers = {
+								{ "n", 228300 },	-- Enveloping Bloodeater
+								{ "n", 230930 },	-- Engorged Bloodtick
+								{ "n", 232594 },	-- Bloated Abscess
+								{ "n", 233937 },	-- Guttergorger
+								{ "n", 235372 },	-- Guttergorger
+								{ "n", 234002 },	-- Bloodmad Orderly
+								{ "n", 234004 },	-- Bloodmad Researcher
+								{ "n", 234003 },	-- Bloodmad Operator
+							},
+						}),
+					},
 				}),
 				q(85444, {	-- Found Family
 					sourceQuests = { 83146 },	-- Pamsy's Prized Pump
 					provider = { "n", 228214 },	-- Pamsy
 					coord = { 70.6, 88.6, THE_RINGING_DEEPS },
+					groups = {
+						objective(1, {	-- 0/1 Razi saved
+							provider = { "n", 232455 },	-- Razi <Pamsy's Crew>
+							coord = { 70.2, 92.4, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(2, {	-- 0/1 Keets saved
+							provider = { "n", 232454 },	-- Keets <Pamsy's Crew>
+							coord = { 68.6, 90.2, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(3, {	-- 0/1 Glizza saved
+							provider = { "n", 232453 },	-- Glizza <Pamsy's Crew>
+							coord = { 71.0, 95.0, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+					},
 				}),
 				q(83149, {	-- Avenge Them
 					sourceQuests = {
@@ -105,7 +238,17 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 225599 },	-- Renzik "The Shiv"
 					coord = { 70.5, 88.8, THE_RINGING_DEEPS },
 					groups = {
-						i(231089),	-- Correspondence from Zirdo (QI!)
+						objective(1, {	-- 0/1 Gozzic Cogcrane slain
+							provider = { "n", 233251 },	-- Gozzic Cogcrane <Darkfuse Overboss>
+							coord = { 72.4, 97.2, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(2, {	-- 0/1 Correspondence from Zirdo
+							provider = { "i", 231089 },	-- Correspondence from Zirdo
+							coord = { 72.4, 97.2, THE_RINGING_DEEPS },
+							cr = 233251,	-- Gozzic Cogcrane <Darkfuse Overboss>
+							_nocoordshift = true,
+						}),
 					},
 				}),
 				q(83148, {	-- X-Treme Chill
@@ -116,8 +259,11 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 225598 },	-- Monte Gazlowe
 					coord = { 70.5, 88.7, THE_RINGING_DEEPS },
 					groups = {
-						o(452923, {	-- Chillburst Canister
-							i(224846),	-- Chillburst Canister (QI!)
+						objective(1, {	-- 0/12 Chillburst Canister
+							providers = {
+								{ "i", 224846 },	-- Chillburst Canister
+								{ "o", 452923 },	-- Chillburst Canister
+							},
 						}),
 					},
 				}),
@@ -129,6 +275,9 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 225598 },	-- Monte Gazlowe
 					coord = { 70.5, 88.7, THE_RINGING_DEEPS },
 					groups = {
+						objective(1, {	-- 0/1 Ride Pamsy's Rocketboard
+							provider = { "n", 228750 },	-- Pamsy's Rocketboard
+						}),
 						i(232441),	-- Boreal Battleaxe
 						i(232442),	-- Boreal Blade
 						i(238250),	-- Boreal Cleaver
@@ -146,11 +295,38 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					sourceQuests = { 83150 },	-- Expanding the Plan
 					provider = { "n", 225599 },	-- Renzik "The Shiv"
 					coord = { 70.3, 89.5, THE_RINGING_DEEPS },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Razi
+							provider = { "n", 232545 },	-- Razi <Pamsy's Crew>
+							coord = { 70.2, 89.4, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(2, {	-- 0/1 Speak to Keets
+							provider = { "n", 232546 },	-- Keets <Pamsy's Crew>
+							coord = { 70.2, 89.4, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(3, {	-- 0/1 Speak to Glizza
+							provider = { "n", 232547 },	-- Glizza <Pamsy's Crew>
+							coord = { 70.4, 89.0, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+					},
 				}),
 				q(83151, {	-- Down Undermine
 					sourceQuests = { 85410 },	-- Undermine's Long Shadow
 					provider = { "n", 225599 },	-- Renzik "The Shiv"
 					coord = { 70.3, 89.5, THE_RINGING_DEEPS },
+					groups = {
+						objective(2, {	-- 0/1 Speak to Gazlowe
+							provider = { "n", 228887 },	-- Monte Gazlowe <Bilgewater Trade-Prince>
+							coord = { 70.2, 89.6, THE_RINGING_DEEPS },
+							_nocoordshift = true,
+						}),
+						objective(3, {	-- 0/1 Ride Pamsy's Rocketboard
+							provider = { "n", 228983 },	-- Pamsy's Rocketboard
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.AchCriteria, 40900.02, {	-- Chapter 2: Undermine Awaits
@@ -158,6 +334,24 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					sourceQuests = { 83151 },	-- Down Undermine
 					provider = { "n", 225500 },	-- Grimla Fizzlecrank
 					coord = { 24.1, 51.3, UNDERMINE },
+					groups = {
+						objective(2, {	-- 0/1 Speak to Paks Topskimmer
+							provider = { "n", 231045 },	-- Paks Topskimmer <Hotel Concierge>
+							coord = { 43.4, 51.4, UNDERMINE },
+						}),
+						objective(3, {	-- 0/1 Speak to Gas Grimeshank
+							provider = { "n", 225531 },	-- Gas Grimeshank <Shipping and Handling>
+							coord = { 42.6, 51.2, UNDERMINE },
+						}),
+						objective(4, {	-- 0/1 Speak to Smaks Topskimmer
+							provider = { "n", 231409 },	-- Smaks Topskimmer <Renown Quartermaster>
+							coord = { 43.6, 50.8, UNDERMINE },
+						}),
+						objective(5, {	-- 0/1 Speak to Kaydee Racketring
+							provider = { "n", 231049 },	-- Kaydee Racketring <Cartel Recruiter>
+							coord = { 42.8, 52.0, UNDERMINE },
+						}),
+					},
 				}),
 				q(83109, {	-- The Grimla Express
 					sourceQuests = { 83096 },	-- Welcome to Undermine
@@ -168,6 +362,22 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					sourceQuests = { 83109 },	-- The Grimla Express
 					provider = { "n", 229246 },	-- Grimla Fizzlecrank
 					coord = { 45.2, 42.1, UNDERMINE },
+					groups = {
+						objective(1, {	-- 0/12 Darkfuse slain
+							providers = {
+								{ "n", 225851 },	-- Darkfuse Enforcer
+								{ "n", 225853 },	-- Darkfuse Harasser
+								{ "n", 225852 },	-- Darkfuse Growler
+								{ "n", 225854 },	-- Darkfuse Oppressor
+							},
+							coords = {
+								{ 50.6, 41.4, UNDERMINE },
+								{ 48.6, 41.0, UNDERMINE },
+								{ 54.6, 30.6, UNDERMINE },
+								{ 51.4, 34.0, UNDERMINE },
+							},
+						}),
+					},
 				}),
 				q(86297, {	-- Morale Reflects Leadership
 					sourceQuests = { 83109 },	-- The Grimla Express
@@ -182,6 +392,28 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 229246 },	-- Grimla Fizzlecrank
 					coord = { 45.2, 42.1, UNDERMINE },
 					groups = {
+						objective(2, {	-- 0/1 Talk to Pamsy
+							provider = { "n", 225618 },	-- Pamsy <Venture Co.>
+							coord = { 43.6, 60.8, UNDERMINE },
+						}),
+						objective(3, {	-- 0/1 Confront Nikki the Fixer
+							provider = { "n", 229508 },	-- Nikki the Fixer <Venture Co.>
+							coord = { 43.6, 60.8, UNDERMINE },
+						}),
+						objective(4, {	-- 0/4 Aid Venture Co Goblins
+							providers = {
+								{ "n", 225623 },	-- Waxle Bangsaw
+								{ "n", 225634 },	-- Mux Skullskipper
+								{ "n", 225649 },	-- Magsy Bootstrap
+								{ "n", 225651 },	-- Evwix Bentrocket
+							},
+							coords = {
+								{ 44.6, 60.6, UNDERMINE },
+								{ 42.6, 63.0, UNDERMINE },
+								{ 43.4, 61.2, UNDERMINE },
+								{ 43.6, 59.6, UNDERMINE },
+							},
+						}),
 						i(238251),	-- Grateful Goblin's Blade
 						i(232452),	-- Grateful Goblin's Cudgel
 						i(232449),	-- Grateful Goblin's Dagger
@@ -200,7 +432,11 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 225618 },	-- Pamsy
 					coord = { 43.7, 61.0, UNDERMINE },
 					groups = {
-						i(232902),	-- Spy-copter Footage Roll (QI!)
+						objective(1, {	-- 0/8 Spy-Copter Footage Roll
+							provider = { "i", 232902 },	-- Spy-Copter Footage Roll
+							coord = { 43.6, 60.8, UNDERMINE },
+							cr = 234102,	-- Darkfuse Spy-Copter <Eyes of Gallywix>
+						}),
 					},
 				}),
 				q(83168, {	-- A Trail of Black Blood
@@ -208,9 +444,16 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 225659 },	-- Orweyna
 					coord = { 43.4, 61.0, UNDERMINE },
 					groups = {
-						o(500345, {	-- Ethereal Warning Letter
+						objective(1, {	-- 0/1 Ethereal Warning Letter
+							providers = {
+								{ "i", 232944 },	-- Ethereal Warning Letter
+								{ "o", 500345 },	-- Ethereal Warning Letter
+							},
 							coord = { 33.6, 48.6, UNDERMINE },
-							groups = { i(232944) },	-- Ethereal Warning Letter (QI!)
+						}),
+						objective(2, {	-- 0/1 Shipment Labels investigated
+							provider = { "o", 452691 },	-- Labeled Black Blood Shipment
+							coord = { 33.6, 48.0, UNDERMINE },
 						}),
 					},
 				}),
@@ -218,12 +461,22 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					sourceQuests = { 83163 },	-- Split Venture
 					provider = { "n", 229233 },	-- Monte Gazlowe
 					coord = { 33.0, 48.0, UNDERMINE },
+					groups = {
+						objective(1, {	-- 0/1 Speak with Baron Revilgaz
+							provider = { "n", 225686 },	-- Baron Revilgaz <Blackwater Trade-Prince>
+							coord = { 30.8, 39.4, UNDERMINE },
+						}),
+					},
 				}),
 				q(83171, {	-- Eye Sores for Sore Eyes
 					sourceQuests = { 83169 },	-- Long Way from Booty Bay
 					provider = { "n", 225686 },	-- Baron Revilgaz
 					coord = { 30.7, 39.4, UNDERMINE },
 					groups = {
+						objective(1, {	-- 0/8 Darkfuse Recruitment Posters burned
+							provider = { "o", 452699 },	-- Darkfuse Recruitment Poster
+							coord = { 30.9, 39.9, UNDERMINE },
+						}),
 						i(232761),	-- Desperate Goblin's Belt
 						i(232750),	-- Desperate Goblin's Spaulders
 						i(232740),	-- Desperate Goblin's Gloves
@@ -234,6 +487,20 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					sourceQuests = { 83169 },	-- Long Way from Booty Bay
 					provider = { "n", 225686 },	-- Baron Revilgaz
 					coord = { 30.7, 39.4, UNDERMINE },
+					groups = {
+						objective(1, {	-- 0/6 Arrogant Intruder slain
+							provider = { "n", 225823 },	-- Arrogant Intruder
+							coord = { 37.2, 40.0, UNDERMINE },
+						}),
+						objective(2, {	-- 0/6 Propaganda Pusher slain
+							provider = { "n", 225826 },	-- Propaganda Pusher
+							coord = { 29.6, 41.6, UNDERMINE },
+						}),
+						objective(3, {	-- 0/2 Recruitment Enforcer slain
+							provider = { "n", 225827 },	-- Recruitment Enforcer
+							coord = { 36.2, 44.8, UNDERMINE },
+						}),
+					},
 				}),
 				q(83172, {	-- Black Blood Baton Pass
 					sourceQuests = {
@@ -247,12 +514,29 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					sourceQuests = { 83172 },	-- Black Blood Baton Pass
 					provider = { "n", 229243 },	-- Renzik "The Shiv"
 					coord = { 61.7, 71.8, UNDERMINE },
+					groups = {
+						objective(1, {	-- 0/100% Clear the Heaps Depot
+							providers = {
+								{ "n", 225779 },	-- Depot Bruiser
+								{ "n", 225780 },	-- Depot Igniter
+								{ "n", 225789 },	-- Guarding Junktooth
+								{ "n", 225790 },	-- Heaps Crusher
+								{ "n", 231170 },	-- Crusher Operator
+								{ "n", 225705 },	-- Zirdo <Overseer of the Heaps>
+								{ "o", 500871 },	-- Black Blood Shipment
+							},
+						}),
+					},
 				}),
 				q(83174, {	-- Our Good Pal
 					sourceQuests = { 83172 },	-- Black Blood Baton Pass
 					provider = { "n", 229235 },	-- Monte Gazlowe
 					coord = { 61.7, 72.0, UNDERMINE },
 					groups = {
+						objective(1, {	-- 0/1 Zirdo slain
+							provider = { "n", 225705 },	-- Zirdo <Overseer of the Heaps>
+							coord = { 65.4, 81.4, UNDERMINE },
+						}),
 						i(232399),	-- Zirdo's Dirty Greaves
 						i(232393),	-- Zirdo's Dirty Grips
 						i(232395),	-- Zirdo's Dirty Headgear
@@ -264,7 +548,9 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "o", 500619 },	-- Zirdo's Ledger
 					coord = { 65.6, 80.8, UNDERMINE },
 					groups = {
-						i(224797),	-- Zirdo's Ledger (QI!)
+						objective(1, {	-- 0/1 Zirdo's Ledger (Provided)
+							provider = { "i", 224797 },	-- Zirdo's Ledger (Provided)
+						}),
 					},
 				}),
 				q(83176, {	-- Just a Hunch
@@ -276,6 +562,14 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 229243 },	-- Renzik "The Shiv"
 					coord = { 61.7, 71.8, UNDERMINE },
 					groups = {
+						objective(1, {	-- 0/1 Listen to Renzik
+							provider = { "n", 229243 },	-- Renzik "The Shiv" <SI:7 Operative>
+							coord = { 61.6, 71.8, UNDERMINE },
+						}),
+						objective(5, {	-- 0/1 Check in with Renzik
+							provider = { "n", 230460 },	-- Renzik "The Shiv" <SI:7 Operative>
+							coord = { 53.0, 59.4, UNDERMINE },
+						}),
 						i(245310, {	-- Reinforced Goblin Umbrella (DECOR!)
 							timeline = { ADDED_11_2_7 },
 						}),
@@ -298,13 +592,13 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 225624 },	-- Marin Noggenfogger
 					coord = { 27.4, 70.8, UNDERMINE },
 					groups = {
-						o_repeated({
-							coord = { 27.6, 70.9, UNDERMINE },
-							groups = {
-								o(452866),	-- Semi-Deluxe Noggenfogger Elixirs
-								o(495146),	-- Semi-Deluxe Noggenfogger Elixirs
-								i(226157),	-- Semi-Deluxe Noggenfogger Elixirs (QI!)
+						objective(1, {	-- 0/1 Semi-Deluxe Noggenfogger Elixirs
+							providers = {
+								{ "i", 226157 },	-- Semi-Deluxe Noggenfogger Elixirs
+								{ "o", 452866 },	-- Semi-Deluxe Noggenfogger Elixirs
+								{ "o", 495146 },	-- Semi-Deluxe Noggenfogger Elixirs
 							},
+							coord = { 27.6, 70.9, UNDERMINE },
 						}),
 					},
 				}),
@@ -318,13 +612,16 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 225635 },	-- Monte Gazlowe
 					coord = { 46.0, 78.6, UNDERMINE },
 					groups = {
-						o(452867, {	-- Employee Schedule
+						objective(1, {	-- 0/3 Employee Schedule
+							providers = {
+								{ "i", 226380 },	-- Employee Schedule
+								{ "o", 452867 },	-- Employee Schedule
+							},
 							coords = {
 								{ 46.7, 86.1, UNDERMINE },
 								{ 48.0, 85.9, UNDERMINE },
 								{ 49.5, 87.9, UNDERMINE },
 							},
-							groups = { i(226380) },	-- Employee Schedule (QI!)
 						}),
 					},
 				}),
@@ -344,8 +641,15 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 225638 },	-- Grimla Fizzlecrank
 					coord = { 53.4, 71.0, UNDERMINE },
 					groups = {
-						o(456073, {	-- Sputtering Taserblade
-							i(226391),	-- Sputtering Taserblade (QI!)
+						objective(1, {	-- 0/1 Lead Foreman Krome slain
+							provider = { "n", 225630 },	-- Lead Foreman Krome <Venture Co.>
+							coord = { 51.8, 72.0, UNDERMINE },
+						}),
+						objective(2, {	-- 0/1 Sputtering Taserblade
+							providers = {
+								{ "i", 226391 },	-- Sputtering Taserblade
+								{ "o", 456073 },	-- Sputtering Taserblade
+							},
 						}),
 						--
 						i(232400),	-- Guardbreaker's Boots
@@ -368,9 +672,15 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					sourceQuests = { 83933 },	-- The Kaja'Coast
 					provider = { "n", 225645 },	-- Monte Gazlowe
 					coord = { 22.2, 54.4, ZULDAZAR },
+					qi = 226823,	-- Bilgewater Auto-Grappler (PQI!)
 					groups = {
-						i(226823),	-- Bilgewater Auto-Grappler (QI!)
-						i(226824),	-- Handful of B.I.R.D. Parts (QI!)
+						objective(1, {	-- 0/6 Handful of B.I.R.D. Parts
+							provider = { "i", 226824 },	-- Handful of B.I.R.D. Parts
+							crs = {
+								225860,	-- Surveillance B.I.R.D.
+								228107,	-- Premium Surveillance B.I.R.D.
+							},
+						}),
 					},
 				}),
 				q(83121, {	-- Asset Management
@@ -381,6 +691,9 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 228132 },	-- Renzik "The Shiv"
 					coord = { 22.0, 57.6, ZULDAZAR },
 					groups = {
+						objective(1, {	-- 0/6 Venture Supervisor slain
+							provider = { "n", 225847 },	-- Venture Supervisor
+						}),
 						n(225847, {	-- Venture Supervisor
 							i(226854),	-- Crumpled Paystub (QS!)
 						}),
@@ -393,6 +706,11 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					},
 					provider = { "n", 225648 },	-- Monte Gazlowe
 					coord = { 22.0, 57.7, ZULDAZAR },
+					groups = {
+						objective(1, {	-- 0/5 Kaja'mite Stockpiles destroyed
+							provider = { "o", 452893 },	-- Kaja'mite Stockpile
+						}),
+					},
 				}),
 				-- 2 quest above unlock stay awhile and listen with Gazlowe and Renzik but no HQT
 				q(83123, {	-- A Miner Mistake
@@ -402,6 +720,9 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					},
 					provider = { "i", 226854 },	-- Crumpled Paystub (QS!)
 					groups = {
+						objective(1, {	-- 0/1 Read the note on the paystub
+							provider = { "i", 232464 },	-- Crumpled Paystub
+						}),
 						i(232464),	-- Crumpled Paystub (QI!)
 					},
 				}),
@@ -419,6 +740,9 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 225648 },	-- Monte Gazlowe
 					coord = { 22.0, 57.7, ZULDAZAR },
 					groups = {
+						objective(1, {	-- 0/1 Overseer Dritz slain
+							provider = { "n", 225647 },	-- Overseer Dritz <Darkfuse Enforcement>
+						}),
 						i(232883),	-- Turbo-Drain 5000
 					},
 				}),
@@ -457,6 +781,10 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 225719 },	-- Monte Gazlowe
 					coord = { 55.6, 63.5, UNDERMINE },
 					groups = {
+						objective(4, {	-- 0/100% Hobart rescued
+							provider = { "n", 228221 },	-- Ethereal Heartseeker
+							coord = { 57.0, 57.2, UNDERMINE },
+						}),
 						i(232405),	-- Cinch of the Liberator
 						i(232403),	-- Sabatons of the Liberator
 						i(232401),	-- Shoulderguards of the Liberator
@@ -495,7 +823,19 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 226660 },	-- Dirk Greasedealer
 					coord = { 48.6, 40.7, UNDERMINE },
 					groups = {
-						i(228196),	-- Anti-Darkfuse Pamphlets (QI!)
+						objective(1, {	-- 0/20 Darkfuse Riot Forces slain
+							providers = {
+								{ "n", 225674 },	-- Darkfuse Riotstomper
+								{ "n", 232172 },	-- Darkfuse Watcherbot
+								{ "n", 233334 },	-- Venture Cratemover
+								{ "n", 232166 },	-- Darkfuse Smashcaster
+								{ "n", 232649 },	-- Darkfuse Smashcaster
+								{ "n", 234725 },	-- Venture Cratemover
+							},
+						}),
+						objective(2, {	-- 0/1 Anti-Darkfuse Pamphlets
+							provider = { "i", 228196 },	-- Anti-Darkfuse Pamphlets
+						}),
 					},
 				}),
 				q(83195, {	-- Rally the People
@@ -503,7 +843,13 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 226660 },	-- Dirk Greasedealer
 					coord = { 48.6, 40.7, UNDERMINE },
 					groups = {
-						i(228196),	-- Anti-Darkfuse Pamphlets (QI!)
+						objective(2, {	-- 0/5 Deface Darkfuse Propaganda
+							provider = { "o", 452518 },	-- Revolution Graffiti
+							coord = { 44.6, 38.2, UNDERMINE },
+						}),
+						objective(4, {	-- 0/1 Anti-Darkfuse Pamphlets
+							provider = { "i", 228196 },	-- Anti-Darkfuse Pamphlets
+						}),
 					},
 				}),
 				q(83197, {	-- Who Owns the Streets?
@@ -513,20 +859,37 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					},
 					provider = { "n", 234551 },	-- Monte Gazlowe
 					coord = { 50.8, 34.5, UNDERMINE },
+					groups = {
+						objective(3, {	-- 0/1 Gatgloop slain
+							provider = { "n", 225676 },	-- Gatgloop
+							coord = { 50.0, 32.4, UNDERMINE },
+						}),
+						objective(4, {	-- 0/9 Vile Refuse slain
+							provider = { "n", 225677 },	-- Vile Refuse
+							coord = { 50.2, 32.4, UNDERMINE },
+						}),
+					},
 				}),
 				q(83198, {	-- Backyard Navy
 					sourceQuests = { 83197 },	-- Who Owns the Streets?
 					provider = { "n", 225868 },	-- Baron Revilgaz
 					coord = { 58.4, 33.1, UNDERMINE },
 					groups = {
-						o(482270, {	-- Blackwater Ordinance
+						objective(1, {	-- 0/6 Blackwater Cannonball
+							providers = {
+								{ "i", 228975 },	-- Blackwater Cannonball
+								{ "o", 482270 },	-- Blackwater Ordinance
+							},
 							coords = {
 								{ 60.2, 23.0, UNDERMINE },
 								{ 61.7, 24.5, UNDERMINE },
 								{ 61.8, 24.3, UNDERMINE },
 								{ 61.9, 17.6, UNDERMINE },
 							},
-							groups = { i(228975) },	-- Blackwater Cannonball (QI!)
+						}),
+						objective(2, {	-- 0/6 Darkfuse Joyrider sunk
+							provider = { "n", 225690 },	-- Darkfuse Joyrider
+							coord = { 61.8, 24.4, UNDERMINE },
 						}),
 					},
 				}),
@@ -535,7 +898,32 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 225867 },	-- Marin Noggenfogger
 					coord = { 58.4, 33.2, UNDERMINE },
 					groups = {
-						i(226217),	-- Lime (QI!)
+						objective(1, {	-- 0/12 Sliced Lime
+							providers = {
+								{ "i", 226203 },	-- Sliced Lime
+								{ "o", 480708 },	-- Overpriced Tropical Punch
+							},
+							coords = {
+								{ 58.0, 27.6, UNDERMINE },
+								{ 58.7, 26.2, UNDERMINE },
+								{ 59.9, 26.0, UNDERMINE },
+								{ 60.7, 20.2, UNDERMINE },
+								{ 60.7, 20.5, UNDERMINE },
+								{ 61.6, 17.4, UNDERMINE },
+								{ 61.7, 17.6, UNDERMINE },
+								{ 61.9, 20.1, UNDERMINE },
+								{ 64.9, 19.6, UNDERMINE },
+							},
+						}),
+						objective(2, {	-- 0/5 Frustrated Vacationer slain
+							provider = { "n", 233232 },	-- Frustrated Vacationer
+							coord = { 60.8, 19.4, UNDERMINE },
+						}),
+						objective(3, {	-- 0/1 Lime
+							provider = { "i", 226217 },	-- Lime
+							coord = { 63.8, 17.4, UNDERMINE },
+							cr = 225692,	-- Darkfuse "Waiter"
+						}),
 						o(480708, {	-- Overpriced Tropical Punch
 							coords = {
 								{ 58.0, 27.6, UNDERMINE },
@@ -550,7 +938,6 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 							},
 							groups = {
 								i(226219),	-- Kaja'mite Fragment (QI!)
-								i(226203),	-- Sliced Lime (QI!)
 							},
 						}),
 					},
@@ -563,7 +950,9 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 225870 },	-- Fleet Master Seahorn
 					coord = { 63.9, 17.1, UNDERMINE },
 					groups = {
-						i(226372),	-- Noggenfogger Deluxe with Lime (QI!)
+						objective(3, {	-- 0/1 Noggenfogger Deluxe with Lime
+							provider = { "i", 226372 },	-- Noggenfogger Deluxe with Lime
+						}),
 					},
 				}),
 				q(85724, {	-- Repel the Invaders
@@ -571,6 +960,13 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 233296 },	-- Fleet Master Seahorn
 					coord = { 63.9, 17.1, UNDERMINE },
 					groups = {
+						objective(1, {	-- 0/1 Dockmaster Skeez slain
+							provider = { "n", 225706 },	-- Dockmaster Skeez <Darkfuse Smuggler>
+							coord = { 61.0, 10.2, UNDERMINE },
+						}),
+						objective(2, {	-- 0/1 Noggenfogger Deluxe with Lime
+							provider = { "i", 226372 },	-- Noggenfogger Deluxe with Lime
+						}),
 						i(232486),	-- Noggenfogger Ultimate Deluxe
 					},
 				}),
@@ -578,6 +974,23 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					sourceQuests = { 83200 },	-- A Vast, Ye Swabs
 					provider = { "n", 233296 },	-- Fleet Master Seahorn
 					coord = { 63.9, 17.1, UNDERMINE },
+					groups = {
+						objective(1, {	-- 0/12 Black Blood Smugglers slain
+							providers = {
+								{ "n", 227798 },	-- Darkfuse Dockworker
+								{ "n", 233357 },	-- Dockside Racketeer
+								{ "n", 233364 },	-- Darkfuse Muscle
+							},
+							coords = {
+								{ 62.2, 15.0, UNDERMINE },
+								{ 63.0, 16.2, UNDERMINE },
+								{ 65.2, 15.4, UNDERMINE },
+							},
+						}),
+						objective(2, {	-- 0/1 Noggenfogger Deluxe with Lime
+							provider = { "i", 226372 },	-- Noggenfogger Deluxe with Lime
+						}),
+					},
 				}),
 				q(83201, {	-- Expedited Delivery
 					sourceQuests = {
@@ -590,11 +1003,37 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					sourceQuests = { 83201 },	-- Expedited Delivery
 					provider = { "n", 225871 },	-- Grimla Fizzlecrank
 					coord = { 45.2, 57.5, UNDERMINE },
+					groups = {
+						objective(1, {	-- 0/1 Foreman Luddy slain
+							provider = { "n", 225724 },	-- Foreman Luddy <Venture Co.>
+							coord = { 44.6, 68.2, UNDERMINE },
+						}),
+						objective(2, {	-- 0/1 Underboss Paulie slain
+							provider = { "n", 225725 },	-- Underboss Paulie <Venture Co.>
+							coord = { 48.6, 65.6, UNDERMINE },
+						}),
+						objective(3, {	-- 0/1 Fusetwister Trish slain
+							provider = { "n", 225728 },	-- Fusetwister Trish <Venture Co.>
+							coord = { 49.8, 59.6, UNDERMINE },
+						}),
+					},
 				}),
 				q(83203, {	-- Weapons Hot
 					sourceQuests = { 83201 },	-- Expedited Delivery
 					provider = { "n", 225873 },	-- Orweyna
 					coord = { 45.2, 57.5, UNDERMINE },
+					groups = {
+						objective(1, {	-- 0/100% Black Blood Weapons Eliminated
+							providers = {
+								{ "o", 494518 },	-- Black Blood Shipment
+								{ "o", 495435 },	-- Black Blood Grenades
+								{ "n", 233448 },	-- Bloodfueled Sapper
+								{ "n", 233433 },	-- Bloodfused Hoverturret
+								{ "n", 233432 },	-- Bloodarmed Tester <Venture Co.>
+								{ "n", 233576 },	-- Loyalist Scrapper <Venture Co.>
+							},
+						}),
+					},
 				}),
 				q(83205, {	-- Production Halted
 					sourceQuests = {
@@ -603,6 +1042,12 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					},
 					provider = { "n", 234728 },	-- Orweyna
 					coord = { 48.5, 77.3, UNDERMINE },
+					groups = {
+						objective(4, {	-- 0/1 Bloody Amalgam slain
+							provider = { "n", 234675 },	-- Bloody Amalgam
+							coord = { 57.0, 80.8, UNDERMINE },
+						}),
+					},
 				}),
 				q(83204, {	-- The Thingamajig
 					sourceQuests = {
@@ -612,10 +1057,22 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 233390 },	-- Pamsy
 					coord = { 48.5, 77.6, UNDERMINE },
 					groups = {
-						i(233513),	-- Coolant Core (QI!)
-						i(234489),	-- Dented Bloodhose (QI!)
-						i(233512),	-- Kaja'fused Coupling (QI!)
-						i(228792),	-- Reactive Plating (QI!)
+						objective(1, {	-- 0/4 Reactive Plating
+							provider = { "i", 228792 },	-- Reactive Plating
+							coord = { 58.2, 74.0, UNDERMINE },
+							cr = 225814,	-- Bloodfueled Junker
+						}),
+						objective(3, {	-- 0/1 Coolant Core
+							provider = { "i", 233513 },	-- Coolant Core
+						}),
+						objective(4, {	-- 0/2 Kaja'fused Coupling
+							provider = { "i", 233512 },	-- Kaja'fused Coupling
+						}),
+						objective(5, {	-- 0/1 Dented Bloodhose
+							provider = { "i", 234489 },	-- Dented Bloodhose
+							coord = { 52.6, 79.0, UNDERMINE },
+							cr = 225824,	-- Loyalist Tankfiller <Venture Co.>
+						}),
 					},
 				}),
 				q(86417, {	-- Ready Check
@@ -631,6 +1088,22 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 230268 },	-- Monte Gazlowe
 					coord = { 56.3, 67.2, UNDERMINE },
 					groups = {
+						objective(1, {	-- 0/50 Pent-Up Citizen slain
+							provider = { "n", 234941 },	-- Pent-Up Citizen
+							coord = { 53.0, 62.2, UNDERMINE },
+						}),
+						objective(2, {	-- 0/50 Rebellious Citizen slain
+							provider = { "n", 230266 },	-- Rebellious Citizen
+							coord = { 46.4, 53.4, UNDERMINE },
+						}),
+						objective(10, {	-- 0/17 Abandoned Strike Breaker slain
+							provider = { "n", 230378 },	-- Abandoned Strike Breaker
+							coord = { 51.6, 56.8, UNDERMINE },
+						}),
+						objective(11, {	-- 0/50 Loudly Concerned Citizen slain
+							provider = { "n", 235357 },	-- Loudly Concerned Citizen
+							coord = { 48.2, 53.6, UNDERMINE },
+						}),
 						i(232356),	-- Chainmail of the Undermine Revolutionary
 						i(232406),	-- Headgear of the Undermine Revolutionary
 						i(232407),	-- Boots of the Undermine Revolutionary
@@ -642,6 +1115,10 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					provider = { "n", 225878 },	-- Monte Gazlowe
 					coord = { 56.5, 44.7, UNDERMINE },
 					groups = {
+						objective(2, {	-- 0/1 Nikki the Fixer slain
+							provider = { "n", 230303 },	-- Nikki the Fixer <Venture Co.>
+							coord = { 56.8, 44.6, UNDERMINE },
+						}),
 						i(235516),	-- The Severance Package (COSMETIC!)
 					},
 				}),
@@ -683,17 +1160,26 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 						provider = { "n", 234783 },	-- Master Mathias Shaw
 						coord = { 30.0, 86.1, WESTFALL },
 						groups = {
-							o(503303, {	-- Old Copy of "Undermine Weekly"
-								coord = { 30.5, 85.8, WESTFALL },
-								groups = { i(233657) },	-- Old Copy of "Undermine Weekly" (QI!)
-							}),
-							o(503302, {	-- Unused Fishing Gear
-								coord = { 29.8, 85.5, WESTFALL },
-								groups = { i(233656) },	-- Pristine Fishing Gear (QI!)
-							}),
-							o(503301, {
+							objective(2, {	-- 0/1 Well-Worn Throwing Knives
+								providers = {
+									{ "i", 233655 },	-- Well-Worn Throwing Knives
+									{ "o", 503301 },	-- 
+								},
 								coord = { 30.1, 86.4, WESTFALL },
-								groups = { i(233655) },	-- Well-Worn Throwing Knives (QI!)
+							}),
+							objective(3, {	-- 0/1 Pristine Fishing Gear
+								providers = {
+									{ "i", 233656 },	-- Pristine Fishing Gear
+									{ "o", 503302 },	-- Unused Fishing Gear
+								},
+								coord = { 29.8, 85.5, WESTFALL },
+							}),
+							objective(4, {	-- 0/1 Old Copy of "Undermine Weekly"
+								providers = {
+									{ "i", 233657 },	-- Old Copy of "Undermine Weekly"
+									{ "o", 503303 },	-- Old Copy of "Undermine Weekly"
+								},
+								coord = { 30.5, 85.8, WESTFALL },
 							}),
 						},
 					}),
@@ -760,12 +1246,36 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				sourceQuests = { 84215 },	-- The Crew
 				provider = { "n", 228333 },	-- Skedgit Cinderbangs
 				coord = { 51.0, 37.2, UNDERMINE },
+				groups = {
+					objective(1, {	-- 0/1 Ride Service Balloon
+						provider = { "n", 228318 },	-- Moneymaker Service Balloon
+						coord = { 51.0, 37.2, UNDERMINE },
+					}),
+					objective(2, {	-- 0/1 Find Safe
+						provider = { "o", 456781 },	-- Darkfuse Safe
+						coord = { 66.7, 23.5, UNDERMINE },
+					}),
+					objective(3, {	-- 0/4 Boomballs planted
+						provider = { "o", 456783 },	-- Boomball
+						coord = { 66.7, 23.7, UNDERMINE },
+					}),
+				},
 			}),
 			q(84218, {	-- The Getaway
 				sourceQuests = { 84217 },	-- The Highst
 				provider = { "n", 228341 },	-- Skedgit Cinderbangs
 				coord = { 61.6, 32.3, UNDERMINE },
 				groups = {
+					objective(2, {	-- 0/100% Badguys Boomer Balled
+						providers = {
+							{ "n", 230857 },	-- Darkfuse Rider
+							{ "n", 230856 },	-- Darkfuse Pursuit Mech
+						},
+						coords = {
+							{ 55.2, 47.4, UNDERMINE },
+							{ 59.2, 49.4, UNDERMINE },
+						},
+					}),
 					i(232734),	-- Enshrouded Cloak
 					i(232735),	-- Silent Veil
 				},
@@ -776,11 +1286,23 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				sourceQuests = { 83176 },	-- Just a Hunch
 				provider = { "n", 228158 },	-- Ripsnoodle
 				coord = { 65.2, 59.8, UNDERMINE },
+				groups = {
+					objective(1, {	-- 0/9 Coursehare slain
+						provider = { "n", 228192 },	-- Coursehare
+						coord = { 67.0, 64.6, UNDERMINE },
+					}),
+				},
 			}),
 			q(84141, {	-- Scam Cans
 				sourceQuests = { 83176 },	-- Just a Hunch
 				provider = { "n", 228158 },	-- Ripsnoodle
 				coord = { 65.2, 59.8, UNDERMINE },
+				groups = {
+					objective(1, {	-- 0/4 Scam Cans removed
+						provider = { "o", 456714 },	-- Scam Can
+						coord = { 67.1, 64.6, UNDERMINE },
+					}),
+				},
 			}),
 			q(84142, {	-- The Hole Deal
 				sourceQuests = {
@@ -803,13 +1325,28 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 225481 },	-- Slimediver Kazzandra
 				coord = { 40.6, 87.0, UNDERMINE },
 				groups = {
-					i(226223),	-- Stinging Residue (QI!)
+					objective(1, {	-- 0/6 Stinging Residue
+						provider = { "i", 226223 },	-- Stinging Residue
+						coord = { 41.4, 85.0, UNDERMINE },
+						cr = 225430,	-- Acidic Salvage
+					}),
 				},
 			}),
 			q(83089, {	-- Giving Goblins Goggles
 				sourceQuests = { 83130 },	-- Sour Victory
 				provider = { "n", 225481 },	-- Slimediver Kazzandra
 				coord = { 40.6, 87.0, UNDERMINE },
+				groups = {
+					objective(1, {	-- 0/5 Goggles distributed
+						providers = {
+							{ "n", 225435 },	-- Senior Slimediver Glinkee
+							{ "n", 227884 },	-- Slimediver Kwetzil
+							{ "n", 227885 },	-- Senior Slimediver Welqart
+							{ "n", 227886 },	-- Slimediver Fen
+							{ "n", 227888 },	-- Slimediver Twudol
+						},
+					}),
+				},
 			}),
 			q(83091, {	-- Shield Your Eyes
 				sourceQuests = {
@@ -819,6 +1356,10 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 225481 },	-- Slimediver Kazzandra
 				coord = { 40.6, 87.0, UNDERMINE },
 				groups = {
+					objective(1, {	-- 0/1 Causticaria slain
+						provider = { "n", 225433 },	-- Causticaria
+						coord = { 34.4, 80.2, UNDERMINE },
+					}),
 					i(232777),	-- Slimediver's Girdle
 					i(232772),	-- Slimediver's Trousers
 					i(232780),	-- Slimediver's Gloves
@@ -832,6 +1373,12 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 226728 },	-- Humphrey Shortswig
 				coord = { 38.1, 88.4, UNDERMINE },
 				groups = {
+					objective(2, {	-- 0/1 Alice's Location Discovered
+						provider = { "n", 229496 },	-- Allie the Rat Found
+					}),
+					objective(3, {	-- 0/1 Alice Grillspark Found
+						provider = { "n", 229496 },	-- Allie the Rat Found
+					}),
 					i(228614),	-- Comprehend Rat Language Potion (QI!)
 				},
 			}),
@@ -848,6 +1395,9 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "o", 454456 },	-- Note
 				coord = { 32.4, 55.9, UNDERMINE },
 				groups = {
+					objective(1, {	-- 0/1 Getry found near Kaja'Coast
+						provider = { "n", 229692 },	-- Getry Sellswill
+					}),
 					i(232783),	-- Sewer Wanderer's Belt
 					i(232781),	-- Sewer Wanderer's Bracers
 					i(232776),	-- Sewer Wanderer's Gloves
@@ -859,10 +1409,12 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "o", 466110 },	-- Getry's Pack
 				coord = { 20.9, 58.8, ZULDAZAR },
 				groups = {
-					o_repeated({
-						i(231369),	-- Redberry (QI!)
-						o(454311),	-- Redberry
-						o(454312),	-- Redberry
+					objective(1, {	-- 0/8 Redberry
+						providers = {
+							{ "i", 231369 },	-- Redberry
+							{ "o", 454311 },	-- Redberry
+							{ "o", 454312 },	-- Redberry
+						},
 					}),
 				},
 			}),
@@ -888,18 +1440,66 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				sourceQuests = { 85438 },	-- Or Else
 				provider = { "n", 226518 },	-- Papa Kraz Torquewrench
 				coord = { 25.3, 41.9, UNDERMINE },
+				groups = {
+					objective(1, {	-- 0/1 Talk to Vrizek
+						provider = { "n", 226520 },	-- Vrizek
+						coord = { 25.4, 41.8, UNDERMINE },
+					}),
+					objective(2, {	-- 0/1 Volo the Leg-Breaker slain
+						provider = { "n", 226516 },	-- Volo the Leg-Breaker
+						coord = { 49.0, 42.2, UNDERMINE },
+					}),
+					objective(3, {	-- 0/1 Lenny the Loanshark slain
+						provider = { "n", 226517 },	-- Lenny the Loanshark
+						coord = { 49.0, 42.2, UNDERMINE },
+					}),
+				},
 			}),
 			q(83419, {	-- The Perfect Guest List
 				sourceQuests = { 85438 },	-- Or Else
 				provider = { "n", 226522 },	-- Neenee Torquewrench
 				coord = { 25.3, 41.8, UNDERMINE },
+				groups = {
+					objective(1, {	-- 0/1 Invite Auntie Starkwatt
+						provider = { "n", 226678 },	-- Auntie Starkwatt
+						coord = { 30.8, 55.8, UNDERMINE },
+					}),
+					objective(2, {	-- 0/1 Invite Uncle Greedbit
+						provider = { "n", 226677 },	-- Uncle Greedbit
+						coord = { 33.8, 37.0, UNDERMINE },
+					}),
+					objective(3, {	-- 0/1 Invite Fezzer Rocketfang
+						provider = { "n", 226679 },	-- Fezzer Rocketfang
+						coord = { 39.4, 35.6, UNDERMINE },
+					}),
+					objective(4, {	-- 0/1 Invite Cousin Hagglewrench
+						provider = { "n", 226680 },	-- Cousin Hagglewrench
+						coord = { 46.2, 32.6, UNDERMINE },
+					}),
+					objective(5, {	-- 0/1 Invite Jet Sparkbomb
+						provider = { "n", 226718 },	-- Jet Sparkbomb <Gobsta-gram Influencer>
+						coord = { 60.2, 31.4, UNDERMINE },
+					}),
+				},
 			}),
 			q(83418, {	-- The Perfect Coat
 				sourceQuests = { 83417 },	-- Out-laws
 				provider = { "n", 226518 },	-- Papa Kraz Torquewrench
 				coord = { 25.3, 41.9, UNDERMINE },
 				groups = {
-					i(225971),	-- Feathered Pelt (QI!)
+					objective(2, {	-- 0/1 Speak with Grelik Greaseguard
+						provider = { "n", 226555 },	-- Grelik Greaseguard <Exotic Beasts>
+						coord = { 39.8, 12.4, UNDERMINE },
+					}),
+					objective(3, {	-- 0/1 Blazefeather Peacock slain
+						provider = { "n", 226561 },	-- Blazefeather Peacock
+						coord = { 39.8, 12.4, UNDERMINE },
+					}),
+					objective(4, {	-- 0/1 Feathered Pelt
+						provider = { "i", 225971 },	-- Feathered Pelt
+						coord = { 39.8, 12.4, UNDERMINE },
+						cr = 226561,	-- Blazefeather Peacock
+					}),
 				},
 			}),
 			q(83420, {	-- Catering to Perfection
@@ -907,6 +1507,10 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 226522 },	-- Neenee Torquewrench
 				coord = { 25.3, 41.8, UNDERMINE },
 				groups = {
+					objective(1, {	-- 0/1 Speak with Chef Hardslice
+						provider = { "n", 226717 },	-- Chef Hardslice <Culinary Genius>
+						coord = { 25.8, 44.2, UNDERMINE },
+					}),
 					i(226192),	-- Electric Eel Meat (QI!)
 				},
 			}),
@@ -918,6 +1522,10 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 226518 },	-- Papa Kraz Torquewrench
 				coord = { 25.3, 42.0, UNDERMINE },
 				groups = {
+					objective(1, {	-- 0/1 Speak with Kraz Torquewrench
+						provider = { "n", 226518 },	-- Papa Kraz Torquewrench
+						coord = { 25.4, 41.8, UNDERMINE },
+					}),
 					i(232737),	-- Necklace of Eternal Love
 					i(232736),	-- Pendant of Enduring Promise
 				},
@@ -927,6 +1535,14 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 226518 },	-- Papa Kraz Torquewrench
 				coord = { 26.2, 43.6, UNDERMINE },
 				groups = {
+					objective(1, {	-- 0/1 Speak with Neenee
+						provider = { "n", 226522 },	-- Neenee Torquewrench
+						coord = { 25.4, 41.8, UNDERMINE },
+					}),
+					objective(2, {	-- 0/1 Speak with Vrizek
+						provider = { "n", 226520 },	-- Vrizek
+						coord = { 25.4, 41.8, UNDERMINE },
+					}),
 					i(245308, {	-- "Elegant" Lawn Flamingo (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),
@@ -939,9 +1555,12 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 226569 },	-- Snap Vellumgrease
 				coord = { 32.2, 31.0, UNDERMINE },
 				groups = {
-					o(454411, {	-- Taunting Note
+					objective(3, {	-- 0/1 Taunting Note
+						providers = {
+							{ "i", 230203 },	-- Taunting Note
+							{ "o", 454411 },	-- Taunting Note
+						},
 						coord = { 31.5, 30.7, UNDERMINE },
-						groups = { i(230203) },	-- Taunting Note (QI!)
 					}),
 				},
 			}),
@@ -949,12 +1568,34 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				sourceQuests = { 83442 },	-- Tossed and Torqued
 				provider = { "n", 226569 },	-- Snap Vellumgrease
 				coord = { 32.2, 31.0, UNDERMINE },
+				groups = {
+					objective(1, {	-- 0/1 Speak with Snap Vellumgrease
+						provider = { "n", 226703 },	-- Snap Vellumgrease
+						coord = { 27.2, 35.4, UNDERMINE },
+					}),
+					objective(2, {	-- 0/1 Prototype Smellersweller activated
+						provider = { "o", 467190 },	-- Prototype Smellersweller
+						coord = { 27.3, 35.5, UNDERMINE },
+					}),
+				},
 			}),
 			q(83446, {	-- Cease and Desist
 				sourceQuests = { 83445 },	-- Something Smells
 				provider = { "n", 226703 },	-- Snap Vellumgrease
 				coord = { 27.2, 35.4, UNDERMINE },
 				groups = {
+					objective(1, {	-- 0/100% Grill manufacturing halted
+						providers = {
+							{ "n", 226714 },	-- Grillmaster Evaluator
+							{ "n", 226713 },	-- Prideful Machinist
+							{ "o", 454413 },	-- Half-Finished Grill
+						},
+						coords = {
+							{ 27.0, 33.2, UNDERMINE },
+							{ 27.2, 34.2, UNDERMINE },
+							{ 27.4, 34.3, UNDERMINE },
+						},
+					}),
 					i(232755),	-- Chainmail of Lost Inspiration
 					i(232758),	-- Gauntlets of Lost Inspiration
 					i(232739),	-- Sash of Lost Inspiration
@@ -990,17 +1631,40 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				sourceQuests = { 84673 },	-- World's Okayest Inventor
 				provider = { "n", 231517 },	-- Pitz Lowe
 				coord = { 37.2, 52.9, UNDERMINE },
+				groups = {
+					objective(1, {	-- 0/100% G.O.L.E.M.'s chaos calmed
+						providers = {
+							{ "n", 230741 },	-- Slimed Child
+							{ "n", 230745 },	-- Terrorized Citizen
+							{ "n", 232181 },	-- Haphazardly-Strewn Trash
+						},
+						coords = {
+							{ 40.8, 59.0, UNDERMINE },
+							{ 36.6, 59.6, UNDERMINE },
+						},
+					}),
+				},
 			}),
 			q(84675, {	-- Showdown in the Attic
 				sourceQuests = { 84674 },	-- The G.O.L.E.M. Goes Berserk!
 				provider = { "n", 232180 },	-- Old Man Lowe
 				coord = { 39.7, 61.4, UNDERMINE },
 				groups = {
+					objective(1, {	-- 0/1 Find Pitz
+						provider = { "n", 232200 },	-- Pitz Lowe
+						coord = { 39.2, 60.4, UNDERMINE },
+					}),
+					objective(2, {	-- 0/1 G.O.L.E.M. slain
+						provider = { "n", 230719 },	-- G.O.L.E.M.
+						coord = { 39.2, 60.4, UNDERMINE },
+					}),
+					objective(3, {	-- 0/1 Pitz's Masterwork Invention
+						provider = { "i", 230731 },	-- Pitz's Masterwork Invention
+					}),
 					i(233202),	-- G.O.L.E.M Jr. (TOY!)
 					i(260700, {	-- Gob-chanical Trash Heap (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),
-					i(230731),	-- Pitz's Masterwork Invention (QI!)
 				},
 			}),
 		}),
@@ -1009,6 +1673,13 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				sourceQuests = { 83139 },	-- Mixed Messages
 				provider = { "n", 230841 },	-- The Verdigrease Knight
 				coord = { 68.1, 80.4, THE_RINGING_DEEPS },
+				groups = {
+					objective(1, {	-- 0/1 The Verdigrease Knight slain
+						provider = { "n", 230841 },	-- The Verdigrease Knight
+						coord = { 68.0, 80.4, THE_RINGING_DEEPS },
+						_nocoordshift = true,
+					}),
+				},
 			}),
 			q(84621, {	-- Squire's Spurs
 				sourceQuests = { 79559 },	-- The Verdigrease Knight
@@ -1039,6 +1710,11 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 218866 },	-- Walkmay
 				coord = { 66.8, 78.5, THE_RINGING_DEEPS },
 				groups = {
+					objective(1, {	-- 0/1 Greasebaddaden slain
+						provider = { "n", 216574 },	-- Greasebaddaden
+						coord = { 68.2, 84.4, THE_RINGING_DEEPS },
+						_nocoordshift = true,
+					}),
 					i(232759),	-- Apprentice Knight's Sabatons
 					i(232743),	-- Apprentice Knight's Shirt
 					i(232754),	-- Apprentice Knight's Wristguards
@@ -1053,7 +1729,17 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 218878 },	-- Marline
 				coord = { 66.8, 78.4, THE_RINGING_DEEPS },
 				groups = {
-					i(228771),	-- Holey Grail (QI!)
+					objective(1, {	-- 0/1 Fishcan found
+						provider = { "n", 218948 },	-- Fishcan
+						coord = { 69.8, 71.0, THE_RINGING_DEEPS },
+						_nocoordshift = true,
+					}),
+					objective(2, {	-- 0/1 Holey Grail
+						provider = { "i", 228771 },	-- Holey Grail
+						coord = { 70.0, 71.2, THE_RINGING_DEEPS },
+						cr = 219011,	-- Gulping Mudskip
+						_nocoordshift = true,
+					}),
 				},
 			}),
 			q(80096, {	-- The Shovel in the Stone
@@ -1064,7 +1750,12 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 218878 },	-- Marline
 				coord = { 66.8, 78.4, THE_RINGING_DEEPS },
 				groups = {
-					i(216915),	-- Excavator (QI!)
+					objective(4, {	-- 0/1 Excavator
+						provider = { "i", 216915 },	-- Excavator
+						coord = { 68.8, 73.8, THE_RINGING_DEEPS },
+						cr = 219003,	-- The Stone
+						_nocoordshift = true,
+					}),
 				},
 			}),
 			q(79564, {	-- The Verdigrease Knight Returns
@@ -1080,6 +1771,16 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 218837 },	-- Arfur
 				coord = { 66.7, 78.5, THE_RINGING_DEEPS },
 				groups = {
+					objective(1, {	-- 0/1 Beseech the Lady of the Lake
+						provider = { "n", 218967 },	-- Lady of the Lake
+						coord = { 68.0, 77.4, THE_RINGING_DEEPS },
+						_nocoordshift = true,
+					}),
+					objective(2, {	-- 0/1 Lady of the Lake slain
+						provider = { "n", 216577 },	-- Lady of the Lake
+						coord = { 68.0, 77.8, THE_RINGING_DEEPS },
+						_nocoordshift = true,
+					}),
 					i(232738),	-- Green Knight's Boots
 					i(232757),	-- Green Knight's Chestplate
 					i(232753),	-- Green Knight's Helm
@@ -1162,7 +1863,15 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				sourceQuest = 84249,	-- A Vat in the Pan
 				provider = { "n", 226932 },	-- Marty Zoomcart <Public Defender>
 				coord = { 32.7, 80.3, UNDERMINE },
-				groups = { i(227663) },	-- Noggenfogger's Recommendation (QI!)
+				groups = {
+					objective(2, {	-- 0/1 Use the DeLux L-A-Vator
+						provider = { "o", 477378 },	-- DeLux L-A-Vator
+						coord = { 32.4, 80.8, UNDERMINE },
+					}),
+					objective(4, {	-- 0/1 Noggenfogger's Recommendation
+						provider = { "i", 227663 },	-- Noggenfogger's Recommendation
+					}),
+				},
 			}),
 			q(83541, {	-- Review Bombed
 				sourceQuest = 83540,	-- Work the Line
@@ -1174,7 +1883,11 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				sourceQuest = 83541,	-- Review Bombed
 				provider = { "n", 226934 },	-- Jojo Gobdre (wanders)
 				coord = { 36.9, 88.1, UNDERMINE },
-				groups = { i(227674) },	-- Gobdre's Prized Pan (QI!)
+				groups = {
+					objective(3, {	-- 0/1 Gobdre's Prized Pan
+						provider = { "i", 227674 },	-- Gobdre's Prized Pan
+					}),
+				},
 			}),
 			q(84244, {	-- Blackwater Beach Blast
 				sourceQuest = 83542,	-- Quick Gills for Gold Now
@@ -1237,11 +1950,33 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "o", 461478 },	-- For Rent Sign
 				coord = { 41.8, 65.9, UNDERMINE },	-- either more spots need to add or to mobile object?
 				isBreadcrumb = true,	-- TODO: remove if it is not
+				groups = {
+					objective(2, {	-- 0/1 Mama Keara slain
+						provider = { "n", 228857 },	-- Mama Keara
+						coord = { 39.6, 68.4, UNDERMINE },
+					}),
+				},
 			}),
 			q(84378, {	-- Renter's Insurance
 				sourceQuests = { 84376 },	-- Property Devalued
 				provider = { "n", 228857 },	-- Mama Keara
 				coord = { 39.6, 68.5, UNDERMINE },
+				groups = {
+					objective(1, {	-- 0/12 Underrider slain
+						providers = {
+							{ "n", 228863 },	-- Underrider Pillager
+							{ "n", 230665 },	-- Underrider Pyromaniac
+							{ "n", 230731 },	-- Underrider Brawler
+							{ "n", 230626 },	-- Underrider Roadhog
+						},
+						coords = {
+							{ 46.2, 69.8, UNDERMINE },
+							{ 46.6, 68.4, UNDERMINE },
+							{ 46.0, 67.2, UNDERMINE },
+							{ 44.4, 67.2, UNDERMINE },
+						},
+					}),
+				},
 			}),
 			q(84379, {	-- Tenant Trouble
 				sourceQuests = { 84376 },	-- Property Devalued
@@ -1253,7 +1988,9 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "o", 461492 },	-- Weapons Cache
 				coord = { 44.7, 66.1, UNDERMINE },
 				groups = {
-					i(229392),	-- Crumpled Delivery Note (QI!)
+					objective(2, {	-- 0/1 Crumpled Delivery Note (Provided)
+						provider = { "i", 229392 },	-- Crumpled Delivery Note (Provided)
+					}),
 				},
 			}),
 			q(84381, {	-- Renegotiations
@@ -1265,7 +2002,19 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 228857 },	-- Mama Keara
 				coord = { 39.5, 68.4, UNDERMINE },
 				groups = {
-					i(229419),	-- Barrelbottom Deed (QI!)
+					objective(1, {	-- 0/1 Jarvis Bonebreaker slain
+						provider = { "n", 228883 },	-- Jarvis Bonebreaker <Head of Goblin Resources>
+						coord = { 39.8, 72.4, UNDERMINE },
+					}),
+					objective(2, {	-- 0/1 Barrelbottom Deed
+						provider = { "i", 229419 },	-- Barrelbottom Deed
+						coord = { 40.0, 72.4, UNDERMINE },
+						cr = 229471,	-- Moz Barrelbottom <Malevolent Landlord>
+					}),
+					objective(3, {	-- 0/1 Moz Barrelbottom slain
+						provider = { "n", 229471 },	-- Moz Barrelbottom <Malevolent Landlord>
+						coord = { 40.0, 72.4, UNDERMINE },
+					}),
 					--
 					i(235146),	-- Maniac Biker's Wristguards
 					i(235147),	-- Maniac Biker's Shoulderguards
@@ -1278,6 +2027,9 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 228857 },	-- Mama Keara
 				coord = { 39.5, 68.5, UNDERMINE },
 				groups = {
+					objective(1, {	-- 0/1 Inspect the Barrelbottom Apartment Log
+						provider = { "n", 234778 },	-- Barrelbottom Apartments Log
+					}),
 					i(245306, {	-- Cozy Four-Pipe Bed (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),
@@ -1298,7 +2050,15 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 228393 },	-- Bruxie Slyhook
 				coord = { 32.9, 52.0, UNDERMINE },
 				groups = {
-					i(233113),	-- Crocodillian's Head (QI!)
+					objective(1, {	-- 0/1 Sewer Entrance reached
+						provider = { "o", 469759 },	-- Bait
+						coord = { 25.6, 41.7, UNDERMINE },
+					}),
+					objective(3, {	-- 0/1 Crocodilian's Head
+						provider = { "i", 233113 },	-- Crocodilian's Head
+						coord = { 25.8, 41.6, UNDERMINE },
+						cr = 231177,	-- Crocodilian
+					}),
 				},
 			}),
 			q(84891, {	-- G.E.T.A. The Radioactive Rat
@@ -1306,7 +2066,15 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 228393 },	-- Bruxie Slyhook
 				coord = { 32.9, 52.0, UNDERMINE },
 				groups = {
-					i(233066),	-- Radioactive Rat's Head (QI!)
+					objective(1, {	-- 0/1 Sewer Entrance reached
+						provider = { "o", 469575 },	-- Bait
+						coord = { 37.1, 36.5, UNDERMINE },
+					}),
+					objective(3, {	-- 0/1 Radioactive Rat's Head
+						provider = { "i", 233066 },	-- Radioactive Rat's Head
+						coord = { 37.6, 36.2, UNDERMINE },
+						cr = 228494,	-- Radioactive Rat
+					}),
 				},
 			}),
 			q(84893, {	-- G.E.T.A. The Captain
@@ -1317,7 +2085,15 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 228393 },	-- Bruxie Slyhook
 				coord = { 32.9, 52.0, UNDERMINE },
 				groups = {
-					i(233114),	-- The Captain's Head (QI!)
+					objective(1, {	-- 0/1 Sewer Entrance reached
+						provider = { "o", 469765 },	-- Bait
+						coord = { 56.0, 64.4, UNDERMINE },
+					}),
+					objective(3, {	-- 0/1 The Captain's Head
+						provider = { "i", 233114 },	-- The Captain's Head
+						coord = { 56.0, 64.6, UNDERMINE },
+						cr = 228465,	-- The Captain
+					}),
 					--
 					i(232775),	-- Helm of the Certified Hunter
 					i(232771),	-- Belt of the Certified Hunter
@@ -1337,7 +2113,13 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 228566 },	-- Jazz Mokkitz
 				coord = { 19.9, 56.4, ZULDAZAR },
 				groups = {
-					i(227708),	-- Raw Kaja'mite Chunk (QI!)
+					objective(1, {	-- 0/12 Raw Kaja'mite Chunk
+						provider = { "i", 227708 },	-- Raw Kaja'mite Chunk
+						crs = {
+							228555,	-- Jittery Shardling
+							228558,	-- Agitated Kaja'mental
+						},
+					}),
 				},
 			}),
 			q(84300, {	-- Refine, Repair, Repeat
@@ -1355,14 +2137,28 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					228566,	-- Jazz Mokkitz
 				},
 				coord = { 22.5, 59.3, ZULDAZAR },
+				groups = {
+					objective(1, {	-- 0/100% Toss Jazz his spanner
+						provider = { "o", 466482 },	-- Scattered Bolt
+					}),
+				},
 			}),
 			q(84304, {	-- A Gem-Splitting Headache
 				sourceQuests = { 84302 },	-- Creative Iteration
 				provider = { "n", 228566 },	-- Jazz Mokkitz
 				coord = { 22.5, 59.3, ZULDAZAR },
 				groups = {
+					objective(1, {	-- 0/1 Shrink the Gemsplitter
+						provider = { "i", 228948 },	-- Jazz's Shrink Ray
+					}),
+					objective(2, {	-- 0/1 Raging Kaja'mite Gemsplitter slain
+						provider = { "n", 228588 },	-- Raging Kaja'mite Gemsplitter
+					}),
+					objective(3, {	-- 0/1 Massive Kaja'mite Chunk
+						provider = { "i", 228549 },	-- Massive Kaja'mite Chunk
+						cr = 228588,	-- Raging Kaja'mite Gemsplitter
+					}),
 					i(228948),	-- Jazz's Shrink Ray (QI!)
-					i(228549),	-- Massive Kaja'mite Chunk (QI!)
 					--
 					i(232762),	-- Dust-Covered Cloak
 					i(232763),	-- Kaja-Infused Cloak
@@ -1373,6 +2169,12 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 228566 },	-- Jazz Mokkitz
 				coord = { 22.5, 59.3, ZULDAZAR },
 				groups = {
+					objective(1, {	-- 0/8 Elementals Shrunk
+						provider = { "i", 228948 },	-- Jazz's Shrink Ray
+					}),
+					objective(2, {	-- 0/6 Agitated Kaja'crawler slain
+						provider = { "n", 228556 },	-- Agitated Kaja'crawler
+					}),
 					i(228948),	-- Jazz's Shrink Ray (QI!)
 				},
 			}),
@@ -1384,7 +2186,9 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 228566 },	-- Jazz Mokkitz
 				coord = { 19.8, 56.4, ZULDAZAR },
 				groups = {
-					i(228215),	-- Jazz's Report (QI!)
+					objective(1, {	-- 0/1 Jazz's Report (Provided)
+						provider = { "i", 228215 },	-- Jazz's Report (Provided)
+					}),
 				},
 			}),
 		}),
@@ -1399,11 +2203,21 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 234293 },	-- Stitchoaf
 				coord = { 67.4, 96.9, THE_RINGING_DEEPS },
 				groups = {
-					o(504670, {	-- Leftover Food
-						coord = { 67.4, 96.8, THE_RINGING_DEEPS },
+					objective(1, {	-- 0/3 Ingredients added
+						providers = {
+							{ "o", 504669 },	-- Mouthwash Bottle
+							{ "o", 504670 },	-- Leftover Food
+						},
+						coords = {
+							{ 67.5, 96.7, THE_RINGING_DEEPS },
+							{ 67.4, 96.8, THE_RINGING_DEEPS },
+						},
+						_nocoordshift = true,
 					}),
-					o(504669, {	-- Mouthwash Bottle
-						coord = { 67.5, 96.7, THE_RINGING_DEEPS },
+					objective(2, {	-- 0/1 "Cure" picked up
+						provider = { "o", 504666 },	-- Cauldron
+						coord = { 67.5, 96.8, THE_RINGING_DEEPS },
+						_nocoordshift = true,
 					}),
 				},
 			}),
@@ -1417,8 +2231,11 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 234294 },	-- Trixxie Boltcrank
 				coord = { 67.3, 98.2, THE_RINGING_DEEPS },
 				groups = {
-					o(500640, {	-- Metal Scrap
-						i(233015),	-- Metal Scrap (QI!)
+					objective(1, {	-- 0/10 Metal Scrap
+						providers = {
+							{ "i", 233015 },	-- Metal Scrap
+							{ "o", 500640 },	-- Metal Scrap
+						},
 					}),
 				},
 			}),
@@ -1426,6 +2243,13 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				sourceQuests = { 86273 },	-- Visit to the Shop
 				provider = { "n", 234294 },	-- Trixxie Boltcrank
 				coord = { 67.3, 98.2, THE_RINGING_DEEPS },
+				groups = {
+					objective(1, {	-- 0/20 Bloodfeaster slain
+						provider = { "n", 234315 },	-- Bloodfeaster
+						coord = { 67.0, 96.8, THE_RINGING_DEEPS },
+						_nocoordshift = true,
+					}),
+				},
 			}),
 			q(86575, {	-- Rocket Roll
 				sourceQuests = {
@@ -1444,12 +2268,28 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				sourceQuests = { 86575 },	-- Rocket Roll
 				provider = { "n", 233420 },	-- Benny Gooserocket
 				coord = { 68.4, 96.5, THE_RINGING_DEEPS },
+				groups = {
+					objective(1, {	-- 0/100% Enemies killed in the Writhing Fields
+						providers = {
+							{ "n", 230930 },	-- Engorged Bloodtick
+							{ "n", 232594 },	-- Bloated Abscess
+							{ "n", 233937 },	-- Guttergorger
+							{ "n", 228300 },	-- Enveloping Bloodeater
+							{ "n", 234382 },	-- Maddened Eyestalk
+						},
+					}),
+				},
 			}),
 			q(86277, {	-- "Worm" Food No More
 				sourceQuests = { 86575 },	-- Rocket Roll
 				provider = { "n", 233420 },	-- Benny Gooserocket
 				coord = { 68.4, 96.5, THE_RINGING_DEEPS },
 				groups = {
+					objective(1, {	-- 0/1 Maddened Eyestalk slain
+						provider = { "n", 234382 },	-- Maddened Eyestalk
+						coord = { 71.4, 95.2, THE_RINGING_DEEPS },
+						_nocoordshift = true,
+					}),
 					i(235621),	-- Bug Exterminator's Belt
 					i(235619),	-- Bug Exterminator's Gloves
 					i(235620),	-- Bug Exterminator's Pants
@@ -1530,8 +2370,18 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			coord = { 16.7, 52.2, UNDERMINE },
 			isWeekly = true,
 			groups = {
-				i(232863),	-- Darkfuse Research Notes (QI!)
-				o(499928),	-- Darkfuse Research Notes
+				objective(1, {	-- 0/8 Darkfuse Research Notes
+					providers = {
+						{ "i", 232863 },	-- Darkfuse Research Notes
+						{ "o", 499928 },	-- Darkfuse Research Notes
+					},
+					coord = { 72.3, 90.3, THE_RINGING_DEEPS },
+					crs = {
+						234000,	-- Darkfuse Blood Researcher
+						234001,	-- Darkfuse Blood Technician
+					},
+					_nocoordshift = true,
+				}),
 			},
 		}),
 		q(85945, {	-- Side Gig: Blood-B-Gone
@@ -1540,6 +2390,9 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			coord = { 16.7, 52.2, UNDERMINE },
 			isWeekly = true,
 			groups = {
+				objective(1, {	-- 0/8 Blood slimes cleaned
+					provider = { "i", 232897 },	-- Blood-B-Gone
+				}),
 				i(232897),	-- Blood-B-Gone (QI!)
 			},
 		}),
@@ -1548,18 +2401,46 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			provider = { "n", 231065 },	-- Freddi Powergrind
 			coord = { 19.7, 53.0, UNDERMINE },
 			isWeekly = true,
+			groups = {
+				objective(1, {	-- 0/10 Kaja'mental slain
+					providers = {
+						{ "n", 228556 },	-- Agitated Kaja'crawler
+						{ "n", 228558 },	-- Agitated Kaja'mental
+					},
+				}),
+			},
 		}),
 		q(85913, {	-- Side Gig: Cleanup Detail
 			-- sourceQuests = { xx },	-- HQT: Undermine renown faction unlock
 			provider = { "n", 231063 },	-- Solden Blitzfuse
 			coord = { 16.7, 52.3, UNDERMINE },
 			isWeekly = true,
+			groups = {
+				objective(1, {	-- 0/100% Kill blood monstrosities
+					providers = {
+						{ "n", 228300 },	-- Enveloping Bloodeater
+						{ "n", 230930 },	-- Engorged Bloodtick
+						{ "n", 232594 },	-- Bloated Abscess
+					},
+					coords = {
+						{ 70.4, 93.0, THE_RINGING_DEEPS },
+						{ 69.4, 93.6, THE_RINGING_DEEPS },
+						{ 68.4, 91.2, THE_RINGING_DEEPS },
+					},
+					_nocoordshift = true,
+				}),
+			},
 		}),
 		q(85914, {	-- Side Gig: Coolant Matters
 			-- sourceQuests = { xx },	-- HQT: Undermine renown faction unlock
 			provider = { "n", 231063 },	-- Solden Blitzfuse
 			coord = { 16.7, 52.3, UNDERMINE },
 			isWeekly = true,
+			groups = {
+				objective(1, {	-- 0/1 Ride Pamsy's Rocketboard
+					provider = { "n", 228750 },	-- Pamsy's Rocketboard
+				}),
+			},
 		}),
 		q(85553, {	-- Side Gig: Feeling Crabby
 			-- sourceQuests = { xx },	-- HQT: Undermine renown faction unlock
@@ -1567,7 +2448,13 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			coord = { 19.8, 52.9, UNDERMINE },
 			isWeekly = true,
 			groups = {
-				i(235339),	-- Powdery Crab Meat (QI!)
+				objective(1, {	-- 0/15 Powdery Crab Meat
+					provider = { "i", 235339 },	-- Powdery Crab Meat
+					crs = {
+						229647,	-- Cranky Bombling
+						229650,	-- Resourceful Bombshell
+					},
+				}),
 			},
 		}),
 		q(86180, {	-- Side Gig: Infested Waters
@@ -1576,7 +2463,10 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			coord = { 19.7, 53.0, UNDERMINE },
 			isWeekly = true,
 			groups = {
-				i(236773),	-- Swallowed Kaja'mite (QI!)
+				objective(1, {	-- 0/1 Swallowed Kaja'mite
+					provider = { "i", 236773 },	-- Swallowed Kaja'mite
+					cr = 237934,	-- Kaja-Carrying Razormaw
+				}),
 			},
 		}),
 		q(85554, {	-- Side Gig: It's Always Sunny Side Up
@@ -1585,6 +2475,9 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			coord = { 19.8, 52.9, UNDERMINE },
 			isWeekly = true,
 			groups = {
+				objective(1, {	-- 0/8 Pterrordax Eggs "ethically" collected
+					provider = { "o", 506721 },	-- Pterrordax Egg
+				}),
 				o(506696, {	-- Buried Treasure
 					i(235346),	-- Shiny Treasure (QI!)
 				}),
@@ -1595,12 +2488,24 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			provider = { "n", 231063 },	-- Solden Blitzfuse
 			coord = { 16.7, 52.3, UNDERMINE },
 			isWeekly = true,
+			groups = {
+				objective(1, {	-- 0/100% Obtain 25+ stacks of Unseeming Shift
+					provider = { "n", 234079 },	-- Lost Goblin
+					coord = { 69.4, 93.6, THE_RINGING_DEEPS },
+					_nocoordshift = true,
+				}),
+			},
 		}),
 		q(86179, {	-- Side Gig: Lucky Break's Big Break
 			-- sourceQuests = { xx },	-- HQT: Undermine renown faction unlock
 			provider = { "n", 231065 },	-- Freddi Powergrind
 			coord = { 19.7, 53.0, UNDERMINE },
 			isWeekly = true,
+			groups = {
+				objective(1, {	-- 0/6 Support beams placed
+					provider = { "o", 513694 },	-- Support Beam
+				}),
+			},
 		}),
 		q(86177, {	-- Side Gig: The Tides Provide
 			-- sourceQuests = { xx },	-- HQT: Undermine renown faction unlock
@@ -1608,8 +2513,11 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			coord = { 19.8, 52.9, UNDERMINE },
 			isWeekly = true,
 			groups = {
-				o(506696, {	-- Buried Treasure
-					i(235346),	-- Shiny Treasure (QI!)
+				objective(1, {	-- 0/5 Shiny Treasure
+					providers = {
+						{ "i", 235346 },	-- Shiny Treasure
+						{ "o", 506696 },	-- Buried Treasure
+					},
 				}),
 			},
 		}),
