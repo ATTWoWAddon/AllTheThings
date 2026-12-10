@@ -214,78 +214,81 @@ instanceroot(760, {	-- Onyxia's Lair
 		prof(SKINNING, {
 			i(15410),	-- Scale of Onyxia
 		}),
-		n(10184, {	-- Onyxia
-			ach(684),	-- Onyxia's Lair
-			i(18423, {	-- Head of Onyxia (A)
-				races = ALLIANCE_ONLY,
-			}),
-			i(18422, {	-- Head of Onyxia (H)
-				races = HORDE_ONLY,
-			}),
-			--[[ Requires An Introduction (7633) from Molten Core
-			i(18705, {	-- Mature Black Dragon Sinew
-				classes = { HUNTER },
-				lvl = 60,
-			}),
-			--]]
-			i(279033, {	-- Corrupted Helm of the Harbinger
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(279032, {	-- Corrupted Helm of the Sentinel
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(279031, {	-- Corrupted Helm of the Warden
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(17966),	-- Onyxia Hide Backpack (Bag)
-			i(279047, {	-- Black Court Bindings
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(278549, {	-- Bracers of Royal Authority
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(228162, {	-- Deceit
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(228165, {	-- Dragonslayer's Javelin
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(278552, {	-- Grips of Influence
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(228166, {	-- Key to the Kingdom
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(278551, {	-- Matron's Call
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(278553, {	-- Prestor's Stride
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(278550, {	-- Regent's Veil
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(278548, {	-- Sash of the Broodmother
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(17068),	-- Deathbringer
-			i(17075),	-- Vis'kag the Bloodletter
-			i(17067),	-- Ancient Cornerstone Grimoire
-			i(18205),	-- Eskhandar's Collar
-			i(17078),	-- Sapphiron Drape
-			i(18813),	-- Ring of Binding
-			i(17064),	-- Shard of the Scale
-			--[[ The Tier 2 helms are replaced by the Corrupted Helm tokens in Forever
-			i(16908),	-- Bloodfang Hood
-			i(16939),	-- Dragonstalker's Helm
-			i(16921),	-- Halo of Transcendence
-			i(16963),	-- Helm of Wrath
-			i(16947),	-- Helmet of Ten Storms
-			i(16955),	-- Judgment Crown
-			i(16929),	-- Nemesis Skullcap
-			i(16914),	-- Netherwind Crown
-			i(16900),	-- Stormrage Cover
-			--]]
+		e(1084, {	-- Onyxia
+			creatureID = 10184,
+			groups = {
+				ach(684),	-- Onyxia's Lair
+				i(18423, {	-- Head of Onyxia (A)
+					races = ALLIANCE_ONLY,
+				}),
+				i(18422, {	-- Head of Onyxia (H)
+					races = HORDE_ONLY,
+				}),
+				--[[ Requires An Introduction (7633) from Molten Core
+				i(18705, {	-- Mature Black Dragon Sinew
+					classes = { HUNTER },
+					lvl = 60,
+				}),
+				--]]
+				i(279033, {	-- Corrupted Helm of the Harbinger
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(279032, {	-- Corrupted Helm of the Sentinel
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(279031, {	-- Corrupted Helm of the Warden
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(17966),	-- Onyxia Hide Backpack (Bag)
+				i(279047, {	-- Black Court Bindings
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(278549, {	-- Bracers of Royal Authority
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(228162, {	-- Deceit
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(228165, {	-- Dragonslayer's Javelin
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(278552, {	-- Grips of Influence
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(228166, {	-- Key to the Kingdom
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(278551, {	-- Matron's Call
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(278553, {	-- Prestor's Stride
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(278550, {	-- Regent's Veil
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(278548, {	-- Sash of the Broodmother
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(17068),	-- Deathbringer
+				i(17075),	-- Vis'kag the Bloodletter
+				i(17067),	-- Ancient Cornerstone Grimoire
+				i(18205),	-- Eskhandar's Collar
+				i(17078),	-- Sapphiron Drape
+				i(18813),	-- Ring of Binding
+				i(17064),	-- Shard of the Scale
+				--[[ The Tier 2 helms are replaced by the Corrupted Helm tokens in Forever
+				i(16908),	-- Bloodfang Hood
+				i(16939),	-- Dragonstalker's Helm
+				i(16921),	-- Halo of Transcendence
+				i(16963),	-- Helm of Wrath
+				i(16947),	-- Helmet of Ten Storms
+				i(16955),	-- Judgment Crown
+				i(16929),	-- Nemesis Skullcap
+				i(16914),	-- Netherwind Crown
+				i(16900),	-- Stormrage Cover
+				--]]
+			},
 		}),
 	},
 });
