@@ -4,7 +4,10 @@
 instanceroot(78790, {	-- Barrow Deeps
 	--lore = "",
 	icon = 409547,
-	--zoneTextAreaID = ,	-- Barrow Deeps
+	zoneTextAreaIDs = {
+		16871,	-- The Barrow Deeps
+		17180,	-- The Barrow Deeps
+	},
 	--coord = { , MAP.AZSHARA },
 	timeline = { TIMELINE.ADDED_1_60_1 },
 	isRaid = true,

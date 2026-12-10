@@ -722,7 +722,7 @@ qo(1,{providers={{"i",21987}}}),
 qo(2,{providers={{"i",21988}}}),
 qo(3,{providers={{"i",21989}}}),
 qo(4,{providers={{"i",22014}}})}})})}),
-inst(78790,{awp=16001,icon=409547,isRaid=1,lvl=60,g={
+inst(78790,{awp=16001,icon=409547,isRaid=1,lvl=60,zoneTextAreaIDs={16871,17180},g={
 h(-12,{
 ach(62035,{
 crit(116061,{achID=62035,id=8,providers={{"n",259912}}}),
@@ -763,8 +763,8 @@ s(310653,278611,{f=6,loc=46,spellID=1308511}),
 s(310659,278656,{f=6,loc=47,spellID=1308351}),
 s(310657,278616,{f=5,loc=45}),
 crit(116067,{achID=62035,id=1})})}}),
-inst(78789,{awp=16001,coords={
-[2482]={{89,32}}},icon=409547,isRaid=1,lvl=60,g={
+inst(2981,{awp=16001,coords={
+[2482]={{89,32}}},icon=409547,isRaid=1,lvl=60,zoneTextAreaID=16597,g={
 h(-12,{
 ach(62034,{
 crit(116070,{achID=62034,id=13,providers={{"n",250079}}})})}),

@@ -1,10 +1,10 @@
 -----------------------------------------------------
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
-instanceroot(78789, {	-- Hyjal Summit
+instanceroot(2981, {	-- Hyjal Summit
 	--lore = "",
 	icon = 409547,
-	--zoneTextAreaID = ,	-- Hyjal Summit
+	zoneTextAreaID = 16597,	-- Hyjal Summit
 	coord = { 89.0, 32.0, MAP.MOUNT_HYJAL },
 	timeline = { TIMELINE.ADDED_1_60_1 },
 	isRaid = true,
