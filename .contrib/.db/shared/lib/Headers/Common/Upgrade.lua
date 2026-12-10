@@ -14,6 +14,7 @@ UPGRADE_CHAMPION = createHeader({
 	icon = [[~_.asset("Interface_Upgrade")]],
 	text = {
 		en = "Upgrade: Champion",
+		tw = "升級：勇士",
 	},
 });
 UPGRADE_HERO = createHeader({
@@ -22,6 +23,7 @@ UPGRADE_HERO = createHeader({
 	icon = [[~_.asset("Interface_Upgrade")]],
 	text = {
 		en = "Upgrade: Hero",
+		tw = "升級：英雄",
 	},
 });
 UPGRADE_MYTH = createHeader({
@@ -30,5 +32,6 @@ UPGRADE_MYTH = createHeader({
 	icon = [[~_.asset("Interface_Upgrade")]],
 	text = {
 		en = "Upgrade: Myth",
+		tw = "升級：神話",
 	},
 });

@@ -24,6 +24,7 @@ for filterID,filterData in pairs({
 			en = WOWAPI_GetItemSubClassInfo(4,5),
 			-- #else
 			en = "Cosmetic",
+			tw = "造型",
 			-- #endif
 		},
 	},
@@ -116,7 +117,7 @@ for filterID,filterData in pairs({
 			-- TODO: pt = "",
 			ru = "Артефакты",
 			cn = "神器",
-			-- TODO: tw = "",
+			tw = "神兵武器",
 		},
 	},
 
@@ -254,6 +255,7 @@ for filterID,filterData in pairs({
 			en = WOWAPI_GetItemSubClassInfo(2,9),
 			-- #else
 			en = "Warglaives",
+			tw = "戰刃",
 			-- #endif
 		},
 	},
@@ -421,6 +423,7 @@ for filterID,filterData in pairs({
 			en = [[~INVTYPE_PROFESSION_GEAR]],
 			-- #else
 			en = "Profession Equipment",
+			tw = "專業技能裝備",
 			-- #endif
 		},
 	},
@@ -447,7 +450,7 @@ for filterID,filterData in pairs({
 			-- TODO: pt = "",
 			ru = "Классовые Книги",
 			cn = "职业技能书",
-			-- TODO: tw = "",
+			tw = "職業技能書",
 		},
 	},
 	[60] = {
@@ -465,7 +468,7 @@ for filterID,filterData in pairs({
 			pt = "Câmera de S.E.L.F.I.E.",
 			ru = "Камера СЕЛФИ",
 			cn = "自拍神器",
-			-- TODO: tw = "",
+			tw = "自拍相機",
 		},
 	},
 	[61] = {
@@ -551,6 +554,7 @@ for filterID,filterData in pairs({
 		constant = "MUSIC_ROLLS",
 		text = {
 			en = [[~ENABLE_MUSIC.." "..ROLL]],
+			tw = "樂譜",
 		},
 	},
 	[109] = {
@@ -606,6 +610,7 @@ for filterID,filterData in pairs({
 			en = WOWAPI_GetItemSubClassInfo(13,0),
 			-- #else
 			en = "Mount Equipment",
+			tw = "坐騎裝備",
 			-- #endif
 		},
 	},
@@ -624,7 +629,7 @@ for filterID,filterData in pairs({
 			-- TODO: pt = "",
 			-- TODO: ru = "",
 			cn = "钥匙",
-			-- TODO: tw = "",
+			tw = "鑰匙",
 		},
 	},
 	[200] = {
@@ -650,7 +655,7 @@ for filterID,filterData in pairs({
 			pt = "Item de Evento",
 			ru = "Предметы Событий",
 			cn = "事件物品",
-			-- TODO: tw = "",
+			tw = "活動物品",
 		},
 	},
 })

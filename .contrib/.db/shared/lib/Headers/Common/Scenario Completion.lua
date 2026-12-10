@@ -14,7 +14,7 @@ SCENARIO_COMPLETION = createHeader({
 		-- TODO: pt = "",
 		ru = "Награда сценария",
 		cn = "场景战役完成",
-		tw = "戰役完成",
+		tw = "完成事件",
 	},
 	description = {
 		en = "Contains Things which are rewarded upon scenario completion.",
@@ -27,6 +27,6 @@ SCENARIO_COMPLETION = createHeader({
 		-- TODO: pt = "",
 		ru = "Штучки, которые можно получить в награду с разного контента в родительской секции.\nОни собраны здесь, чтобы уменьшить количество источников, когда Штучка доступна из многих мест.",
 		cn = "包含有奖励或可从包含部分中的其他内容获得的事物。\n在此处合并以减少来自许多可能重复来源。",
-		tw = "包含完成戰役獲得的戰利品？",
+		tw = "列出完成事件可獲得的獎勵。",
 	},
 });

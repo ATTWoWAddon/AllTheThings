@@ -79,6 +79,6 @@ WORLD_OF_WARCRAFT_FOREVER_COLLECTORS = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这些奖励是提供给购买了魔兽世界：无限升级包的玩家的。",
-		tw = "這些獎勵是提供給購買了魔獸世界：永恆升级包的玩家的。",
+		tw = "購買《魔獸世界：永恆》升級包的玩家皆可獲得這些獎勵。",
 	},
 });

@@ -4,6 +4,7 @@ TRAINER_SHADOWEAVE = createHeader({
 	icon = 136240,
 	text = {
 		en = "Shadoweave Tailoring",
+		tw = "影紋裁縫",
 	},
 });
 TRAINER_DISCOLORED_POTIONS = createHeader({
@@ -11,6 +12,7 @@ TRAINER_DISCOLORED_POTIONS = createHeader({
 	icon = 136240,
 	text = {
 		en = "Discolored Potions",
+		tw = "透明藥水",
 	},
 });
 TRAINER_RECIPES = createHeader({
@@ -18,5 +20,6 @@ TRAINER_RECIPES = createHeader({
 	icon = 136240,
 	text = {
 		en = "Trainer Recipes",
+		tw = "訓練師教授的配方",
 	},
 });

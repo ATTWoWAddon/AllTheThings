@@ -85,7 +85,7 @@ DELUXEBUNDLE2025 = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "2025年纪念包可在2025年7月16日至10月15日使用",
-		tw = "2025年禮包曾於2025年7月16日至10月15日開放。",
+		tw = "2025 年禮包於 2025 年 7 月 16 日至 10 月 15 日販售。",
 	},
 });
 DELUXEBUNDLE2025CLASSIC = createHeader({
@@ -115,7 +115,7 @@ DELUXEBUNDLE2025CLASSIC = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "2025年纪念包可在2025年7月16日至10月15日使用",
-		tw = "2025年禮包曾於2025年7月16日至10月15日開放。",
+		tw = "2025 年禮包於 2025 年 7 月 16 日至 10 月 15 日販售。",
 	},
 });
 DELUXEBUNDLE2026 = createHeader({
