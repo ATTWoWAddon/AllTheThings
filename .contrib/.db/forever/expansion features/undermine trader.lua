@@ -215,7 +215,6 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 				qg = 227853,	-- Pix Xizzix <Undermine Trader>
 				coord = { 28.4, 75.8, MAP.STRANGLETHORN_VALE },
 				maps = { MAP.BLACKROCK_SPIRE, MAP.BLACKROCK_DEPTHS },
-				races = ALLIANCE_ONLY,
 				lvl = 60,
 				isWeekly = true,
 				groups = {
