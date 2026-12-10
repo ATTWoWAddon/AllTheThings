@@ -207,7 +207,7 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-810] = "Waylaid Crates drop from creatures of level 10 and above all over Azeroth. Read the label to identify the shipment, then fill it with any one of the listed bundles to make a Sealed Crate, and deliver it to your faction's trade representative for Merchant's Favor.",
 	[-811] = "On the last day of the WoW: Forever Beta, low level creatures dropped epic items resembling Molten Core loot. These items were added to the client's Item table but are not obtainable in the live game.",
 	[-818] = "These promotions happened during World of Warcraft: Forever.\n\nThey are listed in the order of their first appearance.",
-	[-820] = "A secret chain that starts with the Ancient Heirloom on Zephras Isle and leads across Kalimdor to cleanse a befouled water globe. The community hasn't found its end yet, so the last steps may change.",
+	[-820] = "A secret chain that starts with the Ancient Heirloom on Zephras Isle and leads across Kalimdor to cleanse a befouled water globe. It ends with Eluvi'tor and the Shen'dorei Wisp, though the wisp hints at more.",
 	[-821] = "Upgraded versions of the honor rank gear, bought from the PvP quartermasters.",
 	[-823] = "Tailors make Mooncloth while standing at a Moonwell. Coordinates are for select Moonwells around the world.",
 })

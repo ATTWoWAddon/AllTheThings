@@ -18,7 +18,7 @@ local DAWN_WAKER = createHeader({
 		tw = "黎明喚醒者",	-- TODO: Verify the zhTW name of this secret.
 	},
 	description = {
-		en = "A secret chain that starts with the Ancient Heirloom on Zephras Isle and leads across Kalimdor to cleanse a befouled water globe. The community hasn't found its end yet, so the last steps may change.",
+		en = "A secret chain that starts with the Ancient Heirloom on Zephras Isle and leads across Kalimdor to cleanse a befouled water globe. It ends with Eluvi'tor and the Shen'dorei Wisp, though the wisp hints at more.",
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -27,8 +27,8 @@ local DAWN_WAKER = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "一条秘密任务链，始于泽风岛上的远古传家宝，横跨卡利姆多，途中需要净化一颗被污染的水球。社区尚未找到它的终点，因此最后的步骤可能会有所变动。",
-		tw = "這段隱藏任務從微風島上的古老傳家寶開始。你將橫越卡林多，途中需要淨化一顆受污染的水球。玩家社群尚未找出這段任務的結局，最後幾個步驟可能會有變動。",	-- TODO: Verify the zhTW name of the befouled water globe.
+		cn = "一条秘密任务链，始于泽风岛上的远古传家宝，横跨卡利姆多，途中需要净化一颗被污染的水球。社区尚未找到它的终点，因此最后的步骤可能会有所变动。",	-- TODO: update: the chain's end (Eluvi'tor, Shen'dorei Wisp) has been found.
+		tw = "這段隱藏任務從微風島上的古老傳家寶開始。你將橫越卡林多，途中需要淨化一顆受污染的水球。玩家社群尚未找出這段任務的結局，最後幾個步驟可能會有變動。",	-- TODO: Verify the zhTW name of the befouled water globe; update: the chain's end has been found.
 	},
 });
 root(ROOTS.Secrets, {
@@ -116,8 +116,20 @@ root(ROOTS.Secrets, {
 				},
 			}),
 			n(11486, {	-- Prince Tortheldrin
-				description = "Step 10: Prince Tortheldrin speaks of two blades, Eluvi'ana and Eluvi'tor, and says only those Honored in his Court may learn more. The next step likely needs Honored with the Shen'dralar; the chain is still being solved.",
+				description = "Step 10: Finish Libram of Binding (98685) with Lorekeeper Lydros in the Dire Maul library for the Arcanum of Binding, then use it on the Ancient Hilt. Prince Tortheldrin, who speaks of the blades Eluvi'ana and Eluvi'tor, then gives you the Scrawled Note.",
 				maps = { MAP.DIRE_MAUL_COURT_OF_THE_HIGHBORNE },
+				groups = {
+					i(282315),	-- Ancient Hilt
+					i(283387),	-- Scrawled Note
+				},
+			}),
+			n(251461, {	-- Altairus
+				description = "Step 11: A raid places the bound Ancient Hilt in front of Altairus. While his breath hits it, one player channels Eluvi'ana and another Quel'Serrar on the hilt. Eluvi'tor then appears for everyone with the bound hilt, and the Shen'dorei Wisp follows.",
+				coord = { 58.1, 24.1, MAP.ZEPHRAS_ISLE },
+				groups = {
+					i(284042),	-- Eluvi'tor
+					i(282291),	-- Shen'dorei Wisp (PET!)
+				},
 			}),
 		},
 	}),

@@ -1,7 +1,7 @@
 ﻿---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
-local h,i,n,o,s=_.CreateCustomHeader,_.CreateItem,_.CreateNPC,_.CreateObject,_.CreateItemSource;
+local h,i,n,o,p,s=_.CreateCustomHeader,_.CreateItem,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateItemSource;
 categories.Secrets=
 h(-50,{SortPriority=65,g={
 h(-820,{
@@ -37,5 +37,11 @@ i(282431,{b=1,coords={
 o(677445,{coords={
 [2482]={{72.7,37.2}}},description="Step 9: Bring the three items and your water globe to the shrine, then use the globe from your bags to cleanse it. Show the Cleansed Water Globe to Mordent Evenshade, who sends you to Prince Tortheldrin in Dire Maul.",g={
 i(282699,{b=1})}}),
-n(11486,{description="Step 10: Prince Tortheldrin speaks of two blades, Eluvi'ana and Eluvi'tor, and says only those Honored in his Court may learn more. The next step likely needs Honored with the Shen'dralar; the chain is still being solved.",maps={237}})})}})
+n(11486,{description="Step 10: Finish Libram of Binding (98685) with Lorekeeper Lydros in the Dire Maul library for the Arcanum of Binding, then use it on the Ancient Hilt. Prince Tortheldrin, who speaks of the blades Eluvi'ana and Eluvi'tor, then gives you the Scrawled Note.",maps={237},g={
+i(282315,{b=1,spellID=1314774}),
+i(283387,{b=1})}}),
+n(251461,{coords={
+[2521]={{58.1,24.1}}},description="Step 11: A raid places the bound Ancient Hilt in front of Altairus. While his breath hits it, one player channels Eluvi'ana and another Quel'Serrar on the hilt. Eluvi'tor then appears for everyone with the bound hilt, and the Shen'dorei Wisp follows.",g={
+s(317500,284042,{f=25,spellID=1321504}),
+p(5163,{itemID=282291,npcID=273554,spellID=1313392})}})})}})
 end)
