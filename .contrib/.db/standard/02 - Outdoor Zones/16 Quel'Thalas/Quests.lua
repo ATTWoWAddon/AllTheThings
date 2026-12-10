@@ -17,7 +17,7 @@ local BY_BLOOD_AND_HONOR_WE_SERVE = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: cn = "",
-		-- TODO: tw = "",
+		tw = "完成這個任務系列後，這個帳號的夜精靈就能選擇聖騎士職業。",
 	},
 });
 local CALL_OF_LIGHT = createHeader({
@@ -35,7 +35,7 @@ local CALL_OF_LIGHT = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: cn = "",
-		-- TODO: tw = "",
+		tw = "完成這個任務系列後，這個帳號的暗矛食人妖就能選擇聖騎士職業。",
 	},
 });
 

@@ -80,7 +80,7 @@ local ARCHAEOLOGY_HIGHBORNE = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "考古学：上层精灵",
-		tw = "考古學：Highborne",	-- TODO: verify it.
+		tw = "考古學：精靈貴族",
 	},
 });
 local ARCHAEOLOGY_HIGHMOUNTAIN = createHeader({
@@ -182,7 +182,7 @@ local ARCHAEOLOGY_ZANDALARI = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "考古学：赞达拉巨魔",
-		tw = "考古學：Zandalari",	-- TODO: verify it.
+		tw = "考古學：贊達拉",
 	},
 });
 local RESTORED_ARTIFACT = 87399;

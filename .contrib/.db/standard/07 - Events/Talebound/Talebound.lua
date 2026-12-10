@@ -8,6 +8,7 @@ local TALEBOUND = createHeader({
 	icon = 7815705,
 	text = {
 		en = [[~WOW_LABS_PRESENCE_GM3 or "Talebound"]],
+		tw = [[~WOW_LABS_PRESENCE_GM3 or "魔咒奇譚"]],
 	},
 	description = {
 		en = "The village of Quillgrave awaits, and the stories are far from finished. The Storyteller is waiting, and the fire is lit. Gather around the campfire and prepare to lose yourself in Talebound’s macabre tales.",

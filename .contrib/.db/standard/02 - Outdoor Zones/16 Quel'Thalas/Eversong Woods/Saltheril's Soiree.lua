@@ -19,7 +19,7 @@ local SALTHERILS_HAVEN = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "萨瑟利尔的聚会",
-		tw = "Saltheril's Soiree",	-- TODO: verify it.
+		tw = "薩瑟里的晚會",
 	},
 });
 

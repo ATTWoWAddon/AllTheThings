@@ -21,7 +21,7 @@ local OBSIDIAN_FRAGMENT_EXCHANGE_VENDOR = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "黑曜碎片",
-		tw = "Obsidian Fragment Exchange",	-- TODO: verify it.
+		tw = "黑曜石碎魂交易商",
 	},
 });
 local PROTOCOL_MAPS = {
