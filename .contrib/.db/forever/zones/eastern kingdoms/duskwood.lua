@@ -90,7 +90,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				qg = 205153,	-- Ada Gelhardt
 				coord = { 4.4, 28.4, MAP.DUSKWOOD },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = ALLIANCE_ONLY,
+				races = ALLIANCE_PALADINS,
+				classes = { PALADIN },
 				lvl = 6,
 				groups = {
 					i(270298),	-- Unholy Icon
