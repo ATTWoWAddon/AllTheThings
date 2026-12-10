@@ -22,6 +22,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 		i(277185, {	-- Infused Shalecrawler (PET!)
 			crs = { 268531 },	-- Infused Shalecrawler
 			coords = {
+				{ 70.1, 53.9, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				{ 70.3, 54.3, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 			},
 		}),

@@ -2956,3 +2956,18 @@ i(279142);	-- Intact Spine Segment
 i(263519);	-- Snake Oil
 i(284577);	-- Stinging Nettle
 i(284578);	-- Untainted Wicker
+
+------------------
+-- PATCH 12.2.0 --
+------------------
+i(287079);	-- Ashes of a Dead World
+i(289566);	-- Azerite-Hardened Chitin
+i(289571);	-- Dust of Memory
+i(289577);	-- Fading Elemental Nucleus
+i(289564);	-- Flickering Ethereal Essence
+i(289572);	-- Half-Eaten Insect Chyme
+i(289565);	-- Hewn Crystal Shard
+i(289573);	-- Shed Chitin Scrap
+i(289581);	-- Smoothed Calculus
+i(286715);	-- Singular Sock
+i(286709);	-- Whispers of a Forgotten Sky

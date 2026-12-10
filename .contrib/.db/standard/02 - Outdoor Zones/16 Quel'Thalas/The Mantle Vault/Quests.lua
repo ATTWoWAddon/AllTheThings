@@ -99,6 +99,8 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 					qg = 262415,	-- Orweyna
 					coord = { 52.9, 81.0, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				}),
+			}),
+			header(HEADERS.AchCriteria, 62397.02, {	-- Search for the Thraegar
 				q(96827, {	-- Required Update
 					sourceQuests = {
 						95725,	-- Secure the Area!
@@ -140,7 +142,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				}),
 				--
 			}),
-			--header(HEADERS.AchCriteria, 62397.02, { }),	-- Search for the Thraegar
 			--header(HEADERS.AchCriteria, 62397.03, { }),	-- Why We Fight
 			--header(HEADERS.AchCriteria, 62397.04, { }),	-- Darkest Night
 			--header(HEADERS.AchCriteria, 62397.05, { }),	-- Dawn of the Worldsoul
@@ -161,6 +162,30 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 					sourceQuest = 98130,	-- Blood from the Soul
 					qg = 264116,	-- Lamplighter Pauldrons
 					coord = { 84.1, 18.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+				q(96235, {	-- Light Diminished
+					sourceQuest = 96234,	-- Fading Light
+					qg = 264085,	-- Findan Laght
+					coord = { 86.6, 13.7, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					qi = 273306,	-- Findan's Tinderbox (PQI!)
+				}),
+				q(96236, {	-- His Final Request
+					sourceQuest = 96235,	-- Light Diminished
+					qg = 264325,	-- Findan Laght
+					coord = { 86.6, 13.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+				q(96237, {	-- A Twinkling Star
+					sourceQuest = 96236,	-- His Final Request
+					qg = 264383,	-- Syndil Laght
+					coord = { 55.6, 88.4, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					groups = {
+						o(650354, {	-- Pile of Rocks
+							coord = { 89.1, 38.6, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+							groups = { i(273657) },	-- Pile of Rocks (QI!)
+						}),
+						--
+						i(288249),	-- Syndil's Weavercloth Cloak
+					},
 				}),
 			}),
 			--header(HEADERS.AchCriteria, 62515.06, { }),	-- The Earthwound
@@ -221,6 +246,28 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 			}),
 			--header(HEADERS.AchCriteria, 62515.08, { }),	-- Deep Negotiation
 			--header(HEADERS.AchCriteria, 62515.09, { }),	-- Stonewar
+		}),
+		header(HEADERS.Spell, 1302226, {	-- Kyanaxx
+			q(100129, {	-- The Core of Kyanaxx
+				description = "Although you can obtain this QS and start the quest at any point, you must complete 'The Earthwound' questline in order to progress through.",
+				--sourceQuest = XXXXX,	-- TODO: Final quest of 'The Earthwound' questline
+				--sourceQuestNumRequired = 0,	-- Read description. This is here so that quest does not trigger a report but still displays the required quest.
+				qs = 290287,	-- Core of Kyanaxx (QS!)
+				maps = { MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			}),
+		}),
+		n(SPECIAL, {
+			q(98732, {	-- Unto the Light
+				sourceQuest = 98130,	-- Blood from the Soul
+				qg = 279745,	-- Lord Grayson Shadowbreaker
+				coord = { 63.8, 25.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				groups = {
+					i(290347),	-- Vanguard of Light's Tabard (COSMETIC!)
+					o(716663, {	-- Blade of House Shadowbreaker
+						i(290285),	-- Blade of House Shadowbreaker (QI!)
+					}),
+				},
+			}),
 		}),
 	}),
 });

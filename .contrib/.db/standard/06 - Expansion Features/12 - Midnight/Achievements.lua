@@ -411,9 +411,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 			}),
 			ach(63473, {	-- Sssensational!
 				timeline = { ADDED_12_1_0 },
-				groups = {
-					iensemble(279997),	-- Insidious Venomstone (CI!)
-				},
+				groups = { iensemble(279997) },	-- Insidious Venomstone (CI!)
+			}),
+			-- Season 3
+			ach(64724, {	-- Midnight Season 3: Catalyst Unbound
+				timeline = { ADDED_12_2_0 },
 			}),
 		},
 	}),

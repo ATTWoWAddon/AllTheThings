@@ -20,7 +20,9 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				{ 92.9, 35.7, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 			},
 		}),
-		ach(63214),	-- Journey to the Center of Azeroth
+		ach(63214, {	-- Journey to the Center of Azeroth
+			i(291498),	-- Bloodgem Hunter (MOUNT!)
+		}),
 		ach(63388, {	-- Liminal Spaces
 			--iensemble(XXXXXX),	-- Liminal Vestments
 		}),

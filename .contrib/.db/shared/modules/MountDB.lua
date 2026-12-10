@@ -2616,9 +2616,11 @@ i(287092, 1321944);	-- Winterrrgl's Pine-Powered Candy Cane Contraption
 -- PATCH 12.2.0 --
 ------------------
 i(277523, 1302222);	-- Azerite-Infused Drake
+i(291498, 1332376);	-- Bloodgem Hunter
 i(289794, 1329679);	-- Crystalwing Screecher
 i(221852, 447466);	-- Pinky the Mole
 i(276461, 1299727);	-- Radiant Woundshard
+i(287533, 1299728);	-- Remade Crystalline Elemental
 i(223500, 449260);	-- Waxter
 --- UNSORTED ---
 i(0, 1329673);	-- Azerite Comet
@@ -2637,7 +2639,6 @@ i(0, 1329211);	-- Primeval Azerite Golem
 i(284389, 1316063);	-- Primeval Venomwing
 i(277524, 1302232);	-- Radiant Core Drake
 i(276463, 1299729);	-- Raging Bloodshard
-i(287533, 1299728);	-- Remade Crystalline Elemental
 i(0, 1299731);	-- Sanctified Bonewarden
 i(276422, 1299648);	-- Soulfire Pegasus
 i(288956, 1327233);	-- Spawn of Quicksilver
