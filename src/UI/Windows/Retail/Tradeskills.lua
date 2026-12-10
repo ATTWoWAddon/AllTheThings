@@ -91,6 +91,16 @@ do -- TradeSkill Functionality
 		end
 		-- Hunter Only (Beast Training)
 		if app.ClassIndex == 3 then cache[261] = 1; end
+		-- Skills which aren't professions but are learned as a spell (e.g. Riding and the racial riding skills such as
+		-- Undead Horsemanship (554 => 10906)), so that Things requiring them count the skill as known
+		local skillToSpell, IsSpellKnownHelper = app.SkillDB.SkillToSpell, app.IsSpellKnownHelper;
+		if skillToSpell and IsSpellKnownHelper then
+			for skillID,spellID in pairs(skillToSpell) do
+				if not cache[skillID] and IsSpellKnownHelper(spellID) then
+					cache[skillID] = true;
+				end
+			end
+		end
 		-- app.PrintDebug("RefreshTradeSkillCache");
 		local prof1, prof2, archaeology, fishing, cooking, firstAid = GetProfessions();
 		for i,j in ipairs({prof1 or 0, prof2 or 0, archaeology or 0, fishing or 0, cooking or 0, firstAid or 0}) do
