@@ -3403,7 +3403,7 @@ qo(1,{coords={
 q(6625,{coords={
 [1455]={{54.8,58.6}}},isBreadcrumb=1,learnedAt=225,lvl=35,nextQuests={6624},qgs={5150},r=2,requireSkill=129}),
 q(1168,{coords={
-[1445]={{37.2,31.4}}},lvl=37,qgs={4502},r=1,g={
+[1445]={{37.2,31.4}}},lvl=38,qgs={4502},r=1,g={
 qo(1,{providers={{"n",4329}}}),
 qo(2,{providers={{"n",4331}}}),
 qo(3,{providers={{"n",4328}}}),

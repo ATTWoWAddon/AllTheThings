@@ -170,7 +170,7 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				qg = 4502,	-- Tharg
 				coord = { 37.2, 31.4, MAP.DUSTWALLOW_MARSH },
 				races = HORDE_ONLY,
-				lvl = 37,
+				lvl = 38,
 				groups = {
 					objective(1, {	-- 0/15 Firemane Scout slain
 						provider = { "n", 4329 },	-- Firemane Scout
