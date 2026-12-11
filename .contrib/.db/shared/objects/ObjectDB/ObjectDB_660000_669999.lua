@@ -1107,6 +1107,22 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "亂放的包裹",
 		},
 	},
+[660984] = {
+		readable = "Fel-Tainted Journal",
+		text = {
+			en = "Fel-Tainted Journal",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [660985] = {
 		readable = "Ulantu's Scout Pack",
 		model = 5975174,

@@ -1558,7 +1558,18 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						provider = { "i", 269244 },	-- Calcified Excrement
 					}),
 					objective(3, {	-- 0/5 Warped Metal Scrap
-						provider = { "i", 269246 },	-- Warped Metal Scrap
+						providers = {
+							{ "i", 269246 },	-- Warped Metal Scrap
+							{ "o", 638767 },	-- Rusting Metal Chunk
+						},
+						coords = {
+							{ 48.2, 31.4, MAP.MOUNT_HYJAL },
+							{ 49.0, 41.3, MAP.MOUNT_HYJAL },
+							{ 49.2, 35.4, MAP.MOUNT_HYJAL },
+							{ 54.0, 33.6, MAP.MOUNT_HYJAL },
+							{ 55.2, 41.3, MAP.MOUNT_HYJAL },
+							{ 58.0, 34.5, MAP.MOUNT_HYJAL },
+						},
 					}),
 					i(275688),	-- Power Recycler
 				},
@@ -2410,6 +2421,15 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					{ 51.4, 72.6, MAP.MOUNT_HYJAL },
 					{ 51.5, 72.5, MAP.MOUNT_HYJAL },
 					{ 52.0, 72.2, MAP.MOUNT_HYJAL },
+				},
+			}),
+		}),
+		n(TREASURES, {
+			o(660984, {	-- Fel-Tainted Journal
+				coord = { 42.7, 71.5, MAP.MOUNT_HYJAL },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				groups = {
+					i(277533),	-- Fel Tainted Journal
 				},
 			}),
 		}),

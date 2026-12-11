@@ -328,6 +328,22 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[638767] = {
+		readable = "Rusting Metal Chunk",
+		text = {
+			en = "Rusting Metal Chunk",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [638873] = {
 		readable = "Orb of Translocation",
 		model = 6024535,

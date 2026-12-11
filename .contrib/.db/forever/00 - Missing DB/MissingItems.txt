@@ -6947,7 +6947,6 @@ i(277503),	-- Scroll of Imbue Spellbreak
 i(277504),	-- Scroll of Wit
 i(277518),	-- Last Week's Ration
 i(277519),	-- Nelanna's Enchanted Jewel
-i(277533),	-- Fel Tainted Journal \\ Fel Tained Journal
 i(277555),	-- Monster - Shield, Skyborne (Gray)
 i(277648),	-- Stormwind Library Card
 i(277649),	-- Undercity Library Card
