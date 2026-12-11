@@ -451,11 +451,16 @@ do
 	local UseParentAchievementValueKeys = {
 		"c", "classID", "races", "r", "u", "phase", "e", "sr", "pb", "pvp", "requireSkill"
 	}
+	-- Criteria can be used (e.g. by a profession window or another addon's tooltip) before ATT has finished loading
+	-- its database, when the Achievement can't be found yet: don't report it as missing until then
+	local IsATTReady
+	app.AddEventHandler("OnReady", function() IsATTReady = true end)
 	local function GetParentAchievementInfo(t, key, _t)
 		-- if the Achievement data was already cached, but the criteria is still getting here
 		-- then the Achievement's data field was nil
 		if t._cached then return end
 		local id = t.achievementID
+		if not IsATTReady then return end
 		local achievement = QuickAchievementCache[id]
 		if achievement then
 			-- copy parent Achievement field re-mappings
