@@ -307,12 +307,15 @@ end
 -- Items which aren't in the item cache yet have no vendor price, so the Maximum Above Vendor Price can't be
 -- applied to them until they load: the window refreshes once they have.
 local AuctionsWindow;
-local PendingVendorPrices, VendorPriceRefreshQueued = {}, nil;
+-- Each item is only waited for once: items the game can't load (it answers with success = false, or loads them
+-- without a vendor price) would otherwise queue a refresh on every Update and keep the window refreshing forever.
+local PendingVendorPrices, RequestedVendorPrices, VendorPriceRefreshQueued = {}, {}, nil;
 local VendorPriceFrame = CreateFrame("Frame");
 VendorPriceFrame:RegisterEvent("GET_ITEM_INFO_RECEIVED");
-VendorPriceFrame:SetScript("OnEvent", function(_, _, itemID)
+VendorPriceFrame:SetScript("OnEvent", function(_, _, itemID, success)
 	if not itemID or not PendingVendorPrices[itemID] then return end
 	PendingVendorPrices[itemID] = nil;
+	if not success or not select(11, GetItemInfo(itemID)) then return end
 	if VendorPriceRefreshQueued or not AuctionsWindow then return end
 	VendorPriceRefreshQueued = true;
 	C_Timer.After(0.5, function()
@@ -326,7 +329,10 @@ local function GetMaximumPriceForItem(itemID)
 	if MaximumAboveVendor >= GoldCap or not itemID then return MaximumPrice, true; end
 	local vendorPrice = select(11, GetItemInfo(itemID));
 	if not vendorPrice then
-		PendingVendorPrices[itemID] = true;
+		if not RequestedVendorPrices[itemID] then
+			RequestedVendorPrices[itemID] = true;
+			PendingVendorPrices[itemID] = true;
+		end
 		return math_min(MaximumPrice, MaximumAboveVendor), false;
 	end
 	return math_min(MaximumPrice, vendorPrice + MaximumAboveVendor), true;
