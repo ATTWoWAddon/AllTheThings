@@ -1057,6 +1057,22 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "儀式火焰",
 		},
 	},
+[660773] = {
+		readable = "Crystal-Encased Bounty",
+		text = {
+			en = "Crystal-Encased Bounty",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [660930] = {
 		readable = "Pile of Complicated Parts",
 		model = 999889,
