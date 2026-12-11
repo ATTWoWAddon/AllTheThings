@@ -1704,10 +1704,13 @@ local function LockedAsBreadcrumb(t)
 end
 app.LockedAsQuest = LockedAsQuest;
 local function QuestWithReputationDescription(t)
-	if app.Settings.Collectibles.Reputations then
-		local factionID = t.maxReputation[1];
-		local faction = app.LookupFactionData(factionID)
-		return L.ITEM_GIVES_REP .. faction.name.."'"
+	-- (objects built from this one, e.g. for another addon's tooltip, can lack the maxReputation the variant was chosen for)
+	local maxReputation = t.maxReputation
+	if maxReputation and app.Settings.Collectibles.Reputations then
+		local faction = app.LookupFactionData(maxReputation[1])
+		if faction and faction.name then
+			return L.ITEM_GIVES_REP .. faction.name.."'"
+		end
 	end
 end
 -- Basically anything in ATT which has QuestID needs to also support being Locked...
