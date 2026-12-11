@@ -14,7 +14,10 @@ instanceroot(2981, {	-- Hyjal Summit
 			ach(62034),	-- Conqueror of the Wilds
 		}),
 		n(QUESTS, {
-
+			q(93314, {	-- The Gods of the Summit
+				-- TODO: qg = ,	-- Jereman <Wild God> (raid NPC, ID unknown)
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 		}),
 		e(3337, {	-- Bandalar, Summit Guardian
 			creatureID = 249790,
