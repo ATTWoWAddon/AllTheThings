@@ -75,6 +75,13 @@ maproot(KHAZ_ALGAR, KARESH, {
 						provider = { "n", 238016 },	-- Ba'eth
 						coord = { 57.6, 58.1, KARESH_TAZAVESH },
 						groups = {
+							objective(2, {	-- 0/1 Xy'guts slain
+								provider = { "n", 243301 },	-- Xy'guts
+								coord = { 46.6, 36.8, KARESH_TAZAVESH },
+							}),
+							objective(3, {	-- 0/10 Missing Imports
+								provider = { "i", 242535 },	-- Missing Imports
+							}),
 							i(242535, {	-- Missing Imports (QI!)
 								coord = { 46.8, 35.7, KARESH_TAZAVESH },
 								providers = {
@@ -92,26 +99,83 @@ maproot(KHAZ_ALGAR, KARESH, {
 						provider = { "n", 238016 },	-- Ba'eth
 						coord = { 57.6, 58.1, KARESH_TAZAVESH },
 						groups = {
-							i(242667),	-- Ba'key's Special Cookie (QI!)
-							i(242708),	-- Box of Cookies (QI!)
+							objective(2, {	-- 0/1 Ba'key's Special Cookie
+								provider = { "i", 242667 },	-- Ba'key's Special Cookie
+							}),
+							objective(5, {	-- 0/1 Box of Cookies
+								provider = { "i", 242708 },	-- Box of Cookies
+							}),
+							objective(7, {	-- 0/1 Zo'Fyne slain
+								provider = { "n", 235643 },	-- Zo'Fyne
+								coord = { 52.0, 52.4, KARESH_TAZAVESH },
+							}),
+							objective(9, {	-- 0/1 Xy'low slain
+								provider = { "n", 243747 },	-- Xy'low
+								coord = { 53.6, 41.4, KARESH_TAZAVESH },
+							}),
+							objective(10, {	-- 0/1 Ba'kajanai slain
+								provider = { "n", 243743 },	-- Ba'kajanai
+								coord = { 45.6, 37.8, KARESH_TAZAVESH },
+							}),
+							objective(11, {	-- 0/1 Ba'key slain
+								provider = { "n", 243752 },	-- Ba'key
+								coord = { 42.8, 37.0, KARESH_TAZAVESH },
+							}),
+							objective(12, {	-- 0/1 Collector Galzi slain
+								provider = { "n", 243764 },	-- Collector Galzi
+								coord = { 43.0, 39.8, KARESH_TAZAVESH },
+							}),
+							objective(13, {	-- 0/1 Mo'tow slain
+								provider = { "n", 244220 },	-- Mo'tow
+								coord = { 53.6, 53.8, KARESH_TAZAVESH },
+							}),
 						},
 					}),
 					q(90747, {	-- The Wrong Bluecephalus
 						sourceQuests = { 90729 },	-- Win-Win Situation
 						provider = { "n", 243291 },	-- Xy'dax
 						coord = { 46.9, 36.8, KARESH_TAZAVESH },
+						groups = {
+							objective(3, {	-- 0/1 Ba'key's Special Cookie
+								provider = { "i", 242667 },	-- Ba'key's Special Cookie
+							}),
+							objective(4, {	-- 0/1 Box of Cookies
+								provider = { "i", 242708 },	-- Box of Cookies
+							}),
+						},
 					}),
 					q(90773, {	-- Meat My Business
 						sourceQuests = { 90747 },	-- The Wrong Bluecephalus
 						provider = { "n", 243926 },	-- Chef Xy'Zin
 						coord = { 48.3, 41.5, KARESH_TAZAVESH },
 						groups = {
-							i(242794),	-- Dustback Flank (QI!)
-							i(243053),	-- Expired Luck Potion (QI!)
-							i(242796),	-- Siltwing Tail (QI!)
-							o(536867, {	-- Swoopwing Egg
-								i(242797),	-- Swoopwing Egg (QI!)
+							objective(1, {	-- 0/12 Dustback Flank
+								provider = { "i", 242794 },	-- Dustback Flank
+								crs = {
+									230293,	-- Dustback Burrower
+									241360,	-- Dustback Burrower
+								},
 							}),
+							objective(2, {	-- 0/5 Siltwing Tail
+								provider = { "i", 242796 },	-- Siltwing Tail
+								crs = {
+									230906,	-- Siltwing Hunter
+									241363,	-- Siltwing Hunter
+								},
+							}),
+							objective(3, {	-- 0/5 Swoopwing Eggs
+								providers = {
+									{ "i", 242797 },	-- Swoopwing Eggs
+									{ "o", 536867 },	-- Swoopwing Egg
+								},
+							}),
+							objective(4, {	-- 0/1 Ba'key's Special Cookie
+								provider = { "i", 242667 },	-- Ba'key's Special Cookie
+							}),
+							objective(5, {	-- 0/1 Box of Cookies
+								provider = { "i", 242708 },	-- Box of Cookies
+							}),
+							i(243053),	-- Expired Luck Potion (QI!)
 						},
 					}),
 					q(90770, {	-- The Grift
@@ -119,11 +183,31 @@ maproot(KHAZ_ALGAR, KARESH, {
 						provider = { "n", 243915 },	-- Griftah
 						coord = { 48.7, 41.5, KARESH_TAZAVESH },
 						groups = {
-							i(243050),	-- Backfire Wish Bracelet (QI!)
-							i(243054),	-- Coin of Endless Debt (QI!)
-							i(243055),	-- Mismatched Shoes of Balance (QI!)
-							o(537690, {	-- Prosperity Pebble
-								i(243049),	-- Prosperity Pebble (QI!)
+							objective(2, {	-- 0/10 Prosperity Pebble
+								providers = {
+									{ "i", 243049 },	-- Prosperity Pebble
+									{ "o", 537690 },	-- Prosperity Pebble
+								},
+							}),
+							objective(3, {	-- 0/3 Backfire Wish Bracelet
+								provider = { "i", 243050 },	-- Backfire Wish Bracelet
+							}),
+							objective(4, {	-- 0/1 Expired Luck Potion
+								provider = { "i", 243053 },	-- Expired Luck Potion
+								coord = { 56.2, 21.4, KARESH },
+								cr = 243044,	-- Unraveled Energy Broker
+							}),
+							objective(5, {	-- 0/1 Mismatched Shoes of Balance
+								provider = { "i", 243055 },	-- Mismatched Shoes of Balance
+								crs = {
+									242517,	-- Shadowed Fateshaper
+									245706,	-- Shadowguard Fatestealer
+								},
+							}),
+							objective(6, {	-- 0/1 Coin of Endless Debt
+								provider = { "i", 243054 },	-- Coin of Endless Debt
+								coord = { 26.8, 37.4, KARESH_TAZAVESH },
+								cr = 242525,	-- Untethered Rampager
 							}),
 						},
 					}),

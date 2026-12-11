@@ -486,36 +486,119 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},FILTERFUNC_questID,{
 				q(86872, {	-- Phase Diving: Experimental Extermination
 					coord = { 52.8, 61.7, KARESH },
+					groups = {
+						objective(2, {	-- 0/1 Ride the S.P.H.E.R.E.
+							provider = { "o", 508145 },	-- Ride the S.P.H.E.R.E.
+							coord = { 53.7, 63.6, KARESH },
+						}),
+					},
 				}),
 				q(85864, {	-- Phase Diving: Fractured Laacunite
 					coord = { 55.2, 26.5, KARESH },
 					groups = {
-						i(232612),	-- Laacunite Shard (QI!)
+						objective(2, {	-- 0/40 Laacunite Shard
+							provider = { "i", 232612 },	-- Laacunite Shard
+						}),
+						objective(3, {	-- 0/50 Phase Crystal slain
+							provider = { "n", 236062 },	-- Phase Crystal
+						}),
 					},
 				}),
 				q(88904, {	-- Phase Diving: It Could Be Anything
 					coord = { 68.6, 31.7, KARESH },
+					groups = {
+						objective(2, {	-- 0/1 Interact with the Puzzle Box
+							provider = { "n", 240243 },	-- Puzzle Box
+						}),
+						objective(4, {	-- 0/1 Enigma Solved - Complete
+							provider = { "n", 110005 },	-- Puzzle Complete
+						}),
+						objective(5, {	-- 0/1 Phase Disruptor
+							provider = { "i", 238296 },	-- Phase Disruptor
+						}),
+					},
 				}),
 				q(89291, {	-- Phase Diving: Oath-Breaker Desamirah
 					coord = { 43.7, 25.9, KARESH },
+					groups = {
+						objective(2, {	-- 0/1 Oath-Breaker Desamirah slain
+							provider = { "n", 241384 },	-- Oath-Breaker Desamirah
+							coord = { 43.6, 26.2, KARESH },
+						}),
+					},
 				}),
 				q(88902, {	-- Phase Diving: Restless Souls
 					coord = { 51.2, 66.4, KARESH },
+					groups = {
+						objective(2, {	-- 0/15 Restless souls slain
+							providers = {
+								{ "n", 240130 },	-- Untethered Soul
+								{ "n", 240131 },	-- Consumed Soul
+								{ "n", 240134 },	-- Arcane Soul
+							},
+							coords = {
+								{ 51.8, 67.8, KARESH },
+								{ 51.0, 66.8, KARESH },
+								{ 51.6, 66.4, KARESH },
+							},
+						}),
+					},
 				}),
 				q(89288, {	-- Phase Diving: Riftbreaker Tza'akir
 					coord = { 47.9, 15.9, KARESH },
+					groups = {
+						objective(2, {	-- 0/1 Riftbreaker Tza'akir slain
+							provider = { "n", 241383 },	-- Riftbreaker Tza'akir
+							coord = { 47.8, 15.4, KARESH },
+						}),
+					},
 				}),
 				q(86869, {	-- Phase Diving: Shan'dorah Saboteurs
 					coord = { 58.9, 28.7, KARESH },
+					groups = {
+						objective(2, {	-- 0/100% Sabotage thwarted
+							providers = {
+								{ "n", 237233 },	-- Phaseblade Saboteur
+								{ "n", 237302 },	-- Phasewalker Adept
+								{ "o", 508124 },	-- 
+								{ "o", 507956 },	-- 
+							},
+							coords = {
+								{ 60.4, 29.4, KARESH },
+								{ 60.0, 28.8, KARESH },
+								{ 60.0, 29.0, KARESH },
+								{ 60.2, 28.5, KARESH },
+							},
+						}),
+					},
 				}),
 				q(85863, {	-- Phase Diving: Strange Storms
 					coord = { 75.4, 49.0, KARESH },
 				}),
 				q(86429, {	-- Phase Diving: The Bound Unbound
 					coord = { 80.2, 49.8, KARESH },
+					groups = {
+						objective(2, {	-- 0/100% Release spirits
+							providers = {
+								{ "n", 234896 },	-- Untethered Spellweaver
+								{ "n", 234894 },	-- Untethered Lasher
+								{ "n", 234897 },	-- Untethered Voidshade
+							},
+							coords = {
+								{ 77.4, 48.4, KARESH },
+								{ 78.0, 49.0, KARESH },
+							},
+						}),
+					},
 				}),
 				q(86821, {	-- Phase Diving: Unmoored and Unwell
 					coord = { 78.8, 32.4, KARESH },
+					groups = {
+						objective(2, {	-- 0/8 Unmoored Phased Diver stabilized
+							provider = { "n", 237208 },	-- Unmoored Phase Diver
+							coord = { 78.2, 32.4, KARESH },
+						}),
+					},
 				}),
 				n(SPECIAL, {
 				}),

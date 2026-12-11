@@ -57,6 +57,16 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				q(88916),	-- Radiant Incursion: Sureki's End
 				q(88711, {	-- Radiant Incursion: Toxins and Pheromones
 					groups = {
+						objective(1, {	-- 0/100% Sureki forces disrupted
+							providers = {
+								{ "n", 239562 },	-- Sureki Harvest Guard
+								{ "n", 239563 },	-- Sureki Harvest Drone
+								{ "n", 239564 },	-- Sureki Spore Keeper
+								{ "n", 240637 },	-- Sureki Valley Warder
+								{ "n", 241227 },	-- Dissenter Glaivefur <Order of Night>
+								{ "o", 523539 },	-- 
+							},
+						}),
 						o(529289, {	-- Spore Sample
 							i(240215),	-- Fungal Sample (QI!)
 						}),
