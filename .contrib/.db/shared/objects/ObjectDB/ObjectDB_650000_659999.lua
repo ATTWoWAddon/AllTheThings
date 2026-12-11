@@ -50,6 +50,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [650354] = {
 		readable = "Pile of Rocks",
+		model = 4052079,
 		text = {
 			en = "Pile of Rocks",
 			-- TODO: de = "",
@@ -5882,6 +5883,22 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Worn Tablet",
 			cn = "Worn Tablet",
 			tw = "磨損的石板",
+		},
+	},
+[654593] = {
+		readable = "Lost Azerite Pebble",
+		text = {
+			en = "Lost Azerite Pebble",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
 		},
 	},
 [654618] = {

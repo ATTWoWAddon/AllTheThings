@@ -334,6 +334,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [642806] = {
 		readable = "Voidglass Crystal",
+		model = 6026259,
 		text = {
 			en = "Voidglass Crystal",
 			-- TODO: de = "",
@@ -598,6 +599,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [644905] = {
 		readable = "Void Locker",
+		model = 6210898,
 		text = {
 			en = "Void Locker",
 			-- TODO: de = "",
@@ -631,6 +633,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [644908] = {
 		readable = "Ancient Construct Tome",
+		model = 5464686,
 		text = {
 			en = "Ancient Construct Tome",
 			-- TODO: de = "",
@@ -647,6 +650,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [644910] = {
 		readable = "Last Light in the Dark",
+		model = 5335667,
 		text = {
 			en = "Last Light in the Dark",
 			-- TODO: de = "",
@@ -663,6 +667,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [644911] = {
 		readable = "Titan Watcher's Head",
+		model = 4539352,
 		text = {
 			en = "Titan Watcher's Head",
 			-- TODO: de = "",
