@@ -1016,6 +1016,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Hailspite Frostmoss
 						provider = { "i", 278091 },	-- Hailspite Frostmoss
+						cr = 269213,	-- Hailspite
 					}),
 					i(281279),	-- Hailgiant's Fists
 					i(281280),	-- Mountain Climbers
@@ -1119,6 +1120,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/18 Wormwing Pinfeather
 						provider = { "i", 268997 },	-- Wormwing Pinfeather
+						crs = {
+							249220,	-- Wormwing Harpy
+							249221,	-- Wormwing Windwitch
+							249222,	-- Wormwing Ambusher
+							249223,	-- Wormwing Fledgling
+							260826,	-- Zarrat Wormwing
+							249473,	-- Sarinnia Wormwing
+						},
 					}),
 				},
 			}),
@@ -1246,6 +1255,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/12 Felhound Spike
 						provider = { "i", 276100 },	-- Felhound Spike
+						cr = 249230,	-- Defiling Hound
 					}),
 				},
 			}),
@@ -1688,6 +1698,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/6 Ephemeral Essence
 						provider = { "i", 271220 },	-- Ephemeral Essence
+						cr = 249230,	-- Defiling Hound
 					}),
 				},
 			}),
@@ -1712,6 +1723,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Omnuron's Spear
 						provider = { "i", 268998 },	-- Omnuron's Spear
+						crs = {
+							260826,	-- Zarrat Wormwing
+							263919,	-- Searshrike Wormwing
+						},
 					}),
 				},
 			}),
@@ -1735,6 +1750,12 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Drop of Stolen Life
 						provider = { "i", 272973 },	-- Drop of Stolen Life
+						crs = {
+							249247,	-- Forgotten Soldier
+							249228,	-- Fleshflay Ravener
+							249226,	-- Death Wailer
+							267125,	-- Fleshflayer Ravener
+						},
 					}),
 				},
 			}),
@@ -2265,6 +2286,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/4 Missing Mail
 						provider = { "i", 258323 },	-- Missing Mail
+						cr = 7458,	-- Ice Thistle Yeti
 					}),
 				},
 			}),
@@ -2373,6 +2395,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/5 Intact Owl Body
 						provider = { "i", 262816 },	-- Intact Owl Body
+						crs = {
+							249053,	-- Hyjal Owl
+							261914,	-- Tainted Hyjal Owl
+						},
 					}),
 				},
 			}),
@@ -2384,6 +2410,13 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/16 Enchanted Harpy Amulet
 						provider = { "i", 263028 },	-- Enchanted Harpy Amulet
+						crs = {
+							249220,	-- Wormwing Harpy
+							249221,	-- Wormwing Windwitch
+							249222,	-- Wormwing Ambusher
+							260826,	-- Zarrat Wormwing
+							263919,	-- Searshrike Wormwing
+						},
 					}),
 				},
 			}),
