@@ -1550,6 +1550,7 @@ localize(ObjectNames, {
 	[175566] = "Erba Tenebrosa",
 	[175586] = "Carro di Jaron",
 	[175587] = "Cassa Danneggiata",
+	[175588] = "Uovo del Ragno dei Bastioni",
 	[175606] = "Uovo del Ragno dei Bastioni",
 	[175629] = "Rifornimenti di Jaron",
 	[175785] = "Documenti Incospicui",

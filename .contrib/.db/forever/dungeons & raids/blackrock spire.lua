@@ -334,6 +334,7 @@ instanceroot(229, {	-- Blackrock Spire
 					objective(1, {	-- 0/15 Spire Spider Egg
 						providers = {
 							{ "i",  12530 },	-- Spire Spider Egg
+							{ "o", 175588 },	-- Spire Spider Egg
 							{ "o", 175606 },	-- Spire Spider Egg
 						},
 						description = "Interacting with a spider egg may spawn baby spiders, beware!",

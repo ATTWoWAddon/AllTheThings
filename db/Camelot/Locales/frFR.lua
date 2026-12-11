@@ -1894,6 +1894,7 @@ localize(ObjectNames, {
 	[175566] = "Herbe des ténèbres",
 	[175586] = "Chariot de Jaron",
 	[175587] = "Caisse endommagée",
+	[175588] = "Œuf d'araignée du pic",
 	[175606] = "Œuf d'araignée du pic",
 	[175621] = "Autel des offrandes d'Urok",
 	[175629] = "Fournitures de Jaron",

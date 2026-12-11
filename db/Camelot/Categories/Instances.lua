@@ -1891,7 +1891,7 @@ q(6570,{coords={
 i(16787,{f=51,spellID=19937})}}),
 q(4862,{coords={
 [1428]={{65.8,22}}},lvl=55,qgs={10260},g={
-qo(1,{description="Interacting with a spider egg may spawn baby spiders, beware!",providers={{"i",12530},{"o",175606}}}),
+qo(1,{description="Interacting with a spider egg may spawn baby spiders, beware!",providers={{"i",12530},{"o",175588},{"o",175606}}}),
 p(90,{itemID=12529,npcID=10598,spellID=16450})}}),
 q(84377,{awp=16001,description="Turning this quest in will cause the Might of Stormwind world buff to drop for those in Stormwind City.",lvl=60,qss={227911},r=2}),
 q(97883,{awp=16001,coords={

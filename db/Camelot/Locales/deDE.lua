@@ -1890,6 +1890,7 @@ localize(ObjectNames, {
 	[175566] = "Düsterkraut",
 	[175586] = "Jarons Wagen",
 	[175587] = "Beschädigte Kiste",
+	[175588] = "Spitzenspinnenei",
 	[175606] = "Spitzenspinnenei",
 	[175621] = "Uroks Tributhaufen",
 	[175629] = "Jarons Ladung",

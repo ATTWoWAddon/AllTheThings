@@ -1033,6 +1033,7 @@ MobileDB.GameObject = {
 	[152621] = true,	-- Azsharite Formation (q:14370)
 	[152622] = true,	-- Azsharite Formation (q:14370)
 	[152631] = true,	-- Azsharite Formation (q:14370)
+	[153454] = true,	-- Solid Chest
 	[153464] = true,	-- Large Solid Chest
 	[154357] = true,	-- Glinting Mud (q:26508)
 	[161460] = true,	-- The Shadowforge Lock

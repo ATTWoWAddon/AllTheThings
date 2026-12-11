@@ -1145,6 +1145,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				coords = {
 					{ 29.6, 60.6, MAP.TANARIS },
 					{ 30.6, 70.9, MAP.TANARIS },
+					{ 29.9, 73.7, MAP.TANARIS },
 				},
 				lvl = 40,
 				groups = {

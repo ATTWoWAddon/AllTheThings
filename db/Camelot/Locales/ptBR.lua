@@ -1829,6 +1829,7 @@ localize(ObjectNames, {
 	[175566] = "Erva-do-emo",
 	[175586] = "Carroça de Jaron",
 	[175587] = "Caixote Danificado",
+	[175588] = "Ovo de Aranha do Pináculo",
 	[175606] = "Ovo de Aranha do Pináculo",
 	[175629] = "Suprimentos do Jaron",
 	[175708] = "Caixote de Suprimentos da Encruzilhada",

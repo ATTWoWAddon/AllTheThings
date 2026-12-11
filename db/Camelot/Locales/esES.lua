@@ -1977,6 +1977,7 @@ localize(ObjectNames, {
 	[175566] = "Hierba luminiscente",
 	[175586] = "Carro de Jaron",
 	[175587] = "Cajón dañado",
+	[175588] = "Huevo de araña de la cumbre",
 	[175606] = "Huevo de araña de la cumbre",
 	[175621] = "Pila de tributo a Urok",
 	[175629] = "Suministros de Jaron",
