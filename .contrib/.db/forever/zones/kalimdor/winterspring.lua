@@ -95,13 +95,6 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					i(275971),	-- Initiate's Signet of Vigilance
 				},
 			}),
-			q(6605, {	-- A Strange One
-				qg = 11755,	-- Harlo Wigglesworth
-				coord = { 61.0, 38.4, MAP.WINTERSPRING },
-				races = HORDE_ONLY,
-				isBreadcrumb = true,
-				lvl = 49,
-			}),
 			q(8798, {	-- A Yeti of Your Own
 				sourceQuest = 5163,	-- Are We There, Yeti? (3/3)
 				qg = 10305,	-- Umi Rumplesnicker

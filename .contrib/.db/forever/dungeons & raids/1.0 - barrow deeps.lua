@@ -32,6 +32,7 @@ instanceroot(78790, {	-- Barrow Deeps
 			i(278958),	-- Greatbear Legguards
 			i(278947),	-- Hands of the Ancestors
 			i(278962),	-- Omenfur Pelt
+			i(278959),	-- Skyhowl Spaulder
 			i(278668),	-- The Tangleclaw
 			i(278963),	-- Totem of Elders
 			i(279497),	-- Warbelt of the Wildlord
@@ -42,6 +43,7 @@ instanceroot(78790, {	-- Barrow Deeps
 			i(278934),	-- Dreadspun Legwraps
 			i(278664),	-- Gallowsbough
 			i(278942),	-- Gravesilk Mantle
+			i(278936),	-- Mask of the Dreadmother
 			i(278935),	-- Scarletfang Vest
 			i(278939),	-- The Hanging Thread
 			i(278660),	-- Twin Fang Mantle
@@ -58,14 +60,21 @@ instanceroot(78790, {	-- Barrow Deeps
 			i(278919),	-- Pulsewalker Boots
 			i(278921),	-- Ring of Violet Diamonds
 			i(278614),	-- Strataspike
+			i(278920),	-- Talusguard Legplates
 			i(279494),	-- Vambraces of Echoing Stone
 		}),
 		n(259866, {	-- Well of Sorrow
 			i(278931),	-- Breastplate of the Drowned Moon
 			i(277178),	-- Corrupted Sorrowful Shard
 			i(278661),	-- Hexcalibur
+			i(279495),	-- Leggings of Overwhelming Power
+			i(278928),	-- Manaflow Bracers
+			i(278929),	-- Moonmist Mask
 			i(278927),	-- Purified Loop
 			i(278933),	-- Riptide Pendant
+			i(278667),	-- Sorrow's Reflection
+			i(278930),	-- Stillwater Striders
+			i(278932),	-- Undertow Legplates
 		}),
 		n(259867, {	-- Chillhowl
 			i(278607),	-- Auroral Epaulets

@@ -299,21 +299,24 @@ instanceroot(2981, {	-- Hyjal Summit
 		e(3349, {	-- The Wild King
 			creatureID = 250079,	-- Valdrus Blackthorne
 			groups = {
+				i(280207),	-- Amalgamation Splitter
 				i(279026, {	-- Corrupted Chestguard of the Harbinger
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
 				i(279025, {	-- Corrupted Chestguard of the Sentinel
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
-				i(279024, {	-- Corrupted Chestguard of the Warden
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(279024),	-- Corrupted Chestguard of the Warden
 				i(280213, {	-- Darkened Apotheosis Signet
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
+				i(278481),	-- Final Bloom Spaulders
+				i(279482),	-- Mantle of Malignant Ascension
 				i(278477, {	-- Sorlandris, Branch of a Thousand Shapes
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
+				i(291869),	-- Wild God's Blessing
+				i(278427),	-- Worldspine Maul
 			},
 		}),
 		--[[

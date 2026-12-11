@@ -338,14 +338,23 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(91770, {	-- Bark Bite
+				sourceQuests = {
+					91755,	-- Leaves to Ligatures
+					91754,	-- Rub Some Dirt In It
+				},
 				qg = 248367,	-- Hyacinth
-				qi = 247963,	-- Herbal Soil Poultice (PQI!)
 				coord = { 54.0, 84.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				sym = {{ "select", "itemID", 14530 }},	-- Heavy Runecloth Bandage
 				groups = {
-					objective(1),	-- 0/1 Fraxinus soothed
+					objective(1, {	-- 0/1 Fraxinus soothed
+						providers = {
+							{ "n", 248366 },	-- Fraxinus
+							{ "i", 247963 },	-- Herbal Soil Poultice
+						},
+						coord = { 53.7, 84.3, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(93825, {	-- Barkbound Blessings
@@ -878,6 +887,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(95766, {	-- Fine Feathered Friend
+				sourceQuest = 91770,	-- Bark Bite
 				qg = 248366,	-- Fraxinus
 				coord = { 53.6, 84.4, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1320,6 +1330,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				sourceQuest = 96796,	-- Woods Workshop
 				qg = 249235,	-- Kaylaena Springwhisper
 				coord = { 60.2, 61.4, MAP.MOUNT_HYJAL },
+				maps = { MAP.WINTERSPRING },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 			}),
@@ -1710,6 +1721,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.CREATED_1_60_1 },
 			}),
 			q(92959, {	-- The Dying Ancients
+				sourceQuest = 91770,	-- Bark Bite
 				qg = 248366,	-- Fraxinus
 				qi = 248975,	-- Seed of the Ancients (PQI!)
 				coord = { 53.6, 84.4, MAP.MOUNT_HYJAL },

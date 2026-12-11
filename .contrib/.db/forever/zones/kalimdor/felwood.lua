@@ -132,6 +132,13 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 					}),
 				},
 			}),
+			q(6605, {	-- A Strange One
+				qg = 11755,	-- Harlo Wigglesworth
+				coord = { 61.0, 38.4, MAP.WINTERSPRING },
+				races = HORDE_ONLY,
+				isBreadcrumb = true,
+				lvl = 49,
+			}),
 			q(5202, {	-- A Strange Red Key
 				qs = 13140,	-- Blood Red Key (QS!)
 				crs = {
