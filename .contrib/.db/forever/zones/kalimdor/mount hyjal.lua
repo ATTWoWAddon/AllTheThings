@@ -83,7 +83,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 The Jewel of the Horizon
-						provider = { "i", 272974 },	-- The Jewel of the Horizon
+						providers = {
+							{ "i", 272974 },	-- The Jewel of the Horizon
+							{ "o", 650219 },	-- The Jewel of the Horizon
+						},
+						coord = { 47.7, 59.4, MAP.MOUNT_HYJAL },
 					}),
 				},
 			}),
@@ -172,7 +176,16 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 57,
 				groups = {
 					objective(1, {	-- 0/18 Thorn Seed
-						provider = { "i", 263227 },	-- Thorn Seed
+						providers = {
+							{ "i", 263227 },	-- Thorn Seed
+							{ "o", 617435 },	-- Thorn Bush
+						},
+						coords = {
+							{ 71.8, 38.4, MAP.MOUNT_HYJAL },
+							{ 72.1, 42.4, MAP.MOUNT_HYJAL },
+							{ 75.8, 40.8, MAP.MOUNT_HYJAL },
+							{ 77.3, 36.9, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -265,7 +278,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Azgalor's Ashes
-						provider = { "i", 253239 },	-- Azgalor's Ashes
+						providers = {
+							{ "i", 253239 },	-- Azgalor's Ashes
+							{ "o", 650227 },	-- Azgalor's Remains
+						},
+						coord = { 49.3, 34.3, MAP.MOUNT_HYJAL },
 					}),
 				},
 			}),
@@ -341,7 +358,20 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/12 Moonveil Moss
-						provider = { "i", 262802 },	-- Moonveil Moss
+						providers = {
+							{ "i", 262802 },	-- Moonveil Moss
+							{ "o", 617262 },	-- Moonveil Moss
+						},
+						coords = {
+							{ 12.9, 55.5, MAP.MOUNT_HYJAL },
+							{ 14.3, 46.4, MAP.MOUNT_HYJAL },
+							{ 15.9, 60.7, MAP.MOUNT_HYJAL },
+							{ 16.0, 51.7, MAP.MOUNT_HYJAL },
+							{ 18.1, 65.4, MAP.MOUNT_HYJAL },
+							{ 20.1, 70.0, MAP.MOUNT_HYJAL },
+							{ 22.1, 65.0, MAP.MOUNT_HYJAL },
+							{ 24.4, 69.3, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -478,7 +508,16 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/20 Sun-Bleached Bone
-						provider = { "i", 275927 },	-- Sun-Bleached Bone
+						providers = {
+							{ "i", 275927 },	-- Sun-Bleached Bone
+							{ "o", 656518 },	-- Sun-Bleached Bonepile
+						},
+						coords = {
+							{ 22.4, 56.9, MAP.MOUNT_HYJAL },
+							{ 22.6, 48.3, MAP.MOUNT_HYJAL },
+							{ 23.6, 52.3, MAP.MOUNT_HYJAL },
+							{ 26.3, 55.9, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -490,7 +529,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Sturdy Tree Branch
-						provider = { "i", 274617 },	-- Sturdy Tree Branch
+						providers = {
+							{ "i", 274617 },	-- Sturdy Tree Branch
+							{ "o", 653120 },	-- Sturdy Tree Branch
+						},
+						coord = { 24.8, 77.4, MAP.MOUNT_HYJAL },
 					}),
 				},
 			}),
@@ -603,10 +646,25 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/8 Fel-Slime Crystal
-						provider = { "i", 274412 },	-- Fel-Slime Crystal
+						providers = {
+							{ "i", 274412 },	-- Fel-Slime Crystal
+							{ "o", 637622 },	-- Crystallized Fel-Slime
+						},
+						coords = {
+							{ 40.8, 80.4, MAP.MOUNT_HYJAL },
+							{ 42.5, 72.3, MAP.MOUNT_HYJAL },
+							{ 43.4, 84.1, MAP.MOUNT_HYJAL },
+							{ 43.9, 76.5, MAP.MOUNT_HYJAL },
+							{ 47.1, 74.0, MAP.MOUNT_HYJAL },
+							{ 48.0, 82.4, MAP.MOUNT_HYJAL },
+						},
 					}),
 					objective(2, {	-- 0/1 Pristine Fel-Slime Crystal
-						provider = { "i", 268990 },	-- Pristine Fel-Slime Crystal
+						providers = {
+							{ "i", 268990 },	-- Pristine Fel-Slime Crystal
+							{ "o", 652442 },	-- Pristine Crystallized Fel-Slime
+						},
+						coord = { 48.0, 82.5, MAP.MOUNT_HYJAL },
 					}),
 				},
 			}),
@@ -1285,7 +1343,16 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/10 Prickly Pinecone
-						provider = { "i", 273304 },	-- Prickly Pinecone
+						providers = {
+							{ "i", 273304 },	-- Prickly Pinecone
+							{ "o", 651048 },	-- Prickly Pinecone
+						},
+						coords = {
+							{ 40.0, 83.3, MAP.MOUNT_HYJAL },
+							{ 42.8, 87.8, MAP.MOUNT_HYJAL },
+							{ 48.3, 87.9, MAP.MOUNT_HYJAL },
+							{ 50.0, 81.6, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -1546,7 +1613,20 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				sym = {{ "select", "itemID", 267341 }},	-- Sweetpaw Jam
 				groups = {
 					objective(1, {	-- 0/30 Bear Berries
-						provider = { "i", 262818 },	-- Bear Berries
+						providers = {
+							{ "i", 262818 },	-- Bear Berries
+							{ "o", 617265 },	-- Bear Berries
+						},
+						coords = {
+							{ 11.2, 51.3, MAP.MOUNT_HYJAL },
+							{ 13.1, 54.9, MAP.MOUNT_HYJAL },
+							{ 14.0, 46.6, MAP.MOUNT_HYJAL },
+							{ 15.2, 58.6, MAP.MOUNT_HYJAL },
+							{ 19.2, 68.2, MAP.MOUNT_HYJAL },
+							{ 22.1, 73.1, MAP.MOUNT_HYJAL },
+							{ 23.6, 78.8, MAP.MOUNT_HYJAL },
+							{ 24.1, 64.5, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -1563,7 +1643,16 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/8 Tarnished Highfeather Bangle
-						provider = { "i", 273164 },	-- Tarnished Highfeather Bangle
+						providers = {
+							{ "i", 273164 },	-- Tarnished Highfeather Bangle
+							{ "o", 650902 },	-- Tarnished Highfeather Bangle
+						},
+						coords = {
+							{ 44.9, 55.2, MAP.MOUNT_HYJAL },
+							{ 45.0, 59.4, MAP.MOUNT_HYJAL },
+							{ 48.6, 57.1, MAP.MOUNT_HYJAL },
+							{ 52.3, 59.9, MAP.MOUNT_HYJAL },
+						},
 					}),
 					i(275831),	-- Highfeather Bangle
 				},

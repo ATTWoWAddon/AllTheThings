@@ -312,6 +312,22 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "石化的蛋",
 		},
 	},
+[637622] = {
+		readable = "Crystallized Fel-Slime",
+		text = {
+			en = "Crystallized Fel-Slime",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [638873] = {
 		readable = "Orb of Translocation",
 		model = 6024535,
