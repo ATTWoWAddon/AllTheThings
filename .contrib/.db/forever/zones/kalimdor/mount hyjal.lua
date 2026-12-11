@@ -101,6 +101,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(96435, {	-- A Fitting End
+				sourceQuests = {
+					95379,	-- A Revenge So Sweet
+					95378,	-- The Hydra's Head
+				},
 				qg = 263757,	-- Felflick
 				qi = 273296,	-- Bag of Ashen Warlock Bones (PQI!)
 				coord = { 49.4, 77.2, MAP.MOUNT_HYJAL },
@@ -111,6 +115,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(95380, {	-- A Prolific Source
+				sourceQuest = 95317,	-- Notation, Notation, Notation
 				qg = 257753,	-- Curious Crow
 				coord = { 48.2, 85.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -460,8 +465,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
 				groups = {
-					objective(1),	-- 0/1 South Bonfire lit
-					objective(2),	-- 0/1 Southeast Bonfire lit
+					objective(1, {	-- 0/1 South Bonfire lit
+						provider = { "o", 656668 },	-- South Bonfire
+						coord = { 49.1, 36.2, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Southeast Bonfire lit
+						provider = { "o", 656669 },	-- Southeast Bonfire
+						coord = { 54.8, 39.8, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(92449, {	-- Blight No More [A]
@@ -856,7 +867,15 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 55,
 				groups = {
-					objective(1),	-- 0/6 Corrupted Growth
+					objective(1, {	-- 0/6 Corrupted Growth
+						provider = { "o", 651430 },	-- Corrupted Growth
+						coords = {
+							{ 44.9, 59.4, MAP.MOUNT_HYJAL },
+							{ 48.4, 56.2, MAP.MOUNT_HYJAL },
+							{ 49.4, 59.2, MAP.MOUNT_HYJAL },
+							{ 50.8, 60.3, MAP.MOUNT_HYJAL },
+						},
+					}),
 				},
 			}),
 			q(92591, {	-- Final Death [A]
@@ -1037,7 +1056,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/10 Dried Hanging Herbs
+					objective(1, {	-- 0/10 Dried Hanging Herbs
+						provider = { "o", 617129 },	-- Dried Hanging Herbs
+						coord = { 20.5, 78.6, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(92147, {	-- Highfeather Helper
@@ -1381,6 +1403,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96262, {	-- Prickly Pinecones
+				sourceQuest = 95317,	-- Notation, Notation, Notation
 				qg = 257753,	-- Curious Crow
 				coord = { 48.2, 85.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1633,7 +1656,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Northern Sentinel Stone empowered
+					objective(1, {	-- 0/1 Northern Sentinel Stone empowered
+						provider = { "o", 651979 },	-- Northern Sentinel Stone
+						coord = { 82.9, 26.5, MAP.MOUNT_HYJAL },
+					}),
 					objective(2),	-- 0/1 Western Sentinel Stone empowered
 					objective(3),	-- 0/1 Southern Sentinel Stone empowered
 					i(275666),	-- Whitemane's Plateau
@@ -1853,6 +1879,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Bones of Tyaeha Darkoath
 						provider = { "i", 273291 },	-- Bones of Tyaeha Darkoath
+						coord = { 46.1, 67.8, MAP.MOUNT_HYJAL },
+						-- TODO: cr = Tyaeha Darkoath (creature ID not known yet)
 					}),
 					objective(2, {	-- 0/1 Bones of Dazka Shadowsleep
 						provider = { "i", 273292 },	-- Bones of Dazka Shadowsleep
@@ -1861,6 +1889,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					}),
 					objective(3, {	-- 0/1 Bones of Frezzlie Popwhiz
 						provider = { "i", 273290 },	-- Bones of Frezzlie Popwhiz
+						coord = { 42.5, 72.7, MAP.MOUNT_HYJAL },
+						cr = 260818,	-- Frezzlie Popwhiz <Newly Promoted Overseer of Slime Experiments>
 					}),
 				},
 			}),
