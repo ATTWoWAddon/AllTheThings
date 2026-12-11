@@ -180,6 +180,19 @@ do -- TradeSkill Functionality
 	end)
 end -- TradeSkill Functionality
 
+-- The window is created before ATT has finished loading (Preload), and the searches which build its list need the
+-- loaded database. A profession opened before then is refreshed once ATT is ready
+local IsATTReady, RefreshWhenReady
+app.AddEventHandler("OnReady", function()
+	IsATTReady = true
+	if RefreshWhenReady then
+		local window = RefreshWhenReady
+		RefreshWhenReady = nil
+		if C_TradeSkillUI.IsTradeSkillReady and not C_TradeSkillUI.IsTradeSkillReady() then return end
+		window:RefreshRecipes(true)
+	end
+end)
+
 app:CreateWindow("Tradeskills", {
 	SettingsGroup = "Professions",
 	Commands = { "attskills" },
@@ -484,6 +497,10 @@ app:CreateWindow("Tradeskills", {
 		self.RefreshRecipes = function(self, doUpdate)
 			-- If it's not yours, don't take credit for it.
 			if C_TradeSkillUI_IsTradeSkillLinked() or C_TradeSkillUI_IsTradeSkillGuild() then return; end
+			if not IsATTReady then
+				RefreshWhenReady = self
+				return
+			end
 
 			if app.Settings.Collectibles.Recipes then
 				-- app.PrintDebug("RefreshRecipes")
@@ -704,6 +721,7 @@ app:CreateWindow("Tradeskills", {
 			self:RefreshRecipes(true)
 		end
 		handlers.TRADE_SKILL_CLOSE = function(self)
+			RefreshWhenReady = nil
 			self:SetVisible(false)
 		end
 		handlers.GARRISON_TRADESKILL_NPC_CLOSED = handlers.TRADE_SKILL_CLOSE
