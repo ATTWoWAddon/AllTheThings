@@ -470,6 +470,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					}),
 					objective(2, {	-- 0/1 Blackthorne Intelligence
 						provider = { "i", 273772 },	-- Blackthorne Intelligence
+						cr = 264508,	-- Blackthorne Courier
 					}),
 				},
 			}),
@@ -577,6 +578,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/6 Burrow Beetle Bits
 						provider = { "i", 262803 },	-- Burrow Beetle Bits
+						cr = 256714,	-- Burrow Beetle
 					}),
 					i(18253),	-- Major Rejuvenation Potion
 				},
@@ -618,9 +620,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/5 Grand Hippogryph Feather
 						provider = { "i", 274287 },	-- Grand Hippogryph Feather
+						cr = 249491,	-- Mountain Squallclimber
 					}),
 					objective(2, {	-- 0/3 Oily Chimaera Hair
 						provider = { "i", 274288 },	-- Oily Chimaera Hair
+						cr = 249490,	-- Wildbreath Chimaerok
 					}),
 				},
 			}),
@@ -741,6 +745,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					}),
 					objective(2, {	-- 0/1 Broken Staff
 						provider = { "i", 268507 },	-- Broken Staff
+						cr = 259875,	-- Chieftain Deeproar
 					}),
 					i(275291),	-- Staff of the Deeproar
 					i(275293),	-- Barkskin Scepter
@@ -2088,6 +2093,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(91881, {	-- The Western Post [A]
+				sourceQuest = 95316,	-- The Experimental Method
 				qg = 257753,	-- Curious Crow
 				coord = { 48.2, 85.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -2095,6 +2101,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(94782, {	-- The Western Post [H]
+				sourceQuest = 95316,	-- The Experimental Method
 				qg = 257753,	-- Curious Crow
 				coord = { 48.2, 85.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },

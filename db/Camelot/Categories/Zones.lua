@@ -5064,7 +5064,7 @@ i(273800,{b=1,f=52})}}),
 q(93422,{awp=16001,coords={
 [2482]={{70.6,51.2}}},lvl=54,qgs={255151},g={
 qo(1,{providers={{"n",264508}}}),
-qo(2,{providers={{"i",273772}}})}}),
+qo(2,{crs={264508},providers={{"i",273772}}})}}),
 q(96959,{awp=16001,coords={
 [2482]={{49.3,32.6}}},lvl=56,qgs={267121},g={
 qo(1,{coords={
@@ -5095,7 +5095,7 @@ qo(1,{coords={
 [2482]={{24.8,77.4}}},providers={{"i",274617},{"o",653120}}})}}),
 q(93834,{awp=16001,coords={
 [2482]={{21,78.6}}},lvl=54,qgs={256629},g={
-qo(1,{providers={{"i",262803}}}),
+qo(1,{crs={256714},providers={{"i",262803}}}),
 i(18253,{f=55,lvl=50,spellID=22729})}}),
 q(96666,{awp=16001,coords={
 [2482]={{21.6,79.4}}},lvl=54,qgs={256650}}),
@@ -5110,8 +5110,8 @@ q(93521,{awp=16001,coords={
 [2482]={{76.9,35.4}}},lvl=57,providers={{"o",710894}},qis={270301}}),
 q(92017,{awp=16001,coords={
 [2482]={{68.4,46.6}}},lvl=56,qgs={264795},g={
-qo(1,{providers={{"i",274287}}}),
-qo(2,{providers={{"i",274288}}})}}),
+qo(1,{crs={249491},providers={{"i",274287}}}),
+qo(2,{crs={249490},providers={{"i",274288}}})}}),
 q(96601,{awp=16001,coords={
 [2482]={{12.4,49.2},{12.8,51.4},{12.8,51.8},{12.8,52.8},{15.2,46.4},{15.4,45}}},description="Target a Wild Chicken in Elderwild and spam |cFFFFD700/chicken|r at it until it turns friendly and offers this quest. Pick the berries from the bush by the tree, then |cFFFFD700/cheer|r at the chicken before handing them over, or you won't get the egg. If you forget, you can do the quest again.",lvl=54,qgs={265796},repeatable=1,g={
 qo(1,{coords={
@@ -5143,7 +5143,7 @@ qo(2,{providers={{"n",252096}}})}}),
 q(95107,{awp=16001,coords={
 [2482]={{21.4,79}}},lvl=54,qgs={256627},g={
 qo(1,{providers={{"n",259875}}}),
-qo(2,{providers={{"i",268507}}}),
+qo(2,{crs={259875},providers={{"i",268507}}}),
 s(309262,275291,{b=1,f=28}),
 s(309263,275293,{b=1,f=23}),
 s(309264,275296,{b=1,f=31})}}),
@@ -5517,9 +5517,9 @@ qo(1,{providers={{"i",285872}}}),
 qo(2,{providers={{"i",285873}}}),
 qo(3,{providers={{"i",279028}}})}}),
 q(91881,{awp=16001,coords={
-[2482]={{48.2,85.8}}},lvl=54,qgs={257753},r=2}),
+[2482]={{48.2,85.8}}},lvl=54,qgs={257753},r=2,sourceQuests={95316}}),
 q(94782,{awp=16001,coords={
-[2482]={{48.2,85.8}}},lvl=54,qgs={257753},r=1}),
+[2482]={{48.2,85.8}}},lvl=54,qgs={257753},r=1,sourceQuests={95316}}),
 q(95769,{awp=16001,coords={
 [2482]={{13.6,53}}},lvl=54,qgs={265788},r=1,g={
 qo(1,{providers={{"i",14048}}}),
