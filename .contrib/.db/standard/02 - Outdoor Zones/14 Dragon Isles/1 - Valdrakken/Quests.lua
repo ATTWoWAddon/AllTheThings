@@ -76,9 +76,11 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						coord = { 51.7, 62.0, THE_AZURE_SPAN },
 						sym = {{ "select", "itemID", 200886 }},	-- Lemon Silverleaf Tea
 						groups = {
+							objective(1, {	-- 0/12 Coldsnap Sagittate
+								provider = { "i", 194550 },	-- Coldsnap Sagittate
+							}),
 							i(200759),	-- Aruunem Berrytart
 							i(200885),	-- Cinna-Cinderbloom Tea
-							i(194550),	-- Coldsnap Sagittate (QI!)
 							i(246706, {	-- Elegant Dracthyr's Tea Cup (DECOR!)
 								timeline = { ADDED_11_2_7 },
 							}),
@@ -96,13 +98,21 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 189207 },	-- Griftah
 						coord = { 25.6, 54.3, THE_WAKING_SHORES },
 						groups = {
+							objective(1, {	-- 0/30 Spicy Lava Spice
+								provider = { "i", 194551 },	-- Spicy Lava Spice
+								crs = {
+									187785,	-- Surging Magma
+									187868,	-- Molten Uprising
+									187919,	-- Caldera Stomper
+									201154,	-- Surging Magma
+								},
+							}),
 							i(200887),	-- Charred Porter
 							i(200888),	-- Coal-Fired Rib Rack
 							i(200889),	-- Highly Spiced Haunch
 							i(247223, {	-- Roast Riverbeast Platter (DECOR!)
 								timeline = { ADDED_11_2_7 },
 							}),
-							i(194551),	-- Spicy Lava Spice (QI!)
 						},
 					}),
 					------ Day 3 ------
@@ -117,9 +127,13 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 186502 },	-- Sugarbough
 						coord = { 28.6, 60.5, OHNAHRAN_PLAINS },
 						groups = {
+							objective(1, {	-- 0/10 Glimmering Ramblekelp Bulb
+								provider = { "i", 194552 },	-- Glimmering Ramblekelp Bulb
+								coord = { 21.4, 63.0, OHNAHRAN_PLAINS },
+								cr = 193355,	-- Disturbed Frillfish
+							}),
 							i(200892),	-- Dragonfruit Punch
 							i(200891),	-- Druidic Dreamsalad
-							i(194552),	-- Glimmering Ramblekelp Bulb (QI!)
 							i(200890),	-- Stonetalon Bloom Skewer
 						},
 					}),
@@ -135,10 +149,16 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 187025 },	-- Warden Captain Sinjoirmi
 						coord = { 60.2, 82.2, THALDRASZUS },
 						groups = {
+							objective(2, {	-- 0/7 Time-Blasted Trufflette
+								provider = { "n", 193419 },	-- Time-Blasted Trufflette
+								coord = { 44.0, 43.8, THE_PRIMALIST_FUTURE },
+							}),
+							objective(3, {	-- 0/7 Time-Blasted Trufflette
+								provider = { "i", 194553 },	-- Time-Blasted Trufflette
+							}),
 							i(200893),	-- Azsunian Poached Lobster
 							i(200895),	-- Fine Taladorian Cheese Platter
 							i(200894),	-- Rare Vintage Arcwine
-							i(194553),	-- Time-Blasted Trufflette (QI!)
 						},
 					}),
 					------ Day 5 ------
@@ -154,9 +174,17 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						coord = { 7.4, 44.2, THE_AZURE_SPAN },
 						sym = {{ "select", "itemID", 200897 }},	-- Venrik's Goat Milk
 						groups = {
+							objective(1, {	-- 0/1 Savory Deviant Dealfish slain
+								provider = { "n", 193079 },	-- Savory Deviant Dealfish
+								coord = { 5.0, 46.6, THE_AZURE_SPAN },
+							}),
+							objective(2, {	-- 0/1 Savory Deviant Dealfish
+								provider = { "i", 194554 },	-- Savory Deviant Dealfish
+								coord = { 5.0, 46.6, THE_AZURE_SPAN },
+								cr = 193083,	-- Hungering Azuretooth
+							}),
 							i(200896),	-- Captain's Caramelized Catfish
 							i(200898),	-- Mantis Shrimp Cocktail
-							i(194554),	-- Savory Deviant Dealfish (QI!)
 						},
 					}),
 					------ Day 6 ------
@@ -171,10 +199,12 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 189400 },	-- Meliane Enorath
 						coord = { 65.2, 58.0, THE_WAKING_SHORES },
 						groups = {
+							objective(1, {	-- 0/15 Wild Leapmaize
+								provider = { "i", 194555 },	-- Wild Leapmaize
+							}),
 							i(200900),	-- Fried Emperor Wraps
 							i(200899),	-- Seared Sea Mist Noodles
 							i(200901),	-- Roquefort-Stuffed Peppers
-							i(194555),	-- Wild Leapmaize (QI!)
 						},
 					}),
 					------ Day 7 ------
@@ -189,7 +219,9 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 196161 },	-- Ilana
 						coord = { 85.8, 35.2, OHNAHRAN_PLAINS },
 						groups = {
-							i(194556),	-- Breezehunter Egg (QI!)
+							objective(3, {	-- 0/1 Breezehunter Egg
+								provider = { "i", 194556 },	-- Breezehunter Egg
+							}),
 							i(200902),	-- Ravenberry Panacotta Delight
 							i(200903),	-- Moira's Choice Espresso
 							i(200904),	-- Picante Pomfruit Cake
@@ -202,9 +234,12 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 189479 },	-- Rumiastrasza
 						coord = { 61.5, 11.8, VALDRAKKEN },
 						groups = {
-							o(384858, {	-- Chef's Hoard
+							objective(1, {	-- 0/1 Ruby Recipe Journal VIII
+								providers = {
+									{ "i", 202013 },	-- Ruby Recipe Journal VIII
+									{ "o", 384858 },	-- Chef's Hoard
+								},
 								coord = { 62.6, 12.5, VALDRAKKEN },
-								groups = { i(202013) },	-- Ruby Recipe Journal VIII (QI!)
 							}),
 							--
 							i(198132),	-- Recipe: Hoard of Draconic Delicacies (RECIPE!)
@@ -255,6 +290,10 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				cost = { { "i", 197766, 1 } },	-- 1x Snow in a Cone
 				isDaily = true,
 				groups = {
+					objective(3, {	-- 0/1 Overwrought Otter slain
+						provider = { "n", 193580 },	-- Overwrought Otter
+						coord = { 44.4, 74.2, VALDRAKKEN },
+					}),
 					title(467, {	-- <Name>, Honorary Dryad
 						collectible = false,
 					}),
@@ -268,6 +307,10 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				cost = { { "i", 197767, 1 } },	-- 1x Blubbery Muffin
 				isDaily = true,
 				groups = {
+					objective(3, {	-- 0/1 Anxious Eft slain
+						provider = { "n", 193628 },	-- Anxious Eft
+						coord = { 59.6, 22.8, VALDRAKKEN },
+					}),
 					title(467, {	-- <Name>, Honorary Dryad
 						collectible = false,
 					}),
@@ -281,6 +324,10 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				cost = { { "i", 197768, 1 } },	-- 1x Tasty Hatchling's Treat
 				isDaily = true,
 				groups = {
+					objective(3, {	-- 0/1 Anxious Eft slain
+						provider = { "n", 193628 },	-- Anxious Eft
+						coord = { 59.6, 22.8, VALDRAKKEN },
+					}),
 					title(467, {	-- <Name>, Honorary Dryad
 						collectible = false,
 					}),
@@ -323,9 +370,13 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				races = { DRACTHYR_ALLIANCE, DRACTHYR_HORDE },
 				classes = { EVOKER },
 				groups = {
+					objective(4, {	-- 0/1 Shattered Horn Signet
+						provider = { "i", 204830 },	-- Shattered Horn Signet
+					}),
+					objective(5, {	-- 0/1 Torn Journal Entry
+						provider = { "i", 204824 },	-- Torn Journal Entry
+					}),
 					i(205252),	-- Momento of Rekindled Bonds
-					i(204830),	-- Shattered Horn Signet (QI!)
-					i(204824),	-- Torn Journal Entry (QI!)
 				},
 			}),
 			------ Miscellaneous ------
@@ -359,7 +410,12 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 					{ 48.0, 59.3, VALDRAKKEN },
 					{ 49.9, 56.0, VALDRAKKEN },
 				},
-				groups = { i(201793) },	-- Resplendent Gemstone
+				groups = {
+					objective(1, {	-- 0/1 Resplendent Gemstone
+						provider = { "i", 201793 },	-- Resplendent Gemstone
+					}),
+					i(201793),	-- Resplendent Gemstone
+				},
 			}),
 			------ 10.2.6
 			q(79448, {	-- Leave No Flightstone Unturned
@@ -389,6 +445,21 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				provider = { "n", 216945 },	-- Scalecommander Emberthal
 				coord = { 29.4, 49.8, VALDRAKKEN },
 				timeline = { ADDED_10_2_7 },
+				groups = {
+					objective(1, {	-- 0/9 Intel gathered
+						providers = {
+							{ "n", 217078 },	-- Taellyn <Valdrakken Visitor>
+							{ "n", 217076 },	-- Doria Ravenblight <Valdrakken Visitor>
+							{ "n", 217077 },	-- Stalvin Dawnburst <Valdrakken Visitor>
+							{ "n", 217079 },	-- Claretta <Valdrakken Visitor>
+							{ "n", 219908 },	-- Netheril Swiftstream <Druid of the Scythe>
+							{ "n", 217094 },	-- Orgon Warpchain <Valdrakken Visitor>
+							{ "n", 217073 },	-- Pella Keenbluff <Valdrakken Visitor>
+							{ "n", 217071 },	-- Leariah Nightspear <Valdrakken Visitor>
+							{ "n", 217075 },	-- Varden Claridge <Valdrakken Visitor>
+						},
+					}),
+				},
 			}),
 			q(79515, {	-- Gather Your Rosebuds
 				sourceQuests = { 79512 },	-- Who Are You?
@@ -396,6 +467,10 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				coord = { 29.5, 49.5, VALDRAKKEN },
 				timeline = { ADDED_10_2_7 },
 				groups = {
+					objective(1, {	-- 0/3 Time-touched Daisy
+						provider = { "o", 421585 },	-- Time-Touched Daisy
+						coord = { 79.1, 54.2, VALDRAKKEN },
+					}),
 					i(224296, {	-- Basket of Draconic Flowers (QI!)
 						i(219283),	-- Obsidian Iris (QI!)
 						i(219285),	-- Azure Lily (QI!)
@@ -426,6 +501,34 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				coord = { 29.5, 49.5, VALDRAKKEN },
 				timeline = { ADDED_10_2_7 },
 				groups = {
+					objective(3, {	-- 0/1 alvi complete
+						provider = { "n", 191753 },	-- Waywatcher Alvi
+						coord = { 54.6, 69.4, THALDRASZUS },
+					}),
+					objective(4, {	-- 0/1 Hunter Narman slain
+						provider = { "n", 191924 },	-- Hunter Narman
+						coord = { 63.6, 40.4, OHNAHRAN_PLAINS },
+					}),
+					objective(5, {	-- 0/1 Windsage Dawa slain
+						provider = { "n", 190192 },	-- Windsage Dawa
+						coord = { 62.8, 35.4, OHNAHRAN_PLAINS },
+					}),
+					objective(6, {	-- 0/1 Zuttiki slain
+						provider = { "n", 190527 },	-- Zuttiki <Attendant>
+						coord = { 49.6, 58.8, THALDRASZUS },
+					}),
+					objective(7, {	-- 0/1 Gnoll Mon-Ark slain
+						provider = { "n", 183997 },	-- Gnoll Mon-Ark
+						coord = { 12.8, 22.0, THE_AZURE_SPAN },
+					}),
+					objective(8, {	-- 0/1 Ecologist Tharu slain
+						provider = { "n", 186428 },	-- Ecologist Tharu
+						coord = { 74.4, 42.0, THE_WAKING_SHORES },
+					}),
+					objective(9, {	-- 0/1 Ecologist Iskha slain
+						provider = { "n", 186410 },	-- Ecologist Iskha
+						coord = { 74.4, 42.0, THE_WAKING_SHORES },
+					}),
 					i(210469),	-- Personal Tabard
 				},
 			}),
@@ -452,15 +555,35 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 			------ Repeatables ------
 			q(75164, {	-- In Need of Primal Foci
 				cost = { { "i", 200686, 2 } },	-- 2x Primal Focus
+				groups = {
+					objective(1, {	-- 0/2 Primal Focus
+						provider = { "i", 200686 },	-- Primal Focus
+					}),
+				},
 			}),
 			q(75166, {	-- In Need of Many Primal Foci
 				cost = { { "i", 200686, 10 } },	-- 10x Primal Focus
+				groups = {
+					objective(1, {	-- 0/10 Primal Focus
+						provider = { "i", 200686 },	-- Primal Focus
+					}),
+				},
 			}),
 			q(75165, {	-- In Need of Concentrated Primal Foci
 				cost = { { "i", 190455, 1 } },	-- 1x Concentrated Primal Focus
+				groups = {
+					objective(1, {	-- 0/1 Concentrated Primal Focus
+						provider = { "i", 190455 },	-- Concentrated Primal Focus
+					}),
+				},
 			}),
 			q(75167, {	-- In Need of Many Concentrated Primal Foci
 				cost = { { "i", 190455, 10 } },	-- 10x Concentrated Primal Focus
+				groups = {
+					objective(1, {	-- 0/10 Concentrated Primal Focus
+						provider = { "i", 190455 },	-- Concentrated Primal Focus
+					}),
+				},
 			}),
 		}))),
 		n(QUESTS, sharedData({
@@ -487,46 +610,93 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				provider = { "n", 191957 },	-- Theldren
 				coord = { 35.1, 27.5, VALDRAKKEN },
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Headteacher's Ledger
+						provider = { "i", 193405 },	-- Headteacher's Ledger
+					}),
+				},
 			}),
 			q(66864, {	-- Relic Recovery: Brackenhide Hollow
 				provider = { "n", 191958 },	-- Theldren
 				coord = { 35.1, 27.5, VALDRAKKEN },
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Decatriarch's Fetish
+						provider = { "i", 193402 },	-- Decatriarch's Fetish
+					}),
+				},
 			}),
 			q(66866, {	-- Relic Recovery: Halls of Infusion
 				provider = { "n", 191957 },	-- Theldren
 				coord = { 35.1, 27.5, VALDRAKKEN },
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Core of Aqueous Corruption
+						provider = { "i", 193404 },	-- Core of Aqueous Corruption
+					}),
+				},
 			}),
 			q(66860, {	-- Relic Recovery: Legacy of Tyr
 				provider = { "n", 191958 },	-- Theldren
 				coord = { 35.1, 27.5, VALDRAKKEN },
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Hourglass of Shifting Sands
+						provider = { "i", 193395 },	-- Hourglass of Shifting Sands
+					}),
+				},
 			}),
 			q(66861, {	-- Relic Recovery: Neltharus
 				provider = { "n", 191958 },	-- Theldren
 				coord = { 35.1, 27.5, VALDRAKKEN },
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Spellbound Musken-Hide Satchel
+						provider = { "i", 193396 },	-- Spellbound Musken-Hide Satchel
+						cr = 189901,	-- Warlord Sargha
+					}),
+				},
 			}),
 			q(66865, {	-- Relic Recovery: The Azure Vault
 				provider = { "n", 191957 },	-- Theldren
 				coord = { 35.1, 27.5, VALDRAKKEN },
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Crystalline Focus
+						provider = { "i", 193403 },	-- Crystalline Focus
+					}),
+				},
 			}),
 			q(66863, {	-- Relic Recovery: The Nokhud Offensive
 				provider = { "n", 191957 },	-- Theldren
 				coord = { 35.1, 27.5, VALDRAKKEN },
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Bloodstained Musken-hide Greatbelt
+						provider = { "i", 193401 },	-- Bloodstained Musken-hide Greatbelt
+						cr = 186151,	-- Balakar Khan
+					}),
+				},
 			}),
 			q(66862, {	-- Relic Recovery: Ruby Life Pools
 				provider = { "n", 191957 },	-- Theldren
 				coord = { 35.1, 27.5, VALDRAKKEN },
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Kyrakka's Fangs
+						provider = { "i", 193397 },	-- Kyrakka's Fangs
+					}),
+				},
 			}),
 			q(66875, {	-- Preserving the Past: Algeth'ar Academy
 				provider = { "n", 189973 },	-- Kemora
 				coord = { 35.0, 28.1, VALDRAKKEN },
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Dreamwisp of Entangled Memories
+						provider = { "i", 193417 },	-- Dreamwisp of Entangled Memories
+					}),
+				},
 			}),
 			q(66872, {	-- Preserving the Past: Brackenhide Hollow
 				provider = { "n", 189973 },	-- Kemora
@@ -537,11 +707,21 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				provider = { "n", 189973 },	-- Kemora
 				coord = { 35.0, 28.1, VALDRAKKEN },
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Holographic Distributor
+						provider = { "i", 193416 },	-- Holographic Distributor
+					}),
+				},
 			}),
 			q(66868, {	-- Preserving the Past: Legacy of Tyr
 				provider = { "n", 189973 },	-- Kemora
 				coord = { 35.0, 28.1, VALDRAKKEN },
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Time-Lost Curio
+						provider = { "i", 193409 },	-- Time-Lost Curio
+					}),
+				},
 			}),
 			q(66869, {	-- Preserving the Past: Neltharus
 				provider = { "n", 189973 },	-- Kemora
@@ -552,16 +732,35 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				provider = { "n", 189973 },	-- Kemora
 				coord = { 35.0, 28.1, VALDRAKKEN },
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Primal-Infused Dragon Egg
+						provider = { "i", 193412 },	-- Primal-Infused Dragon Egg
+					}),
+				},
 			}),
 			q(66873, {	-- Preserving the Past: The Azure Vault
 				provider = { "n", 189973 },	-- Kemora
 				coord = { 35.0, 28.1, VALDRAKKEN },
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Sindragosa's Records
+						provider = { "i", 193415 },	-- Sindragosa's Records
+					}),
+				},
 			}),
 			q(66871, {	-- Preserving the Past: The Nokhud Offensive
 				provider = { "n", 189973 },	-- Kemora
 				coord = { 35.0, 28.1, VALDRAKKEN },
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Plume of the Sky Mother
+						providers = {
+							{ "i", 193413 },	-- Plume of the Sky Mother
+							{ "o", 381966 },	-- Challenger's Cache
+						},
+						cr = 186151,	-- Balakar Khan
+					}),
+				},
 			}),
 		})),
 	},
