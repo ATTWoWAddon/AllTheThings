@@ -44,8 +44,6 @@ local TALEBOUND_STORE = createHeader({
 
 local BOUND_SILVER = 3361;
 local DUCATS = 3325;
-local OUTFITTER_SUPPLIES = 3320;
-local TALES_OF_VALOR = 3327;
 
 root(ROOTS.WorldEvents, {
 	n(TALEBOUND, {
@@ -212,16 +210,11 @@ root(ROOTS.WorldEvents, {
 			}),
 			n(QUESTS, {
 				header(HEADERS.Achievement, 64417, {	-- Delving into a Tale
-					q(93357, {	-- Alone in the Dark
-					}),
-					q(93192, {	-- A Grave for Wealthy Fools
-					}),
-					q(93193, {	-- Protection Fit for a King
-					}),
-					q(93190, {	-- Her Brews Are Alchemical
-					}),
-					q(95382, {	-- Tales of the Storyteller
-					}),
+					q(93357),	-- Alone in the Dark
+					q(93192),	-- A Grave for Wealthy Fools
+					q(93193),	-- Protection Fit for a King
+					q(93190),	-- Her Brews Are Alchemical
+					q(95382),	-- Tales of the Storyteller
 				}),
 				q(93191, {	-- Unspeaking Witnesses of History
 				}),
@@ -244,9 +237,11 @@ root(ROOTS.WorldEvents, {
 				}),
 			}),
 			n(REWARDS, {
+				currency(3332),	-- Alkahest
 				currency(DUCATS),
-				currency(OUTFITTER_SUPPLIES),
-				currency(TALES_OF_VALOR),
+				currency(3362),	-- Lost Relic
+				currency(3320),	-- Outfitter Supplies
+				currency(3327),	-- Tales of Valor
 			}),
 			n(TALEBOUND_STORE, {
 				filter(BATTLE_PETS, sharedData({
@@ -488,6 +483,8 @@ root(ROOTS.WorldEvents, {
 				}),
 			}),
 			n(ZONE_REWARDS, {
+				i(260554),	-- Arcanist's Potion
+				i(289780),	-- Arcanist's Potion
 				i(288471),	-- Barrier Potion
 				i(238669),	-- Focus Potion
 			}),
