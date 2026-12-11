@@ -20504,7 +20504,8 @@ i(7923,{coords={
 h(-44,{
 prof(171,{
 n(249713,{awp=16001,coords={
-[1436]={{41.2,79}}},sym={{"select","symselector",74},{"pop"}}})})}),
+[1436]={{41.2,79}}},sym={{"select","symselector",74},{"pop"}},g={
+r(1231583,{learnedAt=250,requireSkill=171,skillID=2937})}})})}),
 h(-45,{
 q(79008,{awp=16001,coords={
 [1413]={{46.4,73.8}},

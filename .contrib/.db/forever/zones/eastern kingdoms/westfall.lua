@@ -60,6 +60,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 						SymSelector.select("ALCHEMY_DISCOLORED_POTIONS"),
 						{"pop"},
 					},
+					groups = {
+						r(1231583),	-- Major Discolored Healing Potion
+					},
 				}),
 			}),
 		}),
