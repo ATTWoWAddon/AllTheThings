@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Max Copies",
 		de = "Max. Exemplare",	-- TODO: verify it.
-		es = "Copias máximas",	-- TODO: verify it.
-		mx = "Copias máximas",	-- TODO: verify it.
+		es = "Copias máximas",
+		mx = "Máximo de copias",
 		fr = "Exemplaires max.",	-- TODO: verify it.
 		it = "Copie massime",	-- TODO: verify it.
 		ko = "최대 보유 수",	-- TODO: verify it.

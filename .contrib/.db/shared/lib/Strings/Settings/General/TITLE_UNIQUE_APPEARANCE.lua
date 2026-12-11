@@ -6,7 +6,7 @@ createLocalizationString({
 		en = "Unique ",
 		de = "Einzigartig ",
 		es = "Único ",
-		mx = "Única ",
+		mx = "Único ",
 		-- TODO: fr = "",
 		it = "Unica ",	-- TODO: verify it.
 		ko = "고유 ",	-- TODO: verify it.

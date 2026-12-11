@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Quest Objectives",
 		de = "Questziele",	-- TODO: verify it.
-		es = "Objetivos de misión",	-- TODO: verify it.
-		mx = "Objetivos de misión",	-- TODO: verify it.
+		es = "Objetivos de misión",
+		mx = "Objetivos de misión",
 		fr = "Objectifs de quête",	-- TODO: verify it.
 		it = "Obiettivi delle missioni",	-- TODO: verify it.
 		ko = "퀘스트 목표",	-- TODO: verify it.

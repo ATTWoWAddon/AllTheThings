@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Thing Removed",
 		de = "Ding entfernt",	-- TODO: verify it.
-		es = "Cosa eliminada",	-- TODO: verify it.
-		mx = "Cosa eliminada",	-- TODO: verify it.
+		es = "Cosa eliminada",
+		mx = "Cosa eliminada",
 		fr = "Élément retiré",	-- TODO: verify it.
 		it = "Cosa rimossa",	-- TODO: verify it.
 		ko = "항목 제거",	-- TODO: verify it.

@@ -5,7 +5,7 @@ createLocalizationString({
 	text = {
 		en = "Collected Things Trigger a Screenshot",
 		de = "Gesammelte Dinge lösen einen Screenshot aus",
-		es = "Coleccionar cosas dispara una Captura de pantalla",
+		es = "Recolectar cosas dispara una Captura de pantalla",
 		mx = "Coleccionar cosas toma una Captura de pantalla",
 		fr = "Les éléments collectés déclenchent une capture d'écran",	-- TODO: verify it.
 		it = "Le Cose collezionate attivano uno screenshot",	-- TODO: verify it.
