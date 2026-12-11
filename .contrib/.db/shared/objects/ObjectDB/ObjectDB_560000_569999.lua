@@ -254,6 +254,22 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "奈薩斯王的戰利品",
 		},
 	},
+[562377] = {
+		readable = "Untainted Soil",
+		text = {
+			en = "Untainted Soil",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [562439] = {
 		readable = "Fel-Touched Lumber",
 		model = 6922313,

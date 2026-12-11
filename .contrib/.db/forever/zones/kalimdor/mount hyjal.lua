@@ -744,7 +744,17 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/9 Hyjal Owl Feather
-						provider = { "i", 253341 },	-- Hyjal Owl Feather
+						providers = {
+							{ "i", 253341 },	-- Hyjal Owl Feather
+							{ "o", 577746 },	-- Hyjal Owl Nest
+						},
+						coords = {
+							{ 21.9, 72.9, MAP.MOUNT_HYJAL },
+							{ 29.0, 81.0, MAP.MOUNT_HYJAL },
+							{ 33.2, 70.4, MAP.MOUNT_HYJAL },
+							{ 33.9, 77.9, MAP.MOUNT_HYJAL },
+							{ 34.4, 82.8, MAP.MOUNT_HYJAL },
+						},
 					}),
 					i(275439),	-- Blunderflame Bone Bow
 				},
@@ -757,7 +767,17 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/9 Hyjal Owl Feather
-						provider = { "i", 253341 },	-- Hyjal Owl Feather
+						providers = {
+							{ "i", 253341 },	-- Hyjal Owl Feather
+							{ "o", 577746 },	-- Hyjal Owl Nest
+						},
+						coords = {
+							{ 21.9, 72.9, MAP.MOUNT_HYJAL },
+							{ 29.0, 81.0, MAP.MOUNT_HYJAL },
+							{ 33.2, 70.4, MAP.MOUNT_HYJAL },
+							{ 33.9, 77.9, MAP.MOUNT_HYJAL },
+							{ 34.4, 82.8, MAP.MOUNT_HYJAL },
+						},
 					}),
 					i(275441),	-- Cremation Longbow
 				},
@@ -813,7 +833,17 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Horde Flag
-						provider = { "i", 253249 },	-- Horde Flag
+						providers = {
+							{ "i", 253249 },	-- Horde Flag
+							{ "o", 577731 },	-- Horde Flag
+						},
+						coords = {
+							{ 49.4, 31.5, MAP.MOUNT_HYJAL },
+							{ 49.7, 37.1, MAP.MOUNT_HYJAL },
+							{ 49.8, 31.8, MAP.MOUNT_HYJAL },
+							{ 53.1, 33.9, MAP.MOUNT_HYJAL },
+							{ 59.3, 40.8, MAP.MOUNT_HYJAL },
+						},
 					}),
 					objective(2, {	-- 0/3 Scrap of Horde Heraldry
 						provider = { "i", 274949 },	-- Scrap of Horde Heraldry
@@ -927,7 +957,20 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/12 Hyjal Owl Egg
-						provider = { "i", 269920 },	-- Hyjal Owl Egg
+						providers = {
+							{ "i", 269920 },	-- Hyjal Owl Egg
+							{ "o", 644820 },	-- Hyjal Owl Egg
+						},
+						coords = {
+							{ 58.7, 75.6, MAP.MOUNT_HYJAL },
+							{ 60.5, 79.5, MAP.MOUNT_HYJAL },
+							{ 64.4, 80.5, MAP.MOUNT_HYJAL },
+							{ 66.9, 71.0, MAP.MOUNT_HYJAL },
+							{ 67.2, 85.0, MAP.MOUNT_HYJAL },
+							{ 69.0, 79.8, MAP.MOUNT_HYJAL },
+							{ 71.6, 83.5, MAP.MOUNT_HYJAL },
+							{ 71.8, 74.4, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -1300,7 +1343,20 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/6 Untainted Soil
-						provider = { "i", 247889 },	-- Untainted Soil
+						providers = {
+							{ "i", 247889 },	-- Untainted Soil
+							{ "o", 562377 },	-- Untainted Soil
+						},
+						coords = {
+							{ 51.5, 88.5, MAP.MOUNT_HYJAL },
+							{ 55.5, 88.9, MAP.MOUNT_HYJAL },
+							{ 56.2, 82.3, MAP.MOUNT_HYJAL },
+							{ 59.6, 86.4, MAP.MOUNT_HYJAL },
+							{ 60.2, 79.6, MAP.MOUNT_HYJAL },
+							{ 62.9, 83.1, MAP.MOUNT_HYJAL },
+							{ 65.2, 78.8, MAP.MOUNT_HYJAL },
+							{ 67.9, 82.9, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -1312,7 +1368,20 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/5 Frayed Wire
-						provider = { "i", 250775 },	-- Frayed Wire
+						providers = {
+							{ "i", 250775 },	-- Frayed Wire
+							{ "o", 571603 },	-- Tangle of Wire
+						},
+						coords = {
+							{ 48.6, 36.4, MAP.MOUNT_HYJAL },
+							{ 49.4, 32.3, MAP.MOUNT_HYJAL },
+							{ 51.1, 39.8, MAP.MOUNT_HYJAL },
+							{ 53.1, 34.2, MAP.MOUNT_HYJAL },
+							{ 53.5, 43.4, MAP.MOUNT_HYJAL },
+							{ 54.0, 29.4, MAP.MOUNT_HYJAL },
+							{ 57.4, 34.3, MAP.MOUNT_HYJAL },
+							{ 60.2, 45.5, MAP.MOUNT_HYJAL },
+						},
 					}),
 					objective(2, {	-- 0/5 Calcified Excrement
 						provider = { "i", 269244 },	-- Calcified Excrement
@@ -1348,7 +1417,13 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/10 Untainted Seed
-						provider = { "i", 260176 },	-- Untainted Seed
+						providers = {
+							{ "i", 260176 },	-- Untainted Seed
+							{ "o", 642129 },	-- Untainted Flower
+							{ "o", 642130 },	-- Untainted Flower
+							{ "o", 642131 },	-- Untainted Flower
+						},
+						coord = { 72.2, 80.7, MAP.MOUNT_HYJAL },
 					}),
 				},
 			}),
@@ -1503,6 +1578,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(93759, {	-- The Bounty of Nature
+				sourceQuests = {
+					95569,	-- Hope for Hatchlings
+					95568,	-- Seeds for a New Season
+				},
 				qg = 256222,	-- Ketharas
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1510,9 +1589,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/2 Hyjal Venison Cut
 						provider = { "i", 251641 },	-- Hyjal Venison Cut
+						cr = 248041,	-- Hyjal Stag
 					}),
 					objective(2, {	-- 0/6 Scarlet Dart Tuber
-						provider = { "i", 267289 },	-- Scarlet Dart Tuber
+						providers = {
+							{ "i", 267289 },	-- Scarlet Dart Tuber
+							{ "o", 626685 },	-- Scarlet Dart Tuber
+						},
+						coord = { 73.4, 76.3, MAP.MOUNT_HYJAL },
 					}),
 					i(262433),	-- Ketharas' Hyjal Stew
 				},
@@ -1829,6 +1913,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(93747, {	-- Violence Into Verdure
+				sourceQuests = {
+					95569,	-- Hope for Hatchlings
+					95568,	-- Seeds for a New Season
+				},
 				qg = 256222,	-- Ketharas
 				qi = 269944,	-- Bag of Enchanted Seeds (PQI!)
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },

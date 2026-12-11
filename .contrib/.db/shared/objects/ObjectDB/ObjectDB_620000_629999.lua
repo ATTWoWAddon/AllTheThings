@@ -747,6 +747,22 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "新鮮肥料",
 		},
 	},
+[626685] = {
+		readable = "Scarlet Dart Tuber",
+		text = {
+			en = "Scarlet Dart Tuber",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [626718] = {
 		readable = "Dented Chest",
 		model = 219372,
