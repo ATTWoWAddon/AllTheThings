@@ -2565,6 +2565,22 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "瑟盧奈的風瑪利昂核心",
 		},
 	},
+[572028] = {
+		readable = "Calcified Excrement",
+		text = {
+			en = "Calcified Excrement",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [572029] = {
 		readable = "Scarred Spear",
 		model = 943686,

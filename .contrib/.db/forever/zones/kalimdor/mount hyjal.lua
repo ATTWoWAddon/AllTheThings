@@ -327,9 +327,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(1),	-- 0/1 Ghansurok baited with Nightsaber meat
 					objective(2, {	-- 0/1 Venom-dripping Heart
 						provider = { "i", 274162 },	-- Venom-dripping Heart
+						cr = 264867,	-- Ghansurok
 					}),
 					objective(3, {	-- 0/1 Tender Nightsaber Haunch
 						provider = { "i", 274151 },	-- Tender Nightsaber Haunch
+						cr = 249493,	-- Nightsaber Guardian
 					}),
 					i(275708),	-- Ghansurok Hide Tunic
 					i(275711),	-- Chimaera Wing Cape
@@ -404,6 +406,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Deadwood Key
 						provider = { "i", 272936 },	-- Deadwood Key
+						cr = 259874,	-- Deadwood Warden
 					}),
 				},
 			}),
@@ -426,6 +429,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/8 Deadwood Tribal Beads
 						provider = { "i", 263439 },	-- Deadwood Tribal Beads
+						crs = {
+							252063,	-- Deadwood Den Guardian
+							252096,	-- Deadwood Fel-Tender
+							252116,	-- Deadwood Totemic
+							259876,	-- Deadwood Death Mystic
+							259874,	-- Deadwood Warden
+							259875,	-- Chieftain Deeproar
+						},
 					}),
 				},
 			}),
@@ -1555,7 +1566,20 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						},
 					}),
 					objective(2, {	-- 0/5 Calcified Excrement
-						provider = { "i", 269244 },	-- Calcified Excrement
+						providers = {
+							{ "i", 269244 },	-- Calcified Excrement
+							{ "o", 572028 },	-- Calcified Excrement
+						},
+						coords = {
+							{ 46.6, 34.4, MAP.MOUNT_HYJAL },
+							{ 49.0, 43.9, MAP.MOUNT_HYJAL },
+							{ 52.0, 47.6, MAP.MOUNT_HYJAL },
+							{ 55.7, 28.0, MAP.MOUNT_HYJAL },
+							{ 56.4, 46.3, MAP.MOUNT_HYJAL },
+							{ 59.5, 26.4, MAP.MOUNT_HYJAL },
+							{ 60.6, 39.4, MAP.MOUNT_HYJAL },
+							{ 61.8, 31.6, MAP.MOUNT_HYJAL },
+						},
 					}),
 					objective(3, {	-- 0/5 Warped Metal Scrap
 						providers = {
@@ -1853,16 +1877,28 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(95316, {	-- The Experimental Method
+				sourceQuest = 95380,	-- A Prolific Source
 				qg = 257753,	-- Curious Crow
-				qi = 273323,	-- Slimy Pinecone (PQI!)
 				coord = { 48.2, 85.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Vessel Workstation disrupted
-					objective(2),	-- 0/1 Disease Workstation disrupted
-					objective(3),	-- 0/1 Alchemy Workstation disrupted
-					objective(4),	-- 0/1 Slime Workstation disrupted
+					objective(1, {	-- 0/1 Vessel Workstation disrupted
+						provider = { "i", 273323 },	-- Slimy Pinecone
+						coord = { 49.6, 69.8, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Disease Workstation disrupted
+						provider = { "i", 273323 },	-- Slimy Pinecone
+						coord = { 46.5, 67.2, MAP.MOUNT_HYJAL },
+					}),
+					objective(3, {	-- 0/1 Alchemy Workstation disrupted
+						provider = { "i", 273323 },	-- Slimy Pinecone
+						coord = { 44.2, 68.5, MAP.MOUNT_HYJAL },
+					}),
+					objective(4, {	-- 0/1 Slime Workstation disrupted
+						provider = { "i", 273323 },	-- Slimy Pinecone
+						coord = { 42.8, 71.8, MAP.MOUNT_HYJAL },
+					}),
 					i(275832),	-- Crowfeather Tunic
 					i(275833),	-- Bristlecone Cloak
 				},
