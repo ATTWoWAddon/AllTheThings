@@ -627,6 +627,25 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 			i(250795),	-- Colorful Dotted Egg (DECOR!)
 			i(250794),	-- Colorful Shroomic Egg (DECOR!)
 			i(250796),	-- Colorful Striped Egg (DECOR!)
+			i(286004, { timeline = { ADDED_12_1_5 } }),	-- Daytime Grimtide Window (DECOR!)
+			i(285136, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Bookcase (DECOR!)
+			i(285134, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Candelabra (DECOR!)
+			i(285130, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Chandelier (DECOR!)
+			i(285120, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Coffee Table (DECOR!)
+			i(285114, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Couch (DECOR!)
+			i(285109, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Dining Chair (DECOR!)
+			i(285126, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Display Anchor (DECOR!)
+			i(285142, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Enchanted Candle (DECOR!)
+			i(285128, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Enchanted Candles (DECOR!)
+			i(285138, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Floor Hatch (DECOR!)
+			i(285122, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Grand Piano (DECOR!)
+			i(285105, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Grand Table (DECOR!)
+			i(285118, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Rug (DECOR!)
+			i(285132, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Sconce (DECOR!)
+			i(285107, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Side Table (DECOR!)
+			i(285144, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Small Enchanted Candle (DECOR!)
+			i(285140, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Tall Enchanted Candle (DECOR!)
+			i(285124, { timeline = { ADDED_12_1_5 } }),	-- Grimtide Tentacle (DECOR!)
 			i(260728),	-- Horde Doormat (DECOR!)
 			i(253546),	-- Lush Garden Butterfly Sconce (DECOR!)
 			i(252419),	-- Lush Garden Fungal Basin (DECOR!)
@@ -641,6 +660,7 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 			i(267203, { timeline = { ADDED_12_0_5 } }),	-- Lush Garden Stable (DECOR!)
 			i(250793),	-- Lush Garden Trellis (DECOR!)
 			i(264692, { timeline = { ADDED_12_0_5 } }),	-- Lush Garden Window (DECOR!)
+			i(286002, { timeline = { ADDED_12_1_5 } }),	-- Nighttime Grimtide Window (DECOR!)
 			i(259046, {	-- Paw Pal Bed (DECOR!)
 				description = "Part of the charity Roofus Pack.",
 				timeline = { "added 12.0.1.66384", "removed 12.0.5.67451" },	-- Removed May 12, 2026
@@ -673,6 +693,7 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 				description = "Part of the charity Roofus Pack.",
 				timeline = { "added 12.0.1.66384", "removed 12.0.5.67451" },	-- Removed May 12, 2026
 			}),
+			i(285116, { timeline = { ADDED_12_1_5 } }),	-- Small Grimtide Rug (DECOR!)
 			i(250797),	-- Spring Blossom Ceiling Light (DECOR!)
 			i(258569),	-- Spring Blossom Gazebo (DECOR!)
 			i(254417),	-- Spring Blossom Hanging Chair (DECOR!)
