@@ -1033,6 +1033,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Head Scratcher's Scratchers
 						provider = { "i", 251781 },	-- Head Scratcher's Scratchers
+						cr = 251199,	-- Head Scratcher
 					}),
 					i(281586),	-- Elderwild Construction Hammer
 					i(281587),	-- Greatflank Flayer
@@ -1832,6 +1833,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(92171, {	-- Taking to New Heights
+				sourceQuest = 93773,	-- The Pact
 				qg = 256222,	-- Ketharas
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -2365,13 +2367,15 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(93830, {	-- Water of Hyjal
 				qg = 256626,	-- Fennar Mossmane
-				qi = 263029,	-- Empty Waterskin (PQI!)
 				coord = { 20.2, 78.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Filled Hyjal Waterskin
-						provider = { "i", 263030 },	-- Filled Hyjal Waterskin
+						providers = {
+							{ "i", 263029 },	-- Empty Waterskin
+							{ "i", 263030 },	-- Filled Hyjal Waterskin
+						},
 					}),
 				},
 			}),
