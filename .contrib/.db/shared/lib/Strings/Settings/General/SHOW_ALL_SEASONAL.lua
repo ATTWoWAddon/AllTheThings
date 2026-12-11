@@ -5,7 +5,7 @@ createLocalizationString({
 	text = {
 		en = "All Seasonal Events",
 		de = "Alle saisonalen Ereignisse",	-- TODO: verify it.
-		es = "Todos los eventos de temporales",
+		es = "Todos los eventos de temporada",
 		mx = "Todos los eventos festivos",
 		fr = "Événemnts saisonniers",
 		it = "Tutti gli eventi stagionali",	-- TODO: verify it.

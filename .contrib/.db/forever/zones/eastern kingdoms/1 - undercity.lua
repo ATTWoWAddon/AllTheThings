@@ -1108,9 +1108,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				repeatable = true,
+				cost = { { "i", 278265, 1 } },	-- Nutritious Slime Sludge
 				groups = {
 					objective(1, {	-- Nutritious Slime Sludge
-						cost = { { "i", 278265, 1 } },	-- Nutritious Slime Sludge
+						provider = { "i", 278265 },	-- Nutritious Slime Sludge
 					}),
 					i(275682),	-- Excitable Slime
 				},

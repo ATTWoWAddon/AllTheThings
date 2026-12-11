@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Enable this setting if you want to show content which requires achieving Realm Best times in Challenge Modes.",
 		de = "Diese Einstellung aktivieren, um Inhalte anzuzeigen, für die Realmbestzeiten in Herausforderungsmodi erforderlich sind.",	-- TODO: verify it.
-		es = "Activa esta opción si quieres mostrar contenido que requiere lograr los mejores tiempos del reino en los modos desafío.",	-- TODO: verify it.
-		mx = "Activa esta opción si quieres mostrar contenido que requiere lograr los mejores tiempos del reino en los modos desafío.",	-- TODO: verify it.
+		es = "Activa esta opción si quieres mostrar contenido que requiere lograr los mejores tiempos del reino en los modos desafío.",
+		mx = "Activa esta opción si quieres mostrar contenido que requiere lograr los mejores tiempos del reino en los modos desafío.",
 		fr = "Activez cette option si vous souhaitez afficher le contenu qui nécessite d'obtenir les meilleurs temps du royaume en modes Défi.",	-- TODO: verify it.
 		it = "Attiva questa impostazione se vuoi mostrare i contenuti che richiedono di ottenere i migliori tempi del reame nelle Modalità Sfida.",	-- TODO: verify it.
 		ko = "도전 모드에서 서버 최고 기록 달성이 필요한 콘텐츠를 표시하려면 이 설정을 활성화하세요.",	-- TODO: verify it.

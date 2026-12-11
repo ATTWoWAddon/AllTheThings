@@ -3,6 +3,7 @@ createLocalizationString({
 	constant = "BATTLE_PETS_CHECKBOX",
 	export = true,
 	text = {
+		-- #if AFTER MOP
 		en = "Battle Pets",
 		de = "Kampfhaustiere",
 		es = "Mascotas de duelo",
@@ -14,5 +15,18 @@ createLocalizationString({
 		ru = "Боевые питомцы",
 		cn = "战斗宠物",
 		tw = "戰鬥寵物",
+		-- #else
+		en = "Companion pets",
+		-- TODO: de = "",
+		es = "Mascotas de compañia",
+		mx = "Mascotas de compañia",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		-- TODO: cn = "",
+		-- TODO: tw = "",
+		-- #endif
 	},
 })
