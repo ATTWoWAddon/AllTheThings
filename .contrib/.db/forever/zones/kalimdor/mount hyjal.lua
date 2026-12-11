@@ -214,6 +214,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				qg = 256222,	-- Ketharas
 				qi = 272925,	-- Ketharas' Note (PQI!)
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
+				maps = { MAP.MOONGLADE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 			}),
@@ -761,6 +762,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Ring of the Fallen Soldier
 						provider = { "i", 273642 },	-- Ring of the Fallen Soldier
+						crs = {
+							249228,	-- Fleshflay Ravener
+							267125,	-- Fleshflayer Ravener
+						},
 					}),
 				},
 			}),
@@ -824,6 +829,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/8 Watcher's Eye
 						provider = { "i", 273322 },	-- Watcher's Eye
+						cr = 249237,	-- Eternal Sentry
 					}),
 				},
 			}),
@@ -907,6 +913,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Reanimator's Amulet
 						provider = { "i", 268573 },	-- Reanimator's Amulet
+						cr = 260148,	-- Scourge Reanimator
 					}),
 					i(275347),	-- Lichbane
 				},
@@ -921,6 +928,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Reanimator's Amulet
 						provider = { "i", 268573 },	-- Reanimator's Amulet
+						cr = 260148,	-- Scourge Reanimator
 					}),
 					i(275347),	-- Lichbane
 				},
@@ -954,6 +962,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					}),
 					objective(2, {	-- 0/3 Scrap of Horde Heraldry
 						provider = { "i", 274949 },	-- Scrap of Horde Heraldry
+						crs = {
+							249229,	-- Felguard Sentinel
+							249236,	-- Doomguard
+							252457,	-- Mazzogore
+							255183,	-- Jezerelle the Swaying
+							263394,	-- Bethra'zel
+							267439,	-- Doomguard Xarkul
+						},
 					}),
 					i(275742),	-- Demonbane Blade
 					i(287077),	-- Demonbane Knife
@@ -969,6 +985,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/9 Rustleaf Fox Tail
 						provider = { "i", 274586 },	-- Rustleaf Fox Tail
+						crs = {
+							249474,	-- Rustleaf Fox
+							252864,	-- Rustleaf Fox
+						},
 					}),
 					i(275633),	-- Foxtail Ward
 				},
@@ -1718,6 +1738,22 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					}),
 				},
 			}),
+			q(95006, {	-- Stolen Power
+				sourceQuest = 96209,	-- The Ancient, Orokai
+				qg = 216289,	-- Orokai
+				coord = { 41.0, 43.6, MAP.MOONGLADE },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 54,
+				groups = {
+					objective(1),	-- 0/1 Events Observed
+					objective(2, {	-- 0/1 Concoction of Cleansing
+						provider = { "i", 268298 },	-- Concoction of Cleansing
+					}),
+					objective(3, {	-- 0/1 Ketharas' Note
+						provider = { "i", 272925 },	-- Ketharas' Note
+					}),
+				},
+			}),
 			q(93127, {	-- Summit Sentries
 				qg = 40833,	-- Tiala Whitemane
 				coord = { 68.8, 50.4, MAP.MOUNT_HYJAL },
@@ -1813,6 +1849,13 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					}),
 					i(275836),	-- Acolyte Blade
 				},
+			}),
+			q(96209, {	-- The Ancient, Orokai
+				sourceQuest = 92612,	-- Aid from Moonglade
+				qg = 11802,	-- Dendrite Starblaze
+				coord = { 56.2, 30.4, MAP.MOONGLADE },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 54,
 			}),
 			q(96939, {	-- The Balance of Life and Death
 				qg = 267158,	-- Jereman
