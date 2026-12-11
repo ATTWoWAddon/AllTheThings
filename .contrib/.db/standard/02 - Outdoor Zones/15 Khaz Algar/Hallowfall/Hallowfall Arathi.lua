@@ -55,19 +55,48 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 						provider = { "n", 215527 },	-- Keyrra Flamestonge
 						coords = {{ 65.5, 32.2, HALLOWFALL }},
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/2 Rare creatures slain that threaten the Keyflames
+								providers = {
+									{ "n", 206184 },	-- Deathpetal
+									{ "n", 206977 },	-- Parasidious
+									{ "n", 207826 },	-- Ravageant
+									{ "n", 214905 },	-- Radiant-Twisted Mycelium
+									{ "n", 206203 },	-- Moth'ethk
+									{ "n", 207780 },	-- Finclaw Bloodtide
+									{ "n", 220771 },	-- Murkspike
+									{ "n", 206514 },	-- Crazed Cabbage Smacker
+									{ "n", 207803 },	-- Toadstomper
+									{ "n", 214757 },	-- Croakit
+									{ "n", 221179 },	-- Duskshadow
+								},
+							}),
+						},
 					}),
 					q(79232, {	-- Those that Fell
 						sourceQuests = { 81990 },	-- The Light's Call
 						provider = { "n", 215527 },	-- Keyrra Flamestonge
 						coords = {{ 65.5, 32.2, HALLOWFALL }},
 						groups = {
-							i(219453),	-- Idona Seerstone's Tinderbox (QI!)
-							i(219451),	-- Oskaer Daleclash's Tinderbox (QI!)
-							o(439789, {	-- Dalian Ironlink's Tinderbox
-								coord = { 67.0, 20.9, HALLOWFALL },
-								groups = {
-									i(219499),	-- Dalian Ironlink's Tinderbox (QI!)
+							objective(1, {	-- 0/1 Oskaer Daleclash's Tinderbox
+								provider = { "i", 219451 },	-- Oskaer Daleclash's Tinderbox
+								coord = { 57.8, 22.8, HALLOWFALL },
+								cr = 221310,	-- Skulldunk
+							}),
+							objective(2, {	-- 0/1 Dalian Ironlink's Tinderbox
+								providers = {
+									{ "i", 219499 },	-- Dalian Ironlink's Tinderbox
+									{ "o", 439789 },	-- Dalian Ironlink's Tinderbox
 								},
+								coord = { 67.0, 20.9, HALLOWFALL },
+							}),
+							objective(3, {	-- 0/1 Idona Seerstone's Tinderbox
+								providers = {
+									{ "i", 219453 },	-- Idona Seerstone's Tinderbox
+									{ "o", 414370 },	-- Shadow-Soured Squash
+								},
+								coord = { 64.0, 33.6, HALLOWFALL },
+								cr = 206194,	-- Invasive Lashroom
 							}),
 						},
 					}),
@@ -103,9 +132,15 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 						sourceQuests = { 81692 },	-- The Flame Within
 						provider = { "n", 217128 },	-- Speaker Kuldas
 						coords = {{ 47.5, 32.0, THE_RINGING_DEEPS }},
+						qi = 219960,	-- Honey Drone Vac (PQI!)
 						groups = {
-							i(219960),	-- Honey Drone Vac (QI!)
-							i(220130),	-- Pure Fire Honey (QI!)
+							objective(1, {	-- 0/10 Pure Fire Honey
+								provider = { "i", 220130 },	-- Pure Fire Honey
+							}),
+							objective(2, {	-- 0/60 Overladen Drone slain
+								provider = { "n", 221717 },	-- Overladen Drone
+								coord = { 72.4, 40.4, ISLE_OF_DORN },
+							}),
 						},
 					}),
 					q(81751, {	-- Fire and Gemstone
@@ -113,8 +148,12 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 						provider = { "n", 217128 },	-- Speaker Kuldas
 						coords = {{ 47.5, 32.0, THE_RINGING_DEEPS }},
 						groups = {
-							i(219806),	-- Awakened Cog (QI!)
-							i(219807),	-- Ringing Gemstone (QI!)
+							objective(1, {	-- 0/1 Awakened Cog
+								provider = { "i", 219806 },	-- Awakened Cog
+							}),
+							objective(2, {	-- 0/1 Ringing Gemstone
+								provider = { "i", 219807 },	-- Ringing Gemstone
+							}),
 						},
 					}),
 					q(81896, {	-- New and Improved
@@ -156,8 +195,12 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 						provider = { "n", 221902 },	-- Ct'nak
 						coords = {{ 46.9, 50.1, NERUBAR_LOWER }},
 						groups = {
-							i(220212),	-- Aelric's Corrupted Tinderbox (QI!)
-							i(220215),	-- Unidentified Tinderbox (QI!)
+							objective(2, {	-- 0/1 Aelric's Corrupted Tinderbox
+								provider = { "i", 220212 },	-- Aelric's Corrupted Tinderbox
+							}),
+							objective(3, {	-- 0/8 Unidentified Tinderbox
+								provider = { "i", 220215 },	-- Unidentified Tinderbox
+							}),
 						},
 					}),
 					q(81909, {	-- Absolute Power
@@ -165,7 +208,9 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 						provider = { "n", 221902 },	-- Ct'nak
 						coords = {{ 46.9, 50.1, NERUBAR_LOWER }},
 						groups = {
-							i(220359),	-- Aelric's Corrupted Tinderbox (QI!)
+							objective(4, {	-- 0/1 Aelric's Corrupted Tinderbox
+								provider = { "i", 220359 },	-- Aelric's Corrupted Tinderbox
+							}),
 						},
 					}),
 					q(81910, {	-- A Great Responsibility
@@ -211,33 +256,80 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							description = "Whirring Field Keyflame.",
 							coord = { 65.0, 29.3, HALLOWFALL },
 							groups = {
-								o(403740, {	-- Cleanbrass Bolts
-									i(206519),	-- Cleanbrass Bolts (QI!)
+								objective(1, {	-- 0/8 Gyro-Optic Spring
+									provider = { "i", 206518 },	-- Gyro-Optic Spring
 								}),
-								i(206518),	-- Gyro-Optic Spring (QI!)
+								objective(2, {	-- 0/5 Cleanbrass Bolts
+									providers = {
+										{ "i", 206519 },	-- Cleanbrass Bolts
+										{ "o", 403740 },	-- Cleanbrass Bolts
+									},
+								}),
 							},
 						}),
 						q(79471, {	-- Bleak Sand
 							description = "Bleak Sand Keyflame.",
 							coord = { 61.6, 12.8, HALLOWFALL },
 							groups = {
+								objective(1, {	-- 0/100% Keyflame at the Bleak Shore protected
+									providers = {
+										{ "n", 216984 },	-- Kobyss Swordsnapper
+										{ "n", 218073 },	-- Blaughk Slime Eyes
+										{ "n", 220838 },	-- Shadowtide Corruptor
+										{ "n", 220891 },	-- Bloodswell Creation
+										{ "n", 218024 },	-- Drowned Arathi
+										{ "n", 220886 },	-- Shadowtide Bulwark
+										{ "n", 220844 },	-- Shadowtide Disciple
+									},
+								}),
 								i(211073),	-- Sentry Flare (QI!)
 							},
 						}),
 						q(79380, {	-- Bog Beast Banishment
 							description = "Stillstone Pond Keyflame.",
 							coord = { 66.5, 24.0, HALLOWFALL },
+							groups = {
+								objective(1, {	-- 0/100% Stillstone threats eliminated
+									providers = {
+										{ "n", 214783 },	-- Vileroot
+										{ "n", 216630 },	-- Wretchroot
+										{ "n", 216214 },	-- Mawblossom
+										{ "n", 214817 },	-- Blighttwine
+										{ "n", 214790 },	-- Witherthorn
+										{ "n", 214406 },	-- Shadowstarved Bullfrog
+										{ "n", 214821 },	-- Stillpond Sparkbug
+										{ "n", 214835 },	-- Stillpond Tidewader
+									},
+								}),
+							},
 						}),
 						q(78590, {	-- Cutting Edge
 							description = "Fungal Field Keyflame.",
 							coord = { 63.8, 31.9, HALLOWFALL },
+							groups = {
+								objective(1, {	-- 0/60 Fungal Enemies slain
+									providers = {
+										{ "n", 206194 },	-- Invasive Lashroom
+										{ "n", 214001 },	-- Shadowleaf Sprout
+										{ "n", 214270 },	-- Shadowleaf Rootling
+									},
+									coords = {
+										{ 63.8, 31.8, HALLOWFALL },
+										{ 63.8, 32.6, HALLOWFALL },
+										{ 63.8, 32.4, HALLOWFALL },
+									},
+								}),
+							},
 						}),
 						q(79329, {	-- Glowing Harvest
 							description = "Light's Blooming Keyflame",
 							coord = { 63.4, 28.5, HALLOWFALL },
 							groups = {
-								o(421070, {	-- Remnant Satchel
-									i(212755),	-- Remnant Satchel (QI!)
+								objective(1, {	-- 0/12 Remnant Satchel
+									providers = {
+										{ "i", 212755 },	-- Remnant Satchel
+										{ "o", 421070 },	-- Remnant Satchel
+									},
 								}),
 							},
 						}),
@@ -245,6 +337,13 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							description = "Duskrise Acreage Keyflame.",
 							coord = { 61.9, 32.0, HALLOWFALL },
 							groups = {
+								objective(1, {	-- 0/8 Shadow-Chasm Worm slain
+									provider = { "n", 217962 },	-- Shadow-Chasm Worm
+									coord = { 62.0, 32.0, HALLOWFALL },
+								}),
+								objective(2, {	-- 0/1 Dirt-Cracker Pick used
+									provider = { "i", 215467 },	-- Dirt-Cracker Pick
+								}),
 								i(215467),	-- Dirt-Cracker Pick (QI!)
 							},
 						}),
@@ -252,6 +351,16 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							description = "Torchlight Mine Keyflame.",
 							coord = { 63.9, 19.6, HALLOWFALL },
 							groups = {
+								objective(1, {	-- 0/10 Shadowed Gloomrender slain
+									providers = {
+										{ "n", 217063 },	-- Shadowed Gloomrender
+										{ "n", 219644 },	-- Shadowed Gloomrender
+									},
+									coords = {
+										{ 63.6, 19.2, HALLOWFALL },
+										{ 63.8, 19.8, HALLOWFALL },
+									},
+								}),
 								i(211073),	-- Sentry Flare (QI!)
 							},
 						}),
@@ -259,6 +368,21 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							description = "Faded Shore keyflame.",
 							coord = { 62.6, 17.0, HALLOWFALL },
 							groups = {
+								objective(1, {	-- 0/100% Kobyss slain at The Fading Shore
+									providers = {
+										{ "n", 216984 },	-- Kobyss Swordsnapper
+										{ "n", 218073 },	-- Blaughk Slime Eyes
+										{ "n", 218024 },	-- Drowned Arathi
+										{ "n", 213598 },	-- Kobyss Shellbreaker
+										{ "n", 217505 },	-- Kobyss Soul-Twister
+										{ "n", 220905 },	-- Kobyss Soul-Twister
+										{ "n", 218074 },	-- Klugi the Skullhunter
+										{ "n", 216964 },	-- Nocturnus
+										{ "n", 216965 },	-- Coralscar
+										{ "n", 217511 },	-- Sandmaw
+										{ "n", 220759 },	-- Shadowsand
+									},
+								}),
 								i(211073),	-- Sentry Flare (QI!)
 							},
 						}),
@@ -294,6 +418,25 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							provider = { "n", 212419 },	-- Attica Whiskervale
 							coord = { 64.5, 18.8, HALLOWFALL },
 							groups = {
+								objective(1, {	-- 0/1 Lynx kitten Beef
+									provider = { "n", 222373 },	-- Beef
+									coord = { 66.2, 15.6, HALLOWFALL },
+								}),
+								objective(2, {	-- 0/1 Lynx kitten Beans
+									provider = { "n", 222372 },	-- Beans
+									coord = { 63.6, 20.2, HALLOWFALL },
+								}),
+								objective(3, {	-- 0/1 Lynx kitten Thunder
+									provider = { "n", 222375 },	-- Thunder
+									coord = { 62.0, 20.8, HALLOWFALL },
+								}),
+								objective(4, {	-- 0/1 Lynx kitten Cap'n Elaena
+									provider = { "n", 222374 },	-- Cap'n Elaena
+									coord = { 66.6, 21.0, HALLOWFALL },
+								}),
+								objective(5, {	-- 0/1 Attica's Cave Torch
+									provider = { "i", 219198 },	-- Attica's Cave Torch
+								}),
 								i(220782),	-- Thunder (PET!)
 							},
 						}),
@@ -314,9 +457,11 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							provider = { "n", 206533 },	-- Chef Dinaire
 							coord = { 64.5, 31.1, HALLOWFALL },
 							groups = {
-								o(434861, {	-- Ever-Blossoming Fungi
-									maps = { MYCOMANCER_CAVERN },
-									groups = { i(218127) },	-- Ever-Blossoming Fungi (QI!)
+								objective(1, {	-- 0/20 Ever-Blossoming Fungi
+									providers = {
+										{ "i", 218127 },	-- Ever-Blossoming Fungi
+										{ "o", 434861 },	-- Ever-Blossoming Fungi
+									},
 								}),
 							},
 						}),
@@ -325,8 +470,11 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							provider = { "n", 215956 },	-- Taerry Bilgestone
 							coord = { 65.8, 24.4, HALLOWFALL },
 							groups = {
-								o(423714, {	-- Duskstem Stalk
-									i(215447),	-- Duskstem (QI!)
+								objective(1, {	-- 0/20 Duskstem
+									providers = {
+										{ "i", 215447 },	-- Duskstem
+										{ "o", 423714 },	-- Duskstem Stalk
+									},
 								}),
 							},
 						}),
@@ -335,7 +483,9 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							provider = { "o", 424347 },	-- Empty Crab Cage
 							coord = { 61.5, 17.4, HALLOWFALL },
 							groups = {
-								i(216693),	-- Shadowtide Crab (QI!)
+								objective(1, {	-- 0/12 Shadowtide Crab
+									provider = { "i", 216693 },	-- Shadowtide Crab
+								}),
 							},
 						}),
 						q(83282, {	-- Hillhelm Family: A Clutch of Eggs
@@ -373,8 +523,18 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							provider = { "n", 212419 },	-- Attica Whiskervale
 							coord = { 64.5, 18.8, HALLOWFALL },
 							groups = {
-								o(439314, {	-- Camp Supplies
-									i(219346),	-- Camp Supplies (QI!)
+								objective(1, {	-- 0/8 Camp Supplies
+									providers = {
+										{ "i", 219346 },	-- Camp Supplies
+										{ "o", 439314 },	-- Camp Supplies
+									},
+								}),
+								objective(2, {	-- 0/1 Reekscale slain
+									provider = { "n", 221076 },	-- Reekscale
+									coord = { 61.6, 20.6, HALLOWFALL },
+								}),
+								objective(3, {	-- 0/1 Attica's Cave Torch
+									provider = { "i", 219198 },	-- Attica's Cave Torch
 								}),
 							},
 						}),
@@ -384,22 +544,49 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							coord = { 64.5, 18.8, HALLOWFALL },
 							sym = {{ "select", "itemID", 217342 }},	-- Dauntless Draught
 							groups = {
-								i(219198),	-- Attica's Cave Torch (QI!)
-								o(403458, {	-- Dauntless Draught
-									i(206203),	-- Dauntless Draught (QI!)
+								objective(1, {	-- 0/1 Attica's Cave Torch activated
+									provider = { "i", 219198 },	-- Attica's Cave Torch
 								}),
+								objective(2, {	-- 0/1 Peevish Paeton Berncort located
+									provider = { "n", 205797 },	-- "Peevish" Paeton Berncort
+									coord = { 66.6, 16.0, HALLOWFALL },
+								}),
+								objective(3, {	-- 0/8 Dauntless Draught
+									providers = {
+										{ "i", 206203 },	-- Dauntless Draught
+										{ "o", 403458 },	-- Dauntless Draught
+									},
+								}),
+								i(219198),	-- Attica's Cave Torch (QI!)
 							},
 						}),
 						q(78972, {	-- Harvest Havoc
 							sourceQuests = { 78458 },	-- Keyflame: Seraphine Seedheart
 							provider = { "n", 214428 },	-- Seraphine Seedheart
 							coord = { 63.7, 33.9, HALLOWFALL },
+							groups = {
+								objective(1, {	-- 0/1 Control Harvestbot Remy
+									provider = { "n", 207134 },	-- Harvestbot Remy
+									coord = { 63.6, 33.4, HALLOWFALL },
+								}),
+								objective(4, {	-- 0/12 Shadow-Sour Mite slain
+									provider = { "n", 207165 },	-- Shadow-Sour Mite
+									coord = { 61.6, 32.6, HALLOWFALL },
+								}),
+							},
 						}),
 						q(78656, {	-- Hose It Down
 							sourceQuests = { 79295 },	-- Keyflame: Taerry Bligestone
 							provider = { "n", 215956 },	-- Taerry Bilgestone
 							coord = { 65.8, 24.4, HALLOWFALL },
 							groups = {
+								objective(1, {	-- 0/1 Baeny The Barrel activated
+									provider = { "n", 215971 },	-- Baeny the Barrel
+									coord = { 65.8, 24.2, HALLOWFALL },
+								}),
+								objective(2, {	-- 0/40 Contaminated Goo washed away
+									provider = { "i", 211942 },	-- Water Hose
+								}),
 								i(211942),	-- Water Hose (QI!)
 							},
 						}),
@@ -412,6 +599,21 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							provider = { "n", 208186 },	-- Yorvas Flintstrike
 							coord = { 64.6, 30.7, HALLOWFALL },
 							groups = {
+								objective(1, {	-- 0/3 Demoralized Recruits rallied to you
+									provider = { "i", 211872 },	-- Patrol Torch
+								}),
+								objective(2, {	-- 0/1 Recruit A
+									provider = { "n", 214979 },	-- Demoralized Recruit
+									coord = { 67.8, 28.8, HALLOWFALL },
+								}),
+								objective(3, {	-- 0/1 Recruit B
+									provider = { "n", 215106 },	-- Demoralized Recruit
+									coord = { 66.4, 28.2, HALLOWFALL },
+								}),
+								objective(4, {	-- 0/1 Recruit C
+									provider = { "n", 215107 },	-- Demoralized Recruit
+									coord = { 63.6, 25.8, HALLOWFALL },
+								}),
 								i(211872),	-- Patrol Torch (QI!)
 							},
 						}),
@@ -426,7 +628,12 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 								206441,	-- Auebry Irongear
 							},
 							coord = { 65.2, 28.1, HALLOWFALL },
+							qi = 207084,	-- Auebry's Marker Pistol (PQI!)
 							groups = {
+								objective(1, {	-- 0/8 Dark-Crazed Harvester slain
+									provider = { "n", 206067 },	-- Dark-Crazed Harvester
+									coord = { 65.2, 29.0, HALLOWFALL },
+								}),
 								i(207084),	-- Auebry's Marker Pistol
 							},
 						}),
@@ -435,17 +642,24 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							provider = { "n", 206533 },	-- Chef Dinaire
 							coord = { 64.5, 31.1, HALLOWFALL },
 							groups = {
-								i(206601),	-- Dark-Nurtured Scallions (QI!)
-								o(414639, {	-- Shadowblind Grouper
+								objective(1, {	-- 0/5 Dark-Nurtured Scallions
+									provider = { "i", 206601 },	-- Dark-Nurtured Scallions
+								}),
+								objective(2, {	-- 0/10 Shadowblind Grouper
+									providers = {
+										{ "i", 211474 },	-- Shadowblind Grouper
+										{ "o", 414639 },	-- Shadowblind Grouper
+									},
 									coords = {
 										{ 61.4, 22.5, HALLOWFALL },
 										{ 62.3, 28.5, HALLOWFALL },
 										{ 62.4, 23.6, HALLOWFALL },
 										{ 62.7, 24.6, HALLOWFALL },
 									},
-									groups = { i(211474) },	-- Shadowblind Grouper (QI!)
 								}),
-								i(211475),	-- Twilight Spice (QI!)
+								objective(3, {	-- 0/1 Twilight Spice
+									provider = { "i", 211475 },	-- Twilight Spice
+								}),
 								i(212492),	-- Twilight-Spiced Grouper
 							},
 						}),
@@ -454,8 +668,11 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							provider = { "n", 206441 },	-- Auebry Irongear
 							coord = { 65.2, 28.1, HALLOWFALL },
 							groups = {
-								o(416418, {	-- Harvest Seed Supply
-									i(211947),	-- Harvest Seed Supply (QI!)
+								objective(1, {	-- 0/1 Harvest Seed Supply
+									providers = {
+										{ "i", 211947 },	-- Harvest Seed Supply
+										{ "o", 416418 },	-- Harvest Seed Supply
+									},
 								}),
 							},
 						}),
@@ -464,6 +681,18 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							provider = { "n", 208186 },	-- Yorvas Flintstrike
 							coord = { 64.6, 30.7, HALLOWFALL },
 							groups = {
+								objective(1, {	-- 0/15 Gloomgrowth burned with Patrol Torch
+									providers = {
+										{ "n", 220938 },	-- Mature Gloomgrowth
+										{ "n", 220939 },	-- Gloomgrowth
+										{ "n", 215501 },	-- Gloomsprout
+									},
+									coords = {
+										{ 68.2, 27.4, HALLOWFALL },
+										{ 68.2, 27.2, HALLOWFALL },
+										{ 68.0, 27.4, HALLOWFALL },
+									},
+								}),
 								i(211872),	-- Patrol Torch (QI!)
 							},
 						}),
@@ -471,6 +700,12 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							sourceQuests = { 78458 },	-- Keyflame: Seraphine Seedheart
 							provider = { "n", 214428 },	-- Seraphine Seedheart
 							coord = { 63.7, 33.9, HALLOWFALL },
+							groups = {
+								objective(2, {	-- 0/10 Shadow-Sour Mite slain
+									provider = { "n", 214317 },	-- Shadow-Sour Mite
+									coord = { 64.4, 33.0, HALLOWFALL },
+								}),
+							},
 						}),
 						q(79173, {	-- Supply the Effort
 							sourceQuests = { 79383 },	-- Keyflame: Erol Ellimoore
@@ -575,7 +810,12 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							provider = { "n", 206441 },	-- Auebry Irongear
 							coord = { 65.2, 28.1, HALLOWFALL },
 							groups = {
-								i(210745),	-- Firelight Spud (QI!)
+								objective(1, {	-- 0/5 Harvest Torch lit
+									provider = { "n", 208072 },	-- Harvest Torch
+								}),
+								objective(2, {	-- 0/15 Firelight Spud
+									provider = { "i", 210745 },	-- Firelight Spud
+								}),
 							},
 						}),
 						q(78933, {	-- The Sweet Eclipse
@@ -583,12 +823,21 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							provider = { "n", 206533 },	-- Chef Dinaire
 							coord = { 64.5, 31.1, HALLOWFALL },
 							groups = {
-								i(211478),	-- Darkroot Persimmon (QI!)
-								o(414700, {	-- Ethereal Sugar
-									coord = { 64.2, 28.1, HALLOWFALL },
-									groups = { i(219808) },	-- Ethereal Sugar (QI!)
+								objective(1, {	-- 0/30 Frog-Kissed Caviar
+									provider = { "i", 211479 },	-- Frog-Kissed Caviar
+									coord = { 67.2, 23.6, HALLOWFALL },
+									cr = 214406,	-- Shadowstarved Bullfrog
 								}),
-								i(211479),	-- Frog-Kissed Caviar (QI!)
+								objective(2, {	-- 0/8 Darkroot Persimmon
+									provider = { "i", 211478 },	-- Darkroot Persimmon
+								}),
+								objective(3, {	-- 0/1 Ethereal Sugar
+									providers = {
+										{ "i", 219808 },	-- Ethereal Sugar
+										{ "o", 414700 },	-- Ethereal Sugar
+									},
+									coord = { 64.2, 28.1, HALLOWFALL },
+								}),
 							},
 						}),
 						q(79216, {	-- Web of Manipulation

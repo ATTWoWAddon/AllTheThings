@@ -28,6 +28,7 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 		}, {
 			q(89492, {	-- Dastardly Duos in the Dome!
 				timeline = { ADDED_11_1_5, "removed 11.1.7.61967" },
+				qi = 234449,	-- Dastardly Invitation (PQI!)
 			}),
 			q(82449),	-- The Call of the Worldsoul
 			q(82491),	-- Worldsoul: Ara-Kara, City of Echoes [N]
@@ -52,6 +53,22 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 			q(82453),	-- Worldsoul: Encore!
 			q(89514, {	-- Worldsoul: Horrific Visions Revisited
 				timeline = { ADDED_11_1_5 },
+				groups = {
+					objective(1, {	-- 0/5 Horrific Vision Bosses Defeated
+						providers = {
+							{ "n", 233675 },	-- Alleria Windrunner
+							{ "n", 233684 },	-- Overlord Mathias Shaw
+							{ "n", 234035 },	-- Inquisitor Gnshal
+							{ "n", 234040 },	-- Oblivion Elemental
+							{ "n", 233679 },	-- Therum Deepforge
+							{ "n", 233685 },	-- Slavemaster Ul'rok
+							{ "n", 234037 },	-- Vez'okk the Lightless
+							{ "n", 233681 },	-- Magister Umbric
+							{ "n", 234034 },	-- Thrall
+							{ "n", 234038 },	-- Rexxar
+						},
+					}),
+				},
 			}),
 			q(91855, {	-- Worldsoul: K'aresh World Quests
 				timeline = { ADDED_11_2_0 },

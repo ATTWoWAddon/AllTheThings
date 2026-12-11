@@ -183,6 +183,12 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 							provider = { "n", 207471 },	-- Widow Arak'nai
 							coord = { 55.6, 43.9, AZJ_KAHET },
 							minReputation = { FACTION_THE_WEAVER, 4 },
+							groups = {
+								objective(1, {	-- 0/1 Find Spindle in the High Hollows
+									provider = { "o", 453286 },	-- Cage
+									coord = { 87.7, 59.0, NERUBAR },
+								}),
+							},
 						}),
 						q(83277, {	-- Personal Pilfering
 							sourceQuests = { 83276 },	-- Saving Private Spindle
@@ -190,8 +196,10 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 							coord = { 87.7, 59.3, NERUBAR },
 							minReputation = { FACTION_THE_WEAVER, 4 },
 							groups = {
+								objective(1, {	-- 0/3 Incriminating Evidence
+									provider = { "i", 225344 },	-- Incriminating Evidence
+								}),
 								i(225341),	-- Incriminating Dagger (QI!)
-								i(225344),	-- Incriminating Evidence (QI!)
 								i(225343),	-- Incriminating Journal Entry (QI!)
 								i(225342),	-- Incriminating Script (QI!)
 							},
@@ -201,6 +209,12 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 							provider = { "n", 207471 },	-- Widow Arak'nai
 							coord = { 55.6, 43.9, AZJ_KAHET },
 							minReputation = { FACTION_THE_WEAVER, 7 },
+							groups = {
+								objective(1, {	-- 0/4 Information gathered
+									provider = { "n", 225580 },	-- Torin'zel <Schismatic Priest>
+									coord = { 64.0, 22.0, NERUBAR },
+								}),
+							},
 						}),
 						q(79627, {	-- Wine and Die
 							sourceQuests = { 79532 },	-- Tinker, Tailor, Soldier, Spider
@@ -208,11 +222,12 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 							coord = { 62.9, 12.1, NERUBAR_LOWER },
 							minReputation = { FACTION_THE_WEAVER, 7 },
 							groups = {
-								o(453716, {	-- Cache of Expensive Libations
-									coord = { 78.0, 53.0, NERUBAR },
-									groups = {
-										i(213538),	-- Wood-Worm Tonic (QI!)
+								objective(1, {	-- 0/1 Wood-Worm Tonic
+									providers = {
+										{ "i", 213538 },	-- Wood-Worm Tonic
+										{ "o", 453716 },	-- Cache of Expensive Libations
 									},
+									coord = { 78.0, 53.0, NERUBAR },
 								}),
 							},
 						}),
@@ -232,6 +247,12 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 							provider = { "n", 224345 },	-- Anub'azal <Lord of Heritage Forces>
 							coord = { 55.0, 41.1, AZJ_KAHET },
 							minReputation = { FACTION_THE_GENERAL, 4 },
+							groups = {
+								objective(1, {	-- 0/4 Talk to Selective Historian
+									provider = { "n", 224277 },	-- Selective Historian
+									coord = { 42.8, 32.2, NERUBAR },
+								}),
+							},
 						}),
 						q(82339, {	-- An Honorless Kill
 							sourceQuests = { 82338 },	-- Absent Errand
@@ -239,8 +260,16 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 							coord = { 40.9, 33.5, NERUBAR },
 							minReputation = { FACTION_THE_GENERAL, 4 },
 							groups = {
-								i(225637),	-- Poisoned Dagger (QI!)
-								i(225635),	-- Zev'kall's Attrition Log (QI!)
+								objective(1, {	-- 0/1 Poisoned Dagger
+									provider = { "i", 225637 },	-- Poisoned Dagger
+									coord = { 44.8, 40.8, NERUBAR },
+									cr = 224307,	-- Corpse Relocator
+								}),
+								objective(2, {	-- 0/1 Zev'kall's Attrition Log
+									provider = { "i", 225635 },	-- Zev'kall's Attrition Log
+									coord = { 45.0, 40.6, NERUBAR },
+									cr = 224308,	-- Kib'kur <The Cleaner>
+								}),
 							},
 						}),
 						q(82121, {	-- Demand Satisfaction
@@ -254,6 +283,12 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 							provider = { "n", 222788 },	-- Anub'azal <Lord of Heritage Forces>
 							coord = { 46.0, 24.2, AZJ_KAHET },
 							minReputation = { FACTION_THE_GENERAL, 7 },
+							groups = {
+								objective(2, {	-- 0/1 Vexidal slain
+									provider = { "n", 222895 },	-- Vexidal
+									coord = { 46.0, 24.0, AZJ_KAHET },
+								}),
+							},
 						}),
 						q(82123, {	-- The General's Conviction
 							sourceQuests = { 82122 },	-- Duel of the Fates
@@ -271,8 +306,12 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 							provider = { "n", 208782 },	-- Executor Nizrek
 							coord = { 52.9, 46.2, NERUBAR },
 							minReputation = { FACTION_THE_VIZIER, 4 },
+							qi = 224799,	-- Nizrek's potion (PQI!)
 							groups = {
-								i(224799),	-- Nizrek's potion (QI!)
+								objective(1, {	-- 0/6 Downtrodden Resident dosed
+									provider = { "n", 225723 },	-- Downtrodden Resident
+									coord = { 49.6, 42.6, NERUBAR },
+								}),
 							},
 						}),
 						q(83178, {	-- Rules and Consequences
@@ -280,12 +319,36 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 							provider = { "n", 208782 },	-- Executor Nizrek
 							coord = { 52.9, 46.2, NERUBAR },
 							minReputation = { FACTION_THE_VIZIER, 4 },
+							groups = {
+								objective(1, {	-- 0/1 Unseen Blade Kesi'zir slain
+									provider = { "n", 225861 },	-- Unseen Blade Kesi'zir
+									coord = { 52.6, 46.2, NERUBAR },
+								}),
+							},
 						}),
 						q(82954, {	-- Knives in the Dark
 							sourceQuests = { 83178 },	-- Rules and Consequences
 							provider = { "n", 208782 },	-- Executor Nizrek
 							coord = { 52.9, 46.1, NERUBAR },
 							minReputation = { FACTION_THE_VIZIER, 7 },
+							groups = {
+								objective(1, {	-- 0/1 Unseen Blade Zek slain
+									provider = { "n", 225209 },	-- Unseen Blade Zek
+									coord = { 45.4, 13.0, NERUBAR },
+								}),
+								objective(2, {	-- 0/1 Unseen Blade Kixaal slain
+									provider = { "n", 225211 },	-- Unseen Blade Kixaal
+									coord = { 77.4, 35.4, NERUBAR },
+								}),
+								objective(3, {	-- 0/1 Unseen Blade Oritex slain
+									provider = { "n", 225212 },	-- Unseen Blade Oritex
+									coord = { 25.4, 51.8, NERUBAR },
+								}),
+								objective(4, {	-- 0/1 Unseen Blade Pali'zir slain
+									provider = { "n", 225213 },	-- Unseen Blade Pali'zir
+									coord = { 62.6, 22.2, NERUBAR },
+								}),
+							},
 						}),
 						q(82953, {	-- A Cordial Invitation
 							sourceQuests = { 83178 },	-- Rules and Consequences
@@ -324,42 +387,71 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						provider = { "n", 224171 },	-- Eirzay
 						coord = { 61.3, 36.2, NERUBAR_LOWER },
 						groups = {
-							o(439531),	-- Unattended Arbalest
+							objective(1, {	-- 0/6 Unattended Arbalests sabotaged
+								provider = { "o", 439531 },	-- Unattended Arbalest
+							}),
 						},
 					}),
 					q(81492, {	-- Armaments: Smithing Tools
 						provider = { "n", 224172 },	-- Eirzay
 						coord = { 54.5, 63.6, AZJ_KAHET },
 						groups = {
-							o(439532),	-- Sureki Smithing Tool
+							objective(1, {	-- 0/5 Sureki Smithing Tools sabotaged
+								provider = { "o", 439532 },	-- Sureki Smithing Tool
+								coord = { 53.7, 61.2, AZJ_KAHET },
+							}),
 						},
 					}),
 					q(81477, {	-- Armaments: Weaponry
 						provider = { "n", 224170 },	-- Eirzay
 						coord = { 58.1, 39.3, NERUBAR_LOWER },
 						groups = {
-							o(439474),	-- Queensguard Weaponry
+							objective(1, {	-- 0/4 Queensguard Weaponry sabotaged
+								provider = { "o", 439474 },	-- Queensguard Weaponry
+							}),
 						},
 					}),
 					q(81490, {	-- Bounty: Balaxir the Bully
 						provider = { "n", 224168 },	-- Eirzay
 						coord = { 49.7, 44.3, NERUBAR_LOWER },
 						crs = { 221203 },	-- Balaxir the Bully
+						groups = {
+							objective(1, {	-- 0/1 Balaxir the Bully slain
+								provider = { "n", 221203 },	-- Balaxir the Bully
+							}),
+						},
 					}),
 					q(81476, {	-- Bounty: Goliath
 						provider = { "n", 224166 },	-- Eirzay
 						coord = { 36.1, 50.2, NERUBAR },
 						crs = { 220917 },	-- Chitinous Goliath
+						groups = {
+							objective(1, {	-- 0/1 Chitinous Goliath slain
+								provider = { "n", 220917 },	-- Chitinous Goliath
+							}),
+						},
 					}),
 					q(81489, {	-- Bounty: Zorikal the Patron
 						provider = { "n", 224167 },	-- Eirzay
 						coord = { 15.6, 45.7, NERUBAR },
 						crs = { 221202 },	-- Zorikal the Patron
+						groups = {
+							objective(1, {	-- 0/1 Zorikal the Patron slain
+								provider = { "n", 221202 },	-- Zorikal the Patron
+								coord = { 20.4, 42.2, NERUBAR },
+							}),
+						},
 					}),
 					q(81475, {	-- Breaking the Phalanx: Royal Appointees
 						provider = { "n", 224161 },	-- Eirzay
 						coord = { 43.0, 47.1, NERUBAR },
 						crs = { 220916 },	-- Royal Appointee
+						groups = {
+							objective(1, {	-- 0/4 Royal Appointee slain
+								provider = { "n", 220916 },	-- Royal Appointee
+								coord = { 43.8, 30.6, NERUBAR },
+							}),
+						},
 					}),
 					q(81488, {	-- Breaking the Phalanx: Sages
 						provider = { "n", 224163 },	-- Eirzay
@@ -368,18 +460,39 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 							221191,	-- Schismatic Acolyte
 							217027,	-- Schismatic Priest
 						},
+						groups = {
+							objective(1, {	-- 0/4 Schismatic Sages slain
+								providers = {
+									{ "n", 217027 },	-- Schismatic Priest
+									{ "n", 221191 },	-- Schismatic Acolyte
+								},
+								coords = {
+									{ 30.6, 55.6, NERUBAR },
+									{ 29.6, 56.2, NERUBAR },
+								},
+							}),
+						},
 					}),
 					q(81487, {	-- Breaking the Phalanx: Threadblades
 						provider = { "n", 224162 },	-- Eirzay
 						coord = { 30.6, 42.6, NERUBAR },
 						crs = { 221190 },	-- Loyalist Threadblade
+						groups = {
+							objective(1, {	-- 0/4 Loyalist Threadblade slain
+								provider = { "n", 221190 },	-- Loyalist Threadblade
+								coord = { 32.6, 27.6, NERUBAR },
+							}),
+						},
 					}),
 					q(81494, {	-- Relics of War: Rak-Zakaz
 						provider = { "n", 224176 },	-- Eirzay
 						coord = { 61.4, 24.1, NERUBAR_LOWER },
 						groups = {
-							o(454176, {	-- Kaheti Armaments
-								i(225738),	-- Kaheti Warblade (QI!)
+							objective(1, {	-- 0/7 Kaheti Warblade
+								providers = {
+									{ "i", 225738 },	-- Kaheti Warblade
+									{ "o", 454176 },	-- Kaheti Armaments
+								},
 							}),
 						},
 					}),
@@ -387,7 +500,11 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						provider = { "n", 224173 },	-- Eirzay
 						coord = { 36.4, 49.2, AZJ_KAHET },
 						groups = {
-							o(439562, {	-- Fallen Aeroknight
+							objective(1, {	-- 0/8 Bloodied Insignia
+								providers = {
+									{ "i", 219415 },	-- Bloodied Insignia
+									{ "o", 439562 },	-- Fallen Aeroknight
+								},
 								coords = {
 									{ 26.5, 42.1, AZJ_KAHET },
 									{ 27.8, 39.7, AZJ_KAHET },
@@ -398,7 +515,6 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 									{ 31.6, 37.7, AZJ_KAHET },
 									{ 32.0, 42.0, AZJ_KAHET },
 								},
-								groups = { i(219415) },	-- Bloodied Insignia (QI!)
 							}),
 						},
 					}),
@@ -406,7 +522,9 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						provider = { "n", 224174 },	-- Eirzay
 						coord = { 63.8, 26.3, NERUBAR_LOWER },
 						groups = {
-							i(219429),	-- Ritual Kobyss Spear (QI!)
+							objective(1, {	-- 0/4 Ritual Kobyss Spear
+								provider = { "i", 219429 },	-- Ritual Kobyss Spear
+							}),
 						},
 					}),
 				})),
@@ -426,8 +544,11 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						provider = { "n", 224178 },	-- Ghos'opp
 						coord = { 64.2, 21.2, NERUBAR },
 						groups = {
-							o(437767, {	-- Crate of Hallowfall Herbs
-								i(219225),	-- Crystalline Brightbloom (QI!)
+							objective(1, {	-- 0/4 Crystalline Brightbloom
+								providers = {
+									{ "i", 219225 },	-- Crystalline Brightbloom
+									{ "o", 437767 },	-- Crate of Hallowfall Herbs
+								},
 							}),
 						},
 					}),
@@ -435,8 +556,11 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						provider = { "n", 224179 },	-- Ghos'opp
 						coord = { 49.2, 51.8, NERUBAR },
 						groups = {
-							o(437769, {	-- Fragrant Fangpetal
-								i(219226),	-- Fragrant Fangpetal (QI!)
+							objective(1, {	-- 0/6 Fragrant Fangpetal
+								providers = {
+									{ "i", 219226 },	-- Fragrant Fangpetal
+									{ "o", 437769 },	-- Fragrant Fangpetal
+								},
 							}),
 						},
 					}),
@@ -444,8 +568,11 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						provider = { "n", 224177 },	-- Ghos'opp
 						coord = { 52.0, 16.6, NERUBAR },
 						groups = {
-							o(437726, {	-- Luminescent Umbrashroom
-								i(219212),	-- Luminescent Umbrashroom (QI!)
+							objective(1, {	-- 0/5 Luminescent Umbrashroom
+								providers = {
+									{ "i", 219212 },	-- Luminescent Umbrashroom
+									{ "o", 437726 },	-- Luminescent Umbrashroom
+								},
 							}),
 						},
 					}),
@@ -453,21 +580,30 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						provider = { "n", 224186 },	-- Ghos'opp
 						coord = { 54.5, 15.5, AZJ_KAHET },
 						groups = {
-							o(438039),	-- Alchemical Instruments
+							objective(1, {	-- 0/4 Alchemical Instruments destroyed
+								provider = { "o", 438039 },	-- Alchemical Instruments
+								coord = { 46.8, 15.5, NERUBAR },
+							}),
 						},
 					}),
 					q(81481, {	-- Sabotage: Transformatory Vessels
 						provider = { "n", 224183 },	-- Ghos'opp
 						coord = { 64.5, 87.3, AZJ_KAHET },
 						groups = {
-							o(438037),	-- Black Blood Vessel
+							objective(1, {	-- 0/3 Black Blood Vessel destroyed
+								provider = { "o", 438037 },	-- Black Blood Vessel
+								coord = { 57.9, 79.5, NERUBAR },
+							}),
 						},
 					}),
 					q(81505, {	-- Sabotage: Venomancers
 						provider = { "n", 224184 },	-- Ghos'opp
 						coord = { 39.5, 51.4, AZJ_KAHET },
 						groups = {
-							o(438038),	-- Venomancy Flask
+							objective(1, {	-- 0/5 Venomancy Flasks destroyed
+								provider = { "o", 438038 },	-- Venomancy Flask
+								coord = { 42.3, 40.5, NERUBAR },
+							}),
 						},
 					}),
 					q(81482, {	-- Testing Formulae: Gelatinous Unguent
@@ -475,6 +611,9 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						coord = { 50.6, 47.1, NERUBAR },
 						crs = { 221072 },	-- Unwitting Hollowguard
 						groups = {
+							objective(1, {	-- 0/3 Gelatinous Unguent tested
+								provider = { "i", 219323 },	-- Gelatinous Unguent
+							}),
 							i(219323),	-- Gelatinous Unguent (QI!)
 						},
 					}),
@@ -483,6 +622,9 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						coord = { 30.9, 23.0, NERUBAR },
 						crs = { 226580 },	-- Unwitting Skeinsguard
 						groups = {
+							objective(1, {	-- 0/3 Malodorous Philter tested
+								provider = { "i", 219322 },	-- Malodorous Philter
+							}),
 							i(219322),	-- Malodorous Philter (QI!)
 						},
 					}),
@@ -491,6 +633,9 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						coord = { 47.9, 9.7, NERUBAR },
 						crs = { 226579 },	-- Unwitting Umbraguard
 						groups = {
+							objective(1, {	-- 0/3 Roiling Elixir tested
+								provider = { "i", 219324 },	-- Roiling Elixir
+							}),
 							i(219324),	-- Roiling Elixir (QI!)
 						},
 					}),
@@ -499,14 +644,18 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						coord = { 65.1, 78.8, AZJ_KAHET },
 						crs = { 221060 },	-- Pustulant Feaster
 						groups = {
-							i(219228),	-- Fetid Slime Sac (QI!)
+							objective(1, {	-- 0/6 Fetid Slime Sac
+								provider = { "i", 219228 },	-- Fetid Slime Sac
+							}),
 						},
 					}),
 					q(81497, {	-- Wild Reagents: Salien Gutters
 						provider = { "n", 224181 },	-- Ghos'opp
 						coord = { 61.1, 74.4, AZJ_KAHET },
 						groups = {
-							i(219227),	-- Swollen Kobyss Eye (QI!)
+							objective(1, {	-- 0/6 Swollen Kobyss Eye
+								provider = { "i", 219227 },	-- Swollen Kobyss Eye
+							}),
 						},
 					}),
 					q(81498, {	-- Wild Reagents: Twitching Gorge
@@ -517,7 +666,9 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 							220765,	-- Juvenile Snail
 						},
 						groups = {
-							i(219254),	-- Writhing Antennae (QI!)
+							objective(1, {	-- 0/4 Writhing Antennae
+								provider = { "i", 219254 },	-- Writhing Antennae
+							}),
 						},
 					}),
 				})),
@@ -537,13 +688,26 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						provider = { "n", 224193 },	-- Ru'murh
 						coord = { 55.0, 26.6, NERUBAR },
 						groups = {
-							o(437205, {	-- Sureki War Chest
-								coord = { 67.3, 33.0, NERUBAR },
-								groups = {
-									i(219016),	-- Coated Steel Tips (QI!)
-									i(218456),	-- Precious Gems (QI!)
-									i(219017),	-- Silver Armor Clasps (QI!)
+							objective(3, {	-- 0/1 Silver Armor Clasps
+								providers = {
+									{ "i", 219017 },	-- Silver Armor Clasps
+									{ "o", 437205 },	-- Sureki War Chest
 								},
+								coord = { 67.3, 33.0, NERUBAR },
+							}),
+							objective(4, {	-- 0/1 Coated Steel Tips
+								providers = {
+									{ "i", 219016 },	-- Coated Steel Tips
+									{ "o", 437205 },	-- Sureki War Chest
+								},
+								coord = { 67.3, 33.0, NERUBAR },
+							}),
+							objective(5, {	-- 0/1 Precious Gems
+								providers = {
+									{ "i", 218456 },	-- Precious Gems
+									{ "o", 437205 },	-- Sureki War Chest
+								},
+								coord = { 67.3, 33.0, NERUBAR },
 							}),
 						},
 					}),
@@ -551,12 +715,15 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						provider = { "n", 224195 },	-- Ru'murh
 						coord = { 73.3, 50.9, NERUBAR },
 						groups = {
+							objective(2, {	-- 0/1 Kaheti Etching
+								providers = {
+									{ "i", 219347 },	-- Kaheti Etching
+									{ "o", 439324 },	-- Discarded Artifacts
+								},
+								coord = { 36.6, 28.1, NERUBAR },
+							}),
 							n(221116, {	-- Mug of Screamer Venom
 								coord = { 77.7, 53.8, NERUBAR },
-							}),
-							o(439324, {	-- Discarded Artifacts
-								coord = { 36.6, 28.1, NERUBAR },
-								groups = { i(219347) },	-- Kaheti Etching (QI!)
 							}),
 						},
 					}),
@@ -564,11 +731,12 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						provider = { "n", 224194 },	-- Ru'murh
 						coord = { 70.3, 31.8, NERUBAR },
 						groups = {
-							o(439291, {	-- Repossessed Goods
-								coord = { 72.1, 45.4, NERUBAR },
-								groups = {
-									i(219344),	-- Immaculate Spidersilk (QI!)
+							objective(2, {	-- 0/1 Immaculate Spidersilk
+								providers = {
+									{ "i", 219344 },	-- Immaculate Spidersilk
+									{ "o", 439291 },	-- Repossessed Goods
 								},
+								coord = { 72.1, 45.4, NERUBAR },
 							}),
 						},
 					}),
@@ -597,8 +765,11 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						provider = { "n", 224201 },	-- Ru'murh
 						coord = { 77.5, 42.9, AZJ_KAHET },
 						groups = {
-							o(439382, {	-- Suspicious Shipment
-								i(219358),	-- Bundle of Coded Silks (QI!)
+							objective(1, {	-- 0/6 Bundle of Coded Silks
+								providers = {
+									{ "i", 219358 },	-- Bundle of Coded Silks
+									{ "o", 439382 },	-- Suspicious Shipment
+								},
 							}),
 						},
 					}),
@@ -613,7 +784,9 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						provider = { "n", 224200 },	-- Ru'murh
 						coord = { 64.2, 75.3, AZJ_KAHET },
 						groups = {
-							i(219350),	-- Maddening Manifest (QI!)
+							objective(1, {	-- 0/1 Maddening Manifest
+								provider = { "i", 219350 },	-- Maddening Manifest
+							}),
 						},
 					}),
 					q(81484, {	-- Wet Work: Death of a Salesman
@@ -621,7 +794,11 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						coord = { 68.6, 51.1, NERUBAR },
 						crs = { 221055 },	-- Ascended Trafficker
 						groups = {
-							i(219292),	-- Perplexing Contraband (QI!)
+							objective(1, {	-- 0/3 Perplexing Contraband
+								provider = { "i", 219292 },	-- Perplexing Contraband
+								coord = { 64.6, 44.6, NERUBAR },
+								cr = 221055,	-- Ascended Trafficker
+							}),
 						},
 					}),
 					q(81500, {	-- Wet Work: Step Into Their Parlor
@@ -629,7 +806,11 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						coord = { 79.7, 56.8, NERUBAR },
 						crs = { 221063 },	-- Sureki Shadowstalker
 						groups = {
-							i(219293),	-- Sureki Intelligence (QI!)
+							objective(1, {	-- 0/3 Sureki Intelligence
+								provider = { "i", 219293 },	-- Sureki Intelligence
+								coord = { 78.6, 65.2, NERUBAR },
+								cr = 221063,	-- Sureki Shadowstalker
+							}),
 						},
 					}),
 					q(81555, {	-- Wet Work: Tithe to Kill
@@ -637,7 +818,11 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						coord = { 41.5, 22.4, NERUBAR },
 						crs = { 220315 },	-- Sureki Strongarm
 						groups = {
-							i(217996),	-- Sureki Tithe (QI!)
+							objective(1, {	-- 0/4 Sureki Tithe
+								provider = { "i", 217996 },	-- Sureki Tithe
+								coord = { 47.2, 17.2, NERUBAR },
+								cr = 220315,	-- Sureki Strongarm
+							}),
 						},
 					}),
 				})),
