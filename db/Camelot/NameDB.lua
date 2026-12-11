@@ -1671,6 +1671,7 @@ local ObjectNames = {
 	[658116] = "Lost Shipping Crate",
 	[658117] = "Lost Shipping Crate",
 	[659376] = "Black Tome",
+	[659742] = "Corrupted Tree",
 	[660647] = "Forgotten Loa Idol",
 	[660729] = "The Forsaken Ally",
 	[660730] = "Trollbane Conquests",

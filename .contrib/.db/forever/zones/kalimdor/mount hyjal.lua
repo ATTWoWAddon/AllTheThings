@@ -986,6 +986,38 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 			}),
+			q(99025, {	-- Heart of Flesh, Heart of Stone (Sentinel)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Direhorn Matriarch's Heart
+						provider = { "i", 285951 },	-- Direhorn Matriarch's Heart
+					}),
+					objective(2, {	-- 0/1 Stone Heart of the Watcher
+						provider = { "i", 285952 },	-- Stone Heart of the Watcher
+					}),
+					objective(3, {	-- 0/1 Corrupted Chestguard of the Sentinel
+						provider = { "i", 279025 },	-- Corrupted Chestguard of the Sentinel
+					}),
+				},
+			}),
+			q(99020, {	-- Heart of Flesh, Heart of Stone (Warden)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Direhorn Matriarch's Heart
+						provider = { "i", 285951 },	-- Direhorn Matriarch's Heart
+					}),
+					objective(2, {	-- 0/1 Stone Heart of the Watcher
+						provider = { "i", 285952 },	-- Stone Heart of the Watcher
+					}),
+					objective(3, {	-- 0/1 Corrupted Chestguard of the Warden
+						provider = { "i", 279024 },	-- Corrupted Chestguard of the Warden
+					}),
+				},
+			}),
 			q(96616, {	-- Herbs for the Bruised and Weary
 				qg = 244512,	-- Ortak Lomgok
 				coord = { 13.0, 52.8, MAP.MOUNT_HYJAL },
@@ -1723,12 +1755,17 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(92959, {	-- The Dying Ancients
 				sourceQuest = 91770,	-- Bark Bite
 				qg = 248366,	-- Fraxinus
-				qi = 248975,	-- Seed of the Ancients (PQI!)
 				coord = { 53.6, 84.4, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 55,
 				groups = {
-					objective(1),	-- 0/1 Seed planted in Sunderbark's remains
+					objective(1, {	-- 0/1 Seed planted in Sunderbark's remains
+						providers = {
+							{ "i", 248975 },	-- Seed of the Ancients
+							{ "o", 659742 },	-- Corrupted Tree
+						},
+						coord = { 63.3, 74.0, MAP.MOUNT_HYJAL },
+					}),
 					i(276754),	-- Sunderbark Vigil
 				},
 			}),
@@ -1826,12 +1863,76 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 			}),
+			q(99036, {	-- The Path of Frost (Harbinger)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Everfrost Sample
+						provider = { "i", 285960 },	-- Everfrost Sample
+					}),
+					objective(2, {	-- 0/1 Gandling's Signet Ring
+						provider = { "i", 285962 },	-- Gandling's Signet Ring
+					}),
+					objective(3, {	-- 0/1 Corrupted Boots of the Harbinger
+						provider = { "i", 279042 },	-- Corrupted Boots of the Harbinger
+					}),
+				},
+			}),
+			q(99039, {	-- The Path of Frost (Sentinel)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Everfrost Sample
+						provider = { "i", 285960 },	-- Everfrost Sample
+					}),
+					objective(2, {	-- 0/1 Gandling's Signet Ring
+						provider = { "i", 285962 },	-- Gandling's Signet Ring
+					}),
+					objective(3, {	-- 0/1 Corrupted Boots of the Sentinel
+						provider = { "i", 279041 },	-- Corrupted Boots of the Sentinel
+					}),
+				},
+			}),
+			q(99042, {	-- The Path of Frost (Warden)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Everfrost Sample
+						provider = { "i", 285960 },	-- Everfrost Sample
+					}),
+					objective(2, {	-- 0/1 Gandling's Signet Ring
+						provider = { "i", 285962 },	-- Gandling's Signet Ring
+					}),
+					objective(3, {	-- 0/1 Corrupted Boots of the Warden
+						provider = { "i", 279040 },	-- Corrupted Boots of the Warden
+					}),
+				},
+			}),
 			q(90647, {	-- The Staff of the Mountain
 				qg = 256222,	-- Ketharas
 				qi = 267079,	-- Staff of the Mountain (PQI!)
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
+			}),
+			q(98981, {	-- The Weight of the World (Harbinger)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Mantle of the Grand Crusader
+						provider = { "i", 285872 },	-- Mantle of the Grand Crusader
+					}),
+					objective(2, {	-- 0/1 Shattered Pauldron of Rivendare
+						provider = { "i", 285873 },	-- Shattered Pauldron of Rivendare
+					}),
+					objective(3, {	-- 0/1 Corrupted Pauldrons of the Harbinger
+						provider = { "i", 279030 },	-- Corrupted Pauldrons of the Harbinger
+					}),
+				},
 			}),
 			q(98979, {	-- The Weight of the World (Sentinel)
 				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end

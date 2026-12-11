@@ -7533,6 +7533,22 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "結實的箱子",
 		},
 	},
+[659742] = {
+		readable = "Corrupted Tree",
+		text = {
+			en = "Corrupted Tree",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [659876] = {
 		readable = "Candy Bucket",
 		model = 200946,
