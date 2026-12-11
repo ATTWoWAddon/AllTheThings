@@ -35,7 +35,11 @@ settings.CreateOptionSections(child, {
 		{ type = "check", key = "Expand:MiniList", text = L.EXPAND_MINILIST_CHECKBOX, tooltip = L.EXPAND_MINILIST_CHECKBOX_TOOLTIP },
 		{ type = "check", key = "Expand:Difficulty", text = L.EXPAND_DIFFICULTY_CHECKBOX, tooltip = L.EXPAND_DIFFICULTY_CHECKBOX_TOOLTIP },
 		{ type = "check", key = "WorldQuestsList:Currencies", advanced = true, text = L.FILL_DYNAMIC_QUESTS_CHECKBOX, tooltip = L.FILL_DYNAMIC_QUESTS_CHECKBOX_TOOLTIP },
-		{ type = "check", key = "QuestChain:Nested", advanced = true, text = L.NESTED_QUEST_CHAIN_CHECKBOX, tooltip = L.NESTED_QUEST_CHAIN_CHECKBOX_TOOLTIP },
+		{ type = "dropdown", key = "QuestChain:Layout", advanced = true, text = rawget(L, "QUEST_CHAIN_LAYOUT") or "Quest Chains", tooltip = rawget(L, "QUEST_CHAIN_LAYOUT_TOOLTIP") or "How a popout of a quest shows its quest chain.\n\nFlat: every quest of the chain in the order it is played, then what completing it leads to.\nNested: the quest's requirements nested under it, the earliest the deepest.\nUpon Completion: the earliest quest first, each next step nested under the one before it.", width = 140, labelWidth = 100, choices = {
+			{ value = "flat", text = rawget(L, "QUEST_CHAIN_LAYOUT_FLAT") or "Flat" },
+			{ value = "nested", text = rawget(L, "QUEST_CHAIN_LAYOUT_NESTED") or "Nested" },
+			{ value = "upon", text = rawget(L, "QUEST_CHAIN_LAYOUT_UPON") or "Upon Completion" },
+		} },
 		{ type = "check", key = "Popout:AvailableFrom", advanced = true, text = L.POPOUT_AVAILABLE_FROM_CHECKBOX, tooltip = L.POPOUT_AVAILABLE_FROM_CHECKBOX_TOOLTIP, OnChanged = UpdatePopouts },
 		{ type = "check", key = "Sort:Progress", advanced = true, text = L.SORT_BY_PROGRESS_CHECKBOX, tooltip = L.SORT_BY_PROGRESS_CHECKBOX_TOOLTIP },
 		-- (the Dynamic Categories style is on the Windows page, next to the layout of each window)

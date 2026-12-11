@@ -3101,6 +3101,119 @@ local function NestSourceQuestsNested(questChainRoot, questID)
 	end
 end
 
+-- Most quests which the Flat layout lists after the quest itself (a quest early in a zone can lead to most of it)
+local MAX_FOLLOWUP_QUESTS = 50
+local function SortByChainStep(a, b)
+	if a.__chainDepth ~= b.__chainDepth then return a.__chainDepth > b.__chainDepth end
+	return a.questID < b.questID
+end
+-- Lists the whole chain of 'questID' in the order it is played, without nesting: every quest it requires (the
+-- earliest first), then what completing it leads to under an 'Upon Completion' header
+local function NestSourceQuestsFlat(questChainRoot, questID)
+	questID = questID or 0
+	local depths = {[questID] = 9999};
+	local parents = {};
+	local refs = {[questID] = questChainRoot};
+	local inFilters = setmetatable({}, { __index = function(t, key)
+		local keyRef = refs[key]
+		if not keyRef then return false end
+		local filtered = app.CurrentCharacterFilters(keyRef) or false
+		t[key] = filtered
+		return filtered
+	end})
+
+	-- The quests it requires, each at the longest distance it has from the quest
+	local questRef = questID > 0 and Search("questID",questID) or app.EmptyTable;
+	local sqs = questRef.sourceQuests or questChainRoot.sourceQuests;
+	if sqs then
+		_reportedBadQuestSequence = nil;
+		for _,sq in ipairs(sqs) do
+			MapSourceQuestsRecursive(questID, sq, 1, depths, parents, refs, inFilters);
+		end
+	end
+	local steps = {}
+	for qID,ref in pairs(refs) do
+		if qID ~= questID then
+			ref.__chainDepth = depths[qID]
+			steps[#steps + 1] = ref
+		end
+	end
+	table.sort(steps, SortByChainStep)
+	for i=1,#steps do
+		local ref = steps[i]
+		ref.__chainDepth = nil
+		app.NestObject(questChainRoot, ref)
+	end
+
+	-- The quests it leads to: those which list it in their 'sourceQuests', and then the ones which those lead to
+	if questID < 1 then return end
+	local followups = {}
+	local listed = {[questID] = true}
+	local level, count = { questID }, 0
+	local depth = 0
+	while #level > 0 and count < MAX_FOLLOWUP_QUESTS do
+		depth = depth - 1
+		local nextLevel = {}
+		for i=1,#level do
+			local results = SearchForField("sourceQuestID", level[i])
+			if results then
+				for _,o in ipairs(results) do
+					local nextID = o.questID
+					if nextID and o.key == "questID" and not listed[nextID] and not refs[nextID] and count < MAX_FOLLOWUP_QUESTS then
+						listed[nextID] = true
+						count = count + 1
+						local ref = WrapNestedQuest(app.CloneClassInstance(o, true))
+						ref.SortType = "Total"
+						ref.__chainDepth = depth
+						followups[#followups + 1] = ref
+						nextLevel[#nextLevel + 1] = nextID
+					end
+				end
+			end
+		end
+		level = nextLevel
+	end
+	if #followups == 0 then return end
+	-- A quest which also requires another of these quests comes after it: order them by their longest path
+	-- from the quest (as negative depths, so that the same sort applies)
+	local followupDepths = {[questID] = 0}
+	for i=1,#followups do followupDepths[followups[i].questID] = followups[i].__chainDepth end
+	for _=1,#followups do
+		local changed
+		for i=1,#followups do
+			local ref = followups[i]
+			local sqs = ref.sourceQuests
+			if sqs then
+				for _,sq in ipairs(sqs) do
+					local sqDepth = followupDepths[sq]
+					if sqDepth and sqDepth - 1 < ref.__chainDepth then
+						ref.__chainDepth = sqDepth - 1
+						followupDepths[ref.questID] = ref.__chainDepth
+						changed = true
+					end
+				end
+			end
+		end
+		if not changed then break end
+	end
+	table.sort(followups, SortByChainStep)
+	local leadsTo = app.CreateRawText(L.UPON_COMPLETION, {
+		description = L.UPON_COMPLETION_DESC,
+		icon = 135932,
+		OnSetVisibility = app.ReturnTrue,
+		OnClick = app.UI.OnClick.IgnoreRightClick,
+		skipFull = true,
+		skipContains = true,
+		SortPriority = 2.0,
+	})
+	for i=1,#followups do
+		local ref = followups[i]
+		ref.__chainDepth = nil
+		app.NestObject(leadsTo, ref)
+	end
+	app.NestObject(questChainRoot, leadsTo)
+end
+
 local function BuildSourceQuestChain(group)
 	if not ((group.key == "questID" and group.questID) or group.sourceQuests) then return end
 
@@ -3136,9 +3249,30 @@ local function BuildSourceQuestChain(group)
 		end
 	end
 
+	local layout = app.Settings:GetTooltipSetting("QuestChain:Layout")
+	-- Show the whole Quest Chain in the order it is played
+	if layout == "flat" then
+		local questChainHeader = app.CreateRawText(rawget(L, "QUEST_CHAIN") or "Quest Chain", {
+			description = rawget(L, "QUEST_CHAIN_DESC") or "The quests this quest requires, in the order they are played, and the quests which completing it leads to.",
+			icon = 135932,
+			OnSetVisibility = app.ReturnTrue,
+			OnClick = app.UI.OnClick.IgnoreRightClick,
+			skipFull = true,
+			skipContains = true,
+			SortPriority = 1.0,	-- follow any raw content in group
+			sourceQuests = group.sourceQuests,
+		});
+		NestSourceQuestsFlat(questChainHeader, group.questID)
+		questChainHeader.sourceQuests = nil;
+		if questChainHeader.g and #questChainHeader.g > 0 then
+			app.NestObject(group, questChainHeader);
+		end
+		return
+	end
+
 	-- Show Quest Prereqs
 	if group.sourceQuests then
-		local useNested = app.Settings:GetTooltipSetting("QuestChain:Nested");
+		local useNested = layout == "nested";
 		local questChainHeader = app.CreateRawText(useNested and L.NESTED_QUEST_REQUIREMENTS or L.QUEST_CHAIN_REQ, {
 			description = L.QUEST_CHAIN_REQ_DESC,
 			icon = 135932,
