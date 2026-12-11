@@ -20,13 +20,32 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 78659 },	-- Where The Light Touches
 				provider = { "n", 224310 },	-- Great Kyron
 				coord = { 71.6, 57.6, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/6 Nerubian Burrow Destroyed
+						provider = { "o", 411984 },	-- Nerubian Burrow
+						coord = { 65.0, 9.4, AZJ_KAHET },
+					}),
+				},
 			}),
 			q(79999, {	-- Igniting Hope
 				sourceQuests = { 78659 },	-- Where The Light Touches
 				provider = { "n", 213116 },	-- Faerin
 				coord = { 71.6, 57.6, HALLOWFALL },
 				groups = {
-					i(216669),	-- Shattered Remnants (QI!)
+					objective(1, {	-- 0/5 Shattered Remnants
+						provider = { "i", 216669 },	-- Shattered Remnants
+						crs = {
+							213129,	-- Dreadstrike Subjugator
+							213189,	-- Dreadstrike Priest
+							213320,	-- Dreadstrike Flitterer
+							217481,	-- Dreadstrike Ambusher
+							218454,	-- Dreadstrike Flitterer
+							221300,	-- Direweb Ritualist
+							221302,	-- Direweb Marauder
+							221303,	-- Direweb Lasher
+							222104,	-- Direweb Marauder
+						},
+					}),
 					i(224189),	-- Ivory Tinderbox (QI!)
 				},
 			}),
@@ -34,19 +53,34 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 78665 },	-- Tunnel Trouble
 				provider = { "n", 224310 },	-- Great Kyron
 				coord = { 70.1, 61.3, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/12 Nerubian attackers slain
+						providers = {
+							{ "n", 213129 },	-- Dreadstrike Subjugator
+							{ "n", 213320 },	-- Dreadstrike Flitterer
+							{ "n", 221302 },	-- Direweb Marauder
+							{ "n", 222104 },	-- Direweb Marauder
+							{ "n", 213189 },	-- Dreadstrike Priest
+							{ "n", 221858 },	-- Dreadstrike Priest
+						},
+					}),
+				},
 			}),
 			q(78667, {	-- Rekindled Memories
 				sourceQuests = { 79999 },	-- Igniting Hope
 				provider = { "n", 213116 },	-- Faerin
 				coord = { 70.1, 61.0, HALLOWFALL },
 				groups = {
+					objective(1, {	-- 0/6 Arathi Tinderbox
+						providers = {
+							{ "i", 213191 },	-- Arathi Tinderbox
+							{ "o", 421909 },	-- Fallen Defender
+						},
+					}),
 					i(220126),	-- Lamplighter's Cinch
 					i(220125),	-- Lamplighter's Epaulets
 					i(220119),	-- Lamplighter's Handwraps
 					i(220127),	-- Lamplighter's Sabatons
-					o(421909, {	-- Fallen Defender
-						i(213191),	-- Arathi Tinderbox (QI!)
-					}),
 				},
 			}),
 			q(78668, {	-- Rally on the Dawnbreaker
@@ -62,8 +96,15 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 224945 },	-- Faerin
 				coord = { 57.5, 64.4, HALLOWFALL },
 				groups = {
-					o(411930, {	-- Blackpowder Barrel
-						i(213630),	-- Keg of Black Powder (QI!)
+					objective(1, {	-- 0/4 Keg of Black Powder
+						providers = {
+							{ "i", 213630 },	-- Keg of Black Powder
+							{ "o", 411930 },	-- Blackpowder Barrel
+						},
+					}),
+					objective(2, {	-- 0/4 Siege weapon destroyed
+						provider = { "o", 434813 },	-- Blackpowder Barrel
+						coord = { 59.4, 65.5, HALLOWFALL },
 					}),
 					i(220118),	-- Arathi Demolition Charge
 				},
@@ -73,9 +114,33 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 224946 },	-- Great Kyron
 				coord = { 57.5, 64.4, HALLOWFALL },
 				groups = {
-					i(216658),	-- Sureki Shadecaster (QI!)
-					i(216659),	-- Sureki Shadecaster (QI!)
-					i(216660),	-- Sureki Shadecaster (QI!)
+					objective(2, {	-- 0/1 Sureki Shadecaster
+						provider = { "i", 216658 },	-- Sureki Shadecaster
+						crs = {
+							213129,	-- Dreadstrike Subjugator
+							221300,	-- Direweb Ritualist
+							221302,	-- Direweb Marauder
+							221303,	-- Direweb Lasher
+						},
+					}),
+					objective(3, {	-- 0/1 Sureki Shadecaster
+						provider = { "i", 216659 },	-- Sureki Shadecaster
+						crs = {
+							213129,	-- Dreadstrike Subjugator
+							221300,	-- Direweb Ritualist
+							221302,	-- Direweb Marauder
+							221303,	-- Direweb Lasher
+						},
+					}),
+					objective(4, {	-- 0/1 Sureki Shadecaster
+						provider = { "i", 216660 },	-- Sureki Shadecaster
+						crs = {
+							213129,	-- Dreadstrike Subjugator
+							221300,	-- Direweb Ritualist
+							221302,	-- Direweb Marauder
+							221303,	-- Direweb Lasher
+						},
+					}),
 				},
 			}),
 			q(82836, {	-- Zero out Xerosh
@@ -85,6 +150,12 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				},
 				provider = { "n", 213120 },	-- Anduin Wrynn
 				coord = { 57.5, 64.3, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/1 Siegelord Xerosh slain
+						provider = { "n", 224311 },	-- Siegelord Xerosh
+						coord = { 57.6, 68.2, HALLOWFALL },
+					}),
+				},
 			}),
 			q(78671, {	-- The Light of the Dawntower
 				sourceQuests = { 82836 },	-- Zero out Xerosh
@@ -102,16 +173,40 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 78671 },	-- The Light of the Dawntower
 				provider = { "n", 213116 },	-- Faerin
 				coord = { 54.1, 64.7, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/1 Skiff taken to Lorel's Crossing
+						provider = { "n", 215779 },	-- Lamplighter Skiff
+						coord = { 53.8, 64.0, HALLOWFALL },
+					}),
+				},
 			}),
 			q(78929, {	-- Tricks of the Dark
 				sourceQuests = { 78672 },	-- A Lamplighter's Duty
 				provider = { "n", 214378 },	-- Faerin
 				coord = { 53.9, 31.4, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/5 Arathi rescued
+						provider = { "n", 215891 },	-- Arathi Captive
+						coord = { 53.6, 30.2, HALLOWFALL },
+					}),
+				},
 			}),
 			q(78932, {	-- Fickle Fiendish Fish
 				sourceQuests = { 78672 },	-- A Lamplighter's Duty
 				provider = { "n", 214376 },	-- General Steelstrike
 				coord = { 53.9, 31.5, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/13 Kobyss invaders slain
+						providers = {
+							{ "n", 215654 },	-- Deepwater Abomination
+							{ "n", 215680 },	-- Deepwater Eel
+							{ "n", 215684 },	-- Drowned Arathi
+							{ "n", 215679 },	-- Deepslasher Kobyss
+							{ "n", 215683 },	-- Awakener Kobyss
+							{ "n", 215750 },	-- Deepwater Kobyss
+						},
+					}),
+				},
 			}),
 			------ Stay awhile and listen ------
 			hqt(81594, {	-- Stay awhile and listen: Faerin Lothar
@@ -133,6 +228,13 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 214378 },	-- Faerin
 				coord = { 53.9, 30.7, HALLOWFALL },
 				groups = {
+					objective(1, {	-- 0/1 Torch lit
+						provider = { "o", 439270 },	-- Torch
+						coord = { 55.1, 32.7, HALLOWFALL },
+					}),
+					objective(2, {	-- 0/6 Arathi groups rallied
+						provider = { "n", 216464 },	-- Arathi Farmer
+					}),
 					i(220507),	-- Lamplighter's Torch (COSMETIC!)
 					i(220508),	-- Lamplighter's Unlit Torch (COSMETIC!)
 				},
@@ -144,6 +246,20 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				},
 				provider = { "n", 214376 },	-- General Steelstrike
 				coord = { 55.2, 32.7, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/1 Deepsludger slain
+						provider = { "n", 216536 },	-- Deepsludger
+						coord = { 53.4, 32.6, HALLOWFALL },
+					}),
+					objective(2, {	-- 0/1 The Abominable Wavecrasher slain
+						provider = { "n", 216526 },	-- The Abominable Wavecrasher
+						coord = { 54.4, 33.8, HALLOWFALL },
+					}),
+					objective(3, {	-- 0/1 Tidelord Teethwretch slain
+						provider = { "n", 216527 },	-- Tidelord Teethwretch
+						coord = { 56.0, 34.0, HALLOWFALL },
+					}),
+				},
 			}),
 			q(78937, {	-- Shadow Upon Shadow
 				sourceQuests = {
@@ -157,16 +273,54 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 78937 },	-- Shadow Upon Shadow
 				provider = { "n", 214405 },	-- Alleria Windrunner
 				coord = { 55.8, 41.3, HALLOWFALL },
+				groups = {
+					objective(2, {	-- 0/4 Clues found outside the tower
+						providers = {
+							{ "n", 221411 },	-- Kelther Hearthen
+							{ "o", 421361 },	-- Order of Night Polearm
+							{ "o", 421358 },	-- Order of Night Journal
+							{ "o", 421355 },	-- Order of Night Poster
+						},
+						coords = {
+							{ 55.8, 42.0, HALLOWFALL },
+							{ 56.3, 40.7, HALLOWFALL },
+							{ 54.7, 43.0, HALLOWFALL },
+							{ 55.4, 42.0, HALLOWFALL },
+						},
+					}),
+				},
 			}),
 			q(78951, {	-- Ever Deeper Shadow
 				sourceQuests = { 78939 },	-- The Darkened Flame
 				provider = { "n", 214404 },	-- Faerin Lothar
 				coord = { 56.2, 42.0, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/10 Order of Night cultists slain
+						providers = {
+							{ "n", 216865 },	-- Glooming Belligerent
+							{ "n", 216868 },	-- Glooming Darkweaver
+							{ "n", 256722 },	-- Glooming Disciple
+							{ "n", 216867 },	-- Glooming Disciple
+							{ "n", 216869 },	-- Glooming Skulk
+							{ "n", 256721 },	-- Glooming Disciple
+							{ "n", 256724 },	-- Glooming Belligerent
+						},
+					}),
+				},
 			}),
 			q(78952, {	-- The Final Resistance
 				sourceQuests = { 78951 },	-- Ever Deeper Shadow
 				provider = { "n", 214413 },	-- Faerin Lothar
 				coord = { 55.8, 40.5, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/1 Shadow Rift destroyed
+						provider = { "n", 221709 },	-- Shadow Rift
+					}),
+					objective(2, {	-- 0/1 Anguishing Nightmare slain
+						provider = { "n", 214415 },	-- Anguishing Nightmare
+						coord = { 55.0, 40.0, HALLOWFALL },
+					}),
+				},
 			}),
 			q(81690, {	-- The Light at the End of the Tunnel
 				sourceQuests = { 78952 },	-- Ever Deeper Shadow
@@ -196,7 +350,16 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 213108 },	-- General Steelstrike
 				coord = { 43.4, 48.6, HALLOWFALL },
 				groups = {
-					i(217708),	-- A Round of Drinks (QI!)
+					objective(2, {	-- 0/1 A Round of Drinks
+						provider = { "i", 217708 },	-- A Round of Drinks
+					}),
+					objective(3, {	-- 0/4 Hand out the Drinks
+						provider = { "o", 433767 },	-- Drink
+						coord = { 42.7, 55.8, HALLOWFALL },
+					}),
+					objective(4, {	-- 0/1 Cobbled Together Bandage
+						provider = { "i", 216687 },	-- Cobbled Together Bandage
+					}),
 				},
 			}),
 			------ Stay awhile and listen ------
@@ -218,20 +381,49 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 218182 },	-- Alleria Windrunner
 				coord = { 42.8, 55.7, HALLOWFALL },
 				groups = {
-					o_repeated({
-						i(217995),	-- Order of Night Propaganda (QI!)
-						i(217993),	-- Order of Night Propaganda (QI!)
-						i(217900),	-- Order of Night Propaganda (QI!)
-						i(217990),	-- Order of Night Propaganda (QI!)
-						o(433907),	-- Order of Night Propaganda
-						o(424436),	-- Order of Night Propaganda
+					objective(1, {	-- 0/8 Order of Night Propaganda
+						provider = { "i", 217988 },	-- Order of Night Propaganda
 					}),
+					objective(5, {	-- 0/1 Order of Night Propaganda
+						providers = {
+							{ "i", 217990 },	-- Order of Night Propaganda
+							{ "o", 433907 },	-- Order of Night Propaganda
+							{ "o", 424436 },	-- Order of Night Propaganda
+						},
+					}),
+					objective(6, {	-- 0/1 Order of Night Propaganda
+						providers = {
+							{ "i", 217993 },	-- Order of Night Propaganda
+							{ "o", 433907 },	-- Order of Night Propaganda
+							{ "o", 424436 },	-- Order of Night Propaganda
+						},
+					}),
+					objective(7, {	-- 0/1 Order of Night Propaganda
+						providers = {
+							{ "i", 217995 },	-- Order of Night Propaganda
+							{ "o", 433907 },	-- Order of Night Propaganda
+							{ "o", 424436 },	-- Order of Night Propaganda
+						},
+					}),
+					i(217900),	-- Order of Night Propaganda (QI!)
 				},
 			}),
 			q(78626, {	-- Spar Day
 				sourceQuests = { 79297 },	-- Nightwatch
 				provider = { "n", 213108 },	-- General Steelstrike
 				coord = { 41.3, 53.0, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/8 Duel Arathi Recruits
+						providers = {
+							{ "n", 214429 },	-- Arathi Reserve
+							{ "n", 215727 },	-- Arathi Reserve
+						},
+						coords = {
+							{ 41.2, 52.6, HALLOWFALL },
+							{ 41.8, 52.2, HALLOWFALL },
+						},
+					}),
+				},
 			}),
 			------ Stay awhile and listen ------
 			hqt(81636, {	-- Stay awhile and listen: General Steelstrike
@@ -245,6 +437,12 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 78626 },	-- Spar Day
 				provider = { "n", 213108 },	-- General Steelstrike
 				coord = { 41.3, 53.0, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/3 Play with orphans
+						provider = { "n", 214386 },	-- Arathi Orphan
+						coord = { 40.8, 50.8, HALLOWFALL },
+					}),
+				},
 			}),
 			q(78615, {	-- The Bell Tolls
 				sourceQuests = { 78614 },	-- Mereldar's Light
@@ -255,11 +453,40 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 78615 },	-- The Bell Tolls
 				provider = { "n", 213108 },	-- General Steelstrike
 				coord = { 41.1, 54.8, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/15 Kobyss Attackers slain
+						providers = {
+							{ "n", 213400 },	-- Ragefin Carver
+							{ "n", 213405 },	-- Ragefin Shadowcaster
+							{ "n", 213408 },	-- Ragefin Executioner
+							{ "n", 216028 },	-- Kobyss Attackers
+							{ "n", 221551 },	-- Grimslice <Ragefin Champion>
+							{ "n", 213401 },	-- Order of Night Adept
+							{ "n", 213406 },	-- Ragefin Necromancer
+							{ "n", 215652 },	-- Ragefin Carver
+							{ "n", 220621 },	-- Darkwater Tidecrusher
+						},
+					}),
+				},
 			}),
 			q(78621, {	-- The Shadow Rising
 				sourceQuests = { 78615 },	-- The Bell Tolls
 				provider = { "n", 214402 },	-- Alleria Windrunner
 				coord = { 41.1, 54.7, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/1 Old Grim slain
+						provider = { "n", 213403 },	-- Old Grim <Kobyss Deepspeaker>
+						coord = { 34.8, 54.6, HALLOWFALL },
+					}),
+					objective(2, {	-- 0/1 Heartfang slain
+						provider = { "n", 216035 },	-- Heartfang <Kobyss Deepspeaker>
+						coord = { 35.0, 56.8, HALLOWFALL },
+					}),
+					objective(3, {	-- 0/1 Lighteater slain
+						provider = { "n", 216036 },	-- Lighteater <Kobyss Deepspeaker>
+						coord = { 35.0, 52.4, HALLOWFALL },
+					}),
+				},
 			}),
 			q(78624, {	-- A Candle in the Dark
 				sourceQuests = {
@@ -269,6 +496,10 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 213108 },	-- General Steelstrike
 				coord = { 34.1, 54.7, HALLOWFALL },
 				groups = {
+					objective(4, {	-- 0/1 Aelric Leid slain
+						provider = { "n", 213208 },	-- Aelric Leid
+						coord = { 33.4, 54.6, HALLOWFALL },
+					}),
 					i(220133),	-- Flameguard's Band
 				},
 			}),
@@ -281,6 +512,24 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 78624 },	-- A Candle in the Dark
 				provider = { "n", 213107 },	-- Faerin Lothar
 				coord = { 33.6, 54.8, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/5 Speak to Arathi survivors
+						provider = { "n", 225226 },	-- Arathi Stalwart
+						coord = { 35.6, 54.0, HALLOWFALL },
+					}),
+					objective(2, {	-- 0/1 Check on Faerin and Alleria
+						provider = { "n", 213107 },	-- Faerin Lothar
+						coord = { 41.0, 54.6, HALLOWFALL },
+					}),
+					objective(3, {	-- 0/1 Check on General Steelstrike
+						provider = { "n", 225188 },	-- General Steelstrike
+						coord = { 33.6, 54.6, HALLOWFALL },
+					}),
+					objective(4, {	-- 0/1 Check on Anduin
+						provider = { "n", 214362 },	-- Anduin Wrynn
+						coord = { 33.6, 54.4, HALLOWFALL },
+					}),
+				},
 			}),
 			------ Stay awhile and listen ------
 			hqt(81631, {	-- Stay awhile and listen: Faerin Lothar
@@ -307,6 +556,20 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 78627 },	-- The Final Front
 				provider = { "n", 213108 },	-- General Steelstrike
 				coord = { 39.0, 71.6, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/15 Nerubians slain
+						providers = {
+							{ "n", 213395 },	-- Kaheti Ravager
+							{ "n", 213398 },	-- Kaheti Swarmer
+							{ "n", 217362 },	-- Kaheti Fighter
+							{ "n", 222909 },	-- Kaheti Swarmer
+							{ "n", 213396 },	-- Kaheti Shadeweaver
+							{ "n", 217336 },	-- Nerubians
+							{ "n", 217448 },	-- Kaheti Ambusher
+							{ "n", 222918 },	-- Kaheti Ravager
+						},
+					}),
+				},
 			}),
 			q(78630, {	-- The Rise of the Reckoning
 				sourceQuests = {
@@ -334,6 +597,9 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 213613 },	-- Aemyra Acton
 				coord = { 50.0, 20.8, HALLOWFALL },
 				groups = {
+					objective(1, {	-- 0/10 Cages Burned
+						provider = { "i", 211945 },	-- Torch of Holy Flame
+					}),
 					i(211945),	-- Torch of Holy Flame (QI!)
 				},
 			}),
@@ -341,6 +607,20 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 78686 },	-- Lights Out
 				provider = { "n", 213614 },	-- Taenar Strongoth
 				coord = { 49.9, 20.9, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/1 Droopfin slain
+						provider = { "n", 213716 },	-- Droopfin
+						coord = { 45.6, 15.6, HALLOWFALL },
+					}),
+					objective(2, {	-- 0/1 Bristlespine slain
+						provider = { "n", 213717 },	-- Bristlespine
+						coord = { 44.4, 14.2, HALLOWFALL },
+					}),
+					objective(3, {	-- 0/1 Sharpfang slain
+						provider = { "n", 213718 },	-- Sharpfang
+						coord = { 47.8, 16.6, HALLOWFALL },
+					}),
+				},
 			}),
 			q(78690, {	-- Situational Awareness
 				sourceQuests = {
@@ -358,8 +638,11 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 					{ 45.8, 13.1, HALLOWFALL },
 				},
 				groups = {
-					o(416401, {	-- Kobyss Spear
-						i(211948),	-- Kobyss Spear (QI!)
+					objective(1, {	-- 0/8 Kobyss Spear
+						providers = {
+							{ "i", 211948 },	-- Kobyss Spear
+							{ "o", 416401 },	-- Kobyss Spear
+						},
 					}),
 				},
 			}),
@@ -367,6 +650,20 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 78690 },	-- Situational Awareness
 				provider = { "n", 213614 },	-- Taenar Strongoth
 				coord = { 45.7, 13.1, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/12 Kobyss attackers slain
+						providers = {
+							{ "n", 213619 },	-- Murkfin Sciomancer
+							{ "n", 213622 },	-- Murkfin Depthstalker
+							{ "n", 213717 },	-- Bristlespine
+							{ "n", 215649 },	-- Kobyss Trickster
+							{ "n", 213621 },	-- Murkfin Ravager
+							{ "n", 213716 },	-- Droopfin
+							{ "n", 213718 },	-- Sharpfang
+							{ "n", 215648 },	-- Kobyss Fighter
+						},
+					}),
+				},
 			}),
 			q(78692, {	-- Teach a Man to Fish
 				sourceQuests = {
@@ -381,13 +678,27 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 213614 },	-- Taenar Strongoth
 				coord = { 45.7, 13.1, HALLOWFALL },
 				groups = {
-					i(212317),	-- Recovered Tinderbox (QI!)
+					objective(1, {	-- 0/4 Recovered Tinderbox
+						provider = { "i", 212317 },	-- Recovered Tinderbox
+						coord = { 49.4, 16.6, HALLOWFALL },
+						cr = 215577,	-- Indomitable Stalwart
+					}),
 				},
 			}),
 			q(78691, {	-- The One that Got Away
 				sourceQuests = { 78692 },	-- Teach a Man to Fish
 				provider = { "n", 213787 },	-- Duke Velhan
 				coord = { 45.8, 13.0, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/1 Velhan Indomitable Conversation
+						provider = { "n", 213787 },	-- Duke Velhan
+						coord = { 45.8, 13.0, HALLOWFALL },
+					}),
+					objective(2, {	-- 0/1 Defeat Boneseer Hookjaw
+						provider = { "n", 213805 },	-- Boneseer Hookjaw
+						coord = { 49.6, 16.8, HALLOWFALL },
+					}),
+				},
 			}),
 			q(78695, {	-- Lamp Lit
 				sourceQuests = {
@@ -397,6 +708,10 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 213614 },	-- Taenar Strongoth
 				coord = { 45.7, 13.1, HALLOWFALL },
 				groups = {
+					objective(1, {	-- 0/8 Torches placed
+						provider = { "o", 417350 },	-- Arathi Torch
+						coord = { 46.2, 12.7, HALLOWFALL },
+					}),
 					i(225944),	-- Sturdy Arathi Censer (COSMETIC!)
 				},
 			}),
@@ -417,6 +732,42 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 217424 },	-- Baron Sybaestan Braunpyke
 				coord = { 30.9, 55.6, HALLOWFALL },
 				groups = {
+					objective(1, {	-- 0/2 Darkwater Evoker slain
+						providers = {
+							{ "n", 220990 },	-- Darkwater Evoker
+							{ "n", 220991 },	-- Darkwater Ranger
+							{ "n", 225576 },	-- Darkwater Necromage
+						},
+						coords = {
+							{ 30.2, 59.2, HALLOWFALL },
+							{ 30.8, 56.2, HALLOWFALL },
+							{ 29.6, 56.8, HALLOWFALL },
+						},
+					}),
+					objective(2, {	-- 0/6 Darkwater Evoker slain
+						providers = {
+							{ "n", 220990 },	-- Darkwater Evoker
+							{ "n", 220991 },	-- Darkwater Ranger
+							{ "n", 225576 },	-- Darkwater Necromage
+						},
+						coords = {
+							{ 30.2, 59.2, HALLOWFALL },
+							{ 30.8, 56.2, HALLOWFALL },
+							{ 29.6, 56.8, HALLOWFALL },
+						},
+					}),
+					objective(3, {	-- 0/10 Darkwater Evoker slain
+						providers = {
+							{ "n", 220990 },	-- Darkwater Evoker
+							{ "n", 220991 },	-- Darkwater Ranger
+							{ "n", 225576 },	-- Darkwater Necromage
+						},
+						coords = {
+							{ 30.2, 59.2, HALLOWFALL },
+							{ 30.8, 56.2, HALLOWFALL },
+							{ 29.6, 56.8, HALLOWFALL },
+						},
+					}),
 					i(219211),	-- Darkwater Tooth (QI!)
 				},
 			}),
@@ -426,6 +777,12 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 					79641,	-- Wipe Away Their Smiles
 				},
 				provider = { "n", 221492 },	-- Baron Sybaestan Braunpyke
+				groups = {
+					objective(1, {	-- 0/1 Dreadfang the Merciless slain
+						provider = { "n", 220302 },	-- Dreadfang the Merciless
+						coord = { 29.0, 61.8, HALLOWFALL },
+					}),
+				},
 			}),
 			q(79644, {	-- Go to The Priory
 				sourceQuests = { 79643 },	-- Dreaded Dreadfang
@@ -442,7 +799,13 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 217398 },	-- Sister Etna Blayze
 				coord = { 40.5, 35.0, HALLOWFALL },
 				groups = {
-					i(218113),	-- Sweet-Sting Venom (QI!)
+					objective(1, {	-- 0/10 Sweet-Sting Venom
+						provider = { "i", 218113 },	-- Sweet-Sting Venom
+						crs = {
+							220500,	-- Sweet-Sting Worker
+							220502,	-- Invasive Sweet-Sting
+						},
+					}),
 				},
 			}),
 			q(79647, {	-- Burning Reflections
@@ -457,11 +820,30 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 79647 },	-- Burning Reflections
 				provider = { "n", 217398 },	-- Sister Etna Blayze
 				coord = { 39.6, 37.2, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/1 Inspect funerary platform
+						provider = { "o", 434403 },	-- Funerary Platform
+						coord = { 38.6, 37.8, HALLOWFALL },
+					}),
+				},
 			}),
 			q(79649, {	-- Sacred Flame Inquisition
 				sourceQuests = { 79648 },	-- Missing Somebody
 				provider = { "n", 217398 },	-- Sister Etna Blayze
 				coord = { 39.6, 37.2, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/5 Suspicious Clergy questioned
+						providers = {
+							{ "n", 217434 },	-- Helpful Clergy
+							{ "n", 217452 },	-- Vitner Monk
+							{ "n", 217464 },	-- Pious Disciple
+						},
+						coords = {
+							{ 39.6, 37.0, HALLOWFALL },
+							{ 40.0, 36.8, HALLOWFALL },
+						},
+					}),
+				},
 			}),
 			q(79650, {	-- Priory of the Sacred Flame: A Brother's Grief
 				sourceQuests = { 79649 },	-- Sacred Flame Inquisition
@@ -469,6 +851,15 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				coord = { 40.3, 34.9, HALLOWFALL },
 				maps = { 2308, 2309 },	-- Priory of the Sacred Flame
 				groups = {
+					objective(1, {	-- 0/1 Speak with General Steelstrike in Mereldar
+						provider = { "n", 215335 },	-- General Steelstrike
+					}),
+					objective(2, {	-- 0/1 Defeat Baron Braunpyke
+						provider = { "n", 207939 },	-- Baron Braunpyke
+					}),
+					objective(3, {	-- 0/1 Defeat Prioress Murrpray
+						provider = { "n", 207940 },	-- Prioress Murrpray
+					}),
 					i(226139),	-- Arathi Officer's Gauntlets
 					i(226137),	-- Inquisitive Sister's Cinch
 					i(226134),	-- Mourning Baron's Shoulderpads
@@ -486,7 +877,9 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 213145 },	-- Auralia Steelstrike
 				coord = { 41.3, 53.1, HALLOWFALL },
 				groups = {
-					i(216694),	-- Letter of Recommendation (QI!)
+					objective(2, {	-- 0/1 Letter of Recommendation
+						provider = { "i", 216694 },	-- Letter of Recommendation
+					}),
 				},
 			}),
 			q(82213, {	-- A Batty Request
@@ -494,20 +887,41 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 213145 },	-- Auralia Steelstrike
 				coord = {41.3, 53.1, HALLOWFALL },
 				groups = {
-					i(222920),	-- Shacklefang Leafnose Meat (QI!)
+					objective(1, {	-- 0/8 Shacklefang Leafnose Meat
+						providers = {
+							{ "i", 222920 },	-- Shacklefang Leafnose Meat
+							{ "o", 441864 },	-- Portal to Somewhere
+						},
+						coord = { 63.5, 43.9, HALLOWFALL },
+						cr = 223167,	-- Shacklefang Leafnose
+					}),
 				},
 			}),
 			q(82214, {	-- Does Anyone Like Wasps?
 				sourceQuests = { 82216 },	-- Economical Request
 				provider = { "n", 213145 },	-- Auralia Steelstrike
 				coord = { 41.3, 53.1, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/10 Shacklefang Hornet slain
+						providers = {
+							{ "n", 222496 },	-- Wandering Stinger
+							{ "n", 223178 },	-- Shacklefang Hornet
+						},
+						coords = {
+							{ 63.4, 43.8, HALLOWFALL },
+							{ 57.6, 48.6, HALLOWFALL },
+						},
+					}),
+				},
 			}),
 			q(82215, {	-- Regular Fiber
 				sourceQuests = { 82216 },	-- Economical Request
 				provider = { "n", 213145 },	-- Auralia Steelstrike
 				coord = { 41.3, 53.1, HALLOWFALL },
 				groups = {
-					i(222925),	-- Tough Ivy Fiber (QI!)
+					objective(1, {	-- 0/5 Tough Ivy Fiber
+						provider = { "i", 222925 },	-- Tough Ivy Fiber
+					}),
 				},
 			}),
 			q(82217, {	-- Underground Economics
@@ -519,10 +933,27 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 225711 },	-- General Steelstrike
 				coord = { 68.4, 44.6, HALLOWFALL },
 				groups = {
+					objective(1, {	-- 0/3 Arathi Trade Goods
+						provider = { "i", 223638 },	-- Arathi Trade Goods
+					}),
+					objective(4, {	-- 0/1 Convince Andee Seabraid to trade with the Arathi
+						provider = { "n", 223193 },	-- Andee Seabraid <T&W Trading Post>
+						coord = { 68.4, 44.6, HALLOWFALL },
+					}),
+					objective(5, {	-- 0/1 Convince Teha to Trade with the Arathi
+						provider = { "n", 223194 },	-- Teha <Zen'shiri Trading Post>
+						coord = { 68.4, 44.6, HALLOWFALL },
+					}),
+					objective(6, {	-- 0/1 Tough Ivy Rope
+						provider = { "i", 223890 },	-- Tough Ivy Rope
+					}),
+					objective(7, {	-- 0/1 Assorted Spices
+						provider = { "i", 223892 },	-- Assorted Spices
+					}),
+					objective(8, {	-- 0/1 Flame-Touched Weaponry
+						provider = { "i", 223889 },	-- Flame-Touched Weaponry
+					}),
 					-- i(223638),	-- Arathi Trade Goods (QI!)
-					i(223892),	-- Assorted Spices (QI!)
-					i(223889),	-- Flame-Touched Weaponry (QI!)
-					i(223890),	-- Tough Ivy Rope (QI!)
 				},
 			}),
 			------ Stay awhile and listen ------
@@ -539,11 +970,13 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 213145 },	-- Auralia Steelstrike
 				coord = { 42.3, 55.0, HALLOWFALL },
 				groups = {
-					o_repeated({
-						i(222953),	-- Light-Bathed Lotus Cuttings (QI!)
-						o(444028),	-- Light-Bathed Lotus
-						o(444029),	-- Light-Bathed Lotus
-						o(444030),	-- Light-Bathed Lotus
+					objective(1, {	-- 0/7 Light-Bathed Lotus Cuttings
+						providers = {
+							{ "i", 222953 },	-- Light-Bathed Lotus Cuttings
+							{ "o", 444028 },	-- Light-Bathed Lotus
+							{ "o", 444029 },	-- Light-Bathed Lotus
+							{ "o", 444030 },	-- Light-Bathed Lotus
+						},
 					}),
 				},
 			}),
@@ -552,9 +985,13 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 82217 },	-- Underground Economics
 				provider = { "n", 213145 },	-- Auralia Steelstrike
 				coord = { 42.3, 55.0, HALLOWFALL },
+				qi = 222976,	-- Flame-Tempered Harpoon (PQI!)
 				groups = {
-					i(222951),	-- Eagle Fillet (QI!)
-					i(222976),	-- Flame-Tempered Harpoon (QI!)
+					objective(1, {	-- 0/5 Eagle Fillet
+						provider = { "i", 222951 },	-- Eagle Fillet
+						coord = { 25.4, 54.8, HALLOWFALL },
+						cr = 223191,	-- Light-Bathed Eagle
+					}),
 				},
 			}),
 			q(82221, {	-- Full Dress
@@ -564,17 +1001,73 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				},
 				provider = { "n", 223267 },	-- Auralia Steelstrike
 				coord = { 44.5, 50.8, HALLOWFALL },
+				groups = {
+					objective(2, {	-- 0/1 Place Banner
+						provider = { "o", 444136 },	-- Lamplighter Banner
+						coord = { 44.6, 51.0, HALLOWFALL },
+					}),
+					objective(3, {	-- 0/1 Place Tinderbox
+						provider = { "o", 446554 },	-- Tinderbox
+						coord = { 44.6, 50.8, HALLOWFALL },
+					}),
+				},
 			}),
 			q(82222, {	-- Cooking With Style
 				sourceQuests = { 82221 },	-- Full Dress
 				provider = { "n", 223268 },	-- General Steelstrike
 				coord = { 44.6, 50.7, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/1 Join the Steelstrikes in the Cookhouse
+						provider = { "o", 449187 },	-- Carrots for Chopping
+						coord = { 43.9, 49.7, HALLOWFALL },
+					}),
+					objective(2, {	-- 0/1 Chop Vegetables
+						provider = { "o", 451554 },	-- Cheese for Throwing
+						coord = { 43.9, 49.7, HALLOWFALL },
+					}),
+					objective(5, {	-- 0/100% Talk to General Steelstrike to start cooking
+						providers = {
+							{ "o", 451408 },	-- Carrots for Chopping
+							{ "o", 451512 },	-- Cheese for Throwing
+							{ "o", 454353 },	-- Fish for Chopping
+							{ "o", 454361 },	-- Spices for Throwing
+						},
+						coords = {
+							{ 43.9, 49.8, HALLOWFALL },
+							{ 43.9, 49.7, HALLOWFALL },
+						},
+					}),
+					objective(6, {	-- 0/1 Cooking Pot slain
+						provider = { "n", 224237 },	-- Cooking Pot
+						coord = { 43.8, 49.6, HALLOWFALL },
+					}),
+				},
 			}),
 			q(82223, {	-- A Home Cooked Meal
 				sourceQuests = { 82222 },	-- Cooking With Style
 				provider = { "n", 224154 },	-- General Steelstrike
 				coord = { 43.9, 49.7, HALLOWFALL },
 				groups = {
+					objective(1, {	-- 0/1 Have a seat at the Steelstrike dinner table
+						provider = { "o", 452387 },	-- Chair
+						coord = { 44.6, 50.8, HALLOWFALL },
+					}),
+					objective(3, {	-- 0/1 Talk to Fynn Steelstrike
+						provider = { "n", 223258 },	-- Fynn Steelstrike
+						coord = { 44.6, 50.6, HALLOWFALL },
+					}),
+					objective(4, {	-- 0/1 Talk to Tara Steelstrike
+						provider = { "n", 224338 },	-- Tara Steelstrike
+						coord = { 44.6, 50.6, HALLOWFALL },
+					}),
+					objective(5, {	-- 0/1 Talk to Auralia Steelstrike
+						provider = { "n", 223267 },	-- Auralia Steelstrike
+						coord = { 68.4, 44.6, HALLOWFALL },
+					}),
+					objective(6, {	-- 0/1 Talk to Vaelisia Steelstrike
+						provider = { "n", 225745 },	-- Vaelisia Steelstrike
+						coord = { 44.6, 50.6, HALLOWFALL },
+					}),
 					i(225894),	-- Recipe: Beledar's Bounty (RECIPE!)
 				},
 			}),
@@ -589,9 +1082,12 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "o", 430581 },	-- Egg Basket
 				coord = { 60.8, 27.9, HALLOWFALL },
 				groups = {
-					o(430601, {	-- Hillhelm Egg
+					objective(1, {	-- 0/10 Hillhelm Egg
+						providers = {
+							{ "i", 217396 },	-- Hillhelm Egg
+							{ "o", 430601 },	-- Hillhelm Egg
+						},
 						coord = { 60.9, 27.7, HALLOWFALL },
-						groups = { i(217396) },	-- Hillhelm Egg (QI!)
 					}),
 				},
 			}),
@@ -604,7 +1100,9 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 206528 },	-- Aliya Hillhelm
 				coord = { 61.2, 30.5, HALLOWFALL },
 				groups = {
-					i(209854),	-- Hillhelm Remnant Supply (QI!)
+					objective(1, {	-- 0/5 Hillhelm Remnant Supply
+						provider = { "i", 209854 },	-- Hillhelm Remnant Supply
+					}),
 				},
 			}),
 			q(79108, {	-- Seeds of Evil
@@ -616,7 +1114,14 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 206528 },	-- Aliya Hillhelm
 				coord = { 61.2, 30.5, HALLOWFALL },
 				groups = {
-					i(212153),	-- Corrupted Shadowleaf Seed (QI!)
+					objective(1, {	-- 0/16 Corrupted Shadowleaf Seed
+						provider = { "i", 212153 },	-- Corrupted Shadowleaf Seed
+						crs = {
+							210950,	-- Giant Shadowbloom
+							210951,	-- Shadowleaf Seedling
+							214923,	-- Invasive Shadowblossom
+						},
+					}),
 				},
 			}),
 			q(50690, {	-- A Flickering of Hope (don't ask me about this questID, ask Blizzard, it is also currently in HQTs)
@@ -639,7 +1144,13 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 79109 },	-- Follow Miral
 				provider = { "n", 215041 },	-- Miral Murder-Mittens
 				coord = { 60.3, 21.2, HALLOWFALL },
-				groups = { i(221849) },	-- Vanilla (PET!)
+				groups = {
+					objective(1, {	-- 0/1 The Grasping Darkness slain
+						provider = { "n", 215064 },	-- The Grasping Darkness
+						coord = { 60.2, 20.6, HALLOWFALL },
+					}),
+					i(221849),	-- Vanilla (PET!)
+				},
 			}),
 		}),
 		header(HEADERS.AchCriteria, 40844.05, {	-- The Sky's the Limit
@@ -648,26 +1159,55 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				coord = { 69.2, 43.8, HALLOWFALL },
 				isBreadcrumb = true,
 				groups = {
-					i(228409),	-- Valrin's Sweetrolls (QI!)
+					objective(1, {	-- 0/1 Valrin's Sweetrolls (Provided)
+						provider = { "i", 228409 },	-- Valrin's Sweetrolls (Provided)
+					}),
 				},
 			}),
 			q(79300, {	-- The Notebook
 				sourceQuests = { 79304 },	-- Care Package
 				provider = { "n", 216001 },	-- Sophietta Lynflayme
 				coord = { 52.7, 60.3, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/1 Ask Flight Observer Viktorina about Sophietta's Notebook
+						provider = { "n", 216313 },	-- Flight Observer Viktorina
+						coord = { 52.0, 59.8, HALLOWFALL },
+					}),
+					objective(2, {	-- 0/1 Ask Caretaker Ryston about Edwyn
+						provider = { "n", 216316 },	-- Errick Ryston <Caretaker>
+						coord = { 52.2, 60.8, HALLOWFALL },
+					}),
+					objective(3, {	-- 0/1 Ask Headmaster Fynch about Edwyn
+						provider = { "n", 216011 },	-- Headmaster Fynch
+						coord = { 52.4, 60.8, HALLOWFALL },
+					}),
+					objective(4, {	-- 0/1 Ask Engineering Instructor Morgaen about Edwyn
+						provider = { "n", 216314 },	-- Engineering Instructor Morgaen
+						coord = { 53.6, 59.4, HALLOWFALL },
+					}),
+				},
 			}),
 			q(79301, {	-- Height Club
 				sourceQuests = { 79300 },	-- The Notebook
 				provider = { "n", 225925 },	-- Sophietta Lynflayme
 				coord = { 53.4, 59.4, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/1 Edwyn Wyndsmithe slain
+						provider = { "n", 216014 },	-- Edwyn Wyndsmithe
+						coord = { 53.0, 59.0, HALLOWFALL },
+					}),
+				},
 			}),
 			q(79302, {	-- Gone with the Wind
 				sourceQuests = { 79301 },	-- Height Club
 				provider = { "n", 225925 },	-- Sophietta Lynflayme
 				coord = { 53.4, 59.4, HALLOWFALL },
 				groups = {
-					o(420722, {	-- Lost Page (NOTE: otherwise it will show WotLK > Naxx > Treasure tooltip)
-						i(225180),	-- Stained and Tattered Page (QI!)
+					objective(1, {	-- 0/10 Stained and Tattered Page
+						providers = {
+							{ "i", 225180 },	-- Stained and Tattered Page
+							{ "o", 420722 },	-- Lost Page (NOTE: otherwise it will show WotLK > Naxx > Treasure tooltip)
+						},
 					}),
 				},
 			}),
@@ -676,6 +1216,18 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 225926 },	-- Sophietta Lynflayme
 				coord = { 53.4, 60.6, HALLOWFALL },
 				groups = {
+					objective(2, {	-- 0/1 Meet Fynch in the classroom
+						provider = { "n", 216011 },	-- Headmaster Fynch
+						coord = { 52.4, 60.8, HALLOWFALL },
+					}),
+					objective(3, {	-- 0/1 Speak to Sophietta
+						provider = { "n", 225927 },	-- Sophietta Lynflayme
+						coord = { 52.4, 60.8, HALLOWFALL },
+					}),
+					objective(4, {	-- 0/1 Speak with Headmaster Fynch
+						provider = { "n", 226082 },	-- Headmaster Fynch
+						coord = { 52.8, 59.2, HALLOWFALL },
+					}),
 					i(225945),	-- Airship Captain's Cloak (COSMETIC!)
 				},
 			}),
@@ -691,17 +1243,41 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 						215623,	-- Arathi Captive
 						215653,	-- Kobyss Shadeshaper
 				},
+				groups = {
+					objective(1, {	-- 0/3 Kobyss Shadeshaper slain
+						provider = { "n", 215653 },	-- Kobyss Shadeshaper
+						coord = { 53.6, 28.8, HALLOWFALL },
+					}),
+				},
 			}),
 			q(80312, {	-- Gasping Plea
 				sourceQuests = { 81797 },	-- Targeted Recon
 				provider = { "i", 217352 },	-- Gasping Fish (QI!)
+				groups = {
+					objective(2, {	-- 0/1 Gasping Fish
+						provider = { "i", 217352 },	-- Gasping Fish
+						coord = { 53.6, 28.8, HALLOWFALL },
+						cr = 215653,	-- Kobyss Shadeshaper
+					}),
+				},
 			}),
 			q(80313, {	-- Tidal Charms
 				sourceQuests = { 80312 },	-- Gasping Plea
 				provider = { "n", 219430 },	-- Peculiar Fish
 				coord = { 54.5, 25.3, HALLOWFALL },
 				groups = {
-					i(217709),	-- Sunless Shard (QI!)
+					objective(1, {	-- 0/12 Sunless Shard
+						providers = {
+							{ "i", 217709 },	-- Sunless Shard
+							{ "o", 418863 },	-- Training Cage
+						},
+						coord = { 53.2, 29.3, HALLOWFALL },
+						crs = {
+							219601,	-- Sunless Beckoner
+							219604,	-- Sunless Carver
+							221313,	-- Sunless Summoner
+						},
+					}),
 				},
 			}),
 			q(80314, {	-- Voices from the Deep
@@ -716,6 +1292,16 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				},
 				provider = { "n", 219430 },	-- Peculiar Fish
 				coord = { 54.5, 25.3, HALLOWFALL },
+				groups = {
+					objective(2, {	-- 0/5 Sunless Tidemarshal slain
+						provider = { "n", 219602 },	-- Sunless Tidemarshal
+						coord = { 54.4, 19.8, HALLOWFALL },
+					}),
+					objective(3, {	-- 0/1 Chieftain Gillcarver slain
+						provider = { "n", 219633 },	-- Chieftain Gillcarver
+						coord = { 54.0, 20.0, HALLOWFALL },
+					}),
+				},
 			}),
 			q(80316, {	-- Return to the Sea
 				sourceQuests = { 80315 },	-- Alluring Offer
@@ -739,7 +1325,11 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 219135 },	-- Wenren Althal
 				coord = { 48.8, 64.5, HALLOWFALL },
 				groups = {
-					i(217269),	-- Arcane-Suffused Organ (QI!)
+					objective(1, {	-- 0/5 Arcane-Suffused Organ
+						provider = { "i", 217269 },	-- Arcane-Suffused Organ
+						coord = { 37.4, 49.2, HALLOWFALL },
+						cr = 219365,	-- Strange Shore Crawler
+					}),
 				},
 			}),
 			q(80177, {	-- Arcane Experiments
@@ -752,7 +1342,17 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 219173 },	-- Wenren Althal
 				coord = { 48.7, 64.6, HALLOWFALL },
 				groups = {
-					i(221190),	-- Bent Arcane Focus (QI!)
+					objective(1, {	-- 0/1 Burnt Research investigated
+						provider = { "o", 428801 },	-- Burnt Research
+						coord = { 48.8, 64.6, HALLOWFALL },
+					}),
+					objective(3, {	-- 0/1 Smashed Accoutrements investigated
+						provider = { "o", 441888 },	-- Smashed Accoutrements
+						coord = { 48.7, 64.5, HALLOWFALL },
+					}),
+					objective(4, {	-- 0/1 Bent Arcane Focus
+						provider = { "i", 221190 },	-- Bent Arcane Focus
+					}),
 				},
 			}),
 			q(80179, {	-- Finding Justice
@@ -769,12 +1369,28 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				-- sourceQuests = { xx },	-- ?
 				provider = { "n", 215306 },	-- Endiri Dawnsurge
 				coord = { 41.5, 52.4, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/1 Talk to Shinda Creedpike
+						provider = { "n", 215301 },	-- Shinda Creedpike
+						coord = { 40.6, 50.6, HALLOWFALL },
+					}),
+				},
 			}),
 			q(79160, {	-- Fishing is Good for the Soul
 				sourceQuests = { 79159 },	-- Dereliction of Duty
 				provider = { "n", 215301 },	-- Shinda Creedpike
 				coord = { 40.7, 50.6, HALLOWFALL },
 				groups = {
+					objective(2, {	-- 0/4 Clear the creatures around the fishing hole
+						providers = {
+							{ "n", 229059 },	-- Horrific Baelgat
+							{ "n", 229060 },	-- Enraged Kodiak
+						},
+						coords = {
+							{ 39.8, 63.2, HALLOWFALL },
+							{ 39.2, 63.4, HALLOWFALL },
+						},
+					}),
 					i(228367),	-- Arathi Scout's Walking Stick
 					i(228366),	-- Child's Former Fishing Rod
 					i(228365),	-- Concerned Captain's Cudgel
@@ -795,7 +1411,11 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 223920 },	-- Orren Masyn
 				coord = { 49.1, 62.0, HALLOWFALL },
 				groups = {
-					i(224051),	-- Slightly Chewed Harvest Bounty (QI!)
+					objective(1, {	-- 0/8 Slightly Chewed Harvest Bounty
+						provider = { "i", 224051 },	-- Slightly Chewed Harvest Bounty
+						coord = { 48.6, 63.2, HALLOWFALL },
+						cr = 223931,	-- Gluttonous Jawcrawler
+					}),
 				},
 			}),
 			q(82478, {	-- Regularly Scheduled Maintenance
@@ -803,13 +1423,21 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 224378 },	-- Orren Masyn
 				coord = { 47.3, 64.8, HALLOWFALL },
 				groups = {
-					o(446363, {	-- Amber Bloom
-						i(224099),	-- Amber Bloom (QI!)
+					objective(1, {	-- 0/1 Orren's Message (Provided)
+						provider = { "i", 224193 },	-- Orren's Message (Provided)
 					}),
-					o(446362, {	-- Crimson Charmer
-						i(224098),	-- Crimson Charmer (QI!)
+					objective(2, {	-- 0/6 Crimson Charmer
+						providers = {
+							{ "i", 224098 },	-- Crimson Charmer
+							{ "o", 446362 },	-- Crimson Charmer
+						},
 					}),
-					i(224193),	-- Orren's Message (QI!)
+					objective(3, {	-- 0/6 Amber Bloom
+						providers = {
+							{ "i", 224099 },	-- Amber Bloom
+							{ "o", 446363 },	-- Amber Bloom
+						},
+					}),
 				},
 			}),
 			q(82479, {	-- The Sword is Mightier
@@ -819,12 +1447,22 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 					{ 50.0, 20.8, HALLOWFALL },
 					{ 46.0, 10.5, HALLOWFALL },
 				},
+				groups = {
+					objective(1, {	-- 0/1 Put Aemyra's sentiments on paper
+						provider = { "n", 213613 },	-- Aemyra Acton <Lamplighter>
+						coord = { 45.8, 13.0, HALLOWFALL },
+					}),
+				},
 			}),
 			q(82480, {	-- Job Killing Robot Or...
 				sourceQuests = { 82479 },	-- The Sword is Mightier
 				provider = { "n", 224379 },	-- Orren Masyn
 				coord = { 46.6, 59.8, HALLOWFALL },
 				groups = {
+					objective(1, {	-- 0/1 ELIZA stopped
+						provider = { "n", 224060 },	-- ELIZA
+						coord = { 45.8, 57.4, HALLOWFALL },
+					}),
 					i(225947),	-- ELIZA's Rake Attachment (COSMETIC!)
 				},
 			}),
@@ -839,22 +1477,46 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 83497 },	-- A Concerned Friend
 				provider = { "n", 215341 },	-- Great Kyron
 				coord = { 43.2, 52.4, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/1 Faerin found
+						provider = { "n", 215331 },	-- Faerin Lothar <Lamplighter>
+						coord = { 40.6, 70.8, HALLOWFALL },
+					}),
+				},
 			}),
 			q(79166, {	-- Lost Pieces
 				sourceQuests = { 79165 },	-- A Moment to Rest
 				provider = { "n", 218541 },	-- Anduin Wrynn
 				coord = { 40.7, 70.9, HALLOWFALL },
 				groups = {
+					objective(1, {	-- 0/8 Lost Belongings
+						provider = { "i", 211959 },	-- Lost Belongings
+					}),
 					i(214615),	-- Broken Trinket (QI!)
 					i(214616),	-- Engraved Dagger (QI!)
 					i(214609),	-- Game Piece (QI!)
-					i(211959),	-- Lost Belongings (QI!)
 				},
 			}),
 			q(79167, {	-- Crowdsourcing
 				sourceQuests = { 79166 },	-- Lost Pieces
 				provider = { "n", 215331 },	-- Faerin Lothar
 				coord = { 43.2, 52.6, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/4 Game Pieces borrowed
+						providers = {
+							{ "n", 217808 },	-- Cargen Fairleifen
+							{ "n", 217813 },	-- Kiera Horth
+							{ "n", 217830 },	-- Marja Lenglow
+							{ "n", 217831 },	-- Keth Wernt
+						},
+						coords = {
+							{ 43.0, 56.8, HALLOWFALL },
+							{ 43.8, 49.6, HALLOWFALL },
+							{ 40.2, 51.0, HALLOWFALL },
+							{ 41.6, 55.8, HALLOWFALL },
+						},
+					}),
+				},
 			}),
 			q(79168, {	-- Light's Gambit
 				sourceQuests = { 79167 },	-- Crowdsourcing
@@ -871,8 +1533,15 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 215237 },	-- Alyza Bowblaze
 				coord = { 41.8, 55.6, HALLOWFALL },
 				groups = {
-					o(423958, {	-- Arathi Chest
-						i(216604),	-- "Much Loved" Teddy Bear (QI!)
+					objective(1, {	-- 0/1 "Much Loved" Teddy Bear
+						providers = {
+							{ "i", 216604 },	-- "Much Loved" Teddy Bear
+							{ "o", 423958 },	-- Arathi Chest
+						},
+					}),
+					objective(2, {	-- 0/1 Talk to Alyza
+						provider = { "n", 218062 },	-- Alyza Bowblaze
+						coord = { 52.4, 50.2, HALLOWFALL },
 					}),
 				},
 			}),
@@ -881,17 +1550,29 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 218062 },	-- Alyza Bowblaze
 				coord = { 52.4, 50.2, HALLOWFALL },
 				groups = {
-					o(416310, {	-- Kobyss Chest
-						i(215446),	-- Battered Helmet (QI!)
+					objective(2, {	-- 0/1 Battered Helmet
+						providers = {
+							{ "i", 215446 },	-- Battered Helmet
+							{ "o", 416310 },	-- Kobyss Chest
+						},
 					}),
-					o(423977, {	-- Kobyss Chest
-						i(216525),	-- Dented Boots (QI!)
+					objective(3, {	-- 0/1 Dented Boots
+						providers = {
+							{ "i", 216525 },	-- Dented Boots
+							{ "o", 423977 },	-- Kobyss Chest
+						},
 					}),
-					o(423979, {	-- Kobyss Chest
-						i(216526),	-- Resplendent Shield (QI!)
+					objective(4, {	-- 0/1 Salt-pitted Sword
+						providers = {
+							{ "i", 216524 },	-- Salt-pitted Sword
+							{ "o", 423978 },	-- Kobyss Chest
+						},
 					}),
-					o(423978, {	-- Kobyss Chest
-						i(216524),	-- Salt-pitted Sword (QI!)
+					objective(5, {	-- 0/1 Resplendent Shield
+						providers = {
+							{ "i", 216526 },	-- Resplendent Shield
+							{ "o", 423979 },	-- Kobyss Chest
+						},
 					}),
 				},
 			}),
@@ -899,6 +1580,21 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 79151 },	-- An Orphan's Request
 				provider = { "n", 218062 },	-- Alyza Bowblaze
 				coord = { 52.4, 50.2, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/10 Kobyss slain
+						providers = {
+							{ "n", 215239 },	-- Hungering Necromage
+							{ "n", 215242 },	-- Hungering Slicer
+							{ "n", 215243 },	-- Hungering Shimmerfin
+							{ "n", 217950 },	-- Kobyss
+						},
+						coords = {
+							{ 50.8, 48.0, HALLOWFALL },
+							{ 49.6, 48.0, HALLOWFALL },
+							{ 51.8, 48.6, HALLOWFALL },
+						},
+					}),
+				},
 			}),
 			q(79153, {	-- Vae Victis
 				sourceQuests = {
@@ -907,7 +1603,15 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				},
 				provider = { "n", 215254 },	-- Alyza Bowblaze
 				groups = {
-					i(217175),	-- Sharpscale's Head (QI!)
+					objective(1, {	-- 0/1 Sharpscale the Devourer slain
+						provider = { "n", 215252 },	-- Sharpscale the Devourer
+						coord = { 48.8, 53.8, HALLOWFALL },
+					}),
+					objective(2, {	-- 0/1 Sharpscale's Head
+						provider = { "i", 217175 },	-- Sharpscale's Head
+						coord = { 48.8, 53.8, HALLOWFALL },
+						cr = 215252,	-- Sharpscale the Devourer
+					}),
 				},
 			}),
 			q(79154, {	-- A Final Goodbye
@@ -930,7 +1634,9 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 224741 },	-- Dolena
 				coord = { 69.9, 32.6, HALLOWFALL },
 				groups = {
-					i(224396),	-- Mangled Taro (QI!)
+					objective(1, {	-- 0/1 Mangled Taro
+						provider = { "i", 224396 },	-- Mangled Taro
+					}),
 				},
 			}),
 			q(82844, {	-- Something Not Ruined
@@ -938,7 +1644,9 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 224741 },	-- Dolena
 				coord = { 69.9, 32.6, HALLOWFALL },
 				groups = {
-					i(224397),	-- Pristine Taro (QI!)
+					objective(2, {	-- 0/6 Pristine Taro
+						provider = { "i", 224397 },	-- Pristine Taro
+					}),
 				},
 			}),
 			q(82847, {	-- Enough Garlic
@@ -946,8 +1654,15 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 224741 },	-- Dolena
 				coord = { 69.9, 32.6, HALLOWFALL },
 				groups = {
-					o(451442, {	-- Secret Garlic
-						i(224395),	-- Secret Garlic (QI!)
+					objective(1, {	-- 0/1 Garlic collected
+						provider = { "o", 451442 },	-- Secret Garlic
+						coord = { 70.3, 28.1, HALLOWFALL },
+					}),
+					objective(2, {	-- 0/6 Secret Garlic
+						providers = {
+							{ "i", 224395 },	-- Secret Garlic
+							{ "o", 451442 },	-- Secret Garlic
+						},
 					}),
 				},
 			}),
@@ -972,8 +1687,15 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 216063 },	-- Scout Wayshelm
 				coord = { 75.4, 49.6, HALLOWFALL },
 				groups = {
-					o(422560, {	-- Maevest's Compass
-						i(213519),	-- Maevest's Compass (QI!)
+					objective(1, {	-- 0/1 Scout Maevest slain
+						provider = { "n", 216064 },	-- Scout Maevest
+						coord = { 74.4, 51.2, HALLOWFALL },
+					}),
+					objective(4, {	-- 0/1 Maevest's Compass
+						providers = {
+							{ "i", 213519 },	-- Maevest's Compass
+							{ "o", 422560 },	-- Maevest's Compass
+						},
 					}),
 				},
 			}),
@@ -981,11 +1703,31 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 79310 },	-- Seek the Lost
 				provider = { "n", 216063 },	-- Scout Wayshelm
 				coord = { 75.4, 49.6, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/8 Foulnectar Fronds destroyed
+						provider = { "o", 420076 },	-- Foulnectar Frond
+						coord = { 75.1, 50.6, HALLOWFALL },
+					}),
+				},
 			}),
 			q(79311, {	-- Stem the Flow
 				sourceQuests = { 79310 },	-- Seek the Lost
 				provider = { "n", 216063 },	-- Scout Wayshelm
 				coord = { 75.4, 49.6, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/12 Shadowmire monsters slain
+						providers = {
+							{ "n", 215805 },	-- Sloshmuck
+							{ "n", 216065 },	-- Bloatrot Stinger
+							{ "n", 216077 },	-- Fungal Infestor
+						},
+						coords = {
+							{ 73.4, 52.4, HALLOWFALL },
+							{ 75.2, 52.0, HALLOWFALL },
+							{ 75.6, 53.4, HALLOWFALL },
+						},
+					}),
+				},
 			}),
 			q(79313, {	-- What Grows in the Dark
 				sourceQuests = {
@@ -995,6 +1737,10 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 216063 },	-- Scout Wayshelm
 				coord = { 75.5, 51.8, HALLOWFALL },
 				groups = {
+					objective(1, {	-- 0/1 Fallowbarb slain
+						provider = { "n", 216078 },	-- Fallowbarb
+						coord = { 76.2, 54.8, HALLOWFALL },
+					}),
 					i(226140),	-- The Flame's Remembrance
 				},
 			}),
@@ -1005,7 +1751,9 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 225857 },	-- Lerrenai Fayn
 				coord = { 68.0, 44.2, HALLOWFALL },
 				groups = {
-					i(225340),	-- Imperial Brut (QI!)
+					objective(1, {	-- 0/6 Imperial Brut
+						provider = { "i", 225340 },	-- Imperial Brut
+					}),
 				},
 			}),
 			q(83247, {	-- Suspicious Minds
@@ -1013,7 +1761,13 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 225879 },	-- Derill Fayn
 				coord = { 68.1, 44.2, HALLOWFALL },
 				groups = {
-					i(225179),	-- Salamanther Heart (QI!)
+					objective(1, {	-- 0/9 Salamanther Heart
+						provider = { "i", 225179 },	-- Salamanther Heart
+						crs = {
+							225919,	-- Thieving Salamanther
+							225921,	-- Dominant Salamanther
+						},
+					}),
 					i(228438),	-- Derill's Unused Visor
 					i(228437),	-- Salamanther-Scale Greaves
 					i(228436),	-- United Arathi's Jerkin
@@ -1028,6 +1782,12 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				classes = { DEATHKNIGHT, DEMONHUNTER, PRIEST, WARLOCK },
 				races = { UNDEAD, VOIDELF },
 				OnInit = FUNCTION_TEMPLATES.OnInit.ClassORRaceRequirements,
+				groups = {
+					objective(1, {	-- 0/1 Coalesced Iniquity slain
+						provider = { "n", 226023 },	-- Coalesced Iniquity
+						coord = { 62.4, 38.2, HALLOWFALL },
+					}),
+				},
 			}),
 		}),
 		header(HEADERS.AchCriteria, 40844.15, {	-- Memories of the Sky
@@ -1035,13 +1795,22 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 78658 },	-- The Hallowed Path
 				provider = { "n", 220718 },	-- Maera Ashyld
 				coord = { 60.5, 60.2, HALLOWFALL },
+				groups = {
+					objective(1, {	-- 0/25 Flickering Glowmoth slain
+						provider = { "n", 220691 },	-- Flickering Glowmoth
+						coord = { 59.8, 61.4, HALLOWFALL },
+					}),
+				},
 			}),
 			q(80677, {	-- Torching Lights
 				sourceQuests = { 78658 },	-- The Hallowed Path
 				provider = { "n", 220718 },	-- Maera Ashyld
 				coord = { 60.5, 60.2, HALLOWFALL },
+				qi = 219943,	-- Lamplighter Firearm (PQI!)
 				groups = {
-					i(219943),	-- Lamplighter Firearm (QI!)
+					objective(1, {	-- 0/15 Moth egg bunches torched
+						provider = { "n", 220740 },	-- Moth Eggs
+					}),
 				},
 			}),
 			q(80678, {	-- Time Lost
@@ -1052,13 +1821,41 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 220718 },	-- Maera Ashyld
 				coord = { 60.5, 60.2, HALLOWFALL },
 				groups = {
-					o(437025, {	-- Sludge Pile
-						i(219814),	-- Rusted Torch (QI!)
-						i(219813),	-- Tarnished Compass (QI!)
-						i(219811),	-- Broken Bracelet (QI!)
-						i(219816),	-- Knotted Aviator Scarf (QI!)
-						i(219812),	-- Plush Lynx (QI!)
-						i(219815),	-- Small Hilt (QI!)
+					objective(2, {	-- 0/1 Plush Lynx
+						providers = {
+							{ "i", 219812 },	-- Plush Lynx
+							{ "o", 437025 },	-- Sludge Pile
+						},
+					}),
+					objective(3, {	-- 0/1 Knotted Aviator Scarf
+						providers = {
+							{ "i", 219816 },	-- Knotted Aviator Scarf
+							{ "o", 437025 },	-- Sludge Pile
+						},
+					}),
+					objective(4, {	-- 0/1 Small Hilt
+						providers = {
+							{ "i", 219815 },	-- Small Hilt
+							{ "o", 437025 },	-- Sludge Pile
+						},
+					}),
+					objective(5, {	-- 0/1 Rusted Torch
+						providers = {
+							{ "i", 219814 },	-- Rusted Torch
+							{ "o", 437025 },	-- Sludge Pile
+						},
+					}),
+					objective(6, {	-- 0/1 Tarnished Compass
+						providers = {
+							{ "i", 219813 },	-- Tarnished Compass
+							{ "o", 437025 },	-- Sludge Pile
+						},
+					}),
+					objective(7, {	-- 0/1 Broken Bracelet
+						providers = {
+							{ "i", 219811 },	-- Broken Bracelet
+							{ "o", 437025 },	-- Sludge Pile
+						},
 					}),
 					--
 					i(219810),	-- Broken Bracelet
@@ -1072,13 +1869,41 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 220718 },	-- Maera Ashyld
 				coord = { 60.5, 60.2, HALLOWFALL },
 				groups = {
-					o(451538, {	-- Sludge Pile
-						i(224184),	-- Crusty Spyglass (QI!)
-						i(224187),	-- Dented Spearhead (QI!)
-						i(224188),	-- Filigreed Cleric (QI!)
-						i(224186),	-- Hymns of the Flame (QI!)
-						i(224189),	-- Ivory Tinderbox (QI!)
-						i(224179),	-- Swamplogged Letter (QI!)
+					objective(2, {	-- 0/1 Swamplogged Letter
+						providers = {
+							{ "i", 224179 },	-- Swamplogged Letter
+							{ "o", 451538 },	-- Sludge Pile
+						},
+					}),
+					objective(3, {	-- 0/1 Crusty Spyglass
+						providers = {
+							{ "i", 224184 },	-- Crusty Spyglass
+							{ "o", 451538 },	-- Sludge Pile
+						},
+					}),
+					objective(4, {	-- 0/1 Hymns of the Flame
+						providers = {
+							{ "i", 224186 },	-- Hymns of the Flame
+							{ "o", 451538 },	-- Sludge Pile
+						},
+					}),
+					objective(5, {	-- 0/1 Dented Spearhead
+						providers = {
+							{ "i", 224187 },	-- Dented Spearhead
+							{ "o", 451538 },	-- Sludge Pile
+						},
+					}),
+					objective(6, {	-- 0/1 Filigreed Cleric
+						providers = {
+							{ "i", 224188 },	-- Filigreed Cleric
+							{ "o", 451538 },	-- Sludge Pile
+						},
+					}),
+					objective(7, {	-- 0/1 Ivory Tinderbox
+						providers = {
+							{ "i", 224189 },	-- Ivory Tinderbox
+							{ "o", 451538 },	-- Sludge Pile
+						},
 					}),
 					--
 					i(224267),	-- Dented Spearhead
@@ -1092,12 +1917,29 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 220718 },	-- Maera Ashyld
 				coord = { 60.5, 60.2, HALLOWFALL },
 				groups = {
-					i(224187),	-- Dented Spearhead (QI!)
-					i(224239),	-- Pile of Leather String (QI!)
-					i(224257),	-- Sturdy Locket (QI!)
-					i(224250),	-- Toy Fish (QI!)
-					i(224254),	-- Wooden Figure (QI!)
-					i(224238),	-- Worn Coin (QI!)
+					objective(2, {	-- 0/1 Worn Coin
+						provider = { "i", 224238 },	-- Worn Coin
+					}),
+					objective(3, {	-- 0/1 Toy Fish
+						provider = { "i", 224250 },	-- Toy Fish
+					}),
+					objective(4, {	-- 0/1 Pile of Leather String
+						provider = { "i", 224239 },	-- Pile of Leather String
+					}),
+					objective(5, {	-- 0/1 Dented Spearhead
+						providers = {
+							{ "i", 224187 },	-- Dented Spearhead
+							{ "o", 451538 },	-- Sludge Pile
+							{ "o", 451539 },	-- Sludge Pile
+						},
+						coord = { 61.9, 60.8, HALLOWFALL },
+					}),
+					objective(6, {	-- 0/1 Wooden Figure
+						provider = { "i", 224254 },	-- Wooden Figure
+					}),
+					objective(7, {	-- 0/1 Sturdy Locket
+						provider = { "i", 224257 },	-- Sturdy Locket
+					}),
 					--
 					i(224272),	-- Calcified Journal
 					i(224274),	-- Sturdy Locket
@@ -1108,6 +1950,12 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 		------ Miscellaneous ------
 		q(79554, {	-- Holy Hydrocarbons
 			provider = { "i", 217388 },	-- Crate of Devotional Candles (QS!/QI!)
+			qi = 217388,	-- Crate of Devotional Candles (PQI!)
+			groups = {
+				objective(1, {	-- 0/8 Devotional Candle
+					provider = { "i", 217389 },	-- Devotional Candle
+				}),
+			},
 		}),
 		q(79221, {	-- The Unusual Bug
 			provider = { "i", 212331 },	-- The Unusual Bug (QS!/QI!)
@@ -1123,8 +1971,14 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			provider = { "n", 215335 },	-- General Steelstrike
 			coord = { 40.5, 50.8, HALLOWFALL },
 			groups = {
-				o(424343, {	-- Medical Supplies
-					i(216687),	-- Cobbled Together Bandage (QI!)
+				objective(2, {	-- 0/1 Heal an Injured Soldier
+					provider = { "n", 218428 },	-- Injured Soldier
+				}),
+				objective(4, {	-- 0/1 Cobbled Together Bandage
+					providers = {
+						{ "i", 216687 },	-- Cobbled Together Bandage
+						{ "o", 424343 },	-- Medical Supplies
+					},
 				}),
 			},
 		}),
@@ -1135,54 +1989,99 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 215527 },	-- Keyrra Flamestonge <Expedition Scout>
 				coord = { 65.4, 32.2, HALLOWFALL },
 				cost = { { "i", 219810, 1 } },	-- 1x Broken Bracelet
+				groups = {
+					objective(1, {	-- 0/1 Broken Bracelet
+						provider = { "i", 219810 },	-- Broken Bracelet
+					}),
+				},
 			}),
 			q(82835, {	-- Calcified Journal
 				sourceQuests = { 82813 },	-- Time Borrowed
 				provider = { "n", 222813 },	-- Lorel Ironglen
 				coord = { 48.4, 38.9, HALLOWFALL },
 				cost = { { "i", 224272, 1 } },	-- 1x Calcified Journal
+				groups = {
+					objective(1, {	-- 0/1 Calcified Journal
+						provider = { "i", 224272 },	-- Calcified Journal
+					}),
+				},
 			}),
 			q(82846, {	-- Dented Spearhead
 				sourceQuests = { 82810 },	-- Time Found
 				provider = { "n", 213145 },	-- Auralia Steelstrike
 				coord = { 42.3, 55.0, HALLOWFALL },
 				cost = { { "i", 224267, 1 } },	-- 1x Dented Spearhead
+				groups = {
+					objective(1, {	-- 0/1 Dented Spearhead
+						provider = { "i", 224267 },	-- Dented Spearhead
+					}),
+				},
 			}),
 			q(82849, {	-- Filigreed Cleric
 				sourceQuests = { 82810 },	-- Time Found
 				provider = { "n", 217813 },	-- Kiera Horth
 				coord = { 44.0, 49.7, HALLOWFALL },
 				cost = { { "i", 224268, 1 } },	-- 1x Filigreed Cleric
+				groups = {
+					objective(1, {	-- 0/1 Filigreed Cleric
+						provider = { "i", 224268 },	-- Filigreed Cleric
+					}),
+				},
 			}),
 			q(82845, {	-- Ivory Tinderbox
 				sourceQuests = { 82810 },	-- Time Found
 				provider = { "n", 226051 },	-- Haverd Sunhart
 				coord = { 41.6, 34.8, HALLOWFALL },
 				cost = { { "i", 224266, 1 } },	-- 1x Ivory Tinderbox
+				groups = {
+					objective(1, {	-- 0/1 Ivory Tinderbox
+						provider = { "i", 224266 },	-- Ivory Tinderbox
+					}),
+				},
 			}),
 			q(80679, {	-- Stuffed Lynx Toy
 				sourceQuests = { 80678 },	-- Time Lost
 				provider = { "n", 218486 },	-- Phillip Taversil <Leatherworking>
 				coord = { 43.3, 55.4, HALLOWFALL },
 				cost = { { "i", 219809, 1 } },	-- 1x Plush Lynx
+				groups = {
+					objective(1, {	-- 0/1 Plush Lynx
+						provider = { "i", 219809 },	-- Plush Lynx
+					}),
+				},
 			}),
 			q(82815, {	-- Sturdy Locket
 				sourceQuests = { 82813 },	-- Time Borrowed
 				provider = { "n", 220859 },	-- Amy Lychenstone
 				coord = { 42.1, 49.5, HALLOWFALL },
 				cost = { { "i", 224274, 1 } },	-- 1x Sturdy Locket
+				groups = {
+					objective(1, {	-- 0/1 Sturdy Locket
+						provider = { "i", 224274 },	-- Sturdy Locket
+					}),
+				},
 			}),
 			q(80680, {	-- Tarnished Compass
 				sourceQuests = { 80678 },	-- Time Lost
 				provider = { "o", 439890 },	-- Grave Offering Location
 				coord = { 43.5, 51.7, HALLOWFALL },
 				cost = { { "i", 219524, 1 } },	-- 1x Tarnished Compass
+				groups = {
+					objective(1, {	-- 0/1 Tarnished Compass
+						provider = { "i", 219524 },	-- Tarnished Compass
+					}),
+				},
 			}),
 			q(82832, {	-- Wooden Figure
 				sourceQuests = { 82813 },	-- Time Borrowed
 				provider = { "n", 217609 },	-- Barahl Lynflayme
 				coord = { 69.3, 43.8, HALLOWFALL },
 				cost = { { "i", 224273, 1 } },	-- 1x Wooden Figure
+				groups = {
+					objective(1, {	-- 0/1 Wooden Figure
+						provider = { "i", 224273 },	-- Wooden Figure
+					}),
+				},
 			}),
 		}),
 		hqt(82025, {	-- Talk with Sky-Captain Aerthin
@@ -1232,6 +2131,10 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuestNumRequired = 1,
 				coord = { 55.2, 26.8, HALLOWFALL },
 				groups = {
+					objective(1, {	-- 0/12 Disobedient Beast-Slave released
+						provider = { "n", 220915 },	-- Disobedient Beast-Slave
+						coord = { 54.8, 26.6, HALLOWFALL },
+					}),
 					i(217352),	-- Gasping Fish (QI!)
 				},
 			}),
