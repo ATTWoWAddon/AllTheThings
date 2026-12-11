@@ -170,7 +170,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				sourceQuest = 96494,	-- Gathering Storm
 				qg = 249234,	-- Johun \"Punchy\" Dillas
 				qi = 274725,	-- Blackthorne Documents (PQI!)
-				coord = { 43.8, 37.8, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 43.7, 36.2, MAP.MOUNT_HYJAL },
+					{ 43.8, 37.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 54,
@@ -299,7 +302,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(92593, {	-- Avalanche of Corruption
 				sourceQuest = 96992,	-- Resupply
 				qg = 249234,	-- Johun \"Punchy\" Dillas
-				coord = { 43.8, 37.8, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 43.7, 36.2, MAP.MOUNT_HYJAL },
+					{ 43.8, 37.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 54,
@@ -981,7 +987,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(92014, {	-- Fox Hole
 				sourceQuest = 92015,	-- Area Denial Skunks
 				qg = 249234,	-- Johun \"Punchy\" Dillas
-				coord = { 43.8, 37.8, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 43.7, 36.2, MAP.MOUNT_HYJAL },
+					{ 43.8, 37.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 54,
@@ -999,7 +1008,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(96494, {	-- Gathering Storm
 				sourceQuest = 92593,	-- Avalanche of Corruption
 				qg = 249234,	-- Johun \"Punchy\" Dillas
-				coord = { 43.8, 37.8, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 43.7, 36.2, MAP.MOUNT_HYJAL },
+					{ 43.8, 37.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 54,
@@ -1489,7 +1501,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(96992, {	-- Resupply
 				sourceQuest = 92014,	-- Fox Hole
 				qg = 249234,	-- Johun \"Punchy\" Dillas
-				coord = { 43.8, 37.8, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 43.7, 36.2, MAP.MOUNT_HYJAL },
+					{ 43.8, 37.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 54,
