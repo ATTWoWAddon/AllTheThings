@@ -106,12 +106,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					95378,	-- The Hydra's Head
 				},
 				qg = 263757,	-- Felflick
-				qi = 273296,	-- Bag of Ashen Warlock Bones (PQI!)
 				coord = { 49.4, 77.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Warlock Bones Thrown on Slime Altar
+					objective(1, {	-- 0/1 Warlock Bones Thrown on Slime Altar
+						provider = { "i", 273296 },	-- Bag of Ashen Warlock Bones
+						coord = { 40.7, 80.3, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(95380, {	-- A Prolific Source
@@ -123,6 +125,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/8 Fel-Slime Ooze
 						provider = { "i", 273008 },	-- Fel-Slime Ooze
+						cr = 243509,	-- Noxious Slime
 					}),
 				},
 			}),
@@ -1046,7 +1049,17 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/12 Hyjal Silphium
-						provider = { "i", 274979 },	-- Hyjal Silphium
+						providers = {
+							{ "i", 274979 },	-- Hyjal Silphium
+							{ "o", 654624 },	-- Hyjal Silphium
+						},
+						coords = {
+							{ 27.4, 43.8, MAP.MOUNT_HYJAL },
+							{ 31.4, 45.3, MAP.MOUNT_HYJAL },
+							{ 32.4, 41.0, MAP.MOUNT_HYJAL },
+							{ 33.4, 50.2, MAP.MOUNT_HYJAL },
+							{ 37.3, 46.2, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -1432,10 +1445,25 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/30 Nail
-						provider = { "i", 276087 },	-- Nail
+						providers = {
+							{ "i", 276087 },	-- Nail
+							{ "o", 656809 },	-- Pile of Nails
+						},
+						coords = {
+							{ 31.4, 44.3, MAP.MOUNT_HYJAL },
+							{ 33.8, 48.2, MAP.MOUNT_HYJAL },
+						},
 					}),
 					objective(2, {	-- 0/6 Metal Bracket
-						provider = { "i", 276088 },	-- Metal Bracket
+						providers = {
+							{ "i", 276088 },	-- Metal Bracket
+							{ "o", 656812 },	-- Bracket
+						},
+						coords = {
+							{ 31.4, 44.3, MAP.MOUNT_HYJAL },
+							{ 33.7, 48.1, MAP.MOUNT_HYJAL },
+							{ 35.8, 42.6, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -1660,8 +1688,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						provider = { "o", 651979 },	-- Northern Sentinel Stone
 						coord = { 82.9, 26.5, MAP.MOUNT_HYJAL },
 					}),
-					objective(2),	-- 0/1 Western Sentinel Stone empowered
-					objective(3),	-- 0/1 Southern Sentinel Stone empowered
+					objective(2, {	-- 0/1 Western Sentinel Stone empowered
+						provider = { "o", 651987 },	-- Western Sentinel Stone
+						coord = { 68.5, 27.4, MAP.MOUNT_HYJAL },
+					}),
+					objective(3, {	-- 0/1 Southern Sentinel Stone empowered
+						provider = { "o", 651986 },	-- Southern Sentinel Stone
+						coord = { 84.7, 36.5, MAP.MOUNT_HYJAL },
+					}),
 					i(275666),	-- Whitemane's Plateau
 					i(275668),	-- Summit Drape
 				},
@@ -2042,7 +2076,17 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/8 Abandoned Supplies
-						provider = { "i", 275958 },	-- Abandoned Supplies
+						providers = {
+							{ "i", 275958 },	-- Abandoned Supplies
+							{ "o", 656604 },	-- Abandoned Supplies
+						},
+						coords = {
+							{ 49.2, 35.7, MAP.MOUNT_HYJAL },
+							{ 49.4, 31.6, MAP.MOUNT_HYJAL },
+							{ 53.1, 33.2, MAP.MOUNT_HYJAL },
+							{ 56.1, 43.4, MAP.MOUNT_HYJAL },
+							{ 58.7, 38.2, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
