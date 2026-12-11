@@ -24,6 +24,15 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 78717 },	-- A Mysterious Warning
 				qg = 213627,	-- Archmage Khadgar
 				coord = { 41.2, 62.3, LEGION_DALARAN },
+				groups = {
+					objective(1, {	-- 0/3 Citizens of Dalaran helped
+						providers = {
+							{ "n", 220527 },	-- <DNT> Proxy
+							{ "n", 220530 },	-- <DNT> Proxy
+							{ "n", 220533 },	-- <DNT> Proxy
+						},
+					}),
+				},
 			}),
 			q(78721, {	-- Meet the Team
 				sourceQuests = { 78717 },	-- A Mysterious Warning
@@ -34,8 +43,11 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 78717 },	-- A Mysterious Warning
 				qg = 214665,	-- Archmage Drenden
 				coord = { 56.4, 33.2, LEGION_DALARAN },
+				qi = 220483,	-- Tuning Wand (PQI!)
 				groups = {
-					i(220483),	-- Tuning Wand (QI!)
+					objective(1, {	-- 0/4 Wards strengthened
+						provider = { "n", 214667 },	-- Ward of Dalaran
+					}),
 				},
 			}),
 			q(78722, {	-- To Khaz Algar!
@@ -51,18 +63,46 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 78722 },	-- To Khaz Algar!
 				qg = 214908,	-- Alleria Windrunner
 				coord = { 50.4, 50.4, 2305 },	-- Quest Dalaran
+				groups = {
+					objective(2, {	-- 0/100% Nerubians slain
+						providers = {
+							{ "n", 219653 },	-- Pestilent Drone
+							{ "n", 219662 },	-- Small Threadling
+							{ "n", 219655 },	-- Drone Abductor
+							{ "n", 222730 },	-- Rampaging Threadling
+							{ "n", 219654 },	-- Drone Bomber
+							{ "n", 219664 },	-- Rampaging Threadling
+							{ "n", 226265 },	-- Drone Abductor
+							{ "n", 219657 },	-- Nerubian War-Weaver
+							{ "n", 222831 },	-- Nerubian Venomspitter
+							{ "n", 219661 },	-- Nerubian Venomspitter
+							{ "n", 222731 },	-- Nerubian War-Weaver
+						},
+					}),
+				},
 			}),
 			q(79106, {	-- Rupture
 				sourceQuests = { 79105 },	-- Breach
 				qg = 214908,	-- Alleria Windrunner
 				coord = { 35.7, 71.3, 2305 },	-- Quest Dalaran
 				maps = { 2307, 2306, },	-- Dalaran
+				groups = {
+					objective(3, {	-- 0/1 <DNT> KC slain
+						provider = { "n", 227371 },	-- <DNT> KC
+					}),
+					objective(4, {	-- 0/5 Free webbed citizens
+						provider = { "n", 219873 },	-- Webbed Victim
+					}),
+				},
 			}),
 			q(80321, {	-- Departure
 				sourceQuests = { 79106 },	-- Rupture
 				qg = 219885,	-- Anduin Wrynn
 				coord = { 72.6, 57.7, 2307 },	-- Quest Dalaran
 				groups = {
+					objective(3, {	-- 0/1 Queensguard An'Jak Shabtir slain
+						provider = { "n", 219665 },	-- Queensguard An'Jak Shabtir
+					}),
 					i(224455),	-- City Guard's Chainmail
 					i(224453),	-- City Guard's Coronet
 					i(224456),	-- City Guard's Greaves
@@ -79,11 +119,50 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 78529 },	-- Violent Impact
 				provider = { "n", 211994 },	-- Lady Jaina Proudmoore
 				coord = { 29.5, 55.0, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/12 Nerubians slain
+						providers = {
+							{ "n", 212715 },	-- Nerubian Saboteur
+							{ "n", 212717 },	-- Nerubian Webspinner
+							{ "n", 228057 },	-- Nerubian Saboteur
+						},
+						coords = {
+							{ 31.2, 54.0, ISLE_OF_DORN },
+							{ 31.8, 54.4, ISLE_OF_DORN },
+							{ 31.0, 55.2, ISLE_OF_DORN },
+						},
+					}),
+					objective(2, {	-- 0/1 First kill
+						providers = {
+							{ "n", 212715 },	-- Nerubian Saboteur
+							{ "n", 212717 },	-- Nerubian Webspinner
+							{ "n", 228057 },	-- Nerubian Saboteur
+						},
+						coords = {
+							{ 31.2, 54.0, ISLE_OF_DORN },
+							{ 31.8, 54.4, ISLE_OF_DORN },
+							{ 31.0, 55.2, ISLE_OF_DORN },
+						},
+					}),
+				},
 			}),
 			q(78531, {	-- Urgent Recovery
 				sourceQuests = { 78529 },	-- Violent Impact
 				provider = { "n", 211993 },	-- Thrall
 				coord = { 29.5, 55.1, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/7 Crash survivors aided
+						providers = {
+							{ "n", 212693 },	-- Brann Bronzebeard <Explorers' League>
+							{ "n", 211995 },	-- Moira Thaurissan <Queen of the Dark Iron>
+							{ "n", 212457 },	-- Dagran Thaurissan II
+							{ "n", 211996 },	-- Archmage Aethas Sunreaver <Kirin Tor>
+							{ "n", 213063 },	-- Ritssyn Flamescowl <Council of the Black Harvest>
+							{ "n", 214470 },	-- Marin Noggenfogger <Baron of Gadgetzan>
+							{ "n", 214472 },	-- Meryl Felstorm
+						},
+					}),
+				},
 			}),
 			q(80334, {	-- Shattered Spires
 				sourceQuests = {
@@ -100,6 +179,9 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 223166 },	-- Archmage Aethas Sunreaver
 				coord = { 30.1, 55.1, ISLE_OF_DORN },
 				groups = {
+					objective(1, {	-- 0/5 Damaged Arcane Relics destroyed
+						provider = { "i", 211535 },	-- Scroll of Shattering
+					}),
 					i(211535),	-- Scroll of Shattering (QI!)
 				},
 			}),
@@ -142,13 +224,20 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 217852 },	-- Baelgrim
 				coord = { 36.2, 64.2, DORNOGAL },
 				groups = {
-					i(217610),	-- Earthen Memory Gem (QI!)
+					objective(5, {	-- 0/1 Earthen Memory Gem
+						provider = { "i", 217610 },	-- Earthen Memory Gem
+					}),
 				},
 			}),
 			q(78468, {	-- The Archive
 				sourceQuests = { 78460 },	-- Hypocenter
 				provider = { "n", 217857 },	-- Speaker Brinthe
 				coord = { 29.4, 59.9, DORNOGAL },
+				groups = {
+					objective(3, {	-- 0/1 DO NOT USE Prismatic Codex
+						provider = { "i", 221751 },	-- DO NOT USE Prismatic Codex
+					}),
+				},
 			}),
 			------ Stay awhile and listen ------
 			hqt(82461, {	-- Stay awhile and listen: Dagran Thaurissan II
@@ -164,8 +253,12 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 78460 },	-- Hypocenter
 				provider = { "n", 217854 },	-- Merrix
 				coord = { 29.4, 59.4, DORNOGAL },
+				qi = 216697,	-- Councilward's Signet (PQI!)
 				groups = {
-					i(216697),	-- Councilward's Signet (QI!)
+					objective(5, {	-- 0/1 Speak to Auditor Balwurz
+						provider = { "n", 223728 },	-- Auditor Balwurz <Renown Quartermaster>
+						coord = { 39.2, 24.2, DORNOGAL },
+					}),
 				},
 			}),
 			------ Stay awhile and listen ------
@@ -231,7 +324,19 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 217879 },	-- Adelgonn
 				coord = { 41.8, 72.6, ISLE_OF_DORN },
 				groups = {
-					i(213233),	-- Fungarian Chunks (QI!)
+					objective(1, {	-- 0/10 Fungarian Chunks
+						providers = {
+							{ "i", 213233 },	-- Fungarian Chunks
+							{ "o", 416954 },	-- Ore Fragment
+						},
+						coord = { 37.3, 74.3, ISLE_OF_DORN },
+						crs = {
+							212577,	-- Budling Morel
+							212578,	-- Agaric Spreader
+							212579,	-- Scarlet Stinkcap
+							213115,	-- Rustul Titancap <King Mushroom>
+						},
+					}),
 				},
 			}),
 			q(78463, {	-- Building Blocks
@@ -239,10 +344,12 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 217881 },	-- Baelgrim
 				coord = { 41.8, 72.7, ISLE_OF_DORN },
 				groups = {
-					o_repeated({
-						i(211962),	-- Glittering Ore (QI!)
-						o(416950),	-- Unsorted Ore Pile
-						o(416954),	-- Ore Fragment
+					objective(1, {	-- 0/20 Glittering Ore
+						providers = {
+							{ "i", 211962 },	-- Glittering Ore
+							{ "o", 416950 },	-- Unsorted Ore Pile
+							{ "o", 416954 },	-- Ore Fragment
+						},
 					}),
 				},
 			}),
@@ -274,11 +381,32 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 78470 },	-- The Proscenium
 				provider = { "n", 217766 },	-- Baelgrim
 				coord = { 56.5, 52.1, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/100% Nerubian invasion repelled
+						providers = {
+							{ "n", 216197 },	-- Nerubian Swarmer
+							{ "n", 217784 },	-- Necrofang Reaper
+							{ "n", 216194 },	-- Armored Scuttler
+							{ "n", 216193 },	-- Clotweave Widow
+							{ "n", 216192 },	-- Venombane Spitter
+							{ "n", 216191 },	-- Necrofang Reaper
+						},
+					}),
+				},
 			}),
 			q(79721, {	-- Fire in the Hole
 				sourceQuests = { 78470 },	-- The Proscenium
 				provider = { "n", 212295 },	-- Wenbrandt
 				coord = { 56.6, 52.1, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/1 Cinderbrew Keg picked up
+						provider = { "o", 423582 },	-- Cinderbrew Keg
+						coord = { 56.6, 52.1, ISLE_OF_DORN },
+					}),
+					objective(2, {	-- 0/1 Cinderbrew thrown into burrow
+						provider = { "n", 217788 },	-- Tutorial Burrow Collapse (DNT)
+					}),
+				},
 			}),
 			q(78471, {	-- Convergence
 				sourceQuests = {
@@ -300,6 +428,9 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 217904 },	-- Merrix
 				coord = { 39.9, 26.0, DORNOGAL },
 				groups = {
+					objective(1, {	-- 0/10 Orders distributed
+						provider = { "i", 213271 },	-- Work Orders
+					}),
 					i(213271),	-- Work Orders (QI!)
 				},
 			}),
@@ -336,6 +467,12 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				},
 				provider = { "n", 212749 },	-- Baelgrim
 				coord = { 75.3, 43.1, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/1 Keg of Cinderbrew Mead taken
+						provider = { "o", 424439 },	-- Keg of Cinderbrew Mead
+						coord = { 74.5, 41.1, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(78544, {	-- Bring the Thunder
 				sourceQuests = { 78543 },	-- Poking the Spider Nest
@@ -409,7 +546,22 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 212700 },	-- Woldtender Igris
 				coord = { 53.5, 69.9, ISLE_OF_DORN },
 				groups = {
-					i(210845),	-- Boskroot Spores (QI!)
+					objective(1, {	-- 0/30 Boskroot Spores
+						provider = { "i", 210845 },	-- Boskroot Spores
+						crs = {
+							212697,	-- Boskroot Guardener
+							212698,	-- Boskroot Mycomancer
+							212701,	-- Elder Shalehorn
+							212702,	-- Mycotic Shalehorn
+							212704,	-- Mycotic Shalehorn
+							212710,	-- Infected Peafowl
+							212736,	-- Boskroot Brute
+							212766,	-- Boskroot Button
+							213099,	-- Boskroot Mycomancer
+							217648,	-- Boskroot Lashbane
+							219267,	-- Plaguehart
+						},
+					}),
 				},
 			}),
 			q(78572, {	-- Wold Memories
@@ -417,8 +569,23 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 212700 },	-- Woldtender Igris
 				coord = { 53.5, 69.9, ISLE_OF_DORN },
 				groups = {
-					o(411571, {	-- Freydrin's Shillelagh
-						i(216858),	-- Freydrin's Shillelagh (QI!)
+					objective(1, {	-- 0/1 Freydrin's Hovel investigated
+						provider = { "o", 412078 },	-- Fine Earthen Urn
+						coord = { 54.3, 65.4, ISLE_OF_DORN },
+					}),
+					objective(2, {	-- 0/1 Urn searched
+						provider = { "o", 413812 },	-- Dusty Memory Gem
+						coord = { 54.2, 65.3, ISLE_OF_DORN },
+					}),
+					objective(3, {	-- 0/1 Freydrin's memory heard
+						provider = { "o", 413952 },	-- Oathbinder's Pledge
+						coord = { 54.5, 65.2, ISLE_OF_DORN },
+					}),
+					objective(4, {	-- 0/1 Freydrin's Shillelagh
+						providers = {
+							{ "i", 216858 },	-- Freydrin's Shillelagh
+							{ "o", 411571 },	-- Freydrin's Shillelagh
+						},
 					}),
 				},
 			}),
@@ -426,8 +593,16 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 78572 },	-- Wold Memories
 				provider = { "n", 218333 },	-- Woldtender Igris
 				coord = { 53.9, 69.4, ISLE_OF_DORN },
+				qi = 215158,	-- Freydrin's Shillelagh (PQI!)
 				groups = {
-					i(215158),	-- Freydrin's Shillelagh (QI!)
+					objective(1, {	-- 0/4 Infected Wildlife cleansed
+						provider = { "o", 423649 },	-- Ancient Stone Ward
+						coord = { 53.9, 65.4, ISLE_OF_DORN },
+					}),
+					objective(2, {	-- 0/4 Stone Ward destroyed
+						provider = { "o", 423649 },	-- Ancient Stone Ward
+						coord = { 53.9, 65.4, ISLE_OF_DORN },
+					}),
 				},
 			}),
 			q(78574, {	-- Boss of the Bosk
@@ -435,6 +610,13 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 218333 },	-- Woldtender Igris
 				coord = { 54.2, 65.3, ISLE_OF_DORN },
 				groups = {
+					objective(1, {	-- 0/1 Rotbark purified
+						provider = { "i", 215142 },	-- Freydrin's Shillelagh
+					}),
+					objective(2, {	-- 0/1 Rotbark the Unfelled slain
+						provider = { "n", 217670 },	-- Rotbark the Unfelled
+						coord = { 52.8, 69.4, ISLE_OF_DORN },
+					}),
 					i(215142),	-- Freydrin's Shillelagh (QI!)
 					i(219769),	-- Sporefused Chainmail
 					i(219767),	-- Sporefused Cowl
@@ -454,16 +636,27 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 219394 },	-- Peacekeeper Kragad
 				coord = { 49.9, 49.3, DORNOGAL },
 				groups = {
-					o(432893, {	-- Shipment Crate
-						i(217499),	-- Assorted Chisels (QI!)
+					objective(1, {	-- 0/3 Seized Shipment
+						provider = { "i", 217498 },	-- Seized Shipment
 					}),
-					o(429301, {	-- Shipment Crate
-						i(217500),	-- High-Quality Coal (QI!)
+					objective(2, {	-- 0/1 High-Quality Coal
+						providers = {
+							{ "i", 217500 },	-- High-Quality Coal
+							{ "o", 429301 },	-- Shipment Crate
+						},
 					}),
-					o(432894, {	-- Shipment Crate
-						i(217501),	-- Moleskin Apron (QI!)
+					objective(3, {	-- 0/1 Moleskin Apron
+						providers = {
+							{ "i", 217501 },	-- Moleskin Apron
+							{ "o", 432894 },	-- Shipment Crate
+						},
 					}),
-					i(217498),	-- Seized Shipment (QI!)
+					objective(4, {	-- 0/1 Assorted Chisels
+						providers = {
+							{ "i", 217499 },	-- Assorted Chisels
+							{ "o", 432893 },	-- Shipment Crate
+						},
+					}),
 				},
 			}),
 			q(79522, {	-- Withheld Information
@@ -476,17 +669,41 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 219394 },	-- Peacekeeper Kragad
 				coord = { 49.9, 49.3, DORNOGAL },
 				groups = {
-					o(433101, {	-- Bag of Glowing Shards
-						i(217505),	-- Bag of Glowing Shards (QI!)
+					objective(3, {	-- 0/1 Infused Underclay
+						providers = {
+							{ "i", 217502 },	-- Infused Underclay
+							{ "o", 433090 },	-- Infused Underclay
+						},
 					}),
-					o(433102, {	-- Bundle of Receipts
-						i(217504),	-- Bundle of Receipts (QI!)
+					objective(4, {	-- 0/1 Nerubian Silk Ropes
+						providers = {
+							{ "i", 217503 },	-- Nerubian Silk Ropes
+							{ "o", 433109 },	-- Nerubian Silk Ropes
+						},
 					}),
-					o(433090, {	-- Infused Underclay
-						i(217502),	-- Infused Underclay (QI!)
+					objective(5, {	-- 0/1 Bundle of Receipts
+						providers = {
+							{ "i", 217504 },	-- Bundle of Receipts
+							{ "o", 433102 },	-- Bundle of Receipts
+						},
 					}),
-					o(433109, {	-- Nerubian Silk Ropes
-						i(217503),	-- Nerubian Silk Ropes (QI!)
+					objective(6, {	-- 0/1 Bag of Glowing Shards
+						providers = {
+							{ "i", 217505 },	-- Bag of Glowing Shards
+							{ "o", 433101 },	-- Bag of Glowing Shards
+						},
+					}),
+					objective(7, {	-- 0/1 Crate 1
+						provider = { "o", 432955 },	-- False-Bottomed Crate
+						coord = { 50.9, 51.1, DORNOGAL },
+					}),
+					objective(8, {	-- 0/1 Crate 2
+						provider = { "o", 432956 },	-- False-Bottomed Crate
+						coord = { 51.1, 51.7, DORNOGAL },
+					}),
+					objective(9, {	-- 0/1 Crate 3
+						provider = { "o", 432957 },	-- False-Bottomed Crate
+						coord = { 51.3, 51.3, DORNOGAL },
 					}),
 				},
 			}),
@@ -524,11 +741,21 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 217072 },	-- Bevrusi
 				coord = { 55.6, 50.2, DORNOGAL },
 				groups = {
-					i(219961),	-- Fresh Mug of Cinderbrew Mead (QI!)
-					i(220115),	-- Loldren's Market Audit (QI!)
-					o(415584, {	-- Sizzling Magma Core
+					objective(2, {	-- 0/1 Fresh Mug of Cinderbrew Mead
+						provider = { "i", 219961 },	-- Fresh Mug of Cinderbrew Mead
+					}),
+					objective(7, {	-- 0/1 Loldren's Market Audit
+						provider = { "i", 220115 },	-- Loldren's Market Audit
+					}),
+					objective(9, {	-- 0/1 Sizzling Magma Core
+						providers = {
+							{ "i", 211863 },	-- Sizzling Magma Core
+							{ "o", 415584 },	-- Sizzling Magma Core
+						},
 						coord = { 50.2, 63.4, DORNOGAL },
-						groups = { i(211863) },	-- Sizzling Magma Core (QI!)
+					}),
+					objective(11, {	-- 0/1 Completed Market Audit
+						provider = { "i", 220116 },	-- Completed Market Audit
 					}),
 				},
 			}),
@@ -536,9 +763,11 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 79544 },	-- Security Through Trade
 				provider = { "n", 217091 },	-- Vokgret
 				coord = { 45.1, 48.9, DORNOGAL },
+				qi = 218085,	-- Vial of Liquid Opal (PQI!)
 				groups = {
-					i(217414),	-- Speakeasy Passrune (QI!)
-					i(218085),	-- Vial of Liquid Opal (QI!)
+					objective(1, {	-- 0/1 Speakeasy Passrune
+						provider = { "i", 217414 },	-- Speakeasy Passrune
+					}),
 				},
 			}),
 			q(79546, {	-- The Machine Speakeasy
@@ -561,6 +790,12 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 79526 },	-- Sedition
 				provider = { "n", 219400 },	-- Merrix
 				coord = { 55.6, 5.6, DORNOGAL },
+				groups = {
+					objective(1, {	-- 0/8 Seditious Posters torn down
+						provider = { "o", 429345 },	-- Seditious Poster
+						coord = { 55.6, 17.0, DORNOGAL },
+					}),
+				},
 			}),
 			q(79528, {	-- Dispelling Rumors
 				sourceQuests = { 79526 },	-- Sedition
@@ -602,7 +837,19 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 215201 },	-- Aggartha
 				coord = { 48.6, 83.0, ISLE_OF_DORN },
 				groups = {
-					i(212176),	-- Pilfered Pearl (QI!)
+					objective(1, {	-- 0/8 Pilfered Pearl
+						providers = {
+							{ "i", 212176 },	-- Pilfered Pearl
+							{ "o", 414869 },	-- Weapons Crate
+						},
+						coord = { 41.1, 73.0, ISLE_OF_DORN },
+						crs = {
+							214432,	-- Pearlfin Sparkleseeker
+							214433,	-- Pearlfin Tiderunner
+							214434,	-- Pearlfin Waterweaver
+							214435,	-- Pearlfin Sea-Shaman
+						},
+					}),
 				},
 			}),
 			q(78999, {	-- Heart of a Hero
@@ -613,6 +860,18 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 215327 },	-- Aggartha
 				coord = { 48.3, 82.9, ISLE_OF_DORN },
 				groups = {
+					objective(1, {	-- 0/1 Burgle-Gurgle slain
+						provider = { "n", 214545 },	-- Burgle-Gurgle
+						coord = { 49.4, 83.8, ISLE_OF_DORN },
+					}),
+					objective(2, {	-- 0/1 Murgle-Whurgle slain
+						provider = { "n", 214546 },	-- Murgle-Whurgle
+						coord = { 51.0, 84.6, ISLE_OF_DORN },
+					}),
+					objective(3, {	-- 0/1 Purgle-Lurgle slain
+						provider = { "n", 214544 },	-- Purgle-Lurgle
+						coord = { 51.6, 82.4, ISLE_OF_DORN },
+					}),
 					i(219764),	-- Luminescent Pearl Band
 					i(219765),	-- Sparkling Pearl Ring
 				},
@@ -628,16 +887,40 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 78289 },	-- To Rambleshire
 				provider = { "n", 211740 },	-- Rooktender Lufsela
 				coord = { 61.4, 31.7, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/10 Mosswool predators slain
+						providers = {
+							{ "n", 212364 },	-- Stormtop Shalemaw
+							{ "n", 214581 },	-- Stormtop Terralisk
+							{ "n", 212335 },	-- Stormtop Rockeater
+							{ "n", 212368 },	-- Stormtop Shalemaw Young
+						},
+						coords = {
+							{ 58.2, 28.0, ISLE_OF_DORN },
+							{ 62.2, 28.2, ISLE_OF_DORN },
+							{ 57.0, 33.4, ISLE_OF_DORN },
+						},
+					}),
+				},
 			}),
 			q(78290, {	-- Sleepy Sheep
 				sourceQuests = { 78289 },	-- To Rambleshire
 				provider = { "n", 211740 },	-- Rooktender Lufsela
 				coord = { 61.4, 31.7, ISLE_OF_DORN },
 				groups = {
-					o(410459, {	-- Highlands Lodestone
-						i(210489),	-- Lodestone (QI!)
+					objective(1, {	-- 0/1 Lodestone
+						providers = {
+							{ "i", 210489 },	-- Lodestone
+							{ "o", 410459 },	-- Highlands Lodestone
+						},
 					}),
-					i(211459),	-- Energized Lodestone (QI!)
+					objective(2, {	-- 0/1 Lodestone charged by Shraubendre
+						provider = { "n", 212363 },	-- Shraubendre
+						coord = { 61.4, 31.6, ISLE_OF_DORN },
+					}),
+					objective(3, {	-- 0/1 Energized Lodestone
+						provider = { "i", 211459 },	-- Energized Lodestone
+					}),
 				},
 			}),
 			q(78292, {	-- Lost Lord of the Storm
@@ -647,19 +930,80 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				},
 				provider = { "n", 209918 },	-- Head Rancher Stenspor
 				coord = { 59.7, 29.0, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/1 Durzan rescued
+						provider = { "n", 212445 },	-- Durzan
+						coord = { 55.6, 28.8, ISLE_OF_DORN },
+					}),
+					objective(2, {	-- 0/1 Rancher Tofstrun slain
+						provider = { "n", 214560 },	-- Rancher Tofstrun
+						coord = { 59.4, 29.2, ISLE_OF_DORN },
+					}),
+					objective(3, {	-- 0/1 Rancher Langan slain
+						provider = { "n", 214561 },	-- Rancher Langan
+						coord = { 59.8, 27.8, ISLE_OF_DORN },
+					}),
+					objective(4, {	-- 0/1 Rancher Silbarspra slain
+						provider = { "n", 214559 },	-- Rancher Silbarspra
+						coord = { 58.6, 28.0, ISLE_OF_DORN },
+					}),
+					objective(5, {	-- 0/1 Rancher Fuoleim slain
+						provider = { "n", 214558 },	-- Rancher Fuoleim
+						coord = { 59.6, 29.8, ISLE_OF_DORN },
+					}),
+					objective(6, {	-- 0/1 Rancher Kiespuch slain
+						provider = { "n", 209901 },	-- Rancher Kiespuch
+						coord = { 58.6, 30.2, ISLE_OF_DORN },
+					}),
+					objective(7, {	-- 0/1 Rancher Buhisan slain
+						provider = { "n", 214557 },	-- Rancher Buhisan
+						coord = { 58.6, 28.0, ISLE_OF_DORN },
+					}),
+					objective(8, {	-- 0/1 Rancher Kinnisant slain
+						provider = { "n", 214556 },	-- Rancher Kinnisant
+						coord = { 58.2, 30.0, ISLE_OF_DORN },
+					}),
+					objective(9, {	-- 0/3 Ranchers questioned
+						providers = {
+							{ "n", 209901 },	-- Rancher Kiespuch
+							{ "n", 214556 },	-- Rancher Kinnisant
+							{ "n", 214558 },	-- Rancher Fuoleim
+							{ "n", 214560 },	-- Rancher Tofstrun
+							{ "n", 226897 },	-- Rancher Ichabrud
+							{ "n", 214557 },	-- Rancher Buhisan
+							{ "n", 214559 },	-- Rancher Silbarspra
+							{ "n", 214561 },	-- Rancher Langan
+						},
+					}),
+					objective(10, {	-- 0/4 Durzan found
+						provider = { "o", 411479 },	-- Nerubian Webbing
+						coord = { 55.6, 28.9, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(78293, {	-- Their Moss, Our Gain
 				sourceQuests = { 78292 },	-- Lost Lord of the Storm
 				provider = { "n", 209918 },	-- Head Rancher Stenspor
 				coord = { 58.7, 30.3, ISLE_OF_DORN },
 				groups = {
-					i(211858),	-- Electrified Mosswool (QI!)
+					objective(1, {	-- 0/8 Electrified Mosswool
+						provider = { "i", 211858 },	-- Electrified Mosswool
+					}),
+					objective(3, {	-- 0/1 Durzan fed
+						provider = { "o", 411747 },	-- Harvested Mosswool
+						coord = { 58.7, 30.3, ISLE_OF_DORN },
+					}),
 				},
 			}),
 			q(78294, {	-- Thunderhead Butt
 				sourceQuests = { 78293 },	-- Their Moss, Our Gain
 				provider = { "n", 211740 },	-- Rooktender Lufsela
 				coord = { 58.8, 30.2, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/1 Durzan slain
+						provider = { "n", 213106 },	-- Durzan
+					}),
+				},
 			}),
 		}),
 		header(HEADERS.AchCriteria, 20595.05, {	-- Hope, An Anomaly
@@ -673,15 +1017,35 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 216094 },	-- Kodun
 				coord = { 42.3, 73.3, ISLE_OF_DORN },
 				groups = {
-					i(215464),	-- Memory Gem Fragment (QI!)
-					i(217108),	-- Modhina's Bag of Ore (QI!)
-					i(217107),	-- Modhina's Notes (QI!)
+					objective(2, {	-- 0/1 Modhina found
+						provider = { "n", 219218 },	-- Modhina
+						coord = { 34.6, 74.2, ISLE_OF_DORN },
+					}),
+					objective(3, {	-- 0/1 Modhina's Notes
+						provider = { "i", 217107 },	-- Modhina's Notes
+					}),
+					objective(4, {	-- 0/1 Modhina's Bag of Ore
+						provider = { "i", 217108 },	-- Modhina's Bag of Ore
+						crs = {
+							217963,	-- Festering Sporemass
+							218423,	-- Acute Blightspore
+						},
+					}),
+					objective(5, {	-- 0/1 Memory Gem Fragment
+						provider = { "i", 215464 },	-- Memory Gem Fragment
+					}),
 				},
 			}),
 			q(79691, {	-- Monsters in the Dark
 				sourceQuests = { 78469 },	-- Prairie Fever
 				provider = { "n", 216094 },	-- Kodun
 				coord = { 42.3, 73.3, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/1 Ashen Stonestalker slain
+						provider = { "n", 217624 },	-- Ashen Stonestalker
+						coord = { 34.8, 74.0, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(79703, {	-- Hope, An Anomaly
 				sourceQuests = {
@@ -734,7 +1098,11 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 214922 },	-- Harvester Farnee
 				coord = { 67.0, 47.3, ISLE_OF_DORN },
 				groups = {
-					i(211489),	-- Enormous Glob of Fire Honey (QI!)
+					objective(1, {	-- 0/1 Enormous Glob of Fire Honey
+						provider = { "i", 211489 },	-- Enormous Glob of Fire Honey
+						coord = { 70.4, 43.0, ISLE_OF_DORN },
+						cr = 217833,	-- Coalesced Living Honey
+					}),
 				},
 			}),
 			q(78759, {	-- To Wake a Giant
@@ -760,8 +1128,11 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 217656 },	-- Tuberros
 				coord = { 77.9, 30.3, ISLE_OF_DORN },
 				groups = {
-					o(423612, {	-- Titan Artifacts
-						i(215233),	-- Titan Artifact (QI!)
+					objective(1, {	-- 0/7 Titan Artifact
+						providers = {
+							{ "i", 215233 },	-- Titan Artifact
+							{ "o", 423612 },	-- Titan Artifacts
+						},
 					}),
 				},
 			}),
@@ -769,6 +1140,20 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 79724 },	-- A Titanic Expedition!
 				provider = { "n", 217828 },	-- Rannan Korren
 				coord = { 77.9, 30.3, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/12 Gorlocs slain
+						providers = {
+							{ "n", 220246 },	-- Shimmerfin Mender
+							{ "n", 220249 },	-- Shimmerfin Oracle
+							{ "n", 220252 },	-- Shimmerfin Scrapper
+						},
+						coords = {
+							{ 79.8, 29.8, ISLE_OF_DORN },
+							{ 80.6, 29.6, ISLE_OF_DORN },
+							{ 79.0, 29.0, ISLE_OF_DORN },
+						},
+					}),
+				},
 			}),
 			q(79727, {	-- Because It's Shiny
 				sourceQuests = {
@@ -778,7 +1163,11 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 217659 },	-- Tharessa Sunstrand
 				coord = { 77.9, 30.3, ISLE_OF_DORN },
 				groups = {
-					i(215234),	-- Titan Artifact (QI!)
+					objective(1, {	-- 0/1 Titan Artifact
+						provider = { "i", 215234 },	-- Titan Artifact
+						coord = { 80.4, 30.8, ISLE_OF_DORN },
+						cr = 220308,	-- Gramwharl
+					}),
 				},
 			}),
 			q(79728, {	-- It's Probably Nothing
@@ -803,19 +1192,43 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 78743 },	-- Before I Depart
 				provider = { "n", 213687 },	-- Urtago
 				coord = { 61.7, 41.6, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/1 Deck of Cards placed
+						provider = { "o", 413918 },	-- Deck of Cards
+						coord = { 62.1, 41.5, ISLE_OF_DORN },
+					}),
+					objective(2, {	-- 0/1 Earthen Figurine placed
+						provider = { "o", 413925 },	-- Earthen Figurine
+						coord = { 62.0, 41.7, ISLE_OF_DORN },
+					}),
+					objective(3, {	-- 0/1 Precious Gem placed
+						provider = { "o", 413924 },	-- Precious Gem
+						coord = { 62.5, 41.0, ISLE_OF_DORN },
+					}),
+					objective(4, {	-- 0/100% Kobold Infestation dealt with
+						providers = {
+							{ "n", 215236 },	-- Candlelit Desecrator
+							{ "n", 218658 },	-- Candlelit Pebblemaker
+						},
+						coord = { 62.0, 41.6, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(78745, {	-- You No Take Plunder!
 				sourceQuests = { 78744 },	-- Honor Their Memories
 				provider = { "n", 213687 },	-- Urtago
 				coord = { 61.7, 41.6, ISLE_OF_DORN },
 				groups = {
-					o(414199, {	-- Pile of Earthen Belongings
+					objective(1, {	-- 0/3 Earthen Belongings
+						providers = {
+							{ "i", 211428 },	-- Earthen Belongings
+							{ "o", 414199 },	-- Pile of Earthen Belongings
+						},
 						coords = {
 							{ 62.7, 44.3, ISLE_OF_DORN },
 							{ 63.2, 43.3, ISLE_OF_DORN },
 							{ 63.8, 42.3, ISLE_OF_DORN },
 						},
-						groups = { i(211428) },	-- Earthen Belongings (QI!)
 					}),
 				},
 			}),
@@ -823,6 +1236,20 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 78744 },	-- Honor Their Memories
 				provider = { "n", 213687 },	-- Urtago
 				coord = { 61.7, 41.6, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/12 Kobold Invader slain
+						providers = {
+							{ "n", 213197 },	-- Candlelit Lootsnatcher
+							{ "n", 213683 },	-- Candlelit Boomer
+							{ "n", 213685 },	-- Candlelit Hexthrower
+						},
+						coords = {
+							{ 62.6, 44.2, ISLE_OF_DORN },
+							{ 64.2, 41.4, ISLE_OF_DORN },
+							{ 62.6, 43.2, ISLE_OF_DORN },
+						},
+					}),
+				},
 			}),
 			q(78748, {	-- Cutting the Wick
 				sourceQuests = {
@@ -831,6 +1258,20 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				},
 				provider = { "n", 213688 },	-- Urtago
 				coord = { 63.3, 42.6, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/1 Hairless the Menace Slain
+						provider = { "n", 213550 },	-- Hairless the Menace
+						coord = { 64.6, 42.4, ISLE_OF_DORN },
+					}),
+					objective(2, {	-- 0/1 Workmaster Earwax Slain
+						provider = { "n", 213195 },	-- Workmaster Earwax
+						coord = { 64.2, 44.0, ISLE_OF_DORN },
+					}),
+					objective(3, {	-- 0/1 Workmaster Nast Slain
+						provider = { "n", 213200 },	-- Workmaster Nast
+						coord = { 63.2, 44.8, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(78747, {	-- The Great Collapse
 				sourceQuests = {
@@ -839,8 +1280,12 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				},
 				provider = { "n", 213688 },	-- Urtago
 				coord = { 63.3, 42.6, ISLE_OF_DORN },
+				qi = 211435,	-- Explosive Sticks (PQI!)
 				groups = {
-					i(211435),	-- Explosive Sticks (QI!)
+					objective(1, {	-- 0/3 Kobold Tunnels destroyed
+						provider = { "n", 214279 },	-- Kobold Tunnel
+						coord = { 62.8, 44.6, ISLE_OF_DORN },
+					}),
 				},
 			}),
 			q(78749, {	-- Who Runs this Fine Establishment?
@@ -850,14 +1295,30 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				},
 				provider = { "n", 213688 },	-- Urtago
 				coord = { 63.3, 42.6, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/1 Grand-Heister Bokk slain
+						provider = { "n", 213679 },	-- Grand-Heister Bokk
+						coord = { 62.4, 38.6, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(79335, {	-- One More Tradition
 				sourceQuests = { 78749 },	-- Who Runs this Fine Establishment?
 				provider = { "n", 213184 },	-- Korgran
 				coord = { 57.7, 42.7, ISLE_OF_DORN },
 				groups = {
-					i(213002),	-- Charged Core (QI!)
-					o(420730, {	-- Vein of Ore
+					objective(1, {	-- 0/5 Charged Core
+						provider = { "i", 213002 },	-- Charged Core
+						crs = {
+							216017,	-- Great Stormfang
+							218401,	-- Scavenging Stormfang
+						},
+					}),
+					objective(2, {	-- 0/5 Clump of Ore
+						providers = {
+							{ "i", 213001 },	-- Clump of Ore
+							{ "o", 420730 },	-- Vein of Ore
+						},
 						coords = {
 							{ 58.3, 42.3, ISLE_OF_DORN },
 							{ 59.4, 40.2, ISLE_OF_DORN },
@@ -870,7 +1331,6 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 							{ 60.7, 40.4, ISLE_OF_DORN },
 							{ 60.7, 41.6, ISLE_OF_DORN },
 						},
-						groups = { i(213001) },	-- Clump of Ore (QI!)
 					}),
 				},
 			}),
@@ -892,8 +1352,11 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 213187 },	-- Urtago
 				coord = { 57.8, 42.7, ISLE_OF_DORN },
 				groups = {
-					o(424253, {	-- Korgran's Lantern
-						i(216677),	-- Korgran's Lantern (QI!)
+					objective(2, {	-- 0/1 Korgran's Lantern
+						providers = {
+							{ "i", 216677 },	-- Korgran's Lantern
+							{ "o", 424253 },	-- Korgran's Lantern
+						},
 					}),
 				},
 			}),
@@ -907,8 +1370,11 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 216173 },	-- Urtago
 				coord = { 69.8, 56.8, ISLE_OF_DORN },
 				groups = {
-					o(420734, {	-- Ashenfold
-						i(213157),	-- Ashenfold (QI!)
+					objective(1, {	-- 0/6 Ashenfold
+						providers = {
+							{ "i", 213157 },	-- Ashenfold
+							{ "o", 420734 },	-- Ashenfold
+						},
 					}),
 				},
 			}),
@@ -917,7 +1383,11 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 216173 },	-- Urtago
 				coord = { 69.8, 56.8, ISLE_OF_DORN },
 				groups = {
-					i(213171),	-- Pristine Horn (QI!)
+					objective(1, {	-- 0/4 Pristine Horn
+						provider = { "i", 213171 },	-- Pristine Horn
+						coord = { 66.4, 56.4, ISLE_OF_DORN },
+						cr = 216970,	-- Shalehorn Impaler
+					}),
 				},
 			}),
 			q(79342, {	-- As He Departs
@@ -928,6 +1398,10 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 216173 },	-- Urtago
 				coord = { 69.8, 56.8, ISLE_OF_DORN },
 				groups = {
+					objective(1, {	-- 0/1 Incense placed
+						provider = { "o", 420761 },	-- Incense
+						coord = { 69.8, 56.8, ISLE_OF_DORN },
+					}),
 					i(217041),	-- Horn of Declaration
 				},
 			}),
@@ -936,7 +1410,9 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 224930 },	-- Urtago
 				coord = { 69.9, 57.0, ISLE_OF_DORN },
 				groups = {
-					i(224550),	-- Carved Placard (QI!)
+					objective(5, {	-- 0/1 Carved Placard
+						provider = { "i", 224550 },	-- Carved Placard
+					}),
 					i(253034, {	-- Fallside Lantern (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),
@@ -975,8 +1451,19 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 222352 },	-- Lamplighter Kaerter
 				coord = { 57.6, 30.1, ISLE_OF_DORN },
 				groups = {
+					objective(1, {	-- 0/1 Use a Flashfire Thurible to reveal a Nightshade Abductor
+						provider = { "i", 224104 },	-- Flashfire Thurible
+					}),
+					objective(2, {	-- 0/6 Nightshade Abductor slain
+						provider = { "n", 224372 },	-- Nightshade Abductor
+						coord = { 59.6, 29.8, ISLE_OF_DORN },
+					}),
+					objective(3, {	-- 0/1 Nightshade Letter
+						provider = { "i", 224118 },	-- Nightshade Letter
+						coord = { 59.6, 29.8, ISLE_OF_DORN },
+						cr = 224372,	-- Nightshade Abductor
+					}),
 					i(224104),	-- Flashfire Thurible (QI!)
-					i(224118),	-- Nightshade Letter (QI!)
 				},
 			}),
 			q(80214, {	-- A Time to Kill at the Lumber Mill
@@ -993,6 +1480,17 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 80214 },	-- A Time to Kill at the Lumber Mill
 				provider = { "n", 222358 },	-- Peacekeeper Leif
 				coord = { 67.1, 31.3, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/100% Eliminate Shadowsilk forces at the Skolzgal Mill
+						providers = {
+							{ "n", 224844 },	-- Shadowsilk Wallclimber
+							{ "n", 224845 },	-- Shadowsilk Woodwebber
+							{ "n", 224846 },	-- Shadowsilk Burrower
+							{ "n", 224843 },	-- Shadowsilk Taskmaster
+							{ "n", 224842 },	-- Shadowsilk Jailer
+						},
+					}),
+				},
 			}),
 			q(80217, {	-- A Lamplight for the Shipwright
 				sourceQuests = {
@@ -1001,6 +1499,15 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				},
 				provider = { "n", 222362 },	-- Peacekeeper Leif
 				coord = { 65.9, 24.7, ISLE_OF_DORN },
+				groups = {
+					objective(2, {	-- 0/2 Shipwright Bodyguards slain
+						providers = {
+							{ "n", 225218 },	-- Shipwright Bodyguard
+							{ "n", 225219 },	-- Shipwright Bodyguard
+						},
+						coord = { 63.6, 22.8, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(80218, {	-- Up to No Good Down in Silkwood
 				sourceQuests = { 80217 },	-- A Lamplight for the Shipwright
@@ -1012,6 +1519,14 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 222363 },	-- Peacekeeper Leif
 				coord = { 66.0, 23.86, ISLE_OF_DORN },
 				groups = {
+					objective(1, {	-- 0/1 Shipwright Isaebela slain
+						provider = { "n", 219801 },	-- Shipwright Isaebela
+						coord = { 64.4, 21.2, ISLE_OF_DORN },
+					}),
+					objective(2, {	-- 0/1 Shadowspinner Azarak slain
+						provider = { "n", 222612 },	-- Shadowspinner Azarak
+						coord = { 64.4, 21.2, ISLE_OF_DORN },
+					}),
 					i(223456),	-- Algari Cinch
 					i(223464),	-- Algari Heavy Gauntlets
 					i(223441),	-- Algari Scouting Boots
@@ -1044,8 +1559,11 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 224708 },	-- Cenderragg
 				coord = { 48.6, 60.9, ISLE_OF_DORN },
 				groups = {
-					o(454189, {	-- Opal Ore
-						i(224808),	-- Opal Ore (QI!)
+					objective(1, {	-- 0/8 Opal Ore
+						providers = {
+							{ "i", 224808 },	-- Opal Ore
+							{ "o", 454189 },	-- Opal Ore
+						},
 					}),
 				},
 			}),
@@ -1053,6 +1571,12 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 82797 },	-- Hit Rock Bottom
 				provider = { "n", 224708 },	-- Cenderragg
 				coord = { 48.6, 60.9, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/6 Opalcreg miners saved
+						provider = { "n", 226292 },	-- Opalcreg Worker
+						coord = { 47.0, 61.2, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(82800, {	-- A Sedimental Moment
 				sourceQuests = {
@@ -1067,6 +1591,10 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 224708 },	-- Cenderragg
 				coord = { 47.4, 60.9, ISLE_OF_DORN },
 				groups = {
+					objective(1, {	-- 0/1 Kix'arak slain
+						provider = { "n", 224710 },	-- Kix'arak <The Overseer>
+						coord = { 45.6, 62.0, ISLE_OF_DORN },
+					}),
 					i(228375),	-- Belt of Kix'arak's Bane
 					i(228376),	-- Boots of Kix'arak's Bane
 					i(228377),	-- Gauntlets of Kix'arak's Bane
@@ -1079,18 +1607,42 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				-- sourceQuests = { x },	-- ?
 				provider = { "n", 223637 },	-- Natalia Pearce
 				coord = { 43.0, 70.0, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/1 Talk to Betta
+						provider = { "n", 223648 },	-- Betta
+						coord = { 41.6, 71.8, ISLE_OF_DORN },
+					}),
+					objective(2, {	-- 0/1 Talk to Kurron
+						provider = { "n", 223652 },	-- Kurron
+						coord = { 40.8, 71.8, ISLE_OF_DORN },
+					}),
+					objective(3, {	-- 0/1 Talk to Maluc
+						provider = { "n", 223649 },	-- Maluc
+						coord = { 41.6, 75.0, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(82465, {	-- Precious Gems
 				sourceQuests = { 82441 },	-- For The Love of Gems
 				provider = { "n", 223637 },	-- Natalia Pearce
 				coord = { 43.0, 70.0, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/1 Meet Natalia outside the cave
+						provider = { "n", 223923 },	-- Natalia Pearce
+						coord = { 33.4, 80.2, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(82466, {	-- What We Do For Gems
 				sourceQuests = { 82465 },	-- Precious Gems
 				provider = { "n", 223924 },	-- Natalia Pearce
 				coord = { 33.9, 79.6, ISLE_OF_DORN },
 				groups = {
-					i(223891),	-- Igneous Core (QI!)
+					objective(1, {	-- 0/4 Igneous Core
+						provider = { "i", 223891 },	-- Igneous Core
+						coord = { 33.0, 80.0, ISLE_OF_DORN },
+						cr = 223657,	-- Igneous Elemental
+					}),
 				},
 			}),
 			q(82467, {	-- Gems Are Forever
@@ -1098,6 +1650,26 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				provider = { "n", 223924 },	-- Natalia Pearce
 				coord = { 33.9, 79.6, ISLE_OF_DORN },
 				groups = {
+					objective(1, {	-- 0/1 First core placed
+						provider = { "o", 447484 },	-- Igneous Core
+						coord = { 33.8, 79.5, ISLE_OF_DORN },
+					}),
+					objective(2, {	-- 0/1 Second core placed
+						provider = { "o", 447825 },	-- Igneous Core
+						coord = { 33.9, 79.6, ISLE_OF_DORN },
+					}),
+					objective(3, {	-- 0/1 Third core placed
+						provider = { "o", 447826 },	-- Igneous Core
+						coord = { 33.9, 79.5, ISLE_OF_DORN },
+					}),
+					objective(4, {	-- 0/1 Fourth core placed
+						provider = { "o", 447828 },	-- Igneous Core
+						coord = { 33.9, 79.5, ISLE_OF_DORN },
+					}),
+					objective(6, {	-- 0/1 Defeat Basalteous
+						provider = { "n", 223932 },	-- Basalteous
+						coord = { 33.8, 79.4, ISLE_OF_DORN },
+					}),
 					i(228217),	-- Design: Solid Amber (RECIPE!)
 				},
 			}),
@@ -1107,11 +1679,27 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			sourceQuests = { 78536 },	-- Impossible Odds
 			provider = { "n", 225451 },	-- Dagran Thaurissan II
 			coord = { 44.8, 64.4, ISLE_OF_DORN },
+			groups = {
+				objective(1, {	-- 0/6 Opals collected
+					provider = { "o", 454530 },	-- Loose Opal Mound
+					coord = { 45.4, 64.0, ISLE_OF_DORN },
+				}),
+			},
 		}),
 		q(83082, {	-- The Opalfront
 			sourceQuests = { 78536 },	-- Impossible Odds
 			provider = { "n", 225454 },	-- Peacekeeper Hektare
 			coord = { 44.8, 64.3, ISLE_OF_DORN },
+			groups = {
+				objective(1, {	-- 0/8 Nerubian Skirmisher slain
+					provider = { "n", 224150 },	-- Nerubian Skirmisher
+					coord = { 48.2, 61.8, ISLE_OF_DORN },
+				}),
+				objective(2, {	-- 0/6 Nerubian Webspinner slain
+					provider = { "n", 224149 },	-- Nerubian Webspinner
+					coord = { 48.2, 61.0, ISLE_OF_DORN },
+				}),
+			},
 		}),
 		q(78465, {	-- Golgrin's Reach
 			sourceQuests = {
@@ -1126,14 +1714,23 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			provider = { "n", 225478 },	-- Speaker Brinthe
 			coord = { 61.7, 70.2, ISLE_OF_DORN },
 			groups = {
-				o(423596, {	-- Sand Pile
-					i(215177),	-- Power Cell (QI!)
+				objective(2, {	-- 0/1 Power Cell
+					providers = {
+						{ "i", 215177 },	-- Power Cell
+						{ "o", 423596 },	-- Sand Pile
+					},
 				}),
-				o(423602, {	-- Sand Pile
-					i(215179),	-- Power Cell (QI!)
+				objective(3, {	-- 0/1 Power Cell
+					providers = {
+						{ "i", 215179 },	-- Power Cell
+						{ "o", 423602 },	-- Sand Pile
+					},
 				}),
-				o(423603, {	-- Sand Pile
-					i(215180),	-- Power Cell (QI!)
+				objective(4, {	-- 0/1 Power Cell
+					providers = {
+						{ "i", 215180 },	-- Power Cell
+						{ "o", 423603 },	-- Sand Pile
+					},
 				}),
 			},
 		}),
@@ -1142,6 +1739,13 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			provider = { "n", 225453 },	-- Dagran Thaurissan II
 			coord = { 61.6, 70.2, ISLE_OF_DORN },
 			groups = {
+				objective(1, {	-- 0/20 Shattered Relic Fragments
+					providers = {
+						{ "i", 225886 },	-- Shattered Relic Fragments
+						{ "o", 422701 },	-- Swirling Debris
+					},
+					coord = { 61.6, 70.1, ISLE_OF_DORN },
+				}),
 				i(225886),	-- Shattered Relic Fragments
 			},
 		}),
@@ -1153,8 +1757,19 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			provider = { "n", 225478 },	-- Speaker Brinthe
 			coord = { 61.7, 70.2, ISLE_OF_DORN },
 			groups = {
-				o(423688, {	-- Titan Device
-					i(212602),	-- Titan Emitter (QI!)
+				objective(1, {	-- 0/1 Power cells inserted
+					provider = { "o", 423845 },	-- Excavated Console
+					coord = { 61.7, 70.0, ISLE_OF_DORN },
+				}),
+				objective(2, {	-- 0/1 Titan Emitter
+					providers = {
+						{ "i", 212602 },	-- Titan Emitter
+						{ "o", 423688 },	-- Titan Device
+					},
+				}),
+				objective(4, {	-- 0/1 Sargassum Guardian slain
+					provider = { "n", 212582 },	-- Sargassum Guardian
+					coord = { 62.6, 72.0, ISLE_OF_DORN },
 				}),
 			},
 		}),
@@ -1168,10 +1783,19 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			provider = { "n", 226841 },	-- Speaker Brinthe
 			coord = { 44.9, 20.6, ISLE_OF_DORN },
 			groups = {
-				o(455170, {	-- Crumbling Ironwood Parchment
-					i(226015),	-- Petrified Ironwood Parchment (QI!)
+				objective(1, {	-- 0/1 Forgotten Weapon Rack inspected
+					provider = { "o", 455115 },	-- Forgotten Weapon Rack
+					coord = { 44.7, 20.8, ISLE_OF_DORN },
 				}),
-				i(225887),	-- Titan Emitter (QI!)
+				objective(2, {	-- 0/1 Petrified Ironwood Parchment
+					providers = {
+						{ "i", 226015 },	-- Petrified Ironwood Parchment
+						{ "o", 455170 },	-- Crumbling Ironwood Parchment
+					},
+				}),
+				objective(5, {	-- 0/1 Titan Emitter
+					provider = { "i", 225887 },	-- Titan Emitter
+				}),
 			},
 		}),
 		q(83087, {	-- The Old Guard
@@ -1179,7 +1803,9 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			provider = { "n", 225472 },	-- Dagran Thaurissan II
 			coord = { 44.9, 20.6, ISLE_OF_DORN },
 			groups = {
-				i(225887),	-- Titan Emitter (QI!)
+				objective(3, {	-- 0/1 Titan Emitter
+					provider = { "i", 225887 },	-- Titan Emitter
+				}),
 				i(225888),	-- Titan Emitter (QI!)
 				i(228369),	-- Reconstructed Ledger
 			},
@@ -1195,14 +1821,31 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			sourceQuests = { 82680 },	-- Birdman of the Three Shields
 			provider = { "n", 224392 },	-- Olbarig
 			coord = { 74.6, 19.7, ISLE_OF_DORN },
+			groups = {
+				objective(1, {	-- 0/12 Elementals slain
+					providers = {
+						{ "n", 225900 },	-- Riled Sandtwister
+						{ "n", 225905 },	-- Riled Dirtdiver
+						{ "n", 227388 },	-- Riled Dustdevil
+						{ "n", 225901 },	-- Riled Kelpcoil
+						{ "n", 225904 },	-- Riled Rockwalker
+						{ "n", 225906 },	-- Riled Dustdevil
+					},
+				}),
+			},
 		}),
 		q(82682, {	-- Elemental Hors D'Oeuvres
 			sourceQuests = { 82681 },	-- Cloudrook Down
 			provider = { "n", 224392 },	-- Olbarig
 			coord = { 74.6, 19.7, ISLE_OF_DORN },
 			groups = {
+				objective(1, {	-- 0/10 Electric Eel
+					provider = { "i", 232510 },	-- Electric Eel
+				}),
+				objective(2, {	-- 0/10 Electric Eel
+					provider = { "n", 224572 },	-- Electric Eel
+				}),
 				i(224119),	-- Electric Eel (QI!)
-				i(232510),	-- Electric Eel (QI!)
 			},
 		}),
 		q(82768, {	-- Cloud Fishing
@@ -1210,7 +1853,11 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			provider = { "n", 224392 },	-- Olbarig
 			coord = { 74.6, 19.7, ISLE_OF_DORN },
 			groups = {
-				i(224119),	-- Electric Eel (QI!)
+				objective(2, {	-- 0/1 Electric Eel
+					provider = { "i", 224119 },	-- Electric Eel
+					coord = { 77.2, 18.8, ISLE_OF_DORN },
+					cr = 225889,	-- Angry Sandsnapper
+				}),
 				i(228371),	-- Olbarig's Old Bracers
 				i(228372),	-- Olbarig's Old Cuffs
 				i(228373),	-- Olbarig's Old Vambraces
@@ -1222,15 +1869,25 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			provider = { "o", 428135 },	-- Discarded Botanist Notes
 			coord = { 35.8, 77.1, ISLE_OF_DORN },
 			groups = {
-				o(428167, {	-- Discarded Research Notes
+				objective(2, {	-- 0/1 Log Entry 467-21-5
+					providers = {
+						{ "i", 216882 },	-- Log Entry 467-21-5
+						{ "o", 428167 },	-- Discarded Research Notes
+					},
 					coord = { 35.8, 77.2, ISLE_OF_DORN },
-					groups = { i(216882) },	-- Log Entry 467-21-5 (QI!)
 				}),
-				o(428199, {	-- Discarded Research Notes
+				objective(3, {	-- 0/1 Log Entry 652-12-3
+					providers = {
+						{ "i", 216888 },	-- Log Entry 652-12-3
+						{ "o", 428199 },	-- Discarded Research Notes
+					},
 					coord = { 35.6, 77.1, ISLE_OF_DORN },
-					groups = { i(216888) },	-- Log Entry 652-12-3 (QI!)
 				}),
-				i(216889),	-- Log Entry 893-03-9 (QI!)
+				objective(4, {	-- 0/1 Log Entry 893-03-9
+					provider = { "i", 216889 },	-- Log Entry 893-03-9
+					coord = { 35.6, 77.0, ISLE_OF_DORN },
+					cr = 219019,	-- Mossbloom Hazewalker
+				}),
 			},
 		}),
 		q(84220, {	-- Passage to the Ringing Deeps
@@ -1241,26 +1898,52 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 		q(83337, {	-- Stormscarred
 			provider = { "n", 226792 },	-- Rancher Edidithet
 			coord = { 58.4, 28.3, ISLE_OF_DORN },
+			groups = {
+				objective(1, {	-- 0/1 Stormscar slain
+					provider = { "n", 226295 },	-- Stormscar <Pack Leader>
+					coord = { 59.6, 34.4, ISLE_OF_DORN },
+				}),
+			},
 		}),
 		q(83336, {	-- The Earthwound
 			provider = { "n", 226750 },	-- Freysworn Etterca
 			coord = { 55.5, 55.9, ISLE_OF_DORN },
 			groups = {
-				i(225674),	-- Broken Stoneheart (QI!)
+				objective(1, {	-- 0/1 Broken Stoneheart
+					provider = { "i", 225674 },	-- Broken Stoneheart
+					coord = { 60.2, 53.2, ISLE_OF_DORN },
+					cr = 226300,	-- Roth the Earthwound
+				}),
 			},
 		}),
 		q(83338, {	-- The Mage Slayer
 			provider = { "n", 226791 },	-- Violet Warden
 			coord = { 58.3, 27.2, ISLE_OF_DORN },
+			groups = {
+				objective(1, {	-- 0/1 Mage Slayer Phytethil slain
+					provider = { "n", 226298 },	-- Mage Slayer Phytethil
+					coord = { 55.4, 32.2, ISLE_OF_DORN },
+				}),
+			},
 		}),
 		q(83339, {	-- The Spirebreaker
 			provider = { "n", 226791 },	-- Violet Warden
 			coord = { 58.3, 27.2, ISLE_OF_DORN },
+			groups = {
+				objective(1, {	-- 0/1 Anub'esska slain
+					provider = { "n", 226299 },	-- Anub'esska <Bane of the Kirin Tor>
+					coord = { 61.0, 37.8, ISLE_OF_DORN },
+				}),
+			},
 		}),
 		q(83335, {	-- Wanted: The Boroughbreaker
 			provider = { "o", 454463 },	-- Wanted Poster
 			coord = { 55.3, 55.9, ISLE_OF_DORN },
 			groups = {
+				objective(1, {	-- 0/1 Boroughbreaker Stik'kar slain
+					provider = { "n", 226294 },	-- Boroughbreaker Stik'kar
+					coord = { 45.4, 55.4, ISLE_OF_DORN },
+				}),
 				i(227917),	-- Boroughbreaker's Cuffs
 				i(227916),	-- Chitinous Wristwraps
 				i(227919),	-- Crypt Lord's Bracers
@@ -1272,16 +1955,72 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 		},{
 			q(78618, {	-- Fungal Frenzy
 				coord = { 53.5, 66.4, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/100% Defeat the Fungarians
+						providers = {
+							{ "n", 212697 },	-- Boskroot Guardener
+							{ "n", 212736 },	-- Boskroot Brute
+							{ "n", 213099 },	-- Boskroot Mycomancer
+							{ "n", 217719 },	-- Murmuring Trapcap
+							{ "n", 212698 },	-- Boskroot Mycomancer
+							{ "n", 213098 },	-- Boskroot Mycomancer
+							{ "n", 217647 },	-- Boskroot Lashbane
+							{ "n", 217648 },	-- Boskroot Lashbane
+							{ "n", 218208 },	-- Boskroot Lashbane
+							{ "n", 212701 },	-- Elder Shalehorn
+							{ "n", 212704 },	-- Mycotic Shalehorn
+							{ "n", 212702 },	-- Mycotic Shalehorn
+						},
+					}),
+				},
 			}),
 			q(79669, {	-- I Take Candle!
 				coord = { 64.32, 44.27, ISLE_OF_DORN },
 				lockCriteria = { 1, "lvl", 74 },
+				groups = {
+					objective(1, {	-- 0/100% Kobolds disrupted
+						providers = {
+							{ "n", 214252 },	-- Candlelit Ouchpatcher
+							{ "n", 211546 },	-- Candlelit Big-Boomer
+							{ "n", 213683 },	-- Candlelit Boomer
+							{ "n", 213197 },	-- Candlelit Lootsnatcher
+							{ "n", 213685 },	-- Candlelit Hexthrower
+							{ "n", 218213 },	-- Candlelit Blind-Hound
+						},
+					}),
+				},
 			}),
 			q(79667, {	-- It's Elementary
 				coord = { 62.36, 72.13, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/100% Elementals stopped
+						providers = {
+							{ "n", 215359 },	-- Quaking Rager
+							{ "n", 215362 },	-- Condensing Sprite
+							{ "n", 215363 },	-- Unbound Pebblet
+							{ "n", 215360 },	-- Swarming Sandwhisper
+							{ "n", 212582 },	-- Sargassum Guardian
+							{ "n", 215361 },	-- Rising Tidebound
+							{ "o", 422701 },	-- Swirling Debris
+						},
+					}),
+				},
 			}),
 			q(81614, {	-- One Fin, Two Fin, Pearlfin, Dead Fin
 				coord = { 50.6, 79.5, ISLE_OF_DORN },
+				groups = {
+					objective(1, {	-- 0/100% Gorlocs repelled
+						providers = {
+							{ "n", 214435 },	-- Pearlfin Sea-Shaman
+							{ "n", 214432 },	-- Pearlfin Sparkleseeker
+							{ "n", 214436 },	-- Pearlfin Clawclacker
+							{ "n", 214433 },	-- Pearlfin Tiderunner
+							{ "n", 214437 },	-- Seaborne Colossus
+							{ "n", 214434 },	-- Pearlfin Waterweaver
+							{ "n", 214549 },	-- Seaborne Elemental
+						},
+					}),
+				},
 			}),
 		})),
 	}),
