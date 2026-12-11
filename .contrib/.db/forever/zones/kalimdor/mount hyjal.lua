@@ -14,9 +14,6 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			faction(FACTION_BARKSKIN_BURROW, {	-- Barkskin Burrow
 				icon = 136097,
 			}),
-			faction(FACTION_FOREVER_GUARDIANS_OF_HYJAL, {	-- Guardians of Hyjal
-				icon = 456570,
-			}),
 		}),
 		explorationHeader({
 			exploration(17145),	-- Cradle of Tranquility

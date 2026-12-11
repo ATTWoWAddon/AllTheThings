@@ -16,6 +16,7 @@ instanceroot(2981, {	-- Hyjal Summit
 		n(FACTIONS, {
 			faction(FACTION_FOREVER_GUARDIANS_OF_HYJAL, {	-- Guardians of Hyjal
 				icon = 456570,
+				maps = { MAP.MOUNT_HYJAL },
 			}),
 		}),
 		n(QUESTS, {
