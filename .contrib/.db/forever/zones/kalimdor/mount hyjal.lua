@@ -219,6 +219,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(90487, {	-- Ancient Allies
+				sourceQuest = 95611,	-- Rites of Respect
 				qg = 256222,	-- Ketharas
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1053,6 +1054,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/12 Verdant Leaves
 						provider = { "i", 247892 },	-- Verdant Leaves
+						cr = 248395,	-- Tainted Shrubbery
 					}),
 				},
 			}),
@@ -1313,13 +1315,20 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(95611, {	-- Rites of Respect
+				sourceQuests = {
+					93759,	-- The Bounty of Nature
+					93747,	-- Violence Into Verdure
+				},
 				qg = 256222,	-- Ketharas
 				qi = 269998,	-- Sacred Stag Bundle (PQI!)
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Remains buried
+					objective(1, {	-- 0/1 Remains buried
+						-- TODO: object ID of the Druidic Shrine
+						coord = { 66.7, 84.4, MAP.MOUNT_HYJAL },
+					}),
 					i(274035),	-- Staghide Drape
 				},
 			}),
@@ -1923,9 +1932,18 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Ruined Ballista reclaimed
-					objective(2),	-- 0/1 Ruined Catapult reclaimed
-					objective(3),	-- 0/1 Ruined Flying Machine reclaimed
+					objective(1, {	-- 0/1 Ruined Ballista reclaimed
+						-- TODO: object ID of this Ruined War Machinery
+						coord = { 66.4, 79.0, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Ruined Catapult reclaimed
+						-- TODO: object ID of this Ruined War Machinery
+						coord = { 62.8, 82.7, MAP.MOUNT_HYJAL },
+					}),
+					objective(3, {	-- 0/1 Ruined Flying Machine reclaimed
+						-- TODO: object ID of this Ruined War Machinery
+						coord = { 66.1, 83.2, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(96978, {	-- Violent Venison
