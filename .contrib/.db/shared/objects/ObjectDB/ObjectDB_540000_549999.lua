@@ -536,6 +536,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "奇維扎的以太儲物箱",
 		},
 	},
+[547550] = {
+		readable = "Pile of Weapons",
+		model = 3546733,
+		text = {
+			en = "Pile of Weapons",
+		},
+	},
+[547551] = {
+		readable = "Pile of Treasures",
+		model = 4217886,
+		text = {
+			en = "Pile of Treasures",
+		},
+	},
+[547552] = {
+		readable = "Pile of Trash",
+		model = 5689810,
+		text = {
+			en = "Pile of Trash",
+		},
+	},
 [547669] = {
 		readable = "Amani Banner",
 		model = 6212436,

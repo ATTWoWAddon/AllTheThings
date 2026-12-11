@@ -33,6 +33,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "玩偶",
 		},
 	},
+[470362] = {
+		readable = "Shadowguard Power Pylon",
+		model = 5928062,
+		text = {
+			en = "Shadowguard Power Pylon",
+		},
+	},
 [472068] = {
 		readable = "Bakar Sketch",
 		model = 936413,
@@ -301,6 +308,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "莫夫的自動上鎖箱",
 		},
 	},
+[474813] = {
+		readable = "Camp Ledger",
+		model = 5916218,
+		text = {
+			en = "Camp Ledger",
+		},
+	},
+[474815] = {
+		readable = "Weapon Rack",
+		model = 5928058,
+		text = {
+			en = "Weapon Rack",
+		},
+	},
+[474817] = {
+		readable = "Storage Battery",
+		model = 5928068,
+		text = {
+			en = "Storage Battery",
+		},
+	},
 [474822] = {
 		readable = "Runed Storm Cache",
 		model = 1402270,
@@ -316,6 +344,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Рунный сундук бурь",
 			cn = "符文风暴宝箱",
 			tw = "符文風暴儲藏箱",
+		},
+	},
+[474836] = {
+		readable = "Bee Hive",
+		model = 1777425,
+		text = {
+			en = "Bee Hive",
+		},
+	},
+[474846] = {
+		readable = "Bee Hive",
+		model = 1777425,
+		text = {
+			en = "Bee Hive",
+		},
+	},
+[474847] = {
+		readable = "Bee Hive",
+		model = 1777425,
+		text = {
+			en = "Bee Hive",
+		},
+	},
+[474848] = {
+		readable = "Bee Hive",
+		model = 1777425,
+		text = {
+			en = "Bee Hive",
 		},
 	},
 [475116] = {
@@ -560,6 +616,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "焰花",
 		},
 	},
+[475326] = {
+		readable = "Barnacles",
+		model = 2842078,
+		text = {
+			en = "Barnacles",
+		},
+	},
 [475391] = {
 		readable = "Honeycomb",
 		model = 1777397,
@@ -609,6 +672,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Медовые соты",
 			cn = "蜂巢",
 			tw = "蜂巢",
+		},
+	},
+[475859] = {
+		readable = "Barnacles",
+		model = 2842073,
+		text = {
+			en = "Barnacles",
+		},
+	},
+[475860] = {
+		readable = "Barnacles",
+		model = 2842076,
+		text = {
+			en = "Barnacles",
+		},
+	},
+[475861] = {
+		readable = "Barnacles",
+		model = 2842077,
+		text = {
+			en = "Barnacles",
+		},
+	},
+[475862] = {
+		readable = "Barnacles",
+		model = 2842074,
+		text = {
+			en = "Barnacles",
 		},
 	},
 [475872] = {
@@ -725,6 +816,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "無人看顧的外賣",
 		},
 	},
+[476259] = {
+		readable = "Broker Crate",
+		model = 4005945,
+		text = {
+			en = "Broker Crate",
+		},
+	},
+[476302] = {
+		readable = "Mana Cell Energy",
+		model = 192531,
+		text = {
+			en = "Mana Cell Energy",
+		},
+	},
+[476306] = {
+		readable = "Azerite Powder",
+		model = 1982790,
+		text = {
+			en = "Azerite Powder",
+		},
+	},
+[476313] = {
+		readable = "Void Essence",
+		model = 2387306,
+		text = {
+			en = "Void Essence",
+		},
+	},
 [476815] = {
 		readable = "Ancient Treasure Note",
 		model = 936413,
@@ -740,6 +859,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Запись о древнем сокровище",
 			cn = "古代宝藏的笔记",
 			tw = "古代寶藏筆記",
+		},
+	},
+[476972] = {
+		readable = "Ethereal Siphon Console",
+		model = 5928055,
+		text = {
+			en = "Ethereal Siphon Console",
 		},
 	},
 [477098] = {
@@ -891,6 +1017,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "特技牌堆",
 		},
 	},
+[477378] = {
+		readable = "DeLux L-A-Vator",
+		model = 199701,
+		text = {
+			en = "DeLux L-A-Vator",
+		},
+	},
 [477605] = {
 		readable = "Ancient Treasure Note",
 		model = 936413,
@@ -940,6 +1073,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Манифест острова Сирен",
 			cn = "海妖岛舱单",
 			tw = "海妖島貨物清單",
+		},
+	},
+[477615] = {
+		readable = "Petals and Pollen",
+		model = 193184,
+		text = {
+			en = "Petals and Pollen",
+		},
+	},
+[477617] = {
+		readable = "Tabiqa Dagger",
+		model = 6226461,
+		text = {
+			en = "Tabiqa Dagger",
 		},
 	},
 [477880] = {
@@ -1140,6 +1287,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Мусорный бак в ожидании",
 			cn = "闲置的垃圾桶",
 			tw = "正在等待垃圾桶",
+		},
+	},
+[478439] = {
+		readable = "Knock-off Potion",
+		model = 4627235,
+		text = {
+			en = "Knock-off Potion",
 		},
 	},
 [478443] = {

@@ -67,6 +67,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "被網住的背包",
 		},
 	},
+[420076] = {
+		readable = "Foulnectar Frond",
+		model = 4690534,
+		text = {
+			en = "Foulnectar Frond",
+		},
+	},
 [420195] = {
 		readable = "Golden Egg Heirloom",
 		model = 5456991,
@@ -133,6 +140,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Пепельный рубеж",
 			cn = "烬褶花",
 			tw = "灰坑",
+		},
+	},
+[420761] = {
+		readable = "Incense",
+		model = 195324,
+		text = {
+			en = "Incense",
 		},
 	},
 [420873] = {
@@ -509,6 +523,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "卡多雷號角",
 		},
 	},
+[421355] = {
+		readable = "Order of Night Poster",
+		model = 3166135,
+		text = {
+			en = "Order of Night Poster",
+		},
+	},
+[421358] = {
+		readable = "Order of Night Journal",
+		model = 5387324,
+		text = {
+			en = "Order of Night Journal",
+		},
+	},
 [421360] = {
 		readable = "Memorial Bouquet",
 		model = 5282331,
@@ -524,6 +552,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Букет на памятник",
 			-- TODO: cn = "",
 			tw = "紀念花束",
+		},
+	},
+[421361] = {
+		readable = "Order of Night Polearm",
+		model = 5394124,
+		text = {
+			en = "Order of Night Polearm",
 		},
 	},
 [421525] = {
@@ -730,6 +765,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "巨牙海民皮皮",
 		},
 	},
+[421784] = {
+		readable = "Niffen Protection Incense",
+		model = 5002712,
+		text = {
+			en = "Niffen Protection Incense",
+		},
+	},
+[421820] = {
+		readable = "Grub Eggs",
+		model = 3028253,
+		text = {
+			en = "Grub Eggs",
+		},
+	},
 [421909] = {
 		readable = "Fallen Defender",
 		model = 1011653,
@@ -764,6 +813,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "資源回收機9000型",
 		},
 	},
+[422559] = {
+		readable = "Grub Eggs",
+		model = 3026076,
+		text = {
+			en = "Grub Eggs",
+		},
+	},
 [422560] = {
 		readable = "Maevest's Compass",
 		model = 5546879,
@@ -779,6 +835,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Компас Мейвест",
 			cn = "麦韦斯特的罗盘",
 			tw = "梅法斯特的羅盤",
+		},
+	},
+[422701] = {
+		readable = "Swirling Debris",
+		model = 1062119,
+		text = {
+			en = "Swirling Debris",
 		},
 	},
 [422911] = {
@@ -829,6 +892,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ru = "",
 			-- TODO: cn = "",
 			-- TODO: tw = "",
+		},
+	},
+[423109] = {
+		readable = "Seismic Contusion",
+		model = 3240670,
+		text = {
+			en = "Seismic Contusion",
+		},
+	},
+[423110] = {
+		readable = "Seismic Contusion",
+		model = 3240670,
+		text = {
+			en = "Seismic Contusion",
 		},
 	},
 [423363] = {
@@ -916,6 +993,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[423436] = {
+		readable = "Fearbreaker",
+		model = 3188340,
+		text = {
+			en = "Fearbreaker",
+		},
+	},
 [423569] = {
 		readable = "Dropped Pouch",
 		model = 200442,
@@ -950,6 +1034,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "掠取的財寶",
 		},
 	},
+[423577] = {
+		readable = "Fearbreaker",
+		model = 3188340,
+		text = {
+			en = "Fearbreaker",
+		},
+	},
 [423581] = {
 		readable = "Broodmother's Egg",
 		model = 3026077,
@@ -965,6 +1056,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Яйцо матери стаи",
 			cn = "巢母之卵",
 			tw = "育母的卵",
+		},
+	},
+[423582] = {
+		readable = "Cinderbrew Keg",
+		model = 4880669,
+		text = {
+			en = "Cinderbrew Keg",
+		},
+	},
+[423583] = {
+		readable = "Fearbreaker",
+		model = 3188340,
+		text = {
+			en = "Fearbreaker",
+		},
+	},
+[423584] = {
+		readable = "Fearbreaker",
+		model = 3188340,
+		text = {
+			en = "Fearbreaker",
 		},
 	},
 [423596] = {
@@ -1033,6 +1145,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Артефакты титанов",
 			cn = "泰坦神器",
 			tw = "泰坦文物",
+		},
+	},
+[423649] = {
+		readable = "Ancient Stone Ward",
+		model = 5502856,
+		text = {
+			en = "Ancient Stone Ward",
 		},
 	},
 [423688] = {
@@ -1117,6 +1236,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Обледенелые останки",
 			-- TODO: cn = "",
 			tw = "凍結的遺骸",
+		},
+	},
+[423845] = {
+		readable = "Excavated Console",
+		model = 4663520,
+		text = {
+			en = "Excavated Console",
 		},
 	},
 [423854] = {
@@ -2139,6 +2265,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "空的螃蟹籠",
 		},
 	},
+[424362] = {
+		readable = "Cannister of Vile Ooze",
+		model = 5248827,
+		text = {
+			en = "Cannister of Vile Ooze",
+		},
+	},
 [424373] = {
 		readable = "Scarlet Banner",
 		model = 197982,
@@ -2171,6 +2304,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Пропаганда ордена Ночи",
 			cn = "玄夜会宣传海报",
 			tw = "黑夜教團宣傳單",
+		},
+	},
+[424439] = {
+		readable = "Keg of Cinderbrew Mead",
+		model = 5454456,
+		text = {
+			en = "Keg of Cinderbrew Mead",
 		},
 	},
 [425875] = {
@@ -2275,6 +2415,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "炙熱酒桶",
 		},
 	},
+[428801] = {
+		readable = "Burnt Research",
+		model = 3930678,
+		text = {
+			en = "Burnt Research",
+		},
+	},
 [428814] = {
 		readable = "Inconspicuous Box",
 		model = 5007036,
@@ -2290,6 +2437,41 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Неприметная коробка",
 			cn = "不起眼的盒子",
 			tw = "不起眼的箱子",
+		},
+	},
+[428996] = {
+		readable = "Leatherworker's Tool Bench",
+		model = 4498652,
+		text = {
+			en = "Leatherworker's Tool Bench",
+		},
+	},
+[428997] = {
+		readable = "Alchemist's Lab Bench",
+		model = 4571494,
+		text = {
+			en = "Alchemist's Lab Bench",
+		},
+	},
+[428998] = {
+		readable = "Tailor's Work Table",
+		model = 4498654,
+		text = {
+			en = "Tailor's Work Table",
+		},
+	},
+[428999] = {
+		readable = "Jeweler's Bench",
+		model = 4498651,
+		text = {
+			en = "Jeweler's Bench",
+		},
+	},
+[429000] = {
+		readable = "Scribe's Drafting Table",
+		model = 4498650,
+		text = {
+			en = "Scribe's Drafting Table",
 		},
 	},
 [429301] = {
@@ -2324,6 +2506,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "В сердцах намалеванный плакат",
 			cn = "草草写下的海报",
 			tw = "含怒製作的海報",
+		},
+	},
+[429345] = {
+		readable = "Seditious Poster",
+		model = 5409330,
+		text = {
+			en = "Seditious Poster",
+		},
+	},
+[429347] = {
+		readable = "Earthen Slate",
+		model = 2005332,
+		text = {
+			en = "Earthen Slate",
+		},
+	},
+[429348] = {
+		readable = "Earthen Slate",
+		model = 2005332,
+		text = {
+			en = "Earthen Slate",
+		},
+	},
+[429349] = {
+		readable = "Earthen Slate",
+		model = 2005332,
+		text = {
+			en = "Earthen Slate",
 		},
 	},
 [429765] = {

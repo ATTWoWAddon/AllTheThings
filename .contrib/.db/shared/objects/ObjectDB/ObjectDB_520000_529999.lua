@@ -656,6 +656,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "火炬",
 		},
 	},
+[523539] = {
+		readable = "Toxin Cannister",
+		model = 5876741,
+		text = {
+			en = "Toxin Cannister",
+		},
+	},
 [523589] = {
 		readable = "Slain Beast",
 		model = 124640,
@@ -739,6 +746,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Медикаменты",
 			cn = "医疗物资",
 			tw = "醫療補給",
+		},
+	},
+[523779] = {
+		readable = "Plant Platter",
+		model = 3870813,
+		text = {
+			en = "Plant Platter",
+		},
+	},
+[523780] = {
+		readable = "Plant Platter",
+		model = 3870813,
+		text = {
+			en = "Plant Platter",
+		},
+	},
+[523783] = {
+		readable = "Condenser Control Console",
+		model = 5928055,
+		text = {
+			en = "Condenser Control Console",
+		},
+	},
+[523794] = {
+		readable = "Energy Condenser",
+		model = 5928063,
+		text = {
+			en = "Energy Condenser",
 		},
 	},
 [523801] = {
@@ -3144,6 +3179,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "光木堆",
 		},
 	},
+[527744] = {
+		readable = "K'areshi Fragment",
+		model = 6026258,
+		text = {
+			en = "K'areshi Fragment",
+		},
+	},
+[527765] = {
+		readable = "Damaged Transmogrifier",
+		model = 3308593,
+		text = {
+			en = "Damaged Transmogrifier",
+		},
+	},
 [527827] = {
 		readable = "Trampled Bush",
 		model = 5898776,
@@ -3746,6 +3795,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Тальвар Золотой Стражи",
 			cn = "黄金守卫的曲剑",
 			tw = "黃金守衛曲刀",
+		},
+	},
+[529644] = {
+		readable = "Ve'nari's Reshii Ribbon",
+		model = 6404185,
+		text = {
+			en = "Ve'nari's Reshii Ribbon",
 		},
 	},
 [529664] = {

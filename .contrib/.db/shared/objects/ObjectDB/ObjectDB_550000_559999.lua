@@ -824,6 +824,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "《白銀湧流之歌》",
 		},
 	},
+[555841] = {
+		readable = "Nexus-Prince Azir's Reshii Ribbon",
+		model = 6404182,
+		text = {
+			en = "Nexus-Prince Azir's Reshii Ribbon",
+		},
+	},
 [555878] = {
 		readable = "Thalassian Legends",
 		model = 6081188,

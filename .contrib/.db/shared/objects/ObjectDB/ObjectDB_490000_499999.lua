@@ -117,6 +117,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "水手的儲物箱",
 		},
 	},
+[494518] = {
+		readable = "Black Blood Shipment",
+		model = 5757570,
+		text = {
+			en = "Black Blood Shipment",
+		},
+	},
 [494923] = {
 		readable = "Tattered Journal",
 		model = 4337371,
@@ -185,6 +192,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "刺擊雕紋",
 		},
 	},
+[495171] = {
+		readable = "Rod of Analysis",
+		model = 3997999,
+		text = {
+			en = "Rod of Analysis",
+		},
+	},
+[495181] = {
+		readable = "Rod of Parameters",
+		model = 3997999,
+		text = {
+			en = "Rod of Parameters",
+		},
+	},
+[495182] = {
+		readable = "Rod of Restart",
+		model = 3997999,
+		text = {
+			en = "Rod of Restart",
+		},
+	},
 [495367] = {
 		readable = "Corrupted Chest",
 		model = 3048900,
@@ -200,6 +228,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Зараженный сундук",
 			cn = "腐化的宝箱",
 			tw = "腐化寶箱",
+		},
+	},
+[495383] = {
+		readable = "Tent",
+		model = 4268197,
+		text = {
+			en = "Tent",
+		},
+	},
+[495435] = {
+		readable = "Black Blood Grenades",
+		model = 1305540,
+		text = {
+			en = "Black Blood Grenades",
 		},
 	},
 [495500] = {
@@ -674,6 +716,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "祖傳凱瑞西聖物",
 		},
 	},
+[499296] = {
+		readable = "Unchecked Cargo",
+		model = 3846065,
+		text = {
+			en = "Unchecked Cargo",
+		},
+	},
 [499315] = {
 		readable = "Fury of Thrayir",
 		model = 1355115,
@@ -846,6 +895,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Исследовательские записи Минеров",
 			cn = "暗索研究笔记",
 			tw = "暗融研究筆記",
+		},
+	},
+[499945] = {
+		readable = "Void Focus",
+		model = 4737026,
+		text = {
+			en = "Void Focus",
 		},
 	},
 [499949] = {
