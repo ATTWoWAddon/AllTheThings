@@ -13,6 +13,11 @@ instanceroot(2981, {	-- Hyjal Summit
 		n(ACHIEVEMENTS, {
 			ach(62034),	-- Conqueror of the Wilds
 		}),
+		n(FACTIONS, {
+			faction(FACTION_FOREVER_GUARDIANS_OF_HYJAL, {	-- Guardians of Hyjal
+				icon = 456570,
+			}),
+		}),
 		n(QUESTS, {
 			q(93314, {	-- The Gods of the Summit
 				qg = 278025,	-- Jereman <Wild God>
