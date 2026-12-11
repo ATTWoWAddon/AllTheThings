@@ -1102,6 +1102,9 @@ instanceroot(229, {	-- Blackrock Spire
 					i(22325),	-- Belt of the Trickster
 					i(22306),	-- Ironweave Belt
 					i(22398),	-- Idol of Rejuvenation
+					i(249519, {	-- Formula: Frozen Heart of the Mountain (RECIPE!)
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			e(391, {	-- Mother Smolderweb

@@ -1,10 +1,9 @@
 ﻿---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
-local i,r,s=_.CreateItem,_.CreateRecipe,_.CreateItemSource;
+local i,s=_.CreateItem,_.CreateItemSource;
 categories.Unsorted={
 i(7190),
-r(1249107,{b=1,itemID=249519,learnedAt=265,requireSkill=333,skillID=2940}),
 i(275972,{b=1,f=52,lvl=60,minReputation={2819,9000}}),
 i(275973,{b=1,f=52,lvl=60,minReputation={2819,9000}}),
 i(275974,{b=1,f=52,lvl=60,minReputation={2819,9000}}),

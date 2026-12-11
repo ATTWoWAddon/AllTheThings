@@ -67,7 +67,6 @@ r(1240957),	-- Enchanting
 r(1240968),	-- Enchanting
 r(1240981),	-- Enchanting
 r(1248515),	-- Greater Eternal Wand
-r(1249107),	-- Frozen Heart of the Mountain
 r(1277781),	--
 r(1306520),	-- Torch of Light
 r(1306521),	-- Steadfast Libram
@@ -129,7 +128,6 @@ r(1240957),	-- Enchanting
 r(1240968),	-- Enchanting
 r(1240981),	-- Enchanting
 r(1248515),	-- Greater Eternal Wand
-r(1249107),	-- Frozen Heart of the Mountain
 r(1277781),	--
 r(1306520),	-- Torch of Light
 r(1306521),	-- Steadfast Libram
