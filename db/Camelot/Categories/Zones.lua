@@ -222,6 +222,8 @@ n(4168,{coords={
 [1457]={{64.6,21.6}}},r=2,g={
 r(7633,{isLimited=1,itemID=6272,learnedAt=45,requireSkill=197,skillID=2948}),
 r(7643,{isLimited=1,itemID=6275,learnedAt=90,requireSkill=197,skillID=2948}),
+r(435841,{itemID=215369,learnedAt=150,requireSkill=197,skillID=2948}),
+r(435848,{itemID=215370,learnedAt=170,requireSkill=197,skillID=2948}),
 r(12064,{isLimited=1,itemID=10311,learnedAt=185,requireSkill=197,skillID=2948})}}),
 n(4223,{coords={
 [1457]={{48.5,21.6}}},r=2,sym={{"select","itemID",2692,2678,21219,21099,159,4536,10284,4470,3713,11291,272941}}}),
@@ -581,9 +583,11 @@ n(3350,{coords={
 n(5611,{coords={
 [1454]={{54,67}}},r=1,sym={{"select","symselector",18,22},{"pop"},{"select","itemID",2723,2594,2593,2595,2596}}}),
 n(3364,{coords={
-[1454]={{63,51.2}}},r=1,g={
+[1454]={{63,51.2}}},r=1,sym={{"select","symselector",132},{"pop"}},g={
 r(7630,{isLimited=1,itemID=6270,learnedAt=35,requireSkill=197,skillID=2948}),
 r(7639,{isLimited=1,itemID=6274,learnedAt=75,requireSkill=197,skillID=2948}),
+r(435841,{itemID=215369,learnedAt=150,requireSkill=197,skillID=2948}),
+r(435848,{itemID=215370,learnedAt=170,requireSkill=197,skillID=2948}),
 r(12075,{isLimited=1,itemID=10314,learnedAt=190,requireSkill=197,skillID=2948}),
 r(12080,{isLimited=1,itemID=10317,learnedAt=195,requireSkill=197,skillID=2948}),
 r(6688,{isLimited=1,itemID=5772,learnedAt=90,requireSkill=197,skillID=2948})}}),
@@ -5294,7 +5298,7 @@ q(97006,{awp=16001,coords={
 [1458]={{54.8,38}}},lvl=54,qgs={4604},qis={276099},r=1}),
 q(95317,{awp=16001,coords={
 [2482]={{48.2,85.8}}},lvl=54,qgs={257753},g={
-qo(1,{providers={{"i",274396}}})}}),
+qo(1,{crs={260422},providers={{"i",274396}}})}}),
 q(92433,{awp=16001,coords={
 [2482]={{15.6,50.2}}},lvl=54,qgs={249968},r=2,sym={{"select","itemID",250071}},g={
 qo(1,{providers={{"i",250065}}}),
@@ -5418,7 +5422,7 @@ qo(1,{coords={
 [2482]={{44.9,55.2},{45,59.4},{48.6,57.1},{52.3,59.9}}},providers={{"i",273164},{"o",650902}}}),
 i(275831,{b=1,f=52})}}),
 q(95318,{awp=16001,coords={
-[2482]={{49.4,77.2}}},lvl=54,qgs={263757},g={
+[2482]={{49.4,77.2}}},lvl=54,qgs={263757},sourceQuests={95320},g={
 qo(1,{providers={{"n",260422}}}),
 s(309502,275836,{b=1,f=20})}}),
 q(96939,{awp=16001,coords={
@@ -5435,7 +5439,7 @@ q(92521,{u=1}),
 q(92959,{awp=16001,coords={
 [2482]={{53.6,84.4}}},lvl=55,qgs={248366},sourceQuests={91770},g={
 qo(1,{coords={
-[2482]={{63.3,74}}},providers={{"i",248975},{"o",659742}}}),
+[2482]={{63.3,74}}},crs={248709},description="Interact with the Corrupted Tree to summon Sunderbark, then plant the seed in his remains.",providers={{"i",248975},{"o",659742}}}),
 s(309771,276754,{b=1,f=8})}}),
 q(96321,{awp=16001,coords={
 [2482]={{36.6,78.2}}},lvl=54,qgs={278305},qis={273845}}),

@@ -1250,6 +1250,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/12 Fel Ash Experimentation Notes
 						provider = { "i", 274396 },	-- Fel Ash Experimentation Notes
+						cr = 260422,	-- Ashen Acolyte
 					}),
 				},
 			}),
@@ -1700,6 +1701,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(95318, {	-- Taste of Ash
+				sourceQuest = 95320,	-- A Curious Question
 				qg = 263757,	-- Felflick
 				coord = { 49.4, 77.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1760,11 +1762,13 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Seed planted in Sunderbark's remains
+						description = "Interact with the Corrupted Tree to summon Sunderbark, then plant the seed in his remains.",
 						providers = {
 							{ "i", 248975 },	-- Seed of the Ancients
 							{ "o", 659742 },	-- Corrupted Tree
 						},
 						coord = { 63.3, 74.0, MAP.MOUNT_HYJAL },
+						cr = 248709,	-- Sunderbark <Ancient of Corruption>
 					}),
 					i(276754),	-- Sunderbark Vigil
 				},

@@ -5273,7 +5273,6 @@ i(215235),	-- 2hander Animation as 1hander test copy
 i(215365),	-- Invoker's Mantle
 i(215367),	-- Pattern: Faintly Glowing Leather
 i(215368),	-- Pattern: Hyperconductive Arcano-Filament
-i(215370),	-- Pattern: Invoker's Mantle
 i(215383),	-- Plans: Reflective Truesilver Braincage
 i(215384),	-- Plans: Low-Background Truesilver Plates
 i(215385),	-- Waylaid Supplies: Gold Bars

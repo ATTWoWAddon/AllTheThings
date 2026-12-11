@@ -1183,6 +1183,10 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 			n(3364, {	-- Borya <Tailoring Supplies>
 				coord = { 63.0, 51.2, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
+				sym = {
+					SymSelector.select("VENDOR_TAILORING_REAGENT_BAGS"),
+					{ "pop" },
+				},
 				groups = {
 					i(6270, {	-- Pattern: Blue Linen Vest (RECIPE!)
 						isLimited = true,
@@ -1190,6 +1194,8 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 					i(6274, {	-- Pattern: Blue Overalls (RECIPE!)
 						isLimited = true,
 					}),
+					i(215369),	-- Pattern: Invoker's Cord (RECIPE!)
+					i(215370),	-- Pattern: Invoker's Mantle (RECIPE!)
 					i(10314, {	-- Pattern: Lavender Mageweave Shirt (RECIPE!)
 						isLimited = true,
 					}),
