@@ -1194,8 +1194,12 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 					i(6274, {	-- Pattern: Blue Overalls (RECIPE!)
 						isLimited = true,
 					}),
-					i(215369),	-- Pattern: Invoker's Cord (RECIPE!)
-					i(215370),	-- Pattern: Invoker's Mantle (RECIPE!)
+					i(215369, {	-- Pattern: Invoker's Cord (RECIPE!)
+						isLimited = true,
+					}),
+					i(215370, {	-- Pattern: Invoker's Mantle (RECIPE!)
+						isLimited = true,
+					}),
 					i(10314, {	-- Pattern: Lavender Mageweave Shirt (RECIPE!)
 						isLimited = true,
 					}),

@@ -1167,6 +1167,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 				cr = 441,	-- Black Dragon Whelp
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
+			i(215370, {	-- Pattern: Invoker's Mantle (RECIPE!)
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				cr = 429,	-- Shadowhide Darkweaver
+			}),
 			i(250188, {	-- Recipe: Breakfast Omelet (RECIPE!)
 				coords = {
 					{ 46.4, 34.6, MAP.REDRIDGE_MOUNTAINS },	-- Northside

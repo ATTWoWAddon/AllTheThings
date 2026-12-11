@@ -146,6 +146,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(95379, {	-- A Revenge So Sweet
+				sourceQuest = 95319,	-- Crystalline Collection
 				qg = 263757,	-- Felflick
 				qi = 274414,	-- Pristine Fel-Slime Crystal (PQI!)
 				coord = { 49.4, 77.2, MAP.MOUNT_HYJAL },
@@ -1844,6 +1845,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(95378, {	-- The Hydra's Head
+				sourceQuest = 95319,	-- Crystalline Collection
 				qg = 263757,	-- Felflick
 				coord = { 49.4, 77.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1854,6 +1856,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					}),
 					objective(2, {	-- 0/1 Bones of Dazka Shadowsleep
 						provider = { "i", 273292 },	-- Bones of Dazka Shadowsleep
+						coord = { 44.5, 68.5, MAP.MOUNT_HYJAL },
+						cr = 260443,	-- Dazka Shadowsleep <Leader of Alchemical Creations>
 					}),
 					objective(3, {	-- 0/1 Bones of Frezzlie Popwhiz
 						provider = { "i", 273290 },	-- Bones of Frezzlie Popwhiz

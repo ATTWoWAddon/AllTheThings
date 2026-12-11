@@ -872,8 +872,12 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 					i(6275, {	-- Pattern: Greater Adept's Robe (RECIPE!)
 						isLimited = true,
 					}),
-					i(215369),	-- Pattern: Invoker's Cord (RECIPE!)
-					i(215370),	-- Pattern: Invoker's Mantle (RECIPE!)
+					i(215369, {	-- Pattern: Invoker's Cord (RECIPE!)
+						isLimited = true,
+					}),
+					i(215370, {	-- Pattern: Invoker's Mantle (RECIPE!)
+						isLimited = true,
+					}),
 					i(10311, {	-- Pattern: Orange Martial Shirt (RECIPE!)
 						isLimited = true,
 					}),
