@@ -24,15 +24,6 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				sourceQuests = { 78717 },	-- A Mysterious Warning
 				qg = 213627,	-- Archmage Khadgar
 				coord = { 41.2, 62.3, LEGION_DALARAN },
-				groups = {
-					objective(1, {	-- 0/3 Citizens of Dalaran helped
-						providers = {
-							{ "n", 220527 },	-- <DNT> Proxy
-							{ "n", 220530 },	-- <DNT> Proxy
-							{ "n", 220533 },	-- <DNT> Proxy
-						},
-					}),
-				},
 			}),
 			q(78721, {	-- Meet the Team
 				sourceQuests = { 78717 },	-- A Mysterious Warning
@@ -87,9 +78,6 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				coord = { 35.7, 71.3, 2305 },	-- Quest Dalaran
 				maps = { 2307, 2306, },	-- Dalaran
 				groups = {
-					objective(3, {	-- 0/1 <DNT> KC slain
-						provider = { "n", 227371 },	-- <DNT> KC
-					}),
 					objective(4, {	-- 0/5 Free webbed citizens
 						provider = { "n", 219873 },	-- Webbed Victim
 					}),
