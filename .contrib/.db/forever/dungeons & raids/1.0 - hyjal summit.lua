@@ -80,25 +80,19 @@ instanceroot(2981, {	-- Hyjal Summit
 			groups = {
 				i(278539),	-- Astral Veil
 				i(278256),	-- Belt of Endless Marches
-				i(278255, {	-- Echoesworn Brigandine
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278255),	-- Echoesworn Brigandine
 				i(278254),	-- Footwraps of the Fallen Watch
 				i(278268, {	-- Girdle of Living Granite
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
-				i(278258, {	-- Greathelm of the Colossus
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278258),	-- Greathelm of the Colossus
 				i(278267),	-- Legguards of the Last Stand
 				i(278266),	-- Legionstriders
 				i(278520),	-- Moonscribe Trousers
 				i(278526),	-- Pauldrons of Zin-Azshari
 				i(278218),	-- Rumination
 				i(278257),	-- Spiritbound Wristguards
-				i(278263, {	-- Spritewing Mantle
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278263),	-- Spritewing Mantle
 				i(279489),	-- Starcaller Cord
 				i(278264),	-- Vaelorian's Clutches
 				i(278260),	-- Wraithfang Knives
@@ -114,19 +108,17 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(18203),	-- Eskhandar's Right Claw
 				i(278219),	-- Featherstorm Longbow
 				i(278295),	-- Girdle of Soothing Winds
+				i(278537),	-- Great-Horn Gauntlets
 				i(278277),	-- Huntmaster's Gauntlets
 				i(278278),	-- Libram of the Wild Sky
 				i(278547),	-- Nighthunt Signet
 				i(278273),	-- Roostkeeper's Visage
 				i(278546),	-- Shockseed Amulet
+				i(278298),	-- Skywarden Pendant
 				i(278220),	-- Stormwraith's Talon
-				i(278274, {	-- Summitrider Footpads
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278274),	-- Summitrider Footpads
 				i(278280),	-- Tempestwing Circlet
-				i(278297, {	-- Thundercrest Pauldrons
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278297),	-- Thundercrest Pauldrons
 			},
 		}),
 		e(3341, {	-- Priestess of the Eclipse
@@ -144,6 +136,7 @@ instanceroot(2981, {	-- Hyjal Summit
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
 				i(278306),	-- Moonstep Slippers
+				i(278538),	-- Oath of Elune
 				i(278301),	-- Phasewalkers
 				i(278304),	-- Prism of Duality
 				i(278311),	-- Ring of Last Light
@@ -157,6 +150,9 @@ instanceroot(2981, {	-- Hyjal Summit
 		e(3342, {	-- The Restoration of Ala'ro
 			creatureID = 253861,	-- Elder Minderel
 			groups = {
+				i(278322),	-- Bearclaw Bracers
+				i(278222),	-- Beastbreaker
+				i(278501),	-- Blackthorne Boots
 				i(278314, {	-- Chain of the Dark Elder
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
@@ -188,6 +184,7 @@ instanceroot(2981, {	-- Hyjal Summit
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
 				i(278390),	-- Godhunter Grips
+				i(278410),	-- Spaulders of the King's Hunt
 				i(16665),	-- Tome of Tranquilizing Shot
 				i(278389),	-- Wildweave Pants
 				i(278224, {	-- Yjn'raathma, Sword of the Still Wind
@@ -200,6 +197,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			groups = {
 				i(278251),	-- Blightbark Hauberk
 				i(278216),	-- Bulwark of Lost Seasons
+				i(278497),	-- Cord of Ancient Burden
 				i(278270),	-- Decayer's Drape
 				i(279486),	-- Dynastic Breastplate
 				i(278253),	-- Fallen Grove Sabatons
@@ -234,17 +232,11 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278228),	-- Halberd of Regret
 				i(278432),	-- Helm of the Empty Vessel
 				i(278436),	-- Leggings of Borrowed Flesh
-				i(278433, {	-- Loop of Lingering Echoes
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278433),	-- Loop of Lingering Echoes
 				i(278439),	-- Monolith Sabatons
 				i(278431),	-- Pauldrons of the Hollow God
-				i(278430, {	-- Rothide Handguards
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
-				i(278438, {	-- Soulwake Gauntlets
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278430),	-- Rothide Handguards
+				i(278438),	-- Soulwake Gauntlets
 				i(278434),	-- Specterskin Bracers
 				i(279491),	-- Stagspeaker Sash
 				i(278442),	-- Sunken Spaulders
@@ -259,6 +251,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(279028),	-- Corrupted Pauldrons of the Warden
 				i(278474),	-- Legplates of Mourning
 				i(278450),	-- Phantomspeaker Mask
+				i(278505),	-- Shackles of Lost Sisters
 				i(278463, {	-- Shriekstep Slippers
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),

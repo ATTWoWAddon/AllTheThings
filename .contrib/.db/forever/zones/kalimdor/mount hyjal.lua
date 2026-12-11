@@ -560,6 +560,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Broken Frond of Celastrus
 						provider = { "i", 282028 },	-- Broken Frond of Celastrus
+						coord = { 65.5, 74.1, MAP.MOUNT_HYJAL },
+						cr = 249051,	-- Celastrus the Bitter
 					}),
 					i(274265),	-- Brush Cutter
 					i(274270),	-- Weed Whacker
