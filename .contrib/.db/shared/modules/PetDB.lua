@@ -4787,6 +4787,7 @@ i(288753, 5204);	-- Cerulean Rockborer
 i(289561, 5209);	-- Cragmore
 i(286557, 5182);	-- Crush
 i(288955, 5205);	-- Emerald Rockflayer
+i(293297, 5216);	-- Frost Drake Pet
 i(284598, 5175);	-- Glimmerwing
 i(277141, 5109);	-- Ke-Ai
 i(287424, 5193);	-- Lost Ramolith

@@ -3039,6 +3039,7 @@ local AccountWideQuestsDB = {
 	99424,	-- ??
 	100327,	-- Cache of Champion Treasures
 	100329,	-- Cache of Heroic Treasures
+	100342,	-- Voidlight Marl Crystal
 
 	-- Weird partial cases... ??
 	-- 45237,	-- Ensemble: Funerary Plate of the Chosen Dead (Only flags complete for Plate characters)
