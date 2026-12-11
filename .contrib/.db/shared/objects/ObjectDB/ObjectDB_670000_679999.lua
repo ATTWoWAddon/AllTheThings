@@ -1820,6 +1820,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [678371] = {
 		readable = "Azerite-Smeared Tablet",
+		model = 7654445,
 		text = {
 			en = "Azerite-Smeared Tablet",
 			-- TODO: de = "",
@@ -1836,6 +1837,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [678374] = {
 		readable = "Ancient Foreman's Log",
+		model = 5464685,
 		text = {
 			en = "Ancient Foreman's Log",
 			-- TODO: de = "",
@@ -1852,6 +1854,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [678375] = {
 		readable = "Consecrated Shovel",
+		model = 5355799,
 		text = {
 			en = "Consecrated Shovel",
 			-- TODO: de = "",
@@ -1868,6 +1871,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [678376] = {
 		readable = "Dornogali Correspondence",
+		model = 5975122,
 		text = {
 			en = "Dornogali Correspondence",
 			-- TODO: de = "",
@@ -1884,6 +1888,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [678377] = {
 		readable = "Deepskar Dekreez",
+		model = 1305630,
 		text = {
 			en = "Deepskar Dekreez",
 			-- TODO: de = "",

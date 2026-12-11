@@ -5706,6 +5706,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [654124] = {
 		readable = "Peculiar Void Anomaly",
+		model = 4754513,
 		text = {
 			en = "Peculiar Void Anomaly",
 			-- TODO: de = "",
@@ -6566,6 +6567,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [656194] = {
 		readable = "Last Vow of the Fallen",
+		model = 875132,
 		text = {
 			en = "Last Vow of the Fallen",
 			-- TODO: de = "",
@@ -6582,6 +6584,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [656195] = {
 		readable = "Builder's Lost Towel",
+		model = 5389577,
 		text = {
 			en = "Builder's Lost Towel",
 			-- TODO: de = "",
@@ -6598,6 +6601,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [656196] = {
 		readable = "Skull of the Outcast",
+		model = 1255201,
 		text = {
 			en = "Skull of the Outcast",
 			-- TODO: de = "",
