@@ -202,9 +202,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ISLE_OF_QUELDANAS, {
 							{ "n", 253455 },	-- Quel'Danas Sentinel
 						},
 					}),
-					objective(7, {	-- 0/1 Void-Breach Pylon destroyed
-						provider = { "n", 246317 },	-- 12.0 Intro - Quest "Severing the Void" - Pylon Destroyed
-					}),
 				},
 			}),
 			q(86834, {	-- Voidborn Banishing
