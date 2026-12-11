@@ -46,7 +46,6 @@ r(27588),	-- Light Obsidian Belt
 r(27589),	-- Black Grasp of the Destroyer
 r(27590),	-- Obsidian Mail Tunic
 r(27829),	-- Titanic Leggings
-r(27830),	-- Persuader
 r(27832),	-- Sageblade
 r(28242),	-- Icebane Breastplate
 r(28243),	-- Icebane Gauntlets

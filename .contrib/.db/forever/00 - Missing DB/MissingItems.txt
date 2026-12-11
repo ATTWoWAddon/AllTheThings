@@ -4401,13 +4401,11 @@ i(22374),	-- Wartorn Chain Scrap
 i(22375),	-- Wartorn Plate Scrap
 i(22376),	-- Wartorn Cloth Scrap
 i(22383),	-- Sageblade
-i(22384),	-- Persuader
 i(22385),	-- Titanic Leggings
 i(22386),	-- Head of Instructor Razuvious DEP
 i(22387),	-- Heart of Anub'Rekhan
 i(22388),	-- Plans: Titanic Leggings
 i(22389),	-- Plans: Sageblade
-i(22390),	-- Plans: Persuader
 i(22391),	-- Monster - Staff, Lord Valthalak
 i(22393),	-- Codex: Prayer of Shadow Protection
 i(22396),	-- Totem of Life

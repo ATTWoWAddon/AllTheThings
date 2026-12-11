@@ -496,11 +496,7 @@ i(12833, 16988, nil, MASTER_HAMMERSMITH);	-- Hammer of the Titans
 i(12837, 16993, nil, MASTER_HAMMERSMITH);	-- Masterwork Stormhammer
 i(12827, 16983, nil, MASTER_HAMMERSMITH);	-- Serenity
 i(19210, 23650, nil, MASTER_HAMMERSMITH);	-- Ebon Hand
---[[
---- UNRELEASED CONTENT ---
--- WD P4
 i(22390, 27830, nil, MASTER_HAMMERSMITH);	-- Persuader
---]]
 --- SWORDSMITH ---
 i(0, MASTER_SWORDSMITH, nil, MASTER_SWORDSMITH);		-- Master Swordsmith
 i(12834, 16990, nil, MASTER_SWORDSMITH);	-- Arcanite Champion

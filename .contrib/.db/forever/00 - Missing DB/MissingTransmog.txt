@@ -1856,7 +1856,6 @@ s(164879)/i(22273),	-- Moonshadow Hood
 s(164912)/i(22341),	-- Monster - Mace, Horde A04 Pale - Bone Wrench
 s(164915)/i(22346),	-- Monster - Mace2H, Unstoppable Force
 s(164922)/i(22383),	-- Sageblade
-s(164923)/i(22384),	-- Persuader
 s(164924)/i(22385),	-- Titanic Leggings
 s(164925)/i(22391),	-- Monster - Staff, Lord Valthalak
 s(164936)/i(22416),	-- Dreadnaught Breastplate

@@ -3,6 +3,13 @@
 ---------------------------------------------
 -- CRIEVE NOTE: This was originally added at the end of Phase 4 before the opening of AQ.
 root(ROOTS.Craftables, {
+	prof(BLACKSMITHING, {
+		prof(WEAPONSMITH, {
+			prof(MASTER_HAMMERSMITH, {
+				i(22384),	-- Persuader
+			}),
+		}),
+	}),
 	--[[
 	prof(BLACKSMITHING, {
 		prof(ARMORSMITH, {
@@ -10,9 +17,6 @@ root(ROOTS.Craftables, {
 			i(22385),	-- Titanic Leggings
 		}),
 		prof(WEAPONSMITH, {
-			prof(MASTER_HAMMERSMITH, {
-				i(22384),	-- Persuader
-			}),
 			prof(MASTER_SWORDSMITH, {
 				i(22383),	-- Sageblade
 			}),
