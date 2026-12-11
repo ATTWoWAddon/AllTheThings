@@ -15,7 +15,7 @@ instanceroot(2981, {	-- Hyjal Summit
 		}),
 		n(QUESTS, {
 			q(93314, {	-- The Gods of the Summit
-				-- TODO: qg = ,	-- Jereman <Wild God> (raid NPC, ID unknown)
+				qg = 278025,	-- Jereman <Wild God>
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 		}),
