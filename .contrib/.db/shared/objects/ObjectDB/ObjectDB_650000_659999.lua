@@ -5284,6 +5284,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [651716] = {
 		readable = "Auspicious Geopearl",
+		model = 7342418,
 		text = {
 			en = "Auspicious Geopearl",
 			-- TODO: de = "",
@@ -5300,6 +5301,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [651719] = {
 		readable = "Lone Azerite Vein",
+		model = 1857375,
 		text = {
 			en = "Lone Azerite Vein",
 			-- TODO: de = "",
@@ -5502,6 +5504,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [652618] = {
 		readable = "Singularity of Temptation",
+		model = 7334609,
 		text = {
 			en = "Singularity of Temptation",
 			-- TODO: de = "",
@@ -5652,6 +5655,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [653593] = {
 		readable = "Deepskar Loot",
+		model = 7299753,
 		text = {
 			en = "Deepskar Loot",
 			-- TODO: de = "",
@@ -5887,6 +5891,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [654593] = {
 		readable = "Lost Azerite Pebble",
+		model = 7889249,
 		text = {
 			en = "Lost Azerite Pebble",
 			-- TODO: de = "",
