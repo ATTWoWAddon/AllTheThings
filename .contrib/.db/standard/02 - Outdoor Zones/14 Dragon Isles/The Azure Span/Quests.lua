@@ -41,6 +41,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 45.7, 41.3, THE_AZURE_SPAN },
 					classes = { EVOKER },
 					races = { DRACTHYR_ALLIANCE, DRACTHYR_HORDE },
+					groups = {
+						objective(1, {	-- 0/1 Talk to Khadgar
+							provider = { "n", 192091 },	-- Archmage Khadgar
+							coord = { 46.6, 40.2, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(67033, {	-- Assemble the Defenses
 					sourceQuests = {
@@ -50,7 +56,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 183543 },	-- Noriko the All-Remembering
 					coord = { 46.6, 39.7, THE_AZURE_SPAN },
 					groups = {
-						i(194512),	-- Broken Arcane Device (QI!)
+						objective(1, {	-- 0/3 Broken Arcane Device
+							provider = { "i", 194512 },	-- Broken Arcane Device
+						}),
 					},
 				}),
 				q(67035, {	-- Preservation of Knowledge
@@ -61,11 +69,21 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 192222 },	-- Althanus
 					coord = { 46.7, 39.7, THE_AZURE_SPAN },
 					groups = {
-						i(194516),	-- Aged Journal (QI!)
-						i(194514),	-- Antiquated Guest List (QI!)
-						i(194517),	-- Broken Texts (QI!)
-						i(194513),	-- Collection of Tomes (QI!)
-						i(194515),	-- Crumbling Event Planner (QI!)
+						objective(1, {	-- 0/4 Collection of Tomes
+							provider = { "i", 194513 },	-- Collection of Tomes
+						}),
+						objective(2, {	-- 0/1 Antiquated Guest List
+							provider = { "i", 194514 },	-- Antiquated Guest List
+						}),
+						objective(3, {	-- 0/1 Crumbling Event Planner
+							provider = { "i", 194515 },	-- Crumbling Event Planner
+						}),
+						objective(4, {	-- 0/1 Aged Journal
+							provider = { "i", 194516 },	-- Aged Journal
+						}),
+						objective(5, {	-- 0/1 Broken Texts
+							provider = { "i", 194517 },	-- Broken Texts
+						}),
 					},
 				}),
 				q(67036, {	-- Wrath of the Kirin Tor
@@ -87,19 +105,37 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 192091 },	-- Archmage Khadgar
 					coord = { 46.6, 40.2, THE_AZURE_SPAN },
 					groups = {
-						i(191954),	-- Bag of Helpful Goods (QI!)
+						objective(2, {	-- 0/1 Bag of Helpful Goods
+							provider = { "i", 191954 },	-- Bag of Helpful Goods
+						}),
 					},
 				}),
 				q(65689, {	-- The Many Images of Kalecgos
 					sourceQuests = { 65688 },	-- Meeting Kalecgos
 					provider = { "n", 185615 },	-- Kalecgos
 					coord = { 40.9, 55.0, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Crystal Pylon used
+							provider = { "o", 376570 },	-- Crystal Pylon
+							coord = { 41.1, 55.2, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(65709, {	-- Arcane Pruning
 					sourceQuests = { 65689 },	-- The Many Images of Kalecgos
 					provider = { "n", 185623 },	-- Kalecgos
 					coord = { 40.6, 59.1, THE_AZURE_SPAN },
+					qi = 191953,	-- Bag of Helpful Goods (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Ley Scepter
+							provider = { "i", 191952 },	-- Ley Scepter
+						}),
+						objective(2, {	-- 0/1 North arcane field repaired
+							provider = { "n", 188858 },	-- Arcane Distortation
+						}),
+						objective(3, {	-- 0/1 East arcane field repaired
+							provider = { "n", 192721 },	-- Eastern Arcane Distortation
+						}),
 						i(191953),	-- Bag of Helpful Goods
 						i(191952),	-- Ley Scepter
 					},
@@ -109,8 +145,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 185622 },	-- Kalecgos
 					coord = { 40.7, 59.0, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/40 Unstable Arcana
+							provider = { "i", 190769 },	-- Unstable Arcana
+						}),
 						i(198037),	-- Brimming Arcanocrystal
-						i(190769),	-- Unstable Arcana (QI!)
 						i(197622),	-- Windborne Velocidrake: Finned Tail (MM!)
 					},
 				}),
@@ -121,16 +159,23 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 185622 },	-- Kalecgos
 					coord = { 40.7, 59.0, THE_AZURE_SPAN },
+					qi = 191978,	-- Bag of Helpful Goods (PQI!)
 					groups = {
-						i(191979),	-- Arcane Stepping Stone (QI!)
-						i(191978),	-- Bag of Helpful Goods (QI!)
+						objective(1, {	-- 0/1 Arcane Stepping Stone
+							provider = { "i", 191979 },	-- Arcane Stepping Stone
+						}),
 					},
 				}),
 				q(65752, {	-- Arcane Annoyances
 					sourceQuests = { 65852 },	-- Straight to the Top
 					provider = { "n", 186184 },	-- Kalecgos
 					coord = { 40.0, 61.5, THE_AZURE_SPAN },
+					qi = 194891,	-- Arcane Hook (PQI!)
 					groups = {
+						objective(1, {	-- 0/6 Feasting Wyrm slain
+							provider = { "n", 192739 },	-- Feasting Wyrm
+							coord = { 39.8, 61.6, THE_AZURE_SPAN },
+						}),
 						i(198020),	-- Bramble Chain Helm
 						i(198028),	-- Sleet Shined Skullguard
 						i(198013),	-- Twisted Leather Hood
@@ -142,6 +187,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 65852 },	-- Straight to the Top
 					provider = { "n", 186184 },	-- Kalecgos
 					coord = { 40.0, 61.5, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/3 Unstable arcane energy dispelled
+							provider = { "n", 185775 },	-- Unstable Arcane Energy
+						}),
+					},
 				}),
 				q(65854, {	-- Reclaiming the Oathstone
 					sourceQuests = {
@@ -164,17 +214,49 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 65855 },	-- Aiding Azure Span
 					provider = { "n", 183543 },	-- Noriko the All-Remembering
 					coord = { 46.6, 40.2, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Korrikunit consulted
+							provider = { "n", 190229 },	-- Korrikunit the Whalebringer
+							coord = { 46.6, 38.6, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/1 Jokomuupat consulted
+							provider = { "n", 190226 },	-- Jokomuupat
+							coord = { 46.2, 38.2, THE_AZURE_SPAN },
+						}),
+						objective(3, {	-- 0/1 Babunituk consulted
+							provider = { "n", 190225 },	-- Babunituk
+							coord = { 45.6, 38.8, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(65864, {	-- Catch the Caravan
 					sourceQuests = { 66699 },	-- Ask the Locals
 					provider = { "n", 190225 },	-- Babunituk
 					coord = { 45.7, 38.8, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Brena found
+							provider = { "n", 186224 },	-- Brena <Iskaara Chieftain>
+							coord = { 35.2, 37.0, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(65867, {	-- Howling in the Big Tree Hills
 					sourceQuests = { 65864 },	-- Catch the Caravan
 					provider = { "n", 191810 },	-- Brena
 					coord = { 35.3, 36.9, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Hyenamaster Durgun slain
+							provider = { "n", 186515 },	-- Hyenamaster Durgun
+							coord = { 35.6, 34.6, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/1 Trap-Layer Kerwal slain
+							provider = { "n", 186516 },	-- Trap-Layer Kerwal
+							coord = { 35.0, 32.2, THE_AZURE_SPAN },
+						}),
+						objective(3, {	-- 0/1 Bakra the Bully slain
+							provider = { "n", 186517 },	-- Bakra the Bully
+							coord = { 34.0, 33.2, THE_AZURE_SPAN },
+						}),
 						i(198023),	-- Bramble Chain Breeches
 						i(198030),	-- Sleet Shined Legplates
 						i(198015),	-- Twisted Leather Breeches
@@ -192,8 +274,23 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 188809 },	-- Elder Poa
 					coord = { 35.4, 36.9, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/8 Funerary Offering
+							provider = { "i", 191107 },	-- Funerary Offering
+						}),
+						objective(2, {	-- 0/8 Gnoll / Hyena Proxy slain
+							providers = {
+								{ "n", 183340 },	-- Scavenging Hyena
+								{ "n", 183343 },	-- Shadepaw Bruiser
+								{ "n", 189356 },	-- Shadepaw Bruiser
+								{ "n", 192351 },	-- Trained Hyena
+								{ "n", 195901 },	-- Gnoll / Hyena Proxy
+								{ "n", 183341 },	-- Shadepaw Bandit
+								{ "n", 186490 },	-- Shadepaw Hunter
+								{ "n", 190188 },	-- Shadepaw Skulker
+								{ "n", 192352 },	-- Shadepaw Trainer
+							},
+						}),
 						i(191669),	-- Engraved Tusk (QI!)
-						i(191107),	-- Funerary Offering (QI!)
 						i(191671),	-- Fragmented Tuskarr Effigy (QI!)
 						i(191673),	-- Grinning Dolphin Fetish (QI!)
 						i(191672),	-- Mark of the Provider (QI!)
@@ -207,6 +304,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 189642 },	-- Hanu
 					coord = { 34.4, 31.1, THE_AZURE_SPAN },
+					groups = {
+						objective(2, {	-- 0/1 Norukk rescued
+							provider = { "n", 186655 },	-- Norukk
+						}),
+					},
 				}),
 				q(65872, {	-- Ill Gnolls With Ill Intent
 					sourceQuests = {
@@ -216,6 +318,18 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 186228 },	-- Brena
 					coord = { 34.3, 31.0, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/16 Shadepaw gnolls slain
+							providers = {
+								{ "n", 186667 },	-- Sickly Shaman
+								{ "n", 186768 },	-- Sickly Grunt
+								{ "n", 189402 },	-- Sickly Ambusher
+								{ "n", 186668 },	-- Sickly Brute
+								{ "n", 186772 },	-- Gnoll Proxy
+								{ "n", 193505 },	-- Sickly Pilferer
+							},
+						}),
+					},
 				}),
 				q(65873, {	-- Leader of the Shadepaw Pack
 					sourceQuests = {
@@ -226,8 +340,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 186228 },	-- Brena
 					coord = { 34.3, 31.0, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Kargpaw's Totem
+							provider = { "i", 191118 },	-- Kargpaw's Totem
+						}),
 						i(198035),	-- Archer's Decorated Bow
-						i(191118),	-- Kargpaw's Totem (QI!)
 						i(198007),	-- Large Brass Cleaver
 						i(198003),	-- Ornate Steel Cleaver
 						i(198006),	-- Sharpened Silver Sword
@@ -245,9 +361,15 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 189662 },	-- Elder Poa
 					coord = { 34.3, 31.0, THE_AZURE_SPAN },
 					groups = {
-						i(192189),	-- Hunting Game Calls (QI!)
-						i(191111),	-- Meat Curing Salts (QI!)
-						i(192190),	-- Skinning Tools (QI!)
+						objective(1, {	-- 0/1 Meat Curing Salts
+							provider = { "i", 191111 },	-- Meat Curing Salts
+						}),
+						objective(2, {	-- 0/1 Skinning Tools
+							provider = { "i", 192190 },	-- Skinning Tools
+						}),
+						objective(3, {	-- 0/1 Hunting Game Calls
+							provider = { "i", 192189 },	-- Hunting Game Calls
+						}),
 					},
 				}),
 				q(66239, {	-- Spreading Decay
@@ -286,12 +408,32 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 65838 },	-- Breaching the Brackenhide
 					provider = { "n", 186181 },	-- Norukk
 					coord = { 16.7, 37.3, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/5 Rotting Treant slain
+							provider = { "n", 186361 },	-- Rotting Treant
+							coord = { 17.2, 36.8, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/10 Brackenhide Rotflinger slain
+							provider = { "n", 186362 },	-- Brackenhide Rotflinger
+							coord = { 17.4, 38.6, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(65845, {	-- Echoes of the Fallen
 					sourceQuests = { 65838 },	-- Breaching the Brackenhide
 					provider = { "n", 186179 },	-- Brena
 					coord = { 16.7, 37.2, THE_AZURE_SPAN },
+					qi = 191928,	-- Brena's Totem (PQI!)
 					groups = {
+						objective(1, {	-- 0/5 Spirits contacted
+							providers = {
+								{ "n", 186197 },	-- Popoak
+								{ "n", 188853 },	-- Lutokk
+								{ "n", 188854 },	-- Kaqiata
+								{ "n", 188855 },	-- Tuyuki
+								{ "n", 188856 },	-- Nomurok
+							},
+						}),
 						i(191928),	-- Brena's Totem
 						i(198001),	-- Tuskarr Spirit Shawl
 						i(197408),	-- Renewed Proto-Drake: Finned Throat (MM!)
@@ -302,7 +444,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 187873 },	-- Kalecgos
 					coord = { 16.7, 37.3, THE_AZURE_SPAN },
 					groups = {
-						i(194431),	-- Ley Crystal (QI!)
+						objective(1, {	-- 0/7 Ley Crystal
+							provider = { "i", 194431 },	-- Ley Crystal
+						}),
 					},
 				}),
 				q(65848, {	-- Tome-ward Bound
@@ -314,6 +458,31 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 187873 },	-- Kalecgos
 					coord = { 16.7, 37.3, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Speak to Kalecgos
+							provider = { "n", 187873 },	-- Kalecgos <Mirror Image>
+							coord = { 15.2, 39.4, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/1 Tome of Spellflinging ridden
+							provider = { "n", 191636 },	-- Tome of Spellflinging
+							coord = { 16.6, 37.2, THE_AZURE_SPAN },
+						}),
+						objective(3, {	-- 0/3 Brackenhide Putrifier slain
+							provider = { "n", 196496 },	-- Brackenhide Putrifier
+						}),
+						objective(4, {	-- 0/1 Shaman 2 slain
+							provider = { "n", 196492 },	-- Brackenhide Putrifier
+						}),
+						objective(5, {	-- 0/1 Shaman 3 slain
+							provider = { "n", 196493 },	-- Brackenhide Putrifier
+						}),
+						objective(6, {	-- 0/1 Shaman 1 slain
+							provider = { "n", 186363 },	-- Brackenhide Putrifier
+							coord = { 16.0, 38.4, THE_AZURE_SPAN },
+						}),
+						objective(7, {	-- 0/1 Twisted Ancient slain
+							provider = { "n", 186194 },	-- Twisted Ancient
+							coord = { 15.4, 37.4, THE_AZURE_SPAN },
+						}),
 						i(198018),	-- Bramble Chain Sabatons
 						i(198027),	-- Sleet Shined Stompers
 						i(198012),	-- Twisted Leather Moccasins
@@ -324,6 +493,20 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 65848 },	-- Tome-ward Bound
 					provider = { "n", 187873 },	-- Kalecgos
 					coord = { 15.3, 39.4, THE_AZURE_SPAN },
+					groups = {
+						objective(3, {	-- 0/1 Decay Infection 1
+							provider = { "o", 377917 },	-- Decay Infection
+							coord = { 15.4, 39.4, THE_AZURE_SPAN },
+						}),
+						objective(4, {	-- 0/1 Decay Infection 2
+							provider = { "o", 377919 },	-- Decay Infection
+							coord = { 15.3, 39.2, THE_AZURE_SPAN },
+						}),
+						objective(5, {	-- 0/1 Decay Infection 3
+							provider = { "o", 377920 },	-- Decay Infection
+							coord = { 15.1, 39.5, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(65849, {	-- To Iskaara
 					sourceQuests = { 65847 },	-- Realignment
@@ -335,6 +518,18 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 186480 },	-- Brena
 					coord = { 13.2, 49.6, THE_AZURE_SPAN },
 					groups = {
+						objective(2, {	-- 0/1 Stone Sculpture
+							provider = { "i", 194115 },	-- Stone Sculpture
+						}),
+						objective(3, {	-- 0/1 Ornamented Shield
+							provider = { "i", 194119 },	-- Ornamented Shield
+						}),
+						objective(4, {	-- 0/1 Decorated Teapot
+							provider = { "i", 194120 },	-- Decorated Teapot
+						}),
+						objective(5, {	-- 0/1 Handcrafted Boat
+							provider = { "i", 194121 },	-- Handcrafted Boat
+						}),
 						i(194120),	-- Decorated Teapot
 						i(194121),	-- Handcrafted Boat
 						i(194115),	-- Stone Sculpture
@@ -346,6 +541,13 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 189793 },	-- Kalecgos
 					coord = { 13.3, 49.5, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Speak to Brena
+							provider = { "n", 186480 },	-- Brena <Iskaara Chieftain>
+							coord = { 13.2, 49.4, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/1 Boat pushed out to sea
+							provider = { "n", 189271 },	-- Funeral Boat
+						}),
 						i(197990),	-- Selamn Seashell String
 					},
 				}),
@@ -360,6 +562,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 186280 },	-- Kalecgos
 					coord = { 39.5, 63.0, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Kalecgos spoken to
+							provider = { "n", 186280 },	-- Kalecgos
+							coord = { 39.4, 63.0, THE_AZURE_SPAN },
+						}),
 						i(194705),	-- Highland Drake (MOUNT!)
 						ach(15797),	-- An Azure Ally
 					},
@@ -379,8 +585,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 186305 },	-- Khadgar
 					coord = { 70.0, 35.3, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Elemental Focus
+							provider = { "i", 192478 },	-- Elemental Focus
+							coord = { 72.8, 38.6, THE_AZURE_SPAN },
+							cr = 189939,	-- Ruvin Stonegrinder
+						}),
 						i(198025),	-- Bramble Chain Belt
-						i(192478),	-- Elemental Focus (QI!)
 						i(198026),	-- Sleet Shined Waistguard
 						i(198017),	-- Twisted Leather Belt
 						i(197996),	-- Windswept Sash
@@ -390,11 +600,42 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 65887 },	-- To the Mountain
 					provider = { "n", 186305 },	-- Khadgar
 					coord = { 70.0, 35.3, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/3 Lava orbs destroyed
+							provider = { "n", 186552 },	-- Lava Orb
+						}),
+					},
 				}),
 				q(65943, {	-- Primal Offensive
 					sourceQuests = { 65887 },	-- To the Mountain
 					provider = { "n", 186304 },	-- Kalecgos
 					coord = { 70.0, 35.2, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/15 Primalist forces slain
+							providers = {
+								{ "n", 186328 },	-- Fiery Carver
+								{ "n", 186329 },	-- Mountain Shaper
+								{ "n", 186550 },	-- Primal Fire Elemental
+							},
+							coords = {
+								{ 73.8, 38.2, THE_AZURE_SPAN },
+								{ 72.4, 37.4, THE_AZURE_SPAN },
+								{ 72.2, 37.2, THE_AZURE_SPAN },
+							},
+						}),
+						objective(2, {	-- 0/2 Fiery Carver slain
+							providers = {
+								{ "n", 186328 },	-- Fiery Carver
+								{ "n", 186329 },	-- Mountain Shaper
+								{ "n", 186550 },	-- Primal Fire Elemental
+							},
+							coords = {
+								{ 73.8, 38.2, THE_AZURE_SPAN },
+								{ 72.4, 37.4, THE_AZURE_SPAN },
+								{ 72.2, 37.2, THE_AZURE_SPAN },
+							},
+						}),
+					},
 				}),
 				q(65977, {	-- Kirin Tor Recovery
 					sourceQuests = {
@@ -404,6 +645,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 186688 },	-- Archmage Khadgar
 					coord = { 74.5, 37.8, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/6 Kirin Tor mages rescued
+							provider = { "n", 189769 },	-- Dying Mage
+							coord = { 75.2, 37.2, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(65958, {	-- Primal Power
 					sourceQuests = {
@@ -424,12 +671,22 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 186779 },	-- Archmage Khadgar
 					coord = { 76.9, 39.4, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/4 Lava beacon destroyed
+							provider = { "o", 376928 },	-- Lava Beacon
+							coord = { 77.3, 39.8, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66009, {	-- In Defense of Vakthros
 					sourceQuests = { 66007 },	-- Free Air
 					provider = { "n", 186862 },	-- Kalecgos
 					coord = { 78.4, 40.0, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Korthrox the Destroyer slain
+							provider = { "n", 183422 },	-- Korthrox the Destroyer
+							coord = { 79.2, 36.4, THE_AZURE_SPAN },
+						}),
 						i(198022),	-- Bramble Chain Grips
 						i(198031),	-- Sleet Shined Crushers
 						i(198014),	-- Twisted Leather Gloves
@@ -441,6 +698,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 66009 },	-- In Defense of Vakthros
 					provider = { "n", 193837 },	-- Archmage Khadgar
 					coord = { 78.0, 32.5, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Arcane Disc boarded
+							provider = { "n", 193842 },	-- Arcane Disc
+						}),
+					},
 				}),
 				q(66015, {	-- The Blue Dragon Oathstone
 					sourceQuests = { 70041 },	-- The Storm-Eater's Fury
@@ -460,6 +722,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 66026 },	-- Urgent Action Required
 					provider = { "n", 196816 },	-- Varsek
 					coord = { 21.1, 35.1, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Instructional Crystal activated
+							provider = { "n", 196837 },	-- Instructional Crystal
+							coord = { 21.6, 35.4, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(71012, {	-- Varsek Recruited
 					sourceQuests = { 71009 },	-- Elementary, My Dear Drakonid
@@ -484,6 +752,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 71014 },	-- A Far Furbolg Friend
 					provider = { "n", 196806 },	-- Barst
 					coord = { 1.2, 39.2, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Wild Kelp Elemental slain
+							provider = { "n", 196809 },	-- Wild Kelp Elemental
+							coord = { 0.6, 39.0, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(71000, {	-- Barst Recruited
 					sourceQuests = { 70996 },	-- A Little Kelp for My Friends
@@ -514,6 +788,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 196812 },	-- Old Grimtusk
 					coord = { 58.8, 34.9, THE_AZURE_SPAN },
 					groups = {
+						objective(3, {	-- 0/1 Frostbite slain
+							provider = { "n", 197164 },	-- Frostbite
+							coord = { 58.8, 44.2, THE_AZURE_SPAN },
+						}),
 						i(202201),	-- Tuskarr Spirit Shawl
 					},
 				}),
@@ -530,7 +808,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 190691 },	-- Mordigan Ironjaw
 					coord = { 7.6, 44.3, THE_AZURE_SPAN },
 					groups = {
-						i(193052),	-- Large Stone (QI!)
+						objective(1, {	-- 0/1 Large Stone
+							provider = { "i", 193052 },	-- Large Stone
+						}),
 					},
 				}),
 				q(66147, {	-- Crystals in the Water
@@ -538,7 +818,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 187156 },	-- Aelnara
 					coord = { 7.6, 44.2, THE_AZURE_SPAN },
 					groups = {
-						i(192203),	-- Crystal Sample (QI!)
+						objective(1, {	-- 0/4 Crystal Sample
+							provider = { "i", 192203 },	-- Crystal Sample
+						}),
 					},
 				}),
 				q(66164, {	-- Fishy Fingers
@@ -546,7 +828,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 187198 },	-- LOU-C Fitzcog
 					coord = { 7.6, 44.3, THE_AZURE_SPAN },
 					groups = {
-						i(191680),	-- Stolen Parts (QI!)
+						objective(1, {	-- 0/5 Stolen Parts
+							provider = { "i", 191680 },	-- Stolen Parts
+						}),
 					},
 				}),
 				q(66154, {	-- Salivatory Samples
@@ -554,7 +838,14 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 187136 },	-- Examiner Rowe
 					coord = { 7.7, 44.3, THE_AZURE_SPAN },
 					groups = {
-						i(191202),	-- Saliva Sample (QI!)
+						objective(1, {	-- 0/12 Saliva Sample
+							provider = { "i", 191202 },	-- Saliva Sample
+							crs = {
+								187271,	-- Brinetooth Gnasher
+								187273,	-- Brinetooth Jabber
+								187279,	-- Brinetooth Spawnwatcher
+							},
+						}),
 					},
 				}),
 				q(66175, {	-- Field Experiment
@@ -565,11 +856,35 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 187198 },	-- LOU-C Fitzcog
 					coord = { 7.6, 44.3, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Activate the Geoscanner
+							provider = { "o", 376316 },	-- Geoscanner 289-07
+							coord = { 7.6, 44.3, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66177, {	-- No Dwarf Left Behind
 					sourceQuests = { 66175 },	-- Field Experiment
 					provider = { "n", 187198 },	-- LOU-C Fitzcog
 					coord = { 7.6, 44.3, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 First clue found
+							provider = { "o", 376467 },	-- Mordigan's Field Notes
+							coord = { 9.3, 42.6, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/1 Second clue found
+							provider = { "o", 376468 },	-- Mordigan's Flask
+							coord = { 10.0, 41.4, THE_AZURE_SPAN },
+						}),
+						objective(3, {	-- 0/1 Third clue found
+							provider = { "o", 376466 },	-- Mordigan's Boots
+							coord = { 9.9, 39.8, THE_AZURE_SPAN },
+						}),
+						objective(4, {	-- 0/1 Fourth clue found
+							provider = { "o", 376469 },	-- Mordigan's Pants
+							coord = { 10.6, 41.2, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66232, {	-- Afront 'Till A Salt
 					sourceQuests = { 66175 },	-- Field Experiment
@@ -584,6 +899,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 188030 },	-- Aelnara
 					coord = { 10.8, 41.2, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Mordigan decrystallized
+							provider = { "n", 187353 },	-- Mordigan Ironjaw <Dragonscale Expedition>
+							coord = { 11.0, 41.2, THE_AZURE_SPAN },
+						}),
 						i(197381),	-- Renewed Proto-Drake: Gradient Horns (MM!)
 						i(201294),	-- Salt Crystal Ring
 					},
@@ -609,7 +928,17 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 189963 },	-- Old Grimtusk
 					coord = { 59.3, 39.7, THE_AZURE_SPAN },
 					groups = {
-						i(193372),	-- Wood (QI!)
+						objective(1, {	-- 0/1 Spear removed
+							provider = { "o", 377056 },	-- Gnoll Spear
+							coord = { 59.3, 39.8, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/5 Wood
+							provider = { "i", 193372 },	-- Wood
+						}),
+						objective(3, {	-- 0/1 Campfire started
+							provider = { "o", 377050 },	-- Campfire
+							coord = { 59.2, 39.7, THE_AZURE_SPAN },
+						}),
 					},
 				}),
 				q(66715, {	-- The Extraction
@@ -622,13 +951,27 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 189625 },	-- Frostbite
 					coord = { 58.4, 42.0, THE_AZURE_SPAN },
 					groups = {
-						i(193617),	-- Snowhide Totem (QI!)
+						objective(1, {	-- 0/3 Snowhide Totem
+							provider = { "i", 193617 },	-- Snowhide Totem
+							coord = { 57.6, 41.6, THE_AZURE_SPAN },
+							cr = 189654,	-- Snowhide Shaman
+						}),
 					},
 				}),
 				q(67050, {	-- Frostbite: Causes and Symptoms
 					sourceQuests = { 66703 },	-- Snowball Effect
 					provider = { "n", 189625 },	-- Frostbite
 					coord = { 58.4, 42.0, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/3 Snowhide totems placed
+							provider = { "o", 377251 },	-- Snowhide Totem
+							coord = { 58.3, 41.9, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/1 Return to Old Grimtusk
+							provider = { "n", 189963 },	-- Old Grimtusk
+							coord = { 59.2, 39.8, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66730, {	-- True Survivors
 					sourceQuests = { 67050 },	-- Frostbite: Causes and Symptoms
@@ -641,6 +984,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 65886 },	-- To Rhonin's Shield
 					provider = { "n", 189751 },	-- Drok Scrollstabber
 					coord = { 65.8, 25.3, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/5 Proto-Drake slain
+							provider = { "n", 192873 },	-- Proto-Drake
+							coord = { 66.0, 25.4, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(71235, {	-- Field Mages
 					provider = { "n", 189751 },	-- Drok Scrollstabber
@@ -652,13 +1001,27 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 192830 },	-- Steria Duskgrove
 					coord = { 63.6, 28.8, THE_AZURE_SPAN },
 					groups = {
-						i(197983),	-- Drakmoss Clump (QI!)
+						objective(1, {	-- 0/5 Drakmoss Clump
+							provider = { "i", 197983 },	-- Drakmoss Clump
+						}),
 					},
 				}),
 				q(68639, {	-- Prowling Polar Predators
 					sourceQuests = { 71235 },	-- Field Mages
 					provider = { "n", 192825 },	-- Callisto Windsor
 					coord = { 63.6, 28.9, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/6 Infected Frigidpelts Slain
+							providers = {
+								{ "n", 193062 },	-- Prowling Frigidpelt
+								{ "n", 193063 },	-- Frigidpelt Matriarch
+							},
+							coords = {
+								{ 63.4, 31.4, THE_AZURE_SPAN },
+								{ 64.6, 30.2, THE_AZURE_SPAN },
+							},
+						}),
+					},
 				}),
 				q(68642, {	-- Needles to Say
 					sourceQuests = {
@@ -668,7 +1031,13 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 192830 },	-- Steria Duskgrove
 					coord = { 63.6, 28.8, THE_AZURE_SPAN },
 					groups = {
-						i(198336),	-- Arcane-Infused Quill (QI!)
+						objective(1, {	-- 0/15 Arcane-Infused Quill
+							provider = { "i", 198336 },	-- Arcane-Infused Quill
+							crs = {
+								193044,	-- Prickly Crystalspine
+								193053,	-- Barbed Bakar
+							},
+						}),
 					},
 				}),
 				q(68643, {	-- Vitamins and Minerals
@@ -679,7 +1048,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 192825 },	-- Callisto Windsor
 					coord = { 63.6, 28.9, THE_AZURE_SPAN },
 					groups = {
-						i(198797),	-- Vial of Mineral Water (QI!)
+						objective(1, {	-- 0/4 Vial of Mineral Water
+							provider = { "i", 198797 },	-- Vial of Mineral Water
+						}),
 					},
 				}),
 				q(68644, {	-- Sugar, Spice, and Everything Nice
@@ -689,6 +1060,16 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 192830 },	-- Steria Duskgrove
 					coord = { 63.6, 28.8, THE_AZURE_SPAN },
+					groups = {
+						objective(2, {	-- 0/1 Prepare Treatment
+							provider = { "o", 379051 },	-- Steria's Mortar and Pestle
+							coord = { 63.6, 28.9, THE_AZURE_SPAN },
+						}),
+						objective(4, {	-- 0/1 Treat Sylvie
+							provider = { "n", 193068 },	-- Sylvie
+							coord = { 63.6, 28.8, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(69862, {	-- Save a Slyvern
 					sourceQuests = { 68644 },	-- Sugar, Spice, and Everything Nice
@@ -720,11 +1101,26 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 66262 },	-- Waste Water Cleanup
 					provider = { "n", 187463 },	-- Detry Hornswald
 					coord = { 22.7, 41.7, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Flayfist slain
+							provider = { "n", 187505 },	-- Flayfist <Gnawbone Warboss>
+							coord = { 24.8, 39.0, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66264, {	-- Disarmed and Docile
 					sourceQuests = { 66262 },	-- Waste Water Cleanup
 					provider = { "n", 187463 },	-- Detry Hornswald
 					coord = { 22.7, 41.7, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/15 Gnawbone Armaments
+							providers = {
+								{ "i", 191424 },	-- Gnawbone Armaments
+								{ "o", 376535 },	-- Gnawbone Weapon Rack
+							},
+							coord = { 23.8, 40.3, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66266, {	-- Filthy Mongrels
 					sourceQuests = {
@@ -733,6 +1129,16 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 187463 },	-- Detry Hornswald
 					coord = { 22.7, 41.7, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/3 Hyena Matriarch slain
+							provider = { "n", 187566 },	-- Hyena Matriarch
+							coord = { 24.2, 43.0, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/12 Hyena Mongrel slain
+							provider = { "n", 187565 },	-- Hyena Mongrel
+							coord = { 23.8, 42.2, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66267, {	-- M.E.T.A
 					sourceQuests = {
@@ -741,6 +1147,25 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 198202 },	-- Illusory Mage
 					coord = { 23.5, 41.8, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/6 Abused animals freed
+							providers = {
+								{ "n", 187573 },	-- Trapped Mammoth
+								{ "n", 187575 },	-- Trapped Vorquin
+								{ "n", 187579 },	-- Trapped Beaver
+								{ "n", 187574 },	-- Trapped Hornswog
+								{ "n", 187578 },	-- Trapped Bruffalon
+								{ "n", 187580 },	-- Trapped Ottuk
+							},
+						}),
+						objective(2, {	-- 0/6 Duskpaw Key
+							providers = {
+								{ "i", 191736 },	-- Duskpaw Key
+								{ "o", 376414 },	-- Gnawed Keys
+							},
+							coord = { 24.4, 41.3, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66265, {	-- Who's Next?
 					sourceQuests = {
@@ -749,6 +1174,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 187463 },	-- Detry Hornswald
 					coord = { 22.7, 41.7, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Cracktooth slain
+							provider = { "n", 187528 },	-- Cracktooth <Duskpaw Huntmaster>
+							coord = { 24.2, 41.8, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66269, {	-- Just To Be Sure
 					sourceQuests = {
@@ -758,6 +1189,17 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 187463 },	-- Detry Hornswald
 					coord = { 22.7, 41.7, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/12 Stormfang elementalists slain
+							providers = {
+								{ "n", 187551 },	-- Stormfang Dustcaller
+								{ "n", 187553 },	-- Bloodclaw <Stormfang High Shaman>
+								{ "n", 187931 },	-- Stormfang Bonecaster
+								{ "n", 187552 },	-- Stormfang Shaman
+								{ "n", 187930 },	-- Stormfang Hexspiter
+							},
+						}),
+					},
 				}),
 				q(66268, {	-- Third Try's the Charm
 					sourceQuests = {
@@ -767,6 +1209,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 187463 },	-- Detry Hornswald
 					coord = { 22.7, 41.7, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Bloodclaw slain
+							provider = { "n", 187553 },	-- Bloodclaw <Stormfang High Shaman>
+							coord = { 22.2, 43.6, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66270, {	-- Whack-a-Gnoll
 					sourceQuests = {
@@ -776,6 +1224,18 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 187463 },	-- Detry Hornswald
 					coord = { 22.7, 41.7, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/100% Reach the challengers
+							providers = {
+								{ "n", 187750 },	-- Deathwind
+								{ "n", 187749 },	-- Facebreaker
+								{ "n", 187751 },	-- Charfang
+								{ "n", 187752 },	-- Hacklung
+							},
+							coords = {
+								{ 21.4, 41.2, THE_AZURE_SPAN },
+								{ 21.4, 41.4, THE_AZURE_SPAN },
+							},
+						}),
 						i(198432),	-- Crude Wind Charm
 						i(198036),	-- Spineripper's Fang
 						i(197385),	-- Renewed Proto-Drake: Horned Jaw (MM!)
@@ -794,6 +1254,39 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 						185749,	-- Gnoll Mon-Ark [Follows you Around]
 					},
 					coord = { 16.2, 20.9, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/8 Brackenhide Warrior slain
+							providers = {
+								{ "n", 183956 },	-- Brackenhide Warrior
+								{ "n", 184037 },	-- Brackenhide Rot Rancher
+							},
+							coord = { 16.0, 20.6, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/4 Brackenhide Shaman slain
+							provider = { "n", 183957 },	-- Brackenhide Shaman
+							coord = { 14.4, 20.4, THE_AZURE_SPAN },
+						}),
+						objective(3, {	-- 0/1 Brackenhide Warrior slain
+							providers = {
+								{ "n", 183956 },	-- Brackenhide Warrior
+								{ "n", 184037 },	-- Brackenhide Rot Rancher
+							},
+							coord = { 16.0, 20.6, THE_AZURE_SPAN },
+						}),
+						objective(4, {	-- 0/5 Brackenhide Warrior slain
+							providers = {
+								{ "n", 183956 },	-- Brackenhide Warrior
+								{ "n", 184037 },	-- Brackenhide Rot Rancher
+								{ "n", 183957 },	-- Brackenhide Shaman
+								{ "n", 185325 },	-- Brackenhide Whelp
+							},
+							coords = {
+								{ 16.0, 20.6, THE_AZURE_SPAN },
+								{ 14.4, 20.4, THE_AZURE_SPAN },
+								{ 14.2, 21.6, THE_AZURE_SPAN },
+							},
+						}),
+					},
 				}),
 				q(65306, {	-- Rot Rancher
 					sourceQuests = {
@@ -807,7 +1300,17 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					coord = { 16.2, 20.9, THE_AZURE_SPAN },
 					groups = {
-						i(189183),	-- Smelly Ooze (QI!)
+						objective(1, {	-- 0/20 Smelly Ooze
+							providers = {
+								{ "i", 189183 },	-- Smelly Ooze
+								{ "o", 375266 },	-- Rotting Sap
+							},
+							coord = { 13.9, 21.2, THE_AZURE_SPAN },
+							crs = {
+								184011,	-- Errant Rot
+								186141,	-- Errant Rot
+							},
+						}),
 					},
 				}),
 				q(65302, {	-- Keys to the Kingdom
@@ -818,14 +1321,24 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 185749 },	-- Gnoll Mon-Ark [Follows you Around]
 					coord = { 13.8, 21.2, THE_AZURE_SPAN },
 					groups = {
-						i(189126),	-- Gnoll "Lances" (QI!)
-						i(188959),	-- Sticky Gnoll Key (QI!)
+						objective(1, {	-- 0/1 Sticky Gnoll Key
+							provider = { "i", 188959 },	-- Sticky Gnoll Key
+						}),
+						objective(2, {	-- 0/1 Gnoll "Lances"
+							provider = { "i", 189126 },	-- Gnoll "Lances"
+						}),
 					},
 				}),
 				q(65594, {	-- Making a Mountain Out of a Gnoll Hill
 					sourceQuests = { 65302 },	-- Keys to the Kingdom
 					provider = { "n", 183997 },	-- Gnoll Mon-Ark
 					coord = { 15.7, 19.2, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Hop on your slime mount
+							provider = { "n", 189840 },	-- Purified Slime
+							coord = { 15.6, 19.2, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(65595, {	-- One Bad Apple
 					sourceQuests = { 65594 },	-- Making a Mountain Out of a Gnoll Hill
@@ -842,11 +1355,33 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 65686 },	-- To the Azure Span
 					provider = { "n", 185778 },	-- Lilial Dawnburst
 					coord = { 51.7, 62.0, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/10 Shiverweb Creepers or Shiverweb Crawlers slain
+							providers = {
+								{ "n", 185810 },	-- Shiverweb Crawler
+								{ "n", 185811 },	-- Shiverweb Creeper
+							},
+							coords = {
+								{ 50.2, 59.8, THE_AZURE_SPAN },
+								{ 49.8, 61.8, THE_AZURE_SPAN },
+							},
+						}),
+						objective(2, {	-- 0/3 Primalist Tenders slain
+							provider = { "n", 186111 },	-- Primalist Tender
+							coord = { 50.6, 59.2, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(65769, {	-- Icy Webs
 					sourceQuests = { 65686 },	-- To the Azure Span
 					provider = { "n", 185778 },	-- Lilial Dawnburst
 					coord = { 51.7, 62.0, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/6 Cocooned Survivor freed
+							provider = { "n", 186222 },	-- Cocooned Survivor
+							coord = { 50.4, 61.4, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(65758, {	-- Grungir the Explorer
 					sourceQuests = {
@@ -861,7 +1396,18 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 185806 },	-- Grungir Ironspout
 					coord = { 49.0, 64.2, THE_AZURE_SPAN },
 					groups = {
-						i(191042),	-- Flask of Dwarven Antifreeze (QI!)
+						objective(1, {	-- 0/6 Flask of Dwarven Antifreeze
+							providers = {
+								{ "i", 191042 },	-- Flask of Dwarven Antifreeze
+								{ "o", 378055 },	-- Coldsnap Sagittate Bush
+							},
+							coord = { 50.9, 62.3, THE_AZURE_SPAN },
+							crs = {
+								185814,	-- Shiverweb Crusher
+								186112,	-- Primalist Infuser
+								195397,	-- Shiverweb Cloaker
+							},
+						}),
 					},
 				}),
 				q(65833, {	-- Primalist Tampering
@@ -869,9 +1415,21 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 185806 },	-- Grungir Ironspout
 					coord = { 49.0, 64.2, THE_AZURE_SPAN },
 					groups = {
-						i(191137),	-- Julh'ek's Runestone (QI!)
-						i(191135),	-- Nai'jin's Runestone (QI!)
-						i(191136),	-- Sin'tia's Runestone (QI!)
+						objective(1, {	-- 0/1 Julh'ek's Runestone
+							provider = { "i", 191137 },	-- Julh'ek's Runestone
+							coord = { 47.6, 62.4, THE_AZURE_SPAN },
+							cr = 186923,	-- Frostcaller Julh'ek
+						}),
+						objective(2, {	-- 0/1 Nai'jin's Runestone
+							provider = { "i", 191135 },	-- Nai'jin's Runestone
+							coord = { 47.6, 64.4, THE_AZURE_SPAN },
+							cr = 186921,	-- Frostcaller Nai'jin
+						}),
+						objective(3, {	-- 0/1 Sin'tia's Runestone
+							provider = { "i", 191136 },	-- Sin'tia's Runestone
+							coord = { 49.0, 65.8, THE_AZURE_SPAN },
+							cr = 186922,	-- Frostcaller Sin'tia
+						}),
 					},
 				}),
 				q(65834, {	-- Kill the Queen
@@ -881,7 +1439,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 185806 },	-- Grungir Ironspout
 					coord = { 49.0, 64.2, THE_AZURE_SPAN },
+					qi = 191044,	-- Spider Squasher (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Shiverweb Queen slain
+							provider = { "n", 186064 },	-- Shiverweb Queen
+							coord = { 47.2, 65.6, THE_AZURE_SPAN },
+						}),
 						i(191044),	-- Spider Squasher
 						i(198353),	-- Shiverweb Egg (PET!)
 					},
@@ -892,14 +1455,37 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 67036 },	-- Wrath of the Kirin Tor
 					provider = { "n", 186157 },	-- Ruriq
 					coord = { 44.8, 50.6, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/10 Vicious Ice Slitherer slain
+							provider = { "n", 186391 },	-- Vicious Ice Slitherer
+							coord = { 45.4, 50.6, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/3 Vicious Ice Borer slain
+							provider = { "n", 186392 },	-- Vicious Ice Borer
+							coord = { 45.8, 51.0, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(65914, {	-- Mammoths Matter
 					sourceQuests = { 67036 },	-- Wrath of the Kirin Tor
 					provider = { "n", 186157 },	-- Ruriq
 					coord = { 44.8, 50.6, THE_AZURE_SPAN },
 					groups = {
-						i(191091),	-- On'tuq Hide Scraps (QI!)
-						i(191092),	-- On'tuq Tusk (QI!)
+						objective(1, {	-- 0/7 On'tuq Hide Scraps
+							providers = {
+								{ "i", 191091 },	-- On'tuq Hide Scraps
+								{ "o", 376172 },	-- On'tuq Mammoth
+							},
+							coord = { 45.1, 50.8, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/5 On'tuq Tusk
+							providers = {
+								{ "i", 191092 },	-- On'tuq Tusk
+								{ "o", 376174 },	-- On'tuq Mammoth Matriarch
+							},
+							coord = { 46.0, 50.5, THE_AZURE_SPAN },
+							cr = 190467,	-- Vorgan the Mangler
+						}),
 					},
 				}),
 				q(65926, {	-- Tackling the Falls
@@ -915,20 +1501,38 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 186386 },	-- Kauj
 					coord = { 45.5, 54.2, THE_AZURE_SPAN },
 					groups = {
-						i(194324),	-- Gleamfish (QI!)
+						objective(1, {	-- 0/3 Gleamfish slain
+							provider = { "n", 187037 },	-- Gleamfish
+							coord = { 45.0, 53.8, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/3 Gleamfish
+							provider = { "i", 194324 },	-- Gleamfish
+						}),
 					},
 				}),
 				q(65929, {	-- Ice Breakers
 					sourceQuests = { 66724 },	-- The Gleamfisher
 					provider = { "n", 186157 },	-- Ruriq
 					coord = { 45.4, 54.2, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/5 Freezing Water thawed
+							provider = { "n", 186398 },	-- Freezing Water
+							coord = { 46.2, 57.0, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(65928, {	-- Wayward Winds
 					sourceQuests = { 66724 },	-- The Gleamfisher
 					provider = { "n", 186386 },	-- Kauj
 					coord = { 45.5, 54.2, THE_AZURE_SPAN },
 					groups = {
-						i(191199),	-- Restless Mote (QI!)
+						objective(1, {	-- 0/10 Restless Mote
+							provider = { "i", 191199 },	-- Restless Mote
+							crs = {
+								186397,	-- Restless Wind
+								186427,	-- Restless Gale
+							},
+						}),
 					},
 				}),
 				q(65930, {	-- A Wrestle of Wind and Water
@@ -967,7 +1571,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 66964 },	-- Artifacts in the Wrong Hands
 					provider = { "n", 191715 },	-- To'tik
 					coord = { 67.3, 44.3, THE_AZURE_SPAN },
+					qi = 199928,	-- Flamethrower Torch (PQI!)
 					groups = {
+						objective(1, {	-- 0/10 Infected Plunderers burned
+							provider = { "n", 196486 },	-- Infected Plunderer <The Sundered Flame>
+							coord = { 68.0, 43.0, THE_AZURE_SPAN },
+						}),
 						i(199928),	-- Flamethrower Torch
 					},
 				}),
@@ -976,6 +1585,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 196254 },	-- Kattigat
 					coord = { 67.2, 44.4, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/5 Frozen Venom Gland
+							provider = { "i", 194747 },	-- Frozen Venom Gland
+							coord = { 68.0, 43.2, THE_AZURE_SPAN },
+							cr = 192591,	-- Shiverweb Crawler
+						}),
 						i(194747, {	-- Frozen Venom Gland (QI!)
 							sourceID = 181045,
 							collectible = false,
@@ -987,7 +1601,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 191715 },	-- To'tik
 					coord = { 67.3, 44.3, THE_AZURE_SPAN },
 					groups = {
-						i(195468),	-- Shiverweb Silk (QI!)
+						objective(1, {	-- 0/4 Shiverweb Silk
+							provider = { "i", 195468 },	-- Shiverweb Silk
+						}),
 					},
 				}),
 				q(70858, {	-- Back into the Action
@@ -999,6 +1615,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 196254 },	-- Kattigat
 					coord = { 67.2, 44.4, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Ice Cold Antidote administered
+							provider = { "i", 199930 },	-- Ice Cold Antidote
+						}),
 						i(199930),	-- Ice Cold Antidote
 					},
 				}),
@@ -1007,20 +1626,58 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 196501 },	-- Alia Sunsoar
 					coord = { 67.3, 44.3, THE_AZURE_SPAN },
 					groups = {
-						i(200067),	-- Whispering Shard (QI!)
+						objective(1, {	-- 0/1 Whispering Shard
+							provider = { "i", 200067 },	-- Whispering Shard
+							coord = { 69.4, 43.2, THE_AZURE_SPAN },
+							cr = 196377,	-- Edavix <Corrupted Guardian>
+						}),
 					},
 				}),
 				q(70937, {	-- What Valthrux Once Was
 					sourceQuests = { 70858 },	-- Back into the Action
 					provider = { "n", 191715 },	-- To'tik
 					coord = { 67.3, 44.3, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Crumbling Tablet found
+							provider = { "o", 381570 },	-- Crumbling Tablet
+							coord = { 70.2, 43.3, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/1 Sundered Flame Journal found
+							provider = { "o", 381572 },	-- Sundered Flame Journal
+							coord = { 70.0, 46.1, THE_AZURE_SPAN },
+						}),
+						objective(3, {	-- 0/1 Discarded Journal Found
+							provider = { "o", 381573 },	-- Discarded Journal
+							coord = { 69.5, 44.2, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(70931, {	-- Whispered Fragments
 					sourceQuests = { 70859 },	-- What the Guardian Beholds
 					provider = { "n", 196501 },	-- Alia Sunsoar
 					coord = { 67.3, 44.3, THE_AZURE_SPAN },
 					groups = {
-						i(200110),	-- Whispering Fragments (QI!)
+						objective(1, {	-- 0/40 Whispering Fragments
+							providers = {
+								{ "i", 200110 },	-- Whispering Fragments
+								{ "o", 381570 },	-- Crumbling Tablet
+								{ "o", 381571 },	-- Scratched Tablet
+								{ "o", 381572 },	-- Sundered Flame Journal
+								{ "o", 381573 },	-- Discarded Journal
+							},
+							coords = {
+								{ 70.2, 43.3, THE_AZURE_SPAN },
+								{ 70.2, 46.2, THE_AZURE_SPAN },
+								{ 70.0, 46.1, THE_AZURE_SPAN },
+								{ 69.5, 44.2, THE_AZURE_SPAN },
+							},
+							crs = {
+								196383,	-- Unruly Plunderer <The Sundered Flame>
+								196384,	-- Skulking Bruiser <The Sundered Flame>
+								196388,	-- Thieving Conjurer <The Sundered Flame>
+								196681,	-- Menov <The Sundered Flame>
+							},
+						}),
 					},
 				}),
 				q(70946, {	-- No One May Wield It
@@ -1030,12 +1687,25 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 191715 },	-- To'tik
 					coord = { 67.3, 44.3, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Alia warned
+							provider = { "n", 196501 },	-- Alia Sunsoar
+							coord = { 67.2, 44.4, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(70970, {	-- Good Intentions
 					sourceQuests = { 70946 },	-- No One May Wield It
 					provider = { "n", 196520 },	-- Kattigat
 					coord = { 67.3, 44.4, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Alia stopped
+							provider = { "n", 196737 },	-- Alia Sunsoar
+							coord = { 72.4, 42.8, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/1 Valthrux Destroyed
+							provider = { "n", 196773 },	-- Valthrux
+						}),
 						i(201292),	-- Bramble Chain Belt
 						i(201293),	-- Sleet Shined Waistguard
 						i(201291),	-- Twisted Leather Belt
@@ -1055,6 +1725,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 189171 },	-- Rannan Korren
 					coord = { 65.0, 58.6, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/3 Anomalies Recorded
+							provider = { "i", 191909 },	-- R.A.D.
+						}),
 						i(191909),	-- R.A.D
 					},
 				}),
@@ -1063,7 +1736,14 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 189166 },	-- Lathos Sunband
 					coord = { 65.0, 58.6, THE_AZURE_SPAN },
 					groups = {
-						i(191265),	-- Sundered Flames Expedition Orders (QI!)
+						objective(1, {	-- 0/4 Sundered Flames Expedition Orders
+							provider = { "i", 191265 },	-- Sundered Flames Expedition Orders
+							crs = {
+								187352,	-- Tarasek Warrior <The Sundered Flame>
+								188172,	-- Arcane Manipulator <The Sundered Flame>
+								188173,	-- Sundered Sentinel <The Sundered Flame>
+							},
+						}),
 					},
 				}),
 				q(66422, {	-- The Expedition Continues!
@@ -1078,12 +1758,29 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 66422 },	-- The Expedition Continues!
 					provider = { "n", 189236 },	-- Lathos Sunband
 					coord = { 65.6, 60.8, THE_AZURE_SPAN },
+					groups = {
+						objective(2, {	-- 0/1 Clue Found
+							provider = { "o", 376542 },	-- Time-Worn Draconic Tablet
+							coord = { 65.8, 60.6, THE_AZURE_SPAN },
+						}),
+						objective(3, {	-- 0/1 Clue Found
+							provider = { "o", 376829 },	-- Ruined Draconic Tablet
+							coord = { 65.3, 60.8, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66425, {	-- Arcane Overload
 					sourceQuests = { 66423 },	-- Worries and Validations
 					provider = { "n", 188845 },	-- Rannan Korren
 					coord = { 65.6, 60.8, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/3 Arcane bubbles dispelled
+							provider = { "i", 192110 },	-- R.A.D.D.E.R.
+						}),
+						objective(2, {	-- 0/1 Lathos Sunband slain
+							provider = { "n", 189236 },	-- Lathos Sunband
+							coord = { 65.6, 60.8, THE_AZURE_SPAN },
+						}),
 						i(192110),	-- R.A.D.D.E.R
 					},
 				}),
@@ -1096,6 +1793,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 66426 },	-- Running Out of Time
 					provider = { "n", 189792 },	-- Lathos Sunband
 					coord = { 68.5, 60.5, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Arcane Manipulator Tharohn Killed
+							provider = { "n", 188171 },	-- Arcane Manipulator Tharohn
+							coord = { 68.0, 61.4, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66428, {	-- Friendship For Granted
 					sourceQuests = { 66427 },	-- A Looming Menace
@@ -1110,6 +1813,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 189791 },	-- Rannan Korren
 					coord = { 69.5, 60.4, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Talk to Rannan
+							provider = { "n", 193337 },	-- Rannan Korren
+							coord = { 63.6, 58.8, THE_AZURE_SPAN },
+						}),
 						i(202199),	-- Frozen Shard Ring
 						i(202198),	-- Salt Crystal Ring
 					},
@@ -1146,11 +1853,34 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 66141 },	-- Broken Traditions, Broken Bodies
 					provider = { "n", 187308 },	-- Garz
 					coord = { 63.5, 53.0, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/15 Rustpine furbolg and elementals slain
+							providers = {
+								{ "n", 187395 },	-- Furbolg Proxy
+								{ "n", 187506 },	-- Stonegrabber Shard <Rustpine Loamcrafter's Pet>
+								{ "n", 188102 },	-- Khargall Fivefangs
+								{ "n", 191152 },	-- Rustpine Fireflinger
+								{ "n", 187396 },	-- Rustpine Immolator
+								{ "n", 187539 },	-- Rustpine Loamcrafter
+								{ "n", 188664 },	-- Rustpine Loamcrafter
+								{ "n", 191155 },	-- Rustpine Loamcrafter
+								{ "n", 187405 },	-- Rustpine Rager
+								{ "n", 187625 },	-- Stonegrabber Fragment
+								{ "n", 188803 },	-- Rustpine Rager
+							},
+						}),
+					},
 				}),
 				q(66150, {	-- Rescuing Radza
 					sourceQuests = { 66141 },	-- Broken Traditions, Broken Bodies
 					provider = { "n", 187308 },	-- Garz
 					coord = { 63.5, 53.0, THE_AZURE_SPAN },
+					groups = {
+						objective(2, {	-- 0/1 Radza Thunderclaw defended
+							provider = { "n", 188102 },	-- Khargall Fivefangs
+							coord = { 61.0, 51.4, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66151, {	-- His Stone Heart
 					sourceQuests = {
@@ -1161,6 +1891,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 187616 },	-- Radza Thunderclaw
 					coord = { 60.9, 50.5, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Stoneheart slain
+							provider = { "n", 187387 },	-- Stoneheart
+							coord = { 60.6, 49.6, THE_AZURE_SPAN },
+						}),
 						i(198002),	-- Draconic Compendium
 						i(198009),	-- Gleaming Bronze Blade
 						i(198003),	-- Ornate Steel Cleaver
@@ -1187,6 +1921,22 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 70627 },	-- What of the Winterpelt Clan?
 					provider = { "n", 189401 },	-- Sonova Snowden
 					coord = { 65.4, 15.9, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/6 Winterpelt furbolgs defeated
+							providers = {
+								{ "n", 189372 },	-- Winterpelt Defender
+								{ "n", 189381 },	-- Winterpelt Shaman
+								{ "n", 189378 },	-- Winterpelt Snowspeaker
+								{ "n", 189382 },	-- Winterpelt Guardian
+							},
+							coords = {
+								{ 67.0, 13.0, THE_AZURE_SPAN },
+								{ 65.6, 13.2, THE_AZURE_SPAN },
+								{ 67.0, 12.8, THE_AZURE_SPAN },
+								{ 67.0, 12.0, THE_AZURE_SPAN },
+							},
+						}),
+					},
 				}),
 				q(66553, {	-- Hollow Up
 					sourceQuests = { 70627 },	-- What of the Winterpelt Clan?
@@ -1216,6 +1966,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 67036 },	-- Wrath of the Kirin Tor
 					provider = { "o", 376757 },	-- WANTED: Frigellus
 					coord = { 46.2, 39.6, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Frigellus slain
+							provider = { "n", 189217 },	-- Frigellus
+							coord = { 47.8, 38.0, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.AchCriteria, 16580.02, {	-- Tending the Forge
@@ -1224,9 +1980,19 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 189208 },	-- Custodian Vernagos
 					coord = { 46.1, 41.0, THE_AZURE_SPAN },
 					groups = {
-						i(192776),	-- Dormant Embercone (QI!)
-						i(192474),	-- Frozen Core (QI!)
-						i(192473),	-- Hornswog Hide Scraps (QI!)
+						objective(1, {	-- 0/4 Frozen Core
+							provider = { "i", 192474 },	-- Frozen Core
+							coord = { 47.2, 39.0, THE_AZURE_SPAN },
+							cr = 189312,	-- Calving Elemental
+						}),
+						objective(2, {	-- 0/8 Hornswog Hide Scraps
+							provider = { "i", 192473 },	-- Hornswog Hide Scraps
+							coord = { 45.6, 40.6, THE_AZURE_SPAN },
+							cr = 189314,	-- Encroaching Hornswog
+						}),
+						objective(3, {	-- 0/12 Dormant Embercone
+							provider = { "i", 192776 },	-- Dormant Embercone
+						}),
 					},
 				}),
 			}),
@@ -1236,6 +2002,13 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 192335 },	-- Arch Enchanter Celeste
 					coord = { 46.0, 38.4, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/6 Azure Defender Empowered
+							provider = { "i", 192471 },	-- Arch Instructor's Wand
+						}),
+						objective(2, {	-- 0/1 Azure Defender slain
+							provider = { "n", 192593 },	-- Azure Defender
+							coord = { 46.0, 38.8, THE_AZURE_SPAN },
+						}),
 						i(192471),	-- Arch Instructor's Wand
 					},
 				}),
@@ -1246,6 +2019,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 188915 },	-- Supply Portal
 					coord = { 46.0, 38.8, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Talk to the Supply Portal
+							provider = { "n", 188915 },	-- Supply Portal <Quartermaster>
+							coord = { 46.0, 38.8, THE_AZURE_SPAN },
+						}),
 						i(197107),	-- Highland Drake: Triple Finned Head (MM!)
 					},
 				}),
@@ -1256,17 +2033,53 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 183543 },	-- Noriko the All-Remembering
 					coord = { 46.6, 40.2, THE_AZURE_SPAN },
 					isBreadcrumb = true,
+					groups = {
+						objective(1, {	-- 0/1 Apprentices Found
+							provider = { "n", 189198 },	-- Apprentice Scrumpy
+							coord = { 47.6, 40.2, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66500, {	-- Ways of Seeing
 					sourceQuests = { 69904 },	-- Suspiciously Quiet
 					provider = { "n", 189198 },	-- Apprentice Scrumpy
 					coord = { 47.7, 40.2, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Mosaic Investigated
+							provider = { "o", 376767 },	-- Lingering Image
+							coord = { 47.7, 40.1, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/1 Tower Investigated
+							provider = { "o", 376971 },	-- Lingering Image
+							coord = { 47.0, 40.3, THE_AZURE_SPAN },
+						}),
+						objective(3, {	-- 0/1 Workshop Investigated
+							provider = { "o", 376972 },	-- Lingering Image
+							coord = { 46.1, 40.9, THE_AZURE_SPAN },
+						}),
+						objective(4, {	-- 0/1 Pavilion Investigated
+							provider = { "o", 376974 },	-- Lingering Image
+							coord = { 46.0, 38.6, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66503, {	-- For The Love of Others
 					sourceQuests = { 66500 },	-- Ways of Seeing
 					provider = { "n", 183543 },	-- Noriko the All-Remembering
 					coord = { 46.6, 40.2, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Noriko the All-Remembering slain
+							provider = { "n", 183543 },	-- Noriko the All-Remembering
+							coord = { 46.6, 40.0, THE_AZURE_SPAN },
+						}),
+						objective(3, {	-- 0/1 Investigate the Ancient Remains
+							provider = { "o", 376779 },	-- Ancient Remains
+							coord = { 47.1, 40.3, THE_AZURE_SPAN },
+						}),
+						objective(4, {	-- 0/1 Echo of Loss Slain
+							provider = { "n", 190259 },	-- Echo of Loss
+							coord = { 47.0, 40.4, THE_AZURE_SPAN },
+						}),
 						i(198676),	-- Divo's Worn Cloth
 						i(200926),	-- Compendium of Love (TOY!)
 					},
@@ -1279,6 +2092,30 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 14.1, 49.4, THE_AZURE_SPAN },
 					cost = { { "i", 194967, 5 } },	-- 5x Aileron Seamoth
 					requireSkill = FISHING,
+					groups = {
+						objective(1, {	-- 0/5 Aileron Seamoth
+							providers = {
+								{ "i", 194967 },	-- Aileron Seamoth
+								{ "o", 376036 },	-- Nomad Cache
+								{ "o", 382071 },	-- Full Fishing Net
+								{ "o", 382072 },	-- Full Fishing Net
+								{ "o", 383732 },	-- Tuskarr Tacklebox
+							},
+							coords = {
+								{ 46.2, 68.8, OHNAHRAN_PLAINS },
+								{ 80.6, 78.5, OHNAHRAN_PLAINS },
+								{ 49.3, 45.4, OHNAHRAN_PLAINS },
+							},
+							crs = {
+								191951,	-- Massive Thresher <Lunker>
+								192919,	-- Gigantic Thresher <Lunker>
+								197411,	-- Astray Splasher <Lunker>
+								197534,	-- Gigantic Lava Thresher <Lunker>
+								197557,	-- Bisquius <The Feast Beast>
+								200620,	-- Sir Pinchalot
+							},
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.AchCriteria, 16580.07, {	-- The Weave of a Tale
@@ -1293,6 +2130,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 65849 },	-- To Iskaara
 					provider = { "n", 186568 },	-- Bukarakikk
 					coord = { 13.2, 48.8, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Krojek The Shoreprowler slain
+							provider = { "n", 187645 },	-- Krojek The Shoreprowler
+							coord = { 10.4, 53.6, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.AchCriteria, 16580.09, {	-- Can We Keep It?
@@ -1303,6 +2146,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 						{ 13.5, 48.2, THE_AZURE_SPAN },
 						{ 12.9, 48.7, THE_AZURE_SPAN },
 					},
+					groups = {
+						objective(1, {	-- 0/1 Neelo and Nau found
+							provider = { "n", 187674 },	-- Neelo
+							coord = { 10.6, 46.8, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66223, {	-- Can We Keep It?
 					sourceQuests = { 66218 },	-- Scampering Scamps
@@ -1310,6 +2159,15 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 10.6, 46.9, THE_AZURE_SPAN },
 					cost = { { "i", 192153, 7 } },	-- 7x Frigidfish
 					groups = {
+						objective(1, {	-- 0/7 Frigidfish
+							provider = { "i", 192153 },	-- Frigidfish
+							crs = {
+								191951,	-- Massive Thresher <Lunker>
+								192919,	-- Gigantic Thresher <Lunker>
+								197411,	-- Astray Splasher <Lunker>
+								197534,	-- Gigantic Lava Thresher <Lunker>
+							},
+						}),
 						i(201295),	-- Neelo's Spare Blanket
 					},
 				}),
@@ -1319,11 +2177,23 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 65849 },	-- To Iskaara
 					provider = { "n", 189533 },	-- Auntie Kaunnie
 					coord = { 13.8, 47.6, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Rowie sent home
+							provider = { "n", 186542 },	-- Rowie
+							coord = { 16.0, 50.4, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(70129, {	-- Toejam the Terrible
 					sourceQuests = { 66558 },	-- Rowie
 					provider = { "n", 186542 },	-- Rowie
 					coord = { 16.1, 50.4, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Toejam the Terrible slain
+							provider = { "n", 193733 },	-- Toejam the Terrible
+							coord = { 16.8, 49.2, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.AchCriteria, 16580.11, {	-- Nothing for Breakfast
@@ -1337,8 +2207,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 190315 },	-- Willa Stronghinge
 					coord = { 18.7, 24.5, THE_AZURE_SPAN },
 					groups = {
-						i(194030),	-- Moose Flank (QI!)
-						i(193219),	-- Vorquin Meat (QI!)
+						objective(1, {	-- 0/8 Vorquin Meat
+							provider = { "i", 193219 },	-- Vorquin Meat
+						}),
+						objective(2, {	-- 0/3 Moose Flank
+							provider = { "i", 194030 },	-- Moose Flank
+						}),
 					},
 				}),
 			}),
@@ -1348,7 +2222,14 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 190315 },	-- Willa Stronghinge
 					coord = { 18.7, 24.5, THE_AZURE_SPAN },
 					groups = {
-						i(193220),	-- Thick Bear Pelt (QI!)
+						objective(1, {	-- 0/7 Thick Bear Pelt
+							provider = { "i", 193220 },	-- Thick Bear Pelt
+							crs = {
+								190731,	-- Thickmane Bear
+								194436,	-- Juvenile Thickmane Bear
+								194439,	-- Thickmane Matriarch
+							},
+						}),
 					},
 				}),
 			}),
@@ -1364,6 +2245,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 71233 },	-- Falling Water
 					provider = { "n", 190884 },	-- Branor Broadbraw
 					coord = { 19.3, 26.9, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Lukh found.
+							provider = { "n", 190887 },	-- Lukh Rockrunner
+							coord = { 15.4, 27.6, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.AchCriteria, 16580.15, {	-- The Great Shokhari
@@ -1372,6 +2259,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 190892 },	-- Zon'Wogi
 					coord = { 19.0, 24.0, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Sky Vixen Shokhari slain
+							provider = { "n", 190761 },	-- Sky Vixen Shokhari <Great Slyvern>
+							coord = { 13.2, 26.4, THE_AZURE_SPAN },
+						}),
 						i(193619),	-- Yipper (PET!)
 					},
 				}),
@@ -1386,6 +2277,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 190666 },	-- Gannar Fullpack
 					coord = { 19.2, 24.7, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Ancient Artifact
+							provider = { "i", 193382 },	-- Ancient Artifact
+						}),
+					},
 				}),
 				q(66840, {	-- Water Safety
 					sourceQuests = {
@@ -1395,7 +2291,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					},
 					provider = { "n", 190679 },	-- Manny Read
 					coord = { 18.5, 23.7, THE_AZURE_SPAN },
+					qi = 193569,	-- Water Testing Flask (PQI!)
 					groups = {
+						objective(1, {	-- 0/3 Waterfall samples collected
+							provider = { "n", 191137 },	-- Water Sample Location
+						}),
 						i(193569),	-- Water Testing Flask
 					},
 				}),
@@ -1425,12 +2325,35 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							{ 61.4, 36.2, VALDRAKKEN },
 							{ 39.4, 63.0, THE_AZURE_SPAN },
 						},
+						groups = {
+							objective(1, {	-- 0/1 Speak to Senegos within the Veiled Ossuary
+								provider = { "n", 199923 },	-- Senegos
+								coord = { 62.2, 17.8, THALDRASZUS },
+							}),
+						},
 					}),
 					q(72921, {	-- On the Trail Again
 						sourceQuests = { 72900 },	-- Keeper of the Ossuary
 						provider = { "n", 199923 },	-- Senegos
 						coord = { 62.2, 17.9, THALDRASZUS },
 						groups = {
+							objective(1, {	-- 0/1 Speak to Senegos
+								provider = { "n", 199923 },	-- Senegos
+								coord = { 62.2, 17.8, THALDRASZUS },
+							}),
+							objective(2, {	-- 0/1 Speak to Stellagosa
+								provider = { "n", 200099 },	-- Stellagosa
+								coord = { 62.2, 17.8, THALDRASZUS },
+							}),
+							objective(3, {	-- 0/1 Tome of Fanciful Spheres
+								provider = { "i", 202240 },	-- Tome of Fanciful Spheres
+							}),
+							objective(4, {	-- 0/1 Tome of Rolling
+								provider = { "i", 202241 },	-- Tome of Rolling
+							}),
+							objective(5, {	-- 0/1 Tome of Sticking
+								provider = { "i", 202242 },	-- Tome of Sticking
+							}),
 							i(202240),	-- Tome of Fanciful Spheres
 							i(202241),	-- Tome of Rolling
 							i(202242),	-- Tome of Sticking
@@ -1446,6 +2369,22 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 						provider = { "n", 199969 },	-- Senegos
 						coord = { 66.7, 12.0, THALDRASZUS },
 						groups = {
+							objective(3, {	-- 0/1 Gravestone 01
+								provider = { "o", 385769 },	-- Fresh Gravestone
+								coord = { 67.0, 12.0, THALDRASZUS },
+							}),
+							objective(4, {	-- 0/1 Gravestone 02
+								provider = { "o", 385772 },	-- Fresh Gravestone
+								coord = { 66.9, 11.8, THALDRASZUS },
+							}),
+							objective(5, {	-- 0/1 Gravestone 03
+								provider = { "o", 385774 },	-- Fresh Gravestone
+								coord = { 66.8, 11.9, THALDRASZUS },
+							}),
+							objective(6, {	-- 0/1 Gravestone 04
+								provider = { "o", 385776 },	-- Fresh Gravestone
+								coord = { 67.0, 12.0, THALDRASZUS },
+							}),
 							i(258990, {	-- Azure Guardian's Band
 								timeline = { ADDED_11_2_7 },
 							}),
@@ -1455,11 +2394,31 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 						sourceQuests = { 72934 },	-- Lest We Forget
 						provider = { "n", 200447 },	-- Senegos
 						coord = { 67.1, 11.8, THALDRASZUS },
+						groups = {
+							objective(1, {	-- 0/1 Speak with Senegos
+								provider = { "n", 200447 },	-- Senegos
+								coord = { 67.0, 11.8, THALDRASZUS },
+							}),
+						},
 					}),
 					q(75023, {	-- Memories of Sindragosa and Malygos
 						sourceQuests = { 73069 },	-- Sindragosa and Malygos's Rest
 						provider = { "n", 200447 },	-- Senegos
 						coord = { 67.1, 11.8, THALDRASZUS },
+						groups = {
+							objective(1, {	-- 0/1 Memory of a Betrayer dispelled
+								provider = { "n", 202943 },	-- Memory of a Betrayer
+								coord = { 66.8, 11.8, THALDRASZUS },
+							}),
+							objective(2, {	-- 0/1 Memory of a Master dispelled
+								provider = { "n", 202941 },	-- Memory of a Master
+								coord = { 67.0, 12.0, THALDRASZUS },
+							}),
+							objective(3, {	-- 0/1 Memory of a Traitorous Sister dispelled
+								provider = { "n", 202940 },	-- Memory of a Traitorous Sister
+								coord = { 66.8, 11.6, THALDRASZUS },
+							}),
+						},
 					}),
 					q(72935, {	-- Archives Return
 						sourceQuests = { 75023 },	-- Memories of Sindragosa and Malygos
@@ -1604,7 +2563,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "n", 2846 },	-- Blixrez Goodstitch
 							coord = { 42.8, 74.1, THE_CAPE_OF_STRANGLETHORN },
 							groups = {
-								i(201986),	-- Crocolisk Skin (QI!)
+								objective(2, {	-- 0/3 Crocolisk Skin
+									provider = { "i", 201986 },	-- Crocolisk Skin
+									cr = 199196,	-- Sandy Crocolisk
+								}),
 							},
 						}),
 						q(72530, {	-- Anyway, I Started Bribing
@@ -1629,6 +2591,13 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "n", 199185 },	-- Zeros
 							coord = { 42.3, 77.4, THE_CAPE_OF_STRANGLETHORN },
 							groups = {
+								objective(2, {	-- 0/1 Worn Brass Key
+									provider = { "i", 202284 },	-- Worn Brass Key
+									cr = 199351,	-- Captain Grub Redcut
+								}),
+								objective(3, {	-- 0/1 Gold Ingot
+									provider = { "i", 202281 },	-- Gold Ingot
+								}),
 								i(202281),	-- Gold Ingot
 								i(202284),	-- Worn Brass Key
 							},
@@ -1689,6 +2658,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "n", 199184 },	-- Lanigosa
 							coord = { 91.3, 57.2, CRYSTALSONG_FOREST },
 							groups = {
+								objective(1, {	-- 0/6 Crystal Focus Fragment
+									provider = { "i", 202044 },	-- Crystal Focus Fragment
+								}),
 								i(202044),	-- Crystal Focus Fragment
 							},
 						}),
@@ -1733,8 +2705,14 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							sourceQuests = { 72650 },	-- Warm Winds and Water
 							provider = { "n", 199361 },	-- Kirygosa
 							coord = { 46.5, 44.5, THE_JADE_FOREST },
+							qi = 203182,	-- Fish Food (PQI!)
 							groups = {
-								i(203182),	-- Fish Food (QI!)
+								objective(1, {	-- 0/100% Carps fed and ponds cleaned
+									providers = {
+										{ "o", 386094 },	-- Pond Scum
+										{ "o", 386118 },	-- Pond Scum
+									},
+								}),
 								--
 								i(258992, {	-- Azure Guardian's Gauntlets
 									timeline = { ADDED_11_2_7 },
@@ -1824,6 +2802,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "n", 199736 },	-- Surigosa
 							coord = { 62.9, 49.7, DUSTWALLOW_MARSH },
 							groups = {
+								objective(1, {	-- 0/5 Prototype Mana Bombs Teleported
+									provider = { "o", 385359 },	-- Prototype Mana Bomb
+								}),
 								i(259004, {	-- Azure Guardian's Bindings
 									timeline = { ADDED_11_2_7 },
 								}),
@@ -1894,7 +2875,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "n", 199370 },	-- Haleh
 							coord = { 48.1, 59.1, WINTERSPRING },
 							groups = {
-								i(203459),	-- Totemic Ruins (QI!)
+								objective(1, {	-- 0/5 Totemic Ruins
+									provider = { "i", 203459 },	-- Totemic Ruins
+								}),
 							},
 						}),
 						q(72659, {	-- Test Subject
@@ -1958,11 +2941,38 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							sourceQuests = { 72942 },	-- Veiled Trouble
 							provider = { "n", 200019 },	-- Azuregos
 							coord = { 66.2, 12.3, THALDRASZUS },
+							groups = {
+								objective(1, {	-- 0/100% Arcane invaders weakened
+									providers = {
+										{ "n", 200823 },	-- Memory of a Torturer
+										{ "n", 200030 },	-- Memory of a Fiend
+										{ "n", 200866 },	-- Bound Spirit
+										{ "n", 200824 },	-- Memory of a Caster
+										{ "n", 200825 },	-- Memory of an Attacker
+										{ "n", 200816 },	-- Memory of a Defender
+										{ "n", 200869 },	-- Memory of a Loyalist
+									},
+								}),
+							},
 						}),
 						q(72947, {	-- Memories of Old
 							sourceQuests = { 72942 },	-- Veiled Trouble
 							provider = { "n", 200019 },	-- Azuregos
 							coord = { 66.2, 12.3, THALDRASZUS },
+							groups = {
+								objective(1, {	-- 0/1 Memory of a Traitorous Sister slain
+									provider = { "n", 200826 },	-- Memory of a Traitorous Sister
+									coord = { 64.0, 16.2, THALDRASZUS },
+								}),
+								objective(2, {	-- 0/1 Memory of a Master slain
+									provider = { "n", 200827 },	-- Memory of a Master
+									coord = { 60.0, 15.0, THALDRASZUS },
+								}),
+								objective(3, {	-- 0/1 Memory of a Betrayer slain
+									provider = { "n", 200828 },	-- Memory of a Betrayer
+									coord = { 61.6, 12.8, THALDRASZUS },
+								}),
+							},
 						}),
 						q(72948, {	-- What Still Remains
 							sourceQuests = {
@@ -1972,6 +2982,16 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "n", 200019 },	-- Azuregos
 							coord = { 66.2, 12.3, THALDRASZUS },
 							groups = {
+								objective(1, {	-- 0/1 Speak with Azuregos
+									provider = { "n", 200019 },	-- Azuregos
+									coord = { 66.2, 12.2, THALDRASZUS },
+								}),
+								objective(2, {	-- 0/1 Malygos's Lingering Essence
+									provider = { "i", 203184 },	-- Malygos's Lingering Essence
+								}),
+								objective(3, {	-- 0/1 Sindragosa's Lingering Essence
+									provider = { "i", 203183 },	-- Sindragosa's Lingering Essence
+								}),
 								i(203184),	-- Malygos's Lingering Essence
 								i(203183),	-- Sindragosa's Lingering Essence
 							},
@@ -1998,6 +3018,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "n", 201125 },	-- Senegos
 							coord = { 39.3, 63.6, THE_AZURE_SPAN },
 							groups = {
+								objective(1, {	-- 0/1 Speak with Senegos one last time
+									provider = { "n", 201125 },	-- Senegos
+									coord = { 39.2, 63.6, THE_AZURE_SPAN },
+								}),
 								ach(17773, {	-- A Blue Dawn
 									timeline = { ADDED_10_1_7 },
 									groups = {
@@ -2053,6 +3077,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "n", 247407 },	-- Scalecommander Emberthal
 							coord = { 39.4, 63.0, THE_AZURE_SPAN },
 							timeline = { ADDED_11_2_7 },
+							groups = {
+								objective(1, {	-- 0/1 Speak with Emberthal to find out about the incarnates
+									provider = { "n", 247407 },	-- Scalecommander Emberthal <The Ebon Scales>
+									coord = { 39.4, 63.0, THE_AZURE_SPAN },
+								}),
+							},
 						}),
 						q(91466, {	-- Aiding the Green Dragons
 							description = "This can be completed in party-sync with a character who has not completed 'A Peaceful Farewell' (ID 72951).",
@@ -2077,6 +3107,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "n", 190000 },	-- Kalecgos
 							coord = { 39.5, 63.1, THE_AZURE_SPAN },
 							groups = {
+								objective(1, {	-- 0/20 Ephemeral Sand
+									provider = { "i", 202703 },	-- Ephemeral Sand
+								}),
 								i(202703),	-- Ephemeral Sand
 							},
 						}),
@@ -2085,6 +3118,16 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "n", 190000 },	-- Kalecgos
 							coord = { 39.5, 63.1, THE_AZURE_SPAN },
 							groups = {
+								objective(1, {	-- 0/1 Fragile Manaheart
+									provider = { "i", 203855 },	-- Fragile Manaheart
+								}),
+								objective(2, {	-- 0/1 Plant the Fragile Manaheart
+									provider = { "o", 387427 },	-- Manaheart Bloom
+									coord = { 19.8, 47.9, OHNAHRAN_PLAINS },
+								}),
+								objective(3, {	-- 0/1 Blossoming Manaheart
+									provider = { "i", 203913 },	-- Blossoming Manaheart
+								}),
 								i(203913),	-- Blossoming Manaheart
 								i(203855),	-- Fragile Manaheart
 							},
@@ -2097,6 +3140,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "n", 200979 },	-- Kalecgos
 							coord = { 65.7, 12.6, THALDRASZUS },
 							groups = {
+								objective(1, {	-- 0/1 Prepare Tarecgosa's Grave
+									provider = { "o", 388492 },	-- Manaheart Bloom
+									coord = { 65.6, 12.6, THALDRASZUS },
+								}),
 								i(206162),	-- Tarecgosa's Visage (MOUNT!)
 							},
 						}),
@@ -2121,20 +3168,39 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 						provider = { "n", 207819 },	-- Amythora
 						coord = { 74.8, 55.1, THE_AZURE_SPAN },
 						groups = {
-							i(208004),	-- Wingfoil (QI!)
+							objective(1, {	-- 0/6 Wingfoil
+								provider = { "i", 208004 },	-- Wingfoil
+							}),
+							objective(2, {	-- 0/1 Heal Marithos
+								provider = { "n", 207817 },	-- Marithos
+								coord = { 74.8, 55.0, THE_AZURE_SPAN },
+							}),
 						},
 					}),
 					q(77163, {	-- Seeing Reason
 						sourceQuests = { 77098 },	-- Getting to Ground
 						provider = { "n", 207820 },	-- Scalecommander Emberthal
 						coord = { 74.8, 55.0, THE_AZURE_SPAN },
+						groups = {
+							objective(1, {	-- 0/1 Quartermaster Doros Confronted
+								provider = { "n", 207888 },	-- Quartermaster Doros <Sundered Flame Loyalist>
+								coord = { 73.4, 53.6, THE_AZURE_SPAN },
+							}),
+						},
 					}),
 					q(76593, {	-- The Best Intentions
 						sourceQuests = { 77098 },	-- Getting to Ground
 						provider = { "n", 207819 },	-- Amythora
 						coord = { 74.8, 55.1, THE_AZURE_SPAN },
 						groups = {
-							i(208014),	-- Sundered Shackles Key (QI!)
+							objective(1, {	-- 0/1 Sundered Shackles Key
+								providers = {
+									{ "i", 208014 },	-- Sundered Shackles Key
+									{ "o", 405435 },	-- Sundered Shackles Key
+								},
+								coord = { 72.8, 54.1, THE_AZURE_SPAN },
+								cr = 207857,	-- Sundered Survivalist <Sundered Flame Loyalist>
+							}),
 						},
 					}),
 					q(76595, {	-- Urgent Exfiltration
@@ -2168,25 +3234,45 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 194425 },	-- Ranpiata
 					coord = { 7.9, 53.5, THE_AZURE_SPAN },
 					groups = {
-						i(198484),	-- Brackenhide's Decay (QI!)
-						i(198480),	-- The Resplendent Pools (QI!)
-						i(198482),	-- The Spiral of the Kurgans (QI!)
+						objective(1, {	-- 0/1 The Resplendent Pools
+							provider = { "i", 198480 },	-- The Resplendent Pools
+						}),
+						objective(2, {	-- 0/1 The Spiral of the Kurgans
+							provider = { "i", 198482 },	-- The Spiral of the Kurgans
+						}),
+						objective(3, {	-- 0/1 Brackenhide's Decay
+							provider = { "i", 198484 },	-- Brackenhide's Decay
+						}),
 					},
 				}),
 				q(70169, {	-- Even Trees Need Friends
 					sourceQuests = { 70168 },	-- Sad Little Accidents
 					provider = { "n", 194323 },	-- Hudson
 					coord = { 7.8, 53.4, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Rauvros
+							provider = { "n", 194415 },	-- Rauvros
+							coord = { 22.0, 36.8, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(70170, {	-- Beat the Demons Out of It
 					sourceQuests = { 70169 },	-- Even Trees Need Friends
 					provider = { "n", 194425 },	-- Ranpiata
 					coord = { 7.8, 53.4, THE_AZURE_SPAN },
 					groups = {
-						i(198512),	-- The Great Halls (QI!)
-						i(198513),	-- The Academy (QI!)
-						i(198514),	-- The Sealed Vault (QI!)
-						i(198515),	-- The Fire Labs (QI!)
+						objective(1, {	-- 0/1 The Great Halls
+							provider = { "i", 198512 },	-- The Great Halls
+						}),
+						objective(2, {	-- 0/1 The Academy
+							provider = { "i", 198513 },	-- The Academy
+						}),
+						objective(3, {	-- 0/1 The Sealed Vault
+							provider = { "i", 198514 },	-- The Sealed Vault
+						}),
+						objective(4, {	-- 0/1 The Fire Labs
+							provider = { "i", 198515 },	-- The Fire Labs
+						}),
 					},
 				}),
 				q(70171, {	-- Happy Little Accidents
@@ -2194,8 +3280,14 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 194425 },	-- Ranpiata
 					coord = { 7.9, 53.3, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Hudson's Final Drawing
+							provider = { "i", 198516 },	-- Hudson's Final Drawing
+						}),
+						objective(2, {	-- 0/1 Drawing shown to Hudson
+							provider = { "n", 194323 },	-- Hudson
+							coord = { 7.8, 53.4, THE_AZURE_SPAN },
+						}),
 						i(198474),	-- Artist's Easel (TOY!)
-						i(198516),	-- Hudson's Final Drawing (QI!)
 					},
 				}),
 			}),
@@ -2239,6 +3331,24 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 42.4, 63.8, THE_AZURE_SPAN },
 					classes = { EVOKER },
 					races = { DRACTHYR_ALLIANCE, DRACTHYR_HORDE },
+					groups = {
+						objective(1, {	-- 0/1 First journal read
+							provider = { "o", 382055 },	-- Ancient Book
+							coord = { 42.7, 64.1, THE_AZURE_SPAN },
+						}),
+						objective(2, {	-- 0/1 Second journal read
+							provider = { "o", 382056 },	-- Ancient Book
+							coord = { 42.8, 64.0, THE_AZURE_SPAN },
+						}),
+						objective(3, {	-- 0/1 Third journal read
+							provider = { "o", 382057 },	-- Ancient Book
+							coord = { 42.6, 64.3, THE_AZURE_SPAN },
+						}),
+						objective(4, {	-- 0/1 Fourth journal read
+							provider = { "o", 382058 },	-- Ancient Book
+							coord = { 42.5, 63.7, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(71182, {	-- Wayward Archivists
 					sourceQuests = { 65854 },	-- Reclaiming the Oathstone
@@ -2256,7 +3366,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				provider = { "n", 191205 },	-- Hemet Nesingwary
 				coord = { 45.0, 40.1, THE_AZURE_SPAN },
 				groups = {
-					i(194432),	-- Old Stonetusk's Tusk (QI!)
+					objective(1, {	-- 0/1 Old Stonetusk's Tusk
+						provider = { "i", 194432 },	-- Old Stonetusk's Tusk
+						coord = { 47.4, 43.2, THE_AZURE_SPAN },
+						cr = 191995,	-- Old Stonetusk
+					}),
 				},
 			}),
 			q(66958, {	-- Protect And Herd
@@ -2265,7 +3379,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				provider = { "n", 191205 },	-- Hemet Nesingwary
 				coord = { 18.8, 49.2, THE_AZURE_SPAN },
 				groups = {
-					i(194433),	-- Bloodhorn's Horn (QI!)
+					objective(1, {	-- 0/1 Bloodhorn's Horn
+						provider = { "i", 194433 },	-- Bloodhorn's Horn
+						coord = { 18.8, 49.2, THE_AZURE_SPAN },
+						cr = 192003,	-- Bloodhorn
+					}),
 				},
 			}),
 			q(66968, {	-- Pruning The Pack
@@ -2274,7 +3392,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				provider = { "n", 191205 },	-- Hemet Nesingwary
 				coord = { 65.5, 25.9, THE_AZURE_SPAN },
 				groups = {
-					i(194440),	-- Yetor's Head (QI!)
+					objective(1, {	-- 0/1 Yetor's Head
+						provider = { "i", 194440 },	-- Yetor's Head
+						coord = { 70.6, 26.2, THE_AZURE_SPAN },
+						cr = 192038,	-- Yetor
+					}),
 				},
 			}),
 			q(66957, {	-- A Shadow In The Ice
@@ -2283,7 +3405,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				provider = { "n", 191205 },	-- Hemet Nesingwary
 				coord = { 46.7, 38.7, THE_AZURE_SPAN },
 				groups = {
-					i(194439),	-- Frostfist's Eye (QI!)
+					objective(1, {	-- 0/1 Frostfist's Eye
+						provider = { "i", 194439 },	-- Frostfist's Eye
+						coord = { 49.0, 36.4, THE_AZURE_SPAN },
+						cr = 192030,	-- Frostfist
+					}),
 				},
 			}),
 			q(66939, {	-- Hunting the Huntmaster
@@ -2292,7 +3418,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				provider = { "n", 191205 },	-- Hemet Nesingwary
 				coord = { 62.7, 60.1, THE_AZURE_SPAN },
 				groups = {
-					i(194430),	-- Krakle's Trigger Paw (QI!)
+					objective(1, {	-- 0/1 Krakle's Trigger Paw
+						provider = { "i", 194430 },	-- Krakle's Trigger Paw
+						coord = { 57.0, 52.4, THE_AZURE_SPAN },
+						cr = 191972,	-- Huntmaster Krakle
+					}),
 				},
 			}),
 			q(66971, {	-- The Face of Death
@@ -2301,19 +3431,36 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				provider = { "n", 191205 },	-- Hemet Nesingwary
 				coord = { 63.5, 15.6, THE_AZURE_SPAN },
 				groups = {
-					i(194444),	-- Frostjaw's Jaw (QI!)
+					objective(1, {	-- 0/1 Frostjaw's Jaw
+						provider = { "i", 194444 },	-- Frostjaw's Jaw
+						coord = { 70.0, 17.4, THE_AZURE_SPAN },
+						cr = 192043,	-- Frostjaw
+					}),
 				},
 			}),
 			------ Captain Haab ------
 			q(72083, {	-- Me Lucky Lure
 				provider = { "n", 197979 },	-- Captain Haab
 				coord = { 81.1, 57.3, THE_AZURE_SPAN },
+				groups = {
+					objective(1, {	-- 0/1 Captain Haab's Lucky Lure
+						provider = { "i", 200908 },	-- Captain Haab's Lucky Lure
+						crs = {
+							197944,	-- Crusty Seawing
+							197954,	-- Scavenging Snipshell
+						},
+					}),
+				},
 			}),
 			q(72071, {	-- Round Two, Fish!
 				sourceQuests = { 72083 },	-- Me Lucky Lure
 				provider = { "n", 197979 },	-- Captain Haab
 				coord = { 81.1, 57.3, THE_AZURE_SPAN },
 				groups = {
+					objective(2, {	-- 0/1 Mochoby slain
+						provider = { "n", 198023 },	-- Mochoby
+						coord = { 80.4, 57.6, THE_AZURE_SPAN },
+					}),
 					i(202200),	-- Solemn Seashell String
 				},
 			}),
@@ -2323,7 +3470,17 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				provider = { "n", 192750 },	-- Miva Star-Eye
 				coord = { 41.2, 35.9, THE_AZURE_SPAN },
 				groups = {
-					i(194899),	-- Dispelling Wand (QI!)
+					objective(1, {	-- 0/1 Unassuming flask examined
+						provider = { "o", 377970 },	-- Unassuming Flask
+						coord = { 41.4, 35.8, THE_AZURE_SPAN },
+					}),
+					objective(2, {	-- 0/1 Dusty teapot examined
+						provider = { "o", 377971 },	-- Dusty Teapot
+						coord = { 41.4, 35.8, THE_AZURE_SPAN },
+					}),
+					objective(3, {	-- 0/1 Dispelling Wand
+						provider = { "i", 194899 },	-- Dispelling Wand
+					}),
 				},
 			}),
 			q(71139, {	-- Glowing Arcane Jewel
@@ -2340,7 +3497,17 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				provider = { "n", 192750 },	-- Miva Star-Eye
 				coord = { 41.2, 35.9, THE_AZURE_SPAN },
 				groups = {
-					i(194900),	-- Miva's Dispelling Wand (QI!)
+					objective(1, {	-- 0/1 Speak to Julk
+						provider = { "n", 192751 },	-- Julk
+						coord = { 41.2, 35.8, THE_AZURE_SPAN },
+					}),
+					objective(2, {	-- 0/1 Miva's Dispelling Wand
+						provider = { "i", 194900 },	-- Miva's Dispelling Wand
+					}),
+					objective(3, {	-- 0/1 Arcane magic dispelled from toy boat
+						provider = { "o", 377974 },	-- Unstable Toy Boat
+						coord = { 40.6, 36.5, THE_AZURE_SPAN },
+					}),
 				},
 			}),
 			q(66227, {	-- Some Good Fishing
@@ -2349,7 +3516,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				coord = { 41.5, 35.6, THE_AZURE_SPAN },
 				-- requireSkill = FISHING,	-- TODO: It doesn't require to pickup this quest but you cannot finish it without it
 				groups = {
-					i(191646),	-- Blue-Tailed Minnow (QI!)
+					objective(3, {	-- 0/3 Blue-Tailed Minnow
+						provider = { "i", 191646 },	-- Blue-Tailed Minnow
+					}),
 				},
 			}),
 			q(67177, {	-- WANTED: Gorger
@@ -2357,30 +3526,75 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				provider = { "n", 192760 },	-- Shala
 				coord = { 41.4, 36.4, THE_AZURE_SPAN },
 				groups = {
-					i(194901),	-- Curved Horns (QI!)
+					objective(1, {	-- 0/1 Curved Horns
+						provider = { "i", 194901 },	-- Curved Horns
+						coord = { 39.8, 37.2, THE_AZURE_SPAN },
+						cr = 192759,	-- Gorger
+					}),
 				},
 			}),
 			q(66622, {	-- Wayward Tools
 				sourceQuests = { 70627 },	-- What of the Winterpelt Clan?
 				provider = { "n", 186755 },	-- Tyrnokos Sunstrike
 				coord = { 65.6, 16.2, THE_AZURE_SPAN },
+				groups = {
+					objective(1, {	-- 0/6 Wayward Tools rescued
+						provider = { "n", 189817 },	-- Wayward Tool
+						coord = { 65.8, 17.2, THE_AZURE_SPAN },
+					}),
+				},
 			}),
 			n(BONUS_OBJECTIVES, {
 				q(72358, {	-- Cascade
 					provider = { "n", 186962 },	-- Cascade
 					coord = { 23.7, 33.7, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Cascade slain
+							provider = { "n", 186962 },	-- Cascade
+							coord = { 23.4, 32.8, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(72254, {	-- Fisherman Tinnak's Ghost
 					provider = { "n", 193691 },	-- Fisherman Tinnak <Angered Ghost>
 					coord = { 49.5, 36.1, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Fisherman Tinnak slain
+							provider = { "n", 193691 },	-- Fisherman Tinnak <Angered Ghost>
+							coord = { 49.2, 38.4, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(69864, {	-- Forgotten Creation
 					provider = { "n", 193214 },	-- Forgotten Creation
 					coord = { 38.2, 59.0, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Forgotten Creation slain
+							provider = { "n", 193214 },	-- Forgotten Creation
+							coord = { 38.2, 59.0, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(66718, {	-- Gnolls Must Die
 					sourceQuests = { 66709 },	-- Field Medic 101
 					coord = { 58.1, 42.3, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/100% Snowhide Gnolls disrupted
+							providers = {
+								{ "o", 377090 },	-- Snowhide Shrine
+								{ "o", 377091 },	-- Snowhide Pennant
+								{ "o", 377027 },	-- Weapon Rack
+								{ "n", 189654 },	-- Snowhide Shaman
+								{ "n", 189653 },	-- Snowhide Brute
+								{ "n", 189656 },	-- Snowhide Mongrel
+								{ "n", 190428 },	-- Snowhide Yeti Hunter
+							},
+						}),
+						objective(2, {	-- 0/1 Snoll the Icebreaker slain
+							provider = { "n", 190384 },	-- Snoll the Icebreaker
+							coord = { 57.8, 44.4, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(65841, {	-- Stop the Spread
 					sourceQuests = {
@@ -2390,10 +3604,27 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuestNumRequired = 1,
 					coord = { 19.1, 36.2, THE_AZURE_SPAN },
 					lockCriteria = { 1, "lvl", LEVEL_DF_CURRENT_MAX },	-- not available at max DF lvl
+					groups = {
+						objective(1, {	-- 0/100% Brackenhide decay spread contained
+							providers = {
+								{ "n", 186359 },	-- Brackenhide Scrapper
+								{ "n", 188689 },	-- Oozing Decay
+								{ "n", 188542 },	-- Brackenhide Deadeye
+								{ "n", 186362 },	-- Brackenhide Rotflinger
+								{ "n", 186361 },	-- Rotting Treant
+							},
+						}),
+					},
 				}),
 				q(69895, {	-- Summoned Destroyer
 					provider = { "n", 193288 },	-- Summoned Destroyer
 					coord = { 70.1, 33.2, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Summoned Destroyer slain
+							provider = { "n", 193288 },	-- Summoned Destroyer
+							coord = { 70.0, 33.2, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(67173, {	-- Thieving Gnolls
 					qgs = {
@@ -2405,6 +3636,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				q(69872, {	-- Vakril, the Strongest Tuskarr
 					provider = { "n", 193223 },	-- Vakril
 					coord = { 17.0, 41.3, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Vakril defeated
+							provider = { "n", 193223 },	-- Vakril <The Strongest Tuskarr?>
+							coord = { 17.0, 41.2, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 			}),
 		}),
