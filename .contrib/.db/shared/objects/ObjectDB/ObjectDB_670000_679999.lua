@@ -1905,6 +1905,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [678378] = {
 		readable = "Crumbling Recipe Sheet",
+		model = 4324473,
 		text = {
 			en = "Crumbling Recipe Sheet",
 			-- TODO: de = "",
@@ -1921,6 +1922,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [678379] = {
 		readable = "Tainted Transmission Port",
+		model = 8209629,
 		text = {
 			en = "Tainted Transmission Port",
 			-- TODO: de = "",

@@ -18,6 +18,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [716145] = {
 		readable = "Notice to Builders",
+		model = 5409330,
 		text = {
 			en = "Notice to Builders",
 			-- TODO: de = "",
@@ -114,6 +115,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	},
 [716663] = {
 		readable = "Blade of House Shadowbreaker",
+		model = 1525363,
 		text = {
 			en = "Blade of House Shadowbreaker",
 			-- TODO: de = "",
