@@ -3760,8 +3760,8 @@ root(ROOTS.WorldDrops, {
 			i(12711),	-- Plans: Whitesoul Helm (RECIPE!)
 			i(8029),	-- Plans: Wicked Mithril Blade (RECIPE!)
 			i(22390),	-- Plans: Persuader (RECIPE!)
-			--[[Commented out until found
 			i(22389),	-- Plans: Sageblade (RECIPE!)
+			--[[Commented out until found
 			i(22388),	-- Plans: Titanic Leggings (RECIPE!)
 			--]]
 		}),

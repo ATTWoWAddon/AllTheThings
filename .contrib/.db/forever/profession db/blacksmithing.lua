@@ -508,6 +508,5 @@ i(19211, 23652, nil, MASTER_SWORDSMITH);	-- Blackguard
 --- UNRELEASED CONTENT ---
 -- BRD
 i(17059, 20890, nil, MASTER_SWORDSMITH);	-- Dark Iron Reaver
--- WD P4
-i(22389, 27832, nil, MASTER_SWORDSMITH);	-- Sageblade
 --]]
+i(22389, 27832, nil, MASTER_SWORDSMITH);	-- Sageblade
