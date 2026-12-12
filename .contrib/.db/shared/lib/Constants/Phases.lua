@@ -33,12 +33,12 @@ local defaultStateColors = {
 ---@field export? boolean # Whether the phase is exported.
 ---@field filepath? string # Source file recorded by registration.
 
---- Classic phases require localized text for formatted descriptions and lore.
----@class ATTClassicPhaseDefinition: ATTPhaseDefinition
+--- Release phases require localized text for formatted descriptions and lore.
+---@class ATTReleasePhaseDefinition: ATTPhaseDefinition
 ---@field text ATTLocalizationStringTable # Locale-indexed names, including required English text.
 
 --- Season of Discovery phases require a minimum build version.
----@class ATTSodPhaseDefinition: ATTClassicPhaseDefinition
+---@class ATTSodPhaseDefinition: ATTReleasePhaseDefinition
 ---@field minimumBuildVersion integer # Minimum build used for flavor conversion.
 
 --- Validates and registers a phase, allocating an ID if necessary.
@@ -294,6 +294,7 @@ TCG = createPhase({
 	},
 });
 -- #endif
+-- #if NOT FOREVER
 TRADING_POST = createPhase({
 	readable = "Trading Post",
 	constant = "TRADING_POST",
@@ -331,6 +332,7 @@ TRADING_POST = createPhase({
 		tw = "此內容可透過貿易站取得。",
 	},
 });
+-- #endif
 ELITE_PVP_REQUIREMENT = createPhase({
 	readable = "Elite PvP",
 	constant = "ELITE_PVP_REQUIREMENT",
@@ -399,6 +401,7 @@ UNLEARNABLE = createPhase({
 });
 TRAINING = UNLEARNABLE;
 
+-- #if NOT FOREVER
 -- TODO: Refactor this to be 'Conditionally Available'. Each thing should toggle based on if the condition is met.
 CONDITIONALLY_AVAILABLE = createPhase({
 	readable = "Requires Summoning Items",
@@ -477,6 +480,7 @@ TEMP_MOP_LEGENDARY_CLOAK_PHASE = createPhase({
 		tw = "在現代版中，曾完成原版《潘達利亞之謎》的傳說披風任務線，或曾在《混搭再造：潘達利亞之謎》取得傳說披風外觀的帳號，皆可挑戰歐朵斯。歐朵斯的部分戰利品也可在黑市拍賣場取得。黑爪軍需官販售的傳說任務獎勵，須由曾完成原版對應任務的角色購買。",
 	},
 });
+-- #endif
 
 -- Classic Phases
 -- Retail preprocessing selects the ANYCLASSIC #else text below.
@@ -508,11 +512,11 @@ local defaultLore = {
 	cn = "如果 %s 中的 %s 在您的服务器上处于活动状态，只需将其打开即可。",
 	tw = "如果你的伺服器已開放 %s（%s），請開啟此選項。",
 };
--- #if ANYCLASSIC
---- Prepares a Classic phase or returns its existing ID on other clients.
----@param data ATTClassicPhaseDefinition # Classic phase with localized text.
----@return ATTPhaseID|nil # Registered or existing ID; nil when unavailable.
-local function createClassicPhase(data)
+--- Formats and registers a release phase for its expansion.
+---@param data ATTReleasePhaseDefinition
+---@param expansionText ATTLocalizationStringTable
+---@return ATTPhaseID|nil
+local function registerExpansionPhase(data, expansionText)
 	local description = data.description;
 	if not description then
 		description = {};
@@ -522,7 +526,7 @@ local function createClassicPhase(data)
 		data.description = description;
 	end
 	for key,value in pairs(description) do
-		description[key] = value:format(data.text[key] or data.text.en, CurrentClassicExpansion.text[key] or CurrentClassicExpansion.text.en);
+		description[key] = value:format(data.text[key] or data.text.en, expansionText[key] or expansionText.en);
 	end
 	local lore = data.lore;
 	if not lore then
@@ -533,25 +537,31 @@ local function createClassicPhase(data)
 		data.lore = lore;
 	end
 	for key,value in pairs(lore) do
-		lore[key] = value:format(data.text[key] or data.text.en, CurrentClassicExpansion.text[key] or CurrentClassicExpansion.text.en);
+		lore[key] = value:format(data.text[key] or data.text.en, expansionText[key] or expansionText.en);
 	end
 	if not data.state then
 		data.state = 2;
 	end
 	if not data.readable then
-		data.readable = CurrentClassicExpansion.text.en .. " - " .. data.text.en;
+		data.readable = expansionText.en .. " - " .. data.text.en;
 	end
 	data.color = "FFAAFFAA";
 	--data.export = true;
 	return createPhase(data);
 end
--- #else
---- Prepares a Classic phase or returns its existing ID on other clients.
----@param data ATTClassicPhaseDefinition # Classic phase with localized text.
----@return ATTPhaseID|nil # Registered or existing ID; nil when unavailable.
+
+--- Resolves Classic phase IDs used by the shared Parser helpers.
+---@param data ATTReleasePhaseDefinition
+---@return ATTPhaseID|nil
 local function createClassicPhase(data)
 	return data.phaseID;
 end
+-- #if ANYCLASSIC
+-- #if NOT FOREVER
+createClassicPhase = function(data)
+	return registerExpansionPhase(data, CurrentClassicExpansion.text);
+end
+-- #endif
 -- #endif
 --- Converts legacy phase tuples into phase definitions.
 ---@param phases table<ATTPhaseID, table> # Tuples keyed by phase ID, including text and optional build metadata.
@@ -3792,8 +3802,9 @@ TWW_PHASE_THREE = 112;
 -- Done defining Phases for Classic
 
 
+-- #if FOREVER
 -- Defining Phases for Forever
-CurrentClassicExpansion = {
+local foreverExpansion = {
 	text = {
 		en = "Forever",
 		-- TODO: de = "",
@@ -3821,7 +3832,7 @@ CurrentClassicExpansion = {
 		tw = "永恆是《魔獸世界》的一個新版本，發生在名為“Azeroth Forever”的新世界中。它包含新的區域、地下城、團隊副本和一個新的故事情節，延續了原版遊戲的故事。",
 	},
 };
-FOREVER_PHASE_ONE = createClassicPhase({
+FOREVER_PHASE_ONE = registerExpansionPhase({
 	readable = "Forever beta - Phase 1",
 	originalTimelines = { "1.60.1" },
 	minimumBuildVersion = 16001,
@@ -3853,8 +3864,8 @@ FOREVER_PHASE_ONE = createClassicPhase({
 		cn = "《魔兽世界：无限》Beta测试内容1，开放至20级。",
 		tw = "《魔獸世界：永恆》Beta測試內容1，開放至20級。",
 	},
-});
-FOREVER_PHASE_TWO = createClassicPhase({
+}, foreverExpansion.text);
+FOREVER_PHASE_TWO = registerExpansionPhase({
 	readable = "Forever beta - Phase 2",
 	originalTimelines = { "1.60.1" },
 	minimumBuildVersion = 16001,
@@ -3886,5 +3897,6 @@ FOREVER_PHASE_TWO = createClassicPhase({
 		cn = "《魔兽世界：无限》Beta测试内容2，开放至30级。",
 		tw = "《魔獸世界：永恆》Beta測試內容2，開放至30級。",
 	},
-});
+}, foreverExpansion.text);
 -- Done defining Phases for Forever
+-- #endif
