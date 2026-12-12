@@ -5886,6 +5886,22 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "充能水晶導體",
 		},
 	},
+[654504] = {
+		readable = "Wild Chicken Egg",
+		text = {
+			en = "Wild Chicken Egg",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [654507] = {
 		readable = "Document Chest",
 		model = 196976,

@@ -660,7 +660,12 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						},
 						coord = { 13.5, 44.3, MAP.MOUNT_HYJAL },
 					}),
-					i(274956),	-- Wild Chicken Egg (PET!)
+					o(654504, {	-- Wild Chicken Egg
+						coord = { 14.3, 51.6, MAP.MOUNT_HYJAL },
+						groups = {
+							i(274956),	-- Wild Chicken Egg (PET!)
+						},
+					}),
 				},
 			}),
 			q(93383, {	-- Contents Under Pressure

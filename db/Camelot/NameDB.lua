@@ -1651,6 +1651,7 @@ local ObjectNames = {
 	[653120] = "Sturdy Tree Branch",
 	[653847] = "Loose Floorboard",
 	[654121] = "Embroidered Scabbard",
+	[654504] = "Wild Chicken Egg",
 	[654507] = "Document Chest",
 	[654508] = "Document Chest",
 	[654509] = "Especially Delicious Berry Bush",
