@@ -31,11 +31,13 @@ and `IsClassic` excludes both. Forever still uses many modern native APIs;
 select the actual API capability rather than treating `IsRetail == false` as
 proof that a modern API is unavailable. [Client flags][client-flags]
 
-Gethe's pinned Blizzard declarations, UI calls and deprecation loaders are the
-primary evidence. Warcraft Wiki supplies dated history where Gethe lacks a
-record, as marked in the lifecycle audit. Declarations establish the exported
-contract; login state, feature availability and restricted results still require
-client checks. In particular, all seven declare the modern **knowledge and
+Gethe's pinned Blizzard declarations, executable UI calls and selected
+deprecation loaders provide the dated evidence. A D date needs an explicit
+deprecation or executable compatibility definition. An R date needs the
+matching definition, loader selection or native export to disappear in the same lineage.
+The [audit's source comparisons](deprecated-wow-api-audit.md#historical-version-checks)
+record the two events independently. Login
+state, feature availability, and restricted results still require client checks. In particular, all seven declare the modern **knowledge and
 membership predicates**. Retail Live, Forever and the selected Retail PTR declare the modern
 **skill-line count, skill-line record and slot record**. The linked declarations distinguish these two contracts. [Era predicates][known-era]
 [Forever predicates][known-forever] [Retail predicates][known-retail]
@@ -325,28 +327,32 @@ migration. [Addon-message declaration][dec10-ptr2-addon] [Chat declaration][dec1
 
 ## Legacy fallback removal criterion
 
-This review establishes **no legacy fallback that is absent from all seven
-pinned client tracks**. A documented replacement, lack of a shim file, lack of
-ATT callers, or an empty comparison-table cell does not establish native-global
-absence. Keep this question separate from normalizing a fallback's result.
+Whether any legacy fallback can be removed across all seven pinned tracks is
+still unverified. Use a removed shim as evidence of what the addon loader
+used to supply. Record native removal only with direct evidence about the
+client's export. Runtime selection still depends on the function and return
+contract available on each supported flavor.
 
-`InviteUnit` and `GetAddOnMetadata` remain candidates for further availability
-checks, not confirmed universal removals: the earlier review did not establish
-native-global absence on TBC Anniversary and Forever. A name found in a
-Blizzard file is not sufficient caller evidence: the legacy `GetCurrencyInfo`
-tuple call in the pinned TBC merchant file is inside a long comment, and the
-Era profession-toast `GetTradeSkillLineForRecipe` call is also commented out.
-Neither establishes a live exported global or a supported recipe backend.
-Check executable code, selected loaders and native declarations separately.
-[Commented TBC currency block][currency-tbc-comment]
-[Commented Era recipe block][recipe-era-comment]
+- Retail 11.0.0 has dated D evidence for the five spellbook-related shims and
+  Retail 11.0.2 has dated R shim evidence. The Classic spellbook and toast
+  routes still contain legacy calls. The Retail guide entries for
+  `GetSpellLink`, `GetSpellSubtext` and `GetSpellRank` establish conversions.
+  [Retail spell definitions][legacy-spell-d] [Retail shim deletion][legacy-spell-r]
+- `InviteUnit` and `GetAddOnMetadata` have dated shim deletions on Retail, Era,
+  Mists and Titan. The first TBC Anniversary and Forever loaders already lack
+  those definitions. The audit records native availability there as unknown.
+  [Per-client lifecycle](deprecated-wow-api-audit.md#communication-merchant-party-and-ui-functions)
+- Era, Mists and Titan also have dated `GetCurrencyInfo` shim deletions. The
+  old tuple call in the pinned TBC merchant file is inside a Lua comment.
+  `GetCurrencyLink` has a separate history. The loaded Retail and Forever
+  hyperlink helpers still contain a conditional legacy call.
+  [Currency lifecycle](deprecated-wow-api-audit.md#currency-reputation-and-items)
+  [TBC merchant comment][currency-tbc-comment] [Retail fallback][legacy-link-retail]
+  [Forever fallback][legacy-link-forever]
 
-The [Warcraft Wiki Classic comparison][wiki-classic] captured for the earlier
-review states that its comparison was current as of October 6, 2026 and covers
-five builds; it omits Titan and predates Forever's release. Use it to identify
-questions, then check pinned native declarations, selected loaders and Blizzard
-calls. If native export absence remains unestablished, retain that uncertainty
-rather than assigning a removal date or deleting a fallback.
+The Era profession-toast `GetTradeSkillLineForRecipe` call is commented out.
+Check the selected Lua and XML callers and the generated declarations before
+choosing that backend. [Era recipe comment][recipe-era-comment]
 
 ## Implementation order and acceptance checks
 
@@ -468,7 +474,6 @@ where possible, with corresponding callers and regression checks together.
 [unit-creature-id]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitDocumentation.lua#L1013-L1025
 [creature-guid-id]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/CreatureInfoDocumentation.lua#L50-L61
 [currency-tbc-comment]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_UIPanels_Game/TBC/MerchantFrame.lua#L832-L892
-[wiki-classic]: https://warcraft.wiki.gg/wiki/World_of_Warcraft_API/Classic
 [recipe-era-comment]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_FrameXML/Classic/AlertFrameSystems.lua#L911-L935
 [dec10-ptr2-addon]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L532-L548
 [dec10-ptr2-chat]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L579-L591
@@ -502,3 +507,7 @@ where possible, with corresponding callers and regression checks together.
 [auction-vendor-price]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/UI/Windows/Auctions.lua#L313-L319
 [att-open-chat-callback]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Settings/Pages/Features%20-%20Commands.lua#L118-L127
 [ptr-protected-widget-check]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/RestrictedActionsDocumentation.lua#L11-L26
+[legacy-spell-d]: https://github.com/Gethe/wow-ui-source/blob/a2be406dbd035af8d82716449610aba97090ffe3/Interface/AddOns/Blizzard_Deprecated/Deprecated_11_0_0.lua#L1-L55
+[legacy-spell-r]: https://github.com/Gethe/wow-ui-source/commit/afa2ff42802ff4cdb2fe8e4f9c533930c6061d4c
+[legacy-link-retail]: https://github.com/Gethe/wow-ui-source/blob/057e2e1429765a2b9e9eb100889f2b7e50317307/Interface/AddOns/Blizzard_UIPanelTemplates/Shared/UIPanelTemplatesShared.lua#L190-L196
+[legacy-link-forever]: https://github.com/Gethe/wow-ui-source/blob/bebcb6bf309cf41b41bd74f8ca651e6a105b2676/Interface/AddOns/Blizzard_UIPanelTemplates/Shared/UIPanelTemplatesShared.lua#L190-L196
