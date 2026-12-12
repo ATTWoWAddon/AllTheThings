@@ -6872,7 +6872,6 @@ i(275916),	-- Glaive
 i(275929),	-- Acid-Etched Blade
 i(275939),	-- Arcane Fragment
 i(275940),	-- Solidified Mana Shard
-i(275985),	-- Unsullied Owl Statuette
 i(276158),	-- Crystallized Shard \\ Crystalized Shard
 i(276160),	-- Mana Fragment
 i(276271),	-- Monster - Staff, Skyborne (White)

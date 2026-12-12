@@ -466,10 +466,23 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					i(15863),	-- Grave Scepter
 				},
 			}),
-			q(96265, {	-- Secret of the Barrow Deeps
+			q(96265, {	-- Secret of the Barrow Deeps (1/2)
 				qs = 277154,	-- Corrupted Gemstone (QS!)
-				-- TODO: Wowhead doesn't say where the Corrupted Gemstone comes from yet. Turned in to Thera Duskwhisper.
+				-- TODO: the quest text says the corrupted Barrow Deeps boss shards combine into the Corrupted Gemstone; how isn't known yet. Turned in to Thera Duskwhisper.
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+			}),
+			q(96266, {	-- Secret of the Barrow Deeps (2/2)
+				sourceQuest = 96265,	-- Secret of the Barrow Deeps (1/2)
+				qg = 268606,	-- Thera Duskwhisper
+				coord = { 52.8, 40.4, MAP.WINTERSPRING },
+				cost = {
+					{ "i", 12360, 2 },	-- Arcanite Bar
+					{ "i", 16203, 1 },	-- Greater Eternal Essence
+					{ "i", 277153, 1 },	-- Intricate Filigree
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = ALLIANCE_ONLY,
 				lvl = 60,
 			}),
 			q(4803, {	-- Shardtooth E'ko
@@ -797,6 +810,11 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 						provider = { "n", 7449 },	-- Chillwind Ravager
 					}),
 				},
+			}),
+			q(97267, {	-- Unsullied Owl Statuette
+				qs = 275985,	-- Unsullied Owl Statuette (QS!)
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
 			}),
 			q(5054, {	-- Ursius of the Shardtooth
 				qg = 10303,	-- Storm Shadowhoof

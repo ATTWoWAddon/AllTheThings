@@ -89,6 +89,11 @@ instanceroot(78790, {	-- Barrow Deeps
 			i(278656),	-- Snowrunners
 			i(278616),	-- Winterhide Cinch
 		}),
+		n(ZONE_DROPS, {
+			i(275985, {	-- Unsullied Owl Statuette (QS!)
+				crs = { 260152 },	-- Frost Elemental
+			}),
+		}),
 		--[[
 		e(, {	--
 			creatureID = ,	--
