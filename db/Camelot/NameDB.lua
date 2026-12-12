@@ -1530,6 +1530,7 @@ local ObjectNames = {
 	[566788] = "Marefoil",
 	[571511] = "Nordrassil Root Cap",
 	[571603] = "Tangle of Wire",
+	[572022] = "Tarnished Shield Dome",
 	[572028] = "Calcified Excrement",
 	[576179] = "Supply Cache",
 	[577731] = "Horde Flag",
