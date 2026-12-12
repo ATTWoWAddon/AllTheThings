@@ -1,6 +1,6 @@
 # ATT WoW API wrapper audit and design
 
-Refreshed on 2026-12-10 at [ATT master `ec8da4e623`][master].
+Refreshed on 2026-12-12 at [ATT master `98d0e53425`][master].
 This proposal covers all **55 exports** of [`app.WOWAPI`][wrapper]. The table
 below records the effective contracts at that revision. The [lifecycle audit](deprecated-wow-api-audit.md#lifecycle-by-client)
 carries per-flavour deprecation and removal dates. The [12.2.0 PTR changes](deprecated-wow-api-audit.md#retail-1220-ptr-changes)
@@ -10,7 +10,7 @@ compare the selected test export with the 12.1.7 Live baseline. [Draft PR #2733]
 
 | Client | Gethe version / build | ATT interface | Spellbook skill-line and slot backend in Gethe |
 | --- | --- | --- | --- |
-| Retail | [12.1.7 / 71401][v-retail] | `120107` | [Modern][book-retail] |
+| Retail | [12.1.7 / 71423][v-retail] | `120107` | [Modern][book-retail] |
 | Classic Era family | [1.15.9 / 71313][v-era] | `11509` | [Blizzard UI uses legacy tabs][book-era] |
 | TBC Anniversary | [2.5.6 / 71321][v-tbc] | `20506` | [Blizzard UI uses legacy tabs][book-tbc] |
 | Mists Classic | [5.5.4 / 71317][v-mists] | `50504` | [Blizzard UI uses legacy tabs][book-mists] |
@@ -20,8 +20,10 @@ compare the selected test export with the 12.1.7 Live baseline. [Draft PR #2733]
 
 **Retail PTR rotates between test channels as the release cycle advances.** At each refresh, check Retail Live and all active Retail test channels (including `ptr` and `ptr2`). List at most one Retail PTR row: select the highest `major.minor.patch` version strictly above Retail Live, using the highest build only to break ties between qualifying channels. Omit the row when no test channel qualifies.
 
-The seven pinned exports include 12.2.0 from `ptr2`. The ATT TOC lists interface
-`120200`. [ATT TOC][dec10-att-toc]
+The seven pinned exports include 12.2.0 from `ptr2`. Retail Live moved to
+build 71423 with the same audited API declarations and deprecation payloads.
+The ATT TOC lists interface `120200`. [Retail Live comparison][dec12-live]
+[ATT TOC][dec10-att-toc]
 
 ATT now treats Forever separately from Retail. `IsForever` covers interface
 16001 through values below 20000, `IsRetail` requires interface 110000 or newer,
@@ -62,6 +64,14 @@ The Retail PTR `UnitFullName` name-specific secrecy predicate is a separate
 client check for the realm-reading path. [ATT flag][dec10-guid-flag]
 [Tooltip][dec10-guid-tooltip] [Information settings][dec10-guid-setting]
 [Retail PTR declaration][dec10-ptr2-fullname] [ATT identity reader][dec10-name-call]
+
+The 12.2.0 `GameTooltip:SetText` declaration adds `IsProtectedFunction`.
+It retains the Live `AllowedWhenTainted` secret-argument policy. The PTR's
+widget permission query evaluates the object and calling context. Check
+the shared ATT tooltip helper and Windows Dynamic Style hover in the client.
+[PTR declaration][ptr-tooltip-text] [Live declaration][live-tooltip-text]
+[Widget permissions][ptr-protected-widget-check] [Shared helper][att-tooltip-text]
+[Windows hover][att-style-tooltip-text]
 
 ### 2. Spell knowledge and book membership
 
@@ -167,7 +177,7 @@ consumers with the same resolver.
 
 ### 6. Merchant, transport and other follow-ups
 
-- **Merchant.** When native `GetItemInfo` returns nothing, Debugger dereferences
+- **Merchant.** When `C_MerchantFrame.GetItemInfo` returns nothing, Debugger dereferences
   `.price`; the legacy no-result tuple currently becomes an empty table.
   Both shapes were exercised in Lua 5.1. Use a merchant record or nil, guard
   details independently of link availability, and keep a real zero price and
@@ -212,6 +222,19 @@ consumers with the same resolver.
   keeps the ATT module disabled. Keep API compatibility gates separate from
   expansion feature gates. [Raid Assistant][spec-use] [Artifact module][artifact-use]
   [Forever relic declaration][artifact-forever]
+- **Automatic profiles.** Runtime selection calls the deprecated global
+  `GetSpecialization` and the Profiles page calls `GetNumSpecializationsForClassID`
+  behind a legacy availability guard. Use a specialization-aware source for the
+  active spec and the namespaced count where the feature is available. Keep
+  the current public `GetSpecializationInfoForClassID` lookup and its second
+  return for the display label. Preserve instance-rule precedence and verify
+  the page and runtime selection with Retail deprecation fallbacks disabled.
+  [Automatic selection][profile-spec-select] [Profile choices][profile-spec-list]
+  [Retail shims][live-spec-count] [Global declaration][live-spec-info-for-class]
+- **Opening chat from command help.** The Commands page selects
+  `ChatFrameUtil.OpenChat` before the deprecated `ChatFrame_OpenChat` global.
+  Preserve the input text and the guarded button action if this binding moves
+  into the wrapper. [Command button][att-open-chat-callback]
 - **Party loot method.** Raid Assistant currently infers the setter's argument
   type from the presence of the namespaced getter. Select a matching getter/setter
   pair or explicitly translate the two at registration. Normalize legacy method
@@ -255,7 +278,7 @@ list the underlying candidates in priority order.
 | `GetItemIcon` | Item icon file ID or nil | Keep |
 | `GetItemInfoInstant` | Item identity tuple without asynchronous name | Keep |
 | `GetItemID` | ID first; legacy forwards the instant-info tuple | Adapt to one ID only after checking multi-return call sites |
-| `GetItemInfo` | Native item metadata tuple; may be uncached | Keep |
+| `GetItemInfo` | Native item metadata tuple; may be uncached | Keep return 11 for the auction vendor-price refresh [caller][auction-vendor-price] |
 | `GetItemSpell` | Associated spell name and ID when present | Keep |
 | `GetDetailedItemLevelInfo` | Item-level tuple; may be uncached | Keep |
 | `GetItemSpecInfo` | Spec ID list or nil | Keep the consumer feature gate |
@@ -370,46 +393,46 @@ where possible, with corresponding callers and regression checks together.
 
 ## Verification
 
-- Recounted all 55 exports at ATT `ec8da4e623`. Rechecked the current tooltip
+- Recounted all 55 exports at ATT `98d0e53425`. Rechecked the current tooltip
   guards, wrapper signature metadata, spell load semantics and the latest
   client pins. The older isolated probes in the unchanged contract sections
   retain their original evidence.
 - All 23 repository Lua 5.1 suites passed at the pinned baseline.
   Client API permissions, asset loading and packaging were not tested in game.
 
-[master]: https://github.com/ATTWoWAddon/AllTheThings/commit/ec8da4e62316d8f9a26ff6e826e1f56613937228
+[master]: https://github.com/ATTWoWAddon/AllTheThings/commit/98d0e534258f490be74dad4b98612ed612aee5c3
 [pr]: https://github.com/ATTWoWAddon/AllTheThings/pull/2733
-[wrapper]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/WoW%20API%20Wrappers.lua#L43
-[spell-helper]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/Classes/Spell.lua#L49
-[spell-state]: https://github.com/ATTWoWAddon/AllTheThings/blob/d5d40e880cf5b47130c329f75ec0267205ea81b2/src/Classes/Spell.lua#L220
-[spell-tabs]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/Classes/Spell.lua#L243
-[rank-header]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/Classes/Header.lua#L65
-[cooldown-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/.contrib/.db/shared/lib/Functions/Function%20Templates.lua#L75
-[loot-contributor]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/Modules/Contributor.lua#L4222
-[loot-debugger]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/UI/Windows/Debugger.lua#L1020
-[merchant-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/UI/Windows/Debugger.lua#L825
-[trade-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/Classes/Profession.lua#L19
-[recipe-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/Settings/Pages/Interface%20-%20Information.lua#L655
-[currency-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/Classes/Currency.lua#L77
-[faction-wrap]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/WoW%20API%20Wrappers.lua#L85
-[spec-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/UI/Windows/Raid%20Assistant.lua#L639
-[artifact-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/Expansions/Legion.lua#L4
-[party-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/UI/Windows/Raid%20Assistant.lua#L74
-[item-find]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/UI/Windows/Find.lua#L214
-[bnet-ack]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/UI/Windows/Account%20Management.lua#L559
+[wrapper]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/WoW%20API%20Wrappers.lua#L43
+[spell-helper]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Classes/Spell.lua#L49
+[spell-state]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Classes/Spell.lua#L220-L226
+[spell-tabs]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Classes/Spell.lua#L243
+[rank-header]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Classes/Header.lua#L65
+[cooldown-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/.contrib/.db/shared/lib/Functions/Function%20Templates.lua#L75
+[loot-contributor]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Modules/Contributor.lua#L4223
+[loot-debugger]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/UI/Windows/Debugger.lua#L1020
+[merchant-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/UI/Windows/Debugger.lua#L825-L831
+[trade-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Classes/Profession.lua#L19
+[recipe-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Settings/Pages/Interface%20-%20Information.lua#L655
+[currency-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Classes/Currency.lua#L77
+[faction-wrap]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/WoW%20API%20Wrappers.lua#L85
+[spec-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/UI/Windows/Raid%20Assistant.lua#L639-L652
+[artifact-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Expansions/Legion.lua#L4
+[party-use]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/UI/Windows/Raid%20Assistant.lua#L74
+[item-find]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/UI/Windows/Find.lua#L214
+[bnet-ack]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/UI/Windows/Account%20Management.lua#L559
 [known-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L65-L116
-[known-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L720-L769
+[known-retail]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L720-L769
 [known-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L720-L769
 [known-combined]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L755
-[book-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L486
+[book-retail]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L486
 [book-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L486
 [book-record]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L1028
-[spell-shim]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L4-L23
+[spell-shim]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L4-L23
 [rank-subtext]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L578-L594
 [cooldown-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L309-L324
 [cooldown-ptr]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L326-L341
 [guid-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L771
-[merchant-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/MerchantFrameDocumentation.lua#L27
+[merchant-retail]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/MerchantFrameDocumentation.lua#L27
 [trade-old]: https://github.com/Gethe/wow-ui-source/blob/8cab5e2d17f139d5b9ef0d48a2811bc1c1de1ee4/AddOns/Blizzard_TradeSkillUI/Blizzard_TradeSkillUI.lua#L68
 [trade-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L997
 [artifact-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemSocketInfoDocumentation.lua#L168
@@ -418,8 +441,8 @@ where possible, with corresponding callers and regression checks together.
 [bnet-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/BattleNetDocumentation.lua#L153
 [currency-tuple]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_UIPanels_Game/Vanilla/MerchantFrame.lua#L803
 [currency-alias]: https://github.com/Gethe/wow-ui-source/blob/a433729bcb12b683d7853c7a7bd3eaff3d23d642/Interface/AddOns/Blizzard_Deprecated/Deprecated_4_4_1.lua#L11
-[item-exists]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_ObjectAPI/Mainline/Item.lua#L138
-[v-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/version.txt#L1
+[item-exists]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_ObjectAPI/Mainline/Item.lua#L138
+[v-retail]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/version.txt#L1
 [v-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/version.txt#L1
 [v-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/version.txt#L1
 [v-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/version.txt#L1
@@ -431,19 +454,19 @@ where possible, with corresponding callers and regression checks together.
 [book-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_FrameXMLBase/Classic/IconDataProviderOverrides.lua#L6
 [rank-skill]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L325-L337
 
-[client-flags]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/WoW%20API%20Wrappers.lua#L2-L5
+[client-flags]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/WoW%20API%20Wrappers.lua#L2-L5
 [secret-tooltip]: https://github.com/ATTWoWAddon/AllTheThings/blob/d5d40e880cf5b47130c329f75ec0267205ea81b2/src/Modules/Tooltip.lua#L881-L908
 [secret-candidates]: https://github.com/ATTWoWAddon/AllTheThings/blob/d5d40e880cf5b47130c329f75ec0267205ea81b2/src/Modules/Tooltip.lua#L1003-L1080
 [intl-old-compare]: https://github.com/Gethe/wow-ui-source/blob/ab5cb850a3f65e742959e379c4689353a2f4549f/Interface/AddOns/Blizzard_APIDocumentationGenerated/IntlDocumentation.lua#L11-L14
-[intl-compare]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/IntlDocumentation.lua#L11-L14
-[intl-normalize]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/IntlDocumentation.lua#L291-L293
+[intl-compare]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/IntlDocumentation.lua#L11-L14
+[intl-normalize]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/IntlDocumentation.lua#L291-L293
 [intl-forever-compare]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/IntlDocumentation.lua#L11-L14
 [intl-forever-normalize]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/IntlDocumentation.lua#L291-L293
-[secret-string]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/StringUtilDocumentation.lua#L188-L206
-[secret-curve]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurveUtilDocumentation.lua#L49-L51
-[unit-guid]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitDocumentation.lua#L1241-L1253
-[unit-creature-id]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitDocumentation.lua#L1013-L1025
-[creature-guid-id]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/CreatureInfoDocumentation.lua#L50-L61
+[secret-string]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/StringUtilDocumentation.lua#L188-L206
+[secret-curve]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurveUtilDocumentation.lua#L49-L51
+[unit-guid]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitDocumentation.lua#L1241-L1253
+[unit-creature-id]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitDocumentation.lua#L1013-L1025
+[creature-guid-id]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/CreatureInfoDocumentation.lua#L50-L61
 [currency-tbc-comment]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_UIPanels_Game/TBC/MerchantFrame.lua#L832-L892
 [wiki-classic]: https://warcraft.wiki.gg/wiki/World_of_Warcraft_API/Classic
 [recipe-era-comment]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_FrameXML/Classic/AlertFrameSystems.lua#L911-L935
@@ -455,15 +478,27 @@ where possible, with corresponding callers and regression checks together.
 [dec10-ptr2-spell-event]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L1201-L1212
 [dec10-ptr2-text-event]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L1226-L1233
 [dec10-ptr2-fullname]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitDocumentation.lua#L1234-L1248
-[dec10-name-call]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/Classes/CharacterClass.lua#L257-L264
-[dec10-social-call]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/Modules/Social.lua#L17-L40
-[dec10-secret-guard]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/Modules/Tooltip.lua#L932-L942
-[dec10-secret-abort]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/Modules/Tooltip.lua#L1193-L1227
-[dec10-guid-flag]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/WoW%20API%20Wrappers.lua#L2-L8
-[dec10-guid-tooltip]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/Modules/Tooltip.lua#L1284-L1302
-[dec10-guid-setting]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/src/Settings/Pages/Interface%20-%20Information.lua#L1787-L1797
-[dec10-att-toc]: https://github.com/ATTWoWAddon/AllTheThings/blob/ec8da4e62316d8f9a26ff6e826e1f56613937228/AllTheThings.toc#L6
+[dec10-name-call]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Classes/CharacterClass.lua#L257-L264
+[dec10-social-call]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Modules/Social.lua#L17-L40
+[dec10-secret-guard]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Modules/Tooltip.lua#L932-L942
+[dec10-secret-abort]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Modules/Tooltip.lua#L1193-L1227
+[dec10-guid-flag]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/WoW%20API%20Wrappers.lua#L2-L8
+[dec10-guid-tooltip]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Modules/Tooltip.lua#L1284-L1302
+[dec10-guid-setting]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Settings/Pages/Interface%20-%20Information.lua#L1787-L1797
+[dec10-att-toc]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/AllTheThings.toc#L6
 [dec10-ptr2-intl]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/IntlDocumentation.lua#L11-L14
 [v-ptr2]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/version.txt#L1
 [book-ptr2]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L486
 [dec10-ptr2-mixin]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_ObjectAPI/Mainline/Spell.lua#L62-L85
+[profile-spec-select]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Settings/Settings.lua#L801-L809
+[profile-spec-list]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Settings/Pages/Profiles.lua#L246-L257
+[live-spec-count]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_DeprecatedSpecialization/Deprecated_Specialization_Standard.lua#L4-L16
+[live-spec-info-for-class]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationSharedDocumentation.lua#L1-L24
+[ptr-tooltip-text]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameAPITooltipDocumentation.lua#L120-L138
+[live-tooltip-text]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameAPITooltipDocumentation.lua#L120-L133
+[att-tooltip-text]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/base.lua#L611-L619
+[att-style-tooltip-text]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Settings/Pages/Features%20-%20Windows.lua#L203-L211
+[dec12-live]: https://github.com/Gethe/wow-ui-source/compare/80b603e11a77e36327fa890584004bc3eb3a6f6c...ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32
+[auction-vendor-price]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/UI/Windows/Auctions.lua#L313-L319
+[att-open-chat-callback]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Settings/Pages/Features%20-%20Commands.lua#L118-L127
+[ptr-protected-widget-check]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/RestrictedActionsDocumentation.lua#L11-L26
