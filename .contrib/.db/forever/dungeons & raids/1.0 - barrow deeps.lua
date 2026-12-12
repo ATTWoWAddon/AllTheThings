@@ -90,6 +90,8 @@ instanceroot(78790, {	-- Barrow Deeps
 			i(278616),	-- Winterhide Cinch
 		}),
 		n(ZONE_DROPS, {
+			i(279297),	-- Formula: Libram of Infusion (RECIPE!)
+			i(279317),	-- Pattern: Rime-encrusted Boots (RECIPE!)
 			i(275985, {	-- Unsullied Owl Statuette (QS!)
 				crs = { 260152 },	-- Frost Elemental
 			}),

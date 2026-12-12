@@ -316,6 +316,10 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278427),	-- Worldspine Maul
 			},
 		}),
+		n(ZONE_DROPS, {
+			i(279297),	-- Formula: Libram of Infusion (RECIPE!)
+			i(279317),	-- Pattern: Rime-encrusted Boots (RECIPE!)
+		}),
 		--[[
 		e(, {	--
 			creatureID = ,	--

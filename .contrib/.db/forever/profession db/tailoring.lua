@@ -386,6 +386,7 @@ i(19216, 23664);	-- Argent Boots
 i(19217, 23665);	-- Argent Shoulders
 i(19215, 23662);	-- Wisdom of the Timbermaw
 i(19218, 23663);	-- Mantle of the Timbermaw
+i(279317, 1306542);	-- Rime-encrusted Boots
 --- UNSURE ---
 --[[
 -- unknown
@@ -411,8 +412,6 @@ r(1306543),	-- Fel Cape
 r(1306544),	-- Cloak of Earth and Sky
 i(279316),	-- Pattern: Mana-infused Cord
 r(1306541),	-- Mana-infused Cord
-i(279317),	-- Pattern: Rime-encrusted Boots
-r(1306542),	-- Rime-encrusted Boots
 i(279315),	-- Pattern: Robes of Fiery Devastation
 r(1306540),	-- Robes of Fiery Devastation
 --- UNRELEASED CONTENT ---

@@ -6967,7 +6967,6 @@ i(279046),	-- Cracked Crab Pincer
 i(279215),	-- Monster - Bow, Skyborne
 i(279295),	-- Formula: Torch of Light
 i(279296),	-- Formula: Steadfast Libram
-i(279297),	-- Formula: Libram of Infusion
 i(279298),	-- Formula: Totem of Urgency
 i(279299),	-- Formula: Idol of Swiftness
 i(279300),	-- Formula: Idol of the Ursine Twins
@@ -6987,7 +6986,6 @@ i(279313),	-- Plans: Heavy Thorium Gauntlets
 i(279314),	-- Plans: Azerothium Legplates
 i(279315),	-- Pattern: Robes of Fiery Devastation
 i(279316),	-- Pattern: Mana-infused Cord
-i(279317),	-- Pattern: Rime-encrusted Boots
 i(279318),	-- Pattern: Fel Cape
 i(279319),	-- Pattern: Cloak of Earth and Sky
 i(279320),	-- Pattern: Felblood Soul Bag

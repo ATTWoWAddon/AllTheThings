@@ -70,7 +70,6 @@ r(1248515),	-- Greater Eternal Wand
 r(1277781),	--
 r(1306520),	-- Torch of Light
 r(1306521),	-- Steadfast Libram
-r(1306522),	-- Libram of Infusion
 r(1306523),	-- Totem of Urgency
 r(1306524),	-- Idol of Swiftness
 r(1306525),	-- Idol of the Ursine Twins
@@ -131,7 +130,6 @@ r(1248515),	-- Greater Eternal Wand
 r(1277781),	--
 r(1306520),	-- Torch of Light
 r(1306521),	-- Steadfast Libram
-r(1306522),	-- Libram of Infusion
 r(1306523),	-- Totem of Urgency
 r(1306524),	-- Idol of Swiftness
 r(1306525),	-- Idol of the Ursine Twins
