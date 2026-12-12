@@ -269,6 +269,32 @@ do
 					end
 				end
 			end
+		elseif app.IsForever and C_SpellBook and C_SpellBook.GetSpellBookItemInfo and C_SpellBook.GetSpellBookSkillLineInfo then
+			-- Forever's spellbook only lists the highest known rank of each spell (e.g. Maul "Rank 7"),
+			-- so record that rank so the lower ranks in the database count as known too
+			local GetSpellBookItemInfo, GetSpellBookSkillLineInfo = C_SpellBook.GetSpellBookItemInfo, C_SpellBook.GetSpellBookSkillLineInfo
+			local bank = Enum and Enum.SpellBookSpellBank and Enum.SpellBookSpellBank.Player or 0
+			for skillLineIndex=1,(C_SpellBook.GetNumSpellBookSkillLines() or 0) do
+				local skillLine = GetSpellBookSkillLineInfo(skillLineIndex)
+				if skillLine and skillLine.itemIndexOffset and skillLine.numSpellBookItems then
+					local offset = skillLine.itemIndexOffset
+					for spellIndex=offset+1,offset+skillLine.numSpellBookItems do
+						local info = GetSpellBookItemInfo(spellIndex, bank)
+						local spellID, spellName = info and info.spellID, info and info.name
+						if spellID and spellName and not info.isOffSpec then
+							local currentSpellRank = SpellRankByID[spellID] or tonumber(info.subName and info.subName:match("(%d+)"))
+							if currentSpellRank then
+								saved[spellID] = true
+								local rankedSpell = RankedSpellNames[spellName];
+								rankedSpell[currentSpellRank] = spellID;
+								if (rankedSpell.max or 0) < currentSpellRank then
+									rankedSpell.max = currentSpellRank;
+								end
+							end
+						end
+					end
+				end
+			end
 		end
 
 		if UsesSpellRanks then
