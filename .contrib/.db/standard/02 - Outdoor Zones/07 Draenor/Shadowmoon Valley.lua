@@ -279,6 +279,10 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 						isDaily = true,
 						_drop = { "g" },	-- Drops Polished Pet Charm
 						groups = {
+							objective(1, {	-- 0/1 Defeat Ashlei
+								provider = { "n", 87124 },	-- Ashlei <Grand Master Pet Tamer>
+								coord = { 50.0, 31.2, DRAENOR_SHADOWMOON_VALLEY },
+							}),
 							-- #if BEFORE 10.2.5
 							i(116415, {	-- Shiny Pet Charm
 								timeline = { REMOVED_10_2_5 },
@@ -296,8 +300,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 35.4, 36.8, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
-					o(223508, {	-- Star Reading
-						i(112385),	-- Star Reading (QI!)
+					objective(1, {	-- 0/5 Star Reading
+						providers = {
+							{ "i", 112385 },	-- Star Reading
+							{ "o", 223508 },	-- Star Reading
+						},
 					}),
 				},
 			}),
@@ -306,16 +313,46 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 72623,	-- Delas Moonfang
 				coord = { 29.4, 24.6, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Fel-cursed creature killed
+						providers = {
+							{ "n", 72785 },	-- Twisted Ancient
+							{ "n", 73101 },	-- Cursed Wolf
+							{ "n", 73805 },	-- Corrupted Toad
+						},
+						coords = {
+							{ 26.0, 18.0, DRAENOR_SHADOWMOON_VALLEY },
+							{ 21.4, 31.6, DRAENOR_SHADOWMOON_VALLEY },
+							{ 23.2, 20.8, DRAENOR_SHADOWMOON_VALLEY },
+						},
+					}),
+				},
 			}),
 			q(33077, {	-- A Grandmother's Remedy
 				qg = 71641,	-- Old Loola
 				coord = { 41.2, 55.0, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Vial of Toad Juice
+						provider = { "i", 110723 },	-- Vial of Toad Juice
+					}),
+				},
 			}),
 			q(33419, {	-- A Matter of Life and Death
 				qg = 70902,	-- Roona
 				coord = { 60.3, 30.5, 540 },	-- Bloodthorn Cave
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Arekk saved
+						provider = { "n", 78890 },	-- Arekk
+					}),
+					objective(2, {	-- 0/1 Diaani saved
+						provider = { "n", 78889 },	-- Diaani
+					}),
+					objective(3, {	-- 0/1 Zuulo saved
+						provider = { "n", 78891 },	-- Zuulo
+					}),
+				},
 			}),
 			q(33082, {	-- Ancestor's Memory
 				sourceQuest = 33586,	-- Chasing Shadows
@@ -336,8 +373,10 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				requireSkill = FISHING,
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Eventide Fishing Journal (Provided)
+						provider = { "i", 114875 },	-- Eventide Fishing Journal (Provided)
+					}),
 					garrisonBuilding(64),	-- Fishing Shack
-					i(114875),	-- Eventide Fishing Journal (PQI!)
 					i(248335, {	-- Stormwind Wooden Stool (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),
@@ -348,18 +387,48 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 80727,	-- Rangari Arepheon
 				coord = { 53.7, 57.2, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Rangari Arepheon
+						provider = { "n", 80781 },	-- Rangari Arepheon
+						coord = { 55.6, 72.0, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(34995, {	-- Botani Beatdown
 				sourceQuest = 33788,	-- Cooking With Unstable Herbs
 				qg = 80865,	-- Tarenar Sunstrike
 				coord = { 53.7, 57.2, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Blademoon Botani slain
+						providers = {
+							{ "n", 80606 },	-- Blademoon Botani
+							{ "n", 80766 },	-- Botani Bloomkeeper
+						},
+						coords = {
+							{ 56.6, 70.4, DRAENOR_SHADOWMOON_VALLEY },
+							{ 55.0, 68.2, DRAENOR_SHADOWMOON_VALLEY },
+						},
+					}),
+				},
 			}),
 			q(33331, {	-- Captured Critters
 				sourceQuest = 33263,	-- Gloomshade Grove
 				qg = 77270,	-- Captured Critter
 				coord = { 46.2, 15.9, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Captured Critters
+						providers = {
+							{ "n", 73973 },	-- Captured Critter
+							{ "n", 77270 },	-- Captured Critter
+						},
+						coords = {
+							{ 45.0, 16.8, DRAENOR_SHADOWMOON_VALLEY },
+							{ 46.2, 15.8, DRAENOR_SHADOWMOON_VALLEY },
+						},
+					}),
+				},
 			}),
 			q(33062, {	-- Catching His Eye
 				sourceQuests = {
@@ -369,6 +438,12 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 77184,	-- Archmage Khadgar
 				coord = { 29.2, 25.7, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 All-Seeing Eye captured
+						provider = { "n", 72783 },	-- All-Seeing Eye
+						coord = { 21.8, 16.0, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(33586, {	-- Chasing Shadows
 				sourceQuests = {
@@ -385,6 +460,15 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 55.9, 32.6, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Locate the Missing Wagon
+						provider = { "n", 81956 },	-- Find Wagon [INTERNAL ONLY]
+					}),
+					objective(2, {	-- 0/1 Defend the Camp
+						provider = { "n", 81957 },	-- Defend Camp [INTERNAL ONLY]
+					}),
+					objective(3, {	-- 0/1 Escort the Laborers
+						provider = { "n", 81958 },	-- Escort the Laborers [INTERNAL ONLY]
+					}),
 					i(117499),	-- Lunarlight Plate Stompers
 					i(117500),	-- Lunartanned Boots
 					i(117497),	-- Moonchain Boots
@@ -396,12 +480,38 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 77417,	-- Image of Archmage Khadgar
 				coord = { 19.0, 28.5, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/20 Gul'var orc slain
+						providers = {
+							{ "n", 77517 },	-- Lesser Warlock <Shadow Council>
+							{ "n", 77518 },	-- Shadow Warrior <Shadow Council>
+							{ "n", 77522 },	-- Gul'var Peon <Shadow Council>
+						},
+						coords = {
+							{ 20.2, 30.4, DRAENOR_SHADOWMOON_VALLEY },
+							{ 18.2, 24.8, DRAENOR_SHADOWMOON_VALLEY },
+						},
+					}),
+				},
 			}),
 			q(33269, {	-- Cleaning Up Gul'var
 				sourceQuest = 33112,	-- Ominous Portents
 				qg = 72637,	-- Cordana Felsong
 				coord = { 29.2, 25.6, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/20 Gul'var orc slain
+						providers = {
+							{ "n", 77517 },	-- Lesser Warlock <Shadow Council>
+							{ "n", 77518 },	-- Shadow Warrior <Shadow Council>
+							{ "n", 77522 },	-- Gul'var Peon <Shadow Council>
+						},
+						coords = {
+							{ 20.2, 30.4, DRAENOR_SHADOWMOON_VALLEY },
+							{ 18.2, 24.8, DRAENOR_SHADOWMOON_VALLEY },
+						},
+					}),
+				},
 			}),
 			q(33905, {	-- Closing the Door
 				sourceQuest = 33075,	-- A Hero's Welcome
@@ -417,12 +527,22 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 76204,	-- Fiona
 				coord = { 53.6, 57.2, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(3, {	-- 0/1 Use the elixir on Gidwin
+						provider = { "n", 80862 },	-- Gidwin Goldbraids
+						coord = { 53.6, 57.2, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(44488, {	-- Cursed Tome
 				provider = { "o", 258980 },	-- Cursed Tome
 				coord = { 37.6, 59.3, DRAENOR_SHADOWMOON_VALLEY },
 				lvl = 110,
-				groups = { i(141361) },	-- Cursed Tome (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Cursed Tome (Provided)
+						provider = { "i", 141361 },	-- Cursed Tome (Provided)
+					}),
+				},
 			}),
 			q(33765, {	-- Dark Enemies
 				sourceQuest = 33075,	-- A Hero's Welcome
@@ -430,6 +550,10 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 45.9, 38.9, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/8 Shadowmoon Voidmancer slain
+						provider = { "n", 80162 },	-- Shadowmoon Voidmancer
+						coord = { 51.8, 32.8, DRAENOR_SHADOWMOON_VALLEY },
+					}),
 					i(113145),	-- Karabor Guardian Gorget
 					i(113146),	-- Karabor Sage Pendant
 					i(113147),	-- Rangari Luck Charm
@@ -454,6 +578,13 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 46.3, 38.6, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Enter the Waning Crescent
+						provider = { "n", 82283 },	-- Darkness Falls: Find Waning Crescent
+					}),
+					objective(3, {	-- 0/1 Ner'zhul defeated
+						provider = { "n", 76172 },	-- Ner'zhul <Warlord of the Shadowmoon Clan>
+						coord = { 51.8, 46.2, DRAENOR_SHADOWMOON_VALLEY },
+					}),
 					i(113176),	-- Karabor Anchorite Cudgel
 					i(113172),	-- Karabor Arcanist Wand
 					i(113173),	-- Karabor Honor Guard Mace
@@ -473,6 +604,22 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				},
 				qg = 83494,	-- Darktide Pilferer
 				coord = { 59.0, 82.2, DRAENOR_SHADOWMOON_VALLEY },
+				groups = {
+					objective(1, {	-- 0/5 Darktide Pilferer slain
+						provider = { "n", 78148 },	-- Darktide Pilferer <Blackfuse Company>
+						coord = { 61.8, 94.8, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(2, {	-- 0/5 Darktide Engineer slain
+						providers = {
+							{ "n", 78339 },	-- Darktide Engineer <Blackfuse Company>
+							{ "n", 78999 },	-- Darktide Engineer <Blackfuse Company>
+						},
+						coords = {
+							{ 58.6, 84.4, DRAENOR_SHADOWMOON_VALLEY },
+							{ 59.6, 94.4, DRAENOR_SHADOWMOON_VALLEY },
+						},
+					}),
+				},
 			}),
 			q(34781, {	-- Defenstrations
 				icon = 132785,
@@ -480,6 +627,20 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				provider = { "o", 230933 },	-- Defense Pylon Central Control Console
 				coord = { 56.9, 34.6, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Shadowmoon invaders slain
+						providers = {
+							{ "n", 82111 },	-- Shadowmoon Raider
+							{ "n", 82112 },	-- Shadowmoon Dark Priestess
+							{ "n", 82275 },	-- Shadowmoon Dark Zealot
+						},
+						coords = {
+							{ 56.0, 34.2, DRAENOR_SHADOWMOON_VALLEY },
+							{ 56.2, 34.4, DRAENOR_SHADOWMOON_VALLEY },
+							{ 55.2, 34.0, DRAENOR_SHADOWMOON_VALLEY },
+						},
+					}),
+				},
 			}),
 			q(34786, {	-- Engorged Goren
 				sourceQuest = 34785,	-- Hataaru, the Artificer
@@ -487,6 +648,13 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 61.8, 29.1, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/20 Crystallized Goren Scale
+						provider = { "i", 112738 },	-- Crystallized Goren Scale
+						crs = {
+							81156,	-- Crystalmaw Goren
+							81157,	-- Crystalmaw Spitter
+						},
+					}),
 					i(113155),	-- Karabor Honor Guard Seal
 					i(113156),	-- Karabor Sage Signet
 					i(113157),	-- Rangari Initiate Ring
@@ -520,6 +688,12 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 37.4, 72.6, DRAENOR_SHADOWMOON_VALLEY },
 				requireSkill = ENCHANTING,
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Free Deema
+						provider = { "n", 84961 },	-- Deema
+						coord = { 35.6, 72.2, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(36185, {	-- Fair Trade
 				sourceQuest = 36177,	-- Friendly Competition
@@ -540,6 +714,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				groups = appendGroups(DRAENOR_BLACKSMITHING, {
 					i(111813),	-- The Forge, Level 1
 				}),
+				groups = {
+					objective(1, {	-- 0/1 Duna Found
+						provider = { "n", 85114 },	-- Duna
+					}),
+				},
 			}),
 			q(34582, {	-- Finding a Foothold
 				sourceQuests = {
@@ -565,18 +744,54 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 76204,	-- Fiona
 				coord = { 53.5, 57.2, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Riverbeast Heart
+						provider = { "i", 108394 },	-- Riverbeast Heart
+						crs = {
+							75468,	-- Twilight Riverbeast
+							83455,	-- Twilight Riverbeast
+						},
+					}),
+					objective(2, {	-- 0/2 Swamplighter Venom
+						provider = { "i", 108395 },	-- Swamplighter Venom
+						coord = { 55.2, 74.8, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 82371,	-- Swamplighter Drone
+					}),
+					objective(3, {	-- 0/4 Riotvine
+						provider = { "i", 108396 },	-- Riotvine
+						coord = { 52.4, 62.2, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 82427,	-- Riot Blossom
+					}),
+					objective(4, {	-- 0/3 Moonlit Herb
+						provider = { "i", 108409 },	-- Moonlit Herb
+					}),
+				},
 			}),
 			q(33114, {	-- Forging the Soul Trap
 				sourceQuest = 33168,	-- Heart On Fire
 				qg = 77417,	-- Image of Archmage Khadgar
 				coord = { 19.1, 28.5, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				qi = 109224,	-- Gul'var Soul Shards (PQI!)
+				groups = {
+					objective(1, {	-- 0/1 Gul'dan's Soul Trap
+						provider = { "i", 109225 },	-- Gul'dan's Soul Trap
+					}),
+				},
 			}),
 			q(34847, {	-- Forbidden Love
 				qg = 77211,	-- Dulga
 				coord = { 46.1, 25.5, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Dol'mak slain
+						provider = { "n", 80250 },	-- Dol'mak
+						coord = { 48.0, 14.8, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(3, {	-- 0/1 Dark Apparition slain
+						provider = { "n", 76295 },	-- Dark Apparition
+						coord = { 48.0, 15.0, DRAENOR_SHADOWMOON_VALLEY },
+					}),
 					i(113158),	-- Dol'mak's Lucky Charm
 					i(113162),	-- Kral'za's Resolve
 					i(113160),	-- Moonstone Luck Totem
@@ -588,7 +803,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 53.4, 57.2, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
-					o(231152, {	-- Youthvine
+					objective(1, {	-- 0/5 Youngroot
+						providers = {
+							{ "i", 112328 },	-- Youngroot
+							{ "o", 231152 },	-- Youthvine
+						},
 						coords = {
 							{ 53.9, 69.5, DRAENOR_SHADOWMOON_VALLEY },
 							{ 54.2, 71.2, DRAENOR_SHADOWMOON_VALLEY },
@@ -599,7 +818,6 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 							{ 55.5, 70.0, DRAENOR_SHADOWMOON_VALLEY },
 							{ 55.5, 71.0, DRAENOR_SHADOWMOON_VALLEY },
 						},
-						groups = { i(112328) },	-- Youngroot (QI!)
 					}),
 				},
 			}),
@@ -609,6 +827,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 					{ "o", 229314 },	-- Goblin Mind Control Device
 				},
 				coord = { 59.8, 94.4, DRAENOR_SHADOWMOON_VALLEY },
+				groups = {
+					objective(1, {	-- 0/5 Free the minds of Controlled Rylaks
+						provider = { "i", 110447 },	-- Rylak Mind Controller
+					}),
+				},
 			}),
 			q(34788, {	-- Friend of the Exarchs
 				description = "You can only pick one of these followers per character.",
@@ -617,6 +840,9 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 62.5, 26.2, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Choose a Follower
+						provider = { "n", 83451 },	-- Follower Chosen [INTERNAL ONLY]
+					}),
 					follower(184),	-- Apprentice Artificer Andren
 					follower(185),	-- Rangari Chel
 					follower(186),	-- Vindicator Onaala
@@ -628,6 +854,22 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 44.2, 40.9, DRAENOR_SHADOWMOON_VALLEY },
 				requireSkill = LEATHERWORKING,
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Shadowmoon Hides
+						provider = { "i", 114900 },	-- Shadowmoon Hides
+						crs = {
+							75483,	-- Shaded Plainstalker
+							82308,	-- Shadowmoon Stalker
+						},
+					}),
+					objective(2, {	-- 0/3 Silverwing Talon
+						provider = { "i", 114901 },	-- Silverwing Talon
+						crs = {
+							82175,	-- Silverwing Kaliri
+							82354,	-- Seacliff Kaliri
+						},
+					}),
+				},
 			}),
 			q(37332, {	-- Fungal Bundle
 				providers = {
@@ -639,6 +881,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 					{ 57.4, 21.6, DRAENOR_SHADOWMOON_VALLEY },
 				},
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Curious Growth (Provided)
+						provider = { "i", 119317 },	-- Curious Growth (Provided)
+					}),
+				},
 			}),
 			q(34784, {	-- Fun with Fungus
 				sourceQuest = 34783,	-- Naielle, the Rangari
@@ -652,6 +899,10 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 47.0, 14.4, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 King Deathbloom slain
+						provider = { "n", 73888 },	-- King Deathbloom
+						coord = { 35.6, 19.8, DRAENOR_SHADOWMOON_VALLEY },
+					}),
 					i(113151),	-- Lightly Perforated Chestplate
 					i(113153),	-- Podling-Husk Tunic
 					i(113154),	-- Podling Vineweave Robe
@@ -664,6 +915,10 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 55.6, 72.0, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Blooming Genesaur slain
+						provider = { "n", 80662 },	-- Blooming Genesaur
+						coord = { 56.0, 73.0, DRAENOR_SHADOWMOON_VALLEY },
+					}),
 					i(107310),	-- Karabor Honor Guard Gauntlets
 					i(107861),	-- Karabor Sage Gloves
 					i(107305),	-- Karabor Skirmisher Gloves
@@ -675,18 +930,71 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 79966,	-- Lost Packmule
 				coord = { 39.5, 29.8, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Speak with Phlox
+						provider = { "n", 74667 },	-- Phlox
+						coord = { 39.2, 25.6, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(3, {	-- 0/1 Investigate the Pond
+						provider = { "o", 224229 },	-- Alliance Sword
+						coord = { 39.5, 22.8, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(4, {	-- 0/1 Speak with Phlox
+						provider = { "n", 74681 },	-- Phlox
+						coord = { 39.6, 22.8, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(5, {	-- 0/1 Investigate the Field
+						provider = { "o", 223720 },	-- Alliance Shield
+						coord = { 39.8, 20.1, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(6, {	-- 0/1 Speak with Phlox
+						provider = { "n", 74686 },	-- Phlox
+						coord = { 39.8, 20.0, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(8, {	-- 0/1 Speak with Phlox
+						provider = { "n", 74687 },	-- Phlox
+						coord = { 41.8, 18.0, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(10, {	-- 0/1 Phlox slain
+						provider = { "n", 74244 },	-- Phlox
+						coord = { 47.0, 14.8, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(33080, {	-- Going Undercover
 				sourceQuest = 33072,	-- Into Twilight
 				qg = 73425,	-- Rangari Veka
 				coord = { 40.6, 54.9, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Obtain orc disguise from Sylene
+						provider = { "n", 73106 },	-- Sylene
+						coord = { 40.6, 54.6, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(6, {	-- 0/1 Sylene's Amulet of Illusion
+						provider = { "i", 107076 },	-- Sylene's Amulet of Illusion
+					}),
+				},
 			}),
 			q(33793, {	-- Harbingers of the Void
 				sourceQuest = 34043,	-- Darkest Night
 				qg = 81176,	-- Rangari Saa'to
 				coord = { 35.7, 36.8, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Essence of Shadow slain
+						provider = { "n", 76209 },	-- Essence of Shadow
+						coord = { 34.0, 43.4, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(2, {	-- 0/1 Essence of Darkness slain
+						provider = { "n", 74519 },	-- Essence of Darkness
+						coord = { 31.4, 39.2, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(3, {	-- 0/1 Essence of Anguish slain
+						provider = { "n", 76210 },	-- Essence of Anguish
+						coord = { 34.8, 45.2, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(34785, {	-- Hataaru, the Artificer
 				sourceQuest = 34782,	-- The Exarch Council
@@ -699,6 +1007,13 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 77417,	-- Image of Archmage Khadgar
 				coord = { 19.1, 28.5, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Fiery Heart
+						provider = { "i", 109205 },	-- Fiery Heart
+						coord = { 17.8, 27.4, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 77488,	-- Krosnis
+					}),
+				},
 			}),
 			heroscall(q(49562, {	-- Hero's Call: Shadowmoon Valley! (Draenor)
 				description = "After the 'Assault on the Dark Portal' scenario, turn in quest 'Step Three: Prophet!' without accepting the following quest, then visit a Hero's Call Board to pick this quest up.",
@@ -716,6 +1031,12 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				groups = appendGroups(DRAENOR_TAILORING, {
 					i(111816),	-- Tailoring Emporium, Level 1
 				}),
+				groups = {
+					objective(1, {	-- 0/1 Hexweave Swatch Created
+						provider = { "o", 236615 },	-- Flytrap Ichor
+						coord = { 58.2, 26.6, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(33813, {	-- In Need of a Hero
 				sourceQuest = 33070,	-- Think of the Children! (must have picked up)
@@ -723,9 +1044,12 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 52.0, 32.7, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
-					o(230883, {	-- Draenei Bucket
+					objective(4, {	-- 0/1 Draenei Bucket
+						providers = {
+							{ "i", 111908 },	-- Draenei Bucket
+							{ "o", 230883 },	-- Draenei Bucket
+						},
 						coord = { 51.9, 32.4, DRAENOR_SHADOWMOON_VALLEY },
-						groups = { i(111908) },	-- Draenei Bucket (QI!)
 					}),
 				},
 			}),
@@ -734,6 +1058,20 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 77282,	-- Prophet Velen
 				coord = { 35.7, 36.8, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Doorway opened
+						provider = { "i", 112386 },	-- Fragment of Anguish
+					}),
+					objective(2, {	-- 0/1 Mark of Darkness deactivated
+						provider = { "n", 80741 },	-- Mark of Darkness
+					}),
+					objective(3, {	-- 0/1 Mark of Shadows deactivated
+						provider = { "n", 80742 },	-- Mark of Shadow
+					}),
+					objective(4, {	-- 0/1 Mark of Anguish deactivated
+						provider = { "n", 80743 },	-- Mark of Anguish
+					}),
+				},
 			}),
 			q(33072, {	-- Into Twilight
 				sourceQuest = 34019,	-- Shadows Awaken
@@ -746,18 +1084,42 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 80075,	-- Exarch Hataaru
 				coord = { 56.2, 32.6, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Carry crystal to primary pylon
+						provider = { "n", 80086 },	-- Primary Pylon
+						coord = { 56.2, 32.8, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(2, {	-- 0/1 Carry crystal to secondary pylon
+						provider = { "n", 80148 },	-- Secondary Pylon
+						coord = { 56.6, 33.2, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(3, {	-- 0/1 Carry crystal to tertiary pylon
+						provider = { "n", 80149 },	-- Tertiary Pylon
+						coord = { 56.2, 33.4, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(34876, {	-- Loola's Lost Love
 				qg = 71641,	-- Old Loola
 				coord = { 41.2, 55.0, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Loose Mud searched
+						provider = { "o", 230952 },	-- Loose Mud
+						coord = { 45.5, 48.9, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(34836, {	-- Lunarblossom
 				qg = 80248,	-- Zukaza
 				coord = { 46.3, 25.3, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
-					o(230901, {	-- Lunarblossom
+					objective(1, {	-- 0/5 Lunarblossom
+						providers = {
+							{ "i", 111937 },	-- Lunarblossom
+							{ "o", 230901 },	-- Lunarblossom
+						},
 						coords = {
 							{ 48.2, 13.8, DRAENOR_SHADOWMOON_VALLEY },
 							{ 49.2, 14.4, DRAENOR_SHADOWMOON_VALLEY },
@@ -774,7 +1136,6 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 							{ 51.1, 22.4, DRAENOR_SHADOWMOON_VALLEY },
 							{ 51.5, 19.4, DRAENOR_SHADOWMOON_VALLEY },
 						},
-						groups = { i(111937) },	-- Lunarblossom (QI!)
 					}),
 				},
 			}),
@@ -784,6 +1145,13 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 26.9, 6.6, DRAENOR_SHADOWMOON_VALLEY },
 				requireSkill = FISHING,
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Moonshell Claw
+						provider = { "i", 114873 },	-- Moonshell Claw
+						coord = { 27.0, 6.4, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 84341,	-- Moonshell Crawler
+					}),
+				},
 			}),
 			q(34783, {	-- Naielle, The Rangari
 				sourceQuest = 34782,	-- The Exarch Council
@@ -807,6 +1175,22 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 81176,	-- Rangari Saa'to
 				coord = { 35.7, 36.8, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Shadowmoon forces slain
+						providers = {
+							{ "n", 74373 },	-- Shadowmoon Voidaxe
+							{ "n", 74374 },	-- Shadowmoon Voidclaw
+							{ "n", 80787 },	-- Shadowmoon Prophet
+							{ "n", 80788 },	-- Shadowmoon Necrolyte
+						},
+						coords = {
+							{ 28.4, 39.4, DRAENOR_SHADOWMOON_VALLEY },
+							{ 34.2, 42.6, DRAENOR_SHADOWMOON_VALLEY },
+							{ 33.8, 43.0, DRAENOR_SHADOWMOON_VALLEY },
+							{ 33.6, 39.8, DRAENOR_SHADOWMOON_VALLEY },
+						},
+					}),
+				},
 			}),
 			q(36315, {	-- Oru'kai's Staff
 				sourceQuest = 36313,	-- Failed Apprentice
@@ -814,7 +1198,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 35.6, 72.2, DRAENOR_SHADOWMOON_VALLEY },
 				requireSkill = ENCHANTING,
 				races = ALLIANCE_ONLY,
+				qi = 115372,	-- Oru'kai's Ember Ring (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Oru'kai's Staff
+						provider = { "i", 115290 },	-- Oru'kai's Staff
+					}),
 					DRAENOR_ENCHANTING,
 					i(111817),	-- Enchanter's Study, Level 1
 				},
@@ -824,6 +1212,20 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 76204,	-- Fiona
 				coord = { 53.6, 57.2, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Cure Rimblat
+						provider = { "n", 80894 },	-- Rimblat Earthshatter <The Earthen Ring>
+						coord = { 55.0, 68.2, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(2, {	-- 0/1 Cure Argus
+						provider = { "n", 80903 },	-- Argus Highbeacon <The Argent Crusade>
+						coord = { 56.6, 70.4, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(3, {	-- 0/1 Cure Talren
+						provider = { "n", 80906 },	-- Talren Highbeacon <Argent Crusade>
+						coord = { 54.2, 70.8, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(36201, {	-- Proving Your Worth
 				sourceQuest = 36199,	-- Moonshell Claws
@@ -831,18 +1233,48 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 26.9, 6.6, DRAENOR_SHADOWMOON_VALLEY },
 				requireSkill = FISHING,
 				races = ALLIANCE_ONLY,
+				qi = 114874,	-- Moonshell Claw Bait (PQI!)
+				groups = {
+					objective(1, {	-- 0/5 Shadow Sturgeon
+						provider = { "i", 114876 },	-- Shadow Sturgeon
+					}),
+				},
 			}),
 			q(34806, {	-- Prune the Podlings
 				sourceQuest = 33263,	-- Gloomshade Grove
 				qg = 74547,	-- Ryan Metcalf
 				coord = { 47.0, 14.4, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Podlings slain
+						providers = {
+							{ "n", 72829 },	-- Podling Bopper
+							{ "n", 74149 },	-- Podling Tender
+							{ "n", 74681 },	-- Phlox
+							{ "n", 76262 },	-- Podling Squirt
+							{ "n", 74146 },	-- Podling Nibbler
+							{ "n", 74150 },	-- Podling Trapper
+							{ "n", 74686 },	-- Phlox
+							{ "n", 76273 },	-- Podling Nibbler
+							{ "n", 74147 },	-- Podling Spitter
+							{ "n", 74244 },	-- Phlox
+							{ "n", 74687 },	-- Phlox
+							{ "n", 80625 },	-- Weedling
+						},
+					}),
+				},
 			}),
 			q(34897, {	-- Rangari Roundup
 				description = "You need to be close to Rangari Navra before quest shows up on mini-map.",
 				qg = 80378,	-- Rangari Navra
 				coord = { 43.6, 51.6, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Hidden Rangari Found
+						provider = { "n", 80387 },	-- Hidden Rangari
+						coord = { 44.6, 51.2, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(36409, {	-- Restoration
 				sourceQuest = 36408,	-- A Power Lost
@@ -853,12 +1285,23 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				groups = appendGroups(DRAENOR_JEWELCRAFTING, {
 					i(111814),	-- Gem Boutique, Level 1
 				}),
+				groups = {
+					objective(1, {	-- 0/1 Empowered Crystal
+						provider = { "i", 115516 },	-- Empowered Crystal
+						coord = { 50.4, 20.2, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 85394,	-- Morakh Chillwhisper
+					}),
+				},
 			}),
 			q(34996, {	-- Rotting Riverbeasts
 				qg = 80859,	-- Rangari Duula
 				coord = { 52.6, 59.6, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/5 Blooming Mandragora slain
+						provider = { "n", 80752 },	-- Blooming Mandragora
+						coord = { 51.4, 63.0, DRAENOR_SHADOWMOON_VALLEY },
+					}),
 					i(113239),	-- Blademoon Chain Leggings
 					i(113237),	-- Blademoon Leggings
 					i(113240),	-- Blademoon Plate Legguards
@@ -880,6 +1323,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 72623,	-- Delas Moonfang
 				coord = { 29.4, 24.5, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Chunk of Lunar Rock
+						provider = { "i", 102491 },	-- Chunk of Lunar Rock
+					}),
+				},
 			}),
 			q(34019, {	-- Shadows Awaken
 				sourceQuests = {
@@ -891,6 +1339,10 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 49.1, 38.6, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Karnoth slain
+						provider = { "n", 75043 },	-- Karnoth <Shard of the Dark Star>
+						coord = { 49.4, 37.0, DRAENOR_SHADOWMOON_VALLEY },
+					}),
 					i(107313),	-- Karabor Honor Guard Girdle
 					i(107318),	-- Karabor Sage Cord
 					i(107308),	-- Karabor Skirmisher Belt
@@ -919,6 +1371,20 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 77184,	-- Archmage Khadgar
 				coord = { 29.2, 25.6, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Central Shrouding Stone destroyed
+						provider = { "o", 222690 },	-- Shrouding Stone
+						coord = { 23.1, 24.7, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(2, {	-- 0/1 Northern Shrouding Stone destroyed
+						provider = { "o", 227272 },	-- Shrouding Stone
+						coord = { 25.9, 15.9, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(3, {	-- 0/1 Southern Shrouding Stone destroyed
+						provider = { "o", 227271 },	-- Shrouding Stone
+						coord = { 23.8, 28.6, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(35070, {	-- Shut 'er Down
 				sourceQuest = 34785,	-- Hataaru, the Artificer
@@ -932,11 +1398,26 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 57.8, 21.6, DRAENOR_SHADOWMOON_VALLEY },
 				requireSkill = INSCRIPTION,
 				races = ALLIANCE_ONLY,
+				qi = 114989,	-- Toxin-Resistant Satchel (PQI!)
+				groups = {
+					objective(1, {	-- 0/5 Toxic Umbrafen Herbs
+						provider = { "i", 114986 },	-- Toxic Umbrafen Herbs
+						crs = {
+							82318,	-- Umbraspore Giant
+							82323,	-- Moonglow Sporebat
+						},
+					}),
+				},
 			}),
 			q(34997, {	-- Slumberbloom
 				qg = 80707,	-- Sleepy Rangari
 				coord = { 53.0, 65.3, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Destroy Slumberblooms
+						provider = { "i", 112332 },	-- Gathered Pebbles
+					}),
+				},
 			}),
 			q(36287, {	-- Snatch 'n' Grab
 				sourceQuest = 36286,	-- Transponder 047-B
@@ -947,18 +1428,45 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				groups = appendGroups(DRAENOR_ENGINEERING, {
 					i(109258),	-- Engineering Works, lvl 1
 				}),
+				groups = {
+					objective(1, {	-- 0/1 Pilfered Parts
+						provider = { "i", 115279 },	-- Pilfered Parts
+					}),
+				},
 			}),
 			q(33066, {	-- Soul Shards of Summoning
 				sourceQuest = 33112,	-- Ominous Portents
 				qg = 77184,	-- Archmage Khadgar
 				coord = { 29.2, 25.6, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Hagra's Shard
+						provider = { "i", 109186 },	-- Hagra's Shard
+						coord = { 20.8, 27.4, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 72677,	-- Fel Mistress Hagra <Shadow Council>
+					}),
+					objective(2, {	-- 0/1 Grogal's Shard
+						provider = { "i", 109187 },	-- Grogal's Shard
+						coord = { 20.8, 31.4, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 72674,	-- Grogal the Harvester <Shadow Council>
+					}),
+					objective(3, {	-- 0/1 Kurgoth's Shard
+						provider = { "i", 106986 },	-- Kurgoth's Shard
+						coord = { 18.2, 24.2, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 72647,	-- Corruptor Kurgoth <Shadow Council>
+					}),
+				},
 			}),
 			q(34789, {	-- Speaker for the Dead
 				sourceQuest = 34791,	-- Warning the Exarchs
 				qg = 80073,	-- Exarch Maladaar
 				coord = { 62.3, 26.2, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Begin the Ritual
+						provider = { "n", 82547 },	-- Begin the Exorcism [INTERNAL ONLY]
+					}),
+				},
 			}),
 			q(34575, {	-- Step Three: Prophet!
 				description = "Automatically granted after completing the Assault on the Dark Portal scenario.",
@@ -975,6 +1483,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 53.5, 57.2, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Swamplighter Queen's Tail
+						provider = { "i", 108410 },	-- Swamplighter Queen's Tail
+						coord = { 51.4, 55.6, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 77314,	-- Swamplighter Queen
+					}),
 					i(106153),	-- Karabor Honor Guard Chestplate
 					i(107314),	-- Karabor Sage Robe
 					i(106143),	-- Karabor Skirmisher Vest
@@ -997,9 +1510,25 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 40.6, 54.9, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
-					o(223824, {	-- Pristine Star Lily
+					objective(1, {	-- 0/6 Swamplighter Dust
+						provider = { "i", 104350 },	-- Swamplighter Dust
+						coord = { 41.4, 53.2, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 75471,	-- Frenzied Swamplighter
+					}),
+					objective(2, {	-- 0/3 Engorged Heart
+						providers = {
+							{ "i", 105716 },	-- Engorged Heart
+							{ "o", 230952 },	-- Loose Mud
+						},
+						coord = { 45.5, 48.9, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 79020,	-- Echidnian Hydra
+					}),
+					objective(3, {	-- 0/1 Pristine Star Lily
+						providers = {
+							{ "i", 111024 },	-- Pristine Star Lily
+							{ "o", 223824 },	-- Pristine Star Lily
+						},
 						coord = { 47.3, 52.0, DRAENOR_SHADOWMOON_VALLEY },
-						groups = { i(111024) },	-- Pristine Star Lily (QI!)
 					}),
 				},
 			}),
@@ -1009,12 +1538,21 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 58.2, 26.6, DRAENOR_SHADOWMOON_VALLEY },
 				requireSkill = TAILORING,
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Ceremonial Shadowmoon Robes
+						provider = { "i", 115013 },	-- Ceremonial Shadowmoon Robes
+					}),
+				},
 			}),
 			q(34054, {	-- The Dark Side of the Moon
 				description = "Granted automatically upon completing |cFFFFD700Into Anguish|r.",
 				sourceQuest = 35032,	-- Into Anguish
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Arkeddon slain
+						provider = { "n", 74632 },	-- Arkeddon <Lord of the Void>
+						coord = { 30.8, 43.8, DRAENOR_SHADOWMOON_VALLEY },
+					}),
 					i(107312),	-- Karabor Honor Guard Shoulders
 					i(107317),	-- Karabor Sage Mantle
 					i(107307),	-- Karabor Skirmisher Spaulders
@@ -1028,6 +1566,10 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 35.7, 36.8, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Arkeddon slain
+						provider = { "n", 74632 },	-- Arkeddon <Lord of the Void>
+						coord = { 30.8, 43.8, DRAENOR_SHADOWMOON_VALLEY },
+					}),
 					i(107312),	-- Karabor Honor Guard Shoulders
 					i(107317),	-- Karabor Sage Mantle
 					i(107307),	-- Karabor Skirmisher Spaulders
@@ -1038,6 +1580,20 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 74121,	-- Loreseeker Heidii
 				coord = { 42.1, 57.4, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(5, {	-- 0/1 Shadowmoon Rubbing
+						provider = { "i", 107957 },	-- Shadowmoon Rubbing
+					}),
+					objective(6, {	-- 0/1 Shadowmoon Rubbing
+						provider = { "i", 107958 },	-- Shadowmoon Rubbing
+					}),
+					objective(7, {	-- 0/1 Shadowmoon Rubbing
+						provider = { "i", 107959 },	-- Shadowmoon Rubbing
+					}),
+					objective(8, {	-- 0/1 Shadowmoon Rubbing
+						provider = { "i", 107960 },	-- Shadowmoon Rubbing
+					}),
+				},
 			}),
 			q(33256, {	-- The Defense of Karabor
 				sourceQuest = 33255,	-- The Righteous March
@@ -1079,6 +1635,12 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 81176,	-- Rangari Saa'to
 				coord = { 35.7, 36.8, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Draenei prisoners rescued
+						provider = { "n", 76212 },	-- Draenei Prisoner
+						coord = { 33.6, 39.2, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(35344, {	-- The Missing Father
 				sourceQuest = 35343,	-- The Young Alchemist
@@ -1093,7 +1655,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 57.8, 21.6, DRAENOR_SHADOWMOON_VALLEY },
 				requireSkill = INSCRIPTION,
 				races = ALLIANCE_ONLY,
+				qi = 114987,	-- Vial of Toxic Ink (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Toxin-Resistant Satchel
+						provider = { "i", 114989 },	-- Toxin-Resistant Satchel
+					}),
 					i(111815),	-- Scribe's Quarters, Level 1
 					i(111923, {	-- Secret of Draenor Inscription
 						i(120136),	-- Recipe: Secrets of Draenor Inscription
@@ -1113,6 +1679,9 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				provider = { "i", 119208 },	-- The Prophet's Arcanum
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 The Prophet's Arcanum (Provided)
+						provider = { "i", 119208 },	-- The Prophet's Arcanum (Provided)
+					}),
 					i(251549, {	-- Emblem of the Naaru's Blessing (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),
@@ -1130,6 +1699,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 46.3, 38.6, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Dungar Longdrink to fly to Gorgrond
+						provider = { "n", 81103 },	-- Dungar Longdrink <Gryphon Master>
+					}),
+				},
 			}),
 			q(35450, {	-- The Southern Wilds
 				sourceQuest = 34019,	-- Shadows Awaken
@@ -1150,6 +1724,13 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 82537,	-- Rangari Chel
 				coord = { 56.7, 23.0, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Pristine Sporebat Stinger
+						provider = { "i", 113256 },	-- Pristine Sporebat Stinger
+						coord = { 57.2, 22.2, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 82323,	-- Moonglow Sporebat
+					}),
+				},
 			}),
 			q(36309, {	-- The Strength of Iron
 				description = "Item that starts the Quest can be looted from almost any creature in Shadowmoon Valley; however, Karnoth has a guaranteed drop chance.",
@@ -1164,6 +1745,15 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 66.3, 26.1, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Plant the Focusing Lens
+						provider = { "n", 82604 },	-- Plant the Focusing Lens [INTERNAL ONLY]
+					}),
+					objective(2, {	-- 0/1 Reveal the Traitor
+						provider = { "n", 82834 },	-- Reveal the Traitor [INTERNAL ONLY]
+					}),
+					objective(3, {	-- 0/1 Deal with the Traitor
+						provider = { "n", 82605 },	-- Deal with Othaar [INTERNAL ONLY]
+					}),
 					i(251548, {	-- Draenic Fence (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),
@@ -1181,13 +1771,36 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 80196,	-- Efee
 				coord = { 46.5, 37.7, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Hakaam saved
+						provider = { "n", 62769 },	-- Hakaam
+						coord = { 49.0, 30.8, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(2, {	-- 0/1 Rastaak saved
+						provider = { "n", 64224 },	-- Rastaak
+						coord = { 51.8, 36.0, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(3, {	-- 0/1 Ariaana saved
+						provider = { "n", 71502 },	-- Ariaana
+						coord = { 52.0, 32.6, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(33116, {	-- To Catch a Shadow
 				sourceQuest = 33114,	-- Forging the Soul Trap
 				qg = 77417,	-- Image of Archmage Khadgar
 				coord = { 19.1, 28.5, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				qi = 109246,	-- Gul'dan's Soul Trap (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Gul'dan's Soul Trap used
+						provider = { "n", 73857 },	-- Gul'dan <Lord of the Shadow Council>
+						coord = { 18.0, 30.2, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(2, {	-- 0/1 Razuun slain
+						provider = { "n", 72793 },	-- Razuun <Shadow Council>
+						coord = { 18.0, 30.0, DRAENOR_SHADOWMOON_VALLEY },
+					}),
 					i(113150),	-- Felblood-Starched Cloak
 					i(113149),	-- Flayed Flesh Cloak
 					i(113148),	-- Foulspawn Drape
@@ -1203,6 +1816,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 80073,	-- Exarch Maladaar
 				coord = { 59.5, 30.3, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Discover the Infiltrator's Hideout
+						provider = { "n", 82925 },	-- Find the Hideout [INTERNAL ONLY]
+					}),
+				},
 			}),
 			q(33834, {	-- WANTED: Kliaa's Stinger
 				icon = 1500867,
@@ -1210,6 +1828,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 26.4, 32.7, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Massive Stinger
+						provider = { "i", 108484 },	-- Massive Stinger
+						coord = { 24.4, 36.4, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 76438,	-- Kliaa
+					}),
 					i(113163),	-- Kliaa's Venomclaws
 					i(113159),	-- Probiscus of the Swampfly Queen
 					i(113161),	-- Throbbing Swampfly Venom Sac
@@ -1220,6 +1843,13 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				provider = { "o", 237016 },	-- Wanted: Kuu'rat
 				coord = { 33.2, 30.7, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Kuu'rat's Tusks
+						provider = { "i", 108481 },	-- Kuu'rat's Tusks
+						coord = { 35.0, 25.8, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 75484,	-- Kuu'rat <The Ivory Death>
+					}),
+				},
 			}),
 			q(33836, {	-- WANTED: Maa'run's Hoof
 				icon = 632821,
@@ -1227,6 +1857,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 57.5, 57.2, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Maa'run's Hoof
+						provider = { "i", 108490 },	-- Maa'run's Hoof
+						coord = { 51.8, 54.0, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 76442,	-- Maa'run
+					}),
 					i(117989),	-- Maa'run's Baleful Eye
 					i(117990),	-- Maa'run's Prescient Eye
 					i(117991),	-- Maa'run's Treacherous Eye
@@ -1254,55 +1889,256 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				q(37633, {	-- Assault on Darktide Roost (A)
 					coord = { 60.0, 84.0, DRAENOR_SHADOWMOON_VALLEY },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Darktide Roost Assaulted
+							providers = {
+								{ "o", 235826 },	-- Giant Rylak Egg
+								{ "o", 235823 },	-- Large Rylak Egg
+								{ "o", 234587 },	-- Rylak Egg
+								{ "n", 85555 },	-- Nagidna
+								{ "n", 85568 },	-- Avalanche
+								{ "n", 85837 },	-- Slivermaw
+								{ "n", 78409 },	-- Assistant Fexfuse
+								{ "n", 78410 },	-- Captain Killrath
+								{ "n", 78973 },	-- Razz Ricketroz <Chief Darktide Engineer>
+								{ "n", 75280 },	-- Darkwing Matron
+								{ "n", 78190 },	-- Darktide Rylakinator-3000 <Blackfuse Company>
+								{ "n", 78475 },	-- Ra'ka Bloodspear
+							},
+						}),
+					},
 				}),
 				q(37634, {	-- Assault on Darktide Roost (H)
 					coord = { 60.0, 84.0, DRAENOR_SHADOWMOON_VALLEY },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Darktide Roost Assaulted
+							providers = {
+								{ "o", 235826 },	-- Giant Rylak Egg
+								{ "o", 235823 },	-- Large Rylak Egg
+								{ "o", 234587 },	-- Rylak Egg
+								{ "n", 85555 },	-- Nagidna
+								{ "n", 85568 },	-- Avalanche
+								{ "n", 85837 },	-- Slivermaw
+								{ "n", 78409 },	-- Assistant Fexfuse
+								{ "n", 78410 },	-- Captain Killrath
+								{ "n", 78973 },	-- Razz Ricketroz <Chief Darktide Engineer>
+								{ "n", 75280 },	-- Darkwing Matron
+								{ "n", 78190 },	-- Darktide Rylakinator-3000 <Blackfuse Company>
+								{ "n", 78475 },	-- Ra'ka Bloodspear
+							},
+						}),
+					},
 				}),
 				q(35974, {	-- Assault on Darktide Roost (A)
 					coord = { 60.0, 84.0, DRAENOR_SHADOWMOON_VALLEY },
 					races = ALLIANCE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Darktide Roost Assaulted
+							providers = {
+								{ "o", 235826 },	-- Giant Rylak Egg
+								{ "o", 235823 },	-- Large Rylak Egg
+								{ "o", 234587 },	-- Rylak Egg
+								{ "o", 238984 },	-- Rylak Egg
+								{ "n", 85555 },	-- Nagidna
+								{ "n", 85568 },	-- Avalanche
+								{ "n", 85837 },	-- Slivermaw
+								{ "n", 78409 },	-- Assistant Fexfuse
+								{ "n", 78410 },	-- Captain Killrath
+								{ "n", 78973 },	-- Razz Ricketroz <Chief Darktide Engineer>
+								{ "n", 75280 },	-- Darkwing Matron
+								{ "n", 78190 },	-- Darktide Rylakinator-3000 <Blackfuse Company>
+							},
+						}),
+					},
 				}),
 				q(35977, {	-- Assault on Darktide Roost (H)
 					coord = { 60.0, 84.0, DRAENOR_SHADOWMOON_VALLEY },
 					races = HORDE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Darktide Roost Assaulted
+							providers = {
+								{ "o", 235826 },	-- Giant Rylak Egg
+								{ "o", 235823 },	-- Large Rylak Egg
+								{ "o", 234587 },	-- Rylak Egg
+								{ "o", 238984 },	-- Rylak Egg
+								{ "n", 85555 },	-- Nagidna
+								{ "n", 85568 },	-- Avalanche
+								{ "n", 85837 },	-- Slivermaw
+								{ "n", 78409 },	-- Assistant Fexfuse
+								{ "n", 78410 },	-- Captain Killrath
+								{ "n", 78973 },	-- Razz Ricketroz <Chief Darktide Engineer>
+								{ "n", 75280 },	-- Darkwing Matron
+								{ "n", 78190 },	-- Darktide Rylakinator-3000 <Blackfuse Company>
+							},
+						}),
+					},
 				}),
 				q(37631, {	-- Assault on Socrethar's Rise (A)
 					coord = { 48.0, 73.0, DRAENOR_SHADOWMOON_VALLEY },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Socrethar's Rise Disrupted
+							providers = {
+								{ "n", 84999 },	-- Imp Servant
+								{ "n", 85478 },	-- Succubus
+								{ "n", 86269 },	-- Obedient Felhound
+								{ "n", 88486 },	-- Eye of Zamaya
+								{ "n", 81541 },	-- Sargerei Initiate
+								{ "n", 84888 },	-- Sargerei Worker
+								{ "n", 81605 },	-- Sargerei Initiate
+								{ "n", 85168 },	-- Sargerei Acolyte
+								{ "n", 81542 },	-- Sargerei Binder
+								{ "n", 86024 },	-- Sargerei Demonspeaker
+								{ "n", 84911 },	-- Demidos <Devourer of Lights>
+								{ "n", 85001 },	-- Master Sergeant Milgra
+							},
+						}),
+					},
 				}),
 				q(37632, {	-- Assault on Socrethar's Rise (H)
 					coord = { 48.0, 73.0, DRAENOR_SHADOWMOON_VALLEY },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Socrethar's Rise Disrupted
+							providers = {
+								{ "n", 84999 },	-- Imp Servant
+								{ "n", 85478 },	-- Succubus
+								{ "n", 86269 },	-- Obedient Felhound
+								{ "n", 88486 },	-- Eye of Zamaya
+								{ "n", 81541 },	-- Sargerei Initiate
+								{ "n", 84888 },	-- Sargerei Worker
+								{ "n", 81605 },	-- Sargerei Initiate
+								{ "n", 85168 },	-- Sargerei Acolyte
+								{ "n", 81542 },	-- Sargerei Binder
+								{ "n", 86024 },	-- Sargerei Demonspeaker
+								{ "n", 84911 },	-- Demidos <Devourer of Lights>
+								{ "n", 85001 },	-- Master Sergeant Milgra
+							},
+						}),
+					},
 				}),
 				q(36348, {	-- Assault on Socrethar's Rise (A)
 					coord = { 48.0, 73.0, DRAENOR_SHADOWMOON_VALLEY },
 					races = ALLIANCE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Socrethar's Rise Disrupted
+							providers = {
+								{ "n", 84999 },	-- Imp Servant
+								{ "n", 85478 },	-- Succubus
+								{ "n", 86269 },	-- Obedient Felhound
+								{ "n", 88486 },	-- Eye of Zamaya
+								{ "n", 81541 },	-- Sargerei Initiate
+								{ "n", 84888 },	-- Sargerei Worker
+								{ "n", 81605 },	-- Sargerei Initiate
+								{ "n", 85168 },	-- Sargerei Acolyte
+								{ "n", 81542 },	-- Sargerei Binder
+								{ "n", 86024 },	-- Sargerei Demonspeaker
+								{ "n", 84911 },	-- Demidos <Devourer of Lights>
+								{ "n", 85001 },	-- Master Sergeant Milgra
+							},
+						}),
+					},
 				}),
 				q(36347, {	-- Assault on Socrethar's Rise (H)
 					coord = { 48.0, 73.0, DRAENOR_SHADOWMOON_VALLEY },
 					races = HORDE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Socrethar's Rise Disrupted
+							providers = {
+								{ "n", 84999 },	-- Imp Servant
+								{ "n", 85478 },	-- Succubus
+								{ "n", 86269 },	-- Obedient Felhound
+								{ "n", 88486 },	-- Eye of Zamaya
+								{ "n", 81541 },	-- Sargerei Initiate
+								{ "n", 84888 },	-- Sargerei Worker
+								{ "n", 81605 },	-- Sargerei Initiate
+								{ "n", 85168 },	-- Sargerei Acolyte
+								{ "n", 81542 },	-- Sargerei Binder
+								{ "n", 86024 },	-- Sargerei Demonspeaker
+								{ "n", 84911 },	-- Demidos <Devourer of Lights>
+								{ "n", 85001 },	-- Master Sergeant Milgra
+							},
+						}),
+					},
 				}),
 				q(34504, {	-- Bloodthorn Cave
 					coord = { 79.7, 34.0, 540 },	-- Bloodthorn Cave
 					races = ALLIANCE_ONLY,
-					groups = { i(111418) },	-- Mushroom Juice
+					groups = {
+						objective(1, {	-- 0/12 Pale creatures slain
+							provider = { "n", 76382 },	-- Pale Crawler
+						}),
+						i(111418),	-- Mushroom Juice
+					},
 				}),
 				q(34076, {	-- The Burial Fields
 					coord = { 44.9, 60.6, DRAENOR_SHADOWMOON_VALLEY },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Shadowmoon Void Priestess slain
+							provider = { "n", 82196 },	-- Shadowmoon Void Priestess
+							coord = { 43.8, 60.6, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+						objective(2, {	-- 0/6 Orc spirits slain
+							providers = {
+								{ "n", 77920 },	-- Shadowmoon Spirit
+								{ "n", 79552 },	-- Shadowmoon Spirit
+								{ "n", 82220 },	-- Void-Torn Spirit
+							},
+							coords = {
+								{ 46.6, 61.2, DRAENOR_SHADOWMOON_VALLEY },
+								{ 45.2, 62.6, DRAENOR_SHADOWMOON_VALLEY },
+								{ 46.2, 60.0, DRAENOR_SHADOWMOON_VALLEY },
+							},
+						}),
+						objective(3, {	-- 0/3 Phantom Pearltusk slain
+							providers = {
+								{ "n", 79148 },	-- Phantom Pearltusk
+								{ "n", 79149 },	-- Phantom Pearltusk Calf
+								{ "n", 82257 },	-- Phantom Pearltusk Calf
+							},
+							coords = {
+								{ 44.2, 66.2, DRAENOR_SHADOWMOON_VALLEY },
+								{ 43.2, 61.2, DRAENOR_SHADOWMOON_VALLEY },
+							},
+						}),
+					},
 				}),
 				q(34496, {	-- The Hills of Valuun
 					coord = { 65.1, 33.6, DRAENOR_SHADOWMOON_VALLEY },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/12 Shaded Plainstalker slain
+							provider = { "n", 75483 },	-- Shaded Plainstalker
+							coord = { 64.4, 29.2, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+						objective(2, {	-- 0/12 Seacliff Kaliri slain
+							provider = { "n", 82354 },	-- Seacliff Kaliri
+							coord = { 62.8, 31.2, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+					},
 				}),
 				q(34728, {	-- The Shimmer Moor
 					coord = { 60.3, 65.0, DRAENOR_SHADOWMOON_VALLEY },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/14 Iridescent Egg
+							provider = { "i", 111559 },	-- Iridescent Egg
+						}),
+						objective(2, {	-- 0/8 Arcane Anomaly slain
+							provider = { "n", 79658 },	-- Arcane Anomaly
+							coord = { 62.2, 62.0, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+						objective(3, {	-- 0/1 Sargerei Netherbinder slain
+							provider = { "n", 79681 },	-- Sargerei Netherbinder
+							coord = { 62.8, 62.8, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+					},
 				}),
 			}),
 		}),
