@@ -2136,12 +2136,14 @@ app.CreateQuestObjective = app.CreateClass("Objective", "objectiveID", {
 	OnSetVisibility = function(t)
 		return OnSetVisibilityForObjective;
 	end,
-	-- An Objective isn't collectible, but the items it uses (its providers) are still costs while its quest is
-	-- collectible and not done, as they were when the quest itself listed them (e.g. Troll Temper in Zul'Farrak)
+	-- An Objective isn't collectible, but the items it uses (its providers) are still costs while its quest is in the
+	-- quest log and the Objective isn't finished, as they were before Objectives stopped being collectible
+	-- (e.g. Troll Temper in Zul'Farrak)
 	collectibleAsCost = function(t)
 		local parent = t.parent;
 		if parent and parent.collectible and not parent.collected then
-			return not t.collected;
+			local questID = t.questID;
+			return questID and C_QuestLog_IsOnQuest(questID) and not t.collected;
 		end
 	end,
 	trackable = function(t)
@@ -2563,13 +2565,31 @@ if app.SupportsObjectives then
 		return finished;
 	end
 	local ObjectiveStates, InLog = {}, {};
+	-- The items an Objective uses are costs while its quest is in the quest log and it isn't finished (see
+	-- collectibleAsCost), and the cost update of a quest only walks up from it, so its Objectives are sent through it
+	local function UpdateObjectiveCosts(questID)
+		local quests = app.SearchForField("questID", questID);
+		if not quests then return; end
+		local g, o;
+		for j=1,#quests do
+			g = quests[j].g;
+			if g then
+				for k=1,#g do
+					o = g[k];
+					if o.objectiveID and o.providers then
+						app.HandleEvent("OnSearchResultUpdate", o);
+					end
+				end
+			end
+		end
+	end
 	-- The first check after loading Updates every quest in the quest log: windows built before the quest log was
 	-- ready (e.g. popouts restored by a reload) hid their Objectives, and nothing else would show them again
 	local FirstCheck = true;
 	CheckObjectiveStates = function()
 		local count = GetNumQuestLogEntries and GetNumQuestLogEntries() or 0;
 		local questID, state, isHeader, info, _;
-		local changed;
+		local changed, costs;
 		wipe(InLog);
 		for i=1,count do
 			questID = nil;
@@ -2589,34 +2609,29 @@ if app.SupportsObjectives then
 						if not changed then changed = {}; end
 						changed[#changed + 1] = questID;
 					end
+					if not costs then costs = {}; end
+					costs[#costs + 1] = questID;
 					ObjectiveStates[questID] = state;
 				end
 			end
 		end
 		if count > 0 then FirstCheck = nil; end
 		for id in pairs(ObjectiveStates) do
-			if not InLog[id] then ObjectiveStates[id] = nil; end
+			if not InLog[id] then
+				ObjectiveStates[id] = nil;
+				-- a quest which left the quest log (turned in or abandoned) no longer needs its Objectives' items
+				if not costs then costs = {}; end
+				costs[#costs + 1] = id;
+			end
 		end
 		if changed then
-			local quests, g, o;
 			for i=1,#changed do
 				app.UpdateRawID("questID", changed[i], app.DirectGroupUpdate, true);
-				-- The items an Objective uses are costs until it's finished (see collectibleAsCost), and the cost update
-				-- of the quest only walks up from it, so each Objective of the quest is sent through it too
-				quests = app.SearchForField("questID", changed[i]);
-				if quests then
-					for j=1,#quests do
-						g = quests[j].g;
-						if g then
-							for k=1,#g do
-								o = g[k];
-								if o.objectiveID and o.providers then
-									app.HandleEvent("OnSearchResultUpdate", o);
-								end
-							end
-						end
-					end
-				end
+			end
+		end
+		if costs then
+			for i=1,#costs do
+				UpdateObjectiveCosts(costs[i]);
 			end
 		end
 	end
