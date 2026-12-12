@@ -287,7 +287,11 @@ app.SortDefaults = setmetatable({
 		end
 		acomp = a.total or 0;
 		bcomp = b.total or 0;
-		return acomp < bcomp;
+		if acomp ~= bcomp then
+			return acomp < bcomp;
+		end
+		-- (same totals keep one order, e.g. the reward sets of each quest in a Quest Chain, by type and then name)
+		return defaultComparison(a, b);
 	end,
 	-- Sorts objects first by their nextEvent.Start
 	EventStart = function(a,b)
