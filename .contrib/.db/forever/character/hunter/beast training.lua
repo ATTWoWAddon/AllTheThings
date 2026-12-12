@@ -436,7 +436,6 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 				14343,	-- Olm the Wise (Owl, 52, Felwood)
 				8301,	-- Clack the Reaver (Scorpid, 53, Blasted Lands)
 				7444,	-- Shardtooth Bear (Bear, 53-54, Winterspring)
-				7455,	-- Winterspring Owl (Owl, 54-56, Winterspring)
 				9695,	-- Deathlash Scorpid (Scorpid, 54-55, Burning Steppes)
 				1816,	-- Diseased Grizzly (Bear, 55-56, Western Plaguelands)
 			},
