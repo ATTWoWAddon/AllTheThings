@@ -287,7 +287,32 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 			n(227853, { -- Pix Xizzix <Undermine Trader>
 				coord = { 28.5, 75.8, MAP.STRANGLETHORN_VALE },
 				groups = {
-					tur(5, i(272151)),	-- Damaged Undermine Supply Crate
+					tur(5, i(272151, {	-- Damaged Undermine Supply Crate
+						sym = {{"select","itemID",
+							12363,	-- Arcane Crystal
+							8836,	-- Arthas' Tears
+							13468,	-- Black Lotus
+							8839,	-- Blindweed
+							20520,	-- Dark Rune
+							248822,	-- Death Lotus
+							13463,	-- Dreamfoil
+							7082,	-- Essence of Air
+							7078,	-- Essence of Fire
+							7080,	-- Essence of Water
+							8845,	-- Ghost Mushroom
+							13464,	-- Golden Sansam
+							16203,	-- Greater Eternal Essence
+							8846,	-- Gromsblood
+							13467,	-- Icecap
+							14344,	-- Large Brilliant Shard
+							13465,	-- Mountain Silversage
+							13466,	-- Plaguebloom
+							12811,	-- Righteous Orb
+							8838,	-- Sungrass
+							10620,	-- Thorium Ore
+							12820,	-- Winterfall Firewater
+						}},
+					})),
 					tur(100, i(272393)),	-- Magician's Cord
 					tur(100, i(272394)),	-- Penitent's Cinch
 					tur(100, i(272395)),	-- Assassin's Waistguard

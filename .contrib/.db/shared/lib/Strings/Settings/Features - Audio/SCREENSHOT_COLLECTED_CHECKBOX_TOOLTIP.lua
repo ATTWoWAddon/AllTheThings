@@ -5,7 +5,7 @@ createLocalizationString({
 	text = {
 		en = "Enable this option if you want to take a screenshot for every Thing you collect.",
 		de = "Aktiviere diese Option, um bei gesammelten Dingen automatisch einen Screenshot zu erstellen.",
-		es = "Activa esta opción si quieres hacer una captura de pantalla cada vez que coleccionas alguna cosa.",
+		es = "Activa esta opción si quieres hacer una captura de pantalla cada vez que recolectas alguna cosa.",
 		mx = "Activa esta opción si quieres hacer una captura de pantalla cada vez que coleccionas alguna cosa.",
 		fr = "Activer cette option si vous souhaitez prendre une capture d'écran pour chaque élément que vous collectez.",	-- TODO: verify it.
 		it = "Attiva questa opzione se vuoi fare uno screenshot per ogni Cosa che collezioni.",	-- TODO: verify it.

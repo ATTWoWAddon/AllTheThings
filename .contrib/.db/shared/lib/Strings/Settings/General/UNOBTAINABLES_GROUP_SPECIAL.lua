@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Special Conditions",
 		de = "Besondere Bedingungen",	-- TODO: verify it.
-		es = "Condiciones especiales",	-- TODO: verify it.
-		mx = "Condiciones especiales",	-- TODO: verify it.
+		es = "Condiciones especiales",
+		mx = "Condiciones especiales",
 		fr = "Conditions spéciales",	-- TODO: verify it.
 		it = "Condizioni speciali",	-- TODO: verify it.
 		ko = "특수 조건",	-- TODO: verify it.

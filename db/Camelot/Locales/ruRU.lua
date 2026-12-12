@@ -1172,7 +1172,6 @@ L.SHOW_RECIPES_CHECKBOX_TOOLTIP = "Включите, если хотите ви�
 L.SHOW_REMAINING_CHECKBOX = "Показать Оставшиеся Штучки"
 L.SHOW_REMAINING_CHECKBOX_TOOLTIP = "Включите данную опцию, если Вы хотите количество оставшися предметов вместо прогресса и общего числа."
 L.SHOW_SKYRIDING_CHECKBOX = "Полеты на драконах"
-L.SHOW_SKYRIDING_CHECKBOX_TOOLTIP = "Включите данную опцию, если Вы хотите отображать контент, требующий высшего пилотажа в игре."
 L.SIMPLE_ZONE_DROPS_CHECKBOX = "Упростить добычу в зоне"
 L.SIMPLE_ZONE_DROPS_CHECKBOX_TOOLTIP = "Включите эту опцию, чтобы показывать добычу в зоне прямо в подсказке существа, а не под заголовком 'Добыча в зоне'."
 L.SKIP_AUTO_REFRESH = "Не авто обновлять при изменении настроек!"

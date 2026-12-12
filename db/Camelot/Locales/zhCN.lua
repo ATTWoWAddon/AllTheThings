@@ -1186,7 +1186,6 @@ L.SHOW_RECIPES_CHECKBOX_TOOLTIP = "如果您想在鼠标提示中看到任何角
 L.SHOW_REMAINING_CHECKBOX = "显示剩余事物"
 L.SHOW_REMAINING_CHECKBOX_TOOLTIP = "如果你想查看剩余事物数量而不是总进度，请启用此选项。"
 L.SHOW_SKYRIDING_CHECKBOX = "驭空术"
-L.SHOW_SKYRIDING_CHECKBOX_TOOLTIP = "如果想在游戏中显示需要驭空术的内容，请启用此设置。"
 L.SIMPLE_ZONE_DROPS_CHECKBOX = "简化地区掉落"
 L.SIMPLE_ZONE_DROPS_CHECKBOX_TOOLTIP = "启用此选项后，生物的地区掉落会直接显示在鼠标提示中，而不是收纳在“地区掉落”标题下。"
 L.SKIP_AUTO_REFRESH = "不自动刷新！"

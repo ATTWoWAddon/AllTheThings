@@ -536,7 +536,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				sourceQuest = 97009,	-- Maerion's Misery
 				qg = 267097,	-- Maerion Thaelemaches
 				qi = 276145,	-- Explosive Runeshard (PQI!)
-				coord = { 53.4, 33.4, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 53.4, 33.4, MAP.MOUNT_HYJAL },
+					{ 63.2, 25.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
 				groups = {
@@ -660,7 +663,12 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						},
 						coord = { 13.5, 44.3, MAP.MOUNT_HYJAL },
 					}),
-					i(274956),	-- Wild Chicken Egg (PET!)
+					o(654504, {	-- Wild Chicken Egg
+						coord = { 14.3, 51.6, MAP.MOUNT_HYJAL },
+						groups = {
+							i(274956),	-- Wild Chicken Egg (PET!)
+						},
+					}),
 				},
 			}),
 			q(93383, {	-- Contents Under Pressure
@@ -1265,7 +1273,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(97009, {	-- Maerion's Misery
 				qg = 267097,	-- Maerion Thaelemaches
-				coord = { 53.4, 33.4, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 53.4, 33.4, MAP.MOUNT_HYJAL },
+					{ 63.2, 25.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
 				groups = {
@@ -1615,6 +1626,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 							{ 53.1, 34.2, MAP.MOUNT_HYJAL },
 							{ 53.5, 43.4, MAP.MOUNT_HYJAL },
 							{ 54.0, 29.4, MAP.MOUNT_HYJAL },
+							{ 56.9, 44.0, MAP.MOUNT_HYJAL },
 							{ 57.4, 34.3, MAP.MOUNT_HYJAL },
 							{ 60.2, 45.5, MAP.MOUNT_HYJAL },
 						},
@@ -1639,11 +1651,13 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						providers = {
 							{ "i", 269246 },	-- Warped Metal Scrap
 							{ "o", 638767 },	-- Rusting Metal Chunk
+							{ "o", 572022 },	-- Tarnished Shield Dome
 						},
 						coords = {
 							{ 48.2, 31.4, MAP.MOUNT_HYJAL },
 							{ 49.0, 41.3, MAP.MOUNT_HYJAL },
 							{ 49.2, 35.4, MAP.MOUNT_HYJAL },
+							{ 49.8, 32.5, MAP.MOUNT_HYJAL },
 							{ 54.0, 33.6, MAP.MOUNT_HYJAL },
 							{ 55.2, 41.3, MAP.MOUNT_HYJAL },
 							{ 58.0, 34.5, MAP.MOUNT_HYJAL },

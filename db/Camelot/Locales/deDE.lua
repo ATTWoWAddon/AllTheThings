@@ -1125,7 +1125,6 @@ L.SHOW_RECIPES_CHECKBOX_TOOLTIP = "Aktiviere diese Option, um im Tooltip eines R
 L.SHOW_REMAINING_CHECKBOX = "Verbleibende Dinge anzeigen"
 L.SHOW_REMAINING_CHECKBOX_TOOLTIP = "Aktiviere diese Option, um die Anzahl der verbleibenden Gegenstände statt Fortschritt/Gesamt zu sehen."
 L.SHOW_SKYRIDING_CHECKBOX = "Drachenreiten"
-L.SHOW_SKYRIDING_CHECKBOX_TOOLTIP = "Diese Einstellung aktivieren, um Inhalte anzuzeigen, die Himmelsreiten im Spiel erfordern."
 L.SIMPLE_ZONE_DROPS_CHECKBOX = "Zonenbeute vereinfachen"
 L.SIMPLE_ZONE_DROPS_CHECKBOX_TOOLTIP = "Aktiviere diese Option, um die Zonenbeute einer Kreatur direkt in ihrem Tooltip aufzulisten statt unter einer Überschrift 'Zonenbeute'."
 L.SKIP_AUTO_REFRESH = "Datenaktualisierung bei Einstellungsänderungen überspringen!"

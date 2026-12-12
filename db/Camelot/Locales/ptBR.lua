@@ -1113,7 +1113,6 @@ L.SHOW_RECIPES_CHECKBOX_TOOLTIP = "Ative esta opção se quiser ver na dica de u
 L.SHOW_REMAINING_CHECKBOX = "Mostrar Coisas Restantes"
 L.SHOW_REMAINING_CHECKBOX_TOOLTIP = "Ative esta opção se quiser ver o número de itens restantes em vez do progresso sobre o total."
 L.SHOW_SKYRIDING_CHECKBOX = "Pilotagem de Dragão"
-L.SHOW_SKYRIDING_CHECKBOX_TOOLTIP = "Ative esta configuração se quiser mostrar conteúdo que exige Pilotagem Aérea no jogo."
 L.SIMPLE_ZONE_DROPS_CHECKBOX = "Simplificar Saques da Zona"
 L.SIMPLE_ZONE_DROPS_CHECKBOX_TOOLTIP = "Ative esta opção para listar os Saques da Zona de uma criatura diretamente na dica, em vez de sob um cabeçalho 'Saque da Zona'."
 L.SKIP_AUTO_REFRESH = "Ignorar atualizações de dados ao alternar opções!"

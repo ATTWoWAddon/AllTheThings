@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Enable this option to track warband decor completion.",
 		de = "Aktiviere diese Option, um die Dekorationen der Kriegsmeute zu verfolgen.",	-- TODO: verify it.
-		es = "Activa esta opción para rastrear el completado de decoraciones de la banda guerrera.",	-- TODO: verify it.
-		mx = "Activa esta opción para rastrear el completado de decoraciones de la tropa.",	-- TODO: verify it.
+		es = "Activa esta opción para rastrear el completado de decoraciones de la banda guerrera.",
+		mx = "Activa esta opción para rastrear el completado de decoraciones de la tropa.",
 		fr = "Activez cette option pour suivre les décorations du bataillon.",	-- TODO: verify it.
 		it = "Attiva questa opzione per tracciare le decorazioni della brigata.",	-- TODO: verify it.
 		ko = "전투부대 장식품 수집을 추적하려면 이 옵션을 활성화하세요.",	-- TODO: verify it.

@@ -1109,7 +1109,6 @@ L.SHOW_RECIPES_CHECKBOX_TOOLTIP = "Attiva questa opzione per vedere nel tooltip 
 L.SHOW_REMAINING_CHECKBOX = "Mostra Cose rimanenti"
 L.SHOW_REMAINING_CHECKBOX_TOOLTIP = "Attiva questa opzione per vedere il numero di oggetti rimanenti invece dei progressi sul totale."
 L.SHOW_SKYRIDING_CHECKBOX = "Volo draconico"
-L.SHOW_SKYRIDING_CHECKBOX_TOOLTIP = "Attiva questa impostazione se vuoi mostrare i contenuti che richiedono il Volo dinamico nel gioco."
 L.SIMPLE_ZONE_DROPS_CHECKBOX = "Semplifica bottini della zona"
 L.SIMPLE_ZONE_DROPS_CHECKBOX_TOOLTIP = "Attiva questa opzione per elencare i bottini della zona di una creatura direttamente nel suo tooltip invece che sotto un'intestazione 'Bottino della zona'."
 L.SKIP_AUTO_REFRESH = "Salta l'aggiornamento dei dati al cambio delle impostazioni!"
@@ -1769,6 +1768,7 @@ localize(ObjectNames, {
 	[181335] = "Falò di Sepulcra",
 	[181336] = "Falò di Orgrimmar",
 	[181337] = "Falò di Picco del Tuono",
+	[181359] = "Cristallo della Luna degli Elfi della Notte",
 	[181366] = "Cassa dei Cavalieri dell'Apocalisse",
 	[181372] = "Fogliaspina del Fuoco Infernale",
 	[181385] = "Uovo di Devastatore",

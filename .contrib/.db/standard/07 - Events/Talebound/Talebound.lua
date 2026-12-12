@@ -454,6 +454,7 @@ root(ROOTS.WorldEvents, {
 						i(288973, {	-- Packed Alchemy Crate
 							sourceAchievement = 64442,	-- The Arcanist's Account Complete
 						}),
+						i(288442, { questID = 99666 }),	-- Satchel of Unread Stories
 						i(288965),	-- Venomstone Cache
 						i(288964, {	-- Venomstone Cache
 							sourceAchievement = 64429,	-- Heroic: The Final Confrontation's Conclusion

@@ -3399,7 +3399,7 @@ h(-45,{
 q(1258,{coords={
 [1445]={{66.4,45.4}}},lvl=33,maps={1435},qgs={4794},r=2,sourceQuests={1204},g={
 qo(1,{crs={922,1088},providers={{"i",5938}}}),
-s(158694,6801,{b=1,description="This gets completely removed. To be safe, keep this in your bank on an alt forever.",f=4,loc=42})}}),
+s(158694,6801,{b=1,f=4,loc=42})}}),
 q(98231,{awp=16001,coords={
 [1445]={{41,75.6}}},lvl=39,qgs={270727},g={
 qo(1,{coords={
@@ -5075,7 +5075,7 @@ qo(1,{providers={{"n",249247}}}),
 qo(2,{providers={{"n",249228}}}),
 s(309663,276341,{b=1,f=7,loc=47})}}),
 q(97010,{awp=16001,coords={
-[2482]={{53.4,33.4}}},lvl=56,qgs={267097},qis={276145},sourceQuests={97009},g={
+[2482]={{53.4,33.4},{63.2,25.8}}},lvl=56,qgs={267097},qis={276145},sourceQuests={97009},g={
 qo(1),
 i(276337,{b=1,f=53,spellID=1299440})}}),
 q(96957,{awp=16001,coords={
@@ -5109,7 +5109,9 @@ q(96601,{awp=16001,coords={
 [2482]={{12.4,49.2},{12.8,51.4},{12.8,51.8},{12.8,52.8},{15.2,46.4},{15.4,45}}},description="Target a Wild Chicken in Elderwild and spam |cFFFFD700/chicken|r at it until it turns friendly and offers this quest. Pick the berries from the bush by the tree, then |cFFFFD700/cheer|r at the chicken before handing them over, or you won't get the egg. If you forget, you can do the quest again.",lvl=54,qgs={265796},repeatable=1,g={
 qo(1,{coords={
 [2482]={{13.5,44.3}}},providers={{"i",274958},{"o",654509}}}),
-p(5069,{b=1,itemID=274956,npcID=265797,spellID=1295738})}}),
+o(654504,{coords={
+[2482]={{14.3,51.6}}},g={
+p(5069,{b=1,itemID=274956,npcID=265797,spellID=1295738})}})}}),
 q(93383,{awp=16001,coords={
 [2482]={{25.4,74.4}}},lvl=54,qgs={254644},r=2,sourceQuests={96559},g={
 qo(1),
@@ -5272,7 +5274,7 @@ qo(1,{crs={248395},providers={{"i",247892}}})}}),
 q(92101,{awp=16001,coords={
 [2482]={{8.8,46.4}}},lvl=54,qgs={255038},qis={274795},races={2,4,6,8,96},sourceQuests={96550}}),
 q(97009,{awp=16001,coords={
-[2482]={{53.4,33.4}}},lvl=56,qgs={267097},g={
+[2482]={{53.4,33.4},{63.2,25.8}}},lvl=56,qgs={267097},g={
 qo(1,{crs={249230},providers={{"i",276100}}})}}),
 q(91697,{awp=16001,coords={
 [2482]={{21,80}}},lvl=54,qgs={256646},g={
@@ -5364,11 +5366,11 @@ qo(1,{coords={
 q(92011,{awp=16001,coords={
 [2482]={{60.2,61.4}}},lvl=54,qgs={249235},sourceQuests={92009},g={
 qo(1,{coords={
-[2482]={{48.6,36.4},{49.4,32.3},{51.1,39.8},{53.1,34.2},{53.5,43.4},{54,29.4},{57.4,34.3},{60.2,45.5}}},providers={{"i",250775},{"o",571603}}}),
+[2482]={{48.6,36.4},{49.4,32.3},{51.1,39.8},{53.1,34.2},{53.5,43.4},{54,29.4},{56.9,44},{57.4,34.3},{60.2,45.5}}},providers={{"i",250775},{"o",571603}}}),
 qo(2,{coords={
 [2482]={{46.6,34.4},{49,43.9},{52,47.6},{55.7,28},{56.4,46.3},{59.5,26.4},{60.6,39.4},{61.8,31.6}}},providers={{"i",269244},{"o",572028}}}),
 qo(3,{coords={
-[2482]={{48.2,31.4},{49,41.3},{49.2,35.4},{54,33.6},{55.2,41.3},{58,34.5}}},providers={{"i",269246},{"o",638767}}}),
+[2482]={{48.2,31.4},{49,41.3},{49.2,35.4},{49.8,32.5},{54,33.6},{55.2,41.3},{58,34.5}}},providers={{"i",269246},{"o",572022},{"o",638767}}}),
 i(275688,{b=1,f=55,spellID=1297671})}}),
 q(96979,{awp=16001,coords={
 [2482]={{32.8,54.2}}},lvl=56,qgs={267109},qis={275991},g={
@@ -11840,8 +11842,8 @@ r(2652,{rank=1})}}),
 q(1841,{c={1},coords={
 [1413]={{57.2,30.2}}},lvl=20,qgs={5878},r=1,sourceQuests={1838}}),
 q(97583,{awp=16001,coords={
-[1458]={{53.2,29.4},{57.6,63.4},{64.6,65},{74.6,23.2},{83.4,45.4}}},description="Spam /dance at the excitable slimes that patrol around the Undercity.",qgs={269452},r=1,repeatable=1,g={
-qo(1,{cost={{"i",278265,1}}}),
+[1458]={{53.2,29.4},{57.6,63.4},{64.6,65},{74.6,23.2},{83.4,45.4}}},cost={{"i",278265,1}},description="Spam /dance at the excitable slimes that patrol around the Undercity.",qgs={269452},r=1,repeatable=1,g={
+qo(1,{providers={{"i",278265}}}),
 p(5075,{itemID=275682,npcID=266735,spellID=1297608})}})}),
 h(-56,{
 o(180666,{coords={
@@ -20504,7 +20506,8 @@ i(7923,{coords={
 h(-44,{
 prof(171,{
 n(249713,{awp=16001,coords={
-[1436]={{41.2,79}}},sym={{"select","symselector",74},{"pop"}}})})}),
+[1436]={{41.2,79}}},sym={{"select","symselector",74},{"pop"}},g={
+r(1231583,{learnedAt=250,requireSkill=171,skillID=2937})}})})}),
 h(-45,{
 q(79008,{awp=16001,coords={
 [1413]={{46.4,73.8}},

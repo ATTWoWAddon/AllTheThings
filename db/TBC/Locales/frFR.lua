@@ -1127,7 +1127,6 @@ L.SHOW_RECIPES_CHECKBOX_TOOLTIP = "Activez cette option pour voir dans l'infobul
 L.SHOW_REMAINING_CHECKBOX = "Afficher les Choses restantes"
 L.SHOW_REMAINING_CHECKBOX_TOOLTIP = "Activez cette option pour voir le nombre d'objets restants au lieu de la progression sur le total."
 L.SHOW_SKYRIDING_CHECKBOX = "Vol à dos de dragon"
-L.SHOW_SKYRIDING_CHECKBOX_TOOLTIP = "Activez cette option si vous souhaitez afficher le contenu nécessitant le vol dynamique dans le jeu."
 L.SIMPLE_ZONE_DROPS_CHECKBOX = "Simplifier les butins de zone"
 L.SIMPLE_ZONE_DROPS_CHECKBOX_TOOLTIP = "Activez cette option pour lister les butins de zone d'une créature directement dans son infobulle au lieu de les placer sous un en-tête 'Butin de zone'."
 L.SKIP_AUTO_REFRESH = "Ne pas rafraîchir les données !"
@@ -2216,6 +2215,7 @@ localize(ObjectNames, {
 	[181335] = "Flamme d'Undercity",
 	[181336] = "Flamme d'Orgrimmar",
 	[181337] = "Flamme de Thunder Bluff",
+	[181359] = "Cristal de lune des Elfes de la nuit",
 	[181366] = "Coffre des quatre cavaliers",
 	[181372] = "Atric des Flammes infernales",
 	[181385] = "Œuf de ravageur",

@@ -399,7 +399,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.BFA, applyclassicphase(BFA_PHASE_ONE,
 		}),
 		n(DECOR, sharedDataSelf({timeline = { ADDED_11_2_7 }}, {
 			i(252397),	-- Brennadam Grinder (DECOR!)
-			i(283299, { timeline = { ADDED_12_1_5 } }),	-- Nomad's Round Cushion (DECOR!)
 			i(283303, { timeline = { ADDED_12_1_5 } }),	-- Nomad's Steel Forge (DECOR!)
 			i(252399),	-- Stormsong Stove (DECOR!)
 		})),
@@ -1597,16 +1596,16 @@ root(ROOTS.Craftables, expansion(EXPANSION.BFA, applyclassicphase(BFA_PHASE_ONE,
 			}),
 		}),
 		n(ARMOR, {
-			i(168733, {timeline = {ADDED_8_2_0}}),	-- Banded Seaweave Breeches [A]
-			i(168739, {timeline = {ADDED_8_2_0}}),	-- Banded Seaweave Breeches [H]
-			i(168730, {timeline = {ADDED_8_2_0}}),	-- Banded Seaweave Gloves [A]
-			i(168736, {timeline = {ADDED_8_2_0}}),	-- Banded Seaweave Gloves [H]
-			i(170461, {timeline = {ADDED_8_3_0}}),	-- Eldritch Seaweave Breeches
-			i(170458, {timeline = {ADDED_8_3_0}}),	-- Eldritch Seaweave Gloves
-			i(165385, {timeline = {ADDED_8_1_0}}),	-- Fortified Deep Sea Breeches [A]
-			i(165386, {timeline = {ADDED_8_1_0}}),	-- Fortified Deep Sea Breeches [H]
-			i(165410, {timeline = {ADDED_8_1_0}}),	-- Fortified Deep Sea Gloves [A]
-			i(165411, {timeline = {ADDED_8_1_0}}),	-- Fortified Deep Sea Gloves [H]
+			i(168733, { timeline = { ADDED_8_2_0 } }),	-- Banded Seaweave Breeches [A]
+			i(168739, { timeline = { ADDED_8_2_0 } }),	-- Banded Seaweave Breeches [H]
+			i(168730, { timeline = { ADDED_8_2_0 } }),	-- Banded Seaweave Gloves [A]
+			i(168736, { timeline = { ADDED_8_2_0 } }),	-- Banded Seaweave Gloves [H]
+			i(170461, { timeline = { ADDED_8_3_0 } }),	-- Eldritch Seaweave Breeches
+			i(170458, { timeline = { ADDED_8_3_0 } }),	-- Eldritch Seaweave Gloves
+			i(165385, { timeline = { ADDED_8_1_0 } }),	-- Fortified Deep Sea Breeches [A]
+			i(165386, { timeline = { ADDED_8_1_0 } }),	-- Fortified Deep Sea Breeches [H]
+			i(165410, { timeline = { ADDED_8_1_0 } }),	-- Fortified Deep Sea Gloves [A]
+			i(165411, { timeline = { ADDED_8_1_0 } }),	-- Fortified Deep Sea Gloves [H]
 			i(165377),	-- Enhanced Deep Sea Breeches [A]
 			i(165378),	-- Enhanced Deep Sea Breeches [H]
 			i(165402),	-- Enhanced Deep Sea Gloves [A]
@@ -1621,10 +1620,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.BFA, applyclassicphase(BFA_PHASE_ONE,
 			i(162478),	-- Emblazoned Deep Sea Breeches [H]
 			i(162479),	-- Emblazoned Deep Sea Gloves [A]
 			i(162476),	-- Emblazoned Deep Sea Gloves [H]
-			i(168731, {timeline = {ADDED_8_2_0}}),	-- Gilded Seaweave Breeches [A]
-			i(168737, {timeline = {ADDED_8_2_0}}),	-- Gilded Seaweave Breeches [H]
-			i(168728, {timeline = {ADDED_8_2_0}}),	-- Gilded Seaweave Gloves [A]
-			i(168734, {timeline = {ADDED_8_2_0}}),	-- Gilded Seaweave Gloves [H]
+			i(168731, { timeline = { ADDED_8_2_0 } }),	-- Gilded Seaweave Breeches [A]
+			i(168737, { timeline = { ADDED_8_2_0 } }),	-- Gilded Seaweave Breeches [H]
+			i(168728, { timeline = { ADDED_8_2_0 } }),	-- Gilded Seaweave Gloves [A]
+			i(168734, { timeline = { ADDED_8_2_0 } }),	-- Gilded Seaweave Gloves [H]
 			i(161996),	-- Honorable Combatant's Satin Belt [A]
 			i(159915),	-- Honorable Combatant's Satin Belt [H]
 			i(161993),	-- Honorable Combatant's Satin Boots [A]
@@ -1641,40 +1640,40 @@ root(ROOTS.Craftables, expansion(EXPANSION.BFA, applyclassicphase(BFA_PHASE_ONE,
 			i(162475),	-- Imbued Deep Sea Gloves [H]
 			i(162488),	-- Imbued Deep Sea Breeches [A]
 			i(162477),	-- Imbued Deep Sea Breeches [H]
-			i(170460, {timeline = {ADDED_8_3_0}}),	-- Maddening Seaweave Breeches
-			i(170457, {timeline = {ADDED_8_3_0}}),	-- Maddening Seaweave Gloves
-			i(167977, {timeline = {ADDED_8_2_0}}),	-- Notorious Combatant's Satin Belt [A]
-			i(167976, {timeline = {ADDED_8_2_0}}),	-- Notorious Combatant's Satin Belt [H]
-			i(167979, {timeline = {ADDED_8_2_0}}),	-- Notorious Combatant's Satin Boots [A]
-			i(167978, {timeline = {ADDED_8_2_0}}),	-- Notorious Combatant's Satin Boots [H]
-			i(167981, {timeline = {ADDED_8_2_0}}),	-- Notorious Combatant's Satin Bracers [A]
-			i(167980, {timeline = {ADDED_8_2_0}}),	-- Notorious Combatant's Satin Bracers [H]
-			i(167983, {timeline = {ADDED_8_2_0}}),	-- Notorious Combatant's Satin Cloak [A]
-			i(167982, {timeline = {ADDED_8_2_0}}),	-- Notorious Combatant's Satin Cloak [H]
-			i(167985, {timeline = {ADDED_8_2_0}}),	-- Notorious Combatant's Satin Mittens [A]
-			i(167984, {timeline = {ADDED_8_2_0}}),	-- Notorious Combatant's Satin Mittens [H]
-			i(167987, {timeline = {ADDED_8_2_0}}),	-- Notorious Combatant's Satin Pants [A]
-			i(167986, {timeline = {ADDED_8_2_0}}),	-- Notorious Combatant's Satin Pants [H]
-			i(168732, {timeline = {ADDED_8_2_0}}),	-- Reinforced Seaweave Breeches [A]
-			i(168738, {timeline = {ADDED_8_2_0}}),	-- Reinforced Seaweave Breeches [H]
-			i(168729, {timeline = {ADDED_8_2_0}}),	-- Reinforced Seaweave Gloves [A]
-			i(168735, {timeline = {ADDED_8_2_0}}),	-- Reinforced Seaweave Gloves [H]
-			i(164715, {timeline = {ADDED_8_1_0}}),	-- Sinister Combatant's Satin Belt [A]
-			i(164674, {timeline = {ADDED_8_1_0}}),	-- Sinister Combatant's Satin Belt [H]
-			i(164712, {timeline = {ADDED_8_1_0}}),	-- Sinister Combatant's Satin Boots [A]
-			i(164671, {timeline = {ADDED_8_1_0}}),	-- Sinister Combatant's Satin Boots [H]
-			i(164716, {timeline = {ADDED_8_1_0}}),	-- Sinister Combatant's Satin Bracers [A]
-			i(164675, {timeline = {ADDED_8_1_0}}),	-- Sinister Combatant's Satin Bracers [H]
-			i(164717, {timeline = {ADDED_8_1_0}}),	-- Sinister Combatant's Satin Cloak [A]
-			i(164676, {timeline = {ADDED_8_1_0}}),	-- Sinister Combatant's Satin Cloak [H]
-			i(164713, {timeline = {ADDED_8_1_0}}),	-- Sinister Combatant's Satin Mittens [A]
-			i(164672, {timeline = {ADDED_8_1_0}}),	-- Sinister Combatant's Satin Mittens [H]
-			i(164714, {timeline = {ADDED_8_1_0}}),	-- Sinister Combatant's Satin Pants [A]
-			i(164673, {timeline = {ADDED_8_1_0}}),	-- Sinister Combatant's Satin Pants [H]
-			i(165393, {timeline = {ADDED_8_1_0}}),	-- Tempered Deep Sea Breeches [A]
-			i(165394, {timeline = {ADDED_8_1_0}}),	-- Tempered Deep Sea Breeches [H]
-			i(165418, {timeline = {ADDED_8_1_0}}),	-- Tempered Deep Sea Gloves [A]
-			i(165419, {timeline = {ADDED_8_1_0}}),	-- Tempered Deep Sea Gloves [H]
+			i(170460, { timeline = { ADDED_8_3_0 } }),	-- Maddening Seaweave Breeches
+			i(170457, { timeline = { ADDED_8_3_0 } }),	-- Maddening Seaweave Gloves
+			i(167977, { timeline = { ADDED_8_2_0 } }),	-- Notorious Combatant's Satin Belt [A]
+			i(167976, { timeline = { ADDED_8_2_0 } }),	-- Notorious Combatant's Satin Belt [H]
+			i(167979, { timeline = { ADDED_8_2_0 } }),	-- Notorious Combatant's Satin Boots [A]
+			i(167978, { timeline = { ADDED_8_2_0 } }),	-- Notorious Combatant's Satin Boots [H]
+			i(167981, { timeline = { ADDED_8_2_0 } }),	-- Notorious Combatant's Satin Bracers [A]
+			i(167980, { timeline = { ADDED_8_2_0 } }),	-- Notorious Combatant's Satin Bracers [H]
+			i(167983, { timeline = { ADDED_8_2_0 } }),	-- Notorious Combatant's Satin Cloak [A]
+			i(167982, { timeline = { ADDED_8_2_0 } }),	-- Notorious Combatant's Satin Cloak [H]
+			i(167985, { timeline = { ADDED_8_2_0 } }),	-- Notorious Combatant's Satin Mittens [A]
+			i(167984, { timeline = { ADDED_8_2_0 } }),	-- Notorious Combatant's Satin Mittens [H]
+			i(167987, { timeline = { ADDED_8_2_0 } }),	-- Notorious Combatant's Satin Pants [A]
+			i(167986, { timeline = { ADDED_8_2_0 } }),	-- Notorious Combatant's Satin Pants [H]
+			i(168732, { timeline = { ADDED_8_2_0 } }),	-- Reinforced Seaweave Breeches [A]
+			i(168738, { timeline = { ADDED_8_2_0 } }),	-- Reinforced Seaweave Breeches [H]
+			i(168729, { timeline = { ADDED_8_2_0 } }),	-- Reinforced Seaweave Gloves [A]
+			i(168735, { timeline = { ADDED_8_2_0 } }),	-- Reinforced Seaweave Gloves [H]
+			i(164715, { timeline = { ADDED_8_1_0 } }),	-- Sinister Combatant's Satin Belt [A]
+			i(164674, { timeline = { ADDED_8_1_0 } }),	-- Sinister Combatant's Satin Belt [H]
+			i(164712, { timeline = { ADDED_8_1_0 } }),	-- Sinister Combatant's Satin Boots [A]
+			i(164671, { timeline = { ADDED_8_1_0 } }),	-- Sinister Combatant's Satin Boots [H]
+			i(164716, { timeline = { ADDED_8_1_0 } }),	-- Sinister Combatant's Satin Bracers [A]
+			i(164675, { timeline = { ADDED_8_1_0 } }),	-- Sinister Combatant's Satin Bracers [H]
+			i(164717, { timeline = { ADDED_8_1_0 } }),	-- Sinister Combatant's Satin Cloak [A]
+			i(164676, { timeline = { ADDED_8_1_0 } }),	-- Sinister Combatant's Satin Cloak [H]
+			i(164713, { timeline = { ADDED_8_1_0 } }),	-- Sinister Combatant's Satin Mittens [A]
+			i(164672, { timeline = { ADDED_8_1_0 } }),	-- Sinister Combatant's Satin Mittens [H]
+			i(164714, { timeline = { ADDED_8_1_0 } }),	-- Sinister Combatant's Satin Pants [A]
+			i(164673, { timeline = { ADDED_8_1_0 } }),	-- Sinister Combatant's Satin Pants [H]
+			i(165393, { timeline = { ADDED_8_1_0 } }),	-- Tempered Deep Sea Breeches [A]
+			i(165394, { timeline = { ADDED_8_1_0 } }),	-- Tempered Deep Sea Breeches [H]
+			i(165418, { timeline = { ADDED_8_1_0 } }),	-- Tempered Deep Sea Gloves [A]
+			i(165419, { timeline = { ADDED_8_1_0 } }),	-- Tempered Deep Sea Gloves [H]
 			i(161983),	-- Tidespray Linen Belt [A]
 			i(154691),	-- Tidespray Linen Belt [H]
 			i(161984),	-- Tidespray Linen Bracers [A]
@@ -1693,26 +1692,27 @@ root(ROOTS.Craftables, expansion(EXPANSION.BFA, applyclassicphase(BFA_PHASE_ONE,
 			i(154686),	-- Tidespray Linen Sandals [H]
 			i(161982),	-- Tidespray Linen Spaulders [A]
 			i(154690),	-- Tidespray Linen Spaulders [H]
-			i(170324, {timeline = {ADDED_8_3_0}}),	-- Uncanny Combatant's Satin Belt [A]
-			i(170332, {timeline = {ADDED_8_3_0}}),	-- Uncanny Combatant's Satin Belt [H]
-			i(170327, {timeline = {ADDED_8_3_0}}),	-- Uncanny Combatant's Satin Boots [A]
-			i(170337, {timeline = {ADDED_8_3_0}}),	-- Uncanny Combatant's Satin Boots [H]
-			i(170323, {timeline = {ADDED_8_3_0}}),	-- Uncanny Combatant's Satin Bracers [A]
-			i(170338, {timeline = {ADDED_8_3_0}}),	-- Uncanny Combatant's Satin Bracers [H]
-			i(170320, {timeline = {ADDED_8_3_0}}),	-- Uncanny Combatant's Satin Cloak [A]
-			i(170339, {timeline = {ADDED_8_3_0}}),	-- Uncanny Combatant's Satin Cloak [H]
-			i(170340, {timeline = {ADDED_8_3_0}}),	-- Uncanny Combatant's Satin Mittens [A]
-			i(170326, {timeline = {ADDED_8_3_0}}),	-- Uncanny Combatant's Satin Mittens [H]
-			i(170325, {timeline = {ADDED_8_3_0}}),	-- Uncanny Combatant's Satin Pants [A]
-			i(170341, {timeline = {ADDED_8_3_0}}),	-- Uncanny Combatant's Satin Pants [H]
-			i(170459, {timeline = {ADDED_8_3_0}}),	-- Unsettling Seaweave Breeches
-			i(170456, {timeline = {ADDED_8_3_0}}),	-- Unsettling Seaweave Gloves
+			i(170324, { timeline = { ADDED_8_3_0 } }),	-- Uncanny Combatant's Satin Belt [A]
+			i(170332, { timeline = { ADDED_8_3_0 } }),	-- Uncanny Combatant's Satin Belt [H]
+			i(170327, { timeline = { ADDED_8_3_0 } }),	-- Uncanny Combatant's Satin Boots [A]
+			i(170337, { timeline = { ADDED_8_3_0 } }),	-- Uncanny Combatant's Satin Boots [H]
+			i(170323, { timeline = { ADDED_8_3_0 } }),	-- Uncanny Combatant's Satin Bracers [A]
+			i(170338, { timeline = { ADDED_8_3_0 } }),	-- Uncanny Combatant's Satin Bracers [H]
+			i(170320, { timeline = { ADDED_8_3_0 } }),	-- Uncanny Combatant's Satin Cloak [A]
+			i(170339, { timeline = { ADDED_8_3_0 } }),	-- Uncanny Combatant's Satin Cloak [H]
+			i(170340, { timeline = { ADDED_8_3_0 } }),	-- Uncanny Combatant's Satin Mittens [A]
+			i(170326, { timeline = { ADDED_8_3_0 } }),	-- Uncanny Combatant's Satin Mittens [H]
+			i(170325, { timeline = { ADDED_8_3_0 } }),	-- Uncanny Combatant's Satin Pants [A]
+			i(170341, { timeline = { ADDED_8_3_0 } }),	-- Uncanny Combatant's Satin Pants [H]
+			i(170459, { timeline = { ADDED_8_3_0 } }),	-- Unsettling Seaweave Breeches
+			i(170456, { timeline = { ADDED_8_3_0 } }),	-- Unsettling Seaweave Gloves
 		}),
 		filter(BAGS, {
 			i(154695),	-- Deep Sea Bag
 			i(154696),	-- Embroidered Deep Sea Bag
 		}),
 		n(DECOR, sharedDataSelf({timeline = { ADDED_11_2_7 }}, {
+			i(283299, { timeline = { ADDED_12_1_5 } }),	-- Nomad's Round Cushion (DECOR!)
 			i(243101),	-- Red Dazar'alor Rug (DECOR!)
 			i(245418),	-- Zanchuli Tapestry (DECOR!)
 		})),
@@ -1726,9 +1726,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.BFA, applyclassicphase(BFA_PHASE_ONE,
 			i(158382),	-- Deep Sea Bandage
 			i(159792),	-- Hooked Deep Sea Net
 			i(165739),	-- Rough-hooked Tidespray Linen
-			i(168427, {timeline = {ADDED_8_2_0}}),	-- Saddlechute
-			i(169456, {timeline = {ADDED_8_2_0}}),	-- Seabreeze Saddle Blanket
-			i(164733, {timeline = {ADDED_8_1_5}}),	-- Synchronous Thread
+			i(168427, { timeline = { ADDED_8_2_0 } }),	-- Saddlechute
+			i(169456, { timeline = { ADDED_8_2_0 } }),	-- Seabreeze Saddle Blanket
+			i(164733, { timeline = { ADDED_8_1_5 } }),	-- Synchronous Thread
 			i(158381),	-- Tidespray Linen Bandage
 			i(159791),	-- Tidespray Linen Net
 		}),

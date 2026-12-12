@@ -6326,7 +6326,9 @@ r(173732,{requireSkill=333,u=5}),
 r(175074,{c={7},requireSkill=333,u=5}),
 r(177355,{requireSkill=333,u=5})}}),
 h(-58,{
-n(77354,{r=2,sym={{"sub","common_vendor",87022}}}),
+n(77354,{r=2,sym={{"sub","common_vendor",87022}},g={
+de(28449,{awp=120107,cost={{"i",119293,3}},itemID=284602,spellID=1316562}),
+de(28630,{awp=120107,cost={{"i",119293,3}},itemID=285174,spellID=1317701})}}),
 n(79821,{r=1,sym={{"sub","common_vendor",86045}}})})}),
 gb(124,{
 h(-45,{
