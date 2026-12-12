@@ -61,6 +61,8 @@ If you just updated and are getting tons of errors, completely close your game a
 ## Contributors
 Thank you to the contributors for the work they do and the users who have submitted suggestions and bugs in Discord or on the forums! View and follow [our contributors here](https://github.com/ATTWoWAddon/AllTheThings/graphs/contributors)!
 
+Contributors can switch between the tracked database and a commit-matched Windows build. [DB sync instructions](.contrib/db-sync/README.md)
+
 ## Special Thanks
 - AmiYuy -- Has helped many times with different aspects of the addon.
 - Sweetlie -- Helped with models for the addon.
