@@ -4750,14 +4750,14 @@ qo(1,{coords={
 [1439]={{43,45}}},cost={{"i",15208,1}},providers={{"n",12138},{"n",12144},{"o",177525}}}),
 r(5487,{OnUpdate=function(t)if _.IsSpellKnownHelper(9634)then	if not _.CurrentCharacter.Spells[5487] then	_.CurrentCharacter.Spells[5487]=2 ATTAccountWideData.Spells[5487]=1 end	t.collected=2 end	end}),
 cs(6795),
-r(6807,{rank=1})}}),
+r(6807,{OnUpdate=function(t)if not t.collected then	for i,id in ipairs({6808,6809,8972,9745,9880,9881})do	if _.IsSpellKnownHelper(id)then	_.CurrentCharacter.Spells[6807]=1 ATTAccountWideData.Spells[6807]=1 t.collected=1 break end	end	end	end,rank=1})}}),
 q(6002,{c={11},coords={
 [1456]={{76.4,27.6}}},lvl=10,maps={1413},qgs={3033},qis={15710},r=1,sourceQuests={5932},g={
 qo(1,{coords={
 [1413]={{42,60}}},cost={{"i",15710,1}},providers={{"n",12138},{"n",12144},{"o",177525}}}),
 r(5487,{OnUpdate=function(t)if _.IsSpellKnownHelper(9634)then	if not _.CurrentCharacter.Spells[5487] then	_.CurrentCharacter.Spells[5487]=2 ATTAccountWideData.Spells[5487]=1 end	t.collected=2 end	end}),
 cs(6795),
-r(6807,{rank=1})}}),
+r(6807,{OnUpdate=function(t)if not t.collected then	for i,id in ipairs({6808,6809,8972,9745,9880,9881})do	if _.IsSpellKnownHelper(id)then	_.CurrentCharacter.Spells[6807]=1 ATTAccountWideData.Spells[6807]=1 t.collected=1 break end	end	end	end,rank=1})}}),
 q(5929,{c={11},coords={
 [1450]={{56.2,30.4}}},lvl=10,qgs={11802},r=2,sourceQuests={5921,94914},sqreq=1,g={
 qo(1,{providers={{"n",11956}}})}}),

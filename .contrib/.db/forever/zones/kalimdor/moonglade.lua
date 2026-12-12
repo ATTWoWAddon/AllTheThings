@@ -162,6 +162,19 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 					{
 						recipeID = 6807,	-- Maul (Rank 1)
 						rank = 1,
+						-- The spellbook only lists the highest rank, so knowing Maul Rank 2-7 (6808, 6809, 8972, 9745, 9880, 9881) means Rank 1 is known.
+						OnUpdate = [[function(t)
+							if not t.collected then
+								for i,id in ipairs({ 6808, 6809, 8972, 9745, 9880, 9881 }) do
+									if _.IsSpellKnownHelper(id) then
+										_.CurrentCharacter.Spells[6807] = 1;
+										ATTAccountWideData.Spells[6807] = 1;
+										t.collected = 1;
+										break;
+									end
+								end
+							end
+						end]],
 					},
 				},
 			}),
@@ -200,6 +213,19 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 					{
 						recipeID = 6807,	-- Maul (Rank 1)
 						rank = 1,
+						-- The spellbook only lists the highest rank, so knowing Maul Rank 2-7 (6808, 6809, 8972, 9745, 9880, 9881) means Rank 1 is known.
+						OnUpdate = [[function(t)
+							if not t.collected then
+								for i,id in ipairs({ 6808, 6809, 8972, 9745, 9880, 9881 }) do
+									if _.IsSpellKnownHelper(id) then
+										_.CurrentCharacter.Spells[6807] = 1;
+										ATTAccountWideData.Spells[6807] = 1;
+										t.collected = 1;
+										break;
+									end
+								end
+							end
+						end]],
 					},
 				},
 			}),
