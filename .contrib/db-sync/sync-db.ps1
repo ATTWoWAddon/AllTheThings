@@ -6,7 +6,7 @@ $PSNativeCommandUseErrorActionPreference = $false
 $windowsHost = $env:OS -eq 'Windows_NT'
 $utf8 = [Text.UTF8Encoding]::new($false, $true)
 $repositoryPattern = '^[\w.-]+/[\w.-]+$'
-$weeklyPattern = '^db-[0-9]{4}-W(0[1-9]|[1-4][0-9]|5[0-3])$'
+$weeklyPattern = '^db-[0-9]{4}-W(0[1-9]|[1-4][0-9]|5[0-3])\z'
 
 # The file checksum format is independent of Git's object ID format.
 $fileHash = @{
@@ -58,9 +58,9 @@ function Get-SourceRepositories {
 }
 
 function Test-Identity($format, $oid) {
-    if ($oid -isnot [string]) { return $false }
-    return (($format -ceq 'sha1' -and $oid -cmatch '^[0-9a-f]{40}$') -or
-            ($format -ceq 'sha256' -and $oid -cmatch '^[0-9a-f]{64}$'))
+    if ($format -isnot [string] -or $oid -isnot [string]) { return $false }
+    return (($format -ceq 'sha1' -and $oid -cmatch '^[0-9a-f]{40}\z') -or
+            ($format -ceq 'sha256' -and $oid -cmatch '^[0-9a-f]{64}\z'))
 }
 
 function Get-ArtifactKeys {
@@ -281,7 +281,7 @@ function Find-LegacyRun($repo, $oid) {
 
 function Receive-Artifact($repo, $number, $name, $directory) {
     & gh run download $number --repo $repo --name $name --dir $directory | Out-Null
-    if ($LASTEXITCODE -ne 0) { throw "Could not download $name from $repo run $number" }
+    if ($LASTEXITCODE -ne 0) { throw [Net.WebException]::new("Could not download $name from $repo run $number.") }
 }
 
 function Find-Asset($directory, $name) {
@@ -313,7 +313,7 @@ function Get-RemoteDb($result, $destination) {
                     $result.repository = $location.repo
                     $result.release_tag = $location.tag
                     $result.artifact_object_format, $result.artifact_commit = $key.Split('-')
-                    return $expected
+                    return @{ files = $expected; archive = $archive }
                 }
             }
         }
@@ -326,12 +326,13 @@ function Get-RemoteDb($result, $destination) {
                 if (-not $number) { continue }
                 Receive-Artifact $repo $number "db-bundle-$key" $bundle
                 $expected = Read-Manifest (Find-Asset $bundle "db-$key$manifestExtension")
-                Expand-DbBundle (Find-Asset $bundle "db-$key.zip") $expected $destination
+                $archive = Find-Asset $bundle "db-$key.zip"
+                Expand-DbBundle $archive $expected $destination
                 $result.channel = 'actions'
                 $result.repository = $repo
                 $result.run_id = [long]$number
                 $result.artifact_object_format, $result.artifact_commit = $key.Split('-')
-                return $expected
+                return @{ files = $expected; archive = $archive }
             }
             if ($requestedRun) { continue }
             $oid = $key.Split('-')[1]
@@ -344,11 +345,150 @@ function Get-RemoteDb($result, $destination) {
                 $result.repository = $repo
                 $result.run_id = [long]$number
                 $result.artifact_object_format, $result.artifact_commit = $key.Split('-')
-                return Read-Manifest (Join-Path $bundle "db$manifestExtension")
+                $expected = Read-Manifest (Join-Path $bundle "db$manifestExtension")
+                return @{ files = $expected; archive = $null }
             }
         }
     }
+    if ($source -eq 'auto') { throw [Net.WebException]::new("No download is available for $commit.") }
     throw "No $source artifact is available for $commit. Retry later or use --source repo."
+}
+
+# A missing artifact permits auto fallback. A bad manifest, archive or checksum
+# from a remote source must still fail before installing or replacing anything.
+function Get-VerifiedDbFiles($directory, $expected) {
+    $files = Get-DbFiles $directory
+    if ($files.Count -ne $expected.Count) { throw 'DB file list does not match manifest' }
+    foreach ($name in $expected.Keys) {
+        if ($files[$name] -cne $expected[$name]) { throw "Checksum mismatch: $name" }
+    }
+    return $files
+}
+
+# Keep every cache component inside this worktree's Git directory. In
+# particular, do not follow a redirected parent, junction or file symlink.
+function Test-CachePath($path, [bool]$directory = $true) {
+    try {
+        $attributes = [IO.File]::GetAttributes($path)
+    } catch [IO.FileNotFoundException], [IO.DirectoryNotFoundException] {
+        return $false
+    }
+    if ($attributes -band [IO.FileAttributes]::ReparsePoint) { throw "Unsupported cache link: $path" }
+    if ([bool]($attributes -band [IO.FileAttributes]::Directory) -ne $directory) {
+        throw "Invalid cache path: $path"
+    }
+    return $true
+}
+
+# Legacy Actions downloads contain a directory instead of a reusable ZIP.
+function Copy-DbTree($directory, $destination, $expected) {
+    $files = Get-VerifiedDbFiles $directory $expected
+    foreach ($name in $files.Keys) {
+        $target = Join-Path $destination (ConvertTo-DbPath $name)
+        [void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($target))
+        [IO.File]::Copy((Join-Path $directory $name), $target)
+    }
+}
+
+function Save-DbCache($archive, $result) {
+    # Publish only after the DB and its stamp have both been installed. The
+    # worktree lock covers the rename and rollback as well as the DB install.
+    if (-not (Test-CachePath $cacheRoot)) { [void][IO.Directory]::CreateDirectory($cacheRoot) }
+    $staging = "$cache.$session"
+    if (Test-CachePath $staging) { throw "Cache staging directory already exists: $staging" }
+    [void][IO.Directory]::CreateDirectory($staging)
+    try {
+        [IO.File]::Copy($state, (Join-Path $staging 'record.json'))
+        if ($result.channel -eq 'actions-legacy') {
+            $tree = Join-Path $staging 'db'
+            Copy-DbTree $db $tree $result.files
+            $null = Get-VerifiedDbFiles $tree $result.files
+        } else {
+            [IO.File]::Copy($archive, (Join-Path $staging 'db.zip'))
+        }
+        $hasBackup = Test-CachePath $cacheBackup
+        if (Test-CachePath $cache) {
+            if ($hasBackup) { [IO.Directory]::Delete($cacheBackup, $true) }
+            [IO.Directory]::Move($cache, $cacheBackup)
+        }
+        try {
+            [IO.Directory]::Move($staging, $cache)
+        } catch {
+            if (Test-CachePath $cacheBackup) { [IO.Directory]::Move($cacheBackup, $cache) }
+            throw
+        }
+        if (Test-CachePath $cacheBackup) { [IO.Directory]::Delete($cacheBackup, $true) }
+    } finally {
+        if (Test-CachePath $staging) { [IO.Directory]::Delete($staging, $true) }
+    }
+}
+
+function Restore-DbCache($result, $destination) {
+    if (-not (Test-CachePath $cacheRoot)) { return }
+    $directory = $cache
+    if (-not (Test-CachePath $directory)) {
+        # An interrupted publish can leave the previous copy under this name.
+        if (-not (Test-CachePath $cacheBackup)) { return }
+        $directory = $cacheBackup
+    }
+    $record = Join-Path $directory 'record.json'
+    if (-not (Test-CachePath $record $false)) { throw 'Missing cached DB record' }
+    $json = [IO.File]::ReadAllText($record, $utf8)
+    if ($json -notmatch '^\s*\{') { throw 'Invalid cached DB record' }
+    $entry = ConvertFrom-Json -InputObject $json
+    $fields = @($entry.PSObject.Properties.Name)
+    if ($fields.Count -ne $result.Count) { throw 'Unexpected cached DB fields' }
+    foreach ($key in $result.Keys) {
+        if ($key -cnotin $fields) { throw "Missing cached DB field: $key" }
+    }
+    if ($entry.channel -isnot [string] -or $entry.channel -cnotin 'release','actions','actions-legacy' -or
+        $entry.repository -isnot [string] -or $entry.repository -notin (@($releaseRepo) + $repositories) -or
+        $entry.file_hash_algorithm -isnot [string] -or $entry.file_hash_algorithm -cne $fileHash.Name -or
+        -not (Test-Identity $entry.git_object_format $entry.commit) -or
+        -not (Test-Identity $entry.artifact_object_format $entry.artifact_commit)) {
+        throw 'Invalid or unrelated cached DB record'
+    }
+    # Only a SHA-256 checkout with a SHA-1 compatibility ID can have
+    # distinct Git and artifact identities in a successful remote sync.
+    if ($entry.commit -cne $entry.artifact_commit -and
+        ($entry.git_object_format -ne 'sha256' -or $entry.artifact_object_format -ne 'sha1')) {
+        throw 'Inconsistent cached commit identities'
+    }
+    if ($entry.channel -eq 'release') {
+        $tag = $entry.release_tag
+        if ($null -ne $entry.run_id -or $tag -isnot [string] -or
+            ($tag -cnotin 'db-artifacts',"db-$($entry.artifact_commit)" -and $tag -cnotmatch $weeklyPattern)) {
+            throw 'Invalid cached release'
+        }
+    } elseif ($null -ne $entry.release_tag -or
+              ($entry.run_id -isnot [long] -and $entry.run_id -isnot [int]) -or $entry.run_id -lt 1) {
+        throw 'Invalid cached Actions run'
+    }
+    $expected = @{}
+    $digestPattern = '^[0-9a-f]{' + $fileHash.HexLength + '}\z'
+    if ($entry.files -isnot [PSCustomObject]) { throw 'Missing cached DB manifest' }
+    foreach ($item in $entry.files.PSObject.Properties) {
+        $name = ConvertTo-DbPath $item.Name
+        if ($name -cne $item.Name -or $item.Value -isnot [string] -or $item.Value -cnotmatch $digestPattern) {
+            throw 'Invalid cached DB manifest'
+        }
+        $expected.Add($name, $item.Value)
+    }
+    if (-not $expected.Count) { throw 'Empty cached DB manifest' }
+    if ($entry.channel -eq 'actions-legacy') {
+        Copy-DbTree (Join-Path $directory 'db') $destination $expected
+    } else {
+        $archive = Join-Path $directory 'db.zip'
+        if (-not (Test-CachePath $archive $false)) { throw 'Missing cached DB archive' }
+        Expand-DbBundle $archive $expected $destination
+    }
+    $result.files = Get-VerifiedDbFiles $destination $expected
+    # Keep this checkout's identity distinct from the build it is using.
+    # The cache channel deliberately misses Test-AlreadySynced on the next run.
+    $result.channel = 'cache'
+    foreach ($field in 'repository','run_id','release_tag','artifact_object_format','artifact_commit') {
+        $result[$field] = $entry.$field
+    }
 }
 
 function Get-PreviousManifest {
@@ -385,10 +525,11 @@ function Get-PreviousManifest {
     }
 }
 
-function Test-ManagedDb($proposed) {
+function Test-ManagedDb($result) {
+    $proposed = $result.files
     if (Test-EqualDb $current $proposed) { return $true }
     $tracked = $proposed
-    if ($source -ne 'repo') {
+    if ($result.channel -ne 'repo') {
         $tracked = Get-DbFiles (Export-TrackedDb)
         if (Test-EqualDb $current $tracked) { return $true }
     }
@@ -498,27 +639,55 @@ function Invoke-DbSync {
         file_hash_algorithm = $fileHash.Name
         files = $null
     }
-    if ($source -eq 'repo') {
+    $download = $null
+    $warning = $null
+    if ($source -ne 'repo') {
+        $selected = Join-Path $scratch 'downloaded'
+        [void][IO.Directory]::CreateDirectory($selected)
+        try {
+            $download = Get-RemoteDb $result $selected
+        } catch [Net.WebException] {
+            if ($source -ne 'auto') { throw }
+            $warning = $_.Exception.Message
+            # A failed Actions download may have left partial files behind.
+            $selected = Join-Path $scratch 'cached'
+            try {
+                Restore-DbCache $result $selected
+            } catch {
+                $warning += " Ignoring unusable DB cache ($($_.Exception.Message))."
+            }
+        }
+        if ($download) { $result.files = Get-VerifiedDbFiles $selected $download.files }
+    }
+    if ($result.channel -eq 'repo') {
         $selected = Export-TrackedDb
         $result.files = Get-DbFiles $selected
         $origin = 'repository HEAD'
     } else {
-        $selected = Join-Path $scratch 'downloaded'
-        [void][IO.Directory]::CreateDirectory($selected)
-        $expected = Get-RemoteDb $result $selected
-        $result.files = Get-DbFiles $selected
-        if ($result.files.Count -ne $expected.Count) { throw 'DB file list does not match manifest' }
-        foreach ($name in $expected.Keys) {
-            if ($result.files[$name] -cne $expected[$name]) { throw "Checksum mismatch: $name" }
-        }
         $origin = "$($result.repository) $($result.channel)"
+        if ($result.channel -eq 'cache') { $origin += " for $($result.artifact_commit)" }
         if ($result.release_tag) { $origin += " $($result.release_tag)" }
         if ($result.run_id) { $origin += " run $($result.run_id)" }
     }
-    if (-not $force -and -not (Test-EqualDb $current $previous) -and -not (Test-ManagedDb $result.files)) {
+    if (-not $force -and -not (Test-EqualDb $current $previous) -and -not (Test-ManagedDb $result)) {
         throw 'Local db changes were found; refusing to overwrite them. Move or stash them first.'
     }
     Install-VerifiedDb $selected $result
+    if ($warning) {
+        if ($result.channel -eq 'cache') {
+            $warning += " Using cached DB from $($result.artifact_commit), which may be incompatible."
+        } else {
+            $warning += ' No usable DB cache. Using repository HEAD.'
+        }
+        [Console]::Error.WriteLine("db sync: warning: $warning")
+    }
+    if ($download) {
+        try {
+            Save-DbCache $download.archive $result
+        } catch {
+            [Console]::Error.WriteLine("db sync: warning: Could not save DB cache: $($_.Exception.Message)")
+        }
+    }
     Write-Output "Synchronized $($result.files.Count) db files for $commit from $origin."
 }
 
@@ -528,6 +697,9 @@ function Start-DbSync {
     try {
         $root = (Get-Location).ProviderPath
         $state = Invoke-Git rev-parse --path-format=absolute --git-path att-db-sync.json
+        $cacheRoot = Join-Path ([IO.Path]::GetDirectoryName($state)) 'att-db-sync'
+        $cache = Join-Path $cacheRoot 'last-good'
+        $cacheBackup = "$cache.previous"
         $session = [Guid]::NewGuid().ToString('N')
         $scratch = Join-Path $root ".db-sync-$session"
         $completed = $false
@@ -590,6 +762,7 @@ try {
         switch ($option) {
             { $_ -in '-h','--help' } {
                 Write-Output 'sync-db.ps1 [--source auto|repo|release|actions] [--repo OWNER/REPO] [--release-repo OWNER/REPO] [--run-id ID] [--force] [--install-hook]'
+                Write-Output 'Default: try Release, Actions, the last verified download, then the tracked DB.'
                 exit 0
             }
             '--source' { $source = $value }

@@ -112,7 +112,7 @@ $dbsync = '.\.contrib\db-sync\sync-db.cmd'
 git status --short -- db
 & $dbsync --source release
 Get-Content -Raw (git rev-parse --git-path att-db-sync.json) |
-    ConvertFrom-Json | Select-Object channel, commit, release_tag
+    ConvertFrom-Json | Select-Object channel, commit, artifact_commit, release_tag
 git rev-parse HEAD
 ```
 
@@ -123,7 +123,7 @@ dbsync=./.contrib/db-sync/sync-db.sh
 "$dbsync" --source repo
 git status --short -- db
 "$dbsync" --source release
-jq '{channel, commit, release_tag}' "$(git rev-parse --git-path att-db-sync.json)"
+jq '{channel, commit, artifact_commit, release_tag}' "$(git rev-parse --git-path att-db-sync.json)"
 git rev-parse HEAD
 ```
 
@@ -140,8 +140,16 @@ The tool checks the file list and SHA-256 hashes before installation.
 | Return to Git | `& $dbsync --source repo` | `"$dbsync" --source repo` |
 
 Only `post-checkout` is installed. The next commit or branch checkout triggers
-a download. File-only checkouts leave the restored file alone. If you already
-use custom hooks, follow the installer's instructions.
+a sync. File-only checkouts leave the restored file alone. If you already
+use custom hooks, follow the installer's instructions. **Upgrading?** Run
+`--install-hook` again and repeat step 3 to populate this worktree’s cache.
+
+Automatic sync tries the current commit’s **Release → Actions → last verified
+download in this worktree → Git files at HEAD**. A warning identifies the
+fallback. A cached DB can belong to a different commit. Look for `channel`
+set to `cache` and compare `artifact_commit` with `commit`. Run **Sync now**
+again once the build is online. A bad download fails verification. Explicit
+`--source release` and `--source actions` never substitute another source.
 
 #### 5. Run local tests
 
@@ -157,12 +165,19 @@ git switch CI-test
 git status --short -- db
 ```
 
-Expect a sync message for each checkout and no final DB changes. For a
-local edit protection test, offline regression tests and recovery commands,
-see [local test cases](.contrib/db-sync/README.md#local-test-cases).
+Expect a sync message for each checkout and no final DB changes.
+
+**Try an offline sync.** After a successful Release download, run **Return
+to Git**, disconnect the test clone from the network and run **Sync now**.
+Inspect the record as in step 3. Expect a warning and `cache`. Reconnect
+and run **Sync now** again. Expect `release`.
+
 Git may warn about leaving the historical commit behind in this shallow
-clone. If a download fails, the checkout can still succeed. Check the sync
-record before continuing.
+clone. If Git blocks a switch because an installed DB differs from Git,
+save any local edits and run **Return to Git** before retrying. A successful
+checkout alone does not confirm that the hook installed a matching build.
+For local edit protection, offline regression tests and recovery commands,
+see [local test cases](.contrib/db-sync/README.md#local-test-cases).
 
 </details>
 

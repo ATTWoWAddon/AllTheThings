@@ -75,7 +75,7 @@ HOOK
     fi
     if has_other_hooks "$hooks"; then preserve=true; fi
 
-    local files=(fetch-db.sh install-hook.sh sync-db.ps1 sync-db.cmd sync-db.sh)
+    local files=(cache-db.sh fetch-db.sh install-hook.sh sync-db.ps1 sync-db.cmd sync-db.sh)
     for name in "${files[@]}"; do
         [[ ! -L $runtime/$name && ! -d $runtime/$name ]] || die "Invalid installed path: $runtime/$name"
         if [[ ! -e $hook && -e $runtime/$name ]] && ! cmp -s "$script_dir/$name" "$runtime/$name"; then

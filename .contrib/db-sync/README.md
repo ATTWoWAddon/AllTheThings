@@ -51,7 +51,7 @@ DB objects locally and the client can recognize the installed files.
 
 | Source | macOS / Linux | Windows PowerShell or Command Prompt |
 | --- | --- | --- |
-| Automatic (Release, then Actions) | `.contrib/db-sync/sync-db.sh` | `.\.contrib\db-sync\sync-db.cmd` |
+| Automatic (Release → Actions → cache → Git) | `.contrib/db-sync/sync-db.sh` | `.\.contrib\db-sync\sync-db.cmd` |
 | Public GitHub Release | `.contrib/db-sync/sync-db.sh --source release` | `.\.contrib\db-sync\sync-db.cmd --source release` |
 | GitHub Actions | `.contrib/db-sync/sync-db.sh --source actions` | `.\.contrib\db-sync\sync-db.cmd --source actions` |
 | Restore files tracked at `HEAD` | `.contrib/db-sync/sync-db.sh --source repo` | `.\.contrib\db-sync\sync-db.cmd --source repo` |
@@ -63,6 +63,31 @@ contents differ from Git. Edits, deletions and additional files in `db/` are
 protected. Stash or move your work before replacing it intentionally. The
 `--force` option discards unstaged DB changes. Resolve staged changes first.
 The script verifies all files before replacing the directory.
+
+#### What happens when a download is unavailable?
+
+With no arguments or `--source auto`, the client looks for a Release for
+the current commit, then tries authenticated Actions. If both are unavailable,
+it warns and restores the **entire last verified download for this worktree**.
+If there is no usable cache, it warns and restores the files tracked at `HEAD`.
+An offline Git restore requires the necessary objects to be present locally.
+A checkout can leave files from different commits in `db/`, so the client
+checks the entire replacement before installing it.
+
+- Each successful remote install saves one bundle and `record.json` under
+  `git rev-parse --git-path att-db-sync/last-good`. Modern bundles use
+  `db.zip`. Legacy split Actions downloads use an expanded `db/` directory.
+  A cache write failure warns without undoing the successful installation.
+- A cache hit requires a recognized repository, a valid record and a match
+  for every file and checksum. The sync record has `channel` set to `cache`,
+  `commit` set to the current checkout and `artifact_commit` set to the
+  downloaded build. The warning names that build. It may be incompatible.
+  Automatic sync retries the current commit next time, including after a Git
+  fallback. Run it manually to retry without switching commits.
+- `--source repo` restores the tracked files and keeps the download for later.
+  `--source release` and `--source actions` fail if unavailable. A newly
+  downloaded bundle that fails validation stops the sync, even in auto mode.
+  It does not replace the DB, the sync record or the previous cache.
 
 Older installations recorded only the commit ID. The first switch can need
 the original checksum manifest to recognize an installed DB that differs from
@@ -105,7 +130,7 @@ $dbsync = '.\.contrib\db-sync\sync-db.cmd'
 git status --short -- db
 & $dbsync --source release
 Get-Content -Raw (git rev-parse --git-path att-db-sync.json) |
-    ConvertFrom-Json | Select-Object channel, commit, release_tag
+    ConvertFrom-Json | Select-Object channel, commit, artifact_commit, release_tag
 git rev-parse HEAD
 ```
 
@@ -116,7 +141,7 @@ dbsync=./.contrib/db-sync/sync-db.sh
 "$dbsync" --source repo
 git status --short -- db
 "$dbsync" --source release
-jq '{channel, commit, release_tag}' "$(git rev-parse --git-path att-db-sync.json)"
+jq '{channel, commit, artifact_commit, release_tag}' "$(git rev-parse --git-path att-db-sync.json)"
 git rev-parse HEAD
 ```
 
@@ -188,7 +213,18 @@ you return to `CI-test`. This example makes no commits on the detached HEAD.
 For an older build that differs from the Git copy, follow the
 [full checkout experiment](../../docs/db-checkout-sync.md#reproduce-in-a-shallow-clone).
 
-### D. Run the optional offline regression tests
+### D. Reuse the previous download offline
+
+1. Complete case A with a published Release. Check that the directory printed
+   by `git rev-parse --git-path att-db-sync/last-good` contains `record.json`
+   and `db.zip`.
+2. Run `--source repo` to leave the already-installed Release. Disconnect the
+   test clone from the network and run the client without arguments. Expect
+   a warning and `channel` set to `cache` in the record shown in case A.
+3. While offline, try `--source release`. Expect an error and an unchanged
+   record. Reconnect and run the client without arguments. Expect `release`.
+
+### E. Run the optional offline regression tests
 
 Developers with Python 3 can run these from the root. CI uses Python 3.13.
 The tests create temporary repositories and local ZIPs. They replace HTTP
@@ -210,7 +246,10 @@ python3 -B -m unittest discover -s tests/db_sync -v
 ```
 
 The first command covers repeated switches, edited and staged files, invalid
-checksums, custom hooks and linked worktrees. The second runs the full suite.
+checksums, custom hooks and linked worktrees. It also switches between two
+commits offline, checks that every file comes from the prior download, retries
+online and tests the Git fallback with a missing or damaged cache. The second
+command runs the full suite.
 Expect `OK`. Git versions without object-ID translation can skip that
 compatibility test. The separate `verify_distribution.py` program needs a
 disposable GitHub Actions checkout and deliberately edits a DB file.
@@ -270,9 +309,9 @@ without such a mapping needs a verified build for the new ID. The checksum of
 each downloaded file remains SHA-256 under either Git object format.
 [Git object format transition](https://git-scm.com/docs/hash-function-transition)
 
-Pull requests produce a test bundle. A delayed or missing public asset leaves
-the current DB available. Retry later, use the Actions bundle, or choose
-`--source repo`. Once the workflow is on `master`, maintainers can use
+Pull requests produce a test bundle. If publication is delayed, automatic
+sync tries Actions, the worktree cache and finally Git. Once the workflow
+is on `master`, maintainers can use
 **Actions → Parser Distribution → Run workflow** on `master` with `target_sha`
 to rebuild an earlier reachable commit that uses the supported Parser layout.
 Commits between push tips may need this step. The separate DB publisher also
@@ -299,10 +338,11 @@ Enable the hook once from a checkout of this version or later.
 | `.contrib/db-sync/sync-db.sh --install-hook` | `.\.contrib\db-sync\sync-db.cmd --install-hook` |
 
 This installs only `post-checkout` and the Bash and PowerShell clients in the
-clone’s common Git directory. If you installed the Python hook, run
-`--install-hook` again from the updated checkout. The existing worktree sync
-records remain usable.
-A normal `git switch` or `git checkout <commit>` then fetches the Release for the
+clone’s common Git directory. **Upgrade any previous hook** by running
+`--install-hook` again from the updated checkout. Existing records remain
+usable. The next successful download populates the cache. To refresh an
+already installed Release, run `--source repo` followed by `--source release`.
+A normal `git switch` or `git checkout <commit>` then starts automatic sync for the
 new `HEAD`, including when the destination commit predates the sync tools.
 Each linked worktree tracks its own installed DB. Run the installer again from a
 newer checkout to update the client. A shallow clone works when the target commit
@@ -316,7 +356,7 @@ existing `post-checkout` to pass Git’s checkout arguments through.
 
 When Git refuses a switch because it would overwrite a file, `HEAD` stays on the
 original commit and Git cannot invoke `post-checkout`. This can happen after
-installing a historical Release whose DB differs from its tracked files. To
+installing a cached or historical DB that differs from the tracked files. To
 restore the tracked DB on that commit, run the installed client from the clone
 root, then retry the switch. From a POSIX shell, run the following command.
 
@@ -331,9 +371,9 @@ From Windows PowerShell, use the installed launcher.
 ```
 
 The sync tool checks for local edits before restoring the managed files. Preserve
-any edits it reports. If an artifact is unavailable or fails verification after a
-successful checkout, the hook reports it and Git completes the checkout. Retry
-later with the sync command. There are no `post-merge` or `post-rewrite` hooks.
+any edits it reports. Git can complete a checkout even when the hook reports
+a verification error. Check the warning or error and the sync record before
+using the DB. Retry later with the sync command. There are no `post-merge` or `post-rewrite` hooks.
 After a pull, merge, rebase or amend, sync manually once a build exists for the
 resulting commit. A local-only commit has no public build.
 

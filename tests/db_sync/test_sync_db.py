@@ -20,6 +20,7 @@ spec = importlib.util.spec_from_file_location("sync_db", SCRIPT)
 sync = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(sync)
 HTTP_DOWNLOADER = sync.download_public_file
+ACTIONS_DOWNLOADER = sync.download_artifact
 
 
 class SourceSwitchTests(unittest.TestCase):
@@ -221,6 +222,234 @@ class SourceSwitchTests(unittest.TestCase):
         self.install("auto")
         self.assertEqual(sync.read_stamp(self.root)["channel"], "release")
 
+    @property
+    def cache(self):
+        return sync.stamp_path(self.root).parent / "att-db-sync" / "last-good"
+
+    def offline(self, source="auto", **kwargs):
+        with patch.object(sync, "download_public_file", return_value=False), patch.object(
+            sync, "github_cli_authenticated", return_value=False
+        ), patch.object(sys, "stderr", io.StringIO()) as warnings:
+            sync.synchronize(self.root, [self.repo], False, source, **kwargs)
+        return warnings.getvalue()
+
+    def test_auto_restores_complete_cached_db_after_mixed_checkout_then_retries(self):
+        self.git("checkout", "-qb", "next")
+        (self.db / "other.lua").write_bytes(b"next\r\n")
+        self.git("add", "db/other.lua")
+        self.git("commit", "-qm", "add db file")
+        next_sha = self.git("rev-parse", "HEAD")
+        self.git("checkout", "-q", "--detach", self.sha)
+        self.install("release")
+        record = sync.read_stamp(self.root)
+        archive = (self.cache / "db.zip").read_bytes()
+        self.assertEqual(json.loads((self.cache / "record.json").read_bytes()), record)
+        self.git("checkout", "-q", "next")
+        self.assertTrue((self.db / "other.lua").exists())
+        warning = self.offline()
+        self.assertIn("WARNING", warning)
+        self.assertIn(self.sha, warning)
+        self.assertEqual(sync.read_stamp(self.root), dict(record, commit=next_sha, channel="cache"))
+        self.assertEqual(sync.file_checksums(self.db), record["files"])
+        self.install("repo")
+        self.assertTrue((self.db / "other.lua").exists())
+        self.offline()
+        self.assertEqual(sync.file_checksums(self.db), record["files"])
+        self.assertEqual(json.loads((self.cache / "record.json").read_bytes()), record)
+        self.assertEqual((self.cache / "db.zip").read_bytes(), archive)
+        self.payload = {"data.lua": b"exact build"}
+        self.install("auto")
+        updated = sync.read_stamp(self.root)
+        self.assertEqual((updated["channel"], updated["artifact_commit"]), ("release", next_sha))
+        self.assertEqual((self.db / "data.lua").read_bytes(), b"exact build")
+        self.assertEqual(json.loads((self.cache / "record.json").read_bytes()), updated)
+        self.assertFalse(self.cache.with_suffix(".previous").exists())
+        self.assertEqual(self.offline(), "")  # Same-commit release fast path.
+
+    def test_auto_without_cache_uses_repo_then_retries(self):
+        self.assertIn("tracked repository DB", self.offline())
+        self.assertEqual(sync.read_stamp(self.root)["channel"], "repo")
+        self.assertFalse(self.cache.exists())
+        self.assertEqual(self.git("status", "--porcelain", "--", "db"), "")
+        self.install("auto")
+        self.assertEqual(sync.read_stamp(self.root)["channel"], "release")
+
+    def test_actions_transport_failure_uses_cache_but_explicit_sources_are_strict(self):
+        self.install("actions")
+        self.install("repo")
+        for source in ("release", "actions"):
+            with self.assertRaises(sync.DownloadUnavailable):
+                self.offline(source)
+            self.assertEqual(sync.read_stamp(self.root)["channel"], "repo")
+        self.release_available = False
+        original_run = sync.run
+
+        def offline_gh(command, *args, **kwargs):
+            if command[:3] == ["gh", "run", "download"]:
+                return subprocess.CompletedProcess(command, 1, "", "network error")
+            return original_run(command, *args, **kwargs)
+
+        with patch.object(sync, "run", offline_gh), patch.object(
+            sync, "download_artifact", ACTIONS_DOWNLOADER
+        ), patch.object(sync, "find_run", return_value=None), patch.object(
+            sys, "stderr", io.StringIO()
+        ) as warnings:
+            self.install("auto")
+            self.assertIn(self.sha, warnings.getvalue())
+            with self.assertRaisesRegex(sync.DownloadUnavailable, "network error"):
+                self.install("actions")
+        stamp = sync.read_stamp(self.root)
+        self.assertEqual((stamp["channel"], stamp["run_id"]), ("cache", 100))
+        self.assertEqual((self.db / "new.lua").read_bytes(), b"extra")
+
+    def test_auto_never_masks_a_corrupt_remote_or_overwrites_local_edits(self):
+        self.install("release")
+        self.install("repo")
+        record = (self.cache / "record.json").read_bytes()
+        self.corrupt = True
+        for self.release_available in (True, False):
+            with self.assertRaisesRegex(sync.SyncError, "Checksum mismatch"):
+                self.install("auto")
+            self.assertEqual(sync.read_stamp(self.root)["channel"], "repo")
+            self.assertEqual((self.cache / "record.json").read_bytes(), record)
+        (self.db / "data.lua").write_bytes(b"local")
+        with self.assertRaisesRegex(sync.SyncError, "Local db changes"):
+            self.offline()
+        self.git("add", "db/data.lua")
+        with self.assertRaisesRegex(sync.SyncError, "staged"):
+            self.offline()
+        self.assertEqual((self.db / "data.lua").read_bytes(), b"local")
+
+    def test_bad_cache_is_ignored_without_replacing_it(self):
+        self.install("release")
+        record = sync.read_stamp(self.root)
+        self.install("repo")
+        path = self.cache / "record.json"
+        for changes in (
+            {"channel": "cache"}, {"file_hash_algorithm": "sha512"},
+            {"repository": "another/repo"}, {"run_id": True},
+            {"artifact_commit": "f" * 40}, {"git_object_format": "sha256"},
+            {"files": {"../outside": "a" * 64}}, {"files": {"data.lua": "0" * 64}},
+        ):
+            with self.subTest(changes=changes):
+                bad = json.dumps(dict(record, **changes)).encode()
+                path.write_bytes(bad)
+                self.assertIn("Ignoring unusable DB cache", self.offline())
+                self.assertEqual(sync.read_stamp(self.root)["channel"], "repo")
+                self.assertEqual(path.read_bytes(), bad)
+        path.write_bytes(json.dumps(record).encode())
+        archive = self.cache / "db.zip"
+        with zipfile.ZipFile(archive, "w") as bundle:
+            bundle.writestr("../outside", b"outside")
+        self.assertIn("Unsafe", self.offline())
+        self.assertEqual((self.db / "data.lua").read_bytes(), b"tracked\r\n")
+        self.write_bundle_file(archive)
+        self.offline(release_repository=record["repository"].lower())
+        self.assertEqual(sync.read_stamp(self.root)["channel"], "cache")
+
+    def test_legacy_actions_cache_rechecks_the_tree(self):
+        def legacy(root, repository, run, name, destination):
+            if name.endswith("-checksums"):
+                self.write_bundle_file(destination / "db.sha256")
+            else:
+                for filename, data in self.payload.items():
+                    (destination / filename).write_bytes(data)
+
+        with patch.object(sync, "find_bundle_run", return_value=None), patch.object(
+            sync, "find_run", return_value=101
+        ), patch.object(sync, "download_artifact", legacy):
+            self.install("actions")
+        self.assertFalse((self.cache / "db.zip").exists())
+        self.install("repo")
+        self.offline()
+        stamp = sync.read_stamp(self.root)
+        self.assertEqual((stamp["channel"], stamp["run_id"]), ("cache", 101))
+        (self.cache / "db" / "new.lua").write_bytes(b"tampered")
+        self.assertIn("Ignoring unusable DB cache", self.offline())
+        self.assertEqual(self.git("status", "--porcelain", "--", "db"), "")
+
+    def test_cache_failure_keeps_previous_cache_and_successful_install(self):
+        self.install("release")
+        self.payload = {"data.lua": b"new download"}
+        rename = Path.rename
+
+        def fail_publication(path, target):
+            if target == self.cache and path.name == "last-good":
+                raise OSError("simulated cache publication failure")
+            return rename(path, target)
+
+        with patch.object(Path, "rename", fail_publication), patch.object(
+            sys, "stderr", io.StringIO()
+        ) as warnings:
+            self.install("actions")
+            self.assertIn("simulated cache publication failure", warnings.getvalue())
+        self.assertEqual(sync.read_stamp(self.root)["channel"], "actions")
+        self.assertEqual((self.db / "data.lua").read_bytes(), b"new download")
+        self.offline()
+        self.assertEqual((self.db / "data.lua").read_bytes(), b"generated")
+        self.assertEqual(sync.read_stamp(self.root)["release_tag"], self.week)
+
+    def test_interrupted_cache_publication_uses_backup_without_modifying_it(self):
+        self.install("release")
+        self.install("repo")
+        previous = self.cache.with_suffix(".previous")
+        self.cache.rename(previous)
+        self.offline()
+        self.assertEqual(sync.read_stamp(self.root)["channel"], "cache")
+        self.assertFalse(self.cache.exists())
+        self.assertTrue(previous.is_dir())
+        self.install("actions")
+        self.assertFalse(previous.exists())
+        self.assertEqual(json.loads((self.cache / "record.json").read_bytes())["channel"], "actions")
+
+    @unittest.skipIf(os.name == "nt", "Creating symlinks may require Windows developer mode")
+    def test_cache_rejects_symlinks_even_when_contents_are_valid(self):
+        self.install("release")
+        self.install("repo")
+        for item in ("db.zip", "record.json", ""):
+            with self.subTest(item=item):
+                path = self.cache / item
+                target = self.root / "elsewhere"
+                path.rename(target)
+                path.symlink_to(target)
+                self.assertIn("Ignoring unusable DB cache", self.offline())
+                self.assertEqual(sync.read_stamp(self.root)["channel"], "repo")
+                path.unlink()
+                target.rename(path)
+
+    def test_auto_cache_fallback_protects_concurrent_edits_and_native_sync(self):
+        self.install("actions")
+        original = sync.read_stamp(self.root)
+        lock = sync.stamp_path(self.root).with_suffix(".json.lockdir")
+        lock.mkdir()
+        with self.assertRaisesRegex(sync.SyncError, "Another db sync"):
+            self.offline()
+        lock.rmdir()
+        read_cache = sync.read_cache
+
+        def edit_db(*args):
+            self.assertTrue(lock.is_dir())
+            (self.db / "data.lua").write_bytes(b"changed during sync")
+            return read_cache(*args)
+
+        with patch.object(sync, "read_cache", edit_db):
+            with self.assertRaisesRegex(sync.SyncError, "changed during synchronization"):
+                self.offline()
+        self.assertEqual(sync.read_stamp(self.root), original)
+        self.assertEqual((self.db / "data.lua").read_bytes(), b"changed during sync")
+        self.assertFalse(lock.exists())
+
+    def test_failed_install_does_not_update_cache(self):
+        self.install("release")
+        record = sync.read_stamp(self.root)
+        self.payload = {"data.lua": b"new download"}
+        with patch.object(Path, "replace", side_effect=OSError("record write failed")):
+            with self.assertRaisesRegex(OSError, "record write failed"):
+                self.install("actions")
+        self.assertEqual(sync.read_stamp(self.root), record)
+        self.assertEqual(sync.file_checksums(self.db), record["files"])
+        self.assertEqual(json.loads((self.cache / "record.json").read_bytes()), record)
+
     def test_legacy_stamp_is_reverified_before_accepting_or_overwriting(self):
         self.install("release")
         stamp = sync.read_stamp(self.root)
@@ -256,7 +485,7 @@ class SourceSwitchTests(unittest.TestCase):
             url = request.full_url
             requests.append(url)
             if url not in assets:
-                raise urllib.error.HTTPError(url, 404, "Not found", {}, None)
+                raise urllib.error.HTTPError(url, 404, "Not found", {}, io.BytesIO())
             return io.BytesIO(assets[url])
 
         with patch.object(sync, "download_public_file", HTTP_DOWNLOADER), patch.object(
@@ -402,6 +631,9 @@ class SourceSwitchTests(unittest.TestCase):
             self.assertEqual([call.args[-1] for call in explicit.call_args_list],
                              [f"db-bundle-sha256-{self.sha}", f"db-bundle-sha1-{alias}"])
             self.assertEqual(sync.read_stamp(self.root)["run_id"], 101)
+        self.install("repo")
+        self.assertIn(alias, self.offline())
+        self.assertEqual(sync.read_stamp(self.root), dict(state, run_id=101, channel="cache"))
 
     def test_release_and_actions_lookup_with_verified_alias(self):
         self.make_sha256_repository()
@@ -500,7 +732,7 @@ class SourceSwitchTests(unittest.TestCase):
     def test_lookup_can_fall_back_to_the_next_remote(self):
         def inaccessible_fork(root, repository, artifact_name, commit):
             if repository == "fork/AllTheThings":
-                raise sync.SyncError("Absent or inaccessible repository")
+                raise sync.DownloadUnavailable("Absent or inaccessible repository")
             return 100
         with patch.object(sync, "find_bundle_run", inaccessible_fork):
             sync.synchronize(self.root, ["fork/AllTheThings", self.repo], False, "actions")

@@ -175,6 +175,128 @@ class NativeSha256Tests(OfflineRepository):
 
 
 class InstalledHookTests(OfflineRepository):
+    def cached_pair(self, stamp):
+        directory = stamp.parent / "att-db-sync" / "last-good"
+        return (directory / "record.json").read_bytes(), (directory / "db.zip").read_bytes()
+
+    def sync_current_release(self):
+        result = self.sync("--source", "release")
+        self.assertEqual(result.returncode, 0, result.stdout)
+        return self.assert_installed_release(self.repo, self.current)
+
+    def checkout_historical_release(self):
+        result = self.install()
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.git("switch", "-q", "--detach", self.old)
+        return self.assert_installed_release(self.repo, self.old)
+
+    def test_checkout_restores_complete_cached_db_then_retries_release(self):
+        stamp = self.checkout_historical_release()
+        previous = json.loads(stamp.read_bytes())
+        cached = self.cached_pair(stamp)
+        self.assertEqual(json.loads(cached[0]), previous)
+
+        # Git updates edition.lua but leaves the previously installed common.lua.
+        # The hook must replace this mix with the entire last verified download.
+        self.assets.rename(self.base / "offline")
+        self.git("switch", "-q", "--detach", self.current)
+        self.assertIn("warning", self.checkout_log.lower())
+        self.assertIn(self.old[:12], self.checkout_log)
+        record = json.loads(stamp.read_bytes())
+        self.assertEqual((record["channel"], record["commit"]), ("cache", self.current))
+        for key in ("repository", "release_tag", "artifact_commit", "artifact_object_format",
+                    "file_hash_algorithm", "files"):
+            self.assertEqual(record[key], previous[key], key)
+        self.assertEqual({p.name: p.read_bytes() for p in (self.repo / "db").iterdir()}, {
+            "common.lua": f"generated from {self.old}\n".encode(), "edition.lua": b"legacy\n",
+        })
+        self.assertEqual(self.cached_pair(stamp), cached)
+
+        self.publish(self.current, b"current\n")
+        result = self.sync()
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.assert_installed_release(self.repo, self.current)
+        new_record, archive = self.cached_pair(stamp)
+        self.assertEqual(json.loads(new_record), json.loads(stamp.read_bytes()))
+        self.assertNotEqual(archive, cached[1])
+
+    def test_missing_build_in_new_worktree_cannot_borrow_main_cache(self):
+        result = self.install()
+        self.assertEqual(result.returncode, 0, result.stdout)
+        main = self.sync_current_release()
+        cached = self.cached_pair(main)
+        self.assets.rename(self.base / "offline")
+
+        linked = self.base / "offline worktree"
+        self.git("worktree", "add", "-q", "--detach", str(linked), self.old)
+        self.assertIn("warning", self.checkout_log.lower())
+        stamp = linked / self.git("rev-parse", "--git-path", "att-db-sync.json", cwd=linked)
+        record = json.loads(stamp.read_bytes())
+        self.assertEqual((record["channel"], record["commit"]), ("repo", self.old))
+        self.assertFalse(record.get("artifact_commit"))
+        self.assertEqual(self.git("status", "--porcelain", "--", "db", cwd=linked), "")
+        self.assertEqual(self.cached_pair(main), cached)
+        self.assert_installed_release(self.repo, self.current)
+
+    def test_corrupt_cache_falls_back_to_git_on_checkout(self):
+        stamp = self.checkout_historical_release()
+        self.assets.rename(self.base / "offline")
+        # Keep a readable ZIP with the right paths but a mismatched file hash.
+        archive = stamp.parent / "att-db-sync" / "last-good" / "db.zip"
+        with zipfile.ZipFile(archive, "w") as bundle:
+            bundle.writestr("common.lua", b"tampered\n")
+            bundle.writestr("edition.lua", b"legacy\n")
+
+        self.git("switch", "-q", "--detach", self.current)
+        self.assertIn("warning", self.checkout_log.lower())
+        record = json.loads(stamp.read_bytes())
+        self.assertEqual((record["channel"], record["commit"]), ("repo", self.current))
+        self.assertFalse(record.get("artifact_commit"))
+        self.assertEqual(self.git("status", "--porcelain", "--", "db"), "")
+
+    def test_explicit_sources_never_substitute_or_evict_the_cache(self):
+        stamp = self.checkout_historical_release()
+        cached = self.cached_pair(stamp)
+        self.assets.rename(self.base / "offline")
+        self.git("switch", "-q", "--detach", self.current)
+        self.assertEqual(json.loads(stamp.read_bytes())["channel"], "cache")
+        # Restoring tracked files allows switching commits when the cached
+        # edition.lua differs from HEAD and Git would refuse the checkout.
+        result = self.sync("--source", "repo")
+        self.assertEqual(result.returncode, 0, result.stdout)
+        before = stamp.read_bytes()
+        self.assertEqual(json.loads(before)["channel"], "repo")
+        for source in ("release", "actions"):
+            result = self.sync("--source", source)
+            self.assertNotEqual(result.returncode, 0, result.stdout)
+            self.assertEqual(stamp.read_bytes(), before)
+            self.assertEqual(self.cached_pair(stamp), cached)
+            self.assertEqual(self.git("status", "--porcelain", "--", "db"), "")
+
+        self.git("switch", "-q", "--detach", self.old)
+        self.assertEqual(json.loads(stamp.read_bytes())["channel"], "cache")
+        self.assertEqual((self.repo / "db/common.lua").read_bytes(), f"generated from {self.old}\n".encode())
+        self.assertEqual(self.cached_pair(stamp), cached)
+
+    def test_offline_fallback_protects_local_edits_and_staged_files(self):
+        stamp = self.sync_current_release()
+        cached = self.cached_pair(stamp)
+        before = stamp.read_bytes()
+        self.assets.rename(self.base / "offline")
+        edited = self.repo / "db/common.lua"
+        edited.write_bytes(b"local edit\n")
+        refusal = self.sync()
+        self.assertNotEqual(refusal.returncode, 0, refusal.stdout)
+        self.assertIn("local db changes", refusal.stdout.lower())
+        self.git("add", "db/common.lua")
+        refusal = self.sync("--force")
+        self.assertNotEqual(refusal.returncode, 0, refusal.stdout)
+        self.assertIn("staged", refusal.stdout.lower())
+        self.assertEqual(self.git("show", ":db/common.lua"), "local edit")
+        self.assertEqual(edited.read_bytes(), b"local edit\n")
+        self.assertEqual(stamp.read_bytes(), before)
+        self.assertEqual(self.cached_pair(stamp), cached)
+
     def test_historical_checkout_and_linked_worktree_use_installed_client(self):
         for _ in range(2):
             result = self.install()
@@ -284,17 +406,22 @@ class InstalledHookTests(OfflineRepository):
         self.assertEqual(upgraded["files"], {p: hashlib.sha256(b).hexdigest() for p, b in db_bytes().items()})
 
     def test_native_bad_manifest_keeps_db_and_stamp(self):
+        stamp = self.sync_current_release()
+        cached = self.cached_pair(stamp)
         result = self.sync("--source", "repo")
         self.assertEqual(result.returncode, 0, result.stdout)
-        stamp = self.repo / ".git/att-db-sync.json"
         before = stamp.read_bytes()
+        self.publish(self.current, b"unverified build\n")
         manifest = self.assets / "db-2020-W53" / f"db-sha1-{self.current}.sha256"
         manifest.write_bytes(b"0" * 64 + manifest.read_bytes()[64:])
-        result = self.sync("--source", "release")
-        self.assertNotEqual(result.returncode, 0, result.stdout)
-        self.assertIn("checksum mismatch", result.stdout.lower())
-        self.assertEqual(self.git("status", "--porcelain", "--", "db"), "")
-        self.assertEqual(stamp.read_bytes(), before)
+        for source in ("release", "auto"):
+            with self.subTest(source=source):
+                result = self.sync("--source", source)
+                self.assertNotEqual(result.returncode, 0, result.stdout)
+                self.assertIn("checksum mismatch", result.stdout.lower())
+                self.assertEqual(self.git("status", "--porcelain", "--", "db"), "")
+                self.assertEqual(stamp.read_bytes(), before)
+                self.assertEqual(self.cached_pair(stamp), cached)
 
     def test_upgrades_opt_in_checked_in_att_hooks_for_historical_commits(self):
         self.git("config", "core.hooksPath", ".githooks")

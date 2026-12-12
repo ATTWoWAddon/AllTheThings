@@ -146,10 +146,9 @@ db_fetch_actions() {
     local key=$1 oid=${1#*-} repo
     for repo in "${repositories[@]}"; do
         db_find_bundle "$repo" "db-bundle-$key" "$oid" || continue
-        db_download_artifact "$repo" "$run_id" "db-bundle-$key" "$tmp/actions" ||
-            die "Could not download the Actions bundle for $key"
-        db_unique_file "$tmp/actions" "db-$key.zip" "$tmp/bundle.zip" &&
-            db_unique_file "$tmp/actions" "db-$key.$file_hash_algorithm" "$tmp/manifest" ||
+        db_download_artifact "$repo" "$run_id" "db-bundle-$key" "$tmp/actions-$key" || return 1
+        db_unique_file "$tmp/actions-$key" "db-$key.zip" "$tmp/bundle.zip" &&
+            db_unique_file "$tmp/actions-$key" "db-$key.$file_hash_algorithm" "$tmp/manifest" ||
             die "Actions bundle for $key is incomplete or ambiguous"
         channel=actions
         repository=$repo
@@ -158,10 +157,12 @@ db_fetch_actions() {
     [[ -z $requested_run ]] || return 1
     for repo in "${repositories[@]}"; do
         db_find_legacy_run "$repo" "$oid" || continue
-        db_download_artifact "$repo" "$run_id" "db-$oid" "$tmp/downloaded" &&
-            db_download_artifact "$repo" "$run_id" "db-$oid-checksums" "$tmp/checksums" &&
-            db_unique_file "$tmp/checksums" "db.$file_hash_algorithm" "$tmp/manifest" ||
-            die "Could not download both legacy Actions artifacts for $oid"
+        # Isolate partial transfers from the next Git object format or cache.
+        db_download_artifact "$repo" "$run_id" "db-$oid" "$tmp/legacy-$key" || return 1
+        db_download_artifact "$repo" "$run_id" "db-$oid-checksums" "$tmp/checksums-$key" || return 1
+        db_unique_file "$tmp/checksums-$key" "db.$file_hash_algorithm" "$tmp/manifest" ||
+            die "Legacy Actions checksums for $oid are incomplete or ambiguous"
+        mv "$tmp/legacy-$key" "$tmp/downloaded" || die "Cannot stage the legacy DB"
         channel=actions-legacy
         repository=$repo
         return 0
@@ -209,6 +210,7 @@ fetch_db() {
             fi
         done
     fi
+    [[ $source_mode == auto ]] && return 1
     die "No $source_mode artifact is available for ${commit:0:12}. Retry later or use --source repo."
 }
 

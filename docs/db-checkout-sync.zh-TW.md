@@ -43,20 +43,32 @@ unzip -Z -h | head -n 1
 | 操作 | macOS / Linux | Windows PowerShell 或命令提示字元 |
 | --- | --- | --- |
 | 安裝或更新 hook | `.contrib/db-sync/sync-db.sh --install-hook` | `.\.contrib\db-sync\sync-db.cmd --install-hook` |
-| 立即同步（先找 Release，再找 Actions） | `.contrib/db-sync/sync-db.sh` | `.\.contrib\db-sync\sync-db.cmd` |
+| 立即同步（Release → Actions → 快取 → Git） | `.contrib/db-sync/sync-db.sh` | `.\.contrib\db-sync\sync-db.cmd` |
 | 下載公開 Release | `.contrib/db-sync/sync-db.sh --source release` | `.\.contrib\db-sync\sync-db.cmd --source release` |
 | 從 GitHub Actions 下載 | `.contrib/db-sync/sync-db.sh --source actions` | `.\.contrib\db-sync\sync-db.cmd --source actions` |
 | 還原 `HEAD` 追蹤的檔案 | `.contrib/db-sync/sync-db.sh --source repo` | `.\.contrib\db-sync\sync-db.cmd --source repo` |
 
-每個 clone 執行一次 `--install-hook` 即可。若已安裝舊版 Python hook，請在新版提交上再執行一次。安裝程式會沿用既有同步紀錄，只安裝 `post-checkout`。下次執行 `git switch` 或 `git checkout <commit>` 時會自動同步。單獨還原檔案時會保留 Git 還原的版本。若要立即同步，請執行不帶參數的同步指令。
+每個 clone 執行一次 `--install-hook` 即可。若已安裝舊版 hook，請在新版提交上再執行一次。安裝程式會沿用既有同步紀錄，只安裝 `post-checkout`。下次執行 `git switch` 或 `git checkout <commit>` 時會自動同步。單獨還原檔案時會保留 Git 還原的版本。若要立即同步，請執行不帶參數的同步指令。
 
 hook 和用戶端安裝在共用的 Git 目錄，因此切換到同步工具推出前的提交也能使用。每個 worktree 各自記錄已安裝的 DB。若已有自訂 hook，請從現有的 `post-checkout` 呼叫安裝程式列出的處理程式，並用 `"$@"` 傳入原始參數。
 
 公開 Release 可免登入下載。從 Actions 下載時，需先登入 GitHub CLI（`gh`）。要切換來源，直接執行對應的指令即可。用戶端會在替換前檢查已安裝的檔案。若工具提示有本機修改，請先保存。工具不會安裝 `post-merge` 或 `post-rewrite`。只存在本機的提交沒有已發佈的 DB。執行 pull、merge、rebase 或 amend 後，請等對應提交的建置版本可用時再手動同步。[更多同步選項](../.contrib/db-sync/README.md)
 
+## 無法下載時如何處理
+
+自動同步會先找目前提交的 Release，再嘗試 Actions。如果兩者都無法取得，用戶端會發出警告，並完整還原這個 worktree 上次下載且通過驗證的 DB。如果快取不存在、已損毀或來自無法辨識的儲存庫，用戶端會發出警告，並還原 `HEAD` 追蹤的檔案。離線還原 Git 版本的前提是本機已有所需的 Git 物件。兩種情況都會保護本機修改。
+
+每次成功下載並安裝後，用戶端只保留最新一份快取。執行 `git rev-parse --git-path att-db-sync/last-good` 可查到 `record.json` 和 `db.zip` 所在的目錄。舊版 Actions 的分開下載項目會以解壓後的 `db/` 目錄保存。升級後，請在已發佈的提交上依序執行 `--source repo` 和 `--source release` 建立快取。還原 Git 版本會保留快取。
+
+快取的 DB 可能與目前提交不相容。在 `att-db-sync.json` 中，`channel` 會是 `cache`，`commit` 代表目前 checkout 的提交，`artifact_commit` 則代表實際建置 DB 的提交。恢復連線後，再執行自動同步即可重試目前提交。如果 Git 在 hook 啟動前就阻止切換，請先保存本機修改，執行 `--source repo`，再重試切換。
+
+明確指定 `--source release` 或 `--source actions` 時，用戶端不會改用其他來源。若新下載的檔案未通過驗證，即使是自動同步也會停止，保留原本的 DB、同步紀錄和快取。Git 本身仍可能完成 checkout。
+
 ## 在本機確認安裝結果
 
 在獨立的測試用 clone 中先執行 `--source repo`，確認 `git status --short -- db` 沒有輸出。接著在已有公開建置的提交執行 `--source release`，再重複一次這兩個步驟。`channel` 欄位位於 `att-db-sync.json`，應在 `repo` 和 `release` 之間交替。`commit` 欄位應始終與 `git rev-parse HEAD` 一致。[本機測試案例](../.contrib/db-sync/README.md#local-test-cases)提供 PowerShell 和 Bash 範例、本機修改保護檢查與選用的離線測試。
+
+若要測試離線還原，成功下載後請先執行 `--source repo`。將測試用 clone 斷網後，執行不帶參數的同步指令。此時應看到警告，且 `channel` 應為 `cache`。恢復連線後再試一次，已發佈的提交應顯示 `release`。
 
 ## 用戶端如何尋找建置版本
 

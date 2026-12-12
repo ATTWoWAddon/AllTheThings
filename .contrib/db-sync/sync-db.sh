@@ -19,7 +19,7 @@ Usage: sync-db.sh [--source auto|repo|release|actions] [--force]
                   [--release-repo OWNER/REPO] [--repo OWNER/REPO] [--run-id ID]
        sync-db.sh --install-hook
 
-Default: try the public Release, then authenticated GitHub Actions.
+Default: try Release, Actions, the last verified download, then the tracked DB.
 Use --source repo to restore the tracked DB. --force discards unstaged DB edits.
 --install-hook installs or updates automatic downloads after a checkout.
 HELP
@@ -107,10 +107,10 @@ hash_tree() (
     local directory=$1
     [[ ! -L $directory && ( ! -e $directory || -d $directory ) ]] || die "Expected a DB directory: $directory"
     [[ -d $directory ]] || exit 0
-    cd -- "$directory"
-    find . ! -type f ! -type d -print > "$tmp/special"
+    cd -- "$directory" || return 1
+    find . ! -type f ! -type d -print > "$tmp/special" || return 1
     [[ ! -s $tmp/special ]] || die "Unsupported file in DB: $(head -1 "$tmp/special")"
-    find . -type f -print0 > "$tmp/paths"
+    find . -type f -print0 > "$tmp/paths" || return 1
     [[ -s $tmp/paths ]] || exit 0
     xargs -0 "${hash_command[@]}" < "$tmp/paths" |
         awk -v width="$hash_width" '
@@ -138,11 +138,11 @@ normalize_manifest() {
 }
 
 unpack_bundle() {
-    local archive=$tmp/bundle.zip
+    local archive=$1 destination=$2
     # Check the central directory before extraction, then verify the actual tree.
     unset UNZIP UNZIPOPT ZIPINFO ZIPINFOOPT
-    unzip -Z1 "$archive" > "$tmp/names"
-    unzip -Z -l "$archive" > "$tmp/modes"
+    unzip -Z1 "$archive" > "$tmp/names" || return 1
+    unzip -Z -l "$archive" > "$tmp/modes" || return 1
     if grep -q '^l' "$tmp/modes"; then die 'Symlink in DB archive'; fi
     awk '
         {
@@ -151,8 +151,8 @@ unpack_bundle() {
                 seen[tolower($0)]++) exit 1
         }
     ' "$tmp/names" || die 'Unsafe or duplicate path in DB archive'
-    mkdir "$tmp/downloaded"
-    unzip -qq -n "$archive" -d "$tmp/downloaded" </dev/null
+    mkdir "$destination" || return 1
+    unzip -qq -n "$archive" -d "$destination" </dev/null
 }
 
 checkout_repo() {
@@ -283,6 +283,7 @@ object_format=$(git rev-parse --show-object-format)
 [[ $object_format:$commit =~ ^(sha1:[0-9a-f]{40}|sha256:[0-9a-f]{64})$ ]] || die 'Invalid Git object ID'
 stamp=$(git rev-parse --path-format=absolute --git-path att-db-sync.json)
 [[ ! -L $stamp && ( ! -e $stamp || -f $stamp ) ]] || die "Invalid DB sync record: $stamp"
+source "$script_dir/cache-db.sh"
 lock=$stamp.lockdir
 tmp= pending= selected= had_db=true
 mkdir "$lock" 2>/dev/null || die "Another db sync is running or lock unavailable: $lock"
@@ -300,20 +301,30 @@ if already_installed; then
     exit 0
 fi
 
-channel=repo repository= run_id= release_tag= artifact_object_format= artifact_commit=
-if [[ $source_mode = repo ]]; then
-    checkout_repo
-    selected=$tmp/checkout/db
-    cp "$tmp/repo" "$tmp/new"
-    provenance='repository HEAD'
-else
-    fetch_db
+warning=
+# Only a missing download can trigger fallback. Never mask a bad download.
+if [[ $source_mode != repo ]] && fetch_db; then
     normalize_manifest "$tmp/manifest" > "$tmp/expected" || die 'Invalid DB checksum manifest'
-    if [[ $channel != actions-legacy ]]; then unpack_bundle; fi
+    if [[ $channel != actions-legacy ]]; then unpack_bundle "$tmp/bundle.zip" "$tmp/downloaded"; fi
     selected=$tmp/downloaded
     hash_tree "$selected" > "$tmp/new"
     cmp -s "$tmp/expected" "$tmp/new" || die 'Checksum mismatch or unexpected DB file list'
     provenance="$repository $channel${release_tag:+ $release_tag}${run_id:+ run $run_id}"
+elif [[ $source_mode == auto ]] && verify_db_cache; then
+    IFS='|' read -r cached_channel repository run_id release_tag artifact_object_format artifact_commit < "$tmp/cache-meta"
+    channel=cache
+    selected=$tmp/cached
+    provenance="cached $repository $cached_channel $artifact_commit"
+    warning="No download for ${commit:0:12}. Using cached DB from $artifact_commit, which may be incompatible."
+else
+    channel=repo repository= run_id= release_tag= artifact_object_format= artifact_commit=
+    checkout_repo
+    selected=$tmp/checkout/db
+    cp "$tmp/repo" "$tmp/new"
+    provenance='repository HEAD'
+    if [[ $source_mode == auto ]]; then
+        warning="No download for ${commit:0:12} and no usable DB cache. Using repository HEAD."
+    fi
 fi
 protect_edits
 pending=$(mktemp "$stamp.XXXXXXXX")
@@ -325,4 +336,9 @@ cmp -s "$tmp/current" "$tmp/recheck" || die 'Local db changed during synchroniza
 if [[ -d db ]]; then mv db "$tmp/backup"; else had_db=false; fi
 mv "$selected" db
 mv -f "$pending" "$stamp"
+if [[ -n $warning ]]; then printf 'db sync: warning: %s\n' "$warning" >&2; fi
+case $channel in
+    release|actions|actions-legacy)
+        save_db_cache || printf 'db sync: warning: Could not save the last verified DB.\n' >&2 ;;
+esac
 printf 'Synchronized %d db files for %s from %s.\n' "$(wc -l < "$tmp/new")" "${commit:0:12}" "$provenance"

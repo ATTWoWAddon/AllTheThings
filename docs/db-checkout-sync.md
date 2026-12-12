@@ -55,13 +55,13 @@ clone example requires a [GitHub SSH key](https://docs.github.com/en/authenticat
 | Task | macOS / Linux | Windows PowerShell or Command Prompt |
 | --- | --- | --- |
 | Install or update the hook | `.contrib/db-sync/sync-db.sh --install-hook` | `.\.contrib\db-sync\sync-db.cmd --install-hook` |
-| Sync now (Release, then Actions) | `.contrib/db-sync/sync-db.sh` | `.\.contrib\db-sync\sync-db.cmd` |
+| Sync now (Release → Actions → cache → Git) | `.contrib/db-sync/sync-db.sh` | `.\.contrib\db-sync\sync-db.cmd` |
 | Download the public Release | `.contrib/db-sync/sync-db.sh --source release` | `.\.contrib\db-sync\sync-db.cmd --source release` |
 | Download from GitHub Actions | `.contrib/db-sync/sync-db.sh --source actions` | `.\.contrib\db-sync\sync-db.cmd --source actions` |
 | Restore the files tracked at `HEAD` | `.contrib/db-sync/sync-db.sh --source repo` | `.\.contrib\db-sync\sync-db.cmd --source repo` |
 
-Run `--install-hook` once per clone. If you installed the previous Python-based
-hook, run the command again from the updated checkout. The installer reuses
+Run `--install-hook` once per clone. If you installed an earlier hook,
+run the command again from the updated checkout. The installer reuses
 existing sync records and installs only `post-checkout`. The next `git switch` or
 `git checkout <commit>` triggers a sync. Restoring a single file leaves the Git
 version in place. To sync immediately, run the command without arguments.
@@ -79,6 +79,30 @@ reports local edits, save them first. There are no `post-merge` or
 merge, rebase or amend, sync manually when a build for the resulting commit
 is available. [More sync options](../.contrib/db-sync/README.md)
 
+## When a download is unavailable
+
+Automatic sync tries the current commit’s Release and then Actions. If neither
+is available, it warns and restores the entire last verified download for this
+worktree. If the cache is missing, damaged or from an unrecognized repository,
+it warns and restores the files tracked at `HEAD`. Offline Git restores require
+the necessary objects locally. The client protects local edits in both cases.
+
+Each successful download and installation replaces one cached copy. Run
+`git rev-parse --git-path att-db-sync/last-good` to locate `record.json` and
+`db.zip`. Older split Actions downloads store an expanded `db/` instead of a
+ZIP. To populate the cache after an upgrade, run `--source repo` followed by
+`--source release` on a published commit. Restoring Git keeps the cache.
+
+A cached DB may be incompatible with the current checkout. In
+`att-db-sync.json`, `channel` is `cache`, `commit` identifies the checkout and
+`artifact_commit` identifies the actual build. Run automatic sync again when
+online to retry the current commit. If Git blocks a switch before the hook can
+run, save local edits, run `--source repo` and retry the switch.
+
+Explicit `--source release` and `--source actions` never change sources.
+If a new download fails verification, even automatic sync stops without
+replacing the DB, the record or the cache. Git may still complete the checkout.
+
 ## Check the installation locally
 
 In a disposable clone, run `--source repo` and check that `git status --short -- db`
@@ -87,6 +111,11 @@ both commands. The `channel` field in `att-db-sync.json` should alternate betwee
 `repo` and `release`. The `commit` field should always match `git rev-parse HEAD`.
 The [local tests](../.contrib/db-sync/README.md#local-test-cases) include
 PowerShell and Bash examples, a local edit check and optional offline tests.
+
+To check offline recovery, restore `--source repo` after a successful download.
+Disconnect the test clone from the network and run the client without
+arguments. Expect a warning and `channel` set to `cache`. Reconnect and retry.
+Expect `release` for the published commit.
 
 ## How the client finds a build
 

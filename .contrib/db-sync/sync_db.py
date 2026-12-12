@@ -11,12 +11,14 @@ import json
 import os
 import re
 import shutil
+import stat
 import subprocess
 import sys
 import tempfile
 import urllib.error
 import urllib.request
 import zipfile
+import zlib
 from pathlib import Path
 from pathlib import PurePosixPath
 from typing import Dict, Iterable, List, NamedTuple, NoReturn, Optional, Tuple
@@ -160,8 +162,11 @@ def read_stamp(root: Path) -> dict:
 
 @contextmanager
 def sync_lock(root: Path):
-    # The OS releases this per-worktree lock even when the process is killed.
-    with stamp_path(root).with_suffix(".lock").open("a+b") as lock:
+    # Keep the original lock for compatibility with older Python clients.
+    state = stamp_path(root)
+    if state.is_symlink() or (state.exists() and not state.is_file()):
+        raise SyncError(f"Invalid DB sync record: {state}")
+    with state.with_suffix(".lock").open("a+b") as lock:
         if os.name == "nt":
             import msvcrt
             lock.seek(0)
@@ -175,7 +180,16 @@ def sync_lock(root: Path):
                 fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
             except BlockingIOError as error:
                 raise SyncError("Another db sync is running") from error
-        yield
+        # Coordinate with the Bash and PowerShell clients as well.
+        shared = state.with_suffix(".json.lockdir")
+        try:
+            shared.mkdir()
+        except FileExistsError as error:
+            raise SyncError("Another db sync is running") from error
+        try:
+            yield
+        finally:
+            shared.rmdir()
 
 
 def checkout_repo_db(root: Path, commit: str, temporary: Path) -> Path:
@@ -224,7 +238,7 @@ def find_run(root: Path, repository: str, commit: str) -> Optional[int]:
     )
     if result.returncode:
         detail = result.stderr.strip() or result.stdout.strip()
-        raise SyncError(detail or f"Unable to query Actions in {repository}")
+        raise DownloadUnavailable(detail or f"Unable to query Actions in {repository}")
 
     try:
         runs = json.loads(result.stdout)
@@ -305,7 +319,7 @@ def find_bundle_run(
     )
     if result.returncode:
         detail = result.stderr.strip() or result.stdout.strip()
-        raise SyncError(detail or f"Unable to query artifacts in {repository}")
+        raise DownloadUnavailable(detail or f"Unable to query artifacts in {repository}")
 
     try:
         artifacts = json.loads(result.stdout).get("artifacts", [])
@@ -351,19 +365,30 @@ def download_public_file(url: str, destination: Path) -> bool:
         if error.code == 404:
             return False
         raise DownloadUnavailable(f"Public DB download failed with HTTP {error.code}") from error
-    except (urllib.error.URLError, TimeoutError) as error:
+    except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
         raise DownloadUnavailable(f"Public DB download failed: {error}") from error
     return True
+
+
+def valid_db_path(name: str) -> bool:
+    return (not re.search(r"[\\:\x00-\x1f\x7f]", name)
+            and all(part not in ("", ".", "..") for part in name.split("/")))
 
 
 def extract_zip_safely(archive: Path, destination: Path) -> None:
     destination_root = destination.resolve()
     try:
         with zipfile.ZipFile(archive) as bundle:
+            seen = set()
             for member in bundle.infolist():
-                relative = PurePosixPath(member.filename)
-                if relative.is_absolute() or ".." in relative.parts:
-                    raise SyncError(f"Unsafe path in DB archive: {member.filename}")
+                name = member.orig_filename
+                if member.is_dir():
+                    name = name[:-1]
+                if (not valid_db_path(name) or name.casefold() in seen
+                        or member.flag_bits & 1 or stat.S_ISLNK(member.external_attr >> 16)):
+                    raise SyncError(f"Unsafe or duplicate path in DB archive: {name}")
+                seen.add(name.casefold())
+                relative = PurePosixPath(name)
                 target = destination.joinpath(*relative.parts).resolve()
                 try:
                     contained = os.path.commonpath(
@@ -374,7 +399,7 @@ def extract_zip_safely(archive: Path, destination: Path) -> None:
                 if not contained:
                     raise SyncError(f"Unsafe path in DB archive: {member.filename}")
             bundle.extractall(destination)
-    except zipfile.BadZipFile as error:
+    except (zipfile.BadZipFile, zlib.error, EOFError, NotImplementedError) as error:
         raise SyncError("The public DB asset is not a valid ZIP archive") from error
 
 
@@ -406,10 +431,9 @@ def download_public_release(
     temporary_root: Path,
     downloaded_db: Path,
     downloaded_checksums: Path,
-) -> bool:
+) -> Optional[Path]:
+    archive = temporary_root / "db.zip"
     for url in release_prefixes(repository, tag, object_format, commit):
-        asset_prefix = url.rsplit("/", 1)[1]
-        archive = temporary_root / f"{asset_prefix}.zip"
         manifest = downloaded_checksums / manifest_name()
         if not download_public_file(f"{url}.zip", archive):
             continue
@@ -417,8 +441,8 @@ def download_public_release(
             archive.unlink(missing_ok=True)
             continue
         extract_zip_safely(archive, downloaded_db)
-        return True
-    return False
+        return archive
+    return None
 
 
 def download_artifact(
@@ -428,7 +452,7 @@ def download_artifact(
     artifact_name: str,
     destination: Path,
 ) -> None:
-    run(
+    result = run(
         [
             "gh",
             "run",
@@ -442,7 +466,10 @@ def download_artifact(
             str(destination),
         ],
         root,
+        check=False,
     )
+    if result.returncode:
+        raise DownloadUnavailable(result.stderr.strip() or f"Cannot download {artifact_name}")
 
 
 def read_manifest(manifest_path: Path) -> Dict[str, str]:
@@ -526,15 +553,15 @@ def fetch_db(root: Path, repositories: List[str], object_format: str, commit: st
             locations.extend((repo, LEGACY_RELEASE_TAG) for repo in repositories)
             for repository, tag in locations:
                 try:
-                    available = download_public_release(
+                    archive = download_public_release(
                         repository, tag, fmt, oid, temporary, downloaded, checksums
                     )
                 except DownloadUnavailable:
                     continue
-                if available:
+                if archive:
                     origin = Origin("release", repository, release_tag=tag,
                                     artifact_object_format=fmt, artifact_commit=oid)
-                    return downloaded, verify_db(downloaded, manifest), origin
+                    return downloaded, verify_db(downloaded, manifest), origin, archive
 
     if source in ("auto", "actions") and github_cli_authenticated(root):
         for fmt, oid in identities:
@@ -544,7 +571,7 @@ def fetch_db(root: Path, repositories: List[str], object_format: str, commit: st
                 if requested_run is None:
                     try:
                         run_id = find_bundle_run(root, repository, name, oid)
-                    except SyncError:
+                    except DownloadUnavailable:
                         continue
                 else:
                     if not trusted_bundle_run(root, repository, requested_run, oid, explicit=True):
@@ -556,33 +583,49 @@ def fetch_db(root: Path, repositories: List[str], object_format: str, commit: st
                     run_id = requested_run
                 if run_id is None:
                     continue
-                bundle = temporary / "actions-bundle"
-                download_artifact(root, repository, run_id, name, bundle)
+                # Never reuse a partial download from a different remote.
+                bundle = Path(tempfile.mkdtemp(dir=temporary)) / "actions-bundle"
+                try:
+                    download_artifact(root, repository, run_id, name, bundle)
+                except DownloadUnavailable:
+                    if source != "auto":
+                        raise
+                    continue
                 archives = list(bundle.rglob(f"db-{key}.zip"))
                 manifests = list(bundle.rglob(manifest_name(f"db-{key}")))
                 if len(archives) != 1 or len(manifests) != 1:
                     raise SyncError(f"Actions bundle for {key} is incomplete")
+                if archives[0].is_symlink() or manifests[0].is_symlink():
+                    raise SyncError("Unexpected symbolic link in Actions bundle")
                 extract_zip_safely(archives[0], downloaded)
                 origin = Origin("actions", repository, run_id, artifact_object_format=fmt, artifact_commit=oid)
-                return downloaded, verify_db(downloaded, manifests[0]), origin
+                return downloaded, verify_db(downloaded, manifests[0]), origin, archives[0]
 
             # Older Parser.yml runs published two separate artifacts.
             if requested_run is None:
                 for repository in repositories:
                     try:
                         run_id = find_run(root, repository, oid)
-                    except SyncError:
+                    except DownloadUnavailable:
                         continue
                     if run_id is not None:
                         name = f"db-{oid}"
-                        download_artifact(root, repository, run_id, name, downloaded)
-                        download_artifact(root, repository, run_id, f"{name}-checksums", checksums)
+                        attempt = Path(tempfile.mkdtemp(dir=temporary))
+                        legacy = attempt / "db"
+                        legacy.mkdir()
+                        try:
+                            download_artifact(root, repository, run_id, name, legacy)
+                            download_artifact(root, repository, run_id, f"{name}-checksums", attempt)
+                        except DownloadUnavailable:
+                            if source != "auto":
+                                raise
+                            continue
                         origin = Origin("actions-legacy", repository, run_id,
                                         artifact_object_format=fmt, artifact_commit=oid)
-                        return downloaded, verify_db(downloaded, manifest), origin
+                        return legacy, verify_db(legacy, attempt / manifest_name()), origin, None
 
-    raise SyncError(f"No {source} artifact is available for {commit[:12]}. "
-                    "Retry later or use --source repo for the tracked database.")
+    raise DownloadUnavailable(f"No {source} artifact is available for {commit[:12]}. "
+                              "Retry later or use --source repo for the tracked database.")
 
 
 def run_has_bundle(root: Path, repository: str, run_id: int, name: str) -> bool:
@@ -672,6 +715,122 @@ def safe_to_replace(root: Path, commit: str, stamp: dict, current: Dict[str, str
     )
 
 
+def cache_path(state: Path) -> Path:
+    # Keep the cache next to this worktree's stamp, even for linked worktrees.
+    cache = state.with_suffix("") / "last-good"
+    previous = cache.with_suffix(".previous")
+    for path in (cache.parent, cache, previous):
+        if path.is_symlink() or (path.exists() and not path.is_dir()):
+            raise SyncError(f"Unsafe cache directory: {path}")
+    return cache
+
+
+def publish_cache(state: Path, record: dict, archive: Optional[Path], db: Path) -> None:
+    # Publish only after the DB and its sync record have both been installed.
+    cache = cache_path(state)
+    cache.parent.mkdir(exist_ok=True)
+    previous = cache.with_suffix(".previous")
+    with tempfile.TemporaryDirectory(dir=cache.parent, prefix="incoming-") as temporary:
+        staged = Path(temporary) / "last-good"
+        staged.mkdir()
+        if archive is not None:
+            shutil.copyfile(archive, staged / "db.zip")
+        else:
+            # Legacy Actions artifacts have no ZIP. Never cache edits made
+            # after installation, or follow a link into another directory.
+            if db.is_symlink():
+                raise SyncError("Unexpected link in legacy DB")
+            shutil.copytree(db, staged / "db", symlinks=True)
+            if file_checksums(staged / "db") != record["files"]:
+                raise SyncError("Installed DB changed before it could be cached")
+        (staged / "record.json").write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
+        if cache.exists():
+            if previous.exists():
+                shutil.rmtree(previous)
+            cache.rename(previous)
+        try:
+            staged.rename(cache)
+        except BaseException:
+            if previous.exists():
+                previous.rename(cache)
+            raise
+        if previous.exists():
+            shutil.rmtree(previous)
+
+
+def unique_fields(pairs: list) -> dict:
+    result = dict(pairs)
+    if len(result) != len(pairs):
+        raise SyncError("Duplicate key in cache record")
+    return result
+
+
+def cached_origin(record: dict, repositories: List[str]) -> Origin:
+    fields = {"git_object_format", "commit", "file_hash_algorithm", "files", *Origin._fields}
+    if not isinstance(record, dict) or set(record) != fields:
+        raise SyncError("Invalid cache record")
+    for fmt, oid in (("git_object_format", "commit"), ("artifact_object_format", "artifact_commit")):
+        value = record[oid]
+        if (not isinstance(value, str) or not OBJECT_ID_RE.fullmatch(value)
+                or record[fmt] != ("sha1" if len(value) == 40 else "sha256")):
+            raise SyncError("Invalid cached commit identity")
+    origin = Origin(**{key: record[key] for key in Origin._fields})
+    if (origin.artifact_commit != record["commit"]
+            and (record["git_object_format"], origin.artifact_object_format) != ("sha256", "sha1")):
+        raise SyncError("Inconsistent cached commit identities")
+    if (not isinstance(origin.repository, str)
+            or not re.fullmatch(r"[\w.-]+/[\w.-]+", origin.repository)
+            or origin.repository.casefold() not in {repo.casefold() for repo in repositories}):
+        raise SyncError("Unrecognized cached repository")
+    if origin.channel == "release":
+        tag = origin.release_tag
+        if (origin.run_id is not None or not isinstance(tag, str)
+                or (tag not in (LEGACY_RELEASE_TAG, f"db-{origin.artifact_commit}")
+                    and not WEEKLY_TAG_RE.fullmatch(tag))):
+            raise SyncError("Invalid cached release")
+    elif (origin.channel not in ("actions", "actions-legacy") or origin.release_tag is not None
+          or type(origin.run_id) is not int or origin.run_id < 1):
+        raise SyncError("Invalid cached Actions run")
+    files = record["files"]
+    if (record["file_hash_algorithm"] != FILE_HASH_ALGORITHM or not isinstance(files, dict)
+            or not files or not all(valid_db_path(path) for path in files)
+            or len({path.casefold() for path in files}) != len(files)
+            or not all(isinstance(digest, str) and len(digest) == FILE_HASH_HEX_LENGTH
+                       and re.fullmatch(r"[0-9a-f]+", digest) for digest in files.values())):
+        raise SyncError("Invalid cached manifest")
+    return origin
+
+
+def read_cache(state: Path, repositories: List[str], temporary: Path):
+    cache = cache_path(state)
+    if not cache.exists():
+        # Read the backup in place if publication was interrupted.
+        cache = cache.with_suffix(".previous")
+        if not cache.exists():
+            return None
+    path = cache / "record.json"
+    if path.is_symlink() or not path.is_file():
+        raise SyncError("Missing or unsafe cache record")
+    record = json.loads(path.read_text(encoding="utf-8-sig"), object_pairs_hook=unique_fields)
+    origin = cached_origin(record, repositories)
+    selected = temporary / "cached-db"
+    if origin.channel == "actions-legacy":
+        tree = cache / "db"
+        if tree.is_symlink() or not tree.is_dir():
+            raise SyncError("Missing or unsafe cached DB")
+        shutil.copytree(tree, selected, symlinks=True)
+    else:
+        archive = cache / "db.zip"
+        if archive.is_symlink() or not archive.is_file():
+            raise SyncError("Missing or unsafe cached archive")
+        extract_zip_safely(archive, selected)
+    # Compare the complete file set and every digest before touching db/.
+    files = file_checksums(selected)
+    if files != record["files"]:
+        raise SyncError("Cached DB does not match its manifest")
+    return selected, files, origin._replace(channel="cache")
+
+
 def synchronize(root: Path, repositories: Iterable[str], force: bool,
                 source: str = "auto", requested_run: Optional[int] = None,
                 release_repository: str = DEFAULT_RELEASE_REPOSITORY) -> str:
@@ -707,17 +866,30 @@ def synchronize_locked(root: Path, repositories: List[str], force: bool,
 
     with tempfile.TemporaryDirectory(prefix=".db-sync-", dir=root) as temporary:
         temp = Path(temporary)
-        if source == "repo":
+        state = stamp_path(root)
+        origin = Origin("repo")
+        archive = None
+        if source != "repo":
+            try:
+                selected, files, origin, archive = fetch_db(
+                    root, repositories, object_format, commit, source, temp, requested_run,
+                    release_repository,
+                )
+            except DownloadUnavailable:
+                if source != "auto":
+                    raise
+                try:
+                    cached = read_cache(state, [release_repository, *repositories], temp)
+                except (OSError, ValueError, RuntimeError) as error:
+                    print(f"WARNING: Ignoring unusable DB cache: {error}", file=sys.stderr)
+                    cached = None
+                if cached:
+                    selected, files, origin = cached
+        if origin.channel == "repo":
             selected = checkout_repo_db(root, commit, temp)
             files = file_checksums(selected)
-            origin = Origin("repo")
-        else:
-            selected, files, origin = fetch_db(
-                root, repositories, object_format, commit, source, temp, requested_run,
-                release_repository,
-            )
         if not force and current != stamp.get("files"):
-            checkout = selected if source == "repo" else checkout_repo_db(root, commit, temp)
+            checkout = selected if origin.channel == "repo" else checkout_repo_db(root, commit, temp)
             if not safe_to_replace(root, commit, stamp, current, checkout, files, temp):
                 raise SyncError("Local db changes were found; refusing to overwrite them. "
                                 "Move or stash them, or use --force for intentional replacement.")
@@ -728,7 +900,6 @@ def synchronize_locked(root: Path, repositories: List[str], force: bool,
             "file_hash_algorithm": FILE_HASH_ALGORITHM,
             "files": files,
         }
-        state = stamp_path(root)
         # Prepare the new state on the same filesystem as the worktree's gitdir.
         with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=state.parent,
                                          prefix="att-db-sync-", delete=False) as pending:
@@ -758,9 +929,20 @@ def synchronize_locked(root: Path, repositories: List[str], force: bool,
                 raise
         finally:
             pending_path.unlink(missing_ok=True)
+        if origin.channel in ("release", "actions", "actions-legacy"):
+            try:
+                publish_cache(state, new_stamp, archive, destination)
+            except (OSError, SyncError) as error:
+                print(f"WARNING: DB installed but could not update the cache: {error}", file=sys.stderr)
+        elif source == "auto":
+            fallback = (f"cached DB for {origin.artifact_commit} (may be incompatible)"
+                        if origin.channel == "cache" else "tracked repository DB")
+            print(f"WARNING: No remote DB available for {commit}. Using {fallback}.", file=sys.stderr)
     provenance = "repository HEAD"
     if origin.repository:
         provenance = f"{origin.repository} {origin.channel}"
+    if origin.channel == "cache":
+        provenance += f" for {origin.artifact_commit}"
     if origin.release_tag:
         provenance += f" {origin.release_tag}"
     if origin.run_id is not None:
@@ -906,7 +1088,7 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--source", choices=("auto", "repo", "release", "actions"), default="auto",
-        help="choose tracked Git files, a public release, or Actions (auto: release then Actions)",
+        help="choose a DB source (auto: release, Actions, last verified cache, then repository)",
     )
     parser.add_argument("--run-id", type=int, help="download the named bundle from this Actions run")
     parser.add_argument("--install-hook", action="store_true",
