@@ -3839,8 +3839,9 @@ i(11169,{spellID=13978})}),
 s(160273,11522,{coords={
 [1446]={{70,49}}},crs={9453},f=1,providers={{"i",11169}},spellID=14247})}}),
 q(86814,{awp=16001,coords={
-[1448]={{65.2,2.6}}},lvl=47,qgs={11555},qis={235518},sourceQuests={87346},g={
-qo(1,{providers={{"n",235892}}}),
+[1448]={{65.2,2.6}}},lvl=47,maps={1447},qgs={11555},qis={235518},sourceQuests={87346},g={
+qo(1,{coords={
+[1447]={{66.6,18.6}}},providers={{"n",235892}}}),
 s(302076,260183,{b=1,f=5,loc=43}),
 s(302077,260184,{b=1,f=7,loc=45}),
 s(302078,260185,{b=1,f=6,loc=47})}}),
@@ -3993,7 +3994,7 @@ qo(1,{coords={
 cs(1122),
 s(163683,18762,{b=1,f=1})}}),
 q(81790,{awp=16001,c={2},coords={
-[1448]={{44.6,52}}},lvl=44,maps={242,280,1424},qgs={221636},r=2,g={
+[1448]={{44.6,52}}},lvl=44,maps={242,280,1424},qgs={221636},qis={220170},r=2,g={
 qo(1,{coords={
 [1448]={{42.8,43.6}}},crs={7135,7136,9878,9879},providers={{"i",220166}}}),
 qo(2,{description="You can find this after killing Princess in Maraudon, right in front of Zaetar's Spirit next to his feet.",providers={{"i",220167},{"o",441222}}}),
@@ -11155,9 +11156,11 @@ q(399,{coords={
 qo(1,{coords={
 [1436]={{36.3,54.6}}},providers={{"i",2998},{"o",1166}}})}}),
 q(96476,{awp=16001,c={2},coords={
-[1453]={{37.4,32}}},lvl=45,qgs={5492},races={1,3},sourceQuests={81766},g={
-qo(1),
-qo(2)}}),
+[1453]={{37.4,32}}},lvl=45,maps={1448},qgs={5492},races={1,3},sourceQuests={81766},g={
+qo(1,{coords={
+[1448]={{51,81.8}}},providers={{"n",221832}}}),
+qo(2,{coords={
+[1448]={{45,52}}},providers={{"n",221587}}})}}),
 q(2759,{coords={
 [1453]={{63,36.4}}},lvl=40,maps={1434},qgs={7798},qis={8663},r=2,requireSkill=164,sourceQuests={2758}}),
 q(1448,{coords={

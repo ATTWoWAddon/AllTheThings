@@ -1100,10 +1100,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				classes = { PALADIN },
 				races = ALLIANCE_PALADINS,
+				maps = { MAP.FELWOOD },
 				lvl = 45,
 				groups = {
-					objective(1),	-- 0/1 Look for signs of Aeonas at the Emerald Sanctuary
-					objective(2),	-- 0/1 Follow Aeonas's trail in Felwood
+					objective(1, {	-- 0/1 Look for signs of Aeonas at the Emerald Sanctuary
+						provider = { "n", 221832 },	-- Silver Hand Charger
+						coord = { 51.0, 81.8, MAP.FELWOOD },
+					}),
+					objective(2, {	-- 0/1 Follow Aeonas's trail in Felwood
+						provider = { "n", 221587 },	-- Aeonas the Vindicated <Former Paladin of the Silver Hand>
+						coord = { 45.0, 52.0, MAP.FELWOOD },
+					}),
 				},
 			}),
 			q(2759, {	-- In Search of Galvan
