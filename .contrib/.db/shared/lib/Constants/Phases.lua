@@ -479,6 +479,8 @@ TEMP_MOP_LEGENDARY_CLOAK_PHASE = createPhase({
 });
 
 -- Classic Phases
+-- Retail preprocessing selects the ANYCLASSIC #else text below.
+-- Retail only resolves IDs for these release phases, so the text is kept for reference.
 local CurrentClassicExpansion;
 local defaultDescription = {
 	en = "This was not available until %s of %s.",
@@ -589,9 +591,6 @@ CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
 		en = "WoW Classic",
-		-- #else
-		en = "Classic",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -601,7 +600,20 @@ CurrentClassicExpansion = {
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "经典旧世",
-		-- TODO: tw = "",
+		tw = "《魔獸世界》經典版",
+		-- #else
+		en = "Vanilla",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "经典旧世",
+		tw = "香草時代",
+		-- #endif
 	},
 };
 PHASE_ONE = createClassicPhase({
@@ -1567,10 +1579,7 @@ PHASE_SIX_SILITHYST = SOD_PHASE_SEVEN;	-- TODO: Confirm this.
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "TBC Classic",
-		-- #else
-		en = "The Burning Crusade",
-		-- #endif
+		en = "Burning Crusade Classic",
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -1580,7 +1589,20 @@ CurrentClassicExpansion = {
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "燃烧的远征",
-		-- TODO: tw = "",
+		tw = "《燃燒的遠征》經典版",
+		-- #else
+		en = "The Burning Crusade",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "燃烧的远征",
+		tw = "燃燒的遠征",
+		-- #endif
 	},
 };
 TBC_PHASE_ONE = createClassicPhase({
@@ -2346,9 +2368,6 @@ CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
 		en = "Wrath Classic",
-		-- #else
-		en = "Wrath of the Lich King",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -2358,7 +2377,20 @@ CurrentClassicExpansion = {
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "巫妖王之怒",
-		-- TODO: tw = "",
+		tw = "《巫妖王之怒》經典版",
+		-- #else
+		en = "Wrath of the Lich King",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "巫妖王之怒",
+		tw = "巫妖王之怒",
+		-- #endif
 	},
 };
 WRATH_PHASE_ONE = createClassicPhase({
@@ -2770,9 +2802,6 @@ CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
 		en = "Cataclysm Classic",
-		-- #else
-		en = "Cataclysm",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -2782,7 +2811,20 @@ CurrentClassicExpansion = {
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "大地的裂变",
-		-- TODO: tw = "",
+		tw = "《浩劫與重生》經典版",
+		-- #else
+		en = "Cataclysm",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大地的裂变",
+		tw = "浩劫與重生",
+		-- #endif
 	},
 };
 CATA_PHASE_ONE = createClassicPhase({
@@ -3004,9 +3046,6 @@ CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
 		en = "Mists of Pandaria Classic",
-		-- #else
-		en = "Mists of Pandaria",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -3016,7 +3055,20 @@ CurrentClassicExpansion = {
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "熊猫人之谜",
-		-- TODO: tw = "",
+		tw = "《潘達利亞之謎》經典版",
+		-- #else
+		en = "Mists of Pandaria",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "熊猫人之谜",
+		tw = "潘達利亞之謎",
+		-- #endif
 	},
 };
 MOP_PHASE_ONE = createClassicPhase({
@@ -3532,9 +3584,6 @@ CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
 		en = "WOD Classic",
-		-- #else
-		en = "Warlords of Draenor",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -3544,7 +3593,20 @@ CurrentClassicExpansion = {
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "德拉诺之王",
-		-- TODO: tw = "",
+		tw = "《德拉諾之霸》經典版",	-- TODO: verify it.
+		-- #else
+		en = "Warlords of Draenor",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "德拉诺之王",
+		tw = "德拉諾之霸",
+		-- #endif
 	},
 };
 WOD_PHASE_ONE = 60;
@@ -3557,9 +3619,6 @@ CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
 		en = "Legion Classic",
-		-- #else
-		en = "Legion",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -3569,7 +3628,20 @@ CurrentClassicExpansion = {
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "军团再临",
-		-- TODO: tw = "",
+		tw = "《軍臨天下》經典版",	-- TODO: verify it.
+		-- #else
+		en = "Legion",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "军团再临",
+		tw = "軍臨天下",
+		-- #endif
 	},
 };
 LEGION_PHASE_ONE = 70;
@@ -3582,9 +3654,6 @@ CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
 		en = "BFA Classic",
-		-- #else
-		en = "Battle for Azeroth",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -3594,7 +3663,20 @@ CurrentClassicExpansion = {
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "争霸艾泽拉斯",
-		-- TODO: tw = "",
+		tw = "《決戰艾澤拉斯》經典版",	-- TODO: verify it.
+		-- #else
+		en = "Battle for Azeroth",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "争霸艾泽拉斯",
+		tw = "決戰艾澤拉斯",
+		-- #endif
 	},
 };
 BFA_PHASE_ONE = 80;
@@ -3607,9 +3689,6 @@ CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
 		en = "Shadowlands Classic",
-		-- #else
-		en = "Shadowlands",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -3619,7 +3698,20 @@ CurrentClassicExpansion = {
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "暗影国度",
-		-- TODO: tw = "",
+		tw = "《暗影之境》經典版",	-- TODO: verify it.
+		-- #else
+		en = "Shadowlands",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暗影国度",
+		tw = "暗影之境",
+		-- #endif
 	},
 };
 SL_PHASE_ONE = 90;
@@ -3632,9 +3724,6 @@ CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
 		en = "Dragonflight Classic",
-		-- #else
-		en = "Dragonflight",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -3644,7 +3733,20 @@ CurrentClassicExpansion = {
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "巨龙时代",
-		-- TODO: tw = "",
+		tw = "《巨龍崛起》經典版",	-- TODO: verify it.
+		-- #else
+		en = "Dragonflight",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "巨龙时代",
+		tw = "巨龍崛起",
+		-- #endif
 	},
 };
 DF_PHASE_ONE = 100;
@@ -3657,9 +3759,6 @@ CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
 		en = "TWW Classic",
-		-- #else
-		en = "The War Within",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -3669,7 +3768,20 @@ CurrentClassicExpansion = {
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "地心之战",
-		-- TODO: tw = "",
+		tw = "《地心之戰》經典版",	-- TODO: verify it.
+		-- #else
+		en = "The War Within",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "地心之战",
+		tw = "地心之戰",
+		-- #endif
 	},
 };
 TWW_PHASE_ONE = 110;
