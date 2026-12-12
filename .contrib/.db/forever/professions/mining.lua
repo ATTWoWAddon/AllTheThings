@@ -717,6 +717,7 @@ profession(MINING, {
 			),
 		}),
 		o(566779, {	-- Heavy Thorium Vein
+			learnedAt = 300,
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = { MAP.MOUNT_HYJAL },
 			sym = gather(
