@@ -14,31 +14,42 @@ root("Zones", m(DRAGON_ISLES, {
 						sourceQuests = { 64864 },	-- Awaken, Dracthyr
 						provider = { "n", 181596 },	-- Dervishian
 						coord = { 33.0, 80.7, 2109 },
+						groups = {
+							objective(1, {	-- 0/4 Guardians or Constructs slain
+								providers = {
+									{ "n", 185272 },	-- Ancient Construct
+									{ "n", 186853 },	-- Conjured Guardian
+								},
+							}),
+						},
 					}),
 					q(64865, {	-- Gear Up
 						sourceQuests = { 64864 },	-- Awaken, Dracthyr
 						provider = { "n", 181056 },	-- Scalecommander Azurathel
 						coord = { 32.9, 81.5, 2109 },
 						groups = {
-							i(193481),	-- Emblazoned Ruby Staff
-							o(370528, {	-- Crate of Warscale Armor
-								coord = { 38.7, 51.6, 2109},
-								groups = {
-									i(187853),	-- Crate of Warscales (QI!)
+							objective(1, {	-- 0/1 Stack of Weapons
+								providers = {
+									{ "i", 187852 },	-- Stack of Weapons
+									{ "o", 370527 },	-- Weapon Rack
 								},
-							}),
-							o(370526, {	-- Rations
-								coord = { 34.4, 61.6, 2109 },
-								groups = {
-									i(187855),	-- Decayed Rations (QI!)
-								},
-							}),
-							o(370527, {	-- Weapon Rack
 								coord = { 44.9, 66.2, 2109 },
-								groups = {
-									i(187852),	-- Stack of Weapons (QI!)
-								},
 							}),
+							objective(2, {	-- 0/1 Crate of Warscales
+								providers = {
+									{ "i", 187853 },	-- Crate of Warscales
+									{ "o", 370528 },	-- Crate of Warscale Armor
+								},
+								coord = { 38.7, 51.6, 2109 },
+							}),
+							objective(3, {	-- 0/1 Decayed Rations
+								providers = {
+									{ "i", 187855 },	-- Decayed Rations
+									{ "o", 370526 },	-- Rations
+								},
+								coord = { 34.4, 61.6, 2109 },
+							}),
+							i(193481),	-- Emblazoned Ruby Staff
 						},
 					}),
 					q(64866, {	-- Into the Cauldron
@@ -49,6 +60,14 @@ root("Zones", m(DRAGON_ISLES, {
 						provider = { "n", 181594 },	-- Scalecommander Azurathel
 						coord = { 46.5, 57.1, 2109 },
 						groups = {
+							objective(2, {	-- 0/5 Dracthyr rescued or healed with Living Flame
+								providers = {
+									{ "n", 182702 },	-- Dracthyr Talon
+									{ "n", 187133 },	-- Dracthyr Talon
+									{ "n", 187335 },	-- Dracthyr Talon
+									{ "n", 190494 },	-- Dracthyr Talon
+								},
+							}),
 							i(194422),	-- Crimson Dracthyr's Drape
 						},
 					}),
@@ -73,6 +92,19 @@ root("Zones", m(DRAGON_ISLES, {
 						sourceQuests = { 64871 },	-- The Dragon at the Door
 						provider = { "n", 184269 },	-- Scalecommander Cindrethresh
 						coord = { 44.4, 61.5, THE_FORBIDDEN_REACH_DRACTHYR },
+						groups = {
+							objective(3, {	-- 0/100% Cast an Empowered III Fire Breath
+								providers = {
+									{ "n", 187613 },	-- Scalecrawler Beetle
+									{ "n", 192410 },	-- Mature Scalecrawler
+									{ "n", 198794 },	-- Mature Scalecrawler
+									{ "n", 187689 },	-- Scalecrawler Beetle
+									{ "n", 198791 },	-- Scalecrawler Beetle
+									{ "n", 199533 },	-- Invasive Scalecrawler
+									{ "n", 187611 },	-- Beetle Swarmer
+								},
+							}),
+						},
 					}),
 					q(64873, {	-- Stretch Your Wings
 						sourceQuests = {
@@ -81,26 +113,47 @@ root("Zones", m(DRAGON_ISLES, {
 						},
 						provider = { "n", 181054 },	-- Scalecommander Emberthal
 						coord = { 44.5, 61.1, THE_FORBIDDEN_REACH_DRACTHYR },
+						qi = 195044,	-- Try Again (PQI!)
 						groups = {
-							i(195044),	-- Try Again (QI!)
+							objective(2, {	-- 0/100% Cast Soar
+								provider = { "n", 192831 },	-- Coasting Ring
+							}),
+							objective(4, {	-- 0/5 Diving through rings
+								provider = { "n", 192832 },	-- Dive Ring
+							}),
 						},
 					}),
 					q(65036, {	-- Train Like We Fight
 						sourceQuests = { 64873 },	-- Stretch Your Wings
 						provider = { "n", 192889 },	-- Dervishian
 						coord = { 44.7, 57.6, THE_FORBIDDEN_REACH_DRACTHYR },
+						groups = {
+							objective(1, {	-- 0/1 Practice Soar
+								provider = { "i", 195044 },	-- Try Again
+							}),
+						},
 					}),
 					------ Chapter 3 ------
 					q(65060, {	-- Caldera of the Menders
 						sourceQuests = { 65036 },	-- Train Like We Fight
 						provider = { "n", 181054 },	-- Scalecommander Emberthal
 						coord = { 44.2, 61.2, THE_FORBIDDEN_REACH_DRACTHYR },
+						groups = {
+							objective(1, {	-- 0/1 Meet Cindrethresh at the Caldera of the Menders
+								provider = { "n", 182317 },	-- Scalecommander Cindrethresh <Dark Talons>
+								coord = { 36.4, 32.6, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
+						},
 					}),
 					q(65063, {	-- Into the Hive
 						sourceQuests = { 65060 },	-- Caldera of the Menders
 						provider = { "n", 184214 },	-- Scalecommander Cindrethresh
 						coord = { 18.8, 15.8, THE_FORBIDDEN_REACH_DRACTHYR },
 						groups = {
+							objective(1, {	-- 0/1 Follow Cindrethresh
+								provider = { "n", 184214 },	-- Scalecommander Cindrethresh <Dark Talons>
+								coord = { 20.2, 19.0, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
 							i(191805),	-- Crimson Dracthyr Battlegear Hauberk
 						},
 					}),
@@ -109,7 +162,15 @@ root("Zones", m(DRAGON_ISLES, {
 						provider = { "n", 184163 },	-- Scalecommander Viridia
 						coord = { 20.1, 19.1, THE_FORBIDDEN_REACH_DRACTHYR },
 						groups = {
-							i(187948),	-- Toxin Gland (QI!)
+							objective(1, {	-- 0/6 Toxin Gland
+								provider = { "i", 187948 },	-- Toxin Gland
+								crs = {
+									182007,	-- Scalerender Beetle
+									182394,	-- Deatheater Scythid
+									187611,	-- Beetle Swarmer
+									194957,	-- Mature Scalerender
+								},
+							}),
 						},
 					}),
 					q(65074, {	-- Easy Prey
@@ -117,6 +178,16 @@ root("Zones", m(DRAGON_ISLES, {
 						provider = { "n", 184214 },	-- Scalecommander Cindrethresh
 						coord = { 20.2, 19.0, THE_FORBIDDEN_REACH_DRACTHYR },
 						groups = {
+							objective(1, {	-- 0/4 Scythid slain
+								providers = {
+									{ "n", 182008 },	-- Scythid Steamstalker
+									{ "n", 182394 },	-- Deatheater Scythid
+								},
+								coords = {
+									{ 30.0, 21.0, THE_FORBIDDEN_REACH_DRACTHYR },
+									{ 28.6, 35.6, THE_FORBIDDEN_REACH_DRACTHYR },
+								},
+							}),
 							i(191810),	-- Crimson Dracthyr Battlegear Belt
 						},
 					}),
@@ -128,6 +199,18 @@ root("Zones", m(DRAGON_ISLES, {
 						provider = { "n", 184163 },	-- Scalecommander Viridia
 						coord = { 20.1, 19.1, THE_FORBIDDEN_REACH_DRACTHYR },
 						groups = {
+							objective(1, {	-- 0/10 Injured dracthyr healed
+								provider = { "n", 182349 },	-- Injured Talon <The Healing Wings>
+								coord = { 21.6, 22.2, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
+							objective(2, {	-- 0/4 Injured drakonid healed
+								provider = { "n", 187904 },	-- Injured Drakonid
+								coord = { 24.2, 13.0, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
+							objective(3, {	-- 0/1 Atrenosh Hailstone healed
+								provider = { "n", 188652 },	-- Atrenosh Hailstone
+								coord = { 25.0, 14.0, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
 							i(191806),	-- Crimson Dracthyr Battlegear Grips
 						},
 					}),
@@ -136,13 +219,35 @@ root("Zones", m(DRAGON_ISLES, {
 						provider = { "n", 184163 },	-- Scalecommander Viridia
 						coord = { 20.1, 19.1, THE_FORBIDDEN_REACH_DRACTHYR },
 						groups = {
+							objective(1, {	-- 0/3 Horn Signet
+								provider = { "i", 191752 },	-- Horn Signet
+							}),
+							objective(2, {	-- 0/1 Report: Infestation
+								provider = { "i", 191733 },	-- Report: Infestation
+							}),
+							objective(3, {	-- 0/1 Rethenash found
+								provider = { "n", 191444 },	-- Rethenash
+							}),
+							objective(4, {	-- 0/1 Tenezeth found
+								provider = { "n", 188146 },	-- Tenezeth
+							}),
+							objective(5, {	-- 0/1 Katrinasa found
+								provider = { "n", 191445 },	-- Katrinasa
+							}),
+							objective(6, {	-- 0/10 Survivors Rescued
+								provider = { "i", 191729 },	-- Toxin Antidote
+							}),
+							objective(7, {	-- 0/1 Horn Signet of Tenezeth
+								provider = { "i", 191730 },	-- Horn Signet of Tenezeth
+							}),
+							objective(8, {	-- 0/1 Horn Signet of Rethenash
+								provider = { "i", 191731 },	-- Horn Signet of Rethenash
+							}),
+							objective(9, {	-- 0/1 Horn Signet of Katrinasa
+								provider = { "i", 191732 },	-- Horn Signet of Katrinasa
+							}),
 							i(194109),	-- Verdant Dracthyr's Band
 							i(191729),	-- Toxin Antidote
-							i(191730),	-- Horn Signet of Tenezeth (QI!)
-							i(191731),	-- Horn Signet of Rethenash (QI!)
-							i(191732),	-- Horn Signet of Katrinasa (QI!)
-							i(191733),	-- Report: Infestation (QI!)
-							i(191752),	-- Horn Signet (QI!)
 						},
 					}),
 					q(65075, {	-- The Healing Wings
@@ -175,12 +280,30 @@ root("Zones", m(DRAGON_ISLES, {
 						sourceQuests = { 65045 },	-- Stormsunder Crater
 						provider = { "n", 182274 },	-- Scalecommander Azurathel
 						coord = { 70.4, 64.4, THE_FORBIDDEN_REACH_DRACTHYR },
+						groups = {
+							objective(1, {	-- 0/12 Conjured elementals slain
+								provider = { "n", 181840 },	-- Conjured Stormling
+								coord = { 72.2, 59.6, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
+						},
 					}),
 					q(65049, {	-- Tangle with the Tarasek
 						sourceQuests = { 65045 },	-- Stormsunder Crater
 						provider = { "n", 182274 },	-- Scalecommander Azurathel
 						coord = { 70.4, 64.4, THE_FORBIDDEN_REACH_DRACTHYR },
 						groups = {
+							objective(1, {	-- 0/7 Tarasek slain
+								providers = {
+									{ "n", 181310 },	-- Infused Tarasek
+									{ "n", 183829 },	-- Awakening Tarasek
+									{ "n", 190482 },	-- Tarasek Shockbringer <Primalist>
+									{ "n", 198809 },	-- Tarasek Shockshaman
+									{ "n", 181377 },	-- Tarasek Shockbringer <Primalist>
+									{ "n", 186285 },	-- Trueborn Rainmaker <Primalist>
+									{ "n", 191224 },	-- Tarasek Shockshaman
+									{ "n", 199534 },	-- Opportunistic Tarasek
+								},
+							}),
 							i(191811),	-- Crimson Dracthyr Battlegear Bracers
 						},
 					}),
@@ -188,6 +311,20 @@ root("Zones", m(DRAGON_ISLES, {
 						sourceQuests = { 65045 },	-- Stormsunder Crater
 						provider = { "n", 186210 },	-- Dervishian
 						coord = { 70.4, 64.6, THE_FORBIDDEN_REACH_DRACTHYR },
+						groups = {
+							objective(1, {	-- 0/1 Primalist intentions discovered
+								provider = { "o", 376984 },	-- The Primal Path
+								coord = { 72.0, 60.5, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
+							objective(2, {	-- 0/1 Primalist motivations discovered
+								provider = { "o", 376982 },	-- Lie of the Aspects
+								coord = { 78.1, 66.4, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
+							objective(3, {	-- 0/1 Primalist leaders discovered
+								provider = { "o", 376983 },	-- Gift of the Incarnates
+								coord = { 72.1, 54.7, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
+						},
 					}),
 					q(65052, {	-- The Ebon Scales
 						sourceQuests = {
@@ -198,6 +335,10 @@ root("Zones", m(DRAGON_ISLES, {
 						provider = { "n", 182275 },	-- Scalecommander Azurathel
 						coord = { 79.6, 62.3, THE_FORBIDDEN_REACH_DRACTHYR },
 						groups = {
+							objective(1, {	-- 0/1 Attack on Ekrazathal signaled
+								provider = { "n", 190974 },	-- Ekrazathal <Brood of the Incarnate>
+								coord = { 80.6, 54.4, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
 							i(194333),	-- Ekrazathal's Colored Fang
 						},
 					}),
@@ -228,6 +369,20 @@ root("Zones", m(DRAGON_ISLES, {
 						provider = { "n", 184308 },	-- Scalecommander Sarkareth
 						coord = { 56.7, 28.2, THE_FORBIDDEN_REACH_DRACTHYR },
 						groups = {
+							objective(1, {	-- 0/100% Froststone Vault defended
+								providers = {
+									{ "n", 181377 },	-- Tarasek Shockbringer <Primalist>
+									{ "n", 184401 },	-- Primal Sycophant <Primalist>
+									{ "n", 190482 },	-- Tarasek Shockbringer <Primalist>
+									{ "n", 184404 },	-- Trueborn Rainmaker <Primalist>
+									{ "n", 183794 },	-- Mage Talon <The Ebon Scales>
+									{ "n", 184420 },	-- Azuresworn Drakonid
+									{ "n", 190480 },	-- Atrenosh Hailstone
+									{ "n", 190529 },	-- Tactical Mender <The Healing Wings>
+									{ "n", 182488 },	-- Windscourge Dragon
+									{ "n", 190531 },	-- Conjured Windfiend
+								},
+							}),
 							i(194335),	-- Emerald Tear Necklace
 						},
 					}),
@@ -236,12 +391,30 @@ root("Zones", m(DRAGON_ISLES, {
 						sourceQuests = { 65087 },	-- The Prize Inside
 						provider = { "n", 182441 },	-- Scalecommander Emberthal
 						coord = { 54.1, 32.3, THE_FORBIDDEN_REACH_DRACTHYR },
+						groups = {
+							objective(1, {	-- 0/1 Outrun the Avatar of the Storm
+								provider = { "n", 191500 },	-- Avatar of the Storm
+								coord = { 54.0, 32.2, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
+							objective(2, {	-- 0/1 Wrathion found
+								provider = { "n", 182601 },	-- Wrathion <The Black Prince>
+								coord = { 47.2, 35.4, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
+						},
 					}),
 					q(65098, {	-- The Consequence of Courage
 						sourceQuests = { 65097 },	-- Run!
 						provider = { "n", 182601 },	-- Wrathion
 						coord = { 47.1, 35.5, THE_FORBIDDEN_REACH_DRACTHYR },
 						groups = {
+							objective(1, {	-- 0/1 Ebyssian found
+								provider = { "n", 191685 },	-- Ebyssian
+								coord = { 48.6, 33.5, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
+							objective(2, {	-- 0/1 Ebyssian healed
+								provider = { "n", 192697 },	-- Ebyssian
+								coord = { 43.2, 38.4, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
 							i(191809),	-- Crimson Dracthyr Battlegear Monnion
 						},
 					}),
@@ -253,6 +426,17 @@ root("Zones", m(DRAGON_ISLES, {
 						},
 						coord = { 41.7, 44.5, THE_FORBIDDEN_REACH_DRACTHYR },
 						groups = {
+							objective(2, {	-- 0/1 Speak with Nozdormu
+								provider = { "n", 189540 },	-- Nozdormu
+							}),
+							objective(3, {	-- 0/1 Sarkareth spoken to
+								provider = { "n", 182611 },	-- Scalecommander Sarkareth <The Ebon Scales>
+								coord = { 46.8, 55.8, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
+							objective(4, {	-- 0/1 Viridia spoken to
+								provider = { "n", 182610 },	-- Scalecommander Viridia <The Healing Wings>
+								coord = { 43.4, 54.2, THE_FORBIDDEN_REACH_DRACTHYR },
+							}),
 							i(193916),	-- Dragonkin Signet Ring
 						},
 					}),
@@ -316,6 +500,12 @@ root("Zones", m(DRAGON_ISLES, {
 					sourceQuests = { 65065 },	-- The Tuskarr
 					provider = { "n", 184166 },	-- To'no
 					coord = { 33.5, 33.3, THE_FORBIDDEN_REACH_DRACTHYR },
+					groups = {
+						objective(1, {	-- 0/1 Little Ko rescued
+							provider = { "n", 184165 },	-- Little Ko
+							coord = { 27.4, 36.4, THE_FORBIDDEN_REACH_DRACTHYR },
+						}),
+					},
 				}),
 			}),
 		},

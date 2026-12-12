@@ -38,6 +38,13 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				coord = { 65.4, 15.9, THE_AZURE_SPAN },
 				minReputation = { FACTION_WINTERPELT_FURBOLG, UNFRIENDLY+2050 },
 				groups = {
+					objective(1, {	-- 0/6 Winterpelt Jewelry
+						provider = { "i", 202246 },	-- Winterpelt Jewelry
+					}),
+					objective(2, {	-- 0/6 Winterpelt Forager slain
+						provider = { "n", 199303 },	-- Winterpelt Forager
+						coord = { 67.6, 17.2, THE_AZURE_SPAN },
+					}),
 					i(202246),	-- Winterpelt Jewelry
 				},
 			}),
@@ -49,7 +56,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				coord = { 65.4, 15.9, THE_AZURE_SPAN },
 				minReputation = { FACTION_WINTERPELT_FURBOLG, UNFRIENDLY+2050 },
 				groups = {
-					i(202244),	-- Frosty Foraged Foods (QI!)
+					objective(1, {	-- 0/8 Frosty Foraged Foods
+						provider = { "i", 202244 },	-- Frosty Foraged Foods
+					}),
 				},
 			}),
 
@@ -108,6 +117,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				provider = { "n", 201065 },	-- Sonova Snowden
 				coord = { 66.9, 12.7, THE_AZURE_SPAN },
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 25
+				groups = {
+					objective(1, {	-- 0/8 Honeyfreeze Honey
+						provider = { "i", 202243 },	-- Honeyfreeze Honey
+					}),
+				},
 			}),
 			q(73692, {	-- Hive Maintenance
 				sourceQuests = {
@@ -127,6 +141,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				coord = { 66.9, 12.7, THE_AZURE_SPAN },
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 25
 				groups = {
+					objective(1, {	-- 0/1 Brewing Supplies?
+						provider = { "i", 203219 },	-- Brewing Supplies?
+					}),
 					i(202268),	-- Winterpelt Totem
 				},
 			}),
@@ -137,6 +154,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				provider = { "n", 199266 },	-- Garz
 				coord = { 66.9, 13.0, THE_AZURE_SPAN },
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 50
+				groups = {
+					objective(3, {	-- 0/1 Find the Hidden Elders
+						provider = { "n", 199271 },	-- Elder Mhaz
+						coord = { 57.4, 21.0, THE_AZURE_SPAN },
+					}),
+				},
 			}),
 			q(72552, {	-- Gathering Together
 				sourceQuests = { 72551 },	-- A Living History
@@ -144,7 +167,9 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				coord = { 57.4, 21.1, THE_AZURE_SPAN },
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 50
 				groups = {
-					i(202181),	-- Best-root Tuber (QI!)
+					objective(1, {	-- 0/8 Best-root Tuber
+						provider = { "i", 202181 },	-- Best-root Tuber
+					}),
 				},
 			}),
 			q(72553, {	-- More Effort, More Reward
@@ -153,7 +178,13 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				coord = { 57.4, 20.9, THE_AZURE_SPAN },
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 50
 				groups = {
-					i(202185),	-- Chillwrought Worm Meat (QI!)
+					objective(1, {	-- 0/12 Chillwrought Worm Meat
+						provider = { "i", 202185 },	-- Chillwrought Worm Meat
+						crs = {
+							199774,	-- Chillwrought Worm
+							199775,	-- Chillwrought Larva
+						},
+					}),
 				},
 			}),
 			q(72554, {	-- Break Him
@@ -165,6 +196,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				coord = { 66.9, 12.7, THE_AZURE_SPAN },
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 50
 				groups = {
+					objective(2, {	-- 0/1 Icebreaker slain
+						provider = { "n", 199279 },	-- Icebreaker
+						coord = { 55.0, 19.6, THE_AZURE_SPAN },
+					}),
 					i(202283),	-- Reading Glasses (TOY!)
 				},
 			}),
@@ -176,6 +211,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				provider = { "i", 203651 },	-- Saza's Blade
 				coord = { 66.9, 12.7, THE_AZURE_SPAN },
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 50
+				groups = {
+					objective(1, {	-- 0/1 Saza's Blade (Provided)
+						provider = { "i", 203651 },	-- Saza's Blade (Provided)
+					}),
+				},
 			}),
 
 			-- Language Furbolg 75
@@ -196,12 +236,32 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				provider = { "n", 199996 },	-- Ancestor Brazzok
 				coord = { 66.0, 12.7, THE_AZURE_SPAN },
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 75
+				groups = {
+					objective(1, {	-- 0/1 Listen to the ancestor's message
+						provider = { "n", 199996 },	-- Ancestor Brazzok
+						coord = { 66.0, 12.6, THE_AZURE_SPAN },
+					}),
+					objective(2, {	-- 0/1 Give the message to Little T'oz
+						provider = { "n", 199315 },	-- Little Toz
+						coord = { 67.0, 12.0, THE_AZURE_SPAN },
+					}),
+				},
 			}),
 			q(72945, {	-- Our Path Ahead
 				sourceQuests = { 72558 },	-- Our Honored Ancestors
 				provider = { "n", 199300 },	-- Ancestor Molg
 				coord = { 67.0, 13.1, THE_AZURE_SPAN },
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 75
+				groups = {
+					objective(1, {	-- 0/1 Listen to the ancestor's message
+						provider = { "n", 199300 },	-- Ancestor Molg
+						coord = { 67.0, 13.0, THE_AZURE_SPAN },
+					}),
+					objective(2, {	-- 0/1 Give the message to Kranac Sagesnow
+						provider = { "n", 189394 },	-- Kranac Sagesnow <Winterpelt Chieftain>
+						coord = { 66.0, 10.6, THE_AZURE_SPAN },
+					}),
+				},
 			}),
 			q(72559, {	-- History Heist
 				sourceQuests = { 72558 },	-- Our Honored Ancestors
@@ -209,8 +269,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				coord = { 67.0, 11.9, THE_AZURE_SPAN },
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 75
 				groups = {
+					objective(1, {	-- 0/1 Scribbled Bark Chunks
+						provider = { "i", 198834 },	-- Scribbled Bark Chunks
+					}),
 					i(202264),	-- Defender of the Winterpelt
-					i(198834),	-- Scribbled Bark Chunks (QI!)
 				},
 			}),
 
@@ -226,12 +288,23 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				provider = { "n", 189394 },	-- Kranac Sagesnow
 				coord = { 65.9, 10.7, THE_AZURE_SPAN },
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 100
+				groups = {
+					objective(3, {	-- 0/12 Rustpine Cone
+						provider = { "i", 202245 },	-- Rustpine Cone
+					}),
+				},
 			}),
 			q(72597, {	-- Ursoc's Strength
 				sourceQuests = { 72598 },	-- Words of the Winterpelt
 				provider = { "n", 189394 },	-- Kranac Sagesnow
 				coord = { 65.9, 10.7, THE_AZURE_SPAN },
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 100
+				groups = {
+					objective(2, {	-- 0/1 Ursoc's Blessing Gained
+						provider = { "n", 199308 },	-- Ursoc's Faithful
+						coord = { 72.8, 18.2, THE_AZURE_SPAN },
+					}),
+				},
 			}),
 			q(73031, {	-- Champion of the Winterpelt
 				sourceQuests = {

@@ -114,7 +114,20 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 211265 },	-- Sylvia Whisperbloom
 					coord = { 59.7, 16.9, EMERALD_DREAM },
 					groups = {
-						i(211406),	-- Ageless Dewdrops (QI!)
+						objective(1, {	-- 0/15 Ageless Dewdrops
+							provider = { "i", 211406 },	-- Ageless Dewdrops
+							coord = { 59.6, 16.4, EMERALD_DREAM },
+							cr = 211235,	-- Encroaching Lashling
+						}),
+						objective(2, {	-- 0/5 Small Ageless Bloom nurtured
+							provider = { "n", 211142 },	-- Ageless Dreamseed Bloom
+						}),
+						objective(3, {	-- 0/5 Plump Ageless Bloom nurtured
+							provider = { "n", 211120 },	-- Ageless Dreamseed Bloom
+						}),
+						objective(4, {	-- 0/5 Gigantic Ageless Bloom nurtured
+							provider = { "n", 211143 },	-- Ageless Dreamseed Bloom
+						}),
 						i(211410),	-- Bloomed Wildling Cache
 					},
 				}),
@@ -123,11 +136,13 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 211265 },	-- Sylvia Whisperbloom
 					coord = { 59.7, 16.9, EMERALD_DREAM },
 					groups = {
-						o_repeated({
-							i(210052),	-- Ageless Blossoms (QI!)
-							o(410045),	-- Ageless Blossom
-							o(410046),	-- Ageless Blossom
-							o(410048),	-- Ageless Blossom
+						objective(1, {	-- 0/3 Ageless Blossom
+							providers = {
+								{ "i", 210052 },	-- Ageless Blossom
+								{ "o", 410045 },	-- Ageless Blossom
+								{ "o", 410046 },	-- Ageless Blossom
+								{ "o", 410048 },	-- Ageless Blossom
+							},
 						}),
 					},
 				}),

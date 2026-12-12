@@ -49,17 +49,17 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					provider = { "n", 199201 },	-- Scalecommander Viridia
 					coord = { 34.6, 57.7, THE_FORBIDDEN_REACH },
 					groups = {
-						o_repeated({	-- Scattered Supplies
+						objective(3, {	-- 0/6 Scattered Supplies
+							providers = {
+								{ "i", 202713 },	-- Scattered Supplies
+								{ "o", 386055 },	-- Scattered Supplies
+								{ "o", 386056 },	-- Scattered Supplies
+							},
 							coords = {
 								{ 35.4, 80.3, THE_FORBIDDEN_REACH },
 								{ 36.1, 79.0, THE_FORBIDDEN_REACH },
 								{ 36.3, 78.4, THE_FORBIDDEN_REACH },
 								{ 36.2, 80.7, THE_FORBIDDEN_REACH },
-							},
-							groups = {
-								i(202713),	-- Scattered Supplies (QI!)
-								o(386055),	-- Scattered Supplies
-								o(386056),	-- Scattered Supplies
 							},
 						}),
 					},
@@ -90,27 +90,66 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					},
 					provider = { "n", 200040 },	-- Pathfinder Jeb
 					coord = { 25.8, 47.9, THE_FORBIDDEN_REACH },
+					groups = {
+						objective(1, {	-- 0/1 Speak with Pathfinder Jeb to enter the vault
+							provider = { "n", 200040 },	-- Pathfinder Jeb
+							coord = { 29.0, 53.0, THE_FORBIDDEN_REACH },
+						}),
+					},
 				}),
 				q(72954, {	-- Zskera Vault: Ix
 					sourceQuests = { 74381 },	-- Hidden Legacies
 					provider = { "n", 200040 },	-- Pathfinder Jeb
 					coord = { 29.1, 53.0, THE_FORBIDDEN_REACH },
+					groups = {
+						objective(1, {	-- 0/1 Speak with Pathfinder Jeb to enter the vault
+							provider = { "n", 200040 },	-- Pathfinder Jeb
+							coord = { 29.0, 53.0, THE_FORBIDDEN_REACH },
+						}),
+					},
 				}),
 				q(72955, {	-- Zskera Vault: Kx
 					sourceQuests = { 74381 },	-- Hidden Legacies
 					provider = { "n", 200040 },	-- Pathfinder Jeb
 					coord = { 29.1, 53.0, THE_FORBIDDEN_REACH },
+					groups = {
+						objective(1, {	-- 0/1 Speak with Pathfinder Jeb to enter the vault
+							provider = { "n", 200040 },	-- Pathfinder Jeb
+							coord = { 29.0, 53.0, THE_FORBIDDEN_REACH },
+						}),
+					},
 				}),
 				q(72952, {	-- The Scary Vault of Ur
 					sourceQuests = { 74381 },	-- Hidden Legacies
 					provider = { "n", 200040 },	-- Pathfinder Jeb
 					coord = { 29.1, 53.0, THE_FORBIDDEN_REACH },
+					groups = {
+						objective(1, {	-- 0/1 Speak with Pathfinder Jeb to enter the vault
+							provider = { "n", 200040 },	-- Pathfinder Jeb
+							coord = { 29.0, 53.0, THE_FORBIDDEN_REACH },
+						}),
+					},
 				}),
 				q(74771, {	-- Key Hunting
 					sourceQuests = { 72952 },	-- The Scary Vault of Ur
 					provider = { "n", 200041 },	-- Pathfinder Tacha
 					coord = { 29.1, 53.0, THE_FORBIDDEN_REACH },
 					groups = {
+						objective(1, {	-- 0/3 Zskera Vault Key
+							providers = {
+								{ "i", 202196 },	-- Zskera Vault Key
+								{ "o", 384763 },	-- Forbidden Hoard
+								{ "o", 386165 },	-- Obsidian Coffer
+								{ "o", 386166 },	-- Bone Pile
+								{ "o", 386167 },	-- Irontide Stash
+							},
+							coords = {
+								{ 38.3, 50.5, THE_FORBIDDEN_REACH },
+								{ 59.1, 42.0, THE_FORBIDDEN_REACH },
+								{ 44.4, 60.4, THE_FORBIDDEN_REACH },
+								{ 37.2, 73.3, THE_FORBIDDEN_REACH },
+							},
+						}),
 						-- Still available from the One-Time Quests, but since 10.2 its also buyable from a vendor
 						-- #if BEFORE 10.2.0
 						i(202196),	-- Zskera Vault Key
@@ -127,12 +166,21 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					provider = { "n", 200040 },	-- Pathfinder Jeb
 					coord = { 29.1, 53.0, THE_FORBIDDEN_REACH },
 					isWeekly = true,
+					groups = {
+						objective(2, {	-- 0/1 Secure the Vault
+							provider = { "n", 202654 },	-- Claim Jumper Mk. 3 <Venture Co.>
+							coord = { 29.4, 55.8, THE_FORBIDDEN_REACH },
+						}),
+					},
 				}),
 				q(74442, {	-- One Dragon's Junk
 					sourceQuests = { 74381 },	-- Hidden Legacies
 					provider = { "n", 201517 },	-- Voraxian
 					coord = { 29.2, 52.8, THE_FORBIDDEN_REACH },
 					groups = {
+						objective(1, {	-- 0/1 Odd Device
+							provider = { "i", 203656 },	-- Odd Device
+						}),
 						i(203656),	-- Odd Device
 					},
 				}),
@@ -152,6 +200,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					coord = { 29.2, 52.8, THE_FORBIDDEN_REACH },
 					isWeekly = true,
 					groups = {
+						objective(2, {	-- 0/1 Sealed Letter to Neltharion
+							provider = { "i", 203381 },	-- Sealed Letter to Neltharion
+						}),
 						i(203381),	-- Sealed Letter to Neltharion
 					},
 				}),
@@ -161,6 +212,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					coord = { 29.2, 52.8, THE_FORBIDDEN_REACH },
 					isWeekly = true,
 					groups = {
+						objective(2, {	-- 0/10 Neltharion-Signed Notes
+							provider = { "i", 204305 },	-- Neltharion-Signed Notes
+						}),
 						i(204305),	-- Neltharion-Signed Notes
 					},
 				}),
@@ -170,6 +224,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					coord = { 29.2, 52.8, THE_FORBIDDEN_REACH },
 					isWeekly = true,
 					groups = {
+						objective(2, {	-- 0/3 Random Scribblings
+							provider = { "i", 204306 },	-- Random Scribblings
+						}),
 						i(204305),	-- Neltharion-Signed Notes
 					},
 				}),
@@ -197,6 +254,12 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					sourceQuests = { 72953 },	-- Zskera Vault: Az
 					provider = { "n", 201240 },	-- Volethi
 					coord = { 25.5, 46.9, THE_FORBIDDEN_REACH },
+					groups = {
+						objective(2, {	-- 0/6 Imprisoned Dracthyr freed
+							provider = { "n", 200568 },	-- Imprisoned Dracthyr
+							coord = { 29.6, 58.2, THE_FORBIDDEN_REACH },
+						}),
+					},
 				}),
 				q(74502, {	-- Complimentary Gift
 					sourceQuests = { 72953 },	-- Zskera Vault: Az
@@ -224,6 +287,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					provider = { "n", 200456 },	-- Tapper Swindlekeg
 					isWeekly = true,
 					groups = {
+						objective(1, {	-- 0/15 Recipe Pages
+							provider = { "i", 202294 },	-- Recipe Pages
+						}),
 						i(202294),	-- Recipe Pages
 						-- Still available from Quest, but since 10.2 its also buyable from a vendor
 						-- #if BEFORE 10.2.0
@@ -237,6 +303,18 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					coord = { 25.5, 53.2, THE_FORBIDDEN_REACH },
 					isWeekly = true,
 					groups = {
+						objective(1, {	-- 0/1 Primordial Storm Core
+							provider = { "i", 204210 },	-- Primordial Storm Core
+						}),
+						objective(2, {	-- 0/1 Primordial Water Core
+							provider = { "i", 204212 },	-- Primordial Water Core
+						}),
+						objective(3, {	-- 0/1 Primordial Earth Core
+							provider = { "i", 204208 },	-- Primordial Earth Core
+						}),
+						objective(4, {	-- 0/1 Primordial Flame Core
+							provider = { "i", 204209 },	-- Primordial Flame Core
+						}),
 						i(204208),	-- Primordial Earth Core
 						i(204209),	-- Primordial Flame Core
 						i(204210),	-- Primordial Storm Core
@@ -261,6 +339,12 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					provider = { "n", 200724 },	-- Researcher Imareth
 					coord = { 35.1, 57.6, THE_FORBIDDEN_REACH },
 					groups = {
+						objective(1, {	-- 0/1 Primordial Jeweler's Kit
+							provider = { "i", 204353 },	-- Primordial Jeweler's Kit
+						}),
+						objective(2, {	-- 0/1 Primordial Anvil
+							provider = { "i", 204685 },	-- Primordial Anvil
+						}),
 						i(204353),	-- Primordial Jeweler's Kit
 						i(204685),	-- Primordial Anvil
 					},
@@ -269,26 +353,56 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				q(73115, {	-- Journal Entry: Silence (A)
 					provider = { "i", 202337 },	-- Journal Entry: Silence [A]
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Journal Entry: Silence (Provided)
+							provider = { "i", 202337 },	-- Journal Entry: Silence (Provided)
+						}),
+					},
 				}),
 				q(74896, {	-- Journal Entry: Silence (H)
 					provider = { "i", 204246 },	-- Journal Entry: Silence [H]
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Journal Entry: Silence (Provided)
+							provider = { "i", 204246 },	-- Journal Entry: Silence (Provided)
+						}),
+					},
 				}),
 				q(73114, {	-- Journal Entry: The Creches (A)
 					provider = { "i", 202336 },	-- Journal Entry: The Creches [A]
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Journal Entry: The Creches (Provided)
+							provider = { "i", 202336 },	-- Journal Entry: The Creches (Provided)
+						}),
+					},
 				}),
 				q(74883, {	-- Journal Entry: The Creches (H)
 					provider = { "i", 204223 },	-- Journal Entry: The Creches [H]
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Journal Entry: The Creches (Provided)
+							provider = { "i", 204223 },	-- Journal Entry: The Creches (Provided)
+						}),
+					},
 				}),
 				q(73108, {	-- Journal Entry: The Prisoner (A)
 					provider = { "i", 202327 },	-- Journal Entry: The Prisoner [A]
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Sending Stone: The Prisoner (Provided)
+							provider = { "i", 202327 },	-- Sending Stone: The Prisoner (Provided)
+						}),
+					},
 				}),
 				q(74903, {	-- Journal Entry: The Prisoner (H)
 					provider = { "i", 204253 },	-- Journal Entry: The Prisoner [H]
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Sending Stone: The Prisoner (Provided)
+							provider = { "i", 204253 },	-- Sending Stone: The Prisoner (Provided)
+						}),
+					},
 				}),
 			}),
 			n(SPECIAL, {

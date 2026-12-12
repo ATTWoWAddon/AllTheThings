@@ -65,16 +65,33 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						sourceQuests = { 76350 },	-- The Chronosmith
 						provider = { "n", 205679 },	-- Ironus Coldsteel
 						coord = { 52.5, 80.4, THALDRASZUS },
+						groups = {
+							objective(1, {	-- 0/100% Destroy time-displaced creatures and rifts to charge the hammer
+								providers = {
+									{ "n", 207285 },	-- Un'Gorian Protoshell
+									{ "o", 404255 },	-- 
+									{ "n", 207286 },	-- Un'Gorian Protohorn
+									{ "n", 207147 },	-- Fel-Blessed Highborne
+									{ "n", 207152 },	-- Fel Queen's Guard
+									{ "n", 207175 },	-- Whispering Lurker
+									{ "n", 207171 },	-- Whispering Behemoth
+									{ "n", 205865 },	-- Zal'kir the Chosen <The Maw of K'Tanth>
+									{ "n", 209204 },	-- Fel Lieutenant Koltharius
+								},
+							}),
+						},
 					}),
 					q(76354, {	-- For the Hoard!
 						sourceQuests = { 76350 },	-- The Chronosmith
 						provider = { "n", 205679 },	-- Ironus Coldsteel
 						coord = { 52.5, 80.4, THALDRASZUS },
 						groups = {
+							objective(1, {	-- 0/10 Ironus's Prized Possessions
+								provider = { "i", 208053 },	-- Ironus's Prized Possessions
+							}),
 							i(208469),	-- At-a-Stall Crystal (QI!)
 							i(208466),	-- Celestial Carrot (QI!)
 							i(208463),	-- Helm of Somnation (QI!)
-							i(208053),	-- Ironus's Prized Possessions (QI!)
 							i(208468),	-- L4WG1V3R Mechakey (QI!)
 							i(208467),	-- Larval Quintessence (QI!)
 							i(208461),	-- Some Book of Medivh (QI!)
@@ -97,8 +114,12 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						provider = { "n", 208825 },	-- Ironus Coldsteel
 						coord = { 52.2, 80.6, THALDRASZUS },
 						groups = {
+							objective(1, {	-- 0/1 The Heart of the Timeforge
+								provider = { "i", 208482 },	-- The Heart of the Timeforge
+								coord = { 52.0, 83.0, THALDRASZUS },
+								cr = 206134,	-- Slagnaros <Molten Slag Lord>
+							}),
 							i(206763),	-- Kabluey (PET!)
-							i(208482),	-- The Heart of the Timeforge (QI!)
 						}
 					}),
 					q(76356, {	-- Sword Stealing Searers
@@ -106,7 +127,9 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						provider = { "n", 208825 },	-- Ironus Coldsteel
 						coord = { 52.2, 80.6, THALDRASZUS },
 						groups = {
-							i(208100),	-- Seashellamayne the Shattered (QI!)
+							objective(1, {	-- 0/1 Seashellamayne the Shattered
+								provider = { "i", 208100 },	-- Seashellamayne the Shattered
+							}),
 						}
 					}),
 
@@ -116,7 +139,9 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						provider = { "n", 204990 },	-- Melly Teletone
 						coord = { 52.3, 81.8, THALDRASZUS },
 						groups = {
-							i(206520),	-- Beverage for Pedgi (QI!)
+							objective(4, {	-- 0/1 Beverage for Pedgi
+								provider = { "i", 206520 },	-- Beverage for Pedgi
+							}),
 							i(206524),	-- Eonized Latte (QI!)
 							i(206523),	-- Five-Eon Energy (QI!)
 							i(206521),	-- Single Black Coffee
@@ -127,8 +152,14 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						provider = { "n", 204990 },	-- Melly Teletone
 						coord = { 52.3, 81.8, THALDRASZUS },
 						groups = {
+							objective(2, {	-- 0/100% Banish Off-Beat Entities with Melly's Device
+								provider = { "n", 207490 },	-- Time Flies
+								coord = { 52.0, 81.4, THALDRASZUS },
+							}),
+							objective(3, {	-- 0/1 Pedgi's Spare Sunglasses
+								provider = { "i", 208235 },	-- Pedgi's Spare Sunglasses
+							}),
 							i(208236),	-- Melly's Metronographer (QI!)
-							i(208235),	-- Pedgi's Spare Sunglasses (QI!)
 						},
 					}),
 					q(75966, {	-- Compose Yourself
@@ -141,13 +172,26 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						provider = { "n", 204987 },	-- Pedgi
 						coord = { 53.8, 87.7, THALDRASZUS },
 						groups = {
-							i(204263),	-- Time Grime (QI!)
+							objective(1, {	-- 0/8 Time Grime
+								provider = { "i", 204263 },	-- Time Grime
+							}),
 						},
 					}),
 					q(74476, {	-- Slime Dies When You're Having Fun
 						sourceQuests = { 75966 },	-- Compose Yourself
 						provider = { "n", 204987 },	-- Pedgi
 						coord = { 53.8, 87.7, THALDRASZUS },
+						groups = {
+							objective(1, {	-- 0/12 Time Slimes slain
+								providers = {
+									{ "n", 202450 },	-- Time Slime
+									{ "n", 208915 },	-- Half Time Slime
+									{ "n", 202460 },	-- Half-Time Slime
+									{ "n", 208914 },	-- Time Slime
+									{ "n", 208916 },	-- Quarter Time Slime
+								},
+							}),
+						},
 					}),
 					q(76552, {	-- In Sync
 						sourceQuests = {
@@ -157,16 +201,26 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						provider = { "n", 204990 },	-- Melly Teletone
 						coord = { 53.7, 87.7, THALDRASZUS },
 						groups = {
-							i(208401),	-- Melly's Metronographer++ (QI!)
+							objective(1, {	-- 0/1 Take the Upgraded Metronographer.
+								provider = { "o", 404470 },	-- Take the Upgraded Metronographer.
+								coord = { 53.8, 87.7, THALDRASZUS },
+							}),
+							objective(6, {	-- 0/1 Melly's Metronographer++
+								provider = { "i", 208401 },	-- Melly's Metronographer++
+							}),
 						},
 					}),
 					q(75986, {	-- Feats Per Minute
 						sourceQuests = { 76552 },	-- In Sync
 						provider = { "n", 204990 },	-- Melly Teletone
 						coord = { 53.7, 87.7, THALDRASZUS },
+						qi = 208401,	-- Melly's Metronographer++ (PQI!)
 						groups = {
+							objective(1, {	-- 0/1 Sync and Slay Time Slime Prime
+								provider = { "n", 202453 },	-- Time Slime Prime
+								coord = { 56.2, 88.2, THALDRASZUS },
+							}),
 							i(206997),	-- Gilded Sunglasses (COSMETIC!)
-							i(208401),	-- Melly's Metronographer++ (QI!)
 						},
 					}),
 				}),
@@ -176,13 +230,26 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						provider = { "n", 205424 },	-- Chromie
 						coord = { 52.1, 81.6, THALDRASZUS },
 						groups = {
-							i(206394),	-- Red Dragon Egg (QI!)
+							objective(1, {	-- 0/1 Red Dragon Egg
+								provider = { "i", 206394 },	-- Red Dragon Egg
+							}),
+							objective(3, {	-- 0/1 Place the Red Dragon Egg
+								provider = { "o", 403651 },	-- Place the Red Dragon Egg
+							}),
 						},
 					}),
 					q(76266, {	-- A Multitude of Tasks
 						provider = { "n", 205424 },	-- Chromie
 						coord = { 52.1, 81.6, THALDRASZUS },
 						groups = {
+							objective(1, {	-- 0/1 Talk to Chromie to come up with an alternative solution.
+								provider = { "n", 205424 },	-- Chromie
+								coord = { 52.2, 81.6, THALDRASZUS },
+							}),
+							objective(3, {	-- 0/1 Deal with Adventurers
+								provider = { "n", 206216 },	-- Adventurer Rugan
+								coord = { 52.2, 81.6, THALDRASZUS },
+							}),
 							i(206474),	-- Smelly Cheese
 							i(206447),	-- Task List for Adventurers (QI!)
 						},
@@ -190,19 +257,45 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					q(76251, {	-- Fowl Beasts
 						provider = { "n", 206072 },	-- Nathanos Marris
 						coord = { 52.2, 81.7, THALDRASZUS },
+						groups = {
+							objective(1, {	-- 0/10 Kill Fowl Beasts
+								provider = { "n", 206073 },	-- Fowl Beast
+								coord = { 70.4, 9.8, THE_AZURE_SPAN },
+							}),
+						},
 					}),
 					q(75466, {	-- Lost Time-Lost Vikings
 						provider = { "n", 203769 },	-- Bartender Bob
 						coord = { 52.1, 81.5, THALDRASZUS },
+						qi = 204989,	-- Eric's Camera (PQI!)
 						groups = {
-							i(204989),	-- Eric's Camera (QI!)
+							objective(3, {	-- 0/1 Olaf convinced to return
+								provider = { "n", 204046 },	-- Olaf
+								coord = { 74.0, 49.8, VALDRAKKEN },
+							}),
+							objective(6, {	-- 0/1 Baelog convinced to return
+								provider = { "n", 204044 },	-- Baelog
+								coord = { 71.0, 58.4, VALDRAKKEN },
+							}),
+							objective(9, {	-- 0/1 Eric's picture taken
+								provider = { "n", 204045 },	-- Eric "The Swift"
+								coord = { 57.2, 41.8, VALDRAKKEN },
+							}),
 						},
 					}),
 					q(75988, {	-- Lucky Hearthstone Card
 						provider = { "n", 205604 },	-- Anduin Wrynn
 						coord = { 52.1, 81.5, THALDRASZUS },
 						groups = {
-							i(206022),	-- Anduin's Lucky Hearthstone Card (QI!)
+							objective(1, {	-- 0/1 Enchanted Card Swarm slain
+								provider = { "n", 205602 },	-- Enchanted Card Swarm
+								coord = { 58.2, 36.6, THALDRASZUS },
+							}),
+							objective(2, {	-- 0/1 Anduin's Lucky Hearthstone Card
+								provider = { "i", 206022 },	-- Anduin's Lucky Hearthstone Card
+								coord = { 58.2, 36.6, THALDRASZUS },
+								cr = 205602,	-- Enchanted Card Swarm
+							}),
 						},
 					}),
 					q(76246, {	-- Manastorm Mystique
@@ -213,12 +306,34 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						provider = { "n", 205793 },	-- Vol'jin
 						coord = { 52.3, 81.6, THALDRASZUS },
 						groups = {
-							i(206171),	-- Vol'jin's Mojo (QI!)
+							objective(1, {	-- 0/1 Vol'jin's Mojo
+								provider = { "i", 206171 },	-- Vol'jin's Mojo
+								coord = { 53.4, 87.4, THALDRASZUS },
+								cr = 205798,	-- Vol'jin's Mojo
+							}),
 						},
 					}),
 					q(76244, {	-- Prince in Peril
 						provider = { "n", 206018 },	-- Stormwind Guard
 						coord = { 52.2, 81.5, THALDRASZUS },
+						groups = {
+							objective(1, {	-- 0/8 Riverpaw Gnolls slain
+								providers = {
+									{ "n", 206023 },	-- Riverpaw Deadeye <Temporally Displaced>
+									{ "n", 206024 },	-- Riverpaw Outrunner <Temporally Displaced>
+									{ "n", 206048 },	-- Matriarch Bluepelt <Temporally Displaced>
+								},
+								coords = {
+									{ 30.0, 37.6, THE_AZURE_SPAN },
+									{ 29.8, 36.8, THE_AZURE_SPAN },
+									{ 30.0, 38.2, THE_AZURE_SPAN },
+								},
+							}),
+							objective(2, {	-- 0/1 Prince Llane Wrynn Freed
+								provider = { "n", 206039 },	-- Prince Llane Wrynn <Prince of Stormwind>
+								coord = { 29.8, 38.4, THE_AZURE_SPAN },
+							}),
+						},
 					}),
 					q(76076, {	-- Small Things
 						provider = { "n", 205424 },	-- Chromie
@@ -228,8 +343,14 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						provider = { "n", 205424 },	-- Chromie
 						coord = { 52.1, 81.6, THALDRASZUS },
 						groups = {
-							o(404232, {	-- Pale Duskblossom
-								i(206695),	-- Pale Duskblossom (QI!)
+							objective(3, {	-- 0/8 Pale Duskblossom
+								providers = {
+									{ "i", 206695 },	-- Pale Duskblossom
+									{ "o", 404232 },	-- Pale Duskblossom
+								},
+							}),
+							objective(4, {	-- 0/1 Give Duskblossoms to Malfurion
+								provider = { "n", 207194 },	-- Malfurion Stormrage
 							}),
 						},
 					}),
@@ -237,7 +358,12 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						provider = { "n", 205769 },	-- Soridormi
 						coord = { 52.1, 81.6, THALDRASZUS },
 						groups = {
-							i(206161),	-- Time-Displaced Toy (QI!)
+							objective(1, {	-- 0/1 Time-Displaced Toy
+								provider = { "i", 206161 },	-- Time-Displaced Toy
+							}),
+							objective(2, {	-- 0/1 Time-Displaced Toy returned
+								provider = { "o", 403508 },	-- Time-Displaced Toy returned
+							}),
 						},
 					}),
 					q(75989, {	-- The Black Prince Parade
@@ -254,6 +380,15 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					q(75970, {	-- Tracked Through Time
 						provider = { "n", 205424 },	-- Chromie
 						coord = { 52.1, 81.6, THALDRASZUS },
+						groups = {
+							objective(1, {	-- 0/1 Time-Lost Cub rescued
+								provider = { "n", 205317 },	-- Time-Lost Cub
+								coord = { 59.2, 76.8, THALDRASZUS },
+							}),
+							objective(2, {	-- 0/1 Time-Lost Cub returned to Mother Bear
+								provider = { "n", 207920 },	-- Mother Bear Corpse
+							}),
+						},
 					}),
 					q(75991, {	-- What Could Have Been
 						provider = { "n", 203769 },	-- Bartender Bob
@@ -263,8 +398,20 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						provider = { "n", 205769 },	-- Soridormi
 						coord = { 52.1, 81.6, THALDRASZUS },
 						groups = {
-							o(403541, {	-- Wand of Mass Polymorph
-								i(206368),	-- Wand of Mass Polymorph (QI!)
+							objective(2, {	-- 0/8 Polymorphed Creatures dispelled
+								providers = {
+									{ "n", 206042 },	-- Boralus Guard
+									{ "n", 206170 },	-- Confused Fox
+								},
+							}),
+							objective(3, {	-- 0/1 Wand of Mass Polymorph
+								providers = {
+									{ "i", 206368 },	-- Wand of Mass Polymorph
+									{ "o", 403541 },	-- Wand of Mass Polymorph
+								},
+							}),
+							objective(4, {	-- 0/1 Daelin and Jaina conversation
+								provider = { "n", 206057 },	-- Daelin Proudmoore
 							}),
 						},
 					}),

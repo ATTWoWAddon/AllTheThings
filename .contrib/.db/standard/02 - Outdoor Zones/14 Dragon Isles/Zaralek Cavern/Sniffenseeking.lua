@@ -86,12 +86,30 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 				n(BONUS_OBJECTIVES, sharedData({ repeatable = true }, {
 					q(76015, {	-- Heart of Iron
 						groups = {
+							objective(1, {	-- 0/1 Iron Titan Key
+								provider = { "i", 205939 },	-- Iron Titan Key
+								coord = { 58.2, 56.0, ZARALEK_CAVERN },
+								cr = 204426,	-- Jalgon Stoutburn
+							}),
+							objective(2, {	-- 0/1 Sniff out the Scorched Chest
+								provider = { "o", 402533 },	-- Sniff out the Scorched Chest
+								coord = { 58.1, 57.2, ZARALEK_CAVERN },
+							}),
 							i(205939, {_wipe={"spellID"}}),	-- Iron Titan Key
 						},
 					}),
 					q(76084, {	-- Frostfire Finesse
 						coord = { 60.1, 54.6, ZARALEK_CAVERN },
 						groups = {
+							objective(1, {	-- 0/1 Frostfire Key
+								provider = { "i", 206000 },	-- Frostfire Key
+							}),
+							objective(2, {	-- 0/1 Flame-Engulfed Key Fragment
+								provider = { "i", 206002 },	-- Flame-Engulfed Key Fragment
+							}),
+							objective(3, {	-- 0/1 Frost-Encased Key Fragment
+								provider = { "i", 206001 },	-- Frost-Encased Key Fragment
+							}),
 							i(206002),	-- Flame-Engulfed Key Fragment
 							i(206001),	-- Frost-Encased Key Fragment
 							i(206000),	-- Frostfire Key
@@ -100,6 +118,22 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					q(75619, {	-- Thieving Critters
 						coord = { 56.6, 58.5, ZARALEK_CAVERN },
 						groups = {
+							objective(1, {	-- 0/1 Muddy Key
+								provider = { "i", 205185 },	-- Muddy Key
+								coord = { 55.6, 57.2, ZARALEK_CAVERN },
+								cr = 204432,	-- Mischievous Stagnose
+							}),
+							objective(2, {	-- 0/1 Sticky Key
+								provider = { "i", 205186 },	-- Sticky Key
+								crs = {
+									204432,	-- Mischievous Stagnose
+									204435,	-- Sneaky Darkfang
+								},
+							}),
+							objective(3, {	-- 0/1 Double-Locked Chest looted
+								provider = { "o", 400987 },	-- Double-Locked Chest looted
+								coord = { 56.7, 57.2, ZARALEK_CAVERN },
+							}),
 							i(205185),	-- Muddy Key
 							i(205186),	-- Sticky Key
 						},
@@ -107,12 +141,43 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					q(75397, {	-- Those Rascally Worms
 						coord = { 57.3, 51.4, ZARALEK_CAVERN },
 						groups = {
-							i(202180),	-- Pipsee Cheese Snack (QI!)
+							objective(1, {	-- 0/1 Deal made with Melati
+								provider = { "n", 204587 },	-- Melati <Sniffenseeker>
+								coord = { 57.6, 51.4, ZARALEK_CAVERN },
+							}),
+							objective(2, {	-- 0/6 Pipsee Cheese Snack
+								providers = {
+									{ "i", 202180 },	-- Pipsee Cheese Snack
+									{ "o", 398116 },	-- Smelly Bag
+								},
+								coord = { 58.4, 51.5, ZARALEK_CAVERN },
+								crs = {
+									203850,	-- Thieving Worm
+									204652,	-- Territorial Rockborer
+								},
+							}),
+							objective(3, {	-- 0/1 Pipsee fed
+								provider = { "n", 205267 },	-- Pipsee <Melati's Pet>
+								coord = { 57.6, 51.4, ZARALEK_CAVERN },
+							}),
 						},
 					}),
 					q(75390, {	-- Vertical Anomaly
 						coord = { 54.6, 49.5, ZARALEK_CAVERN },
 						groups = {
+							objective(2, {	-- 0/1 Crystal A
+								provider = { "n", 205559 },	-- Empowering Ley Crystal
+							}),
+							objective(3, {	-- 0/1 Crystal C
+								provider = { "n", 205563 },	-- Empowering Ley Crystal
+							}),
+							objective(4, {	-- 0/1 Waterlogged Key
+								provider = { "i", 203655 },	-- Waterlogged Key
+							}),
+							objective(5, {	-- 0/1 Lost Dive Box opened
+								provider = { "o", 401295 },	-- Lost Dive Box opened
+								coord = { 54.7, 48.8, ZARALEK_CAVERN },
+							}),
 							i(203655),	-- Waterlogged Key
 						},
 					}),
@@ -121,48 +186,132 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					}),
 					q(75996, {	-- Your Weight in Gold
 						coord = { 58.5, 51.8, ZARALEK_CAVERN },
+						groups = {
+							objective(2, {	-- 0/1 Bag of Secrets found
+								provider = { "o", 402510 },	-- Bag of Secrets found
+								coord = { 57.5, 51.4, ZARALEK_CAVERN },
+							}),
+						},
 					}),
 					q(75620, {	-- Liars in Light
 						coord = { 60.1, 54.6, ZARALEK_CAVERN },
 						groups = {
+							objective(1, {	-- 0/1 Tablet examined
+								provider = { "o", 402223 },	-- Tablet examined
+								coord = { 60.2, 55.9, ZARALEK_CAVERN },
+							}),
+							objective(2, {	-- 0/1 Small Key
+								provider = { "i", 205202 },	-- Small Key
+								coord = { 60.2, 56.2, ZARALEK_CAVERN },
+								cr = 204430,	-- Shade of Skytalon
+							}),
 							i(205202),	-- Small Key
 						},
 					}),
 					q(75516, {	-- Successful Interventions
 						coord = { 57.3, 49.4, ZARALEK_CAVERN },
+						groups = {
+							objective(1, {	-- 0/1 Sunflower Tea sipped
+								provider = { "o", 402597 },	-- Sunflower Tea sipped
+								coord = { 58.7, 49.8, ZARALEK_CAVERN },
+							}),
+							objective(2, {	-- 0/1 Mr. Sunflower questioned
+								provider = { "n", 205080 },	-- Mr. Sunflower
+								coord = { 58.6, 49.8, ZARALEK_CAVERN },
+							}),
+							objective(3, {	-- 0/1 Ralph found
+								provider = { "o", 402149 },	-- 
+								coord = { 58.7, 50.1, ZARALEK_CAVERN },
+							}),
+						},
 					}),
 					q(75234, {	-- Scratch and Sniff
 						coord = { 54.6, 52.6, ZARALEK_CAVERN },
 						groups = {
+							objective(1, {	-- 0/1 Daffydil questioned
+								provider = { "n", 201887 },	-- Daffydil <Sniffenseeker>
+								coord = { 54.6, 52.4, ZARALEK_CAVERN },
+							}),
+							objective(2, {	-- 0/1 Stolen Key
+								provider = { "i", 205277 },	-- Stolen Key
+								coord = { 54.6, 51.2, ZARALEK_CAVERN },
+								cr = 201747,	-- Bogg <Eternal Stench>
+							}),
 							i(205277),	-- Stolen Key
 						},
 					}),
 					q(75621, {	-- Element Whispers
 						coord = { 55.9, 52.0, ZARALEK_CAVERN },
 						groups = {
+							objective(2, {	-- 0/1 Champion's Crystal
+								provider = { "i", 205689 },	-- Champion's Crystal
+								coord = { 56.0, 51.0, ZARALEK_CAVERN },
+								cr = 204800,	-- Earthward Challenger
+							}),
+							objective(3, {	-- 0/1 Elementally Guarded Geode opened
+								provider = { "o", 401296 },	-- Elementally Guarded Geode opened
+								coord = { 56.0, 51.2, ZARALEK_CAVERN },
+							}),
 							i(205689),	-- Champion's Crystal
 						},
 					}),
 					q(75517, {	-- Sneak and Sniff
 						coord = { 56.9, 51.4, ZARALEK_CAVERN },
 						groups = {
+							objective(1, {	-- 0/1 Jangly Key
+								provider = { "i", 205412 },	-- Jangly Key
+							}),
+							objective(2, {	-- 0/1 Chest opened
+								provider = { "o", 401816 },	-- Chest opened
+								coord = { 56.6, 53.2, ZARALEK_CAVERN },
+							}),
 							i(205412),	-- Jangly Key
 						},
 					}),
 					q(76081, {	-- Liars of Spirit
 						coord = { 60.1, 54.6, ZARALEK_CAVERN },
 						groups = {
+							objective(1, {	-- 0/1 Tablet examined
+								provider = { "o", 402223 },	-- Tablet examined
+								coord = { 60.2, 55.9, ZARALEK_CAVERN },
+							}),
+							objective(2, {	-- 0/1 Fierce Key
+								provider = { "i", 205990 },	-- Fierce Key
+								coord = { 60.0, 56.2, ZARALEK_CAVERN },
+								cr = 205540,	-- Pahi'rys
+							}),
 							i(205990),	-- Fierce Key
 						},
 					}),
 					q(76014, {	-- Living Statue
 						groups = {
+							objective(5, {	-- 0/1 Debris A
+								provider = { "n", 205427 },	-- Unsual Debris
+							}),
+							objective(6, {	-- 0/1 Debris B
+								provider = { "n", 205431 },	-- Unsual Debris
+							}),
+							objective(7, {	-- 0/1 Debris C
+								provider = { "n", 205432 },	-- Unsual Debris
+							}),
+							objective(9, {	-- 0/1 Heated Titan Key
+								provider = { "i", 205938 },	-- Heated Titan Key
+								coord = { 58.0, 56.2, ZARALEK_CAVERN },
+								cr = 204419,	-- Empowered Protector Lynaera
+							}),
 							i(205938),	-- Heated Titan Key
 						},
 					}),
 					q(76027, {	-- Flapping and Screaming
 						coord = { 54.6, 49.5, ZARALEK_CAVERN },
 						groups = {
+							objective(1, {	-- 0/1 Glowing Key
+								provider = { "i", 205969 },	-- Glowing Key
+							}),
+							objective(2, {	-- 0/1 Treasure Chest unlocked
+								provider = { "o", 402595 },	-- Treasure Chest unlocked
+								coord = { 54.8, 48.9, ZARALEK_CAVERN },
+							}),
 							o(402578, {	-- Glowing Key
 								i(205969),	-- Glowing Key
 							}),
@@ -170,6 +319,15 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					}),
 					q(76016, {	-- The Living Drill
 						groups = {
+							objective(1, {	-- 0/1 Spit-covered Key
+								provider = { "i", 205941 },	-- Spit-covered Key
+								coord = { 56.0, 53.0, ZARALEK_CAVERN },
+								cr = 204434,	-- Diganthor
+							}),
+							objective(2, {	-- 0/3 Crystal Wormling slain
+								provider = { "n", 205613 },	-- Crystal Wormling
+								coord = { 56.6, 54.4, ZARALEK_CAVERN },
+							}),
 							i(205941),	-- Spit-covered Key
 						},
 					}),
@@ -197,10 +355,23 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						sourceQuests = { 75644 },	-- Six Hundred Feet Under
 						provider = { "n", 201426 },	-- Myrrit
 						coord = { 55.6, 57.4, ZARALEK_CAVERN },
+						groups = {
+							objective(2, {	-- 0/1 Returned with Myrrit to Loamm
+								provider = { "o", 401692 },	-- Returned with Myrrit to Loamm
+								coord = { 56.9, 51.6, ZARALEK_CAVERN },
+							}),
+						},
 					}),
 					q(75459, {	-- Brand New Digs
 						coord = { 55.9, 49.9, ZARALEK_CAVERN },
 						groups = {
+							objective(2, {	-- 0/1 Metal Key
+								provider = { "i", 204867 },	-- Metal Key
+							}),
+							objective(6, {	-- 0/1 Burrowed past the toxic gas at the entrance
+								provider = { "o", 398699 },	-- Burrowed past the toxic gas at the entrance
+								coord = { 56.1, 49.0, ZARALEK_CAVERN },
+							}),
 							i(204867),	-- Metal Key
 						},
 					}),
@@ -213,16 +384,42 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						provider = { "n", 201426 },	-- Myrrit
 						coord = { 55.6, 57.4, ZARALEK_CAVERN },
 						cost = { { "i", 204791, 1 } },	-- 1x Squishy Snack
+						groups = {
+							objective(1, {	-- 0/1 Talk to Effervesta
+								provider = { "n", 202778 },	-- Effervesta <Lady Redolence>
+								coord = { 54.6, 55.0, ZARALEK_CAVERN },
+							}),
+							objective(2, {	-- 0/1 Give Myrrit the good news
+								provider = { "n", 201426 },	-- Myrrit <Sniffenseeker>
+								coord = { 55.6, 57.4, ZARALEK_CAVERN },
+							}),
+						},
 					}),
 					q(74953, {	-- The Heavy Crown
 						sourceQuests = { 74877 },	-- Best Friends
 						provider = { "n", 201426 },	-- Myrrit
 						coord = { 55.6, 57.4, ZARALEK_CAVERN },
+						groups = {
+							objective(1, {	-- 0/1 Talk to Effervesta
+								provider = { "n", 202778 },	-- Effervesta <Lady Redolence>
+								coord = { 54.6, 55.0, ZARALEK_CAVERN },
+							}),
+						},
 					}),
 					q(74878, {	-- Old Friends, Dear Friends
 						sourceQuests = { 74953 },	-- The Heavy Crown
 						provider = { "n", 202766 },	-- Myrrit
 						coord = { 54.6, 54.4, ZARALEK_CAVERN },
+						groups = {
+							objective(1, {	-- 0/1 Talk to Effervesta
+								provider = { "n", 202778 },	-- Effervesta <Lady Redolence>
+								coord = { 54.6, 55.0, ZARALEK_CAVERN },
+							}),
+							objective(2, {	-- 0/1 Myrrit encouraged
+								provider = { "n", 202766 },	-- Myrrit <Sniffenseeker>
+								coord = { 52.2, 62.8, ZARALEK_CAVERN },
+							}),
+						},
 					}),
 				}),
 				n(QUESTS, sharedData({
@@ -232,38 +429,83 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					q(75772, {	-- Flask Manager
 						provider = { "i", 205912 },	-- Leather-Wrapped Flask
 						coord = { 58.5, 56.4, ZARALEK_CAVERN },
+						groups = {
+							objective(1, {	-- 0/1 Leather-Wrapped Flask (Provided)
+								provider = { "i", 205912 },	-- Leather-Wrapped Flask (Provided)
+							}),
+						},
 					}),
 					q(75770, {	-- A Glass of Bubbly
 						provider = { "i", 205910 },	-- Bubbling Elixir
 						coord = { 56.7, 52.9, ZARALEK_CAVERN },
+						groups = {
+							objective(1, {	-- 0/1 Bubbling Elixir (Provided)
+								provider = { "i", 205910 },	-- Bubbling Elixir (Provided)
+							}),
+						},
 					}),
 					q(75769, {	-- Drawing a Blank
 						provider = { "i", 205909 },	-- Stretched Canvas
 						coord = { 58.5, 51.5, ZARALEK_CAVERN },
+						groups = {
+							objective(1, {	-- 0/1 Stretched Canvas (Provided)
+								provider = { "i", 205909 },	-- Stretched Canvas (Provided)
+							}),
+						},
 					}),
 					q(75771, {	-- Incense Replay
 						provider = { "i", 205911 },	-- Mysterious Incense
 						coord = { 56.0, 57.5, ZARALEK_CAVERN },
+						groups = {
+							objective(1, {	-- 0/1 Mysterious Incense (Provided)
+								provider = { "i", 205911 },	-- Mysterious Incense (Provided)
+							}),
+						},
 					}),
 					q(75767, {	-- Good Time Boy
 						provider = { "i", 205907 },	-- Soaked Totem
 						coord = { 56.0, 50.9, ZARALEK_CAVERN },
+						groups = {
+							objective(1, {	-- 0/1 Soaked Totem (Provided)
+								provider = { "i", 205907 },	-- Soaked Totem (Provided)
+							}),
+						},
 					}),
 					q(75773, {	-- Little Blank Book
 						provider = { "i", 205913 },	-- Blank Notebook
 						coord = { 60.1, 57.4, ZARALEK_CAVERN },
+						groups = {
+							objective(1, {	-- 0/1 Blank Notebook (Provided)
+								provider = { "i", 205913 },	-- Blank Notebook (Provided)
+							}),
+						},
 					}),
 					q(75765, {	-- Liquid Art
 						provider = { "i", 205366 },	-- Dripping Clay Pot
 						coord = { 55.0, 48.9, ZARALEK_CAVERN },
+						groups = {
+							objective(1, {	-- 0/1 Dripping Clay Pot (Provided)
+								provider = { "i", 205366 },	-- Dripping Clay Pot (Provided)
+							}),
+						},
 					}),
 					q(75768, {	-- Lucky Ducky
 						provider = { "i", 205906 },	-- Feathered Friend
 						coord = { 58.7, 50.0, ZARALEK_CAVERN },
+						groups = {
+							objective(1, {	-- 0/1 Feathered Friend (Provided)
+								provider = { "i", 205906 },	-- Feathered Friend (Provided)
+							}),
+						},
 					}),
 					q(75766, {	-- Ruby in the Rough
 						provider = { "i", 205900 },	-- Shimmering Draconic Gem
 						-- coord = { x, y, ZARALEK_CAVERN },
+						groups = {
+							objective(1, {	-- 0/1 Shimmering Draconic Gem (Provided)
+								provider = { "i", 205900 },	-- Shimmering Draconic Gem (Provided)
+							}),
+						},
 					}),
 
 					-- Treasurewhiskers --
@@ -272,18 +514,33 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						coord = { 57.3, 49.3, ZARALEK_CAVERN },
 						maxReputation = { FACTION_LOAMM_NIFFEN, 20 },
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/1 Crunchy Beetle (Provided)
+								provider = { "i", 205901 },	-- Crunchy Beetle (Provided)
+							}),
+						},
 					}),
 					q(76004, {	-- Deep Cuts
 						provider = { "i", 205902 },	-- Deepflayer Claw
 						coord = { 57.6, 56.4, ZARALEK_CAVERN },
 						maxReputation = { FACTION_LOAMM_NIFFEN, 20 },
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/1 Deepflayer Claw (Provided)
+								provider = { "i", 205902 },	-- Deepflayer Claw (Provided)
+							}),
+						},
 					}),
 					q(75936, {	-- Slimy Yet Satisfying
 						provider = { "i", 205795 },	-- Wriggling Worm
 						coord = { 56.9, 52.1, ZARALEK_CAVERN },
 						maxReputation = { FACTION_LOAMM_NIFFEN, 20 },
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/1 Wriggling Worm (Provided)
+								provider = { "i", 205795 },	-- Wriggling Worm (Provided)
+							}),
+						},
 					}),
 				})),
 				n(SCENARIO_COMPLETION, {

@@ -141,24 +141,67 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
 						groups = {
-							i(203451),	-- Decorative Shrubbery (QI!)
-							i(203446),	-- Soothing Incense (QI!)
-							i(203445),	-- Stuffed Doll (QI!)
+							objective(1, {	-- 0/1 Stuffed Doll
+								provider = { "i", 203445 },	-- Stuffed Doll
+							}),
+							objective(2, {	-- 0/1 Decorative Shrubbery
+								provider = { "i", 203451 },	-- Decorative Shrubbery
+							}),
+							objective(3, {	-- 0/1 Soothing Incense
+								provider = { "i", 203446 },	-- Soothing Incense
+							}),
+							objective(4, {	-- 0/3 Habitat pieces placed
+								providers = {
+									{ "o", 386239 },	-- Decorative Shrubbery
+									{ "o", 386237 },	-- Stuffed Doll
+									{ "o", 386240 },	-- Homely Incense
+								},
+								coords = {
+									{ 11.3, 53.9, VALDRAKKEN },
+									{ 11.4, 53.7, VALDRAKKEN },
+									{ 11.3, 53.8, VALDRAKKEN },
+								},
+							}),
 						},
 					}),
 					q(72668, {	-- A Nurturing Environment
 						sourceQuests = { 72666 },	-- Daycare Director Agapanthus
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
+						groups = {
+							objective(2, {	-- 0/3 Sand cleared
+								provider = { "o", 384967 },	-- Lost Sand
+								coord = { 14.0, 61.9, VALDRAKKEN },
+							}),
+							objective(3, {	-- 0/6 Hungry Crawler slain
+								provider = { "n", 200482 },	-- Hungry Crawler
+								coord = { 11.4, 62.8, VALDRAKKEN },
+							}),
+						},
 					}),
 					q(72667, {	-- Snack Run
 						sourceQuests = { 72666 },	-- Daycare Director Agapanthus
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
 						groups = {
-							i(203432),	-- Bag of Spicy Pet Snacks (QI!)
-							i(203443),	-- Box of Leapmaize Crackers (QI!)
-							i(203433),	-- Wheel of Whelpwhisper Brie (QI!)
+							objective(1, {	-- 0/1 Wheel of Whelpwhisper Brie
+								provider = { "i", 203433 },	-- Wheel of Whelpwhisper Brie
+							}),
+							objective(2, {	-- 0/1 Bag of Spicy Pet Snacks
+								provider = { "i", 203432 },	-- Bag of Spicy Pet Snacks
+							}),
+							objective(3, {	-- 0/1 Box of Leapmaize Crackers
+								provider = { "i", 203443 },	-- Box of Leapmaize Crackers
+							}),
+							objective(5, {	-- 0/1 Box of Leapmaize Crackers
+								provider = { "i", 203386 },	-- Box of Leapmaize Crackers
+							}),
+							objective(6, {	-- 0/1 Bag of Spicy Pet Snacks
+								provider = { "i", 202266 },	-- Bag of Spicy Pet Snacks
+							}),
+							objective(7, {	-- 0/1 Wheel of Whelpwhisper Brie
+								provider = { "i", 202265 },	-- Wheel of Whelpwhisper Brie
+							}),
 						},
 					}),
 					------ Obsidian Whelp ------
@@ -181,9 +224,23 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 199259 },	-- Lasztak
 						coord = { 13.3, 57.5, VALDRAKKEN },
 						groups = {
-							i(202292),	-- Crystalline Shell (QI!)
-							i(202288),	-- Obsidian Gemstone (QI!)
-							i(202286),	-- Warmed Coal (QI!)
+							objective(1, {	-- 0/5 Warmed Coal
+								providers = {
+									{ "i", 202286 },	-- Warmed Coal
+									{ "o", 406345 },	-- Pile of Coal
+								},
+								coord = { 35.5, 68.6, THE_WAKING_SHORES },
+							}),
+							objective(2, {	-- 0/1 Obsidian Gemstone
+								provider = { "i", 202288 },	-- Obsidian Gemstone
+							}),
+							objective(3, {	-- 0/1 Crystalline Shell
+								providers = {
+									{ "i", 202292 },	-- Crystalline Shell
+									{ "o", 406345 },	-- Pile of Coal
+								},
+								coord = { 35.5, 68.6, THE_WAKING_SHORES },
+							}),
 						},
 					}),
 					------ Day 2 ------
@@ -200,6 +257,16 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						sourceQuests = { 72457 },	-- A Home-Cooked Meal
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
+						groups = {
+							objective(1, {	-- 0/1 Tag started with Obsidian Hatchling
+								provider = { "n", 200466 },	-- Obsidian Hatchling
+								coord = { 11.4, 57.4, VALDRAKKEN },
+							}),
+							objective(2, {	-- 0/1 Hatchling chased to nest
+								provider = { "n", 201645 },	-- Obsidian Hatchling
+								coord = { 11.4, 57.4, VALDRAKKEN },
+							}),
+						},
 					}),
 					------ Day 3 ------
 					q(72459, {	-- What's a Duck?
@@ -207,6 +274,9 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
 						groups = {
+							objective(1, {	-- 0/5 Bluebill Waddler slain with Rusziona
+								provider = { "i", 202293 },	-- Rusziona's Whistle
+							}),
 							i(202293),	-- Rusziona's Whistle (QI!)
 						},
 					}),
@@ -239,10 +309,28 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 199259 },	-- Lasztak
 						coord = { 13.3, 57.5, VALDRAKKEN },
 						groups = {
-							i(204869),	-- Bolt of Ruby Cloth (QI!)
-							i(202697),	-- Crimson Cushion (QI!)
-							i(204870),	-- Lasztak's Thread Order (QI!)
-							i(203712),	-- Soft Peafowl Down (QI!)
+							objective(1, {	-- 0/2 Bolt of Ruby Cloth
+								provider = { "i", 204869 },	-- Bolt of Ruby Cloth
+							}),
+							objective(2, {	-- 0/3 Soft Peafowl Down
+								provider = { "i", 203712 },	-- Soft Peafowl Down
+								crs = {
+									192383,	-- Iridescent Peafowl
+									192550,	-- Iridescent Peafowl
+									199246,	-- Academy Peafowl
+								},
+							}),
+							objective(3, {	-- 0/1 Lasztak's Thread Order
+								provider = { "i", 204870 },	-- Lasztak's Thread Order
+								crs = {
+									192383,	-- Iridescent Peafowl
+									192550,	-- Iridescent Peafowl
+									199246,	-- Academy Peafowl
+								},
+							}),
+							objective(4, {	-- 0/1 Crimson Cushion
+								provider = { "i", 202697 },	-- Crimson Cushion
+							}),
 						},
 					}),
 					------ Day 2 ------
@@ -254,8 +342,19 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 199259 },	-- Lasztak
 						coord = { 13.3, 57.5, VALDRAKKEN },
 						groups = {
-							i(202693),	-- Dragonfruit Pie (QI!)
-							i(204868),	-- Pre-Made Pie Crust (QI!)
+							objective(1, {	-- 0/5 Ripened Dragonfruit
+								provider = { "n", 191296 },	-- Ripened Dragonfruit
+								coord = { 60.2, 65.8, THE_WAKING_SHORES },
+							}),
+							objective(2, {	-- 0/1 Pre-Made Pie Crust
+								provider = { "i", 204868 },	-- Pre-Made Pie Crust
+							}),
+							objective(3, {	-- 0/1 Dragonfruit Pie
+								provider = { "i", 202693 },	-- Dragonfruit Pie
+							}),
+							objective(4, {	-- 0/1 Ruby Hatchling fed
+								provider = { "i", 193826 },	-- Trusty Dragonkin Rake
+							}),
 							i(193826),	-- Trusty Dragonkin Rake
 						},
 					}),
@@ -263,6 +362,16 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						sourceQuests = { 72991 },	-- Warm Dragonfruit Pie
 						provider = { "n", 199259 },	-- Lasztak
 						coord = { 13.3, 57.5, VALDRAKKEN },
+						groups = {
+							objective(1, {	-- 0/1 Tag started with Ruby Hatchling
+								provider = { "n", 200875 },	-- Ruby Hatchling
+								coord = { 10.6, 59.0, VALDRAKKEN },
+							}),
+							objective(2, {	-- 0/1 Hatchling chased to nest
+								provider = { "n", 202626 },	-- Ruby Hatchling
+								coord = { 15.6, 57.6, VALDRAKKEN },
+							}),
+						},
 					}),
 					------ Day 3 ------
 					q(72993, {	-- I'm the Boss!
@@ -270,8 +379,26 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
 						groups = {
+							objective(1, {	-- 0/1 Report to Belastrasza
+								provider = { "n", 199990 },	-- Belastrasza
+								coord = { 10.6, 59.0, VALDRAKKEN },
+							}),
+							objective(2, {	-- 0/5 Sweet Snapflower Bulb
+								provider = { "i", 202250 },	-- Sweet Snapflower Bulb
+							}),
+							objective(3, {	-- 0/1 Lasztak asked
+								provider = { "n", 199259 },	-- Lasztak
+								coord = { 13.0, 57.4, VALDRAKKEN },
+							}),
+							objective(4, {	-- 0/2 Studious Whelp asked
+								provider = { "n", 195683 },	-- Studious Whelp
+								coord = { 9.4, 58.4, VALDRAKKEN },
+							}),
+							objective(5, {	-- 0/2 Playful Whelp asked
+								provider = { "n", 195680 },	-- Playful Whelp
+								coord = { 34.6, 61.8, THALDRASZUS },
+							}),
 							i(203625),	-- Belastrasza's Whistle (QI!)
-							i(202250),	-- Sweet Snapflower Bulb (QI!)
 						},
 					}),
 					------ Day 4 ------
@@ -303,9 +430,15 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 199259 },	-- Lasztak
 						coord = { 13.3, 57.5, VALDRAKKEN },
 						groups = {
-							i(202643),	-- Soft Sand (QI!)
-							i(202645),	-- Unused Bowl (QI!)
-							i(202644),	-- Whelp's First Hourglass (QI!)
+							objective(1, {	-- 0/5 Soft Sand
+								provider = { "i", 202643 },	-- Soft Sand
+							}),
+							objective(2, {	-- 0/1 Whelp's First Hourglass
+								provider = { "i", 202644 },	-- Whelp's First Hourglass
+							}),
+							objective(3, {	-- 0/1 Unused Bowl
+								provider = { "i", 202645 },	-- Unused Bowl
+							}),
 						},
 					}),
 					------ Day 2 ------
@@ -317,6 +450,9 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 199259 },	-- Lasztak
 						coord = { 13.3, 57.5, VALDRAKKEN },
 						groups = {
+							objective(1, {	-- 0/1 Temporal Parmesan
+								provider = { "i", 201415 },	-- Temporal Parmesan
+							}),
 							i(201415),	-- Temporal Parmesan
 						},
 					}),
@@ -324,6 +460,16 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						sourceQuests = { 72998 },	-- Artisanal Aging
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
+						groups = {
+							objective(1, {	-- 0/1 Tag started with Bronze Hatchling
+								provider = { "n", 200855 },	-- Bronze Hatchling
+								coord = { 14.2, 54.8, VALDRAKKEN },
+							}),
+							objective(2, {	-- 0/1 Hatchling chased to nest
+								provider = { "n", 202631 },	-- Bronze Hatchling
+								coord = { 12.6, 58.4, VALDRAKKEN },
+							}),
+						},
 					}),
 					------ Day 3 ------
 					q(73000, {	-- Sneezing Through Time
@@ -331,6 +477,18 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
 						groups = {
+							objective(2, {	-- 0/1 Zhusadormu found in the Artisan's Market
+								provider = { "n", 201636 },	-- Zhusadormu
+								coord = { 37.8, 67.4, VALDRAKKEN },
+							}),
+							objective(3, {	-- 0/1 Zhusadormu found in the Roasted Ram
+								provider = { "n", 201633 },	-- Zhusadormu
+								coord = { 46.4, 48.0, VALDRAKKEN },
+							}),
+							objective(4, {	-- 0/1 Zhusadormu found in the Bronze Enclave
+								provider = { "n", 201635 },	-- Zhusadormu
+								coord = { 80.4, 46.0, VALDRAKKEN },
+							}),
 							i(203624),	-- Zhusadormu's Whistle (QI!)
 						},
 					}),
@@ -340,6 +498,10 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
 						groups = {
+							objective(2, {	-- 0/3 Bronze Skitterflies captured
+								provider = { "n", 207651 },	-- Bronze Skitterfly
+								coord = { 46.8, 80.2, VALDRAKKEN },
+							}),
 							i(205009),	-- Annuna (PET!) [Not sure if you actually get item]
 						},
 					}),
@@ -363,10 +525,21 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 199259 },	-- Lasztak
 						coord = { 13.3, 57.5, VALDRAKKEN },
 						groups = {
+							objective(1, {	-- 0/1 Fine-Pointed Quill
+								provider = { "i", 202330 },	-- Fine-Pointed Quill
+								coord = { 60.6, 24.4, THE_AZURE_SPAN },
+								cr = 194414,	-- Snowspine Snuffler
+							}),
+							objective(2, {	-- 0/1 Awakened Frost
+								provider = { "i", 190329 },	-- Awakened Frost
+								coord = { 60.6, 24.4, THE_AZURE_SPAN },
+								cr = 194414,	-- Snowspine Snuffler
+							}),
+							objective(3, {	-- 0/1 Blue Dragon Bedtime Story
+								provider = { "i", 202332 },	-- Blue Dragon Bedtime Story
+							}),
 						-- Removed Frost since it duplicates into 50+ things that require Awakened Frost
 							-- i(190329),	-- Awakened Frost
-							i(202332),	-- Blue Dragon Bedtime Story (QI!)
-							i(202330),	-- Fine-Pointed Quill (QI!)
 						},
 					}),
 					------ Day 2 ------
@@ -378,21 +551,45 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
 						groups = {
-							i(202404),	-- Bite-Sized Ley Crystal (QI!)
+							objective(1, {	-- 0/6 Bite-Sized Ley Crystal
+								provider = { "i", 202404 },	-- Bite-Sized Ley Crystal
+							}),
 						},
 					}),
 					q(73006, {	-- Well, Actually...
 						sourceQuests = { 73005 },	-- Crystal Nutrition
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
+						groups = {
+							objective(1, {	-- 0/1 Tag started with Azure Hatchling
+								provider = { "n", 200767 },	-- Azure Hatchling
+								coord = { 9.8, 56.6, VALDRAKKEN },
+							}),
+							objective(2, {	-- 0/1 Hatchling chased to nest
+								provider = { "n", 202570 },	-- Azure Hatchling
+								coord = { 12.6, 55.8, VALDRAKKEN },
+							}),
+						},
 					}),
 					------ Day 3 ------
 					q(73007, {	-- New Lenses
 						sourceQuests = { 73006 },	-- Well, Actually...
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
+						qi = 202409,	-- Zalethgos's Whistle (PQI!)
 						groups = {
-							i(202409),	-- Zalethgos's Whistle (QI!)
+							objective(2, {	-- 0/3 Glasses tried on
+								providers = {
+									{ "o", 385955 },	-- Dark Blue Shades
+									{ "o", 385960 },	-- Rhinestone Sunglasses
+									{ "o", 385959 },	-- Dazzling Spectacles
+								},
+								coords = {
+									{ 30.3, 47.4, VALDRAKKEN },
+									{ 30.4, 47.4, VALDRAKKEN },
+									{ 30.4, 47.2, VALDRAKKEN },
+								},
+							}),
 						},
 					}),
 					------ Day 4 ------
@@ -424,9 +621,25 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 199259 },	-- Lasztak
 						coord = { 13.3, 57.5, VALDRAKKEN },
 						groups = {
-							i(202695),	-- Ancient Water (QI!)
-							i(202696),	-- Comforting Ducky (QI!)
-							i(202694),	-- Loamy Soil (QI!)
+							objective(1, {	-- 0/5 Loamy Soil
+								provider = { "i", 202694 },	-- Loamy Soil
+								crs = {
+									187545,	-- Vigorous Lasher
+									190198,	-- Vigorous Lasher
+									194588,	-- Giant Lasher
+								},
+							}),
+							objective(2, {	-- 0/1 Ancient Water
+								provider = { "i", 202695 },	-- Ancient Water
+								crs = {
+									187545,	-- Vigorous Lasher
+									190198,	-- Vigorous Lasher
+									194588,	-- Giant Lasher
+								},
+							}),
+							objective(3, {	-- 0/1 Comforting Ducky
+								provider = { "i", 202696 },	-- Comforting Ducky
+							}),
 						},
 					}),
 					------ Day 2 ------
@@ -440,19 +653,48 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						-- groups = {
 						-- 	i(191461),	-- Hochenblume
 						-- },
+						groups = {
+							objective(1, {	-- 0/5 Hochenblume
+								providers = {
+									{ "i", 191461 },	-- Hochenblume
+									{ "o", 381209 },	-- Hochenblume
+									{ "o", 381214 },	-- Frigid Hochenblume
+									{ "o", 381960 },	-- Lush Hochenblume
+									{ "o", 382075 },	-- Frozen Herb
+								},
+								cr = 200738,	-- Kangalo
+							}),
+						},
 					}),
 					q(73013, {	-- So... Tired....
 						sourceQuests = { 73012 },	-- Hochenblume Harvest
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
+						groups = {
+							objective(1, {	-- 0/1 Tag started with Emerald Hatchling
+								provider = { "n", 200873 },	-- Emerald Hatchling
+								coord = { 16.0, 54.8, VALDRAKKEN },
+							}),
+							objective(2, {	-- 0/1 Hatchling chased to nest
+								provider = { "n", 202629 },	-- Emerald Hatchling
+								coord = { 12.4, 54.4, VALDRAKKEN },
+							}),
+						},
 					}),
 					------ Day 3 ------
 					q(73014, {	-- A Green Who Can't Sleep?
 						sourceQuests = { 73013 },	-- So... Tired....
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
+						qi = 203621,	-- Posidriss's Whistle (PQI!)
 						groups = {
-							i(203621),	-- Posidriss's Whistle (QI!)
+							objective(1, {	-- 0/1 Tell Posidriss a bedtime story
+								provider = { "n", 199987 },	-- Posidriss
+								coord = { 16.0, 54.8, VALDRAKKEN },
+							}),
+							objective(2, {	-- 0/1 Acorn Milk
+								provider = { "i", 196584 },	-- Acorn Milk
+							}),
 						},
 					}),
 					------ Day 4 ------
@@ -479,26 +721,55 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 199259 },	-- Lasztak
 						coord = { 13.3, 57.5, VALDRAKKEN },
 						groups = {
-							i(202266),	-- Bag of Spicy Pet Snacks (QI!)
-							i(203386),	-- Box of Leapmaize Crackers (QI!)
-							i(202265),	-- Wheel of Whelpwhisper Brie (QI!)
+							objective(1, {	-- 0/1 Wheel of Whelpwhisper Brie
+								provider = { "i", 202265 },	-- Wheel of Whelpwhisper Brie
+							}),
+							objective(2, {	-- 0/1 Bag of Spicy Pet Snacks
+								provider = { "i", 202266 },	-- Bag of Spicy Pet Snacks
+							}),
+							objective(3, {	-- 0/1 Box of Leapmaize Crackers
+								provider = { "i", 203386 },	-- Box of Leapmaize Crackers
+							}),
 						},
 					}),
 					q(73126, {	-- Arts and Crafts and Baths
 						sourceQuests = { 72459 },	-- What's a Duck?
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
+						groups = {
+							objective(2, {	-- 0/6 Paint splatter cleaned
+								provider = { "n", 202821 },	-- Paint Splatter
+								coord = { 14.0, 58.2, VALDRAKKEN },
+							}),
+							objective(3, {	-- 0/1 The Stickiness slain
+								provider = { "n", 200731 },	-- The Stickiness
+								coord = { 10.0, 57.4, VALDRAKKEN },
+							}),
+						},
 					}),
 					q(73120, {	-- Appetizing Aftermath
 						sourceQuests = { 72459 },	-- What's a Duck?
 						provider = { "n", 199259 },	-- Lasztak
 						coord = { 13.3, 57.5, VALDRAKKEN },
+						groups = {
+							objective(2, {	-- 0/3 Sand cleared
+								provider = { "o", 386388 },	-- Lost Sand
+								coord = { 14.0, 62.0, VALDRAKKEN },
+							}),
+							objective(3, {	-- 0/6 Hungry Crawler slain
+								provider = { "n", 200482 },	-- Hungry Crawler
+								coord = { 11.4, 62.8, VALDRAKKEN },
+							}),
+						},
 					}),
 					q(74492, {	-- Blistering Belastrasza
 						sourceQuests = { 72993 },	-- I'm the Boss!
 						provider = { "n", 201443 },	-- Celetiros
 						coord = { 13.9, 59.2, VALDRAKKEN },
 						groups = {
+							objective(1, {	-- 0/1 Start the Race at Celetiros and Complete It
+								provider = { "i", 203684 },	-- Silver Timepiece
+							}),
 							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
@@ -521,15 +792,47 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						sourceQuests = { 72459 },	-- What's a Duck?
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
+						groups = {
+							objective(1, {	-- 0/5 Scrawled Rune dispelled
+								provider = { "o", 385936 },	-- Scrawled Rune
+								coord = { 12.3, 57.7, VALDRAKKEN },
+							}),
+							objective(2, {	-- 0/1 Ducks Devil slain
+								provider = { "n", 200751 },	-- Ducks Devil
+								coord = { 12.8, 62.4, VALDRAKKEN },
+							}),
+							objective(3, {	-- 0/5 Misplaced Toy collected
+								provider = { "o", 385935 },	-- Misplaced Toy
+								coord = { 9.6, 58.1, VALDRAKKEN },
+							}),
+						},
 					}),
 					q(73124, {	-- Hoard Behavior
 						sourceQuests = { 72459 },	-- What's a Duck?
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
 						groups = {
-							i(202690),	-- Decorative Shrubbery (QI!)
-							i(202400),	-- Soothing Incense (QI!)
-							i(202399),	-- Stuffed Doll (QI!)
+							objective(1, {	-- 0/1 Stuffed Doll
+								provider = { "i", 202399 },	-- Stuffed Doll
+							}),
+							objective(2, {	-- 0/1 Decorative Shrubbery
+								provider = { "i", 202690 },	-- Decorative Shrubbery
+							}),
+							objective(3, {	-- 0/1 Soothing Incense
+								provider = { "i", 202400 },	-- Soothing Incense
+							}),
+							objective(4, {	-- 0/3 Habitat pieces placed
+								providers = {
+									{ "o", 398082 },	-- 
+									{ "o", 398081 },	-- 
+									{ "o", 398083 },	-- 
+								},
+								coords = {
+									{ 10.9, 54.9, VALDRAKKEN },
+									{ 11.2, 53.9, VALDRAKKEN },
+									{ 11.5, 53.8, VALDRAKKEN },
+								},
+							}),
 						},
 					}),
 					q(73135, {	-- Obsidian Obfuscation
@@ -541,12 +844,26 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						sourceQuests = { 72459 },	-- What's a Duck?
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
+						groups = {
+							objective(1, {	-- 0/3 Stories slain
+								providers = {
+									{ "n", 200864 },	-- Myrmidon Solek'vosh
+									{ "n", 200867 },	-- Osthilde
+									{ "n", 200965 },	-- Nixke Voltscroll
+									{ "n", 200865 },	-- Void Lord Aurvizk
+									{ "n", 200981 },	-- Apiazhus
+								},
+							}),
+						},
 					}),
 					q(74491, {	-- Pole Position Posidriss
 						sourceQuests = { 73014 },	-- A Green Who Can't Sleep?
 						provider = { "n", 201443 },	-- Celetiros
 						coord = { 13.9, 59.2, VALDRAKKEN },
 						groups = {
+							objective(1, {	-- 0/1 Start the Race at Celetiros and Complete It
+								provider = { "i", 203684 },	-- Silver Timepiece
+							}),
 							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
@@ -555,6 +872,9 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 201443 },	-- Celetiros
 						coord = { 13.9, 59.2, VALDRAKKEN },
 						groups = {
+							objective(1, {	-- 0/1 Start the Race at Celetiros and Complete It
+								provider = { "i", 203684 },	-- Silver Timepiece
+							}),
 							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
@@ -568,6 +888,9 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 201443 },	-- Celetiros
 						coord = { 13.9, 59.2, VALDRAKKEN },
 						groups = {
+							objective(1, {	-- 0/1 Start the Race at Celetiros and Complete It
+								provider = { "i", 203684 },	-- Silver Timepiece
+							}),
 							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
@@ -576,6 +899,9 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 201443 },	-- Celetiros
 						coord = { 13.9, 59.2, VALDRAKKEN },
 						groups = {
+							objective(1, {	-- 0/1 Start the Race at Celetiros and Complete It
+								provider = { "i", 203684 },	-- Silver Timepiece
+							}),
 							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
@@ -586,6 +912,9 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 201443 },	-- Celetiros
 						coord = { 13.9, 59.2, VALDRAKKEN },
 						groups = {
+							objective(1, {	-- 0/1 Complete the Race
+								provider = { "i", 203684 },	-- Silver Timepiece
+							}),
 							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
@@ -594,6 +923,9 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 201443 },	-- Celetiros
 						coord = { 13.9, 59.2, VALDRAKKEN },
 						groups = {
+							objective(1, {	-- 0/1 Complete the Race
+								provider = { "i", 203684 },	-- Silver Timepiece
+							}),
 							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
@@ -602,6 +934,9 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 201443 },	-- Celetiros
 						coord = { 13.9, 59.2, VALDRAKKEN },
 						groups = {
+							objective(1, {	-- 0/1 Complete the Race
+								provider = { "i", 203684 },	-- Silver Timepiece
+							}),
 							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
@@ -610,6 +945,9 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 201443 },	-- Celetiros
 						coord = { 13.9, 59.2, VALDRAKKEN },
 						groups = {
+							objective(1, {	-- 0/1 Complete the Race
+								provider = { "i", 203684 },	-- Silver Timepiece
+							}),
 							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
@@ -618,6 +956,9 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						provider = { "n", 201443 },	-- Celetiros
 						coord = { 13.9, 59.2, VALDRAKKEN },
 						groups = {
+							objective(1, {	-- 0/1 Complete the Race
+								provider = { "i", 203684 },	-- Silver Timepiece
+							}),
 							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),

@@ -26,13 +26,24 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					provider = { "n", 197100 },	-- Heleth the Wise
 					coord = { 46.4, 25.6, THE_AZURE_SPAN },
 					groups = {
-						i(200514),	-- Salve-Soaked Bandages (QI!)
+						objective(1, {	-- 0/1 Salve-Soaked Bandages
+							provider = { "i", 200514 },	-- Salve-Soaked Bandages
+						}),
+						objective(2, {	-- 0/1 Use healing magic on Venderthvan
+							provider = { "n", 197113 },	-- Venderthvan <The Sundered Flame>
+							coord = { 46.4, 25.6, THE_AZURE_SPAN },
+						}),
 					},
 				}),
 				q(71095, {	-- A Claw in Need
 					sourceQuests = { 71094 },	-- Help Is Our Way!
 					provider = { "n", 197100 },	-- Heleth the Wise
 					coord = { 45.8, 25.9, THE_AZURE_SPAN },
+					groups = {
+						objective(3, {	-- 0/1 Painting of Introduction
+							provider = { "i", 198476 },	-- Painting of Introduction
+						}),
+					},
 				}),
 				q(71096, {	-- Is A Claw Indeed
 					sourceQuests = { 71095 },	-- A Claw in Need
@@ -64,6 +75,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 72784 },	-- Supporting the Cobalt Assembly
 					provider = { "n", 194680 },	-- Venthi
 					coord = { 49.0, 23.1, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Xavin spoken to
+							provider = { "n", 195637 },	-- Xavin <Student of Wild Arcana>
+							coord = { 49.4, 22.6, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 			}),
 			n(RARES, sharedData({

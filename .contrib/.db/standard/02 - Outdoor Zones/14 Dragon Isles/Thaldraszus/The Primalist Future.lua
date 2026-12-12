@@ -48,6 +48,12 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					q(74436, {	-- Storm Warning
 						provider = { "n", 201492 },	-- Zawarudu <Timewalker Envoy>
 						coord = { 63.4, 47.7, VALDRAKKEN },
+						groups = {
+							objective(1, {	-- 0/1 Portal to the Primalist Future taken
+								provider = { "o", 379055 },	-- Portal to the Primalist Future
+								coord = { 59.8, 82.2, THALDRASZUS },
+							}),
+						},
 					}),
 					q(74437, {	-- Resisting the Storm
 						provider = { "n", 183860 },	-- Soridormi
@@ -59,18 +65,42 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						q(74452, {	-- Avalantus
 							provider = { "n", 201543 },	-- Avalantus
 							coord = { 51.8, 68.5, THE_PRIMALIST_FUTURE },
+							groups = {
+								objective(1, {	-- 0/1 Avalantus slain
+									provider = { "n", 201543 },	-- Avalantus
+									coord = { 50.8, 68.8, THE_PRIMALIST_FUTURE },
+								}),
+							},
 						}),
 						q(74454, {	-- Shapemaster Za'lani
 							provider = { "n", 201545 },	-- Shapemaster Za'lani
 							coord = { 46.9, 42.6, THE_PRIMALIST_FUTURE },
+							groups = {
+								objective(1, {	-- 0/1 Shapemaster Za'lani slain
+									provider = { "n", 201545 },	-- Shapemaster Za'lani
+									coord = { 47.0, 42.0, THE_PRIMALIST_FUTURE },
+								}),
+							},
 						}),
 						q(74453, {	-- Shardwing
 							provider = { "n", 201562 },	-- Shardwing
 							coord = { 48.3, 16.9, THE_PRIMALIST_FUTURE },
+							groups = {
+								objective(1, {	-- 0/1 Shardwing slain
+									provider = { "n", 201562 },	-- Shardwing
+									coord = { 48.2, 17.2, THE_PRIMALIST_FUTURE },
+								}),
+							},
 						}),
 						q(74451, {	-- Tikarr Frostclaw
 							provider = { "n", 201542 },	-- Tikarr Frostclaw
 							coord = { 61.7, 31.7, THE_PRIMALIST_FUTURE },
+							groups = {
+								objective(1, {	-- 0/1 Tikarr Frostclaw slain
+									provider = { "n", 201542 },	-- Tikarr Frostclaw
+									coord = { 61.6, 31.8, THE_PRIMALIST_FUTURE },
+								}),
+							},
 						}),
 					})),
 					n(WORLD_QUESTS, sharedData({
