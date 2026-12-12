@@ -4,24 +4,59 @@
 
 一般的 clone 已包含 Git 追蹤的 `db/`。下載對應目前 `HEAD` 的建置版本或啟用自動下載都不需要安裝 Python。請切換到含有同步工具的提交，在儲存庫根目錄執行下列指令。
 
-- macOS 和 Linux 需要 Git、Bash 3.2 以上版本、`jq`、`curl`、`unzip`，以及 `sha256sum` 或 `shasum`。在 zsh 中，請依照下方範例直接執行腳本，讓第一行指定的 Bash 執行同步。請勿使用 `source`。
-- Windows 需要 Git for Windows、Windows PowerShell 5.1 和 `curl.exe`。`.cmd` 會啟動 `sync-db.ps1`。在 PowerShell 中，請執行 `.\.contrib\db-sync\sync-db.cmd --install-hook` 安裝 hook。
+## 各平台所需工具
+
+**Windows 和 macOS 為 Beta，Linux 尚未驗證。** 這些狀態只適用於 DB 同步工具。使用已打包插件的玩家可以跳過這些步驟。
+
+先執行 `git --version`。若要切回 Git 追蹤的 DB，請使用 Git 2.36 以上版本。兩種用戶端都會用到 [`git checkout-index --ignore-skip-worktree-bits`](https://git-scm.com/docs/git-checkout-index/2.36.0)。只需補裝系統缺少的工具。
+
+| 平台 | 系統內建工具 | 缺少時才需要安裝 |
+| --- | --- | --- |
+| Windows 10（1803 以上）／11 · Beta | Windows PowerShell 5.1 處理 JSON，.NET 處理 ZIP 與 SHA-256，Windows 內建 [`curl.exe`](https://learn.microsoft.com/en-us/windows/curl/)。 | [Git for Windows](https://gitforwindows.org/) 附帶安裝 hook 所需的 Bash。無須另裝 `jq`、WSL 或 PowerShell 7。 |
+| macOS 15 以上 · Beta | zsh、Bash 3.2、`curl`、`unzip`、`shasum` 和 [`jq`](https://education.apple.com/story/250015353)。 | 若無法執行 Git，請用 `xcode-select --install` 安裝 [Apple 命令列工具](https://developer.apple.com/documentation/xcode/installing-the-command-line-tools/)。無須安裝完整 Xcode 或 Homebrew。 |
+| macOS 14 及以前 · Beta | zsh、Bash、`curl`、`unzip` 和 `shasum`。 | 先檢查 Git 和 Bash 3.2 以上版本。若缺少 [`jq`](https://jqlang.org/download/)，請另行安裝。 |
+| Linux · 尚未驗證 | 各發行版不同，通常已提供 Bash、`awk`、`find`、`xargs`、`cmp` 和 `sha256sum`。 | 請檢查 Git、Bash 3.2 以上版本、`curl`、`jq`、`unzip`（須支援 `-Z`），以及 `sha256sum` 或 `shasum` 其中之一。用發行版的套件管理器補裝缺少的工具。 |
+
+**Windows PowerShell** — 請執行下列指令檢查環境。`.cmd` 啟動程式使用 `powershell.exe`，下載時會執行 `curl.exe`。在 Windows PowerShell 5.1 直接輸入 `curl` 可能會呼叫 `Invoke-WebRequest`。
+
+```powershell
+git --version
+Get-Command git, powershell.exe, curl.exe
+$PSVersionTable.PSVersion
+```
+
+**macOS 和 Linux** — 在 Bash 或 zsh 執行下列檢查。各工具應顯示路徑，最後一行應顯示 ZipInfo。即使使用 zsh，也請直接執行 `sync-db.sh`，讓 Bash 執行腳本。請勿使用 `source`。
+
+```sh
+for tool in git bash curl jq unzip awk find xargs cmp; do
+  command -v "$tool" || echo "Missing $tool"
+done
+command -v sha256sum || command -v shasum || echo "Missing SHA-256 tool"
+git --version
+unzip -Z -h | head -n 1
+```
+
+下載公開 Release 不需要登入 GitHub，也不需要 Python。只有 Actions 來源需要安裝 [GitHub CLI](https://cli.github.com/) 並執行 `gh auth login`。貢獻者要跑自動化測試時才需要 Python。下方的 SSH 淺層 clone 範例需要先設定 [GitHub SSH 金鑰](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)。
 
 ## 安裝 hook 與選擇來源
 
-| 操作 | macOS / Linux | Windows 命令提示字元 |
+| 操作 | macOS / Linux | Windows PowerShell 或命令提示字元 |
 | --- | --- | --- |
-| 安裝或更新 hook | `.contrib/db-sync/sync-db.sh --install-hook` | `.contrib\db-sync\sync-db.cmd --install-hook` |
-| 立即同步（先找 Release，再找 Actions） | `.contrib/db-sync/sync-db.sh` | `.contrib\db-sync\sync-db.cmd` |
-| 下載公開 Release | `.contrib/db-sync/sync-db.sh --source release` | `.contrib\db-sync\sync-db.cmd --source release` |
-| 從 GitHub Actions 下載 | `.contrib/db-sync/sync-db.sh --source actions` | `.contrib\db-sync\sync-db.cmd --source actions` |
-| 還原 `HEAD` 追蹤的檔案 | `.contrib/db-sync/sync-db.sh --source repo` | `.contrib\db-sync\sync-db.cmd --source repo` |
+| 安裝或更新 hook | `.contrib/db-sync/sync-db.sh --install-hook` | `.\.contrib\db-sync\sync-db.cmd --install-hook` |
+| 立即同步（先找 Release，再找 Actions） | `.contrib/db-sync/sync-db.sh` | `.\.contrib\db-sync\sync-db.cmd` |
+| 下載公開 Release | `.contrib/db-sync/sync-db.sh --source release` | `.\.contrib\db-sync\sync-db.cmd --source release` |
+| 從 GitHub Actions 下載 | `.contrib/db-sync/sync-db.sh --source actions` | `.\.contrib\db-sync\sync-db.cmd --source actions` |
+| 還原 `HEAD` 追蹤的檔案 | `.contrib/db-sync/sync-db.sh --source repo` | `.\.contrib\db-sync\sync-db.cmd --source repo` |
 
 每個 clone 執行一次 `--install-hook` 即可。若已安裝舊版 Python hook，請在新版提交上再執行一次。安裝程式會沿用既有同步紀錄，只安裝 `post-checkout`。下次執行 `git switch` 或 `git checkout <commit>` 時會自動同步。單獨還原檔案時會保留 Git 還原的版本。若要立即同步，請執行不帶參數的同步指令。
 
 hook 和用戶端安裝在共用的 Git 目錄，因此切換到同步工具推出前的提交也能使用。每個 worktree 各自記錄已安裝的 DB。若已有自訂 hook，請從現有的 `post-checkout` 呼叫安裝程式列出的處理程式，並用 `"$@"` 傳入原始參數。
 
 公開 Release 可免登入下載。從 Actions 下載時，需先登入 GitHub CLI（`gh`）。要切換來源，直接執行對應的指令即可。用戶端會在替換前檢查已安裝的檔案。若工具提示有本機修改，請先保存。工具不會安裝 `post-merge` 或 `post-rewrite`。只存在本機的提交沒有已發佈的 DB。執行 pull、merge、rebase 或 amend 後，請等對應提交的建置版本可用時再手動同步。[更多同步選項](../.contrib/db-sync/README.md)
+
+## 在本機確認安裝結果
+
+在獨立的測試用 clone 中先執行 `--source repo`，確認 `git status --short -- db` 沒有輸出。接著在已有公開建置的提交執行 `--source release`，再重複一次這兩個步驟。`channel` 欄位位於 `att-db-sync.json`，應在 `repo` 和 `release` 之間交替。`commit` 欄位應始終與 `git rev-parse HEAD` 一致。[本機測試案例](../.contrib/db-sync/README.md#local-test-cases)提供 PowerShell 和 Bash 範例、本機修改保護檢查與選用的離線測試。
 
 ## 用戶端如何尋找建置版本
 

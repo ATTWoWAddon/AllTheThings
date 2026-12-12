@@ -1,27 +1,64 @@
 # Sync the DB when switching commits
 
-English · [繁體中文](db-checkout-sync.zh-TW.md)
+English · [Traditional Chinese](db-checkout-sync.zh-TW.md)
 
 A regular clone already contains the tracked `db/`. You can download a build
 for the current `HEAD` or enable automatic downloads without installing Python.
 Run the commands from the repository root on a commit that contains the tools.
 
-- On macOS and Linux, use Git, Bash 3.2 or later, `jq`, `curl`, `unzip` and
-  `sha256sum` or `shasum`. From zsh, execute the script directly as shown.
-  Its first line selects Bash. Do not use `source`.
-- On Windows, use Git for Windows, Windows PowerShell 5.1 and `curl.exe`.
-  The `.cmd` launcher runs `sync-db.ps1`. In PowerShell, run
-  `.\.contrib\db-sync\sync-db.cmd --install-hook` to install the hook.
+## Platform requirements
+
+**Windows and macOS are in Beta. Linux is unverified.** These labels apply to
+the DB sync client. Players using a packaged addon can skip these steps.
+
+Check `git --version` first. Use Git 2.36 or newer to switch back to the
+tracked DB. Both clients need [`git checkout-index --ignore-skip-worktree-bits`](https://git-scm.com/docs/git-checkout-index/2.36.0).
+Install only the tools missing from your system.
+
+| Platform | Included with the system | What to add if missing |
+| --- | --- | --- |
+| Windows 10 (1803+) / 11 · Beta | Windows PowerShell 5.1 handles JSON. .NET handles ZIP and SHA-256. Windows provides [`curl.exe`](https://learn.microsoft.com/en-us/windows/curl/). | [Git for Windows](https://gitforwindows.org/) includes Bash for hook setup. No separate `jq`, WSL or PowerShell 7 installation is needed. |
+| macOS 15+ · Beta | zsh, Bash 3.2, `curl`, `unzip`, `shasum` and [`jq`](https://education.apple.com/story/250015353). | If Git is unavailable, run `xcode-select --install` for [Apple Command Line Tools](https://developer.apple.com/documentation/xcode/installing-the-command-line-tools/). Full Xcode and Homebrew are optional. |
+| macOS 14 and earlier · Beta | zsh, Bash, `curl`, `unzip` and `shasum`. | Check Git and Bash 3.2+ first. Install [`jq`](https://jqlang.org/download/) if missing. |
+| Linux · Unverified | Packages vary. Many distributions include Bash, `awk`, `find`, `xargs`, `cmp` and `sha256sum`. | Check for Git, Bash 3.2+, `curl`, `jq`, `unzip` with `-Z` support, and either `sha256sum` or `shasum`. Use your distribution's package manager for missing commands. |
+
+**Windows PowerShell** — Check the commands below. The `.cmd` launcher uses
+`powershell.exe` and the executable `curl.exe`. In Windows PowerShell 5.1,
+`curl` alone can refer to `Invoke-WebRequest`.
+
+```powershell
+git --version
+Get-Command git, powershell.exe, curl.exe
+$PSVersionTable.PSVersion
+```
+
+**macOS and Linux** — Run these checks in Bash or zsh. Each command should
+resolve to a path, and the last line should identify ZipInfo. Run
+`sync-db.sh` directly so Bash executes it, even in zsh. Avoid `source`.
+
+```sh
+for tool in git bash curl jq unzip awk find xargs cmp; do
+  command -v "$tool" || echo "Missing $tool"
+done
+command -v sha256sum || command -v shasum || echo "Missing SHA-256 tool"
+git --version
+unzip -Z -h | head -n 1
+```
+
+Public downloads require neither a GitHub login nor Python. Only the Actions
+source needs [GitHub CLI](https://cli.github.com/) and `gh auth login`.
+Running the optional automated tests requires Python. The SSH
+clone example requires a [GitHub SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
 
 ## Install the hook and choose a source
 
-| Task | macOS / Linux | Windows Command Prompt |
+| Task | macOS / Linux | Windows PowerShell or Command Prompt |
 | --- | --- | --- |
-| Install or update the hook | `.contrib/db-sync/sync-db.sh --install-hook` | `.contrib\db-sync\sync-db.cmd --install-hook` |
-| Sync now (Release, then Actions) | `.contrib/db-sync/sync-db.sh` | `.contrib\db-sync\sync-db.cmd` |
-| Download the public Release | `.contrib/db-sync/sync-db.sh --source release` | `.contrib\db-sync\sync-db.cmd --source release` |
-| Download from GitHub Actions | `.contrib/db-sync/sync-db.sh --source actions` | `.contrib\db-sync\sync-db.cmd --source actions` |
-| Restore the files tracked at `HEAD` | `.contrib/db-sync/sync-db.sh --source repo` | `.contrib\db-sync\sync-db.cmd --source repo` |
+| Install or update the hook | `.contrib/db-sync/sync-db.sh --install-hook` | `.\.contrib\db-sync\sync-db.cmd --install-hook` |
+| Sync now (Release, then Actions) | `.contrib/db-sync/sync-db.sh` | `.\.contrib\db-sync\sync-db.cmd` |
+| Download the public Release | `.contrib/db-sync/sync-db.sh --source release` | `.\.contrib\db-sync\sync-db.cmd --source release` |
+| Download from GitHub Actions | `.contrib/db-sync/sync-db.sh --source actions` | `.\.contrib\db-sync\sync-db.cmd --source actions` |
+| Restore the files tracked at `HEAD` | `.contrib/db-sync/sync-db.sh --source repo` | `.\.contrib\db-sync\sync-db.cmd --source repo` |
 
 Run `--install-hook` once per clone. If you installed the previous Python-based
 hook, run the command again from the updated checkout. The installer reuses
@@ -41,6 +78,15 @@ reports local edits, save them first. There are no `post-merge` or
 `post-rewrite` hooks. A local-only commit has no published DB. After a pull,
 merge, rebase or amend, sync manually when a build for the resulting commit
 is available. [More sync options](../.contrib/db-sync/README.md)
+
+## Check the installation locally
+
+In a disposable clone, run `--source repo` and check that `git status --short -- db`
+prints nothing. Then run `--source release` for a published commit and repeat
+both commands. The `channel` field in `att-db-sync.json` should alternate between
+`repo` and `release`. The `commit` field should always match `git rev-parse HEAD`.
+The [local tests](../.contrib/db-sync/README.md#local-test-cases) include
+PowerShell and Bash examples, a local edit check and optional offline tests.
 
 ## How the client finds a build
 

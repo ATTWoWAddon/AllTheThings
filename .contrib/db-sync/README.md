@@ -1,32 +1,68 @@
 # Commit-matched DB sync
 
-The `db/` directory in a normal clone is ready to use. To try the Windows CI
-build for your current `HEAD`, run the command below from the repository root.
-The client and checkout hook run without Python. Public downloads work without
-a GitHub login. CI still uses Python for packaging and testing.
+The tracked `db/` works immediately. Use this guide to compare it with the
+Windows build for your exact Git commit or to sync after a checkout.
 
-- On macOS or Linux, use Git, Bash 3.2 or later, `jq`, `curl`, `unzip` and
-  `sha256sum` or `shasum`. In zsh, run the script as shown so its Bash shebang
-  takes effect. Avoid sourcing the script into your shell.
-- On Windows, use Git for Windows, Windows PowerShell 5.1 and `curl.exe`.
-  The `.cmd` launcher runs `sync-db.ps1`. From PowerShell, you can also run
-  `.\.contrib\db-sync\sync-db.cmd --source release`. The installer uses
-  Git for Windows' Bash to set up the hook.
+[English guide](../../docs/db-checkout-sync.md) · [Traditional Chinese guide](../../docs/db-checkout-sync.zh-TW.md) · [Local test cases](#local-test-cases)
 
-| Source | macOS / Linux | Windows Command Prompt |
+## Set up a test clone
+
+### 1. Check the platform
+
+Use Git 2.36+ for `--source repo`. Run `git --version` first. The client and
+hook need no Python. Public Releases require no GitHub login. Only Actions
+downloads require an authenticated GitHub CLI (`gh auth login`).
+
+| Platform | Already available | Install only if missing |
 | --- | --- | --- |
-| Automatic (Release, then Actions) | `.contrib/db-sync/sync-db.sh` | `.contrib\db-sync\sync-db.cmd` |
-| Public GitHub Release | `.contrib/db-sync/sync-db.sh --source release` | `.contrib\db-sync\sync-db.cmd --source release` |
-| GitHub Actions | `.contrib/db-sync/sync-db.sh --source actions` | `.contrib\db-sync\sync-db.cmd --source actions` |
-| Files from the current Git commit, offline | `.contrib/db-sync/sync-db.sh --source repo` | `.contrib\db-sync\sync-db.cmd --source repo` |
+| Windows 10 (1803+) / 11 · **Beta** | Windows PowerShell 5.1, `curl.exe`, built-in JSON and .NET ZIP and SHA-256 support | [Git for Windows](https://gitforwindows.org/) includes Bash for hook setup. No WSL, `jq` or PowerShell 7 needed. |
+| macOS · **Beta** | zsh, Bash 3.2, `curl`, `unzip`, `shasum` and `jq` on macOS 15+ | For Git, run `xcode-select --install` if needed. Check `jq --version` on macOS 14 and earlier. |
+| Linux · **Unverified** | Varies by distribution. Many systems include Bash and `sha256sum`. | Check Git, Bash 3.2+, `curl`, `jq`, `unzip` with `-Z` support and `sha256sum` or `shasum`. |
+
+See the [platform checks](../../docs/db-checkout-sync.md#platform-requirements)
+for commands. From zsh execute the script directly so its Bash shebang takes
+effect. From Windows PowerShell or Command Prompt use the `.cmd` launcher.
+
+### 2. Get the client and a matching DB
+
+For a disposable test, start outside your working copy with
+[GitHub SSH access](../../docs/github-ssh-login.md). The clone below fetches
+one tip and checks out the tools, tests and DB. Use a full checkout
+to run the addon itself.
+
+```sh
+git clone --depth=1 --filter=blob:none --no-tags --sparse --branch CI-test git@github.com:ATTWoWAddon/AllTheThings.git att-db-demo
+cd att-db-demo
+git sparse-checkout set --cone .contrib/db-sync .githooks db tests/db_sync
+git status --short
+git rev-parse HEAD
+```
+
+If you already have a checkout with the tools, use its root instead. Save
+edits to `db/` before switching. Find the full ID printed by `git rev-parse HEAD`
+in the [weekly Releases](https://github.com/ATTWoWAddon/AllTheThings-DB/releases).
+Wait for both `.zip` and `.sha256` before testing public downloads.
+
+### 3. Choose a source
+
+For a first run, choose the public Release. To undo the download, choose
+the files tracked at `HEAD`. The last option works offline once Git has the
+DB objects locally and the client can recognize the installed files.
+
+| Source | macOS / Linux | Windows PowerShell or Command Prompt |
+| --- | --- | --- |
+| Automatic (Release, then Actions) | `.contrib/db-sync/sync-db.sh` | `.\.contrib\db-sync\sync-db.cmd` |
+| Public GitHub Release | `.contrib/db-sync/sync-db.sh --source release` | `.\.contrib\db-sync\sync-db.cmd --source release` |
+| GitHub Actions | `.contrib/db-sync/sync-db.sh --source actions` | `.\.contrib\db-sync\sync-db.cmd --source actions` |
+| Restore files tracked at `HEAD` | `.contrib/db-sync/sync-db.sh --source repo` | `.\.contrib\db-sync\sync-db.cmd --source repo` |
 
 Switch sources by running the command again with the desired `--source`.
 The tool records the source, commit and hashes it installed in this worktree.
 Switching can replace files installed by a previous sync, even when their
 contents differ from Git. Edits, deletions and additional files in `db/` are
 protected. Stash or move your work before replacing it intentionally. The
-`--force` option discards unstaged DB changes; staged changes must be resolved
-first. The script verifies all files before replacing the directory.
+`--force` option discards unstaged DB changes. Resolve staged changes first.
+The script verifies all files before replacing the directory.
 
 Older installations recorded only the commit ID. The first switch can need
 the original checksum manifest to recognize an installed DB that differs from
@@ -42,6 +78,142 @@ or `ATT_DB_REPOSITORY` selects a source repository before `origin`, `upstream`
 and `ATTWoWAddon/AllTheThings`. To inspect a specific run, including a pull
 request, add `--source actions --repo OWNER/REPO --run-id RUN_ID` from the
 commit built by that run.
+
+### 4. Enable checkout sync if desired
+
+Run `.contrib/db-sync/sync-db.sh --install-hook` in Bash or zsh, or
+`.\.contrib\db-sync\sync-db.cmd --install-hook` on Windows. The installer
+configures `post-checkout` for future checkouts. For the current commit,
+run the sync command from step 3. If custom hooks are detected, see
+[hook setup and recovery](#automatic-sync-on-commit-checkout).
+
+## Local test cases
+
+Use the disposable clone from step 2. The manual cases need no Python,
+GitHub CLI or `--force`. Start each case from a clean DB and stop if you
+see an unexpected error.
+
+### A. Restore Git and repeat a public download
+
+Run the block for your shell twice to catch a failed second overwrite.
+
+**Windows PowerShell**
+
+```powershell
+$dbsync = '.\.contrib\db-sync\sync-db.cmd'
+& $dbsync --source repo
+git status --short -- db
+& $dbsync --source release
+Get-Content -Raw (git rev-parse --git-path att-db-sync.json) |
+    ConvertFrom-Json | Select-Object channel, commit, release_tag
+git rev-parse HEAD
+```
+
+**Bash or zsh**
+
+```sh
+dbsync=./.contrib/db-sync/sync-db.sh
+"$dbsync" --source repo
+git status --short -- db
+"$dbsync" --source release
+jq '{channel, commit, release_tag}' "$(git rev-parse --git-path att-db-sync.json)"
+git rev-parse HEAD
+```
+
+Each restore should give an empty status. Each download should report
+`channel` as `release` and `commit` as the full `HEAD` ID. A clean status
+alone cannot tell identical Git and Release files apart.
+
+### B. Protect a local change
+
+Run this after case A. It creates a unique extra file, attempts a restore
+and removes just that test file. Expect a `Local db changes` error followed
+by `Local file preserved` and an empty status. A missing command or a
+network error does not count as a successful refusal.
+
+**Windows PowerShell**
+
+```powershell
+$probe = New-Item -ItemType File -Path (Join-Path db ([guid]::NewGuid().ToString())) -ErrorAction Stop
+try {
+    Set-Content -LiteralPath $probe.FullName -Value 'local edit'
+    $output = .\.contrib\db-sync\sync-db.cmd --source repo 2>&1
+    $output
+    if ($LASTEXITCODE -eq 0 -or "$output" -notmatch 'Local db changes') {
+        throw 'Expected a refusal for local changes'
+    }
+    if ((Get-Content -LiteralPath $probe.FullName -ErrorAction Stop) -ne 'local edit') { throw 'Local file changed' }
+    'Local file preserved'
+} finally {
+    Remove-Item -LiteralPath $probe.FullName -ErrorAction SilentlyContinue
+}
+git status --short -- db
+```
+
+**Bash or zsh**
+
+```sh
+(
+  set -eu
+  probe=$(mktemp db/att-local.XXXXXXXX)
+  trap 'rm -f -- "$probe"' EXIT
+  printf '%s\n' 'local edit' > "$probe"
+  if output=$(.contrib/db-sync/sync-db.sh --source repo 2>&1); then
+    echo 'Unexpected overwrite' >&2
+    exit 1
+  fi
+  printf '%s\n' "$output" | grep 'Local db changes'
+  grep -qx 'local edit' "$probe"
+  echo 'Local file preserved'
+)
+git status --short -- db
+```
+
+### C. Follow a commit checkout
+
+Install the hook in step 4 first. The historical build below lives in the
+source repository's `db-artifacts` Release. Run these commands from the
+test clone on `CI-test`.
+
+```sh
+git fetch --depth=1 --no-tags origin 9409e49e2ccc574420d0df5c50c3bf208fa909a0
+git switch --detach FETCH_HEAD
+git switch CI-test
+git status --short -- db
+```
+
+Expect two sync messages for different commit IDs and no changes to `db/`.
+The shallow clone may warn about leaving the historical commit behind when
+you return to `CI-test`. This example makes no commits on the detached HEAD.
+For an older build that differs from the Git copy, follow the
+[full checkout experiment](../../docs/db-checkout-sync.md#reproduce-in-a-shallow-clone).
+
+### D. Run the optional offline regression tests
+
+Developers with Python 3 can run these from the root. CI uses Python 3.13.
+The tests create temporary repositories and local ZIPs. They replace HTTP
+downloads with fixture files and exercise the native client without Python
+in the sync process. No personal hook installation or public Release is needed.
+
+**Windows with the Python launcher**
+
+```powershell
+py -3 -B -m unittest discover -s tests/db_sync -p "test_install_hook.py" -v
+py -3 -B -m unittest discover -s tests/db_sync -v
+```
+
+**macOS or Linux**
+
+```sh
+python3 -B -m unittest discover -s tests/db_sync -p "test_install_hook.py" -v
+python3 -B -m unittest discover -s tests/db_sync -v
+```
+
+The first command covers repeated switches, edited and staged files, invalid
+checksums, custom hooks and linked worktrees. The second runs the full suite.
+Expect `OK`. Git versions without object-ID translation can skip that
+compatibility test. The separate `verify_distribution.py` program needs a
+disposable GitHub Actions checkout and deliberately edits a DB file.
 
 ## Builds and availability
 
@@ -122,9 +294,9 @@ The last two digests verify the whole ZIP and manifest separately.
 
 Enable the hook once from a checkout of this version or later.
 
-| macOS / Linux | Windows Command Prompt |
+| macOS / Linux | Windows PowerShell or Command Prompt |
 | --- | --- |
-| `.contrib/db-sync/sync-db.sh --install-hook` | `.contrib\db-sync\sync-db.cmd --install-hook` |
+| `.contrib/db-sync/sync-db.sh --install-hook` | `.\.contrib\db-sync\sync-db.cmd --install-hook` |
 
 This installs only `post-checkout` and the Bash and PowerShell clients in the
 clone’s common Git directory. If you installed the Python hook, run
