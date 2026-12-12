@@ -79,14 +79,14 @@ settings.CreateOptionSections(child, {
 		local header = id and app.CreateCustomHeader(id);
 		return header and header.name or fallback;
 	end
-	local remoteQuest = rawget(L, "PREVIEW_REMOTE_QUEST") or "Sample Quest from Another Zone";
+	local remoteQuest = rawget(L, "PREVIEW_REMOTE_QUEST") or "Remote Quest";
 	if Get("MiniList:MergeRemoteZones") then
 		preview:AddLine(remoteQuest, GetProgressColorText(0, 1), { indent = base + 1, portrait = questPortrait, icon = "Interface\\GossipFrame\\AvailableQuestIcon" });
 	else
 		preview:AddLine(HeaderText("REMOTE_ZONES", "Remote Zones"), GetProgressColorText(0, 1), { indent = base + 1, icon = "Interface\\Icons\\INV_Misc_Map02" });
 		preview:AddLine(remoteQuest, GetProgressColorText(0, 1), { indent = base + 2, portrait = questPortrait, icon = "Interface\\GossipFrame\\AvailableQuestIcon" });
 	end
-	local dungeonQuest = rawget(L, "PREVIEW_DUNGEON_QUEST") or "Sample Dungeon Quest";
+	local dungeonQuest = rawget(L, "PREVIEW_DUNGEON_QUEST") or "Dungeon Quest";
 	if Get("MiniList:MergeInstances") then
 		preview:AddLine(dungeonQuest, GetProgressColorText(0, 1), { indent = base + 1, portrait = questPortrait, icon = "Interface\\GossipFrame\\AvailableQuestIcon" });
 	else

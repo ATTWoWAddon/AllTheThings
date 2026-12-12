@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Sample Dungeon Quest",
+	readable = "Dungeon Quest",
 	constant = "PREVIEW_DUNGEON_QUEST",
 	export = true,
 	text = {
-		en = "Sample Dungeon Quest",
+		en = "Dungeon Quest",
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",

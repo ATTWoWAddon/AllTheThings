@@ -1,9 +1,9 @@
 createLocalizationString({
-	readable = "Sample Quest from Another Zone",
+	readable = "Remote Quest",
 	constant = "PREVIEW_REMOTE_QUEST",
 	export = true,
 	text = {
-		en = "Sample Quest from Another Zone",
+		en = "Remote Quest",
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
