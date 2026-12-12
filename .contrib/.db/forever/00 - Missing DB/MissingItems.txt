@@ -3125,9 +3125,7 @@ i(17860),	-- Level 65 Test Gear Plate - Paladin 2
 i(17861),	-- Level 65 Test Gear Plate - Warrior 2
 i(17862),	-- Level 65 Test Gear Plate - Warrior 3
 i(17942),	-- Monster - Mace2H, War Maul
-i(17964),	-- Gray Sack of Gems
 i(17967),	-- Refined Scale of Onyxia
-i(17969),	-- Red Sack of Gems
 i(18002),	-- Monster - Axe, 2H Horde Massive Spiked Blue
 i(18023),	-- Blood Ruby Pendant
 i(18062),	-- Monster - Mace2H, Horde Hammer A03/C01Black
@@ -4404,7 +4402,6 @@ i(22386),	-- Head of Instructor Razuvious DEP
 i(22387),	-- Heart of Anub'Rekhan
 i(22388),	-- Plans: Titanic Leggings
 i(22391),	-- Monster - Staff, Lord Valthalak
-i(22393),	-- Codex: Prayer of Shadow Protection
 i(22396),	-- Totem of Life
 i(22399),	-- Idol of Health
 i(22402),	-- Libram of Grace
@@ -4554,7 +4551,6 @@ i(22814),	-- Naxxramas Sword 2H 2 [PH]
 i(22817),	-- Naxxramas Polearm [PH]
 i(22822),	-- iCoke Prize Voucher
 i(22890),	-- Tome of Frost Ward V
-i(22891),	-- Grimoire of Shadow Ward IV
 i(22892),	-- Dim Necrotic Stone
 i(22895),	-- Conjured Cinnamon Roll
 i(22930),	-- A Bloodstained Envelope

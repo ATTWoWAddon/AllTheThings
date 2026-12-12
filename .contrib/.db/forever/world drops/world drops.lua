@@ -4151,6 +4151,16 @@ root(ROOTS.WorldDrops, {
 				spellID = 21564,	-- Prayer of Fortitude II
 				rank = 2,
 			}),
+			i(22393, {	-- Codex: Prayer of Shadow Protection
+				spellID = 27683,	-- Prayer of Shadow Protection
+				rank = 1,
+			}),
+		}),
+		cl(WARLOCK, {
+			i(22891, {	-- Grimoire of Shadow Ward IV
+				spellID = 28610,	-- Shadow Ward (Rank 4)
+				rank = 4,
+			}),
 		}),
 	}),
 	filter(REAGENTS, {
@@ -5258,7 +5268,9 @@ root(ROOTS.WorldDrops, {
 		}),
 		-- Sacks of Gems
 		i(17962),	-- Blue Sack of Gems
+		i(17964),	-- Gray Sack of Gems
 		i(17963),	-- Green Sack of Gems
+		i(17969),	-- Red Sack of Gems
 		i(17965),	-- Yellow Sack of Gems
 		-- Other reagents:
 		i(11754, { maps = { MAP.BLACKROCK_DEPTHS }, }),	-- Black Diamond
