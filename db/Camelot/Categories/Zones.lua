@@ -3399,7 +3399,7 @@ h(-45,{
 q(1258,{coords={
 [1445]={{66.4,45.4}}},lvl=33,maps={1435},qgs={4794},r=2,sourceQuests={1204},g={
 qo(1,{crs={922,1088},providers={{"i",5938}}}),
-s(158694,6801,{b=1,description="This gets completely removed. To be safe, keep this in your bank on an alt forever.",f=4,loc=42})}}),
+s(158694,6801,{b=1,f=4,loc=42})}}),
 q(98231,{awp=16001,coords={
 [1445]={{41,75.6}}},lvl=39,qgs={270727},g={
 qo(1,{coords={

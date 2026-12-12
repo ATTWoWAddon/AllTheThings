@@ -131,9 +131,7 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 							922,	-- Silt Crawler
 						},
 					}),
-					i(6801, {	-- Baroque Apron
-						description = "This gets completely removed. To be safe, keep this in your bank on an alt forever.",
-					}),
+					i(6801),	-- Baroque Apron
 				},
 			}),
 			q(98231, {	-- Active Ingredient
