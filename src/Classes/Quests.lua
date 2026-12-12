@@ -3267,6 +3267,8 @@ local function BuildSourceQuestChain(group)
 			SortPriority = 1.0,	-- follow any raw content in group
 			sourceQuests = group.sourceQuests,
 			isQuestChainHeader = true,
+			-- (shows the progress of the chain without adding it to the popout's)
+			skipParentTotal = true,
 		});
 		NestSourceQuestsFlat(questChainHeader, group.questID)
 		questChainHeader.sourceQuests = nil;
@@ -3292,6 +3294,8 @@ local function BuildSourceQuestChain(group)
 			-- copy any sourceQuests into the header in case the root is not actually a quest
 			sourceQuests = group.sourceQuests,
 			isQuestChainHeader = true,
+			-- (shows the progress of the chain without adding it to the popout's)
+			skipParentTotal = true,
 		});
 		if useNested then
 			NestSourceQuestsNested(questChainHeader, group.questID)
