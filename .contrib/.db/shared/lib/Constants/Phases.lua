@@ -867,7 +867,7 @@ PHASE_FIVE_GONG = createClassicPhase({
 	minimumBuildVersion = 11301,
 	phaseID = 1502,
 	text = {
-		en = "Gates Unopened",
+		en = "Bang a Gong!",
 		-- TODO: de = "",
 		es = "Puertas cerradas",
 		mx = "Puertas cerradas",
@@ -880,7 +880,7 @@ PHASE_FIVE_GONG = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	description = {
-		en = "This was only available up until the Scarab Lords on your server have rung the gong.",
+		en = "This quest and its mount reward remained available until 10 hours after the gong was first rung on your realm.",
 		-- TODO: de = "",
 		es = "Esto solo estuvo disponible hasta que los Señores Escarabajo de tu servidor tocaron el gong.",
 		mx = "Esto solo estuvo disponible hasta que los Señores Escarabajo de tu servidor tocaron el gong.",
@@ -893,7 +893,7 @@ PHASE_FIVE_GONG = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	lore = {
-		en = "If the Gates of Anh'Qiraj have been opened on your server, simply turn this off.",
+		en = "If the Ten-Hour War has ended on your realm, turn this off.",
 		-- TODO: de = "",
 		es = "Si se han abierto las Puertas de Ahn'Qiraj en tu servidor, simplemente desactiva esto.",
 		mx = "Si se han abierto las Puertas de Ahn'Qiraj en tu servidor, simplemente desactiva esto.",
@@ -937,7 +937,7 @@ PHASE_FIVE_WAR = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	lore = {
-		en = "If the Gates of Anh'Qiraj have been opened on your server, simply turn this off.",
+		en = "If the Ten-Hour War has ended on your realm, turn this off.",
 		-- TODO: de = "",
 		es = "Si se han abierto las Puertas de Ahn'Qiraj en tu servidor, simplemente desactiva esto.",
 		mx = "Si se han abierto las Puertas de Ahn'Qiraj en tu servidor, simplemente desactiva esto.",
@@ -2411,7 +2411,7 @@ WRATH_PHASE_ONE_REALM_FIRST = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	description = {
-		en = "This was only available for the first player to do the thing on your realm!",
+		en = "Only players who took part in their realm's first defeat of Kel'Thuzad in 25-player Naxxramas could earn this achievement.",
 		-- TODO: de = "",
 		es = "¡Esto solo estaba disponible para el primer jugador que hiciera la acción en tu reino!",
 		mx = "¡Esto solo estaba disponible para el primer jugador que hiciera la acción en tu reino!",
@@ -3436,7 +3436,7 @@ MOP_PHASE_ESCALATION = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	lore = {
-		en = "Included Heroic Scenarios, Battlefield: Barrens Scenario, Deepwind Gorge, and the Tiger's Peak arena.",
+		en = "Included new scenarios, Heroic Scenarios, and the Battlefield: Barrens outdoor event.",
 		-- TODO: de = "",
 		es = "Incluia gestas heroicas, Campo de batalla: Gesta Los Baldíos, Cañón del Céfiro y la arena La cima del Tigre.",
 		mx = "Incluia gestas heroicas, Campo de batalla: Gesta Los Baldíos, Cañón del Céfiro y la arena La cima del Tigre.",
