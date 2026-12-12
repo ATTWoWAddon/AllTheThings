@@ -3723,6 +3723,9 @@ function app:CreateMiniListForGroup(group)
 	local questID, parent = group.questID, group.parent;
 	if questID and parent and parent.questID == questID then
 		group = parent;
+	elseif questID and group.key == "objectiveID" then
+		-- an Objective listed under something else (e.g. under the creature it asks you to kill)
+		group = app.SearchForObject("questID", questID, "key") or group;
 	end
 
 	-- Pop Out Functionality! :O
