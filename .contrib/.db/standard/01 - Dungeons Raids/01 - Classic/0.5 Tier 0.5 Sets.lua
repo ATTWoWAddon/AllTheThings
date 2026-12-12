@@ -1838,8 +1838,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				q(8946, {	-- Proof of Life
 					sourceQuest = 8945,	-- Dead Man's Plea
 					qg = 16031,	-- Ysida Harmon
+					qi = 22139,	-- Ysida's Locket (PQI!)
 					maps = { EASTERN_PLAGUELANDS, STRATHOLME },
-					cost = { { "i", 22139, 1 } },	-- Ysida's Locket
 					lvl = 58,
 				}),
 				q(8996, {	-- Return to Bodley

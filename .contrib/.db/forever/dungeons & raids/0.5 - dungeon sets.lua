@@ -1978,8 +1978,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 		q(8946, {	-- Proof of Life
 			sourceQuest = 8945,	-- Dead Man's Plea
 			qg = 16031,	-- Ysida Harmon
+			qi = 22139,	-- Ysida's Locket (PQI!)
 			maps = { MAP.EASTERN_PLAGUELANDS, MAP.STRATHOLME },
-			cost = { { "i", 22139, 1 } },	-- Ysida's Locket
 			lvl = 58,
 		}),
 		q(8996, {	-- Return to Bodley
