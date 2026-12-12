@@ -30,7 +30,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 				description =
 					"Only Dwarves can earn this reputation in Forever; other Alliance races can turn in the Troll Necklace Bounty but get no reputation.\n\nYou can grind to 11999/12000 by just killing trolls and then you can *technically* grind to Exalted by turning in Troll Necklaces at a rate of 2 Reputation per 5 necklaces, so ATT caps the goal at Revered.\n\nGodspeed.",
 				minReputation = { 471, REVERED },	-- Wildhammer Clan, Revered.
-				races = { DWARF },
 				OnTooltip = [[function(t, tooltipInfo)
 					local reputation = t.reputation;
 					if reputation < 42000 then
@@ -47,7 +46,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 						end
 					end
 				end]],
-				races = ALLIANCE_ONLY,
+				races = { DWARF },
 			}),
 		}),
 		n(FLIGHT_PATHS, {
