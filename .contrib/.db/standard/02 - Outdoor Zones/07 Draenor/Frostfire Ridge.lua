@@ -199,6 +199,10 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 						isDaily = true,
 						_drop = { "g" },	-- Drops Polished Pet Charm
 						groups = {
+							objective(1, {	-- 0/1 Defeat Gargra
+								provider = { "n", 87122 },	-- Gargra <Grand Master Pet Tamer>
+								coord = { 68.6, 64.6, FROSTFIRE_RIDGE },
+							}),
 							-- #if BEFORE 10.2.5
 							i(116415, {	-- Shiny Pet Charm
 								timeline = { REMOVED_10_2_5 },
@@ -215,13 +219,25 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 72836,	-- Cordana Felsong
 				coord = { 31.8, 11.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Wastes Rockworm slain
+						provider = { "n", 73227 },	-- Wastes Rockworm <Child of Shui Halad>
+						coord = { 28.2, 13.4, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(34264, {	-- A Collection of Coils
 				altQuests = { 34067 },	-- A Collection of Coils
 				qg = 77210,	-- Scout Ruk'Gan
 				coord = { 82.6, 69.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
-				groups = { i(109055) },	-- Coil of Sturdy Rope (QI!)
+				groups = {
+					objective(1, {	-- 0/5 Coil of Sturdy Rope
+						provider = { "i", 109055 },	-- Coil of Sturdy Rope
+						coord = { 85.2, 65.4, FROSTFIRE_RIDGE },
+						cr = 77106,	-- Thunderlord Wrangler
+					}),
+				},
 			}),
 			q(34067, {	-- A Collection of Coils
 				altQuests = { 34264 },	-- A Collection of Coils
@@ -229,18 +245,49 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 85.2, 66.6, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				cr = 77106,	-- Thunderlord Wrangler
-				groups = { i(109055) },	-- Coil of Sturdy Rope (QI!)
+				groups = {
+					objective(1, {	-- 0/5 Coil of Sturdy Rope (Provided)
+						provider = { "i", 109055 },	-- Coil of Sturdy Rope (Provided)
+					}),
+				},
 			}),
 			q(34592, {	-- A Gronnling Problem
 				sourceQuest = 34364,	-- For the Horde!
 				qg = 78466,	-- Gazlowe
 				coord = { 51.2, 39.6, FROSTWALL },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Frostfire Gronnling slain
+						providers = {
+							{ "n", 79529 },	-- Frostfire Gronnling
+							{ "n", 80419 },	-- Frostfire Gronnling
+						},
+						coords = {
+							{ 49.2, 63.0, FROSTFIRE_RIDGE },
+							{ 48.0, 66.2, FROSTFIRE_RIDGE },
+						},
+					}),
+				},
 			}),
 			q(33125, {	-- A Proper Parting
 				qg = 72976,	-- Outrider Urukag
 				coord = { 66.0, 49.0, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Outrider Vorg
+						providers = {
+							{ "n", 72959 },	-- Outrider Vorg
+							{ "n", 72965 },	-- Dead Frostwolf Outrider
+							{ "n", 73467 },	-- Outrider Lukar
+							{ "n", 73466 },	-- Outrider Balul
+						},
+						coords = {
+							{ 62.0, 50.2, FROSTFIRE_RIDGE },
+							{ 61.6, 47.0, FROSTFIRE_RIDGE },
+							{ 62.6, 50.8, FROSTFIRE_RIDGE },
+						},
+					}),
+				},
 			}),
 			q(33815, {	-- A Song of Frost and Fire
 				sourceQuests = {
@@ -252,6 +299,12 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 76411,	-- Farseer Drek'Thar
 				coord = { 40.7, 67.0, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Introduced to Durotan
+						provider = { "n", 78272 },	-- Durotan
+						coord = { 41.8, 69.6, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(34280, {	-- All is Revealed
 				sourceQuest = 34230,	-- Eye Need That
@@ -265,23 +318,56 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 55.7, 75.3, FROSTFIRE_RIDGE },
 				requireSkill = FISHING,
 				races = HORDE_ONLY,
-				groups = { garrisonBuilding(64) },	-- Fishing Shack
+				groups = {
+					objective(1, {	-- 0/1 Frostwolf Fishing Journal (Provided)
+						provider = { "i", 114627 },	-- Frostwolf Fishing Journal (Provided)
+					}),
+					garrisonBuilding(64),	-- Fishing Shack
+				},
 			}),
 			q(33344, {	-- Armed and Dangerous
 				sourceQuest = 33410,	-- The Butcher of Bladespire
 				qg = 75186,	-- Thrall
 				coord = { 70.7, 78.5, 527 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Frostwolf Slaves Armed
+						providers = {
+							{ "n", 76238 },	-- Frostwolf Slave
+							{ "n", 76547 },	-- Frostwolf Slave
+						},
+					}),
+				},
 			}),
 			q(32804, {	-- Articles of the Fallen
 				sourceQuest = 32791,	-- Let the Hunt Begin!
 				qg = 74223,	-- Kal'gor the Honorable
 				coord = { 46.3, 32.0, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Fallen Frostwolf Artifact
+						provider = { "i", 100899 },	-- Fallen Frostwolf Artifact
+					}),
+				},
 			}),
 			q(34321, {	-- Ashes of the Past
 				qg = 77998,	-- Molthron
 				coord = { 43.5, 15.5, FROSTFIRE_RIDGE },
+				groups = {
+					objective(1, {	-- 0/6 Pile of Elemental Ash
+						provider = { "i", 110438 },	-- Pile of Elemental Ash
+						crs = {
+							77991,	-- Bloodmaul Brute
+							77992,	-- Bloodmaul Magma Shaper
+							77993,	-- Bloodmaul Taskmaster
+							77995,	-- Bloodmaul Bonecrusher
+							78578,	-- Bloodmaul Geomancer
+							78782,	-- Bloodmaul Gladiator
+							79104,	-- Ug'lok the Frozen
+							88459,	-- Goramal
+						},
+					}),
+				},
 			}),
 			q(34070, {	-- At the End of Your Rope
 				sourceQuests = {
@@ -293,6 +379,13 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 77210,	-- Scout Ruk'Gan
 				coord = { 82.6, 69.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				qi = 109082,	-- Barbed Harpoon (PQI!)
+				groups = {
+					objective(1, {	-- 0/5 Thunderlord Sky Rider slain
+						provider = { "n", 77111 },	-- Thunderlord Sky Rider
+						coord = { 84.8, 65.6, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(35106, {	-- Avenge and Reclaim
 				sourceQuest = 35104,	-- The Apprentice
@@ -303,6 +396,17 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				groups = appendGroups(DRAENOR_ALCHEMY, {
 					i(111812),	-- Alchemy Lab, lvl 1
 				}),
+				groups = {
+					objective(1, {	-- 0/1 Or'Nak slain
+						provider = { "n", 81243 },	-- Or'Nak
+						coord = { 41.6, 40.6, FROSTFIRE_RIDGE },
+					}),
+					objective(2, {	-- 0/1 Book of Alchemical Secrets
+						provider = { "i", 112655 },	-- Book of Alchemical Secrets
+						coord = { 41.6, 40.6, FROSTFIRE_RIDGE },
+						cr = 81243,	-- Or'Nak
+					}),
+				},
 			}),
 			q(33473, {	-- Back to Bladespire Citadel
 				sourceQuest = 33470,	-- Pool of Visions
@@ -315,6 +419,11 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 78466,	-- Gazlowe
 				coord = { 51.2, 39.6, FROSTWALL },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Trees marked for peons
+						provider = { "o", 230527 },	-- Tree Marking
+					}),
+				},
 			}),
 			q(34729, {	-- Blood Oath of Na'Shra
 				sourceQuest = 33838,	-- Smeltcraft
@@ -328,6 +437,18 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 77210,	-- Scout Ruk'Gan
 				coord = { 82.6, 69.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				qi = 109164,	-- Sticky Tarbomb (PQI!)
+				groups = {
+					objective(1, {	-- 0/1 North Incubator Cage Destroyed
+						provider = { "n", 77539 },	-- North Incubator Cage
+					}),
+					objective(2, {	-- 0/1 West Incubator Cage Destroyed
+						provider = { "n", 77702 },	-- West Incubator Cage
+					}),
+					objective(3, {	-- 0/1 South Incubator Cage Destroyed
+						provider = { "n", 77703 },	-- South Incubator Cage
+					}),
+				},
 			}),
 			q(36457, {	-- Bypassing Security
 				sourceQuest = 36435,	-- Unintelligible Intelligence
@@ -335,6 +456,11 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 21.0, 56.0, FROSTFIRE_RIDGE },
 				requireSkill = INSCRIPTION,
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Master Scribe located
+						provider = { "i", 116063 },	-- Prestige Card: The Turn
+					}),
+				},
 			}),
 			q(36516, {	-- Cut 'Em Out!
 				sourceQuest = 36505,	-- A Warrior's Shroud
@@ -342,7 +468,14 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 20.6, 60.2, FROSTFIRE_RIDGE },
 				requireSkill = LEATHERWORKING,
 				races = HORDE_ONLY,
+				qi = 116246,	-- Bloodstained Skinning Knife (PQI!)
 				groups = {
+					objective(1, {	-- 0/4 Pristine Clefthoof Hide
+						provider = { "i", 116195 },	-- Pristine Clefthoof Hide
+					}),
+					objective(2, {	-- 0/15 Sootweed Pitch
+						provider = { "i", 116351 },	-- Sootweed Pitch
+					}),
 					DRAENOR_LEATHERWORKING,
 					i(117566),	-- Heavy Frostwolf Shroud
 					i(111818),	-- The Tannery, lvl 1
@@ -354,8 +487,15 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 43.5, 23.2, 526 },
 				races = HORDE_ONLY,
 				groups = {
-					o(225681, {	-- Barrel of Frostwolf Oil
-						i(107361),	-- Frostwolf Oil (QI!)
+					objective(1, {	-- 0/5 Frostwolf Oil
+						providers = {
+							{ "i", 107361 },	-- Frostwolf Oil
+							{ "o", 225681 },	-- Barrel of Frostwolf Oil
+						},
+					}),
+					objective(2, {	-- 0/1 Take Oil to Gol'kosh
+						provider = { "n", 75167 },	-- Gol'kosh the Axe
+						coord = { 28.6, 36.2, FROSTFIRE_RIDGE },
 					}),
 				},
 			}),
@@ -372,6 +512,13 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 31.7, 11.7, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/15 Necrophytes and Fel Wolves slain
+						providers = {
+							{ "n", 73320 },	-- Necrophyte <Shadow Council>
+							{ "n", 73325 },	-- Fel Wolf
+						},
+						coord = { 25.8, 7.4, FROSTFIRE_RIDGE },
+					}),
 					i(108972),	-- Blind Fel-Eye Ring
 					i(108975),	-- Fel-Blackened Ring
 					i(108976),	-- Sanctified Fel-Wrap Ring
@@ -397,6 +544,12 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				groups = appendGroups(DRAENOR_TAILORING, {
 					i(111816),	-- Tailoring Emporium, Level 1
 				}),
+				groups = {
+					objective(1, {	-- 0/1 Hexweave Swatch Created
+						provider = { "o", 236445 },	-- Flytrap Ichor
+						coord = { 20.4, 60.7, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(34292, {	-- Eliminate the Shadow Council
 				sourceQuest = 34280,	-- All is Revealed
@@ -404,6 +557,18 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 31.8, 11.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				lockCriteria = {1,"questID", 34293},	-- Eliminate the Shadow Council
+				groups = {
+					objective(1, {	-- 0/12 Shadow Council slain
+						providers = {
+							{ "n", 73834 },	-- Shadow Disciple <Shadow Council>
+							{ "n", 73899 },	-- Ata'gar Warrior <Shadow Council>
+						},
+						coords = {
+							{ 21.6, 16.8, FROSTFIRE_RIDGE },
+							{ 21.8, 12.6, FROSTFIRE_RIDGE },
+						},
+					}),
+				},
 			}),
 			q(34293, {	-- Eliminate the Shadow Council
 				sourceQuest = 34280,	-- All is Revealed
@@ -411,6 +576,18 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 21.9, 14.6, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				lockCriteria = {1,"questID", 34292},	-- Eliminate the Shadow Council
+				groups = {
+					objective(1, {	-- 0/12 Shadow Council slain
+						providers = {
+							{ "n", 73834 },	-- Shadow Disciple <Shadow Council>
+							{ "n", 73899 },	-- Ata'gar Warrior <Shadow Council>
+						},
+						coords = {
+							{ 21.6, 16.8, FROSTFIRE_RIDGE },
+							{ 21.8, 12.6, FROSTFIRE_RIDGE },
+						},
+					}),
+				},
 			}),
 			q(32994, {	-- Enfilade
 				sourceQuest = 33826,	-- Where's My Wolf?!
@@ -418,14 +595,21 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 60.9, 65.0, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
-					o(230262, {	-- Blackrock Blasting Powder
+					objective(1, {	-- 0/5 Iron Horde Cannons destroyed
+						provider = { "o", 222870 },	-- Iron Horde Cannon
+						coord = { 62.2, 71.8, FROSTFIRE_RIDGE },
+					}),
+					objective(2, {	-- 0/6 Blackrock Blasting Powder
+						providers = {
+							{ "i", 104039 },	-- Blackrock Blasting Powder
+							{ "o", 230262 },	-- Blackrock Blasting Powder
+						},
 						coords = {
 							{ 60.8, 73.0, FROSTFIRE_RIDGE },
 							{ 62.4, 75.2, FROSTFIRE_RIDGE },
 							{ 63.1, 75.7, FROSTFIRE_RIDGE },
 							{ 64.2, 73.4, FROSTFIRE_RIDGE },
 						},
-						groups = { i(104039) },	-- Blackrock Blasting Powder (QI!)
 					}),
 				},
 			}),
@@ -434,6 +618,13 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 72874,	-- Archmage Khadgar
 				coord = { 31.7, 11.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 All-Seeing Ring
+						provider = { "i", 109700 },	-- All-Seeing Ring
+						coord = { 23.2, 6.8, FROSTFIRE_RIDGE },
+						cr = 73243,	-- Ogzor the Necrothurge <Shadow Council>
+					}),
+				},
 			}),
 			q(36257, {	-- Failed Apprentice
 				sourceQuest = 36256,	-- The Arakkoan Enchanter
@@ -441,11 +632,23 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 54.4, 51.8, FROSTFIRE_RIDGE },
 				requireSkill = ENCHANTING,
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Torag Stonefury Freed
+						provider = { "n", 84834 },	-- Torag Stonefury
+						coord = { 55.8, 48.6, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(34325, {	-- Flames of the Earth
 				sourceQuest = 34321,	-- Ashes of the Past
 				qg = 77998,	-- Molthron
 				coord = { 43.5, 15.5, FROSTFIRE_RIDGE },
+				qi = 110492,	-- Flamewrought Jewel (PQI!)
+				groups = {
+					objective(1, {	-- 0/6 Elementals Freed
+						provider = { "n", 78742 },	-- Elemental Freedom
+					}),
+				},
 			}),
 			q(33807, {	-- Free Our Brothers and Sisters
 				description = "Must be on |cFFFFD700Save Wolf Home|r to pick up this quest.",
@@ -456,6 +659,12 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				},
 				coord = { 21.7, 56.3, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Frost Wolf or Villager freed
+						provider = { "n", 74544 },	-- Frost Wolf
+						coord = { 19.6, 57.4, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(36417, {	-- From Their Cold Dead Hands
 				sourceQuests = { 36301 },	-- Trega's Tailoring Kit
@@ -463,11 +672,23 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 20.4, 60.6, FROSTFIRE_RIDGE },
 				requireSkill = TAILORING,
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Damaged Hexweave
+						provider = { "i", 115590 },	-- Damaged Hexweave
+					}),
+				},
 			}),
 			q(34346, {	-- Frosted Fury
 				qg = 78209,	-- Shadow Hunter Mala
 				coord = { 52.5, 40.4, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Frostshard
+						provider = { "i", 110228 },	-- Frostshard
+						coord = { 54.2, 40.6, FROSTFIRE_RIDGE },
+						cr = 78214,	-- Ice Fury
+					}),
+				},
 			}),
 			q(32783, {	-- Ga'nar's Vengeance
 				sourceQuest = 33473,	-- Back to Bladespire Citadel
@@ -480,12 +701,22 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				provider = { "o", 227504 },	-- Barbed Thunderlord Spear
 				coord = { 84.1, 65.1, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Barbed Thunderlord Spear (Provided)
+						provider = { "i", 109056 },	-- Barbed Thunderlord Spear (Provided)
+					}),
+				},
 			}),
 			q(34093, {	-- Getting the Points
 				altQuests = { 34069 },	-- Getting the Points
 				qg = 77210,	-- Scout Ruk'Gan
 				coord = { 82.6, 69.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Barbed Thunderlord Spear
+						provider = { "i", 109056 },	-- Barbed Thunderlord Spear
+					}),
+				},
 			}),
 			q(33784, {	-- Gormaul Tower
 				sourceQuest = 34380,	-- Rally the Frostwolves
@@ -493,6 +724,10 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 20.9, 57.9, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
+					objective(5, {	-- 0/1 Razortusk the Untamed slain
+						provider = { "n", 76208 },	-- Razortusk the Untamed
+						coord = { 19.0, 45.0, FROSTFIRE_RIDGE },
+					}),
 					i(106168),	-- Frostwolf Ringmail Boots
 					i(106136),	-- Frostwolf Scout's Boots
 					i(106154),	-- Frostwolf Stalwart Warboots
@@ -509,12 +744,25 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 72976,	-- Outrider Urukag
 				coord = { 66.0, 49.0, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Guttra Wolfchew slain
+						provider = { "n", 72967 },	-- Guttra Wolfchew
+						coord = { 68.2, 45.6, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(34291, {	-- Have a Heart
 				sourceQuest = 34280,	-- All is Revealed
 				qg = 72874,	-- Archmage Khadgar
 				coord = { 31.7, 11.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 The Heart of Fernus
+						provider = { "i", 110150 },	-- The Heart of Fernus
+						coord = { 22.2, 12.0, FROSTFIRE_RIDGE },
+						cr = 73492,	-- Fernus
+					}),
+				},
 			}),
 			q(33816, {	-- Honor Has Its Rewards
 				qg = 80456,	-- Farseer Drek'Thar
@@ -527,18 +775,57 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 55.7, 75.3, FROSTFIRE_RIDGE },
 				requireSkill = FISHING,
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Icespine Stinger
+						provider = { "i", 114679 },	-- Icespine Stinger
+						coord = { 55.2, 72.2, FROSTFIRE_RIDGE },
+						cr = 80782,	-- Icespine Stinger
+					}),
+				},
 			}),
 			q(32991, {	-- Into the Boneslag
 				sourceQuest = 32990,	-- They Who Held Fast
 				qg = 72274,	-- Lokra
 				coord = { 38.5, 52.4, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Roknor found
+						provider = { "n", 72400 },	-- Roknor <Stable Hand>
+						coord = { 40.4, 49.0, FROSTFIRE_RIDGE },
+					}),
+					objective(2, {	-- 0/1 Makar Stonebinder found
+						provider = { "n", 72399 },	-- Makar Stonebinder
+						coord = { 41.0, 44.6, FROSTFIRE_RIDGE },
+					}),
+					objective(3, {	-- 0/1 Gana Surehide found
+						provider = { "n", 72494 },	-- Gana Surehide
+						coord = { 44.2, 43.0, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(33785, {	-- Karg Unchained
 				sourceQuest = 32993,	-- The Strength of Our Bonds
 				qg = 73097,	-- Frostwolf Champion
 				coord = { 63.1, 60.0, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/25 Thunderlord Orc slain
+						providers = {
+							{ "n", 72232 },	-- Thunderlord Talon
+							{ "n", 72863 },	-- Thunderlord Gronnstalker
+							{ "n", 74293 },	-- Thunderlord Crag-Leaper
+							{ "n", 75787 },	-- Thunderlord Handler
+							{ "n", 78806 },	-- Thunderlord Eagle-Eye
+							{ "n", 78812 },	-- Thunderlord Giantslayer
+							{ "n", 72235 },	-- Thunderlord Giantslayer
+							{ "n", 73068 },	-- Thunderlord Crag-Leaper
+							{ "n", 74294 },	-- Thunderlord Beastmaster
+							{ "n", 75790 },	-- Thunderlord Beast-Rider
+							{ "n", 78808 },	-- Thunderlord Eagle-Eye
+							{ "n", 78815 },	-- Thunderlord Crag-Leaper
+						},
+					}),
+				},
 			}),
 			q(33527, {	-- Last Steps
 				sourceQuests = {
@@ -564,6 +851,17 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 35.9, 25.7, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Thunderlord Ballistae destroyed
+						provider = { "o", 220568 },	-- Thunderlord Ballista
+						coord = { 38.8, 29.9, FROSTFIRE_RIDGE },
+					}),
+					objective(2, {	-- 0/1 Kur'ak the Binder slain
+						provider = { "n", 71669 },	-- Kur'ak the Binder
+						coord = { 37.6, 28.8, FROSTFIRE_RIDGE },
+					}),
+					objective(3, {	-- 0/1 Thunderlord Supplies destroyed
+						provider = { "n", 71667 },	-- Thunderlord Supplies
+					}),
 					i(111917),	-- Frostwolf Arrow-Swallower
 					i(117507),	-- Frostwolf Hatchet
 					i(117508),	-- Frostwolf Logsplitter
@@ -577,6 +875,12 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 70909,	-- Ga'nar
 				coord = { 30.8, 25.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Tell Ga'nar you are ready
+						provider = { "n", 70878 },	-- Ga'nar
+						coord = { 30.8, 25.8, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(34344, {	-- Lurkers
 				sourceQuest = 34736,	-- We Be Needin' Supplies
@@ -584,6 +888,14 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 52.6, 40.4, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/8 Dose of Lurker Venom
+						provider = { "i", 110226 },	-- Dose of Lurker Venom
+						crs = {
+							78213,	-- Snow Lurker
+							78448,	-- Ice Lurker
+							80030,	-- Engorged Ice Lurker
+						},
+					}),
 					i(106172),	-- Frostwolf Ringmail Leggings
 					i(106140),	-- Frostwolf Scout's Legguards
 					i(107311),	-- Frostwolf Stalwart Legguards
@@ -599,6 +911,11 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				groups = appendGroups(DRAENOR_BLACKSMITHING, {
 					i(111813),	-- The Forge, Level 1
 				}),
+				groups = {
+					objective(1, {	-- 0/1 Ghost-Touched Materials (Provided)
+						provider = { "i", 114988 },	-- Ghost-Touched Materials (Provided)
+					}),
+				},
 			}),
 			q(33955, {	-- Missing Pack
 				sourceQuest = 33468,	-- Save Wolf Home
@@ -624,12 +941,23 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 75188,	-- Durotan
 				coord = { 66.3, 56.5, 528 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ride the Frost Wolf
+						provider = { "n", 75560 },	-- Frost Wolf Howler
+					}),
+				},
 			}),
 			q(32992, {	-- Moving Target
 				sourceQuest = 32991,	-- Into the Boneslag
 				qg = 72274,	-- Lokra
 				coord = { 47.5, 45.5, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Find Lokra in Icewind Drifts
+						provider = { "n", 72865 },	-- Lokra
+						coord = { 55.4, 56.6, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(34732, {	-- Mulverick's Offer of Service
 				sourceQuest = 33483,	-- Mulverick's Plight
@@ -644,6 +972,15 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 30.7, 41.5, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/2 Mulverick's Axe
+						provider = { "i", 107066 },	-- Mulverick's Axe
+					}),
+					objective(2, {	-- 0/1 Turgall's Key
+						provider = { "i", 107075 },	-- Turgall's Key
+					}),
+					objective(3, {	-- 0/1 Mulverick's Cage unlocked
+						provider = { "o", 225826 },	-- Mulverick's Cage
+					}),
 					i(108955),	-- Wolfsfur Cloak
 					i(108953),	-- Wolfsfur Drape
 					i(108954),	-- Wolfsfur Greatcloak
@@ -652,6 +989,11 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 			q(34464, {	-- Mysterious Boots
 				provider = { "o", 229333 },	-- Mysterious Boots
 				coord = { 67.9, 18.9, FROSTFIRE_RIDGE },
+				groups = {
+					objective(1, {	-- 0/1 Mysterious Boots (Provided)
+						provider = { "i", 110469 },	-- Mysterious Boots (Provided)
+					}),
+				},
 			}),
 			q(36378, {	-- No Pressure, No Diamonds
 				sourceQuest = 36352,	-- Locating the Lapidarist
@@ -659,6 +1001,24 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 20.0, 56.3, FROSTFIRE_RIDGE },
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Massive Lava Slime slain
+						provider = { "n", 85185 },	-- Massive Lava Slime
+						coord = { 20.4, 32.6, FROSTFIRE_RIDGE },
+					}),
+					objective(2, {	-- 0/3 Rough Lava Diamond
+						provider = { "i", 115445 },	-- Rough Lava Diamond
+						crs = {
+							79630,	-- Lava Slime
+							88430,	-- Lava Slime
+						},
+					}),
+					objective(3, {	-- 0/1 Marvelous Lava Diamond
+						provider = { "i", 115461 },	-- Marvelous Lava Diamond
+						coord = { 20.4, 32.6, FROSTFIRE_RIDGE },
+						cr = 85185,	-- Massive Lava Slime
+					}),
+				},
 			}),
 			q(34731, {	-- Oath of Shadow Hunter Rala
 				sourceQuest = 34348,	-- The Real Prey
@@ -671,6 +1031,16 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 74358,	-- Wounded Frostwolf Shaman
 				coord = { 41.6, 52.9, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Inspect Siege Munitions
+						provider = { "o", 221379 },	-- Siege Munitions
+						coord = { 43.1, 44.3, FROSTFIRE_RIDGE },
+					}),
+					objective(2, {	-- 0/1 Inspect Heavy Plating
+						provider = { "o", 221378 },	-- Heavy Plating
+						coord = { 44.6, 43.4, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(34402, {	-- Of Wolves and  Warriors
 				sourceQuest = 33815,	-- A Song of Frost and Fire
@@ -683,6 +1053,11 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 59.4, 31.7, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Sky-Singer Strag's Totem
+						provider = { "i", 113101 },	-- Sky-Singer Strag's Totem
+						coord = { 62.6, 27.6, FROSTFIRE_RIDGE },
+						cr = 74598,	-- Sky-Singer Strag
+					}),
 					i(112687),	-- Chain of Biting Winds
 					i(112688),	-- Choker of Scalding Fire
 					i(112689),	-- Gorget of Flowing Earth
@@ -694,7 +1069,11 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 55.8, 48.6, FROSTFIRE_RIDGE },
 				requireSkill = ENCHANTING,
 				races = HORDE_ONLY,
+				qi = 115011,	-- Oru'kai's Ember Ring (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Oru'kai's Scepter
+						provider = { "i", 114990 },	-- Oru'kai's Scepter
+					}),
 					DRAENOR_ENCHANTING,
 					i(111817),	-- Enchanter's Study, Level 1
 				},
@@ -718,6 +1097,11 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 78208,	-- Shadow Hunter Rala
 				coord = { 52.6, 40.4, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Frostbloom Leaves
+						provider = { "i", 110227 },	-- Frostbloom Leaves
+					}),
+				},
 			}),
 			q(36131, {	-- Proving Your Worth
 				sourceQuest = 36141,	-- Icespine Stingers
@@ -725,12 +1109,24 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 55.7, 75.3, FROSTFIRE_RIDGE },
 				requireSkill = FISHING,
 				races = HORDE_ONLY,
+				qi = 114628,	-- Icespine Stinger Bait (PQI!)
+				groups = {
+					objective(1, {	-- 0/5 Zangar Eel
+						provider = { "i", 114625 },	-- Zangar Eel
+					}),
+				},
 			}),
 			q(34380, {	-- Rally the Frostwolves
 				sourceQuest = 34379,	-- Den of Wolves
 				qg = 70860,	-- Durotan
 				coord = { 20.7, 57.9, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ask Draka to sound the war horn
+						provider = { "n", 78971 },	-- Draka
+						coord = { 19.2, 60.0, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(37204, {	-- Rekindling an Old Flame
 				qg = 87971,	-- Firaga
@@ -759,6 +1155,10 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				},
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/10 Iron Thunderguard slain
+						provider = { "n", 77147 },	-- Iron Thunderguard
+						coord = { 82.0, 69.0, FROSTFIRE_RIDGE },
+					}),
 					i(117509),	-- Agurak Chain Bracers
 					i(117512),	-- Agurak Leather Bracers
 					i(117511),	-- Agurak Wristplates
@@ -770,6 +1170,31 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 70860,	-- Durotan
 				coord = { 43.1, 41.3, 526 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Gronnstalker Korhol slain
+						provider = { "n", 74700 },	-- Gronnstalker Korhol
+						coord = { 19.2, 58.0, FROSTFIRE_RIDGE },
+					}),
+					objective(3, {	-- 0/1 Beastmaster Trokar slain
+						provider = { "n", 74708 },	-- Beastmaster Trokar
+						coord = { 19.8, 61.4, FROSTFIRE_RIDGE },
+					}),
+					objective(4, {	-- 0/1 Giantslayer Zhakta slain
+						provider = { "n", 74702 },	-- Giantslayer Zhakta
+						coord = { 22.0, 57.2, FROSTFIRE_RIDGE },
+					}),
+					objective(5, {	-- 0/15 Thunderlord slain
+						providers = {
+							{ "n", 74329 },	-- Thunderlord Invader
+							{ "n", 76289 },	-- Thunderlord Ranger
+							{ "n", 78304 },	-- Thunderlord Invader
+							{ "n", 78365 },	-- Thunderlord Looter
+							{ "n", 74514 },	-- Thunderlord Handler
+							{ "n", 78073 },	-- Thunderlord Seer
+							{ "n", 78318 },	-- Thunderlord Seer
+						},
+					}),
+				},
 			}),
 			q(32989, {	-- Securing the South
 				sourceQuest = 33473,	-- Back to Bladespire Citadel
@@ -782,23 +1207,68 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 76889,	-- Shivertail
 				coord = { 19.5, 50.9, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Find Shivertail's Father
+						provider = { "n", 76896 },	-- Shivertail's Father
+						coord = { 20.6, 48.6, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(33119, {	-- Slavery and Strife
 				sourceQuest = 33527,	-- Last Steps
 				qg = 78222,	-- Guse
 				coord = { 20.0, 52.8, 526 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Free Frostwolf Slaves
+						providers = {
+							{ "n", 72830 },	-- Frostwolf Slave
+							{ "n", 72866 },	-- Frostwolf Slave
+						},
+						coords = {
+							{ 24.8, 38.8, FROSTFIRE_RIDGE },
+							{ 26.0, 40.6, FROSTFIRE_RIDGE },
+						},
+					}),
+					objective(2, {	-- 0/1 Find Mulverick
+						provider = { "n", 72890 },	-- Mulverick
+						coord = { 30.8, 41.4, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(33898, {	-- Slaying Slavers
 				sourceQuest = 33527,	-- Last Steps
 				qg = 76662,	-- Gol'kosh the Axe
 				coord = { 24.1, 39.3, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/12 Sootstained Ogres slain
+						providers = {
+							{ "n", 72752 },	-- Sootstained Slaver
+							{ "n", 73490 },	-- Sootstained Mauler
+							{ "n", 76706 },	-- Sootstained Taskmaster
+							{ "n", 80949 },	-- Sootstained Mauler
+							{ "n", 72833 },	-- Sootstained Enforcer
+							{ "n", 73698 },	-- Sootstained Miner
+							{ "n", 77009 },	-- Sootstained Miner
+						},
+					}),
+				},
 			}),
 			q(33838, {	-- Smeltcraft
 				qg = 74977,	-- Initiate Na'Shra
 				coord = { 65.0, 39.5, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				qi = 108736,	-- Na'Shra's Mining Pick (PQI!)
+				groups = {
+					objective(1, {	-- 0/20 Fomic Ore
+						providers = {
+							{ "i", 108492 },	-- Fomic Ore
+							{ "o", 226872 },	-- Fomic Ore Deposit
+						},
+						coord = { 66.3, 37.0, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(36475, {	-- Stealing the Declaration
 				sourceQuest = 36457,	-- Bypassing Security
@@ -806,7 +1276,14 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 61.2, 71.2, FROSTFIRE_RIDGE },
 				requireSkill = INSCRIPTION,
 				races = HORDE_ONLY,
+				qi = 116063,	-- Prestige Card: The Turn (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Misappropriated Draenic Texts
+						provider = { "i", 116069 },	-- Misappropriated Draenic Texts
+					}),
+					objective(2, {	-- 0/1 Blackened Iron Key
+						provider = { "i", 116072 },	-- Blackened Iron Key
+					}),
 					i(116114),	-- Prestige Card: The Turn
 					i(111815),	-- Scribe's Quarters, Level 1
 					i(111923, {	-- Secret of Draenor Inscription
@@ -826,6 +1303,11 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 72836,	-- Cordana Felsong
 				coord = { 31.8, 11.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/7 Summoning Circles destroyed
+						provider = { "n", 73372 },	-- Summoning Circle
+					}),
+				},
 			}),
 			q(34072, {	-- Tar Get of Opportunity
 				sourceQuests = {
@@ -837,6 +1319,13 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 77210,	-- Scout Ruk'Gan
 				coord = { 82.6, 69.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Glob of Sticky Tar
+						provider = { "i", 109080 },	-- Glob of Sticky Tar
+						coord = { 84.6, 71.2, FROSTFIRE_RIDGE },
+						cr = 77103,	-- Black Tar
+					}),
+				},
 			}),
 			q(35104, {	-- The Apprentice
 				sourceQuest = 35103,	-- The Alchemist
@@ -844,6 +1333,12 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 38.0, 47.4, FROSTFIRE_RIDGE },
 				requireSkill = ALCHEMY,
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Remove rubble
+						provider = { "o", 236763 },	-- Rubble
+						coord = { 37.8, 47.6, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(34124, {	-- The Battle of Thunder Pass
 				sourceQuest = 34123,	-- To Thunder Pass
@@ -851,6 +1346,10 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 73.4, 58.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Speak with Durotan
+						provider = { "n", 76484 },	-- Durotan
+						coord = { 75.0, 55.8, FROSTFIRE_RIDGE },
+					}),
 					i(106169),	-- Frostwolf Ringmail Cap
 					i(106137),	-- Frostwolf Scout's Cap
 					i(106146),	-- Frostwolf Stalwart Cap
@@ -869,6 +1368,9 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 70.7, 78.5, 527 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Dorogg Slain
+						provider = { "n", 74254 },	-- Dorogg the Ruthless <Bladespire Butcher>
+					}),
 					i(106170),	-- Frostwolf Ringmail Gauntlets
 					i(106138),	-- Frostwolf Scout's Gloves
 					i(106148),	-- Frostwolf Stalwart Gauntlets
@@ -880,6 +1382,20 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 74635,	-- Igrimar the Resolute
 				coord = { 24.4, 28.3, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Frostwolf Gladiators Cured
+						providers = {
+							{ "n", 74672 },	-- Frostwolf Gladiator
+							{ "n", 76740 },	-- Frostwolf Gladiator
+						},
+						coord = { 26.2, 26.4, FROSTFIRE_RIDGE },
+					}),
+					objective(2, {	-- 0/5 Winterwasp Antidote
+						provider = { "i", 106958 },	-- Winterwasp Antidote
+						coord = { 26.4, 26.8, FROSTFIRE_RIDGE },
+						cr = 74697,	-- Bladespire Geomancer
+					}),
+				},
 			}),
 			q(34765, {	-- The Den of Skog
 				sourceQuests = {
@@ -889,6 +1405,12 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 78466,	-- Gazlowe
 				coord = { 51.2, 39.6, FROSTWALL },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Skog slain
+						provider = { "n", 79903 },	-- Skog
+						coord = { 48.4, 70.0, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(32795, {	-- The Eldest
 				sourceQuest = 32794,	-- Wrath of Gronn
@@ -896,6 +1418,12 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 50.5, 54.3, 532 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Grulloc slain
+						provider = { "n", 70863 },	-- Grulloc <Son of Gruul>
+					}),
+					objective(3, {	-- 0/1 Hatock the Gronnmaster slain
+						provider = { "n", 74006 },	-- Hatock the Gronnmaster <Son of the Iron Wolf>
+					}),
 					i(117504),	-- Grimfrost Arcanist Robe
 					i(117502),	-- Grimfrost Frostmail
 					i(117503),	-- Grimfrost Leather Tunic
@@ -911,6 +1439,10 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 24.4, 29.0, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Warlord Bult slain
+						provider = { "n", 73763 },	-- Warlord Bult <Da Hammer of Frostfire>
+						coord = { 23.0, 26.4, FROSTFIRE_RIDGE },
+					}),
 					i(117983),	-- Pit Boss Signet
 					i(117982),	-- Pit Fighter's Seal
 					i(117984),	-- Pit Skulker's Ring
@@ -924,6 +1456,12 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 74651,	-- Draka
 				coord = { 20.7, 57.9, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Warleader Gargrak slain
+						provider = { "n", 74653 },	-- Warleader Gargrak
+						coord = { 16.8, 57.6, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(34294, {	-- The Fel Crystals
 				sourceQuest = 34291,	-- Have a Heart
@@ -933,6 +1471,18 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 					{ 31.7, 11.8, FROSTFIRE_RIDGE },
 				},
 				races = HORDE_ONLY,
+				qi = 110545,	-- The Heart of Fernus (PQI!)
+				groups = {
+					objective(1, {	-- 0/1 Southern Fel Crystal
+						provider = { "n", 78652 },	-- Fel Crystal
+					}),
+					objective(2, {	-- 0/1 Central Fel Crystal
+						provider = { "n", 78653 },	-- Fel Crystal
+					}),
+					objective(3, {	-- 0/1 Northern Fel Crystal
+						provider = { "n", 78656 },	-- Fel Crystal
+					}),
+				},
 			}),
 			q(36205, {	-- The Fractured Hammer
 				description = "Item that starts the Quest can be looted from almost any creature in Frostfire Ridge; however, Dorogg has a guaranteed drop chance.",
@@ -940,6 +1490,11 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				requireSkill = BLACKSMITHING,
 				races = HORDE_ONLY,
 				cr = 74254,	-- Dorogg the Ruthless
+				groups = {
+					objective(1, {	-- 0/1 Fractured Forge Hammer (Provided)
+						provider = { "i", 114965 },	-- Fractured Forge Hammer (Provided)
+					}),
+				},
 			}),
 			q(37563, {	-- The Frostwolves Stand Ready
 				description = "You can only pick one of the three available followers. The other two can be purchased from Nalya Battlehorn in the Level 3 Garrison.",
@@ -950,6 +1505,9 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				},
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Choose a Follower
+						provider = { "n", 89096 },	-- Follower Chosen [INTERNAL ONLY]
+					}),
 					follower(186),	-- Greatmother Geyah
 					follower(184),	-- Kal'gor the Honorable
 					follower(185),	-- Lokra
@@ -969,6 +1527,9 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 50.1, 37.9, FROSTWALL },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 The Iron Wolf slain
+						provider = { "n", 74225 },	-- The Iron Wolf <Warlord of the Thunderlord Clan>
+					}),
 					i(111909),	-- Bow of the Iron Wolf
 					i(111916),	-- Thunderlord Herding Cudgel
 					i(111911),	-- Thunderlord Hunting Spear
@@ -982,6 +1543,11 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				provider = { "o", 231100 },	-- Icevine
 				coord = { 54.2, 67.5, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/30 Frozen Plant Matter
+						provider = { "i", 112266 },	-- Frozen Plant Matter
+					}),
+				},
 			}),
 			q(34102, {	-- The Mark of Defiance
 				sourceQuests = {
@@ -991,12 +1557,21 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				provider = { "o", 227806 },	-- Battle-Worn Frostwolf Banner
 				coord = { 82.6, 69.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Thunderlord Orc corpses impaled
+						provider = { "i", 109196 },	-- Battle-Worn Frostwolf Banner
+					}),
+				},
 			}),
 			q(33828, {	-- The Master Siegesmith
 				sourceQuest = 33826,	-- Where's My Wolf?!
 				qg = 72940,	-- Frostwolf Champion
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Master Siegesmith Uratok slain
+						provider = { "n", 76594 },	-- Master Siegesmith Uratok
+						coord = { 62.4, 75.0, FROSTFIRE_RIDGE },
+					}),
 					i(113249),	-- Grom'gar Chain Boots
 					i(113251),	-- Grom'gar Plate Stompers
 					i(113252),	-- Grom'gar Wolfpelt Boots
@@ -1008,6 +1583,12 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 78487,	-- Rokhan
 				coord = { 51.2, 51.4, FROSTWALL },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Groog slain
+						provider = { "n", 80167 },	-- Groog
+						coord = { 41.8, 59.2, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(34348, {	-- The Real Prey
 				sourceQuests = {
@@ -1018,6 +1599,15 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 78208,	-- Shadow Hunter Rala
 				coord = { 52.6, 40.4, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Find Iceblister Den
+						provider = { "i", 110270 },	-- Vial of "Ogron Be-Gone"
+					}),
+					objective(2, {	-- 0/1 Grosh the Mighty slain
+						provider = { "n", 78230 },	-- Grosh the Mighty
+						coord = { 51.8, 29.2, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(36230, {	-- The Restless Spirit
 				sourceQuest = 36207,	-- Waruk the Frostforger
@@ -1025,6 +1615,23 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 46.0, 48.6, FROSTFIRE_RIDGE },
 				requireSkill = BLACKSMITHING,
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Kurgthuk the Merciless slain
+						provider = { "n", 84506 },	-- Kurgthuk the Merciless <Taskmaster>
+						coord = { 60.2, 27.0, FROSTFIRE_RIDGE },
+					}),
+					objective(2, {	-- 0/1 Kurgthuk's Task Masters
+						provider = { "i", 114964 },	-- Kurgthuk's Task Masters
+						coord = { 60.2, 27.0, FROSTFIRE_RIDGE },
+						cr = 84506,	-- Kurgthuk the Merciless <Taskmaster>
+					}),
+					objective(3, {	-- 0/50 Salvaged Draenic Metal
+						provider = { "i", 114977 },	-- Salvaged Draenic Metal
+					}),
+					objective(4, {	-- 0/1 Waruk's Fractured Hammer (Provided)
+						provider = { "i", 114969 },	-- Waruk's Fractured Hammer (Provided)
+					}),
+				},
 			}),
 			q(34867, {	-- The Secrets of Gorgrond
 				sourceQuest = 34124,	-- The Battle of Thunder Pass
@@ -1044,6 +1651,12 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 72837,	-- Farseer Urquan
 				coord = { 31.7, 11.7, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Shui Halad slain
+						provider = { "n", 70844 },	-- Shui Halad
+						coord = { 29.2, 20.4, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(32993, {	-- The Strength of Our Bonds
 				sourceQuest = 32992,	-- Moving Target
@@ -1051,6 +1664,10 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 55.4, 56.6, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Karg Bloodfury located
+						provider = { "n", 72373 },	-- Karg Bloodfury
+						coord = { 63.2, 60.0, FROSTFIRE_RIDGE },
+					}),
 					i(113255),	-- Asha's Fang
 					i(113253),	-- Karg's Hunting Horn
 					i(113254),	-- Lokra's Fury
@@ -1062,6 +1679,21 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 24.4, 28.3, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Head of Thunk
+						provider = { "i", 106943 },	-- Head of Thunk
+						coord = { 26.8, 25.0, FROSTFIRE_RIDGE },
+						cr = 74704,	-- Thunk <Club of Da Warlord>
+					}),
+					objective(2, {	-- 0/1 Head of Gullok
+						provider = { "i", 106944 },	-- Head of Gullok
+						coord = { 28.0, 23.6, FROSTFIRE_RIDGE },
+						cr = 74707,	-- Gullok <Stone of Da Warlord>
+					}),
+					objective(3, {	-- 0/1 Head of Splorg
+						provider = { "i", 106942 },	-- Head of Splorg
+						coord = { 28.4, 26.0, FROSTFIRE_RIDGE },
+						cr = 74706,	-- Splorg <Fist of Da Warlord>
+					}),
 					i(106177),	-- Frostwolf Ringmail Wristguards
 					i(106134),	-- Frostwolf Scout's Armwraps
 					i(106145),	-- Frostwolf Stalwart Bracers
@@ -1081,23 +1713,73 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				},
 				coord = { 19.7, 44.7, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Frostwolf Banners Planted
+						provider = { "i", 107279 },	-- Frostwolf Banner
+					}),
+				},
 			}),
 			q(32929, {	-- They Rely on Numbers
 				sourceQuest = 32791,	-- Let the Hunt Begin!
 				qg = 74222,	-- Ligra the Unyielding
 				coord = { 35.9, 25.7, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Thunderlord Orcs slain
+						providers = {
+							{ "n", 70898 },	-- Thunderlord Gronnstalker
+							{ "n", 71647 },	-- Thunderlord Spearhand
+							{ "n", 74154 },	-- Thunderlord Lasher
+							{ "n", 74943 },	-- Thunderlord Spearman
+							{ "n", 78644 },	-- Thunderlord Gronnstalker
+							{ "n", 78688 },	-- Thunderlord Giantslayer
+							{ "n", 88266 },	-- Thunderlord Shaman
+							{ "n", 70900 },	-- Thunderlord Crag-Leaper
+							{ "n", 71669 },	-- Kur'ak the Binder
+							{ "n", 74160 },	-- Thunderlord Beastwrangler
+							{ "n", 74944 },	-- Thunderlord Houndmaster
+							{ "n", 78645 },	-- Thunderlord Giantslayer
+						},
+					}),
+				},
 			}),
 			q(32990, {	-- They Who Held Fast
 				sourceQuest = 32989,	-- Securing the South
 				qg = 72274,	-- Lokra
 				coord = { 38.5, 52.4, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Speak with Matron Suma
+						provider = { "n", 72383 },	-- Matron Suma
+						coord = { 41.6, 52.8, FROSTFIRE_RIDGE },
+					}),
+					objective(3, {	-- 0/1 Speak with Rota Surehide
+						provider = { "n", 72381 },	-- Rota Surehide <Tanner>
+						coord = { 40.0, 52.8, FROSTFIRE_RIDGE },
+					}),
+					objective(4, {	-- 0/1 Speak with Dungar Frostmane
+						provider = { "n", 72380 },	-- Dungar Frostmane <Wolf Handler>
+						coord = { 39.2, 52.4, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(33462, {	-- Thunderlord for a Day
 				provider = { "o", 224306 },	-- Broken Chains
 				coord = { 58.3, 31.0, FROSTFIRE_RIDGE },
 				-- races = HORDE_ONLY,	-- via #errors 20201104-19:22
+				groups = {
+					objective(1, {	-- 0/5 Coil of Chain
+						provider = { "i", 101691 },	-- Coil of Chain
+					}),
+					objective(2, {	-- 0/5 Vicious Grapple
+						provider = { "i", 101690 },	-- Vicious Grapple
+						crs = {
+							72240,	-- Thunderlord Crag-Leaper
+							72270,	-- Thunderlord Grappler
+							78765,	-- Thunderlord Windreader
+						},
+					}),
+				},
 			}),
 			q(37291, {	-- Thunderlord Invasion
 				description = "This cannot be acquired with a Level 3 Garrison.",
@@ -1117,6 +1799,17 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				races = HORDE_ONLY,
 				lockCriteria = { 1, "questID", 36614 },	-- My Very Own Fortress
 				isBreadcrumb = true,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Sergeant Grimjaw
+						provider = { "n", 88228 },	-- Sergeant Grimjaw <Garrison Quartermaster>
+					}),
+					objective(2, {	-- 0/1 Repel the Invasion
+						providers = {
+							{ "n", 79609 },	-- Aggar Thunder-Reaver <Thunderlord Champion>
+							{ "n", 88597 },	-- Primordial Horror
+						},
+					}),
+				},
 			}),
 			q(34295, {	-- To Capture Gul'dan
 				sourceQuest = 34294,	-- The Fel Crystals
@@ -1124,6 +1817,14 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 19.8, 14.6, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Confront Gul'dan
+						provider = { "n", 74749 },	-- Gul'dan <Lord of the Shadow Council>
+						coord = { 18.8, 12.6, FROSTFIRE_RIDGE },
+					}),
+					objective(2, {	-- 0/1 Giselda the Beautiful slain
+						provider = { "n", 75933 },	-- Giselda the Beautiful <Shadow Council>
+						coord = { 18.8, 12.4, FROSTFIRE_RIDGE },
+					}),
 					i(113150),	-- Felblood-Starched Cloak
 					i(113149),	-- Flayed Flesh Cloak
 					i(113148),	-- Foulspawn Drape
@@ -1140,6 +1841,24 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 75186,	-- Thrall
 				coord = { 70.7, 78.5, 527 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Bladespire Ogres Slain
+						providers = {
+							{ "n", 72752 },	-- Sootstained Slaver
+							{ "n", 73373 },	-- Bladespire Mauler
+							{ "n", 73470 },	-- Bladespire Mauler
+							{ "n", 73676 },	-- Bladespire Craftsman
+							{ "n", 74105 },	-- Gorr'thog <Lord of Bladespire Citadel>
+							{ "n", 74327 },	-- Bladespire Strongarm
+							{ "n", 74697 },	-- Bladespire Geomancer
+							{ "n", 74727 },	-- Bladespire Imperion
+							{ "n", 75124 },	-- Bladespire Boarbuster
+							{ "n", 76706 },	-- Sootstained Taskmaster
+							{ "n", 80949 },	-- Sootstained Mauler
+							{ "n", 72833 },	-- Sootstained Enforcer
+						},
+					}),
+				},
 			}),
 			q(34075, {	-- Vul'gath's End
 				sourceQuests = {
@@ -1150,6 +1869,10 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 82.8, 76.3, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 General Vul'gath slain
+						provider = { "n", 77104 },	-- General Vul'gath
+						coord = { 83.6, 75.0, FROSTFIRE_RIDGE },
+					}),
 					i(117515),	-- Frostwolf Chain Leggings
 					i(117514),	-- Frostwolf Scout's Leggings
 					i(117516),	-- Frostwolf Stalwart Legplates
@@ -1161,6 +1884,10 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 54.4, 42.4, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Grondo slain
+						provider = { "n", 76848 },	-- Grondo
+						coord = { 54.0, 43.0, FROSTFIRE_RIDGE },
+					}),
 					i(111546),	-- Grondo's Eyepatch
 					i(111547),	-- Grondo's Spare Eye
 					i(111548),	-- Grondo's To-Do List
@@ -1172,6 +1899,10 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 28.8, 44.7, 526 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Gutsmash the Destroyer slain
+						provider = { "n", 76846 },	-- Gutsmash the Destroyer
+						coord = { 16.0, 41.4, FROSTFIRE_RIDGE },
+					}),
 					i(110688),	-- Frostfire Augur Signet
 					i(110686),	-- Howling Snowdrift Loop
 					i(110687),	-- Ogre Belly Chain Link
@@ -1198,6 +1929,11 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				requireSkill = BLACKSMITHING,
 				coord = { 41.2, 52.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Waruk's Fractured Hammer (Provided)
+						provider = { "i", 114981 },	-- Waruk's Fractured Hammer (Provided)
+					}),
+				},
 			}),
 			q(34861, {	-- We Need An Army
 				sourceQuest = 34461,	-- Build Your Barracks
@@ -1210,31 +1946,82 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 72837,	-- Farseer Urquan
 				coord = { 31.7, 11.7, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Mother of Wolves buried
+						provider = { "o", 228029 },	-- Grave Mound
+						coord = { 30.0, 8.9, FROSTFIRE_RIDGE },
+					}),
+					objective(3, {	-- 0/1 Mother of Wolves' Remains
+						provider = { "i", 106237 },	-- Mother of Wolves' Remains
+						coord = { 28.2, 15.0, FROSTFIRE_RIDGE },
+						cr = 73205,	-- Mother of Wolves
+					}),
+				},
 			}),
 			q(34824, {	-- What We Got
 				sourceQuest = 34378,	-- Establish Your Garrison
 				qg = 78466,	-- Gazlowe
 				coord = { 52.4, 53.3, FROSTWALL },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Instruct Skaggit to release the peons
+						provider = { "n", 80225 },	-- Skaggit <Gazlowe's "Assistant">
+					}),
+					objective(3, {	-- 0/1 Speak with Senior Peon II
+						provider = { "n", 86775 },	-- Senior Peon II <Skaggit's Assistant>
+					}),
+				},
 			}),
 			q(34822, {	-- What We Need
 				sourceQuest = 34378,	-- Establish Your Garrison
 				qg = 78466,	-- Gazlowe
 				coord = { 52.4, 53.3, FROSTWALL },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Drudgeboat Salvage
+						providers = {
+							{ "i", 111907 },	-- Drudgeboat Salvage
+							{ "o", 230879 },	-- Drudgeboat Salvage
+							{ "o", 230880 },	-- Drudgeboat Salvage
+							{ "o", 230881 },	-- Drudgeboat Salvage
+						},
+						coord = { 42.7, 62.2, FROSTFIRE_RIDGE },
+						crs = {
+							80174,	-- Pack Boar
+							230880,	-- Technician Rinklefuse <Flight Master>
+							230881,	-- Jenni Cogshatter <Flight Master>
+						},
+					}),
+				},
 			}),
 			q(33826, {	-- Where's My Wolf?!
 				sourceQuest = 32993,	-- The Strength of Our Bonds
 				qg = 73097,	-- Frostwolf Champion
 				coord = { 63.1, 60.0, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Beastmaster Torash slain
+						provider = { "n", 72864 },	-- Beastmaster Torash
+						coord = { 65.8, 61.4, FROSTFIRE_RIDGE },
+					}),
+					objective(2, {	-- 0/1 Nerok freed
+						provider = { "n", 72500 },	-- Nerok <Karg's Companion>
+						coord = { 61.0, 65.0, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			q(34462, {	-- Winds of Change
 				sourceQuest = 34461,	-- Build Your Barracks
 				qg = 79740,	-- Warmaster Zog
 				coord = { 53.9, 54.9, FROSTWALL },
 				races = HORDE_ONLY,
-				groups = { follower(34) },	-- Olin Umberhide
+				groups = {
+					objective(1, {	-- 0/1 Rescue Olin Umberhide
+						provider = { "n", 80577 },	-- Olin Umberhide
+						coord = { 57.2, 62.8, FROSTFIRE_RIDGE },
+					}),
+					follower(34),	-- Olin Umberhide
+				},
 			}),
 			q(32794, {	-- Wrath of Gronn
 				sourceQuests = {
@@ -1244,6 +2031,11 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 70910,	-- Ga'nar
 				coord = { 46.3, 32.1, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Captive Gronn released
+						provider = { "n", 74162 },	-- Captive Gronn
+					}),
+				},
 			}),
 			q(35737, {	-- Writing in the Snow (A)
 				qg = 82833,	-- Tattered Journal Page
@@ -1272,6 +2064,12 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qg = 76862,	-- Gog'rak
 				coord = { 19.2, 59.1, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Find Orac
+						provider = { "n", 76820 },	-- Orac
+						coord = { 25.4, 67.4, FROSTFIRE_RIDGE },
+					}),
+				},
 			}),
 			n(BONUS_OBJECTIVES, {
 				-- TODO: Check SQ
@@ -1279,64 +2077,301 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 					coord = { 70.0, 30.0, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
 					-- Alliance version of 37626 is in NYI
+					groups = {
+						objective(1, {	-- 0/100% Magnarok Assaulted
+							providers = {
+								{ "n", 87330 },	-- Acidmaw Nibbler
+								{ "n", 87838 },	-- Mind-Frozen Rockbiter <Hoarfrost's Minion>
+								{ "n", 87360 },	-- Slagmaw Nibbler
+								{ "n", 87588 },	-- Acidmaw Nibbler
+								{ "n", 72297 },	-- Icejaw Rockbiter
+								{ "n", 87332 },	-- Coalesced Rune Magma
+								{ "n", 87986 },	-- Burning Slagmaw
+								{ "n", 72348 },	-- Burning Slagmaw
+								{ "n", 87345 },	-- Howling Icefury
+								{ "n", 87974 },	-- Burning Slagmaw
+								{ "n", 87346 },	-- Icecrag Mountainbreaker
+								{ "n", 72364 },	-- Gorg'ak the Lava Guzzler
+							},
+						}),
+					},
 				}),
 				q(36826, {	-- Assault on Magnarok (A)
 					coord = { 70.0, 30.0, FROSTFIRE_RIDGE },
 					races = ALLIANCE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Magnarok Assaulted
+							providers = {
+								{ "n", 87330 },	-- Acidmaw Nibbler
+								{ "n", 87838 },	-- Mind-Frozen Rockbiter <Hoarfrost's Minion>
+								{ "n", 87360 },	-- Slagmaw Nibbler
+								{ "n", 87588 },	-- Acidmaw Nibbler
+								{ "n", 72297 },	-- Icejaw Rockbiter
+								{ "n", 87332 },	-- Coalesced Rune Magma
+								{ "n", 87986 },	-- Burning Slagmaw
+								{ "n", 72348 },	-- Burning Slagmaw
+								{ "n", 87345 },	-- Howling Icefury
+								{ "n", 87974 },	-- Burning Slagmaw
+								{ "n", 76905 },	-- Vicious Acidmaw
+								{ "n", 87346 },	-- Icecrag Mountainbreaker
+							},
+						}),
+					},
 				}),
 				q(36827, {	-- Assault on Magnarok (H)
 					coord = { 70.0, 30.0, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Magnarok Assaulted
+							providers = {
+								{ "n", 87330 },	-- Acidmaw Nibbler
+								{ "n", 87838 },	-- Mind-Frozen Rockbiter <Hoarfrost's Minion>
+								{ "n", 87360 },	-- Slagmaw Nibbler
+								{ "n", 87588 },	-- Acidmaw Nibbler
+								{ "n", 72297 },	-- Icejaw Rockbiter
+								{ "n", 87332 },	-- Coalesced Rune Magma
+								{ "n", 87986 },	-- Burning Slagmaw
+								{ "n", 72348 },	-- Burning Slagmaw
+								{ "n", 87345 },	-- Howling Icefury
+								{ "n", 87974 },	-- Burning Slagmaw
+								{ "n", 87346 },	-- Icecrag Mountainbreaker
+								{ "n", 72364 },	-- Gorg'ak the Lava Guzzler
+							},
+						}),
+					},
 				}),
 				q(37623, {	-- Assault on Stonefury Cliffs (A)
 					coord = { 44.0, 18.0, FROSTFIRE_RIDGE },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Bloodmaul Stronghold Assaulted
+							providers = {
+								{ "n", 82675 },	-- Lesser Magma Elemental
+								{ "n", 88445 },	-- Lesser Iceling
+								{ "n", 77988 },	-- Magma Elemental
+								{ "n", 77997 },	-- Borgal Doomfist <Chieftain of the Bloodmaul>
+								{ "n", 78782 },	-- Bloodmaul Gladiator
+								{ "n", 88425 },	-- Flesh Horror <Tor'goroth's Malformation>
+								{ "n", 77991 },	-- Bloodmaul Brute
+								{ "n", 78003 },	-- Grubnor Wargut
+								{ "n", 82711 },	-- Tamed Rockworm
+								{ "n", 88430 },	-- Lava Slime
+								{ "n", 77994 },	-- Bloodmaul Dire Boar
+								{ "n", 78778 },	-- Rugrum the Pit Boss
+							},
+						}),
+					},
 				}),
 				q(37624, {	-- Assault on Stonefury Cliffs (H)
 					coord = { 44.0, 18.0, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Bloodmaul Stronghold Assaulted
+							providers = {
+								{ "n", 82675 },	-- Lesser Magma Elemental
+								{ "n", 88445 },	-- Lesser Iceling
+								{ "n", 77988 },	-- Magma Elemental
+								{ "n", 77997 },	-- Borgal Doomfist <Chieftain of the Bloodmaul>
+								{ "n", 78782 },	-- Bloodmaul Gladiator
+								{ "n", 88425 },	-- Flesh Horror <Tor'goroth's Malformation>
+								{ "n", 77991 },	-- Bloodmaul Brute
+								{ "n", 78003 },	-- Grubnor Wargut
+								{ "n", 82711 },	-- Tamed Rockworm
+								{ "n", 88430 },	-- Lava Slime
+								{ "n", 77994 },	-- Bloodmaul Dire Boar
+								{ "n", 78778 },	-- Rugrum the Pit Boss
+							},
+						}),
+					},
 				}),
 				q(35637, {	-- Assault on Stonefury Cliffs (A)
 					coord = { 44.0, 18.0, FROSTFIRE_RIDGE },
 					races = ALLIANCE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Bloodmaul Stronghold Assaulted
+							providers = {
+								{ "n", 82675 },	-- Lesser Magma Elemental
+								{ "n", 88445 },	-- Lesser Iceling
+								{ "n", 77988 },	-- Magma Elemental
+								{ "n", 77997 },	-- Borgal Doomfist <Chieftain of the Bloodmaul>
+								{ "n", 78782 },	-- Bloodmaul Gladiator
+								{ "n", 88425 },	-- Flesh Horror <Tor'goroth's Malformation>
+								{ "n", 77991 },	-- Bloodmaul Brute
+								{ "n", 78003 },	-- Grubnor Wargut
+								{ "n", 82711 },	-- Tamed Rockworm
+								{ "n", 88430 },	-- Lava Slime
+								{ "n", 77994 },	-- Bloodmaul Dire Boar
+								{ "n", 78778 },	-- Rugrum the Pit Boss
+							},
+						}),
+					},
 				}),
 				q(35641, {	-- Assault on Stonefury Cliffs (H)
 					coord = { 44.0, 18.0, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Bloodmaul Stronghold Assaulted
+							providers = {
+								{ "n", 82675 },	-- Lesser Magma Elemental
+								{ "n", 88445 },	-- Lesser Iceling
+								{ "n", 77988 },	-- Magma Elemental
+								{ "n", 77997 },	-- Borgal Doomfist <Chieftain of the Bloodmaul>
+								{ "n", 78782 },	-- Bloodmaul Gladiator
+								{ "n", 88425 },	-- Flesh Horror <Tor'goroth's Malformation>
+								{ "n", 77991 },	-- Bloodmaul Brute
+								{ "n", 78003 },	-- Grubnor Wargut
+								{ "n", 82711 },	-- Tamed Rockworm
+								{ "n", 88430 },	-- Lava Slime
+								{ "n", 77994 },	-- Bloodmaul Dire Boar
+								{ "n", 78778 },	-- Rugrum the Pit Boss
+							},
+						}),
+					},
 				}),
 				q(37585, {	-- Assault on the Iron Siegeworks (A)
 					coord = { 85.0, 52.0, FROSTFIRE_RIDGE },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Sabotage the Siegeworks
+							providers = {
+								{ "n", 77175 },	-- Overlord Blackhammer
+								{ "n", 77944 },	-- Grom'kar Shocktrooper
+								{ "n", 78223 },	-- Iron Berserker
+								{ "n", 85997 },	-- Grom'kar Footsoldier
+								{ "n", 77940 },	-- Grom'kar Enforcer
+								{ "n", 77945 },	-- Grom'kar Warforger
+								{ "n", 85973 },	-- Grom'kar Deadeye
+								{ "n", 78210 },	-- Grom'kar Pulverizer
+								{ "n", 84378 },	-- Ak'ox the Slaughterer
+								{ "n", 84384 },	-- Taskmaster Kullah
+								{ "n", 87600 },	-- Jaluk the Pacifist
+								{ "n", 78231 },	-- Grom'kar Crippler
+							},
+						}),
+					},
 				}),
 				q(37622, {	-- Assault on the Iron Siegeworks (H)
 					coord = { 85.0, 52.0, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Sabotage the Siegeworks
+							providers = {
+								{ "n", 77175 },	-- Overlord Blackhammer
+								{ "n", 77944 },	-- Grom'kar Shocktrooper
+								{ "n", 78223 },	-- Iron Berserker
+								{ "n", 85997 },	-- Grom'kar Footsoldier
+								{ "n", 77940 },	-- Grom'kar Enforcer
+								{ "n", 77945 },	-- Grom'kar Warforger
+								{ "n", 85973 },	-- Grom'kar Deadeye
+								{ "n", 78210 },	-- Grom'kar Pulverizer
+								{ "n", 84378 },	-- Ak'ox the Slaughterer
+								{ "n", 84384 },	-- Taskmaster Kullah
+								{ "n", 87600 },	-- Jaluk the Pacifist
+								{ "n", 78231 },	-- Grom'kar Crippler
+							},
+						}),
+					},
 				}),
 				q(36822, {	-- Assault on the Iron Siegeworks (A)
 					coord = { 85.0, 52.0, FROSTFIRE_RIDGE },
 					races = ALLIANCE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Sabotage the Siegeworks
+							providers = {
+								{ "n", 77175 },	-- Overlord Blackhammer
+								{ "n", 77944 },	-- Grom'kar Shocktrooper
+								{ "n", 78223 },	-- Iron Berserker
+								{ "n", 85997 },	-- Grom'kar Footsoldier
+								{ "n", 77940 },	-- Grom'kar Enforcer
+								{ "n", 77945 },	-- Grom'kar Warforger
+								{ "n", 85973 },	-- Grom'kar Deadeye
+								{ "n", 78210 },	-- Grom'kar Pulverizer
+								{ "n", 84378 },	-- Ak'ox the Slaughterer
+								{ "n", 84384 },	-- Taskmaster Kullah
+								{ "n", 87600 },	-- Jaluk the Pacifist
+								{ "n", 78231 },	-- Grom'kar Crippler
+							},
+						}),
+					},
 				}),
 				q(36823, {	-- Assault on the Iron Siegeworks (H)
 					coord = { 85.0, 52.0, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Sabotage the Siegeworks
+							providers = {
+								{ "n", 77175 },	-- Overlord Blackhammer
+								{ "n", 77944 },	-- Grom'kar Shocktrooper
+								{ "n", 78223 },	-- Iron Berserker
+								{ "n", 85997 },	-- Grom'kar Footsoldier
+								{ "n", 77940 },	-- Grom'kar Enforcer
+								{ "n", 77945 },	-- Grom'kar Warforger
+								{ "n", 85973 },	-- Grom'kar Deadeye
+								{ "n", 78210 },	-- Grom'kar Pulverizer
+								{ "n", 84378 },	-- Ak'ox the Slaughterer
+								{ "n", 84384 },	-- Taskmaster Kullah
+								{ "n", 87600 },	-- Jaluk the Pacifist
+								{ "n", 78231 },	-- Grom'kar Crippler
+							},
+						}),
+					},
 				}),
 				q(34505, {	-- Forbidden Glacier
 					coord = { 25.5, 55.0, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Malevolent Breath slain
+							provider = { "n", 78791 },	-- Malevolent Breath
+							coord = { 24.8, 49.8, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(33145, {	-- Grimfrost Hill
 					coord = { 65.1, 47.7, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/8 Grimfrost ogres slain
+							providers = {
+								{ "n", 72953 },	-- Grimfrost Wolfslayer
+								{ "n", 72987 },	-- Grimfrost Lavaslinger
+								{ "n", 75235 },	-- Grimfrost Wormpriest
+								{ "n", 72955 },	-- Grimfrost Drudge
+								{ "n", 73032 },	-- Wounded Grimfrost Drudge
+								{ "n", 81580 },	-- Grimfrost Drudge
+							},
+						}),
+						objective(2, {	-- 0/3 Captured Frostwolves Freed
+							provider = { "n", 73284 },	-- Captured Frost Wolf
+							coord = { 66.8, 48.0, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(34501, {	-- Frostbite Hollow
 					coord = { 66.1, 18.0, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Maggle slain
+							provider = { "n", 78896 },	-- Maggle
+						}),
+						objective(2, {	-- 0/1 Feagel the Biter slain
+							provider = { "n", 78893 },	-- Feagel the Biter
+						}),
+						objective(3, {	-- 0/1 Frostscreamer Raeger slain
+							provider = { "n", 78764 },	-- Frostscreamer Raeger
+						}),
+						objective(4, {	-- 0/10 Shiverblood Pale slain
+							providers = {
+								{ "n", 78758 },	-- Shiverblood Slasher
+								{ "n", 78869 },	-- Shiverblood Frostbinder
+							},
+						}),
+					},
 				}),
 			}),
 		}),
