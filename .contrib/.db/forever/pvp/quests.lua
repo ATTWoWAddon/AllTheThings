@@ -101,10 +101,13 @@ root(ROOTS.PVP, {
 				},
 			}),
 			q(96917, {	-- Field of Honor: Week 6
-				-- TODO: objectives
 				qg = 267525,	-- Wizzik Dustfizz
 				coord = { 51.8, 27.2, MAP.TANARIS },
+				maps = { MAP.DARKSPEAR_ISLANDS },
 				lvl = 60,
+				groups = {
+					objective(1),	-- 0/1 Complete 3 games of Darkspear Island Battleground
+				},
 			}),
 			-- Weeks 7-10 are the rest of QuestLine 6293 (QuestLineXQuest order 6-9) but aren't on Wowhead yet.
 			q(96918, {	-- Field of Honor: Week 7
