@@ -2136,6 +2136,14 @@ app.CreateQuestObjective = app.CreateClass("Objective", "objectiveID", {
 	OnSetVisibility = function(t)
 		return OnSetVisibilityForObjective;
 	end,
+	-- An Objective isn't collectible, but the items it uses (its providers) are still costs while its quest is
+	-- collectible and not done, as they were when the quest itself listed them (e.g. Troll Temper in Zul'Farrak)
+	collectibleAsCost = function(t)
+		local parent = t.parent;
+		if parent and parent.collectible and not parent.collected then
+			return not t.collected;
+		end
+	end,
 	trackable = function(t)
 		if not t.questID then
 			return false;
