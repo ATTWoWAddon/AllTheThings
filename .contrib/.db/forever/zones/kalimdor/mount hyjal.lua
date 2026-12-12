@@ -439,14 +439,6 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/8 Deadwood Tribal Beads
 						provider = { "i", 263439 },	-- Deadwood Tribal Beads
-						crs = {
-							252063,	-- Deadwood Den Guardian
-							252096,	-- Deadwood Fel-Tender
-							252116,	-- Deadwood Totemic
-							259876,	-- Deadwood Death Mystic
-							259874,	-- Deadwood Warden
-							259875,	-- Chieftain Deeproar
-						},
 					}),
 				},
 			}),
@@ -2767,6 +2759,16 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 		n(ZONE_DROPS, {
 			i(11903, {	-- Cat Carrier (Corrupted Kitten) (PET!)
 				cr = 260422,	-- Ashen Acolyte
+			}),
+			i(263439, {	-- Deadwood Tribal Beads
+				crs = {
+					252063,	-- Deadwood Den Guardian
+					252096,	-- Deadwood Fel-Tender
+					252116,	-- Deadwood Totemic
+					259876,	-- Deadwood Death Mystic
+					259874,	-- Deadwood Warden
+					259875,	-- Chieftain Deeproar
+				},
 			}),
 			i(250177, {	-- Recipe: Flank au Poivre (RECIPE!)
 				cr = 249225,	-- Ghostfang Alpha
