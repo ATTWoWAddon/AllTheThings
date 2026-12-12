@@ -327,10 +327,26 @@ BuildMapData = function(cachedMapData, mapID)
 
 			-- Nest our external maps into a special header to reduce minilist header spam
 			if #externalMaps > 0 then
-				local externalMapHeader = app.CreateCustomHeader(app.HeaderConstants.REMOTE_ZONES, {external=true})
-				externalMapHeader.SortType = "Global";
-				NestObjects(externalMapHeader, externalMaps)
-				MergeObject(groups, externalMapHeader)
+				if app.Settings:GetTooltipSetting("MiniList:MergeRemoteZones") then
+					-- or merge what each external map holds into this map's own headers (Quests, Factions, ...)
+					local external, eg
+					for i=1,#externalMaps do
+						external = externalMaps[i]
+						eg = external.g
+						if eg and #eg > 0 then
+							for j=1,#eg do
+								MergeObject(groups, eg[j])
+							end
+						else
+							MergeObject(groups, external)
+						end
+					end
+				else
+					local externalMapHeader = app.CreateCustomHeader(app.HeaderConstants.REMOTE_ZONES, {external=true})
+					externalMapHeader.SortType = "Global";
+					NestObjects(externalMapHeader, externalMaps)
+					MergeObject(groups, externalMapHeader)
+				end
 			end
 
 			if #rootGroups == 0 then
