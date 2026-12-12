@@ -778,7 +778,7 @@ o(181108,{learnedAt=230,maps={1448},requireSkill=186,sym={{"gather","itemID",791
 o(656332,{awp=16001,maps={1438},requireSkill=186,sym={{"gather","itemID",2770,2835,779,275842,275843,7096,4877}}}),
 o(656333,{awp=16001,maps={1438},requireSkill=186,sym={{"gather","itemID",2770,2835,249391,779,7096,275843,4877,275842,818,774,1210}}}),
 o(562111,{awp=16001,maps={1411,1412,1420,1426,1429,2521},requireSkill=186,sym={{"gather","itemID",2770,2835}}}),
-o(566779,{awp=16001,learnedAt=300,maps={2482},requireSkill=186,sym={{"gather","itemID",248815,10620,12365,249426,248819,248820,12799}}})}})}),
+o(566779,{awp=16001,learnedAt=300,maps={2482},requireSkill=186,sym={{"gather","itemID",248815,10620,12365,249426,248819,248820,12799,12361,12364,12800}}})}})}),
 prof(393,{
 ah(8613,{requireSkill=393,symselector=116,type="sr",g={
 r(8613,{lvl=5,rank=1,requireSkill=393,skillID=2947})}}),

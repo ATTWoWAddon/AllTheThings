@@ -727,7 +727,10 @@ profession(MINING, {
 				249426,	-- Pitchblende
 				248819,	-- Fel Crystal
 				248820,	-- Torbernite
-				12799	-- Large Opal
+				12799,	-- Large Opal
+				12361,	-- Blue Sapphire
+				12364,	-- Huge Emerald
+				12800	-- Azerothian Diamond
 			),
 		}),
 	})),
