@@ -4554,6 +4554,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "機械齒輪",
 		},
 	},
+[403931] = {
+		readable = "Time Rift",
+		model = 4622368,
+		text = {
+			en = "Time Rift",
+		},
+	},
+[403949] = {
+		readable = "Time Rift",
+		model = 4622368,
+		text = {
+			en = "Time Rift",
+		},
+	},
+[403957] = {
+		readable = "Invulnerable Hourglass",
+		model = 4551451,
+		text = {
+			en = "Invulnerable Hourglass",
+		},
+	},
 [403961] = {
 		readable = "Radiant",
 		model = 795929,
@@ -4671,6 +4692,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Дурнопахнущий мешок",
 			cn = "臭熏熏的袋子",
 			-- TODO: tw = "",
+		},
+	},
+[404234] = {
+		readable = "Tilled Soil",
+		model = 204112,
+		text = {
+			en = "Tilled Soil",
 		},
 	},
 [404242] = {
@@ -5045,6 +5073,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Рыба",
 			cn = "一条鱼",
 			tw = "一條魚",
+		},
+	},
+[404664] = {
+		readable = "Prepared Soil",
+		model = 4506577,
+		text = {
+			en = "Prepared Soil",
 		},
 	},
 [404695] = {
@@ -5455,6 +5490,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "恆龍",
 		},
 	},
+[405364] = {
+		readable = "Smoldering Supplies",
+		model = 4871252,
+		text = {
+			en = "Smoldering Supplies",
+		},
+	},
 [405367] = {
 		readable = "Revealed Portal to Naxxramas",
 		model = 123344,
@@ -5504,6 +5546,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Знакомый дневник",
 			-- TODO: cn = "",
 			tw = "魔寵日誌",
+		},
+	},
+[405435] = {
+		readable = "Sundered Shackles Key",
+		model = 970206,
+		text = {
+			en = "Sundered Shackles Key",
 		},
 	},
 [405489] = {
@@ -5999,6 +6048,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "艾澤拉斯文庫！",
 		},
 	},
+[405607] = {
+		readable = "Barrier Fragment",
+		model = 1049482,
+		text = {
+			en = "Barrier Fragment",
+		},
+	},
 [405628] = {
 		readable = "Frostmane Loot Cache",
 		model = 196987,
@@ -6286,6 +6342,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Портал в Огненные Просторы",
 			cn = "火焰之地传送门",
 			tw = "火源之界傳送門",
+		},
+	},
+[406426] = {
+		readable = "Runestone",
+		model = 4485592,
+		text = {
+			en = "Runestone",
 		},
 	},
 [406736] = {
@@ -6644,6 +6707,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[407560] = {
+		readable = "Flame Portal",
+		model = 5144424,
+		text = {
+			en = "Flame Portal",
+		},
+	},
 [407566] = {
 		readable = "Goblin Tome",
 		model = 198039,
@@ -6659,6 +6729,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Гоблинская книга",
 			cn = "地精魔典",
 			tw = "哥布林之書",
+		},
+	},
+[407586] = {
+		readable = "Proto-dragon Tablet",
+		model = 4741802,
+		text = {
+			en = "Proto-dragon Tablet",
+		},
+	},
+[407587] = {
+		readable = "Proto-dragon Tablet",
+		model = 4741802,
+		text = {
+			en = "Proto-dragon Tablet",
+		},
+	},
+[407589] = {
+		readable = "Proto-dragon Tablet",
+		model = 4741802,
+		text = {
+			en = "Proto-dragon Tablet",
+		},
+	},
+[407594] = {
+		readable = "Proto-dragon Tablet",
+		model = 4741802,
+		text = {
+			en = "Proto-dragon Tablet",
 		},
 	},
 [407677] = {
@@ -7103,6 +7201,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[408069] = {
+		readable = "Hasty Tracks",
+		model = 878119,
+		text = {
+			en = "Hasty Tracks",
+		},
+	},
 [408070] = {
 		readable = "Sandsparkle Clam",
 		model = 196998,
@@ -7118,6 +7223,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Моллюск Блестящего Песка",
 			-- TODO: cn = "",
 			tw = "沙耀蚌殼",
+		},
+	},
+[408072] = {
+		readable = "Heavy Tracks",
+		model = 878119,
+		text = {
+			en = "Heavy Tracks",
 		},
 	},
 [408076] = {
@@ -7220,6 +7332,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Часть четвертой подсказки",
 			cn = "第四条线索的一部分",
 			-- TODO: tw = "",
+		},
+	},
+[408084] = {
+		readable = "Shandris's Mission Journal",
+		model = 1391673,
+		text = {
+			en = "Shandris's Mission Journal",
 		},
 	},
 [408107] = {
@@ -8310,6 +8429,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "卷軸",
 		},
 	},
+[409722] = {
+		readable = "Tilled Earth",
+		model = 189528,
+		text = {
+			en = "Tilled Earth",
+		},
+	},
+[409728] = {
+		readable = "Tilled Earth",
+		model = 189528,
+		text = {
+			en = "Tilled Earth",
+		},
+	},
+[409729] = {
+		readable = "Tilled Earth",
+		model = 189528,
+		text = {
+			en = "Tilled Earth",
+		},
+	},
+[409730] = {
+		readable = "Tilled Earth",
+		model = 189528,
+		text = {
+			en = "Tilled Earth",
+		},
+	},
 [409731] = {
 		readable = "Scrolls",
 		model = 198453,
@@ -8325,6 +8472,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Свитки",
 			cn = "卷轴",
 			tw = "卷軸",
+		},
+	},
+[409732] = {
+		readable = "Tilled Earth",
+		model = 189528,
+		text = {
+			en = "Tilled Earth",
+		},
+	},
+[409733] = {
+		readable = "Tilled Earth",
+		model = 189528,
+		text = {
+			en = "Tilled Earth",
 		},
 	},
 [409735] = {

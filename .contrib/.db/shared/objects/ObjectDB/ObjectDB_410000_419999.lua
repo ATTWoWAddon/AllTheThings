@@ -67,6 +67,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[410156] = {
+		readable = "Flame Seed",
+		model = 521770,
+		text = {
+			en = "Flame Seed",
+		},
+	},
 [410158] = {
 		readable = "Altar of Reverence",
 		model = 189280,
@@ -643,6 +650,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Заметка аптекаря Хаммела",
 			cn = "药剂师汉摩尔的备忘录",
 			tw = "藥劑師胡默爾的備忘錄",
+		},
+	},
+[411013] = {
+		readable = "Confusing Tracks",
+		model = 878119,
+		text = {
+			en = "Confusing Tracks",
 		},
 	},
 [411065] = {
@@ -1492,6 +1506,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Коробка с товарами ремесленников",
 			cn = "一箱工匠货物",
 			tw = "一箱工藝商品",
+		},
+	},
+[413184] = {
+		readable = "Tarantula Egg",
+		model = 915965,
+		text = {
+			en = "Tarantula Egg",
 		},
 	},
 [413246] = {
@@ -2740,6 +2761,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "燒焦的遺骸",
 		},
 	},
+[415214] = {
+		readable = "Rift to Northrend",
+		model = 1624366,
+		text = {
+			en = "Rift to Northrend",
+		},
+	},
+[415220] = {
+		readable = "Void Rift",
+		model = 1624366,
+		text = {
+			en = "Void Rift",
+		},
+	},
 [415296] = {
 		readable = "Repair Kit",
 		model = 4252793,
@@ -2772,6 +2807,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Посылка с магической печатью",
 			-- TODO: cn = "",
 			-- TODO: tw = "",
+		},
+	},
+[415360] = {
+		readable = "Call of the Void",
+		model = 5045776,
+		text = {
+			en = "Call of the Void",
+		},
+	},
+[415364] = {
+		readable = "Void Portal to Eredath",
+		model = 5045776,
+		text = {
+			en = "Void Portal to Eredath",
+		},
+	},
+[415412] = {
+		readable = "Rift to Telogrus",
+		model = 1624366,
+		text = {
+			en = "Rift to Telogrus",
 		},
 	},
 [415584] = {
