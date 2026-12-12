@@ -71,7 +71,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 				}),
 				ach(63721),	-- The Labyrinth of Kindo'jan
 				ach(64118, {	-- The Labyrinth of Kindo'jan: One-Champion Army
-					timeline = { REMOVED_12_1_7 },
+					timeline = { REMOVED_12_2_0 },
 					groups = { title(802) },	-- Lone Raider <Name>
 				}),
 				ach(63727),	-- Treasures Upon Treasures (10 Oddities)
