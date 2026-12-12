@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "남은 항목을 얻는 데 필요한 예상 수량",	-- TODO: verify it.
 		pt = "Quantidade estimada necessária para obter as Coisas restantes",	-- TODO: verify it.
 		ru = "Примерно необходимо для покупки Не Собранных Штучек",
-		cn = "需要购买物品未收藏的事物",
+		cn = "获取剩余项目所需的预计数量",
 		tw = "需要購買物品未收藏的事物",
 	},
 })

@@ -97,9 +97,11 @@ local DUNGEONS_AND_DRAGONS = createHeader({
 	icon = 134153,
 	text = {
 		en = "Dungeons & Dragons",
+		cn = "龙与地下城",
 	},
 	description = {
 		en = "Special ingame items available alongside purchase of the D&D: World of Warcraft Ultimate or Collector Edition bundles.",
+		cn = "购买《D&D: World of Warcraft》终极版或典藏版礼包即可获得特别的游戏内物品。",
 	},
 });
 

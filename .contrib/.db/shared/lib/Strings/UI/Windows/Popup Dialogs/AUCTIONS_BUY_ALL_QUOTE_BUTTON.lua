@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "가격 확인",	-- TODO: verify it.
 		pt = "Obter preço",	-- TODO: verify it.
 		ru = "Узнать цену",	-- TODO: verify it.
-		cn = "获取价格",	-- TODO: verify it.
+		cn = "获取价格",
 		tw = "取得價格",	-- TODO: verify it.
 	},
 })

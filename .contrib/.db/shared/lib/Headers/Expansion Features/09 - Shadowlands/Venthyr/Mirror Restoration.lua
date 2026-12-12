@@ -11,7 +11,7 @@ MIRROR_RESTORATION = createHeader({
 		ko = "거울 복구 작업",
 		pt = "Restauração de espelho",
 		ru = "Восстановление зеркала",
-		cn = "破镜重圆",
+		cn = "修复传送镜",
 		tw = "破镜重圆",
 	},
 });

@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "비행 경로와 배 정류장을 추적하려면 이 옵션을 활성화하세요.\n\n수집하려면 각 대륙의 비행 조련사 / 배 관리인과 대화창을 여세요.\n\n참고: 위상 기술 때문에 해당 지점을 인정받으려면 지역의 다른 버전으로 위상을 전환해야 할 수 있습니다.",	-- TODO: verify it.
 		pt = "Ative esta opção para acompanhar rotas de voo e estações de balsa.\n\nPara coletá-las, abra o diálogo com o mestre de voo / de balsa em cada continente.\n\nOBSERVAÇÃO: Devido à tecnologia de fases, talvez você precise trocar de fase para as outras versões de uma zona para receber o crédito desses pontos de interesse.",	-- TODO: verify it.
 		ru = "Включите для отслеживания путей полётов и паромных станций.\n\nЧтобы *собрать* их, начните разговор с распорядителем полётов/паромной станции на каждом континенте.\n\nПримечание: Из-за технологии фазирования, Вам может потребоваться перейти в другую версию локации, чтобы засчитать эти достопримечательности.",
-		cn = "启用此选项以追踪飞行路径和飞艇。\n\n要收藏这些信息，请与每个大陆的飞行点/飞艇船长对话。\n\n注意：由于分阶段技术，你可能必须分阶段到区域的其他敌方，以获得这些兴趣点的开启。",
+		cn = "启用此选项以追踪飞行路线和渡船站。\n\n要收集这些项目，请在各大陆与飞行管理员或渡船管理员对话。\n\n注意：由于区域位面机制，你可能需要切换到该区域的其他版本，才能获得这些地点的完成记录。",
 		tw = "啟用此選項以追蹤飛行路線和飛艇。\n\n要收藏這些資訊，請與每個大陸的飛行點/飛艇船長對話。\n\n注意：由於分階段技術，你可能必須分階段到區域的其他敵方，以獲得這些興趣點的開啟。",
 	},
 })

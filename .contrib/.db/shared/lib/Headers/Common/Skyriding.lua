@@ -11,7 +11,7 @@ DRAGONRIDING_RACING = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		-- TODO: cn = "",
+		cn = "驭龙竞速",
 		tw = "馭天者競速",
 	},
 });

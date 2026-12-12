@@ -192,7 +192,7 @@ REAL_MONEY = createPhase({
 		ko = "배틀코인",
 		pt = "Saldo Battle.net",
 		ru = "Кошелек Battle.net",
-		cn = "战网点数",
+		cn = "真实货币",
 		tw = "Battle.net 點數",
 	},
 	description = {
@@ -347,7 +347,7 @@ ELITE_PVP_REQUIREMENT = createPhase({
 		-- ko = "",
 		-- pt = "",
 		ru = "ПвП Элита / Гладиатор",
-		cn = "PvP 精良/角斗士",
+		cn = "PvP 精英/角斗士",
 		tw = "PvP 精良/鬥士",
 	},
 	description = {
@@ -473,7 +473,7 @@ TEMP_MOP_LEGENDARY_CLOAK_PHASE = createPhase({
 		-- ko = "",
 		-- pt = "",
 		ru = "Это доступно только игрокам, которые выполнили цепочку квестов «Легендарный плащ» во время Mists of Pandaria или через BMAH.",
-		cn = "这仅适用于在《熊猫人之谜》完成传奇披风任务链、《熊猫人之谜：幻境新生》获取成就的玩家或通过黑市拍卖行获取。",
+		cn = "只有在《熊猫人之谜》期间完成传奇披风任务线，或在《熊猫人之谜：幻境新生》或黑市拍卖行取得传奇披风外观的玩家才能进入。",
 		tw = "這僅適用於在《潘達利亞之謎》完成傳奇披風任務鏈、《混搭再造：潘達利亞之謎》取得成就的玩家或通過黑市拍賣行獲得。",
 	},
 });
@@ -490,7 +490,7 @@ local defaultDescription = {
 	ko = "%s(%s)까지 사용할 수 없습니다.",
 	pt = "Isto não estava disponível até %s de %s.",
 	ru = "Это было недоступно до %s из %s.",
-	cn = "该功能直到 %s 的 %s 才可用。",
+	cn = "此内容自 %s（%s）开放后才可获取。",
 	tw = "該功能直到 %s 的 %s 才可用。",
 };
 local defaultLore = {
@@ -503,7 +503,7 @@ local defaultLore = {
 	ko = "%s(%s)이 서버에서 활성화된 경우 이 기능을 켜기만 하면 됩니다.",
 	pt = "Se %s de %s estiver ativo no seu servidor, basta ativar esta opção.",
 	ru = "Если %s из %s активен на вашем сервере, просто включите это.",
-	cn = "如果 %s 中的 %s 在您的服务器上处于活动状态，只需将其打开即可。",
+	cn = "如果你的服务器已开放 %s（%s），请开启此选项。",
 	tw = "如果 %s 中的 %s 在您的伺服器上處於啟用狀態，只需將其打開即可。",
 };
 -- #if ANYCLASSIC
@@ -587,11 +587,6 @@ tw = "",
 -- Phases for WoW Classic
 CurrentClassicExpansion = {
 	text = {
-		-- #if ANYCLASSIC
-		en = "WoW Classic",
-		-- #else
-		en = "Classic",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -600,7 +595,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		-- #if ANYCLASSIC
+		en = "WoW Classic",
+		cn = "经典怀旧服",
+		-- #else
+		en = "Classic",
 		cn = "经典旧世",
+		-- #endif
 		-- TODO: tw = "",
 	},
 };
@@ -664,7 +665,7 @@ PHASE_ONE_DIREMAUL = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这在 %s 的 %s 阶段发布时可用了。",
+		cn = "此内容自 %s（%s）阶段开放后即可获取。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -741,7 +742,7 @@ PHASE_THREE = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "包含黑翼之巢和完成的雷霆之怒。",
+		cn = "开放了黑翼之巢，并使玩家能够完成雷霆之怒的任务。",
 		-- TODO: tw = "",
 	},
 });
@@ -811,7 +812,7 @@ PHASE_FIVE = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "包含安其拉，其前身举办了一场独特的开幕活动。",
+		cn = "开放了安其拉，在此之前有一场独特的开门活动。",
 		-- TODO: tw = "",
 	},
 });
@@ -991,7 +992,7 @@ PHASE_FIVE_CATCH_UP = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "如果追赶模式可用，只需将其打开即可。",
+		cn = "如果追赶装备已可获取，请开启此选项。",
 		-- TODO: tw = "",
 	},
 });
@@ -1023,7 +1024,7 @@ PHASE_SIX = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "包含纳克萨玛斯，它以天灾入侵为标志。",
+		cn = "天灾入侵揭开了纳克萨玛斯开放的序幕。",
 		-- TODO: tw = "",
 	},
 });
@@ -1290,7 +1291,7 @@ SOD_PHASE_ONE = createClassicPhaseForSOD({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "包含黑石深渊团队副本、灰谷世界 PvP，等级上限为25级。",
+		cn = "开放了黑暗深渊团队副本和灰谷世界 PvP，等级上限为 25 级。",
 		-- TODO: tw = "",
 	},
 });
@@ -1482,7 +1483,7 @@ SOD_PHASE_SEVEN = createClassicPhaseForSOD({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "包括纳克萨玛斯和新的卡拉赞地牢地下城",
+		cn = "开放了纳克萨玛斯和全新的卡拉赞墓穴地下城。",
 		-- TODO: tw = "",
 	},
 });
@@ -1566,11 +1567,6 @@ PHASE_SIX_SILITHYST = SOD_PHASE_SEVEN;	-- TODO: Confirm this.
 -- TBC Classic Phases
 CurrentClassicExpansion = {
 	text = {
-		-- #if ANYCLASSIC
-		en = "TBC Classic",
-		-- #else
-		en = "The Burning Crusade",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -1579,7 +1575,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		-- #if ANYCLASSIC
+		en = "TBC Classic",
+		cn = "燃烧的远征怀旧服",
+		-- #else
+		en = "The Burning Crusade",
 		cn = "燃烧的远征",
+		-- #endif
 		-- TODO: tw = "",
 	},
 };
@@ -1693,7 +1695,7 @@ TBC_PHASE_TWO = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "包含毒蛇神殿洞穴、风暴要塞：眼睛和迅捷德鲁伊飞行形态。",
+		cn = "开放了毒蛇神殿、风暴要塞：风暴之眼，以及德鲁伊的迅捷飞行形态。",
 		-- TODO: tw = "",
 	},
 });
@@ -1726,7 +1728,7 @@ TBC_PHASE_TWO_OGRILA = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在 TBC 经典版中，加入奥格瑞拉阵营后即可获得此功能。",
+		cn = "此内容随《燃烧的远征》怀旧服的奥格瑞拉阵营开放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -1772,7 +1774,7 @@ TBC_PHASE_TWO_SKYGUARD = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在 TBC 经典版中，天空卫队阵营提供了这项功能。",
+		cn = "此内容随《燃烧的远征》怀旧服的天空卫队阵营开放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -1819,7 +1821,7 @@ TBC_PHASE_THREE = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "除了绝大多数的终局日常/阵营内容外，还包括海加尔山峰和黑暗神殿。",
+		cn = "开放了海加尔山之战、黑暗神殿，以及绝大多数满级日常任务和阵营内容。",
 		-- TODO: tw = "",
 	},
 });
@@ -1852,7 +1854,7 @@ TBC_PHASE_THREE_NETHERWING = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在 TBC 经典版中，加入灵翼之龙阵营后即可获得此功能。",
+		cn = "此内容随《燃烧的远征》怀旧服的灵翼之龙阵营开放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2344,11 +2346,6 @@ TBC_PHASE_FIVE_SCOURGE_INVASION = createClassicPhase({
 -- Wrath Classic Phases
 CurrentClassicExpansion = {
 	text = {
-		-- #if ANYCLASSIC
-		en = "Wrath Classic",
-		-- #else
-		en = "Wrath of the Lich King",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -2357,7 +2354,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		-- #if ANYCLASSIC
+		en = "Wrath Classic",
+		cn = "巫妖王之怒怀旧服",
+		-- #else
+		en = "Wrath of the Lich King",
 		cn = "巫妖王之怒",
+		-- #endif
 		-- TODO: tw = "",
 	},
 };
@@ -2510,7 +2513,7 @@ WRATH_PHASE_TWO_HAMMERPRIO = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "由于这把锤子的独特性，以及优先级并非总是优先给予收藏者而非热衷竞技者，克里夫决定目前设置一个筛选器来减少公会内的纷争，此举是恰当的。\n\n这个筛选器在《大灾变》预补丁之后将默认开启。\n\n如果你确实拥有这把锤子的优先获取权，直接打开此项即可。",
+		cn = "由于这把锤子的独特性，以及优先级并非总是优先给予收藏者而非热衷竞技者，克里夫决定目前设置一个筛选器来减少公会内的纷争，此举是恰当的。\n\n这个筛选器在《大地的裂变》前夕补丁之后将默认开启。\n\n如果你确实拥有这把锤子的优先获取权，直接打开此项即可。",
 		-- TODO: tw = "",
 	},
 });
@@ -2606,7 +2609,7 @@ WRATH_PHASE_FOUR_SHADOWMOURNE = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "获取影之哀伤者可将其提供给尚未拥有该物品的玩家。",
+		cn = "影之哀伤的持有者，为所有还没有这把武器的人感到哀伤。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2741,7 +2744,7 @@ WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这在《巫妖王之怒》怀旧服期间，随着 “元素动乱（大灾变预补丁事件）” 的发布而推出。",
+		cn = "这在《巫妖王之怒》怀旧服期间，随着 “元素动乱（大地的裂变前夕事件）” 的发布而推出。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2762,11 +2765,6 @@ WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 -- Cataclysm Classic Phases
 CurrentClassicExpansion = {
 	text = {
-		-- #if ANYCLASSIC
-		en = "Cataclysm Classic",
-		-- #else
-		en = "Cataclysm",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -2775,7 +2773,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		-- #if ANYCLASSIC
+		en = "Cataclysm Classic",
+		cn = "大地的裂变怀旧服",
+		-- #else
+		en = "Cataclysm",
 		cn = "大地的裂变",
+		-- #endif
 		-- TODO: tw = "",
 	},
 };
@@ -2839,7 +2843,7 @@ CATA_PHASE_RISE_OF_THE_ZANDALARI = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在《大灾变》经典服“赞达拉的崛起”内容推出之前，这些是无法获取/使用的。 "
+		cn = "在《大地的裂变》怀旧服“赞达拉的崛起”内容推出之前，这些是无法获取/使用的。 "
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2885,7 +2889,7 @@ CATA_PHASE_MOLTEN_FRONT = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在《大灾变》经典服中，直到熔火前线开放，这个才可用。",
+		cn = "在《大地的裂变》怀旧服中，直到熔火前线开放，这个才可用。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2930,7 +2934,7 @@ CATA_PHASE_RAGE_OF_THE_FIRELANDS = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在《大灾变》经典服中，直到火焰的愤怒内容上线，这个才可用。",
+		cn = "在《大地的裂变》怀旧服中，直到火焰的愤怒内容上线，这个才可用。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2975,7 +2979,7 @@ CATA_PHASE_HOUR_OF_TWILIGHT = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在《大灾变》经典服中，直到 “暮光审判”（版本更新）时，这个才可用。",
+		cn = "在《大地的裂变》怀旧服中，直到 “暮光审判”（版本更新）时，这个才可用。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2996,11 +3000,6 @@ CATA_PHASE_HOUR_OF_TWILIGHT = createClassicPhase({
 -- Mists of Pandaria Classic Phases
 CurrentClassicExpansion = {
 	text = {
-		-- #if ANYCLASSIC
-		en = "Mists of Pandaria Classic",
-		-- #else
-		en = "Mists of Pandaria",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -3009,7 +3008,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		-- #if ANYCLASSIC
+		en = "Mists of Pandaria Classic",
+		cn = "熊猫人之谜怀旧服",
+		-- #else
+		en = "Mists of Pandaria",
 		cn = "熊猫人之谜",
+		-- #endif
 		-- TODO: tw = "",
 	},
 };
@@ -3478,7 +3483,7 @@ MOP_PHASE_SIEGE_OF_ORGRIMMAR = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "包含围攻奥格瑞玛和永恒岛。",
+		cn = "包含决战奥格瑞玛和永恒岛。",
 		-- TODO: tw = "",
 	},
 });
@@ -3503,7 +3508,7 @@ MOP_PHASE_SIEGE_OF_ORGRIMMAR_CELESTIAL_DUNGEONS = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "天神地下城（围攻奥格瑞玛）",
+		cn = "天神地下城（决战奥格瑞玛）",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -3516,7 +3521,7 @@ MOP_PHASE_SIEGE_OF_ORGRIMMAR_CELESTIAL_DUNGEONS = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "包含用于天神地下城的围攻奥格瑞玛随机团队副本装备。",
+		cn = "天神地下城新增了决战奥格瑞玛的随机团队难度装备。",
 		-- TODO: tw = "",
 	},
 });
@@ -3524,11 +3529,6 @@ MOP_PHASE_SIEGE_OF_ORGRIMMAR_CELESTIAL_DUNGEONS = createClassicPhase({
 -- Warlords of Draenor Classic Phases
 CurrentClassicExpansion = {
 	text = {
-		-- #if ANYCLASSIC
-		en = "WOD Classic",
-		-- #else
-		en = "Warlords of Draenor",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -3537,7 +3537,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		-- #if ANYCLASSIC
+		en = "WOD Classic",
+		cn = "德拉诺之王怀旧服",
+		-- #else
+		en = "Warlords of Draenor",
 		cn = "德拉诺之王",
+		-- #endif
 		-- TODO: tw = "",
 	},
 };
@@ -3549,11 +3555,6 @@ WOD_PHASE_THREE = 62;
 -- Legion Classic Phases
 CurrentClassicExpansion = {
 	text = {
-		-- #if ANYCLASSIC
-		en = "Legion Classic",
-		-- #else
-		en = "Legion",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -3562,7 +3563,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		-- #if ANYCLASSIC
+		en = "Legion Classic",
+		cn = "军团再临怀旧服",
+		-- #else
+		en = "Legion",
 		cn = "军团再临",
+		-- #endif
 		-- TODO: tw = "",
 	},
 };
@@ -3574,11 +3581,6 @@ LEGION_PHASE_THREE = 72;
 -- Battle for Azeroth Phases
 CurrentClassicExpansion = {
 	text = {
-		-- #if ANYCLASSIC
-		en = "BFA Classic",
-		-- #else
-		en = "Battle for Azeroth",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -3587,7 +3589,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		-- #if ANYCLASSIC
+		en = "BFA Classic",
+		cn = "争霸艾泽拉斯怀旧服",
+		-- #else
+		en = "Battle for Azeroth",
 		cn = "争霸艾泽拉斯",
+		-- #endif
 		-- TODO: tw = "",
 	},
 };
@@ -3599,11 +3607,6 @@ BFA_PHASE_THREE = 82;
 -- Shadowlands Phases
 CurrentClassicExpansion = {
 	text = {
-		-- #if ANYCLASSIC
-		en = "Shadowlands Classic",
-		-- #else
-		en = "Shadowlands",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -3612,7 +3615,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		-- #if ANYCLASSIC
+		en = "Shadowlands Classic",
+		cn = "暗影国度怀旧服",
+		-- #else
+		en = "Shadowlands",
 		cn = "暗影国度",
+		-- #endif
 		-- TODO: tw = "",
 	},
 };
@@ -3624,11 +3633,6 @@ SL_PHASE_THREE = 92;
 -- Dragonflight Phases
 CurrentClassicExpansion = {
 	text = {
-		-- #if ANYCLASSIC
-		en = "Dragonflight Classic",
-		-- #else
-		en = "Dragonflight",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -3637,7 +3641,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		-- #if ANYCLASSIC
+		en = "Dragonflight Classic",
+		cn = "巨龙时代怀旧服",
+		-- #else
+		en = "Dragonflight",
 		cn = "巨龙时代",
+		-- #endif
 		-- TODO: tw = "",
 	},
 };
@@ -3649,11 +3659,6 @@ DF_PHASE_THREE = 102;
 -- The War Within Phases
 CurrentClassicExpansion = {
 	text = {
-		-- #if ANYCLASSIC
-		en = "TWW Classic",
-		-- #else
-		en = "The War Within",
-		-- #endif
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -3662,7 +3667,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		-- #if ANYCLASSIC
+		en = "TWW Classic",
+		cn = "地心之战怀旧服",
+		-- #else
+		en = "The War Within",
 		cn = "地心之战",
+		-- #endif
 		-- TODO: tw = "",
 	},
 };
@@ -3698,7 +3709,7 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "无限是《魔兽世界》的一个新版本，发生在名为“Azeroth Forever”的新世界中。它包含了新的区域、地下城、团本和一个新的故事情节，延续了原版游戏的故事。",
+		cn = "无限是《魔兽世界》的一个新版本，舞台是名为 Azeroth Forever 的新世界。这个版本包含新区域、地下城、团队副本，以及延续原版游戏的全新故事线。",
 		tw = "永恆是《魔獸世界》的一個新版本，發生在名為“Azeroth Forever”的新世界中。它包含新的區域、地下城、團隊副本和一個新的故事情節，延續了原版遊戲的故事。",
 	},
 };
@@ -3718,7 +3729,7 @@ FOREVER_PHASE_ONE = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "封測阶段1",
+		cn = "Beta 测试第1阶段",
 		tw = "封測第1階段",
 	},
 	lore = {
@@ -3751,7 +3762,7 @@ FOREVER_PHASE_TWO = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "封測阶段2",
+		cn = "Beta 测试第2阶段",
 		tw = "封測第2階段",
 	},
 	lore = {

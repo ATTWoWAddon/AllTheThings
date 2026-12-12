@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "희귀 대상 지정 매크로",	-- TODO: verify it.
 		pt = "Macro para alvejar raros",	-- TODO: verify it.
 		ru = "Макрос выбора редких целей",	-- TODO: verify it.
-		cn = "稀有目标宏",	-- TODO: verify it.
+		cn = "稀有目标宏",
 		tw = "稀有目標巨集",	-- TODO: verify it.
 	},
 })

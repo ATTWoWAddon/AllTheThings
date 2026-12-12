@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "최대 보유 수",	-- TODO: verify it.
 		pt = "Cópias máximas",	-- TODO: verify it.
 		ru = "Макс. экземпляров",	-- TODO: verify it.
-		cn = "最大数量",	-- TODO: verify it.
+		cn = "最大数量",
 		tw = "最大數量",	-- TODO: verify it.
 	},
 })

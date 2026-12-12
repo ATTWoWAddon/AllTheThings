@@ -10,7 +10,7 @@ createLocalizationString({
 		fr = [[~"Ils sont débloqués par personnage et ne sont actuellement pas partagés sur l’ensemble de votre compte. Si une personne de chez Blizzard lit ceci, ce serait vraiment bien si vous les rendiez à l'échelle du compte. Vous devez rafraîchir manuellement l’addon via " .. SHIFT_KEY_TEXT .. " + clic sur l’en-tête pour que ce soit détecté."]],
 		pt = [[~"Estes são desbloqueados por personagem e não são atualmente compartilhados pela conta. Se alguém da Blizzard está lendo isso, seria muito interessante se fizesse isso em toda a conta.\n\nVocê precisa manualmente atualizar o addon apertando " .. SHIFT_KEY_TEXT .. " e clicando no cabeçalho para isso ser detectado."]],
 		ru = [[~"Эти Штучки открываются на каждом персонаже отдельно и на данный момент не распределяются на Вашу учётную запись. Если кто-нибудь из Blizzard читает это, будет просто шикарно, если Вы сделаете их на весь аккаунт.\n\nВы должны вручную обновить коллекцию через " .. SHIFT_KEY_TEXT .. " клик по заголовку, чтобы засчитать эту Штучку."]],
-		cn = [[~"这些是按角色解锁且目前尚未在战网中共享。如果暴雪有人在看，如果能把这些战网共享的话那就太好了。\n\n必须通过 " .. SHIFT_KEY_TEXT .. "点击要检测的标题手动刷新插件。"]],
+		cn = [[~"这些项目按角色解锁，目前不会在账号内共享。如果暴雪有人看到，希望你们能让它们账号通用。\n\n你必须按住 " .. SHIFT_KEY_TEXT .. " 并点击标题，手动刷新插件，才能检测到这些项目。"]],
 		tw = [[~"這些是按角色解鎖且目前尚未在戰隊中共享。如果暴雪有人在看，如果能把這些戰隊共享的話那就太好了。\n\n必須通過 " .. SHIFT_KEY_TEXT .. "點擊要檢測的標題手動刷新插件。"]],
 	},
 })

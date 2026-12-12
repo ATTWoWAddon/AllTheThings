@@ -421,7 +421,7 @@ local WARCRAFT_III_REFORGED_SPOILS_OF_WAR = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这些奖励是提供给购买了魔兽争霸III战争嘉奖版的玩家的。",
+		cn = "这些奖励是提供给购买了魔兽争霸III：重制版战争嘉奖版的玩家的。",
 		tw = "這些獎勵是提供給購買了魔獸爭霸III：淬鍊重生 - 數位戰利版的玩家的。",
 	},
 });

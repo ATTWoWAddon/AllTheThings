@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Ctrl + Right Click to reverse the order",
+		cn = "Ctrl + 右键单击可反转排序顺序",
 	},
 })

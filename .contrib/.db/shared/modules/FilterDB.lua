@@ -24,6 +24,7 @@ for filterID,filterData in pairs({
 			en = WOWAPI_GetItemSubClassInfo(4,5),
 			-- #else
 			en = "Cosmetic",
+			cn = "装饰品",
 			-- #endif
 		},
 	},
@@ -254,6 +255,7 @@ for filterID,filterData in pairs({
 			en = WOWAPI_GetItemSubClassInfo(2,9),
 			-- #else
 			en = "Warglaives",
+			cn = "战刃",
 			-- #endif
 		},
 	},
@@ -421,6 +423,7 @@ for filterID,filterData in pairs({
 			en = [[~INVTYPE_PROFESSION_GEAR]],
 			-- #else
 			en = "Profession Equipment",
+			cn = "专业装备",
 			-- #endif
 		},
 	},
@@ -551,6 +554,7 @@ for filterID,filterData in pairs({
 		constant = "MUSIC_ROLLS",
 		text = {
 			en = [[~ENABLE_MUSIC.." "..ROLL]],
+			cn = "乐谱",
 		},
 	},
 	[109] = {
@@ -606,6 +610,7 @@ for filterID,filterData in pairs({
 			en = WOWAPI_GetItemSubClassInfo(13,0),
 			-- #else
 			en = "Mount Equipment",
+			cn = "坐骑装备",
 			-- #endif
 		},
 	},

@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "계승품 해금 여부와 각 강화 단계를 추적하려면 이 옵션을 활성화하세요.\n\n형상이 연결된 계승품은 형상 필터로 걸러집니다. (형상을 꺼도 계승품 자체는 계속 표시됩니다)\n\n계승품 등급으로 표시되는 일부 아이템은 평판 상승에도 도움이 되며, 평판 필터로 걸러낼 수 있습니다.",	-- TODO: verify it.
 		pt = "Ative esta opção para acompanhar se você desbloqueou uma Herança e seus respectivos Níveis de Aprimoramento.\n\nHeranças que têm uma Aparência associada são filtradas pelo filtro de Aparências. (desativar as aparências ainda mostrará a própria Herança)\n\nAlguns itens que aparecem com qualidade de herança também ajudam a aumentar reputações e podem ser filtrados pelo filtro de Reputações.",	-- TODO: verify it.
 		ru = "Включите для отслеживания разблокирования Наследства и его соответствующих Уровней Улучшения.\n\nНаследство, которое ассоциируется с Облком, фильтруется фильтром Обликов. (отключение обликов всё также отобразит Наследство)\n\nНекоторые предметы, имеющие качество Наследства, также помогают улучшать репутации и могут быть отфильтрованы фильтром Репутации.",
-		cn = "启用此选项可追踪你是否已解锁传家宝及其各自的升级级别。\n\n具有相关外观的传家宝将通过外观过滤进行过滤。（关闭外观仍将显示传家宝本身）\n\n一些出现史诗品质的商品也有助于提升声望，可以通过声望过滤进行过滤。",
+		cn = "启用此选项以追踪你是否已解锁传家宝及其各级升级。\n\n具有对应外观的传家宝会通过外观筛选条件进行筛选。（关闭外观追踪仍会显示传家宝本身。）\n\n某些显示为传家宝品质的物品也能提高声望，可使用声望筛选条件筛选。",
 		tw = "啟用此選項可追蹤你是否已解鎖傳家寶及其各自的升級級別。\n\n具有相關外觀的傳家寶將通過外觀篩選進行篩選。（關閉外觀仍將顯示傳家寶本身）\n\n一些出現史詩品質的商品也有助於提升聲望，可以通過聲望篩選進行篩選。",
 	},
 })

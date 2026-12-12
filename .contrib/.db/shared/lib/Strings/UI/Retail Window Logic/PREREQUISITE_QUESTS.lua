@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "이것을 얻으려면 먼저 수락하거나 완료해야 하는 선행 퀘스트가 있습니다:",	-- TODO: verify it.
 		pt = "Há missões pré-requisito que devem ser aceitas ou concluídas antes que isto possa ser obtido:",	-- TODO: verify it.
 		ru = "Есть предшествующие задания, которые должны быть выполнены перед получением:",
-		cn = "必须先完成一些前置任务才有可能获得：",
+		cn = "获取此项目之前，必须先接取或完成以下前置任务：",
 		tw = "必須先完成一些前置任務才有可能獲得：",
 	},
 })

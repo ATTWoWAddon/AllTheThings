@@ -12,7 +12,7 @@ BONUS_ROLL = createHeader({
 		ko = "보너스 롤",
 		pt = "Rolo de Bônus",
 		ru = "Бонусный бросок",
-		cn = "额外奖励",
+		cn = "额外拾取",
 		tw = "額外擲骰",
 	},
 });

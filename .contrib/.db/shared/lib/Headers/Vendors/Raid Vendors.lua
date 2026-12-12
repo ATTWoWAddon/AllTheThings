@@ -11,7 +11,7 @@ RAID_FINDER_VENDOR = createHeader({
 		ko = "공격대 찾기 상인",
 		pt = "Comerciante de Localizador de Raides",
 		ru = "Награды за поиск рейда",
-		cn = "随机副本商人",
+		cn = "随机团队商人",
 		tw = "隨機團隊商人",
 	},
 });
@@ -28,7 +28,7 @@ local RAID_FLEXIBLE_VENDOR = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "灵活供应商",
+		cn = "弹性模式商人",
 		tw = "彈性模式商人",
 	},
 });

@@ -31,7 +31,7 @@ UNIQUE_APPEARANCE = createHeader({
 		ko = "이 아이템은 독특한 외형을 가지고 있습니다. 외형을 획득하려면 이 아이템을 특별히 수집해야 합니다.",
 		pt = "Este item tem uma aparência única. Você deve coletar este item especificamente para ganhar a aparência.",
 		ru = "Этот предмет имеет Уникальный Облик. Вы должны получить именно этот предмет для открытия Облика.",
-		cn = "此列表中的物品是独特外观。你必须专门收藏这个物品以获得外观。",
+		cn = "这件物品拥有独特的外观。必须收集这件物品本身才能获得该外观。",
 		tw = "此物品具有獨特外觀。必須取得這件物品本身，才能收藏該外觀。",
 	},
 });

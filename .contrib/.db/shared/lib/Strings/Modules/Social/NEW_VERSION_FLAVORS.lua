@@ -90,7 +90,7 @@ addVersionFlavor({
 	ko = "안 그러면 전투 애완동물들이 노조를 결성할 거예요.",	-- TODO: verify it.
 	pt = "ou seus mascotes de batalha vão formar um sindicato.",	-- TODO: verify it.
 	ru = "или ваши боевые питомцы создадут профсоюз.",	-- TODO: verify it.
-	cn = "否则你的战斗宠物就要成立公会了！",
+	cn = "否则你的战斗宠物就要成立工会了！",
 	tw = "否則你的戰鬥寵物要成立工會了。",
 });
 --[[

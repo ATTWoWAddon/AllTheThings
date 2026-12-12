@@ -2173,7 +2173,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 					ko = "그리즈비와 대화",
 					pt = "Fale com o Grizzby",
 					ru = "Поговорите с Grizzby",
-					cn = "与灰熊交谈",
+					cn = "与格里兹比交谈",
 					tw = "與 Grizzby 交談",	-- TODO: verify it.
 				},
 			}), {
@@ -2195,7 +2195,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 					ko = "노라와 대화",
 					pt = "Fale com o N'ora",
 					ru = "Поговорите с Н'ора",
-					cn = "与奈奥拉谈",
+					cn = "与奈奥拉交谈",
 					tw = "與 N'ora 交談",	-- TODO: verify it.
 				},
 			}), {

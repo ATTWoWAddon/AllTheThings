@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "현상금 목록 자동 열기",	-- TODO: verify it.
 		pt = "Abrir a Lista de Recompensas Automaticamente",	-- TODO: verify it.
 		ru = "Авто Открывать Список Пропаж",
-		cn = "自动打开奖励列表",
+		cn = "自动打开悬赏列表",
 		tw = "自動打開獎勵列表",
 	},
 })

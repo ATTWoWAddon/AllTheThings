@@ -15,7 +15,7 @@ createLocalizationString({
 		pt = "Pilotagem de Dragão",	-- TODO: verify it.
 		ru = "Полеты на драконах",	-- TODO: verify it.
 		ko = "용조련",	-- TODO: verify it.
-		cn = "驭空术",
+		cn = "驭龙术",
 		tw = "天空騎術",
 		-- #endif
 	},

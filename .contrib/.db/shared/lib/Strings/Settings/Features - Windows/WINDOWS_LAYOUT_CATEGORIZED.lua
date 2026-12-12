@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Categorized",
+		cn = "分类",
 	},
 })

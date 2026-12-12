@@ -30,7 +30,7 @@ UI_BOUNTY_WINDOW = createHeader({
 		ko = "이 목록에는 ATT Discord에서 Blizzard가 아직 수정하지 않은 버그로 보고한 얻을 수 없는 항목이 포함되어 있습니다.\n\n참고: 가시성을 위해 이 목록 내에서 모든 필터는 무시됩니다. 거대한 불을 뿜는 용이 아닌 부주의로 인해 게임에서 제거된 아이템만 이 목록에 있습니다.\n\n블리자드 개발자 여러분께: 아래 나열된 아이템과 만남을 수정해 주세요.",
 		pt = "Esta lista contém itens inacessíveis que o ATT Discord relatou como bugs que a Blizzard ainda não corrigiu.\n\nNOTA: Todos os filtros são ignorados nesta lista para visibilidade. Apenas itens removidos do jogo por negligência, em vez de um gigantesco dragão cuspidor de fogo, estão presentes nesta lista.\n\nPara os desenvolvedores da Blizzard: Corrijam os itens e encontros listados abaixo.",
 		ru = "Этот список содержит Недоступные предметы, что Дискорд ATT сообщил как ошибки, которые Blizzard ещё не исправили.\n\nВНИМАНИЕ: Все фильтры игнорируются в данном списке для видимости. Только предметы, удалённые из игры из-за халатности, но не из-за гигантского огнедышащего дракона, перечислены в данном списке.\n\nК разработчикам Blizzard: Пожалуйста, почините предметы и события, перечисленные ниже.",
-		cn = "此列表包含 ATT Discord 报告的无法获取的物品，这些物品是暴雪尚未修复的错误。\n\n注意：在此列表中忽略所有过滤器以获得可见性。此列表中仅显示因疏忽而从游戏中移除的物品。\n\n致暴雪开发者：请修复下面列出的物品和事件。",
+		cn = "这份清单列出了 ATT Discord 社群已报告、但暴雪尚未修复的无法获取物品。\n\n注意：清单会忽略所有过滤条件，以便查看。这里只收录因疏忽而被移除的物品，被巨大喷火龙摧毁的物品除外。\n\n致暴雪开发者：请修复下列物品和首领战。",
 		tw = "此清單列出 ATT Discord 回報為錯誤、且暴雪尚未修正的無法取得物品。\n\n注意：為了方便查看，此清單會忽略所有篩選條件。清單只收錄因疏失而從遊戲中移除的物品，不包含被巨大噴火龍摧毀的物品。\n\n致暴雪開發人員：請修正下列物品與遭遇。",
 	},
 });

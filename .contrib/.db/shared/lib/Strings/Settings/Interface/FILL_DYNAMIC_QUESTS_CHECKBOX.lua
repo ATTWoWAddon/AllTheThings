@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "동적 퀘스트 채우기",	-- TODO: verify it.
 		pt = "Preencher Missões Dinâmicas",	-- TODO: verify it.
 		ru = "Считать Валюту собираемой",
-		cn = "显示可回收成本组",
+		cn = "填充动态任务内容",
 		tw = "顯示可回收成本組",
 	},
 })

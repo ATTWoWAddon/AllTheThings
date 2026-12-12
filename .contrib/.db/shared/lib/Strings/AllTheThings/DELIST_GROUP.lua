@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "파티 목록 해제",	-- TODO: verify it.
 		pt = "Remover Grupo da Lista",	-- TODO: verify it.
 		ru = "Отписать Группу",
-		cn = "群组除名",
+		cn = "取消队伍招募",
 		tw = "群組除名",
 	},
 })

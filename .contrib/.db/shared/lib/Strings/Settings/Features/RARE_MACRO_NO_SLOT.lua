@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "빈 계정 매크로 칸이 없습니다.",	-- TODO: verify it.
 		pt = "Nenhum espaço livre para macros de conta.",	-- TODO: verify it.
 		ru = "Нет свободного места для общих макросов.",	-- TODO: verify it.
-		cn = "没有空余的账号通用宏栏位。",	-- TODO: verify it.
+		cn = "没有空余的账号通用宏栏位。",
 		tw = "沒有空的帳號通用巨集欄位。",	-- TODO: verify it.
 	},
 })

@@ -911,7 +911,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						-- TODO: ko = "",
 						-- TODO: pt = "",
 						-- TODO: ru = "",
-						cn = "哈提的后裔",
+						cn = "哈提的后续故事",
 						tw = "Hati's Aftermath",	-- TODO: verify it.
 					},
 				}), {

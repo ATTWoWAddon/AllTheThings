@@ -1380,7 +1380,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					ko = "로물루스 형제와 대화하세요",
 					pt = "Fale com o Irmão Romulus",
 					ru = "Поговорите с Брат Ромул",
-					cn = "与罗穆卢斯修士交谈",
+					cn = "与罗姆鲁斯修士交谈",
 					tw = "與 Brother Romulus 交談",	-- TODO: verify it.
 				},
 			}), {

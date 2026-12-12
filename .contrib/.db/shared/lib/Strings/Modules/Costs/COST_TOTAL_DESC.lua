@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "최상위 그룹 내 모든 항목을 얻거나 구매하는 데 필요한 것을 시각적으로 정리해 보여줍니다.\n\n참고: 현재 재료/제조법 요구 사항은 포함되지 않습니다!",	-- TODO: verify it.
 		pt = "Contém o detalhamento visual do que é necessário para obter ou comprar todas as Coisas dentro do grupo de nível superior.\n\nObs.: No momento não inclui requisitos de Reagentes/Receitas!",	-- TODO: verify it.
 		ru = "Содержит визуальную справку о предметах, необходимых для покупки или получения всех Штучек в группе.\n\nЗаметка: На данный момент без учёта Реагентов/Рецептов!",
-		cn = "其中包含获取或购买顶级分组内所有物品所需的直观分类。\n\n注意：目前不包括药剂/配方需求！",
+		cn = "此处列出了获取或购买最上层分组内所有项目所需的各项成本。\n\n注意：目前不包括材料或配方需求！",
 		tw = "其中包含獲得或購買頂級分組內所有物品所需的直觀分類。\n\n注意：目前不包括藥劑/配方需求！",
 	},
 })

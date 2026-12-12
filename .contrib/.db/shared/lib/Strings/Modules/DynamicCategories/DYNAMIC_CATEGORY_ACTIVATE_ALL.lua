@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Activate All",
+		cn = "全部启用",
 	},
 })

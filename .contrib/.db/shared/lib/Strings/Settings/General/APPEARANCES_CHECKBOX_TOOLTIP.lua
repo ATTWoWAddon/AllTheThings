@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "형상 획득을 추적하려면 이 옵션을 활성화하세요.\n\n참고: 이 옵션을 비활성화하면 모든 축하 효과와 획득 처리도 꺼집니다. 중요한 그룹 콘텐츠 중 렉을 막는 용도로 쓸 수 있지만, 다시 켜면 계산을 한 번 수행해야 한다는 점을 기억하세요.",	-- TODO: verify it.
 		pt = "Ative esta opção para acompanhar a obtenção de aparências.\n\nOBSERVAÇÃO: Desativar esta opção também desativa todas as comemorações e a lógica de obtenção. Você pode usar esta opção para evitar picos de lag durante conteúdo de grupo importante, mas lembre-se de que o cálculo precisará ser feito quando for reativada.",	-- TODO: verify it.
 		ru = "Включите для отслеживания получения обликов.\n\nПримечание: Отключение данной опции также отключит все фанфары и рассчёты о получении. Вы можете отключить для избежания лагов во время занятия важным групповым контентом, но держите в уме, что рассчёты будут произведены при обратном включении.",
-		cn = "启用此选项可追踪外观获取。\n\n注意：禁用此选项也会禁用所有采集逻辑，你可以使用此切换来防止在执行重要组内容时出现延迟，请牢记，重新启用后将需要进行计算。",
+		cn = "启用此选项以追踪外观获取情况。\n\n注意：禁用后也会禁用所有获取提示和获取逻辑。你可以借此避免重要团队内容中出现瞬间卡顿，但重新启用后仍需执行计算。",
 		tw = "啟用此選項可追蹤外觀獲得。\n\n注意: 停用此選項也會停用所有採集邏輯，你可以使用此切換來防止在執行重要組內容時出現延遲，請牢記，重新啟用後將需要進行計算。",
 	},
 })

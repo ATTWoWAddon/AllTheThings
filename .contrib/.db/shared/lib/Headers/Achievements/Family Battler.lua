@@ -11,7 +11,7 @@ FAMILY_BATTLER = createHeader({
 		ko = "모든 애완동물의 용사",
 		pt = "Batalha familiar",
 		ru = "Укротитель питомцев",
-		cn = "全谱系宠物斗士",
+		cn = "全谱系战魔",
 		tw = "的家族對戰者",
 	},
 });

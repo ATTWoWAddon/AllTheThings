@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Ctrl + Shift + Right Click to list the quests by name",
+		cn = "Ctrl + Shift + 右键单击以按名称列出任务",
 	},
 })

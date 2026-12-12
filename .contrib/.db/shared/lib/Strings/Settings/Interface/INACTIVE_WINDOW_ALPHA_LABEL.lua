@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "비활성 창 투명도",	-- TODO: verify it.
 		pt = "Opacidade da Janela Inativa",	-- TODO: verify it.
 		ru = "Прозрачность неактивных окон",	-- TODO: verify it.
-		cn = "非活动窗口透明度",
+		cn = "非活动窗口不透明度",
 		tw = "非作用中視窗不透明度",
 	},
 })

@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "계정의 전문 기술로 아이템을 제작하는 데 사용할 수 있는 모든 아이템입니다.",	-- TODO: verify it.
 		pt = "Todos os itens que podem ser usados para criar um item com uma profissão da sua conta.",	-- TODO: verify it.
 		ru = "Все предметы, что могут быть использованы в создании предмета на Вашем аккаунте.",
-		cn = "所有你的战网上的专业制作的可以使用的物品。",
+		cn = "显示你的账号使用专业技能制作物品时所需的所有材料。",
 		tw = "所有你的戰隊上的專業製作的可以使用的物品。",
 	},
 })

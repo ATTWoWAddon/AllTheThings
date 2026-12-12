@@ -24,7 +24,7 @@ BURLY_BRAWL = createHeader({	-- Burly Brawl
 		ko = "누가 먼저 목표물을 두드렸는지에 상관없이 술에 취한 사람에게 마지막 타격을 가한 사람만 크레딧을 받습니다. 이에 대한 그룹 크레딧은 없습니다.",
 		pt = "Somente a pessoa que acertar o golpe final no bêbado receberá o crédito, independentemente de quem bateu primeiro no alvo. Não há crédito de grupo para isso.",
 		ru = "Зачет получит только тот, кто нанесет последний удар по пьяному, независимо от того, кто первым нанес удар по цели. Для этого не существует группового кредита.",
-		cn = "无论谁先击中目标，只有最终击中醉汉的人才会获得荣誉。对此没有团体信用。",
+		cn = "无论谁先攻击目标，只有对醉汉打出最后一击的人才能获得任务进度。队友无法共享进度。",
 		tw = "無論誰先攻擊目標，只有對醉漢造成最後一擊的人會取得此項目標的進度；此項目不提供團隊共同進度。",
 	},
 });

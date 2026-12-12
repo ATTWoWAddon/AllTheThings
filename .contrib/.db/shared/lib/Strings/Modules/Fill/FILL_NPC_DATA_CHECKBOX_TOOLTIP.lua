@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "특정 NPC의 관련 데이터(공통 우두머리 전리품, 전리품 등)를 모두 채우려면 이 옵션을 활성화하세요. 중복이 많이 생길 수 있지만, 해당 NPC에게서 얻을 수 있는 것이 필요할 때 그 NPC가 계속 표시되도록 하기 위한 옵션입니다.\n\n참고: 많은 희귀 몬스터가 공통 전리품을 공유하기 때문에, 용군단 야외 콘텐츠의 상당수는 정확성을 위해 이 설정이 활성화되어 있어야 합니다.\n\n기본값: 끄기",	-- TODO: verify it.
 		pt = "Ative esta opção se quiser preencher todos os dados relevantes de um determinado PNJ (Saques Comuns de Chefes, Saques etc.). Esta opção pode causar bastante duplicação, mas a ideia é que o PNJ continue visível se você precisar de algo disponível com ele.\n\nObs.: Muito do conteúdo ao ar livre de Dragonflight depende desta opção ativada para ser preciso, já que muitos Raros compartilham saques comuns.\n\nPadrão: Desativado",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите видеть все вложенные данные для существ (Общая добыча, Добыча, и т.п.) отображаемых в мини-списке. Эта опция может привести к значительному дублированию Штучек, но идея в том, чтоб существа оставались в мини-списке, как будто с них что-то ещё нужно.\n\nПо умолчанию: отключено",
-		cn = "如果希望在小列表中显示时将所有相关数据嵌套到给定的 NPC（常见首领掉落、掉落等），请启用此选项。此选项可能会导致大量重复，但其想法是该 NPC 将小列表中保持可见，就好像需要特定于该 NPC 的内容一样。\n\n默认：关闭",
+		cn = "启用此选项后，将为指定 NPC 填入所有相关数据（共同首领掉落、掉落物等）。这可能产生大量重复内容，但只要你需要该 NPC 可提供的物品，该 NPC 就会保持可见。\n\n注意：《巨龙时代》户外区域的许多稀有怪物共用掉落物，因此许多户外内容需要启用此设置才能准确显示。\n\n默认：关闭",
 		tw = "如果希望在小列表中顯示時將所有相關資料嵌套到給定的 NPC（常見首領掉落、掉落等），請啟用此選項。此選項可能會導致大量重複，但其想法是該 NPC 將在小列表中保持可見，就好像需要特定於該 NPC 的內容一樣。\n\n預設：關閉",
 	},
 })

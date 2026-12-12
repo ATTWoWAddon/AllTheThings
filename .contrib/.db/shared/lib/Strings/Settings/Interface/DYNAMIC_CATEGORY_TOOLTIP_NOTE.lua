@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "\n\n|cffff0000Applied right away|r",
+		cn = "\n\n|cffff0000立即生效|r",
 	},
 })
