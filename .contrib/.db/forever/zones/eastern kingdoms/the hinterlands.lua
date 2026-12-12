@@ -28,8 +28,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 		n(FACTIONS, {
 			faction(471, {	-- Wildhammer Clan
 				description =
-					"This faction gets removed completely with the TBC prepatch, so grinding this to Exalted makes no sense.\n\nYou can grind to 11999/12000 by just killing trolls and then you can *technically* grind to Exalted by turning in Troll Necklaces at a rate of 2 Reputation per 5 necklaces, but rather than encourage you to totally waste your life on a Reputation that gets ultimately removed from the game after the season is over, I'll artificially cap the goal in ATT to Revered.\n\nGodspeed.",
+					"Only Dwarves can earn this reputation in Forever; other Alliance races can turn in the Troll Necklace Bounty but get no reputation.\n\nYou can grind to 11999/12000 by just killing trolls and then you can *technically* grind to Exalted by turning in Troll Necklaces at a rate of 2 Reputation per 5 necklaces, so ATT caps the goal at Revered.\n\nGodspeed.",
 				minReputation = { 471, REVERED },	-- Wildhammer Clan, Revered.
+				races = { DWARF },
 				OnTooltip = [[function(t, tooltipInfo)
 					local reputation = t.reputation;
 					if reputation < 42000 then
