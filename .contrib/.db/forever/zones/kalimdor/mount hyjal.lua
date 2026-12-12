@@ -869,6 +869,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 							{ "i", 253341 },	-- Hyjal Owl Feather
 							{ "o", 577746 },	-- Hyjal Owl Nest
 						},
+						crs = {
+							249053,	-- Hyjal Owl
+							261914,	-- Tainted Hyjal Owl
+						},
 						coords = {
 							{ 21.9, 72.9, MAP.MOUNT_HYJAL },
 							{ 29.0, 81.0, MAP.MOUNT_HYJAL },
@@ -891,6 +895,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						providers = {
 							{ "i", 253341 },	-- Hyjal Owl Feather
 							{ "o", 577746 },	-- Hyjal Owl Nest
+						},
+						crs = {
+							249053,	-- Hyjal Owl
+							261914,	-- Tainted Hyjal Owl
 						},
 						coords = {
 							{ 21.9, 72.9, MAP.MOUNT_HYJAL },
