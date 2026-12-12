@@ -351,7 +351,7 @@ ELITE_PVP_REQUIREMENT = createPhase({
 		tw = "PvP 精良/鬥士",
 	},
 	description = {
-		en = "This can no longer be purchased or unlocked as Transmog unless you have the required PvP Title, required PvP Rating or were in the Top % of that season.",
+		en = "This can no longer be purchased or unlocked as Transmog unless you have the required PvP title or rating, or met that season's ranking cutoff.",
 		-- de = "",
 		es = "Esto ya no se puede comprar ni desbloquear como transfiguración a menos que tengas el título PvP requerido, la calificación PvP requerida o estés en el porcentaje superior de esa temporada.",
 		mx = "Esto ya no se puede comprar ni desbloquear como transfiguración a menos que tengas el título PvP requerido, la calificación PvP requerida o estés en el porcentaje superior de esa temporada.",
@@ -464,7 +464,7 @@ TEMP_MOP_LEGENDARY_CLOAK_PHASE = createPhase({
 		tw = "歐朵斯 - 傳奇披風",
 	},
 	description = {
-		en = "Only available to players that completed the Legendary Cloak quest chain during Mists of Pandaria, obtained the Legendary Cloak Appearance during MoP: Remix or via the BMAH.",
+		en = "Completing the Mists of Pandaria legendary cloak questline unlocks access to Ordos, as did earning the legendary cloak appearances in Mists of Pandaria Remix for Retail accounts. Some of Ordos's drops can also be obtained from the Black Market Auction House in Retail.",
 		-- de = "",
 		es = "Solo disponible para los jugadores que completaron la cadena de misiones de la Capa legendaria durante Mists of Pandaria, obtuvieron la apariencia de Capa legendaria durante MoP: Remix o mediante la BMAH.",
 		mx = "Solo disponible para los jugadores que completaron la cadena de misiones de la Capa legendaria durante Mists of Pandaria, obtuvieron la apariencia de Capa legendaria durante MoP: Remix o mediante la BMAH.",
@@ -2013,7 +2013,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	lore = {
-		en = "If the Shattered Sun Offensive has already unlocked the Sanctum and has begun working on the Armory and Portal on your server, simply turn this on.",
+		en = "If the Shattered Sun Offensive has retaken the Sanctum and begun retaking the Armory and setting up the Portal on your realm, turn this on.",
 		-- TODO: de = "",
 		es = "Si la Ofensiva Sol Devastado ya ha desbloqueado el Santuario y ha comenzado a trabajar en la Armería y el Portal en tu servidor, simplemente activa esta opción.",
 		mx = "Si la Ofensiva Sol Devastado ya ha desbloqueado el Santuario y ha comenzado a trabajar en la Armería y el Portal en tu servidor, simplemente activa esta opción.",
@@ -2090,7 +2090,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	description = {
-		en = "This was not available until the Armory on the Isle of Quel'Danas was completed.",
+		en = "This became available after the Shattered Sun Offensive retook the Armory on the Isle of Quel'Danas.",
 		-- TODO: de = "",
 		es = "Esto no estuvo disponible hasta que se completó la armería en la Isla de Quel'Danas.",
 		mx = "Esto no estuvo disponible hasta que se completó la armería en la Isla de Quel'Danas.",
@@ -2103,7 +2103,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	lore = {
-		en = "If the Shattered Sun Offensive has already unlocked the Armory and has begun working on the Harbor and Anvil on your server, simply turn this on.",
+		en = "If the Shattered Sun Offensive has retaken the Armory and begun retaking the Harbor and building the Anvil on your realm, turn this on.",
 		-- TODO: de = "",
 		es = "Si la Ofensiva Sol Devastado ya ha desbloqueado la armería en tu servidor, simplemente activa esta opción.",
 		mx = "Si la Ofensiva Sol Devastado ya ha desbloqueado la armería en tu servidor, simplemente activa esta opción.",
@@ -2180,7 +2180,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	description = {
-		en = "This was not available until the Harbor on the Isle of Quel'Danas was completed.",
+		en = "This became available after the Shattered Sun Offensive retook the Harbor on the Isle of Quel'Danas.",
 		-- TODO: de = "",
 		es = "Esto no estuvo disponible hasta que se completó el puerto en la Isla de Quel'Danas.",
 		mx = "Esto no estuvo disponible hasta que se completó el puerto en la Isla de Quel'Danas.",
