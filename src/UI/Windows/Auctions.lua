@@ -841,6 +841,14 @@ if BuyAllBackend then
 			app.print(L.AUCTIONS_BUY_ALL_NOTHING or "There are no uncollected appearances within your Maximum Price to buy.");
 			return;
 		end
+		-- Ask the game to load every queued item now: most of a big list isn't cached, and loading each one only
+		-- when its turn comes made the end of a long run crawl (each wait up to 5 seconds)
+		local RequestLoad = C_Item and C_Item.RequestLoadItemDataByID;
+		if RequestLoad then
+			for i=1,#queue do
+				pcall(RequestLoad, queue[i].itemID);
+			end
+		end
 		running = true;
 		ProcessNext();
 	end
