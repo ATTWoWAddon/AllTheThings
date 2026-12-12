@@ -2,6 +2,21 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+ExportDB.OnTooltipDB.ForBarkskinBurrow = [[~function(t, tooltipInfo)
+	local reputation = t.reputation;
+	if reputation < 42000 then
+		local addRepInfo = _.Modules.FactionData.AddReputationTooltipInfo;
+		if reputation < ]] .. (REVERED - 1) .. [[ then
+			addRepInfo(tooltipInfo, reputation, "Kill Deadwood Furbolgs (Stops at Revered)", 5, ]] .. (REVERED - 1) .. [[);
+		end
+		local repPer, remainingTurnIns = addRepInfo(tooltipInfo, reputation, "Turn in Deadwood Tribal Beads (x8) to Brerufa", 150, 42000);
+		local remaining = (remainingTurnIns * 8) - ]] .. WOWAPI_GetItemCount(263439) .. [[;
+		if remaining > 0 then
+			tooltipInfo[#tooltipInfo+1] = { left = "You need " .. remaining .. " more beads for Exalted.", r = 1, g = 1, b = 0 }
+		end
+	end
+end]];
+
 maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 	lore = "Threats both old and new stalk the slopes of the mountain, eager to claim its power and destroy anyone daring enough to get in their way.",
 	timeline = { TIMELINE.ADDED_1_60_1 },
@@ -13,6 +28,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 		n(FACTIONS, {
 			faction(FACTION_BARKSKIN_BURROW, {	-- Barkskin Burrow
 				icon = 136097,
+				OnTooltip = [[_.OnTooltipDB.ForBarkskinBurrow]],
 			}),
 		}),
 		explorationHeader({

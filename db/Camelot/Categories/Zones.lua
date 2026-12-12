@@ -4914,7 +4914,7 @@ h(-12,{
 ach(62356,{
 crit(112671,{achID=62355,awp=16001,id=11})})}),
 h(-31,{
-faction(2747,{icon=136097})}),
+faction(2747,{icon=136097,OnTooltip=_.OnTooltipDB.ForBarkskinBurrow})}),
 h(-30,{
 exp(17145,{
 crit(116907,{achID=62356,id=1})}),
