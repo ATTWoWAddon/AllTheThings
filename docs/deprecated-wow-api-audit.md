@@ -6,8 +6,8 @@ Baseline is [ATT upstream master `ec8da4e623`](https://github.com/ATTWoWAddon/Al
 
 ## Results
 
-- **Retail PTR2 is 12.2.0 / 71371.** Live is 12.1.7 / 71401 and the original PTR branch is 12.1.7 / 71238. ATT lists interface 120200. [ATT TOC][dec10-att-toc]
-- **The 12.2.0 PTR2 export adds 102 generated function declarations and drops 14 relative to the previous 12.1.7 audit baseline (71138).** ATT references none of the 14 names. Six Housing names retain Lua aliases, and a Battle.net stub returns failure.
+- **Retail PTR is 12.2.0 / 71371 from `ptr2`.** The audited Retail Live build is 12.1.7 / 71401. ATT lists interface 120200. [ATT TOC][dec10-att-toc]
+- **The 12.2.0 PTR export adds 102 generated function declarations and drops 14 relative to the previous 12.1.7 audit baseline (71138).** ATT references none of the 14 names. Six Housing names retain Lua aliases, and a Battle.net stub returns failure.
 - **Master exports 55 wrapper members.** 12.2.0 changes chat-channel metadata and spell-loading contracts. ATT already guards the optional `C_Intl` tooltip path and obfuscated GUID-derived display on newer Retail interfaces.
 - **Master has 37 maintained legacy invocation paths across 16 names.** The Windows Dynamic Style dropdown adds six calls and a second legacy dropdown-template use. Six deprecated panel scroll-template sites are counted separately.
 - **Generated databases store 105 legacy expressions across five families.** This is 80 in current output routes and 25 in historical Cata output. No existing fallback is confirmed absent across all current tracks.
@@ -24,14 +24,17 @@ Each row pins the latest Gethe branch revision retrieved on the audit date. Inte
 | Mists Classic | Live | [5.5.4 / 71317](https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/version.txt#L1) | `50504` | `Mists` | 42 |
 | Titan Reforged | Live | [3.80.2 / 71312](https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/version.txt#L1) | `38002` | `Wrath` | 24 |
 | Forever | Live | [1.60.1 / 71346](https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/version.txt#L1) | `16001` | `Camelot` | 3 |
-| Retail PTR | Test | [12.1.7 / 71238](https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/version.txt#L1) | `120107` | `Standard / .ptr` | 0 |
-| Retail PTR2 | Test | [12.2.0 / 71371](https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/version.txt#L1) | `120200` | `Standard / .ptr` | 0 |
+| Retail PTR | Test | [12.2.0 / 71371](https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/version.txt#L1) | `120200` | `Standard / .ptr` | 0 |
+
+**Retail PTR rotates between test channels as the release cycle advances.** At each refresh, check Retail Live and all active Retail test channels (including `ptr` and `ptr2`). List at most one Retail PTR row: select the highest `major.minor.patch` version strictly above Retail Live, using the highest build only to break ties between qualifying channels. Omit the row when no test channel qualifies.
+
+The December 12 version check selects 12.2.0 from `ptr2`. The `ptr` channel shares Live's 12.1.7 patch. The audited builds remain pinned in the table. [Live version check](https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/version.txt#L1) [`ptr` version check](https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/version.txt#L1)
 
 Forever is a live track following its November 4 launch at 23:00 UTC (November 5 at 07:00 in Taiwan). [Blizzard launch schedule](https://worldofwarcraft.blizzard.com/en-us/news/24315820/world-of-warcraft-forever-goes-live-globally-4-november).
 
-The two PTR tracks are Retail test channels. Both the Standard and .ptr files stored at the ATT baseline have zero matches in the five legacy families counted here. The count measures stored expressions. The Era datasets are mutually exclusive at runtime. Titan uses the Wrath output route, and historical Cata is counted separately.
+Both the Standard and .ptr files stored at the ATT baseline have zero matches in the five legacy families counted here. The count measures stored expressions. The Era datasets are mutually exclusive at runtime. Titan uses the Wrath output route, and historical Cata is counted separately.
 
-Since December 2, the original PTR and the four Classic tracks changed only their version stamps. Live and Forever have limited generated documentation and UI changes, with no deprecation payload changes. The separate 12.2.0 PTR2 section records its differences. [Live][dec10-live] [PTR][dec10-ptr] [Forever][dec10-forever] [Era][dec10-era] [TBC][dec10-tbc] [Mists][dec10-mists] [Titan][dec10-titan]
+In the December 2–10 comparison, the 12.1.7 PTR and the four Classic tracks changed only their version stamps. Live and Forever had limited generated documentation and UI changes, with no deprecation payload changes. The 12.2.0 section records the changes on `ptr2`. [Live][dec10-live] [12.1.7 PTR][dec10-ptr] [Forever][dec10-forever] [Era][dec10-era] [TBC][dec10-tbc] [Mists][dec10-mists] [Titan][dec10-titan]
 
 ## Evidence and table notation
 
@@ -46,7 +49,7 @@ Since December 2, the original PTR and the four Classic tracks changed only thei
 - **— / ?**: no distinct event or native availability was established, respectively. These do not mean never deprecated, guaranteed support, or removal.
 - **ATT**: an ATT-owned helper/fallback, with no Blizzard deprecation/removal version.
 
-The historical lifecycle tables cover the six live flavours and the 12.1.7 PTR. The native table and the 12.2.0 section also cover PTR2. Historical Wrath/Cata patch numbers name earlier stages of the current Mists progression lineage. The earliest verified Forever observation here is beta 1.60.1 / 69876 on September 16, 2026. The preceding unversioned branch bootstrap and Retail PTR 12.1.5 / 69848 share Interface tree `a22f79691d05c4443fbe7345da7f1ad886eb978b`; it does not independently establish a Forever-local state. [Retail source][lineage-retail-bootstrap], [First versioned Forever][lineage-forever-first]. Example: `Era D 1.15.2; O 3.80.0; retained` means Titan already carried the Era-deprecated shim at its first checked export; `H Retail D 11.0.0 / R shim 11.0.2; O beta 1.60.1: shim absent` carries Retail history without claiming a Forever removal version.
+The lifecycle and native declaration tables cover the six live flavours and the selected Retail PTR. Historical PTR events retain their original version and source. Historical Wrath/Cata patch numbers name earlier stages of the current Mists progression lineage. The earliest verified Forever observation here is beta 1.60.1 / 69876 on September 16, 2026. The preceding unversioned branch bootstrap and Retail PTR 12.1.5 / 69848 share Interface tree `a22f79691d05c4443fbe7345da7f1ad886eb978b`; it does not independently establish a Forever-local state. [Retail source][lineage-retail-bootstrap], [First versioned Forever][lineage-forever-first]. Example: `Era D 1.15.2; O 3.80.0; retained` means Titan already carried the Era-deprecated shim at its first checked export; `H Retail D 11.0.0 / R shim 11.0.2; O beta 1.60.1: shim absent` carries Retail history without claiming a Forever removal version.
 
 ### Lineage applied to the API tables
 
@@ -60,7 +63,7 @@ The tree of product development and later integrations determines which history 
 | Mists Classic | Progression history through Wrath 3.4.x and Cata 4.4.x | Name the earlier product epoch in each inherited D/R cell. Returning CN Wrath players joining Mists does not create a second API deprecation event. |
 | Titan Reforged | First 3.80.0 / 64393 has the matching Era 1.15.8 / 64344 payloads, including selected Vanilla/Wrath specialization bridges [source comparison][lineage-titan-compare] | Carry the matching Era D origins; preserve Titan's later 3.80.1 shim deletions and 3.80.1/3.80.2 integrations as local events. |
 | Forever | Retail PTR 12.1.5 / 69848 UI followed by Camelot changes in beta 1.60.1 / 69876; matching retained payloads and generic loader [source comparison][lineage-forever-compare] | Carry Retail D history only for matched applicable definitions. Already-absent shims carry H plus the versioned beta O bound. The specialization loader excludes Camelot and has no Camelot payload. |
-| Retail PTR | Test channel of the Retail product | Retain Retail history and distinguish an early PTR event from its later Live release; no separate engine ancestor is inferred. |
+| Retail PTR | Rotating test channel of the Retail product | Retain Retail history and distinguish an early PTR event from its later Live release; no separate engine ancestor is inferred. |
 
 The TBC and Titan comparisons establish shared payloads, not an exact whole-client fork date. Retail 11.2.7 PTR build 63642 already has the two deprecated chat-frame aliases on October 10, 2025, before TBC's November 19 PTR. Era receives those aliases and UnitBuff later in 1.15.9; assigning them to an inherited Era 1.15.8 event would reverse that chronology. [Earlier Retail aliases][lineage-chat-ptr], [TBC PTR version][lineage-tbc-first], [TBC aura loader][lineage-tbc-generic].
 
@@ -196,7 +199,7 @@ These selected implementations have no deprecation/removal event identified in t
 | `DropdownButtonMixin.SetupMenu` | [L][e228] | [L][e229] | [L][e230] | [L][e231] | [L][e232] | [L][e233] | [L][e234] |
 | `DropdownSelectionTextMixin.OverrideText` | [L][e235] | [L][e236] | [L][e237] | [L][e238] | [L][e239] | [L][e240] | [L][e241] |
 | `MenuUtil.CreateRadio` | [L][e242] | [L][e243] | [L][e244] | [L][e245] | [L][e246] | [L][e247] | [L][e248] |
-| `ReloadUI` | [L][ui-reload-retail] | [L][ui-reload-era] | [L][ui-reload-tbc] | [L][ui-reload-mists] | [L][ui-reload-titan] | [L][ui-reload-forever] | [L][ui-reload-ptr] |
+| `ReloadUI` | [L][ui-reload-retail] | [L][ui-reload-era] | [L][ui-reload-tbc] | [L][ui-reload-mists] | [L][ui-reload-titan] | [L][ui-reload-forever] | [L][dec10-ptr2-reload] |
 | `SecondsFormatterMixin.Format` | [L][e249] | [L][e250] | [L][e251] | [L][e252] | [L][e253] | [L][e254] | [L][e255] |
 | `SecondsFormatterMixin.Init` | [L][e256] | [L][e257] | [L][e258] | [L][e259] | [L][e260] | [L][e261] | [L][e262] |
 | `Settings.OpenToCategory` | [L][e263] | [L][e264] | [L][e265] | [L][e266] | [L][e267] | [L][e268] | [L][e269] |
@@ -250,12 +253,12 @@ The six faction members in the inventory share `GetFactionInfoByID`. Retail repl
 | `GetSpecialization` | D 11.2.0 (62417); retained [1][e413] [2][e414] | ?; D/R — | ?; D/R — | ?; D/R — | ?; D/R — | Shim loader excludes Camelot; no Camelot payload; native ?; local D/R — [loader][lineage-forever-spec] | D 11.2.0 (62417); retained [1][e413] [2][e415] |
 | `GetActiveTalentGroup` | D —; R 5.0.4 (Wiki) [Wiki][e416] | D 1.15.8 (63829); retained [1][e417] [2][e418] | Era D 1.15.8 (63829); O PTR 2.5.5 (64508); retained [1][e419] [2][e420] [origin][e417] [first PTR][lineage-tbc-first] | D 5.5.0 (61767); retained [1][e421] [2][e422] | Era D 1.15.8 (63829); O 3.80.0 (64393); retained [1][e423] [2][e424] [origin][e417] | Shim loader excludes Camelot; no Camelot payload; native ?; local D/R — [loader][lineage-forever-spec] | D —; R 5.0.4 (Wiki) [Wiki][e416] |
 | `GetSpecializationInfo` | D 11.2.0 (62417); retained [1][e413] [2][e425] | ?; D/R — | ?; D/R — | ?; D/R — | ?; D/R — | Shim loader excludes Camelot; no Camelot payload; native ?; local D/R — [loader][lineage-forever-spec] | D 11.2.0 (62417); retained [1][e413] [2][e426] |
-| `GetSpellLink` | D —; R 11.0.0 (Wiki) [Wiki][e427] [2][e428] | UI caller; D/R — [1][e429] | UI caller; D/R — [1][e430] | UI caller; D/R — [1][e431] | UI caller; D/R — [1][e432] | ?; D/R — | D —; R 11.0.0 (Wiki) [Wiki][e427] [2][e433] |
+| `GetSpellLink` | D —; R 11.0.0 (Wiki) [Wiki][e427] [2][e428] | UI caller; D/R — [1][e429] | UI caller; D/R — [1][e430] | UI caller; D/R — [1][e431] | UI caller; D/R — [1][e432] | ?; D/R — | D —; R 11.0.0 (Wiki) [Wiki][e427] [historical guide][e433] |
 | `GetSpellTexture` | D 11.0.0 (55793); R 11.0.2 (56110) [1][e91] [2][e173] [3][e434] | UI caller; D/R — [1][e435] | UI caller; D/R — [1][e436] | ?; D/R — | UI caller; D/R — [1][e437] | H Retail D 11.0.0 / R shim 11.0.2; O beta 1.60.1 (69876): shim absent; native ? [1][e91] [2][e173] [3][e434] [first beta loader][lineage-forever-generic] | D 11.0.0 (55793); R 11.0.2 (56110) [1][e91] [2][e173] [3][e434] |
 | `GetSpellCooldown` | D 11.0.0 (55793); R 11.0.2 (56110) [1][e91] [2][e173] [3][e438] | ?; D/R — | ?; D/R — | UI caller; D/R — [1][e439] | ?; D/R — | H Retail D 11.0.0 / R shim 11.0.2; O beta 1.60.1 (69876): shim absent; native ? [1][e91] [2][e173] [3][e438] [first beta loader][lineage-forever-generic] | D 11.0.0 (55793); R 11.0.2 (56110) [1][e91] [2][e173] [3][e438] |
 | `GetSpellInfo` | D 11.0.0 (55793); R 11.0.2 (56110) [1][e91] [2][e173] [3][e440] | UI caller; D/R — [1][e441] | UI caller; D/R — [1][e442] | UI caller; D/R — [1][e443] | UI caller; D/R — [1][e444] | H Retail D 11.0.0 / R shim 11.0.2; O beta 1.60.1 (69876): shim absent; native ? [1][e91] [2][e173] [3][e440] [first beta loader][lineage-forever-generic] | D 11.0.0 (55793); R 11.0.2 (56110) [1][e91] [2][e173] [3][e440] |
 | `GetSpellSubtext` | UI namespace switch 11.0.0 (55793); native R 11.0.0 (Wiki) [guide][spell-subtext-guide] [Wiki][spell-subtext-wiki] | Native ?; D/R — | Native ?; D/R — | Native ?; D/R — | Native ?; D/R — | H Retail namespace switch 11.0.0; native ?; local D/R — [guide][spell-subtext-guide] | Retail UI switch 11.0.0; native R 11.0.0 (Wiki) [guide][spell-subtext-guide] [Wiki][spell-subtext-wiki] |
-| `GetSpellRank` | D —; R 11.0.0 (Wiki) [Wiki][e445] [2][e446] | UI caller; D/R — [1][e447] | UI caller; D/R — [1][e448] | UI caller; D/R — [1][e449] | UI caller; D/R — [1][e450] | ?; D/R — | D —; R 11.0.0 (Wiki) [Wiki][e445] [2][e451] |
+| `GetSpellRank` | D —; R 11.0.0 (Wiki) [Wiki][e445] [2][e446] | UI caller; D/R — [1][e447] | UI caller; D/R — [1][e448] | UI caller; D/R — [1][e449] | UI caller; D/R — [1][e450] | ?; D/R — | D —; R 11.0.0 (Wiki) [Wiki][e445] [historical guide][e451] |
 | `IsSpellKnown` | D 11.2.0 (62417); retained [1][e413] [2][e452] [3][e453] | D 1.15.8 (63829); retained [1][e417] [2][e454] [3][e455] | Era D 1.15.8 (63829); O PTR 2.5.5 (64508); retained [1][e419] [2][e456] [3][e457] [origin][e417] [first PTR][lineage-tbc-first] | D 5.5.1 (63311); retained [1][e458] [2][e459] [3][e460] | Era D 1.15.8 (63829); O 3.80.0 (64393); retained [1][e423] [2][e461] [3][e462] [origin][e417] | Retail D 11.2.0 (62417); O beta 1.60.1 (69876); retained [first beta][lineage-forever-e463] [2][e464] [3][e465] [origin][e413] | D 11.2.0 (62417); retained [1][e413] [2][e466] [3][e467] |
 | `IsSpellKnownOrOverridesKnown` | D 11.2.0 (62417); retained [1][e413] [2][e468] [3][e453] | D 1.15.8 (63829); retained [1][e417] [2][e469] [3][e455] | Era D 1.15.8 (63829); O PTR 2.5.5 (64508); retained [1][e419] [2][e470] [3][e457] [origin][e417] [first PTR][lineage-tbc-first] | D 5.5.1 (63311); retained [1][e458] [2][e471] [3][e460] | Era D 1.15.8 (63829); O 3.80.0 (64393); retained [1][e423] [2][e472] [3][e462] [origin][e417] | Retail D 11.2.0 (62417); O beta 1.60.1 (69876); retained [first beta][lineage-forever-e463] [2][e473] [3][e465] [origin][e413] | D 11.2.0 (62417); retained [1][e413] [2][e474] [3][e467] |
 | `GetNumSpellTabs` | D 11.0.0 (55793); R 11.0.2 (56110) [1][e91] [2][e173] [3][e475] | UI caller; D/R — [1][e476] | UI caller; D/R — [1][e477] | UI caller; D/R — [1][e478] | UI caller; D/R — [1][e479] | H Retail D 11.0.0 / R shim 11.0.2; O beta 1.60.1 (69876): shim absent; native ? [1][e91] [2][e173] [3][e475] [first beta loader][lineage-forever-generic] | D 11.0.0 (55793); R 11.0.2 (56110) [1][e91] [2][e173] [3][e475] |
@@ -297,62 +300,62 @@ Classic declares public `C_CombatLog.GetCurrentEventInfo` with `HasRestrictions`
 
 This table covers **54 distinct namespaced candidates**: 48 referenced by the master wrapper and six used only by pending adapters (`C_CombatLog.GetCurrentEventInfo`, both housing candidates, `C_Spell.GetSpellInfo`, `C_SpellBook.GetSpellBookItemInfo`, and `C_UnitAuras.GetBuffDataByIndex`). `P` means a public generated declaration at the pinned build; `P*` also carries `HasRestrictions`. `?` means no public generated declaration was found, and does **not** mean removal. Blizzard Lua caller evidence for undocumented functions is recorded in the lifecycle notes. None of these preferred names is classified as deprecated merely because its old global was deprecated. A public declaration is not evidence that a gameplay system exists or that ATT registers the wrapper on that client.
 
-| Namespaced API | Retail | Era | TBC Anniversary | Mists | Titan Reforged | Forever | Retail PTR | Retail PTR2 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `C_AddOns.GetAddOnMetadata` | [P][n1-retail] | [P][n1-era] | [P][n1-tbc] | [P][n1-mists] | [P][n1-titan] | [P][n1-forever] | [P][n1-ptr] | [P][dec10-native-1] |
-| `C_BattleNet.SendGameData` | [P][n2-retail] | [P][n2-era] | [P][n2-tbc] | [P][n2-mists] | [P][n2-titan] | [P][n2-forever] | [P][n2-ptr] | [P][dec10-native-2] |
-| `C_ChatInfo.SendAddonMessage` | [P][n3-retail] | [P][n3-era] | [P][n3-tbc] | [P][n3-mists] | [P][n3-titan] | [P][n3-forever] | [P][n3-ptr] | [P][dec10-native-3] |
-| `C_ChatInfo.SendChatMessage` | [P*][n4-retail] | [P*][n4-era] | [P*][n4-tbc] | [P*][n4-mists] | [P*][n4-titan] | [P*][n4-forever] | [P*][n4-ptr] | [P*][dec10-native-4] |
-| `C_CombatLog.GetCurrentEventInfo` | ? | [P*][n5-era] | [P*][n5-tbc] | [P*][n5-mists] | [P*][n5-titan] | ? | ? | ? |
-| `C_CurrencyInfo.GetCoinTextureString` | [P][n6-retail] | [P][n6-era] | [P][n6-tbc] | [P][n6-mists] | [P][n6-titan] | [P][n6-forever] | [P][n6-ptr] | [P][dec10-native-6] |
-| `C_CurrencyInfo.GetCurrencyInfo` | [P][n7-retail] | [P][n7-era] | [P][n7-tbc] | [P][n7-mists] | [P][n7-titan] | [P][n7-forever] | [P][n7-ptr] | [P][dec10-native-7] |
-| `C_CurrencyInfo.GetCurrencyLink` | [P][n8-retail] | ? | ? | ? | ? | [P][n8-forever] | [P][n8-ptr] | [P][dec10-native-8] |
-| `C_GossipInfo.GetFriendshipReputation` | [P][n9-retail] | [P][n9-era] | [P][n9-tbc] | [P][n9-mists] | [P][n9-titan] | [P][n9-forever] | [P][n9-ptr] | [P][dec10-native-9] |
-| `C_HousingCatalog.CreateCatalogSearcher` | [P][n10-retail] | [P][n10-era] | [P][n10-tbc] | [P][n10-mists] | [P][n10-titan] | [P][n10-forever] | [P][n10-ptr] | [P][dec10-native-10] |
-| `C_HousingCatalog.GetCatalogEntryInfo` | [P][n11-retail] | [P][n11-era] | [P][n11-tbc] | [P][n11-mists] | [P][n11-titan] | [P][n11-forever] | [P][n11-ptr] | [P][dec10-native-11] |
-| `C_Item.GetDetailedItemLevelInfo` | [P][n12-retail] | [P][n12-era] | [P][n12-tbc] | [P][n12-mists] | [P][n12-titan] | [P][n12-forever] | [P][n12-ptr] | [P][dec10-native-12] |
-| `C_Item.GetItemClassInfo` | [P][n13-retail] | [P][n13-era] | [P][n13-tbc] | [P][n13-mists] | [P][n13-titan] | [P][n13-forever] | [P][n13-ptr] | [P][dec10-native-13] |
-| `C_Item.GetItemCount` | [P][n14-retail] | [P][n14-era] | [P][n14-tbc] | [P][n14-mists] | [P][n14-titan] | [P][n14-forever] | [P][n14-ptr] | [P][dec10-native-14] |
-| `C_Item.GetItemIDForItemInfo` | [P][n15-retail] | [P][n15-era] | [P][n15-tbc] | [P][n15-mists] | [P][n15-titan] | [P][n15-forever] | [P][n15-ptr] | [P][dec10-native-15] |
-| `C_Item.GetItemIconByID` | [P][n16-retail] | [P][n16-era] | [P][n16-tbc] | [P][n16-mists] | [P][n16-titan] | [P][n16-forever] | [P][n16-ptr] | [P][dec10-native-16] |
-| `C_Item.GetItemInfo` | [P][n17-retail] | [P][n17-era] | [P][n17-tbc] | [P][n17-mists] | [P][n17-titan] | [P][n17-forever] | [P][n17-ptr] | [P][dec10-native-17] |
-| `C_Item.GetItemInfoInstant` | [P][n18-retail] | [P][n18-era] | [P][n18-tbc] | [P][n18-mists] | [P][n18-titan] | [P][n18-forever] | [P][n18-ptr] | [P][dec10-native-18] |
-| `C_Item.GetItemLinkByGUID` | [P][n19-retail] | ? | ? | ? | ? | [P][n19-forever] | [P][n19-ptr] | [P][dec10-native-19] |
-| `C_Item.GetItemSpecInfo` | [P][n20-retail] | [P][n20-era] | [P][n20-tbc] | [P][n20-mists] | [P][n20-titan] | [P][n20-forever] | [P][n20-ptr] | [P][dec10-native-20] |
-| `C_Item.GetItemSpell` | [P][n21-retail] | [P][n21-era] | [P][n21-tbc] | [P][n21-mists] | [P][n21-titan] | [P][n21-forever] | [P][n21-ptr] | [P][dec10-native-21] |
-| `C_Item.GetItemSubClassInfo` | [P][n22-retail] | [P][n22-era] | [P][n22-tbc] | [P][n22-mists] | [P][n22-titan] | [P][n22-forever] | [P][n22-ptr] | [P][dec10-native-22] |
-| `C_ItemSocketInfo.IsArtifactRelicItem` | [P][n23-retail] | ? | ? | ? | ? | [P][n23-forever] | [P][n23-ptr] | [P][dec10-native-23] |
-| `C_MerchantFrame.GetItemInfo` | [P][n24-retail] | ? | ? | ? | ? | [P][n24-forever] | [P][n24-ptr] | [P][dec10-native-24] |
-| `C_MerchantFrame.GetItemLink` | ? | ? | ? | ? | ? | ? | ? | ? |
-| `C_MerchantFrame.GetNumItems` | ? | ? | ? | ? | ? | ? | ? | ? |
-| `C_PartyInfo.ConvertToRaid` | [P*][n27-retail] | ? | ? | ? | ? | [P*][n27-forever] | [P*][n27-ptr] | [P*][dec10-native-27] |
-| `C_PartyInfo.GetLootMethod` | [P][n28-retail] | [P][n28-era] | [P][n28-tbc] | [P][n28-mists] | [P][n28-titan] | [P][n28-forever] | [P][n28-ptr] | [P][dec10-native-28] |
-| `C_PartyInfo.InviteUnit` | [P][n29-retail] | [P][n29-era] | [P][n29-tbc] | [P][n29-mists] | [P][n29-titan] | [P][n29-forever] | [P][n29-ptr] | [P][dec10-native-29] |
-| `C_PartyInfo.LeaveParty` | [P][n30-retail] | ? | ? | ? | ? | [P][n30-forever] | [P][n30-ptr] | [P][dec10-native-30] |
-| `C_PartyInfo.SetLootMethod` | [P*][n31-retail] | [P*][n31-era] | [P*][n31-tbc] | [P*][n31-mists] | [P*][n31-titan] | [P*][n31-forever] | [P*][n31-ptr] | [P*][dec10-native-31] |
-| `C_QuestLog.GetQuestRewardCurrencies` | [P][n32-retail] | ? | ? | ? | ? | [P][n32-forever] | [P][n32-ptr] | [P][dec10-native-32] |
-| `C_QuestLog.IsQuestFlaggedCompletedOnAccount` | [P][n33-retail] | ? | ? | ? | ? | [P][n33-forever] | [P][n33-ptr] | [P][dec10-native-33] |
-| `C_Reputation.GetFactionDataByID` | [P][n34-retail] | ? | ? | ? | ? | [P][n34-forever] | [P][n34-ptr] | [P][dec10-native-34] |
-| `C_SpecializationInfo.GetSpecialization` | [P][n35-retail] | [P][n35-era] | [P][n35-tbc] | [P][n35-mists] | [P][n35-titan] | [P][n35-forever] | [P][n35-ptr] | [P][dec10-native-35] |
-| `C_SpecializationInfo.GetSpecializationInfo` | [P][n36-retail] | [P][n36-era] | [P][n36-tbc] | [P][n36-mists] | [P][n36-titan] | [P][n36-forever] | [P][n36-ptr] | [P][dec10-native-36] |
-| `C_Spell.GetSpellCooldown` | [P][n37-retail] | [P][n37-era] | [P][n37-tbc] | [P][n37-mists] | [P][n37-titan] | [P][n37-forever] | [P][n37-ptr] | [P][dec10-native-37] |
-| `C_Spell.GetSpellInfo` | [P][n38-retail] | [P][n38-era] | [P][n38-tbc] | [P][n38-mists] | [P][n38-titan] | [P][n38-forever] | [P][n38-ptr] | [P][dec10-native-38] |
-| `C_Spell.GetSpellLink` | [P][n39-retail] | [P][n39-era] | [P][n39-tbc] | [P][n39-mists] | [P][n39-titan] | [P][n39-forever] | [P][n39-ptr] | [P][dec10-native-39] |
-| `C_Spell.GetSpellName` | [P][n40-retail] | [P][n40-era] | [P][n40-tbc] | [P][n40-mists] | [P][n40-titan] | [P][n40-forever] | [P][n40-ptr] | [P][dec10-native-40] |
-| `C_Spell.GetSpellSubtext` | [P][n41-retail] | [P][n41-era] | [P][n41-tbc] | [P][n41-mists] | [P][n41-titan] | [P][n41-forever] | [P][n41-ptr] | [P][dec10-native-41] |
-| `C_Spell.GetSpellTexture` | [P][n42-retail] | [P][n42-era] | [P][n42-tbc] | [P][n42-mists] | [P][n42-titan] | [P][n42-forever] | [P][n42-ptr] | [P][dec10-native-42] |
-| `C_SpellBook.GetNumSpellBookSkillLines` | [P][n43-retail] | ? | ? | ? | ? | [P][n43-forever] | [P][n43-ptr] | [P][dec10-native-43] |
-| `C_SpellBook.GetSpellBookItemInfo` | [P][n44-retail] | ? | ? | ? | ? | [P][n44-forever] | [P][n44-ptr] | [P][dec10-native-44] |
-| `C_SpellBook.GetSpellBookSkillLineInfo` | [P][n45-retail] | ? | ? | ? | ? | [P][n45-forever] | [P][n45-ptr] | [P][dec10-native-45] |
-| `C_SpellBook.IsSpellInSpellBook` | [P][n46-retail] | [P][n46-era] | [P][n46-tbc] | [P][n46-mists] | [P][n46-titan] | [P][n46-forever] | [P][n46-ptr] | [P][dec10-native-46] |
-| `C_SpellBook.IsSpellKnown` | [P][n47-retail] | [P][n47-era] | [P][n47-tbc] | [P][n47-mists] | [P][n47-titan] | [P][n47-forever] | [P][n47-ptr] | [P][dec10-native-47] |
-| `C_TradeSkillUI.GetProfessionInfoByRecipeID` | [P][n48-retail] | ? | ? | ? | ? | [P][n48-forever] | [P][n48-ptr] | [P][dec10-native-48] |
-| `C_TradeSkillUI.GetTradeSkillDisplayName` | [P][n49-retail] | [P][n49-era] | [P][n49-tbc] | [P][n49-mists] | [P][n49-titan] | [P][n49-forever] | [P][n49-ptr] | [P][dec10-native-49] |
-| `C_TradeSkillUI.GetTradeSkillLineForRecipe` | ? | ? | ? | ? | ? | ? | ? | ? |
-| `C_TradeSkillUI.GetTradeSkillTexture` | ? | [P][n51-era] | [P][n51-tbc] | [P][n51-mists] | [P][n51-titan] | ? | ? | ? |
-| `C_TradeSkillUI.IsTradeSkillLinked` | ? | ? | ? | ? | ? | ? | ? | ? |
-| `C_UnitAuras.GetBuffDataByIndex` | [P][n53-retail] | [P][n53-era] | [P][n53-tbc] | [P][n53-mists] | [P][n53-titan] | [P][n53-forever] | [P][n53-ptr] | [P][dec10-native-53] |
-| `C_UnitAuras.GetPlayerAuraBySpellID` | [P][n54-retail] | [P][n54-era] | [P][n54-tbc] | [P][n54-mists] | [P][n54-titan] | [P][n54-forever] | [P][n54-ptr] | [P][dec10-native-54] |
+| Namespaced API | Retail | Era | TBC Anniversary | Mists | Titan Reforged | Forever | Retail PTR |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `C_AddOns.GetAddOnMetadata` | [P][n1-retail] | [P][n1-era] | [P][n1-tbc] | [P][n1-mists] | [P][n1-titan] | [P][n1-forever] | [P][dec10-native-1] |
+| `C_BattleNet.SendGameData` | [P][n2-retail] | [P][n2-era] | [P][n2-tbc] | [P][n2-mists] | [P][n2-titan] | [P][n2-forever] | [P][dec10-native-2] |
+| `C_ChatInfo.SendAddonMessage` | [P][n3-retail] | [P][n3-era] | [P][n3-tbc] | [P][n3-mists] | [P][n3-titan] | [P][n3-forever] | [P][dec10-native-3] |
+| `C_ChatInfo.SendChatMessage` | [P*][n4-retail] | [P*][n4-era] | [P*][n4-tbc] | [P*][n4-mists] | [P*][n4-titan] | [P*][n4-forever] | [P*][dec10-native-4] |
+| `C_CombatLog.GetCurrentEventInfo` | ? | [P*][n5-era] | [P*][n5-tbc] | [P*][n5-mists] | [P*][n5-titan] | ? | ? |
+| `C_CurrencyInfo.GetCoinTextureString` | [P][n6-retail] | [P][n6-era] | [P][n6-tbc] | [P][n6-mists] | [P][n6-titan] | [P][n6-forever] | [P][dec10-native-6] |
+| `C_CurrencyInfo.GetCurrencyInfo` | [P][n7-retail] | [P][n7-era] | [P][n7-tbc] | [P][n7-mists] | [P][n7-titan] | [P][n7-forever] | [P][dec10-native-7] |
+| `C_CurrencyInfo.GetCurrencyLink` | [P][n8-retail] | ? | ? | ? | ? | [P][n8-forever] | [P][dec10-native-8] |
+| `C_GossipInfo.GetFriendshipReputation` | [P][n9-retail] | [P][n9-era] | [P][n9-tbc] | [P][n9-mists] | [P][n9-titan] | [P][n9-forever] | [P][dec10-native-9] |
+| `C_HousingCatalog.CreateCatalogSearcher` | [P][n10-retail] | [P][n10-era] | [P][n10-tbc] | [P][n10-mists] | [P][n10-titan] | [P][n10-forever] | [P][dec10-native-10] |
+| `C_HousingCatalog.GetCatalogEntryInfo` | [P][n11-retail] | [P][n11-era] | [P][n11-tbc] | [P][n11-mists] | [P][n11-titan] | [P][n11-forever] | [P][dec10-native-11] |
+| `C_Item.GetDetailedItemLevelInfo` | [P][n12-retail] | [P][n12-era] | [P][n12-tbc] | [P][n12-mists] | [P][n12-titan] | [P][n12-forever] | [P][dec10-native-12] |
+| `C_Item.GetItemClassInfo` | [P][n13-retail] | [P][n13-era] | [P][n13-tbc] | [P][n13-mists] | [P][n13-titan] | [P][n13-forever] | [P][dec10-native-13] |
+| `C_Item.GetItemCount` | [P][n14-retail] | [P][n14-era] | [P][n14-tbc] | [P][n14-mists] | [P][n14-titan] | [P][n14-forever] | [P][dec10-native-14] |
+| `C_Item.GetItemIDForItemInfo` | [P][n15-retail] | [P][n15-era] | [P][n15-tbc] | [P][n15-mists] | [P][n15-titan] | [P][n15-forever] | [P][dec10-native-15] |
+| `C_Item.GetItemIconByID` | [P][n16-retail] | [P][n16-era] | [P][n16-tbc] | [P][n16-mists] | [P][n16-titan] | [P][n16-forever] | [P][dec10-native-16] |
+| `C_Item.GetItemInfo` | [P][n17-retail] | [P][n17-era] | [P][n17-tbc] | [P][n17-mists] | [P][n17-titan] | [P][n17-forever] | [P][dec10-native-17] |
+| `C_Item.GetItemInfoInstant` | [P][n18-retail] | [P][n18-era] | [P][n18-tbc] | [P][n18-mists] | [P][n18-titan] | [P][n18-forever] | [P][dec10-native-18] |
+| `C_Item.GetItemLinkByGUID` | [P][n19-retail] | ? | ? | ? | ? | [P][n19-forever] | [P][dec10-native-19] |
+| `C_Item.GetItemSpecInfo` | [P][n20-retail] | [P][n20-era] | [P][n20-tbc] | [P][n20-mists] | [P][n20-titan] | [P][n20-forever] | [P][dec10-native-20] |
+| `C_Item.GetItemSpell` | [P][n21-retail] | [P][n21-era] | [P][n21-tbc] | [P][n21-mists] | [P][n21-titan] | [P][n21-forever] | [P][dec10-native-21] |
+| `C_Item.GetItemSubClassInfo` | [P][n22-retail] | [P][n22-era] | [P][n22-tbc] | [P][n22-mists] | [P][n22-titan] | [P][n22-forever] | [P][dec10-native-22] |
+| `C_ItemSocketInfo.IsArtifactRelicItem` | [P][n23-retail] | ? | ? | ? | ? | [P][n23-forever] | [P][dec10-native-23] |
+| `C_MerchantFrame.GetItemInfo` | [P][n24-retail] | ? | ? | ? | ? | [P][n24-forever] | [P][dec10-native-24] |
+| `C_MerchantFrame.GetItemLink` | ? | ? | ? | ? | ? | ? | ? |
+| `C_MerchantFrame.GetNumItems` | ? | ? | ? | ? | ? | ? | ? |
+| `C_PartyInfo.ConvertToRaid` | [P*][n27-retail] | ? | ? | ? | ? | [P*][n27-forever] | [P*][dec10-native-27] |
+| `C_PartyInfo.GetLootMethod` | [P][n28-retail] | [P][n28-era] | [P][n28-tbc] | [P][n28-mists] | [P][n28-titan] | [P][n28-forever] | [P][dec10-native-28] |
+| `C_PartyInfo.InviteUnit` | [P][n29-retail] | [P][n29-era] | [P][n29-tbc] | [P][n29-mists] | [P][n29-titan] | [P][n29-forever] | [P][dec10-native-29] |
+| `C_PartyInfo.LeaveParty` | [P][n30-retail] | ? | ? | ? | ? | [P][n30-forever] | [P][dec10-native-30] |
+| `C_PartyInfo.SetLootMethod` | [P*][n31-retail] | [P*][n31-era] | [P*][n31-tbc] | [P*][n31-mists] | [P*][n31-titan] | [P*][n31-forever] | [P*][dec10-native-31] |
+| `C_QuestLog.GetQuestRewardCurrencies` | [P][n32-retail] | ? | ? | ? | ? | [P][n32-forever] | [P][dec10-native-32] |
+| `C_QuestLog.IsQuestFlaggedCompletedOnAccount` | [P][n33-retail] | ? | ? | ? | ? | [P][n33-forever] | [P][dec10-native-33] |
+| `C_Reputation.GetFactionDataByID` | [P][n34-retail] | ? | ? | ? | ? | [P][n34-forever] | [P][dec10-native-34] |
+| `C_SpecializationInfo.GetSpecialization` | [P][n35-retail] | [P][n35-era] | [P][n35-tbc] | [P][n35-mists] | [P][n35-titan] | [P][n35-forever] | [P][dec10-native-35] |
+| `C_SpecializationInfo.GetSpecializationInfo` | [P][n36-retail] | [P][n36-era] | [P][n36-tbc] | [P][n36-mists] | [P][n36-titan] | [P][n36-forever] | [P][dec10-native-36] |
+| `C_Spell.GetSpellCooldown` | [P][n37-retail] | [P][n37-era] | [P][n37-tbc] | [P][n37-mists] | [P][n37-titan] | [P][n37-forever] | [P][dec10-native-37] |
+| `C_Spell.GetSpellInfo` | [P][n38-retail] | [P][n38-era] | [P][n38-tbc] | [P][n38-mists] | [P][n38-titan] | [P][n38-forever] | [P][dec10-native-38] |
+| `C_Spell.GetSpellLink` | [P][n39-retail] | [P][n39-era] | [P][n39-tbc] | [P][n39-mists] | [P][n39-titan] | [P][n39-forever] | [P][dec10-native-39] |
+| `C_Spell.GetSpellName` | [P][n40-retail] | [P][n40-era] | [P][n40-tbc] | [P][n40-mists] | [P][n40-titan] | [P][n40-forever] | [P][dec10-native-40] |
+| `C_Spell.GetSpellSubtext` | [P][n41-retail] | [P][n41-era] | [P][n41-tbc] | [P][n41-mists] | [P][n41-titan] | [P][n41-forever] | [P][dec10-native-41] |
+| `C_Spell.GetSpellTexture` | [P][n42-retail] | [P][n42-era] | [P][n42-tbc] | [P][n42-mists] | [P][n42-titan] | [P][n42-forever] | [P][dec10-native-42] |
+| `C_SpellBook.GetNumSpellBookSkillLines` | [P][n43-retail] | ? | ? | ? | ? | [P][n43-forever] | [P][dec10-native-43] |
+| `C_SpellBook.GetSpellBookItemInfo` | [P][n44-retail] | ? | ? | ? | ? | [P][n44-forever] | [P][dec10-native-44] |
+| `C_SpellBook.GetSpellBookSkillLineInfo` | [P][n45-retail] | ? | ? | ? | ? | [P][n45-forever] | [P][dec10-native-45] |
+| `C_SpellBook.IsSpellInSpellBook` | [P][n46-retail] | [P][n46-era] | [P][n46-tbc] | [P][n46-mists] | [P][n46-titan] | [P][n46-forever] | [P][dec10-native-46] |
+| `C_SpellBook.IsSpellKnown` | [P][n47-retail] | [P][n47-era] | [P][n47-tbc] | [P][n47-mists] | [P][n47-titan] | [P][n47-forever] | [P][dec10-native-47] |
+| `C_TradeSkillUI.GetProfessionInfoByRecipeID` | [P][n48-retail] | ? | ? | ? | ? | [P][n48-forever] | [P][dec10-native-48] |
+| `C_TradeSkillUI.GetTradeSkillDisplayName` | [P][n49-retail] | [P][n49-era] | [P][n49-tbc] | [P][n49-mists] | [P][n49-titan] | [P][n49-forever] | [P][dec10-native-49] |
+| `C_TradeSkillUI.GetTradeSkillLineForRecipe` | ? | ? | ? | ? | ? | ? | ? |
+| `C_TradeSkillUI.GetTradeSkillTexture` | ? | [P][n51-era] | [P][n51-tbc] | [P][n51-mists] | [P][n51-titan] | ? | ? |
+| `C_TradeSkillUI.IsTradeSkillLinked` | ? | ? | ? | ? | ? | ? | ? |
+| `C_UnitAuras.GetBuffDataByIndex` | [P][n53-retail] | [P][n53-era] | [P][n53-tbc] | [P][n53-mists] | [P][n53-titan] | [P][n53-forever] | [P][dec10-native-53] |
+| `C_UnitAuras.GetPlayerAuraBySpellID` | [P][n54-retail] | [P][n54-era] | [P][n54-tbc] | [P][n54-mists] | [P][n54-titan] | [P][n54-forever] | [P][dec10-native-54] |
 
 Blizzard calls `C_TradeSkillUI.GetTradeSkillLineForRecipe` in the Live 12.1.7 and Forever recipe toasts despite the generated declaration gap. The Classic toast excerpt sits inside a commented-out block, so it supplies no active caller evidence. [Live caller][dec2-recipe-live] [Forever caller][dec2-recipe-forever].
 
@@ -378,38 +381,38 @@ Earlier PTR exports refine the chronology without replacing the adjacent Live co
 
 ## Retail 12.1.7 deprecations
 
-Live 12.1.7 / 71138 ships the three conditional definitions previously observed on PTR and independently tracked on Forever. All three remain in the current Live 71401, PTR 71238 and PTR2 71371 exports. Their earlier dates still refer to the first checked source on the named track.
+Live 12.1.7 / 71138 ships the three conditional definitions previously observed on PTR and independently tracked on Forever. All three remain in the pinned Retail Live, Retail PTR and Forever exports. Their earlier dates still refer to the first checked source on the named track.
 
 | Deprecated API | Replacement | First source-confirmed definition | Current state | Master references |
 | --- | --- | --- | --- | --- |
-| `BNSetBlocked` | `C_BattleNet.SetBlocked` | [Retail PTR 12.1.7 (70424)][ptr-bn-first]; [Forever 1.60.1 (70009)][forever-bn-first] | Conditional shim retained on [Live][dec2-bn], [PTR][ptr-bn-current] and [Forever][forever-bn-current] | 0 |
-| `C_TransmogOutfitInfo.GetWeaponOptionsForSlot` | `C_TransmogOutfitInfo.GetOptionsForSlot` | [Retail PTR 12.1.7 (70424)][ptr-transmog-first]; present by [Forever beta 1.60.1 (69876)][forever-transmog-first] | Conditional alias retained on [Live][dec2-transmog], [PTR][ptr-transmog-current] and [Forever][forever-transmog-current] | 0 |
-| `C_TransmogOutfitInfo.SetViewedWeaponOptionForSlot` | `C_TransmogOutfitInfo.SetViewedOptionForSlot` | [Retail PTR 12.1.7 (70424)][ptr-transmog-first]; present by [Forever beta 1.60.1 (69876)][forever-transmog-first] | Conditional alias retained on [Live][dec2-transmog], [PTR][ptr-transmog-current] and [Forever][forever-transmog-current] | 0 |
+| `BNSetBlocked` | `C_BattleNet.SetBlocked` | [Retail PTR 12.1.7 (70424)][ptr-bn-first]; [Forever 1.60.1 (70009)][forever-bn-first] | Conditional shim retained on [Live][dec2-bn], [Retail PTR][ptr-bn-current] and [Forever][forever-bn-current] | 0 |
+| `C_TransmogOutfitInfo.GetWeaponOptionsForSlot` | `C_TransmogOutfitInfo.GetOptionsForSlot` | [Retail PTR 12.1.7 (70424)][ptr-transmog-first]; present by [Forever beta 1.60.1 (69876)][forever-transmog-first] | Conditional alias retained on [Live][dec2-transmog], [Retail PTR][ptr-transmog-current] and [Forever][forever-transmog-current] | 0 |
+| `C_TransmogOutfitInfo.SetViewedWeaponOptionForSlot` | `C_TransmogOutfitInfo.SetViewedOptionForSlot` | [Retail PTR 12.1.7 (70424)][ptr-transmog-first]; present by [Forever beta 1.60.1 (69876)][forever-transmog-first] | Conditional alias retained on [Live][dec2-transmog], [Retail PTR][ptr-transmog-current] and [Forever][forever-transmog-current] | 0 |
 
 The Live Friends UI switches from [`BNSetBlocked` on 12.1.5][retail-bn-caller] to [`C_BattleNet.SetBlocked` on 12.1.7][dec2-bn-caller]. Classic exports still declare the two old Transmog functions and have Blizzard callers of `BNSetBlocked`. Replacement declarations are unconfirmed there. The Transmog aliases forward the new records, whose option field is `type`. [Transmog option record][ptr-transmog-structure].
 
 The 70961-to-71138 Live comparison loses five generated function declarations. Two are the Transmog aliases above, which survive as Lua definitions. The other three are `C_CatalogShop.ConfirmHousingPurchase`, `C_PaperDollInfo.CanCursorCanGoInSlot` and `C_SecureTransfer.GetMailInfo`. ATT has zero references to all five. Their removal from generated declarations alone does not establish native removal. [Live comparison][dec2-live-range].
 
-## Retail 12.2.0 PTR2 changes
+## Retail 12.2.0 PTR changes
 
 The first checked 12.2.0 export is [71269][dec10-ptr2-first]. [71330][dec10-ptr2-71330] and the pinned 71371 build follow it. The table compares exported declarations against the 12.1.7 / 71138 audit baseline. Every listed name has zero ATT Lua/XML references in the scanned tree, including canonical and stored generated code.
 
-| Evidence in PTR2 | Names and state |
+| Evidence in Retail PTR | Names and state |
 | --- | --- |
 | Six conditional forwarding aliases | `C_HousingBasicMode.IsGridSnapEnabled` and `SetGridSnapEnabled` forward to `C_HousingDecor` methods with the same operation names. `IsGridVisible` and `SetGridVisible` on each of `C_HousingBasicMode` and `C_HousingExpertMode` forward to `C_HousingDecor.IsGridEnabled` and `SetGridEnabled`. Observed by 71269. [Definitions][dec10-ptr2-housing] |
 | One conditional failure stub | The generated `C_BattleNet.SetCustomMessage` declaration drops out. Its Lua stub returns `false`, and the deprecated `BNSetCustomMessage` calls it without returning that result. Observed by 71269. [Definitions][dec10-ptr2-bnet] |
 | Seven other declaration deletions | `C_Bank.ShouldUsePlayerBagsInBank`, `C_BattleNet.BNCheckBattleTagInviteToRecentAlly`, `C_HousingCustomizeMode.IsHouseExteriorDoorHovered`, `C_HousingDecor.IsGridVisible`, `IsHouseExteriorDoorHovered`, `SetGridVisible`, and `C_PvP.GetPVPSeasonRewardAchievementID`. Native runtime removal is unconfirmed. |
-| One separately tracked compatibility alias | `BNIsSelf` forwards to `C_BattleNet.IsSelf`. First observed on PTR2 71330 in `Shared/Deprecated_12_1_7.lua`. The filename alone does not establish a 12.1.7 Live introduction. The 71401 Live export has no matching shim. [First definition][dec10-ptr2-bnis-first] [Current definition][dec10-ptr2-bnis] [Loader][dec10-ptr2-toc] |
+| One separately tracked compatibility alias | `BNIsSelf` forwards to `C_BattleNet.IsSelf`. First observed on Retail PTR 71330 in `Shared/Deprecated_12_1_7.lua`. The filename alone does not establish a 12.1.7 Live introduction. The 71401 Live export has no matching shim. [First definition][dec10-ptr2-bnis-first] [Current definition][dec10-ptr2-bnis] [Loader][dec10-ptr2-toc] |
 
-The 12.1.7 `BNSetBlocked` and Transmog aliases still appear on PTR2. The old dropdown implementation used by ATT also remains. The 11.0.0 dropdown and spellbook transition-guide files are absent from PTR2. The historical guide links are preserved. [Dropdown implementation][dec10-ptr2-legacy-menu]
+The 12.1.7 `BNSetBlocked` and Transmog aliases still appear on Retail PTR. The old dropdown implementation used by ATT also remains. The 11.0.0 dropdown and spellbook transition-guide files are absent from Retail PTR. The historical guide links are preserved. [Dropdown implementation][dec10-ptr2-legacy-menu]
 
 Four contract checks apply to current ATT code or wrapper design:
 
 - `C_ChatInfo.SendAddonMessage` declares `ChatType` and an explicit `PARTY` default. `C_ChatInfo.SendChatMessage` uses `ChatType` with a `SAY` default and still describes a string argument. ATT's existing addon-message callers pass explicit channel strings. [Addon-message declaration][dec10-ptr2-addon] [Chat declaration][dec10-ptr2-chat] [ATT callers][dec10-social-call]
 - Spell data is already loaded. `C_Spell.IsSpellDataCached` reports whether the spell exists, `RequestLoadSpellData` signals `SPELL_DATA_LOAD_RESULT` synchronously, and `SPELL_TEXT_UPDATE` stays registered for compatibility but no longer fires. An empty `GetSpellSubtext` means no subtext on this export. ATT has no direct dependency on those events in the scanned caller paths. The difference matters to the proposed rank resolver. [Spell data cache][dec10-ptr2-cache] [Request][dec10-ptr2-request] [Load event][dec10-ptr2-spell-event] [Text event][dec10-ptr2-text-event] [Subtext][dec10-ptr2-subtext]
-- `UnitFullName` uses the name-specific secrecy predicate. ATT reads the second return as the realm component in its character identity path. Test that path under identity restrictions in PTR2. Static inspection has not established a runtime failure. [PTR2 declaration][dec10-ptr2-fullname] [ATT caller][dec10-name-call]
+- `UnitFullName` uses the name-specific secrecy predicate. ATT reads the second return as the realm component in its character identity path. Test that path under identity restrictions in Retail PTR. Static inspection has not established a runtime failure. [Retail PTR declaration][dec10-ptr2-fullname] [ATT caller][dec10-name-call]
 
-- PTR2 tightens secret inputs for texture methods. `SetDesaturated` requires untainted execution for secret values, and `SetTexCoord` requires the Quantity tag for secret values in tainted code. The cited ATT paths pass ordinary values. `SetRotation` has the same tag restriction, and the matching ATT source line is commented out. No live ATT failure is established. [Desaturation][dec10-texture-desaturate] [Coordinates][dec10-texture-coords] [Rotation][dec10-texture-rotate] [ATT texture calls][dec10-att-texture]
+- Retail PTR tightens secret inputs for texture methods. `SetDesaturated` requires untainted execution for secret values, and `SetTexCoord` requires the Quantity tag for secret values in tainted code. The cited ATT paths pass ordinary values. `SetRotation` has the same tag restriction, and the matching ATT source line is commented out. No live ATT failure is established. [Desaturation][dec10-texture-desaturate] [Coordinates][dec10-texture-coords] [Rotation][dec10-texture-rotate] [ATT texture calls][dec10-att-texture]
 
 ## Master callers and generated outputs
 
@@ -451,7 +454,7 @@ The Information page now uses a searchable list with collapsible groups. Its scr
 
 Four scrollers select the deprecated frame template only on Classic. The edit box and window scrollbar use the old templates on all tracks. The six source sites are separate from the function totals. Forever selects the modern scroller because `app.IsClassic` excludes it. `app.IsRetail` also excludes Forever in the current build flags. [Build flags][att-build-flags].
 
-Blizzard explicitly deprecates both panel templates in `SecureScrollTemplates.xml`. The exports for all eight tracks retain the definitions. [PTR2 XML][dec10-ptr2-scroll] Blizzard recommends `ScrollBox` for scrollable content and `ScrollFrameTemplate` where ScrollBox is unsuitable. The table dates the XML deprecation notice and records the first checked child exports carrying it.
+Blizzard explicitly deprecates both panel templates in `SecureScrollTemplates.xml`. The exports for all seven tracks retain the definitions. [Retail PTR XML][dec10-ptr2-scroll] Blizzard recommends `ScrollBox` for scrollable content and `ScrollFrameTemplate` where ScrollBox is unsuitable. The table dates the XML deprecation notice and records the first checked child exports carrying it.
 
 | Client track | Panel scroll templates (`UIPanelScrollFrameTemplate` and `UIPanelScrollBarTemplate`) | Current source |
 | --- | --- | --- |
@@ -461,11 +464,11 @@ Blizzard explicitly deprecates both panel templates in `SecureScrollTemplates.xm
 | Mists Classic | Wrath D 3.4.2 (PTR 49311, Live 50063) | Retained [XML][ui-panel-scroll-mists] |
 | Titan Reforged | Era D 1.14.4, O 3.80.0 (64393) | Retained [XML][ui-panel-scroll-titan] |
 | Forever | Retail D 10.1.0, O 1.60.1 beta (69876) | Retained [XML][ui-panel-scroll-forever] |
-| Retail PTR | Retail D 10.1.0 (PTR 48480, Live 49407) | Retained [XML][ui-panel-scroll-ptr] |
+| Retail PTR | Retail D 10.1.0 (PTR 48480, Live 49407) | Retained [XML][dec10-ptr2-scroll] |
 
 The historical Gethe notices date the change on [Retail PTR][ui-scroll-d-retail-ptr] and [Live][ui-scroll-d-retail], [Era PTR][ui-scroll-d-era-ptr] and [Live][ui-scroll-d-era], and [Wrath PTR][ui-scroll-d-wrath-ptr] and [Live][ui-scroll-d-wrath]. The matching notices are present in the first checked [TBC PTR][ui-scroll-o-tbc], [Titan][ui-scroll-o-titan] and [Forever beta][ui-scroll-o-forever] exports.
 
-The dynamic-category reload button calls `ReloadUI()`. Gethe exports it as a Lua helper calling `C_UI.Reload()` on all eight tracks. [PTR2 implementation][dec10-ptr2-reload] The game entry registers with the modern Settings API when present and has one legacy registration fallback. The old settings root still references `InterfaceOptionsFramePanelContainer`. [Reload button][att-reload-button] [Settings entry][dec2-options-entry] [Settings root][dec2-settings-root].
+The dynamic-category reload button calls `ReloadUI()`. Gethe exports it as a Lua helper calling `C_UI.Reload()` on all seven tracks. [Retail PTR implementation][dec10-ptr2-reload] The game entry registers with the modern Settings API when present and has one legacy registration fallback. The old settings root still references `InterfaceOptionsFramePanelContainer`. [Reload button][att-reload-button] [Settings entry][dec2-options-entry] [Settings root][dec2-settings-root].
 
 ### Stored generated calls
 
@@ -503,7 +506,7 @@ The historical namespaced `C_SpellBook.GetSpellInfo(spellID)` is a third distinc
 - Quest link formatting now uses an ATT-built quest hyperlink on Forever. Other routes still call `GetQuestLink` and can fall back to plain text. The pinned Blizzard UI still calls `GetQuestLink` across the seven tracks. The source audit found no deprecation notice for the name. [ATT quest link route][nov29-quest-link], [Blizzard UI caller][nov29-quest-link-gethe].
 - Housing catalog functions retain their names. Their historical bridge adapted fields such as quantity, placement totals and entry identifiers. Master still consumes the legacy contract directly; normalization and search adapters are pending. The historical field/search bridge is source-confirmed in [12.0.5 (67088)][housing-contract-first] and [its searcher adapter][housing-search-first]. Their public declarations do not prove the housing system exists on each client. [Current housing contract](https://github.com/Gethe/wow-ui-source/blob/fbb18ce126862cedee284308dec404ff93fa27b1/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L125).
 - C_ChatInfo.RegisterAddonMessagePrefix and C_ChatInfo.SendAddonMessage retain their current names. Their historical bridges adapted return values. The matched ATT callers ignore those returns. C_AreaPoiInfo.GetAreaPOIInfo and C_VignetteInfo.GetVignetteInfo also retain their names. ATT does not read the obsolete widgetSetID/addPaddingAboveWidgets fields on the matched paths. These are excluded from deprecated-function totals.
-- Retail 12.1.7 tightened secret arguments for `C_Intl.CompareStrings` and `C_Intl.IsNormalized`, first observed on PTR 70986. PTR2 retains the restriction. Current master skips the optional selection on interfaces 120107 and newer before building candidates, and stops the hover if the client refuses a comparison on another route. The pinned Forever declaration still says `AllowedWhenTainted`. [First PTR change][dec2-intl-first] [PTR2 declaration][dec10-ptr2-intl] [ATT guard][dec10-secret-guard] [Failure path][dec10-secret-abort]
+- Retail 12.1.7 tightened secret arguments for `C_Intl.CompareStrings` and `C_Intl.IsNormalized`, first observed on PTR 70986. Retail PTR retains the restriction. Current master skips the optional selection on interfaces 120107 and newer before building candidates, and stops the hover if the client refuses a comparison on another route. The pinned Forever declaration still says `AllowedWhenTainted`. [First PTR change][dec2-intl-first] [Retail PTR declaration][dec10-ptr2-intl] [ATT guard][dec10-secret-guard] [Failure path][dec10-secret-abort]
 
 - Master marks spawn and layer GUID fields as obfuscated on Forever and Retail interfaces 120107 or newer. The tooltip and Information settings suppress Alive, Spawned and Layer on those routes. This is separate from public API availability. Blizzard TOC family selectors remain visible in the exported source. Actual ATT data loading requires a client check. [ATT flag][dec10-guid-flag] [Tooltip][dec10-guid-tooltip] [Information settings][dec10-guid-setting]
 
@@ -522,8 +525,8 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 
 - Master has 4,889 tracked Lua files, 16 XML files and one addon TOC. The counts distinguish maintained code, canonical callbacks, generated output, templates and non-addon tooling.
 - Enumerated the 55 public wrapper members and marked the 14 development-only adapters. All 69 inventory rows map to a lifecycle family. The native table distinguishes 48 master candidates from six pending candidates.
-- Rescanned the 4,856 tracked Lua files under `src`, `lib`, `.contrib/.db` and `db` for audited legacy names and the PTR2 declaration deletions. Verified changed settings call sites, dispatch guards, templates and generated counts at the attested baseline.
-- Verified all eight branch heads and version stamps. Compared full 12.2.0 PTR2 generated declarations and deprecation payloads against the 71138 audit baseline, then checked the overlap against master callers. Historical D/R links remain pinned to their source events.
+- Rescanned the 4,856 tracked Lua files under `src`, `lib`, `.contrib/.db` and `db` for audited legacy names and the Retail PTR declaration deletions. Verified changed settings call sites, dispatch guards, templates and generated counts at the attested baseline.
+- Verified the branch heads and version stamps for six live clients and both Retail test channels. Compared the selected 12.2.0 Retail PTR generated declarations and deprecation payloads against the 71138 audit baseline, then checked the overlap against master callers. Historical D/R links remain pinned to their source events.
 - The lifecycle tables retain the predecessor and first-local source comparisons, including game-type selectors, TOCs and later local events.
 - All 23 Lua 5.1 suites passed at the pinned ATT baseline, including wrapper, Information settings and TOC fixtures.
 - Lifecycle and availability classifications use static source evidence. The Lua fixtures exercise ATT with simulated client APIs. Native exports, in-game UI behaviour and actual execution of regenerated data require a client check.
@@ -544,7 +547,7 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e10]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua#L8
 [e11]: https://github.com/Gethe/wow-ui-source/blob/cf7fa921a8d8e8256a987f0b6f8bc3a09bd2ef24/Interface/AddOns/Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua#L8
 [e12]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua#L8
-[e13]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua#L8
+[e13]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua#L8
 [e14]: https://github.com/Gethe/wow-ui-source/blob/9ad649eb770673ad5a49367396e568f394480cf0/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatInfo.lua#L8
 [e15]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatInfo.lua#L8
 [e16]: https://github.com/Gethe/wow-ui-source/blob/5de3826697acde236ccda485bc7deccee5a2f8ab/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatInfo.lua#L8
@@ -557,7 +560,7 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e23]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatInfo.lua#L8
 [e24]: https://github.com/Gethe/wow-ui-source/blob/cf7fa921a8d8e8256a987f0b6f8bc3a09bd2ef24/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatInfo.lua#L8
 [e25]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatInfo.lua#L8
-[e26]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatInfo.lua#L8
+[e26]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatInfo.lua#L8
 [e27]: https://github.com/Gethe/wow-ui-source/blob/aaaeb7f6ee6acd55932fe5d50fe86aba20697de0/AddOns/Blizzard_APIDocumentation/ChatInfoDocumentation.lua#L114
 [e28]: https://warcraft.wiki.gg/wiki/Patch_8.0.1/API_changes
 [e29]: https://github.com/Gethe/wow-ui-source/blob/742bf9604e0009bebb9a61a4f953d2661f8b387e/Interface/AddOns/Blizzard_Deprecated/Deprecated_10_2_7.lua#L95
@@ -573,8 +576,8 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e39]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_UIPanels_Game/TBC/MerchantFrame.lua#L191
 [e40]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L253
 [e41]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L278
-[e42]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L253
-[e43]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L278
+[e42]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L253
+[e43]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L278
 [e44]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L258
 [e45]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L307
 [e46]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_UIPanels_Game/Vanilla/MerchantFrame.lua#L168
@@ -587,8 +590,8 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e53]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_UIPanels_Game/TBC/MerchantFrame.lua#L219
 [e54]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L258
 [e55]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L307
-[e56]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L258
-[e57]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L307
+[e56]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L258
+[e57]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L307
 [e58]: https://github.com/Gethe/wow-ui-source/commit/e97025bc56d48bac9341aae1cc5f4ec07d17ef6e
 [e59]: https://github.com/Gethe/wow-ui-source/blob/fa3531505e3e2406f9e3d5a0fbd9644bd5c85227/Interface/AddOns/Blizzard_Deprecated/Deprecated_11_0_5.lua#L11
 [e60]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_UIPanels_Game/Vanilla/MerchantFrame.lua#L200
@@ -621,7 +624,7 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e87]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_UnitPopup/Classic/UnitPopupButtons_Shared.lua#L499
 [e88]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_UnitPopup/Classic/UnitPopupButtons_Shared.lua#L499
 [e89]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_CompactRaidFrames/Mainline/Blizzard_CompactRaidFrameManager.lua#L433
-[e90]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_CompactRaidFrames/Mainline/Blizzard_CompactRaidFrameManager.lua#L433
+[e90]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_CompactRaidFrames/Mainline/Blizzard_CompactRaidFrameManager.lua#L433
 [e91]: https://github.com/Gethe/wow-ui-source/commit/afa2ff42802ff4cdb2fe8e4f9c533930c6061d4c
 [e92]: https://github.com/Gethe/wow-ui-source/blob/742bf9604e0009bebb9a61a4f953d2661f8b387e/Interface/AddOns/Blizzard_Deprecated/Deprecated_10_1_0.lua#L11
 [e93]: https://github.com/Gethe/wow-ui-source/blob/8681bc05e92f528c52c6a0b4ad1556688154ce71/Interface/AddOns/Blizzard_Deprecated/Deprecated_3_4_2.lua#L10
@@ -640,14 +643,14 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e106]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatFrame.lua#L43
 [e107]: https://github.com/Gethe/wow-ui-source/blob/cf7fa921a8d8e8256a987f0b6f8bc3a09bd2ef24/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatFrame.lua#L43
 [e108]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatFrame.lua#L43
-[e109]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatFrame.lua#L43
+[e109]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatFrame.lua#L43
 [e110]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatFrame.lua#L66
 [e111]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatFrame.lua#L66
 [e112]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatFrame.lua#L66
 [e113]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatFrame.lua#L66
 [e114]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatFrame.lua#L66
 [e115]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatFrame.lua#L66
-[e116]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatFrame.lua#L66
+[e116]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_DeprecatedChatInfo/Deprecated_ChatFrame.lua#L66
 [e117]: https://github.com/Gethe/wow-ui-source/blob/f0084386950fe3dc31a1d61de33b364e268cf66b/Interface/SharedXML/TimeUtil.lua#L265
 [e118]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L364
 [e119]: https://github.com/Gethe/wow-ui-source/blob/8681bc05e92f528c52c6a0b4ad1556688154ce71/Interface/SharedXML/TimeUtil.lua#L265-L266
@@ -660,7 +663,7 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e126]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L309
 [e127]: https://github.com/Gethe/wow-ui-source/blob/cf7fa921a8d8e8256a987f0b6f8bc3a09bd2ef24/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L363
 [e128]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L364
-[e129]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L364
+[e129]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L364
 [e130]: https://github.com/Gethe/wow-ui-source/blob/742bf9604e0009bebb9a61a4f953d2661f8b387e/Interface/AddOns/Blizzard_Deprecated/Deprecated_11_0_0.lua#L5
 [e131]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_Menu/11_0_0_MenuImplementationGuide.lua#L4
 [e132]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L1378
@@ -674,35 +677,35 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e140]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L1262
 [e141]: https://github.com/Gethe/wow-ui-source/blob/cf7fa921a8d8e8256a987f0b6f8bc3a09bd2ef24/Interface/AddOns/Blizzard_Menu/11_0_0_MenuImplementationGuide.lua#L4
 [e142]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L1378
-[e143]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L1378
+[e143]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L1378
 [e144]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L1404
 [e145]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L1289
 [e146]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L1289
 [e147]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L1289
 [e148]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L1289
 [e149]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L1404
-[e150]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L1404
+[e150]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L1404
 [e151]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L338
 [e152]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L297
 [e153]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L297
 [e154]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L297
 [e155]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L297
 [e156]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L338
-[e157]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L338
+[e157]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L338
 [e158]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L414
 [e159]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L373
 [e160]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L373
 [e161]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L373
 [e162]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L373
 [e163]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L414
-[e164]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L414
+[e164]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L414
 [e165]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L77
 [e166]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L76
 [e167]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L76
 [e168]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L76
 [e169]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_SharedXML/Classic/UIDropDownMenu.lua#L76
 [e170]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L77
-[e171]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L77
+[e171]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenu.lua#L77
 [e172]: https://github.com/Gethe/wow-ui-source/blob/f0084386950fe3dc31a1d61de33b364e268cf66b/Interface/SharedXML/Settings/Blizzard_Deprecated.lua#L4
 [e173]: https://github.com/Gethe/wow-ui-source/commit/a2be406dbd035af8d82716449610aba97090ffe3
 [e174]: https://github.com/Gethe/wow-ui-source/blob/a433729bcb12b683d7853c7a7bd3eaff3d23d642/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Deprecated.lua#L1
@@ -723,112 +726,112 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e189]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_ChatFrameBase/Shared/ChatFrameUtil.lua#L184
 [e190]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_ChatFrameBase/Shared/ChatFrameUtil.lua#L184
 [e191]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_ChatFrameBase/Shared/ChatFrameUtil.lua#L251
-[e192]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_ChatFrameBase/Shared/ChatFrameUtil.lua#L251
+[e192]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_ChatFrameBase/Shared/ChatFrameUtil.lua#L251
 [e193]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_ChatFrameBase/Mainline/ChatFrameUtilOverrides.lua#L14
 [e194]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_ChatFrameBase/Classic/ChatFrameUtilOverrides.lua#L1
 [e195]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_ChatFrameBase/Classic/ChatFrameUtilOverrides.lua#L1
 [e196]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_ChatFrameBase/Classic/ChatFrameUtilOverrides.lua#L1
 [e197]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_ChatFrameBase/Classic/ChatFrameUtilOverrides.lua#L1
 [e198]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_ChatFrameBase/Mainline/ChatFrameUtilOverrides.lua#L14
-[e199]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_ChatFrameBase/Mainline/ChatFrameUtilOverrides.lua#L14
+[e199]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_ChatFrameBase/Mainline/ChatFrameUtilOverrides.lua#L14
 [e200]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L1052
 [e201]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_UIPanels_Game/Vanilla/MerchantFrame.lua#L791
 [e202]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_UIPanels_Game/TBC/MerchantFrame.lua#L855
 [e203]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_UIPanels_Game/TBC/MerchantFrame.lua#L855
 [e204]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_UIPanels_Game/TBC/MerchantFrame.lua#L855
 [e205]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L1052
-[e206]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L1052
+[e206]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua#L1052
 [e207]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L97
 [e208]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L78
 [e209]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L78
 [e210]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L78
 [e211]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L78
 [e212]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L97
-[e213]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L97
+[e213]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L97
 [e214]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L255
 [e215]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L255
 [e216]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L255
 [e217]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L255
 [e218]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L255
 [e219]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L255
-[e220]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L255
+[e220]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L255
 [e221]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L275
 [e222]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L275
 [e223]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L275
 [e224]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L275
 [e225]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L275
 [e226]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L275
-[e227]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L275
+[e227]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L275
 [e228]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L237
 [e229]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L237
 [e230]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L237
 [e231]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L237
 [e232]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L237
 [e233]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L237
-[e234]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L237
+[e234]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_Menu/DropdownButton.lua#L237
 [e235]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_Menu/MenuTemplates.lua#L804
 [e236]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_Menu/MenuTemplates.lua#L603
 [e237]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_Menu/MenuTemplates.lua#L603
 [e238]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_Menu/MenuTemplates.lua#L603
 [e239]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_Menu/MenuTemplates.lua#L603
 [e240]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_Menu/MenuTemplates.lua#L804
-[e241]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_Menu/MenuTemplates.lua#L804
+[e241]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_Menu/MenuTemplates.lua#L845
 [e242]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_Menu/MenuUtil.lua#L224
 [e243]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_Menu/MenuUtil.lua#L224
 [e244]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_Menu/MenuUtil.lua#L224
 [e245]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_Menu/MenuUtil.lua#L224
 [e246]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_Menu/MenuUtil.lua#L224
 [e247]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_Menu/MenuUtil.lua#L224
-[e248]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_Menu/MenuUtil.lua#L224
+[e248]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_Menu/MenuUtil.lua#L224
 [e249]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L212
 [e250]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L178
 [e251]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L178
 [e252]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L178
 [e253]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L178
 [e254]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L212
-[e255]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L212
+[e255]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L212
 [e256]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L101
 [e257]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L67
 [e258]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L67
 [e259]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L67
 [e260]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L67
 [e261]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L101
-[e262]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L101
+[e262]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_SharedXML/TimeUtil.lua#L101
 [e263]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L144
 [e264]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L143
 [e265]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L143
 [e266]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L143
 [e267]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L143
 [e268]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L144
-[e269]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L144
+[e269]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L144
 [e270]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L134
 [e271]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L133
 [e272]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L133
 [e273]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L133
 [e274]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L133
 [e275]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L134
-[e276]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L134
+[e276]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L134
 [e277]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L162
 [e278]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L161
 [e279]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L161
 [e280]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L161
 [e281]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L161
 [e282]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L162
-[e283]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L162
+[e283]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L162
 [e284]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L166
 [e285]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L165
 [e286]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L165
 [e287]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L165
 [e288]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L165
 [e289]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L166
-[e290]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L166
+[e290]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua#L166
 [e291]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L287
 [e292]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L233
 [e293]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L233
 [e294]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L233
 [e295]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L242
 [e296]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L287
-[e297]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L287
+[e297]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameScriptDocumentation.lua#L305
 [e298]: https://github.com/Gethe/wow-ui-source/blob/2ab5d546be8afbb381671c99ce8147ddc9004780/Interface/AddOns/Blizzard_DeprecatedCurrencyScript/Deprecated_CurrencyScript.lua#L11
 [e299]: https://github.com/Gethe/wow-ui-source/commit/7b27d6845ca49ecb713d49f49c22d9f0fb43f3e4
 [e300]: https://github.com/Gethe/wow-ui-source/blob/fbee1ffe0d1d9523b2080a4ce3efa96623e47694/Interface/AddOns/Blizzard_DeprecatedCurrencyScript/Deprecated_CurrencyScript.lua#L11
@@ -946,7 +949,7 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e412]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_TradeSkillUI/Wrath/Blizzard_TradeSkillUI.lua#L189
 [e413]: https://github.com/Gethe/wow-ui-source/commit/9ad649eb770673ad5a49367396e568f394480cf0
 [e414]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_DeprecatedSpecialization/Deprecated_Specialization_Standard.lua#L16
-[e415]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_DeprecatedSpecialization/Deprecated_Specialization_Standard.lua#L16
+[e415]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_DeprecatedSpecialization/Deprecated_Specialization_Standard.lua#L16
 [e416]: https://warcraft.wiki.gg/wiki/API_GetActiveTalentGroup
 [e417]: https://github.com/Gethe/wow-ui-source/commit/5de3826697acde236ccda485bc7deccee5a2f8ab
 [e418]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_DeprecatedSpecialization/Deprecated_Specialization_Vanilla.lua#L21
@@ -957,7 +960,7 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e423]: https://github.com/Gethe/wow-ui-source/commit/ff85f79b0b41af33b07303506db95e354a065cdd
 [e424]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_DeprecatedSpecialization/Deprecated_Specialization_Wrath.lua#L21
 [e425]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_DeprecatedSpecialization/Deprecated_Specialization_Standard.lua#L13
-[e426]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_DeprecatedSpecialization/Deprecated_Specialization_Standard.lua#L13
+[e426]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_DeprecatedSpecialization/Deprecated_Specialization_Standard.lua#L13
 [e427]: https://warcraft.wiki.gg/wiki/API_GetSpellLink
 [e428]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_Deprecated/11_0_0_SpellBookAPITransitionGuide.lua#L27
 [e429]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_UIPanels_Game/Vanilla/QuestInfo.lua#L1036
@@ -997,15 +1000,15 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e463]: https://github.com/Gethe/wow-ui-source/commit/cf7fa921a8d8e8256a987f0b6f8bc3a09bd2ef24
 [e464]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L16
 [e465]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L4
-[e466]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L16
-[e467]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L4
+[e466]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L16
+[e467]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L4
 [e468]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L22
 [e469]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L22
 [e470]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L22
 [e471]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L22
 [e472]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L22
 [e473]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L22
-[e474]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L22
+[e474]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L22
 [e475]: https://github.com/Gethe/wow-ui-source/blob/742bf9604e0009bebb9a61a4f953d2661f8b387e/Interface/AddOns/Blizzard_Deprecated/Deprecated_11_0_0.lua#L23
 [e476]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_FrameXMLBase/Classic/IconDataProviderOverrides.lua#L5
 [e477]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_FrameXMLBase/Classic/IconDataProviderOverrides.lua#L5
@@ -1023,7 +1026,7 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e489]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L11
 [e490]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L11
 [e491]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L11
-[e492]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L11
+[e492]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L11
 [e493]: https://github.com/Gethe/wow-ui-source/commit/45cb43fde1273ac34a6238cd5c1a377013067049
 [e494]: https://github.com/Gethe/wow-ui-source/blob/742bf9604e0009bebb9a61a4f953d2661f8b387e/Interface/AddOns/Blizzard_Deprecated/Deprecated_10_2_5.lua#L42
 [e495]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_Deprecated/Deprecated_1_15_8.lua#L18
@@ -1036,17 +1039,17 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e502]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_Deprecated/Deprecated_1_15_8.lua#L5
 [e503]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L997
 [e504]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L997
-[e505]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L997
+[e505]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L997
 [e506]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L986
 [e507]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_FrameXML/Classic/AlertFrameSystems.lua#L912
 [e508]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_FrameXML/Classic/AlertFrameSystems.lua#L912
 [e509]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_FrameXML/Classic/AlertFrameSystems.lua#L912
 [e510]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_FrameXML/Classic/AlertFrameSystems.lua#L912
 [e511]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L986
-[e512]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L986
+[e512]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L986
 [e513]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_Professions.lua#L378
 [e514]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_Professions.lua#L378
-[e515]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_Professions.lua#L378
+[e515]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_Professions.lua#L412
 [e516]: https://github.com/Gethe/wow-ui-source/blob/e97025bc56d48bac9341aae1cc5f4ec07d17ef6e/Interface/AddOns/Blizzard_DeprecatedCombatLog/Deprecated_CombatLog.lua#L18
 [e517]: https://github.com/Gethe/wow-ui-source/blob/6edfb32fe366d0759aee9749e53e549cf98da9fc/Interface/AddOns/Blizzard_DeprecatedCombatLog/Deprecated_CombatLog.lua#L18
 [e518]: https://github.com/Gethe/wow-ui-source/blob/fa643dda0b6266402dceea40e90a5f7c381ad26e/Interface/AddOns/Blizzard_DeprecatedCombatLog/Deprecated_CombatLog.lua#L18
@@ -1054,36 +1057,32 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [e520]: https://github.com/Gethe/wow-ui-source/blob/fc86c0e9dcdcf6be3938fb3e2547581f509572ea/Interface/AddOns/Blizzard_DeprecatedCombatLog/Deprecated_CombatLog.lua#L18
 [e521]: https://github.com/Gethe/wow-ui-source/blob/cf7fa921a8d8e8256a987f0b6f8bc3a09bd2ef24/Interface/AddOns/Blizzard_DeprecatedCombatLog/Deprecated_CombatLog.lua#L18
 [e522]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/CombatLogDocumentation.lua#L60
-[e523]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/CombatLogSecureDocumentation.lua#L6
-[e524]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_DeprecatedCombatLog/Deprecated_CombatLog.lua#L10
+[e523]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/CombatLogSecureDocumentation.lua#L6
+[e524]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_DeprecatedCombatLog/Deprecated_CombatLog.lua#L10
 [n1-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/AddOnsDocumentation.lua#L165
 [n1-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/AddOnsDocumentation.lua#L154
 [n1-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/AddOnsDocumentation.lua#L154
 [n1-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/AddOnsDocumentation.lua#L154
 [n1-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/AddOnsDocumentation.lua#L154
 [n1-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/AddOnsDocumentation.lua#L165
-[n1-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/AddOnsDocumentation.lua#L165
 [n2-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/BattleNetDocumentation.lua#L334
 [n2-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/BattleNetDocumentation.lua#L153
 [n2-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/BattleNetDocumentation.lua#L153
 [n2-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/BattleNetDocumentation.lua#L162
 [n2-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/BattleNetDocumentation.lua#L162
 [n2-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/BattleNetDocumentation.lua#L334
-[n2-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/BattleNetDocumentation.lua#L334
 [n3-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L516
 [n3-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L358
 [n3-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L358
 [n3-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L358
 [n3-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L358
 [n3-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L516
-[n3-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L516
 [n4-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L564
 [n4-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L403
 [n4-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L403
 [n4-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L403
 [n4-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L403
 [n4-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L564
-[n4-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua#L564
 [n5-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/CombatLogDocumentation.lua#L58
 [n5-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/CombatLogDocumentation.lua#L58
 [n5-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/CombatLogDocumentation.lua#L58
@@ -1094,242 +1093,200 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [n6-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua#L56
 [n6-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua#L56
 [n6-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua#L161
-[n6-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua#L161
 [n7-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua#L249
 [n7-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua#L87
 [n7-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua#L87
 [n7-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua#L87
 [n7-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua#L87
 [n7-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua#L249
-[n7-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua#L249
 [n8-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua#L281
 [n8-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua#L281
-[n8-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua#L281
 [n9-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/GossipInfoDocumentation.lua#L60
 [n9-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/GossipInfoDocumentation.lua#L60
 [n9-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/GossipInfoDocumentation.lua#L60
 [n9-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/GossipInfoDocumentation.lua#L60
 [n9-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/GossipInfoDocumentation.lua#L60
 [n9-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/GossipInfoDocumentation.lua#L60
-[n9-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/GossipInfoDocumentation.lua#L60
 [n10-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L11
 [n10-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L11
 [n10-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L11
 [n10-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L11
 [n10-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L11
 [n10-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L11
-[n10-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L11
 [n11-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L125
 [n11-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L119
 [n11-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L119
 [n11-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L119
 [n11-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L119
 [n11-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L125
-[n11-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L125
 [n12-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354
 [n12-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L197
 [n12-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L197
 [n12-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L197
 [n12-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L197
 [n12-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354
-[n12-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354
 [n13-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L404
 [n13-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L229
 [n13-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L229
 [n13-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L229
 [n13-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L229
 [n13-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L404
-[n13-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L404
 [n14-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L451
 [n14-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L243
 [n14-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L243
 [n14-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L243
 [n14-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L243
 [n14-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L451
-[n14-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L451
 [n15-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L581
 [n15-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L351
 [n15-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L351
 [n15-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L351
 [n15-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L351
 [n15-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L581
-[n15-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L581
 [n16-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L611
 [n16-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L379
 [n16-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L379
 [n16-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L379
 [n16-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L379
 [n16-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L611
-[n16-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L611
 [n17-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L626
 [n17-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L393
 [n17-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L393
 [n17-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L393
 [n17-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L393
 [n17-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L626
-[n17-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L626
 [n18-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L659
 [n18-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L425
 [n18-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L425
 [n18-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L425
 [n18-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L425
 [n18-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L659
-[n18-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L659
 [n19-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L771
 [n19-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L771
-[n19-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L771
 [n20-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L954
 [n20-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L659
 [n20-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L659
 [n20-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L659
 [n20-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L659
 [n20-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L954
-[n20-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L954
 [n21-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L970
 [n21-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L674
 [n21-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L674
 [n21-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L674
 [n21-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L674
 [n21-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L970
-[n21-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L970
 [n22-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L1020
 [n22-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L690
 [n22-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L690
 [n22-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L690
 [n22-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L690
 [n22-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L1020
-[n22-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L1020
 [n23-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemSocketInfoDocumentation.lua#L168
 [n23-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemSocketInfoDocumentation.lua#L168
-[n23-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemSocketInfoDocumentation.lua#L168
 [n24-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/MerchantFrameDocumentation.lua#L27
 [n24-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/MerchantFrameDocumentation.lua#L27
-[n24-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/MerchantFrameDocumentation.lua#L27
 [n27-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L143
 [n27-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L134
-[n27-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L143
 [n28-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L296
 [n28-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L105
 [n28-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L105
 [n28-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L105
 [n28-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L105
 [n28-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L287
-[n28-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L296
 [n29-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L366
 [n29-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L139
 [n29-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L139
 [n29-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L139
 [n29-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L139
 [n29-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L357
-[n29-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L366
 [n30-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L493
 [n30-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L484
-[n30-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L493
 [n31-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L571
 [n31-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L253
 [n31-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L253
 [n31-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L253
 [n31-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L253
 [n31-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L562
-[n31-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua#L571
 [n32-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/QuestLogDocumentation.lua#L493
 [n32-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/QuestLogDocumentation.lua#L493
-[n32-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/QuestLogDocumentation.lua#L493
 [n33-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/QuestLogDocumentation.lua#L931
 [n33-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/QuestLogDocumentation.lua#L931
-[n33-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/QuestLogDocumentation.lua#L931
 [n34-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ReputationInfoDocumentation.lua#L48
 [n34-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ReputationInfoDocumentation.lua#L48
-[n34-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/ReputationInfoDocumentation.lua#L48
 [n35-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L237
 [n35-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L60
 [n35-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L60
 [n35-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L60
 [n35-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L60
 [n35-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L237
-[n35-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L237
 [n36-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L254
 [n36-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L76
 [n36-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L76
 [n36-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L76
 [n36-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L76
 [n36-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L254
-[n36-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L254
 [n37-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L326
 [n37-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L108
 [n37-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L108
 [n37-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L108
 [n37-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L108
 [n37-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L309
-[n37-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L326
 [n38-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L433
 [n38-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L190
 [n38-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L190
 [n38-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L190
 [n38-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L190
 [n38-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L416
-[n38-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L433
 [n39-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L466
 [n39-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L221
 [n39-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L221
 [n39-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L221
 [n39-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L221
 [n39-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L449
-[n39-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L466
 [n40-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L535
 [n40-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L284
 [n40-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L284
 [n40-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L284
 [n40-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L284
 [n40-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L518
-[n40-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L535
 [n41-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L595
 [n41-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L341
 [n41-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L341
 [n41-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L341
 [n41-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L341
 [n41-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L578
-[n41-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L595
 [n42-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L612
 [n42-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L357
 [n42-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L357
 [n42-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L357
 [n42-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L357
 [n42-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L595
-[n42-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L612
 [n43-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L137
 [n43-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L137
-[n43-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L137
 [n44-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L290
 [n44-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L290
-[n44-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L290
 [n45-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L486
 [n45-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L486
-[n45-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L486
 [n46-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L720
 [n46-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L65
 [n46-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L65
 [n46-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L65
 [n46-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L65
 [n46-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L720
-[n46-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L720
 [n47-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L738
 [n47-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L82
 [n47-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L82
 [n47-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L82
 [n47-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L82
 [n47-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L738
-[n47-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L738
 [n48-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L473
 [n48-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L473
-[n48-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L473
 [n49-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L882
 [n49-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L25
 [n49-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L25
 [n49-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L25
 [n49-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L25
 [n49-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L882
-[n49-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L882
 [n51-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L39
 [n51-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L39
 [n51-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L39
@@ -1340,14 +1297,12 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [n53-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitAuraDocumentation.lua#L256
 [n53-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitAuraDocumentation.lua#L256
 [n53-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitAuraDocumentation.lua#L324
-[n53-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitAuraDocumentation.lua#L324
 [n54-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitAuraDocumentation.lua#L397
 [n54-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitAuraDocumentation.lua#L302
 [n54-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitAuraDocumentation.lua#L302
 [n54-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitAuraDocumentation.lua#L302
 [n54-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitAuraDocumentation.lua#L302
 [n54-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitAuraDocumentation.lua#L397
-[n54-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitAuraDocumentation.lua#L397
 
 [trade-linked-old]: https://github.com/Gethe/wow-ui-source/blob/8cab5e2d17f139d5b9ef0d48a2811bc1c1de1ee4/AddOns/Blizzard_TradeSkillUI/Blizzard_TradeSkillUI.lua#L694
 [trade-linked-new]: https://github.com/Gethe/wow-ui-source/blob/71fe1c05d301125ea99b3f74ed45f3baf52e9b4b/AddOns/Blizzard_TradeSkillUI/Blizzard_TradeSkillUI.lua#L125
@@ -1358,12 +1313,12 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [ptr-transmog-first]: https://github.com/Gethe/wow-ui-source/blob/b87363e0770c2f15b1e2f154de8ad3b0cf3ea90a/Interface/AddOns/Blizzard_DeprecatedTransmog/Deprecated_Transmog.lua#L9-L10
 [forever-bn-first]: https://github.com/Gethe/wow-ui-source/blob/bd2470aed543f72697a044e989285b6c83e63f73/Interface/AddOns/Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua#L39
 [forever-transmog-first]: https://github.com/Gethe/wow-ui-source/blob/f0da0a9171aa736c8a64d2b3a8ae70195f5d2afb/Interface/AddOns/Blizzard_DeprecatedTransmog/Deprecated_Transmog.lua#L9-L10
-[ptr-bn-current]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua#L39
+[ptr-bn-current]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua#L43
 [forever-bn-current]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua#L39
-[ptr-transmog-current]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_DeprecatedTransmog/Deprecated_Transmog.lua#L9-L10
+[ptr-transmog-current]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_DeprecatedTransmog/Deprecated_Transmog.lua#L9-L10
 [forever-transmog-current]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_DeprecatedTransmog/Deprecated_Transmog.lua#L9-L10
 [retail-bn-caller]: https://github.com/Gethe/wow-ui-source/blob/ab5cb850a3f65e742959e379c4689353a2f4549f/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsFrame.lua#L1397
-[ptr-transmog-structure]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/TransmogOutfitInfoDocumentation.lua#L921
+[ptr-transmog-structure]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/TransmogOutfitInfoDocumentation.lua#L921
 [spellbook-info-first]: https://github.com/Gethe/wow-ui-source/blob/135bcb0078dfd6cf243398fdc6ced1fe5ffb07e4/AddOns/Blizzard_APIDocumentation/SpellBookDocumentation.lua#L47-L57
 [spellbook-info-move]: https://github.com/Gethe/wow-ui-source/blob/a2be406dbd035af8d82716449610aba97090ffe3/Interface/AddOns/Blizzard_Deprecated/11_0_0_SpellBookAPITransitionGuide.lua#L126-L135
 [housing-contract-first]: https://github.com/Gethe/wow-ui-source/blob/dc62c613606d0be2467791243eae5eea79201de0/Interface/AddOns/Blizzard_DeprecatedHousingCatalog/Deprecated_HousingCatalog.lua#L74-L86
@@ -1417,8 +1372,6 @@ The following master tree IDs make the rescan reproducible. Pending branch conte
 [ui-reload-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_SharedXML/InterfaceUtil.lua#L1-L3
 [ui-panel-scroll-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_SharedXML/SecureScrollTemplates.xml#L3-L53
 [ui-reload-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_SharedXML/InterfaceUtil.lua#L1-L3
-[ui-panel-scroll-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_SharedXML/SecureScrollTemplates.xml#L3-L53
-[ui-reload-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_SharedXML/InterfaceUtil.lua#L1-L3
 [ui-scroll-d-retail-ptr]: https://github.com/Gethe/wow-ui-source/blob/2e924f73114377163da31609e56822d74df0becc/Interface/SharedXML/SecureScrollTemplates.xml#L5-L7
 [ui-scroll-d-retail]: https://github.com/Gethe/wow-ui-source/blob/6eca162dbca161e850b735bd5b08039f96caf2df/Interface/SharedXML/SecureScrollTemplates.xml#L5-L7
 [ui-scroll-d-era-ptr]: https://github.com/Gethe/wow-ui-source/blob/ddfbf3288df2e897818d8a8cdf76f1309bb20481/Interface/SharedXML/SecureScrollTemplates.xml#L5-L7

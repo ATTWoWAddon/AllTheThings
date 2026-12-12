@@ -3,8 +3,8 @@
 Refreshed on 2026-12-10 at [ATT master `ec8da4e623`][master].
 This proposal covers all **55 exports** of [`app.WOWAPI`][wrapper]. The table
 below records the effective contracts at that revision. The [lifecycle audit](deprecated-wow-api-audit.md#lifecycle-by-client)
-carries per-flavour deprecation and removal dates. The [12.2.0 differences](deprecated-wow-api-audit.md#retail-1220-ptr2-changes)
-are separate from the 12.1.7 Live and PTR. [Draft PR #2733][pr] tracks the separate migration of direct calls.
+carries per-flavour deprecation and removal dates. The [12.2.0 PTR changes](deprecated-wow-api-audit.md#retail-1220-ptr-changes)
+compare the selected test export with the 12.1.7 Live baseline. [Draft PR #2733][pr] tracks the separate migration of direct calls.
 
 ## Client coverage
 
@@ -16,12 +16,12 @@ are separate from the 12.1.7 Live and PTR. [Draft PR #2733][pr] tracks the separ
 | Mists Classic | [5.5.4 / 71317][v-mists] | `50504` | [Blizzard UI uses legacy tabs][book-mists] |
 | Titan Reforged | [3.80.2 / 71312][v-titan] | `38002` | [Blizzard UI uses legacy tabs][book-titan] |
 | Forever | [1.60.1 / 71346][v-forever] | `16001` | [Modern][book-forever] |
-| Retail PTR | [12.1.7 / 71238][v-ptr] | `120107` | [Modern][book-ptr] |
-| Retail PTR2 | [12.2.0 / 71371][v-ptr2] | `120200` | [Modern][book-ptr2] |
+| Retail PTR | [12.2.0 / 71371][v-ptr2] | `120200` | [Modern][book-ptr2] |
 
-The current Gethe pins cover eight client exports. Retail Live and the original
-PTR still use 12.1.7. The newer 12.2.0 export belongs to PTR2. The current
-TOC lists interface `120200`. [ATT TOC][dec10-att-toc]
+**Retail PTR rotates between test channels as the release cycle advances.** At each refresh, check Retail Live and all active Retail test channels (including `ptr` and `ptr2`). List at most one Retail PTR row: select the highest `major.minor.patch` version strictly above Retail Live, using the highest build only to break ties between qualifying channels. Omit the row when no test channel qualifies.
+
+The seven pinned exports include 12.2.0 from `ptr2`. The ATT TOC lists interface
+`120200`. [ATT TOC][dec10-att-toc]
 
 ATT now treats Forever separately from Retail. `IsForever` covers interface
 16001 through values below 20000, `IsRetail` requires interface 110000 or newer,
@@ -33,8 +33,8 @@ Gethe's pinned Blizzard declarations, UI calls and deprecation loaders are the
 primary evidence. Warcraft Wiki supplies dated history where Gethe lacks a
 record, as marked in the lifecycle audit. Declarations establish the exported
 contract; login state, feature availability and restricted results still require
-client checks. In particular, all eight declare the modern **knowledge and
-membership predicates**. Retail Live, Forever and both Retail PTRs declare the modern
+client checks. In particular, all seven declare the modern **knowledge and
+membership predicates**. Retail Live, Forever and the selected Retail PTR declare the modern
 **skill-line count, skill-line record and slot record**. The linked declarations distinguish these two contracts. [Era predicates][known-era]
 [Forever predicates][known-forever] [Retail predicates][known-retail]
 
@@ -44,24 +44,24 @@ membership predicates**. Retail Live, Forever and both Retail PTRs declare the m
 
 **Master now guards the optional tooltip prototype.** Retail 12.1.7
 tightened `C_Intl.CompareStrings` and `C_Intl.IsNormalized` to
-`AllowedWhenUntainted` for secret inputs. PTR2 retains that restriction.
+`AllowedWhenUntainted` for secret inputs. Retail PTR retains that restriction.
 The current Forever export still declares `AllowedWhenTainted`. ATT blocks
 the entire optional selection on interface 120107 or newer before building
 candidates. The guard covers potentially secret hovered names and candidate
 names. If comparison is refused on an eligible route, ATT skips that hover
 and stops retrying after repeated refusals. The ordinary tooltip path remains
 available. [Live comparison][intl-compare] [Live normalization][intl-normalize]
-[PTR2 comparison][dec10-ptr2-intl] [Forever comparison][intl-forever-compare]
+[Retail PTR comparison][dec10-ptr2-intl] [Forever comparison][intl-forever-compare]
 [ATT guard][dec10-secret-guard] [Refusal handling][dec10-secret-abort]
 
 `app.SpawnGUIDsObfuscated` is a client flag outside the 55-member wrapper
 inventory. It suppresses Alive, Spawned and Layer in tooltips and Information
 settings on Forever and Retail interfaces 120107 or newer. It does not
 imply a change to entity ID extraction or the availability of `UnitGUID`.
-The PTR2 `UnitFullName` name-specific secrecy predicate is a separate
+The Retail PTR `UnitFullName` name-specific secrecy predicate is a separate
 client check for the realm-reading path. [ATT flag][dec10-guid-flag]
 [Tooltip][dec10-guid-tooltip] [Information settings][dec10-guid-setting]
-[PTR2 declaration][dec10-ptr2-fullname] [ATT identity reader][dec10-name-call]
+[Retail PTR declaration][dec10-ptr2-fullname] [ATT identity reader][dec10-name-call]
 
 ### 2. Spell knowledge and book membership
 
@@ -120,7 +120,7 @@ before adopting it for `GetSpellRank` and retain database/class spell ranks
 and localized subtext for their separate callers. [ATT header][rank-header]
 [Forever subtext][rank-subtext] [Ranked skill-line API][rank-skill]
 
-**PTR2 12.2.0 declares a different loading contract.** All spell data is
+**Retail PTR 12.2.0 declares a different loading contract.** All spell data is
 available immediately. `IsSpellDataCached` tests whether a spell exists,
 and `RequestLoadSpellData` delivers `SPELL_DATA_LOAD_RESULT` before
 returning. `SPELL_TEXT_UPDATE` is registered for compatibility and no
@@ -178,7 +178,7 @@ consumers with the same resolver.
 - **Battle.net transport.** A missing sender is deliberately stored as `false`.
   Outgoing sync can fall back, but the incoming acknowledgement handler still
   calls it. The production transport fixture reproduced that error with the
-  sender disabled. All eight declare the sender, so this is a conditional
+  sender disabled. All seven declare the sender, so this is a conditional
   responder defect. Guard the incoming response path and preserve addon
   whispers, queued chunks and numeric Battle.net targets. [ACK handler][bnet-ack]
   [Battle.net declaration][bnet-era]
@@ -194,7 +194,7 @@ consumers with the same resolver.
   [Historical texture][trade-old] [Forever texture call][trade-forever]
   [ATT profession class][trade-use] [ATT recipe consumer][recipe-use]
 - **Currency and faction.** Currency readers index a modern record; the old
-  global tuple is structurally incompatible if selected. All eight declare the
+  global tuple is structurally incompatible if selected. All seven declare the
   namespace, so this is a fallback risk. Preserved legacy code shows tuple
   handling, while a historical shim aliases the modern table; commented code
   is not evidence that the global is still callable. Preserve an existing table
@@ -238,7 +238,7 @@ list the underlying candidates in priority order.
 | `issecretvalue` | Native predicate or false when the client lacks secret values | Keep |
 | `SendGameData` | Battle.net send or false member without transport | Adapt the incoming responder guard; keep numeric recipient IDs |
 | `SendChatMessage` | Chat send; forwards arguments and native result | Keep |
-| `SendAddonMessage` | Addon send; forwards arguments and native result | Keep explicit channel strings; PTR2 declares `ChatType` and PARTY default |
+| `SendAddonMessage` | Addon send; forwards arguments and native result | Keep explicit channel strings; Retail PTR declares `ChatType` and PARTY default |
 | `GetCoinTextureString` | Formatted money text | Keep |
 | `GetCurrencyInfo` | Modern info record or legacy tuple | Check fallback and fields consumed |
 | `GetCurrencyLink` | Currency hyperlink or nil | Check legacy path on tracks without the documented namespace |
@@ -293,7 +293,7 @@ list the underlying candidates in priority order.
 
 ## Chat argument metadata
 
-On PTR2 both `C_ChatInfo.SendAddonMessage` and `C_ChatInfo.SendChatMessage`
+On Retail PTR both `C_ChatInfo.SendAddonMessage` and `C_ChatInfo.SendChatMessage`
 declare `ChatType`. Addon messages declare a `PARTY` default, and chat
 retains a `SAY` default. Existing ATT addon-message callers pass a channel
 string. Preserve the result code and explicit routing in any later wrapper
@@ -302,7 +302,7 @@ migration. [Addon-message declaration][dec10-ptr2-addon] [Chat declaration][dec1
 
 ## Legacy fallback removal criterion
 
-This review establishes **no legacy fallback that is absent from all eight
+This review establishes **no legacy fallback that is absent from all seven
 pinned client tracks**. A documented replacement, lack of a shim file, lack of
 ATT callers, or an empty comparison-table cell does not establish native-global
 absence. Keep this question separate from normalizing a fallback's result.
@@ -328,9 +328,9 @@ rather than assigning a removal date or deleting a fallback.
 ## Implementation order and acceptance checks
 
 1. **Restricted tooltip helpers.** Verify the shipped guard on Live 120107,
-   PTR2 120200 and Forever 16001 with both sources of secret names and
+   Retail PTR 120200 and Forever 16001 with both sources of secret names and
    ordinary public tooltips. Exercise the normal fallback, refusal handling
-   and hidden GUID-derived settings. On PTR2 also verify the identity
+   and hidden GUID-derived settings. On Retail PTR also verify the identity
    path's handling of the `UnitFullName` realm component.
 2. **Spell predicates.** Use `AssignAPIWrapper` for candidate selection and
    small local adapters where contracts differ. Test modern-only Forever,
@@ -347,7 +347,7 @@ rather than assigning a removal date or deleting a fallback.
 5. **Spellbook and ranked lookup.** Test each backend as a complete set,
    player/pet slots, localized class and profession ranks, duplicate spell
    names, invalid slots, and pending-to-loaded header updates. Validate
-   Forever and a rank-era Classic client. On PTR2 verify immediate data, empty
+   Forever and a rank-era Classic client. On Retail PTR verify immediate data, empty
    subtext and synchronous notification without waiting for `SPELL_TEXT_UPDATE`.
    Keep the richer lookup
    independently reviewable.
@@ -403,12 +403,11 @@ where possible, with corresponding callers and regression checks together.
 [known-combined]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L755
 [book-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L486
 [book-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L486
-[book-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L486
 [book-record]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua#L1028
 [spell-shim]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L4-L23
 [rank-subtext]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L578-L594
 [cooldown-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L309-L324
-[cooldown-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L326-L341
+[cooldown-ptr]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L326-L341
 [guid-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L771
 [merchant-retail]: https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/MerchantFrameDocumentation.lua#L27
 [trade-old]: https://github.com/Gethe/wow-ui-source/blob/8cab5e2d17f139d5b9ef0d48a2811bc1c1de1ee4/AddOns/Blizzard_TradeSkillUI/Blizzard_TradeSkillUI.lua#L68
@@ -426,7 +425,6 @@ where possible, with corresponding callers and regression checks together.
 [v-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/version.txt#L1
 [v-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/version.txt#L1
 [v-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/version.txt#L1
-[v-ptr]: https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/version.txt#L1
 [book-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_FrameXMLBase/Classic/IconDataProviderOverrides.lua#L6
 [book-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_FrameXMLBase/Classic/IconDataProviderOverrides.lua#L6
 [book-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_FrameXMLBase/Classic/IconDataProviderOverrides.lua#L5
