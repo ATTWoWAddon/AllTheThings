@@ -286,11 +286,11 @@ local knownBy = {};
 ---@field factionID integer? # Horde or Alliance faction ID used for the localized group label.
 ---@field ignored boolean? # Excludes the character from tooltip lists.
 
---- Shortens local or realm-grouped character names while preserving colors and quantities.
+--- Formats character realm suffixes while preserving colors and quantities.
 ---@param character ATTCharacterIdentity? # Saved UI text and actual realm to format; nil yields "???".
 ---@param realmName string # Exact local realm name returned by GetRealmName.
 ---@param normalizedRealmName string # Normalized local realm name returned by GetNormalizedRealmName.
----@param stripRealm boolean? # Also remove a remote saved realm when it is already shown by a group heading.
+---@param stripRealm boolean? # Also remove the saved realm from cross-realm names.
 ---@return string displayName # Saved UI text with the matching realm suffix omitted, retaining colors and quantities.
 local function GetCharacterDisplayName(character, realmName, normalizedRealmName, stripRealm)
 	if not character then return "???"; end
@@ -367,6 +367,7 @@ local function BuildKnownByInfoForKind(tooltipInfo, kind)
 		-- Each setting controls its own grouping and sorting dimension.
 		local groupByRealm = settings:GetTooltipSetting("GroupByRealm");
 		local groupByFaction = settings:GetTooltipSetting("GroupByFaction");
+		local stripRealm = groupByRealm or not settings:GetTooltipSetting("ShowRealmNames");
 		if groupByRealm or groupByFaction then
 			app.Sort(knownBy,
 				--- Apply the current grouping settings when sorting character records.
@@ -402,7 +403,7 @@ local function BuildKnownByInfoForKind(tooltipInfo, kind)
 						FlushGroup();
 						realm, faction = characterRealm, characterFaction;
 					end
-					tinsert(names, GetCharacterDisplayName(character, realmName, normalizedRealmName, groupByRealm));
+					tinsert(names, GetCharacterDisplayName(character, realmName, normalizedRealmName, stripRealm));
 				end
 			end
 			FlushGroup();
@@ -410,7 +411,7 @@ local function BuildKnownByInfoForKind(tooltipInfo, kind)
 			app.Sort(knownBy, app.SortDefaults.name);
 			local names = {};
 			for _,character in ipairs(knownBy) do
-				tinsert(names, GetCharacterDisplayName(character, realmName, normalizedRealmName));
+				tinsert(names, GetCharacterDisplayName(character, realmName, normalizedRealmName, stripRealm));
 			end
 			tooltipInfo[#tooltipInfo+1] = { left = kind:format(table.concat(names, ", ")), wrap = true, color = app.Colors.TooltipDescription }
 		end
@@ -585,11 +586,12 @@ local function ProcessForKnownBy(t, reference, tooltipInfo)
 					color = app.Colors.TooltipDescription,
 				}
 				local realmName, normalizedRealmName = GetRealmName(), GetNormalizedRealmName();
+				local stripRealm = not settings:GetTooltipSetting("ShowRealmNames");
 				for i,data in ipairs(knownBy) do
 					local character = data[1];
 					tooltipInfo[#tooltipInfo+1] = {
 						---@diagnostic disable-next-line: undefined-field
-						left = "  " .. GetCharacterDisplayName(character, realmName, normalizedRealmName),
+						left = "  " .. GetCharacterDisplayName(character, realmName, normalizedRealmName, stripRealm),
 						right = data[2] .. " / " .. data[3],
 					}
 				end

@@ -80,7 +80,7 @@
 
 --- Grouping settings disabled so this suite continues to exercise flat character names.
 ---@class ATTNameTestSettings
----@field GetTooltipSetting fun(self: ATTNameTestSettings, key: string): false # Returns false for the realm and faction grouping switches.
+---@field GetTooltipSetting fun(self: ATTNameTestSettings, key: string): boolean # Shows foreign realm suffixes and disables grouping.
 
 --- Minimal addon services referenced by the extracted tooltip processors.
 ---@class ATTTooltipTestApp
@@ -223,11 +223,11 @@ local function fixture(opts)
 	local app={
 		IsForever=opts.forever~=false,IsClassic=opts.classic or false,GameBuildVersion=opts.build or 16001,GUID="current",
 		Settings={
-			--- Keeps both grouping switches disabled for the existing flat-name cases.
+			--- Opts in to foreign realm suffixes for the flat-name formatting cases.
 			---@param _self ATTNameTestSettings # Fixture settings instance.
-			---@param _key string # Tooltip grouping setting being queried.
-			---@return false enabled # Grouping remains disabled in this suite.
-			GetTooltipSetting=function(_self,_key) return false end,
+			---@param key string # Tooltip setting being queried.
+			---@return boolean enabled # Whether this display option is enabled.
+			GetTooltipSetting=function(_self,key) return key=="ShowRealmNames" end,
 		},L={KNOWN_BY="Known by %s",COMPLETED_BY="Completed by %s",OWNED_BY="Owned by %s"},
 		Colors={TooltipDescription="description"},AccountWideQuestsDB={},WOWAPI={},
 		SortDefaults={
