@@ -140,7 +140,7 @@ NEVER_IMPLEMENTED = createPhase({
 		-- pt = "",
 		ru = "Никогда не был доступен игрокам.",
 		cn = "此项玩家永远无法获得。",
-		tw = "此項玩家永遠無法獲得。",
+		tw = "此內容從未對玩家開放。",
 	},
 });
 REMOVED_FROM_GAME = createPhase({
@@ -193,7 +193,7 @@ REAL_MONEY = createPhase({
 		pt = "Saldo Battle.net",
 		ru = "Кошелек Battle.net",
 		cn = "战网点数",
-		tw = "Battle.net 點數",
+		tw = "真實貨幣",
 	},
 	description = {
 		en = "This Thing is locked behind a paywall which requires Battle.net Balance or Real Money.",
@@ -206,7 +206,7 @@ REAL_MONEY = createPhase({
 		-- pt = "",
 		ru = "Может быть скрыто за вложением денег, возможно, игровой магазин, другая игра Blizzard и \"Пригласи Друга\".",
 		cn = "该物品需要付费解锁，需使用战网余额或真实货币购买。",
-		tw = "這被鎖定在付費牆後面，例如遊戲內商店、另一個暴雪產品或招兵買馬召集令。",
+		tw = "此內容需使用 Battle.net點數或真實貨幣付費才能解鎖。",
 	},
 	lore = {
 		en = "The act of encouraging the use of real money in any version of the game is widely frowned upon. Participate in this content at your own risk.",
@@ -328,7 +328,7 @@ TRADING_POST = createPhase({
 		-- pt = "",
 		ru = "Эта Штучка доступна в Торговой лавке.",
 		cn = "该物品可在商栈购买。",
-		tw = "該物品可以在貿易站購買",
+		tw = "此內容可透過貿易站取得。",
 	},
 });
 ELITE_PVP_REQUIREMENT = createPhase({
@@ -348,7 +348,7 @@ ELITE_PVP_REQUIREMENT = createPhase({
 		-- pt = "",
 		ru = "ПвП Элита / Гладиатор",
 		cn = "PvP 精良/角斗士",
-		tw = "PvP 精良/鬥士",
+		tw = "PvP 精英／鬥士",
 	},
 	description = {
 		en = "This can no longer be purchased or unlocked as Transmog unless you have the required PvP title or rating, or met that season's ranking cutoff.",
@@ -361,7 +361,7 @@ ELITE_PVP_REQUIREMENT = createPhase({
 		-- pt = "",
 		ru = "Это больше нельзя будет купить или получить в коллекцию, если у вас нет необходимого PvP титула или если вы не входили в топ % лучших в этом сезоне.",
 		cn = "除非您拥有所需的 PvP 头衔、所需的 PvP 等级或处于该赛季的前 %，否则无法再购买或解锁幻化。",
-		tw = "除非您擁有所需的 PvP 頭銜、所需的 PvP 等級或處於該賽季的前 %，否則無法再購買或解鎖塑形。",
+		tw = "除非你擁有所需的 PvP 頭銜、達到所需的 PvP 積分，或曾達到該賽季的排名門檻，否則無法再購買此內容或解鎖其塑形。",
 	},
 });
 UNLEARNABLE = createPhase({
@@ -428,7 +428,7 @@ CONDITIONALLY_AVAILABLE = createPhase({
 		-- pt = "",
 		ru = "Это больше не доступно, если вы не знаете кого-то, у кого есть доступ к предметам, используемым для вызова босса.",
 		cn = "除非您认识可以使用用于召唤首领的物品的人，否则这将不再可用。",
-		tw = "除非您認識可以使用用於召喚首領的物品的人，否則這將不再可用。",
+		tw = "除非您認識能取得召喚首領所需物品的人，否則此內容已無法取得。",
 	},
 	lore = {
 		en = "Note: Most Summoning Items can be reobtained if you had them in the past by talking to the respective NPC.",
@@ -441,7 +441,7 @@ CONDITIONALLY_AVAILABLE = createPhase({
 		-- pt = "",
 		ru = "Примечание: Большинство предметов призыва можно получить повторно, если они у Вас были раньше, поговорив с соответствующим NPC.",
 		cn = "注意：如果过去拥有大多数召唤物品，则可以通过与相应的 NPC 交谈来重新获得它们。",
-		tw = "注意：如果過去擁有大多數召喚物品，則可以通過與相應的 NPC 交談來重新獲得它們。",
+		tw = "注意：只要您過去曾擁有，大多數召喚物品都可透過與對應的 NPC 交談重新取得。",
 	},
 });
 
@@ -461,7 +461,7 @@ TEMP_MOP_LEGENDARY_CLOAK_PHASE = createPhase({
 		-- pt = "",
 		ru = "Ордос - Легендарный плащ",
 		cn = "斡耳朵斯 - 传奇披风",
-		tw = "歐朵斯 - 傳奇披風",
+		tw = "歐朵斯－傳說披風",
 	},
 	description = {
 		en = "In Retail, accounts that previously completed the original Mists of Pandaria legendary cloak questline or earned the legendary cloak appearances in Mists of Pandaria Remix can access Ordos. Some of his drops are also available from the Black Market Auction House. To buy legendary quest rewards from the Blacktalon Quartermaster, the character must have completed the corresponding quests in the original questline.",
@@ -474,7 +474,7 @@ TEMP_MOP_LEGENDARY_CLOAK_PHASE = createPhase({
 		-- pt = "",
 		ru = "Это доступно только игрокам, которые выполнили цепочку квестов «Легендарный плащ» во время Mists of Pandaria или через BMAH.",
 		cn = "这仅适用于在《熊猫人之谜》完成传奇披风任务链、《熊猫人之谜：幻境新生》获取成就的玩家或通过黑市拍卖行获取。",
-		tw = "這僅適用於在《潘達利亞之謎》完成傳奇披風任務鏈、《混搭再造：潘達利亞之謎》取得成就的玩家或通過黑市拍賣行獲得。",
+		tw = "在現代版中，曾完成原版《潘達利亞之謎》的傳說披風任務線，或曾在《混搭再造：潘達利亞之謎》取得傳說披風外觀的帳號，皆可挑戰歐朵斯。歐朵斯的部分戰利品也可在黑市拍賣場取得。黑爪軍需官販售的傳說任務獎勵，須由曾完成原版對應任務的角色購買。",
 	},
 });
 
@@ -491,7 +491,7 @@ local defaultDescription = {
 	pt = "Isto não estava disponível até %s de %s.",
 	ru = "Это было недоступно до %s из %s.",
 	cn = "该功能直到 %s 的 %s 才可用。",
-	tw = "該功能直到 %s 的 %s 才可用。",
+	tw = "此內容自 %s（%s）開放後才可取得。",
 };
 local defaultLore = {
 	en = "If %s of %s is active on your server, simply turn this on.",
@@ -504,7 +504,7 @@ local defaultLore = {
 	pt = "Se %s de %s estiver ativo no seu servidor, basta ativar esta opção.",
 	ru = "Если %s из %s активен на вашем сервере, просто включите это.",
 	cn = "如果 %s 中的 %s 在您的服务器上处于活动状态，只需将其打开即可。",
-	tw = "如果 %s 中的 %s 在您的伺服器上處於啟用狀態，只需將其打開即可。",
+	tw = "如果你的伺服器已開放 %s（%s），請開啟此選項。",
 };
 -- #if ANYCLASSIC
 --- Prepares a Classic phase or returns its existing ID on other clients.
