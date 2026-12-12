@@ -12,6 +12,13 @@ maproot(DRAGON_ISLES, {
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,
 				groups = {
+					objective(1, {	-- 0/1 Lost Dragonscale used to teleport to near Wrathion's location
+						provider = { "i", 205456 },	-- Lost Dragonscale
+					}),
+					objective(2, {	-- 0/1 Meet Wrathion in Stormwind
+						provider = { "n", 189569 },	-- Wrathion <The Black Prince>
+						coord = { 79.8, 27.2, STORMWIND_CITY },
+					}),
 					i(205456, {	-- Lost Dragonscale
 						timeline = { ADDED_10_1_0 },
 					}),
@@ -23,6 +30,13 @@ maproot(DRAGON_ISLES, {
 				races = HORDE_ONLY,
 				isBreadcrumb = true,
 				groups = {
+					objective(1, {	-- 0/1 Lost Dragonscale used to teleport to near Ebyssian's location
+						provider = { "i", 205458 },	-- Lost Dragonscale
+					}),
+					objective(2, {	-- 0/1 Meet Ebyssian in Orgrimmar.
+						provider = { "n", 190239 },	-- Ebyssian
+						coord = { 44.2, 38.2, ORGRIMMAR },
+					}),
 					i(205458, {	-- Lost Dragonscale
 						timeline = { ADDED_10_1_0 },
 					}),

@@ -87,6 +87,11 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					coord = { 26.8, 62.5, THE_WAKING_SHORES },
 					cost = { { "i", 191255, 1 } },	-- 1x Greater Obsidian Key
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/1 Greater Obsidian Key
+							provider = { "i", 191255 },	-- Greater Obsidian Key
+						}),
+					},
 				}),
 				q(72338, {	-- Greater Obsidian Key
 					sourceQuest = 66805,	-- Keys of Loyalty
@@ -94,6 +99,11 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					coord = { 27.6, 56.5, THE_WAKING_SHORES },
 					cost = { { "i", 191255, 1 } },	-- 1x Greater Obsidian Key
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/1 Greater Obsidian Key
+							provider = { "i", 191255 },	-- Greater Obsidian Key
+						}),
+					},
 				}),
 				q(66126, {	-- Unlocking Our Past
 					qg = 187272,	-- Forgemaster Bazentus
@@ -101,6 +111,9 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					cost = { { "i", 191264, 1 } },	-- 1x Restored Obsidian Key
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/1 Restored Obsidian Key
+							provider = { "i", 191264 },	-- Restored Obsidian Key
+						}),
 						i(201755),	-- Obsidian Forgemaster's Strongbox
 						i(201754, {	-- Obsidian Forgemaster's Cache
 							sym = { { "select", "itemID",
@@ -115,6 +128,9 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					cost = { { "i", 191264, 1 } },	-- 1x Restored Obsidian Key
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/1 Restored Obsidian Key
+							provider = { "i", 191264 },	-- Restored Obsidian Key
+						}),
 						i(201818, {	-- Twilight Strongbox
 							sym = { { "select", "itemID", 201817 }, { "pop" } },	-- Twilight Cache
 						}),
@@ -131,22 +147,38 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					coord = { 26.8, 62.5, THE_WAKING_SHORES },
 					cost = { { "i", 191264, 1 } },	-- 1x Restored Obsidian Key
 					repeatable = true,
-					groups = { i(200069) },	-- Obsidian Cache
+					groups = {
+						objective(1, {	-- 0/1 Restored Obsidian Key
+							provider = { "i", 191264 },	-- Restored Obsidian Key
+						}),
+						i(200069),	-- Obsidian Cache
+					},
 				}),
 				q(66131, {	-- Unlocking Our Past
 					qg = 187447,	-- Sabellian
 					coord = { 27.6, 56.5, THE_WAKING_SHORES },
 					cost = { { "i", 191264, 1 } },	-- 1x Restored Obsidian Key
 					repeatable = true,
-					groups = { i(200069) },	-- Obsidian Cache
+					groups = {
+						objective(1, {	-- 0/1 Restored Obsidian Key
+							provider = { "i", 191264 },	-- Restored Obsidian Key
+						}),
+						i(200069),	-- Obsidian Cache
+					},
 				}),
 				q(67221, {	-- A Head For Metal
 					sourceQuest = 66359,	-- First Completion of 'Unlocking our Past' (Forgemaster Bazentus)
 					qg = 191194,	-- Weaponsmith Mida
 					coord = { 24.5, 60.9, THE_WAKING_SHORES },
 					isWeekly = true,
-					qi = 194971,	-- Crystalized Draconium (QI!)
-					groups = { i(194963) },	-- Plans: Black Dragon Seared Alloy (RECIPE!)
+					groups = {
+						objective(1, {	-- 0/1 Crystallized Draconium
+							provider = { "i", 194971 },	-- Crystallized Draconium
+							coord = { 30.6, 47.0, THE_WAKING_SHORES },
+							cr = 188048,	-- Crystallized Steelshard
+						}),
+						i(194963),	-- Plans: Black Dragon Seared Alloy (RECIPE!)
+					},
 				}),
 				q(66419, {	-- Allegiance to One
 					coord = { 25.0, 56.2, THE_WAKING_SHORES },
@@ -167,16 +199,49 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					sourceQuest = 66419,	-- Allegiance to One
 					qg = 191193,	-- Exadria
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/100% Burning Ascent djaradin disrupted
+							providers = {
+								{ "n", 181747 },	-- Qalashi Metalshaper
+								{ "n", 186483 },	-- Qalashi Steelcrafter
+								{ "n", 186512 },	-- Pirdan the Blinder
+								{ "n", 186783 },	-- Cauldronbearer Blakor
+								{ "n", 191876 },	-- Goruk Steelwall
+								{ "n", 181875 },	-- Olphis the Molten
+								{ "n", 186509 },	-- Modak Flamespit
+								{ "n", 186614 },	-- Qalashi Forces
+								{ "n", 191476 },	-- Searing Flame Harchek
+								{ "n", 191940 },	-- Qalashi Necksnapper
+								{ "n", 186109 },	-- Qalashi Necksnapper
+								{ "n", 186511 },	-- Piercer Gigra
+							},
+						}),
+					},
 				}),
 				q(66856, {	-- Becca Black and the Seven Gnomes
 					sourceQuest = 66419,	-- Allegiance to One
 					qg = 191014,	-- Becca Black
 					coord = { 26.5, 62.5, THE_WAKING_SHORES },
 					isDaily = true,
-					qis = {
-						193625,	-- Neltharus Forge Crystal (QI!)
-						193627,	-- Obsidian Crafting Fork (QI!)
-						193626,	-- Precision Pennyweight (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Obsidian Crafting Fork
+							provider = { "i", 193627 },	-- Obsidian Crafting Fork
+							coord = { 32.4, 68.4, THE_WAKING_SHORES },
+							cr = 191476,	-- Searing Flame Harchek
+						}),
+						objective(2, {	-- 0/1 Neltharus Forge Crystal
+							provider = { "i", 193625 },	-- Neltharus Forge Crystal
+							coord = { 34.8, 66.8, THE_WAKING_SHORES },
+							cr = 181875,	-- Olphis the Molten
+						}),
+						objective(3, {	-- 0/12 Precision Pennyweight
+							providers = {
+								{ "i", 193626 },	-- Precision Pennyweight
+								{ "o", 377498 },	-- Djaradin Sachel
+							},
+							coord = { 32.3, 65.3, THE_WAKING_SHORES },
+							cr = 191876,	-- Goruk Steelwall
+						}),
 					},
 				}),
 				q(69926, {	-- Becca Black and the Seven Gnomes
@@ -184,10 +249,20 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 191014,	-- Becca Black
 					coord = { 26.4, 62.3, THE_WAKING_SHORES },
 					isWeekly = true,
-					qis = {
-						197946,	-- Dragonforged Poker (QI!)
-						197959,	-- Lavafused Armor (QI!)
-						197950,	-- Deepminted Coin (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Dragonforged Poker
+							provider = { "i", 197946 },	-- Dragonforged Poker
+							coord = { 22.6, 74.8, THE_WAKING_SHORES },
+							cr = 186512,	-- Pirdan the Blinder
+						}),
+						objective(2, {	-- 0/1 Lavafused Armor
+							provider = { "i", 197959 },	-- Lavafused Armor
+							coord = { 32.6, 71.8, THE_WAKING_SHORES },
+							cr = 193522,	-- Ruinous
+						}),
+						objective(3, {	-- 0/10 Deepminted Coin
+							provider = { "i", 197950 },	-- Deepminted Coin
+						}),
 					},
 				}),
 				q(65842, {	-- Disarming Behavior
@@ -195,17 +270,31 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 190899,	-- Talonstalker Kavia
 					coord = { 26.6, 62.5, THE_WAKING_SHORES },
 					isDaily = true,
-					qi = 191057,	-- Worldbreaker Weapons (QI!)
+					groups = {
+						objective(1, {	-- 0/15 Worldbreaker Weapons
+							provider = { "i", 191057 },	-- Worldbreaker Weapons
+						}),
+						objective(2, {	-- 0/1 Weaponmaster Vordak slain
+							provider = { "n", 186219 },	-- Weaponmaster Vordak
+							coord = { 34.4, 46.0, THE_WAKING_SHORES },
+						}),
+					},
 				}),
 				q(67051, {	-- Dragon Eyes
 					sourceQuest = 66419,	-- Allegiance to One
 					qg = 191193,	-- Exadria
 					coord = { 27.6, 56.3, THE_WAKING_SHORES },
 					isWeekly = true,
-					qis = {
-						194546,	-- Baskilan Report (QI!)
-						194559,	-- Vazallia Report (QI!)
-						194561,	-- Zepharion Report (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Baskilan Report
+							provider = { "i", 194546 },	-- Baskilan Report
+						}),
+						objective(2, {	-- 0/1 Vazallia Report
+							provider = { "i", 194559 },	-- Vazallia Report
+						}),
+						objective(3, {	-- 0/1 Zepharion Report
+							provider = { "i", 194561 },	-- Zepharion Report
+						}),
 					},
 				}),
 				q(67099, {	-- Dragon Eyes
@@ -213,10 +302,16 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 191193,	-- Exadria
 					coord = { 27.6, 56.3, THE_WAKING_SHORES },
 					isWeekly = true,
-					qis = {
-						194716,	-- Evorian Report (QI!)
-						194707,	-- Myridian Report (QI!)
-						194713,	-- Zepharion Report (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Myridian Report
+							provider = { "i", 194707 },	-- Myridian Report
+						}),
+						objective(2, {	-- 0/1 Zepharion Report
+							provider = { "i", 194713 },	-- Zepharion Report
+						}),
+						objective(3, {	-- 0/1 Evorian Report
+							provider = { "i", 194716 },	-- Evorian Report
+						}),
 					},
 				}),
 				q(66103, {	-- Eager to Please
@@ -224,13 +319,31 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 190899,	-- Talonstalker Kavia
 					coord = { 26.6, 62.4, THE_WAKING_SHORES },
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/10 Blacktalon tested
+							providers = {
+								{ "n", 187158 },	-- Blacktalon Avenger
+								{ "n", 187187 },	-- Blacktalon Avenger
+								{ "n", 187189 },	-- Blacktalon Assassin
+							},
+							coord = { 42.6, 67.4, THE_WAKING_SHORES },
+						}),
+					},
 				}),
 				q(66308, {	-- Feeding the Fire
 					sourceQuest = 66419,	-- Allegiance to One
 					qg = 188179,	-- Stoker Volrax
 					coord = { 24.8, 60.3, THE_WAKING_SHORES },
 					isWeekly = true,
-					qi = 191659,	-- Cindershard Coal (QI!)
+					groups = {
+						objective(1, {	-- 0/30 Cindershard Coal
+							providers = {
+								{ "i", 191659 },	-- Cindershard Coal
+								{ "o", 377250 },	-- Cindershard Coal
+							},
+							coord = { 28.7, 51.4, THE_WAKING_SHORES },
+						}),
+					},
 				}),
 				q(69983, {	-- Flamecarved Bone
 					sourceQuest = 66419,	-- Allegiance to One
@@ -252,29 +365,72 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 188179,	-- Stoker Volrax
 					coord = { 24.8, 60.3, THE_WAKING_SHORES },
 					isDaily = true,
+					groups = {
+						objective(2, {	-- 0/1 Earth-Warder's Vault returned to Stoker Volrax
+							provider = { "n", 191125 },	-- Earth-Warder's Vault
+							coord = { 21.4, 59.0, THE_WAKING_SHORES },
+						}),
+					},
 				}),
 				q(72447, {	-- Greatest of Threats
 					sourceQuest = 66419,	-- Allegiance to One
 					qg = 191193,	-- Exadria
 					coord = { 27.6, 56.3, THE_WAKING_SHORES },
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/2 Rare Enemies slain
+							providers = {
+								{ "n", 186783 },	-- Cauldronbearer Blakor
+								{ "n", 187598 },	-- Rohzor Forgesmash <Djaradin Smithmaster>
+								{ "n", 189822 },	-- Shas'ith
+								{ "n", 190991 },	-- Char
+								{ "n", 186859 },	-- Worldcarver A'tir
+								{ "n", 187886 },	-- Turboris
+								{ "n", 190985 },	-- Death's Shadow
+								{ "n", 193232 },	-- Rasnar the War Ender
+								{ "n", 187306 },	-- Morchok <Harbinger of Twilight>
+								{ "n", 189289 },	-- Penumbrus
+								{ "n", 190986 },	-- Battlehorn Pyrhus
+							},
+						}),
+					},
 				}),
 				q(66449, {	-- Hands-Off Operation
 					sourceQuest = 66419,	-- Allegiance to One
 					qg = 191193,	-- Exadria
 					coord = { 27.6, 56.3, THE_WAKING_SHORES },
 					isWeekly = true,
-					qi = 194519,	-- Osoria's Assistance (QI!)
+					groups = {
+						objective(1, {	-- 0/8 Threatened Whelps rescued
+							provider = { "i", 194519 },	-- Osoria's Assistance
+						}),
+						objective(2, {	-- 0/12 Searclaw Phoenix slain
+							provider = { "n", 196552 },	-- Searclaw Phoenix
+							coord = { 26.6, 60.6, THE_WAKING_SHORES },
+						}),
+						objective(3, {	-- 0/1 Ashbinder Tornecha slain
+							provider = { "n", 192344 },	-- Ashbinder Tornecha
+							coord = { 24.4, 60.8, THE_WAKING_SHORES },
+						}),
+					},
 				}),
 				q(66445, {	-- Honor Our Fallen
 					sourceQuest = 66419,	-- Allegiance to One
 					qg = 191193,	-- Exadria
 					coord = { 27.6, 56.3, THE_WAKING_SHORES },
 					isWeekly = true,
-					qis = {
-						194544,	-- Earth-Warder's Flame Blade (QI!)
-						191902,	-- Fallen Defender's Ring (QI!)
-						191908,	-- Horn of Scorxia (QI!)
+					groups = {
+						objective(1, {	-- 0/8 Fallen Defender's Ring
+							provider = { "i", 191902 },	-- Fallen Defender's Ring
+						}),
+						objective(2, {	-- 0/3 Earth-Warder's Flame Blade
+							provider = { "i", 194544 },	-- Earth-Warder's Flame Blade
+						}),
+						objective(3, {	-- 0/1 Horn of Scorxia
+							provider = { "i", 191908 },	-- Horn of Scorxia
+							coord = { 27.8, 59.0, THE_WAKING_SHORES },
+							cr = 188693,	-- Boneshaper Jardak
+						}),
 					},
 				}),
 				q(66882, {	-- Lost Battlepack
@@ -287,7 +443,12 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 190899,	-- Talonstalker Kavia
 					coord = { 26.6, 62.4, THE_WAKING_SHORES },
 					isWeekly = true,
-					groups = { i(193915) },	-- Flag of the Black Dragonflight
+					groups = {
+						objective(1, {	-- 0/12 Banners planted in Djaradin Corpses
+							provider = { "i", 193915 },	-- Flag of the Black Dragonflight
+						}),
+						i(193915),	-- Flag of the Black Dragonflight
+					},
 				}),
 				q(65840, {	-- Same as the Old Boss
 					sourceQuest = 66362,	-- First Completion of 'Unlocking our Past' (Igys the Believer)
@@ -295,7 +456,13 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					coord = { 32.0, 52.4, THE_WAKING_SHORES },
 					isWeekly = true,
 					cr = 186163,	-- Doventhal the Chosen
-					groups = { i(202173) },	-- Magmote
+					groups = {
+						objective(1, {	-- 0/1 Doventhal the Chosen slain
+							provider = { "n", 186163 },	-- Doventhal the Chosen
+							coord = { 35.2, 45.2, THE_WAKING_SHORES },
+						}),
+						i(202173),	-- Magmote
+					},
 				}),
 				q(66894, {	-- Same as the Old Boss
 					sourceQuest = 66362,	-- First Completion of 'Unlocking our Past' (Igys the Believer)
@@ -303,37 +470,84 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					coord = { 32.0, 52.4, THE_WAKING_SHORES },
 					isWeekly = true,
 					cr = 191306,	-- Aizir the Inflamed
-					groups = { i(202173) },	-- Magmote
+					groups = {
+						objective(1, {	-- 0/1 Aizir the Inflamed slain
+							provider = { "n", 191306 },	-- Aizir the Inflamed
+							coord = { 35.2, 45.0, THE_WAKING_SHORES },
+						}),
+						i(202173),	-- Magmote
+					},
 				}),
 				q(66895, {	-- Same as the Old Boss
 					qg = 191310,	-- Doventhal the Chosen
 					coord = { 32.0, 52.4, THE_WAKING_SHORES },
 					isWeekly = true,
 					cr = 191308,	-- Vyzos the Prophet
-					groups = { i(202173) },	-- Magmote
+					groups = {
+						objective(1, {	-- 0/1 Vyzos the Prophet slain
+							provider = { "n", 191308 },	-- Vyzos the Prophet
+							coord = { 35.0, 45.0, THE_WAKING_SHORES },
+						}),
+						i(202173),	-- Magmote
+					},
 				}),
 				q(72448, {	-- Securing Our Legacy
 					sourceQuest = 66419,	-- Allegiance to One
 					qg = 190899,	-- Talonstalker Kavia
 					coord = { 26.6, 62.4, THE_WAKING_SHORES },
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/2 Rare enemies slain
+							providers = {
+								{ "n", 186783 },	-- Cauldronbearer Blakor
+								{ "n", 187598 },	-- Rohzor Forgesmash <Djaradin Smithmaster>
+								{ "n", 189822 },	-- Shas'ith
+								{ "n", 190991 },	-- Char
+								{ "n", 186859 },	-- Worldcarver A'tir
+								{ "n", 187886 },	-- Turboris
+								{ "n", 190985 },	-- Death's Shadow
+								{ "n", 193232 },	-- Rasnar the War Ender
+								{ "n", 187306 },	-- Morchok <Harbinger of Twilight>
+								{ "n", 189289 },	-- Penumbrus
+								{ "n", 190986 },	-- Battlehorn Pyrhus
+							},
+						}),
+					},
 				}),
 				q(69918, {	-- Shaking Our Foundations
 					sourceQuest = 66419,	-- Allegiance to One
 					qg = 190899,	-- Talonstalker Kavia
 					coord = { 26.6, 62.4, THE_WAKING_SHORES },
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/1 Stonewrecker Tokara slain
+							provider = { "n", 193442 },	-- Stonewrecker Tokara
+							coord = { 25.0, 55.2, THE_WAKING_SHORES },
+						}),
+						objective(2, {	-- 0/1 Molka The Grinder slain
+							provider = { "n", 193443 },	-- Molka The Grinder
+							coord = { 25.8, 56.0, THE_WAKING_SHORES },
+						}),
+					},
 				}),
 				q(66326, {	-- The Tools of One's Trade
 					sourceQuest = 66419,	-- Allegiance to One
 					qg = 188179,	-- Stoker Volrax
 					coord = { 24.8, 60.3, THE_WAKING_SHORES },
 					isWeekly = true,
-					qis = {
-						191684,	-- Blacksteel Tongs (QI!)
-						191686,	-- Dragonclaw Punch (QI!)
-						191683,	-- Obsidian Bickern (QI!)
-						194336,	-- Precision Scale Hammer (QI!)
+					groups = {
+						objective(1, {	-- 0/10 Dragonclaw Punch
+							provider = { "i", 191686 },	-- Dragonclaw Punch
+						}),
+						objective(2, {	-- 0/5 Blacksteel Tongs
+							provider = { "i", 191684 },	-- Blacksteel Tongs
+						}),
+						objective(3, {	-- 0/1 Obsidian Bickern
+							provider = { "i", 191683 },	-- Obsidian Bickern
+						}),
+						objective(4, {	-- 0/1 Precision Scale Hammer
+							provider = { "i", 194336 },	-- Precision Scale Hammer
+						}),
 					},
 				}),
 				q(72456, {	-- Tomes Of Trust
@@ -341,16 +555,26 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 188344,	-- Chydrass
 					coord = { 25.0, 56.1, THE_WAKING_SHORES },
 					-- TODO: Possibly this requires HQT 64277 to unlock rather than the quest above
-					qi = 201925,	-- Obsidian Genealogy (QI!)
+					groups = {
+						objective(1, {	-- 0/2 Obsidian Genealogy
+							provider = { "i", 201925 },	-- Obsidian Genealogy
+						}),
+					},
 				}),
 				q(67142, {	-- Wyrm Food
 					sourceQuest = 66419,	-- Allegiance to One
 					qg = 196518,	-- Voraxian
 					coord = { 27.6, 56.7, THE_WAKING_SHORES },
 					isWeekly = true,
-					qis = {
-						194743,	-- Gulchak's Pointer (QI!)
-						194744,	-- Lava-Charred Flesh (QI!)
+					qi = 194743,	-- Gulchak's Pointer (PQI!)
+					groups = {
+						objective(1, {	-- 0/12 Lava-Charred Flesh
+							provider = { "i", 194744 },	-- Lava-Charred Flesh
+							crs = {
+								192626,	-- Crust Lurker
+								199207,	-- Crust Gorger
+							},
+						}),
 					},
 				}),
 				n(BONUS_OBJECTIVES, {
@@ -358,27 +582,69 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 						qg = 187306,	-- Morchok
 						coord = { 32.8, 52.5, THE_WAKING_SHORES },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Morchok slain
+								provider = { "n", 187306 },	-- Morchok <Harbinger of Twilight>
+								coord = { 32.6, 52.4, THE_WAKING_SHORES },
+							}),
+						},
 					}),
 					q(66903, {	-- Clearing the Vault
 						qg = 189822,	-- Shas'ith
 						coord = { 26.7, 62.2, THE_WAKING_SHORES },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Shas'ith slain
+								provider = { "n", 189822 },	-- Shas'ith
+								coord = { 24.0, 57.4, THE_WAKING_SHORES },
+							}),
+						},
 					}),
 					q(67027, {	-- Death's Shadow
 						qg = 190985,	-- Death's Shadow
 						coord = { 29.6, 56.7, THE_WAKING_SHORES },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Death's Shadow slain
+								provider = { "n", 190985 },	-- Death's Shadow
+								coord = { 29.0, 55.4, THE_WAKING_SHORES },
+							}),
+						},
 					}),
 					q(67015, {	-- Forging the Answer
 						qg = 187272,	-- Forgemaster Bazentus
 						coord = { 27.4, 60.8, THE_WAKING_SHORES },
 						repeatable = true,
 						cost = { { "i", 191264, 10 } },	-- 10x Restored Obsidian Key
+						groups = {
+							objective(2, {	-- 0/100% Qalashi Forces Defeated
+								providers = {
+									{ "n", 183186 },	-- Qalashi Wingrider
+									{ "n", 187602 },	-- Qalashi Scaleripper
+									{ "n", 187908 },	-- Qalashi Scaleripper
+									{ "n", 196336 },	-- Qalashi Flameslinger
+									{ "n", 187366 },	-- Worldcarver Wurmling
+									{ "n", 187813 },	-- Qalashi Wallcrasher
+									{ "n", 187919 },	-- Caldera Stomper
+									{ "n", 196477 },	-- Qalashi Forces
+									{ "n", 187599 },	-- Qalashi Bonebreaker
+									{ "n", 187867 },	-- Qalashi Magmacrafter
+									{ "n", 190986 },	-- Battlehorn Pyrhus
+									{ "n", 196772 },	-- Battleseared Magmatusk
+								},
+							}),
+						},
 					}),
 					q(70763, {	-- Worldcarver A'tir
 						qg = 186859,	-- Worldcarver A'tir
 						coord = { 30.0, 55.4, THE_WAKING_SHORES },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Worldcarver A'tir slain
+								provider = { "n", 186859 },	-- Worldcarver A'tir
+								coord = { 30.0, 55.4, THE_WAKING_SHORES },
+							}),
+						},
 					}),
 				}),
 				n(HIDDEN_QUESTS, {
