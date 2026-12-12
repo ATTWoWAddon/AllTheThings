@@ -1970,7 +1970,8 @@ app:RegisterFuncEvent("PLAYER_LOGIN", function(addonName)
 	app.AddEventHandler("OnLoad", function()
 		local myGUID = app.GUID;
 		local myName, myRealm = currentCharacter.name, currentCharacter.realm;
-		local myRegex = "%|cff[A-z0-9][A-z0-9][A-z0-9][A-z0-9][A-z0-9][A-z0-9]"..myName.."%-"..myRealm.."%|r";
+		-- Without a realm or stored region, a name alone cannot identify a different GUID.
+		local myFullName = myName and myName ~= "" and myRealm and myRealm ~= "" and (myName .. "-" .. myRealm);
 		local otherName, otherRealm, otherText;
 		local toClean;
 		for guid,character in pairs(characterData) do
@@ -1978,11 +1979,11 @@ app:RegisterFuncEvent("PLAYER_LOGIN", function(addonName)
 			otherName = character.name;
 			otherRealm = character.realm;
 			otherText = character.text;
-			if guid ~= myGUID then
+			if myFullName and guid ~= myGUID then
 				if otherName == myName and otherRealm == myRealm then
 					if toClean then toClean[#toClean+1] = guid
 					else toClean = { guid } end
-				elseif otherText and otherText:match(myRegex) then
+				elseif otherText and otherText:match("^|cff%x%x%x%x%x%x(.*)|r$") == myFullName then
 					if toClean then toClean[#toClean+1] = guid
 					else toClean = { guid } end
 				end

@@ -188,6 +188,7 @@ local function character(name,realm,extra)
 	return result
 end
 local source=read("src/Settings/Pages/Interface - Information.lua")
+local formatName=assert(read("src/Classes/CharacterClass.lua"):match("(function app%.GetCharacterDisplayName.-\nend)"))
 local section=assert(source:match("(%-%- Known By / Completed By.-)%-%- Specialization Requirements"))
 local realmAPILocals=assert(source:match("local GetRealmName = [^\r\n]+")).."\n"
 	..assert(source:match("local GetNormalizedRealmName = [^\r\n]+")).."\n"
@@ -200,7 +201,7 @@ local wipearray=app.wipearray
 
 local IsQuestFlaggedCompletedOnAccount=app.WOWAPI.IsQuestFlaggedCompletedOnAccount
 local GetItemCount=app.WOWAPI.GetItemCount
-]]..section..[[
+]]..formatName.."\n"..section..[[
 return {known=ProcessForKnownBy,completed=ProcessForCompletedBy,
 	--- Sends an explicit character list through the real shared tooltip builder.
 	---@param characters ATTNameTestCharacter[] Records or text-only account notices to display.
@@ -421,6 +422,19 @@ test("the current realm is captured once for a complete character list",function
 	f:run("known",{spellID=10}); equal(f.calls.raw,1); equal(f.calls.normalized,1)
 end)
 
+test("death tooltip preserves native hyphens and opaque historical names on a realmless client",function()
+	local f=fixture({raw="",normalized=""})
+	f.data.current=character("Asha Moon-Star","",{Deaths=2})
+	f.data.legacy=character("Asha","Brightvale",{Deaths=1})
+	local deathTooltip=assert(read("src/Classes/Deaths.lua"):match("(local function OnTooltipForDeathTracker.-\nend)"))
+	local setup=compile("local app,ATTCharacterData,GetRealmName,GetNormalizedRealmName=...\nlocal L={}\n"..deathTooltip.."\nreturn OnTooltipForDeathTracker","death-tooltip")
+	local render=setup(f.app,f.data,function() return "" end,function() return "" end)
+	local rows={}
+	render({},rows)
+	equal(rows[#rows-1].left,"  |cffaabbccAsha Moon-Star|r")
+	equal(rows[#rows].left,"  |cffaabbccAsha-Brightvale|r")
+end)
+
 test("Completed by handles quest history through the same literal formatter",function()
 	local f=fixture(); f.data.done=character("Milo River",normalizedRealm,{PriorQuests={[20]=true}})
 	contains(text(f:run("completed",{questID=20})),"|cffaabbccMilo River|r")
@@ -454,7 +468,7 @@ end)
 ---@param wire string # Serialized Summary message produced by the actual addon code.
 ---@return ATTCharacterSummaryFields fields # Identity and metadata in the addon wire order.
 local function summaryFields(wire)
-	local fields={string.split(";",wire)}; equal(table.remove(fields,1),"Summary"); return fields
+	local fields={}; for field in (wire..";"):gmatch("(.-);") do fields[#fields+1]=field end; equal(table.remove(fields,1),"Summary"); return fields
 end
 
 test("twelve-field Summary preserves complete native names and clears identity caches",function()

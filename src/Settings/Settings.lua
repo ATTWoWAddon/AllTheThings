@@ -396,6 +396,7 @@ local TooltipSettingsBase = {
 		["KnownBy"] = true,
 		["GroupByRealm"] = false,
 		["GroupByFaction"] = false,
+		["Show:CharacterRegion"] = app.IsForever,
 		["UsefulFor"] = true,
 		["Locations"] = 5,
 		["InactiveWindowAlpha"] = 1,

@@ -485,7 +485,7 @@ local name = GetUnitName("player");
 local realm = GetRealmName();
 local className, classFile, classID = UnitClass("player");
 local classColorPrefix = "|c".. (RAID_CLASS_COLORS[classFile].colorStr or "ff1eff00");
-app.Me = classColorPrefix .. name .. "-" .. realm .. "|r";
+app.Me = classColorPrefix .. name .. (realm and realm ~= "" and "-" .. realm or "") .. "|r";
 app.ClassName = classColorPrefix..className.."|r";
 app.ClassIndex = classID;
 app.Class = classFile;

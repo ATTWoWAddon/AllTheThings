@@ -488,6 +488,13 @@ for _,profile in ipairs(profiles) do
 	for _,debugging in ipairs({false,true}) do
 		local fixture = makeFixture(profile[2], debugging)
 		fixture:Initialize()
+		local regionKey = "Show:CharacterRegion"
+		local showRegionByDefault = profile[1] == "Forever"
+		equal(fixture.settings:GetTooltipSetting(regionKey), showRegionByDefault, "Character region default for " .. profile[1])
+		fixture.settings:SetTooltipSetting(regionKey, not showRegionByDefault)
+		equal(fixture.settings:GetTooltipSetting(regionKey), not showRegionByDefault, "Character region profile override")
+		fixture.settings:SetTooltipSetting(regionKey, nil)
+		equal(fixture.settings:GetTooltipSetting(regionKey), showRegionByDefault, "Reset restores character region default")
 		local initialCreated = #fixture:Checkboxes()
 		fixture:Flush()
 		equal(#fixture:Checkboxes(), initialCreated, "Repeated startup callbacks must reuse controls")
