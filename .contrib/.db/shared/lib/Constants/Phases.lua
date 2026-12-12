@@ -2713,6 +2713,7 @@ WRATH_PHASE_FOUR_OPERATION_ZALAZANE = createClassicPhase({
 		-- TODO: tw = "",
 	},
 });
+-- #if NOT FOREVER
 WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 	readable = "Wrath Classic - Elemental Unrest",
 	minimumBuildVersion = 30400,
@@ -2732,16 +2733,20 @@ WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	description = {
-		en = "This became available with the release of the Elemental Unrest Cataclysm Prepatch Event during Wrath Classic.",
+		-- #if ANYCLASSIC
+		en = "This content was available during Elemental Unrest, the pre-expansion event for the original Cataclysm. The event did not return in Cataclysm Classic.",
+		-- #else
+		en = "This content was available during Elemental Unrest, the pre-expansion event for the original Cataclysm.",
+		-- #endif
 		-- TODO: de = "",
-		es = "Esto estuvo disponible con el lanzamiento del evento Inestabilidad elemental previo al parche Cataclysm durante Wrath Classic.",
-		mx = "Esto estuvo disponible con el lanzamiento del evento Inestabilidad elemental previo al parche Cataclysm durante Wrath Classic.",
+		es = "Esto estuvo disponible con el lanzamiento del evento Inestabilidad elemental previo al parche Cataclysm durante Wrath Classic.",	-- TODO: Correct event availability for Cataclysm Classic.
+		mx = "Esto estuvo disponible con el lanzamiento del evento Inestabilidad elemental previo al parche Cataclysm durante Wrath Classic.",	-- TODO: Correct event availability for Cataclysm Classic.
 		-- TODO: fr = "",
 		-- TODO: it = "",
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这在《巫妖王之怒》怀旧服期间，随着 “元素动乱（大灾变预补丁事件）” 的发布而推出。",
+		cn = "这在《巫妖王之怒》怀旧服期间，随着 “元素动乱（大灾变预补丁事件）” 的发布而推出。",	-- TODO: Correct event availability for Cataclysm Classic.
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2758,6 +2763,7 @@ WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 		-- TODO: tw = "",
 	},
 });
+-- #endif
 
 -- Cataclysm Classic Phases
 CurrentClassicExpansion = {
