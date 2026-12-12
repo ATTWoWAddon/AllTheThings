@@ -198,6 +198,10 @@ BuildMapData = function(cachedMapData, mapID)
 				isInInstance = nil
 			end
 			headerKeys = isInInstance and subGroupInstanceKeys or subGroupKeys;
+			-- outside of instances, Things of a dungeon or raid can go under this map's own headers instead of
+			-- Dungeons & Raids > the instance
+			local mergeInstances = not isInInstance and app.Settings:GetTooltipSetting("MiniList:MergeInstances")
+			local drHeaderID = mergeInstances and rawget(app.HeaderConstants, "DUNGEONS_AND_RAIDS")
 			local group, groupmapID, groupmaps
 			-- split search results by whether they represent the 'root' of the minilist or some other mapped content
 			for i=1,#results do
@@ -262,7 +266,9 @@ BuildMapData = function(cachedMapData, mapID)
 				-- Building the header chain for each mapped Thing
 				while nextParent do
 					headerID = nextParent.headerID
-					if headerID then
+					if mergeInstances and (nextParent.instanceID or (drHeaderID and headerID == drHeaderID)) then
+						-- skipped: no instance or Dungeons & Raids header for it
+					elseif headerID then
 						-- all Headers implicitly are allowed as visual headers in minilist unless explicitly ignored
 						if not ignoredHeaders[headerID] then
 							-- top-headers get special treatment in that they will become the topheader for the nesting

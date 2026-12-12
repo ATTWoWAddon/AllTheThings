@@ -409,6 +409,7 @@ local TooltipSettingsBase = {
 		["MainListScale"] = 1,
 		["MiniListScale"] = 1,
 		["MiniList:MergeRemoteZones"] = false,
+		["MiniList:MergeInstances"] = false,
 		["IncludeOriginalSource"] = true,
 		["LootSpecializations"] = true,
 		["WorldMapButton"] = true,
