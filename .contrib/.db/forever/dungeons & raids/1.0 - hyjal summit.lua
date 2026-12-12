@@ -82,9 +82,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278256),	-- Belt of Endless Marches
 				i(278255),	-- Echoesworn Brigandine
 				i(278254),	-- Footwraps of the Fallen Watch
-				i(278268, {	-- Girdle of Living Granite
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278268),	-- Girdle of Living Granite
 				i(278258),	-- Greathelm of the Colossus
 				i(278267),	-- Legguards of the Last Stand
 				i(278266),	-- Legionstriders
@@ -142,6 +140,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278311),	-- Ring of Last Light
 				i(278299),	-- Robe of Veiled Stars
 				i(278303),	-- Shattering Star Girdle
+				i(279487),	-- Shoulders of the First Priestess
 				i(278309),	-- Starfall Leggings
 				i(278307),	-- Starshaper Vestments
 				i(278305),	-- Wand of Pale Light
@@ -164,9 +163,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				}),
 				i(278312),	-- Frozen Shoulderpads
 				i(278318),	-- Headdress of Enduring Faith
-				i(278315, {	-- Helm of the Unbreakable
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278315),	-- Helm of the Unbreakable
 				i(278319),	-- Leggings of the White Summit
 				i(278317),	-- Shroud of Vitality
 				i(278541),	-- Vest of Unshackled Beasts
