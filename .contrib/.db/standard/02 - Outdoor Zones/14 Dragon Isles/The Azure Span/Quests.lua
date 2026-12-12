@@ -283,7 +283,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 								{ "n", 183343 },	-- Shadepaw Bruiser
 								{ "n", 189356 },	-- Shadepaw Bruiser
 								{ "n", 192351 },	-- Trained Hyena
-								{ "n", 195901 },	-- Gnoll / Hyena Proxy
 								{ "n", 183341 },	-- Shadepaw Bandit
 								{ "n", 186490 },	-- Shadepaw Hunter
 								{ "n", 190188 },	-- Shadepaw Skulker
@@ -325,7 +324,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 								{ "n", 186768 },	-- Sickly Grunt
 								{ "n", 189402 },	-- Sickly Ambusher
 								{ "n", 186668 },	-- Sickly Brute
-								{ "n", 186772 },	-- Gnoll Proxy
 								{ "n", 193505 },	-- Sickly Pilferer
 							},
 						}),
@@ -1856,7 +1854,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					groups = {
 						objective(1, {	-- 0/15 Rustpine furbolg and elementals slain
 							providers = {
-								{ "n", 187395 },	-- Furbolg Proxy
 								{ "n", 187506 },	-- Stonegrabber Shard <Rustpine Loamcrafter's Pet>
 								{ "n", 188102 },	-- Khargall Fivefangs
 								{ "n", 191152 },	-- Rustpine Fireflinger

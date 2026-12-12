@@ -510,9 +510,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 						objective(2, {	-- 0/1 Interact with the Puzzle Box
 							provider = { "n", 240243 },	-- Puzzle Box
 						}),
-						objective(4, {	-- 0/1 Enigma Solved - Complete
-							provider = { "n", 110005 },	-- Puzzle Complete
-						}),
 						objective(5, {	-- 0/1 Phase Disruptor
 							provider = { "i", 238296 },	-- Phase Disruptor
 						}),

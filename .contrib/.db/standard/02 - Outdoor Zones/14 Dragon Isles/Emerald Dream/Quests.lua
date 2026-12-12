@@ -1044,10 +1044,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				coord = { 52.0, 63.6, EMERALD_DREAM },
 				groups = {
 					objective(1, {	-- 0/1 Find Lyandris Thorngale
-						providers = {
-							{ "n", 210257 },	-- Lyandris Thorngale
-							{ "n", 210498 },	-- Find Lyandris Proxy
-						},
+						provider = { "n", 210257 },	-- Lyandris Thorngale
 						coord = { 38.0, 47.2, EMERALD_DREAM },
 					}),
 					objective(2, {	-- 0/1 Find Thaeldus Thorngale
@@ -1055,10 +1052,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 						coord = { 34.4, 44.2, EMERALD_DREAM },
 					}),
 					objective(3, {	-- 0/1 Find Kery'nael Thorngale
-						providers = {
-							{ "n", 210251 },	-- Kery'nael Thorngale
-							{ "n", 210500 },	-- Talk to Kery'nael Proxy
-						},
+						provider = { "n", 210251 },	-- Kery'nael Thorngale
 						coord = { 38.8, 43.6, EMERALD_DREAM },
 					}),
 					i(210633),	-- Kal'andu (PET!)

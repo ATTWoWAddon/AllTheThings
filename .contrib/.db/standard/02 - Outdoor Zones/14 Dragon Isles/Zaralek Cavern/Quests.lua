@@ -726,10 +726,8 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						}),
 						objective(2, {	-- 0/100% Sarkareth stopped
 							providers = {
-								{ "n", 205284 },	-- Wave Proxy (SHY)
 								{ "n", 200179 },	-- Devoted Rebel <Sundered Flame>
 								{ "n", 203948 },	-- Brimstone Bulwark
-								{ "n", 204115 },	-- Wave 1 Complete
 								{ "n", 203947 },	-- Brimstone Conspirator
 								{ "n", 203949 },	-- Aegis Terror
 							},

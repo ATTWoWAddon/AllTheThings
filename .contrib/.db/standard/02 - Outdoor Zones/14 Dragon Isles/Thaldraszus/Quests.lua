@@ -1533,7 +1533,6 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 							providers = {
 								{ "n", 193948 },	-- Mistyvale Mauler
 								{ "n", 193970 },	-- Mistyvale Mauler
-								{ "n", 196423 },	-- Rebel Proxy
 								{ "n", 193969 },	-- Mistyvale Firestarter
 								{ "n", 193973 },	-- Mistyvale Splashcaster
 								{ "n", 197185 },	-- Primalist Recruiter
@@ -1603,7 +1602,6 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					groups = {
 						objective(1, {	-- 0/3 Slay Rebels
 							providers = {
-								{ "n", 196567 },	-- Rebel Proxy
 								{ "n", 196624 },	-- Mistyvale Stonecarver
 								{ "n", 196634 },	-- Mistyvale Insurgent
 							},
@@ -1616,7 +1614,6 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 							providers = {
 								{ "n", 196600 },	-- Blazing Ember
 								{ "n", 196618 },	-- Shalescrap Fragment
-								{ "n", 199012 },	-- Elemental Proxy
 								{ "n", 196601 },	-- Incendiary Goo
 								{ "n", 197906 },	-- Flickering Ember
 							},
