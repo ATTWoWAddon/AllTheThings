@@ -13,6 +13,7 @@ local IsQuestFlaggedCompleted = app.IsQuestFlaggedCompleted
 local IsRetrievingData = app.Modules.RetrievingData.IsRetrievingData
 
 -- App
+local GetNativeInstanceName = app.GetNativeInstanceName
 
 -- NPC Model Harvester (acquires the displayID)
 local NPCHarvester = CreateFrame("DressUpModel", nil, UIParent)
@@ -379,7 +380,8 @@ do
 	CreateCustomHeader = app.CreateClass("Header", KEY, {
 		IsClassIsolated = true,
 		name = function(t)
-			return L.HEADER_NAMES[t[KEY]]
+			local name = rawget(t, "instanceID") and GetNativeInstanceName(t)
+			return name or L.HEADER_NAMES[t[KEY]]
 		end,
 		icon = function(t)
 			return L.HEADER_ICONS[t[KEY]] or app.asset("Category_Zones")
