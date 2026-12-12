@@ -43,7 +43,7 @@ end
 
 -- Module locals
 local AutoReset = false;
-local InviteCharacterName = "LET ME IN, LET ME INNNNN";
+local InviteCharacterName = "LetMeInLetMeInnnnn";	-- No spaces or punctuation: the game refuses invites to names with them
 local isBusy = not C_Scenario_IsInScenario and IsInInstance or function()
 	return IsInInstance() or C_Scenario_IsInScenario();
 end;
