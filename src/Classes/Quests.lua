@@ -2563,6 +2563,9 @@ if app.SupportsObjectives then
 		return finished;
 	end
 	local ObjectiveStates, InLog = {}, {};
+	-- The first check after loading Updates every quest in the quest log: windows built before the quest log was
+	-- ready (e.g. popouts restored by a reload) hid their Objectives, and nothing else would show them again
+	local FirstCheck = true;
 	CheckObjectiveStates = function()
 		local count = GetNumQuestLogEntries and GetNumQuestLogEntries() or 0;
 		local questID, state, isHeader, info, _;
@@ -2582,7 +2585,7 @@ if app.SupportsObjectives then
 				state = GetObjectiveState(questID);
 				if ObjectiveStates[questID] ~= state then
 					-- (one which is new to the quest log is Updated for that already, see QUEST_ACCEPTED)
-					if ObjectiveStates[questID] ~= nil then
+					if ObjectiveStates[questID] ~= nil or FirstCheck then
 						if not changed then changed = {}; end
 						changed[#changed + 1] = questID;
 					end
@@ -2590,6 +2593,7 @@ if app.SupportsObjectives then
 				end
 			end
 		end
+		if count > 0 then FirstCheck = nil; end
 		for id in pairs(ObjectiveStates) do
 			if not InLog[id] then ObjectiveStates[id] = nil; end
 		end
