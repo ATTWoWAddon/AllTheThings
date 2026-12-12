@@ -3102,7 +3102,7 @@ MOP_PHASE_ONE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含85级的塞拉摩的沦陷场景战役以及更新后的天赋系统。",
-		-- TODO: tw = "",
+		tw = "包含 85 級事件「塞拉摩攻防戰」和更新後的天賦系統。",
 	},
 });
 MOP_PHASE_ONE_MOGUSHAN_VAULTS = createClassicPhase({
@@ -3127,7 +3127,7 @@ MOP_PHASE_ONE_MOGUSHAN_VAULTS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "魔古山宝库",
-		-- TODO: tw = "",
+		tw = "魔古山寶庫",
 	},
 	lore = {
 		en = "Included Mogu'shan Vaults.",
@@ -3140,7 +3140,7 @@ MOP_PHASE_ONE_MOGUSHAN_VAULTS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含魔古山宝库。",
-		-- TODO: tw = "",
+		tw = "包含魔古山寶庫。",
 	},
 });
 MOP_PHASE_ONE_CELESTIAL_DUNGEONS_MSV = createClassicPhase({
@@ -3165,7 +3165,7 @@ MOP_PHASE_ONE_CELESTIAL_DUNGEONS_MSV = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天神地下城（魔古山宝库）",
-		-- TODO: tw = "",
+		tw = "天尊地城（魔古山寶庫）",
 	},
 	lore = {
 		en = "Included Celestial Dungeons with MSV loot.",
@@ -3178,7 +3178,7 @@ MOP_PHASE_ONE_CELESTIAL_DUNGEONS_MSV = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含掉落魔古山宝库（MSV）战利品的天神地下城。",
-		-- TODO: tw = "",
+		tw = "包含可取得魔古山寶庫戰利品的天尊地城。",
 	},
 });
 MOP_PHASE_ONE_HEART_OF_FEAR = createClassicPhase({
@@ -3203,7 +3203,7 @@ MOP_PHASE_ONE_HEART_OF_FEAR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "恐惧之心",
-		-- TODO: tw = "",
+		tw = "恐懼之心",
 	},
 	lore = {
 		en = "Included Heart of Fear.",
@@ -3216,7 +3216,7 @@ MOP_PHASE_ONE_HEART_OF_FEAR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含恐惧之心。",
-		-- TODO: tw = "",
+		tw = "包含恐懼之心。",
 	},
 });
 MOP_PHASE_ONE_SHA_OF_ANGER_TIER_14 = createClassicPhase({
@@ -3241,7 +3241,7 @@ MOP_PHASE_ONE_SHA_OF_ANGER_TIER_14 = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "怒之煞（套装可获取）",
-		-- TODO: tw = "",
+		tw = "憤怒之煞（可取得套裝）",
 	},
 	lore = {
 		en = "Included Tier 14 Gear from Sha of Anger.",
@@ -3254,7 +3254,7 @@ MOP_PHASE_ONE_SHA_OF_ANGER_TIER_14 = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含怒之煞掉落的 T14套装。",
-		-- TODO: tw = "",
+		tw = "包含憤怒之煞掉落的 T14 裝備。",
 	},
 });
 MOP_PHASE_ONE_CELESTIAL_DUNGEONS_HOF = createClassicPhase({
@@ -3279,7 +3279,7 @@ MOP_PHASE_ONE_CELESTIAL_DUNGEONS_HOF = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天神地下城（恐惧之心）",
-		-- TODO: tw = "",
+		tw = "天尊地城（恐懼之心）",
 	},
 	lore = {
 		en = "Included Heart of Fear LFR gear for Celestial Dungeons.",
@@ -3292,7 +3292,7 @@ MOP_PHASE_ONE_CELESTIAL_DUNGEONS_HOF = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含用于天神地下城的恐惧之心随机团队副本装备。",
-		-- TODO: tw = "",
+		tw = "包含可從天尊地城取得的恐懼之心團隊搜尋器難度裝備。",
 	},
 });
 MOP_PHASE_ONE_TERRACE_OF_ENDLESS_SPRINGS = createClassicPhase({
@@ -3317,7 +3317,7 @@ MOP_PHASE_ONE_TERRACE_OF_ENDLESS_SPRINGS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "永春台",
-		-- TODO: tw = "",
+		tw = "豐泉台",
 	},
 	lore = {
 		en = "Included Terrace of Endless Springs.",
@@ -3330,7 +3330,7 @@ MOP_PHASE_ONE_TERRACE_OF_ENDLESS_SPRINGS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含永春台。",
-		-- TODO: tw = "",
+		tw = "包含豐泉台。",
 	},
 });
 MOP_PHASE_ONE_CELESTIAL_DUNGEONS_TOES = createClassicPhase({
@@ -3355,7 +3355,7 @@ MOP_PHASE_ONE_CELESTIAL_DUNGEONS_TOES = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天神地下城（永春台）",
-		-- TODO: tw = "",
+		tw = "天尊地城（豐泉台）",
 	},
 	lore = {
 		en = "Included Terrace of Endless Springs LFR gear for Celestial Dungeons.",
@@ -3368,7 +3368,7 @@ MOP_PHASE_ONE_CELESTIAL_DUNGEONS_TOES = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含用于天神地下城的永春台随机团队副本装备。",
-		-- TODO: tw = "",
+		tw = "包含可從天尊地城取得的豐泉台團隊搜尋器難度裝備。",
 	},
 });
 MOP_PHASE_LANDFALL = createClassicPhase({
@@ -3388,7 +3388,7 @@ MOP_PHASE_LANDFALL = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "夺岛奇兵",
-		-- TODO: tw = "",
+		tw = "火線登陸",
 	},
 	lore = {
 		en = "Includes the Pandaria Campaign quest line in Krasarang Wilds and the Brawler's Guild.",
@@ -3401,7 +3401,7 @@ MOP_PHASE_LANDFALL = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包括卡桑琅丛林的潘达利亚战役任务线以及搏击俱乐部。",
-		-- TODO: tw = "",
+		tw = "包含喀撒朗蠻荒的潘達利亞戰役任務線和鬥陣俱樂部。",
 	},
 });
 MOP_PHASE_RISE_OF_THE_THUNDER_KING = createClassicPhase({
@@ -3421,7 +3421,7 @@ MOP_PHASE_RISE_OF_THE_THUNDER_KING = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "雷神再临",
-		-- TODO: tw = "",
+		tw = "雷王再臨",
 	},
 	lore = {
 		en = "Included Throne of Thunder, the Isle of Giants, and the Isle of Thunder.",
@@ -3434,7 +3434,7 @@ MOP_PHASE_RISE_OF_THE_THUNDER_KING = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包括雷电王座、巨兽岛和雷神岛。",
-		-- TODO: tw = "",
+		tw = "包含雷霆王座、巨獸島和雷王島。",
 	},
 });
 MOP_PHASE_RISE_OF_THE_THUNDER_KING_CELESTIAL_DUNGEONS = createClassicPhase({
@@ -3459,7 +3459,7 @@ MOP_PHASE_RISE_OF_THE_THUNDER_KING_CELESTIAL_DUNGEONS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天神地下城（雷电王座）",
-		-- TODO: tw = "",
+		tw = "天尊地城（雷霆王座）",
 	},
 	lore = {
 		en = "Included Throne of Thunder LFR gear for Celestial Dungeons.",
@@ -3472,7 +3472,7 @@ MOP_PHASE_RISE_OF_THE_THUNDER_KING_CELESTIAL_DUNGEONS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含适用于天神地下城的雷电王座随机团队难度装备。",
-		-- TODO: tw = "",
+		tw = "包含可從天尊地城取得的雷霆王座團隊搜尋器難度裝備。",
 	},
 });
 MOP_PHASE_ESCALATION = createClassicPhase({
@@ -3492,7 +3492,7 @@ MOP_PHASE_ESCALATION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "绝地反击",
-		-- TODO: tw = "",
+		tw = "一觸即發",
 	},
 	lore = {
 		en = "Included new scenarios, Heroic Scenarios, and the Battlefield: Barrens outdoor event.",
@@ -3505,7 +3505,7 @@ MOP_PHASE_ESCALATION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含英雄场景战役、战场：贫瘠之地场景战役、深风峡谷以及虎踞峰竞技场。",
-		-- TODO: tw = "",
+		tw = "包含新事件、英雄事件和戶外活動「戰場：貧瘠之地」。",
 	},
 });
 MOP_PHASE_SIEGE_OF_ORGRIMMAR = createClassicPhase({
@@ -3525,7 +3525,7 @@ MOP_PHASE_SIEGE_OF_ORGRIMMAR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "决战奥格瑞玛",
-		-- TODO: tw = "",
+		tw = "圍攻奧格瑪",
 	},
 	lore = {
 		en = "Included Siege of Orgrimmar and the Timeless Isle.",
@@ -3538,7 +3538,7 @@ MOP_PHASE_SIEGE_OF_ORGRIMMAR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含围攻奥格瑞玛和永恒岛。",
-		-- TODO: tw = "",
+		tw = "包含圍攻奧格瑪和永恆之島。",
 	},
 });
 MOP_PHASE_SIEGE_OF_ORGRIMMAR_CELESTIAL_DUNGEONS = createClassicPhase({
@@ -3563,7 +3563,7 @@ MOP_PHASE_SIEGE_OF_ORGRIMMAR_CELESTIAL_DUNGEONS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天神地下城（围攻奥格瑞玛）",
-		-- TODO: tw = "",
+		tw = "天尊地城（圍攻奧格瑪）",
 	},
 	lore = {
 		en = "Included Siege of Orgrimmar LFR gear for Celestial Dungeons.",
@@ -3576,7 +3576,7 @@ MOP_PHASE_SIEGE_OF_ORGRIMMAR_CELESTIAL_DUNGEONS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含用于天神地下城的围攻奥格瑞玛随机团队副本装备。",
-		-- TODO: tw = "",
+		tw = "包含可從天尊地城取得的圍攻奧格瑪團隊搜尋器難度裝備。",
 	},
 });
 
