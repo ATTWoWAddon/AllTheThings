@@ -787,6 +787,10 @@ local function ClearTooltip(tooltip)
 	-- app.PrintDebug("Clear Tooltip",SafeGetName(tooltip));
 	tooltip.AllTheThingsProcessing = nil;
 	tooltip.ATT_AttachComplete = nil;
+	-- (what it showed before: a Currency still being put together is redrawn only while the tooltip shows it,
+	-- see RerenderCurrency, and a tooltip for an Item link doesn't set these)
+	tooltip.ATT_SearchField = nil;
+	tooltip.ATT_SearchID = nil;
 end
 local function ReshowGametooltip(tt)
 	tt = tt or GameTooltip
