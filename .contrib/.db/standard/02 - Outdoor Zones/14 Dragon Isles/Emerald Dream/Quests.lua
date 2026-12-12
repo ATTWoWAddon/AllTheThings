@@ -10,7 +10,9 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				------ Chapter 1 ------
 				q(76317, {	-- Call of the Dream
 					groups = {
-						i(208181),	-- Shandris's Scouting Report (QI!)
+						objective(1, {	-- 0/1 Shandris's Scouting Report
+							provider = { "i", 208181 },	-- Shandris's Scouting Report
+						}),
 					},
 				}),
 				q(76318, {	-- Emerald Welcome
@@ -18,6 +20,13 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 187590 },	-- Merithra
 					coord = { 18.7, 51.8, OHNAHRAN_PLAINS },
 					groups = {
+						objective(1, {	-- 0/1 Cross into the Emerald Dream
+							provider = { "n", 206405 },	-- Cross into Emerald Dream
+						}),
+						objective(2, {	-- 0/1 Speak to Merithra
+							provider = { "n", 206425 },	-- Merithra <The Dreamer>
+							coord = { 69.4, 54.0, EMERALD_DREAM },
+						}),
 						i(210412),	-- Flourishing Whimsydrake (MOUNT!)
 					},
 				}),
@@ -25,21 +34,93 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					sourceQuests = { 76318 },	-- Emerald Welcome
 					provider = { "n", 206425 },	-- Merithra
 					coord = { 69.4, 54.0, EMERALD_DREAM },
+					groups = {
+						objective(1, {	-- 0/1 Summon Your Dragonriding Mount or mount Faerie Drake
+							providers = {
+								{ "n", 209167 },	-- Green Dragon
+								{ "n", 211776 },	-- Green Dragon
+								{ "n", 218484 },	-- Red Drake
+								{ "n", 208306 },	-- Faerie Drake
+								{ "n", 209956 },	-- Faerie Drake
+								{ "n", 217220 },	-- Red Drake
+								{ "n", 221699 },	-- Trained Shalewing
+							},
+						}),
+						objective(3, {	-- 0/12 Flames Eaten
+							provider = { "n", 206513 },	-- Flame Tear
+						}),
+					},
 				}),
 				q(76320, {	-- Wild Gods in Our Midst
 					sourceQuests = { 76319 },	-- Feast or Flaming
 					provider = { "n", 206510 },	-- Cenarius
 					coord = { 64.3, 58.2, EMERALD_DREAM },
+					groups = {
+						objective(1, {	-- 0/1 Goldrinn's aid requested
+							provider = { "n", 206527 },	-- Goldrinn <Ancient>
+							coord = { 62.6, 66.2, EMERALD_DREAM },
+						}),
+						objective(2, {	-- 0/1 Q'onzu's aid requested
+							provider = { "n", 206530 },	-- Q'onzu <Loa of Change>
+							coord = { 65.6, 70.2, EMERALD_DREAM },
+						}),
+						objective(3, {	-- 0/1 Elder Cassaphine's aid requested
+							provider = { "n", 206571 },	-- Elder Cassaphine <Sister of the Grove>
+							coord = { 63.4, 71.8, EMERALD_DREAM },
+						}),
+					},
 				}),
 				q(76321, {	-- Burning Assault
 					sourceQuests = { 76320 },	-- Wild Gods in Our Midst
 					provider = { "n", 206583 },	-- Cenarius
 					coord = { 63.4, 71.6, EMERALD_DREAM },
+					groups = {
+						objective(1, {	-- 0/100% Slay Fyrakk's forces
+							providers = {
+								{ "n", 206722 },	-- Invading Sparkhewer
+								{ "n", 206805 },	-- Invading Flameclaw
+								{ "n", 206717 },	-- Invading Earthshaker
+								{ "n", 206752 },	-- Invading Squallcaster
+								{ "n", 206975 },	-- Invading Flamespeaker
+								{ "n", 206628 },	-- Apostle Fenarelle
+								{ "n", 206727 },	-- Zaqali Spearhead
+								{ "n", 210103 },	-- Invading Flametail
+								{ "n", 206684 },	-- Stormbrand Ko'mal
+							},
+						}),
+					},
 				}),
 				q(76322, {	-- The Face of Our Enemies
 					sourceQuests = { 76320 },	-- Wild Gods in Our Midst
 					provider = { "n", 206583 },	-- Cenarius
 					coord = { 63.4, 71.6, EMERALD_DREAM },
+					groups = {
+						objective(1, {	-- 0/1 Stormbrand Ko'mal slain
+							provider = { "n", 206684 },	-- Stormbrand Ko'mal
+							coord = { 64.2, 68.0, EMERALD_DREAM },
+						}),
+						objective(2, {	-- 0/1 Apostle Fenarelle slain
+							provider = { "n", 206628 },	-- Apostle Fenarelle
+							coord = { 61.4, 68.8, EMERALD_DREAM },
+						}),
+						objective(3, {	-- 0/1 Aronus Scene Seen
+							providers = {
+								{ "n", 206684 },	-- Stormbrand Ko'mal
+								{ "n", 206687 },	-- Aronus
+							},
+							coord = { 64.2, 68.0, EMERALD_DREAM },
+						}),
+						objective(4, {	-- 0/1 Cassaphine Scene Seen
+							providers = {
+								{ "n", 206625 },	-- Elder Cassaphine <Sister of the Grove>
+								{ "n", 206628 },	-- Apostle Fenarelle
+							},
+							coords = {
+								{ 61.4, 68.6, EMERALD_DREAM },
+								{ 61.4, 68.8, EMERALD_DREAM },
+							},
+						}),
+					},
 				}),
 				q(77818, {	-- The Cruel
 					sourceQuests = {
@@ -48,6 +129,20 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					},
 					provider = { "n", 206688 },	-- Merithra
 					coord = { 62.8, 68.6, EMERALD_DREAM },
+					groups = {
+						objective(1, {	-- 0/1 Help Merithra close the flame portal
+							provider = { "n", 209900 },	-- Flame Portal
+							coord = { 62.6, 68.4, EMERALD_DREAM },
+						}),
+						objective(2, {	-- 0/1 Merithra Scene Seen
+							provider = { "n", 206688 },	-- Merithra <The Dreamer>
+							coord = { 62.8, 68.6, EMERALD_DREAM },
+						}),
+						objective(3, {	-- 0/1 Take the Dream Portal
+							provider = { "n", 206703 },	-- Dream Portal
+							coord = { 62.8, 69.0, EMERALD_DREAM },
+						}),
+					},
 				}),
 				q(76323, {	-- Amirdrassil
 					sourceQuests = { 77818 },	-- The Cruel
@@ -59,6 +154,10 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 206809 },	-- Merithra
 					coord = { 53.8, 63.9, EMERALD_DREAM },
 					groups = {
+						objective(1, {	-- 0/1 Elder Cassaphine slain
+							provider = { "n", 206818 },	-- Elder Cassaphine <Sister of the Flame>
+							coord = { 50.6, 71.8, EMERALD_DREAM },
+						}),
 						i(209923),	-- Chartreuse Champion's Blade
 						i(209919),	-- Chartreuse Champion's Bulwark
 						i(209937),	-- Chartreuse Champion's Gavel
@@ -85,6 +184,12 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					sourceQuests = { 76324 },	-- Lost to the Flame
 					provider = { "n", 206979 },	-- Merithra
 					coord = { 51.0, 70.0, EMERALD_DREAM },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Merithra
+							provider = { "n", 206979 },	-- Merithra <The Dreamer>
+							coord = { 50.8, 70.0, EMERALD_DREAM },
+						}),
+					},
 				}),
 				q(76326, {	-- Home in the Dream
 					sourceQuests = { 76325 },	-- Between Fyrakk and a Hard Place
@@ -95,6 +200,12 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					sourceQuests = { 76326 },	-- Home in the Dream
 					provider = { "n", 206896 },	-- Merithra
 					coord = { 50.7, 62.9, EMERALD_DREAM },
+					groups = {
+						objective(1, {	-- 0/1 Saelienne found
+							provider = { "n", 207627 },	-- Saelienne <Innkeeper>
+							coord = { 49.8, 61.6, EMERALD_DREAM },
+						}),
+					},
 				}),
 				------ Chapter 2 ------
 				q(77436, {	-- The Burning Barrow
@@ -112,6 +223,19 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 206247 },	-- Tyrande Whisperwind
 					coord = { 51.3, 42.9, EMERALD_DREAM },
 					groups = {
+						objective(1, {	-- 0/100% Burning Barrow assisted
+							providers = {
+								{ "n", 207016 },	-- Flame-Warped Sister
+								{ "n", 206860 },	-- Smoldering Hierophant
+								{ "n", 207068 },	-- Emberbloom
+								{ "n", 208027 },	-- Emberbloom
+							},
+							coords = {
+								{ 51.4, 42.8, EMERALD_DREAM },
+								{ 51.2, 42.8, EMERALD_DREAM },
+								{ 51.2, 42.6, EMERALD_DREAM },
+							},
+						}),
 						i(210236),	-- Chartreuse Champion's Cloak
 						i(209917),	-- Fearless Faerie's Shroud
 						i(210235),	-- Spirited Stag's Cape
@@ -131,6 +255,18 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 207160 },	-- Tyrande Whisperwind
 					coord = { 40.7, 47.5, EMERALD_DREAM },
 					groups = {
+						objective(1, {	-- 0/8 Captured denizens rescued
+							providers = {
+								{ "n", 207153 },	-- Captured Runebear
+								{ "n", 207154 },	-- Captured Darter
+								{ "n", 211205 },	-- Captured Sister
+							},
+							coords = {
+								{ 34.0, 47.4, EMERALD_DREAM },
+								{ 36.4, 49.6, EMERALD_DREAM },
+								{ 36.4, 50.0, EMERALD_DREAM },
+							},
+						}),
 						i(209908),	-- Chartreuse Champion's Bracers
 						i(209903),	-- Chartreuse Champion's Girdle
 						i(209906),	-- Fearless Faerie's Belt
@@ -145,6 +281,17 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					sourceQuests = { 76435 },	-- The Smoldering Copse
 					provider = { "n", 207160 },	-- Tyrande Whisperwind
 					coord = { 40.7, 47.5, EMERALD_DREAM },
+					groups = {
+						objective(1, {	-- 0/100% Disrupt the Smoldering Copse
+							providers = {
+								{ "o", 405364 },	-- Smoldering Supplies
+								{ "n", 207101 },	-- Molten Runebear
+								{ "n", 206858 },	-- Smoldering Thaumaturge
+								{ "n", 206859 },	-- Smoldering Enforcer
+								{ "n", 210492 },	-- Fanatical Ritualist
+							},
+						}),
+					},
 				}),
 				q(76442, {	-- Forlorn Hope
 					sourceQuests = {
@@ -154,6 +301,10 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 207160 },	-- Tyrande Whisperwind
 					coord = { 53.6, 50.9, EMERALD_DREAM },
 					groups = {
+						objective(2, {	-- 0/1 Sylvanesh the Ascended slain
+							provider = { "n", 207107 },	-- Sylvanesh the Ascended
+							coord = { 35.4, 49.4, EMERALD_DREAM },
+						}),
 						i(209900),	-- Chartreuse Champion's Shoulderplates
 						i(209899),	-- Fearless Faerie's Shoulderpads
 						i(209902),	-- Spirited Stag's Epaulets
@@ -178,12 +329,44 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					sourceQuests = { 76403 },	-- Mayhem Incarnate
 					provider = { "n", 206612 },	-- Vyranoth
 					coord = { 36.8, 25.8, EMERALD_DREAM },
+					groups = {
+						objective(2, {	-- 0/1 A
+							provider = { "o", 407586 },	-- Proto-dragon Tablet
+							coord = { 37.2, 22.8, EMERALD_DREAM },
+						}),
+						objective(3, {	-- 0/1 B
+							provider = { "o", 407589 },	-- Proto-dragon Tablet
+							coord = { 34.7, 20.2, EMERALD_DREAM },
+						}),
+						objective(4, {	-- 0/1 C
+							provider = { "o", 407594 },	-- Proto-dragon Tablet
+							coord = { 36.3, 21.1, EMERALD_DREAM },
+						}),
+						objective(5, {	-- 0/1 D
+							provider = { "o", 407587 },	-- Proto-dragon Tablet
+							coord = { 36.1, 20.3, EMERALD_DREAM },
+						}),
+					},
 				}),
 				q(76342, {	-- Light 'Em Up!
 					sourceQuests = { 76403 },	-- Mayhem Incarnate
 					provider = { "n", 206619 },	-- Buri <Claw of Vyranoth>
 					coord = { 36.8, 26.0, EMERALD_DREAM },
 					groups = {
+						objective(1, {	-- 0/100% Hinder Primalist forces
+							providers = {
+								{ "n", 206597 },	-- Flamesworn Cinderspeaker
+								{ "n", 206603 },	-- Flamesworn Boulderfist
+								{ "n", 209851 },	-- Flamesworn Ashblade
+								{ "n", 206601 },	-- Flamesworn Stonewarden
+								{ "n", 208418 },	-- Flamecrested Portalweaver <Druids of the Flame>
+								{ "n", 208419 },	-- Flamecrested Portalweaver <Druids of the Flame>
+								{ "n", 210999 },	-- Flamecrested Portalweaver <Overachiever>
+								{ "o", 406426 },	-- Runestone
+								{ "n", 212820 },	-- Cracking Sediment
+								{ "n", 212822 },	-- Seething Spitfire
+							},
+						}),
 						i(209889),	-- Chartreuse Champion's Gauntlets
 						i(209883),	-- Chartreuse Champion's Sabatons
 						i(209929),	-- Fearless Faerie's Boots
@@ -207,6 +390,20 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 206612 },	-- Vyranoth
 					coord = { 36.8, 25.8, EMERALD_DREAM },
 					groups = {
+						objective(1, {	-- 0/1 Investigate Scorching Chasm
+							providers = {
+								{ "n", 207306 },	-- Blazing Flameheart
+								{ "n", 207307 },	-- Hulking Cliffstomper
+							},
+							coords = {
+								{ 32.4, 23.4, EMERALD_DREAM },
+								{ 32.2, 25.4, EMERALD_DREAM },
+							},
+						}),
+						objective(3, {	-- 0/1 Igneous Stonemauler slain
+							provider = { "n", 210043 },	-- Igneous Stonemauler <Ascended Earth Primalist>
+							coord = { 40.0, 20.2, EMERALD_DREAM },
+						}),
 						i(209915),	-- Perennial Pompon Pendant
 						i(209916),	-- Sunrise Circlet
 					},
@@ -224,6 +421,10 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 208378 },	-- Suzska
 					coord = { 27.6, 32.1, EMERALD_DREAM },
 					groups = {
+						objective(1, {	-- 0/6 Barrier fragments
+							provider = { "o", 405607 },	-- Barrier Fragment
+							coord = { 27.8, 31.0, EMERALD_DREAM },
+						}),
 						i(209895),	-- Chartreuse Champion's Legplates
 						i(209898),	-- Fearless Faerie's Trousers
 						i(209897),	-- Spirited Stag's Legguards
@@ -235,6 +436,10 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 208725 },	-- Suzska
 					coord = { 33.5, 30.3, EMERALD_DREAM },
 					groups = {
+						objective(1, {	-- 0/1 Lethka slain
+							provider = { "n", 208740 },	-- Lethka <Claw of Vyranoth>
+							coord = { 30.2, 22.4, EMERALD_DREAM },
+						}),
 						i(209885),	-- Chartreuse Champion's Chestplate
 						i(209926),	-- Chartreuse Champion's Warhelm
 						i(209894),	-- Fearless Faerie's Guise
@@ -263,8 +468,12 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					sourceQuests = { 76327 },	-- Eye of Ysera
 					provider = { "n", 206416 },	-- Merithra
 					coord = { 52.1, 29.1, EMERALD_DREAM },
+					qi = 208124,	-- The Dreamer's Essence (PQI!)
 					groups = {
-						i(208124),	-- The Dreamer's Essence (QI!)
+						objective(7, {	-- 0/1 Check in on Ysera
+							provider = { "n", 206408 },	-- Ysera
+							coord = { 52.8, 28.0, EMERALD_DREAM },
+						}),
 						i(209914),	-- Bramble Bark Band
 						i(209912),	-- Luscious Leaf Loop
 						i(209913),	-- Summer Sky Signet
@@ -280,6 +489,13 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 206406 },	-- Merithra
 					coord = { 52.1, 24.2, EMERALD_DREAM },
 					groups = {
+						objective(1, {	-- 0/6 Suffusion Shaper slain
+							provider = { "n", 208676 },	-- Suffusion Shaper
+							coord = { 46.4, 22.0, EMERALD_DREAM },
+						}),
+						objective(2, {	-- 0/8 Suffusion Supplies destroyed
+							provider = { "i", 208184 },	-- Dreamy Dust
+						}),
 						i(208184),	-- Dreamy Dust (QI!)
 					},
 				}),
@@ -312,6 +528,10 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 206406 },	-- Merithra
 					coord = { 53.0, 28.1, EMERALD_DREAM },
 					groups = {
+						objective(1, {	-- 0/8 Noxious seeds planted
+							provider = { "o", 404234 },	-- Tilled Soil
+							coord = { 54.2, 27.9, EMERALD_DREAM },
+						}),
 						-- modID 27 bonusID 9546
 						i(209908),	-- Chartreuse Champion's Bracers
 						i(209910),	-- Fearless Faerie's Wristbands
@@ -328,12 +548,38 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					sourceQuests = { 76331 },	-- Merithra's Gambit
 					provider = { "n", 206406 },	-- Merithra
 					coord = { 52.9, 28.0, EMERALD_DREAM },
+					groups = {
+						objective(1, {	-- 0/100% Djaradin forces slain and traps activated
+							providers = {
+								{ "n", 208948 },	-- Zaqali Magister
+								{ "n", 211756 },	-- Zaqali Portalkeeper
+								{ "n", 208946 },	-- Zaqali Linebreaker
+								{ "n", 208949 },	-- Zaqali Ironshield
+								{ "n", 211763 },	-- Zaqali Ironshield
+								{ "n", 208950 },	-- Agitated Ember
+								{ "n", 211755 },	-- Moltenjaw Shalewing
+								{ "n", 211651 },	-- Moltenjaw Sporebat
+							},
+						}),
+					},
 				}),
 				q(76333, {	-- Triple Threat
 					sourceQuests = { 76331 },	-- Merithra's Gambit
 					provider = { "n", 206406 },	-- Merithra
 					coord = { 52.9, 28.0, EMERALD_DREAM },
 					groups = {
+						objective(1, {	-- 0/1 The Anvil slain
+							provider = { "n", 206478 },	-- The Anvil
+							coord = { 56.8, 28.2, EMERALD_DREAM },
+						}),
+						objective(2, {	-- 0/1 Moltenbinder slain
+							provider = { "n", 206477 },	-- Moltenbinder
+							coord = { 54.2, 25.4, EMERALD_DREAM },
+						}),
+						objective(3, {	-- 0/1 Galok Wingslicer slain
+							provider = { "n", 209047 },	-- Galok Wingslicer
+							coord = { 56.6, 23.6, EMERALD_DREAM },
+						}),
 						-- modID 27 bonusID 9546
 						i(209926),	-- Chartreuse Champion's Warhelm
 						i(209894),	-- Fearless Faerie's Guise
@@ -349,6 +595,17 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 206416 },	-- Merithra
 					coord = { 57.2, 26.1, EMERALD_DREAM },
 					groups = {
+						objective(1, {	-- 0/1 Summon your Dragonriding Mount or mount Green Dragon
+							providers = {
+								{ "n", 209167 },	-- Green Dragon
+								{ "n", 211776 },	-- Green Dragon
+								{ "n", 218484 },	-- Red Drake
+								{ "n", 208306 },	-- Faerie Drake
+								{ "n", 209956 },	-- Faerie Drake
+								{ "n", 217220 },	-- Red Drake
+								{ "n", 221699 },	-- Trained Shalewing
+							},
+						}),
 						-- modID 27 bonusID 9546
 						i(209889),	-- Chartreuse Champion's Gauntlets
 						i(209888),	-- Fearless Faerie's Gloves
@@ -380,6 +637,25 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 208553 },	-- Vyranoth
 					coord = { 38.8, 39.1, EMERALD_DREAM },
 					groups = {
+						objective(2, {	-- 0/1 Calderamor slain
+							provider = { "n", 207136 },	-- Calderamor
+							coord = { 35.4, 40.0, EMERALD_DREAM },
+						}),
+						objective(3, {	-- 0/1 Ignarion slain
+							provider = { "n", 209360 },	-- Ignarion
+							coord = { 33.4, 40.8, EMERALD_DREAM },
+						}),
+						objective(4, {	-- 0/15 Wildfire forces slain
+							providers = {
+								{ "n", 207139 },	-- Wildfire Summoner
+								{ "n", 207143 },	-- Wildfire Ironfur
+								{ "n", 209200 },	-- Wildfire Primalist
+								{ "n", 210626 },	-- Wildfire Elemental
+								{ "n", 207141 },	-- Wildfire Scorpid
+								{ "n", 207144 },	-- Wildfire Amberpaw
+								{ "n", 210685 },	-- Wildfire Blazekin
+							},
+						}),
 						i(208544),	-- Frozenheart's Wrath (QI!)
 						-- modID 27 bonusID 9546
 						i(209903),	-- Chartreuse Champion's Girdle
@@ -405,7 +681,14 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 208550 },	-- Alexstrasza the Life-Binder
 					coord = { 38.7, 39.1, EMERALD_DREAM },
 					groups = {
-						i(210023),	-- Scrap of Parchment (QI!)
+						objective(1, {	-- 0/8 Scrap of Parchment
+							provider = { "i", 210023 },	-- Scrap of Parchment
+							crs = {
+								207087,	-- Zaqali Treesmasher
+								207089,	-- Zaqali Devastator
+								211058,	-- Primalist Chainmaster
+							},
+						}),
 					},
 				}),
 				q(76387, {	-- Defense of the Ancients
@@ -442,12 +725,41 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					sourceQuests = { 76388 },	-- Fighting Fire With Fire
 					provider = { "n", 208567 },	-- Merithra
 					coord = { 34.9, 35.4, EMERALD_DREAM },
+					groups = {
+						objective(1, {	-- 0/1 Summon your Dragonriding Mount or mount Green Dragon
+							providers = {
+								{ "n", 209167 },	-- Green Dragon
+								{ "n", 211776 },	-- Green Dragon
+								{ "n", 218484 },	-- Red Drake
+								{ "n", 208306 },	-- Faerie Drake
+								{ "n", 209956 },	-- Faerie Drake
+								{ "n", 217220 },	-- Red Drake
+								{ "n", 221699 },	-- Trained Shalewing
+							},
+						}),
+					},
 				}),
 				q(76389, {	-- The Age of Mortals
 					sourceQuests = { 76388 },	-- Fighting Fire With Fire
 					provider = { "n", 208568 },	-- Tyrande Whisperwind
 					coord = { 34.9, 35.3, EMERALD_DREAM },
 					groups = {
+						objective(1, {	-- 0/100% Empower heroes and slay enemies on the Field of Flames
+							providers = {
+								{ "n", 207272 },	-- Chosen of the Prophet
+								{ "n", 207276 },	-- Primalist Stormchaser
+								{ "n", 210121 },	-- Primalist Earthshaker
+								{ "n", 210567 },	-- Firehide Proto-Dragon
+								{ "n", 210668 },	-- Primalist Flamewarden
+								{ "n", 212326 },	-- Primalist Flamewarden
+								{ "n", 207273 },	-- Zaqali Berserker
+								{ "n", 207523 },	-- Scorching Blazekin
+								{ "n", 210122 },	-- Primalist Flamewarden
+								{ "n", 210665 },	-- Primalist Flamewarden
+								{ "n", 210669 },	-- Primalist Flamewarden
+								{ "n", 212687 },	-- Primalist Earthshaker
+							},
+						}),
 						i(208752),	-- Horn of Cenarius (QI!)
 						-- modID 27 bonusID 9546
 						i(209900),	-- Chartreuse Champion's Shoulderplates
@@ -514,11 +826,16 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 206397 },	-- Merithra of the Dream
 					coord = { 14.8, 55.8, OHNAHRAN_PLAINS },
 					groups = {
-						o(409338, {	-- Washed-Up Pack
-							coord = { 21.7, 61.8, OHNAHRAN_PLAINS },
-							groups = {
-								i(209806),	-- Cataloger's Film (QI!)
+						objective(3, {	-- 0/1 Cataloger's Film
+							providers = {
+								{ "i", 209806 },	-- Cataloger's Film
+								{ "o", 409338 },	-- Washed-Up Pack
 							},
+							coord = { 21.7, 61.8, OHNAHRAN_PLAINS },
+						}),
+						objective(4, {	-- 0/1 Film returned to Wulferd
+							provider = { "n", 206468 },	-- Cataloger Wulferd
+							coord = { 21.6, 62.2, OHNAHRAN_PLAINS },
 						}),
 						-- modID 27 bonusID 9546
 						i(209915),	-- Perennial Pompon Pendant
@@ -544,10 +861,18 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					provider = { "n", 208537 },	-- Tyrande Whisperwind
 					coord = { 50.8, 61.4, AMIRDRASSIL },
 					groups = {
-						i(208230),	-- Anaya's Pendant (QI!)
-						i(208232),	-- Singed Darnassian Tabard (QI!)
-						i(208221),	-- Soil of the Dreamgrove (QI!)
-						i(208231),	-- Talisman of Hope (QI!)
+						objective(1, {	-- 0/1 Soil of the Dreamgrove
+							provider = { "i", 208221 },	-- Soil of the Dreamgrove
+						}),
+						objective(2, {	-- 0/1 Anaya's Pendant
+							provider = { "i", 208230 },	-- Anaya's Pendant
+						}),
+						objective(3, {	-- 0/1 Talisman of Hope
+							provider = { "i", 208231 },	-- Talisman of Hope
+						}),
+						objective(4, {	-- 0/1 Singed Darnassian Tabard
+							provider = { "i", 208232 },	-- Singed Darnassian Tabard
+						}),
 					},
 				}),
 				q(76280, {	-- New Moon
@@ -559,20 +884,49 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					sourceQuests = { 76280 },	-- New Moon
 					provider = { "n", 208537 },	-- Tyrande Whisperwind
 					coord = { 50.8, 61.5, AMIRDRASSIL },
+					groups = {
+						objective(1, {	-- 0/1 Speak with Tyrande to join the party
+							provider = { "n", 208537 },	-- Tyrande Whisperwind
+							coord = { 50.8, 61.4, AMIRDRASSIL },
+						}),
+						objective(3, {	-- 0/12 Tables served
+							provider = { "n", 210897 },	-- Table
+							coord = { 53.0, 61.6, AMIRDRASSIL },
+						}),
+					},
 				}),
 				q(76282, {	-- A Disquieting Feeling
 					sourceQuests = { 76280 },	-- New Moon (TODO: 76281 is required for phase?)
 					provider = { "n", 209042 },	-- Kalecgos
 					coord = { 54.2, 57.9, AMIRDRASSIL },
 					groups = {
-						i(209316),	-- Goat's Milk in a Skull Mug (QI!)
-						i(209318),	-- Dalaran Dazzler (QI!)
-						i(209317),	-- Karazhan Twist (QI!)
-						i(209319),	-- Hornswog's Breath (QI!)
-						i(209322),	-- Niffen Strong-Sniffer Stout (QI!)
-						i(209324),	-- Azure Leywine (QI!)
-						i(209323),	-- Emerald Dreamtime (QI!)
-						i(209326),	-- Maruukai Pale Ale (QI!)
+						objective(2, {	-- 0/1 Goat's Milk in a Skull Mug
+							provider = { "i", 209316 },	-- Goat's Milk in a Skull Mug
+						}),
+						objective(3, {	-- 0/1 Maruukai Pale Ale
+							provider = { "i", 209326 },	-- Maruukai Pale Ale
+						}),
+						objective(4, {	-- 0/1 Karazhan Twist
+							provider = { "i", 209317 },	-- Karazhan Twist
+						}),
+						objective(5, {	-- 0/1 Azure Leywine
+							provider = { "i", 209324 },	-- Azure Leywine
+						}),
+						objective(6, {	-- 0/1 Emerald Dreamtime
+							provider = { "i", 209323 },	-- Emerald Dreamtime
+						}),
+						objective(7, {	-- 0/1 Niffen Strong-Sniffer Stout
+							provider = { "i", 209322 },	-- Niffen Strong-Sniffer Stout
+						}),
+						objective(8, {	-- 0/1 Hornswog's Breath
+							provider = { "i", 209319 },	-- Hornswog's Breath
+						}),
+						objective(9, {	-- 0/1 Dalaran Dazzler
+							provider = { "i", 209318 },	-- Dalaran Dazzler
+						}),
+						objective(10, {	-- 0/1 Soil of the Dreamgrove
+							provider = { "i", 208221 },	-- Soil of the Dreamgrove
+						}),
 						-- modID 27 bonusID 9546
 						i(209914),	-- Bramble Bark Band
 						i(209912),	-- Luscious Leaf Loop
@@ -622,6 +976,16 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				sourceQuests = { 77195 },	-- A Dragon's Eye View
 				provider = { "n", 207351 },	-- Vyranoth
 				coord = { 61.2, 73.2, THALDRASZUS },
+				groups = {
+					objective(1, {	-- 0/1 Hecutta slain
+						provider = { "n", 207300 },	-- Hecutta
+						coord = { 62.0, 73.0, THALDRASZUS },
+					}),
+					objective(2, {	-- 0/5 Destroy Tarantula Eggs
+						provider = { "o", 413184 },	-- Tarantula Egg
+						coord = { 61.7, 73.2, THALDRASZUS },
+					}),
+				},
 			}),
 			q(77197, {	-- An Eggcellent Idea
 				sourceQuests = { 76462 },	-- Cavern Cleaning
@@ -633,7 +997,11 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 185904 },	-- Mother Elion
 				coord = { 61.5, 68.7, THE_WAKING_SHORES },
 				groups = {
-					i(208060),	-- Juicy Beetle Bits (QI!)
+					objective(1, {	-- 0/10 Juicy Beetle Bits
+						provider = { "i", 208060 },	-- Juicy Beetle Bits
+						coord = { 57.0, 70.4, THE_WAKING_SHORES },
+						cr = 207567,	-- Juicy Beetle
+					}),
 				},
 			}),
 			q(77198, {	-- Home in Time for Tea
@@ -655,6 +1023,10 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				coord = { 51.1, 83.8, STORMHEIM },
 				maps = { 2230, 2231 },	-- Halls Of Valor scenario maps
 				groups = {
+					objective(1, {	-- 0/1 Speak with Vyranoth to go to the Halls of Valor
+						provider = { "n", 207351 },	-- Vyranoth <The Frozenheart>
+						coord = { 61.2, 73.2, THALDRASZUS },
+					}),
 					i(206156),	-- Grotto Netherwing Drake (MOUNT!)
 					i(210959),	-- Pact of the Netherwing
 				},
@@ -671,6 +1043,24 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 210196 },	-- Solarys Thorngale
 				coord = { 52.0, 63.6, EMERALD_DREAM },
 				groups = {
+					objective(1, {	-- 0/1 Find Lyandris Thorngale
+						providers = {
+							{ "n", 210257 },	-- Lyandris Thorngale
+							{ "n", 210498 },	-- Find Lyandris Proxy
+						},
+						coord = { 38.0, 47.2, EMERALD_DREAM },
+					}),
+					objective(2, {	-- 0/1 Find Thaeldus Thorngale
+						provider = { "n", 210256 },	-- Thaeldus Thorngale
+						coord = { 34.4, 44.2, EMERALD_DREAM },
+					}),
+					objective(3, {	-- 0/1 Find Kery'nael Thorngale
+						providers = {
+							{ "n", 210251 },	-- Kery'nael Thorngale
+							{ "n", 210500 },	-- Talk to Kery'nael Proxy
+						},
+						coord = { 38.8, 43.6, EMERALD_DREAM },
+					}),
 					i(210633),	-- Kal'andu (PET!)
 				},
 			}),
@@ -679,8 +1069,20 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "o", 409077 },	-- Singed Leaflet
 				coord = { 38.0, 47.2, EMERALD_DREAM },
 				groups = {
+					objective(1, {	-- 0/6 Singed Leaflet
+						provider = { "i", 209048 },	-- Singed Leaflet
+					}),
+					objective(2, {	-- 0/8 Druids of the Flame Slain
+						providers = {
+							{ "n", 206858 },	-- Smoldering Thaumaturge
+							{ "n", 207101 },	-- Molten Runebear
+							{ "n", 209882 },	-- Incendiary Runebear
+							{ "n", 206859 },	-- Smoldering Enforcer
+							{ "n", 207096 },	-- Smoldering Raven
+							{ "n", 210492 },	-- Fanatical Ritualist
+						},
+					}),
 					i(210921),	-- Bounty of the Fallen Defector
-					i(209048),	-- Singed Leaflet (QI!)
 				},
 			}),
 			--[[ Rewards moved into two previous quests and this one removed?
@@ -721,6 +1123,9 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 210524 },	-- Q'onzu
 				coord = { 34.7, 69.3, EMERALD_DREAM },
 				groups = {
+					objective(1, {	-- 0/8 Weakened podlings transmogrified
+						provider = { "i", 210227 },	-- Q'onzu's Faerie Feather
+					}),
 					i(210227),	-- Q'onzu's Faerie Feather (QI!)
 				},
 			}),
@@ -778,16 +1183,39 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 209083 },	-- Shandris Feathermoon
 				coord = { 49.6, 46.2, EMERALD_DREAM },
 				groups = {
-					i(209430),	-- Bear Spirit Stone (QI!)
-					i(208770),	-- Leaf Spirit Stone (QI!)
-					i(209429),	-- Moon Spirit Stone (QI!)
-					i(209428),	-- Wolf Spirit Stone (QI!)
+					objective(1, {	-- 0/1 Wolf Spirit Stone
+						providers = {
+							{ "i", 209428 },	-- Wolf Spirit Stone
+							{ "o", 410156 },	-- Flame Seed
+						},
+						coord = { 62.7, 54.0, EMERALD_DREAM },
+						cr = 210643,	-- Sister Eydlin
+					}),
+					objective(2, {	-- 0/1 Leaf Spirit Stone
+						provider = { "i", 208770 },	-- Leaf Spirit Stone
+						coord = { 50.6, 43.6, EMERALD_DREAM },
+						cr = 210641,	-- Sister Jodnar
+					}),
+					objective(3, {	-- 0/1 Bear Spirit Stone
+						provider = { "i", 209430 },	-- Bear Spirit Stone
+						coord = { 49.4, 43.8, EMERALD_DREAM },
+						cr = 210640,	-- Sister Fae'da
+					}),
+					objective(4, {	-- 0/1 Moon Spirit Stone
+						provider = { "i", 209429 },	-- Moon Spirit Stone
+						coord = { 51.2, 44.0, EMERALD_DREAM },
+						cr = 210642,	-- Sister Sylasta
+					}),
 				},
 			}),
 			q(77664, {	-- One Last Step
 				sourceQuests = { 77739 },	-- Smother the Flames
 				provider = { "n", 209677 },	-- Shandris Feathermoon (player instance NPC)
 				groups = {
+					objective(1, {	-- 0/1 Raelas Firewind slain
+						provider = { "n", 209152 },	-- Raelas Firewind
+						coord = { 49.8, 42.8, EMERALD_DREAM },
+					}),
 					i(210957),	-- Rune of the Fire Druids
 				},
 			}),
@@ -795,27 +1223,103 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				sourceQuests = { 77664 },	-- One Last Step
 				provider = { "n", 209082 },	-- Lilian Voss
 				coord = { 55.2, 42.4, EMERALD_DREAM },
+				groups = {
+					objective(1, {	-- 0/1 Ask Shae'lune about the stones
+						provider = { "n", 209159 },	-- Shae'lune
+						coord = { 55.2, 42.2, EMERALD_DREAM },
+					}),
+					objective(2, {	-- 0/1 Lilian Voss slain
+						provider = { "n", 209332 },	-- Lilian Voss
+						coord = { 51.6, 42.2, EMERALD_DREAM },
+					}),
+					objective(3, {	-- 0/1 Ask Cyanthesa to cleanse the stones
+						provider = { "n", 209241 },	-- Cyanthesa
+						coord = { 51.6, 42.2, EMERALD_DREAM },
+					}),
+					objective(4, {	-- 0/1 First Spirit Released
+						provider = { "n", 210426 },	-- Spirit Stone
+					}),
+					objective(5, {	-- 0/1 Second Spirit Released
+						provider = { "n", 210428 },	-- Spirit Stone
+					}),
+					objective(6, {	-- 0/1 Third Spirit Released
+						provider = { "n", 210429 },	-- Spirit Stone
+					}),
+					objective(7, {	-- 0/1 Defeat the Angered Dream Spirit
+						provider = { "n", 210454 },	-- Angered Dream Spirit
+						coord = { 51.6, 42.2, EMERALD_DREAM },
+					}),
+					objective(8, {	-- 0/1 Fourth Spirit Released
+						provider = { "n", 210430 },	-- Spirit Stone
+					}),
+				},
 			}),
 			q(77673, {	-- Under the Surface
 				sourceQuests = { 77665 },	-- Bound to You
 				provider = { "n", 209328 },	-- Lilian Voss
 				coord = { 55.3, 42.3, EMERALD_DREAM },
+				groups = {
+					objective(1, {	-- 0/1 Clues found
+						provider = { "o", 408084 },	-- Shandris's Mission Journal
+						coord = { 55.4, 42.1, EMERALD_DREAM },
+					}),
+					objective(2, {	-- 0/1 Ask Keeper Sillas if he saw Shandris
+						provider = { "n", 209161 },	-- Keeper Sillas
+						coord = { 55.2, 42.2, EMERALD_DREAM },
+					}),
+					objective(3, {	-- 0/1 Search for more clues
+						provider = { "o", 408069 },	-- Hasty Tracks
+						coord = { 56.2, 45.1, EMERALD_DREAM },
+					}),
+					objective(4, {	-- 0/1 Follow the tracks
+						provider = { "o", 411013 },	-- Confusing Tracks
+						coord = { 54.0, 47.1, EMERALD_DREAM },
+					}),
+					objective(5, {	-- 0/1 Find more tracks
+						provider = { "o", 408072 },	-- Heavy Tracks
+						coord = { 52.0, 46.6, EMERALD_DREAM },
+					}),
+				},
 			}),
 			q(77674, {	-- Wounds of the Past
 				sourceQuests = { 77673 },	-- Under the Surface
 				provider = { "n", 209323 },	-- Lilian Voss
 				coord = { 50.3, 48.0, EMERALD_DREAM },
+				groups = {
+					objective(1, {	-- 0/1 Speak to Shandris
+						provider = { "n", 209287 },	-- Shandris Feathermoon
+						coord = { 50.2, 48.0, EMERALD_DREAM },
+					}),
+					objective(2, {	-- 0/1 Spirit retreated
+						provider = { "n", 210304 },	-- Anguished Dream Spirit
+						coord = { 50.2, 48.0, EMERALD_DREAM },
+					}),
+				},
 			}),
 			q(77675, {	-- A Better Future.. Together
 				sourceQuests = { 77674 },	-- Wounds of the Past
 				provider = { "n", 209328 },	-- Lilian Voss
 				coord = { 55.3, 42.3, EMERALD_DREAM },
 				groups = {
+					objective(1, {	-- 0/1 Talk to Shae'lune about the ritual
+						provider = { "n", 209159 },	-- Shae'lune
+						coord = { 55.2, 42.2, EMERALD_DREAM },
+					}),
+					objective(2, {	-- 0/2 Somnium Bark
+						provider = { "i", 209050 },	-- Somnium Bark
+					}),
+					objective(3, {	-- 0/5 Sleeping Glory
+						provider = { "i", 209051 },	-- Sleeping Glory
+					}),
+					objective(4, {	-- 0/1 Ritual Remedy
+						provider = { "i", 209054 },	-- Ritual Remedy
+					}),
+					objective(5, {	-- 0/1 Help Shandris drink the remedy
+						provider = { "n", 209324 },	-- Shandris Feathermoon
+						coord = { 55.2, 42.2, EMERALD_DREAM },
+					}),
 					i(208937),	-- A Muddy Journal
 					i(211366),	-- Drops of Moon Water
-					i(209054),	-- Ritual Remedy (QI!)
-					i(209051),	-- Sleeping Glory (QI!)
-					i(209050),	-- Somnium Bark (QI!)
 				},
 			}),
 			--
@@ -824,15 +1328,33 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 208669 },	-- Lady Moonberry
 				coord = { 49.8, 62.5, EMERALD_DREAM },
 				groups = {
-					i(208977),	-- Very Important Tree Supplies (QI!)
+					objective(1, {	-- 0/6 Very Important Tree Supplies
+						provider = { "i", 208977 },	-- Very Important Tree Supplies
+						crs = {
+							208718,	-- Sneaky Spriggan
+							208721,	-- Scheming Spriggan
+						},
+					}),
 				},
 			}),
 			q(77317, {	-- Hatted Hibernation
 				sourceQuests = { 77316 },	-- Trouble at the Tree
 				provider = { "n", 208669 },	-- Lady Moonberry
 				coord = { 49.8, 62.5, EMERALD_DREAM },
+				qi = 208985,	-- Silly Hat (PQI!)
 				groups = {
-					i(208985),	-- Silly Hat (QI!)
+					objective(4, {	-- 0/2 Cat Druid
+						provider = { "n", 210314 },	-- Dreaming Druid
+						coord = { 51.2, 63.4, EMERALD_DREAM },
+					}),
+					objective(5, {	-- 0/2 Bear Druid
+						provider = { "n", 210315 },	-- Dreaming Druid
+						coord = { 50.8, 62.0, EMERALD_DREAM },
+					}),
+					objective(6, {	-- 0/1 Moose Druid
+						provider = { "n", 210316 },	-- Dreaming Druid
+						coord = { 51.2, 62.0, EMERALD_DREAM },
+					}),
 				},
 			}),
 			q(77318, {	-- Merithra Says
@@ -840,6 +1362,10 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 208669 },	-- Lady Moonberry
 				coord = { 49.8, 62.5, EMERALD_DREAM },
 				groups = {
+					objective(1, {	-- 0/1 Get Merithra disguise from Lady Moonberry
+						provider = { "n", 208669 },	-- Lady Moonberry
+						coord = { 49.8, 62.4, EMERALD_DREAM },
+					}),
 					iensemble(210996),	-- Moonberry's Many Mischief Makers
 					i(210997),	-- Spare Party Hat
 				},
@@ -855,7 +1381,13 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 210164 },	-- Thaalean
 				coord = { 58.1, 77.3, EMERALD_DREAM },
 				groups = {
-					i(208930),	-- Velvety Lasher Leaves (QI!)
+					objective(1, {	-- 0/6 Velvety Lasher Leaves
+						provider = { "i", 208930 },	-- Velvety Lasher Leaves
+						crs = {
+							210185,	-- Enraged Velvet Lasher
+							210186,	-- Enraged Velveteen Lasher
+						},
+					}),
 				},
 			}),
 			q(77922, {	-- Fluffy Filler Retrieval
@@ -863,7 +1395,11 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 210164 },	-- Thaalean
 				coord = { 58.1, 77.3, EMERALD_DREAM },
 				groups = {
-					o(408130, {	-- Voluptuous Vines
+					objective(1, {	-- 0/8 Silky Sage
+						providers = {
+							{ "i", 208931 },	-- Silky Sage
+							{ "o", 408130 },	-- Voluptuous Vines
+						},
 						coords = {
 							{ 57.2, 79.5, EMERALD_DREAM },
 							{ 57.6, 80.5, EMERALD_DREAM },
@@ -878,7 +1414,6 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 							{ 61.3, 81.2, EMERALD_DREAM },
 							{ 61.6, 80.3, EMERALD_DREAM },
 						},
-						groups = { i(208931) },	-- Silky Sage (QI!)
 					}),
 				},
 			}),
@@ -890,7 +1425,11 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 210164 },	-- Thaalean
 				coord = { 58.1, 77.3, EMERALD_DREAM },
 				groups = {
-					i(208949),	-- Heated Hearthstone (QI!)
+					objective(1, {	-- 0/1 Heated Hearthstone
+						provider = { "i", 208949 },	-- Heated Hearthstone
+						coord = { 59.8, 69.6, EMERALD_DREAM },
+						cr = 210235,	-- The Stonewarmer
+					}),
 				},
 			}),
 			q(77958, {	-- Sleepy Druid in Emerald Dream
@@ -912,6 +1451,20 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				-- sourceQuests = { 76566 },	-- The Dryad Garden
 				provider = { "n", 207779 },	-- Ethidris Creekward
 				coord = { 53.7, 74.6, EMERALD_DREAM },
+				groups = {
+					objective(1, {	-- 0/20 Pineshrew seeds shaken
+						provider = { "n", 207788 },	-- Pineshrew Seedsnatcher
+						coord = { 54.2, 76.2, EMERALD_DREAM },
+					}),
+					objective(3, {	-- 0/1 Big Snaggleclaw retrieved
+						provider = { "n", 209291 },	-- Big Snaggleclaw
+						coord = { 54.0, 77.2, EMERALD_DREAM },
+					}),
+					objective(4, {	-- 0/1 Tell Ethidris about the dryad
+						provider = { "n", 207779 },	-- Ethidris Creekward
+						coord = { 53.8, 74.6, EMERALD_DREAM },
+					}),
+				},
 			}),
 			q(76569, {	-- Druid-Guardian Conference
 				sourceQuests = { 76568 },	-- Pineshrew Panic
@@ -927,13 +1480,21 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 207779 },	-- Ethidris Creekward
 				coord = { 53.7, 74.6, EMERALD_DREAM },
 				groups = {
-					i(208732),	-- Lasher Heart (QI!)
+					objective(1, {	-- 0/6 Lasher Heart
+						provider = { "i", 208732 },	-- Lasher Heart
+					}),
 				},
 			}),
 			q(76571, {	-- Growth Experience
 				sourceQuests = { 76569 },	-- Druid-Guardian Conference
 				provider = { "n", 207781 },	-- Melyrine Petalshade
 				coord = { 53.8, 74.5, EMERALD_DREAM },
+				groups = {
+					objective(1, {	-- 0/5 Flowers grown
+						provider = { "o", 404664 },	-- Prepared Soil
+						coord = { 58.3, 73.0, EMERALD_DREAM },
+					}),
+				},
 			}),
 			q(76572, {	-- A Poisonous Promotion
 				sourceQuests = {
@@ -941,6 +1502,12 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					76571,	-- Growth Experience
 				},
 				provider = { "n", 210813 },	-- Dionaessa (player instanced NPC)
+				groups = {
+					objective(1, {	-- 0/1 Sickened Growth slain
+						provider = { "n", 207926 },	-- Sickened Growth
+						coord = { 58.2, 72.2, EMERALD_DREAM },
+					}),
+				},
 			}),
 			q(77802, {	-- What Do I Call You?
 				sourceQuests = { 76572 },	-- A Poisonous Promotion
@@ -961,9 +1528,12 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 208713 },	-- Alexstrasza the Life-Binder
 				coord = { 58.6, 23.9, EMERALD_DREAM },
 				groups = {
-					o(408066, {	-- Root Restoration Fruit
+					objective(1, {	-- 0/1 Root Restoration Fruit
+						providers = {
+							{ "i", 208884 },	-- Root Restoration Fruit
+							{ "o", 408066 },	-- Root Restoration Fruit
+						},
 						coord = { 58.6, 24.3, EMERALD_DREAM },
-						groups = { i(208884) },	-- Root Restoration Fruit (QI!)
 					}),
 				},
 			}),
@@ -972,8 +1542,11 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 208713 },	-- Alexstrasza the Life-Binder
 				coord = { 58.6, 23.9, EMERALD_DREAM },
 				groups = {
-					o(406895, {	-- Violet Forget-Me-Not
-						i(208676),	-- Sprouted Seedling (QI!)
+					objective(1, {	-- 0/6 Sprouted Seedling
+						providers = {
+							{ "i", 208676 },	-- Sprouted Seedling
+							{ "o", 406895 },	-- Violet Forget-Me-Not
+						},
 					}),
 				},
 			}),
@@ -981,6 +1554,32 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				sourceQuests = { 77311 },	-- Healing Helper
 				provider = { "n", 208714 },	-- Ysera
 				coord = { 58.6, 23.8, EMERALD_DREAM },
+				groups = {
+					objective(2, {	-- 0/1 Admiral Peppers summoned
+						provider = { "n", 209390 },	-- Admiral Peppers
+						coord = { 55.2, 28.4, EMERALD_DREAM },
+					}),
+					objective(3, {	-- 0/1 Sprucecrown summoned
+						provider = { "n", 209394 },	-- Sprucecrown
+						coord = { 52.4, 24.4, EMERALD_DREAM },
+					}),
+					objective(4, {	-- 0/1 Alfie summoned
+						provider = { "n", 209407 },	-- Alfie Turner
+						coord = { 56.8, 29.4, EMERALD_DREAM },
+					}),
+					objective(5, {	-- 0/1 Adranas summoned
+						provider = { "n", 209398 },	-- Keeper Adranas
+						coord = { 57.6, 28.0, EMERALD_DREAM },
+					}),
+					objective(6, {	-- 0/1 Talathar summoned
+						provider = { "n", 208730 },	-- Talathar Brightsong
+						coord = { 57.0, 26.2, EMERALD_DREAM },
+					}),
+					objective(7, {	-- 0/1 Rani summoned
+						provider = { "n", 209405 },	-- Rani
+						coord = { 52.8, 25.4, EMERALD_DREAM },
+					}),
+				},
 			}),
 			q(77314, {	-- Requiem in a Dream
 				sourceQuests = {
@@ -990,6 +1589,30 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 208714 },	-- Ysera
 				coord = { 58.6, 23.8, EMERALD_DREAM },
 				groups = {
+					objective(2, {	-- 0/1 Tilled Earth 01
+						provider = { "o", 409722 },	-- Tilled Earth
+						coord = { 58.7, 23.9, EMERALD_DREAM },
+					}),
+					objective(3, {	-- 0/1 Tilled Earth 02
+						provider = { "o", 409728 },	-- Tilled Earth
+						coord = { 58.9, 23.9, EMERALD_DREAM },
+					}),
+					objective(4, {	-- 0/1 Tilled Earth 03
+						provider = { "o", 409729 },	-- Tilled Earth
+						coord = { 58.7, 23.8, EMERALD_DREAM },
+					}),
+					objective(5, {	-- 0/1 Tilled Earth 04
+						provider = { "o", 409730 },	-- Tilled Earth
+						coord = { 58.9, 23.8, EMERALD_DREAM },
+					}),
+					objective(6, {	-- 0/1 Tilled Earth 05
+						provider = { "o", 409732 },	-- Tilled Earth
+						coord = { 58.8, 23.7, EMERALD_DREAM },
+					}),
+					objective(7, {	-- 0/1 Tilled Earth 06
+						provider = { "o", 409733 },	-- Tilled Earth
+						coord = { 58.8, 24.0, EMERALD_DREAM },
+					}),
 					i(210954),	-- Sprout of Rebirth
 				},
 			}),
@@ -998,6 +1621,10 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 208714 },	-- Ysera
 				coord = { 58.6, 23.8, EMERALD_DREAM },
 				groups = {
+					objective(1, {	-- 0/1 Lingering Torment slain
+						provider = { "n", 209564 },	-- Lingering Torment
+						coord = { 54.8, 18.2, EMERALD_DREAM },
+					}),
 					i(211370),	-- Branch of Gracus
 				},
 			}),
@@ -1011,7 +1638,17 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 210587 },	-- Aviana
 				coord = { 65.8, 37.6, EMERALD_DREAM },
 				groups = {
-					i(209875),	-- Gorestained Armor Scrap (QI!)
+					objective(1, {	-- 0/20 Bloodied Armor Scrap
+						providers = {
+							{ "i", 209875 },	-- Bloodied Armor Scrap
+							{ "o", 410156 },	-- Flame Seed
+						},
+						coord = { 62.7, 54.0, EMERALD_DREAM },
+						crs = {
+							210591,	-- Searing Herbalist
+							210592,	-- Searing Rootguard
+						},
+					}),
 					i(208775),	-- Ashphodel Research Notes (QI!)
 				},
 			}),
@@ -1019,15 +1656,30 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				sourceQuests = { 78041 },	-- Sky Mother's Ire
 				provider = { "n", 210585 },	-- Q'onzu <Loa of Change>
 				coord = { 65.9, 37.8, EMERALD_DREAM },
+				groups = {
+					objective(1, {	-- 0/5 Dreamkin intel gathered
+						provider = { "n", 210679 },	-- Flame-Disguised Dreamkin <Friend of Q'onzu>
+						coord = { 60.8, 44.0, EMERALD_DREAM },
+					}),
+					objective(2, {	-- 0/1 Mark of Q'onzu
+						provider = { "i", 209952 },	-- Mark of Q'onzu
+					}),
+				},
 			}),
 			q(77788, {	-- Ashphodel Research Notes
 				sourceQuests = { 78041 },	-- Sky Mother's Ire / or Aviana's Assessment
 				provider = { "i", 208775 },	-- Ashphodel Research Notes
 				-- coord = { 65.9, 37.8, EMERALD_DREAM },
 				groups = {
-					o(410764, {	-- Sample of Cinder Pollen
+					objective(1, {	-- 0/1 Sample of Cinder Pollen
+						providers = {
+							{ "i", 210453 },	-- Sample of Cinder Pollen
+							{ "o", 410764 },	-- Sample of Cinder Pollen
+						},
 						coord = { 60.9, 44.9, EMERALD_DREAM },
-						groups = { i(210453) },	-- Sample of Cinder Pollen (QI!)
+					}),
+					objective(2, {	-- 0/1 Show Q'onzu the pollen and the research notes
+						provider = { "i", 208775 },	-- Ashphodel Research Notes
 					}),
 					i(211395),	-- Ashphodel Research Notes (QI!)
 					--
@@ -1055,8 +1707,11 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 210587 },	-- Aviana
 				coord = { 65.8, 37.6, EMERALD_DREAM },
 				groups = {
-					o(410244, {	-- Burning Ashphodel
-						i(210136),	-- Uprooted Ashphodel (QI!)
+					objective(1, {	-- 0/8 Uprooted Ashphodel
+						providers = {
+							{ "i", 210136 },	-- Uprooted Ashphodel
+							{ "o", 410244 },	-- Burning Ashphodel
+						},
 					}),
 				},
 			}),
@@ -1068,6 +1723,10 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 210587 },	-- Aviana
 				coord = { 65.8, 37.6, EMERALD_DREAM },
 				groups = {
+					objective(1, {	-- 0/1 Overseer Chardryn slain
+						provider = { "n", 210912 },	-- Overseer Chardryn
+						coord = { 63.4, 38.4, EMERALD_DREAM },
+					}),
 					i(211369),	-- Charred Staff of the Overseer
 					-- i(210663),	-- Circle of Nature's Youth (COSMETIC!)
 				},
@@ -1082,6 +1741,9 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 208669 },	-- Lady Moonberry
 				coord = { 49.8, 62.5, EMERALD_DREAM },
 				groups = {
+					objective(1, {	-- 0/1 Splintered Spark of Dreams
+						provider = { "i", 208396 },	-- Splintered Spark of Dreams
+					}),
 					i(208396),	-- Splintered Spark of Dreams
 				},
 			}),
@@ -1096,8 +1758,12 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				provider = { "n", 209292 },	-- Sprout
 				coord = { 48.6, 67.8, EMERALD_DREAM },
 				groups = {
-					i(208780),	-- Filled Bucket (QI!)
-					i(208779),	-- Unfilled Bucket (QI!)
+					objective(6, {	-- 0/1 Unfilled Bucket
+						provider = { "i", 208779 },	-- Unfilled Bucket
+					}),
+					objective(7, {	-- 0/1 Filled Bucket
+						provider = { "i", 208780 },	-- Filled Bucket
+					}),
 				},
 			}),
 			q(78398, {	-- A Dash of Minerals...
@@ -1107,7 +1773,13 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					208337,	-- Professor Ash <Herbalism Trainer>
 				},
 				coord = { 48.7, 68.0, EMERALD_DREAM },
-				groups = { i(210457) },	-- Fish Bones (QI!)
+				groups = {
+					objective(1, {	-- 0/5 Fish Bones
+						provider = { "i", 210457 },	-- Fish Bones
+						coord = { 50.6, 28.4, EMERALD_DREAM },
+						cr = 209580,	-- Fathomless Lurker
+					}),
+				},
 			}),
 			q(77697, {	-- The Right Food...
 				sourceQuests = { 78398 },	-- A Dash of Minerals...
@@ -1115,7 +1787,31 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				coord = { 48.6, 67.8, EMERALD_DREAM },
 				cost = { { "i", 208647, 1 } },	-- Primed Emerald Dream Fertilizer (QI!)
 				groups = {
-					i(208757),	-- Ash's Recipes to Delight and Nourish Your Plant Pals (QI!)
+					objective(8, {	-- 0/5 Tel'Abim Banana
+						provider = { "i", 4537 },	-- Tel'Abim Banana
+					}),
+					objective(9, {	-- 0/5 Lasher Plant Matter
+						provider = { "i", 208644 },	-- Lasher Plant Matter
+						crs = {
+							207809,	-- Sickly Lasher
+							208750,	-- Verdant Emerald Lasher
+							210185,	-- Enraged Velvet Lasher
+							210186,	-- Enraged Velveteen Lasher
+							210771,	-- Fenblossom Lasher
+							210772,	-- Fenblossom Lashling
+							210893,	-- Thornwhip Lasher
+							221028,	-- Sickly Lasher
+						},
+					}),
+					objective(10, {	-- 0/1 Ash's Recipes to Delight and Nourish Your Plant Pals
+						provider = { "i", 208757 },	-- Ash's Recipes to Delight and Nourish Your Plant Pals
+					}),
+					objective(11, {	-- 0/1 Combined Fertilizer Ingredients
+						provider = { "i", 208646 },	-- Combined Fertilizer Ingredients
+					}),
+					objective(12, {	-- 0/1 Primed Emerald Dream Fertilizer
+						provider = { "i", 208647 },	-- Primed Emerald Dream Fertilizer
+					}),
 					i(208644, {	-- Lasher Plant Matter (QI!)
 						providers = {
 							{ "n", 210772 },	-- Fenblossom Lashling
