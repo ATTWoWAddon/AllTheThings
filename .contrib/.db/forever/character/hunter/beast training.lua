@@ -224,10 +224,11 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 17261,	-- Bite [Rank 8]
 			rank = 8,
 			lvl = 56,
-			maps = { BLACKROCK_SPIRE, MOUNT_HYJAL },
+			maps = { BLACKROCK_SPIRE, MOUNT_HYJAL, WINTERSPRING },
 			crs = {
 				9696,	-- Bloodaxe Worg (Wolf, 56-57, Blackrock Spire)
 				249225,	-- Ghostfang Alpha (Wolf, 56-57, Mount Hyjal)
+				7446,	-- Rabid Shardtooth (Bear, 59, Winterspring)
 			},
 		},
 
@@ -1534,6 +1535,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			maps = { MOUNT_HYJAL, WINTERSPRING },
 			crs = {
 				10806,	-- Ursius (Bear, 56, Winterspring)
+				7446,	-- Rabid Shardtooth (Bear, 59, Winterspring)
 				251199,	-- Head Scratcher (Bear, 60, Mount Hyjal)
 			},
 		},
