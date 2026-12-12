@@ -1,3 +1,5 @@
 #!/bin/sh
 
+# Restoring individual files is an explicit choice of the Git version.
+[ "$3" = 1 ] || exit 0
 "$(dirname "$0")/run-db-sync"
