@@ -2087,9 +2087,9 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 						i(20548),	-- Pattern: Runed Stygian Belt (RECIPE!)
 						i(20546),	-- Pattern: Runed Stygian Leggings (RECIPE!)
 						i(20554),	-- Plans: Darkrune Breastplate (RECIPE!)
-						i(20553),	-- Plans: Darkrune Gauntlets (RECIPE!)
 						i(20555),	-- Plans: Darkrune Helm (RECIPE!)
 						--]]
+						i(20553),	-- Plans: Darkrune Gauntlets (RECIPE!)
 						i(20527, {	-- Scroll: Create Crest of Beckoning (Earth)
 							timeline = { TIMELINE.CREATED_1_60_1 },
 						}),

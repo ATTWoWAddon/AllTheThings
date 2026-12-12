@@ -356,6 +356,7 @@ i(251462, 1252359);	-- Mithril Claymore
 i(251467, 1252364);	-- Thorium Poleaxe
 i(19203, 23632);	-- Girdle of the Dawn
 i(19205, 23633);	-- Gloves of the Dawn
+i(20553, 24912);	-- Darkrune Gauntlets
 --- UNKNOWN ---
 --[[
 r(1224636),	-- Scarlet Soldier's Grips
@@ -420,7 +421,6 @@ i(19781, 24141);	-- Darksoul Shoulders
 -- Silithus P4
 i(20554, 24914);	-- Darkrune Breastplate
 i(20555, 24913);	-- Darkrune Helm
-i(20553, 24912);	-- Darkrune Gauntlets
 -- P5
 i(22209, 27585);	-- Heavy Obsidian Belt
 i(22214, 27588);	-- Light Obsidian Belt

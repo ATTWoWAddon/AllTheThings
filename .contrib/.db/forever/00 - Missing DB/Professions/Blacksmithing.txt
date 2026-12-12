@@ -36,7 +36,6 @@ r(24139),	-- Darksoul Breastplate
 r(24140),	-- Darksoul Leggings
 r(24141),	-- Darksoul Shoulders
 r(24399),	-- Dark Iron Boots
-r(24912),	-- Darkrune Gauntlets
 r(24913),	-- Darkrune Helm
 r(24914),	-- Darkrune Breastplate
 r(27585),	-- Heavy Obsidian Belt

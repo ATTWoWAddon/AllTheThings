@@ -3823,7 +3823,6 @@ i(20549),	-- Darkrune Gauntlets
 i(20550),	-- Darkrune Breastplate
 i(20551),	-- Darkrune Helm
 i(20552),	-- Decoded Twilight Text
-i(20553),	-- Plans: Darkrune Gauntlets
 i(20554),	-- Plans: Darkrune Breastplate
 i(20555),	-- Plans: Darkrune Helm
 i(20580),	-- Hammer of Bestial Fury

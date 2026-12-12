@@ -7015,6 +7015,7 @@ i(20432,{cost={{"i",4625,5},{"i",20520,1},{"i",20531,1}},u=1}),
 i(20433,{cost={{"i",7069,5},{"i",20520,1},{"i",20532,1}},u=1}),
 i(20436,{cost={{"i",4791,5},{"i",20520,1},{"i",20535,1}},u=1}),
 i(20469,{b=1,cost={{"i",20404,10}},description="This will arrive in your mailbox approximately 12-24 hours if either of the quests are turned in.",sourceQuests={8323,8324},g={
+r(24912,{itemID=20553,learnedAt=300,requireSkill=164,skillID=2938}),
 i(20527,{spellID=24887,u=1}),
 i(20518,{spellID=24874,u=1}),
 i(20526,{spellID=24885,u=1}),
