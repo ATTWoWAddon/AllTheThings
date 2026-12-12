@@ -1762,14 +1762,12 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				8992,	-- The Right Piece of Lord Valthalak's Amulet [HUNTER, WARLOCK]
 			},
 			qg = 16033,	-- Bodley
+			qi = 22048,	-- Lord Valthalak's Amulet (PQI!)
 			maps = {
 				MAP.BLACKROCK_MOUNTAIN,
 				MAP.BLACKROCK_SPIRE,
 			},
-			cost = {
-				{ "i", 22048, 1 },	-- Lord Valthalak's Amulet
-				{ "i", 13512, 1 },	-- Flask of Supreme Power
-			},
+			cost = { { "i", 13512, 1 } },	-- Flask of Supreme Power
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/40 Blackrock Bracer
@@ -1785,29 +1783,32 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/12 Scorched Ectoplasm
-					provider = { "i", 21937 },	-- Scorched Ectoplasm
+					providers = {
+						{ "i", 21937 },	-- Scorched Ectoplasm
+						{ "i", 21946 },	-- Ectoplasmic Distiller
+					},
 					crs = {
 						12178,	-- Tortured Druid
 						12179,	-- Tortured Sentinel
 					},
-					cost = {
-						{ "i", 21946, 1 },	-- Ectoplasmic Distiller
-						{ "i", 9061, 1 },	-- Goblin Rocket Fuel
-					},
+					cost = { { "i", 9061, 1 } },	-- Goblin Rocket Fuel
 				}),
 				objective(2, {	-- 0/12 Frozen Ectoplasm
-					provider = { "i", 21936 },	-- Frozen Ectoplasm
+					providers = {
+						{ "i", 21936 },	-- Frozen Ectoplasm
+						{ "i", 21946 },	-- Ectoplasmic Distiller
+					},
 					crs = {
 						7524,	-- Anguished Highborne
 						7523,	-- Suffering Highborne
 					},
-					cost = {
-						{ "i", 21946, 1 },	-- Ectoplasmic Distiller
-						{ "i", 9061, 1 },	-- Goblin Rocket Fuel
-					},
+					cost = { { "i", 9061, 1 } },	-- Goblin Rocket Fuel
 				}),
 				objective(3, {	-- 0/12 Stable Ectoplasm
-					provider = { "i", 21935 },	-- Stable Ectoplasm
+					providers = {
+						{ "i", 21935 },	-- Stable Ectoplasm
+						{ "i", 21946 },	-- Ectoplasmic Distiller
+					},
 					crs = {
 						8542,	-- Death Singer
 						8539,	-- Eyeless Watcher
@@ -1815,10 +1816,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 						8540,	-- Torn Screamer
 						8538,	-- Unseen Servant
 					},
-					cost = {
-						{ "i", 21946, 1 },	-- Ectoplasmic Distiller
-						{ "i", 9061, 1 },	-- Goblin Rocket Fuel
-					},
+					cost = { { "i", 9061, 1 } },	-- Goblin Rocket Fuel
 				}),
 			},
 		}),
@@ -1830,6 +1828,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				8969,	-- The Left Piece of Lord Valthalak's Amulet [PALADIN, PRIEST, SHAMAN]
 			},
 			qg = 16033,	-- Bodley
+			qi = 21984,	-- Left Piece of Lord Valthalak's Amulet (PQI!)
 			maps = { MAP.BLACKROCK_MOUNTAIN, MAP.DUSTWALLOW_MARSH },
 			lvl = 58,
 			groups = {
@@ -1887,14 +1886,12 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 		q(8995, {	-- Mea Culpa, Lord Valthalak
 			sourceQuest = 8994,	-- Final Preparations
 			qg = 16033,	-- Bodley
+			qi = 22056,	-- Brazier of Beckoning [Lord Valthalak] (PQI!)
 			maps = {
 				MAP.BLACKROCK_MOUNTAIN,
 				MAP.BLACKROCK_SPIRE,
 			},
-			cost = {
-				{ "i", 22048, 1 },	-- Lord Valthalak's Amulet
-				{ "i", 22056, 1 },	-- Brazier of Beckoning [Lord Valthalak]
-			},
+			cost = { { "i", 22048, 1 } },	-- Lord Valthalak's Amulet
 			cr = 16042,	-- Lord Valthalak
 			lvl = 58,
 		}),
@@ -2088,18 +2085,21 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			sourceQuest = 8964,	-- Components of Importance [HUNTER, ROGUE]
 			qg = 16033,	-- Bodley
 			maps = { MAP.BLACKROCK_MOUNTAIN, MAP.STRATHOLME },
-			cost = {
-				{ "i", 22115, 1 },	-- Extra-Dimensional Ghost Revealer
-				{ "i", 22051, 1 },	-- Brazier of Beckoning [Jarien and Sothos]
-			},
+			cost = { { "i", 22115, 1 } },	-- Extra-Dimensional Ghost Revealer
 			classes = { HUNTER, ROGUE },
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/1 Jarien slain
-					provider = { "n", 16101 },	-- Jarien
+					providers = {
+						{ "n", 16101 },	-- Jarien
+						{ "i", 22051 },	-- Brazier of Beckoning [Jarien and Sothos]
+					},
 				}),
 				objective(2, {	-- 0/1 Sothos slain
-					provider = { "n", 16102 },	-- Sothos
+					providers = {
+						{ "n", 16102 },	-- Sothos
+						{ "i", 22051 },	-- Brazier of Beckoning [Jarien and Sothos]
+					},
 				}),
 				objective(3, {	-- 0/1 Left Piece of Lord Valthalak's Amulet
 					provider = { "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
@@ -2110,15 +2110,15 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			sourceQuest = 8965,	-- Components of Importance [PALADIN, PRIEST, SHAMAN]
 			qg = 16033,	-- Bodley
 			maps = { MAP.BLACKROCK_MOUNTAIN, MAP.SCHOLOMANCE },
-			cost = {
-				{ "i", 22115, 1 },	-- Extra-Dimensional Ghost Revealer
-				{ "i", 22052, 1 },	-- Brazier of Beckoning [Kormok]
-			},
+			cost = { { "i", 22115, 1 } },	-- Extra-Dimensional Ghost Revealer
 			classes = { PALADIN, PRIEST, SHAMAN },
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/1 Kormok slain
-					provider = { "n", 16118 },	-- Kormok
+					providers = {
+						{ "n", 16118 },	-- Kormok
+						{ "i", 22052 },	-- Brazier of Beckoning [Kormok]
+					},
 				}),
 				objective(2, {	-- 0/1 Left Piece of Lord Valthalak's Amulet
 					provider = { "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
@@ -2133,15 +2133,15 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.DIRE_MAUL,
 				239,	-- Warpwood Quarter
 			},
-			cost = {
-				{ "i", 22115, 1 },	-- Extra-Dimensional Ghost Revealer
-				{ "i", 22050, 1 },	-- Brazier of Beckoning [Isalien]
-			},
+			cost = { { "i", 22115, 1 } },	-- Extra-Dimensional Ghost Revealer
 			classes = { WARLOCK, DRUID },
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/1 Isalien slain
-					provider = { "n", 16097 },	-- Isalien
+					providers = {
+						{ "n", 16097 },	-- Isalien
+						{ "i", 22050 },	-- Brazier of Beckoning [Isalien]
+					},
 				}),
 				objective(2, {	-- 0/1 Left Piece of Lord Valthalak's Amulet
 					provider = { "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
@@ -2155,15 +2155,15 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.BLACKROCK_MOUNTAIN,
 				MAP.BLACKROCK_SPIRE,
 			},
-			cost = {
-				{ "i", 22115, 1 },	-- Extra-Dimensional Ghost Revealer
-				{ "i", 22049, 1 },	-- Brazier of Beckoning [Mor Grayhoof]
-			},
+			cost = { { "i", 22115, 1 } },	-- Extra-Dimensional Ghost Revealer
 			classes = { WARRIOR, MAGE },
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/1 Mor Grayhoof slain
-					provider = { "n", 16080 },	-- Mor Grayhoof
+					providers = {
+						{ "n", 16080 },	-- Mor Grayhoof
+						{ "i", 22049 },	-- Brazier of Beckoning [Mor Grayhoof]
+					},
 				}),
 				objective(2, {	-- 0/1 Left Piece of Lord Valthalak's Amulet
 					provider = { "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
@@ -2177,15 +2177,15 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.BLACKROCK_MOUNTAIN,
 				MAP.BLACKROCK_SPIRE,
 			},
-			cost = {
-				{ "i", 22115, 1 },	-- Extra-Dimensional Ghost Revealer
-				{ "i", 22049, 1 },	-- Brazier of Beckoning [Mor Grayhoof]
-			},
+			cost = { { "i", 22115, 1 } },	-- Extra-Dimensional Ghost Revealer
 			classes = { DRUID, PALADIN, SHAMAN },
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/1 Mor Grayhoof slain
-					provider = { "n", 16080 },	-- Mor Grayhoof
+					providers = {
+						{ "n", 16080 },	-- Mor Grayhoof
+						{ "i", 22049 },	-- Brazier of Beckoning [Mor Grayhoof]
+					},
 				}),
 				objective(2, {	-- 0/1 Lord Valthalak's Amulet
 					provider = { "i", 22048 },	-- Lord Valthalak's Amulet
@@ -2201,15 +2201,15 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			sourceQuest = 8988,	-- More Components of Importance [HUNTER, WARLOCK]
 			qg = 16033,	-- Bodley
 			maps = { MAP.BLACKROCK_MOUNTAIN, MAP.SCHOLOMANCE },
-			cost = {
-				{ "i", 22115, 1 },	-- Extra-Dimensional Ghost Revealer
-				{ "i", 22052, 1 },	-- Brazier of Beckoning [Kormok]
-			},
+			cost = { { "i", 22115, 1 } },	-- Extra-Dimensional Ghost Revealer
 			classes = { HUNTER, WARLOCK },
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/1 Kormok slain
-					provider = { "n", 16118 },	-- Kormok
+					providers = {
+						{ "n", 16118 },	-- Kormok
+						{ "i", 22052 },	-- Brazier of Beckoning [Kormok]
+					},
 				}),
 				objective(2, {	-- 0/1 Lord Valthalak's Amulet
 					provider = { "i", 22048 },	-- Lord Valthalak's Amulet
@@ -2225,18 +2225,21 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			sourceQuest = 8987,	-- More Components of Importance [PRIEST, MAGE]
 			qg = 16033,	-- Bodley
 			maps = { MAP.BLACKROCK_MOUNTAIN, MAP.STRATHOLME },
-			cost = {
-				{ "i", 22115, 1 },	-- Extra-Dimensional Ghost Revealer
-				{ "i", 22051, 1 },	-- Brazier of Beckoning [Jarien & Sothos]
-			},
+			cost = { { "i", 22115, 1 } },	-- Extra-Dimensional Ghost Revealer
 			classes = { PRIEST, MAGE },
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/1 Jarien slain
-					provider = { "n", 16101 },	-- Jarien
+					providers = {
+						{ "n", 16101 },	-- Jarien
+						{ "i", 22051 },	-- Brazier of Beckoning [Jarien & Sothos]
+					},
 				}),
 				objective(2, {	-- 0/1 Sothos slain
-					provider = { "n", 16102 },	-- Sothos
+					providers = {
+						{ "n", 16102 },	-- Sothos
+						{ "i", 22051 },	-- Brazier of Beckoning [Jarien & Sothos]
+					},
 				}),
 				objective(3, {	-- 0/1 Lord Valthalak's Amulet
 					provider = { "i", 22048 },	-- Lord Valthalak's Amulet
@@ -2256,15 +2259,15 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.DIRE_MAUL,
 				239,	-- Warpwood Quarter
 			},
-			cost = {
-				{ "i", 22115, 1 },	-- Extra-Dimensional Ghost Revealer
-				{ "i", 22050, 1 },	-- Brazier of Beckoning [Isalien]
-			},
+			cost = { { "i", 22115, 1 } },	-- Extra-Dimensional Ghost Revealer
 			classes = { WARRIOR, ROGUE },
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/1 Isalien slain
-					provider = { "n", 16097 },	-- Isalien
+					providers = {
+						{ "n", 16097 },	-- Isalien
+						{ "i", 22050 },	-- Brazier of Beckoning [Isalien]
+					},
 				}),
 				objective(2, {	-- 0/1 Lord Valthalak's Amulet
 					provider = { "i", 22048 },	-- Lord Valthalak's Amulet
