@@ -73,4 +73,25 @@ settings.CreateOptionSections(child, {
 	if expandAll and not expandDifficulty then
 		preview:AddLine(L.PREVIEW_REWARD:format(3), missing, { indent = base + 2, icon = "Interface\\Icons\\INV_Misc_Bag_10" });
 	end
+	-- Things of other zones and of dungeons or raids: under their own headers, or merged into this zone's
+	local function HeaderText(name, fallback)
+		local id = rawget(app.HeaderConstants, name);
+		local header = id and app.CreateCustomHeader(id);
+		return header and header.name or fallback;
+	end
+	local remoteQuest = rawget(L, "PREVIEW_REMOTE_QUEST") or "Sample Quest from Another Zone";
+	if Get("MiniList:MergeRemoteZones") then
+		preview:AddLine(remoteQuest, GetProgressColorText(0, 1), { indent = base + 1, portrait = questPortrait, icon = "Interface\\GossipFrame\\AvailableQuestIcon" });
+	else
+		preview:AddLine(HeaderText("REMOTE_ZONES", "Remote Zones"), GetProgressColorText(0, 1), { indent = base + 1, icon = "Interface\\Icons\\INV_Misc_Map02" });
+		preview:AddLine(remoteQuest, GetProgressColorText(0, 1), { indent = base + 2, portrait = questPortrait, icon = "Interface\\GossipFrame\\AvailableQuestIcon" });
+	end
+	local dungeonQuest = rawget(L, "PREVIEW_DUNGEON_QUEST") or "Sample Dungeon Quest";
+	if Get("MiniList:MergeInstances") then
+		preview:AddLine(dungeonQuest, GetProgressColorText(0, 1), { indent = base + 1, portrait = questPortrait, icon = "Interface\\GossipFrame\\AvailableQuestIcon" });
+	else
+		preview:AddLine(HeaderText("DUNGEONS_AND_RAIDS", "Dungeons & Raids"), GetProgressColorText(0, 1), { indent = base + 1, icon = "Interface\\Icons\\INV_Misc_Key_03" });
+		preview:AddLine(rawget(L, "PREVIEW_DUNGEON") or "Sample Dungeon", GetProgressColorText(0, 1), { indent = base + 2, icon = "Interface\\Icons\\INV_Misc_Key_04" });
+		preview:AddLine(dungeonQuest, GetProgressColorText(0, 1), { indent = base + 3, portrait = questPortrait, icon = "Interface\\GossipFrame\\AvailableQuestIcon" });
+	end
 end });
