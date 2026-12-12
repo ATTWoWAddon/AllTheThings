@@ -1,20 +1,20 @@
 # Deprecated WoW APIs and client support
 
-Audit date December 12, 2026 (Asia/Taipei).
+Audit date December 13, 2026 (Asia/Taipei).
 
-Baseline is [ATT upstream master `98d0e53425`](https://github.com/ATTWoWAddon/AllTheThings/commit/98d0e534258f490be74dad4b98612ed612aee5c3). Counts use this tree. [Draft PR #2733](https://github.com/ATTWoWAddon/AllTheThings/pull/2733) remains a 16-commit comparison at `d43300697b`. The lifecycle tables preserve historical deprecation and removal evidence.
+The code baseline is [ATT upstream master `c4b2f2e50a`](https://github.com/ATTWoWAddon/AllTheThings/commit/c4b2f2e50afe210e2fbfdba7b0ab446ddc52a5d2). The migration comparison is [PR #2733](https://github.com/ATTWoWAddon/AllTheThings/pull/2733) at `a95fa46557`. The code rescan started from the TOC and source definitions. The lifecycle tables date deprecation and removal independently.
 
 ## Results
 
-- **Retail PTR is 12.2.0 / 71371 from `ptr2`.** The audited Retail Live build is 12.1.7 / 71423. ATT lists interface 120200. [ATT TOC][dec10-att-toc]
-- **The 12.2.0 PTR export adds 102 generated function declarations and drops 14 relative to the previous 12.1.7 audit baseline (71138).** ATT references none of the 14 names. Six Housing names retain Lua aliases, and a Battle.net stub returns failure.
-- **Master exports 55 wrapper members.** 12.2.0 changes chat-channel metadata and spell-loading contracts. ATT already guards the optional `C_Intl` tooltip path and obfuscated GUID-derived display on newer Retail interfaces.
-- **Master has 40 maintained legacy invocation paths across 19 names.** The rescan identified two previously uncounted automatic-profile calls and one command chat fallback. Six deprecated panel scroll-template sites are counted separately.
-- **Generated databases store 105 legacy expressions across five families.** This is 80 in current output routes and 25 in historical Cata output. No existing fallback is confirmed absent across all current tracks.
+- **Master declares 55 wrapper members. PR #2733 declares 75.** The PR migrates the maintained callers of five legacy globals still supplied by Blizzard compatibility loaders. It also moves the remaining legacy dropdown calls in the shared renderer and Windows style selector behind wrappers. [Master wrapper][fresh-master-wrapper] [PR wrapper][fresh-pr-wrapper]
+- **The preset menu still inherits a deprecated dropdown template.** Catalyst still calls the tooltip method Blizzard plans to deprecate. The item harvester still reads three retired shim constants, and the Titansteel cooldown tooltip still compares a potentially secret value. See the [template exposure](#settings-ui-and-template-exposure) and [related contracts](#related-contracts-and-exclusions).
+- **Both ATT snapshots store 80 legacy calls in active generated outputs.** Another 25 are in retained historical Cata output. The PR fixes callback sources, and the generated files still contain the previous calls. [Stored generated calls](#stored-generated-calls)
+- **The refreshed Gethe pins are Retail Live 12.1.7 / 71423 and Retail PTR 12.2.0 / 71371.** The 12.2.0 comparison against the earlier 12.1.7 baseline records 102 new generated function declarations and 14 deletions. ATT references none of the 14 deleted names. [Client pins](#client-versions-scanned) [PTR comparison](#retail-1220-ptr-changes)
+- **No universal legacy fallback removal was verified.** The historical checks date each observed Lua shim removal in its own lineage. [Historical version checks](#historical-version-checks)
 
 ## Client versions scanned
 
-Each row pins the latest Gethe branch revision retrieved on the audit date. Interface values are present in master's TOC; old interface entries do not make retired clients current. The last column counts generated calls outside ATT's wrapper.
+The table pins the highest qualifying Retail PTR and the live branches after fetching all Gethe heads. ATT interface values come from the master TOC. The last column counts stored calls outside ATT's wrapper in both ATT snapshots.
 
 | Client track | Status | Pinned Gethe version / build | ATT interface | Generated outputs checked | Stored legacy calls |
 | --- | --- | --- | --- | --- | --- |
@@ -28,13 +28,13 @@ Each row pins the latest Gethe branch revision retrieved on the audit date. Inte
 
 **Retail PTR rotates between test channels as the release cycle advances.** At each refresh, check Retail Live and all active Retail test channels (including `ptr` and `ptr2`). List at most one Retail PTR row: select the highest `major.minor.patch` version strictly above Retail Live, using the highest build only to break ties between qualifying channels. Omit the row when no test channel qualifies.
 
-This scan selects 12.2.0 from `ptr2`. The `ptr` channel is also 12.1.7, and the separate `beta` branch still reports 12.0.1. [`ptr` version](https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/version.txt#L1) [`beta` version](https://github.com/Gethe/wow-ui-source/blob/078d0cf7512bfc9c83c576ae83d14ef6a173ea3b/version.txt#L1)
+The refreshed scan selects 12.2.0 from `ptr2`. The `ptr` channel is at 12.1.7 and the separate `beta` branch reports 12.0.1. [`ptr` version](https://github.com/Gethe/wow-ui-source/blob/81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8/version.txt#L1) [`beta` version](https://github.com/Gethe/wow-ui-source/blob/078d0cf7512bfc9c83c576ae83d14ef6a173ea3b/version.txt#L1)
 
 Forever is a live track following its November 4 launch at 23:00 UTC (November 5 at 07:00 in Taiwan). [Blizzard launch schedule](https://worldofwarcraft.blizzard.com/en-us/news/24315820/world-of-warcraft-forever-goes-live-globally-4-november).
 
 Both the Standard and .ptr files stored at the ATT baseline have zero matches in the five legacy families counted here. The count measures stored expressions. The Era datasets are mutually exclusive at runtime. Titan uses the Wrath output route, and historical Cata is counted separately.
 
-Retail Live advanced from 71401 to 71423. The Gethe delta covers item-button and container UI, the language settings dropdown, and the version stamp. It contains no generated declaration or deprecation payload changes. The other audited client branches match their December 10 pins. [Retail Live comparison][dec12-live]
+The last recorded Retail Live change from 71401 to 71423 covers item-button and container UI, the language settings dropdown, and the version stamp. Its generated declarations and deprecation payloads match the preceding build. The refreshed branches match the table's existing version pins. [Retail Live comparison][dec12-live]
 
 ## Evidence and table notation
 
@@ -69,9 +69,9 @@ The TBC and Titan comparisons establish shared payloads, not an exact whole-clie
 
 ## Master wrappers and pending adapters
 
-All **55 public members** in the [master wrapper source](https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/WoW%20API%20Wrappers.lua) are marked **Present**. The other **14 rows** are pending adapters in the development branch, not current master members. Preferred candidates and legacy fallbacks are audited independently below. `AssignAPIWrapper`, its metatable, and local helper functions are implementation details.
+The [master wrapper][fresh-master-wrapper] declares **55 public members**. [PR #2733][fresh-pr-wrapper] adds **20 public members** and keeps the 55 existing names. The inventory includes conditional definitions. Actual registration can depend on the flavour or the available API.
 
-| ATT member | Status on master | Preferred API or implementation | Fallback or alternative | Lifecycle group |
+| ATT member | Branch availability | Preferred API or implementation | Fallback or alternative | Lifecycle group |
 | --- | --- | --- | --- | --- |
 | `issecretvalue` | Present | issecretvalue | ATT function returning false | [Communication / UI](#communication-merchant-party-and-ui-functions) |
 | `SendGameData` | Present | `C_BattleNet.SendGameData` | BNSendGameData | [Communication / UI](#communication-merchant-party-and-ui-functions) |
@@ -127,27 +127,33 @@ All **55 public members** in the [master wrapper source](https://github.com/ATTW
 | `GetPlayerAuraBySpellID` | Present | `C_UnitAuras.GetPlayerAuraBySpellID` | GetPlayerAuraBySpellID | [Quest / profession / spell](#quests-professions-specialization-spells-and-auras) |
 | `GetAddOnMetadata` | Present | `C_AddOns.GetAddOnMetadata` | GetAddOnMetadata | [Communication / UI](#communication-merchant-party-and-ui-functions) |
 | `InsertChatLink` | Present | ChatFrameUtil.InsertLink | ChatEdit_InsertLink | [Communication / UI](#communication-merchant-party-and-ui-functions) |
-| `WrapDisplayTimePlayed` | Pending | ATT installer around ChatFrameUtil.DisplayTimePlayed | ATT installer around ChatFrame_DisplayTimePlayed | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `WrapDisplayTimePlayed` | PR only | ATT installer around ChatFrameUtil.DisplayTimePlayed | ATT installer around ChatFrame_DisplayTimePlayed | [Communication / UI](#communication-merchant-party-and-ui-functions) |
 | `GetMerchantItemInfo` | Present | `C_MerchantFrame.GetItemInfo` | GetMerchantItemInfo with ATT tuple adaptation | [Communication / UI](#communication-merchant-party-and-ui-functions) |
-| `SecondsToTime` | Pending | SecondsFormatterMixin | SecondsToTime | [Communication / UI](#communication-merchant-party-and-ui-functions) |
-| `NormalizeHousingCatalogEntryInfo` | Pending | ATT normalization of housing result fields | ATT helper | [Communication / UI](#communication-merchant-party-and-ui-functions) |
-| `GetHousingCatalogEntryInfo` | Pending | `C_HousingCatalog.GetCatalogEntryInfo` with ATT normalization | No older API selected | [Communication / UI](#communication-merchant-party-and-ui-functions) |
-| `CreateHousingCatalogSearcher` | Pending | `C_HousingCatalog.CreateCatalogSearcher` | No older API selected | [Communication / UI](#communication-merchant-party-and-ui-functions) |
-| `GetSpellInfo` | Pending | `C_Spell.GetSpellInfo` plus `C_Spell.GetSpellSubtext` and `C_SpellBook.GetSpellBookItemInfo` | Native GetSpellInfo for legacy input forms | [Quest / profession / spell](#quests-professions-specialization-spells-and-auras) |
-| `IsPlayerSpell` | Pending | `C_SpellBook.IsSpellKnown` with Player bank | IsPlayerSpell | [Quest / profession / spell](#quests-professions-specialization-spells-and-auras) |
-| `GetBuffDataByIndex` | Pending | `C_UnitAuras.GetBuffDataByIndex` | UnitBuff with ATT tuple adaptation | [Quest / profession / spell](#quests-professions-specialization-spells-and-auras) |
-| `CombatLogGetCurrentEventInfo` | Pending | `C_CombatLog.GetCurrentEventInfo` on Classic | CombatLogGetCurrentEventInfo on Classic | [Combat log](#combat-log-payload-access) |
-| `OpenOptionsCategory` | Pending | ATT forwarder to Settings.OpenToCategory | No older API selected | [Communication / UI](#communication-merchant-party-and-ui-functions) |
-| `RegisterOptionsCategory` | Pending | ATT adapter around Settings.RegisterCanvasLayoutCategory, Settings.RegisterCanvasLayoutSubcategory and Settings.RegisterAddOnCategory | No older API selected | [Communication / UI](#communication-merchant-party-and-ui-functions) |
-| `CreateDropdown` | Pending | ATT adapter around DropdownButton and WowStyle1DropdownTemplate | UIDropDownMenu_SetWidth and UIDropDownMenuTemplate | [Communication / UI](#communication-merchant-party-and-ui-functions) |
-| `SetDropdownText` | Pending | DropdownSelectionTextMixin.OverrideText and DropdownButton methods | UIDropDownMenu_SetText | [Communication / UI](#communication-merchant-party-and-ui-functions) |
-| `SetupDropdownMenu` | Pending | DropdownButtonMixin.SetupMenu and menu description methods | UIDropDownMenu_Initialize, UIDropDownMenu_CreateInfo and UIDropDownMenu_AddButton | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `SecondsToTime` | PR only | SecondsFormatterMixin | SecondsToTime | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `NormalizeHousingCatalogEntryInfo` | PR only | ATT normalization of housing result fields | ATT helper | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `GetHousingCatalogEntryInfo` | PR only | `C_HousingCatalog.GetCatalogEntryInfo` with ATT normalization | No older API selected | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `CreateHousingCatalogSearcher` | PR only | `C_HousingCatalog.CreateCatalogSearcher` | No older API selected | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `GetSpellInfo` | PR only | `C_Spell.GetSpellInfo` plus `C_Spell.GetSpellSubtext` and `C_SpellBook.GetSpellBookItemInfo` | Native GetSpellInfo for legacy input forms | [Quest / profession / spell](#quests-professions-specialization-spells-and-auras) |
+| `IsPlayerSpell` | PR only | `C_SpellBook.IsSpellKnown` with Player bank | IsPlayerSpell | [Quest / profession / spell](#quests-professions-specialization-spells-and-auras) |
+| `GetBuffDataByIndex` | PR only | `C_UnitAuras.GetBuffDataByIndex` | UnitBuff with ATT tuple adaptation | [Quest / profession / spell](#quests-professions-specialization-spells-and-auras) |
+| `CombatLogGetCurrentEventInfo` | PR only | `C_CombatLog.GetCurrentEventInfo` on Classic | CombatLogGetCurrentEventInfo on Classic | [Combat log](#combat-log-payload-access) |
+| `RegisterOptionsCategory` | PR only | `Settings.RegisterCanvasLayoutCategory` and `Settings.RegisterAddOnCategory` | `InterfaceOptions_AddCategory` | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `CreateDropdown` | PR only | ATT adapter around DropdownButton and WowStyle1DropdownTemplate | UIDropDownMenu_SetWidth and UIDropDownMenuTemplate | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `SetDropdownText` | PR only | DropdownSelectionTextMixin.OverrideText and DropdownButton methods | UIDropDownMenu_SetText | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `SetupDropdownMenu` | PR only | DropdownButtonMixin.SetupMenu and menu description methods | UIDropDownMenu_Initialize, UIDropDownMenu_CreateInfo and UIDropDownMenu_AddButton | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `CloseDropdownMenus` | PR only | `CloseDropDownMenus` | No older API selected | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `EnableDropdown` | PR only | `UIDropDownMenu_EnableDropDown` | No older API selected | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `DisableDropdown` | PR only | `UIDropDownMenu_DisableDropDown` | No older API selected | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `CreateDropdownInfo` | PR only | `UIDropDownMenu_CreateInfo` | No older API selected | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `AddDropdownButton` | PR only | `UIDropDownMenu_AddButton` | No older API selected | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `OpenChat` | PR only | `ChatFrameUtil.OpenChat` | `ChatFrame_OpenChat` | [Communication / UI](#communication-merchant-party-and-ui-functions) |
+| `GetNumSpecializationsForClassID` | PR only | `C_SpecializationInfo.GetNumSpecializationsForClassID` | `GetNumSpecializationsForClassID` | [Quest / profession / spell](#quests-professions-specialization-spells-and-auras) |
 
-The inventory records candidate selection, not equivalent return contracts or guaranteed runtime availability. On master, `IsArtifactRelicItem` is registered only for interface values at least `70000`; `SendGameData` and `GetSpecializationInfo` may retain `false` when no candidate exists. The housing guards (`110207`) and Retail/PTR/Forever combat-log disablement belong to pending adapters; they are not master protections. Public declarations alone do not establish that a gameplay system exists on a flavour.
+The inventory records candidate selection. On master, `IsArtifactRelicItem` is registered starting at interface `70000`. `SendGameData` and `GetSpecializationInfo` can retain `false`. The PR gates the housing adapters at `110207` and enables public combat-log access only on Classic. It also removes the talent-group fallback from `WOWAPI.GetSpecialization` so the profile rule can require an actual specialization index. [Master wrapper][fresh-master-wrapper] [PR wrapper][fresh-pr-wrapper]
 
 ## Lifecycle by client
 
-Tables below retain the lifecycle evidence for APIs selected by master, names still used directly, and pending adapter candidates. The [historical build appendix](#historical-build-appendix) records the build numbers behind the evidence. Blizzard version numbers belong to the underlying API, not ATT helper names. The separate native matrix records current declarations and does not imply that every listed adapter is merged.
+Tables below retain the lifecycle evidence for APIs selected by master, names still used directly, and PR adapter candidates. The [historical build appendix](#historical-build-appendix) records the build numbers behind the evidence. Blizzard version numbers belong to the underlying API, not ATT helper names. The separate native matrix records current declarations and does not imply that every listed adapter is merged.
 
 ### Communication, merchant, party and UI functions
 
@@ -306,11 +312,11 @@ The quest-cache fallback, the empty profession/currency-reward fallbacks, and sp
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `CombatLogGetCurrentEventInfo` | D 12.0.0; alias assignment present; global R — [alias][e516] [target declaration deletion][dr-combatlog-beta-declaration-r] | D 1.15.9; conditional fallback retained [1][e517] | D 2.5.6; conditional fallback retained [1][e518] | D 5.5.4; conditional fallback retained [1][e519] | D 3.80.2; conditional fallback retained [1][e520] | Retail D 12.0.0; O beta 1.60.1; alias assignment present; local R — [first beta][lineage-forever-e521] [origin][e516] | D 12.0.0; alias assignment present; global R — [alias][e516] [target declaration deletion][dr-combatlog-beta-declaration-r] |
 
-Classic declares `C_CombatLog.GetCurrentEventInfo` with `HasRestrictions`. The adjacent 12.0.0 Retail beta exports remove the generated declaration for that target while the compatibility file continues to assign the legacy name. The Retail event declaration carries restrictions and the secure accessor is in the `SecureOnly` environment. The available evidence dates the declaration change. The legacy global's runtime result remains unverified in Retail, PTR and Forever. The pending adapter disables access on those clients. Master still contains direct combat-log callback calls. [Classic declaration][e522] [Beta target before][dr-combatlog-beta-target] [Beta declaration deletion][dr-combatlog-beta-declaration-r] [Beta alias after][dr-combatlog-beta-alias] [Event restrictions][dr-combatlog-retail-restrictions] [Secure interface][e523]
+Classic declares `C_CombatLog.GetCurrentEventInfo` with `HasRestrictions`. The adjacent 12.0.0 Retail beta exports remove the generated declaration for that target while the compatibility file continues to assign the legacy name. The Retail event declaration carries restrictions and the secure accessor is in the `SecureOnly` environment. The available evidence dates the declaration change. The legacy global's runtime result remains unverified in Retail, PTR and Forever. PR #2733 gates the adapter to Classic. Master and the current generated data still contain direct combat-log callback calls. [Classic declaration][e522] [Beta target before][dr-combatlog-beta-target] [Beta declaration deletion][dr-combatlog-beta-declaration-r] [Beta alias after][dr-combatlog-beta-alias] [Event restrictions][dr-combatlog-retail-restrictions] [Secure interface][e523]
 
 ## Current native API declarations
 
-This table covers **54 distinct namespaced candidates**: 48 referenced by the master wrapper and six used only by pending adapters (`C_CombatLog.GetCurrentEventInfo`, both housing candidates, `C_Spell.GetSpellInfo`, `C_SpellBook.GetSpellBookItemInfo`, and `C_UnitAuras.GetBuffDataByIndex`). `P` means a public generated declaration at the pinned build; `P*` also carries `HasRestrictions`. `?` means no public generated declaration was found, and does **not** mean removal. Blizzard Lua caller evidence for undocumented functions is recorded in the lifecycle notes. None of these preferred names is classified as deprecated merely because its old global was deprecated. A public declaration is not evidence that a gameplay system exists or that ATT registers the wrapper on that client.
+This table covers **55 distinct namespaced candidates** in the client API matrix. Seven come from PR #2733's combat-log, Housing, specialization, spell and aura adapters. The Lua chat and menu helpers are listed with the UI implementations. `P` means a public generated declaration at the pinned build; `P*` also carries `HasRestrictions`. `?` means no public generated declaration was found, and does **not** mean removal. Blizzard Lua caller evidence for undocumented functions is recorded in the lifecycle notes. None of these preferred names is classified as deprecated merely because its old global was deprecated. A public declaration is not evidence that a gameplay system exists or that ATT registers the wrapper on that client.
 
 | Namespaced API | Retail | Era | TBC Anniversary | Mists | Titan Reforged | Forever | Retail PTR |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -348,6 +354,7 @@ This table covers **54 distinct namespaced candidates**: 48 referenced by the ma
 | `C_QuestLog.GetQuestRewardCurrencies` | [P][n32-retail] | ? | ? | ? | ? | [P][n32-forever] | [P][dec10-native-32] |
 | `C_QuestLog.IsQuestFlaggedCompletedOnAccount` | [P][n33-retail] | ? | ? | ? | ? | [P][n33-forever] | [P][dec10-native-33] |
 | `C_Reputation.GetFactionDataByID` | [P][n34-retail] | ? | ? | ? | ? | [P][n34-forever] | [P][dec10-native-34] |
+| `C_SpecializationInfo.GetNumSpecializationsForClassID` | [P][fresh-spec-count-live] | [P][fresh-spec-count-era] | [P][fresh-spec-count-tbc] | [P][fresh-spec-count-mists] | [P][fresh-spec-count-titan] | [P][fresh-spec-count-forever] | [P][fresh-spec-count-ptr] |
 | `C_SpecializationInfo.GetSpecialization` | [P][n35-retail] | [P][n35-era] | [P][n35-tbc] | [P][n35-mists] | [P][n35-titan] | [P][n35-forever] | [P][dec10-native-35] |
 | `C_SpecializationInfo.GetSpecializationInfo` | [P][n36-retail] | [P][n36-era] | [P][n36-tbc] | [P][n36-mists] | [P][n36-titan] | [P][n36-forever] | [P][dec10-native-36] |
 | `C_Spell.GetSpellCooldown` | [P][n37-retail] | [P][n37-era] | [P][n37-tbc] | [P][n37-mists] | [P][n37-titan] | [P][n37-forever] | [P][dec10-native-37] |
@@ -473,7 +480,7 @@ The `ChatFrame_DisplayTimePlayed` assignment and its captured binding are separa
 
 Profiles also checks the old `GetSpecialization` global before generating specialization options. That check adds no invocation. Its adjacent `GetSpecializationInfoForClassID` call uses the current public global declared on all seven pins. [Profile choices][profile-spec-list] [Global declaration][live-spec-info-for-class]
 
-Draft PR #2733 at `d43300697b` migrates the five previously remaining canonical invocations. Its shared callback uses the cooldown and time-formatting wrappers, and its SoD callbacks use the aura and combat-log wrappers. These five invocations remain on the audited master tree. The pending UI adapters still target the earlier settings layout and require review against the current window and shared option renderer. [PR cooldown callback][dec2-pr-cooldown] [PR SoD aura][dec2-pr-aura] [PR SoD combat log][dec2-pr-combat].
+The fresh TOC scan found five legacy globals that master still uses outside the wrapper and Blizzard still supplies through applicable shims. They are `IsPlayerSpell`, `GetSpecialization`, `GetNumSpecializationsForClassID`, `ChatFrame_OpenChat` and `ChatFrame_DisplayTimePlayed`. Both chat uses are guarded fallback routes. The `IsPlayerSpell` call runs before the other knowledge checks below interface 110200, including Forever, where the old alias is conditional on `loadDeprecationFallbacks`. PR #2733 routes all five through `app.WOWAPI`. It also routes the shared and Windows dropdown calls through its adapters. The stored datasets below still have their published callbacks. [Master spell call][fresh-master-player-spell] [Forever alias][fresh-forever-player-shim] [PR wrapper][fresh-pr-wrapper]
 
 ### Settings UI and template exposure
 
@@ -504,26 +511,30 @@ Blizzard explicitly deprecates both panel templates in `SecureScrollTemplates.xm
 | Forever | Retail D 10.1.0, O 1.60.1 beta | Retained [XML][ui-panel-scroll-forever] |
 | Retail PTR | Retail D 10.1.0 (PTR and Live) | Retained [XML][dec10-ptr2-scroll] |
 
+The separate preset button on the General page uses `MenuUtil.CreateContextMenu` for its click callback in both ATT snapshots. It is still created with `UIDropDownMenuButtonScriptTemplate`. The Blizzard template instantiates the deprecated `DropDownToggleButton` intrinsic. Its inherited `OnMouseDown` calls `ToggleDropDownMenu`, and the ATT callback overrides `OnClick` only. The template adds a distinct legacy UI dependency. The selected Retail PTR still defines it. [Master preset button][fresh-master-preset] [PR preset button][fresh-pr-preset] [Blizzard template][fresh-blizzard-menu-template] [Deprecated intrinsic][fresh-dropdown-button-note] [Inherited handler][fresh-blizzard-mouse-handler]
+
 The historical Gethe notices date the change on [Retail PTR][ui-scroll-d-retail-ptr] and [Live][ui-scroll-d-retail], [Era PTR][ui-scroll-d-era-ptr] and [Live][ui-scroll-d-era], and [Wrath PTR][ui-scroll-d-wrath-ptr] and [Live][ui-scroll-d-wrath]. The matching notices are present in the first checked [TBC PTR][ui-scroll-o-tbc], [Titan][ui-scroll-o-titan] and [Forever beta][ui-scroll-o-forever] exports.
 
 The dynamic-category reload button calls `ReloadUI()`. Gethe exports it as a Lua helper calling `C_UI.Reload()` on all seven tracks. [Retail PTR implementation][dec10-ptr2-reload] The game entry registers with the modern Settings API when present and has one legacy registration fallback. The old settings root still references `InterfaceOptionsFramePanelContainer`. [Reload button][att-reload-button] [Settings entry][dec2-options-entry] [Settings root][dec2-settings-root].
 
 ### Stored generated calls
 
-| API | All stored calls | Current output routes | Maintained callback status |
-| --- | --- | --- | --- |
-| `UnitBuff` | 78 | 53 | Five canonical calls remain on master. The draft migrates the two SoD calls. |
-| `IsPlayerSpell` | 16 | 16 | Four canonical calls remain on master; migration is pending |
-| `CombatLogGetCurrentEventInfo` | 5 | 5 | Three canonical calls remain on master. The draft migrates the SoD call. |
-| `SecondsToTime` | 3 | 3 | The shared tooltip remains on master and is migrated in the draft. |
-| `GetSpellCooldown` | 3 | 3 | Guarded fallback remains on master. The draft adapts the wrapper's duration return. |
-| **Total** | **105** | **80** | **Refresh canonical sources before regeneration** |
+The master and PR snapshots contain the same stored call counts.
 
-The remaining 25 calls are `UnitBuff` calls in historical Cata output. The current `VanillaSOD` output contains separate copies of all three legacy invocations from the two SoD callbacks. Changing the parallel Standard or Forever sources leaves these source paths to be migrated. [SoD achievement output][nov29-sod-aura-output], [SoD Bloodsail output][nov29-sod-combat-output]. Generated copies are distinct from canonical maintained callbacks and are not counted again in the maintained-call table. Qualified current API calls such as `C_Spell.GetSpellCooldown` are excluded from these legacy totals. No generated database was edited or regenerated for this refresh.
+| API | All stored calls | Current output routes | Canonical changes in PR #2733 |
+| --- | --- | --- | --- |
+| `UnitBuff` | 78 | 53 | The shared buff template and affected achievement sources use `WOWAPI.GetBuffDataByIndex`. [Shared template][fresh-pr-shared-aura] [SoD source][fresh-pr-sod-aura] |
+| `IsPlayerSpell` | 16 | 16 | The four Vale callbacks use `WOWAPI.IsPlayerSpell`. [Vale source][fresh-pr-vale] |
+| `CombatLogGetCurrentEventInfo` | 5 | 5 | Bloodsail sources gate registration on DBM and the wrapper. The PR exposes the public payload path only on Classic. [Forever source][fresh-pr-bloodsail] [PR wrapper][fresh-pr-combat-wrapper] |
+| `SecondsToTime` | 3 | 3 | The remaining-time template formats through `WOWAPI.SecondsToTime`. [PR template][fresh-pr-cooldown-template] |
+| `GetSpellCooldown` | 3 | 3 | The remaining-time template uses the wrapper's start time and duration. [PR template][fresh-pr-cooldown-template] |
+| **Total** | **105** | **80** | |
+
+The other 25 calls are `UnitBuff` in historical Cata output. The Era client activates one dataset at a time, and each stores five calls. The existing Forever output still contains the old Bloodsail callback and the old remaining-time tooltip. A Parser refresh is needed to put the canonical callback changes into the generated files. Namespaced aliases such as `C_QuestLog.IsQuestFlaggedCompleted` and quoted function names are excluded from these counts. [Forever Bloodsail output][fresh-forever-bloodsail-output] [Forever cooldown output][fresh-forever-cooldown-output] [SoD achievement output][nov29-sod-aura-output] [SoD Bloodsail output][nov29-sod-combat-output]
 
 ## GetSpellInfo and rank-era compatibility
 
-Master still has no `WOWAPI.GetSpellInfo` adapter; its two maintained global calls are on Classic paths. The pending adapter reconstructs the multiple-return contract from modern results and supports spellbook indices. A complete, separately reviewed rank-era layer is still required for both class spells and profession abilities; native delegation alone does not establish localized rank selection on every flavour.
+The two maintained global calls on master are on Classic paths. PR #2733 routes them through `WOWAPI.GetSpellInfo`. Its adapter reconstructs the tuple from modern results, preserves native two-argument lookups where available, and uses the spellbook API for indexed lookup elsewhere. On the modern name/rank path it constructs `name(rank)` as a spell identifier. Localized class and profession rank resolution still needs a per-client check. [PR adapter][fresh-pr-rank-adapter]
 
 | Input form | Required behaviour |
 | --- | --- |
@@ -531,48 +542,48 @@ Master still has no `WOWAPI.GetSpellInfo` adapter; its two maintained global cal
 | `GetSpellInfo(slot, bookType)` | Preserve player and pet spellbook indexing |
 | `GetSpellInfo(name, rank)` | Resolve the requested localized rank rather than silently selecting another rank |
 
-The current master name/rank call establishes a compatibility requirement. The legacy global's behavior with a second rank string remains unverified across client tracks. A future layer should reuse ATT's rank indexes and validate class spell and profession cases. The namespaced SpellInfo record has no rank or subtext member. Classic's object API retrieves subtext separately through `C_Spell.GetSpellSubtext`. [Classic object caller][spell-subtext-era-new] [Generated subtext contract][rank-classic-subtext] [Spellbook transition guide][spell-guide-rank-first]
+The name/rank call establishes a compatibility requirement. The legacy global's behavior with a second rank string remains unverified across client tracks. A future layer should reuse ATT's rank indexes and validate class spell and profession cases. The namespaced SpellInfo record has no rank or subtext member. Classic's object API retrieves subtext separately through `C_Spell.GetSpellSubtext`. [Classic object caller][spell-subtext-era-new] [Generated subtext contract][rank-classic-subtext] [Spellbook transition guide][spell-guide-rank-first]
 
 Master now renders Forever profession tier and specialization headers with `WOWAPI.GetSpellName(spellID)` and `WOWAPI.GetSpellSubtext(spellID)`. The header leaves its name unset while subtext is `nil` and appends nonempty rank text after trimming whitespace. This covers rendering a known spell ID. The two Classic `GetSpellInfo` call sites still need the slot/book-type and name/rank lookup contracts above. [Header callback][att-rank-header], [Wrapper][att-spell-subtext].
 
-Master also indexes database spell ranks and marks lower ranks collected when a higher rank is known on Classic and Forever. The legacy spellbook loop remains guarded by `app.IsClassic` and `GetSpellTabInfo`. In that loop, rank comes from `WOWAPI.GetSpellRank`, the cached database rank, or adjacent spell names, in that order. This collection logic leaves both legacy `GetSpellInfo` call sites in place. [Rank caching][att-rank-caching], [Classic spellbook][att-rank-spellbook], [Lower-rank collection][att-rank-collection].
+Both snapshots index database spell ranks and mark lower ranks collected when a higher rank is known. Classic runs the legacy spellbook loop under `app.IsClassic`, using `WOWAPI.GetSpellRank`, the cached database rank or adjacent spell names. Forever uses its own `C_SpellBook` route and reads database rank or numeric subtext from the highest known entry. The Forever collection path is already in master. [Classic wrapper inputs][fresh-pr-spell-calls] [Forever scan][fresh-forever-rank-scan]
 
 The historical namespaced `C_SpellBook.GetSpellInfo(spellID)` is a third distinct interface, not another spelling of the global multiple-return API. Gethe first declares its structured `SpellInfo` result in [9.1.0 (39229)][spellbook-info-first]; the first [11.0.0 (55793) transition guide][spellbook-info-move] records the move to `C_Spell.GetSpellInfo`.
 
 ## Related contracts and exclusions
 
 - Quest link formatting now uses an ATT-built quest hyperlink on Forever. Other routes still call `GetQuestLink` and can fall back to plain text. The pinned Blizzard UI still calls `GetQuestLink` across the seven tracks. The source audit found no deprecation notice for the name. [ATT quest link route][nov29-quest-link], [Blizzard UI caller][nov29-quest-link-gethe].
-- Housing catalog functions retain their names. Their historical bridge adapted fields such as quantity, placement totals and entry identifiers. Master still consumes the legacy contract directly; normalization and search adapters are pending. The historical field/search bridge is source-confirmed in [12.0.5 (67088)][housing-contract-first] and [its searcher adapter][housing-search-first]. Their public declarations do not prove the housing system exists on each client. [Current housing contract](https://github.com/Gethe/wow-ui-source/blob/fbb18ce126862cedee284308dec404ff93fa27b1/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L125).
+- Housing catalog functions retain their names. Their historical bridge adapted fields such as quantity, placement totals and entry identifiers. Master still consumes the legacy contract directly. PR #2733 normalizes legacy records and uses the flat current record fields in the catalog and tooltip callbacks. The historical field/search bridge is source-confirmed in [12.0.5 (67088)][housing-contract-first] and [its searcher adapter][housing-search-first]. Their public declarations do not prove the housing system exists on each client. [Current housing contract](https://github.com/Gethe/wow-ui-source/blob/fbb18ce126862cedee284308dec404ff93fa27b1/Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingCatalogUIDocumentation.lua#L125).
 - C_ChatInfo.RegisterAddonMessagePrefix and C_ChatInfo.SendAddonMessage retain their current names. Their historical bridges adapted return values. The matched ATT callers ignore those returns. C_AreaPoiInfo.GetAreaPOIInfo and C_VignetteInfo.GetVignetteInfo also retain their names. ATT does not read the obsolete widgetSetID/addPaddingAboveWidgets fields on the matched paths. These are excluded from deprecated-function totals.
 - Retail 12.1.7 tightened secret arguments for `C_Intl.CompareStrings` and `C_Intl.IsNormalized`, first observed on PTR 70986. Retail PTR retains the restriction. Current master skips the optional selection on interfaces 120107 and newer before building candidates, and stops the hover if the client refuses a comparison on another route. The pinned Forever declaration still says `AllowedWhenTainted`. [First PTR change][dec2-intl-first] [Retail PTR declaration][dec10-ptr2-intl] [ATT guard][dec10-secret-guard] [Failure path][dec10-secret-abort]
 
 - Master marks spawn and layer GUID fields as obfuscated on Forever and Retail interfaces 120107 or newer. The tooltip and Information settings suppress Alive, Spawned and Layer on those routes. This is separate from public API availability. Blizzard TOC family selectors remain visible in the exported source. Actual ATT data loading requires a client check. [ATT flag][dec10-guid-flag] [Tooltip][dec10-guid-tooltip] [Information settings][dec10-guid-setting]
 
+- Catalyst calls `GameTooltip:GetTooltipData()` twice. The method forwards to `GetPrimaryTooltipData()`. Blizzard's 10.1.0 source already says it is planned for deprecation, and the refreshed PTR still defines it with that notice. The checked history supplies no formal D or R date. [Catalyst bonding check][fresh-catalyst-boe] [Upgrade-level check][fresh-catalyst-upgrade] [10.1.0 notice][fresh-tooltip-warning-first] [Current method][fresh-tooltip-warning-current]
+- The Retail debug item harvester reads `LE_ITEM_CLASS_RECIPE`, `LE_ITEM_CLASS_MISCELLANEOUS` and `LE_ITEM_MISCELLANEOUS_MOUNT` to decide when to extract a spell ID. Retail 9.1.0 defines the compatibility constants from `Enum.ItemClass` and `Enum.ItemMiscellaneousSubclass`. The 10.0.2 export deletes that payload. Without the old constants, debug extraction can skip recipes or mounts. The count of deprecated function paths excludes these constants. [ATT harvester][fresh-debug-harvester] [Class constants][fresh-item-constant-recipe] [Mount constant][fresh-item-constant-mount] [Removal][fresh-item-constant-removal]
+- `C_Spell.GetSpellCooldown` can return secret values during cooldown restrictions. PR #2733 guards both fields in the remaining-time template, but the separate binary-status template and the stored Retail Titansteel Bar tooltip compare the wrapper's `startTime` with zero. The latter path still needs a restricted-client check. [PTR declaration][fresh-cooldown-restriction] [Cooldown fields][fresh-cooldown-fields] [PR wrapper][fresh-pr-cooldown-wrapper] [Canonical templates][fresh-pr-cooldown-template] [Stored Titansteel tooltip][fresh-titansteel-output]
+
 - The PTR generated declaration of `MinimapFrameAPI.UpdateMouseoverAtPoint` disappears in [12.1.7 (70892)](https://github.com/Gethe/wow-ui-source/commit/a750208e2382f24eb3d3a83939082a182420c44b), after the [immediate-parent declaration](https://github.com/Gethe/wow-ui-source/blob/e927c305f67ed6b3b460bc00d0c39055747b9119/Interface/AddOns/Blizzard_APIDocumentationGenerated/MinimapFrameAPIDocumentation.lua#L318-L328). Master has no references to this method. It was already absent in the previous Live export. This PTR declaration change has no counted ATT caller.
 
 ## Method and validation
 
-The following master tree IDs make the rescan reproducible. Pending branch content is not substituted for any of them.
+The independent scan used `48a4277126` and PR `a95fa46557` as inputs. Master advanced to `c4b2f2e50a` with the same `src`, `lib`, TOC and generated database. The only changed Lua file in the contributor tree is the phase-description constants file. These tree IDs identify the published baseline used in this document.
 
 | Source tree | Git object ID |
 | --- | --- |
-| `src` | `87d0e6e69484bf660ba3e583fcf49ae35ac6bd96` |
+| `src` | `d583e6628b7db52918995dbc05f034799d537be5` |
 | `lib` | `b1056f5110c45ea3ea83309fa77826a8df080e51` |
-| `.contrib/.db` | `20ca289ec9e25f801af998d9c35d47d4aedac25f` |
-| `db` | `d4fed1e623bb2214dedb0f7bae79c025d006adbb` |
+| `.contrib/.db` | `86f610063f85e8f3d17622f2bcbda6d7f3e3844e` |
+| `db` | `2e8e8b8b4613c9ad048ba79562f8523d296bc309` |
 
-- Master has 4,903 tracked Lua files, 16 XML files and one addon TOC. The counts distinguish maintained code, canonical callbacks, generated output, templates and non-addon tooling.
-- Enumerated the 55 public wrapper members and marked the 14 development-only adapters. All 69 inventory rows map to a lifecycle family. The native table distinguishes 48 master candidates from six pending candidates.
-- Rescanned the 4,871 tracked Lua files under `src`, `lib`, `.contrib/.db` and `db` for audited legacy names and the Retail PTR declaration deletions. Cross-checked exported deprecation aliases and their loader conditions. Verified settings call sites, dispatch guards, templates and generated counts.
-- Verified the branch heads and version stamps for six live clients and both Retail PTR channels. Also checked the older Retail beta version. Compared the selected 12.2.0 Retail PTR generated declarations and deprecation payloads against the 71138 audit baseline, then checked the overlap against master callers. Historical D/R links remain pinned to their source events.
-- The lifecycle tables retain the predecessor and first-local source comparisons, including game-type selectors, TOCs and later local events.
-- All 23 Lua 5.1 suites passed at the pinned ATT baseline, including wrapper, Information settings and TOC fixtures.
-- Lifecycle and availability classifications use static source evidence. The Lua fixtures exercise ATT with simulated client APIs. Native exports, in-game UI behaviour and actual execution of regenerated data require a client check.
-- Traced the disputed legacy names through the local Gethe revision history across Live, PTR, second PTR, beta and Classic branches. Checked exact globals and quoted lookups in Lua and XML, inspected generated namespaces, and confirmed executable definitions through the applicable TOCs. Adjacent exports pin each dated shim deletion. The source exports lack a complete inventory of native globals. No native removal date was verified for the legacy globals discussed in the historical checks.
+- Followed the TOC and XML includes for both ATT snapshots. Checked 177 loaded Lua files per snapshot and scanned 4,872 tracked Lua files across runtime code, contribution sources and stored outputs. Traced local aliases and callback templates before classifying a legacy global occurrence.
+- Enumerated all 55 master and 75 PR wrapper members from their executable definitions. Historical Gethe payloads supplied the candidate names. The dated conclusions require the executable definition, applicable loader and adjacent source comparison.
+- Rechecked `version.txt` after fetching all Gethe branches. `ptr2` is the one Retail test channel with a version higher than Live. The 12.2.0 source comparisons are available locally.
+- All 26 Lua 5.1 regression suites passed at PR `a95fa46557` after the rebase. A Lua 5.1 mock also exercised the Classic and Forever rank paths. Those checks preceded this documentation refresh. Generated outputs were not rebuilt and runtime restrictions were not tested in a client.
 
 ## AI Assistance
 
-`gpt-6.2-sol` rescanned and updated the audit and ran the Lua fixtures. `gpt-6.3-astra` independently checked ATT call sites and Blizzard's Retail and PTR source.
+`gpt-6.2-sol` performed the ATT rescan, ran the PR Lua fixtures and integrated the audit findings. `gpt-6.3-astra` independently checked Gethe client exports, runtime callers and the spell-rank paths. `gpt-6-luna` refreshed the local Gethe branches.
 
 ## Historical build appendix
 
@@ -1502,9 +1513,6 @@ These builds identify the Gethe exports behind the lifecycle, lineage, and versi
 [dec2-settings-root]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Settings/Settings.lua#L14
 [dec2-options-dropdown]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Settings/Option%20Sections.lua#L324-L405
 [dec2-settings-results]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Settings/Settings%20Window.lua#L254
-[dec2-pr-cooldown]: https://github.com/ATTWoWAddon/AllTheThings/blob/d43300697b8a5522aac87d48eeb94e00ce25add4/.contrib/.db/shared/lib/Functions/Function%20Templates.lua#L94-L110
-[dec2-pr-aura]: https://github.com/ATTWoWAddon/AllTheThings/blob/d43300697b8a5522aac87d48eeb94e00ce25add4/.contrib/.db/season%20of%20discovery/character/Achievements.lua#L65-L72
-[dec2-pr-combat]: https://github.com/ATTWoWAddon/AllTheThings/blob/d43300697b8a5522aac87d48eeb94e00ce25add4/.contrib/.db/season%20of%20discovery/zones/eastern%20kingdoms/Stranglethorn%20Vale.lua#L44-L49
 [dec2-section-scroller]: https://github.com/ATTWoWAddon/AllTheThings/blob/98d0e534258f490be74dad4b98612ed612aee5c3/src/Settings/Option%20Sections.lua#L545
 [dec2-intl-normalize]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/IntlDocumentation.lua#L290-L298
 [dec2-recipe-live]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L986
@@ -1760,3 +1768,42 @@ These builds identify the Gethe exports behind the lifecycle, lineage, and versi
 [dr-combatlog-retail-secure]: https://github.com/Gethe/wow-ui-source/blob/e97025bc56d48bac9341aae1cc5f4ec07d17ef6e/Interface/AddOns/Blizzard_APIDocumentationGenerated/CombatLogSecureDocumentation.lua#L44-L48
 [dr-combatlog-old-call]: https://github.com/Gethe/wow-ui-source/blob/368c551ebe17ff537b6df543a79bb9871016cd64/Interface/AddOns/Blizzard_CombatLog/Mainline/Blizzard_CombatLog.lua#L3245
 [dr-unitbuff-classic-gate]: https://github.com/Gethe/wow-ui-source/blob/057e2e1429765a2b9e9eb100889f2b7e50317307/Interface/AddOns/Blizzard_Deprecated/Blizzard_Deprecated.toc#L4-L9
+[fresh-master-wrapper]: https://github.com/ATTWoWAddon/AllTheThings/blob/c4b2f2e50afe210e2fbfdba7b0ab446ddc52a5d2/src/WoW%20API%20Wrappers.lua
+[fresh-pr-wrapper]: https://github.com/ATTWoWAddon/AllTheThings/blob/a95fa465579b4014d6591acacf58e73af75c8127/src/WoW%20API%20Wrappers.lua
+[fresh-pr-spell-calls]: https://github.com/ATTWoWAddon/AllTheThings/blob/a95fa465579b4014d6591acacf58e73af75c8127/src/Classes/Spell.lua#L13-L22
+[fresh-master-player-spell]: https://github.com/ATTWoWAddon/AllTheThings/blob/c4b2f2e50afe210e2fbfdba7b0ab446ddc52a5d2/src/Classes/Spell.lua#L61-L69
+[fresh-forever-player-shim]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_DeprecatedSpellBook/Deprecated_SpellBook.lua#L4-L25
+[fresh-pr-rank-adapter]: https://github.com/ATTWoWAddon/AllTheThings/blob/a95fa465579b4014d6591acacf58e73af75c8127/src/WoW%20API%20Wrappers.lua#L353-L389
+[fresh-forever-rank-scan]: https://github.com/ATTWoWAddon/AllTheThings/blob/c4b2f2e50afe210e2fbfdba7b0ab446ddc52a5d2/src/Classes/Spell.lua#L272-L298
+[fresh-master-preset]: https://github.com/ATTWoWAddon/AllTheThings/blob/c4b2f2e50afe210e2fbfdba7b0ab446ddc52a5d2/src/Settings/Pages/General.lua#L220-L239
+[fresh-pr-preset]: https://github.com/ATTWoWAddon/AllTheThings/blob/a95fa465579b4014d6591acacf58e73af75c8127/src/Settings/Pages/General.lua#L220-L239
+[fresh-blizzard-menu-template]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenuTemplates.xml#L137-L143
+[fresh-blizzard-mouse-handler]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_SharedXML/Mainline/UIDropDownMenuTemplates.lua#L19-L24
+[fresh-dropdown-button-note]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_SharedXML/DropDownToggleButton.xml#L2
+[fresh-catalyst-boe]: https://github.com/ATTWoWAddon/AllTheThings/blob/c4b2f2e50afe210e2fbfdba7b0ab446ddc52a5d2/src/Modules/Catalyst.lua#L225-L230
+[fresh-catalyst-upgrade]: https://github.com/ATTWoWAddon/AllTheThings/blob/c4b2f2e50afe210e2fbfdba7b0ab446ddc52a5d2/src/Modules/Catalyst.lua#L246-L251
+[fresh-tooltip-warning-first]: https://github.com/Gethe/wow-ui-source/blob/6eca162dbca161e850b735bd5b08039f96caf2df/Interface/SharedXML/Tooltip/TooltipDataHandler.lua#L499-L507
+[fresh-tooltip-warning-current]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_SharedXMLGame/Tooltip/TooltipDataHandler.lua#L408-L416
+[fresh-debug-harvester]: https://github.com/ATTWoWAddon/AllTheThings/blob/c4b2f2e50afe210e2fbfdba7b0ab446ddc52a5d2/src/Classes/Item.lua#L583-L592
+[fresh-item-constant-recipe]: https://github.com/Gethe/wow-ui-source/blob/135bcb0078dfd6cf243398fdc6ced1fe5ffb07e4/AddOns/Blizzard_Deprecated/Deprecated_9_1_0.lua#L122-L127
+[fresh-item-constant-mount]: https://github.com/Gethe/wow-ui-source/blob/135bcb0078dfd6cf243398fdc6ced1fe5ffb07e4/AddOns/Blizzard_Deprecated/Deprecated_9_1_0.lua#L200
+[fresh-item-constant-removal]: https://github.com/Gethe/wow-ui-source/commit/532edb9c5c2930dcc60a2f59c48f8fb414652be1
+[fresh-pr-cooldown-template]: https://github.com/ATTWoWAddon/AllTheThings/blob/a95fa465579b4014d6591acacf58e73af75c8127/.contrib/.db/shared/lib/Functions/Function%20Templates.lua#L75-L106
+[fresh-pr-cooldown-wrapper]: https://github.com/ATTWoWAddon/AllTheThings/blob/a95fa465579b4014d6591acacf58e73af75c8127/src/WoW%20API%20Wrappers.lua#L227-L235
+[fresh-titansteel-output]: https://github.com/ATTWoWAddon/AllTheThings/blob/c4b2f2e50afe210e2fbfdba7b0ab446ddc52a5d2/db/Standard/ReferenceDB.lua#L41
+[fresh-cooldown-restriction]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua#L326-L340
+[fresh-cooldown-fields]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellSharedDocumentation.lua#L19-L28
+[fresh-pr-combat-wrapper]: https://github.com/ATTWoWAddon/AllTheThings/blob/a95fa465579b4014d6591acacf58e73af75c8127/src/WoW%20API%20Wrappers.lua#L421-L427
+[fresh-pr-bloodsail]: https://github.com/ATTWoWAddon/AllTheThings/blob/a95fa465579b4014d6591acacf58e73af75c8127/.contrib/.db/forever/zones/eastern%20kingdoms/stranglethorn%20vale.lua#L42-L59
+[fresh-forever-bloodsail-output]: https://github.com/ATTWoWAddon/AllTheThings/blob/c4b2f2e50afe210e2fbfdba7b0ab446ddc52a5d2/db/Camelot/Categories/Zones.lua#L18033
+[fresh-forever-cooldown-output]: https://github.com/ATTWoWAddon/AllTheThings/blob/c4b2f2e50afe210e2fbfdba7b0ab446ddc52a5d2/db/Camelot/ReferenceDB.lua#L29
+[fresh-pr-vale]: https://github.com/ATTWoWAddon/AllTheThings/blob/a95fa465579b4014d6591acacf58e73af75c8127/.contrib/.db/standard/02%20-%20Outdoor%20Zones/06%20Pandaria/Vale%20of%20Eternal%20Blossoms.lua#L24-L27
+[fresh-pr-sod-aura]: https://github.com/ATTWoWAddon/AllTheThings/blob/a95fa465579b4014d6591acacf58e73af75c8127/.contrib/.db/season%20of%20discovery/character/Achievements.lua#L63-L72
+[fresh-pr-shared-aura]: https://github.com/ATTWoWAddon/AllTheThings/blob/a95fa465579b4014d6591acacf58e73af75c8127/.contrib/.db/shared/lib/Functions/Function%20Templates.lua#L24-L40
+[fresh-spec-count-live]: https://github.com/Gethe/wow-ui-source/blob/ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L137
+[fresh-spec-count-era]: https://github.com/Gethe/wow-ui-source/blob/7ad9be457306c17e91c6a4dac64a4c118342c41d/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L46
+[fresh-spec-count-tbc]: https://github.com/Gethe/wow-ui-source/blob/2e34082919ba93651ecc0ff0e485c4b51b924307/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L46
+[fresh-spec-count-mists]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L46
+[fresh-spec-count-titan]: https://github.com/Gethe/wow-ui-source/blob/921149ecd55f8bf93e090e93d548772b0ba1783f/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L46
+[fresh-spec-count-forever]: https://github.com/Gethe/wow-ui-source/blob/733304ddcbc8d5253be566457fd2e95f59985d76/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L137
+[fresh-spec-count-ptr]: https://github.com/Gethe/wow-ui-source/blob/d5933a2b90802685e49fa74054132dffa60c145b/Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua#L137
