@@ -97,6 +97,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					n(77354, {	-- Ayada the White [Alliance]
 						races = ALLIANCE_ONLY,
 						sym = {{"sub", "common_vendor", 87022}},	-- Bob <Enchanting Recipes>
+						groups = {
+							i(284602, {	-- Ayada's Candillusions (DECOR!)
+								cost = { { "i", 119293, 3 } },	-- 3x Secret of Draenor Enchanting
+								timeline = { ADDED_12_1_7 },
+							}),
+							i(285174, {	-- Ayada's Enchanted Worktable (DECOR!)
+								cost = { { "i", 119293, 3 } },	-- 3x Secret of Draenor Enchanting
+								timeline = { ADDED_12_1_7 },
+							}),
+						},
 					}),
 					n(79821, {	-- Yukla Greenshadow [Horde]
 						races = HORDE_ONLY,
