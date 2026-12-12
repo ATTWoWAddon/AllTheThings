@@ -2381,6 +2381,7 @@ localize(ObjectNames, {
 	[181335] = "Flamme d'Undercity",
 	[181336] = "Flamme d'Orgrimmar",
 	[181337] = "Flamme de Thunder Bluff",
+	[181359] = "Cristal de lune des Elfes de la nuit",
 	[181366] = "Coffre des quatre cavaliers",
 	[181372] = "Atric des Flammes infernales",
 	[181385] = "Œuf de ravageur",

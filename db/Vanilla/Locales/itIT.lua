@@ -1110,7 +1110,6 @@ L.SHOW_RECIPES_CHECKBOX_TOOLTIP = "Attiva questa opzione per vedere nel tooltip 
 L.SHOW_REMAINING_CHECKBOX = "Mostra Cose rimanenti"
 L.SHOW_REMAINING_CHECKBOX_TOOLTIP = "Attiva questa opzione per vedere il numero di oggetti rimanenti invece dei progressi sul totale."
 L.SHOW_SKYRIDING_CHECKBOX = "Volo draconico"
-L.SHOW_SKYRIDING_CHECKBOX_TOOLTIP = "Attiva questa impostazione se vuoi mostrare i contenuti che richiedono il Volo dinamico nel gioco."
 L.SIMPLE_ZONE_DROPS_CHECKBOX = "Semplifica bottini della zona"
 L.SIMPLE_ZONE_DROPS_CHECKBOX_TOOLTIP = "Attiva questa opzione per elencare i bottini della zona di una creatura direttamente nel suo tooltip invece che sotto un'intestazione 'Bottino della zona'."
 L.SKIP_AUTO_REFRESH = "Salta l'aggiornamento dei dati al cambio delle impostazioni!"

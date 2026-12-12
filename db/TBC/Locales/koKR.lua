@@ -1110,7 +1110,6 @@ L.SHOW_RECIPES_CHECKBOX_TOOLTIP = "재료의 툴팁에 내 캐릭터 중 누구�
 L.SHOW_REMAINING_CHECKBOX = "남은 항목 표시"
 L.SHOW_REMAINING_CHECKBOX_TOOLTIP = "진행도/전체 대신 남은 항목 수를 보려면 이 옵션을 활성화하세요."
 L.SHOW_SKYRIDING_CHECKBOX = "용조련"
-L.SHOW_SKYRIDING_CHECKBOX_TOOLTIP = "게임 내 하늘비행이 필요한 콘텐츠를 표시하려면 이 설정을 활성화하세요."
 L.SIMPLE_ZONE_DROPS_CHECKBOX = "지역 드랍 간소화"
 L.SIMPLE_ZONE_DROPS_CHECKBOX_TOOLTIP = "몬스터의 지역 드랍을 '지역 드랍' 머리글 아래가 아니라 툴팁에 바로 표시하려면 이 옵션을 활성화하세요."
 L.SKIP_AUTO_REFRESH = "설정 전환 시 데이터 새로 고침 건너뛰기!"
@@ -2115,6 +2114,7 @@ localize(ObjectNames, {
 	[181335] = "언더시티의 불꽃",
 	[181336] = "오그리마의 불꽃",
 	[181337] = "썬더 블러프의 불꽃",
+	[181359] = "나이트 엘프 달의 수정",
 	[181366] = "4인 기사단 궤짝",
 	[181372] = "지옥불 가시돌기",
 	[181385] = "칼날발톱 알",

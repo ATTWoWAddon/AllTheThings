@@ -2209,6 +2209,7 @@ localize(ObjectNames, {
 	[181335] = "Chama da Cidade Baixa",
 	[181336] = "Chama de Orgrimmar",
 	[181337] = "Chama do Penhasco do Trovão",
+	[181359] = "Cristal da Lua Noctiélfico",
 	[181366] = "Baú dos Quatro Cavaleiros",
 	[181372] = "Folhespinho do Fogo do Inferno",
 	[181385] = "Ovo de Assolador",

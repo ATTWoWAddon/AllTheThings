@@ -18996,7 +18996,9 @@ q(98765,{isDaily=1}),
 h(-47,{
 cu(3361)})}),
 h(-47,{
+cu(3332),
 cu(3325),
+cu(3362),
 cu(3320),
 cu(3327)}),
 h(-817,{
@@ -19340,6 +19342,7 @@ i(288960,{sourceAchievements={64444}}),
 i(288961,{sourceAchievements={64445}}),
 i(288974,{sourceAchievements={64441}}),
 i(288973,{sourceAchievements={64442}}),
+i(288442,{questID=99666}),
 i(288965),
 i(288964,{sourceAchievements={64429}}),
 i(288962,{sourceAchievements={64427}}),
@@ -19349,6 +19352,8 @@ i(288969,{questID=100342,sourceAchievements={64418}}),
 i(288966,{sourceAchievements={64446}}),
 toy(288912,{sourceAchievements={64465}})}})}),
 h(-64,{
+i(260554,{f=55,spellID=1266554}),
+i(289780,{f=55,spellID=1329662}),
 i(288471,{f=55,spellID=1326214}),
 i(238669,{f=55,spellID=1246673})})}}),
 h(-481,{maps={85,87},rwp=20001,u=2,g={

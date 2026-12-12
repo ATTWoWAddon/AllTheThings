@@ -1923,6 +1923,7 @@ localize(ObjectNames, {
 	[181335] = "Falò di Sepulcra",
 	[181336] = "Falò di Orgrimmar",
 	[181337] = "Falò di Picco del Tuono",
+	[181359] = "Cristallo della Luna degli Elfi della Notte",
 	[181366] = "Cassa dei Cavalieri dell'Apocalisse",
 	[181372] = "Fogliaspina del Fuoco Infernale",
 	[181385] = "Uovo di Devastatore",

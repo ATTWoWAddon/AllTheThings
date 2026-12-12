@@ -2315,6 +2315,7 @@ localize(ObjectNames, {
 	[181335] = "Flamme von Undercity",
 	[181336] = "Flamme von Orgrimmar",
 	[181337] = "Flamme von Thunder Bluff",
+	[181359] = "Nachtelfischer Mondkristall",
 	[181366] = "Truhe der Vier Reiter",
 	[181372] = "Höllenwirbelkraut",
 	[181385] = "Felshetzerei",
