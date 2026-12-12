@@ -2823,6 +2823,9 @@ local function BackTraceForSelf(parents, questID, checkQuestID)
 		return true;
 	end
 end
+-- Whether the quests mapped by MapSourceQuestsRecursive keep their content (rewards and such): the Flat layout lists
+-- each quest on its own, while the other layouts nest the quests inside of each other instead
+local MapSourceQuestsWithContent
 local function MapSourceQuestsRecursive(parentQuestID, questID, currentDepth, depths, parents, refs, inFilters)
 	if not questID then return; end
 
@@ -2862,7 +2865,7 @@ local function MapSourceQuestsRecursive(parentQuestID, questID, currentDepth, de
 		end
 
 		-- Save this questRef (depth doesn't change the ref so only clone it once)
-		questRef = WrapNestedQuest(app.CloneClassInstance(questRef, true))
+		questRef = WrapNestedQuest(app.CloneClassInstance(questRef, not MapSourceQuestsWithContent))
 
 		-- If the quest is provided by an Item, then show that Item directly under the quest so it can easily show tooltip/Source information if desired
 		if questRef.providers then
@@ -3127,9 +3130,11 @@ local function NestSourceQuestsFlat(questChainRoot, questID)
 	local sqs = questRef.sourceQuests or questChainRoot.sourceQuests;
 	if sqs then
 		_reportedBadQuestSequence = nil;
+		MapSourceQuestsWithContent = true
 		for _,sq in ipairs(sqs) do
 			MapSourceQuestsRecursive(questID, sq, 1, depths, parents, refs, inFilters);
 		end
+		MapSourceQuestsWithContent = nil
 	end
 	-- Quests of other classes, races or factions are only there to find the rest of the chain, unless the quest
 	-- itself is one of them (e.g. looking at another class's chain)
@@ -3167,7 +3172,7 @@ local function NestSourceQuestsFlat(questChainRoot, questID)
 						nextLevel[#nextLevel + 1] = nextID
 						if not onlyInFilters or app.CurrentCharacterFilters(o) then
 							count = count + 1
-							local ref = WrapNestedQuest(app.CloneClassInstance(o, true))
+							local ref = WrapNestedQuest(app.CloneClassInstance(o))
 							ref.SortType = "Total"
 							ref.__chainDepth = depth
 							followups[#followups + 1] = ref
