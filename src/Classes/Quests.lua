@@ -3266,6 +3266,7 @@ local function BuildSourceQuestChain(group)
 			skipContains = true,
 			SortPriority = 1.0,	-- follow any raw content in group
 			sourceQuests = group.sourceQuests,
+			isQuestChainHeader = true,
 		});
 		NestSourceQuestsFlat(questChainHeader, group.questID)
 		questChainHeader.sourceQuests = nil;
@@ -3290,6 +3291,7 @@ local function BuildSourceQuestChain(group)
 			SortType = "Total",
 			-- copy any sourceQuests into the header in case the root is not actually a quest
 			sourceQuests = group.sourceQuests,
+			isQuestChainHeader = true,
 		});
 		if useNested then
 			NestSourceQuestsNested(questChainHeader, group.questID)
@@ -3301,6 +3303,32 @@ local function BuildSourceQuestChain(group)
 	end
 end
 app.AddEventHandler("OnNewPopoutGroup", BuildSourceQuestChain)
+local function ExpandQuestChain(group)
+	group.expanded = true
+	local g = group.g
+	if g then
+		for i=1,#g do ExpandQuestChain(g[i]) end
+	end
+end
+-- Rebuilds the quest chain in each open popout, i.e. after the Quest Chains layout was changed
+app.RebuildQuestChains = function()
+	for _,window in pairs(app.Windows) do
+		local data = window.dynamic and window.isQuestChain and window.data
+		local g = data and data.g
+		if g then
+			for i=#g,1,-1 do
+				if g[i].isQuestChainHeader then tremove(g, i) end
+			end
+			BuildSourceQuestChain(data)
+			app.AssignChildren(data)
+			-- (like the rest of the popout when it was opened)
+			for i=1,#g do
+				if g[i].isQuestChainHeader then ExpandQuestChain(g[i]) end
+			end
+			if window:IsVisible() then window:Update(true) end
+		end
+	end
+end
 
 -- These are Items/Currencies rewarded by WQs which are treated as currency but have a 'huge' amount of purchases
 -- and are often readily available
