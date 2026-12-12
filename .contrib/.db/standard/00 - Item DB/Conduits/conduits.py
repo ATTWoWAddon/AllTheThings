@@ -30,7 +30,7 @@ with open(Path(WORK_DIR, "soulbindconduit.csv"), newline="") as csvfile:
             spec_set_id=int(spec_set_id), covenant_id=int(covenant_id)
         )
 
-with open(Path(WORK_DIR, "conduits_info.txt"), "w") as f:
+with open(Path(WORK_DIR, "conduits_info.txt"), "w", encoding="utf-8", newline="\n") as f:
     covenant_dict = {
         0: "",
         1: "SL_COV_KYR",
