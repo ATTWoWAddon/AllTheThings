@@ -2594,8 +2594,25 @@ if app.SupportsObjectives then
 			if not InLog[id] then ObjectiveStates[id] = nil; end
 		end
 		if changed then
+			local quests, g, o;
 			for i=1,#changed do
 				app.UpdateRawID("questID", changed[i], app.DirectGroupUpdate, true);
+				-- The items an Objective uses are costs until it's finished (see collectibleAsCost), and the cost update
+				-- of the quest only walks up from it, so each Objective of the quest is sent through it too
+				quests = app.SearchForField("questID", changed[i]);
+				if quests then
+					for j=1,#quests do
+						g = quests[j].g;
+						if g then
+							for k=1,#g do
+								o = g[k];
+								if o.objectiveID and o.providers then
+									app.HandleEvent("OnSearchResultUpdate", o);
+								end
+							end
+						end
+					end
+				end
 			end
 		end
 	end
