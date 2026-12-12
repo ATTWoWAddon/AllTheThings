@@ -2855,7 +2855,7 @@ local function MapSourceQuestsRecursive(parentQuestID, questID, currentDepth, de
 			-- app.PrintDebug("Not in Backtrace",questID)
 		end
 	else
-		questRef = Search("questID",questID,"field");
+		questRef = Search("questID",questID,"key") or Search("questID",questID,"field");
 		if not questRef then
 			app.report("Failed to find Source Quest",questID)
 			return;
@@ -3123,7 +3123,7 @@ local function NestSourceQuestsFlat(questChainRoot, questID)
 	end})
 
 	-- The quests it requires, each at the longest distance it has from the quest
-	local questRef = questID > 0 and Search("questID",questID) or app.EmptyTable;
+	local questRef = questID > 0 and (Search("questID",questID,"key") or Search("questID",questID)) or app.EmptyTable;
 	local sqs = questRef.sourceQuests or questChainRoot.sourceQuests;
 	if sqs then
 		_reportedBadQuestSequence = nil;
@@ -3131,9 +3131,12 @@ local function NestSourceQuestsFlat(questChainRoot, questID)
 			MapSourceQuestsRecursive(questID, sq, 1, depths, parents, refs, inFilters);
 		end
 	end
+	-- Quests of other classes, races or factions are only there to find the rest of the chain, unless the quest
+	-- itself is one of them (e.g. looking at another class's chain)
+	local onlyInFilters = questRef ~= app.EmptyTable and app.CurrentCharacterFilters(questRef)
 	local steps = {}
 	for qID,ref in pairs(refs) do
-		if qID ~= questID then
+		if qID ~= questID and (not onlyInFilters or inFilters[qID]) then
 			ref.__chainDepth = depths[qID]
 			steps[#steps + 1] = ref
 		end
@@ -3161,12 +3164,14 @@ local function NestSourceQuestsFlat(questChainRoot, questID)
 					local nextID = o.questID
 					if nextID and o.key == "questID" and not listed[nextID] and not refs[nextID] and count < MAX_FOLLOWUP_QUESTS then
 						listed[nextID] = true
-						count = count + 1
-						local ref = WrapNestedQuest(app.CloneClassInstance(o, true))
-						ref.SortType = "Total"
-						ref.__chainDepth = depth
-						followups[#followups + 1] = ref
 						nextLevel[#nextLevel + 1] = nextID
+						if not onlyInFilters or app.CurrentCharacterFilters(o) then
+							count = count + 1
+							local ref = WrapNestedQuest(app.CloneClassInstance(o, true))
+							ref.SortType = "Total"
+							ref.__chainDepth = depth
+							followups[#followups + 1] = ref
+						end
 					end
 				end
 			end
