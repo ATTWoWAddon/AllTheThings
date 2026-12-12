@@ -1635,7 +1635,7 @@ TBC_PHASE_ONE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包括卡拉赞、玛瑟里顿巢穴和格鲁尔的巢穴。",
-		-- TODO: tw = "",
+		tw = "包含卡拉贊、瑪瑟里頓的巢穴和戈魯爾之巢。",
 	},
 });
 TBC_PHASE_ONE_DARKPORTAL = createClassicPhase({
@@ -1657,7 +1657,7 @@ TBC_PHASE_ONE_DARKPORTAL = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "黑暗之门开启",
-		-- TODO: tw = "",
+		tw = "黑暗之門的開啟",
 	},
 	description = {
 		en = "This was only available during the Opening of the Dark Portal event before the launch of TBC.",
@@ -1670,7 +1670,7 @@ TBC_PHASE_ONE_DARKPORTAL = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这仅在《燃烧的远征》上线前的黑暗之门开启活动期间可用。",
-		-- TODO: tw = "",
+		tw = "此內容僅在《燃燒的遠征》推出前的「黑暗之門的開啟」活動期間開放。",
 	},
 	lore = {
 		en = "If the Dark Portal has been opened on your server, simply turn this off.",
@@ -1683,7 +1683,7 @@ TBC_PHASE_ONE_DARKPORTAL = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器上已开启黑暗之门，只需将其关闭即可。",
-		-- TODO: tw = "",
+		tw = "如果你的伺服器上已開啟黑暗之門，請關閉此選項。",
 	},
 });
 TBC_PHASE_TWO = createClassicPhase({
@@ -1716,7 +1716,7 @@ TBC_PHASE_TWO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含毒蛇神殿洞穴、风暴要塞：眼睛和迅捷德鲁伊飞行形态。",
-		-- TODO: tw = "",
+		tw = "包含毒蛇神殿洞穴、風暴要塞之眼和德魯伊的迅捷飛行形態。",
 	},
 });
 TBC_PHASE_TWO_OGRILA = createClassicPhase({
@@ -1736,7 +1736,7 @@ TBC_PHASE_TWO_OGRILA = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "奥格瑞拉",
-		-- TODO: tw = "",
+		tw = "歐格利拉",
 	},
 	description = {
 		en = "This became available with the Ogri'la Faction during TBC Classic.",
@@ -1749,7 +1749,7 @@ TBC_PHASE_TWO_OGRILA = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "在 TBC 经典版中，加入奥格瑞拉阵营后即可获得此功能。",
-		-- TODO: tw = "",
+		tw = "此內容在《燃燒的遠征》經典版期間隨歐格利拉陣營開放。",
 	},
 	lore = {
 		en = "If the Ogri'la Faction is available on your server, simply turn this on.",
@@ -1762,7 +1762,7 @@ TBC_PHASE_TWO_OGRILA = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器上有奥格瑞拉阵营，只需开启此选项即可。",
-		-- TODO: tw = "",
+		tw = "如果你的伺服器已開放歐格利拉陣營，請開啟此選項。",
 	},
 });
 TBC_PHASE_TWO_SKYGUARD = createClassicPhase({
@@ -1782,7 +1782,7 @@ TBC_PHASE_TWO_SKYGUARD = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天空卫队",
-		-- TODO: tw = "",
+		tw = "薩塔禦天者",
 	},
 	description = {
 		en = "This became available with the Skyguard Faction during TBC Classic.",
@@ -1795,7 +1795,7 @@ TBC_PHASE_TWO_SKYGUARD = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "在 TBC 经典版中，天空卫队阵营提供了这项功能。",
-		-- TODO: tw = "",
+		tw = "此內容在《燃燒的遠征》經典版期間隨薩塔禦天者陣營開放。",
 	},
 	lore = {
 		en = "If the Skyguard Faction is available on your server, simply turn this on.",
@@ -1808,7 +1808,7 @@ TBC_PHASE_TWO_SKYGUARD = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器上有天空卫队阵营，只需将其开启即可。",
-		-- TODO: tw = "",
+		tw = "如果你的伺服器已開放薩塔禦天者陣營，請開啟此選項。",
 	},
 });
 TBC_PHASE_TWO_SWIFTFLIGHTFORM = TBC_PHASE_TWO;
@@ -1842,7 +1842,7 @@ TBC_PHASE_THREE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "除了绝大多数的终局日常/阵营内容外，还包括海加尔山峰和黑暗神殿。",
-		-- TODO: tw = "",
+		tw = "包含海加爾山之戰、黑暗神廟和絕大多數滿等日常任務及陣營內容。",
 	},
 });
 TBC_PHASE_THREE_NETHERWING = createClassicPhase({
@@ -1862,7 +1862,7 @@ TBC_PHASE_THREE_NETHERWING = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "灵翼之龙",
-		-- TODO: tw = "",
+		tw = "虛空之翼",
 	},
 	description = {
 		en = "This became available with the Netherwing Faction during TBC Classic.",
@@ -1875,7 +1875,7 @@ TBC_PHASE_THREE_NETHERWING = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "在 TBC 经典版中，加入灵翼之龙阵营后即可获得此功能。",
-		-- TODO: tw = "",
+		tw = "此內容在《燃燒的遠征》經典版期間隨虛空之翼陣營開放。",
 	},
 	lore = {
 		en = "If the Netherwing Faction is available on your server, simply turn this on.",
@@ -1888,7 +1888,7 @@ TBC_PHASE_THREE_NETHERWING = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器上有灵翼之龙阵营，只需将其开启即可。",
-		-- TODO: tw = "",
+		tw = "如果你的伺服器已開放虛空之翼陣營，請開啟此選項。",
 	},
 });
 TBC_PHASE_THREE_GLAIVEPRIO = createClassicPhase({
@@ -1907,7 +1907,7 @@ TBC_PHASE_THREE_GLAIVEPRIO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "战刃优先",
-		-- TODO: tw = "",
+		tw = "戰刃拾取優先權",
 	},
 	description = {
 		en = "The wielder of this Glaive was prepared!",
@@ -1920,7 +1920,7 @@ TBC_PHASE_THREE_GLAIVEPRIO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这把战刃的使用者做好了准备！",
-		-- TODO: tw = "",
+		tw = "戰刃的持有者已經準備好了！",
 	},
 	lore = {
 		en = "Due to the exclusivity of the Warglaives and how prio isn't always given to collectors over sweaties, Crieve decided it was appropriate for now to provide a filter to reduce guild drama.\n\nThis filter will be defaulted on after wrath prepatch.\n\nIf you do actually have Glaive prio, simply turn this on.",
@@ -1933,7 +1933,7 @@ TBC_PHASE_THREE_GLAIVEPRIO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "由于埃辛诺斯战刃的独特性，而且在分配时，并不总是优先考虑收藏玩家而非追求高难度玩法的玩家，克里夫觉得目前设置一个筛选机制来减少公会内部矛盾是恰当的。\n\n这个筛选机制在巫妖王之怒前夕补丁上线后将默认开启。\n\n如果你确实拥有战刃优先权，只需打开此功能即可。",
-		-- TODO: tw = "",
+		tw = "埃辛諾斯戰刃稀有，公會分配戰利品時也可能優先考量團隊進度。為了減少公會內的紛爭，Crieve 加入了這個篩選選項。\n\n《巫妖王之怒》前夕更新後，此選項將預設開啟。\n\n如果你有戰刃的拾取優先權，請開啟此選項。",
 	},
 });
 TBC_PHASE_FOUR = createClassicPhase({
@@ -1966,7 +1966,7 @@ TBC_PHASE_FOUR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含祖阿曼。",
-		-- TODO: tw = "",
+		tw = "包含祖阿曼。",
 	},
 });
 TBC_PHASE_FIVE = createClassicPhase({
@@ -1999,7 +1999,7 @@ TBC_PHASE_FIVE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含太阳之井高地和奎尔丹纳斯岛的日常内容。",
-		-- TODO: tw = "",
+		tw = "包含太陽之井高地和奎爾達納斯之島的日常任務。",
 	},
 });
 TBC_PHASE_FIVE_OFFENSIVE_PHASE_ONE = TBC_PHASE_FIVE;
@@ -2019,7 +2019,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "圣殿",
-		-- TODO: tw = "",
+		tw = "日境聖所",
 	},
 	description = {
 		en = "This became available after the Shattered Sun Offensive retook the Sanctum on the Isle of Quel'Danas.",
@@ -2032,7 +2032,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "直到奎尔丹纳斯岛上的圣殿建成后，此项才可用。",
-		-- TODO: tw = "",
+		tw = "此內容在破碎之日進攻部隊奪回奎爾達納斯之島的日境聖所後才開放。",
 	},
 	lore = {
 		en = "If the Shattered Sun Offensive has retaken the Sanctum and begun retaking the Armory and setting up the Portal on your realm, turn this on.",
@@ -2045,7 +2045,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果破碎残阳已经解锁了圣殿，并且已经开始在您的服务器上建造军械库和传送门，只需开启此功能即可。",
-		-- TODO: tw = "",
+		tw = "如果破碎之日進攻部隊已在你的伺服器奪回日境聖所，並開始奪回日境軍械庫和架設傳送門，請開啟此選項。",
 	},
 });
 TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO_B = createClassicPhase({
@@ -2064,7 +2064,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "传送门",
-		-- TODO: tw = "",
+		tw = "傳送門",
 	},
 	description = {
 		en = "This was not available until the Portal on the Isle of Quel'Danas was completed.",
@@ -2077,7 +2077,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "直到奎尔丹纳斯岛上的传送门建成后，此项才可用。",
-		-- TODO: tw = "",
+		tw = "此內容在奎爾達納斯之島的傳送門完成後才開放。",
 	},
 	lore = {
 		en = "If the Shattered Sun Offensive has already unlocked the Portal on your server, simply turn this on.",
@@ -2090,7 +2090,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果破碎残阳已经解锁了服务器上的传送门，只需开启此功能即可。",
-		-- TODO: tw = "",
+		tw = "如果破碎之日進攻部隊已在你的伺服器解鎖傳送門，請開啟此選項。",
 	},
 });
 TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE = createClassicPhase({
@@ -2109,7 +2109,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "军械库",
-		-- TODO: tw = "",
+		tw = "日境軍械庫",
 	},
 	description = {
 		en = "This became available after the Shattered Sun Offensive retook the Armory on the Isle of Quel'Danas.",
@@ -2122,7 +2122,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn ="直到奎尔丹纳斯岛上的军械库建成后，此项才可用。",
-		-- TODO: tw = "",
+		tw = "此內容在破碎之日進攻部隊奪回奎爾達納斯之島的日境軍械庫後才開放。",
 	},
 	lore = {
 		en = "If the Shattered Sun Offensive has retaken the Armory and begun retaking the Harbor and building the Anvil on your realm, turn this on.",
@@ -2135,7 +2135,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果破碎残阳已经解锁了军械库，并且已经开始在您的服务器上建造港口和铁砧，只需开启此功能即可。",
-		-- TODO: tw = "",
+		tw = "如果破碎之日進攻部隊已在你的伺服器奪回日境軍械庫，並開始奪回日境港和打造鐵砧，請開啟此選項。",
 	},
 });
 TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE_B = createClassicPhase({
@@ -2154,7 +2154,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "铁砧",
-		-- TODO: tw = "",
+		tw = "鐵砧",
 	},
 	description = {
 		en = "This was not available until the Anvil on the Isle of Quel'Danas was completed.",
@@ -2167,7 +2167,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "直到奎尔丹纳斯岛上的铁砧建成后，此项才可用。",
-		-- TODO: tw = "",
+		tw = "此內容在奎爾達納斯之島的鐵砧完成後才開放。",
 	},
 	lore = {
 		en = "If the Shattered Sun Offensive has already unlocked the Anvil on your server, simply turn this on.",
@@ -2180,7 +2180,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器上破碎残阳已经解锁了铁砧，只需开启此功能即可。",
-		-- TODO: tw = "",
+		tw = "如果破碎之日進攻部隊已在你的伺服器解鎖鐵砧，請開啟此選項。",
 	},
 });
 TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR = createClassicPhase({
@@ -2199,7 +2199,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "港口",
-		-- TODO: tw = "",
+		tw = "日境港",
 	},
 	description = {
 		en = "This became available after the Shattered Sun Offensive retook the Harbor on the Isle of Quel'Danas.",
@@ -2212,7 +2212,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "直到奎尔丹纳斯岛港口建成后，此项才可用。",
-		-- TODO: tw = "",
+		tw = "此內容在破碎之日進攻部隊奪回奎爾達納斯之島的日境港後才開放。",
 	},
 	lore = {
 		en = "If the Shattered Sun Offensive has already unlocked the Harbor and has begun working on the Alch Lab and Monument on your server, simply turn this on.",
@@ -2225,7 +2225,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果在你的服务器上，破碎残阳攻势已经解锁了港口，并且已经开始对炼金实验室和纪念碑开展相关工作，那就直接把这个打开。",
-		-- TODO: tw = "",
+		tw = "如果破碎之日進攻部隊已在你的伺服器解鎖日境港，並開始建造鍊金實驗室和紀念碑，請開啟此選項。",
 	},
 });
 TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR_B = createClassicPhase({
@@ -2244,7 +2244,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "纪念碑",
-		-- TODO: tw = "",
+		tw = "紀念碑",
 	},
 	description = {
 		en = "This was not available until the Monument on the Isle of Quel'Danas was completed.",
@@ -2257,7 +2257,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "直到奎尔丹纳斯岛的纪念碑建成，此项才可用。",
-		-- TODO: tw = "",
+		tw = "此內容在奎爾達納斯之島的紀念碑完成後才開放。",
 	},
 	lore = {
 		en = "If the Shattered Sun Offensive has already unlocked the Monument on your server, simply turn this on.",
@@ -2270,7 +2270,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果在你的服务器上，破碎残阳攻势已解锁该纪念碑，直接开启此项即可。",
-		-- TODO: tw = "",
+		tw = "如果破碎之日進攻部隊已在你的伺服器解鎖紀念碑，請開啟此選項。",
 	},
 });
 TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR_C = createClassicPhase({
@@ -2289,7 +2289,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR_C = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "炼金实验室",
-		-- TODO: tw = "",
+		tw = "鍊金實驗室",
 	},
 	description = {
 		en = "This was not available until the Alch Lab on the Isle of Quel'Danas was completed.",
@@ -2302,7 +2302,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR_C = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "直到奎尔丹纳斯岛的炼金实验室建成，此项才可用。",
-		-- TODO: tw = "",
+		tw = "此內容在奎爾達納斯之島的鍊金實驗室完成後才開放。",
 	},
 	lore = {
 		en = "If the Shattered Sun Offensive has already unlocked the Alch Lab on your server, simply turn this on.",
@@ -2315,7 +2315,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR_C = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果在你的服务器上，破碎残阳攻势已经解锁了炼金实验室，直接打开此项。",
-		-- TODO: tw = "",
+		tw = "如果破碎之日進攻部隊已在你的伺服器解鎖鍊金實驗室，請開啟此選項。",
 	},
 });
 TBC_PHASE_FIVE_SCOURGE_INVASION = createClassicPhase({
@@ -2333,7 +2333,7 @@ TBC_PHASE_FIVE_SCOURGE_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天灾入侵",
-		-- TODO: tw = "",
+		tw = "天譴軍團入侵",
 	},
 	description = {
 		en = "This was only available during the Scourge Invasion.",
@@ -2346,7 +2346,7 @@ TBC_PHASE_FIVE_SCOURGE_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "只有在天灾入侵期间，此项才可用。",
-		-- TODO: tw = "",
+		tw = "此內容僅在天譴軍團入侵期間開放。",
 	},
 	lore = {
 		en = "If the Scourge Invasion has ended on your server, simply turn this off.",
@@ -2359,7 +2359,7 @@ TBC_PHASE_FIVE_SCOURGE_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果在你的服务器上天灾入侵已经结束，直接关闭此项。",
-		-- TODO: tw = "",
+		tw = "如果天譴軍團入侵已在你的伺服器上結束，請關閉此選項。",
 	},
 });
 
