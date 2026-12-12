@@ -2422,7 +2422,7 @@ WRATH_PHASE_ONE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含纳克萨玛斯、黑曜石圣殿和永恒之眼。",
-		-- TODO: tw = "",
+		tw = "包含納克薩瑪斯、黑曜聖所和永恆之眼。",
 	},
 });
 WRATH_PHASE_ONE_REALM_FIRST = createClassicPhase({
@@ -2440,7 +2440,7 @@ WRATH_PHASE_ONE_REALM_FIRST = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "服务器第一",
-		-- TODO: tw = "",
+		tw = "伺服器第一",
 	},
 	description = {
 		en = "Only players who took part in their realm's first defeat of Kel'Thuzad in 25-player Naxxramas could earn this achievement.",
@@ -2453,7 +2453,7 @@ WRATH_PHASE_ONE_REALM_FIRST = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这仅对您服务器上首个完成此事的玩家可用！",
-		-- TODO: tw = "",
+		tw = "只有在納克薩瑪斯 25 人模式中參與伺服器首殺科爾蘇加德的玩家，才能取得這項成就。",
 	},
 	lore = {
 		en = "But if you were realm first, good for you.",
@@ -2466,7 +2466,7 @@ WRATH_PHASE_ONE_REALM_FIRST = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "但要是你是服务器第一个做到的，那你可真厉害。",
-		-- TODO: tw = "",
+		tw = "不過，如果你拿下了伺服器第一，恭喜你。",
 	},
 });
 WRATH_PHASE_TWO = createClassicPhase({
@@ -2498,7 +2498,7 @@ WRATH_PHASE_TWO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含奥杜尔。",
-		-- TODO: tw = "",
+		tw = "包含奧杜亞。",
 	},
 });
 WRATH_PHASE_TWO_HAMMERPRIO = createClassicPhase({
@@ -2517,7 +2517,7 @@ WRATH_PHASE_TWO_HAMMERPRIO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "锤子优先",
-		-- TODO: tw = "",
+		tw = "戰錘拾取優先權",
 	},
 	description = {
 		en = "The wielder of this Hammer was on time!",
@@ -2530,7 +2530,7 @@ WRATH_PHASE_TWO_HAMMERPRIO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "持有这把锤子的人很准时！",
-		-- TODO: tw = "",
+		tw = "這把戰錘的持有者準時到場了！",
 	},
 	lore = {
 		en = "Due to the exclusivity of the Hammer and how prio isn't always given to collectors over sweaties, Crieve decided it was appropriate for now to provide a filter to reduce guild drama.\n\nThis filter will be defaulted on after cata prepatch.\n\nIf you do actually have Hammer prio, simply turn this on.",
@@ -2543,7 +2543,7 @@ WRATH_PHASE_TWO_HAMMERPRIO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "由于这把锤子的独特性，以及优先级并非总是优先给予收藏者而非热衷竞技者，克里夫决定目前设置一个筛选器来减少公会内的纷争，此举是恰当的。\n\n这个筛选器在《大灾变》预补丁之后将默认开启。\n\n如果你确实拥有这把锤子的优先获取权，直接打开此项即可。",
-		-- TODO: tw = "",
+		tw = "這把戰錘稀有，公會分配戰利品時也可能優先考量團隊進度。為了減少公會內的紛爭，Crieve 加入了這個篩選選項。\n\n《浩劫與重生》前夕更新後，此選項將預設開啟。\n\n如果你有戰錘的拾取優先權，請開啟此選項。",
 	},
 });
 WRATH_PHASE_THREE = createClassicPhase({
@@ -2575,7 +2575,7 @@ WRATH_PHASE_THREE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含十字军试炼。",
-		-- TODO: tw = "",
+		tw = "包含十字軍試煉。",
 	},
 });
 WRATH_PHASE_FOUR = createClassicPhase({
@@ -2607,7 +2607,7 @@ WRATH_PHASE_FOUR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含冰冠堡垒。",
-		-- TODO: tw = "",
+		tw = "包含冰冠城塞。",
 	},
 });
 WRATH_PHASE_FOUR_SHADOWMOURNE = createClassicPhase({
@@ -2626,7 +2626,7 @@ WRATH_PHASE_FOUR_SHADOWMOURNE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "影之哀伤优先",
-		-- TODO: tw = "",
+		tw = "影之哀傷拾取優先權",
 	},
 	description = {
 		en = "The wielder of Shadowmournes for all the people that don't have it.",
@@ -2639,7 +2639,7 @@ WRATH_PHASE_FOUR_SHADOWMOURNE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "获取影之哀伤者可将其提供给尚未拥有该物品的玩家。",
-		-- TODO: tw = "",
+		tw = "影之哀傷的持有者，替所有還沒有這把武器的人哀傷。",
 	},
 	lore = {
 		en = "Due to the exclusivity of Shadowmourne and how prio isn't always given to collectors over sweaties, Crieve decided it was appropriate for now to provide a filter to reduce guild drama.\n\nThis filter will be defaulted on after cata prepatch.\n\nIf you do actually have Shadowmourne prio, simply turn this on.",
@@ -2652,7 +2652,7 @@ WRATH_PHASE_FOUR_SHADOWMOURNE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "由于影之哀伤的唯一性，加上优先级分配时，收藏党并不总能优先于冲进度的玩家，Crieve 认为目前有必要提供一个筛选器，以减少公会内部矛盾。\n\n该筛选器将在大地的裂变前夕版本后默认开启。\n\n如果你确实拥有影之哀伤的拾取优先权，只需将其开启即可。",
-		-- TODO: tw = "",
+		tw = "影之哀傷稀有，公會分配戰利品時也可能優先考量團隊進度。為了減少公會內的紛爭，Crieve 加入了這個篩選選項。\n\n《浩劫與重生》前夕更新後，此選項將預設開啟。\n\n如果你有影之哀傷的拾取優先權，請開啟此選項。",
 	},
 });
 WRATH_PHASE_FOUR_RUBYSANCTUM = createClassicPhase({
@@ -2671,7 +2671,7 @@ WRATH_PHASE_FOUR_RUBYSANCTUM = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "红玉圣殿",
-		-- TODO: tw = "",
+		tw = "晶紅聖所",
 	},
 	description = {
 		en = "This became available with the release of Ruby Sanctum during Wrath Classic.",
@@ -2684,7 +2684,7 @@ WRATH_PHASE_FOUR_RUBYSANCTUM = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这在《巫妖王之怒》怀旧服中的红玉圣殿发布时一同推出。",
-		-- TODO: tw = "",
+		tw = "此內容隨《巫妖王之怒》經典版的晶紅聖所一同開放。",
 	},
 	lore = {
 		en = "Included The Ruby Sanctum.",
@@ -2697,7 +2697,7 @@ WRATH_PHASE_FOUR_RUBYSANCTUM = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含红玉圣殿。",
-		-- TODO: tw = "",
+		tw = "包含晶紅聖所。",
 	},
 });
 WRATH_PHASE_FOUR_OPERATION_ZALAZANE = createClassicPhase({
@@ -2716,7 +2716,7 @@ WRATH_PHASE_FOUR_OPERATION_ZALAZANE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "扎拉赞恩行动",
-		-- TODO: tw = "",
+		tw = "行動：諾姆瑞根與札拉贊恩之死",
 	},
 	description = {
 		en = "This became available with the release of Operation Gnomeregan and Zalazane's Fall during Wrath Classic.",
@@ -2729,7 +2729,7 @@ WRATH_PHASE_FOUR_OPERATION_ZALAZANE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这在《巫妖王之怒》怀旧服中 “诺莫瑞根行动” 与 “扎拉赞恩的陨落” 发布时推出。",
-		-- TODO: tw = "",
+		tw = "此內容隨《巫妖王之怒》經典版的「行動：諾姆瑞根」與「札拉贊恩之死」一同開放。",
 	},
 	lore = {
 		en = "Included Operation Gnomeregan and Zalazane's Fall",
@@ -2742,7 +2742,7 @@ WRATH_PHASE_FOUR_OPERATION_ZALAZANE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含诺莫瑞根行动和扎拉赞恩的陨落",
-		-- TODO: tw = "",
+		tw = "包含「行動：諾姆瑞根」和「札拉贊恩之死」。",
 	},
 });
 -- #if NOT FOREVER
