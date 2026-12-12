@@ -2159,15 +2159,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 10.6, 46.9, THE_AZURE_SPAN },
 					cost = { { "i", 192153, 7 } },	-- 7x Frigidfish
 					groups = {
-						objective(1, {	-- 0/7 Frigidfish
-							provider = { "i", 192153 },	-- Frigidfish
-							crs = {
-								191951,	-- Massive Thresher <Lunker>
-								192919,	-- Gigantic Thresher <Lunker>
-								197411,	-- Astray Splasher <Lunker>
-								197534,	-- Gigantic Lava Thresher <Lunker>
-							},
-						}),
 						i(201295),	-- Neelo's Spare Blanket
 					},
 				}),

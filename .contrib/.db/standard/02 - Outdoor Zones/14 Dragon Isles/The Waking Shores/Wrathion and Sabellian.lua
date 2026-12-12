@@ -87,11 +87,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					coord = { 26.8, 62.5, THE_WAKING_SHORES },
 					cost = { { "i", 191255, 1 } },	-- 1x Greater Obsidian Key
 					isWeekly = true,
-					groups = {
-						objective(1, {	-- 0/1 Greater Obsidian Key
-							provider = { "i", 191255 },	-- Greater Obsidian Key
-						}),
-					},
 				}),
 				q(72338, {	-- Greater Obsidian Key
 					sourceQuest = 66805,	-- Keys of Loyalty
@@ -99,11 +94,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					coord = { 27.6, 56.5, THE_WAKING_SHORES },
 					cost = { { "i", 191255, 1 } },	-- 1x Greater Obsidian Key
 					isWeekly = true,
-					groups = {
-						objective(1, {	-- 0/1 Greater Obsidian Key
-							provider = { "i", 191255 },	-- Greater Obsidian Key
-						}),
-					},
 				}),
 				q(66126, {	-- Unlocking Our Past
 					qg = 187272,	-- Forgemaster Bazentus
@@ -111,9 +101,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					cost = { { "i", 191264, 1 } },	-- 1x Restored Obsidian Key
 					repeatable = true,
 					groups = {
-						objective(1, {	-- 0/1 Restored Obsidian Key
-							provider = { "i", 191264 },	-- Restored Obsidian Key
-						}),
 						i(201755),	-- Obsidian Forgemaster's Strongbox
 						i(201754, {	-- Obsidian Forgemaster's Cache
 							sym = { { "select", "itemID",
@@ -128,9 +115,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					cost = { { "i", 191264, 1 } },	-- 1x Restored Obsidian Key
 					repeatable = true,
 					groups = {
-						objective(1, {	-- 0/1 Restored Obsidian Key
-							provider = { "i", 191264 },	-- Restored Obsidian Key
-						}),
 						i(201818, {	-- Twilight Strongbox
 							sym = { { "select", "itemID", 201817 }, { "pop" } },	-- Twilight Cache
 						}),
@@ -148,9 +132,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					cost = { { "i", 191264, 1 } },	-- 1x Restored Obsidian Key
 					repeatable = true,
 					groups = {
-						objective(1, {	-- 0/1 Restored Obsidian Key
-							provider = { "i", 191264 },	-- Restored Obsidian Key
-						}),
 						i(200069),	-- Obsidian Cache
 					},
 				}),
@@ -160,9 +141,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					cost = { { "i", 191264, 1 } },	-- 1x Restored Obsidian Key
 					repeatable = true,
 					groups = {
-						objective(1, {	-- 0/1 Restored Obsidian Key
-							provider = { "i", 191264 },	-- Restored Obsidian Key
-						}),
 						i(200069),	-- Obsidian Cache
 					},
 				}),

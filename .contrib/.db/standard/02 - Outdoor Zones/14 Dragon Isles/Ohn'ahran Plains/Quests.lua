@@ -1125,9 +1125,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 							provider = { "n", 190041 },	-- Lost Argali
 							coord = { 81.6, 63.8, OHNAHRAN_PLAINS },
 						}),
-						objective(4, {	-- 0/1 Diced Meat
-							provider = { "i", 193890 },	-- Diced Meat
-						}),
 						i(193892),	-- Wish's Whistle
 					},
 				}),
@@ -1670,12 +1667,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 							},
 							cr = 186151,	-- Balakar Khan
 						}),
-						objective(2, {	-- 0/1 Exultant Incense
-							provider = { "i", 191507 },	-- Exultant Incense
-						}),
-						objective(3, {	-- 0/1 Essence of Awakening
-							provider = { "i", 201323 },	-- Essence of Awakening
-						}),
 						mount(395644),	-- Divine Kiss of Ohn'ahra (MOUNT!)
 						ach(19461, {	-- Kissed by the Wind
 							timeline = { ADDED_10_2_0 },
@@ -1709,19 +1700,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					cost = {
 						{ "c", DRAGON_SUPPLIES, 150 },
 						{ "i", 192658, 20 },	-- 20x High-Fiber Leaf
-					},
-					groups = {
-						objective(1, {	-- 0/20 High-Fiber Leaf
-							provider = { "i", 192658 },	-- High-Fiber Leaf
-							crs = {
-								186321,	-- Wrathful Orchid
-								187545,	-- Vigorous Lasher
-								187546,	-- Sprouting Lasher
-								190198,	-- Vigorous Lasher
-								194588,	-- Giant Lasher
-								198571,	-- Enraged Sprout
-							},
-						}),
 					},
 				}),
 				q(71198, {	-- To Tame A Thunderspine
@@ -1783,11 +1761,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						{ "c", DRAGON_SUPPLIES, 150 },
 						{ "i", 200598, 1 },	-- 1x Meluun's Green Curry
 					},
-					groups = {
-						objective(1, {	-- 0/1 Meluun's Green Curry
-							provider = { "i", 200598 },	-- Meluun's Green Curry
-						}),
-					},
 				}),
 				q(71209, {	-- Beast of the Plains
 					sourceQuests = { 71195 },	-- To Tame A Thunderspine
@@ -1830,9 +1803,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 							provider = { "i", 200258 },	-- Arbhog's Horns
 							coord = { 57.2, 42.6, OHNAHRAN_PLAINS },
 							cr = 196897,	-- Old Arbhog
-						}),
-						objective(5, {	-- 0/1 Yak Milk Pudding
-							provider = { "i", 199919 },	-- Yak Milk Pudding
 						}),
 					},
 				}),

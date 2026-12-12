@@ -1809,9 +1809,6 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					objective(11, {	-- 0/1 Combined Fertilizer Ingredients
 						provider = { "i", 208646 },	-- Combined Fertilizer Ingredients
 					}),
-					objective(12, {	-- 0/1 Primed Emerald Dream Fertilizer
-						provider = { "i", 208647 },	-- Primed Emerald Dream Fertilizer
-					}),
 					i(208644, {	-- Lasher Plant Matter (QI!)
 						providers = {
 							{ "n", 210772 },	-- Fenblossom Lashling

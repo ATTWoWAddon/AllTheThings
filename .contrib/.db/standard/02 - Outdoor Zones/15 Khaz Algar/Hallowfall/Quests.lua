@@ -1989,99 +1989,54 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 215527 },	-- Keyrra Flamestonge <Expedition Scout>
 				coord = { 65.4, 32.2, HALLOWFALL },
 				cost = { { "i", 219810, 1 } },	-- 1x Broken Bracelet
-				groups = {
-					objective(1, {	-- 0/1 Broken Bracelet
-						provider = { "i", 219810 },	-- Broken Bracelet
-					}),
-				},
 			}),
 			q(82835, {	-- Calcified Journal
 				sourceQuests = { 82813 },	-- Time Borrowed
 				provider = { "n", 222813 },	-- Lorel Ironglen
 				coord = { 48.4, 38.9, HALLOWFALL },
 				cost = { { "i", 224272, 1 } },	-- 1x Calcified Journal
-				groups = {
-					objective(1, {	-- 0/1 Calcified Journal
-						provider = { "i", 224272 },	-- Calcified Journal
-					}),
-				},
 			}),
 			q(82846, {	-- Dented Spearhead
 				sourceQuests = { 82810 },	-- Time Found
 				provider = { "n", 213145 },	-- Auralia Steelstrike
 				coord = { 42.3, 55.0, HALLOWFALL },
 				cost = { { "i", 224267, 1 } },	-- 1x Dented Spearhead
-				groups = {
-					objective(1, {	-- 0/1 Dented Spearhead
-						provider = { "i", 224267 },	-- Dented Spearhead
-					}),
-				},
 			}),
 			q(82849, {	-- Filigreed Cleric
 				sourceQuests = { 82810 },	-- Time Found
 				provider = { "n", 217813 },	-- Kiera Horth
 				coord = { 44.0, 49.7, HALLOWFALL },
 				cost = { { "i", 224268, 1 } },	-- 1x Filigreed Cleric
-				groups = {
-					objective(1, {	-- 0/1 Filigreed Cleric
-						provider = { "i", 224268 },	-- Filigreed Cleric
-					}),
-				},
 			}),
 			q(82845, {	-- Ivory Tinderbox
 				sourceQuests = { 82810 },	-- Time Found
 				provider = { "n", 226051 },	-- Haverd Sunhart
 				coord = { 41.6, 34.8, HALLOWFALL },
 				cost = { { "i", 224266, 1 } },	-- 1x Ivory Tinderbox
-				groups = {
-					objective(1, {	-- 0/1 Ivory Tinderbox
-						provider = { "i", 224266 },	-- Ivory Tinderbox
-					}),
-				},
 			}),
 			q(80679, {	-- Stuffed Lynx Toy
 				sourceQuests = { 80678 },	-- Time Lost
 				provider = { "n", 218486 },	-- Phillip Taversil <Leatherworking>
 				coord = { 43.3, 55.4, HALLOWFALL },
 				cost = { { "i", 219809, 1 } },	-- 1x Plush Lynx
-				groups = {
-					objective(1, {	-- 0/1 Plush Lynx
-						provider = { "i", 219809 },	-- Plush Lynx
-					}),
-				},
 			}),
 			q(82815, {	-- Sturdy Locket
 				sourceQuests = { 82813 },	-- Time Borrowed
 				provider = { "n", 220859 },	-- Amy Lychenstone
 				coord = { 42.1, 49.5, HALLOWFALL },
 				cost = { { "i", 224274, 1 } },	-- 1x Sturdy Locket
-				groups = {
-					objective(1, {	-- 0/1 Sturdy Locket
-						provider = { "i", 224274 },	-- Sturdy Locket
-					}),
-				},
 			}),
 			q(80680, {	-- Tarnished Compass
 				sourceQuests = { 80678 },	-- Time Lost
 				provider = { "o", 439890 },	-- Grave Offering Location
 				coord = { 43.5, 51.7, HALLOWFALL },
 				cost = { { "i", 219524, 1 } },	-- 1x Tarnished Compass
-				groups = {
-					objective(1, {	-- 0/1 Tarnished Compass
-						provider = { "i", 219524 },	-- Tarnished Compass
-					}),
-				},
 			}),
 			q(82832, {	-- Wooden Figure
 				sourceQuests = { 82813 },	-- Time Borrowed
 				provider = { "n", 217609 },	-- Barahl Lynflayme
 				coord = { 69.3, 43.8, HALLOWFALL },
 				cost = { { "i", 224273, 1 } },	-- 1x Wooden Figure
-				groups = {
-					objective(1, {	-- 0/1 Wooden Figure
-						provider = { "i", 224273 },	-- Wooden Figure
-					}),
-				},
 			}),
 		}),
 		hqt(82025, {	-- Talk with Sky-Captain Aerthin

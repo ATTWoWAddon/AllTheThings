@@ -555,35 +555,15 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 			------ Repeatables ------
 			q(75164, {	-- In Need of Primal Foci
 				cost = { { "i", 200686, 2 } },	-- 2x Primal Focus
-				groups = {
-					objective(1, {	-- 0/2 Primal Focus
-						provider = { "i", 200686 },	-- Primal Focus
-					}),
-				},
 			}),
 			q(75166, {	-- In Need of Many Primal Foci
 				cost = { { "i", 200686, 10 } },	-- 10x Primal Focus
-				groups = {
-					objective(1, {	-- 0/10 Primal Focus
-						provider = { "i", 200686 },	-- Primal Focus
-					}),
-				},
 			}),
 			q(75165, {	-- In Need of Concentrated Primal Foci
 				cost = { { "i", 190455, 1 } },	-- 1x Concentrated Primal Focus
-				groups = {
-					objective(1, {	-- 0/1 Concentrated Primal Focus
-						provider = { "i", 190455 },	-- Concentrated Primal Focus
-					}),
-				},
 			}),
 			q(75167, {	-- In Need of Many Concentrated Primal Foci
 				cost = { { "i", 190455, 10 } },	-- 10x Concentrated Primal Focus
-				groups = {
-					objective(1, {	-- 0/10 Concentrated Primal Focus
-						provider = { "i", 190455 },	-- Concentrated Primal Focus
-					}),
-				},
 			}),
 		}))),
 		n(QUESTS, sharedData({

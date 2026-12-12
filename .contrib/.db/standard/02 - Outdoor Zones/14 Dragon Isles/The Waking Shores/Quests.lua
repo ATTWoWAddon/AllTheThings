@@ -1929,27 +1929,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 						{ "i", 198044, 1 },	-- 1x Whirlwind Wine
 					},
 					groups = {
-						objective(1, {	-- 0/1 Flameslinger Rum
-							provider = { "i", 197738 },	-- Flameslinger Rum
-						}),
-						objective(2, {	-- 0/1 Riptide Brew
-							provider = { "i", 195543 },	-- Riptide Brew
-						}),
-						objective(3, {	-- 0/1 Popfizz Punch
-							provider = { "i", 197737 },	-- Popfizz Punch
-						}),
-						objective(4, {	-- 0/1 Happy Trigger Sour
-							provider = { "i", 197739 },	-- Happy Trigger Sour
-						}),
-						objective(5, {	-- 0/1 Slam Bam Swill
-							provider = { "i", 198045 },	-- Slam Bam Swill
-						}),
-						objective(6, {	-- 0/1 Whirlwind Wine
-							provider = { "i", 198044 },	-- Whirlwind Wine
-						}),
-						objective(7, {	-- 0/1 Stealthy Elven Port
-							provider = { "i", 198043 },	-- Stealthy Elven Port
-						}),
 						i(198622),	-- Spyragos (PET!)
 					},
 				}),

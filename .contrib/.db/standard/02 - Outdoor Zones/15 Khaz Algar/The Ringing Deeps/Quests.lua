@@ -2145,33 +2145,18 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 				provider = { "n", 213875  },	-- Speaker Jurlax
 				coord = { 47.0, 32.4, THE_RINGING_DEEPS },
 				cost = { { "i", 219301, 1 } },	-- 1x Overclocked Gear-a-Rang Launcher
-				groups = {
-					objective(1, {	-- 0/1 Overclocked Gear-a-Rang Launcher
-						provider = { "i", 219301 },	-- Overclocked Gear-a-Rang Launcher
-					}),
-				},
 			}),
 			q(84023, {	-- Orienting Ourselves
 				sourceQuest = 84021,	-- Machine Without Cogs
 				provider = { "n", 213875  },	-- Speaker Jurlax
 				coord = { 47.0, 32.4, THE_RINGING_DEEPS },
 				cost = { { "i", 219299, 1 } },	-- 1x Synergistic Brewterializer
-				groups = {
-					objective(1, {	-- 0/1 Synergistic Brewterializer
-						provider = { "i", 219299 },	-- Synergistic Brewterializer
-					}),
-				},
 			}),
 			q(84024, {	-- Clutching Control
 				sourceQuest = 84023,	-- Orienting Ourselves
 				provider = { "n", 213875  },	-- Speaker Jurlax
 				coord = { 47.0, 32.4, THE_RINGING_DEEPS },
 				cost = { { "i", 219306, 1 } },	-- 1x Burin of the Candle King
-				groups = {
-					objective(1, {	-- 0/1 Burin of the Candle King
-						provider = { "i", 219306 },	-- Burin of the Candle King
-					}),
-				},
 			}),
 			q(84025, {	-- Repurposed, Restored
 				sourceQuest = 84024,	-- Clutching Control
