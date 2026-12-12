@@ -729,7 +729,6 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 				8600,	-- Plaguebat (Bat, 53-55, Eastern Plaguelands)
 				7455,	-- Winterspring Owl (Owl, 54-56, Winterspring)
 				2931,	-- Zaricotl (Carrion Bird, 55, Badlands)
-				7456,	-- Winterspring Screecher (Owl, 57-59, Winterspring)
 			},
 		},
 
@@ -1400,7 +1399,6 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			maps = { EASTERN_PLAGUELANDS, WINTERSPRING },
 			crs = {
 				8602,	-- Monstrous Plaguebat (Bat, 56-58, Eastern Plaguelands)
-				7456,	-- Winterspring Screecher (Owl, 57-59, Winterspring)
 			},
 		},
 
