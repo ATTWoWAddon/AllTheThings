@@ -4578,7 +4578,8 @@ qo(1,{coords={
 qo(2,{coords={
 [1425]={{66.2,53.1}}},description="Click on the shrine to see the message 'The calm comes before the storm.'\n\nCast Tranquility followed by Hurricane.\n\nDefeat the avatar and receive its blessing.",providers={{"n",221933},{"n",222704},{"o",441946}}}),
 qo(3,{coords={
-[1447]={{34.6,49}}},description="Click on the shrine to see the message 'Hunt the white stag with tooth and claw.'\n\nFight a White Stag with only physical attacks while in feral form and then loot the Sacred Stag Heart.\n\nReturn to the shrine and use the heart. Defeat the avatar and receive its blessing.",providers={{"n",221928},{"n",222703},{"o",441947}}})}}),
+[1447]={{34.6,49}}},description="Click on the shrine to see the message 'Hunt the white stag with tooth and claw.'\n\nFight a White Stag with only physical attacks while in feral form and then loot the Sacred Stag Heart.\n\nReturn to the shrine and use the heart. Defeat the avatar and receive its blessing.",providers={{"n",221928},{"n",222703},{"o",441947}}}),
+i(219326,{f=53,spellID=443278})}}),
 q(2902,{coords={
 [1444]={{74.8,42.6}}},lvl=39,qgs={7875},r=1,sourceQuests={2863}}),
 q(7003,{coords={

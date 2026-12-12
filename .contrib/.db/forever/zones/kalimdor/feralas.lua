@@ -1394,6 +1394,7 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 						coord = { 34.6, 49.0, MAP.AZSHARA },
 						description = "Click on the shrine to see the message 'Hunt the white stag with tooth and claw.'\n\nFight a White Stag with only physical attacks while in feral form and then loot the Sacred Stag Heart.\n\nReturn to the shrine and use the heart. Defeat the avatar and receive its blessing.",
 					}),
+					i(219326),	-- Seed of Renewal
 				},
 			}),
 			q(2902, {	-- Woodpaw Investigation
