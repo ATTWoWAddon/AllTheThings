@@ -2762,14 +2762,9 @@ WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "元素动乱",
-		-- TODO: tw = "",
+		tw = "元素入侵",	-- TODO: verify it.
 	},
 	description = {
-		-- #if ANYCLASSIC
-		en = "This content was available during Elemental Unrest, the pre-expansion event for the original Cataclysm. The event did not return in Cataclysm Classic.",
-		-- #else
-		en = "This content was available during Elemental Unrest, the pre-expansion event for the original Cataclysm.",
-		-- #endif
 		-- TODO: de = "",
 		es = "Esto estuvo disponible con el lanzamiento del evento Inestabilidad elemental previo al parche Cataclysm durante Wrath Classic.",	-- TODO: Correct event availability for Cataclysm Classic.
 		mx = "Esto estuvo disponible con el lanzamiento del evento Inestabilidad elemental previo al parche Cataclysm durante Wrath Classic.",	-- TODO: Correct event availability for Cataclysm Classic.
@@ -2779,7 +2774,13 @@ WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这在《巫妖王之怒》怀旧服期间，随着 “元素动乱（大灾变预补丁事件）” 的发布而推出。",	-- TODO: Correct event availability for Cataclysm Classic.
-		-- TODO: tw = "",
+		-- #if ANYCLASSIC
+		en = "This content was available during Elemental Unrest, the pre-expansion event for the original Cataclysm. The event did not return in Cataclysm Classic.",
+		tw = "此內容於原版《浩劫與重生》推出前的「元素入侵」活動期間開放。《浩劫與重生》經典版未舉辦這項活動。",	-- TODO: verify it.
+		-- #else
+		en = "This content was available during Elemental Unrest, the pre-expansion event for the original Cataclysm.",
+		tw = "此內容於原版《浩劫與重生》推出前的「元素入侵」活動期間開放。",	-- TODO: verify it.
+		-- #endif
 	},
 	lore = {
 		en = "The Elemental Unrest Pre-Expansion Event?",
@@ -2792,7 +2793,7 @@ WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "元素动乱前夕事件？",
-		-- TODO: tw = "",
+		tw = "前夕活動「元素入侵」？",	-- TODO: verify it.
 	},
 });
 -- #endif
@@ -2856,7 +2857,7 @@ CATA_PHASE_ONE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包括暮光堡垒、四风王座和黑翼血环。",
-		-- TODO: tw = "",
+		tw = "包含暮光堡壘、四風王座和黑翼陷窟。",
 	},
 });
 CATA_PHASE_RISE_OF_THE_ZANDALARI = createClassicPhase({
@@ -2875,7 +2876,7 @@ CATA_PHASE_RISE_OF_THE_ZANDALARI = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "赞达拉的崛起",
-		-- TODO: tw = "",
+		tw = "贊達拉崛起",
 	},
 	description = {
 		en = "This was not available until the Rise of the Zandalari during Cataclysm Classic.",
@@ -2887,8 +2888,8 @@ CATA_PHASE_RISE_OF_THE_ZANDALARI = createClassicPhase({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在《大灾变》经典服“赞达拉的崛起”内容推出之前，这些是无法获取/使用的。 "
-		-- TODO: tw = "",
+		cn = "在《大灾变》经典服“赞达拉的崛起”内容推出之前，这些是无法获取/使用的。 ",
+		tw = "此內容自《浩劫與重生》經典版推出「贊達拉崛起」後才開放。",
 	},
 	lore = {
 		en = "Included Zul'Aman and Zul'Gurub Heroic Dungeons.",
@@ -2901,7 +2902,7 @@ CATA_PHASE_RISE_OF_THE_ZANDALARI = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包括祖阿曼和祖尔格拉布英雄难度地下城。",
-		-- TODO: tw = "",
+		tw = "包含英雄難度的祖阿曼和祖爾格拉布地城。",
 	},
 });
 CATA_PHASE_ADJUSTED_WORLD_BOSS_LOOT = CATA_PHASE_RISE_OF_THE_ZANDALARI;	-- World Boss Loot was originally blue, they got upgraded to Epic later.
@@ -2921,7 +2922,7 @@ CATA_PHASE_MOLTEN_FRONT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "熔火前线",
-		-- TODO: tw = "",
+		tw = "熔岩前線",
 	},
 	description = {
 		en = "This was not available until the Molten Front became available during Cataclysm Classic.",
@@ -2934,7 +2935,7 @@ CATA_PHASE_MOLTEN_FRONT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "在《大灾变》经典服中，直到熔火前线开放，这个才可用。",
-		-- TODO: tw = "",
+		tw = "此內容自《浩劫與重生》經典版的熔岩前線開放後才可取得。",
 	},
 	lore = {
 		en = "Included the Molten Front Dailies.",
@@ -2947,7 +2948,7 @@ CATA_PHASE_MOLTEN_FRONT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含熔火前线日常任务。",
-		-- TODO: tw = "",
+		tw = "包含熔岩前線的日常任務。",
 	},
 });
 CATA_PHASE_RAGE_OF_THE_FIRELANDS = createClassicPhase({
@@ -2966,7 +2967,7 @@ CATA_PHASE_RAGE_OF_THE_FIRELANDS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "火焰的愤怒",
-		-- TODO: tw = "",
+		tw = "怒戰火源之界",
 	},
 	description = {
 		en = "This was not available until the Rage of the Firelands during Cataclysm Classic.",
@@ -2979,7 +2980,7 @@ CATA_PHASE_RAGE_OF_THE_FIRELANDS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "在《大灾变》经典服中，直到火焰的愤怒内容上线，这个才可用。",
-		-- TODO: tw = "",
+		tw = "此內容自《浩劫與重生》經典版推出「怒戰火源之界」後才開放。",
 	},
 	lore = {
 		en = "Included Firelands.",
@@ -2992,7 +2993,7 @@ CATA_PHASE_RAGE_OF_THE_FIRELANDS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含火源之地。",
-		-- TODO: tw = "",
+		tw = "包含火源之界。",
 	},
 });
 CATA_PHASE_HOUR_OF_TWILIGHT = createClassicPhase({
@@ -3011,7 +3012,7 @@ CATA_PHASE_HOUR_OF_TWILIGHT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "暮光审判",
-		-- TODO: tw = "",
+		tw = "暮光之時",
 	},
 	description = {
 		en = "This was not available until the Hour of Twilight during Cataclysm Classic.",
@@ -3024,7 +3025,7 @@ CATA_PHASE_HOUR_OF_TWILIGHT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "在《大灾变》经典服中，直到 “暮光审判”（版本更新）时，这个才可用。",
-		-- TODO: tw = "",
+		tw = "此內容自《浩劫與重生》經典版推出「暮光之時」後才開放。",
 	},
 	lore = {
 		en = "Included Dragon Soul.",
@@ -3037,7 +3038,7 @@ CATA_PHASE_HOUR_OF_TWILIGHT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含巨龙之魂。",
-		-- TODO: tw = "",
+		tw = "包含巨龍之魂。",
 	},
 });
 
