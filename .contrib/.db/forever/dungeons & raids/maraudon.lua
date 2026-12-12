@@ -13,6 +13,7 @@ local FOULSPORE_CAVERN = createHeader({
 	icon = 134116,
 	text = {
 		en = [[~DUNGEON_FLOOR_DESOLACE22.." (Orange Path)"]],
+		cn = [[~DUNGEON_FLOOR_DESOLACE22.."（橙色光路）"]],
 	},
 });
 local WICKED_GROTTO = createHeader({
@@ -20,6 +21,7 @@ local WICKED_GROTTO = createHeader({
 	icon = 134075,
 	text = {
 		en = [[~DUNGEON_FLOOR_DESOLACE21.." (Purple Path)"]],
+		cn = [[~DUNGEON_FLOOR_DESOLACE21.."（紫色路径）"]],
 	},
 });
 

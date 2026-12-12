@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Quest Tracker",
+		cn = "任务追踪",
 	},
 })

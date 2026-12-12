@@ -11,7 +11,7 @@ ARTILLERY_TOWER = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		ru = "Артиллерийная башня",
-		cn = WOWAPI_GetSpellName(182108) .. [[.." 塔"]],
+		cn = "炮塔",
 		tw = WOWAPI_GetSpellName(182108) .. [[.." 塔"]],	-- TODO: verify it.
 	},
 });
@@ -138,7 +138,7 @@ CORRAL = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "兽栏",
+		cn = "畜栏",
 		tw = "Corral",	-- TODO: verify it.
 	},
 });

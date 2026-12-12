@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "모든 출처의 전리품을 표시하려면 이 옵션을 활성화하세요. 반지, 장신구, 목걸이 같은 아이템이 포함될 수 있습니다. 이 모드에서는 수집 가능 여부가 상관없습니다. 항상 쓰는 것은 권장하지 않지만, AtlasLoot처럼 한 출처에서 나오는 아이템을 보고 싶다면 이 옵션을 켜서 확인할 수 있습니다.\n\n필터 탭에서 표시할 전리품 종류를 바꿀 수 있습니다.\n\n기본값: 직업 기본값, 비활성화.",	-- TODO: verify it.
 		pt = "Ative esta opção para mostrar o saque de todas as fontes. Isso pode incluir itens como Anéis, Berloques, Colares e afins. Se algo é colecionável ou não é irrelevante neste modo. Não é recomendado o tempo todo, mas se você quiser ver os itens que podem vir de uma fonte como no AtlasLoot, pode ativar isto para ver essa informação.\n\nVocê pode alterar que tipo de saque é exibido para você na aba Filtros.\n\nPadrão: Padrões da Classe, Desativado.",	-- TODO: verify it.
 		ru = "Включите данную настройку, если Вы хотите отслеживать весь лут.\n\nВы можете отрегулировать отображаемый лут на вкладке Фильтры.",
-		cn = "启用此选项可以显示来自所有来源的战利品。\n\n您可以根据“过滤器”标签更改显示的战利品类型。",
+		cn = "启用此选项可显示所有来源的战利品，包括戒指、饰品、项链等。此模式不考虑项目是否可收集。不建议一直使用；如果你想像 AtlasLoot 一样查看某个来源可能掉落的物品，可以启用此模式。\n\n你可以在“筛选条件”标签页中更改显示的战利品类型。\n\n默认：职业默认设置，关闭。",
 		tw = "啟用此選項可以顯示來自所有來源的戰利品。\n\n您可以依據“篩選器”標籤更改顯示的戰利品類型。",
 	},
 })

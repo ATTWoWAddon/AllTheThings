@@ -11,7 +11,7 @@ BROKER_VEKEN_BROKER_VENOTT = createHeader({
 		ko = "중개자 베켄 & 중개자 베노트",
 		pt = "Corretor Ve'ken & Corretor Ve'nott",
 		ru = "Брокер Ве'кен & Брокер Ве'нотт",
-		cn = "掮灵威·肯 & 掮灵威·诺特",
+		cn = "掮灵威·肯和掮灵威·诺特",
 		tw = "掮靈威·肯 & 掮靈威·諾特",
 	},
 });

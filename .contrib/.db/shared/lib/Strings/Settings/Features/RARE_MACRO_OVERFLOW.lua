@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "희귀 몬스터 %d개가 두 매크로에 들어갔고, %d개는 들어가지 않았습니다(각 255자).",	-- TODO: verify it.
 		pt = "%d raros cabem nas duas macros e %d não (255 caracteres cada).",	-- TODO: verify it.
 		ru = "В два макроса поместилось редких существ: %d, не поместилось: %d (по 255 символов).",	-- TODO: verify it.
-		cn = "%d 个稀有怪物已放入两个宏，%d 个放不下（每个 255 个字符）。",	-- TODO: verify it.
+		cn = "两个宏已容纳 %d 个稀有怪物的名字，还有 %d 个放不下（每个宏最多 255 个字符）。",
 		tw = "%d 個稀有怪物已放入兩個巨集，%d 個放不下（每個 255 個字元）。",	-- TODO: verify it.
 	},
 })

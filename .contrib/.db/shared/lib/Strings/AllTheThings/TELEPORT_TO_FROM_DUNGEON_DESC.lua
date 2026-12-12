@@ -13,7 +13,7 @@ createLocalizationString({
 		ko = "현재 인스턴스로/에서 순간이동하려면 여기를 클릭하세요.\n\n판다리아의 안개 시나리오를 이용하면 이렇게 현재 인스턴스 밖으로 빠르게 순간이동할 수 있습니다.",	-- TODO: verify it.
 		pt = "Clique aqui para se teleportar para/de sua instância atual.\n\nVocê pode usar os Cenários de Mists of Pandaria para sair rapidamente da sua instância atual desta forma.",	-- TODO: verify it.
 		ru = "Нажмите здесь, чтобы телепортировать в/из Вашего текущего подземелья.\n\nВы можете использовать Сценарии Пандарии, чтобы таким образом быстро телепортироваться из текущего подземелья.",
-		cn = "点击此处传送到当前副本或从当前副本传送。\n\n潘达利亚之谜以这种方式快速传送到当前副本之外。",
+		cn = "点击此处传送至当前副本或从副本传送离开。\n\n你可以利用《熊猫人之谜》的场景战役，以这种方式快速离开当前副本。",
 		tw = "點擊此處傳送到當前地城或從當前地城傳送出去。\n\n潘達利亞之謎可以這種方式快速傳送到當前副本之外。",
 		-- #else
 		en = "Click here to teleport to/from your current instance when using Dungeon Group Finder.",

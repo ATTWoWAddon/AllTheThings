@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "평판 등급이 %s 미만이어야 합니다: %s",	-- TODO: verify it.
 		pt = "Requer uma posição inferior a %s com %s.",	-- TODO: verify it.
 		ru = "Требуется отношение менее, чем %s с %s.",
-		cn = "最高阵营声望等级 %s 和 %s。",
+		cn = "需要低于 %s 的 %s 声望。",
 		tw = "最高陣營聲望等級 %s 和 %s。",
 	},
 })

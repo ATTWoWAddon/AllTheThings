@@ -618,7 +618,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 							-- TODO: ko = "",
 							-- TODO: pt = "",
 							-- TODO: ru = "",
-							cn = "你需要被梦魇融合体施加负面效果才能触发此任务。（不要与它交战，直接跑开即可）",
+							cn = "你需要被梦魇融合怪施加负面效果才能触发此任务。（不要与它交战，直接跑开即可）",
 							tw = "需要先受到 Nightmare Amalgam 施加的減益效果，才能觸發這項任務。（不要與它交戰，直接跑開即可。）",	-- TODO: verify it.
 						},
 					}), {

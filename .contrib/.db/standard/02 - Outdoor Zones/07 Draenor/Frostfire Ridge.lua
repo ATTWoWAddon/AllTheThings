@@ -1561,7 +1561,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 					ko = "약탈자 오곰은 일일 '철 공성 작업장 공격'을 수행할 때 생성되는 것 같습니다. 이 퀘스트는 Legion이 시작된 이후 활성화되지 않았으며 구매 가능한 퀘스트 'Missive: Iron Siegeworks 공격'도 작동하지 않습니다.",
 					pt = "Ogom, o Mangler, parece surgir apenas quando você está fazendo o 'Assalto ao Cerco de Ferro' diário. Esta missão não estava ativa desde o início de Legion e a missão comprável 'Missiva: Assault on the Iron Siegeworks' também não funciona.",
 					ru = "Огом Уничтожитель появляется только при выполнении ежедневного задания 'Штурм осадного лагеря Железной Орды'. Данное задание не было доступно со старта Легиона, а приобретаемое в гарнизоне задание 'Донесение: Штурм осадного лагеря Железной Орды' тоже не помогает.",
-					cn = "绞肉机奥戈姆似乎只是在你做每日突袭钢铁军工厂的时候刷新的。这个任务从军团开始后就没有激活过，可购买的任务密报：突袭钢铁军工厂也不能用了。",
+					cn = "“绞肉机”奥戈姆似乎只会在进行日常任务“突袭钢铁军工厂”时出现。自《军团再临》上线以来，这个日常任务就未再开放，购买并接取“密报：突袭钢铁军工厂”也无法让他出现。",
 					tw = "『割碎者』歐格姆通常只會在進行每日任務「進攻鋼鐵軍火廠」時出現。自《軍臨天下》上線後，這個任務就未再開放；可購買的任務「Missive: Assault on the Iron Siegeworks」也無法使用。",	-- TODO: verify it.
 				}),
 				groups = { i(119366) },	-- Ogom's Manacles

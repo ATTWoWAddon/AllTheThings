@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "모든 희귀 몬스터가 매크로 하나에 들어가지 않아 나머지는 'ATT Rares 2' 매크로에 있습니다.",	-- TODO: verify it.
 		pt = "Nem todos os raros cabem em uma macro, então o resto está na macro 'ATT Rares 2'.",	-- TODO: verify it.
 		ru = "Не все редкие существа помещаются в один макрос, поэтому остальные — в макросе 'ATT Rares 2'.",	-- TODO: verify it.
-		cn = "一个宏放不下所有稀有怪物，其余的在“ATT Rares 2”宏中。",	-- TODO: verify it.
+		cn = "一个宏放不下所有稀有怪物，其余的在“ATT Rares 2”宏中。",
 		tw = "一個巨集放不下所有稀有怪物，其餘的在「ATT Rares 2」巨集中。",	-- TODO: verify it.
 	},
 })

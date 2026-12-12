@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "플레이어 레벨과 관계없이 이용 가능한 콘텐츠를 보려면 이 설정을 활성화하세요.\n\n참고: 체험판 계정에서는 이 옵션을 끄는 것이 특히 유용합니다.",	-- TODO: verify it.
 		pt = "Ative esta configuração se quiser ver o conteúdo disponível independentemente do nível do jogador.\n\nOBSERVAÇÃO: Desativar isto é especialmente útil em Contas Iniciais.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите видеть контент, который может быть недоступен Вам по уровню.\n\nПримечание: Особенно полезно выключать на пробных учётных записях.",
-		cn = "启用此选项会忽略玩家等级限制显示内容。\n\n\n\n注意：对于新账号，禁用此项特别有用。",
+		cn = "启用此设置后，无论角色等级是否符合要求都会显示内容。\n\n注意：对于新手试玩账号，禁用此设置特别有用。",
 		tw = "如果只想查看當前級別角色可用的事物，請啟用此設定。\n\n注意：這對新戰隊特別有用。",
 	},
 })

@@ -9,7 +9,7 @@ createLocalizationString({
 		mx = [[~"Esta cosa aún no ha sido listada dentro de ATT " .. _.Version .. "."]],
 		fr = [[~"Ces données n’ont pas encore été ajoutées. ATT " .. _.Version]],
 		ru = [[~"Эта Штучка ещё не была добавлена в ATT " .. _.Version .. "."]],
-		cn = [[~"此数据尚未在 ATT 中获取 " .. _.Version .. "。"]],
+		cn = [[~"此项目尚未在 ATT " .. _.Version .. " 中标示来源。"]],
 		tw = [[~"此資料尚未在 ATT 中獲得 " .. _.Version .. "。"]],
 	},
 })

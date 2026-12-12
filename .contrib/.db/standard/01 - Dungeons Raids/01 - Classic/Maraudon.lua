@@ -18,6 +18,7 @@ local FOULSPORE_CAVERN = createHeader({
 			[[~DUNGEON_FLOOR_DESOLACE22.." ("..]] .. WOWAPI_GetSpellName(251097) .. [[..")"]],
 			-- #else
 			[[~DUNGEON_FLOOR_DESOLACE22.." (Orange Path)"]],
+		cn = [[~DUNGEON_FLOOR_DESOLACE22.."（橙色光路）"]],
 			-- #endif
 	},
 });
@@ -30,6 +31,7 @@ local WICKED_GROTTO = createHeader({
 			[[~DUNGEON_FLOOR_DESOLACE21.." ("..]] .. WOWAPI_GetSpellName(251095) .. [[..")"]],
 			-- #else
 			[[~DUNGEON_FLOOR_DESOLACE21.." (Purple Path)"]],
+		cn = [[~DUNGEON_FLOOR_DESOLACE21.."（紫色路径）"]],
 			-- #endif
 	},
 });

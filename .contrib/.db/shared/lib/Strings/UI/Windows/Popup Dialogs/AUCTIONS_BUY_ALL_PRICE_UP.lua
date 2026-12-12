@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "가격이 올랐습니다. 마지막 검색 때는 %s였습니다.",	-- TODO: verify it.
 		pt = "O preço subiu: era %s na última varredura.",	-- TODO: verify it.
 		ru = "Цена выросла: при последнем сканировании было %s.",	-- TODO: verify it.
-		cn = "价格已上涨：上次扫描时为 %s。",	-- TODO: verify it.
+		cn = "价格已上涨：上次扫描时为 %s。",
 		tw = "價格已上漲：上次掃描時為 %s。",	-- TODO: verify it.
 	},
 })

@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "착용 시 귀속/계정 귀속 아이템을 표시하려면 이 설정을 활성화하세요.\n\n한 캐릭터로 클래식 던전을 끝내려 할 때, 부캐릭터나 경매장에서 구할 수 있는 아이템을 굳이 파밍하고 싶지 않다면 이 설정을 끄는 것이 유용합니다.\n\n예: 파멸의 추를 얻겠다고 정신줄 놓지 마세요.",	-- TODO: verify it.
 		pt = "Ative esta configuração se quiser mostrar itens Vinculados ao Equipar/à Conta.\n\nDesativar esta configuração é útil quando você está tentando concluir uma Masmorra Clássica com um personagem e não quer farmar especificamente itens que podem ser farmados em alts ou na Casa de Leilões.\n\nOu seja: não enlouqueça farmando o Pêndulo da Perdição.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите отслеживать Персональные при Надевании/Привязанные к аккаунту предметы.\n\nПолезно выключить, когда Вы пытаетесь закончить Классические Подземелья для персонажа и не хотите специально фармить предметы, которые могут быть получены на альтах или Аукционе.\n\nТо есть: Не лишитесь рассудка во время гринда Маятника Рока.",
-		cn = "启用此选项以显示装备绑定/战团绑定物品。\n\n如果你在为某个角色刷一些经典地下城，而且不想在那些之后能用其他小号刷，或者在拍卖行获取的物品，禁用此选项会很有用。\n\n即：别在刷厄运钟摆时磨失了智。",
+		cn = "启用此设置以显示装备后绑定或账号绑定的物品。\n\n如果你想为某个角色完成经典地下城，又不想专门刷取可以由小号取得或从拍卖行购买的物品，禁用此设置会很有用。\n\n例如：别为刷厄运钟摆而抓狂。",
 		tw = "如果要隱藏裝備綁定/拾取綁定物品，請啟用此設定。\n\n當你嘗試為角色完成經典舊世並且不想專門用於可以在分身或拍賣行上放置的物品時，停用此設定非常有用。\n\n即：不要因為毀滅之錘而擾亂你的思緒。",
 	},
 })

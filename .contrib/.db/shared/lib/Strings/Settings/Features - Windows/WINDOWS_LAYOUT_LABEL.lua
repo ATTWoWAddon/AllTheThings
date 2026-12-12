@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Layout",
+		cn = "布局",
 	},
 })

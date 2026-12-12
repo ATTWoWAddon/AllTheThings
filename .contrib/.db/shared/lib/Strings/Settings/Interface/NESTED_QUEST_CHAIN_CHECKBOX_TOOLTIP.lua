@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "연계 퀘스트 요구 사항 창(퀘스트를 오른쪽 클릭)에서 필요한 퀘스트를 다음 퀘스트의 하위 그룹으로 표시하려면 이 옵션을 활성화하세요. 즉, 안쪽에서 바깥쪽 순서로 완료해야 합니다.\n\n안내 퀘스트를 놓치지 않는 데 유용하며, 주로 퀘스트 완료를 목적으로 사용하세요.\n\n비활성화하면 연계 퀘스트 요구 사항이 위에서 아래로 나열되며, 가장 먼저 받을 수 있는 퀘스트가 맨 위에 표시됩니다.",	-- TODO: verify it.
 		pt = "Ative esta opção se quiser que a janela de Requisitos da Cadeia de Missões (clique com o botão direito na Missão) mostre as Missões necessárias como subgrupos das Missões seguintes, ou seja, elas devem ser concluídas de dentro para fora.\n\nIsso ajuda a não perder Missões Introdutórias e deve ser usado principalmente pensando em concluir Missões.\n\nCaso contrário, os Requisitos da Cadeia de Missões serão exibidos em uma lista de cima para baixo, com a primeira Missão disponível no topo.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите, чтобы окно Требования Цепочек Заданий (Правый Клик по Заданию) показывало требующиеся Задания как подгруппы их последующих заданий, то есть они должны быть выполнены изнутри наружу.\n\nЭто полезно, чтобы не пропустить Хлебные Крохи, и должно быть использовано по большей части для завершения Заданий как цель.\n\nВ противном случае, Требования Цепочек Заданий будет отображаться списком сверху-вниз, с самым ранним доступным Заданием на самом верху.",
-		cn = "如果你想让任务链要求（右键单击任务）窗口将所需任务显示为其后续任务的子组，即它们必须从内到外完成，请启用此选项。\n\n这一点很有用，不会错过个别任务，应该主要用于完成任务的考虑。\n\n否则任务链要求将以自上而下的方式显示，最早的任务在最上面。",
+		cn = "启用此选项后，“任务链需求”（右键点击任务）窗口会将前置任务显示为后续任务的子分组，因此需要由内向外完成。\n\n这有助于避免错过引导任务，主要适合用来完成任务。\n\n禁用时，任务链需求会以自上而下的列表显示，最早可接取的任务位于顶部。",
 		tw = "如果你想讓任務鏈要求（點擊右鍵任務）視窗將所需任務顯示為其後續任務的子組，即它們必須從內到外完成，請啟用此選項。\n\n這一點很有用，不會錯過個別任務，應該主要用於完成任務的考慮。\n\n否則任務鏈要求將以自上而下的方式顯示，最早的任務在最上面。",
 	},
 })

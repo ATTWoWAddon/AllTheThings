@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "NPC",	-- TODO: verify it.
 		pt = "PNJ",	-- TODO: verify it.
 		ru = "НИП",	-- TODO: verify it.
-		-- TODO: cn = "",
+		cn = "NPC",
 		tw = "NPC",
 	},
 })
