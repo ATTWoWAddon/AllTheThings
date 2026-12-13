@@ -673,9 +673,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							qg = 155582,	-- Taoshi
 							coord = { 45.3, 16.4, DREAD_WASTES },
 							groups = {
-								i(169866),	-- Corrupted Amber Chunk (QI!)
 								objective(1, {	-- 0/8 Corrupted Amber Chunk
-									provider = { "i", 169866 },	-- Corrupted Amber Chunk (QI!)
+									provider = { "i", 169866 },	-- Corrupted Amber Chunk
 									crs = {
 										155542,	-- Zara'thik Ambersinger
 										155544,	-- Zara'thik Rootguard
@@ -689,11 +688,27 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 56574,	-- Reflections in Amber
 							qg = 155562,	-- Shado-Pan Master (Taoshi follower)
 							coord = { 44.8, 19.1, DREAD_WASTES },
+							groups = {
+								objective(1, {	-- 0/12 Kor'thik mantid slain
+									providers = {
+										{ "n", 155554 },	-- Kor'thik Wingguard
+										{ "n", 155555 },	-- Kor'thik Deepblade
+										{ "n", 155556 },	-- Kor'thik Saptender
+									},
+									coord = { 44.6, 19.0, DREAD_WASTES },
+								}),
+							},
 						}),
 						q(56645, {	-- Heart of the Swarm
 							sourceQuest = 56617,	-- A Unified Swarm
 							qg = 155707,	-- Taoshi
 							coord = { 53.2, 39.5, DREAD_WASTES },
+							groups = {
+								objective(1, {	-- 0/1 Ride the Shado-Pan Kite
+									provider = { "n", 155494 },	-- Shado-Pan Kite
+									coord = { 53.2, 39.4, DREAD_WASTES },
+								}),
+							},
 						}),
 						q(56575, {	-- Once More Into Kor'vess
 							sourceQuest = 56574,	-- Reflections in Amber
@@ -707,6 +722,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 							qg = 155582,	-- Taoshi
 							coord = { 45.3, 16.4, DREAD_WASTES },
+							groups = {
+								objective(1, {	-- 0/1 Watcher Vl'thax slain
+									provider = { "n", 155471 },	-- Watcher Vl'thax
+									coord = { 47.8, 17.0, DREAD_WASTES },
+								}),
+							},
 						}),
 						q(56574, {	-- Reflections in Amber
 							description = "Quest item drops from many rares during Mantid Assault.",
@@ -730,6 +751,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 							qg = 155562,	-- Shadow-Pan Master (Taoshi follower)
 							coord = { 43.1, 13.0, DREAD_WASTES },	-- can really be picked up anywhere
+							groups = {
+								objective(1, {	-- 0/1 Shal'xik the Nameless slain
+									provider = { "n", 155551 },	-- Shal'xik the Nameless
+									coord = { 45.4, 14.8, DREAD_WASTES },
+								}),
+								objective(2, {	-- 0/1 Binder Zz'jalix slain
+									provider = { "n", 155547 },	-- Binder Zz'jalix
+									coord = { 45.2, 18.8, DREAD_WASTES },
+								}),
+								objective(3, {	-- 0/1 Ri'lij the Dreamer slain
+									provider = { "n", 155550 },	-- Ri'lij the Dreamer
+									coord = { 42.6, 14.8, DREAD_WASTES },
+								}),
+								objective(4, {	-- 0/1 Caller Vzj'ax slain
+									provider = { "n", 155548 },	-- Caller Vzj'ax
+									coord = { 42.6, 18.6, DREAD_WASTES },
+								}),
+							},
 						}),
 						q(56647, {	-- The Mantid Threat
 							sourceQuest = 56645,	-- Heart of the Swarm
