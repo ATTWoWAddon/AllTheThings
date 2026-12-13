@@ -11,71 +11,73 @@ maproot(PANDARIA, DREAD_WASTES, {
 			ach(6540),	-- Dread Haste Makes Dread Waste
 			ach(6978),	-- Explore Dread Wastes
 			ach(7316, {	-- Over Their Heads
-				crit(20511, {		-- Garalon
-					crs = { 63667 },
-					coords = {
-						{ 39.0, 35.0, DREAD_WASTES },
-						{ 41.0, 39.0, DREAD_WASTES },
-					},
-				}),
-				crit(20509, {		-- Wind Lord Mel'jarak
-					crs = { 63665 },
-					coord = { 39.0, 35.0, DREAD_WASTES },
-				}),
-				crit(20508, {		-- Blade Lord Ta'yak
-					crs = { 63664 },
-					coord = { 39.0, 35.0, DREAD_WASTES },
-				}),
-				crit(20510, {		-- Amber-Shaper Un'sok
-					crs = { 63666 },
-					coord = { 39.0, 35.0, DREAD_WASTES },
-				}),
-				crit(20507, {		-- Imperial Vizier Zor'lok
-					crs = { 63662 },
-					coord = { 39.0, 35.0, DREAD_WASTES },
-				}),
-				crit(21001, {		-- Amber Earthshaker
-					crs = { 65456 },
-					coord = { 51.0, 48.0, DREAD_WASTES },
-				}),
-				crit(20506, {		-- Amber Rocktunneler
-					crs = { 63638 },
-					coord = { 51.0, 21.0, DREAD_WASTES },
-				}),
-				crit(20505, {		-- Amber Venomlancer
-					crs = { 63619 },
-					coord = { 56.0, 13.0, DREAD_WASTES },
-				}),
-				crit(21002, {		-- Dread Ambercrusher
-					crs = { 65435 },
-					coord = { 41.0, 38.0, DREAD_WASTES },
-				}),
-				crit(21003, {		-- Dread Fearbringer
-					crs = { 65439 },
-					coord = { 39.0, 42.0, DREAD_WASTES },
-				}),
-				crit(21004, {		-- Essence of Dread
-					crs = { 65491 },
-					coord = { 55.0, 45.0, DREAD_WASTES },
-				}),
-				crit(21005, {		-- Essence of Fear
-					crs = { 65487 },
-					coord = { 59.0, 18.0, DREAD_WASTES },
-				}),
-				crit(21006, {		-- Essence of Horror
-					crs = { 65490 },
-					coord = { 45.0, 41.0, DREAD_WASTES },
-				}),
-				crit(21007, {		-- Essence of Panic
-					crs = { 65489 },
-					coord = { 61.0, 47.0, DREAD_WASTES },
-				}),
-				crit(21008, {		-- Essence of Terror
-					crs = { 65488 },
-					coord = { 43.0, 28.0, DREAD_WASTES },
-				}),
+				description = "Only three of the listed creatures will spawn, rotating on a daily basis. Protip: DO NOT complete nor abandon the quest, simply keep it in the quest log untill all is done.",
+				groups = {
+					crit(20511, {		-- Garalon
+						crs = { 63667 },
+						coords = {
+							{ 39.0, 35.0, DREAD_WASTES },
+							{ 41.0, 39.0, DREAD_WASTES },
+						},
+					}),
+					crit(20509, {		-- Wind Lord Mel'jarak
+						crs = { 63665 },
+						coord = { 39.0, 35.0, DREAD_WASTES },
+					}),
+					crit(20508, {		-- Blade Lord Ta'yak
+						crs = { 63664 },
+						coord = { 39.0, 35.0, DREAD_WASTES },
+					}),
+					crit(20510, {		-- Amber-Shaper Un'sok
+						crs = { 63666 },
+						coord = { 39.0, 35.0, DREAD_WASTES },
+					}),
+					crit(20507, {		-- Imperial Vizier Zor'lok
+						crs = { 63662 },
+						coord = { 39.0, 35.0, DREAD_WASTES },
+					}),
+					crit(21001, {		-- Amber Earthshaker
+						crs = { 65456 },
+						coord = { 51.0, 48.0, DREAD_WASTES },
+					}),
+					crit(20506, {		-- Amber Rocktunneler
+						crs = { 63638 },
+						coord = { 51.0, 21.0, DREAD_WASTES },
+					}),
+					crit(20505, {		-- Amber Venomlancer
+						crs = { 63619 },
+						coord = { 56.0, 13.0, DREAD_WASTES },
+					}),
+					crit(21002, {		-- Dread Ambercrusher
+						crs = { 65435 },
+						coord = { 41.0, 38.0, DREAD_WASTES },
+					}),
+					crit(21003, {		-- Dread Fearbringer
+						crs = { 65439 },
+						coord = { 39.0, 42.0, DREAD_WASTES },
+					}),
+					crit(21004, {		-- Essence of Dread
+						crs = { 65491 },
+						coord = { 55.0, 45.0, DREAD_WASTES },
+					}),
+					crit(21005, {		-- Essence of Fear
+						crs = { 65487 },
+						coord = { 59.0, 18.0, DREAD_WASTES },
+					}),
+					crit(21006, {		-- Essence of Horror
+						crs = { 65490 },
+						coord = { 45.0, 41.0, DREAD_WASTES },
+					}),
+					crit(21007, {		-- Essence of Panic
+						crs = { 65489 },
+						coord = { 61.0, 47.0, DREAD_WASTES },
+					}),
+					crit(21008, {		-- Essence of Terror
+						crs = { 65488 },
+						coord = { 43.0, 28.0, DREAD_WASTES },
+					}),
+				},
 			}),
-			ach(7321),	-- Spreading the Warmth
 			ach(7314),	-- Test Drive
 			ach(6545),	-- Klaxxi
 			ach(7313, {	-- Stay Klaxxi
@@ -120,22 +122,31 @@ maproot(PANDARIA, DREAD_WASTES, {
 			}),
 		}),
 		battlepets({
-			pet(732, {	-- Amber Moth (PET!)
+			pet(742, {	-- Clouded Hedgehog (PET!)
+				description = "Very common through the grassy hills of Dread Wastes, and as a secondary pet.",
+			}),
+			pet(745, {	-- Crunchy Scorpion (PET!)
+				description = "Can be found on the hillside around Klaxxi'vess, as well as Amber Quarry and common as a secondary pet.",
 				coords = {
-					{ 47.4, 16.8, DREAD_WASTES },
-					{ 55.6, 33.6, DREAD_WASTES },
+					{ 47.4, 16.8, DREAD_WASTES },	-- Amber Quarry
+					{ 60.2, 25.7, DREAD_WASTES },	-- Klaxxi'vess backhills
 				},
 			}),
-			pet(742),	-- Clouded Hedgehog (PET!)
-			pet(745),	-- Crunchy Scorpion (PET!)
 			pet(746, {	-- Emperor Crab (PET!)
-				coord = { 25.5, 65.6, DREAD_WASTES },
+				description = "Can be found in many locations around The Briny Muck, but only 1-2 are spawned at a given time. Use a macro to find this pet. Also common as a secondary pet.",
+				coord = { 35.7, 60.3, DREAD_WASTES },	-- The Briny Muck
 			}),
 			pet(743, {	-- Rapana Whelk (PET!)
-				coord = { 36.6, 63.4, DREAD_WASTES },
+				description = "Also common as a secondary pet.",
+				coord = { 35.7, 60.3, DREAD_WASTES },	-- The Briny Muck
 			}),
-			pet(744),	-- Resilient Roach (PET!)
-			pet(741),	-- Silent Hedgehog (PET!)
+			pet(744, {	-- Resilient Roach (PET!)
+				description = "Very common on the trampled earth roads going eastwards and northeastwards from the Hearth of Fear. Also common as a secondary pet.",
+			}),
+			pet(741, {	-- Silent Hedgehog (PET!)
+				description = "Multiple can be found at the given coords, as well as individual spawns near living small trees around Dread Wastes. Be ware that this pet DOES NOT appear as a secondary pet!",
+				coord = { 26.3, 49.9, DREAD_WASTES },	-- Venomous Ledge
+			}),
 		}),
 		explorationHeader({
 			visit_exploration(6446,{coord={29.6,89.6,DREAD_WASTES}}),	-- Amber Quarry
@@ -340,18 +351,6 @@ maproot(PANDARIA, DREAD_WASTES, {
 					}),
 				},
 			}),
-			q(56617, {	-- A Unified Swarm
-				sourceQuest = 56616,	-- Old Faces, New Problems
-				qg = 155582,	-- Taoshi
-				coord = { 45.3, 16.4, DREAD_WASTES },
-				timeline = { ADDED_8_3_0 },
-				lvl = 120,
-				groups = {
-					objective(1, {	-- 0/5 Corrupted Amber Destroyed
-						provider = { "o", 330624 },	-- Corrupted Amber
-					}),
-				},
-			}),
 			q(31008, {	-- Amber Arms
 				sourceQuest = 31006,	-- The Klaxxi Council
 				qg = 64599,	-- Ambersmith Zikk
@@ -389,26 +388,6 @@ maproot(PANDARIA, DREAD_WASTES, {
 					objective(2, {	-- 0/1 Mistblade Scale-Lord slain
 						provider = { "n", 63179 },	-- Mistblade Scale-Lord
 						coord = { 66.4, 65.8, DREAD_WASTES },
-					}),
-				},
-			}),
-			q(56580, {	-- Amber Secrets
-				sourceQuests = {
-					56577,	-- Crippling the Hive
-					56575,	-- Once More Into Kor'vess
-				},
-				qg = 155582,	-- Taoshi
-				coord = { 45.3, 16.4, DREAD_WASTES },
-				timeline = { ADDED_8_3_0 },
-				lvl = 120,
-				groups = {
-					objective(1, {	-- 0/8 Corrupted Amber Chunk
-						provider = { "i", 169866 },	-- Corrupted Amber Chunk
-						crs = {
-							155542,	-- Zara'thik Ambersinger
-							155544,	-- Zara'thik Rootguard
-							155545,	-- Zara'thik Havoc
-						},
 					}),
 				},
 			}),
@@ -691,24 +670,6 @@ maproot(PANDARIA, DREAD_WASTES, {
 					objective(1, {	-- 0/8 Ik'thik Harvester slain
 						provider = { "n", 63206 },	-- Ik'thik Harvester
 						coord = { 37.2, 51.8, DREAD_WASTES },
-					}),
-				},
-			}),
-			q(56577, {	-- Crippling the Hive
-				description = "Must be on or have completed |cFFFFD700Once More Into Kor'vess|r to get this quest.",
-				sourceQuest = 56574,	-- Reflections in Amber
-				qg = 155562,	-- Shado-Pan Master (Taoshi follower)
-				coord = { 44.8, 19.1, DREAD_WASTES },
-				timeline = { ADDED_8_3_0 },
-				lvl = 120,
-				groups = {
-					objective(1, {	-- 0/12 Kor'thik mantid slain
-						providers = {
-							{ "n", 155554 },	-- Kor'thik Wingguard
-							{ "n", 155555 },	-- Kor'thik Deepblade
-							{ "n", 155556 },	-- Kor'thik Saptender
-						},
-						coord = { 44.6, 19.0, DREAD_WASTES },
 					}),
 				},
 			}),
@@ -1158,19 +1119,6 @@ maproot(PANDARIA, DREAD_WASTES, {
 					}),
 				},
 			}),
-			q(56645, {	-- Heart of the Swarm
-				sourceQuest = 56617,	-- A Unified Swarm
-				qg = 155707,	-- Taoshi
-				coord = { 53.2, 39.5, DREAD_WASTES },
-				timeline = { ADDED_8_3_0 },
-				lvl = 120,
-				groups = {
-					objective(1, {	-- 0/1 Ride the Shado-Pan Kite
-						provider = { "n", 155494 },	-- Shado-Pan Kite
-						coord = { 53.2, 39.4, DREAD_WASTES },
-					}),
-				},
-			}),
 			heroscall(q(49561, {	-- Hero's Call: Dread Wastes!
 				timeline = { ADDED_7_3_5 },
 				races = ALLIANCE_ONLY,
@@ -1446,22 +1394,6 @@ maproot(PANDARIA, DREAD_WASTES, {
 					}),
 				},
 			}),
-			q(56616, {	-- Old Faces, New Problems
-				sourceQuests = {
-					56580,	-- Amber Secrets
-					56578,	-- Rotten at the Roots
-				},
-				qg = 155582,	-- Taoshi
-				coord = { 45.3, 16.4, DREAD_WASTES },
-				timeline = { ADDED_8_3_0 },
-				lvl = 120,
-				groups = {
-					objective(1, {	-- 0/1 Watcher Vl'thax slain
-						provider = { "n", 155471 },	-- Watcher Vl'thax
-						coord = { 47.8, 17.0, DREAD_WASTES },
-					}),
-				},
-			}),
 			q(32030, {	-- Once in a Hundred Lifetimes
 				sourceQuests = {
 					31398,	-- Falling to Pieces
@@ -1680,34 +1612,6 @@ maproot(PANDARIA, DREAD_WASTES, {
 					i(83989),	-- Wind-Reaver Helm
 					i(83990),	-- Bladesworn Helm
 					i(83991),	-- Coldbite Helm
-				},
-			}),
-			q(56578, {	-- Rotten at the Roots
-				sourceQuests = {
-					56577,	-- Crippling the Hive
-					56575,	-- Once More Into Kor'vess
-				},
-				qg = 155562,	-- Shadow-Pan Master (Taoshi follower)
-				coord = { 43.1, 13.0, DREAD_WASTES },	-- can really be picked up anywhere
-				timeline = { ADDED_8_3_0 },
-				lvl = 120,
-				groups = {
-					objective(1, {	-- 0/1 Shal'xik the Nameless slain
-						provider = { "n", 155551 },	-- Shal'xik the Nameless
-						coord = { 45.4, 14.8, DREAD_WASTES },
-					}),
-					objective(2, {	-- 0/1 Binder Zz'jalix slain
-						provider = { "n", 155547 },	-- Binder Zz'jalix
-						coord = { 45.2, 18.8, DREAD_WASTES },
-					}),
-					objective(3, {	-- 0/1 Ri'lij the Dreamer slain
-						provider = { "n", 155550 },	-- Ri'lij the Dreamer
-						coord = { 42.6, 14.8, DREAD_WASTES },
-					}),
-					objective(4, {	-- 0/1 Caller Vzj'ax slain
-						provider = { "n", 155548 },	-- Caller Vzj'ax
-						coord = { 42.6, 18.6, DREAD_WASTES },
-					}),
 				},
 			}),
 			q(31068, {	-- Sacred Recipe
@@ -2478,6 +2382,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			n(65552, {	-- Glinting Rapana Whelk
+				description = "This treasure appears as an unmarked battle pet snail which roams near Oracle Hiss'ir. Whatever your expectations are, this is a literal snail somewhere near Oracle Hiss'ir, thus not recognised as a solid container by the fancy post-Dragonflight interface!",
 				coord = { 42.2, 63.8, DREAD_WASTES },
 				questID = 31432,
 				groups = {

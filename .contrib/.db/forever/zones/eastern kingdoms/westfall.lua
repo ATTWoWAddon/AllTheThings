@@ -902,6 +902,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 					i(6180),	-- Slarkskin
 				},
 			}),
+			n(208847, {	-- The Snatcher <Rascal>
+				isBounty = true,
+				coords = {
+					{ 34.8, 78.4, MAP.WESTFALL },
+					{ 39.6, 72.0, MAP.WESTFALL },
+					{ 42.4, 71.2, MAP.WESTFALL },
+					{ 42.8, 67.2, MAP.WESTFALL },
+					{ 44.0, 65.2, MAP.WESTFALL },
+					{ 45.6, 68.6, MAP.WESTFALL },
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			n(462, {	-- Vultros
 				coords = {
 					{ 51.8, 24.6, MAP.WESTFALL },
