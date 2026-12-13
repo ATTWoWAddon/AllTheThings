@@ -2069,6 +2069,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(3, {	-- 0/1 Corrupted Helm of the Warden
 						provider = { "i", 279031 },	-- Corrupted Helm of the Warden
 					}),
+					i(280455),	-- Manaflare Crown
 					i(280898),	-- Wildstalker's Helm
 				},
 			}),
