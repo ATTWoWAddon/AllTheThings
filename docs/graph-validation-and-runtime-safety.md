@@ -2,9 +2,9 @@
 
 **English** · [繁體中文](graph-validation-and-runtime-safety.zh-TW.md)
 
-**Design proposal.** Source links show [ATT at `04c4527d33`][baseline].
-This document proposes additional checks, `/att graph` commands and
-acceptance tests.
+**Design proposal.** The checks, `/att graph` commands and acceptance
+tests below are still in design. Source links use [ATT at `04c4527d33`][baseline]
+except for the #2808 reconstruction, which uses the reported build (`ae961bd`).
 
 ## Introduction
 
@@ -31,11 +31,11 @@ Neither check adds fields or files to the shipped database.
 
 | Chapter | Jump to |
 | --- | --- |
-| [1. From a graph to a tree](#1-from-a-graph-to-a-tree) | [Two kinds of cycle](#why-att-needs-both-checks) · [Node identity](#node-identity-edge-type-and-expansion-state) · [Hash limits](#limits-of-the-existing-hash) |
+| [1. From a graph to a tree](#1-from-a-graph-to-a-tree) | [Two kinds of cycle](#why-att-needs-both-checks) · [Quest data sources](#what-the-game-api-adds) · [Node identity](#node-identity-edge-type-and-expansion-state) · [Hash limits](#limits-of-the-existing-hash) |
 | [2. Checking a build before export](#2-checking-a-build-before-export) | [Parser checks](#offline-validation-in-the-parser) · [Validation modes](#validation-modes) · [Human review](#how-maintainers-review-a-finding) |
 | [3. Expanding a branch safely](#3-expanding-a-branch-safely) | [Shared paths](#in-game-expansion) · [Guard checks](#check-before-recursive-work) · [Work across frames](#keep-the-limits-across-frames) |
-| [4. Collecting diagnostic data](#4-collecting-diagnostic-data) | [Parser dump](#parser-memory-and-debug-dumps) · [Runtime trace](#in-game-runtime-graph-trace) · [Commands](#getting-a-report) · [Export](#copying-and-saving-a-capture) |
-| [5. Investigating a cycle](#5-investigating-a-cycle) | [Matching rules](#matching-dumps-and-traces-offline) · [Worked example](#a-reward-that-arrives-two-frames-later) · [Acceptance tests](#rollout-and-acceptance-tests) |
+| [4. Collecting diagnostic data](#4-collecting-diagnostic-data) | [Parser dump](#parser-memory-and-debug-dumps) · [Runtime trace](#in-game-runtime-graph-trace) · [Commands](#getting-a-report) · [Plain text](#plain-text-in-game) · [Export](#copying-and-saving-a-capture) |
+| [5. Investigating a cycle](#5-investigating-a-cycle) | [Matching rules](#matching-dumps-and-traces-offline) · [Delayed reward](#a-reward-that-arrives-two-frames-later) · [Markdown and Mermaid](#offline-reports-in-markdown-and-mermaid) · [Acceptance tests](#rollout-and-acceptance-tests) |
 
 ## 1. From a graph to a tree
 
@@ -73,15 +73,38 @@ becoming its own child.
 **[Restored Artifact in #2808][artifact-issue].** A player reported
 memory growing from about 600 MB to over 6 GB when opening the minilist.
 The [Fill fix][fill-fix] describes a path through a crate, fragments,
-a pristine item and its quest back to Restored Artifact. A repeatable
-exchange can legitimately return the original item. Keep the reward
-visible and stop expanding that occurrence.
+a pristine item and its quest back to Restored Artifact. For Pristine
+Branding Iron, the [five edges](#restored-artifact-in-the-generated-database)
+were already in the reported build. The Parser can flag this path.
+The addon should keep the reward visible and stop expanding that occurrence.
+
+#### What the Game API adds
+
+The [Retail build][retail-json] loads quest JSON. The
+[offline harvester][harvest-rewards] puts fixed and selectable item
+rewards in `g`. The [Parser merges quests by ID][quest-merge]. For
+quest 31793, both [`questDB.json`][quest-json] and the
+[generated quest][quest-2808] list item 87399 before login.
+
+| In-game lookup | Effect on the graph |
+| --- | --- |
+| [`quest.name`][quest-fields] | The [title lookup][quest-title] can call `RequestLoadQuestByID(id)` on a cache miss. This updates a label without registering a quest object for rewards. |
+| [Objective text][objective-text], [progress][quest-progress], [completion][quest-state] and [time remaining][quest-timer] | These values can affect display, filtering and whether an existing provider counts as a cost. They do not supply a reward. |
+| [Quest Tracker][tracker-log] | The game supplies quest IDs and log headers. The tracker looks up [follow-up quests][tracker-next] in ATT using `sourceQuestID`. |
+| [World Quests map][world-map] | The client supplies active quests and coordinates. The window can attach a quest to a map. |
+| [World Quests rewards][world-rewards] | `TryPopulateQuestRewards` reads [item links][rewards] and [currencies][currencies] and [merges them with ATT data][merge-rewards] on a working copy. This can add a child or refine one already present. |
+| [Debugger quest dialogs][debug-dialog] | Session History can record fixed and selectable items, spells or recipes, currencies, objectives and quest providers in [`AllTheThingsDebugData`][session-history]. These records belong to the Debugger. |
+
+The [quest data callback][callback] retries reward population only for
+a quest object waiting in `QuestsToPopulate`. The corresponding calls in
+[List][list-rewards] and [quest popouts][popout-rewards] are commented out.
+A callback alone does not tell us where a relationship first appeared.
 
 #### When the game supplies the last edge
 
-The following example is hypothetical. The report for #2808 does not
-establish which source supplied each edge. Here, the database tells
-ATT about the cost and the Game API supplies the reward.
+Consider a **synthetic test** for the guard. Give the test a known
+cost, leave the reward unresolved and supply it in a later callback.
+This tests a different case from #2808.
 
 ```text
 ATT data     Item A  ── used by ──► Quest B
@@ -92,9 +115,8 @@ UI           Item A
                  └── Item A   (reward shown, expansion stops)
 ```
 
-ATT can [merge quest rewards][rewards] after a [quest data callback][callback].
 The [worked example](#a-reward-that-arrives-two-frames-later) follows
-this path across two frames.
+this test across two frames.
 
 ### Node identity, edge type and expansion state
 
@@ -353,6 +375,13 @@ compare both reports offline without loading the full graph into the game.
 | Source | Resolved build data with unresolved inputs listed separately | Observed relationships from ATT and the Game API |
 | How to get it | Enable Parser debug mode for the build. | Inspect an incident or record a reproduction, then export it. |
 
+Tools read the versioned JSON dump or trace. Players can copy
+[plain text](#plain-text-in-game). For each problem, maintainers can
+turn the JSON into a
+[Markdown report with a Mermaid diagram](#offline-reports-in-markdown-and-mermaid).
+Both formats reuse the captured evidence without adding a second event
+history or changing the shipped DB.
+
 ### Parser memory and debug dumps
 
 Keep the graph in Parser-owned collections, separate from the records
@@ -454,10 +483,29 @@ once, stop recording and export. The proposed commands follow the
 | --- | --- |
 | `/att graph start` | Start a fresh event history. Keep the automatic incident snapshots. |
 | `/att graph stop` | Freeze the event history for inspection. The guard stays active. |
-| `/att graph report` | Show stop counts and the first affected path in a [copyable report][report-dialog]. |
-| `/att graph export` | Open the current capture as JSON for review and copying. Without a recording, export just the incident evidence. |
-| `/att graph export saved` | Explicitly stage the same JSON for the next SavedVariables write. |
+| `/att graph report` | Show stop counts and the first affected path in a [copyable plain text report][report-dialog]. |
+| `/att graph export` | Open a detailed plain text copy of the selected capture. Include only incident evidence if recording was off. |
+| `/att graph export saved` | Stage the selected capture as UTF-8 JSON for tools at the next SavedVariables write. |
 | `/att graph clear` | Stop recording and clear trace events, incident snapshots, counters and the saved export. |
+
+#### Plain text in game
+
+Here is the short report for the [simulated callback](#a-reward-that-arrives-two-frames-later).
+The first line identifies the window and the problem. Each step
+names the relationship and its observed source.
+
+```text
+ATT MiniList | 1 cycle | request 5
+Item 7
+  Cost [ParserDB] -> Quest 42
+  Reward [GameAPI] -> Item 7 (already on this path)
+Kept the reward visible. Stopped expanding Item 7.
+```
+
+The detailed copy can add `Frames 20-22 | callback 8 | 0 events lost`
+when those events survive. Without a recording, omit timing and callback
+details. Mark any shortened path or lost events explicitly. Use typed IDs
+when names are unavailable. Do not trigger a lookup to format a report.
 
 #### Ring buffer and incident snapshots
 
@@ -492,14 +540,14 @@ even as the ring wraps. A missing parent leaves a gap in the trace.
 
 #### Copying and saving a capture
 
-Export one view at a time. Freeze the selected records before formatting
-them and use the same UTF-8 JSON for both exports. Format large exports
-in batches outside the expansion loop. Capture only diagnostic fields.
-Exclude player names, GUIDs, chat, secret values and raw API payloads
-before writing to the ring or snapshots.
+Freeze the selected records for one view before formatting. Generate
+plain text on demand and serialize JSON only on an explicit save. Do both
+outside the expansion loop, in batches for large captures. Exclude player
+names, GUIDs, chat, secret values and raw API payloads before writing to
+the ring or snapshots.
 
-Let the player inspect and share the result manually. For a large capture,
-offer a dedicated `AllTheThingsGraphDebug` [SavedVariables entry][saved-vars]
+Let the player inspect the text and decide what to share. For offline
+analysis, use a dedicated `AllTheThingsGraphDebug` [SavedVariables entry][saved-vars]
 holding just the latest explicitly saved JSON string. Leave
 [`AllTheThingsDebugData` and Session History][session-history] untouched.
 After a normal logout or UI reload, the player can extract that entry
@@ -513,7 +561,7 @@ reader must treat the saved file as data and never execute it.
 Start with the path in the incident snapshot. If the trace includes
 events, follow the parent links from the stopped branch back to the
 root. Compare the path with a dump from the same build and view to
-see where the game supplied a missing relationship.
+see which relationships the Parser already knew.
 
 ### Matching dumps and traces offline
 
@@ -538,6 +586,13 @@ zero-based and local to each file. Never join on an index, hash, event
 sequence or Lua table address. For anonymous rows, keep the local event
 and parent sequence without inventing a joinable key or edge.
 
+Separate **when an edge was observed** from **when it was knowable**.
+If the same reward appears in the dump and an API response, draw one
+arrow and cite both sources. A late callback does not turn an existing
+edge into a runtime-only edge. When the dump marks the lookup unresolved,
+report what the trace observed and leave the dump unchanged. If a dump
+is incomplete, a missing edge alone cannot establish a runtime origin.
+
 The dump can add `unresolved`, `components` and `findings`. The trace
 adds the ATT version and client build, `requests`, `events` and
 `incidents`. Keep events in execution order. Group them by request ID
@@ -549,8 +604,9 @@ or invalid references and flag the affected path.
 ### A reward that arrives two frames later
 
 Return to the [item and quest example](#when-the-game-supplies-the-last-edge).
-Here item A is item 7 and quest B is quest 42. The Parser knows the cost
-and leaves the reward unresolved. The trace shows what happened next.
+The test injects a reward into a simulated `MiniList`. Item A is item 7
+and quest B is quest 42. The Parser knows the cost and leaves the reward
+unresolved. The following events are test inputs, independent of #2808.
 
 | Frame | Event | What ATT does |
 | --- | --- | --- |
@@ -624,12 +680,68 @@ Depth zero identifies the root.
 An incident-only export omits `events`. An empty `events` array
 means tracing was enabled but no events were retained.
 
-An offline reader should show the shared Cost edge and the observed
-Game API Reward edge that closes the loop. Keep the static graph intact.
 If build metadata is missing or incompatible, flag the comparison as
 unverified and skip automatic matching. If an event is missing or the
 capture is partial, show the gap. Absence from a trace cannot establish
 that an edge is impossible.
+
+### Offline reports in Markdown and Mermaid
+
+Produce a Markdown section per finding or incident. Include the view,
+revision, evidence, path and recommended action or observed decision.
+Keep the path readable even where Mermaid is unavailable.
+
+1. For a Parser finding, follow its ordered `cycleEdges`. For an incident,
+   take the part of `pathEdges` from the repeated ancestor to its return.
+   Use intact `parentSeq` links within that request if needed.
+2. Draw only those edges and their endpoints. Omit other branches, even
+   within the same strongly connected component. Keep the full graph in
+   JSON. For example, the [self-reference](#reading-a-self-reference-in-the-dump)
+   draws only quest 42 pointing to itself. Quest 43 stays in the dump.
+3. Bound the diagram size. If the path is broken or too long, label the
+   gap and show the verified segment in text. Never invent a closing
+   arrow. With no finding or incident, emit a summary without a diagram.
+
+#### Restored Artifact in the generated database
+
+**#2808 · Retail `ae961bd` · Minilist · Detectable before export**
+
+The [crate and its contents][crate-2808], the [fragment cost][iron-2808]
+and the [quest starter and reward][quest-2808] establish this path in
+the generated DB. ATT [indexes the quest starter][starter-2808] in `qss`
+as an item cost. The path does not establish the player's event order.
+
+`itemID:87399 → itemID:117387 → currencyID:677 → itemID:89176 → questID:31793 → itemID:87399`
+
+```mermaid
+flowchart TD
+    artifact["Restored Artifact (87399)"] -->|Cost| crate["Mogu crate (117387)"]
+    crate -->|Contains| fragments["Mogu fragments (currency 677)"]
+    fragments -->|Cost| iron["Pristine Branding Iron (89176)"]
+    iron -->|Cost - qss| quest["Quest 31793"]
+    quest -->|Reward| artifact
+```
+
+**Recommended action.** Show the returning reward as a leaf. Keep the
+data for human review. Quest 31793 also grants item 79869, which plays
+no part in this loop and stays out of the diagram.
+
+#### Delayed reward in the test trace
+
+**Test `example-1` · MiniList · Request 5 · One cycle**
+
+`itemID:7 → questID:42 → itemID:7`
+
+```mermaid
+flowchart LR
+    item["Item 7"] -->|Cost - ParserDB| quest["Quest 42"]
+    quest -.->|Reward - GameAPI| item
+```
+
+**Simulated decision.** Both files contain the solid cost edge. The
+dashed reward was unresolved in the dump. Callback 8 supplied it on
+frame 22. The guard kept item 7 as a leaf, as shown in the
+[plain text report](#plain-text-in-game).
 
 ### Rollout and acceptance tests
 
@@ -666,7 +778,10 @@ conditional findings before enabling any new build failures.
 | --- | --- |
 | A cycle occurs before recording starts | The first path and stop reason survive. Repeats increase the count without retaining live objects. |
 | Events exceed the ring capacity while a callback is pending | The oldest events expire. The report keeps the first incident, counts lost events and marks any missing parent. |
-| Copy and save the same capture, then clear it | Both exports decode to the same JSON. Clearing releases trace storage and the staged export without changing Session History. |
+| Copy and save the same capture, then clear it | The plain text and saved JSON agree on the path, count, decision and any loss. Clearing releases trace storage and the staged export without changing Session History. |
+| Fetch only a quest title, then separately observe a reward already in the dump | The title adds no edge. The matched reward has one arrow with both sources and remains detectable before export. |
+| Render the #2808 path and the self-reference as separate findings | Each diagram contains only its own cycle. Item 79869 and quest 43 stay in the data and out of the diagrams. |
+| Lose part of a cycle with no intact snapshot, or find no issue | The report marks a gap without closing the loop. A clean result needs no diagram. |
 | Compare the example files after reordering the edge lists and remapping local indexes | The Cost edge still matches. The Game API reward closes the observed cycle. A different data revision prevents an automatic match. |
 
 Run runtime fixtures under Lua 5.1 in both immediate and scheduled paths.
@@ -680,6 +795,29 @@ build, ATT revision and view settings with those measurements.
 [quests-pr]: https://github.com/ATTWoWAddon/AllTheThings/pull/2844
 [artifact-issue]: https://github.com/ATTWoWAddon/AllTheThings/issues/2808
 [fill-fix]: https://github.com/ATTWoWAddon/AllTheThings/commit/965831b1313e7fdaebda3fb366a49d52176841f6
+[quest-fields]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L1893-L1900
+[quest-progress]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/Quests/Tracker.lua#L39-L62
+[tracker-log]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/Quests/Tracker.lua#L81-L108
+[tracker-next]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/Quests/Tracker.lua#L128-L177
+[debug-dialog]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/Debugger.lua#L1056-L1139
+[retail-json]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.contrib/.db/standard/.config/retail/retail.config#L6-L8
+[harvest-rewards]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.contrib/src/Blizzard%20API%20Harvester/Program.cs#L1220-L1277
+[quest-merge]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.contrib/src/Parser/Framework/Framework.Merge.cs#L751-L755
+[quest-json]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.contrib/.db/standard/00%20-%20Item%20DB/questDB.json#L11561
+[quest-title]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L149-L174
+[quest-state]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L2139-L2171
+[objective-text]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L2087-L2099
+[quest-timer]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L2041-L2052
+[world-map]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/World%20Quests.lua#L184-L214
+[world-rewards]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/World%20Quests.lua#L34-L49
+[currencies]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L3524-L3543
+[merge-rewards]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L3558-L3628
+[list-rewards]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/List.lua#L16-L29
+[popout-rewards]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Window%20Definitions.lua#L3910-L3912
+[crate-2808]: https://github.com/ATTWoWAddon/AllTheThings/blob/ae961bdc6baa23a7686ed1883475f001a18017ac/db/Standard/Categories/Professions.lua#L601-L602
+[iron-2808]: https://github.com/ATTWoWAddon/AllTheThings/blob/ae961bdc6baa23a7686ed1883475f001a18017ac/db/Standard/Categories/Craftables.lua#L6228
+[starter-2808]: https://github.com/ATTWoWAddon/AllTheThings/blob/ae961bdc6baa23a7686ed1883475f001a18017ac/src/Cache.lua#L756-L776
+[quest-2808]: https://github.com/ATTWoWAddon/AllTheThings/blob/ae961bdc6baa23a7686ed1883475f001a18017ac/db/Standard/Categories/Professions.lua#L512-L515
 [tarjan]: https://epubs.siam.org/doi/abs/10.1137/0201010
 [rewards]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L3418-L3516
 [loader]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L227-L251
