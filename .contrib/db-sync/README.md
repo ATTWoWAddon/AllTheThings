@@ -1,7 +1,7 @@
 # Commit-matched DB sync
 
-The `Parser` workflow publishes public release assets addressed by Git object
-format and full commit ID:
+DB sync looks for public release assets addressed by Git object format and
+full commit ID.
 
 - `db-<object format>-<full commit ID>.zip` contains the generated `db` files.
 - `db-<object format>-<full commit ID>.sha256` contains the file checksums.
@@ -13,13 +13,10 @@ format in the name avoids ambiguity if the repository later moves to SHA-256.
 GitHub account, verifies every file, and only then replaces the local `db`
 directory. It never commits or pushes generated files.
 
-On the default branch, every commit included in a push is built. Other branches
-build only the push tip. A maintainer can rebuild one expired commit with the
-workflow's `target_sha` manual input.
-
-Default-branch release assets are retained for 30 days. Branch-tip and manual
-rebuild assets are retained for 7 days. The authenticated Actions bundle is
-also retained for 7 days.
+The combined `Release.yml` workflow uploads `db` for Parser checks and
+`db-output` for packaging. Neither includes the per-commit checksum manifest
+required by this helper. Repositories with older commit-matched artifacts
+can still use the authenticated fallback.
 
 ## Requirements
 
