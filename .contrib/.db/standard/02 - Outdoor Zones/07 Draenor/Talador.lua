@@ -295,6 +295,10 @@ maproot(DRAENOR, TALADOR, {
 						isDaily = true,
 						_drop = { "g" },	-- Drops Polished Pet Charm
 						groups = {
+							objective(1, {	-- 0/1 Defeat Taralune
+								provider = { "n", 87125 },	-- Taralune <Grand Master Pet Tamer>
+								coord = { 49.0, 80.4, TALADOR },
+							}),
 							-- #if BEFORE 10.2.5
 							i(116415, {	-- Shiny Pet Charm
 								timeline = { REMOVED_10_2_5 },
@@ -324,12 +328,30 @@ maproot(DRAENOR, TALADOR, {
 					qg = 79392,	-- Magister Serena
 					coord = { 84.9, 30.9, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/30 Pulsating Pustule
+							provider = { "i", 111322 },	-- Pulsating Pustule
+							crs = {
+								79333,	-- Encroaching Giant
+								79335,	-- Invasive Shambler
+							},
+						}),
+					},
 				}),
 				q(34634, {	-- Creating the Ink
 					sourceQuest = 34814,	-- Making Acquaintances
 					qg = 79393,	-- Magister Krelas
 					coord = { 84.1, 30.2, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/30 Pulsating Pustule
+							provider = { "i", 111322 },	-- Pulsating Pustule
+							crs = {
+								79333,	-- Encroaching Giant
+								79335,	-- Invasive Shambler
+							},
+						}),
+					},
 				}),
 				q(34913, {	-- Dropping In
 					sourceQuest = 34908,	-- The Foot of the Fortress
@@ -360,12 +382,24 @@ maproot(DRAENOR, TALADOR, {
 					qg = 79392,	-- Magister Serena
 					coord = { 84.9, 30.9, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/3 Slumbering Protectors pruned
+							provider = { "n", 79330 },	-- Slumbering Protector
+							coord = { 82.2, 31.6, TALADOR },
+						}),
+					},
 				}),
 				q(34635, {	-- Forming the Scroll
 					sourceQuest = 34814,	-- Making Acquaintances
 					qg = 79393,	-- Magister Krelas
 					coord = { 84.1, 30.2, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/3 Slumbering Protectors pruned
+							provider = { "n", 79330 },	-- Slumbering Protector
+							coord = { 82.2, 31.6, TALADOR },
+						}),
+					},
 				}),
 				q(34619, {	-- Gathering the Spark
 					sourceQuest = 34815,	-- Making Acquaintances
@@ -430,12 +464,24 @@ maproot(DRAENOR, TALADOR, {
 					qg = 80608,	-- Magister Serena
 					coord = { 69.9, 69.4, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Astral Ward destroyed
+							provider = { "o", 230960 },	-- Astral Ward
+							coord = { 70.1, 72.2, TALADOR },
+						}),
+					},
 				}),
 				q(34889, {	-- Orbs of Power
 					sourceQuest = 34879,	-- Dropping In
 					qg = 80390,	-- Magister Krelas
 					coord = { 68.3, 70.3, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Astral Ward destroyed
+							provider = { "o", 230960 },	-- Astral Ward
+							coord = { 70.1, 72.2, TALADOR },
+						}),
+					},
 				}),
 				q(34912, {	-- The Final Step
 					sourceQuests = {
@@ -446,7 +492,15 @@ maproot(DRAENOR, TALADOR, {
 					qg = 80608,	-- Magister Serena
 					coord = { 68.0, 80.0, TALADOR },
 					races = ALLIANCE_ONLY,
+					qi = 112543,	-- Scroll of Mass Teleportation (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Witch Lord Morkurk slain
+							provider = { "n", 80335 },	-- Witch Lord Morkurk
+							coord = { 64.2, 81.8, TALADOR },
+						}),
+						objective(2, {	-- 0/1 Arcane Nexus
+							provider = { "i", 112196 },	-- Arcane Nexus
+						}),
 						i(112521),	-- Auchenai Keeper Hood
 						i(112522),	-- Sha'tari Deadeye Helm
 						i(112520),	-- Sha'tari Keeper Helm
@@ -462,7 +516,15 @@ maproot(DRAENOR, TALADOR, {
 					qg = 80389,	-- Kirin Tor Magus (Magister Krelas)
 					coord = { 68.0, 80.0, TALADOR },
 					races = HORDE_ONLY,
+					qi = 112542,	-- Scroll of Mass Teleportation (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Witch Lord Morkurk slain
+							provider = { "n", 80335 },	-- Witch Lord Morkurk
+							coord = { 64.2, 81.8, TALADOR },
+						}),
+						objective(2, {	-- 0/1 Arcane Nexus
+							provider = { "i", 112196 },	-- Arcane Nexus
+						}),
 						i(112521),	-- Auchenai Keeper Hood
 						i(112522),	-- Sha'tari Deadeye Helm
 						i(112520),	-- Sha'tari Keeper Helm
@@ -486,24 +548,78 @@ maproot(DRAENOR, TALADOR, {
 					qg = 80608,	-- Magister Serena
 					coord = { 69.9, 69.4, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Vizier Vorgorsh slain
+							provider = { "n", 80294 },	-- Vizier Vorgorsh <Gordali Council>
+							coord = { 68.6, 82.6, TALADOR },
+						}),
+						objective(2, {	-- 0/1 Vizier Zulmork slain
+							provider = { "n", 80292 },	-- Vizier Zulmork <Gordali Council>
+							coord = { 67.0, 77.2, TALADOR },
+						}),
+						objective(3, {	-- 0/1 Vizier Cromaug slain
+							provider = { "n", 80295 },	-- Vizier Cromaug <Gordali Council>
+							coord = { 66.2, 80.8, TALADOR },
+						}),
+					},
 				}),
 				q(34888, {	-- Vicious Viziers
 					sourceQuest = 34879,	-- Dropping In
 					qg = 80390,	-- Magister Krelas
 					coord = { 68.3, 70.3, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Vizier Vorgorsh slain
+							provider = { "n", 80294 },	-- Vizier Vorgorsh <Gordali Council>
+							coord = { 68.6, 82.6, TALADOR },
+						}),
+						objective(2, {	-- 0/1 Vizier Zulmork slain
+							provider = { "n", 80292 },	-- Vizier Zulmork <Gordali Council>
+							coord = { 67.0, 77.2, TALADOR },
+						}),
+						objective(3, {	-- 0/1 Vizier Cromaug slain
+							provider = { "n", 80295 },	-- Vizier Cromaug <Gordali Council>
+							coord = { 66.2, 80.8, TALADOR },
+						}),
+					},
 				}),
 				q(34909, {	-- While We're in the Neighborhood
 					sourceQuest = 34913,	-- Dropping In
 					qg = 80608,	-- Magister Serena
 					coord = { 69.9, 69.4, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/8 Gordunni Runebeads
+							provider = { "i", 112088 },	-- Gordunni Runebeads
+							crs = {
+								79231,	-- Gordunni Basher
+								79234,	-- Gordunni Cleaver
+								80292,	-- Vizier Zulmork <Gordali Council>
+								80294,	-- Vizier Vorgorsh <Gordali Council>
+								80295,	-- Vizier Cromaug <Gordali Council>
+								81764,	-- Gordunni Warcrier
+							},
+						}),
+					},
 				}),
 				q(34887, {	-- While We're in the Neighborhood
 					sourceQuest = 34879,	-- Dropping In
 					qg = 80390,	-- Magister Krelas
 					coord = { 68.3, 70.3, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/8 Gordunni Runebeads
+							provider = { "i", 112088 },	-- Gordunni Runebeads
+							crs = {
+								79231,	-- Gordunni Basher
+								79234,	-- Gordunni Cleaver
+								80292,	-- Vizier Zulmork <Gordali Council>
+								80294,	-- Vizier Vorgorsh <Gordali Council>
+								80295,	-- Vizier Cromaug <Gordali Council>
+								81764,	-- Gordunni Warcrier
+							},
+						}),
+					},
 				}),
 				n(BONUS_OBJECTIVES, {
 					q(37421, {	-- Kuuro's Claim
@@ -512,6 +628,24 @@ maproot(DRAENOR, TALADOR, {
 							34566,	-- At Your Command (H)
 						},
 						coord = { 75.1, 23.4, TALADOR },
+						groups = {
+							objective(1, {	-- 0/8 Goren slain
+								providers = {
+									{ "n", 79190 },	-- Glowgullet Devourer
+									{ "n", 80013 },	-- Glowgullet Shardshedder
+									{ "n", 80345 },	-- Furious Glowgullet
+								},
+								coords = {
+									{ 75.6, 21.8, TALADOR },
+									{ 76.4, 19.0, TALADOR },
+									{ 74.2, 23.6, TALADOR },
+								},
+							}),
+							objective(2, {	-- 0/6 Iridium Geode slain
+								provider = { "n", 80072 },	-- Iridium Geode
+								coord = { 75.6, 20.8, TALADOR },
+							}),
+						},
 					}),
 				}),
 			}),
@@ -521,38 +655,72 @@ maproot(DRAENOR, TALADOR, {
 					qg = 80968,	-- Miall
 					coord = { 69.8, 20.7, TALADOR },
 					races = ALLIANCE_ONLY,
-					groups = { follower(155) },	-- Miall
+					groups = {
+						objective(1, {	-- 0/1 Emergency Rocket Pack
+							provider = { "i", 112307 },	-- Emergency Rocket Pack
+						}),
+						follower(155),	-- Miall
+					},
 				}),
 				q(34972, {	-- Armor Up
 					sourceQuest = 34971,	-- The Only Way to Travel
 					qg = 80623,	-- Morketh Bladehowl
 					coord = { 71.2, 29.9, TALADOR },
 					races = HORDE_ONLY,
-					groups = { follower(155) },	-- Morketh Bladehowl
+					groups = {
+						objective(1, {	-- 0/1 Emergency Rocket Pack
+							provider = { "i", 112307 },	-- Emergency Rocket Pack
+						}),
+						follower(155),	-- Morketh Bladehowl
+					},
 				}),
 				q(34976, {	-- Dropping Bombs
 					sourceQuest = 34578,	-- Going to the Gordunni
 					qg = 80627,	-- Miall
 					coord = { 62.5, 67.8, TALADOR },
 					races = ALLIANCE_ONLY,
+					qi = 112091,	-- Smoke Grenade (PQI!)
+					groups = {
+						objective(4, {	-- 0/1 Use Grappling Hook
+							provider = { "o", 230950 },	-- Grappling Hook and rope
+							coord = { 69.0, 69.1, TALADOR },
+						}),
+					},
 				}),
 				q(34840, {	-- Dropping Bombs
 					sourceQuest = 34837,	-- Going to the Gordunni
 					qg = 80229,	-- Morketh Bladehowl
 					coord = { 62.1, 69.2, TALADOR },
 					races = HORDE_ONLY,
+					qi = 112091,	-- Smoke Grenade (PQI!)
+					groups = {
+						objective(4, {	-- 0/1 Use Grappling Hook
+							provider = { "o", 230949 },	-- Grappling Hook and rope
+							coord = { 68.7, 69.6, TALADOR },
+						}),
+					},
 				}),
 				q(34624, {	-- Gas Guzzlers
 					sourceQuest = 35045,	-- In Ared's Memory
 					qg = 79329,	-- Miall
 					coord = { 70.1, 20.1, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Goren Gas Samples Obtained
+							provider = { "i", 111910 },	-- Goren Gas Extractor
+						}),
+					},
 				}),
 				q(34579, {	-- Gas Guzzlers
 					sourceQuest = 35102,	-- Unleashed Steel
 					qg = 79356,	-- Morketh Bladehowl
 					coord = { 70.8, 30.4, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Goren Gas Samples Obtained
+							provider = { "i", 111910 },	-- Goren Gas Extractor
+						}),
+					},
 				}),
 				q(34578, {	-- Going to the Gordunni
 					sourceQuests = {
@@ -579,66 +747,154 @@ maproot(DRAENOR, TALADOR, {
 					qg = 79159,	-- Apprentice Miall
 					coord = { 69.2, 19.2, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Meet with Miall at the Armory
+							provider = { "n", 79329 },	-- Miall <Master Armourer>
+							coord = { 70.0, 20.0, TALADOR },
+						}),
+					},
 				}),
 				q(34573, {	-- Iridium Recovery
 					sourceQuest = 35045,	-- In Ared's Memory
 					qg = 79329,	-- Miall
 					coord = { 70.1, 20.1, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/8 Iridium Dust
+							provider = { "i", 110898 },	-- Iridium Dust
+							coord = { 75.6, 20.8, TALADOR },
+							cr = 80072,	-- Iridium Geode
+						}),
+					},
 				}),
 				q(34576, {	-- Iridium Recovery
 					sourceQuest = 35102,	-- Unleashed Steel
 					qg = 79356,	-- Morketh Bladehowl
 					coord = { 70.8, 30.4, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/8 Iridium Dust
+							provider = { "i", 110898 },	-- Iridium Dust
+							coord = { 75.6, 20.8, TALADOR },
+							cr = 80072,	-- Iridium Geode
+						}),
+					},
 				}),
 				q(34571, {	-- Out of Jovite
 					sourceQuest = 35045,	-- In Ared's Memory
 					qg = 79329,	-- Miall
 					coord = { 70.1, 20.1, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/12 Jovite Ore
+							provider = { "i", 111906 },	-- Jovite Ore
+						}),
+					},
 				}),
 				q(34577, {	-- Out of Jovite
 					sourceQuest = 35102,	-- Unleashed Steel
 					qg = 79356,	-- Morketh Bladehowl
 					coord = { 70.8, 30.4, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/12 Jovite Ore
+							provider = { "i", 111906 },	-- Jovite Ore
+						}),
+					},
 				}),
 				q(34978, {	-- Prized Repossessions
 					sourceQuest = 34976,	-- Dropping Bombs
 					qg = 80628,	-- Miall
 					coord = { 69.9, 69.8, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Shattrath Guardian Mace
+							provider = { "i", 112504 },	-- Shattrath Guardian Mace
+							crs = {
+								79231,	-- Gordunni Basher
+								79234,	-- Gordunni Cleaver
+								81764,	-- Gordunni Warcrier
+							},
+						}),
+					},
 				}),
 				q(34858, {	-- Prized Repossessions
 					sourceQuest = 34840,	-- Dropping Bombs
 					qg = 80341,	-- Morketh Bladehowl
 					coord = { 62.1, 69.2, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Gordunni "Toothpick"
+							provider = { "i", 112006 },	-- Gordunni "Toothpick"
+							crs = {
+								79231,	-- Gordunni Basher
+								79234,	-- Gordunni Cleaver
+								81764,	-- Gordunni Warcrier
+							},
+						}),
+					},
 				}),
 				q(34979, {	-- Punching Through
 					sourceQuest = 34976,	-- Dropping Bombs
 					qg = 80628,	-- Miall
 					coord = { 69.9, 69.8, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Vizier Vorgorsh slain
+							provider = { "n", 80294 },	-- Vizier Vorgorsh <Gordali Council>
+							coord = { 68.6, 82.6, TALADOR },
+						}),
+						objective(2, {	-- 0/1 Vizier Zulmork slain
+							provider = { "n", 80292 },	-- Vizier Zulmork <Gordali Council>
+							coord = { 67.0, 77.2, TALADOR },
+						}),
+						objective(3, {	-- 0/1 Vizier Cromaug slain
+							provider = { "n", 80295 },	-- Vizier Cromaug <Gordali Council>
+							coord = { 66.2, 80.8, TALADOR },
+						}),
+					},
 				}),
 				q(34855, {	-- Punching Through
 					sourceQuest = 34840,	-- Dropping Bombs
 					qg = 80341,	-- Morketh Bladehowl
 					coord = { 62.1, 69.2, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Vizier Vorgorsh slain
+							provider = { "n", 80294 },	-- Vizier Vorgorsh <Gordali Council>
+							coord = { 68.6, 82.6, TALADOR },
+						}),
+						objective(2, {	-- 0/1 Vizier Zulmork slain
+							provider = { "n", 80292 },	-- Vizier Zulmork <Gordali Council>
+							coord = { 67.0, 77.2, TALADOR },
+						}),
+						objective(3, {	-- 0/1 Vizier Cromaug slain
+							provider = { "n", 80295 },	-- Vizier Cromaug <Gordali Council>
+							coord = { 66.2, 80.8, TALADOR },
+						}),
+					},
 				}),
 				q(34977, {	-- Supply Recovery
 					sourceQuest = 34976,	-- Dropping Bombs
 					qg = 80628,	-- Miall
 					coord = { 69.9, 69.8, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Iron Horde Shipments Obtained
+							provider = { "n", 80957 },	-- Iron Horde Shipment
+						}),
+					},
 				}),
 				q(34860, {	-- Supply Recovery
 					sourceQuest = 34840,	-- Dropping Bombs
 					qg = 80341,	-- Morketh Bladehowl
 					coord = { 62.1, 69.2, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Iron Horde Shipments Obtained
+							provider = { "n", 80323 },	-- Iron Horde Shipment
+						}),
+					},
 				}),
 				q(34980, {	-- The Lord of the Gordunni
 					sourceQuests = {
@@ -649,7 +905,12 @@ maproot(DRAENOR, TALADOR, {
 					qg = 80632,	-- Miall
 					coord = { 67.9, 80.0, TALADOR },
 					races = ALLIANCE_ONLY,
+					qi = 112307,	-- Emergency Rocket Pack (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Witch Lord Morkurk slain
+							provider = { "n", 80335 },	-- Witch Lord Morkurk
+							coord = { 64.2, 81.8, TALADOR },
+						}),
 						i(112521),	-- Auchenai Keeper Hood
 						i(112522),	-- Sha'tari Deadeye Helm
 						i(112520),	-- Sha'tari Keeper Helm
@@ -664,7 +925,17 @@ maproot(DRAENOR, TALADOR, {
 					},
 					qg = 80341,	-- Morketh Bladehowl
 					races = HORDE_ONLY,
+					qi = 112307,	-- Emergency Rocket Pack (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Witch Lord Morkurk slain
+							provider = { "n", 80335 },	-- Witch Lord Morkurk
+							coord = { 64.2, 81.8, TALADOR },
+						}),
+						objective(2, {	-- 0/1 Fury of the Forge
+							provider = { "i", 112308 },	-- Fury of the Forge
+							coord = { 64.2, 81.8, TALADOR },
+							cr = 80335,	-- Witch Lord Morkurk
+						}),
 						i(112521),	-- Auchenai Keeper Hood
 						i(112522),	-- Sha'tari Deadeye Helm
 						i(112520),	-- Sha'tari Keeper Helm
@@ -676,12 +947,22 @@ maproot(DRAENOR, TALADOR, {
 					qg = 80630,	-- Miall
 					coord = { 64.5, 81.7, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Emergency Rocket Pack
+							provider = { "i", 112307 },	-- Emergency Rocket Pack
+						}),
+					},
 				}),
 				q(34971, {	-- The Only Way to Travel
 					sourceQuest = 34870,	-- The Lord of the Gordunni
 					qg = 80342,	-- Morketh Bladehowl
 					coord = { 64.4, 81.6, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Emergency Rocket Pack
+							provider = { "i", 112307 },	-- Emergency Rocket Pack
+						}),
+					},
 				}),
 				q(34569, {	-- The Quarry Quandary
 					sourceQuest = 34566,	-- At Your Command
@@ -694,12 +975,24 @@ maproot(DRAENOR, TALADOR, {
 					qg = 79133,	-- Foreman Eksos
 					coord = { 69.8, 20.8, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Master Smith Ared Found
+							provider = { "n", 79160 },	-- Master Smith Ared
+							coord = { 69.2, 19.2, TALADOR },
+						}),
+					},
 				}),
 				q(35102, {	-- Unleashed Steel
 					sourceQuest = 34569,	-- The Quarry Quandary
 					qg = 79210,	-- Morketh Bladehowl
 					coord = { 71.8, 29.4, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Follow Morketh to the Armory
+							provider = { "n", 79356 },	-- Morketh Bladehowl <Master Armourer>
+							coord = { 70.8, 30.4, TALADOR },
+						}),
+					},
 				}),
 				n(BONUS_OBJECTIVES, {
 					q(37422, {	-- Zangarra
@@ -708,6 +1001,16 @@ maproot(DRAENOR, TALADOR, {
 							34566,	-- At Your Command (H)
 						},
 						coord = { 83.4, 28.6, TALADOR },
+						groups = {
+							objective(1, {	-- 0/6 Invasive Shambler slain
+								provider = { "n", 79335 },	-- Invasive Shambler
+								coord = { 83.0, 31.6, TALADOR },
+							}),
+							objective(2, {	-- 0/1 Encroaching Giant slain
+								provider = { "n", 79333 },	-- Encroaching Giant
+								coord = { 84.0, 29.8, TALADOR },
+							}),
+						},
 					}),
 				}),
 			}),
@@ -716,7 +1019,19 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 61.3, 54.4, TALADOR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					o_repeated({
+					objective(1, {	-- 0/6 Prowler Blood
+						provider = { "i", 111847 },	-- Prowler Blood
+						crs = {
+							79703,	-- Ridge Prowler
+							79705,	-- Young Ridge Prowler
+						},
+					}),
+					objective(2, {	-- 0/6 Snapdragon Frond
+						providers = {
+							{ "i", 111845 },	-- Snapdragon Frond
+							{ "o", 230820 },	-- Snapdragon
+							{ "o", 230821 },	-- Snapdragon
+						},
 						coords = {
 							{ 55.3, 49.8, TALADOR },
 							{ 56.0, 48.3, TALADOR },
@@ -737,10 +1052,12 @@ maproot(DRAENOR, TALADOR, {
 							{ 61.4, 58.0, TALADOR },
 							{ 61.5, 57.1, TALADOR },
 						},
-						groups = {
-							i(111845),	-- Snapdragon Frond (QI!)
-							o(230820),	-- Snapdragon
-							o(230821),	-- Snapdragon
+					}),
+					objective(3, {	-- 0/1 Riverhopper Eye
+						provider = { "i", 111846 },	-- Riverhopper Eye
+						crs = {
+							78671,	-- Palebelly Croaker
+							78673,	-- Noxious Riverhopper
 						},
 					}),
 				},
@@ -750,7 +1067,19 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 61.3, 54.4, TALADOR },
 				races = HORDE_ONLY,
 				groups = {
-					o_repeated({
+					objective(1, {	-- 0/6 Prowler Blood
+						provider = { "i", 111847 },	-- Prowler Blood
+						crs = {
+							79703,	-- Ridge Prowler
+							79705,	-- Young Ridge Prowler
+						},
+					}),
+					objective(2, {	-- 0/6 Snapdragon Frond
+						providers = {
+							{ "i", 111845 },	-- Snapdragon Frond
+							{ "o", 230820 },	-- Snapdragon
+							{ "o", 230821 },	-- Snapdragon
+						},
 						coords = {
 							{ 55.3, 49.8, TALADOR },
 							{ 56.0, 48.3, TALADOR },
@@ -771,10 +1100,12 @@ maproot(DRAENOR, TALADOR, {
 							{ 61.4, 58.0, TALADOR },
 							{ 61.5, 57.1, TALADOR },
 						},
-						groups = {
-							i(111845),	-- Snapdragon Frond (QI!)
-							o(230820),	-- Snapdragon
-							o(230821),	-- Snapdragon
+					}),
+					objective(3, {	-- 0/1 Riverhopper Eye
+						provider = { "i", 111846 },	-- Riverhopper Eye
+						crs = {
+							78671,	-- Palebelly Croaker
+							78673,	-- Noxious Riverhopper
 						},
 					}),
 				},
@@ -807,6 +1138,13 @@ maproot(DRAENOR, TALADOR, {
 				qg = 78515,	-- Manduil Skycaller
 				coord = { 51.6, 50.5, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Crystal Giant Heart
+						provider = { "i", 110418 },	-- Crystal Giant Heart
+						coord = { 54.0, 50.0, TALADOR },
+						cr = 78372,	-- An'dure the Awakened
+					}),
+				},
 			}),
 			q(34415, {	-- An'dure The Giant
 				sourceQuests = {
@@ -816,34 +1154,88 @@ maproot(DRAENOR, TALADOR, {
 				qg = 78513,	-- Archmage Elandra
 				coord = { 51.6, 50.5, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Crystal Giant Heart
+						provider = { "i", 110418 },	-- Crystal Giant Heart
+						coord = { 54.0, 50.0, TALADOR },
+						cr = 78372,	-- An'dure the Awakened
+					}),
+				},
 			}),
 			q(33944, {	-- And the Elekk Too?!
 				provider = { "o", 226987 },	-- Ricky
 				coord = { 30.9, 70.8, TALADOR },
+				groups = {
+					objective(1, {	-- 0/1 Ricky (Provided)
+						provider = { "i", 108747 },	-- Ricky (Provided)
+					}),
+				},
 			}),
 			q(33967, {	-- Antivenin
 				sourceQuest = 34452,	-- Light's Rest
 				qg = 78028,	-- Soulbinder Tuulani
 				coord = { 57.2, 76.9, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/9 Deathweb Fang
+						provider = { "i", 109744 },	-- Deathweb Fang
+						crs = {
+							75258,	-- Deathweb Hatchling
+							75273,	-- Deathweb Crawler
+							76947,	-- Deathweb Egg Tender
+						},
+					}),
+				},
 			}),
 			q(33971, {	-- Antivenin
 				sourceQuest = 34451,	-- Sunsworn Camp
 				qg = 78028,	-- Soulbinder Tuulani
 				coord = { 60.9, 72.5, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/9 Deathweb Fang
+						provider = { "i", 109744 },	-- Deathweb Fang
+						crs = {
+							75258,	-- Deathweb Hatchling
+							75273,	-- Deathweb Crawler
+							76947,	-- Deathweb Egg Tender
+						},
+					}),
+				},
 			}),
 			q(34403, {	-- Arcane Essence
 				sourceQuest = 34399,	-- Trouble In The Mine
 				qg = 78513,	-- Archmage Elandra
 				coord = { 51.6, 50.5, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Arcane Essence
+						provider = { "i", 110390 },	-- Arcane Essence
+						crs = {
+							78326,	-- Arcane Wraith
+							78327,	-- Crystal Rager
+							78451,	-- Arcane Wraith
+							78452,	-- Crystal Rager
+						},
+					}),
+				},
 			}),
 			q(34401, {	-- Arcane Essence
 				sourceQuest = 34399,	-- Trouble In The Mine
 				qg = 78515,	-- Manduil Skycaller
 				coord = { 51.6, 50.5, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Arcane Essence
+						provider = { "i", 110390 },	-- Arcane Essence
+						crs = {
+							78326,	-- Arcane Wraith
+							78327,	-- Crystal Rager
+							78451,	-- Arcane Wraith
+							78452,	-- Crystal Rager
+						},
+					}),
+				},
 			}),
 			q(33874, {	-- Aruumel's Rest
 				sourceQuests = {
@@ -852,7 +1244,12 @@ maproot(DRAENOR, TALADOR, {
 				},
 				qg = 76665,	-- Seer Malune
 				coord = { 65.4, 50.7, TALADOR },
+				qi = 108749,	-- Elixir of Memories (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Aruumel slain
+						provider = { "n", 76824 },	-- Aruumel
+						coord = { 68.8, 55.2, TALADOR },
+					}),
 					i(113033),	-- Auchenai Keeper Handwraps
 					i(113032),	-- Sha'tari Deadeye Mitts
 					i(113034),	-- Sha'tari Keeper Gauntlets
@@ -883,6 +1280,12 @@ maproot(DRAENOR, TALADOR, {
 				qg = 79133,	-- Foreman Eksos
 				coord = { 69.8, 20.8, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Use the Drafting Table
+						provider = { "o", 230665 },	-- Drafting Table
+						coord = { 69.8, 20.7, TALADOR },
+					}),
+				},
 			}),
 			q(34566, {	-- At Your Command
 				sourceQuests = {
@@ -895,6 +1298,12 @@ maproot(DRAENOR, TALADOR, {
 				qg = 79176,	-- Foreman Grobash
 				coord = { 71.0, 29.7, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Use the Drafting Table
+						provider = { "o", 231231 },	-- Drafting Table
+						coord = { 71.1, 29.9, TALADOR },
+					}),
+				},
 			}),
 			q(33761, {	-- Barum's Notes
 				icon = 442732,
@@ -907,6 +1316,23 @@ maproot(DRAENOR, TALADOR, {
 				},
 				provider = { "o", 225778 },	-- Barum's Notes
 				coord = { 76.2, 42.7, TALADOR },
+				groups = {
+					objective(1, {	-- 0/1 Honed Crystal tested
+						provider = { "o", 225773 },	-- Honed Crystal
+						coord = { 76.6, 42.6, TALADOR },
+					}),
+					objective(2, {	-- 0/1 Polished Crystal tested
+						provider = { "o", 225774 },	-- Polished Crystal
+						coord = { 76.3, 42.8, TALADOR },
+					}),
+					objective(3, {	-- 0/1 Harmonic Crystal tested
+						provider = { "o", 225776 },	-- Harmonic Crystal
+						coord = { 75.7, 44.0, TALADOR },
+					}),
+					objective(4, {	-- 0/1 Barum's Notes (Provided)
+						provider = { "i", 107923 },	-- Barum's Notes (Provided)
+					}),
+				},
 			}),
 			q(34164, {	-- Book Burning
 				sourceQuests = {
@@ -916,18 +1342,67 @@ maproot(DRAENOR, TALADOR, {
 				},
 				qg = 77629,	-- Kor'thos Dawnfury
 				coord = { 34.0, 73.9, TALADOR },
+				groups = {
+					objective(2, {	-- 0/3 Shadow Council Spellbook
+						provider = { "i", 109259 },	-- Shadow Council Spellbook
+						crs = {
+							77548,	-- Shadowborne Dementor <Shadow Council>
+							79187,	-- Shadowborne Dementor <Shadow Council>
+						},
+					}),
+				},
 			}),
 			q(34097, {	-- Born to Shred
 				sourceQuest = 34096,	-- An Eye for a Spy
 				qg = 75874,	-- Thaelin Darkanvil
 				coord = { 63.0, 26.1, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Take control of the Iron Shredder
+						provider = { "n", 75942 },	-- Iron Shredder Prototype
+					}),
+					objective(2, {	-- 0/100 Iron Horde slain in Tuurem
+						providers = {
+							{ "n", 75943 },	-- Grom'kar Deadeye
+							{ "n", 75946 },	-- Grom'kar Shadowblade
+							{ "n", 75949 },	-- Iron Darkcaster
+							{ "n", 83638 },	-- Grom'kar Grimshot
+							{ "n", 75944 },	-- Iron Brute
+							{ "n", 75947 },	-- Grom'kar Grimshot
+							{ "n", 77066 },	-- Fireblade Invoker
+							{ "n", 83805 },	-- Grom'kar Grimshot
+							{ "n", 75945 },	-- Burning Blademaster
+							{ "n", 75948 },	-- Grom'kar Vanguard
+							{ "n", 77203 },	-- Grom'kar Grimshot
+						},
+					}),
+				},
 			}),
 			q(33729, {	-- Born to Shred
 				sourceQuest = 33728,	-- An Eye for a Spy
 				qg = 75941,	-- Gazlowe
 				coord = { 55.6, 41.1, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Take control of the Iron Shredder
+						provider = { "n", 75942 },	-- Iron Shredder Prototype
+					}),
+					objective(2, {	-- 0/100 Iron Horde slain in Tuurem
+						providers = {
+							{ "n", 75943 },	-- Grom'kar Deadeye
+							{ "n", 75946 },	-- Grom'kar Shadowblade
+							{ "n", 75949 },	-- Iron Darkcaster
+							{ "n", 83638 },	-- Grom'kar Grimshot
+							{ "n", 75944 },	-- Iron Brute
+							{ "n", 75947 },	-- Grom'kar Grimshot
+							{ "n", 77066 },	-- Fireblade Invoker
+							{ "n", 83805 },	-- Grom'kar Grimshot
+							{ "n", 75945 },	-- Burning Blademaster
+							{ "n", 75948 },	-- Grom'kar Vanguard
+							{ "n", 77203 },	-- Grom'kar Grimshot
+						},
+					}),
+				},
 			}),
 			q(33740, {	-- Burning Sky
 				sourceQuests = {
@@ -937,12 +1412,38 @@ maproot(DRAENOR, TALADOR, {
 				},
 				qg = 75896,	-- Crystal-Shaper Barum
 				coord = { 73.0, 38.7, TALADOR },
+				groups = {
+					objective(1, {	-- 0/12 Adherent Invaders slain
+						providers = {
+							{ "n", 75283 },	-- Adherent Wing-Guard
+							{ "n", 75290 },	-- Adherent Squallbringer
+							{ "n", 85434 },	-- Adherent Sun-Caller
+						},
+						coords = {
+							{ 79.8, 34.6, TALADOR },
+							{ 76.2, 42.6, TALADOR },
+							{ 75.0, 36.0, TALADOR },
+						},
+					}),
+				},
 			}),
 			q(34406, {	-- Caught In The Chaos
 				sourceQuest = 34399,	-- Trouble In The Mine
 				qg = 78513,	-- Archmage Elandra
 				coord = { 51.6, 50.5, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Injured Miners Saved
+						providers = {
+							{ "n", 78451 },	-- Arcane Wraith
+							{ "n", 78452 },	-- Crystal Rager
+						},
+						coords = {
+							{ 52.6, 48.2, TALADOR },
+							{ 51.8, 48.4, TALADOR },
+						},
+					}),
+				},
 			}),
 			q(34326, {	-- Changing the Tide
 				sourceQuest = 33976,	-- The Final Piece
@@ -953,11 +1454,25 @@ maproot(DRAENOR, TALADOR, {
 				qg = 79870,	-- Ziz Fizziks
 				coord = { 64.2, 47.7, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Zapper Sac
+						provider = { "i", 111637 },	-- Zapper Sac
+						coord = { 62.0, 48.0, TALADOR },
+						cr = 79636,	-- Lakebottom Zapper
+					}),
+				},
 			}),
 			q(34761, {	-- Clear!
 				qg = 79901,	-- Torben Zapblast
 				coord = { 62.8, 50.3, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Zapper Sac
+						provider = { "i", 111637 },	-- Zapper Sac
+						coord = { 62.0, 48.0, TALADOR },
+						cr = 79636,	-- Lakebottom Zapper
+					}),
+				},
 			}),
 			q(34707, {	-- Come Together
 				sourceQuest = 34154,	-- Destination: Unknown
@@ -976,13 +1491,21 @@ maproot(DRAENOR, TALADOR, {
 				qg = 78515,	-- Manduil Skycaller
 				coord = { 51.6, 50.5, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Unrefined Power Crystals
+						provider = { "i", 110391 },	-- Unrefined Power Crystals
+					}),
+				},
 			}),
 			q(33873, {	-- Cure of Aruunem
 				qg = 76665,	-- Seer Malune
 				coord = { 65.4, 50.7, TALADOR },
 				groups = {
-					o(226888, {	-- Aruunem Berry Bush
-						i(108655),	-- Aruunem Berries (QI!)
+					objective(1, {	-- 0/60 Aruunem Berries
+						providers = {
+							{ "i", 108655 },	-- Aruunem Berries
+							{ "o", 226888 },	-- Aruunem Berry Bush
+						},
 					}),
 				},
 			}),
@@ -995,6 +1518,16 @@ maproot(DRAENOR, TALADOR, {
 				provider = { "o", 225726 },	-- Iron Shredder Decommission Orders
 				coord = { 61.7, 27.5, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Engineer Trak slain
+						provider = { "n", 77387 },	-- Engineer Trak
+						coord = { 63.0, 23.6, TALADOR },
+					}),
+					objective(2, {	-- 0/1 Decommissioned Iron Shredder Stolen
+						provider = { "n", 75809 },	-- Decommissioned Iron Shredder
+						coord = { 63.0, 23.6, TALADOR },
+					}),
+				},
 			}),
 			q(33720, {	-- Decommissioned Mission
 				icon = 894222,
@@ -1005,11 +1538,35 @@ maproot(DRAENOR, TALADOR, {
 				provider = { "o", 225726 },	-- Iron Shredder Decommission Orders
 				coord = { 59.9, 16.4, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Engineer Draxen slain
+						provider = { "n", 76791 },	-- Engineer Draxen
+						coord = { 63.0, 14.4, TALADOR },
+					}),
+					objective(2, {	-- 0/1 Decommissioned Iron Shredder Stolen
+						provider = { "n", 75809 },	-- Decommissioned Iron Shredder
+						coord = { 63.0, 23.6, TALADOR },
+					}),
+				},
 			}),
 			q(34092, {	-- Desperate Measures
 				sourceQuest = 34326,	-- TODO: Changing the Tide (verify if "Never Forget" and "Payback" are also needed)
 				qg = 77799,	-- Restalaan
 				coord = { 43.4, 75.9, TALADOR },
+				groups = {
+					objective(1, {	-- 0/1 Ango'rosh Spellbook
+						provider = { "i", 109163 },	-- Ango'rosh Spellbook
+						coord = { 39.6, 83.4, TALADOR },
+						cr = 77350,	-- Mok'war the Terrible
+					}),
+					objective(2, {	-- 0/1 Grimoire of Binding
+						provider = { "i", 109162 },	-- Grimoire of Binding
+						crs = {
+							77349,	-- Dur'gol the Ruthless
+							77350,	-- Mok'war the Terrible
+						},
+					}),
+				},
 			}),
 			q(34154, {	-- Destination: Unknown
 				sourceQuest = 34157,	-- Into the Heart of Madness
@@ -1017,6 +1574,9 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 31.2, 73.6, TALADOR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Mongrethod slain
+						provider = { "n", 77579 },	-- Mongrethod <Destroyer of Xandros>
+					}),
 					i(113015),	-- Auchenai Preserver's Loop
 					i(119069),	-- Auchenai Protector's Seal
 					i(119061),	-- Auchenai Soultender's Ring
@@ -1030,6 +1590,9 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 31.2, 73.6, TALADOR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Mongrethod slain
+						provider = { "n", 77579 },	-- Mongrethod <Destroyer of Xandros>
+					}),
 					i(113015),	-- Auchenai Preserver's Loop
 					i(119069),	-- Auchenai Protector's Seal
 					i(119061),	-- Auchenai Soultender's Ring
@@ -1047,12 +1610,24 @@ maproot(DRAENOR, TALADOR, {
 				sourceQuestNumRequired = 1,
 				qg = 78482,	-- Vindicator Nobundo
 				coord = { 56.7, 65.8, TALADOR },
+				groups = {
+					objective(1, {	-- 0/4 Burning Resonator destroyed
+						provider = { "o", 229139 },	-- Burning Resonator
+						coord = { 56.4, 63.2, TALADOR },
+					}),
+				},
 			}),
 			q(34959, {	-- Dreadpiston
 				sourceQuest = 34088,	-- Too Many Irons in the Fire
 				qg = 75803,	-- Vindicator Maraad
 				coord = { 63.0, 25.8, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Dreadpiston slain
+						provider = { "n", 80576 },	-- Dreadpiston
+						coord = { 56.4, 27.4, TALADOR },
+					}),
+				},
 			}),
 			q(34950, {	-- Dreadpiston
 				sourceQuests = {
@@ -1062,6 +1637,12 @@ maproot(DRAENOR, TALADOR, {
 				qg = 75958,	-- Durotan
 				coord = { 58.9, 20.2, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Dreadpiston slain
+						provider = { "n", 80576 },	-- Dreadpiston
+						coord = { 56.4, 27.4, TALADOR },
+					}),
+				},
 			}),
 			q(33872, {	-- Dust of the Dead
 				sourceQuests = {
@@ -1070,10 +1651,27 @@ maproot(DRAENOR, TALADOR, {
 				},
 				provider = { "n", 76665 },	-- Seer Malune
 				coord = { 65.4, 50.7, TALADOR },
+				groups = {
+					objective(1, {	-- 0/7 Handful of Duskwing Dust
+						provider = { "i", 108645 },	-- Handful of Duskwing Dust
+						crs = {
+							76668,	-- Agitated Duskwing
+							77328,	-- Elder Duskwing
+							77331,	-- Duskwing Flutterer
+						},
+					}),
+				},
 			}),
 			q(33973, {	-- Dying Wish
 				provider = { "n", 77031 },	-- Ahm
 				coord = { 56.9, 25.9, TALADOR },
+				groups = {
+					objective(1, {	-- 0/1 Ahm's Heirloom
+						provider = { "i", 108825 },	-- Ahm's Heirloom
+						coord = { 57.0, 24.4, TALADOR },
+						cr = 76981,	-- Blademaster Bralok
+					}),
+				},
 			}),
 			q(34098, {	-- Engineering Her Demise
 				sourceQuest = 34097,	-- Born to Shred
@@ -1081,6 +1679,10 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 61.0, 38.4, TALADOR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Ketya Shrediron slain
+						provider = { "n", 75986 },	-- Ketya Shrediron <Principal Engineer>
+						coord = { 61.0, 38.6, TALADOR },
+					}),
 					i(113054),	-- Broken Shredder Blade
 					i(113052),	-- Camshaft-Haft Greatcleaver
 					i(113051),	-- Iron Shredder Axle
@@ -1097,6 +1699,10 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 61.0, 38.4, TALADOR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Ketya Shrediron slain
+						provider = { "n", 75986 },	-- Ketya Shrediron <Principal Engineer>
+						coord = { 61.0, 38.6, TALADOR },
+					}),
 					i(113054),	-- Broken Shredder Blade
 					i(113052),	-- Camshaft-Haft Greatcleaver
 					i(113051),	-- Iron Shredder Axle
@@ -1123,6 +1729,11 @@ maproot(DRAENOR, TALADOR, {
 				sourceQuest = 33579,	-- What the Draenei Found
 				qg = 75323,	-- Darkscryer Raastok
 				coord = { 70.5, 57.3, TALADOR },
+				groups = {
+					objective(1, {	-- 0/6 Shadow Tome
+						provider = { "i", 107391 },	-- Shadow Tome
+					}),
+				},
 			}),
 			q(34400, {	-- Frenzied Manafeeders
 				-- #if AFTER 7.0.3
@@ -1130,16 +1741,41 @@ maproot(DRAENOR, TALADOR, {
 				-- #endif
 				qg = 78534,	-- Ageilaa
 				coord = { 49.8, 56.1, TALADOR },
+				groups = {
+					objective(1, {	-- 0/8 Frenzied Manafeeders soothed
+						provider = { "i", 110468 },	-- Dissipation Crystal
+					}),
+				},
 			}),
 			q(34777, {	-- Gatekeepers of Auchindoun
 				qg = 79979,	-- Defender Illona
 				coord = { 57.4, 51.1, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Vindicator Dalu defeated
+						provider = { "n", 79970 },	-- Vindicator Dalu
+						coord = { 57.4, 52.6, TALADOR },
+					}),
+					objective(2, {	-- 0/1 Soulbinder Halaari defeated
+						provider = { "n", 79977 },	-- Soulbinder Halaari
+						coord = { 57.4, 52.6, TALADOR },
+					}),
+				},
 			}),
 			q(34776, {	-- Gatekeepers of Auchindoun
 				qg = 79978,	-- Aeda Brightdawn
 				coord = { 58.0, 53.0, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Vindicator Dalu defeated
+						provider = { "n", 79970 },	-- Vindicator Dalu
+						coord = { 57.4, 52.6, TALADOR },
+					}),
+					objective(2, {	-- 0/1 Soulbinder Halaari defeated
+						provider = { "n", 79977 },	-- Soulbinder Halaari
+						coord = { 57.4, 52.6, TALADOR },
+					}),
+				},
 			}),
 			q(33721, {	-- Gazlowe's Solution
 				qg = 75873,	-- Gazlowe
@@ -1165,6 +1801,20 @@ maproot(DRAENOR, TALADOR, {
 				},
 				provider = { "o", 227737 },	-- Shadow Council Communicator
 				coord = { 37.2, 79.3, TALADOR },
+				groups = {
+					objective(1, {	-- 0/1 Eastern Shadow Orb
+						provider = { "o", 227680 },	-- Shadow Orb
+						coord = { 37.7, 77.2, TALADOR },
+					}),
+					objective(2, {	-- 0/1 Southern Shadow Orb
+						provider = { "o", 236352 },	-- Shadow Orb
+						coord = { 35.7, 79.8, TALADOR },
+					}),
+					objective(3, {	-- 0/1 Northern Shadow Orb
+						provider = { "o", 236353 },	-- Shadow Orb
+						coord = { 34.3, 70.4, TALADOR },
+					}),
+				},
 			}),
 			q(34407, {	-- Holding the Line
 				sourceQuests = {
@@ -1175,6 +1825,19 @@ maproot(DRAENOR, TALADOR, {
 				qg = 75119,	-- Exarch Maladaar
 				coord = { 55.6, 67.7, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Demons slain
+						providers = {
+							{ "n", 76883 },	-- Legion Assailant
+							{ "n", 78432 },	-- Burning Hunter
+							{ "n", 78455 },	-- Legion Assailant
+							{ "n", 78458 },	-- Abyssal Invader
+							{ "n", 78202 },	-- Shadow Council Pyromancer
+							{ "n", 78433 },	-- Abyssal Invader
+							{ "n", 78457 },	-- Burning Hunter
+						},
+					}),
+				},
 			}),
 			q(34418, {	-- Holding the Line
 				sourceQuests = {
@@ -1184,12 +1847,30 @@ maproot(DRAENOR, TALADOR, {
 				qg = 75121,	-- Lady Liadrin
 				coord = { 55.4, 67.6, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Demons slain
+						providers = {
+							{ "n", 76883 },	-- Legion Assailant
+							{ "n", 78432 },	-- Burning Hunter
+							{ "n", 78455 },	-- Legion Assailant
+							{ "n", 78458 },	-- Abyssal Invader
+							{ "n", 78202 },	-- Shadow Council Pyromancer
+							{ "n", 78433 },	-- Abyssal Invader
+							{ "n", 78457 },	-- Burning Hunter
+						},
+					}),
+				},
 			}),
 			q(34089, {	-- In Short Supply
 				sourceQuest = 34087,	-- Through the Looking Glass
 				qg = 75804,	-- Yrel
 				coord = { 63.0, 25.8, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Iron Horde Explosives
+						provider = { "i", 107855 },	-- Iron Horde Explosives
+					}),
+				},
 			}),
 			q(33735, {	-- In Short Supply	-- missing sourceQuests
 				qg = 75808,	-- Draka
@@ -1199,6 +1880,11 @@ maproot(DRAENOR, TALADOR, {
 					{ 55.6, 41.0, TALADOR },
 				},
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Iron Horde Explosives
+						provider = { "i", 107855 },	-- Iron Horde Explosives
+					}),
+				},
 			}),
 			q(34157, {	-- Into the Heart of Madness
 				sourceQuests = {
@@ -1215,6 +1901,13 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 57.1, 76.9, TALADOR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Xanatos the Defiler slain
+						provider = { "n", 75294 },	-- Xanatos the Defiler
+						coord = { 65.6, 86.8, TALADOR },
+					}),
+					objective(2, {	-- 0/1 Sha'tari
+						provider = { "i", 110683 },	-- Sha'tari
+					}),
 					i(112528),	-- Auchenai Keeper Robe
 					i(112510),	-- Sha'tari Deadeye Vest
 					i(112509),	-- Sha'tari Keeper Chestplate
@@ -1227,6 +1920,13 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 60.9, 72.4, TALADOR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Xanatos the Defiler slain
+						provider = { "n", 75294 },	-- Xanatos the Defiler
+						coord = { 65.6, 86.8, TALADOR },
+					}),
+					objective(2, {	-- 0/1 Sha'tari
+						provider = { "i", 110683 },	-- Sha'tari
+					}),
 					i(112528),	-- Auchenai Keeper Robe
 					i(112510),	-- Sha'tari Deadeye Vest
 					i(112509),	-- Sha'tari Keeper Chestplate
@@ -1241,6 +1941,11 @@ maproot(DRAENOR, TALADOR, {
 				},
 				provider = { "o", 227069 },	-- Hastily Written Note
 				coord = { 49.1, 88.0, TALADOR },
+				groups = {
+					objective(1, {	-- 0/1 Auchenai Torch
+						provider = { "i", 108886 },	-- Auchenai Torch
+					}),
+				},
 			}),
 			q(33736, {	-- Iron Them Out
 				sourceQuest = 33735,	-- In Short Supply
@@ -1261,6 +1966,11 @@ maproot(DRAENOR, TALADOR, {
 			q(33882, {	-- Just Peachicky
 				qg = 76826,	-- Caleb
 				coord = { 36.1, 65.0, TALADOR },
+				groups = {
+					objective(1, {	-- 0/7 Frightened Peachicks rescued
+						provider = { "n", 76922 },	-- Frightened Peachick
+					}),
+				},
 			}),
 			q(34448, {	-- Kaelynara Sunchaser
 				sourceQuest = 34415,	-- An'dure The Giant
@@ -1268,6 +1978,10 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 51.6, 50.5, TALADOR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Kaelynara Sunchaser slain
+						provider = { "n", 78501 },	-- Kaelynara Sunchaser
+						coord = { 52.2, 47.6, TALADOR },
+					}),
 					i(113012),	-- Kaelynara's Drape
 					i(119055),	-- Kaelynara's Manaweave Cloak
 					i(119050),	-- Kaelynara's Rugged Cloak
@@ -1281,6 +1995,10 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 51.6, 50.5, TALADOR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Kaelynara Sunchaser slain
+						provider = { "n", 78501 },	-- Kaelynara Sunchaser
+						coord = { 52.2, 47.6, TALADOR },
+					}),
 					i(113012),	-- Kaelynara's Drape
 					i(119055),	-- Kaelynara's Manaweave Cloak
 					i(119050),	-- Kaelynara's Rugged Cloak
@@ -1305,6 +2023,10 @@ maproot(DRAENOR, TALADOR, {
 				qg = 75324,	-- Kura the Blind
 				coord = { 70.7, 56.7, TALADOR },
 				groups = {
+					objective(1, {	-- 0/1 Wing-Guard Kuuan slain
+						provider = { "n", 75353 },	-- Wing-Guard Kuuan
+						coord = { 80.4, 63.8, TALADOR },
+					}),
 					i(258742, {timeline = { ADDED_12_0_0 }}),	-- Scroll of the Adherent (DECOR!)
 				},
 			}),
@@ -1327,11 +2049,24 @@ maproot(DRAENOR, TALADOR, {
 				qg = 79921,	-- Provisioner Naya
 				coord = { 71.1, 29.4, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Sack of Supplies
+						provider = { "i", 111735 },	-- Sack of Supplies
+					}),
+					objective(2, {	-- 0/5 Garrison Records
+						provider = { "i", 111736 },	-- Garrison Records
+					}),
+				},
 			}),
 			q(34465, {	-- Mystical Hat
 				icon = 133167,
 				provider = { "o", 229331 },	-- A Mystical hat
 				coord = { 45.2, 37.0, TALADOR },
+				groups = {
+					objective(1, {	-- 0/1 Mysterious Hat (Provided)
+						provider = { "i", 110470 },	-- Mysterious Hat (Provided)
+					}),
+				},
 			}),
 			q(34013, {	-- Never Forget
 				sourceQuests = {
@@ -1340,6 +2075,17 @@ maproot(DRAENOR, TALADOR, {
 				},
 				qg = 78083,	-- Defender Artaal
 				coord = { 50.5, 87.5, TALADOR },
+				groups = {
+					objective(1, {	-- 0/1 Telmor Registry
+						provider = { "i", 108896 },	-- Telmor Registry
+					}),
+					objective(2, {	-- 0/1 Auchenai Prayerbook
+						provider = { "i", 109622 },	-- Auchenai Prayerbook
+					}),
+					objective(3, {	-- 0/1 Leafshadow
+						provider = { "i", 108897 },	-- Leafshadow
+					}),
+				},
 			}),
 			q(35238, {	-- New Owner
 				sourceQuest = 34751,	-- Clear!
@@ -1375,6 +2121,9 @@ maproot(DRAENOR, TALADOR, {
 				qg = 76790,	-- Nightmare in the Tomb
 				coord = { 52.1, 38.9, 536 },
 				groups = {
+					objective(2, {	-- 0/1 Tagar Spinebreaker slain
+						provider = { "n", 76745 },	-- Tagar Spinebreaker <Shadow Council>
+					}),
 					i(112513),	-- Auchenai Keeper Treads
 					i(112514),	-- Sha'tari Deadeye Sabatons
 					i(112512),	-- Sha'tari Keeper Warboots
@@ -1387,6 +2136,10 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 69.5, 21.5, TALADOR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Ripgut slain
+						provider = { "n", 80058 },	-- Ripgut
+						coord = { 67.4, 20.6, TALADOR },
+					}),
 					i(112525),	-- Auchenai Keeper Leggings
 					i(112526),	-- Sha'tari Deadeye Leggings
 					i(112524),	-- Sha'tari Keeper Legguards
@@ -1398,18 +2151,56 @@ maproot(DRAENOR, TALADOR, {
 				qg = 75392,	-- Exarch Maladaar
 				coord = { 42.9, 76.1, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Ango'rosh slain
+						providers = {
+							{ "n", 77349 },	-- Dur'gol the Ruthless
+							{ "n", 77351 },	-- Ango'rosh Spellweaver
+							{ "n", 77362 },	-- Ango'rosh Spellweaver
+							{ "n", 77350 },	-- Mok'war the Terrible
+							{ "n", 77352 },	-- Ango'rosh Crusher
+							{ "n", 77402 },	-- Ango'rosh Hunter
+						},
+					}),
+				},
 			}),
 			q(34122, {	-- Ogre Diplomacy
 				sourceQuest = 34326,	-- Changing the Tide
 				qg = 75389,	-- Lady Liadrin
 				coord = { 42.9, 76.2, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Ango'rosh slain
+						providers = {
+							{ "n", 77349 },	-- Dur'gol the Ruthless
+							{ "n", 77351 },	-- Ango'rosh Spellweaver
+							{ "n", 77362 },	-- Ango'rosh Spellweaver
+							{ "n", 77350 },	-- Mok'war the Terrible
+							{ "n", 77352 },	-- Ango'rosh Crusher
+							{ "n", 77402 },	-- Ango'rosh Hunter
+						},
+					}),
+				},
 			}),
 			q(35226, {	-- Old Friends, New Enemies
 				sourceQuest = 33754,	-- Through the Looking Glass
 				qg = 75806,	-- Durotan
 				coord = { 61.5, 10.9, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Meet Durotan at Orunai Village
+						provider = { "n", 81733 },	-- Durotan
+						coord = { 53.8, 7.0, TALADOR },
+					}),
+					objective(2, {	-- 0/1 Orgrim confronted
+						provider = { "n", 81699 },	-- Orgrim Doomhammer
+						coord = { 52.8, 7.0, TALADOR },
+					}),
+					objective(3, {	-- 0/1 Grom'kar Lieutenant slain
+						provider = { "n", 81704 },	-- Grom'kar Lieutenant
+						coord = { 52.8, 7.0, TALADOR },
+					}),
+				},
 			}),
 			q(36801, {	-- One Step Ahead (A)
 				sourceQuests = {
@@ -1442,6 +2233,20 @@ maproot(DRAENOR, TALADOR, {
 				},
 				qg = 78082,	-- Vindicator Kaluud
 				coord = { 50.3, 87.3, TALADOR },
+				groups = {
+					objective(1, {	-- 0/12 Telmor invaders routed
+						providers = {
+							{ "n", 75382 },	-- Wrathguard Destroyer
+							{ "n", 77026 },	-- Depraved Hunter
+							{ "n", 77426 },	-- Shadowborne Reverend <Shadow Council>
+							{ "n", 77901 },	-- Demon Conjurer <Shadow Council>
+							{ "n", 77022 },	-- Fervid Adherent <Shadow Council>
+							{ "n", 77051 },	-- Vorpil Ribcleaver <Shadow Council>
+							{ "n", 77434 },	-- Zealous Fanatic <Shadow Council>
+							{ "n", 77902 },	-- Tol'ressa
+						},
+					}),
+				},
 			}),
 			q(33734, {	-- Pieces of Us
 				sourceQuests = {
@@ -1454,6 +2259,15 @@ maproot(DRAENOR, TALADOR, {
 				qg = 75896,	-- Crystal-Shaper Barum
 				coord = { 73.0, 38.7, TALADOR },
 				groups = {
+					objective(1, {	-- 0/1 Crystal-Shaper's Tools
+						provider = { "i", 107851 },	-- Crystal-Shaper's Tools
+					}),
+					objective(2, {	-- 0/1 Melani's Doll
+						provider = { "i", 107856 },	-- Melani's Doll
+					}),
+					objective(3, {	-- 0/1 Annals of Aruuna
+						provider = { "i", 107859 },	-- Annals of Aruuna
+					}),
 					i(112531),	-- Auchenai Keeper Mantle
 					i(112532),	-- Sha'tari Deadeye Monnion
 					i(112530),	-- Sha'tari Keeper Shoulders
@@ -1486,6 +2300,12 @@ maproot(DRAENOR, TALADOR, {
 				},
 				qg = 75311,	-- Raksi
 				coord = { 77.7, 43.9, TALADOR },
+				groups = {
+					objective(1, {	-- 0/1 Sun-Sage Kairyx slain
+						provider = { "n", 75302 },	-- Sun-Sage Kairyx
+						coord = { 78.2, 45.0, TALADOR },
+					}),
+				},
 			}),
 			q(34508, {	-- Restalaan, Captain of the Guard
 				sourceQuests = {
@@ -1503,6 +2323,24 @@ maproot(DRAENOR, TALADOR, {
 				qg = 75392,	-- Exarch Maladaar
 				coord = { 42.9, 76.1, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Demons slain
+						providers = {
+							{ "n", 77489 },	-- Gorebound Vessel
+							{ "n", 77541 },	-- Gorebound Demonguard
+							{ "n", 77574 },	-- Gorebound Beast-Tamer
+							{ "n", 79127 },	-- Gorebound Legionnaire
+							{ "n", 88961 },	-- Gorebound Beast-Tamer
+							{ "n", 77490 },	-- Gorebound Legionnaire
+							{ "n", 77548 },	-- Shadowborne Dementor <Shadow Council>
+							{ "n", 79110 },	-- Ravenous Mongrel
+							{ "n", 79187 },	-- Shadowborne Dementor <Shadow Council>
+							{ "n", 77528 },	-- Felwrought Annihilator
+							{ "n", 77563 },	-- Eye of Gul'dan
+							{ "n", 79125 },	-- Gorebound Vessel
+						},
+					}),
+				},
 			}),
 			q(34144, {	-- Retribution for the Light
 				sourceQuests = {
@@ -1512,6 +2350,24 @@ maproot(DRAENOR, TALADOR, {
 				qg = 75389,	-- Lady Liadrin
 				coord = { 42.9, 76.2, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Demons slain
+						providers = {
+							{ "n", 77489 },	-- Gorebound Vessel
+							{ "n", 77541 },	-- Gorebound Demonguard
+							{ "n", 77574 },	-- Gorebound Beast-Tamer
+							{ "n", 79127 },	-- Gorebound Legionnaire
+							{ "n", 88961 },	-- Gorebound Beast-Tamer
+							{ "n", 77490 },	-- Gorebound Legionnaire
+							{ "n", 77548 },	-- Shadowborne Dementor <Shadow Council>
+							{ "n", 79110 },	-- Ravenous Mongrel
+							{ "n", 79187 },	-- Shadowborne Dementor <Shadow Council>
+							{ "n", 77528 },	-- Felwrought Annihilator
+							{ "n", 77563 },	-- Eye of Gul'dan
+							{ "n", 79125 },	-- Gorebound Vessel
+						},
+					}),
+				},
 			}),
 			q(37191, {	-- Sanketsu, The Burning Blade
 				sourceQuest = 36341,	-- Primal Fury
@@ -1573,6 +2429,10 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 71.1, 29.4, TALADOR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Vicegnaw slain
+						provider = { "n", 80053 },	-- Vicegnaw
+						coord = { 70.6, 27.8, TALADOR },
+					}),
 					i(112525),	-- Auchenai Keeper Leggings
 					i(112526),	-- Sha'tari Deadeye Leggings
 					i(112524),	-- Sha'tari Keeper Legguards
@@ -1582,6 +2442,12 @@ maproot(DRAENOR, TALADOR, {
 			q(33884, {	-- Sher'KHAAAAAAANNNN!
 				qg = 76826,	-- Caleb
 				coord = { 36.1, 65.0, TALADOR },
+				groups = {
+					objective(1, {	-- 0/1 Sher'khaan slain
+						provider = { "n", 76687 },	-- Sher'khaan <Sharpfang Patriarch>
+						coord = { 31.0, 71.0, TALADOR },
+					}),
+				},
 			}),
 			q(34947, {	-- Shredder Manual
 				sourceQuest = 34090,	-- Thaelin's Quick Fix
@@ -1673,6 +2539,13 @@ maproot(DRAENOR, TALADOR, {
 				qg = 77082,	-- Restalaan
 				coord = { 44.8, 90.4, TALADOR },
 				groups = {
+					objective(1, {	-- 0/1 Vorpil Ribcleaver slain
+						provider = { "n", 77051 },	-- Vorpil Ribcleaver <Shadow Council>
+						coord = { 44.6, 90.8, TALADOR },
+					}),
+					objective(2, {	-- 0/1 Auch'naaru
+						provider = { "i", 109197 },	-- Auch'naaru
+					}),
 					i(113045),	-- Restalaan's Greatsword
 					i(113047),	-- Restalaan's Longsword
 					i(113042),	-- Talador Sentinel Standard Issue
@@ -1694,6 +2567,13 @@ maproot(DRAENOR, TALADOR, {
 				qg = 78519,	-- Soulbinder Nyami
 				coord = { 56.5, 67.1, TALADOR },
 				groups = {
+					objective(1, {	-- 0/1 O'mogg Blackheart slain
+						provider = { "n", 76876 },	-- O'mogg Blackheart <Shadow Council>
+						coord = { 56.4, 62.8, TALADOR },
+					}),
+					objective(2, {	-- 0/1 Karab'uun
+						provider = { "i", 108733 },	-- Karab'uun
+					}),
 					i(113031),	-- Eredar Soulchain
 					i(119087),	-- Legion Lord's Gorget
 					i(119078),	-- Soulcrystal Dust Pendant
@@ -1717,6 +2597,16 @@ maproot(DRAENOR, TALADOR, {
 				qg = 75288,	-- Shadow-Sage Iskar
 				coord = { 70.4, 56.8, TALADOR },
 				groups = {
+					objective(1, {	-- 0/8 Outcast evacuated
+						providers = {
+							{ "n", 75336 },	-- Outcast Shadeweaver
+							{ "n", 75337 },	-- Outcast Darktalon
+						},
+						coords = {
+							{ 79.2, 60.6, TALADOR },
+							{ 75.8, 62.6, TALADOR },
+						},
+					}),
 					i(113028),	-- Shadar Chain Pendant
 					i(119086),	-- Shadar Choker
 					i(113027),	-- Shadar Gorget
@@ -1727,9 +2617,31 @@ maproot(DRAENOR, TALADOR, {
 			q(38565, {	-- The Sargerei Menace
 				qg = 91751,	-- Exarch Yrel
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/12 Sargerei slain
+						providers = {
+							{ "n", 91685 },	-- Sargerei Punisher
+							{ "n", 91687 },	-- Sargerei Ravener
+							{ "n", 91740 },	-- Adept Vatrusta <Disciple of Velhari>
+							{ "n", 91686 },	-- Sargerei Souldrainer
+							{ "n", 91707 },	-- Burning Hound
+						},
+					}),
+				},
 			}),
 			q(38417, {	-- The Sargerei Menace
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/12 Sargerei slain
+						providers = {
+							{ "n", 91685 },	-- Sargerei Punisher
+							{ "n", 91687 },	-- Sargerei Ravener
+							{ "n", 91740 },	-- Adept Vatrusta <Disciple of Velhari>
+							{ "n", 91686 },	-- Sargerei Souldrainer
+							{ "n", 91707 },	-- Burning Hound
+						},
+					}),
+				},
 			}),
 			q(36027, {	-- The Staff of Archmage Vargoth
 				sourceQuest = 34472,	-- Temporal Juxtaposition
@@ -1795,12 +2707,46 @@ maproot(DRAENOR, TALADOR, {
 				qg = 75803,	-- Vindicator Maraad
 				coord = { 63.0, 25.8, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Iron Horde slain
+						providers = {
+							{ "n", 75745 },	-- Warsong Overseer
+							{ "n", 75749 },	-- Grom'kar Deadeye
+							{ "n", 75815 },	-- Iron Shredder
+							{ "n", 80303 },	-- Grom'kar Peon
+							{ "n", 75747 },	-- Grom'kar Vanguard
+							{ "n", 75752 },	-- Grom'kar Grimshot
+							{ "n", 77023 },	-- Grom'kar Deadeye
+							{ "n", 80313 },	-- Peon
+							{ "n", 75748 },	-- Iron Brute
+							{ "n", 75753 },	-- Grom'kar Shadowblade
+							{ "n", 77024 },	-- Grom'kar Vanguard
+						},
+					}),
+				},
 			}),
 			q(33722, {	-- Too Many Irons in the Fire
 				sourceQuest = 33754,	-- Through the Looking Glass
 				qg = 75806,	-- Durotan
 				coord = { 61.5, 10.9, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Iron Horde slain
+						providers = {
+							{ "n", 75745 },	-- Warsong Overseer
+							{ "n", 75749 },	-- Grom'kar Deadeye
+							{ "n", 75815 },	-- Iron Shredder
+							{ "n", 80303 },	-- Grom'kar Peon
+							{ "n", 75747 },	-- Grom'kar Vanguard
+							{ "n", 75752 },	-- Grom'kar Grimshot
+							{ "n", 77023 },	-- Grom'kar Deadeye
+							{ "n", 80313 },	-- Peon
+							{ "n", 75748 },	-- Iron Brute
+							{ "n", 75753 },	-- Grom'kar Shadowblade
+							{ "n", 77024 },	-- Grom'kar Vanguard
+						},
+					}),
+				},
 			}),
 			q(34399, {	-- Trouble In The Mine
 				sourceQuests = {
@@ -1815,18 +2761,45 @@ maproot(DRAENOR, TALADOR, {
 				provider = { "n", 78102 },	-- Vindicator Namuun
 				coord = { 57.5, 76.6, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Defiling crystals destroyed
+						provider = { "o", 228051 },	-- Defiling Crystal
+						coord = { 59.3, 80.8, TALADOR },
+					}),
+				},
 			}),
 			q(33972, {	-- Vile Defilers
 				sourceQuest = 34451,	-- Sunsworn Camp
 				provider = { "n", 75249 },	-- Mehlar Dawnblade
 				coord = { 60.5, 72.4, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Defiling crystals destroyed
+						provider = { "o", 228051 },	-- Defiling Crystal
+						coord = { 59.3, 80.8, TALADOR },
+					}),
+				},
 			}),
 			q(34094, {	-- Vol. X Pages ?
 				sourceQuest = 34091,	-- Decommissioned Mission
 				provider = { "n", 75874 },	-- Thaelin Darkanvil
 				coord = { 63.0, 26.1, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/20 Iron Shredder Operation Manual Vol. X Page ?
+						provider = { "i", 107843 },	-- Iron Shredder Operation Manual Vol. X Page ?
+						crs = {
+							75747,	-- Grom'kar Vanguard
+							75749,	-- Grom'kar Deadeye
+							75794,	-- Burning Blademaster
+							77023,	-- Grom'kar Deadeye
+							77024,	-- Grom'kar Vanguard
+							77047,	-- Fireblade Invoker
+							80552,	-- Grom'kar Siegesmith
+							81700,	-- Lieutenant Dilka
+						},
+					}),
+				},
 			}),
 			q(33724, {	-- Vol. X Pages ?
 				sourceQuests = {
@@ -1836,6 +2809,21 @@ maproot(DRAENOR, TALADOR, {
 				qg = 75924,	-- Gazlowe
 				coord = { 58.9, 20.7, TALADOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/20 Iron Shredder Operation Manual Vol. X Page ?
+						provider = { "i", 107843 },	-- Iron Shredder Operation Manual Vol. X Page ?
+						crs = {
+							75747,	-- Grom'kar Vanguard
+							75749,	-- Grom'kar Deadeye
+							75794,	-- Burning Blademaster
+							77023,	-- Grom'kar Deadeye
+							77024,	-- Grom'kar Vanguard
+							77047,	-- Fireblade Invoker
+							80552,	-- Grom'kar Siegesmith
+							81700,	-- Lieutenant Dilka
+						},
+					}),
+				},
 			}),
 			q(34104, {	-- Wanted: Hilaani
 				sourceQuests = {
@@ -1849,6 +2837,11 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 69.4, 21.1, TALADOR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Pile of Riverbeast Meat
+						provider = { "i", 112381 },	-- Pile of Riverbeast Meat
+						coord = { 66.2, 65.2, TALADOR },
+						cr = 77431,	-- Hilaani
+					}),
 					i(112583),	-- Halaani's Wisdom Tooth
 					i(112586),	-- Riverbeast Femur
 					i(112579),	-- Riverbeast Jawbone
@@ -1869,6 +2862,11 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 70.8, 29.6, TALADOR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Pile of Riverbeast Meat
+						provider = { "i", 112381 },	-- Pile of Riverbeast Meat
+						coord = { 66.2, 65.2, TALADOR },
+						cr = 77431,	-- Hilaani
+					}),
 					i(112583),	-- Halaani's Wisdom Tooth
 					i(112586),	-- Riverbeast Femur
 					i(112579),	-- Riverbeast Jawbone
@@ -1889,6 +2887,9 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 69.4, 21.1, TALADOR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Kil'uun's Beak
+						provider = { "i", 112380 },	-- Kil'uun's Beak
+					}),
 					i(112534),	-- Auchenai Keeper Cord
 					i(112578),	-- Talador Hunting Rifle
 					i(112624),	-- Talador Spellbarrier
@@ -1907,6 +2908,9 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 70.8, 29.6, TALADOR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Kil'uun's Beak
+						provider = { "i", 112380 },	-- Kil'uun's Beak
+					}),
 					i(112534),	-- Auchenai Keeper Cord
 					i(112578),	-- Talador Hunting Rifle
 					i(112624),	-- Talador Spellbarrier
@@ -1927,6 +2931,10 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 69.4, 21.1, TALADOR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Ra'tok the Hammer slain
+						provider = { "n", 77684 },	-- Ra'tok the Hammer
+						coord = { 54.2, 22.2, TALADOR },
+					}),
 					i(112581),	-- Ra'tok's Buckler
 					i(112580),	-- Ra'tok's Painhammer
 					i(112585),	-- Ra'tok's Throatguard
@@ -1944,6 +2952,10 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 70.8, 29.6, TALADOR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Ra'tok the Hammer slain
+						provider = { "n", 77684 },	-- Ra'tok the Hammer
+						coord = { 54.2, 22.2, TALADOR },
+					}),
 					i(112581),	-- Ra'tok's Buckler
 					i(112580),	-- Ra'tok's Painhammer
 					i(112585),	-- Ra'tok's Throatguard
@@ -1964,11 +2976,25 @@ maproot(DRAENOR, TALADOR, {
 				},
 				qg = 77737,	-- Soulbinder Tuulani
 				coord = { 68.4, 19.3, 536 },
+				groups = {
+					objective(1, {	-- 0/6 Arkonite Crystal
+						provider = { "i", 110253 },	-- Arkonite Crystal
+					}),
+					objective(2, {	-- 0/1 Arkonite Pylon
+						provider = { "i", 110271 },	-- Arkonite Pylon
+					}),
+				},
 			}),
 			q(33579, {	-- What the Draenei Found
 				sourceQuest = 33578,	-- Pyrophobia
 				qg = 75311,	-- Raksi
 				coord = { 77.7, 43.9, TALADOR },
+				groups = {
+					objective(1, {	-- 0/1 Ancient Prism examined
+						provider = { "o", 224825 },	-- Ancient Prism
+						coord = { 82.6, 37.8, TALADOR },
+					}),
+				},
 			}),
 			q(34773, {	-- Why Is The Brew Gone?
 				sourceQuests = {
@@ -1981,53 +3007,240 @@ maproot(DRAENOR, TALADOR, {
 				qg = 79963,	-- Quartermaster O'Riley
 				coord = { 69.5, 21.5, TALADOR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Footman Longsword
+						provider = { "i", 111808 },	-- Footman Longsword
+					}),
+					objective(2, {	-- 0/5 Thunderbrew Keg
+						provider = { "i", 111809 },	-- Thunderbrew Keg
+					}),
+				},
 			}),
 			n(BONUS_OBJECTIVES, {
 				-- TODO: Check SQ
 				q(37635, {	-- Assault on Shattrath Harbor (A)
 					coord = { 44.0, 23.0, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Assaulted
+							providers = {
+								{ "n", 84027 },	-- Vicious Felhound
+								{ "n", 84445 },	-- Shadowflame Familiar
+								{ "n", 85197 },	-- Shadow Council Forces
+								{ "n", 85966 },	-- Gorebound Insurgent <Shadow Council>
+								{ "n", 84283 },	-- Fel Spark
+								{ "n", 84446 },	-- Burning Familiar
+								{ "n", 85490 },	-- Gorebound Insurgent <Shadow Council>
+								{ "n", 84442 },	-- Felfire Familiar
+								{ "n", 85191 },	-- Blazing Felhound
+								{ "n", 85498 },	-- Shadowbourne Felcaster <Shadow Council>
+								{ "n", 82922 },	-- Xothear, the Destroyer
+								{ "n", 83004 },	-- Sargerei Soul-Twister
+							},
+						}),
+					},
 				}),
 				q(37636, {	-- Assault on Shattrath Harbor (H)
 					coord = { 44.0, 23.0, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Assaulted
+							providers = {
+								{ "n", 84027 },	-- Vicious Felhound
+								{ "n", 84445 },	-- Shadowflame Familiar
+								{ "n", 85197 },	-- Shadow Council Forces
+								{ "n", 85966 },	-- Gorebound Insurgent <Shadow Council>
+								{ "n", 84283 },	-- Fel Spark
+								{ "n", 84446 },	-- Burning Familiar
+								{ "n", 85490 },	-- Gorebound Insurgent <Shadow Council>
+								{ "n", 84442 },	-- Felfire Familiar
+								{ "n", 85191 },	-- Blazing Felhound
+								{ "n", 85498 },	-- Shadowbourne Felcaster <Shadow Council>
+								{ "n", 82922 },	-- Xothear, the Destroyer
+								{ "n", 83004 },	-- Sargerei Soul-Twister
+							},
+						}),
+					},
 				}),
 				q(36808, {	-- Assault on Shattrath Harbor (A)
 					coord = { 44.0, 23.0, TALADOR },
 					races = ALLIANCE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Assaulted
+							providers = {
+								{ "n", 84027 },	-- Vicious Felhound
+								{ "n", 84445 },	-- Shadowflame Familiar
+								{ "n", 85197 },	-- Shadow Council Forces
+								{ "n", 85966 },	-- Gorebound Insurgent <Shadow Council>
+								{ "n", 84283 },	-- Fel Spark
+								{ "n", 84446 },	-- Burning Familiar
+								{ "n", 85490 },	-- Gorebound Insurgent <Shadow Council>
+								{ "n", 84442 },	-- Felfire Familiar
+								{ "n", 85191 },	-- Blazing Felhound
+								{ "n", 85498 },	-- Shadowbourne Felcaster <Shadow Council>
+								{ "n", 82922 },	-- Xothear, the Destroyer
+								{ "n", 83004 },	-- Sargerei Soul-Twister
+							},
+						}),
+					},
 				}),
 				q(36338, {	-- Assault on Shattrath Harbor (H)
 					coord = { 44.0, 23.0, TALADOR },
 					races = HORDE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Assaulted
+							providers = {
+								{ "n", 84027 },	-- Vicious Felhound
+								{ "n", 84445 },	-- Shadowflame Familiar
+								{ "n", 85197 },	-- Shadow Council Forces
+								{ "n", 85966 },	-- Gorebound Insurgent <Shadow Council>
+								{ "n", 84283 },	-- Fel Spark
+								{ "n", 84446 },	-- Burning Familiar
+								{ "n", 85490 },	-- Gorebound Insurgent <Shadow Council>
+								{ "n", 84442 },	-- Felfire Familiar
+								{ "n", 85191 },	-- Blazing Felhound
+								{ "n", 85498 },	-- Shadowbourne Felcaster <Shadow Council>
+								{ "n", 82922 },	-- Xothear, the Destroyer
+								{ "n", 83004 },	-- Sargerei Soul-Twister
+							},
+						}),
+					},
 				}),
 				q(36809, {	-- Assault on the Heart of Shattrath (A)
 					coord = { 32.0, 36.0, TALADOR },
 					races = ALLIANCE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Assaulted
+							providers = {
+								{ "n", 86139 },	-- Burning Eye
+								{ "n", 86529 },	-- Shadowflame Fiend
+								{ "n", 86531 },	-- Felfire Fiend
+								{ "n", 86192 },	-- Wandering Eye
+								{ "n", 86530 },	-- Burning Fiend
+								{ "n", 87378 },	-- Shadow Council Forces
+								{ "n", 82940 },	-- Concubine of Lust
+								{ "n", 83011 },	-- Sargerei Soulspewer
+								{ "n", 86190 },	-- Sargerei Discordant
+								{ "n", 86553 },	-- Council Felcaller <Shadow Council>
+								{ "n", 87341 },	-- Sargerei Ritualist
+								{ "n", 82941 },	-- Mistress of Lust
+							},
+						}),
+					},
 				}),
 				q(36807, {	-- Assault on the Heart of Shattrath (H)
 					coord = { 32.0, 36.0, TALADOR },
 					races = HORDE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Assaulted
+							providers = {
+								{ "n", 86139 },	-- Burning Eye
+								{ "n", 86529 },	-- Shadowflame Fiend
+								{ "n", 86531 },	-- Felfire Fiend
+								{ "n", 86192 },	-- Wandering Eye
+								{ "n", 86530 },	-- Burning Fiend
+								{ "n", 87378 },	-- Shadow Council Forces
+								{ "n", 82940 },	-- Concubine of Lust
+								{ "n", 83011 },	-- Sargerei Soulspewer
+								{ "n", 86190 },	-- Sargerei Discordant
+								{ "n", 86553 },	-- Council Felcaller <Shadow Council>
+								{ "n", 87341 },	-- Sargerei Ritualist
+								{ "n", 82941 },	-- Mistress of Lust
+							},
+						}),
+					},
 				}),
 				q(34639, {	-- Aruuna's Desolation
 					coord = { 76.2, 48.9, TALADOR },
+					groups = {
+						objective(1, {	-- 0/1 Frenzied Ancient slain
+							provider = { "n", 79409 },	-- Frenzied Ancient
+							coord = { 76.4, 49.0, TALADOR },
+						}),
+						objective(2, {	-- 0/7 Young Prowlers calmed
+							provider = { "n", 79432 },	-- Panicked Young Prowler
+							coord = { 75.6, 49.6, TALADOR },
+						}),
+					},
 				}),
 				q(34667, {	-- Court of Souls
 					coord = { 42.5, 60.6, TALADOR },
+					groups = {
+						objective(2, {	-- 0/10 Demons slain
+							providers = {
+								{ "n", 79503 },	-- Doombringer
+								{ "n", 79506 },	-- Searing Ravager
+								{ "n", 79540 },	-- Tormenting Concubine
+							},
+						}),
+					},
 				}),
 				q(35237, {	-- Mor'gran Logworks
 					coord = { 65.4, 32.0, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Iron Shredder slain
+							provider = { "n", 75815 },	-- Iron Shredder
+							coord = { 64.2, 28.0, TALADOR },
+						}),
+						objective(2, {	-- 0/20 Lumber
+							providers = {
+								{ "i", 112994 },	-- Lumber
+								{ "o", 231962 },	-- Lumber
+								{ "o", 231962 },	-- Lumber
+								{ "o", 231962 },	-- Lumber
+								{ "o", 231962 },	-- Lumber
+							},
+							coords = {
+								{ 63.8, 30.9, TALADOR },
+								{ 43.4, 51.4, DRAENOR_SHADOWMOON_VALLEY },
+								{ 72.3, 39.6, GORGROND },
+								{ 54.1, 86.1, SPIRES_OF_ARAK },
+							},
+						}),
+					},
 				}),
 				q(35236, {	-- Orunai Coast
 					coord = { 56.9, 13.0, TALADOR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Iron Shredder slain
+							provider = { "n", 75815 },	-- Iron Shredder
+							coord = { 64.2, 28.0, TALADOR },
+						}),
+						objective(2, {	-- 0/20 Lumber
+							providers = {
+								{ "i", 112994 },	-- Lumber
+								{ "o", 231962 },	-- Lumber
+								{ "o", 231962 },	-- Lumber
+								{ "o", 231962 },	-- Lumber
+								{ "o", 231962 },	-- Lumber
+							},
+							coords = {
+								{ 63.8, 30.9, TALADOR },
+								{ 43.4, 51.4, DRAENOR_SHADOWMOON_VALLEY },
+								{ 72.3, 39.6, GORGROND },
+								{ 54.1, 86.1, SPIRES_OF_ARAK },
+							},
+						}),
+					},
 				}),
 				q(34660, {	-- Zorkra's Fall
 					coord = { 54.2, 88.7, TALADOR },
+					groups = {
+						objective(1, {	-- 0/4 Zorka's Void Gates Sealed
+							provider = { "n", 79520 },	-- Zorka's Void Gate
+							coord = { 53.2, 87.3, TALADOR },
+						}),
+						objective(2, {	-- 0/6 Shattered Hand Grunt slain
+							provider = { "n", 79544 },	-- Shattered Hand Grunt
+							coord = { 53.4, 88.0, TALADOR },
+						}),
+					},
 				}),
 			}),
 		}),
