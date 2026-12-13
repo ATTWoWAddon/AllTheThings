@@ -543,7 +543,12 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 573 },	-- Bloodmaul Slag Mines
 							repeatable = true,
 							groups = {
-								i(118534),	-- Giant Ogre Head (QI!)
+								objective(1, {	-- 0/1 Giant Ogre Head
+									provider = { "i", 118534 },	-- Giant Ogre Head
+								}),
+								objective(2, {	-- 0/1 Gug'rokk slain
+									provider = { "n", 74790 },	-- Gug'rokk <Bloodmaul Slave Traders>
+								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
 						}),
@@ -553,8 +558,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { UPPER_BLACKROCK_SPIRE_WOD, 617, 618 },	-- Upper Blackrock Spire
 							repeatable = true,
 							groups = {
-								o(237469, {	-- Shed Proto-Dragon Claw
-									i(118624),	-- Shed Proto-Dragon Claw (QI!)
+								objective(1, {	-- 0/1 Shed Proto-Dragon Claw
+									providers = {
+										{ "i", 118624 },	-- Shed Proto-Dragon Claw
+										{ "o", 237469 },	-- Shed Proto-Dragon Claw
+									},
+								}),
+								objective(2, {	-- 0/1 Warlord Zaela slain
+									provider = { "n", 77120 },	-- Warlord Zaela <Iron Horde>
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -565,8 +576,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 601, 602 },	-- Skyreach
 							repeatable = true,
 							groups = {
-								o(237467, {	-- Pristine Plumage
-									i(118622),	-- Pristine Plumage (QI!)
+								objective(1, {	-- 0/1 Pristine Plumage
+									providers = {
+										{ "i", 118622 },	-- Pristine Plumage
+										{ "o", 237467 },	-- Pristine Plumage
+									},
+								}),
+								objective(2, {	-- 0/1 High Sage Viryx slain
+									provider = { "n", 76266 },	-- High Sage Viryx
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -577,8 +594,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 606, 607, 608, 609 },	-- Grimrail Depot
 							repeatable = true,
 							groups = {
-								o(237475, {	-- Iron Limbcleaver
-									i(118644),	-- Iron Limbcleaver (QI!)
+								objective(1, {	-- 0/1 Iron Limbcleaver
+									providers = {
+										{ "i", 118644 },	-- Iron Limbcleaver
+										{ "o", 237475 },	-- Iron Limbcleaver
+									},
+								}),
+								objective(2, {	-- 0/1 Skylord Tovra slain
+									provider = { "n", 80005 },	-- Skylord Tovra
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -587,8 +610,14 @@ root(ROOTS.ExpansionFeatures,
 							qg = 88006,	-- Lonika Stillblade
 							maps = { 606, 607, 608, 609 },	-- Grimrail Depot
 							groups = {
-								o(237474, {	-- Huge Crate of Weapons
-									i(118643),	-- Huge Crate of Weapons (QI!)
+								objective(1, {	-- 0/1 Huge Crate of Weapons
+									providers = {
+										{ "i", 118643 },	-- Huge Crate of Weapons
+										{ "o", 237474 },	-- Huge Crate of Weapons
+									},
+								}),
+								objective(2, {	-- 0/1 Skylord Tovra slain
+									provider = { "n", 80005 },	-- Skylord Tovra
 								}),
 								i(118924, {	-- Cache of Arms
 									i(114073, {	-- Turbulent Hood
@@ -623,8 +652,14 @@ root(ROOTS.ExpansionFeatures,
 							qg = 87999,	-- Skylord Omnuron
 							maps = { 601, 602 },	-- Skyreach
 							groups = {
-								o(237467, {	-- Pristine Plumage
-									i(118622),	-- Pristine Plumage (QI!)
+								objective(1, {	-- 0/1 Pristine Plumage
+									providers = {
+										{ "i", 118622 },	-- Pristine Plumage
+										{ "o", 237467 },	-- Pristine Plumage
+									},
+								}),
+								objective(2, {	-- 0/1 High Sage Viryx slain
+									provider = { "n", 76266 },	-- High Sage Viryx
 								}),
 								i(119093),	-- Aviana's Feather (TOY!)
 							},
@@ -635,6 +670,12 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 595 },	-- Iron Docks
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Horribly Acidic Solution
+									provider = { "i", 118617 },	-- Horribly Acidic Solution
+								}),
+								objective(2, {	-- 0/1 Skulloc slain
+									provider = { "n", 83612 },	-- Skulloc <Son of Gruul>
+								}),
 								o(237462, {	-- Horribly Acidic Solution
 									i(118647),	-- Horribly Acidic Solution (QI!)
 								}),
@@ -646,6 +687,12 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 595 },	-- Iron Docks
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Very Shiny Thing
+									provider = { "i", 118647 },	-- Very Shiny Thing
+								}),
+								objective(2, {	-- 0/1 Skulloc slain
+									provider = { "n", 83612 },	-- Skulloc <Son of Gruul>
+								}),
 								o(237478, {	-- Very Shiny Thing
 									i(118617),	-- Very Shiny Thing (QI!)
 								}),
@@ -659,30 +706,48 @@ root(ROOTS.ExpansionFeatures,
 							qg = 88004,	-- Zen'kiki
 							maps = { 620, 621 },	-- The Everbloom
 							groups = {
-								i(118935),	-- Ever-Blooming Frond (TOY!)
-								o(237472, {	-- Strangely-Glowing Frond
-									i(118627),	-- Strangely-Glowing Frond (QI!)
+								objective(1, {	-- 0/1 Strangely-Glowing Frond
+									providers = {
+										{ "i", 118627 },	-- Strangely-Glowing Frond
+										{ "o", 237472 },	-- Strangely-Glowing Frond
+									},
 								}),
+								objective(2, {	-- 0/1 Yalnu slain
+									provider = { "n", 83846 },	-- Yalnu
+								}),
+								i(118935),	-- Ever-Blooming Frond (TOY!)
 							},
 						}),
 						q(37160, {	-- Cleaving Time
 							qg = 88007,	-- Gamon
 							maps = { 606, 607, 608, 609 },	-- Grimrail Depot
 							groups = {
-								i(118937),	-- Gamon's Braid (TOY!)
-								o(237475, {	-- Iron Limbcleaver
-									i(118644),	-- Iron Limbcleaver (QI!)
+								objective(1, {	-- 0/1 Iron Limbcleaver
+									providers = {
+										{ "i", 118644 },	-- Iron Limbcleaver
+										{ "o", 237475 },	-- Iron Limbcleaver
+									},
 								}),
+								objective(2, {	-- 0/1 Skylord Tovra slain
+									provider = { "n", 80005 },	-- Skylord Tovra
+								}),
+								i(118937),	-- Gamon's Braid (TOY!)
 							},
 						}),
 						q(37151, {	-- Cold Steel
 							qg = 88026,	-- John J. Keeshan
 							maps = { 606, 607, 608, 609 },	-- Grimrail Depot
 							groups = {
-								i(118918),	-- Bloody Bandanna
-								o(237484, {	-- Iron Autocannon
-									i(118653),	-- Iron Autocannon (QI!)
+								objective(1, {	-- 0/1 Iron Autocannon
+									providers = {
+										{ "i", 118653 },	-- Iron Autocannon
+										{ "o", 237484 },	-- Iron Autocannon
+									},
 								}),
+								objective(2, {	-- 0/1 Skylord Tovra slain
+									provider = { "n", 80005 },	-- Skylord Tovra
+								}),
+								i(118918),	-- Bloody Bandanna
 							},
 						}),
 						q(37209, {	-- Cold Steel Part II
@@ -691,38 +756,61 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 606, 607, 608, 609 },	-- Grimrail Depot
 							repeatable = true,
 							groups = {
-								i(119036),	-- Box of Storied Treasures
-								o(237484, {	-- Iron Autocannon
-									i(118653),	-- Iron Autocannon (QI!)
+								objective(1, {	-- 0/1 Iron Autocannon
+									providers = {
+										{ "i", 118653 },	-- Iron Autocannon
+										{ "o", 237484 },	-- Iron Autocannon
+									},
 								}),
+								objective(2, {	-- 0/1 Skylord Tovra slain
+									provider = { "n", 80005 },	-- Skylord Tovra
+								}),
+								i(119036),	-- Box of Storied Treasures
 							},
 						}),
 						q(37152, {	-- Cro's Revenge
 							qg = 87991,	-- Cro Threadstrong
 							maps = { 573 },	-- Bloodmaul Slag Mines
 							groups = {
+								objective(1, {	-- 0/1 Giant Ogre Head
+									provider = { "i", 118534 },	-- Giant Ogre Head
+								}),
+								objective(2, {	-- 0/1 Gug'rokk slain
+									provider = { "n", 74790 },	-- Gug'rokk <Bloodmaul Slave Traders>
+								}),
 								i(119083),	-- Fruit Basket (TOY!)
-								i(118534),	-- Giant Ogre Head (QI!)
 							},
 						}),
 						q(37162, {	-- Damsels and Dragons
 							qg = 88001,	-- Maximillian of Northshire
 							maps = { UPPER_BLACKROCK_SPIRE_WOD, 617, 618 },
 							groups = {
-								i(118927),	-- Maximillian's Laundry
-								o(237469, {	-- Shed Proto-Dragon Claw
-									i(118624),	-- Shed Proto-Dragon Claw (QI!)
+								objective(1, {	-- 0/1 Shed Proto-Dragon Claw
+									providers = {
+										{ "i", 118624 },	-- Shed Proto-Dragon Claw
+										{ "o", 237469 },	-- Shed Proto-Dragon Claw
+									},
 								}),
+								objective(2, {	-- 0/1 Warlord Zaela slain
+									provider = { "n", 77120 },	-- Warlord Zaela <Iron Horde>
+								}),
+								i(118927),	-- Maximillian's Laundry
 							},
 						}),
 						q(37161, {	-- Family Traditions
 							qg = 88000,	-- Pip Quickwit
 							maps = { UPPER_BLACKROCK_SPIRE_WOD, 617, 618 },
 							groups = {
-								i(118926),	-- Huge Pile of Skins
-								o(237468, {	-- Pip's Improved Skinner
-									i(118623),	-- Pip's Improved Skinner (QI!)
+								objective(1, {	-- 0/1 Pip's Improved Skinner
+									providers = {
+										{ "i", 118623 },	-- Pip's Improved Skinner
+										{ "o", 237468 },	-- Pip's Improved Skinner
+									},
 								}),
+								objective(2, {	-- 0/1 Warlord Zaela slain
+									provider = { "n", 77120 },	-- Warlord Zaela <Iron Horde>
+								}),
+								i(118926),	-- Huge Pile of Skins
 							},
 						}),
 						q(33814, {	-- Fast Expansion
@@ -747,8 +835,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 574, 575, 576 },	-- Shadowmoon Burial Grounds
 							repeatable = true,
 							groups = {
-								o(237471, {	-- Silver-Lined Arrow
-									i(118626),	-- Silver-Lined Arrow (QI!)
+								objective(1, {	-- 0/1 Silver-Lined Arrow
+									providers = {
+										{ "i", 118626 },	-- Silver-Lined Arrow
+										{ "o", 237471 },	-- Silver-Lined Arrow
+									},
+								}),
+								objective(2, {	-- 0/1 Ner'zhul slain
+									provider = { "n", 76407 },	-- Ner'zhul
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -757,8 +851,14 @@ root(ROOTS.ExpansionFeatures,
 							qg = 87994,	-- Moroes <Tower Steward>
 							maps = { 595 },	-- Iron Docks
 							groups = {
-								o(237462, {	-- Horribly Acidic Solution
-									i(118617),	-- Horribly Acidic Solution (QI!)
+								objective(1, {	-- 0/1 Horribly Acidic Solution
+									providers = {
+										{ "i", 118617 },	-- Horribly Acidic Solution
+										{ "o", 237462 },	-- Horribly Acidic Solution
+									},
+								}),
+								objective(2, {	-- 0/1 Skulloc slain
+									provider = { "n", 83612 },	-- Skulloc <Son of Gruul>
 								}),
 								i(119092),	-- Moroes' Famous Polish (TOY!)
 							},
@@ -769,8 +869,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { UPPER_BLACKROCK_SPIRE_WOD, 617, 618 },	-- Upper Blackrock Spire
 							repeatable = true,
 							groups = {
-								o(237481, {	-- Bottled Flamefly
-									i(118650),	-- Spire Flamefly (QI!)
+								objective(1, {	-- 0/1 Spire Flamefly
+									providers = {
+										{ "i", 118650 },	-- Spire Flamefly
+										{ "o", 237481 },	-- Bottled Flamefly
+									},
+								}),
+								objective(2, {	-- 0/1 Warlord Zaela slain
+									provider = { "n", 77120 },	-- Warlord Zaela <Iron Horde>
 								}),
 								i(119036),	-- Box of Storied Treasures
 							},
@@ -779,21 +885,33 @@ root(ROOTS.ExpansionFeatures,
 							qg = 88025,	-- Mylune
 							maps = { 620, 621 },	-- The Everbloom
 							groups = {
-								i(118921),	-- Everbloom Peachick (PET!)
-								o(237483, {	-- Rustling Peachick Nest
-									i(118652),	-- Tiny Peachick Hatchling (QI!)
+								objective(1, {	-- 0/1 Tiny Peachick Hatchling
+									providers = {
+										{ "i", 118652 },	-- Tiny Peachick Hatchling
+										{ "o", 237483 },	-- Rustling Peachick Nest
+									},
 								}),
+								objective(2, {	-- 0/1 Yalnu slain
+									provider = { "n", 83846 },	-- Yalnu
+								}),
+								i(118921),	-- Everbloom Peachick (PET!)
 							},
 						}),
 						q(37179, {	-- For the Children!
 							qg = 88009,	-- Millhouse Manastorm
 							maps = { UPPER_BLACKROCK_SPIRE_WOD, 617, 618 },	-- Upper Blackrock Spire
 							groups = {
+								objective(1, {	-- 0/1 Miniature Iron Star
+									providers = {
+										{ "i", 118645 },	-- Miniature Iron Star
+										{ "o", 237476 },	-- Miniature Iron Star
+									},
+								}),
+								objective(2, {	-- 0/1 Warlord Zaela slain
+									provider = { "n", 77120 },	-- Warlord Zaela <Iron Horde>
+								}),
 								i(118938),	-- Manastorm's Duplicator (TOY!)
 								follower(455),	-- Millhouse Manastorm
-								o(237476, {	-- Miniature Iron Star
-									i(118645),	-- Miniature Iron Star (QI!)
-								}),
 							},
 						}),
 						q(37146, {	-- Go Fetch
@@ -801,12 +919,18 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 593 },	-- Auchindoun
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Nightmare Bell
+									providers = {
+										{ "i", 118648 },	-- Nightmare Bell
+										{ "o", 237479 },	-- Nightmare Bell
+									},
+								}),
+								objective(2, {	-- 0/1 Teron'gor slain
+									provider = { "n", 77734 },	-- Teron'gor <Shadow Council>
+								}),
 								i(119042, {	-- Crate of Valuable Treasures
 									sym = SYM_WOD_COMMON_DUNGEON_SLOTS(DIFFICULTY.DUNGEON.MULTI.NORMAL_MYTHIC,
 										HANDS, WAIST, LEGS, CHEST, FEET, HEAD, WRIST, SHOULDER, BACK, NECK, FINGER),
-								}),
-								o(237479, {	-- Nightmare Bell
-									i(118648),	-- Nightmare Bell (QI!)
 								}),
 							},
 						}),
@@ -814,10 +938,16 @@ root(ROOTS.ExpansionFeatures,
 							qg = 87998,	-- Sunwalker Dezco
 							maps = { 601, 602 },	-- Skyreach
 							groups = {
-								i(118928),	-- Faintly-Sparkling Cache
-								o(237466, {	-- Sun Crystal
-									i(118621),	-- Sun Crystal (QI!)
+								objective(1, {	-- 0/1 Sun Crystal
+									providers = {
+										{ "i", 118621 },	-- Sun Crystal
+										{ "o", 237466 },	-- Sun Crystal
+									},
 								}),
+								objective(2, {	-- 0/1 High Sage Viryx slain
+									provider = { "n", 76266 },	-- High Sage Viryx
+								}),
+								i(118928),	-- Faintly-Sparkling Cache
 							},
 						}),
 						q(37242, {	-- Learning Is Painful
@@ -826,8 +956,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 606, 607, 608, 609 },	-- Grimrail Depot
 							repeatable = true,
 							groups = {
-								o(237474, {	-- Huge Crate of Weapons
-									i(118643),	-- Huge Crate of Weapons (QI!)
+								objective(1, {	-- 0/1 Huge Crate of Weapons
+									providers = {
+										{ "i", 118643 },	-- Huge Crate of Weapons
+										{ "o", 237474 },	-- Huge Crate of Weapons
+									},
+								}),
+								objective(2, {	-- 0/1 Skylord Tovra slain
+									provider = { "n", 80005 },	-- Skylord Tovra
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -838,8 +974,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 620, 621 },	-- The Everbloom
 							repeatable = true,
 							groups = {
-								o(237473, {	-- Overgrown Artifact
-									i(118628),	-- Overgrown Artifact (QI!)
+								objective(1, {	-- 0/1 Overgrown Artifact
+									providers = {
+										{ "i", 118628 },	-- Overgrown Artifact
+										{ "o", 237473 },	-- Overgrown Artifact
+									},
+								}),
+								objective(2, {	-- 0/1 Yalnu slain
+									provider = { "n", 83846 },	-- Yalnu
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -850,8 +992,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 573 },	-- Bloodmaul Slag Mines
 							repeatable = true,
 							groups = {
-								o(237461, {	-- Olaf's Shield
-									i(118616),	-- Olaf's Shield (QI!)
+								objective(1, {	-- 0/1 Olaf's Shield
+									providers = {
+										{ "i", 118616 },	-- Olaf's Shield
+										{ "o", 237461 },	-- Olaf's Shield
+									},
+								}),
+								objective(2, {	-- 0/1 Gug'rokk slain
+									provider = { "n", 74790 },	-- Gug'rokk <Bloodmaul Slave Traders>
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -862,8 +1010,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { UPPER_BLACKROCK_SPIRE_WOD, 617, 618 },	-- Upper Blackrock Spire
 							repeatable = true,
 							groups = {
-								o(237468, {	-- Pip's Improved Skinner
-									i(118623),	-- Pip's Improved Skinner (QI!)
+								objective(1, {	-- 0/1 Pip's Improved Skinner
+									providers = {
+										{ "i", 118623 },	-- Pip's Improved Skinner
+										{ "o", 237468 },	-- Pip's Improved Skinner
+									},
+								}),
+								objective(2, {	-- 0/1 Warlord Zaela slain
+									provider = { "n", 77120 },	-- Warlord Zaela <Iron Horde>
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -873,8 +1027,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 573 },	-- Bloodmaul Slag Mines
 							isDaily = true,
 							groups = {
-								o(237477, {	-- Ogre Family Tree
-									i(118646),	-- Ogre Family Tree (QI!)
+								objective(1, {	-- 0/1 Ogre Family Tree
+									providers = {
+										{ "i", 118646 },	-- Ogre Family Tree
+										{ "o", 237477 },	-- Ogre Family Tree
+									},
+								}),
+								objective(2, {	-- 0/1 Gug'rokk slain
+									provider = { "n", 74790 },	-- Gug'rokk <Bloodmaul Slave Traders>
 								}),
 								i(119040, {	-- Cache of Mingled Treasures
 									sym = SYM_WOD_COMMON_DUNGEON_SLOTS(DIFFICULTY.DUNGEON.MULTI.NORMAL_MYTHIC,
@@ -886,8 +1046,14 @@ root(ROOTS.ExpansionFeatures,
 							qg = 88024,	-- Oralius
 							maps = { UPPER_BLACKROCK_SPIRE_WOD, 617, 618 },	-- Upper Blackrock Spire
 							groups = {
-								o(237481, {	-- Bottled Flamefly
-									i(118650),	-- Spire Flamefly (QI!)
+								objective(1, {	-- 0/1 Spire Flamefly
+									providers = {
+										{ "i", 118650 },	-- Spire Flamefly
+										{ "o", 237481 },	-- Bottled Flamefly
+									},
+								}),
+								objective(2, {	-- 0/1 Warlord Zaela slain
+									provider = { "n", 77120 },	-- Warlord Zaela <Iron Horde>
 								}),
 								i(118922),	-- Oralius' Whispering Crystal
 							},
@@ -898,10 +1064,16 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 620, 621 },	-- The Everbloom
 							repeatable = true,
 							groups = {
-								i(119036),	-- Box of Storied Treasures
-								o(237483, {	-- Rustling Peachick Nest
-									i(118652),	-- Tiny Peachick Hatchling (QI!)
+								objective(1, {	-- 0/1 Tiny Peachick Hatchling
+									providers = {
+										{ "i", 118652 },	-- Tiny Peachick Hatchling
+										{ "o", 237483 },	-- Rustling Peachick Nest
+									},
 								}),
+								objective(2, {	-- 0/1 Yalnu slain
+									provider = { "n", 83846 },	-- Yalnu
+								}),
+								i(119036),	-- Box of Storied Treasures
 							},
 						}),
 						q(37238, {	-- Secrets of Soulbinding
@@ -910,8 +1082,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 574, 575, 576 },	-- Shadowmoon Burial Grounds
 							repeatable = true,
 							groups = {
-								o(237470, {	-- Dark Parchment
-									i(118625),	-- Dark Parchment (QI!)
+								objective(1, {	-- 0/1 Dark Parchment
+									providers = {
+										{ "i", 118625 },	-- Dark Parchment
+										{ "o", 237470 },	-- Dark Parchment
+									},
+								}),
+								objective(2, {	-- 0/1 Ner'zhul slain
+									provider = { "n", 76407 },	-- Ner'zhul
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -920,8 +1098,14 @@ root(ROOTS.ExpansionFeatures,
 							qg = 88002,	-- Highlord Darion Mograine
 							maps = { 574, 575, 576 },	-- Shadowmoon Burial Grounds
 							groups = {
-								o(237470, {	-- Dark Parchment
-									i(118625),	-- Dark Parchment (QI!)
+								objective(1, {	-- 0/1 Dark Parchment
+									providers = {
+										{ "i", 118625 },	-- Dark Parchment
+										{ "o", 237470 },	-- Dark Parchment
+									},
+								}),
+								objective(2, {	-- 0/1 Ner'zhul slain
+									provider = { "n", 76407 },	-- Ner'zhul
 								}),
 								i(119003),	-- Void Totem (TOY!)
 							},
@@ -931,8 +1115,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 601, 602 },	-- Skyreach
 							repeatable = true,
 							groups = {
-								o(237480, {	-- Bottled Windstorm
-									i(118649),	-- Bottled Windstorm (QI!)
+								objective(1, {	-- 0/1 Bottled Windstorm
+									providers = {
+										{ "i", 118649 },	-- Bottled Windstorm
+										{ "o", 237480 },	-- Bottled Windstorm
+									},
+								}),
+								objective(2, {	-- 0/1 High Sage Viryx slain
+									provider = { "n", 76266 },	-- High Sage Viryx
 								}),
 								i(119043, {	-- Trove of Smoldering Treasures
 									sym = SYM_WOD_COMMON_DUNGEON_SLOTS(DIFFICULTY.DUNGEON.MULTI.NORMAL_MYTHIC,
@@ -946,8 +1136,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 593 },	-- Auchindoun
 							repeatable = true,
 							groups = {
-								o(237464, {	-- Soulsever Blade
-									i(118619),	-- Soulsever Blade (QI!)
+								objective(1, {	-- 0/1 Soulsever Blade
+									providers = {
+										{ "i", 118619 },	-- Soulsever Blade
+										{ "o", 237464 },	-- Soulsever Blade
+									},
+								}),
+								objective(2, {	-- 0/1 Teron'gor slain
+									provider = { "n", 77734 },	-- Teron'gor <Shadow Council>
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -956,20 +1152,32 @@ root(ROOTS.ExpansionFeatures,
 							qg = 87995,	-- Fleet Master Seahorn
 							maps = { 595 },	-- Iron Docks
 							groups = {
-								i(118925),	-- Plundered Booty
-								o(237463, {	-- Strange Brass Compass
-									i(118618),	-- Strange Brass Compass (QI!)
+								objective(1, {	-- 0/1 Strange Brass Compass
+									providers = {
+										{ "i", 118618 },	-- Strange Brass Compass
+										{ "o", 237463 },	-- Strange Brass Compass
+									},
 								}),
+								objective(2, {	-- 0/1 Skulloc slain
+									provider = { "n", 83612 },	-- Skulloc <Son of Gruul>
+								}),
+								i(118925),	-- Plundered Booty
 							},
 						}),
 						q(37154, {	-- The Cure For Death
 							qg = 87997,	-- Leonid Barthalomew the Revered
 							maps = { 593 },	-- Auchindoun
 							groups = {
-								i(118931),	-- Leonid's Bag of Supplies
-								o(237465, {	-- Soulweave Vessel
-									i(118620),	-- Soulweave Vessel (QI!)
+								objective(1, {	-- 0/1 Soulweave Vessel
+									providers = {
+										{ "i", 118620 },	-- Soulweave Vessel
+										{ "o", 237465 },	-- Soulweave Vessel
+									},
 								}),
+								objective(2, {	-- 0/1 Teron'gor slain
+									provider = { "n", 77734 },	-- Teron'gor <Shadow Council>
+								}),
+								i(118931),	-- Leonid's Bag of Supplies
 							},
 						}),
 						q(37234, {	-- The Dark Within
@@ -978,8 +1186,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 601, 602 },	-- Skyreach
 							repeatable = true,
 							groups = {
-								o(237466, {	-- Sun Crystal
-									i(118621),	-- Sun Crystal (QI!)
+								objective(1, {	-- 0/1 Sun Crystal
+									providers = {
+										{ "i", 118621 },	-- Sun Crystal
+										{ "o", 237466 },	-- Sun Crystal
+									},
+								}),
+								objective(2, {	-- 0/1 High Sage Viryx slain
+									provider = { "n", 76266 },	-- High Sage Viryx
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -1001,10 +1215,16 @@ root(ROOTS.ExpansionFeatures,
 							qg = 88003,	-- Cowled Ranger
 							maps = { 574, 575, 576 },	-- Shadowmoon Burial Grounds
 							groups = {
-								i(118923),	-- Sentinel's Companion (PET!)
-								o(237471, {	-- Silver-Lined Arrow
-									i(118626),	-- Silver-Lined Arrow (QI!)
+								objective(1, {	-- 0/1 Silver-Lined Arrow
+									providers = {
+										{ "i", 118626 },	-- Silver-Lined Arrow
+										{ "o", 237471 },	-- Silver-Lined Arrow
+									},
 								}),
+								objective(2, {	-- 0/1 Ner'zhul slain
+									provider = { "n", 76407 },	-- Ner'zhul
+								}),
+								i(118923),	-- Sentinel's Companion (PET!)
 							},
 						}),
 						q(37240, {	-- The Leaf-Reader
@@ -1013,8 +1233,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 620, 621 },	-- The Everbloom
 							repeatable = true,
 							groups = {
-								o(237472, {	-- Strangely-Glowing Frond
-									i(118627),	-- Strangely-Glowing Frond (QI!)
+								objective(1, {	-- 0/1 Strangely-Glowing Frond
+									providers = {
+										{ "i", 118627 },	-- Strangely-Glowing Frond
+										{ "o", 237472 },	-- Strangely-Glowing Frond
+									},
+								}),
+								objective(2, {	-- 0/1 Yalnu slain
+									provider = { "n", 83846 },	-- Yalnu
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -1025,8 +1251,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 595 },	-- Iron Docks
 							repeatable = true,
 							groups = {
-								o(237463, {	-- Strange Brass Compass
-									i(118618),	-- Strange Brass Compass (QI!)
+								objective(1, {	-- 0/1 Strange Brass Compass
+									providers = {
+										{ "i", 118618 },	-- Strange Brass Compass
+										{ "o", 237463 },	-- Strange Brass Compass
+									},
+								}),
+								objective(2, {	-- 0/1 Skulloc slain
+									provider = { "n", 83612 },	-- Skulloc <Son of Gruul>
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -1035,16 +1267,28 @@ root(ROOTS.ExpansionFeatures,
 							qg = 87996,	-- Lilian Voss
 							maps = { 593 },	-- Auchindoun
 							groups = {
-								i(119039),	-- Lilian's Warning Sign (TOY!)
-								o(237464, {	-- Soulsever Blade
-									i(118619),	-- Soulsever Blade (QI!)
+								objective(1, {	-- 0/1 Soulsever Blade
+									providers = {
+										{ "i", 118619 },	-- Soulsever Blade
+										{ "o", 237464 },	-- Soulsever Blade
+									},
 								}),
+								objective(2, {	-- 0/1 Teron'gor slain
+									provider = { "n", 77734 },	-- Teron'gor <Shadow Council>
+								}),
+								i(119039),	-- Lilian's Warning Sign (TOY!)
 							},
 						}),
 						q(37149, {	-- The Void-Gate
 							qg = 88027,	-- Impsy
 							maps = { 574, 575, 576 },	-- Shadowmoon Burial Grounds
 							groups = {
+								objective(1, {	-- 0/1 Void-Gate Key
+									provider = { "i", 118651 },	-- Void-Gate Key
+								}),
+								objective(2, {	-- 0/1 Ner'zhul slain
+									provider = { "n", 76407 },	-- Ner'zhul
+								}),
 								i(118936),	-- Manual of Void-Calling
 								o(237482, {	-- Void-Gate Key
 									i(118651),	-- Void-Gate Key
@@ -1055,8 +1299,14 @@ root(ROOTS.ExpansionFeatures,
 							qg = 87992,	-- Olaf
 							maps = { 573 },	-- Bloodmaul Slag Mines
 							groups = {
-								o(237461, {	-- Olaf's Shield
-									i(118616),	-- Olaf's Shield (QI!)
+								objective(1, {	-- 0/1 Olaf's Shield
+									providers = {
+										{ "i", 118616 },	-- Olaf's Shield
+										{ "o", 237461 },	-- Olaf's Shield
+									},
+								}),
+								objective(2, {	-- 0/1 Gug'rokk slain
+									provider = { "n", 74790 },	-- Gug'rokk <Bloodmaul Slave Traders>
 								}),
 								i(118929),	-- Sack of Mined Ore
 							},
@@ -1065,10 +1315,16 @@ root(ROOTS.ExpansionFeatures,
 							qg = 88005,	-- Lorewalker Cho
 							maps = { 620, 621 },	-- The Everbloom
 							groups = {
-								i(118930),	-- Bag of Everbloom Herbs
-								o(237473, {	-- Overgrown Artifact
-									i(118628),	-- Overgrown Artifact (QI!)
+								objective(1, {	-- 0/1 Overgrown Artifact
+									providers = {
+										{ "i", 118628 },	-- Overgrown Artifact
+										{ "o", 237473 },	-- Overgrown Artifact
+									},
 								}),
+								objective(2, {	-- 0/1 Yalnu slain
+									provider = { "n", 83846 },	-- Yalnu
+								}),
+								i(118930),	-- Bag of Everbloom Herbs
 							},
 						}),
 						q(37233, {	-- Vessel of Virtue
@@ -1077,8 +1333,14 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 593 },	-- Auchindoun
 							repeatable = true,
 							groups = {
-								o(237465, {	-- Soulweave Vessel
-									i(118620),	-- Soulweave Vessel (QI!)
+								objective(1, {	-- 0/1 Soulweave Vessel
+									providers = {
+										{ "i", 118620 },	-- Soulweave Vessel
+										{ "o", 237465 },	-- Soulweave Vessel
+									},
+								}),
+								objective(2, {	-- 0/1 Teron'gor slain
+									provider = { "n", 77734 },	-- Teron'gor <Shadow Council>
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -1089,6 +1351,12 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 574, 575, 576 },	-- Shadowmoon Burial Grounds
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Void-Gate Key
+									provider = { "i", 118651 },	-- Void-Gate Key
+								}),
+								objective(2, {	-- 0/1 Ner'zhul slain
+									provider = { "n", 76407 },	-- Ner'zhul
+								}),
 								i(119036),	-- Box of Storied Treasures
 								o(237482, {	-- Void-Gate Key
 									i(118651),	-- Void-Gate Key

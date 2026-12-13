@@ -10,10 +10,26 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					q(36646, {	-- Your First Engineering Work Order
 						qg = 77365,	-- Zaren Hoffle
 						races = ALLIANCE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Engineering Work Order Started
+								provider = { "n", 86117 },	-- Engineering Work Order
+							}),
+							objective(2, {	-- 0/1 Engineering Work Order
+								provider = { "i", 116845 },	-- Engineering Work Order
+							}),
+						},
 					}),
 					q(37571, {	-- Your First Engineering Work Order
 						qg = 79826,	-- Pozzlow
 						races = HORDE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Engineering Work Order Started
+								provider = { "n", 86117 },	-- Engineering Work Order
+							}),
+							objective(2, {	-- 0/1 Engineering Work Order
+								provider = { "i", 116845 },	-- Engineering Work Order
+							}),
+						},
 					}),
 				}),
 				n(TREASURES, {

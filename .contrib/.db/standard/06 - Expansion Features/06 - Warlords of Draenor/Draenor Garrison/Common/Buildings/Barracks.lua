@@ -36,10 +36,28 @@ root(ROOTS.ExpansionFeatures,
 						q(37126, {	-- An Ogre Without His Sword... (A)
 							qg = 86682,	-- Retired Gorian Centurion (Tormmok)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Vizier Dar'gud slain
+									provider = { "n", 87538 },	-- Vizier Dar'gud
+									coord = { 39.8, 19.0, DRAENOR_NAGRAND },
+								}),
+								objective(2, {	-- 0/1 Tormmok's Sword
+									provider = { "i", 118545 },	-- Tormmok's Sword
+								}),
+							},
 						}),
 						q(37180, {	-- An Ogre Without His Sword... (H)
 							qg = 86682,	-- Retired Gorian Centurion (Tormmok)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Vizier Dar'gud slain
+									provider = { "n", 87538 },	-- Vizier Dar'gud
+									coord = { 39.8, 19.0, DRAENOR_NAGRAND },
+								}),
+								objective(2, {	-- 0/1 Tormmok's Sword
+									provider = { "i", 118545 },	-- Tormmok's Sword
+								}),
+							},
 						}),
 						q(37081, {	-- Burning Rage
 							qg = 86933,	-- Warspear Magus (Vivianne)
@@ -56,10 +74,24 @@ root(ROOTS.ExpansionFeatures,
 						q(37140, {	-- Leorajh's Prayer Beads (A)
 							qg = 86964,	-- Bloodmane Earthbinder (Leorajh)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Leorajh's Prayer Beads
+									provider = { "i", 118571 },	-- Leorajh's Prayer Beads
+									coord = { 51.6, 11.6, SPIRES_OF_ARAK },
+									cr = 87656,	-- Kirox the Wind Dancer
+								}),
+							},
 						}),
 						q(37181, {	-- Leorajh's Prayer Beads (H)
 							qg = 86964,	-- Bloodmane Earthbinder(Leorajh)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Leorajh's Prayer Beads
+									provider = { "i", 118571 },	-- Leorajh's Prayer Beads
+									coord = { 51.6, 11.6, SPIRES_OF_ARAK },
+									cr = 87656,	-- Kirox the Wind Dancer
+								}),
+							},
 						}),
 						q(36947, {	-- New Strength
 							qg = 86682,	-- Retired Gorian Centurion (Tormmok)
@@ -71,18 +103,48 @@ root(ROOTS.ExpansionFeatures,
 						q(37137, {	-- Scrying Hard or Hardly Scrying (A)
 							qg = 86946,	-- Outcast Talonpriest (Talonpriest Ishaal)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Urna's Fathomstaff
+									provider = { "i", 118570 },	-- Urna's Fathomstaff
+									coord = { 69.8, 20.2, SPIRES_OF_ARAK },
+									cr = 87639,	-- Urna Darkfathom
+								}),
+							},
 						}),
 						q(37182, {	-- Scrying Hard or Hardly Scrying (H)
 							qg = 86946,	-- Outcast Talonpriest (Talonpriest Ishaal)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Urna's Fathomstaff
+									provider = { "i", 118570 },	-- Urna's Fathomstaff
+									coord = { 69.8, 20.2, SPIRES_OF_ARAK },
+									cr = 87639,	-- Urna Darkfathom
+								}),
+							},
 						}),
 						q(37128, {	-- Settling Grievances
 							qg = 86945,	-- Sunsworn Warlock (Aeda Brightdawn)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Ambassador Hellmaw slain
+									provider = { "n", 87576 },	-- Ambassador Hellmaw
+									coord = { 34.2, 17.4, TALADOR },
+								}),
+								objective(2, {	-- 0/1 Light of Exodus
+									provider = { "i", 118546 },	-- Light of Exodus
+								}),
+							},
 						}),
 						q(37131, {	-- The Dark Lady's Concern
 							qg = 86933,	-- Warspear Magus (Vivianne)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Acanthus' Remains
+									provider = { "i", 118567 },	-- Acanthus' Remains
+									coord = { 73.4, 42.6, GORGROND },
+									cr = 87626,	-- Acanthus
+								}),
+							},
 						}),
 						q(37047, {	-- The Light's Gift
 							qg = 86934,	-- Sha'tari Defender (Defender Illona)
@@ -91,6 +153,15 @@ root(ROOTS.ExpansionFeatures,
 						q(37127, {	-- The Light of Exodus
 							qg = 86934,	-- Sha'tari Defender (Defender Illona)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Ambassador Hellmaw slain
+									provider = { "n", 87576 },	-- Ambassador Hellmaw
+									coord = { 34.2, 17.4, TALADOR },
+								}),
+								objective(2, {	-- 0/1 Light of Exodus
+									provider = { "i", 118546 },	-- Light of Exodus
+								}),
+							},
 						}),
 						q(37084, {	-- The Shadows Call
 							qg = 86946,	-- Outcast Talonpriest (Talonpriest Ishaal)
@@ -99,6 +170,13 @@ root(ROOTS.ExpansionFeatures,
 						q(37129, {	-- Unwelcome Memories
 							qg = 86927,	-- Stormshield Death Knight (Delvar Ironfist)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Acanthus' Remains
+									provider = { "i", 118567 },	-- Acanthus' Remains
+									coord = { 73.4, 42.6, GORGROND },
+									cr = 87626,	-- Acanthus
+								}),
+							},
 						}),
 					}),
 					n(VENDORS, {

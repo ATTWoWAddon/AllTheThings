@@ -22,6 +22,27 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							sourceQuests = { 36870, 36612 },	-- Luring Nat (A, H)
 							qg = 85984,	-- Nat Pagle
 							requireSkill = FISHING,
+							qi = 116755,	-- Nat's Hookshot (PQI!)
+							groups = {
+								objective(1, {	-- 0/1 Fire Ammonite Lunker
+									provider = { "i", 116748 },	-- Fire Ammonite Lunker
+								}),
+								objective(2, {	-- 0/1 Blackwater Whiptail Lunker
+									provider = { "i", 116749 },	-- Blackwater Whiptail Lunker
+								}),
+								objective(3, {	-- 0/1 Blind Lake Sturgeon Lunker
+									provider = { "i", 116750 },	-- Blind Lake Sturgeon Lunker
+								}),
+								objective(4, {	-- 0/1 Abyssal Gulper Lunker
+									provider = { "i", 116751 },	-- Abyssal Gulper Lunker
+								}),
+								objective(5, {	-- 0/1 Jawless Skulker Lunker
+									provider = { "i", 116752 },	-- Jawless Skulker Lunker
+								}),
+								objective(6, {	-- 0/1 Fat Sleeper Lunker
+									provider = { "i", 116753 },	-- Fat Sleeper Lunker
+								}),
+							},
 						}),
 						q(36517, {	-- Abyssal Gulper Eel
 							sourceQuest = 36132,	-- Anglin' In Our Garrison
@@ -30,6 +51,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							requireSkill = FISHING,
 							races = ALLIANCE_ONLY,
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/10 Abyssal Gulper Eel Egg
+									provider = { "i", 112627 },	-- Abyssal Gulper Eel Egg
+								}),
+							},
 						}),
 						q(35075, {	-- Abyssal Gulper Eel
 							sourceQuest = 36132,	-- Anglin' In Our Garrison
@@ -38,6 +64,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							requireSkill = FISHING,
 							races = HORDE_ONLY,
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/10 Abyssal Gulper Eel Egg
+									provider = { "i", 112627 },	-- Abyssal Gulper Eel Egg
+								}),
+							},
 						}),
 						q(36802, {	-- Abyssal Gulper Lunker
 							qg = 85984,	-- Nat Pagle
@@ -63,7 +94,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							requireSkill = FISHING,
 							races = ALLIANCE_ONLY,
 							isDaily = true,
-							groups = { i(112623) },	-- Pack of Fishing Supplies
+							groups = {
+								objective(1, {	-- 0/10 Blackwater Whiptail Egg
+									provider = { "i", 112626 },	-- Blackwater Whiptail Egg
+								}),
+								i(112623),	-- Pack of Fishing Supplies
+							},
 						}),
 						q(35074, {	-- Blackwater Whiptail
 							sourceQuest = 36132,	-- Anglin' In Our Garrison
@@ -72,7 +108,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							requireSkill = FISHING,
 							races = HORDE_ONLY,
 							isDaily = true,
-							groups = { i(112623) },	-- Pack of Fishing Supplies
+							groups = {
+								objective(1, {	-- 0/10 Blackwater Whiptail Egg
+									provider = { "i", 112626 },	-- Blackwater Whiptail Egg
+								}),
+								i(112623),	-- Pack of Fishing Supplies
+							},
 						}),
 						q(36803, {	-- Blackwater Whiptail Lunker
 							qg = 85984,	-- Nat Pagle
@@ -103,7 +144,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							requireSkill = FISHING,
 							races = ALLIANCE_ONLY,
 							isDaily = true,
-							groups = { i(112623) },	-- Pack of Fishing Supplies
+							groups = {
+								objective(1, {	-- 0/10 Blind Lake Sturgeon Egg
+									provider = { "i", 112629 },	-- Blind Lake Sturgeon Egg
+								}),
+								i(112623),	-- Pack of Fishing Supplies
+							},
 						}),
 						q(35073, {	-- Blind Lake Sturgeon
 							sourceQuest = 36132,	-- Anglin' In Our Garrison
@@ -112,7 +158,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							requireSkill = FISHING,
 							races = HORDE_ONLY,
 							isDaily = true,
-							groups = { i(112623) },	-- Pack of Fishing Supplies
+							groups = {
+								objective(1, {	-- 0/10 Blind Lake Sturgeon Egg
+									provider = { "i", 112629 },	-- Blind Lake Sturgeon Egg
+								}),
+								i(112623),	-- Pack of Fishing Supplies
+							},
 						}),
 						q(36513, {	-- Fat Sleeper
 							sourceQuest = 36132,	-- Anglin' In Our Garrison
@@ -121,7 +172,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							requireSkill = FISHING,
 							races = ALLIANCE_ONLY,
 							isDaily = true,
-							groups = { i(112623) },	-- Pack of Fishing Supplies
+							groups = {
+								objective(1, {	-- 0/10 Fat Sleeper Egg
+									provider = { "i", 112631 },	-- Fat Sleeper Egg
+								}),
+								i(112623),	-- Pack of Fishing Supplies
+							},
 						}),
 						q(35072, {	-- Fat Sleeper
 							sourceQuest = 36132,	-- Anglin' In Our Garrison
@@ -130,7 +186,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							requireSkill = FISHING,
 							races = HORDE_ONLY,
 							isDaily = true,
-							groups = { i(112623) },	-- Pack of Fishing Supplies
+							groups = {
+								objective(1, {	-- 0/10 Fat Sleeper Egg
+									provider = { "i", 112631 },	-- Fat Sleeper Egg
+								}),
+								i(112623),	-- Pack of Fishing Supplies
+							},
 						}),
 						q(36805, {	-- Fat Sleeper Lunker
 							qg = 85984,	-- Nat Pagle
@@ -161,6 +222,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 								79917,	-- Rak'jin
 								85708,	-- Segumi
 							},
+							groups = {
+								objective(1, {	-- 0/1 Find Nat Pagle in Krasarang Wilds
+									provider = { "i", 116754 },	-- Molten Catfish
+								}),
+							},
 						}),
 						q(36510, {	-- Fire Ammonite
 							sourceQuest = 36132,	-- Anglin' In Our Garrison
@@ -169,7 +235,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							requireSkill = FISHING,
 							races = ALLIANCE_ONLY,
 							isDaily = true,
-							groups = { i(112623) },	-- Pack of Fishing Supplies
+							groups = {
+								objective(1, {	-- 0/10 Fire Ammonite Egg
+									provider = { "i", 112628 },	-- Fire Ammonite Egg
+								}),
+								i(112623),	-- Pack of Fishing Supplies
+							},
 						}),
 						q(35066, {	-- Fire Ammonite
 							sourceQuest = 36132,	-- Anglin' In Our Garrison
@@ -178,7 +249,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							requireSkill = FISHING,
 							races = HORDE_ONLY,
 							isDaily = true,
-							groups = { i(112623) },	-- Pack of Fishing Supplies
+							groups = {
+								objective(1, {	-- 0/10 Fire Ammonite Egg
+									provider = { "i", 112628 },	-- Fire Ammonite Egg
+								}),
+								i(112623),	-- Pack of Fishing Supplies
+							},
 						}),
 						q(36800, {	-- Fire Ammonite Lunker
 							qg = 85984,	-- Nat Pagle
@@ -198,7 +274,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							requireSkill = FISHING,
 							races = ALLIANCE_ONLY,
 							isDaily = true,
-							groups = { i(112623) },	-- Pack of Fishing Supplies
+							groups = {
+								objective(1, {	-- 0/10 Jawless Skulker Egg
+									provider = { "i", 112630 },	-- Jawless Skulker Egg
+								}),
+								i(112623),	-- Pack of Fishing Supplies
+							},
 						}),
 						q(35071, {	-- Jawless Skulker
 							sourceQuest = 36132,	-- Anglin' In Our Garrison
@@ -207,7 +288,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							requireSkill = FISHING,
 							races = HORDE_ONLY,
 							isDaily = true,
-							groups = { i(112623) },	-- Pack of Fishing Supplies
+							groups = {
+								objective(1, {	-- 0/10 Jawless Skulker Egg
+									provider = { "i", 112630 },	-- Jawless Skulker Egg
+								}),
+								i(112623),	-- Pack of Fishing Supplies
+							},
 						}),
 						q(36806, {	-- Jawless Skulker Lunker
 							qg = 85984,	-- Nat Pagle
@@ -237,11 +323,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							description = "Requires upgrading your Fishing Shack to level 3 and having at least 100 Draenor Fishing skill (items/buffs included).",
 							qg = 85708,	-- Segumi
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Arcane Trout
+									provider = { "i", 118041 },	-- Arcane Trout
+								}),
+							},
 						}),
 						q(36612, {	-- Luring Nat
 							description = "Requires upgrading your Fishing Shack to level 3 and having at least 100 Draenor Fishing skill (items/buffs included).",
 							qg = 79971,	-- Rak'jin
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Molten Catfish
+									provider = { "i", 116754 },	-- Molten Catfish
+								}),
+							},
 						}),
 						q(38406, {	-- Sea Scorpion Lunker
 							qg = 85984,	-- Nat Pagle

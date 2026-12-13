@@ -152,9 +152,12 @@ root(ROOTS.ExpansionFeatures,
 							q(39278, {	-- The Missing Manifest
 								provider = { "i", 127989 },	-- Waterlogged Manifest
 								groups = {
-									o(243345, {	-- Black Market Chest
+									objective(1, {	-- 0/1 Black Market Shipment
+										providers = {
+											{ "i", 128027 },	-- Black Market Shipment
+											{ "o", 243345 },	-- Black Market Chest
+										},
 										coord = { 59.5, 1.2, DRAENOR_NAGRAND },
-										groups = { i(128027) },	-- Black Market Shipment (QI!)
 									}),
 								},
 							}),
@@ -181,18 +184,33 @@ root(ROOTS.ExpansionFeatures,
 								qg = 94789,	-- Rolosh Wavechaser
 								coord = { 41.6, 72.3, FROSTFIRE_RIDGE },
 								races = HORDE_ONLY,
+								groups = {
+									objective(1, {	-- 0/1 Complete Naval Mission: A Little Combat
+										provider = { "i", 126900 },	-- Ship Blueprint: Destroyer
+									}),
+								},
 							}),
 							q(39666, {	-- Equipping Our Fleet
 								sourceQuest = 39655,	-- If At First You Fail, Try Again!
 								qg = 93822,	-- Merreck Vonder
 								coord = { 28.2, 11.6, DRAENOR_SHADOWMOON_VALLEY },
 								races = ALLIANCE_ONLY,
+								groups = {
+									objective(2, {	-- 0/1 Equipment Blueprint: Blast Furnace
+										provider = { "i", 128274 },	-- Equipment Blueprint: Blast Furnace
+									}),
+								},
 							}),
 							q(39675, {	-- Equipping Our Fleet
 								sourceQuest = 39674,	-- If At First You Fail, Try Again!
 								qg = 94789,	-- Rolosh Wavechaser
 								coord = { 41.6, 72.3, FROSTFIRE_RIDGE },
 								races = HORDE_ONLY,
+								groups = {
+									objective(2, {	-- 0/1 Equipment Blueprint: Blast Furnace
+										provider = { "i", 128274 },	-- Equipment Blueprint: Blast Furnace
+									}),
+								},
 							}),
 							q(39601, {	-- I Sunk Your Battleship
 								sourceQuest = 39665,	-- A True Naval Commander
@@ -271,14 +289,24 @@ root(ROOTS.ExpansionFeatures,
 								qg = 94429,	-- Solog Roark
 								coord = { 29.7, 10.6, DRAENOR_SHADOWMOON_VALLEY },
 								races = ALLIANCE_ONLY,
-								groups = { i(127268) },	-- Ship Blueprint: Transport
+								groups = {
+									objective(1, {	-- 0/1 Learn Ship Blueprint: Transport
+										provider = { "i", 127268 },	-- Ship Blueprint: Transport
+									}),
+									i(127268),	-- Ship Blueprint: Transport
+								},
 							}),
 							q(39241, {	-- Shipbuilding
 								sourceQuest = 39236,	-- Let's Get To Work
 								qg = 94429,	-- Solog Roark
 								coord = { 40.8, 70.2, FROSTFIRE_RIDGE },
 								races = HORDE_ONLY,
-								groups = { i(127268) },	-- Ship Blueprint: Transport
+								groups = {
+									objective(1, {	-- 0/1 Learn Ship Blueprint: Transport
+										provider = { "i", 127268 },	-- Ship Blueprint: Transport
+									}),
+									i(127268),	-- Ship Blueprint: Transport
+								},
 							}),
 							q(39276, {	-- Strange Tools
 								sourceQuest = 39054,	-- Shipbuilding
@@ -291,12 +319,24 @@ root(ROOTS.ExpansionFeatures,
 								qg = 95002,	-- Yanas Seastrike
 								coord = { 29.8, 10.6, DRAENOR_SHADOWMOON_VALLEY },
 								races = ALLIANCE_ONLY,
+								groups = {
+									objective(1, {	-- 0/1 Meet with Khadgar
+										provider = { "n", 92213 },	-- Archmage Khadgar <Sons of Lothar>
+										coord = { 27.6, 10.2, DRAENOR_SHADOWMOON_VALLEY },
+									}),
+								},
 							}),
 							q(37889, {	-- The Invasion of Tanaan
 								sourceQuest = 39242,	-- Ship Shape
 								qg = 94429,	-- Solog Roark
 								coord = { 40.8, 70.2, FROSTFIRE_RIDGE },
 								races = HORDE_ONLY,
+								groups = {
+									objective(1, {	-- 0/1 Meet with Khadgar
+										provider = { "n", 92213 },	-- Archmage Khadgar <Sons of Lothar>
+										coord = { 27.6, 10.2, DRAENOR_SHADOWMOON_VALLEY },
+									}),
+								},
 							}),
 							q(39067, {	-- Upgrading The Fleet
 								sourceQuest = 39665,	-- A True Naval Commander

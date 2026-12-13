@@ -22,9 +22,11 @@ root(ROOTS.ExpansionFeatures,
 								{ 50.4, 57.4, LUNARFALL },
 								{ 51.4, 63.2, LUNARFALL },
 							},
+							qi = 118473,	-- Small Sack of Salvaged Goods (PQI!)
 							groups = {
-								i(118471),	-- Salvaged Parts (QI!)
-								i(118473),	-- Small Sack of Salvaged Goods (QI!)
+								objective(1, {	-- 0/1 Salvaged Parts
+									provider = { "i", 118471 },	-- Salvaged Parts
+								}),
 							},
 						}),
 						q(37045, {	-- Salvaging the Situation
@@ -35,9 +37,11 @@ root(ROOTS.ExpansionFeatures,
 								{ 53.0, 41.4, FROSTWALL },
 								{ 53.8, 36.4, FROSTWALL },
 							},
+							qi = 118473,	-- Small Sack of Salvaged Goods (PQI!)
 							groups = {
-								i(118471),	-- Salvaged Parts (QI!)
-								i(118473),	-- Small Sack of Salvaged Goods (QI!)
+								objective(1, {	-- 0/1 Salvaged Parts
+									provider = { "i", 118471 },	-- Salvaged Parts
+								}),
 							},
 						}),
 					}),
