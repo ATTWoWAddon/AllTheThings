@@ -718,6 +718,10 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				lvl = 53,
 			}),
 			q(97404, {	-- Too Bad to Bear
+				sourceQuests = {
+					97264,	-- Shardtooth Pulling
+					97403,	-- Two-Headed Ravagers
+				},
 				qg = 11718,	-- Sarna Brownhorn
 				coord = { 58.2, 12.8, MAP.WINTERSPRING },
 				timeline = { TIMELINE.ADDED_1_60_1 },
