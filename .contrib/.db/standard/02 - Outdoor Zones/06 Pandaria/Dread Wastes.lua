@@ -204,6 +204,10 @@ maproot(PANDARIA, DREAD_WASTES, {
 						timeline = { ADDED_5_1_0 },
 						isDaily = true,
 						groups = {
+							objective(1, {	-- 0/1 Defeat Flowing Pandaren Spirit
+								provider = { "n", 68462 },	-- Flowing Pandaren Spirit <Grand Master Pet Tamer>
+								coord = { 61.2, 87.6, DREAD_WASTES },
+							}),
 							i(93147, {	-- Pandaren Spirit Pet Supplies
 								sym = {{"select","itemID",
 									89139,	-- Chain Pet Leash
@@ -227,6 +231,10 @@ maproot(PANDARIA, DREAD_WASTES, {
 						sourceAchievement = 6606,	-- Taming Pandaria
 						isDaily = true,
 						groups = {
+							objective(1, {	-- 0/1 Defeat Wastewalker Shu
+								provider = { "n", 66739 },	-- Wastewalker Shu <Grand Master Pet Tamer>
+								coord = { 55.0, 37.4, DREAD_WASTES },
+							}),
 							i(89125),	-- Sack of Pet Supplies
 						},
 					}),
@@ -979,9 +987,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 			q(31398, {	-- Falling to Pieces
 				sourceQuest = 31091,	-- Reunited
 				provider = { "o", 214062 },	-- Glowing Amber
-				qi = 86533,	-- Glowing Amber (PQI!)
 				coord = { 41.8, 63.7, DREAD_WASTES },
 				groups = {
+					objective(1, {	-- 0/1 Glowing Amber (Provided)
+						provider = { "i", 86533 },	-- Glowing Amber (Provided)
+					}),
 					i(84626),	-- Sunset Satin Robe
 					i(84627),	-- Sunset Hide Robes
 					i(84628),	-- Withered Wood Breastplate
@@ -1704,9 +1714,11 @@ maproot(PANDARIA, DREAD_WASTES, {
 				description = "Must be on or have completed |cFFFFD700The Heavens Hum With War|r.",
 				sourceQuest = 31398,	-- Falling to Pieces
 				provider = { "o", 212389 },	-- Scroll of Auspice
-				qi = 84586,	-- Scroll of Auspice (PQI!)
 				coord = { 53.1, 12.4, DREAD_WASTES },
 				groups = {
+					objective(1, {	-- 0/1 Scroll of Auspice (Provided)
+						provider = { "i", 84586 },	-- Scroll of Auspice (Provided)
+					}),
 					i(84071),	-- Charm of Ten Songs
 					i(84072),	-- Braid of Ten Songs
 					i(84073),	-- Knot of Ten Songs
