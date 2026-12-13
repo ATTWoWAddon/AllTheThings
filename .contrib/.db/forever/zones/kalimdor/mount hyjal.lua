@@ -2055,7 +2055,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(98970, {	-- The Eyes of the Spire (Warden)
-				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 60,
 				groups = {
@@ -2068,6 +2069,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(3, {	-- 0/1 Corrupted Helm of the Warden
 						provider = { "i", 279031 },	-- Corrupted Helm of the Warden
 					}),
+					i(280898),	-- Wildstalker's Helm
 				},
 			}),
 			q(95378, {	-- The Hydra's Head
@@ -2813,6 +2815,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 
 root(ROOTS.HiddenQuestTriggers, {
 	q(96452, {	-- TODO: unknown trigger; completed at 21.7, 56.9 in Mount Hyjal (Contributor Report)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(99043, {	-- TODO: unknown trigger; completed while hearthing out of Mount Hyjal after accepting The Eyes of the Spire (Warden) (Contributor Report)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
 });
