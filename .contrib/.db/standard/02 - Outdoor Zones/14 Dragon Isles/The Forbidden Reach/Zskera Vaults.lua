@@ -353,56 +353,26 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				q(73115, {	-- Journal Entry: Silence (A)
 					provider = { "i", 202337 },	-- Journal Entry: Silence [A]
 					races = ALLIANCE_ONLY,
-					groups = {
-						objective(1, {	-- 0/1 Journal Entry: Silence (Provided)
-							provider = { "i", 202337 },	-- Journal Entry: Silence (Provided)
-						}),
-					},
 				}),
 				q(74896, {	-- Journal Entry: Silence (H)
 					provider = { "i", 204246 },	-- Journal Entry: Silence [H]
 					races = HORDE_ONLY,
-					groups = {
-						objective(1, {	-- 0/1 Journal Entry: Silence (Provided)
-							provider = { "i", 204246 },	-- Journal Entry: Silence (Provided)
-						}),
-					},
 				}),
 				q(73114, {	-- Journal Entry: The Creches (A)
 					provider = { "i", 202336 },	-- Journal Entry: The Creches [A]
 					races = ALLIANCE_ONLY,
-					groups = {
-						objective(1, {	-- 0/1 Journal Entry: The Creches (Provided)
-							provider = { "i", 202336 },	-- Journal Entry: The Creches (Provided)
-						}),
-					},
 				}),
 				q(74883, {	-- Journal Entry: The Creches (H)
 					provider = { "i", 204223 },	-- Journal Entry: The Creches [H]
 					races = HORDE_ONLY,
-					groups = {
-						objective(1, {	-- 0/1 Journal Entry: The Creches (Provided)
-							provider = { "i", 204223 },	-- Journal Entry: The Creches (Provided)
-						}),
-					},
 				}),
 				q(73108, {	-- Journal Entry: The Prisoner (A)
 					provider = { "i", 202327 },	-- Journal Entry: The Prisoner [A]
 					races = ALLIANCE_ONLY,
-					groups = {
-						objective(1, {	-- 0/1 Sending Stone: The Prisoner (Provided)
-							provider = { "i", 202327 },	-- Sending Stone: The Prisoner (Provided)
-						}),
-					},
 				}),
 				q(74903, {	-- Journal Entry: The Prisoner (H)
 					provider = { "i", 204253 },	-- Journal Entry: The Prisoner [H]
 					races = HORDE_ONLY,
-					groups = {
-						objective(1, {	-- 0/1 Sending Stone: The Prisoner (Provided)
-							provider = { "i", 204253 },	-- Sending Stone: The Prisoner (Provided)
-						}),
-					},
 				}),
 			}),
 			n(SPECIAL, {

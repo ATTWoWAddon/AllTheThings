@@ -330,11 +330,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				sourceQuest = 30825,	-- Kota Blend
 				qg = 60503,	-- Uncle Keenbean
 				coord = { 42.4, 69.6, KUN_LAI_SUMMIT },
-				groups = {
-					objective(1, {	-- 0/1 Bundle of Kafa'kota Berries (Provided)
-						provider = { "i", 80944 },	-- Bundle of Kafa'kota Berries (Provided)
-					}),
-				},
+				qi = 80944,	-- Bundle of Kafa'kota Berries (PQI!)
 			}),
 			q(30820, {	-- A Funeral
 				sourceQuest = 30819,	-- Preparing the Remains
@@ -1685,9 +1681,6 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				provider = { "i", 89317 },	-- Claw of Anger
 				maps = { TOWNLONG_STEPPES },
 				groups = {
-					objective(1, {	-- 0/1 Claw of Anger (Provided)
-						provider = { "i", 89317 },	-- Claw of Anger (Provided)
-					}),
 					i(90912),	-- Angerforged Stompers
 					i(90914),	-- Boots of Raging Haze
 					i(90907),	-- Boots of Unbreakable Umbrage
@@ -2044,11 +2037,6 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				provider = { "i", 80241 },	-- Muskpaw's Keepsake
 				coord = { 70.3, 71.9, KUN_LAI_SUMMIT },
 				cr = 59335,	-- Burilgi Despoiler
-				groups = {
-					objective(1, {	-- 0/1 Muskpaw's Keepsake (Provided)
-						provider = { "i", 80241 },	-- Muskpaw's Keepsake (Provided)
-					}),
-				},
 			}),
 			q(30612, {	-- The Leader Hozen
 				sourceQuests = {
@@ -2234,15 +2222,13 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 					{ 70.0, 23.6, VALLEY_OF_THE_FOUR_WINDS },	-- Messenger Grummle
 				},
 				races = ALLIANCE_ONLY,
+				qi = 85688,	-- A Missive from Lorewalker Cho (PQI!)
 				groups = {
-					objective(1, {	-- 0/1 A Missive from Lorewalker Cho (Provided)
-						provider = { "i", 85688 },	-- A Missive from Lorewalker Cho (Provided)
-					}),
-					objective(2, {	-- 0/1 Speak with the Highroad Grummle
+					objective(1, {	-- 0/1 Speak with the Highroad Grummle
 						provider = { "n", 62738 },	-- Highroad Grummle
 						coord = { 70.0, 23.4, VALLEY_OF_THE_FOUR_WINDS },
 					}),
-					objective(3, {	-- 0/1 Speak with Brewmaster Boof
+					objective(2, {	-- 0/1 Speak with Brewmaster Boof
 						provider = { "n", 63367 },	-- Brewmaster Boof
 						coord = { 72.6, 93.0, KUN_LAI_SUMMIT },
 					}),
@@ -2260,15 +2246,13 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 					{ 45.7, 43.8, THE_JADE_FOREST },
 				},
 				races = HORDE_ONLY,
+				qi = 85694,	-- A Missive from Lorewalker Cho (PQI!)
 				groups = {
-					objective(1, {	-- 0/1 A Missive from Lorewalker Cho (Provided)
-						provider = { "i", 85694 },	-- A Missive from Lorewalker Cho (Provided)
-					}),
-					objective(2, {	-- 0/1 Speak with the Highroad Grummle
+					objective(1, {	-- 0/1 Speak with the Highroad Grummle
 						provider = { "n", 62738 },	-- Highroad Grummle
 						coord = { 70.0, 23.4, VALLEY_OF_THE_FOUR_WINDS },
 					}),
-					objective(3, {	-- 0/1 Speak with Brewmaster Boof
+					objective(2, {	-- 0/1 Speak with Brewmaster Boof
 						provider = { "n", 63367 },	-- Brewmaster Boof
 						coord = { 72.6, 93.0, KUN_LAI_SUMMIT },
 					}),

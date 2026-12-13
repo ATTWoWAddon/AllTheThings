@@ -39,11 +39,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 						{ 36.6, 76.6, SHRINE_OF_SEVEN_STARS },
 					},
 					classes = exclude(ROGUE, ALL_CLASSES),
-					groups = {
-						objective(1, {	-- 0/1 Mysterious Note (Provided)
-							provider = { "i", 87261 },	-- Mysterious Note (Provided)
-						}),
-					},
+					qi = 87261,	-- Mysterious Note (PQI!)
 				}),
 				q(31489, {	-- Stranger in a Strange Land
 					providers = {
@@ -56,11 +52,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 						{ 36.6, 76.6, SHRINE_OF_SEVEN_STARS },
 					},
 					classes = { ROGUE },
-					groups = {
-						objective(1, {	-- 0/1 Mysterious Note (Provided)
-							provider = { "i", 87262 },	-- Mysterious Note (Provided)
-						}),
-					},
+					qi = 87262,	-- Mysterious Note (PQI!)
 				}),
 				q(31454, {	-- A Legend in the Making
 					sourceQuests = {

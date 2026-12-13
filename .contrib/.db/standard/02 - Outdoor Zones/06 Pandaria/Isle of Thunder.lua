@@ -873,20 +873,18 @@ maproot(PANDARIA, {
 				q(32505, {	-- The Crumbled Chamberlain
 					provider = { "o", 218072 },	-- Head of the Chamberlain
 					isWeekly = true,
+					qi = 93792,	-- Head of the Chamberlain (PQI!)
 					groups = {
-						objective(1, {	-- 0/1 Head of the Chamberlain (Provided)
-							provider = { "i", 93792 },	-- Head of the Chamberlain (Provided)
-						}),
-						objective(2, {	-- 0/1 Hair of the Chamberlain
+						objective(1, {	-- 0/1 Hair of the Chamberlain
 							provider = { "i", 93795 },	-- Hair of the Chamberlain
 						}),
-						objective(3, {	-- 0/1 Shoulder of the Chamberlain
+						objective(2, {	-- 0/1 Shoulder of the Chamberlain
 							provider = { "i", 93793 },	-- Shoulder of the Chamberlain
 						}),
-						objective(4, {	-- 0/1 Staff of the Chamberlain
+						objective(3, {	-- 0/1 Staff of the Chamberlain
 							provider = { "i", 93794 },	-- Staff of the Chamberlain
 						}),
-						objective(5, {	-- 0/1 Torso of the Chamberlain
+						objective(4, {	-- 0/1 Torso of the Chamberlain
 							provider = { "i", 93796 },	-- Torso of the Chamberlain
 						}),
 						ach(8105),	-- The Crumble Bundle

@@ -1690,11 +1690,7 @@ maproot(KHAZ_ALGAR, {
 					},
 					qg = 231820,	-- Ve'nari
 					coord = { 75.9, 34.2, KARESH },
-					groups = {
-						objective(1, {	-- 0/1 Ve'nari's Package (Provided)
-							provider = { "i", 232623 },	-- Ve'nari's Package (Provided)
-						}),
-					},
+					qi = 232623,	-- Ve'nari's Package (PQI!)
 				}),
 				q(85196, {	-- Tag, You're It
 					sourceQuest = 85186,	-- A Cage for Alleria

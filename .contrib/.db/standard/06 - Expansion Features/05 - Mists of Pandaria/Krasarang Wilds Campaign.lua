@@ -353,33 +353,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						qg = 67508,	-- Colossal Viseclaw
 						coord = { 58.7, 38.7, KRASARANG_WILDS },
 						isDaily = true,
-						groups = {
-							objective(1, {	-- 0/1 Colossal Viseclaw (Provided)
-								provider = { "i", 91836 },	-- Colossal Viseclaw (Provided)
-							}),
-						},
+						qi = 91836,	-- Colossal Viseclaw (PQI!)
 					}),
 					q(32184, {	-- Beastmaster's Quarry: The Crane
 						sourceQuest = 32164,	-- Beastmaster's Hunt: The Crane
 						qg = 67503,	-- Ancient Bloodcrown Crane
 						coord = { 40.3, 60.0, KRASARANG_WILDS },
 						isDaily = true,
-						groups = {
-							objective(1, {	-- 0/1 Ancient Bloodcrown Crane (Provided)
-								provider = { "i", 91834 },	-- Ancient Bloodcrown Crane (Provided)
-							}),
-						},
+						qi = 91834,	-- Ancient Bloodcrown Crane (PQI!)
 					}),
 					q(32185, {	-- Beastmaster's Quarry: The Tiger
 						sourceQuest = 32165,	-- Beastmaster's Hunt: The Tiger
 						qg = 67498,	-- Krasari Elder
 						coord = { 12.9, 37.7, KRASARANG_WILDS },
 						isDaily = true,
-						groups = {
-							objective(1, {	-- 0/1 Krasari Elder (Provided)
-								provider = { "i", 91835 },	-- Krasari Elder (Provided)
-							}),
-						},
+						qi = 91835,	-- Krasari Elder (PQI!)
 					}),
 					q(32401, {	-- Breath of Darkest Shadow
 						sourceQuest = 32400,	-- The Bell Speaks
@@ -1291,33 +1279,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						qg = 67508,	-- Colossal Viseclaw
 						coord = { 58.7, 38.7, KRASARANG_WILDS },
 						isDaily = true,
-						groups = {
-							objective(1, {	-- 0/1 Colossal Viseclaw (Provided)
-								provider = { "i", 91836 },	-- Colossal Viseclaw (Provided)
-							}),
-						},
+						qi = 91836,	-- Colossal Viseclaw (PQI!)
 					}),
 					q(32181, {	-- Beastmaster's Quarry: The Crane
 						sourceQuests = { 32161 },	-- Beastmaster's Hunt: The Crane
 						qg = 67503,	-- Ancient Bloodcrown Crane
 						coord = { 40.3, 60.0, KRASARANG_WILDS },
 						isDaily = true,
-						groups = {
-							objective(1, {	-- 0/1 Ancient Bloodcrown Crane (Provided)
-								provider = { "i", 91834 },	-- Ancient Bloodcrown Crane (Provided)
-							}),
-						},
+						qi = 91834,	-- Ancient Bloodcrown Crane (PQI!)
 					}),
 					q(32182, {	-- Beastmaster's Quarry: The Tiger
 						sourceQuests = { 32162 },	-- Beastmaster's Hunt: The Tiger
 						qg = 67498,	-- Krasari Elder
 						coord = { 13.0, 37.7, KRASARANG_WILDS },
 						isDaily = true,
-						groups = {
-							objective(1, {	-- 0/1 Krasari Elder (Provided)
-								provider = { "i", 91835 },	-- Krasari Elder (Provided)
-							}),
-						},
+						qi = 91835,	-- Krasari Elder (PQI!)
 					}),
 					q(32214, {	-- Bilgewater Infiltrators
 						sourceQuests = { 32108 },	-- Domination Point
@@ -1450,11 +1426,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						sourceQuests = { 32318 },	-- Regeneration Takes Time
 						qg = 68023,	-- Vol'jin
 						coord = { 71.6, 93.1, KUN_LAI_SUMMIT },
+						qi = 92510,	-- Vol'jin's Hearthstone (PQI!)
 						groups = {
-							objective(1, {	-- 0/1 Vol'jin's Hearthstone (Provided)
-								provider = { "i", 92510 },	-- Vol'jin's Hearthstone (Provided)
-							}),
-							objective(2, {	-- 0/1 Use Vol'jin's Hearthstone
+							objective(1, {	-- 0/1 Use Vol'jin's Hearthstone
 								provider = { "n", 68083 },	-- Vol'jin's Hearthstone
 							}),
 						},

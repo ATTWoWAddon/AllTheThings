@@ -211,11 +211,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				provider = { "i", 203651 },	-- Saza's Blade
 				coord = { 66.9, 12.7, THE_AZURE_SPAN },
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 50
-				groups = {
-					objective(1, {	-- 0/1 Saza's Blade (Provided)
-						provider = { "i", 203651 },	-- Saza's Blade (Provided)
-					}),
-				},
 			}),
 
 			-- Language Furbolg 75

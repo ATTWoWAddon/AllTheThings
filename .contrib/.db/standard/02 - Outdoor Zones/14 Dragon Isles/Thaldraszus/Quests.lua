@@ -782,10 +782,8 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					sourceQuests = { 66473 },	-- The Land Awakens
 					provider = { "n", 189188 },	-- Sharnax
 					coord = { 54.8, 64.3, THALDRASZUS },
+					qi = 200537,	-- Bundle of Primalist Orders (PQI!)
 					groups = {
-						objective(1, {	-- 0/1 Bundle of Primalist Orders (Provided)
-							provider = { "i", 200537 },	-- Bundle of Primalist Orders (Provided)
-						}),
 						i(200537),	-- Bundle of Primalist Orders
 					},
 				}),
@@ -1785,11 +1783,6 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					description = "Drops from Mudgatu.",
 					provider = { "i", 200586 },	-- Derelict Sunglasses
 					coord = { 40.6, 45.4, THALDRASZUS },
-					groups = {
-						objective(1, {	-- 0/1 Derelict Sunglasses (Provided)
-							provider = { "i", 200586 },	-- Derelict Sunglasses (Provided)
-						}),
-					},
 				}),
 				q(72270, {	-- HQT for talking to Zeldis after 'Derelict Fashion' (70377)
 					name = "Talk to Zeldis",
@@ -1813,10 +1806,8 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					sourceQuests = { 72352 },	-- HQT for moving closer to Sneaky Mud Mask npc
 					provider = { "n", 198590 },	-- Sneaky Mud Mask
 					coord = { 38.6, 46.4, THALDRASZUS },
+					qi = 198818,	-- Sneaky Mud Mask (PQI!)
 					groups = {
-						objective(1, {	-- 0/1 Sneaky Mud Mask (Provided)
-							provider = { "i", 198818 },	-- Sneaky Mud Mask (Provided)
-						}),
 						i(200872),	-- Living Mud Mask (PET!)
 					},
 				}),

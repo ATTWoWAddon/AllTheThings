@@ -25,11 +25,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						coord = { 45.4, 53.4, LUNARFALL },
 						requireSkill = ENCHANTING,
 						races = ALLIANCE_ONLY,
-						groups = {
-							objective(1, {	-- 0/1 Enchanted Highmaul Bracer (Provided)
-								provider = { "i", 115350 },	-- Enchanted Highmaul Bracer (Provided)
-							}),
-						},
+						qi = 115350,	-- Enchanted Highmaul Bracer (PQI!)
 					}),
 					q(36256, {	-- The Arakkoan Enchanter [H]
 						sourceQuest = 36255,	-- Enchanted Highmaul Bracer
@@ -37,11 +33,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						coord = { 47.6, 38.7, FROSTWALL },
 						requireSkill = ENCHANTING,
 						races = HORDE_ONLY,
-						groups = {
-							objective(1, {	-- 0/1 Enchanted Highmaul Bracer (Provided)
-								provider = { "i", 115350 },	-- Enchanted Highmaul Bracer (Provided)
-							}),
-						},
+						qi = 115350,	-- Enchanted Highmaul Bracer (PQI!)
 					}),
 					q(36645, {	-- Your First Enchanting Work Order
 						qg = 77354,	-- Ayada the White

@@ -36,9 +36,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 					}, {	-- RENOWN 7 --
 					}, {	-- RENOWN 8 --
 						q(97383, {	-- Spirit Corrosion
-							objective(1, {	-- 0/1 Corrosive Relic (Provided)
-								provider = { "i", 278048 },	-- Corrosive Relic (Provided)
-							}),
+							qi = 278048,	-- Corrosive Relic (PQI!)
 						}),
 					}, {	-- RENOWN 9 --
 						q(97141, {	-- Spoils of the Vaults
@@ -252,11 +250,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 					}, {	-- RENOWN 13 --
 					}, {	-- RENOWN 14 --
 						q(97384, {	-- More Spirit Corrosion
-							groups = {
-								objective(1, {	-- 0/1 Corrosive Bijou (Provided)
-									provider = { "i", 278050 },	-- Corrosive Bijou (Provided)
-								}),
-							},
+							qi = 278050,	-- Corrosive Bijou (PQI!)
 						}),
 					}, {	-- RENOWN 15 --
 					}, {	-- RENOWN 16 --

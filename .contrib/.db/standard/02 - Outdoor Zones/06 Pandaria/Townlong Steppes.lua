@@ -806,11 +806,7 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				sourceQuests = { 30976 },	-- Joining the Hunt
 				qg = 62274,	-- Taran Zhu
 				coord = { 54.0, 78.0, TOWNLONG_STEPPES },
-				groups = {
-					objective(1, {	-- 0/1 Shado-Pan Crossbow Bolt Bundle (Provided)
-						provider = { "i", 83023 },	-- Shado-Pan Crossbow Bolt Bundle (Provided)
-					}),
-				},
+				qi = 83023,	-- Shado-Pan Crossbow Bolt Bundle (PQI!)
 			}),
 			q(31049, {	-- In Sprite Of Everything
 				qgs = {
@@ -848,11 +844,7 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				},
 				qg = 62124,	-- Initiate Pao-Me
 				coord = { 67.3, 80.6, TOWNLONG_STEPPES },
-				groups = {
-					objective(1, {	-- 0/1 Quiver of Shado-Pan Fire Arrows (Provided)
-						provider = { "i", 83136 },	-- Quiver of Shado-Pan Fire Arrows (Provided)
-					}),
-				},
+				qi = 83136,	-- Quiver of Shado-Pan Fire Arrows (PQI!)
 			}),
 			q(30976, {	-- Joining the Hunt
 				sourceQuests = { 30975 },	-- The Taking of Dusklight Bridge

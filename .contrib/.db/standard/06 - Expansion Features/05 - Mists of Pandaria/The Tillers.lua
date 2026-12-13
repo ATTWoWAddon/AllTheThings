@@ -1247,10 +1247,8 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						{ "i",  86421 },	-- Old Man Thistle's Almanac
 					},
 					coord = { 31.5, 53.3, VALLEY_OF_THE_FOUR_WINDS_CAVERN_OF_ENDLESS_ECHOES },
+					qi = 86421,	-- Old Man Thistle's Almanac (PQI!)
 					groups = {
-						objective(1, {	-- 0/1 Old Man Thistle's Almanac (Provided)
-							provider = { "i", 86421 },	-- Old Man Thistle's Almanac (Provided)
-						}),
 						ach(7296),	-- Ain't Lost No More
 					},
 				}),

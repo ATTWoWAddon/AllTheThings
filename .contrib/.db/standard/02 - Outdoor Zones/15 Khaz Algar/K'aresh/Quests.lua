@@ -3765,11 +3765,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 					sourceQuests = { 85053 },	-- Obtaining Permits
 					qg = 232008,	-- Cartel Boss Xy'eolm
 					coord = { 50.2, 19.3, KARESH_TAZAVESH },
-					groups = {
-						objective(1, {	-- 0/1 Aftermarket Ledger (Provided)
-							provider = { "i", 244847 },	-- Aftermarket Ledger (Provided)
-						}),
-					},
+					qi = 244847,	-- Aftermarket Ledger (PQI!)
 				}),
 				q(85055, {	-- Expired Goods
 					sourceQuests = { 85054 },	-- Articles of Acquisition

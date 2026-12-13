@@ -825,11 +825,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuest = 35013,	-- Lithic's Gift
 				qg = 80834,	-- Memory of Lithic
 				coord = { 60.5, 38.8, SPIRES_OF_ARAK },
-				groups = {
-					objective(1, {	-- 0/1 Lithic's Gift (Provided)
-						provider = { "i", 113010 },	-- Lithic's Gift (Provided)
-					}),
-				},
+				qi = 113010,	-- Lithic's Gift (PQI!)
 			}),
 			q(36059, {	-- A Worthy Vessel
 				sourceQuest = 35895,	-- Terokk's Fall
@@ -1020,11 +1016,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 80157,	-- Darkscryer Raastok
 				coord = { 36.8, 24.5, SPIRES_OF_ARAK },
-				groups = {
-					objective(1, {	-- 0/1 Apexis Interface (Provided)
-						provider = { "i", 115444 },	-- Apexis Interface (Provided)
-					}),
-				},
+				qi = 115444,	-- Apexis Interface (PQI!)
 			}),
 			q(34921, {	-- Cult of the Ravenspeakers
 				sourceQuests = {
@@ -1382,13 +1374,11 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 86475,	-- Talon Guard Kurekk
 				coord = { 64.1, 37.0, SPIRES_OF_ARAK },
+				qi = 117493,	-- Scuffed Bangle (PQI!)
 				groups = {
 					objective(1, {	-- 0/1 Travel to Lithic's Rest
 						provider = { "n", 80834 },	-- Memory of Lithic
 						coord = { 60.4, 38.8, SPIRES_OF_ARAK },
-					}),
-					objective(2, {	-- 0/1 Scuffed Bangle (Provided)
-						provider = { "i", 117493 },	-- Scuffed Bangle (Provided)
 					}),
 				},
 			}),
@@ -1846,11 +1836,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuest = 35611,	-- Return to Veil Terokk
 				qg = 81770,	-- Reshad
 				coord = { 45.9, 45.7, SPIRES_OF_ARAK },
-				groups = {
-					objective(1, {	-- 0/1 The Eye of Anzu (Provided)
-						provider = { "i", 115273 },	-- The Eye of Anzu (Provided)
-					}),
-				},
+				qi = 115273,	-- The Eye of Anzu (PQI!)
 			}),
 			q(37141, {	-- Talonpriest Ishaal
 				sourceQuests = {	-- all "Between Arak and a Hard Place" criteria

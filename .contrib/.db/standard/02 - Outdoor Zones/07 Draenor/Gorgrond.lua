@@ -947,22 +947,14 @@ maproot(DRAENOR, GORGROND, {
 					provider = { "o", 235129 },	-- Enriched Seeds
 					coord = { 49.4, 70.9, GORGROND },
 					races = ALLIANCE_ONLY,
-					groups = {
-						objective(1, {	-- 0/1 Enriched Seeds (Provided)
-							provider = { "i", 112970 },	-- Enriched Seeds (Provided)
-						}),
-					},
+					qi = 112970,	-- Enriched Seeds (PQI!)
 				}),
 				q(35406, {	-- Super Seeds (H)
 					sourceQuest = 35151,	-- Your Base, Your Choice
 					provider = { "o", 235129 },	-- Enriched Seeds
 					coord = { 49.4, 70.9, GORGROND },
 					races = HORDE_ONLY,
-					groups = {
-						objective(1, {	-- 0/1 Enriched Seeds (Provided)
-							provider = { "i", 112970 },	-- Enriched Seeds (Provided)
-						}),
-					},
+					qi = 112970,	-- Enriched Seeds (PQI!)
 				}),
 				q(35708, {	-- Tangleheart (A)
 					sourceQuest = 35063,	-- We Need an Outpost
@@ -1866,11 +1858,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 					provider = { "o", 233391 },	-- Weaponization Orders
 					coord = { 47.7, 52.0, GORGROND },
-					groups = {
-						objective(1, {	-- 0/1 Weaponization Orders (Provided)
-							provider = { "i", 116909 },	-- Weaponization Orders (Provided)
-						}),
-					},
+					qi = 116909,	-- Weaponization Orders (PQI!)
 				}),
 				q(35882, {	-- The Interest of Bruto
 					sourceQuest = 34703,	-- The Axe of Kor'gall
@@ -2623,11 +2611,7 @@ maproot(DRAENOR, GORGROND, {
 				icon = 133352,
 				provider = { "o", 229330 },	-- Mysterious Ring
 				coord = { 39.6, 39.9, GORGROND },
-				groups = {
-					objective(1, {	-- 0/1 Mysterious Ring (Provided)
-						provider = { "i", 110459 },	-- Mysterious Ring (Provided)
-					}),
-				},
+				qi = 110459,	-- Mysterious Ring (PQI!)
 			}),
 			q(36495, {	-- News from Talador (A)
 				qg = 75127,	-- Vindicator Maraad

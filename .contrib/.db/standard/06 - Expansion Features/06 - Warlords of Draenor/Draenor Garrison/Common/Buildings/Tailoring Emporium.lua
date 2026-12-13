@@ -13,11 +13,7 @@ root(ROOTS.ExpansionFeatures,
 							qg = 84776,	-- Aerun
 							requireSkill = TAILORING,
 							races = ALLIANCE_ONLY,
-							groups = {
-								objective(1, {	-- 0/1 Ameeka's Tome of Tailoring (Provided)
-									provider = { "i", 115454 },	-- Ameeka's Tome of Tailoring (Provided)
-								}),
-							},
+							qi = 115454,	-- Ameeka's Tome of Tailoring (PQI!)
 						}),
 						q(36643, {	-- Your First Tailoring Work Order
 							qg = 77382,	-- Christopher Macdonald

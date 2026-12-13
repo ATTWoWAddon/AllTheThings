@@ -21,10 +21,8 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					sourceQuestNumRequired = 1,
 					provider = { "n", 185878 },	-- Ambassador Taurasza
 					coord = { 48.3, 88.7, THE_WAKING_SHORES },
+					qi = 192469,	-- Vibrant Life Bloom (PQI!)
 					groups = {
-						objective(1, {	-- 0/1 Vibrant Life Bloom (Provided)
-							provider = { "i", 192469 },	-- Vibrant Life Bloom (Provided)
-						}),
 						i(192469),	-- Vibrant Life Bloom
 					},
 				}),
@@ -421,11 +419,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					sourceQuests = { 66025 },	-- The Nokhud Threat
 					provider = { "n", 181198 },	-- Khanam Matra Sarest
 					coord = { 60.0, 37.5, OHNAHRAN_PLAINS },
-					groups = {
-						objective(1, {	-- 0/1 Khanam Matra's Message (Provided)
-							provider = { "i", 192472 },	-- Khanam Matra's Message (Provided)
-						}),
-					},
+					qi = 192472,	-- Khanam Matra's Message (PQI!)
 				}),
 				q(66222, {	-- The Calm Before the Storm
 					sourceQuests = { 66201 },	-- Hooves of War
@@ -1638,10 +1632,8 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					sourceQuests = { 65898 },	-- Proto Problems
 					provider = { "n", 191154 },	-- Skyscribe Adenedal
 					coord = { 66.3, 24.3, OHNAHRAN_PLAINS },
+					qi = 198354,	-- The Black Locus (PQI!)
 					groups = {
-						objective(1, {	-- 0/1 The Black Locus (Provided)
-							provider = { "i", 198354 },	-- The Black Locus (Provided)
-						}),
 						i(200278),	-- Drake Archaeologist's Shawl
 						i(197407),	-- Renewed Proto-Drake: Spiked Throat (MM!)
 						i(198354),	-- The Black Locus

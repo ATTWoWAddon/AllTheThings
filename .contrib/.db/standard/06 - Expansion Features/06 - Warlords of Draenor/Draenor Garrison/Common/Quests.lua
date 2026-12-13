@@ -208,11 +208,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 78487,	-- Rokhan
 					coord = { 51.6, 51.6, FROSTWALL },
 					races = HORDE_ONLY,
-					groups = {
-						objective(1, {	-- 0/1 Gazlowe's Payment (Provided)
-							provider = { "i", 109747 },	-- Gazlowe's Payment (Provided)
-						}),
-					},
+					qi = 109747,	-- Gazlowe's Payment (PQI!)
 				}),
 				q(34035, {	-- I Know The Drill!
 					sourceQuest = 34034,	-- Garrison Campaign: Grinding Gears
@@ -1566,11 +1562,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					sourceQuest = 36220,	-- How Tough Are You?
 					qg = 84720,	-- Kroggol the Wall
 					coord = { 56.8, 19.2, DRAENOR_NAGRAND },
-					groups = {
-						objective(1, {	-- 0/50 Blood Stone (Provided)
-							provider = { "i", 114996 },	-- Blood Stone (Provided)
-						}),
-					},
+					qi = 114996,	-- Blood Stone (PQI!)
 				}),
 				q(36222, {	-- The Champion of Blood
 					sourceQuest = 36221,	-- Entry Fee
@@ -3875,11 +3867,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				provider = { "i", 116438 },	-- Burned-Out Hand Cannon
 				requireSkill = ENGINEERING,
 				races = HORDE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Burned-Out Hand Cannon (Provided)
-						provider = { "i", 116438 },	-- Burned-Out Hand Cannon (Provided)
-					}),
-				},
 			}),
 			q(38296, {	-- Herbs Galore
 				qgs = {
@@ -4369,11 +4356,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				provider = { "i", 115287 },	-- Intricate Crimson Pendant
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Intricate Crimson Pendant (Provided)
-						provider = { "i", 115287 },	-- Intricate Crimson Pendant (Provided)
-					}),
-				},
 			}),
 			q(35556, {	-- The Secrets of Gorgrond
 				qg = 81492,	-- Bodrick Grey

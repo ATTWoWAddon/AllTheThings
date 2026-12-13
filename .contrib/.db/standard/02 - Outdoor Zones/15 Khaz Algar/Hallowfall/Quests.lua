@@ -1158,11 +1158,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				provider = { "n", 217609 },	-- Barahl Lynflayme
 				coord = { 69.2, 43.8, HALLOWFALL },
 				isBreadcrumb = true,
-				groups = {
-					objective(1, {	-- 0/1 Valrin's Sweetrolls (Provided)
-						provider = { "i", 228409 },	-- Valrin's Sweetrolls (Provided)
-					}),
-				},
+				qi = 228409,	-- Valrin's Sweetrolls (PQI!)
 			}),
 			q(79300, {	-- The Notebook
 				sourceQuests = { 79304 },	-- Care Package
@@ -1422,17 +1418,15 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				sourceQuests = { 82477 },	-- A Helping Farmhand
 				provider = { "n", 224378 },	-- Orren Masyn
 				coord = { 47.3, 64.8, HALLOWFALL },
+				qi = 224193,	-- Orren's Message (PQI!)
 				groups = {
-					objective(1, {	-- 0/1 Orren's Message (Provided)
-						provider = { "i", 224193 },	-- Orren's Message (Provided)
-					}),
-					objective(2, {	-- 0/6 Crimson Charmer
+					objective(1, {	-- 0/6 Crimson Charmer
 						providers = {
 							{ "i", 224098 },	-- Crimson Charmer
 							{ "o", 446362 },	-- Crimson Charmer
 						},
 					}),
-					objective(3, {	-- 0/6 Amber Bloom
+					objective(2, {	-- 0/6 Amber Bloom
 						providers = {
 							{ "i", 224099 },	-- Amber Bloom
 							{ "o", 446363 },	-- Amber Bloom

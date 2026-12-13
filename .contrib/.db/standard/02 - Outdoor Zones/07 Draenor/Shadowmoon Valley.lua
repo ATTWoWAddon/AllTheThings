@@ -372,10 +372,8 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 26.9, 6.6, DRAENOR_SHADOWMOON_VALLEY },
 				requireSkill = FISHING,
 				races = ALLIANCE_ONLY,
+				qi = 114875,	-- Eventide Fishing Journal (PQI!)
 				groups = {
-					objective(1, {	-- 0/1 Eventide Fishing Journal (Provided)
-						provider = { "i", 114875 },	-- Eventide Fishing Journal (Provided)
-					}),
 					garrisonBuilding(64),	-- Fishing Shack
 					i(248335, {	-- Stormwind Wooden Stool (DECOR!)
 						timeline = { ADDED_11_2_7 },
@@ -529,11 +527,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				provider = { "o", 258980 },	-- Cursed Tome
 				coord = { 37.6, 59.3, DRAENOR_SHADOWMOON_VALLEY },
 				lvl = 110,
-				groups = {
-					objective(1, {	-- 0/1 Cursed Tome (Provided)
-						provider = { "i", 141361 },	-- Cursed Tome (Provided)
-					}),
-				},
+				qi = 141361,	-- Cursed Tome (PQI!)
 			}),
 			q(33765, {	-- Dark Enemies
 				sourceQuest = 33075,	-- A Hero's Welcome
@@ -869,11 +863,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 					{ 57.4, 21.6, DRAENOR_SHADOWMOON_VALLEY },
 				},
 				races = ALLIANCE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Curious Growth (Provided)
-						provider = { "i", 119317 },	-- Curious Growth (Provided)
-					}),
-				},
+				qi = 119317,	-- Curious Growth (PQI!)
 			}),
 			q(34784, {	-- Fun with Fungus
 				sourceQuest = 34783,	-- Naielle, the Rangari
@@ -1662,9 +1652,6 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				provider = { "i", 119208 },	-- The Prophet's Arcanum
 				races = ALLIANCE_ONLY,
 				groups = {
-					objective(1, {	-- 0/1 The Prophet's Arcanum (Provided)
-						provider = { "i", 119208 },	-- The Prophet's Arcanum (Provided)
-					}),
 					i(251549, {	-- Emblem of the Naaru's Blessing (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),

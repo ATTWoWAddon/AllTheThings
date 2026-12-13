@@ -429,83 +429,38 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					q(75772, {	-- Flask Manager
 						provider = { "i", 205912 },	-- Leather-Wrapped Flask
 						coord = { 58.5, 56.4, ZARALEK_CAVERN },
-						groups = {
-							objective(1, {	-- 0/1 Leather-Wrapped Flask (Provided)
-								provider = { "i", 205912 },	-- Leather-Wrapped Flask (Provided)
-							}),
-						},
 					}),
 					q(75770, {	-- A Glass of Bubbly
 						provider = { "i", 205910 },	-- Bubbling Elixir
 						coord = { 56.7, 52.9, ZARALEK_CAVERN },
-						groups = {
-							objective(1, {	-- 0/1 Bubbling Elixir (Provided)
-								provider = { "i", 205910 },	-- Bubbling Elixir (Provided)
-							}),
-						},
 					}),
 					q(75769, {	-- Drawing a Blank
 						provider = { "i", 205909 },	-- Stretched Canvas
 						coord = { 58.5, 51.5, ZARALEK_CAVERN },
-						groups = {
-							objective(1, {	-- 0/1 Stretched Canvas (Provided)
-								provider = { "i", 205909 },	-- Stretched Canvas (Provided)
-							}),
-						},
 					}),
 					q(75771, {	-- Incense Replay
 						provider = { "i", 205911 },	-- Mysterious Incense
 						coord = { 56.0, 57.5, ZARALEK_CAVERN },
-						groups = {
-							objective(1, {	-- 0/1 Mysterious Incense (Provided)
-								provider = { "i", 205911 },	-- Mysterious Incense (Provided)
-							}),
-						},
 					}),
 					q(75767, {	-- Good Time Boy
 						provider = { "i", 205907 },	-- Soaked Totem
 						coord = { 56.0, 50.9, ZARALEK_CAVERN },
-						groups = {
-							objective(1, {	-- 0/1 Soaked Totem (Provided)
-								provider = { "i", 205907 },	-- Soaked Totem (Provided)
-							}),
-						},
 					}),
 					q(75773, {	-- Little Blank Book
 						provider = { "i", 205913 },	-- Blank Notebook
 						coord = { 60.1, 57.4, ZARALEK_CAVERN },
-						groups = {
-							objective(1, {	-- 0/1 Blank Notebook (Provided)
-								provider = { "i", 205913 },	-- Blank Notebook (Provided)
-							}),
-						},
 					}),
 					q(75765, {	-- Liquid Art
 						provider = { "i", 205366 },	-- Dripping Clay Pot
 						coord = { 55.0, 48.9, ZARALEK_CAVERN },
-						groups = {
-							objective(1, {	-- 0/1 Dripping Clay Pot (Provided)
-								provider = { "i", 205366 },	-- Dripping Clay Pot (Provided)
-							}),
-						},
 					}),
 					q(75768, {	-- Lucky Ducky
 						provider = { "i", 205906 },	-- Feathered Friend
 						coord = { 58.7, 50.0, ZARALEK_CAVERN },
-						groups = {
-							objective(1, {	-- 0/1 Feathered Friend (Provided)
-								provider = { "i", 205906 },	-- Feathered Friend (Provided)
-							}),
-						},
 					}),
 					q(75766, {	-- Ruby in the Rough
 						provider = { "i", 205900 },	-- Shimmering Draconic Gem
 						-- coord = { x, y, ZARALEK_CAVERN },
-						groups = {
-							objective(1, {	-- 0/1 Shimmering Draconic Gem (Provided)
-								provider = { "i", 205900 },	-- Shimmering Draconic Gem (Provided)
-							}),
-						},
 					}),
 
 					-- Treasurewhiskers --
@@ -514,33 +469,18 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						coord = { 57.3, 49.3, ZARALEK_CAVERN },
 						maxReputation = { FACTION_LOAMM_NIFFEN, 20 },
 						isWeekly = true,
-						groups = {
-							objective(1, {	-- 0/1 Crunchy Beetle (Provided)
-								provider = { "i", 205901 },	-- Crunchy Beetle (Provided)
-							}),
-						},
 					}),
 					q(76004, {	-- Deep Cuts
 						provider = { "i", 205902 },	-- Deepflayer Claw
 						coord = { 57.6, 56.4, ZARALEK_CAVERN },
 						maxReputation = { FACTION_LOAMM_NIFFEN, 20 },
 						isWeekly = true,
-						groups = {
-							objective(1, {	-- 0/1 Deepflayer Claw (Provided)
-								provider = { "i", 205902 },	-- Deepflayer Claw (Provided)
-							}),
-						},
 					}),
 					q(75936, {	-- Slimy Yet Satisfying
 						provider = { "i", 205795 },	-- Wriggling Worm
 						coord = { 56.9, 52.1, ZARALEK_CAVERN },
 						maxReputation = { FACTION_LOAMM_NIFFEN, 20 },
 						isWeekly = true,
-						groups = {
-							objective(1, {	-- 0/1 Wriggling Worm (Provided)
-								provider = { "i", 205795 },	-- Wriggling Worm (Provided)
-							}),
-						},
 					}),
 				})),
 				n(SCENARIO_COMPLETION, {

@@ -239,11 +239,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 							{ 53.5, 76.4, KRASARANG_WILDS },	-- Cranfur the Noodler
 						},
 						-- this had SQs listed, but it was available to me on an alliance character that had done 0 quests in jade forest, not even the intro, so i think it was an oversight.
-						groups = {
-							objective(1, {	-- 0/1 Letter to Sungshin Ironpaw (Provided)
-								provider = { "i", 86392 },	-- Letter to Sungshin Ironpaw (Provided)
-							}),
-						},
+						qi = 86392,	-- Letter to Sungshin Ironpaw (PQI!)
 					}),
 					q(31279, {	-- Everything I Know About Cooking (H)
 						qgs = {
@@ -256,11 +252,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 							{ 83.6, 20.2, VALLEY_OF_THE_FOUR_WINDS },	-- Nan Thunderfoot
 							{ 64.2, 61.3, KUN_LAI_SUMMIT },	-- Li Goldendraft
 						},
-						groups = {
-							objective(1, {	-- 0/1 Letter to Sungshin Ironpaw (Provided)
-								provider = { "i", 86392 },	-- Letter to Sungshin Ironpaw (Provided)
-							}),
-						},
+						qi = 86392,	-- Letter to Sungshin Ironpaw (PQI!)
 					}),
 					q(30332, {	-- Fatty Goatsteak
 						sourceQuest = 30257,	-- Learn and Grow V: Halfhill Market
@@ -379,11 +371,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 					58754,	-- Manglemaw
 					58755,	-- Manglemaw's Mother
 				},
-				groups = {
-					objective(1, {	-- 0/1 Enormous Crocolisk Tail (Provided)
-						provider = { "i", 79237 },	-- Enormous Crocolisk Tail (Provided)
-					}),
-				},
+				qi = 79237,	-- Enormous Crocolisk Tail (PQI!)
 			}),
 			q(29918, {	-- A Lesson in Bravery
 				sourceQuests = {
@@ -414,11 +402,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				},
 				qg = 56205,	-- Liang Thunderfoot
 				coord = { 75.2, 24.1, VALLEY_OF_THE_FOUR_WINDS },
-				groups = {
-					objective(1, {	-- 0/1 Wayward Lamb (Provided)
-						provider = { "i", 76100 },	-- Wayward Lamb (Provided)
-					}),
-				},
+				qi = 76100,	-- Wayward Lamb (PQI!)
 			}),
 			q(29877, {	-- A Poor Grasp of the Basics
 				sourceQuest = 29907,	-- Chen and Li Li
@@ -1114,11 +1098,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				sourceQuest = 29940,	-- Taking a Crop
 				qg = 56207,	-- Ang Thunderfoot
 				coord = { 81.4, 24.9, VALLEY_OF_THE_FOUR_WINDS },
-				groups = {
-					objective(1, {	-- 0/1 Crate of Fresh Produce (Provided)
-						provider = { "i", 76110 },	-- Crate of Fresh Produce (Provided)
-					}),
-				},
+				qi = 76110,	-- Crate of Fresh Produce (PQI!)
 			}),
 			q(29910, {	-- Rampaging Rodents
 				sourceQuest = 29909,	-- Low Turnip Turnout
@@ -1233,11 +1213,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				sourceQuest = 30078,	-- Cleaning House
 				qg = 61026,	-- Emmi
 				coord = { 36.2, 68.4, VALLEY_OF_THE_FOUR_WINDS },
-				groups = {
-					objective(1, {	-- 0/1 Chen's Full Keg (Provided)
-						provider = { "i", 81393 },	-- Chen's Full Keg (Provided)
-					}),
-				},
+				qi = 81393,	-- Chen's Full Keg (PQI!)
 			}),
 			q(30055, {	-- Stormstout's Hops
 				sourceQuests = {

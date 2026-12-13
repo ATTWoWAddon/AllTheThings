@@ -1277,11 +1277,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				icon = 135188,
 				provider = { "o", 229344 },	-- Buried Timewarped Staff
 				coord = { 46.3, 16.0, DRAENOR_NAGRAND },
-				groups = {
-					objective(1, {	-- 0/1 Mysterious Staff (Provided)
-						provider = { "i", 110471 },	-- Mysterious Staff (Provided)
-					}),
-				},
+				qi = 110471,	-- Mysterious Staff (PQI!)
 			}),
 			q(34900, {	-- New Babies
 				sourceQuest = 34819,	-- Fruitful Ventures

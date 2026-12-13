@@ -1165,11 +1165,7 @@ maproot(DRAENOR, TALADOR, {
 			q(33944, {	-- And the Elekk Too?!
 				provider = { "o", 226987 },	-- Ricky
 				coord = { 30.9, 70.8, TALADOR },
-				groups = {
-					objective(1, {	-- 0/1 Ricky (Provided)
-						provider = { "i", 108747 },	-- Ricky (Provided)
-					}),
-				},
+				qi = 108747,	-- Ricky (PQI!)
 			}),
 			q(33967, {	-- Antivenin
 				sourceQuest = 34452,	-- Light's Rest
@@ -1316,6 +1312,7 @@ maproot(DRAENOR, TALADOR, {
 				},
 				provider = { "o", 225778 },	-- Barum's Notes
 				coord = { 76.2, 42.7, TALADOR },
+				qi = 107923,	-- Barum's Notes (PQI!)
 				groups = {
 					objective(1, {	-- 0/1 Honed Crystal tested
 						provider = { "o", 225773 },	-- Honed Crystal
@@ -1328,9 +1325,6 @@ maproot(DRAENOR, TALADOR, {
 					objective(3, {	-- 0/1 Harmonic Crystal tested
 						provider = { "o", 225776 },	-- Harmonic Crystal
 						coord = { 75.7, 44.0, TALADOR },
-					}),
-					objective(4, {	-- 0/1 Barum's Notes (Provided)
-						provider = { "i", 107923 },	-- Barum's Notes (Provided)
 					}),
 				},
 			}),
@@ -2062,11 +2056,7 @@ maproot(DRAENOR, TALADOR, {
 				icon = 133167,
 				provider = { "o", 229331 },	-- A Mystical hat
 				coord = { 45.2, 37.0, TALADOR },
-				groups = {
-					objective(1, {	-- 0/1 Mysterious Hat (Provided)
-						provider = { "i", 110470 },	-- Mysterious Hat (Provided)
-					}),
-				},
+				qi = 110470,	-- Mysterious Hat (PQI!)
 			}),
 			q(34013, {	-- Never Forget
 				sourceQuests = {

@@ -245,11 +245,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 85.2, 66.6, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				cr = 77106,	-- Thunderlord Wrangler
-				groups = {
-					objective(1, {	-- 0/5 Coil of Sturdy Rope (Provided)
-						provider = { "i", 109055 },	-- Coil of Sturdy Rope (Provided)
-					}),
-				},
+				qi = 109055,	-- Coil of Sturdy Rope (PQI!)
 			}),
 			q(34592, {	-- A Gronnling Problem
 				sourceQuest = 34364,	-- For the Horde!
@@ -318,10 +314,8 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 55.7, 75.3, FROSTFIRE_RIDGE },
 				requireSkill = FISHING,
 				races = HORDE_ONLY,
+				qi = 114627,	-- Frostwolf Fishing Journal (PQI!)
 				groups = {
-					objective(1, {	-- 0/1 Frostwolf Fishing Journal (Provided)
-						provider = { "i", 114627 },	-- Frostwolf Fishing Journal (Provided)
-					}),
 					garrisonBuilding(64),	-- Fishing Shack
 				},
 			}),
@@ -701,11 +695,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				provider = { "o", 227504 },	-- Barbed Thunderlord Spear
 				coord = { 84.1, 65.1, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
-				groups = {
-					objective(1, {	-- 0/5 Barbed Thunderlord Spear (Provided)
-						provider = { "i", 109056 },	-- Barbed Thunderlord Spear (Provided)
-					}),
-				},
+				qi = 109056,	-- Barbed Thunderlord Spear (PQI!)
 			}),
 			q(34093, {	-- Getting the Points
 				altQuests = { 34069 },	-- Getting the Points
@@ -911,11 +901,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				groups = appendGroups(DRAENOR_BLACKSMITHING, {
 					i(111813),	-- The Forge, Level 1
 				}),
-				groups = {
-					objective(1, {	-- 0/1 Ghost-Touched Materials (Provided)
-						provider = { "i", 114988 },	-- Ghost-Touched Materials (Provided)
-					}),
-				},
+				qi = 114988,	-- Ghost-Touched Materials (PQI!)
 			}),
 			q(33955, {	-- Missing Pack
 				sourceQuest = 33468,	-- Save Wolf Home
@@ -989,11 +975,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 			q(34464, {	-- Mysterious Boots
 				provider = { "o", 229333 },	-- Mysterious Boots
 				coord = { 67.9, 18.9, FROSTFIRE_RIDGE },
-				groups = {
-					objective(1, {	-- 0/1 Mysterious Boots (Provided)
-						provider = { "i", 110469 },	-- Mysterious Boots (Provided)
-					}),
-				},
+				qi = 110469,	-- Mysterious Boots (PQI!)
 			}),
 			q(36378, {	-- No Pressure, No Diamonds
 				sourceQuest = 36352,	-- Locating the Lapidarist
@@ -1490,11 +1472,6 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				requireSkill = BLACKSMITHING,
 				races = HORDE_ONLY,
 				cr = 74254,	-- Dorogg the Ruthless
-				groups = {
-					objective(1, {	-- 0/1 Fractured Forge Hammer (Provided)
-						provider = { "i", 114965 },	-- Fractured Forge Hammer (Provided)
-					}),
-				},
 			}),
 			q(37563, {	-- The Frostwolves Stand Ready
 				description = "You can only pick one of the three available followers. The other two can be purchased from Nalya Battlehorn in the Level 3 Garrison.",
@@ -1612,6 +1589,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 46.0, 48.6, FROSTFIRE_RIDGE },
 				requireSkill = BLACKSMITHING,
 				races = HORDE_ONLY,
+				qi = 114969,	-- Waruk's Fractured Hammer (PQI!)
 				groups = {
 					objective(1, {	-- 0/1 Kurgthuk the Merciless slain
 						provider = { "n", 84506 },	-- Kurgthuk the Merciless <Taskmaster>
@@ -1624,9 +1602,6 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 					}),
 					objective(3, {	-- 0/50 Salvaged Draenic Metal
 						provider = { "i", 114977 },	-- Salvaged Draenic Metal
-					}),
-					objective(4, {	-- 0/1 Waruk's Fractured Hammer (Provided)
-						provider = { "i", 114969 },	-- Waruk's Fractured Hammer (Provided)
 					}),
 				},
 			}),
@@ -1926,11 +1901,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				requireSkill = BLACKSMITHING,
 				coord = { 41.2, 52.8, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
-				groups = {
-					objective(2, {	-- 0/1 Waruk's Fractured Hammer (Provided)
-						provider = { "i", 114981 },	-- Waruk's Fractured Hammer (Provided)
-					}),
-				},
+				qi = 114981,	-- Waruk's Fractured Hammer (PQI!)
 			}),
 			q(34861, {	-- We Need An Army
 				sourceQuest = 34461,	-- Build Your Barracks

@@ -253,92 +253,42 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 			q(74866, {	-- Journal Entry: Experiments (A)
 				provider = { "i", 204200 },	-- Journal Entry: Experiments [A]
 				races = ALLIANCE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Journal Entry: Experiments (Provided)
-						provider = { "i", 204200 },	-- Journal Entry: Experiments (Provided)
-					}),
-				},
 			}),
 			q(73110, {	-- Journal Entry: Experiments (H)
 				provider = { "i", 202329 },	-- Journal Entry: Experiments [H]
 				races = HORDE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Journal Entry: Experiments (Provided)
-						provider = { "i", 202329 },	-- Journal Entry: Experiments (Provided)
-					}),
-				},
 			}),
 			q(73113, {	-- Journal Entry: Relics (A)
 				provider = { "i", 202335 },	-- Journal Entry: Relics [A]
 				races = ALLIANCE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Journal Entry: Relics (Provided)
-						provider = { "i", 202335 },	-- Journal Entry: Relics (Provided)
-					}),
-				},
 			}),
 			q(74880, {	-- Journal Entry: Relics (H)
 				provider = { "i", 204221 },	-- Journal Entry: Relics [H]
 				races = HORDE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Journal Entry: Relics (Provided)
-						provider = { "i", 204221 },	-- Journal Entry: Relics (Provided)
-					}),
-				},
 			}),
 			q(73109, {	-- Receiving Stone: Final Warning (A)
 				provider = { "i", 202328 },	-- Receiving Stone: Final Warning [A]
 				races = ALLIANCE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Receiving Stone: Final Warning (Provided)
-						provider = { "i", 202328 },	-- Receiving Stone: Final Warning (Provided)
-					}),
-				},
 			}),
 			q(74900, {	-- Receiving Stone: Final Warning (H)
 				provider = { "i", 204250 },	-- Receiving Stone: Final Warning [H]
 				races = HORDE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Receiving Stone: Final Warning (Provided)
-						provider = { "i", 204250 },	-- Receiving Stone: Final Warning (Provided)
-					}),
-				},
 			}),
 			q(73107, {	-- Sending Stone: Initial Report (A)
 				provider = { "i", 202326 },	-- Sending Stone: Initial Report [A]
 				races = ALLIANCE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Sending Stone: Initial Report (Provided)
-						provider = { "i", 202326 },	-- Sending Stone: Initial Report (Provided)
-					}),
-				},
 			}),
 			q(74902, {	-- Sending Stone: Initial Report (H)
 				provider = { "i", 204252 },	-- Sending Stone: Initial Report [H]
 				races = HORDE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Sending Stone: Initial Report (Provided)
-						provider = { "i", 204252 },	-- Sending Stone: Initial Report (Provided)
-					}),
-				},
 			}),
 			q(72944, {	-- Sending Stone: Protest (A)
 				provider = { "i", 202203 },	-- Sending Stone: Protest [A]
 				races = ALLIANCE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Sending Stone: Protest (Provided)
-						provider = { "i", 202203 },	-- Sending Stone: Protest (Provided)
-					}),
-				},
 			}),
 			q(74901, {	-- Sending Stone: Protest (H)
 				provider = { "i", 204251 },	-- Sending Stone: Protest [H]
 				races = HORDE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Sending Stone: Protest (Provided)
-						provider = { "i", 204251 },	-- Sending Stone: Protest (Provided)
-					}),
-				},
 			}),
 			-- Envoy
 			-- Dragonscale

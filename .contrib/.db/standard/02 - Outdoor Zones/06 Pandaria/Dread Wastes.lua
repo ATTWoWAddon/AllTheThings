@@ -949,10 +949,8 @@ maproot(PANDARIA, DREAD_WASTES, {
 				sourceQuest = 31091,	-- Reunited
 				provider = { "o", 214062 },	-- Glowing Amber
 				coord = { 41.8, 63.7, DREAD_WASTES },
+				qi = 86533,	-- Glowing Amber (PQI!)
 				groups = {
-					objective(1, {	-- 0/1 Glowing Amber (Provided)
-						provider = { "i", 86533 },	-- Glowing Amber (Provided)
-					}),
 					i(84626),	-- Sunset Satin Robe
 					i(84627),	-- Sunset Hide Robes
 					i(84628),	-- Withered Wood Breastplate
@@ -1619,10 +1617,8 @@ maproot(PANDARIA, DREAD_WASTES, {
 				sourceQuest = 31398,	-- Falling to Pieces
 				provider = { "o", 212389 },	-- Scroll of Auspice
 				coord = { 53.1, 12.4, DREAD_WASTES },
+				qi = 84586,	-- Scroll of Auspice (PQI!)
 				groups = {
-					objective(1, {	-- 0/1 Scroll of Auspice (Provided)
-						provider = { "i", 84586 },	-- Scroll of Auspice (Provided)
-					}),
 					i(84071),	-- Charm of Ten Songs
 					i(84072),	-- Braid of Ten Songs
 					i(84073),	-- Knot of Ten Songs

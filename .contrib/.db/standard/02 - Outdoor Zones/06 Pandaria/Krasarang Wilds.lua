@@ -1475,11 +1475,7 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				timeline = { ADDED_6_0_3_LAUNCH },
 				requireSkill = FISHING,
 				races = ALLIANCE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Page from Nat's Fishing Journal (Provided)
-						provider = { "i", 116747 },	-- Page from Nat's Fishing Journal (Provided)
-					}),
-				},
+				qi = 116747,	-- Page from Nat's Fishing Journal (PQI!)
 			}),
 			q(36609, {	-- The Great Angler Returns
 				sourceQuests = { 36608 },	-- Finding Nat Pagle
@@ -1488,11 +1484,7 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				timeline = { ADDED_6_0_3_LAUNCH },
 				requireSkill = FISHING,
 				races = HORDE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Page from Nat's Fishing Journal (Provided)
-						provider = { "i", 116747 },	-- Page from Nat's Fishing Journal (Provided)
-					}),
-				},
+				qi = 116747,	-- Page from Nat's Fishing Journal (PQI!)
 			}),
 		}),
 		n(RARES, {

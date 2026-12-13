@@ -1125,11 +1125,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 				sourceQuests = { 79371 },	-- A Royal Cure
 				provider = { "o", 423581 },	-- Broodmother's Egg
 				coord = { 68.1, 39.0, THE_RINGING_DEEPS },
-				groups = {
-					objective(1, {	-- 0/1 Broodmother's Egg (Provided)
-						provider = { "i", 215164 },	-- Broodmother's Egg (Provided)
-					}),
-				},
+				qi = 215164,	-- Broodmother's Egg (PQI!)
 			}),
 		}),
 		header(HEADERS.AchCriteria, 40799.06, {	-- Fearbreaker

@@ -92,11 +92,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 						{ "o", 456062 },	-- Dirty Scroll
 					},
 					coord = { 72.1, 78.5, THE_RINGING_DEEPS },
-					groups = {
-						objective(1, {	-- 0/1 Bounty from Gallywix (Provided)
-							provider = { "i", 224772 },	-- Bounty from Gallywix (Provided)
-						}),
-					},
+					qi = 224772,	-- Bounty from Gallywix (PQI!)
 				}),
 				q(83143, {	-- Good Honest Work
 					sourceQuests = {
@@ -547,11 +543,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					sourceQuests = { 83172 },	-- Black Blood Baton Pass
 					provider = { "o", 500619 },	-- Zirdo's Ledger
 					coord = { 65.6, 80.8, UNDERMINE },
-					groups = {
-						objective(1, {	-- 0/1 Zirdo's Ledger (Provided)
-							provider = { "i", 224797 },	-- Zirdo's Ledger (Provided)
-						}),
-					},
+					qi = 224797,	-- Zirdo's Ledger (PQI!)
 				}),
 				q(83176, {	-- Just a Hunch
 					sourceQuests = {
@@ -1987,11 +1979,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				sourceQuests = { 84376 },	-- Property Devalued
 				provider = { "o", 461492 },	-- Weapons Cache
 				coord = { 44.7, 66.1, UNDERMINE },
-				groups = {
-					objective(2, {	-- 0/1 Crumpled Delivery Note (Provided)
-						provider = { "i", 229392 },	-- Crumpled Delivery Note (Provided)
-					}),
-				},
+				qi = 229392,	-- Crumpled Delivery Note (PQI!)
 			}),
 			q(84381, {	-- Renegotiations
 				sourceQuests = {
@@ -2185,11 +2173,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				},
 				provider = { "n", 228566 },	-- Jazz Mokkitz
 				coord = { 19.8, 56.4, ZULDAZAR },
-				groups = {
-					objective(1, {	-- 0/1 Jazz's Report (Provided)
-						provider = { "i", 228215 },	-- Jazz's Report (Provided)
-					}),
-				},
+				qi = 228215,	-- Jazz's Report (PQI!)
 			}),
 		}),
 		header(HEADERS.AchCriteria, 40894.13, {	-- Sanity's Rest

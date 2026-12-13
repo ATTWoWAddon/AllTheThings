@@ -1238,10 +1238,8 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 				sourceQuests = { 79956 },	-- Legs in the Ceiling
 				provider = { "n", 217994 },	-- Albert
 				coord = { 68.7, 62.3, NERUBAR_LOWER },
+				qi = 216689,	-- Albert's Head (PQI!)
 				groups = {
-					objective(1, {	-- 0/1 Albert's Head (Provided)
-						provider = { "i", 216689 },	-- Albert's Head (Provided)
-					}),
 					i(228446),	-- Albert's Last Gloves
 					i(228445),	-- Deceased Nerubian's Slippers
 					i(228448),	-- Long-Forgotten Girdle
@@ -1609,11 +1607,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 				sourceQuests = { 81969 },	-- An End to the End
 				provider = { "n", 223467 },	-- Faerin Lothar
 				coord = { 48.8, 58.4, AZJ_KAHET },
-				groups = {
-					objective(1, {	-- 0/1 Ryton Blackholme's Breastplate (Provided)
-						provider = { "i", 223247 },	-- Ryton Blackholme's Breastplate (Provided)
-					}),
-				},
+				qi = 223247,	-- Ryton Blackholme's Breastplate (PQI!)
 			}),
 			q(82284, {	-- Remembrance for the Fallen
 				sourceQuests = { 82268 },	-- The Sorrowful Journey Home

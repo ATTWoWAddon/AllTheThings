@@ -715,11 +715,7 @@ maproot(PANDARIA, {
 					sourceQuest = 29723,	-- The Jade Witch
 					qg = 56348,	-- Toya
 					coord = { 47.1, 46.1, THE_JADE_FOREST },
-					groups = {
-						objective(1, {	-- 0/1 Scavenged Jade (Provided)
-							provider = { "i", 76483 },	-- Scavenged Jade (Provided)
-						}),
-					},
+					qi = 76483,	-- Scavenged Jade (PQI!)
 				}),
 				q(29576, {	-- An Air of Worry
 					qg = 59383,	-- Old Man Misteye
