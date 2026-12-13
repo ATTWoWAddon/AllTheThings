@@ -33,18 +33,38 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				q(36160, {	-- Garrison Campaign: Every Rose Has Its Thorn
 					qg = 77209,	-- Baros Alexston
 					coord = { 29.2, 33.1, LUNARFALL },	-- garrison lvl 3
-					groups = { i(114779) },	-- Azerothian Rose (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Azerothian Rose
+							provider = { "i", 114779 },	-- Azerothian Rose
+						}),
+					},
 				}),
 				q(36261, {	-- Garrison Campaign: Missing Grunt
 					qg = 79740,	-- Warmaster Zog
 					coord = { 53.8, 54.6, FROSTWALL },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Find Dul'zak
+							provider = { "n", 84787 },	-- Dul'zak
+						}),
+					},
 				}),
 				q(36161, {	-- Where There Is Smoke...
 					sourceQuest = 36160,	-- Garrison Campaign: Every Rose Has Its Thorn
 					qg = 84684,	-- Lieutenant Thorn <Mission Specialist>
 					coord = { 29.6, 34.4, LUNARFALL },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Rag'sla Thunkblade slain
+							provider = { "n", 84352 },	-- Rag'sla Thunkblade <Azuka's Guard>
+						}),
+						objective(2, {	-- 0/1 Akatha Blazeburn slain
+							provider = { "n", 84354 },	-- Akatha Blazeburn <Azuka's Guard>
+						}),
+						objective(3, {	-- 0/1 Drek the Firecaller slain
+							provider = { "n", 84355 },	-- Drek the Firecaller <Azuka's Guard>
+						}),
+					},
 				}),
 				q(36242, {	-- Where There Is Smoke... (H)
 					sourceQuest = 36261,	-- Garrison Campaign: Missing Grunt
@@ -57,18 +77,39 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						{ 63.8, 44.9, FROSTWALL },	-- Bloody Blade
 					},
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Rag'sla Thunkblade slain
+							provider = { "n", 84738 },	-- Rag'sla Thunkblade <Azuka's Guard>
+						}),
+						objective(2, {	-- 0/1 Akatha Blazeburn slain
+							provider = { "n", 84741 },	-- Akatha Blazeburn <Azuka's Guard>
+						}),
+						objective(3, {	-- 0/1 Drek the Firecaller slain
+							provider = { "n", 84742 },	-- Drek the Firecaller <Azuka's Guard>
+						}),
+					},
 				}),
 				q(36162, {	-- A Stolen Heart
 					sourceQuest = 36161,	-- Where There Is Smoke... (A)
 					qg = 84511,	-- Lieutenant Thorn
 					coord = { 31.6, 33.6, LUNARFALL },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Defeat Azuka Bladefury
+							provider = { "n", 84356 },	-- Azuka Bladefury <Warlord of the Burning Blade>
+						}),
+					},
 				}),
 				q(36248, {	-- A Stolen Heart
 					sourceQuest = 36242,	-- Where There Is Smoke... (H)
 					qg = 79740,	-- Warmaster Zog
 					coord = { 53.8, 54.6, FROSTWALL },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Defeat Azuka Bladefury
+							provider = { "n", 84757 },	-- Azuka Bladefury <Warlord of the Burning Blade>
+						}),
+					},
 				}),
 
 				-- Seismic Matters
@@ -81,6 +122,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 77217,	-- Jr. Surveyor Dorn
 					coord = { 64.5, 69.8, LUNARFALL },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Tremor-Tracker data analysis complete
+							provider = { "n", 77225 },	-- Tremor-Tracker
+						}),
+					},
 				}),
 				q(34028, {	-- These Look Familiar....
 					sourceQuest = 34027,	-- Groundbreaking Data
@@ -99,18 +145,36 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 77160,	-- Hansel Heavyhands
 					coord = { 86.3, 48.9, FROSTFIRE_RIDGE },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Thaelin Darkanvil found
+							provider = { "n", 77161 },	-- Thaelin Darkanvil
+							coord = { 88.4, 49.4, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(34048, {	-- "Mole Machine, Go Home"
 					sourceQuest = 34030,	-- The Captive Engineer
 					qg = 77167,	-- Thaelin Darkanvil (Dark Iron Golem)
 					coord = { 88.4, 49.4, FROSTFIRE_RIDGE },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Mole Machine sent home
+							provider = { "o", 227172 },	-- Iron Horde Mole Machine
+							coord = { 87.7, 51.0, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(34031, {	-- Something to Remember Me By
 					sourceQuest = 34030,	-- The Captive Engineer
 					qg = 77167,	-- Thaelin Darkanvil (Dark Iron Golem)
 					coord = { 88.4, 49.4, FROSTFIRE_RIDGE },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/4 Dark Iron Mines placed
+							provider = { "o", 227183 },	-- Plant Dark Iron Mine
+							coord = { 88.1, 51.4, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(34032, {	-- Privileged Information
 					sourceQuests = {
@@ -119,11 +183,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 					qg = 77167,	-- Thaelin Darkanvil (Dark Iron Golem)
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Thaelin's Notebook
+							provider = { "i", 110453 },	-- Thaelin's Notebook
+							coord = { 86.6, 45.8, FROSTFIRE_RIDGE },
+							cr = 77175,	-- Overlord Blackhammer
+						}),
+					},
 				}),
 				q(34033, {	-- And The Mole You Rode In On
 					sourceQuest = 34032,	-- Privileged Information
 					qg = 77167,	-- Thaelin Darkanvil (Dark Iron Golem)
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Return to Hansel Heavyhands
+							provider = { "n", 77160 },	-- Hansel Heavyhands
+							coord = { 86.4, 48.8, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 
 				-- Grinding Gears
@@ -131,12 +208,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 78487,	-- Rokhan
 					coord = { 51.6, 51.6, FROSTWALL },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Gazlowe's Payment (Provided)
+							provider = { "i", 109747 },	-- Gazlowe's Payment (Provided)
+						}),
+					},
 				}),
 				q(34035, {	-- I Know The Drill!
 					sourceQuest = 34034,	-- Garrison Campaign: Grinding Gears
 					qg = 77928,	-- Gazlowe
 					coord = { 78.2, 55.0, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Drill Clutch released
+							provider = { "o", 228511 },	-- Drill Clutch
+							coord = { 80.0, 56.4, FROSTFIRE_RIDGE },
+						}),
+						objective(2, {	-- 0/1 Kruk Ironjaw slain
+							provider = { "n", 78040 },	-- Kruk Ironjaw
+							coord = { 80.2, 56.8, FROSTFIRE_RIDGE },
+						}),
+						objective(3, {	-- 0/1 Nakeeta Coldtalon slain
+							provider = { "n", 78041 },	-- Nakeeta Coldtalon
+							coord = { 80.2, 56.6, FROSTFIRE_RIDGE },
+						}),
+						objective(4, {	-- 0/1 Drill Clutch re-engaged
+							provider = { "o", 228562 },	-- Drill Clutch
+							coord = { 80.1, 56.4, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(34040, {	-- Maker's Mark
 					sourceQuest = 34035,	-- I Know The Drill!
@@ -158,6 +258,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 77928,	-- Gazlowe
 					coord = { 85.8, 45.8, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Thaelin Darkanvil found
+							provider = { "n", 77161 },	-- Thaelin Darkanvil
+							coord = { 88.4, 49.4, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(34039, {	-- WANTED: Overlord Blackhammer
 					sourceQuest = 34042,	-- A Fellow Gearhead
@@ -167,6 +273,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 					coord = { 88.4, 49.6, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Overlord Blackhammer slain
+							provider = { "n", 77175 },	-- Overlord Blackhammer
+							coord = { 86.6, 45.8, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(34078, {	-- Payment Due for Services Rendered
 					sourceQuest = 34039,	-- WANTED: Overlord Blackhammer
@@ -176,6 +288,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 					coord = { 85.8, 45.8, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Gazlowe brought to roof
+							provider = { "n", 77928 },	-- Gazlowe
+							coord = { 80.0, 56.2, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 
 				-- Awakening
@@ -183,23 +301,73 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 81492,	-- Bodrick Grey
 					coord = { 37.8, 36.8, LUNARFALL },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Speak to Thisalee Crow
+							provider = { "n", 84185 },	-- Thisalee Crow <Druid of the Talon>
+							coord = { 41.0, 43.0, GORGROND },
+						}),
+						objective(2, {	-- 0/1 Duurg slain
+							provider = { "n", 84153 },	-- Duurg
+							coord = { 37.8, 44.6, GORGROND },
+						}),
+					},
 				}),
 				q(36136, {	-- Garrison Campaign: Awakening
 					qg = 78487,	-- Rokhan
 					coord = { 45.7, 43.2, FROSTWALL },
 					races = HORDE_ONLY,
+					groups = {
+						objective(2, {	-- 0/1 Duurg slain
+							provider = { "n", 84153 },	-- Duurg
+							coord = { 37.8, 44.6, GORGROND },
+						}),
+					},
 				}),
 				q(36341, {	-- Primal Fury (A)
 					sourceQuest = 36134,	-- Garrison Campaign: Awakening
 					qg = 84185,	-- Thisalee Crow
 					races = ALLIANCE_ONLY,
-					groups = { follower(217) },	-- Thisalee Crow
+					groups = {
+						objective(1, {	-- 0/1 Meet Bodrick Grey
+							provider = { "n", 85053 },	-- Bodrick Grey <SI:7>
+							coord = { 69.4, 9.0, TALADOR },
+						}),
+						objective(2, {	-- 0/1 Gorgorek slain
+							provider = { "n", 85042 },	-- Gorgorek
+							coord = { 69.0, 3.4, TALADOR },
+						}),
+						objective(3, {	-- 0/1 Azuka Bladefury slain
+							provider = { "n", 85046 },	-- Azuka Bladefury <Warlord of the Burning Blade>
+							coord = { 69.4, 5.6, TALADOR },
+						}),
+						objective(4, {	-- 0/1 Speak to Thisalee
+							provider = { "n", 85252 },	-- Thisalee Crow <Druid of the Talon>
+						}),
+						follower(217),	-- Thisalee Crow
+					},
 				}),
 				q(36342, {	-- Primal Fury (H)
 					sourceQuest = 36136,	-- Garrison Campaign: Awakening
 					qg = 88530,	-- Choluna
 					races = HORDE_ONLY,
-					groups = { follower(217) },	-- Choluna
+					groups = {
+						objective(1, {	-- 0/1 Meet Rokhan
+							provider = { "n", 85054 },	-- Rokhan
+							coord = { 66.8, 9.2, TALADOR },
+						}),
+						objective(2, {	-- 0/1 Gorgorek slain
+							provider = { "n", 85042 },	-- Gorgorek
+							coord = { 69.0, 3.4, TALADOR },
+						}),
+						objective(3, {	-- 0/1 Azuka Bladefury slain
+							provider = { "n", 85046 },	-- Azuka Bladefury <Warlord of the Burning Blade>
+							coord = { 69.4, 5.6, TALADOR },
+						}),
+						objective(4, {	-- 0/1 Speak to Choluna
+							provider = { "n", 85334 },	-- Choluna <Druid of the Talon>
+						}),
+						follower(217),	-- Choluna
+					},
 				}),
 
 				-- Crows In The Field
@@ -225,6 +393,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 					qg = 78187,	-- Thisalee Crow
 					coord = { 39.8, 37.0, GORGROND },
+					groups = {
+						objective(1, {	-- 0/5 Caravan Shipment
+							provider = { "i", 110230 },	-- Caravan Shipment
+						}),
+						objective(2, {	-- 0/1 O'rok's Head
+							provider = { "i", 110231 },	-- O'rok's Head
+							coord = { 40.4, 40.2, GORGROND },
+							cr = 78195,	-- Lieutenant O'rok
+						}),
+					},
 				}),
 				q(34347, {	-- Bladefury's Orders
 					allianceQuestData = {
@@ -243,21 +421,44 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 					qg = 78187,	-- Thisalee Crow
 					coord = { 39.8, 37.0, GORGROND },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Choluna
+							provider = { "n", 78240 },	-- Choluna <Druid of the Talon>
+						}),
+					},
 				}),
 				q(34339, {	-- A Goren's Feast
 					sourceQuest = 34337,	-- The Giant Cauldron
 					qg = 89179,	-- Choluna
 					coord = { 54.2, 56.0, GORGROND },
+					groups = {
+						objective(2, {	-- 0/1 Engorged Stomach
+							provider = { "i", 110278 },	-- Engorged Stomach
+						}),
+					},
 				}),
 				q(34340, {	-- Heating Up
 					sourceQuest = 34337,	-- The Giant Cauldron
 					qg = 74125,	-- Aren Mistshade
 					coord = { 54.2, 56.0, GORGROND },
+					groups = {
+						objective(1, {	-- 0/1 Hissing Geyser temperature taken
+							provider = { "i", 110288 },	-- Aren's Thermometer
+						}),
+					},
 				}),
 				q(34338, {	-- The Descent
 					sourceQuest = 34337,	-- The Giant Cauldron
 					qg = 78251,	-- Thisalee Crow
 					coord = { 54.2, 56.0, GORGROND },
+					groups = {
+						objective(2, {	-- 0/1 Abyssal Earthwarden slain
+							provider = { "n", 78257 },	-- Abyssal Earthwarden
+						}),
+						objective(3, {	-- 0/1 Heart of Gorgorek
+							provider = { "i", 110295 },	-- Heart of Gorgorek
+						}),
+					},
 				}),
 				q(34410, {	-- The Beating Heart
 					sourceQuests = {
@@ -288,6 +489,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				q(35186, {	-- Garrison Campaign: The Sargerei
 					qg = 83858,	-- Khadgar's Servant
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Speak to Bron Skyhorn
+							provider = { "n", 79407 },	-- Bron Skyhorn <Flight Master>
+						}),
+					},
 				}),
 				q(35187, {	-- Infiltrating the Sargerei
 					allianceQuestData = {
@@ -299,31 +505,106 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 88276,	-- Archmage Modera
 					coord = { 43.6, 77.2, DRAENOR_SHADOWMOON_VALLEY },
 					groups = {
-						i(112791),	-- Sargerei Cowl (QI!)
-						i(112904),	-- Sargerei Disguise (QI!)
-						i(112891),	-- Sargerei Robe (QI!)
-						i(112893),	-- Sargerei Slippers (QI!)
+						objective(1, {	-- 0/1 Sargerei Slippers
+							provider = { "i", 112893 },	-- Sargerei Slippers
+							crs = {
+								81541,	-- Sargerei Initiate
+								81542,	-- Sargerei Binder
+								81543,	-- Sargerei Demonlord
+								81605,	-- Sargerei Initiate
+								84888,	-- Sargerei Worker
+								84925,	-- Quartermaster Hershak
+								84945,	-- Sargerei Darkblade
+								85001,	-- Master Sergeant Milgra
+								85121,	-- Lady Temptessa <The Hidden Blade>
+								85168,	-- Sargerei Acolyte
+								86024,	-- Sargerei Demonspeaker
+							},
+						}),
+						objective(2, {	-- 0/1 Sargerei Robe
+							providers = {
+								{ "i", 112891 },	-- Sargerei Robe
+								{ "o", 234457 },	-- Fruit Basket
+							},
+							coord = { 51.1, 77.4, DRAENOR_SHADOWMOON_VALLEY },
+							cr = 84908,	-- Nightshade Consort
+						}),
+						objective(3, {	-- 0/1 Sargerei Cowl
+							providers = {
+								{ "i", 112791 },	-- Sargerei Cowl
+								{ "o", 235636 },	-- Filled Draenic Flask
+							},
+							coord = { 49.9, 73.0, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+						objective(4, {	-- 0/1 Sargerei Disguise
+							provider = { "i", 112904 },	-- Sargerei Disguise
+						}),
+						objective(6, {	-- 0/1 Speak to Soulbinder Zamaya
+							provider = { "n", 81499 },	-- Soulbinder Zamaya
+							coord = { 49.8, 81.4, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+						objective(7, {	-- 0/1 Speak to Anchorite Laanda
+							provider = { "n", 81530 },	-- Anchorite Laanda
+							coord = { 50.0, 81.2, DRAENOR_SHADOWMOON_VALLEY },
+						}),
 					},
 				}),
 				q(35188, {	-- Pesky Podlings
 					sourceQuest = 35187,	-- Infiltrating the Sargerei
 					qg = 81499,	-- Soulbinder Zamaya
 					coord = { 49.8, 81.4, DRAENOR_SHADOWMOON_VALLEY },
+					groups = {
+						objective(1, {	-- 0/8 Wooden Spear
+							provider = { "i", 103994 },	-- Wooden Spear
+							crs = {
+								81502,	-- Shadowglen Thornshooter
+								81637,	-- Shadowglen Spitter
+								81639,	-- Brambleking Fili
+								85309,	-- Shadowglen Spitter
+							},
+						}),
+					},
 				}),
 				q(35189, {	-- The Word of Socrethar
 					sourceQuest = 35187,	-- Infiltrating the Sargerei
 					qg = 81530,	-- Anchorite Laanda
 					coord = { 50.0, 81.2, DRAENOR_SHADOWMOON_VALLEY },
+					groups = {
+						objective(1, {	-- 0/1 "The Eredar Destiny" read
+							provider = { "n", 88388 },	-- The Eredar Destiny
+							coord = { 51.4, 75.6, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+						objective(2, {	-- 0/1 "The Purpose of Unity" read
+							provider = { "n", 88389 },	-- The Purpose of Unity
+							coord = { 50.0, 72.4, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+						objective(3, {	-- 0/1 "The Promise Of Eternity" read
+							provider = { "n", 88390 },	-- The Promise of Eternity
+							coord = { 50.6, 79.6, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+					},
 				}),
 				q(35190, {	-- An Ancient Threat
 					sourceQuest = 35187,	-- Infiltrating the Sargerei
 					qg = 81499,	-- Soulbinder Zamaya
 					coord = { 49.8, 81.4, DRAENOR_SHADOWMOON_VALLEY },
+					groups = {
+						objective(1, {	-- 0/1 Eldermoss slain
+							provider = { "n", 81481 },	-- Eldermoss
+							coord = { 45.4, 73.8, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+					},
 				}),
 				q(35191, {	-- Shattering the Enemy
 					sourceQuest = 35187,	-- Infiltrating the Sargerei
 					qg = 81530,	-- Anchorite Laanda
 					coord = { 50.0, 81.2, DRAENOR_SHADOWMOON_VALLEY },
+					groups = {
+						objective(1, {	-- 0/6 Felstorm Crystal destroyed
+							provider = { "n", 88370 },	-- Felstorm Crystal
+							coord = { 50.4, 75.6, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+					},
 				}),
 				q(35194, {	-- Facing Demons
 					sourceQuests = {
@@ -334,12 +615,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 					qg = 81530,	-- Anchorite Laanda
 					coord = { 50.0, 81.2, DRAENOR_SHADOWMOON_VALLEY },
+					groups = {
+						objective(1, {	-- 0/1 Invokaz slain
+							provider = { "n", 81697 },	-- Invokaz
+							coord = { 45.8, 80.6, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+					},
 				}),
 				q(35195, {	-- Socrethar's Fury
 					sourceQuest = 35194,	-- Facing Demons
 					provider = { "o", 231918 },	-- Laanda's Scroll
 					coord = { 50.0, 81.2, DRAENOR_SHADOWMOON_VALLEY },
-					groups = { i(119134) },	-- Sargerei Disguise (TOY!)
+					groups = {
+						objective(2, {	-- 0/1 Sargerei Battle Plans
+							provider = { "i", 119127 },	-- Sargerei Battle Plans
+							coord = { 50.6, 82.4, DRAENOR_SHADOWMOON_VALLEY },
+							cr = 81858,	-- Soulbinder Zamaya
+						}),
+						i(119134),	-- Sargerei Disguise (TOY!)
+					},
 				}),
 				q(35196, {	-- Forging Ahead
 					sourceQuest = 35195,	-- Socrethar's Fury
@@ -379,21 +673,58 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 					qg = 77982,	-- Rexxar
 					coord = { 59.2, 82.2, DRAENOR_SHADOWMOON_VALLEY },
+					groups = {
+						objective(1, {	-- 0/3 Darktide Rylakinator-3000 slain
+							providers = {
+								{ "n", 78190 },	-- Darktide Rylakinator-3000 <Blackfuse Company>
+								{ "n", 78328 },	-- Darktide Rylakinator-3000 <Blackfuse Company>
+							},
+							coords = {
+								{ 58.8, 85.8, DRAENOR_SHADOWMOON_VALLEY },
+								{ 58.6, 84.4, DRAENOR_SHADOWMOON_VALLEY },
+							},
+						}),
+					},
 				}),
 				q(34355, {	-- Dirty Rats
 					sourceQuest = 34353,	-- Shredder Suppressor
 					qg = 77982,	-- Rexxar
 					coord = { 59.2, 82.2, DRAENOR_SHADOWMOON_VALLEY },
+					groups = {
+						objective(1, {	-- 0/5 Destroy Unmanned Iron Shredder
+							provider = { "i", 110268 },	-- Rat Bait
+						}),
+					},
 				}),
 				q(34397, {	-- Downsizing the Darktide
 					sourceQuest = 34355,	-- Dirty Rats
 					qg = 78258,	-- Rexxar
 					coord = { 58.1, 93.9, DRAENOR_SHADOWMOON_VALLEY },
+					groups = {
+						objective(1, {	-- 0/1 Assistant Fexfuse slain
+							provider = { "n", 78409 },	-- Assistant Fexfuse
+							coord = { 60.6, 93.0, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+						objective(2, {	-- 0/1 Captain Killrath slain
+							provider = { "n", 78410 },	-- Captain Killrath
+							coord = { 62.2, 94.0, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+						objective(3, {	-- 0/1 Ra'ka Bloodspear slain
+							provider = { "n", 78475 },	-- Ra'ka Bloodspear
+							coord = { 59.4, 99.0, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+					},
 				}),
 				q(34365, {	-- Releasing Rylak
 					sourceQuest = 34355,	-- Dirty Rats
 					qg = 78258,	-- Rexxar
 					coord = { 58.1, 93.9, DRAENOR_SHADOWMOON_VALLEY },
+					groups = {
+						objective(1, {	-- 0/3 Free Caged Rylak
+							provider = { "o", 229042 },	-- Rylak Cage
+							coord = { 58.7, 94.7, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+					},
 				}),
 				q(34450, {	-- Rylak Rescue
 					sourceQuests = {
@@ -402,6 +733,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 					qg = 78258,	-- Rexxar
 					coord = { 58.1, 93.9, DRAENOR_SHADOWMOON_VALLEY },
+					groups = {
+						objective(1, {	-- 0/1 Ride Nisha
+							provider = { "n", 78678 },	-- Nisha <Rexxar's Mount>
+						}),
+						objective(2, {	-- 0/1 Razz Ricketroz slain
+							provider = { "n", 78973 },	-- Razz Ricketroz <Chief Darktide Engineer>
+							coord = { 60.4, 90.2, DRAENOR_SHADOWMOON_VALLEY },
+						}),
+					},
 				}),
 
 				-- Deep Recon
@@ -432,36 +772,124 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 83053,	-- Flint Shadowmore
 					coord = { 41.8, 37.0, DRAENOR_NAGRAND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Scale Model of Gorgorek found
+							provider = { "n", 83534 },	-- Scale Model of Gorgorek
+							coord = { 43.2, 34.2, DRAENOR_NAGRAND },
+						}),
+						objective(2, {	-- 0/1 Miniature War Machine found
+							provider = { "n", 83541 },	-- Miniature War Machine
+							coord = { 42.6, 38.6, DRAENOR_NAGRAND },
+						}),
+						objective(3, {	-- 0/1 Map of Tanaan Jungle found
+							provider = { "n", 83563 },	-- Map of Tanaan Jungle
+							coord = { 45.8, 36.6, DRAENOR_NAGRAND },
+						}),
+					},
 				}),
 				q(35845, {	-- Plans of War
 					sourceQuest = 35844,	-- The Warlord's Council
 					qg = 83054,	-- Shadow Hunter Kajassa
 					coord = { 41.8, 37.0, DRAENOR_NAGRAND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Scale Model of Gorgorek
+							provider = { "n", 83534 },	-- Scale Model of Gorgorek
+							coord = { 43.2, 34.2, DRAENOR_NAGRAND },
+						}),
+						objective(2, {	-- 0/1 Miniature War Machine
+							provider = { "n", 83541 },	-- Miniature War Machine
+							coord = { 42.6, 38.6, DRAENOR_NAGRAND },
+						}),
+						objective(3, {	-- 0/1 Map of Tanaan Jungle
+							provider = { "n", 83563 },	-- Map of Tanaan Jungle
+							coord = { 45.8, 36.6, DRAENOR_NAGRAND },
+						}),
+					},
 				}),
 				q(35840, {	-- Intercepting the Orders
 					sourceQuest = 35839,	-- Plans of War
 					qg = 83053,	-- Flint Shadowmore
 					coord = { 41.8, 37.0, DRAENOR_NAGRAND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Frostfire Mission Orders
+							provider = { "i", 113492 },	-- Frostfire Mission Orders
+						}),
+						objective(2, {	-- 0/1 Shadowmoon Mission Orders
+							provider = { "i", 113494 },	-- Shadowmoon Mission Orders
+							crs = {
+								72571,	-- Mok'gol Brutalizer
+								86657,	-- Mok'gol Grunt
+								86658,	-- Mok'gol Pack-Leader
+								86659,	-- Mok'gol Wolfsong
+								86660,	-- Mok'gol Raider
+								86959,	-- Karosh Blackwind
+								87234,	-- Brutag Grimblade
+								87239,	-- Krahl Deadeye
+								87344,	-- Gortag Steelgrip
+								87385,	-- Mok'gol Raider
+								87584,	-- Mok'gol Pack-Leader
+							},
+						}),
+						objective(3, {	-- 0/1 Spires of Arak Mission Orders
+							provider = { "i", 113493 },	-- Spires of Arak Mission Orders
+						}),
+					},
 				}),
 				q(35846, {	-- Intercepting the Orders
 					sourceQuest = 35845,	-- Plans of War
 					qg = 83054,	-- Shadow Hunter Kajassa
 					coord = { 41.8, 37.0, DRAENOR_NAGRAND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Frostfire Mission Orders
+							provider = { "i", 113492 },	-- Frostfire Mission Orders
+						}),
+						objective(2, {	-- 0/1 Shadowmoon Mission Orders
+							provider = { "i", 113494 },	-- Shadowmoon Mission Orders
+							crs = {
+								72571,	-- Mok'gol Brutalizer
+								86657,	-- Mok'gol Grunt
+								86658,	-- Mok'gol Pack-Leader
+								86659,	-- Mok'gol Wolfsong
+								86660,	-- Mok'gol Raider
+								86959,	-- Karosh Blackwind
+								87234,	-- Brutag Grimblade
+								87239,	-- Krahl Deadeye
+								87344,	-- Gortag Steelgrip
+								87385,	-- Mok'gol Raider
+								87584,	-- Mok'gol Pack-Leader
+							},
+						}),
+						objective(3, {	-- 0/1 Spires of Arak Mission Orders
+							provider = { "i", 113493 },	-- Spires of Arak Mission Orders
+						}),
+					},
 				}),
 				q(35841, {	-- Putting Down the Packleader
 					sourceQuest = 35839,	-- Plans of War (35840 is too far)
 					qg = 83053,	-- Flint Shadowmore
 					coord = { 41.8, 37.0, DRAENOR_NAGRAND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Packleader Vor'gash slain
+							provider = { "n", 83049 },	-- Packleader Vor'gash <Warsong Clan>
+							coord = { 45.2, 36.4, DRAENOR_NAGRAND },
+						}),
+					},
 				}),
 				q(35842, {	-- Putting Down the Packleader
 					sourceQuest = 35845,	-- Plans of War (35846 is too far)
 					qg = 83054,	-- Shadow Hunter Kajassa
 					coord = { 41.8, 37.0, DRAENOR_NAGRAND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Packleader Vor'gash slain
+							provider = { "n", 83049 },	-- Packleader Vor'gash <Warsong Clan>
+							coord = { 45.2, 36.4, DRAENOR_NAGRAND },
+						}),
+					},
 				}),
 
 				-- The Bane of the Bleeding Hollow
@@ -469,11 +897,49 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 90481,	-- Exarch Yrel
 					coord = { 58.4, 60.2, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/8 Bleeding Hollow Hunting Map
+							providers = {
+								{ "i", 127006 },	-- Bleeding Hollow Hunting Map
+								{ "o", 241659 },	-- Grappling Hook and Rope
+							},
+							coord = { 20.7, 53.3, TANAAN_JUNGLE },
+							crs = {
+								89699,	-- Bleeding Hollow Hunter
+								89703,	-- Bleeding Hollow Cabalist
+								89705,	-- Bleeding Hollow Impaler
+								90851,	-- Bleeding Hollow Cabalist
+								90884,	-- Bilkor the Thrower <Bleeding Hollow Spearmaster>
+								90885,	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+								90888,	-- Drivnul <Master of Rituals>
+								90936,	-- Bloodhunter Zulk <Bleeding Hollow Assassin>
+							},
+						}),
+					},
 				}),
 				q(38453, {	-- Garrison Campaign: The Bane of the Bleeding Hollow (H)
 					qg = 90481,	-- Draka
 					coord = { 61.4, 45.7, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/8 Bleeding Hollow Hunting Map
+							providers = {
+								{ "i", 127006 },	-- Bleeding Hollow Hunting Map
+								{ "o", 241659 },	-- Grappling Hook and Rope
+							},
+							coord = { 20.7, 53.3, TANAAN_JUNGLE },
+							crs = {
+								89699,	-- Bleeding Hollow Hunter
+								89703,	-- Bleeding Hollow Cabalist
+								89705,	-- Bleeding Hollow Impaler
+								90851,	-- Bleeding Hollow Cabalist
+								90884,	-- Bilkor the Thrower <Bleeding Hollow Spearmaster>
+								90885,	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+								90888,	-- Drivnul <Master of Rituals>
+								90936,	-- Bloodhunter Zulk <Bleeding Hollow Assassin>
+							},
+						}),
+					},
 				}),
 				q(38270, {	-- Finding the Killer
 					allianceQuestData = {
@@ -494,6 +960,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					sourceQuest = 38271,	-- Following the Bloody Path
 					provider = { "o", 240547 },	-- Orc Skull
 					coord = { 32.5, 37.5, TANAAN_JUNGLE },
+					groups = {
+						objective(1, {	-- 0/6 Enraged Blood Spirit slain
+							providers = {
+								{ "n", 91313 },	-- Enraged Blood Spirit
+								{ "n", 91538 },	-- Ghostly Eye Guardian
+							},
+							coords = {
+								{ 32.0, 37.2, TANAAN_JUNGLE },
+								{ 34.2, 35.6, TANAAN_JUNGLE },
+							},
+						}),
+					},
 				}),
 				q(38272, {	-- The Bleeding Hollow
 					sourceQuest = 38271,	-- Following the Bloody Path
@@ -502,7 +980,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				}),
 				q(38274, {	-- The Eye of Kilrogg
 					qg = 91324,	-- Braknoth
-					groups = { i(124553) },	-- Baleful Gauntlets
+					groups = {
+						objective(1, {	-- 0/5 Eye of a Bleeding Hollow Chieftain
+							provider = { "i", 122575 },	-- Eye of a Bleeding Hollow Chieftain
+						}),
+						objective(2, {	-- 0/1 Eye of Kilrogg
+							provider = { "i", 122574 },	-- Eye of Kilrogg
+						}),
+						i(124553),	-- Baleful Gauntlets
+					},
 				}),
 
 				-- In the Shadows
@@ -510,23 +996,47 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 91290,	-- Reshad
 					coord = { 57.4, 58.8, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
+					qi = 122463,	-- Reshad's Volatile Concoction (PQI!)
+					groups = {
+						objective(1, {	-- 0/3 Council Nightblade slain
+							provider = { "n", 91102 },	-- Council Nightblade <Shadow Council>
+						}),
+					},
 				}),
 				q(37688, {	-- Garrison Campaign: In the Shadows (H)
 					qg = 91292,	-- Reshad
 					coord = { 60.4, 46.2, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
+					qi = 122463,	-- Reshad's Volatile Concoction (PQI!)
+					groups = {
+						objective(1, {	-- 0/3 Council Nightblade slain
+							provider = { "n", 91183 },	-- Council Nightblade <Shadow Council>
+						}),
+					},
 				}),
 				q(38267, {	-- Friends Above (A)
 					sourceQuest = 37687,	-- Garrison Campaign: In the Shadows (A)
 					qg = 91290,	-- Reshad
 					coord = { 57.4, 58.8, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Meet with Reshad at Aktar's Post
+							provider = { "n", 91291 },	-- Reshad <Scrollkeeper>
+							coord = { 25.8, 38.8, TANAAN_JUNGLE },
+						}),
+					},
 				}),
 				q(38269, {	-- Friends Above (H)
 					sourceQuest = 37688,	-- Garrison Campaign: In the Shadows (H)
 					qg = 91292,	-- Reshad
 					coord = { 60.4, 46.2, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Meet with Reshad at Aktar's Post
+							provider = { "n", 91291 },	-- Reshad <Scrollkeeper>
+							coord = { 25.8, 38.8, TANAAN_JUNGLE },
+						}),
+					},
 				}),
 				q(38213, {	-- Get a Clue
 					allianceQuestData = {
@@ -537,12 +1047,38 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 					qg = 91291,	-- Reshad
 					coord = { 25.8, 38.8, TANAAN_JUNGLE },
+					groups = {
+						objective(1, {	-- 0/1 Clue #1 Found
+							provider = { "n", 91359 },	-- Note Clue
+						}),
+						objective(2, {	-- 0/1 Clue #2 Found
+							provider = { "n", 91358 },	-- Shrine Clue
+						}),
+						objective(3, {	-- 0/1 Clue #3 Found
+							provider = { "n", 91360 },	-- Ruin Clue
+						}),
+						objective(4, {	-- 0/1 Final Clue Found
+							provider = { "n", 91391 },	-- Final Clue
+						}),
+						objective(5, {	-- 0/1 Iskar's Tome Clue slain
+							provider = { "n", 91168 },	-- Iskar's Tome Clue
+						}),
+					},
 				}),
 				q(38223, {	-- Dark Ascension
 					sourceQuest = 38213,	-- Get a Clue
 					provider = { "o", 240317 },	-- Iskar's Tome of Shadows
 					coord = { 16.1, 44.3, TANAAN_JUNGLE },
-					groups = { i(124557) },	-- Baleful Girdle
+					groups = {
+						objective(1, {	-- 0/1 Speak to Reshad
+							provider = { "n", 89400 },	-- Reshad <Scrollkeeper>
+							coord = { 16.0, 44.4, TANAAN_JUNGLE },
+						}),
+						objective(2, {	-- 0/1 Iskar's Tome of Shadows
+							provider = { "i", 122429 },	-- Iskar's Tome of Shadows
+						}),
+						i(124557),	-- Baleful Girdle
+					},
 				}),
 
 				-- Onslaught at Auchindoun
@@ -562,6 +1098,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					coord = { 44.2, 65.4, TALADOR },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(2, {	-- 0/1 Destroy west Fel Soul Drainer
+							provider = { "o", 240685 },	-- Fel Soul Drainer
+						}),
+						objective(3, {	-- 0/1 Destroy east Fel Soul Drainer
+							provider = { "o", 240686 },	-- Fel Soul Drainer
+						}),
+						objective(5, {	-- 0/3 Destroy the Corrupted Soul Foci
+							provider = { "o", 240688 },	-- Corrupted Soul Focus
+						}),
+						objective(6, {	-- 0/1 Defeat Gorefiend
+							provider = { "n", 91738 },	-- Gorefiend
+						}),
 						i(124552, {	-- Baleful Treads
 							i(124573),	-- Axeclaw Boots
 							i(124572),	-- Bladefang Boots
@@ -576,6 +1124,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					coord = { 44.2, 65.2, TALADOR },
 					races = HORDE_ONLY,
 					groups = {
+						objective(2, {	-- 0/1 Destroy west Fel Soul Drainer
+							provider = { "o", 240685 },	-- Fel Soul Drainer
+						}),
+						objective(3, {	-- 0/1 Destroy east Fel Soul Drainer
+							provider = { "o", 240686 },	-- Fel Soul Drainer
+						}),
+						objective(5, {	-- 0/3 Destroy the Corrupted Soul Foci
+							provider = { "o", 240688 },	-- Corrupted Soul Focus
+						}),
+						objective(6, {	-- 0/1 Defeat Gorefiend
+							provider = { "n", 91738 },	-- Gorefiend
+						}),
 						i(124552, {	-- Baleful Treads
 							i(124573),	-- Axeclaw Boots
 							i(124572),	-- Bladefang Boots
@@ -590,11 +1150,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 90309,	-- Exarch Yrel
 					coord = { 58.4, 60.2, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(3, {	-- 0/1 Stop Gul'dan
+							provider = { "n", 94449 },	-- Gul'dan
+						}),
+					},
 				}),
 				q(38458, {	-- Garrison Campaign: The Warlock (H)
 					qg = 90481,	-- Draka
 					coord = { 61.4, 45.8, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(3, {	-- 0/1 Stop Gul'dan
+							provider = { "n", 94449 },	-- Gul'dan
+						}),
+					},
 				}),
 				q(38462, {	-- Breaching the Barrier
 					allianceQuestData = {
@@ -605,12 +1175,30 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 					qg = 92055,	-- Oronok Torn-heart
 					coord = { 47.2, 70.4, TANAAN_JUNGLE },
+					groups = {
+						objective(1, {	-- 0/1 Steal the Black Candle
+							provider = { "o", 241117 },	-- The Black Candle
+							coord = { 49.2, 43.2, TANAAN_JUNGLE },
+						}),
+						objective(2, {	-- 0/1 Steal the Tome of Protection
+							provider = { "o", 241118 },	-- The Tome of Protection
+							coord = { 46.4, 41.7, TANAAN_JUNGLE },
+						}),
+						objective(3, {	-- 0/1 Steal the Shadowblade
+							provider = { "o", 241119 },	-- The Shadowblade
+							coord = { 50.3, 41.8, TANAAN_JUNGLE },
+						}),
+					},
 				}),
 				q(39394, {	-- The Cipher of Damnation (A)
 					sourceQuest = 38462,	-- Breaching the Barrier
 					qg = 92120,	-- Oronok Torn-heart
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(3, {	-- 0/1 Destroy Cyrukh
+							provider = { "n", 92010 },	-- Cyrukh <Corrupted Firelord>
+							coord = { 62.6, 27.6, TANAAN_JUNGLE },
+						}),
 						i(124551),	-- Baleful Tunic
 						i(128225),	-- Empowered Apexis Fragment
 					},
@@ -620,6 +1208,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 92120,	-- Oronok Torn-heart
 					races = HORDE_ONLY,
 					groups = {
+						objective(3, {	-- 0/1 Destroy Cyrukh
+							provider = { "n", 92010 },	-- Cyrukh <Corrupted Firelord>
+							coord = { 62.6, 27.6, TANAAN_JUNGLE },
+						}),
 						i(124551),	-- Baleful Tunic
 						i(128225),	-- Empowered Apexis Fragment
 					},
@@ -643,16 +1235,53 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 					qg = 83686,	-- Greblin Fastfizzle
 					coord = { 39.6, 24.6, DRAENOR_NAGRAND },
+					groups = {
+						objective(1, {	-- 0/1 Unhook Greblin Fastfizzle
+							provider = { "n", 83686 },	-- Greblin Fastfizzle
+							coord = { 39.6, 24.6, DRAENOR_NAGRAND },
+						}),
+					},
 				}),
 				q(35972, {	-- Ogre Onslaught
 					sourceQuest = 35945,	-- Greblin Fastfizzle
 					qg = 83734,	-- Greblin Fastfizzle
 					coord = { 39.6, 24.4, DRAENOR_NAGRAND },
+					groups = {
+						objective(1, {	-- 0/3 Ogres Slain
+							providers = {
+								{ "n", 83575 },	-- Sledgebasher
+								{ "n", 83641 },	-- Sledgebasher
+								{ "n", 88187 },	-- Slave-Grinder
+								{ "n", 83577 },	-- Arcanist Earthsmasher
+								{ "n", 87788 },	-- Durg Spinecrusher
+							},
+						}),
+						objective(2, {	-- 0/3 Ogron Slain
+							providers = {
+								{ "n", 83570 },	-- Defiant Drudge
+								{ "n", 83831 },	-- Broken Drudge
+								{ "n", 87654 },	-- Bloodbash Breaker
+								{ "n", 83640 },	-- Dominating Drudge
+								{ "n", 83848 },	-- Bloodbash Ogrechucker
+							},
+						}),
+					},
 				}),
 				q(35970, {	-- Preservation Capitalization
 					sourceQuest = 35945,	-- Greblin Fastfizzle
 					qg = 83734,	-- Greblin Fastfizzle
 					coord = { 39.6, 24.4, DRAENOR_NAGRAND },
+					groups = {
+						objective(1, {	-- 0/1 Redtooth Necklace
+							provider = { "i", 113594 },	-- Redtooth Necklace
+						}),
+						objective(2, {	-- 0/1 Purpletooth Necklace
+							provider = { "i", 113615 },	-- Purpletooth Necklace
+						}),
+						objective(3, {	-- 0/1 Ogre Bust
+							provider = { "i", 113603 },	-- Ogre Bust
+						}),
+					},
 				}),
 				q(37511, {	-- Dizzy Sparkshift
 					sourceQuests = {
@@ -666,6 +1295,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					sourceQuest = 37511,	-- Dizzy Sparkshift
 					qg = 76508,	-- Dizzy Sparkshift
 					coord = { 40.6, 13.0, DRAENOR_NAGRAND },
+					groups = {
+						objective(1, {	-- 0/1 Provoke Brokyo
+							provider = { "n", 83750 },	-- Brokyo's Prized Possession
+							coord = { 41.0, 14.2, DRAENOR_NAGRAND },
+						}),
+						objective(2, {	-- 0/1 Brokyo's Ring
+							provider = { "i", 114121 },	-- Brokyo's Ring
+							coord = { 41.8, 14.4, DRAENOR_NAGRAND },
+							cr = 83655,	-- Brokyo
+						}),
+					},
 				}),
 				q(37517, {	-- News for Nixxie
 					sourceQuest = 35973,	-- Brokyo Breakdown
@@ -690,18 +1330,41 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 80078,	-- Exarch Akama
 					coord = { 55.8, 32.8, DRAENOR_SHADOWMOON_VALLEY },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(2, {	-- 0/1 Everburn slain
+							provider = { "n", 84364 },	-- Everburn
+							coord = { 52.6, 32.2, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(36168, {	-- The Trial of Faith
 					sourceQuest = 36163,	-- Garrison Campaign: The Exarch's Call
 					qg = 80073,	-- Exarch Maladaar
 					coord = { 62.4, 26.2, DRAENOR_SHADOWMOON_VALLEY },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Speak to Soulbinder Tuulani
+							provider = { "n", 79434 },	-- Soulbinder Tuulani
+						}),
+						objective(2, {	-- 0/1 Exarch Hataaru challenged
+							provider = { "n", 84719 },	-- Spirit of Exarch Hataaru
+						}),
+						objective(3, {	-- 0/1 Maraad challenged
+							provider = { "n", 84814 },	-- Spirit of Maraad
+						}),
+					},
 				}),
 				q(36167, {	-- The Trial of Heart
 					sourceQuest = 36163,	-- Garrison Campaign: The Exarch's Call
 					qg = 80079,	-- Exarch Naielle
 					coord = { 62.4, 26.2, DRAENOR_SHADOWMOON_VALLEY },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(2, {	-- 0/1 Plaguebloom slain
+							provider = { "n", 84403 },	-- Plaguebloom
+							coord = { 46.6, 11.0, DRAENOR_NAGRAND },
+						}),
+					},
 				}),
 				q(36169, {	-- The Trial of Champions
 					sourceQuests = {
@@ -713,6 +1376,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					coord = { 75.0, 57.8, DRAENOR_SHADOWMOON_VALLEY },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Exarch Council defeated
+							provider = { "n", 84974 },	-- Exarch Maladaar <Speaker for the Dead>
+							coord = { 75.0, 57.8, DRAENOR_SHADOWMOON_VALLEY },
+						}),
 						i(251477, {	-- Draenic Wooden Table (DECOR!)
 							timeline = { ADDED_11_2_7 },
 						}),
@@ -727,6 +1394,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 74808,	-- Thrall
 					coord = { 51.0, 37.4, FROSTWALL },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Find Draka and Drek'Thar
+							provider = { "n", 72230 },	-- Draka
+							coord = { 74.0, 29.6, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(32980, {	-- Eaters of the Elements
 					sourceQuest = 32979,	-- Garrison Campaign: Farseer's Rock
@@ -739,12 +1412,32 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 72230,	-- Draka
 					coord = { 57.2, 41.6, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Mote of Frostfire
+							providers = {
+								{ "i", 102091 },	-- Mote of Frostfire
+								{ "o", 237298 },	-- Pillaged Caravan Goods
+							},
+							coord = { 71.4, 33.4, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(32983, {	-- In the Shadow of Giants
 					sourceQuest = 32980,	-- Eaters of the Elements
 					qg = 74253,	-- Farseer Drek'Thar
 					coord = { 57.6, 41.6, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					qi = 101774,	-- Drek'Thar's Fire Totem (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Flamrog rescued
+							provider = { "n", 74589 },	-- Flamrog <Child of Exurotus>
+							coord = { 70.8, 23.6, FROSTFIRE_RIDGE },
+						}),
+						objective(2, {	-- 0/1 Kindler rescued
+							provider = { "n", 74591 },	-- Kindler <Child of Exurotus>
+							coord = { 70.0, 27.4, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(32984, {	-- The Ascent
 					sourceQuests = {
@@ -760,7 +1453,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 74330,	-- Farseer Drek'Thar
 					coord = { 70.0, 38.2, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
-					groups = { i(119145) },	-- Firefury Totem (TOY!)
+					groups = {
+						objective(1, {	-- 0/1 Kron slain
+							provider = { "n", 72631 },	-- Kron <The Flame Breaker>
+							coord = { 70.2, 38.2, FROSTFIRE_RIDGE },
+						}),
+						i(119145),	-- Firefury Totem (TOY!)
+					},
 				}),
 				q(33427, {	-- Ours is the Fury
 					sourceQuest = 32985,	-- Fury of Frostfire
@@ -796,6 +1495,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					coord = { 49.8, 48.6, TALADOR },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(2, {	-- 0/1 Socrethar slain
+							provider = { "n", 82662 },	-- Socrethar
+							coord = { 42.0, 32.6, TALADOR },
+						}),
 						i(251653, {	-- Draenethyst Lamppost (DECOR!)
 							timeline = { ADDED_11_2_7 },
 						}),
@@ -806,6 +1509,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 76804,	-- Lady Liadrin
 					coord = { 50.0, 48.4, TALADOR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(2, {	-- 0/1 Socrethar slain
+							provider = { "n", 82662 },	-- Socrethar
+							coord = { 42.0, 32.6, TALADOR },
+						}),
+					},
 				}),
 
 				-- The Ring of Blood
@@ -845,11 +1554,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					sourceQuests = { 36219, 36280, 36281, 36282 },	-- Garrison Campaign: The Ring of Blood (4 different versions... come on, blizzard)
 					qg = 84637,	-- Gurgthock
 					coord = { 63.0, 36.0, DRAENOR_NAGRAND },
+					groups = {
+						objective(1, {	-- 0/1 Lug'dol's Head
+							provider = { "i", 114976 },	-- Lug'dol's Head
+							coord = { 64.2, 22.8, DRAENOR_NAGRAND },
+							cr = 84675,	-- Lug'dol
+						}),
+					},
 				}),
 				q(36221, {	-- Entry Fee
 					sourceQuest = 36220,	-- How Tough Are You?
 					qg = 84720,	-- Kroggol the Wall
 					coord = { 56.8, 19.2, DRAENOR_NAGRAND },
+					groups = {
+						objective(1, {	-- 0/50 Blood Stone (Provided)
+							provider = { "i", 114996 },	-- Blood Stone (Provided)
+						}),
+					},
 				}),
 				q(36222, {	-- The Champion of Blood
 					sourceQuest = 36221,	-- Entry Fee
@@ -882,6 +1603,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					coord = { 48.8, 14.6, FROSTFIRE_RIDGE },
 					cost = { { "i", 110116, 1 } },	-- Bloodmaul Shackle Key
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(2, {	-- 0/1 Owynn's Shackle Unlocked
+							provider = { "o", 228534 },	-- Owynn's Shackle
+							coord = { 48.8, 14.7, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(34285, {	-- Gearing Up
 					sourceQuest = 34281,	-- Out of the Chains
@@ -905,12 +1632,27 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 78056,	-- Owynn Graddock <SI:7>
 					coord = { 40.22, 21.46, FROSTFIRE_RIDGE },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Grubnor Wargut slain
+							provider = { "n", 78003 },	-- Grubnor Wargut
+							coord = { 39.4, 23.4, FROSTFIRE_RIDGE },
+						}),
+						objective(2, {	-- 0/1 Enter the Shadow Gate
+							provider = { "o", 229026 },	-- Shadow Gate
+							coord = { 39.5, 23.5, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(34287, {	-- Cleansing the Souls
 					sourceQuest = 34362,	-- The Shadow Gate
 					qg = 78428,	-- Orlana Strongbrow
 					coord = { 39.6, 23.4, FROSTFIRE_RIDGE },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Crazed Souls Cleansed
+							provider = { "i", 110394 },	-- Luminescent Soul Shard
+						}),
+					},
 				}),
 				q(34288, {	-- The Totems That Bind
 					sourceQuest = 34362,	-- The Shadow Gate
@@ -927,7 +1669,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 78428,	-- Orlana Strongbrow
 					coord = { 39.6, 23.4, FROSTFIRE_RIDGE },
 					races = ALLIANCE_ONLY,
-					groups = { i(119151) },	-- Soulgrinder
+					groups = {
+						objective(1, {	-- 0/2 Borgal's Totems Placed
+							providers = {
+								{ "n", 78386 },	-- Borgal's Spiritbinder Totem
+								{ "n", 78393 },	-- Borgal's Flamebinder Totem
+								{ "n", 78394 },	-- Borgal's Windbinder Totem
+								{ "n", 78395 },	-- Borgal's Waterbinder Totem
+								{ "n", 77997 },	-- Borgal Doomfist <Chieftain of the Bloodmaul>
+								{ "n", 78129 },	-- Ritual Complete
+							},
+						}),
+						i(119151),	-- Soulgrinder
+					},
 				}),
 
 				-- The Search for Shadow Hunter Bwu'ja
@@ -941,12 +1695,34 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 78659,	-- Shadow Hunter Bwu'ja
 					coord = { 51.8, 16.8, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Bloodmaul Slave Key
+							provider = { "i", 110664 },	-- Bloodmaul Slave Key
+							coord = { 53.0, 18.4, FROSTFIRE_RIDGE },
+							cr = 78778,	-- Rugrum the Pit Boss
+						}),
+						objective(2, {	-- 0/1 Bwu'ja's Shackle unlocked
+							provider = { "o", 229414 },	-- Bwu'ja's Shackle
+							coord = { 51.8, 16.8, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(34315, {	-- Gearing Up
 					sourceQuest = 34314,	-- Out of the Chains
 					qg = 78659,	-- Shadow Hunter Bwu'ja
 					coord = { 51.8, 16.8, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Shadow Hunter Garb
+							provider = { "i", 110606 },	-- Shadow Hunter Garb
+						}),
+						objective(2, {	-- 0/1 Shadow Hunter's Glaive
+							provider = { "i", 110607 },	-- Shadow Hunter's Glaive
+						}),
+						objective(3, {	-- 0/1 Shadow Hunter's Mask
+							provider = { "i", 110608 },	-- Shadow Hunter's Mask
+						}),
+					},
 				}),
 				q(34316, {	-- Seeking the Truth
 					sourceQuest = 34315,	-- Gearing Up
@@ -959,18 +1735,38 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 78785,	-- Shadow Hunter Bwu'ja
 					coord = { 40.6, 21.8, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Grubnor Wargut slain
+							provider = { "n", 78003 },	-- Grubnor Wargut
+							coord = { 39.4, 23.4, FROSTFIRE_RIDGE },
+						}),
+						objective(2, {	-- 0/1 Enter the Shadow Gate
+							provider = { "o", 229026 },	-- Shadow Gate
+							coord = { 39.5, 23.5, FROSTFIRE_RIDGE },
+						}),
+					},
 				}),
 				q(34469, {	-- Cleansing the Souls
 					sourceQuest = 34381,	-- The Shadow Gate
 					qg = 78428,	-- Orlana Strongbrow
 					coord = { 39.6, 23.4, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Crazed Souls Cleansed
+							provider = { "i", 110394 },	-- Luminescent Soul Shard
+						}),
+					},
 				}),
 				q(34318, {	-- The Totems That Bind
 					sourceQuest = 34381,	-- The Shadow Gate
 					qg = 78428,	-- Orlana Strongbrow
 					coord = { 39.6, 23.4, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Borgal's Totem
+							provider = { "i", 110378 },	-- Borgal's Totem
+						}),
+					},
 				}),
 				q(34319, {	-- Soulgrinder Survivor
 					sourceQuests = {
@@ -980,7 +1776,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 78428,	-- Orlana Strongbrow
 					coord = { 39.6, 23.4, FROSTFIRE_RIDGE },
 					races = HORDE_ONLY,
-					groups = { i(119151) },	-- Soulgrinder
+					groups = {
+						objective(1, {	-- 0/2 Borgal's Totems Placed
+							providers = {
+								{ "n", 78386 },	-- Borgal's Spiritbinder Totem
+								{ "n", 78393 },	-- Borgal's Flamebinder Totem
+								{ "n", 78394 },	-- Borgal's Windbinder Totem
+								{ "n", 78395 },	-- Borgal's Waterbinder Totem
+								{ "n", 77997 },	-- Borgal Doomfist <Chieftain of the Bloodmaul>
+								{ "n", 78129 },	-- Ritual Complete
+							},
+						}),
+						i(119151),	-- Soulgrinder
+					},
 				}),
 
 				-- War Council
@@ -1020,13 +1828,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					coord = { 52.5, 9.8, GORGROND },
 					races = ALLIANCE_ONLY,
 					groups = {
-						o(240518, {	-- Detonator
+						objective(1, {	-- 0/1 Explosive Charges
+							provider = { "i", 122515 },	-- Explosive Charges
+						}),
+						objective(2, {	-- 0/1 Detonator
+							providers = {
+								{ "i", 122516 },	-- Detonator
+								{ "o", 240518 },	-- Detonator
+							},
 							coords = {
 								{ 51.5, 14.3, GORGROND },
 								{ 55.4, 16.6, GORGROND },
 								{ 56.6, 11.4, GORGROND },
 							},
-							groups = { i(122516) },	-- Detonator (QI!)
 						}),
 					},
 				}),
@@ -1035,30 +1849,88 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 89937,	-- Sammy Fivefingers
 					coord = { 52.5, 9.8, GORGROND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Explosive Charges
+							provider = { "i", 122515 },	-- Explosive Charges
+						}),
+						objective(2, {	-- 0/1 Detonator
+							provider = { "i", 122516 },	-- Detonator
+						}),
+					},
 				}),
 				q(38255, {	-- The Train Gang (A)
 					sourceQuest = 38254,	-- Derailment
 					qg = 90177,	-- Exarch Yrel
 					coord = { 56.7, 17.1, GORGROND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Plant First Explosive
+							provider = { "n", 93199 },	-- Explosive Charge
+						}),
+						objective(2, {	-- 0/1 Plant Second Explosive
+							provider = { "n", 93209 },	-- Explosive Charge
+						}),
+						objective(3, {	-- 0/1 Plant Third Explosive
+							provider = { "n", 93210 },	-- Explosive Charge
+						}),
+						objective(4, {	-- 0/1 Blow Open the Train
+							provider = { "o", 240525 },	-- Detonator
+							coord = { 56.8, 17.1, GORGROND },
+						}),
+						objective(5, {	-- 0/1 Recruit Solog Roark
+							provider = { "n", 91333 },	-- Roark is Recruited
+						}),
+					},
 				}),
 				q(38571, {	-- The Train Gang (H)
 					sourceQuest = 38570,	-- Derailment
 					qg = 92401,	-- Durotan
 					coord = { 56.7, 17.1, GORGROND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Plant First Explosive
+							provider = { "n", 93199 },	-- Explosive Charge
+						}),
+						objective(2, {	-- 0/1 Plant Second Explosive
+							provider = { "n", 93209 },	-- Explosive Charge
+						}),
+						objective(3, {	-- 0/1 Plant Third Explosive
+							provider = { "n", 93210 },	-- Explosive Charge
+						}),
+						objective(4, {	-- 0/1 Blow Open the Train
+							provider = { "o", 241428 },	-- Detonator
+							coord = { 56.8, 17.3, GORGROND },
+						}),
+						objective(5, {	-- 0/1 Recruit Solog Roark
+							provider = { "n", 91333 },	-- Roark is Recruited
+						}),
+					},
 				}),
 				q(38256, {	-- Hook, Line, and... Sink Him! (A)
 					sourceQuest = 38255,	-- The Train Gang
 					qg = 91242,	-- Solog Roark
 					coord = { 56.7, 17.2, GORGROND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(2, {	-- 0/1 Roark's Shipyard Blueprints
+							provider = { "i", 123867 },	-- Roark's Shipyard Blueprints
+							coord = { 50.6, 17.4, GORGROND },
+							cr = 92191,	-- Admiral Knar
+						}),
+					},
 				}),
 				q(38572, {	-- Hook, Line, and... Sink Him! (H)
 					sourceQuest = 38571,	-- The Train Gang
 					qg = 91242,	-- Solog Roark
 					coord = { 56.7, 17.2, GORGROND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(2, {	-- 0/1 Roark's Shipyard Blueprints
+							provider = { "i", 123867 },	-- Roark's Shipyard Blueprints
+							coord = { 50.6, 17.4, GORGROND },
+							cr = 92191,	-- Admiral Knar
+						}),
+					},
 				}),
 				q(38258, {	-- Nothing Remains (A)
 					sourceQuest = 38256,	-- Hook, Line, and... Sink Him!
@@ -1259,17 +2131,37 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						}),
 						q(37767, {	-- Arcane Sanctum: Ko'ragh
 							isWeekly = true,
-							groups = { i(123975) },	-- Greater Bounty Spoils
+							groups = {
+								objective(1, {	-- 0/1 Ko'ragh slain
+									provider = { "n", 79015 },	-- Ko'ragh <Breaker of Magic>
+								}),
+								i(123975),	-- Greater Bounty Spoils
+							},
 						}),
 						q(37796, {	-- Auchindoun
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Teron'gor slain
+									provider = { "n", 77734 },	-- Teron'gor <Shadow Council>
+								}),
+							},
 						}),
 						q(37772, {	-- Blackhand's Crucible: Blackhand
 							isWeekly = true,
-							groups = { i(123975) },	-- Greater Bounty Spoils
+							groups = {
+								objective(1, {	-- 0/1 Blackhand slain
+									provider = { "n", 77325 },	-- Blackhand <Warlord of the Blackrock>
+								}),
+								i(123975),	-- Greater Bounty Spoils
+							},
 						}),
 						q(37795, {	-- Bloodmaul Slag Mines
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Gug'rokk slain
+									provider = { "n", 74790 },	-- Gug'rokk <Bloodmaul Slave Traders>
+								}),
+							},
 						}),
 						q(39251, {	-- Court of Blood
 							isWeekly = true,
@@ -1284,6 +2176,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						}),
 						q(37794, {	-- Grimrail Depot
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Skylord Tovra slain
+									provider = { "n", 80005 },	-- Skylord Tovra
+								}),
+							},
 						}),
 						q(39257, {	-- Grommash's Torment
 							isWeekly = true,
@@ -1295,14 +2192,32 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						}),
 						q(37768, {	-- Imperator's Rise: Imperator Mar'gok
 							isWeekly = true,
-							groups = { i(123975) },	-- Greater Bounty Spoils
+							groups = {
+								objective(1, {	-- 0/1 Imperator Mar'gok slain
+									providers = {
+										{ "n", 77428 },	-- Imperator Mar'gok <Sorcerer King>
+										{ "n", 78623 },	-- Cho'gall <Shadow Council>
+									},
+								}),
+								i(123975),	-- Greater Bounty Spoils
+							},
 						}),
 						q(37771, {	-- Iron Assembly: Admiral Gar'an
 							isWeekly = true,
-							groups = { i(123975) },	-- Greater Bounty Spoils
+							groups = {
+								objective(1, {	-- 0/1 Admiral Gar'an slain
+									provider = { "n", 77557 },	-- Admiral Gar'an
+								}),
+								i(123975),	-- Greater Bounty Spoils
+							},
 						}),
 						q(37793, {	-- Iron Docks
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Skulloc slain
+									provider = { "n", 83612 },	-- Skulloc <Son of Gruul>
+								}),
+							},
 						}),
 						q(39254, {	-- Iskar's Clutch
 							isWeekly = true,
@@ -1316,26 +2231,51 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						}),
 						q(37792, {	-- Shadowmoon Burial Grounds
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Ner'zhul slain
+									provider = { "n", 76407 },	-- Ner'zhul
+								}),
+							},
 						}),
 						q(37791, {	-- Skyreach
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 High Sage Viryx slain
+									provider = { "n", 76266 },	-- High Sage Viryx
+								}),
+							},
 						}),
 						q(37769, {	-- Slagworks: Heart of the Mountain
 							isWeekly = true,
-							groups = { i(123975) },	-- Greater Bounty Spoils
+							groups = {
+								objective(1, {	-- 0/1 Heart of the Mountain slain
+									provider = { "n", 76806 },	-- Heart of the Mountain
+								}),
+								i(123975),	-- Greater Bounty Spoils
+							},
 						}),
 						q(39256, {	-- Temple of Tyranny
 							isWeekly = true,
 						}),
 						q(37770, {	-- The Black Forge: Kromog
 							isWeekly = true,
-							groups = { i(123975) },	-- Greater Bounty Spoils
+							groups = {
+								objective(1, {	-- 0/1 Kromog slain
+									provider = { "n", 77692 },	-- Kromog <Legend of the Mountain>
+								}),
+								i(123975),	-- Greater Bounty Spoils
+							},
 						}),
 						q(39260, {	-- The Black Gate
 							isWeekly = true,
 						}),
 						q(37790, {	-- The Everbloom
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Yalnu slain
+									provider = { "n", 83846 },	-- Yalnu
+								}),
+							},
 						}),
 						q(39258, {	-- The Felborne Breach
 							isWeekly = true,
@@ -1347,10 +2287,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						}),
 						q(37789, {	-- Upper Blackrock Spire
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Warlord Zaela slain
+									provider = { "n", 77120 },	-- Warlord Zaela <Iron Horde>
+								}),
+							},
 						}),
 						q(37766, {	-- Walled City: Brackenspore
 							isWeekly = true,
-							groups = { i(123975) },	-- Greater Bounty Spoils
+							groups = {
+								objective(1, {	-- 0/1 Brackenspore slain
+									provider = { "n", 78491 },	-- Brackenspore <Walker of the Deep>
+								}),
+								i(123975),	-- Greater Bounty Spoils
+							},
 						}),
 					}),
 				}),
@@ -1366,17 +2316,37 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						}),
 						q(37757, {	-- Arcane Sanctum: Ko'ragh
 							isWeekly = true,
-							groups = { i(123975) },	-- Greater Bounty Spoils
+							groups = {
+								objective(1, {	-- 0/1 Ko'ragh slain
+									provider = { "n", 79015 },	-- Ko'ragh <Breaker of Magic>
+								}),
+								i(123975),	-- Greater Bounty Spoils
+							},
 						}),
 						q(37780, {	-- Auchindoun
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Teron'gor slain
+									provider = { "n", 77734 },	-- Teron'gor <Shadow Council>
+								}),
+							},
 						}),
 						q(37765, {	-- Blackhand's Crucible: Blackhand
 							isWeekly = true,
-							groups = { i(123975) },	-- Greater Bounty Spoils
+							groups = {
+								objective(1, {	-- 0/1 Blackhand slain
+									provider = { "n", 77325 },	-- Blackhand <Warlord of the Blackrock>
+								}),
+								i(123975),	-- Greater Bounty Spoils
+							},
 						}),
 						q(37781, {	-- Bloodmaul Slag Mines
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Gug'rokk slain
+									provider = { "n", 74790 },	-- Gug'rokk <Bloodmaul Slave Traders>
+								}),
+							},
 						}),
 						q(39222, {	-- Court of Blood
 							isWeekly = true,
@@ -1391,6 +2361,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						}),
 						q(37782, {	-- Grimrail Depot
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Skylord Tovra slain
+									provider = { "n", 80005 },	-- Skylord Tovra
+								}),
+							},
 						}),
 						q(39229, {	-- Grommash's Torment
 							isWeekly = true,
@@ -1402,14 +2377,32 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						}),
 						q(37758, {	-- Imperator's Rise: Imperator Mar'gok
 							isWeekly = true,
-							groups = { i(123975) },	-- Greater Bounty Spoils
+							groups = {
+								objective(1, {	-- 0/1 Imperator Mar'gok slain
+									providers = {
+										{ "n", 77428 },	-- Imperator Mar'gok <Sorcerer King>
+										{ "n", 78623 },	-- Cho'gall <Shadow Council>
+									},
+								}),
+								i(123975),	-- Greater Bounty Spoils
+							},
 						}),
 						q(37764, {	-- Iron Assembly: Admiral Gar'an
 							isWeekly = true,
-							groups = { i(123975) },	-- Greater Bounty Spoils
+							groups = {
+								objective(1, {	-- 0/1 Admiral Gar'an slain
+									provider = { "n", 77557 },	-- Admiral Gar'an
+								}),
+								i(123975),	-- Greater Bounty Spoils
+							},
 						}),
 						q(37783, {	-- Iron Docks
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Skulloc slain
+									provider = { "n", 83612 },	-- Skulloc <Son of Gruul>
+								}),
+							},
 						}),
 						q(39226, {	-- Iskar's Clutch
 							isWeekly = true,
@@ -1423,26 +2416,51 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						}),
 						q(37784, {	-- Shadowmoon Burial Grounds
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Ner'zhul slain
+									provider = { "n", 76407 },	-- Ner'zhul
+								}),
+							},
 						}),
 						q(37785, {	-- Skyreach
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 High Sage Viryx slain
+									provider = { "n", 76266 },	-- High Sage Viryx
+								}),
+							},
 						}),
 						q(37762, {	-- Slagworks: Heart of the Mountain
 							isWeekly = true,
-							groups = { i(123975) },	-- Greater Bounty Spoils
+							groups = {
+								objective(1, {	-- 0/1 Heart of the Mountain slain
+									provider = { "n", 76806 },	-- Heart of the Mountain
+								}),
+								i(123975),	-- Greater Bounty Spoils
+							},
 						}),
 						q(39228, {	-- Temple of Tyranny
 							isDaily = true,
 						}),
 						q(37763, {	-- The Black Forge: Kromog
 							isWeekly = true,
-							groups = { i(123975) },	-- Greater Bounty Spoils
+							groups = {
+								objective(1, {	-- 0/1 Kromog slain
+									provider = { "n", 77692 },	-- Kromog <Legend of the Mountain>
+								}),
+								i(123975),	-- Greater Bounty Spoils
+							},
 						}),
 						q(39232, {	-- The Black Gate
 							isDaily = true,
 						}),
 						q(37786, {	-- The Everbloom
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Yalnu slain
+									provider = { "n", 83846 },	-- Yalnu
+								}),
+							},
 						}),
 						q(39230, {	-- The Felborne Breach
 							isWeekly = true,
@@ -1454,10 +2472,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						}),
 						q(37787, {	-- Upper Blackrock Spire
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Warlord Zaela slain
+									provider = { "n", 77120 },	-- Warlord Zaela <Iron Horde>
+								}),
+							},
 						}),
 						q(37756, {	-- Walled City: Brackenspore
 							isWeekly = true,
-							groups = { i(123975) },	-- Greater Bounty Spoils
+							groups = {
+								objective(1, {	-- 0/1 Brackenspore slain
+									provider = { "n", 78491 },	-- Brackenspore <Walker of the Deep>
+								}),
+								i(123975),	-- Greater Bounty Spoils
+							},
 						}),
 					}),
 				}),
@@ -1472,6 +2500,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.4, 33.0, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/25 Blackrock Ore
+						provider = { "i", 109118 },	-- Blackrock Ore
+					}),
+					objective(2, {	-- 0/25 True Iron Ore
+						provider = { "i", 109119 },	-- True Iron Ore
+					}),
+				},
 			}),
 			q(39020, {	-- A Burning Path Through Time
 				qg = 94870,	-- Seer Kazal
@@ -1531,18 +2567,36 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				provider = { "o", 239791 },	-- Relic Hunting Notes
 				coords = { { 40.2, 56.0, FROSTWALL }, { 34.6, 32.7, LUNARFALL } },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Follow the clue to activate the final key
+						provider = { "o", 239820 },	-- Mysterious Device
+						coord = { 71.9, 34.5, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(37849, {	-- Amulet of Rukhmar: The First Key
 				sourceQuest = 37848,	-- Treasure Contract: Amulet of Rukhmar
 				provider = { "o", 239791 },	-- Relic Hunting Notes
 				coords = { { 40.2, 56.0, FROSTWALL }, { 34.6, 32.7, LUNARFALL } },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Follow the clue to activate the first key
+						provider = { "o", 239818 },	-- Mysterious Device
+						coord = { 53.0, 14.6, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(37850, {	-- Amulet of Rukhmar: The Second Key
 				sourceQuest = 37849,	-- Amulet of Rukhmar: The First Key
 				provider = { "o", 239791 },	-- Relic Hunting Notes
 				coords = { { 40.2, 56.0, FROSTWALL }, { 34.6, 32.7, LUNARFALL } },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Follow the clue to activate the second key
+						provider = { "o", 239819 },	-- Mysterious Device
+						coord = { 60.5, 12.5, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(37852, {	-- Amulet of Rukhmar: The Apexis Device [A]
 				sourceQuest = 37851,	-- Amulet of Rukhmar: The Final Key
@@ -1551,6 +2605,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = ALLIANCE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Locate the Apexis device
+						provider = { "o", 239808 },	-- Portal Stone
+						coord = { 73.5, 43.4, SPIRES_OF_ARAK },
+					}),
+					objective(2, {	-- 0/1 Amulet of Rukhmar
+						provider = { "i", 121823 },	-- Amulet of Rukhmar
+						coord = { 70.0, 34.2, SPIRES_OF_ARAK },
+						cr = 89990,	-- Aspect of Rukhmar
+					}),
 					crit(27581, {
 						achievementID = 9825,	-- Master Relic Hunter (A)
 					}),
@@ -1563,6 +2626,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Locate the Apexis device
+						provider = { "o", 239808 },	-- Portal Stone
+						coord = { 73.5, 43.4, SPIRES_OF_ARAK },
+					}),
+					objective(2, {	-- 0/1 Amulet of Rukhmar
+						provider = { "i", 121823 },	-- Amulet of Rukhmar
+						coord = { 70.0, 34.2, SPIRES_OF_ARAK },
+						cr = 89990,	-- Aspect of Rukhmar
+					}),
 					crit(27602, {
 						achievementID = 9836,	-- Master Relic Hunter (H)
 					}),
@@ -1599,12 +2671,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 31.1, 32.8, LUNARFALL },	-- lvl 2 garrison
 				},
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Dungar Longdrink
+						provider = { "n", 81103 },	-- Dungar Longdrink <Gryphon Master>
+					}),
+				},
 			}),
 			q(36706, {	-- Ashran Appearance
 				sourceQuest = 34775,	-- Mission Probable
 				qg = 78466,	-- Gazlowe
 				coord = { 52.4, 53.3, FROSTWALL },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Bron Skyhorn
+						provider = { "n", 79407 },	-- Bron Skyhorn <Flight Master>
+					}),
+				},
 			}),
 			q(36679, {	-- Assault on Darktide Roost [A]
 				provider = { "o", 236165 },	-- War Planning Map
@@ -1776,6 +2858,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				},
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Exploit the conflict at the Broken Precipice
+						provider = { "n", 91965 },	-- Broken Precipice
+					}),
+				},
 			}),
 			q(36694, {	-- Assault on the Broken Precipice [H]
 				provider = { "o", 236206 },	-- War Planning Map
@@ -1785,6 +2872,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				},
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Exploit the conflict at the Broken Precipice
+						provider = { "n", 91965 },	-- Broken Precipice
+					}),
+				},
 			}),
 			q(36676, {	-- Assault on the Everbloom Wilds [A]
 				provider = { "o", 236165 },	-- War Planning Map
@@ -1900,6 +2992,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				groups = appendGroups(DRAENOR_ENGINEERING, {
 					i(109258),	-- Engineering Works, lvl 1
 				}),
+				groups = {
+					objective(1, {	-- 0/5 Clefthoof subdued
+						provider = { "i", 116759 },	-- Blixthraz's Frightening Grudgesolver
+					}),
+				},
 			}),
 			q(36592, {	-- Bigger is Better
 				sourceQuests = {
@@ -1930,6 +3027,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				coord = { 43.5, 45.0, LUNARFALL },
 				races = ALLIANCE_ONLY,
 				u = REMOVED_FROM_GAME,
+				groups = {
+					objective(1, {	-- 0/1 Corrupted Lumber
+						provider = { "i", 112334 },	-- Corrupted Lumber
+						cr = 72785,	-- Twisted Ancient
+					}),
+				},
 			}),
 			q(38356, {	-- Bringing the Bass
 				sourceQuest = 36615,	-- My Very Own Castle
@@ -1939,6 +3042,30 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = ALLIANCE_ONLY,
 				_drop = { "races" },	-- bad API data
 				groups = {
+					objective(1, {	-- 0/1 Bass Blaster
+						provider = { "i", 122565 },	-- Bass Blaster
+					}),
+					objective(2, {	-- 0/1 Laz-Tron Disc Reader
+						provider = { "i", 122566 },	-- Laz-Tron Disc Reader
+					}),
+					objective(3, {	-- 0/1 Phonic Amplifier
+						provider = { "i", 122567 },	-- Phonic Amplifier
+						crs = {
+							83987,	-- Glowing Energizer
+							83988,	-- Stalwart Warden
+							83989,	-- Apexis Sol-Mender
+						},
+					}),
+					objective(4, {	-- 0/1 S.P.R.K. Capacitor
+						provider = { "i", 122568 },	-- S.P.R.K. Capacitor
+						coord = { 64.2, 28.0, TALADOR },
+						cr = 75815,	-- Iron Shredder
+					}),
+					objective(5, {	-- 0/1 Cord of Ancient Wood
+						provider = { "i", 122569 },	-- Cord of Ancient Wood
+						coord = { 70.4, 43.6, GORGROND },
+						cr = 86262,	-- Lumbering Ancient
+					}),
 					spell(181715),	-- Unlock Garrison Jukebox
 					i(122613, {	-- Stash of Dusty Music Rolls
 						i(122209),	-- Music Roll: Curse of the Worgen
@@ -1959,6 +3086,30 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = HORDE_ONLY,
 				_drop = { "races" },	-- bad API data
 				groups = {
+					objective(1, {	-- 0/1 Bass Blaster
+						provider = { "i", 122565 },	-- Bass Blaster
+					}),
+					objective(2, {	-- 0/1 Laz-Tron Disc Reader
+						provider = { "i", 122566 },	-- Laz-Tron Disc Reader
+					}),
+					objective(3, {	-- 0/1 Phonic Amplifier
+						provider = { "i", 122567 },	-- Phonic Amplifier
+						crs = {
+							83987,	-- Glowing Energizer
+							83988,	-- Stalwart Warden
+							83989,	-- Apexis Sol-Mender
+						},
+					}),
+					objective(4, {	-- 0/1 S.P.R.K. Capacitor
+						provider = { "i", 122568 },	-- S.P.R.K. Capacitor
+						coord = { 64.2, 28.0, TALADOR },
+						cr = 75815,	-- Iron Shredder
+					}),
+					objective(5, {	-- 0/1 Cord of Ancient Wood
+						provider = { "i", 122569 },	-- Cord of Ancient Wood
+						coord = { 70.4, 43.6, GORGROND },
+						cr = 86262,	-- Lumbering Ancient
+					}),
 					spell(181715),	-- Unlock Garrison Jukebox
 					i(122613, {	-- Stash of Dusty Music Rolls
 						i(122210),	-- Music Roll: Orgrimmar
@@ -1981,6 +3132,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				qg = 77209,	-- Baros Alexston
 				coord = { 41.1, 49.4, LUNARFALL },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(5, {	-- 0/1 Barracks, Level 1
+						provider = { "i", 111956 },	-- Barracks, Level 1
+					}),
+				},
 			}),
 			q(34461, {	-- Build Your Barracks
 				sourceQuests = {
@@ -1991,6 +3147,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				qg = 78466,	-- Gazlowe
 				coord = { 52.4, 53.3, FROSTWALL },
 				races = HORDE_ONLY,
+				groups = {
+					objective(4, {	-- 0/1 Follow Gazlowe to the Construction Site
+						provider = { "n", 78466 },	-- Gazlowe <Garrison Architect>
+						coord = { 48.8, 65.0, FROSTFIRE_RIDGE },
+					}),
+					objective(6, {	-- 0/1 Barracks, Level 1
+						provider = { "i", 111956 },	-- Barracks, Level 1
+					}),
+				},
 			}),
 			q(36100, {	-- Building For Professions
 				description = "Becomes available after completing any secondary profession intro quest.",
@@ -2041,6 +3206,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				coord = { 58.9, 53.4, LUNARFALL },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/8 Lunarfall Raccoon slain
+						provider = { "n", 85341 },	-- Lunarfall Raccoon
+					}),
 					garrisonBuilding(29),	-- Herb Garden lvl 1
 					i(248334, {	-- Stormwind Wooden Bench (DECOR!)
 						timeline = { ADDED_11_2_7 },
@@ -2052,7 +3220,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				qg = 81981,	-- Tarnon
 				coord = { 43.4, 83.2, FROSTWALL },
 				races = HORDE_ONLY,
-				groups = { garrisonBuilding(29) },	-- Herb Garden lvl 1
+				groups = {
+					objective(1, {	-- 0/8 Frostwall Nibbler slain
+						provider = { "n", 81967 },	-- Frostwall Nibbler
+					}),
+					garrisonBuilding(29),	-- Herb Garden lvl 1
+				},
 			}),
 			q(37885, {	-- Dark Grimoire: Breaching the Barrier (A)
 				sourceQuest = 37884,	-- Dark Grimoire: The Final Ingredient
@@ -2061,6 +3234,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = ALLIANCE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Grimoire of the Nameless Void
+						provider = { "i", 121834 },	-- Grimoire of the Nameless Void
+					}),
 					crit(27580, {
 						achievementID = 9825,	-- Master Relic Hunter (A)
 					}),
@@ -2073,6 +3249,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Grimoire of the Nameless Void
+						provider = { "i", 121834 },	-- Grimoire of the Nameless Void
+					}),
 					crit(27601, {
 						achievementID = 9836,	-- Master Relic Hunter (H)
 					}),
@@ -2086,6 +3265,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.6, 32.7, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/5 Demon's Blood
+						provider = { "i", 121832 },	-- Demon's Blood
+					}),
+				},
 			}),
 			q(37882, {	-- Dark Grimoire: The First Ingredient
 				sourceQuest = 37881,	-- Treasure Contract: Explosive Discoveries
@@ -2095,6 +3279,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.6, 32.7, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 Precision Blasting Powder
+						provider = { "i", 121830 },	-- Precision Blasting Powder
+					}),
+				},
 			}),
 			q(37883, {	-- Dark Grimoire: The Second Ingredient
 				sourceQuest = 37882,	-- Dark Grimoire: The First Ingredient
@@ -2104,6 +3293,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.6, 32.7, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 High Voltage Detonator
+						provider = { "i", 121831 },	-- High Voltage Detonator
+					}),
+				},
 			}),
 			q(37773, {	-- Death to Amethon!
 				qg = 89805,	-- Renzik "The Shiv"
@@ -2114,6 +3308,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				sym = {{"select","itemID",
 					122191,	-- Bloody Stack of Invitations
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Humming Draenite Spike
+						provider = { "i", 122133 },	-- Humming Draenite Spike
+						coord = { 78.6, 21.0, TALADOR },
+						cr = 89823,	-- Amethon
+					}),
+				},
 			}),
 			q(37813, {	-- Death to Amethon!
 				qg = 89806,	-- Shadow Hunter Ty'jin
@@ -2124,6 +3325,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				sym = {{"select","itemID",
 					122191,	-- Bloody Stack of Invitations
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Humming Draenite Spike
+						provider = { "i", 122133 },	-- Humming Draenite Spike
+						coord = { 78.6, 21.0, TALADOR },
+						cr = 89823,	-- Amethon
+					}),
+				},
 			}),
 			q(37774, {	-- Death to Gor'thul!
 				qg = 89805,	-- Renzik "The Shiv"
@@ -2134,6 +3342,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				sym = {{"select","itemID",
 					122191,	-- Bloody Stack of Invitations
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Gor'thul slain
+						provider = { "n", 89843 },	-- Gor'thul
+						coord = { 50.0, 71.8, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(37814, {	-- Death to Gor'thul!
 				qg = 89806,	-- Shadow Hunter Ty'jin
@@ -2144,6 +3358,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				sym = {{"select","itemID",
 					122191,	-- Bloody Stack of Invitations
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Gor'thul slain
+						provider = { "n", 89843 },	-- Gor'thul
+						coord = { 50.0, 71.8, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(37778, {	-- Death to Hivelord Ik'rix!
 				qg = 89805,	-- Renzik "The Shiv"
@@ -2154,6 +3374,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				sym = {{"select","itemID",
 					122191,	-- Bloody Stack of Invitations
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Iceshatter Carapace
+						provider = { "i", 122134 },	-- Iceshatter Carapace
+						coord = { 66.6, 81.4, FROSTFIRE_RIDGE },
+						cr = 89827,	-- Hivelord Ik'rix
+					}),
+				},
 			}),
 			q(37818, {	-- Death to Hivelord Ik'rix!
 				qg = 89806,	-- Shadow Hunter Ty'jin
@@ -2164,6 +3391,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				sym = {{"select","itemID",
 					122191,	-- Bloody Stack of Invitations
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Iceshatter Carapace
+						provider = { "i", 122134 },	-- Iceshatter Carapace
+						coord = { 66.6, 81.4, FROSTFIRE_RIDGE },
+						cr = 89827,	-- Hivelord Ik'rix
+					}),
+				},
 			}),
 			q(37775, {	-- Death to Nullifier Darkoor!
 				qg = 89805,	-- Renzik "The Shiv"
@@ -2214,6 +3448,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				sym = {{"select","itemID",
 					122191,	-- Bloody Stack of Invitations
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Pile of Partially Digested Lobstrok Meat
+						provider = { "i", 122132 },	-- Pile of Partially Digested Lobstrok Meat
+						coord = { 35.2, 42.0, GORGROND },
+						cr = 90070,	-- Tremor <Devourer of Lobstroks>
+					}),
+				},
 			}),
 			q(37817, {	-- Death to Tremor!
 				qg = 89806,	-- Shadow Hunter Ty'jin
@@ -2224,6 +3465,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				sym = {{"select","itemID",
 					122191,	-- Bloody Stack of Invitations
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Pile of Partially Digested Lobstrok Meat
+						provider = { "i", 122132 },	-- Pile of Partially Digested Lobstrok Meat
+						coord = { 35.2, 42.0, GORGROND },
+						cr = 90070,	-- Tremor <Devourer of Lobstroks>
+					}),
+				},
 			}),
 			q(37776, {	-- Death to Undertow!
 				qg = 89805,	-- Renzik "The Shiv"
@@ -2234,6 +3482,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				sym = {{"select","itemID",
 					122191,	-- Bloody Stack of Invitations
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Undertow slain
+						provider = { "n", 89825 },	-- Undertow <Living Typhoon>
+						coord = { 52.6, 8.4, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(37816, {	-- Death to Undertow!
 				qg = 89806,	-- Shadow Hunter Ty'jin
@@ -2244,6 +3498,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				sym = {{"select","itemID",
 					122191,	-- Bloody Stack of Invitations
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Undertow slain
+						provider = { "n", 89825 },	-- Undertow <Living Typhoon>
+						coord = { 52.6, 8.4, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(34692, {	-- Delegating on Draenor
 				sourceQuest = 34646,	-- Qiana Moonshadow
@@ -2256,6 +3516,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				qg = 76411,	-- Farseer Drek'Thar
 				coord = { 49.7, 49.5, FROSTWALL },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ride the Frostwolf Rylak to Wor'gol
+						provider = { "n", 78320 },	-- Frostwolf Rylak
+					}),
+				},
 			}),
 			q(37979, {	-- Dream of Argus: The Crystal Reborn (A)
 				sourceQuest = 37978,	-- Dream of Argus: The Final Fragment
@@ -2264,6 +3529,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = ALLIANCE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(2, {	-- 0/1 Place the shards on the altar
+						provider = { "o", 240053 },	-- Place Crystal
+						coord = { 32.3, 46.5, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(3, {	-- 0/1 Dream of Argus
+						provider = { "i", 122189 },	-- Dream of Argus
+					}),
 					crit(27599, {
 						achievementID = 9825,	-- Master Relic Hunter (A)
 					}),
@@ -2276,6 +3548,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(2, {	-- 0/1 Place the shards on the altar
+						provider = { "o", 240053 },	-- Place Crystal
+						coord = { 32.3, 46.5, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(3, {	-- 0/1 Dream of Argus
+						provider = { "i", 122189 },	-- Dream of Argus
+					}),
 					crit(27605, {
 						achievementID = 9836,	-- Master Relic Hunter (H)
 					}),
@@ -2289,6 +3568,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.6, 32.7, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 Smooth Crystal Shard
+						provider = { "i", 122162 },	-- Smooth Crystal Shard
+						coord = { 75.0, 26.0, SPIRES_OF_ARAK },
+						cr = 90404,	-- Koros Soulsplinter
+					}),
+				},
 			}),
 			q(37976, {	-- Dream of Argus: The First Fragment
 				sourceQuest = 37973,	-- Treasure Contract: The Artificer
@@ -2298,6 +3584,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.6, 32.7, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 Rough Crystal Shard
+						provider = { "i", 122160 },	-- Rough Crystal Shard
+						coord = { 70.4, 22.0, SPIRES_OF_ARAK },
+						cr = 90408,	-- Lor Stonefist
+					}),
+				},
 			}),
 			q(37977, {	-- Dream of Argus: The Second Fragment
 				sourceQuest = 37976,	-- Dream of Argus: The First Fragment
@@ -2307,6 +3600,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.6, 32.7, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 Cracked Crystal Shard
+						provider = { "i", 122161 },	-- Cracked Crystal Shard
+						coord = { 73.0, 32.2, SPIRES_OF_ARAK },
+						cr = 90412,	-- Vok Blacktongue
+					}),
+				},
 			}),
 			q(39034, {	-- Emissary of War
 				qg = 94870,	-- Seer Kazal
@@ -2400,6 +3700,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 39.8, 29.4, DRAENOR_SHADOWMOON_VALLEY },	-- Lost Packmule
 				},
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Shadowstalker Ribs
+						provider = { "i", 111884 },	-- Shadowstalker Ribs
+						coord = { 39.8, 20.0, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 74169,	-- Gloomshade Howler
+					}),
+					objective(2, {	-- 0/5 Gloomshade Spore
+						provider = { "i", 111885 },	-- Gloomshade Spore
+						coord = { 46.2, 15.8, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 74175,	-- Gloomshade Fungi
+					}),
+					objective(3, {	-- 0/3 Gulper Leg
+						provider = { "i", 111888 },	-- Gulper Leg
+						coord = { 39.6, 22.8, DRAENOR_SHADOWMOON_VALLEY },
+						cr = 74176,	-- Gloomshade Gulper
+					}),
+				},
 			}),
 			q(37917, {	-- Gronnsbane: The Blessing of Fire
 				sourceQuest = 37916,	-- Gronnsbane: The Broken Spear
@@ -2426,10 +3743,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = ALLIANCE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(2, {	-- 0/1 Empowered Gronnsbane
+						provider = { "i", 122103 },	-- Empowered Gronnsbane
+					}),
 					crit(27579, {
 						achievementID = 9825,	-- Master Relic Hunter (A)
 					}),
-					i(122103),	-- Empowered Gronnsbane (QI!)
 				},
 			}),
 			q(37995, {	-- Gronnsbane: The Blessing of Beasts (H)
@@ -2439,6 +3758,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(2, {	-- 0/1 Empowered Gronnsbane
+						provider = { "i", 122103 },	-- Empowered Gronnsbane
+					}),
 					crit(27600, {
 						achievementID = 9836,	-- Master Relic Hunter (H)
 					}),
@@ -2453,10 +3775,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				},
 				isDaily = true,
 				groups = {
+					objective(4, {	-- 0/1 Gronnsbane's Blade
+						provider = { "i", 122096 },	-- Gronnsbane's Blade
+					}),
+					objective(5, {	-- 0/1 Gronnsbane's Haft
+						provider = { "i", 122098 },	-- Gronnsbane's Haft
+					}),
+					objective(6, {	-- 0/1 Gronnsbane's Weight
+						provider = { "i", 122099 },	-- Gronnsbane's Weight
+					}),
 					i(122102),	-- Gronnsbane (QI!)
-					i(122096),	-- Gronnsbane's Blade (QI!)
-					i(122098),	-- Gronnsbane's Haft (QI!)
-					i(122099),	-- Gronnsbane's Weight (QI!)
 				},
 			}),
 			q(37799, {	-- Gutrek's Cleaver: The Final Piece
@@ -2467,6 +3795,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.6, 32.7, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 Gutrek's Blade
+						provider = { "i", 120998 },	-- Gutrek's Blade
+					}),
+				},
 			}),
 			q(37797, {	-- Gutrek's Cleaver: The First Piece
 				sourceQuest = 37788,	-- Treasure Contract: Gutrek's Cleaver
@@ -2476,6 +3809,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.6, 32.7, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 Gutrek's Pommel
+						provider = { "i", 120997 },	-- Gutrek's Pommel
+					}),
+				},
 			}),
 			q(37798, {	-- Gutrek's Cleaver: The Second Piece
 				sourceQuest = 37797,	-- Gutrek's Cleaver: The First Piece
@@ -2485,6 +3823,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.6, 32.7, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 Gutrek's Hilt
+						provider = { "i", 120979 },	-- Gutrek's Hilt
+					}),
+				},
 			}),
 			q(37811, {	-- Gutrek's Cleaver: The Spirit Forge (A)
 				sourceQuest = 37799,	-- Gutrek's Cleaver: The Final Piece
@@ -2493,6 +3836,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = ALLIANCE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Locate the Spirit Forge
+						provider = { "o", 239783 },	-- Trough
+						coord = { 52.9, 26.3, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Gutrek's Cleaver
+						provider = { "i", 121814 },	-- Gutrek's Cleaver
+						coord = { 52.4, 26.6, DRAENOR_NAGRAND },
+						cr = 89824,	-- Gutrek
+					}),
 					crit(27582, {
 						achievementID = 9825,	-- Master Relic Hunter (A)
 					}),
@@ -2505,6 +3857,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Locate the Spirit Forge
+						provider = { "o", 239783 },	-- Trough
+						coord = { 52.9, 26.3, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Gutrek's Cleaver
+						provider = { "i", 121814 },	-- Gutrek's Cleaver
+						coord = { 52.4, 26.6, DRAENOR_NAGRAND },
+						cr = 89824,	-- Gutrek
+					}),
 					crit(27603, {
 						achievementID = 9836,	-- Master Relic Hunter (H)
 					}),
@@ -2514,6 +3875,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				provider = { "i", 116438 },	-- Burned-Out Hand Cannon
 				requireSkill = ENGINEERING,
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Burned-Out Hand Cannon (Provided)
+						provider = { "i", 116438 },	-- Burned-Out Hand Cannon (Provided)
+					}),
+				},
 			}),
 			q(38296, {	-- Herbs Galore
 				qgs = {
@@ -2554,7 +3920,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				coord = { 41.1, 49.4, LUNARFALL },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(112730),	-- Shelly's Report (QI!)
+					objective(1, {	-- 0/1 Speak with Assistant Brightstone about her work ethic
+						provider = { "n", 84455 },	-- Assistant Brightstone
+					}),
+					objective(2, {	-- 0/1 Shelly's Report
+						provider = { "i", 112730 },	-- Shelly's Report
+					}),
 					i(248810, {	-- Rough Wooden Chair (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),
@@ -2566,12 +3937,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				coord = { 60.9, 40.0, FROSTWALL },
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Pendant owner located
+						provider = { "i", 115489 },	-- Intricate Crimson Pendant
+					}),
+				},
 			}),
 			q(34584, {	-- Looking for Lumber
 				sourceQuest = 34583,	-- For the Alliance!
 				qg = 79243,	-- Baros Alexston
 				coord = { 32.5, 34.2, LUNARFALL },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Mark trees for lumberjacks
+						provider = { "o", 230335 },	-- Tree Marking
+						coord = { 31.2, 17.2, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(34820, {	-- Lost Lumberjacks
 				sourceQuests = {
@@ -2603,6 +3985,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 41.5, 44.9, LUNARFALL },	-- lvl 2/3 garrison
 				},
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Zipfizzle
+						provider = { "n", 81660 },	-- Speak with Zipfizzle [INTERNAL ONLY]
+					}),
+				},
 			}),
 			q(36615, {	-- My Very Own Castle
 				sourceQuest = 36592,	-- Bigger is Better
@@ -2630,6 +4017,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					REMOVED_9_0_1,	-- seems inadvertent, maybe blizzard will fix eventually
 				},
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Mangled Journal
+						provider = { "i", 122572 },	-- Mangled Journal
+					}),
+				},
 			}),
 			q(38306, {	-- Mystery Notebook
 				sourceQuest = 36614,	-- My Very Own Fortress
@@ -2640,24 +4032,49 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					REMOVED_9_0_1,	-- seems inadvertent, maybe blizzard will fix eventually
 				},
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Mangled Journal
+						provider = { "i", 122573 },	-- Mangled Journal
+					}),
+				},
 			}),
 			q(38408, {	-- New Goods
 				sourceQuest = 36615,	-- My Very Own Castle
 				qg = 79953,	-- Lieutenant Thorn
 				coord = { 28.7, 35.0, LUNARFALL },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Find Sergeant Crowler
+						provider = { "n", 78564 },	-- Sergeant Crowler <Garrison Quartermaster>
+					}),
+				},
 			}),
 			q(38427, {	-- New Goods
 				sourceQuest = 36614,	-- My Very Own Fortress
 				qg = 79740,	-- Warmaster Zog
 				coord = { 39.2, 55.3, FROSTWALL },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Find Sergeant Grimjaw
+						provider = { "n", 79774 },	-- Sergeant Grimjaw <Garrison Quartermaster>
+					}),
+				},
 			}),
 			q(35174, {	-- Pale Moonlight
 				sourceQuest = 34586,	-- Establish Your Garrison
 				qg = 79457,	-- Vindicator Maraad
 				coord = { 44.0, 53.3, LUNARFALL },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Gnaw Bloodseeker slain
+						provider = { "n", 81670 },	-- Gnaw Bloodseeker
+						coord = { 25.6, 5.6, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					objective(2, {	-- 0/8 Pale Devourer slain
+						provider = { "n", 79205 },	-- Pale Devourer
+						coord = { 27.0, 2.6, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(36861, {	-- Pinchwhistle Gearworks
 				sourceQuest = 34586,	-- Establish Your Garrison
@@ -2719,7 +4136,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				qg = 79457,	-- Vindicator Maraad
 				coord = { 44.1, 53.3, LUNARFALL },
 				races = ALLIANCE_ONLY,
-				groups = { follower(34) },	-- Qiana Moonshadow
+				groups = {
+					objective(1, {	-- 0/1 Speak with Qiana Moonshadow
+						provider = { "n", 79446 },	-- Qiana Moonshadow
+						coord = { 30.0, 29.2, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+					follower(34),	-- Qiana Moonshadow
+				},
 			}),
 			q(34585, {	-- Quakefist
 				sourceQuests = {
@@ -2729,12 +4152,30 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				qg = 79567,	-- Yrel
 				coord = { 31.4, 35.8, LUNARFALL },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Quakefist slain
+						provider = { "n", 81360 },	-- Quakefist
+						coord = { 30.0, 21.6, DRAENOR_SHADOWMOON_VALLEY },
+					}),
+				},
 			}),
 			q(34616, {	-- Ravenous Ravens
 				sourceQuest = 34583,	-- For the Alliance!
 				qg = 79243,	-- Baros Alexston
 				coord = { 32.5, 34.2, LUNARFALL },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Lunarfall Raven slain
+						providers = {
+							{ "n", 79285 },	-- Lunarfall Matriarch
+							{ "n", 82037 },	-- Lunarfall Raven
+						},
+						coords = {
+							{ 30.2, 19.6, DRAENOR_SHADOWMOON_VALLEY },
+							{ 29.8, 18.8, DRAENOR_SHADOWMOON_VALLEY },
+						},
+					}),
+				},
 			}),
 			q(38287, {	-- Raw Beast Hides
 				qgs = {
@@ -2779,6 +4220,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = ALLIANCE_ONLY,
 				DisablePartySync = true,
 				-- not a real invasion!  this is the trial one.
+				groups = {
+					objective(1, {	-- 0/1 Speak with Sergeant Crowler
+						provider = { "n", 78564 },	-- Sergeant Crowler <Garrison Quartermaster>
+					}),
+					objective(2, {	-- 0/1 Repel the Invasion
+						providers = {
+							{ "n", 79609 },	-- Aggar Thunder-Reaver <Thunderlord Champion>
+							{ "n", 88597 },	-- Primordial Horror
+						},
+					}),
+				},
 			}),
 			o(233263,{	-- Shamanstone: Blessing of the Wolf
 				questID = 33977,	-- Blessing of the Wolf
@@ -2797,7 +4249,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				groups = {
 					objective(1, {	-- 0/15 Drudgeboat Salvage
 						providers = {
-							{ "i", 112696 },	-- Drudgeboat Salvage (QI!)
+							{ "i", 112696 },	-- Drudgeboat Salvage
 							{ "o", 231851 },	-- Drudgeboat Salvage
 							{ "o", 231826 },	-- Drudgeboat Salvage
 						},
@@ -2822,6 +4274,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				qg = 85882,	-- Blixthraz Blastcharge
 				requireSkill = ENGINEERING,
 				races = HORDE_ONLY,
+				qi = 116645,	-- Blixthraz's Tools (PQI!)
+				groups = {
+					objective(1, {	-- 0/20 Black Iron Shell
+						providers = {
+							{ "i", 116434 },	-- Black Iron Shell
+							{ "o", 236012 },	-- Iron Horde Ammunition Crate
+						},
+						coord = { 56.9, 71.9, FROSTFIRE_RIDGE },
+						crs = {
+							85822,	-- Iron Cannoneer
+							86106,	-- Iron Cannoneer
+							86108,	-- Iron Siegecaller
+						},
+					}),
+					objective(2, {	-- 0/50 Siege Cannon Parts
+						provider = { "i", 116430 },	-- Siege Cannon Parts
+					}),
+				},
 			}),
 			q(38293, {	-- Sumptuous Fur
 				qgs = {
@@ -2904,6 +4374,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				provider = { "i", 115287 },	-- Intricate Crimson Pendant
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Intricate Crimson Pendant (Provided)
+						provider = { "i", 115287 },	-- Intricate Crimson Pendant (Provided)
+					}),
+				},
 			}),
 			q(35556, {	-- The Secrets of Gorgrond
 				qg = 81492,	-- Bodrick Grey
@@ -2913,6 +4388,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				},
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Dungar Longdrink to fly to Gorgrond
+						provider = { "n", 81103 },	-- Dungar Longdrink <Gryphon Master>
+					}),
+				},
 			}),
 			q(35557, {	-- The Secrets of Gorgrond
 				description = WOD_CHROMIE_TIME_DESCRIPTION,
@@ -2931,6 +4411,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = ALLIANCE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Brew the Laughing Skull Elixir
+						provider = { "o", 239964 },	-- Cauldron
+						coord = { 59.9, 31.7, GORGROND },
+					}),
+					objective(3, {	-- 0/1 The Silent Skull
+						provider = { "i", 122150 },	-- The Silent Skull
+						coord = { 57.2, 26.8, GORGROND },
+						cr = 90262,	-- Skulltaker
+					}),
 					crit(27584, {
 						achievementID = 9825,	-- Master Relic Hunter (A)
 					}),
@@ -2943,6 +4432,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Brew the Laughing Skull Elixir
+						provider = { "o", 239964 },	-- Cauldron
+						coord = { 59.9, 31.7, GORGROND },
+					}),
+					objective(3, {	-- 0/1 The Silent Skull
+						provider = { "i", 122150 },	-- The Silent Skull
+						coord = { 57.2, 26.8, GORGROND },
+						cr = 90262,	-- Skulltaker
+					}),
 					crit(27604, {
 						achievementID = 9836,	-- Master Relic Hunter (H)
 					}),
@@ -2956,6 +4454,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.6, 32.7, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 Shadethistle Leaves
+						provider = { "i", 122145 },	-- Shadethistle Leaves
+					}),
+				},
 			}),
 			q(37943, {	-- The Silent Skull: The Second Reagent
 				sourceQuest = 37942,	-- The Silent Skull: The First Reagent
@@ -2965,6 +4468,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.6, 32.7, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 Bonethorn Vine
+						provider = { "i", 122144 },	-- Bonethorn Vine
+					}),
+				},
 			}),
 			q(37944, {	-- The Silent Skull: The Third Reagent
 				sourceQuest = 37943,	-- The Silent Skull: The Second Reagent
@@ -2974,6 +4482,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.6, 32.7, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 Steamcap Mushrooms
+						provider = { "i", 122146 },	-- Steamcap Mushrooms
+					}),
+				},
 			}),
 			q(35459, {	-- The Southern Wilds
 				sourceQuest = 34019,	-- Shadows Awaken
@@ -3012,6 +4525,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				coord = { 65.2, 41.8, LUNARFALL },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/8 Lunarfall Goren slain
+						providers = {
+							{ "n", 83628 },	-- Lunarfall Goren
+							{ "n", 83629 },	-- Lunarfall Goren Hatchling
+							{ "n", 81396 },	-- Stonetooth
+						},
+					}),
 					garrisonBuilding(61),	-- Lunarfall Mines lvl 1
 					i(248660, {	-- Stormwind Workbench (DECOR!)
 						timeline = { ADDED_11_2_7 },
@@ -3023,7 +4543,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				qg = 81688,	-- Gorsol
 				coord = { 62.0, 73.9, FROSTWALL },	-- lvl 2 garrison
 				races = HORDE_ONLY,
-				groups = { garrisonBuilding(61) },	-- Frostwall Mines lvl 1
+				groups = {
+					objective(1, {	-- 0/1 Stonetooth slain
+						provider = { "n", 81396 },	-- Stonetooth
+					}),
+					objective(2, {	-- 0/8 Frostwall Goren slain
+						providers = {
+							{ "n", 81362 },	-- Frostwall Goren
+							{ "n", 81398 },	-- Frostwall Goren Hatchling
+						},
+					}),
+					garrisonBuilding(61),	-- Frostwall Mines lvl 1
+				},
 			}),
 			q(40418, {	-- To Tanaan!
 				description = "This quest is only available to characters who used a character boost during Warlords of Draenor leading into Legion. If you receive this quest on a character that did NOT use a boost during that time, please report in the errors channel of the discord!",
@@ -3051,6 +4582,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.6, 33.2, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/5 Research Notes
+						provider = { "i", 121819 },	-- Research Notes
+					}),
+				},
 			}),
 			q(37881, {	-- Treasure Contract: Explosive Discoveries
 				qgs = {
@@ -3073,6 +4609,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.6, 33.2, LUNARFALL },
 				},
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/5 Journal Page
+						provider = { "i", 121822 },	-- Journal Page
+					}),
+				},
 			}),
 			q(37941, {	-- Treasure Contract: The Infected Orc
 				qgs = {
@@ -3146,6 +4687,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				provider = { "i", 122423 },	-- Scouting Missive: Broken Precipice
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Exploit the conflict at the Broken Precipice
+						provider = { "n", 91965 },	-- Broken Precipice
+					}),
+				},
 			}),
 			q(38196, {	-- Missive: Assault on Darktide Roost
 				provider = { "i", 122417 },	-- Scouting Missive: Darktide Roost
@@ -3231,6 +4777,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				provider = { "i", 122424 },	-- Scouting Missive: Broken Precipice
 				races = HORDE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Exploit the conflict at the Broken Precipice
+						provider = { "n", 91965 },	-- Broken Precipice
+					}),
+				},
 			}),
 			q(38182, {	-- Missive: Assault on Darktide Roost
 				provider = { "i", 122418 },	-- Scouting Missive: Darktide Roost
