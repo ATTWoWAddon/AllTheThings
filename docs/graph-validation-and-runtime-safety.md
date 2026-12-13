@@ -1,26 +1,51 @@
 # ATT graph validation and runtime safety
 
-**Design proposal.** ATT maintainers decide whether the data matches the
-game. A cycle alone cannot tell them whether any relationship is wrong.
-The [Parser graph checker](#offline-validation-in-the-parser) is read-only.
-The [in-game guard](#in-game-expansion) must keep expansion safe even
-when every relationship is correct or the offline check never ran.
+**Design proposal.** Source links show [ATT at `04c4527d33`][baseline].
+This document proposes additional checks, `/att graph` commands and
+acceptance tests.
 
-The [Parser dump](#parser-memory-and-debug-dumps) records every known
-relationship in one view of a build. The
-[in-game trace](#in-game-runtime-graph-trace) records the paths ATT
-tried to expand and why it stopped. Both use a
-[shared JSON format](#matching-dumps-and-traces-offline). The shipped
-database gains no fields or files.
+## Introduction
 
-The source links describe [ATT at `04c4527d33`][baseline]. The validation
-modes, graph diagnostics, commands, additional guards and acceptance
-tests are proposals.
+Suppose a player opens an item in the minilist. A quest consumes that
+item and awards it again. The player should see the reward. If ATT
+expands it as a fresh item, the same quest appears again, and the list
+can grow without end.
 
-## Why ATT needs both checks
+**Show the reward and stop expanding that branch.** The same item can
+still appear under another quest. This rule keeps the list usable even
+when every relationship in the database is correct.
 
-ATT displays a tree of rows. The same quest or item can occur under several
-parents, and following its relationships can lead back to an ancestor.
+- **Before export**, the Parser checks the whole build. Its graph
+  checker is read-only. A cycle alone cannot establish that the data
+  is wrong. Maintainers review the evidence and decide whether the
+  data matches the game.
+- **In game**, the addon checks each branch as it builds the UI.
+  This guard must work even if the offline check never ran or the
+  Game API supplies a new relationship later.
+
+Neither check adds fields or files to the shipped database.
+
+## Table of contents
+
+| Chapter | Jump to |
+| --- | --- |
+| [1. From a graph to a tree](#1-from-a-graph-to-a-tree) | [Two kinds of cycle](#why-att-needs-both-checks) · [Node identity](#node-identity-edge-type-and-expansion-state) · [Hash limits](#limits-of-the-existing-hash) |
+| [2. Checking a build before export](#2-checking-a-build-before-export) | [Parser checks](#offline-validation-in-the-parser) · [Validation modes](#validation-modes) · [Human review](#how-maintainers-review-a-finding) |
+| [3. Expanding a branch safely](#3-expanding-a-branch-safely) | [Shared paths](#in-game-expansion) · [Guard checks](#check-before-recursive-work) · [Work across frames](#keep-the-limits-across-frames) |
+| [4. Collecting diagnostic data](#4-collecting-diagnostic-data) | [Parser dump](#parser-memory-and-debug-dumps) · [Runtime trace](#in-game-runtime-graph-trace) · [Commands](#getting-a-report) · [Export](#copying-and-saving-a-capture) |
+| [5. Investigating a cycle](#5-investigating-a-cycle) | [Matching rules](#matching-dumps-and-traces-offline) · [Worked example](#a-reward-that-arrives-two-frames-later) · [Acceptance tests](#rollout-and-acceptance-tests) |
+
+## 1. From a graph to a tree
+
+A quest or item is a **node**. A relationship such as a cost or reward
+is a directed **edge**. Together they form a **graph**. Each ATT view
+follows a particular set of edges to build a **tree** of rows.
+
+A node can appear on two different branches without forming a cycle.
+A **cycle** occurs when a path leads back to a node already on that path.
+
+### Why ATT needs both checks
+
 For a given build and view, the key question is when ATT can first
 identify the complete path.
 
@@ -34,13 +59,27 @@ identify the complete path.
 Either kind can appear in a runtime trace. A skipped or incomplete
 check can miss a cycle that was visible offline.
 
-| Case | What happened | What should stop it |
-| --- | --- | --- |
-| [#2844, self-referencing quests][quests-pr] | Quests 3522 and 4112 each listed themselves as a prerequisite. With Nested Quest Chains, the chain header became its own child. The PR reproduced a stack overflow in `AssignChildren` under Lua 5.1. | Report the self-reference for human review at build time. Prevent the header from becoming its own child in the UI. |
-| [#2808, Restored Artifact][artifact-issue] | A player reported memory growing from about 600 MB to over 6 GB when opening the minilist. The [Fill fix][fill-fix] describes a path through a crate, fragments, a pristine item and its quest back to Restored Artifact. | Keep the reward visible and stop expanding that occurrence. A repeatable exchange can legitimately return the original item. |
+#### Two incidents in ATT
 
-The game can also complete a cycle after a window opens. In this example,
-each source contributes a single edge in the direction the UI follows.
+**[Quest prerequisites in #2844][quests-pr].** Quests 3522 and 4112
+each listed themselves as a prerequisite. With Nested Quest Chains,
+the chain header became its own child. The PR reproduced a stack
+overflow in `AssignChildren` under Lua 5.1. The Parser can flag these
+self-references for review. The UI must also prevent a header from
+becoming its own child.
+
+**[Restored Artifact in #2808][artifact-issue].** A player reported
+memory growing from about 600 MB to over 6 GB when opening the minilist.
+The [Fill fix][fill-fix] describes a path through a crate, fragments,
+a pristine item and its quest back to Restored Artifact. A repeatable
+exchange can legitimately return the original item. Keep the reward
+visible and stop expanding that occurrence.
+
+#### When the game supplies the last edge
+
+The following example is hypothetical. The report for #2808 does not
+establish which source supplied each edge. Here, the database tells
+ATT about the cost and the Game API supplies the reward.
 
 ```text
 ATT data     Item A  ── used by ──► Quest B
@@ -52,10 +91,10 @@ UI           Item A
 ```
 
 ATT can [merge quest rewards][rewards] after a [quest data callback][callback].
-This example is hypothetical. The report for #2808 does not establish
-which source supplied each edge.
+The [worked example](#a-reward-that-arrives-two-frames-later) follows
+this path across two frames.
 
-## Node identity, edge type and expansion state
+### Node identity, edge type and expansion state
 
 The Parser and the addon should agree on what a node represents. The addon
 can derive that identity from fields it already loads. Use the same test
@@ -67,12 +106,13 @@ cases in C# and Lua.
 | **Edge Type** | How did we get here? | Quest B rewards item A. The incoming edge is `Reward`. |
 | **Expansion State** | What work would run next? | Look up purchases that cost A in the current view. The operation is `ExpandCosts`. |
 
-### Where the branch ends
+#### Where the branch ends
 
-In the simplified example above, the root and the reward have the same
-node identity. If the incoming edge were part of that identity, `(A, Root)`
-and `(A, Reward)` would compare unequal. ATT could start another trip
-around the loop before recognizing a repeat.
+In the [item and quest example](#when-the-game-supplies-the-last-edge),
+the root and the reward have the same node identity. If the incoming
+edge were part of that identity, `(A, Root)` and `(A, Reward)` would compare
+unequal. ATT could start another trip around the loop before recognizing
+a repeat.
 
 | Candidate | Incoming edge | Action |
 | --- | --- | --- |
@@ -88,7 +128,7 @@ such as the active filters. Two rows may share a lookup, but each must
 check the returned children against its own ancestors. A different
 operation alone never authorizes another descent into an ancestor.
 
-### Choosing a stable key
+#### Choosing a stable key
 
 Start with `(type, ID)` within a build. Quest 42 and item 42 are distinct.
 Use the owning quest and objective index for a [quest objective][objective],
@@ -104,7 +144,7 @@ two tracked by quests 76182 and 76183. Use the pair `(npcID, questID)`
 to distinguish those locations. The NPC name lookup can use the NPC ID
 alone.
 
-### Limits of the existing `hash`
+#### Limits of the existing `hash`
 
 ATT uses [`CreateHash`][hash] for [merging rows][merge] and already
 compares hashes in [`SkipFillingGroup`][skip]. Preserve the existing merge
@@ -125,7 +165,16 @@ Lua table identity on the active chain of `g` children, even for anonymous
 rows, and apply the depth and work limits. A table can contain itself,
 while two different tables can represent the same entity.
 
-## Offline validation in the Parser
+[Back to contents](#table-of-contents)
+
+## 2. Checking a build before export
+
+Suppose two quests each list the other as a prerequisite. If both
+requirements are mandatory, neither quest can start. If one quest
+accepts an alternative, the player may still have a way in. The Parser
+needs both the path and the rules that apply to it.
+
+### Offline validation in the Parser
 
 Run the graph pass near the end of [`DataIntegrityAnalysis`][integrity],
 after processing the selected flavor and release phase. Record the source
@@ -139,7 +188,7 @@ the resolved records passed to the exporter and the generated files in
 or suppress an edge to make validation pass. Only the normal exporter
 writes the generated database.
 
-### Choose edges by the question being asked
+#### Choose edges by the question being asked
 
 **Quest prerequisites.** Follow `quest → prerequisite` through
 `sourceQuests`. The Parser [derives `nextQuests`][next-quests] in the
@@ -156,7 +205,7 @@ symbolic references only where that view follows them. Record unresolved
 API inputs as unknown. A cycle in this view identifies a runtime test case.
 It does not by itself justify deleting a relationship.
 
-### Find and explain cycles
+#### Find and explain cycles
 
 Use [Tarjan's algorithm][tarjan] to group mutually reachable vertices into
 strongly connected components (SCCs). For a graph with V vertices and E
@@ -174,6 +223,8 @@ expensive than finding the components. Classify proven, unavoidable
 prerequisite cycles as errors. Flag conditional cases for review and keep
 legal exchanges as diagnostics. Even when a validation rule stops a build,
 the checker must leave the data intact.
+
+#### Validation modes
 
 | Proposed mode | When to run | Scope |
 | --- | --- | --- |
@@ -205,74 +256,16 @@ and decides how to proceed.
 - **Insufficient evidence.** Leave the data unchanged and record what
   the reviewer still needs to verify.
 
-## Parser memory and debug dumps
+[Back to contents](#table-of-contents)
 
-Keep the graph in Parser-owned collections, separate from the records
-passed to the Lua exporter. A full analysis stores each node once and
-each directed edge once, using `O(V + E)` space for the graph. Release
-these collections after analysis and any requested dump. Keep all extra
-graph keys, edge indexes and SCC membership out of `db/`. The client
-derives keys on demand. It retains active paths, request state and a
-bounded diagnostic history. It never loads the offline graph.
+## 3. Expanding a branch safely
 
-**When [Parser debug mode][debug-mode] is enabled, write the graph itself**
-to `.contrib/Debugging/Graph/<dbRootFolder>/<view>.json`. This proposed
-file lives alongside [Parser diagnostics][debug-output] and outside the
-[packaged database][packaging]. Include every node and edge in the
-selected view, even when there are no findings. Fast mode can skip
-building the graph unless a dump is requested. Include components only
-when the selected mode computes them.
+Before expanding a row, check whether the node is already an ancestor
+on the current branch. Apply this rule to both kinds of cycle. Stopping
+one branch must leave other branches and future requests free to follow
+the same relationship.
 
-Write the snapshot as soon as analysis finishes. The Parser can
-[return on a processing error][export-order] before the usual debug
-export, precisely when a developer needs the offending graph. Set
-`complete` to false if analysis was interrupted. A completed check can
-still report validation errors.
-
-Use flat node and edge lists. The [existing JSON diagnostics][masked-links]
-mask recursive `g` and `__parent` links. Referencing nodes by stable keys
-preserves back edges, self-loops and shared targets without recursively
-serializing the object tree. Include conditions and provenance when
-available. Record unresolved inputs separately so an unknown API reward
-cannot appear as an observed edge.
-
-This synthetic Parser Graph Dump shows a self-reference and an ordinary
-prerequisite that points to the same quest. `cycleEdges` uses zero-based
-indexes into the sorted edge list.
-
-```json
-{
-  "schemaVersion": 1,
-  "kind": "parserGraph",
-  "dbRootFolder": "Example",
-  "phase": "test",
-  "dataRevision": "example-1",
-  "view": "prerequisites",
-  "mode": "Full",
-  "complete": true,
-  "nodes": ["questID:42", "questID:43"],
-  "edges": [
-    {"from": "questID:42", "type": "Prerequisite", "to": "questID:42", "origin": "ParserDB", "field": "sourceQuests"},
-    {"from": "questID:43", "type": "Prerequisite", "to": "questID:42", "origin": "ParserDB", "field": "sourceQuests"}
-  ],
-  "unresolved": [],
-  "components": [["questID:42"], ["questID:43"]],
-  "findings": [{"severity": "error", "cycleEdges": [0]}]
-}
-```
-
-Sort nodes, edges, components, their members and findings by stable keys.
-Break ties with relation, conditions and source location. Choose example
-cycles in that order and assign edge indexes after sorting. Omit timestamps,
-allocation counters and machine-specific paths.
-The dump can grow with the graph. Enabling it must leave every generated
-Lua file under `db/` byte-for-byte identical for the same successful build.
-
-## In-game expansion
-
-Apply the same guard to both kinds of cycle. Stopping a branch changes
-only the rows built for that path. Leave the underlying relationships
-available to other branches and future requests.
+### In-game expansion
 
 Keep the [layered breadth-first Fill and window Runner][runner]. Opening
 a window or tooltip must never trigger a database-wide graph scan.
@@ -342,14 +335,105 @@ A frame budget can spread an endless expansion over many frames. The
 request limit bounds total work even when every frame stays within its
 budget.
 
-## In-game Runtime Graph Trace
+[Back to contents](#table-of-contents)
+
+## 4. Collecting diagnostic data
+
+The Parser dump describes the relationships available to a view.
+The runtime trace records what happened in a particular window.
+A [shared JSON format](#matching-dumps-and-traces-offline) lets maintainers
+compare both reports offline without loading the full graph into the game.
+
+| Detail | Parser Graph Dump | Runtime Graph Trace |
+| --- | --- | --- |
+| Question | Which relationships can this build follow? | Which path did ATT try to expand, and why did it stop? |
+| Coverage | All known nodes and edges in one view | Incident snapshots and, when enabled, recent events |
+| Source | Resolved build data with unresolved inputs listed separately | Observed relationships from ATT and the Game API |
+| How to get it | Enable Parser debug mode for the build. | Inspect an incident or record a reproduction, then export it. |
+
+### Parser memory and debug dumps
+
+Keep the graph in Parser-owned collections, separate from the records
+passed to the Lua exporter. A full analysis stores each node once and
+each directed edge once, using `O(V + E)` space for the graph. Release
+these collections after analysis and any requested dump. Keep all extra
+graph keys, edge indexes and SCC membership out of `db/`. The client
+derives keys on demand. It retains active paths, request state and a
+bounded diagnostic history. It never loads the offline graph.
+
+#### When to write the dump
+
+**When [Parser debug mode][debug-mode] is enabled, write the graph itself**
+to `.contrib/Debugging/Graph/<dbRootFolder>/<view>.json`. This proposed
+file lives alongside [Parser diagnostics][debug-output] and outside the
+[packaged database][packaging]. Include every node and edge in the
+selected view, even when there are no findings. Fast mode can skip
+building the graph unless a dump is requested. Include components only
+when the selected mode computes them.
+
+Write the snapshot as soon as analysis finishes. The Parser can
+[return on a processing error][export-order] before the usual debug
+export, precisely when a developer needs the offending graph. Set
+`complete` to false if analysis was interrupted. A completed check can
+still report validation errors.
+
+#### Reading a self-reference in the dump
+
+Use flat node and edge lists. The [existing JSON diagnostics][masked-links]
+mask recursive `g` and `__parent` links. Referencing nodes by stable keys
+preserves back edges, self-loops and shared targets without recursively
+serializing the object tree. Include conditions and provenance when
+available. Record unresolved inputs separately so an unknown API reward
+cannot appear as an observed edge.
+
+In this synthetic example, quests 42 and 43 both require quest 42.
+Only the first edge returns to its own starting point. The finding
+selects it with `"cycleEdges": [0]` because edge indexes start at zero.
+
+<details>
+<summary>View the Parser Graph Dump for quests 42 and 43 (JSON)</summary>
+
+```json
+{
+  "schemaVersion": 1,
+  "kind": "parserGraph",
+  "dbRootFolder": "Example",
+  "phase": "test",
+  "dataRevision": "example-1",
+  "view": "prerequisites",
+  "mode": "Full",
+  "complete": true,
+  "nodes": ["questID:42", "questID:43"],
+  "edges": [
+    {"from": "questID:42", "type": "Prerequisite", "to": "questID:42", "origin": "ParserDB", "field": "sourceQuests"},
+    {"from": "questID:43", "type": "Prerequisite", "to": "questID:42", "origin": "ParserDB", "field": "sourceQuests"}
+  ],
+  "unresolved": [],
+  "components": [["questID:42"], ["questID:43"]],
+  "findings": [{"severity": "error", "cycleEdges": [0]}]
+}
+```
+
+</details>
+
+#### Keeping output reproducible
+
+Sort nodes, edges, components, their members and findings by stable keys.
+Break ties with relation, conditions and source location. Choose example
+cycles in that order and assign edge indexes after sorting. Omit timestamps,
+allocation counters and machine-specific paths.
+
+The dump can grow with the graph. Enabling it must leave every generated
+Lua file under `db/` byte-for-byte identical for the same successful build.
+
+### In-game Runtime Graph Trace
 
 The [current Fill check][skip] can stop a branch without recording why.
 Capture the guard's decision where it happens, before a rejected link
 disappears. Walking the finished UI tree would miss that link and could
 repeat the recursion that caused the problem.
 
-### Getting a report
+#### Getting a report
 
 **By default**, record only incidents. Capture the first path that
 triggers a cycle check, an invalid parent link, a depth or work limit,
@@ -373,7 +457,7 @@ once, stop recording and export. The proposed commands follow the
 | `/att graph export saved` | Explicitly stage the same JSON for the next SavedVariables write. |
 | `/att graph clear` | Stop recording and clear trace events, incident snapshots, counters and the saved export. |
 
-### Ring buffer and incident snapshots
+#### Ring buffer and incident snapshots
 
 Start with a **2,048-event ring buffer**, **10 distinct incident snapshots**
 and **64 nodes per saved path**. These are initial values to benchmark,
@@ -404,7 +488,7 @@ mark shortened paths with `truncated` and set `complete` to false on any
 loss. Keep the JSON valid. Event sequence numbers increase monotonically
 even as the ring wraps. A missing parent leaves a gap in the trace.
 
-### Copying and saving a capture
+#### Copying and saving a capture
 
 Export one view at a time. Freeze the selected records before formatting
 them and use the same UTF-8 JSON for both exports. Format large exports
@@ -420,7 +504,16 @@ After a normal logout or UI reload, the player can extract that entry
 locally and share only the JSON. A crash can lose unsaved data. An offline
 reader must treat the saved file as data and never execute it.
 
-## Matching dumps and traces offline
+[Back to contents](#table-of-contents)
+
+## 5. Investigating a cycle
+
+Start with the path in the incident snapshot. If the trace includes
+events, follow the parent links from the stopped branch back to the
+root. Compare the path with a dump from the same build and view to
+see where the game supplied a missing relationship.
+
+### Matching dumps and traces offline
 
 Both producers use the same versioned JSON structure. The Parser describes
 possible relationships for one view. A trace describes a limited observation
@@ -453,8 +546,18 @@ or invalid references and flag the affected path.
 
 ### A reward that arrives two frames later
 
-In this synthetic pair, the Parser knows that quest 42 consumes item 7.
-The reward is unknown at build time. The minilist dump contains one edge.
+Return to the [item and quest example](#when-the-game-supplies-the-last-edge).
+Here item A is item 7 and quest B is quest 42. The Parser knows the cost
+and leaves the reward unresolved. The trace shows what happened next.
+
+| Frame | Event | What ATT does |
+| --- | --- | --- |
+| 20 | 1 | Open item 7 and look up what consumes it. |
+| 20 | 2 | Follow the `Cost` edge to quest 42 and wait for callback 8. |
+| 22 | 3 | The Game API returns item 7 as a reward. Show it as a leaf because event 1 already put it on this path. |
+
+<details>
+<summary>View the minilist Parser Graph Dump (JSON)</summary>
 
 ```json
 {
@@ -471,9 +574,10 @@ The reward is unknown at build time. The minilist dump contains one edge.
 }
 ```
 
-The matching Runtime Graph Trace records the attempted return to item 7.
-Each event's `edge` indexes its incoming edge. The root has none.
-The callback shares the request's original path.
+</details>
+
+<details>
+<summary>View the matching Runtime Graph Trace (JSON)</summary>
 
 ```json
 {
@@ -505,10 +609,17 @@ The callback shares the request's original path.
 }
 ```
 
-Callback 8 resumes on frame 22. Event 3 reaches the root at event 1,
-so ATT keeps the reward as a leaf. The incident's ordered `pathEdges`
-also reconstruct that path if the ring loses event 1. Depth zero is the
-root. An incident-only export omits `events`. An empty `events` array
+</details>
+
+#### Reading the evidence
+
+Each event's `edge` indexes its incoming edge. The root has none.
+Callback 8 resumes the original request on frame 22. Event 3 points
+back to its ancestor, event 1. If the ring has already overwritten
+event 1, the incident's ordered `pathEdges` still preserve the path.
+Depth zero identifies the root.
+
+An incident-only export omits `events`. An empty `events` array
 means tracing was enabled but no events were retained.
 
 An offline reader should show the shared Cost edge and the observed
@@ -518,16 +629,26 @@ unverified and skip automatic matching. If an event is missing or the
 capture is partial, show the gap. Absence from a trace cannot establish
 that an edge is impossible.
 
-## Rollout and acceptance tests
+### Rollout and acceptance tests
 
 Start with fixtures for both incidents. Extend the existing guards at
 the earliest unsafe operation, then add offline diagnostics. Review
 conditional findings before enabling any new build failures.
 
+#### Parser findings and database integrity
+
 | Fixture | Expected result |
 | --- | --- |
 | A quest requires itself, or two mandatory quests require each other | The Parser reports the offending path. Nested mode terminates even with validation disabled. |
 | A normal quest chain with derived reverse links, or a cycle with a satisfiable alternative | Neither produces a false mandatory-cycle error. |
+| A debug build finds a self-loop and stops before addon export | The source files, resolved records and existing `db/` files remain unchanged. The dump preserves the self-loop, shared targets and unrelated nodes. Every edge endpoint resolves to a node. |
+| A confirmed exchange has both Cost and Reward in the source data | The Parser reports the cycle and preserves both edges. The UI shows the returning reward as a leaf. |
+| Run the same successful build with the checker off, with checks only and twice with dumps | Source files and resolved records stay unchanged during checking. Generated Lua file lists and bytes match across all runs. Only the debug runs write a graph file. The two dumps match even with no findings. |
+
+#### Branch safety and work across frames
+
+| Fixture | Expected result |
+| --- | --- |
 | `A ─Cost→ B ─Reward→ A` with fresh `nomerge` copies | The first return to A is a leaf. Neither the changed edge type nor the next operation starts another expansion. |
 | Two tracking quests use the same NPC, or two structural headers share a hash | Both records and their distinct children remain reachable. |
 | Two branches share D, or two variants have different children | Cycle detection preserves both valid paths and distinguishes the variants. |
@@ -535,10 +656,12 @@ conditional findings before enabling any new build failures.
 | An API reward arrives immediately, after a yield, or after a rebuild | Live requests make the same cycle decision. A stale callback cannot change the replacement tree. |
 | Two live paths share one quest lookup | Each checks the returned reward against its own ancestors. Only the cyclic path stops. |
 | A deep chain or a wide DAG exceeds its budget | Work stops at the configured limit, the queue drains and the view reports a partial result. |
-| A debug build finds a self-loop and stops before addon export | The source files, resolved records and existing `db/` files remain unchanged. The dump preserves the self-loop, shared targets and unrelated nodes. Every edge endpoint resolves to a node. |
-| A confirmed exchange has both Cost and Reward in the source data | The Parser reports the cycle and preserves both edges. The UI shows the returning reward as a leaf. |
 | Only a Game API response supplies the returning Reward | The dump lists the unresolved reward. The trace shows the edge that closed the loop. The guard stops that branch without changing the database. |
-| Run the same successful build with the checker off, with checks only and twice with dumps | Source files and resolved records stay unchanged during checking. Generated Lua file lists and bytes match across all runs. Only the debug runs write a graph file. The two dumps match even with no findings. |
+
+#### Capturing and comparing reports
+
+| Fixture | Expected result |
+| --- | --- |
 | A cycle occurs before recording starts | The first path and stop reason survive. Repeats increase the count without retaining live objects. |
 | Events exceed the ring capacity while a callback is pending | The oldest events expire. The report keeps the first incident, counts lost events and marks any missing parent. |
 | Copy and save the same capture, then clear it | Both exports decode to the same JSON. Clearing releases trace storage and the staged export without changing Session History. |
@@ -548,6 +671,8 @@ Run runtime fixtures under Lua 5.1 in both immediate and scheduled paths.
 Measure peak memory, rows created, queued work and worst frame time on
 representative in-game lists before choosing defaults. Record client
 build, ATT revision and view settings with those measurements.
+
+[Back to contents](#table-of-contents)
 
 [baseline]: https://github.com/ATTWoWAddon/AllTheThings/tree/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57
 [quests-pr]: https://github.com/ATTWoWAddon/AllTheThings/pull/2844
