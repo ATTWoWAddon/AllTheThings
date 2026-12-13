@@ -7162,7 +7162,6 @@ i(287416),	-- Truskis' Cheesecake Slice
 1.60.1.70245
 i(285352),	-- Tabard of Eternal Exploration
 i(285353),	-- Eternal Explorer's Backpack
-i(285354),	-- Azurky
 1.60.1.70291
 i(287963),	-- Roasted Quail
 i(287964),	-- Morning Glory Dew

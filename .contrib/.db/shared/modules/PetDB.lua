@@ -1160,7 +1160,7 @@ i(13343, 0);		-- Pet Stone
 --   FOREVER   --
 -----------------
 i(268503, 57);		-- Azure Whelpling
-i(285354, 0);		-- Azurky [TODO: Find the speciesID]
+i(285354, 5179);	-- Azurky
 i(282047, 5162);	-- Baby Crocolisk
 i(276275, 5094);	-- Bitter Baitling
 i(268502, 1563);	-- Bronze Whelpling

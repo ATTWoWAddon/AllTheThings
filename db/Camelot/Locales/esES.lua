@@ -1388,6 +1388,7 @@ localize(L.HEADER_NAMES, {
 	[-726] = "Ancestros de la Alianza",
 	[-727] = "Ancestros de las mazmorras",
 	[-728] = "Ancestros de la Horda",
+	[-818] = "Promociones de temporada de Forever",
 	[-840] = "Viaje de temporada de JcJ",
 })
 localize(L.HEADER_DESCRIPTIONS, {
@@ -1411,6 +1412,7 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-721] = "Contiene contenido que está disponible en la Zona actual, pero que se obtiene directamente de otra Zona.",
 	[-735] = "Esta sección está destinada a sistemas introducidos durante una expansión que involucre varias zonas.\nSi una función de expansión es exclusiva de una sola zona, se puede encontrar dentro de esa zona en ATT; de lo contrario, para reducir la duplicación y el tamaño excesivo de la base de datos, se puede encontrar a continuación.",
 	[-736] = "Esta sección está destinada a promociones del mundo real que introdujeron contenido extremadamente raro en el juego antes de que algunos de ellos aparecieran en la tienda del juego.",
+	[-818] = "Estas promociones tuvieron lugar durante World of Warcraft: Forever. \n\nEstán enumeradas en el orden en que aparecieron por primera vez.",
 })
 localize(L.HEADER_LORE, {
 	[-318] = "Los conjuntos de clase del Conjunto de Mazmorra nivel 2, comúnmente conocidos como Tier 0.5, se obtienen al completar una larga cadena de misiones para mejorar el primer conjunto disponible como botín en las mazmorras del final del juego y convertirlo en versiones más poderosas. En el WoW actual, estos conjuntos son codiciados por los coleccionistas, ya que la cadena de misiones se eliminó por completo del juego con Cataclysm. ¡En WoW Classic, deberías completar esta cadena de misiones con todos tus personajes antes de esa fecha!",
