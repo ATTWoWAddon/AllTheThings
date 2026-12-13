@@ -3,10 +3,12 @@
 **Design proposal.** Let the Parser analyze a whole build offline. In game,
 check the branch ATT is about to expand and bound the work of each request.
 A player must be able to open a list safely even if the offline check never
-ran or the game supplies a new relationship.
+ran or the game supplies a new relationship. The Parser keeps the graph
+in memory and writes it to a separate [debug dump](#parser-memory-and-debug-dumps)
+when requested. The shipped database gains no fields or files.
 
 The source links describe [ATT at `04c4527d33`][baseline]. The validation
-modes, additional guards and tests below are proposed work.
+modes, graph dump, additional guards and acceptance tests are proposals.
 
 ## Why ATT needs both checks
 
@@ -35,23 +37,75 @@ ATT can [merge quest rewards][rewards] after a [quest data callback][callback].
 This example is hypothetical. The report for #2808 does not establish
 which source supplied each edge.
 
-## What counts as the same node?
+## Node identity, edge type and expansion state
 
-Use the same examples to test identity in C# and Lua. Distinguish the
-record, the work needed to expand it and the Lua table used for a row.
+The Parser and the addon should agree on what a node represents. The addon
+can derive that identity from fields it already loads. Use the same test
+cases in C# and Lua.
 
-| Question | Comparison | Example |
+| Concept | Question | Example |
 | --- | --- | --- |
-| Which record does an edge reference? | Entity type and ID within a build, plus any required variant | Quest 42 and item 42 are distinct. A criterion needs its achievement context. |
-| Would this branch repeat the same expansion? | A stable key for the entity and the context that determines its children | Cloning an item preserves its key. Two item variants with different outputs can require different keys. |
-| Would a child link create a physical loop? | Lua table identity on the active chain of `g` children | Reject `group.g[1] == group` even for a header without an ID. |
+| **Node Identity** | Which entity did we reach? | Item A, identified by type, ID and any variant needed to distinguish the record. |
+| **Edge Type** | How did we get here? | Quest B rewards item A. The incoming edge is `Reward`. |
+| **Expansion State** | What work would run next? | Look up purchases that cost A in the current view. The operation is `ExpandCosts`. |
 
-Start with typed quest IDs for prerequisite traversal. For other types,
-audit [`CreateHash`][hash] before reusing a hash as an expansion key. It
-accounts for item modifiers and difficulty, but `nomerge` can append a
-unique counter. A fresh counter on each clone would conceal a cycle.
-Exclude display text, allocation order and path length from stable keys.
-When no reliable key exists, retain the table check and work limits.
+### Where the branch ends
+
+In the simplified example above, the root and the reward have the same
+node identity. If the incoming edge were part of that identity, `(A, Root)`
+and `(A, Reward)` would compare unequal. ATT could start another trip
+around the loop before recognizing a repeat.
+
+| Candidate | Incoming edge | Action |
+| --- | --- | --- |
+| Item A | None, this is the root | Look up what consumes A. |
+| Quest B | `Cost` | Look up B's rewards. |
+| Item A | `Reward` | A is already on this path. Show the reward as a leaf and skip `ExpandCosts`. |
+
+Use **node identity** for the ancestor check. Keep the edge type for
+diagnostics and for deciding how to display a stopped link. Use
+**expansion state** to deduplicate work within a request. It combines
+node identity, the operation and the context that affects its results,
+such as the active filters. Two rows may share a lookup, but each must
+check the returned children against its own ancestors. A different
+operation alone never authorizes another descent into an ancestor.
+
+### Choosing a stable key
+
+Start with `(type, ID)` within a build. Quest 42 and item 42 are distinct.
+Use the owning quest and objective index for a [quest objective][objective],
+and the owning achievement and criterion ID for a criterion. Preserve an
+item modifier when it distinguishes variants with different outputs.
+Capture these values before queuing work. Exclude the incoming edge,
+operation, depth, request ID and full path from node identity. A key
+that grows with the path would make every return look like a new node.
+
+The [Mote of Nasz'uro entries][motes] illustrate why a bare NPC ID can
+also be too broad. NPC 205876 appears at several locations, including
+two tracked by quests 76182 and 76183. Use the pair `(npcID, questID)`
+to distinguish those locations. The NPC name lookup can use the NPC ID
+alone.
+
+### Limits of the existing `hash`
+
+ATT uses [`CreateHash`][hash] for [merging rows][merge] and already
+compares hashes in [`SkipFillingGroup`][skip]. Preserve the existing merge
+rules. Only reuse a hash for the ancestor check if copies of the same
+node always match and distinct nodes always compare unequal.
+
+| Case | What can go wrong |
+| --- | --- |
+| `nomerge` and cloning | `nomerge` adds a counter each time ATT computes a hash. [`CreateObject`][clone] skips [the cached hash][skip-hash] when copying fields. [`CloneClassInstance`][class-clone] can copy an already cached value. A repeat can escape detection depending on the copy path and when the hash was first read. |
+| Inherited difficulty | NPC and encounter hashes can depend on [inherited values][relative]. A cached hash can retain the previous difficulty after reparenting, while a fresh copy can compute a different value. |
+| Ambiguous encoding | For the same encounter, `crs = {12, 345}` and `crs = {123, 45}` both append `12345`. This synthetic collision shows why key components need explicit boundaries. |
+| Repeated headings | Two Rewards headers can share a hash and contain unrelated children. Treat a purely structural header as a row without an entity key. |
+| Missing identifiers | `CreateHash` can fall back to display text or return no value. Labels can repeat or change with the locale. |
+
+If a stable key is unavailable, skip the semantic comparison for that row.
+Continue checking its descendants against earlier ancestors. Always check
+Lua table identity on the active chain of `g` children, even for anonymous
+rows, and apply the depth and work limits. A table can contain itself,
+while two different tables can represent the same entity.
 
 ## Offline validation in the Parser
 
@@ -103,10 +157,68 @@ legal exchanges as diagnostics.
 | Deep | Explicit offline run | Simulate selected roots and settings with bounded work. Measure depth, fan-out and repeated expansion, including acyclic cases. |
 
 Give the offline simulations their own time and memory limits. Report an
-interrupted simulation as incomplete. Keep diagnostics separate from
-generated Lua. Sort findings and choose example paths by stable keys and
-relation names. Enabling diagnostics on the same successful build must
-leave the generated database byte-for-byte identical.
+interrupted simulation as incomplete.
+
+## Parser memory and debug dumps
+
+Keep the graph in Parser-owned collections, separate from the records
+passed to the Lua exporter. A full analysis stores each node once and
+each directed edge once, using `O(V + E)` space for the graph. Release
+these collections after analysis and any requested dump. Keep all extra
+graph keys, edge indexes and SCC membership out of `db/`. The client
+derives keys on demand and keeps only the paths and work state needed
+for active requests. It never loads the offline graph.
+
+**When [Parser debug mode][debug-mode] is enabled, write the graph itself**
+to `.contrib/Debugging/Graph/<dbRootFolder>/<view>.json`. This proposed
+file lives alongside [Parser diagnostics][debug-output] and outside the
+[packaged database][packaging]. Include every node and edge in the
+selected view, even when there are no findings. Fast mode can skip
+building the graph unless a dump is requested. Include components only
+when the selected mode computes them.
+
+Write the snapshot as soon as analysis finishes. The Parser can
+[return on a processing error][export-order] before the usual debug
+export, precisely when a developer needs the offending graph. Set
+`complete` to false if analysis was interrupted. A completed check can
+still report validation errors.
+
+Use flat node and edge lists. The [existing JSON diagnostics][masked-links]
+mask recursive `g` and `__parent` links. Referencing nodes by stable keys
+preserves back edges, self-loops and shared targets without recursively
+serializing the object tree. Include conditions and provenance when
+available. Record unresolved inputs separately so an unknown API reward
+cannot appear as an observed edge.
+
+This synthetic dump shows a self-reference and an ordinary prerequisite
+that points to the same quest. `cycleEdges` uses zero-based indexes into
+the sorted edge list.
+
+```json
+{
+  "schemaVersion": 1,
+  "dbRootFolder": "Example",
+  "phase": "test",
+  "view": "prerequisites",
+  "mode": "Full",
+  "complete": true,
+  "nodes": ["questID:42", "questID:43"],
+  "edges": [
+    {"from": "questID:42", "type": "Prerequisite", "to": "questID:42", "field": "sourceQuests"},
+    {"from": "questID:43", "type": "Prerequisite", "to": "questID:42", "field": "sourceQuests"}
+  ],
+  "unresolved": [],
+  "components": [["questID:42"], ["questID:43"]],
+  "findings": [{"severity": "error", "cycleEdges": [0]}]
+}
+```
+
+Sort nodes, edges, components, their members and findings by stable keys.
+Break ties with relation, conditions and source location. Choose example
+cycles in that order and assign edge indexes after sorting. Omit timestamps,
+allocation counters and machine-specific paths.
+The dump can grow with the graph. Enabling it must leave every generated
+Lua file under `db/` byte-for-byte identical for the same successful build.
 
 ## In-game expansion
 
@@ -138,8 +250,8 @@ before cloning, attaching or scheduling each candidate.
    limits. Charge for the attempt before allocating a row. Repeat the
    check inside broad loops and recursive copies so a single queued call
    cannot bypass the budget.
-2. **Check the current path.** Compare the candidate's expansion key with
-   the keys on this branch, including the root. On a repeat, omit an
+2. **Check the current path.** Compare the candidate's node identity with
+   the ancestors on this branch, including the root. On a repeat, omit an
    invalid link or keep a separate leaf for a legitimate reward. A leaf
    has no copied subtree and schedules no further expansion.
 3. **Protect the child links.** Never attach a live ancestor table. When
@@ -189,13 +301,15 @@ conditional findings before enabling any new build failures.
 | --- | --- |
 | A quest requires itself, or two mandatory quests require each other | The Parser reports the offending path. Nested mode terminates even with validation disabled. |
 | A normal quest chain with derived reverse links, or a cycle with a satisfiable alternative | Neither produces a false mandatory-cycle error. |
-| A reward returns to an ancestor through fresh clones, including `nomerge` copies | The reward is visible once on that branch. No further work originates from that leaf. |
+| `A ─Cost→ B ─Reward→ A` with fresh `nomerge` copies | The first return to A is a leaf. Neither the changed edge type nor the next operation starts another expansion. |
+| Two tracking quests use the same NPC, or two structural headers share a hash | Both records and their distinct children remain reachable. |
 | Two branches share D, or two variants have different children | Cycle detection preserves both valid paths and distinguishes the variants. |
 | A header contains its own table | Copying and parent assignment terminate without a stack overflow. |
 | An API reward arrives immediately, after a yield, or after a rebuild | Live requests make the same cycle decision. A stale callback cannot change the replacement tree. |
 | Two live paths share one quest lookup | Each checks the returned reward against its own ancestors. Only the cyclic path stops. |
 | A deep chain or a wide DAG exceeds its budget | Work stops at the configured limit, the queue drains and the view reports a partial result. |
-| The same Parser inputs run twice with diagnostics, then without | Both reports match. All successful runs produce identical generated Lua. |
+| A debug build finds a self-loop and stops before addon export | The dump still contains the self-loop, shared targets and unrelated nodes. Every edge endpoint resolves to a node. |
+| The same valid inputs run twice with dumps, then without | The dumps match even with no findings. The generated Lua file list and bytes match across all runs. Only the debug runs write a graph file. |
 
 Run runtime fixtures under Lua 5.1 in both immediate and scheduled paths.
 Measure peak memory, rows created, queued work and worst frame time on
@@ -211,6 +325,17 @@ build, ATT revision and view settings with those measurements.
 [loader]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L227-L251
 [callback]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L256-L283
 [hash]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/base.lua#L68-L127
+[objective]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L2119-L2134
+[motes]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/db/Standard/Categories/Secrets.lua#L387-L396
+[merge]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/DataHandling.lua#L1287-L1307
+[skip-hash]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/DataHandling.lua#L953-L971
+[class-clone]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/base.lua#L591-L631
+[relative]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/base.lua#L231-L237
+[debug-mode]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.contrib/src/Parser/Program.cs#L324-L351
+[debug-output]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.contrib/src/Parser/Framework/Framework.cs#L3800-L3824
+[packaging]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.pkgmeta#L6-L32
+[export-order]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.contrib/src/Parser/Program.cs#L806-L822
+[masked-links]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.contrib/src/Parser/tests/LocalizationFallback.Tests.cs#L117-L133
 [integrity]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.contrib/src/Parser/Framework/Framework.Processing.cs#L490-L575
 [next-quests]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.contrib/src/Parser/Framework/Framework.Processing.cs#L2529-L2536
 [requirements]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L1972-L2006
