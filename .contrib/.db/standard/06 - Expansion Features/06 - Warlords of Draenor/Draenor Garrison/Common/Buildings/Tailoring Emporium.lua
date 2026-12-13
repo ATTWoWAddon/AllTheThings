@@ -13,14 +13,35 @@ root(ROOTS.ExpansionFeatures,
 							qg = 84776,	-- Aerun
 							requireSkill = TAILORING,
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Ameeka's Tome of Tailoring (Provided)
+									provider = { "i", 115454 },	-- Ameeka's Tome of Tailoring (Provided)
+								}),
+							},
 						}),
 						q(36643, {	-- Your First Tailoring Work Order
 							qg = 77382,	-- Christopher Macdonald
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Tailoring Work Order Started
+									provider = { "n", 86113 },	-- Tailoring Work Order
+								}),
+								objective(2, {	-- 0/1 Tailoring Work Order
+									provider = { "i", 116841 },	-- Tailoring Work Order
+								}),
+							},
 						}),
 						q(37575, {	-- Your First Tailoring Work Order
 							qg = 79864,	-- Warra the Weaver
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Tailoring Work Order Started
+									provider = { "n", 86113 },	-- Tailoring Work Order
+								}),
+								objective(2, {	-- 0/1 Tailoring Work Order
+									provider = { "i", 116841 },	-- Tailoring Work Order
+								}),
+							},
 						}),
 					}),
 					n(VENDORS, {
