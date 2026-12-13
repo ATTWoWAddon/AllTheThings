@@ -2,7 +2,7 @@
 
 [English](graph-validation-and-runtime-safety.md) · **繁體中文**
 
-**設計提案**　文中的原始碼連結指向 [ATT `04c4527d33`][baseline]。下文提出的檢查機制、`/att graph` 指令與驗收測試都還在設計階段。
+**設計提案**　下文的檢查機制、`/att graph` 指令與驗收測試都還在設計階段。原始碼連結指向 [ATT `04c4527d33`][baseline]。重建 #2808 路徑時，使用玩家回報的版本 `ae961bd`。
 
 ## 導讀
 
@@ -19,11 +19,11 @@
 
 | 章節 | 快速跳轉 |
 | --- | --- |
-| [1. 從關聯圖到樹狀清單](#1-從關聯圖到樹狀清單) | [兩類循環](#為什麼需要兩層檢查) · [節點識別](#節點識別邊的類型與展開狀態) · [雜湊值的限制](#現有-hash-的限制) |
+| [1. 從關聯圖到樹狀清單](#1-從關聯圖到樹狀清單) | [兩類循環](#為什麼需要兩層檢查) · [任務資料來源](#遊戲-api-補了哪些資料) · [節點識別](#節點識別邊的類型與展開狀態) · [雜湊值的限制](#現有-hash-的限制) |
 | [2. 匯出前如何檢查資料](#2-匯出前如何檢查資料) | [Parser 檢查](#parser-的離線驗證) · [驗證模式](#驗證模式) · [人工審核](#維護者如何審核檢查結果) |
 | [3. 如何安全展開分支](#3-如何安全展開分支) | [共用節點](#遊戲內如何展開清單) · [展開前的檢查](#遞迴之前就要檢查) · [跨幀處理](#跨幀時仍要沿用同一份額度) |
-| [4. 如何收集除錯資料](#4-如何收集除錯資料) | [Parser 快照](#parser-的記憶體使用與除錯快照) · [遊戲內追蹤](#遊戲內的執行期追蹤) · [指令](#如何取得報告) · [匯出](#複製與儲存追蹤紀錄) |
-| [5. 如何追查循環](#5-如何追查循環) | [比對規則](#在遊戲外比對快照與追蹤紀錄) · [跨幀範例](#兩幀後才收到獎勵) · [驗收測試](#導入順序與驗收測試) |
+| [4. 如何收集除錯資料](#4-如何收集除錯資料) | [Parser 快照](#parser-的記憶體使用與除錯快照) · [遊戲內追蹤](#遊戲內的執行期追蹤) · [指令](#如何取得報告) · [純文字範例](#遊戲內的純文字報告) · [匯出](#複製與儲存追蹤紀錄) |
+| [5. 如何追查循環](#5-如何追查循環) | [比對規則](#在遊戲外比對快照與追蹤紀錄) · [跨幀範例](#兩幀後才收到獎勵) · [Markdown 與 Mermaid](#用-markdown-與-mermaid-製作離線報告) · [驗收測試](#導入順序與驗收測試) |
 
 ## 1. 從關聯圖到樹狀清單
 
@@ -52,11 +52,26 @@
 
 玩家回報，開啟小清單後，記憶體用量從約 600 MB 增加到超過 6 GB。根據 [Fill 的修正說明][fill-fix]，從 Restored Artifact 出發，經過箱子、碎片、一件完好的考古文物和對應任務，最後又回到 Restored Artifact。
 
-可重複的兌換確實可能讓玩家拿回原物品。這時應保留獎勵，只停止展開這一列。
+以玩家提到的 Pristine Branding Iron 為例，[這條路徑的五條邊](#生成資料庫裡的-restored-artifact)在當時的 DB 裡就找得到。Parser 可以在匯出前列出這條循環。遊戲端則應保留獎勵，只停止展開這一列。
+
+#### 遊戲 API 補了哪些資料
+
+[Retail 建置設定][retail-json]會載入任務 JSON。[離線擷取工具][harvest-rewards]會把固定和可選的物品獎勵寫入 `g`，[Parser 再依任務 ID 合併資料][quest-merge]。[`questDB.json` 的任務 31793][quest-json]已列出物品 87399，登入前的[生成資料][quest-2808]也有這份獎勵。
+
+| 遊戲內查詢 | 對關聯圖的影響 |
+| --- | --- |
+| [任務名稱 `quest.name`][quest-fields] | [查詢名稱][quest-title]時，快取裡找不到就可能呼叫 `RequestLoadQuestByID(id)`。只傳 ID 會更新名稱，不會登記要補獎勵的任務物件。 |
+| [目標文字][objective-text]、[進度][quest-progress]、[完成狀態][quest-state]、[剩餘時間][quest-timer] | 這些值會影響顯示、篩選，或決定既有的任務目標物品是否仍算成本。這些查詢不會提供獎勵。 |
+| [任務追蹤視窗][tracker-log] | 遊戲提供任務 ID 和任務日誌的分組標題。視窗用 `sourceQuestID` 從 ATT 查出[後續任務][tracker-next]。 |
+| [世界任務視窗的地圖查詢][world-map] | 遊戲提供目前可見的任務和座標，視窗可以把任務掛到地圖下。 |
+| [世界任務視窗的獎勵查詢][world-rewards] | `TryPopulateQuestRewards` 讀取[物品連結][rewards]和[貨幣][currencies]，在任務物件的副本上[合併 ATT 資料][merge-rewards]。可能新增子節點，也可能只補充既有項目的資訊。 |
+| [Debugger 的任務對話紀錄][debug-dialog] | 可以記錄固定與可選的物品獎勵、法術或配方、貨幣、目標和任務提供者。這些資料存入 [`AllTheThingsDebugData`][session-history]，供 Debugger 的 Session History 使用。 |
+
+[任務資料回呼][callback]只會在 `QuestsToPopulate` 裡有待處理的任務物件時，才重試獎勵查詢。[一般清單][list-rewards]和[任務彈出視窗][popout-rewards]裡對應的呼叫都已註解。單憑收到回呼，還無法判斷這筆關係最早出現在哪個階段。
 
 #### 當遊戲補上最後一條邊
 
-以下是假設情境。單靠 #2808 的回報，無法確定每條邊的資料來源。這個例子假設 ATT 的資料庫已知任務成本，遊戲 API 則稍後才提供獎勵資料。
+另設計一個**模擬測試**，讓 Parser 只知道任務成本，將獎勵標為未解析，再透過延遲回呼補上獎勵。這次要等到遊戲內才知道獎勵，與 #2808 的情況不同。
 
 ```text
 ATT 資料    物品 A ── 作為成本 ──► 任務 B
@@ -67,7 +82,7 @@ ATT 資料    物品 A ── 作為成本 ──► 任務 B
                 └── 物品 A（顯示獎勵，在此停止展開）
 ```
 
-ATT 可以在[任務資料的回呼函式（callback）][callback]執行後，[合併任務獎勵][rewards]。第五章的[跨幀範例](#兩幀後才收到獎勵)會沿著同一條路徑，說明獎勵資料晚了兩幀（frame）才抵達時，ATT 要如何處理。
+第五章的[跨幀範例](#兩幀後才收到獎勵)會沿著同一條路徑，說明獎勵資料晚了兩幀（frame）才抵達時，ATT 要如何處理。
 
 ### 節點識別、邊的類型與展開狀態
 
@@ -251,6 +266,8 @@ Parser 的關聯圖快照（Parser Graph Dump）記錄一個檢視畫面有哪�
 | 資料來源 | 建置時已解析的資料，另列尚未解析的輸入 | 實際走訪時從 ATT 和遊戲 API 取得的關係 |
 | 如何取得 | 建置時開啟 Parser 除錯模式。 | 檢視已發生的異常，或開啟追蹤重現問題，再匯出紀錄。 |
 
+**依閱讀對象選擇格式。** 工具讀取有版本編號的 JSON 快照或追蹤紀錄。玩家在遊戲裡複製[純文字](#遊戲內的純文字報告)。維護者用同一份 JSON 產生 [Markdown 報告和 Mermaid 局部圖](#用-markdown-與-mermaid-製作離線報告)。這樣只要記錄一次事件，也不必在隨插件發布的 DB 裡增加資料。
+
 ### Parser 的記憶體使用與除錯快照
 
 Parser 應在自己的記憶體中另外建立關聯圖，和交給 Lua 匯出器的紀錄分開存放。完整分析時，每個節點和每條有向邊各存一次，空間複雜度為 `O(V + E)`。分析完成並寫出需要的快照後，就釋放這些資料。
@@ -321,10 +338,24 @@ Parser 應在自己的記憶體中另外建立關聯圖，和交給 Lua 匯出�
 | --- | --- |
 | `/att graph start` | 開始一份新的事件紀錄，保留自動擷取的異常快照。 |
 | `/att graph stop` | 停止寫入事件紀錄，供後續檢視。循環防護仍然生效。 |
-| `/att graph report` | 在[可複製的報告][report-dialog]中顯示停止次數與第一條受影響的路徑。 |
-| `/att graph export` | 以 JSON 顯示目前的紀錄，供玩家檢視和複製。沒有詳細紀錄時，只匯出異常相關資料。 |
-| `/att graph export saved` | 明確指定要保存這份 JSON，等下一次寫入 SavedVariables 時存檔。 |
+| `/att graph report` | 在[可複製的純文字報告][report-dialog]中顯示停止次數與第一條受影響的路徑。 |
+| `/att graph export` | 開啟選定紀錄的詳細純文字版，供玩家複製。沒開詳細追蹤時，只列出異常快照裡的證據。 |
+| `/att graph export saved` | 把選定的紀錄轉成 UTF-8 JSON，等下一次寫入 SavedVariables 時存檔，供離線工具使用。 |
 | `/att graph clear` | 停止記錄，清除追蹤事件、異常快照、計數器與已保存的匯出資料。 |
+
+#### 遊戲內的純文字報告
+
+以下是[模擬延遲回呼](#兩幀後才收到獎勵)的簡短報告。第一行讓玩家看到哪個視窗發生什麼問題，接著逐步列出關係和當下觀察到的來源。
+
+```text
+ATT MiniList | 循環 1 次 | 請求 5
+物品 7
+  Cost [ParserDB] -> 任務 42
+  Reward [GameAPI] -> 物品 7（這條路徑已經走過）
+保留獎勵，停止展開物品 7。
+```
+
+如果事件還在，詳細版可以加上「第 20 至 22 幀 | 回呼 8 | 遺失 0 筆事件」。沒開詳細追蹤就省略幀數和回呼資訊。路徑有截短或事件有遺失都要明確標示。查不到名稱時，直接顯示類型和 ID，避免為了產生報告又觸發查詢。
 
 #### 環形緩衝區與異常快照
 
@@ -351,11 +382,11 @@ Parser 應在自己的記憶體中另外建立關聯圖，和交給 Lua 匯出�
 
 #### 複製與儲存追蹤紀錄
 
-一次匯出一種檢視畫面。先固定這次選取的紀錄，再轉成輸出格式。複製與存檔兩種方式都使用同一份 UTF-8 JSON。大量資料要在展開迴圈之外分批處理。
+一次匯出一種檢視畫面。先固定這次選取的紀錄，玩家要求檢視或複製時才產生純文字，指定存檔時才轉成 JSON。兩種格式都在展開迴圈之外處理，資料量大時再分批進行。
 
 只收集診斷需要的欄位。寫入緩衝區或快照**之前**，就要排除玩家名稱、GUID、聊天內容、遊戲標記為機密的值（secret values）和 API 原始回傳內容。
 
-讓玩家自行檢視並決定要分享的內容。資料量大時，建議提供專用的 [SavedVariables 欄位][saved-vars] `AllTheThingsGraphDebug`，只保存玩家最近一次指定要儲存的 JSON 字串。[`AllTheThingsDebugData` 和 Session History][session-history] 維持原樣。
+讓玩家檢視文字，自行決定要分享的內容。若要提供離線分析資料，建議使用專用的 [SavedVariables 欄位][saved-vars] `AllTheThingsGraphDebug`，只保存玩家最近一次指定要儲存的 JSON 字串。[`AllTheThingsDebugData` 和 Session History][session-history] 維持原樣。
 
 正常登出或重新載入介面後，玩家可以在自己的電腦上取出該欄位，只分享 JSON。遊戲當機時，尚未寫入的資料可能會遺失。離線工具只能把存檔當成資料讀取，絕不能執行檔案內容。
 
@@ -363,7 +394,7 @@ Parser 應在自己的記憶體中另外建立關聯圖，和交給 Lua 匯出�
 
 ## 5. 如何追查循環
 
-先看異常快照裡的路徑。若追蹤紀錄裡也有事件，就從停止展開的地方沿著父事件一路回溯到根節點。再拿同一次建置、同一種檢視的快照來比對，看看遊戲在哪裡補上了原本未知的關係。
+先看異常快照裡的路徑。若追蹤紀錄裡也有事件，就從停止展開的地方沿著父事件一路回溯到根節點。再拿同一次建置、同一種檢視的快照來比對，確認哪些關係在 Parser 階段就已經知道。
 
 ### 在遊戲外比對快照與追蹤紀錄
 
@@ -379,6 +410,8 @@ Parser 應在自己的記憶體中另外建立關聯圖，和交給 Lua 匯出�
 
 確認檢視相容後，用 **`(from, type, to)`** 比對邊。以 `Cost` 為例，方向從支付的物品指向消耗它的項目。`Reward` 則從獎勵來源指向給予的物品。保留資料來源、條件和來源欄位作為證據。如果有多筆符合，現有證據不足以區分，就全部保留。
 
+分清楚**第一次觀察到這條邊的時間**和**最早能確認它存在的時間**。若快照已有某個獎勵，遊戲 API 也回報同一份獎勵，圖上只畫一條箭頭，註明兩個來源。即使回呼很晚才到，這條邊仍然是建置時就能知道的。若快照把這次查詢列為未解析，就另記追蹤時觀察到的結果，保留原始快照。若快照不完整，不能因為裡面少了一條邊，就斷定那條邊只會在遊戲內出現。
+
 每個檔案都從 0 開始為自己的邊編號。**不能靠邊的索引、雜湊值、事件序號或 Lua 資料表的記憶體位址來跨檔比對。** 沒有實體識別鍵的清單項目，只保留檔案內的事件和父事件序號，別為了比對而虛構識別鍵或關係。
 
 Parser 快照還可以包含 `unresolved`、`components` 和 `findings`。追蹤紀錄則會加上 ATT 版本、遊戲用戶端組建編號（build）、`requests`、`events` 和 `incidents`。
@@ -387,7 +420,7 @@ Parser 快照還可以包含 `unresolved`、`components` 和 `findings`。追蹤
 
 ### 兩幀後才收到獎勵
 
-回到第一章的[物品和任務範例](#當遊戲補上最後一條邊)。這次用物品 7 代表物品 A，用任務 42 代表任務 B。Parser 知道成本，獎勵仍標記為未解析。接下來發生的事，就要看遊戲內的追蹤紀錄。
+回到第一章的[物品和任務範例](#當遊戲補上最後一條邊)。這個測試用物品 7 代表物品 A、任務 42 代表任務 B。Parser 知道成本，獎勵仍標記為未解析。以下事件由測試刻意安排，讓模擬的小清單（`MiniList`）收到延遲的獎勵資料，與 #2808 的實際回報無關。
 
 | 第幾幀 | 事件序號 | ATT 的處理方式 |
 | --- | --- | --- |
@@ -456,9 +489,48 @@ Parser 快照還可以包含 `unresolved`、`components` 和 `findings`。追蹤
 
 只匯出異常快照時會省略 `events` 欄位。若有 `events` 欄位，內容卻是空陣列，則代表曾開啟追蹤，但沒有留下任何事件。
 
-離線工具應把兩份紀錄共有的 `Cost` 邊標出來，再顯示遊戲 API 提供的 `Reward` 邊如何讓路徑繞回原點。原本的靜態關聯圖要維持不變。
-
 若建置資訊缺漏或不相容，將這次比對標為未驗證，跳過自動配對。若事件遺失或只有部分紀錄，就把缺口顯示出來。追蹤紀錄裡沒看到某條邊，不能據此斷定它不可能出現。
+
+### 用 Markdown 與 Mermaid 製作離線報告
+
+每筆檢查結果或異常各用一段 Markdown，列出檢視畫面、資料版本、證據、路徑，以及建議的處理方式或實際採取的動作。保留文字路徑，即使閱讀器不支援 Mermaid 也能看懂。
+
+1. 處理 Parser 的檢查結果時，依序讀取 `cycleEdges`。處理遊戲內異常時，依 `pathEdges` 找出首次經過該祖先、到再次回到該祖先的這段路徑。必要時可沿著同一請求內完整的 `parentSeq` 還原路徑。
+2. 只畫出這段路徑上的邊和兩端的節點。即使屬於同一個強連通分量，也省略其他分支。完整關聯圖留在 JSON 裡。例如[自我參照範例](#如何從快照看出自我參照)只畫任務 42 指向自己，任務 43 仍保留在快照裡。
+3. 限制圖的大小。路徑中斷或過長時，標示缺口，用文字列出能確認的路段。不要自行補上回到起點的箭頭。沒有發現問題時，只輸出摘要，無須畫圖。
+
+#### 生成資料庫裡的 Restored Artifact
+
+**#2808 · Retail `ae961bd` · 小清單 · 匯出前就能發現**
+
+從玩家回報版本的[箱子與內容物][crate-2808]、[製作文物需要的碎片][iron-2808]，以及[觸發任務的物品與任務獎勵][quest-2808]，可以還原以下路徑。ATT 會把任務的啟動物品（`qss`）[索引為物品成本][starter-2808]。這張圖顯示生成的 DB 裡已有的關係，無法據此推斷玩家當時的事件順序。
+
+`itemID:87399 → itemID:117387 → currencyID:677 → itemID:89176 → questID:31793 → itemID:87399`
+
+```mermaid
+flowchart TD
+    artifact["Restored Artifact（87399）"] -->|Cost| crate["魔古考古碎片箱（117387）"]
+    crate -->|Contains| fragments["魔古碎片（貨幣 677）"]
+    fragments -->|Cost| iron["Pristine Branding Iron（89176）"]
+    iron -->|Cost - qss| quest["任務 31793"]
+    quest -->|Reward| artifact
+```
+
+**建議處理方式**　保留回到原物品的獎勵，將它顯示為葉節點。資料維持原樣，交由維護者審核。任務 31793 也會給物品 79869，但這件物品沒有參與循環，因此省略。
+
+#### 測試紀錄裡的延遲獎勵
+
+**測試 `example-1` · MiniList · 請求 5 · 循環 1 次**
+
+`itemID:7 → questID:42 → itemID:7`
+
+```mermaid
+flowchart LR
+    item["物品 7"] -->|Cost - ParserDB| quest["任務 42"]
+    quest -.->|Reward - GameAPI| item
+```
+
+**模擬結果**　實線的成本關係在兩份檔案裡都有。虛線的獎勵在快照中尚未解析，直到第 22 幀才由回呼 8 提供。防護機制讓物品 7 停在葉節點，與[遊戲內的純文字報告](#遊戲內的純文字報告)一致。
 
 ### 導入順序與驗收測試
 
@@ -493,7 +565,10 @@ Parser 快照還可以包含 `unresolved`、`components` 和 `findings`。追蹤
 | --- | --- |
 | 還沒開始詳細記錄就遇到循環 | 仍能取得第一條路徑和停止原因。再次發生時只增加次數，不保留執行中的物件。 |
 | 等待回呼時，事件數超過環形緩衝區容量 | 最舊的事件被覆寫。報告保留第一次的異常快照，統計遺失的事件數，並標示缺少的父事件。 |
-| 將同一份紀錄分別複製和存檔，然後清除 | 兩種匯出方式解碼後的 JSON 相同。清除時釋放追蹤占用的空間，並清掉待寫入的匯出資料。Session History 維持不變。 |
+| 將同一份紀錄分別複製和存檔，然後清除 | 純文字和存檔的 JSON 顯示相同的路徑、次數、處理決定和遺失情況。清除時釋放追蹤占用的空間，清掉待寫入的匯出資料。Session History 維持不變。 |
+| 只查任務名稱，另一次查詢又收到快照裡已有的獎勵 | 查名稱不會新增關係。相同獎勵只畫一條箭頭，保留兩個來源，仍歸為匯出前就能知道的關係。 |
+| 分別為 #2808 和自我參照範例產生報告 | 每張圖只包含自己的循環。物品 79869 和任務 43 都留在資料裡，不出現在圖上。 |
+| 循環路徑缺了一段，又沒有完整快照可用，或檢查沒有發現問題 | 路徑不完整時，報告標出缺口，不自行補成循環。沒有問題時不畫圖。 |
 | 重新排列範例檔的邊，更新各檔案內的索引再比對 | `Cost` 邊仍能配對，並能看出遊戲 API 的獎勵使路徑繞回原點。如果資料修訂版不同，就不自動配對。 |
 
 執行遊戲端測試時使用 **Lua 5.1**，立即執行和排程執行兩種路徑都要測。決定預設值之前，先挑選有代表性的遊戲內清單，量測記憶體用量峰值、建立的列數、排入佇列的工作量，以及耗時最長的一幀。記錄量測結果時，一併附上遊戲用戶端組建編號、ATT 修訂版和檢視設定。
@@ -504,6 +579,29 @@ Parser 快照還可以包含 `unresolved`、`components` 和 `findings`。追蹤
 [quests-pr]: https://github.com/ATTWoWAddon/AllTheThings/pull/2844
 [artifact-issue]: https://github.com/ATTWoWAddon/AllTheThings/issues/2808
 [fill-fix]: https://github.com/ATTWoWAddon/AllTheThings/commit/965831b1313e7fdaebda3fb366a49d52176841f6
+[quest-fields]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L1893-L1900
+[quest-progress]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/Quests/Tracker.lua#L39-L62
+[tracker-log]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/Quests/Tracker.lua#L81-L108
+[tracker-next]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/Quests/Tracker.lua#L128-L177
+[debug-dialog]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/Debugger.lua#L1056-L1139
+[retail-json]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.contrib/.db/standard/.config/retail/retail.config#L6-L8
+[harvest-rewards]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.contrib/src/Blizzard%20API%20Harvester/Program.cs#L1220-L1277
+[quest-merge]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.contrib/src/Parser/Framework/Framework.Merge.cs#L751-L755
+[quest-json]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/.contrib/.db/standard/00%20-%20Item%20DB/questDB.json#L11561
+[quest-title]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L149-L174
+[quest-state]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L2139-L2171
+[objective-text]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L2087-L2099
+[quest-timer]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L2041-L2052
+[world-map]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/World%20Quests.lua#L184-L214
+[world-rewards]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/World%20Quests.lua#L34-L49
+[currencies]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L3524-L3543
+[merge-rewards]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L3558-L3628
+[list-rewards]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/List.lua#L16-L29
+[popout-rewards]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Window%20Definitions.lua#L3910-L3912
+[crate-2808]: https://github.com/ATTWoWAddon/AllTheThings/blob/ae961bdc6baa23a7686ed1883475f001a18017ac/db/Standard/Categories/Professions.lua#L601-L602
+[iron-2808]: https://github.com/ATTWoWAddon/AllTheThings/blob/ae961bdc6baa23a7686ed1883475f001a18017ac/db/Standard/Categories/Craftables.lua#L6228
+[starter-2808]: https://github.com/ATTWoWAddon/AllTheThings/blob/ae961bdc6baa23a7686ed1883475f001a18017ac/src/Cache.lua#L756-L776
+[quest-2808]: https://github.com/ATTWoWAddon/AllTheThings/blob/ae961bdc6baa23a7686ed1883475f001a18017ac/db/Standard/Categories/Professions.lua#L512-L515
 [tarjan]: https://epubs.siam.org/doi/abs/10.1137/0201010
 [rewards]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L3418-L3516
 [loader]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L227-L251
