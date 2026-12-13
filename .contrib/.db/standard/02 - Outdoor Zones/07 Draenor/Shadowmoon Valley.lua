@@ -460,15 +460,6 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 55.9, 32.6, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
-					objective(1, {	-- 0/1 Locate the Missing Wagon
-						provider = { "n", 81956 },	-- Find Wagon [INTERNAL ONLY]
-					}),
-					objective(2, {	-- 0/1 Defend the Camp
-						provider = { "n", 81957 },	-- Defend Camp [INTERNAL ONLY]
-					}),
-					objective(3, {	-- 0/1 Escort the Laborers
-						provider = { "n", 81958 },	-- Escort the Laborers [INTERNAL ONLY]
-					}),
 					i(117499),	-- Lunarlight Plate Stompers
 					i(117500),	-- Lunartanned Boots
 					i(117497),	-- Moonchain Boots
@@ -840,9 +831,6 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 62.5, 26.2, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
-					objective(1, {	-- 0/1 Choose a Follower
-						provider = { "n", 83451 },	-- Follower Chosen [INTERNAL ONLY]
-					}),
 					follower(184),	-- Apprentice Artificer Andren
 					follower(185),	-- Rangari Chel
 					follower(186),	-- Vindicator Onaala
@@ -1462,11 +1450,6 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 80073,	-- Exarch Maladaar
 				coord = { 62.3, 26.2, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Begin the Ritual
-						provider = { "n", 82547 },	-- Begin the Exorcism [INTERNAL ONLY]
-					}),
-				},
 			}),
 			q(34575, {	-- Step Three: Prophet!
 				description = "Automatically granted after completing the Assault on the Dark Portal scenario.",
@@ -1745,15 +1728,6 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				coord = { 66.3, 26.1, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
 				groups = {
-					objective(1, {	-- 0/1 Plant the Focusing Lens
-						provider = { "n", 82604 },	-- Plant the Focusing Lens [INTERNAL ONLY]
-					}),
-					objective(2, {	-- 0/1 Reveal the Traitor
-						provider = { "n", 82834 },	-- Reveal the Traitor [INTERNAL ONLY]
-					}),
-					objective(3, {	-- 0/1 Deal with the Traitor
-						provider = { "n", 82605 },	-- Deal with Othaar [INTERNAL ONLY]
-					}),
 					i(251548, {	-- Draenic Fence (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),
@@ -1816,11 +1790,6 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				qg = 80073,	-- Exarch Maladaar
 				coord = { 59.5, 30.3, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Discover the Infiltrator's Hideout
-						provider = { "n", 82925 },	-- Find the Hideout [INTERNAL ONLY]
-					}),
-				},
 			}),
 			q(33834, {	-- WANTED: Kliaa's Stinger
 				icon = 1500867,

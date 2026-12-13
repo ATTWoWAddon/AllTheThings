@@ -3985,11 +3985,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 41.5, 44.9, LUNARFALL },	-- lvl 2/3 garrison
 				},
 				races = ALLIANCE_ONLY,
-				groups = {
-					objective(1, {	-- 0/1 Speak with Zipfizzle
-						provider = { "n", 81660 },	-- Speak with Zipfizzle [INTERNAL ONLY]
-					}),
-				},
 			}),
 			q(36615, {	-- My Very Own Castle
 				sourceQuest = 36592,	-- Bigger is Better

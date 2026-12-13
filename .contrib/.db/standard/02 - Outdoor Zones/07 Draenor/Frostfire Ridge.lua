@@ -1505,9 +1505,6 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				},
 				races = HORDE_ONLY,
 				groups = {
-					objective(1, {	-- 0/1 Choose a Follower
-						provider = { "n", 89096 },	-- Follower Chosen [INTERNAL ONLY]
-					}),
 					follower(186),	-- Greatmother Geyah
 					follower(184),	-- Kal'gor the Honorable
 					follower(185),	-- Lokra
