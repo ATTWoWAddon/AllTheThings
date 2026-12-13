@@ -576,6 +576,12 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 				},
 			}),
 			filter(MISC, {
+				o_repeated({
+					i(266213),	-- Incense Materials
+					o(619776),	-- Mushroom
+					o(619777),	-- Tuber
+					o(619778),	-- Flower Petal
+				}),
 				i(265361),	-- Pollinic Incense
 			}),
 		}),

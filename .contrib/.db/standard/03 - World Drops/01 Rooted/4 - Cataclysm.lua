@@ -717,6 +717,7 @@ root(ROOTS.WorldDrops, applyclassicphase(CATA_PHASE_ONE, expansion(EXPANSION.CAT
 		i(67027),	-- Ring of Cursed Fate
 		i(67129),	-- Signet of High Arcanist Savor
 		i(55418),	-- Sishir Ring
+		i(55424),	-- Sorrowmurk Ring
 		i(55417),	-- Swamplight Ring
 		i(55422),	-- Thondroril Ring
 	}),

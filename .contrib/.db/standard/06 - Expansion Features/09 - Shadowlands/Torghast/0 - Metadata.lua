@@ -90,6 +90,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 			1783,	-- Upper Reaches - Layer 2, Floor 1 / Layer 3, Floor 5
 			1789,	-- Upper Reaches - Layer 2, Floor 3 / Layer 3, Floor 3
 			--
+			1656,	-- Torghast - Map Floor 10 [Deprecated]
 			1799,	-- somewhere in Coldheart Interstitia
 			1797,	-- somewhere in Coldheart Interstitia
 			1764,	-- Fracture Chambers - Layer 2, Floor 2

@@ -6640,6 +6640,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_SHADOWL
 					178827,	-- Sin Stained
 					178817,	-- Hood of Refracted Shadows
 					178813,	-- Sinlight Shroud
+					246273,	-- Vest of Refracted Shadows
 				}},
 			}),
 			e(2387, {	-- Echelon
@@ -7342,6 +7343,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	expansionHeader(EXPANSION.MID, { ADDED_12_0_7 }, {
 		applyevent(EVENTS.TIMEWALKING, n(TIMEWALKING_HEADER, {
 			q(93509),	-- Gain Mastery of Timeways for 4 weeks during Turbulent Timeways V (spellID 1269518)
+			q(99424, { timeline = { ADDED_12_1_7 } }),	-- Gain Mastery of Timeways for 4 weeks during Turbulent Timeways VI (spellID )
 		})),
 	}),
 });

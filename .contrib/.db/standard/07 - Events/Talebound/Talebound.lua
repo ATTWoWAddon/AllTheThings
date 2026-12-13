@@ -461,7 +461,7 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288962, {	-- Venomstone Cache
 							sourceAchievement = 64427,	-- The Final Confrontation's Conclusion
-							--questID = 100336,
+							questID = 100336,
 						}),
 						i(288963, {	-- Venomstone Cache
 							sourceAchievement = 64428,	-- Veteran: The Final Confrontation's Conclusion
@@ -471,11 +471,11 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288969, {	-- Voidlight Marl Crystal
 							sourceAchievement = 64418,	-- The Tale of the Puzzle Master Rewarded
-							questID = 100342,
+							questID = 100340,
 						}),
 						i(288966, {	-- Voidlight Marl Prism
 							sourceAchievement = 64446,	-- A Puzzling Tale Reward
-							--questID = 100340,
+							questID = 100342,
 						}),
 						i(288912, {	-- Wood-Cursed Hearthstone (TOY!)
 							sourceAchievement = 64465,	-- The Tale Complete
