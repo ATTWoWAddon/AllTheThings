@@ -2342,9 +2342,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(96676, {	-- Unsealing Blackthorne Pact
 				sourceQuest = 96529,	-- A Shaw Deal
-				qg = 332,	-- Master Mathias Shaw
+				qg = 332,	-- Master Mathias Shaw <Leader of SI:7>
 				qi = 275646,	-- Alliance Equipment (PQI!)
-				coord = { 75.8, 59.8, MAP.STORMWIND_CITY },
+				coord = { 78.3, 70.7, MAP.STORMWIND_CITY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 54,
