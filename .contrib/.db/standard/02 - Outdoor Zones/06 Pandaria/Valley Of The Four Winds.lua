@@ -279,21 +279,11 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 						qg = 64231,	-- Sungshin Ironpaw
 						coord = { 53.6, 51.2, VALLEY_OF_THE_FOUR_WINDS },
 						isDaily = true,
-						groups = {
-							objective(2, {	-- 0/1 Complete a shift at the Halfhill noodle stand
-								provider = { "n", 73417 },	-- Complete a shift at the Halfhill Noodle Stand
-							}),
-						},
 					}),
 					q(33358, {	-- Noodle Time: Bonus
 						qg = 64231,	-- Sungshin Ironpaw
 						coord = { 53.6, 51.2, VALLEY_OF_THE_FOUR_WINDS },
 						isDaily = true,
-						groups = {
-							objective(2, {	-- 0/1 Complete the bonus objective during the scenario: Noodle Time
-								provider = { "n", 74052 },	-- Complete the Bonus Objective During the Scenario: Noodle Time
-							}),
-						},
 					}),
 					q(31535, {	-- Replenishing the Pantry
 						sourceQuest = 31536,	-- Preserving Freshness
