@@ -2,7 +2,7 @@
 
 [English](graph-validation-and-runtime-safety.md) · **繁體中文**
 
-**設計提案**　下文的檢查機制、`/att graph` 指令與驗收測試都還在設計階段。原始碼連結指向 [ATT `04c4527d33`][baseline]。重建 #2808 路徑時，使用玩家回報的版本 `ae961bd`。
+**設計提案**　下文的檢查機制、`/att graph` 指令與驗收測試都還在設計階段。多數原始碼連結指向 [ATT `04c4527d33`][baseline]。Lua 重播使用 [ATT `13ce77c928`][replay-revision]。重建 #2808 路徑時，使用玩家回報的版本 `ae961bd`。
 
 ## 導讀
 
@@ -19,7 +19,7 @@
 
 | 章節 | 快速跳轉 |
 | --- | --- |
-| [1. 從關聯圖到樹狀清單](#1-從關聯圖到樹狀清單) | [兩類循環](#為什麼需要兩層檢查) · [任務資料來源](#遊戲-api-補了哪些資料) · [節點識別](#節點識別邊的類型與展開狀態) · [雜湊值的限制](#現有-hash-的限制) |
+| [1. 從關聯圖到樹狀清單](#1-從關聯圖到樹狀清單) | [循環分類](#為什麼需要兩層檢查) · [任務資料來源](#遊戲-api-補了哪些資料) · [Lua 離線重播](#lua-離線重播結果) · [節點識別](#節點識別邊的類型與展開狀態) · [雜湊值的限制](#現有-hash-的限制) |
 | [2. 匯出前如何檢查資料](#2-匯出前如何檢查資料) | [Parser 檢查](#parser-的離線驗證) · [驗證模式](#驗證模式) · [人工審核](#維護者如何審核檢查結果) |
 | [3. 如何安全展開分支](#3-如何安全展開分支) | [共用節點](#遊戲內如何展開清單) · [展開前的檢查](#遞迴之前就要檢查) · [跨幀處理](#跨幀時仍要沿用同一份額度) |
 | [4. 如何收集除錯資料](#4-如何收集除錯資料) | [Parser 快照](#parser-的記憶體使用與除錯快照) · [遊戲內追蹤](#遊戲內的執行期追蹤) · [指令](#如何取得報告) · [純文字範例](#遊戲內的純文字報告) · [匯出](#複製與儲存追蹤紀錄) |
@@ -35,12 +35,12 @@
 
 ### 為什麼需要兩層檢查
 
-針對同一次建置、同一種檢視畫面，先看 ATT 最早什麼時候能掌握構成循環的完整路徑。
+**執行時建立的循環**描述的是介面如何組出這條路徑。Lua 逐列建立清單時，同一條分支可能回到先前出現過的實體。分類的關鍵在於 Parser 能否根據這次建置的輸入資料和這個檢視的展開規則，事先推導出整條路徑。
 
-- **Parser 階段就能發現的循環**（Parser-detectable cycle）。解析完成的資料已經包含路徑上的每一條邊，Parser 可以在匯出前列出整條路徑。兩個任務互為必要前置，或一次合法的物品兌換，都可能形成這類循環。
-- **遊戲內才會形成的循環**（Runtime-only cycle）。至少有一條邊需要進入遊戲後才能取得的資訊。Parser 將尚待 API 回覆的部分標記為未解析。ATT 在遊戲內每取得一條新關係，就和目前的展開路徑比對。
+- **Parser 階段就能發現的循環**（Parser-detectable cycle）。每一條邊都能在建置輸入裡找到，或從這些資料推導出來。即使介面等到玩家開啟視窗才建立這些列，Parser 仍能預測這條路徑。下方[兩個實際案例](#att-的兩個實際案例)都屬於這一類。
+- **只有在遊戲內才有足夠資訊辨識的循環**（Runtime-only cycle）。整條路徑中，至少有一條必要的邊必須靠遊戲內提供的資訊才能得知。Parser 應將這項輸入標記為未解析，ATT 則在取得這條邊時檢查目前的展開路徑。
 
-兩類循環都可能出現在遊戲內的追蹤紀錄裡。即使第一次在遊戲內看到問題，也可能只是離線檢查沒有執行或沒有跑完。
+兩類循環都可能出現在遊戲內的追蹤紀錄裡。單憑一次 API 呼叫、延遲回呼，或一份不完整的快照少了某條邊，都無法判定循環的類別。分類前要先[比對證據](#在遊戲外比對快照與追蹤紀錄)。
 
 #### ATT 的兩個實際案例
 
@@ -69,9 +69,36 @@
 
 [任務資料回呼][callback]只會在 `QuestsToPopulate` 裡有待處理的任務物件時，才重試獎勵查詢。[一般清單][list-rewards]和[任務彈出視窗][popout-rewards]裡對應的呼叫都已註解。單憑收到回呼，還無法判斷這筆關係最早出現在哪個階段。
 
+#### Lua 離線重播結果
+
+**這次調查沒有證實任何 Runtime-only cycle。** 這些離線測試用 Lua 5.1 執行 ATT 程式碼，API 回覆由測試模擬，沒有擷取遊戲用戶端的實際回傳資料。
+
+**套裝彈出視窗**　玩家[開啟彈出視窗][popout-event]時，[套裝處理函式][gear-sets]會呼叫 `C_TransmogSets.GetAllSets`、`GetVariantSets` 和 `GetAllSourceIDs`。同一筆成員關係會用到兩次。先從外觀來源查出所屬套裝，再列出每個套裝的成員，找到相符的紀錄時，也會把原本的外觀來源列進去。
+
+以 [Arcanist Crown][crown-source]（物品 16795）為例，經過套裝 [Arcanist Regalia][regalia] 的路徑是 `sourceID:6880 → setID:910 → sourceID:6880`。[Retail 的套裝成員表][crown-membership]已經把 910 和 6880 列在同一筆紀錄裡。檢查器只要結合[這份 Parser 輸入][set-input]和彈出視窗的展開規則，就能推導出兩個方向。**這個循環由 Lua 在執行時建立，Parser 在匯出前就能預測。**
+
+處理函式會[複製來源紀錄][gear-clone]。兩列 6880 代表同一個外觀來源，各自使用一張 Lua 資料表。沿著 `g` 往下走不會回到原本那張表。套裝列的 `skipFull = true` 讓 [Fill][replay-skip] 停在套裝這一層。只在測試副本上移除這個旗標後，Fill 會走到套裝成員，這時祖先雜湊值檢查仍會擋下重複的來源。兩次都沒有無限展開。
+
+**比較兩份快照**　每次測試都只在快取放入一筆 Retail 生成的來源紀錄。測試分別用 [Retail][retail-sets] 和[公開測試服（PTR）][ptr-sets]的 CSV 模擬套裝與變體的 API 回覆，再觸發 `OnNewPopoutGroup`。下表列出各次重播中，哪些套裝 ID 會讓路徑回到原本的外觀來源。
+
+| `sourceID` | Retail 12.1.7.71401 | PTR |
+| --- | --- | --- |
+| [6880][crown-source] | [910][crown-membership] | 910 |
+| [64642][decapitator-source] | 無 | [6278][decapitator-ptr] |
+| [169412][shawl-source] | [2465][shawl-cosmic]、[2578][shawl-eternal] | 2465、2578、[2407][shawl-ptr] |
+| [180250][splitter-source] | 無 | [6284][splitter-ptr] |
+
+這四個 ID 共對應七筆來源紀錄，搭配兩份快照和兩種 Fill 模式（立即執行與排程執行），共跑了 28 組測試。Fill 都沒有繼續展開重複出現的來源列。
+
+以 Eternal Gladiator's Splitter（物品 192283）為例，只有換成 PTR 輸入後才出現 `sourceID:180250 → setID:6284 → sourceID:180250`。這說明版本差異可能改變路徑。單看 CSV 無法確認玩家的用戶端會回傳哪些套裝。例如，[套裝 6278][set-6278] 的旗標符合 [Parser][set-flags] 對 [`DoNotDisplay`][display-flag] 的判定條件。
+
+**世界任務**　獎勵資料就緒後，[`TryPopulateQuestRewards`][reward-order] 先對任務執行 Fill，再恢復 `skipFull = true`，接著才加入 API 獎勵。[任務更新][reward-dgu]時會[再執行一次 Fill][reward-update]，這次會[停在任務這一層][fill-entry]。
+
+測試把物品、貨幣兩種獎勵分別搭配立即回覆和延遲回覆。在快取裡找不到相符獎勵的條件下，四組模擬都掛上了獎勵，Fill 都沒有進入獎勵節點。這次未測試合併既有獎勵子樹的情況，也沒有重現 Cost → Reward 循環。
+
 #### 當遊戲補上最後一條邊
 
-另設計一個**模擬測試**，讓 Parser 只知道任務成本，將獎勵標為未解析，再透過延遲回呼補上獎勵。這次要等到遊戲內才知道獎勵，與 #2808 的情況不同。
+另設計一個**模擬測試**，讓 Parser 只知道任務成本，將獎勵標為未解析，再透過延遲回呼補上獎勵。這個測試刻意讓建置資料缺少一條邊，用來驗證防護機制的決策，與 #2808 的回報和上面的世界任務重播分開看。
 
 ```text
 ATT 資料    物品 A ── 作為成本 ──► 任務 B
@@ -194,7 +221,7 @@ ATT 用 [`CreateHash`][hash] 產生雜湊值（hash）來[合併清單項目][me
 
 以 [#2844][quests-pr] 為例，檢查器可以指出任務 3522 把自己列為前置任務。直接刪掉這筆關係，就連真正的前置條件也一起丟了。PR 裡的證據顯示，`sourceQuest` 應該填 3521。光看循環本身，推不出這個 ID。
 
-審核時，先沿著回報的路徑找到來源欄位。若問題發生在遊戲內，可以[比對追蹤紀錄和關聯圖快照](#在遊戲外比對快照與追蹤紀錄)，確認哪些邊來自遊戲。維護者依據證據決定下一步。
+審核時，先沿著回報的路徑找到來源欄位。若問題發生在遊戲內，可以[比對追蹤紀錄和關聯圖快照](#在遊戲外比對快照與追蹤紀錄)，確認哪些邊在匯出前就能推導出來。維護者依據證據決定下一步。
 
 - **已確認資料有誤**　由維護者另外提交原始資料的修正，再針對相同遊戲版本、開放階段和檢視畫面重跑檢查。確認關係已符合預期，其他路徑也仍然可用。
 - **資料正確**　保留關係，把這條路徑加入遊戲內的測試案例。如果展開過程有問題，就修正插件的展開邏輯。
@@ -412,6 +439,8 @@ ATT MiniList | 循環 1 次 | 請求 5
 
 分清楚**第一次觀察到這條邊的時間**和**最早能確認它存在的時間**。若快照已有某個獎勵，遊戲 API 也回報同一份獎勵，圖上只畫一條箭頭，註明兩個來源。即使回呼很晚才到，這條邊仍然是建置時就能知道的。若快照把這次查詢列為未解析，就另記追蹤時觀察到的結果，保留原始快照。若快照不完整，不能因為裡面少了一條邊，就斷定那條邊只會在遊戲內出現。
 
+**要證實 Runtime-only cycle**，必須有遊戲內紀錄顯示同一條分支回到祖先。記下 ATT 修訂版、遊戲用戶端組建編號和檢視設定，指出哪一筆遊戲輸入補上了缺少的關係。再核對同版建置的輸入資料，連同[套裝成員反向查詢](#lua-離線重播結果)這類可推導的關係一起檢查。若版本不一致，或無法說明為什麼這條邊必須靠遊戲內的資訊才能得知，就將分類保留為「尚未證實」。
+
 每個檔案都從 0 開始為自己的邊編號。**不能靠邊的索引、雜湊值、事件序號或 Lua 資料表的記憶體位址來跨檔比對。** 沒有實體識別鍵的清單項目，只保留檔案內的事件和父事件序號，別為了比對而虛構識別鍵或關係。
 
 Parser 快照還可以包含 `unresolved`、`components` 和 `findings`。追蹤紀錄則會加上 ATT 版本、遊戲用戶端組建編號（build）、`requests`、`events` 和 `incidents`。
@@ -557,7 +586,7 @@ flowchart LR
 | API 立即回傳獎勵、交還控制權後才回傳，或畫面重建後才回傳 | 仍然有效的請求會得到相同的循環判斷。已失效的回呼無法改動重建後的樹。 |
 | 兩條仍在處理的路徑共用一次任務查詢 | 兩條路徑各自將回傳的獎勵和自己的祖先比對，只有形成循環的那條會停下來。 |
 | 很深的任務鏈或分支很多的有向無環圖超過工作額度 | 達到設定上限就停止工作，佇列最後會清空，畫面標明只取得部分結果。 |
-| 直到遊戲 API 回覆才知道獎勵會指回原物品 | 快照將獎勵列為未解析。追蹤紀錄顯示補上哪條邊後形成循環。防護機制停止展開那條分支，資料庫維持不變。 |
+| 測試刻意讓模擬的 API 回覆成為獎勵指回原物品的唯一依據 | 快照將獎勵列為未解析。追蹤紀錄顯示補上哪條邊後形成循環。防護機制停止展開那條分支，資料庫維持不變。 |
 
 #### 收集與比對報告
 
@@ -569,7 +598,7 @@ flowchart LR
 | 只查任務名稱，另一次查詢又收到快照裡已有的獎勵 | 查名稱不會新增關係。相同獎勵只畫一條箭頭，保留兩個來源，仍歸為匯出前就能知道的關係。 |
 | 分別為 #2808 和自我參照範例產生報告 | 每張圖只包含自己的循環。物品 79869 和任務 43 都留在資料裡，不出現在圖上。 |
 | 循環路徑缺了一段，又沒有完整快照可用，或檢查沒有發現問題 | 路徑不完整時，報告標出缺口，不自行補成循環。沒有問題時不畫圖。 |
-| 重新排列範例檔的邊，更新各檔案內的索引再比對 | `Cost` 邊仍能配對，並能看出遊戲 API 的獎勵使路徑繞回原點。如果資料修訂版不同，就不自動配對。 |
+| 重新排列範例檔的邊，更新各檔案內的索引再比對 | `Cost` 邊仍能配對，模擬 API 回傳的獎勵使測試路徑繞回原點。如果資料修訂版不同，就不自動配對。 |
 
 執行遊戲端測試時使用 **Lua 5.1**，立即執行和排程執行兩種路徑都要測。決定預設值之前，先挑選有代表性的遊戲內清單，量測記憶體用量峰值、建立的列數、排入佇列的工作量，以及耗時最長的一幀。記錄量測結果時，一併附上遊戲用戶端組建編號、ATT 修訂版和檢視設定。
 
@@ -579,6 +608,32 @@ flowchart LR
 [quests-pr]: https://github.com/ATTWoWAddon/AllTheThings/pull/2844
 [artifact-issue]: https://github.com/ATTWoWAddon/AllTheThings/issues/2808
 [fill-fix]: https://github.com/ATTWoWAddon/AllTheThings/commit/965831b1313e7fdaebda3fb366a49d52176841f6
+[replay-revision]: https://github.com/ATTWoWAddon/AllTheThings/tree/13ce77c928fff2db0abffe2de117bd15bdab00af
+[popout-event]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/UI/Window%20Definitions.lua#L3849-L3878
+[gear-sets]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/Classes/Gear%20Sets.lua#L118-L179
+[crown-source]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/db/Standard/Categories/Instances.lua#L632
+[regalia]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/12%20-%20Midnight/TransmogSet.12.1.7.71401.csv#L851
+[crown-membership]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/12%20-%20Midnight/TransmogSetItem.12.1.7.71401.csv#L15166
+[set-input]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/src/Parser/DB/Types/TransmogSetItem.cs#L8-L15
+[gear-clone]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/Classes/base.lua#L632-L648
+[replay-skip]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/Modules/Fill.lua#L526-L545
+[retail-sets]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/retail/retail.config#L9-L11
+[ptr-sets]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/retail/ptr.config#L3-L6
+[decapitator-source]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/db/Standard/Categories/PVP.lua#L10721
+[decapitator-ptr]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/PTR/TransmogSetItem.csv#L75503
+[shawl-source]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/db/Standard/Categories/PVP.lua#L29511
+[shawl-cosmic]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/12%20-%20Midnight/TransmogSetItem.12.1.7.71401.csv#L38197
+[shawl-eternal]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/12%20-%20Midnight/TransmogSetItem.12.1.7.71401.csv#L38907
+[shawl-ptr]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/PTR/TransmogSetItem.csv#L75810
+[splitter-source]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/db/Standard/Categories/PVP.lua#L30222
+[splitter-ptr]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/PTR/TransmogSetItem.csv#L75673
+[set-6278]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/PTR/TransmogSet.csv#L5361
+[set-flags]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/src/Parser/DB/Types/TransmogSet.cs#L29-L32
+[display-flag]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/src/Parser/DB/Types/TypeFlags.cs#L6-L10
+[reward-order]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/Classes/Quests.lua#L3418-L3462
+[reward-update]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/DataHandling.lua#L592-L601
+[fill-entry]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/Modules/Fill.lua#L673-L677
+[reward-dgu]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/Classes/Quests.lua#L3646-L3649
 [quest-fields]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L1893-L1900
 [quest-progress]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/Quests/Tracker.lua#L39-L62
 [tracker-log]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/Quests/Tracker.lua#L81-L108

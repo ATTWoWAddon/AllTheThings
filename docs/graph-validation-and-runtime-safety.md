@@ -3,8 +3,9 @@
 **English** · [繁體中文](graph-validation-and-runtime-safety.zh-TW.md)
 
 **Design proposal.** The checks, `/att graph` commands and acceptance
-tests below are still in design. Source links use [ATT at `04c4527d33`][baseline]
-except for the #2808 reconstruction, which uses the reported build (`ae961bd`).
+tests below are still in design. Most links refer to [ATT at `04c4527d33`][baseline].
+The Lua replays use [ATT at `13ce77c928`][replay-revision]. The #2808
+reconstruction uses the reported build (`ae961bd`).
 
 ## Introduction
 
@@ -31,7 +32,7 @@ Neither check adds fields or files to the shipped database.
 
 | Chapter | Jump to |
 | --- | --- |
-| [1. From a graph to a tree](#1-from-a-graph-to-a-tree) | [Two kinds of cycle](#why-att-needs-both-checks) · [Quest data sources](#what-the-game-api-adds) · [Node identity](#node-identity-edge-type-and-expansion-state) · [Hash limits](#limits-of-the-existing-hash) |
+| [1. From a graph to a tree](#1-from-a-graph-to-a-tree) | [Cycle classification](#why-att-needs-both-checks) · [Quest data sources](#what-the-game-api-adds) · [Lua replays](#what-the-lua-replays-showed) · [Node identity](#node-identity-edge-type-and-expansion-state) · [Hash limits](#limits-of-the-existing-hash) |
 | [2. Checking a build before export](#2-checking-a-build-before-export) | [Parser checks](#offline-validation-in-the-parser) · [Validation modes](#validation-modes) · [Human review](#how-maintainers-review-a-finding) |
 | [3. Expanding a branch safely](#3-expanding-a-branch-safely) | [Shared paths](#in-game-expansion) · [Guard checks](#check-before-recursive-work) · [Work across frames](#keep-the-limits-across-frames) |
 | [4. Collecting diagnostic data](#4-collecting-diagnostic-data) | [Parser dump](#parser-memory-and-debug-dumps) · [Runtime trace](#in-game-runtime-graph-trace) · [Commands](#getting-a-report) · [Plain text](#plain-text-in-game) · [Export](#copying-and-saving-a-capture) |
@@ -48,18 +49,22 @@ A **cycle** occurs when a path leads back to a node already on that path.
 
 ### Why ATT needs both checks
 
-For a given build and view, the key question is when ATT can first
-identify the complete path.
+A **cycle built at runtime** describes what the UI does. As Lua
+attaches rows, a branch can reach the same entity twice. The cycle's
+classification depends on whether the Parser could predict that path
+from this build's inputs and the rules for this view.
 
-- **Parser-detectable cycles.** The resolved records already contain
-  every edge. The Parser can report the path before export. A mandatory
-  quest dependency and a valid exchange can both form cycles.
-- **Runtime-only cycles.** At least one edge depends on information
-  available only in game. The Parser marks pending API lookups as
-  unresolved. The addon checks each new edge against the active path.
+- **Parser-detectable cycle.** Every edge is present in the inputs or
+  can be derived from them. The UI may still create the rows on demand.
+  Both [reported incidents](#two-incidents-in-att) fall into this category.
+- **Runtime-only cycle.** At least one necessary edge depends on
+  information available only in game. The Parser should mark that
+  input as unresolved. The addon should check the edge when it arrives.
 
-Either kind can appear in a runtime trace. A skipped or incomplete
-check can miss a cycle that was visible offline.
+Either kind can appear in a runtime trace. An API call, a late callback
+or an edge missing from an incomplete dump cannot settle the question.
+[Check the evidence](#matching-dumps-and-traces-offline) before assigning
+a classification.
 
 #### Two incidents in ATT
 
@@ -100,11 +105,74 @@ a quest object waiting in `QuestsToPopulate`. The corresponding calls in
 [List][list-rewards] and [quest popouts][popout-rewards] are commented out.
 A callback alone does not tell us where a relationship first appeared.
 
+#### What the Lua replays showed
+
+**The investigation did not confirm a runtime-only cycle.** These
+offline tests ran ATT code under Lua 5.1 with simulated API responses.
+No responses were captured from a WoW client.
+
+**Gear sets.** When a player [opens a popout][popout-event],
+[the gear set handler][gear-sets] calls `C_TransmogSets.GetAllSets`,
+`GetVariantSets` and `GetAllSourceIDs`. It uses each membership twice,
+first to find the sets for a source, then to list each set's members.
+The handler also lists the original source when it finds a match.
+
+For [Arcanist Crown][crown-source] (item 16795), the path through
+[Arcanist Regalia][regalia] was
+`sourceID:6880 → setID:910 → sourceID:6880`.
+The [Retail membership row][crown-membership] already pairs 910 with
+6880. A checker can derive both directions from that [Parser input][set-input]
+and the popout rules. **Lua built the cycle at runtime, and the Parser
+could predict it before export.**
+
+The handler [cloned the source][gear-clone]. The two rows for 6880
+had the same identity but different Lua tables. Following `g` never led
+back to the original table. [Fill][replay-skip] stopped at the set
+because the handler set `skipFull = true`. Removing the flag on a test
+copy let Fill reach the members, where the ancestor hash check stopped
+the repeated source. Neither run expanded indefinitely.
+
+**Comparing two snapshots.** Each run used one generated Retail source
+row as the only cache hit. The test triggered `OnNewPopoutGroup` with
+set and variant responses derived from either the [Retail][retail-sets]
+or [PTR][ptr-sets] CSV files. The table lists the set IDs that led
+back to each source.
+
+| `sourceID` | Retail 12.1.7.71401 | PTR |
+| --- | --- | --- |
+| [6880][crown-source] | [910][crown-membership] | 910 |
+| [64642][decapitator-source] | None | [6278][decapitator-ptr] |
+| [169412][shawl-source] | [2465][shawl-cosmic], [2578][shawl-eternal] | 2465, 2578, [2407][shawl-ptr] |
+| [180250][splitter-source] | None | [6284][splitter-ptr] |
+
+Seven source rows across these four IDs, two snapshots and two Fill
+modes (immediate and scheduled) gave 28 runs. Fill never expanded a
+returning source again.
+
+For Eternal Gladiator's Splitter (item 192283), only the PTR input
+produced `sourceID:180250 → setID:6284 → sourceID:180250`.
+This shows how a version mismatch can change a path. The CSVs cannot
+establish which sets a player's client returns. For example, [set
+6278][set-6278] has the [`DoNotDisplay` bit][display-flag] that the
+[Parser checks][set-flags].
+
+**World Quests.** Once reward data is ready,
+[`TryPopulateQuestRewards`][reward-order]
+fills the quest and restores `skipFull = true` before adding API rewards.
+The [quest update][reward-dgu] requests [another Fill][reward-update],
+which [stops at the quest][fill-entry].
+
+Four simulations paired an item or currency with an immediate or delayed
+response. With no cached reward matches, all four attached the reward.
+Fill never descended into it. These probes did not cover merges with
+existing reward subtrees or reproduce a Cost → Reward loop.
+
 #### When the game supplies the last edge
 
 Consider a **synthetic test** for the guard. Give the test a known
 cost, leave the reward unresolved and supply it in a later callback.
-This tests a different case from #2808.
+The test deliberately supplies an edge missing from the build. It models
+a guard decision independently of #2808 and the World Quests replays.
 
 ```text
 ATT data     Item A  ── used by ──► Quest B
@@ -269,7 +337,7 @@ that ID.
 
 Trace the reported path back to the source fields. For a runtime incident,
 [compare the trace with the dump](#matching-dumps-and-traces-offline) to
-see which edges came from the game. A maintainer reviews the evidence
+see which edges were predictable before export. A maintainer reviews the evidence
 and decides how to proceed.
 
 - **Confirmed data error.** Correct the source data in a separate change.
@@ -593,6 +661,14 @@ edge into a runtime-only edge. When the dump marks the lookup unresolved,
 report what the trace observed and leave the dump unchanged. If a dump
 is incomplete, a missing edge alone cannot establish a runtime origin.
 
+**Confirming a runtime-only cycle** requires an in-game record of the
+return to an ancestor on one branch. Record the ATT revision, client
+build and view settings. Identify the exact input that supplied the
+missing relationship and check the matching build inputs, including
+derived lookups such as [set membership](#what-the-lua-replays-showed).
+If the versions differ or the evidence cannot explain why the edge
+required live data, leave the classification unverified.
+
 The dump can add `unresolved`, `components` and `findings`. The trace
 adds the ATT version and client build, `requests`, `events` and
 `incidents`. Keep events in execution order. Group them by request ID
@@ -770,7 +846,7 @@ conditional findings before enabling any new build failures.
 | An API reward arrives immediately, after a yield, or after a rebuild | Live requests make the same cycle decision. A stale callback cannot change the replacement tree. |
 | Two live paths share one quest lookup | Each checks the returned reward against its own ancestors. Only the cyclic path stops. |
 | A deep chain or a wide DAG exceeds its budget | Work stops at the configured limit, the queue drains and the view reports a partial result. |
-| Only a Game API response supplies the returning Reward | The dump lists the unresolved reward. The trace shows the edge that closed the loop. The guard stops that branch without changing the database. |
+| A synthetic API response supplies the only evidence for the returning Reward | The dump lists the unresolved reward. The trace shows the edge that closed the loop. The guard stops that branch without changing the database. |
 
 #### Capturing and comparing reports
 
@@ -782,7 +858,7 @@ conditional findings before enabling any new build failures.
 | Fetch only a quest title, then separately observe a reward already in the dump | The title adds no edge. The matched reward has one arrow with both sources and remains detectable before export. |
 | Render the #2808 path and the self-reference as separate findings | Each diagram contains only its own cycle. Item 79869 and quest 43 stay in the data and out of the diagrams. |
 | Lose part of a cycle with no intact snapshot, or find no issue | The report marks a gap without closing the loop. A clean result needs no diagram. |
-| Compare the example files after reordering the edge lists and remapping local indexes | The Cost edge still matches. The Game API reward closes the observed cycle. A different data revision prevents an automatic match. |
+| Compare the example files after reordering the edge lists and remapping local indexes | The Cost edge still matches. The simulated API reward closes the test cycle. A different data revision prevents an automatic match. |
 
 Run runtime fixtures under Lua 5.1 in both immediate and scheduled paths.
 Measure peak memory, rows created, queued work and worst frame time on
@@ -795,6 +871,32 @@ build, ATT revision and view settings with those measurements.
 [quests-pr]: https://github.com/ATTWoWAddon/AllTheThings/pull/2844
 [artifact-issue]: https://github.com/ATTWoWAddon/AllTheThings/issues/2808
 [fill-fix]: https://github.com/ATTWoWAddon/AllTheThings/commit/965831b1313e7fdaebda3fb366a49d52176841f6
+[replay-revision]: https://github.com/ATTWoWAddon/AllTheThings/tree/13ce77c928fff2db0abffe2de117bd15bdab00af
+[popout-event]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/UI/Window%20Definitions.lua#L3849-L3878
+[gear-sets]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/Classes/Gear%20Sets.lua#L118-L179
+[crown-source]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/db/Standard/Categories/Instances.lua#L632
+[regalia]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/12%20-%20Midnight/TransmogSet.12.1.7.71401.csv#L851
+[crown-membership]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/12%20-%20Midnight/TransmogSetItem.12.1.7.71401.csv#L15166
+[set-input]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/src/Parser/DB/Types/TransmogSetItem.cs#L8-L15
+[gear-clone]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/Classes/base.lua#L632-L648
+[replay-skip]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/Modules/Fill.lua#L526-L545
+[retail-sets]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/retail/retail.config#L9-L11
+[ptr-sets]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/retail/ptr.config#L3-L6
+[decapitator-source]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/db/Standard/Categories/PVP.lua#L10721
+[decapitator-ptr]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/PTR/TransmogSetItem.csv#L75503
+[shawl-source]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/db/Standard/Categories/PVP.lua#L29511
+[shawl-cosmic]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/12%20-%20Midnight/TransmogSetItem.12.1.7.71401.csv#L38197
+[shawl-eternal]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/12%20-%20Midnight/TransmogSetItem.12.1.7.71401.csv#L38907
+[shawl-ptr]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/PTR/TransmogSetItem.csv#L75810
+[splitter-source]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/db/Standard/Categories/PVP.lua#L30222
+[splitter-ptr]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/PTR/TransmogSetItem.csv#L75673
+[set-6278]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/.db/standard/.config/.wago/PTR/TransmogSet.csv#L5361
+[set-flags]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/src/Parser/DB/Types/TransmogSet.cs#L29-L32
+[display-flag]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/.contrib/src/Parser/DB/Types/TypeFlags.cs#L6-L10
+[reward-order]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/Classes/Quests.lua#L3418-L3462
+[reward-update]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/DataHandling.lua#L592-L601
+[fill-entry]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/Modules/Fill.lua#L673-L677
+[reward-dgu]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/Classes/Quests.lua#L3646-L3649
 [quest-fields]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/Classes/Quests.lua#L1893-L1900
 [quest-progress]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/Quests/Tracker.lua#L39-L62
 [tracker-log]: https://github.com/ATTWoWAddon/AllTheThings/blob/04c4527d3300b894cf1c71bce1e5c0d4c9b07c57/src/UI/Windows/Quests/Tracker.lua#L81-L108
