@@ -66,6 +66,12 @@ Thank you to the contributors for the work they do and the users who have submit
 **Windows and macOS are in Beta. Linux is unverified.** A normal clone
 includes `db/`. Players using the packaged addon can skip this section.
 
+This is **initial preparation for Phase 1**. Keep updating the tracked `db/`.
+Phase 2 would pause updates and retain those files. Removing them in Phase 3
+would require a separate decision. The editable sources in `.contrib/.db/`
+stay in Git. See the [workflow update guide](docs/db-sync-updates.md)
+and its [Traditional Chinese edition](docs/db-sync-updates.zh-TW.md).
+
 [English guide](docs/db-checkout-sync.md) · [Traditional Chinese guide](docs/db-checkout-sync.zh-TW.md) · [DB sync reference and local tests](.contrib/db-sync/README.md)
 
 <details>
@@ -141,8 +147,13 @@ The tool checks the file list and SHA-256 hashes before installation.
 
 Only `post-checkout` is installed. The next commit or branch checkout triggers
 a sync. File-only checkouts leave the restored file alone. If you already
-use custom hooks, follow the installer's instructions. **Upgrading?** Run
-`--install-hook` again and repeat step 3 to populate this worktree’s cache.
+use custom hooks, follow the installer's instructions.
+
+**Updating an existing hook?** A new DB alone needs no reinstall. When the
+client changes, run `--install-hook` from the trusted new client once per
+clone. Pulling changes leaves the installed copy in place. Repeat step 3
+on a published commit to populate this worktree’s cache. See [how to verify
+or roll back an update](docs/db-sync-updates.md#update-an-installed-client).
 
 Automatic sync tries the current commit’s **Release → Actions → last verified
 download in this worktree → Git files at HEAD**. A warning identifies the

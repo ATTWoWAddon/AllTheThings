@@ -4,6 +4,8 @@
 
 一般的 clone 已包含 Git 追蹤的 `db/`。下載對應目前 `HEAD` 的建置版本或啟用自動下載都不需要安裝 Python。請切換到含有同步工具的提交，在儲存庫根目錄執行下列指令。
 
+**目前僅進行第一階段的初始遷移準備。** 請持續更新 Git 追蹤的 `db/`。第二階段才會暫停更新並保留檔案。第三階段才可能考慮移除。詳見[發佈流程更新與回復指南](db-sync-updates.zh-TW.md)。
+
 ## 各平台所需工具
 
 **Windows 和 macOS 為 Beta，Linux 尚未驗證。** 這些狀態只適用於 DB 同步工具。使用已打包插件的玩家可以跳過這些步驟。
@@ -50,9 +52,11 @@ unzip -Z -h | head -n 1
 
 每個 clone 執行一次 `--install-hook` 即可。若已安裝舊版 hook，請在新版提交上再執行一次。安裝程式會沿用既有同步紀錄，只安裝 `post-checkout`。下次執行 `git switch` 或 `git checkout <commit>` 時會自動同步。單獨還原檔案時會保留 Git 還原的版本。若要立即同步，請執行不帶參數的同步指令。
 
+只有 DB 更新時無須重新安裝。拉取新版用戶端後，已安裝的副本仍維持原樣。若要使用新的查找或回退行為，請先從可信任的版本[檢查或更新已安裝的用戶端](db-sync-updates.zh-TW.md#更新已安裝的用戶端)。
+
 hook 和用戶端安裝在共用的 Git 目錄，因此切換到同步工具推出前的提交也能使用。每個 worktree 各自記錄已安裝的 DB。若已有自訂 hook，請從現有的 `post-checkout` 呼叫安裝程式列出的處理程式，並用 `"$@"` 傳入原始參數。
 
-公開 Release 可免登入下載。從 Actions 下載時，需先登入 GitHub CLI（`gh`）。要切換來源，直接執行對應的指令即可。用戶端會在替換前檢查已安裝的檔案。若工具提示有本機修改，請先保存。工具不會安裝 `post-merge` 或 `post-rewrite`。只存在本機的提交沒有已發佈的 DB。執行 pull、merge、rebase 或 amend 後，請等對應提交的建置版本可用時再手動同步。[更多同步選項](../.contrib/db-sync/README.md)
+公開 Release 可免登入下載。從 Actions 下載時，需先登入 GitHub CLI（`gh`）。要切換來源，直接執行對應的指令即可。用戶端會在替換前檢查已安裝的檔案。若工具提示有本機修改，請先保存。工具不會安裝 `post-merge` 或 `post-rewrite`。在本機執行 `git commit` 會保留目前的 DB。切回尚未推送的提交時，可能會沿用上次的下載。若要使用該提交追蹤的檔案，請指定 `--source repo`。執行 push、pull、merge、rebase 或 amend 後，請等對應提交的建置版本可用時再手動同步。[更多同步選項](../.contrib/db-sync/README.md)
 
 ## 無法下載時如何處理
 

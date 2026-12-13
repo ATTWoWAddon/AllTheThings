@@ -5,6 +5,9 @@ Windows build for your exact Git commit or to sync after a checkout.
 
 [English guide](../../docs/db-checkout-sync.md) · [Traditional Chinese guide](../../docs/db-checkout-sync.zh-TW.md) · [Local test cases](#local-test-cases)
 
+For an existing installation, see [client upgrades, workflow changes and rollback](../../docs/db-sync-updates.md)
+or the [Traditional Chinese guide](../../docs/db-sync-updates.zh-TW.md).
+
 ## Set up a test clone
 
 ### 1. Check the platform
@@ -256,6 +259,11 @@ disposable GitHub Actions checkout and deliberately edits a DB file.
 
 ## Builds and availability
 
+This is initial migration work for Phase 1. Keep updating the tracked DB
+while testing external distribution. Phase 2 would pause tracked updates
+and keep the last snapshot. Phase 3 could remove it after a separate decision.
+See the [checks before changing phases](../../docs/db-sync-updates.md#decide-separately-when-to-change-phases).
+
 The **Parser Distribution** workflow rebuilds all eight supported game versions
 from source on Windows. The bundle also carries that commit's tracked `.beta`
 and `.ptr` preview snapshots. The build uses the contributor format and US
@@ -270,7 +278,7 @@ date, so several builds can share a calendar snapshot.
 For pre-Wrath achievements, Parser assigns some
 internal criterion IDs in traversal order. The build reuses their Git numbering
 only after matching the generated criteria, references and translations.
-Build logs list differences from the tracked checkout. During Phase 1, contributors continue to update the repository DB.
+Build logs list differences from the tracked checkout.
 A public build must match the tracked files byte for byte. When they differ,
 the workflow lists the paths and stops before uploading. A read-only PR build
 can still offer a preview for contributors working on a DB update.
@@ -375,7 +383,11 @@ any edits it reports. Git can complete a checkout even when the hook reports
 a verification error. Check the warning or error and the sync record before
 using the DB. Retry later with the sync command. There are no `post-merge` or `post-rewrite` hooks.
 After a pull, merge, rebase or amend, sync manually once a build exists for the
-resulting commit. A local-only commit has no public build.
+resulting commit.
+
+A local-only commit has no public build. Creating a commit leaves the DB
+alone. Checking it out later may select an older download. Use `--source repo`
+to restore the DB you committed. Changes to Parser inputs still need a build.
 
 See the [shallow checkout experiment](../../docs/db-checkout-sync.md) to reproduce
 the historical failure and verify automatic downloads against public manifests.

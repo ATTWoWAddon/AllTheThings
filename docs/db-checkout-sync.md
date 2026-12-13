@@ -6,6 +6,10 @@ A regular clone already contains the tracked `db/`. You can download a build
 for the current `HEAD` or enable automatic downloads without installing Python.
 Run the commands from the repository root on a commit that contains the tools.
 
+**Initial preparation for Phase 1.** Keep updating the tracked `db/`.
+Phase 2 would pause updates and keep the files. Removal is only a possibility
+in Phase 3. See the [workflow update and rollback guide](db-sync-updates.md).
+
 ## Platform requirements
 
 **Windows and macOS are in Beta. Linux is unverified.** These labels apply to
@@ -66,6 +70,10 @@ existing sync records and installs only `post-checkout`. The next `git switch` o
 `git checkout <commit>` triggers a sync. Restoring a single file leaves the Git
 version in place. To sync immediately, run the command without arguments.
 
+A new DB alone needs no reinstall. Pulling a new client leaves the installed
+copy in place. [Check or update the installed client](db-sync-updates.md#update-an-installed-client)
+from a trusted revision before relying on new lookup or fallback behavior.
+
 The hook and client live in the common Git directory, so they work on commits
 that predate the sync tools. Each worktree records its own installed DB. If
 you use custom hooks, call the handler printed by the installer from your
@@ -75,9 +83,11 @@ Public Releases are available without signing in. Actions downloads require
 an authenticated GitHub CLI (`gh`). To change sources, run the desired command
 again. The client checks the installed files before replacing them. If it
 reports local edits, save them first. There are no `post-merge` or
-`post-rewrite` hooks. A local-only commit has no published DB. After a pull,
-merge, rebase or amend, sync manually when a build for the resulting commit
-is available. [More sync options](../.contrib/db-sync/README.md)
+`post-rewrite` hooks. A local `git commit` leaves the DB alone. Switching
+back to an unpublished commit can select a previous download. Use
+`--source repo` for the files you committed. After a push, pull, merge,
+rebase or amend, sync manually once a matching build is available.
+[More sync options](../.contrib/db-sync/README.md)
 
 ## When a download is unavailable
 
