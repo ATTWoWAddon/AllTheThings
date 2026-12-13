@@ -1924,6 +1924,9 @@ app:RegisterFuncEvent("PLAYER_LOGIN", function(addonName)
 
 	-- clear harvest data on load in case someone forgets
 	AllTheThingsHarvestItems = {};
+	-- The Item Finder's harvest is only kept to be read out of the SavedVariables file after a reload or logout,
+	-- so it doesn't need to stay in memory for the following sessions.
+	AllTheThingsAD.HarvestedItemDatabase = nil;
 
 	-- Character Data Storage
 	local characterData = app.LocalizeGlobalIfAllowed("ATTCharacterData", true);
