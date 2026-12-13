@@ -8,8 +8,8 @@ local FOREVER_SEASONAL_PROMOTIONS = createHeader({
 	text = {
 		en = "Forever Seasonal Promotions",
 		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Promociones de temporada de Forever",
+		mx = "Promociones de temporada de Forever",
 		-- TODO: fr = "",
 		-- TODO: it = "",
 		-- TODO: ko = "",
@@ -21,8 +21,8 @@ local FOREVER_SEASONAL_PROMOTIONS = createHeader({
 	description = {
 		en = "These promotions happened during World of Warcraft: Forever.\n\nThey are listed in the order of their first appearance.",
 		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Estas promociones tuvieron lugar durante World of Warcraft: Forever. \n\nEstán enumeradas en el orden en que aparecieron por primera vez.",
+		mx = "Estas promociones tuvieron lugar durante World of Warcraft: Forever. \n\nEstán enumeradas en el orden en que aparecieron por primera vez.",
 		-- TODO: fr = "",
 		-- TODO: it = "",
 		-- TODO: ko = "",
@@ -48,4 +48,9 @@ root(ROOTS.Promotions, n(FOREVER_SEASONAL_PROMOTIONS, {
 		description = "Reward from the WoW: Forever launch event on the Chinese World of Warcraft site (wow.blizzard.cn/h5/20261103/foreverup).",
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	})),
+	i(285354, {	-- Azurky (PET!)
+		description = "Obtained if you set up a 12-Month WoW Subscription.",
+		timeline = { TIMELINE.ADDED_1_60_1 },
+		u = REAL_MONEY,
+	}),
 }));

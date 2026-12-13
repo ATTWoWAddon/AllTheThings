@@ -16,12 +16,14 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 						maps = {
 							IRONFORGE,
 							STORMWIND_CITY,
+							DARNASSUS,
 							UNDERCITY,
 							THUNDER_BLUFF,
 							ORGRIMMAR,
 						},
 						crs = {
 							5111,	-- Innkeeper Firebrew <Innkeeper>
+							6735,	-- Innkeeper Saelienne <Innkeeper>
 							6740,	-- Innkeeper Allison <Innkeeper>
 							6741,	-- Innkeeper Norman <Innkeeper>
 							6746,	-- Innkeeper Pala <Innkeeper>

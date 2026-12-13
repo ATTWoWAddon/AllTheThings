@@ -130,13 +130,6 @@ local DIABLO_III = createHeader({
 	icon = 1529348,
 	text = {
 		en = "Diablo III",
-		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "暗黑破坏神III",
 		tw = "暗黑破壞神III",
@@ -190,13 +183,6 @@ DIABLO_IV = createHeader({
 	icon = 1529348,
 	text = {
 		en = "Diablo IV",
-		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "暗黑破坏神IV",
 		tw = "暗黑破壞神IV",
@@ -220,13 +206,6 @@ local DIABLO_IV_LORD_OF_HATRED = createHeader({
 	icon = 1529348,
 	text = {
 		en = "Diablo IV: Lord of Hatred",
-		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "暗黑破坏神IV：憎恨之王",
 		tw = "暗黑破壞神IV：憎恨之王",
@@ -250,13 +229,6 @@ local DIABLO_II_RESURRECTED_REIGN_OF_WARLOCK = createHeader({
 	icon = 1529348,
 	text = {
 		en = "Diablo II: Resurrected - Reign of Warlock",
-		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "暗黑破坏神II重制版 - 术士君临",
 		tw = "暗黑破壞神II：獄火重生 ─ 術士軍臨",
@@ -280,13 +252,6 @@ local OVERWATCH_ORIGINS = createHeader({
 	icon = 1303199,
 	text = {
 		en = "Overwatch: Origins",
-		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "守望先锋：起源",
 		tw = "鬥陣特攻：啟元版",
@@ -310,13 +275,6 @@ local STARCRAFT_II_WINGS_OF_LIBERTY = createHeader({
 	icon = 254885,
 	text = {
 		en = "Starcraft II: Wings of Liberty",
-		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "星际争霸II：自由之翼",
 		tw = "星海爭霸II：自由之翼",
@@ -340,13 +298,6 @@ local STARCRAFT_II_HEART_OF_THE_SWARM = createHeader({
 	icon = 656595,
 	text = {
 		en = "Starcraft II: Heart of the Swarm",
-		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "星际争霸II：虫群之心",
 		tw = "星海爭霸II：蟲族之心",
@@ -370,13 +321,6 @@ local STARCRAFT_II_LEGACY_OF_THE_VOID = createHeader({
 	icon = 1125916,
 	text = {
 		en = "Starcraft II: Legacy of the Void",
-		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "星际争霸II：虚空之遗",
 		tw = "星海爭霸II：虛空之遺",
@@ -400,13 +344,6 @@ local WARCRAFT_III_REFORGED_SPOILS_OF_WAR = createHeader({
 	icon = 1041991,
 	text = {
 		en = "Warcraft III Spoils of War Edition",
-		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "魔兽争霸III战争嘉奖版",
 		tw = "魔獸爭霸III：淬鍊重生 - 數位戰利版",
@@ -432,13 +369,6 @@ local WARCRAFT_FOREVER_COLLECTION = createHeader({
 	icon = 1120721,
 	text = {
 		en = "Warcraft Forever Collection",
-		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "魔兽無限收藏",
 		tw = "魔獸永恆收藏",
@@ -446,8 +376,8 @@ local WARCRAFT_FOREVER_COLLECTION = createHeader({
 	description = {
 		en = "These rewards are available to anyone who purchased Warcraft Forever Collection or physical equivalents.",
 		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Estas recompensas están disponibles para cualquier persona que haya adquirido la Warcraft Forever Collection o sus equivalentes físicos.",
+		mx = "Estas recompensas están disponibles para cualquier persona que haya adquirido la Warcraft Forever Collection o sus equivalentes físicos.",
 		-- TODO: fr = "",
 		-- TODO: it = "",
 		-- TODO: ko = "",
@@ -526,12 +456,14 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 					-- #else
 					q(91888, {	-- A Special Delivery
 						timeline = { ADDED_1_15_5, REMOVED_3_0_2 },
+						u = REMOVED_FROM_GAME,
 						description = "These rewards were made available to anyone who purchased a 2024 employee 30th anniversary collector's edition.\n\nThere may still be copies online, but expect to a sizable chunk of real world currency for it.",
 						qg = 17249,	-- Landro Longshot <The Black Flame>
 						coords = { 28.2, 75.8, STRANGLETHORN_VALE },
 						maps = {
 							IRONFORGE,
 							STORMWIND_CITY,
+							DARNASSUS,
 							UNDERCITY,
 							THUNDER_BLUFF,
 							ORGRIMMAR,
@@ -543,6 +475,7 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 						},
 						crs = {
 							5111,	-- Innkeeper Firebrew <Innkeeper>
+							6735,	-- Innkeeper Saelienne <Innkeeper>
 							6740,	-- Innkeeper Allison <Innkeeper>
 							6741,	-- Innkeeper Norman <Innkeeper>
 							6746,	-- Innkeeper Pala <Innkeeper>
@@ -565,13 +498,13 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 								timeline = { ADDED_3_0_2 },
 							}),
 							i(13584, {	-- Mini Diablo (PET!)
-								timeline = { ADDED_1_11_1 },
+								timeline = { ADDED_1_1_0 },
 							}),
 							i(13583, {	-- Panda Cub (PET!)
-								timeline = { ADDED_1_11_1 },
+								timeline = { ADDED_1_1_0 },
 							}),
 							i(13582, {	-- Zergling (PET!)
-								timeline = { ADDED_1_11_1 },
+								timeline = { ADDED_1_1_0 },
 							}),
 						},
 					}),
@@ -608,13 +541,13 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 						timeline = { ADDED_3_0_2 },
 					}),
 					i(13584, {	-- Mini Diablo (PET!)
-						timeline = { ADDED_1_11_1 },
+						timeline = { ADDED_1_1_0 },
 					}),
 					i(13583, {	-- Panda Cub (PET!)
-						timeline = { ADDED_1_11_1 },
+						timeline = { ADDED_1_1_0 },
 					}),
 					i(13582, {	-- Zergling (PET!)
-						timeline = { ADDED_1_11_1 },
+						timeline = { ADDED_1_1_0 },
 					}),
 				},
 			}),
@@ -651,6 +584,7 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 			THE_EXODAR,
 			IRONFORGE,
 			STORMWIND_CITY,
+			DARNASSUS,
 			UNDERCITY,
 			THUNDER_BLUFF,
 			ORGRIMMAR,
@@ -660,6 +594,7 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 		crs = {
 			16739,	-- Caregiver Breel <Innkeeper>
 			5111,	-- Innkeeper Firebrew <Innkeeper>
+			6735,	-- Innkeeper Saelienne <Innkeeper>
 			6740,	-- Innkeeper Allison <Innkeeper>
 			6741,	-- Innkeeper Norman <Innkeeper>
 			6746,	-- Innkeeper Pala <Innkeeper>
@@ -690,6 +625,7 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 					THE_EXODAR,
 					IRONFORGE,
 					STORMWIND_CITY,
+					DARNASSUS,
 					UNDERCITY,
 					THUNDER_BLUFF,
 					ORGRIMMAR,
@@ -699,6 +635,7 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 				crs = {
 					16739,	-- Caregiver Breel <Innkeeper>
 					5111,	-- Innkeeper Firebrew <Innkeeper>
+					6735,	-- Innkeeper Saelienne <Innkeeper>
 					6740,	-- Innkeeper Allison <Innkeeper>
 					6741,	-- Innkeeper Norman <Innkeeper>
 					6746,	-- Innkeeper Pala <Innkeeper>
@@ -741,6 +678,7 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 					THE_EXODAR,
 					IRONFORGE,
 					STORMWIND_CITY,
+					DARNASSUS,
 					UNDERCITY,
 					THUNDER_BLUFF,
 					ORGRIMMAR,
@@ -750,6 +688,7 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 				crs = {
 					16739,	-- Caregiver Breel <Innkeeper>
 					5111,	-- Innkeeper Firebrew <Innkeeper>
+					6735,	-- Innkeeper Saelienne <Innkeeper>
 					6740,	-- Innkeeper Allison <Innkeeper>
 					6741,	-- Innkeeper Norman <Innkeeper>
 					6746,	-- Innkeeper Pala <Innkeeper>

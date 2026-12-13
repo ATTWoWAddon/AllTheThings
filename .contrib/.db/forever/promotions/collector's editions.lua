@@ -4,6 +4,7 @@
 root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, {
 	n(WORLD_OF_WARCRAFT_FOREVER_COLLECTORS, {
 		description = "These rewards are available to anyone who purchased a World of Warcraft: Forever Skyborne Heroic Pack, Skyborne Epic Pack or Warcraft Forever Collection.",
+		timeline = { TIMELINE.ADDED_1_60_1 },
 		groups = {
 			n(HEROIC_EDITION, {	-- Skyborne Heroic Pack
 				i(280544),	-- Cerulean Prideclaw (MOUNT!)
@@ -22,5 +23,16 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 				i(281167),	-- Zergling Leash (PET!)
 			}),
 		},
+	}),
+	expansion(EXPANSION.CLASSIC, {
+		n(REWARDS, {
+			timeline = { TIMELINE.REMOVED_1_60_1 },
+			description = "These rewards were made available to anyone who purchased an original Collector's Edition of World of Warcraft.\n\nThere may still be copies online, but expect to lose a sizable chunk of real world currency for it.",
+			groups = {
+				i(13584),	-- Mini Diablo (PET!)
+				i(13583),	-- Panda Cub (PET!)
+				i(13582),	-- Zergling (PET!)
+			},
+		}),
 	}),
 })));
