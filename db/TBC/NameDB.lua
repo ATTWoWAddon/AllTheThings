@@ -3644,7 +3644,7 @@ local phases = {
 	},
 	[4] = {
 		name = "PvP Elite/Gladiator",
-		description = "|cFFFFAAAAThis can no longer be purchased or unlocked as Transmog unless you have the required PvP Title, required PvP Rating or were in the Top % of that season.|r",
+		description = "|cFFFFAAAAThis can no longer be purchased or unlocked as Transmog unless you have the required PvP title or rating, or met that season's ranking cutoff.|r",
 		state = 2,
 	},
 	[5] = {
@@ -3713,16 +3713,16 @@ local phases = {
 		state = 2,
 	},
 	[1502] = {
-		name = "Gates Unopened",
-		description = "|cFFAAFFAAThis was only available up until the Scarab Lords on your server have rung the gong.|r",
-		lore = "|cFFFFAAAAIf the Gates of Anh'Qiraj have been opened on your server, simply turn this off.|r",
+		name = "Bang a Gong!",
+		description = "|cFFAAFFAAThis quest and its mount reward remained available until 10 hours after the gong was first rung on your realm.|r",
+		lore = "|cFFFFAAAAIf the Ten-Hour War has ended on your realm, turn this off.|r",
 		minimumBuildVersion = 11301,
 		state = 2,
 	},
 	[1503] = {
 		name = "10-Hour War",
 		description = "|cFFAAFFAAThis was only available during the 10 Hour War after the Scarab Lord(s) bang the gong.|r",
-		lore = "|cFFFFAAAAIf the Gates of Anh'Qiraj have been opened on your server, simply turn this off.|r",
+		lore = "|cFFFFAAAAIf the Ten-Hour War has ended on your realm, turn this off.|r",
 		minimumBuildVersion = 11301,
 		state = 2,
 	},
@@ -3854,7 +3854,7 @@ local phases = {
 	[2101] = {
 		name = "Sanctum",
 		description = "|cFFAAFFAAThis was not available until the Sanctum on the Isle of Quel'Danas was completed.|r",
-		lore = "|cFFFFAAAAIf the Shattered Sun Offensive has already unlocked the Sanctum and has begun working on the Armory and Portal on your server, simply turn this on.|r",
+		lore = "|cFFFFAAAAIf the Shattered Sun Offensive has retaken the Sanctum and begun retaking the Armory and setting up the Portal on your realm, turn this on.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 30400,
 		state = 2,
@@ -3869,8 +3869,8 @@ local phases = {
 	},
 	[2103] = {
 		name = "Armory",
-		description = "|cFFAAFFAAThis was not available until the Armory on the Isle of Quel'Danas was completed.|r",
-		lore = "|cFFFFAAAAIf the Shattered Sun Offensive has already unlocked the Armory and has begun working on the Harbor and Anvil on your server, simply turn this on.|r",
+		description = "|cFFAAFFAAThis became available after the Shattered Sun Offensive retook the Armory on the Isle of Quel'Danas.|r",
+		lore = "|cFFFFAAAAIf the Shattered Sun Offensive has retaken the Armory and begun retaking the Harbor and building the Anvil on your realm, turn this on.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 30400,
 		state = 2,
@@ -3885,7 +3885,7 @@ local phases = {
 	},
 	[2105] = {
 		name = "Harbor",
-		description = "|cFFAAFFAAThis was not available until the Harbor on the Isle of Quel'Danas was completed.|r",
+		description = "|cFFAAFFAAThis became available after the Shattered Sun Offensive retook the Harbor on the Isle of Quel'Danas.|r",
 		lore = "|cFFFFAAAAIf the Shattered Sun Offensive has already unlocked the Harbor and has begun working on the Alch Lab and Monument on your server, simply turn this on.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 30400,

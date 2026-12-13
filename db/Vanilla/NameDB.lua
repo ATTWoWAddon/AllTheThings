@@ -2710,7 +2710,7 @@ local phases = {
 	},
 	[4] = {
 		name = "PvP Elite/Gladiator",
-		description = "|cFFFFAAAAThis can no longer be purchased or unlocked as Transmog unless you have the required PvP Title, required PvP Rating or were in the Top % of that season.|r",
+		description = "|cFFFFAAAAThis can no longer be purchased or unlocked as Transmog unless you have the required PvP title or rating, or met that season's ranking cutoff.|r",
 		state = 2,
 	},
 	[5] = {
@@ -2779,16 +2779,16 @@ local phases = {
 		state = 2,
 	},
 	[1502] = {
-		name = "Gates Unopened",
-		description = "|cFFAAFFAAThis was only available up until the Scarab Lords on your server have rung the gong.|r",
-		lore = "|cFFFFAAAAIf the Gates of Anh'Qiraj have been opened on your server, simply turn this off.|r",
+		name = "Bang a Gong!",
+		description = "|cFFAAFFAAThis quest and its mount reward remained available until 10 hours after the gong was first rung on your realm.|r",
+		lore = "|cFFFFAAAAIf the Ten-Hour War has ended on your realm, turn this off.|r",
 		minimumBuildVersion = 11301,
 		state = 2,
 	},
 	[1503] = {
 		name = "10-Hour War",
 		description = "|cFFAAFFAAThis was only available during the 10 Hour War after the Scarab Lord(s) bang the gong.|r",
-		lore = "|cFFFFAAAAIf the Gates of Anh'Qiraj have been opened on your server, simply turn this off.|r",
+		lore = "|cFFFFAAAAIf the Ten-Hour War has ended on your realm, turn this off.|r",
 		minimumBuildVersion = 11301,
 		state = 2,
 	},

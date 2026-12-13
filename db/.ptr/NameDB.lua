@@ -23301,7 +23301,7 @@ local phases = {
 	},
 	[4] = {
 		name = "PvP Elite/Gladiator",
-		description = "|cFFFFAAAAThis can no longer be purchased or unlocked as Transmog unless you have the required PvP Title, required PvP Rating or were in the Top % of that season.|r",
+		description = "|cFFFFAAAAThis can no longer be purchased or unlocked as Transmog unless you have the required PvP title or rating, or met that season's ranking cutoff.|r",
 		state = 2,
 	},
 	[5] = {
@@ -23332,7 +23332,7 @@ local phases = {
 	},
 	[38] = {
 		name = "Ordos - Legendary Cloak",
-		description = "|cFFFFAAAAOnly available to players that completed the Legendary Cloak quest chain during Mists of Pandaria, obtained the Legendary Cloak Appearance during MoP: Remix or via the BMAH.|r",
+		description = "|cFFFFAAAACompleting the Mists of Pandaria legendary cloak questline unlocks access to Ordos, as did earning the legendary cloak appearances in Mists of Pandaria Remix for Retail accounts. Some of Ordos's drops can also be obtained from the Black Market Auction House in Retail.|r",
 		state = 2,
 	},
 } L.PHASES = phases

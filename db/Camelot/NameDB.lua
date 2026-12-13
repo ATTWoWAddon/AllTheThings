@@ -3252,7 +3252,7 @@ local phases = {
 	},
 	[4] = {
 		name = "PvP Elite/Gladiator",
-		description = "|cFFFFAAAAThis can no longer be purchased or unlocked as Transmog unless you have the required PvP Title, required PvP Rating or were in the Top % of that season.|r",
+		description = "|cFFFFAAAAThis can no longer be purchased or unlocked as Transmog unless you have the required PvP title or rating, or met that season's ranking cutoff.|r",
 		state = 2,
 	},
 	[5] = {

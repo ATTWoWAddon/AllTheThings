@@ -21541,7 +21541,7 @@ q(54509,{isWorldQuest=1,r=1}),
 q(54722,{isWorldQuest=1,r=1}),
 q(54800,{isWorldQuest=1,r=1}),
 q(54719,{isWorldQuest=1,r=1})}),
-h(-149,{crs={131752,140552},lore="The Battle for Darkshore is the second warfront in Battle for Azeroth where the Forsaken and the Night Elves struggle for control of a staging area near the former Night Elven capital region of Teldrassil.",lvl=50,maps={1203,1332,1333,1338},g={
+h(-149,{lore="The Battle for Darkshore is the second warfront in Battle for Azeroth where the Forsaken and the Night Elves struggle for control of a staging area near the former Night Elven capital region of Teldrassil.",lvl=50,maps={1203,1332,1333,1338},g={
 h(-12,{
 ach(13310,{r=2,g={
 crit(43919,{achID=13310,id=1,providers={{"s",283225}},r=2}),
@@ -22399,7 +22399,7 @@ q(54596,{isWorldQuest=1,r=2}),
 q(54595,{isWorldQuest=1,r=1}),
 q(54561,{isWorldQuest=1,r=2}),
 q(54551,{isWorldQuest=1,r=1})}),
-h(-150,{crs={131752,140552},lore="Located in the Arathi Highlands, Stromgarde is one of the key locations in the struggle for controlling of the Eastern Kingdoms. For the Alliance, Stromgarde sits in a critical defensive position. Following the battle for Lordaeron, the Horde threat still looms over the continent and holding Stromgarde will be key if you hope to keep the Horde's aggression at bay.\n\nFor the Horde, securing Stromgarde would set the stage for an assault on the heart of the Eastern Kingdoms and serve as a launching point for a campaign against the worgen of the kingdom of Gilneas. This location is also key in the defense of the blood elven capital, Silvermoon City, in the north.",lvl=50,maps={906,943,1044},g={
+h(-150,{lore="Located in the Arathi Highlands, Stromgarde is one of the key locations in the struggle for controlling of the Eastern Kingdoms. For the Alliance, Stromgarde sits in a critical defensive position. Following the battle for Lordaeron, the Horde threat still looms over the continent and holding Stromgarde will be key if you hope to keep the Horde's aggression at bay.\n\nFor the Horde, securing Stromgarde would set the stage for an assault on the heart of the Eastern Kingdoms and serve as a launching point for a campaign against the worgen of the kingdom of Gilneas. This location is also key in the defense of the blood elven capital, Silvermoon City, in the north.",lvl=50,maps={906,943,1044},g={
 h(-12,{
 ach(12874,{
 crit(42128,{achID=12874,id=1,providers={{"s",280888}}}),
