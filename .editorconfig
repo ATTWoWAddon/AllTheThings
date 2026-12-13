@@ -36,6 +36,30 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
+# Plain-text inputs and reports
+[*.txt]
+charset = utf-8
+end_of_line = lf
+indent_style = unset
+indent_size = unset
+tab_width = unset
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Harvester cache and exclusions can contain significant label whitespace.
+[/.contrib/Harvesters/Database Harvester/{Raw,Raw - Forever,Exclusion,Exclusion - Forever}/**.txt]
+trim_trailing_whitespace = false
+
+[/.contrib/Harvesters/Exploration Mapping/ExplorationMapping.txt]
+trim_trailing_whitespace = false
+
+# Preserve archived console output and the exact embedded license bytes.
+[/{.contrib/Harvesters/DBs/Compared_*.txt,.contrib/src/MiniJSON/MiniJSON-LICENSE.txt}]
+charset = unset
+end_of_line = unset
+trim_trailing_whitespace = false
+insert_final_newline = unset
+
 # Binary assets (BLP, OGG, WAV)
 [assets/**]
 charset = unset
@@ -115,14 +139,25 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# Markdown documentation
-[/{AGENTS.md,CLAUDE.md,README.md,docs/deprecated-wow-api-audit.md,docs/objectdb.md}]
+# Markdown continuation lines align with the list item text.
+# Use a backslash at the end of a line for a hard break.
+[*.md]
 charset = utf-8
 end_of_line = lf
 indent_style = space
-indent_size = 4
+indent_size = unset
 tab_width = 4
-trim_trailing_whitespace = false
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Preserve tab indentation in the database style guide's Lua examples.
+[/.contrib/Standard.md]
+charset = utf-8
+end_of_line = lf
+indent_style = unset
+indent_size = unset
+tab_width = 4
+trim_trailing_whitespace = true
 insert_final_newline = true
 
 # Root license and configuration files
@@ -280,15 +315,6 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-[/.contrib/db-sync/*.md]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = false
-insert_final_newline = true
-
 # Contributor tools
 [/.contrib/.tools/Lua/*.js]
 charset = utf-8
@@ -315,15 +341,6 @@ indent_style = tab
 indent_size = 4
 tab_width = 4
 trim_trailing_whitespace = true
-insert_final_newline = true
-
-[/{.contrib/.tools/README.md,.contrib/.tools/TOOLS_ROADMAP.md}]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = false
 insert_final_newline = true
 
 # Harvester source files
@@ -386,16 +403,6 @@ insert_final_newline = true
 charset = utf-8
 end_of_line = lf
 indent_style = space
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# The database style guide uses tabs in its Lua examples.
-[/.contrib/Standard.md]
-charset = utf-8
-end_of_line = lf
-indent_style = tab
 indent_size = 4
 tab_width = 4
 trim_trailing_whitespace = true

@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Armor Slots",
 		de = "Rüstungsplätze",	-- TODO: verify it.
-		es = "Espacios de armadura",	-- TODO: verify it.
-		mx = "Ranuras de armadura",	-- TODO: verify it.
+		es = "Espacios de armadura",
+		mx = "Ranuras de armadura",
 		fr = "Emplacements d'armure",	-- TODO: verify it.
 		it = "Parti dell'armatura",	-- TODO: verify it.
 		ko = "방어구 부위",	-- TODO: verify it.

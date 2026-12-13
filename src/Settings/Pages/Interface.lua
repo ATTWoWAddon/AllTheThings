@@ -34,8 +34,14 @@ settings.CreateOptionSections(child, {
 	{ title = L.INTERFACE_GROUP_EXPANDING, options = {
 		{ type = "check", key = "Expand:MiniList", text = L.EXPAND_MINILIST_CHECKBOX, tooltip = L.EXPAND_MINILIST_CHECKBOX_TOOLTIP },
 		{ type = "check", key = "Expand:Difficulty", text = L.EXPAND_DIFFICULTY_CHECKBOX, tooltip = L.EXPAND_DIFFICULTY_CHECKBOX_TOOLTIP },
+		{ type = "check", key = "MiniList:MergeRemoteZones", text = rawget(L, "MERGE_REMOTE_ZONES_CHECKBOX") or "Merge Remote Zones", tooltip = rawget(L, "MERGE_REMOTE_ZONES_CHECKBOX_TOOLTIP") or "Enable this option to list the Things of other zones that show in your Mini List under its own headers (Quests, Factions, ...) instead of a separate Remote Zones header.", OnChanged = function() app.LocationTrigger(true); end },
+		{ type = "check", key = "MiniList:MergeInstances", text = rawget(L, "MERGE_INSTANCES_CHECKBOX") or "Merge Dungeons & Raids", tooltip = rawget(L, "MERGE_INSTANCES_CHECKBOX_TOOLTIP") or "Enable this option to list the Things of dungeons and raids that show in your Mini List outside of them under its own headers (Quests, Zone Drops, ...) instead of under Dungeons & Raids and the instance.", OnChanged = function() app.LocationTrigger(true); end },
 		{ type = "check", key = "WorldQuestsList:Currencies", advanced = true, text = L.FILL_DYNAMIC_QUESTS_CHECKBOX, tooltip = L.FILL_DYNAMIC_QUESTS_CHECKBOX_TOOLTIP },
-		{ type = "check", key = "QuestChain:Nested", advanced = true, text = L.NESTED_QUEST_CHAIN_CHECKBOX, tooltip = L.NESTED_QUEST_CHAIN_CHECKBOX_TOOLTIP },
+		{ type = "dropdown", key = "QuestChain:Layout", advanced = true, OnChanged = function() if app.RebuildQuestChains then app.RebuildQuestChains() end end, text = rawget(L, "QUEST_CHAIN_LAYOUT") or "Quest Chains", tooltip = rawget(L, "QUEST_CHAIN_LAYOUT_TOOLTIP") or "How a popout of a quest shows its quest chain.\n\nFlat: every quest of the chain in the order it is played, then what completing it leads to.\nNested: the quest's requirements nested under it, the earliest the deepest.\nUpon Completion: the earliest quest first, each next step nested under the one before it.", width = 140, labelWidth = 100, choices = {
+			{ value = "flat", text = rawget(L, "QUEST_CHAIN_LAYOUT_FLAT") or "Flat" },
+			{ value = "nested", text = rawget(L, "QUEST_CHAIN_LAYOUT_NESTED") or "Nested" },
+			{ value = "upon", text = rawget(L, "QUEST_CHAIN_LAYOUT_UPON") or "Upon Completion" },
+		} },
 		{ type = "check", key = "Popout:AvailableFrom", advanced = true, text = L.POPOUT_AVAILABLE_FROM_CHECKBOX, tooltip = L.POPOUT_AVAILABLE_FROM_CHECKBOX_TOOLTIP, OnChanged = UpdatePopouts },
 		{ type = "check", key = "Sort:Progress", advanced = true, text = L.SORT_BY_PROGRESS_CHECKBOX, tooltip = L.SORT_BY_PROGRESS_CHECKBOX_TOOLTIP },
 		-- (the Dynamic Categories style is on the Windows page, next to the layout of each window)
@@ -66,5 +72,26 @@ settings.CreateOptionSections(child, {
 	preview:AddLine(PLAYER_DIFFICULTY2 or "Heroic", GetProgressColorText(0, 8), { indent = base + 1, icon = "Interface\\Icons\\INV_Misc_Key_04" });
 	if expandAll and not expandDifficulty then
 		preview:AddLine(L.PREVIEW_REWARD:format(3), missing, { indent = base + 2, icon = "Interface\\Icons\\INV_Misc_Bag_10" });
+	end
+	-- Things of other zones and of dungeons or raids: under their own headers, or merged into this zone's
+	local function HeaderText(name, fallback)
+		local id = rawget(app.HeaderConstants, name);
+		local header = id and app.CreateCustomHeader(id);
+		return header and header.name or fallback;
+	end
+	local remoteQuest = rawget(L, "PREVIEW_REMOTE_QUEST") or "Remote Quest";
+	if Get("MiniList:MergeRemoteZones") then
+		preview:AddLine(remoteQuest, GetProgressColorText(0, 1), { indent = base + 1, portrait = questPortrait, icon = "Interface\\GossipFrame\\AvailableQuestIcon" });
+	else
+		preview:AddLine(HeaderText("REMOTE_ZONES", "Remote Zones"), GetProgressColorText(0, 1), { indent = base + 1, icon = "Interface\\Icons\\INV_Misc_Map02" });
+		preview:AddLine(remoteQuest, GetProgressColorText(0, 1), { indent = base + 2, portrait = questPortrait, icon = "Interface\\GossipFrame\\AvailableQuestIcon" });
+	end
+	local dungeonQuest = rawget(L, "PREVIEW_DUNGEON_QUEST") or "Dungeon Quest";
+	if Get("MiniList:MergeInstances") then
+		preview:AddLine(dungeonQuest, GetProgressColorText(0, 1), { indent = base + 1, portrait = questPortrait, icon = "Interface\\GossipFrame\\AvailableQuestIcon" });
+	else
+		preview:AddLine(HeaderText("DUNGEONS_AND_RAIDS", "Dungeons & Raids"), GetProgressColorText(0, 1), { indent = base + 1, icon = "Interface\\Icons\\INV_Misc_Key_03" });
+		preview:AddLine(rawget(L, "PREVIEW_DUNGEON") or "Sample Dungeon", GetProgressColorText(0, 1), { indent = base + 2, icon = "Interface\\Icons\\INV_Misc_Key_04" });
+		preview:AddLine(dungeonQuest, GetProgressColorText(0, 1), { indent = base + 3, portrait = questPortrait, icon = "Interface\\GossipFrame\\AvailableQuestIcon" });
 	end
 end });

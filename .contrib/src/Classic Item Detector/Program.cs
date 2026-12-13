@@ -221,7 +221,7 @@ namespace Classic_Item_Detector
 			int i = 36000;
 			var MaxItemIDFileName = "MaxClassicItemID.txt";
 			if (File.Exists(MaxItemIDFileName)) i = int.Parse(File.ReadAllText(MaxItemIDFileName));
-			else File.WriteAllText(MaxItemIDFileName, i.ToString());
+			else File.WriteAllText(MaxItemIDFileName, i.ToString() + "\n");
 			var APIKeyFileName = "API.key";
 			if (File.Exists(APIKeyFileName)) API_KEY = File.ReadAllText(APIKeyFileName);
 			else

@@ -156,7 +156,6 @@ root(ROOTS.ExpansionFeatures, {
 			q(79092, {	-- Archmage Theocritus's Research Journal
 				provider = { "i", 203755 },	-- Archmage Theocritus' Research Journal
 				maps = { ELWYNN_FOREST },
-				races = ALLIANCE_ONLY,
 			}),
 			q(79096, {	-- Ataeric: On Arcane Curiosities
 				provider = { "i", 210177 },	-- Ataeric: On Arcane Curiosities
@@ -273,12 +272,10 @@ root(ROOTS.ExpansionFeatures, {
 			q(79093, {	-- Rumi of Gnomeregan: The Collected Works
 				provider = { "i", 208860 },	-- Rumi of Gnomeregan: The Collected Works
 				maps = { WESTFALL, LOCH_MODAN },
-				races = ALLIANCE_ONLY,
 			}),
 			q(78148, {	-- Runes of the Sorceror-Kings
 				provider = { "i", 209850 },	-- Runes of the Sorcerer-Kings
 				maps = { LOCH_MODAN },
-				races = ALLIANCE_ONLY,
 			}),
 			q(79952, {	-- RwlRwlRwlRwl!
 				provider = { "i", 215822 },	-- RwlRwlRwlRwl!
@@ -331,7 +328,6 @@ root(ROOTS.ExpansionFeatures, {
 			q(79094, {	-- The Lessons of Ta'zo
 				provider = { "i", 207972 },	-- The Lessons of Ta'zo
 				maps = { ORGRIMMAR },
-				races = HORDE_ONLY,
 			}),
 			q(84395, {	-- Undead Potatoes
 				provider = { "i", 228132 },	-- Undead Potatoes

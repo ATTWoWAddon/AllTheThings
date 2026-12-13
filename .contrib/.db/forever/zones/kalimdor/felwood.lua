@@ -132,6 +132,13 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 					}),
 				},
 			}),
+			q(6605, {	-- A Strange One
+				qg = 11755,	-- Harlo Wigglesworth
+				coord = { 61.0, 38.4, MAP.WINTERSPRING },
+				races = HORDE_ONLY,
+				isBreadcrumb = true,
+				lvl = 49,
+			}),
 			q(5202, {	-- A Strange Red Key
 				qs = 13140,	-- Blood Red Key (QS!)
 				crs = {
@@ -201,11 +208,13 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 				qg = 11555,	-- Gorn One Eye
 				qi = 235518,	-- Timbermaw War Banner (PQI!)
 				coord = { 65.2, 2.6, MAP.FELWOOD },
+				maps = { MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 47,
 				groups = {
 					objective(1, {	-- 0/1 Prince Halanox slain
 						provider = { "n", 235892 },	-- Prince Halanox
+						coord = { 66.6, 18.6, MAP.AZSHARA },
 					}),
 					i(260183),	-- Sacred Bangle
 					i(260184),	-- Cliff Walker's Cinch
@@ -702,6 +711,7 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 			}),
 			q(81790, {	-- Materials of Significance
 				qg = 221636,	-- Gregory <Truthbearer>
+				qi = 220170,	-- Note from Gregory (PQI!)
 				coord = { 44.6, 52.0, MAP.FELWOOD },
 				maps = { MAP.MARAUDON, MAP.HILLSBRAD_FOOTHILLS, MAP.BLACKROCK_DEPTHS },
 				timeline = { TIMELINE.ADDED_1_60_1 },

@@ -1809,7 +1809,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				q(66429, {	-- I Will Remember
 					sourceQuests = { 66428 },	-- Friendship For Granted
 					provider = { "n", 189791 },	-- Rannan Korren
-					coord = { 69.5, 60.4, THE_AZURE_SPAN },
+					coord = { 68.5, 60.4, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/1 Talk to Rannan
 							provider = { "n", 193337 },	-- Rannan Korren

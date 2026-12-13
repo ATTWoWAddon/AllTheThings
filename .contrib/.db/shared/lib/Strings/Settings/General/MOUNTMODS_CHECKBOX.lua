@@ -6,8 +6,8 @@ createLocalizationString({
 	text = {
 		en = "Mount Modifications",
 		de = "Reittiermodifikationen",	-- TODO: verify it.
-		-- TODO: es = "",
-		-- TODO: mx = "",
+		es = "Modificaciones de montura",
+		mx = "Modificaciones de montura",
 		fr = "Modifications de monture",	-- TODO: verify it.
 		it = "Modifiche delle cavalcature",	-- TODO: verify it.
 		ko = "탈것 개조",	-- TODO: verify it.
@@ -17,8 +17,3 @@ createLocalizationString({
 		tw = "坐騎外形",
 	},
 })
-
--- Confirm the intended locales before restoring these translations.
--- es = "Modificaciones de montura",
--- es = "Modificaciones de montura",
--- mx = "Modificaciones de montura",

@@ -1037,7 +1037,8 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 			}),
 			q(95599, {	-- The Old Key
 				description = "Use the key on the Old Chest at 79.2, 49.5.",
-				qs = 287992,	-- Old Key (QS!)
+				qs = 221497,	-- Old Key (QS!)
+				qi = 287992,	-- Old Key (PQI!)
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 35,
 			}),
@@ -1393,6 +1394,7 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 						coord = { 34.6, 49.0, MAP.AZSHARA },
 						description = "Click on the shrine to see the message 'Hunt the white stag with tooth and claw.'\n\nFight a White Stag with only physical attacks while in feral form and then loot the Sacred Stag Heart.\n\nReturn to the shrine and use the heart. Defeat the avatar and receive its blessing.",
 					}),
+					i(219326),	-- Seed of Renewal
 				},
 			}),
 			q(2902, {	-- Woodpaw Investigation
@@ -1598,8 +1600,14 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				coord = { 76.6, 48.0, MAP.FERALAS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
-					i(287992),	-- Old Key (QS!)
+					i(221497),	-- Old Key (QS!)
 				},
+			}),
+			o(442685, {	-- Old Chest
+				sourceQuest = 95599,	-- The Old Key
+				questID = 95600,
+				coord = { 79.2, 49.5, MAP.FERALAS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 		}),
 		n(VENDORS, {
@@ -1846,10 +1854,6 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.CLASSIC, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			q(82657, {	-- Wild Leather Vest [A] (SoD copy): completed together with Wild Leather Vest [A] (2849)
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			q(95600, {	-- completed when opening the Old Chest after The Old Key (95599)
-				name = "Opened the Old Chest",
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 		}),

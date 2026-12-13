@@ -3759,9 +3759,9 @@ root(ROOTS.WorldDrops, {
 			}),
 			i(12711),	-- Plans: Whitesoul Helm (RECIPE!)
 			i(8029),	-- Plans: Wicked Mithril Blade (RECIPE!)
-			--[[Commented out until found
 			i(22390),	-- Plans: Persuader (RECIPE!)
 			i(22389),	-- Plans: Sageblade (RECIPE!)
+			--[[Commented out until found
 			i(22388),	-- Plans: Titanic Leggings (RECIPE!)
 			--]]
 		}),
@@ -4150,6 +4150,16 @@ root(ROOTS.WorldDrops, {
 			i(17414, {	-- Codex: Prayer of Fortitude II
 				spellID = 21564,	-- Prayer of Fortitude II
 				rank = 2,
+			}),
+			i(22393, {	-- Codex: Prayer of Shadow Protection
+				spellID = 27683,	-- Prayer of Shadow Protection
+				rank = 1,
+			}),
+		}),
+		cl(WARLOCK, {
+			i(22891, {	-- Grimoire of Shadow Ward IV
+				spellID = 28610,	-- Shadow Ward (Rank 4)
+				rank = 4,
 			}),
 		}),
 	}),
@@ -5258,10 +5268,63 @@ root(ROOTS.WorldDrops, {
 		}),
 		-- Sacks of Gems
 		i(17962),	-- Blue Sack of Gems
+		i(17964),	-- Gray Sack of Gems
 		i(17963),	-- Green Sack of Gems
+		i(17969),	-- Red Sack of Gems
 		i(17965),	-- Yellow Sack of Gems
 		-- Other reagents:
 		i(11754, { maps = { MAP.BLACKROCK_DEPTHS }, }),	-- Black Diamond
+		i(8152, {	-- Flask of Big Mojo
+			maps = {
+				MAP.STRANGLETHORN_VALE,
+				MAP.SUNKEN_TEMPLE,
+				MAP.SWAMP_OF_SORROWS,
+				MAP.THE_HINTERLANDS,
+			},
+			crs = {
+				1059,	-- Ana'thek the Cruel
+				5270,	-- Atal'ai Corpse Eater
+				5271,	-- Atal'ai Deathwalker
+				8317,	-- Atal'ai Deathwalker's Spirit
+				5273,	-- Atal'ai High Priest
+				5269,	-- Atal'ai Priest
+				5256,	-- Atal'ai Warrior
+				5259,	-- Atal'ai Witch Doctor
+				8580,	-- Atal'alarion
+				5243,	-- Cursed Atal'ai
+				5261,	-- Enthralled Atal'ai
+				5713,	-- Gasher
+				10802,	-- Hitah'ya the Keeper
+				5715,	-- Hukku
+				5710,	-- Jammal'an the Prophet
+				5401,	-- Kazkaz the Unholy
+				5714,	-- Loro
+				5717,	-- Mijan
+				8217,	-- Mith'rethis the Enchanter
+				1060,	-- Mogh the Undying
+				8636,	-- Morta'gya the Keeper
+				5263,	-- Mummified Atal'ai
+				5711,	-- Ogom the Wretched
+				7996,	-- Qiaga the Keeper
+				5267,	-- Unliving Atal'ai
+				5399,	-- Veyzhak the Cannibal
+				7995,	-- Vile Priestess Hexx
+				2648,	-- Vilebranch Aman'zasi Guard
+				2643,	-- Vilebranch Berserker
+				2646,	-- Vilebranch Blood Drinker
+				2641,	-- Vilebranch Headhunter
+				2644,	-- Vilebranch Hideskinner
+				2645,	-- Vilebranch Shadow Hunter
+				2642,	-- Vilebranch Shadowcaster
+				2647,	-- Vilebranch Soul Eater
+				4465,	-- Vilebranch Warrior
+				2534,	-- Zanzil the Outcast
+				1490,	-- Zanzil Witch Doctor
+				5400,	-- Zekkis
+				5712,	-- Zolo
+				5716,	-- Zul'Lor
+			},
+		}),
 		i(7191),	-- Fused Wiring
 		i(19441, {	-- Huge Venom Sac
 			description = "Can drop from scorpids and spiders in the level bracket 50-60, and are most abundant in Burning Steppes and Silithus. Spiders and scorpids often share a spawn with other beasts, so kill the hound or whatever if you cannot find scorpids and spiders.",

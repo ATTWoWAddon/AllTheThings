@@ -171,7 +171,8 @@ app.CreateDifficulty = app.CreateClass("Difficulty", "difficultyID", {
 	end,
 	["e"] = function(t)
 		if t.difficultyID == 24 or t.difficultyID == 33 then
-			return 1271;	-- TIMEWALKING event constant
+			-- EVENTS.TIMEWALKING: active while any Timewalking calendar event is (see CustomEventHelpers in Events.lua)
+			return 239;
 		end
 	end,
 	["ignoreSourceLookup"] = app.ReturnTrue,

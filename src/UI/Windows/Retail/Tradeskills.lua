@@ -91,6 +91,16 @@ do -- TradeSkill Functionality
 		end
 		-- Hunter Only (Beast Training)
 		if app.ClassIndex == 3 then cache[261] = 1; end
+		-- Skills which aren't professions but are learned as a spell (e.g. Riding and the racial riding skills such as
+		-- Undead Horsemanship (554 => 10906)), so that Things requiring them count the skill as known
+		local skillToSpell, IsSpellKnownHelper = app.SkillDB.SkillToSpell, app.IsSpellKnownHelper;
+		if skillToSpell and IsSpellKnownHelper then
+			for skillID,spellID in pairs(skillToSpell) do
+				if not cache[skillID] and IsSpellKnownHelper(spellID) then
+					cache[skillID] = true;
+				end
+			end
+		end
 		-- app.PrintDebug("RefreshTradeSkillCache");
 		local prof1, prof2, archaeology, fishing, cooking, firstAid = GetProfessions();
 		for i,j in ipairs({prof1 or 0, prof2 or 0, archaeology or 0, fishing or 0, cooking or 0, firstAid or 0}) do
@@ -169,6 +179,19 @@ do -- TradeSkill Functionality
 		end
 	end)
 end -- TradeSkill Functionality
+
+-- The window is created before ATT has finished loading (Preload), and the searches which build its list need the
+-- loaded database. A profession opened before then is refreshed once ATT is ready
+local IsATTReady, RefreshWhenReady
+app.AddEventHandler("OnReady", function()
+	IsATTReady = true
+	if RefreshWhenReady then
+		local window = RefreshWhenReady
+		RefreshWhenReady = nil
+		if C_TradeSkillUI.IsTradeSkillReady and not C_TradeSkillUI.IsTradeSkillReady() then return end
+		window:RefreshRecipes(true)
+	end
+end)
 
 app:CreateWindow("Tradeskills", {
 	SettingsGroup = "Professions",
@@ -474,6 +497,10 @@ app:CreateWindow("Tradeskills", {
 		self.RefreshRecipes = function(self, doUpdate)
 			-- If it's not yours, don't take credit for it.
 			if C_TradeSkillUI_IsTradeSkillLinked() or C_TradeSkillUI_IsTradeSkillGuild() then return; end
+			if not IsATTReady then
+				RefreshWhenReady = self
+				return
+			end
 
 			if app.Settings.Collectibles.Recipes then
 				-- app.PrintDebug("RefreshRecipes")
@@ -694,6 +721,7 @@ app:CreateWindow("Tradeskills", {
 			self:RefreshRecipes(true)
 		end
 		handlers.TRADE_SKILL_CLOSE = function(self)
+			RefreshWhenReady = nil
 			self:SetVisible(false)
 		end
 		handlers.GARRISON_TRADESKILL_NPC_CLOSED = handlers.TRADE_SKILL_CLOSE

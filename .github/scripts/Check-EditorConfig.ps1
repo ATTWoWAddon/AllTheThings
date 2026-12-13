@@ -2,7 +2,7 @@
 param(
 	[Parameter(Mandatory = $true)]
 	[ValidateSet(
-		'runtime-lua', 'lua-tests', 'lua-locales', 'xml', 'documentation',
+		'runtime-lua', 'lua-tests', 'lua-locales', 'xml', 'documentation', 'text-files',
 		'root-metadata', 'root-policy', 'root-scripts', 'editor-and-hooks',
 		'github-yaml', 'github-python', 'powershell', 'parser-test-sources',
 		'csharp-sources',
@@ -41,8 +41,12 @@ $groups = @{
 		Required = @('Bindings.xml', 'src/Settings/Settings.xml', 'src/UI/Windows/Windows.xml')
 	}
 	'documentation' = @{
-		Pathspecs = @('AGENTS.md', 'CLAUDE.md', 'README.md', 'docs/deprecated-wow-api-audit.md')
-		Required = @('AGENTS.md', 'CLAUDE.md', 'README.md', 'docs/deprecated-wow-api-audit.md')
+		Pathspecs = @(':(glob)**/*.md')
+		Required = @('AGENTS.md', 'CLAUDE.md', 'README.md', 'docs/deprecated-wow-api-audit.md', 'docs/wow-api-wrapper-design.md')
+	}
+	'text-files' = @{
+		Pathspecs = @(':(glob)**/*.txt')
+		Minimum = 1
 	}
 	'root-metadata' = @{
 		Pathspecs = @('.coderabbit.yaml', '.pre-commit-config.yaml', '_config.yml', '.pkgmeta')
@@ -342,6 +346,25 @@ function Get-TrackedPaths {
 }
 
 
+function Assert-TextFilesWithoutBom {
+	param([Parameter(Mandatory = $true)][string[]]$Pathspecs)
+
+	# EditorConfig Checker can skip files that contain only a BOM.
+	# Honor the byte-preservation exceptions marked -text in .gitattributes.
+	$paths = @(Get-TrackedPaths -Pathspecs ($Pathspecs + ':(exclude,glob,attr:-text)**/*.txt'))
+	foreach ($path in $paths) {
+		$stream = [System.IO.File]::OpenRead((Resolve-Path -LiteralPath $path).ProviderPath)
+		try {
+			if ($stream.ReadByte() -eq 0xEF -and $stream.ReadByte() -eq 0xBB -and $stream.ReadByte() -eq 0xBF) {
+				throw "'$path' must be UTF-8 without a BOM."
+			}
+		}
+		finally {
+			$stream.Dispose()
+		}
+	}
+}
+
 function Assert-SharedGroupCoverage {
 	$sharedGroups = @(
 		'shared-core', 'shared-headers', 'shared-structures',
@@ -435,6 +458,9 @@ try {
 	$minimum = if ($definition.ContainsKey('Minimum')) { [int]$definition.Minimum } else { 1 }
 	if ($allPaths.Count -lt $minimum) {
 		throw "Group '$Group' selected $($allPaths.Count) tracked files; at least $minimum are required."
+	}
+	if ($Group -eq 'text-files') {
+		Assert-TextFilesWithoutBom -Pathspecs $definition.Pathspecs
 	}
 	if ($Group.StartsWith('shared-', [System.StringComparison]::OrdinalIgnoreCase)) {
 		Assert-SharedGroupCoverage

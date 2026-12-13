@@ -1111,6 +1111,16 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 						cost = 200000,
 						lvl = 40,
 					}),
+					recipe(33388, {	-- Apprentice Riding
+						cost = 1000000,
+						timeline = { TIMELINE.ADDED_1_60_1 },
+						lvl = 40,
+					}),
+					recipe(33391, {	-- Journeyman Riding
+						cost = 10000000,
+						timeline = { TIMELINE.ADDED_1_60_1 },
+						lvl = 60,
+					}),
 				},
 			}),
 		}),
@@ -1125,6 +1135,33 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 			}),
 		}),
 		n(VENDORS, {
+			n(3350, {	-- Asoran <General Goods>
+				coord = { 46.1, 40.6, MAP.ORGRIMMAR },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					11284,	-- Accurate Slugs
+					4498,	-- Brown Leather Satchel
+					3137,	-- Deadly Throwing Axe
+					4471,	-- Flint and Tinder
+					15326,	-- Gleaming Throwing Axe
+					4497,	-- Heavy Brown Bag
+					2519,	-- Heavy Shot
+					3108,	-- Heavy Throwing Dagger
+					11285,	-- Jagged Arrow
+					3107,	-- Keen Throwing Knife
+					1205,	-- Melon Juice
+					1645,	-- Moonberry Juice
+					3030,	-- Razor Arrow
+					159,	-- Refreshing Spring Water
+					2515,	-- Sharp Arrow
+					3135,	-- Sharp Throwing Axe
+					4470,	-- Simple Wood
+					3033,	-- Solid Shot
+					11291,	-- Star Wood
+					1708,	-- Sweet Nectar
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(5611, {	-- Barkeep Morag
 				coord = { 54.0, 67.0, MAP.ORGRIMMAR },	-- The Broken Tusk
 				races = HORDE_ONLY,
@@ -1146,11 +1183,21 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 			n(3364, {	-- Borya <Tailoring Supplies>
 				coord = { 63.0, 51.2, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
+				sym = {
+					SymSelector.select("VENDOR_TAILORING_REAGENT_BAGS"),
+					{ "pop" },
+				},
 				groups = {
 					i(6270, {	-- Pattern: Blue Linen Vest (RECIPE!)
 						isLimited = true,
 					}),
 					i(6274, {	-- Pattern: Blue Overalls (RECIPE!)
+						isLimited = true,
+					}),
+					i(215369, {	-- Pattern: Invoker's Cord (RECIPE!)
+						isLimited = true,
+					}),
+					i(215370, {	-- Pattern: Invoker's Mantle (RECIPE!)
 						isLimited = true,
 					}),
 					i(10314, {	-- Pattern: Lavender Mageweave Shirt (RECIPE!)

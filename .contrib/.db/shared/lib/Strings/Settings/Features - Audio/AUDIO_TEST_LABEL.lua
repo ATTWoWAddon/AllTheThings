@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Sounds",
 		de = "Sounds",	-- TODO: verify it.
-		es = "Sonidos",	-- TODO: verify it.
-		mx = "Sonidos",	-- TODO: verify it.
+		es = "Sonidos",
+		mx = "Sonidos",
 		fr = "Sons",	-- TODO: verify it.
 		it = "Suoni",	-- TODO: verify it.
 		ko = "소리",	-- TODO: verify it.

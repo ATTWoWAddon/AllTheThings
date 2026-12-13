@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Report",
 		de = "Meldung",	-- TODO: verify it.
-		es = "Reporte",	-- TODO: verify it.
-		mx = "Reporte",	-- TODO: verify it.
+		es = "Reporte",
+		mx = "Reporte",
 		fr = "Signalement",	-- TODO: verify it.
 		it = "Segnalazione",	-- TODO: verify it.
 		ko = "보고",	-- TODO: verify it.

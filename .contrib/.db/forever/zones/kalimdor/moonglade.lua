@@ -162,6 +162,19 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 					{
 						recipeID = 6807,	-- Maul (Rank 1)
 						rank = 1,
+						-- The spellbook only lists the highest rank, so knowing Maul Rank 2-7 (6808, 6809, 8972, 9745, 9880, 9881) means Rank 1 is known.
+						OnUpdate = [[function(t)
+							if not t.collected then
+								for i,id in ipairs({ 6808, 6809, 8972, 9745, 9880, 9881 }) do
+									if _.IsSpellKnownHelper(id) then
+										_.CurrentCharacter.Spells[6807] = 1;
+										ATTAccountWideData.Spells[6807] = 1;
+										t.collected = 1;
+										break;
+									end
+								end
+							end
+						end]],
 					},
 				},
 			}),
@@ -200,6 +213,19 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 					{
 						recipeID = 6807,	-- Maul (Rank 1)
 						rank = 1,
+						-- The spellbook only lists the highest rank, so knowing Maul Rank 2-7 (6808, 6809, 8972, 9745, 9880, 9881) means Rank 1 is known.
+						OnUpdate = [[function(t)
+							if not t.collected then
+								for i,id in ipairs({ 6808, 6809, 8972, 9745, 9880, 9881 }) do
+									if _.IsSpellKnownHelper(id) then
+										_.CurrentCharacter.Spells[6807] = 1;
+										ATTAccountWideData.Spells[6807] = 1;
+										t.collected = 1;
+										break;
+									end
+								end
+							end
+						end]],
 					},
 				},
 			}),
@@ -371,29 +397,6 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				qg = 5769,	-- Arch Druid Hamuul Runetotem
 				coord = { 78.4, 28.4, MAP.THUNDER_BLUFF },
 				races = HORDE_ONLY,
-				lvl = 54,
-			}),
-			q(95006, {	-- Stolen Power
-				sourceQuest = 96209,	-- The Ancient, Orokai
-				qg = 216289,	-- Orokai
-				coord = { 41.0, 43.6, MAP.MOONGLADE },
-				timeline = { TIMELINE.ADDED_1_60_1 },
-				lvl = 54,
-				groups = {
-					objective(1),	-- 0/1 Events Observed
-					objective(2, {	-- 0/1 Concoction of Cleansing
-						provider = { "i", 268298 },	-- Concoction of Cleansing
-					}),
-					objective(3, {	-- 0/1 Ketharas' Note
-						provider = { "i", 272925 },	-- Ketharas' Note
-					}),
-				},
-			}),
-			q(96209, {	-- The Ancient, Orokai
-				sourceQuest = 92612,	-- Aid from Moonglade
-				qg = 11802,	-- Dendrite Starblaze
-				coord = { 56.2, 30.4, MAP.MOONGLADE },
-				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 			}),
 			q(98340, {	-- The Great Cat Spirit

@@ -6,7 +6,7 @@ createLocalizationString({
 		en = "Enable this option to see Things which have already been Collected.\n\nWe recommend you turn this setting off as it will conserve the space in the mini list and allow you to quickly see what you are missing from the zone.",
 		de = "Diese Option aktivieren, um bereits gesammelte Dinge zu sehen.\n\nWir empfehlen, diese Einstellung auszuschalten, da sie Platz in der Mini Liste spart und du schnell siehst, was dir in der Zone noch fehlt.",	-- TODO: verify it.
 		es = "Activa esta opción para ver las cosas que ya has coleccionado.\n\nRecomendamos que desactives este ajuste para conservar espacio en la Mini Lista y te permite ver rápidamente qué te falta de la zona.",
-		mx = "Activa esta opción para ver las cosas que ya has coleccionado.\n\nRecomendamos que desactives este ajuste para conservar espacio en la Mini Lista y te permite ver rápidamente qué te falta de la zona.",
+		mx = "Activa esta opción para ver las cosas que ya has coleccionado.\n\nRecomendamos que desactives este ajuste para conservar espacio en la Minilista y te permite ver rápidamente qué te falta de la zona.",
 		fr = "Activer cette option pour voir les Choses déjà collectées.\n\nNous vous recommandons de désactiver ce paramètre : cela économise de la place dans la mini-liste et vous permet de voir rapidement ce qu'il vous manque dans la zone.",	-- TODO: verify it.
 		it = "Attiva questa opzione per vedere le Cose già collezionate.\n\nTi consigliamo di disattivare questa impostazione: risparmia spazio nella Mini Lista e ti permette di vedere subito cosa ti manca nella zona.",	-- TODO: verify it.
 		ko = "이미 수집한 항목을 보려면 이 옵션을 활성화하세요.\n\n미니 목록의 공간을 아끼고 지역에서 놓친 항목을 빠르게 확인할 수 있도록 이 설정을 끄는 것을 권장합니다.",	-- TODO: verify it.

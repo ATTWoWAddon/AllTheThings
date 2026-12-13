@@ -1,7 +1,7 @@
 ﻿---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
-local cu,faction,flt,h,hqt,i,inst,n,p,prof,q,qo,r,s,title=_.CreateCurrencyClass,_.CreateFaction,_.CreateFilter,_.CreateCustomHeader,_.CreateHQT,_.CreateItem,_.CreateInstance,_.CreateNPC,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateTitle;
+local cu,faction,flt,h,hqt,i,inst,mnt,n,p,prof,q,qo,r,s,title=_.CreateCurrencyClass,_.CreateFaction,_.CreateFilter,_.CreateCustomHeader,_.CreateHQT,_.CreateItem,_.CreateInstance,_.CreateMount,_.CreateNPC,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateTitle;
 categories.ExpansionFeatures=
 h(-735,{SortPriority=35,g={
 h(-554,{symselector=67,u=3,g={
@@ -910,7 +910,7 @@ r(1252322,{b=1,cost={{"c",3402,90}},itemID=251425,learnedAt=250,minReputation={2
 r(1252332,{b=1,cost={{"c",3402,90}},itemID=251435,learnedAt=225,minReputation={2587,9000},requireSkill=164,skillID=2938})}}),
 n(256736,{coords={
 [1433]={{8.4,72}}},r=2,g={
-i(262766,{b=1,cost={{"c",3402,6000}},f=100,lvl=60,minReputation={2586,42000},spellID=1301636})}}),
+mnt(1301636,{b=1,cost={{"c",3402,6000}},itemID=262766,lvl=60,minReputation={2586,42000}})}}),
 n(248202,{coords={
 [1413]={{49.6,29.6}}},r=1,g={
 r(1257372,{b=1,cost={{"c",3402,30}},itemID=253894,learnedAt=60,minReputation={2587,0},requireSkill=197,skillID=2948}),
@@ -1101,7 +1101,7 @@ r(1251752,{b=1,cost={{"c",3402,180}},itemID=250998,learnedAt=280,minReputation={
 r(1251748,{b=1,cost={{"c",3402,180}},itemID=250994,learnedAt=275,minReputation={2586,9000},requireSkill=171,skillID=2937})}}),
 n(256400,{coords={
 [1413]={{49.6,28.8}}},r=1,g={
-i(262766,{b=1,cost={{"c",3402,6000}},f=100,lvl=60,minReputation={2587,42000},spellID=1301636})}}),
+mnt(1301636,{b=1,cost={{"c",3402,6000}},itemID=262766,lvl=60,minReputation={2587,42000}})}}),
 n(248201,{coords={
 [1413]={{49.6,29.6}}},r=1,g={
 i(271626,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95948,requireSkill=165,spellID=1289199,g={
@@ -1432,7 +1432,7 @@ q(84398,_.ResolveQuestData({aqd=
 q(79949,{maps={1417},qss={215816}}),
 q(78145,{maps={1413},qss={209847}}),
 q(79091,{maps={1455},qss={203754},r=2}),
-q(79092,{maps={1429},qss={203755},r=2}),
+q(79092,{maps={1429},qss={203755}}),
 q(79096,{maps={1421},qss={210177}}),
 q(79535,{maps={1434},qss={213165}}),
 q(79097,{maps={1413},qss={208800}}),
@@ -1469,8 +1469,8 @@ q(84397,_.ResolveQuestData({aqd=
 {coords={
 [1458]={{73.3,32.4}}},qgs={7825}},maps={1448},qss={228134}})),
 q(97286,{c={8}}),
-q(79093,{maps={1432,1436},qss={208860},r=2}),
-q(78148,{maps={1432},qss={209850},r=2}),
+q(79093,{maps={1432,1436},qss={208860}}),
+q(78148,{maps={1432},qss={209850}}),
 q(79952,{maps={1445},qss={215822}}),
 q(81947,{maps={1435},qss={220345}}),
 q(84401,_.ResolveQuestData({aqd=
@@ -1487,7 +1487,7 @@ q(84400,_.ResolveQuestData({aqd=
 [1453]={{49.5,85.8}}},qgs={5497}},hqd=
 {coords={
 [1458]={{73.3,32.4}}},qgs={7825}},maps={1423},qss={228138}})),
-q(79094,{maps={1454},qss={207972},r=1}),
+q(79094,{maps={1454},qss={207972}}),
 q(84395,_.ResolveQuestData({aqd=
 {coords={
 [1453]={{49.5,85.8}}},qgs={5497}},hqd=
@@ -1587,7 +1587,7 @@ qo(2,{providers={{"i",272022}}}),
 qo(3,{providers={{"i",272021}}}),
 i(271994,{b=1})}}),
 q(96075,{coords={
-[1434]={{28.4,75.8}}},isWeekly=1,lvl=60,maps={242,250},qgs={227853},r=2,g={
+[1434]={{28.4,75.8}}},isWeekly=1,lvl=60,maps={242,250},qgs={227853},g={
 qo(1,{crs={10363},providers={{"i",272017}}}),
 qo(2,{crs={9568},providers={{"i",272018}}}),
 qo(3,{crs={9019},providers={{"i",272019}}}),
@@ -1609,7 +1609,7 @@ q(83934,{coords={
 h(-58,{
 n(227853,{coords={
 [1434]={{28.5,75.8}}},g={
-i(272151,{b=1,cost={{"c",3469,5}}}),
+i(272151,{b=1,cost={{"c",3469,5}},sym={{"select","itemID",12363,8836,13468,8839,20520,248822,13463,7082,7078,7080,8845,13464,16203,8846,13467,14344,13465,13466,12811,8838,10620,12820}}}),
 s(307941,272393,{b=1,c={8},cost={{"c",3469,100}},f=4,loc=45,lvl=60}),
 s(307942,272394,{b=1,c={5},cost={{"c",3469,100}},f=4,loc=45,lvl=60}),
 s(307943,272395,{b=1,c={4},cost={{"c",3469,100}},f=5,loc=45,lvl=60}),

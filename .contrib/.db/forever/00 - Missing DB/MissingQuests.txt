@@ -942,7 +942,6 @@ q(84410),	-- CLASSIC:Shrine of Cooperation	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84411),	-- CLASSIC:Diplomat Ring	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84412),	-- CLASSIC:A Diplomatic Mission	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(84413),	-- CLASSIC:Repairing the Shard	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(84415),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(84416),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(84417),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(84418),	-- 	 CLASSIC:The Missing Knight	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1357,7 +1356,6 @@ q(93156),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93166),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93167),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93173),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(93314),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93316),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93460),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(93580),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1429,7 +1427,6 @@ q(96256),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96257),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96258),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96263),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96266),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96328),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96340),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96341),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1476,7 +1473,6 @@ q(96735),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96769),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96828),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96916),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(96917),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96919),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(96920),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97078),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:

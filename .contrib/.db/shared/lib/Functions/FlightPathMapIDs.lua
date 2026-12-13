@@ -105,6 +105,7 @@ for i,mapID in ipairs({
 	2480,	-- Harandar
 	2479,	-- Voidstorm
 	2540,	-- Sunkiller Sanctum
+	2561,	-- Quel'Thalas
 	-- #endif
 
 	-- #if AFTER 12.0.7

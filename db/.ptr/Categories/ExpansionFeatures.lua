@@ -5008,6 +5008,7 @@ r(125547,{b=1,itemID=86368,minReputation={1269,9000},requireSkill=197,skillID=25
 r(124622,{b=1,itemID=86308,minReputation={1269,9000},requireSkill=165,skillID=2528}),
 r(124621,{b=1,itemID=86309,minReputation={1269,9000},requireSkill=165,skillID=2528}),
 i(93215,{b=2,f=55,minReputation={1269,21000},spellID=135717}),
+de(27682,{awp=120107,cost=8000000,itemID=285166,minReputation={1269,21000},spellID=1317689}),
 s(46588,89797,{b=1,f=9,minReputation={1269,42000}}),
 mnt(127174,{b=1,cost=5000000,itemID=87781,lvl=10,minReputation={1269,42000}}),
 mnt(127176,{b=1,cost=25000000,itemID=87782,lvl=10,minReputation={1269,42000}}),
@@ -6325,7 +6326,9 @@ r(173732,{requireSkill=333,u=5}),
 r(175074,{c={7},requireSkill=333,u=5}),
 r(177355,{requireSkill=333,u=5})}}),
 h(-58,{
-n(77354,{r=2,sym={{"sub","common_vendor",87022}}}),
+n(77354,{r=2,sym={{"sub","common_vendor",87022}},g={
+de(28449,{awp=120107,cost={{"i",119293,3}},itemID=284602,spellID=1316562}),
+de(28630,{awp=120107,cost={{"i",119293,3}},itemID=285174,spellID=1317701})}}),
 n(79821,{r=1,sym={{"sub","common_vendor",86045}}})})}),
 gb(124,{
 h(-45,{
@@ -21538,7 +21541,7 @@ q(54509,{isWorldQuest=1,r=1}),
 q(54722,{isWorldQuest=1,r=1}),
 q(54800,{isWorldQuest=1,r=1}),
 q(54719,{isWorldQuest=1,r=1})}),
-h(-149,{crs={131752,140552},lore="The Battle for Darkshore is the second warfront in Battle for Azeroth where the Forsaken and the Night Elves struggle for control of a staging area near the former Night Elven capital region of Teldrassil.",lvl=50,maps={1203,1332,1333,1338},g={
+h(-149,{lore="The Battle for Darkshore is the second warfront in Battle for Azeroth where the Forsaken and the Night Elves struggle for control of a staging area near the former Night Elven capital region of Teldrassil.",lvl=50,maps={1203,1332,1333,1338},g={
 h(-12,{
 ach(13310,{r=2,g={
 crit(43919,{achID=13310,id=1,providers={{"s",283225}},r=2}),
@@ -22396,7 +22399,7 @@ q(54596,{isWorldQuest=1,r=2}),
 q(54595,{isWorldQuest=1,r=1}),
 q(54561,{isWorldQuest=1,r=2}),
 q(54551,{isWorldQuest=1,r=1})}),
-h(-150,{crs={131752,140552},lore="Located in the Arathi Highlands, Stromgarde is one of the key locations in the struggle for controlling of the Eastern Kingdoms. For the Alliance, Stromgarde sits in a critical defensive position. Following the battle for Lordaeron, the Horde threat still looms over the continent and holding Stromgarde will be key if you hope to keep the Horde's aggression at bay.\n\nFor the Horde, securing Stromgarde would set the stage for an assault on the heart of the Eastern Kingdoms and serve as a launching point for a campaign against the worgen of the kingdom of Gilneas. This location is also key in the defense of the blood elven capital, Silvermoon City, in the north.",lvl=50,maps={906,943,1044},g={
+h(-150,{lore="Located in the Arathi Highlands, Stromgarde is one of the key locations in the struggle for controlling of the Eastern Kingdoms. For the Alliance, Stromgarde sits in a critical defensive position. Following the battle for Lordaeron, the Horde threat still looms over the continent and holding Stromgarde will be key if you hope to keep the Horde's aggression at bay.\n\nFor the Horde, securing Stromgarde would set the stage for an assault on the heart of the Eastern Kingdoms and serve as a launching point for a campaign against the worgen of the kingdom of Gilneas. This location is also key in the defense of the blood elven capital, Silvermoon City, in the north.",lvl=50,maps={906,943,1044},g={
 h(-12,{
 ach(12874,{
 crit(42128,{achID=12874,id=1,providers={{"s",280888}}}),
@@ -32690,7 +32693,12 @@ i(201089,{b=1,f=55,lvl=10,spellID=394197})}}),
 n(187700,{coords={
 [2022]={{47.3,83.4}}},sym={{"select","itemID",199873,199874,199875,199876,191294,198083,198737,198735,198734,198736,198775,198776,198777,198778,198727,198796,198739,198740,198738,198741}}}),
 n(188265,{coords={
-[2022]={{47.9,82.1}}},sym={{"select","itemID",198718,198387,198717,199746,245283,245288,245287,245286,245285,238975,194102,194325,194326,197369,197363,197360,197386,197358,197395,197402,197374,198721,198722,198720,197010,197144,197614,203353}}})})}}),
+[2022]={{47.9,82.1}}},sym={{"select","itemID",198718,198387,198717,199746,245283,245288,245287,245286,245285,238975,194102,194325,194326,197369,197363,197360,197386,197358,197395,197402,197374,198721,198722,198720,197010,197144,197614,203353}},g={
+de(28581,{awp=120107,cost={{"c",2003,100}},itemID=284624,minReputation={2507,22},spellID=1316643}),
+de(28584,{awp=120107,cost={{"c",2003,100}},itemID=284622,minReputation={2507,22},spellID=1316641}),
+de(28583,{awp=120107,cost={{"c",2003,100}},itemID=284620,minReputation={2507,22},spellID=1316639}),
+de(28580,{awp=120107,cost={{"c",2003,500}},itemID=284618,minReputation={2507,22},spellID=1316637}),
+de(27685,{awp=120107,cost={{"c",2003,200}},itemID=284616,minReputation={2507,22},spellID=1316635})}})})}}),
 ah(2503,{type="fa",g={
 faction(2503,{icon=4687627}),
 h(-12,{
@@ -36338,7 +36346,7 @@ p(3523,{b=1,cost={{"i",207026,250}},itemID=205024,npcID=204268,spellID=408036}),
 p(3516,{b=1,cost={{"i",207026,250}},itemID=205010,npcID=204226,spellID=407933}),
 toy(209858,{b=1,cost={{"i",207026,500}}}),
 toy(209944,{b=1,cost={{"i",207026,500}}}),
-de(10888,{awp=110207,cost={{"i",207026,500}},itemID=255673,spellID=1259252})}}),
+de(10888,{awp=110207,cost={{"i",207026,250}},itemID=255673,spellID=1259252})}}),
 n(208649,{coords={
 [2022]={{58.4,67.7}},
 [2023]={{64.1,41.7}},
@@ -42272,7 +42280,7 @@ ah(63325,{awp=120007,type="a",g={
 q(96410,{coords={
 [2649]={{60.4,10.4}}},qgs={264069},sourceQuests={96233}}),
 q(96831,{coords={
-[2393]={{38.6,59.6},{40.2,72.2},{47.6,80.8},{47.8,51.4},{50.8,73.4}}},description="You can accept this quest from your Adventure Journal after first weekly reset, following the completion of the previous 'Seeking Knowledge' quest.",isBreadcrumb=1,isWeekly=1,nextQuests={96441,96442,96443,96444,99509},qgs={265903},sourceQuests={96410}}),
+[2393]={{38.6,59.6},{40.2,72.2},{47.6,80.8},{47.8,51.4},{50.8,73.4}}},description="You can accept this quest from your Adventure Journal after first weekly reset, following the completion of the previous 'Seeking Knowledge' quest.",isBreadcrumb=1,isWeekly=1,nextQuests={96441,96442,96443,96444,99508,99509},qgs={265903},sourceQuests={96410}}),
 q(96441,{coords={
 [2649]={{60.4,10.4}}},qgs={264069},qis={274576},sourceQuests={96410,96831}}),
 hqt(97139,{coords={
@@ -42286,7 +42294,8 @@ q(96444,{coords={
 q(99509,{awp=120107,coords={
 [2649]={{59.7,10.9}}},qgs={264070},qis={288353},sourceQuests={96831}}),
 q(99647,{awp=120107,qss={288355}}),
-q(99508,{awp=120107,qis={288441}})}})})}})}}),
+q(99508,{awp=120107,coords={
+[2649]={{60.5,11.4}}},qgs={264069},qis={288441},sourceQuests={96831,99647}})}})})}})}}),
 h(-671,{
 h(-765,{rwp=120100,u=2,g={
 h(-12,{awp=120007,u=2,g={
@@ -43444,15 +43453,13 @@ s(309878,276799,{f=3,modID=3}),
 s(309806,276790,{f=5,loc=43,modID=3}),
 s(309814,276791,{f=7,loc=45,modID=3})}}),
 q(97072,{coords={
-[2600]={{70.8,62.2}}},qgs={264028},sourceQuests={96054},g={
-i(276372,{spellID=1299517}),
+[2600]={{70.8,62.2}}},qgs={264028},qis={276372},sourceQuests={96054},g={
 toy(276371),
 crit(115417,{achID=63383,id=2})}}),
 hqt(97293,{coords={
 [2600]={{48.5,82.1}}},qgs={264024},sourceQuests={96052}}),
 q(96744,{coords={
-[2600]={{47.7,81.2}}},qgs={265559},sourceQuests={96054},g={
-i(275256),
+[2600]={{47.7,81.2}}},qgs={265559},qis={275256},sourceQuests={96054},g={
 crit(115421,{achID=63384,id=3})}}),
 q(96745,{coords={
 [2600]={{47.7,81.2}}},qgs={265559},sourceQuests={96744},g={
@@ -43469,10 +43476,7 @@ q(96809,{coords={
 [2600]={{47.7,81.2}}},qgs={265559},sourceQuests={96054},g={
 crit(115435,{achID=63384,id=7})}}),
 q(96567,{coords={
-[2600]={{47.8,82}}},qgs={266034},sourceQuests={97072},g={
-i(275391),
-i(275686),
-i(275135),
+[2600]={{47.8,82}}},qgs={266034},qis={275135,275391,275686},sourceQuests={97072},g={
 crit(115426,{achID=63385,id=1})}}),
 q(96568,{coords={
 [2600]={{47.5,82.1}}},qgs={265950},sourceQuests={97072},g={
@@ -43485,8 +43489,7 @@ crit(115428,{achID=63385,id=1})}}),
 q(96570,{coords={
 [2600]={{47.8,82}}},qgs={266034},sourceQuests={96567,96568,96569}}),
 q(96571,{coords={
-[2600]={{47.5,82.1}}},qgs={265950},sourceQuests={96567,96568,96569},g={
-i(274990),
+[2600]={{47.5,82.1}}},qgs={265950},qis={274990},sourceQuests={96567,96568,96569},g={
 o(655738,{coords={
 [2600]={{65.8,74.5}}},g={
 i(275477)}}),
@@ -43500,20 +43503,17 @@ q(96572,{coords={
 [2600]={{74.2,73.5}}},qss={275520},sourceQuests={96567,96568,96569},g={
 crit(115429,{achID=63385,id=2})}}),
 q(96573,{coords={
-[2600]={{48.1,81.5}}},qgs={265558},g={
-i(275699)}}),
+[2600]={{48.1,81.5}}},qgs={265558},qis={275699}}),
 q(96574,{coords={
 [2600]={{47.5,82}}},qgs={265950},sourceQuests={96573}}),
 q(96576,{coords={
-[2646]={{75.5,44.7}}},qgs={266829},sourceQuests={96574},g={
-i(276255)}}),
+[2646]={{75.5,44.7}}},qgs={266829},qis={276255},sourceQuests={96574}}),
 q(96575,{coords={
 [2646]={{75.3,43.8}}},qgs={266541},sourceQuests={96574}}),
 q(97031,{coords={
 [2646]={{25.1,79.1},{67.4,79.5}}},providers={{"o",658789}},sourceQuests={96574}}),
 q(96577,{coords={
-[2646]={{36.7,73.1}}},qgs={266540},sourceQuests={96575,96576},g={
-i(276342)}}),
+[2646]={{36.7,73.1}}},qgs={266540},qis={276342},sourceQuests={96575,96576}}),
 q(96578,{coords={
 [2646]={{36.7,73.1}}},qgs={266540},sourceQuests={96577},g={
 crit(115430,{achID=63385,id=3})}}),
@@ -43687,8 +43687,8 @@ q(96557,{coords={
 [2600]={{54.9,33.6}}},isWorldQuest=1,g={
 crit(116528,{achID=62887,id=25}),
 crit(116529,{achID=62882,id=12})}}),
-q(95575,{isWorldQuest=1,g={
-i(269934),
+q(95575,{coords={
+[2600]={{48,65.3}}},isWorldQuest=1,qis={269934},g={
 crit(114021,{achID=62882,id=8}),
 crit(115108,{achID=62887,id=8})}}),
 q(96695,{coords={
@@ -43696,8 +43696,7 @@ q(96695,{coords={
 q(96548,{coords={
 [2600]={{53.1,67}}},isWorldQuest=1}),
 q(96268,{coords={
-[2600]={{63.1,55}}},isWorldQuest=1,g={
-i(276276),
+[2600]={{63.1,55}}},isWorldQuest=1,qis={276276},g={
 crit(114019,{achID=62882,id=6}),
 crit(115106,{achID=62887,id=6})}}),
 q(96272,{coords={
@@ -43719,8 +43718,7 @@ q(96522,{coords={
 q(96942,{coords={
 [2600]={{77,75.7}}},crs={260833,260875},isWorldQuest=1}),
 q(96432,{coords={
-[2600]={{70.7,44.2}}},isWorldQuest=1,g={
-i(274407),
+[2600]={{70.7,44.2}}},isWorldQuest=1,qis={274407},g={
 crit(114017,{achID=62882,id=4}),
 crit(115104,{achID=62887,id=4})}}),
 q(96210,{coords={
@@ -43732,8 +43730,7 @@ q(96000,{coords={
 crit(114020,{achID=62882,id=7}),
 crit(115107,{achID=62887,id=7})}}),
 q(96217,{coords={
-[2600]={{84.1,36.8}}},isWorldQuest=1,g={
-i(272975),
+[2600]={{84.1,36.8}}},isWorldQuest=1,qis={272975},g={
 crit(114018,{achID=62882,id=5}),
 crit(115105,{achID=62887,id=5})}}),
 q(96688,{coords={
@@ -43798,8 +43795,7 @@ q(96053,{coords={
 q(96473,{coords={
 [2599]={{41.7,84.6}}},qgs={263987},sourceQuests={96053}}),
 q(97071,{coords={
-[2599]={{41.7,84.6}}},qgs={263987},sourceQuests={96053},g={
-i(276373,{spellID=1299516}),
+[2599]={{41.7,84.6}}},qgs={263987},qis={276373},sourceQuests={96053},g={
 crit(115416,{achID=63383,id=1})}}),
 q(96310,{coords={
 [2599]={{59.5,22}}},qgs={263482},sourceQuests={96053}}),
@@ -43812,8 +43808,7 @@ crit(115419,{achID=63384,id=1})}}),
 hqt(97294,{coords={
 [2599]={{59.5,22}}},qgs={263482},sourceQuests={96473}}),
 q(96382,{coords={
-[2599]={{59.8,22.2}}},qgs={264879},g={
-i(275667,{spellID=1294419})}}),
+[2599]={{59.8,22.2}}},qgs={264879},qis={275667}}),
 q(96497,{coords={
 [2599]={{59.5,22}}},qgs={263482},g={
 crit(115420,{achID=63384,id=2})}}),
@@ -43825,8 +43820,7 @@ q(97077,{coords={
 [2599]={{61.2,70}}},qgs={267877},sourceQuests={96389},g={
 crit(115433,{achID=63386,id=2})}}),
 q(97034,{coords={
-[2599]={{59.8,22.2}}},qgs={264879},g={
-i(277116)}}),
+[2599]={{59.8,22.2}}},qgs={264879},qis={277116}}),
 q(97035,{coords={
 [2599]={{62.3,21.8}}},qgs={264941},sourceQuests={97034}}),
 q(97036,{coords={
@@ -43951,14 +43945,14 @@ q(95402,{coords={
 [2599]={{41.6,73.5}}},isWorldQuest=1,g={
 crit(113984,{achID=62880,id=4}),
 crit(115114,{achID=62887,id=14})}}),
-q(96400,{coords={
-[2621]={{68.6,22.2}}},isWorldQuest=1,g={
-crit(113981,{achID=62880,id=1}),
-crit(115111,{achID=62887,id=11})}}),
 q(95401,{coords={
 [2599]={{35.8,74.3}}},isWorldQuest=1,g={
 crit(113985,{achID=62880,id=5}),
 crit(115115,{achID=62887,id=15})}}),
+q(96400,{coords={
+[2621]={{68.6,22.2}}},isWorldQuest=1,g={
+crit(113981,{achID=62880,id=1}),
+crit(115111,{achID=62887,id=11})}}),
 q(96433,{coords={
 [2599]={{41.8,27}}},isWorldQuest=1}),
 q(95392,{coords={

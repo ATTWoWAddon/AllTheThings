@@ -5,7 +5,7 @@ createLocalizationString({
 	text = {
 		en = "Collected Things Trigger a Celebration",
 		de = "Gesammelte Dinge lösen eine Feierlichkeit aus",
-		es = "Coleccionar cosas dispara una Celebración",
+		es = "Recolectar cosas dispara una Celebración",
 		mx = "Coleccionar cosas activa una Celebración",
 		fr = "Les éléments collectés déclenchent une célébration",	-- TODO: verify it.
 		it = "Le Cose collezionate attivano una celebrazione",	-- TODO: verify it.

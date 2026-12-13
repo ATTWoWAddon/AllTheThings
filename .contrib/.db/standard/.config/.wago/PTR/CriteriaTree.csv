@@ -25601,7 +25601,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 35392,"Slave Watcher Crushto",35389,1,0,25035,0,0
 35393,"6.0 Dungeon - Iron Docks (Challenge)",0,0,4,0,0,0
 35394,"Fleshrender Nok'gar",35393,1,0,25108,0,0
-35395,"Enemy Forces",35393,983,9,0,4,0
 35396,,35395,15,0,26351,18,0
 35397,Auchindoun,0,0,4,0,0,0
 35398,"Vigilant Kaathar",35397,1,0,25102,0,0
@@ -65607,6 +65606,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 84679,"Tyrande found",84678,1,0,47819,0,2080
 84681,"Consuming Maws cleansed",83584,7,5,0,0,10240
 84975,,66990,14,0,48019,7,1
+84977,,66974,14,0,48019,7,1
 84682,"9.0 Dungeon - Sanguine Depths - Catacomb Dungeon (Normal)",0,0,4,0,0,0
 84683,"Kryxis the Voracious defeated",84682,1,0,47820,0,0
 84684,"Executor Tarvold defeated",84682,1,0,47821,1,0
@@ -65822,7 +65822,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 84972,,67022,14,0,48019,7,1
 84973,,67030,14,0,48019,7,1
 84974,,67038,14,0,48019,7,1
-84977,,66974,14,0,48019,7,1
 84978,,66966,14,0,48019,7,1
 84979,,66958,14,0,48019,7,1
 84980,,67006,14,0,48019,7,1
@@ -66055,6 +66054,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 85246,"9.0 Bastion - Level Up - 06 - Courage - 07b - Defeat Amarth - GJC",0,0,4,0,0,4096
 85247,"Amarth the Harvester defeated",85246,1,0,48156,0,0
 86091,,86062,0,0,48640,28,0
+86092,,86062,0,0,48641,29,0
 85248,"9.0 Bastion - Level Up - 06 - Courage - 07b - Defeat Xanzor - GJC",0,0,4,0,0,4096
 85249,"Nalthor the Rimebinder slain",85248,1,0,48157,0,0
 85255,"Apprentice Riding achievement",85254,1,0,48170,0,0
@@ -66680,7 +66680,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 86088,,86062,0,0,48637,25,0
 86089,,86062,0,0,48638,26,0
 86090,,86062,0,0,48639,27,0
-86092,,86062,0,0,48641,29,0
 86093,,86062,0,0,48642,30,0
 86094,,86062,0,0,48643,31,0
 86095,,86062,0,0,48644,32,0
@@ -124886,3 +124885,4 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 237573,"Silver medal or better earned",0,1,5,0,0,8193
 237689,"Complete World Quests in the Mantle Vault",0,3,5,0,0,4096
 238147,"Take the portal to Astalor's Sanctum",0,0,4,0,0,4096
+35395,"Enemy Forces",35393,908,9,0,4,0

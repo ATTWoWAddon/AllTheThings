@@ -224,10 +224,11 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			recipeID = 17261,	-- Bite [Rank 8]
 			rank = 8,
 			lvl = 56,
-			maps = { BLACKROCK_SPIRE, MOUNT_HYJAL },
+			maps = { BLACKROCK_SPIRE, MOUNT_HYJAL, WINTERSPRING },
 			crs = {
 				9696,	-- Bloodaxe Worg (Wolf, 56-57, Blackrock Spire)
 				249225,	-- Ghostfang Alpha (Wolf, 56-57, Mount Hyjal)
+				7446,	-- Rabid Shardtooth (Bear, 59, Winterspring)
 			},
 		},
 
@@ -436,7 +437,6 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 				14343,	-- Olm the Wise (Owl, 52, Felwood)
 				8301,	-- Clack the Reaver (Scorpid, 53, Blasted Lands)
 				7444,	-- Shardtooth Bear (Bear, 53-54, Winterspring)
-				7455,	-- Winterspring Owl (Owl, 54-56, Winterspring)
 				9695,	-- Deathlash Scorpid (Scorpid, 54-55, Burning Steppes)
 				1816,	-- Diseased Grizzly (Bear, 55-56, Western Plaguelands)
 			},
@@ -729,7 +729,6 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 				8600,	-- Plaguebat (Bat, 53-55, Eastern Plaguelands)
 				7455,	-- Winterspring Owl (Owl, 54-56, Winterspring)
 				2931,	-- Zaricotl (Carrion Bird, 55, Badlands)
-				7456,	-- Winterspring Screecher (Owl, 57-59, Winterspring)
 			},
 		},
 
@@ -1400,7 +1399,6 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			maps = { EASTERN_PLAGUELANDS, WINTERSPRING },
 			crs = {
 				8602,	-- Monstrous Plaguebat (Bat, 56-58, Eastern Plaguelands)
-				7456,	-- Winterspring Screecher (Owl, 57-59, Winterspring)
 			},
 		},
 
@@ -1537,6 +1535,7 @@ root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
 			maps = { MOUNT_HYJAL, WINTERSPRING },
 			crs = {
 				10806,	-- Ursius (Bear, 56, Winterspring)
+				7446,	-- Rabid Shardtooth (Bear, 59, Winterspring)
 				251199,	-- Head Scratcher (Bear, 60, Mount Hyjal)
 			},
 		},

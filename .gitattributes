@@ -22,8 +22,12 @@
 *.csproj    text eol=lf
 # C# source code
 *.cs        text eol=lf
-# text file
+# Text files
 *.text      text eol=crlf
+*.txt       text eol=lf
+# Preserve archived console output and the exact embedded license bytes.
+/.contrib/Harvesters/DBs/Compared_*.txt -text !eol
+/.contrib/src/MiniJSON/MiniJSON-LICENSE.txt -text !eol
 # xml file
 *.xml       text eol=crlf
 # Runtime XML
@@ -131,20 +135,15 @@ docs export-ignore
 /.luarc.json text eol=lf
 /.pkgmeta text eol=lf
 /.pre-commit-config.yaml text eol=lf
-/AGENTS.md text eol=lf
 /AllTheThings.toc text eol=lf
-/CLAUDE.md text eol=lf
 /LICENSE text eol=lf
 "/Link ATT to WoW.bat" text eol=crlf
 "/Link ATT to WoW.sh" text eol=lf
-/README.md text eol=lf
 /_config.yml text eol=lf
 /setup.cfg text eol=lf
 
-# Documentation
-/.contrib/Standard.md text eol=lf
-/docs/deprecated-wow-api-audit.md text eol=lf
-/docs/objectdb.md text eol=lf
+# Markdown documentation
+*.md text eol=lf
 
 # VS Code workspace configuration
 /.vscode/*.json text eol=lf
@@ -167,9 +166,6 @@ MiniJSON.cs text eol=crlf
 /.contrib/Harvesters/*.bat text eol=crlf
 /.contrib/Harvesters/DBs/*.bat text eol=crlf
 
-# DB sync documentation
-/.contrib/db-sync/README.md text eol=lf
-
 # Contributor tools
 /.contrib/.tools/Lua/*.js text eol=lf
 /.contrib/.tools/Lua/tests/*.cjs text eol=lf
@@ -178,8 +174,6 @@ MiniJSON.cs text eol=crlf
 /.contrib/.tools/Localization/*.py text eol=lf
 /.contrib/.tools/Localization/requirements.txt text eol=lf
 /.contrib/.tools/.wago.update.bat text eol=crlf
-/.contrib/.tools/README.md text eol=lf
-/.contrib/.tools/TOOLS_ROADMAP.md text eol=lf
 
 # Harvester source files
 "/.contrib/Harvesters/Database Harvester/*.py" text eol=lf

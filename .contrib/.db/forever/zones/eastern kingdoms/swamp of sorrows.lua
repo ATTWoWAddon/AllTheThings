@@ -732,7 +732,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 				},
 			}),
 			n(14448, {	-- Molt Thorn
-				isBounty = true,
 				coords = {
 					{ 42.0, 33.6, MAP.SWAMP_OF_SORROWS },
 					{ 32.4, 32.4, MAP.SWAMP_OF_SORROWS },

@@ -198,6 +198,10 @@ BuildMapData = function(cachedMapData, mapID)
 				isInInstance = nil
 			end
 			headerKeys = isInInstance and subGroupInstanceKeys or subGroupKeys;
+			-- outside of instances, Things of a dungeon or raid can go under this map's own headers instead of
+			-- Dungeons & Raids > the instance
+			local mergeInstances = not isInInstance and app.Settings:GetTooltipSetting("MiniList:MergeInstances")
+			local drHeaderID = mergeInstances and rawget(app.HeaderConstants, "DUNGEONS_AND_RAIDS")
 			local group, groupmapID, groupmaps
 			-- split search results by whether they represent the 'root' of the minilist or some other mapped content
 			for i=1,#results do
@@ -262,7 +266,9 @@ BuildMapData = function(cachedMapData, mapID)
 				-- Building the header chain for each mapped Thing
 				while nextParent do
 					headerID = nextParent.headerID
-					if headerID then
+					if mergeInstances and (nextParent.instanceID or (drHeaderID and headerID == drHeaderID)) then
+						-- skipped: no instance or Dungeons & Raids header for it
+					elseif headerID then
 						-- all Headers implicitly are allowed as visual headers in minilist unless explicitly ignored
 						if not ignoredHeaders[headerID] then
 							-- top-headers get special treatment in that they will become the topheader for the nesting
@@ -327,10 +333,26 @@ BuildMapData = function(cachedMapData, mapID)
 
 			-- Nest our external maps into a special header to reduce minilist header spam
 			if #externalMaps > 0 then
-				local externalMapHeader = app.CreateCustomHeader(app.HeaderConstants.REMOTE_ZONES, {external=true})
-				externalMapHeader.SortType = "Global";
-				NestObjects(externalMapHeader, externalMaps)
-				MergeObject(groups, externalMapHeader)
+				if app.Settings:GetTooltipSetting("MiniList:MergeRemoteZones") then
+					-- or merge what each external map holds into this map's own headers (Quests, Factions, ...)
+					local external, eg
+					for i=1,#externalMaps do
+						external = externalMaps[i]
+						eg = external.g
+						if eg and #eg > 0 then
+							for j=1,#eg do
+								MergeObject(groups, eg[j])
+							end
+						else
+							MergeObject(groups, external)
+						end
+					end
+				else
+					local externalMapHeader = app.CreateCustomHeader(app.HeaderConstants.REMOTE_ZONES, {external=true})
+					externalMapHeader.SortType = "Global";
+					NestObjects(externalMapHeader, externalMaps)
+					MergeObject(groups, externalMapHeader)
+				end
 			end
 
 			if #rootGroups == 0 then

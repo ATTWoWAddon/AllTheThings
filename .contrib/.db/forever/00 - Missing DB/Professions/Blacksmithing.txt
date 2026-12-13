@@ -36,7 +36,6 @@ r(24139),	-- Darksoul Breastplate
 r(24140),	-- Darksoul Leggings
 r(24141),	-- Darksoul Shoulders
 r(24399),	-- Dark Iron Boots
-r(24912),	-- Darkrune Gauntlets
 r(24913),	-- Darkrune Helm
 r(24914),	-- Darkrune Breastplate
 r(27585),	-- Heavy Obsidian Belt
@@ -46,8 +45,6 @@ r(27588),	-- Light Obsidian Belt
 r(27589),	-- Black Grasp of the Destroyer
 r(27590),	-- Obsidian Mail Tunic
 r(27829),	-- Titanic Leggings
-r(27830),	-- Persuader
-r(27832),	-- Sageblade
 r(28242),	-- Icebane Breastplate
 r(28243),	-- Icebane Gauntlets
 r(28244),	-- Icebane Bracers

@@ -28,7 +28,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 		n(FACTIONS, {
 			faction(471, {	-- Wildhammer Clan
 				description =
-					"This faction gets removed completely with the TBC prepatch, so grinding this to Exalted makes no sense.\n\nYou can grind to 11999/12000 by just killing trolls and then you can *technically* grind to Exalted by turning in Troll Necklaces at a rate of 2 Reputation per 5 necklaces, but rather than encourage you to totally waste your life on a Reputation that gets ultimately removed from the game after the season is over, I'll artificially cap the goal in ATT to Revered.\n\nGodspeed.",
+					"Only Dwarves can earn this reputation in Forever; other Alliance races can turn in the Troll Necklace Bounty but get no reputation.\n\nYou can grind to 11999/12000 by just killing trolls and then you can *technically* grind to Exalted by turning in Troll Necklaces at a rate of 2 Reputation per 5 necklaces, so ATT caps the goal at Revered.\n\nGodspeed.",
 				minReputation = { 471, REVERED },	-- Wildhammer Clan, Revered.
 				OnTooltip = [[function(t, tooltipInfo)
 					local reputation = t.reputation;
@@ -46,7 +46,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 						end
 					end
 				end]],
-				races = ALLIANCE_ONLY,
+				races = { DWARF },
 			}),
 		}),
 		n(FLIGHT_PATHS, {
@@ -684,9 +684,25 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 			q(2933, {	-- Venom Bottles
 				providers = {
 					{ "o", 142702 },	-- Venom Bottle
-					{ "i", 9321 },	-- Venom Bottle
+					{ "o", 142703 },	-- Venom Bottle
+					{ "o", 142704 },	-- Venom Bottle
+					{ "o", 142705 },	-- Venom Bottle
+					{ "o", 142706 },	-- Venom Bottle
+					{ "o", 142707 },	-- Venom Bottle
+					{ "o", 142708 },	-- Venom Bottle
+					{ "o", 142709 },	-- Venom Bottle
+					{ "o", 142710 },	-- Venom Bottle
+					{ "o", 142711 },	-- Venom Bottle
+					{ "o", 142712 },	-- Venom Bottle
+					{ "o", 142713 },	-- Venom Bottle
+					{ "o", 142714 },	-- Venom Bottle
+					{ "i",   9321 },	-- Venom Bottle
 				},
-				coord = { 23.6, 58.7, MAP.THE_HINTERLANDS },
+				coords = {
+					{ 22.9, 57.8, MAP.THE_HINTERLANDS },
+					{ 23.6, 58.7, MAP.THE_HINTERLANDS },
+					{ 31.6, 57.8, MAP.THE_HINTERLANDS },
+				},
 				maps = { MAP.HILLSBRAD_FOOTHILLS },
 				races = HORDE_ONLY,
 				lvl = 40,
@@ -712,7 +728,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 				lvl = 44,
 				groups = {
 					objective(1, {	-- 0/1 Slagtree's Lost Tools
-						provider = { "i", 19033 },	-- Slagtree's Lost Tools
+						providers = {
+							{ "i", 19033 },	-- Slagtree's Lost Tools
+							{ "o", 179908 },	-- Slagtree's Lost Tools
+						},
 						coords = {
 							{ 53.3, 38.8, MAP.THE_HINTERLANDS },
 							{ 57.5, 42.6, MAP.THE_HINTERLANDS },
@@ -749,6 +768,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Ti'ik's Head
 						provider = { "i", 279913 },	-- Ti'ik's Head
+						coord = { 24.6, 65.5, MAP.THE_HINTERLANDS },
+						cr = 270772,	-- Witch Doctor Ti'ik
 					}),
 					i(281298),	-- Ti'ik's Tattered Trousers
 					i(281299),	-- Profane Ritual Robes
@@ -835,12 +856,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 				},
 			}),
 			n(8211, {	-- Old Cliff Jumper
-				isBounty = true,
 				coords = {
 					{ 17.0, 54.6, MAP.THE_HINTERLANDS },
 					{ 19.0, 50.6, MAP.THE_HINTERLANDS },
 					{ 30.6, 49.4, MAP.THE_HINTERLANDS },
 					{ 22.6, 52.4, MAP.THE_HINTERLANDS },
+				},
+				groups = {
+					i(284040, {	-- Cliff Jumpers
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(8210, {	-- Razortalon

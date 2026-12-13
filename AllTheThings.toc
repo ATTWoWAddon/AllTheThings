@@ -3,7 +3,7 @@
 ## Name: AllTheThings
 ## Author: Crieve
 ## Version: @project-version@
-## Interface: 11509, 16001, 20506, 30405, 38002, 40402, 50504, 120105, 120107, 120200
+## Interface: 11509, 16001, 20506, 38002, 50504, 120107, 120200
 ## X-Wago-ID: yQKyY5K7
 ## X-Curse-Project-ID: 267285
 ## Category-enUS: Collections

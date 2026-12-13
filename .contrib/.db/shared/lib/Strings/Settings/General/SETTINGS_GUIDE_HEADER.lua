@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Looking for a setting?",
 		de = "Suchst du eine Einstellung?",	-- TODO: verify it.
-		es = "¿Buscas un ajuste?",	-- TODO: verify it.
-		mx = "¿Buscas una opción?",	-- TODO: verify it.
+		es = "¿Buscas un ajuste?",
+		mx = "¿Buscas una opción?",
 		fr = "Vous cherchez un paramètre ?",	-- TODO: verify it.
 		it = "Cerchi un'impostazione?",	-- TODO: verify it.
 		ko = "설정을 찾고 계신가요?",	-- TODO: verify it.

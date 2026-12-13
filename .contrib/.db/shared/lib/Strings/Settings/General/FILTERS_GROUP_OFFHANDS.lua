@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Off-Hands",
 		de = "Schildhand",	-- TODO: verify it.
-		es = "Manos izquierdas",	-- TODO: verify it.
-		mx = "Manos secundarias",	-- TODO: verify it.
+		es = "Manos izquierdas",
+		mx = "Manos izquierdas",
 		fr = "Main gauche",	-- TODO: verify it.
 		it = "Mano secondaria",	-- TODO: verify it.
 		ko = "보조장비",	-- TODO: verify it.

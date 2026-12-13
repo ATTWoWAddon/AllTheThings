@@ -191,8 +191,10 @@ else
 				if searchResults and #searchResults > 0 then
 					local located;
 					for _,searchResult in ipairs(searchResults) do
-						if searchResult.coords then
-							if searchResult.coords[mapID] then return objectID; end
+						-- An objective's object is placed by its quest's coords (the Parser drops maps those coords cover)
+						local relativeCoords = GetRelativeValue(searchResult, "coords");
+						if relativeCoords then
+							if relativeCoords[mapID] then return objectID; end
 							located = true;
 						end
 						local relativeMapID = GetRelativeValue(searchResult, "mapID");
@@ -787,6 +789,10 @@ local function ClearTooltip(tooltip)
 	-- app.PrintDebug("Clear Tooltip",SafeGetName(tooltip));
 	tooltip.AllTheThingsProcessing = nil;
 	tooltip.ATT_AttachComplete = nil;
+	-- (what it showed before: a Currency still being put together is redrawn only while the tooltip shows it,
+	-- see RerenderCurrency, and a tooltip for an Item link doesn't set these)
+	tooltip.ATT_SearchField = nil;
+	tooltip.ATT_SearchID = nil;
 end
 local function ReshowGametooltip(tt)
 	tt = tt or GameTooltip

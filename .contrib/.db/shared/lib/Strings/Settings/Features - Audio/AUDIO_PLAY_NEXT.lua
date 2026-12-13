@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Play Next",
 		de = "Nächsten abspielen",	-- TODO: verify it.
-		es = "Reproducir siguiente",	-- TODO: verify it.
-		mx = "Reproducir siguiente",	-- TODO: verify it.
+		es = "Reproducir siguiente",
+		mx = "Reproducir siguiente",
 		fr = "Jouer le suivant",	-- TODO: verify it.
 		it = "Riproduci il successivo",	-- TODO: verify it.
 		ko = "다음 재생",	-- TODO: verify it.

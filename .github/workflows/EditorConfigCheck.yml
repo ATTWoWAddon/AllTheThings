@@ -75,6 +75,12 @@ jobs:
         run: |
           & ./.github/scripts/Check-EditorConfig.ps1 -Group documentation -VerboseChecker
 
+      - name: Check plain-text files
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        shell: pwsh
+        run: |
+          & ./.github/scripts/Check-EditorConfig.ps1 -Group text-files -VerboseChecker
+
       - name: Check root package metadata
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         shell: pwsh

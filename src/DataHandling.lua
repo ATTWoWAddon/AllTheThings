@@ -298,8 +298,11 @@ local function UpdateGroup(group, parent)
 
 		-- Increment the parent group's totals if the group is not ignored for sources
 		if parent and not group.sourceIgnored then
-			parent.total = parent.total + group.total
-			parent.progress = parent.progress + group.progress
+			-- (a group can show its own progress without adding it to its parent's, e.g. a popout's Quest Chain)
+			if not group.skipParentTotal then
+				parent.total = parent.total + group.total
+				parent.progress = parent.progress + group.progress
+			end
 			parent.costTotal = parent.costTotal + group.costTotal
 			parent.upgradeTotal = parent.upgradeTotal + group.upgradeTotal
 		-- else
@@ -465,6 +468,9 @@ local function AdjustParentProgress(group, progChange, totalChange, costChange, 
 	if not parent then return end
 
 	-- app.PrintDebug("APP:",parent.progress,progChange,parent.total,totalChange,costChange,upgradeChange,app:SearchLink(parent))
+	if group.skipParentTotal then
+		totalChange, progChange = 0, 0
+	end
 	parent.total = parent.total + totalChange
 	parent.progress = parent.progress + progChange
 	parent.costTotal = parent.costTotal + costChange

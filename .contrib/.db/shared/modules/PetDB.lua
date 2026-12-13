@@ -1160,6 +1160,7 @@ i(13343, 0);		-- Pet Stone
 --   FOREVER   --
 -----------------
 i(268503, 57);		-- Azure Whelpling
+i(285354, 5179);	-- Azurky
 i(282047, 5162);	-- Baby Crocolisk
 i(276275, 5094);	-- Bitter Baitling
 i(268502, 1563);	-- Bronze Whelpling
@@ -1180,6 +1181,7 @@ i(280697, 5151);	-- Plagued Cockroach
 i(277508, 5121);	-- Prairie Wolf Pup
 i(280795, 5155);	-- Red Ground Squirrel
 i(280347, 5135);	-- Shadowgale Squirrel
+i(282291, 5163);	-- Shen'dorei Wisp
 i(277714, 5122);	-- Spectral Bear Cub
 i(284176, 5172);	-- Tallstrider Hatchling
 i(280699, 5152);	-- Undercity Cockroach
@@ -4786,6 +4788,7 @@ i(288753, 5204);	-- Cerulean Rockborer
 i(289561, 5209);	-- Cragmore
 i(286557, 5182);	-- Crush
 i(288955, 5205);	-- Emerald Rockflayer
+i(293297, 5216);	-- Frost Drake Pet
 i(284598, 5175);	-- Glimmerwing
 i(277141, 5109);	-- Ke-Ai
 i(287424, 5193);	-- Lost Ramolith

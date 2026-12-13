@@ -2,6 +2,21 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+ExportDB.OnTooltipDB.ForBarkskinBurrow = [[~function(t, tooltipInfo)
+	local reputation = t.reputation;
+	if reputation < 42000 then
+		local addRepInfo = _.Modules.FactionData.AddReputationTooltipInfo;
+		if reputation < ]] .. (REVERED - 1) .. [[ then
+			addRepInfo(tooltipInfo, reputation, "Kill Deadwood Furbolgs (Stops at Revered)", 5, ]] .. (REVERED - 1) .. [[);
+		end
+		local repPer, remainingTurnIns = addRepInfo(tooltipInfo, reputation, "Turn in Deadwood Tribal Beads (x8) to Brerufa", 150, 42000);
+		local remaining = (remainingTurnIns * 8) - ]] .. WOWAPI_GetItemCount(263439) .. [[;
+		if remaining > 0 then
+			tooltipInfo[#tooltipInfo+1] = { left = "You need " .. remaining .. " more beads for Exalted.", r = 1, g = 1, b = 0 }
+		end
+	end
+end]];
+
 maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 	lore = "Threats both old and new stalk the slopes of the mountain, eager to claim its power and destroy anyone daring enough to get in their way.",
 	timeline = { TIMELINE.ADDED_1_60_1 },
@@ -13,9 +28,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 		n(FACTIONS, {
 			faction(FACTION_BARKSKIN_BURROW, {	-- Barkskin Burrow
 				icon = 136097,
-			}),
-			faction(FACTION_FOREVER_GUARDIANS_OF_HYJAL, {	-- Guardians of Hyjal
-				icon = 456570,
+				OnTooltip = [[_.OnTooltipDB.ForBarkskinBurrow]],
 			}),
 		}),
 		explorationHeader({
@@ -83,7 +96,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 The Jewel of the Horizon
-						provider = { "i", 272974 },	-- The Jewel of the Horizon
+						providers = {
+							{ "i", 272974 },	-- The Jewel of the Horizon
+							{ "o", 650219 },	-- The Jewel of the Horizon
+						},
+						coord = { 47.7, 59.4, MAP.MOUNT_HYJAL },
 					}),
 				},
 			}),
@@ -100,16 +117,23 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(96435, {	-- A Fitting End
+				sourceQuests = {
+					95379,	-- A Revenge So Sweet
+					95378,	-- The Hydra's Head
+				},
 				qg = 263757,	-- Felflick
-				qi = 273296,	-- Bag of Ashen Warlock Bones (PQI!)
 				coord = { 49.4, 77.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Warlock Bones Thrown on Slime Altar
+					objective(1, {	-- 0/1 Warlock Bones Thrown on Slime Altar
+						provider = { "i", 273296 },	-- Bag of Ashen Warlock Bones
+						coord = { 40.7, 80.3, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(95380, {	-- A Prolific Source
+				sourceQuest = 95317,	-- Notation, Notation, Notation
 				qg = 257753,	-- Curious Crow
 				coord = { 48.2, 85.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -117,6 +141,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/8 Fel-Slime Ooze
 						provider = { "i", 273008 },	-- Fel-Slime Ooze
+						cr = 243509,	-- Noxious Slime
 					}),
 				},
 			}),
@@ -145,6 +170,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(95379, {	-- A Revenge So Sweet
+				sourceQuest = 95319,	-- Crystalline Collection
 				qg = 263757,	-- Felflick
 				qi = 274414,	-- Pristine Fel-Slime Crystal (PQI!)
 				coord = { 49.4, 77.2, MAP.MOUNT_HYJAL },
@@ -160,7 +186,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				sourceQuest = 96494,	-- Gathering Storm
 				qg = 249234,	-- Johun \"Punchy\" Dillas
 				qi = 274725,	-- Blackthorne Documents (PQI!)
-				coord = { 43.8, 37.8, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 43.7, 36.2, MAP.MOUNT_HYJAL },
+					{ 43.8, 37.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 54,
@@ -172,7 +201,16 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 57,
 				groups = {
 					objective(1, {	-- 0/18 Thorn Seed
-						provider = { "i", 263227 },	-- Thorn Seed
+						providers = {
+							{ "i", 263227 },	-- Thorn Seed
+							{ "o", 617435 },	-- Thorn Bush
+						},
+						coords = {
+							{ 71.8, 38.4, MAP.MOUNT_HYJAL },
+							{ 72.1, 42.4, MAP.MOUNT_HYJAL },
+							{ 75.8, 40.8, MAP.MOUNT_HYJAL },
+							{ 77.3, 36.9, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -195,6 +233,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				qg = 256222,	-- Ketharas
 				qi = 272925,	-- Ketharas' Note (PQI!)
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
+				maps = { MAP.MOONGLADE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 			}),
@@ -219,6 +258,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(90487, {	-- Ancient Allies
+				sourceQuest = 95611,	-- Rites of Respect
 				qg = 256222,	-- Ketharas
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -242,7 +282,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(92015, {	-- Area Denial Skunks
 				qg = 249234,	-- Johun \"Punchy\" Dillas
-				coord = { 43.8, 37.8, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 43.7, 36.2, MAP.MOUNT_HYJAL },
+					{ 43.8, 37.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 54,
@@ -264,14 +307,21 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Azgalor's Ashes
-						provider = { "i", 253239 },	-- Azgalor's Ashes
+						providers = {
+							{ "i", 253239 },	-- Azgalor's Ashes
+							{ "o", 650227 },	-- Azgalor's Remains
+						},
+						coord = { 49.3, 34.3, MAP.MOUNT_HYJAL },
 					}),
 				},
 			}),
 			q(92593, {	-- Avalanche of Corruption
 				sourceQuest = 96992,	-- Resupply
 				qg = 249234,	-- Johun \"Punchy\" Dillas
-				coord = { 43.8, 37.8, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 43.7, 36.2, MAP.MOUNT_HYJAL },
+					{ 43.8, 37.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 54,
@@ -303,9 +353,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(1),	-- 0/1 Ghansurok baited with Nightsaber meat
 					objective(2, {	-- 0/1 Venom-dripping Heart
 						provider = { "i", 274162 },	-- Venom-dripping Heart
+						cr = 264867,	-- Ghansurok
 					}),
 					objective(3, {	-- 0/1 Tender Nightsaber Haunch
 						provider = { "i", 274151 },	-- Tender Nightsaber Haunch
+						cr = 249493,	-- Nightsaber Guardian
 					}),
 					i(275708),	-- Ghansurok Hide Tunic
 					i(275711),	-- Chimaera Wing Cape
@@ -323,14 +375,23 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(91770, {	-- Bark Bite
+				sourceQuests = {
+					91755,	-- Leaves to Ligatures
+					91754,	-- Rub Some Dirt In It
+				},
 				qg = 248367,	-- Hyacinth
-				qi = 247963,	-- Herbal Soil Poultice (PQI!)
 				coord = { 54.0, 84.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				sym = {{ "select", "itemID", 14530 }},	-- Heavy Runecloth Bandage
 				groups = {
-					objective(1),	-- 0/1 Fraxinus soothed
+					objective(1, {	-- 0/1 Fraxinus soothed
+						providers = {
+							{ "n", 248366 },	-- Fraxinus
+							{ "i", 247963 },	-- Herbal Soil Poultice
+						},
+						coord = { 53.7, 84.3, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(93825, {	-- Barkbound Blessings
@@ -340,7 +401,20 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/12 Moonveil Moss
-						provider = { "i", 262802 },	-- Moonveil Moss
+						providers = {
+							{ "i", 262802 },	-- Moonveil Moss
+							{ "o", 617262 },	-- Moonveil Moss
+						},
+						coords = {
+							{ 12.9, 55.5, MAP.MOUNT_HYJAL },
+							{ 14.3, 46.4, MAP.MOUNT_HYJAL },
+							{ 15.9, 60.7, MAP.MOUNT_HYJAL },
+							{ 16.0, 51.7, MAP.MOUNT_HYJAL },
+							{ 18.1, 65.4, MAP.MOUNT_HYJAL },
+							{ 20.1, 70.0, MAP.MOUNT_HYJAL },
+							{ 22.1, 65.0, MAP.MOUNT_HYJAL },
+							{ 24.4, 69.3, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -358,6 +432,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Deadwood Key
 						provider = { "i", 272936 },	-- Deadwood Key
+						cr = 259874,	-- Deadwood Warden
 					}),
 				},
 			}),
@@ -413,6 +488,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					}),
 					objective(2, {	-- 0/1 Blackthorne Intelligence
 						provider = { "i", 273772 },	-- Blackthorne Intelligence
+						cr = 264508,	-- Blackthorne Courier
 					}),
 				},
 			}),
@@ -422,8 +498,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
 				groups = {
-					objective(1),	-- 0/1 South Bonfire lit
-					objective(2),	-- 0/1 Southeast Bonfire lit
+					objective(1, {	-- 0/1 South Bonfire lit
+						provider = { "o", 656668 },	-- South Bonfire
+						coord = { 49.1, 36.2, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Southeast Bonfire lit
+						provider = { "o", 656669 },	-- Southeast Bonfire
+						coord = { 54.8, 39.8, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(92449, {	-- Blight No More [A]
@@ -462,7 +544,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				sourceQuest = 97009,	-- Maerion's Misery
 				qg = 267097,	-- Maerion Thaelemaches
 				qi = 276145,	-- Explosive Runeshard (PQI!)
-				coord = { 53.4, 33.4, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 53.4, 33.4, MAP.MOUNT_HYJAL },
+					{ 63.2, 25.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
 				groups = {
@@ -477,7 +562,16 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/20 Sun-Bleached Bone
-						provider = { "i", 275927 },	-- Sun-Bleached Bone
+						providers = {
+							{ "i", 275927 },	-- Sun-Bleached Bone
+							{ "o", 656518 },	-- Sun-Bleached Bonepile
+						},
+						coords = {
+							{ 22.4, 56.9, MAP.MOUNT_HYJAL },
+							{ 22.6, 48.3, MAP.MOUNT_HYJAL },
+							{ 23.6, 52.3, MAP.MOUNT_HYJAL },
+							{ 26.3, 55.9, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -489,7 +583,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Sturdy Tree Branch
-						provider = { "i", 274617 },	-- Sturdy Tree Branch
+						providers = {
+							{ "i", 274617 },	-- Sturdy Tree Branch
+							{ "o", 653120 },	-- Sturdy Tree Branch
+						},
+						coord = { 24.8, 77.4, MAP.MOUNT_HYJAL },
 					}),
 				},
 			}),
@@ -501,6 +599,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/6 Burrow Beetle Bits
 						provider = { "i", 262803 },	-- Burrow Beetle Bits
+						cr = 256714,	-- Burrow Beetle
 					}),
 					i(18253),	-- Major Rejuvenation Potion
 				},
@@ -519,6 +618,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Broken Frond of Celastrus
 						provider = { "i", 282028 },	-- Broken Frond of Celastrus
+						coord = { 65.5, 74.1, MAP.MOUNT_HYJAL },
+						cr = 249051,	-- Celastrus the Bitter
 					}),
 					i(274265),	-- Brush Cutter
 					i(274270),	-- Weed Whacker
@@ -540,9 +641,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/5 Grand Hippogryph Feather
 						provider = { "i", 274287 },	-- Grand Hippogryph Feather
+						cr = 249491,	-- Mountain Squallclimber
 					}),
 					objective(2, {	-- 0/3 Oily Chimaera Hair
 						provider = { "i", 274288 },	-- Oily Chimaera Hair
+						cr = 249490,	-- Wildbreath Chimaerok
 					}),
 				},
 			}),
@@ -568,7 +671,12 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						},
 						coord = { 13.5, 44.3, MAP.MOUNT_HYJAL },
 					}),
-					i(274956),	-- Wild Chicken Egg (PET!)
+					o(654504, {	-- Wild Chicken Egg
+						coord = { 14.3, 51.6, MAP.MOUNT_HYJAL },
+						groups = {
+							i(274956),	-- Wild Chicken Egg (PET!)
+						},
+					}),
 				},
 			}),
 			q(93383, {	-- Contents Under Pressure
@@ -602,10 +710,25 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/8 Fel-Slime Crystal
-						provider = { "i", 274412 },	-- Fel-Slime Crystal
+						providers = {
+							{ "i", 274412 },	-- Fel-Slime Crystal
+							{ "o", 637622 },	-- Crystallized Fel-Slime
+						},
+						coords = {
+							{ 40.8, 80.4, MAP.MOUNT_HYJAL },
+							{ 42.5, 72.3, MAP.MOUNT_HYJAL },
+							{ 43.4, 84.1, MAP.MOUNT_HYJAL },
+							{ 43.9, 76.5, MAP.MOUNT_HYJAL },
+							{ 47.1, 74.0, MAP.MOUNT_HYJAL },
+							{ 48.0, 82.4, MAP.MOUNT_HYJAL },
+						},
 					}),
 					objective(2, {	-- 0/1 Pristine Fel-Slime Crystal
-						provider = { "i", 268990 },	-- Pristine Fel-Slime Crystal
+						providers = {
+							{ "i", 268990 },	-- Pristine Fel-Slime Crystal
+							{ "o", 652442 },	-- Pristine Crystallized Fel-Slime
+						},
+						coord = { 48.0, 82.5, MAP.MOUNT_HYJAL },
 					}),
 				},
 			}),
@@ -648,6 +771,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					}),
 					objective(2, {	-- 0/1 Broken Staff
 						provider = { "i", 268507 },	-- Broken Staff
+						cr = 259875,	-- Chieftain Deeproar
 					}),
 					i(275291),	-- Staff of the Deeproar
 					i(275293),	-- Barkskin Scepter
@@ -663,6 +787,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Ring of the Fallen Soldier
 						provider = { "i", 273642 },	-- Ring of the Fallen Soldier
+						crs = {
+							249228,	-- Fleshflay Ravener
+							267125,	-- Fleshflayer Ravener
+						},
 					}),
 				},
 			}),
@@ -726,6 +854,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/8 Watcher's Eye
 						provider = { "i", 273322 },	-- Watcher's Eye
+						cr = 249237,	-- Eternal Sentry
 					}),
 				},
 			}),
@@ -744,7 +873,21 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/9 Hyjal Owl Feather
-						provider = { "i", 253341 },	-- Hyjal Owl Feather
+						providers = {
+							{ "i", 253341 },	-- Hyjal Owl Feather
+							{ "o", 577746 },	-- Hyjal Owl Nest
+						},
+						crs = {
+							249053,	-- Hyjal Owl
+							261914,	-- Tainted Hyjal Owl
+						},
+						coords = {
+							{ 21.9, 72.9, MAP.MOUNT_HYJAL },
+							{ 29.0, 81.0, MAP.MOUNT_HYJAL },
+							{ 33.2, 70.4, MAP.MOUNT_HYJAL },
+							{ 33.9, 77.9, MAP.MOUNT_HYJAL },
+							{ 34.4, 82.8, MAP.MOUNT_HYJAL },
+						},
 					}),
 					i(275439),	-- Blunderflame Bone Bow
 				},
@@ -757,7 +900,21 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/9 Hyjal Owl Feather
-						provider = { "i", 253341 },	-- Hyjal Owl Feather
+						providers = {
+							{ "i", 253341 },	-- Hyjal Owl Feather
+							{ "o", 577746 },	-- Hyjal Owl Nest
+						},
+						crs = {
+							249053,	-- Hyjal Owl
+							261914,	-- Tainted Hyjal Owl
+						},
+						coords = {
+							{ 21.9, 72.9, MAP.MOUNT_HYJAL },
+							{ 29.0, 81.0, MAP.MOUNT_HYJAL },
+							{ 33.2, 70.4, MAP.MOUNT_HYJAL },
+							{ 33.9, 77.9, MAP.MOUNT_HYJAL },
+							{ 34.4, 82.8, MAP.MOUNT_HYJAL },
+						},
 					}),
 					i(275441),	-- Cremation Longbow
 				},
@@ -768,7 +925,15 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 55,
 				groups = {
-					objective(1),	-- 0/6 Corrupted Growth
+					objective(1, {	-- 0/6 Corrupted Growth
+						provider = { "o", 651430 },	-- Corrupted Growth
+						coords = {
+							{ 44.9, 59.4, MAP.MOUNT_HYJAL },
+							{ 48.4, 56.2, MAP.MOUNT_HYJAL },
+							{ 49.4, 59.2, MAP.MOUNT_HYJAL },
+							{ 50.8, 60.3, MAP.MOUNT_HYJAL },
+						},
+					}),
 				},
 			}),
 			q(92591, {	-- Final Death [A]
@@ -781,6 +946,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Reanimator's Amulet
 						provider = { "i", 268573 },	-- Reanimator's Amulet
+						cr = 260148,	-- Scourge Reanimator
 					}),
 					i(275347),	-- Lichbane
 				},
@@ -795,11 +961,13 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Reanimator's Amulet
 						provider = { "i", 268573 },	-- Reanimator's Amulet
+						cr = 260148,	-- Scourge Reanimator
 					}),
 					i(275347),	-- Lichbane
 				},
 			}),
 			q(95766, {	-- Fine Feathered Friend
+				sourceQuest = 91770,	-- Bark Bite
 				qg = 248366,	-- Fraxinus
 				coord = { 53.6, 84.4, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -813,10 +981,28 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Horde Flag
-						provider = { "i", 253249 },	-- Horde Flag
+						providers = {
+							{ "i", 253249 },	-- Horde Flag
+							{ "o", 577731 },	-- Horde Flag
+						},
+						coords = {
+							{ 49.4, 31.5, MAP.MOUNT_HYJAL },
+							{ 49.7, 37.1, MAP.MOUNT_HYJAL },
+							{ 49.8, 31.8, MAP.MOUNT_HYJAL },
+							{ 53.1, 33.9, MAP.MOUNT_HYJAL },
+							{ 59.3, 40.8, MAP.MOUNT_HYJAL },
+						},
 					}),
 					objective(2, {	-- 0/3 Scrap of Horde Heraldry
 						provider = { "i", 274949 },	-- Scrap of Horde Heraldry
+						crs = {
+							249229,	-- Felguard Sentinel
+							249236,	-- Doomguard
+							252457,	-- Mazzogore
+							255183,	-- Jezerelle the Swaying
+							263394,	-- Bethra'zel
+							267439,	-- Doomguard Xarkul
+						},
 					}),
 					i(275742),	-- Demonbane Blade
 					i(287077),	-- Demonbane Knife
@@ -825,13 +1011,20 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(92014, {	-- Fox Hole
 				sourceQuest = 92015,	-- Area Denial Skunks
 				qg = 249234,	-- Johun \"Punchy\" Dillas
-				coord = { 43.8, 37.8, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 43.7, 36.2, MAP.MOUNT_HYJAL },
+					{ 43.8, 37.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/9 Rustleaf Fox Tail
 						provider = { "i", 274586 },	-- Rustleaf Fox Tail
+						crs = {
+							249474,	-- Rustleaf Fox
+							252864,	-- Rustleaf Fox
+						},
 					}),
 					i(275633),	-- Foxtail Ward
 				},
@@ -839,7 +1032,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(96494, {	-- Gathering Storm
 				sourceQuest = 92593,	-- Avalanche of Corruption
 				qg = 249234,	-- Johun \"Punchy\" Dillas
-				coord = { 43.8, 37.8, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 43.7, 36.2, MAP.MOUNT_HYJAL },
+					{ 43.8, 37.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 54,
@@ -859,6 +1055,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Hailspite Frostmoss
 						provider = { "i", 278091 },	-- Hailspite Frostmoss
+						cr = 269213,	-- Hailspite
 					}),
 					i(281279),	-- Hailgiant's Fists
 					i(281280),	-- Mountain Climbers
@@ -875,6 +1072,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Head Scratcher's Scratchers
 						provider = { "i", 251781 },	-- Head Scratcher's Scratchers
+						cr = 251199,	-- Head Scratcher
 					}),
 					i(281586),	-- Elderwild Construction Hammer
 					i(281587),	-- Greatflank Flayer
@@ -888,6 +1086,38 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 			}),
+			q(99025, {	-- Heart of Flesh, Heart of Stone (Sentinel)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Direhorn Matriarch's Heart
+						provider = { "i", 285951 },	-- Direhorn Matriarch's Heart
+					}),
+					objective(2, {	-- 0/1 Stone Heart of the Watcher
+						provider = { "i", 285952 },	-- Stone Heart of the Watcher
+					}),
+					objective(3, {	-- 0/1 Corrupted Chestguard of the Sentinel
+						provider = { "i", 279025 },	-- Corrupted Chestguard of the Sentinel
+					}),
+				},
+			}),
+			q(99020, {	-- Heart of Flesh, Heart of Stone (Warden)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Direhorn Matriarch's Heart
+						provider = { "i", 285951 },	-- Direhorn Matriarch's Heart
+					}),
+					objective(2, {	-- 0/1 Stone Heart of the Watcher
+						provider = { "i", 285952 },	-- Stone Heart of the Watcher
+					}),
+					objective(3, {	-- 0/1 Corrupted Chestguard of the Warden
+						provider = { "i", 279024 },	-- Corrupted Chestguard of the Warden
+					}),
+				},
+			}),
 			q(96616, {	-- Herbs for the Bruised and Weary
 				qg = 244512,	-- Ortak Lomgok
 				coord = { 13.0, 52.8, MAP.MOUNT_HYJAL },
@@ -896,7 +1126,17 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/12 Hyjal Silphium
-						provider = { "i", 274979 },	-- Hyjal Silphium
+						providers = {
+							{ "i", 274979 },	-- Hyjal Silphium
+							{ "o", 654624 },	-- Hyjal Silphium
+						},
+						coords = {
+							{ 27.4, 43.8, MAP.MOUNT_HYJAL },
+							{ 31.4, 45.3, MAP.MOUNT_HYJAL },
+							{ 32.4, 41.0, MAP.MOUNT_HYJAL },
+							{ 33.4, 50.2, MAP.MOUNT_HYJAL },
+							{ 37.3, 46.2, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -906,7 +1146,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/10 Dried Hanging Herbs
+					objective(1, {	-- 0/10 Dried Hanging Herbs
+						provider = { "o", 617129 },	-- Dried Hanging Herbs
+						coord = { 20.5, 78.6, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(92147, {	-- Highfeather Helper
@@ -917,6 +1160,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/18 Wormwing Pinfeather
 						provider = { "i", 268997 },	-- Wormwing Pinfeather
+						crs = {
+							249220,	-- Wormwing Harpy
+							249221,	-- Wormwing Windwitch
+							249222,	-- Wormwing Ambusher
+							249223,	-- Wormwing Fledgling
+							260826,	-- Zarrat Wormwing
+							249473,	-- Sarinnia Wormwing
+						},
 					}),
 				},
 			}),
@@ -927,7 +1178,20 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/12 Hyjal Owl Egg
-						provider = { "i", 269920 },	-- Hyjal Owl Egg
+						providers = {
+							{ "i", 269920 },	-- Hyjal Owl Egg
+							{ "o", 644820 },	-- Hyjal Owl Egg
+						},
+						coords = {
+							{ 58.7, 75.6, MAP.MOUNT_HYJAL },
+							{ 60.5, 79.5, MAP.MOUNT_HYJAL },
+							{ 64.4, 80.5, MAP.MOUNT_HYJAL },
+							{ 66.9, 71.0, MAP.MOUNT_HYJAL },
+							{ 67.2, 85.0, MAP.MOUNT_HYJAL },
+							{ 69.0, 79.8, MAP.MOUNT_HYJAL },
+							{ 71.6, 83.5, MAP.MOUNT_HYJAL },
+							{ 71.8, 74.4, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -1010,6 +1274,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/12 Verdant Leaves
 						provider = { "i", 247892 },	-- Verdant Leaves
+						cr = 248395,	-- Tainted Shrubbery
 					}),
 				},
 			}),
@@ -1024,12 +1289,16 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(97009, {	-- Maerion's Misery
 				qg = 267097,	-- Maerion Thaelemaches
-				coord = { 53.4, 33.4, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 53.4, 33.4, MAP.MOUNT_HYJAL },
+					{ 63.2, 25.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
 				groups = {
 					objective(1, {	-- 0/12 Felhound Spike
 						provider = { "i", 276100 },	-- Felhound Spike
+						cr = 249230,	-- Defiling Hound
 					}),
 				},
 			}),
@@ -1106,6 +1375,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/12 Fel Ash Experimentation Notes
 						provider = { "i", 274396 },	-- Fel Ash Experimentation Notes
+						cr = 260422,	-- Ashen Acolyte
 					}),
 				},
 			}),
@@ -1218,6 +1488,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				sourceQuest = 96796,	-- Woods Workshop
 				qg = 249235,	-- Kaylaena Springwhisper
 				coord = { 60.2, 61.4, MAP.MOUNT_HYJAL },
+				maps = { MAP.WINTERSPRING },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 			}),
@@ -1234,29 +1505,57 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96262, {	-- Prickly Pinecones
+				sourceQuest = 95317,	-- Notation, Notation, Notation
 				qg = 257753,	-- Curious Crow
 				coord = { 48.2, 85.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/10 Prickly Pinecone
-						provider = { "i", 273304 },	-- Prickly Pinecone
+						providers = {
+							{ "i", 273304 },	-- Prickly Pinecone
+							{ "o", 651048 },	-- Prickly Pinecone
+						},
+						coords = {
+							{ 40.0, 83.3, MAP.MOUNT_HYJAL },
+							{ 42.8, 87.8, MAP.MOUNT_HYJAL },
+							{ 48.3, 87.9, MAP.MOUNT_HYJAL },
+							{ 50.0, 81.6, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
 			q(96992, {	-- Resupply
 				sourceQuest = 92014,	-- Fox Hole
 				qg = 249234,	-- Johun \"Punchy\" Dillas
-				coord = { 43.8, 37.8, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 43.7, 36.2, MAP.MOUNT_HYJAL },
+					{ 43.8, 37.8, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/30 Nail
-						provider = { "i", 276087 },	-- Nail
+						providers = {
+							{ "i", 276087 },	-- Nail
+							{ "o", 656809 },	-- Pile of Nails
+						},
+						coords = {
+							{ 31.4, 44.3, MAP.MOUNT_HYJAL },
+							{ 33.8, 48.2, MAP.MOUNT_HYJAL },
+						},
 					}),
 					objective(2, {	-- 0/6 Metal Bracket
-						provider = { "i", 276088 },	-- Metal Bracket
+						providers = {
+							{ "i", 276088 },	-- Metal Bracket
+							{ "o", 656812 },	-- Bracket
+						},
+						coords = {
+							{ 31.4, 44.3, MAP.MOUNT_HYJAL },
+							{ 33.7, 48.1, MAP.MOUNT_HYJAL },
+							{ 35.8, 42.6, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -1270,13 +1569,20 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(95611, {	-- Rites of Respect
+				sourceQuests = {
+					93759,	-- The Bounty of Nature
+					93747,	-- Violence Into Verdure
+				},
 				qg = 256222,	-- Ketharas
 				qi = 269998,	-- Sacred Stag Bundle (PQI!)
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Remains buried
+					objective(1, {	-- 0/1 Remains buried
+						-- TODO: object ID of the Druidic Shrine
+						coord = { 66.7, 84.4, MAP.MOUNT_HYJAL },
+					}),
 					i(274035),	-- Staghide Drape
 				},
 			}),
@@ -1300,7 +1606,20 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/6 Untainted Soil
-						provider = { "i", 247889 },	-- Untainted Soil
+						providers = {
+							{ "i", 247889 },	-- Untainted Soil
+							{ "o", 562377 },	-- Untainted Soil
+						},
+						coords = {
+							{ 51.5, 88.5, MAP.MOUNT_HYJAL },
+							{ 55.5, 88.9, MAP.MOUNT_HYJAL },
+							{ 56.2, 82.3, MAP.MOUNT_HYJAL },
+							{ 59.6, 86.4, MAP.MOUNT_HYJAL },
+							{ 60.2, 79.6, MAP.MOUNT_HYJAL },
+							{ 62.9, 83.1, MAP.MOUNT_HYJAL },
+							{ 65.2, 78.8, MAP.MOUNT_HYJAL },
+							{ 67.9, 82.9, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -1312,13 +1631,53 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/5 Frayed Wire
-						provider = { "i", 250775 },	-- Frayed Wire
+						providers = {
+							{ "i", 250775 },	-- Frayed Wire
+							{ "o", 571603 },	-- Tangle of Wire
+						},
+						coords = {
+							{ 48.6, 36.4, MAP.MOUNT_HYJAL },
+							{ 49.4, 32.3, MAP.MOUNT_HYJAL },
+							{ 51.1, 39.8, MAP.MOUNT_HYJAL },
+							{ 53.1, 34.2, MAP.MOUNT_HYJAL },
+							{ 53.5, 43.4, MAP.MOUNT_HYJAL },
+							{ 54.0, 29.4, MAP.MOUNT_HYJAL },
+							{ 56.9, 44.0, MAP.MOUNT_HYJAL },
+							{ 57.4, 34.3, MAP.MOUNT_HYJAL },
+							{ 60.2, 45.5, MAP.MOUNT_HYJAL },
+						},
 					}),
 					objective(2, {	-- 0/5 Calcified Excrement
-						provider = { "i", 269244 },	-- Calcified Excrement
+						providers = {
+							{ "i", 269244 },	-- Calcified Excrement
+							{ "o", 572028 },	-- Calcified Excrement
+						},
+						coords = {
+							{ 46.6, 34.4, MAP.MOUNT_HYJAL },
+							{ 49.0, 43.9, MAP.MOUNT_HYJAL },
+							{ 52.0, 47.6, MAP.MOUNT_HYJAL },
+							{ 55.7, 28.0, MAP.MOUNT_HYJAL },
+							{ 56.4, 46.3, MAP.MOUNT_HYJAL },
+							{ 59.5, 26.4, MAP.MOUNT_HYJAL },
+							{ 60.6, 39.4, MAP.MOUNT_HYJAL },
+							{ 61.8, 31.6, MAP.MOUNT_HYJAL },
+						},
 					}),
 					objective(3, {	-- 0/5 Warped Metal Scrap
-						provider = { "i", 269246 },	-- Warped Metal Scrap
+						providers = {
+							{ "i", 269246 },	-- Warped Metal Scrap
+							{ "o", 638767 },	-- Rusting Metal Chunk
+							{ "o", 572022 },	-- Tarnished Shield Dome
+						},
+						coords = {
+							{ 48.2, 31.4, MAP.MOUNT_HYJAL },
+							{ 49.0, 41.3, MAP.MOUNT_HYJAL },
+							{ 49.2, 35.4, MAP.MOUNT_HYJAL },
+							{ 49.8, 32.5, MAP.MOUNT_HYJAL },
+							{ 54.0, 33.6, MAP.MOUNT_HYJAL },
+							{ 55.2, 41.3, MAP.MOUNT_HYJAL },
+							{ 58.0, 34.5, MAP.MOUNT_HYJAL },
+						},
 					}),
 					i(275688),	-- Power Recycler
 				},
@@ -1348,7 +1707,13 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/10 Untainted Seed
-						provider = { "i", 260176 },	-- Untainted Seed
+						providers = {
+							{ "i", 260176 },	-- Untainted Seed
+							{ "o", 642129 },	-- Untainted Flower
+							{ "o", 642130 },	-- Untainted Flower
+							{ "o", 642131 },	-- Untainted Flower
+						},
+						coord = { 72.2, 80.7, MAP.MOUNT_HYJAL },
 					}),
 				},
 			}),
@@ -1382,6 +1747,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/6 Ephemeral Essence
 						provider = { "i", 271220 },	-- Ephemeral Essence
+						cr = 249230,	-- Defiling Hound
 					}),
 				},
 			}),
@@ -1406,6 +1772,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Omnuron's Spear
 						provider = { "i", 268998 },	-- Omnuron's Spear
+						crs = {
+							260826,	-- Zarrat Wormwing
+							263919,	-- Searshrike Wormwing
+						},
 					}),
 				},
 			}),
@@ -1429,6 +1799,28 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Drop of Stolen Life
 						provider = { "i", 272973 },	-- Drop of Stolen Life
+						crs = {
+							249247,	-- Forgotten Soldier
+							249228,	-- Fleshflay Ravener
+							249226,	-- Death Wailer
+							267125,	-- Fleshflayer Ravener
+						},
+					}),
+				},
+			}),
+			q(95006, {	-- Stolen Power
+				sourceQuest = 96209,	-- The Ancient, Orokai
+				qg = 216289,	-- Orokai
+				coord = { 41.0, 43.6, MAP.MOONGLADE },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 54,
+				groups = {
+					objective(1),	-- 0/1 Events Observed
+					objective(2, {	-- 0/1 Concoction of Cleansing
+						provider = { "i", 268298 },	-- Concoction of Cleansing
+					}),
+					objective(3, {	-- 0/1 Ketharas' Note
+						provider = { "i", 272925 },	-- Ketharas' Note
 					}),
 				},
 			}),
@@ -1438,9 +1830,18 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Northern Sentinel Stone empowered
-					objective(2),	-- 0/1 Western Sentinel Stone empowered
-					objective(3),	-- 0/1 Southern Sentinel Stone empowered
+					objective(1, {	-- 0/1 Northern Sentinel Stone empowered
+						provider = { "o", 651979 },	-- Northern Sentinel Stone
+						coord = { 82.9, 26.5, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Western Sentinel Stone empowered
+						provider = { "o", 651987 },	-- Western Sentinel Stone
+						coord = { 68.5, 27.4, MAP.MOUNT_HYJAL },
+					}),
+					objective(3, {	-- 0/1 Southern Sentinel Stone empowered
+						provider = { "o", 651986 },	-- Southern Sentinel Stone
+						coord = { 84.7, 36.5, MAP.MOUNT_HYJAL },
+					}),
 					i(275666),	-- Whitemane's Plateau
 					i(275668),	-- Summit Drape
 				},
@@ -1462,11 +1863,25 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				sym = {{ "select", "itemID", 267341 }},	-- Sweetpaw Jam
 				groups = {
 					objective(1, {	-- 0/30 Bear Berries
-						provider = { "i", 262818 },	-- Bear Berries
+						providers = {
+							{ "i", 262818 },	-- Bear Berries
+							{ "o", 617265 },	-- Bear Berries
+						},
+						coords = {
+							{ 11.2, 51.3, MAP.MOUNT_HYJAL },
+							{ 13.1, 54.9, MAP.MOUNT_HYJAL },
+							{ 14.0, 46.6, MAP.MOUNT_HYJAL },
+							{ 15.2, 58.6, MAP.MOUNT_HYJAL },
+							{ 19.2, 68.2, MAP.MOUNT_HYJAL },
+							{ 22.1, 73.1, MAP.MOUNT_HYJAL },
+							{ 23.6, 78.8, MAP.MOUNT_HYJAL },
+							{ 24.1, 64.5, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
 			q(92171, {	-- Taking to New Heights
+				sourceQuest = 93773,	-- The Pact
 				qg = 256222,	-- Ketharas
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1479,12 +1894,22 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/8 Tarnished Highfeather Bangle
-						provider = { "i", 273164 },	-- Tarnished Highfeather Bangle
+						providers = {
+							{ "i", 273164 },	-- Tarnished Highfeather Bangle
+							{ "o", 650902 },	-- Tarnished Highfeather Bangle
+						},
+						coords = {
+							{ 44.9, 55.2, MAP.MOUNT_HYJAL },
+							{ 45.0, 59.4, MAP.MOUNT_HYJAL },
+							{ 48.6, 57.1, MAP.MOUNT_HYJAL },
+							{ 52.3, 59.9, MAP.MOUNT_HYJAL },
+						},
 					}),
 					i(275831),	-- Highfeather Bangle
 				},
 			}),
 			q(95318, {	-- Taste of Ash
+				sourceQuest = 95320,	-- A Curious Question
 				qg = 263757,	-- Felflick
 				coord = { 49.4, 77.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1496,6 +1921,13 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					i(275836),	-- Acolyte Blade
 				},
 			}),
+			q(96209, {	-- The Ancient, Orokai
+				sourceQuest = 92612,	-- Aid from Moonglade
+				qg = 11802,	-- Dendrite Starblaze
+				coord = { 56.2, 30.4, MAP.MOONGLADE },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 54,
+			}),
 			q(96939, {	-- The Balance of Life and Death
 				qg = 267158,	-- Jereman
 				coord = { 41.4, 45.0, MAP.MOUNT_HYJAL },
@@ -1503,6 +1935,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(93759, {	-- The Bounty of Nature
+				sourceQuests = {
+					95569,	-- Hope for Hatchlings
+					95568,	-- Seeds for a New Season
+				},
 				qg = 256222,	-- Ketharas
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1510,9 +1946,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/2 Hyjal Venison Cut
 						provider = { "i", 251641 },	-- Hyjal Venison Cut
+						cr = 248041,	-- Hyjal Stag
 					}),
 					objective(2, {	-- 0/6 Scarlet Dart Tuber
-						provider = { "i", 267289 },	-- Scarlet Dart Tuber
+						providers = {
+							{ "i", 267289 },	-- Scarlet Dart Tuber
+							{ "o", 626685 },	-- Scarlet Dart Tuber
+						},
+						coord = { 73.4, 76.3, MAP.MOUNT_HYJAL },
 					}),
 					i(262433),	-- Ketharas' Hyjal Stew
 				},
@@ -1529,13 +1970,21 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.CREATED_1_60_1 },
 			}),
 			q(92959, {	-- The Dying Ancients
+				sourceQuest = 91770,	-- Bark Bite
 				qg = 248366,	-- Fraxinus
-				qi = 248975,	-- Seed of the Ancients (PQI!)
 				coord = { 53.6, 84.4, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 55,
 				groups = {
-					objective(1),	-- 0/1 Seed planted in Sunderbark's remains
+					objective(1, {	-- 0/1 Seed planted in Sunderbark's remains
+						description = "Interact with the Corrupted Tree to summon Sunderbark, then plant the seed in his remains.",
+						providers = {
+							{ "i", 248975 },	-- Seed of the Ancients
+							{ "o", 659742 },	-- Corrupted Tree
+						},
+						coord = { 63.3, 74.0, MAP.MOUNT_HYJAL },
+						cr = 248709,	-- Sunderbark <Ancient of Corruption>
+					}),
 					i(276754),	-- Sunderbark Vigil
 				},
 			}),
@@ -1547,21 +1996,82 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(95316, {	-- The Experimental Method
+				sourceQuest = 95380,	-- A Prolific Source
 				qg = 257753,	-- Curious Crow
-				qi = 273323,	-- Slimy Pinecone (PQI!)
 				coord = { 48.2, 85.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Vessel Workstation disrupted
-					objective(2),	-- 0/1 Disease Workstation disrupted
-					objective(3),	-- 0/1 Alchemy Workstation disrupted
-					objective(4),	-- 0/1 Slime Workstation disrupted
+					objective(1, {	-- 0/1 Vessel Workstation disrupted
+						provider = { "i", 273323 },	-- Slimy Pinecone
+						coord = { 49.6, 69.8, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Disease Workstation disrupted
+						provider = { "i", 273323 },	-- Slimy Pinecone
+						coord = { 46.5, 67.2, MAP.MOUNT_HYJAL },
+					}),
+					objective(3, {	-- 0/1 Alchemy Workstation disrupted
+						provider = { "i", 273323 },	-- Slimy Pinecone
+						coord = { 44.2, 68.5, MAP.MOUNT_HYJAL },
+					}),
+					objective(4, {	-- 0/1 Slime Workstation disrupted
+						provider = { "i", 273323 },	-- Slimy Pinecone
+						coord = { 42.8, 71.8, MAP.MOUNT_HYJAL },
+					}),
 					i(275832),	-- Crowfeather Tunic
 					i(275833),	-- Bristlecone Cloak
 				},
 			}),
+			q(98969, {	-- The Eyes of the Spire (Harbinger)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Eye of Blackhand
+						provider = { "i", 285808 },	-- Eye of Blackhand
+					}),
+					objective(2, {	-- 0/1 Eye of Drakkisath
+						provider = { "i", 285868 },	-- Eye of Drakkisath
+					}),
+					objective(3, {	-- 0/1 Corrupted Helm of the Harbinger
+						provider = { "i", 279033 },	-- Corrupted Helm of the Harbinger
+					}),
+				},
+			}),
+			q(98974, {	-- The Eyes of the Spire (Sentinel)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Eye of Blackhand
+						provider = { "i", 285808 },	-- Eye of Blackhand
+					}),
+					objective(2, {	-- 0/1 Eye of Drakkisath
+						provider = { "i", 285868 },	-- Eye of Drakkisath
+					}),
+					objective(3, {	-- 0/1 Corrupted Helm of the Sentinel
+						provider = { "i", 279032 },	-- Corrupted Helm of the Sentinel
+					}),
+				},
+			}),
+			q(98970, {	-- The Eyes of the Spire (Warden)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Eye of Blackhand
+						provider = { "i", 285808 },	-- Eye of Blackhand
+					}),
+					objective(2, {	-- 0/1 Eye of Drakkisath
+						provider = { "i", 285868 },	-- Eye of Drakkisath
+					}),
+					objective(3, {	-- 0/1 Corrupted Helm of the Warden
+						provider = { "i", 279031 },	-- Corrupted Helm of the Warden
+					}),
+				},
+			}),
 			q(95378, {	-- The Hydra's Head
+				sourceQuest = 95319,	-- Crystalline Collection
 				qg = 263757,	-- Felflick
 				coord = { 49.4, 77.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1569,12 +2079,18 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Bones of Tyaeha Darkoath
 						provider = { "i", 273291 },	-- Bones of Tyaeha Darkoath
+						coord = { 46.1, 67.8, MAP.MOUNT_HYJAL },
+						-- TODO: cr = Tyaeha Darkoath (creature ID not known yet)
 					}),
 					objective(2, {	-- 0/1 Bones of Dazka Shadowsleep
 						provider = { "i", 273292 },	-- Bones of Dazka Shadowsleep
+						coord = { 44.5, 68.5, MAP.MOUNT_HYJAL },
+						cr = 260443,	-- Dazka Shadowsleep <Leader of Alchemical Creations>
 					}),
 					objective(3, {	-- 0/1 Bones of Frezzlie Popwhiz
 						provider = { "i", 273290 },	-- Bones of Frezzlie Popwhiz
+						coord = { 42.5, 72.7, MAP.MOUNT_HYJAL },
+						cr = 260818,	-- Frezzlie Popwhiz <Newly Promoted Overseer of Slime Experiments>
 					}),
 				},
 			}),
@@ -1585,6 +2101,54 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 			}),
+			q(99036, {	-- The Path of Frost (Harbinger)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Everfrost Sample
+						provider = { "i", 285960 },	-- Everfrost Sample
+					}),
+					objective(2, {	-- 0/1 Gandling's Signet Ring
+						provider = { "i", 285962 },	-- Gandling's Signet Ring
+					}),
+					objective(3, {	-- 0/1 Corrupted Boots of the Harbinger
+						provider = { "i", 279042 },	-- Corrupted Boots of the Harbinger
+					}),
+				},
+			}),
+			q(99039, {	-- The Path of Frost (Sentinel)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Everfrost Sample
+						provider = { "i", 285960 },	-- Everfrost Sample
+					}),
+					objective(2, {	-- 0/1 Gandling's Signet Ring
+						provider = { "i", 285962 },	-- Gandling's Signet Ring
+					}),
+					objective(3, {	-- 0/1 Corrupted Boots of the Sentinel
+						provider = { "i", 279041 },	-- Corrupted Boots of the Sentinel
+					}),
+				},
+			}),
+			q(99042, {	-- The Path of Frost (Warden)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Everfrost Sample
+						provider = { "i", 285960 },	-- Everfrost Sample
+					}),
+					objective(2, {	-- 0/1 Gandling's Signet Ring
+						provider = { "i", 285962 },	-- Gandling's Signet Ring
+					}),
+					objective(3, {	-- 0/1 Corrupted Boots of the Warden
+						provider = { "i", 279040 },	-- Corrupted Boots of the Warden
+					}),
+				},
+			}),
 			q(90647, {	-- The Staff of the Mountain
 				qg = 256222,	-- Ketharas
 				qi = 267079,	-- Staff of the Mountain (PQI!)
@@ -1592,7 +2156,58 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 			}),
+			q(98981, {	-- The Weight of the World (Harbinger)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Mantle of the Grand Crusader
+						provider = { "i", 285872 },	-- Mantle of the Grand Crusader
+					}),
+					objective(2, {	-- 0/1 Shattered Pauldron of Rivendare
+						provider = { "i", 285873 },	-- Shattered Pauldron of Rivendare
+					}),
+					objective(3, {	-- 0/1 Corrupted Pauldrons of the Harbinger
+						provider = { "i", 279030 },	-- Corrupted Pauldrons of the Harbinger
+					}),
+				},
+			}),
+			q(98979, {	-- The Weight of the World (Sentinel)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Mantle of the Grand Crusader
+						-- TODO: Mantle of the Grand Crusader's drop source in Stratholme
+						provider = { "i", 285872 },	-- Mantle of the Grand Crusader
+					}),
+					objective(2, {	-- 0/1 Shattered Pauldron of Rivendare
+						provider = { "i", 285873 },	-- Shattered Pauldron of Rivendare
+					}),
+					objective(3, {	-- 0/1 Corrupted Pauldrons of the Sentinel
+						provider = { "i", 279029 },	-- Corrupted Pauldrons of the Sentinel
+					}),
+				},
+			}),
+			q(99004, {	-- The Weight of the World (Warden)
+				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Mantle of the Grand Crusader
+						-- TODO: Mantle of the Grand Crusader's drop source in Stratholme
+						provider = { "i", 285872 },	-- Mantle of the Grand Crusader
+					}),
+					objective(2, {	-- 0/1 Shattered Pauldron of Rivendare
+						provider = { "i", 285873 },	-- Shattered Pauldron of Rivendare
+					}),
+					objective(3, {	-- 0/1 Corrupted Pauldrons of the Warden
+						provider = { "i", 279028 },	-- Corrupted Pauldrons of the Warden
+					}),
+				},
+			}),
 			q(91881, {	-- The Western Post [A]
+				sourceQuest = 95316,	-- The Experimental Method
 				qg = 257753,	-- Curious Crow
 				coord = { 48.2, 85.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1600,6 +2215,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(94782, {	-- The Western Post [H]
+				sourceQuest = 95316,	-- The Experimental Method
 				qg = 257753,	-- Curious Crow
 				coord = { 48.2, 85.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1628,7 +2244,17 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/8 Abandoned Supplies
-						provider = { "i", 275958 },	-- Abandoned Supplies
+						providers = {
+							{ "i", 275958 },	-- Abandoned Supplies
+							{ "o", 656604 },	-- Abandoned Supplies
+						},
+						coords = {
+							{ 49.2, 35.7, MAP.MOUNT_HYJAL },
+							{ 49.4, 31.6, MAP.MOUNT_HYJAL },
+							{ 53.1, 33.2, MAP.MOUNT_HYJAL },
+							{ 56.1, 43.4, MAP.MOUNT_HYJAL },
+							{ 58.7, 38.2, MAP.MOUNT_HYJAL },
+						},
 					}),
 				},
 			}),
@@ -1710,14 +2336,15 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/4 Missing Mail
 						provider = { "i", 258323 },	-- Missing Mail
+						cr = 7458,	-- Ice Thistle Yeti
 					}),
 				},
 			}),
 			q(96676, {	-- Unsealing Blackthorne Pact
 				sourceQuest = 96529,	-- A Shaw Deal
-				qg = 332,	-- Master Mathias Shaw
+				qg = 332,	-- Master Mathias Shaw <Leader of SI:7>
 				qi = 275646,	-- Alliance Equipment (PQI!)
-				coord = { 75.8, 59.8, MAP.STORMWIND_CITY },
+				coord = { 78.3, 70.7, MAP.STORMWIND_CITY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 54,
@@ -1747,15 +2374,28 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(93747, {	-- Violence Into Verdure
+				sourceQuests = {
+					95569,	-- Hope for Hatchlings
+					95568,	-- Seeds for a New Season
+				},
 				qg = 256222,	-- Ketharas
 				qi = 269944,	-- Bag of Enchanted Seeds (PQI!)
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Ruined Ballista reclaimed
-					objective(2),	-- 0/1 Ruined Catapult reclaimed
-					objective(3),	-- 0/1 Ruined Flying Machine reclaimed
+					objective(1, {	-- 0/1 Ruined Ballista reclaimed
+						-- TODO: object ID of this Ruined War Machinery
+						coord = { 66.4, 79.0, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Ruined Catapult reclaimed
+						-- TODO: object ID of this Ruined War Machinery
+						coord = { 62.8, 82.7, MAP.MOUNT_HYJAL },
+					}),
+					objective(3, {	-- 0/1 Ruined Flying Machine reclaimed
+						-- TODO: object ID of this Ruined War Machinery
+						coord = { 66.1, 83.2, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(96978, {	-- Violent Venison
@@ -1775,13 +2415,15 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(93830, {	-- Water of Hyjal
 				qg = 256626,	-- Fennar Mossmane
-				qi = 263029,	-- Empty Waterskin (PQI!)
 				coord = { 20.2, 78.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Filled Hyjal Waterskin
-						provider = { "i", 263030 },	-- Filled Hyjal Waterskin
+						providers = {
+							{ "i", 263029 },	-- Empty Waterskin
+							{ "i", 263030 },	-- Filled Hyjal Waterskin
+						},
 					}),
 				},
 			}),
@@ -1805,6 +2447,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/5 Intact Owl Body
 						provider = { "i", 262816 },	-- Intact Owl Body
+						crs = {
+							249053,	-- Hyjal Owl
+							261914,	-- Tainted Hyjal Owl
+						},
 					}),
 				},
 			}),
@@ -1816,6 +2462,13 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/16 Enchanted Harpy Amulet
 						provider = { "i", 263028 },	-- Enchanted Harpy Amulet
+						crs = {
+							249220,	-- Wormwing Harpy
+							249221,	-- Wormwing Windwitch
+							249222,	-- Wormwing Ambusher
+							260826,	-- Zarrat Wormwing
+							263919,	-- Searshrike Wormwing
+						},
 					}),
 				},
 			}),
@@ -1939,6 +2592,15 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					{ 51.4, 72.6, MAP.MOUNT_HYJAL },
 					{ 51.5, 72.5, MAP.MOUNT_HYJAL },
 					{ 52.0, 72.2, MAP.MOUNT_HYJAL },
+				},
+			}),
+		}),
+		n(TREASURES, {
+			o(660984, {	-- Fel-Tainted Journal
+				coord = { 42.7, 71.5, MAP.MOUNT_HYJAL },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				groups = {
+					i(277533),	-- Fel Tainted Journal
 				},
 			}),
 		}),
@@ -2113,6 +2775,16 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 		n(ZONE_DROPS, {
 			i(11903, {	-- Cat Carrier (Corrupted Kitten) (PET!)
 				cr = 260422,	-- Ashen Acolyte
+			}),
+			i(263439, {	-- Deadwood Tribal Beads
+				crs = {
+					252063,	-- Deadwood Den Guardian
+					252096,	-- Deadwood Fel-Tender
+					252116,	-- Deadwood Totemic
+					259876,	-- Deadwood Death Mystic
+					259874,	-- Deadwood Warden
+					259875,	-- Chieftain Deeproar
+				},
 			}),
 			i(250177, {	-- Recipe: Flank au Poivre (RECIPE!)
 				cr = 249225,	-- Ghostfang Alpha

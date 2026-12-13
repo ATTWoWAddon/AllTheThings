@@ -5,7 +5,7 @@ createLocalizationString({
 	text = {
 		en = "Show Collected Things",
 		de = "Zeig gesammelte Dinge",
-		es = "Muestra las cosas coleccionadas",
+		es = "Muestra las cosas recolectadas",
 		mx = "Muestra las cosas coleccionadas",
 		fr = "Afficher les Choses collectées",	-- TODO: verify it.
 		it = "Mostra Cose collezionate",	-- TODO: verify it.

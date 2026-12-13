@@ -805,7 +805,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			n(14271, {	-- Ribchaser
-				isBounty = true,
 				coords = {
 					{ 16.2, 60.6, MAP.REDRIDGE_MOUNTAINS },
 					{ 14.0, 64.2, MAP.REDRIDGE_MOUNTAINS },
@@ -864,7 +863,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			n(14270, {	-- Squiddic
-				isBounty = true,
 				coords = {
 					{ 42.8, 52.8, MAP.REDRIDGE_MOUNTAINS },
 					{ 39.0, 60.8, MAP.REDRIDGE_MOUNTAINS },
@@ -1166,6 +1164,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 			i(20576, {	-- Pattern: Black Whelp Tunic (RECIPE!)
 				cr = 441,	-- Black Dragon Whelp
 				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
+			i(215370, {	-- Pattern: Invoker's Mantle (RECIPE!)
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				cr = 429,	-- Shadowhide Darkweaver
 			}),
 			i(250188, {	-- Recipe: Breakfast Omelet (RECIPE!)
 				coords = {

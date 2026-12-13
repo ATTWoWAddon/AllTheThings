@@ -725,6 +725,16 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 						cost = 200000,
 						lvl = 40,
 					}),
+					recipe(33388, {	-- Apprentice Riding
+						cost = 1000000,
+						timeline = { TIMELINE.ADDED_1_60_1 },
+						lvl = 40,
+					}),
+					recipe(33391, {	-- Journeyman Riding
+						cost = 10000000,
+						timeline = { TIMELINE.ADDED_1_60_1 },
+						lvl = 60,
+					}),
 				},
 			}),
 		}),
@@ -860,6 +870,12 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 						isLimited = true,
 					}),
 					i(6275, {	-- Pattern: Greater Adept's Robe (RECIPE!)
+						isLimited = true,
+					}),
+					i(215369, {	-- Pattern: Invoker's Cord (RECIPE!)
+						isLimited = true,
+					}),
+					i(215370, {	-- Pattern: Invoker's Mantle (RECIPE!)
 						isLimited = true,
 					}),
 					i(10311, {	-- Pattern: Orange Martial Shirt (RECIPE!)

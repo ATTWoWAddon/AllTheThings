@@ -77,7 +77,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				description = "Help Sinter by finding his Pebble and returning it to him.",
 				coord = { 18.5, 17.1, MAP.MIDNIGHT.THE_MANTLE_VAULT },	-- Cave Entrance
 				groups = {
-					o(64593, {	-- Lost Azerite Pebble
+					o(654593, {	-- Lost Azerite Pebble
 						coord = { 17.9, 20.0, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 						groups = { i(274973) },	-- Lost Azerite Pebble
 					}),

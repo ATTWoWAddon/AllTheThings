@@ -79,12 +79,21 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 			}),
 		}),
 		n(QUESTS, {
-			q(6605, {	-- A Strange One
-				qg = 11755,	-- Harlo Wigglesworth
-				coord = { 61.0, 38.4, MAP.WINTERSPRING },
-				races = HORDE_ONLY,
-				isBreadcrumb = true,
-				lvl = 49,
+			q(97235, {	-- A Ring of Gems
+				qg = 266861,	-- Nelanna Keeneye <Quartermaster>
+				coord = { 52.8, 40.4, MAP.WINTERSPRING },
+				minReputation = { FACTION_FOREVER_THE_WATCHERS, FRIENDLY },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/8 Enchanted Thorium Bar
+						provider = { "i", 12655 },	-- Enchanted Thorium Bar
+					}),
+					i(275969),	-- Initiate's Signet of Brilliance
+					i(275968),	-- Initiate's Signet of Ferocity
+					i(275970),	-- Initiate's Signet of Resolve
+					i(275971),	-- Initiate's Signet of Vigilance
+				},
 			}),
 			q(8798, {	-- A Yeti of Your Own
 				sourceQuest = 5163,	-- Are We There, Yeti? (3/3)
@@ -457,10 +466,23 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					i(15863),	-- Grave Scepter
 				},
 			}),
-			q(96265, {	-- Secret of the Barrow Deeps
+			q(96265, {	-- Secret of the Barrow Deeps (1/2)
 				qs = 277154,	-- Corrupted Gemstone (QS!)
-				-- TODO: Wowhead doesn't say where the Corrupted Gemstone comes from yet. Turned in to Thera Duskwhisper.
+				-- TODO: the quest text says the corrupted Barrow Deeps boss shards combine into the Corrupted Gemstone; how isn't known yet. Turned in to Thera Duskwhisper.
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+			}),
+			q(96266, {	-- Secret of the Barrow Deeps (2/2)
+				sourceQuest = 96265,	-- Secret of the Barrow Deeps (1/2)
+				qg = 268606,	-- Thera Duskwhisper
+				coord = { 52.8, 40.4, MAP.WINTERSPRING },
+				cost = {
+					{ "i", 12360, 2 },	-- Arcanite Bar
+					{ "i", 16203, 1 },	-- Greater Eternal Essence
+					{ "i", 277153, 1 },	-- Intricate Filigree
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = ALLIANCE_ONLY,
 				lvl = 60,
 			}),
 			q(4803, {	-- Shardtooth E'ko
@@ -696,6 +718,10 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				lvl = 53,
 			}),
 			q(97404, {	-- Too Bad to Bear
+				sourceQuests = {
+					97264,	-- Shardtooth Pulling
+					97403,	-- Two-Headed Ravagers
+				},
 				qg = 11718,	-- Sarna Brownhorn
 				coord = { 58.2, 12.8, MAP.WINTERSPRING },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -788,6 +814,11 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 						provider = { "n", 7449 },	-- Chillwind Ravager
 					}),
 				},
+			}),
+			q(97267, {	-- Unsullied Owl Statuette
+				qs = 275985,	-- Unsullied Owl Statuette (QS!)
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
 			}),
 			q(5054, {	-- Ursius of the Shardtooth
 				qg = 10303,	-- Storm Shadowhoof
@@ -1014,6 +1045,48 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				sym = {
 					SymSelector.select("VENDOR_FOOD_DRINK"),	-- Drink
 					{ "pop" },
+				},
+			}),
+			n(266861, {	-- Nelanna Keeneye <Quartermaster>
+				coord = { 52.8, 40.4, MAP.WINTERSPRING },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				groups = {
+					i(280579, {	-- Gray Warden Saber Mount (MOUNT!)
+						minReputation = { FACTION_FOREVER_THE_WATCHERS, EXALTED },
+						cost = 2000000,
+					}),
+					i(275969, {	-- Initiate's Signet of Brilliance
+						minReputation = { FACTION_FOREVER_THE_WATCHERS, FRIENDLY },
+						cost = {
+							{ "i", 12655, 8 },	-- Enchanted Thorium Bar
+							{ "i", 12800, 1 },	-- Azerothian Diamond
+						},
+					}),
+					i(275968, {	-- Initiate's Signet of Ferocity
+						minReputation = { FACTION_FOREVER_THE_WATCHERS, FRIENDLY },
+						cost = {
+							{ "i", 12655, 8 },	-- Enchanted Thorium Bar
+							{ "i", 12800, 1 },	-- Azerothian Diamond
+						},
+					}),
+					i(275970, {	-- Initiate's Signet of Resolve
+						minReputation = { FACTION_FOREVER_THE_WATCHERS, FRIENDLY },
+						cost = {
+							{ "i", 12655, 8 },	-- Enchanted Thorium Bar
+							{ "i", 12800, 1 },	-- Azerothian Diamond
+						},
+					}),
+					i(275971, {	-- Initiate's Signet of Vigilance
+						minReputation = { FACTION_FOREVER_THE_WATCHERS, FRIENDLY },
+						cost = {
+							{ "i", 12655, 8 },	-- Enchanted Thorium Bar
+							{ "i", 12800, 1 },	-- Azerothian Diamond
+						},
+					}),
+					i(277153, {	-- Intricate Filigree
+						minReputation = { FACTION_FOREVER_THE_WATCHERS, HONORED },
+						cost = 2000000,
+					}),
 				},
 			}),
 			n(11182, {	-- Nixxrak <Heavy Armor Merchant>

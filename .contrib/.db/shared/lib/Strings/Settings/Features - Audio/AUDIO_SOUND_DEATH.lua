@@ -5,8 +5,8 @@ createLocalizationString({
 	text = {
 		en = "Death",
 		de = "Tod",	-- TODO: verify it.
-		es = "Muerte",	-- TODO: verify it.
-		mx = "Muerte",	-- TODO: verify it.
+		es = "Muerte",
+		mx = "Muerte",
 		fr = "Mort",	-- TODO: verify it.
 		it = "Morte",	-- TODO: verify it.
 		ko = "죽음",	-- TODO: verify it.

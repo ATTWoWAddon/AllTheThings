@@ -687,8 +687,8 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 			}),
 			q(84211, {	-- Poacher's Den
 				sourceQuest = 84146,	-- Red Bag Blues
-				qg = 218236,	-- Red Bag
-				coord = { 53.0, 24.8, MAP.BURNING_STEPPES },
+				provider = { "o", 457056 },	-- Red Bag
+				coord = { 53.1, 24.3, MAP.BURNING_STEPPES },
 				maps = { MAP.WINTERSPRING },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 58,
@@ -1145,6 +1145,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				coords = {
 					{ 29.6, 60.6, MAP.TANARIS },
 					{ 30.6, 70.9, MAP.TANARIS },
+					{ 29.9, 73.7, MAP.TANARIS },
 				},
 				lvl = 40,
 				groups = {
@@ -1655,4 +1656,10 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 			}),
 		}),
 	},
+});
+
+root(ROOTS.HiddenQuestTriggers, {
+	q(84415, {	-- Completed with Poacher's Den (84211), by spell 461322 or 461323
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
 });

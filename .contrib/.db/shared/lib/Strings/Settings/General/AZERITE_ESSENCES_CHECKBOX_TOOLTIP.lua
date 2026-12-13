@@ -5,7 +5,7 @@ createLocalizationString({
 	text = {
 		en = "Enable this option to track Azerite Essences.\n\nTracked per character by default.",
 		de = "Aktiviere diese Option, um Herzensessenzen zu verfolgen.\n\nStandardmäßig pro Charakter verfolgt.",	-- TODO: verify it.
-		es = "Activa esta opción para rastrear Esencias de azerita.\n\nRastreados por personaje por defecto.",
+		es = "Activa esta opción para rastrear Esencias del Corazón de Azeroth.\n\nRastreados por personaje por defecto.",
 		mx = "Activa esta opción para rastrear Esencias de azerita.\n\nRastreados por personaje por defecto.",
 		fr = "Activer cette option pour suivre les essences d’Azérite.\n\nPar défaut, suivi actif sur le personnage.",
 		it = "Attiva questa opzione per tracciare le Essenze del Cuore di Azeroth.\n\nTracciate per personaggio per impostazione predefinita.",	-- TODO: verify it.

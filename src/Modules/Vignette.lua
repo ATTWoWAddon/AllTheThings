@@ -67,6 +67,32 @@ local function GetWaypointLink(guid, text)
 	end
 end
 
+-- Vignettes which appear or disappear only need the rows of their Thing drawn again. Looking those rows up walks every
+-- visible window, so the changes of one frame are collected and looked up together: flying through an area packed
+-- with vignettes otherwise walks the windows once per vignette.
+local PendingRedraws = {};
+local function FlushRedraws()
+	for field,pending in pairs(PendingRedraws) do
+		local ids = {};
+		for id,_ in pairs(pending) do
+			ids[#ids + 1] = id;
+		end
+		wipe(pending);
+		if #ids > 0 then
+			app.UpdateRawIDs(field, ids, app.DirectGroupRedraw);
+		end
+	end
+end
+local function QueueRedraw(field, id)
+	local pending = PendingRedraws[field];
+	if not pending then
+		pending = {};
+		PendingRedraws[field] = pending;
+	end
+	pending[id] = true;
+	Callback(FlushRedraws);
+end
+
 local GetProgressColorText = app.Modules.Color.GetProgressColorText;
 local ReportedVignettes = {};
 local Ignored = setmetatable({
@@ -331,7 +357,7 @@ local AlertMeta = {
 			local guid = info.objectGUID;
 			-- app.PrintDebug("Vignette.AlertMeta",guid,not ReportedVignettes[guid])
 			rawset(t, key, info);
-			app.UpdateRawID(info.SearchKey, info.ID, app.DirectGroupRedraw)
+			QueueRedraw(info.SearchKey, info.ID)
 			if not guid or ReportedVignettes[guid] then return end
 
 			-- if we encounter situations where a ton of vignettes all attempt to load in a single frame
@@ -399,7 +425,7 @@ local function ClearVignette(guid)
 		C_SuperTrack.ClearAllSuperTracked()
 		ActiveWaypointGUID = nil
 	end
-	app.UpdateRawID(vignetteInfo.SearchKey, id, app.DirectGroupRedraw)
+	QueueRedraw(vignetteInfo.SearchKey, id)
 end
 local vignettesByGUID = {}
 local function UpdateVignette(guid)

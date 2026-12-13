@@ -334,6 +334,7 @@ instanceroot(229, {	-- Blackrock Spire
 					objective(1, {	-- 0/15 Spire Spider Egg
 						providers = {
 							{ "i",  12530 },	-- Spire Spider Egg
+							{ "o", 175588 },	-- Spire Spider Egg
 							{ "o", 175606 },	-- Spire Spider Egg
 						},
 						description = "Interacting with a spider egg may spawn baby spiders, beware!",
@@ -508,7 +509,7 @@ instanceroot(229, {	-- Blackrock Spire
 					4764,	-- Doomrigger's Clasp [NOT SURE, but this quest constantly resets to Not Complete on Blizzard's Side.]
 				},
 				qg = 2285,	-- Count Remington Ridgewell <House of Nobles>
-				coord = { 74.0, 30.0, MAP.STORMWIND_CITY },
+				coord = { 76.9, 47.8, MAP.STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 57,
 				isBreadcrumb = true,
@@ -1101,6 +1102,9 @@ instanceroot(229, {	-- Blackrock Spire
 					i(22325),	-- Belt of the Trickster
 					i(22306),	-- Ironweave Belt
 					i(22398),	-- Idol of Rejuvenation
+					i(249519, {	-- Formula: Frozen Heart of the Mountain (RECIPE!)
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			e(391, {	-- Mother Smolderweb

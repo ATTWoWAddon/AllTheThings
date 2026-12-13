@@ -907,10 +907,6 @@ root(ROOTS.ExpansionFeatures,
 							1338,	-- Actual Scenario [Alliance]
 							1332,	-- Actual Scenario [Horde]
 						},
-						crs = {
-							140552,	-- War Table (Alliance)
-							131752,	-- War Table (Horde)
-						},
 						lvl = {
 							-- #if AFTER SL
 							50,

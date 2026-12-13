@@ -1121,7 +1121,6 @@ L.SHOW_RECIPES_CHECKBOX_TOOLTIP = "如果您想在指標提示中看到任何角
 L.SHOW_REMAINING_CHECKBOX = "顯示剩餘事物"
 L.SHOW_REMAINING_CHECKBOX_TOOLTIP = "如果你想查看剩餘事物數量而不是總進度，請啟用此選項。"
 L.SHOW_SKYRIDING_CHECKBOX = "天空騎術"
-L.SHOW_SKYRIDING_CHECKBOX_TOOLTIP = "如果想在遊戲中顯示需要天空騎術的內容，請啟用此選項。"
 L.SIMPLE_ZONE_DROPS_CHECKBOX = "簡化地區掉落"
 L.SIMPLE_ZONE_DROPS_CHECKBOX_TOOLTIP = "啟用此選項後，會在生物的工具提示中直接列出地區掉落物品，省略「地區掉落」標題。"
 L.SKIP_AUTO_REFRESH = "不自動刷新！"

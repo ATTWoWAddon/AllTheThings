@@ -815,8 +815,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				qi = 270436,	-- Rudolph Gelhardt's Head (QI!)
 			}),
 			q(97174, {	-- A Worthy Endeavor
-				qg = 246344,	-- Alodan the Hopeful
-				coord = { 21.8, 45.2, MAP.TIRISFAL_GLADES },
+				qgs = {
+					246344,	-- Alodan the Hopeful
+					246349,	-- Breton Samuels
+					260093,	-- Garen Largo
+				},
+				coords = {
+					{ 21.8, 45.2, MAP.TIRISFAL_GLADES },
+					{ 21.9, 45.3, MAP.TIRISFAL_GLADES },
+					{ 47.6, 14.8, MAP.UNDERCITY },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				classes = { PALADIN },
 				races = HORDE_PALADINS,
@@ -987,7 +995,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			q(97183, {	-- Blessed Arcanite Barding
-				-- TODO: Wowhead doesn't list the quest giver yet.
+				sourceQuest = 97182,	-- An Offering of Vengeance
+				qg = 14566,	-- Ancient Equine Spirit
 				qi = 18792,	-- Blessed Arcanite Barding (PQI!)
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				maps = { MAP.DIRE_MAUL },
@@ -1579,9 +1588,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				},
 			}),
 			q(97178, {	-- Ott of Tarren Mill
+				sourceQuest = 97174,	-- A Worthy Endeavor
 				qg = 246378,	-- Danitha Morr
 				coord = { 22.0, 44.6, MAP.TIRISFAL_GLADES },
+				maps = { MAP.HILLSBRAD_FOOTHILLS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = HORDE_PALADINS,
 				classes = { PALADIN },
 				lvl = 60,
 			}),
@@ -2302,6 +2314,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 					recipe(10906, {	-- Undead Horsemanship
 						cost = 200000,
 						lvl = 40,
+					}),
+					recipe(33388, {	-- Apprentice Riding
+						cost = 1000000,
+						timeline = { TIMELINE.ADDED_1_60_1 },
+						lvl = 40,
+					}),
+					recipe(33391, {	-- Journeyman Riding
+						cost = 10000000,
+						timeline = { TIMELINE.ADDED_1_60_1 },
+						lvl = 60,
 					}),
 				},
 			}),

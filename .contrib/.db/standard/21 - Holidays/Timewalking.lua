@@ -190,12 +190,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.TIMEWALKING, n(TIMEWALKING_HEADER, {
 				-- #endif
 			},
 			groups = {
-				i(122338, {	-- Ancient Heirloom Armor Casing
-					cost = { { "c", TIMEWARPED_BADGE, 750 } },
-				}),
-				i(122339, {	-- Ancient Heirloom Scabbard
-					cost = { { "c", TIMEWARPED_BADGE, 900 } },
-				}),
+				i(122338, { cost = { { "c", TIMEWARPED_BADGE, 750 } } }),	-- Ancient Heirloom Armor Casing
+				i(122339, { cost = { { "c", TIMEWARPED_BADGE, 900 } } }),	-- Ancient Heirloom Scabbard
 				i(204336, {	-- Awakened Heirloom Armor Casing
 					cost = { { "c", TIMEWARPED_BADGE, 1000 } },
 					timeline = { ADDED_10_0_7 },
@@ -256,12 +252,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.TIMEWALKING, n(TIMEWALKING_HEADER, {
 					cost = { { "c", TIMEWARPED_BADGE, 5000 } },
 					timeline = { ADDED_11_1_7 },
 				}),
-				i(122340, {	-- Timeworn Heirloom Armor Casing
-					cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-				}),
-				i(122341, {	-- Timeworn Heirloom Scabbard
-					cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-				}),
+				i(122340, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Timeworn Heirloom Armor Casing
+				i(122341, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Timeworn Heirloom Scabbard
 				i(151614, {	-- Weathered Heirloom Armor Casing
 					cost = { { "c", TIMEWARPED_BADGE, 1000 } },
 					timeline = { ADDED_7_2_5 },
@@ -361,9 +353,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 			achWithRep(957, FACTION_ZANDALAR_TRIBE),	-- Hero of the Zandalar Tribe
 		}),
 		n(GROUP_FINDER, {
-			i(225348, {	-- Ancient Timewarped Scroll
-				description = "Drops from the last boss of any 'Classic Timewalking' dungeon.",
-			}),
+			i(225348, { description = "Drops from the last boss of any 'Classic Timewalking' dungeon." }),	-- Ancient Timewarped Scroll
 		}),
 		n(QUESTS, {
 			-- TW Classic Quest under level 80
@@ -447,50 +437,24 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 						}),
 					})),
 					filter(BATTLE_PETS, {
-						i(224410, {	-- Craggles (PET!)
-							cost = {{"c", TIMEWARPED_BADGE, 2200}}
-						}),
-						i(224406, {	-- Misty (PET!)
-							cost = {{"c", TIMEWARPED_BADGE, 2200}}
-						}),
+						i(224410, { cost = { { "c", TIMEWARPED_BADGE, 2200 } } }),	-- Craggles (PET!)
+						i(224406, { cost = { { "c", TIMEWARPED_BADGE, 2200 } } }),	-- Misty (PET!)
 					}),
-					filter(COSMETIC, bubbleDown({modID = 0 }, {
-						i(227718, {	-- Bearded Branch of Lore
-							cost = {{"c", TIMEWARPED_BADGE, 2500}}
-						}),
-						i(227704, {	-- Claymore of the Knight's Pledge
-							cost = {{"c", TIMEWARPED_BADGE, 2500}}
-						}),
-						i(227706, {	-- Doomreaper's Scythe
-							cost = {{"c", TIMEWARPED_BADGE, 2500}}
-						}),
-						i(227707, {	-- Doomwail Reaper
-							cost = {{"c", TIMEWARPED_BADGE, 2500}}
-						}),
-						i(227712, {	-- Emberswirl Bulwark
-							cost = {{"c", TIMEWARPED_BADGE, 2000}}
-						}),
-						i(227703, {	-- Farstrider's Huntsblade
-							cost = {{"c", TIMEWARPED_BADGE, 1500}}
-						}),
-						i(227714, {	-- Gilded Drakecrest Shield
-							cost = {{"c", TIMEWARPED_BADGE, 2000}}
-						}),
-						i(227709, {	-- Kirin Tor Adept's Stave
-							cost = {{"c", TIMEWARPED_BADGE, 2500}}
-						}),
-						i(227705, {	-- Runed-Ice Dirk
-							cost = {{"c", TIMEWARPED_BADGE, 1500}}
-						}),
-						i(227717, {	-- Sermons of the Naaru
-							cost = {{"c", TIMEWARPED_BADGE, 1500}}
-						}),
-						i(227711, {	-- Tusked Branch of War
-							cost = {{"c", TIMEWARPED_BADGE, 2500}}
-						}),
+					filter(COSMETIC, bubbleDown({ modID = 0 }, {
+						i(227718, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Bearded Branch of Lore
+						i(227704, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Claymore of the Knight's Pledge
+						i(227706, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Doomreaper's Scythe
+						i(227707, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Doomwail Reaper
+						i(227712, { cost = { { "c", TIMEWARPED_BADGE, 2000 } } }),	-- Emberswirl Bulwark
+						i(227703, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Farstrider's Huntsblade
+						i(227714, { cost = { { "c", TIMEWARPED_BADGE, 2000 } } }),	-- Gilded Drakecrest Shield
+						i(227709, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Kirin Tor Adept's Stave
+						i(227705, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Runed-Ice Dirk
+						i(227717, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Sermons of the Naaru
+						i(227711, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Tusked Branch of War
 					})),
 					filter(MISC, sharedData({
-						cost = {{"c", TIMEWARPED_BADGE, 50}},
+						cost = { { "c", TIMEWARPED_BADGE, 50 } },
 						modID = 0,
 					}, {
 						i(224567),	-- Commendation of the Argent Dawn
@@ -504,69 +468,31 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 					filter(MISC, sharedData({
 						modID = 0,
 					}, {
-						i(224190, {	-- Kreeg's Hardy Draught
-							cost = {{"c", TIMEWARPED_BADGE, 25}}
-						}),
-						i(225378, {	-- Mohawk Grenade
-							cost = {{"c", TIMEWARPED_BADGE, 200}}
-						}),
+						i(224190, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Kreeg's Hardy Draught
+						i(225378, { cost = { { "c", TIMEWARPED_BADGE, 200 } } }),	-- Mohawk Grenade
 					})),
 					filter(MOUNTS, {
-						i(224398, {	-- Frayfeather Hippogryph (MOUNT!)
-							cost = {{"c", TIMEWARPED_BADGE, 5000}}
-						}),
+						i(224398, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Frayfeather Hippogryph (MOUNT!)
 					}),
 					filter(TOYS, {
-						i(224192, {	-- Practice Ravager (TOY!)
-							cost = {{"c", TIMEWARPED_BADGE, 200}}
-						}),
+						i(224192, { cost = { { "c", TIMEWARPED_BADGE, 200 } } }),	-- Practice Ravager (TOY!)
 					}),
-					n(WEAPONS, bubbleDown({modID = 0 }, {
-						i(225200, {	-- Alcor's Sunrazor
-							cost = {{"c", TIMEWARPED_BADGE, 50}}
-						}),
-						i(225195, {	-- Axe of the Deep Woods
-							cost = {{"c", TIMEWARPED_BADGE, 50}}
-						}),
-						i(225192, {	-- Bow of Searing Arrows
-							cost = {{"c", TIMEWARPED_BADGE, 100}}
-						}),
-						i(225197, {	-- Crimson Shocker
-							cost = {{"c", TIMEWARPED_BADGE, 50}}
-						}),
-						i(225193, {	-- Elemental Mage Staff
-							cost = {{"c", TIMEWARPED_BADGE, 100}}
-						}),
-						i(225199, {	-- Flurry Axe
-							cost = {{"c", TIMEWARPED_BADGE, 50}}
-						}),
-						i(225196, {	-- Grimlok's Charge
-							cost = {{"c", TIMEWARPED_BADGE, 100}}
-						}),
-						i(225191, {	-- Gut Ripper
-							cost = {{"c", TIMEWARPED_BADGE, 50}}
-						}),
-						i(225188, {	-- Lefty's Brass Knuckle
-							cost = {{"c", TIMEWARPED_BADGE, 50}}
-						}),
-						i(225189, {	-- Lightforged Blade
-							cost = {{"c", TIMEWARPED_BADGE, 100}}
-						}),
-						i(234624, {	-- Longsword of the Knight's Pledge
-							cost = {{"c", TIMEWARPED_BADGE, 1500}},
-						}),
-						i(225190, {	-- Pendulum of Doom
-							cost = {{"c", TIMEWARPED_BADGE, 100}}
-						}),
-						i(225201, {	-- Precisely Calibrated Rifle
-							cost = {{"c", TIMEWARPED_BADGE, 100}}
-						}),
-						i(225194, {	-- Redbeard Crest
-							cost = {{"c", TIMEWARPED_BADGE, 35}}
-						}),
-						i(225198, {	-- Warden Staff
-							cost = {{"c", TIMEWARPED_BADGE, 100}}
-						}),
+					n(WEAPONS, bubbleDown({ modID = 0 }, {
+						i(225200, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Alcor's Sunrazor
+						i(225195, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Axe of the Deep Woods
+						i(225192, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Bow of Searing Arrows
+						i(225197, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Crimson Shocker
+						i(225193, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Elemental Mage Staff
+						i(225199, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Flurry Axe
+						i(225196, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Grimlok's Charge
+						i(225191, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Gut Ripper
+						i(225188, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Lefty's Brass Knuckle
+						i(225189, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Lightforged Blade
+						i(234624, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Longsword of the Knight's Pledge
+						i(225190, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Pendulum of Doom
+						i(225201, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Precisely Calibrated Rifle
+						i(225194, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Redbeard Crest
+						i(225198, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Warden Staff
 					})),
 				},
 			}),
@@ -1150,11 +1076,9 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 				},
 			}),
 			q(40168, {	-- The Swirling Vial
-				provider = { "i", 129747 },	-- Swirling Timewarped Vial
+				qs = 129747,	-- Swirling Timewarped Vial
 				isWeekly = true,
-				groups = {
-					currency(TIMEWARPED_BADGE),
-				},
+				groups = { currency(TIMEWARPED_BADGE) },
 			}),
 		}),
 		n(VENDORS, {
@@ -1163,277 +1087,139 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 				groups = {
 					n(ARMOR, {
 						filter(BACK_F, {
-							i(129834, {	-- Bishop's Cloak
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129832, {	-- Blood Knight War Cloak
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129831, {	-- Dory's Embrace
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129830, {	-- Farstrider Defender's Cloak
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129833, {	-- Shawl of Shifting Possibilities
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
+							i(129834, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Bishop's Cloak
+							i(129832, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Blood Knight War Cloak
+							i(129831, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Dory's Embrace
+							i(129830, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Farstrider Defender's Cloak
+							i(129833, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Shawl of Shifting Possibilities
 						}),
 						filter(CLOTH, {
-							i(129843, {	-- Corrupted Soulcloth Pantaloons
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129837, {	-- Cowl of Naaru Blessings
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129855, {	-- Voodoo-Woven Belt
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
+							i(129843, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Corrupted Soulcloth Pantaloons
+							i(129837, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Cowl of Naaru Blessings
+							i(129855, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Voodoo-Woven Belt
 						}),
 						filter(LEATHER, {
-							i(129852, {	-- Belt of the Silent Path
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129836, {	-- Mask of the Deceiver
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129841, {	-- Trousers of the Scryers' Retainer
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
+							i(129852, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Belt of the Silent Path
+							i(129836, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Mask of the Deceiver
+							i(129841, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Trousers of the Scryers' Retainer
 						}),
 						filter(MAIL, {
-							i(129853, {	-- Aftershock Waistguard
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129840, {	-- Rushing Storm Kilt
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129838, {	-- Storm Master's Helmet
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
+							i(129853, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Aftershock Waistguard
+							i(129840, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Rushing Storm Kilt
+							i(129838, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Storm Master's Helmet
 						}),
 						filter(PLATE, {
-							i(129835, {	-- Faceguard of Determination
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129854, {	-- Girdle of Seething Rage
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129842, {	-- Legplates of Unending Fury
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
+							i(129835, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Faceguard of Determination
+							i(129854, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Girdle of Seething Rage
+							i(129842, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Legplates of Unending Fury
 						}),
 						filter(TRINKET_F, {
-							i(129848, {	-- Bloodlust Brooch
-								cost = {{"c", TIMEWARPED_BADGE, 50}},
-							}),
-							i(129937, {	-- Emblem of Fury
-								cost = {{"c", TIMEWARPED_BADGE, 50}},
-							}),
-							i(129851, {	-- Essence of the Martyr
-								cost = {{"c", TIMEWARPED_BADGE, 50}},
-							}),
-							i(129849, {	-- Gnomeregan Auto-Blocker 601
-								cost = {{"c", TIMEWARPED_BADGE, 50}},
-							}),
-							i(129850, {	-- Icon of the Silver Crescent
-								cost = {{"c", TIMEWARPED_BADGE, 50}},
-							}),
+							i(129848, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Bloodlust Brooch
+							i(129937, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Emblem of Fury
+							i(129851, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Essence of the Martyr
+							i(129849, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Gnomeregan Auto-Blocker 601
+							i(129850, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Icon of the Silver Crescent
 						}),
 					}),
 					filter(BATTLE_PETS, sharedDataSelf({ timeline = { ADDED_11_0_5 } }, {
-						i(231365, {	-- Karazhan Syphoner (PET!)
-							cost = {{"c", TIMEWARPED_BADGE, 2200}},
-						}),
+						i(231365, { cost = { { "c", TIMEWARPED_BADGE, 2200 } } }),	-- Karazhan Syphoner (PET!)
 					})),
 					filter(COSMETIC, sharedDataSelf({ timeline = { ADDED_11_0_5 } }, {
-						i(232002, {	-- Amani Tracker's Blunderbuss
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232067, {	-- Amani'shi Voodoo Bow
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232478, {	-- Area 52 Tabard
-							cost = {{"c", TIMEWARPED_BADGE, 500}},
-						}),
-						i(232051, {	-- Ashtongue Channeler's Staff
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232050, {	-- Ashtongue Guardian's Spire
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232029, {	-- Auchenai Vindicator's Crystal Cleaver
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232001, {	-- Blazing Skyhawk Repeater
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232061, {	-- Cenarion Guardian's Stave
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232023, {	-- Chilled Obsidian Dragon's Tooth
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232040, {	-- Corrupted Sunblade
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232065, {	-- Crimson Draenethyst Crusher
-							cost = {{"c", TIMEWARPED_BADGE, 1500}},
-						}),
-						i(232039, {	-- Crystal-Hooked Shortsword
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232057, {	-- Drake's Breath Heater Shield
-							cost = {{"c", TIMEWARPED_BADGE, 1500}},
-						}),
+						i(232002, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Amani Tracker's Blunderbuss
+						i(232067, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Amani'shi Voodoo Bow
+						i(232478, { cost = { { "c", TIMEWARPED_BADGE, 500 } } }),	-- Area 52 Tabard
+						i(232051, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Ashtongue Channeler's Staff
+						i(232050, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Ashtongue Guardian's Spire
+						i(232029, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Auchenai Vindicator's Crystal Cleaver
+						i(232001, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Blazing Skyhawk Repeater
+						i(232061, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Cenarion Guardian's Stave
+						i(232023, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Chilled Obsidian Dragon's Tooth
+						i(232040, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Corrupted Sunblade
+						i(232065, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Crimson Draenethyst Crusher
+						i(232039, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Crystal-Hooked Shortsword
+						i(232057, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Drake's Breath Heater Shield
 						iensemble(232319, {	-- Ensemble: Auchenai Priest's Raiment
 							modID = 14,
-							cost = {{"c", TIMEWARPED_BADGE, 2500}},
+							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
 						}),
 						iensemble(232321, {	-- Ensemble: Boulderfist Mystic's Battlegear
 							modID = 14,
-							cost = {{"c", TIMEWARPED_BADGE, 2500}},
+							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
 						}),
 						iensemble(232322, {	-- Ensemble: Cenarion Mender's Battlegear
 							modID = 14,
-							cost = {{"c", TIMEWARPED_BADGE, 2500}},
+							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
 						}),
 						iensemble(232318, {	-- Ensemble: Shadowmoon Warlock's Vestments
 							modID = 14,
-							cost = {{"c", TIMEWARPED_BADGE, 2500}},
+							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
 						}),
 						iensemble(232320, {	-- Ensemble: Telhamat Anchorite's Raiment
 							modID = 14,
-							cost = {{"c", TIMEWARPED_BADGE, 2500}},
+							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
 						}),
-						i(232048, {	-- Felguard Sentinel's Polearm
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232044, {	-- Hammer of the Forest Loas
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232066, {	-- Icefrost Focuser
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232022, {	-- Point of the Nether Vortex
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232062, {	-- Shadowsword Vanquisher's Blade
-							cost = {{"c", TIMEWARPED_BADGE, 1500}},
-						}),
-						i(232021, {	-- Sunburst Sticker
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232024, {	-- Sunfury Stalker's Fists
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
+						i(232048, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Felguard Sentinel's Polearm
+						i(232044, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Hammer of the Forest Loas
+						i(232066, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Icefrost Focuser
+						i(232022, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Point of the Nether Vortex
+						i(232062, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Shadowsword Vanquisher's Blade
+						i(232021, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Sunburst Sticker
+						i(232024, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Sunfury Stalker's Fists
 						i(23388, {	-- Tranquillien Tabard
 							races = HORDE_ONLY,
 							minReputation = { FACTION_TRANQUILLIEN, EXALTED },
-							cost = {{"c", TIMEWARPED_BADGE, 500}},
+							cost = { { "c", TIMEWARPED_BADGE, 500 } },
 						}),
-						i(232345, {	-- Xu'rakas, Glaive of Command
-							cost = {{"c", TIMEWARPED_BADGE, 3000}},
-						}),
+						i(232345, { cost = { { "c", TIMEWARPED_BADGE, 3000 } } }),	-- Xu'rakas, Glaive of Command
 					})),
 					filter(MISC, {
-						ig(35348, {	-- Bag of Fishing Treasures
-							cost = {{"c", TIMEWARPED_BADGE, 150}},
-						}),
-						ig(33844, {	-- Barrel of Fish
-							cost = {{"c", TIMEWARPED_BADGE, 25}},
-						}),
-						ig(129948, {	-- Commendation of Honor Hold
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						ig(129951, {	-- Commendation of Lower City
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						ig(129949, {	-- Commendation of the Cenarion Expedition
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						ig(129945, {	-- Commendation of The Consortium
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						ig(129950, {	-- Commendation of the Keepers of Time
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						ig(129946, {	-- Commendation of The Sha'tar
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						ig(129947, {	-- Commendation of Thrallmar
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						ig(33857, {	-- Crate of Meat
-							cost = {{"c", TIMEWARPED_BADGE, 25}},
-						}),
+						ig(35348, { cost = { { "c", TIMEWARPED_BADGE, 150 } } }),	-- Bag of Fishing Treasures
+						ig(33844, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Barrel of Fish
+						ig(129948, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of Honor Hold
+						ig(129951, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of Lower City
+						ig(129949, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Cenarion Expedition
+						ig(129945, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of The Consortium
+						ig(129950, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Keepers of Time
+						ig(129946, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of The Sha'tar
+						ig(129947, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of Thrallmar
+						ig(33857, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Crate of Meat
 						ig(207112, {	-- Grimoire of the Void-Touched Fel Imp (CI!)
-							cost = {{"c", TIMEWARPED_BADGE, 1000}},
+							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
 							timeline = { ADDED_10_1_5 },
 						}),
 					}),
 					filter(MOUNTS, {
 						i(224399, {	-- Amani Hunting Bear (MOUNT!)
-							cost = {{"c", TIMEWARPED_BADGE, 5000}},
+							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
 							timeline = { ADDED_11_0_5 },
 						}),
-						i(129923, {	-- Eclipse Dragonhawk (MOUNT!)
-							cost = {{"c", TIMEWARPED_BADGE, 5000}},
-						}),
+						i(129923, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Eclipse Dragonhawk (MOUNT!)
 					}),
 					filter(TOYS, {
-						i(129929, {	-- Ever-Shifting Mirror (TOY!)
-							cost = {{"c", TIMEWARPED_BADGE, 500}},
-						}),
+						i(129929, { cost = { { "c", TIMEWARPED_BADGE, 500 } } }),	-- Ever-Shifting Mirror (TOY!)
 						i(151016, {	-- Fractured Necrolyte Skull (TOY!)
-							cost = {{"c", TIMEWARPED_BADGE, 750}},
+							cost = { { "c", TIMEWARPED_BADGE, 750 } },
 							timeline = { ADDED_7_2_5 },
 						}),
-						i(129926, {	-- Mark of the Ashtongue (TOY!)
-							cost = {{"c", TIMEWARPED_BADGE, 1250}},
-						}),
+						i(129926, { cost = { { "c", TIMEWARPED_BADGE, 1250 } } }),	-- Mark of the Ashtongue (TOY!)
 						i(151184, {	-- Verdant Throwing Sphere (TOY!)
-							cost = {{"c", TIMEWARPED_BADGE, 500}},
+							cost = { { "c", TIMEWARPED_BADGE, 500 } },
 							timeline = { ADDED_7_2_5 },
 						}),
 					}),
 					n(WEAPONS, {
-						i(129847, {	-- Azure-Shield of Coldarra
-							cost = {{"c", TIMEWARPED_BADGE, 35}},
-						}),
-						i(129845, {	-- Crossbow of Relentless Strikes
-							cost = {{"c", TIMEWARPED_BADGE, 100}},
-						}),
-						i(129858, {	-- Gavel of Naaru Blessings
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						i(129846, {	-- Mazthoril Honor Shield
-							cost = {{"c", TIMEWARPED_BADGE, 35}},
-						}),
-						i(129857, {	-- Scryer's Blade of Focus
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						i(129829, {	-- Staff of the Forest Lord
-							cost = {{"c", TIMEWARPED_BADGE, 100}},
-						}),
-						i(129828, {	-- Staff of the Soul-Eater
-							cost = {{"c", TIMEWARPED_BADGE, 100}},
-						}),
-						i(129861, {	-- Sword of Unyielding Force
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						i(129839, {	-- Talisman of Kalecgos
-							cost = {{"c", TIMEWARPED_BADGE, 35}},
-						}),
-						i(129827, {	-- The Blade of Harbingers
-							cost = {{"c", TIMEWARPED_BADGE, 100}},
-						}),
-						i(129931, {	-- The Mutilator
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						i(129856, {	-- Vanir's Fist of Brutality
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
+						i(129847, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Azure-Shield of Coldarra
+						i(129845, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Crossbow of Relentless Strikes
+						i(129858, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Gavel of Naaru Blessings
+						i(129846, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Mazthoril Honor Shield
+						i(129857, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Scryer's Blade of Focus
+						i(129829, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Staff of the Forest Lord
+						i(129828, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Staff of the Soul-Eater
+						i(129861, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Sword of Unyielding Force
+						i(129839, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Talisman of Kalecgos
+						i(129827, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- The Blade of Harbingers
+						i(129931, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- The Mutilator
+						i(129856, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Vanir's Fist of Brutality
 					}),
 				},
 			}),
@@ -2280,234 +2066,82 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 							}),
 
 							-- Anub'Arak
-							i(171615, {	-- Aegis of the Coliseum
-								races = HORDE_ONLY,
-							}),
-							i(171616, {	-- Anguish
-								races = HORDE_ONLY,
-							}),
-							i(171560, {	-- Archon Glaive
-								races = ALLIANCE_ONLY,
-							}),
-							i(171604, {	-- Ardent Guard
-								races = HORDE_ONLY,
-							}),
-							i(171583, {	-- Argent Resolve
-								races = ALLIANCE_ONLY,
-							}),
-							i(171525, {	-- Armbands of Dark Determination
-								races = HORDE_ONLY,
-							}),
-							i(171557, {	-- Armbands of the Ashen Saint
-								races = ALLIANCE_ONLY,
-							}),
-							i(171581, {	-- Baelgun's Heavy Crossbow
-								races = ALLIANCE_ONLY,
-							}),
-							i(171527, {	-- Band of the Traitor King
-								races = HORDE_ONLY,
-							}),
-							i(171543, {	-- Band of Deplorable Violence
-								races = ALLIANCE_ONLY,
-							}),
-							i(171548, {	-- Belt of Deathly Dominion
-								races = ALLIANCE_ONLY,
-							}),
-							i(171614, {	-- Belt of the Eternal
-								races = HORDE_ONLY,
-							}),
-							i(171556, {	-- Belt of the Forgotten Martyr
-								races = ALLIANCE_ONLY,
-							}),
-							i(171536, {	-- Bindings of the Ashen Saint
-								races = HORDE_ONLY,
-							}),
-							i(171610, {	-- Blackhorn Bludgeon
-								races = HORDE_ONLY,
-							}),
-							i(171533, {	-- Boots of the Icy Floe
-								races = HORDE_ONLY,
-							}),
-							i(171547, {	-- Bracers of Dark Determination
-								races = ALLIANCE_ONLY,
-							}),
-							i(171529, {	-- Breeches of the Deepening Void
-								races = HORDE_ONLY,
-							}),
-							i(171595, {	-- Bulwark of the Royal Guard
-								races = ALLIANCE_ONLY,
-							}),
-							i(171558, {	-- Chestguard of Flowing Elements
-								races = ALLIANCE_ONLY,
-							}),
-							i(171585, {	-- Chestguard of the Warden
-								races = ALLIANCE_ONLY,
-							}),
-							i(171597, {	-- Cinch of the Undying
-								races = ALLIANCE_ONLY,
-							}),
-							i(171589, {	-- Cold Convergence
-								races = ALLIANCE_ONLY,
-							}),
-							i(171584, {	-- Crusader's Glory
-								races = ALLIANCE_ONLY,
-							}),
-							i(171537, {	-- Cuirass of Flowing Elements
-								races = HORDE_ONLY,
-							}),
-							i(171612, {	-- Darkmaw Crossbow
-								races = HORDE_ONLY,
-							}),
-							i(171555, {	-- Footpads of the Icy Floe
-								races = HORDE_ONLY,
-							}),
-							i(171594, {	-- Fordragon Blades
-								races = ALLIANCE_ONLY,
-							}),
-							i(171608, {	-- Forsaken Bonecarver
-								races = HORDE_ONLY,
-							}),
-							i(171603, {	-- Frostblade Hatchet
-								races = HORDE_ONLY,
-							}),
-							i(171542, {	-- Gauntlets of Bitter Reprisal
-								races = HORDE_ONLY,
-							}),
-							i(171535, {	-- Girdle of the Forgotten Martyr
-								races = HORDE_ONLY,
-							}),
-							i(171561, {	-- Gloves of Bitter Reprisal
-								races = ALLIANCE_ONLY,
-							}),
-							i(171562, {	-- Gloves of the Lifeless Touch
-								races = ALLIANCE_ONLY,
-							}),
-							i(171546, {	-- Greaves of the 7th Legion
-								races = ALLIANCE_ONLY,
-							}),
-							i(171524, {	-- Greaves of the Saronite Citadel
-								races = HORDE_ONLY,
-							}),
-							i(171538, {	-- Handwraps of the Lifeless Touch
-								races = HORDE_ONLY,
-							}),
-							i(171541, {	-- Hellion Glaive
-								races = HORDE_ONLY,
-							}),
-							i(171526, {	-- Hellscream Slicer
-								races = HORDE_ONLY,
-							}),
-							i(171587, {	-- Helmet of the Crypt Lord
-								races = ALLIANCE_ONLY,
-							}),
-							i(171602, {	-- Helm of the Crypt Lord
-								races = HORDE_ONLY,
-							}),
-							i(171530, {	-- Leggings of the Awakening
-								races = HORDE_ONLY,
-							}),
-							i(171553, {	-- Leggings of the Deepening Void
-								races = ALLIANCE_ONLY,
-							}),
-							i(171531, {	-- Leggings of the Lurking Threat
-								races = HORDE_ONLY,
-							}),
-							i(171551, {	-- Legguards of the Lurking Threat
-								races = ALLIANCE_ONLY,
-							}),
-							i(171607, {	-- Legplates of Redeemed Blood
-								races = HORDE_ONLY,
-							}),
-							i(171596, {	-- Legplates of the Immortal Spider
-								races = ALLIANCE_ONLY,
-							}),
-							i(171592, {	-- Legplates of the Silver Hand
-								races = ALLIANCE_ONLY,
-							}),
-							i(171552, {	-- Legwraps of the Awakening
-								races = HORDE_ONLY,
-							}),
-							i(171539, {	-- Lurid Manifestation
-								races = HORDE_ONLY,
-							}),
-							i(171599, {	-- Mace of the Earthborn Chieftain
-								races = HORDE_ONLY,
-							}),
-							i(171540, {	-- Maiden's Adoration
-								races = HORDE_ONLY,
-							}),
-							i(171559, {	-- Maiden's Favor
-								races = ALLIANCE_ONLY,
-							}),
-							i(171532, {	-- Might of the Nerub
-								races = HORDE_ONLY,
-							}),
-							i(171554, {	-- Misery's End
-								races = ALLIANCE_ONLY,
-							}),
-							i(171606, {	-- Pauldrons of the Shadow Hunter
-								races = HORDE_ONLY,
-							}),
-							i(171591, {	-- Pauldrons of the Timeless Hunter
-								races = ALLIANCE_ONLY,
-							}),
-							i(171605, {	-- Perdition
-								races = HORDE_ONLY,
-							}),
-							i(171600, {	-- Pride of the Kor'kron
-								races = HORDE_ONLY,
-							}),
-							i(171528, {	-- Reign of the Dead
-								races = HORDE_ONLY,
-							}),
-							i(171549, {	-- Reign of the Unliving
-								races = ALLIANCE_ONLY,
-							}),
-							i(171611, {	-- Robes of the Sleepless
-								races = HORDE_ONLY,
-							}),
-							i(171545, {	-- Signet of the Traitor King
-								races = ALLIANCE_ONLY,
-							}),
-							i(171609, {	-- Shoulderpads of the Snow Bandit
-								races = HORDE_ONLY,
-							}),
-							i(171593, {	-- Spaulders of the Snow Bandit
-								races = ALLIANCE_ONLY,
-							}),
-							i(171601, {	-- Stoneskin Chestplate
-								races = HORDE_ONLY,
-							}),
-							i(171544, {	-- Stormpike Cleaver
-								races = ALLIANCE_ONLY,
-							}),
-							i(171550, {	-- Strength of the Nerub
-								races = ALLIANCE_ONLY,
-							}),
-							i(171534, {	-- Suffering's End
-								races = HORDE_ONLY,
-							}),
-							i(171613, {	-- Sunwalker Legguards
-								races = HORDE_ONLY,
-							}),
-							i(171590, {	-- The Grinder
-								races = ALLIANCE_ONLY,
-							}),
-							i(171582, {	-- The Lion's Maw
-								races = ALLIANCE_ONLY,
-							}),
-							i(171598, {	-- Vestments of the Sleepless
-								races = ALLIANCE_ONLY,
-							}),
-							i(171586, {	-- Vigilant Ward
-								races = ALLIANCE_ONLY,
-							}),
-							i(171523, {	-- Waistguard of Deathly Dominion
-								races = HORDE_ONLY,
-							}),
-							i(171588, {	-- Westfall Saber
-								races = ALLIANCE_ONLY,
-							}),
+							h(i(171615)),	-- Aegis of the Coliseum
+							h(i(171616)),	-- Anguish
+							a(i(171560)),	-- Archon Glaive
+							h(i(171604)),	-- Ardent Guard
+							a(i(171583)),	-- Argent Resolve
+							h(i(171525)),	-- Armbands of Dark Determination
+							a(i(171557)),	-- Armbands of the Ashen Saint
+							a(i(171581)),	-- Baelgun's Heavy Crossbow
+							h(i(171527)),	-- Band of the Traitor King
+							a(i(171543)),	-- Band of Deplorable Violence
+							a(i(171548)),	-- Belt of Deathly Dominion
+							h(i(171614)),	-- Belt of the Eternal
+							a(i(171556)),	-- Belt of the Forgotten Martyr
+							h(i(171536)),	-- Bindings of the Ashen Saint
+							h(i(171610)),	-- Blackhorn Bludgeon
+							h(i(171533)),	-- Boots of the Icy Floe
+							a(i(171547)),	-- Bracers of Dark Determination
+							h(i(171529)),	-- Breeches of the Deepening Void
+							a(i(171595)),	-- Bulwark of the Royal Guard
+							a(i(171558)),	-- Chestguard of Flowing Elements
+							a(i(171585)),	-- Chestguard of the Warden
+							a(i(171597)),	-- Cinch of the Undying
+							a(i(171589)),	-- Cold Convergence
+							a(i(171584)),	-- Crusader's Glory
+							h(i(171537)),	-- Cuirass of Flowing Elements
+							h(i(171612)),	-- Darkmaw Crossbow
+							h(i(171555)),	-- Footpads of the Icy Floe
+							a(i(171594)),	-- Fordragon Blades
+							h(i(171608)),	-- Forsaken Bonecarver
+							h(i(171603)),	-- Frostblade Hatchet
+							h(i(171542)),	-- Gauntlets of Bitter Reprisal
+							h(i(171535)),	-- Girdle of the Forgotten Martyr
+							a(i(171561)),	-- Gloves of Bitter Reprisal
+							a(i(171562)),	-- Gloves of the Lifeless Touch
+							a(i(171546)),	-- Greaves of the 7th Legion
+							h(i(171524)),	-- Greaves of the Saronite Citadel
+							h(i(171538)),	-- Handwraps of the Lifeless Touch
+							h(i(171541)),	-- Hellion Glaive
+							h(i(171526)),	-- Hellscream Slicer
+							a(i(171587)),	-- Helmet of the Crypt Lord
+							h(i(171602)),	-- Helm of the Crypt Lord
+							h(i(171530)),	-- Leggings of the Awakening
+							a(i(171553)),	-- Leggings of the Deepening Void
+							h(i(171531)),	-- Leggings of the Lurking Threat
+							a(i(171551)),	-- Legguards of the Lurking Threat
+							h(i(171607)),	-- Legplates of Redeemed Blood
+							a(i(171596)),	-- Legplates of the Immortal Spider
+							a(i(171592)),	-- Legplates of the Silver Hand
+							h(i(171552)),	-- Legwraps of the Awakening
+							h(i(171539)),	-- Lurid Manifestation
+							h(i(171599)),	-- Mace of the Earthborn Chieftain
+							h(i(171540)),	-- Maiden's Adoration
+							a(i(171559)),	-- Maiden's Favor
+							h(i(171532)),	-- Might of the Nerub
+							a(i(171554)),	-- Misery's End
+							h(i(171606)),	-- Pauldrons of the Shadow Hunter
+							a(i(171591)),	-- Pauldrons of the Timeless Hunter
+							h(i(171605)),	-- Perdition
+							h(i(171600)),	-- Pride of the Kor'kron
+							h(i(171528)),	-- Reign of the Dead
+							a(i(171549)),	-- Reign of the Unliving
+							h(i(171611)),	-- Robes of the Sleepless
+							a(i(171545)),	-- Signet of the Traitor King
+							h(i(171609)),	-- Shoulderpads of the Snow Bandit
+							a(i(171593)),	-- Spaulders of the Snow Bandit
+							h(i(171601)),	-- Stoneskin Chestplate
+							a(i(171544)),	-- Stormpike Cleaver
+							a(i(171550)),	-- Strength of the Nerub
+							h(i(171534)),	-- Suffering's End
+							h(i(171613)),	-- Sunwalker Legguards
+							a(i(171590)),	-- The Grinder
+							a(i(171582)),	-- The Lion's Maw
+							a(i(171598)),	-- Vestments of the Sleepless
+							a(i(171586)),	-- Vigilant Ward
+							h(i(171523)),	-- Waistguard of Deathly Dominion
+							a(i(171588)),	-- Westfall Saber
 							-- Heigan
 							i(171618),	-- Amulet of Autopsy			*14.01.2024
 							i(171515),	-- Bindings of the Decrepit
@@ -2579,9 +2213,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 			q(40173, {	-- The Unstable Prism
 				provider = { "i", 129928 },	-- Frigid Timewarped Prism
 				isWeekly = true,
-				groups = {
-					currency(TIMEWARPED_BADGE),
-				},
+				groups = { currency(TIMEWARPED_BADGE) },
 			}),
 		}),
 		n(VENDORS, {
@@ -2592,262 +2224,114 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 						filter(CLOTH, {
 							i(171999, {	-- Coldstep Sandals
 								races = ALLIANCE_ONLY,
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
+								cost = { { "c", TIMEWARPED_BADGE, 25 } },
 								timeline = { ADDED_8_2_5 },
 							}),
 							i(171995, {	-- Coldstep Slippers
 								races = HORDE_ONLY,
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
+								cost = { { "c", TIMEWARPED_BADGE, 25 } },
 								timeline = { ADDED_8_2_5 },
 							}),
-							i(129879, {	-- Gloves of False Gestures
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129892, {	-- Meteor Chaser's Raiment
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129869, {	-- Xintor's Expeditionary Boots
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
+							i(129879, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Gloves of False Gestures
+							i(129892, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Meteor Chaser's Raiment
+							i(129869, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Xintor's Expeditionary Boots
 						}),
 						filter(FINGER_F, {
-							i(129872, {	-- Band of Channeled Magic
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129876, {	-- Bloodshed Band
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129873, {	-- Renewal of Life
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129874, {	-- Ring of Invincibility
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129875, {	-- Signet of the Impregnable Fortress
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
+							i(129872, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Band of Channeled Magic
+							i(129876, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Bloodshed Band
+							i(129873, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Renewal of Life
+							i(129874, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Ring of Invincibility
+							i(129875, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Signet of the Impregnable Fortress
 						}),
 						filter(LEATHER, {
-							i(129871, {	-- Boots of Captain Ellis
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129881, {	-- Cat Burglar's Grips
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129891, {	-- Shadow Seeker's Tunic
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
+							i(129871, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Boots of Captain Ellis
+							i(129881, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Cat Burglar's Grips
+							i(129891, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Shadow Seeker's Tunic
 						}),
 						filter(MAIL, {
-							i(129877, {	-- Logsplitters
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129890, {	-- Longstrider's Vest
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129870, {	-- Pack-Ice Striders
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
+							i(129877, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Logsplitters
+							i(129890, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Longstrider's Vest
+							i(129870, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Pack-Ice Striders
 						}),
 						filter(NECK_F, {
-							i(129884, {	-- Brooch of the Wailing Night
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129882, {	-- Evoker's Charm
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129885, {	-- Frozen Tear of Elune
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
+							i(129884, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Brooch of the Wailing Night
+							i(129882, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Evoker's Charm
+							i(129885, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Frozen Tear of Elune
 						}),
 						filter(PLATE, {
-							i(129889, {	-- Castle Breaker's Battleplate
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129880, {	-- Gauntlets of the Kraken
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129868, {	-- Kyzoc's Ground Stompers
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129886, {	-- Shard of the Crystal Forest
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
-							i(129883, {	-- Spiked Battleguard Choker
-								cost = {{"c", TIMEWARPED_BADGE, 25}},
-							}),
+							i(129889, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Castle Breaker's Battleplate
+							i(129880, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Gauntlets of the Kraken
+							i(129868, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Kyzoc's Ground Stompers
+							i(129886, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Shard of the Crystal Forest
+							i(129883, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Spiked Battleguard Choker
 						}),
 						filter(TRINKET_F, {
-							i(129898, {	-- Mark of Supremacy
-								cost = {{"c", TIMEWARPED_BADGE, 50}},
-							}),
-							i(129896, {	-- Mirror of Truth
-								cost = {{"c", TIMEWARPED_BADGE, 50}},
-							}),
-							i(129893, {	-- Sundial of the Exiled
-								cost = {{"c", TIMEWARPED_BADGE, 50}},
-							}),
-							i(129897, {	-- The Egg of Mortal Essence
-								cost = {{"c", TIMEWARPED_BADGE, 50}},
-							}),
-							i(129895, {	-- Valor Medal of the First War
-								cost = {{"c", TIMEWARPED_BADGE, 50}},
-							}),
+							i(129898, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Mark of Supremacy
+							i(129896, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Mirror of Truth
+							i(129893, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Sundial of the Exiled
+							i(129897, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- The Egg of Mortal Essence
+							i(129895, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Valor Medal of the First War
 						}),
 					}),
 					filter(BATTLE_PETS, sharedDataSelf({ timeline = { ADDED_11_0_5 } }, {
-						i(231356, {	-- Specter (PET!)
-							cost = {{"c", TIMEWARPED_BADGE, 2200}},
-						}),
+						i(231356, { cost = { { "c", TIMEWARPED_BADGE, 2200 } } }),	-- Specter (PET!)
 					})),
 					filter(COSMETIC, sharedDataSelf({ timeline = { ADDED_11_0_5 } }, {
-						i(232042, {	-- Azure Magus' Blade
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232291, {	-- Battered Bulwark of the Argent Crusade
-							cost = {{"c", TIMEWARPED_BADGE, 2500}},
-						}),
-						i(232058, {	-- Ceremonial Stratholme Shield
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232060, {	-- Coldarra Spellbinder's Stave
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232043, {	-- Crystal-Maw Basher
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232019, {	-- Dark Ritualists Spellblade
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(231999, {	-- Dragonflayer's Heartpiercer
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232027, {	-- Dragonflayer's Iron Cleaver
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232052, {	-- Dragonflayer's Wing Splitter
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232063, {	-- Drakkari Head Splitter
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232026, {	-- Drakkari Voodoo Stick
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						iensemble(232316, {	-- Ensemble: Brunnhildar Scout's Kit
-							cost = {{"c", TIMEWARPED_BADGE, 2500}},
-						}),
-						iensemble(232313, {	-- Ensemble: Coldarra Spellbinder's Regalia
-							cost = {{"c", TIMEWARPED_BADGE, 2500}},
-						}),
-						iensemble(232317, {	-- Ensemble: Drakkari Stalker's Trappings
-							cost = {{"c", TIMEWARPED_BADGE, 2500}},
-						}),
-						iensemble(232314, {	-- Ensemble: Jotunheim Berserker's Battleplate
-							cost = {{"c", TIMEWARPED_BADGE, 2500}},
-						}),
-						iensemble(232315, {	-- Ensemble: Ymirjar Deathbringer's Battleplate
-							cost = {{"c", TIMEWARPED_BADGE, 2500}},
-						}),
-						i(232476, {	-- Explorer's League Tabard
-							cost = {{"c", TIMEWARPED_BADGE, 500}},
-							races = ALLIANCE_ONLY,
-						}),
-						i(232025, {	-- Frost Giant's Claws
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232000, {	-- Frosted Ymirheim Battle Bow
-							cost = {{"c", TIMEWARPED_BADGE, 1500}},
-						}),
-						i(232078, {	-- Ghostly Titan Astrolabe
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232055, {	-- Griffon's Teeth Ripper
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232477, {	-- Hand of Vengeance Tabard
-							cost = {{"c", TIMEWARPED_BADGE, 500}},
-							races = HORDE_ONLY,
-						}),
-						i(232004, {	-- Ironforge Hammerhead Rifle
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232064, {	-- Leviathan Mk II Crowd Control Blade
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232008, {	-- Magehunter's Ornate Dagger
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232020, {	-- Stormforged Short Blade
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232059, {	-- Tainted Keeper's Visage
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232041, {	-- Titan-Spark Longblade
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232010, {	-- Vrykul Gutripper
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232028, {	-- Warsong Coldweather Cleaver
-							cost = {{"c", TIMEWARPED_BADGE, 1200}},
-						}),
-						i(232003, {	-- Wolf-Eyed Sharpshooter
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
-						i(232056, {	-- Ymirjar Battle Harpoon
-							cost = {{"c", TIMEWARPED_BADGE, 1800}},
-						}),
+						i(232042, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Azure Magus' Blade
+						i(232291, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Battered Bulwark of the Argent Crusade
+						i(232058, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Ceremonial Stratholme Shield
+						i(232060, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Coldarra Spellbinder's Stave
+						i(232043, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Crystal-Maw Basher
+						i(232019, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Dark Ritualists Spellblade
+						i(231999, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Dragonflayer's Heartpiercer
+						i(232027, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Dragonflayer's Iron Cleaver
+						i(232052, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Dragonflayer's Wing Splitter
+						i(232063, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Drakkari Head Splitter
+						i(232026, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Drakkari Voodoo Stick
+						iensemble(232316, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Ensemble: Brunnhildar Scout's Kit
+						iensemble(232313, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Ensemble: Coldarra Spellbinder's Regalia
+						iensemble(232317, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Ensemble: Drakkari Stalker's Trappings
+						iensemble(232314, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Ensemble: Jotunheim Berserker's Battleplate
+						iensemble(232315, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Ensemble: Ymirjar Deathbringer's Battleplate
+						a(i(232476, { cost = { { "c", TIMEWARPED_BADGE, 500 } } })),	-- Explorer's League Tabard
+						i(232025, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Frost Giant's Claws
+						i(232000, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Frosted Ymirheim Battle Bow
+						i(232078, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Ghostly Titan Astrolabe
+						i(232055, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Griffon's Teeth Ripper
+						h(i(232477, { cost = { { "c", TIMEWARPED_BADGE, 500 } } })),	-- Hand of Vengeance Tabard
+						i(232004, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Ironforge Hammerhead Rifle
+						i(232064, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Leviathan Mk II Crowd Control Blade
+						i(232008, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Magehunter's Ornate Dagger
+						i(232020, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Stormforged Short Blade
+						i(232059, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Tainted Keeper's Visage
+						i(232041, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Titan-Spark Longblade
+						i(232010, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Vrykul Gutripper
+						i(232028, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Warsong Coldweather Cleaver
+						i(232003, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Wolf-Eyed Sharpshooter
+						i(232056, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Ymirjar Battle Harpoon
 					})),
 					filter(MISC, {
-						i(46007, {	-- Bag of Fishing Treasures
-							cost = {{"c", TIMEWARPED_BADGE, 150}},
-						}),
-						i(129955, {	-- Commendation of the Alliance Vanguard
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						i(129942, {	-- Commendation of the Argent Crusade
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						i(129941, {	-- Commendation of the Ebon Blade
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						i(129954, {	-- Commendation of the Horde Expedition
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						i(129940, {	-- Commendation of the Kirin Tor
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						i(129943, {	-- Commendation of the Sons of Hodir
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						i(129944, {	-- Commendation of the Wyrmrest Accord
-							cost = {{"c", TIMEWARPED_BADGE, 50}},
-						}),
-						i(44113, {	-- Small Spice Bag
-							cost = {{"c", TIMEWARPED_BADGE, 25}},
-						}),
+						i(46007, { cost = { { "c", TIMEWARPED_BADGE, 150 } } }),	-- Bag of Fishing Treasures
+						i(129955, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Alliance Vanguard
+						i(129942, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Argent Crusade
+						i(129941, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Ebon Blade
+						i(129954, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Horde Expedition
+						i(129940, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Kirin Tor
+						i(129943, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Sons of Hodir
+						i(129944, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Wyrmrest Accord
+						i(44113, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Small Spice Bag
 					}),
 					filter(MOUNTS, {
 						i(231374, {	-- Enchanted Spellweave Carpet (MOUNT!)
-							cost = {{"c", TIMEWARPED_BADGE, 5000}},
+							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
 							timeline = { ADDED_11_0_5 },
 						}),
-						i(129922, {	-- Ironbound Wraithcharger (MOUNT!)
-							cost = {{"c", TIMEWARPED_BADGE, 5000}},
-						}),
+						i(129922, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Ironbound Wraithcharger (MOUNT!)
 					}),
 					filter(TOYS, {
-						i(129965, {	-- Grizzlesnout's Fang (TOY!)
-							cost = {{"c", TIMEWARPED_BADGE, 750}},
-						}),
-						i(129952, {	-- Hourglass of Eternity (TOY!)
-							cost = {{"c", TIMEWARPED_BADGE, 2000}},
-						}),
-						i(129938, {	-- Will of Northrend (TOY!)
-							cost = {{"c", TIMEWARPED_BADGE, 1500}},
-						}),
+						i(129965, { cost = { { "c", TIMEWARPED_BADGE, 750 } } }),	-- Grizzlesnout's Fang (TOY!)
+						i(129952, { cost = { { "c", TIMEWARPED_BADGE, 2000 } } }),	-- Hourglass of Eternity (TOY!)
+						i(129938, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Will of Northrend (TOY!)
 					}),
 				},
 			}),
@@ -3939,89 +3423,42 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 		}),
 		n(VENDORS, {
 			n(101759, {	-- Kiatke <Timewalking Vendor>
-				maps = {
-					STORMWIND_CITY,
-					ORGRIMMAR,
-				},
+				maps = { STORMWIND_CITY, ORGRIMMAR },
 				groups = {
 					n(ARMOR, {
 						filter(CLOTH, {
-							i(133536, {	-- Bracers of the Black Dream
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(133526, {	-- Lightwarper Vestments
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(133532, {	-- Vestal's Irrepressible Girdle
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(133536, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Bracers of the Black Dream
+							i(133526, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Lightwarper Vestments
+							i(133532, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Vestal's Irrepressible Girdle
 						}),
 						filter(FINGER_F, {
-							i(133521, {	-- Band of Reconstruction
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(133523, {	-- Emergency Descent Loop
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(133522, {	-- Ring of Torn Flesh
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(133520, {	-- Seal of the Grand Architect
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(133524, {	-- Signet of the Resolute
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(133521, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Band of Reconstruction
+							i(133523, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Emergency Descent Loop
+							i(133522, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Ring of Torn Flesh
+							i(133520, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Seal of the Grand Architect
+							i(133524, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Signet of the Resolute
 						}),
 						filter(LEATHER, {
-							i(133529, {	-- Belt of Hidden Keys
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(133535, {	-- Bracers of Manifold Pockets
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(133528, {	-- Decaying Herbalist's Robes
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(133529, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Belt of Hidden Keys
+							i(133535, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Bracers of Manifold Pockets
+							i(133528, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Decaying Herbalist's Robes
 						}),
 						filter(MAIL, {
-							i(133530, {	-- Cord of Dragon Sinew
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(133534, {	-- Dragonbelly Bracers
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(133527, {	-- Ghostworld Chestguard
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(133530, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Cord of Dragon Sinew
+							i(133534, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Dragonbelly Bracers
+							i(133527, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Ghostworld Chestguard
 						}),
 						filter(PLATE, {
-							i(133531, {	-- Blinding Girdle of Truth
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(133525, {	-- Bones of the Damned
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(133533, {	-- Flashing Bracers of Warmth
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(133531, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Blinding Girdle of Truth
+							i(133525, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Bones of the Damned
+							i(133533, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Flashing Bracers of Warmth
 						}),
 						filter(TRINKET_F, {
-							i(133538, {	-- Bottled Wishes
-								cost = { { "c", TIMEWARPED_BADGE, 50 } },
-							}),
-							i(133541, {	-- Fire of the Deep
-								cost = { { "c", TIMEWARPED_BADGE, 50 } },
-							}),
-							i(133537, {	-- Kiroptyric Sigil
-								cost = { { "c", TIMEWARPED_BADGE, 50 } },
-							}),
-							i(133539, {	-- Reflection of the Light
-								cost = { { "c", TIMEWARPED_BADGE, 50 } },
-							}),
-							i(133540, {	-- Rotting Skull
-								cost = { { "c", TIMEWARPED_BADGE, 50 } },
-							}),
+							i(133538, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Bottled Wishes
+							i(133541, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Fire of the Deep
+							i(133537, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Kiroptyric Sigil
+							i(133539, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Reflection of the Light
+							i(133540, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Rotting Skull
 						}),
 					}),
 					filter(COSMETIC, sharedDataSelf({ timeline = { ADDED_11_0_7 } }, {
@@ -4037,18 +3474,10 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 							cost = { { "c", TIMEWARPED_BADGE, 1800 } },
 							timeline = { ADDED_11_2_0 },
 						}),
-						iensemble(234859, {	-- Ensemble: Twilight Acolyte's Regalia
-							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
-						}),
-						iensemble(234857, {	-- Ensemble: Twilight Hunter's Guise
-							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
-						}),
-						iensemble(234856, {	-- Ensemble: Twilight Zealot's Battleplate
-							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
-						}),
-						iensemble(234855, {	-- Ensemble: Vestments of the Twisted Grove
-							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
-						}),
+						iensemble(234859, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Ensemble: Twilight Acolyte's Regalia
+						iensemble(234857, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Ensemble: Twilight Hunter's Guise
+						iensemble(234856, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Ensemble: Twilight Zealot's Battleplate
+						iensemble(234855, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Ensemble: Vestments of the Twisted Grove
 						i(234860, {	-- Explorer's League Deepholm Expedition Tabard
 							races = ALLIANCE_ONLY,
 							cost = { { "c", TIMEWARPED_BADGE, 500 } },
@@ -4123,32 +3552,16 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 						}),
 					})),
 					filter(MISC, {
-						ig(67414, {	-- Bag of Shiny Things
-							cost = { { "c", TIMEWARPED_BADGE, 150 } },
-						}),
-						ig(133150, {	-- Commendation of the Dragonmaw Clan
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						ig(133159, {	-- Commendation of The Earthen Ring
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						ig(133152, {	-- Commendation of the Guardians of Hyjal
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						ig(133154, {	-- Commendation of the Ramkahen
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						ig(133151, {	-- Commendation of the Wildhammer Clan
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						ig(133160, {	-- Commendation of Therazane
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
+						ig(67414, { cost = { { "c", TIMEWARPED_BADGE, 150 } } }),	-- Bag of Shiny Things
+						ig(133150, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Dragonmaw Clan
+						ig(133159, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of The Earthen Ring
+						ig(133152, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Guardians of Hyjal
+						ig(133154, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Ramkahen
+						ig(133151, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Wildhammer Clan
+						ig(133160, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of Therazane
 					}),
 					filter(MOUNTS, sharedDataSelf({ timeline = { ADDED_11_0_7 } }, {
-						i(234730, {	-- Broodling of Sinestra (MOUNT!)
-							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
-						}),
+						i(234730, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Broodling of Sinestra (MOUNT!)
 					})),
 					filter(RECIPES, {
 						i(13497, {	-- Recipe: Greater Arcane Protection Potion (RECIPE!)
@@ -4189,12 +3602,8 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 						}),
 					}),
 					filter(TOYS, {
-						i(133511, {	-- Gurboggle's Gleaming Bauble (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(133542, {	-- Tosselwrench's Mega-Accurate Simulation Viewfinder (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 3000 } },
-						}),
+						i(133511, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Gurboggle's Gleaming Bauble (TOY!)
+						i(133542, { cost = { { "c", TIMEWARPED_BADGE, 3000 } } }),	-- Tosselwrench's Mega-Accurate Simulation Viewfinder (TOY!)
 					}),
 				},
 			}),
@@ -4227,9 +3636,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 				e(192, {	-- Beth'tilac
 					creatureID = 52498,
 					groups = {
-						i(152976, {	-- Cinderweb Recluse (PET!)
-							timeline = { ADDED_7_3_0 },
-						}),
+						i(152976, { timeline = { ADDED_7_3_0 } }),	-- Cinderweb Recluse (PET!)
 						i(171701),	-- Funeral Pyre
 						i(171664),	-- Mandible of Beth'tilac
 						i(171700),	-- Ward of the Red Widow
@@ -4838,9 +4245,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_MISTS_O
 				timeline = { ADDED_9_1_5 },
 				description = "Can drop from the last boss of any 'Mists of Pandaria Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
 			}),
-			i(143776, {	-- Shrouded Timewarped Coin
-				description = "Drops from the last boss of any 'Mists of Pandaria Timewalking' dungeon.",
-			}),
+			i(143776, { description = "Drops from the last boss of any 'Mists of Pandaria Timewalking' dungeon." }),	-- Shrouded Timewarped Coin
 		}),
 		n(QUESTS, {
 			-- TW MoP Quest under level 80
@@ -4864,263 +4269,113 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_MISTS_O
 				groups = {
 					n(ARMOR, {
 						filter(BACK_F, {
-							i(144054, {	-- Blackguard Cape
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(144055, {	-- Sagewhisper's Wrap
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(144054, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Blackguard Cape
+							i(144055, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Sagewhisper's Wrap
 						}),
 						filter(CLOTH, {
-							i(144044, {	-- Gloves of Red Feathers
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(144056, {	-- Leggings of the Poisoned Soul
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(144060, {	-- Mantle of the Golden Sun
-								cost = { { "c", TIMEWARPED_BADGE, 35 } },
-							}),
-							i(144051, {	-- Storm-Sing Sandals
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(144044, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Gloves of Red Feathers
+							i(144056, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Leggings of the Poisoned Soul
+							i(144060, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Mantle of the Golden Sun
+							i(144051, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Storm-Sing Sandals
 						}),
 						filter(LEATHER, {
-							i(144057, {	-- Dreadsworn Slayer Legs
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(144045, {	-- Fingers of the Loneliest Monk
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(144050, {	-- Tukka-Tuk's Hairy Boots
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(144061, {	-- Whitepetal Shoulderguards
-								cost = { { "c", TIMEWARPED_BADGE, 35 } },
-							}),
+							i(144057, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Dreadsworn Slayer Legs
+							i(144045, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Fingers of the Loneliest Monk
+							i(144050, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Tukka-Tuk's Hairy Boots
+							i(144061, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Whitepetal Shoulderguards
 						}),
 						filter(MAIL, {
-							i(144058, {	-- Locust Swarm Legguards
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(144046, {	-- Ravenmane's Gloves
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(144049, {	-- Sandals of the Elder Sage
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(144062, {	-- Windwalker Spaulders
-								cost = { { "c", TIMEWARPED_BADGE, 35 } },
-							}),
+							i(144058, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Locust Swarm Legguards
+							i(144046, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Ravenmane's Gloves
+							i(144049, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Sandals of the Elder Sage
+							i(144062, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Windwalker Spaulders
 						}),
 						filter(NECK_F, {
-							i(144052, {	-- Bloodseeker's Solitaire
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(144053, {	-- Choker of the Klaxxi'va
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(144052, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Bloodseeker's Solitaire
+							i(144053, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Choker of the Klaxxi'va
 						}),
 						filter(PLATE, {
-							i(144059, {	-- Ambersmith Legplates
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(144047, {	-- Gauntlets of Jade Sutras
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(144063, {	-- Stonetoe Spaulders
-								cost = { { "c", TIMEWARPED_BADGE, 35 } },
-							}),
-							i(144048, {	-- Yu'lon Guardian Boots
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(144059, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Ambersmith Legplates
+							i(144047, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Gauntlets of Jade Sutras
+							i(144063, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Stonetoe Spaulders
+							i(144048, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Yu'lon Guardian Boots
 						}),
 						filter(TRINKET_F, {
-							i(144070, {	-- Shado-Pan Dragon Gun
-								cost = { { "c", TIMEWARPED_BADGE, 50 } },
-							}),
+							i(144070, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Shado-Pan Dragon Gun
 						}),
 					}),
 					filter(COSMETIC, sharedDataSelf({ timeline = { ADDED_11_0_7 } }, {
-						i(234775, {	-- Amber Pandaren Fan
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
-						i(234763, {	-- Bloody Expeditionary Cleaver
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(234783, {	-- Caravan Guard's Buckler
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(234774, {	-- Crimson Amber Incubator
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						i(234796, {	-- Embroidered Shado-Pan Kilt
-							cost = { { "c", TIMEWARPED_BADGE, 800 } },
-						}),
-						i(234762, {	-- Embroidered Shado-Pan Robes
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
-						i(234764, {	-- Fist of Knives
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						i(234767, {	-- Flame-Bladed Long Sword
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(234765, {	-- Flame-Bladed Steel Sword
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						i(234794, {	-- Gilded Shado-Pan Kilt
-							cost = { { "c", TIMEWARPED_BADGE, 800 } },
-						}),
-						i(234759, {	-- Gilded Shado-Pan Robes
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
-						i(234789, {	-- Gourd-Topped Mallet
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						i(234773, {	-- Imperial Gut Render
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						i(234768, {	-- Jungle Gourd Splitter
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
-						i(234757, {	-- Kor'kron Pauldrons
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
-						i(234756, {	-- Kor'kron Tabard
-							cost = { { "c", TIMEWARPED_BADGE, 500 } },
-						}),
-						i(234772, {	-- Kris of the Mogu Shaman
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						i(234771, {	-- Mogu Lightning Spitter
-							cost = { { "c", TIMEWARPED_BADGE, 1800 } },
-						}),
-						i(234781, {	-- Mogu'shan Vault's Improvised Shield
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(234787, {	-- Mogu'shan Warden's Crystal Spear
-							cost = { { "c", TIMEWARPED_BADGE, 1800 } },
-						}),
-						i(234784, {	-- Pandaren Bolt Thrower
-							cost = { { "c", TIMEWARPED_BADGE, 1800 } },
-						}),
-						i(234770, {	-- Pandaren Guard's Halberd
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(234769, {	-- Pandaren Guard's Poleaxe
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(234791, {	-- Reforged Harmonic Mallet
-							cost = { { "c", TIMEWARPED_BADGE, 3000 } },
-						}),
-						i(234790, {	-- Restored Harmonic Mallet
-							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
-						}),
-						i(234766, {	-- Ringed Pandaren Falchion
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						i(234776, {	-- Saurok Mystic's Voodoo Stick
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
+						i(234775, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Amber Pandaren Fan
+						i(234763, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Bloody Expeditionary Cleaver
+						i(234783, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Caravan Guard's Buckler
+						i(234774, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Crimson Amber Incubator
+						i(234796, { cost = { { "c", TIMEWARPED_BADGE, 800 } } }),	-- Embroidered Shado-Pan Kilt
+						i(234762, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Embroidered Shado-Pan Robes
+						i(234764, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Fist of Knives
+						i(234767, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Flame-Bladed Long Sword
+						i(234765, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Flame-Bladed Steel Sword
+						i(234794, { cost = { { "c", TIMEWARPED_BADGE, 800 } } }),	-- Gilded Shado-Pan Kilt
+						i(234759, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Gilded Shado-Pan Robes
+						i(234789, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Gourd-Topped Mallet
+						i(234773, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Imperial Gut Render
+						i(234768, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Jungle Gourd Splitter
+						i(234757, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Kor'kron Pauldrons
+						i(234756, { cost = { { "c", TIMEWARPED_BADGE, 500 } } }),	-- Kor'kron Tabard
+						i(234772, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Kris of the Mogu Shaman
+						i(234771, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Mogu Lightning Spitter
+						i(234781, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Mogu'shan Vault's Improvised Shield
+						i(234787, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Mogu'shan Warden's Crystal Spear
+						i(234784, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Pandaren Bolt Thrower
+						i(234770, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Pandaren Guard's Halberd
+						i(234769, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Pandaren Guard's Poleaxe
+						i(234791, { cost = { { "c", TIMEWARPED_BADGE, 3000 } } }),	-- Reforged Harmonic Mallet
+						i(234790, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Restored Harmonic Mallet
+						i(234766, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Ringed Pandaren Falchion
+						i(234776, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Saurok Mystic's Voodoo Stick
 						i(234795, {	-- Shado-Pan Guise
 							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
 							races = { PANDAREN_NEUTRAL, PANDAREN_ALLIANCE, PANDAREN_HORDE },
 						}),
-						i(234778, {	-- Staff of the Jade Serpent
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(234777, {	-- Stave-Master's Spire
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(234755, {	-- Tabard of the Pandaren Elders
-							cost = { { "c", TIMEWARPED_BADGE, 500 } },
-						}),
+						i(234778, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Staff of the Jade Serpent
+						i(234777, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Stave-Master's Spire
+						i(234755, { cost = { { "c", TIMEWARPED_BADGE, 500 } } }),	-- Tabard of the Pandaren Elders
 					})),
 					filter(BATTLE_PETS, {
-						i(143953, {	-- Infinite Hatchling (PET!)
-							cost = { { "c", TIMEWARPED_BADGE, 2200 } },
-						}),
-						i(143954, {	-- Paradox Spirit (PET!)
-							cost = { { "c", TIMEWARPED_BADGE, 2200 } },
-						}),
+						i(143953, { cost = { { "c", TIMEWARPED_BADGE, 2200 } } }),	-- Infinite Hatchling (PET!)
+						i(143954, { cost = { { "c", TIMEWARPED_BADGE, 2200 } } }),	-- Paradox Spirit (PET!)
 					}),
 					filter(MISC, {
-						i(143947, {	-- Commendation of Emperor Shaohao
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(143944, {	-- Commendation of Operation: Shieldwall
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(143946, {	-- Commendation of The Anglers
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(143938, {	-- Commendation of The August Celestials
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(143943, {	-- Commendation of the Dominance Offensive
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(143937, {	-- Commendation of the Golden Lotus
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(143940, {	-- Commendation of the Kirin Tor Offensive
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(143935, {	-- Commendation of The Klaxxi
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(143942, {	-- Commendation of the Order of the Cloud Serpent
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(143936, {	-- Commendation of the Shado-Pan
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(143945, {	-- Commendation of the Shado-Pan Assault
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(143939, {	-- Commendation of the Sunreaver Onslaught
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(143941, {	-- Commendation of The Tillers
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
+						i(143947, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of Emperor Shaohao
+						i(143944, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of Operation: Shieldwall
+						i(143946, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of The Anglers
+						i(143938, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of The August Celestials
+						i(143943, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Dominance Offensive
+						i(143937, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Golden Lotus
+						i(143940, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Kirin Tor Offensive
+						i(143935, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of The Klaxxi
+						i(143942, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Order of the Cloud Serpent
+						i(143936, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Shado-Pan
+						i(143945, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Shado-Pan Assault
+						i(143939, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Sunreaver Onslaught
+						i(143941, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of The Tillers
 						-- Quest Items
-						i(79265, {	-- Blue Feather
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(79266, {	-- Jade Cat
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(79267, {	-- Lovely Apple
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(79268, {	-- Marsh Lily
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(79264, {	-- Ruby Shard
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(143948, {	-- Chilled Satchel of Vegetables
-							cost = { { "c", TIMEWARPED_BADGE, 25 } },
-						}),
+						i(79265, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Blue Feather
+						i(79266, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Jade Cat
+						i(79267, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Lovely Apple
+						i(79268, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Marsh Lily
+						i(79264, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Ruby Shard
+						i(143948, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Chilled Satchel of Vegetables
 					}),
 					filter(MOUNTS, {
 						i(234740, {	-- Copper-Maned Quilen Reins (MOUNT!)
 							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
 							timeline = { ADDED_11_0_7 },
 						}),
-						i(87775, {	-- Yu'lei, Daughter of Jade (MOUNT!)
-							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
-						}),
+						i(87775, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Yu'lei, Daughter of Jade (MOUNT!)
 					}),
 					filter(TOYS, {
-						i(144072, {	-- Adopted Puppy Crate (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
-						i(144393, {	-- Portable Yak Wash (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 500 } },
-						}),
+						i(144072, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Adopted Puppy Crate (TOY!)
+						i(144393, { cost = { { "c", TIMEWARPED_BADGE, 500 } } }),	-- Portable Yak Wash (TOY!)
 					}),
 				},
 			}),
@@ -5508,12 +4763,8 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 				timeline = { ADDED_9_1_5 },
 				description = "Can drop from the last boss of any 'Warlords of Draenor Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
 			}),
-			i(167921, {	-- Shimmering Timewarped Crystal (A)
-				description = "Drops from the last boss of any 'Warlords of Draenor Timewalking' dungeon.",
-			}),
-			i(167922, {	-- Shimmering Timewarped Crystal (H)
-				description = "Drops from the last boss of any 'Warlords of Draenor Timewalking' dungeon.",
-			}),
+			i(167921, { description = "Drops from the last boss of any 'Warlords of Draenor Timewalking' dungeon." }),	-- Shimmering Timewarped Crystal (A) (QS!)
+			i(167922, { description = "Drops from the last boss of any 'Warlords of Draenor Timewalking' dungeon." }),	-- Shimmering Timewarped Crystal (H) (QS!)
 		}),
 		n(QUESTS, {
 			-- TW WoD Quest under level 80
@@ -5532,13 +4783,13 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 				groups = { i(232877) },	-- Timely Goodie Bag
 			}),
 			q(55498, {	-- The Shimmering Crystal (A)
-				provider = { "i", 167921 },	-- Shimmering Timewarped Crystal (A)
+				qs = 167921,	-- Shimmering Timewarped Crystal (A) (QS!)
 				races = ALLIANCE_ONLY,
 				isWeekly = true,
 				groups = { currency(TIMEWARPED_BADGE) },
 			}),
 			q(55499, {	-- The Shimmering Crystal (H)
-				provider = { "i", 167922 },	-- Shimmering Timewarped Crystal (H)
+				qs = 167922,	-- Shimmering Timewarped Crystal (H) (QS!)
 				races = HORDE_ONLY,
 				isWeekly = true,
 				groups = { currency(TIMEWARPED_BADGE) },
@@ -5551,60 +4802,28 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 				groups = {
 					n(ARMOR, {
 						filter(CLOTH, {
-							i(109074, {	-- Fine Void-Chain Cinch
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(116765, {	-- Positive Pantaloons
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(127296, {	-- Twisted Taboo Handwraps
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(116110, {	-- Zorkra's Hood
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(109074, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Fine Void-Chain Cinch
+							i(116765, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Positive Pantaloons
+							i(127296, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Twisted Taboo Handwraps
+							i(116110, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Zorkra's Hood
 						}),
 						filter(LEATHER, {
-							i(127304, {	-- Cave Keeper Wraps
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(113557, {	-- Dragonrider's Tinkered Leggings
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(109057, {	-- Frogskin Diving Cap
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(116834, {	-- Whitesea's Waistwrap
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(127304, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Cave Keeper Wraps
+							i(113557, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Dragonrider's Tinkered Leggings
+							i(109057, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Frogskin Diving Cap
+							i(116834, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Whitesea's Waistwrap
 						}),
 						filter(MAIL, {
-							i(112096, {	-- Dented Ogre Skullcap
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(119372, {	-- Ironstudded Scale Girdle
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(119370, {	-- Rattlekilt
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(127311, {	-- Serpentine Gloves
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(112096, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Dented Ogre Skullcap
+							i(119372, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Ironstudded Scale Girdle
+							i(119370, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Rattlekilt
+							i(127311, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Serpentine Gloves
 						}),
 						filter(PLATE, {
-							i(119382, {	-- Hershak's Heavy Legguards
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(127319, {	-- Krag'goth's Iron Gauntlets
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(119384, {	-- Krud's Girthy Girdle
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(127320, {	-- Mo'gruth's Discarded Parade Helm
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(119382, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Hershak's Heavy Legguards
+							i(127319, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Krag'goth's Iron Gauntlets
+							i(119384, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Krud's Girthy Girdle
+							i(127320, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Mo'gruth's Discarded Parade Helm
 						}),
 					}),
 					filter(COSMETIC, sharedDataSelf({ timeline = { ADDED_11_0_7 } }, {
@@ -5636,18 +4855,10 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
 							timeline = { ADDED_11_1_7 },
 						}),
-						iensemble(234903, {	-- Ensemble: Gorgrond Cragstalker's Hunting Gear
-							cost = { { "c", TIMEWARPED_BADGE, 4000 } },
-						}),
-						iensemble(234901, {	-- Ensemble: Karabor Priest's Vestments
-							cost = { { "c", TIMEWARPED_BADGE, 4000 } },
-						}),
-						iensemble(234904, {	-- Ensemble: Shadowmoon Anchorite's Guardplate
-							cost = { { "c", TIMEWARPED_BADGE, 4000 } },
-						}),
-						iensemble(234902, {	-- Ensemble: Shattrath Artificer's Regalia
-							cost = { { "c", TIMEWARPED_BADGE, 4000 } },
-						}),
+						iensemble(234903, { cost = { { "c", TIMEWARPED_BADGE, 4000 } } }),	-- Ensemble: Gorgrond Cragstalker's Hunting Gear
+						iensemble(234901, { cost = { { "c", TIMEWARPED_BADGE, 4000 } } }),	-- Ensemble: Karabor Priest's Vestments
+						iensemble(234904, { cost = { { "c", TIMEWARPED_BADGE, 4000 } } }),	-- Ensemble: Shadowmoon Anchorite's Guardplate
+						iensemble(234902, { cost = { { "c", TIMEWARPED_BADGE, 4000 } } }),	-- Ensemble: Shattrath Artificer's Regalia
 						i(244725, {	-- Frostwall Defender's Axe
 							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
 							timeline = { ADDED_11_1_7 },
@@ -5676,9 +4887,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 							cost = { { "c", TIMEWARPED_BADGE, 2000 } },
 							timeline = { ADDED_11_1_7 },
 						}),
-						i(234907, {	-- Tattered Iron Horde Tabard
-							cost = { { "c", TIMEWARPED_BADGE, 500 } },
-						}),
+						i(234907, { cost = { { "c", TIMEWARPED_BADGE, 500 } } }),	-- Tattered Iron Horde Tabard
 						i(250777, {	-- Time-Lost Bite of the Frostwolves
 							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
 							timeline = { ADDED_11_2_5 },
@@ -5705,61 +4914,31 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 						}),
 					})),
 					filter(MISC, {
-						i(167924, {	-- Commendation of the Arakkoa Outcasts
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(167928, {	-- Commendation of the Frostwolf Orcs
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(167930, {	-- Commendation of the Laughing Skull Orcs
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(167925, {	-- Commendation of the Order of the Awakened
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(167927, {	-- Commendation of the Saberstalkers
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(167926, {	-- Commendation of the Steamwheedle Preservation Society
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(168017, {	-- Commendation of Vol'jin's Headhunters
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
+						i(167924, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Arakkoa Outcasts
+						i(167928, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Frostwolf Orcs
+						i(167930, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Laughing Skull Orcs
+						i(167925, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Order of the Awakened
+						i(167927, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Saberstalkers
+						i(167926, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Steamwheedle Preservation Society
+						i(168017, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of Vol'jin's Headhunters
 					}),
 					filter(MOUNTS, {
-						i(167894, {	-- Beastlord's Irontusk (MOUNT!)
-							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
-						}),
-						i(167895, {	-- Beastlord's Warwolf (MOUNT!)
-							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
-						}),
+						i(167894, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Beastlord's Irontusk (MOUNT!)
+						i(167895, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Beastlord's Warwolf (MOUNT!)
 						i(234716, {	-- Nightfall Skyreaver's Reins (MOUNT!)
 							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
 							timeline = { ADDED_11_0_7 },
 						}),
 					}),
 					filter(TOYS, {
-						i(168012, {	-- Apexis Focusing Shard (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 500 } },
-						}),
-						i(168014, {	-- Banner of the Burning Blade (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 750 } },
-						}),
+						i(168012, { cost = { { "c", TIMEWARPED_BADGE, 500 } } }),	-- Apexis Focusing Shard (TOY!)
+						i(168014, { cost = { { "c", TIMEWARPED_BADGE, 750 } } }),	-- Banner of the Burning Blade (TOY!)
 					}),
 					n(WEAPONS, {
-						i(119226, {	-- Blammo's Blammer
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(127339, {	-- Forgotten Champion's Blade
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(119396, {	-- Shadowspeaker's Shard
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(113287, {	-- Shard of Scorn
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
+						i(119226, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Blammo's Blammer
+						i(127339, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Forgotten Champion's Blade
+						i(119396, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Shadowspeaker's Shard
+						i(113287, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Shard of Scorn
 					}),
 				},
 			}),
@@ -5769,60 +4948,28 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 				groups = {
 					n(ARMOR, {
 						filter(CLOTH, {
-							i(109074, {	-- Fine Void-Chain Cinch
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(116765, {	-- Positive Pantaloons
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(127296, {	-- Twisted Taboo Handwraps
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(116110, {	-- Zorkra's Hood
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(109074, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Fine Void-Chain Cinch
+							i(116765, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Positive Pantaloons
+							i(127296, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Twisted Taboo Handwraps
+							i(116110, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Zorkra's Hood
 						}),
 						filter(LEATHER, {
-							i(127304, {	-- Cave Keeper Wraps
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(113557, {	-- Dragonrider's Tinkered Leggings
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(109057, {	-- Frogskin Diving Cap
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(116834, {	-- Whitesea's Waistwrap
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(127304, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Cave Keeper Wraps
+							i(113557, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Dragonrider's Tinkered Leggings
+							i(109057, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Frogskin Diving Cap
+							i(116834, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Whitesea's Waistwrap
 						}),
 						filter(MAIL, {
-							i(112096, {	-- Dented Ogre Skullcap
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(119372, {	-- Ironstudded Scale Girdle
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(119370, {	-- Rattlekilt
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(127311, {	-- Serpentine Gloves
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(112096, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Dented Ogre Skullcap
+							i(119372, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Ironstudded Scale Girdle
+							i(119370, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Rattlekilt
+							i(127311, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Serpentine Gloves
 						}),
 						filter(PLATE, {
-							i(119382, {	-- Hershak's Heavy Legguards
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(127319, {	-- Krag'goth's Iron Gauntlets
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(119384, {	-- Krud's Girthy Girdle
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(127320, {	-- Mo'gruth's Discarded Parade Helm
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(119382, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Hershak's Heavy Legguards
+							i(127319, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Krag'goth's Iron Gauntlets
+							i(119384, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Krud's Girthy Girdle
+							i(127320, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Mo'gruth's Discarded Parade Helm
 						}),
 					}),
 					filter(COSMETIC, sharedDataSelf({ timeline = { ADDED_11_0_7 } }, {
@@ -5858,18 +5005,10 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
 							timeline = { ADDED_11_1_7 },
 						}),
-						iensemble(234903, {	-- Ensemble: Gorgrond Cragstalker's Hunting Gear
-							cost = { { "c", TIMEWARPED_BADGE, 4000 } },
-						}),
-						iensemble(234901, {	-- Ensemble: Karabor Priest's Vestments
-							cost = { { "c", TIMEWARPED_BADGE, 4000 } },
-						}),
-						iensemble(234904, {	-- Ensemble: Shadowmoon Anchorite's Guardplate
-							cost = { { "c", TIMEWARPED_BADGE, 4000 } },
-						}),
-						iensemble(234902, {	-- Ensemble: Shattrath Artificer's Regalia
-							cost = { { "c", TIMEWARPED_BADGE, 4000 } },
-						}),
+						iensemble(234903, { cost = { { "c", TIMEWARPED_BADGE, 4000 } } }),	-- Ensemble: Gorgrond Cragstalker's Hunting Gear
+						iensemble(234901, { cost = { { "c", TIMEWARPED_BADGE, 4000 } } }),	-- Ensemble: Karabor Priest's Vestments
+						iensemble(234904, { cost = { { "c", TIMEWARPED_BADGE, 4000 } } }),	-- Ensemble: Shadowmoon Anchorite's Guardplate
+						iensemble(234902, { cost = { { "c", TIMEWARPED_BADGE, 4000 } } }),	-- Ensemble: Shattrath Artificer's Regalia
 						i(244725, {	-- Frostwall Defender's Axe
 							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
 							timeline = { ADDED_11_1_7 },
@@ -5898,9 +5037,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 							cost = { { "c", TIMEWARPED_BADGE, 2000 } },
 							timeline = { ADDED_11_1_7 },
 						}),
-						i(234907, {	-- Tattered Iron Horde Tabard
-							cost = { { "c", TIMEWARPED_BADGE, 500 } },
-						}),
+						i(234907, { cost = { { "c", TIMEWARPED_BADGE, 500 } } }),	-- Tattered Iron Horde Tabard
 						i(250777, {	-- Time-Lost Bite of the Frostwolves
 							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
 							timeline = { ADDED_11_2_5 },
@@ -5927,82 +5064,44 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 						}),
 					})),
 					filter(MISC, {
-						i(167924, {	-- Commendation of the Arakkoa Outcasts
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(167929, {	-- Commendation of the Council of Exarchs
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(168018, {	-- Commendation of the Hand of the Prophet
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(167925, {	-- Commendation of the Order of the Awakened
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(167927, {	-- Commendation of the Saberstalkers
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(167932, {	-- Commendation of the Sha'tari Defense
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(167926, {	-- Commendation of the Steamwheedle Preservation Society
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
+						i(167924, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Arakkoa Outcasts
+						i(167929, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Council of Exarchs
+						i(168018, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Hand of the Prophet
+						i(167925, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Order of the Awakened
+						i(167927, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Saberstalkers
+						i(167932, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Sha'tari Defense
+						i(167926, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Steamwheedle Preservation Society
 					}),
 					filter(MOUNTS, {
-						i(167894, {	-- Beastlord's Irontusk (MOUNT!)
-							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
-						}),
-						i(167895, {	-- Beastlord's Warwolf (MOUNT!)
-							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
-						}),
+						i(167894, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Beastlord's Irontusk (MOUNT!)
+						i(167895, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Beastlord's Warwolf (MOUNT!)
 						i(234716, {	-- Nightfall Skyreaver's Reins (MOUNT!)
 							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
 							timeline = { ADDED_11_0_7 },
 						}),
 					}),
 					filter(TOYS, {
-						i(168012, {	-- Apexis Focusing Shard (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 500 } },
-						}),
-						i(168014, {	-- Banner of the Burning Blade (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 750 } },
-						}),
+						i(168012, { cost = { { "c", TIMEWARPED_BADGE, 500 } } }),	-- Apexis Focusing Shard (TOY!)
+						i(168014, { cost = { { "c", TIMEWARPED_BADGE, 750 } } }),	-- Banner of the Burning Blade (TOY!)
 					}),
 					n(WEAPONS, {
-						i(119226, {	-- Blammo's Blammer
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(127339, {	-- Forgotten Champion's Blade
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(119396, {	-- Shadowspeaker's Shard
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(113287, {	-- Shard of Scorn
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
+						i(119226, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Blammo's Blammer
+						i(127339, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Forgotten Champion's Blade
+						i(119396, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Shadowspeaker's Shard
+						i(113287, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Shard of Scorn
 					}),
 				},
 			}),
 		}),
 		inst_tw_wod(547, {	-- Auchindoun
-			e(1185, {	-- Vigilant Kaathar
-				crs = { 75839 },
-			}),
-			e(1186, {	-- Soulbinder Nyami
-				crs = { 76177 },
-			}),
-			e(1216, {	-- Azzakel
-				crs = { 75927 },
-			}),
-			e(1225, {	-- Teron'gor
-				crs = { 77734 },
-			}),
+			e(1185, { cr = 75839 }),	-- Vigilant Kaathar
+			e(1186, { cr = 76177 }),	-- Soulbinder Nyami
+			e(1216, { cr = 75927 }),	-- Azzakel
+			e(1225, { cr = 77734 }),	-- Teron'gor
 		}),
 		inst_tw_wod(385, {	-- Bloodmaul Slag Mines
 			e(888, {	-- Slave Watcher Crushto
-				crs = { 74787 },	-- Slave Watcher Crushto
+				cr = 74787,	-- Slave Watcher Crushto
 			}),
 			e(893, {	-- Magmolatus
 				crs = {
@@ -6011,10 +5110,10 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 				},
 			}),
 			e(887, {	-- Roltall
-				crs = { 75786 },	-- Roltall
+				cr = 75786,	-- Roltall
 			}),
 			e(889, {	-- Gug'rokk
-				crs = { 74790 },	-- Gug'rokk
+				cr = 74790,	-- Gug'rokk
 			}),
 		}),
 		inst_tw_wod(536, {	-- Grimrail Depot
@@ -6033,7 +5132,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 					},
 				}),
 				e(1133, {	-- Skylord Tovra
-					crs = { 80005 },	-- Skylord Tovra
+					cr = 80005,	-- Skylord Tovra
 				}),
 			},
 		}),
@@ -6054,7 +5153,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 					},
 				}),
 				e(1237, {	-- Oshir
-					crs = { 79852 },	-- Oshir
+					cr = 79852,	-- Oshir
 				}),
 				e(1238, {	-- Skulloc
 					crs = {
@@ -6066,36 +5165,20 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 			},
 		}),
 		inst_tw_wod(537, {	-- Shadowmoon Burial Grounds
-			e(1139, {	-- Sadana Bloodfury
-				crs = { 75509 },
-			}),
-			e(1168, {	-- Nhallish
-				crs = { 75829 },
-			}),
-			e(1140, {	-- Bonemaw
-				crs = { 75452 },
-			}),
-			e(1160, {	-- Ner'zhul
-				crs = { 76407 },
-			}),
+			e(1139, { cr = 75509 }),	-- Sadana Bloodfury
+			e(1168, { cr = 75829 }),	-- Nhallish
+			e(1140, { cr = 75452 }),	-- Bonemaw
+			e(1160, { cr = 76407 }),	-- Ner'zhul
 		}),
 		inst_tw_wod(476, {	-- Skyreach
-			e(965, {	-- Ranjit
-				crs = { 75964 },
-			}),
-			e(966, {	-- Araknath
-				crs = { 76141 },
-			}),
-			e(967, {	-- Rukhran
-				crs = { 76143 },
-			}),
-			e(968, {	-- High Sage Viryx
-				crs = { 76266 },
-			}),
+			e(965, { cr = 75964 }),	-- Ranjit
+			e(966, { cr = 76141 }),	-- Araknath
+			e(967, { cr = 76143 }),	-- Rukhran
+			e(968, { cr = 76266 }),	-- High Sage Viryx
 		}),
 		inst_tw_wod(556, {	-- The Everbloom
 			e(1214, {	-- Witherbark
-				crs = { 81522 },	-- Witherbark
+				cr = 81522,	-- Witherbark
 			}),
 			e(1207, {	-- Ancient Protectors
 				crs = {
@@ -6111,10 +5194,10 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 				},
 			}),
 			e(1208, {	-- Archmage Sol
-				crs = { 82682 },	-- Archmage Sol
+				cr = 82682,	-- Archmage Sol
 			}),
 			e(1210, {	-- Yalnu
-				crs = { 83846 },	-- Yalnu
+				cr = 83846,	-- Yalnu
 			}),
 		}),
 	}),
@@ -6190,14 +5273,12 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 			i(187906, {	-- Owl Serpent Soul (SS!)
 				description = "Can drop from the last boss of any 'Legion Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
 			}),
-			i(187611, {	-- Whispering Felflame Crystal
-				description = "Drops from the last boss of any 'Legion Timewalking' dungeon.",
-			}),
+			i(187611, { description = "Drops from the last boss of any 'Legion Timewalking' dungeon." }),	-- Whispering Felflame Crystal (QS!)
 		}),
 		n(QUESTS, {
 			-- TW Legion Quest under level 80
 			q(86564, {	-- A Fel Journey Through Time
-				provider = { "n", 180899 },	-- Aridormi
+				qg = 180899,	-- Aridormi
 				coord = { 68.6, 49.2, LEGION_DALARAN },
 				timeline = { ADDED_11_0_7 },
 				lockCriteria = { 1, "lvl", 80 },
@@ -6205,7 +5286,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 				groups = { i(232877) },	-- Timely Goodie Bag
 			}),
 			q(64710, {	-- Whispering Felflame Crystal
-				provider = { "i", 187611 },	-- Whispering Felflame Crystal
+				qs = 187611,	-- Whispering Felflame Crystal (QS!)
 				isWeekly = true,
 				groups = { currency(TIMEWARPED_BADGE) },
 			}),
@@ -6216,48 +5297,24 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 				groups = {
 					n(ARMOR, {
 						filter(CLOTH, {
-							i(187580, {	-- Nar'thalas Ceremonial Legwraps
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(187579, {	-- Nar'thalas Ceremonial Tunic
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(187581, {	-- Nar'thalas Scrollmantle
-								cost = { { "c", TIMEWARPED_BADGE, 35 } },
-							}),
+							i(187580, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Nar'thalas Ceremonial Legwraps
+							i(187579, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Nar'thalas Ceremonial Tunic
+							i(187581, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Nar'thalas Scrollmantle
 						}),
 						filter(LEATHER, {
-							i(187583, {	-- Thorignir Breeches
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(187582, {	-- Thorignir Heartguard
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(187584, {	-- Thorignir Spaulders
-								cost = { { "c", TIMEWARPED_BADGE, 35 } },
-							}),
+							i(187583, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Thorignir Breeches
+							i(187582, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Thorignir Heartguard
+							i(187584, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Thorignir Spaulders
 						}),
 						filter(MAIL, {
-							i(187585, {	-- Leyguard Cuirass
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(187586, {	-- Leyguard Greaves
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(187587, {	-- Leyguard Mantle
-								cost = { { "c", TIMEWARPED_BADGE, 35 } },
-							}),
+							i(187585, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Leyguard Cuirass
+							i(187586, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Leyguard Greaves
+							i(187587, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Leyguard Mantle
 						}),
 						filter(PLATE, {
-							i(187588, {	-- Black Rook Elite Chestguard
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(187589, {	-- Black Rook Elite Legguards
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(187590, {	-- Black Rook Elite Shoulderplates
-								cost = { { "c", TIMEWARPED_BADGE, 35 } },
-							}),
+							i(187588, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Black Rook Elite Chestguard
+							i(187589, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Black Rook Elite Legguards
+							i(187590, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Black Rook Elite Shoulderplates
 						}),
 					}),
 					filter(COSMETIC, {
@@ -6293,9 +5350,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 							cost = { { "c", TIMEWARPED_BADGE, 4000 } },
 							timeline = { ADDED_11_0_7 },
 						}),
-						iensemble(188209, {	-- Ensemble: Ravencrest's Battleplate
-							cost = { { "c", TIMEWARPED_BADGE, 500 } },
-						}),
+						iensemble(188209, { cost = { { "c", TIMEWARPED_BADGE, 500 } } }),	-- Ensemble: Ravencrest's Battleplate
 						i(234958, {	-- Fenryr's Bloodstained Fang
 							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
 							timeline = { ADDED_11_0_7 },
@@ -6337,9 +5392,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
 							timeline = { ADDED_11_0_7 },
 						}),
-						i(187562, {	-- Replica Aegis of Aggramar
-							cost = { { "c", TIMEWARPED_BADGE, 3000 } },
-						}),
+						i(187562, { cost = { { "c", TIMEWARPED_BADGE, 3000 } } }),	-- Replica Aegis of Aggramar
 						i(234956, {	-- Rod of Crystalline Energies
 							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
 							timeline = { ADDED_11_0_7 },
@@ -6367,108 +5420,56 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 						}),
 					}),
 					filter(MISC, {
-						i(152960, {	-- Argussian Reach Insignia
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(152957, {	-- Army of the Light Insignia
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(146943, {	-- Court of Farondis Insignia
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(146942, {	-- Dreamweaver Insignia
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(146944, {	-- Highmountain Insignia
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(146950, {	-- Legionfall Insignia
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(146946, {	-- Nightfallen Insignia
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(146941, {	-- Valarjar Insignia
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(146945, {	-- Wardens Insignia
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
+						i(152960, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Argussian Reach Insignia
+						i(152957, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Army of the Light Insignia
+						i(146943, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Court of Farondis Insignia
+						i(146942, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Dreamweaver Insignia
+						i(146944, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Highmountain Insignia
+						i(146950, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Legionfall Insignia
+						i(146946, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Nightfallen Insignia
+						i(146941, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Valarjar Insignia
+						i(146945, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Wardens Insignia
 						-- Materials
-						i(187598, {	-- Broken Isles Cloth Delivery
-							cost = { { "c", TIMEWARPED_BADGE, 25 } },
-						}),
-						i(187604, {	-- Broken Isles Enchantment Delivery
-							cost = { { "c", TIMEWARPED_BADGE, 25 } },
-						}),
+						i(187598, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Broken Isles Cloth Delivery
+						i(187604, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Broken Isles Enchantment Delivery
 						i(187597, {	-- Broken Isles Fish Delivery
 							cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							groups = {
-								i(138777),	-- Drowned Mana
-							},
+							groups = { i(138777) },	-- Drowned Mana
 						}),
-						i(187605, {	-- Broken Isles Gem Delivery
-							cost = { { "c", TIMEWARPED_BADGE, 25 } },
-						}),
-						i(187599, {	-- Broken Isles Herb Delivery
-							cost = { { "c", TIMEWARPED_BADGE, 25 } },
-						}),
-						i(187601, {	-- Broken Isles Leather Delivery
-							cost = { { "c", TIMEWARPED_BADGE, 25 } },
-						}),
+						i(187605, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Broken Isles Gem Delivery
+						i(187599, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Broken Isles Herb Delivery
+						i(187601, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Broken Isles Leather Delivery
 						i(187596, {	-- Broken Isles Meat Delivery
 							cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							groups = {
-								i(151653),	-- Broken Isles Recipe Scrap
-							},
+							groups = { i(151653) },	-- Broken Isles Recipe Scrap
 						}),
-						i(187600, {	-- Broken Isles Ore Delivery
-							cost = { { "c", TIMEWARPED_BADGE, 25 } },
-						}),
+						i(187600, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Broken Isles Ore Delivery
 						i(141018, {	-- Sargerei Blood Vessel
 							cost = { { "c", TIMEWARPED_BADGE, 150 } },
-							groups = {
-								i(124124),	-- Blood of Sargeras
-							},
+							groups = { i(124124) },	-- Blood of Sargeras
 						}),
 					}),
 					filter(MOUNTS, {
-						i(187595, {	-- Val'sharah Hippogryph (MOUNT!)
-							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
-						}),
+						i(187595, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Val'sharah Hippogryph (MOUNT!)
 						i(234721, {	-- Ur'zul Fleshripper Bridle (MOUNT!)
 							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
 							timeline = { ADDED_11_0_7 },
 						}),
 					}),
 					filter(TOYS, {
-						i(187591, {	-- Nightborne Guard's Vigilance (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
+						i(187591, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Nightborne Guard's Vigilance (TOY!)
 						i(207114, {	-- Grimoire of the Fiendish Imp (CI!)
 							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
 							timeline = { ADDED_10_1_5 },
 						}),
 					}),
 					n(WEAPONS, {
-						i(187566, {	-- Arcsmasher
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(187565, {	-- Argussian Reach Longbow
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(187567, {	-- Nightborne Arcsaber
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(187564, {	-- Nightborne Arcshield
-							cost = { { "c", TIMEWARPED_BADGE, 35 } },
-						}),
-						i(187563, {	-- Suramar Guard's Shield
-							cost = { { "c", TIMEWARPED_BADGE, 35 } },
-						}),
-						i(187578, {	-- Warpcaster's Staff
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
+						i(187566, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Arcsmasher
+						i(187565, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Argussian Reach Longbow
+						i(187567, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Nightborne Arcsaber
+						i(187564, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Nightborne Arcshield
+						i(187563, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Suramar Guard's Shield
+						i(187578, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Warpcaster's Staff
 					}),
 				},
 			}),
@@ -6893,17 +5894,13 @@ AddInstancesToRotation(EXPANSION.LEGION, {
 root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_BATTLE_FOR_AZEROTH_DUNGEON_EVENT, {
 	expansionHeader(EXPANSION.BFA, { ADDED_11_1_7 }, {
 		n(GROUP_FINDER, {
-			i(238790, {	-- Remnant of Azeroth (A)
-				description = "Drops from the last boss of any 'Battle for Azeroth Timewalking' dungeon.",
-			}),
-			i(238791, {	-- Remnant of Azeroth (H)
-				description = "Drops from the last boss of any 'Battle for Azeroth Timewalking' dungeon.",
-			}),
+			i(238790, { description = "Drops from the last boss of any 'Battle for Azeroth Timewalking' dungeon." }),	-- Remnant of Azeroth (A) (QS!)
+			i(238791, { description = "Drops from the last boss of any 'Battle for Azeroth Timewalking' dungeon." }),	-- Remnant of Azeroth (H) (QS!)
 		}),
 		n(QUESTS, {
 			-- TW BFA Quest under level 80
 			q(88808, {	-- A Scarred Journey Through Time
-				provider = { "n", 239840 },	-- Churbro
+				qg = 239840,	-- Churbro
 				coords = {
 					{ 70.8, 17.3, BORALUS },	-- Alliance
 					{ 46.1, 94.9, DAZARALOR },	-- Horde
@@ -6912,20 +5909,16 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_BATTLE_
 				isWeekly = true,
 			}),
 			q(89222, {	-- Remnant of Azeroth (A)
-				provider = { "i", 238790 },	-- Remnant of Azeroth (A)
+				qs = 238790,	-- Remnant of Azeroth (A) (QS!)
 				races = ALLIANCE_ONLY,
 				isWeekly = true,
-				groups = {
-					currency(TIMEWARPED_BADGE),
-				},
+				groups = { currency(TIMEWARPED_BADGE) },
 			}),
 			q(89223, {	-- Remnant of Azeroth (H)
-				provider = { "i", 238791 },	-- Remnant of Azeroth (H)
+				qs = 238791,	-- Remnant of Azeroth (H) (QS!)
 				races = HORDE_ONLY,
 				isWeekly = true,
-				groups = {
-					currency(TIMEWARPED_BADGE),
-				},
+				groups = { currency(TIMEWARPED_BADGE) },
 			}),
 		}),
 		n(VENDORS, {
@@ -6937,121 +5930,53 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_BATTLE_
 				groups = {
 					n(ARMOR, {
 						filter(BACK_F, {
-							i(243569, {	-- Bloodstained Shawl of Tal'Gurub
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(243567, {	-- Cloak of the Tideguard
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(243568, {	-- Tidecaller's Ritual Cape
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(243566, {	-- Waycrest Sentry Cloak
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(243569, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Bloodstained Shawl of Tal'Gurub
+							i(243567, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Cloak of the Tideguard
+							i(243568, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Tidecaller's Ritual Cape
+							i(243566, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Waycrest Sentry Cloak
 						}),
 						filter(CLOTH, {
-							i(243561, {	-- Ancient Nazmani Bracelet
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(243563, {	-- Tal'aman Ambassador's Amice
-								cost = { { "c", TIMEWARPED_BADGE, 35 } },
-							}),
+							i(243561, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Ancient Nazmani Bracelet
+							i(243563, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Tal'aman Ambassador's Amice
 						}),
 						filter(LEATHER, {
-							i(243562, {	-- Mirestained Scout's Mantle
-								cost = { { "c", TIMEWARPED_BADGE, 35 } },
-							}),
-							i(243560, {	-- Naval Officer's Armband
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(243562, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Mirestained Scout's Mantle
+							i(243560, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Naval Officer's Armband
 						}),
 						filter(MAIL, {
-							i(243565, {	-- Navigator's Flagship Mantle
-								cost = { { "c", TIMEWARPED_BADGE, 35 } },
-							}),
-							i(243558, {	-- Stormsong Mariner's Cuff
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(243565, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Navigator's Flagship Mantle
+							i(243558, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Stormsong Mariner's Cuff
 						}),
 						filter(PLATE, {
-							i(243564, {	-- Boralus Cityguard Spaulders
-								cost = { { "c", TIMEWARPED_BADGE, 35 } },
-							}),
-							i(243559, {	-- Pilfered Wristguards of Aka'ali
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(243564, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Boralus Cityguard Spaulders
+							i(243559, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Pilfered Wristguards of Aka'ali
 						}),
 					}),
 					filter(BATTLE_PETS, {
-						i(245543, {	-- Flotsam Harvester (PET!)
-							cost = { { "c", TIMEWARPED_BADGE, 2200 } },
-						}),
-						i(245574, {	-- Lil' Daz'ti (PET!)
-							cost = { { "c", TIMEWARPED_BADGE, 2200 } },
-						}),
+						i(245543, { cost = { { "c", TIMEWARPED_BADGE, 2200 } } }),	-- Flotsam Harvester (PET!)
+						i(245574, { cost = { { "c", TIMEWARPED_BADGE, 2200 } } }),	-- Lil' Daz'ti (PET!)
 					}),
 					filter(COSMETIC, {
-						i(244432, {	-- 7th Legion Commander's Crest
-							cost = { { "c", TIMEWARPED_BADGE, 2000 } },
-						}),
-						i(244430, {	-- Blade of the Prophet
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(244440, {	-- Blade of the Rezani Prelate
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(244427, {	-- Blood Witch's Hex Cane
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(244437, {	-- Dark Ranger's Black Bow
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(244441, {	-- Dazar's Ceremonial Negotiator
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(244426, {	-- Dinomancer's Calming Rod
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						iensemble(244145, {	-- Ensemble: Ashvane Smuggler's Attire
-							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
-						}),
-						iensemble(244224, {	-- Ensemble: Bloodsail Smuggler's Attire
-							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
-						}),
-						iensemble(244306, {	-- Ensemble: Golden Fleet's Sailing Garb
-							cost = { { "c", TIMEWARPED_BADGE, 2000 } },
-						}),
-						iensemble(244327, {	-- Ensemble: Zocalo Merchant's Wear
-							cost = { { "c", TIMEWARPED_BADGE, 2000 } },
-						}),
-						i(244428, {	-- Fang of Sethraliss
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						i(244438, {	-- Nazmani Blood Drinker
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(244436, {	-- Parrot King's Hook-Leg
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						i(244445, {	-- Razdunk's WR0-NC4 5300
-							cost = { { "c", TIMEWARPED_BADGE, 1800 } },
-						}),
-						i(244439, {	-- Stormcrook of the Faithless
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(244431, {	-- Tideguard's Blessed Gavel
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						i(244471, {	-- Time-Lost Tempest Caller
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
-						i(244433, {	-- Waycrest Training Buckler
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						i(244434, {	-- Witch-Hunter's Shortsword
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
+						i(244432, { cost = { { "c", TIMEWARPED_BADGE, 2000 } } }),	-- 7th Legion Commander's Crest
+						i(244430, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Blade of the Prophet
+						i(244440, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Blade of the Rezani Prelate
+						i(244427, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Blood Witch's Hex Cane
+						i(244437, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Dark Ranger's Black Bow
+						i(244441, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Dazar's Ceremonial Negotiator
+						i(244426, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Dinomancer's Calming Rod
+						iensemble(244145, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Ensemble: Ashvane Smuggler's Attire
+						iensemble(244224, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Ensemble: Bloodsail Smuggler's Attire
+						iensemble(244306, { cost = { { "c", TIMEWARPED_BADGE, 2000 } } }),	-- Ensemble: Golden Fleet's Sailing Garb
+						iensemble(244327, { cost = { { "c", TIMEWARPED_BADGE, 2000 } } }),	-- Ensemble: Zocalo Merchant's Wear
+						i(244428, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Fang of Sethraliss
+						i(244438, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Nazmani Blood Drinker
+						i(244436, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Parrot King's Hook-Leg
+						i(244445, { cost = { { "c", TIMEWARPED_BADGE, 1800 } } }),	-- Razdunk's WR0-NC4 5300
+						i(244439, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Stormcrook of the Faithless
+						i(244431, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Tideguard's Blessed Gavel
+						i(244471, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Time-Lost Tempest Caller
+						i(244433, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Waycrest Training Buckler
+						i(244434, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Witch-Hunter's Shortsword
 					}),
 					n(DECOR, {
 						i(287720, {	-- Azsh'ari Treasure Chest (DECOR!)
@@ -7072,108 +5997,44 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_BATTLE_
 						}),
 					}),
 					filter(MISC, {
-						i(238804, {	-- Commendation of Proudmoore Admiralty
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(238805, {	-- Commendation of Storm's Wake
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(238816, {	-- Commendation of Talanji's Expedition
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(238806, {	-- Commendation of the 7th Legion
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(238821, {	-- Commendation of the Champions of Azeroth
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(238819, {	-- Commendation of the Honorbound
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(238803, {	-- Commendation of the Order of Embers
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(238826, {	-- Commendation of the Rajani
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(238823, {	-- Commendation of the Rustbolt Resistance
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(238822, {	-- Commendation of the Tortollan Seekers
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(238827, {	-- Commendation of the Uldum Accord
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(238820, {	-- Commendation of the Unshackled
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(238817, {	-- Commendation of the Voldunai
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(238809, {	-- Commendation of the Waveblade Ankoan
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(238818, {	-- Commendation of the Zandalari Empire
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
+						i(238804, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of Proudmoore Admiralty
+						i(238805, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of Storm's Wake
+						i(238816, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of Talanji's Expedition
+						i(238806, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the 7th Legion
+						i(238821, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Champions of Azeroth
+						i(238819, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Honorbound
+						i(238803, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Order of Embers
+						i(238826, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Rajani
+						i(238823, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Rustbolt Resistance
+						i(238822, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Tortollan Seekers
+						i(238827, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Uldum Accord
+						i(238820, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Unshackled
+						i(238817, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Voldunai
+						i(238809, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Waveblade Ankoan
+						i(238818, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Zandalari Empire
 					}),
 					filter(MOUNTS, {
-						i(245694, {	-- Reins of the Ivory Savagemane (MOUNT!)
-							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
-						}),
-						i(245695, {	-- Reins of the Moonlit Nightsaber (MOUNT!)
-							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
-						}),
+						i(245694, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Reins of the Ivory Savagemane (MOUNT!)
+						i(245695, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Reins of the Moonlit Nightsaber (MOUNT!)
 					}),
 					filter(TOYS, {
-						i(246227, {	-- Lightning-Blessed Spire (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
-						i(245942, {	-- Sea-Blessed Shrine (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
+						i(246227, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Lightning-Blessed Spire (TOY!)
+						i(245942, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Sea-Blessed Shrine (TOY!)
 					}),
 					n(WEAPONS, {
-						i(244151, {	-- Ashvane Ore Crusher
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(244158, {	-- Azerite-Carved Ritual Kris
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(244157, {	-- Blessed Bulwark of Zanchul
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(244162, {	-- Bondo's Spare Mechano-Clamps
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(244156, {	-- Crackling Stormbow of the Devoted
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(244154, {	-- Freehold Boarding Halberd
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(244160, {	-- Junkyard Clobberstick
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(244161, {	-- Mugambala Champion's Axe
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(244152, {	-- Pilfered Golden Scepter
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(244153, {	-- Reclaimed Ancestral Blade of the Deeps
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(244150, {	-- Seaglass Ritual Rod
-							cost = { { "c", TIMEWARPED_BADGE, 35 } },
-						}),
-						i(244155, {	-- Siren Slayer's Trident
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(244159, {	-- Tol'Dagor Pocket Shank
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
+						i(244151, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Ashvane Ore Crusher
+						i(244158, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Azerite-Carved Ritual Kris
+						i(244157, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Blessed Bulwark of Zanchul
+						i(244162, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Bondo's Spare Mechano-Clamps
+						i(244156, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Crackling Stormbow of the Devoted
+						i(244154, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Freehold Boarding Halberd
+						i(244160, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Junkyard Clobberstick
+						i(244161, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Mugambala Champion's Axe
+						i(244152, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Pilfered Golden Scepter
+						i(244153, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Reclaimed Ancestral Blade of the Deeps
+						i(244150, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Seaglass Ritual Rod
+						i(244155, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Siren Slayer's Trident
+						i(244159, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Tol'Dagor Pocket Shank
 					}),
 				},
 			}),
@@ -7594,9 +6455,7 @@ AddInstancesToRotation(EXPANSION.BFA, {
 root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_SHADOWLANDS_DUNGEON_EVENT, {
 	expansionHeader(EXPANSION.SL, { ADDED_11_2_7 }, {
 		n(GROUP_FINDER, {
-			i(253517, {	-- The Flickering Anima (QS!)
-				description = "Drops from the last boss of any 'Shadowlands Timewalking' dungeon.",
-			}),
+			i(253517, { description = "Drops from the last boss of any 'Shadowlands Timewalking' dungeon." }),	-- The Flickering Anima (QS!)
 		}),
 		n(QUESTS, {
 			q(92647, {	-- A Shadowed Journey Through Time
@@ -7607,212 +6466,112 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_SHADOWL
 				groups = { i(232877) },	-- Timely Goodie Bag
 			}),
 			q(92650, {	-- The Flickering Anima
-				provider = { "i", 253517 },	-- The Flickering Anima
+				qs = 253517,	-- The Flickering Anima (QS!)
 				isWeekly = true,
 				groups = { currency(TIMEWARPED_BADGE) },
 			}),
 		}),
 		n(VENDORS, {
 			n(252687, {	-- Collector Ta'steld <Timewalking Vendor>
-				coords = {
-					{ 56.3, 63.7, ORIBOS },
-				},
+				coord = { 56.3, 63.7, ORIBOS },
 				groups = {
 					n(ARMOR, {
 						filter(CLOTH, {
-							i(256359, {	-- Cowl of the Forsworn Seer
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(256351, {	-- Robe of the Forsworn Seer
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(256359, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Cowl of the Forsworn Seer
+							i(256351, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Robe of the Forsworn Seer
 						}),
 						filter(LEATHER, {
-							i(256352, {	-- Mantle of Harmonized Spirit
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(256360, {	-- Mask of Harmonized Spirit
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(256352, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Mantle of Harmonized Spirit
+							i(256360, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Mask of Harmonized Spirit
 						}),
 						filter(MAIL, {
-							i(256353, {	-- Elysian Pathfinder's Mail
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(256358, {	-- Elysian Pathfinder's Visor
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(256353, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Elysian Pathfinder's Mail
+							i(256358, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Elysian Pathfinder's Visor
 						}),
 						filter(PLATE, {
-							i(256355, {	-- Animaforged Sentinel's Helm
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(256350, {	-- Animaforged Sentinel's Plate
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(256355, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Animaforged Sentinel's Helm
+							i(256350, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Animaforged Sentinel's Plate
 						}),
 					}),
 					filter(BATTLE_PETS, {
-						i(254876, {	-- P.O.S.T. Assistant (PET!)
-							cost = { { "c", TIMEWARPED_BADGE, 2200 } },
-						}),
+						i(254876, { cost = { { "c", TIMEWARPED_BADGE, 2200 } } }),	-- P.O.S.T. Assistant (PET!)
 					}),
 					filter(COSMETIC, {
-						i(254855, {	-- Amice of the Dark Necromancer
-							cost = { { "c", TIMEWARPED_BADGE, 450 } },
+						i(254855, { cost = { { "c", TIMEWARPED_BADGE, 450 } } }),	-- Amice of the Dark Necromancer
+						i(254872, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Creator's Rod of Origin
+						i(254858, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Crossbow of the First Ones
+						i(258527, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Greathammer of the Fallen Lightbringer
+						i(258528, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Greathammer of the Righteous Lightbringer
+						i(254844, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Hammer of the Righteous Lightbringer
+						i(254845, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Hammer of the Fallen Lightbringer
+						i(254853, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Lance of the Architects
+						i(254860, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Longsword of the First Ones
+						i(254857, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Maw Executioner's Guillotine
+						i(254851, { cost = { { "c", TIMEWARPED_BADGE, 600 } } }),	-- Maw Stalker's Quiver
+						i(254864, { cost = { { "c", TIMEWARPED_BADGE, 600 } } }),	-- Oozeframe of the Mad Alchemist
+						i(258662, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Progenitor's Custodial Sentry
+						i(254867, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Progenitor's Fix-It-Up
+						i(254866, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Progenitor's Fractured Smasher
+						i(254854, { cost = { { "c", TIMEWARPED_BADGE, 450 } } }),	-- Putrid Necromancer Mantle
+						i(254862, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Runeblade of the Maldraxxus Paragon
+						i(254865, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Shell of the Forbidden Land
+						i(254861, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Sinstone Cleaver
+						i(254856, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Soul Harvester's Scythe
+						i(254852, { cost = { { "c", TIMEWARPED_BADGE, 600 } } }),	-- Spirit Marksman's Quiver
+						i(254863, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Staff of the Penitent
+						i(254873, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Zerith Vibroblade
+					}),
+					n(DECOR, {
+						i(287747, {	-- Anima-Infused Venthyr Lamppost (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+							timeline = { ADDED_12_1_7 },
 						}),
-						i(254872, {	-- Creator's Rod of Origin
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
+						i(287741, {	-- Kyrian Aspirants Training Dummy (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 150 } },
+							timeline = { ADDED_12_1_7 },
 						}),
-						i(254858, {	-- Crossbow of the First Ones
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
+						i(287743, {	-- Maldraxxian Necrolord Arch (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 150 } },
+							timeline = { ADDED_12_1_7 },
 						}),
-						i(258527, {	-- Greathammer of the Fallen Lightbringer
-							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
-						}),
-						i(258528, {	-- Greathammer of the Righteous Lightbringer
-							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
-						}),
-						i(254844, {	-- Hammer of the Righteous Lightbringer
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(254845, {	-- Hammer of the Fallen Lightbringer
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(254853, {	-- Lance of the Architects
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(254860, {	-- Longsword of the First Ones
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						i(254857, {	-- Maw Executioner's Guillotine
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(254851, {	-- Maw Stalker's Quiver
-							cost = { { "c", TIMEWARPED_BADGE, 600 } },
-						}),
-						i(254864, {	-- Oozeframe of the Mad Alchemist
-							cost = { { "c", TIMEWARPED_BADGE, 600 } },
-						}),
-						i(258662, {	-- Progenitor's Custodial Sentry
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
-						i(254867, {	-- Progenitor's Fix-It-Up
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						i(254866, {	-- Progenitor's Fractured Smasher
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(254854, {	-- Putrid Necromancer Mantle
-							cost = { { "c", TIMEWARPED_BADGE, 450 } },
-						}),
-						i(254862, {	-- Runeblade of the Maldraxxus Paragon
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						i(254865, {	-- Shell of the Forbidden Land
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(254861, {	-- Sinstone Cleaver
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(254856, {	-- Soul Harvester's Scythe
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(254852, {	-- Spirit Marksman's Quiver
-							cost = { { "c", TIMEWARPED_BADGE, 600 } },
-						}),
-						i(254863, {	-- Staff of the Penitent
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(254873, {	-- Zerith Vibroblade
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
+						i(287745, {	-- Runed Night Fae Font (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+							timeline = { ADDED_12_1_7 },
 						}),
 					}),
 					filter(MISC, {
-						i(254768, {	-- Commendation of Marasmius
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(254774, {	-- Commendation of the Archivist's Codex
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(254760, {	-- Commendation of the Ascended
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(254762, {	-- Commendation of the Avowed
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(254746, {	-- Commendation of the Court of Harvesters
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(254763, {	-- Commendation of the Court of Night
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(254771, {	-- Commendation of the Death's Advance
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(254764, {	-- Commendation of the Ember Court
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(254775, {	-- Commendation of the Enlightened
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(254765, {	-- Commendation of the Stitchmasters
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(254759, {	-- Commendation of the Undying Army
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(254758, {	-- Commendation of The Wild Hunt
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(254761, {	-- Commendation of Ve'nari
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
+						i(254768, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of Marasmius
+						i(254774, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Archivist's Codex
+						i(254760, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Ascended
+						i(254762, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Avowed
+						i(254746, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Court of Harvesters
+						i(254763, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Court of Night
+						i(254771, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Death's Advance
+						i(254764, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Ember Court
+						i(254775, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Enlightened
+						i(254765, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Stitchmasters
+						i(254759, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Undying Army
+						i(254758, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of The Wild Hunt
+						i(254761, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of Ve'nari
 					}),
 					filter(MOUNTS, {
-						i(258515, {	-- Crimson Lupine (MOUNT!)
-							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
-						}),
-						i(259463, {	-- Snowpaw Glimmerfur Prowler (MOUNT!)
-							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
-						}),
+						i(258515, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Crimson Lupine (MOUNT!)
+						i(259463, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Snowpaw Glimmerfur Prowler (MOUNT!)
 					}),
 					filter(TOYS, {
-						i(256881, {	-- Steward's Bauble (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 750 } },
-						}),
-						i(256893, {	-- Wretched Dredger's Brand (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 750 } },
-						}),
+						i(256881, { cost = { { "c", TIMEWARPED_BADGE, 750 } } }),	-- Steward's Bauble (TOY!)
+						i(256893, { cost = { { "c", TIMEWARPED_BADGE, 750 } } }),	-- Wretched Dredger's Brand (TOY!)
 					}),
 					n(WEAPONS, {
-						i(256339, {	-- Anima Drinker's Rapier
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(256338, {	-- Dagger of Forgotten Vows
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(256341, {	-- Faithspire Redeemer
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(256348, {	-- Fallen Ascendant's Bulwark
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(256336, {	-- Kyrian Sky Splitter
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(254868, {	-- Sacred Bell of the Ascended
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(256340, {	-- Skyguard's Longbow
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(256337, {	-- The Price Adjuster
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(256349, {	-- Warglaives of Devotion
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
+						i(256339, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Anima Drinker's Rapier
+						i(256338, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Dagger of Forgotten Vows
+						i(256341, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Faithspire Redeemer
+						i(256348, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Fallen Ascendant's Bulwark
+						i(256336, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Kyrian Sky Splitter
+						i(254868, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Sacred Bell of the Ascended
+						i(256340, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Skyguard's Longbow
+						i(256337, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- The Price Adjuster
+						i(256349, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Warglaives of Devotion
 					}),
 				},
 			}),
@@ -8143,9 +6902,7 @@ AddInstancesToRotation(EXPANSION.SL, {
 root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONFLIGHT_DUNGEON_EVENT, {
 	expansionHeader(EXPANSION.DF, { ADDED_12_0_7 }, {
 		n(GROUP_FINDER, {
-			i(262918, {	-- Lost Iridescent Flightstone (QS!)
-				description = "Drops from the last boss of any 'Dragonflight Timewalking' dungeon.",
-			}),
+			i(262918, { description = "Drops from the last boss of any 'Dragonflight Timewalking' dungeon." }),	-- Lost Iridescent Flightstone (QS!)
 		}),
 		n(QUESTS, {
 			q(93495, {	-- A Soaring Journey Through Time
@@ -8169,7 +6926,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 				groups = { i(250116) },	-- Cache of Quel'Thalas Treasures
 			}),
 			q(93852, {	-- Lost Iridescent Flightstone
-				provider = { "i", 262918 },	-- Lost Iridescent Flightstone (QS!)
+				qs = 262918,	-- Lost Iridescent Flightstone (QS!)
 				isWeekly = true,
 				groups = { currency(TIMEWARPED_BADGE) },
 			}),
@@ -8180,179 +6937,79 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 				groups = {
 					n(ARMOR, {
 						filter(CLOTH, {
-							i(262379, {	-- Chronomental Halfgloves
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(262383, {	-- Ohn'ir Initiate Leggings
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(262379, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Chronomental Halfgloves
+							i(262383, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Ohn'ir Initiate Leggings
 						}),
 						filter(FINGER_F, {
-							i(262386, {	-- Bronze Drake's Promise
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(262387, {	-- Silver Keeper's Band
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(262388, {	-- Vaultkeeper's Signet
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(262386, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Bronze Drake's Promise
+							i(262387, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Silver Keeper's Band
+							i(262388, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Vaultkeeper's Signet
 						}),
 						filter(LEATHER, {
-							i(262378, {	-- Chronomental Grips
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(262382, {	-- Teerai Watcher Breeches
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(262378, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Chronomental Grips
+							i(262382, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Teerai Watcher Breeches
 						}),
 						filter(MAIL, {
-							i(262381, {	-- Chronomental Gloves
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(262384, {	-- Shikaar Scout Breeches
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(262381, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Chronomental Gloves
+							i(262384, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Shikaar Scout Breeches
 						}),
 						filter(PLATE, {
-							i(262380, {	-- Chronomental Gauntlets
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
-							i(262385, {	-- Nokhud Reaver Legplates
-								cost = { { "c", TIMEWARPED_BADGE, 25 } },
-							}),
+							i(262380, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Chronomental Gauntlets
+							i(262385, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Nokhud Reaver Legplates
 						}),
 					}),
 					filter(BATTLE_PETS, {
-						i(260885, {	-- Shadowflame Remnant (PET!)
-							cost = { { "c", TIMEWARPED_BADGE, 2200 } },
-						}),
+						i(260885, { cost = { { "c", TIMEWARPED_BADGE, 2200 } } }),	-- Shadowflame Remnant (PET!)
 					}),
 					filter(COSMETIC, {
-						i(260920, {	-- Emergency Landing Kit
-							cost = { { "c", TIMEWARPED_BADGE, 600 } },
-						}),
-						i(260917, {	-- Infinite Broodkeeper's Greatstaff
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(260923, {	-- Infinite Timeslicer
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
-						i(260921, {	-- Khan's Ceremonial Crossbow
-							cost = { { "c", TIMEWARPED_BADGE, 1500 } },
-						}),
-						i(260919, {	-- Scavenger's Banner
-							cost = { { "c", TIMEWARPED_BADGE, 600 } },
-						}),
-						iensemble(260915, {	-- Arsenal: Found Plunder Key
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						iensemble(260914, {	-- Arsenal: Lost Plunder Key
-							cost = { { "c", TIMEWARPED_BADGE, 1200 } },
-						}),
-						iensemble(260946, {	-- Ensemble: Dragonstone Shoulderguards
-							cost = { { "c", TIMEWARPED_BADGE, 2000 } },
-						}),
-						iensemble(260944, {	-- Ensemble: Pristine Draconic Scholar's Finery
-							cost = { { "c", TIMEWARPED_BADGE, 2000 } },
-						}),
-						iensemble(260945, {	-- Ensemble: Razorscale Pauldrons
-							cost = { { "c", TIMEWARPED_BADGE, 2000 } },
-						}),
-						iensemble(260926, {	-- Ensemble: Shadowflame-Seared Druidic Garb
-							cost = { { "c", TIMEWARPED_BADGE, 4000 } },
-						}),
-						iensemble(260899, {	-- Ensemble: Time-Lost Earthwarden's Battlegear
-							cost = { { "c", TIMEWARPED_BADGE, 2500 } },
-						}),
-						iensemble(260941, {	-- Ensemble: Winter's Dreaming Garb
-							cost = { { "c", TIMEWARPED_BADGE, 2000 } },
-						}),
+						i(260920, { cost = { { "c", TIMEWARPED_BADGE, 600 } } }),	-- Emergency Landing Kit
+						i(260917, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Infinite Broodkeeper's Greatstaff
+						i(260923, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Infinite Timeslicer
+						i(260921, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Khan's Ceremonial Crossbow
+						i(260919, { cost = { { "c", TIMEWARPED_BADGE, 600 } } }),	-- Scavenger's Banner
+						iensemble(260915, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Arsenal: Found Plunder Key
+						iensemble(260914, { cost = { { "c", TIMEWARPED_BADGE, 1200 } } }),	-- Arsenal: Lost Plunder Key
+						iensemble(260946, { cost = { { "c", TIMEWARPED_BADGE, 2000 } } }),	-- Ensemble: Dragonstone Shoulderguards
+						iensemble(260944, { cost = { { "c", TIMEWARPED_BADGE, 2000 } } }),	-- Ensemble: Pristine Draconic Scholar's Finery
+						iensemble(260945, { cost = { { "c", TIMEWARPED_BADGE, 2000 } } }),	-- Ensemble: Razorscale Pauldrons
+						iensemble(260926, { cost = { { "c", TIMEWARPED_BADGE, 4000 } } }),	-- Ensemble: Shadowflame-Seared Druidic Garb
+						iensemble(260899, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Ensemble: Time-Lost Earthwarden's Battlegear
+						iensemble(260941, { cost = { { "c", TIMEWARPED_BADGE, 2000 } } }),	-- Ensemble: Winter's Dreaming Garb
 					}),
 					filter(MISC, {
-						i(258841, {	-- Commendation of the Dragonscale Expedition
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(258846, {	-- Commendation of the Dream Wardens
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(258843, {	-- Commendation of the Iskaara Tuskarr
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(258845, {	-- Commendation of the Loamm Niffen
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(258842, {	-- Commendation of the Maruuk Centaur
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(258844, {	-- Commendation of the Valdrakken Accord
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
+						i(258841, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Dragonscale Expedition
+						i(258846, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Dream Wardens
+						i(258843, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Iskaara Tuskarr
+						i(258845, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Loamm Niffen
+						i(258842, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Maruuk Centaur
+						i(258844, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Valdrakken Accord
 					}),
 					filter(MOUNTS, {
-						i(210140, {	-- Black-Furred Bakar (MOUNT!)
-							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
-						}),
-						i(192778, {	-- Liquid Hot Magma Slug (MOUNT!)
-							cost = { { "c", TIMEWARPED_BADGE, 5000 } },
-						}),
+						i(210140, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Black-Furred Bakar (MOUNT!)
+						i(192778, { cost = { { "c", TIMEWARPED_BADGE, 5000 } } }),	-- Liquid Hot Magma Slug (MOUNT!)
 					}),
 					n(MOUNT_MODS, {
-						i(196993, {	-- Cliffside Wylderdrake: Sleek Horns (MM!)
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
-						i(210478, {	-- Flourishing Whimsydrake: Gold and Pink Armor (MM!)
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
-						i(207757, {	-- Grotto Netherwing Drake: Purple and Silver Armor (MM!)
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
-						i(207777, {	-- Grotto Netherwing Drake: Yellow Scales (MM!)
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
+						i(196993, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Cliffside Wylderdrake: Sleek Horns (MM!)
+						i(210478, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Flourishing Whimsydrake: Gold and Pink Armor (MM!)
+						i(207757, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Grotto Netherwing Drake: Purple and Silver Armor (MM!)
+						i(207777, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Grotto Netherwing Drake: Yellow Scales (MM!)
 					}),
 					filter(TOYS, {
-						i(259899, {	-- Ashen Horn of the Fallen Keeper (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 750 } },
-						}),
-						i(260170, {	-- Oathstone Fragment (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 500 } },
-						}),
-						i(259335, {	-- Photo Finisher (TOY!)
-							cost = { { "c", TIMEWARPED_BADGE, 1000 } },
-						}),
+						i(259899, { cost = { { "c", TIMEWARPED_BADGE, 750 } } }),	-- Ashen Horn of the Fallen Keeper (TOY!)
+						i(260170, { cost = { { "c", TIMEWARPED_BADGE, 500 } } }),	-- Oathstone Fragment (TOY!)
+						i(259335, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Photo Finisher (TOY!)
 					}),
 					n(WEAPONS, {
-						i(262368, {	-- Centaur Battleglaive
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(262359, {	-- Djaradin Sparring Spear
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(262364, {	-- Drakonid Stabber
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(262363, {	-- Expeditioner's Mallet
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(262362, {	-- Expeditioner's Spellblade
-							cost = { { "c", TIMEWARPED_BADGE, 50 } },
-						}),
-						i(262366, {	-- Headmaster's Emberstaff
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(262365, {	-- Maruuk Hunting Bow
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(262361, {	-- Rothide Crusher
-							cost = { { "c", TIMEWARPED_BADGE, 100 } },
-						}),
-						i(262367, {	-- Slumbering Guardian's Bulwark
-							cost = { { "c", TIMEWARPED_BADGE, 35 } },
-						}),
-						i(262360, {	-- Storyteller's Verses
-							cost = { { "c", TIMEWARPED_BADGE, 35 } },
-						}),
+						i(262368, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Centaur Battleglaive
+						i(262359, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Djaradin Sparring Spear
+						i(262364, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Drakonid Stabber
+						i(262363, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Expeditioner's Mallet
+						i(262362, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Expeditioner's Spellblade
+						i(262366, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Headmaster's Emberstaff
+						i(262365, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Maruuk Hunting Bow
+						i(262361, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Rothide Crusher
+						i(262367, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Slumbering Guardian's Bulwark
+						i(262360, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Storyteller's Verses
 					}),
 				},
 			}),

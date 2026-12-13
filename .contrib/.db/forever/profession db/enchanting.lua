@@ -206,6 +206,7 @@ i(249523, 1248668);	-- Enchant 2H Weapon - Strength
 i(249524, 1248599);	-- Enchant Bracer - Superior Agility
 i(22392, 27837);	-- Enchant 2H Weapon - Agility
 i(19445, 23800);	-- Enchant Weapon - Agility
+i(279297, 1306522);	-- Libram of Infusion
 --- UNKNOWN ---
 --[[
 r(1217189),	-- Enchant Bracer - Spell Power
@@ -236,13 +237,11 @@ i(249522),	-- Formula: Greater Eternal Wand
 -- new raid?
 r(1306520),	-- Torch of Light
 r(1306521),	-- Steadfast Libram
-r(1306522),	-- Libram of Infusion
 r(1306523),	-- Totem of Urgency
 r(1306524),	-- Idol of Swiftness
 r(1306525),	-- Idol of the Ursine Twins
 i(279295),	-- Formula: Torch of Light
 i(279296),	-- Formula: Steadfast Libram
-i(279297),	-- Formula: Libram of Infusion
 i(279298),	-- Formula: Totem of Urgency
 i(279299),	-- Formula: Idol of Swiftness
 i(279300),	-- Formula: Idol of the Ursine Twins

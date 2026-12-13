@@ -356,6 +356,7 @@ i(251462, 1252359);	-- Mithril Claymore
 i(251467, 1252364);	-- Thorium Poleaxe
 i(19203, 23632);	-- Girdle of the Dawn
 i(19205, 23633);	-- Gloves of the Dawn
+i(20553, 24912);	-- Darkrune Gauntlets
 --- UNKNOWN ---
 --[[
 r(1224636),	-- Scarlet Soldier's Grips
@@ -420,7 +421,6 @@ i(19781, 24141);	-- Darksoul Shoulders
 -- Silithus P4
 i(20554, 24914);	-- Darkrune Breastplate
 i(20555, 24913);	-- Darkrune Helm
-i(20553, 24912);	-- Darkrune Gauntlets
 -- P5
 i(22209, 27585);	-- Heavy Obsidian Belt
 i(22214, 27588);	-- Light Obsidian Belt
@@ -496,11 +496,7 @@ i(12833, 16988, nil, MASTER_HAMMERSMITH);	-- Hammer of the Titans
 i(12837, 16993, nil, MASTER_HAMMERSMITH);	-- Masterwork Stormhammer
 i(12827, 16983, nil, MASTER_HAMMERSMITH);	-- Serenity
 i(19210, 23650, nil, MASTER_HAMMERSMITH);	-- Ebon Hand
---[[
---- UNRELEASED CONTENT ---
--- WD P4
 i(22390, 27830, nil, MASTER_HAMMERSMITH);	-- Persuader
---]]
 --- SWORDSMITH ---
 i(0, MASTER_SWORDSMITH, nil, MASTER_SWORDSMITH);		-- Master Swordsmith
 i(12834, 16990, nil, MASTER_SWORDSMITH);	-- Arcanite Champion
@@ -512,6 +508,5 @@ i(19211, 23652, nil, MASTER_SWORDSMITH);	-- Blackguard
 --- UNRELEASED CONTENT ---
 -- BRD
 i(17059, 20890, nil, MASTER_SWORDSMITH);	-- Dark Iron Reaver
--- WD P4
-i(22389, 27832, nil, MASTER_SWORDSMITH);	-- Sageblade
 --]]
+i(22389, 27832, nil, MASTER_SWORDSMITH);	-- Sageblade

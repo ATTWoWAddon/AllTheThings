@@ -351,7 +351,7 @@ ELITE_PVP_REQUIREMENT = createPhase({
 		tw = "PvP 精良/鬥士",
 	},
 	description = {
-		en = "This can no longer be purchased or unlocked as Transmog unless you have the required PvP Title, required PvP Rating or were in the Top % of that season.",
+		en = "This can no longer be purchased or unlocked as Transmog unless you have the required PvP title or rating, or met that season's ranking cutoff.",
 		-- de = "",
 		es = "Esto ya no se puede comprar ni desbloquear como transfiguración a menos que tengas el título PvP requerido, la calificación PvP requerida o estés en el porcentaje superior de esa temporada.",
 		mx = "Esto ya no se puede comprar ni desbloquear como transfiguración a menos que tengas el título PvP requerido, la calificación PvP requerida o estés en el porcentaje superior de esa temporada.",
@@ -464,7 +464,7 @@ TEMP_MOP_LEGENDARY_CLOAK_PHASE = createPhase({
 		tw = "歐朵斯 - 傳奇披風",
 	},
 	description = {
-		en = "Only available to players that completed the Legendary Cloak quest chain during Mists of Pandaria, obtained the Legendary Cloak Appearance during MoP: Remix or via the BMAH.",
+		en = "Completing the Mists of Pandaria legendary cloak questline unlocks access to Ordos, as did earning the legendary cloak appearances in Mists of Pandaria Remix for Retail accounts. Some of Ordos's drops can also be obtained from the Black Market Auction House in Retail.",
 		-- de = "",
 		es = "Solo disponible para los jugadores que completaron la cadena de misiones de la Capa legendaria durante Mists of Pandaria, obtuvieron la apariencia de Capa legendaria durante MoP: Remix o mediante la BMAH.",
 		mx = "Solo disponible para los jugadores que completaron la cadena de misiones de la Capa legendaria durante Mists of Pandaria, obtuvieron la apariencia de Capa legendaria durante MoP: Remix o mediante la BMAH.",
@@ -867,7 +867,7 @@ PHASE_FIVE_GONG = createClassicPhase({
 	minimumBuildVersion = 11301,
 	phaseID = 1502,
 	text = {
-		en = "Gates Unopened",
+		en = "Bang a Gong!",
 		-- TODO: de = "",
 		es = "Puertas cerradas",
 		mx = "Puertas cerradas",
@@ -880,7 +880,7 @@ PHASE_FIVE_GONG = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	description = {
-		en = "This was only available up until the Scarab Lords on your server have rung the gong.",
+		en = "This quest and its mount reward remained available until 10 hours after the gong was first rung on your realm.",
 		-- TODO: de = "",
 		es = "Esto solo estuvo disponible hasta que los Señores Escarabajo de tu servidor tocaron el gong.",
 		mx = "Esto solo estuvo disponible hasta que los Señores Escarabajo de tu servidor tocaron el gong.",
@@ -893,7 +893,7 @@ PHASE_FIVE_GONG = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	lore = {
-		en = "If the Gates of Anh'Qiraj have been opened on your server, simply turn this off.",
+		en = "If the Ten-Hour War has ended on your realm, turn this off.",
 		-- TODO: de = "",
 		es = "Si se han abierto las Puertas de Ahn'Qiraj en tu servidor, simplemente desactiva esto.",
 		mx = "Si se han abierto las Puertas de Ahn'Qiraj en tu servidor, simplemente desactiva esto.",
@@ -937,7 +937,7 @@ PHASE_FIVE_WAR = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	lore = {
-		en = "If the Gates of Anh'Qiraj have been opened on your server, simply turn this off.",
+		en = "If the Ten-Hour War has ended on your realm, turn this off.",
 		-- TODO: de = "",
 		es = "Si se han abierto las Puertas de Ahn'Qiraj en tu servidor, simplemente desactiva esto.",
 		mx = "Si se han abierto las Puertas de Ahn'Qiraj en tu servidor, simplemente desactiva esto.",
@@ -2013,7 +2013,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	lore = {
-		en = "If the Shattered Sun Offensive has already unlocked the Sanctum and has begun working on the Armory and Portal on your server, simply turn this on.",
+		en = "If the Shattered Sun Offensive has retaken the Sanctum and begun retaking the Armory and setting up the Portal on your realm, turn this on.",
 		-- TODO: de = "",
 		es = "Si la Ofensiva Sol Devastado ya ha desbloqueado el Santuario y ha comenzado a trabajar en la Armería y el Portal en tu servidor, simplemente activa esta opción.",
 		mx = "Si la Ofensiva Sol Devastado ya ha desbloqueado el Santuario y ha comenzado a trabajar en la Armería y el Portal en tu servidor, simplemente activa esta opción.",
@@ -2090,7 +2090,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	description = {
-		en = "This was not available until the Armory on the Isle of Quel'Danas was completed.",
+		en = "This became available after the Shattered Sun Offensive retook the Armory on the Isle of Quel'Danas.",
 		-- TODO: de = "",
 		es = "Esto no estuvo disponible hasta que se completó la armería en la Isla de Quel'Danas.",
 		mx = "Esto no estuvo disponible hasta que se completó la armería en la Isla de Quel'Danas.",
@@ -2103,7 +2103,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	lore = {
-		en = "If the Shattered Sun Offensive has already unlocked the Armory and has begun working on the Harbor and Anvil on your server, simply turn this on.",
+		en = "If the Shattered Sun Offensive has retaken the Armory and begun retaking the Harbor and building the Anvil on your realm, turn this on.",
 		-- TODO: de = "",
 		es = "Si la Ofensiva Sol Devastado ya ha desbloqueado la armería en tu servidor, simplemente activa esta opción.",
 		mx = "Si la Ofensiva Sol Devastado ya ha desbloqueado la armería en tu servidor, simplemente activa esta opción.",
@@ -2180,7 +2180,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	description = {
-		en = "This was not available until the Harbor on the Isle of Quel'Danas was completed.",
+		en = "This became available after the Shattered Sun Offensive retook the Harbor on the Isle of Quel'Danas.",
 		-- TODO: de = "",
 		es = "Esto no estuvo disponible hasta que se completó el puerto en la Isla de Quel'Danas.",
 		mx = "Esto no estuvo disponible hasta que se completó el puerto en la Isla de Quel'Danas.",
@@ -2411,7 +2411,7 @@ WRATH_PHASE_ONE_REALM_FIRST = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	description = {
-		en = "This was only available for the first player to do the thing on your realm!",
+		en = "Only players who took part in their realm's first defeat of Kel'Thuzad in 25-player Naxxramas could earn this achievement.",
 		-- TODO: de = "",
 		es = "¡Esto solo estaba disponible para el primer jugador que hiciera la acción en tu reino!",
 		mx = "¡Esto solo estaba disponible para el primer jugador que hiciera la acción en tu reino!",
@@ -2713,6 +2713,7 @@ WRATH_PHASE_FOUR_OPERATION_ZALAZANE = createClassicPhase({
 		-- TODO: tw = "",
 	},
 });
+-- #if NOT FOREVER
 WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 	readable = "Wrath Classic - Elemental Unrest",
 	minimumBuildVersion = 30400,
@@ -2732,16 +2733,20 @@ WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	description = {
-		en = "This became available with the release of the Elemental Unrest Cataclysm Prepatch Event during Wrath Classic.",
+		-- #if ANYCLASSIC
+		en = "This content was available during Elemental Unrest, the pre-expansion event for the original Cataclysm. The event did not return in Cataclysm Classic.",
+		-- #else
+		en = "This content was available during Elemental Unrest, the pre-expansion event for the original Cataclysm.",
+		-- #endif
 		-- TODO: de = "",
-		es = "Esto estuvo disponible con el lanzamiento del evento Inestabilidad elemental previo al parche Cataclysm durante Wrath Classic.",
-		mx = "Esto estuvo disponible con el lanzamiento del evento Inestabilidad elemental previo al parche Cataclysm durante Wrath Classic.",
+		es = "Esto estuvo disponible con el lanzamiento del evento Inestabilidad elemental previo al parche Cataclysm durante Wrath Classic.",	-- TODO: Correct event availability for Cataclysm Classic.
+		mx = "Esto estuvo disponible con el lanzamiento del evento Inestabilidad elemental previo al parche Cataclysm durante Wrath Classic.",	-- TODO: Correct event availability for Cataclysm Classic.
 		-- TODO: fr = "",
 		-- TODO: it = "",
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这在《巫妖王之怒》怀旧服期间，随着 “元素动乱（大灾变预补丁事件）” 的发布而推出。",
+		cn = "这在《巫妖王之怒》怀旧服期间，随着 “元素动乱（大灾变预补丁事件）” 的发布而推出。",	-- TODO: Correct event availability for Cataclysm Classic.
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2758,6 +2763,7 @@ WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 		-- TODO: tw = "",
 	},
 });
+-- #endif
 
 -- Cataclysm Classic Phases
 CurrentClassicExpansion = {
@@ -3436,7 +3442,7 @@ MOP_PHASE_ESCALATION = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	lore = {
-		en = "Included Heroic Scenarios, Battlefield: Barrens Scenario, Deepwind Gorge, and the Tiger's Peak arena.",
+		en = "Included new scenarios, Heroic Scenarios, and the Battlefield: Barrens outdoor event.",
 		-- TODO: de = "",
 		es = "Incluia gestas heroicas, Campo de batalla: Gesta Los Baldíos, Cañón del Céfiro y la arena La cima del Tigre.",
 		mx = "Incluia gestas heroicas, Campo de batalla: Gesta Los Baldíos, Cañón del Céfiro y la arena La cima del Tigre.",

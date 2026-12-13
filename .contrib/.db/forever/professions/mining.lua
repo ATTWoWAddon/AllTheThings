@@ -717,6 +717,7 @@ profession(MINING, {
 			),
 		}),
 		o(566779, {	-- Heavy Thorium Vein
+			learnedAt = 300,
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = { MAP.MOUNT_HYJAL },
 			sym = gather(
@@ -726,7 +727,10 @@ profession(MINING, {
 				249426,	-- Pitchblende
 				248819,	-- Fel Crystal
 				248820,	-- Torbernite
-				12799	-- Large Opal
+				12799,	-- Large Opal
+				12361,	-- Blue Sapphire
+				12364,	-- Huge Emerald
+				12800	-- Azerothian Diamond
 			),
 		}),
 	})),

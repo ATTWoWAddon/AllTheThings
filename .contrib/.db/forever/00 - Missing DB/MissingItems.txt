@@ -1625,7 +1625,6 @@ i(8146),	-- Wicked Claw
 i(8147),	-- Tiny Copper Key
 i(8148),	-- Tiny Silver Key
 i(8151),	-- Flask of Mojo
-i(8152),	-- Flask of Big Mojo
 i(8164),	-- Test Stationery
 i(8195),	-- Nightscape Cloak
 i(8243),	-- Scooby Snack
@@ -3126,9 +3125,7 @@ i(17860),	-- Level 65 Test Gear Plate - Paladin 2
 i(17861),	-- Level 65 Test Gear Plate - Warrior 2
 i(17862),	-- Level 65 Test Gear Plate - Warrior 3
 i(17942),	-- Monster - Mace2H, War Maul
-i(17964),	-- Gray Sack of Gems
 i(17967),	-- Refined Scale of Onyxia
-i(17969),	-- Red Sack of Gems
 i(18002),	-- Monster - Axe, 2H Horde Massive Spiked Blue
 i(18023),	-- Blood Ruby Pendant
 i(18062),	-- Monster - Mace2H, Horde Hammer A03/C01Black
@@ -3824,7 +3821,6 @@ i(20549),	-- Darkrune Gauntlets
 i(20550),	-- Darkrune Breastplate
 i(20551),	-- Darkrune Helm
 i(20552),	-- Decoded Twilight Text
-i(20553),	-- Plans: Darkrune Gauntlets
 i(20554),	-- Plans: Darkrune Breastplate
 i(20555),	-- Plans: Darkrune Helm
 i(20580),	-- Hammer of Bestial Fury
@@ -4401,16 +4397,11 @@ i(22373),	-- Wartorn Leather Scrap
 i(22374),	-- Wartorn Chain Scrap
 i(22375),	-- Wartorn Plate Scrap
 i(22376),	-- Wartorn Cloth Scrap
-i(22383),	-- Sageblade
-i(22384),	-- Persuader
 i(22385),	-- Titanic Leggings
 i(22386),	-- Head of Instructor Razuvious DEP
 i(22387),	-- Heart of Anub'Rekhan
 i(22388),	-- Plans: Titanic Leggings
-i(22389),	-- Plans: Sageblade
-i(22390),	-- Plans: Persuader
 i(22391),	-- Monster - Staff, Lord Valthalak
-i(22393),	-- Codex: Prayer of Shadow Protection
 i(22396),	-- Totem of Life
 i(22399),	-- Idol of Health
 i(22402),	-- Libram of Grace
@@ -4560,7 +4551,6 @@ i(22814),	-- Naxxramas Sword 2H 2 [PH]
 i(22817),	-- Naxxramas Polearm [PH]
 i(22822),	-- iCoke Prize Voucher
 i(22890),	-- Tome of Frost Ward V
-i(22891),	-- Grimoire of Shadow Ward IV
 i(22892),	-- Dim Necrotic Stone
 i(22895),	-- Conjured Cinnamon Roll
 i(22930),	-- A Bloodstained Envelope
@@ -5278,7 +5268,6 @@ i(215235),	-- 2hander Animation as 1hander test copy
 i(215365),	-- Invoker's Mantle
 i(215367),	-- Pattern: Faintly Glowing Leather
 i(215368),	-- Pattern: Hyperconductive Arcano-Filament
-i(215370),	-- Pattern: Invoker's Mantle
 i(215383),	-- Plans: Reflective Truesilver Braincage
 i(215384),	-- Plans: Low-Background Truesilver Plates
 i(215385),	-- Waylaid Supplies: Gold Bars
@@ -5729,7 +5718,6 @@ i(221488),	-- Resolute Epiphany
 i(221489),	-- Rune of Vengeance
 i(221490),	-- Rune of Riptide
 i(221491),	-- Shadowtooth Bag
-i(221497),	-- Old Key
 i(221499),	-- Rune of the Felguard
 i(221510),	-- Rune of the Knight
 i(221511),	-- Rune of the Protector
@@ -6880,7 +6868,6 @@ i(275916),	-- Glaive
 i(275929),	-- Acid-Etched Blade
 i(275939),	-- Arcane Fragment
 i(275940),	-- Solidified Mana Shard
-i(275985),	-- Unsullied Owl Statuette
 i(276158),	-- Crystallized Shard \\ Crystalized Shard
 i(276160),	-- Mana Fragment
 i(276271),	-- Monster - Staff, Skyborne (White)
@@ -6903,7 +6890,6 @@ i(276765),	-- Leafre's Ring of Precise Spell Power
 i(276897),	-- A Lesson in Destruction
 i(276909),	-- Corrupted Cat Figurine
 i(277136),	-- Brooch of the Wardens
-i(277153),	-- Intricate Filigree
 i(277154),	-- Corrupted Gemstone
 i(277190),	-- Fang of Githyiss
 i(277212),	-- Soulwoven Epaulets
@@ -6955,7 +6941,6 @@ i(277503),	-- Scroll of Imbue Spellbreak
 i(277504),	-- Scroll of Wit
 i(277518),	-- Last Week's Ration
 i(277519),	-- Nelanna's Enchanted Jewel
-i(277533),	-- Fel Tainted Journal \\ Fel Tained Journal
 i(277555),	-- Monster - Shield, Skyborne (Gray)
 i(277648),	-- Stormwind Library Card
 i(277649),	-- Undercity Library Card
@@ -6982,7 +6967,6 @@ i(279046),	-- Cracked Crab Pincer
 i(279215),	-- Monster - Bow, Skyborne
 i(279295),	-- Formula: Torch of Light
 i(279296),	-- Formula: Steadfast Libram
-i(279297),	-- Formula: Libram of Infusion
 i(279298),	-- Formula: Totem of Urgency
 i(279299),	-- Formula: Idol of Swiftness
 i(279300),	-- Formula: Idol of the Ursine Twins
@@ -7002,7 +6986,6 @@ i(279313),	-- Plans: Heavy Thorium Gauntlets
 i(279314),	-- Plans: Azerothium Legplates
 i(279315),	-- Pattern: Robes of Fiery Devastation
 i(279316),	-- Pattern: Mana-infused Cord
-i(279317),	-- Pattern: Rime-encrusted Boots
 i(279318),	-- Pattern: Fel Cape
 i(279319),	-- Pattern: Cloak of Earth and Sky
 i(279320),	-- Pattern: Felblood Soul Bag
@@ -7179,7 +7162,6 @@ i(287416),	-- Truskis' Cheesecake Slice
 1.60.1.70245
 i(285352),	-- Tabard of Eternal Exploration
 i(285353),	-- Eternal Explorer's Backpack
-i(285354),	-- Azurky
 1.60.1.70291
 i(287963),	-- Roasted Quail
 i(287964),	-- Morning Glory Dew

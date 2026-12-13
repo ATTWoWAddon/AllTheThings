@@ -3,12 +3,7 @@
 ---------------------------------------------
 -- CRIEVE NOTE: This was originally added at the end of Phase 4 before the opening of AQ.
 root(ROOTS.Craftables, {
-	--[[
 	prof(BLACKSMITHING, {
-		prof(ARMORSMITH, {
-			i(20039),	-- Dark Iron Boots
-			i(22385),	-- Titanic Leggings
-		}),
 		prof(WEAPONSMITH, {
 			prof(MASTER_HAMMERSMITH, {
 				i(22384),	-- Persuader
@@ -16,6 +11,13 @@ root(ROOTS.Craftables, {
 			prof(MASTER_SWORDSMITH, {
 				i(22383),	-- Sageblade
 			}),
+		}),
+	}),
+	--[[
+	prof(BLACKSMITHING, {
+		prof(ARMORSMITH, {
+			i(20039),	-- Dark Iron Boots
+			i(22385),	-- Titanic Leggings
 		}),
 		n(ARMOR, {
 			i(20550),	-- Darkrune Breastplate

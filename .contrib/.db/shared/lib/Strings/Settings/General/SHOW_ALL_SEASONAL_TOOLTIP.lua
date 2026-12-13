@@ -5,7 +5,7 @@ createLocalizationString({
 	text = {
 		en = "Enable this setting to show all seasonal events, instead of only currently active seasonal events.\n\nNOTE: Seasonal Events will automatically be visible as active 7 days in advance.",
 		de = "Diese Einstellung aktivieren, um alle saisonalen Ereignisse anzuzeigen, statt nur der gerade aktiven.\n\nHINWEIS: Saisonale Ereignisse werden automatisch 7 Tage im Voraus als aktiv angezeigt.",	-- TODO: verify it.
-		es = "Activa este ajuste si quieres ver todos los eventos temporales, en vez de sólo los eventos temporales activos.\n\nNOTA: Los eventos temporales se van a mostrar como activos automáticamente 7 días antes del inicio.",
+		es = "Activa este ajuste si quieres ver todos los eventos de temporada, en vez de sólo los eventos de temporada activos.\n\nNOTA: Los eventos de temporada se van a mostrar como activos automáticamente 7 días antes del inicio.",
 		mx = "Activa este ajuste si quieres ver todos los eventos estacionales, en vez de sólo los eventos estacionales activos.\n\nNOTA: Los eventos estacionales se van a mostrar como activos automáticamente 7 días antes del inicio.",
 		fr = "Activez cete option si vous souhaitez afficher tous les événements saisonniers, au lieu des seuls événements saisonniers en cours.\n\nNOTE: Seasonal Events will automatically be visible as active 7 days in advance.",
 		it = "Attiva questa impostazione per mostrare tutti gli eventi stagionali, invece dei soli eventi stagionali attivi.\n\nNOTA: Gli eventi stagionali vengono mostrati automaticamente come attivi con 7 giorni di anticipo.",	-- TODO: verify it.
