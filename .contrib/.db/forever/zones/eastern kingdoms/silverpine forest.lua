@@ -996,10 +996,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				},
 			}),
 			n(12433, {	-- Krethis the Shadowspinner
-				isBounty = true,
 				coords = {
 					{ 35.6, 9.0, MAP.SILVERPINE_FOREST },
 					{ 37.2, 15.6, MAP.SILVERPINE_FOREST },
+				},
+				groups = {
+					i(1297),	-- Robes of the Shadowcaster
 				},
 			}),
 			n(12432, {	-- Old Vicejaw

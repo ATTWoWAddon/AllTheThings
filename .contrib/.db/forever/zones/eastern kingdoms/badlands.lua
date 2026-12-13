@@ -800,7 +800,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 		}),
 		n(RARES, {
 			n(14224, {	-- 7:XT <Long Distance Recovery Unit>
-				isBounty = true,
 				coords = {
 					{ 24.0, 52.6, MAP.BADLANDS },
 					{ 12.8, 67.0, MAP.BADLANDS },
@@ -811,6 +810,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 					{ 55.4, 83.8, MAP.BADLANDS },
 				},
 				races = ALLIANCE_ONLY,
+				groups = {
+					i(282550, {	-- Combat Tuning Wrench
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(2754, {	-- Anathemus
 				coords = {

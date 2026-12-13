@@ -805,7 +805,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			n(14271, {	-- Ribchaser
-				isBounty = true,
 				coords = {
 					{ 16.2, 60.6, MAP.REDRIDGE_MOUNTAINS },
 					{ 14.0, 64.2, MAP.REDRIDGE_MOUNTAINS },
@@ -864,7 +863,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			n(14270, {	-- Squiddic
-				isBounty = true,
 				coords = {
 					{ 42.8, 52.8, MAP.REDRIDGE_MOUNTAINS },
 					{ 39.0, 60.8, MAP.REDRIDGE_MOUNTAINS },

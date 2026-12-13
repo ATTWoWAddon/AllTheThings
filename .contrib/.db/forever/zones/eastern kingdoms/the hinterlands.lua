@@ -856,12 +856,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 				},
 			}),
 			n(8211, {	-- Old Cliff Jumper
-				isBounty = true,
 				coords = {
 					{ 17.0, 54.6, MAP.THE_HINTERLANDS },
 					{ 19.0, 50.6, MAP.THE_HINTERLANDS },
 					{ 30.6, 49.4, MAP.THE_HINTERLANDS },
 					{ 22.6, 52.4, MAP.THE_HINTERLANDS },
+				},
+				groups = {
+					i(284040, {	-- Cliff Jumpers
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(8210, {	-- Razortalon
