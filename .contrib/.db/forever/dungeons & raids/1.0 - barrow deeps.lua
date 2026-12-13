@@ -92,6 +92,8 @@ instanceroot(78790, {	-- Barrow Deeps
 		n(ZONE_DROPS, {
 			i(279297),	-- Formula: Libram of Infusion (RECIPE!)
 			i(279317),	-- Pattern: Rime-encrusted Boots (RECIPE!)
+			i(279512),	-- Ring of Feral Hunger
+			i(279511),	-- Rootsilk Cuffs
 			i(275985, {	-- Unsullied Owl Statuette (QS!)
 				crs = { 260152 },	-- Frost Elemental
 			}),

@@ -798,6 +798,8 @@ crit(116067,{achID=62035,id=1})}),
 h(-63,{
 r(1306522,{b=1,itemID=279297,learnedAt=300,requireSkill=333,skillID=2940}),
 r(1306542,{b=1,itemID=279317,learnedAt=300,requireSkill=197,skillID=2948}),
+i(279512,{f=52}),
+s(311121,279511,{f=4,loc=43}),
 i(275985,{b=1,crs={260152},lvl=60})})}}),
 inst(2981,{awp=16001,coords={
 [2482]={{89,32}}},icon=409547,isRaid=1,lvl=60,zoneTextAreaID=16597,g={
