@@ -2555,7 +2555,6 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 							{ "o", 230148 },	-- Stolen Goods
 						},
 						coord = { 75.5, 59.6, DRAENOR_NAGRAND },
-						cr = 230148,	-- Fazzo Fusebucket <Venture Manager>
 					}),
 				},
 			}),

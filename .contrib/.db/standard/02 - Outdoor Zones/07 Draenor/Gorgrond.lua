@@ -460,7 +460,10 @@ maproot(DRAENOR, GORGROND, {
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(1, {	-- 0/8 Pollen Pod destroyed
-							provider = { "o", 232491 },	-- Pollen Pod
+							providers = {
+								{ "o", 232491 },	-- Pollen Pod
+								{ "i", 113136 },	-- Ancient Growth Sap
+							},
 							coords = {
 								{ 57.7, 71.7, GORGROND },
 								{ 59.3, 67.0, GORGROND },
@@ -475,23 +478,6 @@ maproot(DRAENOR, GORGROND, {
 								{ 62.0, 65.4, GORGROND },
 								{ 63.1, 63.6, GORGROND },
 							},
-						}),
-						o(232491, {	-- Pollen Pod
-							coords = {
-								{ 57.7, 71.7, GORGROND },
-								{ 59.3, 67.0, GORGROND },
-								{ 59.3, 69.8, GORGROND },
-								{ 59.4, 71.0, GORGROND },
-								{ 60.3, 67.5, GORGROND },
-								{ 60.4, 67.4, GORGROND },
-								{ 60.7, 64.3, GORGROND },
-								{ 60.7, 66.0, GORGROND },
-								{ 60.8, 70.7, GORGROND },
-								{ 61.5, 66.4, GORGROND },
-								{ 62.0, 65.4, GORGROND },
-								{ 63.1, 63.6, GORGROND },
-							},
-							groups = { i(113136) },	-- Ancient Growth Sap (QI!)
 						}),
 					},
 				}),
@@ -502,7 +488,10 @@ maproot(DRAENOR, GORGROND, {
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/8 Pollen Pod destroyed
-							provider = { "o", 232491 },	-- Pollen Pod
+							providers = {
+								{ "o", 232491 },	-- Pollen Pod
+								{ "i", 113136 },	-- Ancient Growth Sap
+							},
 							coords = {
 								{ 57.7, 71.7, GORGROND },
 								{ 59.3, 67.0, GORGROND },
@@ -517,23 +506,6 @@ maproot(DRAENOR, GORGROND, {
 								{ 62.0, 65.4, GORGROND },
 								{ 63.1, 63.6, GORGROND },
 							},
-						}),
-						o(232491, {	-- Pollen Pod
-							coords = {
-								{ 57.7, 71.7, GORGROND },
-								{ 59.3, 67.0, GORGROND },
-								{ 59.3, 69.8, GORGROND },
-								{ 59.4, 71.0, GORGROND },
-								{ 60.3, 67.5, GORGROND },
-								{ 60.4, 67.4, GORGROND },
-								{ 60.7, 64.3, GORGROND },
-								{ 60.7, 66.0, GORGROND },
-								{ 60.8, 70.7, GORGROND },
-								{ 61.5, 66.4, GORGROND },
-								{ 62.0, 65.4, GORGROND },
-								{ 63.1, 63.6, GORGROND },
-							},
-							groups = { i(113136) },	-- Ancient Growth Sap (QI!)
 						}),
 					},
 				}),

@@ -2062,10 +2062,6 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 							{ "i", 112634 },	-- Serviceable Gear
 							{ "o", 231811 },	-- Serviceable Gear
 						},
-						coord = { 59.4, 89.9, SPIRES_OF_ARAK },
-						cr = 231811,	-- Spawning Clutch
-					}),
-					o(231811, {	-- Serviceable Gear
 						coords = {
 							{ 57.9, 90.5, SPIRES_OF_ARAK },
 							{ 58.3, 89.7, SPIRES_OF_ARAK },
@@ -2075,7 +2071,6 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 							{ 60.0, 89.4, SPIRES_OF_ARAK },
 							{ 60.6, 88.7, SPIRES_OF_ARAK },
 						},
-						groups = { i(112634 ) },	-- Serviceable Gear (QI!)
 					}),
 					--
 					i(118077),	-- Fungal Resistant Chainmail Boots
@@ -2316,7 +2311,6 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 							{ "o", 231065 },	-- Ravenspeaker Scroll
 						},
 						coord = { 55.9, 56.5, SPIRES_OF_ARAK },
-						cr = 231065,	-- Freddi Powergrind <Venture Gigs>
 					}),
 				},
 			}),

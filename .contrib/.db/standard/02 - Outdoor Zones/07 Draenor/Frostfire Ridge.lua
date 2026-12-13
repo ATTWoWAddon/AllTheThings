@@ -1986,11 +1986,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 							{ "o", 230881 },	-- Drudgeboat Salvage
 						},
 						coord = { 42.7, 62.2, FROSTFIRE_RIDGE },
-						crs = {
-							80174,	-- Pack Boar
-							230880,	-- Technician Rinklefuse <Flight Master>
-							230881,	-- Jenni Cogshatter <Flight Master>
-						},
+						cr = 80174,	-- Pack Boar
 					}),
 				},
 			}),

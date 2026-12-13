@@ -3656,10 +3656,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 								{ "i", 229970 },	-- Blood of K'aresh Deposit
 								{ "o", 473973 },	-- Blood of K'aresh
 							},
-							coord = { 74.1, 41.0, KARESH },
-							cr = 234858,	-- Sand Strider
-						}),
-						o(473973, {	-- Blood of K'aresh
 							coords = {
 								{ 72.0, 41.7, KARESH },
 								{ 73.7, 42.6, KARESH },
@@ -3670,11 +3666,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 								{ 76.1, 43.6, KARESH },
 								{ 76.6, 41.7, KARESH },
 							},
-							groups = {
-								i(229970, {	-- Blood of K'aresh Deposit (QI!)
-									cr = 234858,	-- Sand Strider
-								}),
-							},
+							cr = 234858,	-- Sand Strider
 						}),
 					},
 				}),
