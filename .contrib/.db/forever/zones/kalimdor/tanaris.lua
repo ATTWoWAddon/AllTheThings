@@ -212,7 +212,6 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 			q(84212, {	-- Bookin' it Back
 				sourceQuest = 84211,	-- Poacher's Den
 				qg = 228216,	-- Nami
-				qi = 227285,	-- Fantastic Inventions (PQI!)
 				coord = { 61.2, 37.0, MAP.WINTERSPRING },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 58,
@@ -713,6 +712,8 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 							228609,	-- Sulfuron Smuggler
 						},
 					}),
+					i(227285),	-- Fantastic Inventions (QI!)
+					i(227286),	-- Warmed Rumsey Rum with Cream
 				},
 			}),
 			q(84146, {	-- Red Bag Blues
