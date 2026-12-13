@@ -1701,7 +1701,13 @@ maproot(DRAENOR, GORGROND, {
 					qg = 82832,	-- Rexxar
 					coord = { 44.2, 61.6, GORGROND },
 					groups = {
-						i(113009),	-- Quenching Waters (QI!)
+						objective(1, {	-- 0/100 Quenching Waters
+							provider = { "i", 113009 },	-- Quenching Waters
+							crs = {
+								81685,	-- Turbulent Steamfury
+								83458,	-- Rippling Steamfury
+							},
+						}),
 						--
 						i(119064),	-- Steamfury Band
 						i(118039),	-- Steamfury Loop
