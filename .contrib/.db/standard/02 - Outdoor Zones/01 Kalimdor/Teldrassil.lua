@@ -414,7 +414,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 						},
 					}),
 					q(3522, {	-- Iverron's Antidote (2/2)
-						sourceQuest = 3522,	-- Iverron's Antidote (1/2)
+						sourceQuest = 3521,	-- Iverron's Antidote (1/2)
 						qg = 8583,	-- Dirania Silvershine
 						qi = 10642,	-- Iverron's Antidote
 						coord = { 60.8, 42.0, TELDRASSIL },

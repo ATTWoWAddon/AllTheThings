@@ -846,7 +846,7 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 				},
 			}),
 			q(4112, {	-- Salve via Disenchanting (2/2)
-				sourceQuest = 4112,	-- Salve via Disenchanting (1/2)
+				sourceQuest = 5891,	-- Salve via Disenchanting (1/2)
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, MAP.FELWOOD },
 				cost = { { "i", 11174, 1 } },	-- Lesser Nether Essence
