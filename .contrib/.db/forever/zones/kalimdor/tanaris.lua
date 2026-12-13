@@ -687,8 +687,8 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 			}),
 			q(84211, {	-- Poacher's Den
 				sourceQuest = 84146,	-- Red Bag Blues
-				qg = 218236,	-- Red Bag
-				coord = { 53.0, 24.8, MAP.BURNING_STEPPES },
+				provider = { "o", 457056 },	-- Red Bag
+				coord = { 53.1, 24.3, MAP.BURNING_STEPPES },
 				maps = { MAP.WINTERSPRING },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 58,

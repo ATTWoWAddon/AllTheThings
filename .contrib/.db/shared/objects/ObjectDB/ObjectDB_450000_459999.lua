@@ -6051,6 +6051,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "預先校準的哥布林運輸船",
 		},
 	},
+[457056] = {
+		readable = "Red Bag",
+		model = 146919,
+		text = {
+			en = "Red Bag",
+		},
+	},
 [457062] = {
 		readable = "Sky-Captain Lancekat's Curse",
 		model = 4323821,
