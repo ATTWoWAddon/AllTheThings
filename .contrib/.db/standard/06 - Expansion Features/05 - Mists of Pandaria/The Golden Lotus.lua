@@ -65,6 +65,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				ach(7324),	-- One Step at a Time
 				ach(7319),	-- Ready for Raiding III
 				ach(7322),	-- Roll Club
+				ach(7321),	-- Spreading the Warmth
 				ach(6546),	-- The Golden Lotus
 			}),
 			n(FACTIONS, {

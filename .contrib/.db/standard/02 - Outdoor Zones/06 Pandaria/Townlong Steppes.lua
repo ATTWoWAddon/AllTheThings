@@ -76,16 +76,36 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 		}),
 		battlepets({
 			pet(732, {	-- Amber Moth (PET!)
+				description = "Can be found on many locations through Townlong Steppes and Dread Wastes, even as secondary pets. You can often find multiple of them around the listed coords.",
 				coords = {
-					{ 48.8, 78.2, TOWNLONG_STEPPES },
-					{ 66.8, 80.6, TOWNLONG_STEPPES },
+					{ 48.8, 78.2, TOWNLONG_STEPPES },	-- Sik'vess Lair
+					{ 66.8, 80.6, TOWNLONG_STEPPES },	-- Dusklight Hollow
 				},
 			}),
-			pet(733),	-- Grassland Hopper (PET!)
-			pet(680),	-- Kuitan Mongoose (PET!)
-			pet(737),	-- Mongoose (PET!)
-			pet(739),	-- Mongoose Pup (PET!)
-			pet(740),	-- Yakrat (PET!)
+			pet(733, {	-- Grassland Hopper (PET!)
+				description = "Can commonly be found through the zone.",
+			}),
+			pet(680, {	-- Kuitan Mongoose (PET!)
+				-- Danny Donkey: Reportedly this pet only spawned in groups with other Mongoose pets during early MoP. Not accunting for this here.
+				description = "Can be found near trees through the zone. This is exclusively a primary pet, it will not appear as a secondary pet!",
+			}),
+			pet(737, {	-- Mongoose (PET!)
+				description = "Can be found near trees through the zone.",
+			}),
+			pet(739, {	-- Mongoose Pup (PET!)
+				description = "Respawns after some minutes as long as their Mongoose parent is still alive. Can be found near trees through the zone, as well as secondary pets.",
+			}),
+			pet(740, {	-- Yakrat (PET!)
+				coords = {
+					{ 18.0, 57.0, TOWNLONG_STEPPES },	-- The Feeding Pits
+					{ 51.6, 52.5, TOWNLONG_STEPPES },	-- Deadtalker's Plateu
+					{ 67.1, 44.8, TOWNLONG_STEPPES },	-- Fire Camp Osul
+					{ 83.1, 74.8, TOWNLONG_STEPPES },	-- Hatred's Vice
+					{ 77.0, 83.0, TOWNLONG_STEPPES },	-- Gao-Ran Battlepost
+					{ 49.0, 71.7, TOWNLONG_STEPPES },	-- Shado-Pan Garrison
+					{ 54.3, 77.7, TOWNLONG_STEPPES },	-- Rensai's Watchpost
+				},
+			}),
 		}),
 		explorationHeader({
 			visit_exploration(6342,{coord={59.2,85.9,TOWNLONG_STEPPES}}),	-- Ambermarsh
@@ -698,6 +718,7 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				coord = { 53.9, 86.9, TOWNLONG_STEPPES },
 			}),
 			q(30978, {	-- Hostile Skies
+				description = "If this quest is bugged and the shots just goes through the targets, know that the explosion at maximum range will do damage.\n\nOn the cliffside there are three trees on front left side, in front of the trunk bridge. Aim for the centre of the rightmost tree and spam-shot until all 50 are killed and you enter phase 2.\n\nWhile you still are in the shooting mode, go brew yourself a cup of coffee or something. Voress'thallik will progress to it's next phase after 10 minutes, which is a normal encounter.",
 				sourceQuests = { 30899 },	-- In Skilled Hands
 				qg = 61020,	-- Hawkmaster Nurong
 				coord = { 51.6, 87.2, TOWNLONG_STEPPES },
@@ -1674,6 +1695,7 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				},
 			}),
 			q(31688, {	-- The Search for Restless Leng
+				description = "You will complete the objective of this quest while completing the other quests around Sik'vess, including 'The Sha of Hatred'. However, when you return to the quest giver to turn in this one and 'Thinning the Sik'thik' you will find that the storyline ends there with no further quests or directions. More quests can be found at coordinate 49.1, 71.3 in Shado-Pan Garrison.",
 				sourceQuest = 31065,	-- Buried Beneath
 				qg = 62278,	-- Rensai Oakhide
 				coord = { 53.9, 78.1, TOWNLONG_STEPPES },
@@ -1712,12 +1734,18 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				},
 			}),
 			q(31386, {	-- The Shado-Pan Offensive (A)
+				-- #if AFTER 7.3.5
+				description = "Might not be obtainable until you complete Hero's Call: Townlong Steppes.",
+				-- #endif
 				qg = 64030,	-- Lao Lang
 				coord = { 84.4, 61.6, VALE_OF_ETERNAL_BLOSSOMS },
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,
 			}),
 			q(31388, {	-- The Shado-Pan Offensive (H)
+				-- #if AFTER 7.3.5
+				description = "Might not be obtainable until you complete Warchief's Commands: Townlong Steppes.",
+				-- #endif
 				qg = 64002,	-- Sang-Bo
 				coord = { 63.0, 21.2, VALE_OF_ETERNAL_BLOSSOMS },
 				races = HORDE_ONLY,
