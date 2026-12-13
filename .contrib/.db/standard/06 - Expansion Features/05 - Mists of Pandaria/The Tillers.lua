@@ -989,7 +989,11 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					minReputation = { FACTION_THE_TILLERS, REVERED+600 },	-- The Tillers, 12600 Rep
 					timeline = { ADDED_5_0_4 },
 					groups = {
-						i(80144),	-- Tasty T-Bone (QI!)
+						objective(1, {	-- 0/20 Tasty T-Bone
+							provider = { "i", 80144 },	-- Tasty T-Bone
+							coord = { 29.0, 38.0, VALLEY_OF_THE_FOUR_WINDS },
+							cr = 64309,	-- Skyrange Mushan
+						}),
 					},
 				}),
 				-- #endif
@@ -1244,6 +1248,9 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 					coord = { 31.5, 53.3, VALLEY_OF_THE_FOUR_WINDS_CAVERN_OF_ENDLESS_ECHOES },
 					groups = {
+						objective(1, {	-- 0/1 Old Man Thistle's Almanac (Provided)
+							provider = { "i", 86421 },	-- Old Man Thistle's Almanac (Provided)
+						}),
 						ach(7296),	-- Ain't Lost No More
 					},
 				}),

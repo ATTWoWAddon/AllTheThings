@@ -198,6 +198,12 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					timeline = { ADDED_5_0_4, REMOVED_5_1_0, ADDED_10_2_7 },
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
+					groups = {
+						objective(1, {	-- 0/1 Speak with Mishi
+							provider = { "n", 65716 },	-- Mishi <Lorewalker Cho's Companion>
+							coord = { 84.8, 60.0, VALE_OF_ETERNAL_BLOSSOMS },
+						}),
+					},
 				}),
 				q(31368, {	-- The Lorewalkers [H]
 					qg = 64531,	-- Lena Stonebrush
@@ -205,6 +211,12 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					timeline = { ADDED_5_0_4, REMOVED_5_1_0, ADDED_10_2_7 },
 					races = HORDE_ONLY,
 					isBreadcrumb = true,
+					groups = {
+						objective(1, {	-- 0/1 Speak with Mishi
+							provider = { "n", 65716 },	-- Mishi <Lorewalker Cho's Companion>
+							coord = { 84.8, 60.0, VALE_OF_ETERNAL_BLOSSOMS },
+						}),
+					},
 				}),
 				applyclassicphase(MOP_PHASE_ESCALATION, q(32815, {	-- The Old Seer
 					sourceQuests = { 32807 },	-- The Warchief and the Darkness
@@ -251,6 +263,11 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					qg = 63983,	-- Ms. Thai
 					coord = { 83.6, 31.0, VALE_OF_ETERNAL_BLOSSOMS },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/1 Artifact of Pandaria Solved
+							provider = { "n", 64198 },	-- Artifact of Pandaria
+						}),
+					},
 				}),
 				q(31096, {	-- What is Worth Fighting For
 					providers = {
