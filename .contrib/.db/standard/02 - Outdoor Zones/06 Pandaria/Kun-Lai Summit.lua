@@ -214,6 +214,10 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 						sourceAchievement = 6606,	-- Taming Pandaria
 						isDaily = true,
 						groups = {
+							objective(1, {	-- 0/1 Defeat Courageous Yon
+								provider = { "n", 66738 },	-- Courageous Yon <Grand Master Pet Tamer>
+								coord = { 35.8, 73.6, KUN_LAI_SUMMIT },
+							}),
 							i(89125),	-- Sack of Pet Supplies
 						},
 					}),
@@ -225,6 +229,10 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				timeline = { ADDED_9_1_0 },
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Defeat Anthea
+						provider = { "n", 176655 },	-- Anthea <Carefree Pet Tamer>
+						coord = { 70.4, 51.4, KUN_LAI_SUMMIT },
+					}),
 					i(184866, {	-- Grummlepouch
 						i(89587),	-- Porcupette (PET!)
 						i(184867),	-- Squibbles (PET!)
@@ -241,6 +249,10 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 						timeline = { ADDED_5_1_0 },
 						isDaily = true,
 						groups = {
+							objective(1, {	-- 0/1 Defeat Thundering Pandaren Spirit
+								provider = { "n", 68465 },	-- Thundering Pandaren Spirit <Grand Master Pet Tamer>
+								coord = { 64.8, 93.6, KUN_LAI_SUMMIT },
+							}),
 							i(93149, {	-- Pandaren Spirit Pet Supplies
 								sym = {{"select","itemID",
 									89139,	-- Chain Pet Leash
@@ -273,14 +285,19 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59636,	-- Uyen Chow
 				coord = { 60.1, 85.9, KUN_LAI_SUMMIT },
 				groups = {
-					o_repeated({
-						i(80227),	-- Root Vegetable (QI!)
-						o(211017),	-- Root Vegetable
-						o(211018),	-- Root Vegetable
-						o(211019),	-- Root Vegetable
+					objective(1, {	-- 0/12 Root Vegetable
+						providers = {
+							{ "i", 80227 },	-- Root Vegetable
+							{ "o", 211017 },	-- Root Vegetable
+							{ "o", 211018 },	-- Root Vegetable
+							{ "o", 211019 },	-- Root Vegetable
+						},
 					}),
-					o(211023, {	-- Cast Iron Pot
-						i(80230),	-- Cast Iron Pot (QI!)
+					objective(2, {	-- 0/1 Cast Iron Pot
+						providers = {
+							{ "i", 80230 },	-- Cast Iron Pot
+							{ "o", 211023 },	-- Cast Iron Pot
+						},
 					}),
 					i(88398),	-- Root Veggie Stew
 				},
@@ -290,19 +307,33 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 64540,	-- Anduin Wrynn
 				coord = { 68.7, 43.1, KUN_LAI_SUMMIT },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak to Xuen
+						provider = { "n", 64528 },	-- Xuen
+						coord = { 68.8, 42.8, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(31395, {	-- A Celestial Experience (H)
 				sourceQuests = { 31393 },	-- Temple of the White Tiger
 				qg = 64542,	-- Sunwalker Dezco
 				coord = { 68.7, 43.0, KUN_LAI_SUMMIT },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak to Xuen
+						provider = { "n", 64528 },	-- Xuen
+						coord = { 68.8, 42.8, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30746, {	-- A Fair Trade
 				sourceQuest = 30825,	-- Kota Blend
 				qg = 60503,	-- Uncle Keenbean
 				coord = { 42.4, 69.6, KUN_LAI_SUMMIT },
 				groups = {
-					i(80944),	-- Bundle of Kafa'kota Berries (QI!)
+					objective(1, {	-- 0/1 Bundle of Kafa'kota Berries (Provided)
+						provider = { "i", 80944 },	-- Bundle of Kafa'kota Berries (Provided)
+					}),
 				},
 			}),
 			q(30820, {	-- A Funeral
@@ -325,11 +356,13 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59371,	-- Lucky Eightcoins
 				coord = { 64.7, 61.7, KUN_LAI_SUMMIT },
 				groups = {
-					o_repeated({
-						i(81293),	-- Stolen Luckydos (QI!)
-						o(211536),	-- Stolen Bag of Luckydos
-						o(211537),	-- Stolen Bag of Luckydos
-						o(211538),	-- Stolen Bag of Luckydos
+					objective(1, {	-- 0/8 Stolen Luckydos
+						providers = {
+							{ "i", 81293 },	-- Stolen Luckydos
+							{ "o", 211536 },	-- Stolen Bag of Luckydos
+							{ "o", 211537 },	-- Stolen Bag of Luckydos
+							{ "o", 211538 },	-- Stolen Bag of Luckydos
+						},
 					}),
 				},
 			}),
@@ -346,9 +379,15 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59452,	-- Brother Rabbitsfoot
 				coord = { 51.9, 67.2, KUN_LAI_SUMMIT },
 				groups = {
-					i(80428),	-- Corpse of Dak Dak (QI!)
-					i(80429),	-- Corpse of Ko Ko (QI!)
-					i(80430),	-- Corpse of Tak Tak (QI!)
+					objective(4, {	-- 0/1 Corpse of Dak Dak
+						provider = { "i", 80428 },	-- Corpse of Dak Dak
+					}),
+					objective(5, {	-- 0/1 Corpse of Ko Ko
+						provider = { "i", 80429 },	-- Corpse of Ko Ko
+					}),
+					objective(6, {	-- 0/1 Corpse of Tak Tak
+						provider = { "i", 80430 },	-- Corpse of Tak Tak
+					}),
 					i(88385),	-- Hozen Idol (TOY!)
 				},
 			}),
@@ -357,8 +396,11 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 61820,	-- Lao-Chin the Iron Belly
 				coord = { 29.2, 62.3, KUN_LAI_SUMMIT },
 				groups = {
-					o(212003, {	-- Yaungol Oil Barrel
-						i(82799),	-- Yaungol Oil Barrel (QI!)
+					objective(1, {	-- 0/6 Yaungol Oil Barrel
+						providers = {
+							{ "i", 82799 },	-- Yaungol Oil Barrel
+							{ "o", 212003 },	-- Yaungol Oil Barrel
+						},
 					}),
 				},
 			}),
@@ -367,12 +409,22 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 64540,	-- Anduin Wrynn
 				coord = { 68.7, 43.1, KUN_LAI_SUMMIT },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak to Anduin at the Gate of the August Celestials
+						provider = { "n", 64848 },	-- Anduin Wrynn <Prince of Stormwind>
+					}),
+				},
 			}),
 			q(31511, {	-- A Witness to History (H)
 				sourceQuests = { 31395 },	-- A Celestial Experience
 				qg = 64542,	-- Sunwalker Dezco
 				coord = { 68.7, 43.0, KUN_LAI_SUMMIT },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Dezco at the Gate of the August Celestials
+						provider = { "n", 64853 },	-- Sunwalker Dezco <Dawnchaser Chieftain>
+					}),
+				},
 			}),
 			q(30506, {	-- Admiral Taylor has Awakened (3 versions of this quest from 3 different npc's but completing one gives credit for all 3)
 				sourceQuests = {
@@ -408,8 +460,11 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59076,	-- Commander Hsieh
 				coord = { 70.7, 90.3, KUN_LAI_SUMMIT },
 				groups = {
-					o(210759, {	-- Arrow for Commander Hsieh
-						i(79806),	-- Arrow for Commander Hsieh (QI!)
+					objective(1, {	-- 0/12 Arrow for Commander Hsieh
+						providers = {
+							{ "i", 79806 },	-- Arrow for Commander Hsieh
+							{ "o", 210759 },	-- Arrow for Commander Hsieh
+						},
 					}),
 				},
 			}),
@@ -418,11 +473,27 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				sourceQuest = 30795,	-- Staying Connected
 				qg = 61297,	-- Image of Lorewalker Cho
 				coord = { 57.3, 48.0, KUN_LAI_SUMMIT },
+				qi = 81712,	-- The Tongue of Ba-Shon (PQI!)
+				groups = {
+					objective(1, {	-- 0/5 Tormented Spirits slain
+						provider = { "n", 60825 },	-- Tormented Spirit
+						coord = { 57.8, 49.0, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30491, {	-- At the Yak Wash
 				sourceQuest = 30488,	-- The Missing Muskpaw
 				qg = 61693,	-- Muskpaw Jr.
 				coord = { 65.3, 62.3, 381 },
+				groups = {
+					objective(1, {	-- 0/6 Escaped Yak Washed
+						providers = {
+							{ "n", 59319 },	-- Escaped Yak
+							{ "n", 59662 },	-- Tuffi
+							{ "n", 61874 },	-- Tuffi
+						},
+					}),
+				},
 			}),
 			q(30492, {	-- Back in Yak
 				sourceQuests = {
@@ -432,6 +503,10 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59354,	-- Muskpaw Jr.
 				coord = { 71.4, 69.2, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/1 Bring Yak Herd to Lucky Eightcoins
+						provider = { "n", 59371 },	-- Lucky Eightcoins <Caravan Master>
+						coord = { 64.6, 61.6, KUN_LAI_SUMMIT },
+					}),
 					i(82574),	-- Coin of Blessings
 					i(82575),	-- Coin of Serendipity
 					i(82576),	-- Coin of Luck
@@ -470,6 +545,18 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 54.1, 83.2, KUN_LAI_SUMMIT },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Eastern Oil Rig destroyed
+						provider = { "n", 60096 },	-- Eastern Oil Rig
+					}),
+					objective(2, {	-- 0/1 Southern Oil Rig destroyed
+						provider = { "n", 60098 },	-- Southern Oil Rig
+					}),
+					objective(3, {	-- 0/1 Western Oil Rig destroyed
+						provider = { "n", 60099 },	-- Western Oil Rig
+					}),
+					objective(4, {	-- 0/1 Explosives Barrel
+						provider = { "i", 80528 },	-- Explosives Barrel
+					}),
 					i(88577),	-- Explosive Barrel
 				},
 			}),
@@ -482,8 +569,20 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 62.7, 79.8, KUN_LAI_SUMMIT },
 				races = HORDE_ONLY,
 				groups = {
-					o(211312, {	-- Explosives Barrel
-						i(80528),	-- Explosives Barrel (QI!)
+					objective(1, {	-- 0/1 Eastern Oil Rig destroyed
+						provider = { "n", 60096 },	-- Eastern Oil Rig
+					}),
+					objective(2, {	-- 0/1 Southern Oil Rig destroyed
+						provider = { "n", 60098 },	-- Southern Oil Rig
+					}),
+					objective(3, {	-- 0/1 Western Oil Rig destroyed
+						provider = { "n", 60099 },	-- Western Oil Rig
+					}),
+					objective(4, {	-- 0/1 Explosives Barrel
+						providers = {
+							{ "i", 80528 },	-- Explosives Barrel
+							{ "o", 211312 },	-- Explosives Barrel
+						},
 					}),
 					i(88577),	-- Explosive Barrel
 				},
@@ -540,11 +639,26 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 				qg = 59452,	-- Brother Rabbitsfoot
 				coord = { 51.9, 67.2, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/8 Broketooth Charger slain
+						provider = { "n", 59414 },	-- Broketooth Charger
+						coord = { 52.8, 71.2, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/6 Broketooth Tosser slain
+						provider = { "n", 59416 },	-- Broketooth Tosser
+						coord = { 54.2, 66.8, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30798, {	-- Breaking the Emperor's Shield
 				sourceQuest = 30799,	-- The Tomb of Shadows
 				qg = 61297,	-- Image of Lorewalker Cho
 				coord = { 57.3, 47.9, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/1 Interrupted the Spiritbinding Ritual
+						provider = { "i", 81712 },	-- The Tongue of Ba-Shon
+					}),
+				},
 			}),
 			q(30605, {	-- Bros Before Hozen
 				sourceQuests = {
@@ -563,6 +677,9 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 60785,	-- Sage Liao
 				coord = { 60.6, 21.3, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/3 Waterfall-Polished Stone
+						provider = { "i", 81269 },	-- Waterfall-Polished Stone
+					}),
 					o(211510, {	-- Sage Liao's Belongings
 						i(81177),	-- Pandaren Healing Draught (QI!)
 					}),
@@ -572,6 +689,17 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59073,	-- Mayor Bramblestaff
 				coord = { 72.2, 91.8, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/10 Bataari Tribe Members slain
+						providers = {
+							{ "n", 58961 },	-- Bataari Yaungol
+							{ "n", 59050 },	-- Bataari Yaungol
+							{ "n", 59147 },	-- Bataari Yaungol
+							{ "n", 59021 },	-- Bataari Flamecaller
+							{ "n", 59056 },	-- Bataari Yaungol
+							{ "n", 59148 },	-- Bataari Flamecaller
+							{ "n", 59083 },	-- Bataari Fire-Warrior
+						},
+					}),
 					i(84542),	-- Bataari Hatchet
 					i(84539),	-- Bataari Warshield
 					i(84538),	-- Binan Blade
@@ -587,19 +715,36 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 63542,	-- Elder Tsulan
 				coord = { 56.3, 84.3, KUN_LAI_SUMMIT },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ur-Bataar slain
+						provider = { "n", 59483 },	-- Ur-Bataar <Warbringer of the Bataari>
+						coord = { 58.2, 84.2, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30515, {	-- Challenge Accepted (H)
 				sourceQuest = 30513,	-- Eastwind Rest
 				qg = 63535,	-- Elder Shiao
 				coord = { 61.1, 82.2, KUN_LAI_SUMMIT },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ur-Bataar slain
+						provider = { "n", 59483 },	-- Ur-Bataar <Warbringer of the Bataari>
+						coord = { 58.2, 84.2, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30802, {	-- Chasing the Storm
 				sourceQuest = 30801,	-- Lessons from History
 				qg = 61297,	-- Image of Lorewalker Cho
 				coord = { 33.8, 63.1, 385 },
+				qi = 81712,	-- The Tongue of Ba-Shon (PQI!)
 				groups = {
-					i(81890),	-- Blood-Revealed Map (QI!)
+					objective(1, {	-- 0/1 Blood-Revealed Map
+						provider = { "i", 81890 },	-- Blood-Revealed Map
+						coord = { 52.2, 48.2, KUN_LAI_SUMMIT },
+						cr = 61842,	-- Zandalari Warrior
+					}),
 					i(82579),	-- Lorewalker's Mark
 					i(82580),	-- Lorewalker's Emblem
 					i(82581),	-- Lorewalker's Sigil
@@ -650,6 +795,12 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 				qg = 59696,	-- Uncle Cloverleaf
 				coord = { 57.2, 61.2, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/1 Jump in Ji-Lu's Cart
+						provider = { "n", 60094 },	-- Ji-Lu's Cart
+						coord = { 57.2, 61.4, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(57069, {	-- Cut Off the Heads
 				sourceQuest = 57068,	-- Kite Surveillance
@@ -657,18 +808,60 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 60.0, 75.6, KUN_LAI_SUMMIT },
 				timeline = { ADDED_8_3_0 },
 				lvl = 120,
+				groups = {
+					objective(1, {	-- 0/1 Ti-Qiang the Bulwark slain
+						provider = { "n", 156418 },	-- Ti-Qiang the Bulwark <Baruk Commander>
+						coord = { 57.0, 76.2, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/1 Rui of the Sharpened Blade slain
+						provider = { "n", 156419 },	-- Rui of the Sharpened Blade <Zan-Tien Commander>
+						coord = { 54.0, 83.6, KUN_LAI_SUMMIT },
+					}),
+					objective(3, {	-- 0/1 Huo the Lightning-Fist slain
+						provider = { "n", 156420 },	-- Huo the Lightning-Fist <Zan-Tien Commander>
+						coord = { 62.2, 80.0, KUN_LAI_SUMMIT },
+					}),
+					objective(4, {	-- 0/1 Pai the Lifedrainer slain
+						provider = { "n", 156421 },	-- Pai the Lifedrainer <Dokani Commander>
+						coord = { 60.0, 87.8, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30593, {	-- Deanimate the Reanimated (A)
 				sourceQuest = 30514,	-- Challenge Accepted
 				qg = 59451,	-- Mishka
 				coord = { 53.6, 83.2, KUN_LAI_SUMMIT },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/14 Terracotta Warriors or Guardians destroyed
+						providers = {
+							{ "n", 59758 },	-- Terracotta Warrior
+							{ "n", 59773 },	-- Terracotta Guardian
+						},
+						coords = {
+							{ 58.4, 72.0, KUN_LAI_SUMMIT },
+							{ 58.6, 76.0, KUN_LAI_SUMMIT },
+						},
+					}),
+				},
 			}),
 			q(30594, {	-- Deanimate the Reanimated (H)
 				sourceQuest = 30515,	-- Challenge Accepted
 				qg = 59449,	-- Shademaster Kiryn
 				coord = { 62.6, 80.7, KUN_LAI_SUMMIT },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/14 Terracotta Warriors or Guardians destroyed
+						providers = {
+							{ "n", 59758 },	-- Terracotta Warrior
+							{ "n", 59773 },	-- Terracotta Guardian
+						},
+						coords = {
+							{ 58.4, 72.0, KUN_LAI_SUMMIT },
+							{ 58.6, 76.0, KUN_LAI_SUMMIT },
+						},
+					}),
+				},
 			}),
 			q(30991, {	-- Do a Barrel Roll!
 				sourceQuests = {
@@ -678,6 +871,14 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 61820,	-- Lao-Chin the Iron Belly
 				coord = { 31.8, 60.1, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/50 Osul Invader slain
+						provider = { "n", 60455 },	-- Osul Invader
+						coord = { 31.4, 62.4, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/4 Osul Treelauncher slain
+						provider = { "n", 60483 },	-- Osul Treelauncher
+						coord = { 30.8, 62.4, KUN_LAI_SUMMIT },
+					}),
 					i(88531),	-- Lao Chin's Last Mug (TOY!)
 				},
 			}),
@@ -690,11 +891,26 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59442,	-- General Nazgrim
 				coord = { 71.6, 93.1, KUN_LAI_SUMMIT },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Farmhand Ko
+						provider = { "n", 63751 },	-- Farmhand Ko
+						coord = { 63.6, 86.6, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/1 Speak with Elder Shiao
+						provider = { "n", 63535 },	-- Elder Shiao
+						coord = { 62.4, 79.6, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30794, {	-- Emergency Care
 				sourceQuest = 30816,	-- Checking In
 				qg = 60694,	-- Sage Liao
 				coord = { 60.6, 21.3, KUN_LAI_SUMMIT },
+				groups = {
+					objective(2, {	-- 0/1 Pandaren Healing Draught
+						provider = { "i", 81177 },	-- Pandaren Healing Draught
+					}),
+				},
 			}),
 			q(31011, {	-- Enemies At Our Door
 				sourceQuests = {
@@ -705,11 +921,36 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 				qg = 61371,	-- Lorewalker Cho
 				coord = { 62.3, 29.0, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/10 Amani Berserker slain
+						provider = { "n", 62299 },	-- Amani Berserker <Zandalari Invaders>
+						coord = { 62.4, 29.6, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/5 Amani Behemoth slain
+						provider = { "n", 63516 },	-- Amani Behemoth <Zandalari Invaders>
+						coord = { 61.2, 29.0, KUN_LAI_SUMMIT },
+					}),
+					objective(3, {	-- 0/3 Gurubashi Bloodrider slain
+						provider = { "n", 62362 },	-- Gurubashi Bloodrider <Zandalari Invaders>
+						coord = { 64.4, 29.0, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30468, {	-- Enraged Vengeance
 				qg = 59273,	-- Swordmistress Mei
 				coord = { 74.7, 88.6, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/15 Enraged Jinyu slain
+						providers = {
+							{ "n", 59165 },	-- Enraged Spearman
+							{ "n", 59180 },	-- Orachi <Captain of the Inkgill Guard>
+							{ "n", 60995 },	-- Enraged Enforcer
+							{ "n", 61537 },	-- Enraged Cavalier
+							{ "n", 59166 },	-- Enraged Priest
+							{ "n", 59181 },	-- Enraged Tideweaver
+							{ "n", 61130 },	-- Enraged Blacksmith
+						},
+					}),
 					i(84535),	-- Bodyguard's Dagger
 					i(84529),	-- Bodyguard's Halberd
 					i(84532),	-- Bodyguard's Rifle
@@ -728,6 +969,12 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 				qg = 59573,	-- Farmer Chow
 				coord = { 60.2, 85.7, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/12 Farmstead Slaves freed
+						provider = { "n", 59577 },	-- Farmstead Slave
+						coord = { 60.8, 86.8, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30834, {	-- Father and Child Reunion
 				sourceQuest = 30467,	-- My Son...
@@ -743,6 +990,17 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				sourceQuest = 30802,	-- Chasing the Storm
 				qg = 61297,	-- Image of Lorewalker Cho
 				coord = { 64.0, 73.3, KUN_LAI_SUMMIT },
+				qi = 81712,	-- The Tongue of Ba-Shon (PQI!)
+				groups = {
+					objective(1, {	-- 0/1 Speak to Mishi outside of Lei Shen's Tomb
+						provider = { "n", 61382 },	-- Mishi <Lorewalker Cho's Companion>
+						coord = { 53.0, 46.4, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/1 Speak to Shin Whispercloud to access Zouchin Province
+						provider = { "n", 61380 },	-- Shin Whispercloud <Flight Master>
+						coord = { 63.2, 40.2, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30489, {	-- Fresh Needle Scent
 				qg = 59353,	-- Lao Muskpaw
@@ -807,8 +1065,11 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 61495,	-- Elder Shu
 				coord = { 63.4, 28.7, KUN_LAI_SUMMIT },
 				groups = {
-					o(211684, {	-- Volatile Blooms
-						i(82298),	-- Handful of Volatile Blooms (QI!)
+					objective(1, {	-- 0/50 Handful of Volatile Blooms
+						providers = {
+							{ "i", 82298 },	-- Handful of Volatile Blooms
+							{ "o", 211684 },	-- Volatile Blooms
+						},
 					}),
 				},
 			}),
@@ -820,14 +1081,34 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 			q(30460, {	-- Hit Medicine
 				qg = 59077,	-- Apothecary Cheng
 				coord = { 71.5, 92.8, KUN_LAI_SUMMIT },
+				qi = 79819,	-- Dit Da Jow (PQI!)
 				groups = {
-					i(79819),	-- Dit Da Jow (QI!)
+					objective(1, {	-- 0/8 Injured Binan Warriors healed
+						provider = { "n", 59143 },	-- Injured Binan Warrior
+						coord = { 68.8, 91.2, KUN_LAI_SUMMIT },
+					}),
 				},
 			}),
 			q(30682, {	-- Holed Up
 				qg = 60178,	-- Sya Zhong
 				coord = { 42.9, 88.3, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/1 Jin Warmkeg rescued
+						provider = { "n", 60187 },	-- Jin Warmkeg
+						coord = { 43.8, 86.2, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/1 Ya Firebough rescued
+						provider = { "n", 60189 },	-- Ya Firebough
+						coord = { 41.0, 87.0, KUN_LAI_SUMMIT },
+					}),
+					objective(3, {	-- 0/1 Old Lady Fung rescued
+						provider = { "n", 60190 },	-- Old Lady Fung
+						coord = { 42.8, 85.6, KUN_LAI_SUMMIT },
+					}),
+					objective(4, {	-- 0/1 Sya Zhong rescued
+						provider = { "n", 60178 },	-- Sya Zhong
+						coord = { 43.0, 88.2, KUN_LAI_SUMMIT },
+					}),
 					i(88579),	-- Jin Warmkeg's Brew (TOY!)
 				},
 			}),
@@ -835,13 +1116,24 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				sourceQuest = 30699,	-- To Winter's Blossom
 				qg = 61816,	-- Lin Silentstrike
 				coord = { 34.9, 59.4, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/12 Kun-Lai Corpsepicker slain
+						provider = { "n", 61843 },	-- Kun-Lai Corpsepicker
+						coord = { 30.4, 60.0, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30607, {	-- Hozen Love Their Keys
 				sourceQuest = 30605,	-- Bros Before Hozen
 				qg = 59894,	-- Brother Yakshoe
 				coord = { 50.5, 64.0, KUN_LAI_SUMMIT },
 				groups = {
-					i(80535),	-- Yeti Shackle Key (QI!)
+					objective(1, {	-- 0/1 Yeti Shackle Key
+						provider = { "i", 80535 },	-- Yeti Shackle Key
+					}),
+					objective(2, {	-- 0/1 Release Old Poot Poot
+						provider = { "n", 59421 },	-- Old Poot Poot
+					}),
 				},
 			}),
 			q(30652, {	-- In Tents Channeling (A)
@@ -856,6 +1148,24 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59441,	-- Admiral Taylor
 				coord = { 53.8, 83.6, KUN_LAI_SUMMIT },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Musaan the Blazecaster slain
+						provider = { "n", 59969 },	-- Musaan the Blazecaster
+						coord = { 50.4, 78.6, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/1 Akonu the Embercaller slain
+						provider = { "n", 60032 },	-- Akonu the Embercaller
+						coord = { 47.6, 80.2, KUN_LAI_SUMMIT },
+					}),
+					objective(3, {	-- 0/1 Harala the Firespeaker slain
+						provider = { "n", 60030 },	-- Harala the Firespeaker
+						coord = { 49.4, 78.4, KUN_LAI_SUMMIT },
+					}),
+					objective(4, {	-- 0/1 Pao-kun the Pyromancer slain
+						provider = { "n", 60031 },	-- Pao-kun the Pyromancer
+						coord = { 49.2, 80.4, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30657, {	-- In Tents Channeling (H)
 				sourceQuests = {
@@ -869,12 +1179,36 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59442,	-- General Nazgrim
 				coord = { 62.9, 80.1, KUN_LAI_SUMMIT },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Musaan the Blazecaster slain
+						provider = { "n", 59969 },	-- Musaan the Blazecaster
+						coord = { 50.4, 78.6, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/1 Akonu the Embercaller slain
+						provider = { "n", 60032 },	-- Akonu the Embercaller
+						coord = { 47.6, 80.2, KUN_LAI_SUMMIT },
+					}),
+					objective(3, {	-- 0/1 Harala the Firespeaker slain
+						provider = { "n", 60030 },	-- Harala the Firespeaker
+						coord = { 49.4, 78.4, KUN_LAI_SUMMIT },
+					}),
+					objective(4, {	-- 0/1 Pao-kun the Pyromancer slain
+						provider = { "n", 60031 },	-- Pao-kun the Pyromancer
+						coord = { 49.2, 80.4, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30601, {	-- Instant Courage
 				sourceQuest = 30999,	-- Path Less Traveled
 				qg = 59696,	-- Uncle Cloverleaf
 				coord = { 57.2, 61.1, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/3 Hiding Guide Inspired
+						providers = {
+							{ "n", 59818 },	-- Hiding Guide
+							{ "n", 60382 },	-- Hiding Guide
+						},
+					}),
 					i(80308),	-- Fire Lotus Incense (QI!)
 				},
 			}),
@@ -882,6 +1216,20 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				sourceQuest = 30935,	-- Fisherman's Tale
 				qg = 61371,	-- Lorewalker Cho
 				coord = { 62.3, 29.0, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/5 Exhausted Defender Relieved
+						providers = {
+							{ "n", 61381 },	-- Exhausted Defender
+							{ "n", 61417 },	-- Exhausted Defender
+							{ "n", 61554 },	-- Zouchin Villager
+						},
+						coords = {
+							{ 64.4, 29.8, KUN_LAI_SUMMIT },
+							{ 62.0, 28.0, KUN_LAI_SUMMIT },
+							{ 62.6, 30.8, KUN_LAI_SUMMIT },
+						},
+					}),
+				},
 			}),
 			q(30797, {	-- It Was Almost Alive
 				sourceQuests = {
@@ -890,9 +1238,13 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 				provider = { "o", 211754 },	-- Curious Text
 				coord = { 57.1, 47.8, KUN_LAI_SUMMIT },
+				qi = 81712,	-- The Tongue of Ba-Shon (PQI!)
 				groups = {
-					o(211780, {	-- Curious Text
-						i(81892),	-- Curious Text (QI!)
+					objective(1, {	-- 0/1 Torn Page
+						providers = {
+							{ "i", 81892 },	-- Torn Page
+							{ "o", 211780 },	-- Curious Text
+						},
 					}),
 				},
 			}),
@@ -900,6 +1252,24 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				sourceQuest = 30794,	-- Emergency Care
 				qg = 60785,	-- Sage Liao
 				coord = { 60.6, 21.3, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/1 Captain Ripflesh slain
+						provider = { "n", 60767 },	-- Captain Ripflesh
+						coord = { 62.0, 23.8, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/6 Blackmane Mercenaries slain
+						providers = {
+							{ "n", 60434 },	-- Blackmane Tracker
+							{ "n", 60560 },	-- Blackmane Brigand
+							{ "n", 60846 },	-- Blackmane Pillager
+						},
+						coords = {
+							{ 61.2, 22.4, KUN_LAI_SUMMIT },
+							{ 61.6, 21.2, KUN_LAI_SUMMIT },
+							{ 61.4, 22.0, KUN_LAI_SUMMIT },
+						},
+					}),
+				},
 			}),
 			q(30825, {	-- Kota Blend
 				qg = 60677,	-- Uncle Tallmug
@@ -919,11 +1289,22 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 				qg = 61454,	-- Suna Silentstrike
 				coord = { 29.3, 62.2, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/1 Talk with Suna Silentstrike to Take a Kite to Lao-Chin
+						provider = { "n", 61454 },	-- Suna Silentstrike
+						coord = { 29.2, 62.2, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30801, {	-- Lessons from History
 				sourceQuest = 30800,	-- Stealing Their Thunder King
 				qg = 61297,	-- Image of Lorewalker Cho
 				coord = { 57.3, 47.9, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/1 Read the Tablet of Thunder
+						provider = { "i", 81712 },	-- The Tongue of Ba-Shon
+					}),
+				},
 			}),
 			q(57075, {	-- Liquid Courage
 				sourceQuest = 57074,	-- Our Backs to the Gate
@@ -931,12 +1312,34 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 55.5, 91.1, KUN_LAI_SUMMIT },
 				timeline = { ADDED_8_3_0 },
 				lvl = 120,
+				groups = {
+					objective(1, {	-- 0/1 Mount Mobi
+						provider = { "n", 156839 },	-- Mobi
+						coord = { 55.6, 91.2, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/80 Mogu Soldiers defeated
+						providers = {
+							{ "n", 156874 },	-- Saurok Laborer
+							{ "n", 156877 },	-- Dokani Shadowblade
+							{ "n", 156880 },	-- Zan-Tien Conjurer
+							{ "n", 156872 },	-- Baruk Stoneshaper
+							{ "n", 156875 },	-- Dokani Bloodbinder
+							{ "n", 156878 },	-- Zan-Tien Pikeman
+							{ "n", 156873 },	-- Baruk Bladeward
+							{ "n", 156876 },	-- Dokani Warframe
+							{ "n", 156879 },	-- Zan-tien Quilen
+						},
+					}),
+				},
 			}),
 			q(30942, {	-- Make A Fighter Out of Me
 				sourceQuest = 30935,	-- Fisherman's Tale
 				qg = 61503,	-- Shomi
 				coord = { 63.7, 30.7, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/4 Amani Skirmishers slain
+						provider = { "n", 62654 },	-- Zandalari Raptor
+					}),
 					i(82599),	-- Shomi's Greatsword
 					i(82600),	-- Shomi's Mace
 					i(82601),	-- Shomi's Shield
@@ -953,6 +1356,10 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 54.1, 83.4, KUN_LAI_SUMMIT },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Mogujia Soul-Caller slain
+						provider = { "n", 59797 },	-- Mogujia Soul-Caller
+						coord = { 58.2, 71.2, KUN_LAI_SUMMIT },
+					}),
 					i(82489),	-- Dreaming Spirit Helm
 					i(82491),	-- Mindbender Cowl
 					i(82488),	-- Mushan Hide Helm
@@ -970,6 +1377,10 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 62.3, 79.6, KUN_LAI_SUMMIT },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Mogujia Soul-Caller slain
+						provider = { "n", 59797 },	-- Mogujia Soul-Caller
+						coord = { 58.2, 71.2, KUN_LAI_SUMMIT },
+					}),
 					i(82489),	-- Dreaming Spirit Helm
 					i(82491),	-- Mindbender Cowl
 					i(82488),	-- Mushan Hide Helm
@@ -987,6 +1398,24 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 60.0, 75.6, KUN_LAI_SUMMIT },
 				timeline = { ADDED_8_3_0 },
 				lvl = 120,
+				groups = {
+					objective(1, {	-- 0/100% Slay Mogu in Kun-Lai Summit
+						providers = {
+							{ "n", 156320 },	-- Baruk Stoneshaper
+							{ "n", 156319 },	-- Baruk Bladeward
+							{ "n", 156326 },	-- Saurok Laborer
+							{ "n", 156321 },	-- Dokani Bloodbinder
+							{ "n", 156322 },	-- Dokani Shadowblade
+							{ "n", 156318 },	-- Dokani Warframe
+							{ "n", 156323 },	-- Zan-Tien Conjurer
+							{ "n", 156325 },	-- Zan-Tien Pikeman
+							{ "n", 156324 },	-- Zan-tien Quilen
+							{ "n", 156418 },	-- Ti-Qiang the Bulwark <Baruk Commander>
+							{ "n", 156420 },	-- Huo the Lightning-Fist <Zan-Tien Commander>
+							{ "n", 156419 },	-- Rui of the Sharpened Blade <Zan-Tien Commander>
+						},
+					}),
+				},
 			}),
 			q(31456, {	-- Muskpaw Ranch (A)
 				sourceQuests = {
@@ -1042,7 +1471,15 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59452,	-- Brother Rabbitsfoot
 				coord = { 51.9, 67.2, KUN_LAI_SUMMIT },
 				groups = {
-					i(80307),	-- Grummlepack (QI!)
+					objective(1, {	-- 0/8 Grummlepack
+						provider = { "i", 80307 },	-- Grummlepack
+						crs = {
+							59408,	-- Dead Packer
+							59896,	-- Dead Packer
+							59897,	-- Dead Packer
+							59898,	-- Dead Packer
+						},
+					}),
 					i(88397),	-- Grummlepack
 				},
 			}),
@@ -1050,13 +1487,27 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				sourceQuest = 30724,	-- To the Wall!
 				qg = 61454,	-- Suna Silentstrike
 				coord = { 29.3, 62.2, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/12 Osul Veteran Archers or Fire-Warrior slain
+						providers = {
+							{ "n", 61886 },	-- Osul Veteran Archer
+							{ "n", 63576 },	-- Osul Fire-Warrior
+						},
+						coords = {
+							{ 27.2, 60.2, KUN_LAI_SUMMIT },
+							{ 28.4, 61.0, KUN_LAI_SUMMIT },
+						},
+					}),
+				},
 			}),
 			q(30614, {	-- Oil Stop
 				qg = 59402,	-- Slimy Inkstain
 				coord = { 65.4, 60.8, KUN_LAI_SUMMIT },
+				qi = 80312,	-- Empty Oil Vial (PQI!)
 				groups = {
-					i(80312),	-- Empty Oil Vial (QI!)
-					i(80311),	-- Filled Oil Vial (QI!)
+					objective(1, {	-- 0/1 Filled Oil Vial
+						provider = { "i", 80311 },	-- Filled Oil Vial
+					}),
 				},
 			}),
 			q(30683, {	-- One Traveler's Misfortune
@@ -1064,6 +1515,10 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 60175,	-- Lucky Bluestring
 				coord = { 48.1, 49.0, KUN_LAI_SUMMIT },
 				groups = {
+					objective(2, {	-- 0/1 General Sho Lien slain
+						provider = { "n", 60769 },	-- General Sho Lien
+						coord = { 50.0, 49.4, KUN_LAI_SUMMIT },
+					}),
 					i(82505),	-- Waterfall Robe
 					i(82506),	-- Mushan Hide Tunic
 					i(82507),	-- Dreaming Spirit Armor
@@ -1085,6 +1540,12 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 59.9, 75.5, KUN_LAI_SUMMIT },
 				timeline = { ADDED_8_3_0 },
 				lvl = 120,
+				groups = {
+					objective(1, {	-- 0/1 Speak to Chen to ride Mobi
+						provider = { "n", 156390 },	-- Chen Stormstout
+						coord = { 60.0, 75.6, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30650, {	-- Pandaren Prisoners (A)
 				sourceQuests = {
@@ -1098,6 +1559,12 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 63542,	-- Elder Tsulan
 				coord = { 54.1, 83.4, KUN_LAI_SUMMIT },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Pandaren Prisoners rescued
+						provider = { "n", 60038 },	-- Pandaren Prisoner
+						coord = { 49.0, 80.2, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30655, {	-- Pandaren Prisoners (H)
 				sourceQuests = {
@@ -1107,6 +1574,12 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 63535,	-- Elder Shiao
 				coord = { 62.3, 79.6, KUN_LAI_SUMMIT },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Pandaren Prisoners rescued
+						provider = { "n", 60038 },	-- Pandaren Prisoner
+						coord = { 49.0, 80.2, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30999, {	-- Path Less Traveled
 				sourceQuests = {
@@ -1148,11 +1621,13 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59821,	-- Bao Jian
 				coord = { 59.6, 78.2, KUN_LAI_SUMMIT },
 				groups = {
-					o_repeated({
-						i(80294),	-- Mogu Relic (QI!)
-						o(211143),	-- Mogu Relic
-						o(211147),	-- Mogu Relic
-						o(211148),	-- Mogu Relic
+					objective(1, {	-- 0/12 Mogu Relic
+						providers = {
+							{ "i", 80294 },	-- Mogu Relic
+							{ "o", 211143 },	-- Mogu Relic
+							{ "o", 211147 },	-- Mogu Relic
+							{ "o", 211148 },	-- Mogu Relic
+						},
 					}),
 				},
 			}),
@@ -1160,8 +1635,11 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59263,	-- Merchant Shi
 				coord = { 74.9, 88.8, KUN_LAI_SUMMIT },
 				groups = {
-					o(210887, {	-- Untainted Supplies
-						i(79880),	-- Stolen Supplies (QI!)
+					objective(1, {	-- 0/8 Stolen Supplies
+						providers = {
+							{ "i", 79880 },	-- Stolen Supplies
+							{ "o", 210887 },	-- Untainted Supplies
+						},
 					}),
 				},
 			}),
@@ -1170,6 +1648,28 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 63784,	-- Lorewalker Cho
 				coord = { 62.3, 29.0, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/1 Speak with Mishi in Zouchin Village
+						provider = { "n", 65855 },	-- Mishi <Lorewalker Cho's Companion>
+						coord = { 62.2, 29.2, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/1 Prophet Khar'zul slain
+						provider = { "n", 61541 },	-- Prophet Khar'zul
+						coord = { 76.4, 9.2, KUN_LAI_SUMMIT },
+					}),
+					objective(3, {	-- 0/12 Zandalari forces slain
+						providers = {
+							{ "n", 64631 },	-- Gurubashi Witch Doctor <Zandalari Invaders>
+							{ "n", 64639 },	-- Amani Outrider <Zandalari Invaders>
+							{ "n", 64642 },	-- Gurubashi Worshipper <Zandalari Invaders>
+							{ "n", 64643 },	-- Gurubashi Headsplitter <Zandalari Invaders>
+						},
+						coords = {
+							{ 76.4, 18.4, KUN_LAI_SUMMIT },
+							{ 76.4, 17.2, KUN_LAI_SUMMIT },
+							{ 76.0, 10.6, KUN_LAI_SUMMIT },
+							{ 76.4, 19.0, KUN_LAI_SUMMIT },
+						},
+					}),
 					i(82514),	-- Waterfall Leggings
 					i(82515),	-- Mushan Hide Legguards
 					i(82516),	-- Dreaming Spirit Kilt
@@ -1185,6 +1685,9 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				provider = { "i", 89317 },	-- Claw of Anger
 				maps = { TOWNLONG_STEPPES },
 				groups = {
+					objective(1, {	-- 0/1 Claw of Anger (Provided)
+						provider = { "i", 89317 },	-- Claw of Anger (Provided)
+					}),
 					i(90912),	-- Angerforged Stompers
 					i(90914),	-- Boots of Raging Haze
 					i(90907),	-- Boots of Unbreakable Umbrage
@@ -1201,12 +1704,14 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59695,	-- Big Sal
 				coord = { 57.7, 61.7, KUN_LAI_SUMMIT },
 				groups = {
-					o_repeated({
-						i(80315),	-- Stolen Supplies (QI!)
-						o(211266),	-- Stolen Supplies
-						o(211268),	-- Stolen Supplies
-						o(211269),	-- Stolen Supplies
-						o(211270),	-- Stolen Supplies
+					objective(1, {	-- 0/8 Stolen Supplies
+						providers = {
+							{ "i", 80315 },	-- Stolen Supplies
+							{ "o", 211266 },	-- Stolen Supplies
+							{ "o", 211268 },	-- Stolen Supplies
+							{ "o", 211269 },	-- Stolen Supplies
+							{ "o", 211270 },	-- Stolen Supplies
+						},
 					}),
 					i(88070),	-- Waterfall Wristwraps
 					i(88069),	-- Mushan Hide Wristwraps
@@ -1230,12 +1735,22 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				sourceQuest = 31011,	-- Enemies At Our Door
 				qg = 63750,	-- Lorewalker Cho
 				coord = { 62.3, 29.0, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/1 Zandalari Prisoner Questioned
+						provider = { "n", 62629 },	-- Zandalari Prisoner
+						coord = { 62.4, 28.8, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30617, {	-- Roadside Assistance
 				sourceQuest = 30616,	-- Traffic Issues
 				qg = 59597,	-- Smokey Sootassle
 				coord = { 64.8, 60.4, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/8 Lucky Burlap Incense lit
+						provider = { "o", 211539 },	-- Lucky Burlap Incense
+						coord = { 62.8, 63.7, KUN_LAI_SUMMIT },
+					}),
 					i(88381),	-- Silversage Incense (TOY!)
 				},
 			}),
@@ -1287,16 +1802,31 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 			q(30742, {	-- Shut it Down
 				qg = 60596,	-- Cousin Gootfur
 				coord = { 42.3, 69.7, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/12 Kafa-Crazed Mountain Goat slain
+						provider = { "n", 60493 },	-- Kafa-Crazed Mountain Goat
+						coord = { 40.8, 72.4, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30823, {	-- Shut it Down
 				qg = 60678,	-- Cousin Littlebrew
 				coord = { 40.2, 81.5, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/12 Kafa-Crazed Mountain Goat slain
+						provider = { "n", 60493 },	-- Kafa-Crazed Mountain Goat
+						coord = { 40.8, 72.4, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30795, {	-- Staying Connected
 				sourceQuest = 30829,	-- The Tongue of Ba-Shon
 				qg = 60795,	-- Lorewalker Cho
 				coord = { 43.7, 51.1, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/1 Use the Tongue of Ba-Shon in the Valley of Emperors
+						provider = { "i", 81712 },	-- The Tongue of Ba-Shon
+					}),
 					i(81712),	-- The Tongue of Ba-Shon (QI!)
 				},
 			}),
@@ -1304,9 +1834,16 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				sourceQuest = 30798,	-- Breaking the Emperor's Shield
 				qg = 61297,	-- Image of Lorewalker Cho
 				coord = { 57.3, 47.9, KUN_LAI_SUMMIT },
+				qi = 81712,	-- The Tongue of Ba-Shon (PQI!)
 				groups = {
-					o(211967, {	-- King's Coffer
-						i(82764),	-- Bottom Fragment of Lei Shen's Tablet (QI!)
+					objective(1, {	-- 0/1 Bottom Fragment of Lei Shen's Tablet
+						providers = {
+							{ "i", 82764 },	-- Bottom Fragment of Lei Shen's Tablet
+							{ "o", 211967 },	-- King's Coffer
+						},
+					}),
+					objective(2, {	-- 0/1 Repair the Tablet of Thunder
+						provider = { "o", 211968 },	-- Top Fragment of Lei Shen's Tablet
 					}),
 				},
 			}),
@@ -1354,7 +1891,11 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59806,	-- Brother Rabbitsfoot
 				coord = { 49.1, 70.4, KUN_LAI_SUMMIT },
 				groups = {
-					i(81137),	-- Rabbitsfoot's Luckydo (QI!)
+					objective(1, {	-- 0/1 Rabbitsfoot's Luckydo
+						provider = { "i", 81137 },	-- Rabbitsfoot's Luckydo
+						coord = { 48.0, 73.0, KUN_LAI_SUMMIT },
+						cr = 59805,	-- Mo Mo
+					}),
 				},
 			}),
 			q(30747, {	-- The Burlap Grind
@@ -1362,6 +1903,19 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 60679,	-- Nephew Burrberry
 				coord = { 42.5, 69.3, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/100 Burlap Trail Hozen Slain
+						providers = {
+							{ "n", 60744 },	-- Broketooth Charger
+							{ "n", 60747 },	-- Silverback Smasher
+							{ "n", 60753 },	-- Ookin Marauder
+							{ "n", 60742 },	-- Broketooth Leaper
+							{ "n", 60745 },	-- Broketooth Tosser
+							{ "n", 60749 },	-- Silverback Smasher
+							{ "n", 60743 },	-- Broketooth Ravager
+							{ "n", 60746 },	-- Silverback Piker
+							{ "n", 60752 },	-- Ookin Shaman
+						},
+					}),
 					i(81183),	-- Flask of Kafa (QI!)
 					i(82525),	-- Dreaming Spirit Sabatons
 					i(82527),	-- Mindbender Treads
@@ -1379,11 +1933,36 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 60679,	-- Nephew Burrberry
 				coord = { 42.5, 69.3, KUN_LAI_SUMMIT },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/100 Burlap Trail Hozen Slain
+						providers = {
+							{ "n", 60744 },	-- Broketooth Charger
+							{ "n", 60747 },	-- Silverback Smasher
+							{ "n", 60753 },	-- Ookin Marauder
+							{ "n", 60742 },	-- Broketooth Leaper
+							{ "n", 60745 },	-- Broketooth Tosser
+							{ "n", 60749 },	-- Silverback Smasher
+							{ "n", 60743 },	-- Broketooth Ravager
+							{ "n", 60746 },	-- Silverback Piker
+							{ "n", 60752 },	-- Ookin Shaman
+						},
+					}),
+				},
 			}),
 			q(30592, {	-- The Burlap Trail: To Burlap Waystation
 				qg = 59701,	-- Brother Lintpocket
 				coord = { 58.0, 61.4, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/1 Escort grummles to the Burlap Waystation
+						providers = {
+							{ "n", 59526 },	-- Trail Yakker
+							{ "n", 59527 },	-- Trail Packer
+						},
+						coords = {
+							{ 46.8, 67.2, KUN_LAI_SUMMIT },
+							{ 58.4, 64.8, KUN_LAI_SUMMIT },
+						},
+					}),
 					i(88384),	-- Burlap Ritual Bag
 				},
 			}),
@@ -1407,12 +1986,29 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 				qg = 60161,	-- Shado-Master Chong
 				coord = { 44.4, 89.9, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/15 Sha-Infested Yaungol slain
+						providers = {
+							{ "n", 60164 },	-- Sha-Infested Yaungol
+							{ "n", 63356 },	-- Sha-Infested Yaungol
+							{ "n", 68241 },	-- Sha-Infested Yaungol
+						},
+						coords = {
+							{ 44.4, 88.6, KUN_LAI_SUMMIT },
+							{ 44.6, 87.4, KUN_LAI_SUMMIT },
+						},
+					}),
+				},
 			}),
 			q(30855, {	-- The Fall of Shai Hu
 				sourceQuest = 30828,	-- Cleansing the Mere
 				qg = 61065,	-- Waterspeaker Gorai
 				coord = { 74.9, 88.5, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/1 Shai Hu slain
+						provider = { "n", 61069 },	-- Shai Hu
+						coord = { 71.2, 82.6, KUN_LAI_SUMMIT },
+					}),
 					i(82552),	-- Dreaming Spirit Armbands
 					i(82554),	-- Mindbender Cuffs
 					i(82551),	-- Mushan Hide Bindings
@@ -1429,6 +2025,10 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59353,	-- Lao Muskpaw
 				coord = { 71.0, 69.1, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/1 The Fearmaster slain
+						provider = { "n", 59656 },	-- The Fearmaster
+						coord = { 67.8, 73.8, KUN_LAI_SUMMIT },
+					}),
 					i(84520),	-- Dreaming Spirit Boots
 					i(84526),	-- Kafa Armored Warboots
 					i(84521),	-- Kafa Burnished Greaves
@@ -1445,7 +2045,9 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 70.3, 71.9, KUN_LAI_SUMMIT },
 				cr = 59335,	-- Burilgi Despoiler
 				groups = {
-					i(80241),	-- Muskpaw's Keepsake (QI!)
+					objective(1, {	-- 0/1 Muskpaw's Keepsake (Provided)
+						provider = { "i", 80241 },	-- Muskpaw's Keepsake (Provided)
+					}),
 				},
 			}),
 			q(30612, {	-- The Leader Hozen
@@ -1456,6 +2058,14 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59452,	-- Brother Rabbitsfoot
 				coord = { 45.9, 64.0, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/1 Enrage Chomp Chomp
+						provider = { "n", 59419 },	-- Chomp Chomp
+						coord = { 46.0, 63.4, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/1 The Ook of Dook slain
+						provider = { "n", 60188 },	-- The Ook of Dook <The Leader Hozen>
+						coord = { 46.0, 63.0, KUN_LAI_SUMMIT },
+					}),
 					i(82541),	-- Waterfall Gloves
 					i(82542),	-- Mushan Hide Gloves
 					i(82543),	-- Dreaming Spirit Gauntlets
@@ -1504,6 +2114,10 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				sourceQuest = 30652,	-- In Tents Channeling
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Ordo Warbringer slain
+						provider = { "n", 60127 },	-- Ordo Warbringer
+						coord = { 48.4, 76.8, KUN_LAI_SUMMIT },
+					}),
 					i(82590),	-- Blazecaster's Wand
 					i(82598),	-- Fireblaze Clobberer
 					i(82594),	-- Fireblaze Rifle
@@ -1523,6 +2137,10 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 53.9, 83.4, KUN_LAI_SUMMIT },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Ordo Warbringer slain
+						provider = { "n", 60127 },	-- Ordo Warbringer
+						coord = { 48.4, 76.8, KUN_LAI_SUMMIT },
+					}),
 					i(82590),	-- Blazecaster's Wand
 					i(82598),	-- Fireblaze Clobberer
 					i(82594),	-- Fireblaze Rifle
@@ -1540,6 +2158,10 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				sourceQuest = 30657,	-- In Tents Channeling
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Ordo Warbringer slain
+						provider = { "n", 60127 },	-- Ordo Warbringer
+						coord = { 48.4, 76.8, KUN_LAI_SUMMIT },
+					}),
 					i(82590),	-- Blazecaster's Wand
 					i(82598),	-- Fireblaze Clobberer
 					i(82594),	-- Fireblaze Rifle
@@ -1559,6 +2181,10 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 62.4, 80.4, KUN_LAI_SUMMIT },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Ordo Warbringer slain
+						provider = { "n", 60127 },	-- Ordo Warbringer
+						coord = { 48.4, 76.8, KUN_LAI_SUMMIT },
+					}),
 					i(82590),	-- Blazecaster's Wand
 					i(82598),	-- Fireblaze Clobberer
 					i(82594),	-- Fireblaze Rifle
@@ -1575,6 +2201,12 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				sourceQuest = 30592,	-- The Burlap Trail: To Burlap Waystation
 				qg = 59703,	-- Brother Trailscenter
 				coord = { 51.6, 67.8, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/1 Rescue Brother Rabbitsfoot
+						provider = { "n", 59806 },	-- Brother Rabbitsfoot
+						coord = { 49.0, 70.4, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30480, {	-- The Ritual
 				sourceQuests = {
@@ -1584,6 +2216,12 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 				qg = 60973,	-- Waterspeaker Gorai
 				coord = { 75.1, 88.0, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/1 Speak to Waterspeaker Gorai to Begin the Ritual
+						provider = { "n", 60973 },	-- Waterspeaker Gorai
+						coord = { 75.0, 88.0, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(31254, {	-- The Road to Kun-Lai
 				-- #if AFTER 7.3.5
@@ -1596,6 +2234,19 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 					{ 70.0, 23.6, VALLEY_OF_THE_FOUR_WINDS },	-- Messenger Grummle
 				},
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 A Missive from Lorewalker Cho (Provided)
+						provider = { "i", 85688 },	-- A Missive from Lorewalker Cho (Provided)
+					}),
+					objective(2, {	-- 0/1 Speak with the Highroad Grummle
+						provider = { "n", 62738 },	-- Highroad Grummle
+						coord = { 70.0, 23.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(3, {	-- 0/1 Speak with Brewmaster Boof
+						provider = { "n", 63367 },	-- Brewmaster Boof
+						coord = { 72.6, 93.0, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(31255, {	-- The Road to Kun-Lai
 				-- #if AFTER 7.3.5
@@ -1610,21 +2261,49 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 				races = HORDE_ONLY,
 				groups = {
-					i(85694),	-- A Missive from Lorewalker Cho (QI!)
+					objective(1, {	-- 0/1 A Missive from Lorewalker Cho (Provided)
+						provider = { "i", 85694 },	-- A Missive from Lorewalker Cho (Provided)
+					}),
+					objective(2, {	-- 0/1 Speak with the Highroad Grummle
+						provider = { "n", 62738 },	-- Highroad Grummle
+						coord = { 70.0, 23.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(3, {	-- 0/1 Speak with Brewmaster Boof
+						provider = { "n", 63367 },	-- Brewmaster Boof
+						coord = { 72.6, 93.0, KUN_LAI_SUMMIT },
+					}),
 				},
 			}),
 			q(38936, {	-- The Road to Kun-Lai (Adventure guide)
 				description = "This quest needs to be accepted from the 'Adventure Guide'.",
 				isBreadcrumb = true,
 				timeline = { ADDED_6_2_0 },
+				groups = {
+					objective(1, {	-- 0/1 Speak with the Highroad Grummle
+						provider = { "n", 62738 },	-- Highroad Grummle
+						coord = { 70.0, 23.4, VALLEY_OF_THE_FOUR_WINDS },
+					}),
+					objective(2, {	-- 0/1 Speak with Brewmaster Boof
+						provider = { "n", 63367 },	-- Brewmaster Boof
+						coord = { 72.6, 93.0, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30806, {	-- The Scent of Life
 				sourceQuest = 30794,	-- Emergency Care
 				qg = 60785,	-- Sage Liao
 				coord = { 60.6, 21.3, KUN_LAI_SUMMIT },
 				groups = {
-					i(80907),	-- Opalescent Blue Crab Shell (QI!)
-					i(81261),	-- Stolen Pandaren Spices (QI!)
+					objective(1, {	-- 0/1 Opalescent Blue Crab Shell
+						provider = { "i", 80907 },	-- Opalescent Blue Crab Shell
+					}),
+					objective(2, {	-- 0/8 Stolen Pandaren Spices
+						providers = {
+							{ "i", 81261 },	-- Stolen Pandaren Spices
+							{ "o", 211521 },	-- Blackmane Booty Barrel
+						},
+						coord = { 62.4, 23.3, KUN_LAI_SUMMIT },
+					}),
 				},
 			}),
 			q(30608, {	-- The Snackrifice
@@ -1632,6 +2311,12 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59894,	-- Brother Yakshoe
 				coord = { 50.5, 64.0, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/5 Rescue Imprisoned Grummle
+						providers = {
+							{ "n", 60012 },	-- Imprisoned Grummle
+							{ "n", 60027 },	-- Prisoner Bindings
+						},
+					}),
 					i(82532),	-- Waterfall Cord
 					i(82533),	-- Mushan Hide Belt
 					i(82534),	-- Dreaming Spirit Waistguard
@@ -1671,15 +2356,25 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				sourceQuest = 30797,	-- It Was Almost Alive
 				qg = 61297,	-- Image of Lorewalker Cho
 				coord = { 57.1, 47.8, KUN_LAI_SUMMIT },
+				qi = 81712,	-- The Tongue of Ba-Shon (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Shen Dynasty Rubbing
+						providers = {
+							{ "i", 82393 },	-- Shen Dynasty Rubbing
+							{ "o", 211793 },	-- Wai Dynasty Tablet
+						},
+					}),
+					objective(2, {	-- 0/1 Wai Dynasty Rubbing
+						provider = { "i", 82395 },	-- Wai Dynasty Rubbing
+					}),
+					objective(3, {	-- 0/1 Qiang Dynasty Rubbing
+						providers = {
+							{ "i", 82394 },	-- Qiang Dynasty Rubbing
+							{ "o", 211794 },	-- Qiang Dynasty Tablet
+						},
+					}),
 					o(211770, {	-- Shen Dynasty Tablet
 						i(82393),	-- Shen Dynasty Rubbbing (QI!)
-					}),
-					o(211794, {	-- Qiang Dynasty Tablet
-						i(82394),	-- Qiang Dynasty Rubbing (QI!)
-					}),
-					o(211793, {	-- Wai Dynasty Tablet
-						i(82393),	-- Wai Dynasty Rubbbing (QI!)
 					}),
 					i(82564),	-- Spiritbinder Band
 					i(82565),	-- Flamefury Ring
@@ -1700,7 +2395,11 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 60973,	-- Waterspeaker Gorai
 				coord = { 75.1, 87.9, KUN_LAI_SUMMIT },
 				groups = {
-					i(81385),	-- Stolen Inkgill Ritual Staff (QI!)
+					objective(1, {	-- 0/1 Stolen Inkgill Ritual Staff
+						provider = { "i", 81385 },	-- Stolen Inkgill Ritual Staff
+						coord = { 74.6, 79.2, KUN_LAI_SUMMIT },
+						cr = 59180,	-- Orachi <Captain of the Inkgill Guard>
+					}),
 				},
 			}),
 			q(30621, {	-- They Stole My Luck!
@@ -1708,10 +2407,22 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59716,	-- Ji-Lu the Lucky
 				coord = { 57.3, 60.1, KUN_LAI_SUMMIT },
 				groups = {
-					i(80316),	-- Lucky Virmen's Foot (QI!)
-					i(80317),	-- Lucky Yak Shoe (QI!)
-					i(80318),	-- Lucky Four Winds Clover (QI!)
-					i(80319),	-- Lucky "Gold" Coin (QI!)
+					objective(1, {	-- 0/1 Lucky Virmen's Foot
+						provider = { "i", 80316 },	-- Lucky Virmen's Foot
+					}),
+					objective(2, {	-- 0/1 Lucky Yak Shoe
+						provider = { "i", 80317 },	-- Lucky Yak Shoe
+					}),
+					objective(3, {	-- 0/1 Lucky Four Winds Clover
+						provider = { "i", 80318 },	-- Lucky Four Winds Clover
+					}),
+					objective(4, {	-- 0/1 Lucky "Gold" Coin
+						provider = { "i", 80319 },	-- Lucky "Gold" Coin
+						crs = {
+							59693,	-- Mischievous Snow Sprite
+							59967,	-- Suspicious Snow Pile
+						},
+					}),
 				},
 			}),
 			q(30606, {	-- Thumping Knucklethump
@@ -1719,6 +2430,18 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59894,	-- Brother Yakshoe
 				coord = { 50.5, 64.0, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/8 Silverback Hozen slain
+						providers = {
+							{ "n", 59410 },	-- Knucklethump Smasher
+							{ "n", 59412 },	-- Knucklethump Jibstabber
+							{ "n", 59495 },	-- Knucklethump Smasher
+						},
+						coords = {
+							{ 50.2, 62.4, KUN_LAI_SUMMIT },
+							{ 51.0, 62.0, KUN_LAI_SUMMIT },
+							{ 50.2, 62.2, KUN_LAI_SUMMIT },
+						},
+					}),
 					i(88086),	-- Mushan Hide Vest
 					i(88085),	-- Dreaming Spirit Vest
 					i(88084),	-- Serenity Vest
@@ -1735,6 +2458,12 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 				qg = 61816,	-- Lin Silentstrike
 				coord = { 34.9, 59.3, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/1 Speak to Kite-Master Len to Take a Kite to the Wall
+						provider = { "n", 61512 },	-- Kite Master Len <Flight Master>
+						coord = { 34.6, 59.0, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30699, {	-- To Winter's Blossom
 				sourceQuest = 30690,	-- Unmasking the Yaungol
@@ -1745,6 +2474,20 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59597,	-- Smokey Sootassle
 				coord = { 64.8, 60.4, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/8 Ruqin Yaungols slain
+						providers = {
+							{ "n", 59538 },	-- Ruqin Outrider
+							{ "n", 59790 },	-- Ruqin Infantry
+							{ "n", 59826 },	-- Ruqin Elder
+							{ "n", 61475 },	-- Ruqin Infantry
+						},
+						coords = {
+							{ 64.0, 65.0, KUN_LAI_SUMMIT },
+							{ 62.4, 68.8, KUN_LAI_SUMMIT },
+							{ 63.4, 68.4, KUN_LAI_SUMMIT },
+							{ 63.6, 67.6, KUN_LAI_SUMMIT },
+						},
+					}),
 					i(82571),	-- Burlap Loop
 					i(82572),	-- Fire Camp Ring
 					i(82570),	-- Grummle Bazaar Keepsake
@@ -1755,11 +2498,23 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 			q(30826, {	-- Trouble Brewing
 				qg = 60677,	-- Uncle Tallmug
 				coord = { 40.3, 81.5, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/5 Kafa-Crazed Yeti slain
+						provider = { "n", 60564 },	-- Kafa-Crazed Yeti
+						coord = { 37.0, 77.6, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30745, {	-- Trouble Brewing
 				qg = 60503,	-- Uncle Keenbean
 				coord = { 42.5, 69.4, KUN_LAI_SUMMIT },
 				-- TODO: is this version available after turning in "A Fair Trade"? looks phase-related
+				groups = {
+					objective(1, {	-- 0/5 Kafa-Crazed Yeti slain
+						provider = { "n", 60564 },	-- Kafa-Crazed Yeti
+						coord = { 37.0, 77.6, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30569, {	-- Trouble on the Farmstead (A)
 				sourceQuest = 30514,	-- Challenge Accepted
@@ -1778,7 +2533,11 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 60161,	-- Shado-Master Chong
 				coord = { 44.4, 89.9, KUN_LAI_SUMMIT },
 				groups = {
-					i(81713),	-- Blind Rage Essence (QI!)
+					objective(1, {	-- 0/5 Blind Rage Essence
+						provider = { "i", 81713 },	-- Blind Rage Essence
+						coord = { 43.0, 87.6, KUN_LAI_SUMMIT },
+						cr = 61224,	-- Blind Rage
+					}),
 				},
 			}),
 			q(30752, {	-- Unbelievable!
@@ -1801,6 +2560,12 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 				qg = 59452,	-- Brother Rabbitsfoot
 				coord = { 51.9, 67.2, KUN_LAI_SUMMIT },
+				groups = {
+					objective(1, {	-- 0/4 Cagemaster slain
+						provider = { "n", 60169 },	-- Cagemaster
+						coord = { 46.6, 63.0, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30690, {	-- Unmasking the Yaungol
 				sourceQuests = {
@@ -1810,6 +2575,13 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 60161,	-- Shado-Master Chong
 				coord = { 44.4, 89.9, KUN_LAI_SUMMIT },
 				groups = {
+					objective(1, {	-- 0/1 Lure Kobai into the Trap and Steal his Mask
+						provider = { "i", 81741 },	-- Blinding Rage Trap
+					}),
+					objective(2, {	-- 0/1 Malevolent Fury slain
+						provider = { "n", 61333 },	-- Malevolent Fury
+						coord = { 45.4, 85.8, KUN_LAI_SUMMIT },
+					}),
 					i(81741),	-- Blinding Rage Trap (QI!)
 					i(88079),	-- Waterfall Cap
 					i(88078),	-- Mushan Hide Cap
@@ -1837,19 +2609,40 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				qg = 59441,	-- Admiral Taylor
 				coord = { 71.5, 93.0, KUN_LAI_SUMMIT },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Farmhand Bo
+						provider = { "n", 63754 },	-- Farmhand Bo
+						coord = { 53.8, 84.0, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/1 Speak with Elder Tsulan
+						provider = { "n", 63542 },	-- Elder Tsulan
+						coord = { 54.6, 84.2, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30945, {	-- What's Yours Is Mine
 				sourceQuest = 30935,	-- Fisherman's Tale
 				qg = 61496,	-- Steelbender Doshu
 				coord = { 63.3, 30.6, KUN_LAI_SUMMIT },
 				groups = {
-					i(82299),	-- Blood-Stained Blade (QI!)
+					objective(1, {	-- 0/6 Blood-Stained Blade
+						provider = { "i", 82299 },	-- Blood-Stained Blade
+						crs = {
+							60580,	-- Amani Skullbreaker <Zandalari Invaders>
+							60581,	-- Amani Raptor-Handler <Zandalari Invaders>
+						},
+					}),
 				},
 			}),
 			q(30993, {	-- Where are My Reinforcements?
 				sourceQuest = 30992,	-- Finish This!
 				qg = 61819,	-- Ban Bearheart
 				coord = { 31.2, 61.5, KUN_LAI_SUMMIT },
+				groups = {
+					objective(2, {	-- 0/1 Speak with Ban to ride Ban's Balloon to the Shado-Pan Monastery
+						provider = { "n", 63603 },	-- Ban's Balloon
+					}),
+				},
 			}),
 			q(57072, {	-- Yak of All Trades
 				sourceQuest = 57071,	-- No Brew Left Behind
@@ -1857,11 +2650,43 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 58.5, 83.9, KUN_LAI_SUMMIT },
 				timeline = { ADDED_8_3_0 },
 				lvl = 120,
+				groups = {
+					objective(1, {	-- 0/1 Rescue Mobi from Chow Farmstead
+						provider = { "n", 157181 },	-- Mobi
+						coord = { 60.0, 87.8, KUN_LAI_SUMMIT },
+					}),
+					objective(2, {	-- 0/1 Stormstout Brew collected
+						provider = { "n", 156555 },	-- Abandoned Stormstout Kegs
+						coord = { 58.4, 84.0, KUN_LAI_SUMMIT },
+					}),
+					objective(3, {	-- 0/1 Wanderbrew collected
+						provider = { "n", 156592 },	-- Abandoned Wanderbrew Kegs
+						coord = { 58.8, 84.2, KUN_LAI_SUMMIT },
+					}),
+					objective(4, {	-- 0/1 Goldendraft collected
+						provider = { "n", 156593 },	-- Abandoned Goldendraft Kegs
+						coord = { 58.2, 84.2, KUN_LAI_SUMMIT },
+					}),
+				},
 			}),
 			q(30587, {	-- Yakity Yak
 				sourceQuest = 30488,	-- The Missing Muskpaw
 				coord = { 70.0, 71.8, KUN_LAI_SUMMIT },
 				cr = 59718,	-- Burilgi Despoiler
+				groups = {
+					objective(1, {	-- 0/9 Burilgi Despoiler slain
+						providers = {
+							{ "n", 59335 },	-- Burilgi Despoiler
+							{ "n", 59382 },	-- Burilgi Despoiler
+							{ "n", 59718 },	-- Burilgi Despoiler
+						},
+						coords = {
+							{ 71.2, 69.2, KUN_LAI_SUMMIT },
+							{ 68.6, 69.6, KUN_LAI_SUMMIT },
+							{ 70.0, 70.6, KUN_LAI_SUMMIT },
+						},
+					}),
+				},
 			}),
 		}),
 		n(RARES, {

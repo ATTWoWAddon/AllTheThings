@@ -124,7 +124,13 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 					q(31955, {	-- Grand Master Nishi
 						sourceAchievement = 6606,	-- Taming Pandaria
 						isDaily = true,
-						groups = { i(89125) },	-- Sack of Pet Supplies
+						groups = {
+							objective(1, {	-- 0/1 Defeat Farmer Nishi
+								provider = { "n", 66734 },	-- Farmer Nishi <Grand Master Pet Tamer>
+								coord = { 46.0, 43.6, VALLEY_OF_THE_FOUR_WINDS },
+							}),
+							i(89125),	-- Sack of Pet Supplies
+						},
 					}),
 				},
 			}),
@@ -228,12 +234,16 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 							56707,	-- Chin
 							62872,	-- Cranfur the Noodler
 						},
-						qi = 86392,	-- Letter to Sungshin Ironpaw (PQI!)
 						coords = {
 							{ 46.2, 45.4, THE_JADE_FOREST },	-- Chin
 							{ 53.5, 76.4, KRASARANG_WILDS },	-- Cranfur the Noodler
 						},
 						-- this had SQs listed, but it was available to me on an alliance character that had done 0 quests in jade forest, not even the intro, so i think it was an oversight.
+						groups = {
+							objective(1, {	-- 0/1 Letter to Sungshin Ironpaw (Provided)
+								provider = { "i", 86392 },	-- Letter to Sungshin Ironpaw (Provided)
+							}),
+						},
 					}),
 					q(31279, {	-- Everything I Know About Cooking (H)
 						qgs = {
@@ -241,11 +251,15 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 							59405,	-- Li Goldendraft
 							65528,	-- Nan Thunderfoot
 						},
-						qi = 86392,	-- Letter to Sungshin Ironpaw (PQI!)
 						coords = {
 							{ 48.1, 34.5, THE_JADE_FOREST },	-- Graceful Swan
 							{ 83.6, 20.2, VALLEY_OF_THE_FOUR_WINDS },	-- Nan Thunderfoot
 							{ 64.2, 61.3, KUN_LAI_SUMMIT },	-- Li Goldendraft
+						},
+						groups = {
+							objective(1, {	-- 0/1 Letter to Sungshin Ironpaw (Provided)
+								provider = { "i", 86392 },	-- Letter to Sungshin Ironpaw (Provided)
+							}),
 						},
 					}),
 					q(30332, {	-- Fatty Goatsteak
@@ -265,11 +279,21 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 						qg = 64231,	-- Sungshin Ironpaw
 						coord = { 53.6, 51.2, VALLEY_OF_THE_FOUR_WINDS },
 						isDaily = true,
+						groups = {
+							objective(2, {	-- 0/1 Complete a shift at the Halfhill noodle stand
+								provider = { "n", 73417 },	-- Complete a shift at the Halfhill Noodle Stand
+							}),
+						},
 					}),
 					q(33358, {	-- Noodle Time: Bonus
 						qg = 64231,	-- Sungshin Ironpaw
 						coord = { 53.6, 51.2, VALLEY_OF_THE_FOUR_WINDS },
 						isDaily = true,
+						groups = {
+							objective(2, {	-- 0/1 Complete the bonus objective during the scenario: Noodle Time
+								provider = { "n", 74052 },	-- Complete the Bonus Objective During the Scenario: Noodle Time
+							}),
+						},
 					}),
 					q(31535, {	-- Replenishing the Pantry
 						sourceQuest = 31536,	-- Preserving Freshness
@@ -365,7 +389,11 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 					58754,	-- Manglemaw
 					58755,	-- Manglemaw's Mother
 				},
-				qi = 79237,	-- Enormous Crocolisk Tail (PQI!)
+				groups = {
+					objective(1, {	-- 0/1 Enormous Crocolisk Tail (Provided)
+						provider = { "i", 79237 },	-- Enormous Crocolisk Tail (Provided)
+					}),
+				},
 			}),
 			q(29918, {	-- A Lesson in Bravery
 				sourceQuests = {
@@ -395,8 +423,12 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 					29913,	-- The Meat They'll Eat
 				},
 				qg = 56205,	-- Liang Thunderfoot
-				qi = 76100,	-- Wayward Lamb (PQI!)
 				coord = { 75.2, 24.1, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/1 Wayward Lamb (Provided)
+						provider = { "i", 76100 },	-- Wayward Lamb (Provided)
+					}),
+				},
 			}),
 			q(29877, {	-- A Poor Grasp of the Basics
 				sourceQuest = 29907,	-- Chen and Li Li
@@ -1091,8 +1123,12 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 			q(29911, {	-- Practically Perfect Produce
 				sourceQuest = 29940,	-- Taking a Crop
 				qg = 56207,	-- Ang Thunderfoot
-				qi = 76110,	-- Crate of Fresh Produce (PQI!)
 				coord = { 81.4, 24.9, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/1 Crate of Fresh Produce (Provided)
+						provider = { "i", 76110 },	-- Crate of Fresh Produce (Provided)
+					}),
+				},
 			}),
 			q(29910, {	-- Rampaging Rodents
 				sourceQuest = 29909,	-- Low Turnip Turnout
@@ -1206,8 +1242,12 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 			q(30117, {	-- Stoneplow Thirsts
 				sourceQuest = 30078,	-- Cleaning House
 				qg = 61026,	-- Emmi
-				qi = 81393,	-- Chen's Full Keg (PQI!)
 				coord = { 36.2, 68.4, VALLEY_OF_THE_FOUR_WINDS },
+				groups = {
+					objective(1, {	-- 0/1 Chen's Full Keg (Provided)
+						provider = { "i", 81393 },	-- Chen's Full Keg (Provided)
+					}),
+				},
 			}),
 			q(30055, {	-- Stormstout's Hops
 				sourceQuests = {

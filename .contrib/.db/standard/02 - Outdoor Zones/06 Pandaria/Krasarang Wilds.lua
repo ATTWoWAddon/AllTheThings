@@ -152,7 +152,13 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 					q(31954, {	-- Grand Master Mo'ruk
 						sourceAchievement = 6606,	-- Taming Pandaria
 						isDaily = true,
-						groups = { i(89125) },	-- Sack of Pet Supplies
+						groups = {
+							objective(1, {	-- 0/1 Defeat Mo'ruk
+								provider = { "n", 66733 },	-- Mo'ruk <Grand Master Pet Tamer>
+								coord = { 62.2, 45.8, KRASARANG_WILDS },
+							}),
+							i(89125),	-- Sack of Pet Supplies
+						},
 					}),
 				},
 			}),
@@ -358,6 +364,12 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 			}),
 			q(30126, {	-- Crane Mastery
 				u = REMOVED_FROM_GAME,	-- triggers when turning in the version above
+				groups = {
+					objective(1, {	-- 0/8 Carp Hunter slain
+						provider = { "n", 58116 },	-- Carp Hunter
+						coord = { 64.0, 29.4, KRASARANG_WILDS },
+					}),
+				},
 			}),
 			q(31262, {	-- Crane Mastery: Needlebeak
 				sourceQuests = { 30352 },	-- Crane Mastery
@@ -552,6 +564,15 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 79.8, 1.57, KRASARANG_WILDS },
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,
+				groups = {
+					objective(1, {	-- 0/1 Zhu's Watch Courier Found
+						provider = { "n", 59151 },	-- Zhu's Watch Courier
+						coord = { 66.2, 30.8, KRASARANG_WILDS },
+					}),
+					objective(2, {	-- 0/1 Zhu's Watch Supplies
+						provider = { "i", 79825 },	-- Zhu's Watch Supplies
+					}),
+				},
 			}),
 			q(30462, {	-- Into the Wilds
 				qg = 57744,	-- Mei Barrelbottom
@@ -744,6 +765,15 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 			}),
 			q(30125, {	-- Profit Mastery
 				u = REMOVED_FROM_GAME,	-- triggers when turning in the version above
+				groups = {
+					objective(1, {	-- 0/12 Vial of Tiger Blood
+						provider = { "i", 78914 },	-- Vial of Tiger Blood
+						crs = {
+							58070,	-- Krasari Huntress
+							59116,	-- Krasari Huntress
+						},
+					}),
+				},
 			}),
 			q(31260, {	-- Profit Mastery: Chasheen
 				sourceQuests = { 30353 },	-- Profit Mastery
@@ -817,6 +847,13 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 			}),
 			q(30375, {	-- Sea Snakes
 				u = REMOVED_FROM_GAME,	-- triggers when turning in 30268, "The Murksweats"
+				groups = {
+					objective(1, {	-- 0/6 Murkscale Head
+						provider = { "i", 79199 },	-- Murkscale Head
+						coord = { 40.4, 34.6, KRASARANG_WILDS },
+						cr = 58631,	-- Murkscale Striker
+					}),
+				},
 			}),
 			q(30121, {	-- Search Party
 				qg = 58113,	-- Sunwalker Dezco
@@ -1438,6 +1475,11 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				timeline = { ADDED_6_0_3_LAUNCH },
 				requireSkill = FISHING,
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Page from Nat's Fishing Journal (Provided)
+						provider = { "i", 116747 },	-- Page from Nat's Fishing Journal (Provided)
+					}),
+				},
 			}),
 			q(36609, {	-- The Great Angler Returns
 				sourceQuests = { 36608 },	-- Finding Nat Pagle
@@ -1446,6 +1488,11 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				timeline = { ADDED_6_0_3_LAUNCH },
 				requireSkill = FISHING,
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Page from Nat's Fishing Journal (Provided)
+						provider = { "i", 116747 },	-- Page from Nat's Fishing Journal (Provided)
+					}),
+				},
 			}),
 		}),
 		n(RARES, {

@@ -154,6 +154,10 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 						timeline = { ADDED_5_1_0 },
 						isDaily = true,
 						groups = {
+							objective(1, {	-- 0/1 Defeat Burning Pandaren Spirit
+								provider = { "n", 68463 },	-- Burning Pandaren Spirit <Grand Master Pet Tamer>
+								coord = { 57.0, 42.2, TOWNLONG_STEPPES },
+							}),
 							i(93146, {	-- Pandaren Spirit Pet Supplies
 								sym = {{"select","itemID",
 									89139,	-- Chain Pet Leash
@@ -177,6 +181,10 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 						sourceAchievement = 6606,	-- Taming Pandaria
 						isDaily = true,
 						groups = {
+							objective(1, {	-- 0/1 Defeat Seeker Zusshi
+								provider = { "n", 66918 },	-- Seeker Zusshi <Grand Master Pet Tamer>
+								coord = { 36.2, 52.2, TOWNLONG_STEPPES },
+							}),
 							i(89125),	-- Sack of Pet Supplies
 						},
 					}),
@@ -776,8 +784,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 			q(30899, {	-- In Skilled Hands
 				sourceQuests = { 30976 },	-- Joining the Hunt
 				qg = 62274,	-- Taran Zhu
-				qi = 83023,	-- Shado-Pan Crossbow Bolt Bundle (PQI!)
 				coord = { 54.0, 78.0, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/1 Shado-Pan Crossbow Bolt Bundle (Provided)
+						provider = { "i", 83023 },	-- Shado-Pan Crossbow Bolt Bundle (Provided)
+					}),
+				},
 			}),
 			q(31049, {	-- In Sprite Of Everything
 				qgs = {
@@ -814,8 +826,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 					30971,	-- Taking Stock
 				},
 				qg = 62124,	-- Initiate Pao-Me
-				qi = 83136,	-- Quiver of Shado-Pan Fire Arrows (PQI!)
 				coord = { 67.3, 80.6, TOWNLONG_STEPPES },
+				groups = {
+					objective(1, {	-- 0/1 Quiver of Shado-Pan Fire Arrows (Provided)
+						provider = { "i", 83136 },	-- Quiver of Shado-Pan Fire Arrows (Provided)
+					}),
+				},
 			}),
 			q(30976, {	-- Joining the Hunt
 				sourceQuests = { 30975 },	-- The Taking of Dusklight Bridge
