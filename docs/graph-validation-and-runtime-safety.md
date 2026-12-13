@@ -1,5 +1,7 @@
 # ATT graph validation and runtime safety
 
+**English** · [繁體中文](graph-validation-and-runtime-safety.zh-TW.md)
+
 **Design proposal.** Source links show [ATT at `04c4527d33`][baseline].
 This document proposes additional checks, `/att graph` commands and
 acceptance tests.
