@@ -329,9 +329,19 @@ local function OnClickActivateAll(row, button)
 	local header = row.ref and rawget(row.ref, "parent")
 	if header and button ~= "RightButton" then
 		local suffixes = CollectLazyCategories(header, {})
-		for i=1,#suffixes do
-			app.RunAfterPausedUpdates(nil, ActivateWindowCategory, suffixes[i], row.ref)
-		end
+		if #suffixes < 1 then return true end
+		local ref = row.ref
+		-- It sits right under the header, so a quick second click after opening the header could land on it:
+		-- ask first, since undoing it means deactivating every category again
+		app:ShowPopupDialog((rawget(L, "DYNAMIC_CATEGORY_ACTIVATE_ALL_CONFIRM")
+			or "Activate all %d Dynamic Categories?\n\nEach one moves to the top level of the list and is kept up to date from then on. Deactivate All turns them off again."):format(#suffixes),
+		function()
+			-- (some may have been activated by a click while the popup was open)
+			local remaining = CollectLazyCategories(header, {})
+			for i=1,#remaining do
+				app.RunAfterPausedUpdates(nil, ActivateWindowCategory, remaining[i], ref)
+			end
+		end)
 	end
 	return true
 end
