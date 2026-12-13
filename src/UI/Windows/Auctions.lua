@@ -763,7 +763,9 @@ if BuyAllBackend then
 	SearchJob = function(job)
 		if job.checkLimit and job.price > GetMaximumPriceForItem(job.itemID) then
 			total = total - 1;
-			return Next();
+			-- No query was sent, so move on right away: waiting 0.3 seconds for each of these made the end of a
+			-- long run (where most queued items turn out to be over the limit) take 20+ seconds
+			return ProcessNext();
 		end
 		Query(function() Backend.Search(job) end);
 	end
