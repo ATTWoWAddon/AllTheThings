@@ -317,8 +317,13 @@ instanceroot(2981, {	-- Hyjal Summit
 			},
 		}),
 		n(ZONE_DROPS, {
+			i(279513),	-- Dream's Divide
 			i(279297),	-- Formula: Libram of Infusion (RECIPE!)
+			i(279517),	-- Frost Giant Belt
+			i(279515),	-- Howling Peak Helm
+			i(279516),	-- Overgrowth Leggings
 			i(279317),	-- Pattern: Rime-encrusted Boots (RECIPE!)
+			i(279514),	-- Springtide Sash
 		}),
 		--[[
 		e(, {	--
