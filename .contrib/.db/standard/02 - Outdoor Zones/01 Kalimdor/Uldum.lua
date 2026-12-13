@@ -197,6 +197,10 @@ maproot(KALIMDOR, ULDUM, {
 						sourceAchievement = 7525,	-- Taming Cataclysm
 						isDaily = true,
 						groups = {
+							objective(1, {	-- 0/1 Defeat Obalis
+								provider = { "n", 66824 },	-- Obalis <Grand Master Pet Tamer>
+								coord = { 56.6, 41.8, ULDUM },
+							}),
 							i(89125),	-- Sack of Pet Supplies
 						},
 					}),
@@ -299,7 +303,16 @@ maproot(KALIMDOR, ULDUM, {
 				provider = { "o", 205266 },	-- Elaborate Disc
 				coord = { 64.8, 29.5, ULDUM },
 				modelScale = 30,
+				qi = 60859,	-- Elaborate Disc (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Shaft of the Stars
+						provider = { "i", 60868 },	-- Shaft of the Stars
+					}),
+					objective(2, {	-- 0/1 Sultan's Staff
+						provider = { "i", 60865 },	-- Sultan's Staff
+						coord = { 68.0, 31.6, ULDUM },
+						cr = 45205,	-- Sultan Oogah
+					}),
 					i(65889),	-- Shardfinder Hood
 					i(65888),	-- Splinterproof Bracers
 					i(65887),	-- Staffseeker Shoulderplates
@@ -361,6 +374,12 @@ maproot(KALIMDOR, ULDUM, {
 				sourceQuest = 27939,	-- The Desert Fox
 				qg = 47159,	-- Commander Schnottz
 				coord = { 24.4, 64.0, ULDUM },
+				qi = 62794,	-- Licensed Proton Accelerator Cannon (PQI!)
+				groups = {
+					objective(1, {	-- 0/5 Furious Spectral Essence
+						provider = { "i", 62793 },	-- Furious Spectral Essence
+					}),
+				},
 			}),
 			q(27760, {	-- Artificial Intelligence
 				provider = { "i", 62483 },	-- A.I.D.A. Communicator
@@ -390,6 +409,7 @@ maproot(KALIMDOR, ULDUM, {
 				sourceQuest = 27196,	-- On to Something
 				provider = { "o", 205540 },	-- Decrepit Skeleton
 				coord = { 65.1, 33.8, ULDUM },
+				qi = 61321,	-- Piece of Rope (PQI!)
 				groups = {
 					i(65886),	-- Rope-Grip Gloves
 					i(65872),	-- Helm of Broken Bones
@@ -405,6 +425,11 @@ maproot(KALIMDOR, ULDUM, {
 				qg = 45296,	-- Harrison Jones
 				coord = { 64.5, 28.0, ULDUM },
 				groups = {
+					objective(1, {	-- 0/6 Piece of Rope
+						provider = { "i", 61321 },	-- Piece of Rope
+						coord = { 63.4, 32.4, ULDUM },
+						cr = 45765,	-- Tormented Tomb-Robber
+					}),
 					i(65886),	-- Rope-Grip Gloves
 					i(65872),	-- Helm of Broken Bones
 					i(65884),	-- Femurbreak Stompers
@@ -615,6 +640,9 @@ maproot(KALIMDOR, ULDUM, {
 				qg = 47670,	-- Belloc Brightblade
 				coord = { 24.3,64.5, ULDUM },
 				groups = {
+					objective(1, {	-- 0/10 Trooper Uniform
+						provider = { "i", 62789 },	-- Trooper Uniform
+					}),
 					i(65860),	-- Impeccable Uniform Gauntlets
 					i(65859),	-- Waistguard of Fallen Hearts
 					i(65858),	-- Bullet-Pierced Chestplate
@@ -844,6 +872,14 @@ maproot(KALIMDOR, ULDUM, {
 				sourceQuest = 27196,	-- On to Something
 				qg = 45874,	-- Schnottz Scout
 				coord = { 63.4, 32.4, ULDUM },
+				groups = {
+					objective(1, {	-- 0/1 Broken Spectacles
+						provider = { "i", 61929 },	-- Broken Spectacles
+					}),
+					objective(2, {	-- 0/1 Scout's Journal
+						provider = { "i", 61930 },	-- Scout's Journal
+					}),
+				},
 			}),
 			q(28480, {	-- Lieutenants of Darkness
 				sourceQuest = 28623,	-- The Push Westward
@@ -936,6 +972,12 @@ maproot(KALIMDOR, ULDUM, {
 				sourceQuest = 27990,	-- Battlezone
 				qg = 47940,	-- Commander Schnottz
 				coord = { 24.4, 64.0, ULDUM },
+				groups = {
+					objective(1, {	-- 0/1 Accompanied Schnottz to Safety
+						provider = { "n", 47957 },	-- Commander Schnottz
+						coord = { 24.4, 64.0, ULDUM },
+					}),
+				},
 			}),
 			q(28272, {	-- Missing Pieces
 				sourceQuest = 28350,	-- Master Trapper
@@ -973,6 +1015,12 @@ maproot(KALIMDOR, ULDUM, {
 				},
 				qg = 45180,	-- Harrison Jones
 				coord = { 64.5, 28.5, ULDUM },
+				groups = {
+					objective(1, {	-- 0/1 Accompany Harrison Jones to the Chamber of the Stars
+						provider = { "n", 45238 },	-- Harrison Jones
+						coord = { 64.6, 28.6, ULDUM },
+					}),
+				},
 			}),
 			q(28201, {	-- Ploughshares to Swords
 				sourceQuest = 27631,	-- The High Commander's Vote
@@ -988,6 +1036,12 @@ maproot(KALIMDOR, ULDUM, {
 				sourceQuest = 27993,	-- Take it to 'Em!
 				qg = 44860,	-- Harrison Jones
 				coord = { 64.3, 22.3, ULDUM },
+				groups = {
+					objective(1, {	-- 0/1 Assisted Harrison at Khartut's Tomb
+						provider = { "n", 45143 },	-- Harrison Jones
+						coord = { 64.4, 22.2, ULDUM },
+					}),
+				},
 			}),
 			q(28499, {	-- Punish the Trespassers
 				sourceQuest = 28561,	-- Nahom Must Hold
@@ -1296,6 +1350,11 @@ maproot(KALIMDOR, ULDUM, {
 				sourceQuest = 27926,	-- Eastern Hospitality
 				qg = 47159,	-- Commander Schnottz
 				coord = { 24.4, 64.0, ULDUM },
+				groups = {
+					objective(1, {	-- 0/1 The Desert Fox
+						provider = { "i", 62777 },	-- The Desert Fox
+					}),
+				},
 			}),
 			q(28200, {	-- The Elements of Supplies
 				sourceQuest = 27631,	-- The High Commander's Vote
@@ -1386,6 +1445,10 @@ maproot(KALIMDOR, ULDUM, {
 				qg = 46136,	-- Vizier Tanotep
 				coord = { 71.2, 73.7, ULDUM },
 				groups = {
+					objective(1, {	-- 0/1 Tahet Freed
+						provider = { "n", 46496 },	-- Tahet
+						coord = { 58.4, 82.8, ULDUM },
+					}),
 					i(65792),	-- Girdle of the Rescuer
 					i(65790),	-- Pit Heart Bracers
 					i(65789),	-- Caimas' Spaulders
@@ -1468,11 +1531,29 @@ maproot(KALIMDOR, ULDUM, {
 				sourceQuest = 27669,	-- Do the Honors
 				qg = 46978,	-- Harrison Jones
 				coord = { 43.9, 57.0, ULDUM },
+				groups = {
+					objective(1, {	-- 0/1 Titan Activation Device
+						provider = { "i", 62607 },	-- Titan Activation Device
+					}),
+					objective(2, {	-- 0/10 Uldum Chest Key Code
+						provider = { "i", 62608 },	-- Uldum Chest Key Code
+						coord = { 44.2, 58.2, ULDUM },
+						cr = 46993,	-- Schnottz Air Officer
+					}),
+					objective(3, {	-- 0/10 Titan Device Component
+						provider = { "i", 62610 },	-- Titan Device Component
+					}),
+				},
 			}),
 			q(28250, {	-- Thieving Little Pluckers
 				qg = 46603,	-- Nomarch Teneth
 				coord = { 60.2, 38.2, ULDUM },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/30 Thieving plucker smashed
+						provider = { "i", 63351 },	-- Tahret Dynasty Mallet
+					}),
+				},
 			}),
 			q(28622, {	-- Three if by Air
 				sourceQuest = 28621,	-- Put That Baby in the Cradle!
@@ -1507,22 +1588,42 @@ maproot(KALIMDOR, ULDUM, {
 				sourceQuest = 28273,	-- Friend of a Friend
 				qg = 48203,	-- Sullah
 				coord = { 26.6, 8.0, ULDUM },
+				groups = {
+					objective(1, {	-- 0/1 Accompanied Sullah
+						provider = { "n", 48431 },	-- Sullah
+						coord = { 29.6, 21.8, ULDUM },
+					}),
+				},
 			}),
 			q(27519, {	-- Under the Choking Sands
 				sourceQuest = 28135,	-- Al'Akir's Vengeance
 				qg = 45772,	-- General Ammantep
 				coord = { 45.2, 37.7, ULDUM },
+				groups = {
+					objective(1, {	-- 0/8 Orsis Survivor rescued
+						provider = { "n", 45715 },	-- Orsis Survivor
+						coord = { 41.4, 38.4, ULDUM },
+					}),
+				},
 			}),
 			q(28351, {	-- Unlimited Potential
 				sourceQuest = 28274,	-- Two Tents
 				qg = 48431,	-- Sullah
 				coord = { 29.6, 21.8, ULDUM },
+				groups = {
+					objective(1, {	-- 0/5 Sand Pygmies captured
+						provider = { "i", 67232 },	-- Sullah's Pygmy Pen
+					}),
+				},
 			}),
 			q(28145, {	-- Venomblood Antidote
 				sourceQuest = 28112,	-- Escape From the Lost City
 				qg = 47715,	-- Sun Priest Asaris
 				coord = { 52.9, 27.7, ULDUM },
 				groups = {
+					objective(1, {	-- 0/8 Venomblood Scorpid drained
+						provider = { "i", 63086 },	-- Antidote Vial
+					}),
 					i(65801),	-- Mar'at Belt
 					i(65800),	-- Bracers of the Dark Pyramid
 					i(65802),	-- Shining Scorpid Eye

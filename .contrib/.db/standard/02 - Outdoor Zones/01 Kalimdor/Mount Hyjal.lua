@@ -1305,12 +1305,22 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 				qg = 40834,	-- Jordan Olafson
 				coord = { 26.2, 41.9, MOUNT_HYJAL },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Fang of Goldrinn
+						provider = { "i", 55049 },	-- Fang of Goldrinn
+					}),
+				},
 			}),
 			q(25612, {	-- Return from the Firelands (H)
 				sourceQuest = 25600,	-- Forgemaster Pyrendius
 				qg = 40834,	-- Jordan Olafson
 				coord = { 26.2, 41.9, MOUNT_HYJAL },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Fang of Lo'Gosh
+						provider = { "i", 55050 },	-- Fang of Lo'Gosh
+					}),
+				},
 			}),
 			q(25424, {	-- Return to Alysra
 				sourceQuest = 25321,	-- Twilight Captivity
@@ -1763,6 +1773,20 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 				altQuests = { 25412 },	-- The Name Never Spoken
 				qg = 39933,	-- Tyrus Blackhorn
 				coord = { 22.2, 44.8, MOUNT_HYJAL },
+				groups = {
+					objective(1, {	-- 0/1 Northern Firestone Examined
+						provider = { "o", 202765 },	-- Northern Firestone
+						coord = { 9.7, 36.5, MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Central Firestone Examined
+						provider = { "o", 202764 },	-- Central Firestone
+						coord = { 11.7, 41.5, MOUNT_HYJAL },
+					}),
+					objective(3, {	-- 0/1 Southern Firestone Examined
+						provider = { "o", 202763 },	-- Southern Firestone
+						coord = { 14.3, 45.3, MOUNT_HYJAL },
+					}),
+				},
 			}),
 			q(25464, {	-- The Return of Baron Geddon
 				sourceQuest = 25323,	-- Flamebreaker
@@ -1904,6 +1928,11 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 				sourceQuest = 25923,	-- Finish Nemesis
 				qg = 41498,	-- Garunda Mountainpeak
 				coord = { 64.2, 53.5, MOUNT_HYJAL },
+				groups = {
+					objective(1, {	-- 0/1 Totem of Tortolla
+						provider = { "i", 56207 },	-- Totem of Tortolla
+					}),
+				},
 			}),
 			q(25223, {	-- Trial By Fire
 				sourceQuest = 25276,	-- Your New Identity
@@ -2061,6 +2090,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 				sourceQuest = 25274,	-- Signed in Blood
 				qg = 39621,	-- Elementalist Ortell
 				coord = { 71.9, 58.0, MOUNT_HYJAL },
+				qi = 52693,	-- Forged Recruitment Papers (PQI!)
 			}),
 		}),
 		petbattles({
@@ -2072,6 +2102,12 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 					q(31972, {	-- Brok
 						sourceAchievement = 7525,	-- Taming Cataclysm
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Brok
+								provider = { "n", 66819 },	-- Brok <Master Pet Tamer>
+								coord = { 61.4, 32.8, MOUNT_HYJAL },
+							}),
+						},
 					}),
 				},
 			}),
