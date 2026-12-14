@@ -769,6 +769,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 						providers = {
 							{ "n", 212252 },	-- Harvest Golem V000-A
 							{ "n", 228287 },	-- Sebastian Jurgens <Mad Doctor>
+							{ "n", 228771 },	-- Electromantic Resonance Transducer
 							{ "i", 276782 },	-- Distant Communication Device
 						},
 						coord = { 53.5, 39.9, MAP.WESTFALL },
