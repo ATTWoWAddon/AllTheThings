@@ -1,130 +1,54 @@
-###############################################################################
-# Set default behavior to automatically normalize line endings.
-###############################################################################
+# Repository-wide text and line-ending defaults
 * text=auto
 
-# Script, YAML and pattern file line endings
+# Windows batch and shell scripts
 *.bat text eol=crlf
 *.sh text eol=lf
+
+# JavaScript and CommonJS
 *.js text eol=lf
 *.cjs text eol=lf
+
+# YAML and regular expression files
 *.yaml text eol=lf
 *.yml text eol=lf
 *.regex text eol=lf
 
-# executable developer tooling
+# Git hook scripts override the preceding defaults.
 .githooks/* text eol=lf
-.contrib/db-sync/*.py text eol=lf
-.contrib/db-sync/*.cmd text eol=crlf
-# lua script
+
+# Lua falls back to CRLF. Maintained source and database paths specify their own format below.
 *.lua       text eol=crlf
-/AllTheThings.lua text eol=lf
-/lib/**/*.lua  text eol=lf
-/src/**/*.lua  text eol=lf
-/tests/*.lua     text eol=lf
-/locales/*.lua   text eol=lf
-# project config / tool config
+
+# Parser configurations and XML application/tool configurations
 *.config    text eol=crlf
 App.config text eol=lf
 app.config text eol=lf
 *.exe.config text eol=lf
 *.dll.config text eol=lf
-# WOW addon filelist
+
+# WoW addon manifests
 *.toc       text eol=crlf
-# C# project file
+
+# C# projects and source files
 *.csproj    text eol=lf
-# C# source code
 *.cs        text eol=lf
-# Text files
+
+# Plain text and legacy .text files
 *.text      text eol=crlf
 *.txt       text eol=lf
-# Preserve archived console output and the exact embedded license bytes.
-/.contrib/Harvesters/DBs/Compared_*.txt -text !eol
-/.contrib/src/MiniJSON/MiniJSON-LICENSE.txt -text !eol
-# XML documents and MSBuild files
+
+# XML and MSBuild formats
 *.xml       text eol=lf
 *.props     text eol=lf
 *.targets   text eol=lf
 *.resx      text eol=lf
 *.settings  text eol=lf
-###############################################################################
-# Set default behavior for command prompt diff.
-#
-# This is need for earlier builds of msysgit that does not have it on by
-# default for csharp files.
-# Note: This is only used by command line
-###############################################################################
-#*.cs     diff=csharp
-###############################################################################
-# Set the merge driver for project and solution files
-#
-# Merging from the command prompt will add diff markers to the files if there
-# are conflicts (Merging from VS is not affected by the settings below, in VS
-# the diff markers are never inserted). Diff markers may cause the following
-# file extensions to fail to load in VS. An alternative would be to treat
-# these files as binary and thus will always conflict and require user
-# intervention with every merge. To do so, just uncomment the entries below
-###############################################################################
-#*.sln       merge=binary
-#*.csproj    merge=binary
-#*.vbproj    merge=binary
-#*.vcxproj   merge=binary
-#*.vcproj    merge=binary
-#*.dbproj    merge=binary
-#*.fsproj    merge=binary
-#*.lsproj    merge=binary
-#*.wixproj   merge=binary
-#*.modelproj merge=binary
-#*.sqlproj   merge=binary
-#*.wwaproj   merge=binary
-###############################################################################
-# behavior for image files
-#
-# image files are treated as binary by default.
-###############################################################################
-#*.jpg   binary
-#*.png   binary
-#*.gif   binary
-###############################################################################
-# diff behavior for common document formats
-#
-# Convert binary document formats to text before diffing them. This feature
-# is only available from the command line. Turn it on by uncommenting the
-# entries below.
-###############################################################################
-#*.doc   diff=astextplain
-#*.DOC   diff=astextplain
-#*.docx  diff=astextplain
-#*.DOCX  diff=astextplain
-#*.dot   diff=astextplain
-#*.DOT   diff=astextplain
-#*.pdf   diff=astextplain
-#*.PDF   diff=astextplain
-#*.rtf   diff=astextplain
-#*.RTF   diff=astextplain
-###############################################################################
-# used to remove files from deployment using `git archive`
-###############################################################################
-.editorconfig export-ignore
-.gitattributes export-ignore
-.gitignore export-ignore
-.pkgmeta export-ignore
-.pre-commit-config.yaml export-ignore
-_config.yml export-ignore
-setup.cfg export-ignore
-contrib export-ignore
-.contrib export-ignore
-.github export-ignore
-tests export-ignore
-docs export-ignore
-###############################################################################
-# using for Git LFS (Large File Storage)
-###############################################################################
 
-###############################################################################
-# Binary assets
-###############################################################################
+# Assets override the preceding text defaults. Later file-type rules retain their precedence.
 /assets/** binary
+
+# Binary resource and tool formats
 *.blp binary
 *.ogg binary
 *.wav binary
@@ -134,9 +58,32 @@ docs export-ignore
 *.exe binary
 *.so binary
 
-# VS solution files
+# Visual Studio solutions
 *.sln       text eol=crlf
 *.slnx      text eol=lf
+
+# Markdown documentation
+*.md text eol=lf
+
+# Windows PowerShell 5.1 scripts
+*.ps1 text eol=lf
+
+# Path and file overrides
+
+# Database sync scripts
+.contrib/db-sync/*.py text eol=lf
+.contrib/db-sync/*.cmd text eol=crlf
+
+# Runtime Lua, tests and locales use LF.
+/AllTheThings.lua text eol=lf
+/lib/**/*.lua  text eol=lf
+/src/**/*.lua  text eol=lf
+/tests/*.lua     text eol=lf
+/locales/*.lua   text eol=lf
+
+# Preserve archived console output and the exact embedded license bytes.
+/.contrib/Harvesters/DBs/Compared_*.txt -text !eol
+/.contrib/src/MiniJSON/MiniJSON-LICENSE.txt -text !eol
 
 ###############################################################################
 # Root-level files
@@ -150,14 +97,9 @@ docs export-ignore
 /LICENSE text eol=lf
 /setup.cfg text eol=lf
 
-# Markdown documentation
-*.md text eol=lf
-
 # VS Code workspace configuration
 /.vscode/*.json text eol=lf
 
-# Windows PowerShell 5.1 scripts
-*.ps1 text eol=lf
 # Parser test sources
 /.contrib/src/Parser/tests/*.cs text eol=lf
 # Preserve native third-party and generated C# line endings
@@ -236,3 +178,77 @@ MiniJSON.cs text eol=crlf
 /.contrib/Harvesters/classicItemIDs.json text eol=lf
 /.contrib/.tools/*.deps.json text eol=lf
 /.contrib/.tools/*.runtimeconfig.json text eol=lf
+
+###############################################################################
+# Set default behavior for command prompt diff.
+#
+# This is need for earlier builds of msysgit that does not have it on by
+# default for csharp files.
+# Note: This is only used by command line
+###############################################################################
+#*.cs     diff=csharp
+###############################################################################
+# Set the merge driver for project and solution files
+#
+# Merging from the command prompt will add diff markers to the files if there
+# are conflicts (Merging from VS is not affected by the settings below, in VS
+# the diff markers are never inserted). Diff markers may cause the following
+# file extensions to fail to load in VS. An alternative would be to treat
+# these files as binary and thus will always conflict and require user
+# intervention with every merge. To do so, just uncomment the entries below
+###############################################################################
+#*.sln       merge=binary
+#*.csproj    merge=binary
+#*.vbproj    merge=binary
+#*.vcxproj   merge=binary
+#*.vcproj    merge=binary
+#*.dbproj    merge=binary
+#*.fsproj    merge=binary
+#*.lsproj    merge=binary
+#*.wixproj   merge=binary
+#*.modelproj merge=binary
+#*.sqlproj   merge=binary
+#*.wwaproj   merge=binary
+###############################################################################
+# behavior for image files
+#
+# image files are treated as binary by default.
+###############################################################################
+#*.jpg   binary
+#*.png   binary
+#*.gif   binary
+###############################################################################
+# diff behavior for common document formats
+#
+# Convert binary document formats to text before diffing them. This feature
+# is only available from the command line. Turn it on by uncommenting the
+# entries below.
+###############################################################################
+#*.doc   diff=astextplain
+#*.DOC   diff=astextplain
+#*.docx  diff=astextplain
+#*.DOCX  diff=astextplain
+#*.dot   diff=astextplain
+#*.DOT   diff=astextplain
+#*.pdf   diff=astextplain
+#*.PDF   diff=astextplain
+#*.rtf   diff=astextplain
+#*.RTF   diff=astextplain
+###############################################################################
+# used to remove files from deployment using `git archive`
+###############################################################################
+.editorconfig export-ignore
+.gitattributes export-ignore
+.gitignore export-ignore
+.pkgmeta export-ignore
+.pre-commit-config.yaml export-ignore
+_config.yml export-ignore
+setup.cfg export-ignore
+contrib export-ignore
+.contrib export-ignore
+.github export-ignore
+tests export-ignore
+docs export-ignore
+###############################################################################
+# using for Git LFS (Large File Storage)
+###############################################################################
