@@ -601,6 +601,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "血色軍需品",
 		},
 	},
+[410897] = {
+		readable = "Gilneas Gate",
+		model = 310495,
+		text = {
+			en = "Gilneas Gate",
+		},
+	},
 [410994] = {
 		readable = "Map of Shadowfang Keep Security",
 		model = 311986,
