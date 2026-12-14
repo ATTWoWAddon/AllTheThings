@@ -126,6 +126,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						q(31934, {	-- Gutretch
 							sourceAchievement = 6605,	-- Taming Northrend
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Defeat Gutretch
+									provider = { "n", 66639 },	-- Gutretch <Master Pet Tamer>
+									coord = { 13.2, 66.8, ZULDRAK },
+								}),
+							},
 						}),
 					},
 				}),
@@ -141,6 +147,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28284,	-- Specialist Cogwheel
 					coord = { 58.2, 72.0, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/5 Plague Sprayers webbed and destroyed
+							provider = { "i", 38515 },	-- Tangled Skein Thrower
+						}),
 						i(39806),	-- Blade of Diligence
 						i(39822),	-- Knife of the Dutybound
 						i(39824),	-- Cleaver of Diligence
@@ -154,7 +163,17 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28561,	-- Spirit of Rhunok
 					coord = { 53.4, 39.0, ZULDRAK },
 					groups = {
-						i(38696),	-- Tormentor's Incense (QI!)
+						objective(1, {	-- 0/1 Tormentor's Incense
+							provider = { "i", 38696 },	-- Tormentor's Incense
+							crs = {
+								28417,	-- Priest of Rhunok
+								28575,	-- Rhunok's Tormentor
+							},
+						}),
+						objective(2, {	-- 0/1 Rhunok slain
+							provider = { "n", 28416 },	-- Rhunok
+							coord = { 53.4, 34.6, ZULDRAK },
+						}),
 						--
 						i(39789),	-- Bloodbinder's Shoulderpads
 						i(39858),	-- Drape of the Bloodletter
@@ -171,6 +190,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28056,	-- Sergeant Stackhammer
 					coord = { 40.4, 48.1, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/10 Argent Soldiers told to report back to the sergeant
+							provider = { "n", 28041 },	-- Argent Soldier
+							coord = { 40.4, 46.8, ZULDRAK },
+						}),
 						i(39771),	-- Embattled Legwraps
 						i(39834),	-- Embattled Jerkin
 						i(39780),	-- Valiant Belt of Battle
@@ -190,11 +213,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 28518,	-- Stefan Vadu
 					coord = { 14.1, 73.8, ZULDRAK },
-					qis = {
-						40425,	-- Drakuru's Skull (QI!)
-						39664,	-- Scepter of Domination (PQI!)
-					},
+					qi = 39664,	-- Scepter of Domination (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Drakuru's Skull
+							provider = { "i", 40425 },	-- Drakuru's Skull
+						}),
+						objective(2, {	-- 0/1 Drakuru's Last Wish
+							provider = { "i", 43059 },	-- Drakuru's Last Wish
+						}),
+						objective(3, {	-- 0/1 Ensorcelled Choker
+							provider = { "i", 38699 },	-- Ensorcelled Choker
+						}),
+						objective(4, {	-- 0/1 Stefan's Horn
+							provider = { "i", 41390 },	-- Stefan's Horn
+						}),
 						i(39655),	-- Betrayer's Choker
 						i(39653),	-- Choker of Betrayal
 						i(39652),	-- Choker of the Betrayer
@@ -205,34 +237,79 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					provider = { "o", 190535 },	-- Zim'Abwa
 					coord = { 36.7, 72.6, ZULDRAK },
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/10 Drakkari Offerings
+							provider = { "i", 38551 },	-- Drakkari Offerings
+						}),
+					},
 				}),
 				q(12656, {	-- Blessing of Zim'Rhuk
 					sourceQuest = 12655,	-- The Blessing of Zim'Rhuk
 					provider = { "o", 190657 },	-- Zim'Rhuk
 					coord = { 59.2, 44.7, ZULDRAK },
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/10 Drakkari Offerings
+							provider = { "i", 38551 },	-- Drakkari Offerings
+						}),
+					},
 				}),
 				q(12618, {	-- Blessing of Zim'Torga
 					sourceQuest = 12615,	-- The Blessing of Zim'Torga
 					provider = { "o", 190602 },	-- Zim'Torga
 					coord = { 59.4, 57.2, ZULDRAK },
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/10 Drakkari Offerings
+							provider = { "i", 38551 },	-- Drakkari Offerings
+						}),
+					},
 				}),
 				q(12684, {	-- Blood of a Dead God
 					sourceQuest = 12675,	-- One Last Thing
 					qg = 28401,	-- Har'koa
 					coord = { 63.6, 70.3, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/7 Blood of Mam'toth
+							provider = { "i", 39167 },	-- Blood of Mam'toth
+							coord = { 74.8, 48.4, ZULDRAK },
+							cr = 28779,	-- Blood of Mam'toth
+						}),
+					},
 				}),
 				q(12627, {	-- Breaking Through Jin'Alai
 					sourceQuest = 12623,	-- To the Witch Doctor
 					qg = 28479,	-- Witch Doctor Khufu
 					coord = { 59.5, 58.0, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/1 Blue Cauldron disturbed
+							provider = { "o", 190618 },	-- Blue Cauldron
+							coord = { 57.2, 65.2, ZULDRAK },
+						}),
+						objective(2, {	-- 0/1 Green Cauldron disturbed
+							provider = { "o", 190630 },	-- Green Cauldron
+							coord = { 55.8, 64.3, ZULDRAK },
+						}),
+						objective(3, {	-- 0/1 Purple Cauldron disturbed
+							provider = { "o", 190619 },	-- Purple Cauldron
+							coord = { 57.7, 61.8, ZULDRAK },
+						}),
+						objective(4, {	-- 0/1 Red Cauldron disturbed
+							provider = { "o", 190620 },	-- Red Cauldron
+							coord = { 58.7, 62.6, ZULDRAK },
+						}),
+					},
 				}),
 				q(12662, {	-- Bringing Down Heb'Jin
 					sourceQuest = 12640,	-- Sealing the Rifts
 					qg = 28480,	-- Element-Tamer Dagoda
 					coord = { 59.3, 56.4, ZULDRAK },
+					qi = 39041,	-- Bat Net (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Heb'Jin slain
+							provider = { "n", 28636 },	-- Heb'Jin
+							coord = { 64.4, 52.2, ZULDRAK },
+						}),
 						i(39777),	-- Band of Misty Mojo
 						i(39836),	-- Supple Mantle of the Bloodletter
 						i(39788),	-- Leggings of the Ritual
@@ -243,8 +320,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12628,	-- To Speak With Har'koa
 					qg = 28401,	-- Har'koa
 					coord = { 63.6, 70.3, ZULDRAK },
+					qi = 38676,	-- Whisker of Har'koa (PQI!)
 					groups = {
-						i(38676),	-- Whisker of Har'koa (PQI!)
+						objective(1, {	-- 0/7 Cursed Offspring of Har'koa resurrected
+							provider = { "n", 28526 },	-- Released Offspring of Har'koa
+						}),
 						--
 						i(39787),	-- Soothsayer's Handwraps
 						i(39856),	-- Bloodletter's Pants
@@ -257,6 +337,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28045,	-- Captain Arnath
 					coord = { 35.6, 52.2, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/7 Unblemished Bat Wing
+							provider = { "i", 38620 },	-- Unblemished Bat Wing
+							crs = {
+								28221,	-- Trapdoor Crawler
+								28233,	-- Zul'Drak Bat
+							},
+						}),
 						i(39804),	-- Braided Bat Sinew
 						i(39867),	-- Bat Fur Mitts
 						i(39854),	-- Huntsman's Jerkin
@@ -269,11 +356,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28518,	-- Stefan Vadu
 					coord = { 14.1, 73.8, ZULDRAK },
 					qi = 38678,	-- Unliving Choker (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Choker's purpose exposed
+							provider = { "i", 38680 },	-- Writhing Choker
+						}),
+					},
 				}),
 				q(12606, {	-- Cocooned!
 					sourceQuest = 12598,	-- Throwing Down
 					qg = 28044,	-- Captain Rupert
 					coord = { 58.0, 72.4, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/3 Freed Captive Footmen
+							provider = { "n", 28415 },	-- Captive Footman
+							coord = { 55.6, 71.8, ZULDRAK },
+						}),
+					},
 				}),
 				q(12604, {	-- Congratulations!
 					description = "Complete Troll Patrol within 20 minutes to access.",
@@ -297,8 +395,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12729,	-- The Gods Have Spoken
 					qg = 28401,	-- Har'koa
 					coord = { 60.2, 57.7, ZULDRAK },
+					qi = 39566,	-- Prophet of Akali Convocation (PQI!)
 					groups = {
-						i(39566),	-- Prophet of Akali Convocation (PQI!)
+						objective(1, {	-- 0/1 Prophet of Akali summoned and defeated
+							provider = { "n", 29028 },	-- Prophet of Akali
+							coord = { 77.6, 36.6, ZULDRAK },
+						}),
 						--
 						i(41890),	-- Robe of the Conquered Prophet
 						i(41891),	-- Intricate Zandalari Tunic
@@ -311,9 +413,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28284,	-- Specialist Cogwheel
 					coord = { 58.2, 72.0, ZULDRAK },
 					groups = {
-						o(190537, {	-- Crashed Plague Sprayer
+						objective(1, {	-- 0/1 Plague Sprayer Parts
+							providers = {
+								{ "i", 38560 },	-- Plague Sprayer Parts
+								{ "o", 190537 },	-- Crashed Plague Sprayer
+							},
 							coord = { 49.0, 75.6, ZULDRAK },
-							groups = { i(38560) },	-- Plague Sprayer Parts (QI!)
 						}),
 					},
 				}),
@@ -323,12 +428,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28043,	-- Captain Grondel
 					coord = { 48.1, 63.8, ZULDRAK },
 					groups = {
-						o_repeated({	-- Dead Thornwood
-							groups = {
-								i(38563),	-- Dead Thornwood (QI!)
-								o(190541),	-- Dead Thornwood
-								o(190542),	-- Dead Thornwood
-								o(190543),	-- Dead Thornwood
+						objective(1, {	-- 0/20 Dead Thornwood
+							providers = {
+								{ "i", 38563 },	-- Dead Thornwood
+								{ "o", 190541 },	-- Dead Thornwood
+								{ "o", 190542 },	-- Dead Thornwood
+								{ "o", 190543 },	-- Dead Thornwood
 							},
 						}),
 					},
@@ -353,17 +458,40 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12598,	-- Throwing Down
 					qg = 28283,	-- Sergeant Moonshard
 					coord = { 58.0, 72.0, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/8 Hath'ar Necromagus slain
+							provider = { "n", 28257 },	-- Hath'ar Necromagus
+							coord = { 60.4, 79.0, ZULDRAK },
+						}),
+					},
 				}),
 				q(12503, {	-- Defend the Stand	-- aa
 					sourceQuest = 12795,	-- Taking a Stand
 					qg = 28059,	-- Commander Falstaav
 					coord = { 39.4, 66.9, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/10 Scourge at The Argent Stand destroyed
+							providers = {
+								{ "n", 28022 },	-- Carrion Eater
+								{ "n", 28026 },	-- Rampaging Geist
+								{ "n", 28162 },	-- Drakkari Corpse
+								{ "n", 28669 },	-- Flying Fiend
+								{ "n", 28023 },	-- Rotting Abomination
+								{ "n", 28159 },	-- Scourgeheart Drakkari
+								{ "n", 28246 },	-- Sky Terror
+							},
+						}),
+					},
 				}),
 				q(12710, {	-- Disclosure
 					sourceQuest = 12690,	-- Fuel for the Fire
 					qg = 28503,	-- Overlord Drakuru
 					coord = { 27.0, 46.1, ZULDRAK },
-					qi = 39319,	-- Scepter of Domination (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Drakuru's upper chamber explored
+							provider = { "i", 39319 },	-- Scepter of Domination
+						}),
+					},
 				}),
 				q(12648, {	-- Dressing Down
 					sourceQuest = 12629,	-- You Can Run, But You Can't Hide
@@ -371,15 +499,36 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28518,	-- Stefan Vadu
 					coord = { 14.1, 73.8, ZULDRAK },
 					qi = 38699,	-- Ensorcelled Choker (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Bitter Plasma
+							provider = { "i", 38698 },	-- Bitter Plasma
+						}),
+					},
 				}),
 				q(13556, {	-- Eggs for Dubra'Jin
 					qg = 33025,	-- Ha'wana
 					coord = { 69.9, 20.9, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/12 Gundrak Raptor Egg
+							providers = {
+								{ "i", 44921 },	-- Gundrak Raptor Egg
+								{ "o", 194126 },	-- Gundrak Raptor Egg
+							},
+							coord = { 74.6, 17.1, ZULDRAK },
+							cr = 29334,	-- Gundrak Raptor
+						}),
+					},
 				}),
 				q(12708, {	-- Enchanted Tiki Warriors
 					sourceQuest = 12685,	-- You Reap What You Sow
 					qg = 28480,	-- Element-Tamer Dagoda
 					coord = { 59.3, 56.4, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/12 Enchanted Tiki Warriors destroyed
+							provider = { "n", 28882 },	-- Enchanted Tiki Warrior
+							coord = { 66.0, 33.6, ZULDRAK },
+						}),
+					},
 				}),
 				q(12652, {	-- Feedin' Da Goolz
 					description = "Must be on |cFFFFD700Suit Up!|r or |cFFFFD700Dressing Down|r to see this quest.\n\nWARNING: Once you complete |cFFFFD700Betrayal|r this quest will become unavailable forever!",
@@ -387,8 +536,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					altQuests = { 12713 },	-- Betrayal
 					qg = 28589,	-- Gristlegut
 					coord = { 19.8, 75.4, ZULDRAK },
-					qi = 38701,	-- Bowels and Brains Bowl (PQI!)
 					groups = {
+						objective(1, {	-- 0/10 Decaying Ghouls Fed
+							provider = { "i", 38701 },	-- Bowels and Brains Bowl
+						}),
 						i(39812),	-- Soiled Trousers
 						i(39876),	-- Aged Abomination Tripe
 						i(39880),	-- Redigested Mail Scraps
@@ -410,23 +561,57 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12677,	-- Hazardous Materials
 					qg = 28503,	-- Overlord Drakuru
 					coord = { 27.0, 46.1, ZULDRAK },
-					qi = 39238,	-- Scepter of Command
+					groups = {
+						objective(1, {	-- 0/60 Drakkari Skullcrushers Slain
+							provider = { "i", 39238 },	-- Scepter of Command
+						}),
+						objective(2, {	-- 0/3 Drakkari Chieftain Lured
+							provider = { "n", 28873 },	-- Drakkari Chieftain
+							coord = { 33.0, 38.4, ZULDRAK },
+						}),
+					},
 				}),
 				q(12527, {	-- Gluttonous Lurkers
 					sourceQuest = 12510,	-- Precious Elemental Fluids
 					qg = 28204,	-- Apprentice Pestlepot
 					coord = { 41.3, 65.1, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/5 Basilisk Crystals
+							provider = { "i", 38382 },	-- Basilisk Crystals
+						}),
+						objective(2, {	-- 0/25 Zul'Drak Rat
+							provider = { "i", 38380 },	-- Zul'Drak Rat
+						}),
+					},
 				}),
 				q(12914, {	-- Gymer's Salvation
 					sourceQuest = 12912,	-- A Great Storm Approaches
 					qg = 29688,	-- Engineer Reed
 					coord = { 25.2, 63.8, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/6 Banshee Essence
+							provider = { "i", 41504 },	-- Banshee Essence
+							coord = { 25.2, 63.8, ZULDRAK },
+							cr = 29646,	-- Banshee Soulclaimer
+						}),
+						objective(2, {	-- 0/6 Diatomaceous Earth
+							provider = { "i", 41503 },	-- Diatomaceous Earth
+							crs = {
+								28519,	-- Withered Troll
+								29436,	-- Icetouched Earthrager
+							},
+						}),
+					},
 				}),
 				q(12677, {	-- Hazardous Materials
 					sourceQuest = 12669,	-- So Far, So Bad
 					qg = 28518,	-- Stefan Vadu
 					coord = { 14.1, 73.8, ZULDRAK },
-					qi = 39159,	-- Harvested Blight Crystal (QI!)
+					groups = {
+						objective(2, {	-- 0/5 Harvested Blight Crystal
+							provider = { "i", 39159 },	-- Harvested Blight Crystal
+						}),
+					},
 				}),
 				q(12674, {	-- Hell Hath a Fury
 					sourceQuest = 12668,	-- Foundation for Revenge
@@ -449,6 +634,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28527,	-- Chronicler To'kini
 					coord = { 59.9, 57.9, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/12 Zol'Maz Stronghold Cache
+							provider = { "i", 39301 },	-- Zol'Maz Stronghold Cache
+						}),
+						objective(2, {	-- 0/3 Tiki Hex Remover
+							provider = { "i", 39305 },	-- Tiki Hex Remover
+							crs = {
+								28882,	-- Enchanted Tiki Warrior
+								28918,	-- Drek'Maz <Warlord Zol'Maz's Son>
+							},
+						}),
 						i(39797),	-- Bloodbinder's Hood
 						i(39863),	-- Supple Vest of the Bloodbinder
 						i(39848),	-- Neckcharm of the Bloodletter
@@ -477,8 +672,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 28518,	-- Stefan Vadu
 					coord = { 14.1, 73.8, ZULDRAK },
-					qi = 41390,	-- Stefan's Horn (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Overlord Drakuru's task complete
+							provider = { "i", 41390 },	-- Stefan's Horn
+						}),
 						i(39809),	-- Sandals of Spying
 						i(39869),	-- Double-Agent's Wristwraps
 						i(39866),	-- Gauntlets of the Secret Agent
@@ -491,7 +688,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12661,	-- Infiltrating Voltarus
 					qg = 28503,	-- Overlord Drakuru
 					coord = { 27.0, 46.1, ZULDRAK },
-					qi = 39157,	-- Scepter of Suggestion (PQI!)
+					groups = {
+						objective(1, {	-- 0/7 Blight Crystals collected
+							provider = { "i", 39157 },	-- Scepter of Suggestion
+						}),
+					},
 				}),
 				q(13099, {	-- Just Checkin'
 					qg = 28527,	-- Chronicler To'kini
@@ -507,6 +708,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12884,	-- The Ebon Watch
 					qg = 28518,	-- Stefan Vadu
 					coord = { 14.1, 73.8, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/10 Hair Samples Collected
+							provider = { "i", 38659 },	-- Stefan's Steel Toed Boot
+						}),
+					},
 				}),
 				q(12557, {	-- Lab Work
 					description = "Must be on |cFFFFD700Pa'Troll|r to see this quest.",
@@ -526,7 +732,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(12512, {	-- Leave No One Behind	-- aa
 					qg = 28125,	-- Dr. Rogers
 					coord = { 58.6, 72.4, ZULDRAK },
+					qi = 38330,	-- Crusader's Bandage (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Saved Crusader Jonathan
+							provider = { "n", 28136 },	-- Crusader Jonathan
+							coord = { 50.6, 69.8, ZULDRAK },
+						}),
+						objective(2, {	-- 0/1 Saved Crusader Lamoof
+							provider = { "n", 28142 },	-- Crusader Lamoof
+							coord = { 53.6, 75.0, ZULDRAK },
+						}),
+						objective(3, {	-- 0/1 Saved Crusader Josephine
+							provider = { "n", 28148 },	-- Crusader Josephine
+							coord = { 49.4, 74.6, ZULDRAK },
+						}),
 						i(39807),	-- Rescuer's Cloak
 						i(39868),	-- Ravager's Skullcap
 						i(39857),	-- Rescuer's Binding
@@ -537,17 +756,41 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12894,	-- Crusader Forward Camp
 					qg = 29455,	-- Gerk
 					coord = { 17.6, 57.5, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/15 Vargul slain
+							providers = {
+								{ "n", 29449 },	-- Vargul Deathwaker
+								{ "n", 29451 },	-- Vargul Slayer
+								{ "n", 29450 },	-- Vargul Runelord
+							},
+							coords = {
+								{ 17.6, 57.6, ZULDRAK },
+								{ 15.6, 61.0, ZULDRAK },
+								{ 16.8, 58.4, ZULDRAK },
+							},
+						}),
+					},
 				}),
 				q(12901, {	-- Making Something Out Of Nothing
 					sourceQuest = 12894,	-- Crusader Forward Camp
 					qg = 29688,	-- Engineer Reed
 					coord = { 25.2, 63.8, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/10 Scourge Scrap Metal
+							provider = { "i", 41399 },	-- Scourge Scrap Metal
+						}),
+					},
 				}),
 				q(12554, {	-- Malas the Corrupter
 					sourceQuest = 12552,	-- Death to the Necromagi
 					qg = 28283,	-- Sergeant Moonshard
 					coord = { 58.0, 72.0, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/1 Head of the Corrupter
+							provider = { "i", 38521 },	-- Head of the Corrupter
+							coord = { 61.0, 77.6, ZULDRAK },
+							cr = 28255,	-- Malas the Corrupter
+						}),
 						i(43160),	-- Leggings of Fastidious Decapitation
 						i(43161),	-- Legguards of Solemn Revenge
 						i(43162),	-- Ceremonial Pike Leggings
@@ -558,49 +801,103 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12505,	-- New Orders for Sergeant Stackhammer
 					qg = 28099,	-- Corporal Maga
 					coord = { 40.3, 48.2, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/10 Followers of Sseratus slain
+							providers = {
+								{ "n", 28034 },	-- Drakkari Snake Handler
+								{ "n", 28035 },	-- Priest of Sseratus
+								{ "n", 28036 },	-- Champion of Sseratus
+							},
+							coords = {
+								{ 42.4, 44.6, ZULDRAK },
+								{ 41.4, 43.8, ZULDRAK },
+								{ 40.4, 47.0, ZULDRAK },
+							},
+						}),
+					},
 				}),
 				q(12514, {	-- Mushroom Mixer
 					sourceQuest = 12510,	-- Precious Elemental Fluids
 					qg = 28062,	-- Hexxer Ubungo
 					coord = { 40.5, 65.6, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/10 Muddlecap Fungus
+							provider = { "i", 38326 },	-- Muddlecap Fungus
+						}),
+					},
 				}),
 				q(12646, {	-- My Prophet, My Enemy
 					sourceQuest = 12642,	-- Spirit of Rhunok
 					qg = 28561,	-- Spirit of Rhunok
 					coord = { 53.4, 39.0, ZULDRAK },
-					groups = { i(38695) },	-- Arctic Bear God Mojo (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Arctic Bear God Mojo
+							provider = { "i", 38695 },	-- Arctic Bear God Mojo
+							coord = { 54.0, 47.2, ZULDRAK },
+							cr = 28442,	-- Prophet of Rhunok
+						}),
+					},
 				}),
 				q(12637, {	-- Near Miss
 					sourceQuest = 12631,	-- An Invitation, of Sorts...
 					altQuests = { 12638 },	-- Close Call
 					qg = 28518,	-- Stefan Vadu
 					coord = { 14.1, 73.8, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/1 Choker's Purpose Exposed
+							provider = { "i", 38678 },	-- Unliving Choker
+						}),
+					},
 				}),
 				q(12505, {	-- New Orders for Sergeant Stackhammer
 					sourceQuest = 12740,	-- Parachutes for the Argent Crusade
 					qg = 28039,	-- Commander Kunz
 					coord = { 40.2, 66.6, ZULDRAK },
+					qi = 38319,	-- New Deployment Orders (PQI!)
 				}),
 				q(12675, {	-- One Last Thing
 					sourceQuest = 12674,	-- Hell Hath a Fury
 					qg = 28030,	-- Quetz'lun's Spirit
 					coord = { 75.3, 58.6, ZULDRAK },
+					qi = 39166,	-- Underworld Power Fragments (PQI!)
 				}),
 				q(12883, {	-- Orders From Drakuru
 					sourceQuest = 12902,	-- In Search Of Answers
 					provider = { "o", 191766 },	-- Orders From Drakuru
 					coord = { 34.9, 83.9, ZULDRAK },
+					qi = 41262,	-- Orders From Drakuru (PQI!)
 				}),
 				q(12916, {	-- Our Only Hope
 					sourceQuest = 12914,	-- Gymer's Salvation
 					qg = 29688,	-- Engineer Reed
 					coord = { 25.2, 63.8, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/1 Scourge Enclosure Blown Up
+							provider = { "i", 41507 },	-- Jumbo Seaforium Charge
+						}),
+					},
 				}),
 				q(12596, {	-- Pa'Troll
 					sourceQuest = 12740,	-- Parachutes for the Argent Crusade
 					qg = 28039,	-- Commander Kunz
 					coord = { 40.2, 66.6, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/1 Captain Brandon's Task
+							provider = { "n", 28042 },	-- Captain Brandon
+							coord = { 48.8, 78.8, ZULDRAK },
+						}),
+						objective(2, {	-- 0/1 Captain Rupert's Task
+							provider = { "n", 28044 },	-- Captain Rupert
+							coord = { 58.0, 72.4, ZULDRAK },
+						}),
+						objective(3, {	-- 0/1 Captain Grondel's Task
+							provider = { "n", 28043 },	-- Captain Grondel
+							coord = { 48.0, 63.8, ZULDRAK },
+						}),
+						objective(4, {	-- 0/1 Alchemist Finklestein's Task
+							provider = { "n", 28205 },	-- Alchemist Finklestein
+							coord = { 35.0, 52.0, ZULDRAK },
+						}),
 						i(39800),	-- Pantaloons of the Dutybound
 						i(39864),	-- Belt of Service
 						i(39850),	-- Wristguards of Service
@@ -612,6 +909,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28059,	-- Commander Falstaav
 					coord = { 39.4, 66.9, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/10 Argent forces equipped with a parachute
+							provider = { "i", 39615 },	-- Crusader Parachute
+						}),
 						i(39779),	-- Crusader's Ripcord
 						i(39840),	-- Rescuer's Ripcord
 						i(39799),	-- Rescuer's Chestguard
@@ -623,12 +923,37 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12635,	-- Relics of the Snow Leopard Goddess
 					qg = 28527,	-- Chronicler To'kini
 					coord = { 59.9, 57.9, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/7 Rhunokian Artifact
+							provider = { "i", 38700 },	-- Rhunokian Artifact
+							crs = {
+								28417,	-- Priest of Rhunok
+								28418,	-- Drakkari Bear Trapper
+								28575,	-- Rhunok's Tormentor
+							},
+						}),
+					},
 				}),
 				q(12510, {	-- Precious Elemental Fluids
 					sourceQuest = 12507,	-- Strange Mojo
 					qg = 28062,	-- Hexxer Ubungo
 					coord = { 40.5, 65.6, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/3 Precious Elemental Fluids
+							provider = { "i", 38325 },	-- Precious Elemental Fluids
+							coord = { 43.4, 76.6, ZULDRAK },
+							cr = 28118,	-- Watery Lord
+						}),
+						objective(2, {	-- 0/3 Water Elemental Link
+							provider = { "i", 38323 },	-- Water Elemental Link
+							crs = {
+								16570,	-- Crazed Water Spirit
+								28303,	-- Drakkari Water Binder
+							},
+						}),
+						objective(3, {	-- 0/1 Tether to the Plane of Water
+							provider = { "i", 38324 },	-- Tether to the Plane of Water
+						}),
 						i(39781),	-- Bloodbinder's Raiment
 						i(39842),	-- Bloodletter's Boots
 						i(39803),	-- Gauntlets of the Great Sacrifice
@@ -639,13 +964,27 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12665,	-- I Sense a Disturbance
 					qg = 28401,	-- Har'koa
 					coord = { 63.6, 70.3, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/8 Sacred Adornment
+							provider = { "i", 39150 },	-- Sacred Adornment
+							crs = {
+								28402,	-- Claw of Har'koa
+								28403,	-- Har'koan Subduer
+								28404,	-- Cursed Offspring of Har'koa
+							},
+						}),
+					},
 				}),
 				q(12584, {	-- Pure Evil
 					sourceQuest = 12552,	-- Death to the Necromagi
 					qg = 28044,	-- Captain Rupert
 					coord = { 58.0, 72.4, ZULDRAK },
 					groups = {
-						o(190540, {	-- Chunk of Saronite
+						objective(1, {	-- 0/10 Chunk of Saronite
+							providers = {
+								{ "i", 38562 },	-- Chunk of Saronite
+								{ "o", 190540 },	-- Chunk of Saronite
+							},
 							coords = {
 								{ 60.1, 78.9, ZULDRAK },
 								{ 60.3, 77.4, ZULDRAK },
@@ -658,7 +997,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 								{ 62.5, 79.1, ZULDRAK },
 								{ 62.6, 77.8, ZULDRAK },
 							},
-							groups = { i(38562) },	-- Chunk of Saronite (QI!)
 						}),
 						--
 						i(39773),	-- Soothsayer's Shoulderpads
@@ -684,6 +1022,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12627,	-- Breaking Through Jin'Alai
 					qg = 28527,	-- Chronicler To'kini
 					coord = { 59.9, 57.9, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/10 Har'koan Relic
+							provider = { "i", 38677 },	-- Har'koan Relic
+						}),
+					},
 				}),
 				q(12663, {	-- Reunited
 					description = "Must be on |cFFFFD700Infiltrating Voltarus|r to see this quest.",
@@ -698,6 +1041,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 14.1, 73.8, ZULDRAK },
 					qi = 39165,	-- Explosive Charges (PQI!)
 					groups = {
+						objective(4, {	-- 0/1 Scepter of Domination
+							provider = { "i", 39319 },	-- Scepter of Domination
+						}),
 						i(39811),	-- Badge of the Infiltrator
 						i(39873),	-- Skins of Subterfuge
 						i(39875),	-- Shoulderguards of Subterfuge
@@ -711,11 +1057,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 28484,	-- Scalper Ahunae
 					coord = { 59.1, 56.2, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/10 Heb'Drakkar trolls scalped
+							provider = { "i", 38731 },	-- Ahunae's Knife
+						}),
+					},
 				}),
 				q(12640, {	-- Sealing the Rifts
 					sourceQuest = 12622,	-- The Leaders at Jin'Alai
 					qg = 28484,	-- Scalper Ahunae
 					coord = { 59.1, 56.2, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/7 Elemental Rifts sealed
+							provider = { "n", 28452 },	-- Elemental Rift
+							coord = { 52.2, 52.0, ZULDRAK },
+						}),
+					},
 				}),
 				q(12667, {	-- Seek the Wind Serpent Goddess
 					sourceQuest = 12666,	-- Preparations for the Underworld
@@ -726,21 +1083,57 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12667,	-- Seek the Wind Serpent Goddess
 					qg = 28030,	-- Quetz'lun's Spirit
 					coord = { 75.3, 58.6, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/10 Underworld Power Fragment
+							provider = { "i", 39156 },	-- Underworld Power Fragment
+						}),
+					},
 				}),
 				q(12643, {	-- Silver Lining
 					sourceQuest = 12638,	-- Close Call
 					altQuests = { 12629 },	-- You Can Run, But You Can't Hide (Available if you DO NOT complete "Cleansing Drak'Tharon")
 					qg = 28518,	-- Stefan Vadu
 					coord = { 14.1, 73.8, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/5 Putrid Abomination Guts
+							provider = { "i", 38686 },	-- Putrid Abomination Guts
+							crs = {
+								28519,	-- Withered Troll
+								28564,	-- Putrid Abomination
+								28603,	-- Blightguard
+							},
+						}),
+						objective(2, {	-- 0/5 Gooey Ghoul Drool
+							provider = { "i", 38687 },	-- Gooey Ghoul Drool
+						}),
+					},
 				}),
 				q(12799, {	-- Siphoning the Spirits	-- aa
 					qg = 28045,	-- Captain Arnath
 					coord = { 35.6, 52.2, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/5 Ancient Ectoplasm
+							provider = { "i", 40066 },	-- Ancient Ectoplasm
+							crs = {
+								29129,	-- Lost Drakkari Spirit
+								29133,	-- Disturbed Soul
+							},
+						}),
+					},
 				}),
 				q(12553, {	-- Skimmer Spinnerets
 					sourceQuest = 12598,	-- Throwing Down
 					qg = 28284,	-- Specialist Cogwheel
 					coord = { 58.2, 72.0, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/5 Intact Skimmer Spinneret
+							provider = { "i", 38514 },	-- Intact Skimmer Spinneret
+							crs = {
+								28257,	-- Hath'ar Necromagus
+								28258,	-- Hath'ar Skimmer
+							},
+						}),
+					},
 				}),
 				q(12793, {	-- Smoke on the Horizon	-- completes along with 12763, 12770, 12789, 12792 (probably a breadcrumb)
 				}),
@@ -762,7 +1155,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28042,	-- Captain Brandon
 					coord = { 48.7, 78.8, ZULDRAK },
 					groups = {
-						o(190534, {	-- Mature Water-Poppy
+						objective(1, {	-- 0/5 Mature Water-Poppy
+							providers = {
+								{ "i", 38552 },	-- Mature Water-Poppy
+								{ "o", 190534 },	-- Mature Water-Poppy
+							},
 							coords = {
 								{ 40.8, 78.8, ZULDRAK },
 								{ 41.2, 77.4, ZULDRAK },
@@ -787,7 +1184,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 								{ 45.0, 80.0, ZULDRAK },
 								{ 45.5, 79.5, ZULDRAK },
 							},
-							groups = { i(38552) },	-- Mature Water-Poppy (QI!)
 						}),
 					},
 				}),
@@ -801,6 +1197,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28045,	-- Captain Arnath
 					coord = { 35.6, 52.2, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/7 Fresh Spider Ichor
+							provider = { "i", 38610 },	-- Fresh Spider Ichor
+							crs = {
+								28221,	-- Trapdoor Crawler
+								28233,	-- Zul'Drak Bat
+							},
+						}),
 						i(39865),	-- Knuckle of Victory
 						i(39852),	-- Victorious Spellblade
 						i(39853),	-- Thorny Bough of the Light
@@ -821,6 +1224,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					altQuests = { 12648 },	-- Dressing Down
 					qg = 28518,	-- Stefan Vadu
 					coord = { 14.1, 73.8, ZULDRAK },
+					qi = 38699,	-- Ensorcelled Choker (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Bitter Plasma
+							provider = { "i", 38698 },	-- Bitter Plasma
+						}),
+					},
 				}),
 				q(13549, {	-- Tails Up
 					sourceQuest = 12635,	-- Relics of the Snow Leopard Goddess
@@ -838,6 +1247,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29689,	-- Crusader MacKellar
 					coord = { 25.2, 63.9, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/1 Crusader Dargath found
+							provider = { "n", 29468 },	-- Crusader Dargath
+							coord = { 25.0, 51.6, ZULDRAK },
+						}),
+						objective(2, {	-- 0/1 Gerk found
+							provider = { "n", 29455 },	-- Gerk
+							coord = { 17.6, 57.6, ZULDRAK },
+						}),
+						objective(3, {	-- 0/1 Burr found
+							provider = { "n", 29454 },	-- Burr
+							coord = { 15.6, 59.4, ZULDRAK },
+						}),
 						i(39886),	-- Greenhealer's Gauntlets
 						i(39816),	-- Medic's Hood
 						i(39890),	-- Purifier's Pantaloons
@@ -879,16 +1300,31 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(12565, {	-- The Blessing of Zim'Abwa	-- aa
 					qg = 28062,	-- Hexxer Ubungo
 					coord = { 40.5, 65.6, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/10 Drakkari Offerings
+							provider = { "i", 38551 },	-- Drakkari Offerings
+						}),
+					},
 				}),
 				q(12655, {	-- The Blessing of Zim'Rhuk
 					sourceQuest = 12632,	-- But First My Offspring	-- TODO: verify
 					qg = 28479,	-- Witch Doctor Khufu
 					coord = { 59.5, 58.0, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/10 Drakkari Offerings
+							provider = { "i", 38551 },	-- Drakkari Offerings
+						}),
+					},
 				}),
 				q(12615, {	-- The Blessing of Zim'Torga
 					sourceQuest = 12516,	-- Too Much of a Good Thing
 					qg = 28479,	-- Witch Doctor Khufu
 					coord = { 59.5, 58.0, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/10 Drakkari Offerings
+							provider = { "i", 38551 },	-- Drakkari Offerings
+						}),
+					},
 				}),
 				q(12948, {	-- The Champion of Anguish
 					sourceQuest = 12936,	-- The Amphitheater of Anguish: Korrak the Bloodrager!
@@ -913,17 +1349,29 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12507,	-- Strange Mojo
 					qg = 28309,	-- Sub-Lieutenant Jax
 					coord = { 40.1, 68.9, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/10 Drakkari Water Binder slain
+							provider = { "n", 28303 },	-- Drakkari Water Binder
+							coord = { 41.0, 74.8, ZULDRAK },
+						}),
+					},
 				}),
 				q(12884, {	-- The Ebon Watch
 					sourceQuest = 12883,	-- Orders From Drakuru
 					qg = 29687,	-- Crusader Lord Lantinga
 					coord = { 32.1, 75.1, ZULDRAK },
+					qi = 41262,	-- Orders From Drakuru (PQI!)
 				}),
 				q(12639, {	-- The Frozen Earth
 					sourceQuest = 12622,	-- The Leaders at Jin'Alai
 					qg = 28480,	-- Element-Tamer Dagoda
 					coord = { 59.3, 56.4, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/7 Essence of the Frozen Earth
+							provider = { "i", 38681 },	-- Essence of the Frozen Earth
+							coord = { 52.4, 50.0, ZULDRAK },
+							cr = 28411,	-- Frozen Earth
+						}),
 						i(39772),	-- Bloodbinder's Wrist Wraps
 						i(39835),	-- Supple Bloodbinder's Helm
 						i(39783),	-- Bloodbinder's Gauntlets
@@ -935,14 +1383,36 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28479,	-- Witch Doctor Khufu
 					coord = { 59.5, 58.0, ZULDRAK },
 					groups = {
-						i(39541),	-- Gusty Essence of the Warden (QI!)
-						i(39540),	-- Unblemished Heart of the Guardian (QI!)
+						objective(1, {	-- 0/1 Unblemished Heart of the Guardian
+							provider = { "i", 39540 },	-- Unblemished Heart of the Guardian
+							coord = { 60.6, 44.0, ZULDRAK },
+							cr = 28597,	-- Guardian of Zim'Rhuk
+						}),
+						objective(2, {	-- 0/1 Gusty Essence of the Warden
+							provider = { "i", 39541 },	-- Gusty Essence of the Warden
+							coord = { 69.4, 55.0, ZULDRAK },
+							cr = 28784,	-- Altar Warden
+						}),
 					},
 				}),
 				q(12712, {	-- The Key of Warlord Zol'Maz
 					sourceQuest = 12685,	-- You Reap What You Sow
 					qg = 28401,	-- Har'koa
 					coord = { 60.2, 57.7, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/1 Key of Warlord Zol'Maz
+							provider = { "i", 39318 },	-- Key of Warlord Zol'Maz
+						}),
+						objective(2, {	-- 0/1 Drek'Maz's Tiki
+							provider = { "i", 39315 },	-- Drek'Maz's Tiki
+						}),
+						objective(3, {	-- 0/1 Tiri's Magical Incantation
+							provider = { "i", 39316 },	-- Tiri's Magical Incantation
+						}),
+						objective(4, {	-- 0/1 Yara's Sword
+							provider = { "i", 39313 },	-- Yara's Sword
+						}),
+					},
 				}),
 				q(12622, {	-- The Leaders at Jin'Alai
 					sourceQuest = 12623,	-- To the Witch Doctor
@@ -950,6 +1420,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 59.1, 56.2, ZULDRAK },
 					sym = {{ "select", "itemID", 20390 }},	-- Candy Bar
 					groups = {
+						objective(1, {	-- 0/1 Treasure of Kutube'sa
+							provider = { "i", 38637 },	-- Treasure of Kutube'sa
+						}),
+						objective(2, {	-- 0/1 Treasure of Gawanil
+							provider = { "i", 38639 },	-- Treasure of Gawanil
+						}),
+						objective(3, {	-- 0/1 Treasure of Chulo the Mad
+							provider = { "i", 38638 },	-- Treasure of Chulo the Mad
+						}),
 						i(39775),	-- Soothsayer's Sandals
 						i(39838),	-- Supple Belt of the Bloodletter
 						i(39796),	-- Boots of the Great Sacrifice
@@ -961,6 +1440,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29647,	-- Gymer
 					coord = { 19.7, 56.3, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/100 Scourge slain
+							providers = {
+								{ "n", 29887 },	-- Vargul Doombringer
+								{ "n", 29891 },	-- Vargul Runelord
+								{ "n", 29894 },	-- Vargul Plaguetalon
+								{ "n", 29935 },	-- Acolyte of Pain
+								{ "n", 37976 },	-- Vegard the Unforgiven
+								{ "n", 29889 },	-- Vargul Blighthound
+								{ "n", 29892 },	-- Vargul Slayer
+								{ "n", 29897 },	-- Reanimated Corpse
+								{ "n", 29890 },	-- Vargul Deathwaker
+								{ "n", 29893 },	-- Banshee Soulclaimer
+								{ "n", 29934 },	-- Acolyte of Agony
+								{ "n", 37893 },	-- Vegard the Unforgiven
+							},
+						}),
 						i(41826),	-- Grips of the Giant-Rider
 						i(41829),	-- Horns of Electrified Terror
 						i(41844),	-- Bracers of Vengeful Flight
@@ -971,7 +1466,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(12859, {	-- This Just In: Fire Still Hot!	-- aa
 					qg = 29733,	-- Elder Shaman Moky
 					coord = { 32.0, 75.5, ZULDRAK },
+					qi = 41131,	-- Rageclaw Fire Extinguisher (PQI!)
 					groups = {
+						objective(1, {	-- 0/15 Hut Fire Doused
+							provider = { "n", 29692 },	-- Hut Fire
+						}),
 						i(41755),	-- The Fire Extinguisher
 					},
 				}),
@@ -980,6 +1479,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12740,	-- Parachutes for the Argent Crusade
 					qg = 28044,	-- Captain Rupert
 					coord = { 58.0, 72.4, ZULDRAK },
+					groups = {
+						objective(1, {	-- 0/5 Nerubian Tunnels Sealed
+							provider = { "i", 38574 },	-- High Impact Grenade
+						}),
+					},
 				}),
 				q(12628, {	-- To Speak With Har'koa
 					sourceQuest = 12627,	-- Breaking Through Jin'Alai
@@ -995,7 +1499,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12514,	-- Mushroom Mixer
 					qg = 28062,	-- Hexxer Ubungo
 					coord = { 40.5, 65.6, ZULDRAK },
+					qi = 38332,	-- Modified Mojo (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Muddled Prophet of Sseratus slain
+							provider = { "n", 28151 },	-- Muddled Prophet of Sseratus
+						}),
 						i(39785),	-- Soothsayer's Garb
 						i(39843),	-- Supple Wristguards
 						i(39815),	-- Bloodbinder's Links
@@ -1009,6 +1517,24 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					maxReputation = { FACTION_ARGENT_CRUSADE, EXALTED },
 					isDaily = true,
 					-- confirmed available 14.October.2019 by Pr3vention
+					groups = {
+						objective(1, {	-- 0/1 Captain Brandon's Task
+							provider = { "n", 28042 },	-- Captain Brandon
+							coord = { 48.8, 78.8, ZULDRAK },
+						}),
+						objective(2, {	-- 0/1 Captain Rupert's Task
+							provider = { "n", 28044 },	-- Captain Rupert
+							coord = { 58.0, 72.4, ZULDRAK },
+						}),
+						objective(3, {	-- 0/1 Captain Grondel's Task
+							provider = { "n", 28043 },	-- Captain Grondel
+							coord = { 48.0, 63.8, ZULDRAK },
+						}),
+						objective(4, {	-- 0/1 Alchemist Finklestein's's Task
+							provider = { "n", 28205 },	-- Alchemist Finklestein
+							coord = { 35.0, 52.0, ZULDRAK },
+						}),
+					},
 				}),
 				q(12563, {	-- Troll Patrol
 					sourceQuest = 12596,	-- Pa'Troll
@@ -1017,6 +1543,24 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					maxReputation = { FACTION_ARGENT_CRUSADE, EXALTED },
 					isDaily = true,
 					-- confirmed available 26.June.2021 by Darkal
+					groups = {
+						objective(1, {	-- 0/1 Captain Brandon's Task
+							provider = { "n", 28042 },	-- Captain Brandon
+							coord = { 48.8, 78.8, ZULDRAK },
+						}),
+						objective(2, {	-- 0/1 Captain Rupert's Task
+							provider = { "n", 28044 },	-- Captain Rupert
+							coord = { 58.0, 72.4, ZULDRAK },
+						}),
+						objective(3, {	-- 0/1 Captain Grondel's Task
+							provider = { "n", 28043 },	-- Captain Grondel
+							coord = { 48.0, 63.8, ZULDRAK },
+						}),
+						objective(4, {	-- 0/1 Alchemist Finklestein's Task
+							provider = { "n", 28205 },	-- Alchemist Finklestein
+							coord = { 35.0, 52.0, ZULDRAK },
+						}),
+					},
 				}),
 				q(12587, {	-- Troll Patrol
 					sourceQuest = 12596,	-- Pa'Troll
@@ -1026,30 +1570,78 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 					-- almost certainly the removed version, will check in Wrath Classic
 					-- confirmed available 2023-7-30 [70/Human/Paladin/Revered]
+					groups = {
+						objective(1, {	-- 0/1 Captain Brandon's Task
+							provider = { "n", 28042 },	-- Captain Brandon
+							coord = { 48.8, 78.8, ZULDRAK },
+						}),
+						objective(2, {	-- 0/1 Captain Rupert's Task
+							provider = { "n", 28044 },	-- Captain Rupert
+							coord = { 58.0, 72.4, ZULDRAK },
+						}),
+						objective(3, {	-- 0/1 Captain Grondel's Task
+							provider = { "n", 28043 },	-- Captain Grondel
+							coord = { 48.0, 63.8, ZULDRAK },
+						}),
+						objective(4, {	-- 0/1 Alchemist Finklestein's Task
+							provider = { "n", 28205 },	-- Alchemist Finklestein
+							coord = { 35.0, 52.0, ZULDRAK },
+						}),
+					},
 				}),
 				q(12588, {	-- Troll Patrol: Can You Dig It?
 					sourceQuest = 12596,	-- Pa'Troll
 					qg = 28042,	-- Captain Brandon
 					coord = { 48.7, 78.8, ZULDRAK },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/5 Ancient Dirt Mounds Investigated
+							provider = { "i", 38566 },	-- Steel Spade
+						}),
+					},
 				}),
 				q(12594, {	-- Troll Patrol: Couldn't Care Less
 					sourceQuest = 12596,	-- Pa'Troll
 					qg = 28043,	-- Captain Grondel
 					coord = { 48.1, 63.8, ZULDRAK },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/7 Mossy Rampagers Slain
+							provider = { "n", 28323 },	-- Mossy Rampager
+							coord = { 42.0, 62.8, ZULDRAK },
+						}),
+					},
 				}),
 				q(12585, {	-- Troll Patrol: Creature Comforts
 					sourceQuest = 12596,	-- Pa'Troll
 					qg = 28043,	-- Captain Grondel
 					coord = { 48.1, 63.8, ZULDRAK },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/20 Dead Thornwood
+							providers = {
+								{ "i", 38563 },	-- Dead Thornwood
+								{ "o", 190541 },	-- Dead Thornwood
+								{ "o", 190542 },	-- Dead Thornwood
+								{ "o", 190543 },	-- Dead Thornwood
+							},
+							coords = {
+								{ 46.0, 61.8, ZULDRAK },
+								{ 45.5, 63.5, ZULDRAK },
+							},
+						}),
+					},
 				}),
 				q(12568, {	-- Troll Patrol: Done to Death
 					sourceQuest = 12596,	-- Pa'Troll
 					qg = 28044,	-- Captain Rupert
 					coord = { 58.0, 72.4, ZULDRAK },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/5 Argent Footman Corpse Incinerated
+							provider = { "i", 38556 },	-- Incinerating Oil
+						}),
+					},
 				}),
 				q(12502, {	-- Troll Patrol: High Standards
 					sourceQuest = 12596,	-- Pa'Troll
@@ -1062,6 +1654,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28044,	-- Captain Rupert
 					coord = { 58.0, 72.4, ZULDRAK },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/5 Recruit's Courage Restored
+							provider = { "n", 28090 },	-- Crusade Recruit
+							coord = { 55.4, 70.2, ZULDRAK },
+						}),
+					},
 				}),
 				q(12564, {	-- Troll Patrol: Something for the Pain
 					sourceQuest = 12596,	-- Pa'Troll
@@ -1069,7 +1667,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 48.7, 78.8, ZULDRAK },
 					isDaily = true,
 					groups = {
-						o(190534, {	-- Mature Water-Poppy
+						objective(1, {	-- 0/5 Mature Water-Poppy
+							providers = {
+								{ "i", 38552 },	-- Mature Water-Poppy
+								{ "o", 190534 },	-- Mature Water-Poppy
+							},
 							coords = {
 								{ 40.8, 78.8, ZULDRAK },
 								{ 41.2, 77.4, ZULDRAK },
@@ -1094,7 +1696,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 								{ 45.0, 80.0, ZULDRAK },
 								{ 45.5, 79.5, ZULDRAK },
 							},
-							groups = { i(38552) },	-- Mature Water-Poppy (QI!)
 						}),
 					},
 				}),
@@ -1109,17 +1710,39 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28044,	-- Captain Rupert
 					coord = { 58.0, 72.4, ZULDRAK },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/5 Nerubian Tunnels Collapsed
+							provider = { "i", 38574 },	-- High Impact Grenade
+						}),
+					},
 				}),
 				q(12519, {	-- Troll Patrol: Whatdya Want, a Medal?
 					sourceQuest = 12596,	-- Pa'Troll
 					qg = 28043,	-- Captain Grondel
 					coord = { 48.1, 63.8, ZULDRAK },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/7 Drakkari Medallion
+							provider = { "i", 38333 },	-- Drakkari Medallion
+						}),
+					},
 				}),
 				q(12861, {	-- Trolls Is Gone Crazy!	-- aa
 					qg = 29690,	-- Chief Rageclaw
 					coord = { 32.1, 75.6, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/8 Captured Rageclaw Freed
+							provider = { "n", 29686 },	-- Captured Rageclaw
+							coord = { 34.2, 81.0, ZULDRAK },
+						}),
+						objective(2, {	-- 0/8 Drakuru "Lock Opener"
+							provider = { "i", 41161 },	-- Drakuru "Lock Opener"
+							crs = {
+								29654,	-- Drakuru Blood Drinker
+								29656,	-- Drakuru Berserker
+								29697,	-- Drakuru Prophet
+							},
+						}),
 						i(41760),	-- Emancipator's Robes
 						i(41761),	-- Wristguard of Healing Fingers
 						i(41762),	-- Freedom-Path Treads
@@ -1147,6 +1770,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					provider = { "o", 191728 },	-- Wanted!
 					coord = { 32.2, 75.6, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/1 Ragemane's Flipper
+							provider = { "i", 41115 },	-- Ragemane's Flipper
+							coord = { 38.0, 84.4, ZULDRAK },
+							cr = 29664,	-- Ragemane
+						}),
 						i(41987),	-- Staff of the Sorrowful Chieftain
 						i(44734),	-- Hammer of Quiet Mourning
 						i(44735),	-- Crescent of Brooding Fury
@@ -1163,6 +1791,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28484,	-- Scalper Ahunae
 					coord = { 59.1, 56.2, ZULDRAK },
 					groups = {
+						objective(1, {	-- 0/12 Mam'toth Disciples trampled to death
+							provider = { "i", 39268 },	-- Medallion of Mam'toth
+						}),
 						i(39770),	-- Soothsayer's Hood
 						i(39833),	-- Supple Bloodbinder's Boots
 						i(39776),	-- Bloodbinder's Shoulderguards
@@ -1175,16 +1806,29 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					altQuests = { 12643 },	-- Silver Lining
 					qg = 28518,	-- Stefan Vadu
 					coord = { 14.1, 73.8, ZULDRAK },
-					qis = {
-						38687,	-- Gooey Ghoul Drool (QI!)
-						38686,	-- Putrid Abomination Guts (QI!)
+					groups = {
+						objective(1, {	-- 0/5 Putrid Abomination Guts
+							provider = { "i", 38686 },	-- Putrid Abomination Guts
+							crs = {
+								28519,	-- Withered Troll
+								28564,	-- Putrid Abomination
+								28603,	-- Blightguard
+							},
+						}),
+						objective(2, {	-- 0/5 Gooey Ghoul Drool
+							provider = { "i", 38687 },	-- Gooey Ghoul Drool
+						}),
 					},
 				}),
 				q(12685, {	-- You Reap What You Sow
 					sourceQuest = 12684,	-- Blood of a Dead God
 					qg = 28401,	-- Har'koa
 					coord = { 63.6, 70.3, ZULDRAK },
+					qi = 39187,	-- Quetz'lun's Ritual (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Drained Prophet of Quetz'lun slain
+							provider = { "n", 28795 },	-- Drained Prophet of Quetz'lun
+						}),
 						i(39844),	-- Ritualistic Shield
 						i(39861),	-- Supple Bloodbinder's Leggings
 						i(39793),	-- Neckcharm of Mighty Mojo
@@ -1198,6 +1842,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28503,	-- Overlord Drakuru
 					coord = { 27.0, 46.1, ZULDRAK },
 					qi = 39206,	-- Scepter of Empowerment (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Darmuk Slain
+							provider = { "n", 28793 },	-- Darmuk
+							coord = { 31.6, 51.4, ZULDRAK },
+						}),
+					},
 				}),
 				q(39208, {	-- Zul'Drak
 					timeline = { ADDED_6_2_0, REMOVED_7_3_5 },	-- old quest from the adventure guide. Pretty sure this was removed (CRIEVE NOTE: Not sure what patch it was removed.)
