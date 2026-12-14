@@ -2748,9 +2748,6 @@ i(14892),	-- Test Glaive J
 i(14893),	-- Monster - Axe, Horde C01 Gold
 i(14894),	-- Lily Root
 i(15002),	-- Nimboya's Pike
-i(15050),	-- Black Dragonscale Breastplate
-i(15064),	-- Warbear Harness
-i(15065),	-- Warbear Woolies
 i(15141),	-- Onyxia Scale Breastplate
 i(15292),	-- Green Kodo
 i(15293),	-- Teal Kodo
@@ -3995,7 +3992,6 @@ i(21273),	-- Blessed Qiraji Acolyte Staff
 i(21274),	-- Test Stackable Items
 i(21275),	-- Blessed Qiraji Augur Staff
 i(21276),	-- Blessed Qiraji Naturalist Staff UNUSED
-i(21278),	-- Stormshroud Gloves
 i(21279),	-- Tome of Fireball XII
 i(21280),	-- Tome of Arcane Missiles VIII
 i(21281),	-- Grimoire of Shadow Bolt X
@@ -4638,7 +4634,6 @@ i(23699),	-- [PH] Light Consumable [DEP]
 i(23700),	-- [PH] Glorious Standard of the Alliance [DEP]
 i(23701),	-- [PH] Victorious Standard of the Horde [DEP]
 i(23712),	-- White Tiger Cub
-i(23714),	-- Perpetual Purple Firework
 i(23715),	-- Permanent Lung Juice Cocktail
 i(23718),	-- Permanent Ground Scorpok Assay
 i(23719),	-- Permanent Cerebral Cortex Compound
@@ -4874,7 +4869,6 @@ i(208215),	-- Top-Left Map Piece
 i(208218),	-- Bottom-Right Map Piece
 i(208219),	-- Bottom-Left Map Piece
 i(208220),	-- Dun Morogh Treasure Map
-i(208222),	-- Old Guard Retaliator
 i(208223),	-- Acolyte's Knapsack
 i(208224),	-- Acolyte's Note
 i(208414),	-- Lunar Idol
@@ -6189,9 +6183,6 @@ i(248776),	-- Sealed Journeyman Crate
 i(248777),	-- Sealed Expert Crate
 i(248778),	-- Sealed Artisan Crate
 i(248779),	-- Sealed Elite Crate
-i(248815),	-- Heavy Thorium Ore
-i(248821),	-- Demonsage
-i(248823),	-- Marefoil
 i(249522),	-- Formula: Greater Eternal Wand
 i(249791),	-- Shiny Green Apple
 i(249792),	-- Sweetsour Grapes
@@ -6361,7 +6352,6 @@ i(263432),	-- Skulker's Shiv
 i(263434),	-- Winged Beast Staff
 i(263435),	-- Mark of Urs'endris
 i(263436),	-- Firestorm Totem
-i(263930),	-- Farholde Scouting Report
 i(264236),	-- Schematic: Gnomish Weather Machine
 i(264238),	-- Schematic: SAF-T Nitro Boosts
 i(264239),	-- Schematic: EZ-Thro Magnetic Displacer
@@ -6394,8 +6384,6 @@ i(268052),	-- Barnacle Encrusted Blade
 i(268054),	-- A Curious Blade
 i(268312),	-- Monster - Mace1H, Basic Stone Hammer (Large)
 i(268336),	-- Improved Concoction of Cleansing
-i(268417),	-- Unusual Herb Seeds
-i(268418),	-- Scarce Herb Seeds
 i(268422),	-- Velvet of Kala'th's Horn
 i(268423),	-- Whisker of Shalla'kal
 i(268549),	-- Bundle of Boar Meat
@@ -6795,8 +6783,6 @@ i(275478),	-- Monster - Mace, Barrow Deeps
 i(275642),	-- Waylaid Herbs
 i(275723),	-- Halikor's Hoof
 i(275824),	-- Wardcleaver
-i(275842),	-- Fossilized Insect
-i(275843),	-- Tuft of Hair
 i(275891),	-- Dwarven Skull
 i(275894),	-- Ghastly Cloth
 i(275895),	-- Fading Echo

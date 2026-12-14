@@ -785,9 +785,6 @@ s(161865)/i(14890),	-- Test Glaive H
 s(161866)/i(14891),	-- Test Glaive I
 s(161867)/i(14892),	-- Test Glaive J
 s(161868)/i(14893),	-- Monster - Axe, Horde C01 Gold
-s(161980)/i(15050),	-- Black Dragonscale Breastplate
-s(161994)/i(15064),	-- Warbear Harness
-s(161995)/i(15065),	-- Warbear Woolies
 s(162019)/i(15089),	--
 s(162064)/i(15141),	-- Onyxia Scale Breastplate
 s(162348)/i(15460),	-- Monster - Gun, Shotgun
@@ -1165,9 +1162,6 @@ s(163434)/i(18164),	-- 13% Test Speed Boots
 s(163435)/i(18165),	-- 15% Test Speed Boots
 s(163436)/i(18166),	-- Monster - Shield, Royal Dreadguard
 s(163437)/i(18167),	-- Monster - Sword, Machete C01
-s(163439)/i(18202),	--
-s(163440)/i(18203),	--
-s(163441)/i(18204),	--
 s(163442)/i(18208),	--
 s(163445)/i(18263),	-- Flarecore Wraps
 s(163446)/i(18282),	-- Core Marksman Rifle
@@ -1553,7 +1547,6 @@ s(164485)/i(21272),	-- Blessed Qiraji Musket
 s(164486)/i(21273),	-- Blessed Qiraji Acolyte Staff
 s(164487)/i(21275),	-- Blessed Qiraji Augur Staff
 s(164488)/i(21276),	-- Blessed Qiraji Naturalist Staff UNUSED
-s(164489)/i(21278),	-- Stormshroud Gloves
 s(164490)/i(21286),	-- Monster - Axe, 2H Large Double Bladed, Gold
 s(164499)/i(21329),	-- Conqueror's Crown
 s(164500)/i(21330),	-- Conqueror's Spaulders
@@ -2075,7 +2068,6 @@ s(185840)/i(204804),	--
 s(185841)/i(204807),	--
 s(185852)/i(204910),	-- Monster - Trident, Naga (Gold)
 s(189607)/i(208194),	--
-s(189612)/i(208222),	-- Old Guard Retaliator
 s(189729)/i(208413),	--
 s(189733)/i(208422),	--
 s(189773)/i(208483),	--
