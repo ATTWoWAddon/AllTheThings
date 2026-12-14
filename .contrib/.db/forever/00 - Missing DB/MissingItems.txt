@@ -5265,7 +5265,6 @@ i(215155),	-- Plans: Tempered Interference-Negating Helmet
 i(215156),	-- Schematic: Hyperconductive Goldwrap
 i(215163),	-- Recipe: Mildly-Irradiated Rejuvenation Potion
 i(215235),	-- 2hander Animation as 1hander test copy
-i(215365),	-- Invoker's Mantle
 i(215367),	-- Pattern: Faintly Glowing Leather
 i(215368),	-- Pattern: Hyperconductive Arcano-Filament
 i(215383),	-- Plans: Reflective Truesilver Braincage
