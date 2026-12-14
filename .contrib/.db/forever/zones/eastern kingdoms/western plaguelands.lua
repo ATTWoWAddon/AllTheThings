@@ -941,6 +941,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 			i(12843, {	-- Corruptor's Scourgestone / Inert Corruptor's Scourgestone
 				description = "Can drop from any Undead rare mob or boss in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
 			}),
+			n(1849, {	-- Dreadwhisper
+				coords = {
+					{ 60.8, 59.9, MAP.WESTERN_PLAGUELANDS },
+					{ 62.2, 57.4, MAP.WESTERN_PLAGUELANDS },
+					{ 63.0, 57.4, MAP.WESTERN_PLAGUELANDS },
+					{ 63.4, 58.2, MAP.WESTERN_PLAGUELANDS },
+					{ 63.8, 60.2, MAP.WESTERN_PLAGUELANDS },
+				},
+				groups = {
+					i(284070, {	-- Dreadwhisper's Touch
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
 			n(1843, {	-- Foreman Jerris
 				coords = {
 					{ 45.6, 9.4, MAP.WESTERN_PLAGUELANDS },
@@ -1210,10 +1224,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				coord = { 48.0, 49.8, MAP.WESTERN_PLAGUELANDS },
 				sourceQuest = 5058,	-- Mrs. Dalson's Diary
 				cr = 10816,	-- Wandering Skeleton
-			}),
-			i(284070, {	-- Dreadwhisper's Touch
-				cr = 1849,	-- Dreadwhisper
-				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(13354, {	-- Ectoplasmic Resonator
 				description = "These only drop from ghostly mobs in Western Plaguelands while you have Vitreous Focuser in your inventory.",
