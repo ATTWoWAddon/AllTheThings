@@ -3083,6 +3083,9 @@ root(ROOTS.WorldDrops, {
 		}),
 		filter(THROWN, {
 			i(5379),	-- Boot Knife
+			i(287070, {	-- Skypierce Javelin
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 		}),
 	}),
 	filter(SHIELDS, {

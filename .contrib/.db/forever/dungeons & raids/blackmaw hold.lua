@@ -235,6 +235,24 @@ instanceroot(2974, {	-- Blackmaw Hold
 					280426,	-- Legashi Slayer
 				},
 			}),
+			i(287032, {	-- Den Champion's Binding
+				maps = { MAP.AZSHARA },
+				crs = {
+					247235,	-- Legashi Subjugator
+					247237,	-- Blackmaw Berserker
+					247248,	-- Legashi Summoner
+					250023,	-- Blackmaw Thrall
+					250027,	-- Blackmaw Headhunter
+					255347,	-- Legashi Slayer
+					255394,	-- Blackmaw Champion
+					258264,	-- Depraved Owlbeast
+					258329,	-- Bloated Grizzly
+					258508,	-- Blackmaw Shaman
+					258516,	-- Blackmaw Druid
+					258668,	-- Legashi Ritualist
+					272307,	-- Legashi Satyr
+				},
+			}),
 			i(249695),	-- Fel-Tainted Flesh
 			i(287033, {	-- Furbolg Berserker's Boots
 				maps = { MAP.AZSHARA },
@@ -254,6 +272,42 @@ instanceroot(2974, {	-- Blackmaw Hold
 					277474,	-- Blackmaw Devotee
 				},
 			}),
+			i(287034, {	-- Grove Subjugator's Blade
+				maps = { MAP.AZSHARA },
+				crs = {
+					247235,	-- Legashi Subjugator
+					247248,	-- Legashi Summoner
+					255247,	-- Swarming Imp
+					255347,	-- Legashi Slayer
+					258668,	-- Legashi Ritualist
+					268864,	-- Legashi Plaguebringer
+					272307,	-- Legashi Satyr
+					280426,	-- Legashi Slayer
+					280427,	-- Legashi Satyr
+				},
+			}),
+			i(287029, {	-- Nature Guardian's Legguards
+				maps = { MAP.AZSHARA },
+				crs = {
+					247235,	-- Legashi Subjugator
+					247237,	-- Blackmaw Berserker
+					247248,	-- Legashi Summoner
+					250023,	-- Blackmaw Thrall
+					250027,	-- Blackmaw Headhunter
+					255347,	-- Legashi Slayer
+					255394,	-- Blackmaw Champion
+					258152,	-- Blackmaw Spearfisher
+					258264,	-- Depraved Owlbeast
+					258329,	-- Bloated Grizzly
+					258508,	-- Blackmaw Shaman
+					258668,	-- Legashi Ritualist
+					268864,	-- Legashi Plaguebringer
+					272307,	-- Legashi Satyr
+					280422,	-- Blackmaw Champion
+					280424,	-- Blackmaw Headhunter
+					280426,	-- Legashi Slayer
+				},
+			}),
 			i(252893, {	-- Pattern: Timbermaw Tunic (RECIPE!)
 				cr = 258516,	-- Blackmaw Druid
 			}),
@@ -270,6 +324,44 @@ instanceroot(2974, {	-- Blackmaw Hold
 					258668,	-- Legashi Ritualist
 					268864,	-- Legashi Plaguebringer
 					272307,	-- Legashi Satyr
+				},
+			}),
+			i(287031, {	-- Spearfisher's Waders
+				maps = { MAP.AZSHARA },
+				crs = {
+					247235,	-- Legashi Subjugator
+					247237,	-- Blackmaw Berserker
+					247248,	-- Legashi Summoner
+					250023,	-- Blackmaw Thrall
+					250027,	-- Blackmaw Headhunter
+					255247,	-- Swarming Imp
+					255347,	-- Legashi Slayer
+					255394,	-- Blackmaw Champion
+					258152,	-- Blackmaw Spearfisher
+					258264,	-- Depraved Owlbeast
+					258508,	-- Blackmaw Shaman
+					258516,	-- Blackmaw Druid
+					258668,	-- Legashi Ritualist
+					268864,	-- Legashi Plaguebringer
+				},
+			}),
+			i(287028, {	-- Tormented Cuffs
+				maps = { MAP.AZSHARA },
+				crs = {
+					247235,	-- Legashi Subjugator
+					247237,	-- Blackmaw Berserker
+					247248,	-- Legashi Summoner
+					250023,	-- Blackmaw Thrall
+					250027,	-- Blackmaw Headhunter
+					255247,	-- Swarming Imp
+					255347,	-- Legashi Slayer
+					255394,	-- Blackmaw Champion
+					258152,	-- Blackmaw Spearfisher
+					258264,	-- Depraved Owlbeast
+					258329,	-- Bloated Grizzly
+					258508,	-- Blackmaw Shaman
+					258516,	-- Blackmaw Druid
+					258668,	-- Legashi Ritualist
 				},
 			}),
 		}),

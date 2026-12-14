@@ -186,6 +186,17 @@ instanceroot(3001, {	-- The Shaper's Terrace
 					261898,	-- Ravasaur Juvenile
 				},
 			}),
+			i(287039, {	-- Tattered Explorer's Cuffs
+				crs = {
+					253215,	-- Ravasaur Matriarch
+					261771,	-- Diemetradon
+					261898,	-- Ravasaur Juvenile
+					261934,	-- Ravasaur Stalker
+					262684,	-- Seeping Slime
+					262685,	-- Ravasaur Trapper
+					262689,	-- Ravasaur Juvenile
+				},
+			}),
 			i(287041, {	-- Time-Forgotten Bindings
 				crs = {
 					253214,	-- Ravasaur Hunter
