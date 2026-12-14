@@ -2990,7 +2990,10 @@ end
 
 local function NestSourceQuests(questChainRoot, group)
 	-- Create a copy of the root group
+	-- (every quest of this layout is a QuestNested as in the other layouts, so that it shows what this character has done
+	-- whichever way its row gets updated or drawn, and not what the Account-Wide Quests setting makes of it)
 	local root = app.__CreateObject(group);
+	if root.questID then root = WrapNestedQuest(root) end
 	-- without the headers which a popout adds to its root (Source(s), Cost...): the chain is built before those on a new
 	-- popout, but they are there when the chain of an open popout is built again (see app.RebuildQuestChains)
 	local rootGroups = root.g
@@ -3030,7 +3033,7 @@ local function NestSourceQuests(questChainRoot, group)
 						and app.CheckCustomCollects(found)
 						-- ensure the current settings do not filter the quest
 						and app.RecursiveGroupRequirementsFilter(found) then
-						sourceQuest = app.__CreateObject(found);
+						sourceQuest = WrapNestedQuest(app.__CreateObject(found));
 						sourceQuest.visible = true;
 						if found.sourceQuests and #found.sourceQuests > 0 and
 							(not found.saved or app.CollectedItemVisibilityFilter(sourceQuest)) then
@@ -3044,7 +3047,7 @@ local function NestSourceQuests(questChainRoot, group)
 					end
 				elseif sourceQuestID > 0 then
 					-- Create a Quest Object.
-					sourceQuest = createQuest(sourceQuestID, { ['visible'] = true, ['collectible'] = true });
+					sourceQuest = WrapNestedQuest(createQuest(sourceQuestID, { ['visible'] = true, ['collectible'] = true }));
 				else
 					-- Create an NPC Object.
 					sourceQuest = app.CreateNPC(math.abs(sourceQuestID), { ['visible'] = true });
