@@ -1353,6 +1353,7 @@ app:CreateWindow("Auctions", {
 				app.CreateRawText(L.AUCTIONS_UNSOURCED or "Unsourced", {	-- Unsourced
 					Metas = { "Unsourced" },
 					icon = app.asset("WindowIcon_Unsorted"),
+					Export = true,
 					description = L.AUCTIONS_UNSOURCED_DESC or "Items on the Auction House that have no source in the ATT database yet. If one of them is collectible, please report it to the ATT Discord so it can be sourced.",
 					SortPriority = 3,
 				}),
@@ -1498,6 +1499,33 @@ app:CreateWindow("Auctions", {
 								subdatag[#subdatag + 1] = j
 							end
 							app.Sort(subdatag, SortByPrice)
+						end
+
+						-- Export row at the top of Unsourced: copyable i(itemID) lines to check and source them
+						for _,option in ipairs(data.options) do
+							if option.Export and #option.g > 0 then
+								tinsert(option.g, 1, app.CreateRawText(L.AUCTIONS_EXPORT or "Export", {
+									icon = 133734,
+									description = L.AUCTIONS_EXPORT_DESC or "Opens a copyable list of the item IDs and names in this category.",
+									OnClick = function(row, button)
+										local items, lines = {}, {}
+										for _,entry in ipairs(option.g) do
+											local itemID = entry.itemID
+											if itemID and not items[itemID] then
+												items[itemID] = entry.name or GetItemInfo(itemID) or ("Item #" .. itemID)
+												lines[#lines + 1] = itemID
+											end
+										end
+										table.sort(lines)
+										for i,itemID in ipairs(lines) do
+											lines[i] = "i(" .. itemID .. "),\t-- " .. items[itemID]
+										end
+										app:ShowPopupDialogWithMultiLineEditBox(table.concat(lines, "\n"), nil, (L.AUCTIONS_UNSOURCED or "Unsourced") .. " (" .. #lines .. ")")
+										return true
+									end,
+									OnUpdate = app.AlwaysShowUpdate,
+								}));
+							end
 						end
 
 						-- Buy All row at the top of Appearances (Classic Auction House only)
