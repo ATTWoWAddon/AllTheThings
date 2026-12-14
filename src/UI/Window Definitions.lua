@@ -187,6 +187,18 @@ local function GetIndicatorIcon(group)
 	end
 	return GetUnobtainableTexture(group);
 end
+-- Bounty (marks a Thing which players are asked to report on; uses the Bounty window's icon)
+local BountyIcon, BountyText
+local function GetBountyIcon(data, iconOnly)
+	if data.isBounty then
+		if not BountyIcon then
+			local header = app.CreateCustomHeader(app.HeaderConstants.UI_BOUNTY_WINDOW)
+			BountyIcon = "|T" .. (header and header.icon or 236188) .. ":0|t"
+			BountyText = BountyIcon .. " |cffdedade" .. (L.BOUNTY or "Bounty") .. "|r"
+		end
+		return iconOnly and BountyIcon or BountyText
+	end
+end
 local function GetReagentIcon(data, iconOnly)
 	if data.filledReagent then
 		return L[iconOnly and "REAGENT_ICON" or "REAGENT_TEXT"];
@@ -285,6 +297,12 @@ local function GetProgressTextForRow(data, forceTracking)
 		end
 	end
 
+	-- Bounty
+	icon = GetBountyIcon(data, true)
+	if icon then
+		__Text[#__Text + 1] = icon
+	end
+
 	return app.TableConcat(__Text, nil, "", " ");
 end
 local function GetProgressTextForTooltip(data)
@@ -336,6 +354,12 @@ local function GetProgressTextForTooltip(data)
 		if stateIcon then
 			__Text[#__Text + 1] = stateIcon
 		end
+	end
+
+	-- Bounty
+	icon = GetBountyIcon(data, iconOnly)
+	if icon then
+		__Text[#__Text + 1] = icon
 	end
 
 	return app.TableConcat(__Text, nil, "", " ");
