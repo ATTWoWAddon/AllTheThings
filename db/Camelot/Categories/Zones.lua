@@ -4191,7 +4191,7 @@ r(1248500,{awp=16001,b=1,crs={7154},itemID=249514,learnedAt=240,requireSkill=333
 i(20768,{crs={7092,7093,14345},sym={{"select","itemID",20769}}}),
 r(1255041,{awp=16001,crs={7153},itemID=252866,learnedAt=240,requireSkill=165,skillID=2945}),
 r(1257488,{awp=16001,crs={7139},itemID=254126,learnedAt=245,requireSkill=197,skillID=2948}),
-r(1257493,{awp=16001,crs={7149},itemID=254136}),
+r(1257493,{awp=16001,crs={7149},itemID=254136,learnedAt=260,requireSkill=197,skillID=2948}),
 r(19078,{coords={
 [1448]={{61.6,7.4},{62.6,12.6}}},crs={7158},itemID=15752,learnedAt=260,requireSkill=10658,skillID=2945}),
 r(19065,{crs={7112},itemID=15739,learnedAt=250,requireSkill=165,skillID=2945}),
@@ -5745,7 +5745,7 @@ p(5006,{crs={260422},itemID=11903,npcID=9936,spellID=15648}),
 i(263439,{b=1,crs={252063,252096,252116,259874,259875,259876}}),
 r(1250146,{b=1,crs={249225},itemID=250177,learnedAt=275,requireSkill=185,skillID=2939}),
 r(1250145,{b=1,crs={249224},itemID=250176,learnedAt=275,requireSkill=185,skillID=2939}),
-r(1317279,{crs={249229,252457},itemID=284871,requireSkill=171}),
+r(1317279,{crs={249229,252457},itemID=284871,learnedAt=275,requireSkill=171,skillID=2937}),
 s(308616,273828,{crs={264570,275174},f=28,lvl=57}),
 s(308619,273832,{crs={249551,275173},f=20,lvl=57}),
 s(308901,274517,{crs={249247},f=25,lvl=56})})}}),
@@ -6460,7 +6460,7 @@ i(260358,{b=1,spellID=1266339,u=1}),
 i(259893,{b=1,crs={253394}}),
 i(259461,{b=1,coords={
 [2652]={{45.1,50.2},{46.5,58.7},{50.2,54.8},{53.7,59.5},{56.5,55.2}}},crs={255207},description="Prowlers can jump out at you from the bushes; look for their big red eyes.",lvl=35}),
-r(10550,{crs={253524,253525,253526},itemID=8388,requireSkill=165}),
+r(10550,{crs={253524,253525,253526},itemID=8388,learnedAt=225,requireSkill=165,skillID=2945}),
 i(260347,{b=1,crs={11559,253272}})})}}),
 m(1451,{icon=236829,lore="Silithus is a rough desert in the southwest end of Kalimdor. While Silithus today acts as the main working place of the Cenarion Circle, it was once the seat of the Aqiri Empire, known to the world as Ahn'Qiraj. Its gates were sealed off millennia ago by the Night Elves, but the silithid managed to regain some footage over Kalimdor. Today, the Cenarion Circle enlists both the Horde and the Alliance to help with their vigil.",g={
 h(-12,{
@@ -10120,7 +10120,7 @@ r(1254980,{awp=16001,crs={6527},itemID=252927,learnedAt=255,requireSkill=165,ski
 r(19084,{crs={6498},itemID=15758,learnedAt=265,requireSkill=10660,skillID=2945}),
 r(19097,{crs={6556,6557,6559,9477},itemID=15772,learnedAt=290,requireSkill=10660,skillID=2945}),
 r(1254993,{awp=16001,crs={6505},itemID=252914,learnedAt=240,requireSkill=165,skillID=2945}),
-r(1255025,{awp=16001,crs={6520},itemID=252882,requireSkill=165}),
+r(1255025,{awp=16001,crs={6520},itemID=252882,learnedAt=265,requireSkill=165,skillID=2945}),
 r(1250150,{awp=16001,b=1,crs={6508},itemID=250181,learnedAt=180,requireSkill=185,skillID=2939})})}}),
 m(1452,{icon=236854,lore="Winterspring is a frosty valley in northern Kalimdor. This frigid zone is littered with night elven ruins, and serves as the primary home of the Blue Dragonflight in Kalimdor. The only settlement in Winterspring is Everlook, a Steamwheedle Cartel town that is neutral to both Horde and Alliance.",g={
 h(-12,{
@@ -13323,7 +13323,7 @@ i(21104,{b=1,coords={
 i(8244,{crs={7664,7668,7846},description="A very rare zone drop. It has a higher chance to drop from Rare Creatures."}),
 r(18540,{b=1,c={9},crs={8716,12396},itemID=4213,lvl=60}),
 i(10593,{description="A rare zone drop from any creature in the zone."}),
-r(1257489,{awp=16001,crs={5978},itemID=254128}),
+r(1257489,{awp=16001,crs={5978},itemID=254128,learnedAt=250,requireSkill=197,skillID=2948}),
 r(1254979,{awp=16001,crs={6004},itemID=252928,learnedAt=255,requireSkill=165,skillID=2945}),
 r(19051,{crs={5981},itemID=15727,learnedAt=240,requireSkill=165,skillID=2945}),
 r(1254976,{awp=16001,crs={6006},itemID=252931,learnedAt=260,requireSkill=165,skillID=2945}),
@@ -13499,7 +13499,7 @@ r(19075,{coords={
 [1428]={{34.8,36.3},{36,36.6}}},crs={7027},itemID=15748,learnedAt=260,requireSkill=165,skillID=2945}),
 r(19100,{coords={
 [1428]={{34.8,36.3},{36,36.6}}},crs={7029},itemID=15774,learnedAt=280,requireSkill=165,skillID=2945}),
-r(1255020,{awp=16001,crs={9777},itemID=252887,requireSkill=165}),
+r(1255020,{awp=16001,crs={9777},itemID=252887,learnedAt=275,requireSkill=165,skillID=2945}),
 r(19059,{coords={
 [1428]={{80.4,45.8},{83.6,40}}},crs={7035},description="Drops from Firegut Brutes, which are found around Dreadmaul Rock and inside the Firegut Furnace cavern. The entrance to Firegut Furnace is at the southwestern side of Dreadmaulk Rock. Firegut Ogre Mages very often spawn in place of Firegut Brutes.",itemID=15732,learnedAt=245,requireSkill=10658,skillID=2945}),
 r(17552,{crs={7027},itemID=13476,learnedAt=255,requireSkill=171,skillID=2937}),
@@ -14920,12 +14920,12 @@ i(18512,{crs={8603,8605}}),
 i(20768,{crs={8603,8605},g={
 p(114,{itemID=20769,npcID=15429,spellID=25162})}}),
 r(1254973,{awp=16001,crs={11291},itemID=252934,learnedAt=270,requireSkill=165,skillID=2945}),
-r(1257490,{awp=16001,crs={8520},itemID=254130}),
+r(1257490,{awp=16001,crs={8520},itemID=254130,learnedAt=255,requireSkill=197,skillID=2948}),
 r(18413,{crs={8538},itemID=14477,learnedAt=225,requireSkill=197,skillID=2948}),
 r(18416,{crs={8538},itemID=14480,learnedAt=225,requireSkill=197,skillID=2948}),
 r(1254972,{awp=16001,crs={8597},itemID=252935,learnedAt=280,requireSkill=165,skillID=2945}),
 r(1255022,{awp=16001,crs={8534},itemID=252885,learnedAt=270,requireSkill=165,skillID=2945}),
-r(1255023,{awp=16001,crs={8523},itemID=252884,requireSkill=165}),
+r(1255023,{awp=16001,crs={8523},itemID=252884,learnedAt=270,requireSkill=165,skillID=2945}),
 r(18421,{crs={8551},itemID=14485,learnedAt=230,requireSkill=197,skillID=2948}),
 r(18446,{crs={8526},itemID=14500,learnedAt=255,requireSkill=197,skillID=2948}),
 r(18450,{crs={8526},itemID=14505,learnedAt=260,requireSkill=197,skillID=2948}),
@@ -14935,7 +14935,7 @@ r(17555,{crs={9449,9450,9451,9452},itemID=13479,learnedAt=270,requireSkill=171,s
 r(17578,{coords={
 [1423]={{35.2,41.4},{59.4,32.1},{73.6,35.8}}},crs={8546,8550},itemID=13499,learnedAt=290,requireSkill=171,skillID=2937}),
 i(12811,{crs={12339},description="Can drop from any Scarlet Crusade member in Stratholme in addition to the Scarlet Oracle and the Crimson Elite in the Plaguelands."}),
-r(1266930,{awp=16001,crs={8545},itemID=264227,requireSkill=202}),
+r(1266930,{awp=16001,crs={8545},itemID=264227,learnedAt=300,requireSkill=202,skillID=2941}),
 r(1266929,{awp=16001,crs={8527},itemID=264226,learnedAt=285,requireSkill=202,skillID=2941}),
 r(19833,{coords={
 [1423]={{57.2,16.6},{60.3,14.8},{63.9,9.9}}},crs={8561},description="Can kill Mossflayer Scout and Mossflayer Cannibal to get Shadowhunters.",itemID=16056,learnedAt=300,requireSkill=202,skillID=2941})})}}),
@@ -19084,7 +19084,7 @@ r(1259341,{awp=16001,coords={
 [1435]={{64.2,20.6}}},crs={760},itemID=255728,learnedAt=215,requireSkill=129,skillID=2942}),
 s(158359,6196,{b=1,crs={5477},f=23,lvl=29}),
 p(59,{crs={741},itemID=8498,npcID=7545,spellID=10698}),
-r(1254990,{awp=16001,crs={950},itemID=252917,requireSkill=165}),
+r(1254990,{awp=16001,crs={950},itemID=252917,learnedAt=250,requireSkill=165,skillID=2945}),
 r(1252360,{awp=16001,b=1,crs={759},itemID=251463,learnedAt=210,requireSkill=164,skillID=2938}),
 r(1250155,{awp=16001,b=1,crs={1106},itemID=250186,learnedAt=175,requireSkill=185,skillID=2939}),
 r(1249961,{awp=16001,b=1,crs={752},itemID=249883,learnedAt=200,requireSkill=185,skillID=2939}),

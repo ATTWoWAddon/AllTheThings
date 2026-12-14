@@ -387,17 +387,14 @@ i(19217, 23665);	-- Argent Shoulders
 i(19215, 23662);	-- Wisdom of the Timbermaw
 i(19218, 23663);	-- Mantle of the Timbermaw
 i(279317, 1306542);	-- Rime-encrusted Boots
+i(254128, 1257489);	-- Ghostweave Mantle
+i(254130, 1257490);	-- Ghostweave Boots
+i(254136, 1257493);	-- Ghostweave Hood
 --- UNSURE ---
 --[[
 -- unknown
 r(1306545),	-- Felblood Soul Bag
-r(1257490),	-- Ghostweave Boots
-r(1257493),	-- Ghostweave Hood
-r(1257489),	-- Ghostweave Mantle
 i(279320),	-- Pattern: Felblood Soul Bag
-i(254130),	-- Pattern: Ghostweave Boots
-i(254136),	-- Pattern: Ghostweave Hood
-i(254128),	-- Pattern: Ghostweave Mantle
 i(254683),	-- Pattern: Stormcloth Vest
 i(10324, 12090);	-- Stormcloth Boots
 i(10304, 12063);	-- Stormcloth Gloves

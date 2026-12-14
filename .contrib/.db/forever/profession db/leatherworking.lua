@@ -431,21 +431,17 @@ i(19327, 23704);	-- Timbermaw Brawlers
 i(19202, 23628);	-- Heavy Timbermaw Belt
 i(19326, 23703);	-- Might of the Timbermaw
 i(19204, 23629);	-- Heavy Timbermaw Boots
+i(252882, 1255025);	-- Tooled Leather Crown
+i(252884, 1255023);	-- Wicked Leather Shoulder
+i(252887, 1255020);	-- Tooled Leather Epaulets
+i(252917, 1254990);	-- Charged Scorpid Shoulder
+i(252938, 1254969);	-- Blue Dragonscale Helm
+i(8388, 10550);		-- Nightscape Cloak
 --- UNKNOWN ---
 --[[
-r(1254969),	-- Blue Dragonscale Helm
-r(1254990),	-- Charged Scorpid Shoulder
 r(1306527),	-- Outlaw's Collar
-i(252938),	-- Pattern: Blue Dragonscale Helm
-i(252917),	-- Pattern: Charged Scorpid Shoulder
 i(279302),	-- Pattern: Outlaw's Collar
-i(252882),	-- Pattern: Tooled Leather Crown
-i(252887),	-- Pattern: Tooled Leather Epaulets
-i(252884),	-- Pattern: Wicked Leather Shoulder
 i(279307),	-- Pattern: Wild Leather Armor Kit
-r(1255025),	-- Tooled Leather Crown
-r(1255020),	-- Tooled Leather Epaulets
-r(1255023),	-- Wicked Leather Shoulder
 r(1306532),	-- Wild Leather Armor Kit
 -- new raid
 r(1306528),	-- Elderwild Pants

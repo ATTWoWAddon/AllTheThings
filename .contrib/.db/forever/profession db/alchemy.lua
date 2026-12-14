@@ -172,6 +172,7 @@ i(250385, 1250798);	-- Elixir of Strength
 i(250980, 1251733);	-- Superior Spellblasting Potion
 i(250986, 1251739);	-- Superior Frenzy Potion
 i(250992, 1251745);	-- Superior Mender's Potion
+i(284871, 1317279);	-- Transmute: Legionite
 --[[
 --- UNKNOWN ---
 r(2365),	-- Draught of Tongues
@@ -181,8 +182,6 @@ i(13517),	-- Recipe: Alchemists' Stone
 r(24266),	-- Gurubashi Mojo Madness
 r(1250775),	-- Revealing Draught
 i(250362),	-- TODO: Item name not known yet.
-r(1317279),	-- Transmute: Legionite
-i(284871),	-- Recipe: Transmute Legionite
 -- New Raid??
 i(274277, 1293559);	-- Flask of Natural Accuracy
 i(274278, 1293560);	-- Flask of Natural Aggression
