@@ -1186,7 +1186,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 			q(76156, {	-- Stalk With The Earthmother 1/3
 				qg = 205729,	-- Boarton Shadetotem <Rogue Trainer?>
 				coord = { 39.6, 65.6, MAP.THUNDER_BLUFF },
-				races = { ORC, TAUREN, TROLL },
+				races = { TAUREN },
 				classes = { WARRIOR, SHAMAN, DRUID },
 				lvl = 4,
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1203,7 +1203,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				qi = 206176,	-- Mortar and Pestle
 				coord = { 39.6, 65.6, MAP.THUNDER_BLUFF },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = { ORC, TAUREN, TROLL },
+				races = { TAUREN },
 				classes = { WARRIOR, SHAMAN, DRUID },
 				lvl = 4,
 				groups = {
@@ -1225,7 +1225,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				qg = 205729,	-- Boarton Shadetotem <Rogue Trainer?>
 				qi = 206344,	-- Knife Set (QI!)
 				coord = { 39.6, 65.6, MAP.THUNDER_BLUFF },
-				races = { ORC, TAUREN, TROLL },
+				races = { TAUREN },
 				classes = { WARRIOR, SHAMAN, DRUID },
 				lvl = 4,
 				timeline = { TIMELINE.ADDED_1_60_1 },
