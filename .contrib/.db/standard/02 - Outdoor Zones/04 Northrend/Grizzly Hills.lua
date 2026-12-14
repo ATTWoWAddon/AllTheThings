@@ -132,6 +132,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 77.0, 48.6, GRIZZLY_HILLS },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Charge Level
+							provider = { "i", 36936 },	-- Golem Control Unit
+						}),
 						i(36936),	-- Golem Control Unit (QI!)
 					},
 				}),
@@ -140,10 +143,21 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27227,	-- Prospector Rokar
 					coord = { 65.1, 47.2, GRIZZLY_HILLS },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Charge Level
+							provider = { "i", 36936 },	-- Golem Control Unit
+						}),
+					},
 				}),
 				q(12279, {	-- A Bear of an Appetite
 					qg = 26484,	-- Hugh Glass
 					coord = { 69.0, 40.0, GRIZZLY_HILLS },
+					qi = 37542,	-- Fishing Net (PQI!)
+					groups = {
+						objective(1, {	-- 0/6 Northern Salmon
+							provider = { "i", 37501 },	-- Northern Salmon
+						}),
+					},
 				}),
 				q(12220, {	-- A Dark Influence
 					sourceQuest = 12310,	-- A Swift Response
@@ -297,12 +311,29 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27221,	-- Tormak the Scarred
 					coord = { 65.2, 47.5, GRIZZLY_HILLS },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 War Golem Blueprint
+							provider = { "i", 36848 },	-- War Golem Blueprint
+						}),
+						objective(2, {	-- 0/1 Golem Blueprint Section 1
+							provider = { "i", 36849 },	-- Golem Blueprint Section 1
+						}),
+						objective(3, {	-- 0/1 Golem Blueprint Section 2
+							provider = { "i", 36850 },	-- Golem Blueprint Section 2
+						}),
+						objective(4, {	-- 0/1 Golem Blueprint Section 3
+							provider = { "i", 36851 },	-- Golem Blueprint Section 3
+						}),
+					},
 				}),
 				q(12330, {	-- Anatoly Will Talk
 					sourceQuest = 12329,	-- Fate and Coincidence
 					qg = 26935,	-- Sasha
 					coord = { 57.5, 41.2, GRIZZLY_HILLS },
 					groups = {
+						objective(1, {	-- 0/1 Tatjana Delivered
+							provider = { "i", 37665 },	-- Tranquilizer Dart
+						}),
 						i(38748),	-- Seal of the Slumbering Wolf
 						i(38744),	-- Solstice Signet
 						i(38752),	-- Tatjana's Pendant
@@ -329,8 +360,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26883,	-- Raegar Breakbrow
 					coord = { 77.0, 48.6, GRIZZLY_HILLS },
 					races = ALLIANCE_ONLY,
+					qi = 36935,	-- Raegar's Explosives (PQI!)
 					groups = {
-						i(36935),	-- Raegar's Explosives (QI!)
+						objective(1, {	-- 0/1 Dun Argol Power Core Destroyed
+							provider = { "n", 27075 },	-- Dun Argol Power Core
+							coord = { 76.4, 63.2, GRIZZLY_HILLS },
+						}),
 					},
 				}),
 				pvp(q(12170, {	-- Blackriver Brawl
@@ -422,6 +457,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26875,	-- Lieutenant Dumont
 					coord = { 31.8, 60.1, GRIZZLY_HILLS },
 					races = ALLIANCE_ONLY,
+					qi = 37572,	-- Cedar Chest (PQI!)
 				}),
 				pvp(q(12315, {	-- Crush Captain Brightwater!
 					qg = 27532,	-- General Khazgar
@@ -439,12 +475,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26885,	-- Mountaineer Kilian
 					coord = { 76.9, 48.4, GRIZZLY_HILLS },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/8 Iron Dwarf Images Captured
+							provider = { "i", 37045 },	-- Kilian's Camera
+						}),
+					},
 				}),
 				q(12202, {	-- Cultivating an Image (H)
 					sourceQuest = 12201,	-- The Overseer's Shadow
 					qg = 26666,	-- Scout Vor'takh
 					coord = { 65.1, 47.6, GRIZZLY_HILLS },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/8 Iron Dwarf Images Captured
+							provider = { "i", 37125 },	-- Rokar's Camera
+						}),
+					},
 				}),
 				q(12054, {	-- Deciphering the Journal
 					sourceQuest = 12026,	-- The Damaged Journal
@@ -463,6 +509,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27037,	-- Hidetrader Jun'ik
 					coord = { 22.0, 65.1, GRIZZLY_HILLS },
 					races = HORDE_ONLY,
+					qi = 39665,	-- Bundle of Hides (PQI!)
 				}),
 				q(12105, {	-- Descent into Darkness
 					provider = { "i", 36940 },	-- Mikhail's Journal
@@ -483,13 +530,23 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27262,	-- Windseer Grayhorn
 					coord = { 22.5, 62.8, GRIZZLY_HILLS },
 					races = HORDE_ONLY,
+					qi = 37306,	-- Verdant Torch (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Vordrassil's Ashes
+							provider = { "i", 37303 },	-- Vordrassil's Ashes
+						}),
+					},
 				}),
 				q(12227, {	-- Doing Your Duty
 					sourceQuest = 12226,	-- Just Passing Through
 					qg = 27277,	-- Master Woodsman Anderhol
 					coord = { 32.1, 59.9, GRIZZLY_HILLS },
 					races = ALLIANCE_ONLY,
+					qi = 37247,	-- Anderhol's Slider Cider (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Partially Processed Amberseeds
+							provider = { "i", 37250 },	-- Partially Processed Amberseeds
+						}),
 						i(38745),	-- Fetid Loop
 						i(38747),	-- Mildly Tarnished Ring
 						i(38746),	-- Rancid Signet
@@ -564,6 +621,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 22.5, 62.8, GRIZZLY_HILLS },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/6 Imperial Eagle's sight bound
+							provider = { "i", 37877 },	-- Silver Feather
+						}),
 						i(38760),	-- Insignia of Bloody Fire
 						i(38761),	-- Mendicant's Charm
 						i(38762),	-- Talon of Hatred
@@ -583,6 +643,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26424,	-- Samir
 					coord = { 16.1, 47.6, GRIZZLY_HILLS },
 					groups = {
+						objective(1, {	-- 0/1 Captured Live Ice Troll
+							provider = { "i", 35736 },	-- Bounty Hunter's Cage
+						}),
 						i(39116),	-- Grinder of Reverse Emancipation
 						i(39142),	-- Mace of Helotry
 						i(39129),	-- Spike of Renounced Autonomy
@@ -600,7 +663,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12094,	-- Latent Power
 					qg = 26420,	-- Gavrock
 					coord = { 79.7, 33.5, GRIZZLY_HILLS },
+					qi = 36796,	-- Gavrock's Runebreaker (PQI!)
 					groups = {
+						objective(1, {	-- 0/4 Runed Giants Freed
+							provider = { "n", 26783 },	-- Freed Giant
+						}),
 						i(39119),	-- Bondsniper
 						i(39109),	-- Branch of the Roaming Spirit
 						i(39117),	-- Liberator's Blade
@@ -641,6 +708,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26860,	-- Conqueror Krenna
 					coord = { 20.7, 64.1, GRIZZLY_HILLS },
 					races = HORDE_ONLY,
+					qi = 37831,	-- Mikhail's Journal (PQI!)
 				}),
 				q(12175, {	-- Grey Worg Hides
 					qg = 27037,	-- Hidetrader Jun'ik
@@ -763,6 +831,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27037,	-- Hidetrader Jun'ik
 					coord = { 22.0, 65.1, GRIZZLY_HILLS },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Coal
+							provider = { "i", 3857 },	-- Coal
+						}),
+						objective(2, {	-- 0/5 Simple Flour
+							provider = { "i", 30817 },	-- Simple Flour
+						}),
+					},
 				}),
 				q(12226, {	-- Just Passing Through
 					sourceQuest = 12225,	-- Mmm... Amberseeds!
@@ -818,6 +894,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12093,	-- Runes of Compulsion
 					qg = 26420,	-- Gavrock
 					coord = { 79.7, 33.6, GRIZZLY_HILLS },
+					qi = 36787,	-- Shard of Gavrock (PQI!)
 				}),
 				pvp(q(12296, {	-- Life or Death
 					qg = 27484,	-- Rheanna
@@ -855,6 +932,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26666,
 					coord = { 65.1, 47.6, GRIZZLY_HILLS },
 					races = HORDE_ONLY,
+					qi = 37071,	-- Overseer Disguise Kit (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Message from Loken received
+							provider = { "n", 27212 },	-- Image of Loken
+						}),
+					},
 				}),
 				q(12183, {	-- Looking the Part
 					sourceQuest = 12180,	-- The Captive Prospectors
@@ -890,6 +973,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 59.0, 26.6, GRIZZLY_HILLS },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/5 Highland Mustangs Returned
+							provider = { "i", 37708 },	-- Stick
+						}),
+						objective(2, {	-- 0/5 Wild Carrot
+							provider = { "i", 37707 },	-- Wild Carrot
+						}),
 						i(37708, {	-- Stick
 							collectible = false,
 						}),
@@ -929,6 +1018,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12042,	-- Heart of the Ancients
 					provider = { "o", 188365 },	-- Heart of the Ancients
 					coord = { 36.9, 32.3, GRIZZLY_HILLS },
+					groups = {
+						objective(1, {	-- 0/1 Heart of the Ancients
+							provider = { "i", 36739 },	-- Heart of the Ancients
+						}),
+					},
 				}),
 				q(12113, {	-- Nice to Meat You
 					qg = 26884,	-- Harkor
@@ -968,6 +1062,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12328,	-- Ruuna's Request
 					qg = 27581,	-- Ruuna the Blind
 					coord = { 44.0, 47.9, GRIZZLY_HILLS },
+					groups = {
+						objective(1, {	-- 0/1 Vision from the Past
+							provider = { "i", 37661 },	-- Gossamer Potion
+						}),
+					},
 				}),
 				pvp(q(12288, {	-- Overwhelmed!
 					qg = 27464,	-- Aumana
@@ -1001,7 +1100,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26885,	-- Mountaineer Kilian
 					coord = { 76.9, 48.4, GRIZZLY_HILLS },
 					races = ALLIANCE_ONLY,
+					qi = 37071,	-- Overseer Disguise Kit (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Message from Loken received
+							provider = { "n", 27212 },	-- Image of Loken
+						}),
 						i(39017),	-- Belt of Keen Hearing
 						i(39046),	-- Shoulderpads of Imminent Disaster
 						i(38713),	-- Spaulders of Foresight
@@ -1015,11 +1118,27 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 26260,	-- Kurun
 					coord = { 65.7, 17.7, GRIZZLY_HILLS },
+					groups = {
+						objective(2, {	-- 0/5 Boulder
+							provider = { "i", 35734 },	-- Boulder
+						}),
+					},
 				}),
 				q(12070, {	-- Rallying the Troops
 					sourceQuest = 11982,	-- Raining Down Destruction
 					qg = 26260,	-- Kurun
 					coord = { 65.7, 17.7, GRIZZLY_HILLS },
+					qi = 36764,	-- Shard of the Earth (PQI!)
+					groups = {
+						objective(1, {	-- 0/5 Grizzly Hills Giants Rallied
+							provider = { "n", 26261 },	-- Grizzly Hills Giant
+							coord = { 68.0, 14.6, GRIZZLY_HILLS },
+						}),
+						objective(2, {	-- 0/5 Iron Rune Avengers Slain
+							provider = { "n", 26786 },	-- Iron Rune Avenger
+							coord = { 68.4, 9.6, GRIZZLY_HILLS },
+						}),
+					},
 				}),
 				q(12770, {	-- Reallocating Resources
 					altQuests = { 12789 },	-- Into the Breach
@@ -1111,6 +1230,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11991,	-- Subject to Interpretation
 					qg = 26500,	-- Image of Drakuru
 					coord = { 13.2, 60.8, GRIZZLY_HILLS },
+					groups = {
+						objective(1, {	-- 0/1 Eye of the Prophets
+							provider = { "i", 35806 },	-- Eye of the Prophets
+						}),
+						objective(2, {	-- 0/1 Zim'bo's Mojo
+							provider = { "i", 35836 },	-- Zim'bo's Mojo
+							coord = { 14.4, 37.8, GRIZZLY_HILLS },
+							cr = 26544,	-- Warlord Zim'bo
+						}),
+					},
 				}),
 				q(12134, {	-- Sasha's Hunt
 					sourceQuest = 12329,	-- Fate and Coincidence
@@ -1130,11 +1259,17 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12483,	-- Shimmercap Stew
 					qg = 26519,	-- Prigmon
 					coord = { 15.7, 46.6, GRIZZLY_HILLS },
+					qi = 38144,	-- Harkor's Ingredients (PQI!)
 				}),
 				q(12484, {	-- Scourgekabob
 					sourceQuest = 11990,	-- Vial of Visions
 					qg = 26519,	-- Prigmon
 					coord = { 15.7, 46.6, GRIZZLY_HILLS },
+					groups = {
+						objective(2, {	-- 0/1 Scourged Troll Mummy
+							provider = { "i", 38149 },	-- Scourged Troll Mummy
+						}),
+					},
 				}),
 				q(12037, {	-- Search and Rescue
 					sourceQuest = 12029,	-- Seared Scourge
@@ -1150,23 +1285,48 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12484,	-- Scourgekabob
 					qg = 26604,	-- Mack Fearsen
 					coord = { 16.6, 48.2, GRIZZLY_HILLS },
+					groups = {
+						objective(1, {	-- 0/20 Scourge Trolls Burned
+							provider = { "i", 35908 },	-- Mack's Dark Grog
+						}),
+					},
 				}),
 				q(12038, {	-- Seared Scourge (daily)
 					sourceQuest = 12029,	-- Seared Scourge
 					qg = 26604,	-- Mack Fearsen
 					coord = { 16.6, 48.2, GRIZZLY_HILLS },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/30 Scourge Trolls Burned
+							provider = { "i", 35908 },	-- Mack's Dark Grog
+						}),
+					},
 				}),
 				q(12222, {	-- Secrets of the Flamebinders
 					sourceQuest = 12294,	-- A Tentative Pact
 					qg = 27391,	-- Woodsman Drake
 					coord = { 32.4, 59.9, GRIZZLY_HILLS },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/3 Flame-Imbued Talisman
+							provider = { "i", 37229 },	-- Flame-Imbued Talisman
+							crs = {
+								27259,	-- Dragonflayer Flamebinder
+								27260,	-- Dragonflayer Huscarl
+							},
+						}),
+					},
 				}),
 				q(12121, {	-- See You on the Other Side
 					sourceQuest = 12120,	-- Drak'aguul's Mallet
 					qg = 26886,	-- Kraz
 					coord = { 73.9, 34.1, GRIZZLY_HILLS },
+					qi = 36834,	-- Charged Drakil'jin Mallet (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Death by Warlord Jin'arrak
+							provider = { "n", 26902 },	-- Essence of Warlord Jin'arrak
+						}),
+					},
 				}),
 				pvp(q(12443, {	-- Seeking Solvent (A)
 					qg = 27495,	-- Barblefink
@@ -1258,6 +1418,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26212,	-- Captain Gryan Stoutmantle
 					coord = { 59.4, 26.0, GRIZZLY_HILLS },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Howlin' Good Moonshine
+							provider = { "i", 35796 },	-- Howlin' Good Moonshine
+						}),
+					},
 				}),
 				q(12159, {	-- Souls at Unrest
 					sourceQuest = 12158,	-- Hollowstone Mine
@@ -1265,6 +1430,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 55.1, 23.4, GRIZZLY_HILLS },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/8 Miner at Rest
+							provider = { "i", 37932 },	-- Miner's Lantern
+						}),
 						i(39034),	-- Bearskin Helm
 						i(39099),	-- Carapace of the Fallen
 						i(39064),	-- Hide-Lined Chestguard
@@ -1313,7 +1481,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11990,	-- Vial of Visions
 					qg = 26423,	-- Drakuru
 					coord = { 16.4, 47.8, GRIZZLY_HILLS },
+					qi = 35797,	-- Drakuru's Elixir (PQI!)
 					groups = {
+						objective(1, {	-- 0/5 Frozen Mojo
+							provider = { "i", 35799 },	-- Frozen Mojo
+							crs = {
+								26425,	-- Drakkari Warrior
+								26446,	-- Ice Serpent
+								26447,	-- Drakkari Shaman
+							},
+						}),
 						i(39020),	-- Drakuru's Ghastly Helm
 						i(38716),	-- Ethereal Hood
 						i(39049),	-- Helm of Spirit Links
@@ -1336,6 +1513,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27102,	-- Gorgonna
 					coord = { 20.9, 64.0, GRIZZLY_HILLS },
 					races = HORDE_ONLY,
+					qi = 37741,	-- Letter of Amnesty (PQI!)
 				}),
 				q(12216, {	-- Take Their Rear!
 					sourceQuest = 12212,	-- Replenishing the Storehouse
@@ -1375,6 +1553,23 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26885,	-- Mountaineer Kilian
 					coord = { 76.9, 48.4, GRIZZLY_HILLS },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Prospector Gann Rescued
+							provider = { "n", 27113 },	-- Prospector Gann <Explorers' League>
+							coord = { 76.4, 55.2, GRIZZLY_HILLS },
+						}),
+						objective(2, {	-- 0/1 Prospector Torgan Rescued
+							provider = { "n", 27114 },	-- Prospector Torgan <Explorers' League>
+							coord = { 76.2, 58.4, GRIZZLY_HILLS },
+						}),
+						objective(3, {	-- 0/1 Prospector Varana Rescued
+							provider = { "n", 27115 },	-- Prospector Varana <Explorers' League>
+							coord = { 75.8, 61.0, GRIZZLY_HILLS },
+						}),
+						objective(4, {	-- 0/3 Dun Argol Cage Key
+							provider = { "i", 37013 },	-- Dun Argol Cage Key
+						}),
+					},
 				}),
 				q(12468, {	-- The Conqueror's Task
 					sourceQuests = {
@@ -1433,11 +1628,29 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					provider = { "o", 188261 },	-- Battered Journal
 					coord = { 64.2, 19.7, GRIZZLY_HILLS },
 					races = ALLIANCE_ONLY,
+					qi = 35739,	-- Incomplete Journal (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Brann Bronzebeard's Journal
+							provider = { "i", 35738 },	-- Brann Bronzebeard's Journal
+						}),
+						objective(2, {	-- 0/8 Missing Journal Page
+							provider = { "i", 35737 },	-- Missing Journal Page
+						}),
+					},
 				}),
 				q(12026, {	-- The Damaged Journal (H)
 					provider = { "o", 188261 },	-- Battered Journal
 					coord = { 64.2, 19.7, GRIZZLY_HILLS },
 					races = HORDE_ONLY,
+					qi = 35739,	-- Incomplete Journal (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Brann Bronzebeard's Journal
+							provider = { "i", 35738 },	-- Brann Bronzebeard's Journal
+						}),
+						objective(2, {	-- 0/8 Missing Journal Page
+							provider = { "i", 35737 },	-- Missing Journal Page
+						}),
+					},
 				}),
 				q(12213, {	-- The Darkness Beneath
 					sourceQuest = 12413,	-- Attack on Silverbrook	-- TODO: verify
@@ -1492,6 +1705,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26944,	-- Soulok Stormfury
 					coord = { 65.0, 47.8, GRIZZLY_HILLS },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/15 Highland Mustangs Frightened
+							provider = { "i", 37716 },	-- Flashbang Grenade
+						}),
+					},
 				}),
 				q(12153, {	-- The Iron Thane and His Anvil
 					sourceQuest = 12138,	-- ... Or Maybe We Don't
@@ -1527,10 +1745,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 77.0, 48.6, GRIZZLY_HILLS },
 					races = ALLIANCE_ONLY,
 					groups = {
-						i(36848),	-- War Golem Blueprint (QI!) Obtained from combining all three sections
-						i(36849),	-- Golem Blueprint Section 1 (QI!)
-						i(36850),	-- Golem Blueprint Section 2 (QI!)
-						i(36851),	-- Golem Blueprint Section 3 (QI!)
+						objective(1, {	-- 0/1 War Golem Blueprint
+							provider = { "i", 36848 },	-- War Golem Blueprint
+						}),
+						objective(2, {	-- 0/1 Golem Blueprint Section 1
+							provider = { "i", 36849 },	-- Golem Blueprint Section 1
+						}),
+						objective(3, {	-- 0/1 Golem Blueprint Section 2
+							provider = { "i", 36850 },	-- Golem Blueprint Section 2
+						}),
+						objective(4, {	-- 0/1 Golem Blueprint Section 3
+							provider = { "i", 36851 },	-- Golem Blueprint Section 3
+						}),
 					},
 				}),
 				q(11988, {	-- The Runic Keystone
@@ -1689,6 +1915,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11984,	-- Filling the Cages
 					qg = 26423,	-- Drakuru
 					coord = { 16.4, 47.8, GRIZZLY_HILLS },
+					groups = {
+						objective(2, {	-- 0/1 Dull Carving Knife
+							provider = { "i", 38083 },	-- Dull Carving Knife
+						}),
+					},
 				}),
 				q(12003, {	-- Uncovering the Tunnels
 					sourceQuest = 12002,	-- Brothers in Battle
@@ -1790,6 +2021,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27295,	-- Hierophant Thayreen
 					coord = { 31.1, 59.4, GRIZZLY_HILLS },
 					races = ALLIANCE_ONLY,
+					qi = 37306,	-- Verdant Torch (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Vordrassil's Ashes
+							provider = { "i", 37303 },	-- Vordrassil's Ashes
+						}),
+					},
 				}),
 				q(12250, {	-- Vordrassil's Seeds (A)
 					sourceQuests = {
