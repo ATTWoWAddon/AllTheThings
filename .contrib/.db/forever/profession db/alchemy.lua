@@ -173,6 +173,7 @@ i(250980, 1251733);	-- Superior Spellblasting Potion
 i(250986, 1251739);	-- Superior Frenzy Potion
 i(250992, 1251745);	-- Superior Mender's Potion
 i(284871, 1317279);	-- Transmute: Legionite
+i(18257, 22732);	-- Major Rejuvenation Potion
 --[[
 --- UNKNOWN ---
 r(2365),	-- Draught of Tongues
@@ -192,7 +193,6 @@ i(274280, 1293562);	-- Flask of Natural Swiftness
 i(20761, 25146);	-- Transmute: Elemental Fire
 i(13483, 17560);	-- Transmute: Fire to Earth
 -- MC
-i(18257, 22732);	-- Major Rejuvenation Potion
 -- ZG
 i(20012, 24366);	-- Greater Dreamless Sleep Potion
 i(20011, 24365);	-- Mageblood Elixir

@@ -207,6 +207,8 @@ i(249524, 1248599);	-- Enchant Bracer - Superior Agility
 i(22392, 27837);	-- Enchant 2H Weapon - Agility
 i(19445, 23800);	-- Enchant Weapon - Agility
 i(279297, 1306522);	-- Libram of Infusion
+i(19446, 23801);	-- Enchant Bracer - Mana Regeneration
+i(19447, 23802);	-- Enchant Bracer - Healing Power
 --- UNKNOWN ---
 --[[
 r(1217189),	-- Enchant Bracer - Spell Power
@@ -255,8 +257,6 @@ i(19449, 23804);	-- Enchant Weapon - Mighty Intellect
 i(18260, 22750);	-- Enchant Weapon - Healing Power
 i(18259, 22749);	-- Enchant Weapon - Spell Power
 -- Argent Dawn P3
-i(19446, 23801);	-- Enchant Bracer - Mana Regeneration
-i(19447, 23802);	-- Enchant Bracer - Healing Power
 -- Silithus P4
 -- ZG
 i(20757, 25130);	-- Brilliant Mana Oil

@@ -7,9 +7,6 @@ i(0, 2018);			-- Blacksmithing (Apprentice)
 i(0, 3100);			-- Blacksmithing (Journeyman)
 i(0, 3538);			-- Blacksmithing (Expert)
 i(0, 9785);			-- Blacksmithing (Artisan)
-i(0, 1252250);		-- Acolyte's Chain Helm
-i(0, 1252245);		-- Acolyte's Chain Leggings
-i(0, 1252240);		-- Acolyte's Chain Shirt
 i(0, 20201);		-- Arcanite Rod
 i(0, 19669);		-- Arcanite Skeleton Key
 i(0, 10001);		-- Big Black Mace
@@ -34,9 +31,6 @@ i(0, 8880);			-- Copper Dagger
 i(0, 2737);			-- Copper Mace
 i(0, 1245287);		-- Copper Rod
 i(0, 2739);			-- Copper Shortsword
-i(0, 1252251);		-- Crusader's Chain Helm
-i(0, 1252246);		-- Crusader's Chain Leggings
-i(0, 1252241);		-- Crusader's Chain Shirt
 i(0, 16639);		-- Dense Grinding Stone
 i(0, 16641);		-- Dense Sharpening Stone
 i(0, 16640);		-- Dense Weightstone
@@ -45,8 +39,6 @@ i(0, 15972);		-- Glinting Steel Dagger
 i(0, 1252231);		-- Glowing Copper Boots
 i(0, 14379);		-- Golden Rod
 i(0, 19667);		-- Golden Skeleton Key
-i(0, 1252248);		-- Guard's Chain Helm
-i(0, 1252243);		-- Guard's Chain Leggings
 i(0, 3296);			-- Heavy Bronze Mace
 i(0, 3292);			-- Heavy Copper Broadsword
 i(0, 7408);			-- Heavy Copper Maul
@@ -60,9 +52,6 @@ i(0, 8768);			-- Iron Buckle
 i(0, 9961);			-- Mithril Coif
 i(0, 2672);			-- Patterned Bronze Bracers
 i(0, 6517);			-- Pearl-handled Dagger
-i(0, 1252249);		-- Protector's Chain Helm
-i(0, 1252244);		-- Protector's Chain Leggings
-i(0, 1252239);		-- Protector's Chain Shirt
 i(0, 7817);			-- Rough Bronze Boots
 i(0, 2670);			-- Rough Bronze Cuirass
 i(0, 2668);			-- Rough Bronze Leggings
@@ -75,7 +64,6 @@ i(0, 2666);			-- Runed Copper Belt
 i(0, 2664);			-- Runed Copper Bracers
 i(0, 3323);			-- Runed Copper Gauntlets
 i(0, 3324);			-- Runed Copper Pants
-i(0, 1252292);		-- Shining Mithril Helm
 i(0, 2675);			-- Shining Silver Breastplate
 i(0, 7818);			-- Silver Rod
 i(0, 19666);		-- Silver Skeleton Key
@@ -88,8 +76,6 @@ i(0, 1252230);		-- Strange Copper Boots
 i(0, 3294);			-- Thick War Axe
 i(0, 14380);		-- Truesilver Rod
 i(0, 19668);		-- Truesilver Skeleton Key
-i(0, 1252247);		-- Veteran's Chain Helm
-i(0, 1252242);		-- Veteran's Chain Leggings
 i(0, 3501);			-- Green Iron Bracers
 i(0, 3502);			-- Green Iron Helm
 i(0, 3506);			-- Green Iron Leggings
@@ -109,6 +95,9 @@ i(0, 1230171);		-- Sharpening Wheel
 --- ITEM ---
 i(251358, 1252255);	-- Acolyte's Boots
 i(251368, 1252265);	-- Acolyte's Chain Belt
+i(251353, 1252250);	-- Acolyte's Chain Helm
+i(251348, 1252245);	-- Acolyte's Chain Leggings
+i(251343, 1252240);	-- Acolyte's Chain Shirt
 i(251363, 1252260);	-- Acolyte's Gloves
 i(251383, 1252280);	-- Acolyte's Silvered Chain Helm
 i(251378, 1252275);	-- Acolyte's Silvered Chain Leggings
@@ -145,6 +134,9 @@ i(275602, 1297142);	-- Clutchlord's Support
 i(3609, 3321);		-- Copper Chain Vest
 i(251359, 1252256);	-- Crusader's Boots
 i(251369, 1252266);	-- Crusader's Chain Belt
+i(251354, 1252251);	-- Crusader's Chain Helm
+i(251349, 1252246);	-- Crusader's Chain Leggings
+i(251344, 1252241);	-- Crusader's Chain Shirt
 i(251384, 1252281);	-- Crusader's Silvered Chain Helm
 i(251379, 1252276);	-- Crusader's Silvered Chain Leggings
 i(251374, 1252271);	-- Crusader's Silvered Chain Shirt
@@ -176,6 +168,8 @@ i(3612, 3336);		-- Green Iron Gauntlets
 i(3870, 3504);		-- Green Iron Shoulders
 i(251356, 1252253);	-- Guard's Boots
 i(251366, 1252263);	-- Guard's Chain Belt
+i(251351, 1252248);	-- Guard's Chain Helm
+i(251346, 1252243);	-- Guard's Chain Leggings
 i(251361, 1252258);	-- Guard's Gloves
 i(251381, 1252278);	-- Guard's Silvered Chain Helm
 i(251376, 1252273);	-- Guard's Silvered Chain Leggings
@@ -246,6 +240,9 @@ i(251426, 1252323);	-- Prefect's Waistguard
 i(251436, 1252333);	-- Prefect's Wristguards
 i(251357, 1252254);	-- Protector's Boots
 i(251367, 1252264);	-- Protector's Chain Belt
+i(251352, 1252249);	-- Protector's Chain Helm
+i(251347, 1252244);	-- Protector's Chain Leggings
+i(251342, 1252239);	-- Protector's Chain Shirt
 i(251362, 1252259);	-- Protector's Gloves
 i(251382, 1252279);	-- Protector's Silvered Chain Helm
 i(251377, 1252274);	-- Protector's Silvered Chain Leggings
@@ -271,6 +268,7 @@ i(251414, 1252311);	-- Sentinel's Sabatons
 i(251424, 1252321);	-- Sentinel's Waistguard
 i(251434, 1252331);	-- Sentinel's Wristguards
 i(3869, 3500);		-- Shadow Crescent Axe
+i(251395, 1252292);	-- Shining Mithril Helm
 i(274014, 1292983);	-- Shoulders of Glory
 i(5578, 2673);		-- Silvered Bronze Breastplate
 i(10424, 12259);	-- Silvered Bronze Leggings
@@ -294,6 +292,8 @@ i(12704, 16662);	-- Thorium Leggings
 i(12692, 16651);	-- Thorium Shield Spike
 i(251355, 1252252);	-- Veteran's Boots
 i(251365, 1252262);	-- Veteran's Chain Belt
+i(251350, 1252247);	-- Veteran's Chain Helm
+i(251345, 1252242);	-- Veteran's Chain Leggings
 i(251360, 1252257);	-- Veteran's Gloves
 i(251380, 1252277);	-- Veteran's Silvered Chain Helm
 i(251375, 1252272);	-- Veteran's Silvered Chain Leggings
@@ -357,6 +357,8 @@ i(251467, 1252364);	-- Thorium Poleaxe
 i(19203, 23632);	-- Girdle of the Dawn
 i(19205, 23633);	-- Gloves of the Dawn
 i(20553, 24912);	-- Darkrune Gauntlets
+i(20554, 24914);	-- Darkrune Breastplate
+i(20555, 24913);	-- Darkrune Helm
 --- UNKNOWN ---
 --[[
 r(1224636),	-- Scarlet Soldier's Grips
@@ -419,8 +421,6 @@ i(19779, 24139);	-- Darksoul Breastplate
 i(19780, 24140);	-- Darksoul Leggings
 i(19781, 24141);	-- Darksoul Shoulders
 -- Silithus P4
-i(20554, 24914);	-- Darkrune Breastplate
-i(20555, 24913);	-- Darkrune Helm
 -- P5
 i(22209, 27585);	-- Heavy Obsidian Belt
 i(22214, 27588);	-- Light Obsidian Belt
