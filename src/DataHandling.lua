@@ -95,6 +95,18 @@ local function Visibility_Trackable_Thing(group)
 		return visible and 2 or nil
 	end
 end
+-- A Bounty (isBounty) is listed like an Objective: it shows (and keeps what it is inside of in the list) without
+-- counting toward any total, so players can find it and report what it drops
+local function Visibility_Bounty_Group(group)
+	if group.isBounty then
+		return (not group.saved or GroupVisibilityFilter(group)) and 2 or nil
+	end
+end
+local function Visibility_Bounty_Thing(group)
+	if group.isBounty then
+		return (not group.saved or ThingVisibilityFilter(group)) and 2 or nil
+	end
+end
 local function Visibility_Custom(group)
 	if group.OnSetVisibility then
 		return group:OnSetVisibility()
@@ -114,6 +126,8 @@ if app.__perf then
 	Visibility_Trackable_Group = app.__perf.CaptureFunction(Visibility_Trackable_Group, "Visibility_Trackable_Group", "app.Modules.DataHandling")
 	Visibility_Trackable_Thing = app.__perf.CaptureFunction(Visibility_Trackable_Thing, "Visibility_Trackable_Thing", "app.Modules.DataHandling")
 	Visibility_Custom = app.__perf.CaptureFunction(Visibility_Custom, "Visibility_Custom", "app.Modules.DataHandling")
+	Visibility_Bounty_Group = app.__perf.CaptureFunction(Visibility_Bounty_Group, "Visibility_Bounty_Group", "app.Modules.DataHandling")
+	Visibility_Bounty_Thing = app.__perf.CaptureFunction(Visibility_Bounty_Thing, "Visibility_Bounty_Thing", "app.Modules.DataHandling")
 	Visibility_LootMode = app.__perf.CaptureFunction(Visibility_LootMode, "Visibility_LootMode", "app.Modules.DataHandling")
 end
 local GroupVisibilityChecks = {
@@ -122,6 +136,7 @@ local GroupVisibilityChecks = {
 	Visibility_Cost,
 	Visibility_Upgrade,
 	Visibility_Trackable_Group,
+	Visibility_Bounty_Group,
 	Visibility_Custom,
 }
 local ThingVisibilityChecks = {
@@ -130,6 +145,7 @@ local ThingVisibilityChecks = {
 	Visibility_Cost,
 	Visibility_Upgrade,
 	Visibility_Trackable_Thing,
+	Visibility_Bounty_Thing,
 	Visibility_Custom,
 }
 -- Local caches for some heavily used functions within updates
