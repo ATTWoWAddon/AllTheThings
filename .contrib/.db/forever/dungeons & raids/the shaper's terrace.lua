@@ -117,6 +117,24 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			}),
 		}),
 		n(ZONE_DROPS, {
+			i(252938, {	-- Pattern: Blue Dragonscale Helm (RECIPE!)
+				crs = {
+					261770,	-- Azurepetal Trapper
+					261774,	-- Azurepetal Flayer
+					261780,	-- Quickpetal Lasher
+					262164,	-- Emerald Flayer
+					262166,	-- Emerald Overgrowth
+					262167,	-- Emerald Seedling
+					262168,	-- Emerald Harvester
+					262188,	-- Emberleaf Flayer
+					262190,	-- Emberleaf Germinator
+					262191,	-- Emberleaf Scorcher
+					262197,	-- Quickpetal Flayer
+				},
+			}),
+			i(252882, {	-- Pattern: Tooled Leather Crown (RECIPE!)
+				cr = 272319,	-- Scorching Elemental
+			}),
 			i(287042, {	-- Pauldrons of the Stone Guardian
 				crs = {
 					253214,	-- Ravasaur Hunter

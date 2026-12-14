@@ -607,6 +607,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 					7029,	-- Blackrock Battlemaster
 				},
 			}),
+			i(252887, {	-- Pattern: Tooled Leather Epaulets (RECIPE!)
+				cr = 9777,	-- Flamekin Sprite
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(15732, {	-- Pattern: Volcanic Leggings (RECIPE!)
 				description = "Drops from Firegut Brutes, which are found around Dreadmaul Rock and inside the Firegut Furnace cavern. The entrance to Firegut Furnace is at the southwestern side of Dreadmaulk Rock. Firegut Ogre Mages very often spawn in place of Firegut Brutes.",
 				coords = {

@@ -239,6 +239,23 @@ instanceroot(2998, {	-- Excavation Site: Wetlands
 					260810,	-- Highland Snapper
 				},
 			}),
+			i(286984, {	-- Mark of the Marsh
+				maps = { MAP.WETLANDS },
+				crs = {
+					260796,	-- Marsh Crocolisk
+					260797,	-- Elder Crocolisk
+					260798,	-- Young Crocolisk
+					260799,	-- Young Riptooth
+					260800,	-- Thicket Lurker
+					260801,	-- Thicket Hunter
+					260803,	-- Highland Spider
+					260804,	-- Highland Lurker
+					260809,	-- Highland Tortoise
+					260810,	-- Highland Snapper
+					271732,	-- Thicket Stalker
+					274715,	-- Marsh Skulker
+				},
+			}),
 			i(286985, {	-- Thicket Bindings
 				crs = {
 					260800,	-- Thicket Lurker

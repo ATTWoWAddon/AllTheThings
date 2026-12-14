@@ -1629,7 +1629,6 @@ i(8164),	-- Test Stationery
 i(8195),	-- Nightscape Cloak
 i(8243),	-- Scooby Snack
 i(8383),	-- Plain Letter
-i(8388),	-- Pattern: Nightscape Cloak
 i(8425),	-- Parrot Droppings
 i(8426),	-- Large Ruffled Feather
 i(8427),	-- Mutilated Rat Carcass
@@ -6274,11 +6273,6 @@ i(252673),	-- Shen'dar Village Offering Coffer
 i(252674),	-- Indari's Offering
 i(252675),	-- Taleen's Offering
 i(252678),	-- Demon Dust
-i(252882),	-- Pattern: Tooled Leather Crown
-i(252884),	-- Pattern: Wicked Leather Shoulders \\ Pattern: Wicked Leather Shoulder
-i(252887),	-- Pattern: Tooled Leather Epaulets
-i(252917),	-- Pattern: Charged Scorpid Shoulders \\ Pattern: Charged Scorpid Shoulder
-i(252938),	-- Pattern: Blue Dragonscale Helm
 i(253017),	-- Corrupted Felbloom
 i(253258),	-- The Hum Gun
 i(253259),	-- Cool Heat
@@ -6296,9 +6290,6 @@ i(254006),	-- Pattern: Fiery Slippers
 i(254008),	-- Pattern: Black Slippers
 i(254010),	-- Pattern: Golden Slippers
 i(254012),	-- Pattern: Radiant Slippers
-i(254128),	-- Pattern: Ghostweave Mantle
-i(254130),	-- Pattern: Ghostweave Boots
-i(254136),	-- Pattern: Ghostweave Hood
 i(254380),	-- Arcane-Infused Net
 i(254549),	-- [UNUSED] Mine Water Sample Kit
 i(254550),	-- Jangolode Water Sample
@@ -6379,7 +6370,6 @@ i(263434),	-- Winged Beast Staff
 i(263435),	-- Mark of Urs'endris
 i(263436),	-- Firestorm Totem
 i(263930),	-- Farholde Scouting Report
-i(264227),	-- Schematic: EZ-Thro Dark Bomb
 i(264236),	-- Schematic: Gnomish Weather Machine
 i(264238),	-- Schematic: SAF-T Nitro Boosts
 i(264239),	-- Schematic: EZ-Thro Magnetic Displacer
@@ -7057,7 +7047,6 @@ i(284583),	-- Coin Pouch
 i(284585),	-- Coin Pouch
 i(284586),	-- Coin Pouch
 i(284597),	-- Monster - Mace, Thaurissan Hammer
-i(284871),	-- Recipe: Transmute Legionite
 i(285242),	-- Monster - 2H Mace, Barrow Deeps - Red
 i(285326),	-- Leafre's Ring of Armor Piercing
 i(285872),	-- Mantle of the Grand Crusader

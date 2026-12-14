@@ -1592,6 +1592,10 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 				cr = 7139,	-- Irontree Stomper
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
+			i(254136, {	-- Pattern: Ghostweave Hood (RECIPE!)
+				cr = 7149,	-- Withered Protector
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(15752, {	-- Pattern: Living Leggings (RECIPE!)
 				coords = {
 					{ 62.6, 12.6, MAP.FELWOOD },

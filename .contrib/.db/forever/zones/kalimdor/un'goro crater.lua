@@ -1021,6 +1021,10 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 				cr = 6505,	-- Ravasaur
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
+			i(252882, {	-- Pattern: Tooled Leather Crown (RECIPE!)
+				cr = 6520,	-- Scorching Elemental
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(250181, {	-- Recipe: Raging Raptor Ribs (RECIPE!)
 				cr = 6508,	-- Venomhide Ravasaur
 				timeline = { TIMELINE.ADDED_1_60_1 },

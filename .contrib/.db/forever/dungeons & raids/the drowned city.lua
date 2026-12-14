@@ -11,6 +11,23 @@ instanceroot(2970, {	-- The Drowned City
 	lvl = 35,
 	groups = {
 		n(ZONE_DROPS, {
+			i(286998, {	-- Deep Flora Bindings
+				crs = {
+					250187,	-- Bladetooth Frenzy
+					258792,	-- Risen Sentry
+					258797,	-- Champion of the Deep
+					258799,	-- Brinescale Explorer
+					258804,	-- Brinescale Sorceress
+					258818,	-- Chasm Crawler
+					258897,	-- Makrura Snapper
+					259979,	-- Saltseer Murderer
+					259981,	-- Saltseer Cultist
+					259987,	-- Saltseer Manhunter
+					263196,	-- Profane Necromancer
+					263899,	-- Undying Offering
+					268321,	-- Bound Elemental
+				},
+			}),
 			i(286997),	-- Depth-Risen Leggings
 			i(287002, {	-- Risen Sentry's Links
 				cr = 258792,	-- Risen Sentry

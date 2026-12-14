@@ -2806,6 +2806,12 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			i(250176, {	-- Recipe: Savory Turtle Stew (RECIPE!)
 				cr = 249224,	-- Child of Tortolla
 			}),
+			i(284871, {	-- Recipe: Transmute Legionite (RECIPE!)
+				crs = {
+					249229,	-- Felguard Sentinel
+					252457,	-- Mazzogore
+				},
+			}),
 			i(273828, {	-- Recoiling Gnarlybark Staff
 				crs = {
 					264570,	-- Blackthorne Adept

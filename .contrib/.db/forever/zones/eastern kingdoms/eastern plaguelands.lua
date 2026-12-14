@@ -1709,6 +1709,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				cr = 11291,	-- Unliving Mossflayer
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
+			i(254130, {	-- Pattern: Ghostweave Boots (RECIPE!)
+				cr = 8520,	-- Plague Ravager
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(14477, {	-- Pattern: Ghostweave Gloves (RECIPE!)
 				cr = 8538,	-- Unseen Servant
 			}),
@@ -1721,6 +1725,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			i(252885, {	-- Pattern: Tooled Leather Bracers (RECIPE!)
 				cr = 8534,	-- Putrid Gargoyle
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
+			i(252884, {	-- Pattern: Wicked Leather Shoulders (RECIPE!)
+				cr = 8523,	-- Scourge Soldier
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(14485, {	-- Pattern: Wizardweave Leggings (RECIPE!)
@@ -1762,6 +1770,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			i(12811, {	-- Righteous Orb
 				description = "Can drop from any Scarlet Crusade member in Stratholme in addition to the Scarlet Oracle and the Crimson Elite in the Plaguelands.",
 				cr = 12339,	-- Demetria <The Scarlet Oracle>
+			}),
+			i(264227, {	-- Schematic: EZ-Thro Dark Bomb (RECIPE!)
+				cr = 8545,	-- Abomination
+				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(264226, {	-- Schematic: EZ-Thro Thorium Grenade (RECIPE!)
 				cr = 8527,	-- Scourge Guard
