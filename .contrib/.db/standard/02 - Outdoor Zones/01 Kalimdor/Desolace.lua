@@ -1046,9 +1046,9 @@ maproot(KALIMDOR, DESOLACE, {
 				isBreadcrumb = true,
 			}),
 			heroscall(q(28531, {	-- Hero's Call: Desolace!
+				sourceQuest = 25938,	-- Help for Desolace
 				timeline = { ADDED_4_0_3 },
 				maps = { DARNASSUS, THE_EXODAR },	-- Only found in Darnassus & The Exodar in Cataclysm.
-				lockCriteria = { 1, "questID", 25938 },	-- Help for Desolace
 				isBreadcrumb = true,
 				-- #if BEFORE 7.3.5
 				-- Cataclysm: Minimum is level 29. (TODO: Confirm this.)
