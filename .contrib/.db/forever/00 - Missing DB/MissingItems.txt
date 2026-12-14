@@ -2316,6 +2316,8 @@ i(12593),	-- Monster - Sword, Horde Sword Bronze
 i(12615),	-- Savage Mail Tunic
 i(12616),	-- Savage Mail Boots
 i(12617),	-- Savage Mail Shoulders
+i(12618),	-- Enchanted Thorium Breastplate
+i(12619),	-- Enchanted Thorium Leggings
 i(12629),	-- Monster - Axe, Horde Hatchet 01
 i(12725),	-- Plans: Enchanted Thorium Helm
 i(12726),	-- Plans: Enchanted Thorium Leggings
@@ -2996,6 +2998,7 @@ i(17142),	-- Shard of the Defiler
 i(17162),	-- Eric Test Item A
 i(17163),	-- Eric Test Item B
 i(17182),	-- Sulfuras, Hand of Ragnaros
+i(17193),	-- Sulfuron Hammer
 i(17195),	-- UNUSED ITEM
 i(17203),	-- Sulfuron Ingot
 i(17204),	-- Eye of Sulfuras
@@ -3081,6 +3084,7 @@ i(17731),	-- Scroll of Celebras
 i(17733),	-- Fist of Stone
 i(17747),	-- Razorlash Root
 i(17769),	-- Sagebrush Spaulders
+i(17771),	-- Elementium Bar
 i(17782),	-- Talisman of Binding Shard
 i(17783),	-- Talisman of Binding Fragment
 i(17802),	-- Thunderfury, Blessed Blade of the Windseeker DEPRECATED
@@ -3166,12 +3170,17 @@ i(18233),	-- Tear Stained Handkerchief
 i(18234),	-- Document from Boomstick Imports
 i(18236),	-- Gordok Chew Toy
 i(18237),	-- Mastiff Jawbone
+i(18251),	-- Core Armor Kit
 i(18252),	-- Pattern: Core Armor Kit
 i(18257),	-- Recipe: Major Rejuvenation Potion
 i(18259),	-- Formula: Enchant Weapon - Spell Power
 i(18260),	-- Formula: Enchant Weapon - Healing Power
+i(18262),	-- Elemental Sharpening Stone
+i(18263),	-- Flarecore Wraps
 i(18264),	-- Plans: Elemental Sharpening Stone
 i(18265),	-- Pattern: Flarecore Wraps
+i(18282),	-- Core Marksman Rifle
+i(18283),	-- Biznicks 247x128 Accurascope
 i(18285),	-- Crystallized Mana Shard
 i(18286),	-- Condensed Mana Fragment
 i(18290),	-- Schematic: Biznicks 247x128 Accurascope
@@ -3208,6 +3217,7 @@ i(18632),	-- Moonbrook Riot Taffy
 i(18633),	-- Styleen's Sour Suckerpop
 i(18635),	-- Bellara's Nutterbar
 i(18636),	-- Ruined Jumper Cables XL
+i(18637),	-- Major Recombobulator
 i(18644),	-- Monster - Staff, Ornate Jeweled Staff - Red Low Red Flame
 i(18646),	-- The Eye of Divinity
 i(18655),	-- Schematic: Major Recombobulator
@@ -3407,6 +3417,20 @@ i(19622),	-- 1800 Test Dagger 63 blue
 i(19623),	-- Monster - Mace2H, Horde B01/B01 Orange
 i(19642),	-- iCoke Prize Voucher
 i(19662),	-- 3500 Test 2h Axe 80 purple
+i(19682),	-- Bloodvine Vest
+i(19683),	-- Bloodvine Leggings
+i(19684),	-- Bloodvine Boots
+i(19685),	-- Primal Batskin Jerkin
+i(19686),	-- Primal Batskin Gloves
+i(19687),	-- Primal Batskin Bracers
+i(19688),	-- Blood Tiger Breastplate
+i(19689),	-- Blood Tiger Shoulders
+i(19690),	-- Bloodsoul Breastplate
+i(19691),	-- Bloodsoul Shoulders
+i(19692),	-- Bloodsoul Gauntlets
+i(19693),	-- Darksoul Breastplate
+i(19694),	-- Darksoul Leggings
+i(19695),	-- Darksoul Shoulders
 i(19698),	-- Zulian Coin
 i(19699),	-- Razzashi Coin
 i(19700),	-- Hakkari Coin
@@ -3560,8 +3584,11 @@ i(19986),	-- Pirate's Eye Patch
 i(19987),	-- Monster - Dagger, Vulture Black
 i(19988),	-- Monster - Mace2H, Horde C01 Steel (Green)
 i(19989),	-- Tome of Devouring Shadows
+i(19998),	-- Bloodvine Lens
+i(19999),	-- Bloodvine Goggles
 i(20000),	-- Schematic: Bloodvine Goggles
 i(20001),	-- Schematic: Bloodvine Lens
+i(20002),	-- Greater Dreamless Sleep Potion
 i(20003),	-- Devilsaur Claws
 i(20005),	-- Devilsaur Claws
 i(20011),	-- Recipe: Mageblood Elixir
@@ -3579,6 +3606,7 @@ i(20030),	-- Pet Rock
 i(20031),	-- Essence Mango
 i(20033),	-- Zandalar Demoniac's Robe
 i(20034),	-- Zandalar Illusionist's Robe
+i(20039),	-- Dark Iron Boots
 i(20040),	-- Plans: Dark Iron Boots
 i(20062),	-- Arathi Basin Enriched Ration
 i(20063),	-- Arathi Basin Field Ration
@@ -3735,6 +3763,7 @@ i(20368),	-- Bland Bow of Steadiness
 i(20370),	-- Test Staff 90 epic
 i(20371),	-- Blue Murloc Egg
 i(20372),	-- Test Staff 77 epic
+i(20380),	-- Dreamscale Breastplate
 i(20381),	-- Dreamscale
 i(20383),	-- Head of the Broodlord Lashlayer
 i(20403),	-- Proxy of Nozdormu
@@ -3748,6 +3777,12 @@ i(20460),	-- Brann Bronzebeard's Lost Letter
 i(20462),	-- Hallow's End Medallion
 i(20468),	-- Monster - Item, Orb - A01 Green
 i(20475),	-- Soul Gem
+i(20476),	-- Sandstalker Bracers
+i(20477),	-- Sandstalker Gauntlets
+i(20478),	-- Sandstalker Breastplate
+i(20479),	-- Spitfire Breastplate
+i(20480),	-- Spitfire Gauntlets
+i(20481),	-- Spitfire Bracers
 i(20485),	-- Duke's Seal
 i(20487),	-- Lok'delar, Stave of the Ancient Keepers DEP
 i(20488),	-- Rhok'delar, Longbow of the Ancient Keepers DEP
@@ -3812,12 +3847,15 @@ i(20737),	-- Singed Corestone
 i(20738),	-- Monster - Mace, Scepter of the Shifting Sands
 i(20739),	-- Deadwood Headdress Feather DEPRECATED
 i(20740),	-- Winterfall Spirit Beads DEPRECATED
+i(20748),	-- Brilliant Mana Oil
+i(20749),	-- Brilliant Wizard Oil
 i(20756),	-- Formula: Brilliant Wizard Oil
 i(20757),	-- Formula: Brilliant Mana Oil
 i(20761),	-- Recipe: Transmute Elemental Fire
 i(20763),	-- Broken Weapon
 i(20770),	-- Bubbling Green Ichor
 i(20814),	-- Master's Throwing Dagger
+i(20844),	-- Deadly Poison V
 i(20858),	-- Stone Scarab
 i(20859),	-- Gold Scarab
 i(20860),	-- Silver Scarab
@@ -3864,6 +3902,7 @@ i(20937),	-- Qiraji Encased Jewel
 i(20946),	-- Tactical Task Briefing III
 i(20949),	-- Magical Ledger
 i(20951),	-- Narain's Scrying Goggles
+i(21023),	-- Dirge's Kickin' Chimaerok Chops
 i(21025),	-- Recipe: Dirge's Kickin' Chimaerok Chops
 i(21027),	-- Lakmaeran's Carcass
 i(21028),	-- 500 Pound Chicken
@@ -4013,6 +4052,7 @@ i(21336),	-- Doomcaller's Trousers
 i(21337),	-- Doomcaller's Circlet
 i(21338),	-- Doomcaller's Footwraps
 i(21339),	-- Doomcaller's Handwraps [PH]
+i(21342),	-- Core Felcloth Bag
 i(21343),	-- Enigma Robes
 i(21344),	-- Enigma Boots
 i(21345),	-- Enigma Shoulderpads
@@ -4271,7 +4311,15 @@ i(22114),	-- Pink Murloc Egg
 i(22139),	-- Ysida's Locket
 i(22151),	-- Anthion's Holy Water
 i(22152),	-- Anthion's Pouch
+i(22191),	-- Obsidian Mail Tunic
+i(22194),	-- Black Grasp of the Destroyer
+i(22195),	-- Light Obsidian Belt
+i(22196),	-- Thick Obsidian Breastplate
+i(22197),	-- Heavy Obsidian Belt
+i(22198),	-- Jagged Obsidian Shield
 i(22199),	-- Monster - Axe, 2H Arcanite Reaper
+i(22202),	-- Small Obsidian Shard
+i(22203),	-- Large Obsidian Shard
 i(22210),	-- Monster - Knuckle, B01 Red
 i(22211),	-- Monster - Knuckle, B01 Red Offhand
 i(22213),	-- Monster - Mace, Hand of Edward the Odd
@@ -4282,6 +4330,9 @@ i(22221),	-- Plans: Obsidian Mail Tunic
 i(22222),	-- Plans: Thick Obsidian Breastplate
 i(22230),	-- Frightmaw Hide
 i(22233),	-- Zigris' Footlocker
+i(22249),	-- Big Bag of Enchantment
+i(22251),	-- Cenarion Herb Bag
+i(22252),	-- Satchel of Cenarius
 i(22260),	-- Friendship Bracelet
 i(22273),	-- Moonshadow Hood
 i(22309),	-- Pattern: Big Bag of Enchantment
@@ -4319,6 +4370,7 @@ i(22373),	-- Wartorn Leather Scrap
 i(22374),	-- Wartorn Chain Scrap
 i(22375),	-- Wartorn Plate Scrap
 i(22376),	-- Wartorn Cloth Scrap
+i(22385),	-- Titanic Leggings
 i(22386),	-- Head of Instructor Razuvious DEP
 i(22387),	-- Heart of Anub'Rekhan
 i(22388),	-- Plans: Titanic Leggings
@@ -4417,6 +4469,19 @@ i(22631),	-- Atiesh, Greatstaff of the Guardian
 i(22632),	-- Atiesh, Greatstaff of the Guardian
 i(22635),	-- Savage Guard
 i(22637),	-- Primal Hakkari Idol
+i(22652),	-- Glacial Vest
+i(22654),	-- Glacial Gloves
+i(22655),	-- Glacial Wrists
+i(22658),	-- Glacial Cloak
+i(22660),	-- Gaea's Embrace
+i(22661),	-- Polar Tunic
+i(22662),	-- Polar Gloves
+i(22663),	-- Polar Bracers
+i(22664),	-- Icy Scale Breastplate
+i(22665),	-- Icy Scale Bracers
+i(22666),	-- Icy Scale Gauntlets
+i(22669),	-- Icebane Breastplate
+i(22671),	-- Icebane Bracers
 i(22682),	-- Frozen Rune
 i(22683),	-- Pattern: Gaea's Embrace
 i(22699),	-- Icebane Leggings
@@ -4441,6 +4506,12 @@ i(22737),	-- Atiesh, Greatstaff of the Guardian
 i(22738),	-- Monster - Sword, 1H Uber Demon Blade
 i(22739),	-- Tome of Polymorph: Turtle
 i(22754),	-- Eternal Quintessence
+i(22756),	-- Sylvan Vest
+i(22757),	-- Sylvan Crown
+i(22758),	-- Sylvan Shoulders
+i(22759),	-- Bramblewood Helm
+i(22760),	-- Bramblewood Boots
+i(22761),	-- Bramblewood Belt
 i(22765),	-- Mildewed Letter
 i(22772),	-- Pattern: Sylvan Shoulders
 i(22773),	-- Pattern: Sylvan Crown

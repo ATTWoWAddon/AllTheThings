@@ -49,7 +49,7 @@ root(ROOTS.Craftables, {
 			i(5633),	-- Great Rage Potion
 			i(13454),	-- Greater Arcane Elixir
 			i(13461),	-- Greater Arcane Protection Potion
-			i(20002),	-- Greater Dreamless Sleep Potion
+			--i(20002),	-- Greater Dreamless Sleep Potion
 			i(13457),	-- Greater Fire Protection Potion
 			i(13456),	-- Greater Frost Protection Potion
 			i(6149),	-- Greater Mana Potion
@@ -103,22 +103,22 @@ root(ROOTS.Craftables, {
 	}),
 	prof(BLACKSMITHING, {
 		prof(ARMORSMITH, {
-			i(20039),	-- Dark Iron Boots
+			--i(20039),	-- Dark Iron Boots
 			i(17014),	-- Dark Iron Bracers
 			i(19164),	-- Dark Iron Gauntlets
 			i(19148),	-- Dark Iron Helm
-			i(17013),	-- Dark Iron Leggings
+			--i(17013),	-- Dark Iron Leggings
 			i(11604),	-- Dark Iron Plate
 			i(12628),	-- Demon Forged Breastplate
-			i(12618),	-- Enchanted Thorium Breastplate
+			--i(12618),	-- Enchanted Thorium Breastplate
 			i(12620),	-- Enchanted Thorium Helm
-			i(12619),	-- Enchanted Thorium Leggings
-			i(16989),	-- Fiery Chain Girdle
+			--i(12619),	-- Enchanted Thorium Leggings
+			--i(16989),	-- Fiery Chain Girdle
 			i(16988),	-- Fiery Chain Shoulders
 			i(12631),	-- Fiery Plate Gauntlets
 			i(12640),	-- Lionheart Helm
 			i(12639),	-- Stronghold Gauntlets
-			i(22385),	-- Titanic Leggings
+			--i(22385),	-- Titanic Leggings
 			i(7939),	-- Truesilver Breastplate
 			i(7938),	-- Truesilver Gauntlets
 			i(12633),	-- Whitesoul Helm
@@ -127,7 +127,7 @@ root(ROOTS.Craftables, {
 			prof(MASTER_AXESMITH, {
 				i(12798),	-- Annihilator
 				i(12784),	-- Arcanite Reaper
-				i(17016),	-- Dark Iron Destroyer
+				--i(17016),	-- Dark Iron Destroyer
 				i(12774),	-- Dawn's Edge
 				i(19169),	-- Nightfall
 			}),
@@ -144,7 +144,7 @@ root(ROOTS.Craftables, {
 				i(19168),	-- Blackguard
 				i(12777),	-- Blazing Rapier
 				i(12782),	-- Corruption
-				i(17015),	-- Dark Iron Reaver
+				--i(17015),	-- Dark Iron Reaver
 				i(12797),	-- Frostguard
 				i(22383),	-- Sageblade
 			}),
@@ -166,10 +166,10 @@ root(ROOTS.Craftables, {
 			i(7917),	-- Barbaric Iron Gloves
 			i(7915),	-- Barbaric Iron Helm
 			i(7913),	-- Barbaric Iron Shoulders
-			i(22194),	-- Black Grasp of the Destroyer
-			i(19690),	-- Bloodsoul Breastplate
-			i(19692),	-- Bloodsoul Gauntlets
-			i(19691),	-- Bloodsoul Shoulders
+			--i(22194),	-- Black Grasp of the Destroyer
+			--i(19690),	-- Bloodsoul Breastplate
+			--i(19692),	-- Bloodsoul Gauntlets
+			--i(19691),	-- Bloodsoul Shoulders
 			i(2853),	-- Copper Bracers
 			i(2851),	-- Copper Chain Belt
 			i(3469),	-- Copper Chain Boots
@@ -180,9 +180,9 @@ root(ROOTS.Craftables, {
 			i(20550),	-- Darkrune Breastplate
 			i(20549),	-- Darkrune Gauntlets
 			i(20551),	-- Darkrune Helm
-			i(19693),	-- Darksoul Breastplate
-			i(19694),	-- Darksoul Leggings
-			i(19695),	-- Darksoul Shoulders
+			--i(19693),	-- Darksoul Breastplate
+			--i(19694),	-- Darksoul Leggings
+			--i(19695),	-- Darksoul Shoulders
 			i(12625),	-- Dawnbringer Shoulders
 			i(3474),	-- Gemmed Copper Gauntlets
 			i(19051),	-- Girdle of the Dawn
@@ -207,10 +207,10 @@ root(ROOTS.Craftables, {
 			i(7934),	-- Heavy Mithril Helm
 			i(7921),	-- Heavy Mithril Pants
 			i(7918),	-- Heavy Mithril Shoulder
-			i(22197),	-- Heavy Obsidian Belt
+			--i(22197),	-- Heavy Obsidian Belt
 			i(19043),	-- Heavy Timbermaw Belt
-			i(22671),	-- Icebane Bracers
-			i(22669),	-- Icebane Breastplate
+			--i(22671),	-- Icebane Bracers
+			--i(22669),	-- Icebane Breastplate
 			i(22670),	-- Icebane Gauntlets
 			i(12424),	-- Imperial Plate Belt
 			i(12426),	-- Imperial Plate Boots
@@ -220,15 +220,15 @@ root(ROOTS.Craftables, {
 			i(12429),	-- Imperial Plate Leggings
 			i(12428),	-- Imperial Plate Shoulders
 			i(6731),	-- Ironforge Breastplate
-			i(22764),	-- Ironvine Belt
-			i(22762),	-- Ironvine Breastplate
-			i(22763),	-- Ironvine Gloves
-			i(22195),	-- Light Obsidian Belt
+			--i(22764),	-- Ironvine Belt
+			--i(22762),	-- Ironvine Breastplate
+			--i(22763),	-- Ironvine Gloves
+			--i(22195),	-- Light Obsidian Belt
 			i(7931),	-- Mithril Coif
 			i(7924),	-- Mithril Plate Bracers
 			i(7920),	-- Mithril Plate Pants
 			i(7932),	-- Mithril Plate Shoulders
-			i(22191),	-- Obsidian Mail Tunic
+			--i(22191),	-- Obsidian Mail Tunic
 			i(7929),	-- Orcish War Leggings
 			i(7936),	-- Ornate Mithril Boots
 			i(7935),	-- Ornate Mithril Breastplate
@@ -267,7 +267,7 @@ root(ROOTS.Craftables, {
 			i(3481),	-- Silvered Bronze Shoulders
 			i(7963),	-- Steel Breastplate
 			i(7922),	-- Steel Plate Helm
-			i(22196),	-- Thick Obsidian Breastplate
+			--i(22196),	-- Thick Obsidian Breastplate
 			i(12405),	-- Thorium Armor
 			i(12406),	-- Thorium Belt
 			i(12409),	-- Thorium Boots
@@ -281,7 +281,7 @@ root(ROOTS.Craftables, {
 			i(3240),	-- Coarse Weightstone
 			i(12404),	-- Dense Sharpening Stone
 			i(12643),	-- Dense Weightstone
-			i(18262),	-- Elemental Sharpening Stone
+			--i(18262),	-- Elemental Sharpening Stone
 			i(15870),	-- Golden Skeleton Key
 			i(2871),	-- Heavy Sharpening Stone
 			i(3241),	-- Heavy Weightstone
@@ -343,7 +343,7 @@ root(ROOTS.Craftables, {
 			i(12775),	-- Huge Thorium Battleaxe
 			i(5541),	-- Iridescent Hammer
 			i(3850),	-- Jade Serpentblade
-			i(22198),	-- Jagged Obsidian Shield
+			--i(22198),	-- Jagged Obsidian Shield
 			i(3855),	-- Massive Iron Axe
 			i(3492),	-- Mighty Iron Hammer
 			i(3853),	-- Moonsteel Broadsword
@@ -353,7 +353,7 @@ root(ROOTS.Craftables, {
 			i(12260),	-- Searing Golden Blade
 			i(3856),	-- Shadow Crescent Axe
 			i(3851),	-- Solid Iron Maul
-			i(17193),	-- Sulfuron Hammer
+			--i(17193),	-- Sulfuron Hammer
 			i(3489),	-- Thick War Axe
 			i(12792),	-- Volcanic Hammer
 			i(7943),	-- Wicked Mithril Blade
@@ -381,7 +381,7 @@ root(ROOTS.Craftables, {
 		i(3662),	-- Crocolisk Steak
 		i(3665),	-- Curiously Tasty Omelet
 		i(5478),	-- Dig Rat Stew
-		i(21023),	-- Dirge's Kickin' Chimaerok Chops
+		--i(21023),	-- Dirge's Kickin' Chimaerok Chops
 		i(12217),	-- Dragonbreath Chili
 		i(2687),	-- Dry Pork Ribs
 		i(17198),	-- Egg Nog / Winter Veil Egg Nog[5.4.1+]
@@ -521,8 +521,8 @@ root(ROOTS.Craftables, {
 			}),
 		}),
 		filter(MISC, {
-			i(20748),	-- Brilliant Mana Oil
-			i(20749),	-- Brilliant Wizard Oil
+			--i(20748),	-- Brilliant Mana Oil
+			--i(20749),	-- Brilliant Wizard Oil
 			i(20747),	-- Lesser Mana Oil
 			i(20746),	-- Lesser Wizard Oil
 			i(20745),	-- Minor Mana Oil
@@ -635,8 +635,8 @@ root(ROOTS.Craftables, {
 			i(15997),	-- Thorium Shells
 		}),
 		n(ARMOR, {
-			i(19999),	-- Bloodvine Goggles
-			i(19998),	-- Bloodvine Lens
+			--i(19999),	-- Bloodvine Goggles
+			--i(19998),	-- Bloodvine Lens
 			i(10499),	-- Bright-Eye Goggles
 			i(10501),	-- Catseye Ultra Goggles
 			i(4393),	-- Craftsman's Monocle
@@ -762,14 +762,14 @@ root(ROOTS.Craftables, {
 			i(7506),	-- Gnomish Universal Remote
 			i(18634),	-- Gyrofreeze Ice Reflector
 			i(18638),	-- Hyper-Radiant Flame Reflector
-			i(18637),	-- Major Recombobulator
+			--i(18637),	-- Major Recombobulator
 			i(4396),	-- Mechanical Dragonling
 			i(4381),	-- Minor Recombobulator
 			i(10576),	-- Mithril Mechanical Dragonling
 			i(18639),	-- Ultra-Flash Shadow Reflector
 		}),
 		n(WEAPONS, {
-			i(18282),	-- Core Marksman Rifle
+			--i(18282),	-- Core Marksman Rifle
 			i(16004),	-- Dark Iron Rifle
 			i(4369),	-- Deadly Blunderbuss
 			i(16007),	-- Flawless Arcanite Rifle
@@ -784,7 +784,7 @@ root(ROOTS.Craftables, {
 		}),
 		n(WEAPON_ENCHANTMENTS, {
 			i(4407),	-- Accurate Scope
-			i(18283),	-- Biznicks 247x128 Accurascope
+			--i(18283),	-- Biznicks 247x128 Accurascope
 			i(4405),	-- Crude Scope
 			i(10546),	-- Deadly Scope
 			i(10548),	-- Sniper Scope
@@ -1255,7 +1255,7 @@ root(ROOTS.Craftables, {
 				i(18509),	-- Chromatic Cloak
 			}),
 			filter(MAIL, {
-				i(16984),	-- Black Dragonscale Boots
+				--i(16984),	-- Black Dragonscale Boots
 				i(15050),	-- Black Dragonscale Breastplate
 				i(15052),	-- Black Dragonscale Leggings
 				i(15051),	-- Black Dragonscale Shoulders
@@ -1265,7 +1265,7 @@ root(ROOTS.Craftables, {
 				i(19157),	-- Chromatic Gauntlets
 				i(8367),	-- Dragonscale Breastplate
 				i(8347),	-- Dragonscale Gauntlets
-				i(20380),	-- Dreamscale Breastplate
+				--i(20380),	-- Dreamscale Breastplate
 				i(15045),	-- Green Dragonscale Breastplate
 				i(20296),	-- Green Dragonscale Gauntlets
 				i(15046),	-- Green Dragonscale Leggings
@@ -1283,7 +1283,7 @@ root(ROOTS.Craftables, {
 				i(15060),	-- Living Leggings
 				i(15061),	-- Living Shoulders
 				i(19163),	-- Molten Belt
-				i(16983),	-- Molten Helm
+				--i(16983),	-- Molten Helm
 				i(15056),	-- Stormshroud Armor
 				i(21278),	-- Stormshroud Gloves
 				i(15057),	-- Stormshroud Pants
@@ -1307,7 +1307,7 @@ root(ROOTS.Craftables, {
 				i(15072),	-- Chimeric Leggings
 				i(15075),	-- Chimeric Vest
 				i(19162),	-- Corehound Belt
-				i(16982),	-- Corehound Boots
+				--i(16982),	-- Corehound Boots
 				i(15063),	-- Devilsaur Gauntlets
 				i(15062),	-- Devilsaur Leggings
 				i(8349),	-- Feathered Breastplate
@@ -1352,11 +1352,11 @@ root(ROOTS.Craftables, {
 				i(8202),	-- Big Voodoo Pants
 				i(8200),	-- Big Voodoo Robe
 				i(20575),	-- Black Whelp Tunic
-				i(19688),	-- Blood Tiger Breastplate
-				i(19689),	-- Blood Tiger Shoulders
-				i(22761),	-- Bramblewood Belt
-				i(22760),	-- Bramblewood Boots
-				i(22759),	-- Bramblewood Helm
+				--i(19688),	-- Blood Tiger Breastplate
+				--i(19689),	-- Blood Tiger Shoulders
+				--i(22761),	-- Bramblewood Belt
+				--i(22760),	-- Bramblewood Boots
+				--i(22759),	-- Bramblewood Helm
 				i(8174),	-- Comfortable Leather Hat
 				i(4249),	-- Dark Leather Belt
 				i(2315),	-- Dark Leather Boots
@@ -1424,12 +1424,12 @@ root(ROOTS.Craftables, {
 				i(8175),	-- Nightscape Tunic
 				i(7285),	-- Nimble Leather Gloves
 				i(7358),	-- Pilferer's Gloves
-				i(22663),	-- Polar Bracers
-				i(22662),	-- Polar Gloves
-				i(22661),	-- Polar Tunic
-				i(19687),	-- Primal Batskin Bracers
-				i(19686),	-- Primal Batskin Gloves
-				i(19685),	-- Primal Batskin Jerkin
+				--i(22663),	-- Polar Bracers
+				--i(22662),	-- Polar Gloves
+				--i(22661),	-- Polar Tunic
+				--i(19687),	-- Primal Batskin Bracers
+				--i(19686),	-- Primal Batskin Gloves
+				--i(19685),	-- Primal Batskin Jerkin
 				i(4456),	-- Raptor Hide Belt
 				i(4455),	-- Raptor Hide Harness
 				i(7284),	-- Red Whelp Gloves
@@ -1469,15 +1469,15 @@ root(ROOTS.Craftables, {
 				i(15081),	-- Heavy Scorpid Shoulders
 				i(15076),	-- Heavy Scorpid Vest
 				i(19048),	-- Heavy Timbermaw Boots
-				i(22665),	-- Icy Scale Bracers
-				i(22664),	-- Icy Scale Breastplate
-				i(22666),	-- Icy Scale Gauntlets
-				i(20476),	-- Sandstalker Bracers
-				i(20478),	-- Sandstalker Breastplate
-				i(20477),	-- Sandstalker Gauntlets
-				i(20481),	-- Spitfire Bracers
-				i(20479),	-- Spitfire Breastplate
-				i(20480),	-- Spitfire Gauntlets
+				--i(22665),	-- Icy Scale Bracers
+				--i(22664),	-- Icy Scale Breastplate
+				--i(22666),	-- Icy Scale Gauntlets
+				--i(20476),	-- Sandstalker Bracers
+				--i(20478),	-- Sandstalker Breastplate
+				--i(20477),	-- Sandstalker Gauntlets
+				--i(20481),	-- Spitfire Bracers
+				--i(20479),	-- Spitfire Breastplate
+				--i(20480),	-- Spitfire Gauntlets
 				i(18508),	-- Swift Flight Bracers
 				i(8209),	-- Tough Scorpid Boots
 				i(8205),	-- Tough Scorpid Bracers
@@ -1510,8 +1510,8 @@ root(ROOTS.Craftables, {
 			i(8218),	-- Thick Leather Ammo Pouch
 		}),
 		filter(MISC, {
-			i(18251),	-- Core Armor Kit
-			i(18258),	-- Gordok Ogre Suit
+			--i(18251),	-- Core Armor Kit
+			--i(18258),	-- Gordok Ogre Suit
 			i(18662),	-- Heavy Leather Ball
 		}),
 		filter(REAGENTS, {
@@ -1543,12 +1543,14 @@ root(ROOTS.Craftables, {
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 					i(2772),	-- Iron Ore
+					--[[
 					i(22203, {	-- Large Obsidian Shard
 						providers = {
 							{ "o", 181069 },	-- Large Obsidian Chunk
 							{ "o", 181068 },	-- Small Obsidian Chunk
 						},
 					}),
+					--]]
 					i(3858),	-- Mithril Ore
 					i(249426, {	-- Pitchblende
 						timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1556,12 +1558,14 @@ root(ROOTS.Craftables, {
 					i(249391, {	-- Pyrite
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
+					--[[
 					i(22202, {	-- Small Obsidian Shard
 						providers = {
 							{ "o", 181069 },	-- Large Obsidian Chunk
 							{ "o", 181068 },	-- Small Obsidian Chunk
 						},
 					}),
+					--]]
 					i(2775, {	-- Silver Ore
 						description = "Silver Veins is a rare spawn in place of Tin Veins and Iron Deposits.",
 					}),
@@ -1647,6 +1651,7 @@ root(ROOTS.Craftables, {
 				cost = ClassicCost({ { "i", 11370, 8 } }),	-- Dark Iron Ore
 				description = "Learning how to melt Dark Iron Ore from Gloom'rel costs 2 Star Ruby, 20 Gold Bars, and 10 Truesilver Bars.\n\nThe Black Forge can be found in Blackrock Depths, just past the Summoner's Tomb. Head right into The Molten Bridge, and the forge will be on the left side.\nThe Black Anvil can be found by Lord Incendius in the same dungeon.",
 			}),
+			--[[
 			i(17771, {	-- Enchanted / Elementium Bar
 				cost = ClassicCost({
 					{ "i", 18562, 1 },	-- Elementium Ore
@@ -1655,6 +1660,7 @@ root(ROOTS.Craftables, {
 					{ "i", 18567, 3 },	-- Elemental Flux
 				}),
 			}),
+			--]]
 			i(3577, {	-- Gold Bar
 				cost = ClassicCost({ { "i", 2776, 1 } }),	-- Gold Ore
 			}),
@@ -1692,7 +1698,7 @@ root(ROOTS.Craftables, {
 		i(2893),	-- Deadly Poison II
 		i(8984),	-- Deadly Poison III
 		i(8985),	-- Deadly Poison IV
-		i(20844),	-- Deadly Poison V
+		--i(20844),	-- Deadly Poison V
 		i(6947),	-- Instant Poison
 		i(6949),	-- Instant Poison II
 		i(6950),	-- Instant Poison III
@@ -2075,21 +2081,21 @@ root(ROOTS.Craftables, {
 			i(19056),	-- Argent Boots
 			i(19059),	-- Argent Shoulders
 			i(18405),	-- Belt of the Archmage
-			i(19684),	-- Bloodvine Boots
-			i(19683),	-- Bloodvine Leggings
-			i(19682),	-- Bloodvine Vest
+			--i(19684),	-- Bloodvine Boots
+			--i(19683),	-- Bloodvine Leggings
+			--i(19682),	-- Bloodvine Vest
 			i(18413),	-- Cloak of Warding
 			i(18407),	-- Felcloth Gloves
-			i(16979),	-- Flarecore Gloves
+			--i(16979),	-- Flarecore Gloves
 			i(19165),	-- Flarecore Leggings
-			i(16980),	-- Flarecore Mantle
+			--i(16980),	-- Flarecore Mantle
 			i(19156),	-- Flarecore Robe
-			i(18263),	-- Flarecore Wraps
-			i(22660),	-- Gaea's Embrace
-			i(22658),	-- Glacial Cloak
-			i(22654),	-- Glacial Gloves
-			i(22652),	-- Glacial Vest
-			i(22655),	-- Glacial Wrists
+			--i(18263),	-- Flarecore Wraps
+			--i(22660),	-- Gaea's Embrace
+			--i(22658),	-- Glacial Cloak
+			--i(22654),	-- Glacial Gloves
+			--i(22652),	-- Glacial Vest
+			--i(22655),	-- Glacial Wrists
 			i(18408),	-- Inferno Gloves
 			i(19050),	-- Mantle of the Timbermaw
 			i(18409),	-- Mooncloth Gloves
@@ -2097,20 +2103,20 @@ root(ROOTS.Craftables, {
 			i(20539),	-- Runed Stygian Belt
 			i(20537),	-- Runed Stygian Boots
 			i(20538),	-- Runed Stygian Leggings
-			i(22757),	-- Sylvan Crown
-			i(22758),	-- Sylvan Shoulders
-			i(22756),	-- Sylvan Vest
+			--i(22757),	-- Sylvan Crown
+			--i(22758),	-- Sylvan Shoulders
+			--i(22756),	-- Sylvan Vest
 			i(19047),	-- Wisdom of the Timbermaw
 		}),
 		filter(BAGS, {
-			i(22249),	-- Big Bag of Enchantment
+			--i(22249),	-- Big Bag of Enchantment
 			i(5765),	-- Black Silk Pack
 			i(14156),	-- Bottomless Bag
-			i(22251),	-- Cenarion Herb Bag
-			i(21342),	-- Core Felcloth Bag
+			--i(22251),	-- Cenarion Herb Bag
+			--i(21342),	-- Core Felcloth Bag
 			i(22246),	-- Enchanted Mageweave Pouch
 			i(22248),	-- Enchanted Runecloth Bag
-			i(21341),	-- Felcloth Bag
+			--i(21341),	-- Felcloth Bag
 			i(5764),	-- Green Silk Pack
 			i(4241),	-- Green Woolen Bag
 			i(4238),	-- Linen Bag
@@ -2120,7 +2126,7 @@ root(ROOTS.Craftables, {
 			i(10051),	-- Red Mageweave Bag
 			i(5763),	-- Red Woolen Bag
 			i(14046),	-- Runecloth Bag
-			i(22252),	-- Satchel of Cenarius
+			--i(22252),	-- Satchel of Cenarius
 			i(4245),	-- Small Silk Pack
 			i(21340),	-- Soul Pouch
 			i(4240),	-- Woolen Bag
