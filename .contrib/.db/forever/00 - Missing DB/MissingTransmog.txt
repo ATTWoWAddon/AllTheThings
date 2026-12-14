@@ -475,9 +475,6 @@ s(160568)/i(12593),	-- Monster - Sword, Horde Sword Bronze
 s(160581)/i(12615),	-- Savage Mail Tunic
 s(160582)/i(12616),	-- Savage Mail Boots
 s(160583)/i(12617),	-- Savage Mail Shoulders
-s(160584)/i(12618),	-- Enchanted Thorium Breastplate
-s(160585)/i(12619),	-- Enchanted Thorium Leggings
-s(160586)/i(12620),	-- Enchanted Thorium Helm
 s(160592)/i(12629),	-- Monster - Axe, Horde Hatchet 01
 s(160605)/i(12686),	--
 s(160607)/i(12742),	-- Monster - Item, Book - Brown
@@ -1115,7 +1112,6 @@ s(163279)/i(17113),	--
 s(163280)/i(17123),	-- Monster - Sword, Horde Troll
 s(163281)/i(17142),	-- Shard of the Defiler
 s(163282)/i(17182),	-- Sulfuras, Hand of Ragnaros
-s(163292)/i(17193),	-- Sulfuron Hammer
 s(163293)/i(17223),	-- Thunderstrike
 s(163294)/i(17282),	-- Monster - Dagger, Exotic B01 Green
 s(163295)/i(17283),	-- Monster - Dagger, Exotic B01 Red
@@ -1166,30 +1162,15 @@ s(163434)/i(18164),	-- 13% Test Speed Boots
 s(163435)/i(18165),	-- 15% Test Speed Boots
 s(163436)/i(18166),	-- Monster - Shield, Royal Dreadguard
 s(163437)/i(18167),	-- Monster - Sword, Machete C01
-s(163438)/i(18168),	-- Force Reactive Disk
 s(163439)/i(18202),	--
 s(163440)/i(18203),	--
 s(163441)/i(18204),	--
 s(163442)/i(18208),	--
-s(163445)/i(18263),	-- Flarecore Wraps
-s(163446)/i(18282),	-- Core Marksman Rifle
 s(163447)/i(18293),	-- Monster - Glaive - 2 Blade B03 Green
 s(163478)/i(18341),	--
 s(163479)/i(18342),	--
-s(163516)/i(18405),	-- Belt of the Archmage
-s(163517)/i(18407),	-- Felcloth Gloves
-s(163518)/i(18408),	-- Inferno Gloves
-s(163519)/i(18409),	-- Mooncloth Gloves
-s(163522)/i(18413),	-- Cloak of Warding
 s(163523)/i(18419),	-- Monster - Axe, 2H Horde Red War Axe
 s(163536)/i(18439),	--
-s(163568)/i(18486),	-- Mooncloth Robe
-s(163580)/i(18504),	-- Girdle of Insight
-s(163582)/i(18506),	-- Mongoose Boots
-s(163584)/i(18508),	-- Swift Flight Bracers
-s(163585)/i(18509),	-- Chromatic Cloak
-s(163586)/i(18510),	-- Hide of the Wild
-s(163587)/i(18511),	-- Shifting Cloak
 s(163605)/i(18541),	--
 s(163606)/i(18542),	--
 s(163607)/i(18544),	--
@@ -1331,20 +1312,6 @@ s(163920)/i(19486),	-- Monster - Item, Fish - Green Offhand
 s(163921)/i(19487),	-- Monster - Item, Fish - Orange Offhand
 s(163922)/i(19488),	-- Monster - Item, Fish - Purple Offhand
 s(163980)/i(19623),	-- Monster - Mace2H, Horde B01/B01 Orange
-s(163981)/i(19682),	-- Bloodvine Vest
-s(163982)/i(19683),	-- Bloodvine Leggings
-s(163983)/i(19684),	-- Bloodvine Boots
-s(163984)/i(19685),	-- Primal Batskin Jerkin
-s(163985)/i(19686),	-- Primal Batskin Gloves
-s(163986)/i(19687),	-- Primal Batskin Bracers
-s(163987)/i(19688),	-- Blood Tiger Breastplate
-s(163988)/i(19689),	-- Blood Tiger Shoulders
-s(163989)/i(19690),	-- Bloodsoul Breastplate
-s(163990)/i(19691),	-- Bloodsoul Shoulders
-s(163991)/i(19692),	-- Bloodsoul Gauntlets
-s(163992)/i(19693),	-- Darksoul Breastplate
-s(163993)/i(19694),	-- Darksoul Leggings
-s(163994)/i(19695),	-- Darksoul Shoulders
 s(163995)/i(19742),	-- Earthborn Kilt TEST
 s(163996)/i(19743),	-- Cloaked Hood TEST
 s(163997)/i(19762),	-- Monster - Axe, Horde C04 Purple
@@ -1446,15 +1413,12 @@ s(164098)/i(19987),	-- Monster - Dagger, Vulture Black
 s(164099)/i(19988),	-- Monster - Mace2H, Horde C01 Steel (Green)
 s(164100)/i(19989),	-- Tome of Devouring Shadows
 s(164101)/i(19993),	--
-s(164102)/i(19998),	-- Bloodvine Lens
-s(164103)/i(19999),	-- Bloodvine Goggles
 s(164104)/i(20003),	-- Devilsaur Claws
 s(164105)/i(20005),	-- Devilsaur Claws
 s(164106)/i(20032),	--
 s(164107)/i(20033),	-- Zandalar Demoniac's Robe
 s(164108)/i(20034),	-- Zandalar Illusionist's Robe
 s(164110)/i(20038),	--
-s(164111)/i(20039),	-- Dark Iron Boots
 s(164249)/i(20213),	-- Belt of Shrunken Heads
 s(164251)/i(20215),	-- Belt of Shriveled Heads
 s(164252)/i(20216),	-- Belt of Preserved Heads
@@ -1476,17 +1440,10 @@ s(164273)/i(20340),	-- 90 Green Frost Boots
 s(164274)/i(20353),	-- 63 Green Frost Boots
 s(164276)/i(20370),	-- Test Staff 90 epic
 s(164277)/i(20372),	-- Test Staff 77 epic
-s(164278)/i(20380),	-- Dreamscale Breastplate
 s(164279)/i(20386),	--
 s(164285)/i(20412),	-- Monster - Polearm, PVPAlliance_A01
 s(164286)/i(20417),	-- Monster - Glaive - 2 Blade Silver (offhand)
 s(164297)/i(20468),	-- Monster - Item, Orb - A01 Green
-s(164298)/i(20476),	-- Sandstalker Bracers
-s(164299)/i(20477),	-- Sandstalker Gauntlets
-s(164300)/i(20478),	-- Sandstalker Breastplate
-s(164301)/i(20479),	-- Spitfire Breastplate
-s(164302)/i(20480),	-- Spitfire Gauntlets
-s(164303)/i(20481),	-- Spitfire Bracers
 s(164304)/i(20487),	-- Lok'delar, Stave of the Ancient Keepers DEP
 s(164305)/i(20488),	-- Rhok'delar, Longbow of the Ancient Keepers DEP
 s(164306)/i(20502),	-- Ironbark Shield
@@ -1494,12 +1451,6 @@ s(164310)/i(20522),	-- Feral Staff
 s(164311)/i(20523),	--
 s(164312)/i(20524),	-- Shadowhide Leggings
 s(164313)/i(20529),	--
-s(164316)/i(20537),	-- Runed Stygian Boots
-s(164317)/i(20538),	-- Runed Stygian Leggings
-s(164318)/i(20539),	-- Runed Stygian Belt
-s(164319)/i(20549),	-- Darkrune Gauntlets
-s(164320)/i(20550),	-- Darkrune Breastplate
-s(164321)/i(20551),	-- Darkrune Helm
 s(164338)/i(20577),	--
 s(164339)/i(20578),	--
 s(164340)/i(20579),	--
@@ -1840,12 +1791,6 @@ s(164766)/i(21856),	--
 s(164767)/i(21888),	-- Gloves of the Immortal
 s(164768)/i(21889),	--
 s(164769)/i(21890),	-- Gloves of the Fallen Prophet
-s(164842)/i(22191),	-- Obsidian Mail Tunic
-s(164843)/i(22194),	-- Black Grasp of the Destroyer
-s(164844)/i(22195),	-- Light Obsidian Belt
-s(164845)/i(22196),	-- Thick Obsidian Breastplate
-s(164846)/i(22197),	-- Heavy Obsidian Belt
-s(164847)/i(22198),	-- Jagged Obsidian Shield
 s(164848)/i(22199),	-- Monster - Axe, 2H Arcanite Reaper
 s(164854)/i(22210),	-- Monster - Knuckle, B01 Red
 s(164855)/i(22211),	-- Monster - Knuckle, B01 Red Offhand
@@ -1855,7 +1800,6 @@ s(164861)/i(22230),	-- Frightmaw Hide
 s(164879)/i(22273),	-- Moonshadow Hood
 s(164912)/i(22341),	-- Monster - Mace, Horde A04 Pale - Bone Wrench
 s(164915)/i(22346),	-- Monster - Mace2H, Unstoppable Force
-s(164924)/i(22385),	-- Titanic Leggings
 s(164925)/i(22391),	-- Monster - Staff, Lord Valthalak
 s(164936)/i(22416),	-- Dreadnaught Breastplate
 s(164937)/i(22417),	-- Dreadnaught Legplates
@@ -1934,20 +1878,6 @@ s(165011)/i(22596),	-- Monster - Sword2H, Horde A02
 s(165012)/i(22630),	-- Atiesh, Greatstaff of the Guardian
 s(165013)/i(22631),	-- Atiesh, Greatstaff of the Guardian
 s(165014)/i(22632),	-- Atiesh, Greatstaff of the Guardian
-s(165016)/i(22652),	-- Glacial Vest
-s(165017)/i(22654),	-- Glacial Gloves
-s(165018)/i(22655),	-- Glacial Wrists
-s(165020)/i(22658),	-- Glacial Cloak
-s(165021)/i(22660),	-- Gaea's Embrace
-s(165022)/i(22661),	-- Polar Tunic
-s(165023)/i(22662),	-- Polar Gloves
-s(165024)/i(22663),	-- Polar Bracers
-s(165025)/i(22664),	-- Icy Scale Breastplate
-s(165026)/i(22665),	-- Icy Scale Bracers
-s(165027)/i(22666),	-- Icy Scale Gauntlets
-s(165030)/i(22669),	-- Icebane Breastplate
-s(165031)/i(22670),	-- Icebane Gauntlets
-s(165032)/i(22671),	-- Icebane Bracers
 s(165039)/i(22691),	--
 s(165040)/i(22699),	-- Icebane Leggings
 s(165041)/i(22700),	-- Glacial Leggings
@@ -1967,15 +1897,6 @@ s(165054)/i(22730),	--
 s(165055)/i(22731),	--
 s(165057)/i(22738),	-- Monster - Sword, 1H Uber Demon Blade
 s(165068)/i(22751),	--
-s(165071)/i(22756),	-- Sylvan Vest
-s(165072)/i(22757),	-- Sylvan Crown
-s(165073)/i(22758),	-- Sylvan Shoulders
-s(165074)/i(22759),	-- Bramblewood Helm
-s(165075)/i(22760),	-- Bramblewood Boots
-s(165076)/i(22761),	-- Bramblewood Belt
-s(165077)/i(22762),	--
-s(165078)/i(22763),	--
-s(165079)/i(22764),	--
 s(165080)/i(22798),	--
 s(165081)/i(22799),	--
 s(165082)/i(22800),	--
@@ -6655,7 +6576,6 @@ s(316105)/i(284281),	--
 s(316107)/i(284284),	--
 s(316108)/i(284285),	--
 s(316195)/i(284573),	--
-s(316198)/i(284587),	--
 s(316200)/i(284597),	-- Monster - Mace, Thaurissan Hammer
 s(316203)/i(284667),	--
 s(316207)/i(284700),	--
@@ -6704,19 +6624,14 @@ s(317818)/i(286998),	--
 s(317819)/i(286999),	--
 s(317821)/i(287001),	--
 s(317823)/i(287003),	--
-s(317836)/i(287026),	--
 s(317856)/i(287034),	--
 1.60.1.70425
-s(317857)/i(287033),	--
 s(317858)/i(287032),	--
 s(317859)/i(287031),	--
 s(317861)/i(287029),	--
 s(317862)/i(287028),	--
 s(317863)/i(287027),	--
 s(317864)/i(287037),	--
-s(317865)/i(287046),	--
-s(317866)/i(287044),	--
-s(317871)/i(287042),	--
 s(317873)/i(287040),	--
 s(317877)/i(287039),	--
 s(317948)/i(287076),	--
