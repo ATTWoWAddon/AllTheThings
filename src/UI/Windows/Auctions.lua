@@ -1404,10 +1404,12 @@ app:CreateWindow("Auctions", {
 							-- TODO: investigate if this needs to properly handle multiple variants of an item, or if AH data is just bad
 							searchResult = app.SearchForObject("itemID", itemID, "field")
 							-- items the DB doesn't know at all get their own category: items used by quests (objective providers,
-							-- quest starters, costs) are known even without a source of their own, and known reagents stay under Materials
+							-- quest starters, provided quest items, costs) are known even without a source of their own,
+							-- and known reagents stay under Materials
 							local unsourced
 							if not searchResult then
 								local used = app.SearchForField("itemIDAsCost", itemID)
+								if not (used and #used > 0) then used = app.SearchForField("qItemID", itemID) end
 								unsourced = not (used and #used > 0) and not (AllTheThingsAD.Reagents and AllTheThingsAD.Reagents[itemID])
 							end
 							if not searchResult then
