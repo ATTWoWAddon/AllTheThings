@@ -655,8 +655,11 @@ for name,setting in pairs({
 	EXPLORATION = "Expand:Exploration",
 	FACTIONS = "Expand:Factions",
 	HOLIDAYS = "Expand:Holidays",
+	PROFESSIONS = "Expand:Professions",
 	PET_BATTLES = "Expand:BattlePets",
 	QUESTS = "Expand:Quests",
+	RARES = "Expand:Rares",
+	VENDORS = "Expand:Vendors",
 	ZONE_DROPS = "Expand:ZoneDrops",
 }) do
 	local headerID = rawget(app.HeaderConstants, name)
