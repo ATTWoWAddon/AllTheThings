@@ -280,6 +280,7 @@ instanceroot(2974, {	-- Blackmaw Hold
 				i(280065),	-- Behemoth Bones
 				i(280066),	-- Trousers of the Ebon Giant
 				i(280067),	-- Blackmaw Chain Belt
+				i(266138),	-- Peculiar Fungus
 			},
 		}),
 		e(3336, {	-- Unbound Spirit

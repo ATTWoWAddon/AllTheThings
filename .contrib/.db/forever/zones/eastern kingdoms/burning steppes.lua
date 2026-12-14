@@ -558,6 +558,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 			}),
 		}),
 		n(ZONE_DROPS, {
+			i(268828, {	-- Grubbub's Grub
+				cr = 260466,	-- Grubbub
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(252888, {	-- Pattern: Blue Suede Bracers (RECIPE!)
 				cr = 7025,	-- Blackrock Soldier
 				timeline = { TIMELINE.ADDED_1_60_1 },
