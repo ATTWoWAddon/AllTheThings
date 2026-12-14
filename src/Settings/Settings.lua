@@ -381,6 +381,7 @@ local TooltipSettingsBase = {
 		["Auto:ProfessionList"] = true,
 		["Show:AuctionTab"] = true,
 		["Show:ProfessionTab"] = true,
+		["Waypoints:AutoRemove"] = true,
 		["Channel"] = "Master",
 		["Cost"] = true,
 		["Screenshot"] = false,

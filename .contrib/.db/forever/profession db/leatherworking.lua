@@ -431,21 +431,20 @@ i(19327, 23704);	-- Timbermaw Brawlers
 i(19202, 23628);	-- Heavy Timbermaw Belt
 i(19326, 23703);	-- Might of the Timbermaw
 i(19204, 23629);	-- Heavy Timbermaw Boots
+i(252882, 1255025);	-- Tooled Leather Crown
+i(252884, 1255023);	-- Wicked Leather Shoulder
+i(252887, 1255020);	-- Tooled Leather Epaulets
+i(252917, 1254990);	-- Charged Scorpid Shoulder
+i(252938, 1254969);	-- Blue Dragonscale Helm
+i(8388, 10550);		-- Nightscape Cloak
+i(18514, 22921);	-- Girdle of Insight
+i(18515, 22922);	-- Mongoose Boots
+i(18516, 22923);	-- Swift Flight Bracers
 --- UNKNOWN ---
 --[[
-r(1254969),	-- Blue Dragonscale Helm
-r(1254990),	-- Charged Scorpid Shoulder
 r(1306527),	-- Outlaw's Collar
-i(252938),	-- Pattern: Blue Dragonscale Helm
-i(252917),	-- Pattern: Charged Scorpid Shoulder
 i(279302),	-- Pattern: Outlaw's Collar
-i(252882),	-- Pattern: Tooled Leather Crown
-i(252887),	-- Pattern: Tooled Leather Epaulets
-i(252884),	-- Pattern: Wicked Leather Shoulder
 i(279307),	-- Pattern: Wild Leather Armor Kit
-r(1255025),	-- Tooled Leather Crown
-r(1255020),	-- Tooled Leather Epaulets
-r(1255023),	-- Wicked Leather Shoulder
 r(1306532),	-- Wild Leather Armor Kit
 -- new raid
 r(1306528),	-- Elderwild Pants
@@ -461,9 +460,6 @@ r(1306530),	-- Tranquil Wristguards
 --- UNRELEASED CONTENT ---
 -- Dire Maul
 i(0, 22815);		-- Gordok Ogre Suit
-i(18514, 22921);	-- Girdle of Insight
-i(18515, 22922);	-- Mongoose Boots
-i(18516, 22923);	-- Swift Flight Bracers
 -- Silithus P4
 i(20511, 24851);	-- Sandstalker Breastplate
 i(20508, 24848);	-- Spitfire Breastplate
@@ -511,13 +507,13 @@ i(15726, 19050, nil, DRAGONSCALE_LEATHERWORKING);	-- Green Dragonscale Breastpla
 i(15733, 19060, nil, DRAGONSCALE_LEATHERWORKING);	-- Green Dragonscale Leggings
 i(15730, 19054, nil, DRAGONSCALE_LEATHERWORKING);	-- Red Dragonscale Breastplate
 i(19331, 23708, nil, DRAGONSCALE_LEATHERWORKING);	-- Chromatic Gauntlets
+i(18517, 22926, nil, DRAGONSCALE_LEATHERWORKING);	-- Chromatic Cloak
+i(15759, 19085, nil, DRAGONSCALE_LEATHERWORKING);	-- Black Dragonscale Breastplate
 --[[
 --- UNRELEASED CONTENT ---
 -- Dire Maul
-i(18517, 22926, nil, DRAGONSCALE_LEATHERWORKING);	-- Chromatic Cloak
 -- BRD
 i(17025, 20855, nil, DRAGONSCALE_LEATHERWORKING);	-- Black Dragonscale Boots
-i(15759, 19085, nil, DRAGONSCALE_LEATHERWORKING);	-- Black Dragonscale Breastplate
 -- Silithus P4
 i(20382, 24703, nil, DRAGONSCALE_LEATHERWORKING);	-- Dreamscale Breastplate
 --]]
@@ -537,14 +533,14 @@ i(15749, 19076, nil, ELEMENTAL_LEATHERWORKING);	-- Volcanic Breastplate
 i(15732, 19059, nil, ELEMENTAL_LEATHERWORKING);	-- Volcanic Leggings
 i(15775, 19101, nil, ELEMENTAL_LEATHERWORKING);	-- Volcanic Shoulders
 i(19333, 23710, nil, ELEMENTAL_LEATHERWORKING);	-- Molten Belt
+i(18519, 22928, nil, ELEMENTAL_LEATHERWORKING);	-- Shifting Cloak
+i(21548, 26279, nil, ELEMENTAL_LEATHERWORKING);	-- Stormshroud Gloves
 --[[
 --- UNRELEASED CONTENT ---
 -- Dire Maul
-i(18519, 22928, nil, ELEMENTAL_LEATHERWORKING);	-- Shifting Cloak
 -- BRD
 i(17023, 20854, nil, ELEMENTAL_LEATHERWORKING);	-- Molten Helm
 -- Elemental Invasion
-i(21548, 26279, nil, ELEMENTAL_LEATHERWORKING);	-- Stormshroud Gloves
 --]]
 
 --- TRIBAL ---
@@ -568,10 +564,10 @@ i(12691, 16650, nil, TRIBAL_LEATHERWORKING);	-- Wildthorn Mail
 i(19332, 23709, nil, TRIBAL_LEATHERWORKING);	-- Corehound Belt
 i(20253, 19068, nil, TRIBAL_LEATHERWORKING);	-- Warbear Harness
 i(20254, 19080, nil, TRIBAL_LEATHERWORKING);	-- Warbear Woolies
+i(18518, 22927, nil, TRIBAL_LEATHERWORKING);	-- Hide of the Wild
 --[[
 --- UNRELEASED CONTENT ---
 -- Dire Maul
-i(18518, 22927, nil, TRIBAL_LEATHERWORKING);	-- Hide of the Wild
 -- BRD
 i(17022, 20853, nil, TRIBAL_LEATHERWORKING);	-- Corehound Boots
 -- Timbermaw P3

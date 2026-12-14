@@ -1192,6 +1192,14 @@ instanceroot(229, {	-- Blackrock Spire
 			attunement = { { "i", 12344 } },	-- Seal of Ascension
 			groups = {
 				n(ZONE_DROPS, {
+					i(284587, {	-- Ankle Slicers
+						crs = {
+							10319,	-- Blackhand Iron Guard
+							10366,	-- Rage Talon Dragon Guard
+							10742,	-- Blackhand Dragon Handler
+						},
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 					i(12607, {	-- Brilliant Chromatic Scale //Danny Donkey: This is an ordinary drop from these mobs, not from Skinning.
 						crs = {
 							10447,	-- Chromatic Dragonspawn

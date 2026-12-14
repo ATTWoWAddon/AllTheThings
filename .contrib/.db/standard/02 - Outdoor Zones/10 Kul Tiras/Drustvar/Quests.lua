@@ -68,18 +68,16 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 					i(158646),	-- Curseform Sickle
 					i(155143),	-- Marshal's Halberd
 					i(159536),	-- Gol Osigr Hammer
-					-- Horde Source id's (not actual reward)
-					i(161298),	-- Strong Juju Bloodhexxer
+					--
+					h(i(161302)),	-- Scorching Sands Mace
+					h(i(161298)),	-- Strong Juju Bloodhexxer
 				},
 			}),
 			q(50988, {	-- An Economic Opportunity
 				provider = { "n", 136234 },	-- Cesi Loosecannon
 				coord = { 22.8, 46.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
-				-- Not required for "Drust Do It."
-				groups = {
-					i(159143),	-- Tranquil Charm (QI!)
-				},
+				qi = 159143,	-- Tranquil Charm (QI!)
 			}),
 			q(50175, {	-- An Eight-Legged Curse
 				sourceQuests = { 50149 },	-- A Weather Eye

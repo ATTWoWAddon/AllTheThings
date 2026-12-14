@@ -92,8 +92,25 @@ instanceroot(78790, {	-- Barrow Deeps
 		n(ZONE_DROPS, {
 			i(279297),	-- Formula: Libram of Infusion (RECIPE!)
 			i(279317),	-- Pattern: Rime-encrusted Boots (RECIPE!)
+			i(18257, {	-- Recipe: Major Rejuvenation Potion (RECIPE!)
+				crs = {
+					260152,	-- Frost Elemental
+					260451,	-- Forlorn Sentinel
+					266592,	-- Deepscar Wendigo
+					271411,	-- Legashi Warlock
+				},
+			}),
 			i(279512),	-- Ring of Feral Hunger
 			i(279511),	-- Rootsilk Cuffs
+			i(18291, {	-- Schematic: Force Reactive Disk (RECIPE!)
+				crs = {
+					260152,	-- Frost Elemental
+					260575,	-- Deathvenom Spider
+					266749,	-- Ice Elemental
+					267528,	-- Blackmaw Avenger
+					267535,	-- Blackmaw Ursa
+				},
+			}),
 			i(275985, {	-- Unsullied Owl Statuette (QS!)
 				crs = { 260152 },	-- Frost Elemental
 			}),

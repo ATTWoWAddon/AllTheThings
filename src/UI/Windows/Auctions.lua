@@ -1350,6 +1350,13 @@ app:CreateWindow("Auctions", {
 					description = L.ALL_THE_RECIPES_DESC,
 					SortPriority = 2,
 				}),
+				app.CreateRawText(L.AUCTIONS_UNSOURCED or "Unsourced", {	-- Unsourced
+					Metas = { "Unsourced" },
+					icon = app.asset("WindowIcon_Unsorted"),
+					Export = true,
+					description = L.AUCTIONS_UNSOURCED_DESC or "Items on the Auction House that have no source in the ATT database yet. If one of them is collectible, please report it to the ATT Discord so it can be sourced.",
+					SortPriority = 3,
+				}),
 				app.CreateRawText(L.TOYS, {	-- Toys
 					Metas = { "Toy", "ToyEventually" },
 					icon = 133015,
@@ -1395,9 +1402,21 @@ app:CreateWindow("Auctions", {
 						local searchResult, key, keys, value
 						for itemID,price in pairs(auctionData) do
 							-- TODO: investigate if this needs to properly handle multiple variants of an item, or if AH data is just bad
-							searchResult = app.SearchForObject("itemID", itemID, "field") or app.CreateItem(itemID)
+							searchResult = app.SearchForObject("itemID", itemID, "field")
+							-- items the DB doesn't know at all get their own category: items used by quests (objective providers,
+							-- quest starters, provided quest items, costs) are known even without a source of their own,
+							-- and known reagents stay under Materials
+							local unsourced
+							if not searchResult then
+								local used = app.SearchForField("itemIDAsCost", itemID)
+								if not (used and #used > 0) then used = app.SearchForField("qItemID", itemID) end
+								unsourced = not (used and #used > 0) and not (AllTheThingsAD.Reagents and AllTheThingsAD.Reagents[itemID])
+							end
+							if not searchResult then
+								searchResult = app.CreateItem(itemID)
+							end
 							key = searchResult.key;
-							local __type = searchResult.__type or key;
+							local __type = unsourced and "Unsourced" or searchResult.__type or key;
 							if key == "npcID" and searchResult.itemID then
 								key = "itemID";
 							end
@@ -1482,6 +1501,33 @@ app:CreateWindow("Auctions", {
 								subdatag[#subdatag + 1] = j
 							end
 							app.Sort(subdatag, SortByPrice)
+						end
+
+						-- Export row at the top of Unsourced: copyable i(itemID) lines to check and source them
+						for _,option in ipairs(data.options) do
+							if option.Export and #option.g > 0 then
+								tinsert(option.g, 1, app.CreateRawText(L.AUCTIONS_EXPORT or "Export", {
+									icon = 133734,
+									description = L.AUCTIONS_EXPORT_DESC or "Opens a copyable list of the item IDs and names in this category.",
+									OnClick = function(row, button)
+										local items, lines = {}, {}
+										for _,entry in ipairs(option.g) do
+											local itemID = entry.itemID
+											if itemID and not items[itemID] then
+												items[itemID] = entry.name or GetItemInfo(itemID) or ("Item #" .. itemID)
+												lines[#lines + 1] = itemID
+											end
+										end
+										table.sort(lines)
+										for i,itemID in ipairs(lines) do
+											lines[i] = "i(" .. itemID .. "),\t-- " .. items[itemID]
+										end
+										app:ShowPopupDialogWithMultiLineEditBox(table.concat(lines, "\n"), nil, (L.AUCTIONS_UNSOURCED or "Unsourced") .. " (" .. #lines .. ")")
+										return true
+									end,
+									OnUpdate = app.AlwaysShowUpdate,
+								}));
+							end
 						end
 
 						-- Buy All row at the top of Appearances (Classic Auction House only)

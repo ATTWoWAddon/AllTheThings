@@ -767,7 +767,11 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							i(86841),	-- Shining Cicada Bracers
 							i(86843),	-- Smooth Beetle Wristbands
 							-- Trinkets
-							i(86772),	-- Jade Bandit Figurine [confirmed Retail drop 2025-06-02 Runaway]
+							i(86772),	-- Jade Bandit Figurine
+							i(86771),	-- Jade Charioteer Figurine
+							i(86774),	-- Jade Courtesan Figurine
+							i(86773),	-- Jade Magistrate Figurine
+							i(86775),	-- Jade Warlord Figurine
 							-- #endif
 						},
 					}),

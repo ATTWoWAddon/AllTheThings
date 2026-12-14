@@ -171,6 +171,9 @@ app.AddEventRegistration("TAXIMAP_OPENED", function()
 end)
 app.AddEventHandler("OnUpdateModeFilters", function(settings)
 	app:UnregisterEvent("TAXIMAP_OPENED")
+	-- the handler is only attached once ATT is ready (which registers the event itself), so a flight map opened
+	-- before then would be reported as an unhandled event
+	if not rawget(app.events, "TAXIMAP_OPENED") then return end
 	if settings:Get("Thing:FlightPaths") or settings:Get("DebugMode") then
 		app:RegisterEvent("TAXIMAP_OPENED")
 	end

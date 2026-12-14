@@ -1211,6 +1211,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				sourceQuest = 5058,	-- Mrs. Dalson's Diary
 				cr = 10816,	-- Wandering Skeleton
 			}),
+			i(284070, {	-- Dreadwhisper's Touch
+				cr = 1849,	-- Dreadwhisper
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(13354, {	-- Ectoplasmic Resonator
 				description = "These only drop from ghostly mobs in Western Plaguelands while you have Vitreous Focuser in your inventory.",
 				cost = { { "i", 13370, 1 } },	-- Vitreous Focuser

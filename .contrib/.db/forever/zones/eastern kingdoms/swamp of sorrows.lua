@@ -886,6 +886,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 					741,	-- Dreaming Whelp
 				},
 			}),
+			i(252917, {	-- Pattern: Charged Scorpid Shoulders (RECIPE!)
+				cr = 950,	-- Swamp Talker
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(251463, {	-- Plans: Mithril Stiletto (RECIPE!)
 				cr = 759,	-- Lost One Hunter
 				timeline = { TIMELINE.ADDED_1_60_1 },

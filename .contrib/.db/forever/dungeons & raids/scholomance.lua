@@ -540,6 +540,14 @@ instanceroot(246, {	-- Scholomance
 			}),
 		}),
 		n(ZONE_DROPS, {
+			i(284587, {	-- Ankle Slicers
+				crs = {
+					10478,	-- Splintered Skeleton
+					10487,	-- Risen Protector
+					10498,	-- Spectral Tutor
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(20520),	-- Dark Rune
 			i(16255, {	-- Formula: Enchant 2H Weapon - Major Spirit (RECIPE!)
 				cr = 10469,	-- Scholomance Adept

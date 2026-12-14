@@ -3083,6 +3083,9 @@ root(ROOTS.WorldDrops, {
 		}),
 		filter(THROWN, {
 			i(5379),	-- Boot Knife
+			i(287070, {	-- Skypierce Javelin
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 		}),
 	}),
 	filter(SHIELDS, {
@@ -5199,6 +5202,24 @@ root(ROOTS.WorldDrops, {
 				2960,	-- Prairie Wolf Alpha
 				118,	-- Prowler
 			},
+		}),
+		i(255645, {	-- Swollen Venom Sac
+			maps = {
+				MAP.BLASTED_LANDS,
+				MAP.BURNING_STEPPES,
+				MAP.TANARIS,
+			},
+			crs = {
+				5988,	-- Scorpok Stinger
+				5422,	-- Scorpid Hunter
+				5423,	-- Scorpid Tail Lasher
+				5424,	-- Scorpid Dunestalker
+				7803,	-- Scorpid Duneburrower
+				7405,	-- Deadly Cleft Scorpid
+				8926,	-- Deep Stinger
+				9691,	-- Venomtip Scorpid
+			},
+			timeline = { TIMELINE.ADDED_1_60_1 },
 		}),
 		i(12206, {	-- Tender Crab Meat
 			coords = {

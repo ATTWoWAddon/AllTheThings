@@ -328,7 +328,6 @@ root(ROOTS.Sourceless, bubbleDownFiltered({
 
 				-- Vol'dun items = Stormsong Valley quest rewards
 				i(161295),	-- Scorching Sands Battleaxe
-				i(161302),	-- Scorching Sands Mace
 
 
 				-- Zuldazar items = Tiragarde Sound quest rewards

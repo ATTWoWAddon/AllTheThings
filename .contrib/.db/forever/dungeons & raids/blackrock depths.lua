@@ -848,8 +848,8 @@ instanceroot(228, {	-- Blackrock Depths
 			})),
 			--]]
 			n(9499, {	-- Plugger Spazzring
-				--[[Commented out until confirmed
 				i(15759),	-- Pattern: Black Dragonscale Breastplate (RECIPE!)
+				--[[Commented out until confirmed
 				i(13483),	-- Recipe: Transmute Fire to Earth (RECIPE!)
 				--]]
 				i(11325),	-- Dark Iron Ale Mug
@@ -1197,6 +1197,9 @@ instanceroot(228, {	-- Blackrock Depths
 					i(12791),	-- Barman Shanker
 					i(276877, {	-- Brewmancer Nightcap
 						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+					i(11602, {	-- Grim Guzzler Key
+						description = "Pickpocketed from Plugger Spazzring.",
 					}),
 					i(12793),	-- Mixologist's Tunic
 				},

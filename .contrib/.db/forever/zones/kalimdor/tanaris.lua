@@ -212,7 +212,6 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 			q(84212, {	-- Bookin' it Back
 				sourceQuest = 84211,	-- Poacher's Den
 				qg = 228216,	-- Nami
-				qi = 227285,	-- Fantastic Inventions (PQI!)
 				coord = { 61.2, 37.0, MAP.WINTERSPRING },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 58,
@@ -713,6 +712,8 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 							228609,	-- Sulfuron Smuggler
 						},
 					}),
+					i(227285),	-- Fantastic Inventions (QI!)
+					i(227286),	-- Warmed Rumsey Rum with Cream
 				},
 			}),
 			q(84146, {	-- Red Bag Blues
@@ -759,15 +760,21 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 			q(84213, {	-- Rift Away
 				sourceQuest = 84212,	-- Bookin' it Back
 				qg = 228956,	-- Sebastian Jurgens
-				qi = 276782,	-- Distant Communication Device (PQI!)
 				coord = { 59.2, 99.6, MAP.KALIMDOR },
 				maps = { MAP.TIRISFAL_GLADES, MAP.WESTFALL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 58,
 				groups = {
 					objective(1, {	-- 0/1 Demo the technology
-						provider = { "n", 212252 },	-- Harvest Golem V000-A
+						providers = {
+							{ "n", 212252 },	-- Harvest Golem V000-A
+							{ "n", 228287 },	-- Sebastian Jurgens <Mad Doctor>
+							{ "n", 228771 },	-- Electromantic Resonance Transducer
+							{ "i", 276782 },	-- Distant Communication Device
+						},
+						coord = { 53.5, 39.9, MAP.WESTFALL },
 					}),
+					i(276782),	-- Distant Communication Device
 					i(243177),	-- Ingenious Toy
 					i(208424),	-- Sun Shades
 				},

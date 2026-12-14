@@ -80,12 +80,83 @@ tab_width = unset
 trim_trailing_whitespace = unset
 insert_final_newline = unset
 
-[/{Bindings.xml,src/Settings/Settings.xml,src/UI/Windows/Windows.xml}]
+# XML documents
+[*.xml]
 charset = utf-8
 end_of_line = lf
-indent_style = tab
-indent_size = 4
-tab_width = 4
+indent_style = space
+indent_size = 2
+tab_width = 2
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# C# project files
+[*.csproj]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+tab_width = 2
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# MSBuild property files
+[*.props]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+tab_width = 2
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# MSBuild target files
+[*.targets]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+tab_width = 2
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# .NET resource files
+[*.resx]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+tab_width = 2
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Visual Studio application settings
+[*.settings]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+tab_width = 2
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# XML solution files
+[*.slnx]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+tab_width = 2
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# XML application and tool configuration
+[{App.config,app.config,*.exe.config,*.dll.config}]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+tab_width = 2
 trim_trailing_whitespace = true
 insert_final_newline = true
 
@@ -362,30 +433,12 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-[*.csproj]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 2
-tab_width = 2
-trim_trailing_whitespace = true
-insert_final_newline = true
-
 [*.sln]
 charset = utf-8-bom
 end_of_line = crlf
 indent_style = tab
 indent_size = 4
 tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-[*.slnx]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 2
-tab_width = 2
 trim_trailing_whitespace = true
 insert_final_newline = true
 
@@ -563,6 +616,16 @@ indent_style = tab
 indent_size = 4
 tab_width = 4
 trim_trailing_whitespace = true
+insert_final_newline = true
+
+# CSVCleaner compiles each nonblank line as written.
+[/.contrib/.tools/{ItemBonus,SpellEffect}.regex]
+charset = utf-8
+end_of_line = lf
+indent_style = unset
+indent_size = unset
+tab_width = unset
+trim_trailing_whitespace = false
 insert_final_newline = true
 
 # JSON data exports and snapshots

@@ -387,17 +387,24 @@ i(19217, 23665);	-- Argent Shoulders
 i(19215, 23662);	-- Wisdom of the Timbermaw
 i(19218, 23663);	-- Mantle of the Timbermaw
 i(279317, 1306542);	-- Rime-encrusted Boots
+i(254128, 1257489);	-- Ghostweave Mantle
+i(254130, 1257490);	-- Ghostweave Boots
+i(254136, 1257493);	-- Ghostweave Hood
+i(18414, 22866);	-- Belt of the Archmage
+i(18418, 22870);	-- Cloak of Warding
+i(18415, 22867);	-- Felcloth Gloves
+i(18416, 22868);	-- Inferno Gloves
+i(18417, 22869);	-- Mooncloth Gloves
+i(18487, 22902);	-- Mooncloth Robe
+i(22309, 27660);	-- Big Bag of Enchantment
+i(20548, 24902);	-- Runed Stygian Belt
+i(20546, 24901);	-- Runed Stygian Leggings
+i(20547, 24903);	-- Runed Stygian Boots
 --- UNSURE ---
 --[[
 -- unknown
 r(1306545),	-- Felblood Soul Bag
-r(1257490),	-- Ghostweave Boots
-r(1257493),	-- Ghostweave Hood
-r(1257489),	-- Ghostweave Mantle
 i(279320),	-- Pattern: Felblood Soul Bag
-i(254130),	-- Pattern: Ghostweave Boots
-i(254136),	-- Pattern: Ghostweave Hood
-i(254128),	-- Pattern: Ghostweave Mantle
 i(254683),	-- Pattern: Stormcloth Vest
 i(10324, 12090);	-- Stormcloth Boots
 i(10304, 12063);	-- Stormcloth Gloves
@@ -416,24 +423,14 @@ i(279315),	-- Pattern: Robes of Fiery Devastation
 r(1306540),	-- Robes of Fiery Devastation
 --- UNRELEASED CONTENT ---
 -- Dire Maul
-i(18414, 22866);	-- Belt of the Archmage
-i(18418, 22870);	-- Cloak of Warding
-i(18415, 22867);	-- Felcloth Gloves
-i(18416, 22868);	-- Inferno Gloves
-i(18417, 22869);	-- Mooncloth Gloves
-i(18487, 22902);	-- Mooncloth Robe
 i(0, 22813);		-- Gordok Ogre Suit
 -- Silithus P4
-i(22309, 27660);	-- Big Bag of Enchantment
 i(22310, 27724);	-- Cenarion Herb Bag
 i(22312, 27725);	-- Satchel of Cenarius
 -- BRD
 i(17018, 20849);	-- Flarecore Gloves
 i(17017, 20848);	-- Flarecore Mantle
 -- Silithus P3
-i(20548, 24902);	-- Runed Stygian Belt
-i(20546, 24901);	-- Runed Stygian Leggings
-i(20547, 24903);	-- Runed Stygian Boots
 -- MC
 i(18265, 22759);	-- Flarecore Wraps
 i(21371, 26087);	-- Core Felcloth Bag

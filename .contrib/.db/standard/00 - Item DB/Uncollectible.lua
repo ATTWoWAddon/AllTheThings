@@ -2747,7 +2747,6 @@ i(250862);	-- Highmountain Highball
 i(260657);	-- Holey Organ
 i(265057);	-- Hollow Binding Strand
 i(238496);	-- Hunk O' Junk
-i(266213);	-- Incense Materials
 i(251919);	-- Inscribe: Blood
 i(251921);	-- Inscribe: Hunt
 i(251920);	-- Inscribe: Rot

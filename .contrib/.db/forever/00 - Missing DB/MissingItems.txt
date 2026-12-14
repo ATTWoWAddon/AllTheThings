@@ -1626,10 +1626,8 @@ i(8147),	-- Tiny Copper Key
 i(8148),	-- Tiny Silver Key
 i(8151),	-- Flask of Mojo
 i(8164),	-- Test Stationery
-i(8195),	-- Nightscape Cloak
 i(8243),	-- Scooby Snack
 i(8383),	-- Plain Letter
-i(8388),	-- Pattern: Nightscape Cloak
 i(8425),	-- Parrot Droppings
 i(8426),	-- Large Ruffled Feather
 i(8427),	-- Mutilated Rat Carcass
@@ -1728,7 +1726,6 @@ i(8823),	-- Tome of Fire Blast IV
 i(8824),	-- Tome of Fireball VI
 i(8825),	-- Tome of Frost Ward III
 i(8826),	-- Tome of Arcane Missiles IV
-i(8827),	-- Draught of Water Walking
 i(8828),	-- Tome of Frostbolt VI
 i(8829),	-- Tome of Cone of Cold II
 i(8830),	-- Tome of Scorch III
@@ -2224,7 +2221,6 @@ i(11587),	-- Monster - Shield, Engineer C01
 i(11588),	-- Monster - Staff, Jeweled D01 Green
 i(11589),	-- Monster - Shield, Orange Skull
 i(11591),	-- Monster - Sword2H, Battlefield Destroyer
-i(11602),	-- Grim Guzzler Key
 i(11609),	-- Altered Black Dragonflight Molt
 i(11613),	-- DEBUG Samophlange Manual Cover
 i(11616),	-- DEBUG Samophlange Manual Page
@@ -2318,7 +2314,6 @@ i(12616),	-- Savage Mail Boots
 i(12617),	-- Savage Mail Shoulders
 i(12618),	-- Enchanted Thorium Breastplate
 i(12619),	-- Enchanted Thorium Leggings
-i(12620),	-- Enchanted Thorium Helm
 i(12629),	-- Monster - Axe, Horde Hatchet 01
 i(12725),	-- Plans: Enchanted Thorium Helm
 i(12726),	-- Plans: Enchanted Thorium Leggings
@@ -2752,9 +2747,6 @@ i(14892),	-- Test Glaive J
 i(14893),	-- Monster - Axe, Horde C01 Gold
 i(14894),	-- Lily Root
 i(15002),	-- Nimboya's Pike
-i(15050),	-- Black Dragonscale Breastplate
-i(15064),	-- Warbear Harness
-i(15065),	-- Warbear Woolies
 i(15141),	-- Onyxia Scale Breastplate
 i(15292),	-- Green Kodo
 i(15293),	-- Teal Kodo
@@ -2766,7 +2758,6 @@ i(15586),	-- Fast-growing Flower
 i(15688),	-- Magic Beans
 i(15696),	-- Ruined Tome
 i(15742),	-- Pattern: Warbear Harness
-i(15759),	-- Pattern: Black Dragonscale Breastplate
 i(15766),	-- Gem of the Serpent
 i(15793),	-- A Chewed Bone
 i(15798),	-- Chipped Ogre Teeth
@@ -3157,7 +3148,6 @@ i(18164),	-- 13% Test Speed Boots
 i(18165),	-- 15% Test Speed Boots
 i(18166),	-- Monster - Shield, Royal Dreadguard
 i(18167),	-- Monster - Sword, Machete C01
-i(18168),	-- Force Reactive Disk
 i(18206),	-- Dwarf Spine
 i(18207),	-- Orc Tooth
 i(18209),	-- Energized Sparkplug
@@ -3174,10 +3164,8 @@ i(18236),	-- Gordok Chew Toy
 i(18237),	-- Mastiff Jawbone
 i(18251),	-- Core Armor Kit
 i(18252),	-- Pattern: Core Armor Kit
-i(18257),	-- Recipe: Major Rejuvenation Potion
 i(18259),	-- Formula: Enchant Weapon - Spell Power
 i(18260),	-- Formula: Enchant Weapon - Healing Power
-i(18262),	-- Elemental Sharpening Stone
 i(18263),	-- Flarecore Wraps
 i(18264),	-- Plans: Elemental Sharpening Stone
 i(18265),	-- Pattern: Flarecore Wraps
@@ -3186,28 +3174,14 @@ i(18283),	-- Biznicks 247x128 Accurascope
 i(18285),	-- Crystallized Mana Shard
 i(18286),	-- Condensed Mana Fragment
 i(18290),	-- Schematic: Biznicks 247x128 Accurascope
-i(18291),	-- Schematic: Force Reactive Disk
 i(18292),	-- Schematic: Core Marksman Rifle
 i(18293),	-- Monster - Glaive - 2 Blade B03 Green
 i(18300),	-- Hyjal Nectar
 i(18355),	-- Ferra's Collar
 i(18398),	-- Tidal Loop
 i(18399),	-- Ocean's Breeze
-i(18405),	-- Belt of the Archmage
-i(18407),	-- Felcloth Gloves
-i(18408),	-- Inferno Gloves
-i(18409),	-- Mooncloth Gloves
 i(18412),	-- Core Fragment
-i(18413),	-- Cloak of Warding
 i(18419),	-- Monster - Axe, 2H Horde Red War Axe
-i(18486),	-- Mooncloth Robe
-i(18487),	-- Pattern: Mooncloth Robe
-i(18504),	-- Girdle of Insight
-i(18506),	-- Mongoose Boots
-i(18508),	-- Swift Flight Bracers
-i(18509),	-- Chromatic Cloak
-i(18510),	-- Hide of the Wild
-i(18511),	-- Shifting Cloak
 i(18539),	-- Reliquary of Purity
 i(18543),	-- Ring of Entropy
 i(18562),	-- Elementium Ore
@@ -3231,14 +3205,10 @@ i(18632),	-- Moonbrook Riot Taffy
 i(18633),	-- Styleen's Sour Suckerpop
 i(18635),	-- Bellara's Nutterbar
 i(18636),	-- Ruined Jumper Cables XL
-i(18637),	-- Major Recombobulator
 i(18644),	-- Monster - Staff, Ornate Jeweled Staff - Red Low Red Flame
 i(18646),	-- The Eye of Divinity
-i(18655),	-- Schematic: Major Recombobulator
 i(18674),	-- Hardened Stone Band
 i(18675),	-- Military Ranks of the Horde & Alliance
-i(18678),	-- Tempestria's Frozen Necklace
-i(18679),	-- Frigid Ring
 i(18685),	-- Shadowy Potion OLD
 i(18703),	-- Ancient Petrified Leaf
 i(18747),	-- Item Properties Test
@@ -3809,20 +3779,9 @@ i(20502),	-- Ironbark Shield
 i(20522),	-- Feral Staff
 i(20524),	-- Shadowhide Leggings
 i(20525),	-- Earthen Sigil
-i(20537),	-- Runed Stygian Boots
-i(20538),	-- Runed Stygian Leggings
-i(20539),	-- Runed Stygian Belt
 i(20541),	-- Decoded Twilight Text
 i(20545),	-- Decoded Twilight Text
-i(20546),	-- Pattern: Runed Stygian Leggings
-i(20547),	-- Pattern: Runed Stygian Boots
-i(20548),	-- Pattern: Runed Stygian Belt
-i(20549),	-- Darkrune Gauntlets
-i(20550),	-- Darkrune Breastplate
-i(20551),	-- Darkrune Helm
 i(20552),	-- Decoded Twilight Text
-i(20554),	-- Plans: Darkrune Breastplate
-i(20555),	-- Plans: Darkrune Helm
 i(20580),	-- Hammer of Bestial Fury
 i(20583),	-- Sturdy Female Dwarf Mask
 i(20584),	-- Sturdy Female Gnome Mask
@@ -3857,7 +3816,6 @@ i(20679),	-- Decoded Twilight Text
 i(20706),	-- Cenarion Reservist's Pants
 i(20718),	-- Monster - Staff, Jeweled Yellow Staff w/Low Purple Glow
 i(20719),	-- Monster - Staff, Jeweled D01/B02 Yellow w/Low Red Flame
-i(20725),	-- Nexus Crystal
 i(20726),	-- Formula: Enchant Gloves - Threat
 i(20727),	-- Formula: Enchant Gloves - Shadow Power
 i(20728),	-- Formula: Enchant Gloves - Frost Power
@@ -3871,10 +3829,8 @@ i(20737),	-- Singed Corestone
 i(20738),	-- Monster - Mace, Scepter of the Shifting Sands
 i(20739),	-- Deadwood Headdress Feather DEPRECATED
 i(20740),	-- Winterfall Spirit Beads DEPRECATED
-i(20747),	-- Lesser Mana Oil
 i(20748),	-- Brilliant Mana Oil
 i(20749),	-- Brilliant Wizard Oil
-i(20750),	-- Wizard Oil
 i(20756),	-- Formula: Brilliant Wizard Oil
 i(20757),	-- Formula: Brilliant Mana Oil
 i(20761),	-- Recipe: Transmute Elemental Fire
@@ -4035,7 +3991,6 @@ i(21273),	-- Blessed Qiraji Acolyte Staff
 i(21274),	-- Test Stackable Items
 i(21275),	-- Blessed Qiraji Augur Staff
 i(21276),	-- Blessed Qiraji Naturalist Staff UNUSED
-i(21278),	-- Stormshroud Gloves
 i(21279),	-- Tome of Fireball XII
 i(21280),	-- Tome of Arcane Missiles VIII
 i(21281),	-- Grimoire of Shadow Bolt X
@@ -4207,7 +4162,6 @@ i(21533),	-- Colossus of Zora's Husk
 i(21534),	-- Colossus of Ashi's Husk
 i(21535),	-- Colossus of Regal's Husk
 i(21536),	-- Elune Stone
-i(21548),	-- Pattern: Stormshroud Gloves
 i(21549),	-- Monster - Shield, Shieldguard
 i(21550),	-- Monster - Bow, Kaldorei
 i(21551),	-- Monster - Dagger, Alliance PvP
@@ -4356,13 +4310,10 @@ i(22221),	-- Plans: Obsidian Mail Tunic
 i(22222),	-- Plans: Thick Obsidian Breastplate
 i(22230),	-- Frightmaw Hide
 i(22233),	-- Zigris' Footlocker
-i(22248),	-- Enchanted Runecloth Bag
-i(22249),	-- Big Bag of Enchantment
 i(22251),	-- Cenarion Herb Bag
 i(22252),	-- Satchel of Cenarius
 i(22260),	-- Friendship Bracelet
 i(22273),	-- Moonshadow Hood
-i(22309),	-- Pattern: Big Bag of Enchantment
 i(22310),	-- Pattern: Cenarion Herb Bag
 i(22312),	-- Pattern: Satchel of Cenarius
 i(22316),	-- Test Relic
@@ -4682,7 +4633,6 @@ i(23699),	-- [PH] Light Consumable [DEP]
 i(23700),	-- [PH] Glorious Standard of the Alliance [DEP]
 i(23701),	-- [PH] Victorious Standard of the Horde [DEP]
 i(23712),	-- White Tiger Cub
-i(23714),	-- Perpetual Purple Firework
 i(23715),	-- Permanent Lung Juice Cocktail
 i(23718),	-- Permanent Ground Scorpok Assay
 i(23719),	-- Permanent Cerebral Cortex Compound
@@ -4918,7 +4868,6 @@ i(208215),	-- Top-Left Map Piece
 i(208218),	-- Bottom-Right Map Piece
 i(208219),	-- Bottom-Left Map Piece
 i(208220),	-- Dun Morogh Treasure Map
-i(208222),	-- Old Guard Retaliator
 i(208223),	-- Acolyte's Knapsack
 i(208224),	-- Acolyte's Note
 i(208414),	-- Lunar Idol
@@ -5239,7 +5188,6 @@ i(213552),	-- Tear of Theradras
 i(213553),	-- Tear of Theradras
 i(213554),	-- Vial of Crystal Water
 i(213558),	-- Elemental Salve
-i(213564),	-- Scroll of Minor Evocation
 i(213583),	-- Brimstone Carving
 i(213594),	-- Idol of the Heckler
 i(213599),	-- Unsettling Vision
@@ -5265,7 +5213,6 @@ i(215155),	-- Plans: Tempered Interference-Negating Helmet
 i(215156),	-- Schematic: Hyperconductive Goldwrap
 i(215163),	-- Recipe: Mildly-Irradiated Rejuvenation Potion
 i(215235),	-- 2hander Animation as 1hander test copy
-i(215365),	-- Invoker's Mantle
 i(215367),	-- Pattern: Faintly Glowing Leather
 i(215368),	-- Pattern: Hyperconductive Arcano-Filament
 i(215383),	-- Plans: Reflective Truesilver Braincage
@@ -5837,7 +5784,6 @@ i(226679),	-- Timeless Wanderer's Insights
 i(226680),	-- Rune of the First Warrior
 i(226694),	-- Rune of Defense Specialization
 i(227041),	-- Scourge Shadow Scalpel
-i(227286),	-- Warmed Rumsey Rum with Cream
 i(227444),	-- Idol of the Huntress
 i(227451),	-- Sending Sigil
 i(227456),	-- Rune of the Crimson Tempest
@@ -6199,7 +6145,6 @@ i(241195),	-- Formula: Enchant 2H Weapon - Grand Arcanist
 i(241201),	-- Formula: Enchant Weapon - Grand Sorcerer
 i(241233),	-- [DNT] Super Strong Lockbox
 i(241613),	-- No Longer Used
-i(241650),	-- Major Discolored Healing Potion
 i(241651),	-- Recipe: Major Discolored Healing Potion
 i(241652),	-- Discolored Beast Heart
 i(241655),	-- Mishandled Healing Potion
@@ -6237,11 +6182,6 @@ i(248776),	-- Sealed Journeyman Crate
 i(248777),	-- Sealed Expert Crate
 i(248778),	-- Sealed Artisan Crate
 i(248779),	-- Sealed Elite Crate
-i(248815),	-- Heavy Thorium Ore
-i(248821),	-- Demonsage
-i(248823),	-- Marefoil
-i(248824),	-- Fel Hide
-i(248825),	-- Fel Leather
 i(249522),	-- Formula: Greater Eternal Wand
 i(249791),	-- Shiny Green Apple
 i(249792),	-- Sweetsour Grapes
@@ -6274,7 +6214,6 @@ i(251446),	-- Plans: Blessed Plate Chest
 i(251450),	-- Plans: Champion's Legplates
 i(251520),	-- Last Scrawlings of Edward Heartweaver
 i(251523),	-- The Friends We Made Along the Way
-i(251524),	-- Whimsyfin
 i(251723),	-- Charged Stone
 i(251735),	-- Pattern: Slimeslayer's Adaptive Robes
 i(251736),	-- Pattern: Slimeslayer's Adaptive Cuffs
@@ -6317,11 +6256,6 @@ i(252673),	-- Shen'dar Village Offering Coffer
 i(252674),	-- Indari's Offering
 i(252675),	-- Taleen's Offering
 i(252678),	-- Demon Dust
-i(252882),	-- Pattern: Tooled Leather Crown
-i(252884),	-- Pattern: Wicked Leather Shoulders \\ Pattern: Wicked Leather Shoulder
-i(252887),	-- Pattern: Tooled Leather Epaulets
-i(252917),	-- Pattern: Charged Scorpid Shoulders \\ Pattern: Charged Scorpid Shoulder
-i(252938),	-- Pattern: Blue Dragonscale Helm
 i(253017),	-- Corrupted Felbloom
 i(253258),	-- The Hum Gun
 i(253259),	-- Cool Heat
@@ -6339,9 +6273,6 @@ i(254006),	-- Pattern: Fiery Slippers
 i(254008),	-- Pattern: Black Slippers
 i(254010),	-- Pattern: Golden Slippers
 i(254012),	-- Pattern: Radiant Slippers
-i(254128),	-- Pattern: Ghostweave Mantle
-i(254130),	-- Pattern: Ghostweave Boots
-i(254136),	-- Pattern: Ghostweave Hood
 i(254380),	-- Arcane-Infused Net
 i(254549),	-- [UNUSED] Mine Water Sample Kit
 i(254550),	-- Jangolode Water Sample
@@ -6356,7 +6287,6 @@ i(254696),	-- Reverence \\ Reverance
 i(254779),	-- A'sharahm, the Roiling Tempest
 i(254780),	-- Huge Feather
 i(254859),	-- Vicious Hook Talon
-i(255645),	-- Swollen Venom Sac \\ Swolen Venom Sac
 i(256037),	-- Grass Clippings
 i(256038),	-- Rage of the Sleeper
 i(256039),	-- Rake of the Sleeper
@@ -6421,8 +6351,6 @@ i(263432),	-- Skulker's Shiv
 i(263434),	-- Winged Beast Staff
 i(263435),	-- Mark of Urs'endris
 i(263436),	-- Firestorm Totem
-i(263930),	-- Farholde Scouting Report
-i(264227),	-- Schematic: EZ-Thro Dark Bomb
 i(264236),	-- Schematic: Gnomish Weather Machine
 i(264238),	-- Schematic: SAF-T Nitro Boosts
 i(264239),	-- Schematic: EZ-Thro Magnetic Displacer
@@ -6455,8 +6383,6 @@ i(268052),	-- Barnacle Encrusted Blade
 i(268054),	-- A Curious Blade
 i(268312),	-- Monster - Mace1H, Basic Stone Hammer (Large)
 i(268336),	-- Improved Concoction of Cleansing
-i(268417),	-- Unusual Herb Seeds
-i(268418),	-- Scarce Herb Seeds
 i(268422),	-- Velvet of Kala'th's Horn
 i(268423),	-- Whisker of Shalla'kal
 i(268549),	-- Bundle of Boar Meat
@@ -6851,16 +6777,11 @@ i(274711),	-- Potion of Experience - Level 57
 i(274712),	-- Potion of Experience - Level 60
 i(274776),	-- Uninfected Root Sample
 i(274917),	-- Brittle Trap
-i(274947),	-- Scroll of Imbue Lesser Flame
 i(274978),	-- Leafre's Ring of Great Resistance
-i(275067),	-- Scroll of Imbue Chillknife
-i(275069),	-- Scroll of Rat Familiar
 i(275478),	-- Monster - Mace, Barrow Deeps
 i(275642),	-- Waylaid Herbs
 i(275723),	-- Halikor's Hoof
 i(275824),	-- Wardcleaver
-i(275842),	-- Fossilized Insect
-i(275843),	-- Tuft of Hair
 i(275891),	-- Dwarven Skull
 i(275894),	-- Ghastly Cloth
 i(275895),	-- Fading Echo
@@ -6917,26 +6838,7 @@ i(277257),	-- Raven Hill Crest
 i(277259),	-- Fermented Restoration Potion
 i(277267),	-- Faladiel's Heart
 i(277269),	-- Kuramaa's Mask
-i(277483),	-- Scroll of Frog Familiar
-i(277484),	-- Scroll of Confuse Beast
-i(277485),	-- Scroll of Imbue Frost
-i(277486),	-- Scroll of Imbue Striking
-i(277487),	-- Scroll of Imbue Baleflame
-i(277488),	-- Scroll of Imbue Iceknife
-i(277489),	-- Scroll of Imbue Spark
 i(277490),	-- Scroll of the Saber
-i(277491),	-- Scroll of Rebuke Elemental
-i(277492),	-- Scroll of Khadgar's Unlocking
-i(277493),	-- Scroll of Cat Familiar
-i(277494),	-- Scroll of Imbue Accuracy
-i(277495),	-- Scroll of Imbue Quickening
-i(277496),	-- Scroll of Imbue Balefrost
-i(277497),	-- Scroll of Imbue Flame
-i(277498),	-- Scroll of Imbue Manablade
-i(277499),	-- Scroll of Greater Cryoblast
-i(277500),	-- Scroll of Imbue Greater Flame
-i(277501),	-- Scroll of Imbue Greater Frost
-i(277502),	-- Scroll of Imbue Precision
 i(277503),	-- Scroll of Imbue Spellbreak
 i(277504),	-- Scroll of Wit
 i(277518),	-- Last Week's Ration
@@ -6944,7 +6846,6 @@ i(277519),	-- Nelanna's Enchanted Jewel
 i(277555),	-- Monster - Shield, Skyborne (Gray)
 i(277648),	-- Stormwind Library Card
 i(277649),	-- Undercity Library Card
-i(277651),	-- Bundle of Scrolls
 i(277717),	-- Spectral Bear Tabard
 i(277718),	-- Reins of the Spectral Bear
 i(277845),	-- A Reasonably Large Bag
@@ -7000,9 +6901,6 @@ i(279466),	-- Monster Waist (DNT)
 i(279467),	-- Monster Legs (DNT)
 i(279468),	-- Monster Feet (DNT)
 i(279470),	-- Monster Hand (DNT)
-i(279938),	-- Trapper's Workbench
-i(279969),	-- Field Guide
-i(279979),	-- Camp Chair
 i(280179),	-- Shipping Label
 i(280180),	-- Shipping Label
 i(280317),	-- Frying Pan
@@ -7100,7 +6998,6 @@ i(284583),	-- Coin Pouch
 i(284585),	-- Coin Pouch
 i(284586),	-- Coin Pouch
 i(284597),	-- Monster - Mace, Thaurissan Hammer
-i(284871),	-- Recipe: Transmute Legionite
 i(285242),	-- Monster - 2H Mace, Barrow Deeps - Red
 i(285326),	-- Leafre's Ring of Armor Piercing
 i(285872),	-- Mantle of the Grand Crusader

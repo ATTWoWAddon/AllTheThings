@@ -461,6 +461,7 @@ app.AddEventHandler("OnReady", function()
 		if tomTom.RemoveWaypoint then
 			local ThingsByPaths = {};
 			local function RemoveCompletedWaypoints()
+				if not app.Settings:GetTooltipSetting("Waypoints:AutoRemove") then return end
 				local waypointsByMapID = tomTom.waypoints;
 				if not waypointsByMapID then return end
 				local done;

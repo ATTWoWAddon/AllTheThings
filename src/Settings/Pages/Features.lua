@@ -98,6 +98,12 @@ settings.CreateOptionSections(child, {
 				if app.TradeskillTab then app.TradeskillTab:SetShown(settings:GetTooltipSetting("Show:ProfessionTab") and true or false); end
 			end,
 		},
+		-- ATT removes its TomTom waypoints once every Thing plotted at them is done; this keeps them instead
+		-- Note: rawget avoids the Localization table's MISSING LOCALE fallback until the strings are exported
+		{ type = "check", key = "Waypoints:AutoRemove",
+			text = rawget(L, "WAYPOINTS_AUTO_REMOVE_CHECKBOX") or "Remove Completed Waypoints",
+			tooltip = rawget(L, "WAYPOINTS_AUTO_REMOVE_CHECKBOX_TOOLTIP") or "Enable this option to have ATT remove the TomTom waypoints it plotted once everything at that waypoint is done or collected.\n\nDisable it to keep your waypoints until you remove them yourself.",
+		},
 	} },
 	{ title = rawget(L, "MACROS_LABEL") or "Macros", options = {
 		-- Note: rawget avoids the Localization table's MISSING LOCALE fallback until the strings are exported

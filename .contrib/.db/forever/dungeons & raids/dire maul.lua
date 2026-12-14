@@ -758,6 +758,9 @@ instanceroot(230, {	-- Dire Maul
 						cr = 11462,	-- Warpwood Treant
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
+					i(18487, {	-- Pattern: Mooncloth Robe (RECIPE!)
+						cr = 11457,	-- Wildspawn Hellcaller
+					}),
 					i(18295, {	-- Phasing Boots
 						cr = 13196,	-- Phase Lasher
 					}),
@@ -1042,9 +1045,7 @@ instanceroot(230, {	-- Dire Maul
 					provider = { "n", 14353 },	-- Mizzle the Crafty
 					modelScale = 3,
 					groups = {
-						--[[ Commented out until confirmed
 						i(18655),	-- Schematic: Major Recombobulator (RECIPE!)
-						--]]
 						i(18499),	-- Barrier Shield
 						i(18479),	-- Carrion Scorpid Helm
 						i(18537),	-- Counterattack Lodestone
@@ -1076,9 +1077,9 @@ instanceroot(230, {	-- Dire Maul
 			groups = {
 				n(VENDORS, {
 					n(14371, {	-- Shen'dralar Provisioner
-						--[[ Commented out until confirmed
-						i(18487),	-- Pattern: Mooncloth Robe (RECIPE!)
-						--]]
+						groups = {
+							i(18487),	-- Pattern: Mooncloth Robe (RECIPE!)
+						},
 						sym = {
 							SymSelector.select("VENDOR_FOOD_DRINK"),	-- Drink
 							{ "pop" },
@@ -1150,9 +1151,7 @@ instanceroot(230, {	-- Dire Maul
 				e(408, {	-- Magister Kalendris
 					creatureID = 11487,
 					groups = {
-						--[[ Commented out until confirmed
 						i(22309),	-- Pattern: Big Bag of Enchantment (RECIPE!)
-						--]]
 						i(18350),	-- Amplifying Cloak
 						i(18397),	-- Elder Magus Pendant
 						i(18374),	-- Flamescarred Shoulders

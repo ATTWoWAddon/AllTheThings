@@ -2082,13 +2082,11 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					},
 					cost = { { "i", 20404, 10 } },	-- Encrypted Twilight Text
 					groups = {
-						--[[Commented out until confirmed
 						i(20547),	-- Pattern: Runed Stygian Boots (RECIPE!)
 						i(20548),	-- Pattern: Runed Stygian Belt (RECIPE!)
 						i(20546),	-- Pattern: Runed Stygian Leggings (RECIPE!)
 						i(20554),	-- Plans: Darkrune Breastplate (RECIPE!)
 						i(20555),	-- Plans: Darkrune Helm (RECIPE!)
-						--]]
 						i(20553),	-- Plans: Darkrune Gauntlets (RECIPE!)
 						i(20527, {	-- Scroll: Create Crest of Beckoning (Earth)
 							timeline = { TIMELINE.CREATED_1_60_1 },

@@ -262,11 +262,13 @@ instanceroot(2981, {	-- Hyjal Summit
 			crs = {
 				250080,	-- Basaltus
 				250082,	-- Elder Sendariel
+				250083,	-- Lady Starsong <Augur of Thorns>
 				250084,	-- Baelin Ashleaf
 				263142,	-- Baelin Ashleaf
 				263143,	-- Baelin Ashleaf
 			},
 			groups = {
+				i(278454),	-- Astralthorn Dagger
 				i(278269),	-- Basaltus' Seal
 				i(278455, {	-- Footwraps of Serenity
 					timeline = { TIMELINE.CREATED_1_60_1 },

@@ -225,6 +225,9 @@ i(264229, 1266932);	-- EZ-Thro Field Transporter: Gadgetzan
 i(264230, 1266933);	-- SAF-T Emergency Ripper: Everlook
 i(264231, 1266934);	-- EZ and SAF Field Transporter: Mt. Hyjal
 i(284870, 1317270);	-- Unsanctified Grenade
+i(264227, 1266930);	-- EZ-Thro Dark Bomb
+i(18655, 23079);	-- Major Recombobulator
+i(18291, 22797);	-- Force Reactive Disk
 --- UNSURE ---
 i(22729, 28327);	-- Steam Tonk Controller
 --- UNKNOWN ---
@@ -271,8 +274,6 @@ i(274389),	-- Schematic: Swiftfeather Arrow
 i(274390),	-- Schematic: Swiftstrike Shot
 i(279321),	-- Schematic: SAF-T Ultra Precision Scope
 r(1306546),	-- SAF-T Ultra Precision Scope
-r(1266930),	-- EZ-Thro Dark Bomb
-i(264227),	-- Schematic: EZ-Thro Dark Bomb
 r(1266942),	-- EZ-Thro Magnetic Displacer
 i(264239),	-- Schematic: EZ-Thro Magnetic Displacer
 r(1266941),	-- SAF-T Nitro Boosts
@@ -284,11 +285,9 @@ r(1306547),	-- Hyper Deluxe Sniper Rifle Mk XVII
 i(279322),	-- Schematic: Hyper Deluxe Sniper Rifle Mk XVII
 --- UNRELEASED CONTENT ---
 -- Dire Maul
-i(18655, 23079);	-- Major Recombobulator
 --- MC ---
 i(18290, 22793);	-- Biznicks 247x128 Accurascope
 i(18292, 22795);	-- Core Marksman Rifle
-i(18291, 22797);	-- Force Reactive Disk
 --- ZG ---
 i(20000, 24356);	-- Bloodvine Goggles
 i(20001, 24357);	-- Bloodvine Lens

@@ -1,4 +1,5 @@
 1.60.1.69876
+s(165031)/i(22670),	-- Icebane Gauntlets
 s(21598)/i(44803),	-- Spring Circlet
 s(24070)/i(49311),	-- Monster - Staff, Jeweled D01 Blue (Med Blue Glow)
 s(24329)/i(49715),	-- Forever-Lovely Rose
@@ -354,7 +355,6 @@ s(159071)/i(7951),	-- Hands of Thero-shan
 s(159072)/i(7952),	-- Boots of Thero-shan
 s(159073)/i(7953),	-- Mask of Thero-shan
 s(159083)/i(7996),	-- Worn Fishing Hat
-s(159171)/i(8195),	-- Nightscape Cloak
 s(159293)/i(9042),	--
 s(159294)/i(9239),	--
 s(159307)/i(9376),	--
@@ -477,7 +477,6 @@ s(160582)/i(12616),	-- Savage Mail Boots
 s(160583)/i(12617),	-- Savage Mail Shoulders
 s(160584)/i(12618),	-- Enchanted Thorium Breastplate
 s(160585)/i(12619),	-- Enchanted Thorium Leggings
-s(160586)/i(12620),	-- Enchanted Thorium Helm
 s(160592)/i(12629),	-- Monster - Axe, Horde Hatchet 01
 s(160605)/i(12686),	--
 s(160607)/i(12742),	-- Monster - Item, Book - Brown
@@ -786,9 +785,6 @@ s(161865)/i(14890),	-- Test Glaive H
 s(161866)/i(14891),	-- Test Glaive I
 s(161867)/i(14892),	-- Test Glaive J
 s(161868)/i(14893),	-- Monster - Axe, Horde C01 Gold
-s(161980)/i(15050),	-- Black Dragonscale Breastplate
-s(161994)/i(15064),	-- Warbear Harness
-s(161995)/i(15065),	-- Warbear Woolies
 s(162019)/i(15089),	--
 s(162064)/i(15141),	-- Onyxia Scale Breastplate
 s(162348)/i(15460),	-- Monster - Gun, Shotgun
@@ -1166,30 +1162,14 @@ s(163434)/i(18164),	-- 13% Test Speed Boots
 s(163435)/i(18165),	-- 15% Test Speed Boots
 s(163436)/i(18166),	-- Monster - Shield, Royal Dreadguard
 s(163437)/i(18167),	-- Monster - Sword, Machete C01
-s(163438)/i(18168),	-- Force Reactive Disk
-s(163439)/i(18202),	--
-s(163440)/i(18203),	--
-s(163441)/i(18204),	--
 s(163442)/i(18208),	--
 s(163445)/i(18263),	-- Flarecore Wraps
 s(163446)/i(18282),	-- Core Marksman Rifle
 s(163447)/i(18293),	-- Monster - Glaive - 2 Blade B03 Green
 s(163478)/i(18341),	--
 s(163479)/i(18342),	--
-s(163516)/i(18405),	-- Belt of the Archmage
-s(163517)/i(18407),	-- Felcloth Gloves
-s(163518)/i(18408),	-- Inferno Gloves
-s(163519)/i(18409),	-- Mooncloth Gloves
-s(163522)/i(18413),	-- Cloak of Warding
 s(163523)/i(18419),	-- Monster - Axe, 2H Horde Red War Axe
 s(163536)/i(18439),	--
-s(163568)/i(18486),	-- Mooncloth Robe
-s(163580)/i(18504),	-- Girdle of Insight
-s(163582)/i(18506),	-- Mongoose Boots
-s(163584)/i(18508),	-- Swift Flight Bracers
-s(163585)/i(18509),	-- Chromatic Cloak
-s(163586)/i(18510),	-- Hide of the Wild
-s(163587)/i(18511),	-- Shifting Cloak
 s(163605)/i(18541),	--
 s(163606)/i(18542),	--
 s(163607)/i(18544),	--
@@ -1204,8 +1184,6 @@ s(163621)/i(18644),	-- Monster - Staff, Ornate Jeweled Staff - Red Low Red Flame
 s(163622)/i(18671),	--
 s(163623)/i(18672),	--
 s(163624)/i(18673),	--
-s(163625)/i(18676),	--
-s(163626)/i(18677),	--
 s(163661)/i(18732),	--
 s(163662)/i(18733),	--
 s(163675)/i(18747),	-- Item Properties Test
@@ -1494,12 +1472,6 @@ s(164310)/i(20522),	-- Feral Staff
 s(164311)/i(20523),	--
 s(164312)/i(20524),	-- Shadowhide Leggings
 s(164313)/i(20529),	--
-s(164316)/i(20537),	-- Runed Stygian Boots
-s(164317)/i(20538),	-- Runed Stygian Leggings
-s(164318)/i(20539),	-- Runed Stygian Belt
-s(164319)/i(20549),	-- Darkrune Gauntlets
-s(164320)/i(20550),	-- Darkrune Breastplate
-s(164321)/i(20551),	-- Darkrune Helm
 s(164338)/i(20577),	--
 s(164339)/i(20578),	--
 s(164340)/i(20579),	--
@@ -1575,7 +1547,6 @@ s(164485)/i(21272),	-- Blessed Qiraji Musket
 s(164486)/i(21273),	-- Blessed Qiraji Acolyte Staff
 s(164487)/i(21275),	-- Blessed Qiraji Augur Staff
 s(164488)/i(21276),	-- Blessed Qiraji Naturalist Staff UNUSED
-s(164489)/i(21278),	-- Stormshroud Gloves
 s(164490)/i(21286),	-- Monster - Axe, 2H Large Double Bladed, Gold
 s(164499)/i(21329),	-- Conqueror's Crown
 s(164500)/i(21330),	-- Conqueror's Spaulders
@@ -1946,7 +1917,6 @@ s(165025)/i(22664),	-- Icy Scale Breastplate
 s(165026)/i(22665),	-- Icy Scale Bracers
 s(165027)/i(22666),	-- Icy Scale Gauntlets
 s(165030)/i(22669),	-- Icebane Breastplate
-s(165031)/i(22670),	-- Icebane Gauntlets
 s(165032)/i(22671),	-- Icebane Bracers
 s(165039)/i(22691),	--
 s(165040)/i(22699),	-- Icebane Leggings
@@ -2098,7 +2068,6 @@ s(185840)/i(204804),	--
 s(185841)/i(204807),	--
 s(185852)/i(204910),	-- Monster - Trident, Naga (Gold)
 s(189607)/i(208194),	--
-s(189612)/i(208222),	-- Old Guard Retaliator
 s(189729)/i(208413),	--
 s(189733)/i(208422),	--
 s(189773)/i(208483),	--
@@ -2322,7 +2291,6 @@ s(196759)/i(215161),	--
 s(196760)/i(215166),	--
 s(196761)/i(215167),	--
 s(196762)/i(215235),	-- 2hander Animation as 1hander test copy
-s(196763)/i(215365),	-- Invoker's Mantle
 s(196769)/i(215377),	--
 s(196770)/i(215378),	--
 s(196771)/i(215379),	--
@@ -6369,7 +6337,6 @@ s(310335)/i(278446),	--
 s(310336)/i(278447),	--
 s(310337)/i(278448),	--
 s(310341)/i(278452),	--
-s(310342)/i(278454),	--
 s(310345)/i(278457),	--
 s(310346)/i(278458),	--
 s(310347)/i(278459),	--
@@ -6469,7 +6436,6 @@ s(311509)/i(280451),	--
 s(311510)/i(280452),	--
 s(311511)/i(280453),	--
 s(311512)/i(280454),	--
-s(311513)/i(280455),	--
 s(311517)/i(280470),	--
 s(311591)/i(280872),	--
 s(311592)/i(280875),	--
@@ -6488,7 +6454,6 @@ s(311604)/i(280894),	--
 s(311605)/i(280895),	--
 s(311606)/i(280896),	--
 s(311607)/i(280897),	--
-s(311608)/i(280898),	--
 s(311609)/i(280899),	--
 s(311610)/i(280900),	--
 s(311611)/i(280901),	--
@@ -6649,7 +6614,6 @@ s(314725)/i(283257),	--
 s(314737)/i(283364),	--
 s(316026)/i(284035),	--
 s(316043)/i(284066),	--
-s(316044)/i(284070),	--
 s(316046)/i(284072),	--
 s(316050)/i(284100),	--
 s(316051)/i(284101),	--
@@ -6659,14 +6623,12 @@ s(316105)/i(284281),	--
 s(316107)/i(284284),	--
 s(316108)/i(284285),	--
 s(316195)/i(284573),	--
-s(316198)/i(284587),	--
 s(316200)/i(284597),	-- Monster - Mace, Thaurissan Hammer
 s(316203)/i(284667),	--
 s(316207)/i(284700),	--
 s(316209)/i(284703),	--
 s(316219)/i(284848),	--
 s(316314)/i(285093),	--
-s(316315)/i(285094),	--
 s(316319)/i(285103),	--
 s(316356)/i(285242),	-- Monster - 2H Mace, Barrow Deeps - Red
 s(316383)/i(285283),	--
@@ -6700,31 +6662,11 @@ s(317698)/i(287423),	--
 s(316406)/i(285352),	-- Tabard of Eternal Exploration
 s(316407)/i(285353),	-- Eternal Explorer's Backpack
 1.60.1.70291
-s(317808)/i(286996),	--
-s(317809)/i(286990),	--
-s(317813)/i(286993),	--
-s(317814)/i(287005),	--
-s(317818)/i(286998),	--
-s(317819)/i(286999),	--
-s(317821)/i(287001),	--
-s(317823)/i(287003),	--
-s(317836)/i(287026),	--
-s(317856)/i(287034),	--
 1.60.1.70425
-s(317857)/i(287033),	--
-s(317858)/i(287032),	--
-s(317859)/i(287031),	--
-s(317861)/i(287029),	--
-s(317862)/i(287028),	--
 s(317863)/i(287027),	--
 s(317864)/i(287037),	--
-s(317865)/i(287046),	--
-s(317866)/i(287044),	--
-s(317871)/i(287042),	--
 s(317873)/i(287040),	--
-s(317877)/i(287039),	--
 s(317948)/i(287076),	--
-s(317957)/i(287070),	--
 s(317959)/i(287065),	--
 s(318002)/i(288506),	--
 s(318004)/i(288619),	--

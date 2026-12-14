@@ -798,8 +798,10 @@ crit(116067,{achID=62035,id=1})}),
 h(-63,{
 r(1306522,{b=1,itemID=279297,learnedAt=300,requireSkill=333,skillID=2940}),
 r(1306542,{b=1,itemID=279317,learnedAt=300,requireSkill=197,skillID=2948}),
+r(22732,{crs={260152,260451,266592,271411},itemID=18257,learnedAt=300,requireSkill=171,skillID=2937}),
 i(279512,{f=52}),
 s(311121,279511,{f=4,loc=43}),
+r(22797,{b=1,crs={260152,260575,266749,267528,267535},itemID=18291,learnedAt=300,requireSkill=202,skillID=2941}),
 i(275985,{b=1,crs={260152},lvl=60})})}}),
 inst(2981,{awp=16001,coords={
 [2482]={{89,32}}},icon=409547,isRaid=1,lvl=60,zoneTextAreaID=16597,g={
@@ -989,7 +991,8 @@ s(310338,278449,{f=5,loc=42}),
 s(310334,278445,{f=7,loc=43}),
 i(278453,{f=51}),
 crit(116073,{achID=62034,id=7})}}),
-e(3347,{crs={250080,250082,250084,263142,263143},g={
+e(3347,{crs={250080,250082,250083,250084,263142,263143},g={
+s(310342,278454,{f=20}),
 i(278269,{f=52}),
 s(310343,278455,{f=4,loc=47,u=1}),
 s(310332,278443,{f=6,loc=46}),
@@ -1163,6 +1166,7 @@ s(317801,287020,{crs={255262,255267,255271,255276,255309,255364,255373,255377,25
 s(317802,287019,{crs={255262,255267,255271,255276,255309,255364,255373,255995,271784},f=5,loc=40,lvl=48}),
 s(317800,287021,{crs={255262,255267,255271,255276,255309,255364,255373,255377,255995,271784},f=5,loc=47,lvl=48}),
 s(317843,287025,{crs={255373},f=28,lvl=49,spellID=1324981}),
+s(317836,287026,{crs={255262,255267,255271,255276,255309,255373,255377,255995},f=31,lvl=49,spellID=13534}),
 s(317851,287023,{crs={255262,255271,255373,255377,255995},f=7,loc=43,lvl=48}),
 i(287024,{crs={255262,255267,255309,271780},f=51,lvl=47}),
 s(317852,287022,{crs={255271,255995},f=6,loc=41,lvl=47})}),
@@ -1365,10 +1369,17 @@ s(311426,280086,{b=1,f=7,loc=44,lvl=52}),
 s(311425,280085,{b=1,f=20,lvl=52})})}),
 h(-63,{
 s(317860,287030,{crs={247235,247237,247248,250023,250027,255347,255394,258152,258329,258508,258668,280423,280427},f=6,loc=43,lvl=54,maps={1447}}),
+i(287035,{crs={247235,247237,247248,250023,250027,255347,255394,258152,258264,258329,258508,268864,272307,280422,280423,280426},f=51,lvl=54,maps={1447}}),
+s(317858,287032,{crs={247235,247237,247248,250023,250027,255347,255394,258264,258329,258508,258516,258668,272307},f=7,loc=45,lvl=52,maps={1447}}),
 i(249695),
+s(317857,287033,{crs={247235,247237,250023,250027,255347,255394,258152,258264,258329,258508,258516,258668,277474},f=7,loc=47,lvl=53,maps={1447}}),
+s(317856,287034,{crs={247235,247248,255247,255347,258668,268864,272307,280426,280427},f=20,lvl=55,maps={1447}}),
+s(317861,287029,{crs={247235,247237,247248,250023,250027,255347,255394,258152,258264,258329,258508,258668,268864,272307,280422,280424,280426},f=5,loc=46,lvl=52,maps={1447}}),
 r(1255014,{crs={258516},itemID=252893,learnedAt=300,requireSkill=165,skillID=2945}),
 r(1252350,{b=1,crs={247248},itemID=251453,learnedAt=300,requireSkill=164,skillID=2938}),
-s(317855,287036,{crs={247235,247248,255247,255347,258668,268864,272307},f=27,lvl=54,maps={1447}})}),
+s(317855,287036,{crs={247235,247248,255247,255347,258668,268864,272307},f=27,lvl=54,maps={1447}}),
+s(317859,287031,{crs={247235,247237,247248,250023,250027,255247,255347,255394,258152,258264,258508,258516,258668,268864},f=6,loc=46,lvl=53,maps={1447}}),
+s(317862,287028,{crs={247235,247237,247248,250023,250027,255247,255347,255394,258152,258264,258329,258508,258516,258668},f=4,loc=43,lvl=53,maps={1447}})}),
 e(3315,{npcID=247195,g={
 s(311402,280062,{b=1,f=3,lvl=55}),
 s(311403,280063,{b=1,f=8,lvl=55}),
@@ -1393,7 +1404,8 @@ crit(116055,{achID=62033,awp=16001,id=8})}}),
 e(3323,{npcID=247207,g={
 i(280065,{b=1,f=53,lvl=56,spellID=1315849}),
 s(311406,280066,{b=1,f=4,loc=46,lvl=56}),
-s(311407,280067,{b=1,f=6,loc=45,lvl=56})}}),
+s(311407,280067,{b=1,f=6,loc=45,lvl=56}),
+i(266138)}}),
 e(3336,{npcID=247231,g={
 i(280071,{b=1,f=53,lvl=56,spellID=1315878}),
 s(311412,280072,{b=1,f=4,loc=40,lvl=56}),
@@ -1602,6 +1614,7 @@ q(4324,{coords={
 [1446]={{67,24}}},isBreadcrumb=1,lvl=48,nextQuests={4136},qgs={9706}})}),
 h(-58,{
 n(9499,{
+r(19085,{itemID=15759,learnedAt=265,requireSkill=10656,skillID=2945}),
 i(11325,{f=55,spellID=14814})})}),
 h(-56,{
 r(15293,{b=1,description="|cFFFFD700Plans: Dark Iron Mail|r can spawn in one of four spots.\n\n|cFFFFFFFFLocation 1:|r Located in the |cFFFFD700West Garrison|r. After going up the ramp from where |cFFFFD700General Angerforge|r is located on your left are some tables. It will be located in the back corner where the Fireguard Destroyer is and two tables in front of it. This table is close to the table that has vases on it that is near the keg.\n\n|cFFFFFFFFLocation 2:|r In |cFFFFD700Golem Lord Argelmach's|r room. When you walk into the room it will be in the back left corner where in between barrels. There will be two barrels to the left and one barrel to the right of it.\n\n|cFFFFFFFFLocation 3:|r In |cFFFFD700The Manufactory|r, on a bench.\n\n|cFFFFFFFFLocation 4:|r After leaving the room with |cFFFFD700Ambassador Flamelash|r you will cross a bridge that leads into the |cFFFFD700Mold Foundry|r. Once you enter the room you will continue straight until you see the ramp. Instead of going down the ramp you will jump off the ledge to the right of the ramp. After landing on the ground you will see the plans located here.",itemID=11614,learnedAt=245,providers={{"o",173232}},requireSkill=164,skillID=2938}),
@@ -1785,6 +1798,7 @@ e(383,{npcID=9499,g={
 r(23078,{itemID=18653,learnedAt=265,requireSkill=20222,skillID=2941}),
 s(160640,12791,{f=20}),
 s(309903,276877,{awp=16001,b=1,f=4,loc=40,lvl=50,spellID=23217}),
+i(11602,{description="Pickpocketed from Plugger Spazzring.",spellID=15276}),
 s(160642,12793,{f=5,loc=42})}}),
 e(381,{description="Private Rocknot must be sent into a drunken rage to aggro Phalanx.\nTo do that, give him 6 dark iron ale mugs, which can be bought from Plugger Spazzring.\nRocknot will break one of the kegs, it'll blow the door open and Phalanx will be angry.",npcID=9502,g={
 s(160319,11744,{f=34}),
@@ -2193,6 +2207,7 @@ i(22321,{b=1,f=53,lvl=56,spellID=27656}),
 crit(18534,{achID=62033,awp=16001,id=9})}})}),
 h(-354,{attunement={{"i",12344}},g={
 h(-63,{
+s(316198,284587,{awp=16001,crs={10319,10366,10742},f=36,lvl=58}),
 i(12607,{crs={10442,10447,10814}}),
 r(20030,{crs={10317},itemID=16247,learnedAt=295,requireSkill=333,skillID=2940}),
 r(31016,{c={4},crs={10318},itemID=24102,lvl=60,rank=9}),
@@ -2383,8 +2398,12 @@ i(276561,{b=1,description="Found on the table next to Archmage Arugal at the end
 i(275989,{b=1,coords={
 [1421]={{63.4,64.3}}},cost={{"i",276561,1}},description="Use the Black Tome at the Leyline Focus next to Archmage Ataeric in the Ambermill Town Hall to create this. Use it on the purple ritual circle in the lower level of the City of Dalaran to summon Lyn the Ignored. It isn't consumed.",providers={{"o",672323}},spellID=1303304})}),
 h(-63,{
+s(317809,286990,{crs={246600,246664,246888,246990,246992,246993,247001,247003,255066,255068,255069,255070,255072,269134},f=5,loc=46,lvl=28}),
+s(317808,286996,{crs={246600,246664,246990,246992,246993,247001,247003,255066,255068,255069,255070,255072,269134},f=25,lvl=29}),
 s(317812,286992,{crs={246664},f=6,loc=44,lvl=28}),
+i(286995,{crs={246600,246664,246990,246992,246993,247001,247003,255066,255068,255069,255070,255072,269134},f=51,lvl=28}),
 s(317810,286991,{crs={247003},f=5,loc=47,lvl=27}),
+s(317813,286993,{crs={246600,246664,246888,246992,246993,247001,247003,255066,255069,255070,255072,269134},f=6,loc=45,lvl=27}),
 s(317811,286994,{crs={247003},f=3,lvl=28}),
 s(317796,286988,{crs={255066,255072},f=4,loc=46,lvl=29}),
 s(317794,286987,{crs={255072,269134},f=4,loc=47,lvl=28}),
@@ -2557,6 +2576,7 @@ h(-63,{
 i(18289,{crs={11461,11462,11464,11465,13021},f=51}),
 s(163449,18296,{crs={11451,11452,11454,11455,11456,11457},f=6,loc=43,spellID=1294769}),
 r(1255016,{awp=16001,crs={11462},itemID=252891,learnedAt=300,requireSkill=165,skillID=2945}),
+r(22902,{crs={11457},itemID=18487,learnedAt=275,requireSkill=197,skillID=2948}),
 s(163448,18295,{crs={13196},f=4,loc=47}),
 i(18603,{c={9},crs={11451,11452,11453,11454,11455,11456,11457}}),
 s(163450,18298,{crs={11451,11452,11454,11455,11456,11457},f=5,loc=46})}),
@@ -2651,17 +2671,17 @@ s(163574,18496,{f=3}),
 s(163575,18497,{f=4,loc=43})}}),
 o(179501,{cost={{"i",18250,1}},sourceQuests={5525},g={
 i(18240,{b=1}),
-r(22866,{itemID=18414,requireSkill=197}),
-r(22926,{itemID=18517,requireSkill=10656}),
-r(22870,{b=1,itemID=18418}),
-r(22867,{b=1,itemID=18415,requireSkill=197}),
-r(22921,{b=1,itemID=18514,requireSkill=165}),
-r(22927,{itemID=18518}),
-r(22868,{b=1,itemID=18416,requireSkill=197}),
-r(22922,{b=1,itemID=18515,requireSkill=165}),
-r(22869,{b=1,itemID=18417,requireSkill=197}),
-r(22928,{itemID=18519}),
-r(22923,{b=1,itemID=18516,requireSkill=165})}}),
+r(22866,{itemID=18414,learnedAt=295,requireSkill=197,skillID=2948}),
+r(22926,{itemID=18517,learnedAt=300,requireSkill=10656,skillID=2945}),
+r(22870,{b=1,itemID=18418,learnedAt=280,requireSkill=197,skillID=2948}),
+r(22867,{b=1,itemID=18415,learnedAt=280,requireSkill=197,skillID=2948}),
+r(22921,{b=1,itemID=18514,learnedAt=290,requireSkill=165,skillID=2945}),
+r(22927,{itemID=18518,learnedAt=300,requireSkill=10660,skillID=2945}),
+r(22868,{b=1,itemID=18416,learnedAt=280,requireSkill=197,skillID=2948}),
+r(22922,{b=1,itemID=18515,learnedAt=290,requireSkill=165,skillID=2945}),
+r(22869,{b=1,itemID=18417,learnedAt=280,requireSkill=197,skillID=2948}),
+r(22928,{itemID=18519,learnedAt=300,requireSkill=10658,skillID=2945}),
+r(22923,{b=1,itemID=18516,learnedAt=290,requireSkill=165,skillID=2945})}}),
 o(179499,{description="Beware! Looting the Ogre Tannin will cause a Gordok Bushwacker to spawn. Quote is homage to the movie The Silence of the Lambs.\n\n'NO! It puts the tannin in the basket, or it gets the mallet again!'",g={
 i(18240,{b=1})}}),
 e(415,{cost={{"i",18258,1},{"i",18268,1}},description="In order to get to this boss, you must use the Inner Door Key or have an engineer open the door using a Seaforium Charge.\n\nUse the Gordok Ogre Suit to skip him. (talk to him)",npcID=14325,g={
@@ -2687,6 +2707,7 @@ s(163594,18527,{f=6,loc=44}),
 s(163591,18524,{f=6,loc=46}),
 crit(18535,{achID=62033,awp=16001,id=15})}}),
 o(179564,{description="Speak with Mizzle after killing |cFFFFD700King Gordok|r to spawn the Tribute Chest.\n\nA full Tribute Run (5 items) requires leaving all bosses alive except King Gordok, and also requires activating the Frost Trap & fooling Kromcrush with the Ogre Suit, granted by the Goblin near the trap.",modelScale=3,providers={{"n",14353}},g={
+r(23079,{itemID=18655,learnedAt=275,requireSkill=202,skillID=2941}),
 s(163577,18499,{f=8}),
 s(163561,18479,{f=6,loc=40}),
 i(18537,{f=53,spellID=1302356}),
@@ -2710,7 +2731,8 @@ s(163598,18531,{f=24})}})}}),
 h(-357,{attunement={{"i",18249}},coords={
 [1444]={{60.32,30.17}}},mapID=236,maps={237,238},g={
 h(-58,{
-n(14371,{sym={{"select","symselector",18},{"pop"}}})}),
+n(14371,{sym={{"select","symselector",18},{"pop"}},g={
+r(22902,{itemID=18487,learnedAt=275,requireSkill=197,skillID=2948})}})}),
 h(-63,{
 s(163477,18339,{crs={11471,11472,11473,11475},f=3}),
 i(18340,{crs={11471,11472,11473,11475},f=51,spellID=1302362}),
@@ -2721,6 +2743,7 @@ i(18343,{crs={11458,11459,14303},f=52}),
 s(163480,18344,{crs={11458,11459,14303},f=5,loc=44}),
 s(163476,18338,{crs={11480,11483,11484,14399},f=27})}),
 e(408,{npcID=11487,g={
+r(27660,{itemID=22309,learnedAt=255,requireSkill=197,skillID=2948}),
 s(163485,18350,{f=3}),
 i(18397,{f=51}),
 s(163495,18374,{f=5,loc=41}),
@@ -2849,6 +2872,7 @@ h(-63,{
 s(317804,286986,{crs={260796,260797,260799,260800,260801,260803,260804,260809,260810},f=4,loc=46,lvl=26}),
 s(317806,286983,{crs={260798,260799,260800,260801,260803,260804},f=22,lvl=28}),
 s(317803,287068,{crs={260799,260800,260801,260802,260803,260810},f=36,lvl=28}),
+i(286984,{crs={260796,260797,260798,260799,260800,260801,260803,260804,260809,260810,271732,274715},f=51,lvl=28,maps={1437}}),
 s(317805,286985,{crs={260800,260803},f=5,loc=43,lvl=26}),
 s(317807,286982,{crs={260796,260797,260798,260799,260800,260801,260802,260803,260804,260809,274715},f=8,lvl=27,spellID=1324686})})}}),
 inst(231,{coords={
@@ -3943,6 +3967,7 @@ s(161209,13986,{f=4,loc=40})}})}),
 h(-56,{
 i(12736,{b=1,description="Can be found inside the chemistry lab in Scholomance, in Ras Frostwhisper's room.",providers={{"o",175965}}})}),
 h(-63,{
+s(316198,284587,{awp=16001,crs={10478,10487,10498},f=36,lvl=58}),
 i(20520,{spellID=27869}),
 r(20035,{crs={10469},itemID=16255,learnedAt=300,requireSkill=333,skillID=2940}),
 r(1248668,{awp=16001,b=1,crs={10498},itemID=249523,learnedAt=290,requireSkill=333,skillID=2940}),
@@ -4642,11 +4667,16 @@ r(1262978,{awp=16001,itemID=273102,learnedAt=140,requireSkill=185,skillID=2939})
 inst(2970,{awp=16001,coords={
 [1434]={{21.5,27.8}}},icon=409547,lvl=35,zoneTextAreaID=16550,g={
 h(-63,{
+s(317823,287003,{crs={250187,258792,258797,258799,258804,258818,258897,259979,259981,259987,263196,263899,268321},f=6,loc=44,lvl=34}),
+s(317819,286999,{crs={250187,258792,258797,258799,258804,258818,258897,259979,259981,259987,260353,263196,263899,268321},f=5,loc=42,lvl=35}),
+s(317818,286998,{crs={250187,258792,258797,258799,258804,258818,258897,259979,259981,259987,263196,263899,268321},f=4,loc=43,lvl=34,spellID=1324752}),
 s(317817,286997,{f=4,loc=46,lvl=35}),
 s(317822,287002,{crs={258792},f=6,loc=46,lvl=35}),
 s(317820,287000,{f=5,loc=47,lvl=34}),
+s(317814,287005,{crs={250187,258792,258797,258799,258804,258818,258897,259979,259981,259987,263196,263899,268321},f=26,lvl=37}),
 s(317816,287004,{f=27,lvl=35}),
-s(317815,287006,{f=21,lvl=35})}),
+s(317815,287006,{f=21,lvl=35}),
+s(317821,287001,{crs={250187,258792,258797,258799,258804,258818,258897,259979,259981,259987,260353,263196,263899,268462},f=5,loc=41,lvl=36})}),
 h(-45,{
 q(96078,{coords={
 [1434]={{32.2,27.8}}},lvl=30,maps={1411},qgs={2519},r=1,sourceQuests={95775},g={
@@ -4782,8 +4812,14 @@ s(311451,279908,{b=1,f=21}),
 s(311449,279910,{b=1,f=29}),
 s(311453,279912,{b=1,f=1})}})}),
 h(-63,{
+r(1254969,{crs={261770,261774,261780,262164,262166,262167,262168,262188,262190,262191,262197},itemID=252938,learnedAt=300,requireSkill=165,skillID=2945}),
+r(1255025,{crs={272319},itemID=252882,learnedAt=265,requireSkill=165,skillID=2945}),
+s(317871,287042,{crs={253214,253215,261786,261898,261934,262684,262689,262696},f=7,loc=41,lvl=56}),
+s(317866,287044,{crs={253214,253215,261749,261786,262117,262682,262685,262689,262696},f=3,lvl=55}),
+s(317865,287046,{crs={261785,261786,261934,262689,262696},f=28,lvl=56}),
 r(1250152,{b=1,crs={253214,253215,261898,261934,262689,262696},itemID=250183,learnedAt=275,requireSkill=185,skillID=2939}),
 s(317879,287038,{crs={253214,261786,261898},f=4,loc=47,lvl=54}),
+s(317877,287039,{crs={253215,261771,261898,261934,262684,262685,262689},f=5,loc=43,lvl=55}),
 s(317872,287041,{crs={253214,261786,262684,262685},f=6,loc=43,lvl=55}),
 i(287043,{crs={253214,262689},f=52,lvl=55,spellID=1308520}),
 s(317885,287045,{crs={253214,261786,261934,262300,262689},f=21,lvl=56,spellID=1325180})}),

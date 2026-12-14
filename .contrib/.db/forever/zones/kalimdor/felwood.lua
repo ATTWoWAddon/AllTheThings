@@ -314,7 +314,7 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 				groups = { i(11952) },	-- Night Dragon's Breath
 			}),
 			q(4506, {	-- Corrupted Sabers
-				sourceQuest = 4504,	-- Well of Corruption
+				sourceQuest = 4505,	-- Well of Corruption
 				qg = 9996,	-- Winna Hazzard
 				coord = { 34.2, 52.4, MAP.FELWOOD },
 				races = HORDE_ONLY,
@@ -1590,6 +1590,10 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 			}),
 			i(254126, {	-- Pattern: Earthenweave Leggings (RECIPE!)
 				cr = 7139,	-- Irontree Stomper
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
+			i(254136, {	-- Pattern: Ghostweave Hood (RECIPE!)
+				cr = 7149,	-- Withered Protector
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(15752, {	-- Pattern: Living Leggings (RECIPE!)

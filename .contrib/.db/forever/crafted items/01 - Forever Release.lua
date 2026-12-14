@@ -41,6 +41,7 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 			i(250340),	-- Lesser Mageblood Elixir
 			i(250945),	-- Lesser Mender's Potion
 			i(250933),	-- Lesser Spellblasting Potion
+			i(241650),	-- Major Discolored Healing Potion
 			i(250943),	-- Major Frenzy Potion
 			i(250949),	-- Major Mender's Potion
 			i(250937),	-- Major Spellblasting Potion
@@ -70,6 +71,7 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 		}),
 		filter(MISC, {
 			i(279990),	-- Alchemy Laboratory
+			i(266144),	-- Blessed Moonwell Water
 			i(279970),	-- Fermenter
 			i(279956),	-- Mana Well
 		}),
@@ -259,6 +261,7 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 		}),
 		filter(MISC, {
 			i(279988),	-- Anvil
+			i(266145),	-- Dark Iron Brazier
 			i(279955),	-- Master Forge
 			i(279944),	-- Sharpening Wheel
 		}),
@@ -360,6 +363,7 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 			i(279987),	-- Arcane Forge
 			i(279985),	-- Arcane Salvager
 			i(279976),	-- Enchanted Lute
+			i(266146),	-- Wisplight Lantern
 		}),
 		filter(TRINKET_F, {
 			-- Unknown
@@ -409,6 +413,7 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 		filter(MISC, {
 			-- Bombs
 			i(260795),	-- EZ-Thro Copper Bomb XL
+			i(266147),	-- Moongazer's Lens
 			i(260793),	-- SAF-T Copper Bomb
 			i(260792),	-- SAF-T Dynamite
 			-- Misc
@@ -817,6 +822,7 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 		}),
 		filter(MISC, {
 			i(279978),	-- Camp Tent
+			i(266149),	-- Drums of Glory
 			i(279945),	-- Sewing Machine
 			i(279941),	-- Tanning Rack
 			i(34086),	-- Winter Boots
@@ -836,6 +842,11 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 			i(279952),	-- Molten Foundry
 			i(279948),	-- Rock Garden
 		}),
+	}),
+	prof(SKINNING, {
+		i(279979),	-- Camp Chair
+		i(279969),	-- Field Guide
+		i(279938),	-- Trapper's Workbench
 	}),
 	prof(TAILORING, {
 		n(ARMOR, {
@@ -927,6 +938,7 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 				i(254009),	-- Golden Slippers
 				i(254089),	-- Golden Waistcord
 				i(215366),	-- Invoker's Cord
+				i(215365),	-- Invoker's Mantle
 				i(254065),	-- Netherflame Cuffs
 				i(254053),	-- Netherflame Shoulders
 				i(254063),	-- Netherfroth Cuffs
@@ -1047,6 +1059,7 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 			i(34087),	-- Green Winter Clothes
 			i(279959),	-- Loom
 			i(34085),	-- Red Winter Clothes
+			i(266150),	-- Shroud of Stars
 			i(279943),	-- Spinning Wheel
 		}),
 	}),

@@ -241,11 +241,79 @@ instanceroot(2959, {	-- City of Dalaran
 			}),
 		}),
 		n(ZONE_DROPS, {
+			i(286990, {	-- Arcane Remnant Leggings
+				crs = {
+					246600,	-- Mana Echo
+					246664,	-- Fragmented Sentry
+					246888,	-- Arcane Elemental
+					246990,	-- Phantasm
+					246992,	-- Arcane Echo
+					246993,	-- Mana Stalker
+					247001,	-- Saturated Remnant
+					247003,	-- Seeking Remnant
+					255066,	-- Fallen Mage
+					255068,	-- Mindless Horror
+					255069,	-- Fallen Warrior
+					255070,	-- Skeletal Warder
+					255072,	-- Dark Caster
+					269134,	-- Kirin Tor Necromancer
+				},
+			}),
+			i(286996, {	-- City Guard's Tarnished Blade
+				crs = {
+					246600,	-- Mana Echo
+					246664,	-- Fragmented Sentry
+					246990,	-- Phantasm
+					246992,	-- Arcane Echo
+					246993,	-- Mana Stalker
+					247001,	-- Saturated Remnant
+					247003,	-- Seeking Remnant
+					255066,	-- Fallen Mage
+					255068,	-- Mindless Horror
+					255069,	-- Fallen Warrior
+					255070,	-- Skeletal Warder
+					255072,	-- Dark Caster
+					269134,	-- Kirin Tor Necromancer
+				},
+			}),
 			i(286992, {	-- Construct's Grips
 				cr = 246664,	-- Fragmented Sentry
 			}),
+			i(286995, {	-- Guardian's Emblem
+				crs = {
+					246600,	-- Mana Echo
+					246664,	-- Fragmented Sentry
+					246990,	-- Phantasm
+					246992,	-- Arcane Echo
+					246993,	-- Mana Stalker
+					247001,	-- Saturated Remnant
+					247003,	-- Seeking Remnant
+					255066,	-- Fallen Mage
+					255068,	-- Mindless Horror
+					255069,	-- Fallen Warrior
+					255070,	-- Skeletal Warder
+					255072,	-- Dark Caster
+					269134,	-- Kirin Tor Necromancer
+				},
+			}),
 			i(286991, {	-- Roused Nature Footwraps
 				cr = 247003,	-- Seeking Remnant
+			}),
+			i(286993, {	-- Suffused Bindings
+				crs = {
+					246600,	-- Mana Echo
+					246664,	-- Fragmented Sentry
+					246888,	-- Arcane Elemental
+					246992,	-- Arcane Echo
+					246993,	-- Mana Stalker
+					247001,	-- Saturated Remnant
+					247003,	-- Seeking Remnant
+					255066,	-- Fallen Mage
+					255069,	-- Fallen Warrior
+					255070,	-- Skeletal Warder
+					255072,	-- Dark Caster
+					269134,	-- Kirin Tor Necromancer
+				},
 			}),
 			i(286994, {	-- Tattered Kirin Tor Cloak
 				cr = 247003,	-- Seeking Remnant

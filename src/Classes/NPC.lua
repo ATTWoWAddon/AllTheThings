@@ -45,32 +45,40 @@ local NPCNameFromID, NPCTitlesFromID = {},{}
 -- client hides NPC names (secret values), so a name saved earlier is also the only readable one there.
 -- They're kept for one client locale and game version (NPCNamesVersion): a new patch can rename NPCs, so it
 -- starts over then. Secret values are never saved. The settings can clear them (app.ClearSavedNPCNames).
+-- A saved name or title is read straight from these tables and not copied into NPCNameFromID / NPCTitlesFromID,
+-- so it only takes one table entry. NPCNameFromID itself only holds what couldn't be saved (placeholders).
 local SavedNPCNames, SavedNPCTitles
 local issecretvalue = app.WOWAPI.issecretvalue
 local function IsSaveableText(text)
 	-- check for a secret first, before the text is compared or stored anywhere
 	return not issecretvalue(text) and type(text) == "string" and text ~= ""
 end
+-- These return true when the text is saved, so the caller doesn't need to keep it as well
 local function SaveNPCName(id, name)
-	if SavedNPCNames and IsSaveableText(name) and SavedNPCNames[id] ~= name then
+	if SavedNPCNames and IsSaveableText(name) then
 		SavedNPCNames[id] = name
+		return true
 	end
 end
 local function SaveNPCTitle(id, title)
-	if SavedNPCTitles and IsSaveableText(title) and SavedNPCTitles[id] ~= title then
+	if SavedNPCTitles and IsSaveableText(title) then
 		SavedNPCTitles[id] = title
+		return true
 	end
 end
--- Returns the saved name of the NPC (and restores its saved title), if there is one
-local function GetSavedNPCName(t, id)
-	local name = SavedNPCNames and SavedNPCNames[id]
-	if name then
-		t[id] = name
-		local title = SavedNPCTitles[id]
-		if title then NPCTitlesFromID[id] = title end
-		return name
-	end
+-- Returns the saved name of the NPC, if there is one
+local function GetSavedNPCName(id)
+	return SavedNPCNames and SavedNPCNames[id]
 end
+-- Returns the name of the NPC if it's already known (saved, or kept for this session), without looking it up
+local function GetKnownNPCName(id)
+	return rawget(NPCNameFromID, id) or GetSavedNPCName(id)
+end
+app.GetKnownNPCName = GetKnownNPCName
+-- Titles which aren't kept for this session come from the saved ones
+setmetatable(NPCTitlesFromID, { __index = function(t, id)
+	return SavedNPCTitles and SavedNPCTitles[id]
+end })
 app.AddEventHandler("OnSavedVariablesAvailable", function()
 	local savedData = app.LocalizeGlobalIfAllowed("AllTheThingsAD", true)
 	local version = GetLocale() .. " " .. (GetBuildInfo())
@@ -93,8 +101,8 @@ end)
 -- How many NPC names and titles are saved and roughly how many kB they take
 app.GetSavedNPCNamesSize = function()
 	local names, titles, bytes = 0, 0, 0
-	-- (a rough guess per table entry on top of the string itself)
-	local ENTRY = 40
+	-- (a rough guess for the table entry and the string's header, on top of its text)
+	local ENTRY = 80
 	if SavedNPCNames then
 		for _,name in pairs(SavedNPCNames) do
 			names = names + 1
@@ -145,7 +153,7 @@ CheckPendingNames = function()
 	for id,checks in pairs(PendingNames) do
 		RetryNameAt[id] = nil
 		local _ = NPCNameFromID[id]
-		if rawget(NPCNameFromID, id) then
+		if GetKnownNPCName(id) then
 			resolved = true
 			PendingNames[id] = nil
 		elseif checks >= PENDING_CHECKS then
@@ -180,7 +188,7 @@ if C_TooltipInfo_GetHyperlink then
 		if not id then return end
 
 		if id > 0 then
-			local saved = GetSavedNPCName(t, id)
+			local saved = GetSavedNPCName(id)
 			if saved then return saved end
 			if IsWaitingToRetry(id) then return end
 			local tooltipData = C_TooltipInfo_GetHyperlink(("unit:Creature-0-0-0-0-%d-0000000000"):format(id))
@@ -193,8 +201,7 @@ if C_TooltipInfo_GetHyperlink then
 						and not issecretvalue(leftText)
 						and not blacklisted[leftText]
 					then
-						NPCTitlesFromID[id] = leftText
-						SaveNPCTitle(id, leftText)
+						if not SaveNPCTitle(id, leftText) then NPCTitlesFromID[id] = leftText end
 					end
 				end
 				-- return a secret name but don't cache it for re-use
@@ -203,8 +210,7 @@ if C_TooltipInfo_GetHyperlink then
 					return title
 				end
 				if not IsRetrievingData(title) then
-					t[id] = title
-					SaveNPCName(id, title)
+					if not SaveNPCName(id, title) then t[id] = title end
 					RetryNames[id] = nil
 					FirstNameFailAt[id] = nil
 					return title
@@ -246,7 +252,7 @@ else
 		id = id and tonumber(id)
 		if not id then return end
 		if id > 0 then
-			local saved = GetSavedNPCName(t, id)
+			local saved = GetSavedNPCName(id)
 			if saved then return saved end
 			if IsWaitingToRetry(id) then return end
 			ATTCNPCHarvester:SetOwner(UIParent,"ANCHOR_NONE")
@@ -255,14 +261,12 @@ else
 			if title and ATTCNPCHarvester:NumLines() > 2 then
 				local leftText = ATTCNPCHarvesterTextLeft2:GetText()
 				if leftText and not blacklisted[leftText] then
-					NPCTitlesFromID[id] = leftText
-					SaveNPCTitle(id, leftText)
+					if not SaveNPCTitle(id, leftText) then NPCTitlesFromID[id] = leftText end
 				end
 			end
 			ATTCNPCHarvester:Hide()
 			if not IsRetrievingData(title) then
-				t[id] = title
-				SaveNPCName(id, title)
+				if not SaveNPCName(id, title) then t[id] = title end
 				return title
 			end
 			RetryNames[id] = RetryNames[id] + 1

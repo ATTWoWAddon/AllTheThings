@@ -1078,7 +1078,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 								{ "o", 184289 },	-- Portal Kruul
 								{ "i",  28478 },	-- To'arch's Primers
 							},
-							coord = { 72.7, 59.0, HELLFIRE_PENINSULA },
+							coords = {
+								{ 73.9, 39.2, HELLFIRE_PENINSULA },
+								{ 72.7, 59.0, HELLFIRE_PENINSULA },
+							},
 						}),
 						i(29932),	-- Arcane Ringed Tunic
 						i(29939),	-- Flayer-Hide Leggings

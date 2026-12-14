@@ -3658,7 +3658,8 @@ i(285089,{awp=16001,f=52,lvl=34,spellID=1317486})}}),
 n(14234,{coords={
 [1445]={{52,63.6},{52,65.4},{53.6,66.2},{54.8,60},{55.6,67.8}}},isBounty=1}),
 n(14236,{coords={
-[1445]={{55.8,64.6}}}}),
+[1445]={{55.8,64.6}}},g={
+s(316315,285094,{awp=16001,f=57,learnedAt=50,lvl=20,requireSkill=356})}}),
 n(14237,{coords={
 [1445]={{36,68.4},{36.6,62.6},{39.8,62.6}}},g={
 s(316313,285088,{awp=16001,f=4,loc=42,lvl=39})}}),
@@ -3876,7 +3877,7 @@ q(4462,{coords={
 [1448]={{35.1,59}}},cost={{"i",11516,4}},lvl=48,providers={{"o",174684}},repeatable=1,g={
 i(11952,{b=1,f=55,lvl=45,spellID=15701})}}),
 q(4506,{coords={
-[1448]={{34.2,52.4}}},lvl=49,qgs={9996},r=1,sourceQuests={4504},g={
+[1448]={{34.2,52.4}}},lvl=49,qgs={9996},r=1,sourceQuests={4505},g={
 qo(1,{coords={
 [1448]={{32,66}}},description="When you get back to Winna, the cat stops, and you have to TALK TO THE CAT.",providers={{"i",12565},{"n",10042}}})}}),
 q(2523,{coords={
@@ -4190,6 +4191,7 @@ r(1248500,{awp=16001,b=1,crs={7154},itemID=249514,learnedAt=240,requireSkill=333
 i(20768,{crs={7092,7093,14345},sym={{"select","itemID",20769}}}),
 r(1255041,{awp=16001,crs={7153},itemID=252866,learnedAt=240,requireSkill=165,skillID=2945}),
 r(1257488,{awp=16001,crs={7139},itemID=254126,learnedAt=245,requireSkill=197,skillID=2948}),
+r(1257493,{awp=16001,crs={7149},itemID=254136,learnedAt=260,requireSkill=197,skillID=2948}),
 r(19078,{coords={
 [1448]={{61.6,7.4},{62.6,12.6}}},crs={7158},itemID=15752,learnedAt=260,requireSkill=10658,skillID=2945}),
 r(19065,{crs={7112},itemID=15739,learnedAt=250,requireSkill=165,skillID=2945}),
@@ -5223,11 +5225,11 @@ s(311947,281587,{b=1,f=25}),
 s(311948,281588,{b=1,f=29})}}),
 q(96931,{awp=16001,coords={
 [2482]={{48.2,85.8}}},lvl=54,qgs={257753},sourceQuests={96930}}),
-q(99025,{awp=16001,lvl=60,g={
+q(99025,{awp=16001,lvl=60,repeatable=1,g={
 qo(1,{providers={{"i",285951}}}),
 qo(2,{providers={{"i",285952}}}),
 qo(3,{providers={{"i",279025}}})}}),
-q(99020,{awp=16001,lvl=60,g={
+q(99020,{awp=16001,lvl=60,repeatable=1,g={
 qo(1,{providers={{"i",285951}}}),
 qo(2,{providers={{"i",285952}}}),
 qo(3,{providers={{"i",279024}}})}}),
@@ -5472,18 +5474,21 @@ qo(4,{coords={
 [2482]={{42.8,71.8}}},providers={{"i",273323}}}),
 s(309499,275832,{b=1,f=5,loc=42}),
 s(309500,275833,{b=1,f=3,spellID=1297910})}}),
-q(98969,{awp=16001,lvl=60,g={
+q(98969,{awp=16001,lvl=60,repeatable=1,g={
 qo(1,{providers={{"i",285808}}}),
 qo(2,{providers={{"i",285868}}}),
 qo(3,{providers={{"i",279033}}})}}),
-q(98974,{awp=16001,lvl=60,g={
+q(98974,{awp=16001,lvl=60,repeatable=1,g={
 qo(1,{providers={{"i",285808}}}),
 qo(2,{providers={{"i",285868}}}),
 qo(3,{providers={{"i",279032}}})}}),
-q(98970,{awp=16001,lvl=60,g={
+q(98970,{awp=16001,coords={
+[2482]={{68.6,47.6}}},lvl=60,qgs={268044},repeatable=1,g={
 qo(1,{providers={{"i",285808}}}),
 qo(2,{providers={{"i",285868}}}),
-qo(3,{providers={{"i",279031}}})}}),
+qo(3,{providers={{"i",279031}}}),
+s(311513,280455,{f=4,loc=40}),
+s(311608,280898,{f=6,loc=40})}}),
 q(95378,{awp=16001,coords={
 [2482]={{49.4,77.2}}},lvl=54,qgs={263757},sourceQuests={95319},g={
 qo(1,{coords={
@@ -5494,29 +5499,29 @@ qo(3,{coords={
 [2482]={{42.5,72.7}}},crs={260818},providers={{"i",273290}}})}}),
 q(93773,{awp=16001,coords={
 [1450]={{56.2,30.4}}},lvl=54,qgs={11802},sourceQuests={95006}}),
-q(99036,{awp=16001,lvl=60,g={
+q(99036,{awp=16001,lvl=60,repeatable=1,g={
 qo(1,{providers={{"i",285960}}}),
 qo(2,{providers={{"i",285962}}}),
 qo(3,{providers={{"i",279042}}})}}),
-q(99039,{awp=16001,lvl=60,g={
+q(99039,{awp=16001,lvl=60,repeatable=1,g={
 qo(1,{providers={{"i",285960}}}),
 qo(2,{providers={{"i",285962}}}),
 qo(3,{providers={{"i",279041}}})}}),
-q(99042,{awp=16001,lvl=60,g={
+q(99042,{awp=16001,lvl=60,repeatable=1,g={
 qo(1,{providers={{"i",285960}}}),
 qo(2,{providers={{"i",285962}}}),
 qo(3,{providers={{"i",279040}}})}}),
 q(90647,{awp=16001,coords={
 [2482]={{73.2,81.8}}},lvl=54,qgs={256222},qis={267079}}),
-q(98981,{awp=16001,lvl=60,g={
+q(98981,{awp=16001,lvl=60,repeatable=1,g={
 qo(1,{providers={{"i",285872}}}),
 qo(2,{providers={{"i",285873}}}),
 qo(3,{providers={{"i",279030}}})}}),
-q(98979,{awp=16001,lvl=60,g={
+q(98979,{awp=16001,lvl=60,repeatable=1,g={
 qo(1,{providers={{"i",285872}}}),
 qo(2,{providers={{"i",285873}}}),
 qo(3,{providers={{"i",279029}}})}}),
-q(99004,{awp=16001,lvl=60,g={
+q(99004,{awp=16001,lvl=60,repeatable=1,g={
 qo(1,{providers={{"i",285872}}}),
 qo(2,{providers={{"i",285873}}}),
 qo(3,{providers={{"i",279028}}})}}),
@@ -5740,6 +5745,7 @@ p(5006,{crs={260422},itemID=11903,npcID=9936,spellID=15648}),
 i(263439,{b=1,crs={252063,252096,252116,259874,259875,259876}}),
 r(1250146,{b=1,crs={249225},itemID=250177,learnedAt=275,requireSkill=185,skillID=2939}),
 r(1250145,{b=1,crs={249224},itemID=250176,learnedAt=275,requireSkill=185,skillID=2939}),
+r(1317279,{crs={249229,252457},itemID=284871,learnedAt=275,requireSkill=171,skillID=2937}),
 s(308616,273828,{crs={264570,275174},f=28,lvl=57}),
 s(308619,273832,{crs={249551,275173},f=20,lvl=57}),
 s(308901,274517,{crs={249247},f=25,lvl=56})})}}),
@@ -6051,14 +6057,14 @@ q(99108,{awp=16001,coords={
 qo(1,{coords={
 [1412]={{49,62}}},providers={{"n",10721}}})}}),
 q(76156,{awp=16001,c={1,7,11},coords={
-[1456]={{39.6,65.6}}},lvl=4,qgs={205729},qis={206159},races={2,6,8},g={
+[1456]={{39.6,65.6}}},lvl=4,qgs={205729},qis={206159},races={6},g={
 qo(1,{providers={{"i",206157}}})}}),
 q(76160,{awp=16001,c={1,7,11},coords={
-[1456]={{39.6,65.6}}},lvl=4,qgs={205729},qis={206176},races={2,6,8},sourceQuests={76156},g={
+[1456]={{39.6,65.6}}},lvl=4,qgs={205729},qis={206176},races={6},sourceQuests={76156},g={
 qo(1,{providers={{"i",206175},{"o",403105}}}),
 i(206177,{b=1,f=55,spellID=5004})}}),
 q(76240,{awp=16001,c={1,7,11},coords={
-[1456]={{39.6,65.6}}},lvl=4,qgs={205729},qis={206344},races={2,6,8},sourceQuests={76160},g={
+[1456]={{39.6,65.6}}},lvl=4,qgs={205729},qis={206344},races={6},sourceQuests={76160},g={
 qo(1,{providers={{"i",206345}}}),
 s(310185,277988,{b=1,f=20}),
 s(310186,278002,{b=1,f=23})}}),
@@ -6454,6 +6460,7 @@ i(260358,{b=1,spellID=1266339,u=1}),
 i(259893,{b=1,crs={253394}}),
 i(259461,{b=1,coords={
 [2652]={{45.1,50.2},{46.5,58.7},{50.2,54.8},{53.7,59.5},{56.5,55.2}}},crs={255207},description="Prowlers can jump out at you from the bushes; look for their big red eyes.",lvl=35}),
+r(10550,{crs={253524,253525,253526},itemID=8388,learnedAt=225,requireSkill=165,skillID=2945}),
 i(260347,{b=1,crs={11559,253272}})})}}),
 m(1451,{icon=236829,lore="Silithus is a rough desert in the southwest end of Kalimdor. While Silithus today acts as the main working place of the Cenarion Circle, it was once the seat of the Aqiri Empire, known to the world as Ahn'Qiraj. Its gates were sealed off millennia ago by the Night Elves, but the silithid managed to regain some footage over Kalimdor. Today, the Cenarion Circle enlists both the Horde and the Alliance to help with their vigil.",g={
 h(-12,{
@@ -7016,6 +7023,11 @@ i(20432,{cost={{"i",4625,5},{"i",20520,1},{"i",20531,1}},u=1}),
 i(20433,{cost={{"i",7069,5},{"i",20520,1},{"i",20532,1}},u=1}),
 i(20436,{cost={{"i",4791,5},{"i",20520,1},{"i",20535,1}},u=1}),
 i(20469,{b=1,cost={{"i",20404,10}},description="This will arrive in your mailbox approximately 12-24 hours if either of the quests are turned in.",sourceQuests={8323,8324},g={
+r(24903,{itemID=20547,learnedAt=285,requireSkill=197,skillID=2948}),
+r(24902,{itemID=20548,learnedAt=285,requireSkill=197,skillID=2948}),
+r(24901,{itemID=20546,learnedAt=285,requireSkill=197,skillID=2948}),
+r(24914,{itemID=20554,learnedAt=300,requireSkill=164,skillID=2938}),
+r(24913,{itemID=20555,learnedAt=300,requireSkill=164,skillID=2938}),
 r(24912,{itemID=20553,learnedAt=300,requireSkill=164,skillID=2938}),
 i(20527,{spellID=24887,u=1}),
 i(20518,{spellID=24874,u=1}),
@@ -7549,7 +7561,7 @@ i(8524,{b=1,lvl=38})}}),
 q(84135,{awp=16001,coords={
 [1446]={{59.2,91.5}}},lvl=55,providers={{"o",456682}}}),
 q(84212,{awp=16001,coords={
-[1452]={{61.2,37}}},lvl=58,qgs={228216},qis={227285},sourceQuests={84211}}),
+[1452]={{61.2,37}}},lvl=58,qgs={228216},sourceQuests={84211}}),
 q(4496,{coords={
 [1446]={{50.8,27}}},lvl=50,maps={1449},qgs={5594},sourceQuests={4493,4494},g={
 qo(1,{crs={6551,6552,6553,6554,6555},providers={{"i",11837}}}),
@@ -7658,7 +7670,9 @@ qo(1,{crs={7855,7856,7857,7858,7883,8203,15685},providers={{"i",20519}}})}}),
 q(84211,{awp=16001,coords={
 [1428]={{53.1,24.3}}},lvl=58,maps={1452},providers={{"o",457056}},sourceQuests={84146},g={
 qo(1,{crs={228609,228610},providers={{"i",226698},{"o",456814}}}),
-qo(2,{crs={228609,228610},providers={{"i",226699},{"o",456815}}})}}),
+qo(2,{crs={228609,228610},providers={{"i",226699},{"o",456815}}}),
+i(227285),
+i(227286,{b=1,f=55,spellID=460332})}}),
 q(84146,{awp=16001,coords={
 [1452]={{61.2,37}}},lvl=55,maps={1428},qgs={228216},sourceQuests={84138},g={
 i(226697,{f=113,spellID=460228})}}),
@@ -7674,8 +7688,10 @@ s(160269,11502,{b=1,f=5,loc=41}),
 s(159442,9635,{b=1,f=3}),
 s(159441,9634,{b=1,f=4,loc=44})}}),
 q(84213,{awp=16001,coords={
-[1414]={{59.2,99.6}}},lvl=58,maps={1420,1436},qgs={228956},qis={276782},sourceQuests={84212},g={
-qo(1,{providers={{"n",212252}}}),
+[1414]={{59.2,99.6}}},lvl=58,maps={1420,1436},qgs={228956},sourceQuests={84212},g={
+qo(1,{coords={
+[1436]={{53.5,39.9}}},providers={{"i",276782},{"n",212252},{"n",228287},{"n",228771}}}),
+s(309780,276782,{f=2,spellID=1300739}),
 i(243177,{b=1}),
 s(189735,208424,{b=1,f=4,loc=40,spellID=463001})}}),
 q(3520,{coords={
@@ -10104,6 +10120,7 @@ r(1254980,{awp=16001,crs={6527},itemID=252927,learnedAt=255,requireSkill=165,ski
 r(19084,{crs={6498},itemID=15758,learnedAt=265,requireSkill=10660,skillID=2945}),
 r(19097,{crs={6556,6557,6559,9477},itemID=15772,learnedAt=290,requireSkill=10660,skillID=2945}),
 r(1254993,{awp=16001,crs={6505},itemID=252914,learnedAt=240,requireSkill=165,skillID=2945}),
+r(1255025,{awp=16001,crs={6520},itemID=252882,learnedAt=265,requireSkill=165,skillID=2945}),
 r(1250150,{awp=16001,b=1,crs={6508},itemID=250181,learnedAt=180,requireSkill=185,skillID=2939})})}}),
 m(1452,{icon=236854,lore="Winterspring is a frosty valley in northern Kalimdor. This frigid zone is littered with night elven ruins, and serves as the primary home of the Blue Dragonflight in Kalimdor. The only settlement in Winterspring is Everlook, a Steamwheedle Cartel town that is neutral to both Horde and Alliance.",g={
 h(-12,{
@@ -13306,6 +13323,7 @@ i(21104,{b=1,coords={
 i(8244,{crs={7664,7668,7846},description="A very rare zone drop. It has a higher chance to drop from Rare Creatures."}),
 r(18540,{b=1,c={9},crs={8716,12396},itemID=4213,lvl=60}),
 i(10593,{description="A rare zone drop from any creature in the zone."}),
+r(1257489,{awp=16001,crs={5978},itemID=254128,learnedAt=250,requireSkill=197,skillID=2948}),
 r(1254979,{awp=16001,crs={6004},itemID=252928,learnedAt=255,requireSkill=165,skillID=2945}),
 r(19051,{crs={5981},itemID=15727,learnedAt=240,requireSkill=165,skillID=2945}),
 r(1254976,{awp=16001,crs={6006},itemID=252931,learnedAt=260,requireSkill=165,skillID=2945}),
@@ -13469,6 +13487,7 @@ n(9544,{coords={
 [1428]={{66,22}}},g={
 r(12597,{b=1,isLimited=1,itemID=10602,learnedAt=210,requireSkill=202,skillID=2941})}})}),
 h(-63,{
+i(268828,{awp=16001,crs={260466}}),
 r(1255019,{awp=16001,crs={7025},itemID=252888,learnedAt=275,requireSkill=165,skillID=2945}),
 r(18418,{coords={
 [1428]={{43.8,39.4},{58.8,37.2}}},crs={7037},itemID=14482,learnedAt=230,requireSkill=197,skillID=2948}),
@@ -13480,6 +13499,7 @@ r(19075,{coords={
 [1428]={{34.8,36.3},{36,36.6}}},crs={7027},itemID=15748,learnedAt=260,requireSkill=165,skillID=2945}),
 r(19100,{coords={
 [1428]={{34.8,36.3},{36,36.6}}},crs={7029},itemID=15774,learnedAt=280,requireSkill=165,skillID=2945}),
+r(1255020,{awp=16001,crs={9777},itemID=252887,learnedAt=275,requireSkill=165,skillID=2945}),
 r(19059,{coords={
 [1428]={{80.4,45.8},{83.6,40}}},crs={7035},description="Drops from Firegut Brutes, which are found around Dreadmaul Rock and inside the Firegut Furnace cavern. The entrance to Firegut Furnace is at the southwestern side of Dreadmaulk Rock. Firegut Ogre Mages very often spawn in place of Firegut Brutes.",itemID=15732,learnedAt=245,requireSkill=10658,skillID=2945}),
 r(17552,{crs={7027},itemID=13476,learnedAt=255,requireSkill=171,skillID=2937}),
@@ -14871,7 +14891,7 @@ r(19082,{b=1,isLimited=1,itemID=15756,learnedAt=265,requireSkill=165,skillID=294
 n(11536,{coords={
 [1423]={{71.8,50.2}}},g={
 i(13724,{f=55,lvl=45,minReputation={529,3000},spellID=1226814}),
-r(23801,{b=1,itemID=19446,minReputation={529,9000},requireSkill=333}),
+r(23801,{b=1,itemID=19446,learnedAt=290,minReputation={529,9000},requireSkill=333,skillID=2940}),
 r(23664,{b=1,itemID=19216,learnedAt=255,minReputation={529,9000},requireSkill=197,skillID=2948}),
 r(23632,{b=1,itemID=19203,learnedAt=265,minReputation={529,9000},requireSkill=164,skillID=2938}),
 r(23787,{b=1,itemID=19442,learnedAt=300,minReputation={529,9000},requireSkill=129,skillID=2942}),
@@ -14883,7 +14903,7 @@ i(18169,{b=1,description="You must have first completed 'Mantles of the Dawn' in
 i(18170,{b=1,description="You must have first completed 'Mantles of the Dawn' in order to purchase this.",minReputation={529,21000},sourceQuests={5504,5507,5513},spellID=22594}),
 i(18172,{b=1,description="You must have first completed 'Mantles of the Dawn' in order to purchase this.",minReputation={529,21000},sourceQuests={5504,5507,5513},spellID=22597}),
 i(18173,{b=1,description="You must have first completed 'Mantles of the Dawn' in order to purchase this.",minReputation={529,21000},sourceQuests={5504,5507,5513},spellID=22596}),
-r(23802,{b=1,itemID=19447,minReputation={529,21000},requireSkill=333}),
+r(23802,{b=1,itemID=19447,learnedAt=300,minReputation={529,21000},requireSkill=333,skillID=2940}),
 r(23665,{b=1,itemID=19217,learnedAt=290,minReputation={529,21000},requireSkill=197,skillID=2948}),
 r(23706,{b=1,itemID=19329,learnedAt=295,minReputation={529,21000},requireSkill=165,skillID=2945}),
 r(23633,{b=1,itemID=19205,learnedAt=300,minReputation={529,21000},requireSkill=164,skillID=2938}),
@@ -14900,10 +14920,12 @@ i(18512,{crs={8603,8605}}),
 i(20768,{crs={8603,8605},g={
 p(114,{itemID=20769,npcID=15429,spellID=25162})}}),
 r(1254973,{awp=16001,crs={11291},itemID=252934,learnedAt=270,requireSkill=165,skillID=2945}),
+r(1257490,{awp=16001,crs={8520},itemID=254130,learnedAt=255,requireSkill=197,skillID=2948}),
 r(18413,{crs={8538},itemID=14477,learnedAt=225,requireSkill=197,skillID=2948}),
 r(18416,{crs={8538},itemID=14480,learnedAt=225,requireSkill=197,skillID=2948}),
 r(1254972,{awp=16001,crs={8597},itemID=252935,learnedAt=280,requireSkill=165,skillID=2945}),
 r(1255022,{awp=16001,crs={8534},itemID=252885,learnedAt=270,requireSkill=165,skillID=2945}),
+r(1255023,{awp=16001,crs={8523},itemID=252884,learnedAt=270,requireSkill=165,skillID=2945}),
 r(18421,{crs={8551},itemID=14485,learnedAt=230,requireSkill=197,skillID=2948}),
 r(18446,{crs={8526},itemID=14500,learnedAt=255,requireSkill=197,skillID=2948}),
 r(18450,{crs={8526},itemID=14505,learnedAt=260,requireSkill=197,skillID=2948}),
@@ -14913,6 +14935,7 @@ r(17555,{crs={9449,9450,9451,9452},itemID=13479,learnedAt=270,requireSkill=171,s
 r(17578,{coords={
 [1423]={{35.2,41.4},{59.4,32.1},{73.6,35.8}}},crs={8546,8550},itemID=13499,learnedAt=290,requireSkill=171,skillID=2937}),
 i(12811,{crs={12339},description="Can drop from any Scarlet Crusade member in Stratholme in addition to the Scarlet Oracle and the Crimson Elite in the Plaguelands."}),
+r(1266930,{awp=16001,crs={8545},itemID=264227,learnedAt=300,requireSkill=202,skillID=2941}),
 r(1266929,{awp=16001,crs={8527},itemID=264226,learnedAt=285,requireSkill=202,skillID=2941}),
 r(19833,{coords={
 [1423]={{57.2,16.6},{60.3,14.8},{63.9,9.9}}},crs={8561},description="Can kill Mossflayer Scout and Mossflayer Cannibal to get Shadowhunters.",itemID=16056,learnedAt=300,requireSkill=202,skillID=2941})})}}),
@@ -16330,6 +16353,7 @@ prof(185,{
 n(3087,{coords={
 [1433]={{17.6,43.4}}},r=2,sym={{"select","symselector",81},{"select","symselector",82},{"select","symselector",83},{"select","symselector",84},{"pop"}}})}),
 prof(356,{
+i(251524,{awp=16001,spellID=8063}),
 n(1680,{coords={
 [1433]={{21.2,50.4}}},r=2,sym={{"select","symselector",98},{"select","symselector",99},{"pop"}}})}),
 prof(182,{
@@ -18794,7 +18818,7 @@ r(1257436,{awp=16001,crs={873},itemID=254022,learnedAt=165,requireSkill=197,skil
 r(6705,{b=1,crs={1561},itemID=5789,learnedAt=165,requireSkill=165,skillID=2945}),
 r(6704,{b=1,crs={938},itemID=5788,learnedAt=145,requireSkill=165,skillID=2945}),
 r(1252285,{awp=16001,b=1,crs={937},itemID=251388,learnedAt=165,requireSkill=164,skillID=2938}),
-i(251395,{awp=16001,b=1,crs={1907},f=200}),
+r(1252292,{awp=16001,b=1,crs={1907},itemID=251395,learnedAt=215,requireSkill=164,skillID=2938}),
 s(156556,1997,{crs={701},f=4,loc=42}),
 r(11458,{description="Can drop from any troll in The Hinterlands or Stranglethorn Vale.",itemID=9294,learnedAt=225,requireSkill=171,skillID=2937}),
 r(1266913,{awp=16001,crs={1094},itemID=264210,learnedAt=175,requireSkill=202,skillID=2941}),
@@ -19061,6 +19085,7 @@ r(1259341,{awp=16001,coords={
 [1435]={{64.2,20.6}}},crs={760},itemID=255728,learnedAt=215,requireSkill=129,skillID=2942}),
 s(158359,6196,{b=1,crs={5477},f=23,lvl=29}),
 p(59,{crs={741},itemID=8498,npcID=7545,spellID=10698}),
+r(1254990,{awp=16001,crs={950},itemID=252917,learnedAt=250,requireSkill=165,skillID=2945}),
 r(1252360,{awp=16001,b=1,crs={759},itemID=251463,learnedAt=210,requireSkill=164,skillID=2938}),
 r(1250155,{awp=16001,b=1,crs={1106},itemID=250186,learnedAt=175,requireSkill=185,skillID=2939}),
 r(1249961,{awp=16001,b=1,crs={752},itemID=249883,learnedAt=200,requireSkill=185,skillID=2939}),
@@ -20451,6 +20476,7 @@ h(-63,{
 i(22526),
 i(12738,{b=1,coords={
 [1422]={{48,49.8}}},crs={10816},sourceQuests={5058}}),
+s(316044,284070,{awp=16001,crs={1849},f=27,lvl=55}),
 i(13354,{b=1,cost={{"i",13370,1}},description="These only drop from ghostly mobs in Western Plaguelands while you have Vitreous Focuser in your inventory."}),
 i(12722,{coords={
 [1422]={{38.6,56.2}}},crs={10801},spellID=16781}),

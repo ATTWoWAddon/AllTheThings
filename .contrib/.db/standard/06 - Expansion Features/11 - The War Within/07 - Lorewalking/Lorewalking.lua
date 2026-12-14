@@ -581,6 +581,8 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 			q(96552),	-- Triggered during Lorewalking: The Loa, after the cinematic where Rezan was turned into an undead
 			q(96556),	-- Triggered during Lorewalking: The Loa, after accepting 'My Prophet, My Enemy' (12646)
 			q(96657),	-- After completing Lorewalking: The Loa
+			q(99075, { timeline = { ADDED_12_1_7 } }),	-- After Completing Lorewalking: Tyr
+			q(98513, { timeline = { ADDED_12_1_7 } }),	-- After Completing Lorewalking: Thrall
 		},
 	}),
 }));

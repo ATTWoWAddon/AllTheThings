@@ -2606,6 +2606,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						i(18653),	-- Schematic: Goblin Jumper Cables XL (RECIPE!)
 						i(12791),	-- Barman Shanker
+						i(11602, {	-- Grim Guzzler Key
+							description = "Pickpocketed from Plugger Spazzring.",
+						}),
 						i(12793),	-- Mixologist's Tunic
 						i(151410, {	-- Bottle-Popper Ring
 							timeline = { ADDED_7_3_0 },

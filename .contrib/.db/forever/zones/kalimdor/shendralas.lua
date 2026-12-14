@@ -719,6 +719,13 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				},
 				cr = 255207,	-- Prowler
 			}),
+			i(8388, {	-- Pattern: Nightscape Cloak (RECIPE!)
+				crs = {
+					253524,	-- Bristleback Nomad
+					253525,	-- Bristleback Thornweaver
+					253526,	-- Bristleback Skullcrusher
+				},
+			}),
 			i(260347, {	-- Tattered Journal (QS!)
 				crs = {
 					253272,	-- Magram Necromancer

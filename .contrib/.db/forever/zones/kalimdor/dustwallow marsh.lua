@@ -1149,6 +1149,11 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				coords = {
 					{ 55.8, 64.6, MAP.DUSTWALLOW_MARSH },
 				},
+				groups = {
+					i(285094, {	-- Ravaged Fishing Pole
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(14237, {	-- Oozeworm
 				coords = {

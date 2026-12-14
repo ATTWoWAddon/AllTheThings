@@ -9,6 +9,7 @@ on:
     paths:
       - '.contrib/src/MiniJSON/**'
       - '.contrib/src/Parser/**'
+      - '.contrib/Directory.Build.targets'
       - '.contrib/src/Shared/ToolJson.props'
       - '**/*.cs'
       - '**/*.csproj'
@@ -18,6 +19,7 @@ on:
     paths:
       - '.contrib/src/MiniJSON/**'
       - '.contrib/src/Parser/**'
+      - '.contrib/Directory.Build.targets'
       - '.contrib/src/Shared/ToolJson.props'
       - '**/*.cs'
       - '**/*.csproj'

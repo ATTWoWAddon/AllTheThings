@@ -620,6 +620,18 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					description = "Drops from Undead creatures in Karazhan."
 				}),
 			}),
+			n(TREASURES, {
+				o_repeated({	-- Sealed Tome
+					o(181845),	-- Sealed Tome
+					o(181846),	-- Sealed Tome
+					o(181847),	-- Sealed Tome
+					o(181848),	-- Sealed Tome
+					i(23857),	-- Legacy of the Mountain King
+					i(23862),	-- Redemption of the Fallen
+					i(23864),	-- Torment of the Worgen
+					i(23865),	-- Wrath of the Titans
+				}),
+			}),
 			n(VENDORS, {
 				n(16388, {	-- Koren
 					description = "This vendor is located in the Livery Stables, but will only serve characters that are at least Honoured with The Violet Eye.",
