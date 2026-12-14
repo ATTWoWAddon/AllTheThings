@@ -1273,9 +1273,11 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 		}),
 		n(275126, {	-- Sellemental
 			coord = { 38.1, 41.5, LEGION_DALARAN },
+			description = "Access via the Mail Tube at (33.48, 31.64)",
 			timeline = { ADDED_12_1_7 },
 			groups = {
 				i(284863, {	-- Premium Parcel, Postage Paid (DECOR!)
+					sourceQuests = { 41368, 41411 },	-- Lost Mail
 					cost = {
 						{ "c", ORDER_RESOURCES, 200 },
 						{ "g", 5000000 },	-- 500g
