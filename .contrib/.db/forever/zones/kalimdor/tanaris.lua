@@ -760,15 +760,18 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 			q(84213, {	-- Rift Away
 				sourceQuest = 84212,	-- Bookin' it Back
 				qg = 228956,	-- Sebastian Jurgens
-				qi = 276782,	-- Distant Communication Device (PQI!)
 				coord = { 59.2, 99.6, MAP.KALIMDOR },
 				maps = { MAP.TIRISFAL_GLADES, MAP.WESTFALL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 58,
 				groups = {
 					objective(1, {	-- 0/1 Demo the technology
-						provider = { "n", 212252 },	-- Harvest Golem V000-A
+						providers = {
+							{ "n", 212252 },	-- Harvest Golem V000-A
+							{ "i", 276782 },	-- Distant Communication Device
+						},
 					}),
+					i(276782),	-- Distant Communication Device
 					i(243177),	-- Ingenious Toy
 					i(208424),	-- Sun Shades
 				},
