@@ -2991,6 +2991,14 @@ end
 local function NestSourceQuests(questChainRoot, group)
 	-- Create a copy of the root group
 	local root = app.__CreateObject(group);
+	-- without the headers which a popout adds to its root (Source(s), Cost...): the chain is built before those on a new
+	-- popout, but they are there when the chain of an open popout is built again (see app.RebuildQuestChains)
+	local rootGroups = root.g
+	if rootGroups then
+		for i=#rootGroups,1,-1 do
+			if rootGroups[i].sourceIgnored then tremove(rootGroups, i) end
+		end
+	end
 	local g = { root };
 
 	local sourceQuests, sourceQuest, subSourceQuests, prereqs = root.sourceQuests, nil, nil, nil;
