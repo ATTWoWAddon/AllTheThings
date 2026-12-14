@@ -648,15 +648,35 @@ end, true)
 
 -- Expand / Collapse Functions
 -- Headers which stay collapsed when a list expands, unless their own setting says to expand them too
-local HeaderSkipSettings = {
-	[app.HeaderConstants.ZONE_DROPS] = "Expand:ZoneDrops",
-	[app.HeaderConstants.COMMON_BOSS_DROPS] = "Expand:CommonBossDrops",
-	[app.HeaderConstants.HOLIDAYS] = "Expand:Holidays",
+local HeaderSkipSettings = {};
+for name,setting in pairs({
+	ACHIEVEMENTS = "Expand:Achievements",
+	COMMON_BOSS_DROPS = "Expand:CommonBossDrops",
+	EXPLORATION = "Expand:Exploration",
+	FACTIONS = "Expand:Factions",
+	HOLIDAYS = "Expand:Holidays",
+	PET_BATTLES = "Expand:BattlePets",
+	QUESTS = "Expand:Quests",
+	ZONE_DROPS = "Expand:ZoneDrops",
+}) do
+	local headerID = rawget(app.HeaderConstants, name)
+	if headerID then HeaderSkipSettings[headerID] = setting end
+end
+-- (zones list their Battle Pets under the Battle Pets filter as well)
+local FilterSkipSettings = {
+	[101] = "Expand:BattlePets",
 };
-local HeaderSkipKeys = {};
+local ExpandHeaderSettings = {};
+for _,setting in pairs(HeaderSkipSettings) do ExpandHeaderSettings[setting] = true end
+for _,setting in pairs(FilterSkipSettings) do ExpandHeaderSettings[setting] = true end
+local HeaderSkipKeys, FilterSkipKeys = {}, {};
 local function UpdateHeaderSkipKeys()
-	for headerID,setting in pairs(HeaderSkipSettings) do
-		HeaderSkipKeys[headerID] = not app.Settings:GetTooltipSetting(setting) or nil
+	local GetTooltipSetting = app.Settings.GetTooltipSetting
+	for id,setting in pairs(HeaderSkipSettings) do
+		HeaderSkipKeys[id] = not GetTooltipSetting(app.Settings, setting) or nil
+	end
+	for id,setting in pairs(FilterSkipSettings) do
+		FilterSkipKeys[id] = not GetTooltipSetting(app.Settings, setting) or nil
 	end
 end
 local ObjectSkipKeys = {
@@ -674,6 +694,7 @@ end
 local ShouldSkipAutoExpandForKey = setmetatable({
 	def_headerID = function(group) return HeaderSkipKeys[group.headerID]; end,
 	def_objectID = function(group) return ObjectSkipKeys[group.objectID]; end,
+	def_filterID = function(group) return FilterSkipKeys[group.filterID]; end,
 	-- Item/Difficulty as Headers should not expand
 	itemID = app.ReturnTrue,
 	def_difficultyID = function(group)
@@ -718,7 +739,8 @@ app.AddEventHandler("Settings.OnSet", function(container,key,val)
 		DoExpansion = val
 		ShouldSkipAutoExpandForKey.headerID = val and ShouldSkipAutoExpandForKey.def_headerID or nil
 		ShouldSkipAutoExpandForKey.objectID = val and ShouldSkipAutoExpandForKey.def_objectID or nil
-	elseif key == "Expand:ZoneDrops" or key == "Expand:CommonBossDrops" or key == "Expand:Holidays" then
+		ShouldSkipAutoExpandForKey.filterID = val and ShouldSkipAutoExpandForKey.def_filterID or nil
+	elseif ExpandHeaderSettings[key] then
 		UpdateHeaderSkipKeys()
 	end
 end)
@@ -730,6 +752,7 @@ app.AddEventHandler("OnLoad", function()
 	DoExpansion = app.Settings:GetTooltipSetting("Expand:MiniList")
 	ShouldSkipAutoExpandForKey.headerID = DoExpansion and ShouldSkipAutoExpandForKey.def_headerID or nil
 	ShouldSkipAutoExpandForKey.objectID = DoExpansion and ShouldSkipAutoExpandForKey.def_objectID or nil
+	ShouldSkipAutoExpandForKey.filterID = DoExpansion and ShouldSkipAutoExpandForKey.def_filterID or nil
 end)
 -- Returns true if any subgroup of the provided group is currently expanded, otherwise nil
 local function HasExpandedSubgroup(group)
