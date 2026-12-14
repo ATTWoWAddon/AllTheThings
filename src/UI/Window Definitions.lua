@@ -3907,6 +3907,20 @@ OnInitForPopout = function(self, group)
 			app.Settings.AccountWide.Quests = oldQuestAccountWide;
 			return result;
 		end;
+		-- A Redraw reads the state of each row again as well (OnRedrawWindows, a quest or NPC name which loaded...).
+		-- Without the same settings it draws the Account-Wide state of the quests until the next Refresh.
+		local oldRedraw = self.Redraw;
+		self.Redraw = function(self, ...)
+			-- app.PrintDebug("Redraw.isQuestChain", self.Suffix, ...)
+			local oldQuestAccountWide = app.Settings.AccountWide.Quests;
+			local oldQuestCollection = app.Settings.Collectibles.Quests;
+			app.Settings.Collectibles.Quests = true;
+			app.Settings.AccountWide.Quests = false;
+			local result = oldRedraw(self, ...);
+			app.Settings.Collectibles.Quests = oldQuestCollection;
+			app.Settings.AccountWide.Quests = oldQuestAccountWide;
+			return result;
+		end;
 		-- Populate the Quest Rewards
 		-- think this causes quest popouts to somehow break...
 		-- app.TryPopulateQuestRewards(group)
