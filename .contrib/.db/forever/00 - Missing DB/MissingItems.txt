@@ -6193,8 +6193,6 @@ i(248779),	-- Sealed Elite Crate
 i(248815),	-- Heavy Thorium Ore
 i(248821),	-- Demonsage
 i(248823),	-- Marefoil
-i(248824),	-- Fel Hide
-i(248825),	-- Fel Leather
 i(249522),	-- Formula: Greater Eternal Wand
 i(249791),	-- Shiny Green Apple
 i(249792),	-- Sweetsour Grapes
@@ -6227,7 +6225,6 @@ i(251446),	-- Plans: Blessed Plate Chest
 i(251450),	-- Plans: Champion's Legplates
 i(251520),	-- Last Scrawlings of Edward Heartweaver
 i(251523),	-- The Friends We Made Along the Way
-i(251524),	-- Whimsyfin
 i(251723),	-- Charged Stone
 i(251735),	-- Pattern: Slimeslayer's Adaptive Robes
 i(251736),	-- Pattern: Slimeslayer's Adaptive Cuffs
@@ -6301,7 +6298,6 @@ i(254696),	-- Reverence \\ Reverance
 i(254779),	-- A'sharahm, the Roiling Tempest
 i(254780),	-- Huge Feather
 i(254859),	-- Vicious Hook Talon
-i(255645),	-- Swollen Venom Sac \\ Swolen Venom Sac
 i(256037),	-- Grass Clippings
 i(256038),	-- Rage of the Sleeper
 i(256039),	-- Rake of the Sleeper

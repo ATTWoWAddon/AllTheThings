@@ -1842,8 +1842,10 @@ i(8171,{description="Is a rare drop in place of Rugged Leather.",maps_disp={1419
 i(8169,{description="Is a rare drop in place of Thick Leather.",maps_disp={1418,1441,1448,1449,1452}}),
 i(15423,{crs={7447,7448,7449,8763,8764,10807},maps_disp={1447,1452}}),
 i(17012,{crs={11673,11982},maps_disp={232}}),
+i(248825,{awp=16001,maps_disp={1452,2482}}),
 i(15419,{coords={
 [1452]={{55.1,37.8},{58.1,89.4}}},crs={1815,1816,7443,7444,7445,7446,8957}}),
+i(248824,{awp=16001,maps_disp={1452,2482}}),
 i(7428,{crs={684,768,1713},maps_disp={1434,1435}}),
 i(8368,{maps_disp={1428}}),
 i(15416,{maps_disp={250,287,1428}}),

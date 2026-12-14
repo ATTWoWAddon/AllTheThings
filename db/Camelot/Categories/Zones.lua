@@ -16353,6 +16353,7 @@ prof(185,{
 n(3087,{coords={
 [1433]={{17.6,43.4}}},r=2,sym={{"select","symselector",81},{"select","symselector",82},{"select","symselector",83},{"select","symselector",84},{"pop"}}})}),
 prof(356,{
+i(251524,{awp=16001,spellID=8063}),
 n(1680,{coords={
 [1433]={{21.2,50.4}}},r=2,sym={{"select","symselector",98},{"select","symselector",99},{"pop"}}})}),
 prof(182,{

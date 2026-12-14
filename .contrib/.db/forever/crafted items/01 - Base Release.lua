@@ -1828,6 +1828,13 @@ root(ROOTS.Craftables, {
 					MAP.MOLTEN_CORE,
 				},
 			}),
+			i(248825, {	-- Fel Leather
+				maps_disp = {
+					MAP.MOUNT_HYJAL,
+					MAP.WINTERSPRING,
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(15419, {	-- Warbear Leather
 				crs = {
 					7446,	-- Rabid Shardtooth
@@ -1844,6 +1851,13 @@ root(ROOTS.Craftables, {
 				},
 			}),
 			-- Special hides
+			i(248824, {	-- Fel Hide
+				maps_disp = {
+					MAP.MOUNT_HYJAL,
+					MAP.WINTERSPRING,
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(7428, {	-- Shadowcat Hide
 				crs = {
 					1713,	-- Elder Shadowmaw Panther

@@ -71,6 +71,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 				}),
 			}),
 			prof(FISHING, {
+				i(251524, {	-- Whimsyfin
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
 				n(1680, {	-- Matthew Hooper <Fishing Trainer>
 					coord = { 21.2, 50.4, MAP.REDRIDGE_MOUNTAINS },
 					races = ALLIANCE_ONLY,
