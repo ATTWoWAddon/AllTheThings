@@ -1091,6 +1091,7 @@ MobileDB.GameObject = {
 	[180917] = true,	-- Captain Kelisendra's Cargo (q:8886)
 	[180921] = true,	-- Tainted Soil Sample (q:8487)
 	[181085] = true,	-- Stratholme Supply Crate
+	[181098] = true,	-- Volcanic Ash (q:8921)
 	[181107] = true,	-- Weapon Container (q:8480)
 	[181148] = true,	-- Mummified Troll Remains (q:9193)
 	[181151] = true,	-- Glistening Mud (q:9157)
