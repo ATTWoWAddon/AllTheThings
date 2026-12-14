@@ -1,4 +1,5 @@
 1.60.1.69876
+s(165031)/i(22670),	-- Icebane Gauntlets
 s(21598)/i(44803),	-- Spring Circlet
 s(24070)/i(49311),	-- Monster - Staff, Jeweled D01 Blue (Med Blue Glow)
 s(24329)/i(49715),	-- Forever-Lovely Rose
@@ -1190,8 +1191,6 @@ s(163621)/i(18644),	-- Monster - Staff, Ornate Jeweled Staff - Red Low Red Flame
 s(163622)/i(18671),	--
 s(163623)/i(18672),	--
 s(163624)/i(18673),	--
-s(163625)/i(18676),	--
-s(163626)/i(18677),	--
 s(163661)/i(18732),	--
 s(163662)/i(18733),	--
 s(163675)/i(18747),	-- Item Properties Test

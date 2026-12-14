@@ -2765,7 +2765,6 @@ i(15586),	-- Fast-growing Flower
 i(15688),	-- Magic Beans
 i(15696),	-- Ruined Tome
 i(15742),	-- Pattern: Warbear Harness
-i(15759),	-- Pattern: Black Dragonscale Breastplate
 i(15766),	-- Gem of the Serpent
 i(15793),	-- A Chewed Bone
 i(15798),	-- Chipped Ogre Teeth
@@ -3172,10 +3171,8 @@ i(18236),	-- Gordok Chew Toy
 i(18237),	-- Mastiff Jawbone
 i(18251),	-- Core Armor Kit
 i(18252),	-- Pattern: Core Armor Kit
-i(18257),	-- Recipe: Major Rejuvenation Potion
 i(18259),	-- Formula: Enchant Weapon - Spell Power
 i(18260),	-- Formula: Enchant Weapon - Healing Power
-i(18262),	-- Elemental Sharpening Stone
 i(18263),	-- Flarecore Wraps
 i(18264),	-- Plans: Elemental Sharpening Stone
 i(18265),	-- Pattern: Flarecore Wraps
@@ -3184,7 +3181,6 @@ i(18283),	-- Biznicks 247x128 Accurascope
 i(18285),	-- Crystallized Mana Shard
 i(18286),	-- Condensed Mana Fragment
 i(18290),	-- Schematic: Biznicks 247x128 Accurascope
-i(18291),	-- Schematic: Force Reactive Disk
 i(18292),	-- Schematic: Core Marksman Rifle
 i(18293),	-- Monster - Glaive - 2 Blade B03 Green
 i(18300),	-- Hyjal Nectar
@@ -3193,7 +3189,6 @@ i(18398),	-- Tidal Loop
 i(18399),	-- Ocean's Breeze
 i(18412),	-- Core Fragment
 i(18419),	-- Monster - Axe, 2H Horde Red War Axe
-i(18487),	-- Pattern: Mooncloth Robe
 i(18539),	-- Reliquary of Purity
 i(18543),	-- Ring of Entropy
 i(18562),	-- Elementium Ore
@@ -3217,14 +3212,10 @@ i(18632),	-- Moonbrook Riot Taffy
 i(18633),	-- Styleen's Sour Suckerpop
 i(18635),	-- Bellara's Nutterbar
 i(18636),	-- Ruined Jumper Cables XL
-i(18637),	-- Major Recombobulator
 i(18644),	-- Monster - Staff, Ornate Jeweled Staff - Red Low Red Flame
 i(18646),	-- The Eye of Divinity
-i(18655),	-- Schematic: Major Recombobulator
 i(18674),	-- Hardened Stone Band
 i(18675),	-- Military Ranks of the Horde & Alliance
-i(18678),	-- Tempestria's Frozen Necklace
-i(18679),	-- Frigid Ring
 i(18685),	-- Shadowy Potion OLD
 i(18703),	-- Ancient Petrified Leaf
 i(18747),	-- Item Properties Test
@@ -3590,7 +3581,10 @@ i(20000),	-- Schematic: Bloodvine Goggles
 i(20001),	-- Schematic: Bloodvine Lens
 i(20002),	-- Greater Dreamless Sleep Potion
 i(20003),	-- Devilsaur Claws
+i(20004),	-- Major Troll's Blood Elixir
 i(20005),	-- Devilsaur Claws
+i(20007),	-- Mageblood Elixir
+i(20008),	-- Living Action Potion
 i(20011),	-- Recipe: Mageblood Elixir
 i(20012),	-- Recipe: Greater Dreamless Sleep
 i(20013),	-- Recipe: Living Action Potion
@@ -3794,12 +3788,7 @@ i(20524),	-- Shadowhide Leggings
 i(20525),	-- Earthen Sigil
 i(20541),	-- Decoded Twilight Text
 i(20545),	-- Decoded Twilight Text
-i(20546),	-- Pattern: Runed Stygian Leggings
-i(20547),	-- Pattern: Runed Stygian Boots
-i(20548),	-- Pattern: Runed Stygian Belt
 i(20552),	-- Decoded Twilight Text
-i(20554),	-- Plans: Darkrune Breastplate
-i(20555),	-- Plans: Darkrune Helm
 i(20580),	-- Hammer of Bestial Fury
 i(20583),	-- Sturdy Female Dwarf Mask
 i(20584),	-- Sturdy Female Gnome Mask
@@ -4181,7 +4170,6 @@ i(21533),	-- Colossus of Zora's Husk
 i(21534),	-- Colossus of Ashi's Husk
 i(21535),	-- Colossus of Regal's Husk
 i(21536),	-- Elune Stone
-i(21548),	-- Pattern: Stormshroud Gloves
 i(21549),	-- Monster - Shield, Shieldguard
 i(21550),	-- Monster - Bow, Kaldorei
 i(21551),	-- Monster - Dagger, Alliance PvP
@@ -4330,12 +4318,10 @@ i(22221),	-- Plans: Obsidian Mail Tunic
 i(22222),	-- Plans: Thick Obsidian Breastplate
 i(22230),	-- Frightmaw Hide
 i(22233),	-- Zigris' Footlocker
-i(22249),	-- Big Bag of Enchantment
 i(22251),	-- Cenarion Herb Bag
 i(22252),	-- Satchel of Cenarius
 i(22260),	-- Friendship Bracelet
 i(22273),	-- Moonshadow Hood
-i(22309),	-- Pattern: Big Bag of Enchantment
 i(22310),	-- Pattern: Cenarion Herb Bag
 i(22312),	-- Pattern: Satchel of Cenarius
 i(22316),	-- Test Relic
@@ -4481,6 +4467,7 @@ i(22664),	-- Icy Scale Breastplate
 i(22665),	-- Icy Scale Bracers
 i(22666),	-- Icy Scale Gauntlets
 i(22669),	-- Icebane Breastplate
+i(22670),	-- Icebane Gauntlets
 i(22671),	-- Icebane Bracers
 i(22682),	-- Frozen Rune
 i(22683),	-- Pattern: Gaea's Embrace

@@ -378,6 +378,7 @@ localize(L.HEADER_NAMES, {
 	[-59] = "Maestro de armas",
 	[-63] = "Botín de la zona",
 	[-367] = "Defensores de Atal'ai",
+	[-723] = "Invasiones elementales",
 	[-727] = "Ancestros de los calabozos",
 	[-840] = "Travesía de temporada de JcJ",
 })
@@ -391,6 +392,7 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-357] = "Se puede acceder a esta parte del calabozo desde el portal más al oeste. (lado izquierdo)",
 	[-365] = "Stratholme está dividida en dos partes.\n\nEsta parte se conoce comúnmente como la parte \"Viva\" o \"Escarlata\", que ha sido tomado por la Cruzada Escarlata.",
 	[-366] = "Stratholme está dividida en dos partes.\n\nEste lado se conoce comúnmente como la parte de los 'No Muertos' o de la 'Plaga', que la Plaga ha tomado.",
+	[-723] = "Aumentan los informes de invasiones elementales en diferentes partes de Kalimdor. Cada pocos días, una nueva oleada de elementales se abre paso a la fuerza en las regiones de Silithus, el Cráter de Un'Goro, Azshara y Cuna del Invierno, aparentemente con el único propósito de ver hasta dónde pueden penetrar en estos territorios antes de ser repelidos por las fuerzas de la Horda o la Alianza. Investiga estas regiones y ayuda a tus aliados a contrarrestar estas misteriosas invasiones.",
 	[-736] = "Esta sección está para promociones del mundo real que introdujeron contenido extremadamente raro en el juego antes de que algunos de ellos aparecieran en la tienda del juego.",
 })
 localize(ObjectNames, {

@@ -848,8 +848,8 @@ instanceroot(228, {	-- Blackrock Depths
 			})),
 			--]]
 			n(9499, {	-- Plugger Spazzring
-				--[[Commented out until confirmed
 				i(15759),	-- Pattern: Black Dragonscale Breastplate (RECIPE!)
+				--[[Commented out until confirmed
 				i(13483),	-- Recipe: Transmute Fire to Earth (RECIPE!)
 				--]]
 				i(11325),	-- Dark Iron Ale Mug

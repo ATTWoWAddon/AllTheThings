@@ -63,12 +63,12 @@ root(ROOTS.Craftables, {
 			i(4623),	-- Lesser Stoneshield Potion
 			i(3388),	-- Lesser Troll's Blood Elixir
 			i(3387),	-- Limited Invulnerability Potion
-			i(20008),	-- Living Action Potion
-			i(20007),	-- Mageblood Elixir
+			--i(20008),	-- Living Action Potion
+			--i(20007),	-- Mageblood Elixir
 			i(9036),	-- Magic Resistance Potion
 			i(13444),	-- Major Mana Potion
 			i(18253),	-- Major Rejuvenation Potion
-			i(20004),	-- Major Troll's Blood Elixir
+			--i(20004),	-- Major Troll's Blood Elixir
 			i(3827),	-- Mana Potion
 			i(13442),	-- Mighty Rage Potion
 			i(4596),	-- Minor Discolored Healing Potion
@@ -211,7 +211,7 @@ root(ROOTS.Craftables, {
 			i(19043),	-- Heavy Timbermaw Belt
 			--i(22671),	-- Icebane Bracers
 			--i(22669),	-- Icebane Breastplate
-			i(22670),	-- Icebane Gauntlets
+			--i(22670),	-- Icebane Gauntlets
 			i(12424),	-- Imperial Plate Belt
 			i(12426),	-- Imperial Plate Boots
 			i(12425),	-- Imperial Plate Bracers
@@ -281,7 +281,7 @@ root(ROOTS.Craftables, {
 			i(3240),	-- Coarse Weightstone
 			i(12404),	-- Dense Sharpening Stone
 			i(12643),	-- Dense Weightstone
-			--i(18262),	-- Elemental Sharpening Stone
+			i(18262),	-- Elemental Sharpening Stone
 			i(15870),	-- Golden Skeleton Key
 			i(2871),	-- Heavy Sharpening Stone
 			i(3241),	-- Heavy Weightstone
@@ -762,7 +762,7 @@ root(ROOTS.Craftables, {
 			i(7506),	-- Gnomish Universal Remote
 			i(18634),	-- Gyrofreeze Ice Reflector
 			i(18638),	-- Hyper-Radiant Flame Reflector
-			--i(18637),	-- Major Recombobulator
+			i(18637),	-- Major Recombobulator
 			i(4396),	-- Mechanical Dragonling
 			i(4381),	-- Minor Recombobulator
 			i(10576),	-- Mithril Mechanical Dragonling
@@ -2109,14 +2109,14 @@ root(ROOTS.Craftables, {
 			i(19047),	-- Wisdom of the Timbermaw
 		}),
 		filter(BAGS, {
-			--i(22249),	-- Big Bag of Enchantment
+			i(22249),	-- Big Bag of Enchantment
 			i(5765),	-- Black Silk Pack
 			i(14156),	-- Bottomless Bag
 			--i(22251),	-- Cenarion Herb Bag
 			--i(21342),	-- Core Felcloth Bag
 			i(22246),	-- Enchanted Mageweave Pouch
 			i(22248),	-- Enchanted Runecloth Bag
-			--i(21341),	-- Felcloth Bag
+			i(21341),	-- Felcloth Bag
 			i(5764),	-- Green Silk Pack
 			i(4241),	-- Green Woolen Bag
 			i(4238),	-- Linen Bag

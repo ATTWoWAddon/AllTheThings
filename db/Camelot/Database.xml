@@ -14,5 +14,6 @@
 	<Script file="Categories/Secrets.lua"/>
 	<Script file="Categories/Unsorted.lua"/>
 	<Script file="Categories/WorldDrops.lua"/>
+	<Script file="Categories/WorldEvents.lua"/>
 	<Script file="Categories/Zones.lua"/>
 </Ui>

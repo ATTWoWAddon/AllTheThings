@@ -798,8 +798,10 @@ crit(116067,{achID=62035,id=1})}),
 h(-63,{
 r(1306522,{b=1,itemID=279297,learnedAt=300,requireSkill=333,skillID=2940}),
 r(1306542,{b=1,itemID=279317,learnedAt=300,requireSkill=197,skillID=2948}),
+r(22732,{crs={260152,260451,266592,271411},itemID=18257,requireSkill=171}),
 i(279512,{f=52}),
 s(311121,279511,{f=4,loc=43}),
+r(22797,{b=1,crs={260152,260575,266749,267528,267535},itemID=18291,requireSkill=202}),
 i(275985,{b=1,crs={260152},lvl=60})})}}),
 inst(2981,{awp=16001,coords={
 [2482]={{89,32}}},icon=409547,isRaid=1,lvl=60,zoneTextAreaID=16597,g={
@@ -1607,6 +1609,7 @@ q(4324,{coords={
 [1446]={{67,24}}},isBreadcrumb=1,lvl=48,nextQuests={4136},qgs={9706}})}),
 h(-58,{
 n(9499,{
+r(19085,{itemID=15759}),
 i(11325,{f=55,spellID=14814})})}),
 h(-56,{
 r(15293,{b=1,description="|cFFFFD700Plans: Dark Iron Mail|r can spawn in one of four spots.\n\n|cFFFFFFFFLocation 1:|r Located in the |cFFFFD700West Garrison|r. After going up the ramp from where |cFFFFD700General Angerforge|r is located on your left are some tables. It will be located in the back corner where the Fireguard Destroyer is and two tables in front of it. This table is close to the table that has vases on it that is near the keg.\n\n|cFFFFFFFFLocation 2:|r In |cFFFFD700Golem Lord Argelmach's|r room. When you walk into the room it will be in the back left corner where in between barrels. There will be two barrels to the left and one barrel to the right of it.\n\n|cFFFFFFFFLocation 3:|r In |cFFFFD700The Manufactory|r, on a bench.\n\n|cFFFFFFFFLocation 4:|r After leaving the room with |cFFFFD700Ambassador Flamelash|r you will cross a bridge that leads into the |cFFFFD700Mold Foundry|r. Once you enter the room you will continue straight until you see the ramp. Instead of going down the ramp you will jump off the ledge to the right of the ramp. After landing on the ground you will see the plans located here.",itemID=11614,learnedAt=245,providers={{"o",173232}},requireSkill=164,skillID=2938}),
@@ -2563,6 +2566,7 @@ h(-63,{
 i(18289,{crs={11461,11462,11464,11465,13021},f=51}),
 s(163449,18296,{crs={11451,11452,11454,11455,11456,11457},f=6,loc=43,spellID=1294769}),
 r(1255016,{awp=16001,crs={11462},itemID=252891,learnedAt=300,requireSkill=165,skillID=2945}),
+r(22902,{crs={11457},itemID=18487}),
 s(163448,18295,{crs={13196},f=4,loc=47}),
 i(18603,{c={9},crs={11451,11452,11453,11454,11455,11456,11457}}),
 s(163450,18298,{crs={11451,11452,11454,11455,11456,11457},f=5,loc=46})}),
@@ -2693,6 +2697,7 @@ s(163594,18527,{f=6,loc=44}),
 s(163591,18524,{f=6,loc=46}),
 crit(18535,{achID=62033,awp=16001,id=15})}}),
 o(179564,{description="Speak with Mizzle after killing |cFFFFD700King Gordok|r to spawn the Tribute Chest.\n\nA full Tribute Run (5 items) requires leaving all bosses alive except King Gordok, and also requires activating the Frost Trap & fooling Kromcrush with the Ogre Suit, granted by the Goblin near the trap.",modelScale=3,providers={{"n",14353}},g={
+r(23079,{itemID=18655,requireSkill=202}),
 s(163577,18499,{f=8}),
 s(163561,18479,{f=6,loc=40}),
 i(18537,{f=53,spellID=1302356}),
@@ -2716,7 +2721,8 @@ s(163598,18531,{f=24})}})}}),
 h(-357,{attunement={{"i",18249}},coords={
 [1444]={{60.32,30.17}}},mapID=236,maps={237,238},g={
 h(-58,{
-n(14371,{sym={{"select","symselector",18},{"pop"}}})}),
+n(14371,{sym={{"select","symselector",18},{"pop"}},g={
+r(22902,{itemID=18487})}})}),
 h(-63,{
 s(163477,18339,{crs={11471,11472,11473,11475},f=3}),
 i(18340,{crs={11471,11472,11473,11475},f=51,spellID=1302362}),
@@ -2727,6 +2733,7 @@ i(18343,{crs={11458,11459,14303},f=52}),
 s(163480,18344,{crs={11458,11459,14303},f=5,loc=44}),
 s(163476,18338,{crs={11480,11483,11484,14399},f=27})}),
 e(408,{npcID=11487,g={
+r(27660,{itemID=22309,requireSkill=197}),
 s(163485,18350,{f=3}),
 i(18397,{f=51}),
 s(163495,18374,{f=5,loc=41}),
