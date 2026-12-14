@@ -1198,6 +1198,9 @@ instanceroot(228, {	-- Blackrock Depths
 					i(276877, {	-- Brewmancer Nightcap
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
+					i(11602, {	-- Grim Guzzler Key
+						description = "Pickpocketed from Plugger Spazzring.",
+					}),
 					i(12793),	-- Mixologist's Tunic
 				},
 			}),

@@ -2221,7 +2221,6 @@ i(11587),	-- Monster - Shield, Engineer C01
 i(11588),	-- Monster - Staff, Jeweled D01 Green
 i(11589),	-- Monster - Shield, Orange Skull
 i(11591),	-- Monster - Sword2H, Battlefield Destroyer
-i(11602),	-- Grim Guzzler Key
 i(11609),	-- Altered Black Dragonflight Molt
 i(11613),	-- DEBUG Samophlange Manual Cover
 i(11616),	-- DEBUG Samophlange Manual Page
