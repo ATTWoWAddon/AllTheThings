@@ -101,12 +101,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 					coord = { 72.95, 60.95, TOL_BARAD_PENINSULA },
 					timeline = { ADDED_4_0_3 },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Wellson Supply Boats Destroyed
+							provider = { "n", 48286 },	-- Wellson Supply Boat
+						}),
+					},
 				}),
 				TolBaradDailyQuest(28696, {	-- Bombs Away! [H]
 					qg = 48361,	-- Private Sarlosk
 					coord = { 55.8, 78.45, TOL_BARAD_PENINSULA },
 					timeline = { ADDED_4_0_3 },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Wellson Supply Boats Destroyed
+							provider = { "n", 48286 },	-- Wellson Supply Boat
+						}),
+					},
 				}),
 				TolBaradDailyQuest(27972, {	-- Boosting Morale [A]
 					qg = 48255,	-- Camp Coordinator Brack
