@@ -1090,6 +1090,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Direhorn Matriarch's Heart
 						provider = { "i", 285951 },	-- Direhorn Matriarch's Heart
@@ -1106,6 +1107,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Direhorn Matriarch's Heart
 						provider = { "i", 285951 },	-- Direhorn Matriarch's Heart
@@ -2026,6 +2028,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Eye of Blackhand
 						provider = { "i", 285808 },	-- Eye of Blackhand
@@ -2042,6 +2045,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Eye of Blackhand
 						provider = { "i", 285808 },	-- Eye of Blackhand
@@ -2109,6 +2113,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Everfrost Sample
 						provider = { "i", 285960 },	-- Everfrost Sample
@@ -2125,6 +2130,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Everfrost Sample
 						provider = { "i", 285960 },	-- Everfrost Sample
@@ -2141,6 +2147,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Everfrost Sample
 						provider = { "i", 285960 },	-- Everfrost Sample
@@ -2164,6 +2171,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Mantle of the Grand Crusader
 						provider = { "i", 285872 },	-- Mantle of the Grand Crusader
@@ -2180,6 +2188,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Mantle of the Grand Crusader
 						-- TODO: Mantle of the Grand Crusader's drop source in Stratholme
@@ -2197,6 +2206,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Mantle of the Grand Crusader
 						-- TODO: Mantle of the Grand Crusader's drop source in Stratholme
