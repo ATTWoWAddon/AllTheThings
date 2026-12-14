@@ -23,6 +23,37 @@ root(ROOTS.ExpansionFeatures, {
 		classes = { MAGE },
 		timeline = { TIMELINE.ADDED_1_60_1 },
 		groups = {
+			i(277651, {	-- Bundle of Scrolls
+				description = "Created by casting Study.",
+				groups = {
+					i(277493),	-- Scroll of Cat Familiar
+					i(277484),	-- Scroll of Confuse Beast
+					i(217495),	-- Scroll of Cryoblast
+					i(277483),	-- Scroll of Frog Familiar
+					i(277499),	-- Scroll of Greater Cryoblast
+					i(277494),	-- Scroll of Imbue Accuracy
+					i(277487),	-- Scroll of Imbue Baleflame
+					i(277496),	-- Scroll of Imbue Balefrost
+					i(275067),	-- Scroll of Imbue Chillknife
+					i(277497),	-- Scroll of Imbue Flame
+					i(277485),	-- Scroll of Imbue Frost
+					i(277500),	-- Scroll of Imbue Greater Flame
+					i(277501),	-- Scroll of Imbue Greater Frost
+					i(277488),	-- Scroll of Imbue Iceknife
+					i(274947),	-- Scroll of Imbue Lesser Flame
+					i(277498),	-- Scroll of Imbue Manablade
+					i(277502),	-- Scroll of Imbue Precision
+					i(277495),	-- Scroll of Imbue Quickening
+					i(277489),	-- Scroll of Imbue Spark
+					i(277486),	-- Scroll of Imbue Striking
+					i(277492),	-- Scroll of Khadgar's Unlocking
+					i(213548),	-- Scroll of Liminal Passage
+					i(213564),	-- Scroll of Minor Evocation
+					i(213550),	-- Scroll of Polymorph: Odd Melon
+					i(275069),	-- Scroll of Rat Familiar
+					i(277491),	-- Scroll of Rebuke Elemental
+				},
+			}),
 			n(REWARDS, {
 				n(createHeader({	-- Tier 1
 					readable = "Comprehension - Tier 1",

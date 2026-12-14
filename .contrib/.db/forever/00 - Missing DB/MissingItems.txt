@@ -5195,7 +5195,6 @@ i(213552),	-- Tear of Theradras
 i(213553),	-- Tear of Theradras
 i(213554),	-- Vial of Crystal Water
 i(213558),	-- Elemental Salve
-i(213564),	-- Scroll of Minor Evocation
 i(213583),	-- Brimstone Carving
 i(213594),	-- Idol of the Heckler
 i(213599),	-- Unsettling Vision
@@ -6791,10 +6790,7 @@ i(274711),	-- Potion of Experience - Level 57
 i(274712),	-- Potion of Experience - Level 60
 i(274776),	-- Uninfected Root Sample
 i(274917),	-- Brittle Trap
-i(274947),	-- Scroll of Imbue Lesser Flame
 i(274978),	-- Leafre's Ring of Great Resistance
-i(275067),	-- Scroll of Imbue Chillknife
-i(275069),	-- Scroll of Rat Familiar
 i(275478),	-- Monster - Mace, Barrow Deeps
 i(275642),	-- Waylaid Herbs
 i(275723),	-- Halikor's Hoof
@@ -6857,26 +6853,7 @@ i(277257),	-- Raven Hill Crest
 i(277259),	-- Fermented Restoration Potion
 i(277267),	-- Faladiel's Heart
 i(277269),	-- Kuramaa's Mask
-i(277483),	-- Scroll of Frog Familiar
-i(277484),	-- Scroll of Confuse Beast
-i(277485),	-- Scroll of Imbue Frost
-i(277486),	-- Scroll of Imbue Striking
-i(277487),	-- Scroll of Imbue Baleflame
-i(277488),	-- Scroll of Imbue Iceknife
-i(277489),	-- Scroll of Imbue Spark
 i(277490),	-- Scroll of the Saber
-i(277491),	-- Scroll of Rebuke Elemental
-i(277492),	-- Scroll of Khadgar's Unlocking
-i(277493),	-- Scroll of Cat Familiar
-i(277494),	-- Scroll of Imbue Accuracy
-i(277495),	-- Scroll of Imbue Quickening
-i(277496),	-- Scroll of Imbue Balefrost
-i(277497),	-- Scroll of Imbue Flame
-i(277498),	-- Scroll of Imbue Manablade
-i(277499),	-- Scroll of Greater Cryoblast
-i(277500),	-- Scroll of Imbue Greater Flame
-i(277501),	-- Scroll of Imbue Greater Frost
-i(277502),	-- Scroll of Imbue Precision
 i(277503),	-- Scroll of Imbue Spellbreak
 i(277504),	-- Scroll of Wit
 i(277518),	-- Last Week's Ration
@@ -6884,7 +6861,6 @@ i(277519),	-- Nelanna's Enchanted Jewel
 i(277555),	-- Monster - Shield, Skyborne (Gray)
 i(277648),	-- Stormwind Library Card
 i(277649),	-- Undercity Library Card
-i(277651),	-- Bundle of Scrolls
 i(277717),	-- Spectral Bear Tabard
 i(277718),	-- Reins of the Spectral Bear
 i(277845),	-- A Reasonably Large Bag
