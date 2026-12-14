@@ -768,8 +768,10 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 					objective(1, {	-- 0/1 Demo the technology
 						providers = {
 							{ "n", 212252 },	-- Harvest Golem V000-A
+							{ "n", 228287 },	-- Sebastian Jurgens <Mad Doctor>
 							{ "i", 276782 },	-- Distant Communication Device
 						},
+						coord = { 53.5, 39.9, MAP.WESTFALL },
 					}),
 					i(276782),	-- Distant Communication Device
 					i(243177),	-- Ingenious Toy
