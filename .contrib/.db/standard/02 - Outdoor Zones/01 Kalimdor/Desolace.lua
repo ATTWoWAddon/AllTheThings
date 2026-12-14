@@ -510,6 +510,13 @@ maproot(KALIMDOR, DESOLACE, {
 					i(131344, {	-- Kodo Lead Chain
 						timeline = { ADDED_7_0_3 },
 					}),
+					--
+					i(49144, {	-- Soothing Broth (QI!)
+						description = "If there aren't any more kodos spawning, you may have luck killing the spawns around Shok'thokar (65, 68), (64, 77) and Shadowbreak Ravine (78, 76).",
+					}),
+					n(36094, {	-- Enraged Kodo
+						description = "If there aren't any more kodos spawning, you may have luck killing the spawns around Shok'thokar (65, 68), (64, 77) and Shadowbreak Ravine (78, 76).",
+					}),
 				},
 			}),
 			q(5386, {	-- Catch of the Day
@@ -739,7 +746,9 @@ maproot(KALIMDOR, DESOLACE, {
 					}),
 					i(55911),	-- Stubborn Legguards
 					--
-					i(49166),	-- Spear of the Kolkar Khan (QI!)
+					i(49166, {	-- Spear of the Kolkar Khan (QI!)
+						description = "To progress this quest, you must talk to & ride Khan Leh'Prah.",
+					}),
 				},
 			}),
 			q(14339, {	-- Delivery Device

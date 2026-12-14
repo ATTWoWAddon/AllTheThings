@@ -819,6 +819,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 	n(COMMON_BOSS_DROPS, {
 		-- #if AFTER LEGION
 		i(139300, {	-- Finely-Tailored Green Holiday Hat
+			timeline = { ADDED_7_0_3 },
 			maps = {
 				909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920,	-- Antorus
 				751, 752, 753, 754, 755, 756,	-- Black Rook Hold
@@ -847,6 +848,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		i(139299, {	-- Finely-Tailored Red Holiday Hat
+			timeline = { ADDED_7_0_3 },
 			maps = {
 				764, 765, 766, 767, 768, 769, 770, 771, 772,	-- Nighthold
 				761, 763,	-- Court of Stars
