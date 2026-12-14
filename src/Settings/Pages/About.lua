@@ -61,7 +61,6 @@ local Links = {
 	{ text = L.CURSEFORGE_BUTTON_LABEL, tooltip = L.CURSEFORGE_BUTTON_TOOLTIP, copypasta = "https://www.curseforge.com/wow/addons/all-the-things" },
 	{ text = L.DISCORD_BUTTON_LABEL, tooltip = L.DISCORD_BUTTON_TOOLTIP, copypasta = "discord.gg/allthethings" },
 	{ text = L.GITHUB_BUTTON_LABEL, tooltip = L.GITHUB_BUTTON_TOOLTIP, copypasta = "https://github.com/ATTWoWAddon/AllTheThings" },
-	{ text = L.MERCH_BUTTON_LABEL, tooltip = L.MERCH_BUTTON_TOOLTIP, copypasta = "designbyhumans.com/shop/allthethings" },
 	{ text = L.PATREON_BUTTON_LABEL, tooltip = L.PATREON_BUTTON_TOOLTIP, copypasta = "patreon.com/allthethings" },
 	{ text = L.TWITCH_BUTTON_LABEL, tooltip = L.TWITCH_BUTTON_TOOLTIP, copypasta = "twitch.tv/crieve" },
 	{ text = L.WAGO_BUTTON_LABEL, tooltip = L.WAGO_BUTTON_TOOLTIP, copypasta = "https://addons.wago.io/addons/allthethings" },
