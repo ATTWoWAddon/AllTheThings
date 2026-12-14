@@ -124,6 +124,8 @@ end
 local RequestLoadQuestByID, ResetQuestName, QuestNameFromID;
 -- Forgets the names read this session, so they're asked for again (see ClearSavedQuestNames)
 local ForgetSessionQuestNames
+-- Returns the name kept for this session, if there is one (see app.GetKnownQuestName)
+local GetSessionQuestName
 local RefreshQuestIDs = {}
 local function QuestAsyncRefreshFunc(t)
 	RefreshQuestIDs[t.questID] = t
@@ -181,6 +183,10 @@ if C_QuestLog_RequestLoadQuestByID and pcall(app.RegisterEvent, app, "QUEST_DATA
 	ForgetSessionQuestNames = function()
 		wipe(QuestNameFromServer)
 		wipe(QuestNameDefault)
+	end
+	GetSessionQuestName = function(questID)
+		-- (false marks a quest the server has no name for)
+		return rawget(QuestNameFromID, questID) or rawget(QuestNameFromServer, questID) or nil
 	end
 
 	-- ATT is hooked into the QUEST_DATA_LOAD_RESULT event, and some addons LOVE to request the existing quest data a bazillion times
@@ -336,6 +342,11 @@ else
 		if SavedQuestNames then SavedQuestNames[questID] = nil end
 		rawset(QuestNameFromID, questID, nil);
 	end
+	GetSessionQuestName = function(questID)
+		local name = rawget(QuestNameFromID, questID)
+		-- (the placeholder of a quest whose name never loaded is no name)
+		if name and not issecretvalue(name) and name ~= "Quest #" .. questID .. "*" then return name end
+	end
 	-- (QuestNameFromID is the locale's QUEST_NAMES table here, so only the saved names get cleared)
 	RequestLoadQuestByID = function(questID, questObjectRef, ...)
 		-- Function not available in this environment. :(
@@ -354,6 +365,16 @@ end
 app.ClearSavedQuestNames = function()
 	if SavedQuestNames then wipe(SavedQuestNames) end
 	if ForgetSessionQuestNames then ForgetSessionQuestNames() end
+end
+
+-- Returns the name of the quest if ATT already has it (from its own data, saved, or kept for this session). It never
+-- asks the game, so nothing is requested from the server however many quests are checked: for code and other addons
+-- which go through many quests that aren't on screen. Reading a quest's name or text does ask, see QuestNameFromID.
+app.GetKnownQuestName = function(questID)
+	questID = tonumber(questID)
+	if not questID then return end
+	local name = (SavedQuestNames and SavedQuestNames[questID]) or GetSessionQuestName(questID)
+	if name and not issecretvalue(name) then return name end
 end
 
 -- Quest Log Info
