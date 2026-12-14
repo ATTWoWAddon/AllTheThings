@@ -2,10 +2,19 @@
 # Set default behavior to automatically normalize line endings.
 ###############################################################################
 * text=auto
+
+# Script, YAML and pattern file line endings
+*.bat text eol=crlf
+*.sh text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.regex text eol=lf
+
 # executable developer tooling
 .githooks/* text eol=lf
 .contrib/db-sync/*.py text eol=lf
-.contrib/db-sync/*.sh text eol=lf
 .contrib/db-sync/*.cmd text eol=crlf
 # lua script
 *.lua       text eol=crlf
@@ -132,18 +141,13 @@ docs export-ignore
 ###############################################################################
 # Root-level files
 ###############################################################################
-/.coderabbit.yaml text eol=lf
 /.editorconfig text eol=lf
 /.gitattributes text eol=lf
 /.gitignore text eol=lf
 /.luarc.json text eol=lf
 /.pkgmeta text eol=lf
-/.pre-commit-config.yaml text eol=lf
 /AllTheThings.toc text eol=lf
 /LICENSE text eol=lf
-"/Link ATT to WoW.bat" text eol=crlf
-"/Link ATT to WoW.sh" text eol=lf
-/_config.yml text eol=lf
 /setup.cfg text eol=lf
 
 # Markdown documentation
@@ -152,13 +156,6 @@ docs export-ignore
 # VS Code workspace configuration
 /.vscode/*.json text eol=lf
 
-# GitHub metadata
-/.github/*.yml text eol=lf
-/.github/ISSUE_TEMPLATE/*.yml text eol=lf
-
-# GitHub Actions workflows
-/.github/workflows/*.yml text eol=lf
-
 # Windows PowerShell 5.1 scripts
 *.ps1 text eol=lf
 # Parser test sources
@@ -166,28 +163,18 @@ docs export-ignore
 # Preserve native third-party and generated C# line endings
 MiniJSON.cs text eol=crlf
 *.Designer.cs text eol=crlf
-# Windows harvester batch scripts
-/.contrib/Harvesters/*.bat text eol=crlf
-/.contrib/Harvesters/DBs/*.bat text eol=crlf
-
 # Contributor tools
-/.contrib/.tools/Lua/*.js text eol=lf
-/.contrib/.tools/Lua/tests/*.cjs text eol=lf
 /.contrib/.tools/Lua/tests/native-objectdb.cs.txt text eol=lf
 /.contrib/.db/shared/objects/ObjectDB/manifest.json text eol=lf
 /.contrib/.tools/Localization/*.py text eol=lf
 /.contrib/.tools/Localization/requirements.txt text eol=lf
-/.contrib/.tools/.wago.update.bat text eol=crlf
 
 # Harvester source files
 "/.contrib/Harvesters/Database Harvester/*.py" text eol=lf
 "/.contrib/Harvesters/Exploration Mapping/*.py" text eol=lf
-"/.contrib/Harvesters/WoWHead Harvester/*.js" text eol=lf
 /.contrib/Harvesters/OpenItems.html text eol=lf
 
 # Database developer tools
-/.contrib/.db/*.bat text eol=crlf
-/.contrib/.db/**/*.bat text eol=crlf
 /.contrib/.db/*.py text eol=lf
 /.contrib/.db/**/*.py text eol=lf
 
@@ -240,9 +227,6 @@ MiniJSON.cs text eol=crlf
 # Normalize Parser input configuration files to LF.
 /.contrib/.db/*.config text eol=lf
 /.contrib/.db/**/*.config text eol=lf
-
-/.contrib/.tools/ItemBonus.regex text eol=lf
-/.contrib/.tools/SpellEffect.regex text eol=lf
 
 # JSON exports and SDK deployment metadata
 "/.contrib/.db/standard/00 - Item DB/itemDB.json" text eol=lf

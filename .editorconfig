@@ -60,6 +60,76 @@ end_of_line = unset
 trim_trailing_whitespace = false
 insert_final_newline = unset
 
+# YAML files (.yaml)
+[*.yaml]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+tab_width = 2
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# YAML files (.yml)
+[*.yml]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+tab_width = 2
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Shell scripts
+[*.sh]
+charset = utf-8
+end_of_line = lf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Windows batch files
+[*.bat]
+charset = utf-8
+end_of_line = crlf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# JavaScript files
+[*.js]
+charset = utf-8
+end_of_line = lf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# CommonJS files
+[*.cjs]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Regular expression files. Preserve pattern whitespace.
+[*.regex]
+charset = utf-8
+end_of_line = lf
+indent_style = unset
+indent_size = unset
+tab_width = unset
+trim_trailing_whitespace = false
+insert_final_newline = true
+
 # Binary assets (BLP, OGG, WAV)
 [assets/**]
 charset = unset
@@ -160,8 +230,8 @@ tab_width = 2
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# Root YAML and package metadata
-[/{.coderabbit.yaml,.pre-commit-config.yaml,_config.yml,.pkgmeta}]
+# Addon package metadata
+[/.pkgmeta]
 charset = utf-8
 end_of_line = lf
 indent_style = space
@@ -174,26 +244,6 @@ insert_final_newline = true
 [/.luarc.json]
 charset = utf-8
 end_of_line = lf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# Root shell scripts
-[/Link ATT to WoW.sh]
-charset = utf-8
-end_of_line = lf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# Root Windows batch script
-[/Link ATT to WoW.bat]
-charset = utf-8
-end_of_line = crlf
 indent_style = tab
 indent_size = 4
 tab_width = 4
@@ -279,35 +329,6 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# GitHub metadata
-[/.github/*.yml]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 2
-tab_width = 2
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-[/.github/ISSUE_TEMPLATE/*.yml]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 2
-tab_width = 2
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# GitHub Actions workflows
-[.github/workflows/*.yml]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 2
-tab_width = 2
-trim_trailing_whitespace = true
-insert_final_newline = true
-
 # GitHub automation scripts
 [/.github/scripts/*.py]
 charset = utf-8
@@ -358,15 +379,6 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-[/.contrib/Harvesters/{*.bat,DBs/*.bat}]
-charset = utf-8
-end_of_line = crlf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
 # DB sync tooling
 [/.contrib/db-sync/*.py]
 charset = utf-8
@@ -377,38 +389,10 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-[/.contrib/db-sync/*.sh]
-charset = utf-8
-end_of_line = lf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# Contributor tools
-[/.contrib/.tools/Lua/*.js]
-charset = utf-8
-end_of_line = lf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
 [/.contrib/.tools/Localization/{*.py,requirements.txt}]
 charset = utf-8
 end_of_line = lf
 indent_style = space
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-[/.contrib/.tools/.wago.update.bat]
-charset = utf-8
-end_of_line = crlf
-indent_style = tab
 indent_size = 4
 tab_width = 4
 trim_trailing_whitespace = true
@@ -424,7 +408,8 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-[/.contrib/Harvesters/{WoWHead Harvester/*.js,OpenItems.html}]
+# Harvester web page
+[/.contrib/Harvesters/OpenItems.html]
 charset = utf-8
 end_of_line = lf
 indent_style = tab
@@ -443,15 +428,6 @@ trim_trailing_whitespace = true
 insert_final_newline = true
 
 # Database developer tools
-[/.contrib/.db/{*.bat,**/*.bat}]
-charset = utf-8
-end_of_line = crlf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
 [/.contrib/.db/{*.py,**/*.py}]
 charset = utf-8
 end_of_line = lf
@@ -618,16 +594,6 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# CSVCleaner compiles each nonblank line as written.
-[/.contrib/.tools/{ItemBonus,SpellEffect}.regex]
-charset = utf-8
-end_of_line = lf
-indent_style = unset
-indent_size = unset
-tab_width = unset
-trim_trailing_whitespace = false
-insert_final_newline = true
-
 # JSON data exports and snapshots
 [/.contrib/{.db/standard/00 - Item DB/{itemDB,questDB}.json,Harvesters/{RAW_classicItemDB,classicItemDB,classicItemIDs}.json}]
 charset = utf-8
@@ -658,8 +624,8 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# ObjectDB reader tests and native fixture
-[/.contrib/.tools/Lua/tests/{*.cjs,native-objectdb.cs.txt}]
+# ObjectDB native test fixture
+[/.contrib/.tools/Lua/tests/native-objectdb.cs.txt]
 charset = utf-8
 end_of_line = lf
 indent_style = space
