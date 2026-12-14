@@ -3892,46 +3892,26 @@ OnInitForPopout = function(self, group)
 		app.Sort(self.data.g, app.SortDefaults.Global)
 	end
 
-	-- Adjust some update/refresh logic if this is a Quest Chain window
+	-- Adjust some update/redraw logic if this is a Quest Chain window
 	if self.isQuestChain then
-		local oldUpdate = self.Update;
-		self.Update = function(self, ...)
-			-- app.PrintDebug("Update.isQuestChain", self.Suffix, ...)
-			local oldQuestAccountWide = app.Settings.AccountWide.Quests;
-			local oldQuestCollection = app.Settings.Collectibles.Quests;
-			app.Settings.Collectibles.Quests = true;
-			app.Settings.AccountWide.Quests = false;
-			local result = oldUpdate(self, ...);
-			app.Settings.Collectibles.Quests = oldQuestCollection;
-			app.Settings.AccountWide.Quests = oldQuestAccountWide;
-			return result;
-		end;
-		local oldRefresh = self.Refresh;
-		self.Refresh = function(self, ...)
-			-- app.PrintDebug("Refresh.isQuestChain", self.Suffix, ...)
-			local oldQuestAccountWide = app.Settings.AccountWide.Quests;
-			local oldQuestCollection = app.Settings.Collectibles.Quests;
-			app.Settings.Collectibles.Quests = true;
-			app.Settings.AccountWide.Quests = false;
-			local result = oldRefresh(self, ...);
-			app.Settings.Collectibles.Quests = oldQuestCollection;
-			app.Settings.AccountWide.Quests = oldQuestAccountWide;
-			return result;
-		end;
-		-- A Redraw reads the state of each row again as well (OnRedrawWindows, a quest or NPC name which loaded...).
-		-- Without the same settings it draws the Account-Wide state of the quests until the next Refresh.
-		local oldRedraw = self.Redraw;
-		self.Redraw = function(self, ...)
-			-- app.PrintDebug("Redraw.isQuestChain", self.Suffix, ...)
-			local oldQuestAccountWide = app.Settings.AccountWide.Quests;
-			local oldQuestCollection = app.Settings.Collectibles.Quests;
-			app.Settings.Collectibles.Quests = true;
-			app.Settings.AccountWide.Quests = false;
-			local result = oldRedraw(self, ...);
-			app.Settings.Collectibles.Quests = oldQuestCollection;
-			app.Settings.AccountWide.Quests = oldQuestAccountWide;
-			return result;
-		end;
+		-- A Quest Chain shows what this character has done, whatever the Account-Wide Quests and Quests settings are.
+		-- The settings are swapped while the window works out its groups (Update) and while it draws its rows (Redraw).
+		-- A Refresh draws its rows through Redraw, so it needs no swap of its own.
+		local function WithQuestChainSettings(method)
+			return function(self, ...)
+				local Settings = app.Settings
+				local oldQuestAccountWide = Settings.AccountWide.Quests;
+				local oldQuestCollection = Settings.Collectibles.Quests;
+				Settings.Collectibles.Quests = true;
+				Settings.AccountWide.Quests = false;
+				local result = method(self, ...);
+				Settings.Collectibles.Quests = oldQuestCollection;
+				Settings.AccountWide.Quests = oldQuestAccountWide;
+				return result;
+			end
+		end
+		self.Update = WithQuestChainSettings(self.Update);
+		self.Redraw = WithQuestChainSettings(self.Redraw);
 		-- Populate the Quest Rewards
 		-- think this causes quest popouts to somehow break...
 		-- app.TryPopulateQuestRewards(group)
