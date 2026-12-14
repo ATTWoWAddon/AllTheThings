@@ -1350,6 +1350,12 @@ app:CreateWindow("Auctions", {
 					description = L.ALL_THE_RECIPES_DESC,
 					SortPriority = 2,
 				}),
+				app.CreateRawText(L.AUCTIONS_UNSOURCED or "Unsourced", {	-- Unsourced
+					Metas = { "Unsourced" },
+					icon = app.asset("WindowIcon_Unsorted"),
+					description = L.AUCTIONS_UNSOURCED_DESC or "Items on the Auction House that have no source in the ATT database yet. If one of them is collectible, please report it to the ATT Discord so it can be sourced.",
+					SortPriority = 3,
+				}),
 				app.CreateRawText(L.TOYS, {	-- Toys
 					Metas = { "Toy", "ToyEventually" },
 					icon = 133015,
@@ -1395,9 +1401,14 @@ app:CreateWindow("Auctions", {
 						local searchResult, key, keys, value
 						for itemID,price in pairs(auctionData) do
 							-- TODO: investigate if this needs to properly handle multiple variants of an item, or if AH data is just bad
-							searchResult = app.SearchForObject("itemID", itemID, "field") or app.CreateItem(itemID)
+							searchResult = app.SearchForObject("itemID", itemID, "field")
+							-- items without any source in the DB get their own category (known reagents stay under Materials)
+							local unsourced = not searchResult and not (AllTheThingsAD.Reagents and AllTheThingsAD.Reagents[itemID])
+							if not searchResult then
+								searchResult = app.CreateItem(itemID)
+							end
 							key = searchResult.key;
-							local __type = searchResult.__type or key;
+							local __type = unsourced and "Unsourced" or searchResult.__type or key;
 							if key == "npcID" and searchResult.itemID then
 								key = "itemID";
 							end
