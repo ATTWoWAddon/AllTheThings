@@ -2,7 +2,7 @@
 param(
 	[Parameter(Mandatory = $true)]
 	[ValidateSet(
-		'runtime-lua', 'lua-tests', 'lua-locales', 'xml', 'documentation', 'text-files',
+		'runtime-lua', 'lua-tests', 'lua-locales', 'xml', 'xml-documentation', 'documentation', 'text-files',
 		'root-metadata', 'root-policy', 'root-scripts', 'editor-and-hooks',
 		'github-yaml', 'github-python', 'powershell', 'parser-test-sources',
 		'csharp-sources',
@@ -37,8 +37,25 @@ $groups = @{
 		Minimum = 1
 	}
 	'xml' = @{
-		Pathspecs = @('Bindings.xml', 'src/Settings/Settings.xml', 'src/UI/Windows/Windows.xml')
+		Pathspecs = @(
+			':(glob)**/*.xml',
+			':(glob)**/*.props',
+			':(glob)**/*.targets',
+			':(glob)**/*.resx',
+			':(glob)**/*.settings',
+			':(glob)**/App.config',
+			':(glob)**/app.config',
+			':(glob)**/*.exe.config',
+			':(glob)**/*.dll.config',
+			':(exclude,literal).contrib/.tools/Csv.xml',
+			':(exclude,literal).contrib/.tools/Database.xml',
+			':(exclude,literal).contrib/.tools/KeraLua.xml'
+		)
 		Required = @('Bindings.xml', 'src/Settings/Settings.xml', 'src/UI/Windows/Windows.xml')
+	}
+	'xml-documentation' = @{
+		Pathspecs = @('.contrib/.tools/Csv.xml', '.contrib/.tools/Database.xml', '.contrib/.tools/KeraLua.xml')
+		Required = @('.contrib/.tools/Csv.xml', '.contrib/.tools/Database.xml', '.contrib/.tools/KeraLua.xml')
 	}
 	'documentation' = @{
 		Pathspecs = @(':(glob)**/*.md')
@@ -296,11 +313,13 @@ $groups = @{
 function Invoke-NativeProcess {
 	param(
 		[Parameter(Mandatory = $true)][string]$FileName,
-		[Parameter(Mandatory = $true)][string[]]$Arguments
+		[Parameter(Mandatory = $true)][string[]]$Arguments,
+		[string]$WorkingDirectory
 	)
 
 	$startInfo = [System.Diagnostics.ProcessStartInfo]::new()
 	$startInfo.FileName = $FileName
+	if ($WorkingDirectory) { $startInfo.WorkingDirectory = $WorkingDirectory }
 	$startInfo.UseShellExecute = $false
 	$startInfo.RedirectStandardOutput = $true
 	$startInfo.RedirectStandardError = $true
@@ -345,6 +364,48 @@ function Get-TrackedPaths {
 	@($sortedPaths)
 }
 
+function Get-XmlDocumentationForCheck {
+	param([Parameter(Mandatory = $true)][string]$Path)
+
+	# XmlReader supplies source positions. Reserializing would hide encoding and line-ending errors.
+	$bytes = [System.IO.File]::ReadAllBytes((Resolve-Path -LiteralPath $Path).ProviderPath)
+	$xml = [System.Text.UTF8Encoding]::new($false, $true).GetString($bytes)
+	if ($xml.StartsWith([char]0xFEFF)) { throw "Expected UTF-8 without a BOM." }
+	$lineStarts = @(0) + @([regex]::Matches($xml, '\r\n?|\n') | ForEach-Object { $_.Index + $_.Length })
+	$reader = [System.Xml.XmlReader]::Create([System.IO.StringReader]::new($xml))
+	$output = [System.Text.StringBuilder]::new()
+	$cursor = 0
+	$codeDepth = -1
+	try {
+		while ($reader.Read()) {
+			if ($reader.NodeType -eq 'Element' -and -not $reader.IsEmptyElement -and
+				$codeDepth -lt 0 -and $reader.Name -cin @('code', 'pre', 'c')) {
+				$codeDepth = $reader.Depth
+			}
+			if ($reader.NodeType -eq 'EndElement' -and $reader.Depth -eq $codeDepth) {
+				$codeDepth = -1
+			}
+
+			$isCData = $reader.NodeType -eq 'CDATA'
+			if (-not $isCData) {
+				if ($codeDepth -lt 0 -and $reader.XmlSpace -ne 'Preserve') { continue }
+				if ($reader.NodeType -notin @('Text', 'Whitespace', 'SignificantWhitespace')) { continue }
+			}
+			$start = $lineStarts[$reader.LineNumber - 1] + $reader.LinePosition - 1
+			$delimiter = if ($isCData) { ']]>' } else { '<' }
+			$end = $xml.IndexOf($delimiter, $start, [StringComparison]::Ordinal)
+			$text = $xml.Substring($start, $end - $start)
+			# Whitespace before an inline tag is part of the protected text too.
+			[void]$output.Append($xml, $cursor, $start - $cursor)
+			[void]$output.Append(($text -replace '[^\r\n]+', 'x'))
+			$cursor = $end
+		}
+		$output.Append($xml, $cursor, $xml.Length - $cursor).ToString()
+	}
+	finally {
+		$reader.Dispose()
+	}
+}
 
 function Assert-TextFilesWithoutBom {
 	param([Parameter(Mandatory = $true)][string[]]$Pathspecs)
@@ -437,6 +498,7 @@ function Write-GroupSummary {
 $fileCount = 0
 $batchCount = 0
 $checkerConfigPath = $null
+$xmlCheckRoot = $null
 try {
 	$definition = $groups[$Group]
 	if ($null -eq $definition) {
@@ -482,6 +544,21 @@ try {
 			[System.Text.UTF8Encoding]::new($false)
 		)
 	}
+	if ($Group -eq 'xml-documentation') {
+		# Check temporary copies at the same relative paths under the repository rules.
+		$xmlCheckRoot = [System.IO.Directory]::CreateTempSubdirectory('att-xml-docs-').FullName
+		Copy-Item -LiteralPath '.editorconfig' -Destination $xmlCheckRoot
+		foreach ($path in $allPaths) {
+			$copy = Join-Path $xmlCheckRoot $path
+			[void][System.IO.Directory]::CreateDirectory([System.IO.Path]::GetDirectoryName($copy))
+			try {
+				[System.IO.File]::WriteAllText($copy, (Get-XmlDocumentationForCheck -Path $path))
+			}
+			catch {
+				throw "Cannot check '$path': $($_.Exception.Message)"
+			}
+		}
+	}
 	$maxArgumentChars = 7000
 	$batches = [System.Collections.Generic.List[object]]::new()
 	$currentBatch = [System.Collections.Generic.List[string]]::new()
@@ -513,7 +590,7 @@ try {
 			$arguments += @('-config', $checkerConfigPath)
 		}
 		$arguments += [string[]]$batches[$index]
-		$result = Invoke-NativeProcess -FileName $checkerPath -Arguments $arguments
+		$result = Invoke-NativeProcess -FileName $checkerPath -Arguments $arguments -WorkingDirectory $xmlCheckRoot
 		if (-not [string]::IsNullOrEmpty($result.Stdout)) { [Console]::Out.Write($result.Stdout) }
 		if (-not [string]::IsNullOrEmpty($result.Stderr)) { [Console]::Error.Write($result.Stderr) }
 		if ($result.ExitCode -ne 0) {
@@ -535,4 +612,9 @@ catch {
 	Write-Host "::error::$($_.Exception.Message)"
 	Write-GroupSummary -Name $Group -FileCount $fileCount -BatchCount $batchCount -Passed $false
 	exit 1
+}
+finally {
+	if ($xmlCheckRoot) {
+		Remove-Item -LiteralPath $xmlCheckRoot -Recurse -Force
+	}
 }

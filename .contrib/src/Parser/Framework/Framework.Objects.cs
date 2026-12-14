@@ -1294,8 +1294,8 @@ namespace ATT
 			{
 				var AllContainerClones = new SortedDictionary<string, List<object>>(AllContainers, StringComparer.InvariantCulture);
 				var builder = new StringBuilder("<Ui xmlns=\"http://www.blizzard.com/wow/ui/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.blizzard.com/wow/ui/..\\FrameXML\\UI.xsd\">");
-				builder.AppendLine().Append("\t<Script file=\"LocalizationDB.lua\"/>");
-				builder.AppendLine().Append("\t<Script file=\"NameDB.lua\"/>");
+				builder.Append("\n  <Script file=\"LocalizationDB.lua\"/>");
+				builder.Append("\n  <Script file=\"NameDB.lua\"/>");
 				var categoryFolder = Path.Combine(directory, "Categories");
 				if (Directory.Exists(categoryFolder)) Directory.Delete(categoryFolder, true);
 				Directory.CreateDirectory(categoryFolder);
@@ -1305,7 +1305,7 @@ namespace ATT
 				{
 					if (containerPair.Value.Count > 0)
 					{
-						builder.AppendLine().Append("\t<Script file=\"Categories/").Append(containerPair.Key).Append(".lua\"/>");
+						builder.Append("\n  <Script file=\"Categories/").Append(containerPair.Key).Append(".lua\"/>");
 					}
 				}
 
@@ -1313,14 +1313,18 @@ namespace ATT
 				string[] extraDatabaseFiles = Config["extra-database-files"];
 				foreach (var filename in extraDatabaseFiles)
 				{
-					builder.AppendLine().Append("\t<")
+					builder.Append("\n  <")
 						.Append(filename.EndsWith(".xml") ? "Include" : "Script")
 						.Append(" file=\"").Append(filename).Append("\"/>");
 				}
 
 				// Now write the Database xml document.
-				builder.AppendLine().AppendLine("</Ui>");
-				WriteIfDifferent(Path.Combine(directory, "Database.xml"), builder.ToString());
+				var xmlPath = Path.Combine(directory, "Database.xml");
+				var xmlBytes = Encoding.UTF8.GetBytes(builder.Append("\n</Ui>\n").ToString());
+				if (!File.Exists(xmlPath) || !File.ReadAllBytes(xmlPath).SequenceEqual(xmlBytes))
+				{
+					File.WriteAllBytes(xmlPath, xmlBytes);
+				}
 
 				// Build all categories
 				ConcurrentDictionary<string, Exporter> categoryBuilders = new ConcurrentDictionary<string, Exporter>();
