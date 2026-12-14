@@ -3822,7 +3822,7 @@ qo(1,{crs={8956,8957,8958},providers={{"i",277958}}}),
 qo(2,{crs={8959,8960,8961},providers={{"i",277959}}})}}),
 q(6605,{coords={
 [1452]={{61,38.4}}},isBreadcrumb=1,lvl=49,nextQuests={4505},qgs={11755},r=1}),
-q(5202,{crs={7114,7118,7120,9862,14522,14523},lvl=49,qss={13140}}),
+q(5202,{lvl=49,qss={13140}}),
 q(8419,{altQuests={8420},c={9},coords={
 [1453]={{28.4,78.2}},
 [1454]={{48.4,45.6}},
@@ -4182,7 +4182,7 @@ n(14522,{c={9},coords={
 [1448]={{36.2,44.6}}},sourceQuests={7625},g={
 i(18687,{cost=1500000})}})}),
 h(-63,{
-i(13140,{b=1,crs={7114,7118,7120,9862},lvl=49}),
+i(13140,{b=1,crs={7114,7118,7120,9862,14522,14523},lvl=49}),
 i(11515,{b=1,description="In order for this to drop by killing mobs, you must have the Cenarion Beacon in your bags.",providers={{"i",11511}}}),
 i(21377,{b=1,crs={7153,7154,7155,7156,7157,7158,9462,9464,14342},description="Drops commonly from all Deadwood furbolgs, and can be turned in to the NPCs named Grazle and Nafien for Timbermaw Hold reputation. Each turn in requires 5 Deadwood Headdress Feathers. Grazle can be found in the southmost part of the zone, in the Emerald Sanctuary. Nafien can be found in the northernmost part of the zone, by the entrance to Timbermaw Hold."}),
 i(11668,{b=1,coords={
