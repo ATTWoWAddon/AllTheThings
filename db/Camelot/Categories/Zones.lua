@@ -5481,7 +5481,7 @@ qo(1,{providers={{"i",285808}}}),
 qo(2,{providers={{"i",285868}}}),
 qo(3,{providers={{"i",279032}}})}}),
 q(98970,{awp=16001,coords={
-[2482]={{68.6,47.6}}},lvl=60,qgs={268044},g={
+[2482]={{68.6,47.6}}},lvl=60,qgs={268044},repeatable=1,g={
 qo(1,{providers={{"i",285808}}}),
 qo(2,{providers={{"i",285868}}}),
 qo(3,{providers={{"i",279031}}}),

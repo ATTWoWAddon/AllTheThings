@@ -2059,6 +2059,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 60,
+				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Eye of Blackhand
 						provider = { "i", 285808 },	-- Eye of Blackhand
