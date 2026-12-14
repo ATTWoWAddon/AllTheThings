@@ -3876,7 +3876,7 @@ q(4462,{coords={
 [1448]={{35.1,59}}},cost={{"i",11516,4}},lvl=48,providers={{"o",174684}},repeatable=1,g={
 i(11952,{b=1,f=55,lvl=45,spellID=15701})}}),
 q(4506,{coords={
-[1448]={{34.2,52.4}}},lvl=49,qgs={9996},r=1,sourceQuests={4504},g={
+[1448]={{34.2,52.4}}},lvl=49,qgs={9996},r=1,sourceQuests={4505},g={
 qo(1,{coords={
 [1448]={{32,66}}},description="When you get back to Winna, the cat stops, and you have to TALK TO THE CAT.",providers={{"i",12565},{"n",10042}}})}}),
 q(2523,{coords={

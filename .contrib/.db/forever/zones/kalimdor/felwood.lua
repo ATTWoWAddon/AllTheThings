@@ -314,7 +314,7 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 				groups = { i(11952) },	-- Night Dragon's Breath
 			}),
 			q(4506, {	-- Corrupted Sabers
-				sourceQuest = 4504,	-- Well of Corruption
+				sourceQuest = 4505,	-- Well of Corruption
 				qg = 9996,	-- Winna Hazzard
 				coord = { 34.2, 52.4, MAP.FELWOOD },
 				races = HORDE_ONLY,
