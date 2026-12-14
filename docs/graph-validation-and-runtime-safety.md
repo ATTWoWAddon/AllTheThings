@@ -2,10 +2,11 @@
 
 **English** · [繁體中文](graph-validation-and-runtime-safety.zh-TW.md)
 
-**Design proposal.** The checks, `/att graph` commands and acceptance
-tests below are still in design. Most links refer to [ATT at `04c4527d33`][baseline].
-The Lua replays use [ATT at `13ce77c928`][replay-revision]. The #2808
-reconstruction uses the reported build (`ae961bd`).
+**Design proposal.** This document describes proposed checks, diagnostic
+commands and acceptance tests. Most source links use [`04c4527d33`][baseline].
+The gear set and World Quests replays in chapter 1 use [`13ce77c928`][replay-revision].
+The [offline Fill audit](#what-the-offline-audit-found) uses later snapshots.
+The #2808 reconstruction in chapter 5 uses the reported build (`ae961bd`).
 
 ## Introduction
 
@@ -26,7 +27,9 @@ when every relationship in the database is correct.
   This guard must work even if the offline check never ran or the
   Game API supplies a new relationship later.
 
-Neither check adds fields or files to the shipped database.
+Maintainers can also [verify the manual Fill stops offline](#formal-verification-of-skipfull)
+against the rules for a particular view. No check needs extra fields or
+files in the shipped database.
 
 ## Table of contents
 
@@ -34,7 +37,7 @@ Neither check adds fields or files to the shipped database.
 | --- | --- |
 | [1. From a graph to a tree](#1-from-a-graph-to-a-tree) | [Cycle classification](#why-att-needs-both-checks) · [Quest data sources](#what-the-game-api-adds) · [Lua replays](#what-the-lua-replays-showed) · [Node identity](#node-identity-edge-type-and-expansion-state) · [Hash limits](#limits-of-the-existing-hash) |
 | [2. Checking a build before export](#2-checking-a-build-before-export) | [Parser checks](#offline-validation-in-the-parser) · [Validation modes](#validation-modes) · [Human review](#how-maintainers-review-a-finding) |
-| [3. Expanding a branch safely](#3-expanding-a-branch-safely) | [Shared paths](#in-game-expansion) · [Guard checks](#check-before-recursive-work) · [Work across frames](#keep-the-limits-across-frames) |
+| [3. Expanding a branch safely](#3-expanding-a-branch-safely) | [Three guards](#what-the-three-fill-guards-cover) · [Verify `skipFull`](#formal-verification-of-skipfull) · [Audit results](#what-the-offline-audit-found) · [Shared paths](#in-game-expansion) · [Guard checks](#check-before-recursive-work) · [Work across frames](#keep-the-limits-across-frames) |
 | [4. Collecting diagnostic data](#4-collecting-diagnostic-data) | [Parser dump](#parser-memory-and-debug-dumps) · [Runtime trace](#in-game-runtime-graph-trace) · [Commands](#getting-a-report) · [Plain text](#plain-text-in-game) · [Export](#copying-and-saving-a-capture) |
 | [5. Investigating a cycle](#5-investigating-a-cycle) | [Matching rules](#matching-dumps-and-traces-offline) · [Delayed reward](#a-reward-that-arrives-two-frames-later) · [Markdown and Mermaid](#offline-reports-in-markdown-and-mermaid) · [Acceptance tests](#rollout-and-acceptance-tests) |
 
@@ -357,14 +360,166 @@ on the current branch. Apply this rule to both kinds of cycle. Stopping
 one branch must leave other branches and future requests free to follow
 the same relationship.
 
+### What the three Fill guards cover
+
+A list can finish loading even when a maintainer forgets to set
+`skipFull`. Either hash check may have stopped the branch. Test the
+flag in isolation offline and keep all three guards enabled in game.
+
+| Guard | Where it stops work | What it can miss |
+| --- | --- | --- |
+| `skipFull` | [At entry][audit-entry], `FillGroups` checks the row and its [direct parent chain][audit-parents]. During traversal, [`SkipFillingGroup`][audit-guards] stops at a flagged row. Existing children can remain visible. | Code must set or preserve the flag on the right row at the right time. A detached copy or a different entry point can lose the protection. |
+| `FillData.Included` | A [new table per Fill][audit-entry] suppresses repeated work across branches for [selected rows that received content][audit-guards]. | A new request starts empty. Some rows, including forced fills, bypass registration. A changed or absent hash cannot match an earlier entry. |
+| Ancestor hash | [`SkipFillingGroup`][audit-guards] walks raw `parent` links and stops at a matching hash on this branch. | It needs an intact parent chain and a stable hash. Both hash checks share the [same failure modes](#limits-of-the-existing-hash), including collisions that hide valid rows. |
+
+For example, [`BuildCost`][audit-header] marks the popout's Cost header.
+The [`COST` filler][audit-purchases] follows purchases on a separate path.
+In [World Quests][audit-quest], the flag stays set while waiting for data,
+clears for one immediate Fill and returns before the API rewards are added.
+Inspecting the final value alone would miss an error in that sequence.
+
+### Formal verification of `skipFull`
+
+**Can any allowed entry still reach a cycle with only the manual stops
+in effect?** A Parser dump supplies relationships. The offline checker
+also needs the view's expansion rules, entry points and the effective
+flag at each step. Keep this information outside the shipped DB.
+
+For a finite model, let `V` contain the expansion states, `E` the possible
+next steps, `R` the entry states and `S` the states where `skipFull` applies.
+A root and a returning reward can have different permitted actions while
+sharing one [node identity](#node-identity-edge-type-and-expansion-state).
+
+```text
+E_open = { (u, v) ∈ E | u ∉ S }
+H      = the part of (V, E_open) reachable from R
+```
+
+Keep stopped rows and their incoming edges. Remove their outgoing steps
+only in the model. **The stops cover every reachable cycle exactly when
+H is acyclic.** With every state as an entry, this checks whether S is a
+directed feedback vertex set. With selected entries, a stop can also
+block the only route into a cycle.
+
+A maintainer specifies which states must stop (`requiredStop`) and which
+must remain reachable and open (`requiredOpen`) for each view and phase.
+Read the actual flags from the rows built by ATT. Deriving the requirements
+from those same flags would let a missing assignment pass unnoticed.
+For a complete model, require all three conditions.
+
+- H is acyclic.
+- Every `requiredStop` state belongs to S.
+- Every `requiredOpen` state is reachable in H and outside S.
+
+```mermaid
+flowchart LR
+    R["Entry"] --> B["B must stay open"]
+    B --> A["A has skipFull"]
+    A -.->|blocked| B
+    B --> C["C"]
+    C --> B
+```
+
+A, B and C originally formed one SCC. Stopping A still leaves
+`R → B → C → B`. Recompute SCCs **after** applying the stops. Report an
+entry path and a cycle for each remaining cyclic component, including
+self-loops. If B must stay open, try stopping C and check every entry
+again. A proposed stop is for human review. Never rewrite the DB or
+disable every occurrence of an item ID.
+
+The checker should distinguish three findings.
+
+- **Coverage gap.** A reachable cycle remains under `skipFull` alone.
+  Replay the path with the other guards enabled.
+- **Rule violation.** A required stop is missing, a required path is
+  blocked or the replay attaches children again at a repeated entity.
+  Check required stops even if another guard would hide the omission.
+- **Unknown.** Missing transitions, unknown flags or interrupted runs
+  prevent a clean result. A new entry needs its own test.
+
+For a passing model, record the longest remaining path length at each
+reachable state. This nonnegative integer decreases on every open step.
+If each action finishes and schedules finite work along modeled edges,
+expansion must end. A finite path could still expand one row too many.
+
+### What the offline audit found
+
+A separate Lua 5.1 and Python prototype tested [`e02283b042`][audit-revision].
+A repeat on [`ae5b0e692d`][audit-repeat] gave the same counts and outcomes.
+The prototype used Kosaraju's algorithm for the SCC check. This proposal
+adds no checker to ATT or CI.
+
+**Manual stops.** All 92 checks passed. The prototype tested 23 header
+and window scenarios in immediate and queued modes. It checked descent
+from the parent and a fresh Fill on a test child below the header.
+Clearing the flag on the test header allowed both paths to proceed.
+Another 46 checks covered changes of state, including popout copies
+and reward loading.
+
+Changing one use of `skipFull` at a time in temporary source copies
+triggered a test failure at all 31 sites, including 24 assignments of
+`true`. A separate scan compared known Fill calls, filler registrations
+and window handlers with a list of expected entries. A text scan can
+miss aliases, indirect calls and new branches inside an existing handler.
+
+An independent transitive closure check agreed with the SCC results
+on 12,288 cases across all 512 directed graphs on three states,
+eight flag combinations and three choices of entry.
+
+**Generated data.** The scan kept each direct item, currency and quest
+occurrence separate in 18 Standard category files. It followed direct
+`g` children and [reverse lookups for `cost`, `qss` and `providers`][audit-index].
+It treated every occurrence as a possible entry. None carried a direct
+`skipFull` flag. Headers created by the UI were tested separately.
+
+| Observation | Result |
+| --- | --- |
+| Data projection | 93,972 rows and 80,567 possible steps. |
+| Cycles left by `skipFull` alone | 71 cyclic SCCs containing 512 rows. None of those rows had `nomerge`. |
+| Replay with all three guards | 1,244 paths, each run immediately and with a FIFO queue. Each mode reached all 1,660 internal edges of those components. |
+| Where Fill stopped | In each mode, 200 paths stopped on returning to the start and 1,044 stopped at an earlier repeated entity. No repeat attachment occurred in 2,488 runs. |
+
+**The 71 components show gaps in manual coverage.** None of the tested
+paths established a runtime-only cycle. The replays ran
+ATT's `FillGroups` and `COST` with simplified classes and simulated game
+inputs. Each replay isolated one path. Other combinations of paths,
+filters, variants and fillers remain untested.
+
+#### Which guard stopped Restored Artifact
+
+The prototype reconstructed the [five steps in #2808](#restored-artifact-in-the-generated-database)
+using the audit revision's [crate][audit-crate], [craftable][audit-iron]
+and [quest][audit-reward]. The root and returning reward both represent
+item 87399. No row on this path set `skipFull`. The test recorded whether
+the reward attached crate 117387 again.
+
+| Hash checks enabled | Change to the reward copy | Crate attached again |
+| --- | --- | --- |
+| Both | None | No |
+| Ancestor only | None | No |
+| `Included` only | None | No |
+| Neither | None | Yes |
+| Neither | Set `skipFull` | No |
+| Both | Set `nomerge` | Yes |
+
+**Either hash check sufficed while the key stayed stable.** Only the
+first row used the unmodified setup. In the last test, the
+[unique counter][audit-counter] gave the reward `itemID87399__1` while
+the root kept `itemID87399` in the immediate run. Both comparisons missed
+the return. The probe measured only the first extra attachment.
+This synthetic case cannot establish unbounded expansion, a runtime-only
+cycle or the player's original event sequence.
+
+If the view requires the original item to expand, the candidate stop is
+the returning reward copy. Applying it to the root would hide the very
+purchase the player opened the list to see.
+
 ### In-game expansion
 
 Keep the [layered breadth-first Fill and window Runner][runner]. Opening
 a window or tooltip must never trigger a database-wide graph scan.
-The existing [`SkipFillingGroup`][skip] checks both `FillData.Included`
-and ancestor hashes. `Included` avoids repeating selected work within
-one Fill. The ancestor check skips further filling when a group's hash
-matches an ancestor.
+Keep the existing checks in place. Use the offline results to decide
+where the addon needs a stronger check before it expands a row.
 
 Consider two paths, `A → B → D` and `A → C → D`. Both occurrences of D
 are valid. If D links back to A, stop that link on each path. The cycle
@@ -373,15 +528,17 @@ to reuse work or suppress duplicate detail.
 
 ### Check before recursive work
 
-Waiting for the next Fill is too late for some operations. The
+All three guards run inside Fill. They cannot prevent a quest header
+from becoming its own child during construction, as in [#2844][quests-pr].
+Some recursive work also happens before the next Fill check. The
 [cost filler][costs] can call [`CreateObject`][clone], which recursively
 copies children. Quest mapping has a [backtrace check][backtrace], but
 the [nested quest builder][nest-quests] attaches groups outside the
 ordinary Fill loop. [`AssignChildren`][assign] follows `g` recursively
 once those links exist.
 
-Give Fill, quest chains and API reward handling one shared guard. Call it
-before cloning, attaching or scheduling each candidate.
+The proposed shared guard would cover Fill, quest chains and API reward
+handling. Check each candidate before cloning, attaching or scheduling it.
 
 1. **Check the request.** Reject stale work and check the depth and work
    limits. Charge for the attempt before allocating a row. Repeat the
@@ -821,9 +978,16 @@ frame 22. The guard kept item 7 as a leaf, as shown in the
 
 ### Rollout and acceptance tests
 
-Start with fixtures for both incidents. Extend the existing guards at
-the earliest unsafe operation, then add offline diagnostics. Review
-conditional findings before enabling any new build failures.
+Keep the current in-game checks. Start with offline fixtures for both
+incidents and a reviewed baseline of the remaining cycles. Compare all
+edges within each component, since a new route can leave the example
+cycle unchanged. In CI, flag new or changed gaps for review and report
+a new, unmodeled entry as unknown. A matching baseline means **no new
+gap**. It does not certify coverage.
+
+Treat a missing required stop, a blocked required path or an observed
+repeat attachment as a separate failure, even on a known cycle. Use the
+first unsafe operation in a reproducer to guide a runtime change.
 
 #### Parser findings and database integrity
 
@@ -834,6 +998,15 @@ conditional findings before enabling any new build failures.
 | A debug build finds a self-loop and stops before addon export | The source files, resolved records and existing `db/` files remain unchanged. The dump preserves the self-loop, shared targets and unrelated nodes. Every edge endpoint resolves to a node. |
 | A confirmed exchange has both Cost and Reward in the source data | The Parser reports the cycle and preserves both edges. The UI shows the returning reward as a leaf. |
 | Run the same successful build with the checker off, with checks only and twice with dumps | Source files and resolved records stay unchanged during checking. Generated Lua file lists and bytes match across all runs. Only the debug runs write a graph file. The two dumps match even with no findings. |
+
+#### Manual Fill stops
+
+| Fixture | Expected result |
+| --- | --- |
+| A is stopped in the [two-loop example](#formal-verification-of-skipfull) | Report `R → B → C → B`. Stopping C clears that cycle while B stays open. Check all other entries again. |
+| Remove the gear set header flag on a test copy | Report the missing stop even if the ancestor hash prevents expansion of the returning member. Test both descent from above and a new Fill below the header. |
+| A World Quest waits for rewards, fills immediately and then updates | The flag blocks Fill while waiting, allows the immediate Fill and blocks the later Fill. Check the reward's own setting separately. |
+| A new view has no expansion model or a reachable flag is unknown | Report incomplete coverage. A Parser dump alone cannot certify the view. |
 
 #### Branch safety and work across frames
 
@@ -871,6 +1044,19 @@ build, ATT revision and view settings with those measurements.
 [quests-pr]: https://github.com/ATTWoWAddon/AllTheThings/pull/2844
 [artifact-issue]: https://github.com/ATTWoWAddon/AllTheThings/issues/2808
 [fill-fix]: https://github.com/ATTWoWAddon/AllTheThings/commit/965831b1313e7fdaebda3fb366a49d52176841f6
+[audit-revision]: https://github.com/ATTWoWAddon/AllTheThings/tree/e02283b04200e4ee12a847668aa1625465364453
+[audit-repeat]: https://github.com/ATTWoWAddon/AllTheThings/tree/ae5b0e692d04816d7be635cf0ec7bdc0f8b4785a
+[audit-entry]: https://github.com/ATTWoWAddon/AllTheThings/blob/e02283b04200e4ee12a847668aa1625465364453/src/Modules/Fill.lua#L673-L690
+[audit-parents]: https://github.com/ATTWoWAddon/AllTheThings/blob/e02283b04200e4ee12a847668aa1625465364453/src/base.lua#L246-L252
+[audit-guards]: https://github.com/ATTWoWAddon/AllTheThings/blob/e02283b04200e4ee12a847668aa1625465364453/src/Modules/Fill.lua#L509-L545
+[audit-header]: https://github.com/ATTWoWAddon/AllTheThings/blob/e02283b04200e4ee12a847668aa1625465364453/src/Modules/Costs.lua#L1086-L1104
+[audit-purchases]: https://github.com/ATTWoWAddon/AllTheThings/blob/e02283b04200e4ee12a847668aa1625465364453/src/Modules/Costs.lua#L1257-L1306
+[audit-quest]: https://github.com/ATTWoWAddon/AllTheThings/blob/e02283b04200e4ee12a847668aa1625465364453/src/Classes/Quests.lua#L3428-L3442
+[audit-index]: https://github.com/ATTWoWAddon/AllTheThings/blob/e02283b04200e4ee12a847668aa1625465364453/src/Cache.lua#L809-L890
+[audit-crate]: https://github.com/ATTWoWAddon/AllTheThings/blob/e02283b04200e4ee12a847668aa1625465364453/db/Standard/Categories/Professions.lua#L601-L602
+[audit-iron]: https://github.com/ATTWoWAddon/AllTheThings/blob/e02283b04200e4ee12a847668aa1625465364453/db/Standard/Categories/Craftables.lua#L5995
+[audit-reward]: https://github.com/ATTWoWAddon/AllTheThings/blob/e02283b04200e4ee12a847668aa1625465364453/db/Standard/Categories/Professions.lua#L512-L515
+[audit-counter]: https://github.com/ATTWoWAddon/AllTheThings/blob/e02283b04200e4ee12a847668aa1625465364453/src/Classes/base.lua#L121-L125
 [replay-revision]: https://github.com/ATTWoWAddon/AllTheThings/tree/13ce77c928fff2db0abffe2de117bd15bdab00af
 [popout-event]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/UI/Window%20Definitions.lua#L3849-L3878
 [gear-sets]: https://github.com/ATTWoWAddon/AllTheThings/blob/13ce77c928fff2db0abffe2de117bd15bdab00af/src/Classes/Gear%20Sets.lua#L118-L179
