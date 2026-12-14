@@ -327,6 +327,18 @@ instanceroot(2994, {	-- Alcaz Prison
 			i(287025, {	-- Enchantresses' Spire
 				cr = 255373,	-- Strashaz Enchantress
 			}),
+			i(287026, {	-- Escape Plan
+				crs = {
+					255262,	-- Alcaz Chaplain
+					255267,	-- Slavering Hound
+					255271,	-- Defias Truthfinder
+					255276,	-- Defias Mercenary
+					255309,	-- Defias Bounty Hunter
+					255373,	-- Strashaz Enchantress
+					255377,	-- Alcaz Jailer
+					255995,	-- Strashaz Soldier
+				},
+			}),
 			i(287023, {	-- Iron-Wrought Cuffs
 				crs = {
 					255262,	-- Alcaz Chaplain

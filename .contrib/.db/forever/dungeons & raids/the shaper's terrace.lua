@@ -117,6 +117,40 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			}),
 		}),
 		n(ZONE_DROPS, {
+			i(287042, {	-- Pauldrons of the Stone Guardian
+				crs = {
+					253214,	-- Ravasaur Hunter
+					253215,	-- Ravasaur Matriarch
+					261786,	-- Ironhide Ravasaur
+					261898,	-- Ravasaur Juvenile
+					261934,	-- Ravasaur Stalker
+					262684,	-- Seeping Slime
+					262689,	-- Ravasaur Juvenile
+					262696,	-- Ravasaur Juvenile
+				},
+			}),
+			i(287044, {	-- Predator's Shroud
+				crs = {
+					253214,	-- Ravasaur Hunter
+					253215,	-- Ravasaur Matriarch
+					261749,	-- Devilsaur
+					261786,	-- Ironhide Ravasaur
+					262117,	-- Stegodon Young
+					262682,	-- Creeping Sludge
+					262685,	-- Ravasaur Trapper
+					262689,	-- Ravasaur Juvenile
+					262696,	-- Ravasaur Juvenile
+				},
+			}),
+			i(287046, {	-- Pylon Poker
+				crs = {
+					261785,	-- Plated Stegodon
+					261786,	-- Ironhide Ravasaur
+					261934,	-- Ravasaur Stalker
+					262689,	-- Ravasaur Juvenile
+					262696,	-- Ravasaur Juvenile
+				},
+			}),
 			i(250183, {	-- Recipe: Prehistoric Pulled Raptor
 				crs = {
 					253214,	-- Ravasaur Hunter
