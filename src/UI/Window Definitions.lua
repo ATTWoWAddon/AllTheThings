@@ -647,11 +647,18 @@ app.AddEventHandler("OnRefreshComplete", function()
 end, true)
 
 -- Expand / Collapse Functions
-local HeaderSkipKeys = {
-	[app.HeaderConstants.ZONE_DROPS] = true,
-	[app.HeaderConstants.COMMON_BOSS_DROPS] = true,
-	[app.HeaderConstants.HOLIDAYS] = true,
+-- Headers which stay collapsed when a list expands, unless their own setting says to expand them too
+local HeaderSkipSettings = {
+	[app.HeaderConstants.ZONE_DROPS] = "Expand:ZoneDrops",
+	[app.HeaderConstants.COMMON_BOSS_DROPS] = "Expand:CommonBossDrops",
+	[app.HeaderConstants.HOLIDAYS] = "Expand:Holidays",
 };
+local HeaderSkipKeys = {};
+local function UpdateHeaderSkipKeys()
+	for headerID,setting in pairs(HeaderSkipSettings) do
+		HeaderSkipKeys[headerID] = not app.Settings:GetTooltipSetting(setting) or nil
+	end
+end
 local ObjectSkipKeys = {
 	[375368] = true,	-- Creation Catalyst Console
 	[382621] = true,	-- Revival Catalyst Console
@@ -708,11 +715,15 @@ app.AddEventHandler("Settings.OnSet", function(container,key,val)
 	if key == "Expand:Difficulty" then
 		ShouldSkipAutoExpandForKey.difficultyID = val and ShouldSkipAutoExpandForKey.def_difficultyID or nil
 	elseif key == "Expand:MiniList" then
+		DoExpansion = val
 		ShouldSkipAutoExpandForKey.headerID = val and ShouldSkipAutoExpandForKey.def_headerID or nil
 		ShouldSkipAutoExpandForKey.objectID = val and ShouldSkipAutoExpandForKey.def_objectID or nil
+	elseif key == "Expand:ZoneDrops" or key == "Expand:CommonBossDrops" or key == "Expand:Holidays" then
+		UpdateHeaderSkipKeys()
 	end
 end)
 app.AddEventHandler("OnLoad", function()
+	UpdateHeaderSkipKeys()
 	local doDiffExpand = app.Settings:GetTooltipSetting("Expand:Difficulty")
 	ShouldSkipAutoExpandForKey.difficultyID = doDiffExpand and ShouldSkipAutoExpandForKey.def_difficultyID or nil
 
