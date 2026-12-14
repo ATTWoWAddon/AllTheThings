@@ -3489,6 +3489,7 @@ i(11742,{b=1,f=113})}}),
 e(383,{npcID=9499,g={
 r(23078,{itemID=18653,requireSkill=20222,skillID=2506}),
 s(4544,12791,{b=1,f=20,lvl=22,spellID=248260}),
+i(11602,{description="Pickpocketed from Plugger Spazzring.",spellID=15276}),
 s(4546,12793,{b=1,f=5,loc=42,lvl=22}),
 i(151410,{awp=70300,b=1,f=52,lvl=22})}}),
 n(28067,{awp=20403,description="Speak to him until he passes out, a Mug will appear on the ground",g={
@@ -7683,6 +7684,16 @@ i(29279,{b=1,f=52,minReputation={967,42000},u=2}),
 i(29283,{b=1,f=52,minReputation={967,42000},u=2})}})}}),
 flt(56,{
 i(21882,{description="Drops from Undead creatures in Karazhan."})}),
+h(-56,{
+o(181845,{type="AsGenericObjectContainer",g={
+o(181845,{type="AsSubGenericObject"}),
+o(181846,{type="AsSubGenericObject"}),
+o(181847,{type="AsSubGenericObject"}),
+o(181848,{type="AsSubGenericObject"}),
+i(23857,{f=55,spellID=30562}),
+i(23862,{f=55,spellID=30550}),
+i(23864,{f=55,spellID=30567}),
+i(23865,{f=55,spellID=30557})}})}),
 h(-58,{
 n(16388,{description="This vendor is located in the Livery Stables, but will only serve characters that are at least Honoured with The Violet Eye.",minReputation={967,9000},g={
 r(38479,{b=1,itemID=31395,requireSkill=164,skillID=2476}),
@@ -22445,7 +22456,11 @@ s(44724,86849,{f=7,loc=43,lvl=35}),
 s(44723,86848,{f=7,loc=43,lvl=35}),
 s(44716,86841,{f=4,loc=43,lvl=35}),
 s(44718,86843,{f=5,loc=43,lvl=35}),
-i(86772,{b=1,f=53,lvl=35,spellID=126599})}})}}),
+i(86772,{b=1,f=53,lvl=35,spellID=126599}),
+i(86771,{b=1,f=53,lvl=35,spellID=126599}),
+i(86774,{b=1,f=53,lvl=35,spellID=126606}),
+i(86773,{b=1,f=53,lvl=35,spellID=126605}),
+i(86775,{b=1,f=53,lvl=35,spellID=126597})}})}}),
 e(691,{coords={
 [379]={{53.53,65.26}}},isRaid=1,isWeekly=1,maps={380,381,382,383,384,385,386,387,434},npcID=60491,questID=32099,g={
 ach(6480,{

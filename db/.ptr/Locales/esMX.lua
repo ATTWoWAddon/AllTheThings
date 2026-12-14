@@ -2097,6 +2097,7 @@ localize(ObjectNames, {
 	[373439] = "Banco de peces con aletas",
 	[373460] = "Red feérica",
 	[373473] = "Alijo fugal",
+	[373505] = "Reliquia de focalización",
 	[373543] = "Bóveda de la Biblioteca",
 	[373561] = "Protobóveda olvidada",
 	[373562] = "Concordancia sensitiva",
