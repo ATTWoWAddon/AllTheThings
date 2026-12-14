@@ -293,7 +293,7 @@ local function BuildMacroBody(mapID)
 	-- the other NPCs ATT lists in the zone whose names are already cached (looking up every NPC would be too slow)
 	local knownNames = {};
 	for id in pairs(others) do
-		local name = rawget(NPCNameFromID, id);
+		local name = app.GetKnownNPCName(id);
 		if name and not IsRetrievingData(name) then tinsert(knownNames, name); end
 	end
 	local seenNames = GetSeenNames(mapID);

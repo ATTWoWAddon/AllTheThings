@@ -82,14 +82,16 @@ end
 -- instead of waiting on the server again (it only answers a few requests a frame). They're kept for one client
 -- locale and game version (QuestNamesVersion): a new patch can rename quests, so it starts over then.
 -- The settings can clear them (app.ClearSavedQuestNames).
+-- A saved name is read straight from this table and not copied into the session's name tables: with tens of thousands
+-- of quests, a second table entry per name adds up.
 local SavedQuestNames
 local issecretvalue = app.WOWAPI.issecretvalue
+-- Returns true when the name is saved, so the caller doesn't need to keep it as well
 local function SaveQuestName(questID, name)
 	-- never save a secret name: check that first, before the name is compared or stored anywhere
 	if not SavedQuestNames or issecretvalue(name) or type(name) ~= "string" or name == "" then return end
-	if SavedQuestNames[questID] ~= name then
-		SavedQuestNames[questID] = name
-	end
+	SavedQuestNames[questID] = name
+	return true
 end
 app.AddEventHandler("OnSavedVariablesAvailable", function()
 	local savedData = app.LocalizeGlobalIfAllowed("AllTheThingsAD", true)
@@ -110,8 +112,8 @@ app.GetSavedQuestNamesSize = function()
 	if SavedQuestNames then
 		for _,name in pairs(SavedQuestNames) do
 			count = count + 1
-			-- (a rough guess per table entry on top of the string itself)
-			bytes = bytes + 40 + #name
+			-- (a rough guess for the table entry and the string's header, on top of its text)
+			bytes = bytes + 80 + #name
 		end
 	end
 	return count, bytes / 1024
@@ -148,17 +150,13 @@ if C_QuestLog_RequestLoadQuestByID and pcall(app.RegisterEvent, app, "QUEST_DATA
 
 		local name = GetTitleForQuestID(id);
 		if not IsRetrieving(name) then
-			t[id] = name
-			SaveQuestName(id, name)
+			if not SaveQuestName(id, name) then t[id] = name end
 			return name
 		end
 
 		-- a name saved in an earlier session needs no request
 		name = SavedQuestNames and SavedQuestNames[id]
-		if name then
-			t[id] = name
-			return name
-		end
+		if name then return name end
 
 		RequestLoadQuestByID(id)
 	end});
@@ -170,9 +168,13 @@ if C_QuestLog_RequestLoadQuestByID and pcall(app.RegisterEvent, app, "QUEST_DATA
 		return name;
 	end});
 	QuestNameFromID = setmetatable(L.QUEST_NAMES, { __index = function(t, id)
+		-- saved names come first: they aren't kept in QuestNameFromServer, which would ask the game each time
+		local name = SavedQuestNames and SavedQuestNames[id]
+		if name then return name end
 		return QuestNameFromServer[id] or QuestNameDefault[id]
 	end});
 	ResetQuestName = function(questID)
+		if SavedQuestNames then SavedQuestNames[questID] = nil end
 		QuestNameFromServer[questID] = nil
 		QuestNameDefault[questID] = nil
 	end
@@ -310,14 +312,11 @@ else
 		return 0;
 	end });
 	QuestNameFromID = setmetatable(L.QUEST_NAMES, { __index = function(t, questID)
-		local title = GetTitleForQuestID(questID);
+		-- a saved name needs no request or retries
+		local title = SavedQuestNames and SavedQuestNames[questID]
+		if title then return title end
+		title = GetTitleForQuestID(questID);
 		if IsRetrieving(title) then
-			-- a name saved in an earlier session needs no retries
-			title = SavedQuestNames and SavedQuestNames[questID]
-			if title then
-				rawset(t, questID, title);
-				return title;
-			end
 			local retries = QuestRetries[questID];
 			if retries > 120 then
 				title = "Quest #" .. questID .. "*";
@@ -329,12 +328,12 @@ else
 			end
 		else
 			rawset(QuestRetries, questID, nil);
-			rawset(t, questID, title);
-			SaveQuestName(questID, title)
+			if not SaveQuestName(questID, title) then rawset(t, questID, title); end
 			return title;
 		end
 	end });
 	ResetQuestName = function(questID)
+		if SavedQuestNames then SavedQuestNames[questID] = nil end
 		rawset(QuestNameFromID, questID, nil);
 	end
 	-- (QuestNameFromID is the locale's QUEST_NAMES table here, so only the saved names get cleared)
