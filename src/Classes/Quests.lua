@@ -1107,7 +1107,7 @@ end
 -- CRITERIA_UPDATE (distance travelled, ...) asks for one about every second. Sweeps are kept this many seconds apart:
 -- triggers inside the cooldown fold into one sweep at its end, so every change is still found, a little later
 -- (see CallbackThrottled: the first sweep comes 1 second after a trigger, or when combat ends).
-local SWEEP_COOLDOWN = 5
+local SWEEP_COOLDOWN = 3
 local CallbackThrottled = app.CallbackHandlers.CallbackThrottled
 local RefreshAllQuestInfo = function()
 	app:UnregisterEvent("CRITERIA_UPDATE");
