@@ -41,6 +41,7 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 			i(250340),	-- Lesser Mageblood Elixir
 			i(250945),	-- Lesser Mender's Potion
 			i(250933),	-- Lesser Spellblasting Potion
+			i(241650),	-- Major Discolored Healing Potion
 			i(250943),	-- Major Frenzy Potion
 			i(250949),	-- Major Mender's Potion
 			i(250937),	-- Major Spellblasting Potion
@@ -841,6 +842,11 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 			i(279952),	-- Molten Foundry
 			i(279948),	-- Rock Garden
 		}),
+	}),
+	prof(SKINNING, {
+		i(279979),	-- Camp Chair
+		i(279969),	-- Field Guide
+		i(279938),	-- Trapper's Workbench
 	}),
 	prof(TAILORING, {
 		n(ARMOR, {

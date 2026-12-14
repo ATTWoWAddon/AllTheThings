@@ -1626,7 +1626,6 @@ i(8147),	-- Tiny Copper Key
 i(8148),	-- Tiny Silver Key
 i(8151),	-- Flask of Mojo
 i(8164),	-- Test Stationery
-i(8195),	-- Nightscape Cloak
 i(8243),	-- Scooby Snack
 i(8383),	-- Plain Letter
 i(8425),	-- Parrot Droppings
@@ -1727,7 +1726,6 @@ i(8823),	-- Tome of Fire Blast IV
 i(8824),	-- Tome of Fireball VI
 i(8825),	-- Tome of Frost Ward III
 i(8826),	-- Tome of Arcane Missiles IV
-i(8827),	-- Draught of Water Walking
 i(8828),	-- Tome of Frostbolt VI
 i(8829),	-- Tome of Cone of Cold II
 i(8830),	-- Tome of Scorch III
@@ -6155,7 +6153,6 @@ i(241195),	-- Formula: Enchant 2H Weapon - Grand Arcanist
 i(241201),	-- Formula: Enchant Weapon - Grand Sorcerer
 i(241233),	-- [DNT] Super Strong Lockbox
 i(241613),	-- No Longer Used
-i(241650),	-- Major Discolored Healing Potion
 i(241651),	-- Recipe: Major Discolored Healing Potion
 i(241652),	-- Discolored Beast Heart
 i(241655),	-- Mishandled Healing Potion
@@ -6947,9 +6944,6 @@ i(279466),	-- Monster Waist (DNT)
 i(279467),	-- Monster Legs (DNT)
 i(279468),	-- Monster Feet (DNT)
 i(279470),	-- Monster Hand (DNT)
-i(279938),	-- Trapper's Workbench
-i(279969),	-- Field Guide
-i(279979),	-- Camp Chair
 i(280179),	-- Shipping Label
 i(280180),	-- Shipping Label
 i(280317),	-- Frying Pan

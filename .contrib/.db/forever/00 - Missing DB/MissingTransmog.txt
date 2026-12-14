@@ -355,7 +355,6 @@ s(159071)/i(7951),	-- Hands of Thero-shan
 s(159072)/i(7952),	-- Boots of Thero-shan
 s(159073)/i(7953),	-- Mask of Thero-shan
 s(159083)/i(7996),	-- Worn Fishing Hat
-s(159171)/i(8195),	-- Nightscape Cloak
 s(159293)/i(9042),	--
 s(159294)/i(9239),	--
 s(159307)/i(9376),	--

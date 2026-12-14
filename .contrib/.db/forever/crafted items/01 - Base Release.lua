@@ -12,6 +12,7 @@ root(ROOTS.Craftables, {
 			i(9197),	-- Draught of Dream Vision
 			i(18294),	-- Draught of Greater Water Breathing
 			i(5996),	-- Draught of Water Breathing
+			i(8827),	-- Draught of Water Walking
 			i(12190),	-- Dreamless Sleep Potion
 			i(8949),	-- Elixir of Agility
 			i(13453),	-- Elixir of Brute Force
@@ -1338,6 +1339,7 @@ root(ROOTS.Craftables, {
 				i(5965),	-- Guardian Cloak
 				i(7276),	-- Handstitched Leather Cloak
 				i(3719),	-- Hillman's Cloak
+				i(8195),	-- Nightscape Cloak
 				i(15138),	-- Onyxia Scale Cloak
 				i(8215),	-- Wild Leather Cloak
 			}),

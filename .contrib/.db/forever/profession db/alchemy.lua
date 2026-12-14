@@ -176,6 +176,8 @@ i(284871, 1317279);	-- Transmute: Legionite
 i(18257, 22732);	-- Major Rejuvenation Potion
 --[[
 --- UNKNOWN ---
+r(11447),	-- Draught of Water Walking
+i(288206),	-- Recipe: Draught of Water Walking
 r(2365),	-- Draught of Tongues
 i(2556),	-- TODO: Item name not known yet.
 r(17632),	-- Alchemist's Stone
