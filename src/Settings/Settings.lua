@@ -330,6 +330,7 @@ local GeneralSettingsBase = {
 		["Skip:AutoRefresh"] = false,
 		["Show:CompletedGroups"] = false,
 		["Show:CollectedThings"] = false,
+		["Show:Bounties"] = true,
 		["Show:OnlyActiveEvents"] = true,
 		["Show:PetBattles"] = true,
 		["Show:Skyriding"] = true,

@@ -42,6 +42,8 @@ local PauseCheck
 local PauseRestoresFilters, InsideUnboundItem
 local RecursiveGroupRequirementsFilter, GroupFilter, GroupVisibilityFilter, ThingVisibilityFilter, TrackableFilter
 local WipeFilterCache
+-- Whether Bounties are listed (the Show Bounties setting)
+local ShowBounties
 local FilterSet, FilterGet, Filters_ItemUnbound, ItemUnboundSetting
 --- @type function,function,function,function
 local SetGroupVisibility, SetThingVisibility, BaseSetGroupVisibility, BaseSetThingVisibility
@@ -98,12 +100,12 @@ end
 -- A Bounty (isBounty) is listed like an Objective: it shows (and keeps what it is inside of in the list) without
 -- counting toward any total, so players can find it and report what it drops
 local function Visibility_Bounty_Group(group)
-	if group.isBounty then
+	if ShowBounties and group.isBounty then
 		return (not group.saved or GroupVisibilityFilter(group)) and 2 or nil
 	end
 end
 local function Visibility_Bounty_Thing(group)
-	if group.isBounty then
+	if ShowBounties and group.isBounty then
 		return (not group.saved or ThingVisibilityFilter(group)) and 2 or nil
 	end
 end
@@ -161,6 +163,7 @@ local function CacheFilterFunctions()
 	GroupFilter = app.GroupFilter
 	GroupVisibilityFilter, ThingVisibilityFilter = app.GroupVisibilityFilter, app.CollectedItemVisibilityFilter
 	TrackableFilter = app.ShowTrackableThings
+	ShowBounties = app.Settings:Get("Show:Bounties")
 	DefaultGroupVisibility, DefaultThingVisibility = app.DefaultGroupFilter(), app.DefaultThingFilter()
 	-- app.PrintDebug("CacheFilterFunctions","DG",DefaultGroupVisibility,"DT",DefaultThingVisibility)
 	-- app.PrintDebug("ItemUnboundSetting",ItemUnboundSetting)
