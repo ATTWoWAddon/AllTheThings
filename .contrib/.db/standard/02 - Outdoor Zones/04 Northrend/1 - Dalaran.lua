@@ -845,6 +845,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							},
 							coord = { 63.6, 12.0, NORTHREND_THE_UNDERBELLY },
 							repeatable = true,
+							qi = 46005,	-- Sealed Vial of Poison (PQI!)
 						}),
 					}),
 					n(VENDORS, {
@@ -1893,6 +1894,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29156,	-- Archmage Celindra
 					coord = { 56.3, 46.7, NORTHREND_DALARAN },
 					maps = { CRYSTALSONG_FOREST },
+					groups = {
+						objective(1, {	-- 0/1 Teleport to Violet Stand Crystal used
+							provider = { "o", 191229 },	-- Teleport to Violet Stand Crystal
+							coord = { 56.1, 46.8, NORTHREND_DALARAN },
+						}),
+						objective(2, {	-- 0/1 Teleport to Dalaran Crystal used
+							provider = { "o", 191230 },	-- Teleport to Dalaran Crystal
+							coord = { 15.8, 42.6, CRYSTALSONG_FOREST },
+						}),
+					},
 				}),
 				applyclassicphase(WRATH_PHASE_FOUR, q(24589, {	-- Lord Jaraxxus Must Die!
 					qg = 20735,	-- Archmage Lan'dalock
@@ -2509,6 +2520,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
+					qi = 39740,	-- Kirin Tor Signet (PQI!)
 				}),
 				q(12791, {	-- The Magical Kingdom of Dalaran (H)
 					qgs = {
@@ -2525,11 +2537,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					races = HORDE_ONLY,
 					isBreadcrumb = true,
+					qi = 39740,	-- Kirin Tor Signet (PQI!)
 				}),
 				q(12796, {	-- The Magical Kingdom of Dalaran (Zul'Drak)
 					qg = 29169,	-- Magister Teronus III
 					coord = { 40.6, 66.9, ZULDRAK },
 					isBreadcrumb = true,
+					qi = 39740,	-- Kirin Tor Signet (PQI!)
 				}),
 				q(39210, {	-- The Magical Kingdom of Dalaran (Adventure Guide)
 					description = "Can be acquired through the Adventure Guide.",
@@ -2686,6 +2700,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					provider = { "i", 47246 },	-- Writ of Merit
 					timeline = { ADDED_3_2_0, REMOVED_3_2_2 },	-- This was a one-time ever quest sent out to JCs during 3.2.0 when they changed Dragon's Eyes.
 					requireSkill = JEWELCRAFTING,
+					qi = 47247,	-- Writ of Merit (PQI!)
 				}),
 				applyclassicphase(WRATH_PHASE_FOUR, q(24588, {	-- XT-002 Deconstructor Must Die!
 					qg = 20735,	-- Archmage Lan'dalock
