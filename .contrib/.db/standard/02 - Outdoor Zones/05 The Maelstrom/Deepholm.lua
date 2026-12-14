@@ -166,6 +166,12 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 					q(31973, {	-- Bordin Steadyfist
 						sourceAchievement = 7525,	-- Taming Cataclysm
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Bordin Steadyfist
+								provider = { "n", 66815 },	-- Bordin Steadyfist <Master Pet Tamer>
+								coord = { 49.8, 57.0, DEEPHOLM },
+							}),
+						},
 					}),
 				},
 			}),
@@ -201,6 +207,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				coord = { 66.3, 20.7, DEEPHOLM },
 				modelScale = 4,
 				lvl = 82,
+				qi = 60504,	-- Painite Chunk (PQI!)
 				groups = {
 					i(61427),	-- Gyreworm Waistguard
 					i(61428),	-- Helm of the Wormslayer
@@ -696,6 +703,10 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				races = ALLIANCE_ONLY,
 				lvl = 82,
 				groups = {
+					objective(4, {	-- 0/1 Haethen Kaul slain
+						provider = { "n", 44835 },	-- Haethen Kaul
+						coord = { 39.8, 62.2, DEEPHOLM },
+					}),
 					i(61445),	-- Helm of Silenced Blathering
 					i(61446),	-- Kaulslayer Grips
 					i(61447),	-- Wardfire Shoulders
@@ -710,6 +721,10 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				races = HORDE_ONLY,
 				lvl = 82,
 				groups = {
+					objective(4, {	-- 0/1 Haethen Kaul slain
+						provider = { "n", 44835 },	-- Haethen Kaul
+						coord = { 39.8, 62.2, DEEPHOLM },
+					}),
 					i(61444),	-- Bondshatter Shoulders
 					i(61443),	-- Silencer's Gauntlets
 					i(61442),	-- Tonguecarver Greathelm
@@ -885,6 +900,9 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				coord = { 46.1, 45.8, DEEPHOLM },
 				lvl = 82,
 				groups = {
+					objective(1, {	-- 0/1 Seek Peace with Boden the Imposing
+						provider = { "i", 58177 },	-- Earthen Ring Proclamation
+					}),
 					i(61434),	-- Firm Grips
 					i(61433),	-- Insignia of Diplomacy
 					i(61435),	-- Trustworthy Cowl
@@ -922,6 +940,13 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				qg = 42899,	-- Quartz Stonetender
 				coord = { 56.5, 41.0, DEEPHOLM },
 				lvl = 82,
+				qi = 58254,	-- Delicate Chain Smasher (PQI!)
+				groups = {
+					objective(1, {	-- 0/6 Quartz Rocklings released
+						provider = { "n", 42900 },	-- Quartz Rockling
+						coord = { 60.8, 42.2, DEEPHOLM },
+					}),
+				},
 			}),
 			q(26710, {	-- Lost In The Deeps
 				sourceQuest = 26709,	-- The Stone Throne
@@ -931,6 +956,10 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				isDaily = true,
 				lvl = 82,
 				groups = {
+					objective(1, {	-- 0/1 Pebble brought to safety
+						provider = { "n", 49956 },	-- Pebble
+						coord = { 63.0, 20.8, DEEPHOLM },
+					}),
 					ach(5449, {	-- Rock Lover
 						i(60869),	-- Pebble (PET!)
 					}),
@@ -1021,6 +1050,11 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				qg = 42730,	-- Earthcaller Torunscar
 				coord = { 46.1, 45.7, DEEPHOLM },
 				lvl = 82,
+				groups = {
+					objective(1, {	-- 0/3 Servants of Therazane brought down
+						provider = { "i", 58169 },	-- Elementium Grapple Line
+					}),
+				},
 			}),
 			q(26250, {	-- On Second Thought, Take One Prisoner
 				sourceQuest = 26248,	-- All Our Friends Are Dead
@@ -1165,6 +1199,13 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				coord = { 39.9, 19.4, DEEPHOLM },
 				lvl = 82,
 				groups = {
+					objective(1, {	-- 0/1 Pale Resonating Crystal struck
+						provider = { "i", 60266 },	-- Stonework Mallet
+					}),
+					objective(2, {	-- 0/1 Aeosera defeated
+						provider = { "n", 43641 },	-- Aeosera <Stone Dragon Broodmother>
+						coord = { 32.6, 24.6, DEEPHOLM },
+					}),
 					i(61420),	-- Dragonsaw Boneblade
 					i(61419),	-- Stonescale Robes
 					i(61418),	-- Terrath's Rocky Spaulders
@@ -1209,6 +1250,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				qg = 43169,	-- Clay Mudaxle
 				coord = { 24.7, 62.2, DEEPHOLM },
 				lvl = 82,
+				qi = 60831,	-- Catapult Parts (PQI!)
 			}),
 			q(26501, {	-- Sealing the Way
 				sourceQuest = 26499,	-- Stonefather's Boon
@@ -1341,6 +1383,11 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				qg = 43071,	-- Crag Rockcrusher
 				coord = { 27.9, 68.8, DEEPHOLM },
 				lvl = 82,
+				groups = {
+					objective(1, {	-- 0/12 Stonefather's Boon granted
+						provider = { "i", 58884 },	-- Stonefather's Banner
+					}),
+				},
 			}),
 			q(26413, {	-- Take Him to the Earthcaller
 				sourceQuest = 26411,	-- Apply and Flash Dry
@@ -1539,6 +1586,13 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				isDaily = true,
 				lvl = 82,
 				groups = {
+					objective(1, {	-- 0/1 Pale Resonating Crystal struck
+						provider = { "i", 60266 },	-- Stonework Mallet
+					}),
+					objective(2, {	-- 0/1 Aeosera defeated
+						provider = { "n", 43641 },	-- Aeosera <Stone Dragon Broodmother>
+						coord = { 32.6, 24.6, DEEPHOLM },
+					}),
 					ach(5447),	-- My Very Own Broodmother
 				},
 			}),
@@ -1722,6 +1776,20 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				maxReputation = { FACTION_THERAZANE, EXALTED },
 				isDaily = true,
 				lvl = 82,
+				groups = {
+					objective(1, {	-- 0/1 Bag of Verlok Miracle-Grow
+						provider = { "i", 60767 },	-- Bag of Verlok Miracle-Grow
+					}),
+					objective(2, {	-- 0/5 Sprinkle of Verlok Miracle-Grow
+						provider = { "i", 60768 },	-- Sprinkle of Verlok Miracle-Grow
+						crs = {
+							42711,	-- Verlok Basilisk Rider
+							43367,	-- Verlok Grubthumper
+							43368,	-- Verlok Shroomtender
+							43372,	-- Fungalmancer Glop
+						},
+					}),
+				},
 			}),
 			q(26502, {	-- Thunder Stones
 				sourceQuest = 26500,	-- We're Surrounded
@@ -1861,6 +1929,19 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				qg = 42467,	-- Diamant the Patient
 				coord = { 56.5, 42.8, DEEPHOLM },
 				lvl = 82,
+				groups = {
+					objective(2, {	-- 0/6 Jade Crystal Cluster
+						providers = {
+							{ "i", 58500 },	-- Jade Crystal Cluster
+							{ "o", 204253 },	-- Jade Crystal Cluster
+						},
+						coord = { 59.5, 41.2, DEEPHOLM },
+						cr = 42917,	-- Twilight Duskwarden
+					}),
+					objective(3, {	-- 0/1 Jade Crystal Composite
+						provider = { "i", 58783 },	-- Jade Crystal Composite
+					}),
+				},
 			}),
 			q(26426, {	-- Violent Gale
 				sourceQuests = {
