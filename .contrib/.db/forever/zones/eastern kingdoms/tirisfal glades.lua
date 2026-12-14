@@ -879,7 +879,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				},
 			}),
 			q(97182, {	-- An Offering of Vengeance
-				sourceQuest = 97176,	-- Exorcising Terrordale
+				sourceQuests = {
+					97176,	-- Exorcising Terrordale
+					97180,	-- Ott's Finest Work
+				},
 				qg = 246378,	-- Danitha Morr
 				qi = 18753,	-- Arcanite Barding (PQI!)
 				coord = { 22.0, 44.6, MAP.TIRISFAL_GLADES },
