@@ -631,8 +631,6 @@ root(ROOTS.Sourceless, bubbleDownFiltered({
 				q(79187),	-- Looting "Blueprint Bundle" in Hallowfall, 2 Radiant Remnants
 				q(81466),	-- Obtained in Valdrakken
 				q(81696),	-- Report to the Trading Post (D)
-				q(83214),	-- Obtained in Hallowfall
-				q(83034),	-- Obtained in Hallowfall
 			}),
 
 			-- 11.0.2

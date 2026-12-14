@@ -1000,7 +1000,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 								{ 64.8, 27.4, HALLOWFALL },
 								{ 64.8, 26.7, HALLOWFALL },
 							},
-							questID = 83217,
+							questID = 82963,	-- Hillhelm Family: Lil Piggy
 							groups = { i(224457) },	-- Lil Piggy (QS!/QI!)
 						}),
 						o(453186, {	-- Nightfarm Growthling (may be daily)
@@ -1553,8 +1553,10 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.TWW, {
 					q(83211),	-- Herb @ 67.1, 23.3
 					q(83212),	-- Herb @ 67.1, 26.7
 					q(83213),	-- Herb @ 67.2, 27.4
+					q(83214),	-- Herb @ ?, ?
 					q(83215),	-- Herb @ 67.4, 29.0
 					q(83216),	-- Herb @ 66.3, 25.0
+					q(83217),	-- Herb @ 63.9, 26.5
 					q(83219),	-- Herb @ 64.6, 23.2
 					q(83222),	-- Herb @ 61.5, 16.5
 					q(83223),	-- Herb @ 62.1, 13.0
@@ -1572,6 +1574,7 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.TWW, {
 					q(81848),	-- Ore @ 66.4, 23.4
 					q(83032),	-- Ore @ 67.1, 22.1
 					q(83033),	-- Ore @ 67.6, 23.8
+					q(83034),	-- Ore @ ?, ?
 					q(83035),	-- Ore @ 68.8, 26.9
 					q(83036),	-- Ore @ 62.6, 30.3
 					q(83038),	-- Ore @ 62.8, 20.4
