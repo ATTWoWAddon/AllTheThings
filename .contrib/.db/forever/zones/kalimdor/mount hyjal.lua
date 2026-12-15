@@ -427,7 +427,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(91698, {	-- Barkskin Breakout
 				qg = 244425,	-- Barkskin Matriarch
-				coord = { 29.0, 58.4, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 29.0, 58.4, MAP.MOUNT_HYJAL },
+					{ 31.5, 58.5, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
