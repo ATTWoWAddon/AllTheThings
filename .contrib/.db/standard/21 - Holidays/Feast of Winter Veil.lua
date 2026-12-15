@@ -2257,6 +2257,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			isYearly = true,
 		}),
 		{	-- You're a Mean One...
+			-- #if AFTER TWW
+			description = "Talk to Father Winter's Helper near the questgiver to get transportation to Alterac.",
+			-- #endif
 			allianceQuestData = q(7043, {	-- You're a Mean One... [A]
 				sourceQuest = 7042,	-- Stolen Winter Veil Treats (Alliance)
 				-- #if AFTER CATA
