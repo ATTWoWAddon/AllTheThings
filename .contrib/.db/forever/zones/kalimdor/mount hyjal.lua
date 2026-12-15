@@ -501,6 +501,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(93422, {	-- Blackthorne Blackout
+				sourceQuests = {
+					96303,	-- Memory Mist
+					93127,	-- Summit Sentries
+				},
 				qg = 255151,	-- Rhylin Stonethorn
 				coord = { 70.6, 51.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
