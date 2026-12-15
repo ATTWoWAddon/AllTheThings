@@ -24,6 +24,16 @@ instanceroot(2981, {	-- Hyjal Summit
 				qg = 278025,	-- Jereman <Wild God>
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
+			q(99602, {	-- The Wild King Must Die
+				-- TODO: giver not on Wowhead yet; the quest text is Jereman's, who stays with Nythus inside the raid.
+				-- TODO: reward added by the Dec 15, 2026 hotfix (players who already finished it can claim it from Rix Xizzix in Booty Bay); not on Wowhead yet.
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				groups = {
+					objective(1, {	-- 0/1 Kill the Wild King
+						provider = { "n", 250079 },	-- Valdrus Blackthorne
+					}),
+				},
+			}),
 		}),
 		e(3337, {	-- Bandalar, Summit Guardian
 			creatureID = 249790,

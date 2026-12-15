@@ -14,6 +14,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 					MAP.BLACKROCK_DEPTHS,
 					MAP.BLACKROCK_SPIRE,
 					MAP.SUNKEN_TEMPLE,
+					MAP.THE_SHAPERS_TERRACE,
 				},
 				OnTooltip = [[function(t, tooltipInfo)
 					if not IsShiftKeyDown() then
