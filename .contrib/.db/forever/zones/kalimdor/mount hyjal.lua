@@ -829,13 +829,28 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(96003, {	-- Drawing Down the Malevolent
 				sourceQuest = 92960,	-- Siphoned Ephemeral Essence
 				qg = 263406,	-- Elaena Moonwhisper
-				qi = 271879,	-- Eye of Endless Influence (PQI!)
 				coord = { 43.8, 32.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Bethra'zel slain
-					objective(2),	-- 0/1 Mazzogore slain
+					objective(1, {	-- 0/1 Bethra'zel slain
+						description = "Use the Eye of Endless Influence on Bethra'zel to weaken him (he becomes Bethra'zel the Feeble) so he can be killed.",
+						providers = {
+							{ "n", 263427 },	-- Bethra'zel the Feeble
+							{ "i", 271879 },	-- Eye of Endless Influence
+						},
+						coord = { 58.6, 32.1, MAP.MOUNT_HYJAL },
+						cr = 263394,	-- Bethra'zel
+					}),
+					objective(2, {	-- 0/1 Mazzogore slain
+						description = "Use the Eye of Endless Influence on Mazzogore to weaken him (he becomes Mazzogore the Weak) so he can be killed.",
+						providers = {
+							{ "n", 263426 },	-- Mazzogore the Weak
+							{ "i", 271879 },	-- Eye of Endless Influence
+						},
+						coord = { 50.6, 39.8, MAP.MOUNT_HYJAL },
+						cr = 252457,	-- Mazzogore
+					}),
 					i(275630),	-- Depleted Eye of Influence
 				},
 			}),

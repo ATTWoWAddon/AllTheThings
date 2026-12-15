@@ -5156,9 +5156,11 @@ q(90702,{awp=16001,coords={
 [2482]={{22.5,48.8}}},lvl=54,providers={{"o",651262}},r=2,g={
 qo(1,{crs={249228,267125},providers={{"i",273642}}})}}),
 q(96003,{awp=16001,coords={
-[2482]={{43.8,32.2}}},lvl=54,qgs={263406},qis={271879},sourceQuests={92960},g={
-qo(1),
-qo(2),
+[2482]={{43.8,32.2}}},lvl=54,qgs={263406},sourceQuests={92960},g={
+qo(1,{coords={
+[2482]={{58.6,32.1}}},crs={263394},description="Use the Eye of Endless Influence on Bethra'zel to weaken him (he becomes Bethra'zel the Feeble) so he can be killed.",providers={{"i",271879},{"n",263427}}}),
+qo(2,{coords={
+[2482]={{50.6,39.8}}},crs={252457},description="Use the Eye of Endless Influence on Mazzogore to weaken him (he becomes Mazzogore the Weak) so he can be killed.",providers={{"i",271879},{"n",263426}}}),
 s(309446,275630,{b=1,f=1,spellID=1297085})}}),
 q(92329,{awp=16001,coords={
 [2482]={{60.2,61.4}}},lvl=54,qgs={249235},sourceQuests={92328},g={
