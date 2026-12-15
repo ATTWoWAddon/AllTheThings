@@ -2291,6 +2291,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(95248, {	-- To the Summit of Eternity [H]
+				sourceQuests = {
+					95026,	-- Blight No More [H]
+					92592,	-- Final Death [H]
+					92446,	-- Head Scratcher
+				},
 				qg = 244511,	-- Zet'gan
 				coord = { 14.0, 54.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
