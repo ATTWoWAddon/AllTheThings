@@ -289,7 +289,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(96302, {	-- Arch Absolution
-				qg = 264795,	-- Marn Euhorn
+				sourceQuest = 92017,	-- Cleansing Winds
+				qg = 264795,	-- Marn Euhorn <Cenarion Circle>
 				qi = 273801,	-- Marn's Warding Incense (PQI!)
 				coord = { 68.4, 46.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -661,7 +662,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 57,
 			}),
 			q(92017, {	-- Cleansing Winds
-				qg = 264795,	-- Marn Euhorn
+				qg = 264795,	-- Marn Euhorn <Cenarion Circle>
 				coord = { 68.4, 46.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
@@ -1495,7 +1496,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96301, {	-- Power Wash
-				qg = 264795,	-- Marn Euhorn
+				qg = 264795,	-- Marn Euhorn <Cenarion Circle>
 				qi = 274162,	-- Venom-dripping Heart (PQI!)
 				coord = { 68.4, 46.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1640,7 +1641,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 52,
 			}),
 			q(92016, {	-- Rootwork
-				qg = 264795,	-- Marn Euhorn
+				sourceQuest = 92017,	-- Cleansing Winds
+				qg = 264795,	-- Marn Euhorn <Cenarion Circle>
 				coord = { 68.4, 46.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
