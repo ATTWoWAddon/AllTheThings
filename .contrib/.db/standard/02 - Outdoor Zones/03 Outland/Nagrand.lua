@@ -411,6 +411,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 					qg = 18261,	-- Lantresor of the Blade
 					coord = { 73.8, 62.6, NAGRAND },
+					groups = {
+						objective(1, {	-- 0/1 Kil'sorrow Bodies Planted
+							provider = { "i", 25658 },	-- Damp Woolen Blanket
+						}),
+					},
 				}),
 				q(10111, {	-- Bring Me The Egg!
 					sourceQuest = 10109,	-- I Must Have Them!
@@ -661,6 +666,16 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 18417,	-- Altruis the Sufferer
 					coord = { 27.4, 42.0, NAGRAND },
 					groups = {
+						objective(3, {	-- 0/1 Fel Cannon Activator
+							provider = { "i", 25770 },	-- Fel Cannon Activator
+							coord = { 19.4, 51.0, NAGRAND },
+							cr = 18536,	-- Xirkos, Overseer of Fear
+						}),
+						objective(4, {	-- 0/1 Fel Cannon Activator
+							provider = { "i", 25771 },	-- Fel Cannon Activator
+							coord = { 19.4, 51.0, NAGRAND },
+							cr = 18536,	-- Xirkos, Overseer of Fear
+						}),
 						i(25819),	-- Breastplate of the Warbringer
 						i(25821),	-- Leggings of Unending Assault
 						i(25820),	-- Metallic Headband of Simm'onz
@@ -769,6 +784,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					description = "You have to rescue Kristen Dipswitch from Gankly Rottenfist to get offered the quest. When she is not getting attacked by Gankly you have to get her killed by a mob and wait ~90 minutes until she respanws.",
 					qg = 18294,	-- Kristen Dipswitch
 					coord = { 71.4, 40.6, NAGRAND },
+					qi = 25449,	-- Bundle of Skins (PQI!)
 				}),
 				q(10646, {	-- Illidan's Pupil
 					sourceQuests = {
@@ -858,6 +874,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					minReputation = { FACTION_THE_CONSORTIUM, NEUTRAL },
 					maxReputation = { FACTION_THE_CONSORTIUM, FRIENDLY },
 					lockCriteria = { 1, "factionID", 933.5 },	-- Consortium, Friendly
+					groups = {
+						objective(1, {	-- 0/3 Pair of Ivory Tusks
+							provider = { "i", 25463 },	-- Pair of Ivory Tusks
+						}),
+					},
 				}),
 				q(9886, {	-- Membership Benefits
 					qg = 18265,	-- Gezhe <The Consortium>
@@ -928,6 +949,19 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					maxReputation = { FACTION_THE_CONSORTIUM, FRIENDLY },
 					lockCriteria = { 1, "factionID", 933.5 },	-- Consortium, Friendly
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/10 Oshu'gun Crystal Fragment
+							providers = {
+								{ "i", 25416 },	-- Oshu'gun Crystal Fragment
+								{ "o", 182258 },	-- Oshu'gun Crystal Fragment
+							},
+							coord = { 34.7, 64.3, NAGRAND },
+							crs = {
+								17149,	-- Vir'aani Raider
+								17150,	-- Vir'aani Arcanist
+							},
+						}),
+					},
 				}),
 				q(9915, {	-- More Heads Full of Ivory
 					sourceQuest = 9914,	-- A Head Full of Ivory
@@ -937,6 +971,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					maxReputation = { FACTION_THE_CONSORTIUM, FRIENDLY },
 					lockCriteria = { 1, "factionID", 933.5 },	-- Consortium, Friendly
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/3 Pair of Ivory Tusks
+							provider = { "i", 25463 },	-- Pair of Ivory Tusks
+						}),
+					},
 				}),
 				q(9892, {	-- More Obsidian Warbeads
 					sourceQuest = 9893,	-- Obsidian Warbeads
@@ -976,6 +1015,19 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					minReputation = { FACTION_THE_CONSORTIUM, NEUTRAL },
 					maxReputation = { FACTION_THE_CONSORTIUM, FRIENDLY },
 					lockCriteria = { 1, "factionID", 933.5 },	-- Consortium, Friendly
+					groups = {
+						objective(1, {	-- 0/10 Oshu'gun Crystal Fragment
+							providers = {
+								{ "i", 25416 },	-- Oshu'gun Crystal Fragment
+								{ "o", 182258 },	-- Oshu'gun Crystal Fragment
+							},
+							coord = { 34.7, 64.3, NAGRAND },
+							crs = {
+								17149,	-- Vir'aani Raider
+								17150,	-- Vir'aani Arcanist
+							},
+						}),
+					},
 				}),
 				q(9906, {	-- Message in a Battle
 					sourceQuest = 9891,	-- Because Kilrath is a Coward
@@ -999,6 +1051,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 18261,	-- Lantresor of the Blade
 					coord = { 73.8, 62.6, NAGRAND },
 					races = HORDE_ONLY,
+					qi = 25586,	-- Burning Blade Peace Offering (PQI!)
 					groups = {
 						i(25607),	-- Burning Blade Cultist Band
 						i(25609),	-- Burning Blade Devotee's Cinch
@@ -1014,6 +1067,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 18261,	-- Lantresor of the Blade
 					coord = { 73.8, 62.6, NAGRAND },
 					races = ALLIANCE_ONLY,
+					qi = 25586,	-- Burning Blade Peace Offering (PQI!)
 					groups = {
 						i(25606),	-- Burning Blade Cultist Band
 						i(25605),	-- Burning Blade Devotee's Cinch
@@ -1192,6 +1246,9 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Oshu'gun Crystal Powder Sample
+							provider = { "i", 26042 },	-- Oshu'gun Crystal Powder Sample
+						}),
 						i(26044),	-- Halaa Research Token
 					},
 				}),
@@ -1210,6 +1267,9 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					races = HORDE_ONLY,
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/10 Oshu'gun Crystal Powder Sample
+							provider = { "i", 26042 },	-- Oshu'gun Crystal Powder Sample
+						}),
 						i(26044),	-- Halaa Research Token
 					},
 				}),
@@ -1251,6 +1311,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 					qg = 18261,	-- Lantresor of the Blade
 					coord = { 73.8, 62.6, NAGRAND },
+					groups = {
+						objective(1, {	-- 0/10 Kil'sorrow Banner Planted
+							provider = { "i", 25555 },	-- Kil'sorrow Banner
+						}),
+					},
 				}),
 				q(9927, {	-- Ruthless Cunning
 					sourceQuests = {
@@ -1259,6 +1324,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 					qg = 18261,	-- Lantresor of the Blade
 					coord = { 73.8, 62.6, NAGRAND },
+					groups = {
+						objective(1, {	-- 0/10 Warmaul Ogre Banner Planted
+							provider = { "i", 25552 },	-- Warmaul Ogre Banner
+						}),
+					},
 				}),
 				q(9849, {	-- Shattering the Veil
 					sourceQuest = 9821,	-- Eating Damnation
@@ -1292,6 +1362,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 18300,	-- Elkay'gan the Mystic
 					coord = { 55.6, 37.6, NAGRAND },
 					races = HORDE_ONLY,
+					qi = 25458,	-- Mag'har Battle Standard (PQI!)
 				}),
 				q(9874, {	-- Stopping the Spread
 					qg = 18222,	-- Otonbu the Sage
@@ -1860,6 +1931,16 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 18414,	-- Elder Yorley
 					coord = { 32.2, 36.2, NAGRAND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/8 Warmaul Brute slain
+							provider = { "n", 18065 },	-- Warmaul Brute
+							coord = { 25.6, 15.8, NAGRAND },
+						}),
+						objective(2, {	-- 0/8 Warmaul Warlock slain
+							provider = { "n", 18037 },	-- Warmaul Warlock
+							coord = { 27.4, 23.8, NAGRAND },
+						}),
+					},
 				}),
 				warchiefscommand(q(39196, {	-- Warchief's Command: Nagrand! (Outland)
 					timeline = { ADDED_6_2_0 },

@@ -236,6 +236,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHA
 					sourceQuest = 11012,	-- Blood Oath of the Netherwing
 					qg = 22113,	-- Mordenai
 					coord = { 59.3, 58.7, SHADOWMOON_VALLEY },
+					qi = 32469,	-- Illidari Service Papers (PQI!)
 				}),
 				q(11109, {	-- Jorus the Cobalt Netherwing Drake
 					sourceQuest = 11107,	-- Bow to the Highlord
@@ -426,6 +427,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHA
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
 					maxReputation = { FACTION_NETHERWING, EXALTED },
 					isDaily = true,
+					qi = 32853,	-- Aldor Medals (PQI!)
 				}),
 				q(11097, {	-- The Deadliest Trap Ever Laid (Scryers)
 					sourceQuest = 11095,	-- Commander Hobb
@@ -434,6 +436,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHA
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
 					maxReputation = { FACTION_NETHERWING, EXALTED },
 					isDaily = true,
+					qi = 32843,	-- Scryer Medals (PQI!)
 				}),
 				q(11081, {	-- The Great Murkblood Revolt
 					description = "The plans can be found inside Sludge-Covered Object, looted from Black Bloods inside the mines. You must be at least Friendly with Netherwing to loot them.",

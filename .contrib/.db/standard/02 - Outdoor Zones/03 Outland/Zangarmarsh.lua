@@ -588,6 +588,9 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 					lvl = lvlsquish(59, 59, 10),
 					groups = {
+						objective(1, {	-- 0/1 Drain Located
+							provider = { "i", 24330 },	-- Drain Schematics
+						}),
 						i(27734),	-- Expedition Caster's Band
 						i(27735),	-- Pendant of the Marsh
 						i(27733),	-- Warden's Ring of Precision
@@ -961,6 +964,15 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					-- #endif
 					repeatable = true,
 					lvl = lvlsquish(61, 61, 10),
+					groups = {
+						objective(1, {	-- 0/10 Mature Spore Sac
+							providers = {
+								{ "i",  24290 },	-- Mature Spore Sac
+								{ "o", 182069 },	-- Mature Spore Sac
+							},
+							coord = { 15.3, 61.9, ZANGARMARSH },
+						}),
+					},
 				}),
 				q(9744, {	-- More Tendrils!
 					sourceQuest = 9743,	-- Natural Enemies
@@ -1321,6 +1333,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					repeatable = true,
 					lvl = lvlsquish(67, 67, 10),
+					qi = 34474,	-- Strange Engine Part (PQI!)
 				}),
 				q(9903, {	-- The Biggest of Them All
 					sourceQuest = 9845,	-- Angling to Beat the Competition

@@ -392,6 +392,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 31135, 1 } },	-- Baron Sablemane's Poison
 					races = HORDE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
+					qi = 31135,	-- Baron Sablemane's Poison (PQI!)
 				}),
 				q(10818, {	-- Baron Sablemane Has Requested Your Presence
 					sourceQuest = 10802,	-- Gorgrom the Dragon-Eater
@@ -406,6 +407,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 45.0, 72.2, BLADES_EDGE_MOUNTAINS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
+					groups = {
+						objective(1, {	-- 0/5 Bladespire Ogres drunk
+							provider = { "i", 30353 },	-- Bloodmaul Brutebane Keg
+						}),
+					},
 				}),
 				applyclassicphase(TBC_PHASE_TWO_SKYGUARD, q(11023, {	-- Bomb Them Again!
 					sourceQuest = 11010,	-- Bombing Run
@@ -746,11 +752,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(10594, {	-- Gauging the Resonant Frequency
 					sourceQuest = 10608,	-- Crystal Clear
 					qg = 21755,	-- Nickwinkle the Metro-Gnome
-					qi = 30701,	-- Oscillating Frequency Scanners (PQI!)
 					coord = { 60.2, 68.9, BLADES_EDGE_MOUNTAINS },
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
 					groups = {
+						objective(1, {	-- 0/1 Singing crystal resonant frequency gauged
+							provider = { "i", 30701 },	-- Oscillating Frequency Scanners
+						}),
 						i(31445),	-- Last Year's "In" Belt
 						i(31442),	-- Metro's Slimming Legs
 						i(31443),	-- Nickwinkle's Harness Experiment
@@ -797,6 +805,17 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
 					groups = {
+						objective(1, {	-- 0/3 Plant Grisly Totem
+							provider = { "i", 31827 },	-- Sablemane's Trap
+						}),
+						objective(2, {	-- 0/3 Grisly Totem
+							provider = { "i", 31754 },	-- Grisly Totem
+							crs = {
+								21046,	-- Boulder'mok Brute
+								21047,	-- Boulder'mok Shaman
+								21048,	-- Boulder'mok Chieftain
+							},
+						}),
 						i(31542),	-- Fanged Axe
 						i(31541),	-- Whistling Sword
 						i(31543),	-- Adjudicator's Staff
@@ -809,6 +828,17 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					races = HORDE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
 					groups = {
+						objective(1, {	-- 0/3 Plant Grisly Totem
+							provider = { "i", 31752 },	-- Sablemane's Trap
+						}),
+						objective(2, {	-- 0/3 Grisly Totem
+							provider = { "i", 31754 },	-- Grisly Totem
+							crs = {
+								21046,	-- Boulder'mok Brute
+								21047,	-- Boulder'mok Shaman
+								21048,	-- Boulder'mok Chieftain
+							},
+						}),
 						i(31542),	-- Fanged Axe
 						i(31541),	-- Whistling Sword
 						i(31543),	-- Adjudicator's Staff
@@ -1012,6 +1042,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 53.2, 41.0, BLADES_EDGE_MOUNTAINS },
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
+					qi = 31351,	-- Dragonfire Trap (PQI!)
 				}),
 				q(10785, {	-- It's a Trap! (H)
 					sourceQuest = 10721,	-- A Boaring Time for Grulloc
@@ -1019,6 +1050,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 53.3, 41.2, BLADES_EDGE_MOUNTAINS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
+					qi = 31351,	-- Dragonfire Trap (PQI!)
 				}),
 				q(10927, {	-- Killing the Crawlers (A)
 					qg = 22488,	-- Sentinel Moonwhisper
@@ -1240,6 +1272,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 51.8, 58.3, BLADES_EDGE_MOUNTAINS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
+					groups = {
+						objective(1, {	-- 0/1 Eavesdrop on the Bloodmaul ogres' plans
+							provider = { "i", 31128 },	-- Rexxar's Whistle
+						}),
+					},
 				}),
 				applyclassicphase(TBC_PHASE_TWO_OGRILA, q(11030, {	-- Our Boy Wants To Be A Skyguard Ranger
 					sourceQuest = 11025,	-- The Crystals
@@ -1254,6 +1291,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					races = HORDE_ONLY,
 					isBreadcrumb = true,
 					lvl = lvlsquish(67, 67, 20),
+					qi = 32619,	-- Preserved Fruit (PQI!)
 				}),
 				q(11040, {	-- Parts for the Rocket-Chief
 					qg = 21112,	-- Bossi Pentapiston
@@ -1334,6 +1372,20 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 51.8, 58.3, BLADES_EDGE_MOUNTAINS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
+					groups = {
+						objective(1, {	-- 0/1 Rescue Leokk
+							provider = { "i", 31144 },	-- Spirit's Whistle
+						}),
+						objective(2, {	-- 0/1 Wyvern Cage Key
+							provider = { "i", 31755 },	-- Wyvern Cage Key
+							crs = {
+								19996,	-- Bladespire Battlemage
+								19997,	-- Bladespire Enforcer
+								20729,	-- Bladespire Ravager
+								20756,	-- Bladespire Chef
+							},
+						}),
+					},
 				}),
 				q(10457, {	-- Protecting Our Own (A)
 					sourceQuest = 10456,	-- Marauding Wolves
@@ -1447,6 +1499,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
+					groups = {
+						objective(1, {	-- 0/1 Have Daranelle analyze the Kaliri aura
+							provider = { "i", 30530 },	-- Fistful of Feathers
+						}),
+					},
 				}),
 				q(10675, {	-- Show Them Gnome Mercy!
 					sourceQuest = 10674,	-- Trapping The Light Fantastic
@@ -1612,6 +1669,15 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 37.4, 64.6, BLADES_EDGE_MOUNTAINS },
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
+					groups = {
+						objective(1, {	-- 0/11 Bloodmaul Brutebane Brew
+							providers = {
+								{ "i", 29443 },	-- Bloodmaul Brutebane Brew
+								{ "o", 184504 },	-- Bloodmaul Brew Keg
+							},
+							coord = { 46.9, 78.3, BLADES_EDGE_MOUNTAINS },
+						}),
+					},
 				}),
 				q(10711, {	-- Test Flight: Razaan's Landing
 					sourceQuest = 10710,	-- Test Flight: The Singing Ridge
@@ -1967,6 +2033,20 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 75.1, 62.1, BLADES_EDGE_MOUNTAINS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(64, 64, 20),
+					groups = {
+						objective(1, {	-- 0/1 Charged Vekh'nir Crystal
+							provider = { "i", 30567 },	-- Charged Vekh'nir Crystal
+						}),
+						objective(2, {	-- 0/1 Vekh'nir Crystal
+							provider = { "i", 30561 },	-- Vekh'nir Crystal
+							crs = {
+								19982,	-- Vekh'nir Keeneye
+								19983,	-- Vekh'nir Stormcaller
+								19984,	-- Vekh'nir Dreadhawk
+								20161,	-- Vekh'nir Matriarch
+							},
+						}),
+					},
 				}),
 				q(10526, {	-- The Thunderspike
 					sourceQuest = 10525,	-- Vision Guide
@@ -2165,6 +2245,18 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 75.1, 62.1, BLADES_EDGE_MOUNTAINS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(64, 64, 20),
+					qi = 30650,	-- Dertrok's Wand Case (PQI!)
+					groups = {
+						objective(1, {	-- 0/4 Infused Vekh'nir Crystal
+							provider = { "i", 30655 },	-- Infused Vekh'nir Crystal
+							crs = {
+								19982,	-- Vekh'nir Keeneye
+								19983,	-- Vekh'nir Stormcaller
+								19984,	-- Vekh'nir Dreadhawk
+								20161,	-- Vekh'nir Matriarch
+							},
+						}),
+					},
 				}),
 				q(10846, {	-- Understanding the Mok'Nathal
 					sourceQuest = 10565,	-- The Stones of Vekh'nir
@@ -2184,6 +2276,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 52.8, 59.0, BLADES_EDGE_MOUNTAINS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
+					groups = {
+						objective(1, {	-- 0/1 Final Thunderlord artifact discovered
+							provider = { "i", 30481 },	-- Fiery Soul Fragment
+						}),
+					},
 				}),
 				warchiefscommand(q(39198, {	-- Warchief's Command: Blade's Edge Mountains!
 					timeline = { ADDED_6_2_0 },
@@ -2218,7 +2315,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 21983,	-- Samia Inkling
 					coord = { 61.9, 39.5, BLADES_EDGE_MOUNTAINS },
 					lvl = lvlsquish(65, 65, 20),
+					qi = 31129,	-- Blackwhelp Net (PQI!)
 					groups = {
+						objective(1, {	-- 0/10 Wyrmcult Blackwhelp
+							provider = { "i", 31130 },	-- Wyrmcult Blackwhelp
+						}),
 						i(31513),	-- Blackwhelp Belt
 						i(31519),	-- Inkling's Leggings
 						i(31515),	-- Whelpscale Gauntlets
@@ -2284,6 +2385,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 22007,	-- Tree Warden Chawn
 					coord = { 62.0, 39.5, BLADES_EDGE_MOUNTAINS },
 					lvl = lvlsquish(65, 65, 20),
+					qi = 31740,	-- Meeting Note (PQI!)
 				}),
 				q(10821, {	-- You're Fired!
 					sourceQuest = 10820,	-- Deceive thy Enemy
