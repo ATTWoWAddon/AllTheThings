@@ -1545,7 +1545,6 @@ root(ROOTS.Unsorted, {
 				i(151848),	-- Iron Ore
 				i(151870),	-- Scroll of Grall
 				i(153416),	-- Soggy Groggy
-				i(153418),	-- Broken Bottle
 				i(153543),	-- Iron Ore
 				i(153545),	-- Wood
 				i(155006),	-- Rare - Kul Tiras Project A (NEEDS NAME)
@@ -1643,7 +1642,6 @@ root(ROOTS.Unsorted, {
 				i(163066),	-- Calcified Mosquito
 				i(163067),	-- Jacunda Tooth
 				i(163068),	-- Axebeak Feather
-				i(163070),	-- Rumpled Hat
 				i(163071),	-- Stinkbomb Casing
 				i(163074),	-- Hard White Pellet \\ Pile of Hard White Pellets
 				i(163079),	-- Chipped Trophy Tusk

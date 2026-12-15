@@ -573,6 +573,8 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 				o(705959, {	-- Mislaid Treasure
 					description = "Can be found behind the 'Locked Doors' inside the Labyrinth.",
 				}),
+				o(696084, {	-- Small Trunk
+				}),
 			}),
 			n(VENDORS, {
 				n(264886, {	-- Wah'du <Servant of de Loa>

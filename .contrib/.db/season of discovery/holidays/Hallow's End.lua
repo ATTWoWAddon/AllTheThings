@@ -59,30 +59,14 @@ for i,o in ipairs(MASKS_WITH_COST) do
 	table.insert(MASKS_WITHOUT_COST, w);
 end
 local WANDS_WITH_COST = {
-	i(20410, {	-- Hallowed Wand - Bat
-		cost = { { "i", TRICKY_TREAT, 2 } },
-	}),
-	i(20409, {	-- Hallowed Wand - Ghost
-		cost = { { "i", TRICKY_TREAT, 2 } },
-	}),
-	i(20399, {	-- Hallowed Wand - Leper Gnome
-		cost = { { "i", TRICKY_TREAT, 2 } },
-	}),
-	i(20398, {	-- Hallowed Wand - Ninja
-		cost = { { "i", TRICKY_TREAT, 2 } },
-	}),
-	i(20397, {	-- Hallowed Wand - Pirate
-		cost = { { "i", TRICKY_TREAT, 2 } },
-	}),
-	i(20413, {	-- Hallowed Wand - Random
-		cost = { { "i", TRICKY_TREAT, 2 } },
-	}),
-	i(20411, {	-- Hallowed Wand - Skeleton
-		cost = { { "i", TRICKY_TREAT, 2 } },
-	}),
-	i(20414, {	-- Hallowed Wand - Wisp
-		cost = { { "i", TRICKY_TREAT, 2 } },
-	}),
+	i(20410, { cost = { { "i", TRICKY_TREAT, 2 } } }),	-- Hallowed Wand - Bat
+	i(20409, { cost = { { "i", TRICKY_TREAT, 2 } } }),	-- Hallowed Wand - Ghost
+	i(20399, { cost = { { "i", TRICKY_TREAT, 2 } } }),	-- Hallowed Wand - Leper Gnome
+	i(20398, { cost = { { "i", TRICKY_TREAT, 2 } } }),	-- Hallowed Wand - Ninja
+	i(20397, { cost = { { "i", TRICKY_TREAT, 2 } } }),	-- Hallowed Wand - Pirate
+	i(20413, { cost = { { "i", TRICKY_TREAT, 2 } } }),	-- Hallowed Wand - Random
+	i(20411, { cost = { { "i", TRICKY_TREAT, 2 } } }),	-- Hallowed Wand - Skeleton
+	i(20414, { cost = { { "i", TRICKY_TREAT, 2 } } }),	-- Hallowed Wand - Wisp
 };
 local WANDS_WITHOUT_COST, WANDS_IDS = {}, {};
 for i,o in ipairs(WANDS_WITH_COST) do
@@ -120,9 +104,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 			}),
 			q(8311, {	-- Hallow's End Treats for Jesper!
 				qg = 15310,	-- Jesper
-				coords = {
-					{ 47.6, 35.4, STORMWIND_CITY },
-				},
+				coord = { 47.6, 35.4, STORMWIND_CITY },
 				maxReputation = { 469, EXALTED },	-- Alliance, Exalted.
 				races = ALLIANCE_ONLY,
 				isYearly = true,
@@ -130,9 +112,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 				groups = {
 					q(8356, {	-- Flexing for Nougat (Alliance)
 						qg = 6740,	-- Innkeeper Allison <Innkeeper>
-						coords = {
-							{ 52.6, 65.6, STORMWIND_CITY },
-						},
+						coord = { 52.6, 65.6, STORMWIND_CITY },
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
@@ -168,9 +148,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 					}),
 					q(8357, {	-- Dancing for Marzipan (Alliance)
 						qg = 6735,	-- Innkeeper Saelienne <Innkeeper>
-						coords = {
-							{ 67.2, 15.8, DARNASSUS },
-						},
+						coord = { 67.2, 15.8, DARNASSUS },
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
@@ -185,9 +163,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 			}),
 			q(8312, {	-- Hallow's End Treats for Spoops!
 				qg = 15309,	-- Spoops
-				coords = {
-					{ 71.2, 22.8, ORGRIMMAR },
-				},
+				coord = { 71.2, 22.8, ORGRIMMAR },
 				maxReputation = { 67, EXALTED },	-- Horde, Exalted.
 				races = HORDE_ONLY,
 				isYearly = true,
@@ -195,9 +171,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 				groups = {
 					q(8359, {	-- Flexing for Nougat (Horde)
 						qg = 6929,	-- Innkeeper Gryshka <Innkeeper>
-						coords = {
-							{ 54.2, 68.4, ORGRIMMAR },
-						},
+						coord = { 54.2, 68.4, ORGRIMMAR },
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
@@ -209,9 +183,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 					}),
 					q(8358, {	-- Incoming Gumdrop (Horde)
 						qg = 11814,	-- Kali Remik
-						coords = {
-							{ 56.2, 74.2, DUROTAR },
-						},
+						coord = { 56.2, 74.2, DUROTAR },
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
