@@ -4696,8 +4696,6 @@ ach(4437,{awp=30002,e=14,maps={87,89,103},providers={{"i",46725}},r=1,g={
 crit(12666,{achID=4437,e=14,id=3,providers={{"n",7999}},r=1}),
 crit(12667,{achID=4437,e=14,id=2,providers={{"n",17468}},r=1}),
 crit(12664,{achID=4437,e=14,id=1,providers={{"n",42928}},r=1})}}),
-ach(64367,{awp=120107,e=14,maps={2351,2352}}),
-ach(64371,{awp=120107,e=14,maps={2351,2352}}),
 ach(1295,{awp=30002,e=14,providers={{"i",37710},{"i",54343}}}),
 ach(1282,{awp=30002,coords={
 [105]={{27.6,52.9}}},e=14,providers={{"i",21212},{"i",21213},{"n",23120}},sourceQuests={11023},g={
@@ -4754,25 +4752,20 @@ title(102,{e=14,u=2})}}),
 ach(1691,{awp=30002,e=14,g={
 title(102,{e=14}),
 crit(7566,{achID=2144,id=8})}}),
-ach(62502,{awp=120105,e=14,maps={2351,2352}}),
 ach(273,{awp=30002,e=14,maps={25,85,87},providers={{"n",15664}},sourceQuests={6983,7043},g={
 crit(6262,{achID=1691,e=14,id=1})}}),
 ach(1255,{awp=30002,e=14,maps={87},providers={{"i",17202},{"n",42928}},r=2,g={
 crit(6276,{achID=1691,e=14,id=3})}}),
 ach(259,{awp=30002,e=14,maps={88,1670},providers={{"i",17202},{"n",36648}},r=1,g={
 crit(6264,{achID=1691,e=14,id=3})}}),
-ach(64370,{awp=120107,e=14,maps={2351,2352}}),
 ach(279,{awp=30002,e=14,maps={85,87},sourceQuests={6984,7045},g={
 crit(6268,{achID=1691,e=14,id=6})}}),
-ach(64369,{awp=120107,e=14,maps={2351,2352}}),
-ach(64368,{awp=120107,e=14,maps={2351,2352}}),
 ach(8699,{awp=50400,e=14,providers={{"i",104318},{"n",73743}}}),
 ach(1688,{awp=30002,e=14,requireSkill=185,g={
 crit(6247,{achID=1688,e=14,id=1,providers={{"i",17200}},requireSkill=185}),
 crit(6249,{achID=1688,e=14,id=3,providers={{"i",34413}},requireSkill=185}),
 crit(6248,{achID=1688,e=14,id=2,providers={{"i",17201}},requireSkill=185}),
 crit(6271,{achID=1691,e=14,id=9})}}),
-ach(64372,{awp=120107,e=14,maps={2351,2352}}),
 ach(252,{awp=30002,e=14,providers={{"o",180796}},pvp=1,g={
 crit(6263,{achID=1691,e=14,id=2})}}),
 ach(1705,{e=14,providers={{"i",34425}}}),
@@ -5375,6 +5368,39 @@ n(15760,{awp=10200,crs={15780,15781,15782,15783,15784,15785,15786,15787,15788,15
 i(21212,{awp=10804,b=1,e=14,f=55,lvl=10,spellID=25860}),
 i(34191,{awp=20300,e=14,f=106,spellID=44755}),
 i(21519,{b=1,e=14,spellID=26004})}}),
+h(-844,{awp=120107,e=14,maps={2351,2352},g={
+h(-12,{e=14,g={
+ach(64367,{coords={
+[2351]={{52.1,55.1}},
+[2352]={{53.7,33.2}}},crs={251444,263636,263639,263640},e=14}),
+ach(64371,{cost={{"i",290355,12}},e=14}),
+ach(62502,{e=14}),
+ach(64370,{e=14}),
+ach(64369,{e=14}),
+ach(64368,{e=14}),
+ach(64372,{e=14})}}),
+h(-45,{e=14,g={
+q(93998,{coords={
+[2351]={{51.9,54}},
+[2352]={{54.1,33.7}}},e=14,qgs={254725}}),
+q(100134,{coords={
+[2351]={{51.9,54}},
+[2352]={{54.1,33.7}}},e=14,qgs={254725},sourceQuests={93998}}),
+q(99601,{coords={
+[2351]={{52.1,55.1}},
+[2352]={{53.7,33.2}}},description="Given to you after successfull Caroling.",e=14,providers={{"o",706627}}}),
+q(99681,{coords={
+[2351]={{52.5,55.3}},
+[2352]={{53.1,35.4}}},e=14,qgs={278488}}),
+q(99644,{cost={{"i",290355,3}},description="Drops on the ground after successfully handing away first batch of Winter Veil Gifts.",e=14,maps={2351,2352},providers={{"o",706918}}}),
+q(93452,{description="Given to you after failing to defend a 'Tree-fense' event.",e=14,isDaily=1,maps={2351,2352},providers={{"o",613217}},r=1}),
+h(-47,{e=14,g={
+i(264162,{e=14,f=55})}})}}),
+h(-56,{e=14,g={
+o(569209,{coords={
+[2351]={{51.8,54.1}},
+[2352]={{53.7,33.7}}},e=14,g={
+i(290355,{description="Counts towards the Achievement even if thrown at NPCs.",e=14,spellID=1249821})}})}})}}),
 h(-63,{e=14,g={
 o(178609,{e=14,g={
 i(17202,{e=14,f=106,spellID=21343})}}),

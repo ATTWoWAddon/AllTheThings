@@ -864,6 +864,7 @@ localize(L.HEADER_NAMES, {
 	[-817] = "Talebound Store",
 	[-819] = "Dungeons & Dragons",
 	[-823] = "Moonwell",
+	[-844] = "Winter Veil in your Neighborhood",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-24] = "Contains things that are rewarded upon completing that event.",
@@ -1656,6 +1657,7 @@ localize(L.HEADER_ICONS, {
 	[-817] = 2744751,
 	[-819] = 134153,
 	[-823] = 134754,
+	[-844] = 7539550,
 })
 localize(L.HEADER_TOOLTIPS, {
 	[-679] = function(t, tooltipInfo) local f = _.OnTooltipForDecorStorage; if f then f(t, tooltipInfo); end end,

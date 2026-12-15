@@ -111,7 +111,6 @@ root(ROOTS.Unsorted, {
 			i(260426),	-- Bloodied Whetstone
 			i(263185),	-- Rotted Plank
 			i(263192),	-- Unattainable Artifact of Desire
-			i(264162),	-- Enchanted Snowflake
 			i(265400),	-- Calcified Turtle Heart
 			i(265402),	-- Fistful of Gnat Wings
 			i(265620),	-- Rehydrated Zandalari Peppers
@@ -692,7 +691,6 @@ root(ROOTS.Unsorted, {
 				i(267278),	-- Angler Pearls
 				i(271353),	-- Collection of Valuables
 				i(268122),	-- Dispelled Coins
-				i(264162),	-- Enchanted Snowflake [PH]
 				i(272400),	-- Fine Lynx Fur
 				i(272893),	-- Icy Harness
 				i(259472),	-- Lost Revantusk Possessions

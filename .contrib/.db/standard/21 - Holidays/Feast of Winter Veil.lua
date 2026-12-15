@@ -28,6 +28,23 @@ FEAST_OF_WINTER_VEIL_HEADER = createHeader({
 		tw = "冬幕節",
 	},
 });
+local NEIGHBORHOOD_WINTER = createHeader({
+	readable = "Winter Veil in your Neighborhood",
+	icon = 7539550,
+	text = {
+		en = "Winter Veil in your Neighborhood",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		-- TODO: cn = "",
+		-- TODO: tw = "",
+	},
+});
 
 -- BB King Criteria UID shenanigans
 local TYRANDE_WHISPERWIND_CRITERIA_UID = 12666;
@@ -356,14 +373,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				-- #endif
 			},
 		}),
-		ach(64367, {	-- Bells Will Be Ringing
-			maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
-			timeline = { ADDED_12_1_7 },
-		}),
-		ach(64371, {	-- Candy Cane Brigade
-			maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
-			timeline = { ADDED_12_1_7 },
-		}),
 		ach(1295, {	-- Crashin' & Thrashin'
 			providers = {
 				{ "i", 37710 },	-- Crashin' Thrashin' Racer Controller
@@ -590,10 +599,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				title(102),				-- Merrymaker
 			},
 		}),
-		ach(62502, {	-- Master of Merry Mayhem
-			maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
-			timeline = { ADDED_12_1_5 },
-		}),
 		ach(273, {	-- On Metzen!
 			provider = { "n", 15664 },	-- Metzen the Reindeer
 			timeline = { ADDED_3_0_2 },
@@ -649,10 +654,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			races = HORDE_ONLY,
 			_noautomation = true,
 		}),
-		ach(64370, {	-- Season's Beatings
-			maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
-			timeline = { ADDED_12_1_7 },
-		}),
 		ach(279, {	-- Simply Abominable
 			sourceQuests = {
 				7045,	-- A Smokywood Pastures' Thank You! (Alliance)
@@ -663,14 +664,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				IRONFORGE,
 				ORGRIMMAR,
 			},
-		}),
-		ach(64369, {	-- Sockin' Around the Winter Veil Tree
-			maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
-			timeline = { ADDED_12_1_7 },
-		}),
-		ach(64368, {
-			maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
-			timeline = { ADDED_12_1_7 },
 		}),
 		ach(8699, {	-- The Danger Zone
 			provider = { "i", 104318 },	-- Crashin' Thrashin' Flyer Controller
@@ -696,10 +689,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 					-- #endif
 				}),
 			},
-		}),
-		ach(64372, {	-- Tree-fense
-			maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
-			timeline = { ADDED_12_1_7 },
 		}),
 		pvp(ach(252, {	-- With a Little Helper from My Friends
 			provider = { "o", 180796 },	-- PX-238 Winter Wondervolt
@@ -2684,6 +2673,96 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			i(21212, { timeline = { ADDED_1_8_4 } }),	-- Fresh Holly
 			i(34191, { timeline = { ADDED_2_3_0 } }),	-- Handful of Snowflakes
 			i(21519, { timeline = { ADDED_1_2_0 } }),	-- Mistletoe
+		},
+	}),
+	n(NEIGHBORHOOD_WINTER, {
+		timeline = { ADDED_12_1_7 },
+		maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
+		groups = {
+			n(ACHIEVEMENTS, {
+				ach(64367, {	-- Bells Will Be Ringing
+					crs = {
+						251444,	-- Festive Caroler
+						263636,	-- Festive Caroler
+						263639,	-- Festive Caroler
+						263640,	-- Festive Caroler
+					},
+					coords = {
+						{ 53.7, 33.2, FOUNDERS_POINT },
+						{ 52.1, 55.1, RAZORWIND_SHORES },
+					},
+				}),
+				ach(64371, {	-- Candy Cane Brigade
+					cost = { { "i", 290355, 12 } },	-- 12x Winter Veil Gift
+				}),
+				ach(62502),	-- Master of Merry Mayhem
+				ach(64370),	-- Season's Beatings
+				ach(64369),	-- Sockin' Around the Winter Veil Tree
+				ach(64368),	-- That's Not For You
+				ach(64372),	-- Tree-fense
+			}),
+			n(QUESTS, {
+				q(93998, {	-- Guardian of the Tree
+					qg = 254725,	-- Hobbs Copperpinch
+					coords = {
+						{ 54.1, 33.7, FOUNDERS_POINT },
+						{ 51.9, 54.0, RAZORWIND_SHORES },
+					},
+				}),
+				q(100134, {	-- Tree-fense!
+					sourceQuest = 93998,	-- Guardian of the Tree
+					qg = 254725,	-- Hobbs Copperpinch
+					coords = {
+						{ 54.1, 33.7, FOUNDERS_POINT },
+						{ 51.9, 54.0, RAZORWIND_SHORES },
+					},
+				}),
+				-- Dailies
+				q(99601, {	-- A Musical Gift
+					description = "Given to you after successfull Caroling.",
+					provider = { "o", 706627 },	-- A Musical Gift
+					coords = {
+						{ 53.7, 33.2, FOUNDERS_POINT },
+						{ 52.1, 55.1, RAZORWIND_SHORES },
+					},
+					isdaily = true,	-- Assumption
+				}),
+				q(99681, {	-- A Slightly Damp Gift
+					qg = 278488,	-- A Slightly Damp Gift
+					coords = {
+						{ 53.1, 35.4, FOUNDERS_POINT },
+						{ 52.5, 55.3, RAZORWIND_SHORES },
+					},
+					isdaily = true,	-- Assumption
+				}),
+				q(99644, {	-- A Wintery Fresh Gift
+					description = "Drops on the ground after successfully handing away first batch of Winter Veil Gifts.",
+					provider = { "o", 706918 },	-- A Wintery Fresh Gift
+					maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
+					cost = { { "i", 290355, 3 } },	-- 3x Winter Veil Gift
+					isdaily = true,	-- Assumption
+				}),
+				q(93452, {	-- Retrieved Crumpled Present
+					description = "Given to you after failing to defend a 'Tree-fense' event.",
+					provider = { "o", 613217 },	-- Retrieved Crumpled Present
+					maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
+					isdaily = true,	-- Assumption
+				}),
+				n(REWARDS, {
+					i(ENCHANTED_SNOWFLAKE),
+				}),
+			}),
+			n(TREASURES, {
+				o(569209, {	-- Candy Cane Gift Dispenser
+					coords = {
+						{ 53.7, 33.7, FOUNDERS_POINT },
+						{ 51.8, 54.1, RAZORWIND_SHORES },
+					},
+					groups = {
+						i(290355, { description = "Counts towards the Achievement even if thrown at NPCs." }),	-- Winter Veil Gift
+					},
+				}),
+			}),
 		},
 	}),
 	n(ZONE_DROPS, {
