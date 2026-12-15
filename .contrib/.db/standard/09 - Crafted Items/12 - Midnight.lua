@@ -2,10 +2,10 @@
 --    C R A F T A B L E S   M O D U L E    --
 ---------------------------------------------
 root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDED_12_0_1_LAUNCH } }, {
-	i(232875, {timeline = { REMOVED_12_1_0 }}),	-- Spark of Radiance
-	i(274476, {timeline = { ADDED_12_1_0 }}),	-- Spark of Tides
+	i(232875, { timeline = { REMOVED_12_1_0 } }),	-- Spark of Radiance
+	i(274476, { timeline = { ADDED_12_1_0 } }),	-- Spark of Tides
 	n(DECOR, {
-		o_repeated({	-- Dornic Fir Lumber
+		o_repeated({	-- Thalassian Lumber
 			maps = {
 				MAP.MIDNIGHT.EVERSONG_WOODS,
 				MAP.MIDNIGHT.SILVERMOON_CITY,
@@ -21,6 +21,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 				o(618520),	-- [Harandar]
 				o(618519),	-- [Voidstorm/Masters' Perch]
 				o(618518),	-- [Zul'Aman/Atal'Aman]
+				o(672536),	-- [The Coiled Isle]
 				-- Drops
 				i(256963),	-- Thalassian Lumber
 			},
@@ -28,8 +29,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 	}),
 	prof(ALCHEMY, {
 		filter(CONSUMABLES, {
-			i(271889, {timeline = { ADDED_12_1_0 }}),	-- Alluring Nostrum+
-			i(271890, {timeline = { ADDED_12_1_0 }}),	-- Alluring Nostrum++
+			i(271889, { timeline = { ADDED_12_1_0 } }),	-- Alluring Nostrum+
+			i(271890, { timeline = { ADDED_12_1_0 } }),	-- Alluring Nostrum++
 			i(241299),	-- Amani Extract+
 			i(241298),	-- Amani Extract++
 			i(241319, {	-- Cauldron of Sin'dorei Flasks+
@@ -44,8 +45,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 				i(245933),	-- Fleeting Flask of the Magisters++
 				i(245929),	-- Fleeting Flask of the Shattered Sun++
 			}),
-			i(271883, {timeline = { ADDED_12_1_0 }}),	-- Concentrated Silvermoon Health Potion+
-			i(271884, {timeline = { ADDED_12_1_0 }}),	-- Concentrated Silvermoon Health Potion++
+			i(271883, { timeline = { ADDED_12_1_0 } }),	-- Concentrated Silvermoon Health Potion+
+			i(271884, { timeline = { ADDED_12_1_0 } }),	-- Concentrated Silvermoon Health Potion++
 			i(241293),	-- Draught of Rampant Abandon+
 			i(241292),	-- Draught of Rampant Abandon++
 			i(241339),	-- Enlightenment Tonic+
@@ -72,8 +73,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			i(241286),	-- Light's Preservation++
 			i(241301),	-- Lightfused Mana Potion+
 			i(241300),	-- Lightfused Mana Potion++
-			i(271886, {timeline = { ADDED_12_1_0 }}),	-- Liquid Luster+
-			i(271887, {timeline = { ADDED_12_1_0 }}),	-- Liquid Luster++
+			i(271886, { timeline = { ADDED_12_1_0 } }),	-- Liquid Luster+
+			i(271887, { timeline = { ADDED_12_1_0 } }),	-- Liquid Luster++
 			i(241295),	-- Potion of Devoured Dreams+
 			i(241294),	-- Potion of Devoured Dreams++
 			i(241289),	-- Potion of Recklessness+
@@ -91,7 +92,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 				i(245911),	-- Fleeting Draught of Rampant Abandon+
 				i(245897),	-- Fleeting Light's Potential+
 				i(245917),	-- Fleeting Lightfused Mana Potion+
-				i(274763, {timeline = {ADDED_12_1_0}}),	-- Fleeting Liquid Luster+
+				i(274763, { timeline = { ADDED_12_1_0 } }),	-- Fleeting Liquid Luster+
 				i(245905),	-- Fleeting Potion of Devoured Dreams+
 				i(245903),	-- Fleeting Potion of Recklessness+
 				i(245900),	-- Fleeting Potion of Zealotry+
@@ -101,7 +102,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 				i(245910),	-- Fleeting Draught of Rampant Abandon++
 				i(245898),	-- Fleeting Light's Potential++
 				i(245916),	-- Fleeting Lightfused Mana Potion++
-				i(274764, {timeline = {ADDED_12_1_0}}),	-- Fleeting Liquid Luster++
+				i(274764, { timeline = { ADDED_12_1_0 } }),	-- Fleeting Liquid Luster++
 				i(245904),	-- Fleeting Potion of Devoured Dreams++
 				i(245902),	-- Fleeting Potion of Recklessness++
 				i(245901),	-- Fleeting Potion of Zealotry++
@@ -110,7 +111,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		}),
 		n(DECOR, {
 			i(262355),	-- Entropic Illuminant (DECOR!)
-			i(279359, {timeline = { ADDED_12_1_0 }}),	-- Ersatz Venom Splatter (DECOR!)
+			i(279359, { timeline = { ADDED_12_1_0 } }),	-- Ersatz Venom Splatter (DECOR!)
 			i(262356),	-- Haranir Preserving Agents (DECOR!)
 			i(262354),	-- Riftstone (DECOR!)
 			i(253506),	-- Rootbound Vat (DECOR!)
@@ -119,7 +120,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		}),
 		n(FIRST_CRAFTS_HEADER, sharedData({
 			requireSkill = ALCHEMY,
-		},{
+		}, {
 			-- Light Potions
 			fc(1230886),	-- Enlightenment Tonic
 			fc(1230865),	-- Lightfused Mana Potion
@@ -229,10 +230,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			i(260232),	-- Thalassian Skeleton Key
 		}),
 		n(DECOR, {
-			i(275305, {timeline = { ADDED_12_1_0 }}),	-- Amani Forgemaster's Decorative Spear (DECOR!)
-			i(279329, {timeline = { ADDED_12_1_0 }}),	-- Amani Forgemaster's Rack (DECOR!)
-			i(275303, {timeline = { ADDED_12_1_0 }}),	-- Amani Forgemaster's Workbench (DECOR!)
-			i(263709, {timeline = { ADDED_12_1_0 }}),	-- Amani Forgemaster's Workbench (DECOR!)
+			i(275305, { timeline = { ADDED_12_1_0 } }),	-- Amani Forgemaster's Decorative Spear (DECOR!)
+			i(279329, { timeline = { ADDED_12_1_0 } }),	-- Amani Forgemaster's Rack (DECOR!)
+			i(275303, { timeline = { ADDED_12_1_0 } }),	-- Amani Forgemaster's Workbench (DECOR!)
+			i(263709, { timeline = { ADDED_12_1_0 } }),	-- Amani Forgemaster's Workbench (DECOR!)
 			i(262451),	-- Gilded Silvermoon Anvil (DECOR!)
 			i(262457),	-- Gilded Silvermoon Hanger (DECOR!)
 			i(262452),	-- Masterwork Crafting Hammer (DECOR!)
@@ -345,40 +346,40 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			i(238020),	-- Thalassian Master Repair Hammer
 		}),
 		filter(PROFESSION_EQUIPMENT, {
-			i(238018, {requireSkill = BLACKSMITHING}),	-- Sun-Blessed Blacksmith's Hammer
-			i(237952, {requireSkill = BLACKSMITHING}),	-- Sun-Blessed Blacksmith's Toolbox
-			i(246537, {requireSkill = BLACKSMITHING}),	-- Sunforged Blacksmith's Hammer
-			i(259230, {requireSkill = BLACKSMITHING}),	-- Sunforged Blacksmith's Toolbox
-			i(238013, {requireSkill = BLACKSMITHING}),	-- Thalassian Blacksmith's Hammer
-			i(237948, {requireSkill = BLACKSMITHING}),	-- Thalassian Blacksmith's Toolbox
-			i(238014, {requireSkill = HERBALISM}),	-- Sun-Blessed Sickle
-			i(246533, {requireSkill = HERBALISM}),	-- Sunforged Sickle
-			i(238009, {requireSkill = HERBALISM}),	-- Thalassian Sickle
-			i(238017, {requireSkill = LEATHERWORKING}),	-- Sun-Blessed Leatherworker's Knife
-			i(237951, {requireSkill = LEATHERWORKING}),	-- Sun-Blessed Leatherworker's Toolset
-			i(246536, {requireSkill = LEATHERWORKING}),	-- Sunforged Leatherworker's Knife
-			i(259232, {requireSkill = LEATHERWORKING}),	-- Sunforged Leatherworker's Toolset
-			i(238012, {requireSkill = LEATHERWORKING}),	-- Thalassian Leatherworker's Knife
+			i(238018, { requireSkill = BLACKSMITHING }),	-- Sun-Blessed Blacksmith's Hammer
+			i(237952, { requireSkill = BLACKSMITHING }),	-- Sun-Blessed Blacksmith's Toolbox
+			i(246537, { requireSkill = BLACKSMITHING }),	-- Sunforged Blacksmith's Hammer
+			i(259230, { requireSkill = BLACKSMITHING }),	-- Sunforged Blacksmith's Toolbox
+			i(238013, { requireSkill = BLACKSMITHING }),	-- Thalassian Blacksmith's Hammer
+			i(237948, { requireSkill = BLACKSMITHING }),	-- Thalassian Blacksmith's Toolbox
+			i(238014, { requireSkill = HERBALISM }),	-- Sun-Blessed Sickle
+			i(246533, { requireSkill = HERBALISM }),	-- Sunforged Sickle
+			i(238009, { requireSkill = HERBALISM }),	-- Thalassian Sickle
+			i(238017, { requireSkill = LEATHERWORKING }),	-- Sun-Blessed Leatherworker's Knife
+			i(237951, { requireSkill = LEATHERWORKING }),	-- Sun-Blessed Leatherworker's Toolset
+			i(246536, { requireSkill = LEATHERWORKING }),	-- Sunforged Leatherworker's Knife
+			i(259232, { requireSkill = LEATHERWORKING }),	-- Sunforged Leatherworker's Toolset
+			i(238012, { requireSkill = LEATHERWORKING }),	-- Thalassian Leatherworker's Knife
 			i(237947, {	-- Thalassian Leatherworker's Toolset
 				requireSkill = LEATHERWORKING,
 				sourceID = 287208,
 				collectible = false,
 			}),
-			i(238015, {requireSkill = MINING}),	-- Sun-Blessed Pickaxe
-			i(246534, {requireSkill = MINING}),	-- Sunforged Pickaxe
-			i(238010, {requireSkill = MINING}),	-- Thalassian Pickaxe
-			i(238016, {requireSkill = SKINNING}),	-- Sun-Blessed Skinning Knife
-			i(246535, {requireSkill = SKINNING}),	-- Sunforged Skinning Knife
-			i(238011, {requireSkill = SKINNING}),	-- Thalassian Skinning Knife
-			i(237950, {requireSkill = TAILORING}),	-- Sun-Blessed Needle Set
-			i(259234, {requireSkill = TAILORING}),	-- Sunforged Needle Set
-			i(237946, {requireSkill = TAILORING}),	-- Thalassian Needle Set
+			i(238015, { requireSkill = MINING }),	-- Sun-Blessed Pickaxe
+			i(246534, { requireSkill = MINING }),	-- Sunforged Pickaxe
+			i(238010, { requireSkill = MINING }),	-- Thalassian Pickaxe
+			i(238016, { requireSkill = SKINNING }),	-- Sun-Blessed Skinning Knife
+			i(246535, { requireSkill = SKINNING }),	-- Sunforged Skinning Knife
+			i(238011, { requireSkill = SKINNING }),	-- Thalassian Skinning Knife
+			i(237950, { requireSkill = TAILORING }),	-- Sun-Blessed Needle Set
+			i(259234, { requireSkill = TAILORING }),	-- Sunforged Needle Set
+			i(237946, { requireSkill = TAILORING }),	-- Thalassian Needle Set
 		}),
 		filter(REAGENTS, {
 			i(238202),	-- Gloaming Alloy+
 			i(238203),	-- Gloaming Alloy++
-			i(273059, {timeline = { ADDED_12_1_0 }}),	-- Hunter's Ritual Stone+
-			i(273060, {timeline = { ADDED_12_1_0 }}),	-- Hunter's Ritual Stone++
+			i(273059, { timeline = { ADDED_12_1_0 } }),	-- Hunter's Ritual Stone+
+			i(273060, { timeline = { ADDED_12_1_0 } }),	-- Hunter's Ritual Stone++
 			i(238197),	-- Refulgent Copper Ingot+
 			i(238198),	-- Refulgent Copper Ingot++
 			i(238204),	-- Sterling Alloy+
@@ -418,7 +419,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		}),
 	}),
 	prof(COOKING, {
-		i(275264, {timeline = { ADDED_12_1_0 }}),	-- Amani Cornucopia
+		i(275264, { timeline = { ADDED_12_1_0 } }),	-- Amani Cornucopia
 		i(242287),	-- Arcano Cutlets
 		i(242298),	-- Argentleaf Tea
 		i(242301),	-- Azeroot Tea
@@ -431,7 +432,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		i(242277),	-- Crimson Calamari
 		i(242292),	-- Eversong Pudding
 		i(242309),	-- Farstrider Rations
-		i(275266, {timeline = { ADDED_12_1_0 }}),	-- Feast of Knowledge
+		i(275266, { timeline = { ADDED_12_1_0 } }),	-- Feast of Knowledge
 		i(242286),	-- Fel-Kissed Filet
 		i(242294),	-- Felberry Figs
 		i(255848),	-- Flora Frenzy
@@ -440,7 +441,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		i(242281),	-- Glitter Skewers
 		i(255846),	-- Harandar Celebration
 		i(242295),	-- Hearthflame Supper
-		i(275267, {timeline = { ADDED_12_1_0 }}),	-- Hearty Amani Cornucopia
+		i(275267, { timeline = { ADDED_12_1_0 } }),	-- Hearty Amani Cornucopia
 		i(242759),	-- Hearty Arcano Cutlets
 		i(242768),	-- Hearty Bloodthistle-Wrapped Cutlets
 		i(242769),	-- Hearty Bloom Skewers
@@ -452,7 +453,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		i(242764),	-- Hearty Eversong Pudding
 		i(242776),	-- Hearty Farstrider Rations
 		i(228721),	-- Hearty Feast
-		i(275269, {timeline = { ADDED_12_1_0 }}),	-- Hearty Feast of Knowledge
+		i(275269, { timeline = { ADDED_12_1_0 } }),	-- Hearty Feast of Knowledge
 		i(242758),	-- Hearty Fel-Kissed Filet
 		i(242766),	-- Hearty Felberry Figs
 		i(268680),	-- Hearty Flora Frenzy
@@ -463,11 +464,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		i(266996),	-- Hearty Harandar Celebration
 		i(242767),	-- Hearty Hearthflame Supper
 		i(268679),	-- Hearty Impossibly Royal Roast
-		i(275268, {timeline = { ADDED_12_1_0 }}),	-- Hearty Loa's Gathering
+		i(275268, { timeline = { ADDED_12_1_0 } }),	-- Hearty Loa's Gathering
 		i(242770),	-- Hearty Mana-Infused Stew
 		i(242754),	-- Hearty Null and Void Plate
 		i(242775),	-- Hearty Portable Snack
-		i(275262, {timeline = { ADDED_12_1_0 }}),	-- Hearty Puffer Plate
+		i(275262, { timeline = { ADDED_12_1_0 } }),	-- Hearty Puffer Plate
 		i(242744),	-- Hearty Quel'dorei Medley
 		i(242774),	-- Hearty Quick Sandwich
 		i(242747),	-- Hearty Royal Roast
@@ -477,20 +478,20 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		i(242771),	-- Hearty Spiced Biscuits
 		i(242755),	-- Hearty Sun-Seared Lumifin
 		i(242765),	-- Hearty Sunwell Delight
-		i(275263, {timeline = { ADDED_12_1_0 }}),	-- Hearty Sweet-And-Sour Skewers
+		i(275263, { timeline = { ADDED_12_1_0 } }),	-- Hearty Sweet-And-Sour Skewers
 		i(242750),	-- Hearty Tasty Smoked Tetra
 		i(242760),	-- Hearty Twilight Angler's Medley
-		i(275259, {timeline = { ADDED_12_1_0 }}),	-- Hearty Venom-Spiced Cutlets
+		i(275259, { timeline = { ADDED_12_1_0 } }),	-- Hearty Venom-Spiced Cutlets
 		i(242756),	-- Hearty Void-Kissed Fish Rolls
 		i(242757),	-- Hearty Warped Wise Wings
 		i(242762),	-- Hearty Wise Tails
 		i(255847),	-- Impossibly Royal Roast
-		i(275265, {timeline = { ADDED_12_1_0 }}),	-- Loa's Gathering
+		i(275265, { timeline = { ADDED_12_1_0 } }),	-- Loa's Gathering
 		i(242297),	-- Mana Lily Tea
 		i(242303),	-- Mana-Infused Stew
 		i(242282),	-- Null and Void Plate
 		i(242308),	-- Portable Snack
-		i(275260, {timeline = { ADDED_12_1_0 }}),	-- Puffer Plate
+		i(275260, { timeline = { ADDED_12_1_0 } }),	-- Puffer Plate
 		i(242272),	-- Quel'dorei Medley
 		i(242307),	-- Quick Sandwich
 		i(242275),	-- Royal Roast
@@ -501,12 +502,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		i(242304),	-- Spiced Biscuits
 		i(242283),	-- Sun-Seared Lumifin
 		i(242293),	-- Sunwell Delight
-		i(275261, {timeline = { ADDED_12_1_0 }}),	-- Sweet-And-Sour Skewers
+		i(275261, { timeline = { ADDED_12_1_0 } }),	-- Sweet-And-Sour Skewers
 		i(242278),	-- Tasty Smoked Tetra
 		i(253403),	-- Thalassian Fillet
 		i(242300),	-- Tranquility Bloom Tea
 		i(242288),	-- Twilight Angler's Medley
-		i(275258, {timeline = { ADDED_12_1_0 }}),	-- Venom-Spiced Cutlets
+		i(275258, { timeline = { ADDED_12_1_0 } }),	-- Venom-Spiced Cutlets
 		i(242284),	-- Void-Kissed Fish Rolls
 		i(242285),	-- Warped Wise Wings
 		i(242290),	-- Wise Tails
@@ -616,7 +617,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		}),
 		n(FIRST_CRAFTS_HEADER, sharedData({
 			requireSkill = ENCHANTING,
-		},{
+		}, {
 			-- Rods
 			fc(1236487),	-- Runed Brilliant Silver Rod
 			fc(1236488),	-- Runed Dazzling Thorium Rod
@@ -768,9 +769,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			i(244037),	-- Illusory Adornment - Voidtouched++
 		}),
 		filter(PROFESSION_EQUIPMENT, {
-			i(244176, {requireSkill = ENCHANTING}),	-- Runed Brilliant Silver Rod
-			i(244177, {requireSkill = ENCHANTING}),	-- Runed Dazzling Thorium Rod
-			i(244175, {requireSkill = ENCHANTING}),	-- Runed Refulgent Copper Rod
+			i(244176, { requireSkill = ENCHANTING }),	-- Runed Brilliant Silver Rod
+			i(244177, { requireSkill = ENCHANTING }),	-- Runed Dazzling Thorium Rod
+			i(244175, { requireSkill = ENCHANTING }),	-- Runed Refulgent Copper Rod
 		}),
 		header(HEADERS.Spell, 1280394, {	-- Radiant Shatter
 			i(267393),	-- Radiant Shatter
@@ -801,8 +802,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			i(244027),	-- Enchant Weapon - Flames of the Sin'dorei++
 			i(243970),	-- Enchant Weapon - Jan'alai's Precision+
 			i(243971),	-- Enchant Weapon - Jan'alai's Precision++
-			i(273071, {timeline = { ADDED_12_1_0 }}),	-- Enchant Weapon - Rite of the Hash'ey+
-			i(273072, {timeline = { ADDED_12_1_0 }}),	-- Enchant Weapon - Rite of the Hash'ey++
+			i(273071, { timeline = { ADDED_12_1_0 } }),	-- Enchant Weapon - Rite of the Hash'ey+
+			i(273072, { timeline = { ADDED_12_1_0 } }),	-- Enchant Weapon - Rite of the Hash'ey++
 			i(243968),	-- Enchant Weapon - Strength of Halazzi+
 			i(243969),	-- Enchant Weapon - Strength of Halazzi++
 			i(243998),	-- Enchant Weapon - Worldsoul Aegis+
@@ -873,10 +874,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			i(257750),	-- Laced Zoomshots++
 		}),
 		n(DECOR, {
-			i(279341, {timeline = { ADDED_12_1_0 }}),	-- Aetherlume Field Lamp (DECOR!)
+			i(279341, { timeline = { ADDED_12_1_0 } }),	-- Aetherlume Field Lamp (DECOR!)
 			i(246460),	-- Ambient Aethercharged Crystal (DECOR!)
-			i(279337, {timeline = { ADDED_12_1_0 }}),	-- Coiled Amani Hookshot (DECOR!)
-			i(279339, {timeline = { ADDED_12_1_0 }}),	-- Proudmoore Ship-in-a-Bottle (DECOR!)
+			i(279337, { timeline = { ADDED_12_1_0 } }),	-- Coiled Amani Hookshot (DECOR!)
+			i(279339, { timeline = { ADDED_12_1_0 } }),	-- Proudmoore Ship-in-a-Bottle (DECOR!)
 			i(262617),	-- Ren'dorei Crafting Framework (DECOR!)
 			i(263049),	-- Ren'dorei Lightpost (DECOR!)
 			i(262465),	-- Ren'dorei Stargazer (DECOR!)
@@ -886,7 +887,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		}),
 		n(FIRST_CRAFTS_HEADER, sharedData({
 			requireSkill = ENGINEERING,
-		},{
+		}, {
 			-- Parts
 			FirstCraft(90138, 1229755);	-- Song Gear
 			FirstCraft(90229, 1229853);	-- Soul Sprocket
@@ -911,19 +912,19 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			FirstCraft(90318, 1229921);	-- HU5H, Nonchalant Pup
 			FirstCraft(90308, 1229924);	-- M3DDY
 			FirstCraft(90300, 1229917);	-- M3DDY, Travel-Sized
-			fc(1297585, {timeline = { ADDED_12_1_0 }}),	-- R0CKY
-			fc(1305148, {timeline = { ADDED_12_1_0 }}),	-- R0CKY-To-Go
+			fc(1297585, { timeline = { ADDED_12_1_0 } }),	-- R0CKY
+			fc(1305148, { timeline = { ADDED_12_1_0 } }),	-- R0CKY-To-Go
 			FirstCraft(90302, 1229926);	-- W-47CH D0G
 			-- Decor
-			fc(1296503, {timeline = { ADDED_12_1_0 }}),	-- Aetherlume Field Lamp
-			fc(1296501, {timeline = { ADDED_12_1_0 }}),	-- Coiled Amani Hookshot
-			fc(1296502, {timeline = { ADDED_12_1_0 }}),	-- Proudmoore Ship-in-a-Bottle
+			fc(1296503, { timeline = { ADDED_12_1_0 } }),	-- Aetherlume Field Lamp
+			fc(1296501, { timeline = { ADDED_12_1_0 } }),	-- Coiled Amani Hookshot
+			fc(1296502, { timeline = { ADDED_12_1_0 } }),	-- Proudmoore Ship-in-a-Bottle
 			-- Guns
 			fc(1282455),	-- Evercore Dome Dinger
 			fc(1282456),	-- P.O.W. x3
 			fc(1282457),	-- Thalassian Competitor's Rifle
 			-- Toys
-			fc(1297647, {timeline = { ADDED_12_1_0 }}),	-- G-00
+			fc(1297647, { timeline = { ADDED_12_1_0 } }),	-- G-00
 			-- Cloth Equipment
 			FirstCraft(90259, 1229870);	-- Aetherlume Eye Wrap
 			FirstCraft(90263, 1229874);	-- Aetherlume Silken Cuffs
@@ -1006,33 +1007,33 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			i(248486),	-- Emergency Soul Link+
 			i(269586),	-- Emergency Soul Link++
 			i(248137),	-- M3DDY
-			i(275676, {timeline = { ADDED_12_1_0 }}),	-- R0CKY-To-Go
+			i(275676, { timeline = { ADDED_12_1_0 } }),	-- R0CKY-To-Go
 			i(248409),	-- W-47CH D0G
 			i(257751),	-- Weighted Boomshots+
 			i(257752),	-- Weighted Boomshots++
 		}),
 		filter(PROFESSION_EQUIPMENT, {
-			i(244713, {requireSkill = JEWELCRAFTING}),	-- Farstrider Clampers
-			i(244707, {requireSkill = TAILORING}),	-- Farstrider Fabric Cutters
-			i(244715, {requireSkill = MINING}),	-- Farstrider Hardhat
-			i(244711, {requireSkill = FISHING}),	-- Farstrider Hobbyist Rod
-			i(244719, {requireSkill = MINING}),	-- Farstrider Rock Satchel
-			i(259181, {requireSkill = JEWELCRAFTING}),	-- Giga-Gem Grippers
-			i(259171, {requireSkill = ENGINEERING}),	-- Head-Mounted Beam Bummer
-			i(259175, {requireSkill = MINING}),	-- Heavy-Duty Rock Assister
-			i(244720, {requireSkill = MINING}),	-- Junker's Big Ol' Bag
-			i(244709, {requireSkill = ENGINEERING}),	-- Junker's Junk Visor
-			i(244717, {requireSkill = ENGINEERING}),	-- Junker's Multitool
-			i(259173, {requireSkill = MINING}),	-- Rock Bonkin' Hardhat
-			i(259177, {requireSkill = TAILORING}),	-- Self-Sharpening Sin'dorei Snippers
-			i(244712, {requireSkill = FISHING}),	-- Sin'dorei Angler's Rod
-			i(244714, {requireSkill = JEWELCRAFTING}),	-- Sin'dorei Clampers
-			i(244716, {requireSkill = MINING}),	-- Sin'dorei Gilded Hardhat
-			i(244710, {requireSkill = ENGINEERING}),	-- Sin'dorei Headlamp
-			i(259179, {requireSkill = FISHING}),	-- Sin'dorei Reeler's Rod
-			i(244708, {requireSkill = TAILORING}),	-- Sin'dorei Snippers
-			i(244718, {requireSkill = ENGINEERING}),	-- Turbo-Junker's Multitool v1
-			i(259183, {requireSkill = ENGINEERING}),	-- Turbo-Junker's Multitool v9
+			i(244713, { requireSkill = JEWELCRAFTING }),	-- Farstrider Clampers
+			i(244707, { requireSkill = TAILORING }),	-- Farstrider Fabric Cutters
+			i(244715, { requireSkill = MINING }),	-- Farstrider Hardhat
+			i(244711, { requireSkill = FISHING }),	-- Farstrider Hobbyist Rod
+			i(244719, { requireSkill = MINING }),	-- Farstrider Rock Satchel
+			i(259181, { requireSkill = JEWELCRAFTING }),	-- Giga-Gem Grippers
+			i(259171, { requireSkill = ENGINEERING }),	-- Head-Mounted Beam Bummer
+			i(259175, { requireSkill = MINING }),	-- Heavy-Duty Rock Assister
+			i(244720, { requireSkill = MINING }),	-- Junker's Big Ol' Bag
+			i(244709, { requireSkill = ENGINEERING }),	-- Junker's Junk Visor
+			i(244717, { requireSkill = ENGINEERING }),	-- Junker's Multitool
+			i(259173, { requireSkill = MINING }),	-- Rock Bonkin' Hardhat
+			i(259177, { requireSkill = TAILORING }),	-- Self-Sharpening Sin'dorei Snippers
+			i(244712, { requireSkill = FISHING }),	-- Sin'dorei Angler's Rod
+			i(244714, { requireSkill = JEWELCRAFTING }),	-- Sin'dorei Clampers
+			i(244716, { requireSkill = MINING }),	-- Sin'dorei Gilded Hardhat
+			i(244710, { requireSkill = ENGINEERING }),	-- Sin'dorei Headlamp
+			i(259179, { requireSkill = FISHING }),	-- Sin'dorei Reeler's Rod
+			i(244708, { requireSkill = TAILORING }),	-- Sin'dorei Snippers
+			i(244718, { requireSkill = ENGINEERING }),	-- Turbo-Junker's Multitool v1
+			i(259183, { requireSkill = ENGINEERING }),	-- Turbo-Junker's Multitool v9
 		}),
 		filter(REAGENTS, {
 			i(257735),	-- B0P, Curator of Booms+
@@ -1099,7 +1100,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			r(1229928),	-- Wormhole Generator: Quel'Thalas
 		}),
 		filter(TOYS, {
-			i(275683, {timeline = { ADDED_12_1_0 }}),	-- G-00 (TOY!)
+			i(275683, { timeline = { ADDED_12_1_0 } }),	-- G-00 (TOY!)
 			i(248485),	-- Wormhole Generator: Quel'Thalas (TOY!)
 		}),
 		n(WEAPONS, {
@@ -1138,9 +1139,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 				i(275324),	-- Technique: Inscribed Amani Mural (RECIPE!)
 			},
 		}),
-		filter(BATTLE_PETS, {
-			i(260942),	-- Bubbly Snapling (PET!)
-		}),
+		filter(BATTLE_PETS, { i(260942) }),	-- Bubbly Snapling (PET!)
 		filter(COSMETIC, {
 			i(266393),	-- Farstrider's Gilded Bow (COSMETIC!)
 			i(266396),	-- Farstrider's Solemn Bow (COSMETIC!)
@@ -1159,46 +1158,46 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			i(266387),	-- Sanctum Magister's Pylon (COSMETIC!)
 		}),
 		n(DISCOVERY, {
-			r(1295411, {timeline = { ADDED_12_1_0 }}),	-- Blightswarmer
+			r(1295411, { timeline = { ADDED_12_1_0 } }),	-- Blightswarmer
 			r_withQuest(1225274, 88614),	-- Blood Hunter
 			r_withQuest(1225266, 88606),	-- Bloomtail Minnow
-			r(1295408, {timeline = { ADDED_12_1_0 }}),	-- Coiled Stargorger
-			r(1295409, {timeline = { ADDED_12_1_0 }}),	-- Dirty Darter
+			r(1295408, { timeline = { ADDED_12_1_0 } }),	-- Coiled Stargorger
+			r(1295409, { timeline = { ADDED_12_1_0 } }),	-- Dirty Darter
 			r_withQuest(1225283, 88620),	-- Eversong Trout
 			r_withQuest(1225276, 88612),	-- Fungalskin Pike
-			r(1305973, {timeline = { ADDED_12_1_0 }}),	-- Giggling Skull
+			r(1305973, { timeline = { ADDED_12_1_0 } }),	-- Giggling Skull
 			r_withQuest(1225275, 88619),	-- Gore Guppy
-			r(1305975, {timeline = { ADDED_12_1_0 }}),	-- Grotesque Sturgeon
-			r(1225337, {learnedAt=150}),	-- Harandar
+			r(1305975, { timeline = { ADDED_12_1_0 } }),	-- Grotesque Sturgeon
+			r(1225337, { learnedAt = 150 }),	-- Harandar
 			r_withQuest(1225267, 88618),	-- Hollow Grouper
-			r(1305979, {timeline = { ADDED_12_1_0 }}),	-- Loathsome Anglerfish
+			r(1305979, { timeline = { ADDED_12_1_0 } }),	-- Loathsome Anglerfish
 			r_withQuest(1225284, 88613),	-- Lucky Loa
 			r_withQuest(1225270, 88603),	-- Lynxfish
-			r(1305976, {timeline = { ADDED_12_1_0 }}),	-- Many-Eyed Flounder
+			r(1305976, { timeline = { ADDED_12_1_0 } }),	-- Many-Eyed Flounder
 			r_withQuest(1225268, 88617),	-- Null Voidfish
 			r_withQuest(1225273, 88610),	-- Ominous Octopus
-			r(1305972, {timeline = { ADDED_12_1_0 }}),	-- Oozing Goby
-			r(1295410, {timeline = { ADDED_12_1_0 }}),	-- Polluted Puffer
+			r(1305972, { timeline = { ADDED_12_1_0 } }),	-- Oozing Goby
+			r(1295410, { timeline = { ADDED_12_1_0 } }),	-- Polluted Puffer
 			r_withQuest(1225277, 88609),	-- Restored Songfish
 			r_withQuest(1225269, 88604),	-- Root Crab
 			r_withQuest(1225271, 88615),	-- Shimmersiren
 			r_withQuest(1225272, 88607),	-- Shimmer Spinefish
 			r_withQuest(1225245, 88602),	-- Sin'dorei Swarmer
-			r(1295404, {timeline = { ADDED_12_1_0 }}),	-- Spotted Killifish
-			r(1295407, {timeline = { ADDED_12_1_0 }}),	-- Sulfurous Sludgefish
+			r(1295404, { timeline = { ADDED_12_1_0 } }),	-- Spotted Killifish
+			r(1295407, { timeline = { ADDED_12_1_0 } }),	-- Sulfurous Sludgefish
 			r_withQuest(1225278, 88621),	-- Sunwell Fish
 			r_withQuest(1225281, 88611),	-- Tender Lumifin
 			--r(1295422, {timeline = { ADDED_12_1_0 }}),	-- Temple Fishing
-			r(1295420, {learnedAt=75}),	-- The Coiled Isle
-			r(1295405, {timeline = { ADDED_12_1_0 }}),	-- Toxic Tlhapi
-			r(1305978, {timeline = { ADDED_12_1_0 }}),	-- Twin-Headed Snipefish
+			r(1295420, { learnedAt = 75 }),	-- The Coiled Isle
+			r(1295405, { timeline = { ADDED_12_1_0 } }),	-- Toxic Tlhapi
+			r(1305978, { timeline = { ADDED_12_1_0 } }),	-- Twin-Headed Snipefish
 			r_withQuest(1225280, 88605),	-- Twisted Tetra
-			r(1295406, {timeline = { ADDED_12_1_0 }}),	-- Ula'tek Snakehead
+			r(1295406, { timeline = { ADDED_12_1_0 } }),	-- Ula'tek Snakehead
 			--r(1295421, {timeline = { ADDED_12_1_0 }}),	-- Venom Fishing
-			r(1225336, {learnedAt=225}),	-- Voidstorm
+			r(1225336, { learnedAt = 225 }),	-- Voidstorm
 			r_withQuest(1225279, 88616),	-- Warping Wise
 			r_withQuest(1225282, 88608),	-- Wyrmfish
-			r(1225335, {learnedAt=75}),	-- Zul'Aman
+			r(1225335, { learnedAt = 75 }),	-- Zul'Aman
 		}),
 		header(HEADERS.Item, 262796, {	-- Midnight Angler's Grand Line
 			i(262796, {	-- Midnight Angler's Grand Line
@@ -1312,7 +1311,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			r_withQuest(1223151, 87736),	-- Lush Sanguithorn
 			r_withQuest(1223148, 87730),	-- Lush Tranquility Bloom
 			r_withQuest(1223139, 87753),	-- Mana Lily
-			r(1301657, {timeline = { ADDED_12_1_0 }}),	-- Overload Cursed Herb
+			r(1301657, { timeline = { ADDED_12_1_0 } }),	-- Overload Cursed Herb
 			r(1225128),	-- Overload Lightfused Herb
 			r(1225137),	-- Overload Primal Herb
 			r(1225144),	-- Overload Voidbound Herb
@@ -1393,7 +1392,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		}),
 		n(FIRST_CRAFTS_HEADER, sharedData({
 			requireSkill = INSCRIPTION,
-		},{
+		}, {
 			-- Reagents
 			FirstCraft(90391, 1230018);	-- Codified Azeroot
 			FirstCraft(90390, 1230017);	-- Munsell Ink
@@ -1490,8 +1489,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			i(245800),	-- Contract: The Silvermoon Court++
 			i(245793),	-- Contract: The Singularity+
 			i(245794),	-- Contract: The Singularity++
-			i(277968, {timeline = { ADDED_12_1_0 }}),	-- Contract: Zul'jarra's Forces+
-			i(277969, {timeline = { ADDED_12_1_0 }}),	-- Contract: Zul'jarra's Forces++
+			i(277968, { timeline = { ADDED_12_1_0 } }),	-- Contract: Zul'jarra's Forces+
+			i(277969, { timeline = { ADDED_12_1_0 } }),	-- Contract: Zul'jarra's Forces++
 			i(245755, {	-- Thalassian Treatise on Alchemy
 				questID = 95127,
 				isWeekly = true,
@@ -1549,8 +1548,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			}),
 			i(245879),	-- Vantus Rune: Radiant+
 			i(245880),	-- Vantus Rune: Radiant++
-			i(272194, {timeline = { ADDED_12_1_0 }}),	-- Vantus Rune: Tides+
-			i(272195, {timeline = { ADDED_12_1_0 }}),	-- Vantus Rune: Tides++
+			i(272194, { timeline = { ADDED_12_1_0 } }),	-- Vantus Rune: Tides+
+			i(272195, { timeline = { ADDED_12_1_0 } }),	-- Vantus Rune: Tides++
 			i(245856),	-- Ace of Blood
 			i(245857),	-- Two of Blood
 			i(245858),	-- Three of Blood
@@ -1585,15 +1584,15 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			i(245845),	-- Eight of Void
 		}),
 		filter(PROFESSION_EQUIPMENT, {
-			i(259205, {requireSkill = ALCHEMY}),	-- Gilded Alchemist's Mixing Rod
-			i(259209, {requireSkill = INSCRIPTION}),	-- Gilded Sin'dorei Quill
-			i(259207, {requireSkill = COOKING}),	-- Gilded Sin'dorei Rolling Pin
-			i(245777, {requireSkill = ALCHEMY}),	-- Hobbyist Alchemist's Mixing Rod
-			i(245779, {requireSkill = COOKING}),	-- Hobbyist Rolling Pin
-			i(245775, {requireSkill = INSCRIPTION}),	-- Hobbyist Scribe's Quill
-			i(245778, {requireSkill = ALCHEMY}),	-- Sin'dorei Alchemist's Mixing Rod
-			i(245776, {requireSkill = INSCRIPTION}),	-- Sin'dorei Quill
-			i(245780, {requireSkill = COOKING}),	-- Sin'dorei Rolling Pin
+			i(259205, { requireSkill = ALCHEMY }),	-- Gilded Alchemist's Mixing Rod
+			i(259209, { requireSkill = INSCRIPTION }),	-- Gilded Sin'dorei Quill
+			i(259207, { requireSkill = COOKING }),	-- Gilded Sin'dorei Rolling Pin
+			i(245777, { requireSkill = ALCHEMY }),	-- Hobbyist Alchemist's Mixing Rod
+			i(245779, { requireSkill = COOKING }),	-- Hobbyist Rolling Pin
+			i(245775, { requireSkill = INSCRIPTION }),	-- Hobbyist Scribe's Quill
+			i(245778, { requireSkill = ALCHEMY }),	-- Sin'dorei Alchemist's Mixing Rod
+			i(245776, { requireSkill = INSCRIPTION }),	-- Sin'dorei Quill
+			i(245780, { requireSkill = COOKING }),	-- Sin'dorei Rolling Pin
 		}),
 		filter(REAGENTS, {
 			i(245764),	-- Codified Azeroot+
@@ -1680,17 +1679,15 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		}),
 	}),
 	prof(JEWELCRAFTING, {
-		n(DISCOVERY, {
-			r(1231132),	-- Midnight Crushing
-		}),
+		n(DISCOVERY, { r(1231132) }),	-- Midnight Crushing
 		n(DECOR, {
 			i(262471),	-- Bejeweled Sin'dorei Lyre (DECOR!)
 			i(262469),	-- Brilliant Phoenix Harp (DECOR!)
-			i(279356, {timeline = { ADDED_12_1_0 }}),	-- Opalescent Amani Peridot (DECOR!)
-			i(279343, {timeline = { ADDED_12_1_0 }}),	-- Piercing Amani Lapis (DECOR!)
+			i(279356, { timeline = { ADDED_12_1_0 } }),	-- Opalescent Amani Peridot (DECOR!)
+			i(279343, { timeline = { ADDED_12_1_0 } }),	-- Piercing Amani Lapis (DECOR!)
 			i(262613),	-- Replica Haranir Mural (DECOR!)
 			i(248965),	-- Resplendent Highborne Statue (DECOR!)
-			i(280762, {timeline = { ADDED_12_1_0 }}),	-- Roaring Amani Garnet (DECOR!)
+			i(280762, { timeline = { ADDED_12_1_0 } }),	-- Roaring Amani Garnet (DECOR!)
 			i(262454),	-- Shining Sin'dorei Hourglass (DECOR!)
 			i(262461),	-- Tenebrous Ren'dorei Armillary (DECOR!)
 		}),
@@ -1703,7 +1700,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		}),
 		n(FIRST_CRAFTS_HEADER, sharedData({
 			requireSkill = JEWELCRAFTING,
-		},{
+		}, {
 			-- Reagents
 			fc(1230477),	-- Prismatic Focusing Iris
 			fc(1230478),	-- Stabilizing Gemstone Bandolier
@@ -1911,18 +1908,18 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			i(251073),	-- Voidstone Shielding Array
 		}),
 		filter(PROFESSION_EQUIPMENT, {
-			i(246527, {requireSkill = ENCHANTING}),	-- Attuned Thalassian Rune-Prism
-			i(240953, {requireSkill = INSCRIPTION}),	-- Bold Biographer's Bifocals
-			i(240954, {requireSkill = INSCRIPTION}),	-- Fantastic Font Focuser
-			i(246524, {requireSkill = INSCRIPTION}),	-- Flawless Text Scrutinizers
-			i(240958, {requireSkill = INSCRIPTION}),	-- Improved Right-Handed Magnifying Glass
-			i(246526, {requireSkill = JEWELCRAFTING}),	-- Mage-Eye Precision Loupes
-			i(240956, {requireSkill = ENCHANTING}),	-- Silvermoon Focusing Shard
-			i(240955, {requireSkill = JEWELCRAFTING}),	-- Silvermoon Loupes
-			i(240960, {requireSkill = ENCHANTING}),	-- Sin'dorei Enchanter's Crystal
-			i(240959, {requireSkill = JEWELCRAFTING}),	-- Sin'dorei Jeweler's Loupes
-			i(240957, {requireSkill = INSCRIPTION}),	-- Sin'dorei Scribe's Spectacles
-			i(246525, {requireSkill = INSCRIPTION}),	-- Thalassian Scribe's Crystalline Lens
+			i(246527, { requireSkill = ENCHANTING }),	-- Attuned Thalassian Rune-Prism
+			i(240953, { requireSkill = INSCRIPTION }),	-- Bold Biographer's Bifocals
+			i(240954, { requireSkill = INSCRIPTION }),	-- Fantastic Font Focuser
+			i(246524, { requireSkill = INSCRIPTION }),	-- Flawless Text Scrutinizers
+			i(240958, { requireSkill = INSCRIPTION }),	-- Improved Right-Handed Magnifying Glass
+			i(246526, { requireSkill = JEWELCRAFTING }),	-- Mage-Eye Precision Loupes
+			i(240956, { requireSkill = ENCHANTING }),	-- Silvermoon Focusing Shard
+			i(240955, { requireSkill = JEWELCRAFTING }),	-- Silvermoon Loupes
+			i(240960, { requireSkill = ENCHANTING }),	-- Sin'dorei Enchanter's Crystal
+			i(240959, { requireSkill = JEWELCRAFTING }),	-- Sin'dorei Jeweler's Loupes
+			i(240957, { requireSkill = INSCRIPTION }),	-- Sin'dorei Scribe's Spectacles
+			i(246525, { requireSkill = INSCRIPTION }),	-- Thalassian Scribe's Crystalline Lens
 		}),
 		filter(REAGENTS, {
 			i(240974),	-- Kaleidoscopic Prism+
@@ -2014,20 +2011,20 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		}),
 		n(DECOR, {
 			i(262449),	-- Embossed Sin'dorei Fur Rug (DECOR!)
-			i(266170, {timeline = { ADDED_12_1_0 }}),	-- Flat Snakeskin Canopy (DECOR!)
-			i(279371, {timeline = { ADDED_12_1_0 }}),	-- Flat Snakeskin Canopy (DECOR!)
+			i(266170, { timeline = { ADDED_12_1_0 } }),	-- Flat Snakeskin Canopy (DECOR!)
+			i(279371, { timeline = { ADDED_12_1_0 } }),	-- Flat Snakeskin Canopy (DECOR!)
 			i(265791),	-- Haranir Canopy Bed (DECOR!)
 			i(253457),	-- Leather-Bound Haranir Wall Shelf (DECOR!)
-			i(279348, {timeline = { ADDED_12_1_0 }}),	-- Mounted Moby (DECOR!)
+			i(279348, { timeline = { ADDED_12_1_0 } }),	-- Mounted Moby (DECOR!)
 			i(264244),	-- Plush Haranir Leather Pillow (DECOR!)
 			i(262589),	-- Simple Haranir Table (DECOR!)
 			i(262600),	-- Stitched Haranir Rug (DECOR!)
-			i(279346, {timeline = { ADDED_12_1_0 }}),	-- Stretched Snakeskin Rack (DECOR!)
+			i(279346, { timeline = { ADDED_12_1_0 } }),	-- Stretched Snakeskin Rack (DECOR!)
 			i(243090),	-- Sturdy Haranir Chair (DECOR!)
 		}),
 		n(FIRST_CRAFTS_HEADER, sharedData({
 			requireSkill = LEATHERWORKING,
-		},{
+		}, {
 			-- Reagents
 			fc(1237577),	-- Blessed Pango Charm
 			fc(1237579),	-- Devouring Banding
@@ -2043,7 +2040,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			fc(1237544),	-- Forest Hunter's Armor Kit
 			fc(1237546),	-- Thalassian Scout Armor Kit
 			-- Mounts
-			fc(1291046, {timeline = { ADDED_12_0_5 }}),	-- Rope Lynx Harness
+			fc(1291046, { timeline = { ADDED_12_0_5 } }),	-- Rope Lynx Harness
 			-- Leather Armor
 			fc(1237489),	-- Hexwoven Strand
 			fc(1237486),	-- Row Walker's Deflectors
@@ -2132,40 +2129,36 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			fc(1237571),	-- Thalassian Wildseeker's Stridercap
 			fc(1237554),	-- Tinker's Handguard
 		})),
-		filter(MISC, {
-			i(244639),	-- Void-Touched Drums
-		}),
+		filter(MISC, { i(244639) }),	-- Void-Touched Drums
 		filter(MOUNTS, {
 			timeline = { ADDED_12_0_5 },
-			groups = {
-				i(270058),	-- Rope Lynx Harness (MOUNT!)
-			},
+			groups = { i(270058) },	-- Rope Lynx Harness (MOUNT!)
 		}),
 		filter(PROFESSION_EQUIPMENT, {
-			i(244629, {requireSkill = JEWELCRAFTING}),	-- Apprentice Jeweler's Apron
-			i(244627, {requireSkill = BLACKSMITHING}),	-- Apprentice Smith's Apron
-			i(244620, {requireSkill = ALCHEMY}),	-- Chemist's Cap
-			i(244615, {requireSkill = HERBALISM}),	-- Eversong Botanist's Satchel
-			i(244623, {requireSkill = SKINNING}),	-- Eversong Hunter's Headcover
-			i(244619, {requireSkill = LEATHERWORKING}),	-- Hideworker's Cover
-			i(244626, {requireSkill = ALCHEMY}),	-- Sin'dorei Alchemist's Hat
-			i(244624, {requireSkill = ENGINEERING}),	-- Sin'dorei Engineer's Gloves
-			i(244628, {requireSkill = BLACKSMITHING}),	-- Sin'dorei Forgemaster's Cover
-			i(244621, {requireSkill = HERBALISM}),	-- Sin'dorei Herbalist's Backpack
-			i(244622, {requireSkill = SKINNING}),	-- Sin'dorei Hunter's Pack
-			i(244630, {requireSkill = JEWELCRAFTING}),	-- Sin'dorei Jeweler's Cover
-			i(244625, {requireSkill = LEATHERWORKING}),	-- Sin'dorei Leathershaper's Smock
-			i(244616, {requireSkill = SKINNING}),	-- Skinner's Backpack
-			i(244617, {requireSkill = SKINNING}),	-- Skinner's Cap
-			i(244812, {requireSkill = ALCHEMY}),	-- Thalassian Alchemist's Mixcap
-			i(244814, {requireSkill = JEWELCRAFTING}),	-- Thalassian Gemshaper's Grand Cover
-			i(244807, {requireSkill = HERBALISM}),	-- Thalassian Herbtender's Cradle
-			i(244811, {requireSkill = LEATHERWORKING}),	-- Thalassian Hideshaper's Regalia
-			i(244813, {requireSkill = BLACKSMITHING}),	-- Thalassian Ironbender's Regalia
-			i(244810, {requireSkill = ENGINEERING}),	-- Thalassian Scrapmaster's Gauntlets
-			i(244809, {requireSkill = SKINNING}),	-- Thalassian Wildseeker's Stridercap
-			i(244808, {requireSkill = SKINNING}),	-- Thalassian Wildseeker's Workbag
-			i(244618, {requireSkill = ENGINEERING}),	-- Tinker's Handguard
+			i(244629, { requireSkill = JEWELCRAFTING }),	-- Apprentice Jeweler's Apron
+			i(244627, { requireSkill = BLACKSMITHING }),	-- Apprentice Smith's Apron
+			i(244620, { requireSkill = ALCHEMY }),	-- Chemist's Cap
+			i(244615, { requireSkill = HERBALISM }),	-- Eversong Botanist's Satchel
+			i(244623, { requireSkill = SKINNING }),	-- Eversong Hunter's Headcover
+			i(244619, { requireSkill = LEATHERWORKING }),	-- Hideworker's Cover
+			i(244626, { requireSkill = ALCHEMY }),	-- Sin'dorei Alchemist's Hat
+			i(244624, { requireSkill = ENGINEERING }),	-- Sin'dorei Engineer's Gloves
+			i(244628, { requireSkill = BLACKSMITHING }),	-- Sin'dorei Forgemaster's Cover
+			i(244621, { requireSkill = HERBALISM }),	-- Sin'dorei Herbalist's Backpack
+			i(244622, { requireSkill = SKINNING }),	-- Sin'dorei Hunter's Pack
+			i(244630, { requireSkill = JEWELCRAFTING }),	-- Sin'dorei Jeweler's Cover
+			i(244625, { requireSkill = LEATHERWORKING }),	-- Sin'dorei Leathershaper's Smock
+			i(244616, { requireSkill = SKINNING }),	-- Skinner's Backpack
+			i(244617, { requireSkill = SKINNING }),	-- Skinner's Cap
+			i(244812, { requireSkill = ALCHEMY }),	-- Thalassian Alchemist's Mixcap
+			i(244814, { requireSkill = JEWELCRAFTING }),	-- Thalassian Gemshaper's Grand Cover
+			i(244807, { requireSkill = HERBALISM }),	-- Thalassian Herbtender's Cradle
+			i(244811, { requireSkill = LEATHERWORKING }),	-- Thalassian Hideshaper's Regalia
+			i(244813, { requireSkill = BLACKSMITHING }),	-- Thalassian Ironbender's Regalia
+			i(244810, { requireSkill = ENGINEERING }),	-- Thalassian Scrapmaster's Gauntlets
+			i(244809, { requireSkill = SKINNING }),	-- Thalassian Wildseeker's Stridercap
+			i(244808, { requireSkill = SKINNING }),	-- Thalassian Wildseeker's Workbag
+			i(244618, { requireSkill = ENGINEERING }),	-- Tinker's Handguard
 		}),
 		filter(REAGENTS, {
 			i(273068, { timeline = ADDED_12_1_0 }),	-- Adorned Fang+
@@ -2200,9 +2193,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 				timeline = { ADDED_12_1_0 },
 				-- this is temporary, I have another idea to streamline how all herb/mine stuff is designed
 				-- to capture proper possible providers and have nice tooltips - Runaway
-				providers = {
-					{ "o", 656001 },	-- Cursed Refulgent Copper
-				},
+				providers = { { "o", 656001 } },	-- Cursed Refulgent Copper
 			}),
 			r(1225818),	-- Overload Lightfused Deposits
 			r(1225817),	-- Overload Primal Deposits
@@ -2344,7 +2335,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		}),
 		n(FIRST_CRAFTS_HEADER, sharedData({
 			requireSkill = TAILORING,
-		},{
+		}, {
 			-- Woven Cloth
 			FirstCraft(90082, 1227926);	-- Arcanoweave Bolt
 			FirstCraft(90018, 1228941);	-- Bright Linen Bandage
@@ -2433,23 +2424,23 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			i(239713),	-- Bright Linen Bandage++
 		}),
 		filter(PROFESSION_EQUIPMENT, {
-			i(239641, {requireSkill = ALCHEMY}),	-- Bright Linen Alchemy Apron
-			i(239643, {requireSkill = ENCHANTING}),	-- Bright Linen Enchanting Hat
-			i(239644, {requireSkill = FISHING}),	-- Bright Linen Fishing Hat
-			i(239645, {requireSkill = HERBALISM}),	-- Bright Linen Herbalism Hat
-			i(239646, {requireSkill = TAILORING}),	-- Bright Linen Tailoring Robe
-			i(239642, {requireSkill = COOKING}),	-- Chef's Bright Linen Cooking Chapeau
-			i(239635, {requireSkill = ALCHEMY}),	-- Elegant Artisan's Alchemy Coveralls
-			i(239636, {requireSkill = COOKING}),	-- Elegant Artisan's Cooking Hat
-			i(239637, {requireSkill = ENCHANTING}),	-- Elegant Artisan's Enchanting Hat
-			i(239638, {requireSkill = FISHING}),	-- Elegant Artisan's Fishing Hat
-			i(239639, {requireSkill = HERBALISM}),	-- Elegant Artisan's Herbalism Hat
-			i(239640, {requireSkill = TAILORING}),	-- Elegant Artisan's Tailoring Robe
-			i(267052, {requireSkill = ALCHEMY}),	-- Thalassian Alchemy Coveralls
-			i(267054, {requireSkill = COOKING}),	-- Thalassian Chef's Chapeau
-			i(267056, {requireSkill = ENCHANTING}),	-- Thalassian Enchanter's Bonnet
-			i(267060, {requireSkill = HERBALISM}),	-- Thalassian Herbalist's Cowl
-			i(267062, {requireSkill = TAILORING}),	-- Thalassian Tailor's Threads
+			i(239641, { requireSkill = ALCHEMY }),	-- Bright Linen Alchemy Apron
+			i(239643, { requireSkill = ENCHANTING }),	-- Bright Linen Enchanting Hat
+			i(239644, { requireSkill = FISHING }),	-- Bright Linen Fishing Hat
+			i(239645, { requireSkill = HERBALISM }),	-- Bright Linen Herbalism Hat
+			i(239646, { requireSkill = TAILORING }),	-- Bright Linen Tailoring Robe
+			i(239642, { requireSkill = COOKING }),	-- Chef's Bright Linen Cooking Chapeau
+			i(239635, { requireSkill = ALCHEMY }),	-- Elegant Artisan's Alchemy Coveralls
+			i(239636, { requireSkill = COOKING }),	-- Elegant Artisan's Cooking Hat
+			i(239637, { requireSkill = ENCHANTING }),	-- Elegant Artisan's Enchanting Hat
+			i(239638, { requireSkill = FISHING }),	-- Elegant Artisan's Fishing Hat
+			i(239639, { requireSkill = HERBALISM }),	-- Elegant Artisan's Herbalism Hat
+			i(239640, { requireSkill = TAILORING }),	-- Elegant Artisan's Tailoring Robe
+			i(267052, { requireSkill = ALCHEMY }),	-- Thalassian Alchemy Coveralls
+			i(267054, { requireSkill = COOKING }),	-- Thalassian Chef's Chapeau
+			i(267056, { requireSkill = ENCHANTING }),	-- Thalassian Enchanter's Bonnet
+			i(267060, { requireSkill = HERBALISM }),	-- Thalassian Herbalist's Cowl
+			i(267062, { requireSkill = TAILORING }),	-- Thalassian Tailor's Threads
 		}),
 		filter(REAGENTS, {
 			i(239198),	-- Arcanoweave Bolt+
@@ -2460,8 +2451,8 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			i(239701),	-- Bright Linen Bolt++
 			i(239702),	-- Imbued Bright Linen Bolt+
 			i(239703),	-- Imbued Bright Linen Bolt++
-			i(270898, {timeline = { ADDED_12_1_0 }}),	-- Snakeskin Lining+
-			i(270899, {timeline = { ADDED_12_1_0 }}),	-- Snakeskin Lining++
+			i(270898, { timeline = { ADDED_12_1_0 } }),	-- Snakeskin Lining+
+			i(270899, { timeline = { ADDED_12_1_0 } }),	-- Snakeskin Lining++
 			i(239201),	-- Sunfire Silk Bolt+
 			i(239202),	-- Sunfire Silk Bolt++
 			i(240164),	-- Sunfire Silk Lining+
@@ -2509,9 +2500,7 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 			q(97519, { timeline = { ADDED_12_1_0 } }),	-- ??
 			q(97520, { timeline = { ADDED_12_1_0 } }),	-- ??
 		}),
-		prof(MINING, {
-			q(87670),	-- 40/40 Over-LODED
-		}),
+		prof(MINING, { q(87670) }),	-- 40/40 Over-LODED
 		prof(SKINNING, {
 			q(88522),	-- 20/40 Thorough Tanning (2nd charge)
 			q(88525),	-- 40/40 Thorough Tanning (3rd charge)

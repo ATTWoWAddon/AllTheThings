@@ -34,29 +34,26 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			n(QUESTS, {}),	-- Do Not Remove
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS).AddGroups({
 				BossOnly(HALKIAS, {
-					i(183380),	-- Memory of a Seismic Reverberation
-					i(182629),	-- Memory of the Crimson Runes
 					i(181848),	-- Accelerated Cold
 					i(181845),	-- Exaltation
 					i(181736),	-- Flame Accretion
 					i(178818),	-- Halkias's Towering Pillars
 					i(178817),	-- Hood of Refracted Shadows
+					i(183380),	-- Memory of a Seismic Reverberation
+					i(182629),	-- Memory of the Crimson Runes
 					i(178830),	-- Shardskin Sabatons
 					i(178827),	-- Sin Stained
-					i(246276, {	-- Sinlight Shoulderpads
-						timeline = { ADDED_11_2_0 },
-					}),
+					i(246276, { timeline = { ADDED_11_2_0 } }),	-- Sinlight Shoulderpads
 					i(178813),	-- Sinlight Shroud
 					i(182681),	-- Vengeful Shock
-					i(246273, {	-- Vest of Refracted Shadows
-						timeline = { ADDED_11_2_0 },
-					}),
+					i(246273, { timeline = { ADDED_11_2_0 } }),	-- Vest of Refracted Shadows
 				}),
 				BossOnly(ECHELON, {
-					i(183349),	-- Memory of the Deeptremor Stone
+					i(246344, { timeline = { ADDED_11_2_0 } }),	-- Cursed Stone Idol
 					i(183511),	-- Deeper Daggers
 					i(181735),	-- Hack and Slash
 					i(183487),	-- Layered Mane
+					i(183349),	-- Memory of the Deeptremor Stone
 					i(178825),	-- Pulsating Stoneheart
 					i(182127),	-- Shake the Foundations
 					i(178819),	-- Skyterror's Stonehide Leggings
@@ -67,15 +64,13 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					i(178812),	-- Wing Commander's Helmet
 				}),
 				BossOnly(ALEEZ, {
-					i(183306),	-- Memory of the Righteous Bulwark
 					i(181963),	-- Blood Bond
 					i(178814),	-- Breastplate of Otherworldly Influence
 					i(178822),	-- Cord of the Dark Word
 					i(178832),	-- Gloves of Haunting Fixation
 					i(178821),	-- Mantle of Ephemeral Visages
-					i(246284, {	-- Nathrian Reliquary
-						timeline = { ADDED_11_2_0 },
-					}),
+					i(183306),	-- Memory of the Righteous Bulwark
+					i(246284, { timeline = { ADDED_11_2_0 } }),	-- Nathrian Reliquary
 					i(178828),	-- Nathrian Tabernacle
 					i(181505),	-- Resplendent Mist
 					i(178826),	-- Sunblood Amethyst
@@ -84,10 +79,10 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 				}),
 				BossOnly(CHAMBERLAIN, {
 					ach(14370),	-- Halls of Atonement
-					i(183241),	-- Memory of the Dark Titan
-					i(183275),	-- Memory of the Firestorm
 					i(182598),	-- Demon Muzzle
 					i(181461),	-- Ice Bite
+					i(183241),	-- Memory of the Dark Titan
+					i(183275),	-- Memory of the Firestorm
 					i(178829),	-- Nathrian Ferula
 					i(178816),	-- Nathrian Usurper's Mask
 					i(178820),	-- Pauldrons of Unleashed Pride
@@ -95,19 +90,12 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					i(181944),	-- Resonant Words
 					i(178824),	-- Signet of the False Accuser
 					i(178831),	-- Slippers of Leavened Station
-					i(246286, {	-- Spaulders of Unleashed Pride
-						timeline = { ADDED_11_2_0 },
-					}),
+					i(246286, { timeline = { ADDED_11_2_0 } }),	-- Spaulders of Unleashed Pride
 					i(182751),	-- Tyrant's Soul
 					i(178823),	-- Waistcord of Dark Devotion
 				}),
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.HEROIC_PLUS).AddGroups({
-				BossOnly(ECHELON, {
-					i(246344, {	-- Cursed Stone Idol
-						timeline = { ADDED_11_2_0 },
-					}),
-				}),
 				BossOnly(CHAMBERLAIN, {
 					ach(14410),	-- Heroic: Halls of Atonement
 				}),

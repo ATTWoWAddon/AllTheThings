@@ -408,12 +408,14 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288980, {	-- Cache of Heroic Treasures
 							sourceAchievement = 64425,	-- Stepping up to a Heroic Tale
+							questID = 100328,
 						}),
 						i(288982, {	-- Cache of Mythic Treasures
 							sourceAchievement = 64433,	-- Heroic: The Comprehensive Final Confrontation
 						}),
 						i(288979, {	-- Champion Mistcrest Pouch
 							sourceAchievement = 64435,	-- Traveler's Coin Exchanged
+							questID = 100347,
 						}),
 						i(288972, {	-- Court of Night Wisdom
 							sourceAchievement = 64422,	-- The Fae Puzzlemaster's Reward
@@ -458,6 +460,7 @@ root(ROOTS.WorldEvents, {
 						i(288965),	-- Venomstone Cache
 						i(288964, {	-- Venomstone Cache
 							sourceAchievement = 64429,	-- Heroic: The Final Confrontation's Conclusion
+							questID = 100338,
 						}),
 						i(288962, {	-- Venomstone Cache
 							sourceAchievement = 64427,	-- The Final Confrontation's Conclusion
