@@ -437,6 +437,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96550, {	-- Battle Recall
+				sourceQuest = 92100,	-- Anywhere But Here
 				provider = { "o", 654121 },	-- Embroidered Scabbard
 				qi = 274795,	-- Embroidered Scabbard (PQI!)
 				coord = { 8.8, 46.5, MAP.MOUNT_HYJAL },
