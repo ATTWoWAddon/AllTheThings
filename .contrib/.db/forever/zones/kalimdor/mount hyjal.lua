@@ -2844,6 +2844,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 });
 
 root(ROOTS.HiddenQuestTriggers, {
+	q(95032, {	-- completed together with Head Scratcher (92446) at Zet'gan, 13.9, 54.8 (Contributor Report); likely its Alliance version, as Feathers in Flight also flags 95027
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
 	q(96452, {	-- TODO: unknown trigger; completed at 21.7, 56.9 in Mount Hyjal (Contributor Report)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
