@@ -211,6 +211,12 @@ maproot(KALIMDOR, ASHENVALE, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = HORDE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Analynn
+								provider = { "n", 66136 },	-- Analynn <Master Pet Tamer>
+								coord = { 20.2, 29.6, ASHENVALE },
+							}),
+						},
 					}),
 				},
 			}),
@@ -322,8 +328,12 @@ maproot(KALIMDOR, ASHENVALE, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/3 Ashenvale Wreckers destroyed
+						provider = { "n", 33283 },	-- Ashenvale Wrecker
+						coord = { 26.0, 38.6, ASHENVALE },
+					}),
 					objective(2, {	-- 0/10 Horde Invaders slain
-						provider = { "n", 33334 },	-- Horde Invaders
+						provider = { "n", 33334 },	-- Horde Invader
 						coord = { 26.8, 40.8, ASHENVALE },
 					}),
 				},
@@ -974,6 +984,18 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 26.9, 22.0, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Horde at Bathran's Haunt slain
+						providers = {
+							{ "n", 3733 },	-- Forsaken Herbalist
+							{ "n", 3734 },	-- Orc Overseer
+						},
+						coords = {
+							{ 32.0, 23.4, ASHENVALE },
+							{ 32.2, 23.2, ASHENVALE },
+						},
+					}),
+				},
 			}),
 			q(26476, {	-- Dryad Delivery
 				sourceQuest = 26475,	-- Elune's Tear

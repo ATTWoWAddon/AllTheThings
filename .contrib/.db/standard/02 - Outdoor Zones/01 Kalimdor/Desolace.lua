@@ -207,6 +207,12 @@ maproot(KALIMDOR, DESOLACE, {
 						sourceAchievement = 6602,	-- Taming Kalimdor
 						races = HORDE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Merda Stronghoof
+								provider = { "n", 66372 },	-- Merda Stronghoof <Master Pet Tamer>
+								coord = { 57.2, 45.8, DESOLACE },
+							}),
+						},
 					}),
 				},
 			}),

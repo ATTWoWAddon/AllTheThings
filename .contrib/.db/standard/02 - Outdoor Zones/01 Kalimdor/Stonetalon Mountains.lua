@@ -191,6 +191,12 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 						sourceAchievement = 6602,	-- Taming Kalimdor
 						races = HORDE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Zonya the Sadist
+								provider = { "n", 66137 },	-- Zonya the Sadist <Master Pet Tamer>
+								coord = { 59.6, 71.6, STONETALON_MOUNTAINS },
+							}),
+						},
 					}),
 				},
 			}),

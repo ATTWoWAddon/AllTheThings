@@ -1385,6 +1385,34 @@ maproot(KALIMDOR, AZSHARA, {
 					WARRIOR,		-- Arms
 				},
 				_drop = { "c", "classes" },	-- bad API data
+				groups = {
+					objective(3, {	-- 0/1 Kyla Royce Questioned
+						provider = { "n", 115993 },	-- Kyla Royce <Xylem's Apprentice>
+						coord = { 25.8, 39.2, AZSHARA },
+					}),
+					objective(4, {	-- 0/1 Elaine Clayton Questioned
+						provider = { "n", 115994 },	-- Elaine Clayton <Xylem's Apprentice>
+						coord = { 25.4, 39.4, AZSHARA },
+					}),
+					objective(5, {	-- 0/1 Girrum Highdust Questioned
+						provider = { "n", 115995 },	-- Girrum Highdust <Xylem's Apprentice>
+						coord = { 25.4, 38.8, AZSHARA },
+					}),
+					objective(6, {	-- 0/1 Ku'ash Questioned
+						provider = { "n", 115996 },	-- Ku'ash <Xylem's Apprentice>
+						coord = { 25.6, 39.2, AZSHARA },
+					}),
+					objective(7, {	-- 0/1 Wix Cinderspan Questioned
+						provider = { "n", 115997 },	-- Wix Cinderspan <Xylem's Apprentice>
+					}),
+					objective(8, {	-- 0/1 Kimzi Sharpspark Questioned
+						provider = { "n", 115998 },	-- Kimzi Sharpspark <Xylem's Apprentice>
+					}),
+					objective(9, {	-- 0/1 Neal Padley Questioned
+						provider = { "n", 115999 },	-- Neal Padley <Xylem's Apprentice>
+						coord = { 25.4, 39.4, AZSHARA },
+					}),
+				},
 			}),
 			q(26372, {	-- Pre-Flight Checklist
 				sourceQuest = 26361,	-- Smoot's Samophlange
@@ -2320,6 +2348,15 @@ maproot(KALIMDOR, AZSHARA, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				qi = 49132,	-- Fireliminator X-21 (PQI!)
+				groups = {
+					objective(1, {	-- 0/8 Lab Fires Extinguished
+						provider = { "n", 36025 },	-- Secret Lab Fires
+					}),
+					objective(2, {	-- 0/6 Research Interns Rescued
+						provider = { "n", 36061 },	-- Research Intern
+						coord = { 49.6, 74.6, AZSHARA },
+					}),
+				},
 			}),
 			q(14462, {	-- Where's My Head?
 				sourceQuest = 24497,	-- Airborne Again

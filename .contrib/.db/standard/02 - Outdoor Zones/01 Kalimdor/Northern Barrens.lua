@@ -132,6 +132,10 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 						isDaily = true,
 						-- CRIEVE NOTE: Not sure if there's a source achievement or quest required to do first.
 						groups = {
+							objective(1, {	-- 0/1 Defeat Crysa
+								provider = { "n", 115286 },	-- Crysa <Flying Pet Tamer>
+								coord = { 63.6, 35.8, NORTHERN_BARRENS },
+							}),
 							i(142447, {	-- Torn Sack of Pet Supplies
 								i(142448),	-- Albino Buzzard (PET!)
 								i(89587),	-- Porcupette (PET!)
@@ -150,6 +154,12 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 						sourceAchievement = 6602,	-- Taming Kalimdor
 						races = HORDE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Dagra the Fierce
+								provider = { "n", 66135 },	-- Dagra the Fierce <Master Pet Tamer>
+								coord = { 58.6, 53.0, NORTHERN_BARRENS },
+							}),
+						},
 					}),
 				},
 			}),

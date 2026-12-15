@@ -241,8 +241,12 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						}, ALL_CLASSES),
 						groups = {
+							objective(1, {	-- 0/1 Speak with Vol'jin at Spitescale Cove
+								provider = { "n", 38225 },	-- Vol'jin
+								coord = { 69.0, 72.4, DUROTAR },
+							}),
 							objective(2, {	-- 0/1 Zar'jira slain
-								provider = { "n", 38306 },	-- Zar'jira
+								provider = { "n", 38306 },	-- Zar'jira <The Sea Witch>
 								coord = { 60.6, 16.0, ECHO_ISLES },
 							}),
 							i(52879),	-- Sea Witch's Bracers
@@ -521,6 +525,18 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						}, ALL_CLASSES),
 						groups = {
+							objective(1, {	-- 0/12 Spitescale Naga
+								providers = {
+									{ "n", 38300 },	-- Spitescale Wavethrasher
+									{ "n", 38301 },	-- Spitescale Siren
+									{ "n", 38302 },	-- Manifestation of the Sea Witch
+								},
+								coords = {
+									{ 69.0, 71.8, DUROTAR },
+									{ 69.0, 79.4, DUROTAR },
+									{ 61.0, 16.6, ECHO_ISLES },
+								},
+							}),
 							i(52878),	-- Merciless Hands
 							i(52886),	-- Spitescale Breastplate
 							i(52883),	-- Cold Focus Leggings
@@ -541,6 +557,10 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { DRUID },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
 							objective(2, {	-- 0/1 Captive Spitescale Scout slain
 								provider = { "n", 38142 },	-- Captive Spitescale Scout
 								coord = { 67.4, 83.8, DUROTAR },
@@ -560,6 +580,10 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { HUNTER },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
 							objective(2, {	-- 0/1 Captive Spitescale Scout slain
 								provider = { "n", 38142 },	-- Captive Spitescale Scout
 								coord = { 67.4, 83.8, DUROTAR },
@@ -579,6 +603,10 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { MAGE },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
 							objective(2, {	-- 0/1 Captive Spitescale Scout slain
 								provider = { "n", 38142 },	-- Captive Spitescale Scout
 								coord = { 67.4, 83.8, DUROTAR },
@@ -593,6 +621,10 @@ maproot(KALIMDOR, DUROTAR, {
 						timeline = { ADDED_5_0_4 },
 						classes = { MONK },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
 							objective(2, {	-- 0/1 Captive Spitescale Scout slain
 								provider = { "n", 38142 },	-- Captive Spitescale Scout
 								coord = { 67.4, 83.8, DUROTAR },
@@ -612,6 +644,10 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { PRIEST },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
 							objective(2, {	-- 0/1 Captive Spitescale Scout slain
 								provider = { "n", 38142 },	-- Captive Spitescale Scout
 								coord = { 67.4, 83.8, DUROTAR },
@@ -631,6 +667,10 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { ROGUE },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
 							objective(2, {	-- 0/1 Captive Spitescale Scout slain
 								provider = { "n", 38142 },	-- Captive Spitescale Scout
 								coord = { 67.4, 83.8, DUROTAR },
@@ -650,6 +690,10 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { SHAMAN },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
 							objective(2, {	-- 0/1 Captive Spitescale Scout slain
 								provider = { "n", 38142 },	-- Captive Spitescale Scout
 								coord = { 67.4, 83.8, DUROTAR },
@@ -669,6 +713,10 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { WARLOCK },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
 							objective(2, {	-- 0/1 Captive Spitescale Scout slain
 								provider = { "n", 38142 },	-- Captive Spitescale Scout
 								coord = { 67.4, 83.8, DUROTAR },
@@ -688,6 +736,10 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { WARRIOR },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
 							objective(2, {	-- 0/1 Captive Spitescale Scout slain
 								provider = { "n", 38142 },	-- Captive Spitescale Scout
 								coord = { 67.4, 83.8, DUROTAR },
@@ -1151,7 +1203,15 @@ maproot(KALIMDOR, DUROTAR, {
 							EVOKER
 							-- #endif
 						}, ALL_CLASSES),
+						qi = 50053,	-- Bloodtalon Lasso (PQI!)
 						groups = {
+							objective(1, {	-- 0/1 Capture Swiftclaw
+								provider = { "n", 37989 },	-- Swiftclaw
+								coord = { 45.2, 85.0, ECHO_ISLES },
+							}),
+							objective(2, {	-- 0/1 Return Swiftclaw to the Raptor Pens
+								provider = { "n", 38002 },	-- Swiftclaw
+							}),
 							i(52882),	-- Swift Plate Armbands
 							i(52877),	-- Moraya's Belt
 							i(131825, {	-- Wrangler's Chain Cinch
@@ -2032,6 +2092,12 @@ maproot(KALIMDOR, DUROTAR, {
 						sourceAchievement = 6602,	-- Taming Kalimdor
 						races = HORDE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Zunta
+								provider = { "n", 66126 },	-- Zunta <Aspiring Pet Tamer>
+								coord = { 43.8, 28.8, DUROTAR },
+							}),
+						},
 					}),
 				},
 			}),
@@ -2331,6 +2397,10 @@ maproot(KALIMDOR, DUROTAR, {
 				classes = { DEMONHUNTER },
 				lvl = lvlsquish(98, 98, 10),
 				groups = {
+					objective(1, {	-- 0/1 Warn Warchief Sylvanas
+						provider = { "n", 100866 },	-- Lady Sylvanas Windrunner <Warchief>
+						coord = { 45.6, 15.8, DUROTAR },
+					}),
 					i(129104),	-- Brand of the Banshee Queen
 				},
 			}),
@@ -2490,6 +2560,10 @@ maproot(KALIMDOR, DUROTAR, {
 				classes = { PRIEST },
 				lvl = 5,
 				groups = {
+					objective(1, {	-- 0/1 Heal and fortify Grunt Kor'ja
+						provider = { "n", 12430 },	-- Grunt Kor'ja
+						coord = { 53.0, 46.6, DUROTAR },
+					}),
 					i(16606),	-- Juju Hex Robes
 				},
 			}),
@@ -2663,6 +2737,10 @@ maproot(KALIMDOR, DUROTAR, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/4 Injured Razor Hill Grunt Rescued
+						provider = { "n", 39270 },	-- Injured Razor Hill Grunt
+						coord = { 59.0, 43.4, DUROTAR },
+					}),
 					i(53384),	-- Razor Hill Grunt's Bracers
 				},
 			}),
@@ -2725,6 +2803,10 @@ maproot(KALIMDOR, DUROTAR, {
 					objective(1, {	-- 0/1 Inspect Catapult
 						provider = { "o", 247491 },	-- Forsaken Catapult
 						coord = { 61.4, 9.8, DUROTAR },
+					}),
+					objective(3, {	-- 0/1 Speak with Dread-Captain Tattersail
+						provider = { "n", 96689 },	-- Dread-Captain Tattersail <Captain of the Windrunner>
+						coord = { 61.4, 8.8, DUROTAR },
 					}),
 				},
 			}),
@@ -3471,6 +3553,22 @@ maproot(KALIMDOR, DUROTAR, {
 				races = HORDE_ONLY,
 				lvl = lvlsquish(98, 98, 10),
 				groups = {
+					objective(4, {	-- 0/1 Warmed up with a duel
+						providers = {
+							{ "n", 108722 },	-- Ramall Trueoak
+							{ "n", 108744 },	-- Tessa Wybroff
+							{ "n", 108748 },	-- Audra Stoneshield
+							{ "n", 108752 },	-- Ciarra Neil
+							{ "n", 108756 },	-- Navea the Purifier
+							{ "n", 108765 },	-- Seona Fireweaver
+							{ "n", 113544 },	-- Neejala
+							{ "n", 113946 },	-- Karn Steelhoof
+							{ "n", 113950 },	-- Lonan
+							{ "n", 113954 },	-- Argonis Solheart
+							{ "n", 113959 },	-- Shappa
+							{ "n", 108723 },	-- Kihra
+						},
+					}),
 					i(141294),	-- Mark of Orgrimmar
 				},
 			}),
@@ -3560,6 +3658,12 @@ maproot(KALIMDOR, DUROTAR, {
 				timeline = { ADDED_8_1_0 },
 				races = HORDE_ONLY,
 				lvl = lvlsquish(120, 120, 50),
+				groups = {
+					objective(1, {	-- 0/1 Join Vol'jin in the Shadows
+						provider = { "n", 146290 },	-- Spirit of Vol'jin
+						coord = { 46.0, 16.0, DUROTAR },
+					}),
+				},
 			}),
 			q(834, {	-- Winds in the Desert
 				qg = 3293,	-- Rezlak

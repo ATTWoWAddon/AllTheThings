@@ -157,6 +157,12 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 						sourceAchievement = 6602,	-- Taming Kalimdor
 						races = HORDE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Cassandra Kaboom
+								provider = { "n", 66422 },	-- Cassandra Kaboom <Master Pet Tamer>
+								coord = { 39.6, 79.2, SOUTHERN_BARRENS },
+							}),
+						},
 					}),
 				},
 			}),
@@ -1790,6 +1796,10 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 37570,	-- Naralex
 				coord = { 50.4, 40.7, SOUTHERN_BARRENS },
 				groups = {
+					objective(1, {	-- 0/1 Nightmare Scar Sealed
+						provider = { "n", 37753 },	-- Nightmare Mass
+						coord = { 48.2, 38.6, SOUTHERN_BARRENS },
+					}),
 					i(53161),	-- Wailing Ring
 					i(53160),	-- Vest of the Nightmare Rift
 					i(53159),	-- Naralex's Slippers

@@ -123,6 +123,10 @@ maproot(KALIMDOR, {
 							coord = { 53.1, 70.9, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_2_0 },
 							groups = {
+								objective(1, {	-- 0/1 Meet Kalecgos at the top of the Nexus
+									provider = { "n", 152720 },	-- Kalecgos <Emissary of the Blue Dragonflight>
+									coord = { 28.0, 26.2, BOREAN_TUNDRA },
+								}),
 								objective(3, {	-- 0/1 Charged Scale of the Blue Aspect
 									provider = { "i", 169292 },	-- Charged Scale of the Blue Aspect
 								}),
@@ -190,6 +194,14 @@ maproot(KALIMDOR, {
 							qg = 152385,	-- Highmountain Shaman (Ebonhorn)
 							coord = { 18.9, 58.0, 1472 },	-- The Dragon's Spine
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Speak To Navarrogg
+									provider = { "n", 151963 },	-- Navarrogg <Stonedark Leader>
+								}),
+								objective(2, {	-- 0/1 Spiritwalker Ebonhorn met in Chamber of Heart
+									provider = { "n", 151964 },	-- Spiritwalker Ebonhorn
+								}),
+							},
 						}),
 						q(56374, {	-- A Titanic Problem
 							sourceQuest = 58506,	-- Network Diagnostics
@@ -214,6 +226,11 @@ maproot(KALIMDOR, {
 							coord = { 50.0, 59.2, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_2_0 },
 							maps = { 1474 },	-- Maelstrom (Scenario)
+							groups = {
+								objective(1, {	-- 0/1 Speak to MOTHER to Travel to the Maelstrom
+									provider = { "n", 152194 },	-- MOTHER
+								}),
+							},
 						}),
 						q(55737, {	-- At the Azerite Time
 							sourceQuest = 55735,	-- Defending the Maelstrom
@@ -284,6 +301,9 @@ maproot(KALIMDOR, {
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
+								objective(1, {	-- 0/1 See Wrathion Outside Blackwing Descent
+									provider = { "n", 157664 },	-- Wrathion <The Black Prince>
+								}),
 								objective(2, {	-- 0/1 Dark Inquisitor Xanesh slain
 									provider = { "n", 157281 },	-- Dark Inquisitor Xanesh
 								}),
@@ -400,6 +420,9 @@ maproot(KALIMDOR, {
 							coord = { 17.5, 62.1, 1472 },	-- The Dragon's Spine
 							timeline = { ADDED_8_2_0 },
 							groups = {
+								objective(2, {	-- 0/1 Ma'haat the Indomitable defeated
+									provider = { "n", 151739 },	-- Ma'haat the Indomitable
+								}),
 								objective(4, {	-- 0/1 Petrified Ebony Scale
 									providers = {
 										{ "i", 167830 },	-- Petrified Ebony Scale
@@ -414,6 +437,17 @@ maproot(KALIMDOR, {
 							qg = 151704,	-- Valithria Dreamwalker
 							coord = { 27.1, 55.9, 1471 },	-- Emerald Dreamway
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Thessera woken
+									provider = { "n", 151708 },	-- Thessera
+								}),
+								objective(2, {	-- 0/1 Verdisa woken
+									provider = { "n", 151707 },	-- Verdisa
+								}),
+								objective(3, {	-- 0/1 Karkarius woken
+									provider = { "n", 151705 },	-- Karkarius
+								}),
+							},
 						}),
 						q(59000, {	-- Elements of Corruption
 							sourceQuests = { 56377 },	-- Forging Onward
@@ -428,6 +462,11 @@ maproot(KALIMDOR, {
 							coord = { 51.6, 57.2, VALSHARAH },
 							timeline = { ADDED_8_2_0 },
 							maps = { 1471 },	-- Emerald Dreamway
+							groups = {
+								objective(1, {	-- 0/1 Speak with Merithra to Enter the Dreamway
+									provider = { "n", 151682 },	-- Merithra of the Dream <Daughter of Ysera>
+								}),
+							},
 						}),
 						q(57010, {	-- Harnessing the Power
 							sourceQuest = 55618,	-- The Heart Forge
@@ -473,8 +512,23 @@ maproot(KALIMDOR, {
 							},
 							sym = {{ "select", "itemID", 168613 }},	-- Tempered Scale of the Scarlet Broodmother
 							groups = {
+								objective(1, {	-- 0/1 Speak with Kalecgos
+									provider = { "n", 152720 },	-- Kalecgos <Emissary of the Blue Dragonflight>
+									coord = { 28.0, 26.2, BOREAN_TUNDRA },
+								}),
+								objective(2, {	-- 0/1 Alexstrasza reached
+									provider = { "n", 152769 },	-- Alexstrasza the Life-Binder <Queen of the Dragons>
+								}),
+								objective(4, {	-- 0/1 Vexiona confronted
+									provider = { "n", 151798 },	-- Vexiona
+									coord = { 46.8, 86.4, TWILIGHT_HIGHLANDS },
+								}),
 								objective(5, {	-- 0/1 Lost Scale of the Scarlet Broodmother
 									provider = { "i", 168280 },	-- Lost Scale of the Scarlet Broodmother
+								}),
+								objective(6, {	-- 0/1 Ride Corastrasza to Silithus
+									provider = { "n", 153148 },	-- Corastrasza
+									coord = { 34.0, 38.8, SILITHUS },
 								}),
 							},
 						}),
@@ -523,13 +577,20 @@ maproot(KALIMDOR, {
 							qg = 152206,	-- Magni Bronzebeard
 							coord = { 50.1, 59.1, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
+							groups = {
+								objective(1, {	-- 0/1 Speak to MOTHER
+									provider = { "n", 152194 },	-- MOTHER
+								}),
+							},
 						}),
 						q(57374, {	-- Into the Darkest Depths
 							sourceQuest = 58634,	-- Opening the Gateway
 							qg = 155496,	-- Wrathion
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
-							groups = { currency(1719) },	-- Corrupted Mementos
+							groups = {
+								currency(1719),	-- Corrupted Mementos
+							},
 						}),
 						q(56167, {	-- Investigating the Highlands
 							description = "Your Heart of Azeroth needs to be 60 to start the questline.",
@@ -543,6 +604,16 @@ maproot(KALIMDOR, {
 							qg = 152206,	-- Magni Bronzebeard
 							coord = { 50.1, 59.1, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
+							groups = {
+								objective(1, {	-- 0/1 Meet with Magni
+									provider = { "n", 154532 },	-- Magni Bronzebeard <The Speaker>
+									coord = { 87.4, 35.2, STORMWIND_CITY },
+								}),
+								objective(2, {	-- 0/1 Speak to the Mogu Warrior
+									provider = { "n", 155336 },	-- Mogu Warrior
+									coord = { 59.6, 39.2, KUN_LAI_SUMMIT },
+								}),
+							},
 						}),
 						q(58876, {	-- Lost Flight
 							qs = 174863,	-- Spawn of Vexiona (QS!)
@@ -560,6 +631,11 @@ maproot(KALIMDOR, {
 							qg = 152206,	-- Magni Bronzebeard
 							coord = { 50.1, 59.1, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Speak to MOTHER
+									provider = { "n", 152194 },	-- MOTHER
+								}),
+							},
 						}),
 						q(58506, {	-- Network Diagnostics
 							sourceQuests = {
@@ -575,6 +651,16 @@ maproot(KALIMDOR, {
 							qg = 151693,	-- Merithra of the Dream
 							coord = { 44.1, 30.7, 1471 },	-- Emerald Dreamway
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/20 Void invaders slain
+									providers = {
+										{ "n", 151752 },	-- Voidswarm
+										{ "n", 151754 },	-- Void Haunt
+										{ "n", 151755 },	-- Shadehound
+										{ "n", 151756 },	-- Terror Beast
+									},
+								}),
+							},
 						}),
 						q(58632, {	-- Ny'alotha, the Waking City: The Corruptor's End
 							sourceQuest = 58631,	-- Into Dreams
@@ -822,7 +908,12 @@ maproot(KALIMDOR, {
 								REMOVED_8_3_0,	-- (removed with 8.3)
 								ADDED_9_2_0,	-- Reported available again 2022-03-21
 							},
-							groups = { i(169653) },	-- Potion of Mental Clarity (QI!)
+							groups = {
+								objective(2, {	-- 0/1 Spiritwalker Ebonhorn treated
+									provider = { "n", 154481 },	-- Spiritwalker Ebonhorn
+								}),
+								i(169653),	-- Potion of Mental Clarity (QI!)
+							},
 						}),
 						q(55394, {	-- Shards of Emerald
 							sourceQuest = 55392,	-- Enter the Dreamway
@@ -875,6 +966,11 @@ maproot(KALIMDOR, {
 							qg = 151641,	-- Spiritwalker Ebonhorn
 							coord = { 49.4, 68.3, HIGHMOUNTAIN },
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Speak to Navarrogg
+									provider = { "n", 151643 },	-- Navarrogg <Stonedark Leader>
+								}),
+							},
 						}),
 						q(53406, {	-- The Chamber of Heart (third HoA upgrade)
 							description = "This quest awards +15 item levels for your Heart of Azeroth. You can pick it up once one of your characters reaches Revered with Champions of Azeroth.",
@@ -907,6 +1003,9 @@ maproot(KALIMDOR, {
 							qg = 130216,	-- Magni Bronzebeard
 							coord = { 42.2, 44.2, SILITHUS },
 							groups = {
+								objective(3, {	-- 0/1 Speak to Magni within the Chamber of Heart
+									provider = { "n", 136907 },	-- Magni Bronzebeard <The Speaker>
+								}),
 								objective(5, {	-- 0/1 Silithus Portal Stone
 									provider = { "i", 159671 },	-- Silithus Portal Stone
 								}),
@@ -930,6 +1029,12 @@ maproot(KALIMDOR, {
 							qg = 151887,	-- Merithra of the Dream
 							coord = { 46.5, 39.7, 1475 },	-- The Emerald Dream
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Speak to Merithra to leave the Emerald Dream
+									provider = { "n", 151887 },	-- Merithra of the Dream <Daughter of Ysera>
+									coord = { 45.2, 40.0, EMERALD_DREAM },
+								}),
+							},
 						}),
 						q(56537, {	-- The Mysterious Sigil
 							sourceQuest = 56536,	-- It's Never Easy
@@ -1081,6 +1186,9 @@ maproot(KALIMDOR, {
 								1475,	-- The Emerald Dream
 							},
 							groups = {
+								objective(1, {	-- 0/1 Speak to Merithra to travel deeper into the Dream
+									provider = { "n", 151693 },	-- Merithra of the Dream <Daughter of Ysera>
+								}),
 								objective(2, {	-- 0/1 Emerald Shards
 									provider = { "i", 167831 },	-- Emerald Shards
 								}),
@@ -1092,6 +1200,9 @@ maproot(KALIMDOR, {
 							coord = { 33.7, 54.6, 1474 },
 							timeline = { ADDED_8_2_0 },
 							groups = {
+								objective(1, {	-- 0/1 Speak to Magni
+									provider = { "n", 152206 },	-- Magni Bronzebeard <The Speaker>
+								}),
 								objective(2, {	-- 0/1 Charged Scale of the Blue Aspect
 									provider = { "i", 169292 },	-- Charged Scale of the Blue Aspect
 								}),
@@ -1483,6 +1594,12 @@ maproot(KALIMDOR, {
 					qg = 132147,	-- Grol Warblade
 					coord = { 65.9, 54.7, SILITHUS },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Prospectors motivated
+							provider = { "n", 133019 },	-- Lazy Prospector
+							coord = { 60.6, 39.8, SILITHUS },
+						}),
+					},
 				}),
 				q(50052, {	-- No Spies Allowed
 					sourceQuest = 49982,	-- Witness to the Wound
@@ -1559,12 +1676,24 @@ maproot(KALIMDOR, {
 					coord = { 69.4, 17.6, SILITHUS },
 					races = ALLIANCE_ONLY,
 					u = REMOVED_FROM_GAME,
+					groups = {
+						objective(1, {	-- 0/1 Speak with Laurette Royston
+							provider = { "n", 132995 },	-- Laurette Royston <Flight Specialist>
+							coord = { 69.0, 20.2, SILITHUS },
+						}),
+					},
 				}),
 				q(50300, {	-- The Speaker's Call (H)
 					sourceQuest = 50364,	-- The Blood of Azeroth (H)
 					qg = 132147,	-- Grol Warblade
 					races = HORDE_ONLY,
 					u = REMOVED_FROM_GAME,
+					groups = {
+						objective(1, {	-- 0/1 Speak with Urok Windcleaver
+							provider = { "n", 132140 },	-- Urok Windcleaver <Flight Specialist>
+							coord = { 65.4, 51.0, SILITHUS },
+						}),
+					},
 				}),
 				q(50049, {	-- The Speaker's Perspective (A)
 					sourceQuest = 50373,	-- A Recent Arrival

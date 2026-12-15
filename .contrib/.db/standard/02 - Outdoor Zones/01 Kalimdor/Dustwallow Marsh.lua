@@ -204,6 +204,12 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 						sourceAchievement = 6602,	-- Taming Kalimdor
 						races = HORDE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Grazzle the Great
+								provider = { "n", 66436 },	-- Grazzle the Great <Master Pet Tamer>
+								coord = { 53.8, 74.8, DUSTWALLOW_MARSH },
+							}),
+						},
 					}),
 				},
 			}),
@@ -2691,6 +2697,10 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Gavis Greyshield Captured
+						provider = { "n", 23941 },	-- Gavis Greyshield
+						coord = { 76.4, 56.8, DUSTWALLOW_MARSH },
+					}),
 					i(57832),	-- Journeyman's Helm
 					i(131657, {	-- Journeyman's Headguard
 						timeline = { ADDED_7_0_3 },

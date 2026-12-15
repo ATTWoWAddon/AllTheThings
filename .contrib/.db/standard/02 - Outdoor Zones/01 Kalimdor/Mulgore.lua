@@ -210,7 +210,7 @@ maproot(KALIMDOR, MULGORE, {
 						},
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
-						groups = { i(49539) },	-- Adana's Torch (QI!)
+						qi = 49539,	-- Adana's Torch (PQI!)
 					}),
 					q(14458, {	-- Go to Adana
 						sourceQuest = 24852,	-- Our Tribe, Imprisoned
@@ -384,6 +384,11 @@ maproot(KALIMDOR, MULGORE, {
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/6 Bristleback Invaders slain
+								providers = {
+									{ "n", 36943 },	-- Bristleback Invader
+								},
+							}),
 							i(57199),	-- Sun Bleached Bracer
 							i(131868, {	-- Sun Bleached Armbands
 								timeline = { ADDED_7_0_3 },

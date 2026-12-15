@@ -1186,6 +1186,12 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_7_3_5 },
 				races = HORDE_ONLY,
 				isBreadcrumb = true,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Cenarion Emissary Blackhoof
+						provider = { "n", 15188 },	-- Cenarion Emissary Blackhoof
+						coord = { 39.8, 50.6, ORGRIMMAR },
+					}),
+				},
 			}),
 			q(13842, {	-- Dread Head Redemption
 				sourceQuest = 13841,	-- All Apologies
@@ -1194,6 +1200,9 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Durak Persuaded
+						provider = { "n", 44416 },	-- Durak
+					}),
 					objective(2, {	-- 0/1 Durak slain
 						provider = { "n", 44414 },	-- Durak
 						coord = { 72.2, 57.6, ASHENVALE },
@@ -2043,6 +2052,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					objective(1, {	-- 0/1 Blightcaller's Easy Death
 						provider = { "i", 160251 },	-- Blightcaller's Easy Death
 					}),
+					objective(2, {	-- 0/1 Skyhorn Eagle taken
+						provider = { "n", 135211 },	-- Skyhorn Eagle
+						coord = { 49.2, 93.6, ORGRIMMAR },
+					}),
 				},
 			}),
 			q(6611, {	-- To Gadgetzan You Go!
@@ -2507,8 +2520,6 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_4_3_0 },
 				races = HORDE_ONLY,
 				u = REMOVED_FROM_GAME,
-				groups = {
-				},
 			}),
 			n(3364, {	-- Borya <Tailoring Supplies>
 				coords = {
@@ -2642,8 +2653,6 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_2_3_0 },
 				races = HORDE_ONLY,
 				u = REMOVED_FROM_GAME,
-				groups = {
-				},
 			}),
 			n(46593, {	-- Doris Volanthius Original CATA S9 ELITE VENDOR Horde
 				coord = { 38.8, 69.8, ORGRIMMAR },

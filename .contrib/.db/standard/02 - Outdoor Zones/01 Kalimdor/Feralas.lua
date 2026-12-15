@@ -166,6 +166,12 @@ maproot(KALIMDOR, FERALAS, {
 						sourceAchievement = 6602,	-- Taming Kalimdor
 						races = HORDE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Traitor Gluk
+								provider = { "n", 66352 },	-- Traitor Gluk <Master Pet Tamer>
+								coord = { 59.6, 49.6, FERALAS },
+							}),
+						},
 					}),
 				},
 			}),
