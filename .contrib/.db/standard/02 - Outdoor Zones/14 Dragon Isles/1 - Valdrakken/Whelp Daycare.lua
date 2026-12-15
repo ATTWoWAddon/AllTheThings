@@ -823,9 +823,9 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							}),
 							objective(4, {	-- 0/3 Habitat pieces placed
 								providers = {
-									{ "o", 398082 },	-- 
-									{ "o", 398081 },	-- 
-									{ "o", 398083 },	-- 
+									{ "o", 398082 },	-- Homely Incense
+									{ "o", 398081 },	-- Decorative Shrubbery
+									{ "o", 398083 },	-- Stuffed Doll
 								},
 								coords = {
 									{ 10.9, 54.9, VALDRAKKEN },

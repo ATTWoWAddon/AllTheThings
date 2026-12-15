@@ -2261,7 +2261,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 						objective(2, {	-- 0/6 Glaring Glowcap
 							providers = {
 								{ "i", 246661 },	-- Glaring Glowcap
-								{ "o", 556121 },	-- 
+								{ "o", 556121 },	-- Radiant Glowcap
 							},
 							coords = {
 								{ 51.4, 75.2, MAP.MIDNIGHT.VOIDSTORM },

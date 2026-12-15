@@ -222,7 +222,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 				groups = {
 					objective(1, {	-- 0/100% Kill skardyn and collect earthen memory gems
 						providers = {
-							{ "o", 452199 },	-- 
+							{ "o", 452199 },	-- Earthen Memory Gem Fragment
 							{ "n", 223416 },	-- Tainted Fragment
 						},
 						coords = {

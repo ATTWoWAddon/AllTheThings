@@ -197,7 +197,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						coord = { 60.1, 54.6, ZARALEK_CAVERN },
 						groups = {
 							objective(1, {	-- 0/1 Tablet examined
-								provider = { "o", 402223 },	-- Tablet examined
+								provider = { "o", 402223 },	-- Deliberately Placed Tablet
 								coord = { 60.2, 55.9, ZARALEK_CAVERN },
 							}),
 							objective(2, {	-- 0/1 Small Key
@@ -220,7 +220,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								coord = { 58.6, 49.8, ZARALEK_CAVERN },
 							}),
 							objective(3, {	-- 0/1 Ralph found
-								provider = { "o", 402149 },	-- 
+								provider = { "o", 402149 },	-- Ralph's Abandoned Belongings
 								coord = { 58.7, 50.1, ZARALEK_CAVERN },
 							}),
 						},
@@ -262,7 +262,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								provider = { "i", 205412 },	-- Jangly Key
 							}),
 							objective(2, {	-- 0/1 Chest opened
-								provider = { "o", 401816 },	-- Chest opened
+								provider = { "o", 401816 },	-- Treasure Chest
 								coord = { 56.6, 53.2, ZARALEK_CAVERN },
 							}),
 							i(205412),	-- Jangly Key
@@ -272,7 +272,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						coord = { 60.1, 54.6, ZARALEK_CAVERN },
 						groups = {
 							objective(1, {	-- 0/1 Tablet examined
-								provider = { "o", 402223 },	-- Tablet examined
+								provider = { "o", 402223 },	-- Deliberately Placed Tablet
 								coord = { 60.2, 55.9, ZARALEK_CAVERN },
 							}),
 							objective(2, {	-- 0/1 Fierce Key
@@ -312,7 +312,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								},
 							}),
 							objective(2, {	-- 0/1 Treasure Chest unlocked
-								provider = { "o", 402595 },	-- Treasure Chest unlocked
+								provider = { "o", 402595 },	-- Glowing Chest
 								coord = { 54.8, 48.9, ZARALEK_CAVERN },
 							}),
 						},
@@ -357,7 +357,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						coord = { 55.6, 57.4, ZARALEK_CAVERN },
 						groups = {
 							objective(2, {	-- 0/1 Returned with Myrrit to Loamm
-								provider = { "o", 401692 },	-- Returned with Myrrit to Loamm
+								provider = { "o", 401692 },	-- Myrrit's Backpack
 								coord = { 56.9, 51.6, ZARALEK_CAVERN },
 							}),
 						},
@@ -369,7 +369,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								provider = { "i", 204867 },	-- Metal Key
 							}),
 							objective(6, {	-- 0/1 Burrowed past the toxic gas at the entrance
-								provider = { "o", 398699 },	-- Burrowed past the toxic gas at the entrance
+								provider = { "o", 398699 },	-- Treasure Chest
 								coord = { 56.1, 49.0, ZARALEK_CAVERN },
 							}),
 							i(204867),	-- Metal Key

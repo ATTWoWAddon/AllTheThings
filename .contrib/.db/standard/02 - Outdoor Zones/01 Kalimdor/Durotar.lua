@@ -2723,7 +2723,7 @@ maproot(KALIMDOR, DUROTAR, {
 				lvl = lvlsquish(98, 98, 10),
 				groups = {
 					objective(1, {	-- 0/1 Inspect Catapult
-						provider = { "o", 247491 },	-- Inspect Catapult
+						provider = { "o", 247491 },	-- Forsaken Catapult
 						coord = { 61.4, 9.8, DUROTAR },
 					}),
 				},

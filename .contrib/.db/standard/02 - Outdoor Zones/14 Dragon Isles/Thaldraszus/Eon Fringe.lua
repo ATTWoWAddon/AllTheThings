@@ -69,7 +69,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 							objective(1, {	-- 0/100% Destroy time-displaced creatures and rifts to charge the hammer
 								providers = {
 									{ "n", 207285 },	-- Un'Gorian Protoshell
-									{ "o", 404255 },	-- 
+									{ "o", 404255 },	-- Time Rift Arch
 									{ "n", 207286 },	-- Un'Gorian Protohorn
 									{ "n", 207147 },	-- Fel-Blessed Highborne
 									{ "n", 207152 },	-- Fel Queen's Guard
@@ -202,7 +202,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						coord = { 53.7, 87.7, THALDRASZUS },
 						groups = {
 							objective(1, {	-- 0/1 Take the Upgraded Metronographer.
-								provider = { "o", 404470 },	-- Take the Upgraded Metronographer.
+								provider = { "o", 404470 },	-- Melly's Metronographer ++
 								coord = { 53.8, 87.7, THALDRASZUS },
 							}),
 							objective(6, {	-- 0/1 Melly's Metronographer++
@@ -362,7 +362,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 								provider = { "i", 206161 },	-- Time-Displaced Toy
 							}),
 							objective(2, {	-- 0/1 Time-Displaced Toy returned
-								provider = { "o", 403508 },	-- Time-Displaced Toy returned
+								provider = { "o", 403508 },	-- Cat Toy
 							}),
 						},
 					}),

@@ -282,7 +282,7 @@ maproot(KALIMDOR, MULGORE, {
 						races = HORDE_ONLY,
 						groups = {
 							objective(1, {	-- 0/4 Braves Freed
-								provider = { "o", 202112 },	-- Braves Freed
+								provider = { "o", 202112 },	-- Quilboar Cage
 								coord = { 52.1, 80.2, MULGORE },
 							}),
 							i(57198),	-- Red Cloud Gloves

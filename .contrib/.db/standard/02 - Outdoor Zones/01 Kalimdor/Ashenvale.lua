@@ -834,7 +834,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/12 Demon Portals Interrupted
-						provider = { "o", 194612 },	-- Demon Portals Interrupted
+						provider = { "o", 194612 },	-- Ritual Gem
 						coord = { 81.2, 50.7, ASHENVALE },
 					}),
 				},

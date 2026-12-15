@@ -350,7 +350,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						qi = 204365,	-- Bundle of Ebon Spears (PQI!)
 						groups = {
 							objective(1, {	-- 0/8 Spears planted in Zaqali corpses
-								provider = { "o", 388904 },	-- 
+								provider = { "o", 388904 },	-- Ancient Ebon Spear
 								coord = { 32.9, 42.2, ZARALEK_CAVERN },
 							}),
 						},

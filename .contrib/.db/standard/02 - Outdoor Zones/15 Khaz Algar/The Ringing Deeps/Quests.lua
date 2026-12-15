@@ -2008,8 +2008,8 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 					objective(2, {	-- 0/3 Mislaid Tool
 						providers = {
 							{ "i", 224008 },	-- Mislaid Tool
-							{ "o", 449135 },	-- 
-							{ "o", 449140 },	-- 
+							{ "o", 449135 },	-- Mislaid Tool
+							{ "o", 449140 },	-- Mislaid Tool
 						},
 					}),
 					objective(3, {	-- 0/1 Plaque cleaned

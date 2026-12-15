@@ -64,7 +64,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 								{ "n", 239564 },	-- Sureki Spore Keeper
 								{ "n", 240637 },	-- Sureki Valley Warder
 								{ "n", 241227 },	-- Dissenter Glaivefur <Order of Night>
-								{ "o", 523539 },	-- 
+								{ "o", 523539 },	-- Toxin Cannister
 							},
 						}),
 						o(529289, {	-- Spore Sample

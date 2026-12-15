@@ -557,8 +557,8 @@ maproot(KHAZ_ALGAR, KARESH, {
 							providers = {
 								{ "n", 237233 },	-- Phaseblade Saboteur
 								{ "n", 237302 },	-- Phasewalker Adept
-								{ "o", 508124 },	-- 
-								{ "o", 507956 },	-- 
+								{ "o", 508124 },	-- Phase Rift
+								{ "o", 507956 },	-- Phase Bomb
 							},
 							coords = {
 								{ 60.4, 29.4, KARESH },

@@ -68,7 +68,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 				groups = {
 					objective(1, {	-- 0/100% Help out at the docks
 						providers = {
-							{ "o", 499296 },	-- 
+							{ "o", 499296 },	-- Unchecked Cargo
 							{ "n", 233761 },	-- Rambunctious Dust
 						},
 						coord = { 54.2, 63.7, KARESH },
@@ -220,8 +220,8 @@ maproot(KHAZ_ALGAR, KARESH, {
 						providers = {
 							{ "n", 239908 },	-- Shadowguard Surveyor
 							{ "n", 239909 },	-- Shadowguard Lookout
-							{ "o", 523783 },	-- 
-							{ "o", 523794 },	-- 
+							{ "o", 523783 },	-- Condenser Control Console
+							{ "o", 523794 },	-- Energy Condenser
 						},
 						coords = {
 							{ 51.2, 19.6, KARESH },
@@ -340,7 +340,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 				coord = { 61.0, 28.1, KARESH },
 				groups = {
 					objective(1, {	-- 0/1 Inspect the transmogrifier
-						provider = { "o", 527765 },	-- Inspect the transmogrifier
+						provider = { "o", 527765 },	-- Damaged Transmogrifier
 						coord = { 60.9, 28.1, KARESH },
 					}),
 				},

@@ -561,6 +561,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				coord = { 45.1, 85.4, SOUTHERN_BARRENS },
 				races = HORDE_ONLY,
 				isBreadcrumb = true,
+				qi = 50383,	-- Mahka's Gift (PQI!)
 			}),
 			q(913, {	-- Cry of the Thunderhawk
 				sourceQuest = 907,	-- Enraged Thunder Lizards
@@ -793,9 +794,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 37910,	-- Crawgol
 				coord = { 41.6, 69.4, SOUTHERN_BARRENS },
 				races = HORDE_ONLY,
-				groups = {
-					i(50162),	-- Crawgol's Silithid Field Guide (QI!)
-				},
+				qi = 50162,	-- Crawgol's Silithid Field Guide (PQI!)
 			}),
 			q(24631, {	-- Flightmare
 				qg = 37909,	-- Tomusa
@@ -1248,7 +1247,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				coord = { 49.2, 82.1, SOUTHERN_BARRENS },
 				races = HORDE_ONLY,
 				lvl = 35,
-				groups = { i(52714) },	-- Dwarven Slug (QI!)
+				qi = 52714,	-- Dwarven Slug (PQI!)
 			}),
 			q(25102, {	-- No Bull
 				qg = 39154,	-- Hurlston Stonesthrow

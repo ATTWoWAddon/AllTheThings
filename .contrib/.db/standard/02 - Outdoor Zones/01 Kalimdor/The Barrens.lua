@@ -614,6 +614,9 @@ maproot(KALIMDOR, THE_BARRENS, {
 				repeatable = true,
 				lvl = 20,
 				groups = {
+					objective(1, {	-- 0/1 Water Sapta
+						provider = { "i", 6637 },	-- Water Sapta
+					}),
 					i(6637),	-- Water Sapta
 				},
 			}),
@@ -1839,6 +1842,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				maps = { SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 10,
+				qi = 10414,	-- Sample Snapjaw Shell (PQI!)
 				groups = {
 					i(59557, {	-- Belt of Unwanted Aid
 						timeline = { ADDED_4_0_1, REMOVED_4_0_3 },

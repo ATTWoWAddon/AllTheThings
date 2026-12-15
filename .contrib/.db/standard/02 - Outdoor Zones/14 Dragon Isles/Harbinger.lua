@@ -40,7 +40,7 @@ maproot(DRAGON_ISLES, {
 				coord = { 31.4, 41.8, AEGWYNNS_GALLERY },
 				groups = {
 					objective(2, {	-- 0/1 Use the Void Rift to enter Telogrus Rift
-						provider = { "o", 415412 },	-- Use the Void Rift to enter Telogrus Rift
+						provider = { "o", 415412 },	-- Rift to Telogrus
 					}),
 				},
 			}),
@@ -113,7 +113,7 @@ maproot(DRAGON_ISLES, {
 				coord = { 22.5, 53.4, EREDATH },
 				groups = {
 					objective(2, {	-- 0/1 Follow Turalyon to Telogrus
-						provider = { "o", 415360 },	-- Follow Turalyon to Telogrus
+						provider = { "o", 415360 },	-- Call of the Void
 						coord = { 24.2, 42.9, EREDATH },
 					}),
 				},
@@ -145,7 +145,7 @@ maproot(DRAGON_ISLES, {
 				coord = { 43.6, 63.8, TELOGRUS_RIFT },
 				groups = {
 					objective(1, {	-- 0/1 Rift to Equinox Reach
-						provider = { "o", 415220 },	-- Rift to Equinox Reach
+						provider = { "o", 415220 },	-- Void Rift
 					}),
 					objective(2, {	-- 0/1 Defeat Corrupted Memory of Turalyon
 						provider = { "n", 214616 },	-- Corrupted Memory of Turalyon

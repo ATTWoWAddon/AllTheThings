@@ -56,7 +56,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				coord = { 25.5, 59.1, ISLE_OF_DORN },
 				groups = {
 					objective(1, {	-- 0/6 Lost tomes collected
-						provider = { "o", 446148 },	-- Lost tomes collected
+						provider = { "o", 446148 },	-- Arcane Tome
 						coord = { 30.4, 56.8, ISLE_OF_DORN },
 					}),
 					objective(2, {	-- 0/1 Babbling Book slain
@@ -78,7 +78,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				coord = { 31.6, 59.3, DORNOGAL },
 				groups = {
 					objective(1, {	-- 0/1 Fuel added
-						provider = { "o", 441294 },	-- Fuel added
+						provider = { "o", 441294 },	-- Pile of Coal
 						coord = { 39.8, 58.8, DORNOGAL },
 					}),
 				},
@@ -125,7 +125,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 							{ "n", 215360 },	-- Swarming Sandwhisper
 							{ "n", 212582 },	-- Sargassum Guardian
 							{ "n", 215361 },	-- Rising Tidebound
-							{ "o", 443990 },	-- 
+							{ "o", 443990 },	-- Titan Artifact
 							{ "n", 217534 },	-- Sandres the Relicbearer
 						},
 					}),
@@ -170,9 +170,9 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				groups = {
 					objective(1, {	-- 0/100% Sea Gull habitat cut back
 						providers = {
-							{ "o", 446578 },	-- 
+							{ "o", 446578 },	-- Sea Gull Egg
 							{ "n", 224018 },	-- Bloated Sea Gull
-							{ "o", 446584 },	-- 
+							{ "o", 446584 },	-- Salty Bread
 						},
 						coords = {
 							{ 40.5, 60.5, ISLE_OF_DORN },

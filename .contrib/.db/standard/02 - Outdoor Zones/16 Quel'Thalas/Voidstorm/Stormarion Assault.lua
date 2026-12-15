@@ -204,7 +204,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 					objective(2, {	-- 0/6 Domanaar Snack Pack
 						providers = {
 							{ "i", 248929 },	-- Domanaar Snack Pack
-							{ "o", 567209 },	-- 
+							{ "o", 567209 },	-- Stormarion Supplies
 						},
 						coords = {
 							{ 24.2, 68.1, MAP.MIDNIGHT.VOIDSTORM },

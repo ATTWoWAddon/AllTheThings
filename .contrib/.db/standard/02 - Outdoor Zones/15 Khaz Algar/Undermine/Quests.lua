@@ -1155,7 +1155,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 							objective(2, {	-- 0/1 Well-Worn Throwing Knives
 								providers = {
 									{ "i", 233655 },	-- Well-Worn Throwing Knives
-									{ "o", 503301 },	-- 
+									{ "o", 503301 },	-- Well-Worn Throwing Knives
 								},
 								coord = { 30.1, 86.4, WESTFALL },
 							}),

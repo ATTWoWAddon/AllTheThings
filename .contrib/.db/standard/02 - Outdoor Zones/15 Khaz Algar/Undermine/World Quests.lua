@@ -321,11 +321,11 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					}),
 					objective(2, {	-- 0/100% Oily Octopus cleaned
 						providers = {
-							{ "o", 475326 },	-- 
-							{ "o", 475859 },	-- 
-							{ "o", 475860 },	-- 
-							{ "o", 475861 },	-- 
-							{ "o", 475862 },	-- 
+							{ "o", 475326 },	-- Barnacles
+							{ "o", 475859 },	-- Barnacles
+							{ "o", 475860 },	-- Barnacles
+							{ "o", 475861 },	-- Barnacles
+							{ "o", 475862 },	-- Barnacles
 						},
 					}),
 				},
