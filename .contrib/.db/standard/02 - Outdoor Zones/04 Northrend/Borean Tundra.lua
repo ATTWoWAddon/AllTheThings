@@ -1809,9 +1809,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 40.0, 52.0, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
 					qi = 34719,	-- Luther's Journal (PQI!)
-					groups = {
-						i(34719),	-- Luther's Journal (QI!)
-					},
 				}),
 				q(11647, {	-- Neutralizing the Cauldrons
 					sourceQuest = 11633,	-- Blending In

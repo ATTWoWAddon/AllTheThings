@@ -1023,9 +1023,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					isBreadcrumb = true,
 					qi = 37027,	-- Blight Specimen (PQI!)
-					groups = {
-						i(37027),	-- Blight Specimen (QI!)
-					},
 				}),
 				q(11237, {	-- Gjalerbron Attack Plans (A)	-- TODO: Verify if this drops all the time
 					provider = { "i", 33289 },	-- Gjalerbron Attack Plans
@@ -1650,9 +1647,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 78.5, 28.9, HOWLING_FJORD },
 					races = HORDE_ONLY,
 					qi = 33619,	-- Lysander's Strain (PQI!)
-					groups = {
-						i(33619),	-- Lysander's Strain (QI!)
-					},
 				}),
 				q(11501, {	-- News From the East
 					sourceQuests = {
@@ -2490,9 +2484,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 75.9, 19.7, HOWLING_FJORD },
 					races = HORDE_ONLY,
 					qi = 33411,	-- Dragonskin Map (PQI!)
-					groups = {
-						i(33411),	-- Dragonskin Map (QI!)
-					},
 				}),
 				q(11343, {	-- The Echo of Ymiron
 					sourceQuest = 11333,	-- Into the World of Spirits
@@ -2943,9 +2934,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					isBreadcrumb = true,
 					qi = 37027,	-- Blight Specimen (PQI!)
-					groups = {
-						i(37027),	-- Blight Specimen (QI!)
-					},
 				}),
 				q(11291, {	-- To Westguard Keep!
 					sourceQuest = 11290,	-- Dragonflayer Battle Plans

@@ -1809,9 +1809,6 @@ maproot(KALIMDOR, AZSHARA, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				qi = 48665,	-- Surveyor's Beacon (PQI!)
-				groups = {
-					i(48665),	-- Surveyor's Beacon (QI!)
-				},
 			}),
 			q(14132, {	-- That's Just Rude!
 				sourceQuest = 14130,	-- Friends Come in All Colors
@@ -2323,9 +2320,6 @@ maproot(KALIMDOR, AZSHARA, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				qi = 49132,	-- Fireliminator X-21 (PQI!)
-				groups = {
-					i(49132),	-- Fireliminator X-21 (QI!)
-				},
 			}),
 			q(14462, {	-- Where's My Head?
 				sourceQuest = 24497,	-- Airborne Again

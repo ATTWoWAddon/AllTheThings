@@ -2766,8 +2766,6 @@ maproot(KALIMDOR, DUROTAR, {
 				-- noted as not necessary 2022-04-17
 				qi = 52581,	-- SI:7 Emblem (PQI!)
 				groups = {
-					i(52581),	-- SI:7 Emblem (QI!)
-					--
 					i(67154, {	-- Staff of the Unwelcome (CATA)
 						timeline = { REMOVED_6_0_2 },
 					}),

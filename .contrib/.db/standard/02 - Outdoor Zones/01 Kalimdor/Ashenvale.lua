@@ -912,9 +912,6 @@ maproot(KALIMDOR, ASHENVALE, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				qi = 23780,	-- Diabolical Plans (PQI!)
-				groups = {
-					i(23780),	-- Diabolical Plans (QI!)
-				},
 			}),
 			q(9520, {	-- Diabolical Plans [Alliance]
 				providers = {
