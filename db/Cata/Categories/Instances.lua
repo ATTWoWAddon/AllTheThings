@@ -20524,18 +20524,15 @@ s(214130,72823,{b=1,f=5,loc=40,lvl=85,q=4})}})})}}),
 inst(71,{coords={
 [241]={{19.2,54.2}}},lore="Don't be fooled by Grim Batol's humble exterior; many of this mountain fortress's desecrated chambers are buried deep in the Twilight Highlands. Once the stronghold of the Wildhammer dwarves, and later seized by orcs as a prison for Alexstrasza, the city is now in the clutches of the Twilight's Hammer cult. Heroes brave enough to infiltrate the brooding depths of the stronghold must confront Deathwing's agents to thwart the mysterious evil within.",mapID=293,savedInstanceID=670,g={
 h(-45,{
-q(28854,{coords={
-[293]={{50,50}}},qgs={50387},g={
+q(28854,{qgs={50387},g={
 s(210941,66933,{b=1,f=7,loc=42,q=3}),
 s(210943,66935,{b=1,f=6,loc=43,q=3}),
 s(210942,66934,{b=1,f=5,loc=44,q=3})}}),
-q(28853,{coords={
-[293]={{50,50}}},qgs={50385},g={
+q(28853,{qgs={50385},g={
 s(210944,66936,{b=1,f=5,loc=40,q=3}),
 s(210945,66937,{b=1,f=4,loc=47,q=3}),
 s(210946,66938,{b=1,f=6,loc=41,q=3})}}),
-q(28852,{coords={
-[293]={{50,50}}},description="Blizzard will occasionally mess with the way creatures scales with level, which can make this quest impossible to complete.",qgs={50390}}),
+q(28852,{description="Blizzard will occasionally mess with the way creatures scales with level, which can make this quest impossible to complete.",qgs={50390}}),
 q(28803,{providers={{"o",207411}},repeatable=1,requireSkill=794})}),
 h(-63,{crs={39381,39392,39405,39414,39415,39626,39854,39855,39870,39873,39890,39909,39956,39962,40166,40167,40268,40270,40272,40273,40290,40291,40306,40448,41073},g={
 i(56220,{f=52,lvl=83,q=3}),
