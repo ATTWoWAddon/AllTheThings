@@ -4044,36 +4044,30 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 					43614,	-- Lockmaw
 					49045,	-- Augh
 				},
+				-- Timewalking drops per Wowhead (Dec 2026): the loot is on Augh; each item also drops rarely from Barim
 				groups = {
-					i(133261),	-- Balkar's Waders
-					i(133259),	-- Resonant Kris
-					i(133260),	-- Tauntka's Necklace
-					i(133280),	-- Oasis Bracers
-					i(133263),	-- Ring of the Darkest Day
-					i(133281),	-- Impetuous Query
+					i(133265),	-- Barim's Main Gauche
+					i(133268),	-- Heart of Solace
+					i(133276),	-- Leggings of the Path
+					i(133279),	-- Mirage Ring
+					i(133267),	-- Sand Dune Belt
+					i(133264),	-- Sand Silk Wristband
 					i(133266),	-- Veneficial Band
-					-- Swapped/Confirmed Drops
-					i(133267),	-- Sand Dune Belt (8.3.7, confirmed dropping here too on 11.08.2020)
-					-- i(133262),	-- Greaves of Wu the Younger (moved to Barim)
-					-- i(133278),	-- Evelyn's Belt (moved to Siamat)
+					i(133277),	-- Zora's Ward
 				},
 			}),
 			e(119, {	-- High Prophet Barim
 				crs = { 43612 },	-- High Prophet Barim
+				-- Timewalking drops per Wowhead (Dec 2026); each item also drops rarely from Augh
 				groups = {
-					i(133265),	-- Barim's Main Gauche
-					i(133277),	-- Zora's Ward
-					i(133264),	-- Sand Silk Wristband
-					i(133276),	-- Leggings of the Path
-					i(133279),	-- Mirage Ring
-					i(133268),	-- Heart of Solace
-					-- Swapped/Confirmed Drops
-					i(133261),	-- Balkar's Waders	-- 10.0.7, confirmed dropping here too on 04.04.2023
-					i(133259),	-- Resonant Kris	-- 8.3.7, confirmed dropping here too on 18.08.2020
-					i(133278),	-- Evelyn's Belt	-- 9.1, confirmed dropping here too on 27.09.2021
-					i(133262),	-- Greaves of Wu the Younger	-- 9.1, confirmed dropping here too on 27.09.2021
-					-- i(133267),	-- Sand Dune Belt (movd to Lockmaw))
-					-- i(133266),	-- Veneficial Band (moved to Lockmaw)
+					i(133261),	-- Balkar's Waders
+					i(133278),	-- Evelyn's Belt
+					i(133262),	-- Greaves of Wu the Younger
+					i(133281),	-- Impetuous Query
+					i(133280),	-- Oasis Bracers
+					i(133259),	-- Resonant Kris
+					i(133263),	-- Ring of the Darkest Day
+					i(133260),	-- Tauntka's Necklace
 				},
 			}),
 			e(122, {	-- Siamat
@@ -4083,7 +4077,6 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 					i(133376),	-- Hammer of Swirling Winds
 					i(133274),	-- Mantle of Master Cho
 					i(133272),	-- Geordan's Cloak
-					i(133278),	-- Evelyn's Belt (erroneously listed on Lockmaw in DJ	-- drops from this boss)
 					i(133270),	-- Crafty's Gaiters
 					i(133273),	-- Ring of Three Lights
 					i(133275),	-- Sorrowsong

@@ -4399,7 +4399,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 				}),
 				q(85649, {	-- Delver's Call: The Waterworks
 					provider = { "o", 487815 },	-- DELVER'S CALL: The Waterworks
-					coord = { 46.6, 17.7, THE_WATERWORKS },	-- TODO: as of 11.1 report coords are shifted to 46.6, 15.2?
+					coord = { 46.6, 15.2, THE_WATERWORKS },
 				}),
 			}),
 			n(TREASURES, {

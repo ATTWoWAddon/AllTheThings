@@ -210,7 +210,11 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			Difficulty(DIFFICULTY.RAID.HEROIC).AddGroups({
 				ZoneDrops({}),
-				Boss(ODYN),
+				Boss(ODYN, {
+					-- both looted together from Heroic Odyn (contributor screenshot, Aug 2025)
+					i(140658),	-- Skull of Nithogg
+					i(140659),	-- Skull of Shar'thos
+				}),
 				Boss(GUARM),
 				Boss(HELYA),
 			}),

@@ -3033,6 +3033,7 @@ MobileDB.GameObject = {
 	[444866] = true,	-- Overflowing Kobyss Ritual Cache
 	[445609] = true,	-- Portal to the Surface
 	[446146] = true,	-- Recovered Nightfall Relics [Rasha'nan]
+	[446347] = true,	-- Loose Crystal Shard
 	[446351] = true,	-- Loose Crystal Shard
 	[446357] = true,	-- Chest of Dynamite (q:82615)
 	[446366] = true,	-- The Great Vault
