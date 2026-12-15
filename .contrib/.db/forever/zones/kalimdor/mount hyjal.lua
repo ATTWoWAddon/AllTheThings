@@ -1862,6 +1862,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(93127, {	-- Summit Sentries
+				sourceQuest = 93407,	-- A Thorn in the Paw
 				qg = 40833,	-- Tiala Whitemane
 				coord = { 68.8, 50.4, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
