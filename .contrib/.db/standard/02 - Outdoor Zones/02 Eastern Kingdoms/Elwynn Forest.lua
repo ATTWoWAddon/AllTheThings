@@ -1978,6 +1978,12 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Julia Stevens
+								provider = { "n", 64330 },	-- Julia Stevens <Aspiring Pet Tamer>
+								coord = { 41.6, 83.6, ELWYNN_FOREST },
+							}),
+						},
 					}),
 				},
 			}),
@@ -2314,6 +2320,10 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				classes = { PRIEST },
 				lvl = 5,
 				groups = {
+					objective(1, {	-- 0/1 Heal Guard Roberts
+						provider = { "n", 12423 },	-- Guard Roberts
+						coord = { 48.0, 67.6, ELWYNN_FOREST },
+					}),
 					i(16605),	-- Friar's Robes of the Light
 				},
 			}),
