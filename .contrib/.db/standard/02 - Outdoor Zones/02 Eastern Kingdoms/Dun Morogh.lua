@@ -2461,21 +2461,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						provider = { "i", 60496 },	-- Tender Boar Ribs (QI!)
 						cr = 1125,	-- Crag Boar
 					}),
-					-- #else
-					objective(1, {	-- 0/6 Crag Boar Rib
-						provider = { "i", 2886 },	-- Tender Boar Ribs
-						crs = {
-							1125,	-- Crag Boar
-							1126,	-- Large Crag Boar
-							1127,	-- Elder Crag Boar
-							1689,	-- Scarred Crag Boar
-						},
-					}),
 					-- #endif
-					objective(2, {	-- 0/1 Rhapsody Malt
-						provider = { "i", 2894 },	-- Rhapsody Malt
-						cr = 1247,	-- Crag Boar
-					}),
 					i(2888),	-- Beer Basted Boar Ribs
 					i(2889),	-- Recipe: Beer Basted Boar Ribs (RECIPE!)
 				},
@@ -3296,15 +3282,6 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				races = ALLIANCE_ONLY,
 				lvl = 2,
 				groups = {
-					objective(1, {	-- 0/4 Chunk of Boar Meat
-						provider = { "i", 769 },	-- Chunk of Boar Meat
-						crs = {
-							1125,	-- Crag Boar
-							1126,	-- Large Crag Boar
-							1127,	-- Elder Crag Boar
-							1689,	-- Scarred Crag Boar
-						},
-					}),
 					objective(2, {	-- 0/2 Thick Bear Fur
 						provider = { "i", 6952 },	-- Thick Bear Fur (QI!)
 						crs = {

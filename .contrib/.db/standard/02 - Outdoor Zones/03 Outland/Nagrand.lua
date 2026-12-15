@@ -1691,10 +1691,6 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 71.5, 40.8, NAGRAND },
 					cost = { { "i", 24505, 1 } },	-- Heart of Tusker
 					groups = {
-						objective(1, {	-- 0/1 Heart of Tusker
-							provider = { "i", 24505 },	-- Heart of Tusker
-							cr = 18290,	-- Tusker
-						}),
 						i(24505, {	-- Heart of Tusker
 							coord = { 44.2, 65.2, NAGRAND },
 							cr = 18290,	-- Tusker <Queen of the Elekk>

@@ -1652,13 +1652,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						{ "i", 191507, 1 },	-- 1x Exultant Incense+++
 					},
 					groups = {
-						objective(1, {	-- 0/3 Stolen Breath of Ohn'ahra
-							providers = {
-								{ "i", 201929 },	-- Stolen Breath of Ohn'ahra
-								{ "o", 381966 },	-- Challenger's Cache
-							},
-							cr = 186151,	-- Balakar Khan
-						}),
 						mount(395644),	-- Divine Kiss of Ohn'ahra (MOUNT!)
 						ach(19461, {	-- Kissed by the Wind
 							timeline = { ADDED_10_2_0 },
@@ -1674,15 +1667,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					cost = {
 						{ "c", DRAGON_SUPPLIES, 150 },
 						{ "i", 192615, 20 },	-- 20x Fluorescent Fluid
-					},
-					groups = {
-						objective(1, {	-- 0/20 Fluorescent Fluid
-							providers = {
-								{ "i", 192615 },	-- Fluorescent Fluid
-								{ "o", 376173 },	-- Bakar Cage
-							},
-							coord = { 81.2, 31.7, OHNAHRAN_PLAINS },
-						}),
 					},
 				}),
 				q(71197, {	-- To Tame A Thunderspine
@@ -1702,30 +1686,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						{ "c", DRAGON_SUPPLIES, 150 },
 						{ "i", 194966, 10 },	-- 10x Thousandbite Piranha
 					},
-					groups = {
-						objective(1, {	-- 0/10 Thousandbite Piranha
-							providers = {
-								{ "i", 194966 },	-- Thousandbite Piranha
-								{ "o", 376036 },	-- Nomad Cache
-								{ "o", 382071 },	-- Full Fishing Net
-								{ "o", 382072 },	-- Full Fishing Net
-								{ "o", 383732 },	-- Tuskarr Tacklebox
-							},
-							coords = {
-								{ 46.2, 68.8, OHNAHRAN_PLAINS },
-								{ 80.6, 78.5, OHNAHRAN_PLAINS },
-								{ 49.3, 45.4, OHNAHRAN_PLAINS },
-							},
-							crs = {
-								191951,	-- Massive Thresher <Lunker>
-								192919,	-- Gigantic Thresher <Lunker>
-								197411,	-- Astray Splasher <Lunker>
-								197534,	-- Gigantic Lava Thresher <Lunker>
-								197557,	-- Bisquius <The Feast Beast>
-								200620,	-- Sir Pinchalot
-							},
-						}),
-					},
 				}),
 				q(71199, {	-- To Tame A Thunderspine
 					sourceQuests = { 71197 },	-- To Tame A Thunderspine
@@ -1734,15 +1694,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					cost = {
 						{ "c", DRAGON_SUPPLIES, 150 },
 						{ "i", 192636, 20 },	-- 10x Woolly Mountain Pelt
-					},
-					groups = {
-						objective(1, {	-- 0/20 Woolly Mountain Pelt
-							providers = {
-								{ "i", 192636 },	-- Woolly Mountain Pelt
-								{ "o", 290129 },	-- War Supply Crate
-							},
-							coord = { 36.0, 62.9, OHNAHRAN_PLAINS },
-						}),
 					},
 				}),
 				q(71195, {	-- To Tame A Thunderspine

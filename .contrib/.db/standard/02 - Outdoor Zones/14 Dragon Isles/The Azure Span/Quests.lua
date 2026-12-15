@@ -2089,30 +2089,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 14.1, 49.4, THE_AZURE_SPAN },
 					cost = { { "i", 194967, 5 } },	-- 5x Aileron Seamoth
 					requireSkill = FISHING,
-					groups = {
-						objective(1, {	-- 0/5 Aileron Seamoth
-							providers = {
-								{ "i", 194967 },	-- Aileron Seamoth
-								{ "o", 376036 },	-- Nomad Cache
-								{ "o", 382071 },	-- Full Fishing Net
-								{ "o", 382072 },	-- Full Fishing Net
-								{ "o", 383732 },	-- Tuskarr Tacklebox
-							},
-							coords = {
-								{ 46.2, 68.8, OHNAHRAN_PLAINS },
-								{ 80.6, 78.5, OHNAHRAN_PLAINS },
-								{ 49.3, 45.4, OHNAHRAN_PLAINS },
-							},
-							crs = {
-								191951,	-- Massive Thresher <Lunker>
-								192919,	-- Gigantic Thresher <Lunker>
-								197411,	-- Astray Splasher <Lunker>
-								197534,	-- Gigantic Lava Thresher <Lunker>
-								197557,	-- Bisquius <The Feast Beast>
-								200620,	-- Sir Pinchalot
-							},
-						}),
-					},
 				}),
 			}),
 			header(HEADERS.AchCriteria, 16580.07, {	-- The Weave of a Tale
