@@ -1265,7 +1265,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Solstice found
+					objective(1, {	-- 0/1 Solstice found
+						provider = { "n", 255685 },	-- Solstice <Wild Demikitten>
+						coord = { 38.5, 47.4, MAP.MOUNT_HYJAL },
+					}),
 					objective(2, {	-- 0/1 Whisperfur found
 						provider = { "n", 255771 },	-- Whisperfur <Wild Demikitten>
 						coord = { 27.1, 62.0, MAP.MOUNT_HYJAL },
