@@ -90,7 +90,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 		n(QUESTS, {
 			q(92500, {	-- A Bit of the Sky
 				sourceQuest = 92171,	-- Taking to New Heights
-				qg = 254131,	-- Skylord Omnuron
+				qg = 254131,	-- Skylord Omnuron <Druid of the Talon>
 				coord = { 54.2, 63.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
@@ -105,7 +105,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96964, {	-- A Clever Creature
-				qg = 267158,	-- Jereman
+				sourceQuest = 96931,	-- Heading Up the Mountain
+				description = "Click the Crow Effigy here to summon Jereman.",
+				qg = 267158,	-- Jereman <Wild God>
 				coord = { 41.4, 45.0, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
@@ -307,8 +309,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(92335, {	-- Ashes of the Legion Ascent
-				sourceQuest = 96931,	-- Heading Up the Mountain
-				qg = 259695,	-- Renalard
+				sourceQuest = 96964,	-- A Clever Creature
+				qg = 259695,	-- Renalard <Wild God>
 				coord = { 60.0, 49.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
@@ -1248,7 +1250,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1),	-- 0/1 Solstice found
 					objective(2),	-- 0/1 Whisperfur found
-					objective(3),	-- 0/1 Brie found
+					objective(3, {	-- 0/1 Brie found
+						provider = { "n", 255773 },	-- Brie <Wild Demikitten>
+						coord = { 41.9, 36.8, MAP.MOUNT_HYJAL },
+					}),
 					i(276338),	-- Claw of Shalla'kal
 				},
 			}),
@@ -1711,12 +1716,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(96979, {	-- Sacred Refreshment
 				qg = 267109,	-- Galvinquam Leafsyre
-				qi = 275991,	-- Galvinquam's Drinking Gourd (PQI!)
 				coord = { 32.8, 54.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
 				groups = {
-					objective(1),	-- 0/1 Galvinquam's Drinking Gourd refilled
+					objective(1, {	-- 0/1 Galvinquam's Drinking Gourd refilled
+						provider = { "i", 275991 },	-- Galvinquam's Drinking Gourd
+						coord = { 41.4, 44.9, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(97001, {	-- Sawyer's Legacy
@@ -1794,7 +1801,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(91883, {	-- Spear of the Skylord
-				qg = 254131,	-- Skylord Omnuron
+				qg = 254131,	-- Skylord Omnuron <Druid of the Talon>
 				coord = { 54.2, 63.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 55,
@@ -1958,7 +1965,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(96939, {	-- The Balance of Life and Death
-				qg = 267158,	-- Jereman
+				sourceQuest = 96931,	-- Heading Up the Mountain
+				description = "Click the Crow Effigy here to summon Jereman.",
+				qg = 267158,	-- Jereman <Wild God>
 				coord = { 41.4, 45.0, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
@@ -2278,7 +2287,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96971, {	-- To Outfox a Demon
-				qg = 259695,	-- Renalard
+				sourceQuest = 96964,	-- A Clever Creature
+				qg = 259695,	-- Renalard <Wild God>
 				qi = 275957,	-- Tuft of Fox Fur (PQI!)
 				coord = { 60.0, 49.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -2445,7 +2455,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96978, {	-- Violent Venison
-				qg = 267158,	-- Jereman
+				sourceQuest = 96931,	-- Heading Up the Mountain
+				description = "Click the Crow Effigy here to summon Jereman.",
+				qg = 267158,	-- Jereman <Wild God>
 				coord = { 41.4, 45.0, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
