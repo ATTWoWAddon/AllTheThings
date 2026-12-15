@@ -245,6 +245,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 30631,	-- Darkrider Arly
 					coord = { 35.3, 66.3, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/1 Patches freed
+							provider = { "o", 193025 },	-- Metal Stake
+							coord = { 35.8, 67.0, ICECROWN },
+						}),
+					},
 				}),
 				q(13390, {	-- A Voice in the Dark (A)
 					sourceQuest = 13389,	-- A Short Fuse
@@ -263,12 +269,30 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13287,	-- Poke and Prod
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Pustulant Spine
+							provider = { "i", 43997 },	-- Pustulant Spine
+							crs = {
+								31139,	-- Pustulent Horror
+								32482,	-- Pustulent Colossus
+							},
+						}),
+					},
 				}),
 				q(13277, {	-- Against the Giants (H)
 					description = "On Orgrim's Hammer.",
 					sourceQuest = 13237,	-- Poke and Prod
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Pustulant Spine
+							provider = { "i", 43997 },	-- Pustulant Spine
+							crs = {
+								31139,	-- Pustulent Horror
+								32482,	-- Pustulent Colossus
+							},
+						}),
+					},
 				}),
 				q(13174, {	-- Amidst the Confusion
 					sourceQuests = {
@@ -278,12 +302,37 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 30946,	-- Keritose Bloodblade
 					coord = { 44.0, 24.5, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/1 Weeping Quarry Document
+							provider = { "i", 43688 },	-- Weeping Quarry Document
+						}),
+						objective(2, {	-- 0/1 Weeping Quarry Ledger
+							provider = { "i", 43689 },	-- Weeping Quarry Ledger
+						}),
+						objective(3, {	-- 0/1 Weeping Quarry Map
+							provider = { "i", 43691 },	-- Weeping Quarry Map
+						}),
+						objective(4, {	-- 0/1 Weeping Quarry Schedule
+							provider = { "i", 43690 },	-- Weeping Quarry Schedule
+						}),
+					},
 				}),
 				q(13374, {	-- Amped for Revolt!
 					qg = 32430,	-- Fringe Engineer Tezzla
 					coord = { 54.0, 36.9, ICECROWN },
 					timeline = { CREATED_3_3_0 },	-- This wasn't seen during Wrath Classic
 					races = HORDE_ONLY,
+					groups = {
+						objective(2, {	-- 0/20 Gargoyle Ambusher slain
+							provider = { "n", 32188 },	-- Gargoyle Ambusher
+						}),
+						objective(3, {	-- 0/10 Scourge War Machine slain
+							provider = { "n", 32154 },	-- Scourge War Machine
+						}),
+						objective(4, {	-- 0/10 Frostbrood Sentry slain
+							provider = { "n", 31721 },	-- Frostbrood Sentry
+						}),
+					},
 				}),
 				q(13169, {	-- An Undead's Best Friend
 					sourceQuest = 13168,	-- Parting Gifts
@@ -351,6 +400,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30232,	-- The Bone Witch
 					coord = { 32.4, 42.9, ICECROWN },
 					groups = {
+						objective(1, {	-- 0/1 Overthane Balargarde slain
+							provider = { "n", 31016 },	-- Overthane Balargarde
+							coord = { 17.6, 56.2, ICECROWN },
+						}),
 						i(44028),	-- Vengance Shiv
 						i(44029),	-- Quickblade of Cold Return
 						i(44022),	-- The Witching Grimoire
@@ -445,11 +498,21 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13306,	-- Raise the Barricades
 					qg = 30824,	-- Sky-Reaver Korm Blackscar
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Skybreaker Recon Fighters shot down
+							provider = { "i", 44212 },	-- SGM-3
+						}),
+					},
 				}),
 				q(12810, {	-- Blood in the Water
 					sourceQuest = 12807,	-- The Story Thus Far...
 					qg = 29344,	-- Lord-Commander Arete
 					coord = { 19.5, 48.1, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/10 Blood collected from Ravenous Jaws
+							provider = { "i", 40551 },	-- Gore Bladder
+						}),
+					},
 				}),
 				q(13336, {	-- Blood of the Chosen (A)
 					description = "On the Skybreaker.",
@@ -472,12 +535,40 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13332,	-- Raise the Barricades
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Scourge Banner-Bearer slain
+							provider = { "n", 31900 },	-- Scourge Banner-Bearer
+							coord = { 46.4, 48.8, ICECROWN },
+						}),
+						objective(2, {	-- 0/20 Converted Hero slain
+							provider = { "n", 32255 },	-- Converted Hero
+							coord = { 42.4, 45.0, ICECROWN },
+						}),
+						objective(3, {	-- 0/5 Scourge Converter slain
+							provider = { "n", 32257 },	-- Scourge Converter
+							coord = { 47.4, 38.8, ICECROWN },
+						}),
+					},
 				}),
 				q(13307, {	-- Bloodspattered Banners (H)
 					description = "On Orgrim's Hammer.",
 					sourceQuest = 13306,	-- Raise the Barricades
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Scourge Banner-Bearer slain
+							provider = { "n", 31900 },	-- Scourge Banner-Bearer
+							coord = { 46.4, 48.8, ICECROWN },
+						}),
+						objective(2, {	-- 0/20 Converted Hero slain
+							provider = { "n", 32255 },	-- Converted Hero
+							coord = { 42.4, 45.0, ICECROWN },
+						}),
+						objective(3, {	-- 0/5 Scourge Converter slain
+							provider = { "n", 32257 },	-- Scourge Converter
+							coord = { 47.4, 38.8, ICECROWN },
+						}),
+					},
 				}),
 				q(13262, {	-- Blow it Up!
 					sourceQuest = 13259,	-- Establishing Superiority
@@ -491,6 +582,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30345,	-- Chief Engineer Boltwrench
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/3 Field Tests Conducted
+							provider = { "i", 44048 },	-- Smuggled Solution
+						}),
+						objective(2, {	-- 0/3 Abandoned Armor
+							provider = { "i", 43616 },	-- Abandoned Armor
+						}),
+						objective(3, {	-- 0/3 Abandoned Helm
+							provider = { "i", 43610 },	-- Abandoned Helm
+						}),
+						objective(4, {	-- 0/3 Pile of Bones
+							provider = { "i", 43609 },	-- Pile of Bones
+						}),
 						i(38736),	-- Smuggler's Bracers
 						i(39035),	-- Glacier-Walker's Mukluks
 						i(39065),	-- Skycaptain's Belt
@@ -506,6 +609,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30708,	-- Crusader Olakin Sainrith
 					coord = { 35.4, 66.4, ICECROWN },
 					groups = {
+						objective(1, {	-- 0/7 Festering Corpse burned
+							provider = { "i", 43524 },	-- Olakin's Torch
+						}),
 						i(43880),	-- Fair Touch of the Crusader
 						i(43893),	-- Olakin's Enchanted Torch
 						i(43900, {	-- Fleshwerk Throwing Glaive
@@ -518,12 +624,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13315,	-- Sneak Preview
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
+					qi = 44251,	-- Partitioned Flask (PQI!)
 				}),
 				q(13355, {	-- Cannot Reproduce (H)
 					description = "On Orgrim's Hammer.",
 					sourceQuest = 13351,	-- Sneak Preview
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
+					qi = 44251,	-- Partitioned Flask (PQI!)
 				}),
 				q(13333, {	-- Capture More Dispatches
 					description = "On the Skybreaker.",
@@ -532,6 +640,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					maxReputation = { FACTION_VALIANCE_EXPEDITION, EXALTED },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					qi = 44222,	-- Dart Gun (PQI!)
+					groups = {
+						objective(1, {	-- 0/6 Orgrim's Hammer Dispatch
+							provider = { "i", 44220 },	-- Orgrim's Hammer Dispatch
+							coord = { 43.6, 51.0, ICECROWN },
+							cr = 32201,	-- Orgrim's Hammer Scout
+						}),
+					},
 				}),
 				q(13319, {	-- Chain of Command (A)
 					description = "On the Skybreaker.",
@@ -579,6 +695,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/5 Wyrm Reanimator slain
+							provider = { "n", 31731 },	-- Wyrm Reanimator
+							coord = { 73.4, 43.2, ICECROWN },
+						}),
+						objective(2, {	-- 0/8 Cultist Corrupter slain
+							provider = { "n", 31738 },	-- Cultist Corrupter
+							coord = { 69.4, 37.8, ICECROWN },
+						}),
+						objective(3, {	-- 0/3 Vrykul Necrolord slain
+							provider = { "n", 31783 },	-- Vrykul Necrolord
+							coord = { 71.2, 38.4, ICECROWN },
+						}),
 						i(39115),	-- Axe of Bloodstained Ice
 						i(39135),	-- Wyrmstalker's Bow
 						i(39136),	-- Reanimator's Hacker
@@ -603,21 +731,59 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30226,	-- Father Gustav
 					coord = { 86.8, 76.6, ICECROWN },
 					_drop = { "g" },	-- Runic Healing Potion
+					groups = {
+						objective(1, {	-- 0/10 Forgotten Depths Venom Sac
+							provider = { "i", 42770 },	-- Forgotten Depths Venom Sac
+							crs = {
+								30204,	-- Forgotten Depths Ambusher
+								30205,	-- Forgotten Depths Acolyte
+								30206,	-- Carrion Fleshstripper
+								30333,	-- Forgotten Depths Slayer
+								224932,	-- Recalled Forgotten Depths Ambusher
+							},
+						}),
+					},
 				}),
 				q(13078, {	-- Dahlia's Tears
 					sourceQuest = 13077,	-- The Touch of an Aspect
 					qg = 26917,	-- Alexstrasza the Life-Binder
 					coord = { 59.8, 54.7, DRAGONBLIGHT },
+					groups = {
+						objective(1, {	-- 0/1 Dahlia's Tears
+							provider = { "i", 43084 },	-- Dahlia's Tears
+						}),
+					},
 				}),
 				q(13120, {	-- Death's Gaze
 					sourceQuest = 13117,	-- Where Are They Coming From?
 					qg = 30631,	-- Darkrider Arly
 					coord = { 35.3, 66.3, ICECROWN },
+					qi = 43229,	-- Death's Gaze Orb (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Orb placed in abomination lab
+							provider = { "o", 192914 },	-- Abomination Lab Orb Stand
+							coord = { 32.6, 70.5, ICECROWN },
+						}),
+						objective(2, {	-- 0/1 Orb placed in flesh giant lab
+							provider = { "o", 192915 },	-- Flesh Giant Lab Orb Stand
+							coord = { 34.6, 69.5, ICECROWN },
+						}),
+						objective(3, {	-- 0/1 Orb placed in cauldron area
+							provider = { "o", 192916 },	-- Cauldron Area Orb Stand
+							coord = { 30.6, 65.2, ICECROWN },
+						}),
+					},
 				}),
 				q(13042, {	-- Deep in the Bowels of The Underhalls
 					sourceQuest = 12999,	-- The Bone Witch
 					qg = 30232,	-- The Bone Witch
 					coord = { 32.5, 42.9, ICECROWN },
+					groups = {
+						objective(2, {	-- 0/1 Apprentice Osterkilgr slain
+							provider = { "n", 30409 },	-- Apprentice Osterkilgr
+							coord = { 34.0, 36.2, ICECROWN },
+						}),
+					},
 				}),
 				q(13039, {	-- Defending The Vanguard
 					sourceQuest = 13036,	-- Honor Above All Else
@@ -634,6 +800,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13117,	-- Where Are They Coming From?
 					qg = 30631,	-- Darkrider Arly
 					coord = { 35.3, 66.3, ICECROWN },
+					groups = {
+						objective(5, {	-- 0/1 Master Summoner's Staff
+							provider = { "i", 43159 },	-- Master Summoner's Staff
+							crs = {
+								30746,	-- Master Summoner Zarod
+								30960,	-- Risen Soldier
+							},
+						}),
+					},
 				}),
 				q(13394, {	-- Do Your Worst (A)
 					sourceQuest = 13393,	-- Field Repairs
@@ -641,6 +816,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 68.0, 51.5, ICECROWN },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/20 Frostskull Magus slain
+							provider = { "n", 31813 },	-- Frostskull Magus
+							coord = { 64.6, 41.6, ICECROWN },
+						}),
+						objective(2, {	-- 0/2 Bone Giant slain
+							provider = { "n", 31815 },	-- Bone Giant
+							coord = { 63.0, 43.4, ICECROWN },
+						}),
 						i(43881),	-- Demolisher Driver's Dustcoat
 						i(43892),	-- Refurbished Demolisher Gear Belt
 						i(43932),	-- Drivetrain Chain Leggings
@@ -654,6 +837,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 68.0, 51.5, ICECROWN },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/20 Frostskull Magus slain
+							provider = { "n", 31813 },	-- Frostskull Magus
+							coord = { 64.6, 41.6, ICECROWN },
+						}),
+						objective(2, {	-- 0/2 Bone Giant slain
+							provider = { "n", 31815 },	-- Bone Giant
+							coord = { 63.0, 43.4, ICECROWN },
+						}),
 						i(43881),	-- Demolisher Driver's Dustcoat
 						i(43892),	-- Refurbished Demolisher Gear Belt
 						i(43932),	-- Drivetrain Chain Leggings
@@ -666,6 +857,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13315,	-- Sneak Preview
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(2, {	-- 0/3 Orb of Illusion
+							provider = { "i", 44246 },	-- Orb of Illusion
+							crs = {
+								32236,	-- Dark Subjugator
+								32238,	-- Bitter Initiate
+							},
+						}),
+					},
 				}),
 				q(13323, {	-- Drag and Drop (A) (daily)
 					description = "On the Skybreaker.",
@@ -673,12 +873,30 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(2, {	-- 0/3 Orb of Illusion
+							provider = { "i", 44246 },	-- Orb of Illusion
+							crs = {
+								32236,	-- Dark Subjugator
+								32238,	-- Bitter Initiate
+							},
+						}),
+					},
 				}),
 				q(13352, {	-- Drag and Drop (H)
 					description = "On Orgrim's Hammer.",
 					sourceQuest = 13351,	-- Sneak Preview
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
+					groups = {
+						objective(2, {	-- 0/3 Orb of Illusion
+							provider = { "i", 44246 },	-- Orb of Illusion
+							crs = {
+								32236,	-- Dark Subjugator
+								32238,	-- Bitter Initiate
+							},
+						}),
+					},
 				}),
 				q(13353, {	-- Drag and Drop (H) (daily)
 					description = "On Orgrim's Hammer.",
@@ -686,12 +904,36 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(2, {	-- 0/3 Orb of Illusion
+							provider = { "i", 44246 },	-- Orb of Illusion
+							crs = {
+								32236,	-- Dark Subjugator
+								32238,	-- Bitter Initiate
+							},
+						}),
+					},
 				}),
 				q(12982, {	-- Ebon Blade Prisoners
 					sourceQuest = 13085,	-- Vaelen Has Returned
 					qg = 30218,	-- Vaelen the Flayed
 					coord = { 43.1, 21.0, ICECROWN },
 					groups = {
+						objective(2, {	-- 0/8 Jotunheim Cage Key
+							provider = { "i", 42422 },	-- Jotunheim Cage Key
+							crs = {
+								29880,	-- Jotunheim Warrior
+								29915,	-- Instructor Hroegar
+								30037,	-- Mjordin Combatant
+								30243,	-- Njorndar Spear-Sister
+								30250,	-- Valhalas Vargul
+								30409,	-- Apprentice Osterkilgr
+								30430,	-- Sentry Worg
+								30632,	-- Mjordin Water Magus
+								30725,	-- Jotunheim Sleep-Watcher
+								30751,	-- Kul'galar Oracle
+							},
+						}),
 						i(43859),	-- Shadow Vault Cowl
 						i(43844),	-- Ebon Pauldrons
 						i(43935),	-- Links of the Battlemender
@@ -716,6 +958,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 54.9, 84.1, ICECROWN },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Hulking Horror slain
+							provider = { "n", 31413 },	-- Hulking Horror
+							coord = { 54.8, 85.0, ICECROWN },
+						}),
 						i(38737),	-- Shock-Proof Head Protector
 						i(39036),	-- Hulking Horror Tunic
 						i(39070),	-- Gloves of the Mad Bomber
@@ -733,17 +979,36 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13392,	-- Return to the Surface
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Demolisher Parts
+							provider = { "i", 44529 },	-- Demolisher Parts
+							coord = { 67.8, 50.6, ICECROWN },
+							cr = 31847,	-- Scavenging Geist
+						}),
+					},
 				}),
 				q(13304, {	-- Field Repairs (H)
 					description = "On Orgrim's Hammer.",
 					sourceQuest = 13282,	-- Return to the Surface
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Demolisher Parts
+							provider = { "i", 44529 },	-- Demolisher Parts
+							coord = { 67.8, 50.6, ICECROWN },
+							cr = 31847,	-- Scavenging Geist
+						}),
+					},
 				}),
 				q(13133, {	-- Find the Ancient Hero
 					sourceQuest = 13121,	-- Through the Eye
 					qg = 30232,	-- The Bone Witch
 					coord = { 32.4, 42.9, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/1 Iskalder delivered to The Bone Witch
+							provider = { "i", 43166 },	-- The Bone Witch's Amulet
+						}),
+					},
 				}),
 				q(13232, {	-- Finish Me!
 					sourceQuest = 13231,	-- The Broken Front
@@ -766,6 +1031,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 32430,	-- Fringe Engineer Tezzla
 					timeline = { REMOVED_4_1_0 },
 					races = HORDE_ONLY,
+					groups = {
+						objective(2, {	-- 0/8 Bombardment Captain slain
+							provider = { "n", 32410 },	-- Bombardment Captain
+						}),
+						objective(3, {	-- 0/15 Gargoyle Ambusher slain
+							provider = { "n", 32188 },	-- Gargoyle Ambusher
+						}),
+					},
 				}),
 				q(12813, {	-- From Their Corpses, Rise!
 					sourceQuest = 12807,	-- The Story Thus Far...
@@ -773,6 +1046,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 19.6, 48.3, ICECROWN },
 					maxReputation = { FACTION_EBON_BLADE, EXALTED },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/10 Scarlet Onslaught corpse transformed
+							provider = { "i", 40587 },	-- Darkmender's Tincture
+						}),
+					},
 				}),
 				q(13171, {	-- From Whence They Came
 					sourceQuest = 13168,	-- Parting Gifts
@@ -800,12 +1078,30 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12939,	-- Honor Challenge
 					qg = 30056,	-- Vaelen the Flayed
 					coord = { 41.0, 23.8, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/1 Key to Vaelen's Chains
+							provider = { "i", 41843 },	-- Key to Vaelen's Chains
+							crs = {
+								29880,	-- Jotunheim Warrior
+								29915,	-- Instructor Hroegar
+								30037,	-- Mjordin Combatant
+							},
+						}),
+					},
 				}),
 				q(13314, {	-- Get the Message
 					description = "On the Skybreaker.",
 					sourceQuest = 13332,	-- Raise the Barricades
 					qg = 30344,	-- High Captain Justin Bartlett
 					races = ALLIANCE_ONLY,
+					qi = 44222,	-- Dart Gun (PQI!)
+					groups = {
+						objective(1, {	-- 0/6 Orgrim's Hammer Dispatch
+							provider = { "i", 44220 },	-- Orgrim's Hammer Dispatch
+							coord = { 43.6, 51.0, ICECROWN },
+							cr = 32201,	-- Orgrim's Hammer Scout
+						}),
+					},
 				}),
 				q(13296, {	-- Get to Ymirheim! (A)
 					description = "On the Skybreaker.",
@@ -837,6 +1133,26 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13144,	-- Killing Two Scourge With One Skeleton
 					qg = 30631,	-- Darkrider Arly
 					coord = { 35.3, 66.3, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/1 Olakin's Torso
+							provider = { "i", 43526 },	-- Olakin's Torso
+							coord = { 33.8, 68.6, ICECROWN },
+							cr = 30697,	-- Putrid Colossus
+						}),
+						objective(2, {	-- 0/1 Olakin's Legs
+							provider = { "i", 43527 },	-- Olakin's Legs
+						}),
+						objective(3, {	-- 0/1 Olakin's Left Arm
+							provider = { "i", 43528 },	-- Olakin's Left Arm
+						}),
+						objective(4, {	-- 0/1 Olakin's Right Arm
+							provider = { "i", 43529 },	-- Olakin's Right Arm
+							crs = {
+								30696,	-- Corpulent Horror
+								31015,	-- Intrepid Ghoul
+							},
+						}),
+					},
 				}),
 				heroscall(q(49555, {	-- Hero's Call: Icecrown!
 					timeline = { ADDED_7_3_5 },
@@ -855,6 +1171,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12938,	-- The Duke
 					qg = 30002,	-- Duke Lankral
 					coord = { 44.6, 20.3, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/6 Mjordin Combatants challenged and defeated
+							provider = { "i", 41372 },	-- Challenge Flag
+						}),
+					},
 				}),
 				q(13170, {	-- Honor is for the Weak
 					sourceQuest = 13168,	-- Parting Gifts
@@ -865,6 +1186,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13073,	-- The Keeper's Favor
 					qg = 11832,	-- Keeper Remulos
 					coord = { 36.2, 41.8, MOONGLADE },
+					groups = {
+						objective(1, {	-- 0/3 Emerald Acorn
+							provider = { "i", 44790 },	-- Emerald Acorn
+						}),
+					},
 				}),
 				q(13080, {	-- Hope Yet Remains
 					sourceQuest = 13079,	-- The Boon of Alexstrasza
@@ -878,6 +1204,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 29804,	-- Baron Sliver
 					coord = { 44.1, 24.6, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/1 Cultist Rod
+							provider = { "i", 41359 },	-- Cultist Rod
+						}),
+						objective(2, {	-- 0/1 Abomination Hook
+							provider = { "i", 41361 },	-- Abomination Hook
+						}),
+						objective(3, {	-- 0/1 Geist Rope
+							provider = { "i", 41362 },	-- Geist Rope
+						}),
+						objective(4, {	-- 0/5 Scourge Essence
+							provider = { "i", 41363 },	-- Scourge Essence
+						}),
+					},
 				}),
 				q(13221, {	-- I'm Not Dead Yet! (A)
 					sourceQuests = {
@@ -901,18 +1241,36 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13136,	-- Jagged Shards
 					qg = 30708,	-- Crusader Olakin Sainrith
 					coord = { 35.4, 66.4, ICECROWN },
+					qi = 43289,	-- Bag of Jagged Shards (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Smelted Metal Bar
+							provider = { "i", 43288 },	-- Smelted Metal Bar
+						}),
+					},
 				}),
 				q(12896, {	-- If He Cannot Be Turned (A)
 					sourceQuest = 12893,	-- Free Your Mind
 					qg = 29804,	-- Baron Sliver
 					coord = { 44.1, 24.6, ICECROWN },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 General Lightsbane slain
+							provider = { "n", 29851 },	-- General Lightsbane
+							coord = { 44.6, 19.8, ICECROWN },
+						}),
+					},
 				}),
 				q(12897, {	-- If He Cannot Be Turned (H)
 					sourceQuest = 12893,	-- Free Your Mind
 					qg = 29804,	-- Baron Sliver
 					coord = { 44.1, 24.6, ICECROWN },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 General Lightsbane slain
+							provider = { "n", 29851 },	-- General Lightsbane
+							coord = { 44.6, 19.8, ICECROWN },
+						}),
+					},
 				}),
 				q(13044, {	-- If There Are Survivors...
 					sourceQuests = {
@@ -941,6 +1299,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 20.0, 47.9, ICECROWN },
 					maxReputation = { FACTION_EBON_BLADE, EXALTED },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/5 Onslaught Intel Documents
+							provider = { "i", 40640 },	-- Onslaught Intel Documents
+						}),
+						objective(2, {	-- 0/5 Scarlet Onslaught Trunk Key
+							provider = { "i", 40652 },	-- Scarlet Onslaught Trunk Key
+						}),
+					},
 				}),
 				q(13139, {	-- Into The Frozen Heart Of Northrend
 					sourceQuests = {
@@ -951,6 +1317,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 30683,	-- Father Gustav
 					coord = { 82.8, 72.7, ICECROWN },
+					qi = 43290,	-- Father Gustav's Report (PQI!)
 				}),
 				q(13045, {	-- Into The Wild Green Yonder
 					sourceQuest = 13044,	-- If There Are Survivors...
@@ -965,16 +1332,31 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30714,	-- Crusade Engineer Spitzpatrick
 					coord = { 82.9, 73.0, ICECROWN },
 					maps = { CRYSTALSONG_FOREST },
+					groups = {
+						objective(1, {	-- 0/8 Crystallized Energy
+							provider = { "i", 43225 },	-- Crystallized Energy
+						}),
+					},
 				}),
 				q(12887, {	-- It's All Fun and Games (A)
 					description = "On the Skybreaker.",
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 The Ocular has been destroyed
+							provider = { "i", 41265 },	-- Eyesore Blaster
+						}),
+					},
 				}),
 				q(12892, {	-- It's All Fun and Games (H)
 					description = "On Orgrim's Hammer.",
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 The Ocular has been destroyed
+							provider = { "i", 41265 },	-- Eyesore Blaster
+						}),
+					},
 				}),
 				q(13136, {	-- Jagged Shards
 					sourceQuests = {
@@ -983,6 +1365,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					provider = { "i", 43242 },	-- Jagged Shard
 					cr = 30597,	-- Spiked Ghoul
+					qi = 43259,	-- Jagged Shard (PQI!)
 				}),
 				q(13341, {	-- Joining the Assault (A)
 					description = "On the Skybreaker.",
@@ -1015,6 +1398,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					maxReputation = { FACTION_WARSONG_OFFENSIVE, EXALTED },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/6 Skybreaker Recon Fighters shot down
+							provider = { "i", 44212 },	-- SGM-3
+						}),
+					},
 				}),
 				q(13144, {	-- Killing Two Scourge With One Skeleton
 					sourceQuests = {
@@ -1067,6 +1455,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 32444,	-- Kibli Killohertz
 					timeline = { REMOVED_4_1_0 },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(2, {	-- 0/8 Bombardment Captain slain
+							provider = { "n", 32410 },	-- Bombardment Captain
+						}),
+						objective(3, {	-- 0/15 Gargoyle Ambusher slain
+							provider = { "n", 32188 },	-- Gargoyle Ambusher
+						}),
+					},
 				}),
 				q(12995, {	-- Leave Our Mark
 					sourceQuest = 12951,	-- Let the Baron Know
@@ -1074,6 +1470,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 42.8, 25.0, ICECROWN },
 					maxReputation = { FACTION_EBON_BLADE, EXALTED },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/15 Ebon Blade Banner planted near vrykul corpse
+							provider = { "i", 42480 },	-- Ebon Blade Banner
+						}),
+					},
 				}),
 				q(12951, {	-- Let the Baron Know
 					sourceQuest = 12949,	-- Get the Key
@@ -1102,6 +1503,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13082,	-- The Boon of A'dal
 					provider = { "o", 192833 },	-- Bridenbrad's Possessions
 					coord = { 79.7, 30.8, ICECROWN },
+					qi = 44789,	-- Crusader Bridenbrad's Tabard (PQI!)
 					groups = {
 						i(44018),	-- Bridenbrad's Sash
 						i(44041),	-- Belt of the Never-Forgotten
@@ -1133,6 +1535,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 31892,	-- Darkspeaker R'khem
 					coord = { 54.4, 59.2, ICECROWN },
 					groups = {
+						objective(1, {	-- 0/1 Foreman's Key
+							provider = { "i", 44153 },	-- Foreman's Key
+							coord = { 55.0, 59.2, ICECROWN },
+							cr = 31399,	-- Foreman Thaldrin
+						}),
 						i(44021),	-- The Darkspeaker's Footpads
 						i(44024),	-- The Darkspeaker's Treads
 						i(44030),	-- The Darkspeaker's Sabatons
@@ -1144,12 +1551,48 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13318,	-- Drag and Drop
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Cult of the Damned Thesis
+							provider = { "i", 44462 },	-- Cult of the Damned Thesis
+						}),
+						objective(2, {	-- 0/1 Cult of the Damned Research - Page 1
+							provider = { "i", 44459 },	-- Cult of the Damned Research - Page 1
+						}),
+						objective(3, {	-- 0/1 Cult of the Damned Research - Page 2
+							provider = { "i", 44460 },	-- Cult of the Damned Research - Page 2
+							coord = { 54.0, 29.2, ICECROWN },
+							cr = 32262,	-- Shadow Channeler
+						}),
+						objective(4, {	-- 0/1 Cult of the Damned Research - Page 3
+							provider = { "i", 44461 },	-- Cult of the Damned Research - Page 3
+							coord = { 52.8, 29.2, ICECROWN },
+							cr = 32297,	-- Cult Researcher
+						}),
+					},
 				}),
 				q(13366, {	-- Need More Info (H)
 					description = "On Orgrim's Hammer.",
 					sourceQuest = 13352,	-- Drag and Drop
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Cult of the Damned Thesis
+							provider = { "i", 44462 },	-- Cult of the Damned Thesis
+						}),
+						objective(2, {	-- 0/1 Cult of the Damned Research - Page 1
+							provider = { "i", 44459 },	-- Cult of the Damned Research - Page 1
+						}),
+						objective(3, {	-- 0/1 Cult of the Damned Research - Page 2
+							provider = { "i", 44460 },	-- Cult of the Damned Research - Page 2
+							coord = { 54.0, 29.2, ICECROWN },
+							cr = 32262,	-- Shadow Channeler
+						}),
+						objective(4, {	-- 0/1 Cult of the Damned Research - Page 3
+							provider = { "i", 44461 },	-- Cult of the Damned Research - Page 3
+							coord = { 52.8, 29.2, ICECROWN },
+							cr = 32297,	-- Cult Researcher
+						}),
+					},
 				}),
 				q(13297, {	-- Neutralizing the Plague (A)
 					description = "On the Skybreaker.",
@@ -1157,6 +1600,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(2, {	-- 0/1 Flesh Giant Spine
+							provider = { "i", 44009 },	-- Flesh Giant Spine
+							crs = {
+								31139,	-- Pustulent Horror
+								32482,	-- Pustulent Colossus
+							},
+						}),
+						objective(3, {	-- 0/1 Pustulant Spinal Fluid
+							provider = { "i", 44010 },	-- Pustulant Spinal Fluid
+						}),
+					},
 				}),
 				q(13281, {	-- Neutralizing the Plague (H)
 					description = "On Orgrim's Hammer.",
@@ -1164,11 +1619,28 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(2, {	-- 0/1 Flesh Giant Spine
+							provider = { "i", 44009 },	-- Flesh Giant Spine
+							crs = {
+								31139,	-- Pustulent Horror
+								32482,	-- Pustulent Colossus
+							},
+						}),
+						objective(3, {	-- 0/1 Pustulant Spinal Fluid
+							provider = { "i", 44010 },	-- Pustulant Spinal Fluid
+						}),
+					},
 				}),
 				q(13143, {	-- New Recruit
 					sourceQuest = 13155,	-- Vereth the Cunning
 					qg = 30944,	-- Vereth the Cunning
 					coord = { 54.1, 71.1, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/1 Subdued Lithe Stalker Returned
+							provider = { "i", 43315 },	-- Sigil of the Ebon Blade
+						}),
+					},
 				}),
 				q(12815, {	-- No Fly Zone
 					sourceQuest = 12814,	-- You'll Need a Gryphon
@@ -1176,6 +1648,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 19.6, 47.7, ICECROWN },
 					maxReputation = { FACTION_EBON_BLADE, EXALTED },
 					isDaily = true,
+					qi = 40600,	-- Bone Gryphon (PQI!)
+					groups = {
+						objective(1, {	-- 0/10 Onslaught Gryphon Rider slain
+							provider = { "n", 29333 },	-- Onslaught Gryphon Rider
+							coord = { 10.4, 44.2, ICECROWN },
+						}),
+					},
 				}),
 				pvp(q(13233, {	-- No Mercy!
 					description = "On the Skybreaker.",
@@ -1189,6 +1668,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(2, {	-- 0/1 Alumeth's Heart
+							provider = { "i", 44477 },	-- Alumeth's Heart
+						}),
+						objective(3, {	-- 0/1 Alumeth's Robes
+							provider = { "i", 44479 },	-- Alumeth's Robes
+						}),
+						objective(4, {	-- 0/1 Alumeth's Scepter
+							provider = { "i", 44478 },	-- Alumeth's Scepter
+						}),
+						objective(5, {	-- 0/1 Alumeth's Skull
+							provider = { "i", 44476 },	-- Alumeth's Skull
+						}),
 						i(44480),	-- Alumeth's Remains
 						i(44394),	-- Encrusted Zombie Finger
 						i(44393),	-- Polished Zombie Exterminator
@@ -1201,6 +1692,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(2, {	-- 0/1 Alumeth's Heart
+							provider = { "i", 44477 },	-- Alumeth's Heart
+						}),
+						objective(3, {	-- 0/1 Alumeth's Robes
+							provider = { "i", 44479 },	-- Alumeth's Robes
+						}),
+						objective(4, {	-- 0/1 Alumeth's Scepter
+							provider = { "i", 44478 },	-- Alumeth's Scepter
+						}),
+						objective(5, {	-- 0/1 Alumeth's Skull
+							provider = { "i", 44476 },	-- Alumeth's Skull
+						}),
+					},
 				}),
 				q(13367, {	-- No Rest For The Wicked (H)
 					description = "On Orgrim's Hammer.",
@@ -1208,6 +1713,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
 					groups = {
+						objective(2, {	-- 0/1 Alumeth's Heart
+							provider = { "i", 44477 },	-- Alumeth's Heart
+						}),
+						objective(3, {	-- 0/1 Alumeth's Robes
+							provider = { "i", 44479 },	-- Alumeth's Robes
+						}),
+						objective(4, {	-- 0/1 Alumeth's Scepter
+							provider = { "i", 44478 },	-- Alumeth's Scepter
+						}),
+						objective(5, {	-- 0/1 Alumeth's Skull
+							provider = { "i", 44476 },	-- Alumeth's Skull
+						}),
 						i(44480),	-- Alumeth's Remains
 						i(44393),	-- Polished Zombie Exterminator
 						i(44394),	-- Encrusted Zombie Finger
@@ -1220,6 +1737,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(2, {	-- 0/1 Alumeth's Heart
+							provider = { "i", 44477 },	-- Alumeth's Heart
+						}),
+						objective(3, {	-- 0/1 Alumeth's Robes
+							provider = { "i", 44479 },	-- Alumeth's Robes
+						}),
+						objective(4, {	-- 0/1 Alumeth's Scepter
+							provider = { "i", 44478 },	-- Alumeth's Scepter
+						}),
+						objective(5, {	-- 0/1 Alumeth's Skull
+							provider = { "i", 44476 },	-- Alumeth's Skull
+						}),
+					},
 				}),
 				q(13342, {	-- Not a Bug (A)
 					description = "On the Skybreaker.",
@@ -1356,6 +1887,17 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13212,	-- He's Gone to Pieces
 					qg = 30631,	-- Darkrider Arly
 					coord = { 35.3, 66.3, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/1 Crusader Olakin Sainrith revived
+							provider = { "i", 43564 },	-- Crusader Olakin's Remains
+						}),
+						objective(2, {	-- 0/1 The Doctor's Cleaver
+							provider = { "i", 43568 },	-- The Doctor's Cleaver
+						}),
+						objective(3, {	-- 0/1 Spool of Thread
+							provider = { "i", 43567 },	-- Spool of Thread
+						}),
+					},
 				}),
 				q(13382, {	-- Putting the Hertz: The Valley of Lost Hope
 					sourceQuest = 13381,	-- Watts My Target
@@ -1364,24 +1906,48 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					timeline = { REMOVED_4_1_0 },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(2, {	-- 0/20 Gargoyle Ambusher slain
+							provider = { "n", 32188 },	-- Gargoyle Ambusher
+						}),
+						objective(3, {	-- 0/12 Scourge War Machine slain
+							provider = { "n", 32154 },	-- Scourge War Machine
+						}),
+						objective(4, {	-- 0/12 Frostbrood Sentry slain
+							provider = { "n", 31721 },	-- Frostbrood Sentry
+						}),
+					},
 				}),
 				q(13332, {	-- Raise the Barricades (A)
 					description = "On the Skybreaker.",
 					sourceQuest = 13345,	-- Need More Info
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/8 Barricades constructed
+							provider = { "i", 44127 },	-- Barricade Construction Kit
+						}),
+					},
 				}),
 				q(13306, {	-- Raise the Barricades (H)
 					description = "On Orgrim's Hammer.",
 					sourceQuest = 13366,	-- Need More Info
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/8 Barricades constructed
+							provider = { "i", 44127 },	-- Barricade Construction Kit
+						}),
+					},
 				}),
 				q(13092, {	-- Reading the Bones
 					sourceQuest = 12999,	-- The Bone Witch
 					qg = 30232,	-- The Bone Witch
 					coord = { 32.5, 42.9, ICECROWN },
 					groups = {
+						objective(1, {	-- 0/15 Vrykul Bones
+							provider = { "i", 43089 },	-- Vrykul Bones
+						}),
 						i(43090),	-- Fate Rune of Baneful Intent
 						i(43094),	-- Fate Rune of Night Invicibility
 						i(43134),	-- Fate Rune of Primal Energy
@@ -1401,13 +1967,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						43135,	-- Fate Rune of Fleet Feet
 						43141,	-- Fate Rune of Unsurpassed Vigor
 					}},
+					groups = {
+						objective(1, {	-- 0/15 Vrykul Bones
+							provider = { "i", 43089 },	-- Vrykul Bones
+						}),
+					},
 				}),
 				q(13321, {	-- Retest Now (A)
 					description = "On the Skybreaker.",
 					sourceQuest = 13320,	-- Cannot Reproduce
 					qg = 30345,	-- Chief Engineer Boltwrench
 					races = ALLIANCE_ONLY,
+					qi = 44307,	-- Diluted Cult Tonic (PQI!)
 					groups = {
+						objective(2, {	-- 0/1 Writhing Mass
+							provider = { "i", 44304 },	-- Writhing Mass
+						}),
 						i(39134),	-- Bow of Regression
 						i(39144),	-- Twisted Hooligan Whacker
 						i(39143),	-- Writhing Mace
@@ -1423,6 +1998,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30345,	-- Chief Engineer Boltwrench
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					qi = 44307,	-- Diluted Cult Tonic (PQI!)
+					groups = {
+						objective(2, {	-- 0/1 Writhing Mass
+							provider = { "i", 44304 },	-- Writhing Mass
+						}),
+					},
 				}),
 				q(13356, {	-- Retest Now (H)
 					description = "On Orgrim's Hammer.",
@@ -1430,6 +2011,28 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30825,	-- Chief Engineer Copperclaw
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Writhing Mass Banished
+							provider = { "i", 44307 },	-- Diluted Cult Tonic
+						}),
+						objective(2, {	-- 0/1 Writhing Mass
+							provider = { "i", 44304 },	-- Writhing Mass
+						}),
+						objective(3, {	-- 0/10 Tainted Essence
+							provider = { "i", 44301 },	-- Tainted Essence
+							crs = {
+								32236,	-- Dark Subjugator
+								32259,	-- Void Summoner
+								32260,	-- Enslaved Minion
+								32262,	-- Shadow Channeler
+								32268,	-- Cult Taskmaster
+								32276,	-- Cult Blackguard
+								32279,	-- Vile Torturer
+								32289,	-- Damned Apothecary
+								32290,	-- Cult Alchemist
+								32297,	-- Cult Researcher
+								32349,	-- Cultist Shard Watcher
+							},
+						}),
 						i(39134),	-- Bow of Regression
 						i(39144),	-- Twisted Hooligan Whacker
 						i(39143),	-- Writhing Mace
@@ -1445,6 +2048,30 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30825,	-- Chief Engineer Copperclaw
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/1 Writhing Mass Banished
+							provider = { "i", 44307 },	-- Diluted Cult Tonic
+						}),
+						objective(2, {	-- 0/1 Writhing Mass
+							provider = { "i", 44304 },	-- Writhing Mass
+						}),
+						objective(3, {	-- 0/10 Tainted Essence
+							provider = { "i", 44301 },	-- Tainted Essence
+							crs = {
+								32236,	-- Dark Subjugator
+								32259,	-- Void Summoner
+								32260,	-- Enslaved Minion
+								32262,	-- Shadow Channeler
+								32268,	-- Cult Taskmaster
+								32276,	-- Cult Blackguard
+								32279,	-- Vile Torturer
+								32289,	-- Damned Apothecary
+								32290,	-- Cult Alchemist
+								32297,	-- Cult Researcher
+								32349,	-- Cultist Shard Watcher
+							},
+						}),
+					},
 				}),
 				q(13392, {	-- Return to the Surface (A)
 					sourceQuest = 13391,	-- Time to Hide
@@ -1463,6 +2090,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30406,	-- Bethod Feigr
 					coord = { 36.1, 33.0, ICECROWN },
 					groups = {
+						objective(1, {	-- 0/1 Challenge issued using Bethod's Sword
+							provider = { "i", 42928 },	-- Bethod's Sword
+						}),
+						objective(2, {	-- 0/1 Thane Illskar slain
+							provider = { "n", 30475 },	-- Thane Illskar
+							coord = { 32.8, 38.0, ICECROWN },
+						}),
 						i(43862),	-- Mantle of the Underhalls
 						i(43908),	-- Boots of the Fallen Thane
 						i(43978),	-- Circlet of Suffering
@@ -1498,6 +2132,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12840,	-- In Strict Confidence
 					qg = 29344,	-- Lord-Commander Arete
 					coord = { 19.5, 48.1, ICECROWN },
+					qi = 40730,	-- Arete's Gate (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Archbishop Landgren slain
+							provider = { "n", 29542 },	-- Archbishop Landgren
+							coord = { 9.4, 47.0, ICECROWN },
+						}),
+					},
 				}),
 				q(13387, {	-- Securing the Perimeter
 					sourceQuest = 13386,	-- Exploiting an Opening
@@ -1505,6 +2146,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 51.7, 86.6, ICECROWN },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Hulking Horror slain
+							provider = { "n", 31411 },	-- Hulking Horror
+							coord = { 53.8, 90.2, ICECROWN },
+						}),
 						i(38737),	-- Shock-Proof Head Protector
 						i(39036),	-- Hulking Horror Tunic
 						i(39070),	-- Gloves of the Mad Bomber
@@ -1537,7 +2182,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12939,	-- Honor Challenge
 					qg = 30002,	-- Duke Lankral
 					coord = { 44.6, 20.3, ICECROWN },
+					qi = 41776,	-- Shadow Vault Decree (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Thane Ufrang the Mighty slain
+							provider = { "n", 29919 },	-- Thane Ufrang the Mighty
+							coord = { 40.2, 23.8, ICECROWN },
+						}),
 						i(43945),	-- Blackened Breastplate of the Vault
 						i(43912),	-- Vest of Jotunheim
 						i(43980),	-- Thane's Restraints
@@ -1549,12 +2199,34 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13335,	-- Before the Gate of Horror
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Broken Shard of Horror
+							provider = { "i", 44319 },	-- Broken Shard of Horror
+						}),
+						objective(2, {	-- 0/1 Broken Shard of Despair
+							provider = { "i", 44320 },	-- Broken Shard of Despair
+						}),
+						objective(3, {	-- 0/1 Broken Shard of Suffering
+							provider = { "i", 44321 },	-- Broken Shard of Suffering
+						}),
+					},
 				}),
 				q(13328, {	-- Shatter the Shards (H)
 					description = "On Orgrim's Hammer.",
 					sourceQuest = 13329,	-- Before the Gate of Horror
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Broken Shard of Horror
+							provider = { "i", 44319 },	-- Broken Shard of Horror
+						}),
+						objective(2, {	-- 0/1 Broken Shard of Despair
+							provider = { "i", 44320 },	-- Broken Shard of Despair
+						}),
+						objective(3, {	-- 0/1 Broken Shard of Suffering
+							provider = { "i", 44321 },	-- Broken Shard of Suffering
+						}),
+					},
 				}),
 				q(13069, {	-- Shoot 'Em Up
 					sourceQuest = 12982,	-- Ebon Blade Prisoners
@@ -1569,6 +2241,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/5 Wyrm Reanimator slain
+							provider = { "n", 31731 },	-- Wyrm Reanimator
+							coord = { 73.4, 43.2, ICECROWN },
+						}),
+						objective(2, {	-- 0/8 Cultist Corrupter slain
+							provider = { "n", 31738 },	-- Cultist Corrupter
+							coord = { 69.4, 37.8, ICECROWN },
+						}),
+						objective(3, {	-- 0/3 Vrykul Necrolord slain
+							provider = { "n", 31783 },	-- Vrykul Necrolord
+							coord = { 71.2, 38.4, ICECROWN },
+						}),
 						i(39115),	-- Axe of Bloodstained Ice
 						i(39135),	-- Wyrmstalker's Bow
 						i(39136),	-- Reanimator's Hacker
@@ -1611,6 +2295,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 30631,	-- Darkrider Arly
 					coord = { 35.3, 66.3, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/5 Blood Orbs shattered
+							provider = { "o", 192933 },	-- Blood Orb
+							coord = { 33.9, 69.9, ICECROWN },
+						}),
+						objective(2, {	-- 0/5 Vats of Embalming Fluid destroyed
+							provider = { "o", 192932 },	-- Embalming Fluid
+							coord = { 32.1, 64.7, ICECROWN },
+						}),
+					},
 				}),
 				q(13160, {	-- Stunning View
 					sourceQuest = 13145,	-- The Vile Hold
@@ -1631,7 +2325,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13287,	-- Poke and Prod
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
+					qi = 43968,	-- Abomination Reanimation Kit (PQI!)
 					groups = {
+						objective(4, {	-- 0/1 Chilled Abomination Guts
+							provider = { "i", 43966 },	-- Chilled Abomination Guts
+							crs = {
+								31140,	-- Hulking Abomination
+								31152,	-- Undying Minion
+								31155,	-- Malefic Necromancer
+							},
+						}),
 						i(39814),	-- Slippers of the Broken Front
 						i(39881),	-- Mantle of Reanimation
 						i(39887),	-- Geist Stalker Leggings
@@ -1646,13 +2349,33 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					isDaily = true,
 					-- NOTE:: Oddly enough, this doesn't exist for alliance despite the horde version being available
+					qi = 43968,	-- Abomination Reanimation Kit (PQI!)
+					groups = {
+						objective(4, {	-- 0/1 Chilled Abomination Guts
+							provider = { "i", 43966 },	-- Chilled Abomination Guts
+							crs = {
+								31140,	-- Hulking Abomination
+								31152,	-- Undying Minion
+								31155,	-- Malefic Necromancer
+							},
+						}),
+					},
 				}),
 				q(13264, {	-- That's Abominable! (H)
 					description = "On Orgrim's Hammer.",
 					sourceQuest = 13237,	-- Poke and Prod
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
+					qi = 43968,	-- Abomination Reanimation Kit (PQI!)
 					groups = {
+						objective(4, {	-- 0/1 Chilled Abomination Guts
+							provider = { "i", 43966 },	-- Chilled Abomination Guts
+							crs = {
+								31140,	-- Hulking Abomination
+								31152,	-- Undying Minion
+								31155,	-- Malefic Necromancer
+							},
+						}),
 						i(39814),	-- Slippers of the Broken Front
 						i(39881),	-- Mantle of Reanimation
 						i(39887),	-- Geist Stalker Leggings
@@ -1666,6 +2389,17 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					isDaily = true,
 					-- NOTE:: Oddly enough, this exists for horde despite the alliance version being unavailable
+					qi = 43968,	-- Abomination Reanimation Kit (PQI!)
+					groups = {
+						objective(4, {	-- 0/1 Chilled Abomination Guts
+							provider = { "i", 43966 },	-- Chilled Abomination Guts
+							crs = {
+								31140,	-- Hulking Abomination
+								31152,	-- Undying Minion
+								31155,	-- Malefic Necromancer
+							},
+						}),
+					},
 				}),
 				q(12852, {	-- The Admiral Revealed
 					sourceQuest = 12847,	-- Second Chances
@@ -1685,7 +2419,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 30596,	-- The Ebon Watcher
 					coord = { 83.0, 72.9, ICECROWN },
+					qi = 43206,	-- War Horn of Acherus (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Salranax the Flesh Render slain
+							provider = { "n", 30829 },	-- Salranax the Flesh Render
+							coord = { 77.4, 62.0, ICECROWN },
+						}),
+						objective(2, {	-- 0/1 Underking Talonox slain
+							provider = { "n", 30830 },	-- Underking Talonox
+							coord = { 76.6, 53.6, ICECROWN },
+						}),
+						objective(3, {	-- 0/1 High Priest Yath'amon slain
+							provider = { "n", 30831 },	-- High Priest Yath'amon
+							coord = { 79.8, 61.0, ICECROWN },
+						}),
 						i(43839),	-- Leiah's Footpads
 						i(43840),	-- Sixen's Skullcap
 						i(43830),	-- Cobalt's Shoulderguards
@@ -1707,6 +2454,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13139,	-- Into The Frozen Heart of Northrend
 					qg = 30677,	-- Highlord Tirion Fordring
 					coord = { 86.0, 75.7, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/1 Battle for Crusaders' Pinnacle
+							provider = { "i", 43243 },	-- Blessed Banner of the Crusade
+						}),
+					},
 				}),
 				q(12999, {	-- The Bone Witch
 					sourceQuest = 12955,	-- Eliminate the Competition
@@ -1723,11 +2475,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13078,	-- Dahlia's Tears
 					qg = 26917,	-- Alexstrasza the Life-Binder
 					coord = { 59.8, 54.7, DRAGONBLIGHT },
+					qi = 43096,	-- The Breath of Alexstrasza (PQI!)
 				}),
 				q(13075, {	-- The Boon of Remulos
 					sourceQuest = 13074,	-- Hope Within the Emerald Nightmare
 					qg = 11832,	-- Keeper Remulos
 					coord = { 36.2, 41.8, MOONGLADE },
+					qi = 44790,	-- Emerald Acorn (PQI!)
 				}),
 				q(13231, {	-- The Broken Front (A)
 					description = "On the Skybreaker.",
@@ -1770,6 +2524,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30944,	-- Vereth the Cunning
 					coord = { 54.1, 71.1, ICECROWN },
 					groups = {
+						objective(1, {	-- 0/1 Orbaz Bloodbane slain
+							provider = { "n", 31283 },	-- Orbaz Bloodbane
+							coord = { 54.4, 85.8, ICECROWN },
+						}),
 						i(44027),	-- Bloodbane Shroud
 						i(44025),	-- Bloodbane Cloak
 						i(44020),	-- Bloodbane's Fall
@@ -1781,6 +2539,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30631,	-- Darkrider Arly
 					coord = { 35.3, 66.3, ICECROWN },
 					groups = {
+						objective(1, {	-- 0/1 Morbidus slain
+							provider = { "n", 30698 },	-- Morbidus
+							coord = { 29.8, 61.4, ICECROWN },
+						}),
 						i(44378),	-- Mantle of the Flesh Giant
 						i(44379),	-- Shoulderpads of Fleshwerks
 						i(44380),	-- Giant Champion's Spaulders
@@ -1798,12 +2560,32 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13335,	-- Before the Gate of Horror
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Harbinger of Horror slain
+							provider = { "n", 32278 },	-- Harbinger of Horror
+							coord = { 51.8, 62.6, ICECROWN },
+						}),
+						objective(2, {	-- 0/5 Corp'rethar Guardian slain
+							provider = { "n", 32280 },	-- Corp'rethar Guardian
+							coord = { 50.6, 64.6, ICECROWN },
+						}),
+					},
 				}),
 				q(13316, {	-- The Guardians of Corp'rethar (H)
 					description = "On Orgrim's Hammer.",
 					sourceQuest = 13329,	-- Before the Gate of Horror
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Harbinger of Horror slain
+							provider = { "n", 32278 },	-- Harbinger of Horror
+							coord = { 51.8, 62.6, ICECROWN },
+						}),
+						objective(2, {	-- 0/5 Corp'rethar Guardian slain
+							provider = { "n", 32280 },	-- Corp'rethar Guardian
+							coord = { 50.6, 64.6, ICECROWN },
+						}),
+					},
 				}),
 				q(13400, {	-- The Hunter and the Prince (A)
 					sourceQuest = 13399,	-- Time for Answers
@@ -1834,12 +2616,30 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13332,	-- Raise the Barricades
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Grimkor the Wicked slain
+							provider = { "n", 32162 },	-- Grimkor the Wicked
+							coord = { 45.4, 46.2, ICECROWN },
+						}),
+						objective(2, {	-- 0/1 Suggested players: 5
+							provider = { "i", 44186 },	-- Rune of Distortion
+						}),
+					},
 				}),
 				q(13312, {	-- The Ironwall Rampart (H)
 					description = "On Orgrim's Hammer.",
 					sourceQuest = 13306,	-- Raise the Barricades
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Grimkor the Wicked slain
+							provider = { "n", 32162 },	-- Grimkor the Wicked
+							coord = { 45.4, 46.2, ICECROWN },
+						}),
+						objective(2, {	-- 0/1 Suggested players: 5
+							provider = { "i", 44186 },	-- Rune of Distortion
+						}),
+					},
 				}),
 				q(13073, {	-- The Keeper's Favor
 					sourceQuest = 13072,	-- A Hero Remains
@@ -1852,6 +2652,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30657,	-- Siegemaster Fezzik
 					coord = { 85.6, 76.0, ICECROWN },
 					groups = {
+						objective(2, {	-- 0/3 Frostbrood Destroyer slain
+							provider = { "n", 30575 },	-- Frostbrood Destroyer
+							coord = { 84.4, 76.4, ICECROWN },
+						}),
 						i(44013),	-- Cannoneer's Fuselighter
 						i(44015),	-- Cannoneer's Morale
 						i(44014),	-- Fezzik's Pocketwatch
@@ -1864,6 +2668,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 30596,	-- The Ebon Watcher
 					coord = { 83.0, 72.9, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/3 Forgotten Depths High Priest slain
+							provider = { "n", 30543 },	-- Forgotten Depths High Priest
+							coord = { 79.4, 64.0, ICECROWN },
+						}),
+						objective(2, {	-- 0/3 Forgotten Depths Underking slain
+							provider = { "n", 30541 },	-- Forgotten Depths Underking
+							coord = { 80.4, 68.0, ICECROWN },
+						}),
+						objective(3, {	-- 0/8 Reanimated Crusader slain
+							provider = { "n", 30202 },	-- Reanimated Crusader
+							coord = { 80.4, 68.0, ICECROWN },
+						}),
+					},
 				}),
 				q(13110, {	-- The Restless Dead
 					sourceQuests = {
@@ -1873,6 +2691,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30683,	-- Father Gustav
 					coord = { 82.8, 72.7, ICECROWN },
 					groups = {
+						objective(1, {	-- 0/10 Restless Soul Freed
+							provider = { "i", 43153 },	-- Holy Water
+						}),
 						i(43833),	-- Blade of Echoes
 						i(43832),	-- The Argent Resolve
 						i(43835),	-- Hand of Gustav
@@ -1888,6 +2709,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30944,	-- Vereth the Cunning
 					coord = { 54.1, 71.1, ICECROWN },
 					groups = {
+						objective(1, {	-- 0/1 Baelok slain
+							provider = { "n", 31159 },	-- Baelok
+							coord = { 59.0, 71.6, ICECROWN },
+						}),
 						i(43877),	-- Blood-Forged Circle
 						i(43896),	-- Grotesque Butcher's Pants
 						i(43937),	-- Blood-Stalker's Cover
@@ -1903,6 +2728,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30944,	-- Vereth the Cunning
 					coord = { 54.1, 71.1, ICECROWN },
 					groups = {
+						objective(1, {	-- 0/1 Sapph slain
+							provider = { "n", 31161 },	-- Sapph
+							coord = { 61.6, 68.6, ICECROWN },
+						}),
 						i(43899),	-- Sapph's Cleaver
 						i(43897),	-- Frost Climber's Hatchet
 						i(43898),	-- Icy Quick Edge
@@ -1918,6 +2747,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30944,	-- Vereth the Cunning
 					coord = { 54.1, 71.1, ICECROWN },
 					groups = {
+						objective(1, {	-- 0/1 Rokir slain
+							provider = { "n", 31160 },	-- Rokir
+							coord = { 56.2, 80.0, ICECROWN },
+						}),
 						i(43904),	-- Discarded Slaughterhouse Gloves
 						i(43948),	-- Blood-Encrusted Boots
 						i(43940),	-- Plated Legs of the Unholy
@@ -1928,6 +2761,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 13136,	-- Jagged Shards
 					qg = 30708,	-- Crusader Olakin Sainrith
 					coord = { 35.4, 66.4, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/5 Runed Saronite Plate
+							provider = { "i", 43291 },	-- Runed Saronite Plate
+							crs = {
+								30921,	-- Skeletal Runesmith
+								30922,	-- Umbral Brute
+								31321,	-- Skeletal Runesmith
+							},
+						}),
+					},
 				}),
 				q(13122, {	-- The Scourgestone
 					sourceQuests = {
@@ -1936,6 +2779,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 30596,	-- The Ebon Watcher
 					coord = { 83.0, 72.9, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/15 Scourgestone
+							provider = { "i", 43169 },	-- Scourgestone
+						}),
+					},
 				}),
 				q(12898, {	-- The Shadow Vault (A)
 					description = "On the Skybreaker.",
@@ -1971,6 +2819,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30345,	-- Chief Engineer Boltwrench
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/3 Frostbrood Skytalons Destroyed
+							provider = { "i", 44048 },	-- Smuggled Solution
+						}),
+						objective(2, {	-- 0/3 Pile of Bones
+							provider = { "i", 43609 },	-- Pile of Bones
+						}),
+						objective(3, {	-- 0/3 Abandoned Armor
+							provider = { "i", 43616 },	-- Abandoned Armor
+						}),
+						objective(4, {	-- 0/3 Abandoned Helm
+							provider = { "i", 43610 },	-- Abandoned Helm
+						}),
+					},
 				}),
 				q(13130, {	-- The Stone That Started A Revolution
 					sourceQuests = {
@@ -1981,6 +2843,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 83.0, 73.0, ICECROWN },
 					maps = { CRYSTALSONG_FOREST },
 					groups = {
+						objective(1, {	-- 0/10 Crystalline Heartwood
+							provider = { "i", 43217 },	-- Crystalline Heartwood
+						}),
+						objective(2, {	-- 0/10 Ancient Elven Masonry
+							provider = { "i", 43218 },	-- Ancient Elven Masonry
+						}),
 						i(43855),	-- Adepts Wristwraps
 						i(43914),	-- Girdle of Reprieve
 						i(43982),	-- Architect's Spaulders
@@ -1998,6 +2866,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 34.0, 36.3, ICECROWN },
 					cr = 30409,	-- Apprentice Osterkilgr
 					groups = {
+						objective(1, {	-- 0/1 Dr. Terrible slain
+							provider = { "n", 30404 },	-- Dr. Terrible
+							coord = { 33.4, 33.2, ICECROWN },
+						}),
 						i(43861),	-- Bone Witch's Drape
 						i(43909),	-- Belt of Njorndar
 						i(43979),	-- Glaciel Ranger's Leggings
@@ -2048,6 +2920,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 53.8, 86.9, ICECROWN },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/3 Faceless One's Blood
+							provider = { "i", 44001 },	-- Faceless One's Blood
+							cr = 31691,	-- Faceless Lurker
+						}),
 						i(43885),	-- Scourgehammer
 						i(43918),	-- Shooter's Glory
 						i(43915),	-- Pilot's Knife
@@ -2062,6 +2938,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 53.8, 86.9, ICECROWN },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/3 Faceless One's Blood
+							provider = { "i", 44001 },	-- Faceless One's Blood
+							cr = 31691,	-- Faceless Lurker
+						}),
 						i(43885),	-- Scourgehammer
 						i(43918),	-- Shooter's Glory
 						i(43915),	-- Pilot's Knife
@@ -2081,6 +2961,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 79.7, 71.7, ICECROWN },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(2, {	-- 0/1 Cultist Acolyte's Hood
+							provider = { "i", 44784 },	-- Cultist Acolyte's Hood
+							coord = { 45.2, 78.4, ICECROWN },
+							cr = 32507,	-- Cultist Acolyte
+						}),
 						i(44745),	-- Blade of the Empty Void
 						i(44746),	-- Knife of the Tarnished Soul
 						i(44747),	-- Hammer of Wrenching Change
@@ -2093,6 +2978,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 79.7, 71.7, ICECROWN },
 					races = HORDE_ONLY,
 					groups = {
+						objective(2, {	-- 0/1 Cultist Acolyte's Hood
+							provider = { "i", 44784 },	-- Cultist Acolyte's Hood
+							coord = { 45.2, 78.4, ICECROWN },
+							cr = 32507,	-- Cultist Acolyte
+						}),
 						i(44745),	-- Blade of the Empty Void
 						i(44747),	-- Hammer of Wrenching Change
 						i(44746),	-- Knife of the Tarnished Soul
@@ -2143,6 +3033,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12951,	-- Let the Baron Know
 					qg = 30002,	-- Duke Lankral
 					coord = { 44.6, 20.4, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/10 Vrykul banners burned
+							provider = { "o", 191820 },	-- Vrykul Banner
+							coord = { 32.1, 29.4, ICECROWN },
+						}),
+					},
 				}),
 				q(13155, {	-- Vereth the Cunning
 					sourceQuests = {
@@ -2165,6 +3061,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30825,	-- Chief Engineer Copperclaw
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/3 Field Tests Conducted
+							provider = { "i", 43608 },	-- Copperclaw's Volatile Oil
+						}),
+						objective(2, {	-- 0/3 Abandoned Armor
+							provider = { "i", 43616 },	-- Abandoned Armor
+						}),
+						objective(3, {	-- 0/3 Abandoned Helm
+							provider = { "i", 43610 },	-- Abandoned Helm
+						}),
+						objective(4, {	-- 0/3 Pile of Bones
+							provider = { "i", 43609 },	-- Pile of Bones
+						}),
 						i(38736),	-- Smuggler's Bracers
 						i(39035),	-- Glacier-Walker's Mukluks
 						i(39065),	-- Skycaptain's Belt
@@ -2177,6 +3085,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 30825,	-- Chief Engineer Copperclaw
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/3 Field Tests Conducted
+							provider = { "i", 43608 },	-- Copperclaw's Volatile Oil
+						}),
+						objective(2, {	-- 0/3 Abandoned Helm
+							provider = { "i", 43610 },	-- Abandoned Helm
+						}),
+						objective(3, {	-- 0/3 Abandoned Armor
+							provider = { "i", 43616 },	-- Abandoned Armor
+						}),
+						objective(4, {	-- 0/3 Pile of Bones
+							provider = { "i", 43609 },	-- Pile of Bones
+						}),
+					},
 				}),
 				warchiefscommand(q(49537, {	-- Warchief's Command: Icecrown!
 					timeline = { ADDED_7_3_5 },
@@ -2188,6 +3110,17 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 54.0, 42.8, ICECROWN },
 					timeline = { CREATED_3_3_0 },	-- This wasn't seen in Wrath Classic.
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(2, {	-- 0/20 Gargoyle Ambusher slain
+							provider = { "n", 32188 },	-- Gargoyle Ambusher
+						}),
+						objective(3, {	-- 0/10 Scourge War Machine slain
+							provider = { "n", 32154 },	-- Scourge War Machine
+						}),
+						objective(4, {	-- 0/10 Frostbrood Sentry slain
+							provider = { "n", 31721 },	-- Frostbrood Sentry
+						}),
+					},
 				}),
 				q(13117, {	-- Where Are They Coming From?
 					sourceQuests = {
@@ -2196,24 +3129,55 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 30631,	-- Darkrider Arly
 					coord = { 35.3, 66.3, ICECROWN },
+					groups = {
+						objective(1, {	-- 0/1 Summoning Altar investigated
+							provider = { "o", 192858 },	-- Summoning Altar
+							coord = { 37.9, 70.8, ICECROWN },
+						}),
+					},
 				}),
 				q(13398, {	-- Where Dragons Fell (A)
 					sourceQuest = 13396,	-- Futility
 					qg = 32423,	-- Matthias Lehner
 					coord = { 71.5, 37.6, ICECROWN },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Whelp Bone Dust
+							provider = { "i", 44631 },	-- Whelp Bone Dust
+							crs = {
+								31718,	-- Frostbrood Whelp
+								31738,	-- Cultist Corrupter
+								31783,	-- Vrykul Necrolord
+							},
+						}),
+					},
 				}),
 				q(13359, {	-- Where Dragons Fell (H)
 					sourceQuest = 13348,	-- Futility
 					qg = 32423,	-- Matthias Lehner
 					coord = { 71.5, 37.6, ICECROWN },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Whelp Bone Dust
+							provider = { "i", 44631 },	-- Whelp Bone Dust
+							crs = {
+								31718,	-- Frostbrood Whelp
+								31738,	-- Cultist Corrupter
+								31783,	-- Vrykul Necrolord
+							},
+						}),
+					},
 				}),
 				q(12814, {	-- You'll Need a Gryphon
 					sourceQuest = 12810,	-- Blood in the Water
 					qg = 29344,	-- Lord-Commander Arete
 					coord = { 19.5, 48.1, ICECROWN },
 					groups = {
+						objective(2, {	-- 0/1 Onslaught Gryphon Reins
+							provider = { "i", 40970 },	-- Onslaught Gryphon Reins
+							coord = { 10.4, 44.2, ICECROWN },
+							cr = 29333,	-- Onslaught Gryphon Rider
+						}),
 						i(43879),	-- Gryphon Rider's Bracers
 						i(43894),	-- Gryphon Hide Moccasins
 						i(43933),	-- Gauntlets of Urgency
