@@ -9377,13 +9377,13 @@ q(14254,{awp=40003,coords={
 [66]={{69.3,21.2}}},lvl=10,modelScale=6,providers={{"o",195600}},qis={49034},sourceQuests={14247},g={
 o(195601)}}),
 q(25938,{awp=40003,coords={
-[65]={{33.1,59.6}}},isBreadcrumb=1,lvl=10,nextQuests={14384},qgs={41487},r=2}),
+[65]={{33.1,59.6}}},isBreadcrumb=1,lvl=10,nextQuests={14384,28531},qgs={41487},r=2}),
 q(28531,{awp=40003,coords={
 [84]={{26.1,38.3},{43,71.9},{43.1,73.7},{62.5,30},{63.1,71.4}},
 [87]={{26.5,70.2},{62.4,30.5}},
 [89]={{29.6,48.4},{39.6,11.6},{45,50.5}},
 [103]={{55.5,47.9}},
-[125]={{25.9,43.1},{37.8,63.8},{47.8,41.2}}},isBreadcrumb=1,lc={1,"questID",25938},lvl=10,nextQuests={14384},providers={{"o",206111},{"o",206294},{"o",207320},{"o",207321},{"o",207322},{"o",208316}},r=2}),
+[125]={{25.9,43.1},{37.8,63.8},{47.8,41.2}}},isBreadcrumb=1,lvl=10,nextQuests={14384},providers={{"o",206111},{"o",206294},{"o",207320},{"o",207321},{"o",207322},{"o",208316}},r=2,sourceQuests={25938}}),
 q(14378,{awp=40003,coords={
 [66]={{36.7,71.2}}},crs={36353},lvl=10,qgs={36329},qis={49221},r=2,sourceQuests={14373,14374}}),
 q(5763,{coords={
@@ -11638,7 +11638,7 @@ q(4462,{coords={
 [77]={{35.1,59}}},cost={{"i",11516,4}},lvl=15,providers={{"o",174684}},repeatable=1,rwp=40003,u=2,g={
 i(11952,{b=1,f=55,lvl=20,spellID=15701,u=2})}}),
 q(4506,{coords={
-[77]={{34.2,52.4}}},qgs={9996},qis={12565},r=1,rwp=40003,sourceQuests={4504},u=2}),
+[77]={{34.2,52.4}}},qgs={9996},qis={12565},r=1,rwp=40003,sourceQuests={4505},u=2}),
 q(2523,{coords={
 [77]={{48.3,75.6}}},cost={{"i",11516,2}},lvl=15,providers={{"o",171942}},repeatable=1,rwp=40003,u=2}),
 q(2878,{coords={
@@ -11890,7 +11890,7 @@ q(5891,{coords={
 [77]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=15,qgs={9529},r=1,requireSkill=333,rwp=40003,sourceQuests={4102},u=2,g={
 i(11516,{b=1,requireSkill=333,u=2})}}),
 q(4112,{coords={
-[77]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=15,qgs={9529},r=1,repeatable=1,requireSkill=333,rwp=40003,sourceQuests={4112},u=2,g={
+[77]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=15,qgs={9529},r=1,repeatable=1,requireSkill=333,rwp=40003,sourceQuests={5891},u=2,g={
 i(11516,{b=1,requireSkill=333,u=2})}}),
 q(5884,{coords={
 [77]={{54.2,86.7}}},cost={{"i",11514,4}},learnedAt=225,lvl=15,qgs={9528},r=2,requireSkill=182,rwp=40003,sourceQuests={4101},u=2,g={
@@ -18719,7 +18719,7 @@ q(3521,{coords={
 o(152094,{u=2}),
 o(152095,{u=2})}}),
 q(3522,{coords={
-[57]={{60.8,42}}},qgs={8583},qis={10642},r=2,rwp=40003,sourceQuests={3522},u=2,g={
+[57]={{60.8,42}}},qgs={8583},qis={10642},r=2,rwp=40003,sourceQuests={3521},u=2,g={
 s(4033,10655,{b=1,f=4,loc=46,u=2}),
 s(4034,10656,{b=1,f=7,loc=42,u=2})}}),
 q(26945,{awp=40003,c={1},coords={
@@ -47223,7 +47223,7 @@ s(13398,29935,{b=1,f=7,loc=42}),
 s(13409,29946,{b=1,f=7,loc=40}),
 s(13390,29927,{b=1,f=4,loc=40}),
 o(184289,{coords={
-[100]={{72.7,59}}}}),
+[100]={{72.7,59},{73.9,39.2}}}}),
 o(184290,{coords={
 [100]={{71.5,55.2}}}})}}),
 q(10394,{coords={
@@ -65240,7 +65240,7 @@ ach(6540,{
 crit(19382,{achID=6541,id=3})}),
 ach(6978,{
 crit(20127,{achID=6974,id=6})}),
-ach(7316,{
+ach(7316,{description="Only three of the listed creatures will spawn, rotating on a daily basis. Protip: DO NOT complete nor abandon the quest, simply keep it in the quest log untill all is done.",g={
 crit(20511,{achID=7316,coords={
 [422]={{39,35},{41,39}}},id=1,providers={{"n",63667}}}),
 crit(20509,{achID=7316,coords={
@@ -65270,8 +65270,7 @@ crit(21006,{achID=7316,coords={
 crit(21007,{achID=7316,coords={
 [422]={{61,47}}},id=14,providers={{"n",65489}}}),
 crit(21008,{achID=7316,coords={
-[422]={{43,28}}},id=15,providers={{"n",65488}}})}),
-ach(7321,{providers={{"n",63972}}}),
+[422]={{43,28}}},id=15,providers={{"n",65488}}})}}),
 ach(7314,{sourceQuests={31808}}),
 ach(6545,{
 crit(22567,{achID=8023,id=2})}),
@@ -65291,25 +65290,24 @@ crit(20958,{achID=7313,providers={{"n",65303}}}),
 crit(20959,{achID=7313,providers={{"n",63072}}}),
 crit(20960,{achID=7313,providers={{"n",63071}}})}),
 flt(101,{pb=1,g={
-p(732,{coords={
-[422]={{47.4,16.8},{55.6,33.6}}},npcID=65187,pb=1,g={
-crit(21832,{achID=6589,id=3})}}),
-p(742,{npcID=64242,pb=1,g={
+p(742,{description="Very common through the grassy hills of Dread Wastes, and as a secondary pet.",npcID=64242,pb=1,g={
 crit(20821,{achID=6350,id=3}),
 crit(21838,{achID=6589,id=8})}}),
-p(745,{npcID=63548,pb=1,g={
+p(745,{coords={
+[422]={{47.4,16.8},{60.2,25.7}}},description="Can be found on the hillside around Klaxxi'vess, as well as Amber Quarry and common as a secondary pet.",npcID=63548,pb=1,g={
 crit(21839,{achID=6589,id=9})}}),
 p(746,{coords={
-[422]={{25.5,65.6}}},npcID=65203,pb=1,g={
+[422]={{35.7,60.3}}},description="Can be found in many locations around The Briny Muck, but only 1-2 are spawned at a given time. Use a macro to find this pet. Also common as a secondary pet.",npcID=65203,pb=1,g={
 crit(20822,{achID=6350,id=6}),
 crit(21840,{achID=6589,id=11})}}),
 p(743,{coords={
-[422]={{36.6,63.4}}},npcID=64352,pb=1,g={
+[422]={{35.7,60.3}}},description="Also common as a secondary pet.",npcID=64352,pb=1,g={
 crit(21841,{achID=6589,id=34})}}),
-p(744,{npcID=64238,pb=1,g={
+p(744,{description="Very common on the trampled earth roads going eastwards and northeastwards from the Hearth of Fear. Also common as a secondary pet.",npcID=64238,pb=1,g={
 crit(20823,{achID=6350,id=14}),
 crit(21843,{achID=6589,id=35})}}),
-p(741,{npcID=64804,pb=1,g={
+p(741,{coords={
+[422]={{26.3,49.9}}},description="Multiple can be found at the given coords, as well as individual spawns near living small trees around Dread Wastes. Be ware that this pet DOES NOT appear as a secondary pet!",npcID=64804,pb=1,g={
 crit(21842,{achID=6589,id=44})}})}}),
 h(-30,{
 exp(6446,{collectible=false,coords={
@@ -65448,9 +65446,6 @@ q(31176,{coords={
 [422]={{25.7,50.2}}},lvl=30,qgs={63071},qis={85211},sourceQuests={31175},g={
 o(212987),
 o(212988)}}),
-q(56617,{awp=80300,coords={
-[422]={{45.3,16.4}}},lvl=50,qgs={155582},sourceQuests={56616},g={
-o(330624)}}),
 q(31008,{coords={
 [422]={{55,35.5}}},crs={62563,62749,65995},lvl=30,qgs={64599},qis={83135},sourceQuests={31006},g={
 s(45548,88122,{b=1,f=4,loc=47}),
@@ -65468,8 +65463,6 @@ n(61970,{coords={
 [422]={{66.8,63.6}}}}),
 n(63179,{coords={
 [422]={{66.4,65.8}}}})}}),
-q(56580,{awp=80300,coords={
-[422]={{45.3,16.4}}},crs={155542,155544,155545},lvl=50,qgs={155582},qis={169866},sourceQuests={56575,56577}}),
 q(31232,{coords={
 [422]={{54.3,36}}},isDaily=1,lvl=30,qgs={62180},qis={85634},sourceQuests={31026}}),
 q(31676,{coords={
@@ -65546,14 +65539,6 @@ n(63206,{coords={
 q(31088,{altQuests={31680},description="This version is available if Kor'ik has not been killed yet.",lvl=30,qgs={65365},sourceQuests={31087},g={
 n(63206,{coords={
 [422]={{37.2,51.8}}}})}}),
-q(56577,{awp=80300,coords={
-[422]={{44.8,19.1}}},description="Must be on or have completed |cFFFFD700Once More Into Kor'vess|r to get this quest.",lvl=50,qgs={155562},sourceQuests={56574},g={
-n(155554,{coords={
-[422]={{44.6,19}}}}),
-n(155555,{coords={
-[422]={{44.6,19}}}}),
-n(155556,{coords={
-[422]={{44.6,19}}}})}}),
 q(31109,{coords={
 [422]={{55,35.8}}},isDaily=1,lvl=30,qgs={62538},sourceQuests={31066},g={
 n(62563,{coords={
@@ -65719,10 +65704,6 @@ q(31078,{coords={
 [422]={{50.1,10.2}}},lvl=30,qgs={67138},sourceQuests={31077},g={
 n(62776,{coords={
 [422]={{43.6,16.6}}}})}}),
-q(56645,{awp=80300,coords={
-[422]={{53.2,39.5}}},lvl=50,qgs={155707},sourceQuests={56617},g={
-n(155494,{coords={
-[422]={{53.2,39.4}}}})}}),
 q(49561,{awp=70305,coords={
 [84]={{26.1,38.3},{43,71.9},{43.1,73.7},{62.5,30},{63.1,71.4}},
 [87]={{26.5,70.2},{62.4,30.5}},
@@ -65820,10 +65801,6 @@ q(31184,{coords={
 o(213454)}}),
 q(31187,{coords={
 [422]={{54.7,72.1}}},lvl=30,qgs={63349},qis={85972},sourceQuests={31183}}),
-q(56616,{awp=80300,coords={
-[422]={{45.3,16.4}}},lvl=50,qgs={155582},sourceQuests={56578,56580},g={
-n(155471,{coords={
-[422]={{47.8,17}}}})}}),
 q(32030,{coords={
 [422]={{50.2,12},{54.7,72.1}}},lvl=30,qgs={62667,63349},sourceQuests={31026,31085,31354,31398}}),
 q(31504,{coords={
@@ -65907,16 +65884,6 @@ n(62542,{coords={
 [422]={{41.6,72}}}}),
 n(64013,{coords={
 [422]={{43.4,63.4}}}})}}),
-q(56578,{awp=80300,coords={
-[422]={{43.1,13}}},lvl=50,qgs={155562},sourceQuests={56575,56577},g={
-n(155547,{coords={
-[422]={{45.2,18.8}}}}),
-n(155548,{coords={
-[422]={{42.6,18.6}}}}),
-n(155550,{coords={
-[422]={{42.6,14.8}}}}),
-n(155551,{coords={
-[422]={{45.4,14.8}}}})}}),
 q(31068,{coords={
 [422]={{53.1,12.4}}},description="Must be on or have completed |cFFFFD700The Heavens Hum With War|r.",lvl=30,providers={{"o",212389}},qis={84586},sourceQuests={31398},g={
 i(84071,{b=1,f=53,spellID=122697}),
@@ -66250,7 +66217,7 @@ o(213969,{coords={
 s(44489,86524,{f=28,lvl=33}),
 crit(20933,{achID=7284,id=25})}}),
 n(65552,{coords={
-[422]={{42.2,63.8}}},questID=31432,g={
+[422]={{42.2,63.8}}},description="This treasure appears as an unmarked battle pet snail which roams near Oracle Hiss'ir. Whatever your expectations are, this is a literal snail somewhere near Oracle Hiss'ir, thus not recognised as a solid container by the fancy post-Dragonflight interface!",questID=31432,g={
 i(86529,{f=53,lvl=33,spellID=128853}),
 crit(20930,{achID=7284,id=22})}}),
 o(213966,{coords={
@@ -74061,18 +74028,19 @@ title(205)}),
 ach(7288,{providers={{"s",129344}}})}),
 flt(101,{pb=1,g={
 p(732,{coords={
-[388]={{48.8,78.2},{66.8,80.6}}},npcID=65187,pb=1,g={
+[388]={{48.8,78.2},{66.8,80.6}}},description="Can be found on many locations through Townlong Steppes and Dread Wastes, even as secondary pets. You can often find multiple of them around the listed coords.",npcID=65187,pb=1,g={
 crit(21832,{achID=6589,id=3})}}),
-p(733,{npcID=63549,pb=1,g={
+p(733,{description="Can commonly be found through the zone.",npcID=63549,pb=1,g={
 crit(21833,{achID=6589,id=15})}}),
-p(680,{npcID=63953,pb=1,g={
+p(680,{description="Can be found near trees through the zone. This is exclusively a primary pet, it will not appear as a secondary pet!",npcID=63953,pb=1,g={
 crit(21834,{achID=6589,id=20})}}),
-p(737,{npcID=65190,pb=1,g={
+p(737,{description="Can be found near trees through the zone.",npcID=65190,pb=1,g={
 crit(20819,{achID=6350,id=13}),
 crit(21835,{achID=6589,id=30})}}),
-p(739,{npcID=63954,pb=1,g={
+p(739,{description="Respawns after some minutes as long as their Mongoose parent is still alive. Can be found near trees through the zone, as well as secondary pets.",npcID=63954,pb=1,g={
 crit(21836,{achID=6589,id=31})}}),
-p(740,{npcID=63957,pb=1,g={
+p(740,{coords={
+[388]={{18,57},{49,71.7},{51.6,52.5},{54.3,77.7},{67.1,44.8},{77,83},{83.1,74.8}}},npcID=63957,pb=1,g={
 crit(20820,{achID=6350,id=17}),
 crit(21837,{achID=6589,id=54})}})}}),
 h(-30,{
@@ -74380,7 +74348,7 @@ q(49560,{awp=70305,coords={
 q(30980,{coords={
 [388]={{53.9,86.9}}},lvl=25,qgs={62786},sourceQuests={30979}}),
 q(30978,{coords={
-[388]={{51.6,87.2}}},lvl=25,qgs={61020},sourceQuests={30899},g={
+[388]={{51.6,87.2}}},description="If this quest is bugged and the shots just goes through the targets, know that the explosion at maximum range will do damage.\n\nOn the cliffside there are three trees on front left side, in front of the trunk bridge. Aim for the centre of the rightmost tree and spam-shot until all 50 are killed and you enter phase 2.\n\nWhile you still are in the shooting mode, go brew yourself a cup of coffee or something. Voress'thallik will progress to it's next phase after 10 minutes, which is a normal encounter.",lvl=25,qgs={61020},sourceQuests={30899},g={
 i(88590,{b=1,f=53,spellID=128191}),
 n(62269,{coords={
 [388]={{53.2,87.4}}}}),
@@ -74796,7 +74764,7 @@ n(61396,{coords={
 n(61397,{coords={
 [388]={{79,90}}}})}}),
 q(31688,{coords={
-[388]={{53.9,78.1}}},crs={65586},lvl=25,qgs={62278},sourceQuests={31065},g={
+[388]={{53.9,78.1}}},crs={65586},description="You will complete the objective of this quest while completing the other quests around Sik'vess, including 'The Sha of Hatred'. However, when you return to the quest giver to turn in this one and 'Thinning the Sik'thik' you will find that the storyline ends there with no further quests or directions. More quests can be found at coordinate 49.1, 71.3 in Shado-Pan Garrison.",lvl=25,qgs={62278},sourceQuests={31065},g={
 o(214734,{coords={
 [388]={{46.5,82.7}}}})}}),
 q(30968,{coords={
@@ -74816,9 +74784,9 @@ crit(67260,{achID=19889,awp=100207,e=437,id=1,rwp=110002,u=2}),
 n(62541,{coords={
 [388]={{46,82.6}}}})}}),
 q(31386,{coords={
-[390]={{84.4,61.6}}},isBreadcrumb=1,lvl=25,nextQuests={30814},qgs={64030},r=2}),
+[390]={{84.4,61.6}}},description="Might not be obtainable until you complete Hero's Call: Townlong Steppes.",isBreadcrumb=1,lvl=25,nextQuests={30814},qgs={64030},r=2}),
 q(31388,{coords={
-[390]={{63,21.2}}},isBreadcrumb=1,lvl=25,nextQuests={30814},qgs={64002},r=1}),
+[390]={{63,21.2}}},description="Might not be obtainable until you complete Warchief's Commands: Townlong Steppes.",isBreadcrumb=1,lvl=25,nextQuests={30814},qgs={64002},r=1}),
 q(30956,{coords={
 [388]={{39.3,62.2}}},isDaily=1,lvl=25,qgs={61580},g={
 n(61502,{coords={
@@ -100322,7 +100290,7 @@ o(273519,{coords={
 o(273521,{coords={
 [885]={{51.8,34},{51.8,37.8},{52.2,29.3},{53.7,35.7},{55.1,39.3},{56.9,35.7},{58.2,40.2},{58.5,31.2},{59.9,35.8}}},isDaily=1,questID=48383,type="AsSubGenericObject"}),
 o(273523,{coords={
-[885]={{59.2,19.4},{60.9,29},{61.4,20.4},{61.8,22.4},{64,23.1},{64,27.5},{66.6,17.2}}},isDaily=1,questID=48384,type="AsSubGenericObject"}),
+[885]={{59.2,19.4},{60.9,29},{61.4,20.4},{61.8,22.4},{63.6,21.5},{64,23.1},{64,27.5},{66.6,17.2}}},isDaily=1,questID=48384,type="AsSubGenericObject"}),
 o(273524,{coords={
 [885]={{48.3,54.4},{50.7,57},{55.5,47.5},{56,54},{57.2,51.2},{57.8,58.9}}},isDaily=1,questID=48385,type="AsSubGenericObject"}),
 o(273527,{coords={
@@ -103404,10 +103372,10 @@ s(92427,155584,{b=1,f=20,r=2}),
 s(94614,158646,{b=1,f=35,r=2}),
 s(92036,155143,{b=1,f=29,r=2}),
 s(95337,159536,{b=1,f=23,lvl=50}),
+s(97191,161302,{b=1,f=23,r=1}),
 s(97187,161298,{b=1,f=20,r=1})}}),
 q(50988,{coords={
-[896]={{22.8,46.2}}},lvl=20,qgs={136234},r=2,g={
-i(159143,{spellID=267224})}}),
+[896]={{22.8,46.2}}},lvl=20,qgs={136234},qis={159143},r=2}),
 q(50175,{coords={
 [896]={{34.6,30.71}}},lvl=20,qgs={132374},r=2,sourceQuests={50149}}),
 q(53463,{coords={
@@ -130580,15 +130548,16 @@ mnt(359229,{b=1,cost={{"c",1813,5000}},itemID=187629,minReputation={2478,42000}}
 s(168839,190611,{b=1,f=9,lvl=60,minReputation={2478,42000}})}})}),
 h(-62,{
 q(65081,{coords={
-[1970]={{47.9,88.7}}},isWorldQuest=1,sourceQuests={64230},g={
-i(187949),
+[1970]={{47.9,88.7}}},isWorldQuest=1,qis={187949},sourceQuests={64230},g={
 crit(53443,{achID=14758,id=207})}}),
 q(65232,{coords={
 [1970]={{57.2,66.5}}},isWorldQuest=1,sourceQuests={64230},g={
 crit(53436,{achID=14758,id=201})}}),
 q(65119,{coords={
 [1970]={{56.8,32.7}}},isWorldQuest=1,sourceQuests={64230},g={
-i(188137),
+o(373505,{coords={
+[1970]={{57.6,32.2}}},g={
+i(188137)}}),
 crit(53433,{achID=14758,id=198})}}),
 q(65117,{coords={
 [1970]={{44.1,30.8}}},isWorldQuest=1,sourceQuests={64230},g={
@@ -130603,25 +130572,20 @@ crit(53442,{achID=14758,id=206})}}),
 q(65244,{coords={
 [1970]={{42.1,71}}},isWorldQuest=1,sourceQuests={64230}}),
 q(64960,{coords={
-[1970]={{56.8,31.9}}},isWorldQuest=1,sourceQuests={64230},g={
-i(187816,{spellID=359951}),
-i(187820,{b=1,f=55,spellID=359977}),
+[1970]={{56.8,31.9}}},isWorldQuest=1,qis={187816,187820},sourceQuests={64230},g={
 crit(53441,{achID=14758,id=205})}}),
 q(65102,{coords={
 [1970]={{47.8,64}}},isWorldQuest=1,sourceQuests={64230},g={
 i(187999,{spellID=361264}),
 crit(53445,{achID=14758,id=209})}}),
 q(65089,{coords={
-[1970]={{60,68.8}}},isWorldQuest=1,sourceQuests={64230},sym={{"select","objectID",373561}},g={
-i(187987,{spellID=361171}),
+[1970]={{60,68.8}}},isWorldQuest=1,qis={187987},sourceQuests={64230},sym={{"select","objectID",373561}},g={
 crit(53444,{achID=14758,id=208})}}),
 q(65231,{coords={
-[1970]={{67.2,39.1}}},isWorldQuest=1,sourceQuests={64230},g={
-i(188522,{b=1}),
+[1970]={{67.2,39.1}}},isWorldQuest=1,qis={188522},sourceQuests={64230},g={
 crit(53435,{achID=14758,id=200})}}),
 q(65115,{coords={
-[1970]={{44.6,30.9}}},isWorldQuest=1,sourceQuests={64230},g={
-i(188118),
+[1970]={{44.6,30.9}}},isWorldQuest=1,qis={188118},sourceQuests={64230},g={
 crit(53431,{achID=14758,id=196})}}),
 q(65262,{coords={
 [1970]={{43.5,63.7}}},isWorldQuest=1,sourceQuests={64230},g={
@@ -130630,8 +130594,7 @@ q(65252,{coords={
 [1970]={{37.9,39.9}}},isWorldQuest=1,sourceQuests={64230},g={
 crit(53439,{achID=14758,id=203})}}),
 q(65234,{coords={
-[1970]={{63,58}}},isWorldQuest=1,sourceQuests={64230},g={
-i(188529),
+[1970]={{63,58}}},isWorldQuest=1,qis={188529},sourceQuests={64230},g={
 crit(53437,{achID=14758,id=202})}}),
 q(65406,{coords={
 [1970]={{65.7,41}}},isWorldQuest=1,sharedDescription="Requires Cachial",sourceQuests={64230},g={
@@ -150707,8 +150670,9 @@ o(433377,{coords={
 [2215]={{64.8,29.4},{64.8,29.5},{64.9,30.5},{65.6,29.4},{65.6,29.5}}},description="Requires any source of light (e.g. torch, candelabra) to reveal this treasure.",isWeekly=1,minReputation={2570,3},questID=80420,g={
 s(222876,226019,{f=2,loc=41,lvl=70,minReputation={2570,3}})}}),
 o(452005,{coords={
-[2215]={{63.8,26.4},{64,26},{64.8,26.7},{64.8,27.4}}},description="Requires any source of light (e.g. torch, candelabra) to reveal this treasure somewhere in The Whirring Field.",isWeekly=1,minReputation={2570,3},questID=83217,g={
-i(224457,{b=1,minReputation={2570,3}})}}),
+[2215]={{63.8,26.4},{64,26},{64.8,26.7},{64.8,27.4}}},description="Requires any source of light (e.g. torch, candelabra) to reveal this treasure somewhere in The Whirring Field.",isWeekly=1,lvl=80,minReputation={2570,3},questID=82963,g={
+i(224457,{b=1,minReputation={2570,3}}),
+crit(68012,{achID=40360,id=10})}}),
 o(453186,{coords={
 [2215]={{61.4,31.8},{63.3,31.1},{64.2,31.5},{65.2,33.5}}},description="Requires any source of light (e.g. torch, candelabra) to reveal this treasure in any area of farmland.",isWeekly=1,minReputation={2570,3},questID=83272,g={
 p(4534,{b=1,itemID=221546,minReputation={2570,3},npcID=222880,spellID=447009})}}),

@@ -3580,6 +3580,7 @@ i(11742,{b=1,f=113,q=3})}}),
 e(383,{npcID=9499,g={
 r(23078,{itemID=18653,learnedAt=265,q=2,requireSkill=20222}),
 s(125144,12791,{b=1,f=20,lvl=51,q=3}),
+i(11602,{description="Pickpocketed from Plugger Spazzring.",q=1}),
 s(125146,12793,{b=1,f=5,loc=42,lvl=51,q=3})}}),
 n(28067,{awp=20403,description="Speak to him until he passes out, a Mug will appear on the ground",phase=20,g={
 o(190394,{
@@ -7994,6 +7995,16 @@ i(29279,{b=1,f=52,minReputation={967,42000},q=4}),
 i(29283,{b=1,f=52,minReputation={967,42000},q=4})}})}}),
 flt(56,{
 i(21882,{description="Drops from Undead creatures in Karazhan.",q=1})}),
+h(-56,{
+o(181845,{type="AsGenericObjectContainer",g={
+o(181845,{type="AsSubGenericObject"}),
+o(181846,{type="AsSubGenericObject"}),
+o(181847,{type="AsSubGenericObject"}),
+o(181848,{type="AsSubGenericObject"}),
+i(23857,{f=55,q=1}),
+i(23862,{f=55,q=1}),
+i(23864,{f=55,q=1}),
+i(23865,{f=55,q=1})}})}),
 h(-58,{
 n(16388,{description="This vendor is located in the Livery Stables, but will only serve characters that are at least Honoured with The Violet Eye.",minReputation={967,9000},g={
 r(38479,{b=1,itemID=31395,learnedAt=375,minReputation={967,9000},q=4,requireSkill=164}),

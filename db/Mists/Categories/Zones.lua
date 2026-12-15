@@ -9141,10 +9141,10 @@ q(14254,{awp=40003,coords={
 [66]={{69.3,21.2}}},modelScale=6,providers={{"o",195600}},sourceQuests={14247},g={
 qo(1,{providers={{"i",49034},{"o",195601}}})}}),
 q(25938,{awp=40003,coords={
-[65]={{33.1,59.6}}},isBreadcrumb=1,nextQuests={14384},qgs={41487},r=2}),
+[65]={{33.1,59.6}}},isBreadcrumb=1,nextQuests={14384,28531},qgs={41487},r=2}),
 q(28531,{awp=40003,coords={
 [89]={{29.6,48.4},{39.6,11.6},{45,50.5}},
-[103]={{55.5,47.9}}},isBreadcrumb=1,lc={1,"questID",25938},lvl={29,33},nextQuests={14384},providers={{"o",207321},{"o",207322}},r=2}),
+[103]={{55.5,47.9}}},isBreadcrumb=1,lvl={29,33},nextQuests={14384},providers={{"o",207321},{"o",207322}},r=2,sourceQuests={25938}}),
 q(14378,{awp=40003,coords={
 [66]={{36.7,71.2}}},qgs={36329},r=2,sourceQuests={14373,14374},g={
 qo(1,{crs={36353},description="Brendol is stealthed. Be vigilant!",providers={{"i",49221}}})}}),
@@ -11425,7 +11425,7 @@ q(4462,{coords={
 [77]={{35.1,59}}},cost={{"i",11516,4}},lvl=48,providers={{"o",174684}},repeatable=1,rwp=40003,u=2,g={
 i(11952,{b=1,f=55,lvl=45,q=1,u=2})}}),
 q(4506,{coords={
-[77]={{34.2,52.4}}},lvl=49,qgs={9996},r=1,rwp=40003,sourceQuests={4504},u=2,g={
+[77]={{34.2,52.4}}},lvl=49,qgs={9996},r=1,rwp=40003,sourceQuests={4505},u=2,g={
 qo(1,{coords={
 [77]={{32,66}}},description="When you get back to Winna, the cat stops, and you have to TALK TO THE CAT.",providers={{"i",12565},{"n",10042}},u=2})}}),
 q(2523,{coords={
@@ -11699,7 +11699,7 @@ q(5891,{coords={
 [77]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=48,qgs={9529},r=1,requireSkill=333,rwp=40003,sourceQuests={4102},u=2,g={
 i(11516,{b=1,q=1,requireSkill=333,u=2})}}),
 q(4112,{coords={
-[77]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=48,qgs={9529},r=1,repeatable=1,requireSkill=333,rwp=40003,sourceQuests={4112},u=2,g={
+[77]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=48,qgs={9529},r=1,repeatable=1,requireSkill=333,rwp=40003,sourceQuests={5891},u=2,g={
 i(11516,{b=1,q=1,requireSkill=333,u=2})}}),
 q(5884,{coords={
 [77]={{54.2,86.7}}},cost={{"i",11514,4}},learnedAt=225,lvl=48,qgs={9528},r=2,requireSkill=182,rwp=40003,sourceQuests={4101},u=2,g={
@@ -18882,7 +18882,7 @@ qo(1,{crs={1988,1989},providers={{"i",10639},{"o",152094}},u=2}),
 qo(2,{providers={{"i",10641},{"o",152095}},u=2}),
 qo(3,{crs={1986},providers={{"i",10640}},u=2})}}),
 q(3522,{coords={
-[57]={{60.8,42}}},lvl=2,qgs={8583},qis={10642},r=2,rwp=40003,sourceQuests={3522},u=2,g={
+[57]={{60.8,42}}},lvl=2,qgs={8583},qis={10642},r=2,rwp=40003,sourceQuests={3521},u=2,g={
 s(123877,10655,{b=1,f=4,loc=46,q=1,u=2}),
 s(123878,10656,{b=1,f=6,loc=42,q=1,u=2})}}),
 q(26945,{awp=40003,c={1},coords={
@@ -48176,7 +48176,7 @@ q(10208,{coords={
 qo(1,{coords={
 [100]={{71.5,55.2}}},providers={{"i",28478},{"o",184290}}}),
 qo(2,{coords={
-[100]={{72.7,59}}},providers={{"i",28478},{"o",184289}}}),
+[100]={{72.7,59},{73.9,39.2}}},providers={{"i",28478},{"o",184289}}}),
 s(140278,29932,{b=1,f=6,loc=42,q=2}),
 s(140285,29939,{b=1,f=5,loc=46,q=2}),
 s(140281,29935,{b=1,f=7,loc=42,q=2}),
@@ -65743,7 +65743,7 @@ ach(6540,{
 crit(19382,{achID=6541,id=3})}),
 ach(6978,{
 crit(20127,{achID=6974,id=6})}),
-ach(7316,{
+ach(7316,{description="Only three of the listed creatures will spawn, rotating on a daily basis. Protip: DO NOT complete nor abandon the quest, simply keep it in the quest log untill all is done.",g={
 crit(20511,{achID=7316,coords={
 [422]={{39,35},{41,39}}},id=1,providers={{"n",63667}}}),
 crit(20509,{achID=7316,coords={
@@ -65773,8 +65773,7 @@ crit(21006,{achID=7316,coords={
 crit(21007,{achID=7316,coords={
 [422]={{61,47}}},id=14,providers={{"n",65489}}}),
 crit(21008,{achID=7316,coords={
-[422]={{43,28}}},id=15,providers={{"n",65488}}})}),
-ach(7321,{providers={{"n",63972}}}),
+[422]={{43,28}}},id=15,providers={{"n",65488}}})}}),
 ach(7314,{sourceQuests={31808}}),
 ach(6545,{
 crit(22567,{achID=8023,id=2})}),
@@ -65794,25 +65793,24 @@ crit(20958,{achID=7313,providers={{"n",65303}}}),
 crit(20959,{achID=7313,providers={{"n",63072}}}),
 crit(20960,{achID=7313,providers={{"n",63071}}})}),
 flt(101,{pb=1,g={
-p(732,{coords={
-[422]={{47.4,16.8},{55.6,33.6}}},npcID=65187,pb=1,g={
-crit(21832,{achID=6589,id=3})}}),
-p(742,{npcID=64242,pb=1,g={
+p(742,{description="Very common through the grassy hills of Dread Wastes, and as a secondary pet.",npcID=64242,pb=1,g={
 crit(20821,{achID=6350,id=3}),
 crit(21838,{achID=6589,id=8})}}),
-p(745,{npcID=63548,pb=1,g={
+p(745,{coords={
+[422]={{47.4,16.8},{60.2,25.7}}},description="Can be found on the hillside around Klaxxi'vess, as well as Amber Quarry and common as a secondary pet.",npcID=63548,pb=1,g={
 crit(21839,{achID=6589,id=9})}}),
 p(746,{coords={
-[422]={{25.5,65.6}}},npcID=65203,pb=1,g={
+[422]={{35.7,60.3}}},description="Can be found in many locations around The Briny Muck, but only 1-2 are spawned at a given time. Use a macro to find this pet. Also common as a secondary pet.",npcID=65203,pb=1,g={
 crit(20822,{achID=6350,id=6}),
 crit(21840,{achID=6589,id=11})}}),
 p(743,{coords={
-[422]={{36.6,63.4}}},npcID=64352,pb=1,g={
+[422]={{35.7,60.3}}},description="Also common as a secondary pet.",npcID=64352,pb=1,g={
 crit(21841,{achID=6589,id=34})}}),
-p(744,{npcID=64238,pb=1,g={
+p(744,{description="Very common on the trampled earth roads going eastwards and northeastwards from the Hearth of Fear. Also common as a secondary pet.",npcID=64238,pb=1,g={
 crit(20823,{achID=6350,id=14}),
 crit(21843,{achID=6589,id=35})}}),
-p(741,{npcID=64804,pb=1,g={
+p(741,{coords={
+[422]={{26.3,49.9}}},description="Multiple can be found at the given coords, as well as individual spawns near living small trees around Dread Wastes. Be ware that this pet DOES NOT appear as a secondary pet!",npcID=64804,pb=1,g={
 crit(21842,{achID=6589,id=44})}})}}),
 h(-30,{
 exp(6446,{collectible=false}),
@@ -66658,7 +66656,7 @@ o(213969,{coords={
 s(271729,86524,{b=1,f=28,lvl=86,q=3}),
 crit(20933,{achID=7284,id=25})}}),
 n(65552,{coords={
-[422]={{42.2,63.8}}},questID=31432,g={
+[422]={{42.2,63.8}}},description="This treasure appears as an unmarked battle pet snail which roams near Oracle Hiss'ir. Whatever your expectations are, this is a literal snail somewhere near Oracle Hiss'ir, thus not recognised as a solid container by the fancy post-Dragonflight interface!",questID=31432,g={
 i(86529,{b=1,f=53,lvl=86,q=3}),
 crit(20930,{achID=7284,id=22})}}),
 o(213966,{coords={
@@ -73054,18 +73052,19 @@ title(205)}),
 ach(7288,{providers={{"s",129344}}})}),
 flt(101,{pb=1,g={
 p(732,{coords={
-[388]={{48.8,78.2},{66.8,80.6}}},npcID=65187,pb=1,g={
+[388]={{48.8,78.2},{66.8,80.6}}},description="Can be found on many locations through Townlong Steppes and Dread Wastes, even as secondary pets. You can often find multiple of them around the listed coords.",npcID=65187,pb=1,g={
 crit(21832,{achID=6589,id=3})}}),
-p(733,{npcID=63549,pb=1,g={
+p(733,{description="Can commonly be found through the zone.",npcID=63549,pb=1,g={
 crit(21833,{achID=6589,id=15})}}),
-p(680,{npcID=63953,pb=1,g={
+p(680,{description="Can be found near trees through the zone. This is exclusively a primary pet, it will not appear as a secondary pet!",npcID=63953,pb=1,g={
 crit(21834,{achID=6589,id=20})}}),
-p(737,{npcID=65190,pb=1,g={
+p(737,{description="Can be found near trees through the zone.",npcID=65190,pb=1,g={
 crit(20819,{achID=6350,id=13}),
 crit(21835,{achID=6589,id=30})}}),
-p(739,{npcID=63954,pb=1,g={
+p(739,{description="Respawns after some minutes as long as their Mongoose parent is still alive. Can be found near trees through the zone, as well as secondary pets.",npcID=63954,pb=1,g={
 crit(21836,{achID=6589,id=31})}}),
-p(740,{npcID=63957,pb=1,g={
+p(740,{coords={
+[388]={{18,57},{49,71.7},{51.6,52.5},{54.3,77.7},{67.1,44.8},{77,83},{83.1,74.8}}},npcID=63957,pb=1,g={
 crit(20820,{achID=6350,id=17}),
 crit(21837,{achID=6589,id=54})}})}}),
 h(-30,{
@@ -73334,7 +73333,7 @@ toy(88584,{b=1,q=1})}}),
 q(30980,{coords={
 [388]={{53.9,86.9}}},qgs={62786},sourceQuests={30979}}),
 q(30978,{coords={
-[388]={{51.6,87.2}}},qgs={61020},sourceQuests={30899},g={
+[388]={{51.6,87.2}}},description="If this quest is bugged and the shots just goes through the targets, know that the explosion at maximum range will do damage.\n\nOn the cliffside there are three trees on front left side, in front of the trunk bridge. Aim for the centre of the rightmost tree and spam-shot until all 50 are killed and you enter phase 2.\n\nWhile you still are in the shooting mode, go brew yourself a cup of coffee or something. Voress'thallik will progress to it's next phase after 10 minutes, which is a normal encounter.",qgs={61020},sourceQuests={30899},g={
 qo(1,{coords={
 [388]={{51.6,87.2}}},providers={{"n",62300}}}),
 qo(2,{coords={
@@ -73711,7 +73710,7 @@ i(84612,{b=1,f=52,q=2}),
 i(84613,{b=1,f=52,q=2}),
 i(84614,{b=1,f=52,q=2})}}),
 q(31688,{coords={
-[388]={{53.9,78.1}}},qgs={62278},sourceQuests={31065},g={
+[388]={{53.9,78.1}}},description="You will complete the objective of this quest while completing the other quests around Sik'vess, including 'The Sha of Hatred'. However, when you return to the quest giver to turn in this one and 'Thinning the Sik'thik' you will find that the storyline ends there with no further quests or directions. More quests can be found at coordinate 49.1, 71.3 in Shado-Pan Garrison.",qgs={62278},sourceQuests={31065},g={
 qo(1,{providers={{"n",65586}}}),
 qo(2,{coords={
 [388]={{46.5,82.7}}},providers={{"o",214734}}})}}),

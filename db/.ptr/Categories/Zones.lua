@@ -9401,13 +9401,13 @@ q(14254,{awp=40003,coords={
 [66]={{69.3,21.2}}},lvl=10,modelScale=6,providers={{"o",195600}},qis={49034},sourceQuests={14247},g={
 o(195601)}}),
 q(25938,{awp=40003,coords={
-[65]={{33.1,59.6}}},isBreadcrumb=1,lvl=10,nextQuests={14384},qgs={41487},r=2}),
+[65]={{33.1,59.6}}},isBreadcrumb=1,lvl=10,nextQuests={14384,28531},qgs={41487},r=2}),
 q(28531,{awp=40003,coords={
 [84]={{26.1,38.3},{43,71.9},{43.1,73.7},{62.5,30},{63.1,71.4}},
 [87]={{26.5,70.2},{62.4,30.5}},
 [89]={{29.6,48.4},{39.6,11.6},{45,50.5}},
 [103]={{55.5,47.9}},
-[125]={{25.9,43.1},{37.8,63.8},{47.8,41.2}}},isBreadcrumb=1,lc={1,"questID",25938},lvl=10,nextQuests={14384},providers={{"o",206111},{"o",206294},{"o",207320},{"o",207321},{"o",207322},{"o",208316}},r=2}),
+[125]={{25.9,43.1},{37.8,63.8},{47.8,41.2}}},isBreadcrumb=1,lvl=10,nextQuests={14384},providers={{"o",206111},{"o",206294},{"o",207320},{"o",207321},{"o",207322},{"o",208316}},r=2,sourceQuests={25938}}),
 q(14378,{awp=40003,coords={
 [66]={{36.7,71.2}}},crs={36353},lvl=10,qgs={36329},qis={49221},r=2,sourceQuests={14373,14374}}),
 q(5763,{coords={
@@ -100514,7 +100514,7 @@ o(273519,{coords={
 o(273521,{coords={
 [885]={{51.8,34},{51.8,37.8},{52.2,29.3},{53.7,35.7},{55.1,39.3},{56.9,35.7},{58.2,40.2},{58.5,31.2},{59.9,35.8}}},isDaily=1,questID=48383,type="AsSubGenericObject"}),
 o(273523,{coords={
-[885]={{59.2,19.4},{60.9,29},{61.4,20.4},{61.8,22.4},{64,23.1},{64,27.5},{66.6,17.2}}},isDaily=1,questID=48384,type="AsSubGenericObject"}),
+[885]={{59.2,19.4},{60.9,29},{61.4,20.4},{61.8,22.4},{63.6,21.5},{64,23.1},{64,27.5},{66.6,17.2}}},isDaily=1,questID=48384,type="AsSubGenericObject"}),
 o(273524,{coords={
 [885]={{48.3,54.4},{50.7,57},{55.5,47.5},{56,54},{57.2,51.2},{57.8,58.9}}},isDaily=1,questID=48385,type="AsSubGenericObject"}),
 o(273527,{coords={
@@ -151052,8 +151052,9 @@ o(433377,{coords={
 [2215]={{64.8,29.4},{64.8,29.5},{64.9,30.5},{65.6,29.4},{65.6,29.5}}},description="Requires any source of light (e.g. torch, candelabra) to reveal this treasure.",isWeekly=1,minReputation={2570,3},questID=80420,g={
 s(222876,226019,{f=2,loc=41,lvl=70,minReputation={2570,3}})}}),
 o(452005,{coords={
-[2215]={{63.8,26.4},{64,26},{64.8,26.7},{64.8,27.4}}},description="Requires any source of light (e.g. torch, candelabra) to reveal this treasure somewhere in The Whirring Field.",isWeekly=1,minReputation={2570,3},questID=83217,g={
-i(224457,{b=1,minReputation={2570,3}})}}),
+[2215]={{63.8,26.4},{64,26},{64.8,26.7},{64.8,27.4}}},description="Requires any source of light (e.g. torch, candelabra) to reveal this treasure somewhere in The Whirring Field.",isWeekly=1,lvl=80,minReputation={2570,3},questID=82963,g={
+i(224457,{b=1,minReputation={2570,3}}),
+crit(68012,{achID=40360,id=10})}}),
 o(453186,{coords={
 [2215]={{61.4,31.8},{63.3,31.1},{64.2,31.5},{65.2,33.5}}},description="Requires any source of light (e.g. torch, candelabra) to reveal this treasure in any area of farmland.",isWeekly=1,minReputation={2570,3},questID=83272,g={
 p(4534,{b=1,itemID=221546,minReputation={2570,3},npcID=222880,spellID=447009})}}),

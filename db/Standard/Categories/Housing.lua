@@ -1170,6 +1170,11 @@ de(16227,{cost={{"c",3363,15}},itemID=264915,spellID=1272869}),
 de(16233,{cost={{"c",3363,20}},itemID=264921,spellID=1272875}),
 de(16228,{cost={{"c",3363,20}},itemID=264916,spellID=1272870})}}),
 flt(50,{
+o(619776,{type="AsGenericObjectContainer",g={
+i(266213,{b=1,spellID=1276072}),
+o(619776,{type="AsSubGenericObject"}),
+o(619777,{type="AsSubGenericObject"}),
+o(619778,{type="AsSubGenericObject"})}}),
 i(265361,{b=1,spellID=1275652})})}),
 h(-718,{
 n(252917,{awp=120001,coords={

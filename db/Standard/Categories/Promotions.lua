@@ -263,7 +263,7 @@ q(5842,{maps={57},qss={14648},races={4},u=2}),
 q(5843,{maps={1},qss={14649},races={2,8},u=2}),
 q(5844,{maps={7},qss={14650},races={6},u=2}),
 q(5847,{maps={18},qss={14651},races={5},u=2})}}),
-h(-47,{awp=11101,description="Every character you created was able to select between one of the three pets by completing the 'Welcome!' quest for your race.",rwp=40006,sourceQuests={5805,5841,5842,5843,5844,5847,8547,9278,12781},u=2,g={
+h(-47,{description="Every character you created was able to select between one of the three pets by completing the 'Welcome!' quest for your race.",rwp=40006,sourceQuests={5805,5841,5842,5843,5844,5847,8547,9278,12781},u=2,g={
 ach(662,{awp=30002,providers={{"i",13584}},u=2}),
 ach(663,{awp=30002,providers={{"i",13583}},u=2}),
 ach(664,{awp=30002,providers={{"i",13582}},u=2}),
