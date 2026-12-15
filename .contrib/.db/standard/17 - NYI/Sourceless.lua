@@ -680,12 +680,6 @@ root(ROOTS.Sourceless, bubbleDownFiltered({
 				q(84833),	-- Obtained in The Waking Shores
 			}),
 		}),
-		expansion(EXPANSION.MID, {
-			-- 12.0.0
-			expansion(EXPANSION.MID, patch(0,0,1), {
-				q(94747),	--
-			}),
-		}),
 	}),
 }));
 -- #endif
