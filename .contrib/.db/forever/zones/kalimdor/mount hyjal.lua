@@ -1713,9 +1713,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(97001, {	-- Sawyer's Legacy
+				sourceQuest = 97000,	-- Grain of Memory
 				provider = { "o", 656815 },	-- Old Wardrobe
 				qi = 276099,	-- Sawyer Family Ledger (PQI!)
 				coord = { 33.3, 41.0, MAP.MOUNT_HYJAL },
+				maps = { MAP.UNDERCITY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 54,
