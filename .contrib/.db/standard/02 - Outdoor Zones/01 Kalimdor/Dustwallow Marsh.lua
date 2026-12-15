@@ -480,7 +480,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 65.0, 47.0, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
-				groups = { i(5917) },	-- Spy's Report (QI!)
+				qi = 5917,	-- Spy's Report (PQI!)
 			}),
 			q(1220, {	-- Captain Vimes
 				sourceQuest = 1219,	-- The Orc Report
@@ -682,8 +682,14 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(33051),	-- Grimtotem Battle Plan (QI!)
-					i(33050),	-- Grimtotem Note (QI!)
+					objective(1, {	-- 0/1 Grimtotem Battle Plan
+						provider = { "i", 33051 },	-- Grimtotem Battle Plan
+					}),
+					objective(2, {	-- 0/4 Grimtotem Note
+						provider = { "i", 33050 },	-- Grimtotem Note
+						coord = { 42.2, 11.6, DUSTWALLOW_MARSH },
+						cr = 23714,	-- Grimtotem Elder
+					}),
 				},
 			}),
 			q(11144, {	-- Confirming the Suspicion
@@ -1357,6 +1363,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 29.8, 48.2, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 5950,	-- Reethe's Badge (PQI!)
 			}),
 			q(27264, {	-- Lieutenant Paval Reethe (2/2) [A]
 				sourceQuest = 27263,	-- Lieutenant Paval Reethe (1/2) [A]
@@ -1388,7 +1395,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 29.8, 48.2, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(5950) },	-- Reethe's Badge (QI!)
+				qi = 5950,	-- Reethe's Badge (PQI!)
 			}),
 			q(1269, {	-- Lieutenant Paval Reethe [H]
 				providers = {
@@ -1890,7 +1897,12 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 46.5, 22.9, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
-				groups = { i(33069) },	-- Sturdy Rope (QI!)
+				groups = {
+					objective(1, {	-- 0/6 Raptors Captured
+						provider = { "i", 33069 },	-- Sturdy Rope
+					}),
+					i(33069),	-- Sturdy Rope (QI!)
+				},
 			}),
 			q(11146, {	-- Raptor Captor
 				qg = 23723,	-- Sergeant Lukas
@@ -1914,7 +1926,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 45.9, 57.1, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
-				groups = { i(33072) },	-- Tabetha's Torch (QI!)
+				qi = 33072,	-- Tabetha's Torch (PQI!)
 			}),
 			q(11150, {	-- Raze Direhorn Post! [A]
 				sourceQuest = 11149,	-- Tabetha's Assistance
@@ -1947,7 +1959,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 46.0, 57.0, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(33072) },	-- Tabetha's Torch (QI!)
+				qi = 33072,	-- Tabetha's Torch (PQI!)
 			}),
 			q(11205, {	-- Raze Direhorn Post! [H]
 				sourceQuest = 11203,	-- Seek Out Tabetha
@@ -1980,7 +1992,17 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 63.8, 16.9, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 33045,	-- Renn's Supplies (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Salvaged Strongbox
+						provider = { "i", 33041 },	-- Salvaged Strongbox
+					}),
+					objective(2, {	-- 0/1 Salvage Kit
+						provider = { "i", 33044 },	-- Salvage Kit
+					}),
+					objective(3, {	-- 0/1 Repaired Diving Gear
+						provider = { "i", 33040 },	-- Repaired Diving Gear
+					}),
 					i(33267, {	-- Fleshripper
 						timeline = { ADDED_2_3_0 },
 					}),
@@ -2024,6 +2046,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 59.7, 41.0, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 33037,	-- Defias Orders (PQI!)
 			}),
 			q(11138, {	-- Renn McGill
 				sourceQuest = 11137,	-- Defias in Dustwallow?
@@ -2244,6 +2267,11 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				qg = 23579,	-- Brogg
 				coord = { 41.8, 73.9, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/10 Stonemaul Spirits laid to rest
+						provider = { "i", 33091 },	-- Energized Totem
+					}),
+				},
 			}),
 			q(11159, {	-- Spirits of Stonemaul Hold
 				sourceQuest = 11161,	-- The Essence of Enmity
@@ -2416,6 +2444,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 29.6, 48.5, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 5919,	-- Blackened Iron Shield (PQI!)
 			}),
 			q(27284, {	-- The Black Shield (2/3) [A]
 				sourceQuest = 27252,	-- The Black Shield (1/3) [A]
@@ -2423,6 +2452,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 68.2, 48.6, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 5919,	-- Blackened Iron Shield (PQI!)
 			}),
 			q(27285, {	-- The Black Shield (3/3) [A]
 				sourceQuest = 27284,	-- The Black Shield (2/3) [A]
@@ -2463,6 +2493,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 29.6, 48.5, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 5919,	-- Blackened Iron Shield (PQI!)
 			}),
 			q(27255, {	-- The Black Shield (2/5) [H]
 				sourceQuest = 27254,	-- The Black Shield (1/5) [H]
@@ -2470,6 +2501,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 36.4, 31.8, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 5919,	-- Blackened Iron Shield (PQI!)
 			}),
 			q(27256, {	-- The Black Shield (3/5) [H]
 				sourceQuest = 27255,	-- The Black Shield (2/5) [H]
@@ -2502,6 +2534,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 36.4, 31.8, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 5919,	-- Blackened Iron Shield (PQI!)
 			}),
 			q(1251, {	-- The Black Shield (1/5) [H]
 				providers = {
@@ -2695,6 +2728,12 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				qg = 23579,	-- Brogg
 				coord = { 41.8, 73.9, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
+				qi = 33088,	-- Brogg's Totem (PQI!)
+				groups = {
+					objective(1, {	-- 0/10 Black Dragonkin Essence
+						provider = { "i", 33087 },	-- Black Dragonkin Essence
+					}),
+				},
 			}),
 			q(11161, {	-- The Essence of Enmity
 				sourceQuest = 11158,	-- Bloodfen Feathers
@@ -2736,8 +2775,14 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
-					i(33051),	-- Grimtotem Battle Plan (QI!)
-					i(33050),	-- Grimtotem Note (QI!)
+					objective(1, {	-- 0/1 Grimtotem Battle Plan
+						provider = { "i", 33051 },	-- Grimtotem Battle Plan
+					}),
+					objective(2, {	-- 0/4 Grimtotem Note
+						provider = { "i", 33050 },	-- Grimtotem Note
+						coord = { 42.2, 11.6, DUSTWALLOW_MARSH },
+						cr = 23714,	-- Grimtotem Elder
+					}),
 				},
 			}),
 			q(11201, {	-- The Grimtotem Plot
@@ -2759,6 +2804,11 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				qg = 23601,	-- Apprentice Garion
 				coord = { 46.0, 57.2, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/10 Totem Tests Performed
+						provider = { "i", 33101 },	-- Captured Totem
+					}),
+				},
 			}),
 			q(11169, {	-- The Grimtotem Weapon
 				qg = 23601,	-- Apprentice Garion <Tabetha's Apprentice>
@@ -2825,7 +2875,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 55.4, 25.9, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(5917) },	-- Spy's Report (QI!)
+				qi = 5917,	-- Spy's Report (PQI!)
 			}),
 			q(1238, {	-- The Lost Report
 				providers = {
@@ -2877,7 +2927,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 55.4, 25.9, DUSTWALLOW_MARSH },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
-				groups = { i(5917) },	-- Spy's Report (QI!)
+				qi = 5917,	-- Spy's Report (PQI!)
 			}),
 			q(1219, {	-- The Orc Report
 				providers = {
@@ -3184,6 +3234,9 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Raptors Released
+						provider = { "i", 33070 },	-- Raptor Bait
+					}),
 					i(33266, {	-- Book of the Adept
 						timeline = { ADDED_2_3_0 },
 					}),

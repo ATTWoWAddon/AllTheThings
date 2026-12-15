@@ -607,6 +607,7 @@ maproot(KALIMDOR, FERALAS, {
 				coord = { 56.9, 55.0, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 52832,	-- Gordunni Orb (PQI!)
 			}),
 			q(25466, {	-- Even More Fuel for the Zapping
 				qg = 14637,	-- Zorbin Fandazzle
@@ -636,9 +637,11 @@ maproot(KALIMDOR, FERALAS, {
 				coord = { 74.4, 43.3, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 9620,	-- Faerie Dragon Muisek Vessel (PQI!)
 				groups = {
-					i(9596),	-- Faerie Dragon Muisek (QI!)
-					i(9620),	-- Faerie Dragon Muisek Vessel (QI!)
+					objective(1, {	-- 0/8 Faerie Dragon Muisek
+						provider = { "i", 9596 },	-- Faerie Dragon Muisek
+					}),
 				},
 			}),
 			q(3125, {	-- Faerie Dragon Muisek
@@ -691,6 +694,11 @@ maproot(KALIMDOR, FERALAS, {
 				coord = { 57.1, 53.8, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Hippogryphs Rallied
+						provider = { "i", 53104 },	-- Tessina's Hippogryph Call
+					}),
+				},
 			}),
 			q(25469, {	-- Forces of Nature: Mountain Giants
 				sourceQuest = 25410,	-- Forces of Nature: Treants
@@ -699,6 +707,9 @@ maproot(KALIMDOR, FERALAS, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/5 Mountain Giants Rallied
+						provider = { "i", 58967 },	-- Jesana's Giant Call
+					}),
 					i(54885),	-- Power of the Hippogryph
 					i(54886),	-- Power of the Mountain Giant
 					i(54887),	-- Power of the Faerie Dragon
@@ -711,12 +722,22 @@ maproot(KALIMDOR, FERALAS, {
 				coord = { 57.1, 53.8, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Treants Rallied
+						provider = { "i", 53105 },	-- Tessina's Treant Call
+					}),
+				},
 			}),
 			q(25407, {	-- Forces of Nature: Wisps
 				qg = 40078,	-- Handler Tessina
 				coord = { 57.1, 53.8, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Wisps Rallied
+						provider = { "i", 53101 },	-- Tessina's Wisp Call
+					}),
+				},
 			}),
 			q(4265, {	-- Freed from the Hive
 				sourceQuest = 4135,	-- The Writhing Deep
@@ -846,9 +867,11 @@ maproot(KALIMDOR, FERALAS, {
 				coord = { 52.2, 48.0, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 9619,	-- Hippogryph Muisek Vessel (PQI!)
 				groups = {
-					i(9595),	-- Hippogryph Muisek (QI!)
-					i(9619),	-- Hippogryph Muisek Vessel (QI!)
+					objective(1, {	-- 0/10 Hippogryph Muisek
+						provider = { "i", 9595 },	-- Hippogryph Muisek
+					}),
 				},
 			}),
 			q(3124, {	-- Hippogryph Muisek
@@ -1119,9 +1142,11 @@ maproot(KALIMDOR, FERALAS, {
 				coord = { 74.4, 43.3, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 9621,	-- Mountain Giant Muisek Vessel (PQI!)
 				groups = {
-					i(9597),	-- Mountain Giant Muisek (QI!)
-					i(9621),	-- Mountain Giant Muisek Vessel (QI!)
+					objective(1, {	-- 0/7 Mountain Giant Muisek
+						provider = { "i", 9597 },	-- Mountain Giant Muisek
+					}),
 				},
 			}),
 			q(3127, {	-- Mountain Giant Muisek
@@ -1207,6 +1232,9 @@ maproot(KALIMDOR, FERALAS, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Gordok Ogre-Mage Captured
+						provider = { "i", 52833 },	-- Modified Soul Orb
+					}),
 					i(54927),	-- Soulstealer's Bracers
 					i(54929),	-- Shoulder of the Ogre-Nabber
 					i(54930),	-- Abductor's Coverings
@@ -1228,6 +1256,9 @@ maproot(KALIMDOR, FERALAS, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Gordok Ogre Mage Captured
+						provider = { "i", 52833 },	-- Modified Soul Orb
+					}),
 					i(54931),	-- Soulstealer's Bracers
 					i(54933),	-- Shoulder of the Ogre-Nabber
 					i(54934),	-- Abductor's Coverings
@@ -1355,6 +1386,7 @@ maproot(KALIMDOR, FERALAS, {
 				coord = { 65.8, 62.8, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 55180,	-- Darkmist Amulet (PQI!)
 			}),
 			q(26401, {	-- Return to Vestia
 				sourceQuest = 25368,	-- Verinias the Twisted
@@ -1362,6 +1394,7 @@ maproot(KALIMDOR, FERALAS, {
 				coord = { 65.9, 62.9, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 55180,	-- Darkmist Amulet (PQI!)
 			}),
 			q(3122, {	-- Return to Witch Doctor Uzer'i
 				sourceQuest = 3121,	-- A Strange Request
@@ -1446,11 +1479,13 @@ maproot(KALIMDOR, FERALAS, {
 					25397,	-- The Land, Corrupted
 				},
 				qg = 40032,	-- Telaron Windflight
-				qi = 52576,	-- Ysondre's Tear (QI!) not prov
 				coord = { 50.7, 17.2, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Portal Sealed
+						provider = { "i", 52576 },	-- Ysondre's Tear
+					}),
 					i(54917),	-- Dream Bough Robes
 					i(54918),	-- Belt of Natural Essence
 					i(131422, {	-- Chain of Natural Essence
@@ -1464,11 +1499,13 @@ maproot(KALIMDOR, FERALAS, {
 					25241,	-- The Land, Corrupted
 				},
 				qg = 39377,	-- Konu Runetotem
-				qi = 52576,	-- Ysondre's Tear (QI!) not prov
 				coord = { 41.3, 15.4, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Portal Sealed
+						provider = { "i", 52576 },	-- Ysondre's Tear
+					}),
 					i(54919),	-- Dream Bough Robes
 					i(54920),	-- Belt of Natural Essence
 					i(131412, {	-- Chain of Natural Essence
@@ -1601,6 +1638,7 @@ maproot(KALIMDOR, FERALAS, {
 				coord = { 51.9, 48.0, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 52832,	-- Gordunni Orb (PQI!)
 			}),
 			q(25434, {	-- Taming the Tamers [A]
 				sourceQuest = 25432,	-- It's Not "Ogre" Yet
@@ -1668,9 +1706,11 @@ maproot(KALIMDOR, FERALAS, {
 				coord = { 52.2, 48.0, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 9618,	-- Beast Muisek Vessel (PQI!)
 				groups = {
-					i(9594),	-- Beast Muisek (QI!)
-					i(9618),	-- Beast Muisek Vessel (QI!)
+					objective(1, {	-- 0/10 Beast Muisek
+						provider = { "i", 9594 },	-- Beast Muisek
+					}),
 				},
 			}),
 			q(3123, {	-- Testing the Vessel
@@ -1710,11 +1750,11 @@ maproot(KALIMDOR, FERALAS, {
 				coord = { 71.6, 55.9, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 9266,	-- Woodpaw Battle Plans (PQI!)
 				groups = {
 					i(54949),	-- Hadoken Band
 					i(54950),	-- Swiftstride Boots
 					--
-					i(9266),	-- Woodpaw Battle Plans (QI!)
 				},
 			}),
 			q(2903, {	-- The Battle Plans
@@ -1727,6 +1767,7 @@ maproot(KALIMDOR, FERALAS, {
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 39,
+				qi = 9266,	-- Woodpaw Battle Plans (PQI!)
 				groups = {
 					i(9661),	-- Earthclasp Barrier
 					i(9662),	-- Rushridge Boots
@@ -1762,7 +1803,7 @@ maproot(KALIMDOR, FERALAS, {
 				coord = { 52.2, 48.0, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(55175) },	-- Hippogryph Muisek Vessel (QI!)
+				qi = 55175,	-- Hippogryph Muisek Vessel (PQI!)
 			}),
 			q(2844, {	-- The Giant Guardian
 				qg = 7765,	-- Rockbiter
@@ -1823,6 +1864,7 @@ maproot(KALIMDOR, FERALAS, {
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 38,
+				qi = 9370,	-- Gordunni Scroll (PQI!)
 			}),
 			q(25400, {	-- The Gordunni Threat [A]
 				qg = 39653,	-- Silvia
@@ -2048,6 +2090,9 @@ maproot(KALIMDOR, FERALAS, {
 				races = ALLIANCE_ONLY,
 				lvl = 42,
 				groups = {
+					objective(1, {	-- 0/1 A Sparkling Stone
+						provider = { "i", 9307 },	-- A Sparkling Stone
+					}),
 					i(9654),	-- Cairnstone Sliver
 					i(9655),	-- Seedtime Hoop
 				},
@@ -2232,9 +2277,11 @@ maproot(KALIMDOR, FERALAS, {
 				coord = { 74.4, 43.3, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 9606,	-- Treant Muisek Vessel (PQI!)
 				groups = {
-					i(9593),	-- Treant Muisek (QI!)
-					i(9606),	-- Treant Muisek Vessel (QI!)
+					objective(1, {	-- 0/3 Treant Muisek
+						provider = { "i", 9593 },	-- Treant Muisek
+					}),
 				},
 			}),
 			q(3126, {	-- Treant Muisek
