@@ -315,6 +315,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96025, {	-- As the Crow Flies
+				sourceQuest = 96003,	-- Drawing Down the Malevolent
 				qg = 263406,	-- Elaena Moonwhisper
 				coord = { 43.8, 32.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
