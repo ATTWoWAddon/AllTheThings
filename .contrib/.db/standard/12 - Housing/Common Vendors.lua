@@ -656,7 +656,7 @@ root(ROOTS.Housing, {
 			i(282072, { timeline = { ADDED_12_1_5 } }),	-- Enchanted Hallow's End Candle (DECOR!)
 			i(282090, { timeline = { ADDED_12_1_5 } }),	-- Eternally Powered Glowskull (DECOR!)
 			i(288499, { timeline = { ADDED_12_1_7 } }),	-- Festive Red Candle (DECOR!)
-			i(287995, { timeline = { ADDED_12_1_7 } }),	-- Gift Box (DECOR!)
+			i(287995, { timeline = { ADDED_12_1_7 } }),	-- Gift Bow (DECOR!)
 			i(288014, { timeline = { ADDED_12_1_7 } }),	-- Gilded Red Wrapped Gift (DECOR!)
 			i(282075, { timeline = { ADDED_12_1_5 } }),	-- Heartsbane Candle (DECOR!)
 			i(282100, { timeline = { ADDED_12_1_5 } }),	-- Heartsbane Doom Catcher (DECOR!)
