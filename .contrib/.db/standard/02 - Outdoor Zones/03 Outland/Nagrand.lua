@@ -1239,16 +1239,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 41.2, 44.2, NAGRAND },
 					cost = {
 						-- #if AFTER 3.1.0
-						{ "i", 26043, 10 },	-- Oshu'gun Crystal Powder Sample
+						{ "i", 26042, 10 },	-- Oshu'gun Crystal Powder Sample
 						-- #else
-						{ "i", 26043, 20 },	-- Oshu'gun Crystal Powder Sample
+						{ "i", 26042, 20 },	-- Oshu'gun Crystal Powder Sample
 						-- #endif
 					},
 					races = HORDE_ONLY,
 					groups = {
-						objective(1, {	-- 0/10 Oshu'gun Crystal Powder Sample
-							provider = { "i", 26042 },	-- Oshu'gun Crystal Powder Sample
-						}),
 						i(26044),	-- Halaa Research Token
 					},
 				}),
@@ -1259,17 +1256,14 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 41.2, 44.2, NAGRAND },
 					cost = {
 						-- #if AFTER 3.1.0
-						{ "i", 26043, 10 },	-- Oshu'gun Crystal Powder Sample
+						{ "i", 26042, 10 },	-- Oshu'gun Crystal Powder Sample
 						-- #else
-						{ "i", 26043, 20 },	-- Oshu'gun Crystal Powder Sample
+						{ "i", 26042, 20 },	-- Oshu'gun Crystal Powder Sample
 						-- #endif
 					},
 					races = HORDE_ONLY,
 					repeatable = true,
 					groups = {
-						objective(1, {	-- 0/10 Oshu'gun Crystal Powder Sample
-							provider = { "i", 26042 },	-- Oshu'gun Crystal Powder Sample
-						}),
 						i(26044),	-- Halaa Research Token
 					},
 				}),
