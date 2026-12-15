@@ -634,6 +634,8 @@ local UpdatedAtGeneration = setmetatable({}, { __mode = "k" })
 app.MarkSearchResultsForUpdate = function()
 	SearchUpdateGeneration = SearchUpdateGeneration + 1
 	app.WipeTooltipInfoCache()
+	local WipeSecretTooltipCandidates = app.WipeSecretTooltipCandidates
+	if WipeSecretTooltipCandidates then WipeSecretTooltipCandidates() end
 end
 local function EnsureCurrentUpdate(group, working)
 	if group and UpdatedAtGeneration[group] ~= SearchUpdateGeneration then

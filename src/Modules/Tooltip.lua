@@ -1206,6 +1206,9 @@ do
 	end
 	app.AddEventHandler("OnCurrentMapIDChanged", WipeCandidates)
 	app.AddEventHandler("OnRefreshComplete", WipeCandidates)
+	-- The candidates hold finished tooltip text, so quest log and bag changes (objective progress like "4/8") must
+	-- rebuild them too, or a hover in combat keeps showing the counts from when they were built
+	app.WipeSecretTooltipCandidates = WipeCandidates
 
 	-- A single refused comparison can come from a tainted tooltip path, but a client which refuses every time (as retail
 	-- does since 12.1.7) would make each hover build candidates for nothing. After this many refusals in a row, with
