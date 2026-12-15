@@ -207,7 +207,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 91544,"Kel'Thuzad kills (Naxxramas)",0,0,4,0,0,0
 91545,Kel'Thuzad,91544,1,0,51999,0,0
 91546,"Bazzalan kills (Ragefire Chasm)",0,1,5,0,0,0
-91547,"Bazzalan kills (Ragefire Chasm)",91546,1,0,19213,0,2
+91547,"Bazzalan kills (Ragefire Chasm)",91546,1,0,120042,0,2
 91548,"Mutanus the Devourer kills (Wailing Caverns)",0,1,5,0,0,0
 91549,"Mutanus the Devourer kills (Wailing Caverns)",91548,1,0,18524,0,2
 91550,"Bazil Thredd kills (Stormwind Stockade)",0,1,5,0,0,0
@@ -6064,13 +6064,13 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 230987,"Kill Relic Guardian",0,1,5,0,0,0
 230988,"Relic Guardian",230987,1,0,116054,0,2
 230989,"Kill Min'loth the Serpent",0,1,5,0,0,0
-230990,"Min'loth the Serpent",230989,1,0,116053,0,2
+230990,"Min'loth the Serpent",230989,1,0,120296,0,2
 230991,"Kill The Wild King",0,1,5,0,0,0
 230992,"The Wild King",230991,1,0,116070,0,2
 230993,"Kill Sonya Darkhallow",0,1,5,0,0,0
-230994,"Sonya Darkhallow",230993,1,0,116061,0,2
+230994,"Sonya Darkhallow",230993,1,0,119840,0,2
 230995,"Kill Umbrinoth",0,1,5,0,0,0
-230996,Umbrinoth,230995,1,0,116150,0,2
+230996,Umbrinoth,230995,1,0,120297,0,2
 230997,"Kill Moontouched Wanderer",0,1,5,0,0,0
 230999,"Kill Mopes",0,1,5,0,0,0
 231001,"Kill Gortek the Apprentice",0,1,5,0,0,0
@@ -6796,3 +6796,5 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 238191,,238175,1,0,120142,15,0
 238192,,238175,1,0,120143,16,0
 238193,,238175,1,0,120144,17,0
+238415,"Valdrus Blackthorne Kills",0,1,5,0,0,0
+238416,,238415,1,0,120298,0,0

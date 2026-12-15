@@ -138,11 +138,11 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Total times LOL'd","Total times LOL'd",,1066,-1,-1,0,131,0,0,9,4,136243,0,123087,0,0,0,0
 "Total times playing world's smallest violin","Total times playing world's smallest violin",,1067,-1,-1,0,131,0,0,1,3,136243,0,125810,0,0,0,0
 "Archmage Arugal kills (Shadowfang Keep)","Archmage Arugal kills (Shadowfang Keep)",,1092,33,-1,0,14821,0,5,524289,37,0,0,6547,0,0,0,0
-"Scarlet Commander Mograine kills (Scarlet Monastery)","Scarlet Commander Mograine kills (Scarlet Monastery)",,1093,189,-1,0,14821,0,5,524289,2,133154,0,123922,0,0,0,0
+"Scarlet Commander Mograine kills (Scarlet Monastery)","Scarlet Commander Mograine kills (Scarlet Monastery)",,1093,189,-1,0,14821,0,5,524289,3,133154,0,123922,0,0,0,0
 "Chief Ukorz Sandscalp kills (Zul'Farrak)","Chief Ukorz Sandscalp kills (Zul'Farrak)",,1094,209,-1,0,14821,0,5,524289,45,132482,0,276,0,0,0,0
 "Emperor Dagran Thaurissan kills (Blackrock Depths)","Emperor Dagran Thaurissan kills (Blackrock Depths)",,1095,230,-1,0,14821,0,5,524289,48,0,0,14324,0,0,0,0
 "General Drakkisath kills (Blackrock Spire)","General Drakkisath kills (Upper Blackrock Spire)",,1096,229,-1,0,14821,0,5,524289,51,0,0,9942,0,0,0,0
-"Baron Rivendare kills (Stratholme)","Baron Rivendare kills (Stratholme)",,1097,329,-1,0,14821,0,5,1572865,6,237511,0,129790,0,0,0,0
+"Baron Rivendare kills (Stratholme)","Baron Rivendare kills (Stratholme)",,1097,329,-1,0,14821,0,5,1572865,7,237511,0,129790,0,0,0,0
 "Onyxia kills (Onyxia's Lair)","Onyxia kills (Onyxia's Lair)",,1098,249,-1,0,14821,0,5,524289,54,134153,0,3820,0,0,0,0
 "Alterac Valley Honorable Kills","Alterac Valley Honorable Kills",,1113,-1,-1,0,136,0,0,1,6,136243,0,121288,0,0,0,0
 "Arathi Basin Honorable Kills","Arathi Basin Honorable Kills",,1114,-1,-1,0,136,0,0,1,7,136243,0,121742,0,0,0,0
@@ -320,15 +320,15 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete Week 4 of the Field of Honor Journey.","Field of Honor: Week 4","Earn 1 Legacy Point.",63340,-1,-1,0,15620,0,0,134349824,1,2022756,0,229457,0,0,0,0
 "Complete Week 7 of the Field of Honor Journey.","Field of Honor: Week 7","Earn 1 Legacy Point.",63341,-1,-1,0,15620,0,0,134349824,4,2022756,0,229460,0,0,0,0
 "Complete Week 10 of the Field of Honor Journey.","Field of Honor: Week 10","Earn 1 Legacy Point.",63342,-1,-1,0,15620,0,0,134349824,6,2022756,0,229462,0,0,0,0
-"Edwin VanCleef Kills (Deadmines)","Edwin VanCleef Kills (Deadmines)",,63570,36,-1,0,14821,0,0,524289,3,133694,0,230971,0,0,0,0
-"Rath'mael Kills (Ruins of Lordaeron)","Rath'mael Kills (Ruins of Lordaeron)",,63571,2999,-1,0,14821,0,0,524289,4,135983,0,230973,0,0,0,0
-"Shade of the Archmage Kills (City of Dalaran)","Shade of the Archmage Kills (City of Dalaran)",,63572,2959,-1,0,14821,0,0,524289,5,799786,0,230975,0,0,0,0
-"Durgen Dirgehammer Kills (Hall of Thanes)","Durgen Dirgehammer Kills (Hall of Thanes)",,63573,3065,-1,0,14821,0,0,524289,8,2102434,0,230977,0,0,0,0
+"Edwin VanCleef Kills (Deadmines)","Edwin VanCleef Kills (Deadmines)",,63570,36,-1,0,14821,0,0,524289,4,133694,0,230971,0,0,0,0
+"Rath'mael Kills (Ruins of Lordaeron)","Rath'mael Kills (Ruins of Lordaeron)",,63571,2999,-1,0,14821,0,0,524289,5,135983,0,230973,0,0,0,0
+"Shade of the Archmage Kills (City of Dalaran)","Shade of the Archmage Kills (City of Dalaran)",,63572,2959,-1,0,14821,0,0,524289,6,799786,0,230975,0,0,0,0
+"Durgen Dirgehammer Kills (Hall of Thanes)","Durgen Dirgehammer Kills (Hall of Thanes)",,63573,3065,-1,0,14821,0,0,524289,2,2102434,0,230977,0,0,0,0
 "Nanaya Kills (Shaper's Terrace)","Nanaya Kills (Shaper's Terrace)",,63574,3001,-1,0,14821,0,0,524289,9,254088,0,230979,0,0,0,0
 "Blazeroar Kills (Alcaz Prison)","Blazeroar Kills (Alcaz Prison)",,63575,2994,-1,0,14821,0,0,524289,14,236234,0,230981,0,0,0,0
 "The Wild King kills (Hyjal Summit)","The Wild King kills (Hyjal Summit)",,63580,2981,-1,0,14821,0,0,524289,15,7941427,0,230991,0,0,0,0
 "Sonya Darkhallow Kills (Barrow Deeps)","Sonya Darkhallow Kills (Barrow Deeps)",,63581,3052,-1,0,14821,0,0,524289,16,1387709,0,230993,0,0,0,0
-"Lyn the Ignored Kills (City of Dalaran)","Lyn the Ignored Kills (City of Dalaran)",,63589,2959,-1,0,14821,0,0,524289,7,799786,0,231009,0,0,0,0
+"Lyn the Ignored Kills (City of Dalaran)","Lyn the Ignored Kills (City of Dalaran)",,63589,2959,-1,0,14821,0,0,524289,8,799786,0,231009,0,0,0,0
 "Cinder Kills (Shaper's Terrace)","Cinder Kills (Shaper's Terrace)",,63590,3001,-1,0,14821,0,0,1572865,10,132193,0,231011,0,0,0,0
 "Bolt Kills (Shaper's Terrace)","Bolt Kills (Shaper's Terrace)",,63592,3001,-1,0,14821,0,0,1572865,12,132189,0,231015,0,0,0,0
 "Snowtalon Kills (Shaper's Terrace)","Snowtalon Kills (Shaper's Terrace)",,63593,3001,-1,0,14821,0,0,1572865,13,838684,0,231017,0,0,0,0
