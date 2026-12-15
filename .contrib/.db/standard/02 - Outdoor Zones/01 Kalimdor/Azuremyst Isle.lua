@@ -584,7 +584,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 								{ 80.4, 45.9, AZUREMYST_ISLE },
 								-- #endif
 							},
-							cost = { { "i", 23568, 1 } },	-- Bundle of Vials
 							races = ALLIANCE_ONLY,
 							qi = 23568,	-- Bundle of Vials (PQI!)
 						}),
@@ -928,7 +927,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				q(9603, {	-- Beds, Bandages, and Beyond
 					qg = 16553,	-- Caregiver Chellan
 					coord = { 48.3, 49.1, AZUREMYST_ISLE },
-					cost = { { "i", 23902, 1 } },	-- Chellan's List
 					races = { DRAENEI },
 					lvl = lvlsquish(5, 5, 1),
 					qi = 23902,	-- Chellan's List (PQI!)
@@ -1028,7 +1026,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 17205,	-- Temper
 					coord = { 59.5, 18.1, AZUREMYST_ISLE },
 					timeline = { REMOVED_4_0_3 },
-					cost = { { "i", 23688, 1 } },	-- Hauteur's Ashes
 					classes = { SHAMAN },
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 10, 1),
@@ -1086,7 +1083,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 17116,	-- Exarch Menelaous
 					coord = { 47.2, 50.6, AZUREMYST_ISLE },
 					maps = { THE_EXODAR },
-					cost = { { "i", 23928, 1 } },	-- The Exarch's Orders
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(10, 10, 1),
 					qi = 23928,	-- The Exarch's Orders (PQI!)
@@ -1129,7 +1125,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9537,	-- Show Gnomercy
 					qg = 17240,	-- Admiral Odesyus
 					coord = { 47.0, 70.2, AZUREMYST_ISLE },
-					cost = { { "i", 23899, 1 } },	-- Traitor's Communication
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(5, 5, 1),
 					qi = 23899,	-- Traitor's Communication (PQI!)
@@ -1138,7 +1133,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9452,	-- Red Snapper - Very Tasty!
 					qg = 17101,	-- Diktynna
 					coord = { 61.0, 54.2, AZUREMYST_ISLE },
-					cost = { { "i", 23672, 1 } },	-- Crate of Red Snapper
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(4, 4, 1),
 					qi = 23672,	-- Crate of Red Snapper (PQI!)
@@ -1269,7 +1263,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9603,	-- Beds, Bandages, and Beyond
 					qg = 43991,	-- Zaldaan
 					coord = { 49.7, 49.1, AZUREMYST_ISLE },
-					cost = { { "i", 23902, 1 } },	-- Chellan's List
 					races = { DRAENEI },
 					lvl = lvlsquish(5, 5, 1),
 					qi = 23902,	-- Chellan's List (PQI!)
@@ -1514,7 +1507,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9570,	-- The Kurken is Lurkin'
 					qg = 17443,	-- Kurz the Revelator
 					coord = { 46.8, 22.2, AZUREMYST_ISLE },
-					cost = { { "i", 23860, 1 } },	-- The Kurken's Hide
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(7, 7, 1),
 					qi = 23860,	-- The Kurken's Hide (PQI!)

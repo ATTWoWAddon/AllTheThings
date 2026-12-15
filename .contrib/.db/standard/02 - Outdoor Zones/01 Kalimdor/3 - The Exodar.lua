@@ -192,7 +192,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 						BLOODMYST_ISLE,
 						-- #endif
 					},
-					cost = { { "i", 23903, 1 } },	-- 1x Nurguni's Supplies
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 5, 1),
 					qi = 23903,	-- Nurguni's Supplies (PQI!)
@@ -242,7 +241,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 17509,	-- Jol <Paladin Trainer>
 					coord = { 38.4, 82.2, THE_EXODAR },
 					timeline = { REMOVED_4_0_3 },
-					cost = { { "i", 23926, 1 } },	-- 1x Tome of Divinity
 					classes = { PALADIN },
 					races = { DRAENEI },
 					lvl = lvlsquish(12, 12, 10),
@@ -279,7 +277,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 						BLOODMYST_ISLE,
 						-- #endif
 					},
-					cost = { { "i", 23903, 1 } },	-- 1x Nurguni's Supplies
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 5, 1),
 					qi = 23903,	-- Nurguni's Supplies (PQI!)

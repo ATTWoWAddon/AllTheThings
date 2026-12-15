@@ -2220,7 +2220,6 @@ maproot(KALIMDOR, DARKSHORE, {
 				sourceQuest = 948,	-- Onu
 				providers = {
 					{ "n", 3616 },	-- Onu
-					{ "i", 5251 },	-- Phial of Scrying
 					{ "o", 10076 },	-- Scrying Bowl
 				},
 				coord = { 43.5, 76.3, DARKSHORE },

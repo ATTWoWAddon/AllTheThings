@@ -389,7 +389,6 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10715,	-- Into the Churning Gulch
 					qg = 22103,	-- Baron Sablemane
 					coord = { 53.3, 41.2, BLADES_EDGE_MOUNTAINS },
-					cost = { { "i", 31135, 1 } },	-- Baron Sablemane's Poison
 					races = HORDE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
 					qi = 31135,	-- Baron Sablemane's Poison (PQI!)

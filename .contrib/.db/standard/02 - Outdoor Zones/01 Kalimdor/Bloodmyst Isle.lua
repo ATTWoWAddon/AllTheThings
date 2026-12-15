@@ -168,7 +168,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 17825,	-- Interrogator Elysia
 					coord = { 54.4, 54.4, BLOODMYST_ISLE },
 					maps = { THE_EXODAR },
-					cost = { { "i", 24323, 1 } },	-- Translated Sunhawk Missive
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(14, 14, 1),
 					qi = 24323,	-- Translated Sunhawk Missive (PQI!)
@@ -178,7 +177,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				q(9603, {	-- Beds, Bandages, and Beyond
 					qg = 17553,	-- Caregiver Topher Loaal
 					coord = { 55.8, 59.8, BLOODMYST_ISLE },
-					cost = { { "i", 23902, 1 } },	-- Topher's List
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 10, 1),
 					qi = 23902,	-- Chellan's List (PQI!)
@@ -824,7 +822,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 17424,	-- Anchorite Paetheus
 					coord = { 54.6, 53.9, BLOODMYST_ISLE },
 					maps = { AZUREMYST_ISLE },
-					cost = { { "i", 23937, 1 } },	-- Letter of Introduction
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
 					qi = 23937,	-- Letter of Introduction (PQI!)
@@ -873,7 +870,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9603,	-- Beds, Bandages, and Beyond
 					qg = 17554,	-- Laando
 					coord = { 57.7, 53.9, BLOODMYST_ISLE },
-					cost = { { "i", 23902, 1 } },	-- Topher's List
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 10, 1),
 					qi = 23902,	-- Chellan's List (PQI!)
@@ -1190,7 +1186,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 54.6, 53.9, AZUREMYST_ISLE },
 					timeline = { REMOVED_4_0_3 },
 					maps = { DARKSHORE },
-					cost = { { "i", 23937, 1 } },	-- Letter of Introduction
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
 					qi = 23937,	-- Letter of Introduction (PQI!)
@@ -1213,7 +1208,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9779,	-- Intercepting the Message
 					qg = 17684,	-- Vindicator Boros
 					coord = { 55.4, 55.2, BLOODMYST_ISLE },
-					cost = { { "i", 24399, 1 } },	-- Sunhawk Missive
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(14, 14, 1),
 					qi = 24399,	-- Sunhawk Missive (PQI!)
@@ -1222,7 +1216,6 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9698,	-- Audience with the Prophet
 					qg = 17468,	-- Prophet Velen
 					coord = { 32.6, 54.2, THE_EXODAR },
-					cost = { { "i", 24230, 1 } },	-- Velen's Orders
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(14, 14, 1),
 					qi = 24230,	-- Velen's Orders (PQI!)
