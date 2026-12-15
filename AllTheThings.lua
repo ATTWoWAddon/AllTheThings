@@ -164,6 +164,24 @@ local function GenerateSourcePath(group, l)
 	end
 	return group.text or RETRIEVING_DATA;
 end
+-- Tooltips whose content has more than this many entries are shown without sorting (sorting tens of thousands of
+-- entries, e.g. all the Things a currency buys, stalls the game for many seconds)
+local MaxSortedContainsEntries = 250
+-- Counts the entries within the groups (as deep as the Contains lines go), stopping once the limit is passed
+local function CountContainsEntries(g, limit, count, layer)
+	if not g then return count end
+	for i=1,#g do
+		count = count + 1
+		if count > limit then return count end
+		if layer < MaxLayer then
+			count = CountContainsEntries(g[i].g, limit, count, layer + 1)
+			if count > limit then return count end
+		end
+	end
+	return count
+end
+app.CountContainsEntries = function(g) return CountContainsEntries(g, MaxSortedContainsEntries, 0, 1) end
+app.MaxSortedContainsEntries = MaxSortedContainsEntries
 local function AddContainsData(group, tooltipInfo)
 	local key = group.key
 	local thingCheck = app.ThingKeys[key]
@@ -173,7 +191,9 @@ local function AddContainsData(group, tooltipInfo)
 	local working = group.working
 	-- Sort by the hierarchy of the group if not the raw group of an ATT list
 	-- (a search result which was built in the background has been sorted there)
-	if not working and not app.ActiveRowReference and not group.sortedForTooltip then
+	-- (a very large one is shown as it is: only the first few entries are shown anyway)
+	if not working and not app.ActiveRowReference and not group.sortedForTooltip
+		and CountContainsEntries(group.g, MaxSortedContainsEntries, 0, 1) <= MaxSortedContainsEntries then
 		app.Sort(group.g, app.SortDefaults.Hierarchy, true);
 	end
 	-- app.PrintDebug("SummarizeThings",app:SearchLink(group),group.g and #group.g,working)
@@ -1245,7 +1265,10 @@ local function BuildSearchResultsInBackground(method, paramA, paramB, options)
 	if group then
 		group.builtInBackground = true
 		if group.g then
-			SortForTooltipPausable(group.g, app.SortDefaults.Hierarchy)
+			-- (a very large result is shown as it is, see AddContainsData)
+			if app.CountContainsEntries(group.g) <= app.MaxSortedContainsEntries then
+				SortForTooltipPausable(group.g, app.SortDefaults.Hierarchy)
+			end
 			group.sortedForTooltip = true
 		end
 	end
