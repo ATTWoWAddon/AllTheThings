@@ -167,6 +167,9 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				},
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/25 Misprinted Draenic Coin
+						provider = { "i", 122618 },	-- Misprinted Draenic Coin
+					}),
 					i(122339, {	-- Ancient Heirloom Scabbard
 						timeline = { ADDED_6_1_0 },
 					}),
@@ -554,6 +557,9 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				},
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/10 Misprinted Draenic Coin
+						provider = { "i", 122618 },	-- Misprinted Draenic Coin
+					}),
 					i(122340, {	-- Timeworn Heirloom Armor Casing
 						timeline = { ADDED_6_1_0 },
 					}),
@@ -946,6 +952,9 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				},
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/5 Misprinted Draenic Coin
+						provider = { "i", 122618 },	-- Misprinted Draenic Coin
+					}),
 					i(122338, {	-- Ancient Heirloom Armor Casing
 						timeline = { ADDED_6_1_0 },
 					}),
@@ -1215,6 +1224,9 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				},
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/50 Misprinted Draenic Coin
+						provider = { "i", 122618 },	-- Misprinted Draenic Coin
+					}),
 					i(122341, {	-- Timeworn Heirloom Scabbard
 						timeline = { ADDED_6_1_0 },
 					}),
