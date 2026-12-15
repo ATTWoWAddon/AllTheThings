@@ -2497,10 +2497,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				277090,	-- Max Copperpinch <Winter Veil Decor Vendor>
 				277026,	-- T.J. Jinglepocket <Winter Veil Decor Vendor>
 			},
-			coords = {
-				{ 52.8, 77.5, ORGRIMMAR },	-- Max
-				{ 33.7, 67.0, IRONFORGE },	-- T.J.
-			},
 			groups = {
 				i(288044, { cost = { { "i", ENCHANTED_SNOWFLAKE, 20 } } }),	-- Candy Cane Rope Line (DECOR!)
 				i(288042, { cost = { { "i", ENCHANTED_SNOWFLAKE, 20 } } }),	-- Candy Cane Rope Pole (DECOR!)
@@ -2589,6 +2585,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 			groups = HOLIDAY_VENDOR_GROUPS_RED,
 		}),
+		n(277090, {	-- Max Copperpinch <Winter Veil Decor Vendor>
+			coord = { 52.8, 77.5, ORGRIMMAR },
+			timeline = { ADDED_12_1_7 },
+		}),
 		n(13429, {	-- Nardstrum Copperpinch <Smokywood Pastures>
 			coord = { 68.4, 39.8, UNDERCITY },
 			groups = HOLIDAY_VENDOR_GROUPS_GREEN,
@@ -2612,6 +2612,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				-- #endif
 			},
 			groups = HOLIDAY_VENDOR_GROUPS_GREEN,
+		}),
+		n(277026, {	-- T.J. Jinglepocket <Winter Veil Decor Vendor>
+			coord = { 33.7, 67.0, ORGRIMMAR },
+			timeline = { ADDED_12_1_7 },
 		}),
 		n(96304, {	-- Tradurjo Jinglepocket <Smokywood Pastures>
 			coords = {
