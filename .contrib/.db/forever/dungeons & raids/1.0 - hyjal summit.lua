@@ -152,9 +152,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278322),	-- Bearclaw Bracers
 				i(278222),	-- Beastbreaker
 				i(278501),	-- Blackthorne Boots
-				i(278314, {	-- Chain of the Dark Elder
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278314),	-- Chain of the Dark Elder
 				i(278313),	-- Cowl of Winter's Grace
 				i(278542),	-- Dreamsap Wristguards
 				i(278480),	-- Foreststalker Treads
@@ -166,8 +164,10 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278315),	-- Helm of the Unbreakable
 				i(278319),	-- Leggings of the White Summit
 				i(278317),	-- Shroud of Vitality
+				i(278321),	-- Snowdrift Bindings
 				i(278541),	-- Vest of Unshackled Beasts
 				i(278320),	-- Waistband of Ala'ro
+				i(278544),	-- Wildfang Chainmail
 			},
 		}),
 		e(3343, {	-- Tracker Stillwind
@@ -274,8 +274,10 @@ instanceroot(2981, {	-- Hyjal Summit
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
 				i(278443),	-- Leggings of Ancient Council
+				i(279488),	-- Nightsaber Leggings
 				i(278259),	-- Phantom Commander Cloak
 				i(278456),	-- Rootbinder's Boots
+				i(278457),	-- Starsong Circlet
 			},
 		}),
 		e(3348, {	-- Nythus the Dreambound
