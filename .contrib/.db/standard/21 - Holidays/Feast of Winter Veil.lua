@@ -68,34 +68,6 @@ local BAINE_BLOODHOOF_CRITERIA_UID = 12661;
 -- WoWHead doesn't list specific colors on all of the vendors, but if you visit on the opposite faction, they sell both. It's based on the character's faction. Putting this in here in case it's different and we need two separate distinctions.
 local HOLIDAY_VENDOR_GROUPS_GREEN = { i(34261, { timeline = { ADDED_2_3_0 } }) }	-- Pattern: Green Winter Clothes (RECIPE!)
 local HOLIDAY_VENDOR_GROUPS_RED = { i(34319, { timeline = { ADDED_2_3_0 } }) };	-- Pattern: Red Winter Clothes (RECIPE!)
-local ENCHANTED_SNOWFLAKE = 264162;
-local HOLIDAY_VENDOR_DECOR_WINTER = {
-	i(288044, { cost = { { "i", ENCHANTED_SNOWFLAKE, 20 } } }),	-- Candy Cane Rope Line (DECOR!)
-	i(288042, { cost = { { "i", ENCHANTED_SNOWFLAKE, 20 } } }),	-- Candy Cane Rope Pole (DECOR!)
-	iensemble(288629, { cost = { { "i", ENCHANTED_SNOWFLAKE, 40 } } }),	-- Ensemble: Red-and-Greench Sweatsuit
-	i(288499),	-- Festive Red Candle (DECOR!)
-	i(287995),	-- Gift Bow (DECOR!)
-	i(288057, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Gilded Black Gift Box (DECOR!)
-	i(288055, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Gilded Black Wrapped Gift (DECOR!)
-	i(288014),	-- Gilded Red Wrapped Gift (DECOR!)
-	i(288012, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Large Red Winter Veil Gift (DECOR!)
-	i(288003),	-- Large White Winter Veil Gift (DECOR!)
-	i(288000, { cost = { { "i", ENCHANTED_SNOWFLAKE, 40 } } }),	-- Long Strand of Winter Veil Lights (DECOR!)
-	i(288048, { cost = { { "i", ENCHANTED_SNOWFLAKE, 75 } } }),	-- Ornate Winter Sled (DECOR!)
-	i(265635, { cost = { { "i", ENCHANTED_SNOWFLAKE, 40 } } }),	-- Pristine Winter Veil Pine Tree (DECOR!)
-	i(288059, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Purple Gift Bow (DECOR!)
-	i(288007, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Small Candy Cane (DECOR!)
-	i(288010, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Small Green Winter Veil Gift (DECOR!)
-	i(288017, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Small Red Winter Veil Gift (DECOR!)
-	i(288019),	-- Small Green Wrapped Gift (DECOR!)
-	i(265636),	-- Sparsely Decorated Winter Veil Pine Tree (DECOR!)
-	i(265637, { cost = { { "i", ENCHANTED_SNOWFLAKE, 40 } } }),	-- Star-Touched Winter Veil Pine Tree (DECOR!)
-	i(288005),	-- Stitched Winter Veil Stocking (DECOR!)
-	i(287997),	-- Strand of Winter Veil Lights (DECOR!)
-	i(288046, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Stripped Winter Veil Stocking (DECOR!)
-	i(288063, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Winter Veil Mistletoe (DECOR!)
-	i(288050, { cost = { { "i", ENCHANTED_SNOWFLAKE, 20 } } }),	-- Winter Veil Wreath (DECOR!)
-};
 local STOLEN_PRESENT_GROUPS = {
 	-- Battle Pets/Companions
 	i(54436, { timeline = { ADDED_3_3_3 } }),	-- Blue Clockwork Rocket Bot (PET!)
@@ -199,6 +171,7 @@ local STOLEN_PRESENT_GROUPS = {
 	i(219291, { timeline = { ADDED_11_0_7 } }),	-- Puntable Baby Greench (CI!)
 	i(219255, { timeline = { ADDED_11_0_7 } }),	-- Puntable Rotten Little Helper (CI!)
 };
+local ENCHANTED_SNOWFLAKE = 264162;
 
 root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_VEIL_HEADER, {
 	n(ACHIEVEMENTS, {
@@ -2518,6 +2491,45 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				i(234594, { timeline = { ADDED_11_0_7 } }),	-- Festive Red Holiday Vest
 			},
 		}),
+		n_CommonVendorItems({
+			timeline = { ADDED_12_1_7 },
+			crs = {
+				277090,	-- Max Copperpinch <Winter Veil Decor Vendor>
+				277026,	-- T.J. Jinglepocket <Winter Veil Decor Vendor>
+			},
+			coords = {
+				{ 52.8, 77.5, ORGRIMMAR },	-- Max
+				{ 33.7, 67.0, IRONFORGE },	-- T.J.
+			},
+			groups = {
+				i(288044, { cost = { { "i", ENCHANTED_SNOWFLAKE, 20 } } }),	-- Candy Cane Rope Line (DECOR!)
+				i(288042, { cost = { { "i", ENCHANTED_SNOWFLAKE, 20 } } }),	-- Candy Cane Rope Pole (DECOR!)
+				iensemble(288629, { cost = { { "i", ENCHANTED_SNOWFLAKE, 40 } } }),	-- Ensemble: Red-and-Greench Sweatsuit
+				i(288499),	-- Festive Red Candle (DECOR!)
+				i(287995),	-- Gift Bow (DECOR!)
+				i(288057, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Gilded Black Gift Box (DECOR!)
+				i(288055, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Gilded Black Wrapped Gift (DECOR!)
+				i(288014),	-- Gilded Red Wrapped Gift (DECOR!)
+				i(288012, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Large Red Winter Veil Gift (DECOR!)
+				i(288003),	-- Large White Winter Veil Gift (DECOR!)
+				i(288000, { cost = { { "i", ENCHANTED_SNOWFLAKE, 40 } } }),	-- Long Strand of Winter Veil Lights (DECOR!)
+				i(288048, { cost = { { "i", ENCHANTED_SNOWFLAKE, 75 } } }),	-- Ornate Winter Sled (DECOR!)
+				i(265635, { cost = { { "i", ENCHANTED_SNOWFLAKE, 40 } } }),	-- Pristine Winter Veil Pine Tree (DECOR!)
+				i(288059, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Purple Gift Bow (DECOR!)
+				i(288007, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Small Candy Cane (DECOR!)
+				i(288010, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Small Green Winter Veil Gift (DECOR!)
+				i(288017, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Small Red Winter Veil Gift (DECOR!)
+				i(288019),	-- Small Green Wrapped Gift (DECOR!)
+				i(265636),	-- Sparsely Decorated Winter Veil Pine Tree (DECOR!)
+				i(265637, { cost = { { "i", ENCHANTED_SNOWFLAKE, 40 } } }),	-- Star-Touched Winter Veil Pine Tree (DECOR!)
+				i(288005),	-- Stitched Winter Veil Stocking (DECOR!)
+				i(287997),	-- Strand of Winter Veil Lights (DECOR!)
+				i(288046, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Stripped Winter Veil Stocking (DECOR!)
+				i(287058, { cost = { { "i", ENCHANTED_SNOWFLAKE, 25 } } }),	-- Wearable Winter Veil Wreath (COSMETIC!)
+				i(288063, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Winter Veil Mistletoe (DECOR!)
+				i(288050, { cost = { { "i", ENCHANTED_SNOWFLAKE, 20 } } }),	-- Winter Veil Wreath (DECOR!)
+			},
+		}),
 		n(23064, {	-- Eebee Jinglepocket <Smokywood Pastures>
 			coord = { 51.3, 29.7, SHATTRATH_CITY },
 			timeline = { ADDED_2_3_0 },
@@ -2577,11 +2589,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 			groups = HOLIDAY_VENDOR_GROUPS_RED,
 		}),
-		n(277090, {	-- Max Copperpinch <Winter Veil Decor Vendor>
-			coord = { 52.8, 77.5, ORGRIMMAR },
-			timeline = { ADDED_12_1_7 },
-			groups = HOLIDAY_VENDOR_DECOR_WINTER,
-		}),
 		n(13429, {	-- Nardstrum Copperpinch <Smokywood Pastures>
 			coord = { 68.4, 39.8, UNDERCITY },
 			groups = HOLIDAY_VENDOR_GROUPS_GREEN,
@@ -2605,11 +2612,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				-- #endif
 			},
 			groups = HOLIDAY_VENDOR_GROUPS_GREEN,
-		}),
-		n(277026, {	-- T.J. Jinglepocket <Winter Veil Decor Vendor>
-			coord = { 33.7, 67.0, ORGRIMMAR },
-			timeline = { ADDED_12_1_7 },
-			groups = HOLIDAY_VENDOR_DECOR_WINTER,
 		}),
 		n(96304, {	-- Tradurjo Jinglepocket <Smokywood Pastures>
 			coords = {
