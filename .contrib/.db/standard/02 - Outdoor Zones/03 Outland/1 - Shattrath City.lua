@@ -763,12 +763,24 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					timeline = { CREATED_7_0_3, ADDED_7_1_5 },
 					requireSkill = BLACKSMITHING,
 					groups = {
+						objective(1, {	-- 0/1 Cardinal Sky Core
+							provider = { "i", 142272 },	-- Cardinal Sky Core
+							coord = { 69.6, 70.2, TEROKKAR_FOREST },
+							cr = 115661,	-- Kal'okkar
+						}),
+						objective(2, {	-- 0/1 Cardinal Storm Core
+							provider = { "i", 142271 },	-- Cardinal Storm Core
+							coord = { 30.2, 68.6, NAGRAND },
+							cr = 115655,	-- Ohme
+						}),
+						objective(3, {	-- 0/1 Cardinal Wind Core
+							provider = { "i", 142270 },	-- Cardinal Wind Core
+							coord = { 67.8, 73.2, BLADES_EDGE_MOUNTAINS },
+							cr = 115644,	-- Scalewing Queen
+						}),
 						i(142279),	-- Plans: Windforged Rapier (RECIPE!)
 						i(142283),	-- Plans: Skyforged Great Axe (RECIPE!)
 						i(142282),	-- Plans: Stormforged Axe (RECIPE!)
-						i(142272),	-- Cardinal Sky Core (QI!)
-						i(142271),	-- Cardinal Storm Core (QI!)
-						i(142270),	-- Cardinal Wind Core (QI!)
 					},
 				}),
 				applyclassicphase(TBC_PHASE_FIVE, q(11481, {	-- Crisis at the Sunwell
@@ -881,6 +893,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 19485,	-- Magister Falris
 					coord = { 47.0, 83.5, SHATTRATH_CITY },
 					timeline = { REMOVED_2_4_0 },
+					qi = 28287,	-- Vial of Sedative Serum (PQI!)
 				}),
 				applyclassicphase(TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO_B, q(11514, {	-- Maintaining the Sunwell Portal
 					sourceQuest = 11534,	-- Report to Nasuun
