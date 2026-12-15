@@ -1350,7 +1350,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 						coord = { 72.4, 69.9, STORMSONG_VALLEY },
 						groups = {
 							objective(2, {	-- 0/1 Tranquilizing Dart
-								provider = { "i", 230210 },	-- Tranquilizing Dart
+								providers = {
+									{ "i", 230210 },	-- Tranquilizing Dart
+									{ "o", 475164 },	-- Ve'nari's Package
+								},
+								coord = { 72.5, 69.8, STORMSONG_VALLEY },
 							}),
 							objective(3, {	-- 0/5 Hive Guardian tranquilized or slain
 								providers = {
@@ -1361,10 +1365,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 									{ 74.2, 69.6, STORMSONG_VALLEY },
 									{ 74.4, 70.4, STORMSONG_VALLEY },
 								},
-							}),
-							o(475164, {	-- Ve'nari's Package
-								coord = { 72.5, 69.8, STORMSONG_VALLEY },
-								groups = { i(230210) },	-- Tranquilizing Dart (PQI!)
 							}),
 						},
 					}),
@@ -1377,11 +1377,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 						coord = { 72.6, 65.8, STORMSONG_VALLEY },
 						groups = {
 							objective(2, {	-- 0/1 Anima Vacuum
-								provider = { "i", 229424 },	-- Anima Vacuum
-							}),
-							o(475213, {	-- Ve'nari's Package
+								providers = {
+									{ "i", 229424 },	-- Anima Vacuum
+									{ "o", 475213 },	-- Ve'nari's Package
+								},
 								coord = { 72.7, 65.8, STORMSONG_VALLEY },
-								groups = { i(229424) },	-- Anima Vacuum (PQI!)
 							}),
 						},
 					}),
@@ -1425,11 +1425,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 						coord = { 48.4, 61.2, KARESH },
 						groups = {
 							objective(1, {	-- 0/1 Honey
-								provider = { "i", 230732 },	-- Honey
-							}),
-							o(475250, {	-- Honey Pot
+								providers = {
+									{ "i", 230732 },	-- Honey
+									{ "o", 475250 },	-- Honey Pot
+								},
 								coord = { 48.4, 61.2, KARESH },
-								groups = { i(230732) },	-- Honey (PQI!)
 							}),
 						},
 					}),

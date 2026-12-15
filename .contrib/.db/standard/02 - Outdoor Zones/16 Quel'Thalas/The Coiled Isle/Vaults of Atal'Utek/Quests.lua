@@ -143,10 +143,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 					coord = { 42.2, 14.6, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 				}),
 				objective(9, {	-- 0/1 Noxious Corrosive Coin
-					provider = { "i", 278472 },	-- Noxious Corrosive Coin
-				}),
-				o(675629, {	-- Broken Urn
-					i(278472),	-- Noxious Corrosive Coin
+					providers = {
+						{ "i", 278472 },	-- Noxious Corrosive Coin
+						{ "o", 675629 },	-- Broken Urn
+					},
 				}),
 			},
 		}),

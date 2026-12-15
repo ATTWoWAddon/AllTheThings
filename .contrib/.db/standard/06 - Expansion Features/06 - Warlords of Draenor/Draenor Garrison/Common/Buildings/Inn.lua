@@ -1284,15 +1284,15 @@ root(ROOTS.ExpansionFeatures,
 							maps = { 574, 575, 576 },	-- Shadowmoon Burial Grounds
 							groups = {
 								objective(1, {	-- 0/1 Void-Gate Key
-									provider = { "i", 118651 },	-- Void-Gate Key
+									providers = {
+										{ "i", 118651 },	-- Void-Gate Key
+										{ "o", 237482 },	-- Void-Gate Key
+									},
 								}),
 								objective(2, {	-- 0/1 Ner'zhul slain
 									provider = { "n", 76407 },	-- Ner'zhul
 								}),
 								i(118936),	-- Manual of Void-Calling
-								o(237482, {	-- Void-Gate Key
-									i(118651),	-- Void-Gate Key
-								}),
 							},
 						}),
 						q(37153, {	-- Time-Lost Vikings
@@ -1352,15 +1352,15 @@ root(ROOTS.ExpansionFeatures,
 							repeatable = true,
 							groups = {
 								objective(1, {	-- 0/1 Void-Gate Key
-									provider = { "i", 118651 },	-- Void-Gate Key
+									providers = {
+										{ "i", 118651 },	-- Void-Gate Key
+										{ "o", 237482 },	-- Void-Gate Key
+									},
 								}),
 								objective(2, {	-- 0/1 Ner'zhul slain
 									provider = { "n", 76407 },	-- Ner'zhul
 								}),
 								i(119036),	-- Box of Storied Treasures
-								o(237482, {	-- Void-Gate Key
-									i(118651),	-- Void-Gate Key
-								}),
 							},
 						}),
 					}),

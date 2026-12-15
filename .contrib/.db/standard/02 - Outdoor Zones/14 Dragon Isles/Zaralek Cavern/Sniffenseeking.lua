@@ -306,14 +306,14 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						coord = { 54.6, 49.5, ZARALEK_CAVERN },
 						groups = {
 							objective(1, {	-- 0/1 Glowing Key
-								provider = { "i", 205969 },	-- Glowing Key
+								providers = {
+									{ "i", 205969 },	-- Glowing Key
+									{ "o", 402578 },	-- Glowing Key
+								},
 							}),
 							objective(2, {	-- 0/1 Treasure Chest unlocked
 								provider = { "o", 402595 },	-- Treasure Chest unlocked
 								coord = { 54.8, 48.9, ZARALEK_CAVERN },
-							}),
-							o(402578, {	-- Glowing Key
-								i(205969),	-- Glowing Key
 							}),
 						},
 					}),

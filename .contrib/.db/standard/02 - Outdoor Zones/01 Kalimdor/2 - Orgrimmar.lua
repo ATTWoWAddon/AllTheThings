@@ -1071,12 +1071,12 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/8 Prickly Pear Fruit
-						provider = { "i", 57766 },	-- Prickly Pear Fruit
+						providers = {
+							{ "i", 57766 },	-- Prickly Pear Fruit
+							{ "o", 203969 },	-- Prickly Pear Fruit
+						},
 					}),
 					COOKING_AWARD,
-					o(203969, {	-- Prickly Pear Fruit
-						i(57766),	-- Prickly Pear Fruit
-					}),
 				},
 			}),
 			q(26543, {	-- Clammy Hands

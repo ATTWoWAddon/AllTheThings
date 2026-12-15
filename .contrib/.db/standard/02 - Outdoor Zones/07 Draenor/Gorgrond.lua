@@ -1605,10 +1605,10 @@ maproot(DRAENOR, GORGROND, {
 							provider = { "n", 81213 },	-- Corporal Thukmar
 						}),
 						objective(2, {	-- 0/1 Thukmar's Intel
-							provider = { "i", 113629 },	-- Thukmar's Intel
-						}),
-						o(233594, {	-- Thukmar's Research
-							i(113629),	-- Thukmar's Intel
+							providers = {
+								{ "i", 113629 },	-- Thukmar's Intel
+								{ "o", 233594 },	-- Thukmar's Research
+							},
 						}),
 					},
 				}),

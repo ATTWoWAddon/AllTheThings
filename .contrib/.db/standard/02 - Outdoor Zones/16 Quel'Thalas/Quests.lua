@@ -1179,7 +1179,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						coord = { 31.2, 91.4, MAP.MIDNIGHT.EVERSONG_WOODS },
 						groups = {
 							objective(2, {	-- 0/1 Crown of the High King
-								provider = { "i", 251904 },	-- Crown of the High King
+								providers = {
+									{ "i", 251904 },	-- Crown of the High King
+									{ "o", 573743 },	-- Crown of the High King
+								},
+								coord = { 30.2, 90.8, MAP.MIDNIGHT.EVERSONG_WOODS },
 							}),
 							objective(3, {	-- 0/1 Anasterian's Book of Law
 								provider = { "i", 251899 },	-- Anasterian's Book of Law
