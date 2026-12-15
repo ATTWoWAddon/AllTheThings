@@ -1056,6 +1056,7 @@ MobileDB.GameObject = {
 	[174563] = true,	-- Relic Coffer
 	[175356] = true,	-- Gauntlet Gate
 	[175404] = true,	-- Rich Thorium Vein
+	[176151] = true,	-- Musty Tome (decoys for q:5154, loot Ruined Tome)
 	[176208] = true,	-- Horgus' Skull (q:27387)
 	[176209] = true,	-- Shattered Sword of Marduk (q:27387)
 	[176224] = true,	-- Supply Crate (Stratholme)
