@@ -2405,8 +2405,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				{ 33.9, 68.1, IRONFORGE },
 				{ 52.9, 77.4, ORGRIMMAR },
 			},
-			timeline = { CREATED_8_3_0, ADDED_9_0_1 },
-			groups = { i(174865) },	-- A Tiny Winter Hat (Pepe!)
+			timeline = { ADDED_9_0_1 },
+			groups = {
+				i(174865),	-- A Tiny Winter Hat (Pepe!)
+				i(288769, { timeline = { ADDED_12_1_7 } }),	-- Greatfeather Pepe (DECOR!)
+			},
 		}),
 		o(187236, {	-- Winter Veil Gift
 			coords = {
