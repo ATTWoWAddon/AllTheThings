@@ -1250,6 +1250,11 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 39178,	-- Driz Plunkbow
 				coord = { 52.3, 28.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/10 Blisterpaw Hyenas Harvested
+						provider = { "i", 52715 },	-- Butcherbot Control Gizmo
+					}),
+				},
 			}),
 			q(25021, {	-- Blood to Thrive
 				qg = 38927,	-- Mazoga
@@ -1321,6 +1326,11 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 39178,	-- Driz Plunkbow
 				coord = { 52.3, 28.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/10 Glasshide Basilisks Harvested
+						provider = { "i", 52715 },	-- Butcherbot Control Gizmo
+					}),
+				},
 			}),
 			{
 				allianceQuestData = q(4508, {	-- Calm Before the Storm (1/2) [A]
@@ -1804,6 +1814,9 @@ maproot(KALIMDOR, TANARIS, {
 				races = HORDE_ONLY,
 				lvl = 120,
 				groups = {
+					objective(1, {	-- 0/1 Speak with Gallywix
+						provider = { "n", 136683 },	-- Trade Prince Gallywix
+					}),
 					i(165845),	-- Feathers (PET!)
 				},
 			}),
@@ -2033,6 +2046,7 @@ maproot(KALIMDOR, TANARIS, {
 				timeline = { REMOVED_4_0_3 },
 				maps = { UNGORO_CRATER },
 				lvl = 47,
+				qi = 11162,	-- Linken's Superior Sword (PQI!)
 			}),
 			q(25054, {	-- Lootin' Plunder
 				sourceQuest = 25050,	-- Rocket Rescue (A)
@@ -2295,6 +2309,10 @@ maproot(KALIMDOR, TANARIS, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/40 Southsea Blockader slain
+						provider = { "n", 40583 },	-- Southsea Blockader
+						coord = { 62.4, 29.4, TANARIS },
+					}),
 					i(56859),	-- Nasmira's Soup Stirrer
 					i(56860),	-- Dud Bomb
 					i(56861),	-- Salvaged Steamwheedle Helm
@@ -2311,6 +2329,10 @@ maproot(KALIMDOR, TANARIS, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/40 Southsea Blockader slain
+						provider = { "n", 40583 },	-- Southsea Blockader
+						coord = { 62.4, 29.4, TANARIS },
+					}),
 					i(56863),	-- Nasmira's Soup Stirrer
 					i(56864),	-- Dud Bomb
 					i(56865),	-- Salvaged Steamwheedle Helm
@@ -2341,7 +2363,7 @@ maproot(KALIMDOR, TANARIS, {
 				coord = { 41.8, 57.4, TANARIS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(52047) },	-- Sandscraper's Scarab (QI!)
+				qi = 52047,	-- Sandscraper's Scarab (PQI!)
 			}),
 			q(25091, {	-- Sandsorrow Watch
 				sourceQuest = 25115,	-- Blisterpaw Butchery
@@ -2372,6 +2394,11 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 39178,	-- Driz Plunkbow
 				coord = { 52.3, 28.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/12 Fire Rocs Harvested
+						provider = { "i", 52715 },	-- Butcherbot Control Gizmo
+					}),
+				},
 			}),
 			q(3520, {	-- Screecher Spirits
 				qg = 8579,	-- Yeh'kinya
@@ -2473,6 +2500,17 @@ maproot(KALIMDOR, TANARIS, {
 				requireSkill = ENGINEERING,
 				learnedAt = 200,
 				lvl = 30,
+				groups = {
+					objective(1, {	-- 0/20 Big Iron Bomb
+						provider = { "i", 4394 },	-- Big Iron Bomb
+					}),
+					objective(2, {	-- 0/20 Solid Dynamite
+						provider = { "i", 10507 },	-- Solid Dynamite
+					}),
+					objective(3, {	-- 0/5 Explosive Sheep
+						provider = { "i", 4384 },	-- Explosive Sheep
+					}),
+				},
 			}),
 			q(379, {	-- Slake That Thirst
 				sourceQuest = 243,	-- Into the Field
@@ -2708,6 +2746,7 @@ maproot(KALIMDOR, TANARIS, {
 				coord = { 37.8, 84.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 52470,	-- The Grand Tablet (PQI!)
 				groups = {
 					i(56897),	-- Hieroglyphic Helm
 					i(56898),	-- Translation Boots
@@ -2722,6 +2761,7 @@ maproot(KALIMDOR, TANARIS, {
 				coord = { 37.8, 84.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 52470,	-- The Grand Tablet (PQI!)
 				groups = {
 					i(56900),	-- Hieroglyphic Helm
 					i(56901),	-- Translation Boots
@@ -3042,7 +3082,12 @@ maproot(KALIMDOR, TANARIS, {
 				coord = { 44.5, 52.6, TANARIS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(52038) },	-- Refurbished Ogre Suit (QI!)
+				groups = {
+					objective(1, {	-- 0/10 "Signatures" Obtained
+						provider = { "i", 52038 },	-- Refurbished Ogre Suit
+					}),
+					i(52038),	-- Refurbished Ogre Suit (QI!)
+				},
 			}),
 			q(2875, {	-- WANTED: Andre Firebeard
 				providers = {

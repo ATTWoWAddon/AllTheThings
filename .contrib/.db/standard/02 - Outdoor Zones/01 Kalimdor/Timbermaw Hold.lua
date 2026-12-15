@@ -140,6 +140,18 @@ maproot(KALIMDOR, {
 					timeline = { REMOVED_4_0_3 },
 					lvl = 45,
 					groups = {
+						objective(1, {	-- 0/6 Deadwood Den Watcher slain
+							provider = { "n", 7156 },	-- Deadwood Den Watcher
+							coord = { 62.0, 12.0, FELWOOD },
+						}),
+						objective(2, {	-- 0/6 Deadwood Avenger slain
+							provider = { "n", 7157 },	-- Deadwood Avenger
+							coord = { 62.0, 12.0, FELWOOD },
+						}),
+						objective(3, {	-- 0/6 Deadwood Shaman slain
+							provider = { "n", 7158 },	-- Deadwood Shaman
+							coord = { 61.4, 9.4, FELWOOD },
+						}),
 						i(21317),	-- Helm of the Pathfinder
 						i(21316),	-- Leggings of the Ursa
 					},
@@ -161,6 +173,7 @@ maproot(KALIMDOR, {
 					minReputation = { FACTION_TIMBERMAW_HOLD, NEUTRAL },
 					timeline = { ADDED_4_0_3 },
 					isBreadcrumb = true,
+					qi = 64446,	-- Salfa's Basket (PQI!)
 				}),
 				q(28366, {	-- Disarming Bears
 					sourceQuest = 28392,	-- The Timbermaw Tribe

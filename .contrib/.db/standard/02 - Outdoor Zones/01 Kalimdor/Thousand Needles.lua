@@ -371,7 +371,11 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				qg = 41060,	-- Ajamon Ghostcaller
 				coord = { 96.8, 72.5, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
-				groups = { i(55226) },	-- Creature Carcass (QI!)
+				groups = {
+					objective(1, {	-- 0/10 Creature Carcass
+						provider = { "i", 55226 },	-- Creature Carcass
+					}),
+				},
 			}),
 			q(25542, {	-- Circle the Wagons... er, Boats [A]
 				sourceQuest = 25532,	-- Pirate Accuracy Increasing [A]
@@ -383,6 +387,9 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/15 Rowboats sunk
+						provider = { "n", 40707 },	-- Southsea Rowboat
+					}),
 					i(63550),	-- Speedbarge Leggings
 					i(63551),	-- Smooching Gloves
 					i(63552),	-- Pirate Sinker's Bracers
@@ -401,6 +408,11 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				sym = {{"select","questID",25542},{"pop"}},
+				groups = {
+					objective(1, {	-- 0/15 Rowboats sunk
+						provider = { "n", 40707 },	-- Southsea Rowboat
+					}),
+				},
 			}),
 			-- #ENDIF
 			q(25543, {	-- Circle the Wagons... er, Boats [H]
@@ -413,6 +425,9 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/15 Rowboats sunk
+						provider = { "n", 40707 },	-- Southsea Rowboat
+					}),
 					i(63554),	-- Speedbarge Leggings
 					i(63555),	-- Pirate Sinker's Gloves
 					i(63556),	-- Bear Hug Bracers
@@ -431,6 +446,11 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				sym = {{"select","questID",25543},{"pop"}},
+				groups = {
+					objective(1, {	-- 0/15 Rowboats sunk
+						provider = { "n", 40707 },	-- Southsea Rowboat
+					}),
+				},
 			}),
 			-- #ENDIF
 			q(28139, {	-- Codemaster's Code
@@ -512,7 +532,12 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 91.4, 57.8, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
-				groups = { i(56011) },	-- Oil Drilling Rig (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Oil Drilling Rig defended
+						provider = { "i", 56011 },	-- Oil Drilling Rig
+					}),
+					i(56011),	-- Oil Drilling Rig (QI!)
+				},
 			}),
 			q(25799, {	-- Defend the Drill [H]
 				sourceQuest = 25791,	-- Back to Riznek
@@ -520,7 +545,12 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 88.5, 54.8, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(56011) },	-- Oil Drilling Rig (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Oil Drilling Rig defended
+						provider = { "i", 56011 },	-- Oil Drilling Rig
+					}),
+					i(56011),	-- Oil Drilling Rig (QI!)
+				},
 			}),
 			q(25825, {	-- Deliver the Goods [A]
 				sourceQuest = 25813,	-- Go Blow that Horn [A]
@@ -528,6 +558,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 91.4, 57.8, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 56037,	-- Barrel of Oil (PQI!)
 				groups = {
 					i(63611),	-- Send-Off Belt
 					i(63612),	-- Speedbarge Bailer
@@ -540,6 +571,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 88.5, 54.8, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 56037,	-- Barrel of Oil (PQI!)
 				groups = {
 					i(63614),	-- Send-Off Belt
 					i(63615),	-- Speedbarge Bailer
@@ -561,6 +593,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 75.9, 74.6, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 54644,	-- List of Parts (PQI!)
 			}),
 			q(25505, {	-- Do Me a Favor? [H]
 				sourceQuest = 25489,	-- Two if By Boat
@@ -568,6 +601,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 75.9, 74.7, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 54644,	-- List of Parts (PQI!)
 			}),
 			q(25515, {	-- Down in the Deeps [A]
 				sourceQuest = 25504,	-- Do Me a Favor? [A]
@@ -687,6 +721,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 91.4, 57.8, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 56006,	-- Pallet of "Gold" (PQI!)
 			}),
 			q(25779, {	-- Fake Gold for Black Gold [H]
 				sourceQuest = 25775,	-- Fool's Gold [H]
@@ -694,6 +729,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 88.5, 54.8, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 56006,	-- Pallet of "Gold" (PQI!)
 			}),
 			q(5361, {	-- Family Tree
 				qg = 10537,	-- Cliffwatcher Longhorn
@@ -853,7 +889,11 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 88.5, 54.8, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(55807) },	-- Alliance's Proposal (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Alliance's Proposal
+						provider = { "i", 55807 },	-- Alliance's Proposal
+					}),
+				},
 			}),
 			q(1120, {	-- Get the Gnomes Drunk
 				sourceQuest = 1119,	-- Zanzil's Mixture and a Fool's Stout
@@ -894,6 +934,11 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 91.4, 57.8, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Horde's Proposal
+						provider = { "i", 55808 },	-- Horde's Proposal
+					}),
+				},
 			}),
 			q(25813, {	-- Go Blow that Horn [A]
 				sourceQuests = {
@@ -1483,6 +1528,15 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 76.5, 73.6, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Get a boat from Mazzer
+						provider = { "n", 40726 },	-- Mazzer Stripscrew
+						coord = { 78.8, 75.6, THOUSAND_NEEDLES },
+					}),
+					objective(2, {	-- 0/15 Fires extinguished
+						provider = { "o", 203009 },	-- Pirate Accuracy Increasing Fire
+					}),
+				},
 			}),
 			q(25533, {	-- Pirate Accuracy Increasing [H]
 				sourceQuests = {
@@ -1494,6 +1548,15 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 77.1, 74.4, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Get boat from Griznak
+						provider = { "n", 40727 },	-- Griznak <Race Vendor>
+						coord = { 78.2, 73.6, THOUSAND_NEEDLES },
+					}),
+					objective(2, {	-- 0/15 Fires extinguished
+						provider = { "o", 203009 },	-- Pirate Accuracy Increasing Fire
+					}),
+				},
 			}),
 			q(4966, {	-- Protect Kanati Greycloud
 				sourceQuest = 4881,	-- Assassination Plot
@@ -1708,6 +1771,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 78.1, 73.1, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 62913,	-- I-Scream Cryocannon (PQI!)
 			}),
 			q(28042, {	-- Special Delivery for Brivelthwerp [H]
 				sourceQuest = 25543,	-- Circle the Wagons... er, Boats [H]
@@ -1715,6 +1779,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 78.2, 73.6, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 62913,	-- I-Scream Cryocannon (PQI!)
 			}),
 			q(28160, {	-- Spread the Word [A]
 				sourceQuest = 28159,	-- The Doomstone
@@ -2128,7 +2193,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 43.3, 43.4, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
-				groups = { i(60959) },	-- The Rattle of Bones (QI!)
+				qi = 60959,	-- The Rattle of Bones (PQI!)
 			}),
 			q(27317, {	-- The Rattle of Bones [H]
 				sourceQuests = {
@@ -2139,7 +2204,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 43.4, 43.4, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(60959) },	-- The Rattle of Bones (QI!)
+				qi = 60959,	-- The Rattle of Bones (PQI!)
 			}),
 			q(1115, {	-- The Rumormonger
 				qg = 4452,	-- Kravel Koalbeard
@@ -2191,6 +2256,14 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				coord = { 12.8, 34.0, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
 				groups = {
+					objective(1, {	-- 0/1 Get a flight from Heartrazor
+						provider = { "n", 47503 },	-- Heartrazor
+						coord = { 12.8, 34.0, THOUSAND_NEEDLES },
+					}),
+					objective(2, {	-- 0/1 Twilight Skymaster Richtofen dealt with
+						provider = { "n", 47510 },	-- Twilight Skymaster Richtofen
+						coord = { 19.4, 48.6, THOUSAND_NEEDLES },
+					}),
 					i(63652),	-- Prideling Down Leggings
 					i(63653),	-- Heartrazor's Gift
 					i(63654),	-- Skymaster's Pants
