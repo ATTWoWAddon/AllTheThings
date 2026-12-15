@@ -639,6 +639,11 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				timeline = { REMOVED_4_0_3 },
 				classes = { ROGUE },
 				lvl = 24,
+				groups = {
+					objective(1, {	-- 0/1 Rite of Cunning
+						provider = { "i", 17125 },	-- Seal of Ravenholdt
+					}),
+				},
 			}),
 			q(1713, {	-- The Summoning
 				sourceQuest = 1712,	-- Cyclonian
