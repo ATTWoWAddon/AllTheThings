@@ -5,6 +5,7 @@ instanceroot(3001, {	-- The Shaper's Terrace
 	-- Blizzard lists it for levels 58-60.
 	--lore = "",
 	icon = 409547,
+	mapID = MAP.THE_SHAPERS_TERRACE,
 	zoneTextAreaID = 16667,	-- The Shaper's Terrace
 	coord = { 48.2, 6.0, MAP.UNGORO_CRATER },
 	timeline = { TIMELINE.ADDED_1_60_1 },
