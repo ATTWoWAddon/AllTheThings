@@ -586,7 +586,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96957, {	-- Bone Sweet Bone
-				qg = 267113,	-- Marrosis
+				sourceQuest = 96939,	-- The Balance of Life and Death
+				qg = 267113,	-- Marrosis <Wild God>
 				coord = { 27.0, 50.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
@@ -1265,7 +1266,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1),	-- 0/1 Solstice found
-					objective(2),	-- 0/1 Whisperfur found
+					objective(2, {	-- 0/1 Whisperfur found
+						provider = { "n", 255771 },	-- Whisperfur <Wild Demikitten>
+						coord = { 27.1, 62.0, MAP.MOUNT_HYJAL },
+					}),
 					objective(3, {	-- 0/1 Brie found
 						provider = { "n", 255773 },	-- Brie <Wild Demikitten>
 						coord = { 41.9, 36.8, MAP.MOUNT_HYJAL },
@@ -1542,7 +1546,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(93617, {	-- Prey and Predator
-				qg = 255693,	-- Kala'th
+				sourceQuest = 96978,	-- Violent Venison
+				qg = 255693,	-- Kala'th <Wild Demigod>
 				coord = { 28.6, 43.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
@@ -1866,7 +1871,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(92317, {	-- Stolen Life
 				sourceQuest = 96939,	-- The Balance of Life and Death
-				qg = 267113,	-- Marrosis
+				qg = 267113,	-- Marrosis <Wild God>
 				coord = { 27.0, 50.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
