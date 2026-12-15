@@ -4969,9 +4969,11 @@ q(95380,{awp=16001,coords={
 [2482]={{48.2,85.8}}},lvl=54,qgs={257753},sourceQuests={95317},g={
 qo(1,{crs={243509},providers={{"i",273008}}})}}),
 q(96622,{awp=16001,coords={
-[2482]={{13,52.8}}},lvl=54,qgs={244512},r=1,g={
-qo(1),
-qo(2),
+[2482]={{13,52.8}}},lvl=54,qgs={244512},r=1,sourceQuests={96616},g={
+qo(1,{coords={
+[2482]={{12.8,53.7}}},providers={{"n",265862}}}),
+qo(2,{coords={
+[2482]={{11.8,48.6}}},providers={{"n",265895}}}),
 r(1244436,{itemID=255729,learnedAt=275,requireSkill=129,skillID=2942})}}),
 q(96322,{awp=16001,coords={
 [2482]={{49.4,77.2}}},lvl=54,qgs={263757},sourceQuests={96255},g={

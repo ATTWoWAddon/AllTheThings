@@ -146,14 +146,21 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96622, {	-- A Rest Without Pain
+				sourceQuest = 96616,	-- Herbs for the Bruised and Weary
 				qg = 244512,	-- Ortak Lomgok
 				coord = { 13.0, 52.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Poultice Delivered to Enho
-					objective(2),	-- 0/1 Poultice Delivered to Maruke
+					objective(1, {	-- 0/1 Poultice Delivered to Enho
+						provider = { "n", 265862 },	-- Enho Runehoof
+						coord = { 12.8, 53.7, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Poultice Delivered to Maruke
+						provider = { "n", 265895 },	-- Maruke
+						coord = { 11.8, 48.6, MAP.MOUNT_HYJAL },
+					}),
 					i(255729),	-- Manual: Major Healing Potion
 				},
 			}),
