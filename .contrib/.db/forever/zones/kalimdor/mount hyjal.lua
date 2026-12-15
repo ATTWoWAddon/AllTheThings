@@ -1063,6 +1063,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(92446, {	-- Head Scratcher
+				sourceQuest = 92609,	-- Feathers in Flight [H]
 				qg = 244511,	-- Zet'gan
 				qi = 251780,	-- Rabbit Carcass (PQI!)
 				coord = { 14.0, 54.8, MAP.MOUNT_HYJAL },
