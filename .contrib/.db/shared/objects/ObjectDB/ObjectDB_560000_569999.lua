@@ -1154,6 +1154,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "葡萄酒商的黃金",
 		},
 	},
+[569209] = {
+		readable = "Candy Cane Gift Dispenser",
+		model = 5154235,
+		text = {
+			en = "Candy Cane Gift Dispenser",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [569408] = {
 		readable = "Coldwind Lumber",
 		model = 6922313,
