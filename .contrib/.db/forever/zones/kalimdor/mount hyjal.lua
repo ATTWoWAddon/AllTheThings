@@ -747,7 +747,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(93584, {	-- Cult Closure
-				qg = 254915,	-- Thisalee Crow
+				qg = 254915,	-- Thisalee Crow <Druid of the Talon>
 				coord = { 69.0, 49.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
@@ -1341,7 +1341,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96303, {	-- Memory Mist
-				qg = 254915,	-- Thisalee Crow
+				sourceQuest = 93584,	-- Cult Closure
+				qg = 254915,	-- Thisalee Crow <Druid of the Talon>
 				qi = 273857,	-- Enchanted Branch (PQI!)
 				coord = { 69.0, 49.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
