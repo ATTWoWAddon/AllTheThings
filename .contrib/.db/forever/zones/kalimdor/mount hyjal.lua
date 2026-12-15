@@ -1648,6 +1648,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				coord = { 68.4, 46.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
+				groups = {
+					objective(1, {	-- Nordrassil's deep roots examined
+						coord = { 74.4, 36.5, MAP.MOUNT_HYJAL },
+					}),
+				},
 			}),
 			q(91754, {	-- Rub Some Dirt In It
 				qg = 248367,	-- Hyacinth
