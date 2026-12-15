@@ -1453,6 +1453,12 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Deiza Plaguehorn
+								provider = { "n", 66512 },	-- Deiza Plaguehorn <Master Pet Tamer>
+								coord = { 67.0, 52.4, EASTERN_PLAGUELANDS },
+							}),
+						},
 					}),
 				},
 			}),
@@ -2730,6 +2736,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				},
 				timeline = { REMOVED_4_0_3 },
 				lvl = 50,
+				qi = 15328,	-- Joseph's Key (PQI!)
 				groups = {
 					i(15855),	-- Ring of Protection
 					i(15856),	-- Archlight Talisman
@@ -2745,6 +2752,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				},
 				coord = { 32.4, 83.5, EASTERN_PLAGUELANDS },
 				timeline = { ADDED_4_0_3 },
+				qi = 15328,	-- Joseph's Key (PQI!)
 				groups = {
 					i(62961),	-- Redpath Bracers
 					i(62960),	-- Brightening Wand

@@ -98,6 +98,12 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Eric Davidson
+								provider = { "n", 65655 },	-- Eric Davidson <Master Pet Tamer>
+								coord = { 19.8, 44.8, DUSKWOOD },
+							}),
+						},
 					}),
 				},
 			}),
@@ -224,6 +230,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 20,
+				qi = 7297,	-- Morbent's Bane (PQI!)
 				groups = {
 					i(7297),	-- Morbent's Bane
 				},

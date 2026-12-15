@@ -56,6 +56,10 @@ maproot(EASTERN_KINGDOMS, DEADWIND_PASS, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						isDaily = true,
 						groups = {
+							objective(1, {	-- 0/1 Defeat Lydia Accoste
+								provider = { "n", 66522 },	-- Lydia Accoste <Grand Master Pet Tamer>
+								coord = { 40.2, 76.4, DEADWIND_PASS },
+							}),
 							i(89125),	-- Sack of Pet Supplies
 						},
 					}),
@@ -118,8 +122,8 @@ maproot(EASTERN_KINGDOMS, DEADWIND_PASS, {
 				coord = { 39.1, 73.7, 45 },
 				timeline = { ADDED_7_0_3 },
 				lvl = 110,
+				qi = 141355,	-- Waterlogged Tome (PQI!)
 				groups = {
-					i(141355),	-- Waterlogged Tome (QI!)
 					crit(33145, {	-- Waterlogged Tome
 						achievementID = 11240,	-- Harbinger
 					}),
