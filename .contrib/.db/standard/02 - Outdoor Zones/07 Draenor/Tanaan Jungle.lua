@@ -658,7 +658,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				coord = { 59.8, 47.5, TANAAN_JUNGLE },
 				races = HORDE_ONLY,
 				groups = {
-					objective(1, {	-- 0/1 Suggested players: 3
+					objective(1, {	-- G-X3 Telemetry Beacon
 						provider = { "o", 241443 },	-- G-X3 Telemetry Beacon
 						coord = { 52.8, 27.4, TANAAN_JUNGLE },
 					}),
@@ -798,7 +798,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				coord = { 58.1, 58.5, TANAAN_JUNGLE },
 				races = ALLIANCE_ONLY,
 				groups = {
-					objective(1, {	-- 0/1 Suggested players: 3
+					objective(1, {	-- Pentangulate-o-tron 2000
 						provider = { "o", 241444 },	-- Pentangulate-o-tron 2000
 						coord = { 59.7, 26.7, TANAAN_JUNGLE },
 					}),

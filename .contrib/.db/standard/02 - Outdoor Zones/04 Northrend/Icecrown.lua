@@ -2621,9 +2621,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "n", 32162 },	-- Grimkor the Wicked
 							coord = { 45.4, 46.2, ICECROWN },
 						}),
-						objective(2, {	-- 0/1 Suggested players: 5
-							provider = { "i", 44186 },	-- Rune of Distortion
-						}),
 					},
 				}),
 				q(13312, {	-- The Ironwall Rampart (H)
@@ -2635,9 +2632,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						objective(1, {	-- 0/1 Grimkor the Wicked slain
 							provider = { "n", 32162 },	-- Grimkor the Wicked
 							coord = { 45.4, 46.2, ICECROWN },
-						}),
-						objective(2, {	-- 0/1 Suggested players: 5
-							provider = { "i", 44186 },	-- Rune of Distortion
 						}),
 					},
 				}),
