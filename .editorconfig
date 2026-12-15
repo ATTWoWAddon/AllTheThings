@@ -93,6 +93,16 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
+# Python source files
+[*.py]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
 # Regular expression files. Preserve pattern whitespace.
 [*.regex]
 charset = utf-8
@@ -367,16 +377,6 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# GitHub automation scripts
-[/.github/scripts/*.py]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
 # Preserve native third-party and generated C# sources
 [**/{MiniJSON.cs,*.Designer.cs}]
 charset = utf-8-bom
@@ -396,27 +396,8 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# DB sync tooling
-[/.contrib/db-sync/*.py]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-[/.contrib/.tools/Localization/{*.py,requirements.txt}]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# Harvester source files
-[/.contrib/Harvesters/{Database Harvester,Exploration Mapping}/*.py]
+# Localization tool dependencies
+[/.contrib/.tools/Localization/requirements.txt]
 charset = utf-8
 end_of_line = lf
 indent_style = space
@@ -430,16 +411,6 @@ insert_final_newline = true
 charset = utf-8
 end_of_line = lf
 indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# Database developer tools
-[/.contrib/.db/{*.py,**/*.py}]
-charset = utf-8
-end_of_line = lf
-indent_style = space
 indent_size = 4
 tab_width = 4
 trim_trailing_whitespace = true

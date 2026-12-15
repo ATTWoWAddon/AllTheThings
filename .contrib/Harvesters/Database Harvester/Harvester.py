@@ -529,7 +529,7 @@ def create_missing_file(thing: type[Thing], flavor: str) -> None:
         excluded_ids = extract_nth_column(Path("Exclusion", f"{thing.__name__}.txt"), 0)
         missing_path = Path(STANDARD_FOLDER, "00 - Missing DB", f"{FLAVOR_FOLDERS[flavor]}", f"Missing{thing.__name__}.txt")
     db_ids: list[str] | None = None
-    
+
     if thing.db_path:
         db_ids = []
         with open(thing.db_path, "r", encoding="utf-8") as db_file:

@@ -9,6 +9,9 @@
 *.js text eol=lf
 *.cjs text eol=lf
 
+# Keep Python sources in LF on every platform.
+*.py text eol=lf
+
 # YAML and regular expression files
 *.yaml text eol=lf
 *.yml text eol=lf
@@ -70,8 +73,7 @@ app.config text eol=lf
 
 # Path and file overrides
 
-# Database sync scripts
-.contrib/db-sync/*.py text eol=lf
+# Database sync batch scripts
 .contrib/db-sync/*.cmd text eol=crlf
 
 # Runtime Lua, tests and locales use LF.
@@ -108,17 +110,10 @@ MiniJSON.cs text eol=crlf
 # Contributor tools
 /.contrib/.tools/Lua/tests/native-objectdb.cs.txt text eol=lf
 /.contrib/.db/shared/objects/ObjectDB/manifest.json text eol=lf
-/.contrib/.tools/Localization/*.py text eol=lf
 /.contrib/.tools/Localization/requirements.txt text eol=lf
 
-# Harvester source files
-"/.contrib/Harvesters/Database Harvester/*.py" text eol=lf
-"/.contrib/Harvesters/Exploration Mapping/*.py" text eol=lf
+# Harvester web page
 /.contrib/Harvesters/OpenItems.html text eol=lf
-
-# Database developer tools
-/.contrib/.db/*.py text eol=lf
-/.contrib/.db/**/*.py text eol=lf
 
 /.contrib/.raw/ItemDB/*.lua text eol=crlf
 /.contrib/.raw/ItemDB/README.txt text eol=lf
