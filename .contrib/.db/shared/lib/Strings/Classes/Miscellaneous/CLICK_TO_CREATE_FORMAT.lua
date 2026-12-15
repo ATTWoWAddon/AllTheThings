@@ -10,7 +10,7 @@ createLocalizationString({
 		fr = "Cliquez pour créer %s",
 		it = "Clicca per creare %s",	-- TODO: verify it.
 		ko = "클릭하여 %s 제작",	-- TODO: verify it.
-		-- TODO: pt = "",
+		pt = "Clique para criar %s",	-- TODO: verify it.
 		ru = "Нажмите, чтобы создать %s",
 		cn = "点击创建 %s",
 		tw = "點擊創建 %s",

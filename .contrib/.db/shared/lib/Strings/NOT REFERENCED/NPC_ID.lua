@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "NPC ID",
-		-- TODO: de = "",
+		de = "NPC-ID",	-- TODO: verify it.
 		es = "PNJ ID",
 		mx = "ID de PNJ",
-		-- TODO: fr = "",
-		-- TODO: it = "",
+		fr = "ID de PNJ",	-- TODO: verify it.
+		it = "ID PNG",	-- TODO: verify it.
 		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		pt = "ID do PNJ",	-- TODO: verify it.
+		ru = "ID НИП",	-- TODO: verify it.
 		-- TODO: cn = "",
 		tw = "NPC 編號",
 	},

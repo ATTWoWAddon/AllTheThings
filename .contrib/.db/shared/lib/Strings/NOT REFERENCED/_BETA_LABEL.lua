@@ -10,7 +10,7 @@ createLocalizationString({
 		mx = "[Beta]",
 		fr = " [Bêta]",
 		-- TODO: it = "",
-		-- TODO: ko = "",
+		ko = " [베타]",	-- TODO: verify it.
 		-- TODO: pt = "",
 		ru = " [Бета]",
 		cn = " [测试]",

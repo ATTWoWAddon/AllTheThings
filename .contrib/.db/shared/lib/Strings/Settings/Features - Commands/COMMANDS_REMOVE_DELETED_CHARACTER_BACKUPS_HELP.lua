@@ -4,14 +4,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Allows permanently removing all deleted character backup data\n-- ATT removes and cleans out character-specific cached data which is stored by a character with the same Name-Realm as the logged-in character but a different character GUID. If you find yourself creating and deleting a lot of repeated characters, this will clean up those characters' data backups",
-		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		de = "Entfernt dauerhaft alle Sicherungsdaten gelöschter Charaktere.\n\nATT entfernt und bereinigt charakterspezifische Zwischenspeicherdaten eines Charakters, der denselben Namen und Realm wie der angemeldete Charakter, aber eine andere Charakter-GUID hat. Wenn Ihr oft Charaktere mit demselben Namen erstellt und wieder löscht, räumt dieser Befehl deren Datensicherungen auf.",	-- TODO: verify it.
+		es = "Permite eliminar de forma permanente todas las copias de seguridad de personajes borrados.\n\nATT elimina y limpia los datos en caché propios de un personaje que tiene el mismo Nombre-Reino que el personaje conectado pero un GUID de personaje distinto. Si sueles crear y borrar muchos personajes con el mismo nombre, esto limpiará las copias de seguridad de esos personajes.",	-- TODO: verify it.
+		mx = "Permite eliminar de forma permanente todos los respaldos de personajes borrados.\n\nATT elimina y limpia los datos en caché propios de un personaje que tiene el mismo Nombre-Reino que el personaje conectado pero un GUID de personaje distinto. Si sueles crear y borrar muchos personajes con el mismo nombre, esto limpiará los respaldos de esos personajes.",	-- TODO: verify it.
+		fr = "Permet de supprimer définitivement toutes les sauvegardes de personnages supprimés.\n\nATT supprime et nettoie les données en cache propres à un personnage portant le même Nom-Royaume que le personnage connecté, mais avec un GUID de personnage différent. Si vous créez et supprimez souvent des personnages du même nom, cela nettoiera les sauvegardes de ces personnages.",	-- TODO: verify it.
+		it = "Permette di rimuovere definitivamente tutti i backup dei personaggi eliminati.\n\nATT rimuove e ripulisce i dati in cache di un personaggio che ha lo stesso Nome-Reame del personaggio connesso ma un GUID diverso. Se crei ed elimini spesso personaggi con lo stesso nome, questo comando ripulisce i loro backup.",	-- TODO: verify it.
+		ko = "삭제된 캐릭터의 백업 데이터를 모두 영구적으로 제거합니다.\n\nATT는 현재 접속한 캐릭터와 이름-서버가 같지만 캐릭터 GUID가 다른 캐릭터가 저장한 캐릭터별 캐시 데이터를 제거하고 정리합니다. 같은 이름의 캐릭터를 자주 만들고 삭제한다면 이 명령어로 해당 캐릭터들의 데이터 백업을 정리할 수 있습니다.",	-- TODO: verify it.
+		pt = "Permite remover permanentemente todos os backups de personagens excluídos.\n\nO ATT remove e limpa os dados em cache específicos de um personagem que tenha o mesmo Nome-Reino do personagem conectado, mas um GUID de personagem diferente. Se você costuma criar e excluir muitos personagens com o mesmo nome, isto limpará os backups desses personagens.",	-- TODO: verify it.
+		ru = "Позволяет навсегда удалить все резервные копии данных удалённых персонажей.\n\nATT удаляет и очищает кэшированные данные персонажа с тем же Именем-Миром, что и у текущего персонажа, но с другим GUID. Если Вы часто создаёте и удаляете персонажей с одним и тем же именем, эта команда очистит резервные копии их данных.",	-- TODO: verify it.
 		cn = "可永久删除所有已删除角色的备份数据。\n\nATT 会移除并清理角色专属的缓存数据，这些数据由与当前登录角色同名同服、但角色 GUID 不同的角色保存。如果你经常反复创建并删除同名角色，此命令会清理这些角色的数据备份。",
 		tw = "永久刪除所有已刪除角色的備份資料。\n\n如果舊角色和目前登入的角色同名、位於同一個伺服器，但角色 GUID 不同，ATT 會備份舊角色的快取資料。如果你經常刪除角色後又用相同名稱建立新角色，可以用這個指令清除累積的備份。",
 	},
