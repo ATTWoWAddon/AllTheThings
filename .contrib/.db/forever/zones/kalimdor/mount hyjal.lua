@@ -395,6 +395,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(93825, {	-- Barkbound Blessings
+				sourceQuest = 91697,	-- Meet the Elders
 				qg = 260661,	-- Suma Mossmane
 				coord = { 20.8, 79.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -748,6 +749,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(93826, {	-- Deal Dread to Deadwood
+				sourceQuest = 91697,	-- Meet the Elders
 				qg = 256627,	-- Elder Mistpaw <The Wise>
 				coord = { 21.6, 79.0, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1307,13 +1309,20 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(91697, {	-- Meet the Elders
+				sourceQuest = 93831,	-- Sweetpaw Jam
 				qg = 256646,	-- Osi Mistpaw
 				coord = { 21.0, 80.0, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Elder Pinespeaker met
-					objective(2),	-- 0/1 Elder Mistpaw met
+					objective(1, {	-- 0/1 Elder Pinespeaker met
+						provider = { "n", 256650 },	-- Elder Pinespeaker
+						coord = { 21.7, 79.4, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Elder Mistpaw met
+						provider = { "n", 256627 },	-- Elder Mistpaw <The Wise>
+						coord = { 21.8, 78.9, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(96303, {	-- Memory Mist
@@ -2471,6 +2480,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(93827, {	-- Windswept Wards
+				sourceQuest = 91697,	-- Meet the Elders
 				qg = 256660,	-- Thobon Sapclaw
 				coord = { 20.6, 78.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
