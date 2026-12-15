@@ -523,9 +523,41 @@ local function FillGroupDirect(group, FillData, doDGU)
 		end
 	end
 end
+-- Things the player chose to never fill in tooltips (the 'Fill:TooltipIgnore' setting), as "key:value" text such as
+-- "item:12345, currency:1166": each becomes [keyID..":"..value] = true, e.g. ["itemID:12345"] = true
+local TooltipIgnored
+local function ParseTooltipIgnore(text)
+	local ignored = {}
+	if type(text) == "string" then
+		for prefix, value in text:gmatch("([%a_]+)%s*:%s*(%d+)") do
+			prefix = prefix:lower():gsub("id$", "")
+			ignored[prefix .. "ID:" .. value] = true
+		end
+	end
+	return ignored
+end
+local function IsTooltipIgnored(group)
+	local key = group.key
+	if not key then return end
+	local value = group[key]
+	return value and TooltipIgnored[key .. ":" .. value]
+end
+app.AddEventHandler("OnStartup", function()
+	local settings = app.Settings
+	TooltipIgnored = ParseTooltipIgnore(settings and settings.GetTooltipSetting and settings:GetTooltipSetting("Fill:TooltipIgnore"))
+	app.AddEventHandler("Settings.OnSet", function(container, key, value)
+		if key == "Fill:TooltipIgnore" then
+			TooltipIgnored = ParseTooltipIgnore(value)
+		end
+	end)
+end)
+api.ParseTooltipIgnore = ParseTooltipIgnore
 local function SkipFillingGroup(group, FillData)
 	local skipFill = group.skipFull
 	if skipFill then return true end
+
+	-- the player chose to never fill this Thing in tooltips
+	if FillData.InTooltip and TooltipIgnored and IsTooltipIgnored(group) then return true end
 
 	skipFill = group.skipFill
 	if (skipFill and FillData.InMinilist) or skipFill == 2 then return true; end
@@ -692,6 +724,7 @@ local function FillGroups(group, options)
 		-- CurrentLayer = 0,	-- debugging
 		InWindow = groupWindow and true or nil,
 		InMinilist = groupWindow and groupWindow.Suffix == "MiniList" and true or nil,
+		InTooltip = not groupWindow and not (options and options.Fillers) or nil,
 		-- TODO: Fillers can provide context requirements for themselves to be utilized for a given
 		-- fill operation.
 		-- i.e. provided the Root/Window/Instance/Combat -- the Filler may return that it should not be included

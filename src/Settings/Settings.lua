@@ -405,6 +405,8 @@ local TooltipSettingsBase = {
 		["Expand:Vendors"] = true,
 		["Expand:ZoneDrops"] = false,
 		["Fill:SimpleZoneDrops"] = false,
+		-- "key:value" Things which Fillers never fill in tooltips, e.g. "item:12345, currency:1166"
+		["Fill:TooltipIgnore"] = "",
 		["CompletedBy"] = true,
 		["KnownBy"] = true,
 		["GroupByRealm"] = false,
