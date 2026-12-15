@@ -5170,10 +5170,24 @@ root(ROOTS.WorldDrops, {
 				{ 39.5, 63.6, MAP.ASHENVALE },	-- Talondeep Vale
 				{ 69.9, 62.7, MAP.ASHENVALE },	-- Splintertree Post, west of
 			},
+			maps = {
+				MAP.AZSHARA,
+				MAP.MOUNT_HYJAL,
+				MAP.STONETALON_MOUNTAINS,
+			},
 			crs = {
-				3818,	-- Elder Shadowhorn Stag
-				3817,	-- Shadowhorn Stag
-				3816,	-- Wild Buck
+				  4018,	-- Antlered Courser
+				222580,	-- Child of Apa'ro
+				  3818,	-- Elder Shadowhorn Stag
+				  4019,	-- Great Courser
+				248041,	-- Hyjal Stag
+				  8761,	-- Mosshoof Courser
+				  8759,	-- Mosshoof Runner
+				  8760,	-- Mosshoof Stag
+				256809,	-- Predatory Hyjal Stag
+				  3817,	-- Shadowhorn Stag
+				248042,	-- Tainted Hyjal Stag
+				  3816,	-- Wild Buck
 			},
 		}),
 		i(5469, {	-- Strider Meat
