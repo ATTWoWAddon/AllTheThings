@@ -221,7 +221,7 @@ maproot(KALIMDOR, DARNASSUS, {
 			q(6342, {	-- An Unexpected Gift [CATA+] / Flight to Auberdine
 				sourceQuest = 6341,	-- To Darnassus [CATA+] / The Bounty of Teldrassil
 				qg = 7316,	-- Sister Aquinne
-				qi = 16262,	-- Sister Aquinne's Note
+				qi = 16263,	-- Sister Aquinne's Note (PQI!)
 				coord = { 36.0, 53.4, DARNASSUS },
 				races = { NIGHTELF },
 			}),
@@ -568,6 +568,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				races = { NIGHTELF },
 				isBreadcrumb = true,
 				lvl = 10,
+				qi = 16262,	-- Dolanaar Recipe Book (PQI!)
 			}),
 			-- #endif
 			q(7672, {	-- Nightsaber Replacement
@@ -623,6 +624,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				coord = { 36.5, 47.8, DARNASSUS },
 				maps = { TELDRASSIL },
 				races = { NIGHTELF },
+				qi = 16263,	-- Sister Aquinne's Note (PQI!)
 			}),
 			-- #endif
 			applyclassicphase(CATA_PHASE_ONE, q(29318, {	-- Ribs for the Sentinels

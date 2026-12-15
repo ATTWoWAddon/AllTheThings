@@ -748,6 +748,9 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/1 Giant Furious Pike
+						provider = { "i", 58951 },	-- Giant Furious Pike
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -759,7 +762,16 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				lvl = 10,
+				qi = 58955,	-- Razgar's Fillet Knife (PQI!)
 				groups = {
+					objective(1, {	-- 0/3 Golden Stonefish
+						provider = { "i", 58960 },	-- Golden Stonefish
+						coord = { 41.0, 24.2, DUROTAR },
+						cr = 43331,	-- Golden Stonefish
+					}),
+					objective(2, {	-- 0/1 Drowned Thunder Lizard Tail
+						provider = { "i", 58958 },	-- Drowned Thunder Lizard Tail
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -768,7 +780,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { CREATED_9_0_2, ADDED_10_0_2 },
 				races = HORDE_ONLY,
 				lockCriteria = { 1, "lvl", 61 },	-- either level or some HQT probably locks this... good luck
-				qi = 183188,	-- Chromie's Scroll (H) (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Return to Orgrimmar
+						provider = { "i", 183188 },	-- Chromie's Scroll
+					}),
+				},
 			}),
 			warchiefscommand(q(28790, {	-- A Personal Summons (Vashj'ir Starter Quest)
 				qg = 45244,	-- Farseer Krogar
@@ -785,6 +801,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = JEWELCRAFTING_AWARD_GROUPS,
+				groups = {
+					objective(2, {	-- 0/3 Timeless Nightstone
+						provider = { "i", 52098 },	-- Timeless Nightstone
+					}),
+				},
 			}),
 			q(50341, {	-- A Recent Discovery
 				sourceQuest = 49977,	-- Summons to Orgrimmar
@@ -802,6 +823,16 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/1 Sandy Carp
+						provider = { "i", 58946 },	-- Sandy Carp
+					}),
+					objective(2, {	-- 0/1 Stag Eye
+						provider = { "i", 58949 },	-- Stag Eye
+						crs = {
+							35096,	-- Weakened Mosshoof Stag
+							99119,	-- Weakened Mosshoof Stag
+						},
+					}),
 					i(58949),	-- Stag Eye
 					i(67414),	-- Bag of Shiny Things
 				},
@@ -1016,6 +1047,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 50,
+				qi = 11843,	-- Bank Voucher (PQI!)
 				groups = {
 					i(11870),	-- Oblivion Orb
 					i(11871),	-- Snarkshaw Spaulders
@@ -1038,6 +1070,9 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/8 Prickly Pear Fruit
+						provider = { "i", 57766 },	-- Prickly Pear Fruit
+					}),
 					COOKING_AWARD,
 					o(203969, {	-- Prickly Pear Fruit
 						i(57766),	-- Prickly Pear Fruit
@@ -1053,6 +1088,9 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/10 Monstrous Clam Meat
+						provider = { "i", 58934 },	-- Monstrous Clam Meat
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -1064,6 +1102,9 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/10 Muddy Crawfish
+						provider = { "i", 57765 },	-- Muddy Crawfish
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -1094,8 +1135,12 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_7_3_5 },
 				races = HORDE_ONLY,
 				lockCriteria = { 1, "toyID", 122674 },	-- S.E.L.F.I.E. Camera MkII
-				qi = 155832,	-- Pristine Crystal Shard (QI!)
 				groups = {
+					objective(1, {	-- 0/1 Pristine Crystal Shard
+						provider = { "i", 155832 },	-- Pristine Crystal Shard
+						coord = { 12.0, 30.4, NORTHERN_STRANGLETHORN },
+						cr = 130598,	-- Crystal Spine Matriarch
+					}),
 					i(122661, {	-- S.E.L.F.I.E. Lens Upgrade Kit
 						timeline = { ADDED_6_1_0 },
 						groups = {
@@ -1149,6 +1194,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Durak slain
+						provider = { "n", 44414 },	-- Durak
+						coord = { 72.2, 57.6, ASHENVALE },
+					}),
 					i(56708, {	-- Bow of Ire (old version)
 						timeline = { REMOVED_6_0_2 },
 					}),
@@ -1199,6 +1248,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = JEWELCRAFTING_AWARD_GROUPS,
+				groups = {
+					objective(1, {	-- 0/10 Elemental Goo
+						provider = { "i", 52506 },	-- Elemental Goo
+					}),
+				},
 			}),
 			q(26235, {	-- Even Thieves Get Hungry
 				qg = 42506,	-- Marogg
@@ -1208,6 +1262,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/3 Horde Infantry Rations
+						provider = { "i", 57879 },	-- Horde Infantry Rations
+						coord = { 58.4, 64.0, ORGRIMMAR },
+						cr = 42594,	-- Orgrimmar Thief
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -1219,6 +1278,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/6 Swine Belly
+						provider = { "i", 57758 },	-- Swine Belly
+						crs = {
+							42504,	-- Mature Swine
+							42859,	-- Wild Mature Swine
+						},
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -1590,6 +1656,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = JEWELCRAFTING_AWARD_GROUPS,
+				groups = {
+					objective(2, {	-- 0/3 Solid Zephyrite
+						provider = { "i", 52086 },	-- Solid Zephyrite
+					}),
+				},
 			}),
 			q(26556, {	-- No Dumping Allowed
 				qg = 43239,	-- Razgar
@@ -1600,6 +1671,9 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/6 Toxic Puddlefish
+						provider = { "i", 58945 },	-- Toxic Puddlefish
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -1611,6 +1685,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = JEWELCRAFTING_AWARD_GROUPS,
+				groups = {
+					objective(2, {	-- 0/3 Jagged Jasper
+						provider = { "i", 52121 },	-- Jagged Jasper
+					}),
+				},
 			}),
 			q(2752, {	-- On Iron Pauldrons
 				description =
@@ -1671,6 +1750,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isBreadcrumb = true,
 				lvl = 20,
+				groups = {
+					objective(1, {	-- 0/1 Iron Joker
+						provider = { "i", 113135 },	-- Iron Joker
+					}),
+				},
 			}),
 			q(28909, {	-- Sauranok Will Point the Way
 				sourceQuest = 26294,	-- Weapons of Mass Dysfunction
@@ -1717,6 +1801,9 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = exclude(TROLL, HORDE_ONLY),
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/6 Barrel of Darkspear Rice
+						provider = { "i", 57877 },	-- Barrel of Darkspear Rice
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -1728,6 +1815,9 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = { TROLL },
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/6 Barrel of Kezan Rice
+						provider = { "i", 57878 },	-- Barrel of Kezan Rice
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -1839,6 +1929,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = JEWELCRAFTING_AWARD_GROUPS,
+				groups = {
+					objective(1, {	-- 0/10 Stardust No. 2 Tested
+						provider = { "i", 52507 },	-- Stardust No. 2
+					}),
+				},
 			}),
 			q(53779, {	-- The Lies of a Loa
 				sourceQuest = 53777,	-- Where He Died
@@ -1944,7 +2039,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					1013,	-- The Stockade (Scenario)
 				},
 				races = HORDE_ONLY,
-				qi = 160251,	-- Blightcaller's Easy Death (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Blightcaller's Easy Death
+						provider = { "i", 160251 },	-- Blightcaller's Easy Death
+					}),
+				},
 			}),
 			q(6611, {	-- To Gadgetzan You Go!
 				coords = {
@@ -2000,6 +2099,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Sauranok the Mystic slain
+						provider = { "n", 44120 },	-- Sauranok the Mystic
+						coord = { 43.8, 63.6, ORGRIMMAR },
+					}),
 					i(63916),	-- Belt of Mystical Betrayal
 					i(63914),	-- Mindsliced Chestguard
 					i(63913),	-- Twilight-Heart Shoulderplates
@@ -2058,6 +2161,9 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_4_0_1 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Twilight Highlands Coastal Chart
+						provider = { "i", 58141 },	-- Twilight Highlands Coastal Chart
+					}),
 					i(63922, {	-- Awestruck Bracers
 						timeline = { ADDED_4_0_3 },
 					}),

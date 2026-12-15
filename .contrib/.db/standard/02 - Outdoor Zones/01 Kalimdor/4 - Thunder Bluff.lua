@@ -101,6 +101,9 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/6 "Magic" Mushroom
+						provider = { "i", 69994 },	-- "Magic" Mushroom
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -227,6 +230,10 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/6 Grind Corn Kernels
+						provider = { "o", 208880 },	-- Grind Corn Kernels
+						coord = { 49.6, 48.7, THUNDER_BLUFF },
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -239,6 +246,9 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/10 Stonebull Crayfish
+						provider = { "i", 69977 },	-- Stonebull Crayfish
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -375,6 +385,12 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				races = HORDE_ONLY,
 				lvl = 5,
 				groups = {
+					objective(1, {	-- 0/4 Light Leather
+						provider = { "i", 2318 },	-- Light Leather
+					}),
+					objective(2, {	-- 0/4 Coarse Thread
+						provider = { "i", 2320 },	-- Coarse Thread
+					}),
 					i(5083, {	-- Pattern: Kodo Hide Bag (RECIPE!)
 						description =
 							-- #if AFTER 9.2.5
@@ -435,7 +451,11 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				lvl = 10,
+				qi = 69997,	-- Mulgore Spices (PQI!)
 				groups = {
+					objective(1, {	-- 0/5 Fresh Mulgore Spice Bread
+						provider = { "i", 69996 },	-- Fresh Mulgore Spice Bread
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -448,6 +468,18 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/1 Succulent Sweet Potatoes
+						provider = { "i", 70000 },	-- Succulent Sweet Potatoes
+					}),
+					objective(2, {	-- 0/1 Savory Spices
+						provider = { "i", 70001 },	-- Savory Spices
+					}),
+					objective(3, {	-- 0/1 Fresh-Caught Fish
+						provider = { "i", 70002 },	-- Fresh-Caught Fish
+					}),
+					objective(4, {	-- 0/1 Fresh-Hunted Fowl
+						provider = { "i", 70003 },	-- Fresh-Hunted Fowl
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -460,6 +492,12 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/30 Pine Nut
+						provider = { "i", 69988 },	-- Pine Nut
+					}),
+					objective(2, {	-- 0/10 Mulgore Pine Cone
+						provider = { "i", 69990 },	-- Mulgore Pine Cone
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -472,6 +510,9 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/8 Azshara Snakehead
+						provider = { "i", 69934 },	-- Azshara Snakehead
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -564,8 +605,11 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
-					o(208867, {	-- Shiny Stones
-						i(69983),	-- Shiny Stone (QI!)
+					objective(1, {	-- 0/20 Shiny Stone
+						providers = {
+							{ "i", 69983 },	-- Shiny Stone
+							{ "o", 208867 },	-- Shiny Stones
+						},
 					}),
 					--
 					i(67414),	-- Bag of Shiny Things
@@ -626,6 +670,12 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/2 Randy Smallfish
+						provider = { "i", 69964 },	-- Randy Smallfish
+					}),
+					objective(2, {	-- 0/2 Amorous Mud Snapper
+						provider = { "i", 69967 },	-- Amorous Mud Snapper
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -638,6 +688,12 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/1 Poshken's Ring
+						provider = { "i", 69935 },	-- Poshken's Ring
+					}),
+					objective(2, {	-- 0/1 Blind Cavefish
+						provider = { "i", 69956 },	-- Blind Cavefish
+					}),
 					i(67414),	-- Bag of Shiny Things
 					i(69956),	-- Blind Cavefish
 				},
@@ -744,6 +800,7 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				coord = { 60.3, 51.7, THUNDER_BLUFF },
 				timeline = { ADDED_4_0_3 },
 				races = { TAUREN },
+				qi = 58366,	-- Mark of Bloodhoof (PQI!)
 				groups = {
 					i(243335, {	-- Tauren Bluff Rug (DECOR!)
 						timeline = { ADDED_11_2_7 },
@@ -757,6 +814,10 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				timeline = { ADDED_4_0_3 },
 				races = { TAUREN },
 				groups = {
+					objective(1, {	-- 0/1 Orno Grimtotem slain
+						provider = { "n", 36931 },	-- Orno Grimtotem
+						coord = { 37.0, 12.2, MULGORE },
+					}),
 					i(57241),	-- Dreamwalking Staff
 					i(57230),	-- Kodo Mallet
 					i(57214),	-- Stunted Tree Root

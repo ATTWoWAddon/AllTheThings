@@ -195,6 +195,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 23903, 1 } },	-- 1x Nurguni's Supplies
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 5, 1),
+					qi = 23903,	-- Nurguni's Supplies (PQI!)
 				}),
 				q(10366, {	-- Jol
 					qg = 17483,	-- Tullas <Paladin Trainer>
@@ -245,6 +246,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					classes = { PALADIN },
 					races = { DRAENEI },
 					lvl = lvlsquish(12, 12, 10),
+					qi = 23926,	-- Tome of Divinity (PQI!)
 				}),
 				q(9600, {	-- Redemption (2/2)
 					sourceQuest = 9598,	-- Redemption (1/2)
@@ -280,6 +282,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 23903, 1 } },	-- 1x Nurguni's Supplies
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 5, 1),
+					qi = 23903,	-- Nurguni's Supplies (PQI!)
 				}),
 			}),
 			n(VENDORS, {
