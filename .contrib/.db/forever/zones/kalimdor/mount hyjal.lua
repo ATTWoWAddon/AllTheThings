@@ -231,9 +231,18 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 57,
 				groups = {
-					objective(1),	-- 0/1 Thorn seed planted near inn
-					objective(2),	-- 0/1 Thorn seed planted near storage tower
-					objective(3),	-- 0/1 Thorn seed planted near group of trees
+					objective(1, {	-- 0/1 Thorn seed planted near inn
+						provider = { "o", 613773 },	-- Ashen Soil
+						coord = { 71.3, 48.7, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Thorn seed planted near storage tower
+						provider = { "o", 659199 },	-- Ashen Soil
+						coord = { 69.3, 45.5, MAP.MOUNT_HYJAL },
+					}),
+					objective(3, {	-- 0/1 Thorn seed planted near group of trees
+						provider = { "o", 659200 },	-- Ashen Soil
+						coord = { 70.2, 48.6, MAP.MOUNT_HYJAL },
+					}),
 					i(275649),	-- Bramblebark Barrier
 				},
 			}),
