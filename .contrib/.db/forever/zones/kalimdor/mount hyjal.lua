@@ -291,12 +291,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(96302, {	-- Arch Absolution
 				sourceQuest = 92017,	-- Cleansing Winds
 				qg = 264795,	-- Marn Euhorn <Cenarion Circle>
-				qi = 273801,	-- Marn's Warding Incense (PQI!)
 				coord = { 68.4, 46.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
 				groups = {
-					objective(1),	-- 0/1 Warding Ritual performed
+					objective(1, {	-- 0/1 Warding Ritual performed
+						provider = { "i", 273801 },	-- Marn's Warding Incense
+						coord = { 70.8, 40.4, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(92015, {	-- Area Denial Skunks
