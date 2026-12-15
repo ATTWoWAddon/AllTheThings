@@ -2129,6 +2129,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 				maps = { THUNDER_BLUFF },
 				races = HORDE_ONLY,
 				lvl = 13,
+				qi = 5588,	-- Lydon's Toxin (PQI!)
 			}),
 			-- #if AFTER CATA
 			applyclassicphase(PHASE_FOUR_SUNKEN_TEMPLE_CLASS_QUESTS, q(8234, {	-- Sealed Azure Bag	(Alterac Mountains)
@@ -2450,6 +2451,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 				races = HORDE_ONLY,
 				cr = 47789,	-- Clerk Horrace Whitesteed
 				-- TODO: does this always drop or is it only available after "No One Here Gets Out Alive" ?
+				qi = 63249,	-- The Battle for Hillsbrad (PQI!)
 			}),
 			-- #if AFTER CATA
 			q(495, {	-- The Crown of Will (1/5) (Alterac Mountains)
@@ -2647,6 +2649,11 @@ Click Leave vehicle and repeat steps 3-8"]],
 				timeline = { REMOVED_4_0_3 },
 				classes = { ROGUE },
 				lvl = 24,
+				groups = {
+					objective(1, {	-- 0/1 Rite of Cunning
+						provider = { "i", 17125 },	-- Seal of Ravenholdt
+					}),
+				},
 			}),
 			-- #endif
 			q(498, {	-- The Rescue

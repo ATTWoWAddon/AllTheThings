@@ -1156,6 +1156,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 69.2, 52.1, EVERSONG_WOODS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(8, 8, 1),
+					qi = 21783,	-- Magister Duskwither's Journal (PQI!)
 				}),
 				q(8476, {	-- Amani Encroachment
 					sourceQuest = 9359,	-- Farstrider Retreat

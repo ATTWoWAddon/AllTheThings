@@ -749,6 +749,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 79.6, 17.5, GHOSTLANDS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
+					qi = 22706,	-- Dar'Khan's Journal (PQI!)
 				}),
 				q(9163, {	-- Into Occupied Territory
 					sourceQuest = 9160,	-- Investigate An'daroth
