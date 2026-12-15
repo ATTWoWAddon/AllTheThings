@@ -1070,6 +1070,7 @@ MobileDB.GameObject = {
 	[177219] = true,	-- Gordok Inner Door
 	[177221] = true,	-- Door
 	[177243] = true,	-- Demon Portal (q:5581)
+	[177464] = true,	-- Large Termite Mound
 	[177789] = true,	-- Augustus' Receipt Book (q:27534)
 	[177928] = true,	-- Onyxia's Gate
 	[178144] = true,	-- Troll Chest (q:13874 [A], q:6462 [H])
