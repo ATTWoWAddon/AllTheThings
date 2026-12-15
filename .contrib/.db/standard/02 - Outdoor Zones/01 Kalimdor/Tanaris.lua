@@ -2493,24 +2493,13 @@ maproot(KALIMDOR, TANARIS, {
 				coord = { 54.4, 27.2, TANARIS },
 				timeline = { REMOVED_3_0_2 },	-- Originally supposed to be removed in 4.0.3, but Wrath Classic was weird.
 				cost = {
-					{ "i", 4392, 2 },	-- Advanced Target Dummy
-					{ "i", 4407, 1 },	-- Accurate Scope
-					{ "i", 10559, 6 },	-- Mithril Tube
+					{ "i", 4384, 5 },	-- Explosive Sheep
+					{ "i", 4394, 20 },	-- Big Iron Bomb
+					{ "i", 10507, 20 },	-- Solid Dynamite
 				},
 				requireSkill = ENGINEERING,
 				learnedAt = 200,
 				lvl = 30,
-				groups = {
-					objective(1, {	-- 0/20 Big Iron Bomb
-						provider = { "i", 4394 },	-- Big Iron Bomb
-					}),
-					objective(2, {	-- 0/20 Solid Dynamite
-						provider = { "i", 10507 },	-- Solid Dynamite
-					}),
-					objective(3, {	-- 0/5 Explosive Sheep
-						provider = { "i", 4384 },	-- Explosive Sheep
-					}),
-				},
 			}),
 			q(379, {	-- Slake That Thirst
 				sourceQuest = 243,	-- Into the Field
