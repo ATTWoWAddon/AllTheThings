@@ -2498,7 +2498,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			timeline = { ADDED_12_1_7 },
 			crs = {
 				277090,	-- Max Copperpinch <Winter Veil Decor Vendor>
+				277592,	-- Roz CopperPinch <Winter Veil Decor Vendor Specialist>
 				277026,	-- T.J. Jinglepocket <Winter Veil Decor Vendor>
+				277593,	-- Burlee Jinglepocket  <Winter Veil Decor Vendor Specialist>
 			},
 			groups = {
 				i(288044, { cost = { { "i", ENCHANTED_SNOWFLAKE, 20 } } }),	-- Candy Cane Rope Line (DECOR!)
