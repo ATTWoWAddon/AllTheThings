@@ -117,6 +117,28 @@ CATA_FIRST_AID
 {}
 -- #endif
 );
+-- Since 8.0.1 the bandages are Tailoring recipes, taught by the Bandage Trainers (not the Tailoring trainers).
+RETAIL_BANDAGE_TRAINER = {
+	-- #if AFTER BFA
+	r(88893),	-- Dense Embersilk Bandage
+	r(74556),	-- Embersilk Bandage
+	r(74558),	-- Field Bandage: Dense Embersilk
+	r(45545),	-- Frostweave Bandage
+	r(74557),	-- Heavy Embersilk Bandage
+	r(45546),	-- Heavy Frostweave Bandage
+	r(3276),	-- Heavy Linen Bandage
+	r(10841),	-- Heavy Mageweave Bandage
+	r(27033),	-- Heavy Netherweave Bandage
+	r(18630),	-- Heavy Runecloth Bandage
+	r(7929),	-- Heavy Silk Bandage
+	r(3278),	-- Heavy Wool Bandage
+	r(10840),	-- Mageweave Bandage
+	r(27032),	-- Netherweave Bandage
+	r(18629),	-- Runecloth Bandage
+	r(7928),	-- Silk Bandage
+	r(3277),	-- Wool Bandage
+	-- #endif
+};
 MOP_FIRST_AID = applyclassicphase(MOP_PHASE_LANDFALL, bubbleDownFiltered({ timeline = { ADDED_5_0_4, REMOVED_8_0_1 } },FILTERFUNC_recipeID, {
 	r(110406, {	-- First Aid (Zen Master)
 		-- #if NOT ANYCLASSIC
