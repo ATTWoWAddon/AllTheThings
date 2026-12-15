@@ -1794,8 +1794,23 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Battery cables connected
-					objective(2),	-- 0/1 Left and right gears adjusted
+					objective(1, {	-- 0/1 Battery cables connected
+						providers = {
+							{ "n", 250812 },	-- Battery
+							{ "n", 250856 },	-- Battery
+						},
+						coord = { 60.6, 61.1, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Left and right gears adjusted
+						providers = {
+							{ "n", 250783 },	-- Gear Adjustment
+							{ "n", 250819 },	-- Gear Adjustment
+						},
+						coords = {
+							{ 60.6, 61.4, MAP.MOUNT_HYJAL },
+							{ 60.4, 61.2, MAP.MOUNT_HYJAL },
+						},
+					}),
 				},
 			}),
 			q(92960, {	-- Siphoned Ephemeral Essence
