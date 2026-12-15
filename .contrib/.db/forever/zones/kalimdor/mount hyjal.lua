@@ -1437,6 +1437,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(91696, {	-- Open Season
+				sourceQuest = 91698,	-- Barkskin Breakout
 				qg = 244425,	-- Barkskin Matriarch
 				coords = {
 					{ 29.0, 58.4, MAP.MOUNT_HYJAL },
