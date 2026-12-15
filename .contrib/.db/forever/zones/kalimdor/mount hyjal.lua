@@ -2388,6 +2388,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96991, {	-- Trail Assist
+				sourceQuest = 96979,	-- Sacred Refreshment
 				qg = 267109,	-- Galvinquam Leafsyre
 				qi = 275998,	-- Galvinquam's Belongings (PQI!)
 				coord = { 32.8, 54.2, MAP.MOUNT_HYJAL },
