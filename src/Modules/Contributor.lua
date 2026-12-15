@@ -1390,6 +1390,7 @@ MobileDB.GameObject = {
 	[206017] = true,	-- Water Portal Controller
 	[206018] = true,	-- Earth Portal Controller
 	[206019] = true,	-- Air Portal Controller
+	[206085] = true,	-- Frozen Herb
 	[206111] = true,	-- Hero's Call Board
 	[206313] = true,	-- Twilight Rune of Fire (q:27744)
 	[206314] = true,	-- Twilight Rune of Water (q:27744)

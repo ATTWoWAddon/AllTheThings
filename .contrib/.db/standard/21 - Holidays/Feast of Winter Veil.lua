@@ -124,6 +124,8 @@ local STOLEN_PRESENT_GROUPS = {
 	i(210656, { timeline = { ADDED_11_0_7 } }),	-- Winter Veil Socks (TOY!)
 	i(178530, { timeline = { ADDED_9_1_5 } }),	-- Wreath-A-Rang (TOY!)
 	i(116691, { timeline = { ADDED_6_0_2 } }),	-- Zhevra Lounge Cushion (TOY!)
+	-- Mounts
+	i(287092, { timeline = { ADDED_12_1_7 } });	-- Winterrrgl's Pine-Powered Candy Cane Contraption (MOUNT!)
 	-- Mount Mods
 	i(210432, { timeline = { ADDED_10_2_0 } }),	-- Highland Drake: Winter Veil Armor (MM!)
 	-- Illusions

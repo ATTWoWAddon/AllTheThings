@@ -216,10 +216,9 @@ root(ROOTS.WorldEvents, {
 					q(93190),	-- Her Brews Are Alchemical
 					q(95382),	-- Tales of the Storyteller
 				}),
-				q(93191, {	-- Unspeaking Witnesses of History
-				}),
-				q(93194, {	-- Half-Finished Tales
-				}),
+				q(93191),	-- Unspeaking Witnesses of History
+				q(93194),	-- Half-Finished Tales
+				--
 				q(98835, { isWeekly = true }),	-- A Daunting Final Tale
 				q(98825, { isWeekly = true }),	-- A Tale Yet Told
 				q(98826, { isDaily = true }),	-- The Alchemist's Gambit
@@ -490,6 +489,7 @@ root(ROOTS.WorldEvents, {
 				i(260554),	-- Arcanist's Potion
 				i(289780),	-- Arcanist's Potion
 				i(288471),	-- Barrier Potion
+				i(238676),	-- Energy Potion
 				i(238669),	-- Focus Potion
 			}),
 		},
