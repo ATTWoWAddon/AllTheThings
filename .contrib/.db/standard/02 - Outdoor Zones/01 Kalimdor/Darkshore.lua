@@ -275,6 +275,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				coord = { 57.4, 33.8, DARKSHORE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 45898,	-- Apothecary Furrows' Notes (PQI!)
 			}),
 			q(13542, {	-- Against the Wind
 				qg = 3694,	-- Sentinel Selarin
@@ -441,6 +442,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 11,
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 			}),
 			q(4728, {	-- Beached Sea Creature (2/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
@@ -452,6 +454,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 			}),
 			q(4730, {	-- Beached Sea Creature (3/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
@@ -463,6 +466,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 			}),
 			q(4733, {	-- Beached Sea Creature (4/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
@@ -474,6 +478,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 13,
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 			}),
 			q(4722, {	-- Beached Sea Turtle (1/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
@@ -485,6 +490,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 11,
+				qi = 12289,	-- Sea Turtle Remains (PQI!)
 			}),
 			q(4725, {	-- Beached Sea Turtle (2/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
@@ -496,6 +502,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				qi = 12292,	-- Strangely Marked Box (PQI!)
 			}),
 			q(4727, {	-- Beached Sea Turtle (3/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
@@ -507,6 +514,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				qi = 12289,	-- Sea Turtle Remains (PQI!)
 			}),
 			q(4731, {	-- Beached Sea Turtle (4/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
@@ -518,6 +526,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 13,
+				qi = 12292,	-- Strangely Marked Box (PQI!)
 			}),
 			q(4732, {	-- Beached Sea Turtle (5/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
@@ -529,6 +538,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 13,
+				qi = 12289,	-- Sea Turtle Remains (PQI!)
 			}),
 			q(13557, {	-- Bearer of Good Fortune
 				provider = { "i", 44927 },	-- Corruptor's Master Key
@@ -559,6 +569,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { ADDED_8_0_1 },
 				races = ALLIANCE_ONLY,
 				lvl = lvlsquish(120, 120, 50),
+				qi = 163386,	-- Bloodied Sentinel's Glaive (PQI!)
 			}),
 			q(53129, {	-- Bloodied Sentinel's Glaive (Horde)
 				provider = { "o", 296536 },	-- Bloodied Sentinel's Glaive
@@ -566,6 +577,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { ADDED_8_0_1 },
 				races = HORDE_ONLY,
 				lvl = lvlsquish(120, 120, 50),
+				qi = 163386,	-- Bloodied Sentinel's Glaive (PQI!)
 			}),
 			q(1002, {	-- Buzzbox 323
 				sourceQuest = 1001,	-- Buzzbox 411
@@ -2215,6 +2227,11 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/1 Enter the Master's Glaive
+						provider = { "i", 5251 },	-- Phial of Scrying
+					}),
+				},
 			}),
 			q(13900, {	-- The Offering to Azshara
 				sourceQuest = 13899,	-- The Darkscale Warlord

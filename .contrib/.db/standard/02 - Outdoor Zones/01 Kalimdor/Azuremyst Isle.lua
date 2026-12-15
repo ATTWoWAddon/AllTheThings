@@ -586,6 +586,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 							},
 							cost = { { "i", 23568, 1 } },	-- Bundle of Vials
 							races = ALLIANCE_ONLY,
+							qi = 23568,	-- Bundle of Vials (PQI!)
 						}),
 						q(10304, {	-- Vindicator Aldar
 							sourceQuest = 9294,	-- Healing the Lake
@@ -930,6 +931,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 23902, 1 } },	-- Chellan's List
 					races = { DRAENEI },
 					lvl = lvlsquish(5, 5, 1),
+					qi = 23902,	-- Chellan's List (PQI!)
 				}),
 				-- #endif
 				q(10350, {	-- Behomat
@@ -1030,6 +1032,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					classes = { SHAMAN },
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 10, 1),
+					qi = 23688,	-- Hauteur's Ashes (PQI!)
 				}),
 				q(9461, {	-- Call of Fire (6/7)
 					sourceQuest = 9468,	-- Call of Fire (5/4)
@@ -1086,6 +1089,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 23928, 1 } },	-- The Exarch's Orders
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(10, 10, 1),
+					qi = 23928,	-- The Exarch's Orders (PQI!)
 				}),
 				q(9595, {	-- Control
 					qg = 17481,	-- Semid
@@ -1128,6 +1132,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 23899, 1 } },	-- Traitor's Communication
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(5, 5, 1),
+					qi = 23899,	-- Traitor's Communication (PQI!)
 				}),
 				q(9453, {	-- Find Acteon!
 					sourceQuest = 9452,	-- Red Snapper - Very Tasty!
@@ -1136,6 +1141,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 23672, 1 } },	-- Crate of Red Snapper
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(4, 4, 1),
+					qi = 23672,	-- Crate of Red Snapper (PQI!)
 				}),
 				q(9564, {	-- Gurf's Dignity
 					sourceQuest = 9562,	-- Murlocs... Why Here?  Why Now?
@@ -1266,6 +1272,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 23902, 1 } },	-- Chellan's List
 					races = { DRAENEI },
 					lvl = lvlsquish(5, 5, 1),
+					qi = 23902,	-- Chellan's List (PQI!)
 				}),
 				-- #endif
 				q(9523, {	-- Precious and Fragile Things Need Special Handling
@@ -1510,6 +1517,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 23860, 1 } },	-- The Kurken's Hide
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(7, 7, 1),
+					qi = 23860,	-- The Kurken's Hide (PQI!)
 					groups = {
 						i(24112),	-- Kurkenstoks
 						i(24111),	-- Kurken Hide Jerkin

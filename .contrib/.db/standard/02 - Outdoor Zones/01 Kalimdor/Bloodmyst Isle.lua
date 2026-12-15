@@ -171,6 +171,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 24323, 1 } },	-- Translated Sunhawk Missive
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(14, 14, 1),
+					qi = 24323,	-- Translated Sunhawk Missive (PQI!)
 				}),
 				-- #if BEFORE CATA
 				-- This quest was moved from Azuremyst Isle after Cataclysm.
@@ -180,6 +181,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 23902, 1 } },	-- Topher's List
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 10, 1),
+					qi = 23902,	-- Chellan's List (PQI!)
 				}),
 				-- #endif
 				q(9694, {	-- Blood Watch
@@ -447,6 +449,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 61.1, 41.8, BLOODMYST_ISLE },
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(13, 13, 1),
+					qi = 23851,	-- Battered Journal (PQI!)
 				}),
 				q(9666, {	-- Declaration of Power
 					sourceQuest = 9663,	-- The Kessel Run
@@ -609,6 +612,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 37.5, 61.2, BLOODMYST_ISLE },
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
+					qi = 24237,	-- Galaen's Journal (PQI!)
 				}),
 				heroscall(q(28559, {	-- Hero's Call: Bloodmyst Isle
 					timeline = { ADDED_4_0_3 },
@@ -823,6 +827,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 23937, 1 } },	-- Letter of Introduction
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
+					qi = 23937,	-- Letter of Introduction (PQI!)
 				}),
 				q(9561, {	-- Nolkai's Words
 					sourceQuest = 9557,	-- Deciphering the Book
@@ -871,6 +876,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 23902, 1 } },	-- Topher's List
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 10, 1),
+					qi = 23902,	-- Chellan's List (PQI!)
 				}),
 				-- #endif
 				q(9548, {	-- Pilfered Equipment
@@ -1187,6 +1193,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 23937, 1 } },	-- Letter of Introduction
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
+					qi = 23937,	-- Letter of Introduction (PQI!)
 				}),
 				q(9670, {	-- They're Alive! Maybe...
 					altQuests = { 9749 },	-- They're Alive! Maybe... (duplicate, never went live)
@@ -1209,6 +1216,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 24399, 1 } },	-- Sunhawk Missive
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(14, 14, 1),
+					qi = 24399,	-- Sunhawk Missive (PQI!)
 				}),
 				q(9699, {	-- Truth or Fiction
 					sourceQuest = 9698,	-- Audience with the Prophet
@@ -1217,6 +1225,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cost = { { "i", 24230, 1 } },	-- Velen's Orders
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(14, 14, 1),
+					qi = 24230,	-- Velen's Orders (PQI!)
 				}),
 				q(9671, {	-- Urgent Delivery
 					-- #if BEFORE CATA

@@ -504,6 +504,9 @@ maproot(KALIMDOR, DESOLACE, {
 				coord = { 58.8, 46.4, DESOLACE },
 				timeline = { ADDED_4_0_3 },
 				groups = {
+					objective(1, {	-- 0/5 Enraged Kodo calmed
+						provider = { "i", 49144 },	-- Soothing Broth
+					}),
 					i(55904),	-- The Tranquilizer
 					i(55902),	-- Kodo-Wrangler Cover
 					i(55903),	-- Dusty Lasso
@@ -722,6 +725,15 @@ maproot(KALIMDOR, DESOLACE, {
 				qg = 35827,	-- Valishj
 				coord = { 30.9, 30.9, DESOLACE },
 				timeline = { ADDED_4_0_3 },
+				qi = 49092,	-- Slitherblade Staff (PQI!)
+				groups = {
+					objective(1, {	-- 0/1 Ancient Engravings of Neptulon
+						provider = { "i", 49104 },	-- Ancient Engravings of Neptulon
+					}),
+					objective(2, {	-- 0/4 Ancient Tablet Fragment
+						provider = { "i", 49102 },	-- Ancient Tablet Fragment
+					}),
+				},
 			}),
 			q(14318, {	-- Delicate Negotiations
 				sourceQuests = {
@@ -732,6 +744,9 @@ maproot(KALIMDOR, DESOLACE, {
 				coord = { 58.3, 50.1, DESOLACE },
 				timeline = { ADDED_4_0_3 },
 				groups = {
+					objective(1, {	-- 0/1 Will of the Magram Broken
+						provider = { "i", 49166 },	-- Spear of the Kolkar Khan
+					}),
 					i(55909),	-- Drape of Centaur Dreams
 					i(55910),	-- Defiant Spire Shoulderguard
 					i(131345, {	-- Rebellious Epaulets
@@ -783,6 +798,9 @@ maproot(KALIMDOR, DESOLACE, {
 				coord = { 70.4, 33.0, DESOLACE },
 				timeline = { ADDED_4_0_3 },
 				groups = {
+					objective(1, {	-- 0/3 Swoop Egg Protected
+						provider = { "i", 49014 },	-- Swoop Eggs
+					}),
 					i(55894),	-- Featherlight Leggings
 					i(55895),	-- Collector's Padded Gauntlets
 				},
@@ -870,7 +888,12 @@ maproot(KALIMDOR, DESOLACE, {
 				coord = { 74.8, 13.2, DESOLACE },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(48110) },	-- Vortex Gem (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Raging Vortex Created
+						provider = { "i", 48110 },	-- Vortex Gem
+					}),
+					i(48110),	-- Vortex Gem (QI!)
+				},
 			}),
 			q(5421, {	-- Fish in a Bucket
 				-- #if BEFORE CATA
@@ -993,6 +1016,11 @@ maproot(KALIMDOR, DESOLACE, {
 				qg = 35773,	-- Cenarion Researcher Korrah
 				coord = { 38.8, 27.0, DESOLACE },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/1 Slitherblade Charm used
+						provider = { "i", 49064 },	-- Slitherblade Charm
+					}),
+				},
 			}),
 			q(14252, {	-- Good Gold For Bad Tail
 				qg = 35757,	-- Bizby
@@ -1307,7 +1335,11 @@ maproot(KALIMDOR, DESOLACE, {
 				qg = 35773,	-- Cenarion Researcher Korrah
 				coord = { 38.8, 27.0, DESOLACE },
 				timeline = { ADDED_4_0_3 },
+				qi = 49104,	-- Ancient Engravings of Neptulon (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Slitherblade Charm
+						provider = { "i", 49064 },	-- Slitherblade Charm
+					}),
 					i(55896),	-- Emblazoned Girdle
 					i(55897),	-- Stonegouge Headgear
 					i(131338, {	-- Earthhewn Helm
@@ -1919,7 +1951,12 @@ maproot(KALIMDOR, DESOLACE, {
 				qg = 36060,	-- Botanist Ferrah
 				coord = { 58.6, 48.7, DESOLACE },
 				timeline = { ADDED_4_0_3 },
-				groups = { i(49150) },	-- Cenarion Seeds (QI!)
+				groups = {
+					objective(1, {	-- 0/5 Cenarion Seeds planted
+						provider = { "i", 49150 },	-- Cenarion Seeds
+					}),
+					i(49150),	-- Cenarion Seeds (QI!)
+				},
 			}),
 			q(14358, {	-- Ten Pounds of Flesh (A)
 				provider = { "o", 195497 },	-- Elune's Brazier
@@ -2190,6 +2227,17 @@ maproot(KALIMDOR, DESOLACE, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/20 Satyr Saber
+						providers = {
+							{ "i", 48943 },	-- Satyr Saber
+							{ "o", 195519 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+						},
+						coords = {
+							{ 79.4, 20.8, DESOLACE },
+							{ 79.2, 15.6, DESOLACE },
+						},
+					}),
 					i(55942),	-- Sandals of Ritual
 					i(55943),	-- Gilt Cuirass
 					i(55944),	-- Profound Girdle
@@ -2197,7 +2245,6 @@ maproot(KALIMDOR, DESOLACE, {
 						timeline = { ADDED_7_0_3 },
 					}),
 					--
-					i(48943),	-- Satyr Saber (QI!)
 				},
 			}),
 			q(14219, {	-- To the Hilt! (H)
@@ -2207,6 +2254,17 @@ maproot(KALIMDOR, DESOLACE, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/20 Satyr Saber
+						providers = {
+							{ "i", 48943 },	-- Satyr Saber
+							{ "o", 195519 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+						},
+						coords = {
+							{ 79.4, 20.8, DESOLACE },
+							{ 79.2, 15.6, DESOLACE },
+						},
+					}),
 					i(55945),	-- Sandals of Ritual
 					i(55946),	-- Gilt Cuirass
 					i(55947),	-- Profound Girdle
@@ -2214,7 +2272,6 @@ maproot(KALIMDOR, DESOLACE, {
 						timeline = { ADDED_7_0_3 },
 					}),
 					--
-					i(48943),	-- Satyr Saber (QI!)
 				},
 			}),
 			q(14189, {	-- Translation
@@ -2266,12 +2323,22 @@ maproot(KALIMDOR, DESOLACE, {
 				qg = 35827,	-- Valishj
 				coord = { 30.9, 30.9, DESOLACE },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/5 Servants of Neptulon defeated
+						provider = { "i", 49088 },	-- Slitherblade Trident
+					}),
+				},
 			}),
 			q(14333, {	-- While You're Here
 				sourceQuest = 14328,	-- Three Princes
 				provider = { "o", 196393 },	-- Broken Relic
 				coord = { 12.5, 49.3, MARAUDON_OUTDOOR_LEVEL1 },	-- quest starts in Maraudon's mapID
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(2, {	-- 0/6 Defiled Relic
+						provider = { "i", 49194 },	-- Defiled Relic
+					}),
+				},
 			}),
 			q(14325, {	-- Will Work For Food
 				sourceQuest = 14318,	-- Delicate Negotiations
