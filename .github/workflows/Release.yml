@@ -72,7 +72,14 @@ jobs:
         if: github.ref_type != 'tag'
         with:
           fetch-depth: 300
-          fetch-tags: true
+
+      # Enabling fetch-tags would pull every tag. Fetching the SHA alone gets none.
+      # A local destination makes Git follow tags in the shallow history so
+      # git describe can find the last tag. The name refs/att/release is arbitrary.
+      # This placeholder exists only on the runner and no later step reads it.
+      - name: Fetch tags in the checked-out history
+        if: github.ref_type != 'tag'
+        run: &fetch_release_tags git fetch origin "$GITHUB_SHA:refs/att/release"
 
       - name: Check for changes since the last tag
         id: check
@@ -259,10 +266,8 @@ jobs:
         with:
           fetch-depth: 300
 
-      - name: Reset to SHA that triggered the workflow
-        run: |
-          git fetch --depth=300
-          git reset --hard ${{ github.sha }}
+      - name: Fetch tags in the checked-out history
+        run: *fetch_release_tags
 
       - name: Download artifacts
         uses: actions/download-artifact@v8
