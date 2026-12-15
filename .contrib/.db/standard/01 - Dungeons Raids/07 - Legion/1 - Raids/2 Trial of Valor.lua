@@ -130,6 +130,14 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					iensemble(143509, { classes = CLOTH_CLASSES }),	-- Ensemble: Vestment of the Chosen Dead
 				}),
 				BossOnly(ODYN, {
+					i(140658, {	-- Skull of Nithogg
+						timeline = { ADDED_7_2_5 },
+						minReputation = { FACTION_VALAJAR, EXALTED },
+					}),
+					i(140659, {	-- Skull of Shar'thos
+						timeline = { ADDED_7_2_5 },
+						minReputation = { FACTION_VALAJAR, EXALTED },
+					}),
 					i(142110),	-- Vantus Rune Technique: Odyn [Rank 1] (RECIPE!)
 					i(142104),	-- Vantus Rune Technique: Odyn [Rank 2] (RECIPE!)
 				}),
@@ -196,10 +204,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			Difficulty(DIFFICULTY.RAID.HEROIC).AddGroups({
 				ZoneDrops({}),
-				Boss(ODYN, {
-					i(140658),	-- Skull of Nithogg
-					i(140659),	-- Skull of Shar'thos
-				}),
+				Boss(ODYN),
 				Boss(GUARM),
 				Boss(HELYA),
 			}),
