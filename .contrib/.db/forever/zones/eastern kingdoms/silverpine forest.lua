@@ -925,11 +925,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				qg = 1951,	-- Quinn Yorick <Deathstalker>
 				coord = { 53.43, 12.59, MAP.SILVERPINE_FOREST },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 730, 3 }},	-- 3x Murloc Eye
 				races = HORDE_ONLY,
 				lvl = 10,
 				sym = {{ "select", "itemID", 4596 }},	-- Minor Discolored Healing Potion
 				groups = {
+					objective(1, {	-- Murloc Eye (3)
+						cost = {{ "i", 730, 3 }},	-- 3x Murloc Eye
+					}),
 					i(4597),	-- Recipe: Minor Discolored Healing Potion (RECIPE!)
 				},
 			}),
