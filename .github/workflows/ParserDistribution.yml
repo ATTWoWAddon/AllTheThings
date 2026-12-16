@@ -1,0 +1,171 @@
+name: Parser Distribution
+
+# Follow one commit through source → build → verify. Only the Windows job builds the DB.
+# This workflow uploads Actions artifacts. AllTheThings-DB publishes the weekly Release.
+on:
+  push:
+    branches: [master, CI-test]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+    inputs:
+      target_sha:
+        description: Full commit SHA on master to rebuild (defaults to the current tip)
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  # 1. Choose the DB commit (sha) and whether the run may issue a build receipt (trusted).
+  # Both downstream jobs read these outputs so they build and test the same commit.
+  source:
+    # A manual run always takes its workflow and build tools from master.
+    if: github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.select.outputs.sha }}
+      trusted: ${{ steps.select.outputs.trusted }}
+    steps:
+      - name: Select source commit
+        id: select
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # Use the PR head to match the contributor's checkout. The test merge has a different ID.
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          TARGET_SHA: ${{ inputs.target_sha }}
+          # Only pushes to the two upstream branches and manual runs on master may issue receipts.
+          TRUSTED: >-
+            ${{ github.repository == 'ATTWoWAddon/AllTheThings' &&
+                ((github.event_name == 'push' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/CI-test')) ||
+                (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master')) }}
+        # Accept full SHA-1 or SHA-256 Git IDs. For a manual rebuild, compare target...master.
+        # If master is ahead of the target or identical to it, the target is in its history.
+        run: |
+          sha=${TARGET_SHA:-$HEAD_SHA}
+          if [[ ! $sha =~ ^([0-9a-f]{40}|[0-9a-f]{64})$ ]]; then
+            echo 'Expected a full lowercase SHA-1 or SHA-256 Git object ID.' >&2
+            exit 1
+          fi
+          if [[ -n $TARGET_SHA ]]; then
+            status=$(gh api "repos/$GITHUB_REPOSITORY/compare/$sha...$GITHUB_SHA?per_page=1" --jq .status)
+            if [[ $status != ahead && $status != identical ]]; then
+              echo 'The requested commit must be reachable from master.' >&2
+              exit 1
+            fi
+          fi
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "trusted=$TRUSTED" >> "$GITHUB_OUTPUT"
+
+  # 2. Keep the selected data and Parser in source/. Run the packaging code from tools/.
+  # The tools come from the workflow revision so we can rebuild commits that predate them.
+  build:
+    needs: source
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out source data and Parser
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.source.outputs.sha }}
+          path: source
+          persist-credentials: false
+      - name: Check out build tools from the workflow revision
+        uses: actions/checkout@v7
+        with:
+          path: tools
+          sparse-checkout: .contrib/db-sync
+          persist-credentials: false
+      # A PR preview can show generated changes. For a push or rebuild, any difference from
+      # tracked db/ stops the job before upload. The existing Parser workflow is independent.
+      - name: Build and verify the DB bundle
+        id: bundle
+        shell: pwsh
+        env:
+          SOURCE_SHA: ${{ needs.source.outputs.sha }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $options = @()
+          if ($env:GITHUB_EVENT_NAME -eq 'pull_request') { $options += '--allow-drift' }
+          python tools/.contrib/db-sync/build_bundle.py --repo source --output "$env:RUNNER_TEMP/db-assets" --commit $env:SOURCE_SHA --github-output $env:GITHUB_OUTPUT @options
+      # The client looks up the ZIP and per-file checksum manifest by Git format and full ID.
+      # The ZIP is already compressed. Reuse the key on retries to replace the previous pair.
+      - name: Upload the commit-matched pair
+        uses: actions/upload-artifact@v7
+        with:
+          name: db-bundle-${{ steps.bundle.outputs.key }}
+          path: |
+            ${{ runner.temp }}/db-assets/db-${{ steps.bundle.outputs.key }}.zip
+            ${{ runner.temp }}/db-assets/${{ steps.bundle.outputs.manifest }}
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 7
+      # The publisher in AllTheThings-DB reads the artifact name before downloading the files.
+      # The receipt name carries the file hash algorithm and two SHA-256 digests, one for
+      # the whole ZIP and one for the manifest. The publisher checks both before release.
+      - name: Upload the public receipt for the DB repository
+        if: needs.source.outputs.trusted == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ steps.bundle.outputs.proof }}
+          path: ${{ runner.temp }}/db-assets/${{ steps.bundle.outputs.manifest }}
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 7
+
+  # 3. Each runner starts with a clean copy of the same commit. Keep the other checks
+  # running when one fails. Ubuntu CI coverage does not establish Linux client support.
+  verify:
+    needs: [source, build]
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      # Keep source/ disposable. The last test edits a DB file to check overwrite protection.
+      - name: Check out the commit being verified
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.source.outputs.sha }}
+          path: source
+          persist-credentials: false
+      - name: Check out sync and test tools from the workflow revision
+        uses: actions/checkout@v7
+        with:
+          path: tools
+          sparse-checkout: |
+            .contrib/db-sync
+            .githooks
+            tests/db_sync
+          persist-credentials: false
+      # Python drives the tests. The client uses PowerShell on Windows and Bash on Unix.
+      # The macOS test starts the script from zsh to exercise the default user shell.
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Run DB sync tests
+        working-directory: tools
+        run: python -m unittest discover -s tests/db_sync -p "test_*.py"
+      # Install the reviewed tools in this disposable source clone and check their fingerprint.
+      # Exercise its installed launchers repeatedly to catch overwrite bugs after source changes.
+      # Trusted runs also test Release if both files exist for this exact commit. Publication can
+      # finish later, so a green first run may cover only Git and Actions. Re-run after publishing.
+      - name: Switch live DB sources with the native client
+        working-directory: source
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TRUSTED: ${{ needs.source.outputs.trusted }}
+        run: |
+          options=(--channels repo actions)
+          if [[ $TRUSTED == true ]]; then
+            options+=(--release-if-available)
+          fi
+          python ../tools/tests/db_sync/verify_distribution.py "${options[@]}"

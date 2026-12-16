@@ -1,0 +1,477 @@
+"""Run the installed hook through Git against on-disk release fixtures."""
+
+import hashlib
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+import zipfile
+
+from verify_distribution import native_client
+
+
+SOURCE = Path(__file__).resolve().parents[2]
+# Only the HTTP transport is stubbed. Keep the production launcher, archive,
+# manifest, checkout hooks and sync records in the test path.
+CURL_SH = """#!/bin/sh
+while [ "$#" -gt 0 ] && [ "$1" != --output ]; do shift; done
+[ "$#" = 3 ] || exit 22
+base=https://github.com/ATTWoWAddon/AllTheThings-DB/releases/download/
+case "$3" in
+    "$base"*) cp "$ATT_TEST_ASSETS/${3#"$base"}" "$2" || exit 22 ;;
+    *) exit 22 ;;
+esac
+"""
+CURL_CMD = r"""@echo off
+setlocal
+:next
+if "%~1"=="" exit /b 22
+if "%~1"=="--output" goto download
+shift
+goto next
+:download
+set "url=%~3"
+set "asset=%url:https://github.com/ATTWoWAddon/AllTheThings-DB/releases/download/=%"
+if "%asset%"=="%url%" exit /b 22
+copy /b /y "%ATT_TEST_ASSETS%\%asset:/=\%" "%~2" >nul 2>nul
+exit /b %errorlevel%
+"""
+
+
+class OfflineRepository(unittest.TestCase):
+    object_format = "sha1"
+
+    def setUp(self):
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.base = Path(temporary.name).resolve()
+        self.repo = self.base / "fixture upstream"
+        self.repo.mkdir()
+        self.assets = self.base / "assets"
+        self.transport = self.base / "offline curl"
+        self.transport.mkdir()
+        curl = self.transport / ("curl.cmd" if os.name == "nt" else "curl")
+        curl.write_text(CURL_CMD if os.name == "nt" else CURL_SH, encoding="ascii")
+        curl.chmod(0o755)
+        gitconfig = self.base / "empty gitconfig"
+        gitconfig.touch()
+        self.env = dict(
+            os.environ, GIT_CONFIG_NOSYSTEM="1", GIT_CONFIG_GLOBAL=str(gitconfig),
+            GIT_AUTHOR_NAME="DB hook test", GIT_AUTHOR_EMAIL="test@example.invalid",
+            GIT_COMMITTER_NAME="DB hook test", GIT_COMMITTER_EMAIL="test@example.invalid",
+            PATH=str(self.transport) + os.pathsep + os.environ["PATH"], ATT_TEST_ASSETS=str(self.assets),
+            # Any accidental attempt to start Python inside the client must fail.
+            PYTHONHOME=str(self.base / "missing Python"),
+            GH_CONFIG_DIR=str(self.base / "empty gh config"), GH_TOKEN="", GITHUB_TOKEN="",
+            # Also prevent gh/Git from accessing external hosts if a fixture is missing.
+            HTTPS_PROXY="http://127.0.0.1:1", HTTP_PROXY="http://127.0.0.1:1", NO_PROXY="",
+        )
+        for name in ("ATT_DB_REPOSITORY", "ATT_DB_RELEASE_REPOSITORY"):
+            self.env.pop(name, None)
+        self.env["GIT_COMMITTER_DATE"] = "2021-01-04T00:30:00+08:00"
+        self.git("init", "-q", f"--object-format={self.object_format}")
+        self.git("config", "core.autocrlf", "false")
+        self.git("config", "core.fsmonitor", "false")
+        db = self.repo / "db"
+        db.mkdir()
+        (db / "common.lua").write_bytes(b"tracked common\n")
+        (db / "edition.lua").write_bytes(b"legacy\n")
+        self.git("add", ".")
+        self.git("commit", "-qm", "historical commit without client or hooks")
+        self.old = self.git("rev-parse", "HEAD")
+        shutil.copytree(SOURCE / ".contrib/db-sync", self.repo / ".contrib/db-sync",
+                        ignore=shutil.ignore_patterns("__pycache__", "*.py"))
+        shutil.copytree(SOURCE / ".githooks", self.repo / ".githooks")
+        (db / "edition.lua").write_bytes(b"current\n")
+        self.git("add", ".")
+        self.git("commit", "-qm", "current commit with hook installer")
+        self.current = self.git("rev-parse", "HEAD")
+        self.git("branch", "historical", self.old)
+        upstream = self.repo
+        self.repo = self.base / "source repo"
+        self.git("clone", "-q", "--depth", "1", upstream.as_uri(), str(self.repo), cwd=self.base)
+        self.git("fetch", "-q", "--depth", "1", "origin", "refs/heads/historical")
+        self.assertEqual(self.git("rev-parse", "--is-shallow-repository"), "true")
+        self.assertEqual(self.git("rev-list", "--count", self.current), "1")
+        self.assertEqual(self.git("rev-list", "--count", self.old), "1")
+        self.publish(self.old, b"legacy\n")
+        self.publish(self.current, b"current\n")
+
+    def git(self, *args, cwd=None):
+        env = self.env
+        if os.name == "nt" and args[0] in ("switch", "checkout", "worktree"):
+            # Git for Windows can prepend its own curl.exe to PATH. Put the
+            # offline transport first for hooks, leaving the installer alone.
+            env = dict(env, GIT_EXEC_PATH=str(self.transport))
+        output = subprocess.check_output(
+            ["git", *args], cwd=cwd or self.repo, env=env, text=True,
+            stderr=subprocess.STDOUT,
+        ).strip()
+        if args[0] in ("switch", "checkout", "worktree"):
+            self.checkout_log = output
+        return output
+
+    def publish(self, sha, edition):
+        tag = self.assets / "db-2020-W53"
+        tag.mkdir(parents=True, exist_ok=True)
+        # The two commits change edition.lua. The external version changes
+        # common.lua, whose Git blob is shared, so Git permits switching.
+        files = {"common.lua": f"generated from {sha}\n".encode(), "edition.lua": edition}
+        prefix = f"db-{self.object_format}-{sha}"
+        with zipfile.ZipFile(tag / (prefix + ".zip"), "w") as archive:
+            for path, data in files.items():
+                archive.writestr(path, data)
+        manifest = "".join(f"{hashlib.sha256(data).hexdigest()}  {path}\n"
+                            for path, data in files.items())
+        (tag / (prefix + ".sha256")).write_bytes(manifest.encode())
+
+    def sync(self, *args):
+        client = native_client(self.repo / ".contrib/db-sync")
+        return subprocess.run(
+            [*client, *args], cwd=self.repo, env=self.env,
+            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
+        )
+
+    def install(self):
+        return self.sync("--install-hook")
+
+    def assert_installed_release(self, checkout, sha):
+        self.assertEqual(self.git("rev-parse", "HEAD", cwd=checkout), sha)
+        stamp = checkout / self.git("rev-parse", "--git-path", "att-db-sync.json", cwd=checkout)
+        self.assertTrue(stamp.is_file(),
+                        f"No per-worktree stamp after checkout of {sha}: {getattr(self, 'checkout_log', '')}")
+        data = json.loads(stamp.read_text(encoding="utf-8"))
+        self.assertEqual((data["commit"], data["channel"], data["release_tag"]),
+                        (sha, "release", "db-2020-W53"))
+        self.assertEqual((data["git_object_format"], data["artifact_object_format"], data["artifact_commit"]),
+                        (self.object_format, self.object_format, sha))
+        self.assertEqual((checkout / "db/common.lua").read_bytes(), f"generated from {sha}\n".encode())
+        hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in (checkout / "db").iterdir()}
+        self.assertEqual(data["file_hash_algorithm"], "sha256")
+        self.assertEqual(hashes, data["files"])
+        return stamp.resolve()
+
+
+class NativeSha256Tests(OfflineRepository):
+    object_format = "sha256"
+
+    def test_native_release_uses_full_sha256_identity(self):
+        # In addition to the regular .cmd and shebang launchers, exercise
+        # Windows PowerShell and macOS zsh when passed the script directly.
+        directory = self.repo / ".contrib/db-sync"
+        if os.name == "nt":
+            command = ["powershell.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy",
+                        "Bypass", "-File", str(directory / "sync-db.ps1")]
+        elif sys.platform == "darwin":
+            command = ["/bin/zsh", "-f", str(directory / "sync-db.sh")]
+        else:
+            command = ["/bin/bash", str(directory / "sync-db.sh")]
+        subprocess.run([*command, "--source", "release"], cwd=self.repo, env=self.env, check=True)
+        self.assert_installed_release(self.repo, self.current)
+
+
+class InstalledHookTests(OfflineRepository):
+    def cached_pair(self, stamp):
+        directory = stamp.parent / "att-db-sync" / "last-good"
+        return (directory / "record.json").read_bytes(), (directory / "db.zip").read_bytes()
+
+    def sync_current_release(self):
+        result = self.sync("--source", "release")
+        self.assertEqual(result.returncode, 0, result.stdout)
+        return self.assert_installed_release(self.repo, self.current)
+
+    def checkout_historical_release(self):
+        result = self.install()
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.git("switch", "-q", "--detach", self.old)
+        return self.assert_installed_release(self.repo, self.old)
+
+    def test_checkout_restores_complete_cached_db_then_retries_release(self):
+        stamp = self.checkout_historical_release()
+        previous = json.loads(stamp.read_bytes())
+        cached = self.cached_pair(stamp)
+        self.assertEqual(json.loads(cached[0]), previous)
+
+        # Git updates edition.lua but leaves the previously installed common.lua.
+        # The hook must replace this mix with the entire last verified download.
+        self.assets.rename(self.base / "offline")
+        self.git("switch", "-q", "--detach", self.current)
+        self.assertIn("warning", self.checkout_log.lower())
+        self.assertIn(self.old[:12], self.checkout_log)
+        record = json.loads(stamp.read_bytes())
+        self.assertEqual((record["channel"], record["commit"]), ("cache", self.current))
+        for key in ("repository", "release_tag", "artifact_commit", "artifact_object_format",
+                    "file_hash_algorithm", "files"):
+            self.assertEqual(record[key], previous[key], key)
+        self.assertEqual({p.name: p.read_bytes() for p in (self.repo / "db").iterdir()}, {
+            "common.lua": f"generated from {self.old}\n".encode(), "edition.lua": b"legacy\n",
+        })
+        self.assertEqual(self.cached_pair(stamp), cached)
+
+        self.publish(self.current, b"current\n")
+        result = self.sync()
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.assert_installed_release(self.repo, self.current)
+        new_record, archive = self.cached_pair(stamp)
+        self.assertEqual(json.loads(new_record), json.loads(stamp.read_bytes()))
+        self.assertNotEqual(archive, cached[1])
+
+    def test_missing_build_in_new_worktree_cannot_borrow_main_cache(self):
+        result = self.install()
+        self.assertEqual(result.returncode, 0, result.stdout)
+        main = self.sync_current_release()
+        cached = self.cached_pair(main)
+        self.assets.rename(self.base / "offline")
+
+        linked = self.base / "offline worktree"
+        self.git("worktree", "add", "-q", "--detach", str(linked), self.old)
+        self.assertIn("warning", self.checkout_log.lower())
+        stamp = linked / self.git("rev-parse", "--git-path", "att-db-sync.json", cwd=linked)
+        record = json.loads(stamp.read_bytes())
+        self.assertEqual((record["channel"], record["commit"]), ("repo", self.old))
+        self.assertFalse(record.get("artifact_commit"))
+        self.assertEqual(self.git("status", "--porcelain", "--", "db", cwd=linked), "")
+        self.assertEqual(self.cached_pair(main), cached)
+        self.assert_installed_release(self.repo, self.current)
+
+    def test_corrupt_cache_falls_back_to_git_on_checkout(self):
+        stamp = self.checkout_historical_release()
+        self.assets.rename(self.base / "offline")
+        # Keep a readable ZIP with the right paths but a mismatched file hash.
+        archive = stamp.parent / "att-db-sync" / "last-good" / "db.zip"
+        with zipfile.ZipFile(archive, "w") as bundle:
+            bundle.writestr("common.lua", b"tampered\n")
+            bundle.writestr("edition.lua", b"legacy\n")
+
+        self.git("switch", "-q", "--detach", self.current)
+        self.assertIn("warning", self.checkout_log.lower())
+        record = json.loads(stamp.read_bytes())
+        self.assertEqual((record["channel"], record["commit"]), ("repo", self.current))
+        self.assertFalse(record.get("artifact_commit"))
+        self.assertEqual(self.git("status", "--porcelain", "--", "db"), "")
+
+    def test_explicit_sources_never_substitute_or_evict_the_cache(self):
+        stamp = self.checkout_historical_release()
+        cached = self.cached_pair(stamp)
+        self.assets.rename(self.base / "offline")
+        self.git("switch", "-q", "--detach", self.current)
+        self.assertEqual(json.loads(stamp.read_bytes())["channel"], "cache")
+        # Restoring tracked files allows switching commits when the cached
+        # edition.lua differs from HEAD and Git would refuse the checkout.
+        result = self.sync("--source", "repo")
+        self.assertEqual(result.returncode, 0, result.stdout)
+        before = stamp.read_bytes()
+        self.assertEqual(json.loads(before)["channel"], "repo")
+        for source in ("release", "actions"):
+            result = self.sync("--source", source)
+            self.assertNotEqual(result.returncode, 0, result.stdout)
+            self.assertEqual(stamp.read_bytes(), before)
+            self.assertEqual(self.cached_pair(stamp), cached)
+            self.assertEqual(self.git("status", "--porcelain", "--", "db"), "")
+
+        self.git("switch", "-q", "--detach", self.old)
+        self.assertEqual(json.loads(stamp.read_bytes())["channel"], "cache")
+        self.assertEqual((self.repo / "db/common.lua").read_bytes(), f"generated from {self.old}\n".encode())
+        self.assertEqual(self.cached_pair(stamp), cached)
+
+    def test_offline_fallback_protects_local_edits_and_staged_files(self):
+        stamp = self.sync_current_release()
+        cached = self.cached_pair(stamp)
+        before = stamp.read_bytes()
+        self.assets.rename(self.base / "offline")
+        edited = self.repo / "db/common.lua"
+        edited.write_bytes(b"local edit\n")
+        refusal = self.sync()
+        self.assertNotEqual(refusal.returncode, 0, refusal.stdout)
+        self.assertIn("local db changes", refusal.stdout.lower())
+        self.git("add", "db/common.lua")
+        refusal = self.sync("--force")
+        self.assertNotEqual(refusal.returncode, 0, refusal.stdout)
+        self.assertIn("staged", refusal.stdout.lower())
+        self.assertEqual(self.git("show", ":db/common.lua"), "local edit")
+        self.assertEqual(edited.read_bytes(), b"local edit\n")
+        self.assertEqual(stamp.read_bytes(), before)
+        self.assertEqual(self.cached_pair(stamp), cached)
+
+    def test_historical_checkout_and_linked_worktree_use_installed_client(self):
+        for _ in range(2):
+            result = self.install()
+            self.assertEqual(result.returncode, 0, result.stdout)
+        self.git("switch", "-q", "--detach", self.old)
+        self.assertFalse((self.repo / ".contrib/db-sync").exists())
+        self.assertFalse((self.repo / ".githooks").exists())
+        main_stamp = self.assert_installed_release(self.repo, self.old)
+        old_state = main_stamp.read_bytes()
+
+        linked = self.base / "linked worktree"
+        self.git("worktree", "add", "-q", "--detach", str(linked), self.current)
+        linked_stamp = self.assert_installed_release(linked, self.current)
+        self.assertNotEqual(linked_stamp, main_stamp)
+        self.assertEqual(main_stamp.read_bytes(), old_state)
+        self.git("switch", "-q", "--detach", self.old, cwd=linked)
+        self.assertFalse((linked / ".contrib/db-sync").exists())
+        self.assert_installed_release(linked, self.old)
+        linked_state = linked_stamp.read_bytes()
+        self.git("switch", "-q", "--detach", self.current)
+        self.assert_installed_release(self.repo, self.current)
+        self.assertEqual(linked_stamp.read_bytes(), linked_state)
+
+    def test_native_install_replaces_old_python_checkout_hook_only(self):
+        legacy_env = self.env.copy()
+        legacy_env.pop("PYTHONHOME")
+        subprocess.run([sys.executable, str(SOURCE / ".contrib/db-sync/sync_db.py"), "--install-hook"],
+                        cwd=self.repo, env=legacy_env, check=True, capture_output=True)
+        hooks = self.repo / ".git/att-db-sync/hooks"
+        self.assertIn(b"sync_db.py", (hooks / "post-checkout").read_bytes())
+        result = self.install()
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.assertEqual({p.name for p in hooks.iterdir()}, {"post-checkout"})
+        self.git("switch", "-q", "--detach", self.old)
+        self.assert_installed_release(self.repo, self.old)
+
+    def test_only_commit_checkouts_install_a_db(self):
+        result = self.install()
+        self.assertEqual(result.returncode, 0, result.stdout)
+        hooks = self.repo / ".git/att-db-sync/hooks"
+        self.assertEqual({p.name for p in hooks.iterdir()}, {"post-checkout"})
+        self.git("checkout", "-q", "--detach", self.old)
+        stamp = self.assert_installed_release(self.repo, self.old)
+        before = stamp.read_bytes()
+        self.git("checkout", "--", "db/common.lua")
+        self.assertEqual((self.repo / "db/common.lua").read_bytes(), b"tracked common\n")
+        self.assertEqual(stamp.read_bytes(), before)
+
+    def test_native_switches_and_preserves_edits_without_python(self):
+        for source in ("release", "repo", "release"):
+            result = self.sync("--source", source)
+            self.assertEqual(result.returncode, 0, result.stdout)
+            if source == "repo":
+                self.assertEqual(self.git("status", "--porcelain", "--", "db"), "")
+            else:
+                stamp = self.assert_installed_release(self.repo, self.current)
+        before = stamp.read_bytes()
+        edited = self.repo / "db/common.lua"
+        edited.write_bytes(b"local edit\n")
+        refusal = self.sync("--source", "repo")
+        self.assertNotEqual(refusal.returncode, 0, refusal.stdout)
+        self.assertIn("local db changes", refusal.stdout.lower())
+        self.git("add", "db/common.lua")
+        refusal = self.sync("--force", "--source", "repo")
+        self.assertNotEqual(refusal.returncode, 0, refusal.stdout)
+        self.assertIn("staged", refusal.stdout.lower())
+        self.assertEqual(self.git("show", ":db/common.lua"), "local edit")
+        self.assertEqual(edited.read_bytes(), b"local edit\n")
+        self.assertEqual(stamp.read_bytes(), before)
+
+    def test_native_file_hash_validation(self):
+        result = self.sync("--source", "release")
+        self.assertEqual(result.returncode, 0, result.stdout)
+        stamp = self.assert_installed_release(self.repo, self.current)
+        record = json.loads(stamp.read_bytes())
+
+        def db_bytes():
+            return {p.name: p.read_bytes() for p in (self.repo / "db").iterdir()}
+
+        installed = db_bytes()
+        # The digests still match the installed DB. Reject explicit unsupported
+        # algorithms even on a cache hit or when forcing a source switch.
+        for algorithm, args in (
+            ("sha512", ("--source", "release")),
+            ("sha1", ("--force", "--source", "repo")),
+            (None, ("--source", "release")),
+            (["sha256"], ("--force", "--source", "repo")),
+        ):
+            with self.subTest(algorithm=algorithm):
+                record["file_hash_algorithm"] = algorithm
+                before = json.dumps(record).encode()
+                stamp.write_bytes(before)
+                result = self.sync(*args)
+                self.assertNotEqual(result.returncode, 0, result.stdout)
+                self.assertIn("Unsupported file hash algorithm", result.stdout)
+                self.assertEqual(stamp.read_bytes(), before)
+                self.assertEqual(db_bytes(), installed)
+
+        # Only a missing field identifies a legacy SHA-256 record.
+        del record["file_hash_algorithm"]
+        stamp.write_bytes(json.dumps(record).encode())
+        result = self.sync("--source", "repo")
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.assertEqual(self.git("status", "--porcelain", "--", "db"), "")
+        upgraded = json.loads(stamp.read_bytes())
+        self.assertEqual((upgraded["channel"], upgraded["file_hash_algorithm"]), ("repo", "sha256"))
+        self.assertEqual(upgraded["files"], {p: hashlib.sha256(b).hexdigest() for p, b in db_bytes().items()})
+
+    def test_native_bad_manifest_keeps_db_and_stamp(self):
+        stamp = self.sync_current_release()
+        cached = self.cached_pair(stamp)
+        result = self.sync("--source", "repo")
+        self.assertEqual(result.returncode, 0, result.stdout)
+        before = stamp.read_bytes()
+        self.publish(self.current, b"unverified build\n")
+        manifest = self.assets / "db-2020-W53" / f"db-sha1-{self.current}.sha256"
+        manifest.write_bytes(b"0" * 64 + manifest.read_bytes()[64:])
+        for source in ("release", "auto"):
+            with self.subTest(source=source):
+                result = self.sync("--source", source)
+                self.assertNotEqual(result.returncode, 0, result.stdout)
+                self.assertIn("checksum mismatch", result.stdout.lower())
+                self.assertEqual(self.git("status", "--porcelain", "--", "db"), "")
+                self.assertEqual(stamp.read_bytes(), before)
+                self.assertEqual(self.cached_pair(stamp), cached)
+
+    def test_upgrades_opt_in_checked_in_att_hooks_for_historical_commits(self):
+        self.git("config", "core.hooksPath", ".githooks")
+        result = self.install()
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.git("switch", "-q", "--detach", self.old)
+        self.assertFalse((self.repo / ".githooks").exists())
+        self.assert_installed_release(self.repo, self.old)
+
+    def check_custom_hooks(self, *, custom_path):
+        hooks = self.base / "existing hooks" if custom_path else self.repo / ".git/hooks"
+        hooks.mkdir(exist_ok=True)
+        if custom_path:
+            self.git("config", "core.hooksPath", str(hooks))
+        marker = self.base / "original hooks ran"
+        self.env["ATT_TEST_HOOK_LOG"] = marker.as_posix()
+        originals = {}
+        for name in ("post-checkout", "post-commit"):
+            path = hooks / name
+            originals[path] = f'#!/bin/sh\necho {name} >> "$ATT_TEST_HOOK_LOG"\n'.encode()
+            path.write_bytes(originals[path])
+            path.chmod(0o755)
+        installed = self.install()
+        self.assertEqual(installed.returncode, 0, installed.stdout)
+        common = self.repo / ".git" / "att-db-sync"
+        handler = common / "hooks/post-checkout"
+        self.assertTrue(handler.is_file(), installed.stdout)
+        if custom_path:
+            self.assertEqual(self.git("config", "core.hooksPath"), str(hooks))
+        for path, original in originals.items():
+            self.assertEqual(path.read_bytes(), original)
+        self.git("switch", "-q", "--detach", self.old)
+        self.git("commit", "--allow-empty", "-qm", "exercise original post-commit")
+        self.assertEqual(marker.read_text().splitlines(), ["post-checkout", "post-commit"])
+
+        # The owner can call the installed handler without moving the hook or
+        # changing how the rest of their hook system works.
+        self.env["ATT_TEST_STABLE_HOOK"] = handler.as_posix()
+        with (hooks / "post-checkout").open("ab") as hook:
+            hook.write(b'"$ATT_TEST_STABLE_HOOK" "$@"\n')
+        self.git("switch", "-q", "--detach", self.current)
+        self.assert_installed_release(self.repo, self.current)
+        self.assertEqual(marker.read_text().splitlines(), ["post-checkout", "post-commit", "post-checkout"])
+
+    def test_preserves_existing_default_hooks(self):
+        self.check_custom_hooks(custom_path=False)
+
+    def test_preserves_custom_hooks_directory(self):
+        self.check_custom_hooks(custom_path=True)
+
+
+if __name__ == "__main__":
+    unittest.main()

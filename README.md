@@ -61,6 +61,149 @@ If you just updated and are getting tons of errors, completely close your game a
 ## Contributors
 Thank you to the contributors for the work they do and the users who have submitted suggestions and bugs in Discord or on the forums! View and follow [our contributors here](https://github.com/ATTWoWAddon/AllTheThings/graphs/contributors)!
 
+### DB sync for contributors
+
+**Windows and macOS are in Beta. Linux is unverified.** A normal clone
+includes `db/`. Players using the packaged addon can skip this section.
+
+This is **initial preparation for Phase 1**. Keep updating the tracked `db/`.
+Phase 2 would pause updates and retain those files. Removing them in Phase 3
+would require a separate decision. The editable sources in `.contrib/.db/`
+stay in Git. See the [workflow update guide](docs/db-sync-updates.md)
+and its [Traditional Chinese edition](docs/db-sync-updates.zh-TW.md).
+
+[English guide](docs/db-checkout-sync.md) · [Traditional Chinese guide](docs/db-checkout-sync.zh-TW.md) · [DB sync reference and local tests](.contrib/db-sync/README.md)
+
+<details>
+<summary>Set up DB sync and test a checkout step by step</summary>
+
+#### 1. Check your tools
+
+Run `git --version`. Use Git 2.36+ to restore the tracked DB. Public Release
+downloads work without Python, GitHub CLI or a GitHub login.
+
+| Platform | What you need |
+| --- | --- |
+| Windows 10 (1803+) / 11 · Beta | Install Git for Windows if needed. It includes Bash. Windows provides PowerShell 5.1, `curl.exe`, JSON, ZIP and SHA-256 support. |
+| macOS · Beta | Use the system Bash, `curl`, `unzip` and `shasum`. macOS 15+ includes `jq`. On older versions check for `jq`. If Git is missing, run `xcode-select --install`. |
+| Linux · Unverified | Check for Bash 3.2+, `curl`, `jq`, `unzip` with ZipInfo and either `sha256sum` or `shasum`. Packages vary by distribution. |
+
+#### 2. Create a disposable test clone
+
+Use a terminal with [GitHub SSH access](docs/github-ssh-login.md). This shallow
+clone downloads the DB and tools for the trial. For an existing clone with
+the tools, start at its root and save any work in `db/` before continuing.
+
+```sh
+git clone --depth=1 --filter=blob:none --no-tags --sparse --branch CI-test git@github.com:ATTWoWAddon/AllTheThings.git att-db-demo
+cd att-db-demo
+git sparse-checkout set --cone .contrib/db-sync .githooks db tests/db_sync
+git status --short
+git rev-parse HEAD
+```
+
+Expect a clean status and a full commit ID. Check that this ID has a ZIP and
+a checksum manifest in the [weekly Releases](https://github.com/ATTWoWAddon/AllTheThings-DB/releases).
+If the build is pending, the tracked DB still works.
+
+#### 3. Restore Git, download the Release and check the result
+
+Choose one block. Keep that terminal open for the remaining steps.
+
+**Windows PowerShell**
+
+```powershell
+$dbsync = '.\.contrib\db-sync\sync-db.cmd'
+& $dbsync --source repo
+git status --short -- db
+& $dbsync --source release
+Get-Content -Raw (git rev-parse --git-path att-db-sync.json) |
+    ConvertFrom-Json | Select-Object channel, commit, artifact_commit, release_tag
+git rev-parse HEAD
+```
+
+**macOS or Linux, from Bash or zsh**
+
+```sh
+dbsync=./.contrib/db-sync/sync-db.sh
+"$dbsync" --source repo
+git status --short -- db
+"$dbsync" --source release
+jq '{channel, commit, artifact_commit, release_tag}' "$(git rev-parse --git-path att-db-sync.json)"
+git rev-parse HEAD
+```
+
+The Git restore should leave `git status --short -- db` empty. After download,
+expect `channel` to be `release` and `commit` to match `git rev-parse HEAD`.
+The tool checks the file list and SHA-256 hashes before installation.
+
+#### 4. Enable automatic downloads if desired
+
+| Action | Windows PowerShell | Bash or zsh |
+| --- | --- | --- |
+| Install or update once per clone | `& $dbsync --install-hook` | `"$dbsync" --install-hook` |
+| Compare against this copy | `& $dbsync --check-hook` | `"$dbsync" --check-hook` |
+| Update and keep Git settings | `& $dbsync --update-hook` | `"$dbsync" --update-hook` |
+| Roll back the client offline | `& $dbsync --rollback-hook` | `"$dbsync" --rollback-hook` |
+| Sync now | `& $dbsync` | `"$dbsync"` |
+| Return to Git | `& $dbsync --source repo` | `"$dbsync" --source repo` |
+
+Only `post-checkout` is installed. The next commit or branch checkout triggers
+a sync. File-only checkouts leave the restored file alone. If you already
+use custom hooks, follow the installer's instructions.
+
+**Updating an existing hook?** A new DB alone needs no reinstall. Pulling
+changes leaves the installed copy in place. Run `--check-hook` from a
+reviewed copy. A match returns `0`. A different or missing client returns
+`2`. For a different client, run `--update-hook` and check again. For a
+missing client, use `--install-hook`. Stop on errors (`1`).
+
+If an update causes problems, `--rollback-hook` restores the previous verified
+native client for this clone and all linked worktrees. It leaves the DB and
+cache alone. A fresh install has no previous version. See [the update guide](docs/db-sync-updates.md#update-an-installed-client)
+for older checkouts and recovery.
+
+Automatic sync tries the current commit’s **Release → Actions → last verified
+download in this worktree → Git files at HEAD**. A warning identifies the
+fallback. A cached DB can belong to a different commit. Look for `channel`
+set to `cache` and compare `artifact_commit` with `commit`. Run **Sync now**
+again once the build is online. A bad download fails verification. Explicit
+`--source release` and `--source actions` never substitute another source.
+
+#### 5. Run local tests
+
+- **Repeat a switch.** Run the step 3 block again without `--force`. The
+  Git copy should be clean again and the final record should show `release`.
+- **Test a client update.** After installation, run `--check-hook`,
+  `--update-hook` and `--check-hook` from the same copy. All three should
+  succeed without downloading a DB or displacing a backup. To exercise two
+  versions offline, follow [the rollback test](.contrib/db-sync/README.md#e-test-a-client-update-and-rollback-offline).
+- **Check automatic sync.** In the disposable clone, after installing the hook,
+  run the following commands. The historical commit has a published DB.
+
+```sh
+git fetch --depth=1 --no-tags origin 9409e49e2ccc574420d0df5c50c3bf208fa909a0
+git switch --detach FETCH_HEAD
+git switch CI-test
+git status --short -- db
+```
+
+Expect a sync message for each checkout and no final DB changes.
+
+**Try an offline sync.** After a successful Release download, run **Return
+to Git**, disconnect the test clone from the network and run **Sync now**.
+Inspect the record as in step 3. Expect a warning and `cache`. Reconnect
+and run **Sync now** again. Expect `release`.
+
+Git may warn about leaving the historical commit behind in this shallow
+clone. If Git blocks a switch because an installed DB differs from Git,
+save any local edits and run **Return to Git** before retrying. A successful
+checkout alone does not confirm that the hook installed a matching build.
+For local edit protection, offline regression tests and recovery commands,
+see [local test cases](.contrib/db-sync/README.md#local-test-cases).
+
+</details>
+
 ## Special Thanks
 - AmiYuy -- Has helped many times with different aspects of the addon.
 - Sweetlie -- Helped with models for the addon.
