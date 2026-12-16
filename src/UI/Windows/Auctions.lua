@@ -1350,11 +1350,11 @@ app:CreateWindow("Auctions", {
 					description = L.ALL_THE_RECIPES_DESC,
 					SortPriority = 2,
 				}),
-				app.CreateRawText(L.AUCTIONS_UNSOURCED or "Unsourced", {	-- Unsourced
+				app.CreateRawText(rawget(L, "AUCTIONS_UNSOURCED") or "Unsourced", {	-- Unsourced
 					Metas = { "Unsourced" },
 					icon = app.asset("WindowIcon_Unsorted"),
 					Export = true,
-					description = L.AUCTIONS_UNSOURCED_DESC or "Items on the Auction House that have no source in the ATT database yet. If one of them is collectible, please report it to the ATT Discord so it can be sourced.",
+					description = rawget(L, "AUCTIONS_UNSOURCED_DESC") or "Items on the Auction House that have no source in the ATT database yet. If one of them is collectible, please report it to the ATT Discord so it can be sourced.",
 					SortPriority = 3,
 				}),
 				app.CreateRawText(L.TOYS, {	-- Toys
@@ -1522,7 +1522,7 @@ app:CreateWindow("Auctions", {
 										for i,itemID in ipairs(lines) do
 											lines[i] = "i(" .. itemID .. "),\t-- " .. items[itemID]
 										end
-										app:ShowPopupDialogWithMultiLineEditBox(table.concat(lines, "\n"), nil, (L.AUCTIONS_UNSOURCED or "Unsourced") .. " (" .. #lines .. ")")
+										app:ShowPopupDialogWithMultiLineEditBox(table.concat(lines, "\n"), nil, (rawget(L, "AUCTIONS_UNSOURCED") or "Unsourced") .. " (" .. #lines .. ")")
 										return true
 									end,
 									OnUpdate = app.AlwaysShowUpdate,

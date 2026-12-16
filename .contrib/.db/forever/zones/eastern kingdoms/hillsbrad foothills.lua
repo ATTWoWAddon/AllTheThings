@@ -812,10 +812,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 			}),
 			q(1067, {	-- Return to Thunder Bluff
 				sourceQuest = 1066,	-- Blood of Innocents
-				qgs = {
-					2216,	-- Apothecary Lydon
-					5588,	-- Lydon's Toxin
-				},
+				qg = 2216,	-- Apothecary Lydon
+				qi = 5588,	-- Lydon's Toxin
 				coord = { 61.4, 19.2, MAP.HILLSBRAD_FOOTHILLS },
 				maps = { MAP.THUNDER_BLUFF },
 				races = HORDE_ONLY,

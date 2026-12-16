@@ -6,14 +6,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Future Warband Collected",
-		-- TODO: de = "",
+		de = "Zukünftig von der Kriegsmeute gesammelt",	-- TODO: verify it.
 		es = "Recolectado en el futuro por la Banda de guerra",
 		mx = "Coleccionado en el futuro por la Tropa",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Collecté à l'avenir par le bataillon",	-- TODO: verify it.
+		it = "Raccolto in futuro dalla brigata",	-- TODO: verify it.
+		ko = "향후 전투부대 수집",	-- TODO: verify it.
+		pt = "Coletado futuramente pelo Bando de Guerra",	-- TODO: verify it.
+		ru = "Будет собрано отрядом",	-- TODO: verify it.
 		cn = "未来战团已收集",
 		tw = "已持有（未來可供戰隊收集）",
 	},

@@ -1,43 +1,179 @@
-###############################################################################
-# Set default behavior to automatically normalize line endings.
-###############################################################################
+# Repository-wide text and line-ending defaults
 * text=auto
-# executable developer tooling
+
+# Windows batch and shell scripts
+*.bat text eol=crlf
+*.sh text eol=lf
+
+# JavaScript and CommonJS
+*.js text eol=lf
+*.cjs text eol=lf
+
+# Keep Python sources in LF on every platform.
+*.py text eol=lf
+
+# YAML and regular expression files
+*.yaml text eol=lf
+*.yml text eol=lf
+*.regex text eol=lf
+
+# Git hook scripts override the preceding defaults.
 .githooks/* text eol=lf
-.contrib/db-sync/*.py text eol=lf
-.contrib/db-sync/*.sh text eol=lf
-.contrib/db-sync/*.cmd text eol=crlf
-# lua script
+
+# Lua falls back to CRLF. Maintained source and database paths specify their own format below.
 *.lua       text eol=crlf
-/AllTheThings.lua text eol=lf
-/lib/**/*.lua  text eol=lf
-/src/**/*.lua  text eol=lf
-/tests/*.lua     text eol=lf
-/locales/*.lua   text eol=lf
-# project config / tool config
+
+# Parser configurations and XML application/tool configurations
 *.config    text eol=crlf
 App.config text eol=lf
 app.config text eol=lf
 *.exe.config text eol=lf
 *.dll.config text eol=lf
-# WOW addon filelist
+
+# WoW addon manifests
 *.toc       text eol=crlf
-# C# project file
+
+# C# projects and source files
 *.csproj    text eol=lf
-# C# source code
 *.cs        text eol=lf
-# Text files
+
+# Plain text and legacy .text files
 *.text      text eol=crlf
 *.txt       text eol=lf
-# Preserve archived console output and the exact embedded license bytes.
-/.contrib/Harvesters/DBs/Compared_*.txt -text !eol
-/.contrib/src/MiniJSON/MiniJSON-LICENSE.txt -text !eol
-# XML documents and MSBuild files
+
+# XML and MSBuild formats
 *.xml       text eol=lf
 *.props     text eol=lf
 *.targets   text eol=lf
 *.resx      text eol=lf
 *.settings  text eol=lf
+
+# Assets override the preceding text defaults. Later file-type rules retain their precedence.
+/assets/** binary
+
+# Binary resource and tool formats
+*.blp binary
+*.ogg binary
+*.wav binary
+*.ico binary
+*.dll binary
+*.dylib binary
+*.exe binary
+*.so binary
+
+# Visual Studio solutions
+*.sln       text eol=crlf
+*.slnx      text eol=lf
+
+# Markdown documentation
+*.md text eol=lf
+
+# Windows PowerShell 5.1 scripts
+*.ps1 text eol=lf
+
+# Path and file overrides
+
+# Database sync batch scripts
+.contrib/db-sync/*.cmd text eol=crlf
+
+# Runtime Lua, tests and locales use LF.
+/AllTheThings.lua text eol=lf
+/lib/**/*.lua  text eol=lf
+/src/**/*.lua  text eol=lf
+/tests/*.lua     text eol=lf
+/locales/*.lua   text eol=lf
+
+# Preserve archived console output and the exact embedded license bytes.
+/.contrib/Harvesters/DBs/Compared_*.txt -text !eol
+/.contrib/src/MiniJSON/MiniJSON-LICENSE.txt -text !eol
+
+###############################################################################
+# Root-level files
+###############################################################################
+/.editorconfig text eol=lf
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+/.luarc.json text eol=lf
+/.pkgmeta text eol=lf
+/AllTheThings.toc text eol=lf
+/LICENSE text eol=lf
+/setup.cfg text eol=lf
+
+# VS Code workspace configuration
+/.vscode/*.json text eol=lf
+
+# Parser test sources
+/.contrib/src/Parser/tests/*.cs text eol=lf
+# Preserve native third-party and generated C# line endings
+MiniJSON.cs text eol=crlf
+*.Designer.cs text eol=crlf
+# Contributor tools
+/.contrib/.tools/Lua/tests/native-objectdb.cs.txt text eol=lf
+/.contrib/.db/shared/objects/ObjectDB/manifest.json text eol=lf
+/.contrib/.tools/Localization/requirements.txt text eol=lf
+
+# Harvester web page
+/.contrib/Harvesters/OpenItems.html text eol=lf
+
+/.contrib/.raw/ItemDB/*.lua text eol=crlf
+/.contrib/.raw/ItemDB/README.txt text eol=lf
+
+/.contrib/.db/forever/*.lua text eol=lf
+/.contrib/.db/forever/**/*.lua text eol=lf
+
+# Preserve generated Forever Lua output in CRLF.
+/.contrib/.db/forever/.config/exploration/ExplorationPositions.lua text eol=crlf
+"/.contrib/.db/forever/.config/exports/Skill Level Requirements.lua" text eol=crlf
+
+# Season of Discovery Lua data files
+"/.contrib/.db/season of discovery/*.lua" text eol=lf
+"/.contrib/.db/season of discovery/**/*.lua" text eol=lf
+# Preserve generated Season of Discovery Lua outputs in CRLF.
+"/.contrib/.db/season of discovery/00 - Item DB/.dynamic/01 - Classic SOD.lua" text eol=crlf
+"/.contrib/.db/season of discovery/profession db/Skill Level Requirements.lua" text eol=crlf
+
+# Standard Lua database files
+/.contrib/.db/standard/*.lua text eol=lf
+/.contrib/.db/standard/**/*.lua text eol=lf
+
+# Preserve generated Standard Lua output in CRLF.
+"/.contrib/.db/standard/00 - Item DB/.dynamic/01 - Classic Era.lua" text eol=crlf
+"/.contrib/.db/standard/00 - Item DB/.dynamic/02 - TBC.lua" text eol=crlf
+"/.contrib/.db/standard/00 - Item DB/.dynamic/03 - Wrath.lua" text eol=crlf
+"/.contrib/.db/standard/00 - Item DB/.dynamic/04 - Cataclysm.lua" text eol=crlf
+"/.contrib/.db/standard/00 - Item DB/.dynamic/05 - Mists of Pandaria.lua" text eol=crlf
+"/.contrib/.db/standard/00 - Item DB/.dynamic/09 - Shadowlands.lua" text eol=crlf
+"/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/01 - Classic.lua" text eol=crlf
+"/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/02 - TBC.lua" text eol=crlf
+"/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/03 - Wrath.lua" text eol=crlf
+"/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/04 - Cataclysm.lua" text eol=crlf
+"/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/05 - Mists of Pandaria.lua" text eol=crlf
+"/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/10 - Dragonflight.lua" text eol=crlf
+"/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/11 - The War Within.lua" text eol=crlf
+"/.contrib/.db/standard/00 - DB/AssetDB/TBC.lua" text eol=crlf
+
+# Preserve the imported TWW exploration data format in CRLF.
+"/.contrib/.db/standard/00 - DB/ExplorationDB/ExplorationDB - TWW.lua" text eol=crlf
+
+# Shared Lua files
+"/.contrib/.db/shared/*.lua" text eol=lf
+"/.contrib/.db/shared/**/*.lua" text eol=lf
+# Preserve generated shared Lua outputs in CRLF.
+"/.contrib/.db/shared/constants/headerIDs.lua" text eol=crlf
+
+# Normalize Parser input configuration files to LF.
+/.contrib/.db/*.config text eol=lf
+/.contrib/.db/**/*.config text eol=lf
+
+# JSON exports and SDK deployment metadata
+"/.contrib/.db/standard/00 - Item DB/itemDB.json" text eol=lf
+"/.contrib/.db/standard/00 - Item DB/questDB.json" text eol=lf
+/.contrib/Harvesters/RAW_classicItemDB.json text eol=lf
+/.contrib/Harvesters/classicItemDB.json text eol=lf
+/.contrib/Harvesters/classicItemIDs.json text eol=lf
+/.contrib/.tools/*.deps.json text eol=lf
+/.contrib/.tools/*.runtimeconfig.json text eol=lf
+
 ###############################################################################
 # Set default behavior for command prompt diff.
 #
@@ -111,144 +247,3 @@ docs export-ignore
 ###############################################################################
 # using for Git LFS (Large File Storage)
 ###############################################################################
-
-###############################################################################
-# Binary assets
-###############################################################################
-/assets/** binary
-*.blp binary
-*.ogg binary
-*.wav binary
-*.ico binary
-*.dll binary
-*.dylib binary
-*.exe binary
-*.so binary
-
-# VS solution files
-*.sln       text eol=crlf
-*.slnx      text eol=lf
-
-###############################################################################
-# Root-level files
-###############################################################################
-/.coderabbit.yaml text eol=lf
-/.editorconfig text eol=lf
-/.gitattributes text eol=lf
-/.gitignore text eol=lf
-/.luarc.json text eol=lf
-/.pkgmeta text eol=lf
-/.pre-commit-config.yaml text eol=lf
-/AllTheThings.toc text eol=lf
-/LICENSE text eol=lf
-"/Link ATT to WoW.bat" text eol=crlf
-"/Link ATT to WoW.sh" text eol=lf
-/_config.yml text eol=lf
-/setup.cfg text eol=lf
-
-# Markdown documentation
-*.md text eol=lf
-
-# VS Code workspace configuration
-/.vscode/*.json text eol=lf
-
-# GitHub metadata
-/.github/*.yml text eol=lf
-/.github/ISSUE_TEMPLATE/*.yml text eol=lf
-
-# GitHub Actions workflows
-/.github/workflows/*.yml text eol=lf
-
-# Windows PowerShell 5.1 scripts
-*.ps1 text eol=lf
-# Parser test sources
-/.contrib/src/Parser/tests/*.cs text eol=lf
-# Preserve native third-party and generated C# line endings
-MiniJSON.cs text eol=crlf
-*.Designer.cs text eol=crlf
-# Windows harvester batch scripts
-/.contrib/Harvesters/*.bat text eol=crlf
-/.contrib/Harvesters/DBs/*.bat text eol=crlf
-
-# Contributor tools
-/.contrib/.tools/Lua/*.js text eol=lf
-/.contrib/.tools/Lua/tests/*.cjs text eol=lf
-/.contrib/.tools/Lua/tests/native-objectdb.cs.txt text eol=lf
-/.contrib/.db/shared/objects/ObjectDB/manifest.json text eol=lf
-/.contrib/.tools/Localization/*.py text eol=lf
-/.contrib/.tools/Localization/requirements.txt text eol=lf
-/.contrib/.tools/.wago.update.bat text eol=crlf
-
-# Harvester source files
-"/.contrib/Harvesters/Database Harvester/*.py" text eol=lf
-"/.contrib/Harvesters/Exploration Mapping/*.py" text eol=lf
-"/.contrib/Harvesters/WoWHead Harvester/*.js" text eol=lf
-/.contrib/Harvesters/OpenItems.html text eol=lf
-
-# Database developer tools
-/.contrib/.db/*.bat text eol=crlf
-/.contrib/.db/**/*.bat text eol=crlf
-/.contrib/.db/*.py text eol=lf
-/.contrib/.db/**/*.py text eol=lf
-
-/.contrib/.raw/ItemDB/*.lua text eol=crlf
-/.contrib/.raw/ItemDB/README.txt text eol=lf
-
-/.contrib/.db/forever/*.lua text eol=lf
-/.contrib/.db/forever/**/*.lua text eol=lf
-
-# Preserve generated Forever Lua output in CRLF.
-/.contrib/.db/forever/.config/exploration/ExplorationPositions.lua text eol=crlf
-"/.contrib/.db/forever/.config/exports/Skill Level Requirements.lua" text eol=crlf
-
-# Season of Discovery Lua data files
-"/.contrib/.db/season of discovery/*.lua" text eol=lf
-"/.contrib/.db/season of discovery/**/*.lua" text eol=lf
-# Preserve generated Season of Discovery Lua outputs in CRLF.
-"/.contrib/.db/season of discovery/00 - Item DB/.dynamic/01 - Classic SOD.lua" text eol=crlf
-"/.contrib/.db/season of discovery/profession db/Skill Level Requirements.lua" text eol=crlf
-
-# Standard Lua database files
-/.contrib/.db/standard/*.lua text eol=lf
-/.contrib/.db/standard/**/*.lua text eol=lf
-
-# Preserve generated Standard Lua output in CRLF.
-"/.contrib/.db/standard/00 - Item DB/.dynamic/01 - Classic Era.lua" text eol=crlf
-"/.contrib/.db/standard/00 - Item DB/.dynamic/02 - TBC.lua" text eol=crlf
-"/.contrib/.db/standard/00 - Item DB/.dynamic/03 - Wrath.lua" text eol=crlf
-"/.contrib/.db/standard/00 - Item DB/.dynamic/04 - Cataclysm.lua" text eol=crlf
-"/.contrib/.db/standard/00 - Item DB/.dynamic/05 - Mists of Pandaria.lua" text eol=crlf
-"/.contrib/.db/standard/00 - Item DB/.dynamic/09 - Shadowlands.lua" text eol=crlf
-"/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/01 - Classic.lua" text eol=crlf
-"/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/02 - TBC.lua" text eol=crlf
-"/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/03 - Wrath.lua" text eol=crlf
-"/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/04 - Cataclysm.lua" text eol=crlf
-"/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/05 - Mists of Pandaria.lua" text eol=crlf
-"/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/10 - Dragonflight.lua" text eol=crlf
-"/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/11 - The War Within.lua" text eol=crlf
-"/.contrib/.db/standard/00 - DB/AssetDB/TBC.lua" text eol=crlf
-
-# Preserve the imported TWW exploration data format in CRLF.
-"/.contrib/.db/standard/00 - DB/ExplorationDB/ExplorationDB - TWW.lua" text eol=crlf
-
-# Shared Lua files
-"/.contrib/.db/shared/*.lua" text eol=lf
-"/.contrib/.db/shared/**/*.lua" text eol=lf
-# Preserve generated shared Lua outputs in CRLF.
-"/.contrib/.db/shared/constants/headerIDs.lua" text eol=crlf
-
-# Normalize Parser input configuration files to LF.
-/.contrib/.db/*.config text eol=lf
-/.contrib/.db/**/*.config text eol=lf
-
-/.contrib/.tools/ItemBonus.regex text eol=lf
-/.contrib/.tools/SpellEffect.regex text eol=lf
-
-# JSON exports and SDK deployment metadata
-"/.contrib/.db/standard/00 - Item DB/itemDB.json" text eol=lf
-"/.contrib/.db/standard/00 - Item DB/questDB.json" text eol=lf
-/.contrib/Harvesters/RAW_classicItemDB.json text eol=lf
-/.contrib/Harvesters/classicItemDB.json text eol=lf
-/.contrib/Harvesters/classicItemIDs.json text eol=lf
-/.contrib/.tools/*.deps.json text eol=lf
-/.contrib/.tools/*.runtimeconfig.json text eol=lf

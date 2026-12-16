@@ -1523,7 +1523,7 @@ q(84395,_.ResolveQuestData({aqd=
 q(81954,{maps={1425},qss={220350}})}}))),
 h(-825,{
 h(-824,{
-cu(3469,{maps={220,242,250},OnTooltip=function(t,tooltipInfo)if not IsShiftKeyDown()then	tooltipInfo[#tooltipInfo+1]={left="Hold Shift to see the daily boss kills that award this currency.",r=0.6,g=0.8,b=1,wrap=true}return end	local results=t.g if not results then return end	tooltipInfo[#tooltipInfo+1]={left=" "}local function hasQuest(g)for i=1,#g do	local o=g[i] if o.questID or(o.g and hasQuest(o.g))then return true end	end	return false end	local function allSaved(g)for i=1,#g do	local o=g[i] if o.questID then	if not o.saved then return false end	elseif o.g and not o.itemID and not allSaved(o.g)then	return false end	end	return true end	local function add(g,indent)for i=1,#g do	local o=g[i] if o.questID then	tooltipInfo[#tooltipInfo+1]={left=indent..(o.text or o.name or("Quest #"..o.questID)),right=_.GetCompletionIcon(o.saved)}elseif o.g and not o.itemID and hasQuest(o.g)then	if allSaved(o.g)then	tooltipInfo[#tooltipInfo+1]={left=indent..(o.text or o.name or UNKNOWN),right=(COMPLETE or "Complete").." ".._.GetCompletionIcon(true)}else	tooltipInfo[#tooltipInfo+1]={left=indent..(o.text or o.name or UNKNOWN)}add(o.g,indent.."  ")end	end	end	end	add(results,"")end,g={
+cu(3469,{maps={220,242,250,10001},OnTooltip=function(t,tooltipInfo)if not IsShiftKeyDown()then	tooltipInfo[#tooltipInfo+1]={left="Hold Shift to see the daily boss kills that award this currency.",r=0.6,g=0.8,b=1,wrap=true}return end	local results=t.g if not results then return end	tooltipInfo[#tooltipInfo+1]={left=" "}local function hasQuest(g)for i=1,#g do	local o=g[i] if o.questID or(o.g and hasQuest(o.g))then return true end	end	return false end	local function allSaved(g)for i=1,#g do	local o=g[i] if o.questID then	if not o.saved then return false end	elseif o.g and not o.itemID and not allSaved(o.g)then	return false end	end	return true end	local function add(g,indent)for i=1,#g do	local o=g[i] if o.questID then	tooltipInfo[#tooltipInfo+1]={left=indent..(o.text or o.name or("Quest #"..o.questID)),right=_.GetCompletionIcon(o.saved)}elseif o.g and not o.itemID and hasQuest(o.g)then	if allSaved(o.g)then	tooltipInfo[#tooltipInfo+1]={left=indent..(o.text or o.name or UNKNOWN),right=(COMPLETE or "Complete").." ".._.GetCompletionIcon(true)}else	tooltipInfo[#tooltipInfo+1]={left=indent..(o.text or o.name or UNKNOWN)}add(o.g,indent.."  ")end	end	end	end	add(results,"")end,g={
 inst(2974,{
 hqt(96193,{an="n:247195",isDaily=1}),
 hqt(96192,{an="n:247206",isDaily=1}),
@@ -1626,7 +1626,7 @@ qo(2,{crs={10440},providers={{"i",272024}}}),
 qo(3,{crs={10812},providers={{"i",272025}}}),
 i(271994,{b=1})}}),
 q(96088,{coords={
-[1434]={{28.4,75.8}}},isWeekly=1,lvl=60,qgs={227853},g={
+[1434]={{28.4,75.8}}},isWeekly=1,lvl=60,maps={220,9974,10001},qgs={227853},g={
 qo(1,{crs={5709},providers={{"i",272026}}}),
 qo(2,{crs={247234},providers={{"i",272027}}}),
 qo(3,{crs={261809},providers={{"i",272028}}}),

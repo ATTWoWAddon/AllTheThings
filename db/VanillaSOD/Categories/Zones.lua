@@ -4106,7 +4106,7 @@ q(5891,{coords={
 [1448]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=48,qgs={9529},r=1,requireSkill=333,sourceQuests={4102},g={
 i(11516,{b=1,q=1,requireSkill=333})}}),
 q(4112,{coords={
-[1448]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=48,qgs={9529},r=1,repeatable=1,requireSkill=333,sourceQuests={4112},g={
+[1448]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=48,qgs={9529},r=1,repeatable=1,requireSkill=333,sourceQuests={5891},g={
 i(11516,{b=1,q=1,requireSkill=333})}}),
 q(5884,{coords={
 [1448]={{54.2,86.7}}},cost={{"i",11514,4}},learnedAt=225,lvl=48,qgs={9528},r=2,requireSkill=182,sourceQuests={4101},g={
@@ -6815,7 +6815,7 @@ qo(1,{crs={1988,1989},providers={{"i",10639},{"o",152094}}}),
 qo(2,{providers={{"i",10641},{"o",152095}}}),
 qo(3,{crs={1986},providers={{"i",10640}}})}}),
 q(3522,{coords={
-[1438]={{60.8,42}}},lvl=2,qgs={8583},qis={10642},r=2,sourceQuests={3522},g={
+[1438]={{60.8,42}}},lvl=2,qgs={8583},qis={10642},r=2,sourceQuests={3521},g={
 s(160116,10655,{b=1,f=4,loc=46,q=1}),
 s(160117,10656,{b=1,f=6,loc=42,q=1})}}),
 q(77574,{c={5},coords={

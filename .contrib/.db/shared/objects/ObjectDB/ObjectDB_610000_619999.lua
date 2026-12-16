@@ -1120,6 +1120,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			en = "Spectral Iron Deposit",
 		},
 	},
+[613773] = {
+		readable = "Ashen Soil",
+		model = 189528,
+		text = {
+			en = "Ashen Soil",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			-- TODO: mx = "",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [613789] = {
 		readable = "Paint Globule",
 		model = 5465249,

@@ -4746,15 +4746,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 				},
 				timeline = { ADDED_12_1_5 },
 				groups = {
-					i(TRICKY_TREAT, {
-						cost = { { "i", DRUSTVAR_CHOC, 1 } },
-					}),
-					i(TRICKY_TREAT, {
-						cost = { { "i", DUSKWOOD_CARAMEL, 1 } },
-					}),
-					i(TRICKY_TREAT, {
-						cost = { { "i", FELWOOD_FUDGE, 1 } },
-					}),
+					i(TRICKY_TREAT, { cost = { { "i", DRUSTVAR_CHOC, 1 } } }),
+					i(TRICKY_TREAT, { cost = { { "i", DUSKWOOD_CARAMEL, 1 } } }),
+					i(TRICKY_TREAT, { cost = { { "i", FELWOOD_FUDGE, 1 } } }),
 				},
 			}),
 			n(109688, {	-- Woim <Pet Vendor>

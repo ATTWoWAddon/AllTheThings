@@ -141,14 +141,6 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 			}),
 			q(5202, {	-- A Strange Red Key
 				qs = 13140,	-- Blood Red Key (QS!)
-				crs = {
-					7118,	-- Jaedenar Darkweaver
-					7114,	-- Jaedenar Enforcer
-					9862,	-- Jaedenar Legionnaire
-					7120,	-- Jaedenar Warlock
-					14523,	-- Ulathek
-					14522,	-- Ur'dan
-				},
 				lvl = 49,
 			}),
 			q(8419, {	-- An Imp's Request
@@ -1543,10 +1535,12 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 		n(ZONE_DROPS, {
 			i(13140, {	-- Blood Red Key
 				crs = {
-					7118,	-- Jaedendar Darkweaver
-					7114,	-- Jaedendar Enforcer
-					9862,	-- Jaedendar Legionnaire
-					7120,	-- Jaedendar Warlock
+					7118,	-- Jaedenar Darkweaver
+					7114,	-- Jaedenar Enforcer
+					9862,	-- Jaedenar Legionnaire
+					7120,	-- Jaedenar Warlock
+					14523,	-- Ulathek
+					14522,	-- Ur'dan
 				},
 			}),
 			i(11515, {	-- Corrupted Soul Shard

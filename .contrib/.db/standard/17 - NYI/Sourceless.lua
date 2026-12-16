@@ -631,8 +631,6 @@ root(ROOTS.Sourceless, bubbleDownFiltered({
 				q(79187),	-- Looting "Blueprint Bundle" in Hallowfall, 2 Radiant Remnants
 				q(81466),	-- Obtained in Valdrakken
 				q(81696),	-- Report to the Trading Post (D)
-				q(83214),	-- Obtained in Hallowfall
-				q(83034),	-- Obtained in Hallowfall
 			}),
 
 			-- 11.0.2
@@ -680,12 +678,6 @@ root(ROOTS.Sourceless, bubbleDownFiltered({
 			-- 11.2.7
 			expansion(EXPANSION.TWW, patch(2,7), {
 				q(84833),	-- Obtained in The Waking Shores
-			}),
-		}),
-		expansion(EXPANSION.MID, {
-			-- 12.0.0
-			expansion(EXPANSION.MID, patch(0,0,1), {
-				q(94747),	--
 			}),
 		}),
 	}),

@@ -9,8 +9,8 @@ createLocalizationString({
 		es = "Demente ",
 		mx = "Enfermo ",
 		fr = "Insensé ",
-		-- TODO: it = "",
-		-- TODO: ko = "",
+		it = "Folle ",	-- TODO: verify it.
+		ko = "광기 ",	-- TODO: verify it.
 		pt = "Insano ",
 		ru = "Безумный ",
 		cn = "疯狂 ",

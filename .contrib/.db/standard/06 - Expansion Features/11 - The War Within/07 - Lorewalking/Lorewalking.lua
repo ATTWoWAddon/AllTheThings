@@ -113,7 +113,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					q(84779, {	-- Lorewalking: The Blade's Gambit
 						sourceQuest = 84371,	-- Lorewalking: The Blade and the High Priest
 						qg = 231891,	-- Lorewalker Cho
-						coord = { 61.5, 71.0, 20 },	-- Keeper's Rest
+						coord = { 59.8, 76.1, 20 },	-- Keeper's Rest
 						isRepeatable = true,
 					}),
 					q(84782, {	-- Lorewalking: The Blade's Past

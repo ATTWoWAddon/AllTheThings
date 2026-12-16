@@ -95,26 +95,14 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			n(ACHIEVEMENTS, {
 				ach(11762, {timeline = {ADDED_7_2_0}}),	-- Can I Get A Helya (Trial of Valor)
 				ach(11394, {	-- Trial of Valor
-					crit(34578, {	-- Odyn
-						_encounter = { ODYN, DIFFICULTY.RAID.MULTI.ALL },
-					}),
-					crit(34800, {	-- Guarm
-						_encounter = { GUARM, DIFFICULTY.RAID.MULTI.ALL },
-					}),
-					crit(34799, {	-- Helya
-						_encounter = { HELYA, DIFFICULTY.RAID.MULTI.ALL },
-					}),
+					crit(34578, { _encounter = { ODYN, DIFFICULTY.RAID.MULTI.ALL } }),	-- Odyn
+					crit(34800, { _encounter = { GUARM, DIFFICULTY.RAID.MULTI.ALL } }),	-- Guarm
+					crit(34799, { _encounter = { HELYA, DIFFICULTY.RAID.MULTI.ALL } }),	-- Helya
 				}),
 				ach(11426, {	-- Heroic: Trial of Valor
-					crit(34839, {	-- Odyn
-						_encounter = { ODYN, DIFFICULTY.RAID.HEROIC },
-					}),
-					crit(34841, {	-- Guarm
-						_encounter = { GUARM, DIFFICULTY.RAID.HEROIC },
-					}),
-					crit(34840, {	-- Helya
-						_encounter = { HELYA, DIFFICULTY.RAID.HEROIC },
-					}),
+					crit(34839, { _encounter = { ODYN, DIFFICULTY.RAID.HEROIC } }),	-- Odyn
+					crit(34841, { _encounter = { GUARM, DIFFICULTY.RAID.HEROIC } }),	-- Guarm
+					crit(34840, { _encounter = { HELYA, DIFFICULTY.RAID.HEROIC } }),	-- Helya
 				}),
 				ach(11403),	-- Trial of Valor Guild Run
 			}),
@@ -142,6 +130,14 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					iensemble(143509, { classes = CLOTH_CLASSES }),	-- Ensemble: Vestment of the Chosen Dead
 				}),
 				BossOnly(ODYN, {
+					i(140658, {	-- Skull of Nithogg
+						timeline = { ADDED_7_2_5 },
+						minReputation = { FACTION_VALAJAR, EXALTED },
+					}),
+					i(140659, {	-- Skull of Shar'thos
+						timeline = { ADDED_7_2_5 },
+						minReputation = { FACTION_VALAJAR, EXALTED },
+					}),
 					i(142110),	-- Vantus Rune Technique: Odyn [Rank 1] (RECIPE!)
 					i(142104),	-- Vantus Rune Technique: Odyn [Rank 2] (RECIPE!)
 				}),
@@ -168,7 +164,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				}),
 				BossOnly(GUARM, {
 					ach(11386, {	-- Boneafide Tri Tip
-						crs = { 116404 },	-- Guarm's Chew Toy
+						cr = 116404,	-- Guarm's Chew Toy
 					}),
 				}),
 				BossOnly(HELYA, {
@@ -203,9 +199,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				BossOnly(ODYN),
 				BossOnly(GUARM),
 				BossOnly(HELYA, {
-					ach(11581, {	-- Ahead of the Curve: Helya
-						timeline = { REMOVED_7_2_0 },
-					}),
+					ach(11581, { timeline = { REMOVED_7_2_0 } }),	-- Ahead of the Curve: Helya
 				}),
 			}),
 			Difficulty(DIFFICULTY.RAID.HEROIC).AddGroups({
@@ -234,18 +228,10 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						timeline = { REMOVED_8_0_1 },
 						groups = {
 							title(347),	-- The Chosen
-							iensemble(143508, {	-- Ensemble: Vestment of the Chosen Dead
-								classes = CLOTH_CLASSES,
-							}),
-							iensemble(143512, {	-- Ensemble: Garb of the Chosen Dead
-								classes = LEATHER_CLASSES,
-							}),
-							iensemble(143516, {	-- Ensemble: Chains of the Chosen Dead
-								classes = MAIL_CLASSES,
-							}),
-							iensemble(143520, {	-- Ensemble: Funerary Plate of the Chosen Dead
-								classes = PLATE_CLASSES,
-							}),
+							iensemble(143508, { classes = CLOTH_CLASSES }),	-- Ensemble: Vestment of the Chosen Dead
+							iensemble(143512, { classes = LEATHER_CLASSES }),	-- Ensemble: Garb of the Chosen Dead
+							iensemble(143516, { classes = MAIL_CLASSES }),	-- Ensemble: Chains of the Chosen Dead
+							iensemble(143520, { classes = PLATE_CLASSES }),	-- Ensemble: Funerary Plate of the Chosen Dead
 						},
 					}),
 				}),

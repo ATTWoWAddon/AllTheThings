@@ -933,6 +933,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 					i(6195),	-- Wax-polished Armor
 				},
 			}),
+			n(210107, {	-- Kackle
+				coords = {
+					{ 49.8, 60.4, MAP.LOCH_MODAN },
+					{ 50.2, 53.8, MAP.LOCH_MODAN },
+					{ 52.8, 56.8, MAP.LOCH_MODAN },
+					{ 54.4, 52.4, MAP.LOCH_MODAN },
+					{ 55.6, 57.0, MAP.LOCH_MODAN },
+					{ 57.2, 64.4, MAP.LOCH_MODAN },
+					{ 58.0, 56.0, MAP.LOCH_MODAN },
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				isBounty = true,
+			}),
 			n(2476, {	-- Large Loch Crocolisk
 				coords = {
 					{ 58.8, 28.2, MAP.LOCH_MODAN },

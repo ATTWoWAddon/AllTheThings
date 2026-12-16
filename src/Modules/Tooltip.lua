@@ -854,6 +854,16 @@ app.WipeTooltipInfoCache = WipeTooltipInfoCache
 -- The tooltips which show a search result whose contents are still being put together (see the Background Search Results)
 -- Not every tooltip asks again by itself (e.g. one for a link, or one shown by a script), so they are told once it is done
 local TooltipsLoadingContents = setmetatable({}, { __mode = "k" })
+-- Whether the game can't put a tooltip together again from addon code: a unit inside an instance (its unit, GUID and
+-- name can be secret there, and Blizzard's unit line handlers then error), or anything whose data is secret.
+local function CannotRefreshTooltip(tooltip)
+	local data = tooltip.GetPrimaryTooltipData and tooltip:GetPrimaryTooltipData()
+	if not data then return end
+	local ttType = data.type
+	if issecretvalue(ttType) or issecretvalue(data.guid) then return true end
+	local types = Enum.TooltipDataType
+	return types and ttType == types.Unit and IsInInstance()
+end
 app.RefreshTooltipsLoadingContents = function()
 	-- (refreshing one can put it back into the table)
 	local tooltips = {}
@@ -864,7 +874,9 @@ app.RefreshTooltipsLoadingContents = function()
 	for _,tooltip in ipairs(tooltips) do
 		if tooltip:IsVisible() then
 			tooltip.ATT_AttachComplete = nil
-			if tooltip.RefreshData then
+			if CannotRefreshTooltip(tooltip) then
+				-- leave it be: the next time it is shown, the finished result is attached
+			elseif tooltip.RefreshData then
 				-- has the game put together what the tooltip shows again, which attaches the result anew
 				tooltip:RefreshData()
 			else
@@ -1194,6 +1206,9 @@ do
 	end
 	app.AddEventHandler("OnCurrentMapIDChanged", WipeCandidates)
 	app.AddEventHandler("OnRefreshComplete", WipeCandidates)
+	-- The candidates hold finished tooltip text, so quest log and bag changes (objective progress like "4/8") must
+	-- rebuild them too, or a hover in combat keeps showing the counts from when they were built
+	app.WipeSecretTooltipCandidates = WipeCandidates
 
 	-- A single refused comparison can come from a tainted tooltip path, but a client which refuses every time (as retail
 	-- does since 12.1.7) would make each hover build candidates for nothing. After this many refusals in a row, with

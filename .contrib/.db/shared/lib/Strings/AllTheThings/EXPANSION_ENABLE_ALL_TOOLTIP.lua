@@ -6,7 +6,7 @@ createLocalizationString({
 		en = "Show content from all expansions",
 		de = "Inhalte aller Erweiterungen anzeigen",
 		es = "Mostrar contenido de todas las expansiones",
-		-- TODO: mx = "",
+		mx = "Mostrar contenido de todas las expansiones",	-- TODO: verify it.
 		fr = "Afficher le contenu de toutes les extensions",
 		it = "Mostra contenuti da tutte le espansioni",
 		ko = "모든 확장팩 콘텐츠 표시",

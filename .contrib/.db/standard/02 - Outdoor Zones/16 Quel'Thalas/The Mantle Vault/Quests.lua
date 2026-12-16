@@ -117,10 +117,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 					qg = 262607,	-- Dagran Thaurissan II
 					coord = { 52.7, 74.2, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 					groups = {
-						i(286030),	-- Coredweller's Cover
 						i(286023),	-- Coif of the Lost Edict
-						i(286048),	-- Unearthed Sentinel's Helm
+						i(286030),	-- Coredweller's Cover
 						i(286037),	-- Hood of Buried Memories
+						i(286048),	-- Unearthed Sentinel's Helm
 					},
 				}),
 				q(95756, {	-- Disrupt the Matrix
@@ -150,10 +150,20 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 		}),
 		header(HEADERS.Achievement, 62515, {	-- Sojourner of the Mantle Vault
 			header(HEADERS.AchCriteria, 62515.01, {	-- Explosive Expectations
-				q(95837, {	-- Pure Abundance
+				q(100407, {	-- Lifeblood
+					description = "Quest is pushed once you step into the liquid Azerite in given area",
 					sourceQuest = 98130,	-- Blood from the Soul
+					coord = { 23.1, 37.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					isBreadcrumb = true,
+				}),
+				q(95837, {	-- Pure Abundance
 					qg = 262859,	-- Daonan Hael
+					sourceQuests = {
+						98130,	-- Blood from the Soul
+						100407,	-- Lifeblood
+					},
 					coord = { 51.6, 80.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					qi = 271104,	-- Pure Azerite Chunk (QI!)
 				}),
 			}),
 			--header(HEADERS.AchCriteria, 62515.02, { }),	-- A Brother from Another Mother

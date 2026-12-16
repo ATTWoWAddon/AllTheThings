@@ -90,7 +90,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 		n(QUESTS, {
 			q(92500, {	-- A Bit of the Sky
 				sourceQuest = 92171,	-- Taking to New Heights
-				qg = 254131,	-- Skylord Omnuron
+				qg = 254131,	-- Skylord Omnuron <Druid of the Talon>
 				coord = { 54.2, 63.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
@@ -105,7 +105,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96964, {	-- A Clever Creature
-				qg = 267158,	-- Jereman
+				sourceQuest = 96931,	-- Heading Up the Mountain
+				description = "Click the Crow Effigy here to summon Jereman.",
+				qg = 267158,	-- Jereman <Wild God>
 				coord = { 41.4, 45.0, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
@@ -146,14 +148,21 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96622, {	-- A Rest Without Pain
+				sourceQuest = 96616,	-- Herbs for the Bruised and Weary
 				qg = 244512,	-- Ortak Lomgok
 				coord = { 13.0, 52.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Poultice Delivered to Enho
-					objective(2),	-- 0/1 Poultice Delivered to Maruke
+					objective(1, {	-- 0/1 Poultice Delivered to Enho
+						provider = { "n", 265862 },	-- Enho Runehoof
+						coord = { 12.8, 53.7, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Poultice Delivered to Maruke
+						provider = { "n", 265895 },	-- Maruke
+						coord = { 11.8, 48.6, MAP.MOUNT_HYJAL },
+					}),
 					i(255729),	-- Manual: Major Healing Potion
 				},
 			}),
@@ -222,9 +231,18 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 57,
 				groups = {
-					objective(1),	-- 0/1 Thorn seed planted near inn
-					objective(2),	-- 0/1 Thorn seed planted near storage tower
-					objective(3),	-- 0/1 Thorn seed planted near group of trees
+					objective(1, {	-- 0/1 Thorn seed planted near inn
+						provider = { "o", 613773 },	-- Ashen Soil
+						coord = { 71.3, 48.7, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Thorn seed planted near storage tower
+						provider = { "o", 659199 },	-- Ashen Soil
+						coord = { 69.3, 45.5, MAP.MOUNT_HYJAL },
+					}),
+					objective(3, {	-- 0/1 Thorn seed planted near group of trees
+						provider = { "o", 659200 },	-- Ashen Soil
+						coord = { 70.2, 48.6, MAP.MOUNT_HYJAL },
+					}),
 					i(275649),	-- Bramblebark Barrier
 				},
 			}),
@@ -271,13 +289,16 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(96302, {	-- Arch Absolution
-				qg = 264795,	-- Marn Euhorn
-				qi = 273801,	-- Marn's Warding Incense (PQI!)
+				sourceQuest = 92017,	-- Cleansing Winds
+				qg = 264795,	-- Marn Euhorn <Cenarion Circle>
 				coord = { 68.4, 46.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
 				groups = {
-					objective(1),	-- 0/1 Warding Ritual performed
+					objective(1, {	-- 0/1 Warding Ritual performed
+						provider = { "i", 273801 },	-- Marn's Warding Incense
+						coord = { 70.8, 40.4, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(92015, {	-- Area Denial Skunks
@@ -294,14 +315,15 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96025, {	-- As the Crow Flies
+				sourceQuest = 96003,	-- Drawing Down the Malevolent
 				qg = 263406,	-- Elaena Moonwhisper
 				coord = { 43.8, 32.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 			}),
 			q(92335, {	-- Ashes of the Legion Ascent
-				sourceQuest = 96931,	-- Heading Up the Mountain
-				qg = 259695,	-- Renalard
+				sourceQuest = 96964,	-- A Clever Creature
+				qg = 259695,	-- Renalard <Wild God>
 				coord = { 60.0, 49.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
@@ -395,6 +417,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(93825, {	-- Barkbound Blessings
+				sourceQuest = 91697,	-- Meet the Elders
 				qg = 260661,	-- Suma Mossmane
 				coord = { 20.8, 79.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -426,7 +449,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(91698, {	-- Barkskin Breakout
 				qg = 244425,	-- Barkskin Matriarch
-				coord = { 29.0, 58.4, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 29.0, 58.4, MAP.MOUNT_HYJAL },
+					{ 31.5, 58.5, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
@@ -437,6 +463,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96550, {	-- Battle Recall
+				sourceQuest = 92100,	-- Anywhere But Here
 				provider = { "o", 654121 },	-- Embroidered Scabbard
 				qi = 274795,	-- Embroidered Scabbard (PQI!)
 				coord = { 8.8, 46.5, MAP.MOUNT_HYJAL },
@@ -478,6 +505,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(93422, {	-- Blackthorne Blackout
+				sourceQuests = {
+					96303,	-- Memory Mist
+					93127,	-- Summit Sentries
+				},
 				qg = 255151,	-- Rhylin Stonethorn
 				coord = { 70.6, 51.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -543,7 +574,6 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(97010, {	-- Blind Vengeance
 				sourceQuest = 97009,	-- Maerion's Misery
 				qg = 267097,	-- Maerion Thaelemaches
-				qi = 276145,	-- Explosive Runeshard (PQI!)
 				coords = {
 					{ 53.4, 33.4, MAP.MOUNT_HYJAL },
 					{ 63.2, 25.8, MAP.MOUNT_HYJAL },
@@ -551,12 +581,15 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
 				groups = {
-					objective(1),	-- 0/1 Explosive Runeshards detonated
+					objective(1, {	-- 0/1 Explosive Runeshards detonated
+						provider = { "i", 276145 },	-- Explosive Runeshard
+					}),
 					i(276337),	-- Thaelemaches' Talisman
 				},
 			}),
 			q(96957, {	-- Bone Sweet Bone
-				qg = 267113,	-- Marrosis
+				sourceQuest = 96939,	-- The Balance of Life and Death
+				qg = 267113,	-- Marrosis <Wild God>
 				coord = { 27.0, 50.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
@@ -634,7 +667,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 57,
 			}),
 			q(92017, {	-- Cleansing Winds
-				qg = 264795,	-- Marn Euhorn
+				qg = 264795,	-- Marn Euhorn <Cenarion Circle>
 				coord = { 68.4, 46.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
@@ -733,7 +766,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(93584, {	-- Cult Closure
-				qg = 254915,	-- Thisalee Crow
+				qg = 254915,	-- Thisalee Crow <Druid of the Talon>
 				coord = { 69.0, 49.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
@@ -747,6 +780,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(93826, {	-- Deal Dread to Deadwood
+				sourceQuest = 91697,	-- Meet the Elders
 				qg = 256627,	-- Elder Mistpaw <The Wise>
 				coord = { 21.6, 79.0, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -797,13 +831,28 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(96003, {	-- Drawing Down the Malevolent
 				sourceQuest = 92960,	-- Siphoned Ephemeral Essence
 				qg = 263406,	-- Elaena Moonwhisper
-				qi = 271879,	-- Eye of Endless Influence (PQI!)
 				coord = { 43.8, 32.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Bethra'zel slain
-					objective(2),	-- 0/1 Mazzogore slain
+					objective(1, {	-- 0/1 Bethra'zel slain
+						description = "Use the Eye of Endless Influence on Bethra'zel to weaken him (he becomes Bethra'zel the Feeble) so he can be killed.",
+						providers = {
+							{ "n", 263427 },	-- Bethra'zel the Feeble
+							{ "i", 271879 },	-- Eye of Endless Influence
+						},
+						coord = { 58.6, 32.1, MAP.MOUNT_HYJAL },
+						cr = 263394,	-- Bethra'zel
+					}),
+					objective(2, {	-- 0/1 Mazzogore slain
+						description = "Use the Eye of Endless Influence on Mazzogore to weaken him (he becomes Mazzogore the Weak) so he can be killed.",
+						providers = {
+							{ "n", 263426 },	-- Mazzogore the Weak
+							{ "i", 271879 },	-- Eye of Endless Influence
+						},
+						coord = { 50.6, 39.8, MAP.MOUNT_HYJAL },
+						cr = 252457,	-- Mazzogore
+					}),
 					i(275630),	-- Depleted Eye of Influence
 				},
 			}),
@@ -1063,6 +1112,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(92446, {	-- Head Scratcher
+				sourceQuest = 92609,	-- Feathers in Flight [H]
 				qg = 244511,	-- Zet'gan
 				qi = 251780,	-- Rabbit Carcass (PQI!)
 				coord = { 14.0, 54.8, MAP.MOUNT_HYJAL },
@@ -1232,9 +1282,18 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Solstice found
-					objective(2),	-- 0/1 Whisperfur found
-					objective(3),	-- 0/1 Brie found
+					objective(1, {	-- 0/1 Solstice found
+						provider = { "n", 255685 },	-- Solstice <Wild Demikitten>
+						coord = { 38.5, 47.4, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Whisperfur found
+						provider = { "n", 255771 },	-- Whisperfur <Wild Demikitten>
+						coord = { 27.1, 62.0, MAP.MOUNT_HYJAL },
+					}),
+					objective(3, {	-- 0/1 Brie found
+						provider = { "n", 255773 },	-- Brie <Wild Demikitten>
+						coord = { 41.9, 36.8, MAP.MOUNT_HYJAL },
+					}),
 					i(276338),	-- Claw of Shalla'kal
 				},
 			}),
@@ -1305,23 +1364,32 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(91697, {	-- Meet the Elders
+				sourceQuest = 93831,	-- Sweetpaw Jam
 				qg = 256646,	-- Osi Mistpaw
 				coord = { 21.0, 80.0, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Elder Pinespeaker met
-					objective(2),	-- 0/1 Elder Mistpaw met
+					objective(1, {	-- 0/1 Elder Pinespeaker met
+						provider = { "n", 256650 },	-- Elder Pinespeaker
+						coord = { 21.7, 79.4, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Elder Mistpaw met
+						provider = { "n", 256627 },	-- Elder Mistpaw <The Wise>
+						coord = { 21.8, 78.9, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(96303, {	-- Memory Mist
-				qg = 254915,	-- Thisalee Crow
-				qi = 273857,	-- Enchanted Branch (PQI!)
+				sourceQuest = 93584,	-- Cult Closure
+				qg = 254915,	-- Thisalee Crow <Druid of the Talon>
 				coord = { 69.0, 49.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/5 Wisp released
+					objective(1, {	-- 0/5 Wisp released
+						provider = { "i", 273857 },	-- Enchanted Branch
+					}),
 				},
 			}),
 			q(93197, {	-- Mending Communications
@@ -1423,8 +1491,12 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(91696, {	-- Open Season
+				sourceQuest = 91698,	-- Barkskin Breakout
 				qg = 244425,	-- Barkskin Matriarch
-				coord = { 29.0, 58.4, MAP.MOUNT_HYJAL },
+				coords = {
+					{ 29.0, 58.4, MAP.MOUNT_HYJAL },
+					{ 31.5, 58.5, MAP.MOUNT_HYJAL },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
@@ -1441,17 +1513,18 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(92169, {	-- Paying Back the Pact
 				sourceQuest = 90647,	-- The Staff of the Mountain
 				qg = 40833,	-- Tiala Whitemane
-				qi = 267079,	-- Staff of the Mountain (PQI!)
 				coord = { 68.8, 50.4, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
 					objective(1),	-- 0/10 Slay Blackthorne Pact Members
-					objective(2),	-- 0/1 Test the Staff of the Mountain
+					objective(2, {	-- 0/1 Test the Staff of the Mountain
+						provider = { "i", 267079 },	-- Staff of the Mountain
+					}),
 				},
 			}),
 			q(96301, {	-- Power Wash
-				qg = 264795,	-- Marn Euhorn
+				qg = 264795,	-- Marn Euhorn <Cenarion Circle>
 				qi = 274162,	-- Venom-dripping Heart (PQI!)
 				coord = { 68.4, 46.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1495,7 +1568,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(93617, {	-- Prey and Predator
-				qg = 255693,	-- Kala'th
+				sourceQuest = 96978,	-- Violent Venison
+				qg = 255693,	-- Kala'th <Wild Demigod>
 				coord = { 28.6, 43.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
@@ -1596,10 +1670,16 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 52,
 			}),
 			q(92016, {	-- Rootwork
-				qg = 264795,	-- Marn Euhorn
+				sourceQuest = 92017,	-- Cleansing Winds
+				qg = 264795,	-- Marn Euhorn <Cenarion Circle>
 				coord = { 68.4, 46.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
+				groups = {
+					objective(1, {	-- Nordrassil's deep roots examined
+						coord = { 74.4, 36.5, MAP.MOUNT_HYJAL },
+					}),
+				},
 			}),
 			q(91754, {	-- Rub Some Dirt In It
 				qg = 248367,	-- Hyacinth
@@ -1686,18 +1766,22 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(96979, {	-- Sacred Refreshment
 				qg = 267109,	-- Galvinquam Leafsyre
-				qi = 275991,	-- Galvinquam's Drinking Gourd (PQI!)
 				coord = { 32.8, 54.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
 				groups = {
-					objective(1),	-- 0/1 Galvinquam's Drinking Gourd refilled
+					objective(1, {	-- 0/1 Galvinquam's Drinking Gourd refilled
+						provider = { "i", 275991 },	-- Galvinquam's Drinking Gourd
+						coord = { 41.4, 44.9, MAP.MOUNT_HYJAL },
+					}),
 				},
 			}),
 			q(97001, {	-- Sawyer's Legacy
+				sourceQuest = 97000,	-- Grain of Memory
 				provider = { "o", 656815 },	-- Old Wardrobe
 				qi = 276099,	-- Sawyer Family Ledger (PQI!)
 				coord = { 33.3, 41.0, MAP.MOUNT_HYJAL },
+				maps = { MAP.UNDERCITY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 54,
@@ -1737,8 +1821,23 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Battery cables connected
-					objective(2),	-- 0/1 Left and right gears adjusted
+					objective(1, {	-- 0/1 Battery cables connected
+						providers = {
+							{ "n", 250812 },	-- Battery
+							{ "n", 250856 },	-- Battery
+						},
+						coord = { 60.6, 61.1, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Left and right gears adjusted
+						providers = {
+							{ "n", 250783 },	-- Gear Adjustment
+							{ "n", 250819 },	-- Gear Adjustment
+						},
+						coords = {
+							{ 60.6, 61.4, MAP.MOUNT_HYJAL },
+							{ 60.4, 61.2, MAP.MOUNT_HYJAL },
+						},
+					}),
 				},
 			}),
 			q(92960, {	-- Siphoned Ephemeral Essence
@@ -1767,7 +1866,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(91883, {	-- Spear of the Skylord
-				qg = 254131,	-- Skylord Omnuron
+				qg = 254131,	-- Skylord Omnuron <Druid of the Talon>
 				coord = { 54.2, 63.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 55,
@@ -1794,7 +1893,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(92317, {	-- Stolen Life
 				sourceQuest = 96939,	-- The Balance of Life and Death
-				qg = 267113,	-- Marrosis
+				qg = 267113,	-- Marrosis <Wild God>
 				coord = { 27.0, 50.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
@@ -1827,6 +1926,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(93127, {	-- Summit Sentries
+				sourceQuest = 93407,	-- A Thorn in the Paw
 				qg = 40833,	-- Tiala Whitemane
 				coord = { 68.8, 50.4, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1931,7 +2031,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(96939, {	-- The Balance of Life and Death
-				qg = 267158,	-- Jereman
+				sourceQuest = 96931,	-- Heading Up the Mountain
+				description = "Click the Crow Effigy here to summon Jereman.",
+				qg = 267158,	-- Jereman <Wild God>
 				coord = { 41.4, 45.0, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
@@ -2251,7 +2353,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96971, {	-- To Outfox a Demon
-				qg = 259695,	-- Renalard
+				sourceQuest = 96964,	-- A Clever Creature
+				qg = 259695,	-- Renalard <Wild God>
 				qi = 275957,	-- Tuft of Fox Fur (PQI!)
 				coord = { 60.0, 49.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -2280,6 +2383,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(95248, {	-- To the Summit of Eternity [H]
+				sourceQuests = {
+					95026,	-- Blight No More [H]
+					92592,	-- Final Death [H]
+					92446,	-- Head Scratcher
+				},
 				qg = 244511,	-- Zet'gan
 				coord = { 14.0, 54.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -2299,6 +2407,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96991, {	-- Trail Assist
+				sourceQuest = 96979,	-- Sacred Refreshment
 				qg = 267109,	-- Galvinquam Leafsyre
 				qi = 275998,	-- Galvinquam's Belongings (PQI!)
 				coord = { 32.8, 54.2, MAP.MOUNT_HYJAL },
@@ -2413,7 +2522,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96978, {	-- Violent Venison
-				qg = 267158,	-- Jereman
+				sourceQuest = 96931,	-- Heading Up the Mountain
+				description = "Click the Crow Effigy here to summon Jereman.",
+				qg = 267158,	-- Jereman <Wild God>
 				coord = { 41.4, 45.0, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
@@ -2443,12 +2554,13 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(95273, {	-- Water of Hyjal
 				qg = 256626,	-- Fennar Mossmane
-				qi = 274373,	-- Barkskin Purification Tonic (PQI!)
 				coord = { 20.2, 78.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Secrets of the depths discovered
+					objective(1, {	-- 0/1 Secrets of the depths discovered
+						provider = { "i", 274373 },	-- Barkskin Purification Tonic
+					}),
 					i(275390),	-- Shallow Bindings
 					i(275434),	-- Murkborn Girdle
 				},
@@ -2469,6 +2581,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(93827, {	-- Windswept Wards
+				sourceQuest = 91697,	-- Meet the Elders
 				qg = 256660,	-- Thobon Sapclaw
 				coord = { 20.6, 78.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -2832,6 +2945,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 });
 
 root(ROOTS.HiddenQuestTriggers, {
+	q(95032, {	-- completed together with Head Scratcher (92446) at Zet'gan, 13.9, 54.8 (Contributor Report); likely its Alliance version, as Feathers in Flight also flags 95027
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
 	q(96452, {	-- TODO: unknown trigger; completed at 21.7, 56.9 in Mount Hyjal (Contributor Report)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),

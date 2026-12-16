@@ -4,10 +4,10 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Sync",
-		-- TODO: de = "",
+		de = "Synchronisierung",	-- TODO: verify it.
 		es = "Sincronización",
 		mx = "Sincronización",
-		-- TODO: fr = "",
+		fr = "Synchronisation",	-- TODO: verify it.
 		it = "Sincronizzazione",	-- TODO: verify it.
 		ko = "동기화",	-- TODO: verify it.
 		pt = "Sincronização",	-- TODO: verify it.

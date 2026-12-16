@@ -55,12 +55,12 @@ INJECT_LUA = """
 -- rather than whether the entry exists.
 local explorationDB = ExportDB.ExplorationAreaPositionDB;
 for areaID, estimatedMaps in pairs(ExplorationAreaPositionDB_Estimated) do
-	local areaCoords = explorationDB[areaID];
-	for mapID, coords in pairs(estimatedMaps) do
-		if #areaCoords[mapID] < 1 then
-			areaCoords[mapID] = coords;
-		end
-	end
+\tlocal areaCoords = explorationDB[areaID];
+\tfor mapID, coords in pairs(estimatedMaps) do
+\t\tif #areaCoords[mapID] < 1 then
+\t\t\tareaCoords[mapID] = coords;
+\t\tend
+\tend
 end
 """
 

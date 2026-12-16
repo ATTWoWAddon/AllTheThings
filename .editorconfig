@@ -1,5 +1,7 @@
 root = true
 
+# Legacy fallbacks for files that still depend on these defaults.
+
 [*]
 trim_trailing_whitespace = true
 insert_final_newline = true
@@ -18,23 +20,8 @@ trim_trailing_whitespace = false
 
 [.contrib/Debugging/**]
 trim_trailing_whitespace = false
-[/{AllTheThings.lua,lib/**.lua,src/**.lua}]
-charset = utf-8
-end_of_line = lf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
 
-[/{tests,locales}/*.lua]
-charset = utf-8
-end_of_line = lf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
+# Repository-wide file-type rules, with two directory overrides kept in precedence order.
 
 # Plain-text inputs and reports
 [*.txt]
@@ -46,21 +33,87 @@ tab_width = unset
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# Harvester cache and exclusions can contain significant label whitespace.
-[/.contrib/Harvesters/Database Harvester/{Raw,Raw - Forever,Exclusion,Exclusion - Forever}/**.txt]
-trim_trailing_whitespace = false
+# YAML files (.yaml)
+[*.yaml]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+tab_width = 2
+trim_trailing_whitespace = true
+insert_final_newline = true
 
-[/.contrib/Harvesters/Exploration Mapping/ExplorationMapping.txt]
-trim_trailing_whitespace = false
+# YAML files (.yml)
+[*.yml]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+tab_width = 2
+trim_trailing_whitespace = true
+insert_final_newline = true
 
-# Preserve archived console output and the exact embedded license bytes.
-[/{.contrib/Harvesters/DBs/Compared_*.txt,.contrib/src/MiniJSON/MiniJSON-LICENSE.txt}]
-charset = unset
-end_of_line = unset
-trim_trailing_whitespace = false
-insert_final_newline = unset
+# Shell scripts
+[*.sh]
+charset = utf-8
+end_of_line = lf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
 
-# Binary assets (BLP, OGG, WAV)
+# Windows batch files
+[*.bat]
+charset = utf-8
+end_of_line = crlf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# JavaScript files
+[*.js]
+charset = utf-8
+end_of_line = lf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# CommonJS files
+[*.cjs]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Python source files
+[*.py]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Regular expression files. Preserve pattern whitespace.
+[*.regex]
+charset = utf-8
+end_of_line = lf
+indent_style = unset
+indent_size = unset
+tab_width = unset
+trim_trailing_whitespace = false
+insert_final_newline = true
+
+# Asset paths override the preceding text defaults. Later file-type rules retain their precedence.
 [assets/**]
 charset = unset
 end_of_line = unset
@@ -160,8 +213,94 @@ tab_width = 2
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# Root YAML and package metadata
-[/{.coderabbit.yaml,.pre-commit-config.yaml,_config.yml,.pkgmeta}]
+# Markdown continuation lines align with the list item text.
+# Use a backslash at the end of a line for a hard break.
+[*.md]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = unset
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Git hook scripts override the earlier defaults. Later file-type rules still apply.
+[.githooks/*]
+charset = utf-8
+end_of_line = lf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Windows PowerShell 5.1 uses the UTF-8 BOM to recognize non-ASCII text.
+# Keep this encoding consistent even when these scripts are ASCII-only.
+[*.ps1]
+charset = utf-8-bom
+end_of_line = lf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Project-maintained C# sources
+[*.cs]
+charset = utf-8
+end_of_line = lf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Visual Studio solution files
+[*.sln]
+charset = utf-8-bom
+end_of_line = crlf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Path-specific formats and compatibility exceptions.
+
+[/{AllTheThings.lua,lib/**.lua,src/**.lua}]
+charset = utf-8
+end_of_line = lf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+[/{tests,locales}/*.lua]
+charset = utf-8
+end_of_line = lf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Harvester cache and exclusions can contain significant label whitespace.
+[/.contrib/Harvesters/Database Harvester/{Raw,Raw - Forever,Exclusion,Exclusion - Forever}/**.txt]
+trim_trailing_whitespace = false
+
+[/.contrib/Harvesters/Exploration Mapping/ExplorationMapping.txt]
+trim_trailing_whitespace = false
+
+# Preserve archived console output and the exact embedded license bytes.
+[/{.contrib/Harvesters/DBs/Compared_*.txt,.contrib/src/MiniJSON/MiniJSON-LICENSE.txt}]
+charset = unset
+end_of_line = unset
+trim_trailing_whitespace = false
+insert_final_newline = unset
+
+# Addon package metadata
+[/.pkgmeta]
 charset = utf-8
 end_of_line = lf
 indent_style = space
@@ -180,43 +319,12 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# Root shell scripts
-[/Link ATT to WoW.sh]
-charset = utf-8
-end_of_line = lf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# Root Windows batch script
-[/Link ATT to WoW.bat]
-charset = utf-8
-end_of_line = crlf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
 # Root WoW table of contents
 [/AllTheThings.toc]
 charset = utf-8
 end_of_line = lf
 indent_style = tab
 indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# Markdown continuation lines align with the list item text.
-# Use a backslash at the end of a line for a hard break.
-[*.md]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = unset
 tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
@@ -269,76 +377,6 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# Git hooks
-[.githooks/*]
-charset = utf-8
-end_of_line = lf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# GitHub metadata
-[/.github/*.yml]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 2
-tab_width = 2
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-[/.github/ISSUE_TEMPLATE/*.yml]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 2
-tab_width = 2
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# GitHub Actions workflows
-[.github/workflows/*.yml]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 2
-tab_width = 2
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# GitHub automation scripts
-[/.github/scripts/*.py]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# Windows PowerShell 5.1 uses the UTF-8 BOM to recognize non-ASCII text.
-# Keep this encoding consistent even when these scripts are ASCII-only.
-[*.ps1]
-charset = utf-8-bom
-end_of_line = lf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# Project-maintained C# sources
-[*.cs]
-charset = utf-8
-end_of_line = lf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
 # Preserve native third-party and generated C# sources
 [**/{MiniJSON.cs,*.Designer.cs}]
 charset = utf-8-bom
@@ -358,17 +396,8 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-[/.contrib/Harvesters/{*.bat,DBs/*.bat}]
-charset = utf-8
-end_of_line = crlf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# DB sync tooling
-[/.contrib/db-sync/*.py]
+# Localization tool dependencies
+[/.contrib/.tools/Localization/requirements.txt]
 charset = utf-8
 end_of_line = lf
 indent_style = space
@@ -377,85 +406,11 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-[/.contrib/db-sync/*.sh]
+# Harvester web page
+[/.contrib/Harvesters/OpenItems.html]
 charset = utf-8
 end_of_line = lf
 indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# Contributor tools
-[/.contrib/.tools/Lua/*.js]
-charset = utf-8
-end_of_line = lf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-[/.contrib/.tools/Localization/{*.py,requirements.txt}]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-[/.contrib/.tools/.wago.update.bat]
-charset = utf-8
-end_of_line = crlf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# Harvester source files
-[/.contrib/Harvesters/{Database Harvester,Exploration Mapping}/*.py]
-charset = utf-8
-end_of_line = lf
-indent_style = space
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-[/.contrib/Harvesters/{WoWHead Harvester/*.js,OpenItems.html}]
-charset = utf-8
-end_of_line = lf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-[*.sln]
-charset = utf-8-bom
-end_of_line = crlf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-# Database developer tools
-[/.contrib/.db/{*.bat,**/*.bat}]
-charset = utf-8
-end_of_line = crlf
-indent_style = tab
-indent_size = 4
-tab_width = 4
-trim_trailing_whitespace = true
-insert_final_newline = true
-
-[/.contrib/.db/{*.py,**/*.py}]
-charset = utf-8
-end_of_line = lf
-indent_style = space
 indent_size = 4
 tab_width = 4
 trim_trailing_whitespace = true
@@ -618,16 +573,6 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# CSVCleaner compiles each nonblank line as written.
-[/.contrib/.tools/{ItemBonus,SpellEffect}.regex]
-charset = utf-8
-end_of_line = lf
-indent_style = unset
-indent_size = unset
-tab_width = unset
-trim_trailing_whitespace = false
-insert_final_newline = true
-
 # JSON data exports and snapshots
 [/.contrib/{.db/standard/00 - Item DB/{itemDB,questDB}.json,Harvesters/{RAW_classicItemDB,classicItemDB,classicItemIDs}.json}]
 charset = utf-8
@@ -658,8 +603,8 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# ObjectDB reader tests and native fixture
-[/.contrib/.tools/Lua/tests/{*.cjs,native-objectdb.cs.txt}]
+# ObjectDB native test fixture
+[/.contrib/.tools/Lua/tests/native-objectdb.cs.txt]
 charset = utf-8
 end_of_line = lf
 indent_style = space

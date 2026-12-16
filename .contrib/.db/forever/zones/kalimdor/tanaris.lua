@@ -1367,6 +1367,21 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 					}),
 				},
 			}),
+			n(8206, {	-- Soul of Tanaris
+				coords = {
+					{ 49.8, 33.6, MAP.TANARIS },
+					{ 50.6, 40.4, MAP.TANARIS },
+					{ 52.6, 44.4, MAP.TANARIS },
+					{ 52.8, 49.6, MAP.TANARIS },
+					{ 55.6, 45.4, MAP.TANARIS },
+					{ 57.6, 49.2, MAP.TANARIS },
+				},
+				groups = {
+					i(286556, {	-- Winds of Tanaris
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
 			n(8199, {	-- Warleader Krazzilak
 				coords = {
 					{ 37.0, 24.2, MAP.TANARIS },
@@ -1380,6 +1395,17 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 				},
+			}),
+			n(222243, {	-- Zopilote
+				coords = {
+					{ 43.0, 32.6, MAP.TANARIS },
+					{ 46.3, 30.5, MAP.TANARIS },
+					{ 47.4, 31.7, MAP.TANARIS },
+					{ 51.0, 35.0, MAP.TANARIS },
+					{ 55.6, 40.0, MAP.TANARIS },
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				isBounty = true,
 			}),
 		}),
 		n(TREASURES, {

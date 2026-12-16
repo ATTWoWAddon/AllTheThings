@@ -17,14 +17,14 @@ maproot(NAZJATAR, {
 				isDaily = true,
 			}),
 			q(55558, {	-- A Bolt Hole
-				sourceQuests = { 56234 },	-- Friends in Need
-				provider = { "n", 153617 },	-- Shandris Feathermoon
+				sourceQuest = 56234,	-- Friends in Need
+				qg = 153617,	-- Shandris Feathermoon
 				coord = { 40.2, 55.3, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(54975, {	-- A Brief Respite
 				sourceQuest = 56156,	-- A Tempered Blade
-				provider = { "n", 150101 },	-- Lady Jaina Proudmoore
+				qg = 150101,	-- Lady Jaina Proudmoore
 				coord = { 40.3, 55.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				groups = { i(168846) },	-- Pearl of Lucid Dreams (Rank 1)
@@ -37,7 +37,7 @@ maproot(NAZJATAR, {
 					{ 55.2, 48.8, NAZJATAR },
 				},
 				races = ALLIANCE_ONLY,
-				groups = { i(169778) },	-- Enchanting Crystal (QI!)
+				qi = 169778,	-- Enchanting Crystal (QI!)
 			}),
 			q(56560, {	-- A Curious Discovery (H)
 				sourceQuest = 55500,	-- Save a Friend
@@ -47,48 +47,48 @@ maproot(NAZJATAR, {
 					{ 55.2, 48.8, NAZJATAR },
 				},
 				races = HORDE_ONLY,
-				groups = { i(169778) },	-- Enchanting Crystal (QI!)
+				qi = 169778,	-- Enchanting Crystal (QI!)
 			}),
 			q(56787, {	-- Additional Supplies
 				description = "Offered when |cFFFFD700Bladesman Inowari|r reaches rank 2.",
-				provider = { "n", 154297 },	-- Bladesman Inowari
+				qg = 154297,	-- Bladesman Inowari
 				races = ALLIANCE_ONLY,
 				groups = { i(169903) },	-- Nazjatar Survival Pack
 			}),
 			q(56810, {	-- A Friend Indeed
 				description = "Offered when |cFFFFD700Poen Gillbrack|r reaches rank 7.",
-				provider = { "n", 151310 },	-- Kelfin Scout (Poen Gillbrack)
+				qg = 151310,	-- Kelfin Scout (Poen Gillbrack)
 				races = HORDE_ONLY,
 				groups = { i(169919) },	-- Unshackled Commendation Crate
 			}),
 			q(56777, {	-- A Gift From The Clan
 				description = "Offered when |cFFFFD700Hunter Akana|r reaches rank 2.",
-				provider = { "n", 150202 },	-- Waveblade Hunter (Hunter Akana)
+				qg = 150202,	-- Waveblade Hunter (Hunter Akana)
 				races = ALLIANCE_ONLY,
 				groups = { i(169903) },	-- Nazjatar Survival Pack
 			}),
 			q(56789, {	-- A Gift of Supplies
 				description = "Offered when |cFFFFD700Bladesman Inowari|r reaches rank 7.",
-				provider = { "n", 154297 },	-- Bladesman Inowari
+				qg = 154297,	-- Bladesman Inowari
 				races = ALLIANCE_ONLY,
 				groups = { i(169904) },	-- Ankoan Commendation Crate
 			}),
 			q(56778, {	-- A Glint of the Darkness
 				description = "Offered when |cFFFFD700Hunter Akana|r reaches rank 5.",
-				provider = { "n", 150202 },	-- Waveblade Hunter (Hunter Akana)
+				qg = 150202,	-- Waveblade Hunter (Hunter Akana)
 				races = ALLIANCE_ONLY,
 			}),
 			q(55984, {	-- A Good Offense
 				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
 				sourceQuest = 55500,	-- Save a Friend	-- todo: verify sourceQuest. Most likely after unlocking the conch
-				provider = { "n", 153623 },	-- Korl
+				qg = 153623,	-- Korl
 				coord = { 36.3, 30.1, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
 			}),
 			q(56816, {	-- A Kelfin's Best Friend
 				description = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 9.",
-				provider = { "n", 151300 },	-- Kelfin Scout (Neri Sharpfin)
+				qg = 151300,	-- Kelfin Scout (Neri Sharpfin)
 				coord = { 45.0, 60.9, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
@@ -108,20 +108,20 @@ maproot(NAZJATAR, {
 			}),
 			q(55993, {	-- A Little Edge
 				description = "Requires |cFFFFD700Neri Sharpfin|r as your friend.",
-				provider = { "n", 153743 },	-- Kade Makreef
+				qg = 153743,	-- Kade Makreef
 				coord = { 26.0, 41.8, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168605) },	-- Chitterspine Spine (QI!)
+				qi = 168605,	-- Chitterspine Spine (QI!)
 			}),
 			q(55662, {	-- Arcane Cache (A)
 				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
+				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 325894 },	-- Arcane Cache
 				coord = { 53.1, 28.3, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168199) },	-- Arcane Cache Key (QI!)
+				qi = 168199,	-- Arcane Cache Key (QI!)
 			}),
 			q(56233, {	-- Arcane Cache (H)
 				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
@@ -130,39 +130,37 @@ maproot(NAZJATAR, {
 				coord = { 53.1, 28.3, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168199) },	-- Arcane Cache Key (QI!)
+				qi = 168199,	-- Arcane Cache Key (QI!)
 			}),
 			q(55983, {	-- A Safer Place (A)
 				sourceQuest = 56156,	-- A Tempered Blade
-				provider = { "n", 152084 },	-- Mrrl
+				qg = 152084,	-- Mrrl
 				coord = { 48.1, 45.3, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(55530, {	-- A Safer Place (H)
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 152084 },	-- Mrrl
+				qg = 152084,	-- Mrrl
 				coord = { 48.1, 45.3, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(56156, {	-- A Tempered Blade
 				description = "Must complete this quest for the rest of the zone to become available.",
 				sourceQuest = 55363,	-- Rescue The Farseer
-				provider = { "n", 154248 },	-- Bladesman Inowari
+				qg = 154248,	-- Bladesman Inowari
 				coord = { 39.4, 53.4, NAZJATAR },
 				races = ALLIANCE_ONLY,
-				groups = {
-					spell(304905),	-- World Quests
-				},
+				groups = { spell(304905) },	-- World Quests
 			}),
 			q(56779, {	-- A Valorous Reward
 				description = "Offered when |cFFFFD700Hunter Akana|r reaches rank 7.",
-				provider = { "n", 150202 },	-- Hunter Akana
+				qg = 150202,	-- Hunter Akana
 				races = ALLIANCE_ONLY,
 				groups = { i(169904) },	-- Ankoan Commendation Crate
 			}),
 			q(54972, {	-- A Way Home
 				sourceQuest = 55175,	-- Where the Road Leads
-				provider = { "n", 150101 },	-- Lady Jaina Proudmoore
+				qg = 150101,	-- Lady Jaina Proudmoore
 				coord = { 40.2, 55.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				groups = {
@@ -189,7 +187,7 @@ maproot(NAZJATAR, {
 			}),
 			q(55053, {	-- A Way Home
 				sourceQuest = 55094,	-- Stay Low, Stay Fast!
-				provider = { "n", 151851 },	-- Chief Telemancer Oculeth
+				qg = 151851,	-- Chief Telemancer Oculeth
 				coord = { 48.4, 62.3, NAZJATAR },
 				races = HORDE_ONLY,
 				groups = {
@@ -209,20 +207,20 @@ maproot(NAZJATAR, {
 			}),
 			q(57006, {	-- A Worthy Ally
 				sourceQuest = 56156,	-- A Tempered Blade
-				provider = { "n", 153509 },	-- Artisan Okata
+				qg = 153509,	-- Artisan Okata
 				coord = { 37.8, 55.8, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(56347, {	-- An Abyssal Opportunity
 				sourceQuest = 56346,	-- Ancient Technology
-				provider = { "n", 154257 },	-- Instructor Ulooaka
+				qg = 154257,	-- Instructor Ulooaka
 				coord = { 37.9, 52.9, NAZJATAR },
 				cost = { { "i", 171247, 15 } },	-- 15x Abyssal Shard
 				races = ALLIANCE_ONLY,
 			}),
 			q(56353, {	-- An Abyssal Opportunity
 				sourceQuest = 56354,	-- Ancient Technology
-				provider = { "n", 154408 },	-- Rolm
+				qg = 154408,	-- Rolm
 				coord = { 49.3, 61.8, NAZJATAR },
 				cost = { { "i", 171247, 15 } },	-- 15x Abyssal Shard
 				races = HORDE_ONLY,
@@ -264,7 +262,7 @@ maproot(NAZJATAR, {
 				provider = { "o", 327596 },	-- Broken Abyssal Focus
 				coord = { 38.1, 36.9, NAZJATAR },
 				races = ALLIANCE_ONLY,
-				groups = { i(169320) },	-- Broken Power Core (QI!)
+				qi = 169320,	-- Broken Power Core (QI!)
 			}),
 			q(56354, {	-- Ancient Technology
 				description = "This quest is not available unless you have 150 in Zandalari Alchemy, Blacksmithing, Engineering, Jewelcrafting, Leatherworking, or Tailoring.",
@@ -272,7 +270,7 @@ maproot(NAZJATAR, {
 				provider = { "o", 327596 },	-- Broken Abyssal Focus
 				coord = { 38.1, 36.9, NAZJATAR },
 				races = HORDE_ONLY,
-				groups = { i(169320) },	-- Broken Power Core (QI!)
+				qi = 169320,	-- Broken Power Core (QI!)
 			}),
 			q(56814, {	-- Anytime You Need a Friend
 				description = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 5.",
@@ -295,14 +293,14 @@ maproot(NAZJATAR, {
 			}),
 			q(57005, {	-- Becoming a Friend
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 154002 },	-- Atolia Seapearl
+				qg = 154002,	-- Atolia Seapearl
 				coord = { 51.0, 65.5, NAZJATAR },
 				races = HORDE_ONLY,
 				groups = { currency(1721) },	-- Prismatic Manapearl
 			}),
 			q(55597, {	-- Bound by Honor
 				sourceQuest = 55593,	-- Insight into Our Enemies
-				provider = { "n", 151000 },	-- Blademaster Okani
+				qg = 151000,	-- Blademaster Okani
 				coord = { 38.9, 54.6, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
@@ -542,7 +540,7 @@ maproot(NAZJATAR, {
 			}),
 			q(56370, {	-- Break a Few Eggs (A)
 				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
+				sourceQuest = 56156,	-- A Tempered Blade
 				qgs = {
 					154075,	-- Tracker Kenji
 					155844,	-- Apprentice Anako
@@ -557,33 +555,33 @@ maproot(NAZJATAR, {
 			q(55986, {	-- Break a Few Eggs (H)
 				description = "Requires |cFFFFD700Neri Sharpfin|r as your friend.",
 				sourceQuest = 55500,	-- Save A Friend	-- confirm sourceQuest. Possibly "The Needs of the People" instead?
-				provider = { "n", 153684 },	-- Caitfin Gills
+				qg = 153684,	-- Caitfin Gills
 				coord = { 70.2, 23.2, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
 			}),
 			q(55663, {	-- Broken Controller
-				provider = { "n", 152717 },	-- Escaped Kelfin
+				qg = 152717,	-- Escaped Kelfin
 				coord = { 58.0, 56.1, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
 			}),
 			q(56325, {	-- Changing Tides
-				sourceQuests = { 56741 },	-- The Spear of Destiny
-				provider = { "n", 150101 },	-- Lady Jaina Proudmoore
+				sourceQuest = 56741,	-- The Spear of Destiny
+				qg = 150101,	-- Lady Jaina Proudmoore
 				coord = { 40.2, 55.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				groups = { currency(1721) },	-- Prismatic Manapearl x25
 			}),
 			q(56309, {	-- City of Drowned Friends
 				sourceQuest = 56156,	-- A Tempered Blade
-				provider = { "n", 154522 },	-- Shandris Feathermoon
+				qg = 154522,	-- Shandris Feathermoon
 				coord = { 76.0, 45.8, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(56310, {	-- City of Drowned Friends	-- TODO:  verify sourceQuest
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 154520 },	-- First Arcanist Thalyssra
+				qg = 154520,	-- First Arcanist Thalyssra
 				coord = { 73.4, 47.8, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
@@ -601,21 +599,21 @@ maproot(NAZJATAR, {
 			}),
 			q(55601, {	-- Coveted Crystals (A)
 				sourceQuest = 56037,	-- Stealing the Naga's Secrets
-				provider = { "n", 153385 },	-- Blademaster Okani
+				qg = 153385,	-- Blademaster Okani
 				coord = { 38.8, 30.4, NAZJATAR },
 				races = ALLIANCE_ONLY,
-				groups = { i(168540) },	-- Deepsea Crystal (QI!)
+				qi = 168540,	-- Deepsea Crystal (QI!)
 			}),
 			q(55867, {	-- Coveted Crystals (H)
 				sourceQuest = 56045,	-- Stealing the Naga's Secrets
-				provider = { "n", 153422 },	-- Chief Telemancer Oculeth
+				qg = 153422,	-- Chief Telemancer Oculeth
 				coord = { 38.8, 30.4, NAZJATAR },
 				races = HORDE_ONLY,
-				groups = { i(168540) },	-- Deepsea Crystal (QI!)
+				qi = 168540,	-- Deepsea Crystal (QI!)
 			}),
 			q(55681, {	-- Crab Marks The Spot
 				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
+				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 325954 },	-- Illegible Treasure Map
 				coord = { 43.8, 54.5, NAZJATAR },
 				races = ALLIANCE_ONLY,
@@ -628,19 +626,19 @@ maproot(NAZJATAR, {
 			}),
 			q(57004, {	-- Create Your Own Strength
 				sourceQuest = 56350,	-- Scouting the Palace
-				provider = { "n", 150101 },	-- Lady Jaina Proudmoore
+				qg = 150101,	-- Lady Jaina Proudmoore
 				coord = { 40.2, 55.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(57003, {	-- Create Your Own Strength
 				sourceQuest = 55481,	-- Scouting the Palace
-				provider = { "n", 151848 },	-- Lor'themar Theron
+				qg = 151848,	-- Lor'themar Theron
 				coord = { 48.5, 62.2, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(56642, {	-- Dark Tides
 				sourceQuest = 54969,	-- Descent
-				provider = { "n", 155482 },	-- Sentinel (Shandris Feathermoon)
+				qg = 155482,	-- Sentinel (Shandris Feathermoon)
 				coord = { 48.7, 86.8, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				groups = {
@@ -658,7 +656,7 @@ maproot(NAZJATAR, {
 			}),
 			q(56063, {	-- Dark Tides
 				sourceQuest = 54021,	-- The First Arcanist
-				provider = { "n", 150196 },	-- First Arcanist Thalyssra
+				qg = 150196,	-- First Arcanist Thalyssra
 				coord = { 41.9, 80.6, NAZJATAR },
 				races = HORDE_ONLY,
 				groups = {
@@ -676,25 +674,25 @@ maproot(NAZJATAR, {
 			}),
 			q(54969, {	-- Descent (A)
 				sourceQuest = 55095,	-- Upheaval
-				provider = { "n", 150101 },	-- Lady Jaina Proudmoore
+				qg = 150101,	-- Lady Jaina Proudmoore
 				coord = { 48.8, 89.4, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(54018, {	-- Descent (H)
 				sourceQuest = 55054,	-- Upheaval
-				provider = { "n", 150206 },	-- Chief Telemancer Oculeth
+				qg = 150206,	-- Chief Telemancer Oculeth
 				coord = { 36.6, 86.9, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(55595, {	-- Deteriorating Knowledge (A)
 				sourceQuest = 55593,	-- Insight into Our Enemies
-				provider = { "n", 151000 },	-- Blademaster Okani
+				qg = 151000,	-- Blademaster Okani
 				coord = { 38.9, 54.6, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(55863, {	-- Deteriorating Knowledge (H)
 				sourceQuest = 55862,	-- Insight into Our Enemies
-				provider = { "n", 151300 },	-- Kelfin Scout (Neri Sharpfin)
+				qg = 151300,	-- Kelfin Scout (Neri Sharpfin)
 				coord = { 48.5, 62.1, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
@@ -741,14 +739,14 @@ maproot(NAZJATAR, {
 			},
 			q(56236, {	-- Down But Not Out
 				sourceQuest = 55869,	-- Clearing Out the Cache
-				provider = { "n", 151848 },	-- Lor'themar Theron
+				qg = 151848,	-- Lor'themar Theron
 				coord = { 48.5, 62.1, NAZJATAR },
 				races = HORDE_ONLY,
 				groups = { i(168847) },	-- Pearl of Manifest Ambitions (Rank 2)
 			}),
 			q(56235, {	-- Down Into Nazjatar
 				sourceQuest = 55500,	-- Save A Friend
-				provider = { "n", 151848 },	-- Lor'themar Theron
+				qg = 151848,	-- Lor'themar Theron
 				coord = { 48.5, 62.1, NAZJATAR },
 				races = HORDE_ONLY,
 				groups = { i(168846) },	-- Pearl of Lucid Dreams (Rank 1)
@@ -769,8 +767,8 @@ maproot(NAZJATAR, {
 			})),
 			q(56001, {	-- Drunk Angry Murlocs (A)
 				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 153884 },	-- King Mrgl-Mrgl
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 153884,	-- King Mrgl-Mrgl
 				coord = { 25.5, 26.5, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
@@ -786,7 +784,7 @@ maproot(NAZJATAR, {
 			q(56265, {	-- Drunk Angry Murlocs (H)
 				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
 				sourceQuest = 55500,	-- Save A Friend
-				provider = { "n", 153884 },	-- King Mrgl-Mrgl
+				qg = 153884,	-- King Mrgl-Mrgl
 				coord = { 25.5, 26.5, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
@@ -824,17 +822,17 @@ maproot(NAZJATAR, {
 			}),
 			q(55362, {	-- Elemental Fury
 				sourceQuest = 55361,	-- The Lost Shaman
-				provider = { "n", 151741 },	-- Apprentice Odari
+				qg = 151741,	-- Apprentice Odari
 				coord = { 43.4, 49.8, NAZJATAR },
 				races = ALLIANCE_ONLY,
-				groups = { i(167748) },	-- Stone of Elements (QI!)
+				qi = 167748,	-- Stone of Elements (QI!)
 			}),
 			q(55768, {	-- Emergent Sea Weeds
-				provider = { "n", 153006 },	-- Bren Inkfin
+				qg = 153006,	-- Bren Inkfin
 				coord = { 38.0, 48.6, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168433) },	-- Vent Kelp Sprout (QI!)
+				qi = 168433,	-- Vent Kelp Sprout (QI!)
 			}),
 			q(56246, {	-- Enchanted Lock (A)
 				description = "Match 3 purple runes.",
@@ -867,26 +865,26 @@ maproot(NAZJATAR, {
 			q(55985, {	-- Extra Shiny
 				description = "Requires |cFFFFD700Neri Sharpfin|r as your friend.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 153685 },	-- Mari Lazarfin
+				qg = 153685,	-- Mari Lazarfin
 				coord = { 60.8, 30.9, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168577) },	-- Imbued Pearl (QI!)
+				qi = 168577,	-- Imbued Pearl (QI!)
 			}),
 			q(57009, {	-- Fame Waits for Gnome One
 				sourceQuest = 56156,	-- A Tempered Blade
-				provider = { "n", 156179 },	-- Gila Crosswires
+				qg = 156179,	-- Gila Crosswires
 				coord = { 39.5, 53.5, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,
 			}),
-			q(57247,{	-- Fathom Ray Wing [A]
+			q(57247, {	-- Fathom Ray Wing [A]
 				qg = 150202,	-- Hunter Akana
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				cost = { { "i", 170176, 1 } },	-- 1x Fathom Ray Wing
 			}),
-			q(56972,{	-- Fathom Ray Wing [H]
+			q(56972, {	-- Fathom Ray Wing [H]
 				qg = 149904,	-- Neri Sharpfin
 				coord = { 50.2, 64.8, NAZJATAR },
 				races = HORDE_ONLY,
@@ -896,53 +894,53 @@ maproot(NAZJATAR, {
 			q(56149, {	-- Feed Them All (A)
 				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
 				sourceQuest = 56156,	-- A Tempered Blade
-				provider = { "n", 154235 },	-- Harvester Akaro
+				qg = 154235,	-- Harvester Akaro
 				coord = { 55.6, 47.0, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = {
-					i(168254),	-- Fathom Flesh (QI!)
-					i(168253),	-- Fathom Hook (QI!)
+				qis = {
+					168254,	-- Fathom Flesh (QI!)
+					168253,	-- Fathom Hook (QI!)
 				},
 			}),
 			q(55715, {	-- Feed Them All (H)
 				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 152786 },	-- Oben Sandfin
+				qg = 152786,	-- Oben Sandfin
 				coord = { 57.4, 45.6, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = {
-					i(168254),	-- Fathom Flesh (QI!)
-					i(168253),	-- Fathom Hook (QI!)
+				qis = {
+					168254,	-- Fathom Flesh (QI!)
+					168253,	-- Fathom Hook (QI!)
 				},
 			}),
 			q(55661, {	-- Fighting Venomous With Venom	-- TODO:  verify sourceQuest
 				description = "Requires |cFFFFD700Neri Sharpfin|r as your friend.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 153777 },	-- Cando Mikfin
+				qg = 153777,	-- Cando Mikfin
 				coord = { 64.5, 48.5, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = {
-					i(168404),	-- Envenomed Fangs (QI!)
-					i(168525),	-- Poison Globule (QI!)
-					i(168198),	-- Venom Droplet (QI!)
+				qis = {
+					168404,	-- Envenomed Fangs (QI!)
+					168525,	-- Poison Globule (QI!)
+					168198,	-- Venom Droplet (QI!)
 				},
 			}),
 			q(55846, {	-- Forbidden Rituals
 				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 153147 },	-- Apprentice Ukaro
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 153147,	-- Apprentice Ukaro
 				coord = { 56.5, 29.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168398) },	-- Tome of Binding (QI!)
+				qi = 168398,	-- Tome of Binding (QI!)
 			}),
 			q(55683, {	-- Forgotten Memories
 				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 152716 },	-- Arylina
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 152716,	-- Arylina
 				coord = { 78.5, 26.8, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
@@ -965,26 +963,26 @@ maproot(NAZJATAR, {
 			}),
 			q(56640, {	-- Fortunate Souls
 				sourceQuest = 54969,	-- Descent
-				provider = { "n", 155482 },	-- Sentinel (Shandris Feathermoon)
+				qg = 155482,	-- Sentinel (Shandris Feathermoon)
 				coord = { 48.7, 86.8, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(54012, {	-- Fortunate Souls
 				sourceQuest = 54021,	-- The First Arcanist
-				provider = { "n", 150196 },	-- First Arcanist Thalyssra
+				qg = 150196,	-- First Arcanist Thalyssra
 				coord = { 41.9, 80.6, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(56812, {	-- Friendship Is Magic
 				description = "Offered when |cFFFFD700Poen Gillbrack|r reaches rank 13.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 151310 },	-- Kelfin Scout (Poen Gillbrack)
+				qg = 151310,	-- Kelfin Scout (Poen Gillbrack)
 				races = HORDE_ONLY,
 				groups = { i(169921) },	-- Spine Guarded Supplies
 			}),
 			q(56234, {	-- Friends in Need
 				sourceQuest = 55937,	-- Clearing Out the Cache
-				provider = { "n", 150101 },	-- Lady Jaina Proudmoore
+				qg = 150101,	-- Lady Jaina Proudmoore
 				coord = { 40.3, 55.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				groups = { i(168847) },	-- Pearl of Manifest Ambitions (Rank 2)
@@ -997,54 +995,48 @@ maproot(NAZJATAR, {
 					149906,	-- Vim Brineheart
 				},
 				races = HORDE_ONLY,
-				groups = {
-					i(169916),	-- Brew-Soaked Supplies
-				},
+				groups = { i(169916) },	-- Brew-Soaked Supplies
 			}),
 			q(55871, {	-- Gather Friends	-- also triggered 56544, 56682
 				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 151311 },	-- Narm
+				qg = 151311,	-- Narm
 				coord = { 26.6, 42.3, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = {
-					i(168406),	-- Captured Friend (QI!)
-					i(168407),	-- Friendship Net (QI!)
+				qis = {
+					168406,	-- Captured Friend (QI!)
+					168407,	-- Friendship Net (QI!)
 				},
 			}),
-			q(57248,{	-- Giant Crab Leg [A]
+			q(57248, {	-- Giant Crab Leg [A]
 				provider = { "i", 170171, },	-- Giant Crab Leg
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 			}),
-			q(56973,{	-- Giant Crab Leg [H]
+			q(56973, {	-- Giant Crab Leg [H]
 				provider = { "i", 170171, },	-- Giant Crab Leg
 				races = HORDE_ONLY,
 				repeatable = true,
 			}),
 			q(56215, {	-- Glittering Shell
 				description = "Offered when |cFFFFD700Poen Gillbrack|r reaches rank 20.",
-				provider = { "n", 151310 },	-- Poen Gillbrack
+				qg = 151310,	-- Poen Gillbrack
 				races = HORDE_ONLY,
 				lvl = 120,
 				groups = { i(169353) },	-- Lustrous Glimmershell (PET!)
 			}),
 			q(56214, {	-- Good Girl
 				description = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 20.",
-				provider = { "n", 151300 },	-- Neri Sharpfin
+				qg = 151300,	-- Neri Sharpfin
 				races = HORDE_ONLY,
 				lvl = 120,
-				groups = {
-					i(169199, {	-- Snapdragon Kelpstalker (MOUNT!)
-						description = "Learning this mount also unlocks the Alliance |cFFA330C9Deepcoral Snapdragon|r mount.",
-					}),
-				},
+				groups = { i(169199, { description = "Learning this mount also unlocks the Alliance |cFFA330C9Deepcoral Snapdragon|r mount." }) },	-- Snapdragon Kelpstalker (MOUNT!)
 			}),
 			q(56784, {	-- Helpful Provisions
 				description = "Offered when |cFFFFD700Farseer Ori|r reaches Rank 7.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 154304 },	-- Farseer Ori
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 154304,	-- Farseer Ori
 				races = ALLIANCE_ONLY,
 				groups = { i(169904) },	-- Ankoan Commendation Crate
 			}),
@@ -1059,8 +1051,8 @@ maproot(NAZJATAR, {
 			}),
 			q(56780, {	-- Hidden, But Dangerous
 				description = "Offered when |cFFFFD700Hunter Akana|r reaches rank 9.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 150202 },	-- Hunter Akana
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 150202,	-- Hunter Akana
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(169911, {	-- Liberated Naga Cache
@@ -1084,20 +1076,20 @@ maproot(NAZJATAR, {
 					54012,	-- Fortunate Souls
 					56063,	-- Dark Tides
 				},
-				provider = { "n", 150196 },	-- First Arcanist Thalyssra
+				qg = 150196,	-- First Arcanist Thalyssra
 				coord = { 41.9, 80.6, NAZJATAR },
 				races = HORDE_ONLY,
-				groups = { i(168817) },	-- Siphoning Crystal (QI!)
+				qi = 168817,	-- Siphoning Crystal (QI!)
 			}),
 			q(55593, {	-- Insight into Our Enemies
 				sourceQuest = 54975,	-- A Brief Respite
-				provider = { "n", 150101 },	-- Lady Jaina Proudmoore
+				qg = 150101,	-- Lady Jaina Proudmoore
 				coord = { 40.3, 55.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(55862, {	-- Insight into Our Enemies
 				sourceQuest = 56235,	-- Down Into Nazjatar
-				provider = { "n", 151848 },	-- Lor'themar Theron
+				qg = 151848,	-- Lor'themar Theron
 				coord = { 48.5, 62.1, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
@@ -1113,15 +1105,15 @@ maproot(NAZJATAR, {
 			}),
 			q(56150, {	-- Kill the Kritch (A)
 				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 153537 },	-- Rlgmrr
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 153537,	-- Rlgmrr
 				coord = { 45.0, 76.7, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
 			}),
 			q(55873, {	-- Kill the Kritch (H)
 				sourceQuest = 55500,	-- Save A Friend
-				provider = { "n", 153537 },	-- Rlgmrr
+				qg = 153537,	-- Rlgmrr
 				coord = { 44.9, 76.8, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
@@ -1134,52 +1126,46 @@ maproot(NAZJATAR, {
 				},
 				races = ALLIANCE_ONLY,
 				lvl = 120,
-				groups = {
-					i(170155, {	-- Carved Ankoan Charm (TOY!)
-						description = "Learning this toy also unlocks the Horde |cFF0070DEBook of the Unshackled|r toy.",
-					}),
-				},
+				groups = { i(170155, { description = "Learning this toy also unlocks the Horde |cFF0070DEBook of the Unshackled|r toy." }) },	-- Carved Ankoan Charm (TOY!)
 			}),
 			q(56095, {	-- Legacy of Nar'anan
 				sourceQuests = {
 					56156,	-- A Tempered Blade
 					55500,	-- Save A Friend
 				},
-				provider = { "n", 154143 },	-- Collector Kojo
+				qg = 154143,	-- Collector Kojo
 				coord = { 66.4, 47.3, NAZJATAR },
 			}),
 			q(57086, {	-- Legacy of the Mad Mage
 				description = "Loot the Arcane Chest at the provided coordinates to get the item that starts this quest.",
 				provider = { "i", 170512 },	-- Lesser Benthic Arcanocrystal
 				coord = { 79.4, 27.2, NAZJATAR },
-				groups = {
-					currency(1721),	-- Prismatic Manapearls x7
-					i(170547),	-- Mardivas's Arcane Cache Key (QI!)
-				},
+				qi = 170547,	-- Mardivas's Arcane Cache Key (QI!)
+				groups = { currency(1721) },	-- Prismatic Manapearls x7
 			}),
 			q(55861, {	-- Let the Residue Lead You (A)
 				sourceQuests = {
 					55601,	-- Coveted Crystals
 					55860,	-- Sea Slug Liquidation
 				},
-				provider = { "n", 153385 },	-- Blademaster Okani
+				qg = 153385,	-- Blademaster Okani
 				coord = { 38.8, 30.4, NAZJATAR },
 				races = ALLIANCE_ONLY,
-				groups = { i(168541) },	-- Residue Detector (QI!)
+				qi = 168541,	-- Residue Detector (QI!)
 			}),
 			q(55868, {	-- Let the Residue Lead You (H)
 				sourceQuests = {
 					55867,	-- Coveted Crystals
 					55870,	-- Sea Slug Liquidation
 				},
-				provider = { "n", 153422 },	-- Chief Telemancer Oculeth
+				qg = 153422,	-- Chief Telemancer Oculeth
 				coord = { 38.8, 30.4, NAZJATAR },
 				races = HORDE_ONLY,
-				groups = { i(168541) },	-- Residue Detector (QI!)
+				qi = 168541,	-- Residue Detector (QI!)
 			}),
 			q(56146, {	-- Making Kelpberry Wine (A)
 				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
+				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 325869 },	-- Empty Cask
 				coord = { 59.5, 42.0, NAZJATAR },
 				races = ALLIANCE_ONLY,
@@ -1216,7 +1202,7 @@ maproot(NAZJATAR, {
 			}),
 			q(55482, {	-- Making the Connection
 				sourceQuest = 55469,	-- To Zin-Azshari
-				provider = { "n", 152066 },	-- First Arcanist Thalyssra
+				qg = 152066,	-- First Arcanist Thalyssra
 				coord = { 64.2, 52.0, NAZJATAR },
 				races = HORDE_ONLY,
 				groups = {
@@ -1235,15 +1221,15 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56266, {	-- Mgglurky's Mugglrgl
-				provider = { "n", 153884 },	-- King Mrgl-Mrgl
+				qg = 153884,	-- King Mrgl-Mrgl
 				coord = { 25.5, 26.4, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168647) },	-- Mgglurky's Mugglrgl (QI!)
+				qi = 168647,	-- Mgglurky's Mugglrgl (QI!)
 			}),
 			q(55767, {	-- Misdirection
 				sourceQuest = 55500,	-- Save A Friend
-				provider = { "n", 152985 },	-- Dani Bluegill
+				qg = 152985,	-- Dani Bluegill
 				coord = { 31.2, 32.0, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
@@ -1263,20 +1249,20 @@ maproot(NAZJATAR, {
 			}),
 			q(54949, {	-- More Mouths To Feed
 				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 150123 },	-- Tracker Onu
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 150123,	-- Tracker Onu
 				coord = { 35.0, 49.0, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = {
-					i(166905),	-- Hunting Knife (QI!)
-					i(166904),	-- Snapshell Flesh (QI!)
+				qis = {
+					166905,	-- Hunting Knife (QI!)
+					166904,	-- Snapshell Flesh (QI!)
 				},
 			}),
 			q(56153, {	-- Most Delicious Clams (A)
 				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 154239 },	-- Tracker Otaru
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 154239,	-- Tracker Otaru
 				coord = { 45.6, 19.6, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
@@ -1290,7 +1276,7 @@ maproot(NAZJATAR, {
 			q(56035, {	-- Most Delicious Clams (H)
 				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
 				sourceQuest = 55500,	-- Save a Friend	-- todo: verify sourceQuest. Most likely after unlocking the conch
-				provider = { "n", 153900 },	-- Sardina Lauray
+				qg = 153900,	-- Sardina Lauray
 				coord = { 48.7, 22.6, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
@@ -1304,47 +1290,47 @@ maproot(NAZJATAR, {
 			q(56002, {	-- Mgglurky's Mugglrgl
 				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
 				sourceQuest = 56156,	-- A Tempered Blade
-				provider = { "n", 153884 },	-- King Mrgl-Mrgl
+				qg = 153884,	-- King Mrgl-Mrgl
 				coord = { 25.4, 26.3, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168647) },	-- Mgglurky's Mugglrgl (QI!)
+				qi = 168647,	-- Mgglurky's Mugglrgl (QI!)
 			}),
 			q(56791, {	-- Mysterious Treasure
 				description = "Offered when |cFFFFD700Bladesman Inowari|r reaches Rank 13.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 154297 },	-- Bladesman Inowari
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 154297,	-- Bladesman Inowari
 				races = ALLIANCE_ONLY,
-				groups = { i(169917) },	-- Mysterious Azshari Chest
+				qi = 169917,	-- Mysterious Azshari Chest
 			}),
 			q(56786, {	-- Naga Treasure
 				description = "Offered when |cFFFFD700Farseer Ori|r reaches Rank 13.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 154304 },	-- Farseer Ori
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 154304,	-- Farseer Ori
 				races = ALLIANCE_ONLY,
-				groups = { i(169917) },	-- Mysterious Azshari Chest
+				qi = 169917,	-- Mysterious Azshari Chest
 			}),
 			q(55529, {	-- No Backs
 				sourceQuests = {
 					55983,	-- A Safer Place (A)
 					55530,	-- A Safer Place (H)
 				},
-				provider = { "n", 152084 },	-- Mrrl
+				qg = 152084,	-- Mrrl
 				coords = {
 					{ 46.9, 61.4, NAZJATAR },	-- Alliance
 					{ 39.1, 54.3, NAZJATAR },	-- Horde
 				},
-				sym = {{ "select", "itemID", 168093 }},	-- Grimy Manapearl Bracelet
+				sym = { { "select", "itemID", 168093 } },	-- Grimy Manapearl Bracelet
 			}),
 			q(56422, {	-- On Ghostly Wings
 				sourceQuest = 56321,	-- Saving Corin
-				provider = { "n", 154601 },	-- Kelya Moonfall
+				qg = 154601,	-- Kelya Moonfall
 				coord = { 80.2, 31.8, NAZJATAR },
 			}),
 			q(55625, {	-- Pearls of Unimaginable Power
 				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
 				sourceQuest = 56156,	-- A Tempered Blade
-				provider = { "n", 152407 },	-- Arcanist Owara
+				qg = 152407,	-- Arcanist Owara
 				coord = { 31.5, 37.6, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
@@ -1371,131 +1357,129 @@ maproot(NAZJATAR, {
 			}),
 			q(55845, {	-- Plans of Attack
 				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
+				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 326148 },	-- Naga Attack Plans
 				coord = { 37.2, 19.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = {
-					i(168396),	-- Assault Plans (QI!)
-				},
+				qi = 168396,	-- Assault Plans (QI!)
 			}),
 			q(55877, {	-- Plug the Geysers (H)
 				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
-				sourceQuests = { 55500 },	-- Save a Friend
-				provider = { "n", 153522 },	-- Scout Tuli
+				sourceQuest = 55500,	-- Save a Friend
+				qg = 153522,	-- Scout Tuli
 				coord = { 48.0, 46.6, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168482) },	-- Benthic Sealant (QI!)
+				qi = 168482,	-- Benthic Sealant (QI!)
 			}),
 			q(56157, {	-- Plug the Geysers
 				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
 				sourceQuest = 56156,	-- A Tempered Blade
-				provider = { "n", 154246 },	-- Apprentice Inari
+				qg = 154246,	-- Apprentice Inari
 				coord = { 31.0, 37.7, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168482) },	-- Benthic Sealant (QI!)
+				qi = 168482,	-- Benthic Sealant (QI!)
 			}),
 			q(56158, {	-- Plug the Geysers
 				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade (maybe add 57041 for selecting Farseer Ori for the day?)
-				provider = { "n", 154245 },	-- Apprentice Unato
+				sourceQuest = 56156,	-- A Tempered Blade (maybe add 57041 for selecting Farseer Ori for the day?)
+				qg = 154245,	-- Apprentice Unato
 				coord = { 45.9, 76.6, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168482) },	-- Benthic Sealant (QI!)
+				qi = 168482,	-- Benthic Sealant (QI!)
 			}),
 			q(56159, {	-- Plug the Geysers (A)
 				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade (maybe add 57041 for selecting Farseer Ori for the day?)
-				provider = { "n", 154244 },	-- Apprentice Uataro
+				sourceQuest = 56156,	-- A Tempered Blade (maybe add 57041 for selecting Farseer Ori for the day?)
+				qg = 154244,	-- Apprentice Uataro
 				coord = { 44.6, 45.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168482) },	-- Benthic Sealant (QI!)
+				qi = 168482,	-- Benthic Sealant (QI!)
 			}),
 			q(56160, {	-- Plug the Geysers
 				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",	-- NOT Farseer Ori!
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 154243 },	-- Apprentice Aonari
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 154243,	-- Apprentice Aonari
 				coord = { 71.5, 31.5, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168482) },	-- Benthic Sealant (QI!)
+				qi = 168482,	-- Benthic Sealant (QI!)
 			}),
 			q(56155, {	-- Plug the Geysers
 				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
 				sourceQuest = 56156,	-- A Tempered Blade
-				provider = { "n", 154247 },	-- Apprentice Utapo
+				qg = 154247,	-- Apprentice Utapo
 				coord = { 60.7, 50.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168482) },	-- Benthic Sealant (QI!)
+				qi = 168482,	-- Benthic Sealant (QI!)
 			}),
 			q(55874, {	-- Plug the Geysers
 				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 153524 },	-- Scout Kleda
+				qg = 153524,	-- Scout Kleda
 				coord = { 60.6, 52.8, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168482) },	-- Benthic Sealant (QI!)
+				qi = 168482,	-- Benthic Sealant (QI!)
 			}),
 			q(55875, {	-- Plug the Geysers
 				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 153834 },	-- Scout Tambrine
+				qg = 153834,	-- Scout Tambrine
 				coord = { 33.5, 47.9, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168482) },	-- Benthic Sealant (QI!)
+				qi = 168482,	-- Benthic Sealant (QI!)
 			}),
 			q(55876, {	-- Plug the Geysers
 				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 153833 },	-- Scout Newly
+				qg = 153833,	-- Scout Newly
 				coord = { 48.2, 73.8, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168482) },	-- Benthic Sealant (QI!)
+				qi = 168482,	-- Benthic Sealant (QI!)
 			}),
 			q(55878, {	-- Plug the Geysers
 				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 153819 },	-- Scout Barbscale
+				qg = 153819,	-- Scout Barbscale
 				coord = { 71.5, 32.4, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168482) },	-- Benthic Sealant (QI!)
+				qi = 168482,	-- Benthic Sealant (QI!)
 			}),
 			q(56151, {	-- Poen's Favorite Dish
 				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 151635 },	-- Slen Darkroe
+				qg = 151635,	-- Slen Darkroe
 				coord = { 50.8, 64.7, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(169234) },	-- Fresh Unagi (QI!)
+				qi = 169234,	-- Fresh Unagi (QI!)
 			}),
 			q(55637, {	-- Poor, Unfortunate Souls
 				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 152494 },	-- Elycina Starcaller
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 152494,	-- Elycina Starcaller
 				coord = { 74.2, 24.8, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
 			}),
 			q(56241, {	-- Preserved Clues (A)
 				sourceQuest = 56239,	-- Strange Silver Knife
-				provider = { "n", 153510 },	-- Artisan Itanu
+				qg = 153510,	-- Artisan Itanu
 				coord = { 37.8, 55.7, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(56242, {	-- Preserved Clues (H)
 				sourceQuest = 56240,	-- Strange Silver Knife
-				provider = { "n", 153514 },	-- Finder Palta
+				qg = 153514,	-- Finder Palta
 				coord = { 49.2, 62.0, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
@@ -1504,7 +1488,7 @@ maproot(NAZJATAR, {
 					55569,	-- Echoes of Pain
 					55570,	-- Secrets in the Ruins
 				},
-				provider = { "n", 153617 },	-- Shandris Feathermoon
+				qg = 153617,	-- Shandris Feathermoon
 				coord = { 74.2, 40.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
@@ -1524,55 +1508,47 @@ maproot(NAZJATAR, {
 			}),
 			q(56970, {	-- Reefwalker Bark
 				aqd = {
-					providers = {
-						{ "n", 153509 },	-- Artisan Okata (A)
-					},
-					coords = {
-						{ 37.9, 55.7, NAZJATAR },	-- Alliance
-					},
-					maxReputation = {FACTION_WAVEBLADE_ANKOAN,EXALTED},
+					providers = { { "n", 153509 } },	-- Artisan Okata (A)
+					coord = { 37.9, 55.7, NAZJATAR },	-- Alliance
+					maxReputation = { FACTION_WAVEBLADE_ANKOAN, EXALTED },
 				},
 				hqd = {
-					providers = {
-						{ "n", 153512 },	-- Finder Pruc (H)
-					},
-					coords = {
-						{ 49.2, 62.2, NAZJATAR },	-- Horde
-					},
-					maxReputation = {FACTION_THE_UNSHACKLED,EXALTED},
+					providers = { { "n", 153512 } },	-- Finder Pruc (H)
+					coord = { 49.2, 62.2, NAZJATAR },	-- Horde
+					maxReputation = { FACTION_THE_UNSHACKLED, EXALTED },
 				},
 				cost = { { "i", 170183, 1 } },	-- Reefwalker Bark
 				repeatable = true,
 			}),
 			q(56788, {	-- Reclaimed Treasure
 				description = "Offered when |cFFFFD700Bladesman Inowari|r reaches Rank 5.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 154297 },	-- Bladesman Inowari
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 154297,	-- Bladesman Inowari
 				races = ALLIANCE_ONLY,
 				groups = { i(169905) },	-- Faintly Glowing Supplies
 			}),
 			q(55728, {	-- Reinforced Cache
 				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
+				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 326047 },	-- Reinforced Cache
 				coord = { 45.0, 22.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168261) },	-- Reinforced Cache Key (QI!)
+				qi = 168261,	-- Reinforced Cache Key (QI!)
 			}),
 			q(56231, {	-- Reinforced Cache
 				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
-				sourceQuests = { 55500 },	-- Save a Friend
+				sourceQuest = 55500,	-- Save a Friend
 				provider = { "o", 326047 },	-- Reinforced Cache
 				coord = { 45.0, 22.1, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168261) },	-- Reinforced Cache Key (QI!)
+				qi = 168261,	-- Reinforced Cache Key (QI!)
 			}),
 			q(55659, {	-- Relics of the Sundering
 				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 152532 },	-- Shirelle McFadden
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 152532,	-- Shirelle McFadden
 				coord = { 78.9, 42.5, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
@@ -1839,14 +1815,14 @@ maproot(NAZJATAR, {
 			}),
 			q(55363, {	-- Rescue The Farseer
 				sourceQuest = 55361,	-- The Lost Shaman
-				provider = { "n", 151741 },	-- Apprentice Odari
+				qg = 151741,	-- Apprentice Odari
 				coord = { 43.4, 49.8, NAZJATAR },
 				races = ALLIANCE_ONLY,
-				groups = { i(167784) },	-- Prison Key (QI!)
+				qi = 167784,	-- Prison Key (QI!)
 			}),
 			q(57024, {	-- Rumors of Mechagon
 				sourceQuest = 55500,	-- Save A Friend
-				provider = { "n", 156187 },	-- Disgruntled Laborer
+				qg = 156187,	-- Disgruntled Laborer
 				coords = {
 					{ 46.4, 65.7, THE_GREAT_SEAL },
 					{ 48.4, 60.6, NAZJATAR },
@@ -1857,31 +1833,29 @@ maproot(NAZJATAR, {
 			}),
 			q(55600, {	-- Sating Snapdragons (A)
 				sourceQuest = 55599,	-- Scouting Undercover
-				provider = { "n", 153936 },	-- Overseer Hajeer
+				qg = 153936,	-- Overseer Hajeer
 				coord = { 36.9, 27.0, NAZJATAR },
 				races = ALLIANCE_ONLY,
-				groups = { i(168753) },	-- Chitterspine Roe (QI!)
+				qi = 168753,	-- Chitterspine Roe (QI!)
 			}),
 			q(55967, {	-- Sating Snapdragons (H)
 				sourceQuest = 55866,	-- Scouting Undercover
-				provider = { "n", 153936 },	-- Overseer Hajeer
+				qg = 153936,	-- Overseer Hajeer
 				coord = { 36.9, 27.0, NAZJATAR },
 				races = HORDE_ONLY,
-				groups = { i(168753) },	-- Chitterspine Roe (QI!)
+				qi = 168753,	-- Chitterspine Roe (QI!)
 			}),
 			q(55500, {	-- Save a Friend
 				description = "Unlocks the rest of the zone and opens up World Quests.",
 				sourceQuest = 55385,	-- Scouting the Pens
-				provider = { "n", 152047 },	-- Poen Gillbrack
+				qg = 152047,	-- Poen Gillbrack
 				coord = { 38.8, 42.4, NAZJATAR },
 				races = HORDE_ONLY,
-				groups = {
-					spell(304906),	-- World Quests
-				},
+				groups = { spell(304906) },	-- World Quests
 			}),
 			q(56321, {	-- Saving Corin
 				sourceQuest = 56304,	-- The High Life
-				provider = { "n", 154514 },	-- Kelya Moonfall
+				qg = 154514,	-- Kelya Moonfall
 				coord = { 80.0, 31.4, NAZJATAR },
 			}),
 			q(56350, {	-- Scouting the Palace
@@ -1889,80 +1863,76 @@ maproot(NAZJATAR, {
 					56162,	-- Back Out to Sea (optional quest, but not an actual breadcrumb)
 					57010,	-- Harnessing the Power
 				},
-				provider = { "n", 150101 },	-- Lady Jaina Proudmoore
+				qg = 150101,	-- Lady Jaina Proudmoore
 				coord = { 40.2, 55.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
-				sym = {{ "select", "itemID",
+				sym = { { "select", "itemID",
 					169482,	-- Benthic Leggings
 					169483,	-- Benthic Treads
 					169485,	-- Benthic Gauntlets
-				}},
-				groups = {
-					currency(1721),	-- Prismatic Manapearls x20
-				},
+				} },
+				groups = { currency(1721) },	-- Prismatic Manapearls x20
 			}),
 			q(55481, {	-- Scouting the Palace
 				sourceQuests = {
 					56161,	-- Back Out to Sea (optional quest, but not an actual breadcrumb)
 					57010,	-- Harnessing the Power
 				},
-				provider = { "n", 151848 },	-- Lor'themar Theron
+				qg = 151848,	-- Lor'themar Theron
 				coord = { 48.5, 62.1, NAZJATAR },
 				races = HORDE_ONLY,
-				sym = {{ "select", "itemID",
+				sym = { { "select", "itemID",
 					169482,	-- Benthic Leggings
 					169483,	-- Benthic Treads
 					169485,	-- Benthic Gauntlets
-				}},
-				groups = {
-					currency(1721),	-- Prismatic Manapearl
-				},
+				} },
+				groups = { currency(1721) },	-- Prismatic Manapearl
 			}),
 			q(55385, {	-- Scouting the Pens
 				sourceQuest = 55384,	-- Settling In
-				provider = { "n", 152108 },	-- Kelfin Scout (neri sharpfin)
+				qg = 152108,	-- Kelfin Scout (neri sharpfin)
 				coord = { 49.7, 64.5, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(55599, {	-- Scouting Undercover
 				sourceQuest = 55598,	-- What We Know of the Naga
-				provider = { "n", 153496 },	-- Adaru
+				qg = 153496,	-- Adaru
 				coord = { 38.9, 30.3, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(55866, {	-- Scouting Undercover
 				sourceQuest = 55865,	-- What We Know of the Naga
-				provider = { "n", 153492 },	-- Fenn
+				qg = 153492,	-- Fenn
 				coord = { 38.9, 30.3, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(56211, {	-- Scrying Stones
 				sourceQuest = 56156,	-- A Tempered Blade
-				provider = { "n", 153509 },	-- Artisan Okata
+				qg = 153509,	-- Artisan Okata
 				coord = { 37.8, 55.8, NAZJATAR },
 				races = ALLIANCE_ONLY,
-				groups = { i(169817) },	-- Scrying Stone (QI!)
+				qi = 169817,	-- Scrying Stone (QI!)
 			}),
 			q(56210, {	-- Scrying Stones
 				sourceQuest = 55500,	-- Save A Friend
-				provider = { "n", 153512 },	-- Finder Pruc
+				qg = 153512,	-- Finder Pruc
 				coord = { 49.0, 62.1, NAZJATAR },
 				races = HORDE_ONLY,
-				groups = { i(169817) },	-- Scrying Stone (QI!)
+				qi = 169817,	-- Scrying Stone (QI!)
 			}),
 			q(55860, {	-- Sea Slug Liquidation (A)
 				sourceQuest = 56037,	-- Stealing the Naga's Secrets
-				provider = { "n", 153385 },	-- Blademaster Okani
+				qg = 153385,	-- Blademaster Okani
 				coord = { 38.8, 30.4, NAZJATAR },
 				races = ALLIANCE_ONLY,
-				groups = { i(168539) },	-- Bioluminescent Ooze (QI!)
+				qi = 168539,	-- Bioluminescent Ooze (QI!)
 			}),
 			q(55870, {	-- Sea Slug Liquidation (H)
 				sourceQuest = 56045,	-- Stealing the Naga's Secrets
-				provider = { "n", 153422 },	-- Chief Telemancer Oculeth
+				qg = 153422,	-- Chief Telemancer Oculeth
 				coord = { 38.8, 30.4, NAZJATAR },
 				races = HORDE_ONLY,
-				groups = { i(168539) },	-- Bioluminescent Ooze (QI!)
+				qi = 168539,	-- Bioluminescent Ooze (QI!)
 			}),
 			q(55570, {	-- Secrets in the Ruins
 				sourceQuests = {	-- may not require other two, definitely requires *
@@ -1970,13 +1940,13 @@ maproot(NAZJATAR, {
 					55694,	-- There's Something in the Water
 					55560,	-- Utama's Vengeance
 				},
-				provider = { "n", 153617 },	-- Shandris Feathermoon
+				qg = 153617,	-- Shandris Feathermoon
 				coord = { 74.6, 25.9, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(55486, {	-- Secrets of Telemancy
 				sourceQuest = 55485,	-- Terrors in the Deep
-				provider = { "n", 152316 },	-- Image of Thalyssra
+				qg = 152316,	-- Image of Thalyssra
 				coord = { 76.4, 29.8, NAZJATAR },
 				races = HORDE_ONLY,
 				groups = {
@@ -1988,13 +1958,13 @@ maproot(NAZJATAR, {
 			}),
 			q(55384, {	-- Settling In
 				sourceQuest = 55481,	-- Scouting the Palace
-				provider = { "n", 149904 },	-- Neri Sharpfin
+				qg = 149904,	-- Neri Sharpfin
 				coord = { 49.7, 64.6, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(55766, {	-- She Sells These Shells
 				sourceQuest = 55500,	-- Save A Friend
-				provider = { "n", 153006 },	-- Bren Inkfin
+				qg = 153006,	-- Bren Inkfin
 				coord = { 38.0, 48.6, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
@@ -2008,39 +1978,39 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55565, {	-- Shoring Up Mana Reserves
-				sourceQuests = { 55561 },	-- What Remains of Zin-Azshari
-				provider = { "n", 153617 },	-- Shandris Feathermoon
+				sourceQuest = 55561,	-- What Remains of Zin-Azshari
+				qg = 153617,	-- Shandris Feathermoon
 				coord = { 66.0, 43.6, NAZJATAR },
 				races = ALLIANCE_ONLY,
-				groups = { i(168241) },	-- Elemental Core (QI!)
+				qi = 168241,	-- Elemental Core (QI!)
 			}),
 			q(56118, {	-- Snap Back
 				sourceQuests = {
 					56156,	-- A Tempered Blade
 					55500,	-- Save A Friend
 				},
-				provider = { "n", 154143 },	-- Collector Kojo
+				qg = 154143,	-- Collector Kojo
 				coord = { 66.4, 47.3, NAZJATAR },
-				groups = { i(168947) },	-- Scroll of Bursting Power (QI!)
+				qi = 168947,	-- Scroll of Bursting Power (QI!)
 			}),
 			q(55701, {	-- Snapdragon Claws
 				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 152737 },	-- Tracker Ikuto
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 152737,	-- Tracker Ikuto
 				coord = { 62.5, 51.7, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168247) },	-- Snapdragon Claw (QI!),
+				qi = 168247,	-- Snapdragon Claw (QI!),
 			}),
 			q(55488, {	-- Speak with the Dead
 				sourceQuest = 55485,	-- Terrors in the Deep
-				provider = { "n", 152316 },	-- Image of Thalyssra
+				qg = 152316,	-- Image of Thalyssra
 				coord = { 76.4, 29.8, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(55094, {	-- Stay Low, Stay Fast!
 				sourceQuest = 56429,	-- Up Against It
-				provider = { "n", 150209 },	-- Neri Sharpfin
+				qg = 150209,	-- Neri Sharpfin
 				coord = { 37.2, 67.3, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
@@ -2069,20 +2039,20 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56075, {	-- Stolen Power
-				provider = { "n", 154064 },	-- Axol Darksea
+				qg = 154064,	-- Axol Darksea
 				coord = { 59.0, 19.0, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168841) },	-- Scroll of Shirakess (QI!)
+				qi = 168841,	-- Scroll of Shirakess (QI!)
 			}),
 			q(56239, {	-- Strange Silver Knife (A)
 				description = "Obtained from the first Arcane Chest you find.",
-				provider = { "i", 169215 },	-- Silver Knife
+				qs = 169215,	-- Silver Knife (QS!)
 				races = ALLIANCE_ONLY,
 			}),
 			q(56240, {	-- Strange Silver Knife (H)
 				description = "Obtained from the first Arcane Chest you find.",
-				provider = { "i", 169216 },	-- Silver Knife
+				qs = 169216,	-- Silver Knife (QS!)
 				races = HORDE_ONLY,
 			}),
 			q(56830, {	-- Summons from the Deep
@@ -2099,18 +2069,14 @@ maproot(NAZJATAR, {
 				},
 				groups = {
 					ach(13763),	-- Back to the Depths!
-					i(170081, {	-- Abyssal Conch (A)
-						races = ALLIANCE_ONLY,
-					}),
-					i(170079, {	-- Abyssal Conch (H)
-						races = HORDE_ONLY,
-					}),
+					a(i(170081)),	-- Abyssal Conch (A)
+					h(i(170079)),	-- Abyssal Conch (H)
 				},
 			}),
 			q(56809, {	-- Super Friends
 				description = "Offered when |cFFFFD700Poen Gillbrack|r reaches Rank 5.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 151310 },	-- Kelfin Scout (Poen Gillbrack)
+				qg = 151310,	-- Kelfin Scout (Poen Gillbrack)
 				races = HORDE_ONLY,
 				groups = {
 					i(169909, {	-- Poen's Neat Things
@@ -2120,13 +2086,13 @@ maproot(NAZJATAR, {
 			}),
 			q(56817, {	-- Thank You For Being A Friend
 				description = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 13.",
-				provider = { "n", 151300 },	-- Kelfin Scout (Neri Sharpfin)
+				qg = 151300,	-- Kelfin Scout (Neri Sharpfin)
 				races = HORDE_ONLY,
 				groups = { i(169920) },	-- Neri's Spare Supplies
 			}),
 			q(55485, {	-- Terrors in the Deep
 				sourceQuest = 55482,	-- Making the Connection
-				provider = { "n", 152066 },	-- First Arcanist Thalyssra
+				qg = 152066,	-- First Arcanist Thalyssra
 				coord = { 64.2, 52.0, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
@@ -2143,21 +2109,21 @@ maproot(NAZJATAR, {
 			q(55665, {	-- The Dark Garden
 				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 152787 },	-- Moris Criz
+				qg = 152787,	-- Moris Criz
 				coord = { 56.0, 18.4, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(169345) },	-- Purified Water (QI!)
+				qi = 169345,	-- Purified Water (QI!)
 			}),
 			q(56358, {	-- The Eternal Palace: Queen's Gambit (A)
-				sourceQuests = { 56325 },	-- Changing Tides
-				provider = { "n", 153253 },	-- Lady Jaina Proudmoore
+				sourceQuest = 56325,	-- Changing Tides
+				qg = 153253,	-- Lady Jaina Proudmoore
 				coord = { 50.4, 24.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(56356, {	-- The Eternal Palace: Queen's Gambit (H)
 				sourceQuest = 55799,	-- The Tide Turns
-				provider = { "n", 153251 },	-- Lor'themar Theron
+				qg = 153251,	-- Lor'themar Theron
 				coord = { 50.6, 24.1, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
@@ -2191,14 +2157,14 @@ maproot(NAZJATAR, {
 			}),
 			q(56311, {	-- The Ever Drowning (A)
 				sourceQuest = 56309,	-- City of Drowned Friends
-				provider = { "n", 154660 },	-- Shandris Feathermoon
+				qg = 154660,	-- Shandris Feathermoon
 				coord = { 73.9, 41.7, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(56312, {	-- The Ever Drowning (H)
 				description = "Dodge the fleeing civilians.",
 				sourceQuest = 56310,	-- City of Drowned Friends
-				provider = { "n", 154661 },	-- First Arcanist Thalyssra
+				qg = 154661,	-- First Arcanist Thalyssra
 				coord = { 73.9, 41.7, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
@@ -2207,16 +2173,16 @@ maproot(NAZJATAR, {
 					56095,	-- Legacy of Nar'anan
 					56118,	-- Snap Back
 				},
-				provider = { "n", 154143 },	-- Collector Kojo
+				qg = 154143,	-- Collector Kojo
 				coord = { 66.4, 47.3, NAZJATAR },
-				groups = {
-					i(169207),	-- Memory Core (QI!)
-					i(169209),	-- Scroll of Bursting Power (QI!)
+				qis = {
+					169207,	-- Memory Core (QI!)
+					169209,	-- Scroll of Bursting Power (QI!)
 				},
 			}),
 			q(54021, {	-- The First Arcanist
 				sourceQuest = 54018,	-- Descent
-				provider = { "n", 150207 },	-- Lor'themar Theron
+				qg = 150207,	-- Lor'themar Theron
 				coord = { 36.3, 82.1, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
@@ -2225,26 +2191,26 @@ maproot(NAZJATAR, {
 					55486,	-- Secrets of Telemancy
 					55488,	-- Speak with the Dead
 				},
-				provider = { "n", 152316 },	-- Image of Thalyssra
+				qg = 152316,	-- Image of Thalyssra
 				coord = { 76.4, 29.8, NAZJATAR },
 				races = HORDE_ONLY,
-				groups = { i(168212) },	-- Javelin of Suramar (QI!)
+				qi = 168212,	-- Javelin of Suramar (QI!)
 			}),
 			q(55751, {	-- The Heart of the Water
 				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 153685 },	-- Mari Lazarfin
+				qg = 153685,	-- Mari Lazarfin
 				coord = { 60.8, 30.9, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168809) },	-- Living Droplet (QI!)
+				qi = 168809,	-- Living Droplet (QI!)
 			}),
 			q(56304, {	-- The High Life
 				sourceQuests = {
 					56156,	-- A Tempered Blade (A)
 					55500,	-- Save a Friend (H)
 				},
-				provider = { "n", 154574 },	-- Kelya Moonfall
+				qg = 154574,	-- Kelya Moonfall
 				coord = { 74.2, 24.9, NAZJATAR },
 			}),
 			q(55574, {	-- The Javelins of Azshara
@@ -2252,30 +2218,28 @@ maproot(NAZJATAR, {
 					55573,	-- Purging the Defilers
 					56739,	-- The Power of Worship
 				},
-				provider = { "n", 153617 },	-- Shandris Feathermoon
+				qg = 153617,	-- Shandris Feathermoon
 				coord = { 74.2, 40.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
-				groups = { i(168212) },	-- Javelin of Suramar (QI!)
+				qi = 168212,	-- Javelin of Suramar (QI!)
 			}),
 			q(56783, {	-- The Lambent Lockbox
 				description = "Offered when |cFFFFD700Farseer Ori|r reaches Rank 5.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 154304 },	-- Farseer Ori
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 154304,	-- Farseer Ori
 				races = ALLIANCE_ONLY,
 				groups = { i(169905) },	-- Faintly Glowing Supplies
 			}),
 			q(55361, {	-- The Lost Shaman
 				sourceQuest = 56350,	-- Scouting the Palace
-				provider = { "n", 151626 },	-- Hunter Akana
+				qg = 151626,	-- Hunter Akana
 				coord = { 39.4, 53.5, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(56785, {	-- The Mystic Chest
 				description = "Offered when |cFFFFD700Farseer Ori|r reaches Rank 9.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				qgs = {
-					154304,	-- Farseer Ori
-				},
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 154304,	-- Farseer Ori
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(169911, {	-- Liberated Naga Cache
@@ -2285,56 +2249,56 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56739, {	-- The Power of Worship
-				sourceQuests = { 55571 },	-- Help Them See the Truth
-				provider = { "n", 152238 },	-- Riathia Silverstar
+				sourceQuest = 55571,	-- Help Them See the Truth
+				qg = 152238,	-- Riathia Silverstar
 				coord = { 54.2, 20.8, 1499 },	-- a temple... thing?  not sure the actual map's name
 				races = ALLIANCE_ONLY,
 			}),
 			q(55864, {	-- The Price is Death
 				sourceQuest = 55862,	-- Insight into Our Enemies
-				provider = { "n", 151300 },	-- Kelfin Scout (Neri Sharpfin)
+				qg = 151300,	-- Kelfin Scout (Neri Sharpfin)
 				coord = { 48.5, 62.1, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(56782, {	-- The Speaker's Gift (also gave credit for Horde quest 56803 "Just a Friend")
 				description = "Offered when |cFFFFD700Farseer Ori|r reaches rank 2.",
-				provider = { "n", 154304 },	-- Waveblade Shaman (Farseer Ori)
+				qg = 154304,	-- Waveblade Shaman (Farseer Ori)
 				races = ALLIANCE_ONLY,
 				groups = { i(169903) },	-- Nazjatar Survival Pack
 			}),
 			q(56741, {	-- The Spear of Destiny
-				sourceQuests = { 55574 },	-- The Javelins of Azshara
-				provider = { "n", 153617 },	-- Shandris Feathermoon
+				sourceQuest = 55574,	-- The Javelins of Azshara
+				qg = 153617,	-- Shandris Feathermoon
 				coord = { 74.2, 40.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(55799, {	-- The Tide Turns
 				sourceQuest = 55490,	-- We'll Poke Their Eye Out
-				provider = { "n", 151848 },	-- Lor'themar Theron
+				qg = 151848,	-- Lor'themar Theron
 				coord = { 48.5, 62.1, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(56313, {	-- The Warbringer (A)
 				sourceQuest = 56311,	-- The Ever Drowning
-				provider = { "n", 155071 },	-- Shandris Feathermoon
+				qg = 155071,	-- Shandris Feathermoon
 				coord = { 79.7, 44.9, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(56314, {	-- The Warbringer (H)
 				sourceQuest = 56312,	-- The Ever Drowning
-				provider = { "n", 155325 },	-- First Arcanist Thalyssra
+				qg = 155325,	-- First Arcanist Thalyssra
 				coord = { 79.7, 44.9, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(55694, {	-- There's Something in the Water
-				sourceQuests = { 55558 },	-- A Bolt Hole
-				provider = { "n", 151000 },	-- Blademaster Okani
+				sourceQuest = 55558,	-- A Bolt Hole
+				qg = 151000,	-- Blademaster Okani
 				coord = { 62.4, 36.0, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(55633, {	-- The Sunken Chest
 				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
+				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 325795 },	-- Sunken Chest
 				coord = { 45.7, 83.7, NAZJATAR },
 				races = ALLIANCE_ONLY,
@@ -2361,30 +2325,26 @@ maproot(NAZJATAR, {
 			}),
 			q(56315, {	-- They Made Their Choice (A)
 				sourceQuest = 56313,	-- The Warbringer
-				provider = { "n", 155071 },	-- Shandris Feathermoon
+				qg = 155071,	-- Shandris Feathermoon
 				coord = { 79.7, 44.9, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(56316, {	-- They Made Their Choice (H)
 				sourceQuest = 56314,	-- The Warbringer
-				provider = { "n", 155325 },	-- First Arcanist Thalyssra
+				qg = 155325,	-- First Arcanist Thalyssra
 				coord = { 79.7, 44.9, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(56219, {	-- Tome of Tears
 				description = "Offered when |cFFFFD700Vim Brineheart|r reaches rank 20.",
-				provider = { "n", 151309 },	-- Vim Brineheart
+				qg = 151309,	-- Vim Brineheart
 				races = HORDE_ONLY,
 				lvl = 120,
-				groups = {
-					i(170154, {	-- Book of the Unshackled (TOY!)
-						description = "Learning this toy also unlocks the Alliance |cFF0070DECarved Ankoan Charm|r toy.",
-					}),
-				},
+				groups = { i(170154, { description = "Learning this toy also unlocks the Alliance |cFF0070DECarved Ankoan Charm|r toy." }) },	-- Book of the Unshackled (TOY!)
 			}),
 			q(55883, {	-- To Soar Like a Ray
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 153321 },	-- Ian Langill
+				qg = 153321,	-- Ian Langill
 				coord = { 52.7, 52.8, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
@@ -2397,13 +2357,13 @@ maproot(NAZJATAR, {
 			}),
 			q(55469, {	-- To Zin-Azshari
 				sourceQuest = 56236,	-- Down But Not Out
-				provider = { "n", 151848 },	-- Lor'themar Theron
+				qg = 151848,	-- Lor'themar Theron
 				coord = { 48.5, 62.1, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(56781, {	-- Treasure in the Deep
 				description = "Offered when |cFFFFD700Hunter Akana|r reaches rank 20.",
-				provider = { "n", 150202 },	-- Hunter Akana
+				qg = 150202,	-- Hunter Akana
 				races = ALLIANCE_ONLY,
 				groups = { i(169917) },	-- Mysterious Azshari Cache
 			}),
@@ -2423,7 +2383,7 @@ maproot(NAZJATAR, {
 			}),
 			q(56790, {	-- Treasure to Find
 				description = "Offered when |cFFFFD700Bladesman Inowari|r reaches rank 9.",
-				provider = { "n", 154297 },	-- Bladesman Inowari
+				qg = 154297,	-- Bladesman Inowari
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(169911, {	-- Liberated Naga Cache
@@ -2433,67 +2393,67 @@ maproot(NAZJATAR, {
 			}),
 			q(56152, {	-- Turn the Scale (A)
 				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
-				provider = { "n", 154238 },	-- Tracker Akatani
+				qg = 154238,	-- Tracker Akatani
 				coord = { 31.2, 37.5, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168519) },	-- Hydra Scale (QI!)
+				qi = 168519,	-- Hydra Scale (QI!)
 			}),
 			q(55980, {	-- Turn the Scale (H)
 				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
-				provider = { "n", 153543 },	-- Krato Flipperfoot
+				qg = 153543,	-- Krato Flipperfoot
 				coord = { 34.4, 37.8, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168519) },	-- Hydra Scale (QI!)
+				qi = 168519,	-- Hydra Scale (QI!)
 			}),
 			q(55032, {	-- Unchained Resistance
 				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 150553 },	-- Tracker Okaju
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 150553,	-- Tracker Okaju
 				coord = { 48.4, 52.5, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(167070) },	-- Nazjatar Shackle Key (QI!)
+				qi = 167070,	-- Nazjatar Shackle Key (QI!)
 			}),
 			q(56644, {	-- Up Against it (A)
 				sourceQuest = 56643,	-- In Deep
-				provider = { "n", 150101 },	-- Lady Jaina Proudmoore
+				qg = 150101,	-- Lady Jaina Proudmoore
 				coord = { 45.5, 74.9, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(56429, {	-- Up Against It (H)
 				sourceQuest = 54015,	-- In Deep
-				provider = { "n", 150196 },	-- First Arcanist Thalyssra
+				qg = 150196,	-- First Arcanist Thalyssra
 				coord = { 38.5, 76.1, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(55095, {	-- Upheaval (A)
 				sourceQuest = 56043,	-- Send the Fleet
-				provider = { "n", 150087 },	-- Genn Greymane
+				qg = 150087,	-- Genn Greymane
 				coord = { 48.2, 92.7, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(55054, {	-- Upheaval (H)
 				sourceQuest = 56044,	-- Send the Fleet
-				provider = { "n", 150187 },	-- Nathanos Blightcaller
+				qg = 150187,	-- Nathanos Blightcaller
 				coord = { 36.7, 93.5, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(55560, {	-- Utama's Vengeance
-				sourceQuests = { 55558 },	-- A Bolt Hole
-				provider = { "n", 151000 },	-- Blademaster Okani
+				sourceQuest = 55558,	-- A Bolt Hole
+				qg = 151000,	-- Blademaster Okani
 				coord = { 62.4, 36.0, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(55714, {	-- Void Cache (A)
 				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade (maybe add 57041 for selecting Farseer Ori for the day?)
+				sourceQuest = 56156,	-- A Tempered Blade (maybe add 57041 for selecting Farseer Ori for the day?)
 				provider = { "o", 326026 },	-- Void Cache
 				coord = { 56.3, 15.0, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168260) },	-- Void Cache Key (QI!)
+				qi = 168260,	-- Void Cache Key (QI!)
 			}),
 			q(56232, {	-- Void Cache (H)
 				description = "Requires |cFFFFD700Neri Sharpfin|r as your friend.",
@@ -2502,7 +2462,7 @@ maproot(NAZJATAR, {
 				coord = { 56.3, 15.0, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168260) },	-- Void Cache Key (QI!)
+				qi = 168260,	-- Void Cache Key (QI!)
 			}),
 			q(55777, {	-- WANTED: Braxicus
 				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
@@ -2510,7 +2470,7 @@ maproot(NAZJATAR, {
 				coord = { 39.1, 54.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168324) },	-- Braxicus' Giant Claw (QI!)
+				qi = 168324,	-- Braxicus' Giant Claw (QI!)
 			}),
 			q(55770, {	-- WANTED: Commander Sarj'eth (A)
 				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
@@ -2518,14 +2478,14 @@ maproot(NAZJATAR, {
 				coord = { 39.1, 54.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168317) },	-- Commander Sarj'eth's Head (QI!)
+				qi = 168317,	-- Commander Sarj'eth's Head (QI!)
 			}),
 			q(56223, {	-- WANTED: Commander Sarj'eth (H)
 				provider = { "o", 327585 },	-- Bounty Board
 				coord = { 47.9, 61.3, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168317) },	-- Commander Sarj'eth's Head (QI!)
+				qi = 168317,	-- Commander Sarj'eth's Head (QI!)
 			}),
 			q(55776, {	-- WANTED: Emorneth
 				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
@@ -2537,12 +2497,12 @@ maproot(NAZJATAR, {
 			}),
 			q(55773, {	-- WANTED: Gler'thogg (A)
 				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
+				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 326142 },	-- Bounty Board
 				coord = { 39.2, 54.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168321) },	-- Eye of Gler'thogg (QI!)
+				qi = 168321,	-- Eye of Gler'thogg (QI!)
 			}),
 			q(56226, {	-- WANTED: Gler'thogg (H)
 				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
@@ -2551,32 +2511,32 @@ maproot(NAZJATAR, {
 				coord = { 48.0, 61.5, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168321) },	-- Eye of Gler'thogg (QI!)
+				qi = 168321,	-- Eye of Gler'thogg (QI!)
 			}),
 			q(55775, {	-- WANTED: Haggronar
 				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
+				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 326140 },	-- Bounty Board
 				coord = { 39.2, 54.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168323) },	-- Haggronar's Head (QI!)
+				qi = 168323,	-- Haggronar's Head (QI!)
 			}),
 			q(55774, {	-- WANTED: Inquisitor Ithriza (A)
 				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade (maybe add 57041 for selecting Farseer Ori for the day?)
+				sourceQuest = 56156,	-- A Tempered Blade (maybe add 57041 for selecting Farseer Ori for the day?)
 				provider = { "o", 326141 },	-- Bounty Board
 				coord = { 39.2, 54.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168322) },	-- Inquisitor Ithriza's Head (QI!)
+				qi = 168322,	-- Inquisitor Ithriza's Head (QI!)
 			}),
 			q(56227, {	-- WANTED: Inquisitor Ithriza (H)
 				provider = { "o", 327585 },	-- Bounty Board
 				coord = { 47.9, 61.3, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168322) },	-- Inquisitor Ithriza's Head (QI!)
+				qi = 168322,	-- Inquisitor Ithriza's Head (QI!)
 			}),
 			q(55772, {	-- WANTED: Lady Narjiss (A)
 				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
@@ -2584,7 +2544,7 @@ maproot(NAZJATAR, {
 				coord = { 39.1, 54.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168319) },	-- Lady Narjiss' Head (QI!)
+				qi = 168319,	-- Lady Narjiss' Head (QI!)
 			}),
 			q(56225, {	-- WANTED: Lady Narjiss (H)
 				description = "Requires |cFFFFD700Neri Sharpfin|r as your friend.",
@@ -2592,16 +2552,16 @@ maproot(NAZJATAR, {
 				coord = { 47.9, 61.3, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168319) },	-- Lady Narjiss' Head (QI!)
+				qi = 168319,	-- Lady Narjiss' Head (QI!)
 			}),
 			q(55750, {	-- WANTED: Lady Naz'jess
 				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
+				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 326142 },	-- Bounty Board
 				coord = { 39.1, 54.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168265) },	-- Lady Naz'jess' Head (QI!)
+				qi = 168265,	-- Lady Naz'jess' Head (QI!)
 			}),
 			q(56222, {	-- WANTED: Lady Naz'jess
 				-- description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
@@ -2610,16 +2570,16 @@ maproot(NAZJATAR, {
 				coord = { 48.0, 61.5, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168265) },	-- Lady Naz'jess' Head (QI!)
+				qi = 168265,	-- Lady Naz'jess' Head (QI!)
 			}),
 			q(55771, {	-- WANTED: Lord Ha'kass
 				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
+				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 326142 },	-- Bounty Board
 				coord = { 39.1, 54.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups ={ i(168318) },	-- Lord Ha'kass' Head (QI!)
+				qi = 168318,	-- Lord Ha'kass' Head (QI!)
 			}),
 			q(56224, {	-- WANTED: Lord Ha'kass
 				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
@@ -2628,14 +2588,14 @@ maproot(NAZJATAR, {
 				coord = { 48.0, 61.5, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups ={ i(168318) },	-- Lord Ha'kass' Head (QI!)
+				qi = 168318,	-- Lord Ha'kass' Head (QI!)
 			}),
 			q(56039, {	-- We Can't Have Dull Weapons (A)
 				sourceQuests = {
 					55600,	-- Sating Snapdragons
 					56038,	-- Working with Purpose
 				},
-				provider = { "n", 153936 },	-- Overseer Hajeer
+				qg = 153936,	-- Overseer Hajeer
 				coord = { 36.9, 27.0, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
@@ -2644,42 +2604,45 @@ maproot(NAZJATAR, {
 					55967,	-- Sating Snapdragons
 					56046,	-- Working with Purpose
 				},
-				provider = { "n", 153936 },	-- Overseer Hajeer
+				qg = 153936,	-- Overseer Hajeer
 				coord = { 36.9, 27.0, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(55490, {	-- We'll Poke Their Eye Out
 				sourceQuest = 55489,	-- The Handmaiden's Tale
-				provider = { "n", 152316 },	-- Image of Thalyssra
+				qg = 152316,	-- Image of Thalyssra
 				coord = { 79.8, 38.8, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(56808, {	-- We're Going To Be Friends
 				description = "Offered when |cFFFFD700Poen Gillbrack|r reaches rank 2.",
-				provider = { "n", 151310 },	-- Kelfin Scout (Poen Gillbrack)
+				qgs = {
+					149902,	-- Poen Gillbrack
+					151310,	-- Kelfin Scout (Poen Gillbrack)
+				},
 				races = HORDE_ONLY,
 			}),
 			q(56000, {	-- We've Got Crabs! (A)
 				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 153884 },	-- King Mrgl-Mrgl
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 153884,	-- King Mrgl-Mrgl
 				coord = { 25.5, 26.5, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168628) },	-- Crackleclaw Crab (QI!)
+				qi = 168628,	-- Crackleclaw Crab (QI!)
 			}),
 			q(56264, {	-- We've Got Crabs! (H)
 				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
 				sourceQuest = 55500,	-- Save a Friend	-- todo: verify sourceQuest. Most likely after unlocking the conch
-				provider = { "n", 153884 },	-- King Mrgl-Mrgl
+				qg = 153884,	-- King Mrgl-Mrgl
 				coord = { 25.4, 26.3, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168628) },	-- Crackleclaw Crab (QI!)
+				qi = 168628,	-- Crackleclaw Crab (QI!)
 			}),
 			q(55561, {	-- What Remains of Zin-Azshari
-				sourceQuests = { 55558 },	-- A Bolt Hole
-				provider = { "n", 153617 },	-- Shandris Feathermoon
+				sourceQuest = 55558,	-- A Bolt Hole
+				qg = 153617,	-- Shandris Feathermoon
 				coord = { 62.4, 36.0, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
@@ -2688,84 +2651,78 @@ maproot(NAZJATAR, {
 					55597,	-- Bound by Honor
 					55595,	-- Deteriorating Knowledge
 				},
-				provider = { "n", 153496 },	-- Adaru
+				qg = 153496,	-- Adaru
 				coord = { 38.9, 30.3, NAZJATAR },
 				races = ALLIANCE_ONLY,
-				sym = {{ "select", "itemID",
+				sym = { { "select", "itemID",
 					169477,	-- Benthic Girdle
 					169478,	-- Benthic Bracers
 					169481,	-- Benthic Cloak
-				}},
-				groups = {
-					i(168948),	-- Dried Kelp (QI!)
-				},
+				} },
+				qi = 168948,	-- Dried Kelp (QI!)
 			}),
 			q(55865, {	-- What We Know of the Naga
 				sourceQuests = {
 					55863,	-- Deteriorating Knowledge
 					55864,	-- The Price is Death
 				},
-				provider = { "n", 153492 },	-- Fenn
+				qg = 153492,	-- Fenn
 				coord = { 38.9, 30.3, NAZJATAR },
 				races = HORDE_ONLY,
-				sym = {{ "select", "itemID",
+				sym = { { "select", "itemID",
 					169477,	-- Benthic Girdle
 					169478,	-- Benthic Bracers
 					169481,	-- Benthic Cloak
-				}},
-				groups = {
-					i(168948),	-- Dried Kelp (QI!)
-				},
+				} },
+				qi = 168948,	-- Dried Kelp (QI!)
 			}),
 			q(55426, {	-- What Will It Grow?
 				description = "Germinating Seed can drop from any rare in Nazjatar.",
 				provider = { "i", 167786 },	-- Germinating Seed
 				_drop = { "g" },	-- Drops Zin'anthid
-				groups = {
-					currency(1721),	-- Prismatic Manapearl
-					i(167785),	-- Coral Petal (QI!)
-				},
+				qi = 167785,	-- Coral Petal (QI!)
+				groups = { currency(1721) },	-- Prismatic Manapearl
 			}),
 			q(55602, {	-- What Will It Lure?
 				description = "Chum can drop from any rare in Nazjatar.",
 				provider = { "i", 168155 },	-- Chum
 				_drop = { "g" },
-				groups = {
-					currency(1721),	-- Prismatic Manapearl
-					i(168159),	-- Chum (QI!)
-					i(168155),	-- Chum (QI!)
-					i(168157),	-- Shimmering Eel Skin (QI!)
+				qis = {
+					168159,	-- Chum (QI!)
+					168155,	-- Chum (QI!)
+					168157,	-- Shimmering Eel Skin (QI!)
 				},
+				groups = { currency(1721) },	-- Prismatic Manapearl
 			}),
 			q(55531, {	-- What Will It Mine?
 				description = "Brinestone Pickaxe can drop from any rare in Nazjatar or be mined from Osmenite Deposits or Seams.",
 				provider = { "i", 168081 },	-- Brinestone Pickaxe
 				_drop = { "g" },	-- Drop Osmemite Ore
-				groups = {
-					currency(1721),	-- Prismatic Manapearl
-					i(168049),	-- Amber Brinestone Shard (QI!)
-					i(168051),	-- Azure Brinestone Shard (QI!)
-					i(168038),	-- Brinestone Core (QI!)
-					i(168081),	-- Brinestone Pickaxe (QI!)
-					i(168048),	-- Fiery Brinestone Shard (QI!)
-					i(168050),	-- Jade Brinestone Shard (QI!)
-					i(168037),	-- Violet Brinestone Shard (QI!)
+				qis = {
+					168049,	-- Amber Brinestone Shard (QI!)
+					168051,	-- Azure Brinestone Shard (QI!)
+					168038,	-- Brinestone Core (QI!)
+					168081,	-- Brinestone Pickaxe (QI!)
+					168048,	-- Fiery Brinestone Shard (QI!)
+					168050,	-- Jade Brinestone Shard (QI!)
+					168037,	-- Violet Brinestone Shard (QI!)
 				},
+				groups = { currency(1721) },	-- Prismatic Manapearl
 			}),
 			q(55175, {	-- Where the Road Leads
 				sourceQuest = 56644,	-- Up Against It
-				provider = { "n", 151000 },	-- Blademaster Okani
+				qg = 151000,	-- Blademaster Okani
 				coord = { 48.9, 67.4, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(56154, {	-- Where They Hide
 				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
-				sourceQuests = { 56156 },	-- A Tempered Blade
-				provider = { "n", 154241 },	-- Seeker Anagi
+				sourceQuest = 56156,	-- A Tempered Blade
+				qg = 154241,	-- Seeker Anagi
 				coord = { 41.3, 58.2, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = { i(168432) },	-- Fresh Sponge (QI!)
+				qi = 168432,	-- Fresh Sponge (QI!)
 			}),
 			q(55872, {	-- Where They Hide
 				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
@@ -2777,7 +2734,7 @@ maproot(NAZJATAR, {
 				coord = { 45.6, 58.6, NAZJATAR },
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = { i(168432) },	-- Fresh Sponge (QI!)
+				qi = 168432,	-- Fresh Sponge (QI!)
 			}),
 			q(56217, {	-- Wild Tame
 				description = "Offered when |cFFFFD700Hunter Akana|r reaches rank 20.",
@@ -2787,22 +2744,18 @@ maproot(NAZJATAR, {
 				},
 				races = ALLIANCE_ONLY,
 				lvl = 120,
-				groups = {
-					i(169200, {	-- Deepcoral Snapdragon (MOUNT!)
-						description = "Learning this mount also unlocks the Horde |cFFA330C9Snapdragon Kelpstalker|r mount.",
-					}),
-				},
+				groups = { i(169200, { description = "Learning this mount also unlocks the Horde |cFFA330C9Snapdragon Kelpstalker|r mount." }) },	-- Deepcoral Snapdragon (MOUNT!)
 			}),
 			q(56815, {	-- With A Little Help From My Friends
 				description = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 7.",
-				provider = { "n", 151300 },	-- Kelfin Scout (Neri Sharpfin)
+				qg = 151300,	-- Kelfin Scout (Neri Sharpfin)
 				races = HORDE_ONLY,
 				groups = { i(169919) },	-- Unshackled Commendation Crate
 			}),
 			q(56804, {	-- With Friends Like You, Who Needs Anemones?
 				description = "Offered when |cFFFFD700Vim Brineheart|r reaches Rank 5.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 151309 },	-- Vim Brineheart
+				qg = 151309,	-- Vim Brineheart
 				races = HORDE_ONLY,
 				groups = {
 					i(169910, {	-- Vim's Scavenged Supplies
@@ -2811,23 +2764,23 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56038, {	-- Working with Purpose (A)
-				sourceQuests = { 55599 },	-- Scouting Undercover
-				provider = { "n", 153936 },	-- Overseer Hajeer
+				sourceQuest = 55599,	-- Scouting Undercover
+				qg = 153936,	-- Overseer Hajeer
 				coord = { 36.9, 27.0, NAZJATAR },
 				races = ALLIANCE_ONLY,
-				groups = { i(168810) },	-- Iridescent Pearl (QI!)
+				qi = 168810,	-- Iridescent Pearl (QI!)
 			}),
 			q(56046, {	-- Working with Purpose (H)
 				sourceQuest = 55866,	-- Scouting Undercover
-				provider = { "n", 153936 },	-- Overseer Hajeer
+				qg = 153936,	-- Overseer Hajeer
 				coord = { 36.9, 27.0, NAZJATAR },
 				races = HORDE_ONLY,
-				groups = { i(168810) },	-- Iridescent Pearl (QI!)
+				qi = 168810,	-- Iridescent Pearl (QI!)
 			}),
 			q(56811, {	-- You've Got A Friend In Me
 				description = "Offered when |cFFFFD700Poen Gillbract|r reaches Rank 9.",
 				sourceQuest = 55500,	-- Save a Friend
-				provider = { "n", 151310 },	-- Kelfin Scout (Poen Gillbrac)
+				qg = 151310,	-- Kelfin Scout (Poen Gillbrac)
 				races = HORDE_ONLY,
 				groups = { i(169915) },	-- Poen's Stashed Supplies
 			}),

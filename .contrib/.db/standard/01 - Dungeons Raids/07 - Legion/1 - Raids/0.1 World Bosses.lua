@@ -259,7 +259,9 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					i(142107, {	-- Vantus Rune Technique: Odyn [Rank 3] (RECIPE!)
 						timeline = { ADDED_7_1_0 },
 					}),
-					i(140658),	-- Skull of Nithogg
+					i(140658, {	-- Skull of Nithogg
+						minReputation = { FACTION_VALAJAR, EXALTED },
+					}),
 					i(141420),	-- Coif of Unstable Discharge
 					i(141418),	-- Helm of the Mountain Recluse
 					i(141414),	-- Hood of Scorned Brood
@@ -276,7 +278,9 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				isWeekly = true,
 				isRaid = true,
 				groups = {
-					i(140659),	-- Skull of Shar'thos
+					i(140659, {	-- Skull of Shar'thos
+						minReputation = { FACTION_VALAJAR, EXALTED },
+					}),
 					i(141547),	-- Choker of Dreamthorns
 					i(141542),	-- Despoiled Dreamthread Cloak
 					i(141481),	-- Chestplate of Blackened Emeralds

@@ -6,7 +6,7 @@ createLocalizationString({
 		en = "Select which expansions' content you want to see in your collection windows.",
 		de = "Wähle aus, welche Erweiterungsinhalte du in deinen Sammlungsfenstern sehen möchtest.",
 		es = "Selecciona qué contenido de expansiones quieres ver en tus ventanas de colección.",
-		-- TODO: mx = "",
+		mx = "Selecciona el contenido de qué expansiones quieres ver en tus ventanas de colección.",	-- TODO: verify it.
 		fr = "Sélectionnez le contenu des extensions que vous souhaitez voir dans vos fenêtres de collection.",
 		it = "Seleziona quale contenuto delle espansioni vuoi vedere nelle tue finestre di collezione.",
 		ko = "컬렉션 창에 표시할 확장팩 콘텐츠를 선택하세요.",

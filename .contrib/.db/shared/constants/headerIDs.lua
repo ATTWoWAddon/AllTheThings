@@ -774,6 +774,7 @@ HeaderAssignments = {
 	["Wild Gladiator: Warlords Season 2"] = -267,
 	["Win the Battle"] = -619,
 	["Winds of Mysterious Fortune"] = -106,
+	["Winter Veil in your Neighborhood"] = -844,
 	["Wisdom"] = -163,
 	["Worgen Stalkers"] = -397,
 	["Work Orders"] = -131,
@@ -823,4 +824,4 @@ HeaderAssignments = {
 	["Zskera Vaults"] = -403,
 	["Zul'Gurub Hakkar Hardmode"] = -697,
 }
-NextHeaderID = -844
+NextHeaderID = -845

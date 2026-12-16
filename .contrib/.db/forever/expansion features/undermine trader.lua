@@ -14,6 +14,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 					MAP.BLACKROCK_DEPTHS,
 					MAP.BLACKROCK_SPIRE,
 					MAP.SUNKEN_TEMPLE,
+					MAP.THE_SHAPERS_TERRACE,
 				},
 				OnTooltip = [[function(t, tooltipInfo)
 					if not IsShiftKeyDown() then
@@ -258,6 +259,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 			q(96088, {	-- In Demand - Titan Relics
 				qg = 227853,	-- Pix Xizzix <Undermine Trader>
 				coord = { 28.4, 75.8, MAP.STRANGLETHORN_VALE },
+				maps = { MAP.BLACKMAW_HOLD, MAP.SUNKEN_TEMPLE, MAP.THE_SHAPERS_TERRACE },
 				lvl = 60,
 				isWeekly = true,
 				groups = {

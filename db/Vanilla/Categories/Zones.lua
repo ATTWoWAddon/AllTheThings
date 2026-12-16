@@ -3857,7 +3857,7 @@ q(4462,{coords={
 [1448]={{35.1,59}}},cost={{"i",11516,4}},lvl=48,providers={{"o",174684}},repeatable=1,rwp=40003,g={
 i(11952,{b=1,f=55,lvl=45,q=1})}}),
 q(4506,{coords={
-[1448]={{34.2,52.4}}},lvl=49,qgs={9996},r=1,rwp=40003,sourceQuests={4504},g={
+[1448]={{34.2,52.4}}},lvl=49,qgs={9996},r=1,rwp=40003,sourceQuests={4505},g={
 qo(1,{coords={
 [1448]={{32,66}}},description="When you get back to Winna, the cat stops, and you have to TALK TO THE CAT.",providers={{"i",12565},{"n",10042}}})}}),
 q(2523,{coords={
@@ -3995,7 +3995,7 @@ q(5891,{coords={
 [1448]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=48,qgs={9529},r=1,requireSkill=333,rwp=40003,sourceQuests={4102},g={
 i(11516,{b=1,q=1,requireSkill=333})}}),
 q(4112,{coords={
-[1448]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=48,qgs={9529},r=1,repeatable=1,requireSkill=333,rwp=40003,sourceQuests={4112},g={
+[1448]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=48,qgs={9529},r=1,repeatable=1,requireSkill=333,rwp=40003,sourceQuests={5891},g={
 i(11516,{b=1,q=1,requireSkill=333})}}),
 q(5884,{coords={
 [1448]={{54.2,86.7}}},cost={{"i",11514,4}},learnedAt=225,lvl=48,qgs={9528},r=2,requireSkill=182,rwp=40003,sourceQuests={4101},g={
@@ -6448,7 +6448,7 @@ qo(1,{crs={1988,1989},providers={{"i",10639},{"o",152094}}}),
 qo(2,{providers={{"i",10641},{"o",152095}}}),
 qo(3,{crs={1986},providers={{"i",10640}}})}}),
 q(3522,{coords={
-[1438]={{60.8,42}}},lvl=2,qgs={8583},qis={10642},r=2,rwp=40003,sourceQuests={3522},g={
+[1438]={{60.8,42}}},lvl=2,qgs={8583},qis={10642},r=2,rwp=40003,sourceQuests={3521},g={
 s(160116,10655,{b=1,f=4,loc=46,q=1}),
 s(160117,10656,{b=1,f=6,loc=42,q=1})}}),
 q(5629,{altQuests={5627,5628,5630,5631,5632,5633},c={5},coords={

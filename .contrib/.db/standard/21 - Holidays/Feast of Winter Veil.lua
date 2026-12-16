@@ -28,6 +28,23 @@ FEAST_OF_WINTER_VEIL_HEADER = createHeader({
 		tw = "冬幕節",
 	},
 });
+local NEIGHBORHOOD_WINTER = createHeader({
+	readable = "Winter Veil in your Neighborhood",
+	icon = 7539550,
+	text = {
+		en = "Winter Veil in your Neighborhood",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		-- TODO: cn = "",
+		-- TODO: tw = "",
+	},
+});
 
 -- BB King Criteria UID shenanigans
 local TYRANDE_WHISPERWIND_CRITERIA_UID = 12666;
@@ -48,87 +65,68 @@ local BAINE_BLOODHOOF_CRITERIA_UID = 12661;
 -- #endif
 -- #endif
 
--- WoWHead doesn't list specific colors on all of the vendors, but if you visit on the opposite faction, they sell both. It's based on the character's faction. Putting this in here in case its different and we need two separate distinctions.
+-- WoWHead doesn't list specific colors on all of the vendors, but if you visit on the opposite faction, they sell both. It's based on the character's faction. Putting this in here in case it's different and we need two separate distinctions.
 local HOLIDAY_VENDOR_GROUPS_GREEN = { i(34261, { timeline = { ADDED_2_3_0 } }) }	-- Pattern: Green Winter Clothes (RECIPE!)
 local HOLIDAY_VENDOR_GROUPS_RED = { i(34319, { timeline = { ADDED_2_3_0 } }) };	-- Pattern: Red Winter Clothes (RECIPE!)
 local STOLEN_PRESENT_GROUPS = {
 	-- Battle Pets/Companions
 	i(54436, { timeline = { ADDED_3_3_3 } }),	-- Blue Clockwork Rocket Bot (PET!)
 	i(34425, { timeline = { ADDED_2_3_0 } }),	-- Clockwork Rocket Bot (PET!)
-	i(73797, { timeline = { ADDED_4_3_0 } }),	-- Lumpy (PET!)
-	i(104317, { timeline = { ADDED_5_4_0 } }),	-- Rotten Little Helper (PET!)
-	i(178533, { timeline = { ADDED_9_0_1 } }),	-- Jingles (PET!)
 	i(232531, { timeline = { ADDED_11_0_7 } }),	-- Grunch
+	i(178533, { timeline = { ADDED_9_0_1 } }),	-- Jingles (PET!)
+	i(73797, { timeline = { ADDED_4_3_0 } }),	-- Lumpy (PET!)
+	i(232653, { timeline = { ADDED_12_1_7 } }),	-- Portentous Present (PET!)
+	i(104317, { timeline = { ADDED_5_4_0 } }),	-- Rotten Little Helper (PET!)
+	i(245544, { timeline = { ADDED_12_1_7 } }),	-- Tiny Snow Buddy (PET!)
 	-- Toys
 	i(54343),	-- Blue Crashin' Thrashin' Racer Controller (TOY!)
+	a(i(172223, { timeline = { ADDED_8_2_5 } })),	-- Crashin' Thrashin' Battleship (TOY!)
 	i(108632, { timeline = { ADDED_6_2_2 } }),	-- Crashin' Thrashin' Flamer Controller (TOY!)
 	i(104318, { timeline = { ADDED_5_4_0 } }),	-- Crashin' Thrashin' Flyer Controller (TOY!)
-	i(172223, {	-- Crashin' Thrashin' Battleship (TOY!)
-		timeline = { ADDED_8_2_5 },
-		races = ALLIANCE_ONLY,
-	}),
-	i(172222, {	-- Crashin' Thrashin' Juggernaught (TOY!)
-		timeline = { ADDED_8_2_5 },
-		races = HORDE_ONLY,
-	}),
+	h(i(172222, { timeline = { ADDED_8_2_5 } })),	-- Crashin' Thrashin' Juggernaught (TOY!)
 	i(37710),	-- Crashin' Thrashin' Racer Controller (TOY!)
 	i(116763, { timeline = { ADDED_6_0_2 } }),	-- Crashin' Thrashin' Shredder Controller (TOY!)
 	i(139337, { timeline = { ADDED_7_0_3 } }),	-- Disposable Winter Veil Suits (TOY!)
 	i(128636, { timeline = { ADDED_7_0_3 } }),	-- Endothermic Blaster (TOY!)
-	i(191925, { timeline = { ADDED_10_2_0 } }),	-- Falling Star Flinger (TOY!)
 	i(191937, { timeline = { ADDED_10_2_0 } }),	-- Falling Star Catcher (TOY!)
+	i(191925, { timeline = { ADDED_10_2_0 } }),	-- Falling Star Flinger (TOY!)
 	i(209859, { timeline = { ADDED_10_2_0 } }),	-- Festive Trans-Dimensional Bird Whistle (TOY!)
 	i(116692, { timeline = { ADDED_6_0_2 } }),	-- Fuzzy Green Lounge Cushion (TOY!)
-	i(162973, {	-- Greatfather Winter's Hearthstone (TOY!)
-		timeline = { ADDED_8_1_0 },	-- 8.0.1 it was added in the Gift, so will say 8.1 for this source
-	}),
-	i(151343, {	-- Hearthstation (A) (TOY!)
-		timeline = { ADDED_8_2_5 },
-		races = ALLIANCE_ONLY,
-	}),
-	i(151344, {	-- Hearthstation (H) (TOY!)
-		timeline = { ADDED_8_2_5 },
-		races = HORDE_ONLY,
-	}),
+	i(162973, { timeline = { ADDED_8_1_0 } }),	-- Greatfather Winter's Hearthstone (TOY!)
+	a(i(151343, { timeline = { ADDED_8_2_5 } })),	-- Hearthstation (A) (TOY!)
+	h(i(151344, { timeline = { ADDED_8_2_5 } })),	-- Hearthstation (H) (TOY!)
+	i(243304, { timeline = { ADDED_12_1_7 } }),	-- Jubilant Snowman Costume (TOY!)
 	i(208825, { timeline = { ADDED_11_0_7 } }),	-- Junior Timekeeper's Racing Belt (TOY!)
 	i(46709),	-- MiniZep Controller (TOY!)
 	i(116689, { timeline = { ADDED_6_0_2 } }),	-- Pineapple Lounge Cushion (TOY!)
 	i(128776, { timeline = { ADDED_6_2_2 } }),	-- Red Wooden Sled (TOY!)
 	i(187422, { timeline = { ADDED_10_0_2 } }),	-- Rockin' Rollin' Racer Customizer 19.9.3 (TOY!)
+	i(245580, { timeline = { ADDED_12_1_7 } }),	-- Rolling Snowball (TOY!)
 	i(116690, { timeline = { ADDED_6_0_2 } }),	-- Safari Lounge Cushion (TOY!)
 	i(116456, { timeline = { ADDED_6_0_2 } }),	-- Scroll of Storytelling (TOY!)
 	i(90888, { timeline = { ADDED_6_2_3 } }),	-- Special Edition Foot Ball (TOY!)
 	i(90883, { timeline = { ADDED_6_2_3 } }),	-- The Pigskin (TOY!)
 	i(54438),	-- Tiny Blue Ragdoll (TOY!)
 	i(54437),	-- Tiny Green Ragdoll (TOY!)
-	i(162643, {	-- Toy Armor Set [A] (TOY!)
-		timeline = { ADDED_9_1_5 },
-		races = ALLIANCE_ONLY,
-	}),
-	i(162642, {	-- Toy Armor Set [H] (TOY!)
-		timeline = { ADDED_9_1_5 },
-		races = HORDE_ONLY,
-	}),
+	a(i(162643, { timeline = { ADDED_9_1_5 } })),	-- Toy Armor Set [A] (TOY!)
+	h(i(162642, { timeline = { ADDED_9_1_5 } })),	-- Toy Armor Set [H] (TOY!)
 	i(44606),	-- Toy Train Set (TOY!)
-	i(151349, {	-- Toy Weapon Set [A] (TOY!)
-		timeline = { ADDED_7_3_0 },
-		races = ALLIANCE_ONLY,
-	}),
-	i(151348, {	-- Toy Weapon Set [H] (TOY!)
-		timeline = { ADDED_7_3_0 },
-		races = HORDE_ONLY,
-	}),
+	a(i(151349, { timeline = { ADDED_7_3_0 } })),	-- Toy Weapon Set [A] (TOY!)
+	h(i(151348, { timeline = { ADDED_7_3_0 } })),	-- Toy Weapon Set [H] (TOY!)
 	i(172219, { timeline = { ADDED_8_2_5 } }),	-- Wild Holly (TOY!)
 	i(45057),	-- Wind-Up Train Wrecker (TOY!)
 	i(188680, { timeline = { ADDED_9_1_5 } }),	-- Winter Veil Chorus Book (TOY!)
+	i(218308, { timeline = { ADDED_12_1_7 } }),	-- Winter Veil Cracker (TOY!)
 	i(210656, { timeline = { ADDED_11_0_7 } }),	-- Winter Veil Socks (TOY!)
 	i(178530, { timeline = { ADDED_9_1_5 } }),	-- Wreath-A-Rang (TOY!)
 	i(116691, { timeline = { ADDED_6_0_2 } }),	-- Zhevra Lounge Cushion (TOY!)
+	-- Mounts
+	i(287092, { timeline = { ADDED_12_1_7 } });	-- Winterrrgl's Pine-Powered Candy Cane Contraption (MOUNT!)
 	-- Mount Mods
 	i(210432, { timeline = { ADDED_10_2_0 } }),	-- Highland Drake: Winter Veil Armor (MM!)
 	-- Illusions
-	i(128649, { timeline = { ADDED_6_2_2 } }),	-- Illusion: Winter's Grasp (ILLUSION!)
 	i(118572, { timeline = { ADDED_6_0_2 } }),	-- Illusion: Flames of Ragnaros (ILLUSION!)
+	i(128649, { timeline = { ADDED_6_2_2 } }),	-- Illusion: Winter's Grasp (ILLUSION!)
 	-- Appearances
 	i(143898, { timeline = { ADDED_7_1_0 } }),	-- Miniature Winter Veil Tree (Level 1 - Cosmetic)
 	i(117371, { timeline = { ADDED_6_0_2, REMOVED_7_1_0 } }),	-- Miniature Winter Veil Tree (Level 1-110)
@@ -148,10 +146,11 @@ local STOLEN_PRESENT_GROUPS = {
 	-- Trinkets
 	i(151351, { timeline = { ADDED_7_3_0 } }),	-- Glowing Gift
 	-- Misc:
-	i(46725),	-- Red Rider Air Rifle
 	i(219291, { timeline = { ADDED_11_0_7 } }),	-- Puntable Baby Greench (CI!)
 	i(219255, { timeline = { ADDED_11_0_7 } }),	-- Puntable Rotten Little Helper (CI!)
+	i(46725),	-- Red Rider Air Rifle
 };
+local ENCHANTED_SNOWFLAKE = 264162;
 
 root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_VEIL_HEADER, {
 	n(ACHIEVEMENTS, {
@@ -325,14 +324,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				-- #endif
 				-- #endif
 			},
-		}),
-		ach(64367, {	-- Bells Will Be Ringing
-			maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
-			timeline = { ADDED_12_1_7 },
-		}),
-		ach(64371, {	-- Candy Cane Brigade
-			maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
-			timeline = { ADDED_12_1_7 },
 		}),
 		ach(1295, {	-- Crashin' & Thrashin'
 			providers = {
@@ -556,13 +547,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			-- #if BEFORE MOP
 			races = HORDE_ONLY,
 			-- #endif
-			groups = {
-				title(102),				-- Merrymaker
-			},
-		}),
-		ach(62502, {	-- Master of Merry Mayhem
-			maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
-			timeline = { ADDED_12_1_5 },
+			groups = { title(102) },	-- Merrymaker
 		}),
 		ach(273, {	-- On Metzen!
 			provider = { "n", 15664 },	-- Metzen the Reindeer
@@ -619,28 +604,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			races = HORDE_ONLY,
 			_noautomation = true,
 		}),
-		ach(64370, {	-- Season's Beatings
-			maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
-			timeline = { ADDED_12_1_7 },
-		}),
 		ach(279, {	-- Simply Abominable
 			sourceQuests = {
 				7045,	-- A Smokywood Pastures' Thank You! (Alliance)
 				6984,	-- A Smokywood Pastures' Thank You! (Horde)
 			},
 			timeline = { ADDED_3_0_2 },
-			maps = {
-				IRONFORGE,
-				ORGRIMMAR,
-			},
-		}),
-		ach(64369, {	-- Sockin' Around the Winter Veil Tree
-			maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
-			timeline = { ADDED_12_1_7 },
-		}),
-		ach(64368, {
-			maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
-			timeline = { ADDED_12_1_7 },
+			maps = { IRONFORGE, ORGRIMMAR },
 		}),
 		ach(8699, {	-- The Danger Zone
 			provider = { "i", 104318 },	-- Crashin' Thrashin' Flyer Controller
@@ -666,10 +636,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 					-- #endif
 				}),
 			},
-		}),
-		ach(64372, {	-- Tree-fense
-			maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
-			timeline = { ADDED_12_1_7 },
 		}),
 		pvp(ach(252, {	-- With a Little Helper from My Friends
 			provider = { "o", 180796 },	-- PX-238 Winter Wondervolt
@@ -800,7 +766,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			timeline = { ADDED_11_2_7 },
 		}),
 		ach(64174, {	-- Bow Go (2026)
-			--provider = { "i", 286660 },	-- Throw Bow (TOY!)
+			provider = { "i", 286660 },	-- Throw Bow (TOY!)
 			timeline = { ADDED_12_1_7 },
 		}),
 	}),
@@ -809,10 +775,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		petbattle(pet(2114, {	-- Globe Yeti (PET!)
 			description = "This pet spawns inside the globe located in Orgrimmar or Ironforge, and since 2019 its spawn rate has been greatly increased. Only one yeti is up at a time. When it spawns it will be a Level 1-3 Yeti by itself so be prepared. If you have a hard time competing with others for the pet you can make a macro that does the following:\n\n|cFFFFFFFF/tar globe yeti|r\n\n Spam this macro along with an |cFFFFFFFFInteract With Target|r key bind.\n\nYou can also try doing it while in War Mode since there are usually less people.",
 			timeline = { ADDED_7_3_0 },
-			maps = {
-				ORGRIMMAR,
-				IRONFORGE,
-			},
+			maps = { ORGRIMMAR, IRONFORGE },
 		})),
 	}),
 	-- #endif
@@ -1432,9 +1395,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
-			groups = {
-				i(34425, { timeline = { ADDED_2_3_0 } }),	-- Clockwork Rocket Bot (PET!)
-			},
+			groups = { i(34425, { timeline = { ADDED_2_3_0 } }) },	-- Clockwork Rocket Bot (PET!)
 		}),
 		q(13203, {	-- A Winter Veil Gift (2008)
 			description = "Gift from 2008.",
@@ -1493,8 +1454,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			_drop = { "g" },
 			groups = {
 				i(70923, { timeline = { ADDED_4_2_0 } }),	-- Gaudy Winter Veil Sweater
-				a(i(70928, { timeline = REMOVED_4_2_0 } )),	-- Gift Receipt [A] (QS!)
-				h(i(70932, { timeline = REMOVED_4_2_0 } )),	-- Gift Receipt [H] (QS!)
+				a(i(70928, { timeline = { REMOVED_4_2_0 } })),	-- Gift Receipt [A] (QS!)
+				h(i(70932, { timeline = { REMOVED_4_2_0 } })),	-- Gift Receipt [H] (QS!)
 			},
 		}),
 		q(32106, {	-- A Winter Veil Gift (2012)
@@ -1575,14 +1536,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-				i(151349, {	-- Toy Weapon Set [A] (TOY!)
-					timeline = { ADDED_7_3_0 },
-					races = ALLIANCE_ONLY,
-				}),
-				i(151348, {	-- Toy Weapon Set [H] (TOY!)
-					timeline = { ADDED_7_3_0 },
-					races = HORDE_ONLY,
-				}),
+				a(i(151349, { timeline = { ADDED_7_3_0 } })),	-- Toy Weapon Set [A] (TOY!)
+				h(i(151348, { timeline = { ADDED_7_3_0 } })),	-- Toy Weapon Set [H] (TOY!)
 			},
 		}),
 		q(52965, {	-- A Winter Veil Gift (2018)
@@ -1596,14 +1551,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-				i(162643, {	-- Toy Armor Set [A] (TOY!)
-					timeline = { ADDED_8_0_1 },
-					races = ALLIANCE_ONLY,
-				}),
-				i(162642, {	-- Toy Armor Set [H] (TOY!)
-					timeline = { ADDED_8_0_1 },
-					races = HORDE_ONLY,
-				}),
+				a(i(162643, { timeline = { ADDED_8_0_1 } })),	-- Toy Armor Set [A] (TOY!)
+				h(i(162642, { timeline = { ADDED_8_0_1 } })),	-- Toy Armor Set [H] (TOY!)
 			},
 		}),
 		q(57642, {	-- A Winter Veil Gift (2019)
@@ -1617,14 +1566,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-				i(172223, {	-- Crashin' Thrashin' Battleship (TOY!)
-					timeline = { ADDED_8_2_5 },
-					races = ALLIANCE_ONLY,
-				}),
-				i(172222, {	-- Crashin' Thrashin' Juggernaught (TOY!)
-					timeline = { ADDED_8_2_5 },
-					races = HORDE_ONLY,
-				}),
+				a(i(172223, { timeline = { ADDED_8_2_5 } })),	-- Crashin' Thrashin' Battleship (TOY!)
+				h(i(172222, { timeline = { ADDED_8_2_5 } })),	-- Crashin' Thrashin' Juggernaught (TOY!)
 			},
 		}),
 		q(60239, {	-- A Winter Veil Gift (2020)
@@ -1708,6 +1651,22 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				i(245544),	-- Tiny Snow Buddy (PET!)
 			},
 		}),
+		--[[q(91042, {	-- A Winter Veil Gift (2026)
+			description = "Gift from 2026.",
+			providers = {
+
+			},
+			coords = {
+				{ 33.5, 66.5, IRONFORGE },
+				{ 49.8, 77.9, ORGRIMMAR },
+			},
+			timeline = { ADDED_12_1_7 },
+			lvl = 10,
+			_drop = { "g" },
+			groups = {
+
+			},
+		}),]]--
 		q(7022, {	-- Greatfather Winter is Here! (Alliance)
 			qg = 13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
 			coords = {
@@ -1810,6 +1769,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				}),
 				i(128659),	-- Merry Supplies
 			},
+		}),
+		q(93897, {	-- Home for the Holidays
+			qg = 220307,	-- Holiday Enthusiast
+			coord = { 51.1, 76.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+			isYearly = true,
+			isBreadcrumb = true,
+			timeline = { ADDED_12_1_7 },
 		}),
 		q(39649, {	-- Menacing Grumplings
 			qgs = {
@@ -2124,19 +2090,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 						785,	-- Mageroyal
 					}},
 					-- #else
-					i(128647, {	-- Fizzy Apple Cider
-						timeline = { ADDED_6_2_2 },
-					}),
+					i(128647, { timeline = { ADDED_6_2_2 } }),	-- Fizzy Apple Cider
 					-- #endif
 				}),
 				i(17685, {	-- Smokywood Pastures Sampler
 					i(17404),	-- Blended Bean Brew
-					i(17344, {	-- Candy Cane
-						timeline = { REMOVED_6_2_2 },
-					}),
-					i(128768, {	-- Candy Cane
-						timeline = { ADDED_6_2_2 },
-					}),
+					i(17344, { timeline = { REMOVED_6_2_2 } }),	-- Candy Cane
+					i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
 					i(17407),	-- Graccu's Homemade Meat Pie
 					i(21215),	-- Graccu's Mince Meat Fruitcake
 					i(17406),	-- Holiday Cheesewheel
@@ -2244,6 +2204,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				{ 46.0, 55.1, DORNOGAL },
 				{ 56.9, 28.7, DORNOGAL },
 				{ 55.6, 61.2, DORNOGAL },
+				-- #if AFTER 12.1.7
+				{ 51.1, 76.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+				-- #endif
 			},
 			timeline = { ADDED_11_0_7 },
 			races = ALLIANCE_ONLY,
@@ -2259,12 +2222,18 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				{ 46.0, 55.1, DORNOGAL },
 				{ 56.9, 28.7, DORNOGAL },
 				{ 55.6, 61.2, DORNOGAL },
+				-- #if AFTER 12.1.7
+				{ 51.1, 76.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+				-- #endif
 			},
 			timeline = { ADDED_11_0_7 },
 			races = HORDE_ONLY,
 			isYearly = true,
 		}),
 		{	-- You're a Mean One...
+			-- #if AFTER TWW
+			description = "Talk to Father Winter's Helper near the questgiver to get transportation to Alterac.",
+			-- #endif
 			allianceQuestData = q(7043, {	-- You're a Mean One... [A]
 				sourceQuest = 7042,	-- Stolen Winter Veil Treats (Alliance)
 				-- #if AFTER CATA
@@ -2318,9 +2287,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 						{ 45.3, 40.3, HILLSBRAD_FOOTHILLS },
 					},
 					timeline = { ADDED_4_3_0 },
-					groups = {
-						i(17662),	-- Stolen Treats
-					},
+					groups = { i(17662) },	-- Stolen Treats
 				}),
 				i(149503, {	-- Stolen Gift
 					description = "This gift is granted to any player below max level. This gift doesn't drop any of the rare seasonal items thus it is not worth farming.",
@@ -2403,8 +2370,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				{ 33.9, 68.1, IRONFORGE },
 				{ 52.9, 77.4, ORGRIMMAR },
 			},
-			timeline = { CREATED_8_3_0, ADDED_9_0_1 },
-			groups = { i(174865) },	-- A Tiny Winter Hat (Pepe!)
+			timeline = { ADDED_9_0_1 },
+			groups = {
+				i(174865),	-- A Tiny Winter Hat (Pepe!)
+				i(288769, { timeline = { ADDED_12_1_7 } }),	-- Greatfeather Pepe (DECOR!)
+			},
 		}),
 		o(187236, {	-- Winter Veil Gift
 			coords = {
@@ -2423,7 +2393,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 	}),
 	-- #endif
 	n(VENDORS, {
-		n(COMMON_VENDOR_ITEMS, {
+		n_CommonVendorItems({
 			description = "These items can be found on any of the holiday vendors.",
 			crs = {
 				13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
@@ -2478,7 +2448,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				i(17196),	-- Holiday Spirits
 				i(34412, { timeline = { ADDED_2_3_0 } }),	-- Sparkling Apple Cider
 				i(234407, { timeline = { ADDED_11_0_7 } }),	-- Festive Green Holiday Boots
-				i(234407, { timeline = { ADDED_11_0_7 } }),	-- Festive Green Holiday Boots
 				i(234398, { timeline = { ADDED_11_0_7 } }),	-- Festive Green Holiday Belt
 				i(234401, { timeline = { ADDED_11_0_7 } }),	-- Festive Green Holiday Coat
 				i(234403, { timeline = { ADDED_11_0_7 } }),	-- Festive Green Holiday Pants
@@ -2496,12 +2465,45 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				i(234594, { timeline = { ADDED_11_0_7 } }),	-- Festive Red Holiday Vest
 			},
 		}),
+		n_CommonVendorItems({
+			timeline = { ADDED_12_1_7 },
+			crs = {
+				277090,	-- Max Copperpinch <Winter Veil Decor Vendor>
+				277592,	-- Roz CopperPinch <Winter Veil Decor Specialist>
+				277026,	-- T.J. Jinglepocket <Winter Veil Decor Vendor>
+				277593,	-- Burlee Jinglepocket  <Winter Veil Decor Specialist>
+			},
+			groups = {
+				i(288044, { cost = { { "i", ENCHANTED_SNOWFLAKE, 20 } } }),	-- Candy Cane Rope Line (DECOR!)
+				i(288042, { cost = { { "i", ENCHANTED_SNOWFLAKE, 20 } } }),	-- Candy Cane Rope Pole (DECOR!)
+				iensemble(288629, { cost = { { "i", ENCHANTED_SNOWFLAKE, 40 } } }),	-- Ensemble: Red-and-Greench Sweatsuit
+				i(288057, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Gilded Black Gift Box (DECOR!)
+				i(288055, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Gilded Black Wrapped Gift (DECOR!)
+				i(288012, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Large Red Winter Veil Gift (DECOR!)
+				i(288000, { cost = { { "i", ENCHANTED_SNOWFLAKE, 40 } } }),	-- Long Strand of Winter Veil Lights (DECOR!)
+				i(288048, { cost = { { "i", ENCHANTED_SNOWFLAKE, 75 } } }),	-- Ornate Winter Sled (DECOR!)
+				i(265635, { cost = { { "i", ENCHANTED_SNOWFLAKE, 40 } } }),	-- Pristine Winter Veil Pine Tree (DECOR!)
+				i(288059, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Purple Gift Bow (DECOR!)
+				i(288007, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Small Candy Cane (DECOR!)
+				i(288010, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Small Green Winter Veil Gift (DECOR!)
+				i(288017, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Small Red Winter Veil Gift (DECOR!)
+				i(265637, { cost = { { "i", ENCHANTED_SNOWFLAKE, 40 } } }),	-- Star-Touched Winter Veil Pine Tree (DECOR!)
+				i(288046, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Stripped Winter Veil Stocking (DECOR!)
+				i(287058, { cost = { { "i", ENCHANTED_SNOWFLAKE, 25 } } }),	-- Wearable Winter Veil Wreath (COSMETIC!)
+				i(288063, { cost = { { "i", ENCHANTED_SNOWFLAKE, 10 } } }),	-- Winter Veil Mistletoe (DECOR!)
+				i(288050, { cost = { { "i", ENCHANTED_SNOWFLAKE, 20 } } }),	-- Winter Veil Wreath (DECOR!)
+			},
+		}),
 		n(23064, {	-- Eebee Jinglepocket <Smokywood Pastures>
 			coord = { 51.3, 29.7, SHATTRATH_CITY },
 			timeline = { ADDED_2_3_0 },
 			-- #if AFTER CATA
 			groups = HOLIDAY_VENDOR_GROUPS_GREEN,
 			-- #endif
+		}),
+		n(277593, {	-- Burlee Jinglepocket <Winter Veil Decor Specialist>
+			coord = { 54.2, 32.6, FOUNDERS_POINT },
+			timeline = { ADDED_12_1_7 },
 		}),
 		n(96362, {	-- Izzy Hollyfizzle <Events Coordinator>
 			timeline = { ADDED_6_2_2 },
@@ -2555,6 +2557,20 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 			groups = HOLIDAY_VENDOR_GROUPS_RED,
 		}),
+		n(277090, {	-- Max Copperpinch <Winter Veil Decor Vendor>
+			coord = { 52.8, 77.5, ORGRIMMAR },
+			timeline = { ADDED_12_1_7 },
+			sym = { { "select", "itemID",
+				288499,	-- Festive Red Candle (DECOR!)
+				287995,	-- Gift Bow (DECOR!)
+				288014,	-- Gilded Red Wrapped Gift (DECOR!)
+				288003,	-- Large White Winter Veil Gift (DECOR!)
+				288019,	-- Small Green Wrapped Gift (DECOR!)
+				265636,	-- Sparsely Decorated Winter Veil Pine Tree (DECOR!)
+				288005,	-- Stitched Winter Veil Stocking (DECOR!)
+				287997,	-- Strand of Winter Veil Lights (DECOR!)
+			} },
+		}),
 		n(13429, {	-- Nardstrum Copperpinch <Smokywood Pastures>
 			coord = { 68.4, 39.8, UNDERCITY },
 			groups = HOLIDAY_VENDOR_GROUPS_GREEN,
@@ -2569,6 +2585,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 			groups = HOLIDAY_VENDOR_GROUPS_GREEN,
 		}),
+		n(277592, {	-- Roz Copperpinch <Winter Veil Decor Specialist>
+			coord = { 52.5, 54.3, RAZORWIND_SHORES },
+			timeline = { ADDED_12_1_7 },
+		}),
 		n(13432, {	-- Seersa Jinglepocket <Smokywood Pastures>
 			coords = {
 				-- #if AFTER CATA
@@ -2578,6 +2598,20 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				-- #endif
 			},
 			groups = HOLIDAY_VENDOR_GROUPS_GREEN,
+		}),
+		n(277026, {	-- T.J. Jinglepocket <Winter Veil Decor Vendor>
+			coord = { 33.7, 67.0, IRONFORGE },
+			timeline = { ADDED_12_1_7 },
+			sym = { { "select", "itemID",
+				288499,	-- Festive Red Candle (DECOR!)
+				287995,	-- Gift Bow (DECOR!)
+				288014,	-- Gilded Red Wrapped Gift (DECOR!)
+				288003,	-- Large White Winter Veil Gift (DECOR!)
+				288019,	-- Small Green Wrapped Gift (DECOR!)
+				265636,	-- Sparsely Decorated Winter Veil Pine Tree (DECOR!)
+				288005,	-- Stitched Winter Veil Stocking (DECOR!)
+				287997,	-- Strand of Winter Veil Lights (DECOR!)
+			} },
 		}),
 		n(96304, {	-- Tradurjo Jinglepocket <Smokywood Pastures>
 			coords = {
@@ -2643,6 +2677,123 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			i(21519, { timeline = { ADDED_1_2_0 } }),	-- Mistletoe
 		},
 	}),
+	n(NEIGHBORHOOD_WINTER, {
+		timeline = { ADDED_12_1_7 },
+		maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
+		groups = {
+			n(ACHIEVEMENTS, {
+				ach(64367, {	-- Bells Will Be Ringing
+					crs = {
+						251444,	-- Festive Caroler
+						263636,	-- Festive Caroler
+						263639,	-- Festive Caroler
+						263640,	-- Festive Caroler
+					},
+					coords = {
+						{ 53.7, 33.2, FOUNDERS_POINT },
+						{ 52.1, 55.1, RAZORWIND_SHORES },
+					},
+				}),
+				ach(64371, {	-- Candy Cane Brigade
+					cost = { { "i", 290355, 12 } },	-- 12x Winter Veil Gift
+				}),
+				ach(62502),	-- Master of Merry Mayhem
+				ach(64370, {	-- Season's Beatings
+					cr = 251195,	-- Rotten Pummeler <Minion of the Greench>
+				}),
+				ach(64369, {	-- Sockin' Around the Winter Veil Tree
+					cr = 251082,	-- Nasty Helper <Minion of the Greench>
+				}),
+				ach(64368, {	-- That's Not For You
+					crs = {
+						252652,	-- Greenchling Present Thief <Minion of the Greench>
+						252667,	-- Stolen Festive Present
+						252651,	-- Festive Present
+					},
+				}),
+				ach(64372),	-- Tree-fense
+			}),
+			n(QUESTS, {
+				q(93998, {	-- Guardian of the Tree
+					sourceQuest = 93897,	-- Home for the Holidays
+					qg = 254725,	-- Hobbs Copperpinch
+					coords = {
+						{ 54.1, 33.7, FOUNDERS_POINT },
+						{ 51.9, 54.0, RAZORWIND_SHORES },
+					},
+					groups = { i(ENCHANTED_SNOWFLAKE) },
+				}),
+				q(100134, {	-- Tree-fense!
+					sourceQuest = 93998,	-- Guardian of the Tree
+					qg = 254725,	-- Hobbs Copperpinch
+					coords = {
+						{ 54.1, 33.7, FOUNDERS_POINT },
+						{ 51.9, 54.0, RAZORWIND_SHORES },
+					},
+					groups = { i(ENCHANTED_SNOWFLAKE) },
+				}),
+				-- Dailies
+				q(99601, {	-- A Musical Gift
+					description = "Given to you after successfull Caroling.",
+					provider = { "o", 706627 },	-- A Musical Gift
+					coords = {
+						{ 53.7, 33.2, FOUNDERS_POINT },
+						{ 52.1, 55.1, RAZORWIND_SHORES },
+					},
+					isDaily = true,
+					groups = { i(ENCHANTED_SNOWFLAKE) },
+				}),
+				q(99681, {	-- A Slightly Damp Gift
+					qg = 278488,	-- A Slightly Damp Gift
+					coords = {
+						{ 53.1, 35.4, FOUNDERS_POINT },
+						{ 52.5, 55.3, RAZORWIND_SHORES },
+					},
+					isDaily = true,
+					groups = { i(ENCHANTED_SNOWFLAKE) },
+				}),
+				q(99631, {	-- A Slightly Jostled Gift
+					coord = { 53.8, 33.7, FOUNDERS_POINT },
+					groups = { i(ENCHANTED_SNOWFLAKE) },
+				}),
+				q(99644, {	-- A Wintery Fresh Gift
+					description = "Drops on the ground after successfully handing away first batch of Winter Veil Gifts.",
+					provider = { "o", 706918 },	-- A Wintery Fresh Gift
+					maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
+					cost = { { "i", 290355, 3 } },	-- 3x Winter Veil Gift
+					isDaily = true,
+					groups = { i(ENCHANTED_SNOWFLAKE) },
+				}),
+				q(93452, {	-- Retrieved Crumpled Present
+					description = "Given to you after failing to defend a 'Tree-fense' event.",
+					provider = { "o", 613217 },	-- Retrieved Crumpled Present
+					coords = {
+						{ 41.3, 43.2, FOUNDERS_POINT },
+					},
+					isDaily = true,
+					groups = { i(ENCHANTED_SNOWFLAKE) },
+				}),
+			}),
+			n(REWARDS, {
+				i(ENCHANTED_SNOWFLAKE),
+			}),
+			n(TREASURES, {
+				o(629629, { 	-- A Salvaged Gift
+					coords = {
+						{ 40.9, 61.5, FOUNDERS_POINT },
+						{ 41.1, 43.2, FOUNDERS_POINT },
+					},
+				}),
+				o(569209, {	-- Candy Cane Gift Dispenser
+					coords = {
+						{ 53.7, 33.7, FOUNDERS_POINT },
+						{ 51.8, 54.1, RAZORWIND_SHORES },
+					},
+					groups = { i(290355, { description = "Counts towards the Achievement even if thrown at NPCs." }) },	-- Winter Veil Gift
+				}),
+			}),
+		},
+	}),
 	n(ZONE_DROPS, {
 		o(178609, {	-- Holiday Snow
 			i(17202),	-- Snowball
@@ -2699,6 +2850,14 @@ root(ROOTS.HiddenQuestTriggers, {
 			groups = {
 				q(86440),	-- Stolen Present Daily / Scroll of Storytelling id 116456 (already known) / daily bonus?
 				q(86441),	-- Bronze Celebration Token Winter Veil tracker
+			},
+		})),
+	}),
+	expansion(EXPANSION.MID, {
+		applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_VEIL_HEADER, {
+			timeline = { ADDED_12_1_7 },
+			groups = {
+				q(99782),	-- Stolen Present Daily
 			},
 		})),
 	}),

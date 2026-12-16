@@ -187,6 +187,18 @@ local function GetIndicatorIcon(group)
 	end
 	return GetUnobtainableTexture(group);
 end
+-- Bounty (marks a Thing which players are asked to report on; uses the Bounty window's icon)
+local BountyIcon, BountyText
+local function GetBountyIcon(data, iconOnly)
+	if data.isBounty then
+		if not BountyIcon then
+			local header = app.CreateCustomHeader(app.HeaderConstants.UI_BOUNTY_WINDOW)
+			BountyIcon = "|T" .. (header and header.icon or 236188) .. ":0|t"
+			BountyText = BountyIcon .. " |cffdedade" .. (L.BOUNTY or "Bounty") .. "|r"
+		end
+		return iconOnly and BountyIcon or BountyText
+	end
+end
 local function GetReagentIcon(data, iconOnly)
 	if data.filledReagent then
 		return L[iconOnly and "REAGENT_ICON" or "REAGENT_TEXT"];
@@ -285,6 +297,12 @@ local function GetProgressTextForRow(data, forceTracking)
 		end
 	end
 
+	-- Bounty
+	icon = GetBountyIcon(data, true)
+	if icon then
+		__Text[#__Text + 1] = icon
+	end
+
 	return app.TableConcat(__Text, nil, "", " ");
 end
 local function GetProgressTextForTooltip(data)
@@ -336,6 +354,12 @@ local function GetProgressTextForTooltip(data)
 		if stateIcon then
 			__Text[#__Text + 1] = stateIcon
 		end
+	end
+
+	-- Bounty
+	icon = GetBountyIcon(data, iconOnly)
+	if icon then
+		__Text[#__Text + 1] = icon
 	end
 
 	return app.TableConcat(__Text, nil, "", " ");
@@ -647,11 +671,41 @@ app.AddEventHandler("OnRefreshComplete", function()
 end, true)
 
 -- Expand / Collapse Functions
-local HeaderSkipKeys = {
-	[app.HeaderConstants.ZONE_DROPS] = true,
-	[app.HeaderConstants.COMMON_BOSS_DROPS] = true,
-	[app.HeaderConstants.HOLIDAYS] = true,
+-- Headers which stay collapsed when a list expands, unless their own setting says to expand them too
+local HeaderSkipSettings = {};
+for name,setting in pairs({
+	ACHIEVEMENTS = "Expand:Achievements",
+	COMMON_BOSS_DROPS = "Expand:CommonBossDrops",
+	EXPLORATION = "Expand:Exploration",
+	FACTIONS = "Expand:Factions",
+	HOLIDAYS = "Expand:Holidays",
+	PROFESSIONS = "Expand:Professions",
+	PET_BATTLES = "Expand:BattlePets",
+	QUESTS = "Expand:Quests",
+	RARES = "Expand:Rares",
+	VENDORS = "Expand:Vendors",
+	ZONE_DROPS = "Expand:ZoneDrops",
+}) do
+	local headerID = rawget(app.HeaderConstants, name)
+	if headerID then HeaderSkipSettings[headerID] = setting end
+end
+-- (zones list their Battle Pets under the Battle Pets filter as well)
+local FilterSkipSettings = {
+	[101] = "Expand:BattlePets",
 };
+local ExpandHeaderSettings = {};
+for _,setting in pairs(HeaderSkipSettings) do ExpandHeaderSettings[setting] = true end
+for _,setting in pairs(FilterSkipSettings) do ExpandHeaderSettings[setting] = true end
+local HeaderSkipKeys, FilterSkipKeys = {}, {};
+local function UpdateHeaderSkipKeys()
+	local GetTooltipSetting = app.Settings.GetTooltipSetting
+	for id,setting in pairs(HeaderSkipSettings) do
+		HeaderSkipKeys[id] = not GetTooltipSetting(app.Settings, setting) or nil
+	end
+	for id,setting in pairs(FilterSkipSettings) do
+		FilterSkipKeys[id] = not GetTooltipSetting(app.Settings, setting) or nil
+	end
+end
 local ObjectSkipKeys = {
 	[375368] = true,	-- Creation Catalyst Console
 	[382621] = true,	-- Revival Catalyst Console
@@ -667,6 +721,7 @@ end
 local ShouldSkipAutoExpandForKey = setmetatable({
 	def_headerID = function(group) return HeaderSkipKeys[group.headerID]; end,
 	def_objectID = function(group) return ObjectSkipKeys[group.objectID]; end,
+	def_filterID = function(group) return FilterSkipKeys[group.filterID]; end,
 	-- Item/Difficulty as Headers should not expand
 	itemID = app.ReturnTrue,
 	def_difficultyID = function(group)
@@ -708,17 +763,23 @@ app.AddEventHandler("Settings.OnSet", function(container,key,val)
 	if key == "Expand:Difficulty" then
 		ShouldSkipAutoExpandForKey.difficultyID = val and ShouldSkipAutoExpandForKey.def_difficultyID or nil
 	elseif key == "Expand:MiniList" then
+		DoExpansion = val
 		ShouldSkipAutoExpandForKey.headerID = val and ShouldSkipAutoExpandForKey.def_headerID or nil
 		ShouldSkipAutoExpandForKey.objectID = val and ShouldSkipAutoExpandForKey.def_objectID or nil
+		ShouldSkipAutoExpandForKey.filterID = val and ShouldSkipAutoExpandForKey.def_filterID or nil
+	elseif ExpandHeaderSettings[key] then
+		UpdateHeaderSkipKeys()
 	end
 end)
 app.AddEventHandler("OnLoad", function()
+	UpdateHeaderSkipKeys()
 	local doDiffExpand = app.Settings:GetTooltipSetting("Expand:Difficulty")
 	ShouldSkipAutoExpandForKey.difficultyID = doDiffExpand and ShouldSkipAutoExpandForKey.def_difficultyID or nil
 
 	DoExpansion = app.Settings:GetTooltipSetting("Expand:MiniList")
 	ShouldSkipAutoExpandForKey.headerID = DoExpansion and ShouldSkipAutoExpandForKey.def_headerID or nil
 	ShouldSkipAutoExpandForKey.objectID = DoExpansion and ShouldSkipAutoExpandForKey.def_objectID or nil
+	ShouldSkipAutoExpandForKey.filterID = DoExpansion and ShouldSkipAutoExpandForKey.def_filterID or nil
 end)
 -- Returns true if any subgroup of the provided group is currently expanded, otherwise nil
 local function HasExpandedSubgroup(group)
@@ -3881,32 +3942,26 @@ OnInitForPopout = function(self, group)
 		app.Sort(self.data.g, app.SortDefaults.Global)
 	end
 
-	-- Adjust some update/refresh logic if this is a Quest Chain window
+	-- Adjust some update/redraw logic if this is a Quest Chain window
 	if self.isQuestChain then
-		local oldUpdate = self.Update;
-		self.Update = function(self, ...)
-			-- app.PrintDebug("Update.isQuestChain", self.Suffix, ...)
-			local oldQuestAccountWide = app.Settings.AccountWide.Quests;
-			local oldQuestCollection = app.Settings.Collectibles.Quests;
-			app.Settings.Collectibles.Quests = true;
-			app.Settings.AccountWide.Quests = false;
-			local result = oldUpdate(self, ...);
-			app.Settings.Collectibles.Quests = oldQuestCollection;
-			app.Settings.AccountWide.Quests = oldQuestAccountWide;
-			return result;
-		end;
-		local oldRefresh = self.Refresh;
-		self.Refresh = function(self, ...)
-			-- app.PrintDebug("Refresh.isQuestChain", self.Suffix, ...)
-			local oldQuestAccountWide = app.Settings.AccountWide.Quests;
-			local oldQuestCollection = app.Settings.Collectibles.Quests;
-			app.Settings.Collectibles.Quests = true;
-			app.Settings.AccountWide.Quests = false;
-			local result = oldRefresh(self, ...);
-			app.Settings.Collectibles.Quests = oldQuestCollection;
-			app.Settings.AccountWide.Quests = oldQuestAccountWide;
-			return result;
-		end;
+		-- A Quest Chain shows what this character has done, whatever the Account-Wide Quests and Quests settings are.
+		-- The settings are swapped while the window works out its groups (Update) and while it draws its rows (Redraw).
+		-- A Refresh draws its rows through Redraw, so it needs no swap of its own.
+		local function WithQuestChainSettings(method)
+			return function(self, ...)
+				local Settings = app.Settings
+				local oldQuestAccountWide = Settings.AccountWide.Quests;
+				local oldQuestCollection = Settings.Collectibles.Quests;
+				Settings.Collectibles.Quests = true;
+				Settings.AccountWide.Quests = false;
+				local result = method(self, ...);
+				Settings.Collectibles.Quests = oldQuestCollection;
+				Settings.AccountWide.Quests = oldQuestAccountWide;
+				return result;
+			end
+		end
+		self.Update = WithQuestChainSettings(self.Update);
+		self.Redraw = WithQuestChainSettings(self.Redraw);
 		-- Populate the Quest Rewards
 		-- think this causes quest popouts to somehow break...
 		-- app.TryPopulateQuestRewards(group)

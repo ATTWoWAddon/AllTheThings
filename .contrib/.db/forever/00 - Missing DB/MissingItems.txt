@@ -3207,7 +3207,6 @@ i(18635),	-- Bellara's Nutterbar
 i(18636),	-- Ruined Jumper Cables XL
 i(18644),	-- Monster - Staff, Ornate Jeweled Staff - Red Low Red Flame
 i(18646),	-- The Eye of Divinity
-i(18674),	-- Hardened Stone Band
 i(18675),	-- Military Ranks of the Horde & Alliance
 i(18685),	-- Shadowy Potion OLD
 i(18703),	-- Ancient Petrified Leaf
@@ -6810,7 +6809,6 @@ i(276725),	-- DNT LEGS
 i(276765),	-- Leafre's Ring of Precise Spell Power
 i(276897),	-- A Lesson in Destruction
 i(276909),	-- Corrupted Cat Figurine
-i(277136),	-- Brooch of the Wardens
 i(277154),	-- Corrupted Gemstone
 i(277190),	-- Fang of Githyiss
 i(277212),	-- Soulwoven Epaulets

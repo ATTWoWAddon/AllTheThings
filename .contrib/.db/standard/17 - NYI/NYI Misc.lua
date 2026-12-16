@@ -2197,7 +2197,6 @@ root(ROOTS.NeverImplemented, filter(MISC, {
 			i(255682),	-- Huge Bag of Midnight Skins
 			i(255691),	-- Huge Bag of Midnight Tailoring Goods
 			i(267487),	-- Ignited Torch
-			i(253706),	-- Junk Mail
 			i(252648),	-- Key Shard Cluster
 			i(245257),	-- Magical Marble
 			i(243608),	-- Magisters Reputation

@@ -9401,13 +9401,13 @@ q(14254,{awp=40003,coords={
 [66]={{69.3,21.2}}},lvl=10,modelScale=6,providers={{"o",195600}},qis={49034},sourceQuests={14247},g={
 o(195601)}}),
 q(25938,{awp=40003,coords={
-[65]={{33.1,59.6}}},isBreadcrumb=1,lvl=10,nextQuests={14384},qgs={41487},r=2}),
+[65]={{33.1,59.6}}},isBreadcrumb=1,lvl=10,nextQuests={14384,28531},qgs={41487},r=2}),
 q(28531,{awp=40003,coords={
 [84]={{26.1,38.3},{43,71.9},{43.1,73.7},{62.5,30},{63.1,71.4}},
 [87]={{26.5,70.2},{62.4,30.5}},
 [89]={{29.6,48.4},{39.6,11.6},{45,50.5}},
 [103]={{55.5,47.9}},
-[125]={{25.9,43.1},{37.8,63.8},{47.8,41.2}}},isBreadcrumb=1,lc={1,"questID",25938},lvl=10,nextQuests={14384},providers={{"o",206111},{"o",206294},{"o",207320},{"o",207321},{"o",207322},{"o",208316}},r=2}),
+[125]={{25.9,43.1},{37.8,63.8},{47.8,41.2}}},isBreadcrumb=1,lvl=10,nextQuests={14384},providers={{"o",206111},{"o",206294},{"o",207320},{"o",207321},{"o",207322},{"o",208316}},r=2,sourceQuests={25938}}),
 q(14378,{awp=40003,coords={
 [66]={{36.7,71.2}}},crs={36353},lvl=10,qgs={36329},qis={49221},r=2,sourceQuests={14373,14374}}),
 q(5763,{coords={
@@ -100514,7 +100514,7 @@ o(273519,{coords={
 o(273521,{coords={
 [885]={{51.8,34},{51.8,37.8},{52.2,29.3},{53.7,35.7},{55.1,39.3},{56.9,35.7},{58.2,40.2},{58.5,31.2},{59.9,35.8}}},isDaily=1,questID=48383,type="AsSubGenericObject"}),
 o(273523,{coords={
-[885]={{59.2,19.4},{60.9,29},{61.4,20.4},{61.8,22.4},{64,23.1},{64,27.5},{66.6,17.2}}},isDaily=1,questID=48384,type="AsSubGenericObject"}),
+[885]={{59.2,19.4},{60.9,29},{61.4,20.4},{61.8,22.4},{63.6,21.5},{64,23.1},{64,27.5},{66.6,17.2}}},isDaily=1,questID=48384,type="AsSubGenericObject"}),
 o(273524,{coords={
 [885]={{48.3,54.4},{50.7,57},{55.5,47.5},{56,54},{57.2,51.2},{57.8,58.9}}},isDaily=1,questID=48385,type="AsSubGenericObject"}),
 o(273527,{coords={
@@ -151052,8 +151052,9 @@ o(433377,{coords={
 [2215]={{64.8,29.4},{64.8,29.5},{64.9,30.5},{65.6,29.4},{65.6,29.5}}},description="Requires any source of light (e.g. torch, candelabra) to reveal this treasure.",isWeekly=1,minReputation={2570,3},questID=80420,g={
 s(222876,226019,{f=2,loc=41,lvl=70,minReputation={2570,3}})}}),
 o(452005,{coords={
-[2215]={{63.8,26.4},{64,26},{64.8,26.7},{64.8,27.4}}},description="Requires any source of light (e.g. torch, candelabra) to reveal this treasure somewhere in The Whirring Field.",isWeekly=1,minReputation={2570,3},questID=83217,g={
-i(224457,{b=1,minReputation={2570,3}})}}),
+[2215]={{63.8,26.4},{64,26},{64.8,26.7},{64.8,27.4}}},description="Requires any source of light (e.g. torch, candelabra) to reveal this treasure somewhere in The Whirring Field.",isWeekly=1,lvl=80,minReputation={2570,3},questID=82963,g={
+i(224457,{b=1,minReputation={2570,3}}),
+crit(68012,{achID=40360,id=10})}}),
 o(453186,{coords={
 [2215]={{61.4,31.8},{63.3,31.1},{64.2,31.5},{65.2,33.5}}},description="Requires any source of light (e.g. torch, candelabra) to reveal this treasure in any area of farmland.",isWeekly=1,minReputation={2570,3},questID=83272,g={
 p(4534,{b=1,itemID=221546,minReputation={2570,3},npcID=222880,spellID=447009})}}),
@@ -168255,12 +168256,10 @@ crit(115445,{achID=63214,id=7})}),
 ach(63209,{
 de(21862,{itemID=272013}),
 crit(114828,{achID=63209,id=2,providers={{"n",262568}}}),
-crit(114834,{achID=63209,id=8,providers={{"n",262574}}}),
 crit(114845,{achID=63209,id=13,providers={{"n",262640}}}),
 crit(114846,{achID=63209,id=14,providers={{"n",262642}}}),
 crit(114847,{achID=63209,id=14,providers={{"n",262580}}}),
 crit(114848,{achID=63209,id=14,providers={{"n",262643}}}),
-crit(114839,{achID=63209,id=15,providers={{"n",262581}}}),
 crit(114851,{achID=63214,id=3})}),
 ach(64567,{
 crit(119703,{achID=64567,id=2,questID=100096}),
@@ -168390,10 +168389,10 @@ q(96827,{coords={
 [2587]={{52.7,80.9}}},qgs={262411},sourceQuests={95725,95777,98130}}),
 q(95752,{coords={
 [2587]={{52.7,74.2}}},qgs={262607},sourceQuests={96827},g={
-s(317189,286030,{f=5,loc=40}),
 s(317182,286023,{f=6,loc=40}),
-s(317203,286048,{f=7,loc=40}),
-s(317196,286037,{f=4,loc=40})}}),
+s(317189,286030,{f=5,loc=40}),
+s(317196,286037,{f=4,loc=40}),
+s(317203,286048,{f=7,loc=40})}}),
 q(95756,{coords={
 [2587]={{52.7,74.5}}},qgs={262603},qis={271426},sourceQuests={95752}}),
 q(95754,{coords={
@@ -168402,8 +168401,10 @@ hqt(98820,{coords={
 [2587]={{52.6,74.2}}},description="Dialogue becomes available after accepting 'Scavenged Shiny Scraps' (95754).",qgs={262602},sourceQuests={95754}})}})}}),
 ah(62515,{type="a",g={
 ah(62515.01,{type="crit",g={
+q(100407,{coords={
+[2587]={{23.1,37.5}}},description="Quest is pushed once you step into the liquid Azerite in given area",isBreadcrumb=1,nextQuests={95837},sourceQuests={98130}}),
 q(95837,{coords={
-[2587]={{51.6,80.8}}},qgs={262859},sourceQuests={98130}})}}),
+[2587]={{51.6,80.8}}},qgs={262859},qis={271104},sourceQuests={98130,100407}})}}),
 ah(62515.05,{type="crit",g={
 q(96234,{coords={
 [2587]={{84.1,18.5}}},qgs={264116},sourceQuests={98130}}),
@@ -168512,6 +168513,11 @@ flt(100,{
 mnt(1329679,{cost={{"c",3316,2500}},itemID=289794,sourceAchievements={64619}}),
 mnt(1299727,{cost={{"c",3316,2500}},itemID=276461,sourceAchievements={64618}})})}})})}),
 h(-46,{
+n(262574,{coords={
+[2587]={{23,46.4}}},isDaily=1,questID=99293,g={
+s(318026,288653,{f=24}),
+hqtbr(99762,{maxReputation={2810,20}}),
+crit(114834,{achID=63209,id=8})}}),
 n(262579,{coords={
 [2587]={{58.1,71.6}}},crs={262640},isDaily=1,questID=99302,g={
 s(318025,288652,{f=25}),
@@ -168539,6 +168545,7 @@ hqtbr(99716,{maxReputation={2810,20}}),
 crit(114827,{achID=63209,id=1})}}),
 n(262577,{coords={
 [2587]={{31.4,55.1}}},isDaily=1,questID=99299,g={
+s(318009,288636,{f=4,loc=41}),
 i(288633,{f=51}),
 hqtbr(99765,{maxReputation={2810,20}}),
 crit(114837,{achID=63209,id=11})}}),
@@ -168547,6 +168554,11 @@ n(262570,{coords={
 s(318017,288644,{f=6,loc=43}),
 hqtbr(99732,{maxReputation={2810,20}}),
 crit(114830,{achID=63209,id=4})}}),
+n(262581,{coords={
+[2587]={{24.3,36.4}}},isDaily=1,questID=99305,g={
+s(318022,288649,{f=21}),
+hqtbr(99769,{maxReputation={2810,20}}),
+crit(114839,{achID=63209,id=15})}}),
 n(262571,{coords={
 [2587]={{55.9,67.6}}},description="Attack nearby Protoshards in order to provoke the Mother into attacking you.",isDaily=1,questID=98214,g={
 s(318015,288642,{f=6,loc=42}),
@@ -168712,7 +168724,7 @@ o(656195,{coords={
 s(317367,286564,{f=3}),
 crit(114883,{achID=63232,id=14})}}),
 o(642616,{coords={
-[2587]={{2.5,56.5}}},description="Avoid the wax.",questID=95637,g={
+[2587]={{2.5,56.5},{5.5,57.8}}},description="Avoid the wax.",questID=95637,g={
 mnt(449260,{b=1,itemID=223500,lvl=10}),
 crit(114885,{achID=63232,id=16})}}),
 o(644910,{coords={

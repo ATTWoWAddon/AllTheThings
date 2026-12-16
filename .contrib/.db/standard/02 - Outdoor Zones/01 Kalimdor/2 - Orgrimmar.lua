@@ -494,7 +494,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					coord = { 38.2, 86.6, ORGRIMMAR },
 					timeline = { ADDED_7_3_5 },
 					races = HORDE_ONLY,
-					groups = CLASSIC_CATA_FIRST_AID,
+					groups = appendGroups(CLASSIC_CATA_FIRST_AID, RETAIL_BANDAGE_TRAINER, {}),
 				}),
 			}),
 			prof(FISHING, {

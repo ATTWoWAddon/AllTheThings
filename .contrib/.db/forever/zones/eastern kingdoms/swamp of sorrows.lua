@@ -741,6 +741,29 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 					{ 35.4, 44.0, MAP.SWAMP_OF_SORROWS },
 				},
 			}),
+			n(5399, {	-- Veyzhak the Cannibal
+				coords = {
+					{ 78.4, 44.4, MAP.SWAMP_OF_SORROWS },
+					{ 79.0, 43.8, MAP.SWAMP_OF_SORROWS },
+					{ 79.2, 43.4, MAP.SWAMP_OF_SORROWS },
+				},
+				groups = {
+					i(286641, {	-- Cannibal's Cleaver
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
+			n(5400, {	-- Zekkis
+				coords = {
+					{ 77.6, 39.2, MAP.SWAMP_OF_SORROWS },
+					{ 77.6, 40.0, MAP.SWAMP_OF_SORROWS },
+				},
+				groups = {
+					i(286644, {	-- Shattered Atal'ai Spear
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
 		}),
 		n(TREASURES, {
 			o(424265, {	-- Grave

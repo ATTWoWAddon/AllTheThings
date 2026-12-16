@@ -124,6 +124,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 						{ 64.0, 23.1, ANTORAN_WASTES },
 						{ 64.0, 27.5, ANTORAN_WASTES },
 						{ 66.6, 17.2, ANTORAN_WASTES },
+						{ 63.6, 21.5, ANTORAN_WASTES },
 					},
 				}),
 				o(273524, {	-- Legion War Supplies (southernmost point of wide green river, close to Felfire Armory)

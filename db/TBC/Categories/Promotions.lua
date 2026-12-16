@@ -25,22 +25,22 @@ h(-521,{awp=10100,u=3,g={
 x(1,{description="These rewards were made available to anyone who purchased an original Collector's Edition of World of Warcraft.\n\nThere may still be copies online, but expect to lose a sizable chunk of real world currency for it.",u=3,g={
 h(-45,{awp=11505,rwp=40006,u=3,g={
 q(91888,{coords={
-[1434]={{28.2,75.8}}},crs={5111,6740,6741,6746,6929,16618,16739,19046,19232},description="These rewards were made available to anyone who purchased a 2024 employee 30th anniversary collector's edition.\n\nThere may still be copies online, but expect to a sizable chunk of real world currency for it.",maps={1453,1454,1455,1456,1458,1947,1954,1955},qgs={17249},rwp=30002,u=3,g={
-p(93,{awp=11101,b=1,itemID=13584,petTypeID=6,q=3,spellID=17708,u=3}),
-p(92,{awp=11101,b=1,itemID=13583,petTypeID=8,q=3,spellID=17707,u=3}),
-p(94,{awp=11101,b=1,itemID=13582,petTypeID=5,q=3,spellID=17709,u=3})}})}})}}),
+[1434]={{28.2,75.8}}},crs={5111,6735,6740,6741,6746,6929,16618,16739,19046,19232},description="These rewards were made available to anyone who purchased a 2024 employee 30th anniversary collector's edition.\n\nThere may still be copies online, but expect to a sizable chunk of real world currency for it.",maps={1453,1454,1455,1456,1457,1458,1947,1954,1955},qgs={17249},rwp=30002,u=2,g={
+p(93,{awp=10100,b=1,itemID=13584,petTypeID=6,q=3,spellID=17708,u=3}),
+p(92,{awp=10100,b=1,itemID=13583,petTypeID=8,q=3,spellID=17707,u=3}),
+p(94,{awp=10100,b=1,itemID=13582,petTypeID=5,q=3,spellID=17709,u=3})}})}})}}),
 q(63865,{awp=20501,coords={
-[1434]={{28.2,75.8}}},crs={5111,6740,6741,6746,6929,16618,16739,19046,19232},description="These rewards were made available to anyone who purchased a Collector's Edition of The Burning Crusade.\n\nThere may still be copies online, but expect to a sizable chunk of real world currency for it.\n\nNOTE: Non-EU accounts will not receive Lurky's Egg if redeemed.",maps={1453,1454,1455,1456,1458,1947,1954,1955},qgs={17249},rwp=30400,u=3,g={
+[1434]={{28.2,75.8}}},crs={5111,6735,6740,6741,6746,6929,16618,16739,19046,19232},description="These rewards were made available to anyone who purchased a Collector's Edition of The Burning Crusade.\n\nThere may still be copies online, but expect to a sizable chunk of real world currency for it.\n\nNOTE: Non-EU accounts will not receive Lurky's Egg if redeemed.",maps={1453,1454,1455,1456,1457,1458,1947,1954,1955},qgs={17249},rwp=30400,u=3,g={
 p(131,{b=1,itemID=25535,petTypeID=2,q=3,spellID=32298,u=3}),(_.OnInitDB.RegionExclusiveEU)(
 p(111,{b=1,description="This was only available in the EU.",itemID=30360,petTypeID=1,q=3,spellID=24988,u=3}))}}),
 h(-524,{awp=20501,description="These rewards were made available to anyone who purchased a Deluxe Edition of The Burning Crusade Classic.",u=3,g={
 q(63450,{coords={
-[1434]={{28,75.8}}},crs={5111,6740,6741,6746,6929,16618,16739,17630,19046,19232},maps={1453,1454,1455,1456,1458,1947,1954,1955},qgs={17249},rwp=20505,sym={{"select","itemID",38233}},u=2,g={
+[1434]={{28,75.8}}},crs={5111,6735,6740,6741,6746,6929,16618,16739,17630,19046,19232},maps={1453,1454,1455,1456,1457,1458,1947,1954,1955},qgs={17249},rwp=20505,sym={{"select","itemID",38233}},u=2,g={
 toy(184871,{u=2}),
 mnt(348459,{itemID=184865,lvl=30,u=2})}})}}),
 h(-694,{awp=20505,description="These rewards were made available to anyone who purchased the Outland Heroic Pack of The Burning Crusade Classic Anniversary.",rwp=30002,u=3,g={
 q(93824,{coords={
-[1434]={{28,75.8}}},crs={5111,6740,6741,6746,6929,16618,16739,17630,19046,19232},maps={1453,1454,1455,1456,1458,1947,1954,1955},qgs={17249},u=3,g={
+[1434]={{28,75.8}}},crs={5111,6735,6740,6741,6746,6929,16618,16739,17630,19046,19232},maps={1453,1454,1455,1456,1457,1458,1947,1954,1955},qgs={17249},u=3,g={
 i(262788,{u=3,g={
 mnt(1266345,{itemID=260438,lvl=30,u=3}),
 toy(260622,{u=3}),

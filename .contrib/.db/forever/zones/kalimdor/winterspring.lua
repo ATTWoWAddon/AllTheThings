@@ -484,6 +484,9 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 60,
+				groups = {
+					i(277136),	-- Brooch of the Wardens
+				},
 			}),
 			q(4803, {	-- Shardtooth E'ko
 				sourceQuest = 975,	-- Cache of Mau'ari

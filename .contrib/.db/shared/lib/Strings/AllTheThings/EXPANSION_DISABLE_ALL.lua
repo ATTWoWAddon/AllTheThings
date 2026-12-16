@@ -6,7 +6,7 @@ createLocalizationString({
 		en = "Disable All",
 		de = "Alle deaktivieren",
 		es = "Deshabilitar Todo",
-		-- TODO: mx = "",
+		mx = "Desactivar todo",	-- TODO: verify it.
 		fr = "Désactiver Tout",
 		it = "Disabilita Tutto",
 		ko = "모두 비활성화",

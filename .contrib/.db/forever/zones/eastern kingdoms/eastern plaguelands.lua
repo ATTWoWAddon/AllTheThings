@@ -1205,6 +1205,34 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 		}),
 		n(RARES, {
+			n(10819, {	-- Baron Bloodbane
+				coords = {
+					{ 32.4, 20.1, MAP.EASTERN_PLAGUELANDS },
+					{ 33.6, 18.8, MAP.EASTERN_PLAGUELANDS },
+					{ 34.0, 21.6, MAP.EASTERN_PLAGUELANDS },
+					{ 34.4, 17.8, MAP.EASTERN_PLAGUELANDS },
+					{ 35.0, 18.6, MAP.EASTERN_PLAGUELANDS },
+				},
+				groups = {
+					i(284100, {	-- Horseman's Unyielding Shroud
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
+			n(10818, {	-- Death Knight Soulbearer
+				coords = {
+					{ 32.6, 19.8, MAP.EASTERN_PLAGUELANDS },
+					{ 33.6, 20.5, MAP.EASTERN_PLAGUELANDS },
+					{ 34.4, 17.8, MAP.EASTERN_PLAGUELANDS },
+					{ 34.4, 22.8, MAP.EASTERN_PLAGUELANDS },
+					{ 35.2, 20.0, MAP.EASTERN_PLAGUELANDS },
+				},
+				groups = {
+					i(284102, {	-- Signet of the Soulless Rider
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
 			n(10824, {	-- Death-Hunter Hawkspear [CATA+] / Ranger Lord Hawkspear
 				coord = { 46.4, 10.6, MAP.EASTERN_PLAGUELANDS },
 				groups = {
@@ -1237,6 +1265,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				races = HORDE_ONLY,
 				groups = {
 					i(284105, {	-- Wildhammer Soldier's Spaulders
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
+			n(10820, {	-- Duke Ragereaver
+				coords = {
+					{ 33.2, 19.2, MAP.EASTERN_PLAGUELANDS },
+					{ 34.2, 21.6, MAP.EASTERN_PLAGUELANDS },
+					{ 34.4, 17.8, MAP.EASTERN_PLAGUELANDS },
+					{ 36.0, 23.2, MAP.EASTERN_PLAGUELANDS },
+					{ 40.6, 20.2, MAP.EASTERN_PLAGUELANDS },
+				},
+				groups = {
+					i(284101, {	-- Blade of Senseless Slaughter
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 				},

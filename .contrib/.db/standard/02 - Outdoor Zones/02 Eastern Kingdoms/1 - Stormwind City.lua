@@ -473,7 +473,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					coord = { 52.2, 45.4, STORMWIND_CITY },
 					timeline = { ADDED_4_3_0 },
 					races = ALLIANCE_ONLY,
-					groups = CLASSIC_CATA_FIRST_AID,
+					groups = appendGroups(CLASSIC_CATA_FIRST_AID, RETAIL_BANDAGE_TRAINER, {}),
 				}),
 				n(2327, {	-- Shaina Fuller <First Aid Trainer>
 					coords = {

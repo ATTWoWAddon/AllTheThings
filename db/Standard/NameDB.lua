@@ -864,6 +864,7 @@ localize(L.HEADER_NAMES, {
 	[-817] = "Talebound Store",
 	[-819] = "Dungeons & Dragons",
 	[-823] = "Moonwell",
+	[-844] = "Winter Veil in your Neighborhood",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-24] = "Contains things that are rewarded upon completing that event.",
@@ -1656,6 +1657,7 @@ localize(L.HEADER_ICONS, {
 	[-817] = 2744751,
 	[-819] = 134153,
 	[-823] = 134754,
+	[-844] = 7539550,
 })
 localize(L.HEADER_TOOLTIPS, {
 	[-679] = function(t, tooltipInfo) local f = _.OnTooltipForDecorStorage; if f then f(t, tooltipInfo); end end,
@@ -1874,7 +1876,6 @@ _.Modules.Events.SetEventInformation(242, {
 	_.Modules.Events.CreateSchedule({hour=10,minute=0,month=11,monthDay=16,weekday=3,year=2027},{hour=10,minute=0,month=12,monthDay=7,weekday=3,year=2027})
 })
 _.Modules.Events.SetEventInformation(133900, {
-	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=6,weekday=1,year=2026},{hour=23,month=12,monthDay=6,weekday=1,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=13,weekday=1,year=2026},{hour=23,month=12,monthDay=13,weekday=1,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=20,weekday=1,year=2026},{hour=23,month=12,monthDay=20,weekday=1,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=27,weekday=1,year=2026},{hour=23,month=12,monthDay=27,weekday=1,year=2026}),
@@ -1926,7 +1927,8 @@ _.Modules.Events.SetEventInformation(133900, {
 	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=14,weekday=1,year=2027},{hour=23,month=11,monthDay=14,weekday=1,year=2027}),
 	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=21,weekday=1,year=2027},{hour=23,month=11,monthDay=21,weekday=1,year=2027}),
 	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=28,weekday=1,year=2027},{hour=23,month=11,monthDay=28,weekday=1,year=2027}),
-	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=5,weekday=1,year=2027},{hour=23,month=12,monthDay=5,weekday=1,year=2027})
+	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=5,weekday=1,year=2027},{hour=23,month=12,monthDay=5,weekday=1,year=2027}),
+	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=12,weekday=1,year=2027},{hour=23,month=12,monthDay=12,weekday=1,year=2027})
 })
 _.Modules.Events.SetEventInformation(133899, {
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=9,monthDay=23,weekday=3,year=2025},{hour=23,minute=59,month=3,monthDay=19,weekday=5,year=2026}),
@@ -5216,6 +5218,10 @@ local ObjectNames = {
 	[181757] = "Stillpine Grain",
 	[181779] = "Impact Site Crystal",
 	[181780] = "Altered Bloodmyst Crystal",
+	[181845] = "Sealed Tome",
+	[181846] = "Sealed Tome",
+	[181847] = "Sealed Tome",
+	[181848] = "Sealed Tome",
 	[181854] = "Sand Pear",
 	[181871] = "Steam Pump Part",
 	[181872] = "Steam Pump Part",
@@ -9904,6 +9910,7 @@ local ObjectNames = {
 	[373472] = "Glissandian Cache",
 	[373473] = "Fugueal Cache",
 	[373474] = "Cantaric Cache",
+	[373505] = "Targeting Relic",
 	[373543] = "Library Vault",
 	[373548] = "Template Archive",
 	[373553] = "Tranquil Concordance",
@@ -15400,6 +15407,10 @@ local ObjectModels = {
 	[181757] = 190300,
 	[181779] = 201845,
 	[181780] = 201845,
+	[181845] = 200905,
+	[181846] = 200901,
+	[181847] = 200908,
+	[181848] = 200909,
 	[181854] = 199732,
 	[181871] = 197755,
 	[181872] = 197756,
@@ -20035,6 +20046,7 @@ local ObjectModels = {
 	[373472] = 4248047,
 	[373473] = 4248048,
 	[373474] = 4248049,
+	[373505] = 4039286,
 	[373543] = 4196523,
 	[373548] = 4198154,
 	[373553] = 4196518,

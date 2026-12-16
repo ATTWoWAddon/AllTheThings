@@ -38,16 +38,7 @@ local HOLIDAY_VENDOR_GROUPS_RED = {
 root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_VEIL_HEADER, {
 	n(COMMON_BOSS_DROPS, {
 		i(21525, {	-- Green Winter Hat
-			maps = {
-				BLACKROCK_SPIRE,
-				LBRS_SKITTERWEB_TUNNELS,
-				LBRS_HORDEMAR_CITY,
-				LBRS_HALL_OF_BLACKHAND,
-				LBRS_HALYCONS_LAIR,
-				LBRS_CHAMBER_OF_BATTLE,
-				DIRE_MAUL,
-				SCHOLOMANCE,
-			},
+			maps = { BLACKROCK_SPIRE, LBRS_SKITTERWEB_TUNNELS, LBRS_HORDEMAR_CITY, LBRS_HALL_OF_BLACKHAND, LBRS_HALYCONS_LAIR, LBRS_CHAMBER_OF_BATTLE, DIRE_MAUL, SCHOLOMANCE },
 			crs = {
 				1853,	-- Darkmaster Gandling
 				10899,	-- Goraluk Anvilcrack <Blackhand Legion Armorsmith>
@@ -55,16 +46,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		i(21524, {	-- Red Winter Hat
-			maps = {
-				BLACKROCK_DEPTHS,
-				BLACKROCK_SPIRE,
-				LBRS_SKITTERWEB_TUNNELS,
-				LBRS_HORDEMAR_CITY,
-				LBRS_HALL_OF_BLACKHAND,
-				LBRS_HALYCONS_LAIR,
-				LBRS_CHAMBER_OF_BATTLE,
-				STRATHOLME,
-			},
+			maps = { BLACKROCK_DEPTHS, BLACKROCK_SPIRE, LBRS_SKITTERWEB_TUNNELS, LBRS_HORDEMAR_CITY, LBRS_HALL_OF_BLACKHAND, LBRS_HALYCONS_LAIR, LBRS_CHAMBER_OF_BATTLE, STRATHOLME },
 			crs = {
 				10997,	-- Cannon Master Willey
 				9019,	-- Emperor Dagran Thaurissan
@@ -73,8 +55,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 	}),
 	n(MAILBOX, {
-		description =
-			"These recipes are mailed to characters with the corresponding profession(s) at the start of the event.",
+		description = "These recipes are mailed to characters with the corresponding profession(s) at the start of the event.",
 		groups = {
 			i(17724),	-- Pattern: Green Holiday Shirt (RECIPE!)
 			i(17712, {	-- Winter Veil Disguise Kit (TOY!)
@@ -132,18 +113,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			lvl = 20,
 			_drop = { "g" },
 			groups = {
-				i(21301, {	-- Father Winter's Helper (PET!)
-					timeline = { ADDED_1_8_4 },
-				}),
-				i(21308, {	-- Winter Reindeer (PET!)
-					timeline = { ADDED_1_8_4 },
-				}),
-				i(21305, {	-- Winter's Little Helper (PET!)
-					timeline = { ADDED_1_8_4 },
-				}),
-				i(21309, {	-- Tiny Snowman (PET!)
-					timeline = { ADDED_1_8_4 },
-				}),
+				i(21301, { timeline = { ADDED_1_8_4 } }),	-- Father Winter's Helper (PET!)
+				i(21308, { timeline = { ADDED_1_8_4 } }),	-- Winter Reindeer (PET!)
+				i(21305, { timeline = { ADDED_1_8_4 } }),	-- Winter's Little Helper (PET!)
+				i(21309, { timeline = { ADDED_1_8_4 } }),	-- Tiny Snowman (PET!)
 			},
 		}),
 		q(8767, {	-- A Gently Shaken Gift [Non-Spell Casters Only] (Before 2015)
@@ -157,9 +130,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			classes = exclude({ PRIEST, MAGE, WARLOCK, SHAMAN, DRUID }, ALL_CLASSES),
 			isYearly = true,
 			_drop = { "g" },
-			groups = {
-				i(21235),	-- Winter Veil Roast
-			},
+			groups = { i(21235) },	-- Winter Veil Roast
 		}),
 		q(8788, {	-- A Gently Shaken Gift [Spell Casters Only] (Before 2015)
 			description = "Given prior to 2015 exclusively to spell casters.",
@@ -172,9 +143,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			classes = { PRIEST, MAGE, WARLOCK, SHAMAN, DRUID },
 			isYearly = true,
 			_drop = { "g" },
-			groups = {
-				i(21241),	-- Winter Veil Eggnog
-			},
+			groups = { i(21241) },	-- Winter Veil Eggnog
 		}),
 		q(8769, {	-- A Ticking Present
 			providers = {
@@ -204,9 +173,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			allianceQuestData = q(7045, {	-- A Smokywood Pastures' Thank You! (Alliance)
 				sourceQuest = 7043,	-- You're a Mean One... (Alliance)
 				qg = 13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
-				coords = {
-					{ 33.4, 67.0, IRONFORGE },
-				},
+				coord = { 33.4, 67.0, IRONFORGE },
 				timeline = { ADDED_1_2_0 },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
@@ -214,9 +181,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			hordeQuestData = q(6984, {	-- A Smokywood Pastures' Thank You! (Horde)
 				sourceQuest = 6983,	-- You're a Mean One... (Horde)
 				qg = 13418,	-- Kaymard Copperpinch <Smokywood Pastures>
-				coords = {
-					{ 53.2, 66.6, ORGRIMMAR },
-				},
+				coord = { 53.2, 66.6, ORGRIMMAR },
 				timeline = { ADDED_1_2_0 },
 				races = HORDE_ONLY,
 				lvl = 30,
@@ -235,21 +200,15 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		},
 		q(7022, {	-- Greatfather Winter is Here! (Alliance)
 			qg = 13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
-			coords = {
-				{ 33.4, 67.0, IRONFORGE },
-			},
+			coord = { 33.4, 67.0, IRONFORGE },
 			races = ALLIANCE_ONLY,
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
 			lvl = 10,
 		}),
 		q(7023, {	-- Greatfather Winter is Here! (Alliance)
-			qgs = {
-				13435,	-- Khole Jinglepocket
-			},
-			coords = {
-				{ 55.0, 59.2, STORMWIND_CITY },
-			},
+			qg = 13435,	-- Khole Jinglepocket
+			coord = { 55.0, 59.2, STORMWIND_CITY },
 			races = ALLIANCE_ONLY,
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
@@ -257,9 +216,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(6961, {	-- Great-father Winter is Here! (Horde)
 			qg = 13418,	-- Kaymard Copperpinch <Smokywood Pastures>
-			coords = {
-				{ 53.2, 66.6, ORGRIMMAR },
-			},
+			coord = { 53.2, 66.6, ORGRIMMAR },
 			races = HORDE_ONLY,
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
@@ -267,9 +224,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(7021, {	-- Great-father Winter is Here! (Horde)
 			qg = 13431,	-- Whulwert Copperpinch <Smokywood Pastures>
-			coords = {
-				{ 43.8, 58.6, THUNDER_BLUFF },
-			},
+			coord = { 43.8, 58.6, THUNDER_BLUFF },
 			races = HORDE_ONLY,
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
@@ -277,9 +232,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(7024, {	-- Great-father Winter is Here! (Horde)
 			qg = 13429,	-- Nardstrum Copperpinch <Smokywood Pastures>
-			coords = {
-				{ 68.0, 39.0, UNDERCITY },
-			},
+			coord = { 68.0, 39.0, UNDERCITY },
 			races = HORDE_ONLY,
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
@@ -287,9 +240,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(8762, {	-- Metzen the Reindeer (Alliance)
 			qg = 13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
-			coords = {
-				{ 33.4, 67.0, IRONFORGE },
-			},
+			coord = { 33.4, 67.0, IRONFORGE },
 			timeline = { ADDED_1_8_4 },
 			maps = { SEARING_GORGE, TANARIS },
 			races = ALLIANCE_ONLY,
@@ -315,9 +266,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(8746, {	-- Metzen the Reindeer (Horde)
 			qg = 13418,	-- Kaymard Copperpinch <Smokywood Pastures>
-			coords = {
-				{ 53.2, 66.6, ORGRIMMAR },
-			},
+			coord = { 53.2, 66.6, ORGRIMMAR },
 			timeline = { ADDED_1_8_4 },
 			maps = { SEARING_GORGE, TANARIS },
 			races = HORDE_ONLY,
@@ -344,16 +293,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		q(8860, {	-- New Year Celebrations! (Alliance)
 			description = "This quest is only available on December 31. Quest can be obtained from Wonderform Operator in any major city.",
 			qg = 15732,	-- Wonderform Operator <Smokywood Pastures>
-			maps = {
-				DUN_MOROGH,
-				DUROTAR,
-				ORGRIMMAR,
-				STRANGLETHORN_VALE,
-				STORMWIND_CITY,
-				TANARIS,
-				TIRISFAL_GLADES,
-				WETLANDS,
-			},
+			maps = { DUN_MOROGH, DUROTAR, ORGRIMMAR, STRANGLETHORN_VALE, STORMWIND_CITY, TANARIS, TIRISFAL_GLADES, WETLANDS },
 			races = ALLIANCE_ONLY,
 			timeline = { ADDED_1_8_4 },
 			isYearly = true,	-- NOTE: We actually don't know which expansion this changed to be a one time quest, but it eventually does. Keep a close eye on this for future expansions of WoW Classic.
@@ -366,16 +306,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		q(8861, {	-- New Year Celebrations! (Horde)
 			description = "This quest is only available on December 31. Quest can be obtained from Wonderform Operator in any major city.",
 			qg = 15732,	-- Wonderform Operator <Smokywood Pastures>
-			maps = {
-				DUN_MOROGH,
-				DUROTAR,
-				ORGRIMMAR,
-				STRANGLETHORN_VALE,
-				STORMWIND_CITY,
-				TANARIS,
-				TIRISFAL_GLADES,
-				WETLANDS,
-			},
+			maps = { DUN_MOROGH, DUROTAR, ORGRIMMAR, STRANGLETHORN_VALE, STORMWIND_CITY, TANARIS, TIRISFAL_GLADES, WETLANDS },
 			races = HORDE_ONLY,
 			timeline = { ADDED_1_8_4 },
 			isYearly = true,	-- NOTE: We actually don't know which expansion this changed to be a one time quest, but it eventually does. Keep a close eye on this for future expansions of WoW Classic.
@@ -387,9 +318,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(7042, {	-- Stolen Winter Veil Treats (Alliance)
 			qg = 13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
-			coords = {
-				{ 33.4, 67.0, IRONFORGE },
-			},
+			coord = { 33.4, 67.0, IRONFORGE },
 			timeline = { ADDED_1_2_0 },	-- No longer in Retail, and seems to have disappeared after 4.0.3 based on Wowhead evidence
 			maps = { ALTERAC_MOUNTAINS },
 			races = ALLIANCE_ONLY,
@@ -398,9 +327,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(6963, {	-- Stolen Winter Veil Treats (Horde)
 			qg = 13418,	-- Kaymard Copperpinch <Smokywood Pastures>
-			coords = {
-				{ 53.2, 66.6, ORGRIMMAR },
-			},
+			coord = { 53.2, 66.6, ORGRIMMAR },
 			timeline = { ADDED_1_2_0 },	-- No longer in Retail, and seems to have disappeared after 4.0.3 based on Wowhead evidence
 			maps = { ALTERAC_MOUNTAINS },
 			races = HORDE_ONLY,
@@ -431,9 +358,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			description = 'Requires Cooking Skill Level 300',
 			sourceQuest = 8762,	-- Metzen the Reindeer (Alliance)
 			qg = 13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
-			coords = {
-				{ 33.4, 67.0, IRONFORGE },
-			},
+			coord = { 33.4, 67.0, IRONFORGE },
 			timeline = { ADDED_1_8_4 },
 			cost = {
 				{ "i", 8150, 1 },	-- Deeprock Salt
@@ -449,9 +374,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			description = 'Requires Cooking Skill Level 300',
 			sourceQuest = 8746,	-- Metzen the Reindeer (Horde)
 			qg = 13418,	-- Kaymard Copperpinch <Smokywood Pastures>
-			coords = {
-				{ 53.2, 66.6, ORGRIMMAR },
-			},
+			coord = { 53.2, 66.6, ORGRIMMAR },
 			timeline = { ADDED_1_8_4 },
 			cost = {
 				{ "i", 8150, 1 },	-- Deeprock Salt
@@ -527,19 +450,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				}),
 			},
 		},
-		q(8827,{	-- Winter's Presents [A]
+		q(8827, {	-- Winter's Presents [A]
 			description = "This quest becomes available after the 25th.",
 			qg = 15732,	-- Wonderform Operator <Smokywood Pastures>
-			maps = {
-				DUN_MOROGH,
-				DUROTAR,
-				ORGRIMMAR,
-				STRANGLETHORN_VALE,
-				STORMWIND_CITY,
-				TANARIS,
-				TIRISFAL_GLADES,
-				WETLANDS,
-			},
+			maps = { DUN_MOROGH, DUROTAR, ORGRIMMAR, STRANGLETHORN_VALE, STORMWIND_CITY, TANARIS, TIRISFAL_GLADES, WETLANDS },
 			races = ALLIANCE_ONLY,
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
@@ -547,16 +461,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		q(8828, {	-- Winter's Presents [H]
 			description = "This quest becomes available after the 25th.",
 			qg = 15732,	-- Wonderform Operator <Smokywood Pastures>
-			maps = {
-				DUN_MOROGH,
-				DUROTAR,
-				ORGRIMMAR,
-				STRANGLETHORN_VALE,
-				STORMWIND_CITY,
-				TANARIS,
-				TIRISFAL_GLADES,
-				WETLANDS,
-			},
+			maps = { DUN_MOROGH, DUROTAR, ORGRIMMAR, STRANGLETHORN_VALE, STORMWIND_CITY, TANARIS, TIRISFAL_GLADES, WETLANDS },
 			races = HORDE_ONLY,
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
@@ -593,12 +498,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				13432,	-- Seersa Jinglepocket <Smokywood Pastures>
 				13429,	-- Nardstrum Copperpinch <Smokywood Pastures>
 			},
-			maps = {
-				IRONFORGE,
-				ORGRIMMAR,
-				THUNDER_BLUFF,
-				UNDERCITY,
-			},
+			maps = { IRONFORGE, ORGRIMMAR, THUNDER_BLUFF, UNDERCITY },
 			groups = {
 				i(17201),	-- Recipe: Egg Nog / Recipe: Winter Veil Egg Nog[5.4.1+] (RECIPE!)
 				i(17200),	-- Recipe: Gingerbread Cookie (RECIPE!)
@@ -611,9 +511,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		n(13435, {	-- Khole Jinglepocket <Smokywood Pastures>
-			coords = {
-				{ 55.0, 59.6, STORMWIND_CITY },
-			},
+			coord = { 55.0, 59.6, STORMWIND_CITY },
 			groups = HOLIDAY_VENDOR_GROUPS_RED,
 		}),
 		n(13429, {	-- Nardstrum Copperpinch <Smokywood Pastures>
@@ -621,21 +519,15 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			groups = HOLIDAY_VENDOR_GROUPS_GREEN,
 		}),
 		n(13420, {	-- Penney Copperpinch <Smokywood Pastures>
-			coords = {
-				{ 53.0, 66.0, ORGRIMMAR },
-			},
+			coord = { 53.0, 66.0, ORGRIMMAR },
 			groups = HOLIDAY_VENDOR_GROUPS_GREEN,
 		}),
 		n(13432, {	-- Seersa Jinglepocket <Smokywood Pastures>
-			coords = {
-				{ 43.8, 59.2, THUNDER_BLUFF },
-			},
+			coord = { 43.8, 59.2, THUNDER_BLUFF },
 			groups = HOLIDAY_VENDOR_GROUPS_GREEN,
 		}),
 		n(13433, {	-- Wulmort Jinglepocket <Smokywood Pastures>
-			coords = {
-				{ 33.4, 67.0, IRONFORGE },
-			},
+			coord = { 33.4, 67.0, IRONFORGE },
 			groups = HOLIDAY_VENDOR_GROUPS_RED,
 		}),
 	}),
@@ -660,12 +552,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			15790,	-- Undead Male Winter Reveler
 		},
 		groups = {
-			i(21212, {	-- Fresh Holly
-				timeline = { ADDED_1_8_4 },
-			}),
-			i(21519, {	-- Mistletoe
-				timeline = { ADDED_1_2_0 },
-			}),
+			i(21212, { timeline = { ADDED_1_8_4 } }),	-- Fresh Holly
+			i(21519, { timeline = { ADDED_1_2_0 } }),	-- Mistletoe
 		},
 	}),
 	n(ZONE_DROPS, {

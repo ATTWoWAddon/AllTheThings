@@ -8735,10 +8735,10 @@ q(14254,{awp=40003,coords={
 [1443]={{69.3,21.2}}},modelScale=6,providers={{"o",195600}},sourceQuests={14247},g={
 qo(1,{providers={{"i",49034},{"o",195601}}})}}),
 q(25938,{awp=40003,coords={
-[1442]={{33.1,59.6}}},isBreadcrumb=1,nextQuests={14384},qgs={41487},r=2}),
+[1442]={{33.1,59.6}}},isBreadcrumb=1,nextQuests={14384,28531},qgs={41487},r=2}),
 q(28531,{awp=40003,coords={
 [1457]={{29.6,48.4},{39.6,11.6},{45,50.5}},
-[1947]={{55.5,47.9}}},isBreadcrumb=1,lc={1,"questID",25938},lvl={29,33},nextQuests={14384},providers={{"o",207321},{"o",207322}},r=2}),
+[1947]={{55.5,47.9}}},isBreadcrumb=1,lvl={29,33},nextQuests={14384},providers={{"o",207321},{"o",207322}},r=2,sourceQuests={25938}}),
 q(14378,{awp=40003,coords={
 [1443]={{36.7,71.2}}},qgs={36329},r=2,sourceQuests={14373,14374},g={
 qo(1,{crs={36353},description="Brendol is stealthed. Be vigilant!",providers={{"i",49221}}})}}),
@@ -10905,7 +10905,7 @@ q(4462,{coords={
 [1448]={{35.1,59}}},cost={{"i",11516,4}},lvl=48,providers={{"o",174684}},repeatable=1,rwp=40003,u=2,g={
 i(11952,{b=1,f=55,lvl=45,q=1,u=2})}}),
 q(4506,{coords={
-[1448]={{34.2,52.4}}},lvl=49,qgs={9996},r=1,rwp=40003,sourceQuests={4504},u=2,g={
+[1448]={{34.2,52.4}}},lvl=49,qgs={9996},r=1,rwp=40003,sourceQuests={4505},u=2,g={
 qo(1,{coords={
 [1448]={{32,66}}},description="When you get back to Winna, the cat stops, and you have to TALK TO THE CAT.",providers={{"i",12565},{"n",10042}},u=2})}}),
 q(2523,{coords={
@@ -11180,7 +11180,7 @@ q(5891,{coords={
 [1448]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=48,qgs={9529},r=1,requireSkill=333,rwp=40003,sourceQuests={4102},u=2,g={
 i(11516,{b=1,q=1,requireSkill=333,u=2})}}),
 q(4112,{coords={
-[1448]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=48,qgs={9529},r=1,repeatable=1,requireSkill=333,rwp=40003,sourceQuests={4112},u=2,g={
+[1448]={{46.8,83}}},cost={{"i",11174,1}},learnedAt=225,lvl=48,qgs={9529},r=1,repeatable=1,requireSkill=333,rwp=40003,sourceQuests={5891},u=2,g={
 i(11516,{b=1,q=1,requireSkill=333,u=2})}}),
 q(5884,{coords={
 [1448]={{54.2,86.7}}},cost={{"i",11514,4}},learnedAt=225,lvl=48,qgs={9528},r=2,requireSkill=182,rwp=40003,sourceQuests={4101},u=2,g={
@@ -17225,7 +17225,7 @@ qo(1,{crs={1988,1989},providers={{"i",10639},{"o",152094}},u=2}),
 qo(2,{providers={{"i",10641},{"o",152095}},u=2}),
 qo(3,{crs={1986},providers={{"i",10640}},u=2})}}),
 q(3522,{coords={
-[1438]={{60.8,42}}},lvl=2,qgs={8583},qis={10642},r=2,rwp=40003,sourceQuests={3522},u=2,g={
+[1438]={{60.8,42}}},lvl=2,qgs={8583},qis={10642},r=2,rwp=40003,sourceQuests={3521},u=2,g={
 s(123877,10655,{b=1,f=4,loc=46,q=1,u=2}),
 s(123878,10656,{b=1,f=6,loc=42,q=1,u=2})}}),
 q(26945,{awp=40003,c={1},coords={
@@ -45343,7 +45343,7 @@ q(10208,{coords={
 qo(1,{coords={
 [1944]={{71.5,55.2}}},providers={{"i",28478},{"o",184290}}}),
 qo(2,{coords={
-[1944]={{72.7,59}}},providers={{"i",28478},{"o",184289}}}),
+[1944]={{72.7,59},{73.9,39.2}}},providers={{"i",28478},{"o",184289}}}),
 s(140278,29932,{b=1,f=6,loc=42,q=2}),
 s(140285,29939,{b=1,f=5,loc=46,q=2}),
 s(140281,29935,{b=1,f=7,loc=42,q=2}),

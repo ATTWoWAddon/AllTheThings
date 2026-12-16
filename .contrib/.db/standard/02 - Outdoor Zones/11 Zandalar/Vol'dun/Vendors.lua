@@ -12,13 +12,21 @@ maproot(ZANDALAR, VOLDUN, {
 				groups = bubbleDownClassicRep(FACTION_VOLDUNAI, {
 					{		-- Neutral
 					}, {	-- Friendly
-					}, {	-- Honored
-						i(163211, {	-- Akunda's Firesticks (TOY!)
-							cost = 11000000,	-- 1,100g
-						}),
 						i(283365, {	-- Caravan Smith's Anvil (DECOR!)
 							cost = { { "c", WAR_RESOURCES, 150 } },
 							timeline = { ADDED_12_1_5 },
+						}),
+						i(283289, {	-- Nomad's Steel Lantern (DECOR!)
+							cost = { { "c", WAR_RESOURCES, 50 } },
+							timeline = { ADDED_12_1_5 },
+						}),
+						i(283323, {	-- Nomad's Wooden Lamppost (DECOR!)
+							cost = { { "c", WAR_RESOURCES, 300 } },
+							timeline = { ADDED_12_1_5 },
+						}),
+					}, {	-- Honored
+						i(163211, {	-- Akunda's Firesticks (TOY!)
+							cost = 11000000,	-- 1,100g
 						}),
 						i(283279, {	-- Damaged Nomad's Makeshift Barricade (DECOR!)
 							cost = { { "c", WAR_RESOURCES, 300 } },
@@ -31,14 +39,6 @@ maproot(ZANDALAR, VOLDUN, {
 							cost = 11000000,	-- 1,100g
 						}),
 						i(283305, {	-- Fortified Nomad's Makeshift Barricade (DECOR!)
-							cost = { { "c", WAR_RESOURCES, 300 } },
-							timeline = { ADDED_12_1_5 },
-						}),
-						i(283289, {	-- Nomad's Steel Lantern (DECOR!)
-							cost = { { "c", WAR_RESOURCES, 50 } },
-							timeline = { ADDED_12_1_5 },
-						}),
-						i(283323, {	-- Nomad's Wooden Lamppost (DECOR!)
 							cost = { { "c", WAR_RESOURCES, 300 } },
 							timeline = { ADDED_12_1_5 },
 						}),

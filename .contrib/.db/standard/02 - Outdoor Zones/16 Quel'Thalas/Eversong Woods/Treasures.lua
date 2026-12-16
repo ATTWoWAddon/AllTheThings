@@ -206,6 +206,7 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 		m(MAP.MIDNIGHT.EVERSONG_WOODS, {
 			n(TREASURES, {
 				q(86645),	-- Hidden Quest [DNT] // Stone Vat treasure wrapper
+				q(94747),	-- Completed when looting the Forgotten Ink and Quill (43.3, 69.5); listed in AccountWideQuestsDB
 			}),
 		}),
 	}),
