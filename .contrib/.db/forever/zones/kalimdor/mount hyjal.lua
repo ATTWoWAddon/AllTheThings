@@ -2566,12 +2566,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 		}),
 		n(RARES, {
 			n(256830, {	-- Bannerwing Survivor
-				isBounty = true,
 				coords = {
 					{ 39.4, 37.0, MAP.MOUNT_HYJAL },
 					{ 40.6, 37.4, MAP.MOUNT_HYJAL },
 					{ 40.8, 38.0, MAP.MOUNT_HYJAL },
 					{ 41.4, 36.4, MAP.MOUNT_HYJAL },
+				},
+				groups = {
+					i(281599),	-- Ragged Colors
 				},
 			}),
 			n(249226, {	-- Death Wailer
