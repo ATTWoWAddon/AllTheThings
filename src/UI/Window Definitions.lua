@@ -2890,6 +2890,10 @@ local function CheckOpenWindowsForCompletion()
 		if not window.PlayCompleteSound and window:IsVisible() and window.data.total > 0 and app.IsComplete(window.data) then
 			if window.AllowCompleteSound then
 				app.Audio:PlayCompleteSound()
+				if app.Settings:GetTooltipSetting("Report:CompletedCategories") then
+					local text = window.data.text or window.Suffix
+					app.print((rawget(app.L, "REPORT_COMPLETED_CATEGORY") or "%s is now complete!"):format(tostring(text)))
+				end
 			end
 			window.PlayCompleteSound = true
 		end

@@ -10,6 +10,7 @@ settings.CreateOptionSections(child, {
 	{ title = L.REPORTING_LABEL, options = {
 		{ type = "check", key = "Report:Collected", text = L.REPORT_COLLECTED_THINGS_CHECKBOX, tooltip = L.REPORT_COLLECTED_THINGS_CHECKBOX_TOOLTIP },
 		{ type = "check", key = "Report:DeathTracker", text = L.REPORT_DEATH_TRACKER_CHECKBOX, tooltip = L.REPORT_DEATH_TRACKER_CHECKBOX_TOOLTIP, OnChanged = function() settings:UpdateMode(1); end },
+		{ type = "check", key = "Report:CompletedCategories", text = rawget(L, "REPORT_COMPLETED_CATEGORIES_CHECKBOX") or "Category Completion", tooltip = rawget(L, "REPORT_COMPLETED_CATEGORIES_CHECKBOX_TOOLTIP") or "Enable this option if you want a message in chat when an open ATT window reaches 100% completion, next to the completion sound." },
 		{ type = "check", key = "Report:CompletedQuests", text = L.REPORT_COMPLETED_QUESTS_CHECKBOX, tooltip = L.REPORT_COMPLETED_QUESTS_CHECKBOX_TOOLTIP },
 		{ type = "check", key = "Report:UnsortedQuests", text = L.REPORT_UNSORTED_CHECKBOX, tooltip = L.REPORT_UNSORTED_CHECKBOX_TOOLTIP, indent = 1, requires = { "Report:CompletedQuests" } },
 	} },
