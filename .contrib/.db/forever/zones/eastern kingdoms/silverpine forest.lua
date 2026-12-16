@@ -686,7 +686,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Essence of Nightlash
-						provider = { "i", 3622 },	-- Essence of Nightlash
+						providers = {
+							{ "i", 3622 },	-- Essence of Nightlash
+							{ "n", 1773 },	-- Rot Hide Mystic
+							{ "n", 1772 },	-- Rot Hide Gladerunner
+						},
+						description = "You must kill Rot Hide Mystics and Rot Hide Gladerunners until Nightlash spawns.",
 						coord = { 45.8, 20.4, MAP.SILVERPINE_FOREST },
 						cr = 1983,	-- Nightlash
 					}),
