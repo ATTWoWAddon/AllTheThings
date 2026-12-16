@@ -2887,11 +2887,13 @@ local FieldDefaults = {
 local function CheckOpenWindowsForCompletion()
 	for suffix,window in pairs(app.Windows) do
 		-- app.PrintDebug("check window complete",suffix,window:IsVisible(),window.AllowCompleteSound,window.PlayCompleteSound,window.data.total,app.IsComplete(window.data))
-		if not window.PlayCompleteSound and window:IsVisible() and window.data.total > 0 and app.IsComplete(window.data) then
+		-- a window can be shown before it has data (e.g. a popout still being built)
+		local data = window.data
+		if data and not window.PlayCompleteSound and window:IsVisible() and (data.total or 0) > 0 and app.IsComplete(data) then
 			if window.AllowCompleteSound then
 				app.Audio:PlayCompleteSound()
 				if app.Settings:GetTooltipSetting("Report:CompletedCategories") then
-					local text = window.data.text or window.Suffix
+					local text = data.text or window.Suffix
 					app.print((rawget(app.L, "REPORT_COMPLETED_CATEGORY") or "%s is now complete!"):format(tostring(text)))
 				end
 			end
