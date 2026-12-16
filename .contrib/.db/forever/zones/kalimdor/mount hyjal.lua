@@ -1426,7 +1426,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				coord = { 68.8, 50.4, MAP.MOUNT_HYJAL },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/10 Slay Blackthorne Pact Members
+					objective(1, {	-- 0/10 Slay Blackthorne Pact Members
+						providers = {
+							{ "n", 264570 },	-- Blackthorne Adept
+							{ "n", 249551 },	-- Blackthorne Cultist
+							{ "n", 275173 },	-- Blackthorne Outrunner
+							{ "n", 275174 },	-- Blackthorne Priest
+						},
+					}),
 					objective(2, {	-- 0/1 Test the Staff of the Mountain
 						provider = { "i", 267079 },	-- Staff of the Mountain
 					}),
