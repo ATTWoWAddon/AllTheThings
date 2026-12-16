@@ -209,27 +209,23 @@ i(19445, 23800);	-- Enchant Weapon - Agility
 i(279297, 1306522);	-- Libram of Infusion
 i(19446, 23801);	-- Enchant Bracer - Mana Regeneration
 i(19447, 23802);	-- Enchant Bracer - Healing Power
+i(274391, 1219577);	-- Enchant Off-Hand - Superior Intellect
+i(274392, 1219578);	-- Enchant Off-Hand - Excellent Spirit
+i(274395, 1219581);	-- Enchant Shield - Excellent Stamina
+i(274400, 1220623);	-- Enchant Shield - Critical Strike
 --- UNKNOWN ---
 --[[
 r(1217189),	-- Enchant Bracer - Spell Power
 i(235526),	-- TODO: Item name not known yet.
 i(273596),	-- Enchant Bracer - Spell Power
-r(1219577),	-- Enchant Off-Hand - Superior Intellect
 i(273598),	-- Enchant Off-Hand - Superior Intellect
-i(274391),	-- Formula: Enchant Off-Hand - Superior Intellect
-r(1219578),	-- Enchant Off-Hand - Excellent Spirit
 i(273599),	-- Enchant Off-Hand - Excellent Spirit
-i(274392),	-- Formula: Enchant Off-Hand - Excellent Spirit
 r(1219579),	-- Enchant Off-Hand - Wisdom
 i(273600),	-- Enchant Off-Hand - Wisdom
 r(1219580),	-- Enchant 2H Weapon - Spellblasting
 i(273601),	-- Enchant 2H Weapon - Spellblasting
-r(1219581),	-- Enchant Shield - Excellent Stamina
 i(273602),	-- Enchant Shield - Excellent Stamina
-i(274395),	-- Formula: Enchant Shield - Excellent Stamina
-r(1220623),	-- Enchant Shield - Critical Strike
 i(273605),	-- Enchant Shield - Critical Strike
-i(274400),	-- Formula: Enchant Shield - Critical Strike
 r(1231164),	-- Enchant Weapon - Grand Sorcerer
 i(241201),	-- Formula: Enchant Weapon - Grand Sorcerer
 i(273609),	-- Enchant Weapon - Grand Sorcerer

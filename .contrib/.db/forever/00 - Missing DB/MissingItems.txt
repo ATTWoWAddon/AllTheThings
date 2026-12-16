@@ -6709,7 +6709,6 @@ i(273799),	-- Thomas's Ring
 i(273816),	-- Apprentice's Blouse
 i(273822),	-- Vengeance
 i(273878),	-- [DNT] Crafted Tier Piece Placeholder
-i(274020),	-- Seal of Armorcrafting
 i(274027),	-- Placeholder
 i(274030),	-- Malleable Essence of Nature
 i(274093),	-- Glowing Kaleidoscope
@@ -6718,12 +6717,6 @@ i(274277),	-- Recipe: Flask of Natural Accuracy
 i(274278),	-- Recipe: Flask of Natural Aggression
 i(274279),	-- Recipe: Flask of Natural Precision
 i(274280),	-- Recipe: Flask of Natural Swiftness
-i(274389),	-- Schematic: Swiftfeather Arrow
-i(274390),	-- Schematic: Swiftstrike Shot
-i(274391),	-- Formula: Enchant Off Hand - Superior Intellect \\ Formula: Enchant Off-Hand - Superior Intellect
-i(274392),	-- Formula: Enchant Off Hand - Excellent Spirit \\ Formula: Enchant Off-Hand - Excellent Spirit
-i(274395),	-- Formula: Enchant Shield - Excellent Stamina
-i(274400),	-- Formula: Enchant Shield - Critical Strike
 i(274408),	-- Ashen Crystal Vial
 i(274413),	-- Bag of Ashen Warlock Bones
 i(274426),	-- Enchant Gloves - Lotus Claw

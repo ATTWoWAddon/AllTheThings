@@ -4998,6 +4998,8 @@ qo(2,{coords={
 qo(3,{coords={
 [2482]={{70.2,48.6}}},providers={{"o",659200}}}),
 s(309456,275649,{b=1,f=8,spellID=1297378})}}),
+q(96404,{coords={
+[2482]={{71,51.2}}},lvl=60,qgs={264797},r=1,requireSkill=171}),
 q(92612,{coords={
 [2482]={{73.2,81.8}}},lvl=54,maps={1450},qgs={256222},qis={272925},sourceQuests={96131}}),
 q(96255,{coords={
@@ -5113,6 +5115,10 @@ s(308779,274270,{b=1,f=22}),
 s(308780,274271,{b=1,f=20})}}),
 q(93521,{coords={
 [2482]={{76.9,35.4}}},lvl=57,providers={{"o",710894}},qis={270301},sourceQuests={92169}}),
+q(96414,{coords={
+[2482]={{71,51.2}}},lvl=60,qgs={264797},requireSkill=202,g={
+r(1293849,{b=1,itemID=274389,learnedAt=300,questID=96412,requireSkill=202,skillID=2941}),
+r(1293850,{b=1,itemID=274390,learnedAt=300,questID=96413,requireSkill=202,skillID=2941})}}),
 q(92017,{coords={
 [2482]={{68.4,46.6}}},lvl=56,qgs={264795},g={
 qo(1,{crs={249491},providers={{"i",274287}}}),
@@ -5170,6 +5176,12 @@ qo(1),
 s(309482,275701,{b=1,f=28}),
 s(309481,275700,{b=1,f=23}),
 s(309480,275698,{b=1,f=23})}}),
+q(96422,{coords={
+[2482]={{71,51.2}}},lvl=60,qgs={264797},requireSkill=333,g={
+r(1219577,{b=1,itemID=274391,learnedAt=300,questID=96418,requireSkill=333,skillID=2940}),
+r(1219578,{b=1,itemID=274392,learnedAt=300,questID=96419,requireSkill=333,skillID=2940}),
+r(1219581,{b=1,itemID=274395,learnedAt=300,questID=96420,requireSkill=333,skillID=2940}),
+r(1220623,{b=1,itemID=274400,learnedAt=300,questID=96421,requireSkill=333,skillID=2940})}}),
 q(93567,{coords={
 [2482]={{27.6,50.8}}},lvl=56,qgs={265375},qis={274795},sourceQuests={92102,93551},sqreq=1,g={
 qo(1)}}),
@@ -5217,6 +5229,9 @@ q(92014,{coords={
 [2482]={{43.7,36.2},{43.8,37.8}}},lvl=54,qgs={249234},r=2,sourceQuests={92015},g={
 qo(1,{crs={249474,252864},providers={{"i",274586}}}),
 i(275633,{b=1,f=55,spellID=1297109})}}),
+q(96344,{coords={
+[2482]={{71,51.2}}},description="Requires 300 skill in Blacksmithing, Leatherworking or Tailoring.",lvl=60,qgs={264797},g={
+i(274020,{b=1})}}),
 q(96494,{coords={
 [2482]={{43.7,36.2},{43.8,37.8}}},lvl=54,qgs={249234},r=2,sourceQuests={92593}}),
 q(97000,{coords={
@@ -5418,6 +5433,8 @@ qo(2,{coords={
 q(92960,{coords={
 [2482]={{43.8,32.2}}},lvl=54,qgs={263406},g={
 qo(1,{crs={249230},providers={{"i",271220}}})}}),
+q(96351,{coords={
+[2482]={{70.6,51.2}}},lvl=60,qgs={255151},r=1}),
 q(96558,{coords={
 [2482]={{27.6,50.8}}},lvl=56,qgs={265375},sourceQuests={93567},g={
 qo(1),

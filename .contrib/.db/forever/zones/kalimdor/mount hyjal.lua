@@ -235,6 +235,13 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					i(275649),	-- Bramblebark Barrier
 				},
 			}),
+			q(96404, {	-- A Useful Concoction
+				qg = 264797,	-- Aisarra Nightmeadow <Keeper of Knowledge>
+				coord = { 71.0, 51.2, MAP.MOUNT_HYJAL },
+				requireSkill = ALCHEMY,
+				races = HORDE_ONLY,
+				lvl = 60,
+			}),
 			q(92612, {	-- Aid from Moonglade
 				sourceQuest = 96131,	-- An Oldstone But An Old Friend
 				qg = 256222,	-- Ketharas
@@ -629,6 +636,16 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				coord = { 76.9, 35.4, MAP.MOUNT_HYJAL },
 				lvl = 57,
 			}),
+			q(96414, {	-- Choice Ammunition
+				qg = 264797,	-- Aisarra Nightmeadow <Keeper of Knowledge>
+				coord = { 71.0, 51.2, MAP.MOUNT_HYJAL },
+				requireSkill = ENGINEERING,
+				lvl = 60,
+				groups = {
+					i(274389),	-- Schematic: Swiftfeather Arrow
+					i(274390),	-- Schematic: Swiftstrike Shot
+				},
+			}),
 			q(92017, {	-- Cleansing Winds
 				qg = 264795,	-- Marn Euhorn <Cenarion Circle>
 				coord = { 68.4, 46.6, MAP.MOUNT_HYJAL },
@@ -820,6 +837,18 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					i(275701),	-- Copper Plated Pipe
 					i(275700),	-- Glaive Thrower Muffler
 					i(275698),	-- Yaely's Mending Tool
+				},
+			}),
+			q(96422, {	-- Dust to Dust
+				qg = 264797,	-- Aisarra Nightmeadow <Keeper of Knowledge>
+				coord = { 71.0, 51.2, MAP.MOUNT_HYJAL },
+				requireSkill = ENCHANTING,
+				lvl = 60,
+				groups = {
+					i(274391),	-- Formula: Enchant Off-Hand - Superior Intellect
+					i(274392),	-- Formula: Enchant Off-Hand - Excellent Spirit
+					i(274395),	-- Formula: Enchant Shield - Excellent Stamina
+					i(274400),	-- Formula: Enchant Shield - Critical Strike
 				},
 			}),
 			q(93567, {	-- Ends Meet
@@ -1017,6 +1046,15 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						},
 					}),
 					i(275633),	-- Foxtail Ward
+				},
+			}),
+			q(96344, {	-- Friendly Advice
+				description = "Requires 300 skill in Blacksmithing, Leatherworking or Tailoring.",
+				qg = 264797,	-- Aisarra Nightmeadow <Keeper of Knowledge>
+				coord = { 71.0, 51.2, MAP.MOUNT_HYJAL },
+				lvl = 60,
+				groups = {
+					i(274020),	-- Seal of Armorcrafting
 				},
 			}),
 			q(96494, {	-- Gathering Storm
@@ -1756,6 +1794,12 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						cr = 249230,	-- Defiling Hound
 					}),
 				},
+			}),
+			q(96351, {	-- Skill Issue
+				qg = 255151,	-- Rhylin Stonethorn
+				coord = { 70.6, 51.2, MAP.MOUNT_HYJAL },
+				races = HORDE_ONLY,
+				lvl = 60,
 			}),
 			q(96558, {	-- Soldier's Solace
 				sourceQuest = 93567,	-- Ends Meet
