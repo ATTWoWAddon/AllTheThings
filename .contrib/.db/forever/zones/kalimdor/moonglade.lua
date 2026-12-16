@@ -667,24 +667,28 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 						},
 					}),
 					o(177844, {	-- Strange Lockbox
-						i(15882, {	-- Half Pendant of Aquatic Endurance
-							coord = { 29.6, 29.5, MAP.SILVERPINE_FOREST },
-						}),
+						coord = { 29.6, 29.5, MAP.SILVERPINE_FOREST },
+						groups = {
+							i(15882),	-- Half Pendant of Aquatic Endurance
+						},
 					}),
 					o(177790, {	-- Strange Lockbox
-						i(15882, {	-- Half Pendant of Aquatic Endurance
-							coord = { 17.9, 33.0, MAP.WESTFALL },
-						}),
+						coord = { 17.9, 33.0, MAP.WESTFALL },
+						groups = {
+							i(15882),	-- Half Pendant of Aquatic Endurance
+						},
 					}),
 					o(177792, {	-- Strange Lockbox
-						i(15883, {	-- Half Pendant of Aquatic Agility
-							coord = { 48.9, 11.3, MAP.DARKSHORE },
-						}),
+						coord = { 48.9, 11.3, MAP.DARKSHORE },
+						groups = {
+							i(15883),	-- Half Pendant of Aquatic Agility
+						},
 					}),
 					o(177794, {	-- Strange Lockbox
-						i(15883, {	-- Half Pendant of Aquatic Agility
-							coord = { 56.7, 8.3, MAP.THE_BARRENS },
-						}),
+						coord = { 56.7, 8.3, MAP.THE_BARRENS },
+						groups = {
+							i(15883),	-- Half Pendant of Aquatic Agility
+						},
 					}),
 				},
 			},
