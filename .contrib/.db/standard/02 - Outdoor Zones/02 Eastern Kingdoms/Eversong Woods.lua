@@ -1149,10 +1149,8 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(8891, {	-- Abandoned Investigations
-					providers = {
-						{ "o", 181011 },	-- Magister Duskwither's Journal
-						{ "i",  21783 },	-- Magister Duskwither's Journal
-					},
+					provider = { "o", 181011 },	-- Magister Duskwither's Journal
+					qi = 21783,	-- Magister Duskwither's Journal
 					coord = { 69.2, 52.1, EVERSONG_WOODS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(8, 8, 1),

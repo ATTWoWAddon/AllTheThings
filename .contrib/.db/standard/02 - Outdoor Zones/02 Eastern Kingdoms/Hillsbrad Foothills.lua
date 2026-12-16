@@ -2120,10 +2120,8 @@ Click Leave vehicle and repeat steps 3-8"]],
 			}),
 			q(1067, {	-- Return to Thunder Bluff
 				sourceQuest = 1066,	-- Blood of Innocents
-				qgs = {
-					2216,	-- Apothecary Lydon
-					5588,	-- Lydon's Toxin
-				},
+				qg = 2216,	-- Apothecary Lydon
+				qi = 5588,	-- Lydon's Toxin
 				coord = { 61.4, 19.2, HILLSBRAD_FOOTHILLS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { THUNDER_BLUFF },
