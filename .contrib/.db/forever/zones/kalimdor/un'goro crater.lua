@@ -165,11 +165,9 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 			}),
 			q(4148, {	-- Bloodpetal Zapper
 				sourceQuest = 4146,	-- Zapper Fuel
-				providers = {
-					{ "n",   9118 },	-- Larion
-					{ "i",  11315 },	-- Bloodpetal Sprout
-					{ "o", 164958 },	-- Bloodpetal Sprout
-				},
+				qg = 9118,	-- Larion
+				provider = { "o", 164958 },	-- Bloodpetal Sprout
+				qi = 11315,	-- Bloodpetal Sprout (PQI!)
 				coord = { 45.6, 8.6, MAP.UNGORO_CRATER },
 				races = HORDE_ONLY,
 				lvl = 47,
@@ -350,10 +348,8 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 			}),
 			q(3845, {	-- It's a Secret to Everybody (2/3)
 				sourceQuest = 3844,	-- It's a Secret to Everybody (1/3)
-				providers = {
-					{ "i",  11107 },	-- A Small Pack
-					{ "o", 161504 },	-- A Small Pack
-				},
+				provider = { "o", 161504 },	-- A Small Pack
+				qs = 11107,	-- A Small Pack (QS!)
 				coord = { 63.1, 68.5, MAP.UNGORO_CRATER },
 				lvl = 47,
 				groups = {
@@ -711,11 +707,9 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 				lvl = 47,
 				groups = {
 					q(4041, {	-- The Videre Elixir
-						providers = {
-							{ "n",   7775 },	-- Gregan Brewspewer
-							{ "i",  11242 },	-- Evoroot
-							{ "o", 164798 },	-- Evoroot
-						},
+						qg = 7775,	-- Gregan Brewspewer
+						provider = { "o", 164798 },	-- Evoroot
+						qi = 11242,	-- Evoroot (PQI!)
 						coords = {
 							{ 45.1, 25.6, MAP.FERALAS },
 							{ 44.0, 11.0, MAP.FERALAS },

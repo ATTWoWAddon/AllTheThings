@@ -132,90 +132,72 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(4723, {	-- Beached Sea Creature (1/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 175233 },	-- Beached Sea Creature
-					{ "i",  12242 },	-- Sea Creature Bones
-				},
+				provider = { "o", 175233 },	-- Beached Sea Creature
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 				coord = { 42.0, 31.6, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 11,
 			}),
 			q(4728, {	-- Beached Sea Creature (2/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 175226 },	-- Beached Sea Creature
-					{ "i",  12242 },	-- Sea Creature Bones
-				},
+				provider = { "o", 175226 },	-- Beached Sea Creature
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 				coord = { 36.0, 70.8, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
 			}),
 			q(4730, {	-- Beached Sea Creature (3/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 175227 },	-- Beached Sea Creature
-					{ "i",  12242 },	-- Sea Creature Bones
-				},
+				provider = { "o", 175227 },	-- Beached Sea Creature
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 				coord = { 32.7, 80.9, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
 			}),
 			q(4733, {	-- Beached Sea Creature (4/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 175230 },	-- Beached Sea Creature
-					{ "i",  12242 },	-- Sea Creature Bones
-				},
+				provider = { "o", 175230 },	-- Beached Sea Creature
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 				coord = { 31.2, 87.4, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 13,
 			}),
 			q(4722, {	-- Beached Sea Turtle (1/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176190 },	-- Beached Sea Turtle
-					{ "i",  12289 },	-- Sea Turtle Remains
-				},
+				provider = { "o", 176190 },	-- Beached Sea Turtle
+				qi = 12289,	-- Sea Turtle Remains (PQI!)
 				coord = { 37.2, 62.2, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 11,
 			}),
 			q(4725, {	-- Beached Sea Turtle (2/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176197 },	-- Beached Sea Turtle
-					{ "i",  12292 },	-- Strangely Marked Box
-				},
+				provider = { "o", 176197 },	-- Beached Sea Turtle
+				qi = 12292,	-- Strangely Marked Box (PQI!)
 				coord = { 44.2, 20.7, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
 			}),
 			q(4727, {	-- Beached Sea Turtle (3/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176196 },	-- Beached Sea Turtle
-					{ "i",  12289 },	-- Sea Turtle Remains
-				},
+				provider = { "o", 176196 },	-- Beached Sea Turtle
+				qi = 12289,	-- Sea Turtle Remains (PQI!)
 				coord = { 53.1, 18.1, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
 			}),
 			q(4731, {	-- Beached Sea Turtle (4/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176198 },	-- Beached Sea Turtle
-					{ "i",  12292 },	-- Strangely Marked Box
-				},
+				provider = { "o", 176198 },	-- Beached Sea Turtle
+				qi = 12292,	-- Strangely Marked Box (PQI!)
 				coord = { 31.7, 83.7, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 13,
 			}),
 			q(4732, {	-- Beached Sea Turtle (5/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176191 },	-- Beached Sea Turtle
-					{ "i",  12289 },	-- Sea Turtle Remains
-				},
+				provider = { "o", 176191 },	-- Beached Sea Turtle
+				qi = 12289,	-- Sea Turtle Remains (PQI!)
 				coord = { 31.2, 85.6, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 13,
@@ -632,10 +614,8 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(950, {	-- Return to Onu
 				sourceQuest = 949,	-- The Twilight Camp
-				providers = {
-					{ "o", 12666 },	-- Twilight Tome
-					{ "i", 5272 },	-- Insane Scribbles
-				},
+				provider = { "o", 12666 },	-- Twilight Tome
+				qi = 5272,	-- Insane Scribbles (PQI!)
 				coord = { 38.7, 86.1, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
@@ -785,17 +765,15 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(944, {	-- The Master's Glaive
 				sourceQuest = 948,	-- Onu
-				providers = {
-					{ "n", 3616 },	-- Onu
-					{ "i", 5251 },	-- Phial of Scrying
-					{ "o", 10076 },	-- Scrying Bowl
-				},
+				qg = 3616,	-- Onu
+				provider = { "o", 10076 },	-- Scrying Bowl
+				qi = 5251,	-- Phial of Scrying (PQI!)
 				coord = { 43.5, 76.3, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
 			}),
 			q(968, {	-- The Powers Below
-				provider = { "i", 5352 },	-- Book: The Powers Below
+				qs = 5352,	-- Book: The Powers Below (QS!)
 				maps = { IRONFORGE },
 				races = ALLIANCE_ONLY,
 				lvl = 10,
@@ -880,10 +858,8 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(949, {	-- The Twilight Camp
 				sourceQuest = 944,	-- The Master's Glaive
-				providers = {
-					{ "i", 5251 },	-- Phial of Scrying
-					{ "o", 10076 },	-- Scrying Bowl
-				},
+				provider = { "o", 10076 },	-- Scrying Bowl
+				qs = 5251,	-- Phial of Scrying (QS!)
 				coord = { 38.6, 86.2, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 12,

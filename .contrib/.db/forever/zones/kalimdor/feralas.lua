@@ -298,10 +298,8 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 			}),
 			q(4127, {	-- Boat Wreckage
 				sourceQuest = 4125,	-- The Missing Courier (2)
-				providers = {
-					{ "o", 164909 },	-- Wrecked Row Boat
-					{ "i", 11462 },	-- Discarded Knife
-				},
+				provider = { "o", 164909 },	-- Wrecked Row Boat
+				qi = 11462,	-- Discarded Knife (PQI!)
 				coord = { 45.4, 65.0, MAP.FERALAS },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
@@ -852,10 +850,8 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 			}),
 			q(2903, {	-- The Battle Plans
 				sourceQuest = 2902,	-- Woodpaw Investigation
-				providers = {
-					{ "o", 142195 },	-- Woodpaw Battle Map
-					{ "i",   9266 },	-- Woodpaw Battle Plans
-				},
+				provider = { "o", 142195 },	-- Woodpaw Battle Map
+				qi = 9266,	-- Woodpaw Battle Plans (PQI!)
 				coord = { 71.6, 55.9, MAP.FERALAS },
 				races = HORDE_ONLY,
 				lvl = 39,
@@ -971,10 +967,10 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 			}),
 			q(2942, {	-- The Morrow Stone
 				sourceQuest = 2879,	-- The Stave of Equinex
-				providers = {
-					{ "o", 144063 },	-- Equinex Monolith
-					{ "i", 9306 },	-- Stave of Equinex
-					{ "i", 9307 },	-- A Sparkling Stone
+				provider = { "o", 144063 },	-- Equinex Monolith
+				qis = {
+					9306,	-- Stave of Equinex
+					9307,	-- A Sparkling Stone
 				},
 				coord = { 38.9, 13.2, MAP.FERALAS },
 				races = ALLIANCE_ONLY,
@@ -1111,10 +1107,8 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 			}),
 			q(4135, {	-- The Writhing Deep
 				sourceQuest = 4131,	-- The Woodpaw Gnolls
-				providers = {
-					{ "o", 164953 },	-- Large Leather Backpacks
-					{ "i", 11463 },	-- Undelivered Parcel
-				},
+				provider = { "o", 164953 },	-- Large Leather Backpacks
+				qi = 11463,	-- Undelivered Parcel (PQI!)
 				coord = { 73.3, 56.3, MAP.FERALAS },
 				races = ALLIANCE_ONLY,
 				lvl = 40,

@@ -474,11 +474,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 			}),
 			q(7643, {	-- Ancient Equine Spirit
 				sourceQuest = 7642,	-- Collection of Goods
-				providers = {
-					{ "n", 928 },	-- Lord Grayson Shadowbreaker <Paladin Trainer>
-					{ "i", 18753 },	-- Arcanite Barding
-					{ "n", 14566 },	-- Ancient Equine Spirit
+				qgs = {
+					928,	-- Lord Grayson Shadowbreaker <Paladin Trainer>
+					14566,	-- Ancient Equine Spirit
 				},
+				qi = 18753,	-- Arcanite Barding (PQI!)
 				coord = { 48.6, 50.0, MAP.STORMWIND_CITY },
 				maps = { MAP.DIRE_MAUL, MAP.HILLSBRAD_FOOTHILLS },
 				classes = { PALADIN },
@@ -575,11 +575,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 			}),
 			q(7644, {	-- Blessed Arcanite Barding
 				sourceQuest = 7643,	-- Ancient Equine Spirit
-				providers = {
-					{ "n", 14566 },	-- Ancient Equine Spirit
-					{ "i", 18792 },	-- Blessed Arcanite Barding
-					{ "n", 928 },	-- Lord Grayson Shadowbreaker <Paladin Trainer>
+				qgs = {
+					14566,	-- Ancient Equine Spirit
+					928,	-- Lord Grayson Shadowbreaker <Paladin Trainer>
 				},
+				qi = 18792,	-- Blessed Arcanite Barding (PQI!)
 				coord = { 48.6, 50.0, MAP.STORMWIND_CITY },
 				maps = { MAP.DIRE_MAUL },
 				classes = { PALADIN },

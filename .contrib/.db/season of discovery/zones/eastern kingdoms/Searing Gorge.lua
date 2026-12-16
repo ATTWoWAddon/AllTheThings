@@ -482,10 +482,8 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 			}),
 			q(3372, {	-- Release Them
 				sourceQuest = 3371,	-- Dwarven Justice
-				providers = {
-					{ "o", 148498 },	-- Altar of Suntara
-					{ "n",   8417 },	-- Dying Archaeologist
-				},
+				qg = 8417,	-- Dying Archaeologist
+				provider = { "o", 148498 },	-- Altar of Suntara
 				coord = { 41.2, 25.6, SEARING_GORGE },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
@@ -646,10 +644,8 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 			q(3368, {	-- Suntara Stones (2/2)
 				description = "The Singed Letter will be on the ground after you finish escorting Dorius Stonetender.",
 				sourceQuest = 3367,	-- Suntara Stones (1/2)
-				providers = {
-					{ "i",  10443 },	-- Singed Letter
-					{ "o", 175704 },	-- Singed Letter
-				},
+				provider = { "o", 175704 },	-- Singed Letter
+				qs = 10443,	-- Singed Letter (QS!)
 				coord = { 74.5, 19.3, SEARING_GORGE },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
@@ -708,10 +704,8 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				lvl = 40,
 			}),
 			q(4451, {	-- The Key to Freedom
-				providers = {
-					{ "i", 11818 },	-- Grimesilt Outhouse Key
-					{ "o", 173265 },	-- Wooden Outhouse
-				},
+				provider = { "o", 173265 },	-- Wooden Outhouse
+				qs = 11818,	-- Grimesilt Outhouse Key (QS!)
 				coord = { 65.6, 62.5, SEARING_GORGE },
 				lvl = 43,
 			}),
@@ -723,11 +717,9 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 			}),
 			q(3454, {	-- The Torch of Retribution (2/2)
 				sourceQuest = 3453,	-- The Torch of Retribution (1/2)
-				providers = {
-					{ "n",   8479 },	-- Velarok Windblade
-					{ "o", 149047 },	-- Torch of Retribution
-					{ "i",  10515 },	-- Torch of Retribution
-				},
+				qg = 8479,	-- Velarok Windblade
+				provider = { "o", 149047 },	-- Torch of Retribution
+				qi = 10515,	-- Torch of Retribution (PQI!)
 				coord = { 39.1, 39.0, SEARING_GORGE },
 				lvl = 40,
 			}),
@@ -767,10 +759,8 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 			}),
 			q(3481, {	-- Trinkets...
 				sourceQuest = 3463,	-- Set Them Ablaze!
-				providers = {
-					{ "o", 149502 },	-- Hoard of the Black Dragonflight
-					{ "i",  10569 },	-- Hoard of the Black Dragonflight
-				},
+				provider = { "o", 149502 },	-- Hoard of the Black Dragonflight
+				qi = 10569,	-- Hoard of the Black Dragonflight (PQI!)
 				coord = { 39.0, 38.9, SEARING_GORGE },
 				lvl = 40,
 				groups = {

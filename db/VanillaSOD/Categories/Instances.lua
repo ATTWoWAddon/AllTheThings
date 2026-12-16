@@ -2087,7 +2087,7 @@ q(85485,{coords={
 i(231794,{b=1,c={9},coords={
 [1423]={{59,67}}},cost={{"i",231793,1},{"i",231797,1}},crs={232875},description="Use Drail Soul on the Voidwalker once you've used a Major Spellstone, Shadow Ward, and then Sacrifice to summon it.",q=4})}}),
 q(85112,{coords={
-[1413]={{49.2,57.2}}},providers={{"n",6247}},qss={231722}}),
+[1413]={{49.2,57.2}}},qgs={6247},qss={231722}}),
 q(85506,{coords={
 [1423]={{81.2,59}}},maps={1440},qgs={232802},sourceQuests={85505},g={
 qo(1,{coords={
@@ -6589,7 +6589,7 @@ q(79099,{coords={
 [1439]={{36.8,43.6}}},description="PROTIP: Completing this quest gives you a portal to BFD!",lvl=25,qgs={214876},r=2,g={
 qo(1,{crs={202699},providers={{"i",211818}}})}}),
 q(78920,{coords={
-[1440]={{11.6,34.2}}},lvl=25,providers={{"n",12736}},qss={211454},r=1,g={
+[1440]={{11.6,34.2}}},lvl=25,qgs={12736},qss={211454},r=1,g={
 s(163139,16886,{b=1,f=25,q=3}),
 s(163140,16887,{b=1,f=1,q=3})}}),
 q(78921,{lvl=25,maps={1457},qgs={4787},r=2,g={
@@ -6612,12 +6612,12 @@ s(194141,211464,{b=1,f=3,q=3})}}),
 q(3765,{coords={
 [1453]={{21.6,55.6}}},isBreadcrumb=1,lvl=20,maps={1439},nextQuests={1275,78926},qgs={4984},r=2}),
 q(78916,{coords={
-[1457]={{56,24.5}}},lvl=25,providers={{"n",215367}},qss={209693},r=2,g={
+[1457]={{56,24.5}}},lvl=25,qgs={215367},qss={209693},r=2,g={
 i(211451,{b=1,f=53,lvl=25,q=3,sourceQuests={78916,78917}}),
 i(211449,{b=1,f=53,lvl=25,q=3,sourceQuests={78916,78917}}),
 i(211450,{b=1,f=53,lvl=25,q=3,sourceQuests={78916,78917}})}}),
 q(78917,{coords={
-[1456]={{70.8,33.8}}},lvl=25,providers={{"n",9087}},qss={211452},r=1,g={
+[1456]={{70.8,33.8}}},lvl=25,qgs={9087},qss={211452},r=1,g={
 i(211451,{b=1,f=53,lvl=25,q=3,sourceQuests={78916,78917}}),
 i(211449,{b=1,f=53,lvl=25,q=3,sourceQuests={78916,78917}}),
 i(211450,{b=1,f=53,lvl=25,q=3,sourceQuests={78916,78917}})}}),
@@ -7942,9 +7942,9 @@ q(5526,{coords={
 qo(1,{cost={{"i",18501,1},{"i",18539,1}},providers={{"i",18540}}}),
 s(163602,18535,{b=1,f=8,q=3}),
 s(163603,18536,{b=1,f=1,q=3})}}),
-q(84550,{awp=11503,c={1},lvl=54,maps={236,237,238},providers={{"n",14383}},qss={228692},g={
+q(84550,{awp=11503,c={1},lvl=54,maps={236,237,238},qgs={14383},qss={228692},g={
 i(228465,{b=1,c={1},f=53,q=3})}}),
-q(7499,{c={1},lvl=54,maps={236,237,238},providers={{"n",14383}},qss={18357},rwp=11503,u=2,g={
+q(7499,{c={1},lvl=54,maps={236,237,238},qgs={14383},qss={18357},rwp=11503,u=2,g={
 i(18466,{b=1,c={1},f=53,q=3,u=2})}}),
 q(7631,{c={9},coords={
 [1428]={{12.6,31.6}}},lvl=60,maps={236,237,238},qgs={14436},qis={18818},sourceQuests={7629},g={
@@ -7968,15 +7968,15 @@ q(7494,{coords={
 [1457]={{39,63.6}}},isBreadcrumb=1,lvl=54,maps={1444},nextQuests={7488},qgs={2198,10877,10878},r=2}),
 q(5525,{cost={{"i",18250,1}},description="Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",lvl=54,maps={235},qgs={14338}}),
 q(7429,{cost={{"i",18250,1}},description="Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",lvl=54,maps={235},maxReputation={169,42000},qgs={14338},repeatable=1,sourceQuests={5525}}),
-q(7505,{c={7},lvl=54,maps={236,237,238},providers={{"n",14381}},qss={18363},r=1,g={
+q(7505,{c={7},lvl=54,maps={236,237,238},qgs={14381},qss={18363},r=1,g={
 i(18471,{b=1,c={7},f=53,q=3})}}),
-q(84548,{awp=11503,c={4},lvl=54,maps={236,237,238},providers={{"n",14383}},qss={228691},g={
+q(84548,{awp=11503,c={4},lvl=54,maps={236,237,238},qgs={14383},qss={228691},g={
 i(228464,{b=1,c={4},f=53,q=3})}}),
-q(7498,{c={4},lvl=54,maps={236,237,238},providers={{"n",14383}},qss={18356},rwp=11503,u=2,g={
+q(7498,{c={4},lvl=54,maps={236,237,238},qgs={14383},qss={18356},rwp=11503,u=2,g={
 i(18465,{b=1,c={4},f=53,q=3,u=2})}}),
-q(7502,{c={9},lvl=54,maps={236,237,238},providers={{"n",14382}},qss={18360},g={
+q(7502,{c={9},lvl=54,maps={236,237,238},qgs={14382},qss={18360},g={
 i(18467,{b=1,c={9},f=53,q=3})}}),
-q(7504,{c={5},lvl=54,maps={236,237,238},providers={{"n",14381}},qss={18362},g={
+q(7504,{c={5},lvl=54,maps={236,237,238},qgs={14381},qss={18362},g={
 i(18469,{b=1,c={5},f=53,q=3})}}),
 q(7488,{coords={
 [1444]={{30.4,46.2}}},lvl=54,maps={239},qgs={7877},r=2,sourceQuests={7494},g={
@@ -7997,11 +7997,11 @@ q(7441,{coords={
 qo(1,{providers={{"i",18261}}}),
 s(163520,18410,{b=1,f=26,q=2}),
 s(163521,18411,{b=1,f=5,loc=47,q=2})}}),
-q(84549,{awp=11503,c={8},lvl=54,maps={236,237,238},providers={{"n",14383}},qss={228693},g={
+q(84549,{awp=11503,c={8},lvl=54,maps={236,237,238},qgs={14383},qss={228693},g={
 i(228466,{b=1,c={8},f=53,q=3})}}),
-q(7500,{c={8},lvl=54,maps={236,237,238},providers={{"n",14383}},qss={18358},rwp=11503,u=2,g={
+q(7500,{c={8},lvl=54,maps={236,237,238},qgs={14383},qss={18358},rwp=11503,u=2,g={
 i(18468,{b=1,c={8},f=53,q=3,u=2})}}),
-q(7506,{c={11},lvl=54,maps={236,237,238},providers={{"n",14381}},qss={18364},g={
+q(7506,{c={11},lvl=54,maps={236,237,238},qgs={14381},qss={18364},g={
 i(18470,{b=1,c={11},f=53,q=3})}}),
 q(5518,{cost={{"i",18240,1},{"i",14341,2},{"i",8170,8},{"i",14048,4}},lvl=56,maps={235},qgs={14338},g={
 r(22813,{learnedAt=285,requireSkill=197}),
@@ -8009,11 +8009,11 @@ r(22815,{learnedAt=285,requireSkill=165}),
 i(18258,{description="Before using this, clear the trash before Captain Kromcrush. Tell your group to stay back while you talk to Kromcrush with this disguise on. If they aggro him, your group will fail the Tribute Run.",f=55,lvl=55,q=2})}}),
 q(5519,{cost={{"i",18240,1},{"i",14341,2},{"i",8170,8},{"i",14048,4}},lvl=56,maps={235},maxReputation={169,42000},qgs={14338},repeatable=1,sourceQuests={5518},sym={{"select","itemID",18258}}}),
 q(5528,{description="With Stomper Kreeg left alive, kill |cFFFFD700King Gordok|r to become king, and then return to the courtyard.\n\nHe sells these items after you have completed the quest and if you are Friendly with him.",lvl=56,maps={235},qgs={14322},sym={{"select","itemID",18269,18284}}}),
-q(7503,{c={3},lvl=54,maps={236,237,238},providers={{"n",14382}},qss={18361},g={
+q(7503,{c={3},lvl=54,maps={236,237,238},qgs={14382},qss={18361},g={
 i(18473,{b=1,c={3},f=53,q=3})}}),
-q(84551,{awp=11503,c={2},lvl=54,maps={236,237,238},providers={{"n",14382}},qss={228690},g={
+q(84551,{awp=11503,c={2},lvl=54,maps={236,237,238},qgs={14382},qss={228690},g={
 i(228467,{b=1,c={2},f=53,q=3})}}),
-q(7501,{c={2},lvl=54,maps={236,237,238},providers={{"n",14382}},qss={18359},rwp=11503,u=2,g={
+q(7501,{c={2},lvl=54,maps={236,237,238},qgs={14382},qss={18359},rwp=11503,u=2,g={
 i(18472,{b=1,c={2},f=53,q=3,u=2})}}),
 q(7461,{lvl=56,maps={236,237,238},qgs={14358},g={
 qo(1,{providers={{"n",11496}}}),
@@ -8546,7 +8546,7 @@ q(79705,{cost={{"i",213735,1},{"i",216634,3},{"i",11135,5},{"i",3860,10}},lvl=40
 q(80137,{coords={
 [1455]={{70.4,49.4}}},lvl=40,qgs={7944},r=2,sourceQuests={80138},g={
 qo(1,{providers={{"i",9277}}})}}),
-q(79981,{lvl=40,maps={1444},providers={{"n",218237}},qss={213736}}),
+q(79981,{lvl=40,maps={1444},qgs={218237},qss={213736}}),
 q(80180,{coords={
 [1455]={{69.2,49.2}}},lvl=40,qgs={7937},r=2,g={
 qo(1,{providers={{"n",218537}}}),
@@ -8554,13 +8554,13 @@ s(198603,216675,{b=1,f=4,loc=42,q=3}),
 s(198604,216676,{b=1,f=5,loc=46,q=3}),
 s(198605,216678,{b=1,f=6,loc=46,q=3})}}),
 q(80324,{coords={
-[1455]={{69,49}}},lvl=40,providers={{"n",7937}},qss={217350},r=2,g={
+[1455]={{69,49}}},lvl=40,qgs={7937},qss={217350},r=2,g={
 i(213344,{b=1,f=51,lvl=40,q=4}),
 i(213343,{b=1,f=51,lvl=40,q=4}),
 i(213346,{b=1,f=51,lvl=40,q=4}),
 i(213345,{b=1,f=51,lvl=40,q=4})}}),
 q(80325,{coords={
-[1454]={{75.8,25.2}}},lvl=40,providers={{"n",3412}},qss={217351},r=1,g={
+[1454]={{75.8,25.2}}},lvl=40,qgs={3412},qss={217351},r=1,g={
 i(213344,{b=1,f=51,lvl=40,q=4}),
 i(213343,{b=1,f=51,lvl=40,q=4}),
 i(213346,{b=1,f=51,lvl=40,q=4}),
@@ -10263,7 +10263,7 @@ s(158307,6087,{b=1,f=6,loc=46,q=3}),
 s(156584,2042,{b=1,f=28,q=3}),
 s(156583,2041,{b=1,f=5,loc=42,q=3})}}),
 q(373,{coords={
-[1453]={{49,30.2}}},description="Drops from VanCleef. Deliver it to Baros Alexston in Stormwind City.",lvl=16,providers={{"n",1646}},qss={2874},r=2}),
+[1453]={{49,30.2}}},description="Drops from VanCleef. Deliver it to Baros Alexston in Stormwind City.",lvl=16,qgs={1646},qss={2874},r=2}),
 q(2040,{coords={
 [1453]={{55.5,12.5}}},lvl=15,qgs={6579},r=2,sourceQuests={2041},g={
 qo(1,{providers={{"i",7365}}}),
@@ -10558,14 +10558,14 @@ s(164960,22458,{b=1,f=28,q=3}),
 s(164878,22272,{b=1,f=5,loc=42,q=3}),
 s(164880,22274,{b=1,f=5,loc=42,q=3})}}),
 q(82081,{coords={
-[1434]={{15,15.2}}},lvl=50,providers={{"n",14875}},qss={221346},r=2,g={
+[1434]={{15,15.2}}},lvl=50,qgs={14875},qss={221346},r=2,g={
 i(220626,{b=1,f=52,lvl=50,q=4}),
 i(220629,{b=1,f=52,lvl=50,q=4}),
 i(220628,{b=1,f=52,lvl=50,q=4}),
 i(220630,{b=1,f=52,lvl=50,q=4}),
 i(220627,{b=1,f=52,lvl=50,q=4})}}),
 q(82083,{coords={
-[1434]={{15,15.2}}},lvl=50,providers={{"n",14875}},qss={221363},r=1,g={
+[1434]={{15,15.2}}},lvl=50,qgs={14875},qss={221363},r=1,g={
 i(220626,{b=1,f=52,lvl=50,q=4}),
 i(220629,{b=1,f=52,lvl=50,q=4}),
 i(220628,{b=1,f=52,lvl=50,q=4}),

@@ -487,10 +487,8 @@ maproot(KALIMDOR, ASHENVALE, {
 			}),
 			q(824, {	-- Je'neu of the Earthen Ring
 				sourceQuest = 1918,	-- The Befouled Element
-				providers = {
-					{ "n", 12737 },	-- Mastok Wrilehiss
-					{ "i", 16408 },	-- Befouled Water Globe
-				},
+				qg = 12737,	-- Mastok Wrilehiss
+				qi = 16408,	-- Befouled Water Globe (PQI!)
 				coords = {
 					{ 73.6, 60.0, ASHENVALE },
 				},
@@ -884,7 +882,7 @@ maproot(KALIMDOR, ASHENVALE, {
 			}),
 			q(24, {		-- Shadumbra's Head
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
-				provider = { "i", 16304 },	-- Shadumbra's Head
+				qs = 16304,	-- Shadumbra's Head (QS!)
 				coords = {
 					{ 59.8, 54.6, ASHENVALE },
 				},
@@ -894,7 +892,7 @@ maproot(KALIMDOR, ASHENVALE, {
 			}),
 			q(2, {		-- Sharptalon's Claw
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
-				provider = { "i", 16305 },	-- Sharptalon's Claw
+				qs = 16305,	-- Sharptalon's Claw (QS!)
 				coords = {
 					{ 75.8, 69.6, ASHENVALE },
 				},
@@ -996,7 +994,7 @@ maproot(KALIMDOR, ASHENVALE, {
 			}),
 			q(1918, {	-- The Befouled Element
 				sourceQuest = 25,	-- Stonetalon Standstill / Simmer Down Now [CATA]
-				provider = { "i", 16408 },	-- Befouled Water Globe
+				qs = 16408,	-- Befouled Water Globe (QS!)
 				coord = { 50.8, 71.6, ASHENVALE },
 				races = HORDE_ONLY,
 				cr = 12759,	-- Tideress
@@ -1169,10 +1167,8 @@ maproot(KALIMDOR, ASHENVALE, {
 				lvl = 17,
 				groups = {
 					q(6546, {	-- Warsong Outrider Update
-						providers = {
-							{ "n", 12864 },	-- Warsong Outrider
-							{ "i", 16746 },	-- Warsong Report
-						},
+						qg = 12864,	-- Warsong Outrider
+						qi = 16746,	-- Warsong Report (PQI!)
 						coord = { 83.6, 51.4, ASHENVALE },
 						repeatable = true,
 						groups = {
@@ -1258,7 +1254,7 @@ maproot(KALIMDOR, ASHENVALE, {
 			}),
 			q(23, {		-- Ursangous's Paw
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
-				provider = { "i", 16303 },	-- Ursangous's Paw
+				qs = 16303,	-- Ursangous's Paw (QS!)
 				coords = {
 					{ 41.6, 66.6, ASHENVALE },
 				},

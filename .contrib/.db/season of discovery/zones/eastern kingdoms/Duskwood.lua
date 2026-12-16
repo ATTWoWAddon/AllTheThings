@@ -46,11 +46,9 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 		n(QUESTS, {
 			q(231, {	-- A Daughter's Love
 				sourceQuest = 229,	-- The Daughter Who Lived
-				providers = {
-					{ "n", 576 },	-- Watcher Ladimore
-					{ "i", 2162 },	-- Sarah's Ring
-					{ "o", 61 },	-- A Weathered Grave
-				},
+				qg = 576,	-- Watcher Ladimore
+				provider = { "o", 61 },	-- A Weathered Grave
+				qi = 2162,	-- Sarah's Ring (PQI!)
 				coord = { 73.6, 46.8, DUSKWOOD },
 				races = ALLIANCE_ONLY,
 				lvl = 28,
@@ -59,7 +57,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				},
 			}),
 			q(337, {	-- An Old History Book
-				provider = { "i", 2794 },	-- An Old History Book
+				qs = 2794,	-- An Old History Book (QS!)
 				maps = { STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 20,
@@ -490,10 +488,8 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 			}),
 			q(230, {	-- Sven's Camp
 				sourceQuest = 95,	-- Sven's Revenge
-				providers = {
-					{ "o", 59 },	-- Mound of loose dirt
-					{ "i", 2161 },	-- Book from Sven's Farm
-				},
+				provider = { "o", 59 },	-- Mound of loose dirt
+				qi = 2161,	-- Book from Sven's Farm (PQI!)
 				coord = { 49.9, 77.7, DUSKWOOD },
 				races = ALLIANCE_ONLY,
 				lvl = 20,
@@ -549,10 +545,8 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 			}),
 			q(68, {	-- The Legend of Stalvan (3/13)
 				sourceQuest = 67,	-- The Legend of Stalvan (2/13)
-				providers = {
-					{ "o", 3643 },	-- Old Footlocker
-					{ "i", 889 },	-- A Dusty Unsent Letter
-				},
+				provider = { "o", 3643 },	-- Old Footlocker
+				qi = 889,	-- A Dusty Unsent Letter (PQI!)
 				coord = { 41.5, 66.7, WESTFALL },
 				races = ALLIANCE_ONLY,
 				lvl = 22,
@@ -590,10 +584,8 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 			}),
 			q(74, {	-- The Legend of Stalvan (7/13)
 				sourceQuest = 72,	-- The Legend of Stalvan (6/13)
-				providers = {
-					{ "o", 1561 },	-- Sealed Crate
-					{ "i", 916 },	-- A Torn Journal Page
-				},
+				provider = { "o", 1561 },	-- Sealed Crate
+				qi = 916,	-- A Torn Journal Page (PQI!)
 				coord = { 29.6, 61.9, STORMWIND_CITY },
 				maps = { ELWYNN_FOREST },
 				races = ALLIANCE_ONLY,

@@ -100,10 +100,8 @@ instanceroot(232, {	-- Maraudon
 			}),
 			q(7066, {	-- Seed of Life
 				description = "This quest becomes available after you defeat Princess Theradras.",
-				providers = {
-					{ "n", 12238 },	-- Zaetar's Spirit
-					{ "i", 17760 },	-- Seed of Life
-				},
+				qg = 12238,	-- Zaetar's Spirit
+				qi = 17760,	-- Seed of Life (PQI!)
 				maps = { MAP.MOONGLADE },
 				lvl = 39,
 			}),
@@ -130,10 +128,8 @@ instanceroot(232, {	-- Maraudon
 				},
 			},
 			q(7067, {	-- The Pariah's Instructions
-				providers = {
-					{ "n", 13717 },	-- Centaur Pariah
-					{ "i", 17781 },	-- The Pariah's Instructions
-				},
+				qg = 13717,	-- Centaur Pariah
+				qi = 17781,	-- The Pariah's Instructions (PQI!)
 				coords = {	-- He patrols between these spots
 					{ 44.5, 85.9, MAP.DESOLACE },
 					{ 50.5, 86.7, MAP.DESOLACE },

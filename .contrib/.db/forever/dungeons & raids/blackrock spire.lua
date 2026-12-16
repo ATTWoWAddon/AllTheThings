@@ -52,10 +52,8 @@ instanceroot(229, {	-- Blackrock Spire
 		n(QUESTS, {
 			q(6601, {	-- Ascension...
 				sourceQuest = 6585,	-- The Test of Skulls, Axtroz
-				providers = {
-					{ "n", 10321 },	-- Emberstrife
-					{ "i", 16888 },	-- Dull Drakefire Amulet
-				},
+				qg = 10321,	-- Emberstrife
+				qi = 16888,	-- Dull Drakefire Amulet (PQI!)
 				coord = { 56.8, 87.4, MAP.DUSTWALLOW_MARSH },
 				maps = { MAP.DESOLACE },
 				races = HORDE_ONLY,
@@ -79,10 +77,8 @@ instanceroot(229, {	-- Blackrock Spire
 			},
 			q(4983, {	-- Bijou's Reconnaissance Report
 				sourceQuest = 4982,	-- Bijou's Belongings (H)
-				providers = {
-					{ "n", 10257 },	-- Bijou
-					{ "i", 12652 },	-- Bijou's Reconnaissance Report
-				},
+				qg = 10257,	-- Bijou
+				qi = 12652,	-- Bijou's Reconnaissance Report (PQI!)
 				maps = { MAP.BADLANDS },
 				races = HORDE_ONLY,
 				lvl = 55,
@@ -218,10 +214,8 @@ instanceroot(229, {	-- Blackrock Spire
 			}),
 			q(4765, {	-- Delivery to Ridgewell
 				sourceQuest = 4764,	-- Doomrigger's Clasp
-				providers = {
-					{ "n", 9565 },	-- Mayara Brightwing
-					{ "i", 12437 },	-- Ridgewell's Crate
-				},
+				qg = 9565,	-- Mayara Brightwing
+				qi = 12437,	-- Ridgewell's Crate (PQI!)
 				coord = { 84.8, 69.0, MAP.BURNING_STEPPES },
 				races = ALLIANCE_ONLY,
 				lvl = 57,
@@ -314,10 +308,8 @@ instanceroot(229, {	-- Blackrock Spire
 			}),
 			q(6570, {	-- Emberstrife
 				sourceQuest = 6569,	-- Oculus Illusions
-				providers = {
-					{ "n", 11872 },	-- Myranda the Hag
-					{ "i", 16787 },	-- Amulet of Draconic Subversion
-				},
+				qg = 11872,	-- Myranda the Hag
+				qi = 16787,	-- Amulet of Draconic Subversion (PQI!)
 				coord = { 50.8, 77.8, MAP.WESTERN_PLAGUELANDS },
 				maps = { MAP.DUSTWALLOW_MARSH },
 				races = HORDE_ONLY,
@@ -472,10 +464,8 @@ instanceroot(229, {	-- Blackrock Spire
 			}),
 			q(5126, {	-- Lorax's Tale
 				description = "Have an Unforged Rune Covered Breastplate in your bags to make his dialog available.",
-				providers = {
-					{ "n", 10918 },	-- Lorax
-					{ "i", 12806 },	-- Unforged Rune Covered Breastplate
-				},
+				qg = 10918,	-- Lorax
+				qi = 12806,	-- Unforged Rune Covered Breastplate (PQI!)
 				coord = { 63.8, 73.8, MAP.WINTERSPRING },
 				requireSkill = BLACKSMITHING,
 				learnedAt = 275,
@@ -516,10 +506,8 @@ instanceroot(229, {	-- Blackrock Spire
 			}),
 			q(5002, {	-- Message to Maxwell
 				sourceQuest = 5001,	-- Bijou's Belongings (A)
-				providers = {
-					{ "n", 10257 },	-- Bijou
-					{ "i", 12770 },	-- Bijou's Information
-				},
+				qg = 10257,	-- Bijou
+				qi = 12770,	-- Bijou's Information (PQI!)
 				maps = { MAP.BURNING_STEPPES },
 				races = ALLIANCE_ONLY,
 				lvl = 55,
@@ -556,10 +544,8 @@ instanceroot(229, {	-- Blackrock Spire
 			}),
 			q(5047, {	-- Pip Quickwit, At Your Service!
 				description = "Kill The Beast in UBRS. Using Pip's Skinner and a 300 Skill Skinner, skin the boss and Pip Quickwit will appear. Everyone in the raid can pick up this quest at that time.",
-				providers = {
-					{ "n", 10776 },	-- Pip Quickwit
-					{ "i", 12710 },	-- Glowing Hunk of the Beast's Flesh
-				},
+				qg = 10776,	-- Pip Quickwit
+				qi = 12710,	-- Glowing Hunk of the Beast's Flesh (PQI!)
 				maps = { MAP.WINTERSPRING },
 				cr = 10430,	-- The Beast
 				lvl = 57
@@ -719,10 +705,8 @@ instanceroot(229, {	-- Blackrock Spire
 			}),
 			q(5160, {	-- The Matron Protectorate
 				description = "Speak with Awbee in UBRS to accept this quest. Most tanks skip the two mobs near Awbee, so you should mention it to them.",
-				providers = {
-					{ "n", 10740 },	-- Awbee
-					{ "i", 12923 },	-- Awbee's Scale
-				},
+				qg = 10740,	-- Awbee
+				qi = 12923,	-- Awbee's Scale (PQI!)
 				maps = { MAP.WINTERSPRING },
 				lvl = 57,
 			}),
@@ -806,10 +790,8 @@ instanceroot(229, {	-- Blackrock Spire
 			}),
 			q(6568, {	-- The Testament of Rexxar
 				sourceQuest = 6567,	-- The Champion of the Horde
-				providers = {
-					{ "n", 10182 },	-- Rexxar <Champion of the Horde>
-					{ "i", 16785 },	-- Rexxar's Testament/Rokaro's Letter
-				},
+				qg = 10182,	-- Rexxar <Champion of the Horde>
+				qi = 16785,	-- Rexxar's Testament/Rokaro's Letter (PQI!)
 				coords = {
 					{ 54.0, 3.2, MAP.DESOLACE },
 					{ 62.8, 22.6, MAP.DESOLACE },
@@ -833,10 +815,8 @@ instanceroot(229, {	-- Blackrock Spire
 				lvl = 57,
 			}),
 			q(4867, {	-- Urok Doomhowl
-				providers = {
-					{ "n", 10799 },	-- Warosh <The Cursed>
-					{ "i", 12730 },	-- Warosh's Scroll
-				},
+				qg = 10799,	-- Warosh <The Cursed>
+				qi = 12730,	-- Warosh's Scroll (PQI!)
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Warosh's Mojo

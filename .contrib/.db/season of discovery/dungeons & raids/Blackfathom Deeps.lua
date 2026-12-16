@@ -31,7 +31,7 @@ instanceroot(227, {	-- Blackfathom Deeps
 			q(6564, {	-- Allegiance to the Old Gods (1/2)
 				description = "For this to drop, you need to be on the Essence of Aku'Mai quest.",
 				sourceQuest = 6563,	-- The Essence of Aku'Mai [Pre-CATA]
-				provider = { "i", 16790 },	-- Damp Note
+				qs = 16790,	-- Damp Note (QS!)
 				races = HORDE_ONLY,
 				cr = 4802,	-- Blackfathom Tide Priestess
 				lvl = 17,
@@ -76,7 +76,7 @@ instanceroot(227, {	-- Blackfathom Deeps
 				},
 			}),
 			q(6922, {	-- Baron Aquanis
-				provider = { "i", 16782 },	-- Strange Water Globe
+				qs = 16782,	-- Strange Water Globe (QS!)
 				maps = { ASHENVALE },
 				races = HORDE_ONLY,
 				lvl = 21,
@@ -308,10 +308,8 @@ instanceroot(227, {	-- Blackfathom Deeps
 						},
 					}),
 					q(78920, {	-- Baron Aquanis (H)
-						providers = {
-							{ "i", 211454 },	-- Strange Water Globe
-							{ "n",  12736 },	-- Je'neu Sancrea <The Earthen Ring>
-						},
+						qg = 12736,	-- Je'neu Sancrea <The Earthen Ring>
+						qs = 211454,	-- Strange Water Globe (QS!)
 						coord = { 11.6, 34.2, ASHENVALE },
 						races = HORDE_ONLY,
 						lvl = 25,
@@ -405,10 +403,8 @@ instanceroot(227, {	-- Blackfathom Deeps
 						lvl = 20,
 					}),
 					q(78916, {	-- The Heart of the Void (A)
-						providers = {
-							{ "i", 209693 },	-- Perfect Blackfathom Pearl
-							{ "n", 215367 },	-- Dawnwatcher Selgorm <The Argent Dawn>
-						},
+						qg = 215367,	-- Dawnwatcher Selgorm <The Argent Dawn>
+						qs = 209693,	-- Perfect Blackfathom Pearl (QS!)
 						coord = { 56.0, 24.5, DARNASSUS },
 						races = ALLIANCE_ONLY,
 						lvl = 25,
@@ -419,10 +415,8 @@ instanceroot(227, {	-- Blackfathom Deeps
 						},
 					}),
 					q(78917, {	-- The Heart of the Void (H)
-						providers = {
-							{ "i", 211452 },	-- Perfect Blackfathom Pearl
-							{ "n",   9087 },	-- Bashana Runetotem
-						},
+						qg = 9087,	-- Bashana Runetotem
+						qs = 211452,	-- Perfect Blackfathom Pearl (QS!)
 						coord = { 70.8, 33.8, THUNDER_BLUFF },
 						races = HORDE_ONLY,
 						lvl = 25,

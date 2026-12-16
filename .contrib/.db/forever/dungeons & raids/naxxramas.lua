@@ -73,10 +73,8 @@ root(ROOTS.Instances, {
 							}),
 							q(9257, {	-- Atiesh, Greatstaff of the Guardian [Priest]
 								sourceQuest = 9251,	-- Atiesh, the Befouled Greatstaff
-								providers = {
-									{ "n", 15192 },	-- Anachronos
-									{ "i", 22737 },	-- Atiesh, Greatstaff of the Guardian
-								},
+								qg = 15192,	-- Anachronos
+								qi = 22737,	-- Atiesh, Greatstaff of the Guardian (PQI!)
 								maps = { MAP.STRATHOLME },
 								classes = { PRIEST },
 								groups = {
@@ -85,10 +83,8 @@ root(ROOTS.Instances, {
 							}),
 							q(9270, {	-- Atiesh, Greatstaff of the Guardian [Mage]
 								sourceQuest = 9251,	-- Atiesh, the Befouled Greatstaff
-								providers = {
-									{ "n", 15192 },	-- Anachronos
-									{ "i", 22737 },	-- Atiesh, Greatstaff of the Guardian
-								},
+								qg = 15192,	-- Anachronos
+								qi = 22737,	-- Atiesh, Greatstaff of the Guardian (PQI!)
 								maps = { MAP.STRATHOLME },
 								classes = { MAGE },
 								groups = {
@@ -97,10 +93,8 @@ root(ROOTS.Instances, {
 							}),
 							q(9271, {	-- Atiesh, Greatstaff of the Guardian [Warlock]
 								sourceQuest = 9251,	-- Atiesh, the Befouled Greatstaff
-								providers = {
-									{ "n", 15192 },	-- Anachronos
-									{ "i", 22737 },	-- Atiesh, Greatstaff of the Guardian
-								},
+								qg = 15192,	-- Anachronos
+								qi = 22737,	-- Atiesh, Greatstaff of the Guardian (PQI!)
 								maps = { MAP.STRATHOLME },
 								classes = { WARLOCK },
 								groups = {
@@ -109,10 +103,8 @@ root(ROOTS.Instances, {
 							}),
 							q(9269, {	-- Atiesh, Greatstaff of the Guardian [Druid]
 								sourceQuest = 9251,	-- Atiesh, the Befouled Greatstaff
-								providers = {
-									{ "n", 15192 },	-- Anachronos
-									{ "i", 22737 },	-- Atiesh, Greatstaff of the Guardian
-								},
+								qg = 15192,	-- Anachronos
+								qi = 22737,	-- Atiesh, Greatstaff of the Guardian (PQI!)
 								maps = { MAP.STRATHOLME },
 								classes = { DRUID },
 								groups = {

@@ -85,10 +85,8 @@ instanceroot(63, {	-- Deadmines
 			}),
 			q(373, {	-- The Unsent Letter
 				description = "Drops from VanCleef. Deliver it to Baros Alexston in Stormwind City.",
-				providers = {
-					{ "i", 2874 },	-- An Unsent Letter
-					{ "n", 1646 },	-- Baros Alexston <City Architect>
-				},
+				qg = 1646,	-- Baros Alexston <City Architect>
+				qs = 2874,	-- An Unsent Letter (QS!)
 				coords = {
 					{ 49.0, 30.2, STORMWIND_CITY },
 				},

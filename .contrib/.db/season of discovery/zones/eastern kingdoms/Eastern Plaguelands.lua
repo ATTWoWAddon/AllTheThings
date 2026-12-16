@@ -720,11 +720,9 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 			}),
 			q(5942, {	-- Hidden Treasures
 				sourceQuest = 5721,	-- The Battle of Darrowshire
-				providers = {
-					{ "n",  10926 },	-- Pamela Redpath
-					{ "o", 177544 },	-- Joseph's Chest
-					{ "i",  15328 },	-- Joseph's Key
-				},
+				qg = 10926,	-- Pamela Redpath
+				provider = { "o", 177544 },	-- Joseph's Chest
+				qi = 15328,	-- Joseph's Key (PQI!)
 				coords = {
 					{ 36.4, 90.8, EASTERN_PLAGUELANDS },
 				},

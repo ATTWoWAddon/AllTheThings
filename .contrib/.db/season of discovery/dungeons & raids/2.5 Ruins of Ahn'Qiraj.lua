@@ -444,7 +444,7 @@ instanceroot(743, applyclassicphase(PHASE_FIVE, {	-- Ruins of Ahn'Qiraj
 				}),
 			})),
 			q(8791, {	-- The Fall of Ossirian
-				provider = { "i", 21220 },	-- Head of Ossirian the Unscarred
+				qs = 21220,	-- Head of Ossirian the Unscarred (QS!)
 				maps = { SILITHUS },
 				lvl = 60,
 				groups = {
@@ -1211,7 +1211,7 @@ instanceroot(743, applyclassicphase(PHASE_FIVE, {	-- Ruins of Ahn'Qiraj
 						}),
 					})),
 					q(8791, {	-- The Fall of Ossirian
-						provider = { "i", 235048 },	-- Head of Ossirian the Unscarred
+						qs = 235048,	-- Head of Ossirian the Unscarred (QS!)
 						maps = { SILITHUS },
 						lvl = 60,
 						groups = {

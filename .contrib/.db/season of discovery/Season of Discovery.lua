@@ -683,11 +683,11 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				})),
 				q(78145, {	-- Arcanic Systems Manual
-					providers = {
-						{ "i", 209847 },	-- Arcanic Systems Manual
-						{ "n", 211033 },	-- Garion Wendell <Librarian>
-						{ "n", 211022 },	-- Owen Thadd <Librarian>
+					qgs = {
+						211033,	-- Garion Wendell <Librarian>
+						211022,	-- Owen Thadd <Librarian>
 					},
+					qs = 209847,	-- Arcanic Systems Manual (QS!)
 					coords = {
 						{ 37.8, 80.2, STORMWIND_CITY },
 						{ 73.6, 33.0, UNDERCITY },
@@ -698,10 +698,8 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(79091, {	-- Archmage Antonidas: The Unabridged Autobiography
-					providers = {
-						{ "i", 203754 },	-- Archmage Antonidas: The Unabridged Autobiography
-						{ "n", 211033 },	-- Garion Wendell <Librarian>
-					},
+					qg = 211033,	-- Garion Wendell <Librarian>
+					qs = 203754,	-- Archmage Antonidas: The Unabridged Autobiography (QS!)
 					coord = { 37.8, 80.2, STORMWIND_CITY },
 					maps = { IRONFORGE },
 					races = ALLIANCE_ONLY,
@@ -710,10 +708,8 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(79092, {	-- Archmage Theocritus's Research Journal
-					providers = {
-						{ "i", 203755 },	-- Archmage Theocritus's Research Journal
-						{ "n", 211033 },	-- Garion Wendell <Librarian>
-					},
+					qg = 211033,	-- Garion Wendell <Librarian>
+					qs = 203755,	-- Archmage Theocritus's Research Journal (QS!)
 					coord = { 37.8, 80.2, STORMWIND_CITY },
 					maps = { ELWYNN_FOREST },
 					races = ALLIANCE_ONLY,
@@ -722,10 +718,8 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(79096, {	-- Ataeric: On Arcane Curiosities
-					providers = {
-						{ "i", 210177 },	-- Ataeric: On Arcane Curiosities
-						{ "n", 211022 },	-- Owen Thadd <Librarian>
-					},
+					qg = 211022,	-- Owen Thadd <Librarian>
+					qs = 210177,	-- Ataeric: On Arcane Curiosities (QS!)
 					coord = { 73.6, 33.0, UNDERCITY },
 					maps = { SILVERPINE_FOREST },
 					races = HORDE_ONLY,
@@ -734,11 +728,11 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(79097, {	-- Baxtan: On Destructive Magics
-					providers = {
-						{ "i", 208800 },	-- Baxtan: On Destructive Magics
-						{ "n", 211033 },	-- Garion Wendell <Librarian>
-						{ "n", 211022 },	-- Owen Thadd <Librarian>
+					qgs = {
+						211033,	-- Garion Wendell <Librarian>
+						211022,	-- Owen Thadd <Librarian>
 					},
+					qs = 208800,	-- Baxtan: On Destructive Magics (QS!)
 					coords = {
 						{ 37.8, 80.2, STORMWIND_CITY },
 						{ 73.6, 33.0, UNDERCITY },
@@ -749,11 +743,11 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(78142, {	-- Bewitchments and Glamours
-					providers = {
-						{ "i", 209845 },	-- Bewitchments and Glamours
-						{ "n", 211033 },	-- Garion Wendell <Librarian>
-						{ "n", 211022 },	-- Owen Thadd <Librarian>
+					qgs = {
+						211033,	-- Garion Wendell <Librarian>
+						211022,	-- Owen Thadd <Librarian>
 					},
+					qs = 209845,	-- Bewitchments and Glamours (QS!)
 					coords = {
 						{ 37.8, 80.2, STORMWIND_CITY },
 						{ 73.6, 33.0, UNDERCITY },
@@ -764,11 +758,11 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(78147, {	-- Crimes Against Anatomy
-					providers = {
-						{ "i", 209849 },	-- Crimes Against Anatomy
-						{ "n", 211033 },	-- Garion Wendell <Librarian>
-						{ "n", 211022 },	-- Owen Thadd <Librarian>
+					qgs = {
+						211033,	-- Garion Wendell <Librarian>
+						211022,	-- Owen Thadd <Librarian>
 					},
+					qs = 209849,	-- Crimes Against Anatomy (QS!)
 					coords = {
 						{ 37.8, 80.2, STORMWIND_CITY },
 						{ 73.6, 33.0, UNDERCITY },
@@ -779,9 +773,9 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(78150, {	-- Friend of the Library
-					providers = {
-						{ "n", 211033 },	-- Garion Wendell <Librarian>
-						{ "n", 211022 },	-- Owen Thadd <Librarian>
+					qgs = {
+						211033,	-- Garion Wendell <Librarian>
+						211022,	-- Owen Thadd <Librarian>
 					},
 					sourceQuests = {
 						78145,	-- Arcanic Systems Manual
@@ -811,11 +805,11 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(78149, {	-- Fury of the Land
-					providers = {
-						{ "i", 209851 },	-- Fury of the Land
-						{ "n", 211033 },	-- Garion Wendell <Librarian>
-						{ "n", 211022 },	-- Owen Thadd <Librarian>
+					qgs = {
+						211033,	-- Garion Wendell <Librarian>
+						211022,	-- Owen Thadd <Librarian>
 					},
+					qs = 209851,	-- Fury of the Land (QS!)
 					coords = {
 						{ 37.8, 80.2, STORMWIND_CITY },
 						{ 73.6, 33.0, UNDERCITY },
@@ -826,11 +820,11 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(78146, {	-- Goaz Scrolls
-					providers = {
-						{ "i", 209848 },	-- Goaz Scrolls
-						{ "n", 211033 },	-- Garion Wendell <Librarian>
-						{ "n", 211022 },	-- Owen Thadd <Librarian>
+					qgs = {
+						211033,	-- Garion Wendell <Librarian>
+						211022,	-- Owen Thadd <Librarian>
 					},
+					qs = 209848,	-- Goaz Scrolls (QS!)
 					coords = {
 						{ 37.8, 80.2, STORMWIND_CITY },
 						{ 73.6, 33.0, UNDERCITY },
@@ -874,11 +868,11 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				})),
 				q(78124, {	-- Nar'thalas Almanac
-					providers = {
-						{ "i", 209843 },	-- Nar'thalas Almanac, Vol. 74
-						{ "n", 211033 },	-- Garion Wendell <Librarian>
-						{ "n", 211022 },	-- Owen Thadd <Librarian>
+					qgs = {
+						211033,	-- Garion Wendell <Librarian>
+						211022,	-- Owen Thadd <Librarian>
 					},
+					qs = 209843,	-- Nar'thalas Almanac, Vol. 74 (QS!)
 					coords = {
 						{ 37.8, 80.2, STORMWIND_CITY },
 						{ 73.6, 33.0, UNDERCITY },
@@ -889,10 +883,8 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(79093, {	-- Rumi of Gnomeregan: The Collected Works
-					providers = {
-						{ "i", 208860 },	-- Rumi of Gnomeregan: The Collected Works
-						{ "n", 211033 },	-- Garion Wendell <Librarian>
-					},
+					qg = 211033,	-- Garion Wendell <Librarian>
+					qs = 208860,	-- Rumi of Gnomeregan: The Collected Works (QS!)
 					coord = { 37.8, 80.2, STORMWIND_CITY },
 					maps = { WESTFALL, LOCH_MODAN },
 					races = ALLIANCE_ONLY,
@@ -901,11 +893,11 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(78148, {	-- Runes of the Sorceror-Kings
-					providers = {
-						{ "i", 209850 },	-- Runes of the Sorcerer-Kings
-						{ "n", 211033 },	-- Garion Wendell <Librarian>
-						{ "n", 211022 },	-- Owen Thadd <Librarian>
+					qgs = {
+						211033,	-- Garion Wendell <Librarian>
+						211022,	-- Owen Thadd <Librarian>
 					},
+					qs = 209850,	-- Runes of the Sorcerer-Kings (QS!)
 					coords = {
 						{ 37.8, 80.2, STORMWIND_CITY },
 						{ 73.6, 33.0, UNDERCITY },
@@ -916,11 +908,11 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(78143, {	-- Secrets of the Dreamers
-					providers = {
-						{ "i", 209846 },	-- Secrets of the Dreamers
-						{ "n", 211033 },	-- Garion Wendell <Librarian>
-						{ "n", 211022 },	-- Owen Thadd <Librarian>
+					qgs = {
+						211033,	-- Garion Wendell <Librarian>
+						211022,	-- Owen Thadd <Librarian>
 					},
+					qs = 209846,	-- Secrets of the Dreamers (QS!)
 					coords = {
 						{ 37.8, 80.2, STORMWIND_CITY },
 						{ 73.6, 33.0, UNDERCITY },
@@ -931,10 +923,8 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(79095, {	-- The Apothecary's Metaphysical Primer
-					providers = {
-						{ "i", 208185 },	-- The Apothecary's Metaphysical Primer
-						{ "n", 211022 },	-- Owen Thadd <Librarian>
-					},
+					qg = 211022,	-- Owen Thadd <Librarian>
+					qs = 208185,	-- The Apothecary's Metaphysical Primer (QS!)
 					coord = { 73.6, 33.0, UNDERCITY },
 					maps = { TIRISFAL_GLADES },
 					races = HORDE_ONLY,
@@ -943,11 +933,11 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(78127, {	-- The Dalaran Digest
-					providers = {
-						{ "i", 209844 },	-- The Dalaran Digest, Vol. 23
-						{ "n", 211033 },	-- Garion Wendell <Librarian>
-						{ "n", 211022 },	-- Owen Thadd <Librarian>
+					qgs = {
+						211033,	-- Garion Wendell <Librarian>
+						211022,	-- Owen Thadd <Librarian>
 					},
+					qs = 209844,	-- The Dalaran Digest, Vol. 23 (QS!)
 					coords = {
 						{ 37.8, 80.2, STORMWIND_CITY },
 						{ 73.6, 33.0, UNDERCITY },
@@ -958,10 +948,8 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 				}),
 				q(79094, {	-- The Lessons of Ta'zo
-					providers = {
-						{ "i", 207972 },	-- The Lessons of Ta'zo
-						{ "n", 211022 },	-- Owen Thadd <Librarian>
-					},
+					qg = 211022,	-- Owen Thadd <Librarian>
+					qs = 207972,	-- The Lessons of Ta'zo (QS!)
 					coord = { 73.6, 33.0, UNDERCITY },
 					maps = { ORGRIMMAR },
 					races = HORDE_ONLY,
@@ -4292,21 +4280,21 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 		groups = {
 			n(QUESTS, {
 				q(78612, {	-- A Full Shipment [iLvl 10 - Gathered]
-					provider = { "i", 211365 },	-- Supply Shipment [iLvl 10 - Gathered]
+					qs = 211365,	-- Supply Shipment [iLvl 10 - Gathered] (QS!)
 					maxReputation = { 2586, FRIENDLY },	-- ACA / DSL, Friendly.
 					description = "Grants 300 reputation.",
 					repeatable = true,
 					lvl = 9,
 				}),
 				q(78872, {	-- A Full Shipment [iLvl 10 - Crafted]
-					provider = { "i", 211367 },	-- Supply Shipment [iLvl 10 - Crafted]
+					qs = 211367,	-- Supply Shipment [iLvl 10 - Crafted] (QS!)
 					maxReputation = { 2586, FRIENDLY },	-- ACA / DSL, Friendly.
 					description = "Grants 450 reputation.",
 					repeatable = true,
 					lvl = 12,
 				}),
 				q(79101, {	-- A Full Shipment [iLvl 25 - Gathered]
-					provider = { "i", 211839 },	-- Supply Shipment [iLvl 25 - Gathered]
+					qs = 211839,	-- Supply Shipment [iLvl 25 - Gathered] (QS!)
 					maxReputation = { 2586, HONORED },	-- ACA / DSL, Honored.
 					description = "Grants 500 reputation.",
 					repeatable = true,
@@ -4327,14 +4315,14 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					lvl = 42,
 				})),
 				q(79102, {	-- A Full Shipment [iLvl 25 - Crafted (Tier 1)]
-					provider = { "i", 211840 },	-- Supply Shipment [iLvl 25 - Crafted (Tier 1)]
+					qs = 211840,	-- Supply Shipment [iLvl 25 - Crafted (Tier 1)] (QS!)
 					maxReputation = { 2586, HONORED },	-- ACA / DSL, Honored.
 					description = "Grants 650 reputation.",
 					repeatable = true,
 					lvl = 22,
 				}),
 				q(79103, {	-- A Full Shipment [iLvl 25 - Crafted (Tier 2)]
-					provider = { "i", 211841 },	-- Supply Shipment [iLvl 25 - Crafted (Tier 2)]
+					qs = 211841,	-- Supply Shipment [iLvl 25 - Crafted (Tier 2)] (QS!)
 					maxReputation = { 2586, HONORED },	-- ACA / DSL, Honored.
 					description = "Grants 800 reputation.",
 					repeatable = true,

@@ -726,7 +726,7 @@ maproot(KALIMDOR, DUROTAR, {
 				},
 			}),
 			q(832, {	-- Burning Shadows
-				provider = { "i", 4903 },	-- Eye of Burning Shadow
+				qs = 4903,	-- Eye of Burning Shadow (QS!)
 				maps = { ORGRIMMAR },
 				races = HORDE_ONLY,
 				lvl = 4,
@@ -1141,7 +1141,7 @@ maproot(KALIMDOR, DUROTAR, {
 				},
 			}),
 			q(830, {	-- The Admiral's Orders (1/2)
-				provider = { "i", 4881 },	-- Aged Envelope
+				qs = 4881,	-- Aged Envelope (QS!)
 				races = HORDE_ONLY,
 			}),
 			q(831, {	-- The Admiral's Orders (2/2)

@@ -270,10 +270,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				},
 			}),
 			q(477, {	-- Border Crossings
-				providers = {
-					{ "n", 2121 },	-- Shadow Priest Allister
-					{ "o", 1627 },	-- Dalaran Crate
-				},
+				qg = 2121,	-- Shadow Priest Allister
+				provider = { "o", 1627 },	-- Dalaran Crate
 				coord = { 44.0, 41.0, SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 10,
@@ -334,10 +332,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			}),
 			q(478, {	-- Maps and Runes
 				sourceQuest = 477,	-- Border Crossings
-				providers = {
-					{ "o", 1627 },	-- Dalaran Crate
-					{ "i", 3353 },	-- Rune-inscribed Pendant
-				},
+				provider = { "o", 1627 },	-- Dalaran Crate
+				qi = 3353,	-- Rune-inscribed Pendant (PQI!)
 				coord = { 49.9, 60.4, SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 10,
@@ -386,10 +382,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				},
 			}),
 			q(460, {	-- Resting in Pieces
-				providers = {
-					{ "i", 3317 },	-- A Talking Head
-					{ "o", 1599 },	-- Shallow Grave
-				},
+				provider = { "o", 1599 },	-- Shallow Grave
+				qs = 3317,	-- A Talking Head (QS!)
 				coord = { 65.2, 32.8, SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 12,
@@ -412,10 +406,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			}),
 			q(439, {	-- Rot Hide Clues
 				sourceQuest = 438,	-- The Decrepit Ferry
-				providers = {
-					{ "o", 1593 },	-- Corpse Laden Boat
-					{ "i", 3234 },	-- Deliah's Ring
-				},
+				provider = { "o", 1593 },	-- Corpse Laden Boat
+				qi = 3234,	-- Deliah's Ring (PQI!)
 				coord = { 58.4, 34.9, SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 10,
@@ -505,10 +497,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			}),
 			q(461, {	-- The Hidden Niche
 				sourceQuest = 460,	-- Resting in Pieces
-				providers = {
-					{ "o", 1599 },	-- Shallow Grave
-					{ "i", 3318 },	-- Alaric's Remains
-				},
+				provider = { "o", 1599 },	-- Shallow Grave
+				qi = 3318,	-- Alaric's Remains (PQI!)
 				coord = { 67.8, 24.8, SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 12,
@@ -547,10 +537,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			}),
 			q(491, {	-- Wand to Bethor
 				sourceQuest = 461,	-- The Hidden Niche
-				providers = {
-					{ "o", 112888 },	-- Dusty Shelf
-					{ "i", 3425 },	-- Woven Wand
-				},
+				provider = { "o", 112888 },	-- Dusty Shelf
+				qi = 3425,	-- Woven Wand (PQI!)
 				coord = { 65.3, 24.8, SILVERPINE_FOREST },
 				maps = { UNDERCITY },
 				races = HORDE_ONLY,

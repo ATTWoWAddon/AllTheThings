@@ -180,11 +180,9 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			}),
 			q(3446, {	-- Into the Depths
 				sourceQuest = 3444,	-- The Stone Circle
-				providers = {
-					{ "n",  7771 },	-- Marvon Rivetseeker
-					{ "i",  10466 },	-- Atal'ai Stone Circle
-					{ "o", 148836 },	-- Altar of Hakkar
-				},
+				qg = 7771,	-- Marvon Rivetseeker
+				provider = { "o", 148836 },	-- Altar of Hakkar
+				qi = 10466,	-- Atal'ai Stone Circle (PQI!)
 				coord = { 52.6, 45.8, MAP.TANARIS },
 				lvl = 46,
 			}),
@@ -239,10 +237,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			}),
 			q(3373, {	-- The Essence of Eranikus
 				description = "Interact with the Essence Font located in the back corner of the room after you defeat Eranikus to turn in this quest and loot the Essence of Eranikus.",
-				providers = {
-					{ "i",  10454 },	-- Essence of Eranikus
-					{ "o", 148512 },	-- Essence Font
-				},
+				provider = { "o", 148512 },	-- Essence Font
+				qs = 10454,	-- Essence of Eranikus (QS!)
 				lvl = 48,
 				groups = {
 					i(10455),	-- Chained Essence of Eranikus
@@ -353,10 +349,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			}),
 			q(4146, {	-- Zapper Fuel
 				sourceQuest = 4147,	-- Marvon's Workshop
-				providers = {
-					{ "n", 8496 },	-- Liv Rizzlefix <Workshop Assistant>
-					{ "i", 11319 },	-- Unloaded Zapper
-				},
+				qg = 8496,	-- Liv Rizzlefix <Workshop Assistant>
+				qi = 11319,	-- Unloaded Zapper (PQI!)
 				coord = { 62.5, 38.7, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
 				lvl = 47,
@@ -424,10 +418,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			groups = {
 				q(3447, {	-- Secret of the Circle
 					sourceQuest = 3444,	-- The Stone Circle
-					providers = {
-						{ "n",   7771 },	-- Marvon Rivetseeker
-						{ "o", 148838 },	-- Idol of Hakkar
-					},
+					qg = 7771,	-- Marvon Rivetseeker
+					provider = { "o", 148838 },	-- Idol of Hakkar
 					coord = { 52.6, 45.8, MAP.TANARIS },
 					lvl = 46,
 					groups = {

@@ -226,10 +226,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 			},
 		}),
 		q(9332, {	-- Stealing Darnassus's Flame
-			providers = {
-				{ "o", 181334 },	-- Flame of Darnassus
-				{ "i", 23184 },	-- Flame of Darnassus (Provided)
-			},
+			provider = { "o", 181334 },	-- Flame of Darnassus
+			qi = 23184,	-- Flame of Darnassus (Provided) (PQI!)
 			coords = {
 				{ 56.6, 92.3, TELDRASSIL },
 			},
@@ -240,10 +238,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 			groups = FLAME_STEAL_REWARDS,
 		}),
 		q(9331, {	-- Stealing Ironforge's Flame
-			providers = {
-				{ "o", 181333 },	-- Flame of Ironforge
-				{ "i", 23183 },	-- Flame of Ironforge (Provided)
-			},
+			provider = { "o", 181333 },	-- Flame of Ironforge
+			qi = 23183,	-- Flame of Ironforge (Provided) (PQI!)
 			coords = {
 				{ 64.6, 24.8, IRONFORGE },
 			},
@@ -253,10 +249,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 			groups = FLAME_STEAL_REWARDS,
 		}),
 		q(9324, {	-- Stealing Orgrimmar's Flame
-			providers = {
-				{ "o", 181336 },	-- Flame of Orgrimmar
-				{ "i", 23179 },	-- Flame of Orgrimmar (Provided)
-			},
+			provider = { "o", 181336 },	-- Flame of Orgrimmar
+			qi = 23179,	-- Flame of Orgrimmar (Provided) (PQI!)
 			coords = {
 				{ 46.9, 38.7, ORGRIMMAR },
 			},
@@ -266,10 +260,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 			groups = FLAME_STEAL_REWARDS,
 		}),
 		q(9330, {	-- Stealing Stormwind's Flame
-			providers = {
-				{ "o", 181332 },	-- Flame of Stormwind
-				{ "i", 23182 },	-- Flame of Stormwind (Provided)
-			},
+			provider = { "o", 181332 },	-- Flame of Stormwind
+			qi = 23182,	-- Flame of Stormwind (Provided) (PQI!)
 			coords = {
 				{ 38.9, 62.3, STORMWIND_CITY },
 			},
@@ -279,10 +271,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 			groups = FLAME_STEAL_REWARDS,
 		}),
 		q(9326, {	-- Stealing the Undercity's Flame
-			providers = {
-				{ "o", 181335 },	-- Flame of the Undercity
-				{ "i", 23181 },	-- Flame of the Undercity (Provided)
-			},
+			provider = { "o", 181335 },	-- Flame of the Undercity
+			qi = 23181,	-- Flame of the Undercity (Provided) (PQI!)
 			coords = {
 				{ 62.6, 66.9, UNDERCITY },
 			},
@@ -292,10 +282,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 			groups = FLAME_STEAL_REWARDS,
 		}),
 		q(9325, {	-- Stealing Thunder Bluff's Flame
-			providers = {
-				{ "o", 181337 },	-- Flame of Thunder Bluff
-				{ "i", 23180 },	-- Flame of Thunder Bluff (Provided)
-			},
+			provider = { "o", 181337 },	-- Flame of Thunder Bluff
+			qi = 23180,	-- Flame of Thunder Bluff (Provided) (PQI!)
 			coords = {
 				{ 21.1, 25.6, THUNDER_BLUFF },
 			},

@@ -27,7 +27,7 @@ instanceroot(234, {	-- Razorfen Kraul
 				},
 			}),
 			q(6522, {	-- An Unholy Alliance (1/2) (Before Wrathgate?)
-				provider = { "i", 17008 },	-- Small Scroll
+				qs = 17008,	-- Small Scroll (QS!)
 				maps = { UNDERCITY },
 				races = HORDE_ONLY,
 				lvl = 28,

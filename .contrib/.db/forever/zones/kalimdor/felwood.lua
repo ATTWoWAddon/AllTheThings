@@ -749,10 +749,8 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 			}),
 			q(5085, {	-- Mystery Goo
 				sourceQuest = 5084,	-- Falling to Corruption
-				providers = {
-					{ "o", 176091 },	-- Deadwood Cauldron
-					{ "i", 12813 },	-- Flask of Mystery Goo
-				},
+				provider = { "o", 176091 },	-- Deadwood Cauldron
+				qi = 12813,	-- Flask of Mystery Goo (PQI!)
 				coord = { 60.2, 5.9, MAP.FELWOOD },
 				lvl = 52,
 			}),

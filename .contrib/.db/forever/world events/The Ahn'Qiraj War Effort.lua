@@ -1318,7 +1318,7 @@ root(ROOTS.WorldEvents, {
 			}),
 			n(QUESTS, {
 				q(8857, {	-- Secrets of the Colossus - Ashi
-					provider = { "i", 21534 },	-- Colossus of Ashi's Husk
+					qs = 21534,	-- Colossus of Ashi's Husk (QS!)
 					cr = 15742,	-- Colossus of Ashi
 					lvl = 51,
 					groups = {
@@ -1326,7 +1326,7 @@ root(ROOTS.WorldEvents, {
 					},
 				}),
 				q(8858, {	-- Secrets of the Colossus - Regal
-					provider = { "i", 21535 },	-- Colossus of Regal's Husk
+					qs = 21535,	-- Colossus of Regal's Husk (QS!)
 					cr = 15741,	-- Colossus of Regal
 					lvl = 51,
 					groups = {
@@ -1334,7 +1334,7 @@ root(ROOTS.WorldEvents, {
 					},
 				}),
 				q(8859, {	-- Secrets of the Colossus - Zora
-					provider = { "i", 21533 },	-- Colossus of Zora's Husk
+					qs = 21533,	-- Colossus of Zora's Husk (QS!)
 					cr = 15740,	-- Colossus of Zora
 					lvl = 51,
 					groups = {

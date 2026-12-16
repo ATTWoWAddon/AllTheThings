@@ -926,10 +926,8 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						},
 					}),
 					q(410, {	-- The Dormant Shade
-						providers = {
-							{ "i", 3080 },	-- Candle of Beckoning
-							{ "o", 1557 },	-- Lillith's Dinner Table
-						},
+						provider = { "o", 1557 },	-- Lillith's Dinner Table
+						qs = 3080,	-- Candle of Beckoning (QS!)
 						coord = { 66.6, 44.8, TIRISFAL_GLADES },
 						races = HORDE_ONLY,
 						repeatable = true,

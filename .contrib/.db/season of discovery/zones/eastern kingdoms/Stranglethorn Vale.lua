@@ -554,10 +554,8 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				},
 			}),
 			q(624, {	-- Cortello's Riddle (1/3)
-				providers = {
-					{ "i", 4056 },	-- Cortello's Riddle
-					{ "o", 2554 },	-- Cortello's Riddle
-				},
+				provider = { "o", 2554 },	-- Cortello's Riddle
+				qs = 4056,	-- Cortello's Riddle (QS!)
 				coords = {
 					{ 29.5, 89.3, STRANGLETHORN_VALE },
 					{ 33.6, 88.3, STRANGLETHORN_VALE },
@@ -953,7 +951,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				},
 			}),
 			q(594, {	-- Message in a Bottle (1/2)
-				provider = { "i", 4098 },	-- Carefully Folded Note
+				qs = 4098,	-- Carefully Folded Note (QS!)
 				lvl = 45,
 			}),
 			q(630, {	-- Message in a Bottle (2/2)
@@ -1677,10 +1675,8 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			}),
 			q(328, {	-- The Hidden Key
 				sourceQuest = 200,	-- Bookie Herod
-				providers = {
-					{ "o", 287 },	-- Bookie Herod's Records
-					{ "i", 2719 },	-- Small Brass Key
-				},
+				provider = { "o", 287 },	-- Bookie Herod's Records
+				qi = 2719,	-- Small Brass Key (PQI!)
 				coord = { 43.7, 9.4, STRANGLETHORN_VALE },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
@@ -1715,7 +1711,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			}),
 			q(8552, {	-- The Monogrammed Sash
 				altQuests = { 620 },	-- The Monogrammed Sash [Old]
-				provider = { "i", 3985 },	-- Monogrammed Sash
+				qs = 3985,	-- Monogrammed Sash (QS!)
 				lvl = 35,
 			}),
 			q(3642, {	-- The Pledge of Secrecy
@@ -1765,10 +1761,8 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			}),
 			q(329, {	-- The Spy Revealed!
 				sourceQuest = 328,	-- The Hidden Key
-				providers = {
-					{ "o", 288 },	-- Bookie Herod's Strongbox
-					{ "i", 2720 },	-- Muddy Note
-				},
+				provider = { "o", 288 },	-- Bookie Herod's Strongbox
+				qi = 2720,	-- Muddy Note (PQI!)
 				coord = { 32.2, 27.8, STRANGLETHORN_VALE },
 				races = ALLIANCE_ONLY,
 				lvl = 30,

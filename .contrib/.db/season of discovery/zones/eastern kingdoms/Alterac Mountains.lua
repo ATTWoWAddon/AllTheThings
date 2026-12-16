@@ -122,7 +122,7 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				lvl = 50,
 			})),
 			q(522, {	-- Assassin's Contract
-				provider = { "i", 3668 },	-- Assassin's Contract
+				qs = 3668,	-- Assassin's Contract (QS!)
 				races = ALLIANCE_ONLY,
 				lvl = 30,
 			}),
@@ -609,10 +609,8 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				},
 			}),
 			q(551, {	-- The Ensorcelled Parchment
-				providers = {
-					{ "i", 3706 },	-- Ensorcelled Parchment
-					{ "o", 1765 },	-- Worn Wooden Chest
-				},
+				provider = { "o", 1765 },	-- Worn Wooden Chest
+				qs = 3706,	-- Ensorcelled Parchment (QS!)
 				coord = { 39.2, 14.8, ALTERAC_MOUNTAINS },
 				maps = { HILLSBRAD_FOOTHILLS },
 				races = ALLIANCE_ONLY,

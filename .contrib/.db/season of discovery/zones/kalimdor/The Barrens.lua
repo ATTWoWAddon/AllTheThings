@@ -400,10 +400,8 @@ maproot(KALIMDOR, THE_BARRENS, {
 			}),
 			q(1527, {	-- Call of Fire (5/5)
 				sourceQuest = 1526,	-- Call of Fire (4/5)
-				providers = {
-					{ "o", 61934 },	-- Brazier of the Dormant Flame
-					{ "i", 6654 },	-- Torch of the Eternal Flame
-				},
+				provider = { "o", 61934 },	-- Brazier of the Dormant Flame
+				qi = 6654,	-- Torch of the Eternal Flame (PQI!)
 				coord = { 38.9, 58.2, DUROTAR },
 				races = HORDE_ONLY,
 				classes = { SHAMAN },
@@ -612,10 +610,8 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			q(819, {	-- Chen's Empty Keg (1/3)
-				providers = {
-					{ "o", 3238 },	-- Chen's Empty Keg
-					{ "i", 4926 },	-- Chen's Empty Keg
-				},
+				provider = { "o", 3238 },	-- Chen's Empty Keg
+				qi = 4926,	-- Chen's Empty Keg (PQI!)
 				coords = {
 					{ 37.9, 16.1, THE_BARRENS },
 					{ 43.8, 12.2, THE_BARRENS },
@@ -1431,7 +1427,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			q(883, {	-- Lakota'mani
-				provider = { "i", 5099 },	-- Hoof of Lakota'mani
+				qs = 5099,	-- Hoof of Lakota'mani (QS!)
 				coord = { 47.6, 51.6, THE_BARRENS },
 				races = HORDE_ONLY,
 				cr = 3474,	-- Lakota'mani
@@ -1642,7 +1638,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				lvl = 20,
 			}),
 			q(884, {	-- Owatanka
-				provider = { "i", 5102 },	-- Owatanka's Tailspike
+				qs = 5102,	-- Owatanka's Tailspike (QS!)
 				coord = { 49.6, 59.6, THE_BARRENS },
 				races = HORDE_ONLY,
 				cr = 3473,	-- Owatanka
@@ -1973,10 +1969,8 @@ maproot(KALIMDOR, THE_BARRENS, {
 			}),
 			q(902, {	-- Samophlange (4/4)
 				sourceQuest = 901,	-- Samophlange (3/4)
-				providers = {
-					{ "o", 4141 },	-- Control Console
-					{ "i", 5054 },	-- Samophlange
-				},
+				provider = { "o", 4141 },	-- Control Console
+				qi = 5054,	-- Samophlange (PQI!)
 				coord = { 52.41, 11.60, THE_BARRENS },
 				lvl = 10,
 				groups = {
@@ -2590,7 +2584,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			q(897, {	-- The Harvester
-				provider = { "i", 5138 },	-- Harvester's Head
+				qs = 5138,	-- Harvester's Head (QS!)
 				races = HORDE_ONLY,
 				lvl = 10,
 			}),
@@ -2635,7 +2629,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				lvl = 9,
 			}),
 			q(3513, {	-- The Runed Scroll
-				provider = { "i", 10621 },	-- Runed Scroll
+				qs = 10621,	-- Runed Scroll (QS!)
 				races = HORDE_ONLY,
 				lvl = 15,
 			}),
@@ -2901,7 +2895,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			q(885, {	-- Washte Pawne
-				provider = { "i", 5103 },	-- Washte Pawne's Feather
+				qs = 5103,	-- Washte Pawne's Feather (QS!)
 				coord = { 44.8, 78.8, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
 				cr = 3472,	-- Washte Pawne

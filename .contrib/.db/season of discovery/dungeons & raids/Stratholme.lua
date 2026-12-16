@@ -251,10 +251,8 @@ instanceroot(236, {	-- Stratholme
 			}),
 			q(5265, {	-- The Argent Hold
 				sourceQuest = 5264,	-- Lord Maxwell Tyrosus
-				providers = {
-					{ "n",  11034 },	-- Lord Maxwell Tyrosus <The Argent Dawn>
-					{ "o", 176317 },	-- The Argent Hold
-				},
+				qg = 11034,	-- Lord Maxwell Tyrosus <The Argent Dawn>
+				provider = { "o", 176317 },	-- The Argent Hold
 				coord = { 81.6, 58.0, EASTERN_PLAGUELANDS },
 				lvl = 55,
 				groups = {
@@ -314,7 +312,7 @@ instanceroot(236, {	-- Stratholme
 			}),
 			q(5262, {	-- The Truth Comes Crashing Down
 				sourceQuest = 5251,	-- The Archivist
-				provider = { "i", 13250 },	-- Head of Balnazzar
+				qs = 13250,	-- Head of Balnazzar (QS!)
 				lvl = 55,
 			}),
 		}),

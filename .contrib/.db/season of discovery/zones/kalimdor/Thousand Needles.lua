@@ -100,7 +100,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 			}),
 			q(4881, {	-- Assassination Plot
 				description = "The item that starts this quest is dropped by Galak Messengers.",
-				provider = { "i", 12564 },	-- Assassination Note
+				qs = 12564,	-- Assassination Note (QS!)
 				coord = { 21.2, 32.0, THOUSAND_NEEDLES },
 				races = HORDE_ONLY,
 				cr = 10617,	-- Galak Messenger
@@ -488,10 +488,8 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 			}),
 			q(1194, {	-- Rizzle's Schematics
 				sourceQuest = 1190,	-- Keeping Pace
-				providers = {
-					{ "o", 20805 },	-- Rizzle's Unguarded Plans
-					{ "i", 5866 },	-- Sample of Indurium Ore
-				},
+				provider = { "o", 20805 },	-- Rizzle's Unguarded Plans
+				qi = 5866,	-- Sample of Indurium Ore (PQI!)
 				coord = { 77.22, 77.39, THOUSAND_NEEDLES },
 				lvl = 29,
 			}),

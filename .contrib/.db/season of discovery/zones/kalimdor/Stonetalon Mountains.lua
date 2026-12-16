@@ -643,11 +643,9 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 			}),
 			q(1089, {	-- The Den
 				sourceQuest = 1088,	-- Ordanus
-				providers = {
-					{ "n", 4198 },	-- Braelyn Firehand
-					{ "i", 5687 },	-- Gatekeeper's Key
-					{ "o", 19599 },	-- Talon Den Hoard
-				},
+				qg = 4198,	-- Braelyn Firehand
+				provider = { "o", 19599 },	-- Talon Den Hoard
+				qi = 5687,	-- Gatekeeper's Key (PQI!)
 				coord = { 45.91, 60.35, STONETALON_MOUNTAINS },
 				races = HORDE_ONLY,
 				lvl = 20,

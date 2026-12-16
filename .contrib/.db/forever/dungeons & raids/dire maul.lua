@@ -224,10 +224,8 @@ instanceroot(230, {	-- Dire Maul
 			}),
 			q(7631, {	-- Dreadsteed of Xoroth
 				sourceQuest = 7629,	-- Imp Delivery
-				providers = {
-					{ "n", 14436 },	-- Mor'zul Bloodbringer
-					{ "i", 18818 },	-- Mor'zul's Instructions
-				},
+				qg = 14436,	-- Mor'zul Bloodbringer
+				qi = 18818,	-- Mor'zul's Instructions (PQI!)
 				coord = { 12.6, 31.6, MAP.BURNING_STEPPES },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { WARLOCK },
@@ -643,10 +641,8 @@ instanceroot(230, {	-- Dire Maul
 			}),
 			q(7877, {	-- The Treasure of the Shen'dralar
 				sourceQuest = 7461,	-- The Madness Within
-				providers = {
-					{ "n",  14358 },	-- Shen'dralar Ancient
-					{ "o", 179517 },	-- Treasure of the Shen'dralar
-				},
+				qg = 14358,	-- Shen'dralar Ancient
+				provider = { "o", 179517 },	-- Treasure of the Shen'dralar
 				maps = CAPITAL_GARDENS_MAPS,
 				lvl = 57,
 				groups = {

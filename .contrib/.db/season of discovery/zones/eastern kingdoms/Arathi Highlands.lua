@@ -248,7 +248,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 			}),
 			q(635, {	-- Crystal in the Mountains
 				description = "If you miss out on picking up the necklace first, you can still complete this quest even after finishing the rest of the chain.",
-				provider = { "i", 4614 },	-- Pendant of Myzrael
+				qs = 4614,	-- Pendant of Myzrael (QS!)
 				lvl = 30,
 			}),
 			q(667, {	-- Death From Below
@@ -720,11 +720,9 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				},
 			}),
 			q(637, {	-- Sully Balloo's Letter
-				providers = {
-					{ "i", 4433 },	-- Waterlogged Envelope
-					{ "o", 2656 },	-- Waterlogged Letter
-					{ "i", 4432 },	-- Sully Balloo's Letter
-				},
+				provider = { "o", 2656 },	-- Waterlogged Letter
+				qs = 4433,	-- Waterlogged Envelope (QS!)
+				qi = 4432,	-- Sully Balloo's Letter (PQI!)
 				coord = { 44.3, 92.9, ARATHI_HIGHLANDS },
 				races = ALLIANCE_ONLY,
 				lvl = 25,
@@ -948,21 +946,17 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 			}),
 			q(645, {	-- Trol'kalar (1/2)
 				sourceQuest = 644,	-- Sigil of Trollbane
-				providers = {
-					{ "n", 2703 },	-- Zengu
-					{ "i", 4467 },	-- Sigil of Ignaeus
-					{ "o", 2703 },	-- Trollbane's Tomb
-				},
+				qg = 2703,	-- Zengu
+				provider = { "o", 2703 },	-- Trollbane's Tomb
+				qi = 4467,	-- Sigil of Ignaeus (PQI!)
 				coord = { 73.8, 33.8, ARATHI_HIGHLANDS },
 				races = HORDE_ONLY,
 				lvl = 32,
 			}),
 			q(646, {	-- Trol'kalar (2/2)
 				sourceQuest = 645,	-- Trol'kalar (1/2)
-				providers = {
-					{ "o", 2703 },	-- Trollbane's Tomb
-					{ "i", 4468 },	-- Sheathed Trol'kalar
-				},
+				provider = { "o", 2703 },	-- Trollbane's Tomb
+				qi = 4468,	-- Sheathed Trol'kalar (PQI!)
 				coord = { 28.9, 59.6, ARATHI_HIGHLANDS },
 				races = HORDE_ONLY,
 				lvl = 32,

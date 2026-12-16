@@ -129,7 +129,7 @@ root(ROOTS.ExpansionFeatures, {
 				maps = { SEARING_GORGE },
 			}),
 			q(84398, {	-- A Study of the Light
-				provider = { "i", 228135 },	-- A Study of the Light
+				qs = 228135,	-- A Study of the Light (QS!)
 				aqd = {
 					qg = 5497,	-- Jennea Cannon <Mage Trainer>
 					coord = { 49.5, 85.8, STORMWIND_CITY },
@@ -141,72 +141,72 @@ root(ROOTS.ExpansionFeatures, {
 				maps = { EASTERN_PLAGUELANDS },
 			}),
 			q(79949, {	-- A Web of Lies: Debunking Myths and Legends
-				provider = { "i", 215816 },	-- A Web of Lies: Debunking Myths and Legends
+				qs = 215816,	-- A Web of Lies: Debunking Myths and Legends (QS!)
 				maps = { ARATHI_HIGHLANDS },
 			}),
 			q(78145, {	-- Arcanic Systems Manual
-				provider = { "i", 209847 },	-- Arcanic Systems Manual
+				qs = 209847,	-- Arcanic Systems Manual (QS!)
 				maps = { THE_BARRENS },
 			}),
 			q(79091, {	-- Archmage Antonidas: The Unabridged Autobiography
-				provider = { "i", 203754 },	-- Archmage Antonidas: The Unabridged Autobiography
+				qs = 203754,	-- Archmage Antonidas: The Unabridged Autobiography (QS!)
 				maps = { IRONFORGE },
 				races = ALLIANCE_ONLY,
 			}),
 			q(79092, {	-- Archmage Theocritus's Research Journal
-				provider = { "i", 203755 },	-- Archmage Theocritus' Research Journal
+				qs = 203755,	-- Archmage Theocritus' Research Journal (QS!)
 				maps = { ELWYNN_FOREST },
 			}),
 			q(79096, {	-- Ataeric: On Arcane Curiosities
-				provider = { "i", 210177 },	-- Ataeric: On Arcane Curiosities
+				qs = 210177,	-- Ataeric: On Arcane Curiosities (QS!)
 				maps = { SILVERPINE_FOREST },
 			}),
 			q(79535, {	-- Basilisks: Should Petrification be Feared?
-				provider = { "i", 213165 },	-- Basilisks: Should Petrification be Feared?
+				qs = 213165,	-- Basilisks: Should Petrification be Feared? (QS!)
 				maps = { STRANGLETHORN_VALE },
 			}),
 			q(79097, {	-- Baxtan: On Destructive Magics
-				provider = { "i", 208800 },	-- Baxtan: On Destructive Magics
+				qs = 208800,	-- Baxtan: On Destructive Magics (QS!)
 				maps = { THE_BARRENS },
 			}),
 			q(78142, {	-- Bewitchments and Glamours
-				provider = { "i", 209845 },	-- Bewitchments and Glamours
+				qs = 209845,	-- Bewitchments and Glamours (QS!)
 				maps = { WESTFALL },
 			}),
 			q(81956, {	-- Conjurer's Codex
-				provider = { "i", 220353 },	-- Conjurer's Codex
+				qs = 220353,	-- Conjurer's Codex (QS!)
 				maps = { BLASTED_LANDS },
 			}),
 			q(78147, {	-- Crimes Against Anatomy
-				provider = { "i", 209849 },	-- Crimes Against Anatomy
+				qs = 209849,	-- Crimes Against Anatomy (QS!)
 				maps = { DUSKWOOD },
 			}),
 			q(79948, {	-- Defensive Magics 101
-				provider = { "i", 215815 },	-- Defensive Magics 101
+				qs = 215815,	-- Defensive Magics 101 (QS!)
 				maps = { ALTERAC_MOUNTAINS },
 			}),
 			q(79950, {	-- Demons and You
-				provider = { "i", 215817 },	-- Demons and You
+				qs = 215817,	-- Demons and You (QS!)
 				maps = { DESOLACE },
 			}),
 			q(81952, {	-- Everyday Etiquette
-				provider = { "i", 220348 },	-- Everyday Etiquette
+				qs = 220348,	-- Everyday Etiquette (QS!)
 				maps = { AZSHARA },
 			}),
 			q(78149, {	-- Fury of the Land
-				provider = { "i", 209851 },	-- Fury of the Land
+				qs = 209851,	-- Fury of the Land (QS!)
 				maps = { STONETALON_MOUNTAINS },
 			}),
 			q(79947, {	-- Geomancy: The Stone-Cold Truth
-				provider = { "i", 215683 },	-- Geomancy: The Stone-Cold Truth
+				qs = 215683,	-- Geomancy: The Stone-Cold Truth (QS!)
 				maps = { THOUSAND_NEEDLES },
 			}),
 			q(78146, {	-- Goaz Scrolls
-				provider = { "i", 209848 },	-- Goaz Scrolls
+				qs = 209848,	-- Goaz Scrolls (QS!)
 				maps = { WETLANDS },
 			}),
 			q(84399, {	-- Ka-Boom!
-				provider = { "i", 228136 },	-- Ka-Boom!
+				qs = 228136,	-- Ka-Boom! (QS!)
 				aqd = {
 					qg = 5497,	-- Jennea Cannon <Mage Trainer>
 					coord = { 49.5, 85.8, STORMWIND_CITY },
@@ -218,11 +218,11 @@ root(ROOTS.ExpansionFeatures, {
 				maps = { WINTERSPRING },
 			}),
 			q(81949, {	-- Legends of the Tidesages
-				provider = { "i", 220346 },	-- Legends of the Tidesages
+				qs = 220346,	-- Legends of the Tidesages (QS!)
 				maps = { TANARIS },
 			}),
 			q(84396, {	-- Magma or Lava?
-				provider = { "i", 228133 },	-- Magma or Lava?
+				qs = 228133,	-- Magma or Lava? (QS!)
 				aqd = {
 					qg = 5497,	-- Jennea Cannon <Mage Trainer>
 					coord = { 49.5, 85.8, STORMWIND_CITY },
@@ -234,15 +234,15 @@ root(ROOTS.ExpansionFeatures, {
 				maps = { BURNING_STEPPES },
 			}),
 			q(79951, {	-- Mummies: A Guide to the Unsavory Undead
-				provider = { "i", 215820 },	-- Mummies: A Guide to the Unsavory Undead
+				qs = 215820,	-- Mummies: A Guide to the Unsavory Undead (QS!)
 				maps = { BADLANDS },
 			}),
 			q(78124, {	-- Nar'thalas Almanac
-				provider = { "i", 209843 },	-- Nar'thalas Almanac, Vol. 74
+				qs = 209843,	-- Nar'thalas Almanac, Vol. 74 (QS!)
 				maps = { DARKSHORE },
 			}),
 			q(84402, {	-- Necromancy 101
-				provider = { "i", 228141 },	-- Necromancy 101
+				qs = 228141,	-- Necromancy 101 (QS!)
 				aqd = {
 					qg = 5497,	-- Jennea Cannon <Mage Trainer>
 					coord = { 49.5, 85.8, STORMWIND_CITY },
@@ -254,7 +254,7 @@ root(ROOTS.ExpansionFeatures, {
 				maps = { WESTERN_PLAGUELANDS },
 			}),
 			q(84397, {	-- Northern Kalimdor - A Comprehensive Guide
-				provider = { "i", 228134 },	-- Northern Kalimdor - A Comprehensive Guide
+				qs = 228134,	-- Northern Kalimdor - A Comprehensive Guide (QS!)
 				aqd = {
 					qg = 5497,	-- Jennea Cannon <Mage Trainer>
 					coord = { 49.5, 85.8, STORMWIND_CITY },
@@ -270,23 +270,23 @@ root(ROOTS.ExpansionFeatures, {
 				-- TODO: Wowhead doesn't list this quest's objectives yet.
 			}),
 			q(79093, {	-- Rumi of Gnomeregan: The Collected Works
-				provider = { "i", 208860 },	-- Rumi of Gnomeregan: The Collected Works
+				qs = 208860,	-- Rumi of Gnomeregan: The Collected Works (QS!)
 				maps = { WESTFALL, LOCH_MODAN },
 			}),
 			q(78148, {	-- Runes of the Sorceror-Kings
-				provider = { "i", 209850 },	-- Runes of the Sorcerer-Kings
+				qs = 209850,	-- Runes of the Sorcerer-Kings (QS!)
 				maps = { LOCH_MODAN },
 			}),
 			q(79952, {	-- RwlRwlRwlRwl!
-				provider = { "i", 215822 },	-- RwlRwlRwlRwl!
+				qs = 215822,	-- RwlRwlRwlRwl! (QS!)
 				maps = { DUSTWALLOW_MARSH },
 			}),
 			q(81947, {	-- Sanguine Sorcery
-				provider = { "i", 220345 },	-- Sanguine Sorcery
+				qs = 220345,	-- Sanguine Sorcery (QS!)
 				maps = { SWAMP_OF_SORROWS },
 			}),
 			q(84401, {	-- Scourge: Undead Menace or Misunderstood?
-				provider = { "i", 228140 },	-- Scourge: Undead Menace or Misunderstood?
+				qs = 228140,	-- Scourge: Undead Menace or Misunderstood? (QS!)
 				aqd = {
 					qg = 5497,	-- Jennea Cannon <Mage Trainer>
 					coord = { 49.5, 85.8, STORMWIND_CITY },
@@ -298,23 +298,23 @@ root(ROOTS.ExpansionFeatures, {
 				maps = { EASTERN_PLAGUELANDS },
 			}),
 			q(78143, {	-- Secrets of the Dreamers
-				provider = { "i", 209846 },	-- Secrets of the Dreamers
+				qs = 209846,	-- Secrets of the Dreamers (QS!)
 				maps = { WAILING_CAVERNS },
 			}),
 			q(81953, {	-- Stonewrought Design
-				provider = { "i", 220349 },	-- Stonewrought Design
+				qs = 220349,	-- Stonewrought Design (QS!)
 				maps = { BURNING_STEPPES },
 			}),
 			q(79095, {	-- The Apothecary's Metaphysical Primer
-				provider = { "i", 208185 },	-- The Apothecary's Metaphysical Primer
+				qs = 208185,	-- The Apothecary's Metaphysical Primer (QS!)
 				maps = { TIRISFAL_GLADES },
 			}),
 			q(78127, {	-- The Dalaran Digest
-				provider = { "i", 209844 },	-- The Dalaran Digest, Vol. 23
+				qs = 209844,	-- The Dalaran Digest, Vol. 23 (QS!)
 				maps = { SILVERPINE_FOREST },
 			}),
 			q(84400, {	-- The Knight and the Lady
-				provider = { "i", 228138 },	-- The Knight and the Lady
+				qs = 228138,	-- The Knight and the Lady (QS!)
 				aqd = {
 					qg = 5497,	-- Jennea Cannon <Mage Trainer>
 					coord = { 49.5, 85.8, STORMWIND_CITY },
@@ -326,11 +326,11 @@ root(ROOTS.ExpansionFeatures, {
 				maps = { EASTERN_PLAGUELANDS },
 			}),
 			q(79094, {	-- The Lessons of Ta'zo
-				provider = { "i", 207972 },	-- The Lessons of Ta'zo
+				qs = 207972,	-- The Lessons of Ta'zo (QS!)
 				maps = { ORGRIMMAR },
 			}),
 			q(84395, {	-- Undead Potatoes
-				provider = { "i", 228132 },	-- Undead Potatoes
+				qs = 228132,	-- Undead Potatoes (QS!)
 				aqd = {
 					qg = 5497,	-- Jennea Cannon <Mage Trainer>
 					coord = { 49.5, 85.8, STORMWIND_CITY },
@@ -342,7 +342,7 @@ root(ROOTS.ExpansionFeatures, {
 				maps = { WESTERN_PLAGUELANDS },
 			}),
 			q(81954, {	-- Venomous Journeys
-				provider = { "i", 220350 },	-- Venomous Journeys
+				qs = 220350,	-- Venomous Journeys (QS!)
 				maps = { THE_HINTERLANDS },
 			}),
 		},
