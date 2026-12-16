@@ -5383,7 +5383,8 @@ q(99681,{coords={
 [2352]={{53.1,35.4}}},e=14,isDaily=1,qgs={278488},g={
 i(264162,{e=14,f=55})}}),
 q(99631,{coords={
-[2352]={{53.8,33.7}}},description="Appears on the ground after taking a sleighride.",e=14,isDaily=1,g={
+[2351]={{51.5,54.6}},
+[2352]={{53.8,33.7}}},description="Appears on the ground after taking a sleighride.",e=14,isDaily=1,providers={{"o",706900}},g={
 i(264162,{e=14,f=55})}}),
 q(99644,{cost={{"i",290355,3}},description="Drops on the ground after successfully handing away first batch of Winter Veil Gifts.",e=14,isDaily=1,maps={2351,2352},providers={{"o",706918}},g={
 i(264162,{e=14,f=55})}}),

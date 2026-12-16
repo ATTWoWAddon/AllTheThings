@@ -2755,7 +2755,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				}),
 				q(99631, {	-- A Slightly Jostled Gift
 					description = "Appears on the ground after taking a sleighride.",
-					coord = { 53.8, 33.7, FOUNDERS_POINT },
+					provider = { "o", 706900 },	-- A Slightly Jostled Gift
+					coords = {
+						{ 53.8, 33.7, FOUNDERS_POINT },
+						{ 51.5, 54.6, RAZORWIND_SHORES },
+					},
 					isDaily = true,
 					groups = { i(ENCHANTED_SNOWFLAKE) },
 				}),
