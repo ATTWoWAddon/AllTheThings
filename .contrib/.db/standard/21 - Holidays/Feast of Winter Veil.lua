@@ -101,6 +101,7 @@ local STOLEN_PRESENT_GROUPS = {
 	i(116689, { timeline = { ADDED_6_0_2 } }),	-- Pineapple Lounge Cushion (TOY!)
 	i(128776, { timeline = { ADDED_6_2_2 } }),	-- Red Wooden Sled (TOY!)
 	i(187422, { timeline = { ADDED_10_0_2 } }),	-- Rockin' Rollin' Racer Customizer 19.9.3 (TOY!)
+	i(245580, { timeline = { ADDED_12_1_7 } }),	-- Rolling Snowball (TOY!)
 	i(116690, { timeline = { ADDED_6_0_2 } }),	-- Safari Lounge Cushion (TOY!)
 	i(116456, { timeline = { ADDED_6_0_2 } }),	-- Scroll of Storytelling (TOY!)
 	i(90888, { timeline = { ADDED_6_2_3 } }),	-- Special Edition Foot Ball (TOY!)
@@ -2697,11 +2698,19 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 					cost = { { "i", 290355, 12 } },	-- 12x Winter Veil Gift
 				}),
 				ach(62502),	-- Master of Merry Mayhem
-				ach(64370),	-- Season's Beatings
+				ach(64370, {	-- Season's Beatings
+					cr = 251195,	-- Rotten Pummeler <Minion of the Greench>
+				}),
 				ach(64369, {	-- Sockin' Around the Winter Veil Tree
 					cr = 251082,	-- Nasty Helper <Minion of the Greench>
 				}),
-				ach(64368),	-- That's Not For You
+				ach(64368, {	-- That's Not For You
+					crs = {
+						252652,	-- Greenchling Present Thief <Minion of the Greench>
+						252667,	-- Stolen Festive Present
+						252651,	-- Festive Present
+					},
+				}),
 				ach(64372),	-- Tree-fense
 			}),
 			n(QUESTS, {
@@ -2734,7 +2743,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 					isDaily = true,
 					groups = { i(ENCHANTED_SNOWFLAKE) },
 				}),
-				--o(629629) A Salvaged Gift
 				q(99681, {	-- A Slightly Damp Gift
 					qg = 278488,	-- A Slightly Damp Gift
 					coords = {
@@ -2770,6 +2778,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				i(ENCHANTED_SNOWFLAKE),
 			}),
 			n(TREASURES, {
+				o(629629, { 	-- A Salvaged Gift
+					coords = {
+						{ 40.9, 61.5, FOUNDERS_POINT },
+						{ 41.1, 43.2, FOUNDERS_POINT },
+					},
+				}),
 				o(569209, {	-- Candy Cane Gift Dispenser
 					coords = {
 						{ 53.7, 33.7, FOUNDERS_POINT },
