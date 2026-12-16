@@ -372,14 +372,16 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
 				groups = {
-					objective(1),	-- 0/1 Ghansurok baited with Nightsaber meat
+					objective(1, {	-- 0/1 Ghansurok baited with Nightsaber meat
+						description = "Use the Tender Nightsaber Haunch here to summon Ghansurok.",
+						provider = { "i", 274151 },	-- Tender Nightsaber Haunch
+						coord = { 69.4, 21.7, MAP.MOUNT_HYJAL },
+						cr = 249493,	-- Nightsaber Guardian
+					}),
 					objective(2, {	-- 0/1 Venom-dripping Heart
 						provider = { "i", 274162 },	-- Venom-dripping Heart
-						cr = 264867,	-- Ghansurok
-					}),
-					objective(3, {	-- 0/1 Tender Nightsaber Haunch
-						provider = { "i", 274151 },	-- Tender Nightsaber Haunch
-						cr = 249493,	-- Nightsaber Guardian
+						coord = { 69.4, 21.7, MAP.MOUNT_HYJAL },
+						cr = 264867,	-- Ghansurok <Blight of the Hills>
 					}),
 					i(275708),	-- Ghansurok Hide Tunic
 					i(275711),	-- Chimaera Wing Cape

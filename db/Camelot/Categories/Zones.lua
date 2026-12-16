@@ -5032,9 +5032,10 @@ s(308959,274718,{b=1,f=7,loc=47,requireSkill=164}),
 r(1252365,{b=1,itemID=251468,learnedAt=270,requireSkill=164,skillID=2938})}}),
 q(93444,{awp=16001,coords={
 [2482]={{68.6,44}}},lvl=56,qgs={41861},g={
-qo(1),
-qo(2,{crs={264867},providers={{"i",274162}}}),
-qo(3,{crs={249493},providers={{"i",274151}}}),
+qo(1,{coords={
+[2482]={{69.4,21.7}}},crs={249493},description="Use the Tender Nightsaber Haunch here to summon Ghansurok.",providers={{"i",274151}}}),
+qo(2,{coords={
+[2482]={{69.4,21.7}}},crs={264867},providers={{"i",274162}}}),
 s(309483,275708,{b=1,f=5,loc=42}),
 s(309485,275711,{b=1,f=3})}}),
 q(93952,{awp=16001,coords={
