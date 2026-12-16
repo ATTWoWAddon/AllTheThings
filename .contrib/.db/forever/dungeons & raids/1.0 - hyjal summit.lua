@@ -26,12 +26,13 @@ instanceroot(2981, {	-- Hyjal Summit
 			}),
 			q(99602, {	-- The Wild King Must Die
 				-- TODO: giver not on Wowhead yet; the quest text is Jereman's, who stays with Nythus inside the raid.
-				-- TODO: reward added by the Dec 15, 2026 hotfix (players who already finished it can claim it from Rix Xizzix in Booty Bay); not on Wowhead yet.
+				description = "Players who completed this quest before the Dec 15, 2026 hotfix can claim the Big Bauble Bag from Rix Xizzix <Lost and Found> in Booty Bay.",
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
 					objective(1, {	-- 0/1 Kill the Wild King
 						provider = { "n", 250079 },	-- Valdrus Blackthorne
 					}),
+					i(294110),	-- Big Bauble Bag
 				},
 			}),
 		}),
