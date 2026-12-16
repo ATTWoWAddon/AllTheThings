@@ -583,6 +583,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Explosive Runeshards detonated
 						provider = { "i", 276145 },	-- Explosive Runeshard
+						coord = { 53.5, 33.4, MAP.MOUNT_HYJAL },
 					}),
 					i(276337),	-- Thaelemaches' Talisman
 				},
