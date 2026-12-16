@@ -854,10 +854,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				},
 			}),
 			q(37332, {	-- Fungal Bundle
-				providers = {
-					{ "i", 119317 },	-- Curious Growth
-					{ "n",  82318 },	-- Umbraspore Giant
-				},
+				provider = { "n", 82318 },	-- Umbraspore Giant
 				coords = {
 					{ 51.8, 19.0, DRAENOR_SHADOWMOON_VALLEY },
 					{ 57.4, 21.6, DRAENOR_SHADOWMOON_VALLEY },

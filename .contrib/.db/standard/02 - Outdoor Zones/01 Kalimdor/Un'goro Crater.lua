@@ -236,10 +236,7 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				},
 			}),
 			q(24866, {	-- An Abandoned Research Camp
-				providers = {
-					{ "o", 161521 },	-- Research Equipment
-					{ "i",  11112 },	-- Research Equipment
-				},
+				provider = { "o", 161521 },	-- Research Equipment
 				coord = { 38.5, 66.1, UNGORO_CRATER },
 				timeline = { ADDED_4_0_3 },
 				qi = 11112,	-- Research Equipment (PQI!)
@@ -915,10 +912,7 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 			}),
 			-- #endif
 			q(24865, {	-- Is This Stuff Still Good?
-				providers = {
-					{ "o", 161526 },	-- Crate of Foodstuffs
-					{ "i",  11113 },	-- Crate of Foodstuffs
-				},
+				provider = { "o", 161526 },	-- Crate of Foodstuffs
 				coord = { 68.5, 36.5, UNGORO_CRATER },
 				timeline = { ADDED_4_0_3 },
 				qi = 11113,	-- Crate of Foodstuffs (PQI!)
@@ -931,10 +925,8 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 			}),
 			q(3845, {	-- It's a Secret to Everybody (2/3)
 				sourceQuest = 3844,	-- It's a Secret to Everybody (1/3)
-				providers = {
-					{ "i",  11107 },	-- A Small Pack
-					{ "o", 161504 },	-- A Small Pack
-				},
+				provider = { "o", 161504 },	-- A Small Pack
+				qi = 11107,	-- A Small Pack (PQI!)
 				coord = { 63.1, 68.5, UNGORO_CRATER },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 47,

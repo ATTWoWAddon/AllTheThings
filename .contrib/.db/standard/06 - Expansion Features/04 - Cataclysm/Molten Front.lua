@@ -348,10 +348,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 				}),
 				q(29298, {	-- A Smoke-Stained Locket
 					sourceAchievement = 5859,	-- Legacy of Leyara
-					providers = {
-						{ "i", 69854 },	-- Smoke-Stained Locket
-						{ "n", 11801 },	-- Rabine Saturna
-					},
+					provider = { "n", 11801 },	-- Rabine Saturna
+					qi = 69854,	-- Smoke-Stained Locket (PQI!)
 					maps = { MOONGLADE },
 					groups = {
 						i(69854, {	-- Smoke-Stained Locket
@@ -1408,10 +1406,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 				}),
 				q(29245, {	-- The Mysterious Seed
 					sourceQuest = 29214,	-- The Shadow Wardens
-					providers = {
-						{ "o", 208535 },	-- Dried Acorn
-						{ "i",  69675 },	-- Dried Acorn
-					},
+					provider = { "o", 208535 },	-- Dried Acorn
+					qi = 69675,	-- Dried Acorn (PQI!)
 					coord = { 70.1, 39.6, THE_MOLTEN_FRONT },
 				}),
 				q(29126, {	-- The Power of Malorne

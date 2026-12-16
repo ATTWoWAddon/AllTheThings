@@ -200,10 +200,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 			}),
 			q(26871, {	-- A Rock Amongst Many
 				sourceQuest = 26869,	-- Depth of the Depths
-				providers = {
-					{ "o", 204959 },	-- Gigantic Painite Cluster
-					{ "i",  60504 },	-- Painite Chunk
-				},
+				provider = { "o", 204959 },	-- Gigantic Painite Cluster
 				coord = { 66.3, 20.7, DEEPHOLM },
 				modelScale = 4,
 				lvl = 82,

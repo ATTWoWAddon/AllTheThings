@@ -275,17 +275,13 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				lvl = 65,
 			}),
 			q(9304, {	-- Document from the Front
-				providers = {
-					{ "i", 22975 },	-- A Smudged Document
-					{ "i", 22948 },	-- A Smudged Document
-				},
+				provider = { "i", 22975 },	-- A Smudged Document
+				qi = 22948,	-- A Smudged Document (PQI!)
 				lvl = 45,
 			}),
 			q(9301, {	-- Envelope from the Front
-				providers = {
-					{ "i", 22970 },	-- A Bloodstained Envelope
-					{ "i", 22930 },	-- A Bloodstained Envelope
-				},
+				provider = { "i", 22970 },	-- A Bloodstained Envelope
+				qi = 22930,	-- A Bloodstained Envelope (PQI!)
 				lvl = 45,
 			}),
 			q(9310, {	-- Faint Necrotic Crystal
@@ -434,18 +430,16 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				lvl = 65,
 			}),
 			q(9295, {	-- Letter from the Front
-				providers = {
-					{ "i", 22977 },	-- A Torn Letter
-					{ "i", 22932 },	-- A Torn Letter
-				},
+				provider = { "i", 22977 },	-- A Torn Letter
+				qi = 22932,	-- A Torn Letter (PQI!)
 				lvl = 45,
 			}),
 			q(9154, {	-- Light's Hope Chapel
 				providers = {
 					{ "n", 16241 },	-- Argent Recruiter <The Argent Dawn>
 					{ "n", 16255 },	-- Argent Scout <The Argent Dawn>
-					{ "i", 22595 },	-- Call to Arms Announcement
 				},
+				qi = 22595,	-- Call to Arms Announcement (PQI!)
 				coords = {
 					{ 64.5, 44.2, DARNASSUS },
 					{ 77.3, 42.8, DARNASSUS },
@@ -522,17 +516,13 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				},
 			}),
 			q(9302, {	-- Missive from the Front
-				providers = {
-					{ "i", 22973 },	-- A Crumpled Missive
-					{ "i", 22944 },	-- A Crumpled Missive
-				},
+				provider = { "i", 22973 },	-- A Crumpled Missive
+				qi = 22944,	-- A Crumpled Missive (PQI!)
 				lvl = 45,
 			}),
 			q(9299, {	-- Note from the Front
-				providers = {
-					{ "i", 22972 },	-- A Careworn Note
-					{ "i", 22945 },	-- A Careworn Note
-				},
+				provider = { "i", 22972 },	-- A Careworn Note
+				qi = 22945,	-- A Careworn Note (PQI!)
 				lvl = 45,
 			}),
 			q(12785, {	-- Orgrimmar (Troll)
@@ -554,10 +544,8 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				lvl = 65,
 			}),
 			q(9300, {	-- Page from the Front
-				providers = {
-					{ "i", 22974 },	-- A Ragged Page
-					{ "i", 22946 },	-- A Ragged Page
-				},
+				provider = { "i", 22974 },	-- A Ragged Page
+				qi = 22946,	-- A Ragged Page (PQI!)
 				lvl = 45,
 			}),
 			q(9085, {	-- Shadows of Doom

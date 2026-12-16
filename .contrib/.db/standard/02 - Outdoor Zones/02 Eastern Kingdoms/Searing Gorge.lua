@@ -552,7 +552,6 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 			}),
 			q(7704, {	-- Look at the Size of It!
 				providers = {
-					{ "i",  18950 },	-- Chambermaid Pillaclencher's Pillow
 					{ "o", 179832 },	-- Pillamaster's Ornate Pillow
 					{ "n",  14636 },	-- Chambermaid Pillaclencher
 				},
@@ -1066,10 +1065,7 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				description = "The Singed Letter will be on the ground after you finish escorting Dorius Stonetender.",
 				-- #endif
 				sourceQuest = 3367,	-- Suntara Stones (1/2)
-				providers = {
-					{ "i",  10443 },	-- Singed Letter
-					{ "o", 175704 },	-- Singed Letter
-				},
+				provider = { "o", 175704 },	-- Singed Letter
 				coord = { 74.5, 19.3, SEARING_GORGE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1146,10 +1142,8 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				},
 			}),
 			q(3181, {	-- The Horn of the Beast
-				providers = {
-					{ "i", 10000 },	-- Margol's Horn
-					{ "i", 10005 },	-- Margol's Gigantic Horn
-				},
+				provider = { "i", 10000 },	-- Margol's Horn
+				qi = 10005,	-- Margol's Gigantic Horn (PQI!)
 				coord = { 73.0, 77.2, SEARING_GORGE },
 				timeline = { REMOVED_4_0_3 },
 				maps = { LOCH_MODAN },

@@ -911,10 +911,8 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				description = "This quest gets marked as completed when you complete the quest 'Return the Statuette' (25805).",
 				-- #endif
 				sourceQuest = 285,	-- Search More Hovels
-				providers = {
-					{ "o", 259 },	-- Half-buried Barrel
-					{ "i", 2625 },	-- Menethil Statuette
-				},
+				provider = { "o", 259 },	-- Half-buried Barrel
+				qi = 2625,	-- Menethil Statuette (PQI!)
 				coord = { 14.0, 34.8, WETLANDS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1314,10 +1312,8 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 			}),
 			q(632, {	-- The Thandol Span (2/3)
 				sourceQuest = 631,	-- The Thandol Span (1/3)
-				providers = {
-					{ "o", 2652 },	-- Ebenezer Rustlocke's Corpse
-					{ "i", 4429 },	-- Deepfury's Orders
-				},
+				provider = { "o", 2652 },	-- Ebenezer Rustlocke's Corpse
+				qi = 4429,	-- Deepfury's Orders (PQI!)
 				coord = { 51.3, 8.0, WETLANDS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,

@@ -439,10 +439,8 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 							},
 						}),
 						q(13631, {	-- All Is Well That Ends Well
-							providers = {
-								{ "i", 46052 },	-- Reply-Code Alpha
-								{ "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
-							},
+							provider = { "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
+							qi = 46052,	-- Reply-Code Alpha (PQI!)
 							maps = { NORTHREND_DALARAN },
 							groups = {
 								i(46320),	-- Drape of the Skyherald
@@ -1278,10 +1276,8 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 							},
 						}),
 						q(13819, {	-- Heroic: All Is Well That Ends Well
-							providers = {
-								{ "i", 46053 },	-- Reply-Code Alpha
-								{ "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
-							},
+							provider = { "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
+							qs = 46053,	-- Reply-Code Alpha (QS!)
 							maps = { NORTHREND_DALARAN },
 							groups = {
 								i(45588),	-- Drape of the Skyborn
@@ -1944,10 +1940,8 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						},
 					}),
 					q(13631, {	-- All Is Well That Ends Well
-						providers = {
-							{ "i", 46052 },	-- Reply-Code Alpha
-							{ "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
-						},
+						provider = { "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
+						qi = 46052,	-- Reply-Code Alpha (PQI!)
 						maps = { NORTHREND_DALARAN },
 						groups = {
 							i(46320),	-- Drape of the Skyherald
@@ -2032,10 +2026,8 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						},
 					}),
 					q(13819, {	-- Heroic: All Is Well That Ends Well
-						providers = {
-							{ "i", 46053 },	-- Reply-Code Alpha
-							{ "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
-						},
+						provider = { "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
+						qs = 46053,	-- Reply-Code Alpha (QS!)
 						maps = { NORTHREND_DALARAN },
 						groups = {
 							i(45588),	-- Drape of the Skyborn

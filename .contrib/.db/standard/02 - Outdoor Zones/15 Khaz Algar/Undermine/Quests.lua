@@ -87,10 +87,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				}),
 				q(83142, {	-- Order of Magnitude
 					sourceQuests = { 83139 },	-- Mixed Messages (TODO: unsure)
-					providers = {
-						{ "i", 224772 },	-- Bounty from Gallywix (QS!/QI!)
-						{ "o", 456062 },	-- Dirty Scroll
-					},
+					provider = { "o", 456062 },	-- Dirty Scroll
 					coord = { 72.1, 78.5, THE_RINGING_DEEPS },
 					qi = 224772,	-- Bounty from Gallywix (PQI!)
 				}),

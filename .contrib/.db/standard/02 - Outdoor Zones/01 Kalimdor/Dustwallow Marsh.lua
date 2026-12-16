@@ -1379,10 +1379,8 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(1252, {	-- Lieutenant Paval Reethe (1/2) [A]
-				providers = {
-					{ "o", 21042 },	-- Theramore Guard Badge
-					{ "i", 5950 },	-- Reethe's Badge
-				},
+				provider = { "o", 21042 },	-- Theramore Guard Badge
+				qi = 5950,	-- Reethe's Badge (PQI!)
 				coord = { 29.8, 48.2, DUSTWALLOW_MARSH },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1404,10 +1402,8 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				qi = 5950,	-- Reethe's Badge (PQI!)
 			}),
 			q(1269, {	-- Lieutenant Paval Reethe [H]
-				providers = {
-					{ "o", 21042 },	-- Theramore Guard Badge
-					{ "i", 5950 },	-- Reethe's Badge (QI!) not prov
-				},
+				provider = { "o", 21042 },	-- Theramore Guard Badge
+				qi = 5950,	-- Reethe's Badge (PQI!)
 				coord = { 29.8, 48.2, DUSTWALLOW_MARSH },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -2468,10 +2464,8 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(1253, {	-- The Black Shield (1/3) [A]
-				providers = {
-					{ "o", 20992 },	-- Black Shield
-					{ "i", 5919 },	-- Blackened Iron Shield (QI!) not prov
-				},
+				provider = { "o", 20992 },	-- Black Shield
+				qi = 5919,	-- Blackened Iron Shield (PQI!)
 				coord = { 29.6, 48.5, DUSTWALLOW_MARSH },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2543,10 +2537,8 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				qi = 5919,	-- Blackened Iron Shield (PQI!)
 			}),
 			q(1251, {	-- The Black Shield (1/5) [H]
-				providers = {
-					{ "o", 20992 },	-- Black Shield
-					{ "i", 5919 },	-- Blackened Iron Shield (QI!) not prov
-				},
+				provider = { "o", 20992 },	-- Black Shield
+				qi = 5919,	-- Blackened Iron Shield (PQI!)
 				coord = { 29.6, 48.5, DUSTWALLOW_MARSH },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -2888,10 +2880,8 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				qi = 5917,	-- Spy's Report (PQI!)
 			}),
 			q(1238, {	-- The Lost Report
-				providers = {
-					{ "o", 20985 },	-- Loose Dirt
-					{ "i", 5917 },	-- Spy's Report (QI!) not prov
-				},
+				provider = { "o", 20985 },	-- Loose Dirt
+				qi = 5917,	-- Spy's Report (PQI!)
 				coord = { 55.4, 26.0, DUSTWALLOW_MARSH },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -2940,10 +2930,8 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				qi = 5917,	-- Spy's Report (PQI!)
 			}),
 			q(1219, {	-- The Orc Report
-				providers = {
-					{ "o", 20985 },	-- Loose Dirt
-					{ "i", 5917 },	-- Spy's Report (QI!) not prov
-				},
+				provider = { "o", 20985 },	-- Loose Dirt
+				qi = 5917,	-- Spy's Report (PQI!)
 				coord = { 55.4, 26.0, DUSTWALLOW_MARSH },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -3001,10 +2989,8 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 			}),
 			q(1239, {	-- The Severed Head
 				sourceQuest = 1238,	-- The Lost Report
-				providers = {
-					{ "o", 20985 },	-- Loose Dirt
-					{ "i", 5918 },	-- Defiant Orc Head
-				},
+				provider = { "o", 20985 },	-- Loose Dirt
+				qi = 5918,	-- Defiant Orc Head (PQI!)
 				coord = { 55.4, 26.0, DUSTWALLOW_MARSH },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,

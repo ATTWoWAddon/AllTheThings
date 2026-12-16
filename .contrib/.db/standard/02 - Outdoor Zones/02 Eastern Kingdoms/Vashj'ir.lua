@@ -984,10 +984,8 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					}),
 					q(25638, {	-- A Desperate Plea
 						sourceQuest = 25459,	-- Ophidophobia
-						providers = {
-							{ "o", 203128 },	-- Broken Bottle
-							{ "i",  62137 },	-- Soggy Note
-						},
+						provider = { "o", 203128 },	-- Broken Bottle
+						qi = 62137,	-- Soggy Note (PQI!)
 						coord = { 56.4, 30.0, VASHJIR_KELPTHAR_FOREST },
 					}),
 					q(25390, {	-- A Girl's Best Friend
@@ -1179,10 +1177,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					}),
 					q(25388, {	-- Crate of Crab Meat
 						sourceQuest = 25587,	-- Gimme Shelter
-						providers = {
-							{ "o", 202871 },	-- Sunken Crate
-							{ "i",  53061 },	-- Crate of Crab Meat
-						},
+						provider = { "o", 202871 },	-- Sunken Crate
 						coord = { 49.6, 40.8, VASHJIR_KELPTHAR_FOREST },
 						qi = 53061,	-- Crate of Crab Meat (PQI!)
 						groups = {

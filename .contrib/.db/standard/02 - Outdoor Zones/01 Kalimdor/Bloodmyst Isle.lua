@@ -440,10 +440,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(9557, {	-- Deciphering the Book
 					sourceQuest = 9550,	-- A Map to Where?
-					providers = {
-						{ "o", 181756 },	-- Battered Ancient Book
-						{ "i",  23851 },	-- Battered Journal
-					},
+					provider = { "o", 181756 },	-- Battered Ancient Book
 					coord = { 61.1, 41.8, BLOODMYST_ISLE },
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(13, 13, 1),
@@ -603,10 +600,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 						9694,	-- Blood Watch
 						-- #endif
 					},
-					providers = {
-						{ "o", 182032 },	-- Galaen's Journal
-						{ "i",  24237 },	-- Galaen's Journal
-					},
+					provider = { "o", 182032 },	-- Galaen's Journal
 					coord = { 37.5, 61.2, BLOODMYST_ISLE },
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(15, 15, 1),

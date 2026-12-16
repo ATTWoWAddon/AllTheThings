@@ -919,10 +919,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 			}),
 			q(27794, {	-- Return to Blam (A)
 				sourceQuest = 27912,	-- The Titans' Trove
-				providers = {
-					{ "o", 206374 },	-- Trove of the Watchers
-					{ "i",  62497 },	-- Eye of the Watchers
-				},
+				provider = { "o", 206374 },	-- Trove of the Watchers
 				coord = { 50.3, 53.3, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -938,10 +935,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 			}),
 			q(27888, {	-- Return to Blam (H)
 				sourceQuest = 27913,	-- The Titans' Trove
-				providers = {
-					{ "o", 206374 },	-- Trove of the Watchers
-					{ "i",  62497 },	-- Eye of the Watchers
-				},
+				provider = { "o", 206374 },	-- Trove of the Watchers
 				coord = { 50.2, 53.2, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,

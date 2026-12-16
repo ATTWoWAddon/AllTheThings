@@ -2492,10 +2492,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						groups = {
 							q(311, {	-- Return to Marleth
 								sourceQuest = 310,	-- Bitter Rivals
-								providers = {
-									{ "o",  270 },	-- Unguarded Thunder Ale Barrel
-									{ "i", 2666 },	-- Barrel of Thunder Ale (QI!)
-								},
+								provider = { "o", 270 },	-- Unguarded Thunder Ale Barrel
+								qi = 2666,	-- Barrel of Thunder Ale (PQI!)
 								coord = { 47.7, 52.7, DUN_MOROGH },
 								races = ALLIANCE_ONLY,
 								lvl = 2,

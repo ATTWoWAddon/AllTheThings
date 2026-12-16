@@ -162,10 +162,8 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 		n(QUESTS, {
 			q(36176, {	-- A Call for Huntsman
 				description = "This item can drop from any Draenor mob.",
-				providers = {
-					{ "i", 114877 },	-- Dirty Note
-					{ "n", 75043 },	-- Karnoth
-				},
+				provider = { "n", 75043 },	-- Karnoth
+				qs = 114877,	-- Dirty Note (QS!)
 				timeline = { ADDED_6_0_2 },
 				maps = {
 					FROSTFIRE_RIDGE,

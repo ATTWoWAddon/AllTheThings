@@ -1548,10 +1548,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 			},
 		}),
 		q(9332, {	-- Stealing Darnassus's Flame
-			providers = {
-				{ "o", 181334 },	-- Flame of Darnassus
-				{ "i", 23184 },	-- Flame of Darnassus (Provided)
-			},
+			provider = { "o", 181334 },	-- Flame of Darnassus
+			qs = 23184,	-- Flame of Darnassus (Provided) (QS!)
 			coords = {
 				-- #if AFTER CATA
 				{ 64.1, 46.7, DARNASSUS },
@@ -1568,10 +1566,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 			groups = FLAME_STEAL_REWARDS,
 		}),
 		q(9331, {	-- Stealing Ironforge's Flame
-			providers = {
-				{ "o", 181333 },	-- Flame of Ironforge
-				{ "i", 23183 },	-- Flame of Ironforge (Provided)
-			},
+			provider = { "o", 181333 },	-- Flame of Ironforge
+			qs = 23183,	-- Flame of Ironforge (Provided) (QS!)
 			coords = {
 				-- #if AFTER CATA
 				{ 65.2, 24.7, IRONFORGE },
@@ -1585,10 +1581,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 			groups = FLAME_STEAL_REWARDS,
 		}),
 		q(9324, {	-- Stealing Orgrimmar's Flame
-			providers = {
-				{ "o", 181336 },	-- Flame of Orgrimmar
-				{ "i", 23179 },	-- Flame of Orgrimmar (Provided)
-			},
+			provider = { "o", 181336 },	-- Flame of Orgrimmar
+			qs = 23179,	-- Flame of Orgrimmar (Provided) (QS!)
 			coords = {
 				-- #if AFTER CATA
 				{ 46.5, 37.6, ORGRIMMAR },
@@ -1602,10 +1596,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 			groups = FLAME_STEAL_REWARDS,
 		}),
 		q(11935, {	-- Stealing Silvermoon's Flame
-			providers = {
-				{ "o", 188129 },	-- Flame of Silvermoon
-				{ "i", 35568 },	-- Flame of Silvermoon (Provided)
-			},
+			provider = { "o", 188129 },	-- Flame of Silvermoon
+			qs = 35568,	-- Flame of Silvermoon (Provided) (QS!)
 			coord = { 69.7, 42.7, SILVERMOON_CITY },
 			timeline = { ADDED_2_0_3 },
 			races = ALLIANCE_ONLY,
@@ -1614,10 +1606,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 			groups = FLAME_STEAL_REWARDS,
 		}),
 		q(9330, {	-- Stealing Stormwind's Flame
-			providers = {
-				{ "o", 181332 },	-- Flame of Stormwind
-				{ "i", 23182 },	-- Flame of Stormwind (Provided)
-			},
+			provider = { "o", 181332 },	-- Flame of Stormwind
+			qs = 23182,	-- Flame of Stormwind (Provided) (QS!)
 			coords = {
 				-- #if AFTER CATA
 				{ 49.8, 72.9, STORMWIND_CITY },
@@ -1631,10 +1621,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 			groups = FLAME_STEAL_REWARDS,
 		}),
 		q(11933, {	-- Stealing the Exodar's Flame
-			providers = {
-				{ "o", 188128 },	-- Flame of the Exodar
-				{ "i", 35569 },	-- Flame of the Exodar (Provided)
-			},
+			provider = { "o", 188128 },	-- Flame of the Exodar
+			qs = 35569,	-- Flame of the Exodar (Provided) (QS!)
 			coord = { 40.8, 26.3, THE_EXODAR },
 			timeline = { ADDED_2_0_3 },
 			races = HORDE_ONLY,
@@ -1643,10 +1631,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 			groups = FLAME_STEAL_REWARDS,
 		}),
 		q(9326, {	-- Stealing the Undercity's Flame
-			providers = {
-				{ "o", 181335 },	-- Flame of the Undercity
-				{ "i", 23181 },	-- Flame of the Undercity (Provided)
-			},
+			provider = { "o", 181335 },	-- Flame of the Undercity
+			qs = 23181,	-- Flame of the Undercity (Provided) (QS!)
 			coords = {
 				-- #if AFTER CATA
 				{ 68.7, 8.50, UNDERCITY },
@@ -1660,10 +1646,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 			groups = FLAME_STEAL_REWARDS,
 		}),
 		q(9325, {	-- Stealing Thunder Bluff's Flame
-			providers = {
-				{ "o", 181337 },	-- Flame of Thunder Bluff
-				{ "i", 23180 },	-- Flame of Thunder Bluff (Provided)
-			},
+			provider = { "o", 181337 },	-- Flame of Thunder Bluff
+			qs = 23180,	-- Flame of Thunder Bluff (Provided) (QS!)
 			coords = {
 				-- #if AFTER CATA
 				{ 21.9, 27.3, THUNDER_BLUFF },

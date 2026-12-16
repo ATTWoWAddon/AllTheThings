@@ -1034,10 +1034,8 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 			}),
 			q(9475, {	-- Reclaiming the Eggs
 				sourceQuest = 9476,	-- In Pursuit of Featherbeard
-				providers = {
-					{ "o", 181643 },	-- Featherbeard's Remains
-					{ "i",  23695 },	-- Featherbeard's Map
-				},
+				provider = { "o", 181643 },	-- Featherbeard's Remains
+				qi = 23695,	-- Featherbeard's Map (PQI!)
 				coord = { 37.1, 71.5, THE_HINTERLANDS },
 				timeline = { ADDED_2_0_1, REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1156,10 +1154,8 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 			}),
 			q(2782, {	-- Rin'ji's Secret
 				sourceQuest = 2742,	-- Rin'ji is Trapped!
-				providers = {
-					{ "o", 142127 },	-- Rin'ji's Secret
-					{ "i", 8724 },	-- Rin'ji's Secret
-				},
+				provider = { "o", 142127 },	-- Rin'ji's Secret
+				qi = 8724,	-- Rin'ji's Secret (PQI!)
 				coord = { 86.3, 59.1, THE_HINTERLANDS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1816,7 +1812,6 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 					{ "o", 142712 },	-- Venom Bottle
 					{ "o", 142713 },	-- Venom Bottle
 					{ "o", 142714 },	-- Venom Bottle
-					{ "i",   9321 },	-- Venom Bottle
 				},
 				coords = {
 					{ 22.9, 57.8, THE_HINTERLANDS },

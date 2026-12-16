@@ -1542,10 +1542,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 			},
 			q(27057, {	-- Return to the Stead
 				sourceQuest = 27053,	-- Gahrron's Withering Cauldron
-				providers = {
-					{ "o", 176392 },	-- Scourge Cauldron
-					{ "i",  13193 },	-- Filled Gahrron's Withering Bottle
-				},
+				provider = { "o", 176392 },	-- Scourge Cauldron
 				coord = { 62.5, 58.5, WESTERN_PLAGUELANDS },
 				timeline = { ADDED_4_0_3 },
 				qi = 13193,	-- Filled Gahrron's Withering Bottle (PQI!)

@@ -472,10 +472,8 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(4127, {	-- Boat Wreckage
 				sourceQuest = 4125,	-- The Missing Courier (2)
-				providers = {
-					{ "o", 164909 },	-- Wrecked Row Boat
-					{ "i", 11462 },	-- Discarded Knife
-				},
+				provider = { "o", 164909 },	-- Wrecked Row Boat
+				qi = 11462,	-- Discarded Knife (PQI!)
 				coord = { 45.4, 65.0, FERALAS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1765,10 +1763,7 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(2903, {	-- The Battle Plans
 				sourceQuest = 2902,	-- Woodpaw Investigation
-				providers = {
-					{ "o", 142195 },	-- Woodpaw Battle Map
-					{ "i",   9266 },	-- Woodpaw Battle Plans
-				},
+				provider = { "o", 142195 },	-- Woodpaw Battle Map
 				coord = { 71.6, 55.9, FERALAS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1859,10 +1854,7 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 38,
 			}),
 			q(2978, {	-- The Gordunni Scroll
-				providers = {
-					{ "i",   9370 },	-- Gordunni Scroll
-					{ "o", 143980 },	-- Gordunni Scroll
-				},
+				provider = { "o", 143980 },	-- Gordunni Scroll
 				coords = {
 					{ 75.2, 28.7, FERALAS },
 					{ 80.8, 35.0, FERALAS },
@@ -2088,9 +2080,9 @@ maproot(KALIMDOR, FERALAS, {
 				sourceQuest = 2879,	-- The Stave of Equinex
 				providers = {
 					{ "o", 144063 },	-- Equinex Monolith
-					{ "i", 9306 },	-- Stave of Equinex
 					{ "i", 9307 },	-- A Sparkling Stone
 				},
+				qi = 9306,	-- Stave of Equinex (PQI!)
 				coord = { 38.9, 13.2, FERALAS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2246,10 +2238,8 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(4135, {	-- The Writhing Deep
 				sourceQuest = 4131,	-- The Woodpaw Gnolls
-				providers = {
-					{ "o", 164953 },	-- Large Leather Backpacks
-					{ "i", 11463 },	-- Undelivered Parcel
-				},
+				provider = { "o", 164953 },	-- Large Leather Backpacks
+				qi = 11463,	-- Undelivered Parcel (PQI!)
 				coord = { 73.3, 56.3, FERALAS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,

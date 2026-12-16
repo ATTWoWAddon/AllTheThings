@@ -2038,10 +2038,7 @@ maproot(KALIMDOR, TANARIS, {
 			}),
 			q(3914, {	-- Linken's Sword
 				sourceQuest = 3913,	-- A Grave Situation
-				providers = {
-					{ "o", 148504 },	-- A Conspicuous Gravestone
-					{ "i",  11162 },	-- Linken's Superior Sword
-				},
+				provider = { "o", 148504 },	-- A Conspicuous Gravestone
 				coord = { 53.9, 29.0, TANARIS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { UNGORO_CRATER },
@@ -2728,10 +2725,7 @@ maproot(KALIMDOR, TANARIS, {
 				},
 			}),
 			q(25421, {	-- The Grand Tablet (A)
-				providers = {
-					{ "o", 202474 },	-- Antediluvean Chest
-					{ "i",  52470 },	-- The Grand Tablet (QI!)
-				},
+				provider = { "o", 202474 },	-- Antediluvean Chest
 				coord = { 37.8, 84.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2743,10 +2737,7 @@ maproot(KALIMDOR, TANARIS, {
 				},
 			}),
 			q(25107, {	-- The Grand Tablet (H)
-				providers = {
-					{ "o", 202474 },	-- Antediluvean Chest
-					{ "i",  52470 },	-- The Grand Tablet (QI!)
-				},
+				provider = { "o", 202474 },	-- Antediluvean Chest
 				coord = { 37.8, 84.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,

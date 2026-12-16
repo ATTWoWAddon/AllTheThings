@@ -250,10 +250,8 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				},
 			}),
 			q(26617, {	-- An Old Sea Dog
-				providers = {
-					{ "i", 59143 },	-- Weather-Beaten Coin
-					{ "i", 59142 },	-- Weather-Beaten Coin
-				},
+				provider = { "i", 59143 },	-- Weather-Beaten Coin
+				qi = 59142,	-- Weather-Beaten Coin (PQI!)
 				coord = { 41.2, 61.3, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				cr = 43454,	-- "Good-Boy" Bruce
@@ -641,10 +639,8 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			}),
 			q(26810, {	-- Eliminate the Outcast (A)
 				sourceQuest = 26809,	-- Backdoor Dealings
-				providers = {
-					{ "i", 60374 },	-- Maywiki's Fetish
-					{ "n", 44084 },	-- Maywiki
-				},
+				provider = { "n", 44084 },	-- Maywiki
+				qi = 60374,	-- Maywiki's Fetish (PQI!)
 				coord = { 55.7, 42.2, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -657,10 +653,8 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			}),
 			q(26551, {	-- Eliminate the Outcast (H)
 				sourceQuest = 26550,	-- Backdoor Dealings
-				providers = {
-					{ "i", 58964 },	-- Chabal's Fetish
-					{ "n", 43098 },	-- Chabal
-				},
+				provider = { "n", 43098 },	-- Chabal
+				qi = 58964,	-- Chabal's Fetish (PQI!)
 				coord = { 34.5, 27.9, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
@@ -884,10 +878,8 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			},
 			q(26814, {	-- High Priest Venoxis (A)
 				sourceQuest = 26813,	-- Plunging Into Zul'Gurub
-				providers = {
-					{ "i", 60374 },	-- Maywiki's Fetish
-					{ "n", 44084 },	-- Maywiki
-				},
+				provider = { "n", 44084 },	-- Maywiki
+				qi = 60374,	-- Maywiki's Fetish (PQI!)
 				coord = { 82.1, 35.3, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -909,10 +901,8 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			}),
 			q(26555, {	-- High Priest Venoxis (H)
 				sourceQuest = 26554,	-- Plunging Into Zul'Gurub
-				providers = {
-					{ "i", 58964 },	-- Chabal's Fetish
-					{ "n", 43098 },	-- Chabal
-				},
+				provider = { "n", 43098 },	-- Chabal
+				qi = 58964,	-- Chabal's Fetish (PQI!)
 				coord = { 82.1, 35.3, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
@@ -950,10 +940,8 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 					26592,	-- Diffractory Chromascope
 					26434,	-- Primal Reagents of Power
 				},
-				providers = {
-					{ "n", 43096 },	-- Flem Gizzix
-					{ "i", 58490 },	-- Opened Mosh'Ogg Bounty
-				},
+				provider = { "n", 43096 },	-- Flem Gizzix
+				qi = 58490,	-- Opened Mosh'Ogg Bounty (PQI!)
 				coord = { 33.6, 29.1, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1324,10 +1312,10 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			q(26813, {	-- Plunging Into Zul'Gurub (A)
 				sourceQuest = 26812,	-- High Priestess Jeklik
 				providers = {
-					{ "i",  60374 },	-- Maywiki's Fetish
 					{ "n",  44084 },	-- Maywiki
 					{ "o", 204386 },	-- Zanzil's Portal
 				},
+				qi = 60374,	-- Maywiki's Fetish (PQI!)
 				coord = { 77.9, 44.1, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1340,10 +1328,10 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			q(26554, {	-- Plunging Into Zul'Gurub (H)
 				sourceQuest = 26553,	-- High Priestess Jeklik
 				providers = {
-					{ "i",  58964 },	-- Chabal's Fetish
 					{ "n",  43098 },	-- Chabal
 					{ "o", 204386 },	-- Zanzil's Portal
 				},
+				qi = 58964,	-- Chabal's Fetish (PQI!)
 				coord = { 78.0, 44.2, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1492,10 +1480,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			}),
 			q(26679, {	-- Return to Revilgaz
 				sourceQuest = 26678,	-- Doublerum
-				providers = {
-					{ "o", 204578 },	-- Barrel of Doublerum
-					{ "i",  59523 },	-- Doublerum
-				},
+				provider = { "o", 204578 },	-- Barrel of Doublerum
 				coord = { 40.6, 73.2, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				qi = 59523,	-- Doublerum (PQI!)
@@ -2121,10 +2106,10 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				description = "If you abandon this quest, talk to |cFFFFD700Maywiki|r at |cFFFFD700Explorers' League Digsite|r.",
 				sourceQuest = 26810,	-- Eliminate the Outcast
 				providers = {
-					{ "i",  60374 },	-- Maywiki's Fetish
 					{ "n",  44084 },	-- Maywiki
 					{ "o", 204372 },	-- Zanzil's Portal
 				},
+				qi = 60374,	-- Maywiki's Fetish (PQI!)
 				coord = { 61.2, 44.3, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2138,10 +2123,10 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				description = "If you abandon this quest, talk to |cFFFFD700Chabal|r in |cFFFFD700Hardwrench Hideaway|r.",
 				sourceQuest = 26551,	-- Eliminate the Outcast
 				providers = {
-					{ "i",  58964 },	-- Chabal's Fetish
 					{ "n",  43098 },	-- Chabal
 					{ "o", 204372 },	-- Zanzil's Portal
 				},
+				qi = 58964,	-- Chabal's Fetish (PQI!)
 				coord = { 61.1, 44.2, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,

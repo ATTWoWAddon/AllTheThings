@@ -1326,7 +1326,6 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(11531, {	-- Strange Engine Part
 					providers = {
 						{ "i",  34469 },	-- Strange Engine Part
-						{ "i",  34474 },	-- Strange Engine Part
 						{ "o", 182952 },	-- Steam Pump Flotsam
 					},
 					requireSkill = FISHING,

@@ -1118,10 +1118,8 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				races = HORDE_ONLY,
 			}),
 			q(361, {	-- A Letter Undelivered
-				providers = {
-					{ "i", 2839 },	-- A Letter to Yvette
-					{ "i", 2837 },	-- Thurman's Letter
-				},
+				provider = { "i", 2839 },	-- A Letter to Yvette
+				qi = 2837,	-- Thurman's Letter (PQI!)
 				coord = { 61.6, 52.6, TIRISFAL_GLADES },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,

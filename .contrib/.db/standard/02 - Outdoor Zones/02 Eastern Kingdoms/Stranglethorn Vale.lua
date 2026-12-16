@@ -1918,10 +1918,8 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			}),
 			q(328, {	-- The Hidden Key
 				sourceQuest = 200,	-- Bookie Herod
-				providers = {
-					{ "o", 287 },	-- Bookie Herod's Records
-					{ "i", 2719 },	-- Small Brass Key
-				},
+				provider = { "o", 287 },	-- Bookie Herod's Records
+				qi = 2719,	-- Small Brass Key (PQI!)
 				coord = { 43.7, 9.4, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2013,10 +2011,8 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			}),
 			q(329, {	-- The Spy Revealed!
 				sourceQuest = 328,	-- The Hidden Key
-				providers = {
-					{ "o", 288 },	-- Bookie Herod's Strongbox
-					{ "i", 2720 },	-- Muddy Note
-				},
+				provider = { "o", 288 },	-- Bookie Herod's Strongbox
+				qi = 2720,	-- Muddy Note (PQI!)
 				coord = { 32.2, 27.8, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,

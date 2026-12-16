@@ -5782,10 +5782,10 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			q(91420, {	-- Swap Meet
 				description = "Obtained the first time you harvest Desolate Deposit.",
 				providers = {
-					{ "i", 246504 },	-- Inscrutable Ore (QS!)
 					{ "o", 523491 },	-- Desolate Deposit
 					{ "o", 523512 },	-- Rich Desolate Deposit
 				},
+				qs = 246504,	-- Inscrutable Ore (QS!)
 				timeline = { ADDED_11_2_0 },
 			}),
 		}),

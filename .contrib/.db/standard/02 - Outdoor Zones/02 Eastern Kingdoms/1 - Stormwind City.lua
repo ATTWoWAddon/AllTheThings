@@ -1030,9 +1030,9 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				sourceQuest = 7642,	-- Collection of Goods
 				providers = {
 					{ "n", 928 },	-- Lord Grayson Shadowbreaker <Paladin Trainer>
-					{ "i", 18753 },	-- Arcanite Barding
 					{ "n", 14566 },	-- Ancient Equine Spirit
 				},
+				qi = 18753,	-- Arcanite Barding (PQI!)
 				coords = {
 					-- #if AFTER WRATH
 					{ 48.6, 50.0, STORMWIND_CITY },
@@ -1250,9 +1250,9 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				sourceQuest = 7643,	-- Ancient Equine Spirit
 				providers = {
 					{ "n", 14566 },	-- Ancient Equine Spirit
-					{ "i", 18792 },	-- Blessed Arcanite Barding
 					{ "n", 928 },	-- Lord Grayson Shadowbreaker <Paladin Trainer>
 				},
+				qi = 18792,	-- Blessed Arcanite Barding (PQI!)
 				coords = {
 					-- #if AFTER WRATH
 					{ 48.6, 50.0, STORMWIND_CITY },

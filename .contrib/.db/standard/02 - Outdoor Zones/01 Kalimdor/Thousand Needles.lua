@@ -1640,10 +1640,8 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 			}),
 			q(1194, {	-- Rizzle's Schematics
 				sourceQuest = 1190,	-- Keeping Pace
-				providers = {
-					{ "o", 20805 },	-- Rizzle's Unguarded Plans
-					{ "i", 5866 },	-- Sample of Indurium Ore
-				},
+				provider = { "o", 20805 },	-- Rizzle's Unguarded Plans
+				qi = 5866,	-- Sample of Indurium Ore (PQI!)
 				coord = { 77.22, 77.39, THOUSAND_NEEDLES },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 29,

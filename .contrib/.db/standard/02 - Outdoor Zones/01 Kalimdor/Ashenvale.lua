@@ -924,28 +924,22 @@ maproot(KALIMDOR, ASHENVALE, {
 				qi = 23780,	-- Diabolical Plans (PQI!)
 			}),
 			q(9520, {	-- Diabolical Plans [Alliance]
-				providers = {
-					{ "i", 23777 },	-- Diabolical Plans
-					{ "i", 23780 },	-- Diabolical Plans
-				},
+				provider = { "i", 23777 },	-- Diabolical Plans
+				qi = 23780,	-- Diabolical Plans (PQI!)
 				timeline = { ADDED_2_0_1, REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 27,
 			}),
 			q(26447, {	-- Diabolical Plans [Horde]
-				providers = {
-					{ "i", 23797 },	-- Diabolical Plans
-					{ "i", 23798 },	-- Diabolical Plans
-				},
+				provider = { "i", 23797 },	-- Diabolical Plans
+				qi = 23798,	-- Diabolical Plans (PQI!)
 				coord = { 81.5, 69.1, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 			}),
 			q(9535, {	-- Diabolical Plans [Horde]
-				providers = {
-					{ "i", 23797 },	-- Diabolical Plans
-					{ "i", 23798 },	-- Diabolical Plans
-				},
+				provider = { "i", 23797 },	-- Diabolical Plans
+				qi = 23798,	-- Diabolical Plans (PQI!)
 				timeline = { ADDED_2_0_1, REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 27,

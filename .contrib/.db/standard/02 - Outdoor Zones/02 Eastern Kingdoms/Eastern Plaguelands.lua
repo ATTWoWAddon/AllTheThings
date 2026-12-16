@@ -2725,7 +2725,6 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				providers = {
 					{ "n",  10926 },	-- Pamela Redpath
 					{ "o", 177544 },	-- Joseph's Chest
-					{ "i",  15328 },	-- Joseph's Key
 				},
 				coords = {
 					-- #if AFTER WRATH
@@ -2748,7 +2747,6 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				providers = {
 					{ "n",  10926 },	-- Pamela Redpath
 					{ "o", 177544 },	-- Joseph's Chest
-					{ "i",  15328 },	-- Joseph's Key
 				},
 				coord = { 32.4, 83.5, EASTERN_PLAGUELANDS },
 				timeline = { ADDED_4_0_3 },
@@ -3568,10 +3566,8 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 			}),
 			q(27551, {	-- The Baroness' Missive
 				sourceQuest = 27525,	-- Guardians of Stratholme
-				providers = {
-					{ "i", 61378 },	-- The Baroness' Missive
-					{ "i", 61377 },	-- The Baroness' Missive
-				},
+				provider = { "i", 61378 },	-- The Baroness' Missive
+				qi = 61377,	-- The Baroness' Missive (PQI!)
 				coord = { 29.4, 19.6, EASTERN_PLAGUELANDS },
 				timeline = { ADDED_4_0_3 },
 				crs = {

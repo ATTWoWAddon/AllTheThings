@@ -537,10 +537,8 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 			}),
 			q(1527, {	-- Call of Fire (5/5)
 				sourceQuest = 1526,	-- Call of Fire (4/5)
-				providers = {
-					{ "o", 61934 },	-- Brazier of the Dormant Flame
-					{ "i", 6654 },	-- Torch of the Eternal Flame
-				},
+				provider = { "o", 61934 },	-- Brazier of the Dormant Flame
+				qi = 6654,	-- Torch of the Eternal Flame (PQI!)
 				coord = { 38.9, 58.2, DUROTAR },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -786,10 +784,8 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				},
 			}),
 			q(819, {	-- Chen's Empty Keg (1/3)
-				providers = {
-					{ "o", 3238 },	-- Chen's Empty Keg
-					{ "i", 4926 },	-- Chen's Empty Keg
-				},
+				provider = { "o", 3238 },	-- Chen's Empty Keg
+				qs = 4926,	-- Chen's Empty Keg (QS!)
 				coords = {
 					{ 37.9, 16.1, THE_BARRENS },
 					{ 43.8, 12.2, THE_BARRENS },
@@ -2705,10 +2701,8 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 			}),
 			q(902, {	-- Samophlange (4/4)
 				sourceQuest = 901,	-- Samophlange (3/4)
-				providers = {
-					{ "o", 4141 },	-- Control Console
-					{ "i", 5054 },	-- Samophlange
-				},
+				provider = { "o", 4141 },	-- Control Console
+				qi = 5054,	-- Samophlange (PQI!)
 				coord = { 52.41, 11.60, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 10,

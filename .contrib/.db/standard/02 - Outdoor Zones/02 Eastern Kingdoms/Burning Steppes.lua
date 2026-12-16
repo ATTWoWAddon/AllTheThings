@@ -198,10 +198,8 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				races = HORDE_ONLY,
 			}),
 			q(44926, {	-- A Familiar Axe to Grind
-				providers = {
-					{ "i", 142344 },	-- Broken Axe Blade
-					{ "n", 115805 },	-- Hoddruc Bladebender
-				},
+				provider = { "n", 115805 },	-- Hoddruc Bladebender
+				qs = 142344,	-- Broken Axe Blade (QS!)
 				coord = { 46.8, 44.6, BURNING_STEPPES },
 				timeline = { ADDED_7_1_5 },
 				requireSkill = BLACKSMITHING,

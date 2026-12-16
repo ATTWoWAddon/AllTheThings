@@ -310,8 +310,8 @@ maproot(KALIMDOR, TELDRASSIL, {
 						providers = {
 							{ "n", 2077 },	-- Melithar Staghelm
 							{ "n", 2079 },	-- Conservator Ilthalaine
-							{ "i", 60400 },	-- Forbidden Sigil
 						},
+						qi = 60400,	-- Forbidden Sigil (PQI!)
 						coords = {
 							-- #if AFTER MOP
 							{ 45.9, 72.9, SHADOWGLEN },
@@ -1722,10 +1722,8 @@ maproot(KALIMDOR, TELDRASSIL, {
 				},
 			}),
 			q(930, {	-- The Glowing Fruit
-				providers = {
-					{ "o", 6751 },	-- Strange Fruited Plant
-					{ "i", 5189 },	-- Glowing Fruit
-				},
+				provider = { "o", 6751 },	-- Strange Fruited Plant
+				qi = 5189,	-- Glowing Fruit (PQI!)
 				coords = {
 					-- #if AFTER CATA
 					{ 57.6, 63.0, TELDRASSIL },
@@ -1899,10 +1897,8 @@ maproot(KALIMDOR, TELDRASSIL, {
 				-- #if AFTER CATA
 				description = "Give the Shimmering Frond to Denalan at the east end of Lake Al'Ameth (59.9, 59.8) to ensure you get the next quest.",
 				-- #endif
-				providers = {
-					{ "o", 6752 },	-- Strange Fronded Plant
-					{ "i", 5190 },	-- Shimmering Frond
-				},
+				provider = { "o", 6752 },	-- Strange Fronded Plant
+				qi = 5190,	-- Shimmering Frond (PQI!)
 				coords = {
 					-- #if AFTER CATA
 					{ 37.3, 25.5, TELDRASSIL },

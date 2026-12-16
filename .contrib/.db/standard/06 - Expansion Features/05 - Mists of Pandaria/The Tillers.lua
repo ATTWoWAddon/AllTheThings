@@ -445,10 +445,8 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				q(31937, {	-- "Thunder King" Pest Repellers
 					description = "You never have to loot a Vintage Bug Sprayer ever again!",
 					sourceQuest = 30523,	-- Growing the Farm II: The Broken Wagon
-					providers = {
-						{ "i",  89813 },	-- "Thunder King" Pest Repellers
-						{ "o", 215162 },	-- Pest Repeller
-					},
+					provider = { "o", 215162 },	-- Pest Repeller
+					qs = 89813,	-- "Thunder King" Pest Repellers (QS!)
 					coord = { 53.2, 51.8, VALLEY_OF_THE_FOUR_WINDS },
 				}),
 				q(31329, {	-- A Beautiful Brooch
@@ -1198,10 +1196,8 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				q(31936, {	-- The "Jinyu Princess" Irrigation System
 					description = "You never have to loot a Rusty Watering Can ever again!",
 					sourceQuest = 30516,	-- Growing the Farm I: A Little Problem
-					providers = {
-						{ "i",  89812 },	-- "Jinyu Princess" Irrigation System
-						{ "o", 215135 },	-- Sprinkler
-					},
+					provider = { "o", 215135 },	-- Sprinkler
+					qs = 89812,	-- "Jinyu Princess" Irrigation System (QS!)
 					coord = { 51.7, 48.7, VALLEY_OF_THE_FOUR_WINDS },
 				}),
 				q(31534, {	-- The Beginner's Brew
@@ -1242,10 +1238,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				}),
 				q(31315, {	-- The Heartland Legacy
 					sourceQuest = 31314,	-- Old Man Thistle's Treasure
-					providers = {
-						{ "o", 213767 },	-- Hidden Treasure
-						{ "i",  86421 },	-- Old Man Thistle's Almanac
-					},
+					provider = { "o", 213767 },	-- Hidden Treasure
 					coord = { 31.5, 53.3, VALLEY_OF_THE_FOUR_WINDS_CAVERN_OF_ENDLESS_ECHOES },
 					qi = 86421,	-- Old Man Thistle's Almanac (PQI!)
 					groups = {

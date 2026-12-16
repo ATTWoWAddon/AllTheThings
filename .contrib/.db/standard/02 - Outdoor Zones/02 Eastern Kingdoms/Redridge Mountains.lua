@@ -803,9 +803,9 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				sourceQuest = 94,	-- A Watchful Eye
 				providers = {
 					{ "o",   31 },	-- Old Lion Statue
-					{ "i", 1083 },	-- Glyph of Azora (QI!)
 					{ "o",   76 },	-- An Empty Jar
 				},
+				qi = 1083,	-- Glyph of Azora (PQI!)
 				coord = { 84.3, 46.9, REDRIDGE_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,

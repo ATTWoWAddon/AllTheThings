@@ -1146,10 +1146,8 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 			}),
 			q(25846, {	-- Grundig Darkcloud, Chieftain of the Grimtotem
 				sourceQuest = 25822,	-- Armaments for War
-				providers = {
-					{ "n", 41229 },	-- Force Commander Valen
-					{ "i", 56061 },	-- Alliance Weapon Crates
-				},
+				provider = { "n", 41229 },	-- Force Commander Valen
+				qi = 56061,	-- Alliance Weapon Crates (PQI!)
 				coord = { 71.1, 79.7, STONETALON_MOUNTAINS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,

@@ -1193,8 +1193,8 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				providers = {
 					{ "i", 4433 },	-- Waterlogged Envelope
 					{ "o", 2656 },	-- Waterlogged Letter
-					{ "i", 4432 },	-- Sully Balloo's Letter
 				},
+				qi = 4432,	-- Sully Balloo's Letter (PQI!)
 				coord = { 44.3, 92.9, ARATHI_HIGHLANDS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1604,9 +1604,9 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				sourceQuest = 644,	-- Sigil of Trollbane
 				providers = {
 					{ "n", 2703 },	-- Zengu
-					{ "i", 4467 },	-- Sigil of Ignaeus
 					{ "o", 2703 },	-- Trollbane's Tomb
 				},
+				qi = 4467,	-- Sigil of Ignaeus (PQI!)
 				coord = { 73.8, 33.8, ARATHI_HIGHLANDS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1614,10 +1614,8 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 			}),
 			q(646, {	-- Trol'kalar (2/2)
 				sourceQuest = 645,	-- Trol'kalar (1/2)
-				providers = {
-					{ "o", 2703 },	-- Trollbane's Tomb
-					{ "i", 4468 },	-- Sheathed Trol'kalar
-				},
+				provider = { "o", 2703 },	-- Trollbane's Tomb
+				qi = 4468,	-- Sheathed Trol'kalar (PQI!)
 				coord = { 28.9, 59.6, ARATHI_HIGHLANDS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,

@@ -393,10 +393,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				q(2977, {	-- Return to Ironforge
 					sourceQuest = 2954,	-- The Stone Watcher
-					providers = {
-						{ "o", 142343 },	-- Uldum Pedestal
-						{ "i", 6064 },	-- Miniature Platinum Discs
-					},
+					provider = { "o", 142343 },	-- Uldum Pedestal
+					qi = 6064,	-- Miniature Platinum Discs (PQI!)
 					coord = { 37.7, 81.5, TANARIS },
 					timeline = { REMOVED_4_0_3 },
 					maps = { IRONFORGE },
@@ -405,10 +403,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				q(2967, {	-- Return to Thunder Bluff
 					sourceQuest = 2954,	-- The Stone Watcher
-					providers = {
-						{ "o", 142343 },	-- Uldum Pedestal
-						{ "i", 6064 },	-- Miniature Platinum Discs
-					},
+					provider = { "o", 142343 },	-- Uldum Pedestal
+					qi = 6064,	-- Miniature Platinum Discs (PQI!)
 					coord = { 37.7, 81.5, TANARIS },
 					timeline = { REMOVED_4_0_3 },
 					maps = { THUNDER_BLUFF },

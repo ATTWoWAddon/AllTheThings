@@ -2418,10 +2418,8 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10395, {	-- The Dark Missive
-					providers = {
-						{ "i", 29588 },	-- Burning Legion Missive
-						{ "i", 29589 },	-- Burning Legion Missive
-					},
+					provider = { "i", 29588 },	-- Burning Legion Missive
+					qi = 29589,	-- Burning Legion Missive (PQI!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(58, 58, 10),
 				}),
@@ -2837,10 +2835,8 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10393, {	-- Vile Plans
-					providers = {
-						{ "i", 29590 },	-- Burning Legion Missive
-						{ "i", 29589 },	-- Burning Legion Missive
-					},
+					provider = { "i", 29590 },	-- Burning Legion Missive
+					qi = 29589,	-- Burning Legion Missive (PQI!)
 					races = HORDE_ONLY,
 					lvl = lvlsquish(58, 58, 10),
 				}),

@@ -717,10 +717,8 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 			}),
 			q(29782, {	-- Stronger Than Bone
 				sourceQuest = 29778,	-- Rewritten Wisdoms
-				providers = {
-					{ "o", 209673 },	-- Jade Tiger Pillar
-					{ "i",  76174 },	-- Jade Tiger Pillar (QI!)
-				},
+				provider = { "o", 209673 },	-- Jade Tiger Pillar
+				qi = 76174,	-- Jade Tiger Pillar (PQI!)
 				coord = { 26.4, 33.7, THE_WANDERING_ISLE_STARTING_ZONE },
 				groups = {
 					i(157020, {	-- Humble Cudgel

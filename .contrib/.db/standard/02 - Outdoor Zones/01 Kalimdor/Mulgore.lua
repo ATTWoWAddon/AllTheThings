@@ -51,10 +51,8 @@ maproot(KALIMDOR, MULGORE, {
 						},
 					}),
 					q(24857, {	-- Attack on Camp Narache
-						providers = {
-							{ "o", 3076 },	-- Dirt-stained Map
-							{ "i", 4850 },	-- Bristleback Attack Plans
-						},
+						provider = { "o", 3076 },	-- Dirt-stained Map
+						qi = 4850,	-- Bristleback Attack Plans (PQI!)
 						coord = { 63.3, 82.6, MULGORE },
 						timeline = { ADDED_3_3_0, REMOVED_4_0_3 },
 						races = HORDE_ONLY,
@@ -68,8 +66,8 @@ maproot(KALIMDOR, MULGORE, {
 						providers = {
 							{ "i", 4851 },	-- Dirt-stained Map
 							{ "o", 3076 },	-- Dirt-stained Map
-							{ "i", 4850 },	-- Bristleback Attack Plans
 						},
+						qi = 4850,	-- Bristleback Attack Plans (PQI!)
 						coord = { 63.3, 82.6, MULGORE },
 						timeline = { REMOVED_3_3_0 },
 						races = HORDE_ONLY,

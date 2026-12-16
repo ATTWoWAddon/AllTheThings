@@ -326,10 +326,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					},
 				}),
 				q(7499, {	-- Codex of Defense
-					providers = {
-						{ "i", 18357 },	-- Codex of Defense
-						{ "n", 14383 },	-- Lorekeeper Kildrath
-					},
+					provider = { "n", 14383 },	-- Lorekeeper Kildrath
+					qs = 18357,	-- Codex of Defense (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { WARRIOR },
@@ -512,10 +510,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					lvl = 54,
 				}),
 				q(7505, {	-- Frost Shock and You
-					providers = {
-						{ "i", 18363 },	-- Frost Shock and You
-						{ "n", 14381 },	-- Lorekeeper Javon
-					},
+					provider = { "n", 14381 },	-- Lorekeeper Javon
+					qs = 18363,	-- Frost Shock and You (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					-- #if BEFORE TBC
@@ -528,10 +524,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					},
 				}),
 				q(7498, {	-- Garona: A Study on Stealth and Treachery
-					providers = {
-						{ "i", 18356 },	-- Garona: A Study on Stealth and Treachery
-						{ "n", 14383 },	-- Lorekeeper Kildrath
-					},
+					provider = { "n", 14383 },	-- Lorekeeper Kildrath
+					qs = 18356,	-- Garona: A Study on Stealth and Treachery (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { ROGUE },
@@ -543,10 +537,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					},
 				}),
 				q(7502, {	-- Harnessing Shadows
-					providers = {
-						{ "i", 18360 },	-- Harnessing Shadows
-						{ "n", 14382 },	-- Lorekeeper Mykos
-					},
+					provider = { "n", 14382 },	-- Lorekeeper Mykos
+					qs = 18360,	-- Harnessing Shadows (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { WARLOCK },
@@ -556,10 +548,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					},
 				}),
 				q(7504, {	-- Holy Bologna: What the Light Won't Tell You
-					providers = {
-						{ "i", 18362 },	-- Holy Bologna: What the Light Won't Tell You
-						{ "n", 14381 },	-- Lorekeeper Javon
-					},
+					provider = { "n", 14381 },	-- Lorekeeper Javon
+					qs = 18362,	-- Holy Bologna: What the Light Won't Tell You (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { PRIEST },
@@ -760,10 +750,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					},
 				}),
 				q(7500, {	-- The Arcanist's Cookbook
-					providers = {
-						{ "i", 18358 },	-- The Arcanist's Cookbook
-						{ "n", 14383 },	-- Lorekeeper Kildrath
-					},
+					provider = { "n", 14383 },	-- Lorekeeper Kildrath
+					qs = 18358,	-- The Arcanist's Cookbook (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { MAGE },
@@ -800,10 +788,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					},
 				}),
 				q(7506, {	-- The Emerald Dream...
-					providers = {
-						{ "i", 18364 },	-- The Emerald Dream
-						{ "n", 14381 },	-- Lorekeeper Javon
-					},
+					provider = { "n", 14381 },	-- Lorekeeper Javon
+					qs = 18364,	-- The Emerald Dream (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { DRUID },
@@ -896,10 +882,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					}},
 				}),
 				q(7503, {	-- The Greatest Race of Hunters
-					providers = {
-						{ "i", 18361 },	-- The Greatest Race of Hunters
-						{ "n", 14382 },	-- Lorekeeper Mykos
-					},
+					provider = { "n", 14382 },	-- Lorekeeper Mykos
+					qs = 18361,	-- The Greatest Race of Hunters (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { HUNTER },
@@ -923,10 +907,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					isBreadcrumb = true,
 				}),
 				q(7501, {	-- The Light and How To Swing It
-					providers = {
-						{ "i", 18359 },	-- The Light and How to Swing It
-						{ "n", 14382 },	-- Lorekeeper Mykos
-					},
+					provider = { "n", 14382 },	-- Lorekeeper Mykos
+					qs = 18359,	-- The Light and How to Swing It (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { PALADIN },

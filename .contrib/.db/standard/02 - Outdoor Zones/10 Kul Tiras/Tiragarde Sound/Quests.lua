@@ -1227,10 +1227,8 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				},
 			}),
 			q(48778, {	-- Stone Soup
-				providers = {
-					{ "i", 152666 },	-- Recipe Rock (QS!)
-					{ "o", 276837 },	-- Recipe Rock
-				},
+				provider = { "o", 276837 },	-- Recipe Rock
+				qs = 152666,	-- Recipe Rock (QS!)
 				coord = { 56.1, 17.9, TIRAGARDE_SOUND },
 				races = ALLIANCE_ONLY,
 				groups = {

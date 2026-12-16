@@ -281,9 +281,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					sourceQuest = 3444,	-- The Stone Circle
 					providers = {
 						{ "n",  7771 },	-- Marvon Rivetseeker
-						{ "i",  10466 },	-- Atal'ai Stone Circle
 						{ "o", 148836 },	-- Altar of Hakkar
 					},
+					qi = 10466,	-- Atal'ai Stone Circle (PQI!)
 					coord = { 52.6, 45.8, TANARIS },
 					timeline = { REMOVED_4_0_3 },
 					lvl = 46,
@@ -363,10 +363,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				q(3373, {	-- The Essence of Eranikus
 					description = "Interact with the Essence Font located in the back corner of the room after you defeat Eranikus to turn in this quest and loot the Essence of Eranikus.",
-					providers = {
-						{ "i",  10454 },	-- Essence of Eranikus
-						{ "o", 148512 },	-- Essence Font
-					},
+					provider = { "o", 148512 },	-- Essence Font
+					qs = 10454,	-- Essence of Eranikus (QS!)
 					timeline = { REMOVED_4_0_3 },
 					lvl = 48,
 					groups = {
