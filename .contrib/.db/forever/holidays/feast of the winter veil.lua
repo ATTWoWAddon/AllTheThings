@@ -397,7 +397,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 			}),
 			q(6964, {	-- The Reason for the Season (Horde)
 				qg = 9550,	-- Furmund
-				coord = { 51.0, 71.1, MAP.ORGRIMMAR },
+				coord = { 50.7, 65.3, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				isYearly = true,
 				lvl = 10,
