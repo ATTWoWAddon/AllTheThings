@@ -92,7 +92,13 @@ def main():
     # Exercise every direction, including a second overwrite after returning to Git.
     cycle = (['repo', 'actions', 'release', 'actions', 'repo', 'release', 'repo']
             if 'release' in channels else ['repo', 'actions', 'repo', 'actions', 'repo'])
-    client = native_client(TOOLS)
+    # Run the real source switches through the same installed launchers used
+    # on an older checkout. The disposable source tree may predate the client.
+    manager = native_client(TOOLS)
+    subprocess.run([*manager, '--install-hook'], check=True)
+    subprocess.run([*manager, '--check-hook'], check=True)
+    runtime = Path(git('rev-parse', '--path-format=absolute', '--git-common-dir')) / 'att-db-sync'
+    client = native_client(runtime)
     print(f"Testing native DB client: {' '.join(client)}", flush=True)
     for channel in cycle:
         command = [*client, '--source', channel]

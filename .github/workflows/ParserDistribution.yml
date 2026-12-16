@@ -153,7 +153,8 @@ jobs:
       - name: Run DB sync tests
         working-directory: tools
         run: python -m unittest discover -s tests/db_sync -p "test_*.py"
-      # Always switch between Git and this run's artifact more than once to catch overwrite bugs.
+      # Install the reviewed tools in this disposable source clone and check their fingerprint.
+      # Exercise its installed launchers repeatedly to catch overwrite bugs after source changes.
       # Trusted runs also test Release if both files exist for this exact commit. Publication can
       # finish later, so a green first run may cover only Git and Actions. Re-run after publishing.
       - name: Switch live DB sources with the native client

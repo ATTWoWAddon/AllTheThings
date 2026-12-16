@@ -28,7 +28,7 @@ function Get-OptionalGitValue {
 	if ($LASTEXITCODE -eq 0) { return $output }
 }
 
-function Install-CheckoutHook {
+function Invoke-CheckoutHookManager([string]$Action) {
 	# Share the Git hook installer across platforms. Use Git for Windows' Bash,
 	# since bash.exe on PATH may point to a different filesystem under WSL.
 	$bashPath = '/bin/bash'
@@ -41,8 +41,9 @@ function Install-CheckoutHook {
 		}
 	}
 	$installer = (Join-Path $PSScriptRoot 'sync-db.sh').Replace('\', '/')
-	& $bashPath $installer --install-hook
-	if ($LASTEXITCODE -ne 0) { throw 'Could not install the checkout hook' }
+	& $bashPath $installer $Action
+	# Preserve the comparison result (2) separately from an installer error (1).
+	exit $LASTEXITCODE
 }
 
 function Get-SourceRepositories {
@@ -750,7 +751,7 @@ try {
 	$releaseRepo = $env:ATT_DB_RELEASE_REPOSITORY
 	if (-not $releaseRepo) { $releaseRepo = 'ATTWoWAddon/AllTheThings-DB' }
 	$force = $false
-	$install = $false
+	$hookAction = $null
 	for ($i = 0; $i -lt $args.Count; $i++) {
 		$option, $value = $args[$i] -split '=', 2
 		if ($option -in '--source','--repo','--release-repo','--run-id') {
@@ -761,7 +762,9 @@ try {
 		}
 		switch ($option) {
 			{ $_ -in '-h','--help' } {
-				Write-Output 'sync-db.ps1 [--source auto|repo|release|actions] [--repo OWNER/REPO] [--release-repo OWNER/REPO] [--run-id ID] [--force] [--install-hook]'
+				Write-Output 'sync-db.ps1 [--source auto|repo|release|actions] [--repo OWNER/REPO] [--release-repo OWNER/REPO] [--run-id ID] [--force]'
+				Write-Output 'sync-db.ps1 --install-hook | --check-hook | --update-hook | --rollback-hook'
+				Write-Output 'Compare with this copy using --check-hook (exit 2 if different or absent). Hook operations work offline.'
 				Write-Output 'Default: try Release, Actions, the last verified download, then the tracked DB.'
 				exit 0
 			}
@@ -770,7 +773,10 @@ try {
 			'--release-repo' { $releaseRepo = $value }
 			'--run-id' { $requestedRun = $value }
 			'--force' { $force = $true }
-			'--install-hook' { $install = $true }
+			{ $_ -cin '--install-hook','--check-hook','--update-hook','--rollback-hook' } {
+				if ($args.Count -ne 1) { throw "Use $option on its own" }
+				$hookAction = $option
+			}
 			default { throw "Unknown option: $option" }
 		}
 	}
@@ -781,7 +787,8 @@ try {
 	if ($null -ne $requestedRun -and ($requestedRun -notmatch '^[1-9][0-9]*$' -or $source -ne 'actions' -or -not $requestedRepo)) {
 		throw '--run-id requires a positive run ID, --source actions and --repo OWNER/REPO'
 	}
-	if ($install) { Install-CheckoutHook } else { Start-DbSync }
+	if ($hookAction) { Invoke-CheckoutHookManager $hookAction }
+	Start-DbSync
 	exit 0
 } catch {
 	[Console]::Error.WriteLine("db sync: $($_.Exception.Message)")

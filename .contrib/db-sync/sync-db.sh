@@ -16,12 +16,15 @@ die() {
 usage() {
 	cat <<'HELP'
 Usage: sync-db.sh [--source auto|repo|release|actions] [--force]
-				[--release-repo OWNER/REPO] [--repo OWNER/REPO] [--run-id ID]
-		sync-db.sh --install-hook
+	[--release-repo OWNER/REPO] [--repo OWNER/REPO] [--run-id ID]
+Usage: sync-db.sh --install-hook | --check-hook | --update-hook | --rollback-hook
 
 Default: try Release, Actions, the last verified download, then the tracked DB.
 Use --source repo to restore the tracked DB. --force discards unstaged DB edits.
---install-hook installs or updates automatic downloads after a checkout.
+--install-hook   Install or update automatic downloads after a checkout.
+--check-hook     Compare the installed client with this copy (exit 2 if different or absent).
+--update-hook    Update an installed client from this copy without changing Git settings.
+--rollback-hook  Restore the previous native client offline.
 HELP
 }
 
@@ -30,10 +33,13 @@ requested_repo=
 requested_run=
 release_repo=${ATT_DB_RELEASE_REPOSITORY:-ATTWoWAddon/AllTheThings-DB}
 force=false
-install=false
+hook_action=
+argument_count=$#
 while (( $# )); do
 	case $1 in
-		--install-hook) install=true ;;
+		--install-hook|--check-hook|--update-hook|--rollback-hook)
+			[[ $argument_count = 1 ]] || die "Use $1 on its own"
+			hook_action=$1 ;;
 		--force) force=true ;;
 		-h|--help) usage; exit 0 ;;
 		--source|--repo|--release-repo|--run-id)
@@ -78,11 +84,11 @@ configure_hash() {
 	command -v "${hash_command[0]}" >/dev/null || die "No checksum tool available for $1."
 }
 
-if $install; then
+if [[ -n $hook_action ]]; then
 	# Hook fingerprints have a separate, fixed SHA-256 allowlist.
 	configure_hash sha256
 	source "$script_dir/install-hook.sh"
-	install_hook
+	manage_hook "$hook_action"
 	exit 0
 fi
 
