@@ -726,7 +726,6 @@ inst(78790,{awp=16001,icon=409547,isRaid=1,lvl=60,zoneTextAreaIDs={16871,17180},
 h(-12,{
 ach(62035,{
 crit(116061,{achID=62035,id=8,providers={{"n",259912}}}),
-crit(116066,{achID=62035,id=6,providers={{"n",259911}}}),
 crit(116068,{achID=62035,id=7,providers={{"n",259905}}})})}),
 h(-31,{
 faction(2819,{icon=1394958})}),
@@ -795,6 +794,9 @@ s(310653,278611,{f=6,loc=46,spellID=1308511}),
 s(310659,278656,{f=6,loc=47,spellID=1308351}),
 s(310657,278616,{f=5,loc=45}),
 crit(116067,{achID=62035,id=1})}),
+n(259911,{
+s(310783,278940,{f=4,loc=40}),
+crit(116066,{achID=62035,id=6})}),
 h(-63,{
 r(1306522,{b=1,itemID=279297,learnedAt=300,requireSkill=333,skillID=2940}),
 r(1306542,{b=1,itemID=279317,learnedAt=300,requireSkill=197,skillID=2948}),
