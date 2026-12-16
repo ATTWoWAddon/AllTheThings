@@ -3942,7 +3942,8 @@ OnInitForPopout = function(self, group)
 
 	app.HandleEvent("OnNewPopoutGroup", self.data)
 	-- Sort any content added to the Popout data by the Global sort (not for popped out difficulty groups)
-	if not (self.data.difficultyID or self.data.instanceID) then
+	-- 'skipPopoutSort': the group's content is already in the order it should show (sorting very large lists lags)
+	if not (self.data.difficultyID or self.data.instanceID or self.data.skipPopoutSort) then
 		app.Sort(self.data.g, app.SortDefaults.Global)
 	end
 

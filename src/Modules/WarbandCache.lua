@@ -172,6 +172,8 @@ function api.ShowList()
 		icon = app.asset("Interface_Quest_header"),
 		description = Text("WARBAND_CACHE_LIST_DESC", "Quests the game reports as completed on your Warband, but that none of the characters ATT knows about has completed. Some were done on deleted characters, some may be missing from ATT's Account-Wide quest list, and some may never have been completed at all."),
 		visible = true,
+		-- already sorted by questID: sorting thousands of quests by name lags the game
+		skipPopoutSort = true,
 		g = {},
 	};
 	for _,questID in ipairs(questIDs) do
