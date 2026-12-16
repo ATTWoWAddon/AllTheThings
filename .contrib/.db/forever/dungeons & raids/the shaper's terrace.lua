@@ -65,17 +65,26 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			}),
 			q(95925, {	-- Mapping the Way Forward
 				qg = 8256,	-- Curator Thorius
-				qi = 271770,	-- Explorers' League Cartographer's Kit (PQI!)
 				coord = { 71.4, 16.2, MAP.IRONFORGE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 55,
 				groups = {
-					objective(1),	-- 0/1 Pillar of Assimilation
-					objective(2),	-- 0/1 The Achromatic Crystal
-					objective(3),	-- 0/1 The Western Gates
-					objective(4),	-- 0/1 The Regrowth Vestibule
-					objective(5),	-- 0/1 The Unearthed Stone Watcher
+					objective(1, {	-- 0/1 Pillar of Assimilation
+						provider = { "i", 271770 },	-- Explorers' League Cartographer's Kit
+					}),
+					objective(2, {	-- 0/1 The Achromatic Crystal
+						provider = { "i", 271770 },	-- Explorers' League Cartographer's Kit
+					}),
+					objective(3, {	-- 0/1 The Western Gates
+						provider = { "i", 271770 },	-- Explorers' League Cartographer's Kit
+					}),
+					objective(4, {	-- 0/1 The Regrowth Vestibule
+						provider = { "i", 271770 },	-- Explorers' League Cartographer's Kit
+					}),
+					objective(5, {	-- 0/1 The Unearthed Stone Watcher
+						provider = { "i", 271770 },	-- Explorers' League Cartographer's Kit
+					}),
 					i(279908),	-- Crystal-Infused Cleaver
 					i(279910),	-- Beastslayer's Trident
 					i(279912),	-- Faintly Glowing Orb

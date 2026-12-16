@@ -1215,12 +1215,13 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 			q(86812, {	-- Transmuted Tincture
 				sourceQuest = 86927,	-- Running Firewater
 				qg = 235906,	-- Elder Bramblesnap
-				qi = 235509,	-- Satyrweed Tincture (PQI!)
 				coord = { 41.6, 19.6, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 47,
 				groups = {
-					objective(1),	-- 0/3 Satyrweed Tincture tested
+					objective(1, {	-- 0/3 Satyrweed Tincture tested
+						provider = { "i", 235509 },	-- Satyrweed Tincture
+					}),
 					i(255731),	-- Manual: Powerful Poultice
 				},
 			}),

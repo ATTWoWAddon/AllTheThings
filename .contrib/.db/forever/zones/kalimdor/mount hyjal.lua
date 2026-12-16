@@ -574,7 +574,6 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(97010, {	-- Blind Vengeance
 				sourceQuest = 97009,	-- Maerion's Misery
 				qg = 267097,	-- Maerion Thaelemaches
-				qi = 276145,	-- Explosive Runeshard (PQI!)
 				coords = {
 					{ 53.4, 33.4, MAP.MOUNT_HYJAL },
 					{ 63.2, 25.8, MAP.MOUNT_HYJAL },
@@ -582,7 +581,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
 				groups = {
-					objective(1),	-- 0/1 Explosive Runeshards detonated
+					objective(1, {	-- 0/1 Explosive Runeshards detonated
+						provider = { "i", 276145 },	-- Explosive Runeshard
+					}),
 					i(276337),	-- Thaelemaches' Talisman
 				},
 			}),
@@ -1382,12 +1383,13 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(96303, {	-- Memory Mist
 				sourceQuest = 93584,	-- Cult Closure
 				qg = 254915,	-- Thisalee Crow <Druid of the Talon>
-				qi = 273857,	-- Enchanted Branch (PQI!)
 				coord = { 69.0, 49.8, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/5 Wisp released
+					objective(1, {	-- 0/5 Wisp released
+						provider = { "i", 273857 },	-- Enchanted Branch
+					}),
 				},
 			}),
 			q(93197, {	-- Mending Communications
@@ -1511,13 +1513,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(92169, {	-- Paying Back the Pact
 				sourceQuest = 90647,	-- The Staff of the Mountain
 				qg = 40833,	-- Tiala Whitemane
-				qi = 267079,	-- Staff of the Mountain (PQI!)
 				coord = { 68.8, 50.4, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
 					objective(1),	-- 0/10 Slay Blackthorne Pact Members
-					objective(2),	-- 0/1 Test the Staff of the Mountain
+					objective(2, {	-- 0/1 Test the Staff of the Mountain
+						provider = { "i", 267079 },	-- Staff of the Mountain
+					}),
 				},
 			}),
 			q(96301, {	-- Power Wash
@@ -2551,12 +2554,13 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(95273, {	-- Water of Hyjal
 				qg = 256626,	-- Fennar Mossmane
-				qi = 274373,	-- Barkskin Purification Tonic (PQI!)
 				coord = { 20.2, 78.2, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1),	-- 0/1 Secrets of the depths discovered
+					objective(1, {	-- 0/1 Secrets of the depths discovered
+						provider = { "i", 274373 },	-- Barkskin Purification Tonic
+					}),
 					i(275390),	-- Shallow Bindings
 					i(275434),	-- Murkborn Girdle
 				},
