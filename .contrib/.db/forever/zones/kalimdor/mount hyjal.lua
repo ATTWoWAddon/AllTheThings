@@ -1527,14 +1527,19 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96301, {	-- Power Wash
+				sourceQuest = 93444,	-- Bait the Beast
 				qg = 264795,	-- Marn Euhorn <Cenarion Circle>
-				qi = 274162,	-- Venom-dripping Heart (PQI!)
 				coord = { 68.4, 46.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1, {	-- 0/1 Vacant Heart
+					objective(1, {	-- Well of Eternity entered with the chimaera heart
+						provider = { "i", 274162 },	-- Venom-dripping Heart
+						coord = { 74.3, 39.0, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Vacant Heart
 						provider = { "i", 274163 },	-- Vacant Heart
+						coord = { 74.3, 39.0, MAP.MOUNT_HYJAL },
 					}),
 				},
 			}),
