@@ -623,6 +623,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(93521, {	-- Challenger of the Gods
+				sourceQuest = 92169,	-- Paying Back the Pact
 				provider = { "o", 710894 },	-- Bookshelf
 				qi = 270301,	-- Ve'han's Research Notes (PQI!)
 				coord = { 76.9, 35.4, MAP.MOUNT_HYJAL },
@@ -1550,11 +1551,12 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(99670, {	-- Return to Jereman
+				sourceQuest = 92833,	-- Ve'han's Fall
 				qg = 40833,	-- Tiala Whitemane
 				coord = { 68.8, 50.4, MAP.MOUNT_HYJAL },
 				lvl = 54,
 				groups = {
-					i(275738),	-- Jereman Band
+					i(275738),	-- Jereman's Bauble
 				},
 			}),
 			q(95611, {	-- Rites of Respect
