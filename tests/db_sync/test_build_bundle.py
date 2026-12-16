@@ -61,14 +61,14 @@ class BuildBundleTests(unittest.TestCase):
         return repo, git("rev-parse", "HEAD")
 
     @staticmethod
-    def write_flavor(tree, flavor):
+    def write_flavor(tree, flavor, xml=FLAVOR_DB):
         directory = tree / "db" / flavor
         directory.mkdir(parents=True)
-        (directory / "Database.xml").write_bytes(FLAVOR_DB)
+        (directory / "Database.xml").write_bytes(xml)
         (directory / "content.lua").write_bytes(LUA)
         (directory / "NameDB.lua").write_bytes(NAMES)
 
-    def build(self, repo, sha, *, preview=False, drift=False):
+    def build(self, repo, sha, *, preview=False, drift=False, xml=FLAVOR_DB):
         output = repo / "outputs"
         result = repo / "github-output"
         args = ["build_bundle.py", "--repo", str(repo), "--commit", sha,
@@ -78,7 +78,7 @@ class BuildBundleTests(unittest.TestCase):
         def simulate_windows_parser(checkout, source_repo, source_commit):
             self.assertEqual((source_repo, source_commit), (repo, sha))
             for flavor in build_bundle.FLAVORS:
-                self.write_flavor(checkout, flavor)
+                self.write_flavor(checkout, flavor, xml)
             if drift:
                 (checkout / "db/Mists/NameDB.lua").write_bytes(NAMES.replace(b"Wanderer", b"Changed"))
         with patch.object(sys, "argv", args), patch.object(build_bundle, "parse_flavors", simulate_windows_parser):
@@ -101,8 +101,23 @@ class BuildBundleTests(unittest.TestCase):
                                 manifest.read_bytes())
                 with zipfile.ZipFile(archive) as bundle:
                     self.assertEqual(bundle.read("Standard/content.lua"), LUA)
+                    self.assertEqual(bundle.read("Standard/Database.xml"), FLAVOR_DB)
                 hashes = [hashlib.sha256(path.read_bytes()).hexdigest() for path in (archive, manifest)]
                 self.assertEqual(fields["proof"], f"db-proof-{key}-sha256-" + "-".join(hashes))
+
+    def test_current_xml_keeps_lf_and_rejects_a_mismatched_parser(self):
+        repo, _ = self.create_source("sha1")
+        (repo / ".gitattributes").write_bytes(b"*.lua text eol=crlf\n*.xml text eol=lf\n")
+        sha = self.commit_at(repo, "2026-12-16T00:00:00Z", "export XML with LF")
+        with self.assertRaisesRegex(ValueError, "generated DB differs"):
+            self.build(repo, sha)
+        self.assertFalse((repo / "github-output").exists())
+        xml = FLAVOR_DB.replace(b"\r\n", b"\n")
+        output, fields = self.build(repo, sha, xml=xml)
+        with zipfile.ZipFile(output / f"db-{fields['key']}.zip") as bundle:
+            for flavor in (*build_bundle.FLAVORS, *build_bundle.PREVIEWS):
+                self.assertEqual(bundle.read(f"{flavor}/Database.xml"), xml)
+                self.assertEqual(bundle.read(f"{flavor}/content.lua"), LUA)
 
     def test_checkout_rejects_wrong_width_and_preview_has_no_proof(self):
         repo, sha = self.create_source("sha256")

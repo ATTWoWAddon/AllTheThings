@@ -154,9 +154,10 @@ def write_bundle(db, baseline, files, output, key):
     with zipfile.ZipFile(archive, "w") as bundle:
         for name in sorted(files):
             data = (db / name).read_bytes()
-            # The checkout attributes for generated Lua and XML specify CRLF.
-            # Parser embeds some literal LF in its output on Windows.
-            if name.split("/", 1)[0] in FLAVORS and name.endswith((".lua", ".xml")):
+            # Windows Parser embeds some literal LF in Lua, which Git checks
+            # out with CRLF. Preserve the source revision's exact Database.xml
+            # bytes. Its Parser already writes LF (older revisions use CRLF).
+            if name.split("/", 1)[0] in FLAVORS and name.endswith(".lua"):
                 data = data.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
             if name not in original_files or (baseline / name).read_bytes() != data:
                 differences.append(name)
