@@ -1399,6 +1399,10 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 					{ 50.3, 67.2, MAP.ASHENVALE },
 				},
 				races = ALLIANCE_ONLY,
+				sym = {{"select","itemID",
+					2507,	-- Laminated Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11305, {	-- Dense Shortbow
 						isLimited = true,

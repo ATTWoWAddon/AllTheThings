@@ -1449,6 +1449,10 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 			n(14301, {	-- Brinna Valanaar <Bowyer>
 				coord = { 12.0, 78.4, MAP.AZSHARA },
 				races = ALLIANCE_ONLY,
+				sym = {{"select","itemID",
+					3027,	-- Heavy Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11305),	-- Dense Shortbow
 				},

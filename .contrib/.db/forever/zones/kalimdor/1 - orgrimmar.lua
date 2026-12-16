@@ -1348,7 +1348,9 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				races = HORDE_ONLY,
 				sym = {{ "select", "itemID",
 					11303,	-- Fine Shortbow
+					3027,	-- Heavy Recurve Bow
 					11307,	-- Massive Longbow
+					3026,	-- Reinforced Bow
 					11306,	-- Sturdy Recurve
 				}},
 			}),

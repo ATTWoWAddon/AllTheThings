@@ -2123,6 +2123,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				races = ALLIANCE_ONLY,
 				sym = {{ "select", "itemID",
 					11303,	-- Fine Shortbow
+					2506,	-- Hornwood Recurve Bow
+					2507,	-- Laminated Recurve Bow
 				}},
 				groups = {
 					i(287063, {	-- Serrated Knife

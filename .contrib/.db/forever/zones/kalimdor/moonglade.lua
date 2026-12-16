@@ -780,6 +780,14 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 			}),
 			n(12029, {	-- Narianna <Bowyer>
 				coord = { 53.2, 42.6, MAP.MOONGLADE },
+				sym = {{"select","itemID",
+					3027,	-- Heavy Recurve Bow
+					2506,	-- Hornwood Recurve Bow
+					2507,	-- Laminated Recurve Bow
+					2505,	-- Polished Shortbow
+					3026,	-- Reinforced Bow
+					2504,	-- Worn Shortbow
+				}},
 				groups = {
 					i(11308, {	-- Sylvan Shortbow
 						isLimited = true,

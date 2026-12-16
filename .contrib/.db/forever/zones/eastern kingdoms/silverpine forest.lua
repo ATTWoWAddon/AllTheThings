@@ -1206,6 +1206,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 			n(9553, {	-- Nadia Vernon <Bowyer>
 				coord = { 45.0, 39.4, MAP.SILVERPINE_FOREST },
 				races = HORDE_ONLY,
+				sym = {{"select","itemID",
+					2507,	-- Laminated Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11304, {	-- Fine Longbow
 						isLimited = true,

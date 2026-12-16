@@ -2539,6 +2539,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 			}),
 			n(2839, {	-- Haren Kanmae <Superior Bowyer>
 				coord = { 28.3, 74.6, MAP.STRANGLETHORN_VALE },
+				sym = {{"select","itemID",
+					3027,	-- Heavy Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11305, {	-- Dense Shortbow
 						isLimited = true,

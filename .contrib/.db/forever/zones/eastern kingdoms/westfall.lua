@@ -1013,6 +1013,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 			n(1668, {	-- William MacGregor <Bowyer>
 				coord = { 57.7, 53.7, MAP.WESTFALL },
 				races = ALLIANCE_ONLY,
+				sym = {{"select","itemID",
+					2507,	-- Laminated Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11304, {	-- Fine Longbow
 						isLimited = true,

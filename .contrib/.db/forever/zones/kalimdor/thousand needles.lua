@@ -1114,6 +1114,10 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 			n(9551, {	-- Starn <Gunsmith & Bowyer>
 				coord = { 45.0, 50.6, MAP.THOUSAND_NEEDLES },
 				races = HORDE_ONLY,
+				sym = {{"select","itemID",
+					3027,	-- Heavy Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11305, {	-- Dense Shortbow
 						isLimited = true,
