@@ -41,7 +41,7 @@ has_other_hooks() {
 # A client is identified by its files, not HEAD. The reviewed tools may come
 # from a different clone, or be installed while an older commit is checked out.
 client_key() (
-	local dir=$1 name digest
+	local dir=$1 name digest records
 	local files=()
 	[[ -d $dir && ! -L $dir ]] || return 1
 	cd -- "$dir" || return 1
@@ -52,15 +52,23 @@ client_key() (
 		[[ -f $name && -s $name && ! -L $name ]] || return 1
 		files+=("$name")
 	done
-	# Hash the ordered list of named file digests so that file boundaries matter.
-	digest=$("${hash_command[@]}" "${files[@]}" | "${hash_command[@]}" | cut -d ' ' -f 1) || return 1
+	# Git for Windows defaults to " *" before each filename, Unix to two
+	# spaces. Request binary mode everywhere so identical clients have one ID.
+	records=$("${hash_command[@]}" -b "${files[@]}") || return 1
+	if [[ ${3:-} = legacy-text ]]; then
+		# Early Unix installations hashed the text marker. The fixed filenames
+		# contain no asterisks, so only the marker changes, never a file digest.
+		records=${records//\*/ }
+	fi
+	digest=$(printf '%s\n' "$records" | "${hash_command[@]}" | cut -d ' ' -f 1) || return 1
 	[[ $digest =~ ^[0-9a-f]{64}$ ]] || return 1
 	printf 'sha256-%s\n' "$digest"
 )
 
 verify_client() {
-	[[ $1 =~ ^sha256-[0-9a-f]{64}$ && -x $clients/$1/sync-db.sh &&
-		$(client_key "$clients/$1" installed) = "$1" ]]
+	[[ $1 =~ ^sha256-[0-9a-f]{64}$ && -x $clients/$1/sync-db.sh ]] || return 1
+	[[ $(client_key "$clients/$1" installed) = "$1" ||
+		$(client_key "$clients/$1" installed legacy-text) = "$1" ]]
 }
 
 save_client() {
@@ -238,6 +246,10 @@ manage_hook() (
 		candidate=$(client_key "$script_dir" source) || die 'Incomplete client source'
 		if [[ -f $selection ]]; then
 			verify_client "$active" || die "Installed client failed verification: $clients/$active"
+			# A different marker alone must not displace the rollback target.
+			if [[ $candidate != "$active" && $(client_key "$script_dir" source legacy-text) = "$active" ]]; then
+				candidate=$active
+			fi
 		fi
 		if [[ $action = --check-hook ]]; then
 			if [[ -z $active ]]; then echo 'No native client installed. Run --install-hook.'; exit 2; fi

@@ -102,7 +102,9 @@ The [manager](../.contrib/db-sync/install-hook.sh) fingerprints the six native
 files with SHA-256 and stores complete copies under `att-db-sync/clients/`
 in the common Git directory. The two lines in `att-db-sync/active-client`
 identify the active and previous copies. Their fingerprints depend on the
-tool files, independently of the DB commit ID. Only one update runs at a
+tool files, independently of the DB commit ID. An explicit binary marker
+keeps identical client files on Windows and Unix under the same ID. The
+manager also verifies earlier Unix fingerprints for rollback. Only one update runs at a
 time. A single rename switches both selections after verification. In-flight
 syncs can finish using their original directory. Installing the same copy
 again keeps the rollback target.

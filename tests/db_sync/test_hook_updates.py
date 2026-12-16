@@ -1,5 +1,6 @@
 """Exercise the native hook manager offline, including real linked checkouts."""
 
+import hashlib
 import shutil
 import subprocess
 import unittest
@@ -33,6 +34,35 @@ class HookUpdateTests(OfflineRepository):
 
     def selected(self):
         return self.selection.read_text(encoding="ascii").splitlines()
+
+    @staticmethod
+    def client_key(directory, marker):
+        files = ("fetch-db.sh", "install-hook.sh", "sync-db.cmd",
+                "sync-db.ps1", "sync-db.sh", "cache-db.sh")
+        records = hashlib.sha256()
+        for name in files:
+            digest = hashlib.sha256((directory / name).read_bytes()).hexdigest()
+            records.update(f"{digest} {marker}{name}\n".encode("ascii"))
+        return "sha256-" + records.hexdigest()
+
+    def test_platform_independent_fingerprint_and_previous_unix_install(self):
+        self.invoke("--install-hook")
+        canonical = self.client_key(self.source, "*")
+        self.assertEqual(self.selected(), [canonical, ""])
+        # Recreate the pre-fix Unix selection even on a Windows runner.
+        legacy = self.client_key(self.source, " ")
+        clients = self.runtime / "clients"
+        (clients / canonical).rename(clients / legacy)
+        self.selection.write_bytes(f"{legacy}\n\n".encode("ascii"))
+        self.invoke("--update-hook", src=self.tools)
+        updated = self.client_key(self.tools, "*")
+        self.assertEqual(self.selected(), [updated, legacy])
+        self.invoke("--rollback-hook", src=self.tools)
+        self.assertEqual(self.selected(), [legacy, updated])
+        self.assertNotIn("Updated client", self.invoke("--help", src=self.runtime))
+        self.invoke("--check-hook")
+        self.invoke("--update-hook")
+        self.assertEqual(self.selected(), [legacy, updated])
 
     def test_first_check_is_read_only_and_commands_are_exclusive(self):
         self.assertIn("install-hook", self.invoke("--check-hook", expected=2))

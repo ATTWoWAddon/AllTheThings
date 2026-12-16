@@ -72,7 +72,7 @@ $client = Join-Path $src 'sync-db.cmd'
 
 安裝或更新成功後，再執行一次 `--check-hook`，預期回傳 `0`。`--install-hook` 仍可更新已安裝的用戶端。只有這個選項會設定 `core.hooksPath`。舊的 `.githooks` 設定請用這個選項遷移。
 
-[管理程式](../.contrib/db-sync/install-hook.sh)會比對六個原生檔案的 SHA-256 指紋，將完整版本存放在共用 Git 目錄的 `att-db-sync/clients/`。`att-db-sync/active-client` 的兩行分別記錄目前版本與上一版。指紋取決於工具檔案內容，和 DB 提交 ID 無關。一次只允許一個更新程序。驗證成功後以一次重新命名切換兩個版本，正在執行的同步仍能讀取原本的目錄。重複安裝相同版本會保留回復目標。
+[管理程式](../.contrib/db-sync/install-hook.sh)會比對六個原生檔案的 SHA-256 指紋，將完整版本存放在共用 Git 目錄的 `att-db-sync/clients/`。`att-db-sync/active-client` 的兩行分別記錄目前版本與上一版。指紋取決於工具檔案內容，和 DB 提交 ID 無關。明確指定二進位模式後，Windows 與 Unix 上內容相同的工具檔案會有相同的 ID。回復時仍能驗證早期 Unix 版本的指紋。一次只允許一個更新程序。驗證成功後以一次重新命名切換兩個版本，正在執行的同步仍能讀取原本的目錄。重複安裝相同版本會保留回復目標。
 
 ### 3. 分別檢查 hook 與 DB
 
