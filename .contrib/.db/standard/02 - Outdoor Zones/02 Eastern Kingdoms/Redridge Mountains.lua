@@ -124,6 +124,12 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Lindsay
+								provider = { "n", 65651 },	-- Lindsay <Master Pet Tamer>
+								coord = { 33.2, 52.6, REDRIDGE_MOUNTAINS },
+							}),
+						},
 					}),
 				},
 			}),

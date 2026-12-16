@@ -130,6 +130,12 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Steven Lisbane
+								provider = { "n", 63194 },	-- Steven Lisbane <Master Pet Tamer>
+								coord = { 46.0, 40.4, NORTHERN_STRANGLETHORN },
+							}),
+						},
 					}),
 				},
 			}),
@@ -1184,6 +1190,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 					1142,	-- Mosh'Ogg Brute
 					1144,	-- Mosh'Ogg Witch Doctor
 				},
+				qi = 58492,	-- Disfigured Mosh'Ogg Hand (PQI!)
 			}),
 			q(26300, {	-- Nezzliok Will Know
 				sourceQuest = 26299,	-- Headhunting
