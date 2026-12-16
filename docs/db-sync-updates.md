@@ -36,8 +36,8 @@ It has no client version field.
 ### 1. Choose a trusted client revision
 
 Work from the root of the clone you want to update. Save local edits and
-finish any running syncs in its linked worktrees. Keep the last working
-client revision available for rollback. Check the commit and review local
+finish any running syncs in its linked worktrees. Record the last working
+client revision. Check the commit and review local
 changes before running the installer.
 
 ```sh
@@ -61,45 +61,51 @@ git -C ../att-db-tools sparse-checkout set --cone .contrib/db-sync
 git -C ../att-db-tools rev-parse HEAD
 ```
 
-### 2. Install and compare the files
+### 2. Compare and update the client
 
-Choose one block. The list below matches the current [hook installer](../.contrib/db-sync/install-hook.sh).
-When testing another revision, check its file list. The installer also
-generates the checkout handler. It leaves the DB, sync record and cache alone.
+Run the trusted tools from the target clone’s root. Use each hook option on
+its own. These commands work offline. They leave the checkout, each
+worktree’s DB, sync record and cache alone. They never download code.
 
 **Bash or zsh**
 
 ```sh
-(
-  set -eu
-  src=.contrib/db-sync
-  dst="$(git rev-parse --path-format=absolute --git-common-dir)/att-db-sync"
-  "$src/sync-db.sh" --install-hook
-  for file in cache-db.sh fetch-db.sh install-hook.sh sync-db.ps1 sync-db.cmd sync-db.sh; do
-    cmp "$src/$file" "$dst/$file"
-  done
-  test -x "$dst/hooks/post-checkout"
-  echo "Installed client matches the source."
-)
+src=.contrib/db-sync
+client="$src/sync-db.sh"
+"$client" --check-hook
 ```
 
 **Windows PowerShell**
 
 ```powershell
 $src = './.contrib/db-sync'
-$dst = Join-Path (git rev-parse --path-format=absolute --git-common-dir) 'att-db-sync'
-& (Join-Path $src 'sync-db.cmd') --install-hook
-if ($LASTEXITCODE -ne 0) { throw 'Hook installation failed' }
-foreach ($file in 'cache-db.sh','fetch-db.sh','install-hook.sh','sync-db.ps1','sync-db.cmd','sync-db.sh') {
-    $expected = Get-FileHash -LiteralPath (Join-Path $src $file) -Algorithm SHA256 -ErrorAction Stop
-    $actual = Get-FileHash -LiteralPath (Join-Path $dst $file) -Algorithm SHA256 -ErrorAction Stop
-    if ($actual.Hash -ne $expected.Hash) { throw "Different file: $file" }
-}
-if (-not (Test-Path -LiteralPath (Join-Path $dst 'hooks/post-checkout') -PathType Leaf)) {
-    throw 'Missing checkout handler'
-}
-'Installed client matches the source.'
+$client = Join-Path $src 'sync-db.cmd'
+& $client --check-hook
 ```
+
+Read `$?` in Bash or zsh, or `$LASTEXITCODE` in PowerShell. The read-only
+`--check-hook` command compares the installation with the copy you ran.
+It cannot tell whether a newer version exists upstream.
+
+| Result | Next step | Bash or zsh | Windows PowerShell |
+| --- | --- | --- | --- |
+| `0`, matches | Continue to step 3 | | |
+| `2`, no native client | Install and configure the hook | `"$client" --install-hook` | `& $client --install-hook` |
+| `2`, different client or old layout | Update from the reviewed copy and keep Git settings | `"$client" --update-hook` | `& $client --update-hook` |
+| `1`, check failed | Stop, read the error and preserve custom files | | |
+
+After a successful install or update, repeat `--check-hook` and expect `0`.
+The original `--install-hook` can still update an installation. It is the only
+option that configures `core.hooksPath`. Use it to migrate the old `.githooks` setup.
+
+The [manager](../.contrib/db-sync/install-hook.sh) fingerprints the six native
+files with SHA-256 and stores complete copies under `att-db-sync/clients/`
+in the common Git directory. The two lines in `att-db-sync/active-client`
+identify the active and previous copies. Their fingerprints depend on the
+tool files, independently of the DB commit ID. Only one update runs at a
+time. A single rename switches both selections after verification. In-flight
+syncs can finish using their original directory. Installing the same copy
+again keeps the rollback target.
 
 ### 3. Check the hook and DB separately
 
@@ -134,7 +140,7 @@ packaging workflows separate.
 
 Record the previous working revisions of both repositories, the DB source
 commit, the upstream run ID and the published pair in the PR or release notes.
-State whether users need to rerun `--install-hook` and link the tested client
+State whether users need to run `--update-hook` and link the tested client
 revision. Build tools can come from a newer commit than the DB inputs.
 The source commit’s UTC committer date determines `db-YYYY-Www`. Keep the
 Git object format separate from the `sha256` file checksum algorithm.
@@ -190,22 +196,41 @@ commit reachable from that branch. Use the target commit for publication.
 - **DB problem.** In Phase 1, save local changes and use `--source repo`.
   This restores the tracked files and keeps the last verified download.
   If verification fails, stop. `--force` cannot bypass integrity checks.
-- **Client problem.** From the original clone, run `--install-hook` using
-  the last working compatible client, then repeat the checks above. This
-  changes the client for all linked worktrees. If it cannot read a newer
-  record, keep the record and cache intact and use a compatible client.
+- **Client problem.** Use the offline rollback below in the original clone.
+  This changes the client for all linked worktrees. If an older client cannot
+  read a newer record, keep the record and cache intact and use a compatible client.
 - **Workflow problem.** Stop the affected publication path, revert the
   responsible change in its repository and validate a fresh run. Preserve
   the old readers and published assets. Investigate any digest conflict
   before resuming publication.
 
-To reinstall a previous client without changing the target checkout, use
-the separate tools clone from step 1. Run
-`git -C ../att-db-tools fetch --depth=1 --no-tags origin REV` with the
-full trusted commit ID in place of `REV`.
-After a successful fetch, run `git -C ../att-db-tools switch --detach FETCH_HEAD`.
-Confirm the revision before running the installer from that directory with
-the target clone as your working directory.
+### Roll back the client offline
+
+Run this only to recover. Reuse `client` from step 2. You can run a separate
+trusted copy of the current tools even when the target checkout is older.
+
+| Action | Bash or zsh | Windows PowerShell |
+| --- | --- | --- |
+| Restore the previous client | `"$client" --rollback-hook` | `& $client --rollback-hook` |
+
+Rollback verifies the previous copy before activating it. A missing or
+damaged backup fails the command and leaves the active version in place.
+A first installation or migration from Python has no prior native version.
+Upgrading an earlier Bash/PowerShell client saves that copy, including
+versions that predate the cache.
+
+Test the **installed** launchers as in step 3. Expect `--check-hook` to return
+`2` if you compare against the newer tools after rollback. If both copies
+are intact, another `--rollback-hook` swaps them back. A damaged active copy
+cannot become a rollback target. Only one previous version is selectable.
+Older directories may remain so running syncs can finish.
+
+For another revision, use the separate tools clone in step 1. Run
+`git -C ../att-db-tools fetch --depth=1 --no-tags origin REV` with
+the full trusted commit ID in place of `REV`. After a successful fetch, run
+`git -C ../att-db-tools switch --detach FETCH_HEAD`. Confirm that the revision
+supports `--update-hook`, then repeat step 2 from the target clone. Running
+a pre-upgrade installer directly can overwrite the version selectors.
 
 ## Decide separately when to change phases
 

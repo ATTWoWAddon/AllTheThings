@@ -142,6 +142,9 @@ The tool checks the file list and SHA-256 hashes before installation.
 | Action | Windows PowerShell | Bash or zsh |
 | --- | --- | --- |
 | Install or update once per clone | `& $dbsync --install-hook` | `"$dbsync" --install-hook` |
+| Compare against this copy | `& $dbsync --check-hook` | `"$dbsync" --check-hook` |
+| Update and keep Git settings | `& $dbsync --update-hook` | `"$dbsync" --update-hook` |
+| Roll back the client offline | `& $dbsync --rollback-hook` | `"$dbsync" --rollback-hook` |
 | Sync now | `& $dbsync` | `"$dbsync"` |
 | Return to Git | `& $dbsync --source repo` | `"$dbsync" --source repo` |
 
@@ -149,11 +152,16 @@ Only `post-checkout` is installed. The next commit or branch checkout triggers
 a sync. File-only checkouts leave the restored file alone. If you already
 use custom hooks, follow the installer's instructions.
 
-**Updating an existing hook?** A new DB alone needs no reinstall. When the
-client changes, run `--install-hook` from the trusted new client once per
-clone. Pulling changes leaves the installed copy in place. Repeat step 3
-on a published commit to populate this worktree’s cache. See [how to verify
-or roll back an update](docs/db-sync-updates.md#update-an-installed-client).
+**Updating an existing hook?** A new DB alone needs no reinstall. Pulling
+changes leaves the installed copy in place. Run `--check-hook` from a
+reviewed copy. A match returns `0`. A different or missing client returns
+`2`. For a different client, run `--update-hook` and check again. For a
+missing client, use `--install-hook`. Stop on errors (`1`).
+
+If an update causes problems, `--rollback-hook` restores the previous verified
+native client for this clone and all linked worktrees. It leaves the DB and
+cache alone. A fresh install has no previous version. See [the update guide](docs/db-sync-updates.md#update-an-installed-client)
+for older checkouts and recovery.
 
 Automatic sync tries the current commit’s **Release → Actions → last verified
 download in this worktree → Git files at HEAD**. A warning identifies the
@@ -166,6 +174,10 @@ again once the build is online. A bad download fails verification. Explicit
 
 - **Repeat a switch.** Run the step 3 block again without `--force`. The
   Git copy should be clean again and the final record should show `release`.
+- **Test a client update.** After installation, run `--check-hook`,
+  `--update-hook` and `--check-hook` from the same copy. All three should
+  succeed without downloading a DB or displacing a backup. To exercise two
+  versions offline, follow [the rollback test](.contrib/db-sync/README.md#e-test-a-client-update-and-rollback-offline).
 - **Check automatic sync.** In the disposable clone, after installing the hook,
   run the following commands. The historical commit has a published DB.
 

@@ -115,6 +115,23 @@ configures `post-checkout` for future checkouts. For the current commit,
 run the sync command from step 3. If custom hooks are detected, see
 [hook setup and recovery](#automatic-sync-on-commit-checkout).
 
+For an existing installation, run the reviewed tool files from the target
+clone or from a [separate shallow clone](../../docs/db-sync-updates.md#update-an-installed-client).
+Use one hook flag at a time. These operations run locally and leave
+Git settings, DB files, sync records and cached downloads unchanged.
+
+| Task | Bash or zsh | Windows PowerShell or Command Prompt |
+| --- | --- | --- |
+| Compare with this copy | `.contrib/db-sync/sync-db.sh --check-hook` | `.\.contrib\db-sync\sync-db.cmd --check-hook` |
+| Activate this copy | `.contrib/db-sync/sync-db.sh --update-hook` | `.\.contrib\db-sync\sync-db.cmd --update-hook` |
+| Restore the previous client | `.contrib/db-sync/sync-db.sh --rollback-hook` | `.\.contrib\db-sync\sync-db.cmd --rollback-hook` |
+
+The check returns `0` for a match, `2` for a difference or missing installation
+and `1` for an error. Update only from a trusted revision. Repeating an update
+with identical files preserves the rollback target. Rollback checks the saved
+files again before switching. A missing or damaged backup leaves the active
+version in place. A first native installation has no rollback target.
+
 ## Local test cases
 
 Use the disposable clone from step 2. The manual cases need no Python,
@@ -227,7 +244,59 @@ For an older build that differs from the Git copy, follow the
 3. While offline, try `--source release`. Expect an error and an unchanged
    record. Reconnect and run the client without arguments. Expect `release`.
 
-### E. Run the optional offline regression tests
+### E. Test a client update and rollback offline
+
+Use the disposable clone after step 4. Start with a successful `--check-hook`.
+This test adds a comment to a temporary copy. It changes the fingerprint
+without changing DB behavior. The checks after the switch and rollback
+must both report `Installed client matches the source.`
+
+**Bash or zsh**
+
+```sh
+(
+  set -eu
+  original=.contrib/db-sync/sync-db.sh
+  "$original" --check-hook
+  work=$(mktemp -d)
+  trap 'rm -rf "$work"' EXIT
+  cp -R .contrib/db-sync "$work/client"
+  printf '\n# Local rollback test\n' >> "$work/client/cache-db.sh"
+  "$work/client/sync-db.sh" --update-hook
+  "$work/client/sync-db.sh" --check-hook
+  "$original" --rollback-hook
+  "$original" --check-hook
+)
+```
+
+**Windows PowerShell**
+
+```powershell
+$original = '.\.contrib\db-sync\sync-db.cmd'
+& $original --check-hook
+if ($LASTEXITCODE -ne 0) { throw 'Install and check the original client first' }
+$work = Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString())
+Copy-Item -LiteralPath '.\.contrib\db-sync' -Destination $work -Recurse -ErrorAction Stop
+try {
+    [IO.File]::AppendAllText((Join-Path $work 'cache-db.sh'), "`n# Local rollback test`n")
+    & (Join-Path $work 'sync-db.cmd') --update-hook
+    if ($LASTEXITCODE -ne 0) { throw 'Update failed' }
+    & (Join-Path $work 'sync-db.cmd') --check-hook
+    if ($LASTEXITCODE -ne 0) { throw 'Updated client differs' }
+    & $original --rollback-hook
+    if ($LASTEXITCODE -ne 0) { throw 'Rollback failed' }
+    & $original --check-hook
+    if ($LASTEXITCODE -ne 0) { throw 'Restored client differs' }
+} finally {
+    Remove-Item -LiteralPath $work -Recurse -Force
+}
+```
+
+Run `git status --short -- db`. The test should leave the DB in its original
+state. If the test stops after the update, use the original client with
+`--rollback-hook` and check again.
+
+### F. Run the optional offline regression tests
 
 Developers with Python 3 can run these from the root. CI uses Python 3.13.
 The tests create temporary repositories and local ZIPs. They replace HTTP
@@ -238,6 +307,7 @@ in the sync process. No personal hook installation or public Release is needed.
 
 ```powershell
 py -3 -B -m unittest discover -s tests/db_sync -p "test_install_hook.py" -v
+py -3 -B -m unittest discover -s tests/db_sync -p "test_hook_updates.py" -v
 py -3 -B -m unittest discover -s tests/db_sync -v
 ```
 
@@ -245,6 +315,7 @@ py -3 -B -m unittest discover -s tests/db_sync -v
 
 ```sh
 python3 -B -m unittest discover -s tests/db_sync -p "test_install_hook.py" -v
+python3 -B -m unittest discover -s tests/db_sync -p "test_hook_updates.py" -v
 python3 -B -m unittest discover -s tests/db_sync -v
 ```
 
@@ -252,7 +323,8 @@ The first command covers repeated switches, edited and staged files, invalid
 checksums, custom hooks and linked worktrees. It also switches between two
 commits offline, checks that every file comes from the prior download, retries
 online and tests the Git fallback with a missing or damaged cache. The second
-command runs the full suite.
+command covers upgrades, legacy clients, interrupted writes, damaged backups,
+custom hooks and independent worktree caches. The third runs the full suite.
 Expect `OK`. Git versions without object-ID translation can skip that
 compatibility test. The separate `verify_distribution.py` program needs a
 disposable GitHub Actions checkout and deliberately edits a DB file.
@@ -271,9 +343,10 @@ Central time for phase dates. To reproduce rolling in-game event calendars
 such as the Wanderer's Festival, the distribution build evaluates the calendar
 at the committer time of the last change to that flavor's tracked
 `db/<flavor>/NameDB.lua`. A shallow CI checkout obtains that revision's date
-from the source commit's file history. A later rebuild must still match the
-tracked DB byte for byte. The weekly Release tag uses the source commit's own
-date, so several builds can share a calendar snapshot.
+from the source commit's file history. The packager keeps each Parser revision's
+XML bytes, including older CRLF and current LF line endings. A later rebuild
+must still match the tracked DB byte for byte. The weekly Release tag uses the
+source commit's own date, so several builds can share a calendar snapshot.
 
 For pre-Wrath achievements, Parser assigns some
 internal criterion IDs in traversal order. The build reuses their Git numbering
@@ -304,7 +377,7 @@ For example, a SHA-256 source repository uses `db-sha256-<64-hex-ID>.zip`.
 A SHA-1 repository uses `db-sha1-<40-hex-ID>.zip`. The DB repository can use a
 different Git object format from the source repository. The sync client also
 reads the earlier `db-<commit-ID>` Releases and historical `db-artifacts`
-assets. Re-run `--install-hook` from the updated client once per clone so an
+assets. Run `--update-hook` from the updated client once per clone so an
 already installed hook can find weekly Releases.
 
 ### After a source repository changes object format
@@ -346,15 +419,14 @@ Enable the hook once from a checkout of this version or later.
 | `.contrib/db-sync/sync-db.sh --install-hook` | `.\.contrib\db-sync\sync-db.cmd --install-hook` |
 
 This installs only `post-checkout` and the Bash and PowerShell clients in the
-clone’s common Git directory. **Upgrade any previous hook** by running
-`--install-hook` again from the updated checkout. Existing records remain
+clone’s common Git directory. Use `--check-hook` and `--update-hook` from
+a reviewed checkout to update an installed client. Existing records remain
 usable. The next successful download populates the cache. To refresh an
 already installed Release, run `--source repo` followed by `--source release`.
 A normal `git switch` or `git checkout <commit>` then starts automatic sync for the
 new `HEAD`, including when the destination commit predates the sync tools.
-Each linked worktree tracks its own installed DB. Run the installer again from a
-newer checkout to update the client. A shallow clone works when the target commit
-has been fetched. File checkouts such as `git checkout -- db/file.lua` keep the
+Each linked worktree tracks its own installed DB. A shallow clone works when
+the target commit has been fetched. File checkouts such as `git checkout -- db/file.lua` keep the
 version explicitly restored by Git.
 
 If you previously set `core.hooksPath` to `.githooks` for ATT, run the installer

@@ -45,14 +45,17 @@ unzip -Z -h | head -n 1
 | 操作 | macOS / Linux | Windows PowerShell 或命令提示字元 |
 | --- | --- | --- |
 | 安裝或更新 hook | `.contrib/db-sync/sync-db.sh --install-hook` | `.\.contrib\db-sync\sync-db.cmd --install-hook` |
+| 比對已安裝的用戶端 | `.contrib/db-sync/sync-db.sh --check-hook` | `.\.contrib\db-sync\sync-db.cmd --check-hook` |
+| 從這份工具更新 | `.contrib/db-sync/sync-db.sh --update-hook` | `.\.contrib\db-sync\sync-db.cmd --update-hook` |
+| 回復上一版用戶端 | `.contrib/db-sync/sync-db.sh --rollback-hook` | `.\.contrib\db-sync\sync-db.cmd --rollback-hook` |
 | 立即同步（Release → Actions → 快取 → Git） | `.contrib/db-sync/sync-db.sh` | `.\.contrib\db-sync\sync-db.cmd` |
 | 下載公開 Release | `.contrib/db-sync/sync-db.sh --source release` | `.\.contrib\db-sync\sync-db.cmd --source release` |
 | 從 GitHub Actions 下載 | `.contrib/db-sync/sync-db.sh --source actions` | `.\.contrib\db-sync\sync-db.cmd --source actions` |
 | 還原 `HEAD` 追蹤的檔案 | `.contrib/db-sync/sync-db.sh --source repo` | `.\.contrib\db-sync\sync-db.cmd --source repo` |
 
-每個 clone 執行一次 `--install-hook` 即可。若已安裝舊版 hook，請在新版提交上再執行一次。安裝程式會沿用既有同步紀錄，只安裝 `post-checkout`。下次執行 `git switch` 或 `git checkout <commit>` 時會自動同步。單獨還原檔案時會保留 Git 還原的版本。若要立即同步，請執行不帶參數的同步指令。
+每個 clone 執行一次 `--install-hook` 即可。若沿用舊的 `.githooks` 設定，也用這個指令遷移。安裝程式會沿用既有同步紀錄，只安裝 `post-checkout`。下次執行 `git switch` 或 `git checkout <commit>` 時會自動同步。單獨還原檔案時會保留 Git 還原的版本。若要立即同步，請執行不帶參數的同步指令。
 
-只有 DB 更新時無須重新安裝。拉取新版用戶端後，已安裝的副本仍維持原樣。若要使用新的查找或回退行為，請先從可信任的版本[檢查或更新已安裝的用戶端](db-sync-updates.zh-TW.md#更新已安裝的用戶端)。
+只有 DB 更新時無須重新安裝。拉取檔案或切換提交不會自動換掉已安裝的用戶端。請在目標 clone 執行[可信任版本的工具](db-sync-updates.zh-TW.md#更新已安裝的用戶端)，每次只用一個 hook 選項。`--check-hook` 只在本機比對，`0` 表示相符，`2` 表示不同或未安裝，`1` 表示錯誤。若已安裝舊版，請執行 `--update-hook` 再檢查一次。`--rollback-hook` 會離線驗證並啟用上一個原生版本。備份缺失或損壞時保留目前版本。這些操作不會更動任何 worktree 的 DB、同步紀錄或快取。
 
 hook 和用戶端安裝在共用的 Git 目錄，因此切換到同步工具推出前的提交也能使用。每個 worktree 各自記錄已安裝的 DB。若已有自訂 hook，請從現有的 `post-checkout` 呼叫安裝程式列出的處理程式，並用 `"$@"` 傳入原始參數。
 
@@ -180,7 +183,7 @@ check_db
 git status --porcelain
 ```
 
-三次切換應依序選到每週 Release、歷史 Release，再回到每週 Release。預期每次都有 323 個檔案相符，額外檔案為零，最後 Git 狀態輸出為空。上游也在 Windows、macOS 和 Linux 測試了 hook 安裝，以及各個連結的 worktree 是否獨立記錄同步狀態。[上游 CI](https://github.com/ATTWoWAddon/AllTheThings/actions/workflows/ParserDistribution.yml)
+三次切換應依序選到每週 Release、歷史 Release，再回到每週 Release。每次都應符合該提交的完整清單，額外檔案為零，最後 Git 狀態輸出為空。檔案數可能隨提交而不同。上游也在 Windows、macOS 和 Linux 測試了 hook 安裝，以及各個連結的 worktree 是否獨立記錄同步狀態。[上游 CI](https://github.com/ATTWoWAddon/AllTheThings/actions/workflows/ParserDistribution.yml)
 
 ## 驗證每週 Release 的下載結果
 
@@ -194,13 +197,14 @@ DB 裡的行事曆日期可能早於 Release。建置時，工具會以各遊戲
 check_db
 ```
 
-預期有 `323/323` 個檔案相符，額外檔案為零。接著檢查同步紀錄。即使兩份建置的檔案內容完全相同，仍可透過儲存庫、標籤與附件對應的提交，確認用戶端下載的是哪一組檔案。
+清單內的檔案應全部相符，額外檔案為零。接著將同步紀錄的檔案數與這個提交在 Git 追蹤的檔案數比對。即使兩份建置的檔案內容完全相同，仍可透過儲存庫、標籤與附件對應的提交，確認用戶端下載的是哪一組檔案。
 
 ```sh
-jq -e --arg head "$(git rev-parse HEAD)" --arg tag "$weekly_tag" '
+tracked_count=$(git ls-tree -r --name-only HEAD -- db | awk 'END {print NR}')
+jq -e --arg head "$(git rev-parse HEAD)" --arg tag "$weekly_tag" --argjson tracked "$tracked_count" '
   select(.commit == $head and .artifact_commit == $head and
          .channel == "release" and .repository == "ATTWoWAddon/AllTheThings-DB" and
-         .release_tag == $tag and (.files | length) == 323)
+         .release_tag == $tag and (.files | length) == $tracked and $tracked > 0)
   | select(.file_hash_algorithm == "sha256")
   | {commit, git_object_format, file_hash_algorithm, repository, release_tag}
 ' "$(git rev-parse --git-path att-db-sync.json)"

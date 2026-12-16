@@ -59,20 +59,28 @@ clone example requires a [GitHub SSH key](https://docs.github.com/en/authenticat
 | Task | macOS / Linux | Windows PowerShell or Command Prompt |
 | --- | --- | --- |
 | Install or update the hook | `.contrib/db-sync/sync-db.sh --install-hook` | `.\.contrib\db-sync\sync-db.cmd --install-hook` |
+| Compare the installed client | `.contrib/db-sync/sync-db.sh --check-hook` | `.\.contrib\db-sync\sync-db.cmd --check-hook` |
+| Update from this copy | `.contrib/db-sync/sync-db.sh --update-hook` | `.\.contrib\db-sync\sync-db.cmd --update-hook` |
+| Restore the previous client | `.contrib/db-sync/sync-db.sh --rollback-hook` | `.\.contrib\db-sync\sync-db.cmd --rollback-hook` |
 | Sync now (Release → Actions → cache → Git) | `.contrib/db-sync/sync-db.sh` | `.\.contrib\db-sync\sync-db.cmd` |
 | Download the public Release | `.contrib/db-sync/sync-db.sh --source release` | `.\.contrib\db-sync\sync-db.cmd --source release` |
 | Download from GitHub Actions | `.contrib/db-sync/sync-db.sh --source actions` | `.\.contrib\db-sync\sync-db.cmd --source actions` |
 | Restore the files tracked at `HEAD` | `.contrib/db-sync/sync-db.sh --source repo` | `.\.contrib\db-sync\sync-db.cmd --source repo` |
 
-Run `--install-hook` once per clone. If you installed an earlier hook,
-run the command again from the updated checkout. The installer reuses
+Run `--install-hook` once per clone. Use it to migrate the old `.githooks`
+configuration too. The installer reuses
 existing sync records and installs only `post-checkout`. The next `git switch` or
 `git checkout <commit>` triggers a sync. Restoring a single file leaves the Git
 version in place. To sync immediately, run the command without arguments.
 
-A new DB alone needs no reinstall. Pulling a new client leaves the installed
-copy in place. [Check or update the installed client](db-sync-updates.md#update-an-installed-client)
-from a trusted revision before relying on new lookup or fallback behavior.
+A new DB alone needs no reinstall. Pulling files or switching commits leaves
+the installed client in place. Run [trusted tools](db-sync-updates.md#update-an-installed-client)
+from the target clone with one hook option at a time. The local `--check-hook`
+comparison returns `0` for a match, `2` for a difference or missing installation,
+and `1` for an error. For an older installation, run `--update-hook` and check
+again. The offline `--rollback-hook` verifies and activates the previous
+native version. A missing or damaged backup leaves the current version in
+place. These operations leave every worktree’s DB, sync record and cache alone.
 
 The hook and client live in the common Git directory, so they work on commits
 that predate the sync tools. Each worktree records its own installed DB. If
@@ -261,8 +269,9 @@ git status --porcelain
 ```
 
 The three checkouts should select the weekly Release, the historical
-Release and then the weekly Release again. Expect 323 matching files on
-each checkout, zero extra files and an empty final Git status.
+Release and then the weekly Release again. Expect all files in each
+commit’s manifest to match, zero extra files and an empty final Git status.
+The counts may differ across commits.
 The upstream tests also exercised hook installation and separate linked-worktree
 records on Windows, macOS and Linux. [Upstream CI](https://github.com/ATTWoWAddon/AllTheThings/actions/workflows/ParserDistribution.yml)
 
@@ -282,15 +291,16 @@ commands to exercise both sources without switching commits.
 check_db
 ```
 
-Expect `323/323` files to match, with zero extra files. Check the sync
-record as well. The repository, tag and artifact commit identify the exact
+Expect every file in the manifest to match, with zero extra files. Compare
+the file count in the sync record with this commit’s tracked DB file count. The repository, tag and artifact commit identify the exact
 pair the client downloaded, even when two builds contain identical files.
 
 ```sh
-jq -e --arg head "$(git rev-parse HEAD)" --arg tag "$weekly_tag" '
+tracked_count=$(git ls-tree -r --name-only HEAD -- db | awk 'END {print NR}')
+jq -e --arg head "$(git rev-parse HEAD)" --arg tag "$weekly_tag" --argjson tracked "$tracked_count" '
   select(.commit == $head and .artifact_commit == $head and
          .channel == "release" and .repository == "ATTWoWAddon/AllTheThings-DB" and
-         .release_tag == $tag and (.files | length) == 323)
+         .release_tag == $tag and (.files | length) == $tracked and $tracked > 0)
   | select(.file_hash_algorithm == "sha256")
   | {commit, git_object_format, file_hash_algorithm, repository, release_tag}
 ' "$(git rev-parse --git-path att-db-sync.json)"

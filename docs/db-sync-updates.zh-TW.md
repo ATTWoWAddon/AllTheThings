@@ -23,7 +23,7 @@
 
 ### 1. 選擇可信任的用戶端版本
 
-請在要更新的 clone 根目錄操作。先保存本機修改，等所有連結的 worktree 完成同步，並保留上一次可用的用戶端版本以便回復。執行安裝程式前，先確認提交和本機變更。
+請在要更新的 clone 根目錄操作。先保存本機修改，等所有連結的 worktree 完成同步，並記下上一次可用的用戶端版本。執行安裝程式前，先確認提交和本機變更。
 
 ```sh
 git rev-parse HEAD
@@ -41,43 +41,38 @@ git -C ../att-db-tools sparse-checkout set --cone .contrib/db-sync
 git -C ../att-db-tools rev-parse HEAD
 ```
 
-### 2. 安裝並比對檔案
+### 2. 比對並更新用戶端
 
-依使用的環境選擇一組指令。下方清單對應目前的 [hook 安裝程式](../.contrib/db-sync/install-hook.sh)。測試其他版本時，請核對該版本的檔案清單。安裝程式也會產生 checkout 處理程式，並保留 DB、同步紀錄與快取。
+請在目標 clone 的根目錄執行可信任的工具。每次只用一個 hook 選項。管理指令皆在本機執行，不會下載程式、切換提交或更動任何 worktree 的 DB、同步紀錄與快取。
 
 **Bash 或 zsh**
 
 ```sh
-(
-  set -eu
-  src=.contrib/db-sync
-  dst="$(git rev-parse --path-format=absolute --git-common-dir)/att-db-sync"
-  "$src/sync-db.sh" --install-hook
-  for file in cache-db.sh fetch-db.sh install-hook.sh sync-db.ps1 sync-db.cmd sync-db.sh; do
-    cmp "$src/$file" "$dst/$file"
-  done
-  test -x "$dst/hooks/post-checkout"
-  echo "Installed client matches the source."
-)
+src=.contrib/db-sync
+client="$src/sync-db.sh"
+"$client" --check-hook
 ```
 
 **Windows PowerShell**
 
 ```powershell
 $src = './.contrib/db-sync'
-$dst = Join-Path (git rev-parse --path-format=absolute --git-common-dir) 'att-db-sync'
-& (Join-Path $src 'sync-db.cmd') --install-hook
-if ($LASTEXITCODE -ne 0) { throw 'Hook installation failed' }
-foreach ($file in 'cache-db.sh','fetch-db.sh','install-hook.sh','sync-db.ps1','sync-db.cmd','sync-db.sh') {
-    $expected = Get-FileHash -LiteralPath (Join-Path $src $file) -Algorithm SHA256 -ErrorAction Stop
-    $actual = Get-FileHash -LiteralPath (Join-Path $dst $file) -Algorithm SHA256 -ErrorAction Stop
-    if ($actual.Hash -ne $expected.Hash) { throw "Different file: $file" }
-}
-if (-not (Test-Path -LiteralPath (Join-Path $dst 'hooks/post-checkout') -PathType Leaf)) {
-    throw 'Missing checkout handler'
-}
-'Installed client matches the source.'
+$client = Join-Path $src 'sync-db.cmd'
+& $client --check-hook
 ```
+
+請查看 `$?`（Bash 或 zsh）或 `$LASTEXITCODE`（PowerShell）。`--check-hook` 只比對已安裝的用戶端與執行指令的這份工具。它無法判斷遠端是否有更新版本。
+
+| 結果 | 下一步 | Bash 或 zsh | Windows PowerShell |
+| --- | --- | --- | --- |
+| `0`，內容相符 | 直接前往步驟 3 | | |
+| `2`，尚未安裝原生用戶端 | 安裝並設定 hook | `"$client" --install-hook` | `& $client --install-hook` |
+| `2`，版本不同或使用舊版目錄配置 | 確認要採用此版本後更新，保留 Git 設定 | `"$client" --update-hook` | `& $client --update-hook` |
+| `1`，檢查失敗 | 停下來查看錯誤，保留自訂檔案 | | |
+
+安裝或更新成功後，再執行一次 `--check-hook`，預期回傳 `0`。`--install-hook` 仍可更新已安裝的用戶端。只有這個選項會設定 `core.hooksPath`。舊的 `.githooks` 設定請用這個選項遷移。
+
+[管理程式](../.contrib/db-sync/install-hook.sh)會比對六個原生檔案的 SHA-256 指紋，將完整版本存放在共用 Git 目錄的 `att-db-sync/clients/`。`att-db-sync/active-client` 的兩行分別記錄目前版本與上一版。指紋取決於工具檔案內容，和 DB 提交 ID 無關。一次只允許一個更新程序。驗證成功後以一次重新命名切換兩個版本，正在執行的同步仍能讀取原本的目錄。重複安裝相同版本會保留回復目標。
 
 ### 3. 分別檢查 hook 與 DB
 
@@ -97,7 +92,7 @@ if (-not (Test-Path -LiteralPath (Join-Path $dst 'hooks/post-checkout') -PathTyp
 | `AllTheThings-DB/main` 的 [Publish DB](https://github.com/ATTWoWAddon/AllTheThings-DB/blob/main/.github/workflows/publish.yml) | [執行來源驗證](https://github.com/ATTWoWAddon/AllTheThings-DB/blob/main/scripts/publish.py)、[唯讀準備與寫入 Release 的工作](https://github.com/ATTWoWAddon/AllTheThings-DB/blob/main/.github/workflows/publish-one.yml)、每週標籤、附件名稱與兩份摘要。 |
 | [同步用戶端](../.contrib/db-sync/README.md)與已安裝的 hook | Release 和 Actions 查找規則、壓縮檔與檔案驗證、worktree 紀錄、快取及舊提交。 |
 
-在 PR 或版本說明中記下兩個儲存庫先前可用的版本、DB 來源提交、上游執行 ID 及已發佈的兩份附件。註明使用者是否需要重新執行 `--install-hook`，並附上已測試的用戶端版本連結。建置工具可以來自比 DB 輸入資料更新的提交。`db-YYYY-Www` 由來源提交的 UTC committer 日期決定。Git 物件格式與檔案校驗使用的 `sha256` 演算法分開處理。
+在 PR 或版本說明中記下兩個儲存庫先前可用的版本、DB 來源提交、上游執行 ID 及已發佈的兩份附件。註明使用者是否需要執行 `--update-hook`，並附上已測試的用戶端版本連結。建置工具可以來自比 DB 輸入資料更新的提交。`db-YYYY-Www` 由來源提交的 UTC committer 日期決定。Git 物件格式與檔案校驗使用的 `sha256` 演算法分開處理。
 
 ### 2. 先更新讀取端，再變更輸出
 
@@ -119,10 +114,22 @@ if (-not (Test-Path -LiteralPath (Join-Path $dst 'hooks/post-checkout') -PathTyp
 ## 更新失敗時如何回復
 
 - **DB 異常。** 第一階段請先保存本機修改，再用 `--source repo` 還原 Git 追蹤的檔案。上次通過驗證的下載仍會保留。若驗證失敗，請停止同步。`--force` 無法略過完整性檢查。
-- **用戶端異常。** 在原 clone 使用上一個可用且相容的用戶端執行 `--install-hook`，再重複上述檢查。所有連結的 worktree 都會改用這個版本。如果舊版無法讀取新版紀錄，請保留紀錄和快取，改用相容的用戶端。
+- **用戶端異常。** 在原 clone 使用下方的離線回復指令。所有連結的 worktree 都會改用這個版本。如果舊版無法讀取新版紀錄，請保留紀錄和快取，改用相容的用戶端。
 - **工作流程異常。** 暫停受影響的發佈路徑，在對應儲存庫撤回造成問題的變更，並以新的一次執行驗證。保留舊版讀取能力和已發佈的附件。若摘要衝突，查明原因後再恢復發佈。
 
-若要在原 checkout 不變的情況下重新安裝先前的用戶端，請使用步驟 1 的獨立工具 clone。將 `git -C ../att-db-tools fetch --depth=1 --no-tags origin REV` 中的 `REV` 換成可信任的完整提交 ID。取得成功後，執行 `git -C ../att-db-tools switch --detach FETCH_HEAD`。確認版本後，留在原 clone 的工作目錄，執行工具目錄中的安裝程式。
+### 離線回復用戶端
+
+需要回復時才執行。沿用步驟 2 設定的 `client`，即使目標 checkout 很舊，也可以從另一份可信任的新版工具執行。
+
+| 操作 | Bash 或 zsh | Windows PowerShell |
+| --- | --- | --- |
+| 回復上一版 | `"$client" --rollback-hook` | `& $client --rollback-hook` |
+
+回復前會重新驗證上一版。若備份不存在或損壞，指令會失敗並保留目前版本。首次安裝或從 Python 用戶端遷移時，沒有可回復的原生版本。從較舊的 Bash／PowerShell 版本升級則會保存舊版，包含尚未支援快取的版本。
+
+回復成功後，請依步驟 3 測試**已安裝**的啟動程式。若仍使用新版工具比對，`--check-hook` 預期回傳 `2`。兩版都完整時，再執行一次 `--rollback-hook` 可以切回新版。若原本的啟用版本已損壞，就不會再把它設成回復目標。可回復的目標只有一版。較早的程式目錄可能仍會保留，讓執行中的同步完成。
+
+若需要其他版本，請在步驟 1 的工具 clone 執行 `git -C ../att-db-tools fetch --depth=1 --no-tags origin REV`，將 `REV` 換成可信任的完整提交 ID。取得成功後，執行 `git -C ../att-db-tools switch --detach FETCH_HEAD`。確認版本支援 `--update-hook` 後，回到目標 clone 重複步驟 2。直接執行舊版安裝程式可能覆寫版本切換用的啟動程式。
 
 ## 另行決定何時轉換階段
 
