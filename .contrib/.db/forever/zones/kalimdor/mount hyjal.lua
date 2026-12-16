@@ -2498,6 +2498,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				qg = 244511,	-- Zet'gan
 				qi = 276064,	-- War Paint Wrap (PQI!)
 				coord = { 14.0, 54.8, MAP.MOUNT_HYJAL },
+				maps = { MAP.DUROTAR },
 				races = HORDE_ONLY,
 				lvl = 54,
 				groups = {
