@@ -33,7 +33,7 @@ local function inst_tw(id, t)
 	if groups then
 		for _,data in ipairs(groups) do
 			if data.encounterID then
-				local npcID = data.npcID or data.creatureID
+				local npcID = data.npcID or data.creatureID or data.cr
 				if npcID and npcID > 0 then
 					table.insert(TIMEWALKING_DUNGEON_CREATURE_IDS, npcID);
 				end
