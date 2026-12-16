@@ -2339,4 +2339,28 @@ root(ROOTS.HiddenQuestTriggers, {
 	q(8912, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
+	q(8926, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8931, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8932, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8933, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8934, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8935, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8936, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8937, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
 });
