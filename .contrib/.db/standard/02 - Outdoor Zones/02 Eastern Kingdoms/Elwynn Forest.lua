@@ -2645,10 +2645,8 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 			-- #endif
 			q(71, {	-- Report to Thomas
 				sourceQuest = 45,	-- Discover Rolf's Fate
-				providers = {
-					{ "o",  56 },	-- Rolf's corpse
-					{ "i", 735 },	-- Rolf and Malakai's Medallions (PQI!)
-				},
+				provider = { "o", 56 },	-- Rolf's corpse
+				qi = 735,	-- Rolf and Malakai's Medallions (PQI!)
 				coord = { 79.8, 55.5, ELWYNN_FOREST },
 				races = ALLIANCE_ONLY,
 				lvl = lvlsquish(7, 7, 1),

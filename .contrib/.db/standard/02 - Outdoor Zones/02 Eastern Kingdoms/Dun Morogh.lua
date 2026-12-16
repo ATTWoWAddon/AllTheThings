@@ -2405,10 +2405,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			}),
 			q(417, {	-- A Pilot's Revenge
 				sourceQuest = 419,	-- The Lost Pilot
-				providers = {
-					{ "o", 2059 },	-- A Dwarven Corpse
-					{ "i", 3117 },	-- Hildelve's Journal (PQI!)
-				},
+				provider = { "o", 2059 },	-- A Dwarven Corpse
+				qi = 3117,	-- Hildelve's Journal (PQI!)
 				coord = { 79.7, 36.2, DUN_MOROGH },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2425,10 +2423,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			}),
 			q(26855, {	-- A Pilot's Revenge
 				sourceQuest = 26854,	-- The Lost Pilot
-				providers = {
-					{ "o", 2059 },	-- A Dwarven Corpse
-					{ "i", 3117 },	-- Hildelve's Journal (PQI!)
-				},
+				provider = { "o", 2059 },	-- A Dwarven Corpse
+				qi = 3117,	-- Hildelve's Journal (PQI!)
 				coord = { 87.6, 50.2, DUN_MOROGH },
 				timeline = { ADDED_4_0_3 },
 				maps = { LOCH_MODAN },

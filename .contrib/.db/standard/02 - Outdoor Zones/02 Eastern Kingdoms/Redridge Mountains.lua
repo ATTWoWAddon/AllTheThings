@@ -1366,10 +1366,8 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			q(178, {	-- Theocritus' Retrieval
-				providers = {
-					{ "i", 1962 },	-- Glowing Shadowhide Pendant (QS!)
-					{ "i", 1956 },	-- Faded Shadowhide Pendant (PQI!)
-				},
+				qs = 1962,	-- Glowing Shadowhide Pendant (QS!)
+				qi = 1956,	-- Faded Shadowhide Pendant (PQI!)
 				timeline = { REMOVED_4_0_3 },
 				maps = { ELWYNN_FOREST },
 				races = ALLIANCE_ONLY,

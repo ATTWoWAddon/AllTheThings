@@ -206,26 +206,22 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			}),
 			q(136, {	-- Captain Sanders' Hidden Treasure (1/4)
-				provider = { "i", 1357 },	-- Captain Sanders' Treasure Map (QS!)
+				qs = 1357,	-- Captain Sanders' Treasure Map (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 10,
 			}),
 			q(138, {	-- Captain Sanders' Hidden Treasure (2/4)
 				sourceQuest = 136,	-- Captain Sanders' Hidden Treasure (1/4)
-				providers = {
-					{ "o",   35 },	-- Captain's Footlocker
-					{ "i", 1358 },	-- A Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 35 },	-- Captain's Footlocker
+				qi = 1358,	-- A Clue to Sander's Treasure (PQI!)
 				coord = { 25.9, 47.77, WESTFALL },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 10,
 			}),
 			q(139, {	-- Captain Sanders' Hidden Treasure (3/4)
 				sourceQuest = 138,	-- Captain Sanders' Hidden Treasure (2/4)
-				providers = {
-					{ "o",   36 },	-- Broken Barrel
-					{ "i", 1361 },	-- Another Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 36 },	-- Broken Barrel
+				qi = 1361,	-- Another Clue to Sander's Treasure (PQI!)
 				coord = { 40.50, 47.82, WESTFALL },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 10,
@@ -234,9 +230,9 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				sourceQuest = 139,	-- Captain Sanders' Hidden Treasure (3/4)
 				providers = {
 					{ "o",   34 },	-- Old Jug
-					{ "i", 1362 },	-- Final Clue to Sanders' Treasure (PQI!)
 					{ "o",   33 },	-- Locked Chest
 				},
+				qi = 1362,	-- Final Clue to Sanders' Treasure (PQI!)
 				coords = {
 					{ 40.62, 17.01, WESTFALL },
 					{ 25.97, 16.90, WESTFALL },
@@ -251,7 +247,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			}),
 			q(26353, {	-- Captain Sanders' Hidden Treasure (1/4)
-				provider = { "i", 1357 },	-- Captain Sanders' Treasure Map (QS!)
+				qs = 1357,	-- Captain Sanders' Treasure Map (QS!)
 				coord = { 49.2, 9.80, WESTFALL },
 				timeline = { ADDED_4_0_3 },
 				crs = {
@@ -269,30 +265,21 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 			}),
 			q(26354, {	-- Captain Sanders' Hidden Treasure (2/4)
 				sourceQuest = 26353,	-- Captain Sanders' Hidden Treasure (1/4)
-				providers = {
-					{ "o", 307330 },	-- Captain's Footlocker
-					{ "i",   1358 },	-- A Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 307330 },	-- Captain's Footlocker
 				coord = { 25.9, 47.8, WESTFALL },
 				timeline = { ADDED_4_0_3 },
 				qi = 1358,	-- A Clue to Sanders' Treasure (PQI!)
 			}),
 			q(26355, {	-- Captain Sanders' Hidden Treasure (3/4)
 				sourceQuest = 26354,	-- Captain Sanders' Hidden Treasure (2/4)
-				providers = {
-					{ "o", 307307 },	-- Broken Barrel
-					{ "i",   1361 },	-- Another Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 307307 },	-- Broken Barrel
 				coord = { 40.5, 47.8, WESTFALL },
 				timeline = { ADDED_4_0_3 },
 				qi = 1361,	-- Another Clue to Sanders' Treasure (PQI!)
 			}),
 			q(26356, {	-- Captain Sanders' Hidden Treasure (4/4)
 				sourceQuest = 26355,	-- Captain Sanders' Hidden Treasure (3/4)
-				providers = {
-					{ "o", 307277 },	-- Old Jug
-					{ "i",   1362 },	-- Final Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 307277 },	-- Old Jug
 				coord = { 40.6, 17.0, WESTFALL },
 				timeline = { ADDED_4_0_3 },
 				qi = 1362,	-- Final Clue to Sanders' Treasure (PQI!)
