@@ -2271,6 +2271,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(90647, {	-- The Staff of the Mountain
+				sourceQuests = {
+					92335,	-- Ashes of the Legion Ascent
+					92317,	-- Stolen Life
+				},
 				qg = 256222,	-- Ketharas
 				qi = 267079,	-- Staff of the Mountain (PQI!)
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
