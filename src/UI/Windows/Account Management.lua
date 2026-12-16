@@ -433,7 +433,8 @@ local function UpdateOnlineAccounts()
 	wipe(OnlineAccounts);
 	if C_BattleNet then
 		for guid,character in pairs(CharacterData) do
-			local gameAccountInfo = C_BattleNet.GetGameAccountInfoByGUID(guid);
+			-- the Warband Cache has no real GUID to ask Battle.net about
+			local gameAccountInfo = not character.isWarbandCache and C_BattleNet.GetGameAccountInfoByGUID(guid);
 			if gameAccountInfo then
 				local gameAccountID = gameAccountInfo.gameAccountID;
 				if gameAccountID then
@@ -615,7 +616,8 @@ local function PartialSyncCharacterData(data, key)
 		end
 	end
 	for guid,character in pairs(CharacterData) do
-		characterData = character[key];
+		-- the Warband Cache only counts when the player chose to count it
+		characterData = not (character.isWarbandCache and character.ignored) and character[key];
 		if characterData then
 			for id,_ in pairs(characterData) do
 				-- character-based completion in account data saved as 2 for these types, if not already saved
@@ -1689,7 +1691,8 @@ MESSAGE_HANDLERS.check = function(self, sender, content, responses)
 	-- Generate the sync string
 	local response, chars = "chars," .. CurrentCharacter.guid .. ":" .. CurrentCharacter.lastPlayed, { [CurrentCharacter.guid] = true };
 	for guid,character in pairs(CharacterData) do
-		if character.lastPlayed and not character.ignored and not chars[guid] then
+		-- the Warband Cache belongs to this account only, so it is never synced
+		if character.lastPlayed and not character.ignored and not character.isWarbandCache and not chars[guid] then
 			response = response .. "," .. guid .. ":" .. character.lastPlayed;
 			chars[guid] = true;
 		end
@@ -1796,7 +1799,7 @@ MESSAGE_HANDLERS.request = function(self, sender, content, responses)
 
 	-- Cache the character
 	local character = CharacterData[guid];
-	if not character then return false; end
+	if not character or character.isWarbandCache then return false; end
 
 	-- Ensure the TimeStamps field exists.
 	local timeStamps = character.TimeStamps;
