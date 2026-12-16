@@ -465,6 +465,12 @@ maproot(KALIMDOR, MOONGLADE, {
 				}),
 				qg = 11799,	-- Tajarri
 				coord = { 36.4, 40.2, MOONGLADE },
+				maps = {
+					MAP.SILVERPINE_FOREST,
+					MAP.DARKSHORE,
+					MAP.THE_BARRENS,
+					MAP.WESTFALL,
+				},
 				classes = { DRUID },
 				lvl = 16,
 				groups = {
@@ -475,20 +481,29 @@ maproot(KALIMDOR, MOONGLADE, {
 							{ "i", 15883, 1 },	-- Half Pendant of Aquatic Agility
 						},
 					}),
-					{
-						itemID = 15882,	-- Half Pendant of Aquatic Endurance
-						coords = {
-							{ 17.9, 33.0, WESTFALL },
-							{ 29.6, 29.5, SILVERPINE_FOREST },
-						},
-					},
-					{
-						itemID = 15883,	-- Half Pendant of Aquatic Agility
-						coords = {
-							{ 48.9, 11.3, DARKSHORE },
-							{ 56.7, 8.3, THE_BARRENS },
-						},
-					},
+					o(177844, {	-- Strange Lockbox
+						i(15882, {	-- Half Pendant of Aquatic Endurance
+							coord = { 29.6, 29.5, SILVERPINE_FOREST },
+						}),
+					}),
+					o(177790, {	-- Strange Lockbox
+						i(15882, {	-- Half Pendant of Aquatic Endurance
+							coords = {
+								{ 17.9, 33.0, WESTFALL },
+								{ 29.6, 29.5, SILVERPINE_FOREST },
+							},
+						}),
+					}),
+					o(177792, {	-- Strange Lockbox
+						i(15883, {	-- Half Pendant of Aquatic Agility
+							coord = { 48.9, 11.3, DARKSHORE },
+						}),
+					}),
+					o(177794, {	-- Strange Lockbox
+						i(15883, {	-- Half Pendant of Aquatic Agility
+							coord = { 56.7, 8.3, THE_BARRENS },
+						}),
+					}),
 				},
 			},
 			q(6845, {	-- Uncovering Past Secrets
