@@ -636,10 +636,7 @@ maproot(KALIMDOR, MOONGLADE, {
 					}),
 					o(177790, {	-- Strange Lockbox
 						i(15882, {	-- Half Pendant of Aquatic Endurance
-							coords = {
-								{ 17.9, 33.0, WESTFALL },
-								{ 29.6, 29.5, SILVERPINE_FOREST },
-							},
+							coord = { 17.9, 33.0, WESTFALL },
 						}),
 					}),
 					o(177792, {	-- Strange Lockbox
