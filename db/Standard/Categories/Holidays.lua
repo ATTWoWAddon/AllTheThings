@@ -5103,6 +5103,7 @@ p(4694,{awp=120107,e=14,itemID=232653,npcID=233965,spellID=471751}),
 p(1349,{awp=50400,e=14,itemID=104317,npcID=73741,spellID=148567}),
 p(4851,{awp=120107,e=14,itemID=245544,npcID=245616,spellID=1238915}),
 toy(54343,{b=1,e=14}),
+toy(218310,{awp=120107,b=1,e=14}),
 toy(172223,{awp=80205,b=1,e=14,r=2}),
 toy(108632,{awp=60202,b=1,e=14}),
 toy(104318,{awp=50400,b=1,e=14}),
@@ -5175,6 +5176,7 @@ p(4694,{awp=120107,e=14,itemID=232653,npcID=233965,spellID=471751}),
 p(1349,{awp=50400,e=14,itemID=104317,npcID=73741,spellID=148567}),
 p(4851,{awp=120107,e=14,itemID=245544,npcID=245616,spellID=1238915}),
 toy(54343,{b=1,e=14}),
+toy(218310,{awp=120107,b=1,e=14}),
 toy(172223,{awp=80205,b=1,e=14,r=2}),
 toy(108632,{awp=60202,b=1,e=14}),
 toy(104318,{awp=50400,b=1,e=14}),
@@ -5381,7 +5383,7 @@ q(99681,{coords={
 [2352]={{53.1,35.4}}},e=14,isDaily=1,qgs={278488},g={
 i(264162,{e=14,f=55})}}),
 q(99631,{coords={
-[2352]={{53.8,33.7}}},e=14,g={
+[2352]={{53.8,33.7}}},description="Appears on the ground after taking a sleighride.",e=14,isDaily=1,g={
 i(264162,{e=14,f=55})}}),
 q(99644,{cost={{"i",290355,3}},description="Drops on the ground after successfully handing away first batch of Winter Veil Gifts.",e=14,isDaily=1,maps={2351,2352},providers={{"o",706918}},g={
 i(264162,{e=14,f=55})}}),
