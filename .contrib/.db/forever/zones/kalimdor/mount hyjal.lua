@@ -591,6 +591,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(93834, {	-- Burrow Beetles
 				qg = 256629,	-- Dala Fairmaw
 				coord = { 21.0, 78.6, MAP.MOUNT_HYJAL },
+				minReputation = { FACTION_BARKSKIN_BURROW, NEUTRAL },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/6 Burrow Beetle Bits
@@ -603,6 +604,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(96666, {	-- Burrow Bonding
 				qg = 256650,	-- Elder Pinespeaker
 				coord = { 21.6, 79.4, MAP.MOUNT_HYJAL },
+				minReputation = { FACTION_BARKSKIN_BURROW, NEUTRAL },
 				lvl = 54,
 			}),
 			q(91923, {	-- Celastrus the Bitter
@@ -750,6 +752,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(95107, {	-- Deeproar Down
 				qg = 256627,	-- Elder Mistpaw <The Wise>
 				coord = { 21.4, 79.0, MAP.MOUNT_HYJAL },
+				minReputation = { FACTION_BARKSKIN_BURROW, NEUTRAL },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Chieftain Deeproar slain
@@ -1124,6 +1127,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(93828, {	-- Herbs of the Hollow
 				qg = 256626,	-- Fennar Mossmane
 				coord = { 20.2, 78.2, MAP.MOUNT_HYJAL },
+				minReputation = { FACTION_BARKSKIN_BURROW, NEUTRAL },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/10 Dried Hanging Herbs
@@ -1332,6 +1336,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(95108, {	-- Mystic Mix
 				qg = 256650,	-- Elder Pinespeaker
 				coord = { 21.6, 79.2, MAP.MOUNT_HYJAL },
+				minReputation = { FACTION_BARKSKIN_BURROW, NEUTRAL },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/2 Deadwood Death Mystic slain
@@ -1698,6 +1703,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(93832, {	-- Shatter the Stonewatchers
 				qg = 256627,	-- Elder Mistpaw <The Wise>
 				coord = { 21.4, 79.0, MAP.MOUNT_HYJAL },
+				minReputation = { FACTION_BARKSKIN_BURROW, NEUTRAL },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/6 Eternal Sentry slain
@@ -2387,6 +2393,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(93830, {	-- Water of Hyjal
 				qg = 256626,	-- Fennar Mossmane
 				coord = { 20.2, 78.2, MAP.MOUNT_HYJAL },
+				minReputation = { FACTION_BARKSKIN_BURROW, NEUTRAL },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Filled Hyjal Waterskin
@@ -2400,6 +2407,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(95273, {	-- Water of Hyjal
 				qg = 256626,	-- Fennar Mossmane
 				coord = { 20.2, 78.2, MAP.MOUNT_HYJAL },
+				minReputation = { FACTION_BARKSKIN_BURROW, NEUTRAL },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Secrets of the depths discovered
@@ -2412,6 +2420,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(93833, {	-- Wicked Wisdom
 				qg = 256650,	-- Elder Pinespeaker
 				coord = { 21.6, 79.4, MAP.MOUNT_HYJAL },
+				minReputation = { FACTION_BARKSKIN_BURROW, NEUTRAL },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/5 Intact Owl Body
