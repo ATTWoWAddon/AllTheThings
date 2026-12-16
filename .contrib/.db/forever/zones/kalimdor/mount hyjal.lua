@@ -2534,6 +2534,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				qg = 255038,	-- Veteran of the Third War
 				qi = 274795,	-- Embroidered Scabbard (PQI!)
 				coord = { 8.8, 46.4, MAP.MOUNT_HYJAL },
+				maps = { MAP.REDRIDGE_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = { HUMAN, DWARF, GNOME, UNDEAD, SKYBORNE_ALLIANCE },
 				lvl = 54,

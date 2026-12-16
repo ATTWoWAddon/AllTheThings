@@ -5602,7 +5602,7 @@ qo(3,{coords={
 q(96978,{awp=16001,coords={
 [2482]={{41.4,45}}},description="Click the Crow Effigy here to summon Jereman.",lvl=54,qgs={267158},sourceQuests={96931}}),
 q(93510,{awp=16001,coords={
-[2482]={{8.8,46.4}}},lvl=54,qgs={255038},qis={274795},races={1,3,5,7,95},sourceQuests={96550}}),
+[2482]={{8.8,46.4}}},lvl=54,maps={1433},qgs={255038},qis={274795},races={1,3,5,7,95},sourceQuests={96550}}),
 q(93830,{awp=16001,coords={
 [2482]={{20.2,78.2}}},lvl=54,qgs={256626},g={
 qo(1,{providers={{"i",263029},{"i",263030}}})}}),
@@ -17868,7 +17868,7 @@ q(6321,{coords={
 q(437,{coords={
 [1421]={{43.4,40.8}}},lvl=10,qgs={1952},r=1,g={
 qo(1,{coords={
-[1421]={{45.8,20.4}}},crs={1983},providers={{"i",3622}}}),
+[1421]={{45.8,20.4}}},crs={1983},description="You must kill Rot Hide Mystics and Rot Hide Gladerunners until Nightlash spawns.",providers={{"i",3622},{"n",1772},{"n",1773}}}),
 s(157321,3454,{b=1,f=4,loc=47})}}),
 q(449,{coords={
 [1421]={{53.4,13.4}}},lvl=10,qgs={1950},qis={3252},r=1,sourceQuests={435}}),
