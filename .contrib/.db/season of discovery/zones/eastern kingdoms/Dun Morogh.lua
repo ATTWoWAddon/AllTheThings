@@ -118,10 +118,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3107, {	-- Consecrated Rune
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9563 },	-- Consecrated Rune (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9563,	-- Consecrated Rune (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -147,10 +145,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3113, {	-- Encrypted Memorandum
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9558 },	-- Encrypted Memorandum (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9558,	-- Encrypted Memorandum (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -159,10 +155,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3109, {	-- Encrypted Rune
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9550 },	-- Encrypted Rune (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9550,	-- Encrypted Rune (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -171,10 +165,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3108, {	-- Etched Rune
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9566 },	-- Etched Rune (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9566,	-- Etched Rune (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -183,10 +175,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3114, {	-- Glyphic Memorandum
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9573 },	-- Glyphic Memorandum (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9573,	-- Glyphic Memorandum (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -195,10 +185,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3110, {	-- Hallowed Rune
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9556 },	-- Hallowed Rune (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9556,	-- Hallowed Rune (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -266,10 +254,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3112, {	-- Simple Memorandum
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9544 },	-- Simple Memorandum (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9544,	-- Simple Memorandum (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -278,10 +264,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3106, {	-- Simple Rune
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9543 },	-- Simple Rune (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9543,	-- Simple Rune (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -328,10 +312,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						sourceQuests = {
 							179,	-- Dwarven Outfitters
 						},
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9577 },	-- Tainted Memorandum (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9577,	-- Tainted Memorandum (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -641,10 +623,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			}),
 			q(417, {	-- A Pilot's Revenge
 				sourceQuest = 419,	-- The Lost Pilot
-				providers = {
-					{ "o", 2059 },	-- A Dwarven Corpse
-					{ "i", 3117 },	-- Hildelve's Journal (PQI!)
-				},
+				provider = { "o", 2059 },	-- A Dwarven Corpse
+				qi = 3117,	-- Hildelve's Journal (PQI!)
 				coord = { 79.7, 36.2, DUN_MOROGH },
 				races = ALLIANCE_ONLY,
 				lvl = 8,
@@ -705,10 +685,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						groups = {
 							q(311, {	-- Return to Marleth
 								sourceQuest = 310,	-- Bitter Rivals
-								providers = {
-									{ "o",  270 },	-- Unguarded Thunder Ale Barrel
-									{ "i", 2666 },	-- Barrel of Thunder Ale (QI!)
-								},
+								provider = { "o", 270 },	-- Unguarded Thunder Ale Barrel
+								qi = 2666,	-- Barrel of Thunder Ale (QI!) (PQI!)
 								coord = { 47.7, 52.7, DUN_MOROGH },
 								races = ALLIANCE_ONLY,
 								lvl = 2,
@@ -1158,9 +1136,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			}),
 			q(433, {	-- The Public Servant
 				description = "The quest 'The Public Servant' gets flagged as not completed on a yearly basis, thus is unintentionally repeatable. This does not affect the collected state of the quest rewards.",
-				providers = {
-					{ "n", 1977 },	-- Senator Mehr Stonehallow
-				},
+				qg = 1977,	-- Senator Mehr Stonehallow
 				coords = {
 					{ 68.6, 56.0, DUN_MOROGH },
 				},

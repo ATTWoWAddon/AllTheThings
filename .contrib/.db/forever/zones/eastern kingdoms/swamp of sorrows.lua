@@ -224,10 +224,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 				},
 			}),
 			q(1393, {	-- Galen's Escape
-				providers = {
-					{ "n", 5391 },	-- Galen Goodward
-					{ "o", 32569 },	-- Galen's Strongbox
-				},
+				qg = 5391,	-- Galen Goodward
+				provider = { "o", 32569 },	-- Galen's Strongbox
 				coords = {
 					{ 65.4, 18.1, MAP.SWAMP_OF_SORROWS },
 					{ 47.9, 39.8, MAP.SWAMP_OF_SORROWS },
@@ -245,10 +243,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 			}),
 			q(2701, {	-- Heroes of Old (2/2)
 				sourceQuest = 2702,	-- Heroes of Old (1/2)
-				providers = {
-					{ "n",   7750 },	-- Corporal Thund Splithoof
-					{ "o", 141980 },	-- Spectral Lockbox
-				},
+				qg = 7750,	-- Corporal Thund Splithoof
+				provider = { "o", 141980 },	-- Spectral Lockbox
 				coord = { 33.5, 66.0, MAP.SWAMP_OF_SORROWS },
 				lvl = 45,
 				groups = {

@@ -504,11 +504,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 			}),
 			q(795, {	-- Seal of the Earth [A]
 				description = "This quest is repeatable but can only be completed while |cffe50d12Broken Alliances|r or |cff4a54e8Tremors of the Earth|r is in your quest log.",
-				providers = {
-					{ "o", 2933 },	-- Seal of the Earth
-					{ "i", 4845 },	-- Diamond Runestone
-					{ "i", 4844 },	-- Opal Runestone
-					{ "i", 4843 },	-- Amethyst Runestone
+				provider = { "o", 2933 },	-- Seal of the Earth
+				qis = {
+					4845,	-- Diamond Runestone
+					4844,	-- Opal Runestone
+					4843,	-- Amethyst Runestone
 				},
 				repeatable = true,
 				lvl = 40,
@@ -525,11 +525,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 			}),
 			q(779, {	-- Seal of the Earth [A]
 				description = "This quest is repeatable but can only be completed while |cffe50d12Broken Alliances|r or |cff4a54e8Tremors of the Earth|r is in your quest log.",
-				providers = {
-					{ "o", 2933 },	-- Seal of the Earth
-					{ "i", 4845 },	-- Diamond Runestone
-					{ "i", 4844 },	-- Opal Runestone
-					{ "i", 4843 },	-- Amethyst Runestone
+				provider = { "o", 2933 },	-- Seal of the Earth
+				qis = {
+					4845,	-- Diamond Runestone
+					4844,	-- Opal Runestone
+					4843,	-- Amethyst Runestone
 				},
 				repeatable = true,
 				lvl = 40,

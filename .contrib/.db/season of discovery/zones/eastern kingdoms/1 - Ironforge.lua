@@ -791,7 +791,7 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 			}),
 			q(1646, {	-- The Tome of Divinity (1b/8)
 				sourceQuest = 1645,	-- The Tome of Divinity (1a/8)
-				provider = { "i", 6916 },	-- Tome of Divinity
+				qs = 6916,	-- Tome of Divinity (QS!)
 				races = { DWARF },
 				classes = { PALADIN },
 				lvl = 12,

@@ -100,11 +100,9 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			q(7761, {	-- Blackhand's Command
-				providers = {
-					{ "n",   9046 },	-- Scarshield Quartermaster <Scarshield Legion>
-					{ "i",  18987 },	-- Blackhand's Command
-					{ "o", 179880 },	-- Drakkisath's Brand
-				},
+				qg = 9046,	-- Scarshield Quartermaster <Scarshield Legion>
+				provider = { "o", 179880 },	-- Drakkisath's Brand
+				qi = 18987,	-- Blackhand's Command (PQI!)
 				coord = { 34.9, 27.9, BURNING_STEPPES },
 				maps = { BLACKROCK_MOUNTAIN },
 				lvl = 55,
@@ -385,7 +383,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			q(5089, {	-- General Drakkisath's Command
-				provider = { "i", 12780 },	-- General Drakkisath's Command
+				qs = 12780,	-- General Drakkisath's Command (QS!)
 				races = ALLIANCE_ONLY,
 				lvl = 55,
 			}),

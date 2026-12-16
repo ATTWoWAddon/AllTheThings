@@ -169,7 +169,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 			}),
 			q(485, {	-- Find OOX-09/HL!
 				description = "The item that starts this quest has a chance to drop from any killed creature in The Hinterlands.",
-				provider = { "i", 8704 },	-- OOX-09/HL Distress Beacon
+				qs = 8704,	-- OOX-09/HL Distress Beacon (QS!)
 				lvl = 43,
 			}),
 			q(4297, {	-- Food for Baby
@@ -388,10 +388,8 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 			}),
 			q(2782, {	-- Rin'ji's Secret
 				sourceQuest = 2742,	-- Rin'ji is Trapped!
-				providers = {
-					{ "o", 142127 },	-- Rin'ji's Secret
-					{ "i", 8724 },	-- Rin'ji's Secret
-				},
+				provider = { "o", 142127 },	-- Rin'ji's Secret
+				qi = 8724,	-- Rin'ji's Secret (PQI!)
 				coord = { 86.3, 59.1, THE_HINTERLANDS },
 				races = HORDE_ONLY,
 				lvl = 42,

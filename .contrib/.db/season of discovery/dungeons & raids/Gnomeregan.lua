@@ -399,7 +399,7 @@ instanceroot(231, {	-- Gnomeregan
 			}),
 			q(2945, {	-- Grime-Encrusted Ring
 				description = "Take this to The Sparklematic 5200.",
-				provider = { "i", 9326 },	-- Grime-Encrusted Ring
+				qs = 9326,	-- Grime-Encrusted Ring (QS!)
 				lvl = 24,
 				groups = {
 					i(9362),	-- Brilliant Gold Ring
@@ -725,7 +725,7 @@ instanceroot(231, {	-- Gnomeregan
 					}),
 					q(79986, {	-- Grime-Encrusted Ring
 						description = "Take this to The Sparklematic 5200.",
-						provider = { "i", 216661 },	-- Grime-Encrusted Ring
+						qs = 216661,	-- Grime-Encrusted Ring (QS!)
 						lvl = 40,
 						groups = {
 							i(216662),	-- Brilliant Gold Ring
@@ -822,20 +822,16 @@ instanceroot(231, {	-- Gnomeregan
 					}),
 					q(79987, {	-- Return of the Ring [Alliance]
 						sourceQuest = 79986,	-- Grime-Encrusted Ring
-						providers = {
-							{ "i", 216662 },	-- Brilliant Gold Ring
-							{ "o", 142487 },	-- The Sparklematic 5200
-						},
+						provider = { "o", 142487 },	-- The Sparklematic 5200
+						qs = 216662,	-- Brilliant Gold Ring (QS!)
 						maps = { IRONFORGE },
 						races = ALLIANCE_ONLY,
 						lvl = 40,
 					}),
 					q(80140, {	-- Return of the Ring [Horde]
 						sourceQuest = 79986,	-- Grime-Encrusted Ring
-						providers = {
-							{ "i", 216662 },	-- Brilliant Gold Ring
-							{ "o", 142487 },	-- The Sparklematic 5200
-						},
+						provider = { "o", 142487 },	-- The Sparklematic 5200
+						qs = 216662,	-- Brilliant Gold Ring (QS!)
 						maps = { ORGRIMMAR },
 						races = HORDE_ONLY,
 						lvl = 40,
@@ -885,10 +881,8 @@ instanceroot(231, {	-- Gnomeregan
 						},
 					}),
 					q(79981, {	-- The Corroded Core
-						providers = {
-							{ "i", 213736 },	-- Corroded G-7 C.O.R.E. Processor
-							{ "n", 218237 },	-- Wirdal Wondergear <Gnomeregan Refugee>
-						},
+						qg = 218237,	-- Wirdal Wondergear <Gnomeregan Refugee>
+						qs = 213736,	-- Corroded G-7 C.O.R.E. Processor (QS!)
 						maps = { FERALAS },
 						lvl = 40,
 					}),
@@ -907,10 +901,8 @@ instanceroot(231, {	-- Gnomeregan
 						},
 					}),
 					q(80324, {	-- The Mad King [Alliance]
-						providers = {
-							{ "i", 217350 },	-- Thermaplugg's Engineering Notes (A)
-							{ "n", 7937 },	-- High Tinker Mekkatorque <King of Gnomes>
-						},
+						qg = 7937,	-- High Tinker Mekkatorque <King of Gnomes>
+						qs = 217350,	-- Thermaplugg's Engineering Notes (A) (QS!)
 						coord = { 69.0, 49.0, IRONFORGE },
 						races = ALLIANCE_ONLY,
 						lvl = 40,
@@ -922,10 +914,8 @@ instanceroot(231, {	-- Gnomeregan
 						},
 					}),
 					q(80325, {	-- The Mad King [Horde]
-						providers = {
-							{ "i", 217351 },	-- Thermaplugg's Engineering Notes (B)
-							{ "n", 3412 },	-- Nogg <Expert Engineer>
-						},
+						qg = 3412,	-- Nogg <Expert Engineer>
+						qs = 217351,	-- Thermaplugg's Engineering Notes (B) (QS!)
 						coord = { 75.8, 25.2, ORGRIMMAR },
 						races = HORDE_ONLY,
 						lvl = 40,

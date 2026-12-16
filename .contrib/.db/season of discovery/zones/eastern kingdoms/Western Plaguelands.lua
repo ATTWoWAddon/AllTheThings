@@ -235,10 +235,8 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				},
 			},
 			q(5021, {	-- Better Late Than Never (1/2)
-				providers = {
-					{ "n",  10778 },	-- Janice Felstone
-					{ "o", 175894 },	-- Janice's Parcel
-				},
+				qg = 10778,	-- Janice Felstone
+				provider = { "o", 175894 },	-- Janice's Parcel
 				coord = { 38.4, 54.0, WESTERN_PLAGUELANDS },
 				lvl = 50,
 			}),
@@ -575,10 +573,8 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				lvl = 50,
 			}),
 			q(5059, {	-- Locked Away
-				providers = {
-					{ "o", 175925 },	-- Outhouse
-					{ "i",  12738 },	-- Dalson Outhouse Key
-				},
+				provider = { "o", 175925 },	-- Outhouse
+				qi = 12738,	-- Dalson Outhouse Key (PQI!)
 				coord = { 48.2, 49.6, WESTERN_PLAGUELANDS },
 				repeatable = true,
 				lvl = 52,
@@ -590,10 +586,8 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				},
 			}),
 			q(5060, {	-- Locked Away
-				providers = {
-					{ "o", 175924 },	-- Locked Cabinet
-					{ "i",  12739 },	-- Dalson Cabinet Key
-				},
+				provider = { "o", 175924 },	-- Locked Cabinet
+				qi = 12739,	-- Dalson Cabinet Key (PQI!)
 				coord = { 47.4, 49.7, WESTERN_PLAGUELANDS },
 				lvl = 52,
 				groups = {

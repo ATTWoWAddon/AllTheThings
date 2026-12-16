@@ -1019,10 +1019,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 			}),
 			q(632, {	-- The Thandol Span (2/3)
 				sourceQuest = 631,	-- The Thandol Span (1/3)
-				providers = {
-					{ "o", 2652 },	-- Ebenezer Rustlocke's Corpse
-					{ "i", 4429 },	-- Deepfury's Orders
-				},
+				provider = { "o", 2652 },	-- Ebenezer Rustlocke's Corpse
+				qi = 4429,	-- Deepfury's Orders (PQI!)
 				coord = { 51.3, 8.0, MAP.WETLANDS },
 				races = ALLIANCE_ONLY,
 				lvl = 28,

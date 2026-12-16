@@ -120,10 +120,8 @@ root(ROOTS.WorldEvents, {
 				},
 				q(9292, {	-- Cracked Necrotic Crystal
 					description = "If you hear the yell across the city that they've invaded the Park, head for the canals between the Keep and the Park, that is where the elite abomination will be (heading from the Park to the Keep on the north side of the canal).\n\nWhen he dies, the crystal appears above his corpse and everyone (of the appropriate level) can click on it and get the quest regardless of who tagged him first.",
-					providers = {
-						{ "n", 16431 },	-- Cracked Necrotic Crystal
-						{ "i", 22949 },	-- Cracked Necrotic Crystal
-					},
+					qg = 16431,	-- Cracked Necrotic Crystal
+					qi = 22949,	-- Cracked Necrotic Crystal (PQI!)
 					maps = { MAP.STORMWIND_CITY },
 					races = ALLIANCE_ONLY,
 					isYearly = true,
@@ -144,10 +142,8 @@ root(ROOTS.WorldEvents, {
 				}),
 				q(9310, {	-- Faint Necrotic Crystal
 					description = "If you hear the yell across the city that they've invaded the Sewers, head for the canals between the Sewers and the Royal Quarter, that is where the elite abomination will be.\n\nWhen he dies, the crystal appears above his corpse and everyone (of the appropriate level) can click on it and get the quest regardless of who tagged him first.",
-					providers = {
-						{ "n", 16531 },	-- Faint Necrotic Crystal
-						{ "i", 22950 },	-- Faint Necrotic Crystal
-					},
+					qg = 16531,	-- Faint Necrotic Crystal
+					qi = 22950,	-- Faint Necrotic Crystal (PQI!)
 					maps = { MAP.TIRISFAL_GLADES, MAP.UNDERCITY },
 					races = HORDE_ONLY,
 					isYearly = true,
@@ -270,11 +266,11 @@ root(ROOTS.WorldEvents, {
 					lvl = 45,
 				}),
 				q(9154, {	-- Light's Hope Chapel
-					providers = {
-						{ "n", 16241 },	-- Argent Recruiter <The Argent Dawn>
-						{ "n", 16255 },	-- Argent Scout <The Argent Dawn>
-						{ "i", 22595 },	-- Call to Arms Announcement
+					qgs = {
+						16241,	-- Argent Recruiter <The Argent Dawn>
+						16255,	-- Argent Scout <The Argent Dawn>
 					},
+					qi = 22595,	-- Call to Arms Announcement (PQI!)
 					coords = {
 						{ 64.5, 44.2, MAP.DARNASSUS },
 						{ 77.3, 42.8, MAP.DARNASSUS },

@@ -621,10 +621,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(7905, {	-- The Darkmoon Faire [A]
-				providers = {
-					{ "n", 14842 },	-- Melnan Darkstone <Darkmoon Faire Barker>
-					{ "i", 19338 },	-- Free Ticket Voucher
-				},
+				qg = 14842,	-- Melnan Darkstone <Darkmoon Faire Barker>
+				qi = 19338,	-- Free Ticket Voucher (PQI!)
 				coords = {
 					{ 29.2, 68.4, IRONFORGE },
 				},
@@ -635,10 +633,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(7926, {	-- The Darkmoon Faire [H]
-				providers = {
-					{ "n", 14843 },	-- Kruban Darkblade <Darkmoon Faire Barker>
-					{ "i", 19338 },	-- Free Ticket Voucher
-				},
+				qg = 14843,	-- Kruban Darkblade <Darkmoon Faire Barker>
+				qi = 19338,	-- Free Ticket Voucher (PQI!)
 				coords = {
 					{ 52.2, 66.0, ORGRIMMAR },
 				},
@@ -723,10 +719,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(7938, {	-- Your Fortune Awaits You... [Deadmines]
-				providers = {
-					{ "i", 19424 },	-- Sayge's Fortune #24
-					{ "o", 180024 },	-- Mysterious Deadmines Chest
-				},
+				provider = { "o", 180024 },	-- Mysterious Deadmines Chest
+				qs = 19424,	-- Sayge's Fortune #24 (QS!)
 				maps = { DEADMINES },
 				repeatable = true,
 				lvl = 10,
@@ -735,10 +729,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(7937, {	-- Your Fortune Awaits You... [Elwynn Forest]
-				providers = {
-					{ "i", 19423 },	-- Sayge's Fortune #23
-					{ "o", 180025 },	-- Mysterious Eastvale Haystack
-				},
+				provider = { "o", 180025 },	-- Mysterious Eastvale Haystack
+				qs = 19423,	-- Sayge's Fortune #23 (QS!)
 				coord = { 84.7, 64.4, ELWYNN_FOREST },
 				repeatable = true,
 				lvl = 10,
@@ -747,10 +739,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(7945, {	-- Your Fortune Awaits You... [Mulgore]
-				providers = {
-					{ "i",  19452 },	-- Sayge's Fortune #27
-					{ "o", 180056 },	-- Mysterious Tree Stump
-				},
+				provider = { "o", 180056 },	-- Mysterious Tree Stump
+				qs = 19452,	-- Sayge's Fortune #27 (QS!)
 				coord = { 35.0, 61.5, MULGORE },
 				repeatable = true,
 				lvl = 10,
@@ -759,10 +749,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(7944, {	-- Your Fortune Awaits You... [Wailing Caverns]
-				providers = {
-					{ "i",  19443 },	-- Sayge's Fortune #25
-					{ "o", 180055 },	-- Mysterious Wailing Caverns Chest
-				},
+				provider = { "o", 180055 },	-- Mysterious Wailing Caverns Chest
+				qs = 19443,	-- Sayge's Fortune #25 (QS!)
 				maps = { WAILING_CAVERNS },
 				repeatable = true,
 				lvl = 10,

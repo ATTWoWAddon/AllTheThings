@@ -112,24 +112,20 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				lvl = 10,
 			}),
 			q(136, {	-- Captain Sander's Hidden Treasure (1/4)
-				provider = { "i", 1357 },	-- Captain Sanders' Treasure Map (QS!)
+				qs = 1357,	-- Captain Sanders' Treasure Map (QS!)
 				lvl = 10,
 			}),
 			q(138, {	-- Captain Sander's Hidden Treasure (2/4)
 				sourceQuest = 136,	-- Captain Sander's Hidden Treasure (1/4)
-				providers = {
-					{ "o",   35 },	-- Captain's Footlocker
-					{ "i", 1358 },	-- A Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 35 },	-- Captain's Footlocker
+				qi = 1358,	-- A Clue to Sander's Treasure (PQI!)
 				coord = { 25.9, 47.77, WESTFALL },
 				lvl = 10,
 			}),
 			q(139, {	-- Captain Sander's Hidden Treasure (3/4)
 				sourceQuest = 138,	-- Captain Sander's Hidden Treasure (2/4)
-				providers = {
-					{ "o",   36 },	-- Broken Barrel
-					{ "i", 1361 },	-- Another Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 36 },	-- Broken Barrel
+				qi = 1361,	-- Another Clue to Sander's Treasure (PQI!)
 				coord = { 40.50, 47.82, WESTFALL },
 				lvl = 10,
 			}),

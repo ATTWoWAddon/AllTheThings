@@ -242,10 +242,8 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(4127, {	-- Boat Wreckage
 				sourceQuest = 4125,	-- The Missing Courier (2)
-				providers = {
-					{ "o", 164909 },	-- Wrecked Row Boat
-					{ "i", 11462 },	-- Discarded Knife
-				},
+				provider = { "o", 164909 },	-- Wrecked Row Boat
+				qi = 11462,	-- Discarded Knife (PQI!)
 				coord = { 45.4, 65.0, FERALAS },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
@@ -290,10 +288,8 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(2871, {	-- Delivering the Relic
 				sourceQuest = 2870,	-- Against Lord Shalzaru
-				providers = {
-					{ "n", 7877 },	-- Latronicus Moonspear
-					{ "i", 9248 }	-- Mysterious Relic
-				},
+				qg = 7877,	-- Latronicus Moonspear
+				qi = 9248,	-- Mysterious Relic (PQI!)
 				coord = { 30.4, 46.2, FERALAS },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
@@ -351,7 +347,7 @@ maproot(KALIMDOR, FERALAS, {
 				},
 			}),
 			q(2766, {	-- Find OOX-22/FE!
-				provider = { "i", 8705 },	-- OOX-22/FE Distress Beacon
+				qs = 8705,	-- OOX-22/FE Distress Beacon (QS!)
 				lvl = 40,
 			}),
 			q(4265, {	-- Freed from the Hive
@@ -603,7 +599,7 @@ maproot(KALIMDOR, FERALAS, {
 				},
 			}),
 			q(7738, {	-- Perfect Yeti Hide
-				provider = { "i", 18972 },	-- Perfect Yeti Hide
+				qs = 18972,	-- Perfect Yeti Hide (QS!)
 				coord = { 55.6, 56.2, FERALAS },
 				races = HORDE_ONLY,
 				repeatable = true,
@@ -615,7 +611,7 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 40,
 			}),
 			q(7735, {	-- Pristine Yeti Hide
-				provider = { "i", 18969 },	-- Pristine Yeti Hide
+				qs = 18969,	-- Pristine Yeti Hide (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				crs = {
@@ -713,17 +709,15 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(4281, {	-- Thalanaar Delivery
 				sourceQuest = 4135,	-- The Writhing Deep
-				provider = { "i", 11463 },	-- Undelivered Parcel
+				qs = 11463,	-- Undelivered Parcel (QS!)
 				coord = { 73.3, 56.3, FERALAS },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
 			}),
 			q(2903, {	-- The Battle Plans
 				sourceQuest = 2902,	-- Woodpaw Investigation
-				providers = {
-					{ "o", 142195 },	-- Woodpaw Battle Map
-					{ "i",   9266 },	-- Woodpaw Battle Plans
-				},
+				provider = { "o", 142195 },	-- Woodpaw Battle Map
+				qi = 9266,	-- Woodpaw Battle Plans (PQI!)
 				coord = { 71.6, 55.9, FERALAS },
 				races = HORDE_ONLY,
 				lvl = 39,
@@ -748,10 +742,8 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 38,
 			}),
 			q(2978, {	-- The Gordunni Scroll
-				providers = {
-					{ "i",   9370 },	-- Gordunni Scroll
-					{ "o", 143980 },	-- Gordunni Scroll
-				},
+				provider = { "o", 143980 },	-- Gordunni Scroll
+				qs = 9370,	-- Gordunni Scroll (QS!)
 				coords = {
 					{ 75.2, 28.7, FERALAS },
 					{ 80.8, 35.0, FERALAS },
@@ -841,10 +833,10 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(2942, {	-- The Morrow Stone
 				sourceQuest = 2879,	-- The Stave of Equinex
-				providers = {
-					{ "o", 144063 },	-- Equinex Monolith
-					{ "i", 9306 },	-- Stave of Equinex
-					{ "i", 9307 },	-- A Sparkling Stone
+				provider = { "o", 144063 },	-- Equinex Monolith
+				qis = {
+					9306,	-- Stave of Equinex
+					9307,	-- A Sparkling Stone
 				},
 				coord = { 38.9, 13.2, FERALAS },
 				races = ALLIANCE_ONLY,
@@ -974,10 +966,8 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(4135, {	-- The Writhing Deep
 				sourceQuest = 4131,	-- The Woodpaw Gnolls
-				providers = {
-					{ "o", 164953 },	-- Large Leather Backpacks
-					{ "i", 11463 },	-- Undelivered Parcel
-				},
+				provider = { "o", 164953 },	-- Large Leather Backpacks
+				qi = 11463,	-- Undelivered Parcel (PQI!)
 				coord = { 73.3, 56.3, FERALAS },
 				races = ALLIANCE_ONLY,
 				lvl = 40,

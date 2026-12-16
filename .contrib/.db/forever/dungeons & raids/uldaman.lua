@@ -60,20 +60,16 @@ instanceroot(239, {	-- Uldaman
 			}),
 			q(2340, {	-- Deliver the Gems
 				sourceQuest = 2339,	-- Find the Gems and Power Source
-				providers = {
-					{ "n", 6868 },	-- Jarkal Mossmeld
-					{ "i", 7887 },	-- Necklace and Gem Salvage
-				},
+				qg = 6868,	-- Jarkal Mossmeld
+				qi = 7887,	-- Necklace and Gem Salvage (PQI!)
 				coord = { 2.6, 46.0, MAP.BADLANDS },
 				races = HORDE_ONLY,
 				lvl = 37,
 			}),
 			q(2201, {	-- Find the Gems
 				sourceQuest = 2200,	-- Back to Uldaman
-				providers = {
-					{ "n", 6912 },	-- Remains of a Paladin
-					{ "i", 7668 },	-- Bloodstained Journal
-				},
+				qg = 6912,	-- Remains of a Paladin
+				qi = 7668,	-- Bloodstained Journal (PQI!)
 				races = ALLIANCE_ONLY,
 				lvl = 37,
 				groups = {
@@ -90,10 +86,8 @@ instanceroot(239, {	-- Uldaman
 			}),
 			q(2339, {	-- Find the Gems and Power Source
 				sourceQuest = 2338,	-- Translating the Journal
-				providers = {
-					{ "n", 6868 },	-- Jarkal Mossmeld
-					{ "i", 7668 },	-- Bloodstained Journal
-				},
+				qg = 6868,	-- Jarkal Mossmeld
+				qi = 7668,	-- Bloodstained Journal (PQI!)
 				coord = { 2.6, 46.0, MAP.BADLANDS },
 				races = HORDE_ONLY,
 				lvl = 37,
@@ -265,7 +259,7 @@ instanceroot(239, {	-- Uldaman
 			}),
 			q(2204, {	-- Restoring the Necklace (1/2)
 				sourceQuest = 2201,	-- Find the Gems
-				provider = { "i", 7667 },	-- Talvash's Phial of Scrying
+				qs = 7667,	-- Talvash's Phial of Scrying (QS!)
 				races = ALLIANCE_ONLY,
 				lvl = 37,
 				groups = {
@@ -286,10 +280,8 @@ instanceroot(239, {	-- Uldaman
 			}),
 			q(2977, {	-- Return to Ironforge
 				sourceQuest = 2954,	-- The Stone Watcher
-				providers = {
-					{ "o", 142343 },	-- Uldum Pedestal
-					{ "i", 6064 },	-- Miniature Platinum Discs
-				},
+				provider = { "o", 142343 },	-- Uldum Pedestal
+				qi = 6064,	-- Miniature Platinum Discs (PQI!)
 				coord = { 37.7, 81.5, MAP.TANARIS },
 				maps = { MAP.IRONFORGE },
 				races = ALLIANCE_ONLY,
@@ -297,10 +289,8 @@ instanceroot(239, {	-- Uldaman
 			}),
 			q(2967, {	-- Return to Thunder Bluff
 				sourceQuest = 2954,	-- The Stone Watcher
-				providers = {
-					{ "o", 142343 },	-- Uldum Pedestal
-					{ "i", 6064 },	-- Miniature Platinum Discs
-				},
+				provider = { "o", 142343 },	-- Uldum Pedestal
+				qi = 6064,	-- Miniature Platinum Discs (PQI!)
 				coord = { 37.7, 81.5, MAP.TANARIS },
 				maps = { MAP.THUNDER_BLUFF },
 				races = HORDE_ONLY,
@@ -308,20 +298,16 @@ instanceroot(239, {	-- Uldaman
 			}),
 			q(2946, {	-- Seeing What Happens [Alliance]
 				sourceQuest = 2963,	-- Portents of Uldum [Alliance]
-				providers = {
-					{ "n", 2916 },	-- Historian Karnik
-					{ "i", 6064 },	-- Miniature Platinum Discs
-				},
+				qg = 2916,	-- Historian Karnik
+				qi = 6064,	-- Miniature Platinum Discs (PQI!)
 				coord = { 77.2, 11.8, MAP.IRONFORGE },
 				races = ALLIANCE_ONLY,
 				lvl = 45,
 			}),
 			q(2966, {	-- Seeing What Happens [Horde]
 				sourceQuest = 2965,	-- Portents of Uldum [Horde]
-				providers = {
-					{ "n", 5770 },	-- Nara Wildmane
-					{ "i", 6064 },	-- Miniature Platinum Discs
-				},
+				qg = 5770,	-- Nara Wildmane
+				qi = 6064,	-- Miniature Platinum Discs (PQI!)
 				coord = { 75.6, 31.2, MAP.THUNDER_BLUFF },
 				races = HORDE_ONLY,
 				lvl = 45,
@@ -386,13 +372,13 @@ instanceroot(239, {	-- Uldaman
 				lvl = 40,
 			}),
 			q(2279, {	-- The Platinum Discs (2/3) [Alliance]
-				provider = { "i", 6064 },	-- Miniature Platinum Discs
+				qs = 6064,	-- Miniature Platinum Discs (QS!)
 				races = ALLIANCE_ONLY,
 				lvl = 40,
 			}),
 			-- apparently there used to be A/H versions of these quests, then changed to one shared version in Cata?
 			q(2280, {	-- The Platinum Discs (2/3) [Horde]
-				provider = { "i", 6064 },	-- Miniature Platinum Discs
+				qs = 6064,	-- Miniature Platinum Discs (QS!)
 				races = HORDE_ONLY,
 				lvl = 40,
 			}),
@@ -434,19 +420,15 @@ instanceroot(239, {	-- Uldaman
 			}),
 			q(2318, {	-- Translating the Journal (1/2)
 				sourceQuest = 2284,	-- Necklace Recovery, Take 2
-				providers = {
-					{ "n", 6912 },	-- Remains of a Paladin
-					{ "i", 7886 },	-- Untranslated Journal
-				},
+				qg = 6912,	-- Remains of a Paladin
+				qi = 7886,	-- Untranslated Journal (PQI!)
 				races = HORDE_ONLY,
 				lvl = 37,
 			}),
 			q(2338, {	-- Translating the Journal (2/2)
 				sourceQuest = 2318,	-- Translating the Journal
-				providers = {
-					{ "n", 6868 },	-- Jarkal Mossmeld
-					{ "i", 7886 },	-- Untranslated Journal
-				},
+				qg = 6868,	-- Jarkal Mossmeld
+				qi = 7886,	-- Untranslated Journal (PQI!)
 				coord = { 2.6, 46.0, MAP.BADLANDS },
 				races = HORDE_ONLY,
 				lvl = 37,

@@ -79,10 +79,8 @@ instanceroot(760, {	-- Onyxia's Lair
 			q(7636, {	-- Stave of the Ancients
 				description = "You must defeat the 4 demons listed below by yourself with no pet in order to complete this quest.",
 				--sourceQuest = 7633,	-- An Introduction (requires Molten Core)
-				providers = {
-					{ "n", 14524 },	-- Vartrus the Ancient
-					{ "i", 18708 },	-- Petrified Bark
-				},
+				qg = 14524,	-- Vartrus the Ancient
+				qi = 18708,	-- Petrified Bark (PQI!)
 				coord = { 47.0, 24.48, MAP.FELWOOD },
 				maps = { MAP.UNGORO_CRATER, MAP.BURNING_STEPPES, MAP.SILITHUS, MAP.WINTERSPRING },
 				classes = { HUNTER },

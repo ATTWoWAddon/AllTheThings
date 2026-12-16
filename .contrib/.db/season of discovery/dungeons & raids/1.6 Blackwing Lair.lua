@@ -52,7 +52,7 @@ instanceroot(742, applyclassicphase(PHASE_THREE, {	-- Blackwing Lair
 		sharedData({ timeline = { REMOVED_1_15_4 } },
 		{
 			q(7781, {	-- The Lord of Blackrock [A] (1/2)
-				provider = { "i", 19003 },	-- Head of Nefarian
+				qs = 19003,	-- Head of Nefarian (QS!)
 				maps = { STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 			}),
@@ -72,7 +72,7 @@ instanceroot(742, applyclassicphase(PHASE_THREE, {	-- Blackwing Lair
 				},
 			}),
 			q(7783, {	-- The Lord of Blackrock [H] (1/2)
-				provider = { "i", 19002 },	-- Head of Nefarian
+				qs = 19002,	-- Head of Nefarian (QS!)
 				maps = { ORGRIMMAR },
 				races = HORDE_ONLY,
 			}),
@@ -466,10 +466,8 @@ instanceroot(742, applyclassicphase(PHASE_THREE, {	-- Blackwing Lair
 							},
 						}),
 						q(85112, {	-- The Depleted Scythe
-							providers = {
-								{ "i", 231722 },	-- Depleted Scythe of Chaos
-								{ "n",   6247 },	-- Doan Karhan
-							},
+							qg = 6247,	-- Doan Karhan
+							qs = 231722,	-- Depleted Scythe of Chaos (QS!)
 							coord = { 49.2, 57.2, THE_BARRENS },
 						}),
 						q(85506, {	-- The Final Test
@@ -506,7 +504,7 @@ instanceroot(742, applyclassicphase(PHASE_THREE, {	-- Blackwing Lair
 						}),
 					}),
 					q(7781, {	-- The Lord of Blackrock [A] (1/2)
-						provider = { "i", 19003 },	-- Head of Nefarian
+						qs = 19003,	-- Head of Nefarian (QS!)
 						maps = { STORMWIND_CITY },
 						races = ALLIANCE_ONLY,
 					}),
@@ -522,7 +520,7 @@ instanceroot(742, applyclassicphase(PHASE_THREE, {	-- Blackwing Lair
 						},
 					}),
 					q(7783, {	-- The Lord of Blackrock [H] (1/2)
-						provider = { "i", 19002 },	-- Head of Nefarian
+						qs = 19002,	-- Head of Nefarian (QS!)
 						maps = { ORGRIMMAR },
 						races = HORDE_ONLY,
 					}),

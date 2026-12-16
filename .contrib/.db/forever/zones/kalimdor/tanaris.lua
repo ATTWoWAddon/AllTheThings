@@ -557,10 +557,8 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 			}),
 			q(3914, {	-- Linken's Sword
 				sourceQuest = 3913,	-- A Grave Situation
-				providers = {
-					{ "o", 148504 },	-- A Conspicuous Gravestone
-					{ "i",  11162 },	-- Linken's Superior Sword
-				},
+				provider = { "o", 148504 },	-- A Conspicuous Gravestone
+				qi = 11162,	-- Linken's Superior Sword (PQI!)
 				coord = { 53.9, 29.0, MAP.TANARIS },
 				maps = { MAP.UNGORO_CRATER },
 				lvl = 47,

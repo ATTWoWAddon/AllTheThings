@@ -1422,10 +1422,8 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 				},
 			}),
 			q(930, {	-- The Glowing Fruit
-				providers = {
-					{ "o", 6751 },	-- Strange Fruited Plant
-					{ "i", 5189 },	-- Glowing Fruit
-				},
+				provider = { "o", 6751 },	-- Strange Fruited Plant
+				qi = 5189,	-- Glowing Fruit (PQI!)
 				coord = { 42.6, 76.1, MAP.TELDRASSIL },
 				races = ALLIANCE_ONLY,
 				lvl = 4,
@@ -1582,10 +1580,8 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 				},
 			}),
 			q(931, {	-- The Shimmering Frond
-				providers = {
-					{ "o", 6752 },	-- Strange Fronded Plant
-					{ "i", 5190 },	-- Shimmering Frond
-				},
+				provider = { "o", 6752 },	-- Strange Fronded Plant
+				qi = 5190,	-- Shimmering Frond (PQI!)
 				coord = { 34.7, 28.8, MAP.TELDRASSIL },
 				races = ALLIANCE_ONLY,
 				lvl = 4,

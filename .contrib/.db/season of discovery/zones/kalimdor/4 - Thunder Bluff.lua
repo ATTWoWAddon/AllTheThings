@@ -26,10 +26,8 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 		}),
 		n(QUESTS, {
 			q(6361, {	-- A Bundle of Hides
-				providers = {
-					{ "n", 3483 },	-- Jahan Hawkwing <Leather & Mail Armor Merchant>
-					{ "i", 16282 },	-- Bundle of Hides
-				},
+				qg = 3483,	-- Jahan Hawkwing <Leather & Mail Armor Merchant>
+				qi = 16282,	-- Bundle of Hides (PQI!)
 				coords = {
 					{ 51.2, 29.0, THE_BARRENS },
 				},
@@ -308,10 +306,8 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 			}),
 			q(6362, {	-- Ride to Thunder Bluff
 				sourceQuest = 6361,	-- A Bundle of Hides
-				providers = {
-					{ "n", 3615 },	-- Devrak
-					{ "i", 16282 },	-- Bundle of Hides
-				},
+				qg = 3615,	-- Devrak
+				qi = 16282,	-- Bundle of Hides (PQI!)
 				coords = {
 					{ 51.50, 30.34, THE_BARRENS },
 				},

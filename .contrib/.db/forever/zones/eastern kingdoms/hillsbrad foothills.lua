@@ -506,11 +506,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 			}),
 			q(524, {	-- Elixir of Agony (5/5)
 				sourceQuest = 517,	-- Elixir of Agony (4/5)
-				providers = {
-					{ "n", 2216 },	-- Apothecary Lydon
-					{ "i", 3520 },	-- Tainted Keg
-					{ "o", 1728 },	-- Dusty Rug
-				},
+				qg = 2216,	-- Apothecary Lydon
+				provider = { "o", 1728 },	-- Dusty Rug
+				qi = 3520,	-- Tainted Keg (PQI!)
 				coord = { 61.45, 19.05, MAP.HILLSBRAD_FOOTHILLS },
 				races = HORDE_ONLY,
 				lvl = 24,

@@ -219,11 +219,9 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			}),
 			q(3446, {	-- Into the Depths
 				sourceQuest = 3444,	-- The Stone Circle
-				providers = {
-					{ "n",  7771 },	-- Marvon Rivetseeker
-					{ "i",  10466 },	-- Atal'ai Stone Circle
-					{ "o", 148836 },	-- Altar of Hakkar
-				},
+				qg = 7771,	-- Marvon Rivetseeker
+				provider = { "o", 148836 },	-- Altar of Hakkar
+				qi = 10466,	-- Atal'ai Stone Circle (PQI!)
 				coord = { 52.6, 45.8, TANARIS },
 				lvl = 46,
 			}),
@@ -275,10 +273,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			})),
 			q(3373, {	-- The Essence of Eranikus
 				description = "Interact with the Essence Font located in the back corner of the room after you defeat Eranikus to turn in this quest and loot the Essence of Eranikus.",
-				providers = {
-					{ "i",  10454 },	-- Essence of Eranikus
-					{ "o", 148512 },	-- Essence Font
-				},
+				provider = { "o", 148512 },	-- Essence Font
+				qs = 10454,	-- Essence of Eranikus (QS!)
 				lvl = 48,
 				groups = {
 					i(10455),	-- Chained Essence of Eranikus
@@ -409,10 +405,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			groups = {
 				q(3447, {	-- Secret of the Circle
 					sourceQuest = 3444,	-- The Stone Circle
-					providers = {
-						{ "n",   7771 },	-- Marvon Rivetseeker
-						{ "o", 148838 },	-- Idol of Hakkar
-					},
+					qg = 7771,	-- Marvon Rivetseeker
+					provider = { "o", 148838 },	-- Idol of Hakkar
 					coord = { 52.6, 45.8, TANARIS },
 					lvl = 46,
 					groups = {
@@ -542,10 +536,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 						},
 					}),
 					q(82081, {	-- A Broken Ritual (A)
-						providers = {
-							{ "i", 221346 },	-- Scapula of the Fallen Avatar (A)
-							{ "n",  14875 },	-- Molthor <Hand of Rastakhan>
-						},
+						qg = 14875,	-- Molthor <Hand of Rastakhan>
+						qs = 221346,	-- Scapula of the Fallen Avatar (A) (QS!)
 						coord = { 15.0, 15.2, STRANGLETHORN_VALE },
 						races = ALLIANCE_ONLY,
 						lvl = 50,
@@ -558,10 +550,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 						},
 					}),
 					q(82083, {	-- A Broken Ritual (H)
-						providers = {
-							{ "i", 221363 },	-- Scapula of the Fallen Avatar (H)
-							{ "n",  14875 },	-- Molthor <Hand of Rastakhan>
-						},
+						qg = 14875,	-- Molthor <Hand of Rastakhan>
+						qs = 221363,	-- Scapula of the Fallen Avatar (H) (QS!)
 						coord = { 15.0, 15.2, STRANGLETHORN_VALE },
 						races = HORDE_ONLY,
 						lvl = 50,
@@ -747,11 +737,9 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 						},
 					}),
 					q(82096, {	-- Into the Depths
-						providers = {
-							{ "n",  7771 },	-- Marvon Rivetseeker
-							{ "i",  10466 },	-- Atal'ai Stone Circle
-							{ "o", 148836 },	-- Altar of Hakkar
-						},
+						qg = 7771,	-- Marvon Rivetseeker
+						provider = { "o", 148836 },	-- Altar of Hakkar
+						qi = 10466,	-- Atal'ai Stone Circle (PQI!)
 						coord = { 52.6, 45.8, TANARIS },
 						lvl = 50,
 					}),
@@ -810,10 +798,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 						},
 					}),
 					q(82097, {	-- Secret of the Circle
-						providers = {
-							{ "n",   7771 },	-- Marvon Rivetseeker
-							{ "o", 148838 },	-- Idol of Hakkar
-						},
+						qg = 7771,	-- Marvon Rivetseeker
+						provider = { "o", 148838 },	-- Idol of Hakkar
 						coord = { 52.6, 45.8, TANARIS },
 						lvl = 50,
 						groups = {
@@ -904,10 +890,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					}),
 					q(82102, {	-- The Essence of Eranikus
 						description = "Interact with the Essence Font located in the back corner of the room after you defeat Eranikus to turn in this quest and loot the Essence of Eranikus.",
-						providers = {
-							{ "i", 221475 },	-- Essence of Eranikus
-							{ "o", 148512 },	-- Essence Font
-						},
+						provider = { "o", 148512 },	-- Essence Font
+						qs = 221475,	-- Essence of Eranikus (QS!)
 						lvl = 50,
 						groups = {
 							i(221474),	-- Chained Essence of Eranikus

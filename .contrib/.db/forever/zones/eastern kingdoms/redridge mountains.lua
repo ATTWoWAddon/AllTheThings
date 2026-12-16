@@ -429,10 +429,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 			}),
 			q(249, {	-- Morganth
 				sourceQuest = 248,	-- Looking Further
-				providers = {
-					{ "o",  31 },	-- Old Lion Statue
-					{ "n", 313 },	-- Theocritus <Mage of Tower Azora>
-				},
+				qg = 313,	-- Theocritus <Mage of Tower Azora>
+				provider = { "o", 31 },	-- Old Lion Statue
 				coords = {
 					{ 79.2, 46.7, MAP.REDRIDGE_MOUNTAINS },
 					{ 65.2, 69.8, MAP.ELWYNN_FOREST },

@@ -312,11 +312,11 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 				lvl = 45,
 			}),
 			q(9154, {	-- Light's Hope Chapel
-				providers = {
-					{ "n", 16241 },	-- Argent Recruiter <The Argent Dawn>
-					{ "n", 16255 },	-- Argent Scout <The Argent Dawn>
-					{ "i", 22595 },	-- Call to Arms Announcement
+				qgs = {
+					16241,	-- Argent Recruiter <The Argent Dawn>
+					16255,	-- Argent Scout <The Argent Dawn>
 				},
+				qi = 22595,	-- Call to Arms Announcement (PQI!)
 				coords = {
 					{ 64.5, 44.2, DARNASSUS },
 					{ 77.3, 42.8, DARNASSUS },

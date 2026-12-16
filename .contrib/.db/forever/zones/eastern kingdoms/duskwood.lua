@@ -71,11 +71,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 		n(QUESTS, {
 			q(231, {	-- A Daughter's Love
 				sourceQuest = 229,	-- The Daughter Who Lived
-				providers = {
-					{ "n", 576 },	-- Watcher Ladimore
-					{ "i", 2162 },	-- Sarah's Ring
-					{ "o", 61 },	-- A Weathered Grave
-				},
+				qg = 576,	-- Watcher Ladimore
+				provider = { "o", 61 },	-- A Weathered Grave
+				qi = 2162,	-- Sarah's Ring (PQI!)
 				coord = { 73.6, 46.8, MAP.DUSKWOOD },
 				races = ALLIANCE_ONLY,
 				lvl = 28,
@@ -627,10 +625,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 			}),
 			q(230, {	-- Sven's Camp
 				sourceQuest = 95,	-- Sven's Revenge
-				providers = {
-					{ "o", 59 },	-- Mound of loose dirt
-					{ "i", 2161 },	-- Book from Sven's Farm
-				},
+				provider = { "o", 59 },	-- Mound of loose dirt
+				qi = 2161,	-- Book from Sven's Farm (PQI!)
 				coord = { 49.9, 77.7, MAP.DUSKWOOD },
 				races = ALLIANCE_ONLY,
 				lvl = 20,

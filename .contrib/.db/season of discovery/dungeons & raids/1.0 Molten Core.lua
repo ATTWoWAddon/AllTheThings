@@ -106,10 +106,8 @@ instanceroot(741, {	-- Molten Core
 				},
 			})),
 			q(7486, {	-- A Hero's Reward
-				providers = {
-					{ "n",  13278 },	-- Duke Hydraxis
-					{ "o", 179551 },	-- Hydraxis' Coffer
-				},
+				qg = 13278,	-- Duke Hydraxis
+				provider = { "o", 179551 },	-- Hydraxis' Coffer
 				sourceQuest = 6824,	-- Hands of the Enemy
 				coord = { 79.2, 73.6, AZSHARA },
 				timeline = { REMOVED_1_15_3 },

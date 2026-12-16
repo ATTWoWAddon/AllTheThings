@@ -1892,10 +1892,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 			}),
 			q(328, {	-- The Hidden Key
 				sourceQuest = 200,	-- Bookie Herod
-				providers = {
-					{ "o", 287 },	-- Bookie Herod's Records
-					{ "i", 2719 },	-- Small Brass Key
-				},
+				provider = { "o", 287 },	-- Bookie Herod's Records
+				qi = 2719,	-- Small Brass Key (PQI!)
 				coord = { 43.7, 9.4, MAP.STRANGLETHORN_VALE },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
@@ -1930,7 +1928,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 			}),
 			q(8552, {	-- The Monogrammed Sash
 				altQuests = { 620 },	-- The Monogrammed Sash [Old]
-				provider = { "i", 3985 },	-- Monogrammed Sash
+				qs = 3985,	-- Monogrammed Sash (QS!)
 				lvl = 35,
 			}),
 			q(97386, {	-- The Offense of Grom'gol
@@ -2004,10 +2002,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 			}),
 			q(329, {	-- The Spy Revealed!
 				sourceQuest = 328,	-- The Hidden Key
-				providers = {
-					{ "o", 288 },	-- Bookie Herod's Strongbox
-					{ "i", 2720 },	-- Muddy Note
-				},
+				provider = { "o", 288 },	-- Bookie Herod's Strongbox
+				qi = 2720,	-- Muddy Note (PQI!)
 				coord = { 32.2, 27.8, MAP.STRANGLETHORN_VALE },
 				races = ALLIANCE_ONLY,
 				lvl = 30,

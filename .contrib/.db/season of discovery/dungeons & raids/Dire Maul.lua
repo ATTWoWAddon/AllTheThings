@@ -242,10 +242,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(84550, {	-- Codex of Defense
-				providers = {
-					{ "i", 228692 },	-- Codex of Defense
-					{ "n",  14383 },	-- Lorekeeper Kildrath
-				},
+				qg = 14383,	-- Lorekeeper Kildrath
+				qs = 228692,	-- Codex of Defense (QS!)
 				timeline = { ADDED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { WARRIOR },
@@ -255,10 +253,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(7499, {	-- Codex of Defense
-				providers = {
-					{ "i", 18357 },	-- Codex of Defense
-					{ "n", 14383 },	-- Lorekeeper Kildrath
-				},
+				qg = 14383,	-- Lorekeeper Kildrath
+				qs = 18357,	-- Codex of Defense (QS!)
 				timeline = { REMOVED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { WARRIOR },
@@ -409,10 +405,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				lvl = 54,
 			}),
 			q(7505, {	-- Frost Shock and You
-				providers = {
-					{ "i", 18363 },	-- Frost Shock and You
-					{ "n", 14381 },	-- Lorekeeper Javon
-				},
+				qg = 14381,	-- Lorekeeper Javon
+				qs = 18363,	-- Frost Shock and You (QS!)
 				maps = CAPITAL_GARDENS_MAPS,
 				races = HORDE_ONLY,
 				classes = { SHAMAN },
@@ -422,10 +416,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(84548, {	-- Garona: A Study on Stealth and Treachery
-				providers = {
-					{ "i", 228691 },	-- Garona: A Study on Stealth and Treachery
-					{ "n",  14383 },	-- Lorekeeper Kildrath
-				},
+				qg = 14383,	-- Lorekeeper Kildrath
+				qs = 228691,	-- Garona: A Study on Stealth and Treachery (QS!)
 				timeline = { ADDED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { ROGUE },
@@ -435,10 +427,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(7498, {	-- Garona: A Study on Stealth and Treachery
-				providers = {
-					{ "i", 18356 },	-- Garona: A Study on Stealth and Treachery
-					{ "n", 14383 },	-- Lorekeeper Kildrath
-				},
+				qg = 14383,	-- Lorekeeper Kildrath
+				qs = 18356,	-- Garona: A Study on Stealth and Treachery (QS!)
 				timeline = { REMOVED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { ROGUE },
@@ -448,10 +438,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(7502, {	-- Harnessing Shadows
-				providers = {
-					{ "i", 18360 },	-- Harnessing Shadows
-					{ "n", 14382 },	-- Lorekeeper Mykos
-				},
+				qg = 14382,	-- Lorekeeper Mykos
+				qs = 18360,	-- Harnessing Shadows (QS!)
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { WARLOCK },
 				lvl = 54,
@@ -460,10 +448,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(7504, {	-- Holy Bologna: What the Light Won't Tell You
-				providers = {
-					{ "i", 18362 },	-- Holy Bologna: What the Light Won't Tell You
-					{ "n", 14381 },	-- Lorekeeper Javon
-				},
+				qg = 14381,	-- Lorekeeper Javon
+				qs = 18362,	-- Holy Bologna: What the Light Won't Tell You (QS!)
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { PRIEST },
 				lvl = 54,
@@ -573,10 +559,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(84549, {	-- The Arcanist's Cookbook
-				providers = {
-					{ "i", 228693 },	-- The Arcanist's Cookbook
-					{ "n",  14383 },	-- Lorekeeper Kildrath
-				},
+				qg = 14383,	-- Lorekeeper Kildrath
+				qs = 228693,	-- The Arcanist's Cookbook (QS!)
 				timeline = { ADDED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { MAGE },
@@ -586,10 +570,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(7500, {	-- The Arcanist's Cookbook
-				providers = {
-					{ "i", 18358 },	-- The Arcanist's Cookbook
-					{ "n", 14383 },	-- Lorekeeper Kildrath
-				},
+				qg = 14383,	-- Lorekeeper Kildrath
+				qs = 18358,	-- The Arcanist's Cookbook (QS!)
 				timeline = { REMOVED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { MAGE },
@@ -599,10 +581,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(7506, {	-- The Emerald Dream...
-				providers = {
-					{ "i", 18364 },	-- The Emerald Dream
-					{ "n", 14381 },	-- Lorekeeper Javon
-				},
+				qg = 14381,	-- Lorekeeper Javon
+				qs = 18364,	-- The Emerald Dream (QS!)
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { DRUID },
 				lvl = 54,
@@ -658,10 +638,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				}},
 			}),
 			q(7503, {	-- The Greatest Race of Hunters
-				providers = {
-					{ "i", 18361 },	-- The Greatest Race of Hunters
-					{ "n", 14382 },	-- Lorekeeper Mykos
-				},
+				qg = 14382,	-- Lorekeeper Mykos
+				qs = 18361,	-- The Greatest Race of Hunters (QS!)
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { HUNTER },
 				lvl = 54,
@@ -670,10 +648,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(84551, {	-- The Light and How To Swing It
-				providers = {
-					{ "i", 228690 },	-- The Light and How to Swing It
-					{ "n",  14382 },	-- Lorekeeper Mykos
-				},
+				qg = 14382,	-- Lorekeeper Mykos
+				qs = 228690,	-- The Light and How to Swing It (QS!)
 				timeline = { ADDED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { PALADIN },
@@ -683,10 +659,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(7501, {	-- The Light and How To Swing It
-				providers = {
-					{ "i", 18359 },	-- The Light and How to Swing It
-					{ "n", 14382 },	-- Lorekeeper Mykos
-				},
+				qg = 14382,	-- Lorekeeper Mykos
+				qs = 18359,	-- The Light and How to Swing It (QS!)
 				timeline = { REMOVED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { PALADIN },
@@ -710,10 +684,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 			}),
 			q(7877, {	-- The Treasure of the Shen'dralar
 				sourceQuest = 7461,	-- The Madness Within
-				providers = {
-					{ "n",  14358 },	-- Shen'dralar Ancient
-					{ "o", 179517 },	-- Treasure of the Shen'dralar
-				},
+				qg = 14358,	-- Shen'dralar Ancient
+				provider = { "o", 179517 },	-- Treasure of the Shen'dralar
 				maps = CAPITAL_GARDENS_MAPS,
 				lvl = 57,
 				groups = {

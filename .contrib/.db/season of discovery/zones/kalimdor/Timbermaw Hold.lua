@@ -96,7 +96,7 @@ maproot(KALIMDOR, {
 					},
 				}),
 				q(8470, {	-- Deadwood Ritual Totem
-					provider = { "i", 20741 },	-- Deadwood Ritual Totem
+					qs = 20741,	-- Deadwood Ritual Totem (QS!)
 					minReputation = { FACTION_TIMBERMAW_HOLD, NEUTRAL },
 					crs = {
 						7157,	-- Deadwood Avenger
@@ -246,7 +246,7 @@ maproot(KALIMDOR, {
 					},
 				}),
 				q(8471, {	-- Winterfall Ritual Totem
-					provider = { "i", 20742 },	-- Winterfall Ritual Totem
+					qs = 20742,	-- Winterfall Ritual Totem (QS!)
 					minReputation = { FACTION_TIMBERMAW_HOLD, NEUTRAL },	-- Timbermaw Hold
 					crs = {
 						10738,	-- High Chief Winterfall

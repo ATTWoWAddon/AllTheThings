@@ -42,10 +42,8 @@ root(ROOTS.WorldEvents, {
 				}),
 				q(8303, {	-- Anachronos
 					sourceQuest = 8301,	-- The Path of the Righteous
-					providers = {
-						{ "n", 15180 },	-- Baristolth of the Shifting Sands
-						{ "i", 20415 },	-- The War of the Shifting Sands
-					},
+					qg = 15180,	-- Baristolth of the Shifting Sands
+					qi = 20415,	-- The War of the Shifting Sands (PQI!)
 					coord = { 49.5, 36.4, MAP.SILITHUS },
 					minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
 					lvl = 60,
@@ -59,10 +57,8 @@ root(ROOTS.WorldEvents, {
 				}),
 				q(8743, {	-- Bang a Gong!
 					sourceQuest = 8742,	-- The Might of Kalimdor
-					providers = {
-						{ "o", 180717 },	-- The Scarab Gong
-						{ "i",  21175 },	-- The Scepter of the Shifting Sands
-					},
+					provider = { "o", 180717 },	-- The Scarab Gong
+					qi = 21175,	-- The Scepter of the Shifting Sands (PQI!)
 					coord = { 25.7, 90.9, MAP.SILITHUS },
 					lvl = 60,
 					groups = {
@@ -131,10 +127,8 @@ root(ROOTS.WorldEvents, {
 				}),
 				q(8599, {	-- Love Song for Narain
 					sourceQuest = 8576,	-- Translating the Ledger
-					providers = {
-						{ "n", 15526 },	-- Meridith the Mermaiden
-						{ "i", 21032 },	-- Meridith's Love Letter
-					},
+					qg = 15526,	-- Meridith the Mermaiden
+					qi = 21032,	-- Meridith's Love Letter (PQI!)
 					description = "You must be on the quest 'Draconic for Dummies' for this quest to be available.",
 					coord = { 59.4, 96.0, MAP.TANARIS },
 					lvl = 60,
@@ -179,19 +173,15 @@ root(ROOTS.WorldEvents, {
 				q(8598, {	-- rAnS0m
 					description = "The dirt is on an island waaaaaay south of Tanaris. You'll need to speak to Meridith to get a buff to swim fast enough to reach the island without dying to Fatigue.",
 					sourceQuest = 8599,	-- Love Song for Narain
-					providers = {
-						{ "o", 180652 },	-- Freshly Dug Dirt
-						{ "i",  21029 },	-- Ransom Letter
-					},
+					provider = { "o", 180652 },	-- Freshly Dug Dirt
+					qi = 21029,	-- Ransom Letter (PQI!)
 					coord = { 59.4, 96.0, MAP.TANARIS },
 					lvl = 60,
 				}),
 				q(8587, {	-- Return to Narain
 					sourceQuest = 8586,	-- Dirge's Kickin' Chimaerok Chops
-					providers = {
-						{ "n", 8125 },	-- Dirge Quikcleave <Butcher>
-						{ "i", 21028 },	-- 500 Pound Chicken
-					},
+					qg = 8125,	-- Dirge Quikcleave <Butcher>
+					qi = 21028,	-- 500 Pound Chicken (PQI!)
 					coord = { 52.6, 28.1, MAP.TANARIS },
 					lvl = 60,
 				}),
@@ -217,10 +207,8 @@ root(ROOTS.WorldEvents, {
 				}),
 				q(8741, {	-- The Champion Returns
 					sourceQuest = 8736,	-- The Nightmare Manifests
-					providers = {
-						{ "n", 11832 },	-- Keeper Remulos
-						{ "i", 21139 },	-- Green Scepter Shard
-					},
+					qg = 11832,	-- Keeper Remulos
+					qi = 21139,	-- Green Scepter Shard (PQI!)
 					coord = { 36.18, 41.79, MAP.MOONGLADE },
 					minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
 					lvl = 60,
@@ -420,10 +408,8 @@ root(ROOTS.WorldEvents, {
 				}),
 				q(8745, {	-- Treasure of the Timeless One
 					sourceQuest = 8742,	-- The Might of Kalimdor
-					providers = {
-						{ "n", 15693 },	-- Jonathan the Revelator
-						{ "i", 21175 },	-- The Scepter of the Shifting Sands
-					},
+					qg = 15693,	-- Jonathan the Revelator
+					qi = 21175,	-- The Scepter of the Shifting Sands (PQI!)
 					coord = { 25.9, 91.0, MAP.SILITHUS },
 					lvl = 60,
 					groups = {

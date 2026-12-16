@@ -2019,10 +2019,8 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			}),
 			q(902, {	-- Samophlange (4/4)
 				sourceQuest = 901,	-- Samophlange (3/4)
-				providers = {
-					{ "o", 4141 },	-- Control Console
-					{ "i", 5054 },	-- Samophlange
-				},
+				provider = { "o", 4141 },	-- Control Console
+				qi = 5054,	-- Samophlange (PQI!)
 				coord = { 52.41, 11.60, MAP.THE_BARRENS },
 				lvl = 10,
 				groups = {

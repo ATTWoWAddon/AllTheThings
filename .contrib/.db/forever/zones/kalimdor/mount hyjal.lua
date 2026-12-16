@@ -372,14 +372,16 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 56,
 				groups = {
-					objective(1),	-- 0/1 Ghansurok baited with Nightsaber meat
+					objective(1, {	-- 0/1 Ghansurok baited with Nightsaber meat
+						description = "Use the Tender Nightsaber Haunch here to summon Ghansurok.",
+						provider = { "i", 274151 },	-- Tender Nightsaber Haunch
+						coord = { 69.4, 21.7, MAP.MOUNT_HYJAL },
+						cr = 249493,	-- Nightsaber Guardian
+					}),
 					objective(2, {	-- 0/1 Venom-dripping Heart
 						provider = { "i", 274162 },	-- Venom-dripping Heart
-						cr = 264867,	-- Ghansurok
-					}),
-					objective(3, {	-- 0/1 Tender Nightsaber Haunch
-						provider = { "i", 274151 },	-- Tender Nightsaber Haunch
-						cr = 249493,	-- Nightsaber Guardian
+						coord = { 69.4, 21.7, MAP.MOUNT_HYJAL },
+						cr = 264867,	-- Ghansurok <Blight of the Hills>
 					}),
 					i(275708),	-- Ghansurok Hide Tunic
 					i(275711),	-- Chimaera Wing Cape
@@ -583,6 +585,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				groups = {
 					objective(1, {	-- 0/1 Explosive Runeshards detonated
 						provider = { "i", 276145 },	-- Explosive Runeshard
+						coord = { 53.5, 33.4, MAP.MOUNT_HYJAL },
 					}),
 					i(276337),	-- Thaelemaches' Talisman
 				},
@@ -1524,14 +1527,19 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96301, {	-- Power Wash
+				sourceQuest = 93444,	-- Bait the Beast
 				qg = 264795,	-- Marn Euhorn <Cenarion Circle>
-				qi = 274162,	-- Venom-dripping Heart (PQI!)
 				coord = { 68.4, 46.6, MAP.MOUNT_HYJAL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 54,
 				groups = {
-					objective(1, {	-- 0/1 Vacant Heart
+					objective(1, {	-- Well of Eternity entered with the chimaera heart
+						provider = { "i", 274162 },	-- Venom-dripping Heart
+						coord = { 74.3, 39.0, MAP.MOUNT_HYJAL },
+					}),
+					objective(2, {	-- 0/1 Vacant Heart
 						provider = { "i", 274163 },	-- Vacant Heart
+						coord = { 74.3, 39.0, MAP.MOUNT_HYJAL },
 					}),
 				},
 			}),
@@ -2263,6 +2271,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(90647, {	-- The Staff of the Mountain
+				sourceQuests = {
+					92335,	-- Ashes of the Legion Ascent
+					92317,	-- Stolen Life
+				},
 				qg = 256222,	-- Ketharas
 				qi = 267079,	-- Staff of the Mountain (PQI!)
 				coord = { 73.2, 81.8, MAP.MOUNT_HYJAL },
@@ -2534,6 +2546,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				qg = 255038,	-- Veteran of the Third War
 				qi = 274795,	-- Embroidered Scabbard (PQI!)
 				coord = { 8.8, 46.4, MAP.MOUNT_HYJAL },
+				maps = { MAP.REDRIDGE_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = { HUMAN, DWARF, GNOME, UNDEAD, SKYBORNE_ALLIANCE },
 				lvl = 54,

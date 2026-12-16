@@ -241,10 +241,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 			},
 			q(5021, {	-- Better Late Than Never (1/2)
-				providers = {
-					{ "n",  10778 },	-- Janice Felstone
-					{ "o", 175894 },	-- Janice's Parcel
-				},
+				qg = 10778,	-- Janice Felstone
+				provider = { "o", 175894 },	-- Janice's Parcel
 				coord = { 38.4, 54.0, MAP.WESTERN_PLAGUELANDS },
 				lvl = 50,
 			}),

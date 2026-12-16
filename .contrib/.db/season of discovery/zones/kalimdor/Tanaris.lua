@@ -236,10 +236,8 @@ maproot(KALIMDOR, TANARIS, {
 				},
 			}),
 			q(2882, {	-- Cuergo's Gold
-				providers = {
-					{ "i",   9254 },	-- Cuergo's Treasure Map
-					{ "o", 142189 },	-- Inconspicuous Landmark
-				},
+				provider = { "o", 142189 },	-- Inconspicuous Landmark
+				qs = 9254,	-- Cuergo's Treasure Map (QS!)
 				coord = { 55.4, 92.2, TANARIS },
 				cost = {
 					{ "i", 9275, 1 },	-- Cuergo's Key
@@ -320,7 +318,7 @@ maproot(KALIMDOR, TANARIS, {
 			})),
 			q(351, {	-- Find OOX-17/TN!
 				description = "The item that starts this quest can be found as a zone drop in Tanaris or in Zul'Farrak.",
-				provider = { "i", 8623 },	-- OOX-17/TN Distress Beacon
+				qs = 8623,	-- OOX-17/TN Distress Beacon (QS!)
 				lvl = 43,
 			}),
 			q(992, {	-- Gadgetzan Water Survey
@@ -481,10 +479,8 @@ maproot(KALIMDOR, TANARIS, {
 			}),
 			q(3914, {	-- Linken's Sword
 				sourceQuest = 3913,	-- A Grave Situation
-				providers = {
-					{ "o", 148504 },	-- A Conspicuous Gravestone
-					{ "i",  11162 },	-- Linken's Superior Sword
-				},
+				provider = { "o", 148504 },	-- A Conspicuous Gravestone
+				qi = 11162,	-- Linken's Superior Sword (PQI!)
 				coord = { 53.9, 29.0, TANARIS },
 				maps = { UNGORO_CRATER },
 				lvl = 47,
@@ -639,7 +635,7 @@ maproot(KALIMDOR, TANARIS, {
 				},
 			}),
 			q(2876, {	-- Ship Schedules
-				provider = { "i", 9250 },	-- Ship Schedule
+				qs = 9250,	-- Ship Schedule (QS!)
 				lvl = 40,
 			}),
 			q(3639, {	-- Show Your Work

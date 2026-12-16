@@ -143,10 +143,8 @@ instanceroot(228, {	-- Blackrock Depths
 			}),
 			q(3802, {	-- Dark Iron Legacy (2/2)
 				sourceQuest = 3801,	-- Dark Iron Legacy (1/2)
-				providers = {
-					{ "n",   8888 },	-- Franclorn Forgewright
-					{ "o", 164689 },	-- Monument of Franclorn Forgewright
-				},
+				qg = 8888,	-- Franclorn Forgewright
+				provider = { "o", 164689 },	-- Monument of Franclorn Forgewright
 				maps = { MAP.BLACKROCK_MOUNTAIN },
 				lvl = 48,
 				groups = {
@@ -271,10 +269,8 @@ instanceroot(228, {	-- Blackrock Depths
 			}),
 			q(4122, {	-- Grark Lorkrub
 				sourceQuests = 4082,	-- KILL ON SIGHT: High Ranking Dark Iron Officials
-				providers = {
-					{ "n", 9080 },	-- Lexlort <Kargath Expeditionary Force>
-					{ "i", 11286 },	-- Thorium Shackles
-				},
+				qg = 9080,	-- Lexlort <Kargath Expeditionary Force>
+				qi = 11286,	-- Thorium Shackles (PQI!)
 				coord = { 5.9, 47.6, MAP.BADLANDS },
 				races = HORDE_ONLY,
 				lvl = 52,
@@ -479,10 +475,8 @@ instanceroot(228, {	-- Blackrock Depths
 			q(6501, {	-- The Dragon's Eye
 				description = "Go to Haleh in Winterspring. Use the blue rune on the ground inside the cave to reach her. Don't bother going to Dustwallow Marsh.",
 				sourceQuest = 6403,	-- The Great Masquerade
-				providers = {
-					{ "n", 1748 },	-- Highlord Bolvar Fordragon
-					{ "i", 16662 },	-- Fragment of the Dragon's Eye
-				},
+				qg = 1748,	-- Highlord Bolvar Fordragon
+				qi = 16662,	-- Fragment of the Dragon's Eye (PQI!)
 				coord = { 79.8, 38.6, MAP.STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 50,
@@ -634,10 +628,8 @@ instanceroot(228, {	-- Blackrock Depths
 			}),
 			q(4062, {	-- The Rise of the Machines (2/3)
 				sourceQuest = 4061,	-- The Rise of the Machines (1/3)
-				providers = {
-					{ "n", 9079 },	-- Hierophant Theodora Mulvadania <Kargath Expeditionary Force>
-					{ "i", 11267 },	-- Elemental Shard Sample
-				},
+				qg = 9079,	-- Hierophant Theodora Mulvadania <Kargath Expeditionary Force>
+				qi = 11267,	-- Elemental Shard Sample (PQI!)
 				coord = { 3.02, 47.81, MAP.BADLANDS },
 				races = HORDE_ONLY,
 				lvl = 52,
@@ -739,10 +731,8 @@ instanceroot(228, {	-- Blackrock Depths
 			}),
 			q(4186, {	-- The True Masters (4/6)
 				sourceQuest = 4185,	-- The True Masters (3/6)
-				providers = {
-					{ "n", 1748 },	-- Highlord Bolvar Fordragon
-					{ "i", 11368 },	-- Bolvar's Decree
-				},
+				qg = 1748,	-- Highlord Bolvar Fordragon
+				qi = 11368,	-- Bolvar's Decree (PQI!)
 				coord = { 79.8, 38.6, MAP.STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 48,

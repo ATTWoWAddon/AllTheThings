@@ -143,7 +143,7 @@ instanceroot(760, {	-- Onyxia's Lair
 			})),
 			q(7507, {	-- Nostro's Compendium
 				description = "You get this quest by looting Nostro's Compendium from bosses in Dire Maul.\n\nYou can also buy it on the Auction House for a hefty price!",
-				provider = { "i", 18401 },	-- Nostro's Compendium of Dragon Slaying
+				qs = 18401,	-- Nostro's Compendium of Dragon Slaying (QS!)
 				timeline = { REMOVED_1_15_3 },
 				maps = { DIRE_MAUL },
 				classes = { WARRIOR, PALADIN },

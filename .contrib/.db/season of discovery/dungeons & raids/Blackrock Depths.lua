@@ -68,7 +68,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			})),
 			q(7604, {	-- A Binding Contract
-				provider = { "i", 18628 },	-- Thorium Brotherhood Contract
+				qs = 18628,	-- Thorium Brotherhood Contract (QS!)
 				timeline = { REMOVED_1_15_3 },
 				lvl = 60,
 				groups = {
@@ -80,7 +80,7 @@ instanceroot(228, {	-- Blackrock Depths
 			q(4264, {	-- A Crumpled Up Note
 				description = "After completing the Abandoned Hope quest, kill trash until this item drops for you. If your group has not yet killed the Dark Keeper, they have a fairly high chance to drop this item as well.",
 				sourceQuest = 4242,	-- Abandoned Hope
-				provider = { "i", 11446 },	-- A Crumpled Up Note
+				qs = 11446,	-- A Crumpled Up Note (QS!)
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
@@ -163,10 +163,8 @@ instanceroot(228, {	-- Blackrock Depths
 			}),
 			q(3802, {	-- Dark Iron Legacy (2/2)
 				sourceQuest = 3801,	-- Dark Iron Legacy (1/2)
-				providers = {
-					{ "n",   8888 },	-- Franclorn Forgewright
-					{ "o", 164689 },	-- Monument of Franclorn Forgewright
-				},
+				qg = 8888,	-- Franclorn Forgewright
+				provider = { "o", 164689 },	-- Monument of Franclorn Forgewright
 				maps = { BLACKROCK_MOUNTAIN },
 				lvl = 48,
 				groups = {

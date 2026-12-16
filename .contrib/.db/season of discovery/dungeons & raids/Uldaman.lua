@@ -251,7 +251,7 @@ instanceroot(239, {	-- Uldaman
 			}),
 			q(2204, {	-- Restoring the Necklace (1/2)
 				sourceQuest = 2201,	-- Find the Gems
-				provider = { "i", 7667 },	-- Talvash's Phial of Scrying
+				qs = 7667,	-- Talvash's Phial of Scrying (QS!)
 				races = ALLIANCE_ONLY,
 				lvl = 37,
 				groups = {
@@ -272,10 +272,8 @@ instanceroot(239, {	-- Uldaman
 			}),
 			q(2977, {	-- Return to Ironforge
 				sourceQuest = 2954,	-- The Stone Watcher
-				providers = {
-					{ "o", 142343 },	-- Uldum Pedestal
-					{ "i", 6064 },	-- Miniature Platinum Discs
-				},
+				provider = { "o", 142343 },	-- Uldum Pedestal
+				qi = 6064,	-- Miniature Platinum Discs (PQI!)
 				coord = { 37.7, 81.5, TANARIS },
 				maps = { IRONFORGE },
 				races = ALLIANCE_ONLY,
@@ -283,10 +281,8 @@ instanceroot(239, {	-- Uldaman
 			}),
 			q(2967, {	-- Return to Thunder Bluff
 				sourceQuest = 2954,	-- The Stone Watcher
-				providers = {
-					{ "o", 142343 },	-- Uldum Pedestal
-					{ "i", 6064 },	-- Miniature Platinum Discs
-				},
+				provider = { "o", 142343 },	-- Uldum Pedestal
+				qi = 6064,	-- Miniature Platinum Discs (PQI!)
 				coord = { 37.7, 81.5, TANARIS },
 				maps = { THUNDER_BLUFF },
 				races = HORDE_ONLY,
@@ -359,13 +355,13 @@ instanceroot(239, {	-- Uldaman
 				lvl = 40,
 			}),
 			q(2279, {	-- The Platinum Discs (2/3) [Alliance]
-				provider = { "i", 6064 },	-- Miniature Platinum Discs
+				qs = 6064,	-- Miniature Platinum Discs (QS!)
 				races = ALLIANCE_ONLY,
 				lvl = 40,
 			}),
 			-- apparently there used to be A/H versions of these quests, then changed to one shared version in Cata?
 			q(2280, {	-- The Platinum Discs (2/3) [Horde]
-				provider = { "i", 6064 },	-- Miniature Platinum Discs
+				qs = 6064,	-- Miniature Platinum Discs (QS!)
 				races = HORDE_ONLY,
 				lvl = 40,
 			}),
@@ -392,7 +388,7 @@ instanceroot(239, {	-- Uldaman
 				},
 			}),
 			q(2198, {	-- The Shattered Necklace
-				provider = { "i", 7666 },	-- Shattered Necklace
+				qs = 7666,	-- Shattered Necklace (QS!)
 				races = ALLIANCE_ONLY,
 				lvl = 37,
 			}),

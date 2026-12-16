@@ -107,10 +107,8 @@ maproot(KALIMDOR, TELDRASSIL, {
 						sourceQuests = {
 							457,	-- The Balance of Nature (2/2)
 						},
-						providers = {
-							{ "n", 2079 },	-- Conservator Ilthalaine
-							{ "i", 9551 },	-- Encrypted Sigil
-						},
+						qg = 2079,	-- Conservator Ilthalaine
+						qi = 9551,	-- Encrypted Sigil (PQI!)
 						coords = {
 							{ 58.6, 44.2, TELDRASSIL },
 						},
@@ -121,10 +119,8 @@ maproot(KALIMDOR, TELDRASSIL, {
 						sourceQuests = {
 							457,	-- The Balance of Nature (2/2)
 						},
-						providers = {
-							{ "n", 2079 },	-- Conservator Ilthalaine
-							{ "i", 9567 },	-- Etched Sigil
-						},
+						qg = 2079,	-- Conservator Ilthalaine
+						qi = 9567,	-- Etched Sigil (PQI!)
 						coords = {
 							{ 58.6, 44.2, TELDRASSIL },
 						},
@@ -135,10 +131,8 @@ maproot(KALIMDOR, TELDRASSIL, {
 						sourceQuests = {
 							457,	-- The Balance of Nature (2/2)
 						},
-						providers = {
-							{ "n", 2079 },	-- Conservator Ilthalaine
-							{ "i", 9557 },	-- Hallowed Sigil
-						},
+						qg = 2079,	-- Conservator Ilthalaine
+						qi = 9557,	-- Hallowed Sigil (PQI!)
 						coords = {
 							{ 58.6, 44.2, TELDRASSIL },
 						},
@@ -268,10 +262,8 @@ maproot(KALIMDOR, TELDRASSIL, {
 						sourceQuests = {
 							457,	-- The Balance of Nature (2/2)
 						},
-						providers = {
-							{ "n", 2079 },	-- Conservator Ilthalaine
-							{ "i", 9545 },	-- Simple Sigil
-						},
+						qg = 2079,	-- Conservator Ilthalaine
+						qi = 9545,	-- Simple Sigil (PQI!)
 						coords = {
 							{ 58.6, 44.2, TELDRASSIL },
 						},
@@ -342,10 +334,8 @@ maproot(KALIMDOR, TELDRASSIL, {
 						sourceQuests = {
 							457,	-- The Balance of Nature (2/2)
 						},
-						providers = {
-							{ "n", 2079 },	-- Conservator Ilthalaine
-							{ "i", 9580 },	-- Verdant Sigil
-						},
+						qg = 2079,	-- Conservator Ilthalaine
+						qi = 9580,	-- Verdant Sigil (PQI!)
 						coords = {
 							{ 58.6, 44.2, TELDRASSIL },
 						},
@@ -991,10 +981,8 @@ maproot(KALIMDOR, TELDRASSIL, {
 				},
 			}),
 			q(930, {	-- The Glowing Fruit
-				providers = {
-					{ "o", 6751 },	-- Strange Fruited Plant
-					{ "i", 5189 },	-- Glowing Fruit
-				},
+				provider = { "o", 6751 },	-- Strange Fruited Plant
+				qi = 5189,	-- Glowing Fruit (PQI!)
 				coords = {
 					{ 42.6, 76.1, TELDRASSIL },
 				},
@@ -1042,7 +1030,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 				lvl = 10,
 			}),
 			q(927, {	-- The Moss-twined Heart
-				provider = { "i", 5179 },	-- Moss-twined Heart
+				qs = 5179,	-- Moss-twined Heart (QS!)
 				coord = { 52.0, 63.6, DARNASSUS },
 				races = ALLIANCE_ONLY,
 				cr = 3535,	-- Blackmoss the Fetid
@@ -1113,10 +1101,8 @@ maproot(KALIMDOR, TELDRASSIL, {
 				},
 			}),
 			q(931, {	-- The Shimmering Frond
-				providers = {
-					{ "o", 6752 },	-- Strange Fronded Plant
-					{ "i", 5190 },	-- Shimmering Frond
-				},
+				provider = { "o", 6752 },	-- Strange Fronded Plant
+				qi = 5190,	-- Shimmering Frond (PQI!)
 				coords = {
 					{ 34.7, 28.8, TELDRASSIL },
 				},

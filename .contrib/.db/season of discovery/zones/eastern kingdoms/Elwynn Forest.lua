@@ -560,9 +560,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 			}),
 			q(46, {	-- Bounty on Murlocs
 				sourceQuest = 39,	-- Deliver Thomas' Report
-				providers = {
-					{ "n", 261 },	-- Guard Thomas
-				},
+				qg = 261,	-- Guard Thomas
 				coord = { 74.0, 72.3, ELWYNN_FOREST },
 				races = ALLIANCE_ONLY,
 				lvl = 7,
@@ -583,10 +581,8 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				sourceQuests = {
 					39,	-- Deliver Thomas' Report
 				},
-				providers = {
-					{ "n", 240 },	-- Marshal Dughan
-					{ "i", 748 },	-- Stormwind Armor Marker (PQI!)
-				},
+				qg = 240,	-- Marshal Dughan
+				qi = 748,	-- Stormwind Armor Marker (PQI!)
 				coords = {
 					{ 42.2, 65.8, ELWYNN_FOREST },
 				},
@@ -907,10 +903,8 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 			}),
 			q(71, {	-- Report to Thomas
 				sourceQuest = 45,	-- Discover Rolf's Fate
-				providers = {
-					{ "o",  56 },	-- Rolf's corpse
-					{ "i", 735 },	-- Rolf and Malakai's Medallions (PQI!)
-				},
+				provider = { "o", 56 },	-- Rolf's corpse
+				qi = 735,	-- Rolf and Malakai's Medallions (PQI!)
 				coord = { 79.8, 55.5, ELWYNN_FOREST },
 				races = ALLIANCE_ONLY,
 				lvl = 7,

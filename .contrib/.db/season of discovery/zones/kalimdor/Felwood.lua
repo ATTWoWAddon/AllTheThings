@@ -89,7 +89,7 @@ maproot(KALIMDOR, FELWOOD, {
 				},
 			}),
 			q(5202, {	-- A Strange Red Key
-				provider = { "i", 13140 },	-- Blood Red Key
+				qs = 13140,	-- Blood Red Key (QS!)
 				crs = {
 					7118,	-- Jaedenar Darkweaver
 					7114,	-- Jaedenar Enforcer
@@ -577,7 +577,7 @@ maproot(KALIMDOR, FELWOOD, {
 			}),
 			q(939, {	-- Flute of Xavaric
 				sourceQuest = 4906,	-- Further Corruption
-				provider = { "i", 11668 },	-- Flute of Xavaric
+				qs = 11668,	-- Flute of Xavaric (QS!)
 				races = ALLIANCE_ONLY,
 				lvl = 49,
 				groups = {
@@ -739,10 +739,8 @@ maproot(KALIMDOR, FELWOOD, {
 			})),
 			q(5085, {	-- Mystery Goo
 				sourceQuest = 5084,	-- Falling to Corruption
-				providers = {
-					{ "o", 176091 },	-- Deadwood Cauldron
-					{ "i", 12813 },	-- Flask of Mystery Goo
-				},
+				provider = { "o", 176091 },	-- Deadwood Cauldron
+				qi = 12813,	-- Flask of Mystery Goo (PQI!)
 				coord = { 60.2, 5.9, FELWOOD },
 				lvl = 52,
 			}),

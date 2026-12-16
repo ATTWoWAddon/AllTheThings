@@ -1092,10 +1092,8 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 			}),
 			q(8313, {	-- Sharing the Knowledge
 				sourceQuest = 8307,	-- Desert Recipe
-				providers = {
-					{ "o", 180503 },	-- Sandy Cookbook
-					{ "i",  20467 },	-- Torn Recipe Page
-				},
+				provider = { "o", 180503 },	-- Sandy Cookbook
+				qi = 20467,	-- Torn Recipe Page (PQI!)
 				coord = { 37.9, 45.3, MAP.SILITHUS },
 				requireSkill = COOKING,
 				learnedAt = 285,

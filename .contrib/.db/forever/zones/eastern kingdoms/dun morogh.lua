@@ -1636,7 +1636,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 			}),
 			q(433, {	-- The Public Servant
 				description = "The quest 'The Public Servant' gets flagged as not completed on a yearly basis, thus is unintentionally repeatable. This does not affect the collected state of the quest rewards.",
-				provider = { "n", 1977 },	-- Senator Mehr Stonehallow
+				qg = 1977,	-- Senator Mehr Stonehallow
 				coord = { 68.6, 56.0, MAP.DUN_MOROGH },
 				races = ALLIANCE_ONLY,
 				isYearly = true,

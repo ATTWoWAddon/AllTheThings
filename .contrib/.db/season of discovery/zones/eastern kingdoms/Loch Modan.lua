@@ -57,10 +57,8 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 			}),
 			q(199, {	-- A Dark Threat Looms (2/7)
 				sourceQuest = 250,	-- A Dark Threat Looms (1/7)
-				providers = {
-					{ "o", 257 },	-- Suspicious Barrel
-					{ "i", 2563 },	-- Strange Smelling Powder
-				},
+				provider = { "o", 257 },	-- Suspicious Barrel
+				qi = 2563,	-- Strange Smelling Powder (PQI!)
 				coord = { 56.1, 13.3, LOCH_MODAN },
 				races = ALLIANCE_ONLY,
 				lvl = 16,

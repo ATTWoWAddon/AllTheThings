@@ -84,10 +84,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 		}),
 		n(QUESTS, {
 			q(8744, {	-- A Carefully Wrapped Present
-				providers = {
-					{ "o", 180743 },	-- Carefully Wrapped Present
-					{ "i", 21191 },	-- Carefully Wrapped Present
-				},
+				provider = { "o", 180743 },	-- Carefully Wrapped Present
+				qi = 21191,	-- Carefully Wrapped Present (PQI!)
 				coords = {
 					{ 33.5, 66.5, MAP.IRONFORGE },
 					{ 49.5, 78.5, MAP.ORGRIMMAR },
@@ -99,10 +97,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				},
 			}),
 			q(8803, {	-- A Festive Gift
-				providers = {
-					{ "o", 180793 },	-- Festive Gift
-					{ "i", 21363 },	-- Festive Gift
-				},
+				provider = { "o", 180793 },	-- Festive Gift
+				qi = 21363,	-- Festive Gift (PQI!)
 				coords = {
 					{ 33.6, 66.1, MAP.IRONFORGE },
 					{ 49.6, 77.7, MAP.ORGRIMMAR },
@@ -113,10 +109,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				groups = { i(21328) },	-- Wand of Holiday Cheer
 			}),
 			q(8768, {	-- A Gaily Wrapped Present
-				providers = {
-					{ "o", 180747 },	-- Gaily Wrapped Present
-					{ "i", 21310 },	-- Gaily Wrapped Present
-				},
+				provider = { "o", 180747 },	-- Gaily Wrapped Present
+				qi = 21310,	-- Gaily Wrapped Present (PQI!)
 				coords = {
 					{ 33.6, 66.3, MAP.IRONFORGE },
 					{ 49.6, 78.2, MAP.ORGRIMMAR },
@@ -133,10 +127,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 			}),
 			q(8767, {	-- A Gently Shaken Gift [Non-Spell Casters Only] (Before 2015)
 				description = "Given prior to 2015 exclusively to non-spell casters.",
-				providers = {
-					{ "o", 180746 },	-- Gently Shaken Gift
-					{ "i", 21270 },	-- Gently Shaken Gift
-				},
+				provider = { "o", 180746 },	-- Gently Shaken Gift
+				qi = 21270,	-- Gently Shaken Gift (PQI!)
 				maps = { MAP.IRONFORGE, MAP.ORGRIMMAR },
 				classes = exclude({ PRIEST, MAGE, WARLOCK, SHAMAN, DRUID }, ALL_CLASSES),
 				isYearly = true,
@@ -147,10 +139,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 			}),
 			q(8788, {	-- A Gently Shaken Gift [Spell Casters Only] (Before 2015)
 				description = "Given prior to 2015 exclusively to spell casters.",
-				providers = {
-					{ "o", 180746 },	-- Gently Shaken Gift
-					{ "i", 21271 },	-- Gently Shaken Gift
-				},
+				provider = { "o", 180746 },	-- Gently Shaken Gift
+				qi = 21271,	-- Gently Shaken Gift (PQI!)
 				maps = { MAP.IRONFORGE, MAP.ORGRIMMAR },
 				classes = { PRIEST, MAGE, WARLOCK, SHAMAN, DRUID },
 				isYearly = true,
@@ -187,10 +177,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				},
 			},
 			q(8769, {	-- A Ticking Present
-				providers = {
-					{ "o", 180748 },	-- Ticking Present
-					{ "i", 21327 },	-- Ticking Present
-				},
+				provider = { "o", 180748 },	-- Ticking Present
+				qi = 21327,	-- Ticking Present (PQI!)
 				coords = {
 					{ 33.6, 66.5, MAP.IRONFORGE },
 					{ 49.5, 78.7, MAP.ORGRIMMAR },

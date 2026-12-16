@@ -1065,21 +1065,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 			}),
 			q(645, {	-- Trol'kalar (1/2)
 				sourceQuest = 644,	-- Sigil of Trollbane
-				providers = {
-					{ "n", 2703 },	-- Zengu
-					{ "i", 4467 },	-- Sigil of Ignaeus
-					{ "o", 2703 },	-- Trollbane's Tomb
-				},
+				qg = 2703,	-- Zengu
+				provider = { "o", 2703 },	-- Trollbane's Tomb
+				qi = 4467,	-- Sigil of Ignaeus (PQI!)
 				coord = { 73.8, 33.8, MAP.ARATHI_HIGHLANDS },
 				races = HORDE_ONLY,
 				lvl = 32,
 			}),
 			q(646, {	-- Trol'kalar (2/2)
 				sourceQuest = 645,	-- Trol'kalar (1/2)
-				providers = {
-					{ "o", 2703 },	-- Trollbane's Tomb
-					{ "i", 4468 },	-- Sheathed Trol'kalar
-				},
+				provider = { "o", 2703 },	-- Trollbane's Tomb
+				qi = 4468,	-- Sheathed Trol'kalar (PQI!)
 				coord = { 28.9, 59.6, MAP.ARATHI_HIGHLANDS },
 				races = HORDE_ONLY,
 				lvl = 32,

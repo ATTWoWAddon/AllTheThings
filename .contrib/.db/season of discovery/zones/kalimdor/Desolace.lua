@@ -860,7 +860,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			}),
 			q(1480, {	-- The Corrupter (1/5)
-				provider = { "i", 20310 },	-- Flayed Demon Skin
+				qs = 20310,	-- Flayed Demon Skin (QS!)
 				races = HORDE_ONLY,
 				crs = {
 					4665,	-- Burning Blade Adept
@@ -987,10 +987,8 @@ maproot(KALIMDOR, DESOLACE, {
 			}),
 			q(1465, {	-- Vahlarriel's Search (2/3)
 				sourceQuest = 1437,	-- Vahlarriel's Search (1/3)
-				providers = {
-					{ "o", 50961 },	-- Malem Chest
-					{ "i", 6479 },	-- Malem Pendant
-				},
+				provider = { "o", 50961 },	-- Malem Chest
+				qi = 6479,	-- Malem Pendant (PQI!)
 				coord = { 56.6, 17.8, DESOLACE },
 				races = ALLIANCE_ONLY,
 				lvl = 30,

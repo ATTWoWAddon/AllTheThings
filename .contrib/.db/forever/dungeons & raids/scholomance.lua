@@ -189,10 +189,8 @@ instanceroot(246, {	-- Scholomance
 				lvl = 55,
 			}),
 			q(7647, {	-- Judgment and Redemption
-				providers = {
-					{ "n", 928 },	-- Lord Grayson Shadowbreaker <Paladin Trainer>
-					{ "i", 18804 },	-- Lord Grayson's Satchel
-				},
+				qg = 928,	-- Lord Grayson Shadowbreaker <Paladin Trainer>
+				qi = 18804,	-- Lord Grayson's Satchel (PQI!)
 				sourceQuest = 7646,	-- The Divination Scryer
 				coord = { 48.6, 50.0, MAP.STORMWIND_CITY },
 				classes = { PALADIN },
@@ -270,10 +268,8 @@ instanceroot(246, {	-- Scholomance
 			}),
 			q(5522, {	-- Leonid Barthalomew
 				sourceQuest = 4735,	-- Egg Collection
-				providers = {
-					{ "n", 10267 },	-- Tinkee Steamboil
-					{ "i", 13761 },	-- Frozen Eggs
-				},
+				qg = 10267,	-- Tinkee Steamboil
+				qi = 13761,	-- Frozen Eggs (PQI!)
 				coord = { 65.2, 23.8, MAP.BURNING_STEPPES },
 				lvl = 57,
 			}),
@@ -291,20 +287,16 @@ instanceroot(246, {	-- Scholomance
 			q(5463, {	-- Menethil's Gift (1/2)
 				description = "Take the Keepsake to the symbol on the floor in Baron Rivendare's room in Stratholme.",
 				sourceQuest = 5462,	-- The Dying, Ras Frostwhisper
-				providers = {
-					{ "n", 11036 },	-- Leonid Barthalomew the Revered <The Argent Dawn>
-					{ "i", 13585 },	-- Keepsake of Remembrance
-				},
+				qg = 11036,	-- Leonid Barthalomew the Revered <The Argent Dawn>
+				qi = 13585,	-- Keepsake of Remembrance (PQI!)
 				coord = { 71.9, 48.3, MAP.EASTERN_PLAGUELANDS },
 				maps = { MAP.STRATHOLME },
 				lvl = 57,
 			}),
 			q(5464, {	-- Menethil's Gift (2/2)
 				sourceQuest = 5463,	-- Menethil's Gift (1/2)
-				providers = {
-					{ "o", 176631 },	-- Menethil's Gift
-					{ "i", 13624 },	-- Soulbound Keepsake
-				},
+				provider = { "o", 176631 },	-- Menethil's Gift
+				qi = 13624,	-- Soulbound Keepsake (PQI!)
 				maps = { MAP.STRATHOLME },
 				lvl = 57,
 			}),
@@ -379,10 +371,8 @@ instanceroot(246, {	-- Scholomance
 			},
 			q(5465, {	-- Soulbound Keepsake
 				sourceQuest = 5464,	-- Menethil's Gift (2/2)
-				providers = {
-					{ "n", 11036 },	-- Leonid Barthalomew the Revered <The Argent Dawn>
-					{ "i", 13624 },	-- Soulbound Keepsake
-				},
+				qg = 11036,	-- Leonid Barthalomew the Revered <The Argent Dawn>
+				qi = 13624,	-- Soulbound Keepsake (PQI!)
 				coord = { 71.9, 48.3, MAP.EASTERN_PLAGUELANDS },
 				lvl = 57,
 			}),
@@ -438,20 +428,18 @@ instanceroot(246, {	-- Scholomance
 			}),
 			q(5462, {	-- The Dying, Ras Frostwhisper
 				sourceQuest = 5461,	-- The Human, Ras Frostwhisper
-				providers = {
-					{ "n", 11286 },	-- Magistrate Marduke
-					{ "i", 13544 },	-- Spectral Essence
-					{ "i", 13585 },	-- Keepsake of Remembrance
+				qg = 11286,	-- Magistrate Marduke
+				qis = {
+					13544,	-- Spectral Essence
+					13585,	-- Keepsake of Remembrance
 				},
 				coord = { 70.6, 74.1, MAP.WESTERN_PLAGUELANDS },
 				lvl = 57,
 			}),
 			q(5461, {	-- The Human, Ras Frostwhisper
 				sourceQuest = 5384,	-- Kirtonos the Herald
-				providers = {
-					{ "n", 11286 },	-- Magistrate Marduke
-					{ "i", 13544 },	-- Spectral Essence
-				},
+				qg = 11286,	-- Magistrate Marduke
+				qi = 13544,	-- Spectral Essence (PQI!)
 				coord = { 70.6, 74.1, MAP.WESTERN_PLAGUELANDS },
 				maps = { MAP.ARATHI_HIGHLANDS },
 				lvl = 57,
@@ -516,10 +504,8 @@ instanceroot(246, {	-- Scholomance
 			}),
 			q(5466, {	-- The Lich, Ras Frostwhisper
 				sourceQuest = 5465,	-- Soulbound Keepsake
-				providers = {
-					{ "n", 11286 },	-- Magistrate Marduke
-					{ "i", 13544 },	-- Spectral Essence
-				},
+				qg = 11286,	-- Magistrate Marduke
+				qi = 13544,	-- Spectral Essence (PQI!)
 				coord = { 70.6, 74.1, MAP.WESTERN_PLAGUELANDS },
 				lvl = 57,
 				groups = {

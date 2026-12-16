@@ -5032,9 +5032,10 @@ s(308959,274718,{b=1,f=7,loc=47,requireSkill=164}),
 r(1252365,{b=1,itemID=251468,learnedAt=270,requireSkill=164,skillID=2938})}}),
 q(93444,{awp=16001,coords={
 [2482]={{68.6,44}}},lvl=56,qgs={41861},g={
-qo(1),
-qo(2,{crs={264867},providers={{"i",274162}}}),
-qo(3,{crs={249493},providers={{"i",274151}}}),
+qo(1,{coords={
+[2482]={{69.4,21.7}}},crs={249493},description="Use the Tender Nightsaber Haunch here to summon Ghansurok.",providers={{"i",274151}}}),
+qo(2,{coords={
+[2482]={{69.4,21.7}}},crs={264867},providers={{"i",274162}}}),
 s(309483,275708,{b=1,f=5,loc=42}),
 s(309485,275711,{b=1,f=3})}}),
 q(93952,{awp=16001,coords={
@@ -5086,7 +5087,8 @@ qo(2,{providers={{"n",249228}}}),
 s(309663,276341,{b=1,f=7,loc=47})}}),
 q(97010,{awp=16001,coords={
 [2482]={{53.4,33.4},{63.2,25.8}}},lvl=56,qgs={267097},sourceQuests={97009},g={
-qo(1,{providers={{"i",276145}}}),
+qo(1,{coords={
+[2482]={{53.5,33.4}}},providers={{"i",276145}}}),
 i(276337,{b=1,f=53,spellID=1299440})}}),
 q(96957,{awp=16001,coords={
 [2482]={{27,50.2}}},lvl=54,qgs={267113},sourceQuests={96939},g={
@@ -5340,8 +5342,11 @@ q(92169,{awp=16001,coords={
 qo(1),
 qo(2,{providers={{"i",267079}}})}}),
 q(96301,{awp=16001,coords={
-[2482]={{68.4,46.6}}},lvl=54,qgs={264795},qis={274162},g={
-qo(1,{providers={{"i",274163}}})}}),
+[2482]={{68.4,46.6}}},lvl=54,qgs={264795},sourceQuests={93444},g={
+qo(1,{coords={
+[2482]={{74.3,39}}},providers={{"i",274162}}}),
+qo(2,{coords={
+[2482]={{74.3,39}}},providers={{"i",274163}}})}}),
 q(92102,{awp=16001,coords={
 [1441]={{31.8,24.4}}},lvl=54,qgs={255191},qis={274795},races={2,4,6,8,96},sourceQuests={92101},g={
 qo(1)}}),
@@ -5530,7 +5535,7 @@ qo(1,{providers={{"i",285960}}}),
 qo(2,{providers={{"i",285962}}}),
 qo(3,{providers={{"i",279040}}})}}),
 q(90647,{awp=16001,coords={
-[2482]={{73.2,81.8}}},lvl=54,qgs={256222},qis={267079}}),
+[2482]={{73.2,81.8}}},lvl=54,qgs={256222},qis={267079},sourceQuests={92317,92335}}),
 q(98981,{awp=16001,lvl=60,repeatable=1,g={
 qo(1,{providers={{"i",285872}}}),
 qo(2,{providers={{"i",285873}}}),
@@ -5602,7 +5607,7 @@ qo(3,{coords={
 q(96978,{awp=16001,coords={
 [2482]={{41.4,45}}},description="Click the Crow Effigy here to summon Jereman.",lvl=54,qgs={267158},sourceQuests={96931}}),
 q(93510,{awp=16001,coords={
-[2482]={{8.8,46.4}}},lvl=54,qgs={255038},qis={274795},races={1,3,5,7,95},sourceQuests={96550}}),
+[2482]={{8.8,46.4}}},lvl=54,maps={1433},qgs={255038},qis={274795},races={1,3,5,7,95},sourceQuests={96550}}),
 q(93830,{awp=16001,coords={
 [2482]={{20.2,78.2}}},lvl=54,qgs={256626},g={
 qo(1,{providers={{"i",263029},{"i",263030}}})}}),
@@ -17868,7 +17873,7 @@ q(6321,{coords={
 q(437,{coords={
 [1421]={{43.4,40.8}}},lvl=10,qgs={1952},r=1,g={
 qo(1,{coords={
-[1421]={{45.8,20.4}}},crs={1983},providers={{"i",3622}}}),
+[1421]={{45.8,20.4}}},crs={1983},description="You must kill Rot Hide Mystics and Rot Hide Gladerunners until Nightlash spawns.",providers={{"i",3622},{"n",1772},{"n",1773}}}),
 s(157321,3454,{b=1,f=4,loc=47})}}),
 q(449,{coords={
 [1421]={{53.4,13.4}}},lvl=10,qgs={1950},qis={3252},r=1,sourceQuests={435}}),

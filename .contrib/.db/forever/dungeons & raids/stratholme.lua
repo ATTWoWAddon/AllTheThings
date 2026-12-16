@@ -93,10 +93,8 @@ instanceroot(236, {	-- Stratholme
 			}),
 			q(5861, {	-- Find Myranda
 				sourceQuest = 5848,	-- Of Love and Family (2/2)
-				providers = {
-					{ "n", 1855 },	-- Tirion Fordring
-					{ "i", 14872 },	-- Tirion's Gift
-				},
+				qg = 1855,	-- Tirion Fordring
+				qi = 14872,	-- Tirion's Gift (PQI!)
 				coord = { 5.2, 35.5, MAP.EASTERN_PLAGUELANDS },
 				lvl = 52,
 			}),
@@ -212,10 +210,8 @@ instanceroot(236, {	-- Stratholme
 			}),
 			q(5862, {	-- Scarlet Subterfuge
 				sourceQuest = 5861,	-- Find Myranda
-				providers = {
-					{ "n", 11872 },	-- Myranda the Hag
-					{ "i", 14872 },	-- Tirion's Gift
-				},
+				qg = 11872,	-- Myranda the Hag
+				qi = 14872,	-- Tirion's Gift (PQI!)
 				coord = { 50.8, 77.8, MAP.WESTERN_PLAGUELANDS },
 				lvl = 52,
 			}),
@@ -250,10 +246,8 @@ instanceroot(236, {	-- Stratholme
 			}),
 			q(5265, {	-- The Argent Hold
 				sourceQuest = 5264,	-- Lord Maxwell Tyrosus
-				providers = {
-					{ "n",  11034 },	-- Lord Maxwell Tyrosus <The Argent Dawn>
-					{ "o", 176317 },	-- The Argent Hold
-				},
+				qg = 11034,	-- Lord Maxwell Tyrosus <The Argent Dawn>
+				provider = { "o", 176317 },	-- The Argent Hold
 				coord = { 71.8, 48.4, MAP.EASTERN_PLAGUELANDS },
 				lvl = 55,
 				groups = {
