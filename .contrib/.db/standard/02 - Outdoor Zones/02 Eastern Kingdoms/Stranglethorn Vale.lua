@@ -385,6 +385,22 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				minReputation = { FACTION_BLOODSAIL_BUCCANEERS, FRIENDLY },
 				lvl = lvlsquish(55, 55, 10),
 				groups = {
+					objective(1, {	-- 0/1 Baron Revilgaz slain
+						provider = { "n", 2496 },	-- Baron Revilgaz
+						-- #if AFTER CATA
+						coord = { 41.0, 73.0, THE_CAPE_OF_STRANGLETHORN },
+						-- #else
+						coord = { 27.2, 76.9, STRANGLETHORN_VALE },
+						-- #endif
+					}),
+					objective(2, {	-- 0/1 Fleet Master Seahorn slain
+						provider = { "n", 2487 },	-- Fleet Master Seahorn <Blackwater Raiders>
+						-- #if AFTER CATA
+						coord = { 41.0, 73.2, THE_CAPE_OF_STRANGLETHORN },
+						-- #else
+						coord = { 27.2, 77.0, STRANGLETHORN_VALE },
+						-- #endif
+					}),
 					i(12185),	-- Bloodsail Admiral's Hat
 				},
 			}),
@@ -2009,7 +2025,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			q(578, {	-- The Stone of the Tides
 				sourceQuest = 616,	-- The Haunted Isle
 				qg = 2496,	-- Baron Revilgaz
-				qi = 3898,	-- Library Scrip
+				qi = 3898,	-- Library Scrip (PQI!)
 				coord = { 27.2, 76.9, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,

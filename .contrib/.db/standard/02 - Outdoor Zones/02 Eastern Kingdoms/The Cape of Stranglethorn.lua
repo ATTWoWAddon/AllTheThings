@@ -114,6 +114,12 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Bill Buckler
+								provider = { "n", 65656 },	-- Bill Buckler <Master Pet Tamer>
+								coord = { 51.4, 73.2, THE_CAPE_OF_STRANGLETHORN },
+							}),
+						},
 					}),
 				},
 			}),
@@ -1325,6 +1331,11 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				coord = { 77.9, 44.1, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Pass through Zanzil's Portal
+						provider = { "i", 60374 },	-- Maywiki's Fetish
+					}),
+				},
 			}),
 			q(26554, {	-- Plunging Into Zul'Gurub (H)
 				sourceQuest = 26553,	-- High Priestess Jeklik
@@ -1336,6 +1347,11 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				coord = { 78.0, 44.2, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Pass through Zanzil's Portal
+						provider = { "i", 58964 },	-- Chabal's Fetish
+					}),
+				},
 			}),
 			q(26818, {	-- Plush Pelts
 				sourceQuest = 26823,	-- Too Big For His Britches
@@ -1482,6 +1498,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				},
 				coord = { 40.6, 73.2, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
+				qi = 59523,	-- Doublerum (PQI!)
 			}),
 			q(606, {	-- Scaring Shaky
 				qg = 2501,	-- "Sea Wolf" MacKinley
@@ -2073,7 +2090,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			q(578, {	-- The Stone of the Tides
 				sourceQuest = 616,	-- The Haunted Isle
 				qg = 2496,	-- Baron Revilgaz
-				qi = 3898,	-- Library Scrip
+				qi = 3898,	-- Library Scrip (PQI!)
 				coord = { 27.2, 76.9, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2111,6 +2128,11 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				coord = { 61.2, 44.3, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Pass through Zanzil's Portal
+						provider = { "i", 60374 },	-- Maywiki's Fetish
+					}),
+				},
 			}),
 			q(26552, {	-- Through the Troll Hole (H)
 				description = "If you abandon this quest, talk to |cFFFFD700Chabal|r in |cFFFFD700Hardwrench Hideaway|r.",
@@ -2123,6 +2145,11 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				coord = { 61.1, 44.2, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Pass through Zanzil's Portal
+						provider = { "i", 58964 },	-- Chabal's Fetish
+					}),
+				},
 			}),
 			q(26823, {	-- Too Big For His Britches
 				sourceQuests = { 26825, 26826 },	-- Dask "The Flask" Gobfizzle (two different versions)

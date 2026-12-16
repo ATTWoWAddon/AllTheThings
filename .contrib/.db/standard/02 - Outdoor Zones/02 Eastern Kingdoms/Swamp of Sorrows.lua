@@ -119,6 +119,12 @@ maproot(EASTERN_KINGDOMS, SWAMP_OF_SORROWS, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Everessa
+								provider = { "n", 66518 },	-- Everessa <Master Pet Tamer>
+								coord = { 76.6, 41.4, SWAMP_OF_SORROWS },
+							}),
+						},
 					}),
 				},
 			}),
