@@ -118,6 +118,12 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Old MacDonald
+								provider = { "n", 65648 },	-- Old MacDonald <Master Pet Tamer>
+								coord = { 60.8, 18.6, WESTFALL },
+							}),
+						},
 					}),
 				},
 			}),
@@ -269,6 +275,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 				coord = { 25.9, 47.8, WESTFALL },
 				timeline = { ADDED_4_0_3 },
+				qi = 1358,	-- A Clue to Sanders' Treasure (PQI!)
 			}),
 			q(26355, {	-- Captain Sanders' Hidden Treasure (3/4)
 				sourceQuest = 26354,	-- Captain Sanders' Hidden Treasure (2/4)
@@ -278,6 +285,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 				coord = { 40.5, 47.8, WESTFALL },
 				timeline = { ADDED_4_0_3 },
+				qi = 1361,	-- Another Clue to Sanders' Treasure (PQI!)
 			}),
 			q(26356, {	-- Captain Sanders' Hidden Treasure (4/4)
 				sourceQuest = 26355,	-- Captain Sanders' Hidden Treasure (3/4)
@@ -287,6 +295,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 				coord = { 40.6, 17.0, WESTFALL },
 				timeline = { ADDED_4_0_3 },
+				qi = 1362,	-- Final Clue to Sanders' Treasure (PQI!)
 				groups = {
 					i(3343),	-- Captain Sanders' Booty Bag
 					i(3344),	-- Captain Sanders' Sash
@@ -457,6 +466,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				races = ALLIANCE_ONLY,
 				lvl = 8,
 				-- #if BEFORE CATA
+				qi = 1971,	-- Furlbrow's Deed (PQI!)
 				groups = {
 					i(5057),	-- Ripe Watermelon
 					i(4656),	-- Small Pumpkin

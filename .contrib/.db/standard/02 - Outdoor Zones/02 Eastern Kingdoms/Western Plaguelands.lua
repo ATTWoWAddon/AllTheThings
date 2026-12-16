@@ -1164,6 +1164,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				},
 				timeline = { REMOVED_4_0_3 },
 				lvl = 50,
+				qi = 12721,	-- Good Luck Half-Charm (PQI!)
 			}),
 			q(5048, {	-- Good Natured Emma
 				sourceQuest = 5022,	-- Better Late Than Never (2/2) [A]
@@ -1316,6 +1317,9 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				repeatable = true,
 				lvl = 52,
 				groups = {
+					objective(1, {	-- 0/1 Dalson Outhouse Key
+						provider = { "i", 12738 },	-- Dalson Outhouse Key
+					}),
 					i(12739, {	-- Dalson Cabinet Key
 						coord = { 48.2, 49.6, WESTERN_PLAGUELANDS },
 						cr = 10836,	-- Farmer Dalson
@@ -1330,6 +1334,9 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				timeline = { REMOVED_4_0_3 },
 				lvl = 52,
 				groups = {
+					objective(1, {	-- 0/1 Dalson Cabinet Key
+						provider = { "i", 12739 },	-- Dalson Cabinet Key
+					}),
 					i(13474),	-- Farmer Dalson's Shotgun
 					i(13475),	-- Dalson Family Wedding Ring
 				},
@@ -1543,6 +1550,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				},
 				coord = { 62.5, 58.5, WESTERN_PLAGUELANDS },
 				timeline = { ADDED_4_0_3 },
+				qi = 13193,	-- Filled Gahrron's Withering Bottle (PQI!)
 			}),
 			q(5096, {	-- Scarlet Diversions
 				sourceQuests = {

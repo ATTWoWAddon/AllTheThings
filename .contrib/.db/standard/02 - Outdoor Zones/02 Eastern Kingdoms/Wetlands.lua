@@ -358,6 +358,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				maps = { STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 22,
+				qi = 2944,	-- Cursed Eye of Paleth (PQI!)
 				groups = {
 					i(2943),	-- Eye of Paleth
 				},
@@ -721,6 +722,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,	-- for "Fight the Flood"
+				qi = 55977,	-- Mountaineer's Ale (PQI!)
 			}),
 			q(290, {	-- Lifting the Curse
 				sourceQuest = 289,	-- The Cursed Crew
@@ -786,6 +788,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				-- possibly requires The Threat of Flame?
+				qi = 57259,	-- Ferilon's Care Package (PQI!)
 			}),
 			q(25926, {	-- Mired in Hatred
 				qg = 41503,	-- Rethiel the Greenwarden
@@ -818,6 +821,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,
+				qi = 56005,	-- Slabchisel Report (PQI!)
 			}),
 			q(294, {	-- Ormer's Revenge (1/3)
 				qg = 1078,	-- Ormer Ironbraid
@@ -926,6 +930,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				coord = { 13.9, 34.7, WETLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 2625,	-- Menethil Statuette (PQI!)
 				groups = {
 					i(59085),	-- Breastplate of the Lost Paladin
 					i(59084),	-- Boran's Shoulderguards
@@ -1150,6 +1155,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 22,
+				qi = 2944,	-- Cursed Eye of Paleth (PQI!)
 				groups = {
 					i(2944),	-- Cursed Eye of Paleth
 				},
@@ -1160,6 +1166,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				coord = { 14.3, 24.0, WETLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 2944,	-- Cursed Eye of Paleth (PQI!)
 				groups = {
 					i(2944),	-- Cursed Eye of Paleth
 					i(59092),	-- Haunted Pauldrons
