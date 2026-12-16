@@ -83,7 +83,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 					}),
 					q(57670, {	-- Unbeelievable Quality
 						provider = { "i", 173533 },	-- Collected Tidebloom Honey
-						qi = 172383,	-- Collected Tidebloom Honey (changes to this version after you get your mount) (PQI!)
+						qs = 172383,	-- Collected Tidebloom Honey (changes to this version after you get your mount) (QS!)
 						races = ALLIANCE_ONLY,
 						isWeekly = true,
 					}),

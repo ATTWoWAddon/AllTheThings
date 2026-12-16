@@ -2447,7 +2447,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 			}),
 			q(29464, {	-- Tools of Divination
 				provider = { "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
-				qi = 71716,	-- Soothsayer's Runes (PQI!)
+				qs = 71716,	-- Soothsayer's Runes (QS!)
 				coord = { 51.9, 60.9, DARKMOON_ISLAND },
 				maxReputation = { FACTION_DARKMOON_FAIRE, EXALTED },
 				timeline = { ADDED_4_3_0 },

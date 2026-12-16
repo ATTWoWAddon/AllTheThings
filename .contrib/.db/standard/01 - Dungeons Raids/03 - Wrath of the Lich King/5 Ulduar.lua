@@ -440,7 +440,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						}),
 						q(13631, {	-- All Is Well That Ends Well
 							provider = { "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
-							qi = 46052,	-- Reply-Code Alpha (PQI!)
+							qs = 46052,	-- Reply-Code Alpha (QS!)
 							maps = { NORTHREND_DALARAN },
 							groups = {
 								i(46320),	-- Drape of the Skyherald
@@ -1941,7 +1941,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					}),
 					q(13631, {	-- All Is Well That Ends Well
 						provider = { "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
-						qi = 46052,	-- Reply-Code Alpha (PQI!)
+						qs = 46052,	-- Reply-Code Alpha (QS!)
 						maps = { NORTHREND_DALARAN },
 						groups = {
 							i(46320),	-- Drape of the Skyherald

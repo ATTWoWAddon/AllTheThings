@@ -138,7 +138,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 		n(QUESTS, {
 			q(53160, {	-- Ancient Crypt Key
 				provider = { "n", 61962 },	-- Lorewalker Cho
-				qi = 163470,	-- Ancient Crypt Key (PQI!)
+				qs = 163470,	-- Ancient Crypt Key (QS!)
 				coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
 			}),
 			q(53171, {	-- Battered Twilight Scale
@@ -153,12 +153,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 			}),
 			q(53177, {	-- Broken Compass
 				provider = { "n", 908 },	-- Flora Silverwind
-				qi = 163482,	-- Broken Compass (PQI!)
+				qs = 163482,	-- Broken Compass (QS!)
 				coord = { 42.0, 74.6, THE_CAPE_OF_STRANGLETHORN },
 			}),
 			q(53181, {	-- Druidic Fur
 				provider = { "n", 12042 },	-- Loganaar
-				qi = 163485,	-- Druidic Fur (PQI!)
+				qs = 163485,	-- Druidic Fur (QS!)
 				coord = { 52.6, 40.6, MOONGLADE },
 			}),
 			q(53169, {	-- Elemental Core
@@ -168,17 +168,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 			}),
 			q(53176, {	-- Glittering Scarab
 				provider = { "n", 46134 },	-- High Commander Kamses
-				qi = 163481,	-- Glittering Scarab (PQI!)
+				qs = 163481,	-- Glittering Scarab (QS!)
 				coord = { 58.8, 46.2, ULDUM },
 			}),
 			q(53167, {	-- Icetusk Fur Cloak
 				provider = { "n", 26245 },	-- Tua'kea
-				qi = 163474,	-- Icetusk Fur Cloak (PQI!)
+				qs = 163474,	-- Icetusk Fur Cloak (QS!)
 				coord = { 48.0, 76.0, DRAGONBLIGHT },
 			}),
 			q(53168, {	-- Magical Spyglass
 				provider = { "n", 2496 },	-- Baron Revilgaz
-				qi = 163475,	-- Magical Spyglass (PQI!)
+				qs = 163475,	-- Magical Spyglass (QS!)
 				coord = { 41.0, 73.0, THE_CAPE_OF_STRANGLETHORN },
 			}),
 			q(53174, {	-- Murloc Eye
@@ -206,23 +206,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 			}),
 			q(53164, {	-- Sonic Stone
 				provider = { "n", 61584 },	-- Sentinel Commander Qipan
-				qi = 163473,	-- Sonic Stone (PQI!)
+				qs = 163473,	-- Sonic Stone (QS!)
 				coord = { 39.4, 62.0, TOWNLONG_STEPPES },
 			}),
 			q(53182, {	-- Strangling Root
 				provider = { "n", 11832 },	-- Keeper Remulos
-				qi = 163486,	-- Strangling Root (PQI!)
+				qs = 163486,	-- Strangling Root (QS!)
 				coord = { 36.2, 41.8, MOONGLADE },
 			}),
 			q(53170, {	-- Unscarred Black Scale
 				provider = { "n", 66306 },	-- Blacktalon Agent
-				qi = 163477,	-- Unscarred Black Scale (PQI!)
+				qs = 163477,	-- Unscarred Black Scale (QS!)
 				coord = { 47.8, 68.8, BURNING_STEPPES },	-- TODO: Verify map/npc id
 			}),
 			q(53172, {	-- Venture Co. Business Plan
 				description = "Pats along the road between The Crossroads and Ratchet.",
 				provider = { "n", 3658 },	-- Lizzarik
-				qi = 163479,	-- Venture Co. Business Plan (PQI!)
+				qs = 163479,	-- Venture Co. Business Plan (QS!)
 				coords = {
 					{ 50.2, 59.2, NORTHERN_BARRENS },
 					{ 66.8, 72.6, NORTHERN_BARRENS },
@@ -235,7 +235,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 			}),
 			q(53184, {	-- Weathered Pamphlet
 				provider = { "n", 132832 },	-- Jordle Flangebender
-				qi = 163488,	-- Weathered Pamphlet (PQI!)
+				qs = 163488,	-- Weathered Pamphlet (QS!)
 				coord = { 52.0, 30.0, TANARIS },
 			}),
 			q(53183, {	-- Wriggling Mass

@@ -1097,7 +1097,7 @@ maproot(PANDARIA, {
 				q(32974, {	-- Rolo's Riddle #1
 					description = "The riddle can be found in |cFFFFFFFFGlinting Sand|r along the coast of the island. Find the first clue at the stone columns near the weekly Gleaming Treasure Chest (|cFFFFFFFF49.4, 69.3|r).",
 					provider = { "o", 222684 },	-- Glinting Sand
-					qi = 102225,	-- Rolo's Riddle (PQI!)
+					qs = 102225,	-- Rolo's Riddle (QS!)
 					groups = {
 						objective(1, {	-- 0/1 First clue found
 							provider = { "i", 102225 },	-- Rolo's Riddle

@@ -349,7 +349,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 				q(29298, {	-- A Smoke-Stained Locket
 					sourceAchievement = 5859,	-- Legacy of Leyara
 					provider = { "n", 11801 },	-- Rabine Saturna
-					qi = 69854,	-- Smoke-Stained Locket (PQI!)
+					qs = 69854,	-- Smoke-Stained Locket (QS!)
 					maps = { MOONGLADE },
 					groups = {
 						i(69854, {	-- Smoke-Stained Locket

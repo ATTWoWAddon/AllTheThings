@@ -159,7 +159,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				})),
 				q(31103, {	-- The Ballad of Liu Lang
 					provider = { "n", 61962 },	-- Lorewalker Cho
-					qi = 83780,	-- The Ballad of Liu Lang (PQI!)
+					qs = 83780,	-- The Ballad of Liu Lang (QS!)
 					coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
 					lvl = lvlsquish(90, 90, 30),
 				}),
@@ -216,7 +216,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				})),
 				q(31102, {	-- The Seven Burdens of Shaohao
 					provider = { "n", 61962 },	-- Lorewalker Cho
-					qi = 83779,	-- The Seven Burdens of Shaohao (PQI!)
+					qs = 83779,	-- The Seven Burdens of Shaohao (QS!)
 					coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
 					lvl = lvlsquish(90, 90, 30),
 				}),
