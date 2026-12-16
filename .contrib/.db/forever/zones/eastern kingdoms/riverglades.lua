@@ -389,6 +389,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95327, {	-- All's Well That Ends Well
+				sourceQuest = 95326,	-- The Big Payback
 				qg = 3945,	-- Caravaneer Ruzzgot
 				qi = 268810,	-- Ruzzgot's Shipment (PQI!)
 				coord = { 27.4, 74.1, MAP.STRANGLETHORN_VALE },
@@ -2064,17 +2065,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				provider = { "o", 629761 },	-- Painted Hide
 				coord = { 72.3, 61.8, MAP.RIVERGLADES },
 				lvl = 38,
-			}),
-			q(95326, {	-- The Big Payback
-				provider = { "o", 630887 },	-- Venture Co. Ledger
-				coord = { 42.7, 18.5, MAP.STRANGLETHORN_VALE },
-				lvl = 36,
-				groups = {
-					objective(1, {	-- 0/1 Ruzzgot's Shipment
-						provider = { "i", 268810 },	-- Ruzzgot's Shipment
-						cr = 260429,	-- Venture Co. Agent
-					}),
-				},
 			}),
 			q(93976, {	-- The Goblin Trader
 				sourceQuest = 93788,	-- Borrowed Blades
