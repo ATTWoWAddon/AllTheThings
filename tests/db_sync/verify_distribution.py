@@ -91,7 +91,7 @@ def main():
     packaged = None
     # Exercise every direction, including a second overwrite after returning to Git.
     cycle = (['repo', 'actions', 'release', 'actions', 'repo', 'release', 'repo']
-             if 'release' in channels else ['repo', 'actions', 'repo', 'actions', 'repo'])
+            if 'release' in channels else ['repo', 'actions', 'repo', 'actions', 'repo'])
     client = native_client(TOOLS)
     print(f"Testing native DB client: {' '.join(client)}", flush=True)
     for channel in cycle:
@@ -130,14 +130,14 @@ def main():
     edited = checksums()
     before = state.read_bytes()
     refusal = subprocess.run([*client, '--source', 'repo'],
-                             stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+                            stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
     if (not refusal.returncode or 'local db changes' not in refusal.stderr.lower()
             or checksums() != edited or state.read_bytes() != before):
         raise AssertionError(f'Local edit protection failed: {refusal.stderr}')
     drift = sorted(key for key in original.keys() | packaged.keys()
-                   if original.get(key) != packaged.get(key))
+                    if original.get(key) != packaged.get(key))
     summary = (f"Verified {' -> '.join(cycle)} without --force, including local edit protection. "
-               f"{len(packaged)} distributed files; {len(drift)} differ from the Git checkout.")
+                f"{len(packaged)} distributed files; {len(drift)} differ from the Git checkout.")
     print(summary, flush=True)
     if drift:
         print('\n'.join(drift), flush=True)

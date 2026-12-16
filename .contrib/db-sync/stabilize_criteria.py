@@ -18,7 +18,7 @@ def table(data, name, field):
     start = b"local " + name + b" = {"
     end = b"} L." + field + b" = " + name
     match = re.search(b"^" + re.escape(start) + rb"\r?\n(.*?)^" + re.escape(end) + rb"\r?$",
-                      data, re.M | re.S)
+                        data, re.M | re.S)
     if not match or data.count(start) != 1 or data.count(end) != 1:
         raise ValueError(f"Unrecognized {name.decode()} table")
     return match

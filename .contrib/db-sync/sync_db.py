@@ -139,7 +139,7 @@ def artifact_identities(root: Path, object_format: str, commit: str) -> Iterable
     # return a storage OID, even when the command itself reports success.
     def translate(target: str, oid: str) -> str:
         result = run(["git", "rev-parse", f"--output-object-format={target}",
-                      "--verify", oid], root, check=False)
+                        "--verify", oid], root, check=False)
         return result.stdout.strip() if result.returncode == 0 else ""
 
     alias = translate("sha1", commit)
@@ -206,7 +206,7 @@ def checkout_repo_db(root: Path, commit: str, temporary: Path) -> Path:
     subprocess.run(["git", "read-tree", commit], cwd=root, env=env, check=True)
     subprocess.run(
         ["git", "checkout-index", "--ignore-skip-worktree-bits",
-         "--prefix=" + target.as_posix() + "/", "--stdin", "-z"],
+        "--prefix=" + target.as_posix() + "/", "--stdin", "-z"],
         cwd=root, env=env, input=paths, check=True,
     )
     return target / "db"
@@ -269,7 +269,7 @@ def find_run(root: Path, repository: str, commit: str) -> Optional[int]:
 
 
 def trusted_bundle_run(root: Path, repository: str, run_id: int,
-                       commit: str, *, explicit: bool) -> bool:
+                        commit: str, *, explicit: bool) -> bool:
     result = run(
         ["gh", "api", f"repos/{repository}/actions/runs/{run_id}"], root,
         check=False,
@@ -539,7 +539,7 @@ def verify_db(directory: Path, manifest: Path) -> Dict[str, str]:
 
 
 def fetch_db(root: Path, repositories: List[str], object_format: str, commit: str,
-             source: str, temporary: Path, requested_run: Optional[int], release_repository: str):
+            source: str, temporary: Path, requested_run: Optional[int], release_repository: str):
     downloaded = temporary / "downloaded-db"
     downloaded.mkdir()
     checksums = temporary / "checksums"
@@ -625,16 +625,16 @@ def fetch_db(root: Path, repositories: List[str], object_format: str, commit: st
                         return legacy, verify_db(legacy, attempt / manifest_name()), origin, None
 
     raise DownloadUnavailable(f"No {source} artifact is available for {commit[:12]}. "
-                              "Retry later or use --source repo for the tracked database.")
+                                "Retry later or use --source repo for the tracked database.")
 
 
 def run_has_bundle(root: Path, repository: str, run_id: int, name: str) -> bool:
     result = run(["gh", "api", f"repos/{repository}/actions/runs/{run_id}/artifacts?name={name}"],
-                 root, check=False)
+                root, check=False)
     if result.returncode:
         raise SyncError(result.stderr.strip() or "Unable to check the requested Actions run")
     return any(item["name"] == name and not item["expired"]
-               for item in json.loads(result.stdout)["artifacts"])
+                for item in json.loads(result.stdout)["artifacts"])
 
 
 def guard_staged(root: Path, commit: str) -> None:
@@ -789,14 +789,14 @@ def cached_origin(record: dict, repositories: List[str]) -> Origin:
                     and not WEEKLY_TAG_RE.fullmatch(tag))):
             raise SyncError("Invalid cached release")
     elif (origin.channel not in ("actions", "actions-legacy") or origin.release_tag is not None
-          or type(origin.run_id) is not int or origin.run_id < 1):
+        or type(origin.run_id) is not int or origin.run_id < 1):
         raise SyncError("Invalid cached Actions run")
     files = record["files"]
     if (record["file_hash_algorithm"] != FILE_HASH_ALGORITHM or not isinstance(files, dict)
             or not files or not all(valid_db_path(path) for path in files)
             or len({path.casefold() for path in files}) != len(files)
             or not all(isinstance(digest, str) and len(digest) == FILE_HASH_HEX_LENGTH
-                       and re.fullmatch(r"[0-9a-f]+", digest) for digest in files.values())):
+                        and re.fullmatch(r"[0-9a-f]+", digest) for digest in files.values())):
         raise SyncError("Invalid cached manifest")
     return origin
 
@@ -841,7 +841,7 @@ def synchronize(root: Path, repositories: Iterable[str], force: bool,
 
 
 def synchronize_locked(root: Path, repositories: List[str], force: bool,
-                       source: str, requested_run: Optional[int], release_repository: str) -> str:
+                        source: str, requested_run: Optional[int], release_repository: str) -> str:
     object_format, commit = current_identity(root)
     stamp = read_stamp(root)
     if "file_hash_algorithm" in stamp and stamp["file_hash_algorithm"] != FILE_HASH_ALGORITHM:
@@ -856,7 +856,7 @@ def synchronize_locked(root: Path, repositories: List[str], force: bool,
         # A fixed-tag legacy copy can still move to a dedicated release.
         tag = stamp.get("release_tag")
         same_repo = (stamp.get("repository") == release_repository and isinstance(tag, str)
-                     and (tag == f"db-{stamp.get('artifact_commit', commit)}" or WEEKLY_TAG_RE.fullmatch(tag)))
+                    and (tag == f"db-{stamp.get('artifact_commit', commit)}" or WEEKLY_TAG_RE.fullmatch(tag)))
     else:
         same_repo = source == "repo" or stamp.get("repository") in repositories[:1]
     if (not force and stamp.get("commit") == commit and same_channel and same_repo
@@ -902,7 +902,7 @@ def synchronize_locked(root: Path, repositories: List[str], force: bool,
         }
         # Prepare the new state on the same filesystem as the worktree's gitdir.
         with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=state.parent,
-                                         prefix="att-db-sync-", delete=False) as pending:
+                                        prefix="att-db-sync-", delete=False) as pending:
             pending_path = Path(pending.name)
             json.dump(new_stamp, pending, indent=2)
             pending.write("\n")

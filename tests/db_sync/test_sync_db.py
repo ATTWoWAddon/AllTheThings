@@ -42,7 +42,7 @@ class SourceSwitchTests(unittest.TestCase):
         self.git("add", ".")
         # Local Monday is UTC Sunday: January 3, 2021 is in ISO 2020-W53.
         self.commit_dates = {"GIT_COMMITTER_DATE": "2021-01-04T00:30:00+08:00",
-                             "GIT_AUTHOR_DATE": "2024-08-01T02:00:00Z"}
+                            "GIT_AUTHOR_DATE": "2024-08-01T02:00:00Z"}
         self.week = "db-2020-W53"
         with patch.dict(os.environ, self.commit_dates):
             self.git("commit", "-qm", "db")
@@ -504,7 +504,7 @@ class SourceSwitchTests(unittest.TestCase):
                     requests.clear()
                     self.install("release")
                     self.assertEqual(requests, [url + ".zip" for url in earlier]
-                                     + [prefix + ".zip", prefix + ".sha256"])
+                                    + [prefix + ".zip", prefix + ".sha256"])
                     stamp = sync.read_stamp(self.root)
                     self.assertEqual((stamp["repository"], stamp["release_tag"]), (repo, release_tag))
                     self.assertEqual((self.db / "data.lua").read_bytes(), b"generated")
@@ -546,7 +546,7 @@ class SourceSwitchTests(unittest.TestCase):
         if compat:
             self.git("config", "extensions.compatObjectFormat", "sha1")
             probe = subprocess.run(["git", "rev-parse", "--git-dir"], cwd=self.root,
-                                   capture_output=True, text=True)
+                                    capture_output=True, text=True)
             if probe.returncode:
                 self.skipTest(f"Installed Git lacks compatibility hash support: {probe.stderr.strip()}")
         self.db = self.root / "db"
@@ -561,7 +561,7 @@ class SourceSwitchTests(unittest.TestCase):
         self.make_sha256_repository()
         self.assertEqual(len(self.sha), 64)
         self.assertEqual(list(sync.artifact_identities(self.root, "sha256", self.sha)),
-                         [("sha256", self.sha)])
+                        [("sha256", self.sha)])
         base = f"/{self.week}/db-sha256-{self.sha}"
         self.expected_bundle = f"db-bundle-sha256-{self.sha}"
         with patch.object(sync, "download_public_file", wraps=self.download_release) as download:
@@ -593,7 +593,7 @@ class SourceSwitchTests(unittest.TestCase):
                 return subprocess.CompletedProcess(args, 0, value + "\n", "")
             with self.subTest(result=result), patch.object(sync, "run", fake):
                 self.assertEqual(list(sync.artifact_identities(self.root, "sha256", native)),
-                                 [("sha256", native)])
+                                [("sha256", native)])
 
     def exercise_alias(self, alias):
         def old_only(url, destination):
@@ -622,14 +622,14 @@ class SourceSwitchTests(unittest.TestCase):
             self.install("actions")
             state = sync.read_stamp(self.root)
             self.assertEqual((state["commit"], state["artifact_commit"], state["run_id"]),
-                             (self.sha, alias, 100))
+                            (self.sha, alias, 100))
 
         with patch.object(sync, "trusted_bundle_run", return_value=True), patch.object(
             sync, "run_has_bundle", side_effect=lambda root, repo, run, name: name == self.expected_bundle
         ) as explicit:
             sync.synchronize(self.root, [self.repo], False, "actions", requested_run=101)
             self.assertEqual([call.args[-1] for call in explicit.call_args_list],
-                             [f"db-bundle-sha256-{self.sha}", f"db-bundle-sha1-{alias}"])
+                            [f"db-bundle-sha256-{self.sha}", f"db-bundle-sha1-{alias}"])
             self.assertEqual(sync.read_stamp(self.root)["run_id"], 101)
         self.install("repo")
         self.assertIn(alias, self.offline())
@@ -646,7 +646,7 @@ class SourceSwitchTests(unittest.TestCase):
         alias = self.git("rev-parse", "--output-object-format=sha1", "--verify", "HEAD^{commit}")
         self.assertRegex(alias, r"^[0-9a-f]{40}$")
         self.assertEqual(list(sync.artifact_identities(self.root, "sha256", self.sha)),
-                         [("sha256", self.sha), ("sha1", alias)])
+                        [("sha256", self.sha), ("sha1", alias)])
         self.exercise_alias(alias)
 
     def test_fork_uses_explicit_release_repository_and_its_own_actions(self):
@@ -723,7 +723,7 @@ class SourceSwitchTests(unittest.TestCase):
                 result = runs
             else:
                 names = (["db"] if "/runs/2/" in args[-1]
-                         else [f"db-{self.sha}", f"db-{self.sha}-checksums"])
+                        else [f"db-{self.sha}", f"db-{self.sha}-checksums"])
                 result = {"artifacts": [{"name": item, "expired": False} for item in names]}
             return subprocess.CompletedProcess(args, 0, json.dumps(result), "")
         with patch.object(sync, "run", list_artifacts):

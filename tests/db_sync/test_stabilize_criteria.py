@@ -27,7 +27,7 @@ def sample(flavor, ids, amount=10, translation="Ten", duplicate=False):
             + "".join(value for _, value in sorted(definitions))
             + "} L.ACHIEVEMENT_CRITERIA_DATA = achievementCriterias\n")
     locale = (unrelated + "for key,value in pairs({\n" + "".join(value for _, value in sorted(names))
-              + "})\ndo achievementCriterias[key].name = value; end\n")
+                + "})\ndo achievementCriterias[key].name = value; end\n")
     (flavor / "NameDB.lua").write_bytes(data.replace("\n", "\r\n").encode())
     (locales / "test.lua").write_bytes(locale.encode())
 

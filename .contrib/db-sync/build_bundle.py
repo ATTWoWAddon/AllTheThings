@@ -67,7 +67,7 @@ def calendar_epoch(repo, commit, flavor):
         raise ValueError(f"Set GITHUB_REPOSITORY=owner/repo or use a full clone to date {path} at {commit}")
     query = urllib.parse.urlencode({"sha": commit, "path": path, "per_page": 1})
     request = urllib.request.Request(f"https://api.github.com/repos/{repository}/commits?{query}",
-                                     headers={"Accept": "application/vnd.github+json"})
+                                    headers={"Accept": "application/vnd.github+json"})
     token = os.environ.get("GH_TOKEN")
     if token:
         request.add_header("Authorization", f"Bearer {token}")
@@ -82,7 +82,7 @@ def calendar_epoch(repo, commit, flavor):
         return int(timestamp.timestamp())
     except (OSError, IndexError, KeyError, OverflowError, TypeError, ValueError) as error:
         raise ValueError(f"Cannot date {path} at {commit} in {repository}: {error}. "
-                         "Check the GitHub repository and access, or use a full clone.") from error
+                        "Check the GitHub repository and access, or use a full clone.") from error
 
 
 def parse_flavors(tree, repo, commit):
@@ -211,7 +211,7 @@ def main():
             differences = write_bundle(db, baseline, files, Path(staging), key)
             if differences and not args.allow_drift:
                 raise ValueError("Distribution stopped: the generated DB differs from the Git snapshot. "
-                                 "Check the listed paths and rebuild the tracked DB as needed.")
+                                "Check the listed paths and rebuild the tracked DB as needed.")
             for asset in Path(staging).iterdir():
                 asset.replace(args.output / asset.name)
     if args.github_output:

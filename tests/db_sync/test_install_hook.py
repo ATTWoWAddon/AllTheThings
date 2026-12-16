@@ -126,7 +126,7 @@ class OfflineRepository(unittest.TestCase):
             for path, data in files.items():
                 archive.writestr(path, data)
         manifest = "".join(f"{hashlib.sha256(data).hexdigest()}  {path}\n"
-                           for path, data in files.items())
+                            for path, data in files.items())
         (tag / (prefix + ".sha256")).write_bytes(manifest.encode())
 
     def sync(self, *args):
@@ -146,9 +146,9 @@ class OfflineRepository(unittest.TestCase):
                         f"No per-worktree stamp after checkout of {sha}: {getattr(self, 'checkout_log', '')}")
         data = json.loads(stamp.read_text(encoding="utf-8"))
         self.assertEqual((data["commit"], data["channel"], data["release_tag"]),
-                         (sha, "release", "db-2020-W53"))
+                        (sha, "release", "db-2020-W53"))
         self.assertEqual((data["git_object_format"], data["artifact_object_format"], data["artifact_commit"]),
-                         (self.object_format, self.object_format, sha))
+                        (self.object_format, self.object_format, sha))
         self.assertEqual((checkout / "db/common.lua").read_bytes(), f"generated from {sha}\n".encode())
         hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in (checkout / "db").iterdir()}
         self.assertEqual(data["file_hash_algorithm"], "sha256")
@@ -165,7 +165,7 @@ class NativeSha256Tests(OfflineRepository):
         directory = self.repo / ".contrib/db-sync"
         if os.name == "nt":
             command = ["powershell.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy",
-                       "Bypass", "-File", str(directory / "sync-db.ps1")]
+                        "Bypass", "-File", str(directory / "sync-db.ps1")]
         elif sys.platform == "darwin":
             command = ["/bin/zsh", "-f", str(directory / "sync-db.sh")]
         else:
@@ -324,7 +324,7 @@ class InstalledHookTests(OfflineRepository):
         legacy_env = self.env.copy()
         legacy_env.pop("PYTHONHOME")
         subprocess.run([sys.executable, str(SOURCE / ".contrib/db-sync/sync_db.py"), "--install-hook"],
-                       cwd=self.repo, env=legacy_env, check=True, capture_output=True)
+                        cwd=self.repo, env=legacy_env, check=True, capture_output=True)
         hooks = self.repo / ".git/att-db-sync/hooks"
         self.assertIn(b"sync_db.py", (hooks / "post-checkout").read_bytes())
         result = self.install()

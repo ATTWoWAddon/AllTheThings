@@ -44,9 +44,9 @@ class BuildBundleTests(unittest.TestCase):
         repo = self.work / object_format
         repo.mkdir()
         env = dict(os.environ, GIT_AUTHOR_NAME="DB test", GIT_AUTHOR_EMAIL="db@example.invalid",
-                   GIT_COMMITTER_NAME="DB test", GIT_COMMITTER_EMAIL="db@example.invalid",
-                   GIT_AUTHOR_DATE="2020-12-20T12:00:00+00:00",
-                   GIT_COMMITTER_DATE="2021-01-03T22:30:00-05:00")
+                    GIT_COMMITTER_NAME="DB test", GIT_COMMITTER_EMAIL="db@example.invalid",
+                    GIT_AUTHOR_DATE="2020-12-20T12:00:00+00:00",
+                    GIT_COMMITTER_DATE="2021-01-03T22:30:00-05:00")
         def git(*args):
             return subprocess.check_output(["git", *args], cwd=repo, env=env, text=True).strip()
         git("init", "-q", f"--object-format={object_format}")
@@ -98,7 +98,7 @@ class BuildBundleTests(unittest.TestCase):
                 self.assertEqual({p.name for p in output.iterdir()}, set(names))
                 archive, manifest = (output / n for n in names)
                 self.assertIn(f"{hashlib.sha256(LUA).hexdigest()}  Standard/content.lua\n".encode(),
-                              manifest.read_bytes())
+                                manifest.read_bytes())
                 with zipfile.ZipFile(archive) as bundle:
                     self.assertEqual(bundle.read("Standard/content.lua"), LUA)
                 hashes = [hashlib.sha256(path.read_bytes()).hexdigest() for path in (archive, manifest)]
@@ -114,8 +114,8 @@ class BuildBundleTests(unittest.TestCase):
 
     def commit_at(self, repo, day, message):
         env = dict(os.environ, GIT_AUTHOR_NAME="Fixture", GIT_AUTHOR_EMAIL="db@example.invalid",
-                   GIT_COMMITTER_NAME="Fixture", GIT_COMMITTER_EMAIL="db@example.invalid",
-                   GIT_AUTHOR_DATE="2024-01-01T12:00:00Z", GIT_COMMITTER_DATE=day)
+                    GIT_COMMITTER_NAME="Fixture", GIT_COMMITTER_EMAIL="db@example.invalid",
+                    GIT_AUTHOR_DATE="2024-01-01T12:00:00Z", GIT_COMMITTER_DATE=day)
         subprocess.run(["git", "add", "."], cwd=repo, env=env, check=True)
         subprocess.run(["git", "commit", "-qm", message], cwd=repo, env=env, check=True)
         return subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=repo, text=True).strip()
@@ -142,12 +142,12 @@ class BuildBundleTests(unittest.TestCase):
         shallow = self.work / "shallow"
         subprocess.run(["git", "clone", "-q", "--depth", "1", repo.as_uri(), str(shallow)], check=True)
         self.assertEqual(subprocess.check_output(["git", "rev-parse", "--is-shallow-repository"],
-                                                 cwd=shallow, text=True).strip(), "true")
+                                                cwd=shallow, text=True).strip(), "true")
         def respond(request, **unused):
             url = urlsplit(request.full_url)
             self.assertEqual((url.hostname, url.path), ("api.github.com", "/repos/example/ATT/commits"))
             self.assertEqual(parse_qs(url.query),
-                             {"sha": [target], "path": ["db/Mists/NameDB.lua"], "per_page": ["1"]})
+                            {"sha": [target], "path": ["db/Mists/NameDB.lua"], "per_page": ["1"]})
             return io.BytesIO(json.dumps([{"commit": {"committer": {"date": "2020-01-01T01:00:00+01:00"}}}]).encode())
         with patch.dict(os.environ, GITHUB_REPOSITORY="example/ATT"), patch(
             "urllib.request.urlopen", side_effect=respond
@@ -181,7 +181,7 @@ class BuildBundleTests(unittest.TestCase):
             return clocks[flavor]
         def parser(command, **kwargs):
             flavor = next(k for k, config in build_bundle.FLAVORS.items()
-                          if command[-1].split("../.db/")[-1] == config)
+                        if command[-1].split("../.db/")[-1] == config)
             observed.append(flavor)
             self.assertEqual(kwargs["env"]["TZ"], "CST6CDT")
             dated = f'local currentDate = os.date("*t", {clocks[flavor]});'.encode()

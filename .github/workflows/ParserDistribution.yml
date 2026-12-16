@@ -40,7 +40,7 @@ jobs:
           TRUSTED: >-
             ${{ github.repository == 'ATTWoWAddon/AllTheThings' &&
                 ((github.event_name == 'push' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/CI-test')) ||
-                 (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master')) }}
+                (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master')) }}
         # Accept full SHA-1 or SHA-256 Git IDs. For a manual rebuild, compare target...master.
         # If master is ahead of the target or identical to it, the target is in its history.
         run: |
