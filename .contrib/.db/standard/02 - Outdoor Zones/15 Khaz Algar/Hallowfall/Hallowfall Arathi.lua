@@ -196,10 +196,21 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 						coords = {{ 46.9, 50.1, NERUBAR_LOWER }},
 						groups = {
 							objective(2, {	-- 0/1 Aelric's Corrupted Tinderbox
-								provider = { "i", 220212 },	-- Aelric's Corrupted Tinderbox
+								providers = {
+									{ "i", 220212 },	-- Aelric's Corrupted Tinderbox
+									{ "o", 441225 },	-- Deepwalker Crate
+									{ "o", 441181 },	-- Research Cache
+									{ "o", 441189 },	-- Stolen Items
+									{ "o", 441190 },	-- Aelric's Corrupted Tinderbox
+								},
 							}),
 							objective(3, {	-- 0/8 Unidentified Tinderbox
-								provider = { "i", 220215 },	-- Unidentified Tinderbox
+								providers = {
+									{ "i", 220215 },	-- Unidentified Tinderbox
+									{ "o", 441225 },	-- Deepwalker Crate
+									{ "o", 441189 },	-- Stolen Items
+									{ "o", 441181 },	-- Research Cache
+								},
 							}),
 						},
 					}),
@@ -258,6 +269,12 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							groups = {
 								objective(1, {	-- 0/8 Gyro-Optic Spring
 									provider = { "i", 206518 },	-- Gyro-Optic Spring
+									crs = {
+										206067,	-- Dark-Crazed Harvester
+										214969,	-- Kill Credit
+										215815,	-- Kill Credit
+										219671,	-- [DNT] Kill Credit
+									},
 								}),
 								objective(2, {	-- 0/5 Cleanbrass Bolts
 									providers = {
@@ -814,7 +831,22 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 									provider = { "n", 208072 },	-- Harvest Torch
 								}),
 								objective(2, {	-- 0/15 Firelight Spud
-									provider = { "i", 210745 },	-- Firelight Spud
+									providers = {
+										{ "i", 210745 },	-- Firelight Spud
+										{ "o", 411653 },	-- Firelight Truffle
+										{ "o", 411632 },	-- Firelight Spud
+										{ "o", 411652 },	-- Firelight Spud
+										{ "o", 411644 },	-- Firelight Spud
+										{ "o", 411645 },	-- Firelight Spud
+										{ "o", 411634 },	-- Firelight Truffle
+									},
+									coords = {
+										{ 64.5, 26.7, HALLOWFALL },
+										{ 65.6, 29.5, HALLOWFALL },
+										{ 64.4, 28.9, HALLOWFALL },
+										{ 66.1, 28.3, HALLOWFALL },
+										{ 65.5, 27.2, HALLOWFALL },
+									},
 								}),
 							},
 						}),
@@ -829,7 +861,11 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 									cr = 214406,	-- Shadowstarved Bullfrog
 								}),
 								objective(2, {	-- 0/8 Darkroot Persimmon
-									provider = { "i", 211478 },	-- Darkroot Persimmon
+									providers = {
+										{ "i", 211478 },	-- Darkroot Persimmon
+										{ "o", 414699 },	-- Darkroot Persimmon
+									},
+									coord = { 65.4, 31.6, HALLOWFALL },
 								}),
 								objective(3, {	-- 0/1 Ethereal Sugar
 									providers = {

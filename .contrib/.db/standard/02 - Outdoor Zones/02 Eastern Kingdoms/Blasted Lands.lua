@@ -1218,6 +1218,15 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				groups = {
 					objective(1, {	-- 0/15 Satyr Blood
 						provider = { "i", 18603 },	-- Satyr Blood
+						crs = {
+							11451,	-- Wildspawn Satyr
+							11452,	-- Wildspawn Rogue
+							11453,	-- Wildspawn Trickster
+							11454,	-- Wildspawn Betrayer
+							11455,	-- Wildspawn Felsworn
+							11456,	-- Wildspawn Shadowstalker
+							11457,	-- Wildspawn Hellcaller
+						},
 					}),
 				},
 			}),

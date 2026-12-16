@@ -32,7 +32,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 						provider = { "i", 280004 },	-- Corroded Key
 					}),
 					objective(2, {	-- 0/1 Mummified Lynx's Paw
-						provider = { "i", 278536 },	-- Mummified Lynx's Paw
+						providers = {
+							{ "i", 278536 },	-- Mummified Lynx's Paw
+							{ "o", 671498 },	-- Venom-Worn Coffer
+						},
 					}),
 					spell(1305107),	-- Run of the Vaults
 				},
@@ -60,7 +63,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 						provider = { "i", 280003 },	-- Excising Knife
 					}),
 					objective(2, {	-- 0/1 Eye of Szarith
-						provider = { "i", 278534 },	-- Eye of Szarith
+						providers = {
+							{ "i", 278534 },	-- Eye of Szarith
+							{ "o", 649651 },	-- Eye of Szarith
+						},
 					}),
 					spell(1305084),	-- Broodmaster
 				},
@@ -70,7 +76,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 				coord = { 48.50, 25.76, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 				groups = {
 					objective(1, {	-- 0/1 Feather of Tok'jara
-						provider = { "i", 278523 },	-- Feather of Tok'jara
+						providers = {
+							{ "i", 278523 },	-- Feather of Tok'jara
+							{ "o", 671500 },	-- Feather of Tok'jara
+						},
 					}),
 					objective(2, {	-- 0/1 Spirit Loupe
 						provider = { "i", 280006 },	-- Spirit Loupe
@@ -101,7 +110,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/1 Malefic Venom
-						provider = { "i", 278470 },	-- Malefic Venom
+						providers = {
+							{ "i", 278470 },	-- Malefic Venom
+							{ "o", 667734 },	-- Venom Fountain
+						},
 					}),
 				},
 			}),
@@ -111,7 +123,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/4 Forgotten Relic
-						provider = { "i", 275060 },	-- Forgotten Relic
+						providers = {
+							{ "i", 275060 },	-- Forgotten Relic
+							{ "o", 649687 },	-- Soulcoiler's Trove
+							{ "o", 649640 },	-- Soulcoiler's Cache
+						},
 					}),
 				},
 			}),

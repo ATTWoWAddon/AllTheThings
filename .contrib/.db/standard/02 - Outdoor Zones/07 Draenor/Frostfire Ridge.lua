@@ -340,7 +340,24 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/10 Fallen Frostwolf Artifact
-						provider = { "i", 100899 },	-- Fallen Frostwolf Artifact
+						providers = {
+							{ "i", 100899 },	-- Fallen Frostwolf Artifact
+							{ "o", 220621 },	-- Frostwolf Traveler's Pack
+							{ "o", 220622 },	-- Frostwolf Axe
+							{ "o", 220623 },	-- Frostwolf Collar
+						},
+						coords = {
+							{ 36.2, 10.4, FROSTFIRE_RIDGE },
+							{ 45.3, 29.8, FROSTFIRE_RIDGE },
+							{ 46.3, 27.9, FROSTFIRE_RIDGE },
+							{ 46.3, 32.9, FROSTFIRE_RIDGE },
+							{ 46.4, 34.3, FROSTFIRE_RIDGE },
+							{ 46.9, 30.9, FROSTFIRE_RIDGE },
+							{ 47.5, 33.1, FROSTFIRE_RIDGE },
+							{ 47.5, 36.0, FROSTFIRE_RIDGE },
+							{ 48.0, 31.9, FROSTFIRE_RIDGE },
+							{ 49.4, 34.1, FROSTFIRE_RIDGE },
+						},
 					}),
 				},
 			}),
@@ -468,7 +485,22 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 						provider = { "i", 116195 },	-- Pristine Clefthoof Hide
 					}),
 					objective(2, {	-- 0/15 Sootweed Pitch
-						provider = { "i", 116351 },	-- Sootweed Pitch
+						providers = {
+							{ "i", 116351 },	-- Sootweed Pitch
+							{ "o", 235888 },	-- Sootweed
+						},
+						coords = {
+							{ 24.1, 40.1, FROSTFIRE_RIDGE },
+							{ 25.1, 40.0, FROSTFIRE_RIDGE },
+							{ 25.2, 41.5, FROSTFIRE_RIDGE },
+							{ 26.1, 40.1, FROSTFIRE_RIDGE },
+							{ 27.1, 42.5, FROSTFIRE_RIDGE },
+							{ 27.7, 40.9, FROSTFIRE_RIDGE },
+							{ 27.7, 43.9, FROSTFIRE_RIDGE },
+							{ 28.7, 43.2, FROSTFIRE_RIDGE },
+							{ 28.8, 41.6, FROSTFIRE_RIDGE },
+							{ 30.0, 42.5, FROSTFIRE_RIDGE },
+						},
 					}),
 					DRAENOR_LEATHERWORKING,
 					i(117566),	-- Heavy Frostwolf Shroud
@@ -704,7 +736,23 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Barbed Thunderlord Spear
-						provider = { "i", 109056 },	-- Barbed Thunderlord Spear
+						providers = {
+							{ "i", 109056 },	-- Barbed Thunderlord Spear
+							{ "o", 230855 },	-- Barbed Thunderlord Spear
+							{ "o", 230858 },	-- Barbed Thunderlord Spear
+						},
+						coords = {
+							{ 82.4, 68.6, FROSTFIRE_RIDGE },
+							{ 82.7, 64.7, FROSTFIRE_RIDGE },
+							{ 83.1, 65.7, FROSTFIRE_RIDGE },
+							{ 83.9, 67.4, FROSTFIRE_RIDGE },
+							{ 84.0, 68.6, FROSTFIRE_RIDGE },
+							{ 84.3, 70.8, FROSTFIRE_RIDGE },
+							{ 85.0, 64.1, FROSTFIRE_RIDGE },
+							{ 85.2, 65.4, FROSTFIRE_RIDGE },
+							{ 85.4, 67.2, FROSTFIRE_RIDGE },
+							{ 86.5, 64.7, FROSTFIRE_RIDGE },
+						},
 					}),
 				},
 			}),
@@ -960,9 +1008,11 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				groups = {
 					objective(1, {	-- 0/2 Mulverick's Axe
 						provider = { "i", 107066 },	-- Mulverick's Axe
+						cr = 76706,	-- Sootstained Taskmaster
 					}),
 					objective(2, {	-- 0/1 Turgall's Key
 						provider = { "i", 107075 },	-- Turgall's Key
+						cr = 72873,	-- Slavemaster Turgall
 					}),
 					objective(3, {	-- 0/1 Mulverick's Cage unlocked
 						provider = { "o", 225826 },	-- Mulverick's Cage
@@ -1261,10 +1311,18 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				qi = 116063,	-- Prestige Card: The Turn (PQI!)
 				groups = {
 					objective(1, {	-- 0/1 Misappropriated Draenic Texts
-						provider = { "i", 116069 },	-- Misappropriated Draenic Texts
+						providers = {
+							{ "i", 116069 },	-- Misappropriated Draenic Texts
+							{ "o", 235638 },	-- Uratok's Strongbox
+						},
+						coord = { 63.1, 75.7, FROSTFIRE_RIDGE },
 					}),
 					objective(2, {	-- 0/1 Blackened Iron Key
-						provider = { "i", 116072 },	-- Blackened Iron Key
+						providers = {
+							{ "i", 116072 },	-- Blackened Iron Key
+							{ "o", 235638 },	-- Uratok's Strongbox
+						},
+						coord = { 63.1, 75.7, FROSTFIRE_RIDGE },
 					}),
 					i(116114),	-- Prestige Card: The Turn
 					i(111815),	-- Scribe's Quarters, Level 1
@@ -1519,7 +1577,18 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/30 Frozen Plant Matter
-						provider = { "i", 112266 },	-- Frozen Plant Matter
+						providers = {
+							{ "i", 112266 },	-- Frozen Plant Matter
+							{ "o", 231096 },	-- Icevine
+							{ "o", 231098 },	-- Icevine
+							{ "o", 231097 },	-- Icevine
+						},
+						coords = {
+							{ 53.8, 68.7, FROSTFIRE_RIDGE },
+							{ 54.0, 69.7, FROSTFIRE_RIDGE },
+							{ 55.1, 72.3, FROSTFIRE_RIDGE },
+							{ 55.5, 71.2, FROSTFIRE_RIDGE },
+						},
 					}),
 				},
 			}),
@@ -1741,7 +1810,20 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				-- races = HORDE_ONLY,	-- via #errors 20201104-19:22
 				groups = {
 					objective(1, {	-- 0/5 Coil of Chain
-						provider = { "i", 101691 },	-- Coil of Chain
+						providers = {
+							{ "i", 101691 },	-- Coil of Chain
+							{ "o", 223825 },	-- Coil of Chains
+							{ "o", 221263 },	-- Coil of Chains
+						},
+						coords = {
+							{ 57.8, 30.7, FROSTFIRE_RIDGE },
+							{ 59.0, 27.2, FROSTFIRE_RIDGE },
+							{ 59.2, 28.3, FROSTFIRE_RIDGE },
+							{ 59.4, 25.9, FROSTFIRE_RIDGE },
+							{ 60.4, 25.9, FROSTFIRE_RIDGE },
+							{ 60.4, 27.2, FROSTFIRE_RIDGE },
+							{ 62.0, 27.3, FROSTFIRE_RIDGE },
+						},
 					}),
 					objective(2, {	-- 0/5 Vicious Grapple
 						provider = { "i", 101690 },	-- Vicious Grapple

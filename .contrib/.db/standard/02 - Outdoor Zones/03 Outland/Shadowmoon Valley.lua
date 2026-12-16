@@ -515,6 +515,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						objective(1, {	-- 0/1 Destroy Legion Hold Infernals
 							provider = { "i", 30614 },	-- Fel Bomb
 							coord = { 22.6, 39.9, SHADOWMOON_VALLEY },
+							cr = 20683,	-- Prophetess Cavrylin
 						}),
 						i(30986),	-- Bloodforged Guard
 						i(30947),	-- Crimson Mail Hauberk
@@ -1954,7 +1955,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							},
 						}),
 						objective(2, {	-- 0/1 Rod of Lianthe
-							provider = { "i", 31317 },	-- Rod of Lianthe
+							providers = {
+								{ "i", 31317 },	-- Rod of Lianthe
+								{ "o", 185128 },	-- Lianthe's Strongbox
+							},
+							coord = { 47.5, 71.6, SHADOWMOON_VALLEY },
 						}),
 					},
 				}),

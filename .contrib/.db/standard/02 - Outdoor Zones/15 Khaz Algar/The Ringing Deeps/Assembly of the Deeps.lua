@@ -348,6 +348,16 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 						groups = {
 							objective(1, {	-- 0/8 Coagulated Black Blood
 								provider = { "i", 217391 },	-- Coagulated Black Blood
+								crs = {
+									220653,	-- Aberrant Deepwalker
+									220655,	-- Warped Sapling
+									220656,	-- Tentacle Slime
+									223115,	-- Discordant Harvester
+									223116,	-- Discordant Skitterling
+									223117,	-- Discordant Swarmite
+									223118,	-- Discordant Hulk
+									223119,	-- Faceless One
+								},
 							}),
 							i(220161),	-- Coagulated Sticks of Blood
 						},

@@ -293,6 +293,15 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 				groups = {
 					objective(1, {	-- 0/8 Luminous Fibers
 						provider = { "i", 239067 },	-- Luminous Fibers
+						crs = {
+							237395,	-- Lightbloom Lasher
+							237402,	-- Lightbloom Petalwing
+							237414,	-- Lightbloom Hydra
+							240644,	-- Irradiant Thornmaw
+							243902,	-- Murderous Lightbloom Hydra
+							244383,	-- Lightbloom Monstrosity
+							249635,	-- Rampaging Ent
+						},
 					}),
 				},
 			}),
@@ -310,7 +319,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 			q(91994, {	-- Pyrepetal Purposes
 				groups = {
 					objective(1, {	-- 0/5 Eversong Pyrepetal
-						provider = { "i", 249444 },	-- Eversong Pyrepetal
+						providers = {
+							{ "i", 249444 },	-- Eversong Pyrepetal
+							{ "o", 568246 },	-- Eversong Pyrepetal
+						},
 					}),
 				},
 			}),
@@ -336,7 +348,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 			q(91999, {	-- A Bit of Bloodthistle
 				groups = {
 					objective(1, {	-- 0/5 Fragrant Bloodthistle
-						provider = { "i", 249472 },	-- Fragrant Bloodthistle
+						providers = {
+							{ "i", 249472 },	-- Fragrant Bloodthistle
+							{ "o", 568333 },	-- Fragrant Bloodthistle
+						},
 					}),
 				},
 			}),

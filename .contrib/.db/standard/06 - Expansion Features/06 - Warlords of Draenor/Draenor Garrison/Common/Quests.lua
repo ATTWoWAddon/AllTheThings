@@ -35,7 +35,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					coord = { 29.2, 33.1, LUNARFALL },	-- garrison lvl 3
 					groups = {
 						objective(1, {	-- 0/1 Azerothian Rose
-							provider = { "i", 114779 },	-- Azerothian Rose
+							providers = {
+								{ "i", 114779 },	-- Azerothian Rose
+								{ "o", 233843 },	-- Azerothian Rose
+							},
 						}),
 					},
 				}),
@@ -391,7 +394,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					coord = { 39.8, 37.0, GORGROND },
 					groups = {
 						objective(1, {	-- 0/5 Caravan Shipment
-							provider = { "i", 110230 },	-- Caravan Shipment
+							providers = {
+								{ "i", 110230 },	-- Caravan Shipment
+								{ "o", 229018 },	-- Caravan Shipment
+							},
+							coords = {
+								{ 40.3, 40.4, GORGROND },
+								{ 41.3, 41.3, GORGROND },
+								{ 42.2, 40.3, GORGROND },
+								{ 42.4, 39.3, GORGROND },
+							},
 						}),
 						objective(2, {	-- 0/1 O'rok's Head
 							provider = { "i", 110231 },	-- O'rok's Head
@@ -430,6 +442,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					groups = {
 						objective(2, {	-- 0/1 Engorged Stomach
 							provider = { "i", 110278 },	-- Engorged Stomach
+							crs = {
+								78255,	-- Dryback Acidroller
+								78256,	-- Dryback Devourer
+								78269,	-- Gnarljaw
+							},
 						}),
 					},
 				}),
@@ -978,10 +995,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 91324,	-- Braknoth
 					groups = {
 						objective(1, {	-- 0/5 Eye of a Bleeding Hollow Chieftain
-							provider = { "i", 122575 },	-- Eye of a Bleeding Hollow Chieftain
+							providers = {
+								{ "i", 122575 },	-- Eye of a Bleeding Hollow Chieftain
+								{ "o", 240570 },	-- Eye Holder
+							},
 						}),
 						objective(2, {	-- 0/1 Eye of Kilrogg
-							provider = { "i", 122574 },	-- Eye of Kilrogg
+							providers = {
+								{ "i", 122574 },	-- Eye of Kilrogg
+								{ "o", 240570 },	-- Eye Holder
+							},
 						}),
 						i(124553),	-- Baleful Gauntlets
 					},
@@ -1269,13 +1292,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					coord = { 39.6, 24.4, DRAENOR_NAGRAND },
 					groups = {
 						objective(1, {	-- 0/1 Redtooth Necklace
-							provider = { "i", 113594 },	-- Redtooth Necklace
+							providers = {
+								{ "i", 113594 },	-- Redtooth Necklace
+								{ "o", 233510 },	-- Redtooth Necklace
+							},
+							coord = { 37.9, 25.6, DRAENOR_NAGRAND },
 						}),
 						objective(2, {	-- 0/1 Purpletooth Necklace
-							provider = { "i", 113615 },	-- Purpletooth Necklace
+							providers = {
+								{ "i", 113615 },	-- Purpletooth Necklace
+								{ "o", 233554 },	-- Purpletooth Necklace
+							},
+							coord = { 35.7, 18.9, DRAENOR_NAGRAND },
 						}),
 						objective(3, {	-- 0/1 Ogre Bust
-							provider = { "i", 113603 },	-- Ogre Bust
+							providers = {
+								{ "i", 113603 },	-- Ogre Bust
+								{ "o", 233516 },	-- Ogre Bust
+							},
+							coord = { 36.7, 21.2, DRAENOR_NAGRAND },
 						}),
 					},
 				}),
@@ -1706,13 +1741,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/1 Shadow Hunter Garb
-							provider = { "i", 110606 },	-- Shadow Hunter Garb
+							providers = {
+								{ "i", 110606 },	-- Shadow Hunter Garb
+								{ "o", 229415 },	-- Ogre Chest
+							},
+							coord = { 45.4, 22.3, FROSTFIRE_RIDGE },
 						}),
 						objective(2, {	-- 0/1 Shadow Hunter's Glaive
-							provider = { "i", 110607 },	-- Shadow Hunter's Glaive
+							providers = {
+								{ "i", 110607 },	-- Shadow Hunter's Glaive
+								{ "o", 229416 },	-- Ogre Chest
+							},
+							coord = { 47.7, 18.9, FROSTFIRE_RIDGE },
 						}),
 						objective(3, {	-- 0/1 Shadow Hunter's Mask
-							provider = { "i", 110608 },	-- Shadow Hunter's Mask
+							providers = {
+								{ "i", 110608 },	-- Shadow Hunter's Mask
+								{ "o", 229421 },	-- Shadow Hunter's Mask
+							},
+							coord = { 43.9, 15.1, FROSTFIRE_RIDGE },
 						}),
 					},
 				}),
@@ -1756,7 +1803,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/5 Borgal's Totem
-							provider = { "i", 110378 },	-- Borgal's Totem
+							providers = {
+								{ "i", 110378 },	-- Borgal's Totem
+								{ "o", 229131 },	-- Borgal's Totem
+							},
+							coords = {
+								{ 37.6, 16.9, FROSTFIRE_RIDGE },
+								{ 37.7, 19.8, FROSTFIRE_RIDGE },
+								{ 38.6, 17.9, FROSTFIRE_RIDGE },
+								{ 38.8, 19.4, FROSTFIRE_RIDGE },
+								{ 39.1, 16.5, FROSTFIRE_RIDGE },
+								{ 39.8, 12.4, FROSTFIRE_RIDGE },
+								{ 40.3, 17.8, FROSTFIRE_RIDGE },
+								{ 40.9, 11.7, FROSTFIRE_RIDGE },
+								{ 41.2, 16.6, FROSTFIRE_RIDGE },
+							},
 						}),
 					},
 				}),
@@ -1821,7 +1882,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(1, {	-- 0/1 Explosive Charges
-							provider = { "i", 122515 },	-- Explosive Charges
+							providers = {
+								{ "i", 122515 },	-- Explosive Charges
+								{ "o", 240517 },	-- Explosive Charges
+							},
+							coords = {
+								{ 49.8, 12.7, GORGROND },
+								{ 56.4, 15.1, GORGROND },
+							},
 						}),
 						objective(2, {	-- 0/1 Detonator
 							providers = {
@@ -1843,10 +1911,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/1 Explosive Charges
-							provider = { "i", 122515 },	-- Explosive Charges
+							providers = {
+								{ "i", 122515 },	-- Explosive Charges
+								{ "o", 240517 },	-- Explosive Charges
+							},
+							coords = {
+								{ 49.8, 12.7, GORGROND },
+								{ 56.4, 15.1, GORGROND },
+							},
 						}),
 						objective(2, {	-- 0/1 Detonator
-							provider = { "i", 122516 },	-- Detonator
+							providers = {
+								{ "i", 122516 },	-- Detonator
+								{ "o", 240518 },	-- Detonator
+							},
+							coords = {
+								{ 51.4, 14.3, GORGROND },
+								{ 55.4, 16.6, GORGROND },
+								{ 56.6, 11.4, GORGROND },
+							},
 						}),
 					},
 				}),
@@ -3035,10 +3118,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				_drop = { "races" },	-- bad API data
 				groups = {
 					objective(1, {	-- 0/1 Bass Blaster
-						provider = { "i", 122565 },	-- Bass Blaster
+						providers = {
+							{ "i", 122565 },	-- Bass Blaster
+							{ "o", 240568 },	-- Bass Blaster
+						},
 					}),
 					objective(2, {	-- 0/1 Laz-Tron Disc Reader
-						provider = { "i", 122566 },	-- Laz-Tron Disc Reader
+						providers = {
+							{ "i", 122566 },	-- Laz-Tron Disc Reader
+							{ "o", 240575 },	-- Laz-Tron Disc Reader
+						},
 					}),
 					objective(3, {	-- 0/1 Phonic Amplifier
 						provider = { "i", 122567 },	-- Phonic Amplifier
@@ -3079,10 +3168,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				_drop = { "races" },	-- bad API data
 				groups = {
 					objective(1, {	-- 0/1 Bass Blaster
-						provider = { "i", 122565 },	-- Bass Blaster
+						providers = {
+							{ "i", 122565 },	-- Bass Blaster
+							{ "o", 240568 },	-- Bass Blaster
+						},
 					}),
 					objective(2, {	-- 0/1 Laz-Tron Disc Reader
-						provider = { "i", 122566 },	-- Laz-Tron Disc Reader
+						providers = {
+							{ "i", 122566 },	-- Laz-Tron Disc Reader
+							{ "o", 240575 },	-- Laz-Tron Disc Reader
+						},
 					}),
 					objective(3, {	-- 0/1 Phonic Amplifier
 						provider = { "i", 122567 },	-- Phonic Amplifier
@@ -3126,7 +3221,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(5, {	-- 0/1 Barracks, Level 1
-						provider = { "i", 111956 },	-- Barracks, Level 1
+						providers = {
+							{ "i", 111956 },	-- Barracks, Level 1
+							{ "o", 231012 },	-- Garrison Blueprint: Barracks
+							{ "o", 231855 },	-- Garrison Blueprint: Barracks
+						},
 					}),
 				},
 			}),
@@ -3145,7 +3244,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						coord = { 48.8, 65.0, FROSTFIRE_RIDGE },
 					}),
 					objective(6, {	-- 0/1 Barracks, Level 1
-						provider = { "i", 111956 },	-- Barracks, Level 1
+						providers = {
+							{ "i", 111956 },	-- Barracks, Level 1
+							{ "o", 231012 },	-- Garrison Blueprint: Barracks
+							{ "o", 231855 },	-- Garrison Blueprint: Barracks
+						},
 					}),
 				},
 			}),
@@ -3227,7 +3330,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/1 Grimoire of the Nameless Void
-						provider = { "i", 121834 },	-- Grimoire of the Nameless Void
+						providers = {
+							{ "i", 121834 },	-- Grimoire of the Nameless Void
+							{ "o", 240147 },	-- Grimoire of the Nameless Void
+							{ "o", 239899 },	-- Grimoire of the Nameless Void
+						},
 					}),
 					crit(27580, {
 						achievementID = 9825,	-- Master Relic Hunter (A)
@@ -3242,7 +3349,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/1 Grimoire of the Nameless Void
-						provider = { "i", 121834 },	-- Grimoire of the Nameless Void
+						providers = {
+							{ "i", 121834 },	-- Grimoire of the Nameless Void
+							{ "o", 240147 },	-- Grimoire of the Nameless Void
+							{ "o", 239899 },	-- Grimoire of the Nameless Void
+						},
 					}),
 					crit(27601, {
 						achievementID = 9836,	-- Master Relic Hunter (H)
@@ -3260,6 +3371,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				groups = {
 					objective(2, {	-- 0/5 Demon's Blood
 						provider = { "i", 121832 },	-- Demon's Blood
+						crs = {
+							81543,	-- Sargerei Demonlord
+							81697,	-- Invokaz
+							84908,	-- Nightshade Consort
+							84999,	-- Imp Servant
+							85478,	-- Succubus
+							86269,	-- Obedient Felhound
+							88264,	-- Fel Imp
+							91203,	-- Nightshade Consort
+						},
 					}),
 				},
 			}),
@@ -3273,7 +3394,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				isDaily = true,
 				groups = {
 					objective(2, {	-- 0/1 Precision Blasting Powder
-						provider = { "i", 121830 },	-- Precision Blasting Powder
+						providers = {
+							{ "i", 121830 },	-- Precision Blasting Powder
+							{ "o", 239889 },	-- Precision Blasting Powder
+						},
 					}),
 				},
 			}),
@@ -3287,7 +3411,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				isDaily = true,
 				groups = {
 					objective(2, {	-- 0/1 High Voltage Detonator
-						provider = { "i", 121831 },	-- High Voltage Detonator
+						providers = {
+							{ "i", 121831 },	-- High Voltage Detonator
+							{ "o", 239890 },	-- Detonators
+						},
 					}),
 				},
 			}),
@@ -3768,13 +3895,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				isDaily = true,
 				groups = {
 					objective(4, {	-- 0/1 Gronnsbane's Blade
-						provider = { "i", 122096 },	-- Gronnsbane's Blade
+						providers = {
+							{ "i", 122096 },	-- Gronnsbane's Blade
+							{ "o", 239922 },	-- Gronnsbane's Blade
+						},
 					}),
 					objective(5, {	-- 0/1 Gronnsbane's Haft
-						provider = { "i", 122098 },	-- Gronnsbane's Haft
+						providers = {
+							{ "i", 122098 },	-- Gronnsbane's Haft
+							{ "o", 239923 },	-- Gronnsbane's Haft
+						},
 					}),
 					objective(6, {	-- 0/1 Gronnsbane's Weight
-						provider = { "i", 122099 },	-- Gronnsbane's Weight
+						providers = {
+							{ "i", 122099 },	-- Gronnsbane's Weight
+							{ "o", 239924 },	-- Gronnsbane's Weight
+						},
 					}),
 					i(122102),	-- Gronnsbane (QI!)
 				},
@@ -3789,7 +3925,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				isDaily = true,
 				groups = {
 					objective(2, {	-- 0/1 Gutrek's Blade
-						provider = { "i", 120998 },	-- Gutrek's Blade
+						providers = {
+							{ "i", 120998 },	-- Gutrek's Blade
+							{ "o", 239768 },	-- Gutrek's Blade
+						},
 					}),
 				},
 			}),
@@ -3803,7 +3942,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				isDaily = true,
 				groups = {
 					objective(2, {	-- 0/1 Gutrek's Pommel
-						provider = { "i", 120997 },	-- Gutrek's Pommel
+						providers = {
+							{ "i", 120997 },	-- Gutrek's Pommel
+							{ "o", 239772 },	-- Gutrek's Pommel
+						},
 					}),
 				},
 			}),
@@ -3817,7 +3959,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				isDaily = true,
 				groups = {
 					objective(2, {	-- 0/1 Gutrek's Hilt
-						provider = { "i", 120979 },	-- Gutrek's Hilt
+						providers = {
+							{ "i", 120979 },	-- Gutrek's Hilt
+							{ "o", 239771 },	-- Gutrek's Hilt
+						},
 					}),
 				},
 			}),
@@ -4271,7 +4416,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						},
 					}),
 					objective(2, {	-- 0/50 Siege Cannon Parts
-						provider = { "i", 116430 },	-- Siege Cannon Parts
+						providers = {
+							{ "i", 116430 },	-- Siege Cannon Parts
+							{ "o", 236043 },	-- Iron Cannon Scraps
+							{ "o", 236044 },	-- Iron Cannon Scraps
+							{ "o", 236045 },	-- Iron Cannon Scraps
+						},
+						coords = {
+							{ 56.9, 71.4, FROSTFIRE_RIDGE },
+							{ 57.9, 71.6, FROSTFIRE_RIDGE },
+						},
 					}),
 				},
 			}),
@@ -4433,7 +4587,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				isDaily = true,
 				groups = {
 					objective(2, {	-- 0/1 Shadethistle Leaves
-						provider = { "i", 122145 },	-- Shadethistle Leaves
+						providers = {
+							{ "i", 122145 },	-- Shadethistle Leaves
+							{ "o", 239969 },	-- Shadethistle
+						},
 					}),
 				},
 			}),
@@ -4447,7 +4604,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				isDaily = true,
 				groups = {
 					objective(2, {	-- 0/1 Bonethorn Vine
-						provider = { "i", 122144 },	-- Bonethorn Vine
+						providers = {
+							{ "i", 122144 },	-- Bonethorn Vine
+							{ "o", 239968 },	-- Bonethorn
+						},
 					}),
 				},
 			}),
@@ -4461,7 +4621,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				isDaily = true,
 				groups = {
 					objective(2, {	-- 0/1 Steamcap Mushrooms
-						provider = { "i", 122146 },	-- Steamcap Mushrooms
+						providers = {
+							{ "i", 122146 },	-- Steamcap Mushrooms
+							{ "o", 239977 },	-- Steamcap Mushrooms
+						},
 					}),
 				},
 			}),
@@ -4561,7 +4724,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/5 Research Notes
-						provider = { "i", 121819 },	-- Research Notes
+						providers = {
+							{ "i", 121819 },	-- Research Notes
+							{ "o", 239821 },	-- Research Notes
+						},
 					}),
 				},
 			}),
@@ -4589,6 +4755,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				groups = {
 					objective(2, {	-- 0/5 Journal Page
 						provider = { "i", 121822 },	-- Journal Page
+						crs = {
+							83575,	-- Sledgebasher
+							83577,	-- Arcanist Earthsmasher
+							83641,	-- Sledgebasher
+							83645,	-- Arcanist Earthsmasher
+							88187,	-- Slave-Grinder
+						},
 					}),
 				},
 			}),

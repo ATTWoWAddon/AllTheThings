@@ -430,6 +430,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						}),
 						objective(2, {	-- Severed Talon of the Matriarch
 							provider = { "i", 27841 },	-- Severed Talon of the Matriarch
+							cr = 19055,	-- Windroc Matriarch
 						}),
 						i(28030),	-- Spell-Slinger's Protector
 						i(28032),	-- Delicate Green Poncho

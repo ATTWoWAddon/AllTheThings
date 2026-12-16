@@ -1113,7 +1113,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 					isDaily = true,
 					groups = {
 						objective(1, {	-- 0/1 Blade of Drak'Mar
-							provider = { "i", 44978 },	-- Blade of Drak'Mar
+							providers = {
+								{ "i", 44978 },	-- Blade of Drak'Mar
+								{ "o", 194238 },	-- Blade of Drak'Mar
+							},
 						}),
 						ASPIRANTS_SEAL,
 					},
@@ -1131,7 +1134,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 					OnUpdate = VALIANT_DAILY_OnUpdate(13717),	-- The Valiant's Charge (A) (Darnassus)
 					groups = {
 						objective(1, {	-- 0/1 Blade of Drak'Mar
-							provider = { "i", 44978 },	-- Blade of Drak'Mar
+							providers = {
+								{ "i", 44978 },	-- Blade of Drak'Mar
+								{ "o", 194238 },	-- Blade of Drak'Mar
+							},
 						}),
 						VALIANTS_SEAL,
 					},
@@ -1149,7 +1155,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 					OnUpdate = VALIANT_DAILY_OnUpdate(13715),	-- The Valiant's Charge (A) (Gnomeregan)
 					groups = {
 						objective(1, {	-- 0/1 Blade of Drak'Mar
-							provider = { "i", 44978 },	-- Blade of Drak'Mar
+							providers = {
+								{ "i", 44978 },	-- Blade of Drak'Mar
+								{ "o", 194238 },	-- Blade of Drak'Mar
+							},
 						}),
 						VALIANTS_SEAL,
 					},
@@ -1167,7 +1176,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 					OnUpdate = VALIANT_DAILY_OnUpdate(13714),	-- The Valiant's Charge (A) (Ironforge)
 					groups = {
 						objective(1, {	-- 0/1 Blade of Drak'Mar
-							provider = { "i", 44978 },	-- Blade of Drak'Mar
+							providers = {
+								{ "i", 44978 },	-- Blade of Drak'Mar
+								{ "o", 194238 },	-- Blade of Drak'Mar
+							},
 						}),
 						VALIANTS_SEAL,
 					},
@@ -1185,7 +1197,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 					OnUpdate = VALIANT_DAILY_OnUpdate(13718),	-- The Valiant's Charge (A) (Stormwind City)
 					groups = {
 						objective(1, {	-- 0/1 Blade of Drak'Mar
-							provider = { "i", 44978 },	-- Blade of Drak'Mar
+							providers = {
+								{ "i", 44978 },	-- Blade of Drak'Mar
+								{ "o", 194238 },	-- Blade of Drak'Mar
+							},
 						}),
 						VALIANTS_SEAL,
 					},
@@ -1203,7 +1218,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 					OnUpdate = VALIANT_DAILY_OnUpdate(13716),	-- The Valiant's Charge (A) (The Exodar)
 					groups = {
 						objective(1, {	-- 0/1 Blade of Drak'Mar
-							provider = { "i", 44978 },	-- Blade of Drak'Mar
+							providers = {
+								{ "i", 44978 },	-- Blade of Drak'Mar
+								{ "o", 194238 },	-- Blade of Drak'Mar
+							},
 						}),
 						VALIANTS_SEAL,
 					},
@@ -1221,7 +1239,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 					isDaily = true,
 					groups = {
 						objective(1, {	-- 0/1 Blade of Drak'Mar
-							provider = { "i", 44978 },	-- Blade of Drak'Mar
+							providers = {
+								{ "i", 44978 },	-- Blade of Drak'Mar
+								{ "o", 194238 },	-- Blade of Drak'Mar
+							},
 						}),
 						ASPIRANTS_SEAL,
 					},
@@ -1239,7 +1260,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 					OnUpdate = VALIANT_DAILY_OnUpdate(13719),	-- The Valiant's Charge (H) (Darkspear Trolls)
 					groups = {
 						objective(1, {	-- 0/1 Blade of Drak'Mar
-							provider = { "i", 44978 },	-- Blade of Drak'Mar
+							providers = {
+								{ "i", 44978 },	-- Blade of Drak'Mar
+								{ "o", 194238 },	-- Blade of Drak'Mar
+							},
 						}),
 						VALIANTS_SEAL,
 					},
@@ -1257,7 +1281,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 					OnUpdate = VALIANT_DAILY_OnUpdate(13697),	-- The Valiant's Charge (H) (Orgrimmar)
 					groups = {
 						objective(1, {	-- 0/1 Blade of Drak'Mar
-							provider = { "i", 44978 },	-- Blade of Drak'Mar
+							providers = {
+								{ "i", 44978 },	-- Blade of Drak'Mar
+								{ "o", 194238 },	-- Blade of Drak'Mar
+							},
 						}),
 						VALIANTS_SEAL,
 					},
@@ -1275,7 +1302,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 					OnUpdate = VALIANT_DAILY_OnUpdate(13722),	-- The Valiant's Charge (H) (Silvermoon City)
 					groups = {
 						objective(1, {	-- 0/1 Blade of Drak'Mar
-							provider = { "i", 44978 },	-- Blade of Drak'Mar
+							providers = {
+								{ "i", 44978 },	-- Blade of Drak'Mar
+								{ "o", 194238 },	-- Blade of Drak'Mar
+							},
 						}),
 						VALIANTS_SEAL,
 					},
@@ -1293,7 +1323,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 					OnUpdate = VALIANT_DAILY_OnUpdate(13720),	-- The Valiant's Charge (H) (Thunder Bluff)
 					groups = {
 						objective(1, {	-- 0/1 Blade of Drak'Mar
-							provider = { "i", 44978 },	-- Blade of Drak'Mar
+							providers = {
+								{ "i", 44978 },	-- Blade of Drak'Mar
+								{ "o", 194238 },	-- Blade of Drak'Mar
+							},
 						}),
 						VALIANTS_SEAL,
 					},
@@ -1311,7 +1344,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 					OnUpdate = VALIANT_DAILY_OnUpdate(13721),	-- The Valiant's Charge (H) (Undercity)
 					groups = {
 						objective(1, {	-- 0/1 Blade of Drak'Mar
-							provider = { "i", 44978 },	-- Blade of Drak'Mar
+							providers = {
+								{ "i", 44978 },	-- Blade of Drak'Mar
+								{ "o", 194238 },	-- Blade of Drak'Mar
+							},
 						}),
 						VALIANTS_SEAL,
 					},

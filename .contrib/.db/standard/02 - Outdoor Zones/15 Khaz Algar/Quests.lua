@@ -1319,6 +1319,15 @@ maproot(KHAZ_ALGAR, {
 					groups = {
 						objective(1, {	-- 0/15 Stolen Kirin Tor Artifacts
 							provider = { "i", 225920 },	-- Stolen Kirin Tor Artifacts
+							crs = {
+								211546,	-- Candlelit Big-Boomer
+								213197,	-- Candlelit Lootsnatcher
+								213683,	-- Candlelit Boomer
+								213685,	-- Candlelit Hexthrower
+								214252,	-- Candlelit Ouchpatcher
+								215236,	-- Candlelit Desecrator
+								218658,	-- Candlelit Pebblemaker
+							},
 						}),
 						objective(2, {	-- 0/5 Arcane Manuscript
 							providers = {

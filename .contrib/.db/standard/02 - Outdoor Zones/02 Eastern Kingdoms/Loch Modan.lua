@@ -347,6 +347,11 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 					}),
 					objective(2, {	-- 0/1 Clever Plant Disguise Kit
 						provider = { "i", 60502 },	-- Clever Plant Disguise Kit
+						crs = {
+							44262,	-- Mosshide Representative
+							44263,	-- Bluegill Representative
+							44264,	-- Tunnel Rat Lackey
+						},
 					}),
 					objective(3, {	-- 0/1 Potent Murloc Pheromones
 						provider = { "i", 60503 },	-- Potent Murloc Pheromones

@@ -2871,7 +2871,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/1 The Diary of High General Abbendis
-							provider = { "i", 37540 },	-- The Diary of High General Abbendis
+							providers = {
+								{ "i", 37540 },	-- The Diary of High General Abbendis
+								{ "o", 189293 },	-- The Diary of High General Abbendis
+							},
+							coord = { 68.3, 76.9, DRAGONBLIGHT },
 						}),
 					},
 				}),

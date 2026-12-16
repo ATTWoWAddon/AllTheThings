@@ -312,6 +312,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "夢境珍珠",
 		},
 	},
+[441181] = {
+		readable = "Research Cache",
+		model = 5545988,
+		text = {
+			en = "Research Cache",
+		},
+	},
 [441183] = {
 		readable = "Galan's Edict",
 		model = 5502856,
@@ -327,6 +334,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Эдикт Галан",
 			cn = "嘉兰之令",
 			tw = "珈蘭的敕令",
+		},
+	},
+[441189] = {
+		readable = "Stolen Items",
+		model = 1255019,
+		text = {
+			en = "Stolen Items",
+		},
+	},
+[441190] = {
+		readable = "Aelric's Corrupted Tinderbox",
+		model = 5659419,
+		text = {
+			en = "Aelric's Corrupted Tinderbox",
 		},
 	},
 [441222] = {
@@ -361,6 +382,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Камень Освобожденных",
 			cn = "无缚之石",
 			tw = "無縛者之石",
+		},
+	},
+[441225] = {
+		readable = "Deepwalker Crate",
+		model = 5007037,
+		text = {
+			en = "Deepwalker Crate",
 		},
 	},
 [441231] = {
@@ -623,6 +651,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Череп на табличке",
 			cn = "指示牌上的颅骨",
 			tw = "告示牌上的骷髏",
+		},
+	},
+[441527] = {
+		readable = "Luminous Shore-Strangler",
+		model = 4894982,
+		text = {
+			en = "Luminous Shore-Strangler",
+		},
+	},
+[441529] = {
+		readable = "Eyeless Violet",
+		model = 4900382,
+		text = {
+			en = "Eyeless Violet",
 		},
 	},
 [441555] = {
@@ -1141,6 +1183,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 		model = 4684209,
 		text = {
 			en = "Stubborn Moss",
+		},
+	},
+[442658] = {
+		readable = "Spare Miner's Clothes",
+		model = 5389576,
+		text = {
+			en = "Spare Miner's Clothes",
 		},
 	},
 [442685] = {
@@ -1972,6 +2021,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			en = "Broken Extractor",
 		},
 	},
+[445587] = {
+		readable = "Arathi Crate Stacked",
+		text = {
+			en = "Arathi Crate Stacked",
+		},
+	},
 [446097] = {
 		readable = "Disturbed Soil",
 		model = 5319119,
@@ -2241,6 +2296,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "琥珀花",
 		},
 	},
+[446365] = {
+		readable = "Arathi Chest",
+		text = {
+			en = "Arathi Chest",
+		},
+	},
 [446366] = {
 		readable = "The Great Vault",
 		model = 5524277,
@@ -2450,6 +2511,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Груда шлака",
 			cn = "一堆废物",
 			tw = "廢棄物堆",
+		},
+	},
+[446552] = {
+		readable = "Singed Plush",
+		text = {
+			en = "Singed Plush",
 		},
 	},
 [446554] = {

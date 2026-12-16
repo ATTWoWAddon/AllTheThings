@@ -2217,6 +2217,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						}),
 						objective(1, {	-- 0/1 Dragon Teeth
 							provider = { "i", 32732 },	-- Dragon Teeth
+							crs = {
+								23061,	-- Rivendark
+								23261,	-- Furywing
+								23281,	-- Insidion
+								23282,	-- Obsidia
+							},
 						}),
 					},
 				})),
@@ -2295,12 +2301,15 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/3 Proto-Nether Drake Essence
 							provider = { "i", 30743 },	-- Proto-Nether Drake Essence (QI!)
+							cr = 20021,	-- Nether Whelp
 						}),
 						objective(2, {	-- 0/3 Adolescent Nether Drake Essence
 							provider = { "i", 30782 },	-- Adolescent Nether Drake Essence (QI!)
+							cr = 20021,	-- Nether Whelp
 						}),
 						objective(3, {	-- 0/3 Mature Nether Drake Essence
 							provider = { "i", 30783 },	-- Mature Nether Drake Essence (QI!)
+							cr = 20021,	-- Nether Whelp
 						}),
 						i(31441),	-- Clocktock's Jumpers
 						i(31440),	-- Devolved Drake Girdle

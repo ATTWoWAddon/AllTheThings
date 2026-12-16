@@ -831,7 +831,22 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/20 Plump Cockroach
-						provider = { "i", 69919 },	-- Plump Cockroach
+						providers = {
+							{ "i", 69919 },	-- Plump Cockroach
+							{ "o", 208839 },	-- Cockroach Cabin
+						},
+						coords = {
+							{ 59.3, 42.1, UNDERCITY },
+							{ 60.1, 45.5, UNDERCITY },
+							{ 60.2, 46.7, UNDERCITY },
+							{ 60.4, 43.0, UNDERCITY },
+							{ 60.4, 44.1, UNDERCITY },
+							{ 60.9, 41.4, UNDERCITY },
+							{ 61.4, 34.4, UNDERCITY },
+							{ 61.4, 53.4, UNDERCITY },
+							{ 62.3, 54.5, UNDERCITY },
+							{ 63.1, 34.8, UNDERCITY },
+						},
 					}),
 					COOKING_AWARD,
 				},
@@ -1285,7 +1300,23 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/25 Bloated Fly
-						provider = { "i", 69989 },	-- Bloated Fly
+						providers = {
+							{ "i", 69989 },	-- Bloated Fly
+							{ "o", 208876 },	-- Fly Covered &quot;Meat&quot;
+							{ "o", 208874 },	-- Fly Covered &quot;Meat&quot;
+						},
+						coords = {
+							{ 51.4, 72.4, UNDERCITY },
+							{ 52.3, 73.6, UNDERCITY },
+							{ 52.4, 70.9, UNDERCITY },
+							{ 56.4, 15.9, UNDERCITY },
+							{ 56.7, 17.0, UNDERCITY },
+							{ 68.2, 53.3, UNDERCITY },
+							{ 69.3, 52.1, UNDERCITY },
+							{ 82.4, 65.3, UNDERCITY },
+							{ 82.7, 66.6, UNDERCITY },
+							{ 83.7, 64.7, UNDERCITY },
+						},
 					}),
 					COOKING_AWARD,
 				},

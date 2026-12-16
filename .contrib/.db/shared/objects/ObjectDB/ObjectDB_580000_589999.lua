@@ -1050,6 +1050,24 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "石缸",
 		},
 	},
+[587388] = {
+		readable = "Petalwing Nest",
+		text = {
+			en = "Petalwing Nest",
+		},
+	},
+[587411] = {
+		readable = "Petalwing Nest",
+		text = {
+			en = "Petalwing Nest",
+		},
+	},
+[587412] = {
+		readable = "Petalwing Nest",
+		text = {
+			en = "Petalwing Nest",
+		},
+	},
 [587413] = {
 		readable = "Petalwing Nest",
 		model = 5199469,

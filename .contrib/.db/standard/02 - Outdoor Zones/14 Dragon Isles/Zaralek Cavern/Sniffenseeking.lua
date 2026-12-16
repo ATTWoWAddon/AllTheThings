@@ -105,10 +105,18 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								provider = { "i", 206000 },	-- Frostfire Key
 							}),
 							objective(2, {	-- 0/1 Flame-Engulfed Key Fragment
-								provider = { "i", 206002 },	-- Flame-Engulfed Key Fragment
+								providers = {
+									{ "i", 206002 },	-- Flame-Engulfed Key Fragment
+									{ "o", 402855 },	-- Flame-Engulfed Key Fragment
+								},
+								coord = { 60.4, 56.6, ZARALEK_CAVERN },
 							}),
 							objective(3, {	-- 0/1 Frost-Encased Key Fragment
-								provider = { "i", 206001 },	-- Frost-Encased Key Fragment
+								providers = {
+									{ "i", 206001 },	-- Frost-Encased Key Fragment
+									{ "o", 402856 },	-- Frost-Encased Key Fragment
+								},
+								coord = { 59.9, 56.6, ZARALEK_CAVERN },
 							}),
 							i(206002),	-- Flame-Engulfed Key Fragment
 							i(206001),	-- Frost-Encased Key Fragment
@@ -172,7 +180,11 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								provider = { "n", 205563 },	-- Empowering Ley Crystal
 							}),
 							objective(4, {	-- 0/1 Waterlogged Key
-								provider = { "i", 203655 },	-- Waterlogged Key
+								providers = {
+									{ "i", 203655 },	-- Waterlogged Key
+									{ "o", 397993 },	-- Floating Chest
+								},
+								coord = { 55.0, 48.7, ZARALEK_CAVERN },
 							}),
 							objective(5, {	-- 0/1 Lost Dive Box opened
 								provider = { "o", 401295 },	-- Lost Dive Box opened
@@ -259,7 +271,11 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						coord = { 56.9, 51.4, ZARALEK_CAVERN },
 						groups = {
 							objective(1, {	-- 0/1 Jangly Key
-								provider = { "i", 205412 },	-- Jangly Key
+								providers = {
+									{ "i", 205412 },	-- Jangly Key
+									{ "o", 401854 },	-- Jangly Keys
+								},
+								coord = { 55.4, 53.5, ZARALEK_CAVERN },
 							}),
 							objective(2, {	-- 0/1 Chest opened
 								provider = { "o", 401816 },	-- Treasure Chest
@@ -366,7 +382,11 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						coord = { 55.9, 49.9, ZARALEK_CAVERN },
 						groups = {
 							objective(2, {	-- 0/1 Metal Key
-								provider = { "i", 204867 },	-- Metal Key
+								providers = {
+									{ "i", 204867 },	-- Metal Key
+									{ "o", 404233 },	-- Smelly Bag
+								},
+								coord = { 56.0, 48.9, ZARALEK_CAVERN },
 							}),
 							objective(6, {	-- 0/1 Burrowed past the toxic gas at the entrance
 								provider = { "o", 398699 },	-- Treasure Chest

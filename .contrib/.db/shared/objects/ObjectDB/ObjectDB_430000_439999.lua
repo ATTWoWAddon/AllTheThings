@@ -350,6 +350,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			en = "False-Bottomed Crate",
 		},
 	},
+[433084] = {
+		readable = "Dead Earthen",
+		model = 5548261,
+		text = {
+			en = "Dead Earthen",
+		},
+	},
 [433090] = {
 		readable = "Infused Underclay",
 		model = 3851915,
@@ -1120,6 +1127,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "永繁菌",
 		},
 	},
+[434873] = {
+		readable = "Caustic Bloom",
+		model = 4684667,
+		text = {
+			en = "Caustic Bloom",
+		},
+	},
 [434918] = {
 		readable = "Harmonizing Instrument",
 		model = 5519717,
@@ -1481,6 +1495,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "蘇芮基投影儀",
 		},
 	},
+[437254] = {
+		readable = "Ashenfold",
+		model = 1333857,
+		text = {
+			en = "Ashenfold",
+		},
+	},
 [437302] = {
 		readable = "Fisherman's Pouch",
 		model = 5209191,
@@ -1772,6 +1793,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "蘇芮基投影儀",
 		},
 	},
+[439338] = {
+		readable = "Arathi Supplies",
+		model = 5500648,
+		text = {
+			en = "Arathi Supplies",
+		},
+	},
 [439339] = {
 		readable = "Sureki Shadecaster",
 		model = 5516443,
@@ -1988,6 +2016,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Павший воздушный рыцарь",
 			cn = "陨落的流空骑士",
 			tw = "殞落的空騎士",
+		},
+	},
+[439567] = {
+		readable = "Ritual Kobyss Spear",
+		model = 5204673,
+		text = {
+			en = "Ritual Kobyss Spear",
 		},
 	},
 [439611] = {

@@ -430,7 +430,11 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Mo'mor's Holy Hammer
-						provider = { "i", 111577 },	-- Mo'mor's Holy Hammer
+						providers = {
+							{ "i", 111577 },	-- Mo'mor's Holy Hammer
+							{ "o", 230652 },	-- Mo'mor's Holy Hammer
+						},
+						coord = { 65.9, 63.0, DRAENOR_NAGRAND },
 					}),
 				},
 			}),
@@ -493,7 +497,27 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 71.1, 52.3, DRAENOR_NAGRAND },
 				groups = {
 					objective(1, {	-- 0/10 Mysterious Artifact
-						provider = { "i", 113272 },	-- Mysterious Artifact
+						providers = {
+							{ "i", 113272 },	-- Mysterious Artifact
+							{ "o", 233036 },	-- Mysterious Artifact
+							{ "o", 233053 },	-- Ancient Reliquary
+						},
+						coords = {
+							{ 33.9, 53.8, DRAENOR_NAGRAND },
+							{ 54.3, 44.6, DRAENOR_NAGRAND },
+							{ 54.3, 45.6, DRAENOR_NAGRAND },
+							{ 55.3, 68.2, DRAENOR_NAGRAND },
+							{ 55.9, 66.9, DRAENOR_NAGRAND },
+							{ 56.8, 36.8, DRAENOR_NAGRAND },
+							{ 57.1, 38.0, DRAENOR_NAGRAND },
+							{ 64.5, 49.0, DRAENOR_NAGRAND },
+							{ 65.7, 49.9, DRAENOR_NAGRAND },
+							{ 66.2, 48.9, DRAENOR_NAGRAND },
+						},
+						crs = {
+							79402,	-- Highmaul Laborer
+							82619,	-- Highmaul Archaeologian
+						},
 					}),
 					i(114890),	-- Excavated Highmaul Doohickey
 					i(114887),	-- Excavated Highmaul Knicknack
@@ -574,7 +598,22 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 						coord = { 47.8, 17.6, DRAENOR_NAGRAND },
 					}),
 					objective(2, {	-- 0/1 Restorative Goldcap
-						provider = { "i", 114926 },	-- Restorative Goldcap
+						providers = {
+							{ "i", 114926 },	-- Restorative Goldcap
+							{ "o", 234003 },	-- Restorative Goldcap
+						},
+						coords = {
+							{ 45.3, 13.1, DRAENOR_NAGRAND },
+							{ 45.3, 14.8, DRAENOR_NAGRAND },
+							{ 45.8, 18.0, DRAENOR_NAGRAND },
+							{ 46.1, 10.6, DRAENOR_NAGRAND },
+							{ 46.4, 15.6, DRAENOR_NAGRAND },
+							{ 46.5, 9.6, DRAENOR_NAGRAND },
+							{ 46.9, 8.2, DRAENOR_NAGRAND },
+							{ 46.9, 17.1, DRAENOR_NAGRAND },
+							{ 47.2, 18.9, DRAENOR_NAGRAND },
+							{ 47.6, 11.8, DRAENOR_NAGRAND },
+						},
 					}),
 				},
 			}),
@@ -735,7 +774,10 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(3, {	-- 0/1 Garrison Blueprints
-						provider = { "i", 112020 },	-- Garrison Blueprints
+						providers = {
+							{ "i", 112020 },	-- Garrison Blueprints
+							{ "o", 230946 },	-- Garrison Blueprints
+						},
 					}),
 					i(114700),	-- Beastrider Spaulders
 					i(114701),	-- Plainsthunder Shoulders
@@ -978,7 +1020,22 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 79.2, 52.6, DRAENOR_NAGRAND },
 				groups = {
 					objective(1, {	-- 0/15 Nagrand Cherry
-						provider = { "i", 113083 },	-- Nagrand Cherry
+						providers = {
+							{ "i", 113083 },	-- Nagrand Cherry
+							{ "o", 232100 },	-- Nagrand Cherry
+						},
+						coords = {
+							{ 51.2, 52.2, DRAENOR_NAGRAND },
+							{ 51.3, 49.7, DRAENOR_NAGRAND },
+							{ 51.4, 45.8, DRAENOR_NAGRAND },
+							{ 53.1, 48.1, DRAENOR_NAGRAND },
+							{ 53.2, 50.5, DRAENOR_NAGRAND },
+							{ 54.2, 47.9, DRAENOR_NAGRAND },
+							{ 54.4, 51.6, DRAENOR_NAGRAND },
+							{ 55.0, 49.6, DRAENOR_NAGRAND },
+							{ 56.3, 49.4, DRAENOR_NAGRAND },
+							{ 56.4, 57.0, DRAENOR_NAGRAND },
+						},
 					}),
 				},
 			}),
@@ -1029,7 +1086,22 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 71.1, 52.4, DRAENOR_NAGRAND },
 				groups = {
 					objective(1, {	-- 0/8 Nagrand Antiquity
-						provider = { "i", 111891 },	-- Nagrand Antiquity
+						providers = {
+							{ "i", 111891 },	-- Nagrand Antiquity
+							{ "o", 230866 },	-- Loose Soil
+						},
+						coords = {
+							{ 63.2, 54.5, DRAENOR_NAGRAND },
+							{ 63.4, 52.9, DRAENOR_NAGRAND },
+							{ 63.8, 51.4, DRAENOR_NAGRAND },
+							{ 64.3, 55.4, DRAENOR_NAGRAND },
+							{ 65.9, 56.4, DRAENOR_NAGRAND },
+							{ 66.1, 53.0, DRAENOR_NAGRAND },
+							{ 66.3, 54.8, DRAENOR_NAGRAND },
+							{ 67.1, 51.7, DRAENOR_NAGRAND },
+							{ 67.4, 56.6, DRAENOR_NAGRAND },
+							{ 67.9, 54.9, DRAENOR_NAGRAND },
+						},
 					}),
 				},
 			}),
@@ -1302,7 +1374,17 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Blademaster's Banner
-						provider = { "i", 111947 },	-- Blademaster's Banner
+						providers = {
+							{ "i", 111947 },	-- Blademaster's Banner
+							{ "o", 233814 },	-- Burning Blade Locker
+						},
+						coords = {
+							{ 84.9, 55.4, DRAENOR_NAGRAND },
+							{ 85.6, 53.0, DRAENOR_NAGRAND },
+							{ 85.8, 57.0, DRAENOR_NAGRAND },
+							{ 87.2, 58.1, DRAENOR_NAGRAND },
+							{ 88.8, 52.9, DRAENOR_NAGRAND },
+						},
 					}),
 					i(114687),	-- Beastrider Gloves
 					i(114688),	-- Plainsthunder Gauntlets
@@ -1317,7 +1399,17 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Blademaster's Banner
-						provider = { "i", 113508 },	-- Blademaster's Banner
+						providers = {
+							{ "i", 113508 },	-- Blademaster's Banner
+							{ "o", 233815 },	-- Burning Blade Locker
+						},
+						coords = {
+							{ 84.8, 55.5, DRAENOR_NAGRAND },
+							{ 85.6, 53.0, DRAENOR_NAGRAND },
+							{ 85.8, 57.0, DRAENOR_NAGRAND },
+							{ 87.2, 58.2, DRAENOR_NAGRAND },
+							{ 88.8, 52.9, DRAENOR_NAGRAND },
+						},
 					}),
 					i(114694),	-- Beastrider Helm
 					i(114691),	-- Plainsthunder Helm
@@ -2145,6 +2237,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				groups = {
 					objective(1, {	-- 0/1 Heart of the Fury
 						provider = { "i", 113077 },	-- Heart of the Fury
+						cr = 80592,	-- Gordawg <Fury of Earth>
 					}),
 				},
 			}),
@@ -2159,6 +2252,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				groups = {
 					objective(1, {	-- 0/1 Heart of the Fury
 						provider = { "i", 113077 },	-- Heart of the Fury
+						cr = 80592,	-- Gordawg <Fury of Earth>
 					}),
 				},
 			}),
@@ -2402,13 +2496,25 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 86.6, 28.3, DRAENOR_NAGRAND },
 				groups = {
 					objective(1, {	-- 0/1 Research Journal
-						provider = { "i", 115272 },	-- Research Journal
+						providers = {
+							{ "i", 115272 },	-- Research Journal
+							{ "o", 234178 },	-- Research Journal
+						},
+						coord = { 88.9, 19.8, DRAENOR_NAGRAND },
 					}),
 					objective(2, {	-- 0/1 Expedition Supplies
-						provider = { "i", 115275 },	-- Expedition Supplies
+						providers = {
+							{ "i", 115275 },	-- Expedition Supplies
+							{ "o", 234176 },	-- Expedition Supplies
+						},
+						coord = { 86.1, 20.4, DRAENOR_NAGRAND },
 					}),
 					objective(3, {	-- 0/1 Anti-Fungal Boots
-						provider = { "i", 115274 },	-- Anti-Fungal Boots
+						providers = {
+							{ "i", 115274 },	-- Anti-Fungal Boots
+							{ "o", 234169 },	-- Anti-fungal Boots
+						},
+						coord = { 91.8, 21.7, DRAENOR_NAGRAND },
 					}),
 					i(116830),	-- Researcher's Ring
 					i(119063),	-- Sporebat Glowpod Ring
@@ -2466,7 +2572,11 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Warsong Command Brief
-						provider = { "i", 113550 },	-- Warsong Command Brief
+						providers = {
+							{ "i", 113550 },	-- Warsong Command Brief
+							{ "o", 233350 },	-- Warsong Command Brief
+						},
+						coord = { 52.4, 55.8, DRAENOR_NAGRAND },
 					}),
 					objective(2, {	-- 0/1 Mixed Unit Tactics
 						providers = {
@@ -2476,10 +2586,18 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 						coord = { 47.1, 56.1, DRAENOR_NAGRAND },
 					}),
 					objective(3, {	-- 0/1 Warsong Outrider Orders
-						provider = { "i", 113551 },	-- Warsong Outrider Orders
+						providers = {
+							{ "i", 113551 },	-- Warsong Outrider Orders
+							{ "o", 233349 },	-- Warsong Outrider Orders
+						},
+						coord = { 51.9, 67.8, DRAENOR_NAGRAND },
 					}),
 					objective(4, {	-- 0/1 Nagrand Scouting Report
-						provider = { "i", 113552 },	-- Nagrand Scouting Report
+						providers = {
+							{ "i", 113552 },	-- Nagrand Scouting Report
+							{ "o", 232025 },	-- Nagrand Scouting Report
+						},
+						coord = { 54.6, 67.1, DRAENOR_NAGRAND },
 					}),
 				},
 			}),
@@ -2489,7 +2607,11 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Warsong Command Brief
-						provider = { "i", 113550 },	-- Warsong Command Brief
+						providers = {
+							{ "i", 113550 },	-- Warsong Command Brief
+							{ "o", 233350 },	-- Warsong Command Brief
+						},
+						coord = { 52.4, 55.8, DRAENOR_NAGRAND },
 					}),
 					objective(2, {	-- 0/1 Mixed Unit Tactics
 						providers = {
@@ -2499,10 +2621,18 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 						coord = { 47.1, 56.1, DRAENOR_NAGRAND },
 					}),
 					objective(3, {	-- 0/1 Warsong Outrider Orders
-						provider = { "i", 113551 },	-- Warsong Outrider Orders
+						providers = {
+							{ "i", 113551 },	-- Warsong Outrider Orders
+							{ "o", 233349 },	-- Warsong Outrider Orders
+						},
+						coord = { 51.9, 67.8, DRAENOR_NAGRAND },
 					}),
 					objective(4, {	-- 0/1 Nagrand Scouting Report
-						provider = { "i", 113552 },	-- Nagrand Scouting Report
+						providers = {
+							{ "i", 113552 },	-- Nagrand Scouting Report
+							{ "o", 232025 },	-- Nagrand Scouting Report
+						},
+						coord = { 54.6, 67.1, DRAENOR_NAGRAND },
 					}),
 				},
 			}),
@@ -2594,13 +2724,25 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Assorted Engineering Parts
-						provider = { "i", 112963 },	-- Assorted Engineering Parts
+						providers = {
+							{ "i", 112963 },	-- Assorted Engineering Parts
+							{ "o", 231886 },	-- Assorted Engineering Parts
+						},
+						coord = { 62.1, 62.1, DRAENOR_NAGRAND },
 					}),
 					objective(2, {	-- 0/1 Prop Rotor
-						provider = { "i", 112957 },	-- Prop Rotor
+						providers = {
+							{ "i", 112957 },	-- Prop Rotor
+							{ "o", 231884 },	-- Prop Rotor
+						},
+						coord = { 63.7, 61.6, DRAENOR_NAGRAND },
 					}),
 					objective(3, {	-- 0/1 Transmission Flywheel
-						provider = { "i", 112962 },	-- Transmission Flywheel
+						providers = {
+							{ "i", 112962 },	-- Transmission Flywheel
+							{ "o", 231885 },	-- Transmission Flywheel
+						},
+						coord = { 63.6, 62.4, DRAENOR_NAGRAND },
 					}),
 				},
 			}),

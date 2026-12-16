@@ -184,9 +184,22 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					groups = {
 						objective(1, {	-- 0/10 Vorquin Meat
 							provider = { "i", 193219 },	-- Vorquin Meat
+							crs = {
+								190944,	-- Vorquin Strider
+								194433,	-- Vorquin Foal
+							},
 						}),
 						objective(2, {	-- 0/4 Moose Flank
 							provider = { "i", 194030 },	-- Moose Flank
+							crs = {
+								190726,	-- Striped Bruffalon
+								195375,	-- Red Furred Bull
+								195376,	-- Red Furred Cow
+								195378,	-- Red Furred Calf
+								197930,	-- Red Furred Bull
+								197948,	-- Red Furred Cow
+								197949,	-- Red Furred Calf
+							},
 						}),
 					},
 				}),

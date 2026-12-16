@@ -279,12 +279,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						groups = {
 							objective(1, {	-- 0/1 Meyer's Rod of Castigation
 								provider = { "i", 237579 },	-- Meyer's Rod of Castigation
+								cr = 237783,	-- Instructor Meyer
 							}),
 							objective(3, {	-- 0/1 Aelyse's Gleaming Falchion
 								provider = { "i", 237761 },	-- Aelyse's Gleaming Falchion
 							}),
 							objective(4, {	-- 0/1 Benthar's Scarlet Spire
 								provider = { "i", 237576 },	-- Benthar's Scarlet Spire
+								cr = 238033,	-- Abbot Benthar
 							}),
 							i(251725),	-- Repurposed Scarlet Axe
 							i(251732),	-- Repurposed Scarlet Battlestaff
@@ -526,6 +528,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						groups = {
 							objective(2, {	-- 0/8 Stone Guard's Badge
 								provider = { "i", 247218 },	-- Stone Guard's Badge
+								crs = {
+									237322,	-- Dark Horde Warrior
+									237548,	-- Hulking Crusher
+								},
 							}),
 						},
 					}),
@@ -539,6 +545,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 							}),
 							objective(2, {	-- 0/1 Nagosh's Relic Fragment
 								provider = { "i", 246699 },	-- Nagosh's Relic Fragment
+								cr = 245719,	-- Nagosh the Scarred
 							}),
 							i(251826),	-- Medallion of the Dark Horde
 							i(251828),	-- Scarred Blackrock Choker
@@ -1187,6 +1194,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 							}),
 							objective(3, {	-- 0/1 Anasterian's Book of Law
 								provider = { "i", 251899 },	-- Anasterian's Book of Law
+								cr = 255848,	-- Anasterian's Book of Law
 							}),
 							o(573743, {	-- Crown of the High King
 								coord = { 30.2, 90.8, MAP.MIDNIGHT.EVERSONG_WOODS },
@@ -1518,6 +1526,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						groups = {
 							objective(1, {	-- 0/6 Security Disc Fragment
 								provider = { "i", 269266 },	-- Security Disc Fragment
+								crs = {
+									260584,	-- Refti Hallwarden
+									260585,	-- Refti Protocol-Keeper
+								},
 							}),
 						},
 					}),

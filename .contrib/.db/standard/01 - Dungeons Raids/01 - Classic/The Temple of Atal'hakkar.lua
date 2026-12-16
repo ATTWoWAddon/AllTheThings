@@ -431,6 +431,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						objective(1, {	-- 0/20 Fetish of Hakkar
 							provider = { "i", 6181 },	-- Fetish of Hakkar
+							crs = {
+								5243,	-- Cursed Atal'ai
+								5261,	-- Enthralled Atal'ai
+								5263,	-- Mummified Atal'ai
+								5269,	-- Atal'ai Priest
+								5270,	-- Atal'ai Corpse Eater
+								5271,	-- Atal'ai Deathwalker
+								5273,	-- Atal'ai High Priest
+								5710,	-- Jammal'an the Prophet
+								5711,	-- Ogom the Wretched
+								8317,	-- Atal'ai Deathwalker's Spirit
+							},
 						}),
 						i(1490),	-- Guardian Talisman
 					},

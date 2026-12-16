@@ -328,10 +328,18 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 						coord = { 42.5, 61.0, THE_FORBIDDEN_REACH },
 					}),
 					objective(2, {	-- 0/1 Primalist Cache Key
-						provider = { "i", 204561 },	-- Primalist Cache Key
+						providers = {
+							{ "i", 204561 },	-- Primalist Cache Key
+							{ "o", 398130 },	-- Key Bag
+						},
+						coord = { 42.8, 60.0, THE_FORBIDDEN_REACH },
 					}),
 					objective(3, {	-- 0/1 Primalist Scriptures
-						provider = { "i", 204852 },	-- Primalist Scriptures
+						providers = {
+							{ "i", 204852 },	-- Primalist Scriptures
+							{ "o", 392840 },	-- Primalist Cache
+						},
+						coord = { 43.6, 62.3, THE_FORBIDDEN_REACH },
 					}),
 					i(204561),	-- Primalist Cache Key
 					i(204852),	-- Primalist Scriptures

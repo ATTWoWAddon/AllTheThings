@@ -79,7 +79,18 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				coord = { 71.8, 61.0, HALLOWFALL },
 				groups = {
 					objective(1, {	-- 0/6 Arathi Tinderbox
-						provider = { "i", 213191 },	-- Arathi Tinderbox
+						providers = {
+							{ "i", 213191 },	-- Arathi Tinderbox
+							{ "o", 421909 },	-- Fallen Defender
+						},
+						coords = {
+							{ 70.1, 62.4, HALLOWFALL },
+							{ 70.6, 60.6, HALLOWFALL },
+							{ 71.3, 62.5, HALLOWFALL },
+							{ 71.4, 59.4, HALLOWFALL },
+							{ 72.5, 61.0, HALLOWFALL },
+							{ 73.4, 59.6, HALLOWFALL },
+						},
 					}),
 				},
 			}),
@@ -166,7 +177,20 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				coord = { 56.0, 67.1, HALLOWFALL },
 				groups = {
 					objective(1, {	-- 0/8 Shipyard Tools
-						provider = { "i", 219357 },	-- Shipyard Tools
+						providers = {
+							{ "i", 219357 },	-- Shipyard Tools
+							{ "o", 439338 },	-- Arathi Supplies
+						},
+						coords = {
+							{ 54.3, 66.3, HALLOWFALL },
+							{ 55.2, 64.8, HALLOWFALL },
+							{ 55.3, 67.7, HALLOWFALL },
+							{ 55.9, 66.4, HALLOWFALL },
+							{ 56.4, 69.1, HALLOWFALL },
+							{ 56.9, 67.9, HALLOWFALL },
+							{ 57.1, 66.8, HALLOWFALL },
+							{ 57.4, 69.4, HALLOWFALL },
+						},
 					}),
 				},
 			}),
@@ -189,7 +213,15 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				coord = { 56.8, 66.2, HALLOWFALL },
 				groups = {
 					objective(1, {	-- 0/4 Keg of Black Powder
-						provider = { "i", 213630 },	-- Keg of Black Powder
+						providers = {
+							{ "i", 213630 },	-- Keg of Black Powder
+							{ "o", 411930 },	-- Blackpowder Barrel
+						},
+						coords = {
+							{ 55.0, 65.0, HALLOWFALL },
+							{ 56.9, 66.5, HALLOWFALL },
+							{ 58.6, 65.9, HALLOWFALL },
+						},
 					}),
 					objective(2, {	-- 0/4 Blackpowder Barrel Placed
 						provider = { "o", 434813 },	-- Blackpowder Barrel
@@ -224,6 +256,14 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 					}),
 					objective(2, {	-- 0/30 Fragrant Mirespores
 						provider = { "i", 225655 },	-- Fragrant Mirespores
+						crs = {
+							220734,	-- Sludgeborn Shambler
+							221362,	-- Mirehat Fungalmancer
+							221363,	-- Mirehat Sporedancer
+							221366,	-- Cultivated Mireshroom
+							221464,	-- Cultivated Mireshroom
+							226285,	-- Darkcap Tain
+						},
 					}),
 				},
 			}),
@@ -270,6 +310,13 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 					groups = {
 						objective(1, {	-- 0/3 Bleak Chum
 							provider = { "i", 224183 },	-- Bleak Chum
+							crs = {
+								224745,	-- Bleak Seatamer
+								224746,	-- Bleak Beastbreaker
+								224747,	-- Bleak Flesh-Taker
+								224748,	-- Bleak Beak-Carver
+								224749,	-- Bleak Claw-Eater
+							},
 						}),
 						objective(2, {	-- 0/3 Colossals Slain
 							providers = {

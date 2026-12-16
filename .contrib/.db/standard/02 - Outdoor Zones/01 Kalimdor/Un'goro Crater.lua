@@ -170,15 +170,33 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				groups = {
 					objective(1, {	-- 0/5 Stolen Enchanted Thorium Bar
 						provider = { "i", 142385 },	-- Stolen Enchanted Thorium Bar
+						crs = {
+							6513,	-- Un'Goro Stomper
+							6514,	-- Un'Goro Gorilla
+							6516,	-- Un'Goro Thunderer
+							9622,	-- U'cha
+						},
 					}),
 					objective(2, {	-- 0/5 Mostly Powerful Mojo
 						provider = { "i", 142386 },	-- Mostly Powerful Mojo
+						cr = 6560,	-- Stone Guardian
 					}),
 					objective(3, {	-- 0/2 Calcified Diemetradon Scale
 						provider = { "i", 142387 },	-- Calcified Diemetradon Scale
+						crs = {
+							9162,	-- Young Diemetradon
+							9163,	-- Diemetradon
+							9164,	-- Elder Diemetradon
+						},
 					}),
 					objective(4, {	-- 0/2 Bleached Stegodon Spike
 						provider = { "i", 142388 },	-- Bleached Stegodon Spike
+						crs = {
+							6501,	-- Stegodon
+							6502,	-- Plated Stegodon
+							6503,	-- Spiked Stegodon
+							6504,	-- Thunderstomp Stegodon
+						},
 					}),
 				},
 			}),
@@ -336,7 +354,22 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				lvl = 47,
 				groups = {
 					objective(1, {	-- 0/1 Bloodpetal Sprout
-						provider = { "i", 11315 },	-- Bloodpetal Sprout
+						providers = {
+							{ "i", 11315 },	-- Bloodpetal Sprout
+							{ "o", 164958 },	-- Bloodpetal Sprout
+						},
+						coords = {
+							{ 24.2, 53.8, UNGORO_CRATER },
+							{ 24.8, 49.4, UNGORO_CRATER },
+							{ 25.9, 55.4, UNGORO_CRATER },
+							{ 26.4, 37.4, UNGORO_CRATER },
+							{ 27.8, 46.1, UNGORO_CRATER },
+							{ 27.8, 67.3, UNGORO_CRATER },
+							{ 28.9, 59.2, UNGORO_CRATER },
+							{ 29.3, 42.3, UNGORO_CRATER },
+							{ 29.8, 71.6, UNGORO_CRATER },
+							{ 29.9, 31.5, UNGORO_CRATER },
+						},
 					}),
 					i(11320, {	-- Bloodpetal Zapper
 						timeline = { REMOVED_4_0_3 },

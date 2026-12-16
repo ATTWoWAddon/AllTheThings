@@ -186,7 +186,17 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				coord = { 32.5, 53.3, ISLE_OF_DORN },
 				groups = {
 					objective(1, {	-- 0/8 Singed Plush
-						provider = { "i", 223952 },	-- Singed Plush
+						providers = {
+							{ "i", 223952 },	-- Singed Plush
+							{ "o", 446552 },	-- Singed Plush
+						},
+						coords = {
+							{ 29.7, 53.3, ISLE_OF_DORN },
+							{ 29.9, 51.6, ISLE_OF_DORN },
+							{ 31.1, 50.8, ISLE_OF_DORN },
+							{ 31.4, 54.1, ISLE_OF_DORN },
+							{ 31.7, 52.2, ISLE_OF_DORN },
+						},
 					}),
 				},
 			}),
@@ -199,7 +209,18 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 						cr = 216970,	-- Shalehorn Impaler
 					}),
 					objective(2, {	-- 0/6 Ashenfold
-						provider = { "i", 218740 },	-- Ashenfold
+						providers = {
+							{ "i", 218740 },	-- Ashenfold
+							{ "o", 437254 },	-- Ashenfold
+						},
+						coords = {
+							{ 66.0, 58.5, ISLE_OF_DORN },
+							{ 66.4, 56.2, ISLE_OF_DORN },
+							{ 66.9, 54.4, ISLE_OF_DORN },
+							{ 67.2, 57.7, ISLE_OF_DORN },
+							{ 67.5, 55.9, ISLE_OF_DORN },
+							{ 67.9, 53.0, ISLE_OF_DORN },
+						},
 					}),
 				},
 			}),

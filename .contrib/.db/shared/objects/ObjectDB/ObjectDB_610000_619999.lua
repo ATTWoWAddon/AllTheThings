@@ -1495,6 +1495,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "顏料碗",
 		},
 	},
+[615898] = {
+		readable = "Swamp Apple",
+		text = {
+			en = "Swamp Apple",
+		},
+	},
 [615902] = {
 		readable = "Gnarldin Supplies",
 		model = 6212425,
@@ -3674,6 +3680,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			cn = "Waterlogged Crate",
 			tw = "浸水的木箱",
 		},
+[619935] = {
+		readable = "Rotted Swampwood",
+		text = {
+			en = "Rotted Swampwood",
+		},
+	},
 	},
 })
 do ObjectDB[objectID] = objectData; end

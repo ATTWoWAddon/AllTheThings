@@ -398,7 +398,22 @@ maproot(PANDARIA, DREAD_WASTES, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/8 Gurthani Tablet
-						provider = { "i", 85634 },	-- Gurthani Tablet
+						providers = {
+							{ "i", 85634 },	-- Gurthani Tablet
+							{ "o", 213314 },	-- Gurthani Tablet
+						},
+						coords = {
+							{ 65.9, 27.7, DREAD_WASTES },
+							{ 66.1, 31.4, DREAD_WASTES },
+							{ 66.4, 28.7, DREAD_WASTES },
+							{ 66.9, 29.9, DREAD_WASTES },
+							{ 67.9, 30.8, DREAD_WASTES },
+							{ 68.3, 28.9, DREAD_WASTES },
+							{ 68.8, 20.8, DREAD_WASTES },
+							{ 69.5, 29.9, DREAD_WASTES },
+							{ 69.6, 22.9, DREAD_WASTES },
+							{ 70.0, 25.8, DREAD_WASTES },
+						},
 					}),
 				},
 			}),
@@ -1667,7 +1682,22 @@ maproot(PANDARIA, DREAD_WASTES, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/6 Amber Sap
-						provider = { "i", 85664 },	-- Amber Sap
+						providers = {
+							{ "i", 85664 },	-- Amber Sap
+							{ "o", 213319 },	-- Amber Pot
+						},
+						coords = {
+							{ 10.4, 36.2, DREAD_WASTES },
+							{ 63.9, 19.6, DREAD_WASTES },
+							{ 64.3, 42.1, DREAD_WASTES },
+							{ 65.0, 32.1, DREAD_WASTES },
+							{ 65.4, 21.7, DREAD_WASTES },
+							{ 65.6, 38.2, DREAD_WASTES },
+							{ 65.7, 17.9, DREAD_WASTES },
+							{ 65.8, 34.1, DREAD_WASTES },
+							{ 65.9, 44.4, DREAD_WASTES },
+							{ 66.2, 26.9, DREAD_WASTES },
+						},
 					}),
 				},
 			}),

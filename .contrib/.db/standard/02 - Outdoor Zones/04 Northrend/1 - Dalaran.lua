@@ -2067,6 +2067,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Head of Cyanigosa
 							provider = { "i", 43823 },	-- Head of Cyanigosa
+							cr = 31134,	-- Cyanigosa
 						}),
 					},
 				}),
@@ -2131,6 +2132,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Keristrasza's Broken Heart
 							provider = { "i", 43665 },	-- Keristrasza's Broken Heart
+							cr = 26723,	-- Keristrasza
 						}),
 					},
 				}),
@@ -2195,6 +2197,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Artifact from the Nathrezim Homeworld
 							provider = { "i", 43697 },	-- Artifact from the Nathrezim Homeworld
+							cr = 26533,	-- Mal'Ganis
 						}),
 					},
 				}),
@@ -2500,7 +2503,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 					groups = {
 						objective(1, {	-- 0/1 Discover the Ghostfish mystery
-							provider = { "i", 45902 },	-- Phantom Ghostfish
+							providers = {
+								{ "i", 45902 },	-- Phantom Ghostfish
+								{ "o", 192057 },	-- Nettlefish School
+							},
 						}),
 						i(46007),	-- Bag of Fishing Treasures
 					},

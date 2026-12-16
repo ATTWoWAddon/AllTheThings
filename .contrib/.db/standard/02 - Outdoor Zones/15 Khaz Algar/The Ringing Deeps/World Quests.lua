@@ -260,7 +260,20 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 				coord = { 58.8, 24.9, THE_RINGING_DEEPS },
 				groups = {
 					objective(1, {	-- 0/12 Flickerflame Candle
-						provider = { "i", 210878 },	-- Flickerflame Candle
+						providers = {
+							{ "i", 210878 },	-- Flickerflame Candle
+							{ "o", 411755 },	-- Flickerflame Candles
+						},
+						crs = {
+							212515,	-- Flickerflame Scrabbler
+							212524,	-- Flickerflame Candlekeeper
+							212528,	-- Flickerflame Geomancer
+							212536,	-- Flickerflame Kobold
+							212542,	-- Flickerflame Overseer
+							212548,	-- Flickerflame Enforcer
+							212629,	-- Flickerflame Sticker
+							219341,	-- Flickerflame Candleflyer
+						},
 					}),
 				},
 			}),

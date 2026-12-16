@@ -254,7 +254,10 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					coord = { 37.6, 77.2, 2375 },	-- The Forgotten Vault
 				}),
 				objective(3, {	-- 0/1 Rune-Carved Ring
-					provider = { "i", 229001 },	-- Rune-Carved Ring
+					providers = {
+						{ "i", 229001 },	-- Rune-Carved Ring
+						{ "o", 466602 },	-- Dusty Metal Band
+					},
 				}),
 				objective(4, {	-- 0/1 Vault Guardian defeated
 					provider = { "n", 230313 },	-- Vault Guardian
@@ -419,13 +422,44 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			coord = { 72.1, 42.9, SIREN_ISLE },
 			groups = {
 				objective(1, {	-- 0/1 Singing Fragments
-					provider = { "i", 232860 },	-- Singing Fragments
+					providers = {
+						{ "i", 232860 },	-- Singing Fragments
+						{ "o", 499620 },	-- Runed Storm Cache
+						{ "o", 500688 },	-- Seafarer's Cache
+					},
+					coords = {
+						{ 68.3, 73.4, SIREN_ISLE },
+						{ 73.4, 52.3, SIREN_ISLE },
+					},
+					crs = {
+						233562,	-- Cursed Sailor
+						234607,	-- Cursed Sailor
+						234898,	-- Cursed Sailor
+					},
 				}),
 				objective(2, {	-- 0/1 Singing Fragments
-					provider = { "i", 232862 },	-- Singing Fragments
+					providers = {
+						{ "i", 232862 },	-- Singing Fragments
+						{ "o", 499863 },	-- Runed Storm Cache
+						{ "o", 500690 },	-- Seafarer's Cache
+					},
+					coords = {
+						{ 39.4, 20.1, SIREN_ISLE },
+						{ 46.1, 87.4, SIREN_ISLE },
+					},
+					cr = 234618,	-- Cursed Sailor
 				}),
 				objective(3, {	-- 0/1 Singing Fragments
-					provider = { "i", 232861 },	-- Singing Fragments
+					providers = {
+						{ "i", 232861 },	-- Singing Fragments
+						{ "o", 499862 },	-- Runed Storm Cache
+						{ "o", 500689 },	-- Seafarer's Cache
+					},
+					coords = {
+						{ 32.4, 69.4, SIREN_ISLE },
+						{ 33.0, 20.2, SIREN_ISLE },
+					},
+					cr = 234617,	-- Cursed Sailor
 				}),
 				-- spell(470169),	-- Thieves of the Siren
 				--
@@ -518,19 +552,42 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			coord = { 71.0, 39.6, SIREN_ISLE },
 			groups = {
 				objective(1, {	-- 0/1 Faded Journal Page
-					provider = { "i", 235543 },	-- Faded Journal Page
+					providers = {
+						{ "i", 235543 },	-- Faded Journal Page
+						{ "o", 506640 },	-- Faded Journal Page
+					},
+					coord = { 39.3, 54.0, SIREN_ISLE },
 				}),
 				objective(2, {	-- 0/1 Soggy Journal Page
-					provider = { "i", 235544 },	-- Soggy Journal Page
+					providers = {
+						{ "i", 235544 },	-- Soggy Journal Page
+						{ "o", 507867 },	-- Soggy Journal Page
+					},
+					coord = { 51.4, 75.4, SIREN_ISLE },
 				}),
 				objective(3, {	-- 0/1 Torn Journal Page
-					provider = { "i", 235546 },	-- Torn Journal Page
+					providers = {
+						{ "i", 235546 },	-- Torn Journal Page
+						{ "o", 507869 },	-- Torn Journal Page
+					},
+					coord = { 46.0, 47.5, SIREN_ISLE },
 				}),
 				objective(4, {	-- 0/1 Weathered Journal Page
-					provider = { "i", 235547 },	-- Weathered Journal Page
+					providers = {
+						{ "i", 235547 },	-- Weathered Journal Page
+						{ "o", 507870 },	-- Weathered Journal Page
+					},
+					coord = { 70.8, 59.5, SIREN_ISLE },
 				}),
 				objective(5, {	-- 0/1 Stained Journal Page
-					provider = { "i", 235545 },	-- Stained Journal Page
+					providers = {
+						{ "i", 235545 },	-- Stained Journal Page
+						{ "o", 507868 },	-- Stained Journal Page
+					},
+					coords = {
+						{ 55.9, 14.4, SIREN_ISLE },
+						{ 56.1, 13.3, SIREN_ISLE },
+					},
 				}),
 				-- o(499443, {	-- Faded Journal Page
 				-- 	i(232651),	-- Faded Journal Page (QI!)
@@ -639,7 +696,11 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					coord = { 68.2, 44.8, SIREN_ISLE },
 				}),
 				objective(2, {	-- 0/1 Well Loved Squeaky Toy
-					provider = { "i", 233027 },	-- Well Loved Squeaky Toy
+					providers = {
+						{ "i", 233027 },	-- Well Loved Squeaky Toy
+						{ "o", 500697 },	-- Well Loved Squeaky Toy
+					},
+					coord = { 39.3, 54.0, SIREN_ISLE },
 				}),
 				i(233056),	-- Marmaduke (PET!)
 			},

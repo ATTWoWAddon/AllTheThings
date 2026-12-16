@@ -1537,6 +1537,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 							objective(1, {	-- 0/1 Head of Fleet Master Seahorn
 								questID = 26629,	-- Seeing Where Your Loyalties Lie
 								provider = { "i", 59146 },	-- Head of Fleet Master Seahorn
+								cr = 2487,	-- Fleet Master Seahorn <Blackwater Raiders>
 							}),
 						},
 					}),

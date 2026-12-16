@@ -371,10 +371,18 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				classes = { EVOKER },
 				groups = {
 					objective(4, {	-- 0/1 Shattered Horn Signet
-						provider = { "i", 204830 },	-- Shattered Horn Signet
+						providers = {
+							{ "i", 204830 },	-- Shattered Horn Signet
+							{ "o", 398086 },	-- Shattered Horn Signet
+						},
+						coord = { 28.3, 33.3, VALDRAKKEN },
 					}),
 					objective(5, {	-- 0/1 Torn Journal Entry
-						provider = { "i", 204824 },	-- Torn Journal Entry
+						providers = {
+							{ "i", 204824 },	-- Torn Journal Entry
+							{ "o", 398085 },	-- Scrap of Paper
+						},
+						coord = { 27.3, 33.5, VALDRAKKEN },
 					}),
 					i(205252),	-- Momento of Rekindled Bonds
 				},
@@ -592,7 +600,14 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Headteacher's Ledger
-						provider = { "i", 193405 },	-- Headteacher's Ledger
+						providers = {
+							{ "i", 193405 },	-- Headteacher's Ledger
+							{ "o", 381967 },	-- Challenger's Cache
+						},
+						crs = {
+							189670,	-- Headmaster
+							190609,	-- Echo of Doragosa
+						},
 					}),
 				},
 			}),
@@ -602,7 +617,11 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Decatriarch's Fetish
-						provider = { "i", 193402 },	-- Decatriarch's Fetish
+						providers = {
+							{ "i", 193402 },	-- Decatriarch's Fetish
+							{ "o", 380834 },	-- Decay Tainted Chest
+						},
+						cr = 186121,	-- Decatriarch Wratheye
 					}),
 				},
 			}),
@@ -613,6 +632,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				groups = {
 					objective(1, {	-- 0/1 Core of Aqueous Corruption
 						provider = { "i", 193404 },	-- Core of Aqueous Corruption
+						cr = 189729,	-- Primal Tsunami
 					}),
 				},
 			}),
@@ -622,7 +642,14 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Hourglass of Shifting Sands
-						provider = { "i", 193395 },	-- Hourglass of Shifting Sands
+						providers = {
+							{ "i", 193395 },	-- Hourglass of Shifting Sands
+							{ "o", 377461 },	-- Time-Warped Treasure
+						},
+						crs = {
+							184125,	-- Chrono-Lord Deios
+							191220,	-- Chrono-Lord Deios
+						},
 					}),
 				},
 			}),
@@ -643,7 +670,11 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Crystalline Focus
-						provider = { "i", 193403 },	-- Crystalline Focus
+						providers = {
+							{ "i", 193403 },	-- Crystalline Focus
+							{ "o", 381946 },	-- Challenger's Cache
+						},
+						cr = 186738,	-- Umbrelskul
 					}),
 				},
 			}),
@@ -664,7 +695,15 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Kyrakka's Fangs
-						provider = { "i", 193397 },	-- Kyrakka's Fangs
+						providers = {
+							{ "i", 193397 },	-- Kyrakka's Fangs
+							{ "o", 381955 },	-- Challenger's Cache
+						},
+						crs = {
+							190484,	-- Kyrakka
+							193435,	-- Kyrakka
+							199790,	-- Kyrakka
+						},
 					}),
 				},
 			}),
@@ -674,7 +713,14 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Dreamwisp of Entangled Memories
-						provider = { "i", 193417 },	-- Dreamwisp of Entangled Memories
+						providers = {
+							{ "i", 193417 },	-- Dreamwisp of Entangled Memories
+							{ "o", 381967 },	-- Challenger's Cache
+						},
+						crs = {
+							189670,	-- Headmaster
+							190609,	-- Echo of Doragosa
+						},
 					}),
 				},
 			}),
@@ -690,6 +736,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				groups = {
 					objective(1, {	-- 0/1 Holographic Distributor
 						provider = { "i", 193416 },	-- Holographic Distributor
+						cr = 189729,	-- Primal Tsunami
 					}),
 				},
 			}),
@@ -699,7 +746,14 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Time-Lost Curio
-						provider = { "i", 193409 },	-- Time-Lost Curio
+						providers = {
+							{ "i", 193409 },	-- Time-Lost Curio
+							{ "o", 377461 },	-- Time-Warped Treasure
+						},
+						crs = {
+							184125,	-- Chrono-Lord Deios
+							191220,	-- Chrono-Lord Deios
+						},
 					}),
 				},
 			}),
@@ -714,7 +768,15 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Primal-Infused Dragon Egg
-						provider = { "i", 193412 },	-- Primal-Infused Dragon Egg
+						providers = {
+							{ "i", 193412 },	-- Primal-Infused Dragon Egg
+							{ "o", 381955 },	-- Challenger's Cache
+						},
+						crs = {
+							190484,	-- Kyrakka
+							193435,	-- Kyrakka
+							199790,	-- Kyrakka
+						},
 					}),
 				},
 			}),
@@ -724,7 +786,11 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Sindragosa's Records
-						provider = { "i", 193415 },	-- Sindragosa's Records
+						providers = {
+							{ "i", 193415 },	-- Sindragosa's Records
+							{ "o", 381946 },	-- Challenger's Cache
+						},
+						cr = 186738,	-- Umbrelskul
 					}),
 				},
 			}),

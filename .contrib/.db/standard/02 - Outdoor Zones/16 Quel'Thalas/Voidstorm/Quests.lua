@@ -405,6 +405,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 					groups = {
 						objective(1, {	-- 0/8 Fragmented Keystone
 							provider = { "i", 237895 },	-- Fragmented Keystone
+							crs = {
+								236924,	-- Stasis Channeler
+								236926,	-- Collapsing Voidcaller
+								236927,	-- Entropy Orbiter
+								239611,	-- Assimilated Netherdrifter
+								239923,	-- Assimilated Ultradon
+								241133,	-- Lightbreaker
+							},
 						}),
 						objective(2, {	-- 0/1 Master's Override
 							provider = { "i", 242254 },	-- Master's Override
@@ -924,6 +932,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 					groups = {
 						objective(1, {	-- 0/16 Predator Blood
 							provider = { "i", 243350 },	-- Predator Blood
+							crs = {
+								244617,	-- Shredclaw Packhunter
+								244618,	-- Hunting Netherwasp
+								244624,	-- Ultradon Tyrant
+								245037,	-- Netherflit
+								245041,	-- Netherflit
+								245044,	-- Nightbrood
+							},
 						}),
 					},
 				}),
@@ -1124,6 +1140,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 					groups = {
 						objective(1, {	-- 0/6 Specialized Liver
 							provider = { "i", 251905 },	-- Specialized Liver
+							crs = {
+								248025,	-- Kilivore Hunter
+								248038,	-- Ambush Consumptor
+								253165,	-- Steeljaw Trigore
+								255545,	-- Steeljaw Trigore
+								255547,	-- Ambush Consumptor
+								255554,	-- Gloam-Wing Harrower
+							},
 						}),
 					},
 				}),
@@ -1770,6 +1794,13 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 					groups = {
 						objective(1, {	-- 0/8 Interrogated Data
 							provider = { "i", 244146 },	-- Interrogated Data
+							crs = {
+								239422,	-- Overcroft Militant
+								239438,	-- Overcroft Skypiercer
+								239440,	-- Overcroft Ascendant
+								239441,	-- Overcroft Technician
+								244836,	-- Overcroft Inquisitor
+							},
 						}),
 					},
 				}),
@@ -2257,6 +2288,13 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 					groups = {
 						objective(1, {	-- 0/10 Void-Infused Morsel
 							provider = { "i", 246372 },	-- Void-Infused Morsel
+							crs = {
+								247444,	-- Infused Klaxid
+								247445,	-- Drifting Stormray
+								247490,	-- Mature Consumptor
+								247491,	-- Larval Consumptor
+								248220,	-- Fledgling Klaxid
+							},
 						}),
 						objective(2, {	-- 0/6 Glaring Glowcap
 							providers = {
@@ -2487,7 +2525,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 			races = ALLIANCE_ONLY,
 			groups = {
 				objective(1, {	-- 0/1 Golden Vidious Card
-					provider = { "i", 264188 },	-- Golden Vidious Card
+					providers = {
+						{ "i", 264188 },	-- Golden Vidious Card
+						{ "o", 433370 },	-- War Supply Chest
+					},
 				}),
 			},
 		}),
@@ -2497,7 +2538,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 			races = HORDE_ONLY,
 			groups = {
 				objective(1, {	-- 0/1 Golden Ziadan Card
-					provider = { "i", 264189 },	-- Golden Ziadan Card
+					providers = {
+						{ "i", 264189 },	-- Golden Ziadan Card
+						{ "o", 433369 },	-- War Supply Chest
+					},
 				}),
 			},
 		}),

@@ -214,6 +214,7 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					groups = {
 						objective(1, {	-- 0/1 Narain's Scrying Goggles
 							provider = { "i", 20951 },	-- Narain's Scrying Goggles
+							cr = 11658,	-- Molten Giant
 						}),
 					},
 				}),

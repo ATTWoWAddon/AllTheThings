@@ -1457,7 +1457,11 @@ maproot(DRAENOR, GORGROND, {
 							coord = { 49.2, 44.8, GORGROND },
 						}),
 						objective(2, {	-- 0/1 Heart of the Magnaron
-							provider = { "i", 112680 },	-- Heart of the Magnaron
+							providers = {
+								{ "i", 112680 },	-- Heart of the Magnaron
+								{ "o", 231775 },	-- Heart of the Magnaron
+							},
+							coord = { 49.7, 43.9, GORGROND },
 						}),
 						i(112588),	-- Foundry-Fired Plate Chestplate
 						i(112590),	-- Overgrowth Cutter Vest
@@ -1622,7 +1626,17 @@ maproot(DRAENOR, GORGROND, {
 							provider = { "n", 81213 },	-- Corporal Thukmar
 						}),
 						objective(2, {	-- 0/1 Thukmar's Intel
-							provider = { "i", 113629 },	-- Thukmar's Intel
+							providers = {
+								{ "i", 113629 },	-- Thukmar's Intel
+								{ "o", 233594 },	-- Thukmar's Research
+							},
+							coords = {
+								{ 42.4, 47.7, GORGROND },
+								{ 44.0, 85.9, GORGROND },
+								{ 44.5, 87.8, GORGROND },
+								{ 45.6, 85.0, GORGROND },
+								{ 46.1, 86.4, GORGROND },
+							},
 						}),
 					},
 				}),
@@ -1980,7 +1994,11 @@ maproot(DRAENOR, GORGROND, {
 							coord = { 45.8, 50.4, GORGROND },
 						}),
 						objective(5, {	-- 0/1 Grom'kar Dispatch
-							provider = { "i", 114963 },	-- Grom'kar Dispatch
+							providers = {
+								{ "i", 114963 },	-- Grom'kar Dispatch
+								{ "o", 234065 },	-- Grom'kar Messenger Corpse
+							},
+							coord = { 43.2, 42.3, GORGROND },
 						}),
 					},
 				}),
@@ -2002,7 +2020,11 @@ maproot(DRAENOR, GORGROND, {
 							coord = { 45.8, 50.4, GORGROND },
 						}),
 						objective(5, {	-- 0/1 Grom'kar Dispatch
-							provider = { "i", 114963 },	-- Grom'kar Dispatch
+							providers = {
+								{ "i", 114963 },	-- Grom'kar Dispatch
+								{ "o", 234065 },	-- Grom'kar Messenger Corpse
+							},
+							coord = { 43.2, 42.3, GORGROND },
 						}),
 					},
 				}),
@@ -2967,7 +2989,16 @@ maproot(DRAENOR, GORGROND, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Glowing Mushroom
-						provider = { "i", 112672 },	-- Glowing Mushroom
+						providers = {
+							{ "i", 112672 },	-- Glowing Mushroom
+							{ "o", 231769 },	-- Glowing Mushroom
+						},
+						coords = {
+							{ 56.2, 59.9, GORGROND },
+							{ 57.1, 58.9, GORGROND },
+							{ 57.2, 60.1, GORGROND },
+							{ 57.3, 61.7, GORGROND },
+						},
 					}),
 				},
 			}),
@@ -3191,6 +3222,7 @@ maproot(DRAENOR, GORGROND, {
 				groups = {
 					objective(1, {	-- 0/5 Laughing Skull Mask
 						provider = { "i", 107338 },	-- Laughing Skull Mask
+						cr = 75164,	-- Dead Laughing Skull
 					}),
 					i(112609),	-- Foundry-Fired Plate Shoulders
 					i(112608),	-- Overgrowth Cutter Spaulders

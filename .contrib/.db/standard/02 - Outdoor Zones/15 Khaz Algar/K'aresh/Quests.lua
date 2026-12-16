@@ -1458,7 +1458,10 @@ maproot(KHAZ_ALGAR, KARESH, {
 						coord = { 49.0, 57.2, KARESH },
 						groups = {
 							objective(1, {	-- 0/10 Honey Bees tranquilized and tagged
-								provider = { "i", 230210 },	-- Tranquilizing Dart
+								providers = {
+									{ "i", 230210 },	-- Tranquilizing Dart
+									{ "o", 475164 },	-- Ve'nari's Package
+								},
 							}),
 							i(230210),	-- Tranquilizing Dart (PQI!)
 						},
@@ -1835,6 +1838,13 @@ maproot(KHAZ_ALGAR, KARESH, {
 						groups = {
 							objective(1, {	-- 0/8 Creature Bones
 								provider = { "i", 233016 },	-- Creature Bones
+								crs = {
+									230359,	-- Gritshell Krolusk
+									230365,	-- Sand Swooper
+									230598,	-- Sandbank Hopper
+									231981,	-- Maw of the Sands
+									234858,	-- Sand Strider
+								},
 							}),
 							objective(2, {	-- 0/1 Pile of Bones placed
 								provider = { "o", 502399 },	-- Pile of Bones
@@ -3002,7 +3012,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 								coord = { 79.8, 32.4, KARESH },
 							}),
 							objective(3, {	-- 0/1 Void Shield
-								provider = { "i", 237021 },	-- Void Shield
+								providers = {
+									{ "i", 237021 },	-- Void Shield
+									{ "o", 517446 },	-- Void Shield
+								},
+								coord = { 79.9, 32.4, KARESH },
 							}),
 						},
 					}),
@@ -3937,6 +3951,15 @@ maproot(KHAZ_ALGAR, KARESH, {
 					groups = {
 						objective(1, {	-- 0/24 Etched Fragment
 							provider = { "i", 245740 },	-- Etched Fragment
+							crs = {
+								244095,	-- Failed Aspirant
+								244099,	-- Prowling Voidstalker
+								244101,	-- Shadowguard Phasecutter
+								244111,	-- Shadowguard Void Adept
+								244137,	-- Shadowguard Arcanotech
+								244138,	-- Shadeye Observer
+								244140,	-- Shadowguard Steelsoul
+							},
 						}),
 						--
 						i(239564),	-- Arcane Runed Sigil (QI!) (Reward, required for the Warrant)

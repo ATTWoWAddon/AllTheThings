@@ -37,10 +37,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 							provider = { "i", 277992 },	-- Crab Trap Pieces
 						}),
 						objective(2, {	-- 0/8 Undamaged Trap Needle
-							provider = { "i", 274579 },	-- Undamaged Trap Needle
+							providers = {
+								{ "i", 274579 },	-- Undamaged Trap Needle
+								{ "o", 621899 },	-- Shattered Crab Trap
+							},
 						}),
 						objective(3, {	-- 0/8 Untouched Crab Lure
-							provider = { "i", 277848 },	-- Untouched Crab Lure
+							providers = {
+								{ "i", 277848 },	-- Untouched Crab Lure
+								{ "o", 621899 },	-- Shattered Crab Trap
+							},
 						}),
 						i(277847),	-- Unbroken Trap Hinge (QI!)
 						--
@@ -68,6 +74,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 					q(94803, {	-- Going for the Crown
 						objective(1, {	-- 0/7 Vibrant Crownfeather
 							provider = { "i", 277920 },	-- Vibrant Crownfeather
+							crs = {
+								256771,	-- Scaleskin Coilguard
+								256772,	-- Scaleskin Serpent-Seer
+								256773,	-- Devouring Writhe
+								256774,	-- Scaleskin Warden
+								256776,	-- Scaleskin Acolyte
+								256792,	-- Scaleskin Harrier
+							},
 						}),
 					}),
 					q(94798),	-- Ssak'mozek's Desire
@@ -118,18 +132,23 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 						groups = {
 							objective(1, {	-- 0/1 Mutagenitor's Feather
 								provider = { "i", 279475 },	-- Mutagenitor's Feather
+								cr = 255088,	-- Looming Mutagenitor
 							}),
 							objective(2, {	-- 0/1 Vassti's Claw
 								provider = { "i", 279476 },	-- Vassti's Claw
+								cr = 257863,	-- Vassti, the Exalted Broodmother
 							}),
 							objective(3, {	-- 0/1 Ss'akrithos's Forked Tongue
 								provider = { "i", 279477 },	-- Ss'akrithos's Forked Tongue
+								cr = 258254,	-- Ss'akrithos
 							}),
 							objective(4, {	-- 0/1 Ori'kassi's Barbed Tail
 								provider = { "i", 279478 },	-- Ori'kassi's Barbed Tail
+								cr = 255927,	-- Venom Lancer Ori'kassi
 							}),
 							objective(5, {	-- 0/1 Leviathan's Eye
 								provider = { "i", 279479 },	-- Leviathan's Eye
+								cr = 255087,	-- Malformed Leviathan
 							}),
 						},
 					}),

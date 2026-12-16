@@ -1281,6 +1281,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Black Stalker Egg
 							provider = { "i", 33826 },	-- Black Stalker Egg
+							cr = 17882,	-- The Black Stalker
 						}),
 					},
 				}),
@@ -1293,6 +1294,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Warp Splinter Clipping
 							provider = { "i", 33859 },	-- Warp Splinter Clipping
+							cr = 17977,	-- Warp Splinter
 						}),
 					},
 				}),
@@ -1305,6 +1307,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Aeonus' Hourglass
 							provider = { "i", 33858 },	-- Aeonus' Hourglass
+							cr = 17881,	-- Aeonus
 						}),
 					},
 				}),
@@ -1330,6 +1333,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Bladefist's Seal
 							provider = { "i", 33815 },	-- Bladefist's Seal
+							cr = 16808,	-- Warchief Kargath Bladefist
 						}),
 					},
 				}),
@@ -1355,6 +1359,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Keli'dan's Feathered Stave
 							provider = { "i", 33814 },	-- Keli'dan's Feathered Stave
+							cr = 17377,	-- Keli'dan the Breaker
 						}),
 					},
 				}),
@@ -1380,6 +1385,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Murmur's Whisper
 							provider = { "i", 33840 },	-- Murmur's Whisper
+							cr = 18708,	-- Murmur
 						}),
 					},
 				}),
@@ -1392,6 +1398,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Nazan's Riding Crop
 							provider = { "i", 33833 },	-- Nazan's Riding Crop
+							cr = 17307,	-- Vazruden the Herald
 						}),
 					},
 				}),
@@ -1404,6 +1411,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Pathaleon's Projector
 							provider = { "i", 33860 },	-- Pathaleon's Projector
+							cr = 19220,	-- Pathaleon the Calculator
 						}),
 					},
 				}),
@@ -1429,6 +1437,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Shaffar's Wondrous Amulet
 							provider = { "i", 33835 },	-- Shaffar's Wondrous Amulet
+							cr = 18344,	-- Nexus-Prince Shaffar
 						}),
 					},
 				}),
@@ -1493,6 +1502,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Epoch Hunter's Head
 							provider = { "i", 33847 },	-- Epoch Hunter's Head
+							cr = 18096,	-- Epoch Hunter
 						}),
 					},
 				}),
@@ -1505,6 +1515,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 The Exarch's Soul Gem
 							provider = { "i", 33836 },	-- The Exarch's Soul Gem
+							cr = 18373,	-- Exarch Maladaar
 						}),
 					},
 				}),
@@ -1517,6 +1528,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 The Headfeathers of Ikiss
 							provider = { "i", 33834 },	-- The Headfeathers of Ikiss
+							cr = 18473,	-- Talon King Ikiss
 						}),
 					},
 				}),
@@ -1529,6 +1541,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 The Heart of Quagmirran
 							provider = { "i", 33821 },	-- The Heart of Quagmirran
+							cr = 17942,	-- Quagmirran
 						}),
 					},
 				}),
@@ -1541,6 +1554,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 The Scroll of Skyriss
 							provider = { "i", 33861 },	-- The Scroll of Skyriss
+							cr = 20912,	-- Harbinger Skyriss
 						}),
 					},
 				}),
@@ -1553,6 +1567,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 The Signet Ring of Prince Kael'thas
 							provider = { "i", 34160 },	-- The Signet Ring of Prince Kael'thas
+							cr = 24664,	-- Kael'thas Sunstrider
 						}),
 					},
 				})),
@@ -1565,6 +1580,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 The Warlord's Treatise
 							provider = { "i", 33827 },	-- The Warlord's Treatise
+							cr = 17798,	-- Warlord Kalithresh
 						}),
 					},
 				}),

@@ -737,7 +737,23 @@ maproot(KALIMDOR, DESOLACE, {
 						provider = { "i", 49104 },	-- Ancient Engravings of Neptulon
 					}),
 					objective(2, {	-- 0/4 Ancient Tablet Fragment
-						provider = { "i", 49102 },	-- Ancient Tablet Fragment
+						providers = {
+							{ "i", 49102 },	-- Ancient Tablet Fragment
+							{ "o", 195659 },	-- Ancient Tablet Fragment
+							{ "o", 195656 },	-- Ancient Tablet Fragment
+						},
+						coords = {
+							{ 29.2, 13.3, DESOLACE },
+							{ 29.6, 15.4, DESOLACE },
+							{ 33.1, 11.1, DESOLACE },
+							{ 33.7, 9.1, DESOLACE },
+							{ 34.8, 12.2, DESOLACE },
+							{ 35.4, 16.0, DESOLACE },
+							{ 36.2, 12.5, DESOLACE },
+							{ 36.4, 23.4, DESOLACE },
+							{ 36.6, 15.4, DESOLACE },
+							{ 37.4, 13.9, DESOLACE },
+						},
 					}),
 				},
 			}),
@@ -2340,7 +2356,10 @@ maproot(KALIMDOR, DESOLACE, {
 				timeline = { ADDED_4_0_3 },
 				groups = {
 					objective(2, {	-- 0/6 Defiled Relic
-						provider = { "i", 49194 },	-- Defiled Relic
+						providers = {
+							{ "i", 49194 },	-- Defiled Relic
+							{ "o", 196395 },	-- Defiled Relic
+						},
 					}),
 				},
 			}),

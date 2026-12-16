@@ -128,7 +128,11 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						coord = { 52.2, 80.6, THALDRASZUS },
 						groups = {
 							objective(1, {	-- 0/1 Seashellamayne the Shattered
-								provider = { "i", 208100 },	-- Seashellamayne the Shattered
+								providers = {
+									{ "i", 208100 },	-- Seashellamayne the Shattered
+									{ "o", 406369 },	-- Seashellamayne
+								},
+								coord = { 52.2, 81.6, THALDRASZUS },
 							}),
 						}
 					}),
@@ -173,7 +177,15 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						coord = { 53.8, 87.7, THALDRASZUS },
 						groups = {
 							objective(1, {	-- 0/8 Time Grime
-								provider = { "i", 204263 },	-- Time Grime
+								providers = {
+									{ "i", 204263 },	-- Time Grime
+									{ "o", 401293 },	-- Time Grime Pile
+								},
+								coords = {
+									{ 53.3, 85.6, THALDRASZUS },
+									{ 54.0, 86.9, THALDRASZUS },
+									{ 54.3, 88.7, THALDRASZUS },
+								},
 							}),
 						},
 					}),
@@ -231,7 +243,10 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						coord = { 52.1, 81.6, THALDRASZUS },
 						groups = {
 							objective(1, {	-- 0/1 Red Dragon Egg
-								provider = { "i", 206394 },	-- Red Dragon Egg
+								providers = {
+									{ "i", 206394 },	-- Red Dragon Egg
+									{ "o", 403652 },	-- Red Dragon Egg
+								},
 							}),
 							objective(3, {	-- 0/1 Place the Red Dragon Egg
 								provider = { "o", 403651 },	-- Place the Red Dragon Egg
@@ -359,7 +374,11 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						coord = { 52.1, 81.6, THALDRASZUS },
 						groups = {
 							objective(1, {	-- 0/1 Time-Displaced Toy
-								provider = { "i", 206161 },	-- Time-Displaced Toy
+								providers = {
+									{ "i", 206161 },	-- Time-Displaced Toy
+									{ "o", 403081 },	-- Time-Displaced Toy
+								},
+								coord = { 54.2, 75.5, THALDRASZUS },
 							}),
 							objective(2, {	-- 0/1 Time-Displaced Toy returned
 								provider = { "o", 403508 },	-- Cat Toy

@@ -1015,6 +1015,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "鮮豔的羽毛",
 		},
 	},
+[568246] = {
+		readable = "Eversong Pyrepetal",
+		text = {
+			en = "Eversong Pyrepetal",
+		},
+	},
 [568254] = {
 		readable = "Scattered Supplies",
 		model = 6005278,
@@ -1095,6 +1101,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Цветущий могильноцвет",
 			cn = "绽放的墓生花",
 			tw = "綻放墓花",
+		},
+	},
+[568333] = {
+		readable = "Fragrant Bloodthistle",
+		text = {
+			en = "Fragrant Bloodthistle",
 		},
 	},
 [568405] = {

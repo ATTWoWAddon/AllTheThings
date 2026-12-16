@@ -1541,7 +1541,22 @@ maproot(KALIMDOR, ULDUM, {
 						cr = 46993,	-- Schnottz Air Officer
 					}),
 					objective(3, {	-- 0/10 Titan Device Component
-						provider = { "i", 62610 },	-- Titan Device Component
+						providers = {
+							{ "i", 62610 },	-- Titan Device Component
+							{ "o", 206531 },	-- Obelisk of the Sun Coffer
+						},
+						coords = {
+							{ 42.9, 56.3, ULDUM },
+							{ 42.9, 59.0, ULDUM },
+							{ 43.1, 57.5, ULDUM },
+							{ 43.4, 55.3, ULDUM },
+							{ 43.4, 61.4, ULDUM },
+							{ 44.2, 58.1, ULDUM },
+							{ 45.4, 55.1, ULDUM },
+							{ 45.8, 59.4, ULDUM },
+							{ 46.4, 57.7, ULDUM },
+							{ 47.2, 58.9, ULDUM },
+						},
 					}),
 				},
 			}),

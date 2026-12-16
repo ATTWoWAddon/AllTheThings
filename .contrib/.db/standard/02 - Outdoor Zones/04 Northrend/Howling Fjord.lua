@@ -912,7 +912,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "i", 34120 },	-- Fjord Hawk
 						}),
 						objective(2, {	-- 0/10 Fjord Grub
-							provider = { "i", 34102 },	-- Fjord Grub
+							providers = {
+								{ "i", 34102 },	-- Fjord Grub
+								{ "o", 186938 },	-- Loose Rock
+							},
+							coords = {
+								{ 64.9, 68.1, HOWLING_FJORD },
+								{ 65.1, 66.4, HOWLING_FJORD },
+								{ 65.2, 69.8, HOWLING_FJORD },
+								{ 65.8, 71.5, HOWLING_FJORD },
+								{ 66.1, 66.1, HOWLING_FJORD },
+								{ 66.3, 67.9, HOWLING_FJORD },
+								{ 66.3, 70.0, HOWLING_FJORD },
+								{ 67.3, 70.2, HOWLING_FJORD },
+								{ 67.3, 73.6, HOWLING_FJORD },
+								{ 67.4, 65.0, HOWLING_FJORD },
+							},
 						}),
 					},
 				}),
@@ -1699,9 +1714,25 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(2, {	-- 0/1 Gjalerbron Cage Key
 							provider = { "i", 33284 },	-- Gjalerbron Cage Key
+							crs = {
+								23989,	-- Gjalerbron Sleep-Watcher
+								23990,	-- Gjalerbron Rune-Caster
+								23991,	-- Gjalerbron Warrior
+								23992,	-- Putrid Wight
+								23993,	-- Sepulchral Overseer
+								24018,	-- Necro Overlord Mezhen
+							},
 						}),
 						objective(3, {	-- 0/1 Large Gjalerbron Cage Key
 							provider = { "i", 33290 },	-- Large Gjalerbron Cage Key
+							crs = {
+								23989,	-- Gjalerbron Sleep-Watcher
+								23990,	-- Gjalerbron Rune-Caster
+								23991,	-- Gjalerbron Warrior
+								23992,	-- Putrid Wight
+								23993,	-- Sepulchral Overseer
+								24018,	-- Necro Overlord Mezhen
+							},
 						}),
 					},
 				}),
@@ -1717,9 +1748,25 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(2, {	-- 0/1 Gjalerbron Cage Key
 							provider = { "i", 33284 },	-- Gjalerbron Cage Key
+							crs = {
+								23989,	-- Gjalerbron Sleep-Watcher
+								23990,	-- Gjalerbron Rune-Caster
+								23991,	-- Gjalerbron Warrior
+								23992,	-- Putrid Wight
+								23993,	-- Sepulchral Overseer
+								24018,	-- Necro Overlord Mezhen
+							},
 						}),
 						objective(3, {	-- 0/1 Large Gjalerbron Cage Key
 							provider = { "i", 33290 },	-- Large Gjalerbron Cage Key
+							crs = {
+								23989,	-- Gjalerbron Sleep-Watcher
+								23990,	-- Gjalerbron Rune-Caster
+								23991,	-- Gjalerbron Warrior
+								23992,	-- Putrid Wight
+								23993,	-- Sepulchral Overseer
+								24018,	-- Necro Overlord Mezhen
+							},
 						}),
 					},
 				}),
@@ -1840,6 +1887,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(2, {	-- 0/3 Dragonflayer Cage Key
 							provider = { "i", 33308 },	-- Dragonflayer Cage Key
+							crs = {
+								23651,	-- Dragonflayer Tribesman
+								23658,	-- Dragonflayer Death Weaver
+								23660,	-- Dragonflayer Thane
+								24475,	-- Bloodthirsty Worg
+								24635,	-- Dragonflayer Harpooner
+							},
 						}),
 					},
 				}),
@@ -2330,6 +2384,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(2, {	-- 0/1 Book of Runes - Chapter 1
 							provider = { "i", 33778 },	-- Book of Runes - Chapter 1
+							crs = {
+								23796,	-- Iron Rune Binder
+								24030,	-- Iron Rune Stonecaller
+								24212,	-- Iron Rune Guardian
+								24316,	-- Iron Rune Sentinel
+							},
 						}),
 						objective(3, {	-- 0/1 Book of Runes - Chapter 2
 							provider = { "i", 33779 },	-- Book of Runes - Chapter 2
@@ -2357,6 +2417,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(2, {	-- 0/1 Book of Runes - Chapter 1
 							provider = { "i", 33778 },	-- Book of Runes - Chapter 1
+							crs = {
+								23796,	-- Iron Rune Binder
+								24030,	-- Iron Rune Stonecaller
+								24212,	-- Iron Rune Guardian
+								24316,	-- Iron Rune Sentinel
+							},
 						}),
 						objective(3, {	-- 0/1 Book of Runes - Chapter 2
 							provider = { "i", 33779 },	-- Book of Runes - Chapter 2
@@ -2735,7 +2801,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "i", 34112 },	-- Fjord Turkey
 						}),
 						objective(2, {	-- 0/5 Fjord Grub
-							provider = { "i", 34102 },	-- Fjord Grub
+							providers = {
+								{ "i", 34102 },	-- Fjord Grub
+								{ "o", 186938 },	-- Loose Rock
+							},
+							coords = {
+								{ 64.9, 68.1, HOWLING_FJORD },
+								{ 65.1, 66.4, HOWLING_FJORD },
+								{ 65.2, 69.8, HOWLING_FJORD },
+								{ 65.8, 71.5, HOWLING_FJORD },
+								{ 66.1, 66.1, HOWLING_FJORD },
+								{ 66.3, 67.9, HOWLING_FJORD },
+								{ 66.3, 70.0, HOWLING_FJORD },
+								{ 67.3, 70.2, HOWLING_FJORD },
+								{ 67.3, 73.6, HOWLING_FJORD },
+								{ 67.4, 65.0, HOWLING_FJORD },
+							},
 						}),
 					},
 				}),
@@ -3013,7 +3094,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(1, {	-- 0/1 Fjord Grub
-							provider = { "i", 34102 },	-- Fjord Grub
+							providers = {
+								{ "i", 34102 },	-- Fjord Grub
+								{ "o", 186938 },	-- Loose Rock
+							},
+							coords = {
+								{ 64.9, 68.1, HOWLING_FJORD },
+								{ 65.1, 66.4, HOWLING_FJORD },
+								{ 65.2, 69.8, HOWLING_FJORD },
+								{ 65.8, 71.5, HOWLING_FJORD },
+								{ 66.1, 66.1, HOWLING_FJORD },
+								{ 66.3, 67.9, HOWLING_FJORD },
+								{ 66.3, 70.0, HOWLING_FJORD },
+								{ 67.3, 70.2, HOWLING_FJORD },
+								{ 67.3, 73.6, HOWLING_FJORD },
+								{ 67.4, 65.0, HOWLING_FJORD },
+							},
 						}),
 					},
 				}),

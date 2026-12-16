@@ -179,7 +179,11 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					coord = { 29.2, 52.8, THE_FORBIDDEN_REACH },
 					groups = {
 						objective(1, {	-- 0/1 Odd Device
-							provider = { "i", 203656 },	-- Odd Device
+							providers = {
+								{ "i", 203656 },	-- Odd Device
+								{ "o", 386491 },	-- Odd Device
+							},
+							coord = { 28.9, 56.8, THE_FORBIDDEN_REACH },
 						}),
 						i(203656),	-- Odd Device
 					},
@@ -201,7 +205,11 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					isWeekly = true,
 					groups = {
 						objective(2, {	-- 0/1 Sealed Letter to Neltharion
-							provider = { "i", 203381 },	-- Sealed Letter to Neltharion
+							providers = {
+								{ "i", 203381 },	-- Sealed Letter to Neltharion
+								{ "o", 387503 },	-- Sealed Letter To Neltharion
+							},
+							coord = { 29.9, 54.2, THE_FORBIDDEN_REACH },
 						}),
 						i(203381),	-- Sealed Letter to Neltharion
 					},
@@ -213,7 +221,19 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					isWeekly = true,
 					groups = {
 						objective(2, {	-- 0/10 Neltharion-Signed Notes
-							provider = { "i", 204305 },	-- Neltharion-Signed Notes
+							providers = {
+								{ "i", 204305 },	-- Neltharion-Signed Notes
+								{ "o", 388891 },	-- Neltharion Signed Notes
+							},
+							coords = {
+								{ 28.1, 56.9, THE_FORBIDDEN_REACH },
+								{ 28.4, 55.1, THE_FORBIDDEN_REACH },
+								{ 29.3, 58.0, THE_FORBIDDEN_REACH },
+								{ 29.5, 55.2, THE_FORBIDDEN_REACH },
+								{ 29.7, 56.2, THE_FORBIDDEN_REACH },
+								{ 30.5, 57.5, THE_FORBIDDEN_REACH },
+								{ 31.0, 55.9, THE_FORBIDDEN_REACH },
+							},
 						}),
 						i(204305),	-- Neltharion-Signed Notes
 					},
@@ -225,7 +245,17 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					isWeekly = true,
 					groups = {
 						objective(2, {	-- 0/3 Random Scribblings
-							provider = { "i", 204306 },	-- Random Scribblings
+							providers = {
+								{ "i", 204306 },	-- Random Scribblings
+								{ "o", 388895 },	-- Random Scribblings
+							},
+							coords = {
+								{ 28.8, 54.5, THE_FORBIDDEN_REACH },
+								{ 29.1, 58.2, THE_FORBIDDEN_REACH },
+								{ 30.4, 54.5, THE_FORBIDDEN_REACH },
+								{ 30.4, 58.0, THE_FORBIDDEN_REACH },
+								{ 31.0, 56.8, THE_FORBIDDEN_REACH },
+							},
 						}),
 						i(204305),	-- Neltharion-Signed Notes
 					},
@@ -288,7 +318,10 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					isWeekly = true,
 					groups = {
 						objective(1, {	-- 0/15 Recipe Pages
-							provider = { "i", 202294 },	-- Recipe Pages
+							providers = {
+								{ "i", 202294 },	-- Recipe Pages
+								{ "o", 385743 },	-- Recipe Pages
+							},
 						}),
 						i(202294),	-- Recipe Pages
 						-- Still available from Quest, but since 10.2 its also buyable from a vendor
@@ -304,16 +337,35 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					isWeekly = true,
 					groups = {
 						objective(1, {	-- 0/1 Primordial Storm Core
-							provider = { "i", 204210 },	-- Primordial Storm Core
+							providers = {
+								{ "i", 204210 },	-- Primordial Storm Core
+								{ "o", 388519 },	-- Primordial Storm Core
+							},
+							coords = {
+								{ 29.1, 58.2, THE_FORBIDDEN_REACH },
+								{ 30.9, 56.9, THE_FORBIDDEN_REACH },
+							},
 						}),
 						objective(2, {	-- 0/1 Primordial Water Core
-							provider = { "i", 204212 },	-- Primordial Water Core
+							providers = {
+								{ "i", 204212 },	-- Primordial Water Core
+								{ "o", 388518 },	-- Primordial Water Core
+							},
+							coord = { 28.3, 55.8, THE_FORBIDDEN_REACH },
 						}),
 						objective(3, {	-- 0/1 Primordial Earth Core
-							provider = { "i", 204208 },	-- Primordial Earth Core
+							providers = {
+								{ "i", 204208 },	-- Primordial Earth Core
+								{ "o", 388522 },	-- Primordial Earth Core
+							},
+							coord = { 30.8, 55.4, THE_FORBIDDEN_REACH },
 						}),
 						objective(4, {	-- 0/1 Primordial Flame Core
-							provider = { "i", 204209 },	-- Primordial Flame Core
+							providers = {
+								{ "i", 204209 },	-- Primordial Flame Core
+								{ "o", 388516 },	-- Primordial Flame Core
+							},
+							coord = { 30.2, 58.1, THE_FORBIDDEN_REACH },
 						}),
 						i(204208),	-- Primordial Earth Core
 						i(204209),	-- Primordial Flame Core
@@ -340,10 +392,18 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					coord = { 35.1, 57.6, THE_FORBIDDEN_REACH },
 					groups = {
 						objective(1, {	-- 0/1 Primordial Jeweler's Kit
-							provider = { "i", 204353 },	-- Primordial Jeweler's Kit
+							providers = {
+								{ "i", 204353 },	-- Primordial Jeweler's Kit
+								{ "o", 389631 },	-- Primordial Jeweler's Kit
+							},
+							coord = { 31.1, 55.9, THE_FORBIDDEN_REACH },
 						}),
 						objective(2, {	-- 0/1 Primordial Anvil
-							provider = { "i", 204685 },	-- Primordial Anvil
+							providers = {
+								{ "i", 204685 },	-- Primordial Anvil
+								{ "o", 393934 },	-- Primordial Anvil
+							},
+							coord = { 29.2, 58.0, THE_FORBIDDEN_REACH },
 						}),
 						i(204353),	-- Primordial Jeweler's Kit
 						i(204685),	-- Primordial Anvil
@@ -588,12 +648,6 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 						o(386433, {	-- Primordial Wind Cache
 							coord = { 26.8, 54.0, THE_FORBIDDEN_REACH },
 							questID = 74407,
-						}),
-						o(388895, {	-- Random Scribblings
-							-- coord = { X, Y, THE_FORBIDDEN_REACH },
-							groups = {
-								i(204306),	-- Random Scribblings
-							},
 						}),
 						o(388876, {	-- Reagent Pot
 							coord = { 26.8, 53.8, THE_FORBIDDEN_REACH },
@@ -1145,12 +1199,6 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 								193835,	-- Brightfeather (PET!)
 							}},
 						}),
-						o(386556, {	-- Dusty Vase
-							coord = { 28.3, 57.4, THE_FORBIDDEN_REACH },
-							groups = {
-								i(203687),	-- Dusty Vase
-							},
-						}),
 						o(398200, {	-- Forgotten Lockbox
 							questID = 75436,
 							groups = {
@@ -1249,12 +1297,6 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 							questID = 75009,
 							groups = {
 								i(203703),	-- Prismatic Fragment
-							},
-						}),
-						o(387503, {	-- Sealed Letter to Neltharion
-							-- coord = { X, Y, THE_FORBIDDEN_REACH },
-							groups = {
-								i(203381),	-- Sealed Letter to Neltharion
 							},
 						}),
 						o(386424, {	-- Searing Chest

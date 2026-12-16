@@ -545,6 +545,14 @@ root(ROOTS.ExpansionFeatures,
 							groups = {
 								objective(1, {	-- 0/1 Giant Ogre Head
 									provider = { "i", 118534 },	-- Giant Ogre Head
+									crs = {
+										75191,	-- Bloodmaul Slaver
+										75193,	-- Bloodmaul Overseer
+										75198,	-- Bloodmaul Geomancer
+										75210,	-- Bloodmaul Warder
+										75272,	-- Bloodmaul Ogre Mage
+										84978,	-- Bloodmaul Enforcer
+									},
 								}),
 								objective(2, {	-- 0/1 Gug'rokk slain
 									provider = { "n", 74790 },	-- Gug'rokk <Bloodmaul Slave Traders>
@@ -671,13 +679,13 @@ root(ROOTS.ExpansionFeatures,
 							repeatable = true,
 							groups = {
 								objective(1, {	-- 0/1 Horribly Acidic Solution
-									provider = { "i", 118617 },	-- Horribly Acidic Solution
+									providers = {
+										{ "i", 118617 },	-- Horribly Acidic Solution
+										{ "o", 237462 },	-- Horribly Acidic Solution
+									},
 								}),
 								objective(2, {	-- 0/1 Skulloc slain
 									provider = { "n", 83612 },	-- Skulloc <Son of Gruul>
-								}),
-								o(237462, {	-- Horribly Acidic Solution
-									i(118647),	-- Horribly Acidic Solution (QI!)
 								}),
 								i(119037),	-- Supply of Storied Rarities
 							},
@@ -688,13 +696,13 @@ root(ROOTS.ExpansionFeatures,
 							repeatable = true,
 							groups = {
 								objective(1, {	-- 0/1 Very Shiny Thing
-									provider = { "i", 118647 },	-- Very Shiny Thing
+									providers = {
+										{ "i", 118647 },	-- Very Shiny Thing
+										{ "o", 237478 },	-- Very Shiny Thing
+									},
 								}),
 								objective(2, {	-- 0/1 Skulloc slain
 									provider = { "n", 83612 },	-- Skulloc <Son of Gruul>
-								}),
-								o(237478, {	-- Very Shiny Thing
-									i(118617),	-- Very Shiny Thing (QI!)
 								}),
 								i(119041, {	-- Strongbox of Mysterious Treasures
 									sym = SYM_WOD_COMMON_DUNGEON_SLOTS(DIFFICULTY.DUNGEON.MULTI.NORMAL_MYTHIC,
@@ -774,6 +782,14 @@ root(ROOTS.ExpansionFeatures,
 							groups = {
 								objective(1, {	-- 0/1 Giant Ogre Head
 									provider = { "i", 118534 },	-- Giant Ogre Head
+									crs = {
+										75191,	-- Bloodmaul Slaver
+										75193,	-- Bloodmaul Overseer
+										75198,	-- Bloodmaul Geomancer
+										75210,	-- Bloodmaul Warder
+										75272,	-- Bloodmaul Ogre Mage
+										84978,	-- Bloodmaul Enforcer
+									},
 								}),
 								objective(2, {	-- 0/1 Gug'rokk slain
 									provider = { "n", 74790 },	-- Gug'rokk <Bloodmaul Slave Traders>

@@ -155,6 +155,13 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					groups = {
 						objective(1, {	-- 0/30 Fresh Game Meat
 							provider = { "i", 191100 },	-- Fresh Game Meat
+							crs = {
+								187937,	-- Plainswalker Bull
+								187938,	-- Plainswalker Mammoth
+								187939,	-- Plainswalker Calf
+								187960,	-- Sunhide Stomphoof
+								187975,	-- Fleecepelt Argali
+							},
 						}),
 						objective(2, {	-- 0/1 Aru slain
 							provider = { "n", 194442 },	-- Aru
@@ -294,7 +301,17 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					coord = { 63.0, 33.6, OHNAHRAN_PLAINS },
 					groups = {
 						objective(1, {	-- 0/5 Sweetsuckle Bloom
-							provider = { "i", 191160 },	-- Sweetsuckle Bloom
+							providers = {
+								{ "i", 191160 },	-- Sweetsuckle Bloom
+								{ "o", 376299 },	-- Sweetsuckle
+							},
+							coords = {
+								{ 61.9, 36.3, OHNAHRAN_PLAINS },
+								{ 62.1, 34.6, OHNAHRAN_PLAINS },
+								{ 63.4, 33.9, OHNAHRAN_PLAINS },
+								{ 63.4, 34.9, OHNAHRAN_PLAINS },
+								{ 63.8, 35.9, OHNAHRAN_PLAINS },
+							},
 						}),
 						objective(2, {	-- 0/1 Sweetsuckle Incense
 							provider = { "i", 198981 },	-- Sweetsuckle Incense
@@ -478,6 +495,15 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					groups = {
 						objective(1, {	-- 0/8 Bundle of Totems
 							provider = { "i", 193051 },	-- Bundle of Totems
+							crs = {
+								186295,	-- Nokhud Mystic-Hunter
+								186299,	-- Nokhud Marauder
+								190958,	-- Nokhud Mystic-Hunter
+								196003,	-- Nokhud Marauder
+								196005,	-- Nokhud Marauder
+								196006,	-- Nokhud Marauder
+								196007,	-- Nokhud Marauder
+							},
 						}),
 					},
 				}),
@@ -1155,6 +1181,14 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					groups = {
 						objective(1, {	-- 0/1 Stormtouched Shards
 							provider = { "i", 194031 },	-- Stormtouched Shards
+							crs = {
+								191496,	-- Pinehoof Doe
+								191541,	-- Craggy Stag
+								191545,	-- Insatiable Vulture
+								191551,	-- Insatiable Vulture
+								191665,	-- Rumbling Blackpaw
+								193549,	-- Crazed Lost Argali
+							},
 						}),
 					},
 				}),
@@ -1216,9 +1250,18 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						groups = {
 							objective(1, {	-- 0/10 Shadespinner's Web
 								provider = { "i", 193207 },	-- Shadespinner's Web
+								crs = {
+									187672,	-- Rustfang Creeper
+									190963,	-- Primal Shadespinner
+									191083,	-- Spider Eggs
+								},
 							}),
 							objective(2, {	-- 0/2 Slyvern Talon
 								provider = { "i", 193206 },	-- Slyvern Talon
+								crs = {
+									191051,	-- Nimblewing Slyvern
+									192938,	-- Nimblewing Striker
+								},
 							}),
 							objective(3, {	-- 0/2 Thunderspine Scale
 								providers = {
@@ -1277,7 +1320,11 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					coord = { 39.1, 66.0, OHNAHRAN_PLAINS },
 					groups = {
 						objective(2, {	-- 0/1 Exhumed Hunter's Spear
-							provider = { "i", 192496 },	-- Exhumed Hunter's Spear
+							providers = {
+								{ "i", 192496 },	-- Exhumed Hunter's Spear
+								{ "o", 377138 },	-- Exhumed Spear
+							},
+							coord = { 37.1, 65.4, OHNAHRAN_PLAINS },
 						}),
 					},
 				}),
@@ -1298,9 +1345,17 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						}),
 						objective(3, {	-- 0/1 Karha, the Serene Wind
 							provider = { "i", 198073 },	-- Karha, the Serene Wind
+							crs = {
+								188511,	-- Nokhud Desecrator
+								189928,	-- Ukhel Gravestirrer
+							},
 						}),
 						objective(4, {	-- 0/1 Josanak, the Certain Victory
 							provider = { "i", 198074 },	-- Josanak, the Certain Victory
+							crs = {
+								188511,	-- Nokhud Desecrator
+								189928,	-- Ukhel Gravestirrer
+							},
 						}),
 						objective(5, {	-- 0/1 Tsegzaya, the Brambled Bow
 							provider = { "i", 198075 },	-- Tsegzaya, the Brambled Bow
@@ -1329,7 +1384,22 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 							},
 						}),
 						objective(2, {	-- 0/6 Clump of Sacred Soil
-							provider = { "i", 193257 },	-- Clump of Sacred Soil
+							providers = {
+								{ "i", 193257 },	-- Clump of Sacred Soil
+								{ "o", 376902 },	-- Disturbed Sacred Soil
+							},
+							coords = {
+								{ 32.5, 68.3, OHNAHRAN_PLAINS },
+								{ 33.0, 66.9, OHNAHRAN_PLAINS },
+								{ 33.6, 68.8, OHNAHRAN_PLAINS },
+								{ 34.0, 70.0, OHNAHRAN_PLAINS },
+								{ 34.4, 65.8, OHNAHRAN_PLAINS },
+								{ 34.4, 67.1, OHNAHRAN_PLAINS },
+								{ 34.6, 68.3, OHNAHRAN_PLAINS },
+								{ 35.2, 69.3, OHNAHRAN_PLAINS },
+								{ 35.4, 65.3, OHNAHRAN_PLAINS },
+								{ 35.6, 66.7, OHNAHRAN_PLAINS },
+							},
 						}),
 					},
 				}),
@@ -1586,7 +1656,11 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 							cr = 190307,	-- Sootscale the Indomitable
 						}),
 						objective(4, {	-- 0/1 Recruitment Roster
-							provider = { "i", 198078 },	-- Recruitment Roster
+							providers = {
+								{ "i", 198078 },	-- Recruitment Roster
+								{ "o", 376113 },	-- Remains of Keskahz
+							},
+							coord = { 61.7, 18.7, OHNAHRAN_PLAINS },
 						}),
 						objective(5, {	-- 0/1 Orders from Sarkareth
 							provider = { "i", 198079 },	-- Orders from Sarkareth
@@ -2020,7 +2094,20 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 								cr = 186705,	-- Geyser Salamanther
 							}),
 							objective(2, {	-- 0/8 Geyser Flower
-								provider = { "i", 203473 },	-- Geyser Flower
+								providers = {
+									{ "i", 203473 },	-- Geyser Flower
+									{ "o", 386398 },	-- Geyser Flower
+								},
+								coords = {
+									{ 51.1, 75.7, OHNAHRAN_PLAINS },
+									{ 51.4, 73.9, OHNAHRAN_PLAINS },
+									{ 51.9, 72.8, OHNAHRAN_PLAINS },
+									{ 52.2, 70.2, OHNAHRAN_PLAINS },
+									{ 52.3, 71.6, OHNAHRAN_PLAINS },
+									{ 53.4, 70.3, OHNAHRAN_PLAINS },
+									{ 54.2, 71.5, OHNAHRAN_PLAINS },
+									{ 54.5, 70.1, OHNAHRAN_PLAINS },
+								},
 							}),
 						},
 					}),
@@ -2200,15 +2287,40 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				groups = {
 					objective(1, {	-- 0/1 Ottuk Heart
 						provider = { "i", 198792 },	-- Ottuk Heart
+						crs = {
+							189490,	-- Giant Ottuk Whomper
+							192854,	-- Clearwater Ottuk
+							197097,	-- River Ottuk
+							198203,	-- Sunbathing Ottuk
+						},
 					}),
 					objective(2, {	-- 0/1 Rockfang Femur
 						provider = { "i", 198793 },	-- Rockfang Femur
+						crs = {
+							185903,	-- Ravenous Rockfang
+							187452,	-- Rockfang Skulker
+							188274,	-- Sutaan
+							193384,	-- Plains Rockfang
+							195906,	-- Amberpelt Hunter
+						},
 					}),
 					objective(3, {	-- 0/1 Hornstrider Scale
 						provider = { "i", 198795 },	-- Hornstrider Scale
+						crs = {
+							188089,	-- Swift Hornstrider
+							190909,	-- Swift Hornstrider
+							193301,	-- Aggressive Hornstrider
+							193308,	-- Hornstrider Chick
+							195905,	-- Hornstrider Runner
+							214217,	-- Hornstrider Chick
+						},
 					}),
 					objective(4, {	-- 0/1 Vulture Gizzard
 						provider = { "i", 198794 },	-- Vulture Gizzard
+						crs = {
+							190943,	-- Ravine Vulture
+							193313,	-- Watching Corpsewing
+						},
 					}),
 				},
 			}),

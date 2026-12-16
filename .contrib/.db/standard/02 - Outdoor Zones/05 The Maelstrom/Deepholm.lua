@@ -1776,6 +1776,11 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				groups = {
 					objective(1, {	-- 0/1 Bag of Verlok Miracle-Grow
 						provider = { "i", 60767 },	-- Bag of Verlok Miracle-Grow
+						crs = {
+							42711,	-- Verlok Basilisk Rider
+							43367,	-- Verlok Grubthumper
+							43368,	-- Verlok Shroomtender
+						},
 					}),
 					objective(2, {	-- 0/5 Sprinkle of Verlok Miracle-Grow
 						provider = { "i", 60768 },	-- Sprinkle of Verlok Miracle-Grow

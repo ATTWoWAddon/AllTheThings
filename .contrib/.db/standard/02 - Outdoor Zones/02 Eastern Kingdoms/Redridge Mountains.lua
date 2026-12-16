@@ -1609,6 +1609,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 					}),
 					objective(2, {	-- Blackrock Invasion Plans
 						provider = { "i", 58937 },	-- Blackrock Invasion Plans (QI!)
+						cr = 518,	-- Yowler
 					}),
 					i(60703),	-- Escalation Britches
 					i(60705),	-- Legguards of Invasion

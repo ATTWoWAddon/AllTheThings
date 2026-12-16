@@ -239,12 +239,15 @@ root("Zones", m(DRAGON_ISLES, {
 							}),
 							objective(7, {	-- 0/1 Horn Signet of Tenezeth
 								provider = { "i", 191730 },	-- Horn Signet of Tenezeth
+								cr = 188146,	-- Tenezeth
 							}),
 							objective(8, {	-- 0/1 Horn Signet of Rethenash
 								provider = { "i", 191731 },	-- Horn Signet of Rethenash
+								cr = 191444,	-- Rethenash
 							}),
 							objective(9, {	-- 0/1 Horn Signet of Katrinasa
 								provider = { "i", 191732 },	-- Horn Signet of Katrinasa
+								cr = 191445,	-- Katrinasa
 							}),
 							i(194109),	-- Verdant Dracthyr's Band
 							i(191729),	-- Toxin Antidote

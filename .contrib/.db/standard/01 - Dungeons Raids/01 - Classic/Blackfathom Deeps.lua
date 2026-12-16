@@ -319,6 +319,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						objective(1, {	-- 0/8 Corrupted Brain Stem
 							provider = { "i", 5952 },	-- Corrupted Brain Stem
+							crs = {
+								4788,	-- Fallenroot Satyr
+								4789,	-- Fallenroot Rogue
+								4802,	-- Blackfathom Tide Priestess
+								4803,	-- Blackfathom Oracle
+								74476,	-- Domina
+							},
 						}),
 						i(56682),	-- Band of the Skull Crusher
 						i(56679),	-- Dissector

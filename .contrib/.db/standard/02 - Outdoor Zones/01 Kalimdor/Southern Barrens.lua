@@ -1961,12 +1961,25 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				groups = {
 					objective(1, {	-- 0/1 Razormane Backstabber
 						provider = { "i", 5093 },	-- Razormane Backstabber
+						crs = {
+							3456,	-- Razormane Pathfinder
+							3457,	-- Razormane Stalker
+							37560,	-- Razormane Pathfinder
+						},
 					}),
 					objective(2, {	-- 0/1 Charred Razormane Wand
 						provider = { "i", 5092 },	-- Charred Razormane Wand
+						crs = {
+							3458,	-- Razormane Seer
+							37661,	-- Razormane Seer
+						},
 					}),
 					objective(3, {	-- 0/1 Razormane War Shield
 						provider = { "i", 5094 },	-- Razormane War Shield
+						crs = {
+							3459,	-- Razormane Warfrenzy
+							37660,	-- Razormane Warfrenzy
+						},
 					}),
 					i(5322),	-- Demolition Hammer
 					i(5323),	-- Everglow Lantern

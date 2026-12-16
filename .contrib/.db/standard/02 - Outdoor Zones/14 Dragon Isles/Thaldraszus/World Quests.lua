@@ -233,7 +233,22 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					coord = { 51.0, 58.5, THALDRASZUS },
 					groups = {
 						objective(1, {	-- 0/8 Titan Temple Relic
-							provider = { "i", 198443 },	-- Titan Temple Relic
+							providers = {
+								{ "i", 198443 },	-- Titan Temple Relic
+								{ "o", 379239 },	-- Titan Temple Relic
+							},
+							coords = {
+								{ 48.0, 56.4, THALDRASZUS },
+								{ 48.0, 61.4, THALDRASZUS },
+								{ 48.1, 58.1, THALDRASZUS },
+								{ 48.4, 60.1, THALDRASZUS },
+								{ 49.1, 57.9, THALDRASZUS },
+								{ 49.6, 59.8, THALDRASZUS },
+								{ 50.2, 57.1, THALDRASZUS },
+								{ 50.3, 58.5, THALDRASZUS },
+								{ 51.1, 59.6, THALDRASZUS },
+								{ 52.1, 57.0, THALDRASZUS },
+							},
 						}),
 					},
 				}),
@@ -241,7 +256,26 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					coord = { 58.2, 80.0, THALDRASZUS },
 					groups = {
 						objective(1, {	-- 0/8 Time-Lost Relic
-							provider = { "i", 198564 },	-- Time-Lost Relic
+							providers = {
+								{ "i", 198564 },	-- Time-Lost Relic
+								{ "o", 380482 },	-- Time-Lost Relic
+								{ "o", 380480 },	-- Time-Lost Relic
+								{ "o", 380447 },	-- Time-Lost Relic
+								{ "o", 380481 },	-- Time-Lost Relic
+								{ "o", 380483 },	-- Time-Lost Relic
+							},
+							coords = {
+								{ 56.0, 82.6, THALDRASZUS },
+								{ 57.1, 83.4, THALDRASZUS },
+								{ 57.2, 80.4, THALDRASZUS },
+								{ 57.3, 84.7, THALDRASZUS },
+								{ 57.8, 81.7, THALDRASZUS },
+								{ 57.9, 86.0, THALDRASZUS },
+								{ 58.3, 77.3, THALDRASZUS },
+								{ 59.1, 79.0, THALDRASZUS },
+								{ 60.1, 78.0, THALDRASZUS },
+								{ 58.3, 85.0, THALDRASZUS },
+							},
 						}),
 						objective(2, {	-- 0/8 Time-Lost Possession
 							provider = { "i", 198597 },	-- Time-Lost Possession

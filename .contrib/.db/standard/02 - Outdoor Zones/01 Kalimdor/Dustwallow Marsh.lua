@@ -3201,7 +3201,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				lvl = lvlsquish(33, 33, 15),
 				groups = {
 					objective(1, {	-- Rescue Ithania from North Point Tower
-						qg = 17119,	-- Ithania
+						provider = { "n", 17119 },	-- Ithania
 						coord = { 46.6, 24.5, DUSTWALLOW_MARSH },
 					}),
 					objective(2, {	-- 0/1 Dawn Runner Cargo

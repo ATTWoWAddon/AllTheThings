@@ -3347,7 +3347,11 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Windspeaker Charm
-						provider = { "i", 63085 },	-- Windspeaker Charm
+						providers = {
+							{ "i", 63085 },	-- Windspeaker Charm
+							{ "o", 206786 },	-- Windspeaker Pylon
+						},
+						coord = { 39.3, 47.4, TWILIGHT_HIGHLANDS },
 					}),
 					objective(2, {	-- 0/5 Breath of the Vortex
 						provider = { "i", 63089 },	-- Breath of the Vortex

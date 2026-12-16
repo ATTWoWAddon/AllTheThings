@@ -1100,7 +1100,10 @@ maproot(PANDARIA, {
 					qs = 102225,	-- Rolo's Riddle (QS!)
 					groups = {
 						objective(1, {	-- 0/1 First clue found
-							provider = { "i", 102225 },	-- Rolo's Riddle
+							providers = {
+								{ "i", 102225 },	-- Rolo's Riddle
+								{ "o", 222684 },	-- Glinting Sand
+							},
 						}),
 					},
 				}),

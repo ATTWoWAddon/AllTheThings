@@ -443,7 +443,17 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 					groups = {
 						objective(1, {	-- 0/6 Frozen Iron Scrap
-							provider = { "i", 42252 },	-- Frozen Iron Scrap
+							providers = {
+								{ "i", 42252 },	-- Frozen Iron Scrap
+								{ "o", 192127 },	-- Frozen Iron Scrap
+							},
+							coords = {
+								{ 73.4, 62.9, THE_STORM_PEAKS },
+								{ 75.0, 63.4, THE_STORM_PEAKS },
+								{ 75.9, 64.5, THE_STORM_PEAKS },
+								{ 76.6, 62.8, THE_STORM_PEAKS },
+								{ 77.6, 62.4, THE_STORM_PEAKS },
+							},
 						}),
 						objective(2, {	-- 0/6 Essence of Ice
 							provider = { "i", 42246 },	-- Essence of Ice
@@ -509,10 +519,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 31.4, 38.0, THE_STORM_PEAKS },
 					groups = {
 						objective(1, {	-- 0/1 Colossus Attack Specs
-							provider = { "i", 42475 },	-- Colossus Attack Specs
+							providers = {
+								{ "i", 42475 },	-- Colossus Attack Specs
+								{ "o", 192171 },	-- Colossus Attack Specs
+							},
+							coord = { 28.9, 44.1, THE_STORM_PEAKS },
 						}),
 						objective(2, {	-- 0/1 Colossus Defense Specs
-							provider = { "i", 42476 },	-- Colossus Defense Specs
+							providers = {
+								{ "i", 42476 },	-- Colossus Defense Specs
+								{ "o", 192172 },	-- Colossus Defense Specs
+							},
+							coord = { 29.9, 45.8, THE_STORM_PEAKS },
 						}),
 					},
 				}),
@@ -607,7 +625,23 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 40.9, 85.3, THE_STORM_PEAKS },
 					groups = {
 						objective(1, {	-- 0/8 Hearty Mammoth Meat
-							provider = { "i", 40728 },	-- Hearty Mammoth Meat
+							providers = {
+								{ "i", 40728 },	-- Hearty Mammoth Meat
+								{ "o", 192693 },	-- Mammoth Carcass
+								{ "o", 191567 },	-- Mammoth Meat
+							},
+							coords = {
+								{ 33.7, 84.0, THE_STORM_PEAKS },
+								{ 33.7, 85.5, THE_STORM_PEAKS },
+								{ 35.4, 84.7, THE_STORM_PEAKS },
+								{ 36.0, 83.3, THE_STORM_PEAKS },
+								{ 36.8, 85.3, THE_STORM_PEAKS },
+								{ 37.4, 83.9, THE_STORM_PEAKS },
+								{ 38.7, 82.6, THE_STORM_PEAKS },
+								{ 40.4, 81.5, THE_STORM_PEAKS },
+								{ 42.2, 80.9, THE_STORM_PEAKS },
+								{ 43.3, 80.0, THE_STORM_PEAKS },
+							},
 						}),
 						objective(2, {	-- 0/1 U.D.E.D.
 							provider = { "i", 40686 },	-- U.D.E.D.
@@ -654,7 +688,23 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(1, {	-- 0/15 Stormcrest Eagle Egg
-							provider = { "i", 41341 },	-- Stormcrest Eagle Egg
+							providers = {
+								{ "i", 41341 },	-- Stormcrest Eagle Egg
+								{ "o", 191773 },	-- Eagle Egg
+								{ "o", 191770 },	-- Eagle Egg
+							},
+							coords = {
+								{ 25.9, 72.4, THE_STORM_PEAKS },
+								{ 26.8, 71.4, THE_STORM_PEAKS },
+								{ 27.0, 72.5, THE_STORM_PEAKS },
+								{ 27.8, 69.1, THE_STORM_PEAKS },
+								{ 28.4, 70.9, THE_STORM_PEAKS },
+								{ 29.3, 67.7, THE_STORM_PEAKS },
+								{ 31.0, 66.9, THE_STORM_PEAKS },
+								{ 31.1, 65.2, THE_STORM_PEAKS },
+								{ 32.3, 67.3, THE_STORM_PEAKS },
+								{ 33.3, 65.4, THE_STORM_PEAKS },
+							},
 						}),
 					},
 				}),
@@ -887,7 +937,21 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					-- Not required for "Defending K3" criteria.
 					groups = {
 						objective(1, {	-- 0/8 K3 Equipment
-							provider = { "i", 40726 },	-- K3 Equipment
+							providers = {
+								{ "i", 40726 },	-- K3 Equipment
+								{ "o", 191568 },	-- K3 Equipment
+							},
+							coords = {
+								{ 39.4, 72.1, THE_STORM_PEAKS },
+								{ 39.8, 74.3, THE_STORM_PEAKS },
+								{ 40.4, 68.1, THE_STORM_PEAKS },
+								{ 40.7, 71.5, THE_STORM_PEAKS },
+								{ 40.8, 72.5, THE_STORM_PEAKS },
+								{ 41.0, 74.4, THE_STORM_PEAKS },
+								{ 41.2, 75.8, THE_STORM_PEAKS },
+								{ 41.3, 69.1, THE_STORM_PEAKS },
+								{ 42.4, 71.4, THE_STORM_PEAKS },
+							},
 						}),
 					},
 				}),
@@ -959,7 +1023,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							coord = { 53.4, 37.6, THE_STORM_PEAKS },
 						}),
 						objective(2, {	-- 0/1 Battered Storm Hammer
-							provider = { "i", 42624 },	-- Battered Storm Hammer
+							providers = {
+								{ "i", 42624 },	-- Battered Storm Hammer
+								{ "o", 192243 },	-- Battered Storm Hammer
+							},
+							coord = { 53.6, 35.1, THE_STORM_PEAKS },
 						}),
 						i(42788),	-- Frosthowl Cinch
 						i(42801),	-- Nomadic Bracers
@@ -1081,10 +1149,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/1 Prospector Khrona's Notes
-							provider = { "i", 43984 },	-- Prospector Khrona's Notes
+							providers = {
+								{ "i", 43984 },	-- Prospector Khrona's Notes
+								{ "o", 193561 },	-- Prospector Khrona's Notes
+							},
 						}),
 						objective(2, {	-- 0/1 Prospector Soren's Maps
-							provider = { "i", 43983 },	-- Prospector Soren's Maps
+							providers = {
+								{ "i", 43983 },	-- Prospector Soren's Maps
+								{ "o", 193560 },	-- Prospector Soren's Maps
+							},
 						}),
 					},
 				}),
@@ -1154,7 +1228,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 41.0, 86.4, THE_STORM_PEAKS },
 					groups = {
 						objective(1, {	-- 0/1 Sparksocket's Tools
-							provider = { "i", 40642 },	-- Sparksocket's Tools
+							providers = {
+								{ "i", 40642 },	-- Sparksocket's Tools
+								{ "o", 191519 },	-- Sparksocket's Tools
+							},
+							coord = { 35.1, 87.7, THE_STORM_PEAKS },
 						}),
 					},
 				}),
@@ -1422,7 +1500,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(1, {	-- 0/1 Burlap-Wrapped Note
-							provider = { "i", 40947 },	-- Burlap-Wrapped Note
+							providers = {
+								{ "i", 40947 },	-- Burlap-Wrapped Note
+								{ "o", 191708 },	-- Disturbed Snow
+							},
+							coord = { 36.1, 64.1, THE_STORM_PEAKS },
 						}),
 					},
 				}),
@@ -1457,7 +1539,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 40.9, 85.3, THE_STORM_PEAKS },
 					groups = {
 						objective(1, {	-- 0/1 Transporter Power Cell
-							provider = { "i", 40731 },	-- Transporter Power Cell
+							providers = {
+								{ "i", 40731 },	-- Transporter Power Cell
+								{ "o", 191576 },	-- Transporter Power Cell
+							},
+							coord = { 45.1, 82.4, THE_STORM_PEAKS },
 						}),
 					},
 				}),
@@ -1601,9 +1687,24 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/4 Handful of Cobalt Bolts
 							provider = { "i", 39681 },	-- Handful of Cobalt Bolts
+							crs = {
+								25752,	-- Scavenge-bot 004-A8
+								27641,	-- Centrifuge Construct
+								27970,	-- Raging Construct
+								27972,	-- Lightning Construct
+								28835,	-- Stormforged Construct
+								33113,	-- Flame Leviathan
+								33432,	-- Leviathan Mk II
+								34193,	-- Clockwork Sapper
+							},
 						}),
 						objective(2, {	-- 0/5 Overcharged Capacitor
 							provider = { "i", 39682 },	-- Overcharged Capacitor
+							crs = {
+								33113,	-- Flame Leviathan
+								33293,	-- XT-002 Deconstructor
+								33432,	-- Leviathan Mk II
+							},
 						}),
 					},
 				}),
@@ -1811,7 +1912,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 31.4, 38.0, THE_STORM_PEAKS },
 					groups = {
 						objective(1, {	-- 0/5 Dark Ore Sample
-							provider = { "i", 42109 },	-- Dark Ore Sample
+							providers = {
+								{ "i", 42109 },	-- Dark Ore Sample
+								{ "o", 192058 },	-- Ore Cart
+							},
+							coords = {
+								{ 26.4, 49.8, THE_STORM_PEAKS },
+								{ 26.4, 50.8, THE_STORM_PEAKS },
+								{ 26.6, 51.8, THE_STORM_PEAKS },
+								{ 27.5, 49.7, THE_STORM_PEAKS },
+							},
 						}),
 					},
 				}),
@@ -1913,6 +2023,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Stormhoof's Spear
 							provider = { "i", 42782 },	-- Stormhoof's Spear
+							cr = 30184,	-- Scion of Storm
 						}),
 						objective(2, {	-- 0/1 Stormhoof's Mail
 							provider = { "i", 42783 },	-- Stormhoof's Mail
@@ -2001,7 +2112,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/1 Burlap-Wrapped Note
-							provider = { "i", 40947 },	-- Burlap-Wrapped Note
+							providers = {
+								{ "i", 40947 },	-- Burlap-Wrapped Note
+								{ "o", 191708 },	-- Disturbed Snow
+							},
+							coord = { 36.1, 64.1, THE_STORM_PEAKS },
 						}),
 					},
 				}),

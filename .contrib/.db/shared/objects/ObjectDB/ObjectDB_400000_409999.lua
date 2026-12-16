@@ -6538,6 +6538,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[407288] = {
+		readable = "Ephemeral Pear",
+		model = 4201287,
+		text = {
+			en = "Ephemeral Pear",
+		},
+	},
 [407289] = {
 		readable = "Horde Warbanner",
 		model = 200276,
@@ -6729,6 +6736,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Гоблинская книга",
 			cn = "地精魔典",
 			tw = "哥布林之書",
+		},
+	},
+[407570] = {
+		readable = "Loose Rubble",
+		model = 4420041,
+		text = {
+			en = "Loose Rubble",
 		},
 	},
 [407586] = {
@@ -7579,6 +7593,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[408809] = {
+		readable = "Singed Leaflet",
+		model = 929407,
+		text = {
+			en = "Singed Leaflet",
+		},
+	},
+[408853] = {
+		readable = "Somnium Bark",
+		model = 4255717,
+		text = {
+			en = "Somnium Bark",
+		},
+	},
+[408855] = {
+		readable = "Sleeping Glory",
+		model = 5228467,
+		text = {
+			en = "Sleeping Glory",
+		},
+	},
 [408860] = {
 		readable = "Mimiron's Booster Part",
 		model = 84489,
@@ -7594,6 +7629,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Усилитель Мимирона",
 			cn = "米米尔隆的助推器零件",
 			tw = "彌米倫的推進器零件",
+		},
+	},
+[408862] = {
+		readable = "Moon Water Ritual Bowl",
+		model = 4895053,
+		text = {
+			en = "Moon Water Ritual Bowl",
 		},
 	},
 [408912] = {
@@ -8308,6 +8350,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Потерянные рыболовные снасти",
 			cn = "失落的渔具",
 			tw = "遺失的釣魚用具包",
+		},
+	},
+[409464] = {
+		readable = "Hillhelm Remnant Supply",
+		model = 5048188,
+		text = {
+			en = "Hillhelm Remnant Supply",
 		},
 	},
 [409496] = {

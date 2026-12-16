@@ -326,7 +326,14 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					coord = { 40.9, 41.7, ZARALEK_CAVERN },
 					groups = {
 						objective(1, {	-- 0/3 Flamesight Rune
-							provider = { "i", 203385 },	-- Flamesight Rune
+							providers = {
+								{ "i", 203385 },	-- Flamesight Rune
+								{ "o", 393951 },	-- Flamesight Totem
+							},
+							coords = {
+								{ 37.2, 42.0, ZARALEK_CAVERN },
+								{ 39.7, 42.3, ZARALEK_CAVERN },
+							},
 						}),
 						objective(2, {	-- 0/1 Greater Flamesight Rune
 							provider = { "i", 204694 },	-- Greater Flamesight Rune
@@ -421,9 +428,18 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					groups = {
 						objective(1, {	-- 0/5 Vacant Elemental Core
 							provider = { "i", 203653 },	-- Vacant Elemental Core
+							crs = {
+								199837,	-- Crumbling Scoria
+								199980,	-- Primalist Crustbreaker
+								202835,	-- Gargantuan Vessel
+							},
 						}),
 						objective(2, {	-- 0/1 Zaqali Flame Totem
 							provider = { "i", 203654 },	-- Zaqali Flame Totem
+							crs = {
+								199824,	-- Zaqali Cindershaper
+								199826,	-- Zaqali Flamewalker
+							},
 						}),
 					},
 				}),
@@ -498,7 +514,11 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					coord = { 29.3, 54.6, ZARALEK_CAVERN },
 					groups = {
 						objective(1, {	-- 0/1 Zaqali Dragonslayer's Spear
-							provider = { "i", 204085 },	-- Zaqali Dragonslayer's Spear
+							providers = {
+								{ "i", 204085 },	-- Zaqali Dragonslayer's Spear
+								{ "o", 385514 },	-- Zaqali Dragonslayer's Spear
+							},
+							coord = { 28.3, 50.4, ZARALEK_CAVERN },
 						}),
 					},
 				}),
@@ -590,7 +610,11 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					coord = { 49.9, 27.6, ZARALEK_CAVERN },
 					groups = {
 						objective(1, {	-- 0/1 Flight Master's Report
-							provider = { "i", 204819 },	-- Flight Master's Report
+							providers = {
+								{ "i", 204819 },	-- Flight Master's Report
+								{ "o", 398097 },	-- Flight Master's Report
+							},
+							coord = { 51.1, 26.3, ZARALEK_CAVERN },
 						}),
 						objective(3, {	-- 0/1 Spying Glass used
 							provider = { "o", 389172 },	-- Enchanted Spying Glass
@@ -779,10 +803,18 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					coord = { 47.2, 27.8, ZARALEK_CAVERN },
 					groups = {
 						objective(1, {	-- 0/1 Ebon Eviscerator
-							provider = { "i", 204184 },	-- Ebon Eviscerator
+							providers = {
+								{ "i", 204184 },	-- Ebon Eviscerator
+								{ "o", 385568 },	-- Ebon Eviscerator
+							},
+							coord = { 45.1, 18.4, ZARALEK_CAVERN },
 						}),
 						objective(2, {	-- 0/1 'The Resting Blade'
-							provider = { "i", 204877 },	-- 'The Resting Blade'
+							providers = {
+								{ "i", 204877 },	-- 'The Resting Blade'
+								{ "o", 385569 },	-- 'The Resting Blade'
+							},
+							coord = { 45.1, 21.0, ZARALEK_CAVERN },
 						}),
 					},
 				}),
@@ -1000,7 +1032,22 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 				qi = 205980,	-- Snail Lasso (PQI!)
 				groups = {
 					objective(1, {	-- 0/8 Snail Slime
-						provider = { "i", 203442 },	-- Snail Slime
+						providers = {
+							{ "i", 203442 },	-- Snail Slime
+							{ "o", 386235 },	-- Slime Puddle
+						},
+						coords = {
+							{ 54.3, 49.5, ZARALEK_CAVERN },
+							{ 56.3, 45.4, ZARALEK_CAVERN },
+							{ 56.4, 49.4, ZARALEK_CAVERN },
+							{ 57.7, 48.7, ZARALEK_CAVERN },
+							{ 57.8, 61.0, ZARALEK_CAVERN },
+							{ 58.3, 67.0, ZARALEK_CAVERN },
+							{ 58.4, 64.2, ZARALEK_CAVERN },
+							{ 58.4, 65.7, ZARALEK_CAVERN },
+							{ 58.4, 69.4, ZARALEK_CAVERN },
+							{ 58.4, 70.7, ZARALEK_CAVERN },
+						},
 					}),
 					i(205980),	-- Snail Lasso
 				},
@@ -1077,7 +1124,16 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 				coord = { 50.4, 76.4, ZARALEK_CAVERN },
 				groups = {
 					objective(1, {	-- 0/6 Glow Spores
-						provider = { "i", 204377 },	-- Glow Spores
+						providers = {
+							{ "i", 204377 },	-- Glow Spores
+							{ "o", 388493 },	-- Glow Spores
+						},
+						coords = {
+							{ 50.1, 76.9, ZARALEK_CAVERN },
+							{ 51.2, 77.2, ZARALEK_CAVERN },
+							{ 52.2, 76.8, ZARALEK_CAVERN },
+							{ 52.4, 75.8, ZARALEK_CAVERN },
+						},
 					}),
 					objective(2, {	-- 0/9 Smelly Dirt slain
 						provider = { "n", 204568 },	-- Smelly Dirt
@@ -1181,7 +1237,17 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						cr = 202636,	-- Echoed Lurker
 					}),
 					objective(2, {	-- 0/4 Glimmer Mushroom
-						provider = { "i", 205169 },	-- Glimmer Mushroom
+						providers = {
+							{ "i", 205169 },	-- Glimmer Mushroom
+							{ "o", 388520 },	-- Glimmer Mushroom
+						},
+						coords = {
+							{ 37.7, 76.6, ZARALEK_CAVERN },
+							{ 38.1, 78.5, ZARALEK_CAVERN },
+							{ 38.5, 75.5, ZARALEK_CAVERN },
+							{ 39.9, 74.5, ZARALEK_CAVERN },
+							{ 40.4, 72.7, ZARALEK_CAVERN },
+						},
 					}),
 				},
 			}),
@@ -1228,7 +1294,24 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 				coord = { 40.2, 68.3, ZARALEK_CAVERN },
 				groups = {
 					objective(1, {	-- 0/10 Drooping Mushroom Cutting
-						provider = { "i", 202873 },	-- Drooping Mushroom Cutting
+						providers = {
+							{ "i", 202873 },	-- Drooping Mushroom Cutting
+							{ "o", 385673 },	-- Drooping Mushshroom
+							{ "o", 385671 },	-- Drooping Mushshroom
+							{ "o", 385672 },	-- Drooping Mushshroom
+						},
+						coords = {
+							{ 36.6, 69.6, ZARALEK_CAVERN },
+							{ 36.9, 70.9, ZARALEK_CAVERN },
+							{ 37.1, 73.8, ZARALEK_CAVERN },
+							{ 37.6, 69.4, ZARALEK_CAVERN },
+							{ 38.1, 72.2, ZARALEK_CAVERN },
+							{ 39.1, 73.4, ZARALEK_CAVERN },
+							{ 37.1, 72.1, ZARALEK_CAVERN },
+							{ 37.9, 70.9, ZARALEK_CAVERN },
+							{ 39.0, 70.2, ZARALEK_CAVERN },
+							{ 39.8, 71.6, ZARALEK_CAVERN },
+						},
 					}),
 				},
 			}),
@@ -1238,7 +1321,11 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 				coord = { 40.1, 68.4, ZARALEK_CAVERN },
 				groups = {
 					objective(1, {	-- 0/1 Sharpbeak's Feed
-						provider = { "i", 205217 },	-- Sharpbeak's Feed
+						providers = {
+							{ "i", 205217 },	-- Sharpbeak's Feed
+							{ "o", 401245 },	-- Sharpbeak's Feed
+						},
+						coord = { 40.2, 68.2, ZARALEK_CAVERN },
 					}),
 					objective(2, {	-- 0/1 Get Sharpbeak to accept her feed
 						provider = { "n", 200300 },	-- Sharpbeak <Flight Master>
@@ -1261,13 +1348,25 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 				coord = { 53.6, 79.5, ZARALEK_CAVERN },
 				groups = {
 					objective(2, {	-- 0/1 Elementally Charged Orb
-						provider = { "i", 203394 },	-- Elementally Charged Orb
+						providers = {
+							{ "i", 203394 },	-- Elementally Charged Orb
+							{ "o", 385680 },	-- Elementally Charged Orb
+						},
+						coord = { 51.2, 83.3, ZARALEK_CAVERN },
 					}),
 					objective(3, {	-- 0/1 Research Journal
-						provider = { "i", 203395 },	-- Research Journal
+						providers = {
+							{ "i", 203395 },	-- Research Journal
+							{ "o", 386205 },	-- Research Notes
+						},
+						coord = { 51.3, 86.2, ZARALEK_CAVERN },
 					}),
 					objective(4, {	-- 0/1 Displayed Armor Piece
-						provider = { "i", 203396 },	-- Displayed Armor Piece
+						providers = {
+							{ "i", 203396 },	-- Displayed Armor Piece
+							{ "o", 385674 },	-- Displayed Armor Piece
+						},
+						coord = { 53.0, 84.7, ZARALEK_CAVERN },
 					}),
 				},
 			}),
@@ -1400,7 +1499,11 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 				coord = { 40.2, 68.4, ZARALEK_CAVERN },
 				groups = {
 					objective(1, {	-- 0/1 Dusty Vase
-						provider = { "i", 203687 },	-- Dusty Vase
+						providers = {
+							{ "i", 203687 },	-- Dusty Vase
+							{ "o", 386556 },	-- Dusty Vase
+						},
+						coord = { 28.3, 57.4, THE_FORBIDDEN_REACH },
 					}),
 					i(204220),	-- Hraxian's Unbreakable Will (TOY!)
 				},
@@ -1419,7 +1522,21 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						cr = 201306,	-- Quartzite Sporebat
 					}),
 					objective(2, {	-- 0/8 Spongy Loamshroom
-						provider = { "i", 203393 },	-- Spongy Loamshroom
+						providers = {
+							{ "i", 203393 },	-- Spongy Loamshroom
+							{ "o", 386209 },	-- Spongy Loamshroom
+						},
+						coords = {
+							{ 56.2, 66.6, ZARALEK_CAVERN },
+							{ 56.8, 64.6, ZARALEK_CAVERN },
+							{ 57.7, 66.2, ZARALEK_CAVERN },
+							{ 58.0, 65.1, ZARALEK_CAVERN },
+							{ 58.0, 67.2, ZARALEK_CAVERN },
+							{ 59.1, 67.2, ZARALEK_CAVERN },
+							{ 59.9, 65.3, ZARALEK_CAVERN },
+							{ 60.2, 67.9, ZARALEK_CAVERN },
+							{ 60.3, 66.7, ZARALEK_CAVERN },
+						},
 					}),
 				},
 			}),
@@ -1450,7 +1567,11 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						coord = { 55.7, 57.1, ZARALEK_CAVERN },
 					}),
 					objective(4, {	-- 0/1 Chipped Horn Signet
-						provider = { "i", 204436 },	-- Chipped Horn Signet
+						providers = {
+							{ "i", 204436 },	-- Chipped Horn Signet
+							{ "o", 386542 },	-- Tarnished Box
+						},
+						coord = { 55.7, 57.1, ZARALEK_CAVERN },
 					}),
 				},
 			}),

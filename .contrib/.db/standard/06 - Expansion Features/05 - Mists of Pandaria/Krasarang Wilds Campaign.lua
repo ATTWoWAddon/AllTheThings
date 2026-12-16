@@ -527,7 +527,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 								provider = { "i", 92950 },	-- Grummle Disguise Kit
 							}),
 							objective(2, {	-- 0/1 Weathered Journal
-								provider = { "i", 92804 },	-- Weathered Journal
+								providers = {
+									{ "i", 92804 },	-- Weathered Journal
+									{ "o", 216664 },	-- Weathered Journal
+								},
+								coord = { 58.3, 84.2, KUN_LAI_SUMMIT },
 							}),
 						},
 					}),
@@ -1555,6 +1559,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						groups = {
 							objective(1, {	-- 0/5 Polluted Viseclaw Meat
 								provider = { "i", 91869 },	-- Polluted Viseclaw Meat
+								crs = {
+									67896,	-- Polluted Viseclaw
+									68583,	-- Polluted Viseclaw Fry
+									68584,	-- Polluted Viseclaw Scuttler
+								},
 							}),
 						},
 					}),
@@ -1576,6 +1585,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						groups = {
 							objective(1, {	-- 0/5 Ancient Mogu Essence
 								provider = { "i", 92704 },	-- Ancient Mogu Essence
+								crs = {
+									68070,	-- Spiritbound Arcanist
+									68073,	-- Spiritbound Brutalizer
+								},
 							}),
 						},
 					}),
@@ -1617,6 +1630,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						groups = {
 							objective(1, {	-- 0/7 Chunk of Mystery Meat
 								provider = { "i", 91874 },	-- Chunk of Mystery Meat
+								crs = {
+									67895,	-- Mature Terrapin
+									67896,	-- Polluted Viseclaw
+									68584,	-- Polluted Viseclaw Scuttler
+									68585,	-- Terrapin Hatchling
+								},
 							}),
 						},
 					}),
@@ -1628,9 +1647,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						groups = {
 							objective(1, {	-- 0/1 Gen-Li's Essence
 								provider = { "i", 92736 },	-- Gen-Li's Essence
+								cr = 68169,	-- Gen-li, Twister of Words <Champion of Ogudei>
 							}),
 							objective(2, {	-- 0/1 Meng-do's Essence
 								provider = { "i", 92735 },	-- Meng-do's Essence
+								cr = 68170,	-- Meng-do, Strength of Mountains <Champion of Ogudei>
 							}),
 						},
 					}),
@@ -1651,7 +1672,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						isDaily = true,
 						groups = {
 							objective(1, {	-- 0/7 Energized Iron Ore Chunk
-								provider = { "i", 91848 },	-- Energized Iron Ore Chunk
+								providers = {
+									{ "i", 91848 },	-- Energized Iron Ore Chunk
+									{ "o", 216716 },	-- Energized Iron Ore Chunk
+								},
+								coords = {
+									{ 17.8, 61.7, KRASARANG_WILDS },
+									{ 18.0, 59.6, KRASARANG_WILDS },
+									{ 18.7, 63.4, KRASARANG_WILDS },
+									{ 19.3, 59.8, KRASARANG_WILDS },
+									{ 19.3, 61.9, KRASARANG_WILDS },
+									{ 20.3, 60.2, KRASARANG_WILDS },
+									{ 20.3, 62.8, KRASARANG_WILDS },
+									{ 20.3, 64.1, KRASARANG_WILDS },
+									{ 20.9, 61.7, KRASARANG_WILDS },
+									{ 21.2, 57.8, KRASARANG_WILDS },
+								},
 							}),
 						},
 					}),
@@ -1688,7 +1724,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						isDaily = true,
 						groups = {
 							objective(1, {	-- 0/9 "Distilled" Fuel Barrel
-								provider = { "i", 91846 },	-- "Distilled" Fuel Barrel
+								providers = {
+									{ "i", 91846 },	-- "Distilled" Fuel Barrel
+									{ "o", 216314 },	-- &quot;Distilled&quot; Fuel
+									{ "o", 216176 },	-- &quot;Distilled&quot; Fuel
+								},
+								coords = {
+									{ 24.8, 64.2, KRASARANG_WILDS },
+									{ 25.2, 60.3, KRASARANG_WILDS },
+									{ 25.4, 62.1, KRASARANG_WILDS },
+									{ 26.2, 63.8, KRASARANG_WILDS },
+									{ 26.4, 62.5, KRASARANG_WILDS },
+									{ 26.7, 65.1, KRASARANG_WILDS },
+									{ 27.2, 60.4, KRASARANG_WILDS },
+									{ 27.4, 59.0, KRASARANG_WILDS },
+									{ 27.8, 63.1, KRASARANG_WILDS },
+									{ 28.0, 62.0, KRASARANG_WILDS },
+								},
 							}),
 						},
 					}),
@@ -1936,6 +1988,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						groups = {
 							objective(1, {	-- 0/3 Spirit Trap
 								provider = { "i", 92708 },	-- Spirit Trap
+								cr = 68061,	-- Spirit Trap
 							}),
 						},
 					}),

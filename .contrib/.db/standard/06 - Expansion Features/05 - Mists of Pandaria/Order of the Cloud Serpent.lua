@@ -371,6 +371,10 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					groups = {
 						objective(1, {	-- 0/10 Sugar Minnow
 							provider = { "i", 79046 },	-- Sugar Minnow (QI!)
+							crs = {
+								151583,	-- Secret Fish
+								197531,	-- Secret Fish
+							},
 						}),
 					},
 				}),

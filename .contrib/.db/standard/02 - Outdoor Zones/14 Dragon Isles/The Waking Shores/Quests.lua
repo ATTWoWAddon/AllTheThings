@@ -905,7 +905,22 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					coord = { 27.3, 62.8, THE_WAKING_SHORES },
 					groups = {
 						objective(2, {	-- 0/12 Oathstone Fragment
-							provider = { "i", 191131 },	-- Oathstone Fragment
+							providers = {
+								{ "i", 191131 },	-- Oathstone Fragment
+								{ "o", 376919 },	-- Oathstone Fragment
+								{ "o", 376220 },	-- Oathstone Fragment
+							},
+							coords = {
+								{ 22.8, 59.9, THE_WAKING_SHORES },
+								{ 24.3, 57.9, THE_WAKING_SHORES },
+								{ 24.7, 56.3, THE_WAKING_SHORES },
+								{ 25.0, 54.7, THE_WAKING_SHORES },
+								{ 25.6, 59.4, THE_WAKING_SHORES },
+								{ 25.9, 56.0, THE_WAKING_SHORES },
+								{ 22.9, 58.9, THE_WAKING_SHORES },
+								{ 24.0, 59.3, THE_WAKING_SHORES },
+								{ 27.1, 60.4, THE_WAKING_SHORES },
+							},
 						}),
 						i(194358),	-- Expedition Guard's Girdle
 						i(194360),	-- Expedition Mercenary's Belt
@@ -1090,7 +1105,11 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					coord = { 66.6, 56.1, THE_WAKING_SHORES },
 					groups = {
 						objective(3, {	-- 0/1 Orb of Primal Gales
-							provider = { "i", 192524 },	-- Orb of Primal Gales
+							providers = {
+								{ "i", 192524 },	-- Orb of Primal Gales
+								{ "o", 377189 },	-- Orb of Primal Gales
+							},
+							coord = { 68.3, 61.4, THE_WAKING_SHORES },
 						}),
 					},
 				}),
@@ -1777,7 +1796,11 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					coord = { 58.4, 67.5, THE_WAKING_SHORES },
 					groups = {
 						objective(3, {	-- 0/1 Kolgar's Pack
-							provider = { "i", 200129 },	-- Kolgar's Pack
+							providers = {
+								{ "i", 200129 },	-- Kolgar's Pack
+								{ "o", 381617 },	-- Kolgar's Pack
+							},
+							coord = { 58.6, 67.7, THE_WAKING_SHORES },
 						}),
 					},
 				}),
@@ -2059,13 +2082,21 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				qi = 198857,	-- Lucky Duck (TOY!) (QI!)
 				groups = {
 					objective(1, {	-- 0/5 Soft Ruby Feather
-						provider = { "i", 198343 },	-- Soft Ruby Feather
+						providers = {
+							{ "i", 198343 },	-- Soft Ruby Feather
+							{ "o", 379037 },	-- Soft Ruby Feather
+						},
+						coord = { 61.1, 69.5, THE_WAKING_SHORES },
 					}),
 					objective(2, {	-- 0/3 Scrap of Fabric
 						provider = { "i", 198344 },	-- Scrap of Fabric
 					}),
 					objective(3, {	-- 0/1 Glass Bead
-						provider = { "i", 198345 },	-- Glass Bead
+						providers = {
+							{ "i", 198345 },	-- Glass Bead
+							{ "o", 379040 },	-- Glass Bead
+						},
+						coord = { 59.8, 71.4, THE_WAKING_SHORES },
 					}),
 					objective(4, {	-- 0/1 Rathestrasz slain
 						provider = { "n", 193995 },	-- Rathestrasz
@@ -2190,6 +2221,14 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				groups = {
 					objective(1, {	-- 0/12 Molten Binding Rings
 						provider = { "i", 191278 },	-- Molten Binding Rings
+						crs = {
+							186261,	-- Restless Lava
+							186336,	-- Blazing Manifestation
+							187785,	-- Surging Magma
+							188669,	-- Restless Lava
+							191363,	-- Manifested Inferno
+							201154,	-- Surging Magma
+						},
 					}),
 					i(194384),	-- Elemental Binding Ring
 				},

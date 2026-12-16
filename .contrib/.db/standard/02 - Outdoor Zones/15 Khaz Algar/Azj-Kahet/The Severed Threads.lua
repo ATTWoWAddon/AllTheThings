@@ -523,7 +523,10 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						coord = { 63.8, 26.3, NERUBAR_LOWER },
 						groups = {
 							objective(1, {	-- 0/4 Ritual Kobyss Spear
-								provider = { "i", 219429 },	-- Ritual Kobyss Spear
+								providers = {
+									{ "i", 219429 },	-- Ritual Kobyss Spear
+									{ "o", 439567 },	-- Ritual Kobyss Spear
+								},
 							}),
 						},
 					}),
@@ -646,6 +649,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						groups = {
 							objective(1, {	-- 0/6 Fetid Slime Sac
 								provider = { "i", 219228 },	-- Fetid Slime Sac
+								cr = 221060,	-- Pustulant Feaster
 							}),
 						},
 					}),
@@ -655,6 +659,17 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						groups = {
 							objective(1, {	-- 0/6 Swollen Kobyss Eye
 								provider = { "i", 219227 },	-- Swollen Kobyss Eye
+								crs = {
+									217714,	-- Hidden Drowner
+									217715,	-- Gutter Inhaler
+									217716,	-- Gutter Cramhunter
+									217717,	-- Gutter Scarfer
+									217718,	-- Gutter Gorger
+									217744,	-- Liverseeker
+									217745,	-- Yulgh the Tooth Collector
+									217747,	-- Grand Gluttony
+									223377,	-- Salien Carapiercer
+								},
 							}),
 						},
 					}),
@@ -668,6 +683,10 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						groups = {
 							objective(1, {	-- 0/4 Writhing Antennae
 								provider = { "i", 219254 },	-- Writhing Antennae
+								crs = {
+									220764,	-- Unsettled Snail
+									220765,	-- Juvenile Snail
+								},
 							}),
 						},
 					}),
@@ -786,6 +805,14 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						groups = {
 							objective(1, {	-- 0/1 Maddening Manifest
 								provider = { "i", 219350 },	-- Maddening Manifest
+								crs = {
+									220644,	-- Harvest Warden Izk'tilak
+									220712,	-- Black Blood Harvester
+									220727,	-- Harvest Overseer
+									220743,	-- Assistant Skitterling
+									222961,	-- Black Blood Harvester
+									223116,	-- Discordant Skitterling
+								},
 							}),
 						},
 					}),

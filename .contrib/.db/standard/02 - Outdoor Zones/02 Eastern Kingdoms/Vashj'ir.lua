@@ -2453,7 +2453,15 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 								provider = { "n", 41572 },	-- Rescue Balloon
 							}),
 							objective(3, {	-- 0/1 Rescue Flare
-								provider = { "i", 56188 },	-- Rescue Flare
+								providers = {
+									{ "i", 56188 },	-- Rescue Flare
+									{ "o", 203410 },	-- Survival Kit Remnants
+									{ "o", 203403 },	-- Survival Kit Remnants
+								},
+								coords = {
+									{ 50.4, 79.0, VASHJIR_SHIMMERING_EXPANSE },
+									{ 56.4, 80.3, VASHJIR_SHIMMERING_EXPANSE },
+								},
 							}),
 						},
 					}),
@@ -2471,7 +2479,15 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 								provider = { "n", 41572 },	-- Rescue Balloon
 							}),
 							objective(3, {	-- 0/1 Rescue Flare
-								provider = { "i", 56188 },	-- Rescue Flare
+								providers = {
+									{ "i", 56188 },	-- Rescue Flare
+									{ "o", 203410 },	-- Survival Kit Remnants
+									{ "o", 203403 },	-- Survival Kit Remnants
+								},
+								coords = {
+									{ 50.4, 79.0, VASHJIR_SHIMMERING_EXPANSE },
+									{ 56.4, 80.3, VASHJIR_SHIMMERING_EXPANSE },
+								},
 							}),
 						},
 					}),

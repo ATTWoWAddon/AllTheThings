@@ -131,7 +131,11 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 34.2, 17.4, TALADOR },
 								}),
 								objective(2, {	-- 0/1 Light of Exodus
-									provider = { "i", 118546 },	-- Light of Exodus
+									providers = {
+										{ "i", 118546 },	-- Light of Exodus
+										{ "o", 237296 },	-- Light of Exodus
+									},
+									coord = { 34.3, 17.4, TALADOR },
 								}),
 							},
 						}),
@@ -159,7 +163,11 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 34.2, 17.4, TALADOR },
 								}),
 								objective(2, {	-- 0/1 Light of Exodus
-									provider = { "i", 118546 },	-- Light of Exodus
+									providers = {
+										{ "i", 118546 },	-- Light of Exodus
+										{ "o", 237296 },	-- Light of Exodus
+									},
+									coord = { 34.3, 17.4, TALADOR },
 								}),
 							},
 						}),

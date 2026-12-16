@@ -138,6 +138,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						objective(1, {	-- 0/1 Kraul Guano
 							provider = { "i", 5801 },	-- Kraul Guano
+							crs = {
+								75247,	-- Groyat, the Blind Hunter
+								75466,	-- Vile Bat
+								75467,	-- Cave Bat
+							},
 						}),
 					},
 				}),
@@ -147,6 +152,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						objective(1, {	-- 0/1 Kraul Guano
 							provider = { "i", 5801 },	-- Kraul Guano
+							crs = {
+								75247,	-- Groyat, the Blind Hunter
+								75466,	-- Vile Bat
+								75467,	-- Cave Bat
+							},
 						}),
 					},
 				}),

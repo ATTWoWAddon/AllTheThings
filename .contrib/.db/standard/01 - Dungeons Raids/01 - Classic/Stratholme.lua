@@ -920,10 +920,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							objective(2, {	-- 0/1 Left Piece of Lord Valthalak's Amulet
 								questID = 8968,	-- The Left Piece of Lord Valthalak's Amulet [HUNTER, ROGUE]
 								provider = { "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
+								crs = {
+									16080,	-- Mor Grayhoof
+									16118,	-- Kormok
+								},
 							}),
 							objective(2, {	-- 0/1 Right Piece of Lord Valthalak's Amulet
 								questID = 8991,	-- The Right Piece of Lord Valthalak's Amulet [PRIEST, MAGE]
 								provider = { "i", 22046 },	-- Right Piece of Lord Valthalak's Amulet
+								crs = {
+									16080,	-- Mor Grayhoof
+									16097,	-- Isalien
+									16101,	-- Jarien
+									16118,	-- Kormok
+								},
 							}),
 							i(22329),	-- Scepter of Interminable Focus
 							i(22327),	-- Amulet of the Redeemed

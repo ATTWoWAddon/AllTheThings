@@ -137,13 +137,22 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 						provider = { "n", 253808 },	-- Orweyna's Belongings
 					}),
 					objective(2, {	-- 0/1 Har'old
-						provider = { "i", 256138 },	-- Har'old
+						providers = {
+							{ "i", 256138 },	-- Har'old
+							{ "o", 587388 },	-- Petalwing Nest
+						},
 					}),
 					objective(3, {	-- 0/1 Wooden Spoon
-						provider = { "i", 256143 },	-- Wooden Spoon
+						providers = {
+							{ "i", 256143 },	-- Wooden Spoon
+							{ "o", 587411 },	-- Petalwing Nest
+						},
 					}),
 					objective(4, {	-- 0/1 Bone Comb
-						provider = { "i", 256144 },	-- Bone Comb
+						providers = {
+							{ "i", 256144 },	-- Bone Comb
+							{ "o", 587412 },	-- Petalwing Nest
+						},
 					}),
 					objective(5, {	-- 0/1 Bird Whistle
 						providers = {
@@ -314,6 +323,17 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 					}),
 					objective(2, {	-- 0/6 Phytogenic Poison Part
 						provider = { "i", 269023 },	-- Phytogenic Poison Part
+						crs = {
+							244325,	-- Toxic Potatoad
+							244326,	-- Toxic Potatoadling
+							244338,	-- Wetland Terror
+							244340,	-- Lethal Lashling
+							244344,	-- Lethal Lasher
+							244349,	-- Potatoad Brute
+							244363,	-- Poisonous Firefly
+							244371,	-- Ahl'ua Chloroceros
+							244376,	-- Ahl'ua Bull
+						},
 					}),
 				},
 			}),

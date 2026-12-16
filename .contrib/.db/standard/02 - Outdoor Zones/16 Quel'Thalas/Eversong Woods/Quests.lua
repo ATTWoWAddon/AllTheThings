@@ -427,7 +427,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 							coord = { 47.1, 68.4, MAP.MIDNIGHT.EVERSONG_WOODS },
 						}),
 						objective(5, {	-- 0/1 Spare Pamphlets
-							provider = { "i", 243478 },	-- Spare Pamphlets
+							providers = {
+								{ "i", 243478 },	-- Spare Pamphlets
+								{ "o", 542854 },	-- Ominous Lockbox
+							},
 						}),
 						--
 						i(248051),	-- Corrupted Twilight Cowl

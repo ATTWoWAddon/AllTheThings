@@ -193,6 +193,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 				groups = {
 					objective(1, {	-- 0/10 Shadowguard Intelligence
 						provider = { "i", 259029 },	-- Shadowguard Intelligence
+						crs = {
+							239422,	-- Overcroft Militant
+							239438,	-- Overcroft Skypiercer
+							239439,	-- Overcroft Automaton
+							239440,	-- Overcroft Ascendant
+							239441,	-- Overcroft Technician
+							244634,	-- Overcroft Engineer
+							244635,	-- Overcroft Adept
+							244836,	-- Overcroft Inquisitor
+						},
 					}),
 					i(259029, {	-- Shadowguard Intelligence (QI!)
 						sourceID = 301830,

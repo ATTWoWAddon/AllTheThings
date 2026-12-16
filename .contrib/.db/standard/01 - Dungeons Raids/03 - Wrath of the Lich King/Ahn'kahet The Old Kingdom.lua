@@ -155,6 +155,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					groups = {
 						objective(1, {	-- 0/6 Grotesque Fungus
 							provider = { "i", 43511 },	-- Grotesque Fungus
+							cr = 30329,	-- Savage Cave Beast
 						}),
 					},
 				}),

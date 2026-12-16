@@ -73,6 +73,7 @@ root(ROOTS.ExpansionFeatures,
 					groups = {
 						objective(1, {	-- 0/1 Pure Solium Band
 							provider = { "i", 114780 },	-- Pure Solium Band
+							cr = 76266,	-- High Sage Viryx
 						}),
 					},
 				}),
@@ -118,7 +119,10 @@ root(ROOTS.ExpansionFeatures,
 					},
 					groups = {
 						objective(1, {	-- 0/1 Core of Iron
-							provider = { "i", 114107 },	-- Core of Iron
+							providers = {
+								{ "i", 114107 },	-- Core of Iron
+								{ "o", 233775 },	-- Engine Access
+							},
 						}),
 					},
 				}),
@@ -133,6 +137,7 @@ root(ROOTS.ExpansionFeatures,
 					groups = {
 						objective(1, {	-- 0/1 Core of Life
 							provider = { "i", 114138 },	-- Core of Life
+							cr = 83846,	-- Yalnu
 						}),
 					},
 				}),
@@ -244,9 +249,11 @@ root(ROOTS.ExpansionFeatures,
 					groups = {
 						objective(1, {	-- 0/1 Felbreaker's Tome
 							provider = { "i", 115288 },	-- Felbreaker's Tome
+							cr = 79015,	-- Ko'ragh <Breaker of Magic>
 						}),
 						objective(2, {	-- 0/1 Sigil of the Sorcerer King
 							provider = { "i", 115289 },	-- Sigil of the Sorcerer King
+							cr = 77428,	-- Imperator Mar'gok <Sorcerer King>
 						}),
 						i(115288, {	-- Felbreaker's Tome (QI!)
 							cr = 79015,	-- Ko'ragh <Breaker of Magic>
@@ -378,6 +385,10 @@ root(ROOTS.ExpansionFeatures,
 					groups = {
 						objective(1, {	-- 0/1 Heart of the Fury
 							provider = { "i", 115479 },	-- Heart of the Fury
+							crs = {
+								76806,	-- Heart of the Mountain
+								76809,	-- Foreman Feldspar
+							},
 						}),
 					},
 				}),
@@ -392,6 +403,10 @@ root(ROOTS.ExpansionFeatures,
 					groups = {
 						objective(1, {	-- 0/1 Flamebender's Tome
 							provider = { "i", 115493 },	-- Flamebender's Tome
+							crs = {
+								76814,	-- Flamebender Ka'graz <Shaman of the Burning Blade>
+								88624,	-- Winter Veil Flamebender Ka'graz
+							},
 						}),
 					},
 				}),
@@ -405,7 +420,10 @@ root(ROOTS.ExpansionFeatures,
 					},
 					groups = {
 						objective(1, {	-- 0/1 Draenic Thaumaturgical Orb
-							provider = { "i", 115494 },	-- Draenic Thaumaturgical Orb
+							providers = {
+								{ "i", 115494 },	-- Draenic Thaumaturgical Orb
+								{ "o", 234745 },	-- Stolen Sha'tari Vault
+							},
 						}),
 					},
 				}),
@@ -439,6 +457,7 @@ root(ROOTS.ExpansionFeatures,
 					groups = {
 						objective(1, {	-- 0/1 Blackhand's Severed Arm
 							provider = { "i", 115523 },	-- Blackhand's Severed Arm
+							cr = 77325,	-- Blackhand <Warlord of the Blackrock>
 						}),
 						un(REMOVED_FROM_GAME, ach(9642, { crit(26487) }) ),	-- Chapter III: The Foundry Falls
 					},
@@ -533,7 +552,10 @@ root(ROOTS.ExpansionFeatures,
 					},
 					groups = {
 						objective(2, {	-- 0/1 Orb of Dominion
-							provider = { "i", 122155 },	-- Orb of Dominion
+							providers = {
+								{ "i", 122155 },	-- Orb of Dominion
+								{ "o", 240124 },	-- Orb of Dominion
+							},
 						}),
 					},
 				}),

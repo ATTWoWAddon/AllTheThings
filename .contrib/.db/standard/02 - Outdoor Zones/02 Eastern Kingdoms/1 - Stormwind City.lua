@@ -2528,7 +2528,22 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Missing Parts
-						provider = { "i", 60757 },	-- Missing Parts
+						providers = {
+							{ "i", 60757 },	-- Missing Parts
+							{ "o", 205144 },	-- Missing Parts
+						},
+						coords = {
+							{ 27.4, 14.2, STORMWIND_CITY },
+							{ 27.4, 20.6, STORMWIND_CITY },
+							{ 27.4, 24.2, STORMWIND_CITY },
+							{ 27.4, 31.4, STORMWIND_CITY },
+							{ 28.4, 7.1, STORMWIND_CITY },
+							{ 28.4, 28.2, STORMWIND_CITY },
+							{ 28.4, 38.4, STORMWIND_CITY },
+							{ 28.9, 34.2, STORMWIND_CITY },
+							{ 29.3, 39.5, STORMWIND_CITY },
+							{ 29.4, 22.4, STORMWIND_CITY },
+						},
 					}),
 					i(63927),	-- Machine-Linker Girdle
 					i(63926),	-- Reconstructing Hauberk

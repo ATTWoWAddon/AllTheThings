@@ -58,6 +58,15 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				groups = {
 					objective(1, {	-- 0/8 Frosty Foraged Foods
 						provider = { "i", 202244 },	-- Frosty Foraged Foods
+						crs = {
+							199276,	-- Charfrost Pillager
+							199278,	-- Charfrost Marauder
+							199282,	-- Charfrost Raider
+							199284,	-- Charfrost Looter
+							199289,	-- Charfrost Overseer
+							199290,	-- Charfrost Taskmaster
+							199822,	-- Snowstone Crusher
+						},
 					}),
 				},
 			}),
@@ -119,7 +128,15 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 25
 				groups = {
 					objective(1, {	-- 0/8 Honeyfreeze Honey
-						provider = { "i", 202243 },	-- Honeyfreeze Honey
+						providers = {
+							{ "i", 202243 },	-- Honeyfreeze Honey
+							{ "o", 385989 },	-- Honeyfreeze Honeycomb
+							{ "o", 385968 },	-- Honeyfreeze Honeycomb
+						},
+						coords = {
+							{ 62.3, 18.8, THE_AZURE_SPAN },
+							{ 63.0, 20.7, THE_AZURE_SPAN },
+						},
 					}),
 				},
 			}),
@@ -265,7 +282,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 75
 				groups = {
 					objective(1, {	-- 0/1 Scribbled Bark Chunks
-						provider = { "i", 198834 },	-- Scribbled Bark Chunks
+						providers = {
+							{ "i", 198834 },	-- Scribbled Bark Chunks
+							{ "o", 380841 },	-- Stolen Winterpelt Crate
+						},
+						coord = { 70.6, 31.7, THE_AZURE_SPAN },
 					}),
 					i(202264),	-- Defender of the Winterpelt
 				},

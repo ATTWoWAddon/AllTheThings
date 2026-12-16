@@ -1371,6 +1371,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "浸水的書籍",
 		},
 	},
+[423909] = {
+		readable = "Missing Key",
+		model = 970204,
+		text = {
+			en = "Missing Key",
+		},
+	},
 [423958] = {
 		readable = "Arathi Chest",
 		model = 5154231,
@@ -2479,6 +2486,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 		model = 4498650,
 		text = {
 			en = "Scribe's Drafting Table",
+		},
+	},
+[429003] = {
+		readable = "Crate of Candles",
+		model = 5348713,
+		text = {
+			en = "Crate of Candles",
 		},
 	},
 [429301] = {

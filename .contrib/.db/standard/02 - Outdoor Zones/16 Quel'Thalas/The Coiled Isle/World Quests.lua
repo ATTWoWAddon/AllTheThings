@@ -20,7 +20,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 				coord = { 64.7, 60.6, MAP.MIDNIGHT.THE_COILED_ISLE },
 				groups = {
 					objective(2, {	-- 0/1 Knotted Swamp Stick
-						provider = { "i", 265622 },	-- Knotted Swamp Stick
+						providers = {
+							{ "i", 265622 },	-- Knotted Swamp Stick
+							{ "o", 619935 },	-- Rotted Swampwood
+						},
 					}),
 				},
 			}),
@@ -204,7 +207,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 				coord = { 66.0, 38.0, MAP.MIDNIGHT.THE_COILED_ISLE },
 				groups = {
 					objective(1, {	-- 0/12 Swamp Apple
-						provider = { "i", 260420 },	-- Swamp Apple
+						providers = {
+							{ "i", 260420 },	-- Swamp Apple
+							{ "o", 615898 },	-- Swamp Apple
+						},
 					}),
 					i(260420),	-- Swamp Apple
 				},
@@ -215,6 +221,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 				groups = {
 					objective(1, {	-- 0/10 Swirling Ectoplasm
 						provider = { "i", 267085 },	-- Swirling Ectoplasm
+						crs = {
+							256676,	-- Soulcoiler Cultist
+							256743,	-- Frayed Defender
+							256744,	-- Frayed Spellslinger
+							256745,	-- Frayed Scout
+							256755,	-- Frayed Priestess
+							256777,	-- Soulcoiler Cultist
+						},
 					}),
 					objective(3, {	-- 0/1 Ki'clak fed
 						provider = { "n", 256872 },	-- Ki'clak <The Snip Snapper>

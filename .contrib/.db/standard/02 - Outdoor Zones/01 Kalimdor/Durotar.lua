@@ -1879,7 +1879,18 @@ maproot(KALIMDOR, DUROTAR, {
 						races = HORDE_ONLY,
 						groups = {
 							objective(1, {	-- 0/1 Thazz'ril's Pick
-								provider = { "i", 16332 },	-- Thazz'ril's Pick
+								providers = {
+									{ "i", 16332 },	-- Thazz'ril's Pick
+									{ "o", 178087 },	-- Thazz'ril's Pick
+								},
+								coords = {
+									{ 41.2, 52.2, DUROTAR },
+									{ 41.4, 50.4, DUROTAR },
+									{ 41.4, 53.8, DUROTAR },
+									{ 42.5, 53.1, DUROTAR },
+									{ 43.8, 53.8, DUROTAR },
+									{ 77.9, 49.5, DUROTAR },
+								},
 							}),
 						},
 					}),

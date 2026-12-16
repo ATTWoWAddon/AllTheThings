@@ -1992,6 +1992,7 @@ maproot(KALIMDOR, ASHENVALE, {
 					-- #if BEFORE WRATH
 					objective(1, {	-- 0/1 Ran Bloodtooth's Skull
 						provider = { "i", 5388 },	-- Ran Bloodtooth's Skull
+						cr = 3696,	-- Ran Bloodtooth
 					}),
 					objective(2, {	-- 0/1 Dartol's Rod of Transformation
 						provider = { "i", 5462 },	-- Dartol's Rod of Transformation
@@ -2087,7 +2088,23 @@ maproot(KALIMDOR, ASHENVALE, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/10 Warsong Lumber
-						provider = { "i", 23776 },	-- Warsong Lumber
+						providers = {
+							{ "i", 23776 },	-- Warsong Lumber
+							{ "o", 181687 },	-- Warsong Lumber Pile
+							{ "o", 181686 },	-- Warsong Lumber Pile
+						},
+						coords = {
+							{ 83.1, 60.2, ASHENVALE },
+							{ 83.8, 58.0, ASHENVALE },
+							{ 83.8, 59.1, ASHENVALE },
+							{ 84.5, 60.5, ASHENVALE },
+							{ 85.5, 59.1, ASHENVALE },
+							{ 85.7, 62.2, ASHENVALE },
+							{ 86.3, 52.8, ASHENVALE },
+							{ 86.7, 56.3, ASHENVALE },
+							{ 86.8, 55.0, ASHENVALE },
+							{ 86.8, 61.0, ASHENVALE },
+						},
 					}),
 				},
 			}),

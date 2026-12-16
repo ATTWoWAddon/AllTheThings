@@ -80,7 +80,18 @@ maproot(KHAZ_ALGAR, KARESH, {
 								coord = { 46.6, 36.8, KARESH_TAZAVESH },
 							}),
 							objective(3, {	-- 0/10 Missing Imports
-								provider = { "i", 242535 },	-- Missing Imports
+								providers = {
+									{ "i", 242535 },	-- Missing Imports
+									{ "o", 532318 },	-- Shadowtrade Imports
+									{ "o", 532317 },	-- Shadowtrade Imports
+									{ "o", 532321 },	-- Shadowtrade Imports
+									{ "o", 532323 },	-- Shadowtrade Imports
+									{ "o", 532322 },	-- Shadowtrade Imports
+								},
+								coords = {
+									{ 46.7, 35.4, KARESH_TAZAVESH },
+									{ 46.9, 36.5, KARESH_TAZAVESH },
+								},
 							}),
 							i(242535, {	-- Missing Imports (QI!)
 								coord = { 46.8, 35.7, KARESH_TAZAVESH },
@@ -191,6 +202,10 @@ maproot(KHAZ_ALGAR, KARESH, {
 							}),
 							objective(3, {	-- 0/3 Backfire Wish Bracelet
 								provider = { "i", 243050 },	-- Backfire Wish Bracelet
+								crs = {
+									242517,	-- Shadowed Fateshaper
+									245706,	-- Shadowguard Fatestealer
+								},
 							}),
 							objective(4, {	-- 0/1 Expired Luck Potion
 								provider = { "i", 243053 },	-- Expired Luck Potion

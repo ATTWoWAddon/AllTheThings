@@ -499,7 +499,11 @@ maproot(DRAENOR, TALADOR, {
 							coord = { 64.2, 81.8, TALADOR },
 						}),
 						objective(2, {	-- 0/1 Arcane Nexus
-							provider = { "i", 112196 },	-- Arcane Nexus
+							providers = {
+								{ "i", 112196 },	-- Arcane Nexus
+								{ "o", 231056 },	-- Arcane Nexus
+							},
+							coord = { 64.3, 81.8, TALADOR },
 						}),
 						i(112521),	-- Auchenai Keeper Hood
 						i(112522),	-- Sha'tari Deadeye Helm
@@ -523,7 +527,11 @@ maproot(DRAENOR, TALADOR, {
 							coord = { 64.2, 81.8, TALADOR },
 						}),
 						objective(2, {	-- 0/1 Arcane Nexus
-							provider = { "i", 112196 },	-- Arcane Nexus
+							providers = {
+								{ "i", 112196 },	-- Arcane Nexus
+								{ "o", 231056 },	-- Arcane Nexus
+							},
+							coord = { 64.3, 81.8, TALADOR },
 						}),
 						i(112521),	-- Auchenai Keeper Hood
 						i(112522),	-- Sha'tari Deadeye Helm
@@ -787,7 +795,21 @@ maproot(DRAENOR, TALADOR, {
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(1, {	-- 0/12 Jovite Ore
-							provider = { "i", 111906 },	-- Jovite Ore
+							providers = {
+								{ "i", 111906 },	-- Jovite Ore
+								{ "o", 230268 },	-- Jovite Ore
+							},
+							coords = {
+								{ 75.8, 21.8, TALADOR },
+								{ 76.2, 19.6, TALADOR },
+								{ 77.0, 18.4, TALADOR },
+								{ 78.0, 18.0, TALADOR },
+								{ 78.3, 15.9, TALADOR },
+								{ 78.6, 14.4, TALADOR },
+								{ 78.6, 19.0, TALADOR },
+								{ 79.4, 16.7, TALADOR },
+								{ 79.6, 17.9, TALADOR },
+							},
 						}),
 					},
 				}),
@@ -798,7 +820,21 @@ maproot(DRAENOR, TALADOR, {
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/12 Jovite Ore
-							provider = { "i", 111906 },	-- Jovite Ore
+							providers = {
+								{ "i", 111906 },	-- Jovite Ore
+								{ "o", 230268 },	-- Jovite Ore
+							},
+							coords = {
+								{ 75.8, 21.8, TALADOR },
+								{ 76.2, 19.6, TALADOR },
+								{ 77.0, 18.4, TALADOR },
+								{ 78.0, 18.0, TALADOR },
+								{ 78.3, 15.9, TALADOR },
+								{ 78.6, 14.4, TALADOR },
+								{ 78.6, 19.0, TALADOR },
+								{ 79.4, 16.7, TALADOR },
+								{ 79.6, 17.9, TALADOR },
+							},
 						}),
 					},
 				}),
@@ -1487,7 +1523,17 @@ maproot(DRAENOR, TALADOR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/10 Unrefined Power Crystals
-						provider = { "i", 110391 },	-- Unrefined Power Crystals
+						providers = {
+							{ "i", 110391 },	-- Unrefined Power Crystals
+							{ "o", 229160 },	-- Jorune Crystals
+							{ "o", 229152 },	-- Jorune Crystals
+							{ "o", 229165 },	-- Arcane Crystals
+						},
+						coords = {
+							{ 51.8, 50.5, TALADOR },
+							{ 52.4, 47.9, TALADOR },
+							{ 52.9, 49.6, TALADOR },
+						},
 					}),
 				},
 			}),
@@ -1862,7 +1908,22 @@ maproot(DRAENOR, TALADOR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/6 Iron Horde Explosives
-						provider = { "i", 107855 },	-- Iron Horde Explosives
+						providers = {
+							{ "i", 107855 },	-- Iron Horde Explosives
+							{ "o", 225731 },	-- Iron Horde Explosives
+						},
+						coords = {
+							{ 54.1, 16.1, TALADOR },
+							{ 54.2, 17.9, TALADOR },
+							{ 54.6, 15.0, TALADOR },
+							{ 54.7, 9.4, TALADOR },
+							{ 55.8, 10.4, TALADOR },
+							{ 55.9, 14.8, TALADOR },
+							{ 56.0, 11.8, TALADOR },
+							{ 56.2, 13.6, TALADOR },
+							{ 62.4, 30.0, TALADOR },
+							{ 63.2, 31.0, TALADOR },
+						},
 					}),
 				},
 			}),
@@ -1876,7 +1937,22 @@ maproot(DRAENOR, TALADOR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/6 Iron Horde Explosives
-						provider = { "i", 107855 },	-- Iron Horde Explosives
+						providers = {
+							{ "i", 107855 },	-- Iron Horde Explosives
+							{ "o", 225731 },	-- Iron Horde Explosives
+						},
+						coords = {
+							{ 54.1, 16.1, TALADOR },
+							{ 54.2, 17.9, TALADOR },
+							{ 54.6, 15.0, TALADOR },
+							{ 54.7, 9.4, TALADOR },
+							{ 55.8, 10.4, TALADOR },
+							{ 55.9, 14.8, TALADOR },
+							{ 56.0, 11.8, TALADOR },
+							{ 56.2, 13.6, TALADOR },
+							{ 62.4, 30.0, TALADOR },
+							{ 63.2, 31.0, TALADOR },
+						},
 					}),
 				},
 			}),
@@ -1900,7 +1976,11 @@ maproot(DRAENOR, TALADOR, {
 						coord = { 65.6, 86.8, TALADOR },
 					}),
 					objective(2, {	-- 0/1 Sha'tari
-						provider = { "i", 110683 },	-- Sha'tari
+						providers = {
+							{ "i", 110683 },	-- Sha'tari
+							{ "o", 229596 },	-- Sha'tari
+						},
+						coord = { 65.8, 86.8, TALADOR },
 					}),
 					i(112528),	-- Auchenai Keeper Robe
 					i(112510),	-- Sha'tari Deadeye Vest
@@ -1919,7 +1999,11 @@ maproot(DRAENOR, TALADOR, {
 						coord = { 65.6, 86.8, TALADOR },
 					}),
 					objective(2, {	-- 0/1 Sha'tari
-						provider = { "i", 110683 },	-- Sha'tari
+						providers = {
+							{ "i", 110683 },	-- Sha'tari
+							{ "o", 229596 },	-- Sha'tari
+						},
+						coord = { 65.8, 86.8, TALADOR },
 					}),
 					i(112528),	-- Auchenai Keeper Robe
 					i(112510),	-- Sha'tari Deadeye Vest
@@ -1937,7 +2021,11 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 49.1, 88.0, TALADOR },
 				groups = {
 					objective(1, {	-- 0/1 Auchenai Torch
-						provider = { "i", 108886 },	-- Auchenai Torch
+						providers = {
+							{ "i", 108886 },	-- Auchenai Torch
+							{ "o", 227067 },	-- Forge
+						},
+						coord = { 49.3, 87.9, TALADOR },
 					}),
 				},
 			}),
@@ -2045,10 +2133,30 @@ maproot(DRAENOR, TALADOR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Sack of Supplies
-						provider = { "i", 111735 },	-- Sack of Supplies
+						providers = {
+							{ "i", 111735 },	-- Sack of Supplies
+							{ "o", 230729 },	-- Sack of Supplies
+							{ "o", 230728 },	-- Sack of Supplies
+						},
+						coords = {
+							{ 68.4, 30.4, TALADOR },
+							{ 68.9, 28.9, TALADOR },
+							{ 69.5, 27.9, TALADOR },
+						},
 					}),
 					objective(2, {	-- 0/5 Garrison Records
-						provider = { "i", 111736 },	-- Garrison Records
+						providers = {
+							{ "i", 111736 },	-- Garrison Records
+							{ "o", 230734 },	-- Garrison Records
+							{ "o", 230735 },	-- Garrison Records
+							{ "o", 230733 },	-- Garrison Records
+						},
+						coords = {
+							{ 67.6, 30.4, TALADOR },
+							{ 68.0, 31.5, TALADOR },
+							{ 69.4, 27.8, TALADOR },
+							{ 68.6, 29.7, TALADOR },
+						},
 					}),
 				},
 			}),
@@ -2067,13 +2175,25 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 50.5, 87.5, TALADOR },
 				groups = {
 					objective(1, {	-- 0/1 Telmor Registry
-						provider = { "i", 108896 },	-- Telmor Registry
+						providers = {
+							{ "i", 108896 },	-- Telmor Registry
+							{ "o", 227054 },	-- Telmor Registry
+						},
+						coord = { 49.2, 87.9, TALADOR },
 					}),
 					objective(2, {	-- 0/1 Auchenai Prayerbook
-						provider = { "i", 109622 },	-- Auchenai Prayerbook
+						providers = {
+							{ "i", 109622 },	-- Auchenai Prayerbook
+							{ "o", 227959 },	-- Auchenai Prayerbook
+						},
+						coord = { 49.3, 90.8, TALADOR },
 					}),
 					objective(3, {	-- 0/1 Leafshadow
-						provider = { "i", 108897 },	-- Leafshadow
+						providers = {
+							{ "i", 108897 },	-- Leafshadow
+							{ "o", 227055 },	-- Leafshadow
+						},
+						coord = { 47.4, 88.9, TALADOR },
 					}),
 				},
 			}),
@@ -2250,13 +2370,31 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 73.0, 38.7, TALADOR },
 				groups = {
 					objective(1, {	-- 0/1 Crystal-Shaper's Tools
-						provider = { "i", 107851 },	-- Crystal-Shaper's Tools
+						providers = {
+							{ "i", 107851 },	-- Crystal-Shaper's Tools
+							{ "o", 225745 },	-- Crystal-Shaper's Tools
+						},
+						coords = {
+							{ 75.8, 44.4, TALADOR },
+							{ 77.5, 41.3, TALADOR },
+						},
 					}),
 					objective(2, {	-- 0/1 Melani's Doll
-						provider = { "i", 107856 },	-- Melani's Doll
+						providers = {
+							{ "i", 107856 },	-- Melani's Doll
+							{ "o", 225746 },	-- Melani's Doll
+						},
+						coord = { 77.9, 43.1, TALADOR },
 					}),
 					objective(3, {	-- 0/1 Annals of Aruuna
-						provider = { "i", 107859 },	-- Annals of Aruuna
+						providers = {
+							{ "i", 107859 },	-- Annals of Aruuna
+							{ "o", 225748 },	-- Annals of Aruuna
+						},
+						coords = {
+							{ 75.4, 44.1, TALADOR },
+							{ 78.2, 43.8, TALADOR },
+						},
 					}),
 					i(112531),	-- Auchenai Keeper Mantle
 					i(112532),	-- Sha'tari Deadeye Monnion
@@ -2534,7 +2672,11 @@ maproot(DRAENOR, TALADOR, {
 						coord = { 44.6, 90.8, TALADOR },
 					}),
 					objective(2, {	-- 0/1 Auch'naaru
-						provider = { "i", 109197 },	-- Auch'naaru
+						providers = {
+							{ "i", 109197 },	-- Auch'naaru
+							{ "o", 229654 },	-- Auch'naaru
+						},
+						coord = { 44.4, 90.9, TALADOR },
 					}),
 					i(113045),	-- Restalaan's Greatsword
 					i(113047),	-- Restalaan's Longsword
@@ -2562,7 +2704,11 @@ maproot(DRAENOR, TALADOR, {
 						coord = { 56.4, 62.8, TALADOR },
 					}),
 					objective(2, {	-- 0/1 Karab'uun
-						provider = { "i", 108733 },	-- Karab'uun
+						providers = {
+							{ "i", 108733 },	-- Karab'uun
+							{ "o", 229269 },	-- Karab'uun
+						},
+						coord = { 56.7, 62.4, TALADOR },
 					}),
 					i(113031),	-- Eredar Soulchain
 					i(119087),	-- Legion Lord's Gorget
@@ -2879,6 +3025,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = {
 					objective(1, {	-- 0/1 Kil'uun's Beak
 						provider = { "i", 112380 },	-- Kil'uun's Beak
+						cr = 77430,	-- Kil'uun
 					}),
 					i(112534),	-- Auchenai Keeper Cord
 					i(112578),	-- Talador Hunting Rifle
@@ -2900,6 +3047,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = {
 					objective(1, {	-- 0/1 Kil'uun's Beak
 						provider = { "i", 112380 },	-- Kil'uun's Beak
+						cr = 77430,	-- Kil'uun
 					}),
 					i(112534),	-- Auchenai Keeper Cord
 					i(112578),	-- Talador Hunting Rifle
@@ -2968,10 +3116,19 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 68.4, 19.3, 536 },
 				groups = {
 					objective(1, {	-- 0/6 Arkonite Crystal
-						provider = { "i", 110253 },	-- Arkonite Crystal
+						providers = {
+							{ "i", 110253 },	-- Arkonite Crystal
+							{ "o", 229419 },	-- Arkonite Crystal
+							{ "o", 229422 },	-- Arkonite Crystal
+							{ "o", 229420 },	-- Arkonite Crystal
+							{ "o", 229027 },	-- Arkonite Crystal
+						},
 					}),
 					objective(2, {	-- 0/1 Arkonite Pylon
-						provider = { "i", 110271 },	-- Arkonite Pylon
+						providers = {
+							{ "i", 110271 },	-- Arkonite Pylon
+							{ "o", 229034 },	-- Arkonite Pylon
+						},
 					}),
 				},
 			}),
@@ -2999,10 +3156,34 @@ maproot(DRAENOR, TALADOR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Footman Longsword
-						provider = { "i", 111808 },	-- Footman Longsword
+						providers = {
+							{ "i", 111808 },	-- Footman Longsword
+							{ "o", 230751 },	-- Footman Longsword
+							{ "o", 230752 },	-- Footman Longsword
+						},
+						coords = {
+							{ 71.1, 20.9, TALADOR },
+							{ 71.4, 19.3, TALADOR },
+							{ 72.0, 17.8, TALADOR },
+							{ 72.4, 22.2, TALADOR },
+							{ 73.1, 17.7, TALADOR },
+							{ 73.1, 19.3, TALADOR },
+							{ 73.6, 20.4, TALADOR },
+							{ 73.0, 16.4, TALADOR },
+						},
 					}),
 					objective(2, {	-- 0/5 Thunderbrew Keg
-						provider = { "i", 111809 },	-- Thunderbrew Keg
+						providers = {
+							{ "i", 111809 },	-- Thunderbrew Keg
+							{ "o", 230753 },	-- Thunderbrew Keg
+						},
+						coords = {
+							{ 71.6, 20.8, TALADOR },
+							{ 72.0, 17.8, TALADOR },
+							{ 72.5, 22.2, TALADOR },
+							{ 73.1, 17.7, TALADOR },
+							{ 73.6, 20.4, TALADOR },
+						},
 					}),
 				},
 			}),

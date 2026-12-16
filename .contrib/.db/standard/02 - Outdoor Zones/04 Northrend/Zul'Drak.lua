@@ -216,7 +216,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qi = 39664,	-- Scepter of Domination (PQI!)
 					groups = {
 						objective(1, {	-- 0/1 Drakuru's Skull
-							provider = { "i", 40425 },	-- Drakuru's Skull
+							providers = {
+								{ "i", 40425 },	-- Drakuru's Skull
+								{ "o", 191458 },	-- Drakuru's Skull
+							},
+							coord = { 28.6, 44.7, ZULDRAK },
 						}),
 						objective(2, {	-- 0/1 Drakuru's Last Wish
 							provider = { "i", 43059 },	-- Drakuru's Last Wish
@@ -609,7 +613,19 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 14.1, 73.8, ZULDRAK },
 					groups = {
 						objective(2, {	-- 0/5 Harvested Blight Crystal
-							provider = { "i", 39159 },	-- Harvested Blight Crystal
+							providers = {
+								{ "i", 39159 },	-- Harvested Blight Crystal
+								{ "o", 190720 },	-- Harvested Blight Crystal
+							},
+							coords = {
+								{ 27.1, 44.0, ZULDRAK },
+								{ 27.3, 42.8, ZULDRAK },
+								{ 27.9, 46.9, ZULDRAK },
+								{ 28.3, 42.8, ZULDRAK },
+								{ 28.9, 46.9, ZULDRAK },
+								{ 29.3, 43.3, ZULDRAK },
+								{ 29.7, 45.7, ZULDRAK },
+							},
 						}),
 					},
 				}),
@@ -635,7 +651,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 59.9, 57.9, ZULDRAK },
 					groups = {
 						objective(1, {	-- 0/12 Zol'Maz Stronghold Cache
-							provider = { "i", 39301 },	-- Zol'Maz Stronghold Cache
+							providers = {
+								{ "i", 39301 },	-- Zol'Maz Stronghold Cache
+								{ "o", 190836 },	-- Zol'Maz Stronghold Cache
+							},
+							coords = {
+								{ 63.4, 34.9, ZULDRAK },
+								{ 63.4, 36.3, ZULDRAK },
+								{ 63.8, 38.0, ZULDRAK },
+								{ 64.7, 33.4, ZULDRAK },
+								{ 64.9, 35.6, ZULDRAK },
+								{ 65.3, 37.1, ZULDRAK },
+								{ 65.3, 38.1, ZULDRAK },
+								{ 65.4, 34.6, ZULDRAK },
+								{ 66.1, 36.1, ZULDRAK },
+								{ 66.2, 33.6, ZULDRAK },
+							},
 						}),
 						objective(2, {	-- 0/3 Tiki Hex Remover
 							provider = { "i", 39305 },	-- Tiki Hex Remover
@@ -777,7 +808,25 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 25.2, 63.8, ZULDRAK },
 					groups = {
 						objective(1, {	-- 0/10 Scourge Scrap Metal
-							provider = { "i", 41399 },	-- Scourge Scrap Metal
+							providers = {
+								{ "i", 41399 },	-- Scourge Scrap Metal
+								{ "o", 191781 },	-- Scourge Scrap Metal
+								{ "o", 191782 },	-- Scourge Scrap Metal
+								{ "o", 191783 },	-- Scourge Scrap Metal
+								{ "o", 191780 },	-- Scourge Scrap Metal
+							},
+							coords = {
+								{ 14.0, 59.7, ZULDRAK },
+								{ 14.3, 61.7, ZULDRAK },
+								{ 14.9, 55.6, ZULDRAK },
+								{ 15.3, 57.9, ZULDRAK },
+								{ 15.6, 62.6, ZULDRAK },
+								{ 15.8, 61.3, ZULDRAK },
+								{ 16.0, 60.0, ZULDRAK },
+								{ 16.3, 55.9, ZULDRAK },
+								{ 16.8, 54.4, ZULDRAK },
+								{ 17.1, 62.2, ZULDRAK },
+							},
 						}),
 					},
 				}),
@@ -1024,7 +1073,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 59.9, 57.9, ZULDRAK },
 					groups = {
 						objective(1, {	-- 0/10 Har'koan Relic
-							provider = { "i", 38677 },	-- Har'koan Relic
+							providers = {
+								{ "i", 38677 },	-- Har'koan Relic
+								{ "o", 190633 },	-- Har'koan Relic
+							},
+							coords = {
+								{ 59.4, 68.4, ZULDRAK },
+								{ 60.1, 71.1, ZULDRAK },
+								{ 60.4, 69.8, ZULDRAK },
+								{ 60.7, 68.7, ZULDRAK },
+								{ 61.2, 73.3, ZULDRAK },
+								{ 61.6, 65.4, ZULDRAK },
+								{ 61.6, 67.1, ZULDRAK },
+								{ 61.7, 70.0, ZULDRAK },
+								{ 61.8, 71.2, ZULDRAK },
+								{ 62.0, 68.1, ZULDRAK },
+							},
 						}),
 					},
 				}),
@@ -1085,7 +1149,24 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 75.3, 58.6, ZULDRAK },
 					groups = {
 						objective(1, {	-- 0/10 Underworld Power Fragment
-							provider = { "i", 39156 },	-- Underworld Power Fragment
+							providers = {
+								{ "i", 39156 },	-- Underworld Power Fragment
+								{ "o", 190718 },	-- Underworld Power Fragment
+								{ "o", 190719 },	-- Underworld Power Fragment
+								{ "o", 190717 },	-- Underworld Power Fragment
+							},
+							coords = {
+								{ 68.6, 56.4, ZULDRAK },
+								{ 68.7, 60.6, ZULDRAK },
+								{ 69.3, 58.4, ZULDRAK },
+								{ 69.6, 54.8, ZULDRAK },
+								{ 69.7, 56.1, ZULDRAK },
+								{ 69.9, 59.8, ZULDRAK },
+								{ 69.9, 62.2, ZULDRAK },
+								{ 70.3, 57.1, ZULDRAK },
+								{ 71.2, 54.9, ZULDRAK },
+								{ 71.2, 61.1, ZULDRAK },
+							},
 						}),
 					},
 				}),
@@ -1402,15 +1483,25 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Key of Warlord Zol'Maz
 							provider = { "i", 39318 },	-- Key of Warlord Zol'Maz
+							cr = 28902,	-- Warlord Zol'Maz
 						}),
 						objective(2, {	-- 0/1 Drek'Maz's Tiki
 							provider = { "i", 39315 },	-- Drek'Maz's Tiki
+							crs = {
+								28882,	-- Enchanted Tiki Warrior
+								28918,	-- Drek'Maz <Warlord Zol'Maz's Son>
+							},
 						}),
 						objective(3, {	-- 0/1 Tiri's Magical Incantation
 							provider = { "i", 39316 },	-- Tiri's Magical Incantation
+							crs = {
+								28882,	-- Enchanted Tiki Warrior
+								28916,	-- Tiri <Warlord Zol'Maz's Wife>
+							},
 						}),
 						objective(4, {	-- 0/1 Yara's Sword
 							provider = { "i", 39313 },	-- Yara's Sword
+							cr = 28917,	-- Yara <Warlord Zol'Maz's Daughter>
 						}),
 					},
 				}),
@@ -1421,13 +1512,34 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sym = {{ "select", "itemID", 20390 }},	-- Candy Bar
 					groups = {
 						objective(1, {	-- 0/1 Treasure of Kutube'sa
-							provider = { "i", 38637 },	-- Treasure of Kutube'sa
+							providers = {
+								{ "i", 38637 },	-- Treasure of Kutube'sa
+								{ "o", 190614 },	-- Treasure of Kutube'sa
+							},
+							coords = {
+								{ 57.3, 63.5, ZULDRAK },
+								{ 57.4, 62.4, ZULDRAK },
+							},
 						}),
 						objective(2, {	-- 0/1 Treasure of Gawanil
-							provider = { "i", 38639 },	-- Treasure of Gawanil
+							providers = {
+								{ "i", 38639 },	-- Treasure of Gawanil
+								{ "o", 190613 },	-- Treasure of Gawanil
+							},
+							coords = {
+								{ 57.2, 62.3, ZULDRAK },
+								{ 58.2, 62.5, ZULDRAK },
+							},
 						}),
 						objective(3, {	-- 0/1 Treasure of Chulo the Mad
-							provider = { "i", 38638 },	-- Treasure of Chulo the Mad
+							providers = {
+								{ "i", 38638 },	-- Treasure of Chulo the Mad
+								{ "o", 190612 },	-- Treasure of Chulo the Mad
+							},
+							coords = {
+								{ 56.1, 66.0, ZULDRAK },
+								{ 56.4, 64.3, ZULDRAK },
+							},
 						}),
 						i(39775),	-- Soothsayer's Sandals
 						i(39838),	-- Supple Belt of the Bloodletter

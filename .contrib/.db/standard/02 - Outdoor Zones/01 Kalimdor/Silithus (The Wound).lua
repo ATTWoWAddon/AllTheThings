@@ -128,7 +128,11 @@ maproot(KALIMDOR, {
 									coord = { 28.0, 26.2, BOREAN_TUNDRA },
 								}),
 								objective(3, {	-- 0/1 Charged Scale of the Blue Aspect
-									provider = { "i", 169292 },	-- Charged Scale of the Blue Aspect
+									providers = {
+										{ "i", 169292 },	-- Charged Scale of the Blue Aspect
+										{ "o", 329611 },	-- Charged Scale of the Blue Aspect
+									},
+									coord = { 27.6, 26.7, BOREAN_TUNDRA },
 								}),
 								i(168614),	-- Charged Scale of the Blue Aspect
 							},
@@ -524,7 +528,10 @@ maproot(KALIMDOR, {
 									coord = { 46.8, 86.4, TWILIGHT_HIGHLANDS },
 								}),
 								objective(5, {	-- 0/1 Lost Scale of the Scarlet Broodmother
-									provider = { "i", 168280 },	-- Lost Scale of the Scarlet Broodmother
+									providers = {
+										{ "i", 168280 },	-- Lost Scale of the Scarlet Broodmother
+										{ "o", 328341 },	-- Blazing Scale
+									},
 								}),
 								objective(6, {	-- 0/1 Ride Corastrasza to Silithus
 									provider = { "n", 153148 },	-- Corastrasza
@@ -796,7 +803,11 @@ maproot(KALIMDOR, {
 							timeline = { ADDED_8_3_0 },
 							groups = {
 								objective(1, {	-- 0/1 Torn Page of "The Curse of Stone"
-									provider = { "i", 171353 },	-- Torn Page of "The Curse of Stone"
+									providers = {
+										{ "i", 171353 },	-- Torn Page of "The Curse of Stone"
+										{ "o", 334758 },	-- Corrupted Chest
+										{ "o", 332704 },	-- Corrupted Chest
+									},
 								}),
 								i(171335),	-- Corrupting Core
 							},
@@ -808,7 +819,11 @@ maproot(KALIMDOR, {
 							timeline = { ADDED_8_3_0 },
 							groups = {
 								objective(1, {	-- 0/1 Torn Page of "The Curse of Stone"
-									provider = { "i", 171353 },	-- Torn Page of "The Curse of Stone"
+									providers = {
+										{ "i", 171353 },	-- Torn Page of "The Curse of Stone"
+										{ "o", 334758 },	-- Corrupted Chest
+										{ "o", 332704 },	-- Corrupted Chest
+									},
 								}),
 								i(171335),	-- Corrupting Core
 							},
@@ -820,7 +835,11 @@ maproot(KALIMDOR, {
 							timeline = { ADDED_8_3_0 },
 							groups = {
 								objective(1, {	-- 0/1 Torn Page of "The Curse of Stone"
-									provider = { "i", 171353 },	-- Torn Page of "The Curse of Stone"
+									providers = {
+										{ "i", 171353 },	-- Torn Page of "The Curse of Stone"
+										{ "o", 334758 },	-- Corrupted Chest
+										{ "o", 332704 },	-- Corrupted Chest
+									},
 								}),
 								i(171335),	-- Corrupting Core
 							},
@@ -832,7 +851,13 @@ maproot(KALIMDOR, {
 							timeline = { ADDED_8_3_0 },
 							groups = {
 								objective(1, {	-- 0/2 Torn Page of "The Final Truth"
-									provider = { "i", 174785 },	-- Torn Page of "The Final Truth"
+									providers = {
+										{ "i", 174785 },	-- Torn Page of "The Final Truth"
+										{ "o", 332707 },	-- Corrupted Chest
+										{ "o", 332708 },	-- Corrupted Chest
+										{ "o", 334761 },	-- Corrupted Chest
+										{ "o", 334760 },	-- Corrupted Chest
+									},
 								}),
 								i(171355),	-- Voidborn Core
 							},
@@ -844,7 +869,13 @@ maproot(KALIMDOR, {
 							timeline = { ADDED_8_3_0 },
 							groups = {
 								objective(1, {	-- 0/2 Torn Page of "The Final Truth"
-									provider = { "i", 174785 },	-- Torn Page of "The Final Truth"
+									providers = {
+										{ "i", 174785 },	-- Torn Page of "The Final Truth"
+										{ "o", 332707 },	-- Corrupted Chest
+										{ "o", 332708 },	-- Corrupted Chest
+										{ "o", 334761 },	-- Corrupted Chest
+										{ "o", 334760 },	-- Corrupted Chest
+									},
 								}),
 								i(171355),	-- Voidborn Core
 							},
@@ -856,7 +887,13 @@ maproot(KALIMDOR, {
 							timeline = { ADDED_8_3_0 },
 							groups = {
 								objective(1, {	-- 0/2 Torn Page of "The Final Truth"
-									provider = { "i", 174785 },	-- Torn Page of "The Final Truth"
+									providers = {
+										{ "i", 174785 },	-- Torn Page of "The Final Truth"
+										{ "o", 332707 },	-- Corrupted Chest
+										{ "o", 332708 },	-- Corrupted Chest
+										{ "o", 334761 },	-- Corrupted Chest
+										{ "o", 334760 },	-- Corrupted Chest
+									},
 								}),
 								i(171355),	-- Voidborn Core
 							},
@@ -868,7 +905,11 @@ maproot(KALIMDOR, {
 							timeline = { ADDED_8_3_0 },
 							groups = {
 								objective(1, {	-- 0/1 The Curse of Stone
-									provider = { "i", 174777 },	-- The Curse of Stone
+									providers = {
+										{ "i", 174777 },	-- The Curse of Stone
+										{ "o", 334758 },	-- Corrupted Chest
+										{ "o", 332704 },	-- Corrupted Chest
+									},
 								}),
 								i(171335),	-- Corrupting Core
 							},
@@ -922,7 +963,10 @@ maproot(KALIMDOR, {
 							timeline = { ADDED_8_2_0 },
 							groups = {
 								objective(1, {	-- 0/7 Emerald Shard
-									provider = { "i", 167802 },	-- Emerald Shard
+									providers = {
+										{ "i", 167802 },	-- Emerald Shard
+										{ "o", 324070 },	-- Emerald Shard
+									},
 								}),
 							},
 						}),
@@ -1077,7 +1121,10 @@ maproot(KALIMDOR, {
 							qi = 167831,	-- Emerald Shards (PQI!)
 							groups = {
 								objective(3, {	-- 0/1 Reforged Dreamglow Dragonscale
-									provider = { "i", 167875 },	-- Reforged Dreamglow Dragonscale
+									providers = {
+										{ "i", 167875 },	-- Reforged Dreamglow Dragonscale
+										{ "o", 324410 },	-- Reforged Emerald Essence
+									},
 								}),
 								i(168612),	-- Dreamglow Dragonscale
 							},
@@ -1204,7 +1251,10 @@ maproot(KALIMDOR, {
 									provider = { "n", 152206 },	-- Magni Bronzebeard <The Speaker>
 								}),
 								objective(2, {	-- 0/1 Charged Scale of the Blue Aspect
-									provider = { "i", 169292 },	-- Charged Scale of the Blue Aspect
+									providers = {
+										{ "i", 169292 },	-- Charged Scale of the Blue Aspect
+										{ "o", 329611 },	-- Charged Scale of the Blue Aspect
+									},
 								}),
 								i(169768),	-- Heart of a Champion (TOY!)
 							},
@@ -1524,6 +1574,13 @@ maproot(KALIMDOR, {
 					groups = {
 						objective(1, {	-- 0/8 Twilight Silk
 							provider = { "i", 156797 },	-- Twilight Silk
+							crs = {
+								131907,	-- Twilight Ritualist
+								131908,	-- Twilight Survivor
+								132199,	-- Twilight Earthbreaker
+								132203,	-- Michiel Voidstrider <Twilight Overlord>
+								132591,	-- Ogmot the Mad
+							},
 						}),
 					},
 				}),
@@ -1550,6 +1607,13 @@ maproot(KALIMDOR, {
 					groups = {
 						objective(1, {	-- 0/8 Mysterious Ore
 							provider = { "i", 156711 },	-- Mysterious Ore
+							crs = {
+								132042,	-- Bilgewater Mook
+								132055,	-- Bilgewater Prospector
+								132062,	-- Bilgewater Laborer
+								132164,	-- Bilgewater Shredder
+								133019,	-- Lazy Prospector
+							},
 						}),
 					},
 				}),
@@ -1656,6 +1720,14 @@ maproot(KALIMDOR, {
 					groups = {
 						objective(1, {	-- 0/10 Silithid Brain
 							provider = { "i", 156794 },	-- Silithid Brain
+							crs = {
+								131892,	-- Silithid Sentinel
+								131893,	-- Silithid Drone
+								131895,	-- Silithid Spitfire
+								132578,	-- Qroshekx
+								132580,	-- Ssinkrix
+								132584,	-- Xaarshej
+							},
 						}),
 					},
 				}),
@@ -1667,6 +1739,14 @@ maproot(KALIMDOR, {
 					groups = {
 						objective(1, {	-- 0/10 Silithid Brain
 							provider = { "i", 156794 },	-- Silithid Brain
+							crs = {
+								131892,	-- Silithid Sentinel
+								131893,	-- Silithid Drone
+								131895,	-- Silithid Spitfire
+								132578,	-- Qroshekx
+								132580,	-- Ssinkrix
+								132584,	-- Xaarshej
+							},
 						}),
 					},
 				}),

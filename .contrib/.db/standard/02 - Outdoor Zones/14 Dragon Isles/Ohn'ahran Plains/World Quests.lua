@@ -141,7 +141,19 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					coord = { 46.2, 65.2, OHNAHRAN_PLAINS },
 					groups = {
 						objective(1, {	-- 0/6 Dragonscale Expedition Supplies
-							provider = { "i", 198448 },	-- Dragonscale Expedition Supplies
+							providers = {
+								{ "i", 198448 },	-- Dragonscale Expedition Supplies
+								{ "o", 379273 },	-- Dragonscale Expedition Supplies
+							},
+							coords = {
+								{ 43.1, 65.0, OHNAHRAN_PLAINS },
+								{ 43.3, 62.4, OHNAHRAN_PLAINS },
+								{ 43.3, 63.6, OHNAHRAN_PLAINS },
+								{ 44.4, 61.4, OHNAHRAN_PLAINS },
+								{ 44.5, 64.4, OHNAHRAN_PLAINS },
+								{ 44.9, 65.9, OHNAHRAN_PLAINS },
+								{ 45.0, 63.3, OHNAHRAN_PLAINS },
+							},
 						}),
 						objective(2, {	-- 0/6 Mind Controlled Gorlocs slain
 							providers = {

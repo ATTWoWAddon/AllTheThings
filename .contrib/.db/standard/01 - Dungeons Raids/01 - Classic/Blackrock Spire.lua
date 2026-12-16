@@ -623,6 +623,11 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				groups = {
 					objective(1, {	-- 0/20 Black Dragonspawn Eye
 						provider = { "i", 16786 },	-- Black Dragonspawn Eye
+						crs = {
+							9568,	-- Overlord Wyrmthalak
+							12739,	-- Onyxia's Elite Guard
+							49405,	-- Blackwing Descent Transform
+						},
 					}),
 				},
 			}),
@@ -760,7 +765,10 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 						cr = 10899,	-- Goraluk Anvilcrack
 					}),
 					objective(2, {	-- 0/1 Unforged Rune Covered Breastplate
-						provider = { "i", 12806 },	-- Unforged Rune Covered Breastplate
+						providers = {
+							{ "i", 12806 },	-- Unforged Rune Covered Breastplate
+							{ "o", 175970 },	-- Unforged Runic Breastplate
+						},
 					}),
 					i(12696),	-- Plans: Demon Forged Breastplate (RECIPE!)
 					i(9224),	-- Elixir of Demonslaying
@@ -905,7 +913,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					objective(1, {	-- 0/1 The Skull of Chronalis
 						provider = { "i", 16871 },	-- The Skull of Chronalis
 						coord = { 64.4, 50.6, TANARIS },
-						qg = 8197,	-- Chronalis
+						cr = 8197,	-- Chronalis
 					}),
 				},
 			}),
@@ -921,7 +929,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					objective(1, {	-- 0/1 The Skull of Scryer
 						provider = { "i", 16869 },	-- The Skull of Scryer
 						coord = { 53.6, 55.8, WINTERSPRING },
-						qg = 10664,	-- Scryer
+						cr = 10664,	-- Scryer
 					}),
 				},
 			}),
@@ -937,7 +945,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					objective(1, {	-- 0/1 The Skull of Somnus
 						provider = { "i", 16870 },	-- The Skull of Somnus
 						coord = { 80.2, 57.2, SWAMP_OF_SORROWS },
-						qg = 12900,	-- Somnus
+						cr = 12900,	-- Somnus
 					}),
 				},
 			}),
@@ -1392,10 +1400,20 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					objective(2, {	-- 0/1 Left Piece of Lord Valthalak's Amulet
 						questID = 8966,	-- The Left Piece of Lord Valthalak's Amulet [WARRIOR, MAGE]
 						provider = { "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
+						crs = {
+							16080,	-- Mor Grayhoof
+							16118,	-- Kormok
+						},
 					}),
 					objective(2, {	-- 0/1 Right Piece of Lord Valthalak's Amulet
 						questID = 8989,	-- The Right Piece of Lord Valthalak's Amulet [DRUID, PALADIN, SHAMAN]
 						provider = { "i", 22046 },	-- Right Piece of Lord Valthalak's Amulet
+						crs = {
+							16080,	-- Mor Grayhoof
+							16097,	-- Isalien
+							16101,	-- Jarien
+							16118,	-- Kormok
+						},
 					}),
 					i(22322),	-- The Jaw Breaker
 					i(22319),	-- Tome of Divine Right

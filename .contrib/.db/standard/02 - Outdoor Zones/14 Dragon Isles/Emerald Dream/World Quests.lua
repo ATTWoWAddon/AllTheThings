@@ -50,7 +50,22 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 						coord = { 58.2, 51.3, EMERALD_DREAM },
 						groups = {
 							objective(1, {	-- 0/1 Ephemeral Pear
-								provider = { "i", 208738 },	-- Ephemeral Pear
+								providers = {
+									{ "i", 208738 },	-- Ephemeral Pear
+									{ "o", 407288 },	-- Ephemeral Pear
+								},
+								coords = {
+									{ 55.3, 53.8, EMERALD_DREAM },
+									{ 55.4, 52.2, EMERALD_DREAM },
+									{ 55.7, 51.1, EMERALD_DREAM },
+									{ 56.3, 58.4, EMERALD_DREAM },
+									{ 56.4, 53.6, EMERALD_DREAM },
+									{ 56.4, 54.6, EMERALD_DREAM },
+									{ 56.8, 52.1, EMERALD_DREAM },
+									{ 56.9, 55.8, EMERALD_DREAM },
+									{ 57.3, 48.9, EMERALD_DREAM },
+									{ 57.3, 50.3, EMERALD_DREAM },
+								},
 							}),
 							objective(2, {	-- 0/8 Injured Faerie Whelp Revived
 								provider = { "n", 209602 },	-- Injured Faerie Whelp
@@ -402,7 +417,20 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 						coord = { 51.4, 34.6, EMERALD_DREAM },
 						groups = {
 							objective(1, {	-- 0/6 Handful of Rubble
-								provider = { "i", 208801 },	-- Handful of Rubble
+								providers = {
+									{ "i", 208801 },	-- Handful of Rubble
+									{ "o", 407570 },	-- Loose Rubble
+								},
+								coords = {
+									{ 50.1, 30.7, EMERALD_DREAM },
+									{ 50.2, 32.2, EMERALD_DREAM },
+									{ 50.4, 29.2, EMERALD_DREAM },
+									{ 51.2, 34.1, EMERALD_DREAM },
+									{ 51.3, 32.2, EMERALD_DREAM },
+									{ 51.6, 29.9, EMERALD_DREAM },
+									{ 52.4, 31.4, EMERALD_DREAM },
+									{ 52.7, 33.4, EMERALD_DREAM },
+								},
 							}),
 							objective(2, {	-- 0/6 Dragon Breath
 								provider = { "n", 209575 },	-- Dragon Breath

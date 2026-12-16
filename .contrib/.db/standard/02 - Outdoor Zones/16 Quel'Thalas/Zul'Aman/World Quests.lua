@@ -95,6 +95,13 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 				groups = {
 					objective(1, {	-- 0/10 Slippery Snapper
 						provider = { "i", 252003 },	-- Slippery Snapper
+						crs = {
+							251705,	-- Hungry Hatchling
+							252221,	-- King Crab
+							252222,	-- Carnivorous Crab
+							252224,	-- Snacking Warrior
+							252225,	-- Snacking Gatherer
+						},
 					}),
 					objective(2, {	-- 0/10 Slippery Snapper slain
 						provider = { "n", 251636 },	-- Slippery Snapper

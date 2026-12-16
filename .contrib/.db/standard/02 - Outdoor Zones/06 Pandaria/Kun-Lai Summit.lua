@@ -377,12 +377,15 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				groups = {
 					objective(4, {	-- 0/1 Corpse of Dak Dak
 						provider = { "i", 80428 },	-- Corpse of Dak Dak
+						cr = 59424,	-- Dak Dak
 					}),
 					objective(5, {	-- 0/1 Corpse of Ko Ko
 						provider = { "i", 80429 },	-- Corpse of Ko Ko
+						cr = 59430,	-- Hateful Ko Ko
 					}),
 					objective(6, {	-- 0/1 Corpse of Tak Tak
 						provider = { "i", 80430 },	-- Corpse of Tak Tak
+						cr = 59958,	-- Tak Tak
 					}),
 					i(88385),	-- Hozen Idol (TOY!)
 				},
@@ -551,7 +554,16 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 						provider = { "n", 60099 },	-- Western Oil Rig
 					}),
 					objective(4, {	-- 0/1 Explosives Barrel
-						provider = { "i", 80528 },	-- Explosives Barrel
+						providers = {
+							{ "i", 80528 },	-- Explosives Barrel
+							{ "o", 211312 },	-- Explosives Barrel
+						},
+						coords = {
+							{ 47.4, 80.1, KUN_LAI_SUMMIT },
+							{ 49.4, 81.0, KUN_LAI_SUMMIT },
+							{ 49.6, 78.9, KUN_LAI_SUMMIT },
+							{ 51.2, 79.3, KUN_LAI_SUMMIT },
+						},
 					}),
 					i(88577),	-- Explosive Barrel
 				},
@@ -674,10 +686,16 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 60.6, 21.3, KUN_LAI_SUMMIT },
 				groups = {
 					objective(1, {	-- 0/3 Waterfall-Polished Stone
-						provider = { "i", 81269 },	-- Waterfall-Polished Stone
-					}),
-					o(211510, {	-- Sage Liao's Belongings
-						i(81177),	-- Pandaren Healing Draught (QI!)
+						providers = {
+							{ "i", 81269 },	-- Waterfall-Polished Stone
+							{ "o", 211526 },	-- Waterfall-Polished Stone
+						},
+						coords = {
+							{ 58.9, 24.4, KUN_LAI_SUMMIT },
+							{ 59.1, 27.3, KUN_LAI_SUMMIT },
+							{ 59.8, 29.9, KUN_LAI_SUMMIT },
+							{ 60.2, 31.3, KUN_LAI_SUMMIT },
+						},
 					}),
 				},
 			}),
@@ -904,7 +922,11 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 60.6, 21.3, KUN_LAI_SUMMIT },
 				groups = {
 					objective(2, {	-- 0/1 Pandaren Healing Draught
-						provider = { "i", 81177 },	-- Pandaren Healing Draught
+						providers = {
+							{ "i", 81177 },	-- Pandaren Healing Draught
+							{ "o", 211510 },	-- Sage Liao's Belongings
+						},
+						coord = { 61.0, 21.6, KUN_LAI_SUMMIT },
 					}),
 				},
 			}),
@@ -1126,6 +1148,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				groups = {
 					objective(1, {	-- 0/1 Yeti Shackle Key
 						provider = { "i", 80535 },	-- Yeti Shackle Key
+						cr = 60090,	-- Cho Cho the Wicked <Big Trapper Chief>
 					}),
 					objective(2, {	-- 0/1 Release Old Poot Poot
 						provider = { "n", 59421 },	-- Old Poot Poot
@@ -2280,6 +2303,11 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				groups = {
 					objective(1, {	-- 0/1 Opalescent Blue Crab Shell
 						provider = { "i", 80907 },	-- Opalescent Blue Crab Shell
+						crs = {
+							60437,	-- Azure Prickly Crawler
+							63722,	-- Azure Prickly Crawler
+							63723,	-- Azure Prickly Crawler
+						},
 					}),
 					objective(2, {	-- 0/8 Stolen Pandaren Spices
 						providers = {
@@ -2349,7 +2377,11 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 						},
 					}),
 					objective(2, {	-- 0/1 Wai Dynasty Rubbing
-						provider = { "i", 82395 },	-- Wai Dynasty Rubbing
+						providers = {
+							{ "i", 82395 },	-- Wai Dynasty Rubbing
+							{ "o", 211793 },	-- Wai Dynasty Tablet
+						},
+						coord = { 56.3, 43.4, KUN_LAI_SUMMIT },
 					}),
 					objective(3, {	-- 0/1 Qiang Dynasty Rubbing
 						providers = {
@@ -2393,12 +2425,24 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				groups = {
 					objective(1, {	-- 0/1 Lucky Virmen's Foot
 						provider = { "i", 80316 },	-- Lucky Virmen's Foot
+						crs = {
+							59693,	-- Mischievous Snow Sprite
+							59967,	-- Suspicious Snow Pile
+						},
 					}),
 					objective(2, {	-- 0/1 Lucky Yak Shoe
 						provider = { "i", 80317 },	-- Lucky Yak Shoe
+						crs = {
+							59693,	-- Mischievous Snow Sprite
+							59967,	-- Suspicious Snow Pile
+						},
 					}),
 					objective(3, {	-- 0/1 Lucky Four Winds Clover
 						provider = { "i", 80318 },	-- Lucky Four Winds Clover
+						crs = {
+							59693,	-- Mischievous Snow Sprite
+							59967,	-- Suspicious Snow Pile
+						},
 					}),
 					objective(4, {	-- 0/1 Lucky "Gold" Coin
 						provider = { "i", 80319 },	-- Lucky "Gold" Coin

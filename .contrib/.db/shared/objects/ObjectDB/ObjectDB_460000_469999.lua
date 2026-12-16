@@ -1457,6 +1457,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "晶化的節慶木箱",
 		},
 	},
+[466602] = {
+		readable = "Dusty Metal Band",
+		text = {
+			en = "Dusty Metal Band",
+		},
+	},
 [466704] = {
 		readable = "Crate of Produce",
 		model = 1709047,

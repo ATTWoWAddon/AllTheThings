@@ -358,7 +358,11 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 						coord = { 42.7, 55.8, HALLOWFALL },
 					}),
 					objective(4, {	-- 0/1 Cobbled Together Bandage
-						provider = { "i", 216687 },	-- Cobbled Together Bandage
+						providers = {
+							{ "i", 216687 },	-- Cobbled Together Bandage
+							{ "o", 424343 },	-- Medical Supplies
+						},
+						coord = { 43.2, 51.8, HALLOWFALL },
 					}),
 				},
 			}),
@@ -945,13 +949,25 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 						coord = { 68.4, 44.6, HALLOWFALL },
 					}),
 					objective(6, {	-- 0/1 Tough Ivy Rope
-						provider = { "i", 223890 },	-- Tough Ivy Rope
+						providers = {
+							{ "i", 223890 },	-- Tough Ivy Rope
+							{ "o", 446365 },	-- Arathi Chest
+						},
+						coord = { 68.4, 44.7, HALLOWFALL },
 					}),
 					objective(7, {	-- 0/1 Assorted Spices
-						provider = { "i", 223892 },	-- Assorted Spices
+						providers = {
+							{ "i", 223892 },	-- Assorted Spices
+							{ "o", 454225 },	-- Arathi Chest
+						},
+						coord = { 68.4, 44.6, HALLOWFALL },
 					}),
 					objective(8, {	-- 0/1 Flame-Touched Weaponry
-						provider = { "i", 223889 },	-- Flame-Touched Weaponry
+						providers = {
+							{ "i", 223889 },	-- Flame-Touched Weaponry
+							{ "o", 445587 },	-- Arathi Crate Stacked
+						},
+						coord = { 68.4, 44.4, HALLOWFALL },
 					}),
 					-- i(223638),	-- Arathi Trade Goods (QI!)
 				},
@@ -1101,7 +1117,18 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				coord = { 61.2, 30.5, HALLOWFALL },
 				groups = {
 					objective(1, {	-- 0/5 Hillhelm Remnant Supply
-						provider = { "i", 209854 },	-- Hillhelm Remnant Supply
+						providers = {
+							{ "i", 209854 },	-- Hillhelm Remnant Supply
+							{ "o", 409464 },	-- Hillhelm Remnant Supply
+						},
+						coords = {
+							{ 60.4, 29.7, HALLOWFALL },
+							{ 61.0, 27.5, HALLOWFALL },
+							{ 61.2, 28.5, HALLOWFALL },
+							{ 61.4, 26.4, HALLOWFALL },
+							{ 61.6, 29.5, HALLOWFALL },
+							{ 62.0, 27.5, HALLOWFALL },
+						},
 					}),
 				},
 			}),
@@ -1746,7 +1773,16 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				coord = { 68.0, 44.2, HALLOWFALL },
 				groups = {
 					objective(1, {	-- 0/6 Imperial Brut
-						provider = { "i", 225340 },	-- Imperial Brut
+						providers = {
+							{ "i", 225340 },	-- Imperial Brut
+							{ "o", 453348 },	-- Arathi Wine
+						},
+						coords = {
+							{ 63.7, 43.4, HALLOWFALL },
+							{ 64.0, 41.7, HALLOWFALL },
+							{ 64.5, 44.4, HALLOWFALL },
+							{ 64.9, 39.9, HALLOWFALL },
+						},
 					}),
 				},
 			}),
@@ -1913,12 +1949,33 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				groups = {
 					objective(2, {	-- 0/1 Worn Coin
 						provider = { "i", 224238 },	-- Worn Coin
+						crs = {
+							220734,	-- Sludgeborn Shambler
+							221362,	-- Mirehat Fungalmancer
+							221363,	-- Mirehat Sporedancer
+							221366,	-- Cultivated Mireshroom
+							226285,	-- Darkcap Tain
+						},
 					}),
 					objective(3, {	-- 0/1 Toy Fish
 						provider = { "i", 224250 },	-- Toy Fish
+						crs = {
+							220734,	-- Sludgeborn Shambler
+							221362,	-- Mirehat Fungalmancer
+							221363,	-- Mirehat Sporedancer
+							221366,	-- Cultivated Mireshroom
+							226285,	-- Darkcap Tain
+						},
 					}),
 					objective(4, {	-- 0/1 Pile of Leather String
 						provider = { "i", 224239 },	-- Pile of Leather String
+						crs = {
+							220734,	-- Sludgeborn Shambler
+							221362,	-- Mirehat Fungalmancer
+							221363,	-- Mirehat Sporedancer
+							221366,	-- Cultivated Mireshroom
+							226285,	-- Darkcap Tain
+						},
 					}),
 					objective(5, {	-- 0/1 Dented Spearhead
 						providers = {
@@ -1930,9 +1987,23 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 					}),
 					objective(6, {	-- 0/1 Wooden Figure
 						provider = { "i", 224254 },	-- Wooden Figure
+						crs = {
+							220734,	-- Sludgeborn Shambler
+							221362,	-- Mirehat Fungalmancer
+							221363,	-- Mirehat Sporedancer
+							221366,	-- Cultivated Mireshroom
+							226285,	-- Darkcap Tain
+						},
 					}),
 					objective(7, {	-- 0/1 Sturdy Locket
 						provider = { "i", 224257 },	-- Sturdy Locket
+						crs = {
+							220734,	-- Sludgeborn Shambler
+							221362,	-- Mirehat Fungalmancer
+							221363,	-- Mirehat Sporedancer
+							221366,	-- Cultivated Mireshroom
+							226285,	-- Darkcap Tain
+						},
 					}),
 					--
 					i(224272),	-- Calcified Journal
@@ -1948,6 +2019,13 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			groups = {
 				objective(1, {	-- 0/8 Devotional Candle
 					provider = { "i", 217389 },	-- Devotional Candle
+					crs = {
+						219861,	-- Kobyss Carver
+						219862,	-- Kobyss Shadewalker
+						219864,	-- Kobyss Ravager
+						219870,	-- Kobyss Despoiler
+						219910,	-- Darkwater Tidecrusher
+					},
 				}),
 			},
 		}),

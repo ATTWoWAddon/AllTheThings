@@ -1496,12 +1496,15 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				groups = {
 					objective(1, {	-- 0/1 Silithid Heart
 						provider = { "i", 5855 },	-- Silithid Heart
+						cr = 4132,	-- Krkk'kx
 					}),
 					objective(2, {	-- 0/5 Silithid Talon
 						provider = { "i", 5854 },	-- Silithid Talon
+						cr = 4132,	-- Krkk'kx
 					}),
 					objective(3, {	-- 0/3 Intact Silithid Carapace
 						provider = { "i", 5853 },	-- Intact Silithid Carapace
+						cr = 4132,	-- Krkk'kx
 					}),
 				},
 			}),

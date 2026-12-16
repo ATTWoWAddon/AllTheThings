@@ -304,16 +304,32 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 44.0, 24.5, ICECROWN },
 					groups = {
 						objective(1, {	-- 0/1 Weeping Quarry Document
-							provider = { "i", 43688 },	-- Weeping Quarry Document
+							providers = {
+								{ "i", 43688 },	-- Weeping Quarry Document
+								{ "o", 193403 },	-- Weeping Quarry Document
+							},
+							coord = { 39.1, 33.7, ICECROWN },
 						}),
 						objective(2, {	-- 0/1 Weeping Quarry Ledger
-							provider = { "i", 43689 },	-- Weeping Quarry Ledger
+							providers = {
+								{ "i", 43689 },	-- Weeping Quarry Ledger
+								{ "o", 193404 },	-- Weeping Quarry Ledger
+							},
+							coord = { 39.2, 36.7, ICECROWN },
 						}),
 						objective(3, {	-- 0/1 Weeping Quarry Map
-							provider = { "i", 43691 },	-- Weeping Quarry Map
+							providers = {
+								{ "i", 43691 },	-- Weeping Quarry Map
+								{ "o", 193405 },	-- Weeping Quarry Map
+							},
+							coord = { 38.7, 39.4, ICECROWN },
 						}),
 						objective(4, {	-- 0/1 Weeping Quarry Schedule
-							provider = { "i", 43690 },	-- Weeping Quarry Schedule
+							providers = {
+								{ "i", 43690 },	-- Weeping Quarry Schedule
+								{ "o", 193406 },	-- Weeping Quarry Schedule
+							},
+							coord = { 37.2, 41.7, ICECROWN },
 						}),
 					},
 				}),
@@ -586,13 +602,23 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "i", 44048 },	-- Smuggled Solution
 						}),
 						objective(2, {	-- 0/3 Abandoned Armor
-							provider = { "i", 43616 },	-- Abandoned Armor
+							providers = {
+								{ "i", 43616 },	-- Abandoned Armor
+								{ "o", 193201 },	-- Abandoned Armor
+							},
 						}),
 						objective(3, {	-- 0/3 Abandoned Helm
-							provider = { "i", 43610 },	-- Abandoned Helm
+							providers = {
+								{ "i", 43610 },	-- Abandoned Helm
+								{ "o", 193200 },	-- Abandoned Helm
+							},
 						}),
 						objective(4, {	-- 0/3 Pile of Bones
-							provider = { "i", 43609 },	-- Pile of Bones
+							providers = {
+								{ "i", 43609 },	-- Pile of Bones
+								{ "o", 193199 },	-- Pile of Bones
+								{ "o", 179914 },	-- Pile of Bones
+							},
 						}),
 						i(38736),	-- Smuggler's Bracers
 						i(39035),	-- Glacier-Walker's Mukluks
@@ -750,7 +776,19 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 59.8, 54.7, DRAGONBLIGHT },
 					groups = {
 						objective(1, {	-- 0/1 Dahlia's Tears
-							provider = { "i", 43084 },	-- Dahlia's Tears
+							providers = {
+								{ "i", 43084 },	-- Dahlia's Tears
+								{ "o", 192773 },	-- Dahlia's Tears
+							},
+							coords = {
+								{ 43.3, 52.0, DRAGONBLIGHT },
+								{ 44.4, 52.0, DRAGONBLIGHT },
+								{ 49.2, 50.8, DRAGONBLIGHT },
+								{ 50.2, 48.7, DRAGONBLIGHT },
+								{ 50.2, 51.7, DRAGONBLIGHT },
+								{ 51.9, 47.6, DRAGONBLIGHT },
+								{ 52.1, 46.6, DRAGONBLIGHT },
+							},
 						}),
 					},
 				}),
@@ -1141,9 +1179,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(2, {	-- 0/1 Olakin's Legs
 							provider = { "i", 43527 },	-- Olakin's Legs
+							cr = 30696,	-- Corpulent Horror
 						}),
 						objective(3, {	-- 0/1 Olakin's Left Arm
 							provider = { "i", 43528 },	-- Olakin's Left Arm
+							crs = {
+								30696,	-- Corpulent Horror
+								31015,	-- Intrepid Ghoul
+							},
 						}),
 						objective(4, {	-- 0/1 Olakin's Right Arm
 							provider = { "i", 43529 },	-- Olakin's Right Arm
@@ -1188,7 +1231,21 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 36.2, 41.8, MOONGLADE },
 					groups = {
 						objective(1, {	-- 0/3 Emerald Acorn
-							provider = { "i", 44790 },	-- Emerald Acorn
+							providers = {
+								{ "i", 44790 },	-- Emerald Acorn
+								{ "o", 192676 },	-- Emerald Acorn
+							},
+							coords = {
+								{ 32.1, 40.5, MOONGLADE },
+								{ 32.4, 43.6, MOONGLADE },
+								{ 33.8, 44.0, MOONGLADE },
+								{ 34.1, 39.2, MOONGLADE },
+								{ 34.4, 41.4, MOONGLADE },
+								{ 34.9, 43.4, MOONGLADE },
+								{ 35.4, 38.4, MOONGLADE },
+								{ 36.4, 41.0, MOONGLADE },
+								{ 37.3, 43.4, MOONGLADE },
+							},
 						}),
 					},
 				}),
@@ -1207,15 +1264,41 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Cultist Rod
 							provider = { "i", 41359 },	-- Cultist Rod
+							crs = {
+								29717,	-- Shadow Cultist <Cult of the Damned>
+								29720,	-- Vault Geist
+								29722,	-- Rabid Cannibal
+								29738,	-- Death Knight Master
+							},
 						}),
 						objective(2, {	-- 0/1 Abomination Hook
 							provider = { "i", 41361 },	-- Abomination Hook
+							crs = {
+								29717,	-- Shadow Cultist <Cult of the Damned>
+								29719,	-- Morbid Carcass
+								29720,	-- Vault Geist
+								29738,	-- Death Knight Master
+							},
 						}),
 						objective(3, {	-- 0/1 Geist Rope
 							provider = { "i", 41362 },	-- Geist Rope
+							crs = {
+								29717,	-- Shadow Cultist <Cult of the Damned>
+								29719,	-- Morbid Carcass
+								29720,	-- Vault Geist
+								29722,	-- Rabid Cannibal
+								29738,	-- Death Knight Master
+							},
 						}),
 						objective(4, {	-- 0/5 Scourge Essence
 							provider = { "i", 41363 },	-- Scourge Essence
+							crs = {
+								29717,	-- Shadow Cultist <Cult of the Damned>
+								29719,	-- Morbid Carcass
+								29720,	-- Vault Geist
+								29722,	-- Rabid Cannibal
+								29738,	-- Death Knight Master
+							},
 						}),
 					},
 				}),
@@ -1301,10 +1384,33 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 					groups = {
 						objective(1, {	-- 0/5 Onslaught Intel Documents
-							provider = { "i", 40640 },	-- Onslaught Intel Documents
+							providers = {
+								{ "i", 40640 },	-- Onslaught Intel Documents
+								{ "o", 191543 },	-- Scarlet Onslaught Trunk
+							},
+							coords = {
+								{ 5.1, 37.8, ICECROWN },
+								{ 5.2, 43.4, ICECROWN },
+								{ 5.4, 39.2, ICECROWN },
+								{ 5.6, 40.9, ICECROWN },
+								{ 6.1, 44.5, ICECROWN },
+								{ 6.5, 37.6, ICECROWN },
+								{ 7.0, 38.7, ICECROWN },
+								{ 7.0, 40.9, ICECROWN },
+								{ 7.3, 36.4, ICECROWN },
+								{ 7.4, 43.8, ICECROWN },
+							},
 						}),
 						objective(2, {	-- 0/5 Scarlet Onslaught Trunk Key
 							provider = { "i", 40652 },	-- Scarlet Onslaught Trunk Key
+							crs = {
+								29329,	-- Onslaught Paladin
+								29330,	-- Onslaught Harbor Guard
+								29333,	-- Onslaught Gryphon Rider
+								29338,	-- Onslaught Raven Bishop
+								29489,	-- Captain Welsington
+								29490,	-- Captain Hartford
+							},
 						}),
 					},
 				}),
@@ -1557,6 +1663,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(2, {	-- 0/1 Cult of the Damned Research - Page 1
 							provider = { "i", 44459 },	-- Cult of the Damned Research - Page 1
+							crs = {
+								32262,	-- Shadow Channeler <Cult of the Damned>
+								32297,	-- Cult Researcher <Cult of the Damned>
+							},
 						}),
 						objective(3, {	-- 0/1 Cult of the Damned Research - Page 2
 							provider = { "i", 44460 },	-- Cult of the Damned Research - Page 2
@@ -1581,6 +1691,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(2, {	-- 0/1 Cult of the Damned Research - Page 1
 							provider = { "i", 44459 },	-- Cult of the Damned Research - Page 1
+							crs = {
+								32262,	-- Shadow Channeler <Cult of the Damned>
+								32297,	-- Cult Researcher <Cult of the Damned>
+							},
 						}),
 						objective(3, {	-- 0/1 Cult of the Damned Research - Page 2
 							provider = { "i", 44460 },	-- Cult of the Damned Research - Page 2
@@ -1669,16 +1783,28 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(2, {	-- 0/1 Alumeth's Heart
-							provider = { "i", 44477 },	-- Alumeth's Heart
+							providers = {
+								{ "i", 44477 },	-- Alumeth's Heart
+								{ "o", 193944 },	-- Alumeth's Heart
+							},
 						}),
 						objective(3, {	-- 0/1 Alumeth's Robes
-							provider = { "i", 44479 },	-- Alumeth's Robes
+							providers = {
+								{ "i", 44479 },	-- Alumeth's Robes
+								{ "o", 193946 },	-- Alumeth's Robes
+							},
 						}),
 						objective(4, {	-- 0/1 Alumeth's Scepter
-							provider = { "i", 44478 },	-- Alumeth's Scepter
+							providers = {
+								{ "i", 44478 },	-- Alumeth's Scepter
+								{ "o", 193945 },	-- Alumeth's Scepter
+							},
 						}),
 						objective(5, {	-- 0/1 Alumeth's Skull
-							provider = { "i", 44476 },	-- Alumeth's Skull
+							providers = {
+								{ "i", 44476 },	-- Alumeth's Skull
+								{ "o", 193943 },	-- Alumeth's Skull
+							},
 						}),
 						i(44480),	-- Alumeth's Remains
 						i(44394),	-- Encrusted Zombie Finger
@@ -1694,16 +1820,28 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 					groups = {
 						objective(2, {	-- 0/1 Alumeth's Heart
-							provider = { "i", 44477 },	-- Alumeth's Heart
+							providers = {
+								{ "i", 44477 },	-- Alumeth's Heart
+								{ "o", 193944 },	-- Alumeth's Heart
+							},
 						}),
 						objective(3, {	-- 0/1 Alumeth's Robes
-							provider = { "i", 44479 },	-- Alumeth's Robes
+							providers = {
+								{ "i", 44479 },	-- Alumeth's Robes
+								{ "o", 193946 },	-- Alumeth's Robes
+							},
 						}),
 						objective(4, {	-- 0/1 Alumeth's Scepter
-							provider = { "i", 44478 },	-- Alumeth's Scepter
+							providers = {
+								{ "i", 44478 },	-- Alumeth's Scepter
+								{ "o", 193945 },	-- Alumeth's Scepter
+							},
 						}),
 						objective(5, {	-- 0/1 Alumeth's Skull
-							provider = { "i", 44476 },	-- Alumeth's Skull
+							providers = {
+								{ "i", 44476 },	-- Alumeth's Skull
+								{ "o", 193943 },	-- Alumeth's Skull
+							},
 						}),
 					},
 				}),
@@ -1714,16 +1852,28 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					groups = {
 						objective(2, {	-- 0/1 Alumeth's Heart
-							provider = { "i", 44477 },	-- Alumeth's Heart
+							providers = {
+								{ "i", 44477 },	-- Alumeth's Heart
+								{ "o", 193944 },	-- Alumeth's Heart
+							},
 						}),
 						objective(3, {	-- 0/1 Alumeth's Robes
-							provider = { "i", 44479 },	-- Alumeth's Robes
+							providers = {
+								{ "i", 44479 },	-- Alumeth's Robes
+								{ "o", 193946 },	-- Alumeth's Robes
+							},
 						}),
 						objective(4, {	-- 0/1 Alumeth's Scepter
-							provider = { "i", 44478 },	-- Alumeth's Scepter
+							providers = {
+								{ "i", 44478 },	-- Alumeth's Scepter
+								{ "o", 193945 },	-- Alumeth's Scepter
+							},
 						}),
 						objective(5, {	-- 0/1 Alumeth's Skull
-							provider = { "i", 44476 },	-- Alumeth's Skull
+							providers = {
+								{ "i", 44476 },	-- Alumeth's Skull
+								{ "o", 193943 },	-- Alumeth's Skull
+							},
 						}),
 						i(44480),	-- Alumeth's Remains
 						i(44393),	-- Polished Zombie Exterminator
@@ -1739,16 +1889,28 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 					groups = {
 						objective(2, {	-- 0/1 Alumeth's Heart
-							provider = { "i", 44477 },	-- Alumeth's Heart
+							providers = {
+								{ "i", 44477 },	-- Alumeth's Heart
+								{ "o", 193944 },	-- Alumeth's Heart
+							},
 						}),
 						objective(3, {	-- 0/1 Alumeth's Robes
-							provider = { "i", 44479 },	-- Alumeth's Robes
+							providers = {
+								{ "i", 44479 },	-- Alumeth's Robes
+								{ "o", 193946 },	-- Alumeth's Robes
+							},
 						}),
 						objective(4, {	-- 0/1 Alumeth's Scepter
-							provider = { "i", 44478 },	-- Alumeth's Scepter
+							providers = {
+								{ "i", 44478 },	-- Alumeth's Scepter
+								{ "o", 193945 },	-- Alumeth's Scepter
+							},
 						}),
 						objective(5, {	-- 0/1 Alumeth's Skull
-							provider = { "i", 44476 },	-- Alumeth's Skull
+							providers = {
+								{ "i", 44476 },	-- Alumeth's Skull
+								{ "o", 193943 },	-- Alumeth's Skull
+							},
 						}),
 					},
 				}),
@@ -1892,10 +2054,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "i", 43564 },	-- Crusader Olakin's Remains
 						}),
 						objective(2, {	-- 0/1 The Doctor's Cleaver
-							provider = { "i", 43568 },	-- The Doctor's Cleaver
+							providers = {
+								{ "i", 43568 },	-- The Doctor's Cleaver
+								{ "o", 193092 },	-- The Doctor's Cleaver
+							},
+							coord = { 36.6, 67.4, ICECROWN },
 						}),
 						objective(3, {	-- 0/1 Spool of Thread
-							provider = { "i", 43567 },	-- Spool of Thread
+							providers = {
+								{ "i", 43567 },	-- Spool of Thread
+								{ "o", 193091 },	-- Spool of Thread
+							},
+							coord = { 34.7, 66.0, ICECROWN },
 						}),
 					},
 				}),
@@ -2201,13 +2371,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(1, {	-- 0/1 Broken Shard of Horror
-							provider = { "i", 44319 },	-- Broken Shard of Horror
+							providers = {
+								{ "i", 44319 },	-- Broken Shard of Horror
+								{ "o", 193767 },	-- Shard of Horror
+							},
 						}),
 						objective(2, {	-- 0/1 Broken Shard of Despair
-							provider = { "i", 44320 },	-- Broken Shard of Despair
+							providers = {
+								{ "i", 44320 },	-- Broken Shard of Despair
+								{ "o", 193792 },	-- Shard of Despair
+							},
 						}),
 						objective(3, {	-- 0/1 Broken Shard of Suffering
-							provider = { "i", 44321 },	-- Broken Shard of Suffering
+							providers = {
+								{ "i", 44321 },	-- Broken Shard of Suffering
+								{ "o", 193793 },	-- Shard of Suffering
+							},
 						}),
 					},
 				}),
@@ -2218,13 +2397,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/1 Broken Shard of Horror
-							provider = { "i", 44319 },	-- Broken Shard of Horror
+							providers = {
+								{ "i", 44319 },	-- Broken Shard of Horror
+								{ "o", 193767 },	-- Shard of Horror
+							},
 						}),
 						objective(2, {	-- 0/1 Broken Shard of Despair
-							provider = { "i", 44320 },	-- Broken Shard of Despair
+							providers = {
+								{ "i", 44320 },	-- Broken Shard of Despair
+								{ "o", 193792 },	-- Shard of Despair
+							},
 						}),
 						objective(3, {	-- 0/1 Broken Shard of Suffering
-							provider = { "i", 44321 },	-- Broken Shard of Suffering
+							providers = {
+								{ "i", 44321 },	-- Broken Shard of Suffering
+								{ "o", 193793 },	-- Shard of Suffering
+							},
 						}),
 					},
 				}),
@@ -2776,6 +2964,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/15 Scourgestone
 							provider = { "i", 43169 },	-- Scourgestone
+							crs = {
+								30202,	-- Reanimated Crusader
+								30482,	-- Wrathstrike Gargoyle
+								30541,	-- Forgotten Depths Underking
+								30543,	-- Forgotten Depths High Priest
+								30829,	-- Salranax the Flesh Render
+							},
 						}),
 					},
 				}),
@@ -2818,13 +3013,23 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "i", 44048 },	-- Smuggled Solution
 						}),
 						objective(2, {	-- 0/3 Pile of Bones
-							provider = { "i", 43609 },	-- Pile of Bones
+							providers = {
+								{ "i", 43609 },	-- Pile of Bones
+								{ "o", 193199 },	-- Pile of Bones
+								{ "o", 179914 },	-- Pile of Bones
+							},
 						}),
 						objective(3, {	-- 0/3 Abandoned Armor
-							provider = { "i", 43616 },	-- Abandoned Armor
+							providers = {
+								{ "i", 43616 },	-- Abandoned Armor
+								{ "o", 193201 },	-- Abandoned Armor
+							},
 						}),
 						objective(4, {	-- 0/3 Abandoned Helm
-							provider = { "i", 43610 },	-- Abandoned Helm
+							providers = {
+								{ "i", 43610 },	-- Abandoned Helm
+								{ "o", 193200 },	-- Abandoned Helm
+							},
 						}),
 					},
 				}),
@@ -2838,10 +3043,19 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					maps = { CRYSTALSONG_FOREST },
 					groups = {
 						objective(1, {	-- 0/10 Crystalline Heartwood
-							provider = { "i", 43217 },	-- Crystalline Heartwood
+							providers = {
+								{ "i", 43217 },	-- Crystalline Heartwood
+								{ "o", 192908 },	-- Crystalline Heartwood
+							},
 						}),
 						objective(2, {	-- 0/10 Ancient Elven Masonry
-							provider = { "i", 43218 },	-- Ancient Elven Masonry
+							providers = {
+								{ "i", 43218 },	-- Ancient Elven Masonry
+								{ "o", 192911 },	-- Ancient Elven Masonry
+								{ "o", 192912 },	-- Ancient Elven Masonry
+								{ "o", 192910 },	-- Ancient Elven Masonry
+								{ "o", 192909 },	-- Ancient Elven Masonry
+							},
 						}),
 						i(43855),	-- Adepts Wristwraps
 						i(43914),	-- Girdle of Reprieve
@@ -3059,13 +3273,23 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "i", 43608 },	-- Copperclaw's Volatile Oil
 						}),
 						objective(2, {	-- 0/3 Abandoned Armor
-							provider = { "i", 43616 },	-- Abandoned Armor
+							providers = {
+								{ "i", 43616 },	-- Abandoned Armor
+								{ "o", 193201 },	-- Abandoned Armor
+							},
 						}),
 						objective(3, {	-- 0/3 Abandoned Helm
-							provider = { "i", 43610 },	-- Abandoned Helm
+							providers = {
+								{ "i", 43610 },	-- Abandoned Helm
+								{ "o", 193200 },	-- Abandoned Helm
+							},
 						}),
 						objective(4, {	-- 0/3 Pile of Bones
-							provider = { "i", 43609 },	-- Pile of Bones
+							providers = {
+								{ "i", 43609 },	-- Pile of Bones
+								{ "o", 193199 },	-- Pile of Bones
+								{ "o", 179914 },	-- Pile of Bones
+							},
 						}),
 						i(38736),	-- Smuggler's Bracers
 						i(39035),	-- Glacier-Walker's Mukluks
@@ -3084,13 +3308,23 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "i", 43608 },	-- Copperclaw's Volatile Oil
 						}),
 						objective(2, {	-- 0/3 Abandoned Helm
-							provider = { "i", 43610 },	-- Abandoned Helm
+							providers = {
+								{ "i", 43610 },	-- Abandoned Helm
+								{ "o", 193200 },	-- Abandoned Helm
+							},
 						}),
 						objective(3, {	-- 0/3 Abandoned Armor
-							provider = { "i", 43616 },	-- Abandoned Armor
+							providers = {
+								{ "i", 43616 },	-- Abandoned Armor
+								{ "o", 193201 },	-- Abandoned Armor
+							},
 						}),
 						objective(4, {	-- 0/3 Pile of Bones
-							provider = { "i", 43609 },	-- Pile of Bones
+							providers = {
+								{ "i", 43609 },	-- Pile of Bones
+								{ "o", 193199 },	-- Pile of Bones
+								{ "o", 179914 },	-- Pile of Bones
+							},
 						}),
 					},
 				}),
@@ -3220,11 +3454,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						i(44696),	-- Giant's Toewrap
 					},
-				}),
-			}),
-			n(TREASURES, {
-				o(191543, {	-- Scarlet Onslaught Trunk
-					i(40666),	-- Note from the Grand Admiral
 				}),
 			}),
 			n(VENDORS, {

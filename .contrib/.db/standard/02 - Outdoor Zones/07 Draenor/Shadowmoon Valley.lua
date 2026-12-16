@@ -748,7 +748,22 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 						cr = 82427,	-- Riot Blossom
 					}),
 					objective(4, {	-- 0/3 Moonlit Herb
-						provider = { "i", 108409 },	-- Moonlit Herb
+						providers = {
+							{ "i", 108409 },	-- Moonlit Herb
+							{ "o", 225998 },	-- Moonlit Herb
+						},
+						coords = {
+							{ 49.4, 66.2, DRAENOR_SHADOWMOON_VALLEY },
+							{ 49.8, 57.9, DRAENOR_SHADOWMOON_VALLEY },
+							{ 50.7, 67.1, DRAENOR_SHADOWMOON_VALLEY },
+							{ 51.0, 57.4, DRAENOR_SHADOWMOON_VALLEY },
+							{ 51.2, 64.3, DRAENOR_SHADOWMOON_VALLEY },
+							{ 51.8, 63.3, DRAENOR_SHADOWMOON_VALLEY },
+							{ 51.8, 67.6, DRAENOR_SHADOWMOON_VALLEY },
+							{ 51.9, 58.7, DRAENOR_SHADOWMOON_VALLEY },
+							{ 52.0, 60.7, DRAENOR_SHADOWMOON_VALLEY },
+							{ 52.2, 66.4, DRAENOR_SHADOWMOON_VALLEY },
+						},
 					}),
 				},
 			}),
@@ -1300,7 +1315,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Chunk of Lunar Rock
-						provider = { "i", 102491 },	-- Chunk of Lunar Rock
+						providers = {
+							{ "i", 102491 },	-- Chunk of Lunar Rock
+							{ "o", 223239 },	-- Lunar Rock
+						},
+						coord = { 23.1, 20.4, DRAENOR_SHADOWMOON_VALLEY },
 					}),
 				},
 			}),
@@ -1405,7 +1424,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				}),
 				groups = {
 					objective(1, {	-- 0/1 Pilfered Parts
-						provider = { "i", 115279 },	-- Pilfered Parts
+						providers = {
+							{ "i", 115279 },	-- Pilfered Parts
+							{ "o", 234235 },	-- Pilfered Parts
+						},
+						coord = { 66.9, 27.4, DRAENOR_SHADOWMOON_VALLEY },
 					}),
 				},
 			}),
@@ -2081,7 +2104,23 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(1, {	-- 0/14 Iridescent Egg
-							provider = { "i", 111559 },	-- Iridescent Egg
+							providers = {
+								{ "i", 111559 },	-- Iridescent Egg
+								{ "o", 230610 },	-- Iridescent Egg
+								{ "o", 230613 },	-- Lost Iridescent Egg
+							},
+							coords = {
+								{ 59.0, 61.6, DRAENOR_SHADOWMOON_VALLEY },
+								{ 59.1, 63.0, DRAENOR_SHADOWMOON_VALLEY },
+								{ 59.9, 65.3, DRAENOR_SHADOWMOON_VALLEY },
+								{ 60.0, 60.6, DRAENOR_SHADOWMOON_VALLEY },
+								{ 60.2, 67.4, DRAENOR_SHADOWMOON_VALLEY },
+								{ 60.4, 63.7, DRAENOR_SHADOWMOON_VALLEY },
+								{ 58.1, 64.3, DRAENOR_SHADOWMOON_VALLEY },
+								{ 58.6, 66.8, DRAENOR_SHADOWMOON_VALLEY },
+								{ 58.8, 65.8, DRAENOR_SHADOWMOON_VALLEY },
+								{ 59.2, 64.3, DRAENOR_SHADOWMOON_VALLEY },
+							},
 						}),
 						objective(2, {	-- 0/8 Arcane Anomaly slain
 							provider = { "n", 79658 },	-- Arcane Anomaly

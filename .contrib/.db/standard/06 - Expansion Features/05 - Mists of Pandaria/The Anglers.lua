@@ -85,7 +85,22 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					isDaily = true,
 					groups = {
 						objective(1, {	-- 0/9 Jagged Abalone Meat
-							provider = { "i", 80277 },	-- Jagged Abalone Meat
+							providers = {
+								{ "i", 80277 },	-- Jagged Abalone Meat
+								{ "o", 211118 },	-- Jagged Abalone
+							},
+							coords = {
+								{ 68.4, 40.1, KRASARANG_WILDS },
+								{ 68.9, 36.4, KRASARANG_WILDS },
+								{ 69.4, 37.9, KRASARANG_WILDS },
+								{ 69.5, 39.5, KRASARANG_WILDS },
+								{ 70.1, 41.1, KRASARANG_WILDS },
+								{ 70.5, 36.4, KRASARANG_WILDS },
+								{ 70.6, 38.8, KRASARANG_WILDS },
+								{ 71.6, 36.5, KRASARANG_WILDS },
+								{ 71.7, 39.4, KRASARANG_WILDS },
+								{ 71.7, 40.5, KRASARANG_WILDS },
+							},
 						}),
 					},
 				}),
@@ -133,7 +148,14 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					isDaily = true,
 					groups = {
 						objective(1, {	-- 0/15 Rusty Shipwreck Debris
-							provider = { "i", 80830 },	-- Rusty Shipwreck Debris
+							providers = {
+								{ "i", 80830 },	-- Rusty Shipwreck Debris
+								{ "o", 214547 },	-- Shipwreck Debris
+							},
+							coords = {
+								{ 56.4, 53.9, KRASARANG_WILDS },
+								{ 63.3, 48.7, KRASARANG_WILDS },
+							},
 						}),
 					},
 				}),
@@ -170,6 +192,13 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					groups = {
 						objective(1, {	-- 0/16 Viseclaw Fisher Eye
 							provider = { "i", 80832 },	-- Viseclaw Fisher Eye
+							crs = {
+								58880,	-- Viseclaw Fisher
+								58881,	-- Viseclaw Scuttler
+								61090,	-- Viseclaw Fry
+								61091,	-- Elder Viseclaw
+								66748,	-- Venerable Viseclaw
+							},
 						}),
 					},
 				}),
@@ -197,10 +226,17 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					isDaily = true,
 					groups = {
 						objective(2, {	-- 0/1 Silver Goby
-							provider = { "i", 80310 },	-- Silver Goby
+							providers = {
+								{ "i", 80310 },	-- Silver Goby
+								{ "o", 211169 },	-- Crane Yolk Pool
+							},
 						}),
 						objective(3, {	-- 0/1 Pristine Crane Egg
 							provider = { "i", 80303 },	-- Pristine Crane Egg
+							crs = {
+								59765,	-- Boar
+								79344,	-- Boar Armored
+							},
 						}),
 					},
 				}),

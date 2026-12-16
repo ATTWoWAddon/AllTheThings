@@ -675,10 +675,18 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						races = { UNDEAD },
 						groups = {
 							objective(1, {	-- 0/1 Thick Embalming Fluid
-								provider = { "i", 64582 },	-- Thick Embalming Fluid
+								providers = {
+									{ "i", 64582 },	-- Thick Embalming Fluid
+									{ "o", 207255 },	-- Thick Embalming Fluid
+								},
+								coord = { 29.7, 72.0, TIRISFAL_GLADES },
 							}),
 							objective(2, {	-- 0/1 Corpse-Stitching Twine
-								provider = { "i", 64581 },	-- Corpse-Stitching Twine
+								providers = {
+									{ "i", 64581 },	-- Corpse-Stitching Twine
+									{ "o", 207256 },	-- Corpse-Stitching Twine
+								},
+								coord = { 29.7, 72.0, TIRISFAL_GLADES },
 							}),
 						},
 					}),
@@ -2337,6 +2345,10 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				groups = {
 					objective(1, {	-- 0/4 Marrowpetal
 						provider = { "i", 52067 },	-- Marrowpetal
+						crs = {
+							3102,	-- Felstalker
+							38300,	-- Spitescale Wavethrasher
+						},
 					}),
 					objective(2, {	-- 0/4 Xavren's Thorn
 						provider = { "i", 52066 },	-- Xavren's Thorn

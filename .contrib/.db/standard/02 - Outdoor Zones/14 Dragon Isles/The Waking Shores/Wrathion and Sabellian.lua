@@ -239,7 +239,19 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 							cr = 193522,	-- Ruinous
 						}),
 						objective(3, {	-- 0/10 Deepminted Coin
-							provider = { "i", 197950 },	-- Deepminted Coin
+							providers = {
+								{ "i", 197950 },	-- Deepminted Coin
+								{ "o", 378471 },	-- Deepminted Coin
+							},
+							coords = {
+								{ 32.0, 63.2, THE_WAKING_SHORES },
+								{ 32.4, 62.1, THE_WAKING_SHORES },
+								{ 32.4, 64.3, THE_WAKING_SHORES },
+								{ 33.6, 63.3, THE_WAKING_SHORES },
+								{ 33.7, 65.5, THE_WAKING_SHORES },
+								{ 33.8, 64.4, THE_WAKING_SHORES },
+								{ 34.9, 64.8, THE_WAKING_SHORES },
+							},
 						}),
 					},
 				}),
@@ -250,7 +262,25 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					isDaily = true,
 					groups = {
 						objective(1, {	-- 0/15 Worldbreaker Weapons
-							provider = { "i", 191057 },	-- Worldbreaker Weapons
+							providers = {
+								{ "i", 191057 },	-- Worldbreaker Weapons
+								{ "o", 385912 },	-- Forgotten Weapon Rack
+								{ "o", 376102 },	-- Worldbreaker Weapon
+								{ "o", 376103 },	-- Worldbreaker Weapon
+								{ "o", 376084 },	-- Worldbreaker Weapon Rack
+							},
+							coords = {
+								{ 34.2, 48.4, THE_WAKING_SHORES },
+								{ 35.7, 48.8, THE_WAKING_SHORES },
+								{ 37.7, 48.4, THE_WAKING_SHORES },
+								{ 38.4, 50.8, THE_WAKING_SHORES },
+								{ 38.8, 52.1, THE_WAKING_SHORES },
+								{ 39.2, 45.6, THE_WAKING_SHORES },
+								{ 35.2, 47.2, THE_WAKING_SHORES },
+								{ 38.8, 47.1, THE_WAKING_SHORES },
+								{ 39.7, 50.9, THE_WAKING_SHORES },
+								{ 35.0, 50.7, THE_WAKING_SHORES },
+							},
 						}),
 						objective(2, {	-- 0/1 Weaponmaster Vordak slain
 							provider = { "n", 186219 },	-- Weaponmaster Vordak
@@ -399,7 +429,22 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					isWeekly = true,
 					groups = {
 						objective(1, {	-- 0/8 Fallen Defender's Ring
-							provider = { "i", 191902 },	-- Fallen Defender's Ring
+							providers = {
+								{ "i", 191902 },	-- Fallen Defender's Ring
+								{ "o", 376677 },	-- Bone Pile
+							},
+							coords = {
+								{ 24.4, 61.4, THE_WAKING_SHORES },
+								{ 24.6, 59.3, THE_WAKING_SHORES },
+								{ 25.6, 60.3, THE_WAKING_SHORES },
+								{ 26.1, 58.2, THE_WAKING_SHORES },
+								{ 26.2, 55.8, THE_WAKING_SHORES },
+								{ 26.2, 62.5, THE_WAKING_SHORES },
+								{ 26.8, 61.3, THE_WAKING_SHORES },
+								{ 27.9, 61.0, THE_WAKING_SHORES },
+								{ 28.0, 58.7, THE_WAKING_SHORES },
+								{ 29.1, 62.1, THE_WAKING_SHORES },
+							},
 						}),
 						objective(2, {	-- 0/3 Earth-Warder's Flame Blade
 							provider = { "i", 194544 },	-- Earth-Warder's Flame Blade
@@ -518,7 +563,22 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 							provider = { "i", 191686 },	-- Dragonclaw Punch
 						}),
 						objective(2, {	-- 0/5 Blacksteel Tongs
-							provider = { "i", 191684 },	-- Blacksteel Tongs
+							providers = {
+								{ "i", 191684 },	-- Blacksteel Tongs
+								{ "o", 376511 },	-- Blacksteel Tongs
+							},
+							coords = {
+								{ 22.8, 58.9, THE_WAKING_SHORES },
+								{ 24.7, 56.8, THE_WAKING_SHORES },
+								{ 24.7, 58.6, THE_WAKING_SHORES },
+								{ 25.3, 55.8, THE_WAKING_SHORES },
+								{ 26.6, 57.2, THE_WAKING_SHORES },
+								{ 27.1, 61.4, THE_WAKING_SHORES },
+								{ 27.4, 60.0, THE_WAKING_SHORES },
+								{ 27.4, 63.8, THE_WAKING_SHORES },
+								{ 28.0, 62.8, THE_WAKING_SHORES },
+								{ 28.4, 56.9, THE_WAKING_SHORES },
+							},
 						}),
 						objective(3, {	-- 0/1 Obsidian Bickern
 							provider = { "i", 191683 },	-- Obsidian Bickern
@@ -535,7 +595,14 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					-- TODO: Possibly this requires HQT 64277 to unlock rather than the quest above
 					groups = {
 						objective(1, {	-- 0/2 Obsidian Genealogy
-							provider = { "i", 201925 },	-- Obsidian Genealogy
+							providers = {
+								{ "i", 201925 },	-- Obsidian Genealogy
+								{ "o", 384743 },	-- Obsidian Genealogy
+							},
+							coords = {
+								{ 30.6, 60.0, THE_WAKING_SHORES },
+								{ 31.0, 59.0, THE_WAKING_SHORES },
+							},
 						}),
 					},
 				}),

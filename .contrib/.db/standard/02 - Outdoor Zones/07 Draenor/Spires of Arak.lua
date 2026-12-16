@@ -656,7 +656,19 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(1, {	-- 0/5 Goblin Battery
-							provider = { "i", 113339 },	-- Goblin Battery
+							providers = {
+								{ "i", 113339 },	-- Goblin Battery
+								{ "o", 233147 },	-- Submerged Battery
+							},
+							coords = {
+								{ 54.4, 36.7, SPIRES_OF_ARAK },
+								{ 54.8, 39.2, SPIRES_OF_ARAK },
+								{ 55.1, 42.1, SPIRES_OF_ARAK },
+								{ 55.5, 36.9, SPIRES_OF_ARAK },
+								{ 56.4, 45.0, SPIRES_OF_ARAK },
+								{ 56.4, 48.0, SPIRES_OF_ARAK },
+								{ 57.0, 49.0, SPIRES_OF_ARAK },
+							},
 						}),
 					},
 				}),
@@ -667,7 +679,19 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/5 Goblin Battery
-							provider = { "i", 113339 },	-- Goblin Battery
+							providers = {
+								{ "i", 113339 },	-- Goblin Battery
+								{ "o", 233147 },	-- Submerged Battery
+							},
+							coords = {
+								{ 54.4, 36.7, SPIRES_OF_ARAK },
+								{ 54.8, 39.2, SPIRES_OF_ARAK },
+								{ 55.1, 42.1, SPIRES_OF_ARAK },
+								{ 55.5, 36.9, SPIRES_OF_ARAK },
+								{ 56.4, 45.0, SPIRES_OF_ARAK },
+								{ 56.4, 48.0, SPIRES_OF_ARAK },
+								{ 57.0, 49.0, SPIRES_OF_ARAK },
+							},
 						}),
 					},
 				}),
@@ -915,6 +939,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 					}),
 					objective(2, {	-- 0/1 The Saga of Terokk
 						provider = { "i", 111892 },	-- The Saga of Terokk
+						cr = 80522,	-- Sticky Spew Thrasher
 					}),
 				},
 			}),
@@ -1213,10 +1238,18 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				coord = { 43.6, 12.9, SPIRES_OF_ARAK },
 				groups = {
 					objective(1, {	-- 0/1 Weathered Wingblades
-						provider = { "i", 111485 },	-- Weathered Wingblades
+						providers = {
+							{ "i", 111485 },	-- Weathered Wingblades
+							{ "o", 230529 },	-- Weathered Wingblades
+						},
+						coord = { 41.3, 16.3, SPIRES_OF_ARAK },
 					}),
 					objective(2, {	-- 0/1 Ragged Mask
-						provider = { "i", 111524 },	-- Ragged Mask
+						providers = {
+							{ "i", 111524 },	-- Ragged Mask
+							{ "o", 230568 },	-- Ragged Mask
+						},
+						coord = { 44.9, 15.1, SPIRES_OF_ARAK },
 					}),
 					i(114733),	-- Cragplate Shoulders
 					i(114735),	-- Ravenchain Spaulders
@@ -1317,7 +1350,11 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				coord = { 47.9, 34.6, SPIRES_OF_ARAK },
 				groups = {
 					objective(1, {	-- 0/1 Ishaal's Orb
-						provider = { "i", 112101 },	-- Ishaal's Orb
+						providers = {
+							{ "i", 112101 },	-- Ishaal's Orb
+							{ "o", 230988 },	-- Ishaal's Orb
+						},
+						coord = { 48.1, 28.4, SPIRES_OF_ARAK },
 					}),
 				},
 			}),
@@ -1602,7 +1639,11 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 						},
 					}),
 					objective(2, {	-- 0/1 Armory Cannon
-						provider = { "i", 113127 },	-- Armory Cannon
+						providers = {
+							{ "i", 113127 },	-- Armory Cannon
+							{ "o", 232401 },	-- Armory Cannon
+						},
+						coord = { 36.4, 53.4, SPIRES_OF_ARAK },
 					}),
 				},
 			}),
@@ -1955,7 +1996,22 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				coord = { 54.8, 54.2, SPIRES_OF_ARAK },
 				groups = {
 					objective(1, {	-- 0/8 Dread Raven Egg
-						provider = { "i", 112135 },	-- Dread Raven Egg
+						providers = {
+							{ "i", 112135 },	-- Dread Raven Egg
+							{ "o", 231016 },	-- Dread Raven Egg
+						},
+						coords = {
+							{ 48.2, 60.6, SPIRES_OF_ARAK },
+							{ 48.4, 56.8, SPIRES_OF_ARAK },
+							{ 48.8, 58.2, SPIRES_OF_ARAK },
+							{ 48.8, 61.8, SPIRES_OF_ARAK },
+							{ 49.6, 63.9, SPIRES_OF_ARAK },
+							{ 49.8, 61.9, SPIRES_OF_ARAK },
+							{ 50.0, 58.3, SPIRES_OF_ARAK },
+							{ 50.0, 60.0, SPIRES_OF_ARAK },
+							{ 50.8, 56.3, SPIRES_OF_ARAK },
+							{ 51.1, 58.4, SPIRES_OF_ARAK },
+						},
 					}),
 				},
 			}),
@@ -2526,6 +2582,18 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 						}),
 						objective(7, {	-- 0/4 Apexis Keystone
 							provider = { "i", 116766 },	-- Apexis Keystone
+							crs = {
+								85893,	-- Raving Venomslasher
+								85894,	-- Twisted Bilecaster
+								85898,	-- Vile Siphonmaster <Ritualist>
+								85901,	-- Crazed Obliterator <Ritualist>
+								85902,	-- Insane Nullifier <Ritualist>
+								86035,	-- Apexis Assault Construct
+								86044,	-- Irradiated Jawbreaker
+								88943,	-- Empowered Obliterator
+								88944,	-- Empowered Siphonmaster
+								88945,	-- Empowered Nullifier
+							},
 						}),
 					},
 				}),

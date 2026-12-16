@@ -16,6 +16,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							}),
 							objective(2, {	-- 0/1 Blacksmithing Work Order
 								provider = { "i", 112971 },	-- Blacksmithing Work Order
+								cr = 79408,	-- Metamorphic Ooze
 							}),
 						},
 					}),
@@ -28,6 +29,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							}),
 							objective(2, {	-- 0/1 Blacksmithing Work Order
 								provider = { "i", 112971 },	-- Blacksmithing Work Order
+								cr = 79408,	-- Metamorphic Ooze
 							}),
 						},
 					}),

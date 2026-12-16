@@ -286,10 +286,14 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 				maps = { 2304 },	-- DarkFlame Scenario (Darkflame Cleft)
 				groups = {
 					objective(2, {	-- 0/1 Candle Crown
-						provider = { "i", 210882 },	-- Candle Crown
+						providers = {
+							{ "i", 210882 },	-- Candle Crown
+							{ "o", 413703 },	-- Discarded Loot
+						},
 					}),
 					objective(3, {	-- 0/1 The Candle Keys
 						provider = { "i", 212575 },	-- The Candle Keys
+						cr = 213883,	-- Dripear the Waxy
 					}),
 					--
 					i(219464),	-- Earthen Traveler's Boomstick
@@ -638,7 +642,10 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 				coord = { 46.3, 36.8, THE_RINGING_DEEPS },
 				groups = {
 					objective(1, {	-- 0/8 Caustic Bloom
-						provider = { "i", 218187 },	-- Caustic Bloom
+						providers = {
+							{ "i", 218187 },	-- Caustic Bloom
+							{ "o", 434873 },	-- Caustic Bloom
+						},
 					}),
 					objective(2, {	-- 0/1 Missing Bucket
 						provider = { "i", 218355 },	-- Missing Bucket
@@ -1031,7 +1038,10 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 				coord = { 65.9, 42.6, THE_RINGING_DEEPS },
 				groups = {
 					objective(1, {	-- 0/1 Bundle of Candles
-						provider = { "i", 217116 },	-- Bundle of Candles
+						providers = {
+							{ "i", 217116 },	-- Bundle of Candles
+							{ "o", 429003 },	-- Crate of Candles
+						},
 					}),
 				},
 			}),
@@ -2040,7 +2050,10 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 						_nocoordshift = true,
 					}),
 					objective(2, {	-- 0/1 Miner's Clothes
-						provider = { "i", 221472 },	-- Miner's Clothes
+						providers = {
+							{ "i", 221472 },	-- Miner's Clothes
+							{ "o", 442658 },	-- Spare Miner's Clothes
+						},
 					}),
 				},
 			}),
@@ -2326,6 +2339,14 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			groups = {
 				objective(1, {	-- 0/1 Brax's Brass Knuckles
 					provider = { "i", 211493 },	-- Brax's Brass Knuckles
+					crs = {
+						214448,	-- Terrace Basilisk
+						214958,	-- Creeping Lashroom
+						214962,	-- Undercrawler
+						215702,	-- Disturbed Kelp
+						219799,	-- Sweetsnuffler
+						223069,	-- Underdrip Crawler
+					},
 				}),
 				objective(2, {	-- 0/6 Pacify Rowdy Patrons
 					provider = { "n", 214479 },	-- Rowdy Patron

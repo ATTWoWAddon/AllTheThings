@@ -1859,6 +1859,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 				groups = {
 					objective(1, {	-- 0/8 Arcane Remnant
 						provider = { "i", 61311 },	-- Arcane Remnant
+						cr = 45728,	-- Arcane Remnant
 					}),
 				},
 			}),

@@ -1052,7 +1052,14 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 							cr = 225814,	-- Bloodfueled Junker
 						}),
 						objective(3, {	-- 0/1 Coolant Core
-							provider = { "i", 233513 },	-- Coolant Core
+							providers = {
+								{ "i", 233513 },	-- Coolant Core
+								{ "o", 503745 },	-- Heat-Beater 2001
+							},
+							coords = {
+								{ 58.2, 73.4, UNDERMINE },
+								{ 58.2, 74.5, UNDERMINE },
+							},
 						}),
 						objective(4, {	-- 0/2 Kaja'fused Coupling
 							provider = { "i", 233512 },	-- Kaja'fused Coupling

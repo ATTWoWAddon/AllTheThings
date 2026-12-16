@@ -359,6 +359,7 @@ maproot(PANDARIA, {
 									}),
 									objective(2, {	-- 0/1 Hoard-Keeper's Key
 										provider = { "i", 95374 },	-- Hoard-Keeper's Key
+										cr = 69274,	-- Lu-Shero <The Hoard Keeper>
 									}),
 								},
 							}),
@@ -694,6 +695,7 @@ maproot(PANDARIA, {
 									}),
 									objective(2, {	-- 0/1 Hoard-Keeper's Key
 										provider = { "i", 95374 },	-- Hoard-Keeper's Key
+										cr = 69274,	-- Lu-Shero <The Hoard Keeper>
 									}),
 								},
 							}),
@@ -876,16 +878,28 @@ maproot(PANDARIA, {
 					qi = 93792,	-- Head of the Chamberlain (PQI!)
 					groups = {
 						objective(1, {	-- 0/1 Hair of the Chamberlain
-							provider = { "i", 93795 },	-- Hair of the Chamberlain
+							providers = {
+								{ "i", 93795 },	-- Hair of the Chamberlain
+								{ "o", 218075 },	-- Hair of the Chamberlain
+							},
 						}),
 						objective(2, {	-- 0/1 Shoulder of the Chamberlain
-							provider = { "i", 93793 },	-- Shoulder of the Chamberlain
+							providers = {
+								{ "i", 93793 },	-- Shoulder of the Chamberlain
+								{ "o", 218073 },	-- Shoulder of the Chamberlain
+							},
 						}),
 						objective(3, {	-- 0/1 Staff of the Chamberlain
-							provider = { "i", 93794 },	-- Staff of the Chamberlain
+							providers = {
+								{ "i", 93794 },	-- Staff of the Chamberlain
+								{ "o", 218074 },	-- Staff of the Chamberlain
+							},
 						}),
 						objective(4, {	-- 0/1 Torso of the Chamberlain
-							provider = { "i", 93796 },	-- Torso of the Chamberlain
+							providers = {
+								{ "i", 93796 },	-- Torso of the Chamberlain
+								{ "o", 218076 },	-- Torso of the Chamberlain
+							},
 						}),
 						ach(8105),	-- The Crumble Bundle
 						i(94221),	-- Shan'ze Ritual Stone

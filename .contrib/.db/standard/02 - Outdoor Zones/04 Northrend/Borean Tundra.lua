@@ -1388,6 +1388,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(2, {	-- 0/1 Overcharged Capacitor
 							provider = { "i", 39682 },	-- Overcharged Capacitor
+							crs = {
+								33113,	-- Flame Leviathan
+								33293,	-- XT-002 Deconstructor
+								33432,	-- Leviathan Mk II
+							},
 						}),
 						objective(3, {	-- 0/1 A Handful of Rocknar's Grit
 							provider = { "i", 34804 },	-- A Handful of Rocknar's Grit
@@ -1966,6 +1971,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(2, {	-- 0/5 Uncured Caribou Hide
 							provider = { "i", 35288 },	-- Uncured Caribou Hide
+							crs = {
+								25680,	-- Marsh Caribou
+								25686,	-- Gorloc Gibberer
+								25687,	-- Gorloc Steam Belcher
+								25750,	-- Oil-soaked Caribou
+								25806,	-- Loot Crazed Poacher
+							},
 						}),
 						i(37388),	-- Reinforced Elastic Band
 						i(37428),	-- Ring-Ridden Wrist Protectors

@@ -57,7 +57,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 46.6, 39.7, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/3 Broken Arcane Device
-							provider = { "i", 194512 },	-- Broken Arcane Device
+							providers = {
+								{ "i", 194512 },	-- Broken Arcane Device
+								{ "o", 377578 },	-- Broken Arcane Device
+							},
+							coord = { 45.9, 40.2, THE_AZURE_SPAN },
 						}),
 					},
 				}),
@@ -73,16 +77,48 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "i", 194513 },	-- Collection of Tomes
 						}),
 						objective(2, {	-- 0/1 Antiquated Guest List
-							provider = { "i", 194514 },	-- Antiquated Guest List
+							providers = {
+								{ "i", 194514 },	-- Antiquated Guest List
+								{ "o", 377579 },	-- Discarded Book
+							},
+							coords = {
+								{ 46.0, 38.4, THE_AZURE_SPAN },
+								{ 46.0, 39.8, THE_AZURE_SPAN },
+								{ 46.1, 40.9, THE_AZURE_SPAN },
+							},
 						}),
 						objective(3, {	-- 0/1 Crumbling Event Planner
-							provider = { "i", 194515 },	-- Crumbling Event Planner
+							providers = {
+								{ "i", 194515 },	-- Crumbling Event Planner
+								{ "o", 377579 },	-- Discarded Book
+							},
+							coords = {
+								{ 46.0, 38.4, THE_AZURE_SPAN },
+								{ 46.0, 39.8, THE_AZURE_SPAN },
+								{ 46.1, 40.9, THE_AZURE_SPAN },
+							},
 						}),
 						objective(4, {	-- 0/1 Aged Journal
-							provider = { "i", 194516 },	-- Aged Journal
+							providers = {
+								{ "i", 194516 },	-- Aged Journal
+								{ "o", 377579 },	-- Discarded Book
+							},
+							coords = {
+								{ 46.0, 38.4, THE_AZURE_SPAN },
+								{ 46.0, 39.8, THE_AZURE_SPAN },
+								{ 46.1, 40.9, THE_AZURE_SPAN },
+							},
 						}),
 						objective(5, {	-- 0/1 Broken Texts
-							provider = { "i", 194517 },	-- Broken Texts
+							providers = {
+								{ "i", 194517 },	-- Broken Texts
+								{ "o", 377579 },	-- Discarded Book
+							},
+							coords = {
+								{ 46.0, 38.4, THE_AZURE_SPAN },
+								{ 46.0, 39.8, THE_AZURE_SPAN },
+								{ 46.1, 40.9, THE_AZURE_SPAN },
+							},
 						}),
 					},
 				}),
@@ -106,7 +142,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 46.6, 40.2, THE_AZURE_SPAN },
 					groups = {
 						objective(2, {	-- 0/1 Bag of Helpful Goods
-							provider = { "i", 191954 },	-- Bag of Helpful Goods
+							providers = {
+								{ "i", 191954 },	-- Bag of Helpful Goods
+								{ "o", 376720 },	-- Bag of Helpful Goods
+							},
+							coord = { 46.0, 38.9, THE_AZURE_SPAN },
 						}),
 					},
 				}),
@@ -147,6 +187,15 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					groups = {
 						objective(1, {	-- 0/40 Unstable Arcana
 							provider = { "i", 190769 },	-- Unstable Arcana
+							crs = {
+								181536,	-- Destabilized Elemental
+								181537,	-- Enraged Wyrm (0.5/0.5)
+								181775,	-- Uncontrolled Guardian
+								187036,	-- Unbound Attendant
+								189460,	-- Vel Tal IX
+								192752,	-- Arcane Detector
+								192754,	-- Arcane Detector
+							},
 						}),
 						i(198037),	-- Brimming Arcanocrystal
 						i(197622),	-- Windborne Velocidrake: Finned Tail (MM!)
@@ -340,6 +389,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					groups = {
 						objective(1, {	-- 0/1 Kargpaw's Totem
 							provider = { "i", 191118 },	-- Kargpaw's Totem
+							cr = 186660,	-- Kargpaw the Fetid
 						}),
 						i(198035),	-- Archer's Decorated Bow
 						i(198007),	-- Large Brass Cleaver
@@ -366,7 +416,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "i", 192190 },	-- Skinning Tools
 						}),
 						objective(3, {	-- 0/1 Hunting Game Calls
-							provider = { "i", 192189 },	-- Hunting Game Calls
+							providers = {
+								{ "i", 192189 },	-- Hunting Game Calls
+								{ "o", 376811 },	-- Basket of Hunting Game Calls
+							},
+							coord = { 33.9, 30.4, THE_AZURE_SPAN },
 						}),
 					},
 				}),
@@ -443,7 +497,16 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 16.7, 37.3, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/7 Ley Crystal
-							provider = { "i", 194431 },	-- Ley Crystal
+							providers = {
+								{ "i", 194431 },	-- Ley Crystal
+								{ "o", 377532 },	-- Gnawed Ley Crystal
+							},
+							coords = {
+								{ 17.0, 36.7, THE_AZURE_SPAN },
+								{ 17.3, 38.8, THE_AZURE_SPAN },
+								{ 17.4, 37.8, THE_AZURE_SPAN },
+								{ 18.7, 36.7, THE_AZURE_SPAN },
+							},
 						}),
 					},
 				}),
@@ -517,16 +580,32 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 13.2, 49.6, THE_AZURE_SPAN },
 					groups = {
 						objective(2, {	-- 0/1 Stone Sculpture
-							provider = { "i", 194115 },	-- Stone Sculpture
+							providers = {
+								{ "i", 194115 },	-- Stone Sculpture
+								{ "o", 377472 },	-- Stone Sculpture
+							},
+							coord = { 12.4, 49.4, THE_AZURE_SPAN },
 						}),
 						objective(3, {	-- 0/1 Ornamented Shield
-							provider = { "i", 194119 },	-- Ornamented Shield
+							providers = {
+								{ "i", 194119 },	-- Ornamented Shield
+								{ "o", 377475 },	-- Ornamented Shield
+							},
+							coord = { 12.4, 50.3, THE_AZURE_SPAN },
 						}),
 						objective(4, {	-- 0/1 Decorated Teapot
-							provider = { "i", 194120 },	-- Decorated Teapot
+							providers = {
+								{ "i", 194120 },	-- Decorated Teapot
+								{ "o", 377477 },	-- Decorated Teapot
+							},
+							coord = { 13.4, 48.6, THE_AZURE_SPAN },
 						}),
 						objective(5, {	-- 0/1 Handcrafted Boat
-							provider = { "i", 194121 },	-- Handcrafted Boat
+							providers = {
+								{ "i", 194121 },	-- Handcrafted Boat
+								{ "o", 377478 },	-- Handcrafted Boat
+							},
+							coord = { 13.9, 49.4, THE_AZURE_SPAN },
 						}),
 						i(194120),	-- Decorated Teapot
 						i(194121),	-- Handcrafted Boat
@@ -807,7 +886,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 7.6, 44.3, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/1 Large Stone
-							provider = { "i", 193052 },	-- Large Stone
+							providers = {
+								{ "i", 193052 },	-- Large Stone
+								{ "o", 377139 },	-- Large Stone
+							},
+							coord = { 7.2, 45.1, THE_AZURE_SPAN },
 						}),
 					},
 				}),
@@ -817,7 +900,14 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 7.6, 44.2, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/4 Crystal Sample
-							provider = { "i", 192203 },	-- Crystal Sample
+							providers = {
+								{ "i", 192203 },	-- Crystal Sample
+								{ "o", 376335 },	-- Conspicuous Crystal
+							},
+							coords = {
+								{ 9.9, 43.4, THE_AZURE_SPAN },
+								{ 10.2, 42.3, THE_AZURE_SPAN },
+							},
 						}),
 					},
 				}),
@@ -827,7 +917,14 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 7.6, 44.3, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/5 Stolen Parts
-							provider = { "i", 191680 },	-- Stolen Parts
+							providers = {
+								{ "i", 191680 },	-- Stolen Parts
+								{ "o", 376350 },	-- Stolen Parts
+							},
+							coords = {
+								{ 9.6, 43.7, THE_AZURE_SPAN },
+								{ 10.3, 42.7, THE_AZURE_SPAN },
+							},
 						}),
 					},
 				}),
@@ -931,7 +1028,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							coord = { 59.3, 39.8, THE_AZURE_SPAN },
 						}),
 						objective(2, {	-- 0/5 Wood
-							provider = { "i", 193372 },	-- Wood
+							providers = {
+								{ "i", 193372 },	-- Wood
+								{ "o", 377197 },	-- Pile of Wood
+							},
+							coord = { 59.2, 39.8, THE_AZURE_SPAN },
 						}),
 						objective(3, {	-- 0/1 Campfire started
 							provider = { "o", 377050 },	-- Campfire
@@ -1000,7 +1101,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 63.6, 28.8, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/5 Drakmoss Clump
-							provider = { "i", 197983 },	-- Drakmoss Clump
+							providers = {
+								{ "i", 197983 },	-- Drakmoss Clump
+								{ "o", 378176 },	-- Drakmoss
+							},
+							coord = { 63.2, 31.4, THE_AZURE_SPAN },
 						}),
 					},
 				}),
@@ -1047,7 +1152,15 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 63.6, 28.9, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/4 Vial of Mineral Water
-							provider = { "i", 198797 },	-- Vial of Mineral Water
+							providers = {
+								{ "i", 198797 },	-- Vial of Mineral Water
+								{ "o", 378175 },	-- Strange Ice Crystal
+							},
+							coords = {
+								{ 64.6, 29.6, THE_AZURE_SPAN },
+								{ 65.2, 28.2, THE_AZURE_SPAN },
+								{ 65.6, 30.2, THE_AZURE_SPAN },
+							},
 						}),
 					},
 				}),
@@ -1320,10 +1433,18 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 13.8, 21.2, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/1 Sticky Gnoll Key
-							provider = { "i", 188959 },	-- Sticky Gnoll Key
+							providers = {
+								{ "i", 188959 },	-- Sticky Gnoll Key
+								{ "o", 375513 },	-- Royal Key
+							},
+							coord = { 13.8, 21.9, THE_AZURE_SPAN },
 						}),
 						objective(2, {	-- 0/1 Gnoll "Lances"
-							provider = { "i", 189126 },	-- Gnoll "Lances"
+							providers = {
+								{ "i", 189126 },	-- Gnoll "Lances"
+								{ "o", 375024 },	-- Royal Coffers
+							},
+							coord = { 14.6, 20.5, THE_AZURE_SPAN },
 						}),
 					},
 				}),
@@ -1600,7 +1721,14 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 67.3, 44.3, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/4 Shiverweb Silk
-							provider = { "i", 195468 },	-- Shiverweb Silk
+							providers = {
+								{ "i", 195468 },	-- Shiverweb Silk
+								{ "o", 378052 },	-- Spider Silk Cocoon
+							},
+							coords = {
+								{ 68.0, 43.1, THE_AZURE_SPAN },
+								{ 68.4, 46.0, THE_AZURE_SPAN },
+							},
 						}),
 					},
 				}),
@@ -1988,7 +2116,16 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							cr = 189314,	-- Encroaching Hornswog
 						}),
 						objective(3, {	-- 0/12 Dormant Embercone
-							provider = { "i", 192776 },	-- Dormant Embercone
+							providers = {
+								{ "i", 192776 },	-- Dormant Embercone
+								{ "o", 376792 },	-- Dormant Embercone
+							},
+							coords = {
+								{ 45.1, 39.7, THE_AZURE_SPAN },
+								{ 45.9, 40.8, THE_AZURE_SPAN },
+								{ 46.9, 41.3, THE_AZURE_SPAN },
+								{ 47.1, 39.7, THE_AZURE_SPAN },
+							},
 						}),
 					},
 				}),
@@ -2173,9 +2310,22 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					groups = {
 						objective(1, {	-- 0/8 Vorquin Meat
 							provider = { "i", 193219 },	-- Vorquin Meat
+							crs = {
+								190944,	-- Vorquin Strider
+								194433,	-- Vorquin Foal
+							},
 						}),
 						objective(2, {	-- 0/3 Moose Flank
 							provider = { "i", 194030 },	-- Moose Flank
+							crs = {
+								190726,	-- Striped Bruffalon
+								195375,	-- Red Furred Bull
+								195376,	-- Red Furred Cow
+								195378,	-- Red Furred Calf
+								197930,	-- Red Furred Bull
+								197948,	-- Red Furred Cow
+								197949,	-- Red Furred Calf
+							},
 						}),
 					},
 				}),
@@ -2243,7 +2393,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 19.2, 24.7, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/1 Ancient Artifact
-							provider = { "i", 193382 },	-- Ancient Artifact
+							providers = {
+								{ "i", 193382 },	-- Ancient Artifact
+								{ "o", 377224 },	-- Ancient Artifact
+							},
+							coord = { 17.6, 28.2, THE_AZURE_SPAN },
 						}),
 					},
 				}),
@@ -2310,13 +2464,25 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 								coord = { 62.2, 17.8, THALDRASZUS },
 							}),
 							objective(3, {	-- 0/1 Tome of Fanciful Spheres
-								provider = { "i", 202240 },	-- Tome of Fanciful Spheres
+								providers = {
+									{ "i", 202240 },	-- Tome of Fanciful Spheres
+									{ "o", 385562 },	-- Hidden Tome
+								},
+								coord = { 60.9, 16.7, THALDRASZUS },
 							}),
 							objective(4, {	-- 0/1 Tome of Rolling
-								provider = { "i", 202241 },	-- Tome of Rolling
+								providers = {
+									{ "i", 202241 },	-- Tome of Rolling
+									{ "o", 385563 },	-- Hidden Tome
+								},
+								coord = { 61.7, 12.8, THALDRASZUS },
 							}),
 							objective(5, {	-- 0/1 Tome of Sticking
-								provider = { "i", 202242 },	-- Tome of Sticking
+								providers = {
+									{ "i", 202242 },	-- Tome of Sticking
+									{ "o", 385564 },	-- Hidden Tome
+								},
+								coord = { 64.4, 15.1, THALDRASZUS },
 							}),
 							i(202240),	-- Tome of Fanciful Spheres
 							i(202241),	-- Tome of Rolling
@@ -2560,7 +2726,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 									cr = 199351,	-- Captain Grub Redcut
 								}),
 								objective(3, {	-- 0/1 Gold Ingot
-									provider = { "i", 202281 },	-- Gold Ingot
+									providers = {
+										{ "i", 202281 },	-- Gold Ingot
+										{ "o", 385765 },	-- Treasure Chest
+									},
+									coord = { 33.8, 84.1, THE_CAPE_OF_STRANGLETHORN },
 								}),
 								i(202281),	-- Gold Ingot
 								i(202284),	-- Worn Brass Key
@@ -2623,7 +2793,22 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							coord = { 91.3, 57.2, CRYSTALSONG_FOREST },
 							groups = {
 								objective(1, {	-- 0/6 Crystal Focus Fragment
-									provider = { "i", 202044 },	-- Crystal Focus Fragment
+									providers = {
+										{ "i", 202044 },	-- Crystal Focus Fragment
+										{ "o", 384960 },	-- Crystalline Remains
+									},
+									coords = {
+										{ 84.1, 60.8, CRYSTALSONG_FOREST },
+										{ 84.8, 58.6, CRYSTALSONG_FOREST },
+										{ 85.3, 61.4, CRYSTALSONG_FOREST },
+										{ 86.1, 59.4, CRYSTALSONG_FOREST },
+										{ 86.9, 58.3, CRYSTALSONG_FOREST },
+										{ 87.1, 65.2, CRYSTALSONG_FOREST },
+										{ 87.4, 56.2, CRYSTALSONG_FOREST },
+										{ 88.0, 62.7, CRYSTALSONG_FOREST },
+										{ 88.4, 61.3, CRYSTALSONG_FOREST },
+										{ 88.7, 56.4, CRYSTALSONG_FOREST },
+									},
 								}),
 								i(202044),	-- Crystal Focus Fragment
 							},
@@ -2840,7 +3025,14 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							coord = { 48.1, 59.1, WINTERSPRING },
 							groups = {
 								objective(1, {	-- 0/5 Totemic Ruins
-									provider = { "i", 203459 },	-- Totemic Ruins
+									providers = {
+										{ "i", 203459 },	-- Totemic Ruins
+										{ "o", 387747 },	-- Owlkin Totem
+									},
+									coords = {
+										{ 61.6, 26.4, WINTERSPRING },
+										{ 61.8, 25.2, WINTERSPRING },
+									},
 								}),
 							},
 						}),
@@ -2951,10 +3143,18 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 									coord = { 66.2, 12.2, THALDRASZUS },
 								}),
 								objective(2, {	-- 0/1 Malygos's Lingering Essence
-									provider = { "i", 203184 },	-- Malygos's Lingering Essence
+									providers = {
+										{ "i", 203184 },	-- Malygos's Lingering Essence
+										{ "o", 386117 },	-- Malygos's Lingering Essence
+									},
+									coord = { 67.1, 11.8, THALDRASZUS },
 								}),
 								objective(3, {	-- 0/1 Sindragosa's Lingering Essence
-									provider = { "i", 203183 },	-- Sindragosa's Lingering Essence
+									providers = {
+										{ "i", 203183 },	-- Sindragosa's Lingering Essence
+										{ "o", 386116 },	-- Sindragosa's Lingering Essence
+									},
+									coord = { 67.1, 11.8, THALDRASZUS },
 								}),
 								i(203184),	-- Malygos's Lingering Essence
 								i(203183),	-- Sindragosa's Lingering Essence
@@ -3083,14 +3283,22 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							coord = { 39.5, 63.1, THE_AZURE_SPAN },
 							groups = {
 								objective(1, {	-- 0/1 Fragile Manaheart
-									provider = { "i", 203855 },	-- Fragile Manaheart
+									providers = {
+										{ "i", 203855 },	-- Fragile Manaheart
+										{ "o", 386046 },	-- Manaheart Bloom
+									},
+									coord = { 79.3, 38.0, THE_AZURE_SPAN },
 								}),
 								objective(2, {	-- 0/1 Plant the Fragile Manaheart
 									provider = { "o", 387427 },	-- Manaheart Bloom
 									coord = { 19.8, 47.9, OHNAHRAN_PLAINS },
 								}),
 								objective(3, {	-- 0/1 Blossoming Manaheart
-									provider = { "i", 203913 },	-- Blossoming Manaheart
+									providers = {
+										{ "i", 203913 },	-- Blossoming Manaheart
+										{ "o", 387431 },	-- Verdant Manaheart
+									},
+									coord = { 19.8, 47.9, OHNAHRAN_PLAINS },
 								}),
 								i(203913),	-- Blossoming Manaheart
 								i(203855),	-- Fragile Manaheart
@@ -3199,13 +3407,29 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 7.9, 53.5, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/1 The Resplendent Pools
-							provider = { "i", 198480 },	-- The Resplendent Pools
+							providers = {
+								{ "i", 198480 },	-- The Resplendent Pools
+								{ "o", 381955 },	-- Challenger's Cache
+							},
+							crs = {
+								190484,	-- Kyrakka
+								199790,	-- Kyrakka
+							},
 						}),
 						objective(2, {	-- 0/1 The Spiral of the Kurgans
-							provider = { "i", 198482 },	-- The Spiral of the Kurgans
+							providers = {
+								{ "i", 198482 },	-- The Spiral of the Kurgans
+								{ "o", 381966 },	-- Challenger's Cache
+							},
+							cr = 186151,	-- Balakar Khan
 						}),
 						objective(3, {	-- 0/1 Brackenhide's Decay
-							provider = { "i", 198484 },	-- Brackenhide's Decay
+							providers = {
+								{ "i", 198484 },	-- Brackenhide's Decay
+								{ "o", 390747 },	-- Challenger's Cache
+								{ "o", 380834 },	-- Decay Tainted Chest
+							},
+							cr = 186121,	-- Decatriarch Wratheye
 						}),
 					},
 				}),
@@ -3226,16 +3450,35 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 7.8, 53.4, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/1 The Great Halls
-							provider = { "i", 198512 },	-- The Great Halls
+							providers = {
+								{ "i", 198512 },	-- The Great Halls
+								{ "o", 390749 },	-- Challenger's Cache
+							},
+							cr = 189729,	-- Primal Tsunami
 						}),
 						objective(2, {	-- 0/1 The Academy
-							provider = { "i", 198513 },	-- The Academy
+							providers = {
+								{ "i", 198513 },	-- The Academy
+								{ "o", 381967 },	-- Challenger's Cache
+							},
+							crs = {
+								189670,	-- Headmaster
+								190609,	-- Echo of Doragosa
+							},
 						}),
 						objective(3, {	-- 0/1 The Sealed Vault
-							provider = { "i", 198514 },	-- The Sealed Vault
+							providers = {
+								{ "i", 198514 },	-- The Sealed Vault
+								{ "o", 381946 },	-- Challenger's Cache
+							},
+							cr = 186738,	-- Umbrelskul
 						}),
 						objective(4, {	-- 0/1 The Fire Labs
-							provider = { "i", 198515 },	-- The Fire Labs
+							providers = {
+								{ "i", 198515 },	-- The Fire Labs
+								{ "o", 390748 },	-- Challenger's Cache
+							},
+							cr = 189901,	-- Warlord Sargha
 						}),
 					},
 				}),
@@ -3245,7 +3488,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 7.9, 53.3, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/1 Hudson's Final Drawing
-							provider = { "i", 198516 },	-- Hudson's Final Drawing
+							providers = {
+								{ "i", 198516 },	-- Hudson's Final Drawing
+								{ "o", 379318 },	-- Ranpiata's Satchel
+							},
+							coord = { 7.7, 53.0, THE_AZURE_SPAN },
 						}),
 						objective(2, {	-- 0/1 Drawing shown to Hudson
 							provider = { "n", 194323 },	-- Hudson
@@ -3466,7 +3713,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 						coord = { 41.2, 35.8, THE_AZURE_SPAN },
 					}),
 					objective(2, {	-- 0/1 Miva's Dispelling Wand
-						provider = { "i", 194900 },	-- Miva's Dispelling Wand
+						providers = {
+							{ "i", 194900 },	-- Miva's Dispelling Wand
+							{ "o", 377973 },	-- Wand of Dispelling
+						},
+						coord = { 41.2, 35.9, THE_AZURE_SPAN },
 					}),
 					objective(3, {	-- 0/1 Arcane magic dispelled from toy boat
 						provider = { "o", 377974 },	-- Unstable Toy Boat

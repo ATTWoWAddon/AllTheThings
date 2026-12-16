@@ -145,7 +145,10 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 								provider = { "i", 203445 },	-- Stuffed Doll
 							}),
 							objective(2, {	-- 0/1 Decorative Shrubbery
-								provider = { "i", 203451 },	-- Decorative Shrubbery
+								providers = {
+									{ "i", 203451 },	-- Decorative Shrubbery
+									{ "o", 386238 },	-- Decorative Shrubbery
+								},
 							}),
 							objective(3, {	-- 0/1 Soothing Incense
 								provider = { "i", 203446 },	-- Soothing Incense
@@ -310,7 +313,10 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						coord = { 13.3, 57.5, VALDRAKKEN },
 						groups = {
 							objective(1, {	-- 0/2 Bolt of Ruby Cloth
-								provider = { "i", 204869 },	-- Bolt of Ruby Cloth
+								providers = {
+									{ "i", 204869 },	-- Bolt of Ruby Cloth
+									{ "o", 398664 },	-- Bolt of Ruby Cloth
+								},
 							}),
 							objective(2, {	-- 0/3 Soft Peafowl Down
 								provider = { "i", 203712 },	-- Soft Peafowl Down
@@ -384,7 +390,10 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 								coord = { 10.6, 59.0, VALDRAKKEN },
 							}),
 							objective(2, {	-- 0/5 Sweet Snapflower Bulb
-								provider = { "i", 202250 },	-- Sweet Snapflower Bulb
+								providers = {
+									{ "i", 202250 },	-- Sweet Snapflower Bulb
+									{ "o", 386078 },	-- Sweet Snapflower
+								},
 							}),
 							objective(3, {	-- 0/1 Lasztak asked
 								provider = { "n", 199259 },	-- Lasztak
@@ -431,13 +440,20 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						coord = { 13.3, 57.5, VALDRAKKEN },
 						groups = {
 							objective(1, {	-- 0/5 Soft Sand
-								provider = { "i", 202643 },	-- Soft Sand
+								providers = {
+									{ "i", 202643 },	-- Soft Sand
+									{ "o", 392596 },	-- Pile of Soft Sand
+								},
 							}),
 							objective(2, {	-- 0/1 Whelp's First Hourglass
 								provider = { "i", 202644 },	-- Whelp's First Hourglass
 							}),
 							objective(3, {	-- 0/1 Unused Bowl
-								provider = { "i", 202645 },	-- Unused Bowl
+								providers = {
+									{ "i", 202645 },	-- Unused Bowl
+									{ "o", 385992 },	-- Unused Bowl
+								},
+								coord = { 71.9, 49.8, VALDRAKKEN },
 							}),
 						},
 					}),
@@ -552,7 +568,10 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						coord = { 13.3, 57.2, VALDRAKKEN },
 						groups = {
 							objective(1, {	-- 0/6 Bite-Sized Ley Crystal
-								provider = { "i", 202404 },	-- Bite-Sized Ley Crystal
+								providers = {
+									{ "i", 202404 },	-- Bite-Sized Ley Crystal
+									{ "o", 385941 },	-- Bite-Sized Ley Crystal
+								},
 							}),
 						},
 					}),
@@ -816,7 +835,10 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 								provider = { "i", 202399 },	-- Stuffed Doll
 							}),
 							objective(2, {	-- 0/1 Decorative Shrubbery
-								provider = { "i", 202690 },	-- Decorative Shrubbery
+								providers = {
+									{ "i", 202690 },	-- Decorative Shrubbery
+									{ "o", 386154 },	-- Decorative Shrubbery
+								},
 							}),
 							objective(3, {	-- 0/1 Soothing Incense
 								provider = { "i", 202400 },	-- Soothing Incense

@@ -286,7 +286,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 					objective(1, {	-- 0/1 Ambassador Infernus' Bracer
 						provider = { "i", 4621 },	-- Ambassador Infernus' Bracer
 						coord = { 42.1, 28.9, BADLANDS },
-						qg = 2745,	-- Ambassador Infernus
+						cr = 2745,	-- Ambassador Infernus
 					}),
 					i(4987),	-- Dwarf Captain's Sword
 				},
@@ -425,6 +425,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Sign of the Earth
 						provider = { "i", 4640 },	-- Sign of the Earth
+						cr = 2944,	-- Boss Tho'grun
 					}),
 				},
 			}),
@@ -438,9 +439,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Blacklash's Bindings
 						provider = { "i", 4615 },	-- Blacklash's Bindings
+						cr = 2757,	-- Blacklash
 					}),
 					objective(2, {	-- 0/1 Chains of Hematus
 						provider = { "i", 4645 },	-- Chains of Hematus
+						cr = 2759,	-- Hematus
 					}),
 					i(11193),	-- Blazewind Breastplate
 					i(11196),	-- Mindburst Medallion
@@ -1620,6 +1623,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Sign of the Earth
 						provider = { "i", 4640 },	-- Sign of the Earth
+						cr = 2944,	-- Boss Tho'grun
 					}),
 				},
 			}),
@@ -1633,9 +1637,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Blacklash's Bindings
 						provider = { "i", 4615 },	-- Blacklash's Bindings
+						cr = 2757,	-- Blacklash
 					}),
 					objective(2, {	-- 0/1 Chains of Hematus
 						provider = { "i", 4645 },	-- Chains of Hematus
+						cr = 2759,	-- Hematus
 					}),
 					i(11193),	-- Blazewind Breastplate
 					i(11194),	-- Prismscale Hauberk

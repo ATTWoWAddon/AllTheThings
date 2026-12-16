@@ -590,6 +590,14 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Drain Located
 							provider = { "i", 24330 },	-- Drain Schematics
+							crs = {
+								18088,	-- Bloodscale Enchantress
+								18089,	-- Bloodscale Slavedriver
+								18123,	-- Wrekt Slave
+								18340,	-- Steam Pump Overseer
+								20088,	-- Bloodscale Overseer
+								20089,	-- Bloodscale Wavecaller
+							},
 						}),
 						i(27734),	-- Expedition Caster's Band
 						i(27735),	-- Pendant of the Marsh

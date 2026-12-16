@@ -383,7 +383,23 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 							provider = { "n", 17342 },	-- Axxarien Hellcaller
 						}),
 						objective(4, {	-- 0/5 Corrupted Crystal
-							provider = { "i", 23863 },	-- Corrupted Crystal
+							providers = {
+								{ "i", 23863 },	-- Corrupted Crystal
+								{ "o", 181771 },	-- Corrupted Crystal
+								{ "o", 181770 },	-- Corrupted Crystal
+							},
+							coords = {
+								{ 37.0, 37.3, BLOODMYST_ISLE },
+								{ 37.8, 36.3, BLOODMYST_ISLE },
+								{ 38.3, 38.1, BLOODMYST_ISLE },
+								{ 39.0, 36.3, BLOODMYST_ISLE },
+								{ 39.4, 34.0, BLOODMYST_ISLE },
+								{ 40.3, 32.9, BLOODMYST_ISLE },
+								{ 40.3, 36.9, BLOODMYST_ISLE },
+								{ 41.6, 33.4, BLOODMYST_ISLE },
+								{ 41.7, 29.7, BLOODMYST_ISLE },
+								{ 42.4, 35.6, BLOODMYST_ISLE },
+							},
 						}),
 						i(27402),	-- Huntsman's Crossbow
 						i(27404),	-- Lightspark

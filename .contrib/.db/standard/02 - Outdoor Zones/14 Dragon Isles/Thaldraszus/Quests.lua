@@ -131,7 +131,15 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					coord = { 38.6, 83.4, THALDRASZUS },
 					groups = {
 						objective(1, {	-- 0/5 Coil of Heavy Rope
-							provider = { "i", 192758 },	-- Coil of Heavy Rope
+							providers = {
+								{ "i", 192758 },	-- Coil of Heavy Rope
+								{ "o", 377115 },	-- Coil of Heavy Rope
+							},
+							coords = {
+								{ 38.7, 82.2, THALDRASZUS },
+								{ 38.9, 85.9, THALDRASZUS },
+								{ 39.1, 84.0, THALDRASZUS },
+							},
 						}),
 					},
 				}),
@@ -206,10 +214,18 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					coord = { 55.0, 75.6, THALDRASZUS },
 					groups = {
 						objective(1, {	-- 0/1 Timewalker Staff
-							provider = { "i", 198410 },	-- Timewalker Staff
+							providers = {
+								{ "i", 198410 },	-- Timewalker Staff
+								{ "o", 379156 },	-- Timewalker Staff
+							},
+							coord = { 52.7, 76.8, THALDRASZUS },
 						}),
 						objective(2, {	-- 0/1 Timewalker Notes
-							provider = { "i", 198408 },	-- Timewalker Notes
+							providers = {
+								{ "i", 198408 },	-- Timewalker Notes
+								{ "o", 379150 },	-- Timewalker Notes
+							},
+							coord = { 53.2, 77.4, THALDRASZUS },
 						}),
 						objective(3, {	-- 0/1 Crazed Alpha slain
 							provider = { "n", 194224 },	-- Crazed Alpha
@@ -228,7 +244,16 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					coord = { 55.0, 75.6, THALDRASZUS },
 					groups = {
 						objective(1, {	-- 0/8 Temporal Collector
-							provider = { "i", 192602 },	-- Temporal Collector
+							providers = {
+								{ "i", 192602 },	-- Temporal Collector
+								{ "o", 377081 },	-- Temporal Collector
+							},
+							coords = {
+								{ 54.2, 76.6, THALDRASZUS },
+								{ 54.3, 77.9, THALDRASZUS },
+								{ 55.6, 76.8, THALDRASZUS },
+								{ 55.6, 79.0, THALDRASZUS },
+							},
 						}),
 						i(195207),	-- Junior Timewarder Breeches
 						i(195209),	-- Junior Timewarder Greaves
@@ -817,7 +842,11 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 							},
 						}),
 						objective(2, {	-- 0/1 Alvi's "Ledger"
-							provider = { "i", 191405 },	-- Alvi's "Ledger"
+							providers = {
+								{ "i", 191405 },	-- Alvi's "Ledger"
+								{ "o", 376412 },	-- Tarasek Lockbox
+							},
+							coord = { 55.6, 69.3, THALDRASZUS },
 						}),
 						i(191405),	-- Alvi's "Ledger" [book]
 					},
@@ -831,7 +860,14 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					coord = { 54.7, 69.5, THALDRASZUS },
 					groups = {
 						objective(1, {	-- 0/6 Waywatcher Supplies
-							provider = { "i", 191852 },	-- Waywatcher Supplies
+							providers = {
+								{ "i", 191852 },	-- Waywatcher Supplies
+								{ "o", 376615 },	-- Waywatcher Supplies
+							},
+							coords = {
+								{ 55.0, 68.6, THALDRASZUS },
+								{ 55.2, 67.4, THALDRASZUS },
+							},
 						}),
 					},
 				}),
@@ -978,16 +1014,32 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					coord = { 50.0, 69.8, THALDRASZUS },
 					groups = {
 						objective(1, {	-- 0/1 Feather-Plucker 3300 Gears
-							provider = { "i", 191176 },	-- Feather-Plucker 3300 Gears
+							providers = {
+								{ "i", 191176 },	-- Feather-Plucker 3300 Gears
+								{ "o", 376312 },	-- Feather-Plucker 3300 Gears
+							},
+							coord = { 48.8, 75.3, THALDRASZUS },
 						}),
 						objective(2, {	-- 0/1 Feather-Plucker 3300 Gasket
-							provider = { "i", 189453 },	-- Feather-Plucker 3300 Gasket
+							providers = {
+								{ "i", 189453 },	-- Feather-Plucker 3300 Gasket
+								{ "o", 375182 },	-- Feather-Plucker 3300 Gasket
+							},
+							coord = { 51.4, 73.6, THALDRASZUS },
 						}),
 						objective(3, {	-- 0/1 Feather-Plucker 3300 Exhaust Pipe
-							provider = { "i", 191177 },	-- Feather-Plucker 3300 Exhaust Pipe
+							providers = {
+								{ "i", 191177 },	-- Feather-Plucker 3300 Exhaust Pipe
+								{ "o", 375184 },	-- Feather-Plucker 3300 Exhaust Pipe
+							},
+							coord = { 49.9, 76.1, THALDRASZUS },
 						}),
 						objective(4, {	-- 0/1 Feather-Plucker 3300 Bolts
-							provider = { "i", 191178 },	-- Feather-Plucker 3300 Bolts
+							providers = {
+								{ "i", 191178 },	-- Feather-Plucker 3300 Bolts
+								{ "o", 375183 },	-- Feather-Plucker 3300 Bolts
+							},
+							coord = { 51.0, 74.6, THALDRASZUS },
 						}),
 					},
 				}),
@@ -1025,6 +1077,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						}),
 						objective(2, {	-- 0/6 Screechflight Staff
 							provider = { "i", 189979 },	-- Screechflight Staff
+							cr = 184816,	-- Screechflight Cursewife
 						}),
 						objective(3, {	-- 0/3 Creekborne's Core
 							provider = { "i", 189974 },	-- Creekborne's Core
@@ -1062,7 +1115,21 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					coord = { 50.0, 69.8, THALDRASZUS },
 					groups = {
 						objective(1, {	-- 0/20 Bluefeather Egg
-							provider = { "i", 189899 },	-- Bluefeather Egg
+							providers = {
+								{ "i", 189899 },	-- Bluefeather Egg
+								{ "o", 376501 },	-- Bluefeather Roc Egg
+								{ "o", 376368 },	-- Bluefeather Roc Egg
+								{ "o", 374994 },	-- Bluefeather Roc Egg
+							},
+							coords = {
+								{ 45.4, 69.7, THALDRASZUS },
+								{ 45.9, 71.1, THALDRASZUS },
+								{ 47.3, 68.4, THALDRASZUS },
+								{ 47.3, 70.1, THALDRASZUS },
+								{ 48.3, 69.0, THALDRASZUS },
+								{ 43.9, 69.4, THALDRASZUS },
+								{ 44.0, 70.4, THALDRASZUS },
+							},
 						}),
 					},
 				}),
@@ -1308,7 +1375,11 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					coord = { 49.6, 58.8, THALDRASZUS },
 					groups = {
 						objective(1, {	-- 0/1 Missing Ward Pieces
-							provider = { "i", 193043 },	-- Missing Ward Pieces
+							providers = {
+								{ "i", 193043 },	-- Missing Ward Pieces
+								{ "o", 379204 },	-- Missing Ward Pieces
+							},
+							coord = { 53.4, 56.3, THALDRASZUS },
 						}),
 						objective(2, {	-- 0/1 Ko'jo slain
 							provider = { "n", 186367 },	-- Ko'jo <Rebel Drakonid>
@@ -1374,7 +1445,14 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					coord = { 50.3, 67.7, THALDRASZUS },
 					groups = {
 						objective(1, {	-- 0/6 Sun-Baked Linens
-							provider = { "i", 198040 },	-- Sun-Baked Linens
+							providers = {
+								{ "i", 198040 },	-- Sun-Baked Linens
+								{ "o", 378474 },	-- Handwoven Basket
+							},
+							coords = {
+								{ 48.9, 66.3, THALDRASZUS },
+								{ 49.3, 67.5, THALDRASZUS },
+							},
 						}),
 						objective(2, {	-- 0/40 Anesthetic Pollen
 							providers = {
@@ -1395,7 +1473,11 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					coord = { 50.3, 67.7, THALDRASZUS },
 					groups = {
 						objective(5, {	-- 0/1 Abandoned Scroll
-							provider = { "i", 198485 },	-- Abandoned Scroll
+							providers = {
+								{ "i", 198485 },	-- Abandoned Scroll
+								{ "o", 379136 },	-- Abandoned Scroll
+							},
+							coord = { 52.9, 67.6, THALDRASZUS },
 						}),
 					},
 				}),
@@ -1494,7 +1576,11 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					coord = { 56.0, 40.0, VALDRAKKEN },
 					groups = {
 						objective(5, {	-- 0/1 Saboteur's Map
-							provider = { "i", 200273 },	-- Saboteur's Map
+							providers = {
+								{ "i", 200273 },	-- Saboteur's Map
+								{ "o", 381702 },	-- Dropped Page
+							},
+							coord = { 56.8, 44.5, VALDRAKKEN },
 						}),
 					},
 				}),
@@ -1509,13 +1595,25 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					coord = { 42.7, 81.9, THALDRASZUS },
 					groups = {
 						objective(1, {	-- 0/1 Mistyvale Map: Training Grounds
-							provider = { "i", 200461 },	-- Mistyvale Map: Training Grounds
+							providers = {
+								{ "i", 200461 },	-- Mistyvale Map: Training Grounds
+								{ "o", 381739 },	-- Mistyvale Map
+							},
+							coord = { 43.4, 81.9, THALDRASZUS },
 						}),
 						objective(2, {	-- 0/1 Mistyvale Map: Butterfly Garden
-							provider = { "i", 200462 },	-- Mistyvale Map: Butterfly Garden
+							providers = {
+								{ "i", 200462 },	-- Mistyvale Map: Butterfly Garden
+								{ "o", 381740 },	-- Mistyvale Map
+							},
+							coord = { 44.3, 80.9, THALDRASZUS },
 						}),
 						objective(3, {	-- 0/1 Mistyvale Map: Black Market Auction House
-							provider = { "i", 200463 },	-- Mistyvale Map: Black Market Auction House
+							providers = {
+								{ "i", 200463 },	-- Mistyvale Map: Black Market Auction House
+								{ "o", 381741 },	-- Mistyvale Map
+							},
+							coord = { 43.5, 81.1, THALDRASZUS },
 						}),
 						i(200463),	-- Mistyvale Map: Black Market Auction House
 						i(200462),	-- Mistyvale Map: Butterfly Garden
@@ -1674,19 +1772,34 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						coord = { 46.3, 50.7, VALDRAKKEN },
 						groups = {
 							objective(2, {	-- 0/1 The Dragonkin Voice 4: Might & Right
-								provider = { "i", 202698 },	-- The Dragonkin Voice 4: Might & Right
+								providers = {
+									{ "i", 202698 },	-- The Dragonkin Voice 4: Might & Right
+									{ "o", 386630 },	-- Rebel Writings
+								},
 							}),
 							objective(3, {	-- 0/1 The Dragonkin Voice 2: 100 Centuries Abandoned
-								provider = { "i", 202699 },	-- The Dragonkin Voice 2: 100 Centuries Abandoned
+								providers = {
+									{ "i", 202699 },	-- The Dragonkin Voice 2: 100 Centuries Abandoned
+									{ "o", 386628 },	-- Rebel Writings
+								},
 							}),
 							objective(4, {	-- 0/1 The Dragonkin Voice 3: 100 Centuries Independent
-								provider = { "i", 202700 },	-- The Dragonkin Voice 3: 100 Centuries Independent
+								providers = {
+									{ "i", 202700 },	-- The Dragonkin Voice 3: 100 Centuries Independent
+									{ "o", 386629 },	-- Rebel Writings
+								},
 							}),
 							objective(5, {	-- 0/1 The Dragonkin Voice 5: The Rebel Code
-								provider = { "i", 202701 },	-- The Dragonkin Voice 5: The Rebel Code
+								providers = {
+									{ "i", 202701 },	-- The Dragonkin Voice 5: The Rebel Code
+									{ "o", 386631 },	-- Rebel Writings
+								},
 							}),
 							objective(6, {	-- 0/1 The Dragonkin Voice 1: A Dragonkin's Worth
-								provider = { "i", 202702 },	-- The Dragonkin Voice 1: A Dragonkin's Worth
+								providers = {
+									{ "i", 202702 },	-- The Dragonkin Voice 1: A Dragonkin's Worth
+									{ "o", 385002 },	-- Rebel Writings
+								},
 							}),
 							i(202702),	-- The Dragonkin Voice 1: A Dragonkin's Worth
 							i(202699),	-- The Dragonkin Voice 2: 100 Centuries Abandoned
@@ -1932,7 +2045,11 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						coord = { 59.4, 74.4, THALDRASZUS },
 					}),
 					objective(3, {	-- 0/1 Echo of Duty
-						provider = { "i", 194687 },	-- Echo of Duty
+						providers = {
+							{ "i", 194687 },	-- Echo of Duty
+							{ "o", 377918 },	-- Cache of the Timeless One
+						},
+						coord = { 59.5, 71.9, THALDRASZUS },
 					}),
 					i(195218),	-- Highfather's Burden
 					i(195215),	-- Highfather's Cover

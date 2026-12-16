@@ -588,7 +588,22 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/8 Unrefined Draenic Crystal
-						provider = { "i", 128433 },	-- Unrefined Draenic Crystal
+						providers = {
+							{ "i", 128433 },	-- Unrefined Draenic Crystal
+							{ "o", 243794 },	-- Unrefined Draenic Crystal
+						},
+						coords = {
+							{ 24.3, 76.1, TANAAN_JUNGLE },
+							{ 24.3, 77.3, TANAAN_JUNGLE },
+							{ 24.6, 78.4, TANAAN_JUNGLE },
+							{ 24.9, 74.9, TANAAN_JUNGLE },
+							{ 25.2, 79.5, TANAAN_JUNGLE },
+							{ 25.4, 75.9, TANAAN_JUNGLE },
+							{ 26.0, 77.9, TANAAN_JUNGLE },
+							{ 26.2, 74.6, TANAAN_JUNGLE },
+							{ 26.3, 79.0, TANAAN_JUNGLE },
+							{ 27.0, 75.8, TANAAN_JUNGLE },
+						},
 					}),
 				},
 			}),
@@ -599,7 +614,22 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/8 Unrefined Draenic Crystal
-						provider = { "i", 128433 },	-- Unrefined Draenic Crystal
+						providers = {
+							{ "i", 128433 },	-- Unrefined Draenic Crystal
+							{ "o", 243794 },	-- Unrefined Draenic Crystal
+						},
+						coords = {
+							{ 24.3, 76.1, TANAAN_JUNGLE },
+							{ 24.3, 77.3, TANAAN_JUNGLE },
+							{ 24.6, 78.4, TANAAN_JUNGLE },
+							{ 24.9, 74.9, TANAAN_JUNGLE },
+							{ 25.2, 79.5, TANAAN_JUNGLE },
+							{ 25.4, 75.9, TANAAN_JUNGLE },
+							{ 26.0, 77.9, TANAAN_JUNGLE },
+							{ 26.2, 74.6, TANAAN_JUNGLE },
+							{ 26.3, 79.0, TANAAN_JUNGLE },
+							{ 27.0, 75.8, TANAAN_JUNGLE },
+						},
 					}),
 				},
 			}),

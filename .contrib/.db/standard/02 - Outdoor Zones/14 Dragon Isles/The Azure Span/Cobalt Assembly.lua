@@ -27,7 +27,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 46.4, 25.6, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/1 Salve-Soaked Bandages
-							provider = { "i", 200514 },	-- Salve-Soaked Bandages
+							providers = {
+								{ "i", 200514 },	-- Salve-Soaked Bandages
+								{ "o", 381917 },	-- First-Aid Kit
+							},
+							coord = { 45.7, 25.8, THE_AZURE_SPAN },
 						}),
 						objective(2, {	-- 0/1 Use healing magic on Venderthvan
 							provider = { "n", 197113 },	-- Venderthvan <The Sundered Flame>

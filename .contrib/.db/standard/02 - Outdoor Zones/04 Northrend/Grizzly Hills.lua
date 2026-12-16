@@ -317,12 +317,28 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(2, {	-- 0/1 Golem Blueprint Section 1
 							provider = { "i", 36849 },	-- Golem Blueprint Section 1
+							crs = {
+								26408,	-- Iron Rune-Smith
+								26409,	-- Rune-Smith Durar
+							},
 						}),
 						objective(3, {	-- 0/1 Golem Blueprint Section 2
 							provider = { "i", 36850 },	-- Golem Blueprint Section 2
+							crs = {
+								26347,	-- Runic War Golem
+								26408,	-- Iron Rune-Smith
+								26409,	-- Rune-Smith Durar
+								27177,	-- Iron Rune Overseer
+							},
 						}),
 						objective(4, {	-- 0/1 Golem Blueprint Section 3
 							provider = { "i", 36851 },	-- Golem Blueprint Section 3
+							crs = {
+								26405,	-- Iron Thane Furyhammer <Thane of Dun Argol>
+								26408,	-- Iron Rune-Smith
+								26410,	-- Rune-Smith Kathorn
+								27177,	-- Iron Rune Overseer
+							},
 						}),
 					},
 				}),
@@ -977,7 +993,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "i", 37708 },	-- Stick
 						}),
 						objective(2, {	-- 0/5 Wild Carrot
-							provider = { "i", 37707 },	-- Wild Carrot
+							providers = {
+								{ "i", 37707 },	-- Wild Carrot
+								{ "o", 189983 },	-- Wild Carrot
+							},
+							coords = {
+								{ 50.3, 33.9, GRIZZLY_HILLS },
+								{ 51.2, 35.0, GRIZZLY_HILLS },
+								{ 51.4, 33.7, GRIZZLY_HILLS },
+								{ 52.0, 32.6, GRIZZLY_HILLS },
+								{ 53.0, 30.8, GRIZZLY_HILLS },
+								{ 53.2, 32.0, GRIZZLY_HILLS },
+								{ 53.3, 34.3, GRIZZLY_HILLS },
+								{ 54.4, 33.6, GRIZZLY_HILLS },
+								{ 54.8, 28.4, GRIZZLY_HILLS },
+								{ 55.2, 29.4, GRIZZLY_HILLS },
+							},
 						}),
 						i(37708, {	-- Stick
 							collectible = false,
@@ -1120,7 +1151,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 65.7, 17.7, GRIZZLY_HILLS },
 					groups = {
 						objective(2, {	-- 0/5 Boulder
-							provider = { "i", 35734 },	-- Boulder
+							providers = {
+								{ "i", 35734 },	-- Boulder
+								{ "o", 188260 },	-- Boulder
+							},
+							coords = {
+								{ 65.2, 11.5, GRIZZLY_HILLS },
+								{ 65.2, 13.1, GRIZZLY_HILLS },
+								{ 65.4, 14.3, GRIZZLY_HILLS },
+								{ 66.3, 12.6, GRIZZLY_HILLS },
+								{ 67.1, 11.1, GRIZZLY_HILLS },
+								{ 67.4, 9.4, GRIZZLY_HILLS },
+								{ 67.4, 12.3, GRIZZLY_HILLS },
+								{ 68.1, 18.5, GRIZZLY_HILLS },
+								{ 68.2, 5.1, GRIZZLY_HILLS },
+								{ 68.4, 11.4, GRIZZLY_HILLS },
+							},
 						}),
 					},
 				}),
@@ -1267,7 +1313,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 15.7, 46.6, GRIZZLY_HILLS },
 					groups = {
 						objective(2, {	-- 0/1 Scourged Troll Mummy
-							provider = { "i", 38149 },	-- Scourged Troll Mummy
+							providers = {
+								{ "i", 38149 },	-- Scourged Troll Mummy
+								{ "o", 190223 },	-- Scourged Troll Mummy
+							},
+							coord = { 15.8, 46.8, GRIZZLY_HILLS },
 						}),
 					},
 				}),
@@ -1568,6 +1618,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(4, {	-- 0/3 Dun Argol Cage Key
 							provider = { "i", 37013 },	-- Dun Argol Cage Key
+							crs = {
+								26347,	-- Runic War Golem
+								26407,	-- Lightning Sentry
+								26408,	-- Iron Rune-Smith
+								26409,	-- Rune-Smith Durar
+								26410,	-- Rune-Smith Kathorn
+								26414,	-- Runic Lightning Gunner
+								27177,	-- Iron Rune Overseer
+							},
 						}),
 					},
 				}),
@@ -1634,7 +1693,23 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "i", 35738 },	-- Brann Bronzebeard's Journal
 						}),
 						objective(2, {	-- 0/8 Missing Journal Page
-							provider = { "i", 35737 },	-- Missing Journal Page
+							providers = {
+								{ "i", 35737 },	-- Missing Journal Page
+								{ "o", 188263 },	-- Missing Journal Page
+								{ "o", 188262 },	-- Missing Journal Page
+							},
+							coords = {
+								{ 62.1, 24.3, GRIZZLY_HILLS },
+								{ 62.6, 23.3, GRIZZLY_HILLS },
+								{ 62.8, 22.0, GRIZZLY_HILLS },
+								{ 63.4, 26.3, GRIZZLY_HILLS },
+								{ 63.4, 28.4, GRIZZLY_HILLS },
+								{ 63.6, 24.0, GRIZZLY_HILLS },
+								{ 64.0, 22.4, GRIZZLY_HILLS },
+								{ 64.2, 25.3, GRIZZLY_HILLS },
+								{ 64.3, 19.8, GRIZZLY_HILLS },
+								{ 64.4, 21.4, GRIZZLY_HILLS },
+							},
 						}),
 					},
 				}),
@@ -1648,7 +1723,23 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "i", 35738 },	-- Brann Bronzebeard's Journal
 						}),
 						objective(2, {	-- 0/8 Missing Journal Page
-							provider = { "i", 35737 },	-- Missing Journal Page
+							providers = {
+								{ "i", 35737 },	-- Missing Journal Page
+								{ "o", 188263 },	-- Missing Journal Page
+								{ "o", 188262 },	-- Missing Journal Page
+							},
+							coords = {
+								{ 62.1, 24.3, GRIZZLY_HILLS },
+								{ 62.6, 23.3, GRIZZLY_HILLS },
+								{ 62.8, 22.0, GRIZZLY_HILLS },
+								{ 63.4, 26.3, GRIZZLY_HILLS },
+								{ 63.4, 28.4, GRIZZLY_HILLS },
+								{ 63.6, 24.0, GRIZZLY_HILLS },
+								{ 64.0, 22.4, GRIZZLY_HILLS },
+								{ 64.2, 25.3, GRIZZLY_HILLS },
+								{ 64.3, 19.8, GRIZZLY_HILLS },
+								{ 64.4, 21.4, GRIZZLY_HILLS },
+							},
 						}),
 					},
 				}),
@@ -1750,12 +1841,28 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(2, {	-- 0/1 Golem Blueprint Section 1
 							provider = { "i", 36849 },	-- Golem Blueprint Section 1
+							crs = {
+								26408,	-- Iron Rune-Smith
+								26409,	-- Rune-Smith Durar
+							},
 						}),
 						objective(3, {	-- 0/1 Golem Blueprint Section 2
 							provider = { "i", 36850 },	-- Golem Blueprint Section 2
+							crs = {
+								26347,	-- Runic War Golem
+								26408,	-- Iron Rune-Smith
+								26409,	-- Rune-Smith Durar
+								27177,	-- Iron Rune Overseer
+							},
 						}),
 						objective(4, {	-- 0/1 Golem Blueprint Section 3
 							provider = { "i", 36851 },	-- Golem Blueprint Section 3
+							crs = {
+								26405,	-- Iron Thane Furyhammer <Thane of Dun Argol>
+								26408,	-- Iron Rune-Smith
+								26410,	-- Rune-Smith Kathorn
+								27177,	-- Iron Rune Overseer
+							},
 						}),
 					},
 				}),
@@ -1917,7 +2024,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 16.4, 47.8, GRIZZLY_HILLS },
 					groups = {
 						objective(2, {	-- 0/1 Dull Carving Knife
-							provider = { "i", 38083 },	-- Dull Carving Knife
+							providers = {
+								{ "i", 38083 },	-- Dull Carving Knife
+								{ "o", 190208 },	-- Dull Carving Knife
+							},
+							coord = { 16.4, 47.9, GRIZZLY_HILLS },
 						}),
 					},
 				}),

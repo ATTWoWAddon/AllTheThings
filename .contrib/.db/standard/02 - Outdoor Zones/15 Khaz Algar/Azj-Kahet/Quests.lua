@@ -780,6 +780,12 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 				groups = {
 					objective(1, {	-- 0/10 Discordant Essence
 						provider = { "i", 221776 },	-- Discordant Essence
+						crs = {
+							223115,	-- Discordant Harvester
+							223116,	-- Discordant Skitterling
+							223117,	-- Discordant Swarmite
+							223118,	-- Discordant Hulk
+						},
 					}),
 				},
 			}),
@@ -801,12 +807,15 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 					}),
 					objective(3, {	-- 0/1 Corrupted Heart
 						provider = { "i", 225696 },	-- Corrupted Heart
+						cr = 220653,	-- Aberrant Deepwalker
 					}),
 					objective(4, {	-- 0/1 Sightless Eye
 						provider = { "i", 225697 },	-- Sightless Eye
+						cr = 223119,	-- Faceless One
 					}),
 					objective(5, {	-- 0/1 Root Sliver
 						provider = { "i", 225698 },	-- Root Sliver
+						cr = 220655,	-- Warped Sapling
 					}),
 					objective(6, {	-- 0/1 Meet Orweyna at the overlook
 						provider = { "o", 434922 },	-- Harmonizing Instrument
@@ -1208,7 +1217,10 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 				coord = { 77.4, 68.5, NERUBAR },
 				groups = {
 					objective(1, {	-- 0/1 High Hollows Key
-						provider = { "i", 216688 },	-- High Hollows Key
+						providers = {
+							{ "i", 216688 },	-- High Hollows Key
+							{ "o", 423909 },	-- Missing Key
+						},
 					}),
 				},
 			}),
@@ -1273,10 +1285,35 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						},
 					}),
 					objective(2, {	-- 0/3 Luminous Strangler Sap
-						provider = { "i", 224285 },	-- Luminous Strangler Sap
+						providers = {
+							{ "i", 224285 },	-- Luminous Strangler Sap
+							{ "o", 441527 },	-- Luminous Shore-Strangler
+						},
+						coords = {
+							{ 71.1, 44.6, AZJ_KAHET },
+							{ 71.2, 46.1, AZJ_KAHET },
+							{ 71.4, 43.4, AZJ_KAHET },
+							{ 72.4, 42.1, AZJ_KAHET },
+							{ 72.9, 41.0, AZJ_KAHET },
+							{ 73.2, 45.6, AZJ_KAHET },
+							{ 73.3, 40.0, AZJ_KAHET },
+							{ 74.3, 44.8, AZJ_KAHET },
+						},
 					}),
 					objective(3, {	-- 0/3 Eyeless Petal
-						provider = { "i", 224284 },	-- Eyeless Petal
+						providers = {
+							{ "i", 224284 },	-- Eyeless Petal
+							{ "o", 441529 },	-- Eyeless Violet
+						},
+						coords = {
+							{ 70.0, 41.9, AZJ_KAHET },
+							{ 70.0, 43.0, AZJ_KAHET },
+							{ 70.5, 40.7, AZJ_KAHET },
+							{ 71.2, 42.1, AZJ_KAHET },
+							{ 72.4, 40.9, AZJ_KAHET },
+							{ 73.0, 46.8, AZJ_KAHET },
+							{ 73.6, 45.4, AZJ_KAHET },
+						},
 					}),
 					objective(4, {	-- 0/3 Cochineal Crawler
 						provider = { "i", 224286 },	-- Cochineal Crawler

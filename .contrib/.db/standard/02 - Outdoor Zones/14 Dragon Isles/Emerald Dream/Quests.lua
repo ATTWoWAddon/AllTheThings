@@ -1064,7 +1064,17 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				coord = { 38.0, 47.2, EMERALD_DREAM },
 				groups = {
 					objective(1, {	-- 0/6 Singed Leaflet
-						provider = { "i", 209048 },	-- Singed Leaflet
+						providers = {
+							{ "i", 209048 },	-- Singed Leaflet
+							{ "o", 408809 },	-- Singed Leaflet
+						},
+						coords = {
+							{ 34.9, 44.9, EMERALD_DREAM },
+							{ 35.1, 46.6, EMERALD_DREAM },
+							{ 36.4, 48.2, EMERALD_DREAM },
+							{ 36.7, 45.3, EMERALD_DREAM },
+							{ 36.9, 46.6, EMERALD_DREAM },
+						},
 					}),
 					objective(2, {	-- 0/8 Druids of the Flame Slain
 						providers = {
@@ -1300,13 +1310,33 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 						coord = { 55.2, 42.2, EMERALD_DREAM },
 					}),
 					objective(2, {	-- 0/2 Somnium Bark
-						provider = { "i", 209050 },	-- Somnium Bark
+						providers = {
+							{ "i", 209050 },	-- Somnium Bark
+							{ "o", 408853 },	-- Somnium Bark
+						},
+						coords = {
+							{ 55.2, 45.3, EMERALD_DREAM },
+							{ 56.0, 44.2, EMERALD_DREAM },
+							{ 56.4, 45.9, EMERALD_DREAM },
+						},
 					}),
 					objective(3, {	-- 0/5 Sleeping Glory
-						provider = { "i", 209051 },	-- Sleeping Glory
+						providers = {
+							{ "i", 209051 },	-- Sleeping Glory
+							{ "o", 408855 },	-- Sleeping Glory
+						},
+						coords = {
+							{ 55.4, 45.4, EMERALD_DREAM },
+							{ 56.1, 44.3, EMERALD_DREAM },
+							{ 56.7, 46.1, EMERALD_DREAM },
+						},
 					}),
 					objective(4, {	-- 0/1 Ritual Remedy
-						provider = { "i", 209054 },	-- Ritual Remedy
+						providers = {
+							{ "i", 209054 },	-- Ritual Remedy
+							{ "o", 408862 },	-- Moon Water Ritual Bowl
+						},
+						coord = { 55.2, 42.3, EMERALD_DREAM },
 					}),
 					objective(5, {	-- 0/1 Help Shandris drink the remedy
 						provider = { "n", 209324 },	-- Shandris Feathermoon
@@ -1476,6 +1506,13 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				groups = {
 					objective(1, {	-- 0/6 Lasher Heart
 						provider = { "i", 208732 },	-- Lasher Heart
+						crs = {
+							207809,	-- Sickly Lasher
+							207997,	-- Meddling Podling
+							210210,	-- Surging Podling
+							221025,	-- Meddling Podling
+							221028,	-- Sickly Lasher
+						},
 					}),
 				},
 			}),
@@ -1673,7 +1710,26 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 						coord = { 60.9, 44.9, EMERALD_DREAM },
 					}),
 					objective(2, {	-- 0/1 Show Q'onzu the pollen and the research notes
-						provider = { "i", 208775 },	-- Ashphodel Research Notes
+						providers = {
+							{ "i", 208775 },	-- Ashphodel Research Notes
+							{ "o", 410156 },	-- Flame Seed
+						},
+						coords = {
+							{ 35.0, 20.1, EMERALD_DREAM },
+							{ 35.1, 46.7, EMERALD_DREAM },
+							{ 44.4, 24.1, EMERALD_DREAM },
+							{ 46.7, 19.4, EMERALD_DREAM },
+							{ 49.1, 42.7, EMERALD_DREAM },
+							{ 59.1, 50.9, EMERALD_DREAM },
+							{ 59.3, 48.0, EMERALD_DREAM },
+							{ 60.2, 43.7, EMERALD_DREAM },
+							{ 61.0, 51.1, EMERALD_DREAM },
+							{ 61.2, 41.6, EMERALD_DREAM },
+						},
+						crs = {
+							210591,	-- Searing Herbalist
+							210592,	-- Searing Rootguard
+						},
 					}),
 					i(211395),	-- Ashphodel Research Notes (QI!)
 					--

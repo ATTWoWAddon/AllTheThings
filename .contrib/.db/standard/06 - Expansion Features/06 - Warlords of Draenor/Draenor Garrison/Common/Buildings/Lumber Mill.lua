@@ -113,7 +113,10 @@ root(ROOTS.ExpansionFeatures,
 									provider = { "i", 117436 },	-- Depleted Everbloom Seed
 								}),
 								objective(2, {	-- 0/1 Phylarch's Research
-									provider = { "i", 117434 },	-- Phylarch's Research
+									providers = {
+										{ "i", 117434 },	-- Phylarch's Research
+										{ "o", 236462 },	-- Phylarch's Research
+									},
 								}),
 								objective(3, {	-- 0/1 Xeri'tac's Venom Gland
 									provider = { "i", 117435 },	-- Xeri'tac's Venom Gland

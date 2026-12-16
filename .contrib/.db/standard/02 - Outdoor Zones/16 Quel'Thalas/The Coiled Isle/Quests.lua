@@ -466,6 +466,13 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 					groups = {
 						objective(1, {	-- 0/12 Ancient Amani Weapon
 							provider = { "i", 260314 },	-- Ancient Amani Weapon
+							crs = {
+								253485,	-- Fallen Hunter
+								253486,	-- Fallen Protector
+								253501,	-- Tortured Defender
+								254763,	-- Risen Tormentor
+								256631,	-- Big Mon
+							},
 						}),
 						i(279236),	-- Ancient Amani Athame
 						i(279238),	-- Ancient Amani Battleaxe
@@ -881,6 +888,15 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 						}),
 						objective(4, {	-- 0/5 Undamaged Serpent Scale
 							provider = { "i", 268584 },	-- Undamaged Serpent Scale
+							crs = {
+								254153,	-- Vilescar Acolyte
+								254154,	-- Vilescar Oracle
+								254155,	-- Vilescar Slasher
+								254290,	-- Vilescar Serpent-Seer
+								254293,	-- Vilescar Stalker
+								254351,	-- Vilescar Harrier
+								254601,	-- Vilescar Spitespitter
+							},
 						}),
 					},
 				}),
@@ -1254,6 +1270,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 					groups = {
 						objective(1, {	-- 0/20 Ectoplasm
 							provider = { "i", 262904 },	-- Ectoplasm
+							crs = {
+								256676,	-- Soulcoiler Cultist
+								256743,	-- Frayed Defender
+								256744,	-- Frayed Spellslinger
+								256745,	-- Frayed Scout
+								256755,	-- Frayed Priestess
+								256777,	-- Soulcoiler Cultist
+							},
 						}),
 					},
 				}),
@@ -1803,7 +1827,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 			qs = 278070,	-- Handful of Esoteric Ingredients (QS!)
 			groups = {
 				objective(2, {	-- 0/1 Handful of Esoteric Ingredients
-					provider = { "i", 278070 },	-- Handful of Esoteric Ingredients
+					providers = {
+						{ "i", 278070 },	-- Handful of Esoteric Ingredients
+						{ "o", 656039 },	-- Venom-Clotted Bauble
+						{ "o", 654991 },	-- Cracked Canopic Jar
+						{ "o", 656044 },	-- Singing Shell
+					},
 				}),
 				i(278084),	-- Handful of Esoteric Ingredients
 			},

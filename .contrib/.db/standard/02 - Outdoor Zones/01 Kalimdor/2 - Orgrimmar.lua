@@ -1089,7 +1089,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/10 Monstrous Clam Meat
-						provider = { "i", 58934 },	-- Monstrous Clam Meat
+						providers = {
+							{ "i", 58934 },	-- Monstrous Clam Meat
+							{ "o", 204360 },	-- Monstrous Clam
+						},
 					}),
 					i(67414),	-- Bag of Shiny Things
 				},
@@ -1811,7 +1814,22 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/6 Barrel of Darkspear Rice
-						provider = { "i", 57877 },	-- Barrel of Darkspear Rice
+						providers = {
+							{ "i", 57877 },	-- Barrel of Darkspear Rice
+							{ "o", 203977 },	-- Barrel of Darkspear Rice
+						},
+						coords = {
+							{ 27.4, 65.4, ORGRIMMAR },
+							{ 27.7, 60.4, ORGRIMMAR },
+							{ 32.3, 69.1, ORGRIMMAR },
+							{ 32.4, 64.4, ORGRIMMAR },
+							{ 33.4, 65.5, ORGRIMMAR },
+							{ 34.4, 64.4, ORGRIMMAR },
+							{ 34.9, 69.4, ORGRIMMAR },
+							{ 35.0, 67.4, ORGRIMMAR },
+							{ 35.4, 65.2, ORGRIMMAR },
+							{ 36.3, 73.0, ORGRIMMAR },
+						},
 					}),
 					COOKING_AWARD,
 				},
@@ -1825,7 +1843,21 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/6 Barrel of Kezan Rice
-						provider = { "i", 57878 },	-- Barrel of Kezan Rice
+						providers = {
+							{ "i", 57878 },	-- Barrel of Kezan Rice
+							{ "o", 203979 },	-- Barrel of Kezan Rice
+						},
+						coords = {
+							{ 35.4, 82.4, ORGRIMMAR },
+							{ 35.8, 86.1, ORGRIMMAR },
+							{ 36.1, 85.0, ORGRIMMAR },
+							{ 36.6, 87.2, ORGRIMMAR },
+							{ 36.9, 78.8, ORGRIMMAR },
+							{ 38.4, 87.1, ORGRIMMAR },
+							{ 39.3, 80.4, ORGRIMMAR },
+							{ 39.3, 84.7, ORGRIMMAR },
+							{ 40.7, 78.4, ORGRIMMAR },
+						},
 					}),
 					COOKING_AWARD,
 				},
@@ -2050,7 +2082,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Blightcaller's Easy Death
-						provider = { "i", 160251 },	-- Blightcaller's Easy Death
+						providers = {
+							{ "i", 160251 },	-- Blightcaller's Easy Death
+							{ "o", 289645 },	-- Blightcaller's Easy Death
+						},
+						coord = { 54.4, 78.3, ORGRIMMAR },
 					}),
 					objective(2, {	-- 0/1 Skyhorn Eagle taken
 						provider = { "n", 135211 },	-- Skyhorn Eagle

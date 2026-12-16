@@ -733,6 +733,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			en = "Cage",
 		},
 	},
+[453348] = {
+		readable = "Arathi Wine",
+		text = {
+			en = "Arathi Wine",
+		},
+	},
 [453359] = {
 		readable = "Dark Ritual",
 		model = 5387323,
@@ -1880,6 +1886,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "|cff1EFF00Прочный сундук",
 			cn = "|cff1EFF00坚固宝箱",
 			-- TODO: tw = "",
+		},
+	},
+[454225] = {
+		readable = "Arathi Chest",
+		text = {
+			en = "Arathi Chest",
 		},
 	},
 [454284] = {

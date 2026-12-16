@@ -100,16 +100,34 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 					qi = 92471,	-- Jubeka's Journal (PQI!)
 					groups = {
 						objective(1, {	-- 0/1 Hellfire Fragment
-							provider = { "i", 92494 },	-- Hellfire Fragment
+							providers = {
+								{ "i", 92494 },	-- Hellfire Fragment
+								{ "o", 216325 },	-- Soulstone Fragment
+								{ "o", 216327 },	-- Soulstone Fragment
+							},
 						}),
 						objective(2, {	-- 0/1 Netherstorm Fragment
-							provider = { "i", 92495 },	-- Netherstorm Fragment
+							providers = {
+								{ "i", 92495 },	-- Netherstorm Fragment
+								{ "o", 216327 },	-- Soulstone Fragment
+								{ "o", 216325 },	-- Soulstone Fragment
+								{ "o", 216328 },	-- Soulstone Fragment
+							},
 						}),
 						objective(3, {	-- 0/1 Blade's Edge Fragment
-							provider = { "i", 92496 },	-- Blade's Edge Fragment
+							providers = {
+								{ "i", 92496 },	-- Blade's Edge Fragment
+								{ "o", 216327 },	-- Soulstone Fragment
+								{ "o", 216325 },	-- Soulstone Fragment
+								{ "o", 216326 },	-- Soulstone Fragment
+							},
 						}),
 						objective(4, {	-- 0/1 Shadowmoon Fragment
-							provider = { "i", 92497 },	-- Shadowmoon Fragment
+							providers = {
+								{ "i", 92497 },	-- Shadowmoon Fragment
+								{ "o", 216327 },	-- Soulstone Fragment
+								{ "o", 216325 },	-- Soulstone Fragment
+							},
 						}),
 					},
 				}),

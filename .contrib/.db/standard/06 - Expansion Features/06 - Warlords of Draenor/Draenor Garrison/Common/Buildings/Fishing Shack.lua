@@ -25,22 +25,41 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							qi = 116755,	-- Nat's Hookshot (PQI!)
 							groups = {
 								objective(1, {	-- 0/1 Fire Ammonite Lunker
-									provider = { "i", 116748 },	-- Fire Ammonite Lunker
+									providers = {
+										{ "i", 116748 },	-- Fire Ammonite Lunker
+										{ "o", 229070 },	-- Fire Ammonite School
+									},
 								}),
 								objective(2, {	-- 0/1 Blackwater Whiptail Lunker
-									provider = { "i", 116749 },	-- Blackwater Whiptail Lunker
+									providers = {
+										{ "i", 116749 },	-- Blackwater Whiptail Lunker
+										{ "o", 229073 },	-- Blackwater Whiptail School
+									},
 								}),
 								objective(3, {	-- 0/1 Blind Lake Sturgeon Lunker
-									provider = { "i", 116750 },	-- Blind Lake Sturgeon Lunker
+									providers = {
+										{ "i", 116750 },	-- Blind Lake Sturgeon Lunker
+										{ "o", 229069 },	-- Blind Lake Sturgeon School
+									},
 								}),
 								objective(4, {	-- 0/1 Abyssal Gulper Lunker
-									provider = { "i", 116751 },	-- Abyssal Gulper Lunker
+									providers = {
+										{ "i", 116751 },	-- Abyssal Gulper Lunker
+										{ "o", 229072 },	-- Abyssal Gulper School
+										{ "o", 236756 },	-- Oily Abyssal Gulper School
+									},
 								}),
 								objective(5, {	-- 0/1 Jawless Skulker Lunker
-									provider = { "i", 116752 },	-- Jawless Skulker Lunker
+									providers = {
+										{ "i", 116752 },	-- Jawless Skulker Lunker
+										{ "o", 229067 },	-- Jawless Skulker School
+									},
 								}),
 								objective(6, {	-- 0/1 Fat Sleeper Lunker
-									provider = { "i", 116753 },	-- Fat Sleeper Lunker
+									providers = {
+										{ "i", 116753 },	-- Fat Sleeper Lunker
+										{ "o", 229068 },	-- Fat Sleeper School
+									},
 								}),
 							},
 						}),

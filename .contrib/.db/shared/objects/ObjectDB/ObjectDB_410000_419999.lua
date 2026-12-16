@@ -1165,6 +1165,48 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "機械工基座",
 		},
 	},
+[411632] = {
+		readable = "Firelight Spud",
+		model = 1709377,
+		text = {
+			en = "Firelight Spud",
+		},
+	},
+[411634] = {
+		readable = "Firelight Truffle",
+		model = 2020463,
+		text = {
+			en = "Firelight Truffle",
+		},
+	},
+[411644] = {
+		readable = "Firelight Spud",
+		model = 2020463,
+		text = {
+			en = "Firelight Spud",
+		},
+	},
+[411645] = {
+		readable = "Firelight Spud",
+		model = 1709377,
+		text = {
+			en = "Firelight Spud",
+		},
+	},
+[411652] = {
+		readable = "Firelight Spud",
+		model = 1709377,
+		text = {
+			en = "Firelight Spud",
+		},
+	},
+[411653] = {
+		readable = "Firelight Truffle",
+		model = 2020463,
+		text = {
+			en = "Firelight Truffle",
+		},
+	},
 [411674] = {
 		readable = "Prophecy of a King's Demise",
 		model = 198455,
@@ -1588,6 +1630,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Большое гнездо",
 			cn = "大型巢穴",
 			tw = "大型巢穴",
+		},
+	},
+[413703] = {
+		readable = "Discarded Loot",
+		model = 5128194,
+		text = {
+			en = "Discarded Loot",
 		},
 	},
 [413713] = {
@@ -2691,6 +2740,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Идол Пронзающего Копья",
 			-- TODO: cn = "",
 			-- TODO: tw = "",
+		},
+	},
+[414699] = {
+		readable = "Darkroot Persimmon",
+		model = 3566125,
+		text = {
+			en = "Darkroot Persimmon",
 		},
 	},
 [414700] = {

@@ -213,7 +213,14 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				coord = { 36.2, 64.2, DORNOGAL },
 				groups = {
 					objective(5, {	-- 0/1 Earthen Memory Gem
-						provider = { "i", 217610 },	-- Earthen Memory Gem
+						providers = {
+							{ "i", 217610 },	-- Earthen Memory Gem
+							{ "o", 433084 },	-- Dead Earthen
+						},
+						coords = {
+							{ 33.4, 64.4, DORNOGAL },
+							{ 33.4, 65.7, DORNOGAL },
+						},
 					}),
 				},
 			}),
@@ -1011,6 +1018,10 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 					}),
 					objective(3, {	-- 0/1 Modhina's Notes
 						provider = { "i", 217107 },	-- Modhina's Notes
+						crs = {
+							217963,	-- Festering Sporemass
+							218423,	-- Acute Blightspore
+						},
 					}),
 					objective(4, {	-- 0/1 Modhina's Bag of Ore
 						provider = { "i", 217108 },	-- Modhina's Bag of Ore
@@ -1021,6 +1032,10 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 					}),
 					objective(5, {	-- 0/1 Memory Gem Fragment
 						provider = { "i", 215464 },	-- Memory Gem Fragment
+						crs = {
+							217963,	-- Festering Sporemass
+							218423,	-- Acute Blightspore
+						},
 					}),
 				},
 			}),

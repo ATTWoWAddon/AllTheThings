@@ -233,7 +233,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 					groups = {
 						objective(1, {	-- 0/1 Stormwatcher's Head
-							provider = { "i", 39667 },	-- Stormwatcher's Head
+							providers = {
+								{ "i", 39667 },	-- Stormwatcher's Head
+								{ "o", 191179 },	-- Stormwatcher's Head
+							},
+							coords = {
+								{ 22.9, 40.7, SHOLAZAR_BASIN },
+								{ 23.1, 38.7, SHOLAZAR_BASIN },
+								{ 23.1, 39.7, SHOLAZAR_BASIN },
+								{ 23.2, 37.6, SHOLAZAR_BASIN },
+								{ 25.4, 32.5, SHOLAZAR_BASIN },
+								{ 25.8, 33.6, SHOLAZAR_BASIN },
+								{ 25.8, 34.6, SHOLAZAR_BASIN },
+								{ 26.2, 35.6, SHOLAZAR_BASIN },
+								{ 26.8, 33.1, SHOLAZAR_BASIN },
+								{ 27.5, 35.6, SHOLAZAR_BASIN },
+							},
 						}),
 						objective(2, {	-- 0/1 Venture Co. Explosives
 							provider = { "i", 39651 },	-- Venture Co. Explosives
@@ -350,6 +365,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(2, {	-- 0/3 Essence of the Monsoon
 							provider = { "i", 39616 },	-- Essence of the Monsoon
+							crs = {
+								28858,	-- Storm Revenant
+								28862,	-- Aqueous Spirit
+								28877,	-- Stormwatcher
+							},
 						}),
 						objective(3, {	-- 0/3 Essence of the Storm
 							provider = { "i", 39643 },	-- Essence of the Storm
@@ -408,13 +428,25 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							},
 						}),
 						objective(2, {	-- 0/1 Volatile Trap
-							provider = { "i", 39696 },	-- Volatile Trap
+							providers = {
+								{ "i", 39696 },	-- Volatile Trap
+								{ "o", 191210 },	-- Zepik's Trap Stash
+							},
+							coord = { 23.9, 83.1, SHOLAZAR_BASIN },
 						}),
 						objective(3, {	-- 0/1 Ensnaring Trap
-							provider = { "i", 39695 },	-- Ensnaring Trap
+							providers = {
+								{ "i", 39695 },	-- Ensnaring Trap
+								{ "o", 191210 },	-- Zepik's Trap Stash
+							},
+							coord = { 23.9, 83.1, SHOLAZAR_BASIN },
 						}),
 						objective(4, {	-- 0/1 Spike Bomb
-							provider = { "i", 39697 },	-- Spike Bomb
+							providers = {
+								{ "i", 39697 },	-- Spike Bomb
+								{ "o", 191210 },	-- Zepik's Trap Stash
+							},
+							coord = { 23.9, 83.1, SHOLAZAR_BASIN },
 						}),
 					},
 				}),
@@ -687,7 +719,17 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qi = 40390,	-- Vic's Emergency Air Tank (PQI!)
 					groups = {
 						objective(1, {	-- 0/1 Vic's Keys
-							provider = { "i", 39264 },	-- Vic's Keys
+							providers = {
+								{ "i", 39264 },	-- Vic's Keys
+								{ "o", 190778 },	-- Raised Mud
+							},
+							coords = {
+								{ 47.3, 62.4, SHOLAZAR_BASIN },
+								{ 47.4, 63.5, SHOLAZAR_BASIN },
+								{ 48.2, 64.6, SHOLAZAR_BASIN },
+								{ 48.3, 62.1, SHOLAZAR_BASIN },
+								{ 49.2, 64.5, SHOLAZAR_BASIN },
+							},
 						}),
 					},
 				}),
@@ -782,7 +824,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 27.2, 59.8, SHOLAZAR_BASIN },
 					groups = {
 						objective(1, {	-- 0/5 Sandfern
-							provider = { "i", 38553 },	-- Sandfern
+							providers = {
+								{ "i", 38553 },	-- Sandfern
+								{ "o", 190533 },	-- Sandfern
+							},
+							coords = {
+								{ 21.3, 61.4, SHOLAZAR_BASIN },
+								{ 22.7, 60.2, SHOLAZAR_BASIN },
+								{ 23.0, 61.6, SHOLAZAR_BASIN },
+								{ 23.9, 59.7, SHOLAZAR_BASIN },
+								{ 24.0, 60.9, SHOLAZAR_BASIN },
+								{ 26.4, 62.3, SHOLAZAR_BASIN },
+								{ 26.7, 60.9, SHOLAZAR_BASIN },
+								{ 29.4, 61.4, SHOLAZAR_BASIN },
+								{ 29.4, 63.9, SHOLAZAR_BASIN },
+								{ 33.4, 37.8, SHOLAZAR_BASIN },
+							},
 						}),
 					},
 				}),
@@ -1027,7 +1084,23 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 74.1, 50.7, SHOLAZAR_BASIN },
 					groups = {
 						objective(1, {	-- 0/10 Lifeblood Shard
-							provider = { "i", 39063 },	-- Lifeblood Shard
+							providers = {
+								{ "i", 39063 },	-- Lifeblood Shard
+								{ "o", 190696 },	-- Mosswalker Possesions
+								{ "o", 190702 },	-- Lifeblood Shard
+							},
+							coords = {
+								{ 70.4, 54.6, SHOLAZAR_BASIN },
+								{ 71.4, 58.7, SHOLAZAR_BASIN },
+								{ 72.0, 53.7, SHOLAZAR_BASIN },
+								{ 73.1, 52.6, SHOLAZAR_BASIN },
+								{ 73.3, 59.3, SHOLAZAR_BASIN },
+								{ 74.0, 49.6, SHOLAZAR_BASIN },
+								{ 74.3, 53.7, SHOLAZAR_BASIN },
+								{ 74.5, 48.1, SHOLAZAR_BASIN },
+								{ 75.3, 50.0, SHOLAZAR_BASIN },
+								{ 75.4, 52.4, SHOLAZAR_BASIN },
+							},
 						}),
 					},
 				}),
@@ -1080,7 +1153,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 54.9, 69.1, SHOLAZAR_BASIN },
 					groups = {
 						objective(1, {	-- 0/8 Skyreach Crystal Cluster
-							provider = { "i", 38504 },	-- Skyreach Crystal Cluster
+							providers = {
+								{ "i", 38504 },	-- Skyreach Crystal Cluster
+								{ "o", 190500 },	-- Skyreach Crystal Formation
+							},
+							coords = {
+								{ 45.9, 81.9, SHOLAZAR_BASIN },
+								{ 47.4, 80.8, SHOLAZAR_BASIN },
+								{ 47.6, 83.1, SHOLAZAR_BASIN },
+								{ 47.8, 81.9, SHOLAZAR_BASIN },
+								{ 49.1, 86.7, SHOLAZAR_BASIN },
+								{ 49.9, 84.4, SHOLAZAR_BASIN },
+								{ 50.3, 86.0, SHOLAZAR_BASIN },
+								{ 50.8, 87.8, SHOLAZAR_BASIN },
+								{ 51.3, 84.4, SHOLAZAR_BASIN },
+								{ 51.9, 88.0, SHOLAZAR_BASIN },
+							},
 						}),
 					},
 				}),
@@ -1093,7 +1181,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 42.1, 28.8, SHOLAZAR_BASIN },
 					groups = {
 						objective(1, {	-- 0/7 Roc Egg
-							provider = { "i", 38705 },	-- Roc Egg
+							providers = {
+								{ "i", 38705 },	-- Roc Egg
+								{ "o", 190660 },	-- Roc Egg
+							},
+							coords = {
+								{ 15.1, 68.9, SHOLAZAR_BASIN },
+								{ 51.1, 21.7, SHOLAZAR_BASIN },
+								{ 52.0, 23.9, SHOLAZAR_BASIN },
+								{ 52.1, 27.2, SHOLAZAR_BASIN },
+								{ 53.2, 21.1, SHOLAZAR_BASIN },
+								{ 53.2, 22.3, SHOLAZAR_BASIN },
+								{ 53.4, 24.4, SHOLAZAR_BASIN },
+								{ 54.4, 27.9, SHOLAZAR_BASIN },
+								{ 55.3, 22.4, SHOLAZAR_BASIN },
+								{ 55.4, 25.0, SHOLAZAR_BASIN },
+							},
 						}),
 					},
 				}),
@@ -1437,7 +1540,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							coord = { 41.4, 19.6, SHOLAZAR_BASIN },
 						}),
 						objective(2, {	-- 0/1 Mistwhisper Treasure
-							provider = { "i", 38601 },	-- Mistwhisper Treasure
+							providers = {
+								{ "i", 38601 },	-- Mistwhisper Treasure
+								{ "o", 190578 },	-- Mistwhisper Treasure
+							},
+							coord = { 41.6, 19.6, SHOLAZAR_BASIN },
 						}),
 						i(39336),	-- Bracers of Prompt Reclamation
 						i(39380),	-- Legguards of the Aggressive Emissary

@@ -1654,13 +1654,25 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Highvale Report
-						provider = { "i", 61972 },	-- Highvale Report
+						providers = {
+							{ "i", 61972 },	-- Highvale Report
+							{ "o", 205890 },	-- Highvale Report
+						},
+						coord = { 28.4, 46.1, THE_HINTERLANDS },
 					}),
 					objective(2, {	-- 0/1 Highvale Records
-						provider = { "i", 61973 },	-- Highvale Records
+						providers = {
+							{ "i", 61973 },	-- Highvale Records
+							{ "o", 205891 },	-- Highvale Records
+						},
+						coord = { 31.9, 46.9, THE_HINTERLANDS },
 					}),
 					objective(3, {	-- 0/1 Highvale Notes
-						provider = { "i", 61974 },	-- Highvale Notes
+						providers = {
+							{ "i", 61974 },	-- Highvale Notes
+							{ "o", 205892 },	-- Highvale Notes
+						},
+						coord = { 29.6, 48.4, THE_HINTERLANDS },
 					}),
 				},
 			}),

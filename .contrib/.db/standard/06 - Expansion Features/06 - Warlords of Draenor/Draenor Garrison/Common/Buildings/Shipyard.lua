@@ -197,7 +197,11 @@ root(ROOTS.ExpansionFeatures,
 								races = ALLIANCE_ONLY,
 								groups = {
 									objective(2, {	-- 0/1 Equipment Blueprint: Blast Furnace
-										provider = { "i", 128274 },	-- Equipment Blueprint: Blast Furnace
+										providers = {
+											{ "i", 128274 },	-- Equipment Blueprint: Blast Furnace
+											{ "o", 243938 },	-- Naval Equipment Blueprint: Blast Furnace
+										},
+										coord = { 28.9, 9.7, DRAENOR_SHADOWMOON_VALLEY },
 									}),
 								},
 							}),
@@ -208,7 +212,11 @@ root(ROOTS.ExpansionFeatures,
 								races = HORDE_ONLY,
 								groups = {
 									objective(2, {	-- 0/1 Equipment Blueprint: Blast Furnace
-										provider = { "i", 128274 },	-- Equipment Blueprint: Blast Furnace
+										providers = {
+											{ "i", 128274 },	-- Equipment Blueprint: Blast Furnace
+											{ "o", 243938 },	-- Naval Equipment Blueprint: Blast Furnace
+										},
+										coord = { 38.4, 72.8, FROSTFIRE_RIDGE },
 									}),
 								},
 							}),

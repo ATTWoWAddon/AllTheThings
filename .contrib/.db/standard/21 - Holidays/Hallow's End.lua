@@ -3925,10 +3925,18 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 					}),
 					objective(2, {	-- 0/5 Crystal Vial
 						provider = { "i", 3371 },	-- Crystal Vial
+						crs = {
+							169885,	-- Torval <Shrouded Alchemist>
+							170079,	-- Edgar the Collector
+						},
 					}),
 					-- #else
 					objective(1, {	-- 0/5 Crystal Vial
 						provider = { "i", 3371 },	-- Crystal Vial
+						crs = {
+							169885,	-- Torval <Shrouded Alchemist>
+							170079,	-- Edgar the Collector
+						},
 					}),
 					objective(2, {	-- 0/5 Arcane Powder
 						provider = { "i", 17020 },	-- Arcane Powder
@@ -3957,10 +3965,18 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 					}),
 					objective(2, {	-- 0/5 Crystal Vial
 						provider = { "i", 3371 },	-- Crystal Vial
+						crs = {
+							169885,	-- Torval <Shrouded Alchemist>
+							170079,	-- Edgar the Collector
+						},
 					}),
 					-- #else
 					objective(1, {	-- 0/5 Crystal Vial
 						provider = { "i", 3371 },	-- Crystal Vial
+						crs = {
+							169885,	-- Torval <Shrouded Alchemist>
+							170079,	-- Edgar the Collector
+						},
 					}),
 					objective(2, {	-- 0/5 Arcane Powder
 						provider = { "i", 17020 },	-- Arcane Powder
