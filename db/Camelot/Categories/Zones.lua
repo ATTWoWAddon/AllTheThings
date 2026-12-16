@@ -5553,9 +5553,9 @@ q(91881,{coords={
 q(94782,{coords={
 [2482]={{48.2,85.8}}},lvl=54,qgs={257753},r=1,sourceQuests={95316}}),
 q(95769,{coords={
-[2482]={{13.6,53}}},lvl=54,qgs={265788},r=1,g={
-qo(1,{providers={{"i",14048}}}),
-s(308962,274721,{b=1,f=4,loc=47}),
+[2482]={{13.6,53}}},lvl=54,qgs={265788},r=1,requireSkill=197,g={
+qo(1,{providers={{"i",14048}},requireSkill=197}),
+s(308962,274721,{b=1,f=4,loc=47,requireSkill=197}),
 r(1257487,{b=1,itemID=254124,learnedAt=250,requireSkill=197,skillID=2948})}}),
 q(96971,{coords={
 [2482]={{60,49.2}}},lvl=54,qgs={259695},qis={275957},sourceQuests={96964},g={

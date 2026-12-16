@@ -2209,6 +2209,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(95769, {	-- Threading a Solution
 				qg = 265788,	-- Kal'tinzan
 				coord = { 13.6, 53.0, MAP.MOUNT_HYJAL },
+				requireSkill = TAILORING,
 				races = HORDE_ONLY,
 				lvl = 54,
 				groups = {
