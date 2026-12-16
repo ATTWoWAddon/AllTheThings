@@ -1237,6 +1237,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(90854, {	-- Leather for Inclement Weather
 				qg = 244511,	-- Zet'gan
 				coord = { 14.0, 54.8, MAP.MOUNT_HYJAL },
+				requireSkill = LEATHERWORKING,
 				races = HORDE_ONLY,
 				lvl = 54,
 				groups = {
